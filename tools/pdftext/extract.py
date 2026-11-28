@@ -78,7 +78,10 @@ def pdfs_under(docs):
 def extract(args):
     kit = args.kit.resolve()
     docs = kit / "docs"
-    output = (args.output or kit / ".textcache-pdfbox").resolve()
+    phone_cache = (kit / ".textcache-pdfbox").resolve()
+    output = args.output.resolve() if args.output else phone_cache
+    if args.stream_order and output == phone_cache:
+        raise SystemExit("--stream-order requires a separate --output directory")
     pdfs = pdfs_under(docs)
     if args.pdf:
         wanted = {name.lower() for name in args.pdf}
@@ -124,7 +127,8 @@ def extract(args):
         run_cp = os.pathsep.join(map(str, (classes, library, resources, sdk)))
         raw_pages = root / "raw-pages"
         subprocess.run([
-            java, "-Xmx1g", f"-Dpdfbox.fontcache={root}", "-cp", run_cp, "KitPdfText", raw_pages, manifest
+            java, "-Xmx1g", f"-Dpdfbox.fontcache={root}", "-cp", run_cp, "KitPdfText",
+            raw_pages, manifest, "false" if args.stream_order else "true",
         ], check=True)
 
         output.mkdir(parents=True, exist_ok=True)
@@ -137,6 +141,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--kit", type=Path, default=DEFAULT_KIT, help="kit directory containing docs/")
     parser.add_argument("--output", type=Path, help="cache destination (default: KIT/.textcache-pdfbox)")
+    parser.add_argument("--stream-order", action="store_true",
+                        help="measure sortByPosition=false in a separate output directory")
     parser.add_argument("--pdf", action="append", help="extract only this PDF basename; repeat to select more")
     parser.add_argument("--aar", type=Path, help="path to the pinned cached AAR")
     parser.add_argument("--android-jar", type=Path, help="local SDK Android 35 platform JAR")

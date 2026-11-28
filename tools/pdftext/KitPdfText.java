@@ -19,9 +19,9 @@ public final class KitPdfText {
         private final List<String> pages;
         private int pageStart;
 
-        PageStripper(int pageCount) throws IOException {
+        PageStripper(int pageCount, boolean sortByPosition) throws IOException {
             // LibraryStore.kt uses these settings for the entire document.
-            setSortByPosition(true);
+            setSortByPosition(sortByPosition);
             setParagraphEnd("\n\n");
             setPageEnd("\n\n");
             pages = new ArrayList<>(Collections.nCopies(pageCount, ""));
@@ -60,10 +60,10 @@ public final class KitPdfText {
         }
     }
 
-    private static void extract(Path input, Path output) throws IOException {
+    private static void extract(Path input, Path output, boolean sortByPosition) throws IOException {
         byte[] bytes = Files.readAllBytes(input);
         try (PDDocument document = PDDocument.load(bytes)) {
-            List<String> pages = new PageStripper(document.getNumberOfPages()).extract(document);
+            List<String> pages = new PageStripper(document.getNumberOfPages(), sortByPosition).extract(document);
             // The phone checks this threshold against the raw string with Kotlin Char semantics.
             long lettersOrDigits = pages.stream()
                 .mapToLong(page -> page.chars().filter(Character::isLetterOrDigit).count()).sum();
@@ -76,11 +76,12 @@ public final class KitPdfText {
 
     public static void main(String[] args) throws IOException {
         Path output = Files.createDirectories(Path.of(args[0]));
+        boolean sortByPosition = Boolean.parseBoolean(args[2]);
         int failures = 0;
         for (String path : Files.readAllLines(Path.of(args[1]))) {
             Path input = Path.of(path);
             try {
-                extract(input, output);
+                extract(input, output, sortByPosition);
             } catch (IOException | RuntimeException | LinkageError error) {
                 failures++;
                 System.err.println("FAILED " + input.getFileName());

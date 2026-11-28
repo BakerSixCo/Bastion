@@ -91,6 +91,18 @@ class ExtractionTests(unittest.TestCase):
                 self.assertEqual(raw.count("\f"), 1)
                 self.assertEqual("".join(raw.split()), "\u65e5\u672c")
 
+            stream_cache = kit / "stream"
+            failure = subprocess.run([*command, "--stream-order"], capture_output=True, text=True)
+            self.assertNotEqual(failure.returncode, 0)
+            self.assertIn("requires a separate --output", failure.stderr)
+            subprocess.run([
+                *command, "--stream-order", "--output", stream_cache, "--pdf", "ordered-pages.pdf",
+            ], check=True)
+            first, blank, last, eof = (stream_cache / "ordered-pages.pdf.txt").read_text(encoding="utf-8").split("\f")
+            self.assertLess(first.index("coding"), first.index("Test en-"))
+            self.assertEqual((blank, last, eof), ("", "Tail page", ""))
+            self.assertEqual((output / "ordered-pages.pdf.txt").read_bytes(), b"Test encoding\f\fTail page\f")
+
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
