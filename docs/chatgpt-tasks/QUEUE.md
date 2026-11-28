@@ -21,7 +21,7 @@ Gradle build would make every worker slower, so the two sessions split by resour
 | **B** | Session 2, `Bastion-chatgpt2` | PC-light: Python, docs, analysis. **Never** Gradle, `adb` or the emulator | `retrieval-mirror-1` |
 | **C** | Session 3, `Bastion-chatgpt3` | PC-light; one JVM at a time, `-Xmx1g`, plain `javac`/`java` (no Gradle) | `pdftext-parity-1` |
 | **D** | Session 4, `Bastion-chatgpt4` | PC-light: Python only | `safety-values-audit-1` |
-| **E** | Session 5, `Bastion-chatgpt5` | PC-light: Python only | `meshsim-eval-1`: **blocked until the owner OKs the Meshtasticator download** |
+| **E** | Session 5, `Bastion-chatgpt5` | PC-light: Python only | `meshsim-eval-1` (Meshtasticator download owner-approved 2026-11-28) |
 
 A session takes tasks only from its own lane; Claude moves tasks between lanes and reviews every branch. Lanes B–E
 never touch `android/` code and never write each other's folders (`tools/retrieval-mirror/`, `tools/pdftext/`,
