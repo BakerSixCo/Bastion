@@ -9,6 +9,20 @@ each branch, the owner decides merges. Each task file holds the full spec.
 one finishes there is always another that is not blocked. Keep this list deep (owner 2026-11-26: "NPU should
 always be going and we should keep ChatGPT queue full at all times... make it a heavy-lifting workhorse").
 
+## Lanes: parallel ChatGPT sessions (owner 2026-11-28)
+
+The limit is the machine, not the number of sessions: 31.6 GB RAM with ~0.5 GB available while the GPU model
+(~10 GB), the NPU job and the emulator (~3.3 GB) run, and there is **one** emulator. A second emulator or a second
+Gradle build would make every worker slower, so the two sessions split by resource, not by topic:
+
+| Lane | Session / worktree | Allowed | Order |
+|---|---|---|---|
+| **A** | Session 1, `Bastion-chatgpt` | the **only** lane that runs Gradle, `adb` or the emulator | `kit-3-measure` → `kit-coverage-1` → `release-smoke-1` AI re-check → Section D Tier-1 |
+| **B** | Session 2, `Bastion-chatgpt2` | PC-light only: Python, docs, analysis. **Never** Gradle, `adb` or the emulator | `retrieval-mirror-1` → `meshsim-eval-1` (spec pending; needs the owner's OK to download Meshtasticator) |
+
+A session takes tasks only from its own lane; Claude moves tasks between lanes. Lane B exists to remove Lane A's
+bottleneck: a validated PC mirror of search lets retrieval ideas skip the emulator queue until they are worth confirming.
+
 **>>> CURRENT HEAD (updated 2026-11-28):**
 - **Emulator storage FIXED** (Claude, 2026-11-28): **0.9 GB → 2.91 GB free**. kit-3 pushes 129 files / 528 MB,
   leaving ~2.28 GB after index writes — clears the 1.2 GB floor and the AI leg's ~1.04 GB litertlm cache.
