@@ -69,11 +69,12 @@ def selection(scored, length_of, wide):
 
 class Retriever:
     def __init__(self, db, zims=None, *, general_in_ask=True, general_mesh_ok=False,
-                 candidate_cap=DEFAULT_CANDIDATE_CAP):
+                 candidate_cap=DEFAULT_CANDIDATE_CAP, excluded_filenames=()):
         if candidate_cap is not None and candidate_cap <= 0:
             raise ValueError("candidate_cap must be positive or None")
         self.db = db
         self.candidate_cap = candidate_cap
+        self.excluded_filenames = frozenset(excluded_filenames)
         self.zims = zims if zims is not None else ZimLibrary()
         self.general_in_ask = general_in_ask
         self.general_mesh_ok = general_mesh_ok
@@ -152,8 +153,9 @@ class Retriever:
             terms = own_terms
         if not rank_terms:
             return []
+        # historic-enforce-1 uses the existing tier filter here after library selection.
         library = [p for p in self.retrieve_library(library_question, scope=scope, wide=wide)
-                   if p.tier.used_for_answers]
+                   if p.tier.used_for_answers and p.file not in self.excluded_filenames]
         text_hits = self.zims.search(rank_terms, 10 if wide > 0 else 5)
         hits = {}
         for hit in title_hits + text_hits:
