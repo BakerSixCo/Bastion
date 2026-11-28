@@ -2203,3 +2203,23 @@ onto `claude/hello-e9r4rq` at 171e023, `BASTION_MAPS` = the seven state road pac
 In-state routes unchanged to the metre (8 trips). Compute 1.3–5.8 s per drive with the NPU job running.
 Not tested on the emulator or a phone (the emulator holds only a small Idaho road pack). Memory headroom is
 thin (Seattle -> Spokane 255 MiB of 256): first check on the S24+ and Pixel 9a.
+
+## R&D release candidate 2026-11-28 (`release-package-1`, Claude-checked)
+
+**Release candidate (R&D sideload, debug key).** Built from integration commit `6692a17` (before the 20,000-candidate
+change). APKs and `PACKAGE.txt` in Lane A's git-ignored `Bastion-chatgpt/tools/kit/out/release/2026-11-28/`.
+
+| APK | Bytes | SHA-256 |
+|---|---:|---|
+| `app-arm64-v8a-release.apk` | 36,642,414 | `0e4fd7fb0e86f9ae960373b43f007879bf46cf374012ae6392500262d9d97156` |
+| `app-x86_64-release.apk` | 37,741,741 | `fbce839f093fc6e5ee223c358a0023fa49bdc22898155cc9ab48388d822651bb` |
+
+- JVM: 264 passed, 2 skipped (tested on PC). `kit.py verify`: 137 verified, 0 missing, 0 mismatched, 8 owner-gated unknowns.
+- Tested on emulator (debug): `RetrievalEvalTest` 13/13; `KitRetrievalEvalTest` 5/44; `ZimRetrievalEvalTest` 13/14 (CPR
+  compression-rate miss); `RadioCardEvalTest` 0 wrong (tuning 91, holdout 59). FAS `ships.pdf` gone; the retired CPR
+  phrase matches 0 documents; the trimmed CISA AUXFOG shows "historic: may be outdated".
+- Tested on emulator (x86_64 release): PDF import PASS, AI checked answer PASS (Gemma 4 E2B, CPU). ZIM search passed on a
+  direct retry; the smoke script's own ZIM step timed out finding the source list (`release-smoke-fix-1`). The arm64
+  APK was verified on PC only: **not tested on physical hardware.**
+- **Not yet measured on this package:** checked-answer wrong answers (`CheckedAnswerEvalTest`) and the trap set.
+  Owner decides whether it goes onto the phones.

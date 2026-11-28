@@ -2,6 +2,14 @@
 
 Newest first. Three lines per cycle: health, actions, needs owner.
 
+## 2026-11-28 15:38 (cycle 2)
+- Health: NPU `extract-quotes`, GPU `zim-enrich-appropedia` running; RAM 0.6 GB free, C: 217 GB. S1 active (`trap-answer-test-1`).
+  S2, S3, S4 still idle (no new commits); S5 idle since `sensor-traffic-1` at 14:55 (kit-7 not started).
+- Actions: blessed `cap-fix-1` (device kit-3 5->24/44, tuning 31->51/56, 0 regressions), `release-package-1` (first R&D
+  release candidate, recorded in status.md), `sensor-traffic-1`. Queued `checked-answer-eval-1`, `kit-coverage-holdout-2`,
+  `release-smoke-fix-1` (A); redirected `cap-tuning-1` (B) to the remaining misses. No package until 0 wrong answers on 20k.
+- Needs owner: paste the loop prompt into Sessions 2-5.
+
 ## 2026-11-28 15:25 (cycle 1)
 - Health: NPU `extract-quotes`, GPU `zim-enrich-appropedia`, both >24 h queued. S1 on `cap-fix-1`; S2, S3, S4 idle since 13:57-14:18
   (they ended their turns before the loop order existed); S5 on `sensor-traffic-1`, kit program next.

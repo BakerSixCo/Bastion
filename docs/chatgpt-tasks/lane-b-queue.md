@@ -110,3 +110,11 @@ the trimmed kit copy lacks (a coverage gap if any). Read-only; Claude decides ea
 table row kept whole when it fits, (3) heading terms available to candidate selection. Implement each in the mirror
 separately and together; report kit-coverage **tuning** and kit-questions hits, regressions by id, and the exact
 Kotlin change for the best variant. Never use the holdout.
+
+## Claude's note on `cap-tuning-1` (15:35): the 20,000 cap is blessed
+
+On the device, 20,000 gave kit-3 **24/44** and tuning **51/56** with **no** regressions (`rr01` and `wx02` now hit;
+`rr02` still misses with its FCC file 2nd). So `cap-tuning-1` changes aim: with `device-db-parity-1`'s exact device
+database, explain the **remaining** misses at 20,000 (kit-3: 20, tuning: 5), grouped by cause (candidate starvation,
+BM25 ranking, passage selection, extraction), and test only variants that fix a group with no new regression. Never
+use the holdout.
