@@ -1,0 +1,8 @@
+# Emulator library database export
+
+Lane B can open `C:\Users\owner\StudioProjects\Bastion-chatgpt\tools\kit\out\device-db\bastion.db` directly for exact parity. The requested destination is inside Claude's checkout, so the snapshot and the board note are in Lane A's worktree. The database, `doc-inventory.csv`, and `export-metadata.json` are Git-ignored.
+
+- **Device read, tested on emulator-5554.** `adb -s emulator-5554 exec-out run-as com.bastion.terminal cat databases/bastion.db` streamed the 169,566,208-byte main database through Python in binary mode. SHA-256 on the phone before and after the copy and on the PC matched `59b732517d00d8b4ecfb5c709cbcc2f72b97651a182e0f206ac881f24f3fb146`. The journal was empty and there was no WAL. This task issued only read commands on the emulator.
+- **Version, checked on emulator-5554.** `dumpsys package com.bastion.terminal` returned debug app version `0.1.0`, code `1`. The installed x86_64 APK came from `chatgpt/historic-fallback-1` implementation commit `3724e31`.
+- **Database and inventory, tested on PC.** Python SQLite opened the copy read-only and `PRAGMA integrity_check` returned `ok` for schema version 3. It contained 253 documents, 95 with `files/` bundle filenames, and 93,848 chunks with matching FTS row IDs and no orphaned chunk rows. No database rows were reconstructed or filtered. The CSV contains the original document IDs, filenames, provenance, and import times in epoch milliseconds. It round-tripped against the database and its SHA-256 is `e24a6ee72729d95975c763e5dd434fcdc92173e52f457d176c18d40ea6cc4971`.
+- **Parity replay, pending Lane B.** This task verified the snapshot and inventory. Lane B owns the comparison against the measured device rankings.
