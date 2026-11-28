@@ -19,9 +19,9 @@ CANDIDATES = """SELECT c.id, c.doc_id, c.len, matchinfo(chunk_fts, 'pcnalx')
     FROM chunk_fts JOIN chunks c ON c.id = chunk_fts.docid
     WHERE chunk_fts MATCH ?"""
 DEFAULT_CANDIDATE_CAP = 5000
-CHUNK_TEXT = """SELECT f.content, c.ord, c.heading, d.title, d.filename, d.provenance
+CHUNK_TEXT = """SELECT {content}, c.ord, c.heading, d.title, d.filename, d.provenance
     FROM chunk_fts f JOIN chunks c ON c.id = f.docid
-    JOIN docs d ON d.id = c.doc_id WHERE f.docid = ?"""
+    JOIN docs d ON d.id = c.doc_id {join}WHERE f.docid = ?"""
 ANSWERS = re.compile(r"\d+ Answers?\d*", re.ASCII)
 EVAL_WHITESPACE = re.compile(r"[\t\n\x0b\f\r \u00a0]+")
 
@@ -69,12 +69,20 @@ def selection(scored, length_of, wide):
 
 class Retriever:
     def __init__(self, db, zims=None, *, general_in_ask=True, general_mesh_ok=False,
-                 candidate_cap=DEFAULT_CANDIDATE_CAP, excluded_filenames=()):
+                 candidate_cap=DEFAULT_CANDIDATE_CAP, excluded_filenames=(), chunk_target=700):
         if candidate_cap is not None and candidate_cap <= 0:
             raise ValueError("candidate_cap must be positive or None")
         self.db = db
         self.candidate_cap = candidate_cap
         self.excluded_filenames = frozenset(excluded_filenames)
+        self.chunk_target = chunk_target
+        # The experimental note index matches on notes and returns the original body.
+        note_index = db.execute(
+            "SELECT 1 FROM sqlite_master WHERE type = 'table' AND name = 'chunk_verbatim'"
+        ).fetchone()
+        content = "COALESCE(v.content, f.content)" if note_index else "f.content"
+        join = "LEFT JOIN chunk_verbatim v ON v.chunk_id = c.id " if note_index else ""
+        self.chunk_text_sql = CHUNK_TEXT.format(content=content, join=join)
         self.zims = zims if zims is not None else ZimLibrary()
         self.general_in_ask = general_in_ask
         self.general_mesh_ok = general_mesh_ok
@@ -118,7 +126,7 @@ class Retriever:
             scored = [sc for sc in scored if sc.doc_id in allowed]
         passages = []
         for sc in selection(scored, lengths.__getitem__, wide):
-            row = self.db.execute(CHUNK_TEXT, (sc.id,)).fetchone()
+            row = self.db.execute(self.chunk_text_sql, (sc.id,)).fetchone()
             if row is None:
                 continue
             content, ordinal, heading, title, filename, provenance = row
@@ -177,7 +185,7 @@ class Retriever:
             if "stackexchange" in hit.file.lower():
                 text = strip_vote_counts(text)
             previous_heading = "0000"
-            for ordinal, part in enumerate(chunk(text)):
+            for ordinal, part in enumerate(chunk(text, target=self.chunk_target)):
                 body = trim(slice_utf16(text, part.start, part.end))
                 if utf16_length(body) < 80 or is_page_furniture(body):
                     continue
@@ -259,6 +267,7 @@ def main():
     parser.add_argument("-k", type=int, default=5, help="Maximum displayed normal passages")
     parser.add_argument("--candidate-cap", type=int, default=DEFAULT_CANDIDATE_CAP,
                         help="Candidate row limit (use 0 for unlimited)")
+    parser.add_argument("--chunk-target", type=int, choices=(500, 700, 900), default=700)
     parser.add_argument("--wide", type=int, default=0, help="Use Android's wider candidate selection")
     parser.add_argument("--kit", type=Path, help="Read the four device ZIMs in this directory")
     parser.add_argument("--include-text", action="store_true", help="Include passage text in batch JSON")
@@ -267,7 +276,7 @@ def main():
     db = sqlite3.connect(args.index.resolve().as_uri() + "?mode=ro", uri=True)
     try:
         search = Retriever(db, ZimLibrary.kit(args.kit) if args.kit else None,
-                           candidate_cap=args.candidate_cap or None)
+                           candidate_cap=args.candidate_cap or None, chunk_target=args.chunk_target)
         if args.batch is not None:
             result = evaluate(search, args.batch, include_text=args.include_text)
         else:
