@@ -1,5 +1,19 @@
 # Kit permission requests: drafts for the owner to send (Claude, 2026-11-28)
 
+**Update 2026-11-28 (owner): notice first, replacement second, email last.** Session 5 records each work's own
+notice when it fetches it (`kit-gapfill-queue.md`). An email below is needed **only if** the notice does not allow
+free non-commercial copying **and** the free replacements in task `kit-21` do not cover the topic. Current
+expectation:
+
+| # | Work | Likely status | Free replacement (kit-21) | Email needed? |
+|---|---|---|---|---|
+| 1 | Hesperian: *Where There Is No Dentist*, *A Book for Midwives* | notice likely permits free non-commercial copying | n/a | **Only if** the notice check fails |
+| 2 | CVM: *Where There Is No Animal Doctor* | CVM offers free PDF downloads; check the notice | JTS K9 CPGs, FM 4-02.18, Winrock and DFID handbooks | Probably not |
+| 3 | FAO: 1994 animal-health manual | notice requires permission | same as #2 | **No**: replaced |
+| 4 | WHO: *Psychological First Aid* (2011) | probably all rights reserved | ATP 6-22.5 (2016), FM 6-22.5, SAMHSA tips | **No**: replaced |
+| 5 | PAHO: *Management of Dead Bodies* (2016) | all rights reserved | ATP 4-46 (2022), CDC and OSHA remains guidance | **No**: replaced |
+| 6 | OpenStax: *Microbiology* | official preface says CC BY 4.0 | CDC *Principles of Epidemiology* (public domain) | **Only if** the PDF's notice adds an AI restriction |
+
 **The owner sends these; nothing is sent automatically.** Replace the bracketed placeholders. Each request asks for the
 same narrow use, so a "yes" maps cleanly onto the kit rules (unmodified file, attribution kept, non-commercial,
 offline).

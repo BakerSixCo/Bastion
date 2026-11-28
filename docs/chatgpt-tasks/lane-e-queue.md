@@ -13,7 +13,7 @@ one (standing order). Branch each from the previous one so `tools/meshsim-eval/`
 | 2 | `meshsim-load-1`: BASTION's cost to the mesh, and the asker's wait | `meshsim-load-1.md` |
 | 2a | **`meshsim-validate-1`** (before anything else uses the incomplete-answer number) | below |
 | 2b | **`meshsim-mitigate-1`** | below |
-| 2c | **Kit gap-fill program** (owner directive 2026-11-28): `kit-7` → `kit-8` → … → `kit-20`, in order, from `kit-gapfill-queue.md` | `kit-gapfill-queue.md` |
+| 2c | **Kit gap-fill program** (owner directive 2026-11-28): `kit-7` → `kit-21` (free replacements, early) → `kit-8` → … → `kit-20`, in order, from `kit-gapfill-queue.md` | `kit-gapfill-queue.md` |
 | 3 | `payload-limit-1` (after the kit program) | below |
 | 4 | `base-relay-1` | below |
 | 5 | `sensor-traffic-1` | below |
