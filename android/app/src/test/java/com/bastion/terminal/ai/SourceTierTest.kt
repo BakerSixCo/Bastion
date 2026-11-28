@@ -61,9 +61,9 @@ class SourceTierTest {
         assertEquals(HISTORIC, SourceTier.forLibraryDocument(listed, provenance, historic))
         assertEquals(REFERENCE, SourceTier.forLibraryDocument("current.md", provenance, historic))
         assertEquals(OWN, SourceTier.forLibraryDocument("notes.md", "Imported via file picker", historic))
-        assertFalse(HISTORIC.usedForAnswers)
+        assertTrue(HISTORIC.usedForAnswers)
         assertFalse(HISTORIC.isTruth)
-        assertTrue(SourcePolicy.preferTruth(listOf(HISTORIC to "lilacpocketwatch"), listOf("lilacpocketwatch")).isEmpty())
+        assertEquals(listOf(REFERENCE, HISTORIC), SourceTier.entries.filter { it.isFallback })
     }
 
     private val official = OFFICIAL to "CDC: Water treatment\nBoil water for one full minute to make it safe to drink."
@@ -88,6 +88,26 @@ class SourceTierTest {
         val offTopicOfficial = OFFICIAL to "CDC: Travel vaccines\nGet vaccinated before you travel."
         val keep = SourcePolicy.preferTruth(listOf(offTopicOfficial, wiki, forum), listOf("boil", "water"))
         assertEquals("forums never, reference as fallback", setOf(0, 1), keep)
+    }
+
+    @Test fun historicAndReferenceBothYieldToAStrongCurrentPassageCoveringEveryTerm() {
+        val historic = HISTORIC to "Old clock catalogue: Brass gears operate the hands."
+        val reference = REFERENCE to "Collectors' guide to brass clocks and makers' marks."
+        val current = OWN to "Museum inventory: The brass clock is displayed in the entrance hall."
+        val items = listOf(historic, reference, current)
+        val terms = listOf("brass", "clock")
+
+        assertEquals(setOf(2), SourcePolicy.preferTruth(items, terms, scores = listOf(8.0, 5.0, 6.0)))
+        assertEquals(setOf(0, 1, 2), SourcePolicy.preferTruth(items, terms, scores = listOf(8.0, 5.0, 2.0)))
+        assertEquals(setOf(0, 1, 2), SourcePolicy.preferTruth(items, listOf("brass", "gear")))
+        assertEquals(setOf(0), SourcePolicy.preferTruth(listOf(historic), terms))
+    }
+
+    @Test fun aReferenceCopyWinsOverTheSameHistoricPassage() {
+        val passage = "The brass clock is displayed near the main entrance beside the museum shop."
+        val items = listOf(HISTORIC to passage, REFERENCE to passage)
+
+        assertEquals(setOf(1), SourcePolicy.preferTruth(items, listOf("clock"), scores = listOf(9.0, 1.0)))
     }
 
     @Test fun theSameTextIsKeptOnceFromTheMostTrustedSource() {

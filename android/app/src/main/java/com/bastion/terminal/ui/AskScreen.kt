@@ -189,6 +189,13 @@ private fun SourceCard(p: Passage, cited: Boolean, onClick: () -> Unit) {
                 style = MaterialTheme.typography.titleSmall,
                 color = MaterialTheme.colorScheme.primary,
             )
+            if (p.sourceTier == SourceTier.HISTORIC) {
+                Text(
+                    "historic: may be outdated",
+                    style = MaterialTheme.typography.labelMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
             Text(annotateSnippet(p.markedText, HighlightColor), style = MaterialTheme.typography.bodyMedium)
         }
     }

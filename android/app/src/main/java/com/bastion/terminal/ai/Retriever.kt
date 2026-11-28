@@ -17,7 +17,7 @@ import com.bastion.terminal.kiwix.ZimLibrary
  *   selection ([Bm25.scoreInMemory] / [Bm25.select]), so no source is
  *   favoured by construction; at most 3 passages per document/article.
  *
- * With no ZIM open, this returns the library passages unchanged.
+ * With no ZIM hits, it keeps the library ranking subject to the source policy.
  */
 class Retriever internal constructor(
     private val store: LibraryStore,
@@ -100,7 +100,8 @@ class Retriever internal constructor(
         if (hits.isEmpty()) {
             val keep = SourcePolicy.preferTruth(lib.map { libTier.getValue(it.docId) to "${it.label}\n${it.plainText}" }, rankTerms)
             return lib.filterIndexed { i, _ -> i in keep }.take(if (wide > 0) wide else lib.size)
-                .mapIndexed { n, p -> p.copy(index = n + 1) }
+                .sortedBy { libTier.getValue(it.docId) == SourceTier.HISTORIC }
+                .mapIndexed { n, p -> p.copy(index = n + 1, sourceTier = libTier.getValue(p.docId)) }
         }
 
         data class Cand(
@@ -165,8 +166,9 @@ class Retriever internal constructor(
         // Official before reference, and each text once (docs/library-plan.md).
         val keep = SourcePolicy.preferTruth(boosted.map { cands[it.id.toInt()].let { c -> c.tier to "${c.title}\n${c.heading.orEmpty()}\n${c.text}" } }, rankTerms, boosted.map { it.score })
         val ranked = boosted.filterIndexed { i, _ -> i in keep }
-        val chosen = if (wide > 0) Bm25.select(ranked,{ cands[it.toInt()].text.length }, k = wide, perDoc = wide, charBudget = wide * 2000, relCutoff = 0.0)
+        val selected = if (wide > 0) Bm25.select(ranked,{ cands[it.toInt()].text.length }, k = wide, perDoc = wide, charBudget = wide * 2000, relCutoff = 0.0)
         else Bm25.select(ranked, { cands[it.toInt()].text.length })
+        val chosen = selected.sortedBy { cands[it.id.toInt()].tier == SourceTier.HISTORIC }
         lastChoice = chosen.joinToString(" ; ") { sc ->
             val c = cands[sc.id.toInt()]
             "${c.title.takeLast(28)}|${c.heading?.take(20)} s=${"%.2f".format(sc.score)} tf=${sc.termTf.toList()}"
@@ -181,6 +183,7 @@ class Retriever internal constructor(
                 heading = c.heading,
                 zimPath = c.zimPath,
                 zimFile = c.zimFile,
+                sourceTier = c.tier,
             )
         }
     }
