@@ -90,6 +90,16 @@ class ManifestTest(unittest.TestCase):
         entries = kit.load_manifest()
         self.assertEqual(len(manifest["entries"]), len(entries))
 
+    def test_historic_asset_matches_manifest(self):
+        entries = kit.load_manifest()
+        expected = sorted({
+            entry["file"].rsplit("/", 1)[-1]
+            for entry in entries.values()
+            if "historic" in entry["flags"]
+        })
+        asset = HERE.parents[1] / "android/app/src/main/assets/library/historic.json"
+        self.assertEqual(expected, json.loads(asset.read_text(encoding="utf-8")))
+
 
 class KitTest(unittest.TestCase):
     def setUp(self):
