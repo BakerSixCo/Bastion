@@ -209,5 +209,19 @@ class CandidateLimitTest(unittest.TestCase):
         self.assertEqual([p.file for p in unlimited], ["newer.md", "older.md"])
 
 
+class HistoricPolicyTest(unittest.TestCase):
+    def test_ask_exclusion_runs_after_library_selection(self):
+        from contextlib import closing
+        from build_index import add_document, connect
+        from retrieve import Retriever
+
+        with closing(connect()) as db:
+            add_document(db, "historic.md", "rareword historic fixture")
+            add_document(db, "current.md", "rareword current fixture")
+            retriever = Retriever(db, candidate_cap=1, excluded_filenames={"historic.md"})
+            self.assertEqual([p.file for p in retriever.retrieve_library("rareword")], ["historic.md"])
+            self.assertEqual(retriever.retrieve("rareword"), [])
+
+
 if __name__ == "__main__":
     unittest.main()
