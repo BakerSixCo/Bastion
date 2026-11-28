@@ -15,6 +15,8 @@ data class Passage(
     val zimPath: String? = null,
     /** Which ZIM file (absolute path) [zimPath] belongs to — several can be open. */
     val zimFile: String? = null,
+    /** Answer tier assigned by Retriever, for display on the source card. */
+    val sourceTier: SourceTier? = null,
 ) {
     val isZim: Boolean get() = zimPath != null
 

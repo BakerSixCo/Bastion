@@ -6,6 +6,7 @@ import android.database.sqlite.SQLiteDatabase
 import android.database.sqlite.SQLiteOpenHelper
 import android.net.Uri
 import android.provider.OpenableColumns
+import android.util.Log
 import com.bastion.terminal.ai.SourceTier
 import com.bastion.terminal.kiwix.ZimInfo
 import com.bastion.terminal.kiwix.ZimLibrary
@@ -16,6 +17,7 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
+import org.json.JSONArray
 import java.io.File
 import java.security.MessageDigest
 import java.text.SimpleDateFormat
@@ -66,6 +68,22 @@ class LibraryStore private constructor(
 
     /** Bumped after every successful import so screens can reload. */
     val changeCounter = MutableStateFlow(0)
+
+    /** Answer policy is loaded once per store, with null meaning the policy is unavailable. */
+    private val historicFilenames: Set<String>? by lazy {
+        runCatching {
+            val json = JSONArray(app.assets.open("library/historic.json").bufferedReader().use { it.readText() })
+            buildSet {
+                for (index in 0 until json.length()) {
+                    val name = json.get(index) as? String
+                    require(!name.isNullOrBlank() && '/' !in name && '\\' !in name)
+                    add(name)
+                }
+            }
+        }.onFailure { Log.e("BastionLibrary", "Could not read historic answer policy", it) }.getOrNull()
+    }
+
+    internal suspend fun listHistoricFilenames(): Set<String>? = withContext(Dispatchers.IO) { historicFilenames }
 
     private val helper = object : SQLiteOpenHelper(app, dbName, null, DB_VERSION) {
         override fun onCreate(db: SQLiteDatabase) {
