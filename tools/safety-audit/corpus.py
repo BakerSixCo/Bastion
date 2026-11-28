@@ -75,6 +75,15 @@ def _source_edition(
     if release_history:
         return release_history["year"], "opening edition history (original release)"
 
+    cover = "\n".join(page[:2500] for page in pages[:8])
+    imprint = re.search(
+        rf"\b(?:first|second|third|fourth|fifth)\s+edition[\s,:]+"
+        rf"(?:\d{{1,2}}\s+)?(?:{MONTH})\s+(?P<year>(?:19|20)\d{{2}})\b",
+        cover, re.IGNORECASE,
+    )
+    if imprint:
+        return imprint["year"], "opening title imprint"
+
     title_text = next((page for page in pages[:3] if page.strip()), "")[:2500]
     filename_years = set(YEAR.findall(Path(document).stem))
     title_years = set(YEAR.findall(title_text))
