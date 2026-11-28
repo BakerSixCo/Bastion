@@ -1,6 +1,7 @@
 package com.bastion.terminal.ai
 
 import com.bastion.terminal.ai.SourceTier.FORUM
+import com.bastion.terminal.ai.SourceTier.HISTORIC
 import com.bastion.terminal.ai.SourceTier.OFFICIAL
 import com.bastion.terminal.ai.SourceTier.OWN
 import com.bastion.terminal.ai.SourceTier.REFERENCE
@@ -51,6 +52,18 @@ class SourceTierTest {
         assertFalse(SourceTier.forProvenance(SourceTier.REFERENCE_DOCS_PROVENANCE).isTruth)
         // The plain docs folder stays the owner's own.
         assertEquals(OWN, SourceTier.forProvenance("From BASTION's docs folder · Markdown · 2026-11-26"))
+    }
+
+    @Test fun historicFilenamesOverrideAnswerTier() {
+        val listed = "EPA-Burn-Wise-Best-Wood-Burning-Practices-Historic.md"
+        val historic = setOf(listed)
+        val provenance = SourceTier.REFERENCE_DOCS_PROVENANCE
+        assertEquals(HISTORIC, SourceTier.forLibraryDocument(listed, provenance, historic))
+        assertEquals(REFERENCE, SourceTier.forLibraryDocument("current.md", provenance, historic))
+        assertEquals(OWN, SourceTier.forLibraryDocument("notes.md", "Imported via file picker", historic))
+        assertFalse(HISTORIC.usedForAnswers)
+        assertFalse(HISTORIC.isTruth)
+        assertTrue(SourcePolicy.preferTruth(listOf(HISTORIC to "lilacpocketwatch"), listOf("lilacpocketwatch")).isEmpty())
     }
 
     private val official = OFFICIAL to "CDC: Water treatment\nBoil water for one full minute to make it safe to drink."

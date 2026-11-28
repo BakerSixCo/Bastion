@@ -89,8 +89,8 @@ class Retriever internal constructor(
         val terms = if (lastContinuedTopic) rankTerms else ownTerms
         if (rankTerms.isEmpty()) return emptyList()
         val libTier = libraryTiers()
-        val lib = store.retrieve(libQuestion, scope, wide)
-            .filter { (libTier[it.docId] ?: SourceTier.OWN).usedForAnswers }
+        val lib = if (libTier.isEmpty()) emptyList() else store.retrieve(libQuestion, scope, wide)
+            .filter { libTier[it.docId]?.usedForAnswers == true }
         val textHits = if (zimOpen) zim.search(rankTerms, if (wide > 0) MAX_ARTICLES * 2 else MAX_ARTICLES, use = useZim) else emptyList()
         // Same article in two ZIMs (WikiMed is a subset of full Wikipedia): keep one, from the
         // larger file (opened first), so duplicates don't crowd out other sources.
@@ -98,7 +98,7 @@ class Retriever internal constructor(
         val aboutPaths = titleHits.map { it.zim + "|" + it.path }.toSet()
         lastZimArticles = titleHits.map { "${it.title} (title)" } + textHits.map { "${it.title} (${it.score}%)" }
         if (hits.isEmpty()) {
-            val keep = SourcePolicy.preferTruth(lib.map { (libTier[it.docId] ?: SourceTier.OWN) to "${it.label}\n${it.plainText}" }, rankTerms)
+            val keep = SourcePolicy.preferTruth(lib.map { libTier.getValue(it.docId) to "${it.label}\n${it.plainText}" }, rankTerms)
             return lib.filterIndexed { i, _ -> i in keep }.take(if (wide > 0) wide else lib.size)
                 .mapIndexed { n, p -> p.copy(index = n + 1) }
         }
@@ -110,7 +110,7 @@ class Retriever internal constructor(
             val tier: SourceTier = SourceTier.OWN,
         )
         val cands = ArrayList<Cand>()
-        lib.forEach { cands += Cand(it.title, it.heading, it.plainText, it.docId, null, tier = libTier[it.docId] ?: SourceTier.OWN) }
+        lib.forEach { cands += Cand(it.title, it.heading, it.plainText, it.docId, null, tier = libTier.getValue(it.docId)) }
         hits.forEachIndexed { i, h ->
             val article = zim.article(h.zim, h.path) ?: return@forEachIndexed
             val zimTitle = zim.infoFor(h.zim)?.title ?: "Offline reference"
@@ -185,9 +185,13 @@ class Retriever internal constructor(
         }
     }
 
-    /** Library document id → tier, from each document's provenance (bundle PDFs inherit their ZIM's tier). */
-    private suspend fun libraryTiers(): Map<Long, SourceTier> =
-        runCatching { store.listDocs().associate { it.id to SourceTier.forProvenance(it.provenance) } }.getOrDefault(emptyMap())
+    /** Library document id → answer tier. Imported bundle PDFs otherwise inherit their ZIM's tier. */
+    private suspend fun libraryTiers(): Map<Long, SourceTier> {
+        val historicFilenames = store.listHistoricFilenames() ?: return emptyMap()
+        return runCatching {
+            store.listDocs().associate { it.id to SourceTier.forLibraryDocument(it.filename, it.provenance, historicFilenames) }
+        }.getOrDefault(emptyMap())
+    }
 
     private companion object {
         const val MAX_ARTICLES = 5

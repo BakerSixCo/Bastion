@@ -8,6 +8,7 @@ package com.bastion.terminal.ai
  * - [OFFICIAL]: government, military, public-health and standards bodies.
  * - [REFERENCE]: reputable but volunteer-edited or mixed collections; used only when no
  *   OWN/OFFICIAL passage covers the question.
+ * - [HISTORIC]: documents kept for reading in the Library and excluded from AI answers.
  * - [FORUM]: Q&A and discussion sites; never used for AI answers.
  * - [UNRATED]: a reference BASTION cannot classify; never used until it is added here.
  */
@@ -15,6 +16,7 @@ enum class SourceTier(val label: String, val usedForAnswers: Boolean) {
     OWN("your library", true),
     OFFICIAL("official", true),
     REFERENCE("reference", true),
+    HISTORIC("historic — not used for AI answers", usedForAnswers = false),
     FORUM("forum — not used for AI answers", false),
     UNRATED("unrated — not used for AI answers", false);
 
@@ -53,6 +55,12 @@ enum class SourceTier(val label: String, val usedForAnswers: Boolean) {
         fun forProvenance(provenance: String): SourceTier = when {
             provenance.startsWith(REFERENCE_DOCS_PROVENANCE) -> REFERENCE
             else -> FROM_ZIM.find(provenance)?.let { forZim(it.groupValues[1]) } ?: OWN
+        }
+
+        /** The shipped filename list overrides provenance for library answer sources. */
+        internal fun forLibraryDocument(filename: String, provenance: String, historicFilenames: Set<String>): SourceTier {
+            val name = filename.substringAfterLast('/').substringAfterLast('\\')
+            return if (name in historicFilenames) HISTORIC else forProvenance(provenance)
         }
     }
 }
