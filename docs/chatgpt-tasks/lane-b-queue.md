@@ -1,0 +1,57 @@
+# Lane B queue: search on the PC (Session 2, `Bastion-chatgpt2`)
+
+**Python only: never run Gradle, `adb` or the emulator. No app-code changes, no network.** Rules: `AGENTS.md`,
+`CLAUDE.md`. Stay off card/flow text, `ai/CheckedAnswer.kt`, `ai/QueryPlan.kt`, Meshtastic device pages and route
+math. **Never look at or tune on `tools/model-eval/kit-coverage-v1-holdout.json`.** Work in order. When a task is
+committed, start the next one (standing order). Branch each task from the previous task's branch so your mirror
+carries forward.
+
+| # | Task | Spec |
+|---|---|---|
+| ✅ | `retrieval-mirror-1` | `retrieval-mirror-1.md` |
+| 1 | `retrieval-mirror-2`: parity on phone-faithful text, plus the 5,000-candidate cap study | `retrieval-mirror-2.md` |
+| 2 | `retrieval-screen-1`: rank fixes (cap, U+FFFD, GPU page notes, chunk size) on the tuning set | `retrieval-screen-1.md` |
+| 3 | `zim-mirror-parity-1` | below |
+| 4 | `historic-exposure-1` | below |
+| 5 | `retrieval-traps-1` | below |
+| 6 | `enrichment-zim-notes-1` (needs the GPU's Appropedia notes, about 12 h) | below |
+
+---
+
+## 3. `zim-mirror-parity-1`: make the mirror trustworthy on ZIM search
+
+The mirror reproduces `RetrievalEvalTest` 13/13, but ZIM search goes through Python libzim, not Android's libkiwix,
+and you noted that candidate order across the two bindings is unverified. Reproduce **`ZimRetrievalEvalTest`**
+(androidTest; WikiMed only; the test assumes WikiMed is the only open archive) in the mirror: the same questions,
+pass rule and expected articles. Report per case whether the mirror passes and why it doesn't where it fails
+(missing match percentage at `ZimLibrary.kt:359`, title-suggestion order, HTML cleanup). **Done when:** a report shows
+14/14 or explains every gap, so ZIM-side experiments can be trusted or are clearly marked untrusted.
+
+## 4. `historic-exposure-1`: how often does an outdated source reach the answer step?
+
+The phone **ignores the manifest's `historic` flag** (nothing under `android/` reads it), so dated guides are searched
+like current ones. Lane D found outdated life-safety text in them: CPR **5:1** in NEETS-19 (1998, flagged historic),
+CPR **15:2** in the HHS Ship's Medicine Chest (2003). Using the mirror on phone-faithful text, run
+`tools/model-eval/questions-v2.json`, `kit-questions.json`, `kit-coverage-v1.json` (tuning) and a short list of
+life-safety questions built from Lane D's quantity list (CPR ratio, bleach dose, boil time, frostbite rewarming,
+tourniquet). Report how often a `historic`-flagged document (`tools/kit/sources.json` flags), or HHS 2003, appears in
+the top-5 passages, and for which questions. **Then** measure the effect of excluding historic documents from Ask: hits
+lost, outdated passages removed. This is evidence for the owner's decision on enforcing `historic` on the phone.
+
+## 5. `retrieval-traps-1`: what does search hand the model when the kit has no answer?
+
+For every trap (`topic: "unanswerable"`) in `kit-questions.json` and `kit-coverage-v1.json`, and the 22 traps in
+`questions-v2.json`, record the top-5 passages and score each for **plausible-but-wrong** risk: a passage on a nearby
+subject that contains a number or an instruction (for example, bear-meat trichinella → pork cooking temperatures).
+Rank the traps by risk and quote the passages. These are the cases where the answer checks
+(`ai/CheckedAnswer.kt`: read only) are all that stands between the user and a wrong answer. **Done when:** the risk
+table is committed, worst first. No code or eval changes.
+
+## 6. `enrichment-zim-notes-1`: do the GPU's ZIM summaries help search?
+
+When `C:\Users\ccie5\StudioProjects\Bastion\tools\gpu\out\zim-notes\appropedia_en_all_maxi_2026-02.jsonl` is
+complete (one summary and key terms per relevant Appropedia article, a search aid written by Gemma), screen adding
+each article's summary and terms to its ZIM search text in the mirror. Measure on the Appropedia-answerable
+questions in `questions-v2.json` (micro-hydro, solar, water, stoves) and check the 13/13 fixture holds. Note:
+Appropedia is not on the emulator right now (eval-lean); the mirror reads it from `tools\kit\` directly. **Done when:**
+a delta table and a keep-or-drop recommendation are committed.

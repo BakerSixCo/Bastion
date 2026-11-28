@@ -19,13 +19,15 @@ Gradle build would make every worker slower, so the two sessions split by resour
 immediately. Do not wait to be asked.** Read the task file first. If your queue is empty, say so in your report and
 Claude adds more.
 
-| Lane | Session / worktree | Allowed | Queue (✅ done, then in order) |
+**Each lane's full ordered queue is in its own file. Read yours: `lane-a-queue.md` … `lane-e-queue.md`.**
+
+| Lane | Session / worktree | Allowed | Queue file (depth) |
 |---|---|---|---|
-| **A** | Session 1, `Bastion-chatgpt` | the **only** lane that runs Gradle, `adb` or the emulator | `kit-3-measure` (report pending) → **`normalize-fix-1`** (canning search defect, priority) → `kit-coverage-1` → `release-smoke-1` AI re-check → Section D Tier-1 |
-| **B** | Session 2, `Bastion-chatgpt2` | PC-light: Python, docs, analysis. **Never** Gradle, `adb` or the emulator | ✅ `retrieval-mirror-1` → **`retrieval-mirror-2`** → `retrieval-screen-1` |
-| **C** | Session 3, `Bastion-chatgpt3` | PC-light; one JVM at a time, `-Xmx1g`, plain `javac`/`java` (no Gradle) | ✅ `pdftext-parity-1` → **`column-order-1`** |
-| **D** | Session 4, `Bastion-chatgpt4` | PC-light: Python only | `safety-values-audit-1` → `safety-card-crosscheck-1` |
-| **E** | Session 5, `Bastion-chatgpt5` | PC-light: Python only | `meshsim-eval-1` (Meshtasticator download owner-approved 2026-11-28) → `meshsim-load-1` |
+| **A** | Session 1, `Bastion-chatgpt` | the **only** lane that runs Gradle, `adb` or the emulator | `lane-a-queue.md`: kit-3-measure → **normalize-fix-1** → kit-coverage-1 → release-smoke AI → 9 Section D tasks (13 deep) |
+| **B** | Session 2, `Bastion-chatgpt2` | PC-light: Python. **Never** Gradle, `adb` or the emulator | `lane-b-queue.md`: retrieval-mirror-2 → retrieval-screen-1 → zim-mirror-parity-1 → historic-exposure-1 → retrieval-traps-1 → enrichment-zim-notes-1 (6 deep) |
+| **C** | Session 3, `Bastion-chatgpt3` | PC-light; one JVM at a time, `-Xmx1g`, plain `javac`/`java` | `lane-c-queue.md`: column-order-1 → **glued-tokens-1** → pair-splice-risk-1 → import-reject-audit-1 → md-noise-audit-1 (5 deep) |
+| **D** | Session 4, `Bastion-chatgpt4` | PC-light: Python only; read-only on cards, flows and the kit | `lane-d-queue.md`: safety-card-crosscheck-1 → historic-content-1 → dosing-audit-1 → historic-only-topics-1 (4 deep) |
+| **E** | Session 5, `Bastion-chatgpt5` | PC-light: Python only; the approved Meshtasticator clone only | `lane-e-queue.md`: meshsim-eval-1 → meshsim-load-1 → payload-limit-1 → base-relay-1 → sensor-traffic-1 (5 deep) |
 
 A session takes tasks only from its own lane; Claude moves tasks between lanes and reviews every branch. Lanes B–E
 never touch `android/` code and never write each other's folders (`tools/retrieval-mirror/`, `tools/pdftext/`,
@@ -139,6 +141,24 @@ Deeper backlog, staged from the same survey (Claude writes the full spec when on
   task branches from `origin/claude/hello-e9r4rq`; Claude merges them serially and resolves any overlap.
 
 ## Not for ChatGPT (Claude / Fable / owner)
+
+**Owner decision pending (Claude recommends YES): enforce `historic` on the phone.** The manifest's `historic` flag
+means "not used for safety steps", but nothing under `android/` reads it, so dated guides are searched and citable
+like current ones. Lane D (`safety-values-audit-1`, Claude-reviewed) found the hazards this lets through: CPR **5:1**
+in NEETS-19 (1998, *flagged* historic) and CPR **15:2** in the HHS Ship's Medicine Chest (2003, not flagged). Proposal:
+ship a historic list derived from the manifest and keep those documents **browsable in the Library but out of AI
+answers**, after Lane B's `historic-exposure-1` measures what that costs. One fix instead of trimming page by page.
+
+**Other Lane D findings, reviewed by Claude 2026-11-28** (evidence: `safety-values-audit-1-report.md` on
+`chatgpt/safety-values-audit-1`):
+- **Real, moderate:** frostbite rewarming water **40–42 °C** in the JTS Frostbite CPG (2017) vs **37–39 °C** in TB MED
+  508 (2026). The current guidance is 37–39 °C; hotter water risks burning insensate tissue.
+- **Real, low–moderate:** Army Survival (2018) extends boiling to 3 min only **above 8,000 ft**; CDC (2024) says
+  **above 6,500 ft**. Survival under-boils between the two altitudes.
+- **Not wrong answers (protocol variance):** choking with back blows first (TCCC 2026) vs abdominal thrusts first (WHO
+  BEC 2018), both accepted protocols; adult anaphylaxis epinephrine 0.5 vs 0.3 mg IM, both within the standard
+  0.3–0.5 mg; boil 1 min (Survival) vs 5 min (TB MED 577), the latter more conservative.
+- Activated charcoal (~1 g vs 30–100 g) and HHS 15:2 CPR: already reported, see below.
 
 **Owner decision pending (Claude found it 2026-11-28, curating kit-coverage):** `HHS-Ships-Medicine-Chest-Medical-
 Aid-at-Sea-2003.pdf` gives CPR as **15 compressions : 2 ventilations** ("4 cycles (one minute) of 15:2"), the
