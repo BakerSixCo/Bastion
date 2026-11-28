@@ -152,3 +152,43 @@ build (b12651, same version as the CPU build; SHA-256 checked against GitHub) in
 in phrasing (`results/sub20-llama*.jsonl`). `LLAMA_BIN=../kit/pc-eval/llama` runs on the CPU.
 The laptop's NPU is not used (llama.cpp has no Intel NPU backend; the Arc chip is faster for
 this anyway). None of this changes the phone: its speed depends on its own chip.
+
+## Kit retrieval-coverage eval (2026-11-28)
+
+Measures whether BASTION's search finds the right kit page for field questions, across the kit's newer
+material (electronics, radio, navigation, livestock, canning, herbs, CBRN, trauma) that questions-v2 and
+the radio sets predate. Same schema as `kit-questions.json`, so it runs on `KitRetrievalEvalTest` as is.
+
+| File | What it is |
+|---|---|
+| `kit-coverage-v1.json` | **Tuning** set: 59 answerable + 8 unanswerable |
+| `kit-coverage-v1-holdout.json` | **Frozen holdout**: 38 answerable + 6 unanswerable. Measure on it; never tune retrieval on it |
+| `curate_kit_coverage.py` | `select` / `show` / `build`: how the set was made, reproducible end to end |
+| `kit-coverage-picks.json` | The 270 sampled candidates with the page sentences shown for review |
+| `kit-coverage-review.tsv` | Claude's accept/reject decision for every candidate, each reject with its reason |
+| `kit-coverage-traps.json` | The unanswerable questions and the terms proving the kit lacks them |
+
+How it was built (Claude, 2026-11-28): the GPU job `tools/gpu/gen_eval_questions.py` proposed 29,693
+questions over 10,132 kit pages. Code filters removed owner-gated and `historic` documents, cover/contents/
+glossary pages, questions that refer to the document, a figure or a table, trivia and yes/no questions, and
+questions whose answer sentence could not be found on the page. A seeded sample, stratified by document
+and topic, went to review: 270 read, **97 accepted**. Rejections were mostly: answer not actually in the
+text (fail-closed), **non-distinctive** (another kit manual also answers it, so a correct answer from that
+manual would score a false MISS on a one-expected-file harness; checked in code, then by reading the
+competing page), admin trivia, and copied end-of-chapter questions. Every `expected_phrase` is a
+word-for-word substring of the page text the question came from, re-checked by `build`. Each trap was
+kept only if its key terms appear together on no kit page (6 candidate traps were answerable and dropped).
+
+Run it on the emulator after the kit is imported. The test reads `kit-questions.json`, so push the set under
+that name and restore kit-3's own set afterwards:
+
+```powershell
+adb push tools/model-eval/kit-coverage-v1.json /sdcard/Android/media/com.bastion.terminal/kit-questions.json
+adb shell am instrument -w -e class com.bastion.terminal.ai.KitRetrievalEvalTest com.bastion.terminal.test/androidx.test.runner.AndroidJUnitRunner
+adb logcat -d -s KitRetrievalEval:I
+```
+
+Known limits: thin topics (foraging 1, hunting regulations 1, incident response 2, water 3), because those
+documents overlap heavily, so most of their questions are non-distinctive. Every anchor is verified against
+the PC text cache. On-device PdfBox extraction (hyphens, ligatures) is **not yet tested**: on the first run,
+a MISS whose top-3 includes the expected file points at an anchor or extraction difference, not at search.

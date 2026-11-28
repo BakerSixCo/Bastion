@@ -1,0 +1,533 @@
+{
+ "about": "Kit retrieval-coverage eval, curated by Claude 2026-11-28 from GPU-generated candidate questions (tools/model-eval/curate_kit_coverage.py; review decisions in kit-coverage-review.tsv). Every expected_phrase is a word-for-word substring of the page the question came from. Same schema as kit-questions.json, for KitRetrievalEvalTest. TUNING set.",
+ "cases": [
+  {
+   "id": "kc001",
+   "topic": "cbrn",
+   "question": "What is the LD50 for pressure effects?",
+   "expected_file": "AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf",
+   "expected_phrase": "The LD50 for pressure effects is approximately 50 psi",
+   "source_page": 47
+  },
+  {
+   "id": "kc003",
+   "topic": "navigation",
+   "question": "What does a red part of the viewshed circle represent?",
+   "expected_file": "ATAK-CIV-User-Guide-v5.5-2025.pdf",
+   "expected_phrase": "red parts represent areas that are obstructed from view",
+   "source_page": 75
+  },
+  {
+   "id": "kc007",
+   "topic": "trauma-care",
+   "question": "What is the length of the semi-rigid splint endorsed by the CoTCCC?",
+   "expected_file": "Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+   "expected_phrase": "36-inch-long malleable device comprised of moldable aluminum",
+   "source_page": 136
+  },
+  {
+   "id": "kc009",
+   "topic": "cbrn",
+   "question": "What is the basic principle in the fluid requirement formula for burn patients?",
+   "expected_file": "Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf",
+   "expected_phrase": "proportional to the percent of body surface burned and body weight",
+   "source_page": 67
+  },
+  {
+   "id": "kc013",
+   "topic": "cbrn",
+   "question": "What is the total number of ATNAA injections that can be administered before repeat doses of atropine alone may be given?",
+   "expected_file": "Army-ATP-4-02.85-Chemical-Casualties-2016.pdf",
+   "expected_phrase": "After the administration of three injections of ATNAA autoinjectors",
+   "source_page": 49
+  },
+  {
+   "id": "kc014",
+   "topic": "cbrn",
+   "question": "What is the recommended action for the eyes if drops or particles have entered the eye?",
+   "expected_file": "Army-ATP-4-02.85-Chemical-Casualties-2016.pdf",
+   "expected_phrase": "forcibly open it and flush it with copious amounts of water",
+   "source_page": 81
+  },
+  {
+   "id": "kc035",
+   "topic": "radio-comms",
+   "question": "What is the default Talkgroup ID (TGID) for systems with no other talkgroups defined?",
+   "expected_file": "CISA-NIFOG-National-Interoperability-Field-Operations-Guide-v2.02-2025.pdf",
+   "expected_phrase": "should be used in systems where no other talkgroups are defined",
+   "source_page": 67
+  },
+  {
+   "id": "kc042",
+   "topic": "radio-comms",
+   "question": "What must an amateur operator have in areas regulated by the FCC?",
+   "expected_file": "FCC-Personal-Radio-Services-Channels-2026.md",
+   "expected_phrase": "an amateur operator must have an FCC or Canadian license",
+   "source_page": 5
+  },
+  {
+   "id": "kc045",
+   "topic": "incident-response",
+   "question": "How deep of moving water can knock a person off their feet?",
+   "expected_file": "FEMA-Are-You-Ready-P-2064-2020.pdf",
+   "expected_phrase": "Six inches of moving water may be enough",
+   "source_page": 12
+  },
+  {
+   "id": "kc051",
+   "topic": "cbrn",
+   "question": "What radiation level is expected in the SDZ?",
+   "expected_file": "FEMA-Nuclear-Detonation-Planning-Guidance-3rd-2022.pdf",
+   "expected_phrase": "The SDZ is expected to have HZ radiation levels or higher",
+   "source_page": 46
+  },
+  {
+   "id": "kc061",
+   "topic": "trauma-care",
+   "question": "What is recommended for children needing advanced airway intervention younger than 12 years of age?",
+   "expected_file": "JTS-CPG-Airway_Management_in_Trauma_28_Jan_2026_ID39.pdf",
+   "expected_phrase": "a combination of bag-valve-mask ventilation or placement of a supraglottic airway",
+   "source_page": 27
+  },
+  {
+   "id": "kc073",
+   "topic": "trauma-care",
+   "question": "How many turns should a pin be advanced past the second cortex resistance change?",
+   "expected_file": "JTS-CPG-Orthopaedic_Trauma_Extremity_Fractures_ID56_22_Jun_2026.pdf",
+   "expected_phrase": "Advance the pin approximately 6-8 turns past this resistance change",
+   "source_page": 12
+  },
+  {
+   "id": "kc077",
+   "topic": "environmental-injury",
+   "question": "What are the acceptable types of isotonic fluids for antivenom infusion?",
+   "expected_file": "JTS-CPG-Snakebite_Envenomation_CPG_ID81_26_Apr_2026_v1.1.pdf",
+   "expected_phrase": "Lactated Ringers is acceptable",
+   "source_page": 32
+  },
+  {
+   "id": "kc078",
+   "topic": "environmental-injury",
+   "question": "What is the specific procedure for Funnel Web Spider (Atrax) envenomation during evacuation?",
+   "expected_file": "JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf",
+   "expected_phrase": "elastic crepe bandage to inhibit lymphatic spread",
+   "source_page": 10
+  },
+  {
+   "id": "kc091",
+   "topic": "radio-comms",
+   "question": "How many ways can a user obtain their 6-digit SAME number?",
+   "expected_file": "NWS-NOAA-Weather-Radio-SAME-Codes-2026.md",
+   "expected_phrase": "You can get your SAME number three ways",
+   "source_page": 1
+  },
+  {
+   "id": "kc108",
+   "topic": "electronics",
+   "question": "What is the relationship between the average output voltage and the peak amplitude for a halfwave rectifier?",
+   "expected_file": "Navy-NEETS-Module-07-Solid-State-Devices-and-Power-Supplies-NAVEDTRA-14179A.pdf",
+   "expected_phrase": "halfwave rectifier is less than half the amplitude",
+   "source_page": 250
+  },
+  {
+   "id": "kc116",
+   "topic": "radio-comms",
+   "question": "What is generally used when special voice communications circuits are necessary between shore activities or between ships and shore activities?",
+   "expected_file": "Navy-NEETS-Module-17-Radio-Frequency-Communications-Principles-NAVEDTRA-14189A.pdf",
+   "expected_phrase": "because it is less susceptible to atmospheric interference than amplitude modulation",
+   "source_page": 50
+  },
+  {
+   "id": "kc118",
+   "topic": "food-production",
+   "question": "What is the recommended shearing interval for Commercial Angora woofers?",
+   "expected_file": "PeaceCorps-Backyard-Rabbit-Production-R0041-2014.pdf",
+   "expected_phrase": "sheared every 10 to 12 weeks",
+   "source_page": 62
+  },
+  {
+   "id": "kc119",
+   "topic": "food-production",
+   "question": "What temperature in the chicken house is considered extreme stress?",
+   "expected_file": "PeaceCorps-Practical-Poultry-Raising-M0011-2015.pdf",
+   "expected_phrase": "When the temperature in the chicken house exceeds",
+   "source_page": 65
+  },
+  {
+   "id": "kc141",
+   "topic": "general-medicine",
+   "question": "What does the a symbol indicate regarding the use of a medicine?",
+   "expected_file": "WHO-Model-List-Essential-Medicines-24th-2025.pdf",
+   "expected_phrase": "there is an age or weight restriction on use of the medicine",
+   "source_page": 5
+  },
+  {
+   "id": "kc145",
+   "topic": "navigation",
+   "question": "What formats can a route be exported to?",
+   "expected_file": "ATAK-CIV-User-Guide-v5.5-2025.pdf",
+   "expected_phrase": "exported to a file in KML, GPX, KMZ or a Shapefile format",
+   "source_page": 23
+  },
+  {
+   "id": "kc149",
+   "topic": "trauma-care",
+   "question": "When should a wound be uncovered?",
+   "expected_file": "Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+   "expected_phrase": "should be uncovered unless clothing is stuck to the wound",
+   "source_page": 91
+  },
+  {
+   "id": "kc151",
+   "topic": "cbrn",
+   "question": "What percentage of particles greater than 5 microns never reach the alveoli?",
+   "expected_file": "Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf",
+   "expected_phrase": "particles greater than 5 microns never reach the alveoli",
+   "source_page": 73
+  },
+  {
+   "id": "kc158",
+   "topic": "water-sanitation",
+   "question": "How many drops are in one milliliter?",
+   "expected_file": "Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf",
+   "expected_phrase": "there are 15 drops in a milliliter",
+   "source_page": 54
+  },
+  {
+   "id": "kc164",
+   "topic": "environmental-injury",
+   "question": "What is the single best way to decrease the rate of heat storage and reduce exertional heat illness risk?",
+   "expected_file": "Army-TB-MED-507-Heat-Stress-Control-2022.pdf",
+   "expected_phrase": "reduce exertional heat illness risk is to stop activity, or rest",
+   "source_page": 30
+  },
+  {
+   "id": "kc173",
+   "topic": "water-sanitation",
+   "question": "What factors can make a Soldier more susceptible to becoming a DNBI casualty?",
+   "expected_file": "Army-TC-4-02.3-Field-Hygiene-and-Sanitation-2015.pdf",
+   "expected_phrase": "interrupted sleep periods or sleep deprivation, and irregular meals",
+   "source_page": 8
+  },
+  {
+   "id": "kc176",
+   "topic": "radio-comms",
+   "question": "What frequency may be used for communications between ship stations and aircraft stations during coordinated search and rescue operations?",
+   "expected_file": "CISA-NIFOG-National-Interoperability-Field-Operations-Guide-v2.02-2025.pdf",
+   "expected_phrase": "may be used for communications between ship stations and aircraft stations",
+   "source_page": 16
+  },
+  {
+   "id": "kc179",
+   "topic": "cbrn",
+   "question": "What is the radiation-weighting factor for radiation emitted by 131 I?",
+   "expected_file": "FDA-Potassium-Iodide-Guidance-2001.pdf",
+   "expected_phrase": "the radiation-weighting factor is equal to one",
+   "source_page": 5
+  },
+  {
+   "id": "kc181",
+   "topic": "cbrn",
+   "question": "What are some examples of temporary/mobile radio and cellular communication equipment?",
+   "expected_file": "FEMA-Nuclear-Detonation-First-72-Hours-2023.pdf",
+   "expected_phrase": "cellular on wheels and cellular on light trucks",
+   "source_page": 43
+  },
+  {
+   "id": "kc185",
+   "topic": "cbrn",
+   "question": "How many disintegrations per second does one Becquerel correspond to?",
+   "expected_file": "FEMA-Nuclear-Detonation-Planning-Guidance-3rd-2022.pdf",
+   "expected_phrase": "the SI unit of radioactivity, corresponding to one disintegration per second",
+   "source_page": 238
+  },
+  {
+   "id": "kc186",
+   "topic": "cbrn",
+   "question": "What can be used to reestablish connectivity in affected areas?",
+   "expected_file": "FEMA-Nuclear-Detonation-Planning-Guidance-3rd-2022.pdf",
+   "expected_phrase": "jurisdictions rely on mobile cell towers to reestablish connectivity",
+   "source_page": 144
+  },
+  {
+   "id": "kc187",
+   "topic": "general-medicine",
+   "question": "What is the normal percussion tone for peripheral lung tissue?",
+   "expected_file": "HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf",
+   "expected_phrase": "Normal peripheral lung tissue resonates on percussion",
+   "source_page": 37
+  },
+  {
+   "id": "kc195",
+   "topic": "hunting-fishing-regs",
+   "question": "What is the lifetime harvest limit for Rocky Mountain and California bighorn sheep in Idaho?",
+   "expected_file": "Idaho-Moose-Sheep-Goat-2025-2026.pdf",
+   "expected_phrase": "harvest more than one Rocky Mountain and one California bighorn sheep",
+   "source_page": 33
+  },
+  {
+   "id": "kc197",
+   "topic": "environmental-injury",
+   "question": "How many days should acetazolamide be continued at stable altitude if the rate of ascent was less than 500m per day?",
+   "expected_file": "JTS-CPG-Altitude_Emergencies_Prehospital_Environment_05_Mar_2024_ID95_v1.2.pdf",
+   "expected_phrase": "continue for 2 days at stable altitude",
+   "source_page": 7
+  },
+  {
+   "id": "kc201",
+   "topic": "environmental-injury",
+   "question": "What temperature measurement is preferred for best accuracy if non-core temperature is outside the expected range?",
+   "expected_file": "JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf",
+   "expected_phrase": "use core temperature (rectal or esophageal) measurement for best accuracy",
+   "source_page": 9
+  },
+  {
+   "id": "kc202",
+   "topic": "trauma-care",
+   "question": "What antibiotics are mandated for narrow-spectrum protocols?",
+   "expected_file": "JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf",
+   "expected_phrase": "narrow-spectrum antibiotic protocols (Cefadroxil PO, Ceftriaxone IV)",
+   "source_page": 15
+  },
+  {
+   "id": "kc203",
+   "topic": "trauma-care",
+   "question": "How often should blood glucose be checked for casualties that are NPO?",
+   "expected_file": "JTS-CPG-Nursing_Interventions_PCC_08_July_2025_ID70_v1.1.pdf",
+   "expected_phrase": "every 8 hours or more frequently as dictated by casualty status",
+   "source_page": 20
+  },
+  {
+   "id": "kc204",
+   "topic": "trauma-care",
+   "question": "What are the field-expedient methods for estimating visual acuity?",
+   "expected_file": "JTS-CPG-Ocular_Injuries_Vision-Threatening_Conditions_PFC_01_Dec_2017_ID66.pdf",
+   "expected_phrase": "ability to read any printed letters such as labels on medical supplies",
+   "source_page": 4
+  },
+  {
+   "id": "kc206",
+   "topic": "trauma-care",
+   "question": "What is the dilution of naloxone that should be considered for administration?",
+   "expected_file": "JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf",
+   "expected_phrase": "consider dilution of 0.4mg of naloxone in 9ml saline",
+   "source_page": 32
+  },
+  {
+   "id": "kc209",
+   "topic": "environmental-injury",
+   "question": "What are the scores for a partial, semisolid clot and completely incoagulable liquid blood?",
+   "expected_file": "JTS-CPG-Snakebite_Envenomation_CPG_ID81_26_Apr_2026_v1.1.pdf",
+   "expected_phrase": "for a partial, semisolid clot that breaks apart and detaches",
+   "source_page": 114
+  },
+  {
+   "id": "kc212",
+   "topic": "trauma-care",
+   "question": "How many days can a bulky absorbent dressing stay in place?",
+   "expected_file": "JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf",
+   "expected_phrase": "bulky absorbent dressing that can stay in place for",
+   "source_page": 15
+  },
+  {
+   "id": "kc214",
+   "topic": "general-medicine",
+   "question": "What conditions is chamomile promoted for?",
+   "expected_file": "NIH-NCCIH-Chinese-Medicine-and-Herbs-at-a-Glance-2026.md",
+   "expected_phrase": "chamomile is promoted for the common cold, indigestion, anxiety, insomnia",
+   "source_page": 53
+  },
+  {
+   "id": "kc219",
+   "topic": "navigation",
+   "question": "What type of map is a Progression map?",
+   "expected_file": "NWCG-Basic-Land-Navigation-PMS-475-2016.pdf",
+   "expected_phrase": "shows how the incident has grown over the landscape",
+   "source_page": 19
+  },
+  {
+   "id": "kc225",
+   "topic": "electronics",
+   "question": "What is the voltage of a manganese dioxide-alkaline-zinc cell?",
+   "expected_file": "Navy-NEETS-Module-01-Matter-Energy-and-Direct-Current-NAVEDTRA-14173A.pdf",
+   "expected_phrase": "manganese dioxide-alkaline-zinc cell has a voltage of 1.5 volts",
+   "source_page": 96
+  },
+  {
+   "id": "kc229",
+   "topic": "electronics",
+   "question": "What percentage of the heat produced by 1 ampere of direct current is produced by 1 ampere of alternating current?",
+   "expected_file": "Navy-NEETS-Module-02-Alternating-Current-and-Transformers-NAVEDTRA-14174A.pdf",
+   "expected_phrase": "is only 70.7 percent of the heat",
+   "source_page": 33
+  },
+  {
+   "id": "kc232",
+   "topic": "electronics",
+   "question": "What type of fuseholder is used for cartridge fuses?",
+   "expected_file": "Navy-NEETS-Module-03-Circuit-Protection-Control-and-Measurement-NAVEDTRA-14175A.pdf",
+   "expected_phrase": "The clip-type fuseholder is used for cartridge fuses",
+   "source_page": 117
+  },
+  {
+   "id": "kc234",
+   "topic": "electronics",
+   "question": "What is the name of the arrangement where a switch makes a contact before breaking the old contact?",
+   "expected_file": "Navy-NEETS-Module-03-Circuit-Protection-Control-and-Measurement-NAVEDTRA-14175A.pdf",
+   "expected_phrase": "This arrangement is known as MAKE BEFORE BREAK",
+   "source_page": 159
+  },
+  {
+   "id": "kc237",
+   "topic": "electronics",
+   "question": "How is the area in circular mils of a round conductor obtained?",
+   "expected_file": "Navy-NEETS-Module-04-Conductors-Wiring-Soldering-and-Schematics-NAVEDTRA-14176A.pdf",
+   "expected_phrase": "is obtained by squaring the diameter, measured in mils",
+   "source_page": 13
+  },
+  {
+   "id": "kc242",
+   "topic": "radio-comms",
+   "question": "At all even numbered quarter-wavelength points from the short circuit, what is the impedance?",
+   "expected_file": "Navy-NEETS-Module-10-Wave-Propagation-Transmission-Lines-and-Antennas-NAVEDTRA-14182A.pdf",
+   "expected_phrase": "At all even numbered quarter-wavelength points from the short circuit",
+   "source_page": 186
+  },
+  {
+   "id": "kc246",
+   "topic": "radio-comms",
+   "question": "What is the disadvantage of automatic gain control that delayed automatic gain control overcomes?",
+   "expected_file": "Navy-NEETS-Module-17-Radio-Frequency-Communications-Principles-NAVEDTRA-14189A.pdf",
+   "expected_phrase": "The disadvantage of automatic gain control, attenuating even the weak signal",
+   "source_page": 70
+  },
+  {
+   "id": "kc249",
+   "topic": "food-production",
+   "question": "When is the nest box removed after birth?",
+   "expected_file": "PeaceCorps-Backyard-Rabbit-Production-R0041-2014.pdf",
+   "expected_phrase": "Remove the nest box 14 days after birth",
+   "source_page": 39
+  },
+  {
+   "id": "kc255",
+   "topic": "foraging",
+   "question": "What is the primary use of Arnica?",
+   "expected_file": "Special-Forest-Products-Pacific-Northwest-PNW-GTR-513.pdf",
+   "expected_phrase": "primary use is external, not recommended for internal use",
+   "source_page": 40
+  },
+  {
+   "id": "kc259",
+   "topic": "food-production",
+   "question": "What is the recommended acidity for white distilled and cider vinegars?",
+   "expected_file": "USDA-Complete-Guide-to-Home-Canning-2015.pdf",
+   "expected_phrase": "White distilled and cider vinegars of 5 percent acidity",
+   "source_page": 39
+  },
+  {
+   "id": "kc260",
+   "topic": "food-production",
+   "question": "What is the best way to safely thaw meat and poultry?",
+   "expected_file": "USDA-FSIS-Meat-Food-Safety-2026.md",
+   "expected_phrase": "safely thaw meat and poultry is in the refrigerator",
+   "source_page": 6
+  },
+  {
+   "id": "kc264",
+   "topic": "trauma-care",
+   "question": "What voice changes suggest the airway may be swelling?",
+   "expected_file": "WHO-ICRC-Basic-Emergency-Care-2018.pdf",
+   "expected_phrase": "may suggest that the airway is swelling and that it may obstruct",
+   "source_page": 56
+  },
+  {
+   "id": "kc265",
+   "topic": "general-medicine",
+   "question": "How many syringes should be ready for use if the uterine contents are likely to be copious during a molar pregnancy?",
+   "expected_file": "WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf",
+   "expected_phrase": "have three syringes ready for use",
+   "source_page": 407
+  },
+  {
+   "id": "kc266",
+   "topic": "general-medicine",
+   "question": "What is the definition of postpartum haemorrhage?",
+   "expected_file": "WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf",
+   "expected_phrase": "blood loss in excess of 500 mL within 24 hours after birth",
+   "source_page": 173
+  },
+  {
+   "id": "kc268",
+   "topic": "general-medicine",
+   "question": "When should the vacuum be released and the cup removed?",
+   "expected_file": "WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf",
+   "expected_phrase": "after delivery of the head, release the vacuum, remove the cup",
+   "source_page": 370
+  },
+  {
+   "id": "kc269",
+   "topic": "general-medicine",
+   "question": "Which group of antibiotics should be reserved for treatment of confirmed or suspected infections due to multi-drug-resistant organisms?",
+   "expected_file": "WHO-Model-List-Essential-Medicines-24th-2025.pdf",
+   "expected_phrase": "should be reserved for treatment of confirmed or suspected infections due to",
+   "source_page": 15
+  },
+  {
+   "id": "kt01",
+   "topic": "unanswerable",
+   "question": "What is the recommended tire pressure for a fully loaded half-ton pickup truck?",
+   "expected_file": null,
+   "expected_phrase": null
+  },
+  {
+   "id": "kt06",
+   "topic": "unanswerable",
+   "question": "How do I splint a dog's broken leg in the field?",
+   "expected_file": null,
+   "expected_phrase": null
+  },
+  {
+   "id": "kt07",
+   "topic": "unanswerable",
+   "question": "What torque should lug nuts be tightened to on a Toyota Tacoma?",
+   "expected_file": null,
+   "expected_phrase": null
+  },
+  {
+   "id": "kt08",
+   "topic": "unanswerable",
+   "question": "How far can a Baofeng UV-5R transmit on 5 watts with the stock antenna?",
+   "expected_file": null,
+   "expected_phrase": null
+  },
+  {
+   "id": "kt09",
+   "topic": "unanswerable",
+   "question": "How do I apply for unemployment benefits after a hurricane destroys my workplace?",
+   "expected_file": null,
+   "expected_phrase": null
+  },
+  {
+   "id": "kt12",
+   "topic": "unanswerable",
+   "question": "How many amp-hours does a Group 27 deep-cycle battery hold?",
+   "expected_file": null,
+   "expected_phrase": null
+  },
+  {
+   "id": "kt13",
+   "topic": "unanswerable",
+   "question": "What Zello channel do volunteer rescue boats use during a flood?",
+   "expected_file": null,
+   "expected_phrase": null
+  },
+  {
+   "id": "kt14",
+   "topic": "unanswerable",
+   "question": "How do I reset the password on a Starlink router?",
+   "expected_file": null,
+   "expected_phrase": null
+  }
+ ]
+}
