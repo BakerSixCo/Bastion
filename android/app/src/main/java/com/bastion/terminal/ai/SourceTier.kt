@@ -8,7 +8,7 @@ package com.bastion.terminal.ai
  * - [OFFICIAL]: government, military, public-health and standards bodies.
  * - [REFERENCE]: reputable but volunteer-edited or mixed collections; used only when no
  *   OWN/OFFICIAL passage covers the question.
- * - [HISTORIC]: documents kept for reading in the Library and excluded from AI answers.
+ * - [HISTORIC]: dated documents used as a fallback after [REFERENCE].
  * - [FORUM]: Q&A and discussion sites; never used for AI answers.
  * - [UNRATED]: a reference BASTION cannot classify; never used until it is added here.
  */
@@ -16,11 +16,12 @@ enum class SourceTier(val label: String, val usedForAnswers: Boolean) {
     OWN("your library", true),
     OFFICIAL("official", true),
     REFERENCE("reference", true),
-    HISTORIC("historic — not used for AI answers", usedForAnswers = false),
+    HISTORIC("historic — used only when no current source covers it", usedForAnswers = true),
     FORUM("forum — not used for AI answers", false),
     UNRATED("unrated — not used for AI answers", false);
 
     val isTruth: Boolean get() = this == OWN || this == OFFICIAL
+    val isFallback: Boolean get() = this == REFERENCE || this == HISTORIC
 
     companion object {
         // Matched against the ZIM file name ("wwwnc.cdc.gov_en_all_2024-11.zim"). First match wins.
@@ -70,7 +71,7 @@ object SourcePolicy {
 
     /** Two passages sharing this share of 5-word runs are the same text. */
     const val SAME_TEXT = 0.5
-    /** A trusted passage displaces reference ones only if it scores at least this share of the best. */
+    /** A trusted passage displaces fallbacks only if it scores at least this share of the best. */
     const val STRONG = 0.5
     private const val SHINGLE = 5
     /** Duplicates are looked for among this many best candidates (cost is quadratic). */
@@ -79,7 +80,7 @@ object SourcePolicy {
     /**
      * Indices of [items] (tier, label + text) to keep:
      *  1. if any OWN/OFFICIAL passage contains every subject term ([terms], stemmed prefixes),
-     *     REFERENCE passages are dropped: the official source answers, the wiki is not needed;
+     *     fallback passages are dropped;
      *  2. of passages with the same text, only the most trusted copy (then the best scored) stays.
      * [scores] order the duplicates; without them, list order is the rank.
      */
@@ -91,7 +92,7 @@ object SourcePolicy {
         val best = scores?.maxOrNull() ?: 0.0
         fun strong(i: Int) = scores == null || scores[i] >= STRONG * best
         val truthCovers = items.indices.any { items[it].first.isTruth && covers(it) && strong(it) }
-        val allowed = items.indices.filter { items[it].first.usedForAnswers && !(truthCovers && items[it].first == SourceTier.REFERENCE) }
+        val allowed = items.indices.filter { items[it].first.usedForAnswers && !(truthCovers && items[it].first.isFallback) }
         val order = allowed.sortedWith(compareBy<Int> { items[it].first.ordinal }.thenByDescending { scores?.get(it) ?: -it.toDouble() })
         val kept = LinkedHashMap<Int, Set<String>>()
         val keep = HashSet<Int>()
