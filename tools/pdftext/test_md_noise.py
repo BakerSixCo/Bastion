@@ -25,6 +25,11 @@ class MarkdownNoiseTests(unittest.TestCase):
         self.assertEqual(counts(text)["table_pipe"], 6)
         self.assertNotIn("table_pipe", counts(r"escaped \| literal"))
 
+    def test_converted_rows_without_a_markdown_rule(self):
+        text = "A | B | C\n\n1 | 2 | 3\n\n4 | 5 | 6\n\n\nOnly | an | isolated line"
+        doc, _ = audit_document(text, "example.md")
+        self.assertEqual(doc["body_table_pipe"], 6)
+
     def test_heading_markup_is_separate_from_fts4_body(self):
         text = "# **Guide**\r\n\r\n\U0001f41c body **bold**\r\n"
         doc, chunks = audit_document(text, "example.md")
