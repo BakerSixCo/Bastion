@@ -86,31 +86,38 @@ $blank->{answer} = [" \t\r"];
 $blank->{radio} = ['a1'];
 rejects($blank, qr/radio reference 'a1' must point to a non-blank text line/, 'blank referenced line');
 
+# One whole message per radio answer (owner decision 2026-11-28): 200 bytes is the hard limit, BASTION prefix
+# included; 120 bytes is the delivery target, above which the build notes it but still passes.
+like($log, qr/note: fake-radio: radio version is 163 bytes/, 'a version over 120 bytes gets a note');
+my $short = fixture('fake-short');
+$short->{title} = 'Moon';
+$short->{answer} = ['Stamp it.'];
+$short->{radio} = ['a1'];
+($exit, $log) = run_build($short);
+is($exit, 0, 'a short version passes') or diag($log);
+unlike($log, qr/note:/, 'a version within 120 bytes gets no note');
+
 my $boundary = fixture('fake-boundary');
 $boundary->{title} = "\x{e9}" x 93;
 $boundary->{answer} = ['X'];
 $boundary->{radio} = ['a1'];
 ($exit, $log) = run_build($boundary);
-is($exit, 0, 'a 200-byte single part fits with the BASTION prefix') or diag($log);
+is($exit, 0, 'a 200-byte message fits with the BASTION prefix') or diag($log);
+like($log, qr/note: fake-boundary: radio version is 200 bytes/, 'the 200-byte message is over the 120-byte target');
 $boundary->{title} .= 'z';
-($exit, $log) = run_build($boundary);
-is($exit, 0, 'a 187-byte unit fits the numbered BASTION prefix') or diag($log);
-$boundary->{title} .= 'z';
-rejects($boundary, qr/radio cannot fit without truncation: 202 UTF-8 bytes/, 'UTF-8 unit exceeds multipart capacity');
+rejects($boundary, qr/radio cannot fit without truncation: 201 UTF-8 bytes .*limit one 200-byte message/,
+    'one byte over a single message');
 
 my $parts = fixture('fake-parts');
 $parts->{title} = 'Pretend test';
-$parts->{answer} = [('x' x 171) x 5];
+$parts->{answer} = [('x' x 171) x 4];
 $parts->{radio} = [map { "a$_" } (1 .. 4)];
-($exit, $log) = run_build($parts);
-is($exit, 0, 'four full-length parts fit the limit') or diag($log);
-push @{ $parts->{radio} }, 'a5';
-rejects($parts, qr/radio cannot fit without truncation: 896 UTF-8 bytes/, 'answer needs a fifth part');
+rejects($parts, qr/radio cannot fit without truncation: 721 UTF-8 bytes/, 'a multi-part answer is not split');
 
 my $sentences = fixture('fake-sentences');
 $sentences->{answer} = [('x' x 120) . '.  ' . ('y' x 120) . '!'];
 $sentences->{radio} = ['a1'];
-($exit, $log) = run_build($sentences);
-is($exit, 0, 'long line fits intact when split at a sentence boundary') or diag($log);
+rejects($sentences, qr/radio cannot fit without truncation: 280 UTF-8 bytes/,
+    'a long line is not split across messages at a sentence boundary');
 
 done_testing();

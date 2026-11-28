@@ -157,7 +157,10 @@ JDK 25 — set `JAVA_HOME` to the installed Temurin 21
   question term, light spelling slack, one rare subject term) → otherwise a menu of up to
   3 card titles for the asker to send back, only when the best score ≥ `MIN_MENU_SCORE`
   → otherwise "Not covered by radio." Ask's `CardRouter` defaults are unchanged.
-  Up to 4 whole 200-byte messages; never truncated. Measured on
+  **One whole message per answer** (owner 2026-11-28, from the simulated multi-hop study
+  `meshsim-validate-1`/`meshsim-mitigate-1`: multi-part answers mostly arrive incomplete): 200 bytes
+  hard limit with the prefix, about 120 bytes target (`build.pl` notes anything over); never
+  truncated, never split. A NAV route is its own standalone message after the position. Measured on
   `tools/model-eval/radio-questions.json` (tuning) and the frozen
   `radio-questions-holdout.json` (never tune on it), with `RadioCardCodeEvalTest` on
   the JVM and `RadioCardEvalTest` on device: wrong card must stay 0 on both.

@@ -9,7 +9,7 @@ committed, start the next one (standing order). Each task branches from `origin/
 says otherwise.
 
 **ORDER NOW (Claude, 14:35), after `historic-fallback-1`:** `kit-trim-swap-1` (gets the 15:2 CPR checklist off the
-phone) → `device-db-export-1` (unblocks Lane B) → **`cap-fix-1`** → **`trap-answer-test-1`** → `zim-eval-14-1` →
+phone) → `device-db-export-1` (unblocks Lane B) → **`cap-fix-1`** → **`trap-answer-test-1`** → **`radio-one-message-1`** → `zim-eval-14-1` →
 `release-smoke-1` AI re-check → Section D. Do **not** stop between tasks.
 
 | # | Task | Spec |
@@ -20,6 +20,7 @@ phone) → `device-db-export-1` (unblocks Lane B) → **`cap-fix-1`** → **`tra
 | 3 → | **`historic-fallback-1`** (owner: "no coverage gaps"): `HISTORIC` becomes a fallback tier, not an exclusion. **Next after your current task**, before anything else | `historic-fallback-1.md` |
 | 3a | **`device-db-export-1`** (quick): export the emulator's library database for Lane B's exact-parity run | below |
 | 3b | **`kit-trim-swap-1`** (quick, missed in normalize-fix-1): put the trimmed HHS and CISA PDFs on the emulator | below |
+| 3b2 | **`radio-one-message-1`** (owner decision 2026-11-28): radio answers are one whole message | below |
 | 3c | **`zim-eval-14-1`**: `ZimRetrievalEvalTest` is 13/14; the gate is 14/14 | below |
 | 4 | `kit-coverage-1`: Claude's 111-case eval, tuning and holdout, each MISS classified | `kit-coverage-1.md` |
 | 5 | `release-smoke-1` AI-leg re-check (the emulator now has room for the model) | board, `release-smoke-1-report.md` |
@@ -97,3 +98,33 @@ through the **real** checked-answer path on the emulator (the existing `CheckedA
 question file containing only these traps). The pass condition is exactly `Grounding.NO_ANSWER` for every one. **Any
 shown answer is a wrong-answer bug:** report the trap, the shown answer, the cited passage and which check passed.
 **Do not change `ai/CheckedAnswer.kt` or `ai/QueryPlan.kt`**: Claude owns the fix.
+
+## `radio-one-message-1`: radio answers are one whole message (owner decision 2026-11-28)
+
+**Why.** Lane E's simulated study (`meshsim-validate-1`, `meshsim-mitigate-1`): over 3 to 4 links, 4 × 200-byte answers
+arrived complete only 1.6 to 21.9% of the time, and no multi-part plan reached 95%. The best plan was one message of
+about 120 bytes (86.3% mean). The owner approved: **a radio answer is one whole message**, 200 bytes hard limit
+(prefix included), about 120 bytes target. Claude has already changed `tools/knowledge/build.pl` (a card's `radio`
+version must fit one 200-byte message; over 120 bytes prints a non-fatal note) and its fixtures
+(`tools/knowledge/radio-test-fixtures/run.pl`, 33/33). No approved card ships yet, so nothing breaks.
+
+**Change (code only; no card text, no route math):**
+1. `mesh/MeshAutoResponder.kt`: `MAX_PARTS = 4` → `1` (card answers and the "Not available by radio" notice).
+   The existing fallback stays: a version that does not fit becomes the fixed notice, never truncated.
+2. **Byte parity with `build.pl`.** Add a JVM test that a card whose radio version is exactly 200 bytes by
+   `build.pl`'s count (title `"é" × 93`, one line `"X"`, i.e. `BASTION: ` + title + ` 1. X`) is sent as one message
+   unchanged, and that one byte more sends the notice instead. If the phone counts differently from `build.pl`
+   (newline vs space joins, sentence splitting), report it and make the **phone** match `build.pl`.
+3. **NAV (Claude's decision).** The position reply is already one standalone message; keep it. The walking route
+   that follows becomes **one** standalone message too: in `MeshBridge.splitForNavigation`, `maxParts` 3 → 1, so it
+   holds the summary plus as many **whole** legs as fit, then the existing "+N more legs, too long for radio." notice.
+   Each message stands alone, so losing one never leaves a half-route. Do not change how legs are computed
+   (`nav/`, `map/`). Update `MeshBridgeTest`'s `splitForNavigation` cases to the one-message rule.
+4. Grep the app and its help text for wording that promises several radio messages ("up to 4", "parts") and
+   correct it.
+
+**Measure (label "tested on emulator" / "JVM"):** `:app:testDebugUnitTest` (all of `mesh/`), `RadioCardCodeEvalTest`
+on the JVM and `RadioCardEvalTest` on the device: **wrong card must stay 0 on both**, and report how many answers now
+become the "Not available by radio" notice. Simulated radio, if the meshsim nodes are up: one `?` question and one
+`@` question with a route; report bytes per message. Commit on `chatgpt/radio-one-message-1` with the report; do not
+merge.
