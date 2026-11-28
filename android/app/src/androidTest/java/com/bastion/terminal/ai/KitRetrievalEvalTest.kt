@@ -30,8 +30,12 @@ class KitRetrievalEvalTest {
     fun measureKitRetrieval() = runBlocking<Unit> {
         val context = InstrumentationRegistry.getInstrumentation().targetContext
         val media = context.externalMediaDirs.filterNotNull()
-        val questions = media.map { File(it, "kit-questions.json") }.firstOrNull { it.isFile }
-        checkNotNull(questions) { "Place kit-questions.json in BASTION's app media folder." }
+        val filename = InstrumentationRegistry.getArguments().getString("questions") ?: DEFAULT_QUESTIONS
+        require(filename.endsWith(".json") && File(filename).name == filename && '\\' !in filename) {
+            "questions must be a JSON filename in BASTION's app media folder."
+        }
+        val questions = media.map { File(it, filename) }.firstOrNull { it.isFile }
+        checkNotNull(questions) { "Place $filename in BASTION's app media folder." }
         val cases = readCases(questions)
         val store = LibraryStore.get(context)
         val docs = store.listDocs().associateBy(DocMeta::id)
@@ -91,10 +95,12 @@ class KitRetrievalEvalTest {
             Case(id, topic, question, source, phrase)
         }
         require(cases.map(Case::id).distinct().size == cases.size) { "Duplicate question IDs" }
-        val counts = cases.groupingBy(Case::topic).eachCount()
-        require(counts.keys == TOPICS + "unanswerable") { "Unexpected or missing kit topics" }
-        require(counts["unanswerable"] == 8) { "Expected eight unanswerable questions" }
-        require(TOPICS.all { counts.getOrDefault(it, 0) >= 4 }) { "Expected at least four questions in every kit topic" }
+        if (file.name == DEFAULT_QUESTIONS) {
+            val counts = cases.groupingBy(Case::topic).eachCount()
+            require(counts.keys == TOPICS + "unanswerable") { "Unexpected or missing kit topics" }
+            require(counts["unanswerable"] == 8) { "Expected eight unanswerable questions" }
+            require(TOPICS.all { counts.getOrDefault(it, 0) >= 4 }) { "Expected at least four questions in every kit topic" }
+        }
         return cases
     }
 
@@ -156,6 +162,7 @@ class KitRetrievalEvalTest {
     private fun normalize(text: String): String = text.replace(WHITESPACE, " ").trim()
 
     private companion object {
+        const val DEFAULT_QUESTIONS = "kit-questions.json"
         const val TAG = "KitRetrievalEval"
         const val DB_NAME = "bastion.db"
         val WHITESPACE = Regex("[\\s\\u00a0]+")
