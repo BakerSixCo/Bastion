@@ -1,5 +1,7 @@
 # Retrieval traps in the full kit mirror
 
+**No further Lane B task is runnable as of origin `d644642`.** `device-db-parity-1` awaits Lane A's export. The `tools/kit/out/device-db/` directory was absent. `enrichment-zim-notes-1` awaits the completed Appropedia notes. Its JSONL grew from 1,457,155 to 1,462,192 bytes during the two dependency checks, and its producer flushes each article as it is written.
+
 ## Method and scope
 
 **Tested on PC.** This audit used the full 143-document, 71,476-chunk PdfBox index from the mirror-2 report and the same four live ZIMs. It used the baseline 5,000 candidate cap, 700-unit chunk target, and source policy before optional historic filtering. The inputs were the eight `kit-questions.json` traps, eight `kit-coverage-v1.json` tuning traps, and all 22 `questions-v2.json` rows labeled absent. The frozen holdout was neither read nor used.
