@@ -15,6 +15,9 @@ committed, start the next one (standing order). Branch each from the previous on
 | 3 | `pair-splice-risk-1` | below |
 | 4 | `import-reject-audit-1` | below |
 | 5 | `md-noise-audit-1` | below |
+| 6 | **`stream-order-override-1`** (priority: wrong-dose pairings) | below |
+| 7 | `normalize-fix-2-prototype` | below |
+| 8 | `big-pdf-import-1` | below |
 
 ---
 
@@ -60,3 +63,31 @@ in the chunks the phone would build: `**bold**` markers, link URLs, table pipes,
 source headers. Find any that split words, inflate chunks or bury content. Port the chunker from
 `tools/retrieval-mirror/` (Lane B's tool; copy, don't edit it). **Done when:** a per-file noise table and the top
 three concrete fixes, with evidence, are committed.
+
+## 6. `stream-order-override-1`: stop column splices pairing doses with the wrong drug
+
+`pair-splice-risk-1` found real wrong associations on the phone: etomidate's **0.3 mg/kg** beside
+**Succinylcholine** (JTS Airway p28), **Hydromorphone 0.5–2 mg** under **Mannitol** (JTS TBI p20), and spliced
+cure temperatures in the USDA beef bulletin. `column-order-1` recommends keeping `sortByPosition = true` by default
+with a **per-document** stream-order override. Build the evidence for that list. For every kit PDF (start with the
+JTS CPGs, TCCC, WHO BEC and the dose-bearing manuals), compare positional against stream order page by page:
+splices, word coverage, anchors in all three eval sets, and whether tables, footers and chart labels stay with their
+values. Output a proposed `override.json` (filename → `stream`), with every listed document justified and every
+excluded one explained. **No app code**: Claude decides, and Lane A wires the list in.
+
+## 7. `normalize-fix-2-prototype`: make the glued-token fix ready to transcribe
+
+Implement your `glued-tokens-1` mapping in the Python port of `normalizePdf` (`tools/pdftext/`). Regenerate a
+comparison cache and measure: words made findable per document (FTS4 prefix test), every eval anchor still matching,
+no words wrongly joined (sample-check 200 changed sites by hand), and digits and number ranges untouched. Write the
+final **Kotlin-ready** spec: exact regexes in the order to apply them, plus a test-vector file
+(`tools/pdftext/normalize2-vectors.json`, input → expected) that Lane A can paste into a JVM test. **Done when:** the
+report and the vectors are committed.
+
+## 8. `big-pdf-import-1`: one huge PDF stalls the phone's importer
+
+In `kit-3-measure`, the 2,780-page *Constitution Annotated* held the startup importer for over half an hour, delaying
+every other file. Measure host-side PdfBox time per page for each kit PDF, rank the documents that would block the
+importer, and read how `LibraryStore` imports (`LibraryStore.kt:295-376`) to say whether one file blocks all others,
+whether progress or cancellation exists, and what a fix would look like. Also give each giant document's field value
+per megabyte, for the owner's kit decision. Evidence only.

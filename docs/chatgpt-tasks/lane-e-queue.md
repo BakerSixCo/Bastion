@@ -11,6 +11,8 @@ one (standing order). Branch each from the previous one so `tools/meshsim-eval/`
 |---|---|---|
 | 1 | `meshsim-eval-1`: P(an asker gets an incomplete multi-part answer) by hops and load | `meshsim-eval-1.md` |
 | 2 | `meshsim-load-1`: BASTION's cost to the mesh, and the asker's wait | `meshsim-load-1.md` |
+| 2a | **`meshsim-validate-1`** (before anything else uses the incomplete-answer number) | below |
+| 2b | **`meshsim-mitigate-1`** | below |
 | 3 | `payload-limit-1` | below |
 | 4 | `base-relay-1` | below |
 | 5 | `sensor-traffic-1` | below |
@@ -41,3 +43,19 @@ Simulate sensor alerts (short, bursty, occasionally many at once) sharing airtim
 chat. Measure alert delivery latency and loss during an answer burst, and answer completeness during an alert burst.
 Find the load where either degrades. **Done when:** the report gives the safe envelope (sensor count and alert rate)
 and whether alerts need priority. It is future-planning evidence only.
+
+## 2a. `meshsim-validate-1`: is "LongFast multi-hop answers almost never arrive whole" real?
+
+`meshsim-eval-1` reports **66.5–94.0%** incomplete and **at most 1.0%** complete answers on LongFast across 3–4 links
+(4 × 200 B, 4 s gap). If true, it changes the radio design, so check it first. Compare the simulator's airtime for a
+200-byte LongFast packet, its rebroadcast delay and contention model, its collision and capture rules and its
+duty-cycle handling with Meshtastic's firmware behavior as encoded in the clone (cite file and line). Run a
+sensitivity sweep on each assumption. Check that single-part delivery on the same paths is plausible. **Done when:** a
+report says whether the headline holds, which assumption drives it, and with what confidence.
+
+## 2b. `meshsim-mitigate-1`: what radio settings would make answers arrive whole?
+
+If the headline holds, find responder settings that bring P(complete) to **≥ 95%** on LongFast at 3–4 links and the
+load levels you tested. Candidates: part gap from 8 to 60 s, waiting for the rebroadcast echo before sending the next
+part, at most 1–2 parts, and single-message radio versions of cards. Report airtime and asker wait for each. **Evidence
+only:** the constants are app code, and the radio card text is owner-approved content.

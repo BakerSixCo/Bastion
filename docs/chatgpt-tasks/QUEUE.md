@@ -144,6 +144,28 @@ Deeper backlog, staged from the same survey (Claude writes the full spec when on
 
 ## Not for ChatGPT (Claude / Fable / owner)
 
+**Claude decision 2026-11-28: the historic list is CONFIRMED as all 13 manifest-flagged documents.** Lane B's
+`historic-exposure-1` (143 docs, 282 evaluated rows) found that excluding them loses **3** kit filename-and-phrase
+hits and **1** questions-v2 cue hit, gains none, and removes the selected NEETS **5:1** CPR passage. That cost is
+acceptable. `historic-enforce-1` merges with this list after Claude's code review.
+
+**Owner decision pending (Claude recommends YES): also keep the SOF Medical Handbook (2001) out of AI answers.** It
+is owner-gated (not in the manifest, so historic enforcement cannot reach it) but on the phone and searchable. Lane D
+found its plain-lidocaine ceiling of **50 cc of 1% = 500 mg**, against WHO's **4 mg/kg (240 mg at 60 kg)**. Lane D's
+`gated-docs-safety-1` audits all 8 gated documents.
+
+**Key findings 2026-11-28 (Claude-reviewed):**
+- **On the phone, kit search finds the right document for only 5/44 questions** (`kit-3-measure`; unchanged by
+  `normalize-fix-1`). The PC mirror gets 23/44 but matches the device's top-3 on only 9.6%. Suspects: the unordered
+  5,000-candidate cap (common words like "license" fill it with hunting-regulation chunks) and bundle PDFs extracted
+  from ZIMs crowding the top-5. Next: `device-db-export-1` (A), then `device-db-parity-1` (B), then `cap-fix-1`.
+- **Simulated radio:** 4 × 200 B parts at a 4 s gap left **66.5–94.0%** of LongFast asks with an *incomplete* answer
+  over 3–4 links. This is not used for any decision until `meshsim-validate-1` checks it.
+- `ZimRetrievalEvalTest` is **13/14** (the gate is 14/14): `zim-eval-14-1` is investigating.
+- **No card or flow is owner-approved**, so the phone ships none: the radio responder can only say "Not covered".
+- Column splices pair doses with the wrong drug (`pair-splice-risk-1`: JTS Airway p28, JTS TBI p20): the fix is
+  Lane C `stream-order-override-1`, then Lane A.
+
 **Owner APPROVED 2026-11-28: measure, then enforce `historic` on the phone.** Lane B `historic-exposure-1` measures, Lane A `historic-enforce-1` builds, and Claude confirms the final list before merge. **HHS Ship's Medicine Chest: TRIMMED 2026-11-28 (owner-approved).** `kit.py trim` dropped PDF pp. 264–267 (App. C-8–C-11, the 15:2 CPR competency checklist). The output is 406 pages, every kept page identical, in `tools/kit/out/`. **Kit rule: an entry with a `trim` plan ships its trimmed PDF to the phone, never the original.** Session 1 swaps it on the emulator in `normalize-fix-1`. All trims (HHS + both CISA) now live in Claude's `tools/kit/out/`. The manifest's `historic` flag
 means "not used for safety steps", but nothing under `android/` reads it, so dated guides are searched and citable
 like current ones. Lane D (`safety-values-audit-1`, Claude-reviewed) found the hazards this lets through: CPR **5:1**
