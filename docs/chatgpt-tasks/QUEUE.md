@@ -15,13 +15,17 @@ The limit is the machine, not the number of sessions: 31.6 GB RAM with ~0.5 GB a
 (~10 GB), the NPU job and the emulator (~3.3 GB) run, and there is **one** emulator. A second emulator or a second
 Gradle build would make every worker slower, so the two sessions split by resource, not by topic:
 
-| Lane | Session / worktree | Allowed | Order |
+**STANDING ORDER for every session: when your task is committed, start the next task in your lane's queue
+immediately. Do not wait to be asked.** Read the task file first. If your queue is empty, say so in your report and
+Claude adds more.
+
+| Lane | Session / worktree | Allowed | Queue (✅ done, then in order) |
 |---|---|---|---|
-| **A** | Session 1, `Bastion-chatgpt` | the **only** lane that runs Gradle, `adb` or the emulator | `kit-3-measure` → `kit-coverage-1` → `release-smoke-1` AI re-check → Section D Tier-1 |
-| **B** | Session 2, `Bastion-chatgpt2` | PC-light: Python, docs, analysis. **Never** Gradle, `adb` or the emulator | `retrieval-mirror-1` |
-| **C** | Session 3, `Bastion-chatgpt3` | PC-light; one JVM at a time, `-Xmx1g`, plain `javac`/`java` (no Gradle) | `pdftext-parity-1` |
-| **D** | Session 4, `Bastion-chatgpt4` | PC-light: Python only | `safety-values-audit-1` |
-| **E** | Session 5, `Bastion-chatgpt5` | PC-light: Python only | `meshsim-eval-1` (Meshtasticator download owner-approved 2026-11-28) |
+| **A** | Session 1, `Bastion-chatgpt` | the **only** lane that runs Gradle, `adb` or the emulator | `kit-3-measure` (report pending) → **`normalize-fix-1`** (canning search defect, priority) → `kit-coverage-1` → `release-smoke-1` AI re-check → Section D Tier-1 |
+| **B** | Session 2, `Bastion-chatgpt2` | PC-light: Python, docs, analysis. **Never** Gradle, `adb` or the emulator | ✅ `retrieval-mirror-1` → **`retrieval-mirror-2`** → `retrieval-screen-1` |
+| **C** | Session 3, `Bastion-chatgpt3` | PC-light; one JVM at a time, `-Xmx1g`, plain `javac`/`java` (no Gradle) | ✅ `pdftext-parity-1` → **`column-order-1`** |
+| **D** | Session 4, `Bastion-chatgpt4` | PC-light: Python only | `safety-values-audit-1` → `safety-card-crosscheck-1` |
+| **E** | Session 5, `Bastion-chatgpt5` | PC-light: Python only | `meshsim-eval-1` (Meshtasticator download owner-approved 2026-11-28) → `meshsim-load-1` |
 
 A session takes tasks only from its own lane; Claude moves tasks between lanes and reviews every branch. Lanes B–E
 never touch `android/` code and never write each other's folders (`tools/retrieval-mirror/`, `tools/pdftext/`,
