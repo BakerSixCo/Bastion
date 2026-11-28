@@ -10,9 +10,9 @@ The host audit measured **8,413 chunks across 27 kit Markdown and text files**. 
 
 ## Measured markup
 
-Body metrics include 4,262 `**` markers, 573 Markdown links, six autolinks, 772 HTTP(S) URLs, 7,182 table pipes, 90 HTML comments, tags or entities, and 132 source-header lines. The 6,753 raw ATX opener markers contributed zero occurrences to body text. The chunker isolates those headings and stores the heading path separately. Seven chunks inherit heading metadata that has a detected markup feature.
+Body metrics include 4,262 `**` markers, 573 Markdown links, six autolinks, 772 HTTP(S) URLs, 7,216 table pipes, 90 HTML comments, tags or entities, and 132 source-header lines. The 6,753 raw ATX opener markers contributed zero occurrences to body text. The chunker isolates those headings and stores the heading path separately. Seven chunks inherit heading metadata that has a detected markup feature.
 
-The measured spans cover 96,403 of 2,597,823 indexed UTF-16 units (3.71%) and overlap 9,269 of 407,441 estimated FTS4 tokens (2.27%) across 1,464 chunks. Markup categories can overlap. The union metrics count each affected unit or token once. Some source lines contain useful words. The overlap totals describe exposure to markup.
+The measured spans cover 96,437 of 2,597,823 indexed UTF-16 units (3.71%) and overlap 9,269 of 407,441 estimated FTS4 tokens (2.27%) across 1,467 chunks. Markup categories can overlap. The union metrics count each affected unit or token once. Some source lines contain useful words. The overlap totals describe exposure to markup.
 
 ASCII pipes, heading marks, and emphasis marks serve as token boundaries in host FTS4. A direct letter–`**`–letter scan found zero cases. A separate scan of raw boundaries between emitted chunks found zero adjacent alphanumeric cuts. The table example demonstrates a broken association between cells, and URL paths and HTML comments contribute literal searchable terms. The reference Meshtastic guide was included in aggregate measurements.
 
@@ -20,9 +20,9 @@ ASCII pipes, heading marks, and emphasis marks serve as token boundaries in host
 
 `tools/pdftext/md_chunker.py` copies Lane B's host Chunker implementation from `6ef3860`, `tools/retrieval-mirror/build_index.py`. The copied routine preserves Kotlin UTF-16 offsets. Its wrapper follows the mirror's SQLite body projection. It processes the original UTF-8 bytes of each plain-text source, preserving line endings. `Retrieval.kt:18–127` supplies the splitter behavior. `LibraryStore.kt:126–140` indexes the trimmed body and stores the heading separately.
 
-`md_noise.py` uses lexical rules for known markup, table-row markers and labeled provenance. HTML includes complete comments as single features even when an individual comment spans multiple chunks. The affected-chunk TSV includes trimmed UTF-16 offsets. Its classifications are lexical estimates. SQLite 3.49.1 was used directly for the three controlled projections above.
+`md_noise.py` uses lexical rules for known markup, table-row markers and labeled provenance. HTML includes complete comments as single features even when an individual comment spans multiple chunks. The affected-chunk TSV includes trimmed UTF-16 offsets. Its classifications are lexical estimates. The table rule also recognizes repeated converter rows with equal counts of whitespace-delimited pipes. A native SQLite fts4aux count independently confirmed all 407,441 body tokens. SQLite 3.49.1 was used directly for the three controlled projections above.
 
-Eight host tests passed. The complete kit scan and targeted before/after FTS4 queries were run locally. App compilation, launch, device retrieval, and ranking changes are untested.
+Nine host tests passed. The complete kit scan and targeted before/after FTS4 queries were run locally. App compilation, launch, device retrieval, and ranking changes are untested.
 
 ```powershell
 $kit = 'C:\Users\ccie5\StudioProjects\Bastion\tools\kit'
@@ -46,7 +46,7 @@ The feature counts are indexed body occurrences, except the ATX column which giv
 | FCC-47-CFR-Part-95-Personal-Radio-Services-2026.md | 218 | 10 | 798 | 88 | 0 | 0 | 0 | 4 | 270 | 179/0 | 0 | 1 |
 | NWS-NOAA-Weather-Radio-SAME-Codes-2026.md | 136 | 6 | 754 | 78 | 10 | 0 | 0 | 4 | 252 | 64/0 | 0 | 1 |
 | USCG-NAVCEN-Marine-VHF-Channels-2026.md | 28 | 8 | 554 | 35 | 0 | 0 | 0 | 3 | 345 | 18/0 | 0 | 1 |
-| FDA-Insulin-Storage-Switching-Emergency.md | 26 | 2 | 482 | 64 | 0 | 0 | 0 | 1 | 0 | 18/0 | 2 | 4 |
+| FDA-Insulin-Storage-Switching-Emergency.md | 26 | 4 | 498 | 64 | 0 | 0 | 0 | 1 | 16 | 18/0 | 2 | 4 |
 | FCC-Personal-Radio-Services-Channels-2026.md | 35 | 4 | 470 | 20 | 0 | 0 | 0 | 1 | 302 | 21/0 | 0 | 1 |
 | HHS-CHEMM-START-Triage-2026.md | 7 | 2 | 459 | 58 | 0 | 0 | 0 | 1 | 0 | 5/0 | 2 | 4 |
 | HHS-CHEMM-SALT-Triage-2026.md | 25 | 2 | 458 | 58 | 0 | 0 | 0 | 1 | 0 | 21/0 | 2 | 4 |
@@ -62,5 +62,5 @@ The feature counts are indexed body occurrences, except the ATX column which giv
 | NARA-Declaration-of-Independence-1776.md | 15 | 2 | 301 | 34 | 0 | 0 | 0 | 1 | 0 | 1/0 | 2 | 4 |
 | NARA-US-Constitution-Amendments-11-27.md | 57 | 2 | 295 | 35 | 0 | 0 | 0 | 1 | 0 | 51/0 | 2 | 4 |
 | FCC-Consumer-Guide-Personal-Radio-Services.md | 9 | 3 | 251 | 40 | 0 | 0 | 0 | 4 | 0 | 9/0 | 0 | 1 |
-| EPA-Emergency-Disinfection-of-Drinking-Water-2026.md | 12 | 1 | 190 | 28 | 0 | 0 | 0 | 1 | 0 | 6/0 | 0 | 1 |
+| EPA-Emergency-Disinfection-of-Drinking-Water-2026.md | 12 | 2 | 208 | 28 | 0 | 0 | 0 | 1 | 18 | 6/0 | 0 | 1 |
 | USDA-FB2265-Pork-Slaughtering-Cutting-Preserving-Cooking-on-the-Farm-1981.txt | 132 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0/0 | 0 | 0 |
