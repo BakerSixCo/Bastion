@@ -10,9 +10,13 @@ one finishes there is always another that is not blocked. Keep this list deep (o
 always be going and we should keep ChatGPT queue full at all times... make it a heavy-lifting workhorse").
 
 **>>> CURRENT HEAD (updated 2026-11-28):**
-- **Emulator storage FIXED** (Claude freed the emulator 2026-11-28: dropped the 2 FORUM-tier Stack Exchange ZIMs
-  + the maps folder — none searched for answers or used by any eval, all re-pushable from PC; **0.9 GB → 1.59 GB
-  free**, clearing kit-3's 1.2 GB floor). WikiMed + the searched reference/official ZIMs were kept.
+- **Emulator storage FIXED** (Claude, 2026-11-28): **0.9 GB → 2.91 GB free**. kit-3 pushes 129 files / 528 MB,
+  leaving ~2.28 GB after index writes — clears the 1.2 GB floor and the AI leg's ~1.04 GB litertlm cache.
+  **The emulator is now an eval-lean library:** ZIMs kept = WikiMed (`ZimRetrievalEvalTest`) + the 3 OFFICIAL ZIMs
+  (cdc, nhs, fas). Removed (all re-pushable from the PC): the 2 FORUM Stack Exchange ZIMs (never searched), the 2
+  REFERENCE ZIMs `appropedia` + `zimgit-post-disaster` (from `tools/kit/`), and `maps/` (19 `.bmap` packs on PC in
+  `tools/maps/`). **Before running `CheckedAnswerEvalTest` / questions-v2, re-push appropedia + post-disaster** (it
+  draws on REFERENCE ZIMs); before map work, re-push the packs.
 - **`kit-3` MEASUREMENT is the top pick** — the corpus (`kit-questions.json`) + `KitRetrievalEvalTest` harness are
   merged; the on-emulator run was blocked by storage and is **now unblocked**. Re-run it: build, `adb install -r`
   + `am instrument` the merged `KitRetrievalEvalTest` (+ keep `RetrievalEvalTest` 13/13, `ZimRetrievalEvalTest`
