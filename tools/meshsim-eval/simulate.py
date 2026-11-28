@@ -120,7 +120,7 @@ def load_simulator(path, *, builder=False):
     return make_engine(builder=builder)
 
 
-def make_engine(*, builder=False):
+def make_engine(*, builder=False, topology_factory=None):
     from lib import discrete_event_sim as upstream, phy
     from lib.config import Config
     from lib.mac import get_retransmission_msec
@@ -146,6 +146,11 @@ def make_engine(*, builder=False):
         # Native CAD compares an integer [0, 9] with <=; zero still adds random deferrals.
         conf.INTERFERENCE_LEVEL = -0.1
 
+        if topology_factory is not None:
+            # The native cache symmetrizes loss. Unequal heights need directional PHY.
+            conf.ENABLE_CONNECTIVITY_MAP = False
+            return conf, topology_factory(conf, nodes, hops, limit)
+
         configs = []
         for node_id in range(nodes):
             layer = node_id % (hops + 1)
@@ -165,18 +170,31 @@ def make_engine(*, builder=False):
             if key not in connectivity:
                 super().initialize_connectivity_map()
                 matrix = self.mutated_state.baseline_pathloss_matrix
-                decode = {
-                    tx: {rx for rx, loss in enumerate(row) if loss is not None
-                         and self.conf.PTX - loss >= self.conf.current_preset["sensitivity"]}
-                    for tx, row in enumerate(matrix)
-                }
-                if shortest_path(decode, 0, self.responder_id) != self.responder_id:
-                    raise ValueError(f"Topology does not realize the requested link count: {key}")
+                sensitivity = self.conf.current_preset["sensitivity"]
+                if topology_factory is None:
+                    decode = {
+                        tx: {rx for rx, loss in enumerate(row)
+                             if loss is not None and self.conf.PTX - loss >= sensitivity}
+                        for tx, row in enumerate(matrix)
+                    }
+                else:
+                    decode = {
+                        tx.node_id: {
+                            rx.node_id for rx in self.node_configs
+                            if tx.role != MESHTASTIC_ROLE.CLIENT_MUTE and rx.node_id != tx.node_id
+                            and tx.compute_rssi_and_pathloss_to(rx, self.conf)[0] >= sensitivity
+                        }
+                        for tx in self.node_configs
+                    }
+                outbound = shortest_path(decode, 0, self.responder_id)
+                inbound = shortest_path(decode, self.responder_id, 0)
+                if None in (outbound, inbound) or (topology_factory is None and outbound != self.responder_id):
+                    raise ValueError(f"Topology does not realize the requested path: {key}")
                 connectivity[key] = (self.mutated_state.connectivity_map.copy(), matrix,
                                      self.data_tracking.totalPairs, self.data_tracking.totalLinks,
-                                     self.data_tracking.noLinks)
-            graph, matrix, pairs, links, missing = connectivity[key]
-            # Static scenario: no process writes these topology structures after initialization.
+                                     self.data_tracking.noLinks, outbound, inbound)
+            graph, matrix, pairs, links, missing, self.query_path_links, self.answer_path_links = connectivity[key]
+            self.path_links = max(self.query_path_links, self.answer_path_links)
             self.mutated_state.connectivity_map.update(graph)
             self.mutated_state.baseline_pathloss_matrix[:] = matrix
             self.data_tracking.totalPairs = pairs
@@ -211,6 +229,8 @@ def make_engine(*, builder=False):
 
         def generate_message(self):
             if self.trial.chat_period_ms is None or self.nodeid in (0, self.trial.responder_id):
+                return
+            if topology_factory is not None and self.is_router:
                 return
             while True:
                 yield self.env.timeout(self.nodeRng.expovariate(1 / self.trial.chat_period_ms))
