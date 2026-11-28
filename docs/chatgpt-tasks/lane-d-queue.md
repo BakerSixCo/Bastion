@@ -14,6 +14,10 @@ previous one so `tools/safety-audit/` carries forward.
 | 2 | `historic-content-1` | below |
 | 3 | `dosing-audit-1` | below |
 | 4 | `historic-only-topics-1` | below |
+| 5 | **`gated-docs-safety-1`** (priority: SOF lidocaine) | below |
+| 6 | `zim-safety-values-1` | below |
+| 7 | `dosing-audit-2` | below |
+| 8 | `historic-content-2` | below |
 
 ---
 
@@ -48,3 +52,34 @@ the **only** kit coverage is a historic or pre-2010 document (for example, butch
 bulletins). For each, state what the old text says, why it might be outdated, and what kind of current
 government source would replace it (no downloads; describe it only). **Done when:** the list is committed. It feeds
 the kit gap audit and the owner's sourcing decisions.
+
+## 5. `gated-docs-safety-1`: the 8 owner-gated documents are on the phone and unaudited for staleness
+
+The 8 owner-gated files (Army Survival 2018, ATP 6-02.53, TC 21-3, Ranger Handbook, USAMRIID 2025, **SOF Medical
+Handbook 2001**, Idaho Upland Game, NOAA weather-radio list) are **not in the manifest**, so `historic` enforcement
+cannot reach them, yet they are on the phone and searchable. Your `dosing-audit-1` found the SOF handbook's plain
+lidocaine ceiling (**50 cc of 1% = 500 mg**) above the WHO figure (**4 mg/kg; 240 mg at 60 kg**). For each gated
+document, run your quantity, dosing and first-aid comparators against the newest kit sources. Report contradicted
+statements worst first, and for each document a recommendation as **evidence**: keep, exclude from AI answers, or trim
+pages. The owner decides.
+
+## 6. `zim-safety-values-1`: the reference ZIMs say life-safety numbers too
+
+The phone also answers from ZIMs: WikiMed (REFERENCE) and the CDC travellers' health, NHS medicines and FAS military
+medicine archives (OFFICIAL). Read them in place with libzim (`C:\Users\owner\StudioProjects\Bastion\tools\.venv-npu\Scripts\python.exe`;
+the ZIMs are in `C:\Users\owner\StudioProjects\Bastion\tools\kit\`). Run your 42-quantity comparator over the
+articles that match each quantity, and flag ZIM statements that contradict the newest kit source under matched
+conditions. Verbatim quotes with the article path.
+
+## 7. `dosing-audit-2`: pediatric doses and unit traps
+
+`dosing-audit-1` ranked adult findings. Now cover every **pediatric** dose (mg/kg, per-age bands, maxima) and every
+**unit trap**: mcg vs mg, mL without a concentration, ratio strengths (1:1000, 1:10,000), and drops vs mL. Compare
+across sources under matched conditions, and list every pediatric dose with no weight basis or maximum. Worst first.
+
+## 8. `historic-content-2`: resolve the 1,215 unresolved readings
+
+`historic-content-1` left **1,215** historic readings unresolved (no confident pairing with a newer source). Improve
+the pairing (topic clustering, the subject and condition extraction from your comparator, unit-aware matching), then
+classify as many as possible as contradicted, superseded wording or no newer source. Target fewer than 300 unresolved,
+with precision checked on a random sample of 50. Contradicted items first.

@@ -14,6 +14,7 @@ carries forward.
 | 1 | `retrieval-mirror-2`: parity on phone-faithful text, plus the 5,000-candidate cap study | `retrieval-mirror-2.md` |
 | 2 | **`historic-exposure-1`**: moved up 2026-11-28; the owner approved measure-then-enforce, and Lane A builds the enforcement next | below |
 | 3 | `retrieval-screen-1`: rank fixes (cap, U+FFFD, GPU page notes, chunk size) on the tuning set | `retrieval-screen-1.md` |
+| 3b | **`device-db-parity-1`** (after Lane A's `device-db-export-1`): run the mirror's logic on the phone's own database | below |
 | 4 | `zim-mirror-parity-1` | below |
 | 5 | `retrieval-traps-1` | below |
 | 6 | `enrichment-zim-notes-1` (needs the GPU's Appropedia notes, about 12 h) | below |
@@ -57,3 +58,13 @@ each article's summary and terms to its ZIM search text in the mirror. Measure o
 questions in `questions-v2.json` (micro-hydro, solar, water, stoves) and check the 13/13 fixture holds. Note:
 Appropedia is not on the emulator right now (eval-lean); the mirror reads it from `tools\kit\` directly. **Done when:**
 a delta table and a keep-or-drop recommendation are committed.
+
+## 3b. `device-db-parity-1`: logic parity on the phone's exact data
+
+Lane A exports the emulator's library database to `C:\Users\owner\StudioProjects\Bastion\tools\kit\out\device-db\`.
+Point the mirror's retrieval at **that** database: same chunks, same doc ids, same row order, bundle PDFs included.
+Re-run `kit-questions.json` against the device's logged top-3 (Lane A's `kit-3-measure` and `normalize-fix-1` logs).
+Library-side parity should now be near-exact, so any remaining difference is logic or ZIM (libzim vs libkiwix):
+classify it. Then answer the key question: **on the device's own row order, how many of the 39 kit misses are caused
+by the unordered 5,000-row cap** (the expected chunk never reaches BM25), how many by bundle PDFs crowding the top-5,
+and how many by ranking? This decides `cap-fix-1`.
