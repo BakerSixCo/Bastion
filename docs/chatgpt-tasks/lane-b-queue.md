@@ -8,6 +8,8 @@ math. **Never look at or tune on `tools/model-eval/kit-coverage-v1-holdout.json`
 committed, start the next one (standing order). Branch each task from the previous task's branch so your mirror
 carries forward.
 
+**ORDER NOW (Claude, 14:35):** `fallback-exposure-1` (unblocked, do it now) → **`cap-tuning-1`** → `device-db-parity-1` (when Lane A's export lands in `tools/kit/out/device-db/`) → `enrichment-zim-notes-1` (when the GPU's Appropedia notes finish; note that page notes **cost 8 hits** in `retrieval-screen-1`, so expect to report a negative). Do **not** stop between tasks.
+
 | # | Task | Spec |
 |---|---|---|
 | ✅ | `retrieval-mirror-1` | `retrieval-mirror-1.md` |
@@ -16,6 +18,7 @@ carries forward.
 | 3 | `retrieval-screen-1`: rank fixes (cap, U+FFFD, GPU page notes, chunk size) on the tuning set | `retrieval-screen-1.md` |
 | 3b | **`device-db-parity-1`** (after Lane A's `device-db-export-1`): run the mirror's logic on the phone's own database | below |
 | 3c | **`fallback-exposure-1`** (quick) | below |
+| 3d | **`cap-tuning-1`** | below |
 | 4 | `zim-mirror-parity-1` | below |
 | 5 | `retrieval-traps-1` | below |
 | 6 | `enrichment-zim-notes-1` (needs the GPU's Appropedia notes, about 12 h) | below |
@@ -79,3 +82,12 @@ Handbook (2001) as historic too (it is being pinned and flagged). Re-run your `h
 and report: hits lost (expected **0**); **for which questions a historic or SOF passage still reaches the answer set**,
 with the passage quoted; and whether any of those passages is one of Lane D's contradicted statements. Those are the
 cases surgical trims must close. Also run `kit-gapfill-queue.md`'s `kit-19` coverage checks when Lane E asks.
+
+## 3d. `cap-tuning-1`: keep the +7 without the 3 regressions
+
+`retrieval-screen-1`: a 20,000 cap plus U+FFFD cleanup gives tuning 57/59 (+7) but kit-questions 24/44 (−2, with
+regressions on `rr01`, `rr02` and `wx02`). Find why those three regress (which documents displace the expected one once
+more candidates reach BM25) and test variants: 10k, 15k, 20k; **pre-ranking candidates** before the cap (for
+example fetch rows matching the rarest query term first, then fill); and per-term candidate quotas. Report the variant
+with the best total across kit-coverage **tuning** and kit-questions with no new regression, its PC cost, and the exact
+Kotlin change. Never use the holdout.

@@ -158,6 +158,22 @@ is owner-gated (not in the manifest, so historic enforcement cannot reach it) bu
 found its plain-lidocaine ceiling of **50 cc of 1% = 500 mg**, against WHO's **4 mg/kg (240 mg at 60 kg)**. Lane D's
 `gated-docs-safety-1` audits all 8 gated documents.
 
+**Key findings 14:35 (Claude-reviewed):**
+- **Device kit-coverage** (`kit-coverage-1`): tuning **32/56 (57%)**, holdout **16/35 (46%)**. Only 1 anchor or
+  extraction miss; 42 are search misses. (Session 1 held 7 radiation and chemical cases out as "safety-sensitive"; a
+  retrieval-only test does not need that, so they are re-included next time.)
+- **Candidate cap** (`retrieval-screen-1`): 20,000 + U+FFFD cleanup gives tuning **50→57/59**, with 3 kit-question
+  regressions. Device trial `cap-fix-1` (A) and `cap-tuning-1` (B) are queued. **GPU page notes as an index field
+  cost 8 hits: dropped.**
+- **Traps** (`retrieval-traps-1`): 21/38 return a risk-3 passage (a plausible wrong number or instruction).
+  `trap-answer-test-1` (A) runs them through the real checked-answer path.
+- **Radio, simulated** (`meshsim-validate-1`, `meshsim-mitigate-1`): after fixing a units bug in the simulator,
+  4 × 200 B answers over 3–4 links arrive complete only **1.6–21.9%** of the time. **No multi-part plan reached 95%**;
+  only about 85% of *questions* even arrive. The best plan is **one ~120-byte message** (86.3% mean).
+  **Owner decision pending (Claude recommends YES):** radio answers are **a single short message (≤ about 120 bytes)**,
+  so the card `radio` versions are written to fit one message and `MAX_PARTS` drops to 1 for multi-hop. (Today no
+  approved card ships, so nothing breaks.)
+
 **Key findings 2026-11-28 (Claude-reviewed):**
 - **On the phone, kit search finds the right document for only 5/44 questions** (`kit-3-measure`; unchanged by
   `normalize-fix-1`). The PC mirror gets 23/44 but matches the device's top-3 on only 9.6%. Suspects: the unordered
