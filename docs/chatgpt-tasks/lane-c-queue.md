@@ -9,6 +9,8 @@ changes, no network.** Rules: `AGENTS.md`, `CLAUDE.md`. Stay off card/flow text,
 where a task says so), `ai/QueryPlan.kt`, Meshtastic device pages and route math. Work in order. When a task is
 committed, start the next one (standing order). Branch each from the previous one so `tools/pdftext/` carries forward.
 
+**ORDER NOW (Claude, 15:20):** **`stream-order-override-1`** → **`surgical-trim-evidence-1`** → `normalize-fix-2-prototype` → `big-pdf-import-1` → `kit-text-N` as kit batches land. Do **not** stop between tasks; when the list is done, run `idle_wait.py C`.
+
 | # | Task | Spec |
 |---|---|---|
 | ✅ | `pdftext-parity-1` | `pdftext-parity-1.md` |

@@ -9,6 +9,8 @@ card and flow text and on the kit and manifest.** You write evidence, never word
 the owner decides. Work in order. When a task is committed, start the next one (standing order). Branch each from the
 previous one so `tools/safety-audit/` carries forward.
 
+**ORDER NOW (Claude, 15:20):** **`gated-docs-safety-1`** → `zim-safety-values-1` → `dosing-audit-2` → `historic-content-2` → `kit-audit-N` as kit batches land. Do **not** stop between tasks; when the list is done, run `idle_wait.py D`.
+
 | # | Task | Spec |
 |---|---|---|
 | ✅ | `safety-values-audit-1` (8 of 9 flags genuine; both recall gates passed) | `safety-values-audit-1.md` |

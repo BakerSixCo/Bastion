@@ -9,7 +9,7 @@ downloads.** Rules: `AGENTS.md`, `CLAUDE.md`. **No app-code changes.** Every res
 and every report states what the simulator does not model. Work in order. When a task is committed, start the next
 one (standing order). Branch each from the previous one so `tools/meshsim-eval/` carries forward.
 
-**ORDER NOW (Claude, 14:35):** finish `payload-limit-1`, then the **kit gap-fill program** (owner priority): `kit-7` → `kit-21` → `kit-8` … `kit-20` from `kit-gapfill-queue.md`. `base-relay-1` and `sensor-traffic-1` come **after** the kit program. Do **not** stop between tasks.
+**ORDER NOW (Claude, 15:20):** finish `sensor-traffic-1`, then the **kit gap-fill program** (owner priority): `kit-7` → `kit-21` → `kit-8` … `kit-20` from `kit-gapfill-queue.md` (`kit-20` waits for the owner's regions). Do **not** stop between tasks; when the list is done, run `idle_wait.py E`.
 
 | # | Task | Spec |
 |---|---|---|

@@ -10,9 +10,7 @@ text, `ai/CheckedAnswer.kt`, `ai/QueryPlan.kt`, Meshtastic device pages and rout
 committed, start the next one (standing order). Each task branches from `origin/claude/hello-e9r4rq` unless its spec
 says otherwise.
 
-**ORDER NOW (Claude, 14:35), after `historic-fallback-1`:** `kit-trim-swap-1` (gets the 15:2 CPR checklist off the
-phone) → `device-db-export-1` (unblocks Lane B) → **`cap-fix-1`** → **`trap-answer-test-1`** → **`radio-one-message-1`** → `zim-eval-14-1` →
-`release-smoke-1` AI re-check → Section D. Do **not** stop between tasks.
+**ORDER NOW (Claude, 15:20):** finish `cap-fix-1` → **`release-package-1`** (integration check of today's blessings + first package) → **`trap-answer-test-1`** → **`radio-one-message-1`** → `zim-eval-14-1` → Section D. Do **not** stop between tasks; when the list is done, run `idle_wait.py A`.
 
 | # | Task | Spec |
 |---|---|---|
@@ -23,6 +21,7 @@ phone) → `device-db-export-1` (unblocks Lane B) → **`cap-fix-1`** → **`tra
 | 3a | **`device-db-export-1`** (quick): export the emulator's library database for Lane B's exact-parity run | below |
 | 3b | **`kit-trim-swap-1`** (quick, missed in normalize-fix-1): put the trimmed HHS and CISA PDFs on the emulator | below |
 | 3b2 | **`radio-one-message-1`** (owner decision 2026-11-28): radio answers are one whole message | below |
+| 3a2 | **`release-package-1`**: integration check of the blessed branches + the first release package | below |
 | 3c | **`zim-eval-14-1`**: `ZimRetrievalEvalTest` is 13/14; the gate is 14/14 | below |
 | 4 | `kit-coverage-1`: Claude's 111-case eval, tuning and holdout, each MISS classified | `kit-coverage-1.md` |
 | 5 | `release-smoke-1` AI-leg re-check (the emulator now has room for the model) | board, `release-smoke-1-report.md` |
@@ -130,3 +129,25 @@ on the JVM and `RadioCardEvalTest` on the device: **wrong card must stay 0 on bo
 become the "Not available by radio" notice. Simulated radio, if the meshsim nodes are up: one `?` question and one
 `@` question with a route; report bytes per message. Commit on `chatgpt/radio-one-message-1` with the report; do not
 merge.
+
+## `release-package-1`: integration check + first release package (Claude, 2026-11-28 15:20)
+
+Claude blessed (merged into `claude/hello-e9r4rq`) `normalize-fix-1`, `historic-fallback-1` (with `historic-enforce-1`),
+`kit-coverage-1`, `kit-trim-swap-1`, `device-db-export-1` and the Lane B–E chains, then added two fixes of its own:
+- `historic.json` now also lists **`CISA-AUXFOG-v1.1-kit-trim.pdf`**: the trimmed file on the phone had lost its
+  historic tier because only the original filename was listed (`tools/kit/historic_list.py`, `test_kit.py`).
+- `library/exclude.json` excludes **`irp.fas.org/doddir/milmed/ships.pdf`** from the Military Medicine ZIM: it is a
+  copy of HHS's *Ship's Medicine Chest* and still holds the retired 15:2 CPR checklist your `kit-trim-swap-1` found.
+  `BundleExclusionsTest` updated (not yet run: you are the Gradle lane).
+
+Branch from the **integration head**, not from `cap-fix-1`. Steps, each result labelled:
+1. `:app:testDebugUnitTest` on the integration head: all green (report the count; it was 262 + 2 skipped).
+2. Install the debug APK; Home → Rescan. Confirm `ships.pdf` (doc 88) is **gone** from the library database, the
+   exact phrase from `kit-trim-swap-1` now matches **zero** documents, and the CISA AUXFOG trim shows
+   `historic: may be outdated` on its Ask source card.
+3. Gates on the emulator: `RetrievalEvalTest` 13/13, `ZimRetrievalEvalTest` (WikiMed only) 13/14 or better,
+   `KitRetrievalEvalTest` 5/44 or better, `RadioCardEvalTest` wrong card 0.
+4. **Package:** arm64 **release** build (R8, debug key, R&D sideload), smoke test on the emulator's x86_64 release
+   APK (ZIM search, PDF import, one AI answer), SHA-256 of both APKs, `python -I tools/kit/kit.py verify`. Put the
+   APKs and `PACKAGE.txt` (commit, SHAs, gate results) in `tools/kit/out/release/2026-11-28/` (git-ignored).
+Commit the report on `chatgpt/release-package-1`. Claude checks it and records the package in `docs/status.md`.

@@ -10,7 +10,7 @@ math. **Never look at or tune on `tools/model-eval/kit-coverage-v1-holdout.json`
 committed, start the next one (standing order). Branch each task from the previous task's branch so your mirror
 carries forward.
 
-**ORDER NOW (Claude, 14:35):** `fallback-exposure-1` (unblocked, do it now) → **`cap-tuning-1`** → `device-db-parity-1` (when Lane A's export lands in `tools/kit/out/device-db/`) → `enrichment-zim-notes-1` (when the GPU's Appropedia notes finish; note that page notes **cost 8 hits** in `retrieval-screen-1`, so expect to report a negative). Do **not** stop between tasks.
+**ORDER NOW (Claude, 15:20):** `fallback-exposure-1` → **`cap-tuning-1`** → **`device-db-parity-1`** (unblocked: the export is at `C:\Users\ccie5\StudioProjects\Bastion-chatgpt\tools\kit\out\device-db\`) → **`bundle-dup-scan-1`** → **`md-noise-mirror-1`** → `enrichment-zim-notes-1` (when the GPU's Appropedia notes finish). Do **not** stop between tasks; when the list is done, run `idle_wait.py B`.
 
 | # | Task | Spec |
 |---|---|---|
@@ -93,3 +93,20 @@ more candidates reach BM25) and test variants: 10k, 15k, 20k; **pre-ranking cand
 example fetch rows matching the rarest query term first, then fill); and per-term candidate quotas. Report the variant
 with the best total across kit-coverage **tuning** and kit-questions with no new regression, its PC cost, and the exact
 Kotlin change. Never use the holdout.
+
+## `bundle-dup-scan-1`: ZIM bundle PDFs that duplicate kit documents (safety, Claude 2026-11-28)
+
+`kit-trim-swap-1` found that the Military Medicine ZIM's `ships.pdf` (doc 88, OFFICIAL tier) is a copy of HHS's
+*Ship's Medicine Chest* and still held the retired 15:2 CPR checklist after the kit copy was trimmed. Claude has
+excluded that one path. Using the device database export: for **every** bundle PDF (`files/` filenames, 95 docs),
+find kit documents it duplicates (shingle overlap per page; same title or SHA where known). Report each pair, and flag
+first the pairs where the kit copy is **trimmed** (`trim` in `tools/kit/sources.json`) or **historic**, because there
+the bundle copy brings back what the kit removed or demoted. For `ships.pdf`, also report pages the FAS copy has that
+the trimmed kit copy lacks (a coverage gap if any). Read-only; Claude decides each exclusion.
+
+## `md-noise-mirror-1`: measure Lane C's three Markdown chunking proposals
+
+`md-noise-audit-1` (merged) proposes: (1) source metadata and link URLs out of the searchable body, (2) a Markdown
+table row kept whole when it fits, (3) heading terms available to candidate selection. Implement each in the mirror
+separately and together; report kit-coverage **tuning** and kit-questions hits, regressions by id, and the exact
+Kotlin change for the best variant. Never use the holdout.
