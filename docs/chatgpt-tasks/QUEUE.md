@@ -23,6 +23,9 @@ always be going and we should keep ChatGPT queue full at all times... make it a 
   14/14), record per-topic HIT/MISS. After removing the 2 ZIMs, do **Home → Rescan first** so the library index
   drops their stale rows. (Run a new branch, e.g. `chatgpt/kit-3-measure`.)
 - **`release-smoke-1` AI leg** can now also be re-checked on the emulator (model has room to start).
+- **`kit-coverage-1`** (after `kit-3-measure`, same emulator setup): run Claude's new 111-case kit retrieval-
+  coverage eval (`tools/model-eval/kit-coverage-v1.json` + frozen holdout), classifying each MISS as anchor/
+  extraction vs search. Adds an optional `-e questions` argument to `KitRetrievalEvalTest`.
 - **Section D (app quality & UX wave)** — the independent backlog. `test-lint-1` is the remaining **PC-only** pick
   to interleave while the emulator is busy.
 
@@ -111,6 +114,12 @@ Deeper backlog, staged from the same survey (Claude writes the full spec when on
   task branches from `origin/claude/hello-e9r4rq`; Claude merges them serially and resolves any overlap.
 
 ## Not for ChatGPT (Claude / Fable / owner)
+
+**Owner decision pending (Claude found it 2026-11-28, curating kit-coverage):** `HHS-Ships-Medicine-Chest-Medical-
+Aid-at-Sea-2003.pdf` gives CPR as **15 compressions : 2 ventilations** ("4 cycles (one minute) of 15:2"), the
+pre-2005 guideline. Every current kit source says **30:2** (Army Survival ATP 3-50.21, TCCC ATP 4-02.11 2026, JTS
+Drowning CPG 2025). It is an OWN-tier source and its "15" is in the cited text, so the checked-answer pipeline could
+show 15:2. Options: flag the document `historic` (as the owner did for other dated guides), or exclude its CPR pages.
 
 Card and flow text (life-safety content); the "never show a wrong answer" tuning (`ai/CheckedAnswer.kt`,
 `ai/QueryPlan.kt`); keep-or-kill decisions; the Meshtastic device pages for the owner's radio (needs the model
