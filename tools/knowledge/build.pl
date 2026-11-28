@@ -5,7 +5,7 @@
 #   - every quote's document exists in tools/kit/docs and contains the quote word for word
 #     (case, spacing, quote marks and hyphenation at line ends aside);
 #   - every number in answer/warnings appears in the card's quotes (no number from nowhere).
-#   - radio, if supplied, references this card's lines and packs without truncation.
+#   - radio, if supplied, references this card's lines and fits one whole 200-byte message (no truncation, no split).
 # Writes android/app/src/main/assets/knowledge/cards.json with the APPROVED, verified cards only.
 use strict; use warnings; use JSON::PP; use File::Basename; use Encode qw(encode_utf8); binmode STDOUT, ':utf8';
 my $verbose = grep { $_ eq '-v' } @ARGV;
@@ -28,7 +28,10 @@ my %WORD = (one=>1, two=>2, three=>3, four=>4, five=>5, six=>6, seven=>7, eight=
 sub nums { my $t = lc shift; $t =~ s/(\d),(\d{3})/$1$2/g; my %n; $n{$1 + 0}++ while $t =~ /(\d+(?:\.\d+)?)/g;
     while ($t =~ /\b(\w+)\b/g) { $n{$WORD{$1}}++ if exists $WORD{$1} } keys %n }
 
-# Keep these units and budgets aligned with MeshBridge's complete-answer packing.
+# One whole message per radio answer (owner decision 2026-11-28, from the simulated multi-hop study
+# meshsim-validate-1/meshsim-mitigate-1: multi-part answers mostly arrive incomplete past one hop). Keep this aligned
+# with MeshAutoResponder's single-message answers (MAX_PARTS = 1). Hard limit: one 200-byte message, BASTION prefix
+# included. Target: 120 bytes or less, which delivered best; above it the build prints a non-fatal note.
 my $radio_space = qr/[\x09-\x0d\x20]/;
 sub trim_radio { my $s = shift; $s =~ s/\A$radio_space+|$radio_space+\z//g; $s }
 sub radio_bytes { length encode_utf8($_[0]) }
@@ -43,20 +46,7 @@ sub radio_fit {
         push @units, radio_bytes($line) > 190 ? split(/(?<=[.!?;])$radio_space+/, $line) : $line;
     }
     my $bytes = radio_bytes('BASTION: ' . join ' ', @units);
-    return (1, $bytes) if $bytes <= 200;
-
-    my $budget = 200 - radio_bytes('BASTION 1/4: ');
-    my ($parts, $used) = (1, 0);
-    for my $unit (@units) {
-        my $size = radio_bytes($unit);
-        return (0, $bytes) if $size > $budget;
-        if ($used && $used + 1 + $size > $budget) {
-            return (0, $bytes) if ++$parts > 4;
-            $used = 0;
-        }
-        $used += ($used ? 1 : 0) + $size;
-    }
-    return (1, $bytes);
+    return ($bytes <= 200 ? 1 : 0, $bytes);
 }
 
 sub resolve_radio {
@@ -89,13 +79,14 @@ sub resolve_radio {
     return if @resolved != @$refs;
     my ($fits, $bytes) = radio_fit($card->{title} // '', \@resolved);
     if (!$fits) {
-        push @$errors, "radio cannot fit without truncation: $bytes UTF-8 bytes with title and prefix (limit 4 parts of 200 bytes)";
+        push @$errors, "radio cannot fit without truncation: $bytes UTF-8 bytes with title and prefix (limit one 200-byte message)";
         return;
     }
     $card->{radio} = \@resolved;
+    return $bytes;
 }
 
-my (@built, @problems); my %seen;
+my (@built, @problems, @notes); my %seen;
 for my $file (sort glob "$root/cards/*.json") {
     my $id = basename($file, '.json'); my @err;
     my $c = eval { open my $h, '<:raw', $file or die; local $/; $j->decode(<$h>) } or do { push @problems, "$id: not valid JSON ($@)"; next };
@@ -121,12 +112,15 @@ for my $file (sort glob "$root/cards/*.json") {
     my @shown = (@{ $c->{answer} || [] }, @{ $c->{warnings} || [] });
     my @invented = grep { !$have{$_} } map { nums($_) } @shown;
     push @err, "numbers not in the quotes: @invented" if @invented;
-    resolve_radio($c, \@err);
+    my $radio_bytes = resolve_radio($c, \@err);
     if (@err) { push @problems, map { "$id: $_" } @err; next }
+    push @notes, "$id: radio version is $radio_bytes bytes; one message delivers best over multi-hop meshes at 120 bytes or less"
+        if defined $radio_bytes && $radio_bytes > 120;
     printf "ok   %-34s %-8s %s\n", $id, $c->{status}, $c->{title} if $verbose;
     push @built, $c if $c->{status} eq 'approved';
 }
 print "problem: $_\n" for @problems;
+print "note: $_\n" for @notes;
 my $dir = dirname($out); mkdir $dir unless -d $dir;
 my @app = map { my $c = $_; +{ map { $_ => $c->{$_} } grep { exists $c->{$_} } qw(id kind title asks answer warnings quotes radio) } } @built;
 open my $o, '>:raw', $out or die "$out: $!"; print $o $j->encode({ version => 1, cards => \@app }); close $o;

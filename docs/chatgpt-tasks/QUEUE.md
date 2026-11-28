@@ -170,9 +170,9 @@ found its plain-lidocaine ceiling of **50 cc of 1% = 500 mg**, against WHO's **4
 - **Radio, simulated** (`meshsim-validate-1`, `meshsim-mitigate-1`): after fixing a units bug in the simulator,
   4 × 200 B answers over 3–4 links arrive complete only **1.6–21.9%** of the time. **No multi-part plan reached 95%**;
   only about 85% of *questions* even arrive. The best plan is **one ~120-byte message** (86.3% mean).
-  **Owner decision pending (Claude recommends YES):** radio answers are **a single short message (≤ about 120 bytes)**,
-  so the card `radio` versions are written to fit one message and `MAX_PARTS` drops to 1 for multi-hop. (Today no
-  approved card ships, so nothing breaks.)
+  **Owner decision (2026-11-28, approved):** radio answers are **one whole message**: 200 bytes hard limit, about
+  120 bytes target. `build.pl` enforces it now (Claude); the phone half (`MAX_PARTS` 1, the walking route in one
+  standalone message) is `radio-one-message-1` in Lane A. (No approved card ships yet, so nothing breaks.)
 
 **Key findings 2026-11-28 (Claude-reviewed):**
 - **On the phone, kit search finds the right document for only 5/44 questions** (`kit-3-measure`; unchanged by
