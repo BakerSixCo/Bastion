@@ -17,8 +17,13 @@ content is already in place.
   contains excluded material is trimmed (`kit.py trim`) or held, and the report says which pages.
 - **HTTP 403 and other browser-only sources:** record the URL as "deferred for browser copy". **Claude** fetches it
   with the built-in browser (the sessions have no browser).
-- **Rights-held works** (Hesperian, WHO, PAHO, FAO, Christian Veterinary Mission, OpenStax): **Claude** drafts the
-  permission emails, and the owner sends them. Never send anything.
+- **Notice first (owner, 2026-11-28):** before calling any work "rights-held", fetch it and record **its own**
+  copyright or licence notice, verbatim, from the file. If the notice already permits free, non-commercial copying
+  with attribution (for example Hesperian's "encourages others to copy… provided… free or at cost", a CC BY licence,
+  or a CC BY-NC-SA licence with no added AI restriction), stage it like any free-to-share document, **with no
+  email**. Only a notice that says "all rights reserved", requires permission, or restricts AI use makes a work
+  rights-held. **Then prefer a free replacement**: an email is the last resort, and the owner sends it (drafts in
+  `docs/kit-rights-requests.md`). Never send anything.
 - **If the agent's own policy declines a fetch,** record it as "agent declined", give the URL, and move on. Claude
   handles it.
 - **Life-safety content** (cards, flows, the hand-curated critical tables) stays draft → hostile review → owner
@@ -42,6 +47,7 @@ content is already in place.
 | `kit-13` | **Water:** CDC rainwater and finding-clean-water pages (403 → Claude), Peace Corps M0009 hand-dug wells (403 → Claude). | E |
 | `kit-14` | **Trades:** Army TMs (carpentry TM 3-34.47, concrete and masonry, plumbing TM 3-34.70, welding TC 9-237, machine tools TC 9-524), Navy NAVEDTRA Steelworker, Utilitiesman, Builder, Construction Electrician, Construction Mechanic, vehicle fundamentals, fabric and leather repair, tanning. | E |
 | `kit-15` | **Beekeeping** (current extension and USDA), **Bowditch** NGA Pub. 9 (check its third-party sections), long-term food storage, managing the dead after disasters (PAHO: rights request), **CERT** Basic and Hazard Annex manuals (403 → Claude). | E |
+| `kit-21` | **Free replacements for the four rights-held works** (Claude-researched 2026-11-28; verify each notice and edition on fetch): **dead-body management** → Army **ATP 4-46** *Mortuary Affairs in Theaters of Operations* (Aug 2022, multi-service, marked public release; confirm on armypubs), CDC *Interim health recommendations for workers who handle human remains after a disaster* (public domain), OSHA human-remains fact sheet; **psychological first aid** → Army **ATP 6-22.5** *A Leader's Guide to Soldier Health and Fitness* (2016, public release; it supersedes FM 6-22.5), **FM 6-22.5** *Combat and Operational Stress Control Manual* (2009, public release, dated → fallback), plus the SAMHSA tips already in kit-12 (the NCTSN/NCPTSD *PFA Field Operations Guide* is © 2006 with an adapt-on-request note, so not free); **animal care** → JTS **K9 CPGs** (provider responsibilities 2026, normal clinical parameters 2025, airway 2025; DoD, public), Army **FM 4-02.18** *Veterinary Service TTP* (2004, public release, dated → fallback), Winrock *Goat* and *Sheep Health Handbook* (Thedford, USAID-hosted: verify the licence), UK DFID goat-keeper and small-ruminant manuals (check the Open Government Licence), and CVM's own free PDF downloads (check the notice: *Where There Is No Animal Doctor* may already be free); **microbiology** → OpenStax *Microbiology*: its official preface states **CC BY 4.0**, so check the PDF's own notice for any AI restriction before deciding an email is needed; apply the cultivation boundary with `kit.py trim` (page evidence from Lane C); plus CDC **Principles of Epidemiology in Public Health Practice**, 3rd ed. (SS1978, public domain, CDC Stacks) for outbreak control. **FAO's 1994 animal-health manual is NOT free**: its notice routes reproduction to FAO's Publications Division, so the replacements above cover it. | E |
 | `kit-16` | **Education and civics:** McGuffey Readers, Ray's Arithmetic, Robert's Rules (1915), Federalist Papers (Gutenberg returned 503 before: retry, then Claude). | E |
 | `kit-17` | **Replace weak or outdated:** current USDA FSIS and extension butchering, curing and field-dressing guides, and state-agency hunting and fishing technique. These cover the 10 historic-only topics from `historic-only-topics-1`. | E |
 | `kit-18` | **Language:** DLI Language Survival Kits and Peace Corps courses, **Spanish first**, text (PDF) only, no audio. | E |
