@@ -119,7 +119,12 @@ Deeper backlog, staged from the same survey (Claude writes the full spec when on
 Aid-at-Sea-2003.pdf` gives CPR as **15 compressions : 2 ventilations** ("4 cycles (one minute) of 15:2"), the
 pre-2005 guideline. Every current kit source says **30:2** (Army Survival ATP 3-50.21, TCCC ATP 4-02.11 2026, JTS
 Drowning CPG 2025). It is an OWN-tier source and its "15" is in the cited text, so the checked-answer pipeline could
-show 15:2. Options: flag the document `historic` (as the owner did for other dated guides), or exclude its CPR pages.
+show 15:2. The outdated text is one block: the **Appendix C basic-life-support competency checklist, PDF pp. 264–267**
+(breaths first, pulse check, 15:2, reassess after one minute, old choking steps). The clinical chapters (hypothermia
+pp. 44 and 219, drowning pp. 220–221) only say "attempt CPR" and are fine. **Note:** the manifest `historic` flag is
+PC-side metadata only, the app never reads it, so flagging would NOT stop the phone answering 15:2; the bundle exclude
+list never touches the docs folder either. Options that work: (a) **`kit.py trim`** keeping pp. 1–263 and 268–end
+(Claude recommends: removes the hazard, keeps the rest of the manual); (b) drop the document from the phone kit; (c) leave it.
 
 Card and flow text (life-safety content); the "never show a wrong answer" tuning (`ai/CheckedAnswer.kt`,
 `ai/QueryPlan.kt`); keep-or-kill decisions; the Meshtastic device pages for the owner's radio (needs the model
