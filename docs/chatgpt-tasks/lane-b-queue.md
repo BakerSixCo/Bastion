@@ -15,6 +15,7 @@ carries forward.
 | 2 | **`historic-exposure-1`**: moved up 2026-11-28; the owner approved measure-then-enforce, and Lane A builds the enforcement next | below |
 | 3 | `retrieval-screen-1`: rank fixes (cap, U+FFFD, GPU page notes, chunk size) on the tuning set | `retrieval-screen-1.md` |
 | 3b | **`device-db-parity-1`** (after Lane A's `device-db-export-1`): run the mirror's logic on the phone's own database | below |
+| 3c | **`fallback-exposure-1`** (quick) | below |
 | 4 | `zim-mirror-parity-1` | below |
 | 5 | `retrieval-traps-1` | below |
 | 6 | `enrichment-zim-notes-1` (needs the GPU's Appropedia notes, about 12 h) | below |
@@ -68,3 +69,13 @@ Library-side parity should now be near-exact, so any remaining difference is log
 classify it. Then answer the key question: **on the device's own row order, how many of the 39 kit misses are caused
 by the unordered 5,000-row cap** (the expected chunk never reaches BM25), how many by bundle PDFs crowding the top-5,
 and how many by ranking? This decides `cap-fix-1`.
+
+## 3c. `fallback-exposure-1`: what reaches answers when dated sources are a fallback
+
+The owner ruled out coverage gaps, so `historic` becomes a **fallback** (`historic-fallback-1`): `SourcePolicy.preferTruth`
+drops a historic passage only when an OWN/OFFICIAL passage strongly covers every subject term
+(`ai/SourceTier.kt:79-90`; the same rule REFERENCE has today). Model that policy in the mirror. Treat the SOF Medical
+Handbook (2001) as historic too (it is being pinned and flagged). Re-run your `historic-exposure-1` corpora and probes,
+and report: hits lost (expected **0**); **for which questions a historic or SOF passage still reaches the answer set**,
+with the passage quoted; and whether any of those passages is one of Lane D's contradicted statements. Those are the
+cases surgical trims must close. Also run `kit-gapfill-queue.md`'s `kit-19` coverage checks when Lane E asks.

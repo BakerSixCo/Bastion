@@ -13,6 +13,7 @@ says otherwise.
 | 1 | `kit-3-measure`: commit the report (the measurement ran at 12:26) | `kit-3.md` and the board |
 | 2 | **`normalize-fix-1`**: U+FFFD → space; canning words unsearchable on the phone (priority) | `normalize-fix-1.md` |
 | 3 | **`historic-enforce-1`**: `historic` documents out of AI answers, still in the Library (owner-approved 2026-11-28) | `historic-enforce-1.md` |
+| 3 → | **`historic-fallback-1`** (owner: "no coverage gaps"): `HISTORIC` becomes a fallback tier, not an exclusion. **Next after your current task**, before anything else | `historic-fallback-1.md` |
 | 3a | **`device-db-export-1`** (quick): export the emulator's library database for Lane B's exact-parity run | below |
 | 3b | **`kit-trim-swap-1`** (quick, missed in normalize-fix-1): put the trimmed HHS and CISA PDFs on the emulator | below |
 | 3c | **`zim-eval-14-1`**: `ZimRetrievalEvalTest` is 13/14; the gate is 14/14 | below |
@@ -67,3 +68,6 @@ Claude to approve. **Done when:** the cause is documented with evidence.
 5,000-candidate cap), `normalize-fix-2` (Lane C's `glued-tokens-1` mapping and `normalize-fix-2-prototype`), and a
 per-document stream-order override (Lane C's `stream-order-override-1`, which addresses the wrong-dose pairings found
 by `pair-splice-risk-1`).
+
+**Kit gap-fill program (owner directive 2026-11-28):** after each kit batch Claude accepts, run `kit-device-N` (a test
+subset on the emulator, eval baselines unchanged). See `kit-gapfill-queue.md`.
