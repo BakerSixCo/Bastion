@@ -108,7 +108,7 @@ def union_airtime(intervals):
     return duration
 
 
-def load_simulator(path):
+def load_simulator(path, *, builder=False):
     path = path.resolve()
     revision = subprocess.check_output(["git", "-C", str(path), "rev-parse", "HEAD"], text=True)
     status = subprocess.check_output(
@@ -117,10 +117,10 @@ def load_simulator(path):
     if revision.strip() != PIN or status.strip():
         raise ValueError(f"Expected unchanged Meshtasticator at {PIN}: {path}")
     sys.path.insert(0, str(path))
-    return make_engine()
+    return make_engine(builder=builder)
 
 
-def make_engine():
+def make_engine(*, builder=False):
     from lib import discrete_event_sim as upstream, phy
     from lib.config import Config
     from lib.mac import get_retransmission_msec
@@ -220,13 +220,16 @@ def make_engine():
 
         def was_seen_recently(self, packet, ownTransmit=False):
             super().was_seen_recently(packet, ownTransmit)
-            if not ownTransmit and self.nodeid == self.trial.responder_id:
-                trial = self.trial
-                if packet.seq == trial.query_seq and trial.query_time is None:
-                    trial.query_time = self.env.now
-                    trial.responder.offer(0)
+            if ownTransmit:
+                return
+            trial = self.trial
+            if trial.receive_listener is not None:
+                trial.receive_listener(self.nodeid, packet)
+            elif self.nodeid == trial.responder_id and packet.seq == trial.query_seq and trial.query_time is None:
+                trial.query_time = self.env.now
+                trial.responder.offer(0)
 
-    def run(point, seed, chat_period_ms=CHAT_PERIOD_MS, window_ms=WINDOW_MS, *, native_pipe=False):
+    def create_trial(point, seed, chat_period_ms=None, window_ms=WINDOW_MS, *, native_pipe=False):
         conf, configs = setup(point.preset, point.nodes, point.hops, point.hop_limit, window_ms)
         conf.SEED = seed
         random.seed(seed)
@@ -257,12 +260,17 @@ def make_engine():
         sim.offered_chat = 0
         sim.query_seq = None
         sim.query_time = None
-        env = sim.get_env()
-        asker = sim.mutated_state.nodes[0]
-        responder = sim.mutated_state.nodes[point.hops]
+        sim.receive_listener = None
         for node in sim.mutated_state.nodes:
             node.trial = sim
             node.nodeRng.seed((seed << 8) + node.nodeid)
+        return sim
+
+    def run(point, seed, chat_period_ms=CHAT_PERIOD_MS, window_ms=WINDOW_MS, *, native_pipe=False):
+        sim = create_trial(point, seed, chat_period_ms, window_ms, native_pipe=native_pipe)
+        env = sim.get_env()
+        asker = sim.mutated_state.nodes[0]
+        responder = sim.mutated_state.nodes[point.hops]
         seq_to_part = {}
 
         def send(_sender, part):
@@ -309,7 +317,7 @@ def make_engine():
                     answer_origin_airtime_ms=origin_airtime, utilization=union_airtime(intervals) / window_ms,
                     collisions=collisions, sensed=sensed, offered_chat=sim.offered_chat)
 
-    return run
+    return create_trial if builder else run
 
 
 def main():
