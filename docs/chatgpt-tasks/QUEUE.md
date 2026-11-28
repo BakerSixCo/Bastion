@@ -3,7 +3,9 @@
 One task at a time, each on its own branch from `origin/claude/hello-e9r4rq` (or, where a task says so, from
 the branch it builds on). ChatGPT works in its worktree `C:\Users\owner\StudioProjects\Bastion-chatgpt` with
 **Android Studio, the emulator and `adb`** as well as the PC tools; it never pushes or merges. Claude reviews
-each branch, the owner decides merges. Each task file holds the full spec.
+each branch and **blesses** (merges into `claude/hello-e9r4rq`) what passes review and the gates (owner,
+2026-11-28: "package and bless"; the cycle and its limits are in `MONITOR.md`). Card and flow approval and merges to
+`main` stay the owner's. Each task file holds the full spec.
 
 **ChatGPT should never be idle.** The tasks below are independent — pick any one, and whenever
 one finishes there is always another that is not blocked. Keep this list deep (owner 2026-11-26: "NPU should
@@ -19,7 +21,8 @@ Gradle build would make every worker slower, so the two sessions split by resour
 immediately. Do not wait to be asked. Before every new task, run `git fetch origin` and read your queue FROM
 ORIGIN (`git show origin/claude/hello-e9r4rq:docs/chatgpt-tasks/lane-X-queue.md`), because Claude reorders
 and adds tasks and your worktree's copy goes stale.** Read the task file first. If your queue is empty, say so in your report and
-Claude adds more.
+run `python -I tools/chatgpt/idle_wait.py X` (your lane letter) until Claude adds more: **never end your turn idle**
+(continuous loop, owner 2026-11-28; it checks origin every 10 min and returns within the hour).
 
 **Each lane's full ordered queue is in its own file. Read yours: `lane-a-queue.md` … `lane-e-queue.md`.**
 
@@ -79,6 +82,11 @@ hand-curate it as verified Markdown (card-style), not an auto-parser.
 discrete-event sim and stress-test the radio card-responder (`mesh/MeshAutoResponder`, `RadioCardFallback`)
 across a multi-hop mesh: does a 4×200-byte card answer actually propagate, hop-limit, airtime cost. PC/Python,
 no app code. It's life-safety-adjacent and only 2-node-tested today, so the coverage gap is real but not urgent.
+
+## Blessed (merged into `claude/hello-e9r4rq` by Claude after review; see `MONITOR.md`)
+
+| Date | Branch | Merge | Evidence |
+|---|---|---|---|
 
 ## A. Complete — nothing to pick here (history)
 
