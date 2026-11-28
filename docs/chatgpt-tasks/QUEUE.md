@@ -94,6 +94,9 @@ no app code. It's life-safety-adjacent and only 2-node-tested today, so the cove
 | 11-28 | Lane C chain to `md-noise-audit-1` | integration | `tools/pdftext` + reports |
 | 11-28 | Lane D chain to `historic-only-topics-1` | integration | `tools/safety-audit` + reports |
 | 11-28 | Lane E chain to `base-relay-1` | integration | `tools/meshsim-eval`, simulated radio |
+| 11-28 | **`cap-fix-1`** (A, app: 20,000 candidates) | integration | device kit-3 **5→24/44**, tuning **31→51/56**, 0 regressions, median latency lower; Library 13/13, WikiMed 13/14. Answer-check pending (`trap-answer-test-1`, `checked-answer-eval-1`) before the next package |
+| 11-28 | `release-package-1` (A, report) | integration | first R&D release candidate, recorded in `docs/status.md` |
+| 11-28 | `sensor-traffic-1` (E) | integration | simulated radio, future planning |
 | 11-28 | Claude follow-ups | integration | trimmed CISA AUXFOG keeps HISTORIC; FAS `ships.pdf` (retired 15:2 CPR) excluded; Lane A verifies in `release-package-1` |
 
 ## A. Complete — nothing to pick here (history)

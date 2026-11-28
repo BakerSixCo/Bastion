@@ -10,7 +10,7 @@ text, `ai/CheckedAnswer.kt`, `ai/QueryPlan.kt`, Meshtastic device pages and rout
 committed, start the next one (standing order). Each task branches from `origin/claude/hello-e9r4rq` unless its spec
 says otherwise.
 
-**ORDER NOW (Claude, 15:20):** finish `cap-fix-1` → **`release-package-1`** (integration check of today's blessings + first package) → **`trap-answer-test-1`** → **`radio-one-message-1`** → `zim-eval-14-1` → Section D. Do **not** stop between tasks; when the list is done, run `idle_wait.py A`.
+**ORDER NOW (Claude, 15:35):** **`trap-answer-test-1`** (on the head with the 20,000 cap, see its note) → **`checked-answer-eval-1`** → `radio-one-message-1` → `zim-eval-14-1` → `kit-coverage-holdout-2` → `release-smoke-fix-1` → Section D. Do **not** stop between tasks; when the list is done, run `idle_wait.py A`.
 
 | # | Task | Spec |
 |---|---|---|
@@ -151,3 +151,30 @@ Branch from the **integration head**, not from `cap-fix-1`. Steps, each result l
    APK (ZIM search, PDF import, one AI answer), SHA-256 of both APKs, `python -I tools/kit/kit.py verify`. Put the
    APKs and `PACKAGE.txt` (commit, SHAs, gate results) in `tools/kit/out/release/2026-11-28/` (git-ignored).
 Commit the report on `chatgpt/release-package-1`. Claude checks it and records the package in `docs/status.md`.
+
+## Claude's note on `trap-answer-test-1` (15:35)
+
+`cap-fix-1` is **blessed** (kit-3 5→24/44, tuning 31→51/56, no regressions, median latency lower). The 20,000 cap is
+what ships now, and more candidates can surface different passages to the answer path. Run the traps on the integration
+head that includes `0e29a66`. If you already started on `6692a17`, finish that run, report it as the 5,000 baseline,
+and repeat on the new head: the 20,000 result decides.
+
+## `checked-answer-eval-1`: wrong answers on the 20,000-cap head (package gate)
+
+Run `CheckedAnswerEvalTest` on the integration head (questions-v2, the model installed, CPU or GPU as the emulator
+allows). Report: answered, `NO_ANSWER`, and **every shown answer that is wrong** (read them, do not only word-score),
+with the cited passage. The pass condition for the next package is **0 wrong**. Compare with the last recorded run in
+`docs/status.md` if one exists. Do not change `ai/CheckedAnswer.kt` or `ai/QueryPlan.kt`.
+
+## `kit-coverage-holdout-2`: the holdout, once, on the 20,000 cap
+
+`kit-coverage-1` measured the holdout at 16/35 on the 5,000 cap. Measure it once on the integration head (same
+harness, same safety-sensitive cases re-included as Claude asked), report hits and misses by id. This is a
+measurement, never a tuning input: do not look at which cases miss to change anything.
+
+## `release-smoke-fix-1`: the smoke script's ZIM step
+
+`release-package-1`: `tools/release-smoke.ps1` returned `ZIM=FAIL` because its step timed out locating the Ask source
+list, while a direct retry showed `Sources (5)` with WikiMed first. Make the ZIM step wait for the source list the way
+the AI step waits (accessibility tree, bounded retry) and re-run the smoke on the current release build. Report both
+runs.

@@ -42,7 +42,9 @@ handoff: any Claude session (Fable returns about 2026-11-30 03:00) can pick up f
 4. **Distribute.** Every lane keeps **at least 3 unblocked tasks**. Write follow-ups from findings, move tasks
    between lanes, and update each lane's ORDER NOW line. Keep the lane rules (only Lane A runs Gradle, `adb` or the
    emulator).
-5. **Package**, at most daily and only after an app-code blessing since the last package: queue Lane A
+5. **Package**, at most daily and only after an app-code blessing since the last package. A retrieval or answer-path
+   change can be blessed on its retrieval gates, but **no package is made** until `CheckedAnswerEvalTest` and the trap
+   set show **0 wrong answers** on that head (they need the model and take hours). Queue Lane A
    `release-package-N` (arm64 release build from the integration branch head, smoke test: ZIM search, PDF import, an
    AI answer; APK SHA-256; `kit.py verify`). Claude checks the evidence and records the package in `docs/status.md`
    as *release candidate (R&D sideload, debug key)*. What goes to `main` or onto the phones is the owner's call.
