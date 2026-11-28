@@ -194,5 +194,20 @@ class DeviceComparisonTest(unittest.TestCase):
             read_device(line + line)
 
 
+class CandidateLimitTest(unittest.TestCase):
+    def test_cap_limits_candidates_before_scoring(self):
+        from contextlib import closing
+        from build_index import add_document, connect
+        from retrieve import Retriever
+
+        with closing(connect()) as db:
+            add_document(db, "older.md", "rareword with a long paragraph of assorted kit words.")
+            add_document(db, "newer.md", "rareword rareword rareword rareword")
+            limited = Retriever(db, candidate_cap=1).retrieve_library("rareword")
+            unlimited = Retriever(db, candidate_cap=None).retrieve_library("rareword")
+        self.assertEqual([p.file for p in limited], ["older.md"])
+        self.assertEqual([p.file for p in unlimited], ["newer.md", "older.md"])
+
+
 if __name__ == "__main__":
     unittest.main()

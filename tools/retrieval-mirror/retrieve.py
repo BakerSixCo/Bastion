@@ -17,7 +17,8 @@ from zim_search import ZimLibrary
 # LibraryStore.kt:446-449,659.
 CANDIDATES = """SELECT c.id, c.doc_id, c.len, matchinfo(chunk_fts, 'pcnalx')
     FROM chunk_fts JOIN chunks c ON c.id = chunk_fts.docid
-    WHERE chunk_fts MATCH ? LIMIT 5000"""
+    WHERE chunk_fts MATCH ?"""
+DEFAULT_CANDIDATE_CAP = 5000
 CHUNK_TEXT = """SELECT f.content, c.ord, c.heading, d.title, d.filename, d.provenance
     FROM chunk_fts f JOIN chunks c ON c.id = f.docid
     JOIN docs d ON d.id = c.doc_id WHERE f.docid = ?"""
@@ -67,8 +68,12 @@ def selection(scored, length_of, wide):
 
 
 class Retriever:
-    def __init__(self, db, zims=None, *, general_in_ask=True, general_mesh_ok=False):
+    def __init__(self, db, zims=None, *, general_in_ask=True, general_mesh_ok=False,
+                 candidate_cap=DEFAULT_CANDIDATE_CAP):
+        if candidate_cap is not None and candidate_cap <= 0:
+            raise ValueError("candidate_cap must be positive or None")
         self.db = db
+        self.candidate_cap = candidate_cap
         self.zims = zims if zims is not None else ZimLibrary()
         self.general_in_ask = general_in_ask
         self.general_mesh_ok = general_mesh_ok
@@ -95,8 +100,10 @@ class Retriever:
         terms = key_terms(question)
         lengths = {}
         scored = []
+        query = CANDIDATES + (" LIMIT ?" if self.candidate_cap is not None else "")
+        args = (match, self.candidate_cap) if self.candidate_cap is not None else (match,)
         try:
-            for id_, doc_id, length, blob in self.db.execute(CANDIDATES, (match,)):
+            for id_, doc_id, length, blob in self.db.execute(query, args):
                 lengths[id_] = length
                 scored.append(Bm25.scored(id_, doc_id, Bm25.decode(blob)))
         except sqlite3.OperationalError as error:
@@ -248,6 +255,8 @@ def main():
     command.add_argument("--question", help="Print the selected passages as JSON")
     command.add_argument("--batch", type=Path, help="Evaluate a kit-questions.json-schema file")
     parser.add_argument("-k", type=int, default=5, help="Maximum displayed normal passages")
+    parser.add_argument("--candidate-cap", type=int, default=DEFAULT_CANDIDATE_CAP,
+                        help="Candidate row limit (use 0 for unlimited)")
     parser.add_argument("--wide", type=int, default=0, help="Use Android's wider candidate selection")
     parser.add_argument("--kit", type=Path, help="Read the four device ZIMs in this directory")
     parser.add_argument("--include-text", action="store_true", help="Include passage text in batch JSON")
@@ -255,7 +264,8 @@ def main():
     args = parser.parse_args()
     db = sqlite3.connect(args.index.resolve().as_uri() + "?mode=ro", uri=True)
     try:
-        search = Retriever(db, ZimLibrary.kit(args.kit) if args.kit else None)
+        search = Retriever(db, ZimLibrary.kit(args.kit) if args.kit else None,
+                           candidate_cap=args.candidate_cap or None)
         if args.batch is not None:
             result = evaluate(search, args.batch, include_text=args.include_text)
         else:
