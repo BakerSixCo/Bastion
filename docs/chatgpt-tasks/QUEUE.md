@@ -87,6 +87,14 @@ no app code. It's life-safety-adjacent and only 2-node-tested today, so the cove
 
 | Date | Branch | Merge | Evidence |
 |---|---|---|---|
+| 11-28 | `normalize-fix-1` (A, app) | integration | U+FFFD → space; JVM tests; device Library 13/13, WikiMed 13/14 |
+| 11-28 | `historic-fallback-1` + `historic-enforce-1` (A, app) | integration | HISTORIC = labelled fallback; JVM 262 pass; device kit 5/44 (= baseline), Library 13/13, WikiMed 13/14 |
+| 11-28 | `kit-coverage-1`, `kit-3-measure`, `kit-trim-swap-1`, `device-db-export-1`, `chunk-tables-1` (A, reports + eval harness) | integration | reports labelled; trims on the emulator |
+| 11-28 | Lane B chain to `retrieval-traps-1` | integration | mirror + reports, PC only |
+| 11-28 | Lane C chain to `md-noise-audit-1` | integration | `tools/pdftext` + reports |
+| 11-28 | Lane D chain to `historic-only-topics-1` | integration | `tools/safety-audit` + reports |
+| 11-28 | Lane E chain to `base-relay-1` | integration | `tools/meshsim-eval`, simulated radio |
+| 11-28 | Claude follow-ups | integration | trimmed CISA AUXFOG keeps HISTORIC; FAS `ships.pdf` (retired 15:2 CPR) excluded; Lane A verifies in `release-package-1` |
 
 ## A. Complete — nothing to pick here (history)
 

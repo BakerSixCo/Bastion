@@ -113,7 +113,7 @@ class BundleExclusionsTest {
     }
 
     @Test
-    fun shippedAssetListsExactlyTheSixAuditedPostDisasterTitles() {
+    fun shippedAssetListsTheSixAuditedPostDisasterTitlesAndTheRetiredShipsCopy() {
         val asset = generateSequence(File(System.getProperty("user.dir")).absoluteFile) { it.parentFile }
             .map { File(it, "android/app/src/main/assets/library/exclude.json") }.first { it.isFile }
         val json = asset.readText()
@@ -121,7 +121,10 @@ class BundleExclusionsTest {
             "under the tongue diagnosis.doc", "Berkeley, California, USA", "Personal Wilderness EMS",
             "Survival and Austere", "uta4394.tmp", "Wound Closure Manual",
         )
-        val entries = JSONArray(json)
+        val all = JSONArray(json)
+        assertEquals(expected.size + 1, all.length())
+        val entries = JSONArray((0 until all.length()).map { all.getJSONObject(it) }
+            .filter { it.getString("zim") == "zimgit-post-disaster" })
         assertEquals(expected.size, entries.length())
         assertEquals(expected, (0 until entries.length()).map { i ->
             val rule = entries.getJSONObject(i)
@@ -134,6 +137,10 @@ class BundleExclusionsTest {
         val shipped = BundleExclusions.parse(json)
         for (title in expected) assertTrue(shipped.matches("zimgit-post-disaster_en_2024-05.zim", title = title))
         assertFalse(shipped.matches("zimgit-post-disaster_en_2024-05.zim", title = "Unrelated fixture PDF"))
+        // The FAS copy of HHS's Ship's Medicine Chest still holds the retired 15:2 CPR checklist (kit-trim-swap-1).
+        val fas = "irp.fas.org_en_military-medicine_2026-10.zim"
+        assertTrue(shipped.matches(fas, path = "irp.fas.org/doddir/milmed/ships.pdf"))
+        assertFalse(shipped.matches(fas, path = "irp.fas.org/doddir/milmed/other.pdf"))
     }
 
     @Test

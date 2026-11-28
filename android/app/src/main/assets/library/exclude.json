@@ -34,5 +34,11 @@
     "match": "title",
     "value": "Wound Closure Manual",
     "reason": "origin unknown (owner/Claude audit 2026-11-26)"
+  },
+  {
+    "zim": "irp.fas.org_en_military-medicine",
+    "match": "path",
+    "value": "irp.fas.org/doddir/milmed/ships.pdf",
+    "reason": "copy of HHS The Ship's Medicine Chest (2003), whose pp. 264-267 hold a retired 15:2 CPR checklist (owner-approved trim 2026-11-28); the trimmed kit copy covers the rest (Claude 2026-11-28)"
   }
 ]

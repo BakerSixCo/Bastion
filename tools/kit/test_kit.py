@@ -93,10 +93,14 @@ class ManifestTest(unittest.TestCase):
     def test_historic_asset_matches_manifest(self):
         entries = kit.load_manifest()
         expected = sorted({
-            entry["file"].rsplit("/", 1)[-1]
+            name.rsplit("/", 1)[-1]
             for entry in entries.values()
             if "historic" in entry["flags"]
+            for name in [entry["file"], (entry.get("trim") or {}).get("output")]
+            if name
         })
+        # The trimmed CISA AUXFOG ships under its trim name; it must stay historic on the phone.
+        self.assertIn("CISA-AUXFOG-v1.1-kit-trim.pdf", expected)
         asset = HERE.parents[1] / "android/app/src/main/assets/library/historic.json"
         self.assertEqual(expected, json.loads(asset.read_text(encoding="utf-8")))
 
