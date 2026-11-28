@@ -18,10 +18,17 @@ Gradle build would make every worker slower, so the two sessions split by resour
 | Lane | Session / worktree | Allowed | Order |
 |---|---|---|---|
 | **A** | Session 1, `Bastion-chatgpt` | the **only** lane that runs Gradle, `adb` or the emulator | `kit-3-measure` → `kit-coverage-1` → `release-smoke-1` AI re-check → Section D Tier-1 |
-| **B** | Session 2, `Bastion-chatgpt2` | PC-light only: Python, docs, analysis. **Never** Gradle, `adb` or the emulator | `retrieval-mirror-1` → `meshsim-eval-1` (spec pending; needs the owner's OK to download Meshtasticator) |
+| **B** | Session 2, `Bastion-chatgpt2` | PC-light: Python, docs, analysis. **Never** Gradle, `adb` or the emulator | `retrieval-mirror-1` |
+| **C** | Session 3, `Bastion-chatgpt3` | PC-light; one JVM at a time, `-Xmx1g`, plain `javac`/`java` (no Gradle) | `pdftext-parity-1` |
+| **D** | Session 4, `Bastion-chatgpt4` | PC-light: Python only | `safety-values-audit-1` |
+| **E** | Session 5, `Bastion-chatgpt5` | PC-light: Python only | `meshsim-eval-1`: **blocked until the owner OKs the Meshtasticator download** |
 
-A session takes tasks only from its own lane; Claude moves tasks between lanes. Lane B exists to remove Lane A's
-bottleneck: a validated PC mirror of search lets retrieval ideas skip the emulator queue until they are worth confirming.
+A session takes tasks only from its own lane; Claude moves tasks between lanes and reviews every branch. Lanes B–E
+never touch `android/` code and never write each other's folders (`tools/retrieval-mirror/`, `tools/pdftext/`,
+`tools/safety-audit/`, `tools/meshsim-eval/`). They feed each other: C's phone-faithful text
+(`tools/kit/.textcache-pdfbox/`) is what B's search mirror and D's audit should read once it exists, and A's device
+results are what B is validated against. Lane B exists to remove Lane A's bottleneck: a validated PC mirror of search
+lets retrieval ideas skip the emulator queue until they are worth confirming.
 
 **>>> CURRENT HEAD (updated 2026-11-28):**
 - **Emulator storage FIXED** (Claude, 2026-11-28): **0.9 GB → 2.91 GB free**. kit-3 pushes 129 files / 528 MB,
