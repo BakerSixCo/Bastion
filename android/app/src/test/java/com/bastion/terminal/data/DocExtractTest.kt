@@ -1,5 +1,6 @@
 package com.bastion.terminal.data
 
+import org.junit.Assert.assertArrayEquals
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
@@ -49,6 +50,18 @@ class DocExtractTest {
         assertTrue((scan as DocExtract.Result.Rejected).reason.contains("no usable text layer"))
         val locked = DocExtract.extract(pdf, "x.pdf") { throw RuntimeException("Cannot decrypt PDF, the password is incorrect") }
         assertTrue((locked as DocExtract.Result.Rejected).reason.contains("password"))
+    }
+
+    @Test
+    fun pdf_replacementCharactersSeparateCaptionWords() {
+        val caption = "Recommended\uFFFDprocess\uFFFD\uFFFDtime\uFFFDfor\uFFFDPeaches"
+        assertEquals("Recommended process time for Peaches", DocExtract.normalizePdf(caption))
+    }
+
+    @Test
+    fun pdf_preservesAlreadyNormalizedTextWithoutReplacementCharacters() {
+        val text = "Recommended process time for Peaches\n\nSource: naïve café and 日本語."
+        assertArrayEquals(text.toByteArray(Charsets.UTF_8), DocExtract.normalizePdf(text).toByteArray(Charsets.UTF_8))
     }
 
     @Test
