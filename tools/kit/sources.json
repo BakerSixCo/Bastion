@@ -459,7 +459,22 @@
       "url": "https://www.govinfo.gov/content/pkg/GOVPUB-HE20-PURL-gpo20582/pdf/GOVPUB-HE20-PURL-gpo20582.pdf",
       "licence": "US government work (public domain)",
       "tier": "own",
-      "flags": []
+      "flags": [],
+      "trim": {
+        "output": "HHS-Ships-Medicine-Chest-2003-kit-trim.pdf",
+        "ranges": [
+          {
+            "pdfStart": 1,
+            "pdfEnd": 263,
+            "printed": "cover–App. C-7"
+          },
+          {
+            "pdfStart": 268,
+            "pdfEnd": 410,
+            "printed": "blank, App. D-i–App. I-10"
+          }
+        ]
+      }
     },
     {
       "id": "doc-jts-cpg-airway-management-in-trauma-28-jan-2026-id39",

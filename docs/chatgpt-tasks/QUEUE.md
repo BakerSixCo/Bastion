@@ -144,7 +144,7 @@ Deeper backlog, staged from the same survey (Claude writes the full spec when on
 
 ## Not for ChatGPT (Claude / Fable / owner)
 
-**Owner APPROVED 2026-11-28: measure, then enforce `historic` on the phone.** Lane B `historic-exposure-1` measures, Lane A `historic-enforce-1` builds, and Claude confirms the final list before merge. (The HHS Ship's Medicine Chest is not flagged historic: trimming its pp. 264–267 is still a separate pending decision.) The manifest's `historic` flag
+**Owner APPROVED 2026-11-28: measure, then enforce `historic` on the phone.** Lane B `historic-exposure-1` measures, Lane A `historic-enforce-1` builds, and Claude confirms the final list before merge. **HHS Ship's Medicine Chest: TRIMMED 2026-11-28 (owner-approved).** `kit.py trim` dropped PDF pp. 264–267 (App. C-8–C-11, the 15:2 CPR competency checklist). The output is 406 pages, every kept page identical, in `tools/kit/out/`. **Kit rule: an entry with a `trim` plan ships its trimmed PDF to the phone, never the original.** Session 1 swaps it on the emulator in `normalize-fix-1`. All trims (HHS + both CISA) now live in Claude's `tools/kit/out/`. The manifest's `historic` flag
 means "not used for safety steps", but nothing under `android/` reads it, so dated guides are searched and citable
 like current ones. Lane D (`safety-values-audit-1`, Claude-reviewed) found the hazards this lets through: CPR **5:1**
 in NEETS-19 (1998, *flagged* historic) and CPR **15:2** in the HHS Ship's Medicine Chest (2003, not flagged). Proposal:

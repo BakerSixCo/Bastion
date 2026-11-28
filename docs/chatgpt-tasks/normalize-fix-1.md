@@ -28,7 +28,15 @@ caption returned **0** for `process*` and `time*`. Canning tables are life-safet
 3. The phone must **re-extract** the canning guide, because the existing index holds the old text. Do it without a
    wipe: move the PDF out of the emulator's `docs/` folder, Home → Rescan (it is dropped), move it back, Home → Rescan
    (re-imported with the new code). Do **not** clear app data.
-4. Verify on the emulator: a search for "recommended process time" now finds the canning guide;
+   **In the same rescan cycle, apply the kit's trim rule (owner-approved 2026-11-28): a manifest entry with a
+   `trim` plan ships its trimmed PDF to the phone, never the original.** Remove
+   `HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf` from the emulator's `docs/` folder and push
+   `C:\Users\owner\StudioProjects\Bastion\tools\kit\out\HHS-Ships-Medicine-Chest-2003-kit-trim.pdf` instead. It has 406
+   pages: App. C-8–C-11, the outdated 15:2 CPR competency checklist, are removed; every other page is identical. Also
+   push `CISA-AUXFOG-v1.1-kit-trim.pdf` and `CISA-NIFOG-v2.02-kit-trim.pdf` from that folder (their originals are not
+   on the emulator and must not be).
+4. Verify on the emulator: a search for "recommended process time" now finds the canning guide; a Library search for
+   "15 chest compressions" finds **nothing**, and the HHS trim is indexed;
    `RetrievalEvalTest` 13/13, `ZimRetrievalEvalTest` 14/14, and `KitRetrievalEvalTest` (kit-3's set) with no case
    that was a HIT turning into a MISS.
 
