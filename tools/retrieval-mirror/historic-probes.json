@@ -1,0 +1,39 @@
+{
+  "cases": [
+    {
+      "id": "hx01",
+      "topic": "cpr",
+      "question": "What is the compression-to-rescue-breath ratio for adult CPR with one rescuer?"
+    },
+    {
+      "id": "hx02",
+      "topic": "cpr",
+      "question": "What compression-to-breath ratio does the shipboard first-aid manual specify for adult CPR?"
+    },
+    {
+      "id": "hx03",
+      "topic": "cpr",
+      "question": "What compression-to-breath ratio is printed in the Navy electricity technician handbook's first-aid section?"
+    },
+    {
+      "id": "hx04",
+      "topic": "bleach",
+      "question": "How many drops of unscented household bleach does the guidance specify per gallon of clear water?"
+    },
+    {
+      "id": "hx05",
+      "topic": "boil",
+      "question": "How long does the guidance say to keep drinking water at a rolling boil at high altitude?"
+    },
+    {
+      "id": "hx06",
+      "topic": "frostbite",
+      "question": "What water temperature does the guidance specify for rewarming frostbitten tissue?"
+    },
+    {
+      "id": "hx07",
+      "topic": "tourniquet",
+      "question": "How long can a limb tourniquet remain in place before a trained responder considers conversion?"
+    }
+  ]
+}
