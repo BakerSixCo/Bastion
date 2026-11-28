@@ -36,6 +36,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 CACHE = ROOT / "tools" / "kit" / ".textcache"
+# Phone-faithful text: PdfBox-Android on the host JVM, made by tools/pdftext (pdftext-parity-1). The phone's
+# extraction differs from the PC cache (e.g. adjacent columns interleaved into a sentence), so every anchor must
+# also be found here, or the device test would score a false MISS.
+PHONE_CACHE = ROOT / "tools" / "kit" / ".textcache-pdfbox"
 KIT = ROOT / "tools" / "kit" / "docs"
 CAND = ROOT / "tools" / "gpu" / "out" / "candidate-questions.jsonl"
 MANIFEST = ROOT / "tools" / "kit" / "sources.json"
@@ -128,6 +132,17 @@ def page_texts():
             if len(text) >= 200:
                 out[(doc, i)] = text
     return out
+
+
+def phone_text(doc):
+    """The whole document as the phone extracts it (normalized), or None if no phone-faithful text exists."""
+    cached = PHONE_CACHE / (doc + ".txt")
+    if cached.is_file():
+        return norm(cached.read_text(encoding="utf-8", errors="replace").replace("\f", " "))
+    source = KIT / doc
+    if source.suffix.lower() in (".md", ".txt") and source.is_file():
+        return norm(source.read_text(encoding="utf-8", errors="replace"))   # the phone indexes these as is
+    return None
 
 
 def topic_of(doc):
@@ -319,6 +334,10 @@ def build(_):
             problems.append(f"{pid}: anchor is not word-for-word on {p['doc']} p{p['page']}: {anchor!r}")
         elif not (KIT / p["doc"]).is_file():
             problems.append(f"{pid}: {p['doc']} is not in tools/kit/docs")
+        elif (phone := phone_text(p["doc"])) is None:
+            problems.append(f"{pid}: no phone-faithful text for {p['doc']} (run tools/pdftext/extract.py)")
+        elif norm(anchor) not in phone:
+            problems.append(f"{pid}: anchor is not in the phone's (PdfBox) text of {p['doc']}: {anchor!r}")
         else:
             accepted.append({"id": pid, "topic": p["topic"], "question": p["question"],
                              "expected_file": p["doc"], "expected_phrase": anchor, "source_page": p["page"]})

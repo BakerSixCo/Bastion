@@ -70,7 +70,7 @@
    "topic": "incident-response",
    "question": "How deep of moving water can knock a person off their feet?",
    "expected_file": "FEMA-Are-You-Ready-P-2064-2020.pdf",
-   "expected_phrase": "Six inches of moving water may be enough",
+   "expected_phrase": "of moving water may be enough",
    "source_page": 12
   },
   {
@@ -262,7 +262,7 @@
    "topic": "hunting-fishing-regs",
    "question": "What is the lifetime harvest limit for Rocky Mountain and California bighorn sheep in Idaho?",
    "expected_file": "Idaho-Moose-Sheep-Goat-2025-2026.pdf",
-   "expected_phrase": "harvest more than one Rocky Mountain and one California bighorn sheep",
+   "expected_phrase": "Mountain and one California bighorn sheep",
    "source_page": 33
   },
   {
@@ -414,7 +414,7 @@
    "topic": "foraging",
    "question": "What is the primary use of Arnica?",
    "expected_file": "Special-Forest-Products-Pacific-Northwest-PNW-GTR-513.pdf",
-   "expected_phrase": "primary use is external, not recommended for internal use",
+   "expected_phrase": "primary use is external, not recommended for",
    "source_page": 40
   },
   {
