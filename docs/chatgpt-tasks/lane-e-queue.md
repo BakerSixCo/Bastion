@@ -1,5 +1,7 @@
 # Lane E queue: the radio mesh, simulated (Session 5, `Bastion-chatgpt5`)
 
+**Before every task: `git fetch origin` and read this file from origin (`git show origin/claude/hello-e9r4rq:docs/chatgpt-tasks/lane-e-queue.md`). Claude updates it.**
+
 **Python only: never run Gradle, `adb` or the emulator. Use only the owner-approved Meshtasticator clone; no other
 downloads.** Rules: `AGENTS.md`, `CLAUDE.md`. **No app-code changes.** Every result is labelled **"simulated radio"**,
 and every report states what the simulator does not model. Work in order. When a task is committed, start the next

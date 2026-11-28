@@ -16,7 +16,9 @@ The limit is the machine, not the number of sessions: 31.6 GB RAM with ~0.5 GB a
 Gradle build would make every worker slower, so the two sessions split by resource, not by topic:
 
 **STANDING ORDER for every session: when your task is committed, start the next task in your lane's queue
-immediately. Do not wait to be asked.** Read the task file first. If your queue is empty, say so in your report and
+immediately. Do not wait to be asked. Before every new task, run `git fetch origin` and read your queue FROM
+ORIGIN (`git show origin/claude/hello-e9r4rq:docs/chatgpt-tasks/lane-X-queue.md`), because Claude reorders
+and adds tasks and your worktree's copy goes stale.** Read the task file first. If your queue is empty, say so in your report and
 Claude adds more.
 
 **Each lane's full ordered queue is in its own file. Read yours: `lane-a-queue.md` … `lane-e-queue.md`.**
@@ -142,7 +144,7 @@ Deeper backlog, staged from the same survey (Claude writes the full spec when on
 
 ## Not for ChatGPT (Claude / Fable / owner)
 
-**Owner decision pending (Claude recommends YES): enforce `historic` on the phone.** The manifest's `historic` flag
+**Owner APPROVED 2026-11-28: measure, then enforce `historic` on the phone.** Lane B `historic-exposure-1` measures, Lane A `historic-enforce-1` builds, and Claude confirms the final list before merge. (The HHS Ship's Medicine Chest is not flagged historic: trimming its pp. 264–267 is still a separate pending decision.) The manifest's `historic` flag
 means "not used for safety steps", but nothing under `android/` reads it, so dated guides are searched and citable
 like current ones. Lane D (`safety-values-audit-1`, Claude-reviewed) found the hazards this lets through: CPR **5:1**
 in NEETS-19 (1998, *flagged* historic) and CPR **15:2** in the HHS Ship's Medicine Chest (2003, not flagged). Proposal:

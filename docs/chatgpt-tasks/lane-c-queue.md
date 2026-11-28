@@ -1,5 +1,7 @@
 # Lane C queue: what the phone's text really is (Session 3, `Bastion-chatgpt3`)
 
+**Before every task: `git fetch origin` and read this file from origin (`git show origin/claude/hello-e9r4rq:docs/chatgpt-tasks/lane-c-queue.md`). Claude updates it.**
+
 **PC-light: one JVM at a time with `-Xmx1g`, plain `javac`/`java`; never Gradle, `adb` or the emulator. No app-code
 changes, no network.** Rules: `AGENTS.md`, `CLAUDE.md`. Stay off card/flow text, `ai/CheckedAnswer.kt` (read only
 where a task says so), `ai/QueryPlan.kt`, Meshtastic device pages and route math. Work in order. When a task is
