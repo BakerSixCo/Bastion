@@ -674,7 +674,7 @@ class LibraryStore private constructor(
         private const val DOCS_PROVENANCE = "From BASTION's docs folder"
         /** Subfolder of each docs folder for reference-tier (community or volunteer-written) documents. */
         const val REFERENCE_DIR = "reference"
-        private const val MAX_CANDIDATES = 5000
+        private const val MAX_CANDIDATES = 20000
 
         @Volatile
         private var inst: LibraryStore? = null
