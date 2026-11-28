@@ -1,5 +1,7 @@
 # Lane D queue: life-safety evidence (Session 4, `Bastion-chatgpt4`)
 
+**Before every task: `git fetch origin` and read this file from origin (`git show origin/claude/hello-e9r4rq:docs/chatgpt-tasks/lane-d-queue.md`). Claude updates it.**
+
 **Python only: never run Gradle, `adb` or the emulator. No network.** Rules: `AGENTS.md`, `CLAUDE.md`. **Read-only on
 card and flow text and on the kit and manifest.** You write evidence, never wording. Claude reviews every finding and
 the owner decides. Work in order. When a task is committed, start the next one (standing order). Branch each from the

@@ -1,5 +1,7 @@
 # Lane B queue: search on the PC (Session 2, `Bastion-chatgpt2`)
 
+**Before every task: `git fetch origin` and read this file from origin (`git show origin/claude/hello-e9r4rq:docs/chatgpt-tasks/lane-b-queue.md`). Claude updates it.**
+
 **Python only: never run Gradle, `adb` or the emulator. No app-code changes, no network.** Rules: `AGENTS.md`,
 `CLAUDE.md`. Stay off card/flow text, `ai/CheckedAnswer.kt`, `ai/QueryPlan.kt`, Meshtastic device pages and route
 math. **Never look at or tune on `tools/model-eval/kit-coverage-v1-holdout.json`.** Work in order. When a task is
@@ -10,24 +12,15 @@ carries forward.
 |---|---|---|
 | ✅ | `retrieval-mirror-1` | `retrieval-mirror-1.md` |
 | 1 | `retrieval-mirror-2`: parity on phone-faithful text, plus the 5,000-candidate cap study | `retrieval-mirror-2.md` |
-| 2 | `retrieval-screen-1`: rank fixes (cap, U+FFFD, GPU page notes, chunk size) on the tuning set | `retrieval-screen-1.md` |
-| 3 | `zim-mirror-parity-1` | below |
-| 4 | `historic-exposure-1` | below |
+| 2 | **`historic-exposure-1`**: moved up 2026-11-28; the owner approved measure-then-enforce, and Lane A builds the enforcement next | below |
+| 3 | `retrieval-screen-1`: rank fixes (cap, U+FFFD, GPU page notes, chunk size) on the tuning set | `retrieval-screen-1.md` |
+| 4 | `zim-mirror-parity-1` | below |
 | 5 | `retrieval-traps-1` | below |
 | 6 | `enrichment-zim-notes-1` (needs the GPU's Appropedia notes, about 12 h) | below |
 
 ---
 
-## 3. `zim-mirror-parity-1`: make the mirror trustworthy on ZIM search
-
-The mirror reproduces `RetrievalEvalTest` 13/13, but ZIM search goes through Python libzim, not Android's libkiwix,
-and you noted that candidate order across the two bindings is unverified. Reproduce **`ZimRetrievalEvalTest`**
-(androidTest; WikiMed only; the test assumes WikiMed is the only open archive) in the mirror: the same questions,
-pass rule and expected articles. Report per case whether the mirror passes and why it doesn't where it fails
-(missing match percentage at `ZimLibrary.kt:359`, title-suggestion order, HTML cleanup). **Done when:** a report shows
-14/14 or explains every gap, so ZIM-side experiments can be trusted or are clearly marked untrusted.
-
-## 4. `historic-exposure-1`: how often does an outdated source reach the answer step?
+## 2. `historic-exposure-1`: how often does an outdated source reach the answer step?
 
 The phone **ignores the manifest's `historic` flag** (nothing under `android/` reads it), so dated guides are searched
 like current ones. Lane D found outdated life-safety text in them: CPR **5:1** in NEETS-19 (1998, flagged historic),
@@ -36,7 +29,16 @@ CPR **15:2** in the HHS Ship's Medicine Chest (2003). Using the mirror on phone-
 life-safety questions built from Lane D's quantity list (CPR ratio, bleach dose, boil time, frostbite rewarming,
 tourniquet). Report how often a `historic`-flagged document (`tools/kit/sources.json` flags), or HHS 2003, appears in
 the top-5 passages, and for which questions. **Then** measure the effect of excluding historic documents from Ask: hits
-lost, outdated passages removed. This is evidence for the owner's decision on enforcing `historic` on the phone.
+lost, outdated passages removed. This is evidence for Claude's final historic list: Lane A's `historic-enforce-1` is built in parallel, and Claude confirms which documents it excludes from these numbers before it merges. Flag every question whose **only** good passage is in a historic document.
+
+## 4. `zim-mirror-parity-1`: make the mirror trustworthy on ZIM search
+
+The mirror reproduces `RetrievalEvalTest` 13/13, but ZIM search goes through Python libzim, not Android's libkiwix,
+and you noted that candidate order across the two bindings is unverified. Reproduce **`ZimRetrievalEvalTest`**
+(androidTest; WikiMed only; the test assumes WikiMed is the only open archive) in the mirror: the same questions,
+pass rule and expected articles. Report per case whether the mirror passes and why it doesn't where it fails
+(missing match percentage at `ZimLibrary.kt:359`, title-suggestion order, HTML cleanup). **Done when:** a report shows
+14/14 or explains every gap, so ZIM-side experiments can be trusted or are clearly marked untrusted.
 
 ## 5. `retrieval-traps-1`: what does search hand the model when the kit has no answer?
 
