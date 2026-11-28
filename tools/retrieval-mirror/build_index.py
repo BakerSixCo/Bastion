@@ -10,6 +10,8 @@ import sqlite3
 from tempfile import NamedTemporaryFile
 from unicodedata import category
 
+from import_order import order_device_imports, read_transfer_ledger
+
 
 DEFAULT_KIT = Path("C:/Users/owner/StudioProjects/Bastion/tools/kit")
 DEFAULT_DB = Path(__file__).with_name("index.sqlite3")
@@ -347,12 +349,14 @@ def _usable_pdf_text(text, size):
     return False
 
 
-def _populate(db, kit, cache_dir, device_log, extract_missing):
+def _populate(db, kit, cache_dir, device_log, extract_missing, transfer_ledger, resume_last):
     docs_dir = kit / "docs"
     if not docs_dir.is_dir() or not cache_dir.is_dir():
         raise ValueError(f"Expected directories {docs_dir} and {cache_dir}")
     files = _kit_documents(docs_dir)
     observed = read_device_imports(device_log) if device_log is not None else None
+    if transfer_ledger is not None:
+        files = order_device_imports(files, docs_dir, observed, read_transfer_ledger(transfer_ledger), resume_last)
     result = BuildResult()
     seen = set()
     for path, size, provenance in files:
@@ -416,8 +420,13 @@ def _populate(db, kit, cache_dir, device_log, extract_missing):
     return result
 
 
-def build_index(kit, db_path, *, text_cache=None, device_log=None, extract_missing=False):
+def build_index(kit, db_path, *, text_cache=None, device_log=None, extract_missing=False,
+                transfer_ledger=None, resume_last=()):
     """Build a fresh database beside the destination and replace it on success."""
+    if transfer_ledger is not None and device_log is None:
+        raise ValueError("transfer_ledger requires device_log")
+    if resume_last and transfer_ledger is None:
+        raise ValueError("resume_last requires transfer_ledger")
     if extract_missing:
         # Fail before building if the optional, preinstalled parser is absent.
         import pypdfium2  # noqa: F401
@@ -427,7 +436,7 @@ def build_index(kit, db_path, *, text_cache=None, device_log=None, extract_missi
     try:
         with closing(connect(staged)) as db, db:
             cache_dir = kit / ".textcache" if text_cache is None else text_cache
-            result = _populate(db, kit, cache_dir, device_log, extract_missing)
+            result = _populate(db, kit, cache_dir, device_log, extract_missing, transfer_ledger, resume_last)
         staged.replace(db_path)
         return result
     finally:
@@ -440,10 +449,14 @@ def main():
     parser.add_argument("--db", type=Path, default=DEFAULT_DB, help="Output SQLite database")
     parser.add_argument("--text-cache", type=Path, help="Page-delimited PDF cache (default: KIT/.textcache)")
     parser.add_argument("--device-log", type=Path, help="Limit to paths logged as INDEXED in a Lane A kit evaluation")
+    parser.add_argument("--transfer-ledger", type=Path, help="Infer import cohorts from Lane A transfer.csv")
+    parser.add_argument("--resume-last", action="append", default=[], metavar="PATH",
+                        help="Place an indexed kit file imported after a restart at the end")
     parser.add_argument("--extract-missing", action="store_true", help="Use installed PDFium for uncached PDFs")
     args = parser.parse_args()
     result = build_index(args.kit, args.db, text_cache=args.text_cache,
-                         device_log=args.device_log, extract_missing=args.extract_missing)
+                         device_log=args.device_log, extract_missing=args.extract_missing,
+                         transfer_ledger=args.transfer_ledger, resume_last=args.resume_last)
     print(f"{result.documents} documents, {result.chunks} chunks in {args.db}")
     print(f"Sources: {result.cached_pdfs} cached PDFs, {result.extracted_pdfs} PDFium PDFs, {result.plain_text} text files")
     for label, values in (("Missing", result.missing), ("Rejected", result.rejected), ("Duplicate", result.duplicate)):
