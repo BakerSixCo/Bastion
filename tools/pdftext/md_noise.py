@@ -49,8 +49,30 @@ class Mark:
         return self.pieces[-1][1]
 
 
+def loose_table_rows(lines, positions):
+    """Recognize runs of converted table rows that have no Markdown rule."""
+    run, previous = [], -2
+    for i, (line, pipes) in enumerate(zip(lines, positions)):
+        if not line.strip():
+            continue
+        candidate = (
+            len(pipes) >= 2 and not line.lstrip().startswith(("#", "- ", "* ", "> ", "~~~", "`"))
+            and all((at == 0 or line[at - 1].isspace()) and
+                    (at + 1 == len(line) or line[at + 1].isspace()) for at in pipes)
+        )
+        if not candidate or i - previous > 2 or (run and len(positions[run[-1]]) != len(pipes)):
+            if len(run) >= 3:
+                yield from run
+            run = []
+        if candidate:
+            run.append(i)
+        previous = i
+    if len(run) >= 3:
+        yield from run
+
+
 def table_pipes(text):
-    """Find pipes in outer-pipe rows and delimiter-backed internal-pipe rows."""
+    """Find outer-pipe, delimiter-backed, and recurring converted rows."""
     lines = text.splitlines(keepends=True)
     positions = [[match.start() for match in PIPE.finditer(line)] for line in lines]
     table = set()
@@ -68,11 +90,12 @@ def table_pipes(text):
             if not positions[j]:
                 break
             table.add(j)
+    table.update(loose_table_rows(lines, positions))
     start = 0
     for i, (line, pipes) in enumerate(zip(lines, positions)):
         if i in table:
             for position in pipes:
-                yield (start + position, start + position + 1)
+                yield start + position, start + position + 1
         start += len(line)
 
 
@@ -191,7 +214,7 @@ def audit_document(text, name):
     indexed_counts = Counter(features[index].kind for index in staying)
     doc = {
         "source": name, "source_utf16": len(units), **totals,
-        **{f"raw_{k}": raw_counts[k] for k in CATEGORIES},
+            **{f"raw_{k}": raw_counts[k] for k in CATEGORIES},
         **{f"body_{k}": indexed_counts[k] for k in CATEGORIES},
         **{f"chunks_{k}": affected[k] for k in CATEGORIES},
         **{f"heading_{k}": heading_markup_count[k] for k in CATEGORIES},
