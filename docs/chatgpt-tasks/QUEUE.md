@@ -187,6 +187,8 @@ found its plain-lidocaine ceiling of **50 cc of 1% = 500 mg**, against WHO's **4
   `normalize-fix-1`). The PC mirror gets 23/44 but matches the device's top-3 on only 9.6%. Suspects: the unordered
   5,000-candidate cap (common words like "license" fill it with hunting-regulation chunks) and bundle PDFs extracted
   from ZIMs crowding the top-5. Next: `device-db-export-1` (A), then `device-db-parity-1` (B), then `cap-fix-1`.
+- **Lane A database snapshot ready for Lane B.** The verified `bastion.db` and `doc-inventory.csv` are in
+  `C:\Users\ccie5\StudioProjects\Bastion-chatgpt\tools\kit\out\device-db\`. [Export report](device-db-export-1-report.md)
 - **Simulated radio:** 4 × 200 B parts at a 4 s gap left **66.5–94.0%** of LongFast asks with an *incomplete* answer
   over 3–4 links. This is not used for any decision until `meshsim-validate-1` checks it.
 - `ZimRetrievalEvalTest` is **13/14** (the gate is 14/14): `zim-eval-14-1` is investigating.
