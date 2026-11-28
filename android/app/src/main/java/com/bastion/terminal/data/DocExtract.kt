@@ -142,7 +142,8 @@ object DocExtract {
 
     /** PDF text: join hyphenated line breaks, keep blank lines as paragraph breaks. */
     fun normalizePdf(t: String): String =
-        t.replace("\r", "")
+        t.replace('\uFFFD', ' ')
+            .replace("\r", "")
             .replace(Regex("(\\p{L})-\\n(\\p{Ll})"), "$1$2")
             .replace(Regex("[ \\t]+"), " ")
             .replace(Regex("\\n{3,}"), "\n\n")
