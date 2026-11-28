@@ -144,12 +144,16 @@ Deeper backlog, staged from the same survey (Claude writes the full spec when on
 
 ## Not for ChatGPT (Claude / Fable / owner)
 
-**Claude decision 2026-11-28: the historic list is CONFIRMED as all 13 manifest-flagged documents.** Lane B's
+**OWNER RULE 2026-11-28: "We should not create coverage gaps."** Historic and dated sources become a **fallback** (used only when no current source strongly covers the question: `historic-fallback-1`), not an exclusion. `historic-enforce-1` is not merged as an exclusion; it merges together with the fallback change. Proven-wrong passages are removed by **surgical trims** only where the trimmed pages are wrong or covered elsewhere (`surgical-trim-evidence-1`). The SOF Medical Handbook (2001) is pinned and flagged historic (→ fallback), **not excluded**: it is the kit's only dental and veterinary source until replacements arrive.
+
+**OWNER DIRECTIVE 2026-11-28: kit gap-fill program approved, including firearms, trapping, tactical and defensive biological material**, within hard boundaries. It is queued as `kit-gapfill-queue.md` (Lane E fetches, D audits every new document, C checks text, A verifies on device, Claude does browser copies, rights drafts in `docs/kit-rights-requests.md`, and the critical tables). **Pending owner answer: which regions beyond Idaho and the Pacific Northwest.**
+
+**Claude decision 2026-11-28: the historic list is all 13 manifest-flagged documents** (now as a fallback). Lane B's
 `historic-exposure-1` (143 docs, 282 evaluated rows) found that excluding them loses **3** kit filename-and-phrase
 hits and **1** questions-v2 cue hit, gains none, and removes the selected NEETS **5:1** CPR passage. That cost is
 acceptable. `historic-enforce-1` merges with this list after Claude's code review.
 
-**Owner decision pending (Claude recommends YES): also keep the SOF Medical Handbook (2001) out of AI answers.** It
+**Superseded by the owner's no-gap rule: the SOF Medical Handbook (2001) becomes a fallback, not an exclusion.** It
 is owner-gated (not in the manifest, so historic enforcement cannot reach it) but on the phone and searchable. Lane D
 found its plain-lidocaine ceiling of **50 cc of 1% = 500 mg**, against WHO's **4 mg/kg (240 mg at 60 kg)**. Lane D's
 `gated-docs-safety-1` audits all 8 gated documents.

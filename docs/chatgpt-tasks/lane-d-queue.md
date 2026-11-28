@@ -83,3 +83,11 @@ across sources under matched conditions, and list every pediatric dose with no w
 the pairing (topic clustering, the subject and condition extraction from your comparator, unit-aware matching), then
 classify as many as possible as contradicted, superseded wording or no newer source. Target fewer than 300 unresolved,
 with precision checked on a random sample of 50. Contradicted items first.
+
+## ∞. `kit-audit-N`: audit every kit gap-fill batch (owner rule)
+
+The owner requires a Lane D safety audit of **every new document** (`kit-gapfill-queue.md`). When a `kit-N` batch is
+staged, run your quantity, dosing and first-aid comparators on its new documents against the newest kit sources, and
+report contradictions worst first. This includes the newly approved firearms, trapping, tactical and defensive
+biological material: check safety values (for example handling and first aid), not tactics. It runs between your
+numbered tasks whenever a batch is waiting.

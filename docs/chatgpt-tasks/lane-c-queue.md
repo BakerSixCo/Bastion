@@ -18,6 +18,8 @@ committed, start the next one (standing order). Branch each from the previous on
 | 6 | **`stream-order-override-1`** (priority: wrong-dose pairings) | below |
 | 7 | `normalize-fix-2-prototype` | below |
 | 8 | `big-pdf-import-1` | below |
+| 5b | **`surgical-trim-evidence-1`** (do it right after `stream-order-override-1`) | below |
+| ∞ | `kit-text-N`: after each kit gap-fill batch lands (see `kit-gapfill-queue.md`) | below |
 
 ---
 
@@ -91,3 +93,19 @@ every other file. Measure host-side PdfBox time per page for each kit PDF, rank 
 importer, and read how `LibraryStore` imports (`LibraryStore.kt:295-376`) to say whether one file blocks all others,
 whether progress or cancellation exists, and what a fix would look like. Also give each giant document's field value
 per megabyte, for the owner's kit decision. Evidence only.
+
+## 5b. `surgical-trim-evidence-1`: remove proven-wrong passages without opening a gap
+
+The owner's rule: **"We should not create coverage gaps."** A trim removes whole pages, so it is safe only when
+**every other statement on those pages** is either also wrong or covered by a current kit source. For each proven-wrong
+passage (NEETS-19's two-person CPR **5:1**, PDF p. 15; the SOF Medical Handbook's plain-lidocaine **50 cc of 1%**
+ceiling; the HHS 15:2 checklist is already trimmed; plus any new ones from Lane D's `gated-docs-safety-1`), give:
+the exact PDF page range and printed labels; everything else on those pages; for each of those other statements,
+whether a current kit source covers it (document and page); and a verdict: **trim** (no gap), **narrower trim**, or
+**cannot trim without a gap**. For the last case, describe the smallest alternative, such as a passage-level exclusion
+rule, as evidence for Claude. Claude runs `kit.py trim`; you never edit the kit.
+
+## ∞. `kit-text-N`: text checks for every kit gap-fill batch
+
+When a `kit-N` batch from `kit-gapfill-queue.md` is staged, run your phone-faithful PdfBox extraction on its PDFs and
+report: text-layer pass or reject, glued tokens, column splices and pair risk, and any eval anchors affected.
