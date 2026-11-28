@@ -8,6 +8,10 @@ text, `ai/CheckedAnswer.kt`, `ai/QueryPlan.kt`, Meshtastic device pages and rout
 committed, start the next one (standing order). Each task branches from `origin/claude/hello-e9r4rq` unless its spec
 says otherwise.
 
+**ORDER NOW (Claude, 14:35), after `historic-fallback-1`:** `kit-trim-swap-1` (gets the 15:2 CPR checklist off the
+phone) → `device-db-export-1` (unblocks Lane B) → **`cap-fix-1`** → **`trap-answer-test-1`** → `zim-eval-14-1` →
+`release-smoke-1` AI re-check → Section D. Do **not** stop between tasks.
+
 | # | Task | Spec |
 |---|---|---|
 | 1 | `kit-3-measure`: commit the report (the measurement ran at 12:26) | `kit-3.md` and the board |
@@ -71,3 +75,25 @@ by `pair-splice-risk-1`).
 
 **Kit gap-fill program (owner directive 2026-11-28):** after each kit batch Claude accepts, run `kit-device-N` (a test
 subset on the emulator, eval baselines unchanged). See `kit-gapfill-queue.md`.
+
+## `cap-fix-1`: a bounded 20,000-candidate cap on the phone (device trial)
+
+Lane B's `retrieval-screen-1` (PC mirror, full PdfBox corpus): the unordered `LIMIT 5000` candidate fetch
+(`data/LibraryStore.kt:446-449`, `MAX_CANDIDATES` at `:659`) starves BM25. A **20,000** cap together with the U+FFFD
+cleanup raised kit-coverage tuning from **50/59 to 57/59**, with three kit-question regressions (**`rr01`, `rr02`,
+`wx02`**). On the device, kit-coverage is **32/56 tuning, 16/35 holdout**, and 42 of the 43 misses are search misses.
+Set `MAX_CANDIDATES = 20000`, with no other change. On the emulator: `RetrievalEvalTest` 13/13,
+`ZimRetrievalEvalTest`, `KitRetrievalEvalTest` (kit-3's set), and kit-coverage **tuning only** (the holdout is
+measured once, at the end). Check `rr01`, `rr02` and `wx02` specifically, and measure **retrieval latency** per
+question before and after (log `SystemClock.elapsedRealtime()` around `retrieve`; report median and p95). Report it
+and leave it for Claude's decision; do not merge.
+
+## `trap-answer-test-1`: do the answer checks hold on the riskiest no-answer questions?
+
+Lane B's `retrieval-traps-1` found that for **21 of 38** trap (unanswerable) questions search returns at least one
+**risk-3** passage: a plausible number or instruction from a nearby subject. Those questions are listed worst first
+in its report on `chatgpt/retrieval-traps-1`. With the model installed (storage now allows it), run each of the 21
+through the **real** checked-answer path on the emulator (the existing `CheckedAnswerEvalTest` harness, a copy of its
+question file containing only these traps). The pass condition is exactly `Grounding.NO_ANSWER` for every one. **Any
+shown answer is a wrong-answer bug:** report the trap, the shown answer, the cited passage and which check passed.
+**Do not change `ai/CheckedAnswer.kt` or `ai/QueryPlan.kt`**: Claude owns the fix.
