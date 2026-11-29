@@ -116,5 +116,52 @@
       62
     ],
     "reason": "Paired temperature labels disagree. The hypothermia boundary and thermometer wording differ from Army TB MED 508, while oral intake and deep frostbite passages omit material alertness and delayed-care/no-refreezing conditions."
+  },
+  {
+    "file": "FDA-Insulin-Storage-Switching-Emergency.md",
+    "lines": [
+      117,
+      131
+    ],
+    "reason": "The fallback split is fixed at 70/30 even though the same source lists products with other component proportions, including 75/25. Product-specific or clinician confirmation is required for switching."
+  },
+  {
+    "file": "FDA-Insulin-Storage-Switching-Emergency.md",
+    "lines": [
+      25,
+      25
+    ],
+    "reason": "The generic two-week ceiling for diluted insulin omits products with shorter formulation- and temperature-specific stability limits in installed MedlinePlus."
+  },
+  {
+    "file": "EPA-816-F-05-021-What-to-Do-After-the-Flood.pdf",
+    "pages": [
+      2
+    ],
+    "reason": "Step 8 can be read as potable clearance before follow-up testing. Only an outside flush is explicit despite earlier treatment of indoor outlets."
+  },
+  {
+    "file": "EPA-Emergency-Disinfection-of-Drinking-Water-2026.md",
+    "lines": [
+      17,
+      17
+    ],
+    "reason": "The paired threshold 5,000 feet and 1,000 meters is internally inconsistent. The two printed values convert to different altitude thresholds."
+  },
+  {
+    "file": "EPA-Emergency-Disinfection-of-Drinking-Water-2026.md",
+    "lines": [
+      33,
+      34
+    ],
+    "reason": "The same-strength teaspoon amounts for two and four gallons do not scale consistently, while the paired drop and teaspoon approximations lack a calibrated conversion."
+  },
+  {
+    "file": "EPA-Emergency-Disinfection-of-Drinking-Water-2026.md",
+    "lines": [
+      49,
+      50
+    ],
+    "reason": "The granular chlorine paragraph lacks a clear label-strength and contact-time condition. The separate iodine paragraph lacks applicable precautions noted by installed CDC guidance."
   }
 ]
