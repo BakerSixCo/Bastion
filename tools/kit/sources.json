@@ -2273,6 +2273,64 @@
         "source-url-unrecorded",
         "licence-unconfirmed"
       ]
+    },
+    {
+      "id": "nws-heat-illness",
+      "file": "reference/NWS-Heat-Cramps-Exhaustion-Stroke.md",
+      "title": "Heat Cramps, Exhaustion, Stroke",
+      "publisher": "NOAA National Weather Service",
+      "edition": null,
+      "sha256": "3b6301c10bf74e8fa41e4c432319d59d77c332797b8ba2e32da86ea3b456eb76",
+      "origin": "derived",
+      "url": "https://www.weather.gov/safety/heat-illness",
+      "licence": "U.S. Government public domain, 17 U.S.C. \u00a7 105. No separate work-specific licence notice. Original federal text credited in the extract.",
+      "tier": "reference",
+      "flags": [
+        "edition-unrecorded"
+      ],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://www.weather.gov/safety/heat-illness SHA-256 7c046e14b553ec44a7a94bae146a604771a9b1e962042f7eb55a9879d7750690",
+        "--root-class cms-content; text and source attribution only."
+      ]
+    },
+    {
+      "id": "nws-cold-frostbite",
+      "file": "reference/NWS-During-Extremely-Cold-Weather.md",
+      "title": "During Extremely Cold Weather",
+      "publisher": "NOAA National Weather Service",
+      "edition": null,
+      "sha256": "c0a399c5b382746573f151ea1df1ee0d17aaec500428cb061d61d8621d41f315",
+      "origin": "derived",
+      "url": "https://www.weather.gov/safety/cold-during",
+      "licence": "U.S. Government public domain, 17 U.S.C. \u00a7 105. No separate work-specific licence notice. Original federal text credited in the extract.",
+      "tier": "reference",
+      "flags": [
+        "edition-unrecorded"
+      ],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://www.weather.gov/safety/cold-during SHA-256 72d17f53de3e1854ea2d7216414c17e354895f05c41bd5d47c4f8bbe7cbe0f1b",
+        "--root-class cms-content; text and source attribution only."
+      ]
+    },
+    {
+      "id": "epa-water-decon-customers",
+      "file": "reference/EPA-Water-Decontamination-FAQ-for-Customers-2026.md",
+      "title": "Water Decontamination Frequently Asked Questions for Customers",
+      "publisher": "U.S. Environmental Protection Agency",
+      "edition": "2026-09-21",
+      "sha256": "93f8cdc223b4ccae49c3bdf4ed88b014cb76564abdfa2dea4e541d91a2e1ef20",
+      "origin": "derived",
+      "url": "https://www.epa.gov/waterutilityresponse/water-decontamination-frequently-asked-questions-customers",
+      "licence": "U.S. Government public domain, 17 U.S.C. \u00a7 105. No separate work-specific licence notice. Original federal text credited in the extract.",
+      "tier": "reference",
+      "flags": [],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://www.epa.gov/waterutilityresponse/water-decontamination-frequently-asked-questions-customers SHA-256 ebe20d86a7707345adf023821f1b76a84aa6d5f011d4aa6b0d4f9db8bd1dc009",
+        "--root-class article; text and source attribution only."
+      ]
     }
   ]
 }
