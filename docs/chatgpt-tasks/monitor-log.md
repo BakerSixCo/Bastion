@@ -2,6 +2,12 @@
 
 Newest first. Three lines per cycle: health, actions, needs owner.
 
+## 2026-11-28 18:31 (cycle 6b, refill)
+- S2 and S3 nearly empty (S3 ran idle_wait at 18:22). S4 no activity in its folder yet; S5 still not started.
+- Blessed `normalize2-mirror-1` (B) and `trim-text-check-1` (C). 9 more traps exposed at 20,000 -> Lane A trap gate
+  now all 38. Queued B: `negatives-floor-1`, `heading-terms-1`, `zim-articles-1`; C: `table-row-evidence-1`,
+  `low-text-pages-1`, `zim-text-audit-1`. Demoted `normalize-fix-2` (no retrieval change).
+
 ## 2026-11-28 18:12 (cycle 6)
 - Health: NPU, GPU running; RAM 1.6 GB free. S1 on `checked-answer-eval-1`; **S2 and S3 running fast** (8 tasks since
   17:26); S4, S5 still not started after the owner's re-paste (watching).

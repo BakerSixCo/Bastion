@@ -10,7 +10,7 @@ text, `ai/CheckedAnswer.kt`, `ai/QueryPlan.kt`, Meshtastic device pages and rout
 committed, start the next one (standing order). Each task branches from `origin/claude/hello-e9r4rq` unless its spec
 says otherwise.
 
-**ORDER NOW (Claude, 18:10):** finish `checked-answer-eval-1` → **`identify-rule-1`** → `release-package-2` (only if both show 0 wrong) → **`eval-trim-alias-1`** (quick) → `cap-reserve-1` → `normalize-fix-2` → `radio-one-message-1` → `zim-eval-14-1` → `kit-coverage-holdout-2` → `release-smoke-fix-1` → `stream-order-apply-1` → Section D. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
+**ORDER NOW (Claude, 18:10):** finish `checked-answer-eval-1` → **`identify-rule-1`** → `release-package-2` (only if both show 0 wrong) → **`eval-trim-alias-1`** (quick) → `cap-reserve-1` → `radio-one-message-1` → `zim-eval-14-1` → `kit-coverage-holdout-2` → `release-smoke-fix-1` → `stream-order-apply-1` → `normalize-fix-2` (demoted: 0 retrieval change in the mirror) → Section D. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
 
 | # | Task | Spec |
 |---|---|---|
@@ -187,8 +187,10 @@ search or model call (`CheckedAnswer.isSpecimenEdibility`, `Failed.IDENTIFY`, a 
 it; it has **not been compiled**. Check out that branch (do not change the rule; report problems to Claude):
 1. `:app:testDebugUnitTest` (new `CheckedAnswerTest` cases; `RegexLiteralPortabilityTest`), then install and run
    `RegexInitializationSmokeTest` on the emulator (Android ICU must accept the new patterns).
-2. Re-run the **20-trap set** with `CheckedAnswerEvalTest` (same fixture as `trap-answer-test-1-cap20k`): pass is
-   **20/20 exactly `NO_ANSWER`**, with `o05` at stage `identify`.
+2. Run **all 38 traps** (every `topic: unanswerable` case in `kit-questions.json` and `kit-coverage-v1.json`, every
+   `cat: absent` case in `questions-v2.json`; Lane B's `trap-exposure-20k-1` lists them) with `CheckedAnswerEvalTest`:
+   pass is **38/38 exactly `NO_ANSWER`**, with `o05` at stage `identify`. Lane B found 9 more traps with risk-3
+   passages at 20,000 (12 → 21), so this is the real answer gate for the 20,000 cap.
 3. In Ask on the emulator, ask o05's wording and one general question (`what wild berries are poisonous`): the first
    shows no answer with the IDENTIFY reason and nothing searched; the second goes through the normal path.
 Commit the report on `chatgpt/identify-rule-1`. Claude blesses the branch.
