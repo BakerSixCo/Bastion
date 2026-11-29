@@ -21,6 +21,9 @@ import sys
 import time
 import datetime
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import checkin  # noqa: E402
+
 BRANCH = "origin/claude/hello-e9r4rq"
 LANES = {c: f"docs/chatgpt-tasks/lane-{c.lower()}-queue.md" for c in "ABCDE"}
 SHARED = ["docs/chatgpt-tasks/QUEUE.md", "docs/chatgpt-tasks/kit-gapfill-queue.md"]
@@ -46,6 +49,7 @@ def stamp():
 
 
 def main():
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     ap = argparse.ArgumentParser()
     ap.add_argument("lane", nargs="?", help="A-E; optional: the worktree folder decides it")
     ap.add_argument("--minutes", type=int, default=60, help="give up and report STILL IDLE after this long")
@@ -71,6 +75,7 @@ def main():
             print(f"{stamp()} fetch failed: {f.stderr.strip()[:300]}")
             return 2
         cur = snapshot(lane)
+        checkin.record("idle-wait")   # heartbeat Claude reads (bastion-checkin.json)
         if cur != last:
             seen_file.write_text(cur)
             why = "first check" if not last else "the queue or board changed"
