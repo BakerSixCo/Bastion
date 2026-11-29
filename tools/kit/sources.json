@@ -4442,6 +4442,32 @@
         "https://www.epa.gov/waterutilityresponse/water-decontamination-frequently-asked-questions-customers SHA-256 ebe20d86a7707345adf023821f1b76a84aa6d5f011d4aa6b0d4f9db8bd1dc009",
         "--root-class article; text and source attribution only."
       ]
+    },
+    {
+      "id": "michigan-mi-medic",
+      "file": "reference/Michigan-MDHHS-MI-MEDIC-Pediatric-Emergency-Reference-4.1.5.pdf",
+      "title": "Michigan Medication Emergency Dosing and Intervention Cards (MI-MEDIC), digital v4.1.5",
+      "publisher": "Michigan Department of Health and Human Services and Western Michigan University Homer Stryker M.D. School of Medicine",
+      "edition": "2024-04",
+      "sha256": "4ff7433d0435012b9eb51166b2cbf8999a5b1c8307e83b0a5af707db49efddaa",
+      "origin": "url",
+      "url": "https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Inside-MDHHS/Policy-and-Planning/EMS/New-Uploads/23-5-30/2441-MI-MEDIC-415-FINAL-%28002%29.pdf?rev=89c0409ad95d41c7af503ce4485083ea",
+      "licence": "\u201cMI-MEDIC by MDHHS, WMed is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License.\u201d Attribution, noncommercial sharing, unchanged original only.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "who-child-pneumonia-diarrhoea",
+      "file": "reference/WHO-Guideline-Management-Pneumonia-and-Diarrhoea-in-Children-9789240103412.pdf",
+      "title": "Guideline on management of pneumonia and diarrhoea in children up to 10 years of age",
+      "publisher": "World Health Organization",
+      "edition": "2024-12-31",
+      "sha256": "12876606e78ede37f4744b76b1dbfe0de00d25b12b0d90eca0a0cf0e53d631cf",
+      "origin": "url",
+      "url": "https://iris.who.int/server/api/core/bitstreams/bddcc725-8ffd-4d38-bec4-d6ead2904911/content",
+      "licence": "\u00a9 World Health Organization 2024. Some rights reserved. Creative Commons Attribution-NonCommercial-ShareAlike 3.0 IGO. Attribution, noncommercial sharing, same licence for adaptations. Work-specific conditions cover third-party material and WHO identity.",
+      "tier": "reference",
+      "flags": []
     }
   ]
 }
