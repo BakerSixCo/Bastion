@@ -428,5 +428,76 @@
       145
     ],
     "reason": "The ventilation assurances depend on the training page's material, amount and duration conditions. P. 145 also recommends local exhaust. Hold these statements against generalized solder-fume or confined-space advice."
+  },
+  {
+    "file": "NWCG-IRPG-Incident-Response-Pocket-Guide-PMS-461-2025.pdf",
+    "pages": [
+      126,
+      127,
+      128
+    ],
+    "reason": "P. 126's brief burn oral-fluid and impaled-eye instructions omit intervention limits preserved in installed shock and eye trauma sources. P. 127 gives the general two-rescuer 30:2 ratio without specifying the child distinction. P. 128's sweating-to-dry-skin wording and generic cooling-first snippet need the exertional presentation and emergency-activation conditions preserved by the specialist sources."
+  },
+  {
+    "file": "NCVEC-Technician-Question-Pool-2026-2030-Answers.md",
+    "lines": [
+      1266,
+      1270
+    ],
+    "reason": "The answer-only fragment omits the RF multiple-choice alternatives and exposes a context-dependent frequency as a standalone result. The duty-cycle example does not identify transmit-time density versus the time-averaged limit."
+  },
+  {
+    "file": "NOAA-NWS-Cloudwise-Cloud-Chart.pdf",
+    "pages": [
+      1,
+      2
+    ],
+    "reason": "In PdfBox, the cloud-panel rows and the separate hypothetical forecast impact panels interleave. The rendered chart and legend preserve independent labels. Hold the flattened pages."
+  },
+  {
+    "file": "NOAA-US-Coast-Pilot-7-General-Information-2026.pdf",
+    "pages": [
+      20,
+      21
+    ],
+    "reason": "The original cold-water table repeats exact 32 and 77 °F boundaries across rows with different outcomes. Its estimates and associated mortality wording require scope, and another installed specialist table uses a different indefinite band. P. 21 prints a substantially lower frostbite skin-temperature range than the Army cold-injury guide and mentions pure oxygen without preserving provider scope in the excerpt."
+  },
+  {
+    "file": "NCVEC-Technician-Question-Pool-2026-2030-Answers.md",
+    "lines": [
+      1205,
+      1206
+    ],
+    "reason": "The answer-only scope says for all AC-powered equipment. CPSC 513 preserves marked double-insulation as a separate household portable-tool design."
+  },
+  {
+    "file": "Navy-NEETS-Module-21-Test-Methods-and-Practices-Troubleshooting-NAVEDTRA-14193A.pdf",
+    "pages": [
+      246
+    ],
+    "reason": "This unkeyed multiple-choice page includes a false electrical-shock-protection distractor. The primary p. 66 text describes shock risk instead."
+  },
+  {
+    "file": "NCHFP-Drying.md",
+    "lines": [
+      11,
+      11
+    ],
+    "reason": "The single overview paragraph names jerky alongside a generic no-refrigeration assertion. The directly matched USDA FSIS home-jerky source retains validated process and storage conditions."
+  },
+  {
+    "file": "NIH-NIDCR-Brushing-Information-for-Caregivers.pdf",
+    "pages": [
+      3
+    ],
+    "reason": "The isolated alternative to drink water when an older adult cannot rinse omits safe swallowing. The installed dysphagia reference separately evaluates thin liquids and aspiration risk."
+  },
+  {
+    "file": "NIH-NCCIH-Chinese-Medicine-and-Herbs-at-a-Glance-2026.md",
+    "lines": [
+      2907,
+      2907
+    ],
+    "reason": "The elderberry line combines raw fruit and other plant tissues with an unqualified cooking statement. Hold it against specimen-level food safety or general tissue clearance answers."
   }
 ]
