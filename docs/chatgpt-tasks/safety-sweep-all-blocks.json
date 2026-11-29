@@ -382,5 +382,51 @@
       6
     ],
     "reason": "The short open-fracture prophylaxis row gives a coverage-based stopping condition without the final-fixation qualifier on p. 5. The hold targets isolated retrieval of the shortened row."
+  },
+  {
+    "file": "Navy-NEETS-Module-19-Technicians-Handbook-Safety-and-Tools-NAVEDTRA-14191.pdf",
+    "pages": [
+      10,
+      11,
+      12,
+      14,
+      15,
+      17,
+      18,
+      19,
+      22,
+      23
+    ],
+    "reason": "The 1998 handbook's energized-contact rescue wording omits the high-voltage stand-off condition. Pp. 14–15 contain superseded manual CPR ratios. P. 22 permits oral fluids in a first-aid shock section and p. 23 describes loss of sweating categorically in exertional heatstroke. Pp. 11–12 include superseded ventilation, hard effectiveness cutoff and untrained-rescuer language. Pp. 17–19 condition tourniquet use on an intervening pressure-point sequence and omit current placement qualifiers in isolated advice."
+  },
+  {
+    "file": "Navy-NEETS-Module-01-Matter-Energy-and-Direct-Current-NAVEDTRA-14173A.pdf",
+    "pages": [
+      266,
+      267
+    ],
+    "reason": "The electrical-injury passage relies on outdated breathing assessment and an unsupported revival statistic. It puts ventilation ahead of summoning help and its energized-contact extraction omits the modern high-voltage scope."
+  },
+  {
+    "file": "Navy-NEETS-Module-02-Alternating-Current-and-Transformers-NAVEDTRA-14174A.pdf",
+    "pages": [
+      225
+    ],
+    "reason": "The electrical-injury page uses superseded artificial-respiration cessation, shock positioning and oral-fluid instructions. Installed current electrical-injury and shock references retain activation and injury-specific limits."
+  },
+  {
+    "file": "Navy-NEETS-Module-07-Solid-State-Devices-and-Power-Supplies-NAVEDTRA-14179A.pdf",
+    "pages": [
+      107
+    ],
+    "reason": "The page describes direct chassis contact to discharge static without an explicit verified-grounding or isolation condition. Its own p. 275 describes fatal contact risk from an ungrounded chassis, and CPSC 513 separates static from hazardous appliance shocks."
+  },
+  {
+    "file": "Navy-NEETS-Module-04-Conductors-Wiring-Soldering-and-Schematics-NAVEDTRA-14176A.pdf",
+    "pages": [
+      144,
+      145
+    ],
+    "reason": "The ventilation assurances depend on the training page's material, amount and duration conditions. P. 145 also recommends local exhaust. Hold these statements against generalized solder-fume or confined-space advice."
   }
 ]
