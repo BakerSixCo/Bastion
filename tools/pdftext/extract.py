@@ -10,17 +10,11 @@ import subprocess
 import tempfile
 import unicodedata
 
+from normalize2 import KOTLIN_WHITESPACE, apply_normalize2
+
 
 HERE = Path(__file__).resolve().parent
 DEFAULT_KIT = HERE.parents[2] / "Bastion" / "tools" / "kit"
-
-
-# Kotlin Char.isWhitespace includes the JVM whitespace and space categories,
-# including nonbreaking spaces and U+001C..U+001F, and excludes U+0085.
-KOTLIN_WHITESPACE = (
-    "\t\n\v\f\r\x1c\x1d\x1e\x1f \u00a0\u1680\u2000\u2001\u2002\u2003\u2004"
-    "\u2005\u2006\u2007\u2008\u2009\u200a\u2028\u2029\u202f\u205f\u3000"
-)
 
 
 def normalize_pdf(raw):
@@ -39,7 +33,7 @@ def normalize_pdf(raw):
     return re.sub(r"\n{3,}", "\n\n", text).strip(KOTLIN_WHITESPACE)
 
 
-def write_cache(staged, destination):
+def write_cache(staged, destination, use_normalize2=False):
     temporary = None
     try:
         with staged.open("rb") as source, tempfile.NamedTemporaryFile(
@@ -51,7 +45,11 @@ def write_cache(staged, destination):
                 page = source.read(size)
                 if len(page) != size:
                     raise ValueError(f"Truncated staged page in {staged.name}")
-                normalized = normalize_pdf(page.decode("utf-8"))
+                text = page.decode("utf-8")
+                if use_normalize2:
+                    normalized = apply_normalize2(normalize_pdf(text.replace("\ufffd", " ")))
+                else:
+                    normalized = normalize_pdf(text)
                 if "\f" in normalized:
                     raise ValueError(f"Extracted page contains a form feed in {staged.name}")
                 output.write(normalized.encode("utf-8") + b"\f")
@@ -82,6 +80,8 @@ def extract(args):
     output = args.output.resolve() if args.output else phone_cache
     if args.stream_order and output == phone_cache:
         raise SystemExit("--stream-order requires a separate --output directory")
+    if args.normalize2 and output == phone_cache:
+        raise SystemExit("--normalize2 requires a separate --output directory")
     pdfs = pdfs_under(docs)
     if args.pdf:
         wanted = {name.lower() for name in args.pdf}
@@ -133,7 +133,7 @@ def extract(args):
 
         output.mkdir(parents=True, exist_ok=True)
         for pdf in pdfs:
-            write_cache(raw_pages / (pdf.name + ".pages"), output / (pdf.name + ".txt"))
+            write_cache(raw_pages / (pdf.name + ".pages"), output / (pdf.name + ".txt"), args.normalize2)
         print(f"Wrote {len(pdfs)} PDF caches to {output}", flush=True)
 
 
@@ -143,6 +143,8 @@ def main():
     parser.add_argument("--output", type=Path, help="cache destination (default: KIT/.textcache-pdfbox)")
     parser.add_argument("--stream-order", action="store_true",
                         help="measure sortByPosition=false in a separate output directory")
+    parser.add_argument("--normalize2", action="store_true",
+                        help="test the current U+FFFD cleanup plus proposed separator changes in a separate cache")
     parser.add_argument("--pdf", action="append", help="extract only this PDF basename; repeat to select more")
     parser.add_argument("--aar", type=Path, help="path to the pinned cached AAR")
     parser.add_argument("--android-jar", type=Path, help="local SDK Android 35 platform JAR")
