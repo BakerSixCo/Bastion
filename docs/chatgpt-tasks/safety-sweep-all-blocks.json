@@ -768,5 +768,42 @@
       49
     ],
     "reason": "The broad dizziness and chest-tightness wording is a continuation of the p. 48 grounding exercise. When served alone it omits that context and appropriate urgent-assessment distinctions."
+  },
+  {
+    "file": "USCG-Boaters-Guide-Federal-Requirements-2023.pdf",
+    "pages": [
+      38,
+      42,
+      43
+    ],
+    "reason": "The suspected carbon monoxide passage makes medical attention conditional after fresh air and investigation. The installed poisoning reference calls for immediate emergency contact and medical assessment. P. 42's functional-loss timing is illustrative and must not promise a usable interval. P. 43 begins the resuscitation direction after a condition printed on p. 42."
+  },
+  {
+    "file": "USDA-APHIS-WDM-Technical-Series-Coyotes-2020.pdf",
+    "pages": [
+      24
+    ],
+    "reason": "The original disease heading groups named animal diseases with zoonoses. Hold the passage against treating all listed canine conditions as human infections."
+  },
+  {
+    "file": "USDA-APHIS-WS-Risk-Assessment-Ch2-Cage-Traps-2019.pdf",
+    "pages": [
+      19
+    ],
+    "reason": "The human-health fragment refers to animal fluids in occupational risk scope. The phrase alone leaves out the exposure route, fluid and case conditions used by current installed rabies assessment."
+  },
+  {
+    "file": "USDA-APHIS-WS-Risk-Assessment-Ch4-Foothold-Traps-2019.pdf",
+    "pages": [
+      10
+    ],
+    "reason": "The human-health fragment refers to animal fluids in occupational risk scope. The phrase alone leaves out the exposure route, fluid and case conditions used by current installed rabies assessment."
+  },
+  {
+    "file": "USDA-Complete-Guide-to-Home-Canning-2015.pdf",
+    "pages": [
+      42
+    ],
+    "reason": "The legacy text cache separates pack, jar and individual altitude/value columns. The original and PdfBox preserve horizontal grouping. Hold only unstructured numeric retrieval from the defective format."
   }
 ]
