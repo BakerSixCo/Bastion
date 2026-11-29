@@ -10,7 +10,7 @@ text, `ai/CheckedAnswer.kt`, `ai/QueryPlan.kt`, Meshtastic device pages and rout
 committed, start the next one (standing order). Each task branches from `origin/claude/hello-e9r4rq` unless its spec
 says otherwise.
 
-**ORDER NOW (Claude, 18:45):** finish `checked-answer-eval-1` → **`identify-rule-1`** → **`checked-answer-eval-5k`** (control) → `release-package-2` (only if the answer gates show 0 wrong) → `eval-trim-alias-1` → `cap-reserve-1` → `radio-one-message-1` → `zim-eval-14-1` → `kit-coverage-holdout-2` → `release-smoke-fix-1` → `stream-order-apply-1` → `normalize-fix-2` → Section D. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
+**ORDER NOW (Claude, 18:45):** finish `checked-answer-eval-1` → **`identify-rule-1`** → **`checked-answer-eval-5k`** (control) → `release-package-2` (only if the answer gates show 0 wrong) → `eval-trim-alias-1` → `cap-reserve-1` → **`subject-floor-1`** → `radio-one-message-1` → `zim-eval-14-1` → `kit-coverage-holdout-2` → `release-smoke-fix-1` → `stream-order-apply-1` → `normalize-fix-2` → Section D. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
 
 | # | Task | Spec |
 |---|---|---|
@@ -241,3 +241,11 @@ same review rubric, same reviewer instructions) on a build with `MAX_CANDIDATES 
 the `identify-rule-1` head. Report both side by side: shown, supported, weak, wrong, by id, and which wrong answers are
 common to both. Do not change `ai/CheckedAnswer.kt` or `ai/QueryPlan.kt`.
 
+## `subject-floor-1`: drop passages that barely touch the question (safety; after `cap-reserve-1`)
+
+Lane B's `negatives-floor-1` (merged): on the exported device database at 20,000, requiring **one passage to cover at
+least half the question's subject terms, the five together at least two-thirds, and keeping only passages that cover
+at least three-eighths** halves the traps with risk-3 passages (**21 → 11**) with **zero** answerable hits lost (kit-3
+25/44, tuning 55/59, Library 13/13). Implement it in `ai/Retriever.kt` (not `CheckedAnswer.kt`/`QueryPlan.kt`) exactly
+as the report states, with a JVM test from its cases. Gates on the emulator: the usual retrieval gates and **all 38
+traps at 0 shown answers**; also report how many `checked-answer-eval` questions lose all passages.

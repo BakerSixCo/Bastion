@@ -10,7 +10,7 @@ math. **Never look at or tune on `tools/model-eval/kit-coverage-v1-holdout.json`
 committed, start the next one (standing order). Branch each task from the previous task's branch so your mirror
 carries forward.
 
-**ORDER NOW (Claude, 18:30):** finish `stream-order-mirror-1` → **`negatives-floor-1`** → `heading-terms-1` → `zim-articles-1` → `enrichment-zim-notes-1` (when the GPU's Appropedia notes finish). Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
+**ORDER NOW (Claude, 19:15):** **`conflict-in-top5-1`** → `combined-config-1` → `bundle-historic-1` → `enrichment-zim-notes-1` (when the GPU's Appropedia notes finish: 9,586 of ~22,300 at 18:58). Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
 
 | # | Task | Spec |
 |---|---|---|
@@ -155,3 +155,25 @@ does not index; `md-noise-audit-1` saw 1,035 NOAA station chunks the same way. I
 
 `Retriever.kt` takes `MAX_ARTICLES = 5` ZIM hits (10 in wide mode). With the ZIM parity tools, measure 3, 5 and 8 on
 WikiMed's 14 eval questions and on kit-coverage tuning cases whose answer is in a ZIM, plus trap exposure.
+
+## `conflict-in-top5-1`: do answers get both sides of a known conflict? (safety, priority)
+
+Lane A's answer review is finding wrong answers that **blend two sources that disagree** (e.g. `m34`, conflicting
+first-aid steps merged and the emergency warning dropped). The NPU's `conflict-scan` job listed places where two kit
+sources give different instructions or numbers: `tools/npu/out/conflicts.jsonl` (and `conflicts.md`) in the main
+checkout `C:/Users/owner/StudioProjects/Bastion`. For every questions-v2, kit-3 and tuning question, at 20,000 on the
+exported device database: does the top 5 contain passages from **both** sides of a listed conflict? Report each
+question, the conflict, both passages, worst (medical, numeric) first. Never use the holdout.
+
+## `combined-config-1`: rare-term reservation + subject floor + heading terms together
+
+Your three PC results each helped a little (`cap-tuning-1` 80/100, `negatives-floor-1` risk-3 traps 21 → 11 with 0
+loss, `heading-terms-1` +3/−2 and 31 → 28 risk-3 passages). Measure all combinations at 20,000: hits, regressions by
+id, traps with any passage, risk-3 traps and passages. Recommend the best combination with **zero** answerable loss.
+
+## `bundle-historic-1`: historic text arriving through ZIM bundles
+
+`bundle-dup-scan-1` found ORNL 1979 (*Nuclear War Survival Skills*, historic) reused in the post-disaster ZIM's bundle
+PDFs (`Nuclear Threats (5).pdf`, `Water (7).pdf`), which carry the ZIM's tier, not HISTORIC, so they skip the
+"may be outdated" label. Measure how often those bundle pages reach the top 5 for kit, tuning and questions-v2
+cases, and which questions they would answer. Read-only; Claude decides on a label or an exclusion.

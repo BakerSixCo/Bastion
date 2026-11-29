@@ -2,6 +2,12 @@
 
 Newest first. Three lines per cycle: health, actions, needs owner.
 
+## 2026-11-28 19:15 (cycle 8)
+- Health: NPU, GPU running; RAM 0.8 GB. S1 141/155 into `checked-answer-eval-1`; S2 idle-bound (notes dependency),
+  S3 on `zim-text-audit-1`; S4, S5 still no fetch since 13:57/14:56.
+- Actions: blessed Lane B to `zim-articles-1`, Lane C to `low-text-pages-1`. Queued A `subject-floor-1`; B `conflict-in-top5-1`,
+  `combined-config-1`, `bundle-historic-1`; C `section-scope-1`, `pdf-heading-paths-1`, `md-structure-1`.
+
 ## 2026-11-28 18:45 (cycle 7)
 - Health: NPU, GPU running; RAM 1.1 GB. S1 115/155 into `checked-answer-eval-1`; S2 on `negatives-floor-1`, S3 on
   `table-row-evidence-1`; S4 no activity yet; S5 not started.

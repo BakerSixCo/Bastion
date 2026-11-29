@@ -9,7 +9,7 @@ changes, no network.** Rules: `AGENTS.md`, `CLAUDE.md`. Stay off card/flow text,
 where a task says so), `ai/QueryPlan.kt`, Meshtastic device pages and route math. Work in order. When a task is
 committed, start the next one (standing order). Branch each from the previous one so `tools/pdftext/` carries forward.
 
-**ORDER NOW (Claude, 18:30):** **`table-row-evidence-1`** → `low-text-pages-1` → `zim-text-audit-1` → `kit-text-N` as kit batches land. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
+**ORDER NOW (Claude, 19:15):** finish `zim-text-audit-1` → **`section-scope-1`** → `pdf-heading-paths-1` → `md-structure-1` → `kit-text-N` as kit batches land. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
 
 | # | Task | Spec |
 |---|---|---|
@@ -148,3 +148,23 @@ whether an OCR pass is worth proposing.
 Using libzim in the venv on WikiMed and the post-disaster ZIM: the same checks as your PDF audits (U+FFFD, glued tokens,
 split table rows, list markers fused to numbers) on the text the app indexes from ZIM articles, ranked by how many
 articles each problem touches.
+
+## `section-scope-1`: conditions that live only in a heading (priority)
+
+Lane A's answer review finds answers that **drop a qualifier** (a partial-thickness-burn option given for any burn; a
+medical-facility exception given as general advice). Often the condition is in the section heading or the sentence
+before the chunk, not in the chunk itself. On the phone-faithful text and the device chunker: how many chunks in the
+medical and first-aid PDFs start mid-section where the governing condition ("for partial-thickness burns", "in a
+medical facility", "if the casualty is…") is only in the heading path or the preceding chunk? Report counts per
+document, 20 worst examples, and what a chunker that carries the governing sentence forward would change.
+
+## `pdf-heading-paths-1`: give PDF chunks a heading path
+
+Markdown chunks carry a heading path; most PDF chunks carry none. Using PdfBox font sizes and weights on the
+phone-faithful extraction, prototype heading detection for the kit PDFs: precision on a 50-page hand-checked sample,
+and how many chunks would gain a heading path. Kotlin-ready rules if precision is high.
+
+## `md-structure-1`: Markdown heading paths are right
+
+For the 27 kit Markdown/text files: check every chunk's stored heading path against the source hierarchy (skipped
+levels, a table under the wrong heading, setext headings, headings inside code or tables). Report mismatches.
