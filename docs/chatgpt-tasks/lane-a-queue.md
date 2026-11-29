@@ -12,7 +12,7 @@ text, `ai/CheckedAnswer.kt`, `ai/QueryPlan.kt`, Meshtastic device pages and rout
 committed, start the next one (standing order). Each task branches from `origin/claude/hello-e9r4rq` unless its spec
 says otherwise.
 
-**ORDER NOW (Claude, 23:55):** **48-hour backlog (owner 2026-11-28 23:55: Claude is near its weekly limit; Fable returns about 2026-11-30 03:00).** Claude may not review or bless for a day. Keep working: finish the ordered tasks, then the rolling backlog at the end of this file, one commit per unit as it says. Never merge, never push, never touch owner-gated zones. Check in as usual. Order: finish `ui-tour-1` → `identify-ask-guard-1` → `checked-answer-eval-5k` → `article-answer-block-1` → `bundle-historic-tier-1` → `kit-packs-1` → `combined-retrieval-1` → `eval-trim-alias-1` → `radio-one-message-1` → `zim-eval-14-1` → `kit-coverage-holdout-2` → `release-smoke-fix-1` → `stream-order-apply-1` → Section D UI tasks (`a11y-insets-1`, `perf-statfs-1`, `perf-libsearch-1`, `feat-reader-textsize-1`, `a11y-semantics-1`, `gui-icon-1`, `mem-tilecache-1`, `perf-strictmode-1`, `test-lint-1`) → **rolling A** below. `release-package-2` only when the answer gates show 0 wrong.
+**ORDER NOW (Claude, 23:55):** **48-hour backlog (owner 2026-11-28 23:55: Claude is near its weekly limit; Fable returns about 2026-11-30 03:00).** Claude may not review or bless for a day. Keep working: finish the ordered tasks, then the rolling backlog at the end of this file, one commit per unit as it says. Never merge, never push, never touch owner-gated zones. Check in as usual. **Next, after your current task: `read-these-1`** (owner priority 11-29), then continue this order, skipping what is done: finish `ui-tour-1` → `identify-ask-guard-1` → `checked-answer-eval-5k` → `article-answer-block-1` → `bundle-historic-tier-1` → `kit-packs-1` → `combined-retrieval-1` → `eval-trim-alias-1` → `radio-one-message-1` → `zim-eval-14-1` → `kit-coverage-holdout-2` → `release-smoke-fix-1` → `stream-order-apply-1` → Section D UI tasks (`a11y-insets-1`, `perf-statfs-1`, `perf-libsearch-1`, `feat-reader-textsize-1`, `a11y-semantics-1`, `gui-icon-1`, `mem-tilecache-1`, `perf-strictmode-1`, `test-lint-1`) → **rolling A** below. `release-package-2` only when the answer gates show 0 wrong.
 
 | # | Task | Spec |
 |---|---|---|
@@ -348,3 +348,37 @@ tests, and on the emulator ask o05's wording: the refusal and IDENTIFY reason ap
 2. **`sideways-N`:** Ask, Mesh and Library sideways with the keyboard open (never tested): fix what breaks, one per branch.
 3. **`device-gate-N`:** after each of your app-code branches, run `RetrievalEvalTest`, `ZimRetrievalEvalTest` (WikiMed
    only) and the 61-trap set on it and put the numbers in its report.
+
+## `read-these-1`: when Ask won't answer, say so and point to the right sources (owner priority 11-29)
+
+Owner: *"I want to give a response not that I don't have the answer but that I won't give you one because it could be
+wrong, but here are some sources for you to read."*
+
+Today a withheld answer shows `Grounding.NO_ANSWER` ("The library does not contain an answer to that."), which is
+**false** when the library has the material but the checks failed, plus a grey reason line, with the raw search list
+above. Change the **display only**: `Grounding.NO_ANSWER` stays the internal value (evals and checks compare it exactly);
+`CheckedAnswer.kt`, `QueryPlan.kt`, cards, flows and the radio stay untouched.
+
+**Three states (wording as below; the owner may adjust it):**
+1. **Not answered, read these.** The answer was withheld (any `Failed` except IDENTIFY) or the model refused, and at
+   least one source passes the relevance rule. Title **"Not answered"**, then: *"BASTION won't answer this because it
+   couldn't verify an answer from your library, and an unverified answer could be wrong. Read these instead:"*
+   - **Verified cards** on the topic first (`CardRouter`'s code shortlist with its subject check, no model), shown as
+     "Verified card: <title>", opening the card.
+   - **Up to 3 documents**, OWN and OFFICIAL before REFERENCE (`SourceTier`), each with: title; heading path or article
+     title; page; the best-matching sentence or two **verbatim**, the question's words highlighted (chosen by code from
+     term overlap, ICU sentence breaks), labelled "From the source, not AI"; and **Open** at that page or section.
+   - **"Why not answered?"** (collapsed): the existing `withheldReason` text.
+2. **Not in your library.** No source passes the rule: *"Nothing in your library covers this, so BASTION won't guess."*
+   No list: pointing at off-topic sources would mislead.
+3. **IDENTIFY.** *"BASTION can't tell from a description whether a particular wild mushroom, plant or berry is safe to
+   eat, so it won't answer. These sources cover identifying them and poisoning:"* plus the rule's sources.
+
+**Relevance rule:** Lane B's `read-these-rank-1` (Kotlin-ready). Until it lands, build against this default: the
+passage contains every SUBJECT word of the question (call `CheckedAnswer`'s existing public functions, never a copy) and
+its title or heading path contains at least one of them; FORUM and UNRATED never shown.
+
+**Gates (tested on the emulator):** unit tests for the three states; `CheckedAnswerEvalTest` numbers unchanged;
+screenshots of each state (light and dark, phone width, large text); questions-v2 through the panel: for each withheld
+answerable case, is the expected source in the panel (hit@3); for the 21 absent cases, "Not in your library" (target
+**21/21**); a hand check of 30 panels for off-topic sources (target **0**). Report the numbers.
