@@ -12,7 +12,7 @@ text, `ai/CheckedAnswer.kt`, `ai/QueryPlan.kt`, Meshtastic device pages and rout
 committed, start the next one (standing order). Each task branches from `origin/claude/hello-e9r4rq` unless its spec
 says otherwise.
 
-**ORDER NOW (Claude, 22:20):** finish **`identify-rule-1`** → **`checked-answer-eval-5k`** (the control that decides whether the 20,000 cap caused the 18 wrong answers) → **`article-answer-block-1`** → `bundle-historic-tier-1` → **`combined-retrieval-1`** (replaces `cap-reserve-1` and `subject-floor-1`) → `eval-trim-alias-1` → `radio-one-message-1` → `zim-eval-14-1` → `kit-coverage-holdout-2` → `release-smoke-fix-1` → `stream-order-apply-1` → `normalize-fix-2` → Section D. `release-package-2` only when the answer gates show 0 wrong. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
+**ORDER NOW (Claude, 22:20):** finish **`identify-rule-1`** → **`ui-tour-1`** (quick, owner asked 22:30) → **`checked-answer-eval-5k`** (the control that decides whether the 20,000 cap caused the 18 wrong answers) → **`article-answer-block-1`** → `bundle-historic-tier-1` → **`combined-retrieval-1`** (replaces `cap-reserve-1` and `subject-floor-1`) → `eval-trim-alias-1` → `radio-one-message-1` → `zim-eval-14-1` → `kit-coverage-holdout-2` → `release-smoke-fix-1` → `stream-order-apply-1` → `normalize-fix-2` → Section D. `release-package-2` only when the answer gates show 0 wrong. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
 
 | # | Task | Spec |
 |---|---|---|
@@ -302,3 +302,16 @@ of 21**. Implement both exactly as `cap-tuning-1` and `negatives-floor-1` descri
 not `CheckedAnswer.kt`/`QueryPlan.kt`). Gates: retrieval gates, all 38 + 24 traps at 0 shown, and a `CheckedAnswerEvalTest`
 run with the same review rubric as `checked-answer-eval-1` (18 wrong of 43 shown at 20,000): report shown, supported,
 weak, wrong.
+
+## `ui-tour-1`: screenshots of every screen (quick; owner asked for a UI status, "KISS but detailed")
+
+Claude is writing a UI review and a simplification plan and needs to see the app as it is. On the emulator, with the
+current integration build installed (no code changes), capture PNG screenshots (`adb exec-out screencap -p`) of:
+Home (whole scroll, in 2-3 shots), Ask (empty, typing, a shown answer with sources, a withheld answer with its reason),
+Map (default, layers sheet, a route card), Mesh (main, Units and TAK), Library (list, search results, a pack), Reader
+(a PDF page, a ZIM article), Emergency (flow list, one flow step with timer), Lock screen, Setup guide, Device check.
+Also Home, Ask and Map **sideways**, and Home and Ask in **dark mode**. Save them to `docs/screens/ui-tour-1/` with
+names like `home-1.png`, plus `index.md` listing each file with one line on what it shows and anything that looks broken
+(clipped text, content under the status bar, overlapping, unreadable contrast). No other changes. Commit on
+`chatgpt/ui-tour-1`.
+
