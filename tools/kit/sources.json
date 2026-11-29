@@ -4245,6 +4245,84 @@
           }
         ]
       }
+    },
+    {
+      "id": "epa-pesticide-general-poison",
+      "file": "reference/EPA-Recognition-Management-Pesticide-Poisonings-6e-Chapter-3.pdf",
+      "title": "Recognition and Management of Pesticide Poisonings, sixth edition, Chapter 3: General Principles",
+      "publisher": "U.S. Environmental Protection Agency and Medical University of South Carolina cooperative publication",
+      "edition": "2013",
+      "sha256": "63aba0dff22565219b1c87d5955956b399c0004169e8d79037ea231ca79874bc",
+      "origin": "url",
+      "url": "https://www.epa.gov/sites/default/files/documents/rmpp_6thed_ch3_generalprinciples.pdf",
+      "licence": "No separate notice in the publisher-issued chapter. EPA's website copyright policy permits noncommercial scientific and educational distribution, subject to specific notices. Clinician reference.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "msu-household-insect-pests",
+      "file": "reference/MSU-Extension-P2443-Control-Household-Insect-Pests-2026.pdf",
+      "title": "Control Household Insect Pests, Publication 2443",
+      "publisher": "Mississippi State University Extension Service",
+      "edition": "2026-07",
+      "sha256": "667208bb631a35e5ca34c0ddfe9fe2ac388c706edfc7993a94bf00a9ef9f5260",
+      "origin": "url",
+      "url": "https://extension.msstate.edu/sites/default/files/publications/P2443__web.pdf",
+      "licence": "Copyright 2026 by Mississippi State University. All rights reserved. This publication may be copied and distributed without alteration for nonprofit educational purposes provided that credit is given to the Mississippi State University Extension Service.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "deep-beef-chilling-open",
+      "file": "reference/Iowa-State-Djimsa-Deep-Tissue-Beef-Carcass-Chilling.pdf",
+      "title": "The Impact of Carcass Size, Chilling Conditions, and Electrical Stimulation on Beef Postmortem Temperature and pH Decline",
+      "publisher": "Meat and Muscle Biology, Iowa State University Digital Press, Djimsa et al.",
+      "edition": "2022",
+      "sha256": "3bdcbea3396e39036cd0f6368e616d2de827efec0002009e1ab4dbfda4d609fe",
+      "origin": "url",
+      "url": "https://www.iastatedigitalpress.com/mmb/article/13893/galley/13093/view/",
+      "licence": "CC BY 4.0. The PDF says \u201cThis is an open access article distributed under the CC BY license (https://creativecommons.org/licenses/by/4.0/).\u201d Preserve author and journal attribution.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "usda-establishment-sanitation",
+      "file": "reference/USDA-9-CFR-Part-416-Establishment-Sanitation-2026.pdf",
+      "title": "9 CFR Part 416 \u2014 Sanitation",
+      "publisher": "U.S. Department of Agriculture Food Safety and Inspection Service, Government Publishing Office",
+      "edition": "2026-01-01",
+      "sha256": "26771ffc3e86aa3f2c1e71189e005a813e210fb7b6b31fa229ce27b5abc83c8f",
+      "origin": "url",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title9-vol2/pdf/CFR-2026-title9-vol2-part416.pdf",
+      "licence": "Official U.S. federal regulatory text, public domain. No separate work-specific notice.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "usda-dry-pulses-current",
+      "file": "reference/USDA-AMS-Commodity-Specification-Dry-Edible-Beans-Peas-Lentils-2023.pdf",
+      "title": "Commodity Specification for Dry Edible Beans, Peas, and Lentils, July 2023",
+      "publisher": "U.S. Department of Agriculture Agricultural Marketing Service",
+      "edition": "2023-07",
+      "sha256": "f1d8767f62aee1bdab35916b308bcb79e820ae2b97f8f1606a6731d05ef5adc6",
+      "origin": "url",
+      "url": "https://www.ams.usda.gov/sites/default/files/media/CommoditySpecificationforDryEdibleBeansPeasandLentilsJuly2023.pdf",
+      "licence": "U.S. Government public domain, 17 U.S.C. \u00a7 105. No separate work-specific notice.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "wisco-buttermaker-guide",
+      "file": "reference/WI-DATCP-Buttermaker-License-Exam-Study-Guide.pdf",
+      "title": "Buttermaker Exam Study Guide, DRY-GUD-009 revision 1.0",
+      "publisher": "Wisconsin Department of Agriculture, Trade and Consumer Protection, Division of Food and Recreational Safety",
+      "edition": "2021-11-27",
+      "sha256": "141ad9028b757e4393b03e63a4c49485bb9e6b946913153cca101a8e5975328d",
+      "origin": "url",
+      "url": "https://datcp.wi.gov/Documents2/ButtermakerExamStudyGuide.pdf",
+      "licence": "Published Wisconsin government regulator guidance, no separate copyright or reuse notice in the PDF. Preserve agency credit and original licensed-operation context.",
+      "tier": "reference",
+      "flags": []
     }
   ]
 }
