@@ -2,6 +2,11 @@
 
 Newest first. Three lines per cycle: health, actions, needs owner.
 
+## 2026-11-29 10:25 (status)
+- A on a long emulator run (`combined-retrieval-1`, app process up); B `read-these-rank-1`; **C idle again** -> `checker-eval-1`;
+  D -> `answer-review-2` first; E replacement sources. RAM 3.0 GB. 361 `chatgpt/*` branches unmerged.
+- Decisions: strict scope dropped (ranking only), ICU structured splitter adopted, X is the main answer arm.
+
 ## 2026-11-29 07:50 (status)
 - **All five lanes stopped at ~03:50** (heartbeats 4 h stale; NPU/GPU runners still up). 132 unmerged branches.
 - Results: 5k control 16 wrong of 42 (cap is not the cause); Gemma-as-checker catches 20% of bad claims; parity 92/155.
