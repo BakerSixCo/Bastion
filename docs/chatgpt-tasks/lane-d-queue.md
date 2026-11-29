@@ -11,7 +11,7 @@ card and flow text and on the kit and manifest.** You write evidence, never word
 the owner decides. Work in order. When a task is committed, start the next one (standing order). Branch each from the
 previous one so `tools/safety-audit/` carries forward.
 
-**ORDER NOW (Claude, 23:30):** **`answer-rubric-1`** → `second-review-1` → `kit-audit-N` as batches land. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
+**ORDER NOW (Claude, 23:55):** **48-hour backlog (owner 2026-11-28 23:55: Claude is near its weekly limit; Fable returns about 2026-11-30 03:00).** Claude may not review or bless for a day. Keep working: finish the ordered tasks, then the rolling backlog at the end of this file, one commit per unit as it says. Never merge, never push, never touch owner-gated zones. Check in as usual. Order: `answer-rubric-1` → `second-review-1` → `kit-audit-N` for each new Lane E batch → **rolling D** below.
 
 | # | Task | Spec |
 |---|---|---|
@@ -173,3 +173,13 @@ contradiction; what makes it weak) with 2 worked examples each from that run. Cl
 
 Apply the rubric to all 43 shown answers of `checked-answer-eval-1` **without** looking at Lane A's verdicts first, then
 compare: agreement rate, and every disagreement with your reasoning. This tells the owner how firm "18 wrong" is.
+
+## Rolling D (48-hour backlog)
+
+1. **`safety-sweep-all`:** every document in `tools/kit/sources.json` (301) through your safety-values, dosing and
+   first-aid comparators against the newest kit source on each point, **15 documents per commit** on
+   `chatgpt/safety-sweep-all`, alphabetical. Each finding in the paste-ready `answer-block.json` format (pages for PDFs,
+   lines for text files) plus the evidence. A running worst-first summary.
+2. **`cards-evidence-1`:** for each of the 55 draft cards in `tools/knowledge/cards/` (read-only), check every number and
+   instruction against the newest kit sources; list mismatches and stale quotes per card. Evidence for the owner's
+   approval, never wording.

@@ -208,6 +208,8 @@ Skills* 1987 (post-disaster ZIM); current ATP 4-02.11 2026 says never remove exc
 incomplete beside ATP 4-02.11 2026 (fallback ranking handles it); the USDA coyote guide's zoonosis list mixes pet-only
 parvovirus with rabies; the pistol TC's text layer is confirmed unusable (held).
 
+**Claude near its weekly limit (owner 23:55).** Every lane has a 48-hour rolling backlog (AI time). Blessing and kit acceptance pause until Claude or Fable (about 2026-11-30 03:00) returns; lanes keep committing on their own branches. Lane B owns the GPU for its answer-gate runs and restarts the GPU queue itself.
+
 **Owner 21:30:** explosives pages in the Ranger Handbook (ch. 5) and TC 21-3 (pp. 46-47) **stay readable, blocked from AI
 answers** (answer block list); ATP 4-02.84 is an optional owner download.
 

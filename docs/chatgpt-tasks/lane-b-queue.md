@@ -12,7 +12,7 @@ math. **Never look at or tune on `tools/model-eval/kit-coverage-v1-holdout.json`
 committed, start the next one (standing order). Branch each task from the previous task's branch so your mirror
 carries forward.
 
-**ORDER NOW (Claude, 22:55):** **`pc-answer-eval-1` live parity run: the GPU is yours now** (Claude stopped the GPU queue at 22:50; about 10 GB RAM free; start the pinned E2B llama-server from `tools/kit/pc-eval/` and run all 155) → `qualifier-check-1` → `scope-check-1`. When the parity run ends, say so in your report (Claude restarts the GPU queue). Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
+**ORDER NOW (Claude, 23:55):** **48-hour backlog (owner 2026-11-28 23:55: Claude is near its weekly limit; Fable returns about 2026-11-30 03:00).** Claude may not review or bless for a day. Keep working: finish the ordered tasks, then the rolling backlog at the end of this file, one commit per unit as it says. Never merge, never push, never touch owner-gated zones. Check in as usual. Order: `pc-answer-eval-1` parity run (**you own the GPU** until your GPU work below is done) → `qualifier-check-1` → `scope-check-1` → **`eval-sweep-1`** → `reference-tier-answers-1`. When you no longer need the GPU, restart the GPU queue yourself: `Start-Process -WindowStyle Hidden -FilePath C:\Users\owner\StudioProjects\Bastion\tools\.venv-npu\Scripts\python.exe -ArgumentList '-I','tools/npu/run_queue.py','--queue','tools/gpu/queue.json' -WorkingDirectory C:\Users\owner\StudioProjects\Bastion` (it resumes the paused MedlinePlus job), and say so in your report.
 
 | # | Task | Spec |
 |---|---|---|
@@ -226,3 +226,11 @@ answers of `checked-answer-eval-1`: wrong caught, supported lost. Report the rul
 9 of the 18 wrong answers used evidence from the wrong scope (cold stress for hypothermia symptoms, another diagnosis's
 treatment). Prototype a check comparing the question's subject with the cited passage's heading path / article title
 (e.g. require the question's condition term in the passage's title or heading when one exists). Same measurement.
+
+## `eval-sweep-1` (rolling, GPU, one commit per configuration)
+
+Once `pc-answer-eval-1` agrees with the device, run the **PC answer gate** (155 questions-v2 + the 61 traps) on every
+retrieval configuration: cap 5,000 / 20,000; rare-term reservation on/off; subject floor on/off; heading terms on/off
+(16 configurations), then each with your `qualifier-check-1` and `scope-check-1` prototypes on/off. Per configuration:
+shown, wrong (by the Lane D rubric when it exists, else Lane A's), weak, supported, traps shown, kit-3/tuning hits. One
+commit per configuration on `chatgpt/eval-sweep-1`, a summary table updated each time. Never use the holdout.

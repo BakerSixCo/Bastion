@@ -11,7 +11,7 @@ changes, no network.** Rules: `AGENTS.md`, `CLAUDE.md`. Stay off card/flow text,
 where a task says so), `ai/QueryPlan.kt`, Meshtastic device pages and route math. Work in order. When a task is
 committed, start the next one (standing order). Branch each from the previous one so `tools/pdftext/` carries forward.
 
-**ORDER NOW (Claude, 23:30):** **`md-context-fix-1`** → `dose-tables-new-1` → `kit-text-N` as batches land. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
+**ORDER NOW (Claude, 23:55):** **48-hour backlog (owner 2026-11-28 23:55: Claude is near its weekly limit; Fable returns about 2026-11-30 03:00).** Claude may not review or bless for a day. Keep working: finish the ordered tasks, then the rolling backlog at the end of this file, one commit per unit as it says. Never merge, never push, never touch owner-gated zones. Check in as usual. Order: `md-context-fix-1` → `dose-tables-new-1` → **rolling C** below.
 
 | # | Task | Spec |
 |---|---|---|
@@ -187,3 +187,11 @@ H1), as Kotlin-ready rules with test vectors, and measure the stored paths befor
 
 Same as `dose-table-map-1`, for the 122 files of `kit-accept-1` (e.g. the Michigan EMS reference, WHO paediatric
 sources): every dosing or numeric safety table whose rows separate from their labels in phone-faithful text.
+
+## Rolling C (48-hour backlog)
+
+1. **`kit-text-sweep`:** phone-faithful text QA of **every** document in `tools/kit/sources.json` (301), 20 documents per
+   commit on `chatgpt/kit-text-sweep`, alphabetical: text-layer rejects, glued tokens, column splices, PAIR risk on
+   numeric tables, reversed word order (FEMA P-2131 showed it), pages without text. A running worst-first summary.
+2. **`heading-detection-2`:** raise PDF heading-path precision from 70.7% to 90%+ on a fresh 100-page hand-checked sample
+   (tables and covers excluded), Kotlin-ready rules + vectors.
