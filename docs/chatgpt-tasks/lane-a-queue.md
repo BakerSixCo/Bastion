@@ -289,6 +289,13 @@ articles stay readable in the Library and in search results, but are **never use
    `Army-TC-3-21.76-Ranger-Handbook-2025.pdf` pages 109-118 (chapter 5, Demolitions) and
    `Army-TC-21-3-Cold-Weather-Operations-Survival-2025.pdf` pages 46-47 (mortars, rockets, grenades, C-4 in the cold). Both
    manuals stay whole in the Library; these pages never feed an AI answer.
+   **Added by Claude 23:45 (`kit-accept-2`, Lane D holds):** the MI-MEDIC reference page 27 (ketamine "500 mcg/5 mL" beside
+   75-150 mg; the file is CC BY-NC-ND, so it is blocked, never trimmed) and pages 8 and 12 (adenosine volume, a dose with
+   no unit); the NWS cold-weather page (Markdown) line 62 (CPR for anyone unconscious, no breathing/pulse check); the EPA
+   emergency-disinfection Markdown line 17 ("5,000 feet (1,000 meters)"); WikiMed `Oral_rehydration_therapy` (outdated
+   zinc dose); SOF 2001 page 411 (ipecac). **Markdown/text files need line-level entries:** support
+   `{"file": ..., "lines": [from, to], "reason": ...}` (chunks overlapping those lines are blocked). Exact filenames and
+   pages are in `docs/chatgpt-tasks/kit-accept-2-report.md`.
 2. In `ai/Retriever.kt` drop matching ZIM hits from the answer candidates (both paths), fail closed if the asset is
    unreadable (no ZIM passages for answers), JVM test. Ask's Library/search display is unchanged.
 3. On the emulator: an Ask about heat stroke no longer cites that Yellow Book article; WikiMed 13/14 or better; usual
