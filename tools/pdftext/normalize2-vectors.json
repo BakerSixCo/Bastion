@@ -1,0 +1,242 @@
+[
+  {
+    "name": "no_break_space",
+    "input": "Field\u00a0Guide",
+    "expected": "Field Guide"
+  },
+  {
+    "name": "mixed_spacing",
+    "input": "Field\u2002\u2009\u202fGuide",
+    "expected": "Field Guide"
+  },
+  {
+    "name": "figure_space",
+    "input": "Field\u2007Guide",
+    "expected": "Field Guide"
+  },
+  {
+    "name": "ideographic_space",
+    "input": "Field\u3000Guide",
+    "expected": "Field Guide"
+  },
+  {
+    "name": "digit_grouping",
+    "input": "count 1\u202f000",
+    "expected": "count 1\u202f000"
+  },
+  {
+    "name": "mixed_digit_grouping",
+    "input": "count 1\u2009\u202f000",
+    "expected": "count 1\u2009\u202f000"
+  },
+  {
+    "name": "value_and_unit",
+    "input": "width 8\u2009mm",
+    "expected": "width 8 mm"
+  },
+  {
+    "name": "hyphen",
+    "input": "cross\u2010link",
+    "expected": "cross-link"
+  },
+  {
+    "name": "nonbreaking_hyphen",
+    "input": "cross\u2011link",
+    "expected": "cross-link"
+  },
+  {
+    "name": "figure_dash",
+    "input": "cross\u2012link",
+    "expected": "cross-link"
+  },
+  {
+    "name": "en_dash",
+    "input": "open\u2013closed",
+    "expected": "open-closed"
+  },
+  {
+    "name": "em_dash",
+    "input": "north\u2014anchor",
+    "expected": "north - anchor"
+  },
+  {
+    "name": "horizontal_bar",
+    "input": "north\u2015anchor",
+    "expected": "north - anchor"
+  },
+  {
+    "name": "minus_between_letters",
+    "input": "expression x\u2212a",
+    "expected": "expression x-a"
+  },
+  {
+    "name": "hard_wrap",
+    "input": "cross\u2011\nlink",
+    "expected": "cross\u2011\nlink"
+  },
+  {
+    "name": "numeric_figure_dash",
+    "input": "pages 3\u20125",
+    "expected": "pages 3\u20125"
+  },
+  {
+    "name": "numeric_en_dash",
+    "input": "pages 3\u20135",
+    "expected": "pages 3\u20135"
+  },
+  {
+    "name": "numeric_em_dash",
+    "input": "figure 8\u2014label",
+    "expected": "figure 8\u2014label"
+  },
+  {
+    "name": "numeric_horizontal_bar",
+    "input": "figure 8\u2015label",
+    "expected": "figure 8\u2015label"
+  },
+  {
+    "name": "numeric_minus",
+    "input": "label \u221212",
+    "expected": "label \u221212"
+  },
+  {
+    "name": "dash_run_preserved",
+    "input": "north\u2014\u2014anchor",
+    "expected": "north\u2014\u2014anchor"
+  },
+  {
+    "name": "soft_hyphen_inline",
+    "input": "petro\u00adleum",
+    "expected": "petroleum"
+  },
+  {
+    "name": "soft_hyphen_wrap",
+    "input": "petrol\u00ad\r\neum",
+    "expected": "petrol\u00ad\neum"
+  },
+  {
+    "name": "soft_hyphen_paragraph",
+    "input": "petrol\u00ad\n\neum",
+    "expected": "petrol\u00ad\n\neum"
+  },
+  {
+    "name": "soft_hyphen_heading",
+    "input": "petrol\u00ad\nEngine",
+    "expected": "petrol\u00ad\nEngine"
+  },
+  {
+    "name": "ascii_hyphen_wrap",
+    "input": "petrol-\neum",
+    "expected": "petroleum"
+  },
+  {
+    "name": "apostrophe",
+    "input": "home\u2019s anchor",
+    "expected": "home\u2019s anchor"
+  },
+  {
+    "name": "accent_preserved",
+    "input": "cafe\u0301teria",
+    "expected": "cafe\u0301teria"
+  },
+  {
+    "name": "replacement_separate",
+    "input": "field\ufffdguide",
+    "expected": "field guide"
+  },
+  {
+    "name": "untrusted_wrap",
+    "input": "l\u00ad\nyears",
+    "expected": "l\u00ad\nyears"
+  },
+  {
+    "name": "visible_compound_wrap",
+    "input": "heart\u00ad\nshaped",
+    "expected": "heart\u00ad\nshaped"
+  },
+  {
+    "name": "numeric_shy",
+    "input": "668\u00ad\u2013669",
+    "expected": "668\u00ad\u2013669"
+  },
+  {
+    "name": "multiple_numeric_shy",
+    "input": "1\u00ad\u00ad2",
+    "expected": "1\u00ad\u00ad2"
+  },
+  {
+    "name": "decimal_range_spacing",
+    "input": "width 8\u2009\u2013\u202f10mm",
+    "expected": "width 8\u2009\u2013\u202f10mm"
+  },
+  {
+    "name": "word_range_spacing",
+    "input": "width 8\u2009to\u202f10mm",
+    "expected": "width 8\u2009to\u202f10mm"
+  },
+  {
+    "name": "roman_range_nospace",
+    "input": "Grades II\u2013IV",
+    "expected": "Grades II\u2013IV"
+  },
+  {
+    "name": "roman_range_with_spaces",
+    "input": "Grades II\u2009\u2013\u202fIV",
+    "expected": "Grades II\u2009\u2013\u202fIV"
+  },
+  {
+    "name": "decimal_fraction_spacing",
+    "input": "size 3\u2009\u2044\u202f8 inch",
+    "expected": "size 3\u2009\u2044\u202f8 inch"
+  },
+  {
+    "name": "nondecimal_apostrophe",
+    "input": "O\u2019Connor caf\u00e9",
+    "expected": "O\u2019Connor caf\u00e9"
+  },
+  {
+    "name": "zero_width_preserved",
+    "input": "rain\u200bcoat",
+    "expected": "rain\u200bcoat"
+  },
+  {
+    "name": "month_range_at_wrap",
+    "input": "Apr\u00ad\nJune",
+    "expected": "Apr\u00ad\nJune"
+  },
+  {
+    "name": "soft_hyphen_space_line_break",
+    "input": "Sep\u00ad \nOct",
+    "expected": "Sep\u00ad \nOct"
+  },
+  {
+    "name": "lowercase_roman_range",
+    "input": "Vol. ix\u2013xiv",
+    "expected": "Vol. ix\u2013xiv"
+  },
+  {
+    "name": "clause_marker",
+    "input": "left\u2014right",
+    "expected": "left - right"
+  },
+  {
+    "name": "soft_hyphen_surrounded_by_debris",
+    "input": "row\u00ad~\nshaped",
+    "expected": "row\u00ad~\nshaped"
+  },
+  {
+    "name": "spelled_number_range",
+    "input": "score five\u2013four",
+    "expected": "score five\u2013four"
+  },
+  {
+    "name": "spelled_number_range_em_dash",
+    "input": "two\u2014three",
+    "expected": "two\u2014three"
+  },
+  {
+    "name": "spelled_number_range_many",
+    "input": "one hundred\u2009to\u202ftwo hundred",
+    "expected": "one hundred\u2009to\u202ftwo hundred"
+  }
+]
