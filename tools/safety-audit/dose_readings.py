@@ -30,18 +30,20 @@ VOLUME = (
     r"(?:millilit(?:er|re)s?|mL|cc|microlit(?:er|re)s?|mcL|[µμu]L|"
     r"lit(?:er|re)s?|L)"
 )
+MASS_FORM = rf"{MASS}(?:\s+(?:base|elemental))?"
 ACTIVITY = r"(?:international units?|I\.?U\.?|units?|U|milliequivalents?|mEq|mmol)"
 FORM = (
-    r"(?:tablets?|tabs?|capsules?|caps?|suppositor(?:y|ies)|puffs?|drops?|"
+    r"(?:tablets?|tabs?|capsules?|caps?|suppositor(?:y|ies)|puffs?|"
     r"teaspoons?|tsp\.?|tablespoons?|tbsp\.?)"
 )
+DROPS = r"(?:drops?|gtts?)"
 TIME = r"(?:24\s*(?:h(?:rs?)?|hours?)|days?|d|hours?|hrs?|h|minutes?|mins?|min)"
 KILOGRAM = r"(?:kilograms?|kgs?)(?:\s+(?:of\s+)?(?:body\s+weight|b\.?\s*w\.?))?"
 DENOMINATOR = rf"(?:{KILOGRAM}|{VOLUME}|{TIME}|doses?)"
 DENOM = rf"\s*(?:/|\bper\b|[-‑]per[-‑])\s*{DENOMINATOR}\b"
 WEIGHT = rf"(?:{DENOM}){{0,2}}"
 PERCENT = r"(?:%|percent)(?:\s*(?:\(\s*)?[wv]\s*/\s*[wv](?:\s*\))?)?"
-UNIT = rf"(?:(?:{MASS}|{VOLUME}|{ACTIVITY}){WEIGHT}|{PERCENT}|{FORM})"
+UNIT = rf"(?:(?:{MASS_FORM}|{VOLUME}|{ACTIVITY}){WEIGHT}|{PERCENT}|{DROPS}(?:{DENOM})?|{FORM})"
 NUMBER_START = r"(?<![\w,./:])"
 UNIT_END = r"(?![\w]|/(?!\s))"
 NUMBER_UNIT = r"(?:\s*[-‐‑]\s*|\s+|\s*(?=%|[a-zµμ]))"
@@ -61,11 +63,11 @@ RATIO = re.compile(
     r"(?<![\w,.:])(?P<first>[1-9]\d{0,2})\s*[:∶]\s*"
     r"(?P<second>[1-9]\d{0,2}(?:,\d{3})+|[1-9]\d{1,6})(?![\w,.:])",
 )
-UNIT_PARTS = re.compile(rf"(?P<base>{MASS}|{VOLUME}|{ACTIVITY})(?P<denom>{WEIGHT})$", re.I)
+UNIT_PARTS = re.compile(rf"(?P<base>{MASS}|{VOLUME}|{ACTIVITY})(?:\s+(?P<substance>base|elemental))?(?P<denom>{WEIGHT})$", re.I)
 DENOM_PART = re.compile(rf"(?:/|\bper\b|[-‑]per[-‑])\s*(?P<unit>{DENOMINATOR})\b", re.I)
 MAXIMUM = re.compile(
-    r"\b(?:max(?:imum)?(?:\s+(?:daily|initial|single|recommended|total|adult|dose|of|is)){0,6}|"
-    r"up to|do not exceed|never exceed|not (?:more|greater) than|at most|ceiling(?:\s+of)?|(?:daily|single)\s+limit(?:\s+of)?)"
+    r"\b(?:max(?:imum)?(?:\s+(?:daily|initial|single|recommended|total|adult|pediatric|IV|IM|oral|rectal|dose|of|is)){0,6}|"
+    r"up to|do not exceed|not to exceed|never exceed|not (?:more|greater) than|at most|ceiling(?:\s+of)?|(?:daily|single)\s+limit(?:\s+of)?)"
     r"\s*[:=]?\s*$",
     re.I,
 )
@@ -157,6 +159,12 @@ def _unit(text):
         if re.search(r"w\s*/\s*v", clean):
             return "mg/mL", 10.0
         return "%", 1.0
+    if re.fullmatch(rf"{DROPS}(?:{DENOM})?", clean, re.I):
+        denom = DENOM_PART.search(clean)
+        if denom:
+            dimension, divisor = _denominator(denom["unit"])
+            return f"drop/{dimension}", 1.0 / divisor
+        return "drop", 1.0
     parts = UNIT_PARTS.fullmatch(text)
     if parts:
         base = parts["base"].casefold().replace(".", "")
@@ -178,6 +186,8 @@ def _unit(text):
                 unit = "mEq"
             elif base == "mmol":
                 unit = "mmol"
+        if parts["substance"] and unit == "mg":
+            unit += " " + parts["substance"].casefold()
         for match in DENOM_PART.finditer(parts["denom"]):
             denom, denominator_factor = _denominator(match["unit"])
             unit += f"/{denom}"
@@ -204,6 +214,8 @@ def _context(sentence, start, end):
 
 
 def _role(unit, before, after):
+    if unit == "drop/mL":
+        return "strength"
     if unit.endswith("/mL"):
         return "ambiguous" if CLINICAL_LEVEL_LEFT.search(before) else "concentration"
     if unit == "%":
