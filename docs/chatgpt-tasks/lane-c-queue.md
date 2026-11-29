@@ -11,7 +11,7 @@ changes, no network.** Rules: `AGENTS.md`, `CLAUDE.md`. Stay off card/flow text,
 where a task says so), `ai/QueryPlan.kt`, Meshtastic device pages and route math. Work in order. When a task is
 committed, start the next one (standing order). Branch each from the previous one so `tools/pdftext/` carries forward.
 
-**ORDER NOW (Claude, 23:55):** **48-hour backlog (owner 2026-11-28 23:55: Claude is near its weekly limit; Fable returns about 2026-11-30 03:00).** Claude may not review or bless for a day. Keep working: finish the ordered tasks, then the rolling backlog at the end of this file, one commit per unit as it says. Never merge, never push, never touch owner-gated zones. Check in as usual. Order: `md-context-fix-1` → `dose-tables-new-1` → **rolling C** below.
+**ORDER NOW (Claude, 11-29 00:10):** Claude is near its weekly limit and may not review or bless for a day; keep working, one commit per unit, never merge or push, never touch owner-gated zones, check in as usual. **Each list below ends in an open-ended loop: do not go idle while it has units left.** Order: **`heading-recall-1`** → `kit-text-staged-1` → `chunk-scope-carry-1` → **rolling C2** below.
 
 | # | Task | Spec |
 |---|---|---|
@@ -195,3 +195,30 @@ sources): every dosing or numeric safety table whose rows separate from their la
    numeric tables, reversed word order (FEMA P-2131 showed it), pages without text. A running worst-first summary.
 2. **`heading-detection-2`:** raise PDF heading-path precision from 70.7% to 90%+ on a fresh 100-page hand-checked sample
    (tables and covers excluded), Kotlin-ready rules + vectors.
+
+## `heading-recall-1`: keep 97% precision, raise recall
+
+`heading-detection-2`: 97.9% precision but 36.8% recall, and no headings at all on FEMA *Are You Ready?* (11 visible
+heading bands). Raise recall to **≥60% at ≥97% precision** on a new 100-page sample (none of the pages used before; tables
+and covers excluded), with the same Kotlin-ready vectors. Report the misses by kind (font-size-only, numbered,
+all-caps, wrapped).
+
+## `kit-text-staged-1`: text QA of everything staged since `kit-accept-2`
+
+Every file Lane E staged under `C:/Users/owner/StudioProjects/Bastion-chatgpt5/tools/kit/incoming/2026-11-28/` from `kit-30`
+on (kit-30, kit-31, every `gap-sweep-*`), read-only, same checks as `kit-text-sweep`. This is a gate for Claude's next
+kit acceptance, so do it worst first, 20 files per commit.
+
+## `chunk-scope-carry-1`: carry the governing condition into the chunk (mirror prototype)
+
+`section-scope-1` found PDF chunk boundaries that cut a passage off from its governing condition, and 7 of the 18 wrong
+answers dropped a qualifier. In the mirror, prototype prefixing each chunk with its heading path and the governing
+sentence of its section when the chunk starts mid-section. Measure: kit-3 and tuning hits, risk-3 traps, and whether
+the 18 wrong answers' cited passages now contain their qualifier. App code read-only.
+
+## Rolling C2 (open-ended)
+
+1. **`kit-text-staged-N`:** whenever Lane E stages new files, text QA them (watch the incoming folder at each check-in).
+2. **`zim-text-qa-N`:** WikiMed articles the answer gate cites most (from the `checked-answer-eval-*` and `pc-answer-eval-*`
+   logs, most cited first): check the phone's article text for lost tables, merged list items, units split from numbers
+   and stripped "do not" negations. 25 articles per commit, until every article cited in any eval is done.
