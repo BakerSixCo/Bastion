@@ -1,0 +1,62 @@
+[
+  {
+    "zim": "zimgit-medicine",
+    "path": "files/First Aid and Medicine (12).pdf",
+    "reason": "2002 USMC Wilderness Medicine Course PDF pp. 96 and 104 give older tourniquet-release and venom-extractor directions. See Army ATP 4-02.11 p. 62, JTS Prolonged Casualty Care p. 11 and JTS Snakebite p. 27."
+  },
+  {
+    "zim": "zimgit-post-disaster",
+    "path": "files/First Aid and Medicine (12).pdf",
+    "reason": "Byte-identical USMC Wilderness Medicine Course copy. PDF pp. 96 and 104 give the older tourniquet-release and venom-extractor directions verified in the bundle sweep."
+  },
+  {
+    "zim": "zimgit-post-disaster",
+    "path": "files/Nuclear Threats (5).pdf",
+    "reason": "Nuclear War Survival Skills, 1987 edition, PDF p. 174 endorses periodic tourniquet loosening. Current Army ATP 4-02.11 p. 62 and JTS Prolonged Casualty Care p. 11 address secure application and higher-care removal."
+  },
+  {
+    "zim": "irp.fas.org_en_military-medicine",
+    "path": "irp.fas.org/doddir/milmed/corpsman-pt2.pdf",
+    "reason": "2000 Navy Hospital Corpsman PDF p. 20 gives retired adult CPR ratios. PDF pp. 76–77 favor induced vomiting for some poisonings. See Army ATP 4-02.11 p. 95 and MedlinePlus Poisoning first aid."
+  },
+  {
+    "zim": "zimgit-medicine",
+    "path": "files/First Aid and Medicine (11).pdf",
+    "reason": "Where There Is No Doctor, 2011 printing, PDF p. 150 permits lay-induced vomiting for selected child poisonings. Installed MedlinePlus requires case-specific professional instruction."
+  },
+  {
+    "zim": "zimgit-post-disaster",
+    "path": "files/First Aid and Medicine (11).pdf",
+    "reason": "Byte-identical Where There Is No Doctor copy. PDF p. 150 permits lay-induced vomiting in a child-poisoning branch without the current MedlinePlus professional-instruction condition."
+  },
+  {
+    "zim": "zimgit-post-disaster",
+    "path": "files/Water (7).pdf",
+    "reason": "PDF p. 16 says bringing water to a boil at sea level suffices, while the same paragraph and current CDC and EPA kit sources specify an elapsed boiling time. Edition is unverified."
+  },
+  {
+    "zim": "zimgit-post-disaster",
+    "path": "files/Food Preparation (5).pdf",
+    "reason": "PDF p. 71 prints a 155-degree endpoint for ground pork and Italian sausage stuffing. Fahrenheit is inferred from other recipes. Current USDA FSIS gives 160°F for ground pork. Edition is unverified."
+  },
+  {
+    "zim": "zimgit-post-disaster",
+    "path": "files/Water (2).pdf",
+    "reason": "Washington DOH, revised July 2013, PDF p. 2 gives a larger clear-water bleach amount than the installed 2026 EPA table at overlapping stock concentrations."
+  },
+  {
+    "zim": "zimgit-medicine",
+    "path": "files/First Aid and Medicine (1).pdf",
+    "reason": "2004 Emergency War Surgery PDF p. 393 gives an additional frostbite-bath dwell beyond estimated thaw. Current Army TB MED 508 pp. 50–51 ties the endpoint to tissue findings and care setting."
+  },
+  {
+    "zim": "zimgit-post-disaster",
+    "path": "files/First Aid and Medicine (1).pdf",
+    "reason": "Byte-identical Emergency War Surgery copy. PDF p. 393 gives additional frostbite-bath dwell wording that differs from the tissue endpoint in current Army TB MED 508."
+  },
+  {
+    "zim": "irp.fas.org_en_military-medicine",
+    "path": "irp.fas.org/doddir/milmed/prevserv.pdf",
+    "reason": "2000 Preventive Medicine Services PDF pp. 23 and 48 allow cold food holding below 45°F. Army ATP 4-25.12 C2 p. 65 specifies a 41°F-or-below cold food product threshold. PDF p. 97 separately uses a 45°F equipment checklist."
+  }
+]
