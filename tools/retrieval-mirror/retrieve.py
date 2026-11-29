@@ -69,12 +69,14 @@ def selection(scored, length_of, wide):
 
 class Retriever:
     def __init__(self, db, zims=None, *, general_in_ask=True, general_mesh_ok=False,
-                 candidate_cap=DEFAULT_CANDIDATE_CAP, excluded_filenames=(), chunk_target=700):
+                 candidate_cap=DEFAULT_CANDIDATE_CAP, excluded_filenames=(), chunk_target=700,
+                 historic_filenames=()):
         if candidate_cap is not None and candidate_cap <= 0:
             raise ValueError("candidate_cap must be positive or None")
         self.db = db
         self.candidate_cap = candidate_cap
         self.excluded_filenames = frozenset(excluded_filenames)
+        self.historic_filenames = frozenset(historic_filenames)
         self.chunk_target = chunk_target
         # The experimental note index matches on notes and returns the original body.
         note_index = db.execute(
@@ -133,7 +135,7 @@ class Retriever:
             passages.append(Passage(
                 file=filename, chunk=ordinal, doc_id=sc.doc_id, title=title,
                 marked_text=mark_terms(content, terms), heading=heading,
-                tier=SourceTier.for_provenance(provenance), score=sc.score,
+                tier=SourceTier.for_library_document(filename, provenance, self.historic_filenames), score=sc.score,
                 term_hits=dict(zip(terms, sc.term_tf)), index=len(passages) + 1,
             ))
         return passages
@@ -171,7 +173,10 @@ class Retriever:
         if not hits:
             keep = prefer_truth([(p.tier, f"{p.label}\n{p.plain_text}") for p in library], rank_terms)
             filtered = [p for i, p in enumerate(library) if i in keep]
-            return [replace(p, index=i + 1) for i, p in enumerate(filtered[:min(k, wide) if wide else k])]
+            if wide:
+                filtered = filtered[:wide]
+            filtered.sort(key=lambda p: p.tier == SourceTier.HISTORIC)
+            return [replace(p, index=i + 1) for i, p in enumerate(filtered[:k])]
 
         # Retriever.kt:106-137. ZIM ordinals follow the complete chunk list.
         candidates = list(library)
@@ -224,6 +229,8 @@ class Retriever:
                             rank_terms, [sc.score for sc in boosted])
         ranked = [sc for i, sc in enumerate(boosted) if i in keep]
         chosen = selection(ranked, lambda i: utf16_length(candidate_text[i]), wide)
+        # Historic fallback stays behind the other selected passages in app output.
+        chosen.sort(key=lambda row: candidates[row.id].tier == SourceTier.HISTORIC)
         # Retriever.kt:174-185. Reapply the user-visible highlight terms on final candidates.
         return [
             replace(candidates[sc.id], index=i + 1, score=sc.score,
