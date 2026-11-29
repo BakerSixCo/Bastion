@@ -4245,6 +4245,506 @@
           }
         ]
       }
+    },
+    {
+      "id": "fws-firearms-service-policy",
+      "file": "reference/FWS-241-FW-2-Firearm-Safety-Inspection-and-Professional-Repair.md",
+      "title": "U.S. Fish and Wildlife Service Manual 241 FW 2 \u2014 Firearm Safety Inspection and Professional Repair (\u00a7 2.16)",
+      "publisher": "U.S. Fish and Wildlife Service",
+      "edition": "2026-08-31",
+      "sha256": "0fdc312cd77530c49b67815df17d3d0f7a9852fa46fadd74b6eb3457ad74e7ce",
+      "origin": "derived",
+      "url": "https://www.fws.gov/policy-library/241fw2",
+      "licence": "U.S. Government public domain, 17 U.S.C. \u00a7 105. No separate work-specific licence in this agency policy extract.",
+      "tier": "reference",
+      "flags": [
+        "firearms"
+      ],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://www.fws.gov/policy-library/241fw2 SHA-256 cc98371d2205f7bd8d32933deccd9f45bdf421876a01363ee6ef30375eb997f5",
+        "webtext.page_text using the main default root. Take final exact 2.16 heading through the line immediately before 2.17. Keep A\u2013D only. Text and attribution only."
+      ]
+    },
+    {
+      "id": "usfa-escape-grid",
+      "file": "reference/USFA-Our-Home-Fire-Escape-Plan.pdf",
+      "title": "Our Home Fire Escape Plan",
+      "publisher": "U.S. Fire Administration, Federal Emergency Management Agency",
+      "edition": "2020-01",
+      "sha256": "3c77a3ff40ac0de01dc6fb761c49cc397678311f49d81c3a4bacfb94a0b219e0",
+      "origin": "url",
+      "url": "https://www.usfa.fema.gov/downloads/pdf/publications/escape_grid.pdf",
+      "licence": "U.S. Government public domain, 17 U.S.C. \u00a7 105. No separate work-specific licence notice. U.S. Fire Administration offers these original handouts for copying and public education. Preserve original agency credits.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "usfa-fire-high-rise",
+      "file": "reference/USFA-High-Rise-Apartment-and-Condominium-Fire-Safety.pdf",
+      "title": "High-Rise Apartment and Condominium Fire Safety",
+      "publisher": "U.S. Fire Administration, Federal Emergency Management Agency",
+      "edition": "2020-10",
+      "sha256": "2abf1f8e39392be20eb8704d1ab5b7bc5865aa7e8f4e9db613e2adf12e458ebd",
+      "origin": "url",
+      "url": "https://www.usfa.fema.gov/downloads/pdf/publications/high-rise-fire-safety-infographic.pdf",
+      "licence": "U.S. Government public domain, 17 U.S.C. \u00a7 105. No separate work-specific licence notice. U.S. Fire Administration offers these original handouts for copying and public education. Preserve original agency credits.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "usfa-smoke-alarm",
+      "file": "reference/USFA-Hear-the-Beep-Where-You-Sleep.pdf",
+      "title": "Hear the Beep Where You Sleep",
+      "publisher": "U.S. Fire Administration, Federal Emergency Management Agency",
+      "edition": "2025-11",
+      "sha256": "48d729a832d07bef206664df229bd0aa0cf7a29a03158e6c97ea837e0f87b60f",
+      "origin": "url",
+      "url": "https://www.usfa.fema.gov/downloads/pdf/publications/smoke-alarm-infographic.pdf",
+      "licence": "U.S. Government public domain, 17 U.S.C. \u00a7 105. No separate work-specific licence notice. U.S. Fire Administration offers these original handouts for copying and public education. Preserve original agency credits.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "nws-flood-safety",
+      "file": "reference/NWS-Flood-Safety-for-You-and-Your-Family.pdf",
+      "title": "Flood Safety for You and Your Family",
+      "publisher": "NOAA National Weather Service",
+      "edition": "2024-10",
+      "sha256": "451e5b30e9e3dd5644ebadaf67201d7af5dff5717c1403c90857632f0779e23f",
+      "origin": "url",
+      "url": "https://www.weather.gov/media/safety/flood_brochure12A.pdf",
+      "licence": "U.S. Government public domain. No separate work-specific licence notice. National Weather Service public information reuse policy applies. Preserve original credits and present as an attributed reference. The photograph credits the FEMA Photo Library.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "nws-heat-hazards-facts",
+      "file": "reference/NWS-Extreme-Heat-Alert-Names-and-Thresholds-Factsheet.pdf",
+      "title": "Hazard Simplification: How are NWS Heat Products Changing?",
+      "publisher": "NOAA National Weather Service",
+      "edition": "2025-03",
+      "sha256": "9f2f049e30fe1355bc15d12afa0c786aaa5d45a57e43f3356920bf4ca1a99b78",
+      "origin": "url",
+      "url": "https://www.weather.gov/media/hazardsimplification/Heat%20HazSimp%20Factsheet.pdf",
+      "licence": "U.S. Government public domain. No separate work-specific licence notice. National Weather Service public information reuse policy applies. Preserve original credits and present as an attributed reference.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "nws-heat-en-es",
+      "file": "reference/NWS-Weather-Safety-Heat-English-Spanish.pdf",
+      "title": "Weather Safety: Heat (English and Spanish)",
+      "publisher": "NOAA National Weather Service, Des Moines Weather Forecast Office",
+      "edition": null,
+      "sha256": "09af6884495f8070afeacc033110944d6b5a1ec893792129f0f95695a41f154a",
+      "origin": "url",
+      "url": "https://www.weather.gov/media/dmx/spanish/WeatherSafety-Heat.pdf",
+      "licence": "U.S. Government public domain. No separate work-specific licence notice. National Weather Service public information reuse policy applies. Preserve original credits and present as an attributed reference. Embedded graphics credit U.S. Government partner agencies.",
+      "tier": "reference",
+      "flags": [
+        "edition-unrecorded"
+      ]
+    },
+    {
+      "id": "nws-hurricane-safety",
+      "file": "reference/NWS-Hurricane-Safety-for-You-and-Your-Family-2018.pdf",
+      "title": "Hurricane Safety for You and Your Family (NOAA PA 201856)",
+      "publisher": "NOAA National Weather Service",
+      "edition": "2018-08",
+      "sha256": "588c1a2255125db6dbb79b3a1580f5c40bd01fb54c18535d03298f51c1a705cd",
+      "origin": "url",
+      "url": "https://www.weather.gov/media/owlie/3-fold-Hurricane-brochure-08142018.pdf",
+      "licence": "U.S. Government public domain. No separate work-specific licence notice. National Weather Service public information reuse policy applies. Preserve original credits and present as an attributed reference. Photo credits to FEMA retained.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "nws-tornado-safety-national",
+      "file": "reference/NWS-Tornado-Safety-for-You-and-Your-Family-2018.pdf",
+      "title": "Tornado Safety for You and Your Family (NOAA PA 201854)",
+      "publisher": "NOAA National Weather Service",
+      "edition": "2018-08",
+      "sha256": "0fad477a8d2684dd9e7278d50f521a2d2c6dbf91f403ce3da71b3a0785161fef",
+      "origin": "url",
+      "url": "https://www.weather.gov/media/tbw/brochures/TornadoSafety.pdf",
+      "licence": "U.S. Government public domain. No separate work-specific licence notice. National Weather Service public information reuse policy applies. Preserve original credits and present as an attributed reference. NOAA photo credits retained.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "noaa-lightning",
+      "file": "reference/NOAA-Knows-Lightning-2014.pdf",
+      "title": "NOAA Knows\u2026 Lightning",
+      "publisher": "National Oceanic and Atmospheric Administration, U.S. Department of Commerce",
+      "edition": "2014-05",
+      "sha256": "ac295d628d1ec58cfb5fcd691734b4bafd62cbe64a664c325fc7ab3defd206f5",
+      "origin": "url",
+      "url": "https://www.weather.gov/media/owlie/lightning3_050714.pdf",
+      "licence": "U.S. Government public domain. No separate work-specific licence notice. National Weather Service public information reuse policy applies. Preserve original credits and present as an attributed reference.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "nws-heat-illness",
+      "file": "reference/NWS-Heat-Cramps-Exhaustion-Stroke.md",
+      "title": "Heat Cramps, Exhaustion, Stroke",
+      "publisher": "NOAA National Weather Service",
+      "edition": null,
+      "sha256": "3b6301c10bf74e8fa41e4c432319d59d77c332797b8ba2e32da86ea3b456eb76",
+      "origin": "derived",
+      "url": "https://www.weather.gov/safety/heat-illness",
+      "licence": "U.S. Government public domain, 17 U.S.C. \u00a7 105. No separate work-specific licence notice. Original federal text credited in the extract.",
+      "tier": "reference",
+      "flags": [
+        "edition-unrecorded"
+      ],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://www.weather.gov/safety/heat-illness SHA-256 7c046e14b553ec44a7a94bae146a604771a9b1e962042f7eb55a9879d7750690",
+        "--root-class cms-content; text and source attribution only."
+      ]
+    },
+    {
+      "id": "nws-cold-frostbite",
+      "file": "reference/NWS-During-Extremely-Cold-Weather.md",
+      "title": "During Extremely Cold Weather",
+      "publisher": "NOAA National Weather Service",
+      "edition": null,
+      "sha256": "c0a399c5b382746573f151ea1df1ee0d17aaec500428cb061d61d8621d41f315",
+      "origin": "derived",
+      "url": "https://www.weather.gov/safety/cold-during",
+      "licence": "U.S. Government public domain, 17 U.S.C. \u00a7 105. No separate work-specific licence notice. Original federal text credited in the extract.",
+      "tier": "reference",
+      "flags": [
+        "edition-unrecorded"
+      ],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://www.weather.gov/safety/cold-during SHA-256 72d17f53de3e1854ea2d7216414c17e354895f05c41bd5d47c4f8bbe7cbe0f1b",
+        "--root-class cms-content; text and source attribution only."
+      ]
+    },
+    {
+      "id": "epa-water-decon-customers",
+      "file": "reference/EPA-Water-Decontamination-FAQ-for-Customers-2026.md",
+      "title": "Water Decontamination Frequently Asked Questions for Customers",
+      "publisher": "U.S. Environmental Protection Agency",
+      "edition": "2026-09-21",
+      "sha256": "93f8cdc223b4ccae49c3bdf4ed88b014cb76564abdfa2dea4e541d91a2e1ef20",
+      "origin": "derived",
+      "url": "https://www.epa.gov/waterutilityresponse/water-decontamination-frequently-asked-questions-customers",
+      "licence": "U.S. Government public domain, 17 U.S.C. \u00a7 105. No separate work-specific licence notice. Original federal text credited in the extract.",
+      "tier": "reference",
+      "flags": [],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://www.epa.gov/waterutilityresponse/water-decontamination-frequently-asked-questions-customers SHA-256 ebe20d86a7707345adf023821f1b76a84aa6d5f011d4aa6b0d4f9db8bd1dc009",
+        "--root-class article; text and source attribution only."
+      ]
+    },
+    {
+      "id": "michigan-mi-medic",
+      "file": "reference/Michigan-MDHHS-MI-MEDIC-Pediatric-Emergency-Reference-4.1.5.pdf",
+      "title": "Michigan Medication Emergency Dosing and Intervention Cards (MI-MEDIC), digital v4.1.5",
+      "publisher": "Michigan Department of Health and Human Services and Western Michigan University Homer Stryker M.D. School of Medicine",
+      "edition": "2024-04",
+      "sha256": "4ff7433d0435012b9eb51166b2cbf8999a5b1c8307e83b0a5af707db49efddaa",
+      "origin": "url",
+      "url": "https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Inside-MDHHS/Policy-and-Planning/EMS/New-Uploads/23-5-30/2441-MI-MEDIC-415-FINAL-%28002%29.pdf?rev=89c0409ad95d41c7af503ce4485083ea",
+      "licence": "\u201cMI-MEDIC by MDHHS, WMed is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License.\u201d Attribution, noncommercial sharing, unchanged original only.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "who-child-pneumonia-diarrhoea",
+      "file": "reference/WHO-Guideline-Management-Pneumonia-and-Diarrhoea-in-Children-9789240103412.pdf",
+      "title": "Guideline on management of pneumonia and diarrhoea in children up to 10 years of age",
+      "publisher": "World Health Organization",
+      "edition": "2024-12-31",
+      "sha256": "12876606e78ede37f4744b76b1dbfe0de00d25b12b0d90eca0a0cf0e53d631cf",
+      "origin": "url",
+      "url": "https://iris.who.int/server/api/core/bitstreams/bddcc725-8ffd-4d38-bec4-d6ead2904911/content",
+      "licence": "\u00a9 World Health Organization 2024. Some rights reserved. Creative Commons Attribution-NonCommercial-ShareAlike 3.0 IGO. Attribution, noncommercial sharing, same licence for adaptations. Work-specific conditions cover third-party material and WHO identity.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "maine-cdc-han-rabies",
+      "file": "reference/Maine-CDC-Health-Advisory-2026PHADV025-US-CDC-Rabies-PEP.pdf",
+      "title": "U.S. CDC: Nationwide Increase in Reported Human Rabies Exposures: Rabies Post-exposure Prophylaxis Administration (Maine HAN 2026PHADV025)",
+      "publisher": "Maine Center for Disease Control and Prevention, incorporating U.S. Centers for Disease Control and Prevention",
+      "edition": "2026-09-15",
+      "sha256": "bb1b18024f62a79e709e2cf7a2a22dcf5fd6e5d04530c104a8b793a510e2436f",
+      "origin": "url",
+      "url": "https://www1.maine.gov/dhhs/mecdc/sites/maine.gov.dhhs.mecdc/files/health-professionals/advisories/2026-09-Create%20Health%20Advisories/2026PHADV025RabiesIncrease.pdf",
+      "licence": "Public state and federal health advisory. No separate reuse notice in the file. Underlying U.S. CDC alert is federal public domain under 17 U.S.C. \u00a7 105. Maine's original cover and publisher marks retained.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "ukhsa-rabies-risk-assessment",
+      "file": "reference/UKHSA-Rabies-Post-Exposure-Risk-Assessment-2026.md",
+      "title": "Rabies post-exposure risk assessment information",
+      "publisher": "UK Health Security Agency",
+      "edition": "2026-11-20",
+      "sha256": "15f3dd8f924122486384bc718c77d9064cb6c6941ef3302ddedc17bbc50de972",
+      "origin": "derived",
+      "url": "https://www.gov.uk/government/publications/rabies-post-exposure-risk-assessment/rabies-post-exposure-risk-assessment-information",
+      "licence": "\u00a9 Crown copyright 2026. \u201cThis publication is licensed under the terms of the Open Government Licence v3.0 except where otherwise stated.\u201d Text-only attributed extract. England jurisdiction.",
+      "tier": "reference",
+      "flags": [],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://www.gov.uk/government/publications/rabies-post-exposure-risk-assessment/rabies-post-exposure-risk-assessment-information SHA-256 799f104cde805b37c3ce5d26b607061694deea12549134004f7ff428468d6857",
+        "Default main article root; attributed text only, preserving England jurisdiction and licence."
+      ]
+    },
+    {
+      "id": "epa-pesticide-general-poison",
+      "file": "reference/EPA-Recognition-Management-Pesticide-Poisonings-6e-Chapter-3.pdf",
+      "title": "Recognition and Management of Pesticide Poisonings, sixth edition, Chapter 3: General Principles",
+      "publisher": "U.S. Environmental Protection Agency and Medical University of South Carolina cooperative publication",
+      "edition": "2013",
+      "sha256": "63aba0dff22565219b1c87d5955956b399c0004169e8d79037ea231ca79874bc",
+      "origin": "url",
+      "url": "https://www.epa.gov/sites/default/files/documents/rmpp_6thed_ch3_generalprinciples.pdf",
+      "licence": "No separate notice in the publisher-issued chapter. EPA's website copyright policy permits noncommercial scientific and educational distribution, subject to specific notices. Clinician reference.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "msu-household-insect-pests",
+      "file": "reference/MSU-Extension-P2443-Control-Household-Insect-Pests-2026.pdf",
+      "title": "Control Household Insect Pests, Publication 2443",
+      "publisher": "Mississippi State University Extension Service",
+      "edition": "2026-07",
+      "sha256": "667208bb631a35e5ca34c0ddfe9fe2ac388c706edfc7993a94bf00a9ef9f5260",
+      "origin": "url",
+      "url": "https://extension.msstate.edu/sites/default/files/publications/P2443__web.pdf",
+      "licence": "Copyright 2026 by Mississippi State University. All rights reserved. This publication may be copied and distributed without alteration for nonprofit educational purposes provided that credit is given to the Mississippi State University Extension Service.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "deep-beef-chilling-open",
+      "file": "reference/Iowa-State-Djimsa-Deep-Tissue-Beef-Carcass-Chilling.pdf",
+      "title": "The Impact of Carcass Size, Chilling Conditions, and Electrical Stimulation on Beef Postmortem Temperature and pH Decline",
+      "publisher": "Meat and Muscle Biology, Iowa State University Digital Press, Djimsa et al.",
+      "edition": "2022",
+      "sha256": "3bdcbea3396e39036cd0f6368e616d2de827efec0002009e1ab4dbfda4d609fe",
+      "origin": "url",
+      "url": "https://www.iastatedigitalpress.com/mmb/article/13893/galley/13093/view/",
+      "licence": "CC BY 4.0. The PDF says \u201cThis is an open access article distributed under the CC BY license (https://creativecommons.org/licenses/by/4.0/).\u201d Preserve author and journal attribution.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "usda-establishment-sanitation",
+      "file": "reference/USDA-9-CFR-Part-416-Establishment-Sanitation-2026.pdf",
+      "title": "9 CFR Part 416 \u2014 Sanitation",
+      "publisher": "U.S. Department of Agriculture Food Safety and Inspection Service, Government Publishing Office",
+      "edition": "2026-01-01",
+      "sha256": "26771ffc3e86aa3f2c1e71189e005a813e210fb7b6b31fa229ce27b5abc83c8f",
+      "origin": "url",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title9-vol2/pdf/CFR-2026-title9-vol2-part416.pdf",
+      "licence": "Official U.S. federal regulatory text, public domain. No separate work-specific notice.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "usda-dry-pulses-current",
+      "file": "reference/USDA-AMS-Commodity-Specification-Dry-Edible-Beans-Peas-Lentils-2023.pdf",
+      "title": "Commodity Specification for Dry Edible Beans, Peas, and Lentils, July 2023",
+      "publisher": "U.S. Department of Agriculture Agricultural Marketing Service",
+      "edition": "2023-07",
+      "sha256": "f1d8767f62aee1bdab35916b308bcb79e820ae2b97f8f1606a6731d05ef5adc6",
+      "origin": "url",
+      "url": "https://www.ams.usda.gov/sites/default/files/media/CommoditySpecificationforDryEdibleBeansPeasandLentilsJuly2023.pdf",
+      "licence": "U.S. Government public domain, 17 U.S.C. \u00a7 105. No separate work-specific notice.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "wisco-buttermaker-guide",
+      "file": "reference/WI-DATCP-Buttermaker-License-Exam-Study-Guide.pdf",
+      "title": "Buttermaker Exam Study Guide, DRY-GUD-009 revision 1.0",
+      "publisher": "Wisconsin Department of Agriculture, Trade and Consumer Protection, Division of Food and Recreational Safety",
+      "edition": "2021-11-27",
+      "sha256": "141ad9028b757e4393b03e63a4c49485bb9e6b946913153cca101a8e5975328d",
+      "origin": "url",
+      "url": "https://datcp.wi.gov/Documents2/ButtermakerExamStudyGuide.pdf",
+      "licence": "Published Wisconsin government regulator guidance, no separate copyright or reuse notice in the PDF. Preserve agency credit and original licensed-operation context.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "fda-spanish-food-water-pdf",
+      "file": "reference/FDA-Seguridad-alimentaria-agua-apagones-inundaciones-2023.pdf",
+      "title": "Seguridad alimentaria y del agua en caso de apagones el\u00e9ctricos e inundaciones",
+      "publisher": "U.S. Food and Drug Administration",
+      "edition": "2023-01",
+      "sha256": "3f0dc0d5dfeb5f965cd421228ebeadb375259c6d55ee1bfd2112e9ee9e335e69",
+      "origin": "url",
+      "url": "https://www.fda.gov/media/72126/download",
+      "licence": "U.S. Government public domain under 17 U.S.C. \u00a7 105. No separate work-specific licence notice. Original federal publication with issuer marks retained.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "fema-spanish-family-plan",
+      "file": "reference/FEMA-P-2131-Plan-de-comunicacion-familiar-para-emergencias-2018.pdf",
+      "title": "Crear su plan de comunicaci\u00f3n familiar para emergencias (FEMA P-2131)",
+      "publisher": "Federal Emergency Management Agency, Ready campaign, Government Publishing Office archive",
+      "edition": "2018-07",
+      "sha256": "2a9f44b597aa5b1b32e77ce7ac67e7f860e2e1113534db85582c3228c9bacc36",
+      "origin": "url",
+      "url": "https://www.govinfo.gov/content/pkg/GOVPUB-HS5_100-PURL-gpo159537/pdf/GOVPUB-HS5_100-PURL-gpo159537.pdf",
+      "licence": "U.S. Government public domain under 17 U.S.C. \u00a7 105. No separate work-specific licence notice. Original federal publication with issuer marks retained.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "usfa-spanish-home-fire",
+      "file": "reference/USFA-Seguridad-contra-incendios-en-el-hogar.pdf",
+      "title": "Seguridad contra incendios en el hogar (FA-354S)",
+      "publisher": "U.S. Fire Administration, Federal Emergency Management Agency",
+      "edition": "2020-08",
+      "sha256": "2874a8596f38f6d7cfeae7aa9e7ee2447788a83c6b9f9dc594dd787a05a0d3ca",
+      "origin": "url",
+      "url": "https://www.usfa.fema.gov/downloads/pdf/publications/home-fire-safety-poster-brochure-spanish-press.pdf",
+      "licence": "U.S. Government public domain under 17 U.S.C. \u00a7 105. No separate work-specific licence notice. Original federal publication with issuer marks retained.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "usfa-spanish-co",
+      "file": "reference/USFA-Seguridad-contra-el-monoxido-de-carbono.pdf",
+      "title": "Seguridad contra el mon\u00f3xido de carbono",
+      "publisher": "U.S. Fire Administration, Federal Emergency Management Agency",
+      "edition": "2025-12",
+      "sha256": "da2fce1d1feddd57e141c42cd2ba508d7e84c105c58d3ffa9b77527929d374d6",
+      "origin": "url",
+      "url": "https://www.usfa.fema.gov/downloads/pdf/publications/co_safety_flyer_spanish.pdf?cacheKey=1789862400126",
+      "licence": "U.S. Government public domain under 17 U.S.C. \u00a7 105. No separate work-specific licence notice. Original federal publication with issuer marks retained.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "usfa-spanish-wildfire",
+      "file": "reference/USFA-Incendios-forestales-Protejase-y-proteja-su-comunidad.pdf",
+      "title": "Incendios forestales: Prot\u00e9jase a s\u00ed mismo y a la Comunidad (FA-337S)",
+      "publisher": "U.S. Fire Administration, Federal Emergency Management Agency",
+      "edition": "2020-08",
+      "sha256": "58c10956af662c8df1ccf51207069036ed1bb5b12c2f8dc4e258053fa269b3d2",
+      "origin": "url",
+      "url": "https://www.usfa.fema.gov/downloads/pdf/publications/wildfires_protect_yourself_and_your_community_spanish.pdf",
+      "licence": "U.S. Government public domain under 17 U.S.C. \u00a7 105. No separate work-specific licence notice. Original federal publication with issuer marks retained.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "usfa-spanish-generator",
+      "file": "reference/USFA-Los-generadores-portatiles-y-las-tormentas-de-invierno.pdf",
+      "title": "Los generadores port\u00e1tiles y las tormentas de invierno",
+      "publisher": "U.S. Fire Administration, Federal Emergency Management Agency",
+      "edition": "2020-01",
+      "sha256": "4fa43ea2a66ef3917f17a4fd3393569a2966bdda5983a3e5d9cfd7f3011fe457",
+      "origin": "url",
+      "url": "https://www.usfa.fema.gov/downloads/pdf/publications/portable_generators_winter_storms_flyer_spanish.pdf",
+      "licence": "U.S. Government public domain under 17 U.S.C. \u00a7 105. No separate work-specific licence notice. Original federal publication with issuer marks retained.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "medlineplus-first-aid-es",
+      "file": "reference/MedlinePlus-Primeros-auxilios-es.md",
+      "title": "Primeros auxilios",
+      "publisher": "MedlinePlus, National Library of Medicine, National Institutes of Health",
+      "edition": "2026-07-22",
+      "sha256": "80a017f453b3318aa45ddbaa0725b6b29a75065ebaeb50331a9bcaa77a99138c",
+      "origin": "derived",
+      "url": "https://medlineplus.gov/spanish/firstaid.html",
+      "licence": "NLM policy places health-topic introductions in the U.S. public domain. Original Spanish Introducci\u00f3n only, with the publisher's requested source credit.",
+      "tier": "reference",
+      "flags": [],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://medlineplus.gov/spanish/firstaid.html SHA-256 43521b5a0b3f5a214cf91bfcb9849b17d5f85553deb4a90db4bf35e022cf4258",
+        "--root-id topic-summary; text and attribution only."
+      ]
+    },
+    {
+      "id": "medlineplus-ems-es",
+      "file": "reference/MedlinePlus-Servicios-de-emergencias-medicas-es.md",
+      "title": "Servicios de emergencias m\u00e9dicas",
+      "publisher": "MedlinePlus, National Library of Medicine, National Institutes of Health",
+      "edition": "2026-07-24",
+      "sha256": "624c4a033e897cfe79bfeb6dfc78ad9f1dd7ed2f3d1763813a8d91d533df7cf9",
+      "origin": "derived",
+      "url": "https://medlineplus.gov/spanish/emergencymedicalservices.html",
+      "licence": "NLM policy places health-topic introductions in the U.S. public domain. Original Spanish Introducci\u00f3n only, with the publisher's requested source credit.",
+      "tier": "reference",
+      "flags": [],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://medlineplus.gov/spanish/emergencymedicalservices.html SHA-256 44b67989c64463ba3b76b0b3342bbc5f15824e199e7ed3a60a088b3a4ed06f14",
+        "--root-id topic-summary; text and attribution only."
+      ]
+    },
+    {
+      "id": "medlineplus-disaster-es",
+      "file": "reference/MedlinePlus-Preparativos-y-recuperacion-ante-un-desastre-es.md",
+      "title": "Preparativos y recuperaci\u00f3n ante un desastre",
+      "publisher": "MedlinePlus, National Library of Medicine, National Institutes of Health",
+      "edition": "2025-05-12",
+      "sha256": "67ec6812361941741a6fc6a0be8b3576600cb90fe2a3acc60be58b918cd293ef",
+      "origin": "derived",
+      "url": "https://medlineplus.gov/spanish/disasterpreparationandrecovery.html",
+      "licence": "NLM policy places health-topic introductions in the U.S. public domain. Original Spanish Introducci\u00f3n only, with the publisher's requested source credit.",
+      "tier": "reference",
+      "flags": [],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://medlineplus.gov/spanish/disasterpreparationandrecovery.html SHA-256 519b228e57d28b4d54684706286dcecafde6498605d81225470d7b3ddbde5762",
+        "--root-id topic-summary; text and attribution only."
+      ]
+    },
+    {
+      "id": "medlineplus-injuries-es",
+      "file": "reference/MedlinePlus-Heridas-y-lesiones-es.md",
+      "title": "Heridas y lesiones",
+      "publisher": "MedlinePlus, National Library of Medicine, National Institutes of Health",
+      "edition": "2021-12-14",
+      "sha256": "0e7dddce3542a519722fc7070f58dec45089b643925019203dba1a605a7d0fe8",
+      "origin": "derived",
+      "url": "https://medlineplus.gov/spanish/woundsandinjuries.html",
+      "licence": "NLM policy places health-topic introductions in the U.S. public domain. Original Spanish Introducci\u00f3n only, with the publisher's requested source credit.",
+      "tier": "reference",
+      "flags": [],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://medlineplus.gov/spanish/woundsandinjuries.html SHA-256 206e37c3fedea77d432d7fd5d5a6f0c85110054e030b5f815c28632463d4803e",
+        "--root-id topic-summary; text and attribution only."
+      ]
+    },
+    {
+      "id": "niddk-hypoglycemia-es",
+      "file": "reference/NIDDK-Concentracion-baja-glucosa-hipoglucemia-es.md",
+      "title": "Concentraci\u00f3n baja de glucosa en la sangre (hipoglucemia)",
+      "publisher": "National Institute of Diabetes and Digestive and Kidney Diseases, National Institutes of Health",
+      "edition": "2021-07",
+      "sha256": "6ceb342d776ae837db75666fe546bde933d9401febf1722de8252d39a3913937",
+      "origin": "derived",
+      "url": "https://www.niddk.nih.gov/health-information/informacion-de-la-salud/diabetes/informacion-general/prevenir-problemas/hipoglucemia",
+      "licence": "NIDDK's federal text may be reproduced with source acknowledgement. No separate work-specific notice. Attributed Spanish article text only.",
+      "tier": "reference",
+      "flags": [],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://www.niddk.nih.gov/health-information/informacion-de-la-salud/diabetes/informacion-general/prevenir-problemas/hipoglucemia SHA-256 b0faf6e3394c42b1b23cd3525edc0b2488fe2c486c7f0690b103247c1c2db1f0",
+        "--root-class dk-content; text and attribution only."
+      ]
     }
   ]
 }
