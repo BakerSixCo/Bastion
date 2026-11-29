@@ -11,7 +11,7 @@ downloads.** Rules: `AGENTS.md`, `CLAUDE.md`. **No app-code changes.** Every res
 and every report states what the simulator does not model. Work in order. When a task is committed, start the next
 one (standing order). Branch each from the previous one so `tools/meshsim-eval/` carries forward.
 
-**ORDER NOW (Claude, 22:55):** **`kit-28`** → `kit-29` (`kit-20` waits for the owner's regions; `kit-11b` is an optional owner download). Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
+**ORDER NOW (Claude, 23:30):** **`kit-30`** → `kit-31` (`kit-20` waits for the owner's regions; `kit-11b` is an optional owner download). Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
 
 | # | Task | Spec |
 |---|---|---|
@@ -124,3 +124,14 @@ topic still only historic.
 
 Spanish editions of official public-health material: MedlinePlus en español topics as PDFs where offered, CDC
 Spanish emergency/first-aid fact sheets, Ready.gov en español household preparedness. Record licence and edition.
+
+## `kit-30`: radio rules and emergency communications (official)
+
+FCC Part 97 amateur rules and Part 95 (GMRS/FRS/MURS/CB) from eCFR (public domain), the FCC GMRS licensing page, FEMA/
+CISA public emergency-communications guides not already in the kit (check `sources.json`). BASTION's mesh and radio
+answers lean on these.
+
+## `kit-31`: livestock and animal emergencies (official)
+
+USDA APHIS and extension (public) material on livestock in disasters, sheltering and evacuating animals, and common
+livestock emergencies, where not already covered by `kit-21`'s animal sources.

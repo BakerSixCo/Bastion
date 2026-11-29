@@ -11,7 +11,7 @@ changes, no network.** Rules: `AGENTS.md`, `CLAUDE.md`. Stay off card/flow text,
 where a task says so), `ai/QueryPlan.kt`, Meshtastic device pages and route math. Work in order. When a task is
 committed, start the next one (standing order). Branch each from the previous one so `tools/pdftext/` carries forward.
 
-**ORDER NOW (Claude, 22:55):** finish `md-structure-1` → **`kit-text-1`** (the 122 newly accepted kit files) → `kit-text-N` as batches land. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
+**ORDER NOW (Claude, 23:30):** **`md-context-fix-1`** → `dose-tables-new-1` → `kit-text-N` as batches land. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
 
 | # | Task | Spec |
 |---|---|---|
@@ -176,3 +176,14 @@ levels, a table under the wrong heading, setext headings, headings inside code o
 Claude accepted 122 files (Lane E kit-21, kit-8..19; Claude's rifle TC, 27 trapping guides, 2 tactical trims) into
 `C:/Users/ccie5/StudioProjects/Bastion/tools/kit/docs/` (trimmed copies in `tools/kit/out/`). For each: PdfBox-Android text,
 text-layer rejects, glued tokens, splice and PAIR risk on dose/number tables, as in your earlier audits. Worst first.
+
+## `md-context-fix-1`: a Kotlin-ready fix for lost Markdown context
+
+`md-structure-1`: **3,244 of 8,413 Markdown chunks lose or get the wrong context** (3,181 NOAA county chunks lose their
+H1 parent; 63 take a path from fenced code). Write the chunker fix (heading stack that ignores fenced code and keeps the
+H1), as Kotlin-ready rules with test vectors, and measure the stored paths before and after on all 30 Markdown files.
+
+## `dose-tables-new-1`: dosing tables in the newly accepted documents
+
+Same as `dose-table-map-1`, for the 122 files of `kit-accept-1` (e.g. the Michigan EMS reference, WHO paediatric
+sources): every dosing or numeric safety table whose rows separate from their labels in phone-faithful text.
