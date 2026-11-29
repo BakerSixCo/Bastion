@@ -2,6 +2,11 @@
 
 Newest first. Three lines per cycle: health, actions, needs owner.
 
+## 2026-11-29 07:50 (status)
+- **All five lanes stopped at ~03:50** (heartbeats 4 h stale; NPU/GPU runners still up). 132 unmerged branches.
+- Results: 5k control 16 wrong of 42 (cap is not the cause); Gemma-as-checker catches 20% of bad claims; parity 92/155.
+  Dropped the parity gate (PC ranks, emulator confirms). Checker downloads (~6.7 GB, PC only) await owner approval.
+
 ## 2026-11-29 00:30 (owner: S-tier answers)
 - Queued `grounded-answer-1` (B, priority, stage 1 before `pc-parity-2`), `mesh-link-1` + `chunk-scope-carry-1` first in C,
   `claim-labels-1` in D after `kit-audit-10`. Published methods only; app code untouched.
