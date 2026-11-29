@@ -719,5 +719,26 @@
       191
     ],
     "reason": "The short canned-food inspection list omits other consequential container damage in installed MedlinePlus and USDA guidance. Hold as a standalone visual clearance checklist."
+  },
+  {
+    "file": "reference/USFA-Incendios-forestales-Protejase-y-proteja-su-comunidad.pdf",
+    "pages": [
+      1
+    ],
+    "reason": "One printed evacuation sentence misassigns local emergency officials as the object of leaving. Its own box and the installed FEMA wildfire comparison corroborate the official evacuation-order condition."
+  },
+  {
+    "file": "reference/USFA-Los-generadores-portatiles-y-las-tormentas-de-invierno.pdf",
+    "pages": [
+      1
+    ],
+    "reason": "The running-only refueling prohibition does not preserve the cooldown condition in the installed CPSC generator guidance. The Spanish line break also contains an original missing initial letter."
+  },
+  {
+    "file": "reference/USDA-Historic-Root-Cellar-Storage-Bulletin-119-1966.pdf",
+    "pages": [
+      9
+    ],
+    "reason": "The tested PDFium fallback serializes the physical storage table column by column, separating named commodities from individual temperature and humidity cells."
   }
 ]
