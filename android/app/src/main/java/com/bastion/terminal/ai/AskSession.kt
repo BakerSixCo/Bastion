@@ -84,6 +84,16 @@ class AskSession private constructor(context: Context) {
         generating = true
         val sources = passages
         val question = askedFor
+        // IDENTIFY (owner 2026-11-28): refused before the model, a query plan or a card is consulted,
+        // so no time is spent and nothing is drafted (identify-rule-1 found the plan ran first).
+        if (CheckedAnswer.isSpecimenEdibility(question)) {
+            answer = Grounding.NO_ANSWER
+            withheld = CheckedAnswer.Decision(Grounding.NO_ANSWER, CheckedAnswer.Failed.IDENTIFY)
+            check = Grounding.checkCitations(answer, sources)
+            generating = false
+            Log.i(TAG, "checked answer: stage=identify failed=IDENTIFY")
+            return
+        }
         job = scope.launch {
             val model = ai.obtain()
             if (model == null) {
