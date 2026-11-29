@@ -2273,6 +2273,125 @@
         "source-url-unrecorded",
         "licence-unconfirmed"
       ]
+    },
+    {
+      "id": "usfa-escape-grid",
+      "file": "reference/USFA-Our-Home-Fire-Escape-Plan.pdf",
+      "title": "Our Home Fire Escape Plan",
+      "publisher": "U.S. Fire Administration, Federal Emergency Management Agency",
+      "edition": "2020-01",
+      "sha256": "3c77a3ff40ac0de01dc6fb761c49cc397678311f49d81c3a4bacfb94a0b219e0",
+      "origin": "url",
+      "url": "https://www.usfa.fema.gov/downloads/pdf/publications/escape_grid.pdf",
+      "licence": "U.S. Government public domain, 17 U.S.C. \u00a7 105. No separate work-specific licence notice. U.S. Fire Administration offers these original handouts for copying and public education. Preserve original agency credits.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "usfa-fire-high-rise",
+      "file": "reference/USFA-High-Rise-Apartment-and-Condominium-Fire-Safety.pdf",
+      "title": "High-Rise Apartment and Condominium Fire Safety",
+      "publisher": "U.S. Fire Administration, Federal Emergency Management Agency",
+      "edition": "2020-10",
+      "sha256": "2abf1f8e39392be20eb8704d1ab5b7bc5865aa7e8f4e9db613e2adf12e458ebd",
+      "origin": "url",
+      "url": "https://www.usfa.fema.gov/downloads/pdf/publications/high-rise-fire-safety-infographic.pdf",
+      "licence": "U.S. Government public domain, 17 U.S.C. \u00a7 105. No separate work-specific licence notice. U.S. Fire Administration offers these original handouts for copying and public education. Preserve original agency credits.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "usfa-smoke-alarm",
+      "file": "reference/USFA-Hear-the-Beep-Where-You-Sleep.pdf",
+      "title": "Hear the Beep Where You Sleep",
+      "publisher": "U.S. Fire Administration, Federal Emergency Management Agency",
+      "edition": "2025-11",
+      "sha256": "48d729a832d07bef206664df229bd0aa0cf7a29a03158e6c97ea837e0f87b60f",
+      "origin": "url",
+      "url": "https://www.usfa.fema.gov/downloads/pdf/publications/smoke-alarm-infographic.pdf",
+      "licence": "U.S. Government public domain, 17 U.S.C. \u00a7 105. No separate work-specific licence notice. U.S. Fire Administration offers these original handouts for copying and public education. Preserve original agency credits.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "nws-flood-safety",
+      "file": "reference/NWS-Flood-Safety-for-You-and-Your-Family.pdf",
+      "title": "Flood Safety for You and Your Family",
+      "publisher": "NOAA National Weather Service",
+      "edition": "2024-10",
+      "sha256": "451e5b30e9e3dd5644ebadaf67201d7af5dff5717c1403c90857632f0779e23f",
+      "origin": "url",
+      "url": "https://www.weather.gov/media/safety/flood_brochure12A.pdf",
+      "licence": "U.S. Government public domain. No separate work-specific licence notice. National Weather Service public information reuse policy applies. Preserve original credits and present as an attributed reference. The photograph credits the FEMA Photo Library.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "nws-heat-hazards-facts",
+      "file": "reference/NWS-Extreme-Heat-Alert-Names-and-Thresholds-Factsheet.pdf",
+      "title": "Hazard Simplification: How are NWS Heat Products Changing?",
+      "publisher": "NOAA National Weather Service",
+      "edition": "2025-03",
+      "sha256": "9f2f049e30fe1355bc15d12afa0c786aaa5d45a57e43f3356920bf4ca1a99b78",
+      "origin": "url",
+      "url": "https://www.weather.gov/media/hazardsimplification/Heat%20HazSimp%20Factsheet.pdf",
+      "licence": "U.S. Government public domain. No separate work-specific licence notice. National Weather Service public information reuse policy applies. Preserve original credits and present as an attributed reference.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "nws-heat-en-es",
+      "file": "reference/NWS-Weather-Safety-Heat-English-Spanish.pdf",
+      "title": "Weather Safety: Heat (English and Spanish)",
+      "publisher": "NOAA National Weather Service, Des Moines Weather Forecast Office",
+      "edition": null,
+      "sha256": "09af6884495f8070afeacc033110944d6b5a1ec893792129f0f95695a41f154a",
+      "origin": "url",
+      "url": "https://www.weather.gov/media/dmx/spanish/WeatherSafety-Heat.pdf",
+      "licence": "U.S. Government public domain. No separate work-specific licence notice. National Weather Service public information reuse policy applies. Preserve original credits and present as an attributed reference. Embedded graphics credit U.S. Government partner agencies.",
+      "tier": "reference",
+      "flags": [
+        "edition-unrecorded"
+      ]
+    },
+    {
+      "id": "nws-hurricane-safety",
+      "file": "reference/NWS-Hurricane-Safety-for-You-and-Your-Family-2018.pdf",
+      "title": "Hurricane Safety for You and Your Family (NOAA PA 201856)",
+      "publisher": "NOAA National Weather Service",
+      "edition": "2018-08",
+      "sha256": "588c1a2255125db6dbb79b3a1580f5c40bd01fb54c18535d03298f51c1a705cd",
+      "origin": "url",
+      "url": "https://www.weather.gov/media/owlie/3-fold-Hurricane-brochure-08142018.pdf",
+      "licence": "U.S. Government public domain. No separate work-specific licence notice. National Weather Service public information reuse policy applies. Preserve original credits and present as an attributed reference. Photo credits to FEMA retained.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "nws-tornado-safety-national",
+      "file": "reference/NWS-Tornado-Safety-for-You-and-Your-Family-2018.pdf",
+      "title": "Tornado Safety for You and Your Family (NOAA PA 201854)",
+      "publisher": "NOAA National Weather Service",
+      "edition": "2018-08",
+      "sha256": "0fad477a8d2684dd9e7278d50f521a2d2c6dbf91f403ce3da71b3a0785161fef",
+      "origin": "url",
+      "url": "https://www.weather.gov/media/tbw/brochures/TornadoSafety.pdf",
+      "licence": "U.S. Government public domain. No separate work-specific licence notice. National Weather Service public information reuse policy applies. Preserve original credits and present as an attributed reference. NOAA photo credits retained.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "noaa-lightning",
+      "file": "reference/NOAA-Knows-Lightning-2014.pdf",
+      "title": "NOAA Knows\u2026 Lightning",
+      "publisher": "National Oceanic and Atmospheric Administration, U.S. Department of Commerce",
+      "edition": "2014-05",
+      "sha256": "ac295d628d1ec58cfb5fcd691734b4bafd62cbe64a664c325fc7ab3defd206f5",
+      "origin": "url",
+      "url": "https://www.weather.gov/media/owlie/lightning3_050714.pdf",
+      "licence": "U.S. Government public domain. No separate work-specific licence notice. National Weather Service public information reuse policy applies. Preserve original credits and present as an attributed reference.",
+      "tier": "reference",
+      "flags": []
     }
   ]
 }
