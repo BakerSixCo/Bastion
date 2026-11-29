@@ -214,5 +214,73 @@
       114
     ],
     "reason": "Flattened chart labels and questions lose the original branch relationships. Use attributable explanatory material with responder and incident context."
+  },
+  {
+    "file": "HHS-CHEMM-SALT-Triage-2026.md",
+    "lines": [
+      181,
+      181
+    ],
+    "reason": "The installed algorithm description says four triage categories, while line 13 and the five separately named categories at lines 185–201 establish five. Hold the isolated erroneous sentence."
+  },
+  {
+    "file": "JTS-CPG-Crush_Syndrome_PFC_28_Dec_2016_ID58.pdf",
+    "pages": [
+      3,
+      5
+    ],
+    "reason": "The initial IV fluid section prefixes the urine-output range with a greater-than sign. The monitoring section on the same page and the p. 10 table print the plain range. Hold the conflicting page for clinician review. P. 5 combines two calcium formulations under an unqualified volume and rate and describes other named treatments as all shifting potassium into cells, despite listing a binder."
+  },
+  {
+    "file": "JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf",
+    "pages": [
+      11,
+      18
+    ],
+    "reason": "P. 11 prints the unrecognized route OV/IO in a ketamine row. P. 18 labels acetaminophen a nonsteroidal anti-inflammatory drug. Both strings are printed on the original. PdfBox separately interleaves adjacent table fields on both pages."
+  },
+  {
+    "file": "JTS-CPG-Altitude_Emergencies_Prehospital_Environment_05_Mar_2024_ID95_v1.2.pdf",
+    "pages": [
+      7,
+      10,
+      11
+    ],
+    "reason": "P. 7 says acetazolamide prevents all high-altitude illness while the same guide's p. 11 explicitly limits evidence for HAPE prevention. The HAPE prophylaxis discussion includes immediate-release nifedipine and the delayed-evacuation treatment discussion carries the prophylaxis dose forward. The installed CDC Yellow Book uses SR formulations for prevention and treatment. Hold both linked pages for clinician review."
+  },
+  {
+    "file": "JTS-CPG-Burn_Management_PFC_13_Jan_2017_ID57.pdf",
+    "pages": [
+      8,
+      15,
+      16
+    ],
+    "reason": "The older adult electrical-injury pigmenturia target starts at 70 mL/h while JTS PCC 2021 p. 51 uses 75 mL/h in the overlapping condition. The older page also extends its target to similar crush cases, for which the specialist Crush CPG gives a different range, and uses a slower titration interval. Physical pp. 15–16 both merge the separate Colloid and urine-output fields in PdfBox."
+  },
+  {
+    "file": "JTS-CPG-Airway_Management_in_Trauma_28_Jan_2026_ID39.pdf",
+    "pages": [
+      20
+    ],
+    "reason": "Appendix C specifies initial BVM PEEP in mmHg, while the governing BVM and ventilator section at p. 12 specifies cm H2O. The units yield different pressures for the same numeral."
+  },
+  {
+    "file": "JTS-CPG-Drowning_Management_17_Mar_2025_ID64_v1.1.pdf",
+    "pages": [
+      5,
+      6,
+      8,
+      9,
+      13
+    ],
+    "reason": "P. 5 leaves 32.0 to under 32.5 °F unclassified in its survival table. P. 6's first compression clause omits the respiratory-arrest-only distinction supplied later on that page and by the no-pulse condition on p. 7. P. 8 places warmed IV fluid in the external rewarming list and prescribes active external rewarming by temperature band alone, while TB MED 508 retains clinical criteria and classifies heated IV fluid as internal. Pp. 8–9 use strict opposite 60-minute boundaries across technical rescue and medical decision sections. Hold these context-sensitive decision excerpts. P. 13 has a printed pressure-unit glyph error and an extracted merge with a separate callout."
+  },
+  {
+    "file": "JTS-CPG-Eye_Trauma_Initial_Care_01_Jun_2021_ID03.pdf",
+    "pages": [
+      29,
+      30
+    ],
+    "reason": "PdfBox interleaves separate numbered eye-irrigation procedure captions on both physical pages. The original layout scopes the device instructions and pH endpoint to specific captions. Hold the two flattened pages."
   }
 ]
