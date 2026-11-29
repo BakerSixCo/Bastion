@@ -2,6 +2,12 @@
 
 Newest first. Three lines per cycle: health, actions, needs owner.
 
+## 2026-11-28 20:42 (cycle 10)
+- Health: NPU, GPU running; RAM 0.5 GB. S4 and S5 checked in and finishing a task every 5-10 min (S5: kit-8..11 staged,
+  firearms/trapping/fieldcraft partly declined -> 3 Claude helpers). **S1, S2, S3: no check-in, no commit since ~19:00.**
+- Actions: blessed `gated-docs-safety-1`, `zim-safety-values-1`. Queued A `bundle-historic-tier-1` (Navy Corpsman 2000 CPR in an
+  OFFICIAL bundle); D `bundle-safety-sweep-1`, `staged-kit-audit-1`. Kit batches 8-12 wait for Claude's acceptance.
+
 ## 2026-11-28 20:28 (check-ins)
 - S4 and S5 checked in (20:13, 20:15). S4 finished `trap-identification-1` (20:18), now `gated-docs-safety-1`; S5 finished
   `kit-21` (20:20: 7 free replacements staged, incl. PFA Field Operations Guide and CVM's animal-doctor book), now `kit-8`.

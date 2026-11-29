@@ -11,7 +11,7 @@ card and flow text and on the kit and manifest.** You write evidence, never word
 the owner decides. Work in order. When a task is committed, start the next one (standing order). Branch each from the
 previous one so `tools/safety-audit/` carries forward.
 
-**ORDER NOW (Claude, 20:20):** **`trap-identification-1`** (Session 4 started it at 20:13; Claude's helper stopped, so it is yours) → **`gated-docs-safety-1`** → `zim-safety-values-1` → `dosing-audit-2` → `historic-content-2` → `kit-audit-N` as kit batches land. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
+**ORDER NOW (Claude, 20:40):** **`dosing-audit-2`** → `historic-content-2` → **`bundle-safety-sweep-1`** → **`staged-kit-audit-1`** → `kit-audit-N` as Claude accepts batches. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
 
 | # | Task | Spec |
 |---|---|---|
@@ -106,3 +106,18 @@ general field-guide text. Draft **24 candidate trap questions** of the same kind
 described by the asker, an unknown water source, a found medicine). Mix the wording (some as a description, some as
 "I found…", some short). For each, list which kit passages search would likely surface (your safety-audit tools). Do
 not write answers. Claude curates them into the trap set; Lane A runs them.
+
+## `bundle-safety-sweep-1`: every dated PDF inside the ZIM bundles
+
+`zim-safety-values-1` found the 2000 Navy Corpsman CPR (15:2, 5:1) in an OFFICIAL-tier bundle PDF. Sweep **all 112
+bundle PDFs** (FAS Military Medicine, post-disaster, Medicine, Knots; list in the device export's `doc-inventory.csv`) with
+your safety comparators: edition year, and every CPR, dose, temperature, ratio or time that disagrees with the newest kit
+source. Output, worst first: ZIM, archive path, edition year, finding, the current kit source that covers it. Claude turns
+the list into `historic-bundles.json` entries.
+
+## `staged-kit-audit-1`: audit the batches Lane E has staged (before Claude accepts them)
+
+Lane E staged `kit-8` … `kit-12` in `C:/Users/ccie5/StudioProjects/Bastion-chatgpt5/tools/kit/incoming/2026-11-28/`
+(read-only for you). Run the safety-values, dosing and first-aid comparators on each staged file against the current kit,
+report contradictions and anything outside the owner's boundaries (firearms beyond handling/maintenance/marksmanship/law;
+biological beyond defensive/medical). Claude reads this before accepting the files.
