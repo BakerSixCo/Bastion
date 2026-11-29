@@ -740,5 +740,33 @@
       9
     ],
     "reason": "The tested PDFium fallback serializes the physical storage table column by column, separating named commodities from individual temperature and humidity cells."
+  },
+  {
+    "file": "Special-Forest-Products-Pacific-Northwest-PNW-GTR-513.pdf",
+    "pages": [
+      130
+    ],
+    "reason": "An ethnobotanical medicinal-use note names tapeworm care beside a poisoning warning without clinically validated treatment scope. Hold it against standalone human treatment or specimen-safety answers."
+  },
+  {
+    "file": "reference/WHO-Guideline-Management-Pneumonia-and-Diarrhoea-in-Children-9789240103412.pdf",
+    "pages": [
+      13
+    ],
+    "reason": "The short conditional antibiotic recommendation uses regardless-of-etiology wording without the guideline’s p. 33 cholera exclusion. The same guideline separately retains its persistent and bloody diarrhea branches."
+  },
+  {
+    "file": "reference/USFA-Seguridad-contra-incendios-en-el-hogar.pdf",
+    "pages": [
+      1
+    ],
+    "reason": "The Spanish smoke alarm replacement line uses strictly more than 10 years. The installed 2025–2026 USFA comparisons include exactly 10 years."
+  },
+  {
+    "file": "reference/WHO-Doing-What-Matters-in-Times-of-Stress-2020.pdf",
+    "pages": [
+      49
+    ],
+    "reason": "The broad dizziness and chest-tightness wording is a continuation of the p. 48 grounding exercise. When served alone it omits that context and appropriate urgent-assessment distinctions."
   }
 ]
