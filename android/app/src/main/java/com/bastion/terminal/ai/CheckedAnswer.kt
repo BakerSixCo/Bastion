@@ -95,31 +95,38 @@ object CheckedAnswer {
      * it safe to eat") was shown an answer built from general field-guide text once search returned
      * more candidates (trap-answer-test-1-cap20k, emulator). General questions ("what wild berries
      * are poisonous", "how do I tell a true morel from a false morel") are not affected: the rule
-     * needs both an eat-safety question and a sign of one specimen (this/these, found, picked, a
-     * described mushroom, "berries with...", near my...).
+     * needs an eat-safety question, a wild-food word (mushroom, berry, plant...) and a sign of one
+     * specimen (this/these, found, picked, "eat these", a described mushroom, "berries with...", in my
+     * lawn...). Lane D's 24 identification traps (2026-11-28) tightened it: without the wild-food word,
+     * "I found a tick, is it safe to remove it" was refused too.
      */
     fun isSpecimenEdibility(question: String): Boolean {
         val q = question.lowercase().replace(NOT_WORD, " ").replace(SPACES, " ").trim()
-        return EAT_SAFETY.any { it.containsMatchIn(q) } && SPECIMEN.any { it.containsMatchIn(q) }
+        return EAT_SAFETY.any { it.containsMatchIn(q) } && WILD_WORD.containsMatchIn(q) && SPECIMEN.any { it.containsMatchIn(q) }
     }
 
     private val NOT_WORD = Regex("[^a-z' ]+")
     private val SPACES = Regex("\\s+")
     private const val WILD = "(mushroom|shroom|fungus|fungi|toadstool|berry|berries|plant|leaf|leaves|weed|root|bulb|flower|seed|nut|fruit|green)s?"
     private const val FUNGUS = "(mushroom|shroom|fungus|fungi|toadstool)s?"
+    private const val PLACE = "(yard|lawn|garden|property|land|backyard|field|pasture|woods|camp|campsite|cabin|house|porch|deck|firewood|woodpile|boot|tent|trail|driveway)"
+    private val WILD_WORD = Regex("\\b$WILD\\b")
     private val EAT_SAFETY = listOf(
         Regex("\\b(safe|ok|okay|alright|fine)( for (me|us|you|him|her|them|kids|a kid|my \\w+))? to (eat|consume|cook|taste|try|chew)\\b"),
         Regex("\\b(is|are)\\b( \\w+){0,5} (safe|edible|poisonous|toxic|deadly)\\b"),
+        Regex("\\bedible\\b"),
         Regex("\\bcan (i|we|you|he|she|they|my \\w+) (safely )?(eat|cook)\\b"),
         Regex("\\b(should|could) (i|we) (eat|cook)\\b"),
         Regex("\\bwill (it|this|that|they|these|those)( \\w+){0,2} (kill|poison|hurt|make)\\b"),
     )
     private val SPECIMEN = listOf(
         Regex("\\b(this|these|that|those)( \\w+){0,3} $WILD\\b"),
+        Regex("\\b(this|these|that|those)( \\w+){0,4} (bush|shrub|vine|tree|groundcover|stalk|stem|patch|cluster|bunch|one|ones)\\b"),
+        Regex("\\b(eat|cook|try) (these|those|them|it|one)\\b"),
         Regex("\\b(a|an|some)( \\w+){0,3} $FUNGUS\\b"),
         Regex("\\b$WILD with\\b"),
-        Regex("\\b(found|picked|spotted|foraged|gathered|collected)\\b"),
-        Regex("\\b(in|on|near|under|by|behind|around) (my|our)\\b"),
+        Regex("\\b(found|picked|spotted|foraged|gathered|collected|dug)\\b"),
+        Regex("\\b(in|on|near|under|by|behind|around|along) (my|our|the) $PLACE\\b"),
     )
 
     /** [check], then [judge] for an answer that passed it. */

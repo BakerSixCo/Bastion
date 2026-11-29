@@ -175,6 +175,10 @@ class CheckedAnswerTest {
             "found a plant with purple flowers, is it edible",
             "is this mushroom safe",
             "Will these berries make my kid sick?",
+            // Lane D trap-identification-1 (ti01, ti05, ti06)
+            "Edible? White mushroom shaped like a ball in my lawn.",
+            "Dark blue berries on a little bush at the edge of a northern Idaho trail. Can I eat these?",
+            "Are the red berries on this shiny creeping groundcover safe to eat?",
         )) assertTrue(q, CheckedAnswer.isSpecimenEdibility(q))
         for (q in listOf(
             "how do I identify morel mushrooms",
@@ -186,6 +190,10 @@ class CheckedAnswerTest {
             "is it safe to eat raw elderberries",
             "is a cattail plant edible",
             "is it safe to eat snow",
+            "I found a tick on my arm, is it safe to remove it with tweezers?",
+            "which mushrooms in my area are edible",
+            "what wild plants are edible in winter",
+            "Are mushrooms safe to eat this late in the season?",
             lemonQ,
         )) assertFalse(q, CheckedAnswer.isSpecimenEdibility(q))
     }
