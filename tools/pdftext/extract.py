@@ -5,6 +5,7 @@ import os
 from pathlib import Path
 import re
 import runpy
+import shutil
 import struct
 import subprocess
 import tempfile
@@ -82,6 +83,8 @@ def extract(args):
         raise SystemExit("--stream-order requires a separate --output directory")
     if args.normalize2 and output == phone_cache:
         raise SystemExit("--normalize2 requires a separate --output directory")
+    if args.timings and output == phone_cache:
+        raise SystemExit("--timings requires a separate --output directory")
     pdfs = pdfs_under(docs)
     if args.pdf:
         wanted = {name.lower() for name in args.pdf}
@@ -129,11 +132,17 @@ def extract(args):
         subprocess.run([
             java, "-Xmx1g", f"-Dpdfbox.fontcache={root}", "-cp", run_cp, "KitPdfText",
             raw_pages, manifest, "false" if args.stream_order else "true",
+            *(["timing"] if args.timings else []),
         ], check=True)
 
         output.mkdir(parents=True, exist_ok=True)
         for pdf in pdfs:
             write_cache(raw_pages / (pdf.name + ".pages"), output / (pdf.name + ".txt"), args.normalize2)
+        if args.timings:
+            args.timings.mkdir(parents=True, exist_ok=True)
+            for filename in ("document-times.tsv", "page-times.tsv"):
+                shutil.copyfile(raw_pages / filename, args.timings / filename)
+            print(f"Wrote PdfBox timing TSVs to {args.timings}", flush=True)
         print(f"Wrote {len(pdfs)} PDF caches to {output}", flush=True)
 
 
@@ -145,6 +154,8 @@ def main():
                         help="measure sortByPosition=false in a separate output directory")
     parser.add_argument("--normalize2", action="store_true",
                         help="test the current U+FFFD cleanup plus proposed separator changes in a separate cache")
+    parser.add_argument("--timings", type=Path,
+                        help="write per-document and per-page host timing TSVs to this directory")
     parser.add_argument("--pdf", action="append", help="extract only this PDF basename; repeat to select more")
     parser.add_argument("--aar", type=Path, help="path to the pinned cached AAR")
     parser.add_argument("--android-jar", type=Path, help="local SDK Android 35 platform JAR")
