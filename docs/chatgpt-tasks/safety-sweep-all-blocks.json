@@ -681,5 +681,43 @@
       13
     ],
     "reason": "The baby-food table assigns two refrigerated days to unspecified formula. Installed MedlinePlus uses up to 24 hours for formula prepared at home and gives separate unopened-product conditions."
+  },
+  {
+    "file": "reference/NWS-Hurricane-Safety-for-You-and-Your-Family-2018.pdf",
+    "pages": [
+      2
+    ],
+    "reason": "The lowest-level refuge instruction in the non-evacuation branch lacks the flooding qualifier in the installed FEMA hurricane comparison."
+  },
+  {
+    "file": "reference/NWS-Tornado-Safety-for-You-and-Your-Family-2018.pdf",
+    "pages": [
+      1,
+      2
+    ],
+    "reason": "The lowest-level and basement instructions omit the flood-risk condition in the installed FEMA tornado guidance."
+  },
+  {
+    "file": "reference/NWS-Flood-Safety-for-You-and-Your-Family.pdf",
+    "pages": [
+      2
+    ],
+    "reason": "The standalone power-protection clause supplies time before evacuation without the wet-equipment, standing-water and safe-access conditions in the matched FEMA guidance."
+  },
+  {
+    "file": "reference/NWS-Heat-Cramps-Exhaustion-Stroke.md",
+    "lines": [
+      27,
+      29
+    ],
+    "reason": "The isolated oral-fluid instruction omits alertness or safe swallowing while the immediately preceding heat-exhaustion symptom list includes fainting. Installed MedlinePlus separately calls for emergency care after loss of consciousness."
+  },
+  {
+    "file": "reference/UGA-Extension-Emergency-Long-Term-Food-Storage-2024.md",
+    "lines": [
+      191,
+      191
+    ],
+    "reason": "The short canned-food inspection list omits other consequential container damage in installed MedlinePlus and USDA guidance. Hold as a standalone visual clearance checklist."
   }
 ]
