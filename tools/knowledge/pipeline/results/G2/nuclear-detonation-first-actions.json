@@ -1,0 +1,12 @@
+{
+  "pass": false,
+  "reasons": [
+    "Needs a scope decision against matched evidence at A2, A6, A10, C1.",
+    "Quote provenance needs review: 1 cache only.",
+    "Quote provenance needs review: 6 unresolved text.",
+    "Evidence ledger: cards-evidence-1-report.md#nuclear-detonation-first-actions."
+  ],
+  "by": "Lane D cards-evidence-1-report at f06fc0d, card pipeline v1",
+  "card_version": "69d256c00a8aa424",
+  "kit_manifest_sha256": "7f6ac91e85b0780b326922f3e9ebe0bd6c734d71fbf69d4bc7874ea7be453934"
+}

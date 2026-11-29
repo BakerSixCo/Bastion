@@ -1,0 +1,12 @@
+{
+  "pass": false,
+  "reasons": [
+    "Needs a scope decision against matched evidence at A1–A3, A5–A6, C1.",
+    "Quote provenance needs review: 2 unresolved text.",
+    "Quote provenance needs review: 2 source out of scope.",
+    "Evidence ledger: cards-evidence-1-report.md#latrine-cat-hole."
+  ],
+  "by": "Lane D cards-evidence-1-report at f06fc0d, card pipeline v1",
+  "card_version": "adc79d7fe8f7f5e1",
+  "kit_manifest_sha256": "7f6ac91e85b0780b326922f3e9ebe0bd6c734d71fbf69d4bc7874ea7be453934"
+}

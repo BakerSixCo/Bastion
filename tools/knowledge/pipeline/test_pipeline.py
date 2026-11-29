@@ -1,0 +1,149 @@
+import os
+from pathlib import Path
+import tempfile
+import unittest
+
+import approve
+import evidence_gate
+import run
+
+
+VERSION = "0123456789abcdef"
+QUOTE = "The demonstration label says the dial has 7 marked positions for classroom use."
+
+
+class GateTest(unittest.TestCase):
+    def test_gate_requires_explicit_pass_and_the_current_fingerprint(self):
+        with tempfile.TemporaryDirectory(dir=run.ROOT) as directory:
+            path = Path(directory) / "result.json"
+            self.assertIn("missing", run.read_gate(path, VERSION)["reasons"][0])
+            good = run.gate_record(True, [], "Fixture v3", VERSION)
+            run.write_json(path, good)
+            self.assertEqual(run.read_gate(path, VERSION), good)
+            self.assertFalse(run.read_gate(path, "0123456789abcdee")["pass"])
+            for changes in ({"pass": "true"}, {"reasons": ["scope lost"]}, {"by": " "},
+                            {"reasons": None}, {"pass": False}):
+                with self.subTest(changes=changes):
+                    run.write_json(path, {**good, **changes})
+                    self.assertFalse(run.read_gate(path, VERSION)["pass"])
+            run.write_json(path, {**good, "kit_manifest_sha256": "a" * 64})
+            self.assertTrue(run.read_gate(path, VERSION, kit_digest="a" * 64)["pass"])
+            self.assertFalse(run.read_gate(path, VERSION, kit_digest="b" * 64)["pass"])
+            path.write_text('{"pass":true,"pass":false}', encoding="utf-8")
+            self.assertFalse(run.read_gate(path, VERSION)["pass"])
+
+    def test_hostile_families_must_be_distinct_non_gpt(self):
+        cases = (
+            ("Qwen2.5-14B-Instruct", "Gemma-3-12B", "gpt-6", (True, True)),
+            ("Qwen2.5-14B-Instruct", "Qwen3-8B", "gpt-6", (False, False)),
+            ("Qwen2.5-14B-Instruct", "GPT-6", "Claude 5", (True, False)),
+            ("Qwen2.5-14B-Instruct", "Claude-Opus-5", "Claude-Fable-5", (True, False)),
+            ("Qwen2.5-14B-Instruct", "gemma3 with phi-4", "GPT-6", (True, False)),
+            ("Qwen2.5-14B-Instruct", "Unknown reviewer", "GPT-6", (True, False)),
+        )
+        for first, second, drafter, wanted in cases:
+            with self.subTest(first=first, second=second, drafter=drafter):
+                gates = {gate: run.gate_record(True, [], label, VERSION)
+                         for gate, label in zip(("G3", "G4"), (first, second))}
+                run.check_reviewers(gates, {"drafted_by": drafter}, VERSION)
+                self.assertEqual(tuple(gates[key]["pass"] for key in ("G3", "G4")), wanted)
+
+    def test_evidence_requires_full_coverage_and_resolves_nonblocking_source_matches(self):
+        card = {"answer": ["One.", "Two."], "warnings": ["Three."], "quotes": [{}]}
+        ledger = (
+            "**Quote provenance.** 1 total, 1 bounded source text.\n"
+            "| A1\u2013A2 | supported | two checked lines |\n"
+            "| W1 | supported | warning checked |\n"
+        )
+        self.assertEqual(evidence_gate.evidence_reasons(card, ledger), [])
+        self.assertIn("scope", evidence_gate.evidence_reasons(
+            card, ledger.replace("| W1 | supported |", "| W1 | scope |")
+        )[0])
+        self.assertIn("unresolved text", evidence_gate.evidence_reasons(
+            card, ledger.replace("bounded source text", "unresolved text")
+        )[0])
+        with self.assertRaises(ValueError):
+            evidence_gate.evidence_reasons(card, ledger.replace("| W1", "| A2"))
+        with self.assertRaises(ValueError):
+            evidence_gate.evidence_reasons(card, ledger.replace("| W1", "| W2"))
+
+    def test_only_standalone_versioned_stamp_and_unmodified_ready_card_apply(self):
+        self.assertTrue(approve.stamp_present(f"- **{approve.STAMP}**\n"))
+        self.assertFalse(approve.stamp_present(f'The owner writes "{approve.STAMP}" after review.'))
+        self.assertFalse(approve.stamp_present(approve.STAMP.replace("v1", "v2")))
+        raw = b'{"id":"fixture","status":"reviewed","answer":["Example"]}'
+        verdict = {
+            "id": "fixture", "status": "ready", "card_sha256": run.tracked_digest(raw),
+            "card_version": VERSION, "pipeline": run.PIPELINE_NAME,
+            "gates": {gate: run.gate_record(True, [], "Fixture v1", VERSION) for gate in run.GATES},
+        }
+        approved = approve.approved_card(raw, verdict)
+        self.assertEqual(approved["approved_by"], "pipeline v1")
+        self.assertEqual(approved["answer"], ["Example"])
+        self.assertEqual(approved["approval_verdict"], verdict)
+        self.assertIsNone(approve.approved_card(raw + b"\n", verdict))
+        self.assertIsNone(approve.approved_card(raw, {**verdict, "status": "needs-fix"}))
+        self.assertIsNone(approve.approved_card(raw, {**verdict, "gates": {}}))
+
+
+@unittest.skipUnless(run.find_tool("perl"), "Perl is required for the isolated verifier")
+class IntegrationTest(unittest.TestCase):
+    def test_real_verifier_review_export_and_input_preservation(self):
+        with tempfile.TemporaryDirectory(prefix=".pipeline-fixture-", dir=run.ROOT) as directory:
+            base = Path(directory)
+            docs, cards, results, exported = (base / part for part in ("docs", "cards", "results", "out"))
+            docs.mkdir()
+            (docs / "fixture.md").write_text(QUOTE, encoding="utf-8")
+            path, bad = (cards / f"{name}.json" for name in ("fixture", "fixture-mutant"))
+            card = {
+                "id": "fixture", "kind": "fact", "title": "Demo \u00e9tiquette",
+                "answer": ["The dial has 7 marked positions."],
+                "asks": ["Position count?", "How many positions?", "Count the dial marks."],
+                "warnings": ["This card is a classroom fixture."],
+                "quotes": [{"doc": "fixture.md", "text": QUOTE}],
+                "status": "reviewed", "drafted_by": "GPT-6",
+            }
+            run.write_json(path, card)
+            run.write_json(bad, {**card, "id": "fixture-mutant", "answer": ["The dial has 8 positions."]})
+            raw = path.read_bytes()
+            paths = run.card_paths([cards])
+            first = run.evaluate(paths, results, docs)
+            self.assertTrue(first["fixture"]["gates"]["G1"]["pass"])
+            self.assertFalse(first["fixture-mutant"]["gates"]["G1"]["pass"])
+            self.assertIn("numbers not in the quotes", first["fixture-mutant"]["gates"]["G1"]["reasons"][0])
+            self.assertEqual(first["fixture"]["status"], "needs-fix")
+
+            version = first["fixture"]["card_version"]
+            reviewers = ("evidence tool v1", "Qwen2.5-14B-Instruct", "Gemma-3-12B", "checker v2")
+            for gate, reviewer in zip(run.GATES[1:], reviewers):
+                run.write_json(results / gate / path.name, run.gate_record(True, [], reviewer, version))
+            final = run.evaluate(paths, results, docs)
+            self.assertEqual(final["fixture"]["status"], "ready")
+            self.assertEqual(final["fixture-mutant"]["status"], "needs-fix")
+            self.assertEqual(path.read_bytes(), raw)
+            self.assertNotIn("approved_by", run.json_object(raw))
+
+            environment = dict(os.environ, KNOWLEDGE_REVIEW_CARDS=run.relative_temp(cards),
+                               KNOWLEDGE_REVIEW_OUT=run.relative_temp(exported),
+                               KNOWLEDGE_PIPELINE_VERDICTS=run.relative_temp(results / "verdict"))
+
+            def export():
+                proc = run.invoke([run.find_tool("perl"), str(run.SYNC), "export"], env=environment)
+                self.assertEqual(proc.returncode, 0, proc.stderr)
+                return run.json_object((exported / path.name).read_bytes())
+
+            shown = export()
+            self.assertEqual(shown["version"], version)
+            self.assertEqual(shown["gate"], {"status": "ready", "notes": []})
+            failed = run.json_object((exported / bad.name).read_bytes())
+            self.assertEqual(failed["gate"]["status"], "needs-fix")
+            self.assertTrue(any(note.startswith("G1:") for note in failed["gate"]["notes"]))
+            path.write_bytes(raw + b"\n")
+            changed = export()
+            self.assertEqual(changed["version"], version)
+            self.assertEqual(changed["gate"]["status"], "needs-fix")
+            self.assertIn("stale", changed["gate"]["notes"][0])
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,0 +1,12 @@
+{
+  "pass": false,
+  "reasons": [
+    "Evidence was outside the review boundary at A1–A12, W1, C1.",
+    "Quote provenance needs review: 16 source out of scope.",
+    "Quote provenance needs review: 1 card quotation out of scope.",
+    "Evidence ledger: cards-evidence-1-report.md#ground-to-air-signals."
+  ],
+  "by": "Lane D cards-evidence-1-report at f06fc0d, card pipeline v1",
+  "card_version": "802c6bbbe0c6a539",
+  "kit_manifest_sha256": "7f6ac91e85b0780b326922f3e9ebe0bd6c734d71fbf69d4bc7874ea7be453934"
+}

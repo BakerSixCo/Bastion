@@ -1,0 +1,11 @@
+{
+  "pass": false,
+  "reasons": [
+    "Stale evidence at W5.",
+    "Needs a scope decision against matched evidence at A1–A2, A5, W4, C1.",
+    "Evidence ledger: cards-evidence-1-report.md#oral-rehydration-solution."
+  ],
+  "by": "Lane D cards-evidence-1-report at f06fc0d, card pipeline v1",
+  "card_version": "05021d1e95522d98",
+  "kit_manifest_sha256": "7f6ac91e85b0780b326922f3e9ebe0bd6c734d71fbf69d4bc7874ea7be453934"
+}

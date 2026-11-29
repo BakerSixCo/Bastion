@@ -1,0 +1,13 @@
+{
+  "pass": false,
+  "reasons": [
+    "Needs a scope decision against matched evidence at W3, C1.",
+    "Evidence was outside the review boundary at A2–A13, W4.",
+    "Quote provenance needs review: 19 source out of scope.",
+    "Quote provenance needs review: 4 card quotation out of scope.",
+    "Evidence ledger: cards-evidence-1-report.md#river-crossing."
+  ],
+  "by": "Lane D cards-evidence-1-report at f06fc0d, card pipeline v1",
+  "card_version": "2214e18c1e9fa0bd",
+  "kit_manifest_sha256": "7f6ac91e85b0780b326922f3e9ebe0bd6c734d71fbf69d4bc7874ea7be453934"
+}

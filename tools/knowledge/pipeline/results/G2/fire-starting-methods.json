@@ -1,0 +1,13 @@
+{
+  "pass": false,
+  "reasons": [
+    "Needs a scope decision against matched evidence at A1, W1–W2, W6.",
+    "Evidence remains unresolved at A2–A5, A7, A11, W5.",
+    "Evidence was outside the review boundary at A6, A8–A10, A12–A13, W3–W4.",
+    "Quote provenance needs review: 35 source out of scope.",
+    "Evidence ledger: cards-evidence-1-report.md#fire-starting-methods."
+  ],
+  "by": "Lane D cards-evidence-1-report at f06fc0d, card pipeline v1",
+  "card_version": "c11c8c284e4273d9",
+  "kit_manifest_sha256": "7f6ac91e85b0780b326922f3e9ebe0bd6c734d71fbf69d4bc7874ea7be453934"
+}

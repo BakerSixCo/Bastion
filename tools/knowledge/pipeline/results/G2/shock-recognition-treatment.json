@@ -1,0 +1,12 @@
+{
+  "pass": false,
+  "reasons": [
+    "Stale evidence at C1.",
+    "Needs a scope decision against matched evidence at A2–A3, A6, A7, W2–W3.",
+    "Quote provenance needs review: 1 unresolved text.",
+    "Evidence ledger: cards-evidence-1-report.md#shock-recognition-treatment."
+  ],
+  "by": "Lane D cards-evidence-1-report at f06fc0d, card pipeline v1",
+  "card_version": "f75a770b102f4ba6",
+  "kit_manifest_sha256": "7f6ac91e85b0780b326922f3e9ebe0bd6c734d71fbf69d4bc7874ea7be453934"
+}

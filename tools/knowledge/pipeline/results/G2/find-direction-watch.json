@@ -1,0 +1,11 @@
+{
+  "pass": false,
+  "reasons": [
+    "Evidence was outside the review boundary at A1–A7, W1–W3.",
+    "Quote provenance needs review: 8 source out of scope.",
+    "Evidence ledger: cards-evidence-1-report.md#find-direction-watch."
+  ],
+  "by": "Lane D cards-evidence-1-report at f06fc0d, card pipeline v1",
+  "card_version": "a015cb9beba5f23d",
+  "kit_manifest_sha256": "7f6ac91e85b0780b326922f3e9ebe0bd6c734d71fbf69d4bc7874ea7be453934"
+}

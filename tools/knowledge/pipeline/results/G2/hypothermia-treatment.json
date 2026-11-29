@@ -1,0 +1,11 @@
+{
+  "pass": false,
+  "reasons": [
+    "Needs a scope decision against matched evidence at A10, A11–A12, W1, W2, W5, C1.",
+    "Quote provenance needs review: 2 unresolved text.",
+    "Evidence ledger: cards-evidence-1-report.md#hypothermia-treatment."
+  ],
+  "by": "Lane D cards-evidence-1-report at f06fc0d, card pipeline v1",
+  "card_version": "412d86714e39a42e",
+  "kit_manifest_sha256": "7f6ac91e85b0780b326922f3e9ebe0bd6c734d71fbf69d4bc7874ea7be453934"
+}

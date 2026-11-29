@@ -1,0 +1,376 @@
+"""Run the five card gates and write evidence without changing cards."""
+
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import os
+from pathlib import Path
+import re
+import shutil
+import subprocess
+import tempfile
+
+
+ROOT = Path(__file__).resolve().parents[3]
+KNOWLEDGE = ROOT / "tools/knowledge"
+PIPELINE = KNOWLEDGE / "pipeline"
+CARDS = KNOWLEDGE / "cards"
+RESULTS = PIPELINE / "results"
+BUILD = KNOWLEDGE / "build.pl"
+SYNC = KNOWLEDGE / "review/sync.pl"
+RELEASE_VERSION = "v1"
+PIPELINE_NAME = f"card pipeline {RELEASE_VERSION}"
+GATES = ("G1", "G2", "G3", "G4", "G5")
+CARD_ID = re.compile(r"[a-z0-9][a-z0-9-]*\Z")
+VERSION = re.compile(r"[0-9a-f]{16}\Z")
+BUILD_SUMMARY = re.compile(r"^1 card file\(s\), 0 problem\(s\), [01] approved card\(s\) written to ", re.M)
+FAMILY_NAMES = {
+    "gpt": r"chatgpt|openai|gpt",
+    "claude": r"anthropic|claude|fable|opus|sonnet|haiku",
+    "qwen": r"qwen",
+    "gemma": r"gemma",
+    "phi": r"phi",
+    "mistral": r"mistral|mixtral|codestral",
+    "llama": r"llama",
+    "deepseek": r"deepseek",
+    "gemini": r"gemini",
+    "grok": r"grok",
+}
+
+
+def unique_keys(pairs):
+    result = {}
+    for key, value in pairs:
+        if key in result:
+            raise ValueError(f"duplicate JSON key {key!r}")
+        result[key] = value
+    return result
+
+
+def reject_constant(value):
+    raise ValueError(f"invalid JSON constant {value}")
+
+
+def json_object(raw):
+    obj = json.loads(raw.decode("utf-8"), object_pairs_hook=unique_keys,
+                     parse_constant=reject_constant)
+    if not isinstance(obj, dict):
+        raise ValueError("expected a JSON object")
+    return obj
+
+
+def write_json(path, value):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.NamedTemporaryFile(
+        mode="w", encoding="utf-8", newline="\n", dir=path.parent,
+        prefix=f".{path.name}.", suffix=".tmp", delete=False,
+    ) as handle:
+        staged = Path(handle.name)
+        try:
+            json.dump(value, handle, ensure_ascii=False, allow_nan=False, indent=2)
+            handle.write("\n")
+            handle.close()
+            staged.replace(path)
+        finally:
+            staged.unlink(missing_ok=True)
+
+
+def find_tool(name):
+    found = shutil.which(name)
+    if found or os.name != "nt":
+        return found
+    git = shutil.which("git")
+    if git:
+        install = Path(git).resolve().parents[1]
+        for folder in ("usr/bin", "ucrt64/bin", "mingw64/bin"):
+            found = shutil.which(name, path=str(install / folder))
+            if found:
+                return found
+    return None
+
+
+def card_paths(inputs):
+    files = []
+    for path in inputs or (CARDS,):
+        path = path.resolve()
+        if path.is_dir():
+            files.extend(sorted(path.glob("*.json")))
+        elif path.is_file() and path.suffix == ".json":
+            files.append(path)
+        else:
+            raise ValueError(f"Expected a card JSON file or directory: {path}")
+    if not files:
+        raise ValueError("No cards found")
+    ids = [path.stem for path in files]
+    if any(not CARD_ID.fullmatch(card_id) for card_id in ids):
+        raise ValueError("Card filenames must have lower-case, hyphenated identifiers")
+    if len(set(ids)) != len(ids):
+        raise ValueError("Card identifiers must be unique in a run")
+    return files
+
+
+def relative_temp(path):
+    return path.relative_to(ROOT).as_posix()
+
+
+def tracked_digest(raw):
+    return hashlib.sha256(raw).hexdigest()
+
+
+def json_digest(value):
+    canonical = json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+    return tracked_digest(canonical.encode("utf-8"))
+
+
+def manifest_digest(path):
+    return json_digest(json_object(path.read_bytes()))
+
+
+def invoke(command, **kwargs):
+    return subprocess.run(command, cwd=ROOT, capture_output=True, check=False, **kwargs)
+
+
+def find_versions(perl, directory, expected):
+    if not expected:
+        return {}, None
+    if not perl:
+        return {}, "Perl is unavailable for the review fingerprint"
+    try:
+        proc = invoke([perl, str(SYNC), "fingerprint", relative_temp(directory)], timeout=60)
+        if proc.returncode != 0:
+            return {}, f"Review fingerprint command failed (exit {proc.returncode})"
+        versions = json_object(proc.stdout)
+        if set(versions) != expected or any(
+            not isinstance(version, str) or not VERSION.fullmatch(version)
+            for version in versions.values()
+        ):
+            return {}, "Review fingerprint command returned invalid card versions"
+        return versions, None
+    except (OSError, ValueError, subprocess.TimeoutExpired) as exc:
+        return {}, f"Review fingerprints unavailable ({type(exc).__name__})"
+
+
+def gate_record(passed, reasons, by, version):
+    return {"pass": passed, "reasons": reasons, "by": by, "card_version": version}
+
+
+def failed(reason, version, by=PIPELINE_NAME):
+    return gate_record(False, [reason], by, version)
+
+
+def build_reasons(stdout, card_id, returncode):
+    reasons = []
+    prefix = f"problem: {card_id}: "
+    for line in stdout.decode("utf-8", errors="replace").splitlines():
+        if not line.startswith(prefix):
+            continue
+        reason = line[len(prefix):]
+        if reason.startswith("quote not found word for word in "):
+            reason = reason.split(": '", 1)[0]
+        elif reason.startswith("quote too short:"):
+            reason = "Quote is too short"
+        reasons.append(reason)
+    if reasons:
+        return list(dict.fromkeys(reasons))
+    if returncode:
+        return [f"Card validator failed (exit {returncode})"]
+    return ["Card validator did not report one checked card"]
+
+
+def run_build(perl, pdftotext, build, kit_docs, scratch, card_id, raw, card, version):
+    try:
+        by = f"knowledge/build.pl sha256:{tracked_digest(build.read_bytes())}"
+    except OSError:
+        return failed("Card validator is unavailable", version)
+    if not perl:
+        return failed("Perl is unavailable for the card validator", version, by)
+    if not kit_docs.is_dir():
+        return failed("Kit documents directory is unavailable", version, by)
+    quotes = card.get("quotes")
+    if not pdftotext and isinstance(quotes, list) and any(
+        isinstance(quote, dict) and str(quote.get("doc", "")).lower().endswith(".pdf")
+        for quote in quotes
+    ):
+        return failed("pdftotext is unavailable for the PDF quotes", version, by)
+
+    stage = scratch / card_id
+    stage_cards = stage / "cards"
+    stage_cards.mkdir(parents=True)
+    (stage_cards / f"{card_id}.json").write_bytes(raw)
+    product = stage / "checked.json"
+    environment = dict(os.environ, KNOWLEDGE_ROOT=relative_temp(stage),
+                       KNOWLEDGE_OUT=relative_temp(product), KIT_DOCS=kit_docs.as_posix())
+    if pdftotext:
+        environment["PATH"] = str(Path(pdftotext).parent) + os.pathsep + environment.get("PATH", "")
+    try:
+        proc = invoke([perl, str(build), "-v"], env=environment, timeout=120)
+    except (OSError, subprocess.TimeoutExpired) as exc:
+        return failed(f"Card validator could not finish ({type(exc).__name__})", version, by)
+    if proc.returncode or not product.is_file() or not BUILD_SUMMARY.search(
+        proc.stdout.decode("utf-8", errors="replace")
+    ):
+        return gate_record(False, build_reasons(proc.stdout, card_id, proc.returncode), by, version)
+    return gate_record(True, [], by, version)
+
+
+def read_gate(path, version, *, kit_digest=None):
+    try:
+        result = json_object(path.read_bytes())
+    except FileNotFoundError:
+        return failed("Gate result is missing", version)
+    except (OSError, ValueError):
+        return failed("Gate result is unreadable or invalid JSON", version)
+    by = result.get("by")
+    reasons = result.get("reasons")
+    passed = result.get("pass")
+    if (type(passed) is not bool or not isinstance(by, str) or not by.strip()
+            or not isinstance(reasons, list)
+            or not all(isinstance(reason, str) and reason.strip() for reason in reasons)):
+        return failed("Gate result has invalid pass, reasons or reviewer metadata", version)
+    if result.get("card_version") != version or version is None:
+        return failed("Gate result applies to a different card fingerprint", version, by)
+    evidence_digest = result.get("kit_manifest_sha256")
+    if "kit_manifest_sha256" in result and (kit_digest is None or evidence_digest != kit_digest):
+        return failed("Gate evidence applies to a different or unavailable kit manifest", version, by)
+    if passed and reasons:
+        return gate_record(False, ["Gate marked pass but also reported findings", *reasons], by, version)
+    if not passed and not reasons:
+        reasons = ["Gate reported a failure without a reason"]
+    return gate_record(passed, reasons, by, version)
+
+
+def families(label):
+    return {
+        family for family, aliases in FAMILY_NAMES.items()
+        if re.search(r"(?<![a-z0-9])(?:" + aliases + r")(?=[\W\d_]|$)", label, re.I)
+    }
+
+
+def check_reviewers(gates, card, version):
+    drafter = card.get("drafted_by")
+    excluded = {"gpt"} | (families(drafter) if isinstance(drafter, str) else set())
+    accepted_families = {}
+    for gate in ("G3", "G4"):
+        result = gates[gate]
+        if not result["pass"]:
+            continue
+        matches = families(result["by"])
+        if len(matches) != 1:
+            gates[gate] = failed("Hostile reviewer family is unknown or ambiguous", version, result["by"])
+            continue
+        family, = matches
+        if family in excluded:
+            gates[gate] = failed("Hostile reviewer must be non-GPT and independent of the drafter",
+                                 version, result["by"])
+            continue
+        accepted_families[gate] = family
+    if len(accepted_families) == 2 and len(set(accepted_families.values())) == 1:
+        for gate in accepted_families:
+            gates[gate] = failed("Hostile reviewers must come from different model families",
+                                 version, gates[gate]["by"])
+
+
+def load_cards(paths, snapshots):
+    loaded = {}
+    errors = {}
+    for path in paths:
+        card_id = path.stem
+        try:
+            raw = path.read_bytes()
+            card = json_object(raw)
+            if card.get("id") != card_id:
+                raise ValueError("Card identifier does not match its filename")
+            quote_docs = card.get("quotes")
+            if isinstance(quote_docs, list):
+                for quote in quote_docs:
+                    doc = quote.get("doc") if isinstance(quote, dict) else None
+                    if not isinstance(doc, str) or not doc or "\\" in doc or ":" in doc:
+                        raise ValueError("Quote document must be a relative kit path")
+                    if Path(doc).is_absolute() or ".." in Path(doc).parts:
+                        raise ValueError("Quote document must stay in the kit")
+            (snapshots / path.name).write_bytes(raw)
+            loaded[card_id] = (raw, card)
+        except (OSError, ValueError) as exc:
+            errors[card_id] = f"Invalid card input: {exc}"
+    return loaded, errors
+
+
+def protect_output(path):
+    path = path.resolve()
+    protected = (CARDS, KNOWLEDGE / "flows", ROOT / "tools/kit", ROOT / "android")
+    if any(path.is_relative_to(folder.resolve()) for folder in protected):
+        raise ValueError(f"Results must be written outside protected paths: {path}")
+    return path
+
+
+def evaluate(paths, results, kit_docs, *, build=BUILD):
+    results = protect_output(results)
+    gate_dirs = {gate: protect_output(results / gate) for gate in (*GATES, "verdict")}
+    perl, pdftotext = find_tool("perl"), find_tool("pdftotext")
+    try:
+        kit_digest = manifest_digest(kit_docs.parent / "sources.json")
+    except (OSError, ValueError):
+        kit_digest = None
+    with tempfile.TemporaryDirectory(prefix=".card-pipeline-", dir=ROOT) as tmp:
+        scratch = Path(tmp)
+        snapshots = scratch / "fingerprints"
+        snapshots.mkdir()
+        loaded, errors = load_cards(paths, snapshots)
+        versions, fingerprint_error = find_versions(perl, snapshots, set(loaded))
+        verdicts = {}
+        for path in paths:
+            card_id = path.stem
+            version = versions.get(card_id)
+            raw, card = loaded.get(card_id, (None, {}))
+            if raw is None:
+                gates = {gate: failed(errors[card_id], None) for gate in GATES}
+            elif version is None:
+                gates = {gate: failed(fingerprint_error, None) for gate in GATES}
+            else:
+                gates = {"G1": run_build(perl, pdftotext, build, kit_docs, scratch, card_id,
+                                         raw, card, version)}
+                gates.update({
+                    gate: read_gate(gate_dirs[gate] / f"{card_id}.json", version, kit_digest=kit_digest)
+                    for gate in GATES[1:]
+                })
+                check_reviewers(gates, card, version)
+                try:
+                    unchanged = path.read_bytes() == raw
+                except OSError:
+                    unchanged = False
+                if not unchanged:
+                    gates["G1"] = failed("Card changed during the gate run", version)
+            verdict = {
+                "id": card_id,
+                "pipeline": PIPELINE_NAME,
+                "card_version": version,
+                "card_sha256": tracked_digest(raw) if raw is not None else None,
+                "status": "ready" if all(gates[gate]["pass"] for gate in GATES) else "needs-fix",
+                "gates": gates,
+            }
+            filename = f"{card_id}.json"
+            write_json(gate_dirs["G1"] / filename, gates["G1"])
+            write_json(gate_dirs["verdict"] / filename, verdict)
+            verdicts[card_id] = verdict
+    return verdicts
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("cards", nargs="*", type=Path, help="Card files or directories (default: original cards)")
+    parser.add_argument("--kit-docs", type=Path, default=Path(os.environ.get("KIT_DOCS", ROOT / "tools/kit/docs")))
+    parser.add_argument("--results", type=Path, default=RESULTS, help="Gate input and verdict output directory")
+    args = parser.parse_args()
+    try:
+        verdicts = evaluate(card_paths(args.cards), args.results, args.kit_docs.resolve())
+    except (OSError, ValueError) as exc:
+        parser.exit(2, f"{exc}\n")
+    ready = sum(verdict["status"] == "ready" for verdict in verdicts.values())
+    print(f"{len(verdicts)} card(s): {ready} ready, {len(verdicts) - ready} need fixes")
+    return 0 if ready == len(verdicts) else 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

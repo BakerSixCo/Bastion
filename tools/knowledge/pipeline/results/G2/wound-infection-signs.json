@@ -1,0 +1,10 @@
+{
+  "pass": false,
+  "reasons": [
+    "Needs a scope decision against matched evidence at A3–A4, A5, A6.",
+    "Evidence ledger: cards-evidence-1-report.md#wound-infection-signs."
+  ],
+  "by": "Lane D cards-evidence-1-report at f06fc0d, card pipeline v1",
+  "card_version": "2edcfaa2afb2ba6e",
+  "kit_manifest_sha256": "7f6ac91e85b0780b326922f3e9ebe0bd6c734d71fbf69d4bc7874ea7be453934"
+}

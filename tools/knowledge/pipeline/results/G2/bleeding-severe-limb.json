@@ -1,0 +1,11 @@
+{
+  "pass": false,
+  "reasons": [
+    "Needs a scope decision against matched evidence at A1, A6, A8, A9–A10, A12, A15, A16, W2–W3, W7, C1.",
+    "Evidence was outside the review boundary at A7.",
+    "Evidence ledger: cards-evidence-1-report.md#bleeding-severe-limb."
+  ],
+  "by": "Lane D cards-evidence-1-report at f06fc0d, card pipeline v1",
+  "card_version": "7bb2ea9470d343ac",
+  "kit_manifest_sha256": "7f6ac91e85b0780b326922f3e9ebe0bd6c734d71fbf69d4bc7874ea7be453934"
+}

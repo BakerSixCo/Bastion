@@ -1,0 +1,11 @@
+{
+  "pass": false,
+  "reasons": [
+    "Needs a scope decision against matched evidence at A5, A6, W3, W5.",
+    "Quote provenance needs review: 1 unresolved text.",
+    "Evidence ledger: cards-evidence-1-report.md#head-injury-warning-signs."
+  ],
+  "by": "Lane D cards-evidence-1-report at f06fc0d, card pipeline v1",
+  "card_version": "5a02289d5f84960f",
+  "kit_manifest_sha256": "7f6ac91e85b0780b326922f3e9ebe0bd6c734d71fbf69d4bc7874ea7be453934"
+}

@@ -1,0 +1,13 @@
+{
+  "pass": false,
+  "reasons": [
+    "Stale evidence at A8.",
+    "Needs a scope decision against matched evidence at A1, W2.",
+    "Evidence was outside the review boundary at C1.",
+    "Quote provenance needs review: 1 unresolved text.",
+    "Evidence ledger: cards-evidence-1-report.md#heat-exhaustion-treatment."
+  ],
+  "by": "Lane D cards-evidence-1-report at f06fc0d, card pipeline v1",
+  "card_version": "fbf82a5d516f63b5",
+  "kit_manifest_sha256": "7f6ac91e85b0780b326922f3e9ebe0bd6c734d71fbf69d4bc7874ea7be453934"
+}

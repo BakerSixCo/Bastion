@@ -1,0 +1,13 @@
+{
+  "pass": false,
+  "reasons": [
+    "Needs a scope decision against matched evidence at A3, A8–A9, C1.",
+    "Evidence was outside the review boundary at A10, A15–A16.",
+    "Quote provenance needs review: 3 cache only.",
+    "Quote provenance needs review: 1 unresolved text.",
+    "Evidence ledger: cards-evidence-1-report.md#fallout-shelter-basics."
+  ],
+  "by": "Lane D cards-evidence-1-report at f06fc0d, card pipeline v1",
+  "card_version": "3f86bcca4d986cae",
+  "kit_manifest_sha256": "7f6ac91e85b0780b326922f3e9ebe0bd6c734d71fbf69d4bc7874ea7be453934"
+}

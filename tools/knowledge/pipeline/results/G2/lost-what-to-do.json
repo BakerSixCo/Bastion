@@ -1,0 +1,14 @@
+{
+  "pass": false,
+  "reasons": [
+    "Needs a scope decision against matched evidence at A2, A7, A8.",
+    "Evidence remains unresolved at A1, A6, A9, A11.",
+    "Evidence was outside the review boundary at A3–A5, A10, C1.",
+    "Quote provenance needs review: 1 unresolved text.",
+    "Quote provenance needs review: 17 source out of scope.",
+    "Evidence ledger: cards-evidence-1-report.md#lost-what-to-do."
+  ],
+  "by": "Lane D cards-evidence-1-report at f06fc0d, card pipeline v1",
+  "card_version": "664f8f51f4e51348",
+  "kit_manifest_sha256": "7f6ac91e85b0780b326922f3e9ebe0bd6c734d71fbf69d4bc7874ea7be453934"
+}
