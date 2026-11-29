@@ -12,7 +12,7 @@ text, `ai/CheckedAnswer.kt`, `ai/QueryPlan.kt`, Meshtastic device pages and rout
 committed, start the next one (standing order). Each task branches from `origin/claude/hello-e9r4rq` unless its spec
 says otherwise.
 
-**ORDER NOW (Claude, 22:20):** finish **`identify-rule-1`** → **`ui-tour-1`** (quick, owner asked 22:30) → **`checked-answer-eval-5k`** (the control that decides whether the 20,000 cap caused the 18 wrong answers) → **`article-answer-block-1`** → `bundle-historic-tier-1` → **`kit-packs-1`** → **`combined-retrieval-1`** (replaces `cap-reserve-1` and `subject-floor-1`) → `eval-trim-alias-1` → `radio-one-message-1` → `zim-eval-14-1` → `kit-coverage-holdout-2` → `release-smoke-fix-1` → `stream-order-apply-1` → `normalize-fix-2` → Section D. `release-package-2` only when the answer gates show 0 wrong. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
+**ORDER NOW (Claude, 23:30):** finish `ui-tour-1` → **`identify-ask-guard-1`** (quick) → **`checked-answer-eval-5k`** → **`article-answer-block-1`** → `bundle-historic-tier-1` → `kit-packs-1` → `combined-retrieval-1` → `eval-trim-alias-1` → `radio-one-message-1` → `zim-eval-14-1` → `kit-coverage-holdout-2` → `release-smoke-fix-1` → `stream-order-apply-1` → `normalize-fix-2` → Section D. `release-package-2` only when the answer gates show 0 wrong. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
 
 | # | Task | Spec |
 |---|---|---|
@@ -326,3 +326,9 @@ subset** to the emulator (storage allows about 1.6 GB: the trimmed rifle TC, 3 t
 5 small kit-13..19 files), Rescan, and confirm the packs appear with the right switches and that Ask can cite one of each.
 Usual retrieval gates unchanged.
 
+## `identify-ask-guard-1`: Ask refuses specimen questions before the model (quick)
+
+`identify-rule-1` (blessed: 61/61 traps refused) found Ask makes a query plan with the model before the guard. Branch
+**`claude/identify-ask-guard-1`** (`2a315e2`) moves the check to the start of `AskSession.answer()`. Build it, run the JVM
+tests, and on the emulator ask o05's wording: the refusal and IDENTIFY reason appear with **no model load and no plan**
+(logcat `stage=identify` and no "Understanding the question" stage). A general question still answers normally.

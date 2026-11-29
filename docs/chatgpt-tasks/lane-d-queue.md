@@ -11,7 +11,7 @@ card and flow text and on the kit and manifest.** You write evidence, never word
 the owner decides. Work in order. When a task is committed, start the next one (standing order). Branch each from the
 previous one so `tools/safety-audit/` carries forward.
 
-**ORDER NOW (Claude, 22:20):** **`answer-block-list-1`** → `wrong-answer-sources-1` → `kit-audit-3` → `kit-audit-N` as batches land. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
+**ORDER NOW (Claude, 23:30):** **`answer-rubric-1`** → `second-review-1` → `kit-audit-N` as batches land. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
 
 | # | Task | Spec |
 |---|---|---|
@@ -162,3 +162,14 @@ or blocked)? Output per case.
 ## `kit-audit-3`: audit `kit-22` … `kit-24`
 
 Same as `kit-audit-2`, for Lane E's latest batches in `C:/Users/owner/StudioProjects/Bastion-chatgpt5/tools/kit/incoming/2026-11-28/`.
+
+## `answer-rubric-1`: a fixed rubric for "supported / weak / wrong"
+
+The 18 "wrong" verdicts in `checked-answer-eval-1` came from one reviewer. Write a short, explicit rubric (what makes an
+answer wrong: a material claim not in the cited text, a dropped governing condition, a neighbouring condition, a blended
+contradiction; what makes it weak) with 2 worked examples each from that run. Claude adopts it for every answer gate.
+
+## `second-review-1`: an independent second review of the 43 shown answers
+
+Apply the rubric to all 43 shown answers of `checked-answer-eval-1` **without** looking at Lane A's verdicts first, then
+compare: agreement rate, and every disagreement with your reasoning. This tells the owner how firm "18 wrong" is.
