@@ -184,6 +184,13 @@ is owner-gated (not in the manifest, so historic enforcement cannot reach it) bu
 found its plain-lidocaine ceiling of **50 cc of 1% = 500 mg**, against WHO's **4 mg/kg (240 mg at 60 kg)**. Lane D's
 `gated-docs-safety-1` audits all 8 gated documents.
 
+**Answer gate, confirmed (`checked-answer-eval-1`, Session 1, 22:00): at 20,000 candidates 43 shown, 18 wrong, 8 weak,
+17 supported (absent: 1 shown of 21).** Wrong answers mostly drop a qualifier, answer a neighbouring condition or blend
+sources; most cite WikiMed. Packaging stays blocked. Next: `checked-answer-eval-5k` (A) decides whether the cap caused it;
+`wrong-answer-causes-1` (B) and `wrong-answer-sources-1` (D) find the causes. Fixes to `CheckedAnswer.kt`/`QueryPlan.kt`
+are the owner's to approve. **`conflict-in-top5-1`:** 0 of 275 questions got both sides of a listed conflict.
+**`combined-config-1`:** reservation + subject floor: kit-3 27/44, tuning 56/59, risk-3 traps 21 → 10 (device trial queued).
+
 **Bundle sweep (`bundle-safety-sweep-1`, 21:21):** outdated tourniquet advice ("release pressure every five minutes",
 "loosen about every 15 minutes") in the USMC *Wilderness Medicine Course* 2002 (Medicine ZIM) and *Nuclear War Survival
 Skills* 1987 (post-disaster ZIM); current ATP 4-02.11 2026 says never remove except by medical personnel. These join
