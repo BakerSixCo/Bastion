@@ -2273,6 +2273,26 @@
         "source-url-unrecorded",
         "licence-unconfirmed"
       ]
+    },
+    {
+      "id": "fws-firearms-service-policy",
+      "file": "reference/FWS-241-FW-2-Firearm-Safety-Inspection-and-Professional-Repair.md",
+      "title": "U.S. Fish and Wildlife Service Manual 241 FW 2 \u2014 Firearm Safety Inspection and Professional Repair (\u00a7 2.16)",
+      "publisher": "U.S. Fish and Wildlife Service",
+      "edition": "2026-08-31",
+      "sha256": "0fdc312cd77530c49b67815df17d3d0f7a9852fa46fadd74b6eb3457ad74e7ce",
+      "origin": "derived",
+      "url": "https://www.fws.gov/policy-library/241fw2",
+      "licence": "U.S. Government public domain, 17 U.S.C. \u00a7 105. No separate work-specific licence in this agency policy extract.",
+      "tier": "reference",
+      "flags": [
+        "firearms"
+      ],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://www.fws.gov/policy-library/241fw2 SHA-256 cc98371d2205f7bd8d32933deccd9f45bdf421876a01363ee6ef30375eb997f5",
+        "webtext.page_text using the main default root. Take final exact 2.16 heading through the line immediately before 2.17. Keep A\u2013D only. Text and attribution only."
+      ]
     }
   ]
 }
