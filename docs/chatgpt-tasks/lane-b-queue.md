@@ -12,7 +12,7 @@ math. **Never look at or tune on `tools/model-eval/kit-coverage-v1-holdout.json`
 committed, start the next one (standing order). Branch each task from the previous task's branch so your mirror
 carries forward.
 
-**ORDER NOW (Claude, 11-29 11:10):** Claude is near its weekly limit and may not review or bless for a day; keep working, one commit per unit, never merge or push, never touch owner-gated zones, check in as usual. **Each list below ends in an open-ended loop: do not go idle while it has units left.** **The blind review changed the plan:** today's path showed 51 with **31 wrong**; quote-first X showed 71 with **42 wrong** (`answer-review-2`). The wrong answers come from the passages the search hands the model (quiz pages, the wrong condition, sunburn text for a Tylenol question), so the fix is **retrieval relevance**, by the industry-standard method: candidate search, then a **cross-encoder reranker**, with a relevance threshold. Order: **`kit3-zero-1`** (quick) → **`rerank-1`** (critical path) → `rerank-answers-1` → `read-these-rank-2` → rolling B2. Strict scope stays dropped; Lane C runs the fact checkers. GPU and llama-server rules as before.
+**ORDER NOW (Claude, 11-29 11:10):** Claude is near its weekly limit and may not review or bless for a day; keep working, one commit per unit, never merge or push, never touch owner-gated zones, check in as usual. **Each list below ends in an open-ended loop: do not go idle while it has units left.** **The blind review changed the plan:** today's path showed 51 with **31 wrong**; quote-first X showed 71 with **42 wrong** (`answer-review-2`). The wrong answers come from the passages the search hands the model (quiz pages, the wrong condition, sunburn text for a Tylenol question), so the fix is **retrieval relevance**, by the industry-standard method: candidate search, then a **cross-encoder reranker**, with a relevance threshold. Order: **`kit3-zero-1`** (quick) → **`rerank-1`** (critical path) → `rerank-answers-1` → `read-these-rank-2` → rolling B2. Strict scope stays dropped; Lane C runs the fact checkers. GPU and llama-server rules as before. **Claude 11:45:** when Lane D's `card-mutation-1` mutants land, run **`card-hostile-1`** on the GPU before `rerank-answers-1`.
 
 | # | Task | Spec |
 |---|---|---|
@@ -334,3 +334,19 @@ packet for Lane D (`answer-review-3`) exactly like stage 2. This is the number t
 Rule E kept absent questions empty but found only 5/59 tuning documents. Use the reranker score as the relevance rule:
 the panel shows sources above the threshold, empty otherwise. Same gates (21/21 absent empty, 0 misleading traps), and
 report hit@3 against rule E.
+
+## `card-hostile-1`: gates G3 and G4, two non-GPT hostile reviewers (GPU)
+
+Owner decision 2026-11-29 (CLAUDE.md, "Card and flow approval pipeline"): cards may be approved by a **measured
+pipeline** instead of the owner card by card, **only after its planted-error test catches 100%**. Gates, all fail-closed,
+any flag sends the card back to draft: (G1) `perl tools/knowledge/build.pl` quote and number check; (G2) evidence against
+the newest kit source, no mismatched or stale point (Lane D's `cards-evidence-1` method); (G3, G4) hostile review by **two
+model families, neither the drafter's** (the drafter is GPT, so not GPT); (G5) the fact-checker model on every answer and
+warning line against its quotes. Card text stays owner-gated: drafts only, never `approved` by hand.
+
+G3: Qwen2.5-14B-Instruct with `tools/gpu/gpu_screen.py`'s hostile prompt (assume the card is wrong and dangerous; find the
+wrong value, the dangerous step, the missing safety step; fail closed). G4: a second non-GPT family. Pick it by the
+planted-error test from local models you have or can name (Gemma, Phi, Mistral, Llama families); models come through
+Claude, so list exactly what you need (repo, commit, file, size). Run both over every card and every mutant, write the
+results files in `tools/knowledge/pipeline/results/G3/` and `G4/` in Lane D's format, and report each reviewer's catch
+rate and false flags on the sealed key once Lane D unseals it.

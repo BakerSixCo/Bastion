@@ -68,6 +68,16 @@ summary { cursor: pointer; font-weight: 600; font-size: .9rem; }
 .verdict.reject { background: var(--bad-bg); color: var(--bad); }
 .verdict.stale { background: var(--warn-bg); color: var(--warn); }
 .empty { background: var(--sheet); border: 1px dashed var(--line); border-radius: 6px; padding: 24px 16px; color: var(--muted); }
+.gate { padding: 8px 12px; border-radius: 3px; border-left: 3px solid var(--line); font-size: .9rem; }
+.gate.ready { background: var(--ok-bg); border-left-color: var(--ok); }
+.gate.needs-fix { background: var(--warn-bg); border-left-color: var(--warn); }
+.gate strong { font: 600 .72rem var(--font-mono); text-transform: uppercase; letter-spacing: .06em; }
+.gate ul { margin: 4px 0 0; padding-left: 1.2em; }
+.bulk { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-top: 10px; }
+.bulk button { font: 600 .9rem var(--font-body); padding: 8px 14px; border-radius: 4px; border: 1px solid var(--ok); background: var(--ok); color: #fff; cursor: pointer; }
+.bulk button.confirm { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.bulk button:disabled { opacity: .5; cursor: not-allowed; }
+.bulk span { color: var(--muted); font-size: .88rem; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 </style>
@@ -77,6 +87,7 @@ summary { cursor: pointer; font-weight: 600; font-size: .9rem; }
     <h1>BASTION Card Review</h1>
     <p class="lede">Each card is shown exactly as BASTION will show it in an emergency, with the official sentences it rests on. Approve only what you would stake a life on. Needs fix and Reject ask for a short note.</p>
     <div class="tally" id="tally" aria-live="polite"></div>
+    <div class="bulk" id="bulk" hidden><button type="button" id="bulk-btn"></button><span id="bulk-note"></span></div>
   </header>
   <div class="tabs" role="group" aria-label="Show">
     <button type="button" id="tab-waiting" aria-pressed="true">Waiting</button>
@@ -119,6 +130,12 @@ summary { cursor: pointer; font-weight: 600; font-size: .9rem; }
     const protocol = card.kind === "protocol";
     const answer = el(protocol ? "ol" : "ul", { class: "answer" }, ...arr(card.answer).map((l) => el("li", { text: l })));
     const parts = [el("div", null, el("p", { class: "label", text: "BASTION shows" }), answer)];
+    if (card.gate && card.gate.status) {
+      const g = card.gate, ready = g.status === "ready", notes = arr(g.notes);
+      parts.unshift(el("div", { class: "gate " + (ready ? "ready" : "needs-fix") },
+        el("strong", { text: ready ? "Checks: ready to approve" : "Checks: needs fix" }),
+        notes.length ? el("ul", null, ...notes.map((n) => el("li", { text: n }))) : null));
+    }
     const warns = arr(card.warnings);
     if (warns.length) parts.push(el("div", { class: "warnings" }, el("p", { class: "label", text: "Warnings" }), el("ul", null, ...warns.map((w) => el("li", { text: w })))));
     if (card.conflict) parts.push(el("div", { class: "conflict" }, el("strong", { text: "Sources disagree: " }), document.createTextNode(String(card.conflict))));
@@ -159,6 +176,7 @@ summary { cursor: pointer; font-weight: 600; font-size: .9rem; }
 
   function render() {
     renderTally();
+    renderBulk();
     const list = $("list");
     const shown = state.cards.filter((c) => {
       const d = decisionFor(c);
@@ -194,6 +212,34 @@ summary { cursor: pointer; font-weight: 600; font-size: .9rem; }
       $("status").textContent = "Could not save the decision (" + (e && e.code ? e.code : "error") + "). Try again.";
     } finally { delete state.busy[card.id]; }
   }
+
+  // "Approve all ready": only waiting cards whose every check passed (card.gate.status === "ready"); two taps.
+  const readyWaiting = () => state.cards.filter((c) => { const d = decisionFor(c); return (!d || d.stale) && c.gate && c.gate.status === "ready"; });
+  let armed = false, armTimer = null, bulkBusy = false;
+  function renderBulk() {
+    const box = $("bulk"), b = $("bulk-btn"), n = readyWaiting().length;
+    box.hidden = !state.canDecide || (n === 0 && !bulkBusy);
+    if (box.hidden || bulkBusy) return;
+    b.className = armed ? "confirm" : "";
+    b.textContent = armed ? "Tap again to approve " + n + " cards" : "Approve all ready (" + n + ")";
+    $("bulk-note").textContent = armed ? "Only cards every check passed. Flagged cards stay waiting." : "Cards every check passed; flagged cards are not included.";
+  }
+  $("bulk-btn").addEventListener("click", async () => {
+    if (bulkBusy || !state.db) return;
+    if (!armed) { armed = true; clearTimeout(armTimer); armTimer = setTimeout(() => { armed = false; renderBulk(); }, 8000); renderBulk(); return; }
+    armed = false; clearTimeout(armTimer);
+    const todo = readyWaiting(), b = $("bulk-btn");
+    bulkBusy = true; b.disabled = true;
+    let ok = 0;
+    for (const c of todo) {
+      try { await state.db.doc("decisions/" + c.id).set({ decision: "approve", note: "Approve all ready", version: String(c.version || ""), by: state.me || "", at: Date.now() }); ok++; }
+      catch (e) { break; }
+      b.textContent = "Approving… " + ok + " of " + todo.length;
+    }
+    bulkBusy = false; b.disabled = false;
+    $("status").textContent = "Approved " + ok + " of " + todo.length + " ready cards." + (ok < todo.length ? " Some were not saved; try again." : "");
+    renderBulk();
+  });
 
   for (const t of ["waiting", "decided", "all"]) {
     $("tab-" + t).addEventListener("click", () => {

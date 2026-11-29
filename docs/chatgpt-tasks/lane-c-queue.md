@@ -11,7 +11,7 @@ changes, no network.** Rules: `AGENTS.md`, `CLAUDE.md`. Stay off card/flow text,
 where a task says so), `ai/QueryPlan.kt`, Meshtastic device pages and route math. Work in order. When a task is
 committed, start the next one (standing order). Branch each from the previous one so `tools/pdftext/` carries forward.
 
-**ORDER NOW (Claude, 11-29 10:25):** Claude is near its weekly limit and may not review or bless for a day; keep working, one commit per unit, never merge or push, never touch owner-gated zones, check in as usual. **Each list below ends in an open-ended loop: do not go idle while it has units left.** Order: **`checker-eval-1`** (critical path; moved from Lane B) → **`hybrid-1`** (critical path) → `splitter-kotlin-1` → `kit-text-staged-N` for anything new → **rolling C3** (`zim-text-qa-N`, extended) → rolling C2. **Claude 11:10:** `checker-eval-1` is unblocked: Claude is building the runtime at `C:/Users/owner/StudioProjects/Bastion/tools/kit/pc-eval/checkers/.venv` (PyTorch CPU, Transformers <5, MiniCheck at `b58b9fa`, NLTK punkt in `checkers/nltk_data`, set `NLTK_DATA` to it; versions in `requirements-lock.txt`). Use it as is, install nothing else, and resume as soon as `requirements-lock.txt` exists. **Ready and smoke-tested (Claude 11:25): torch 2.15.0+cpu, transformers 4.57.6, MiniCheck RoBERTa-L loads and scores a pair in 2.3 s.** Score the checkers on `claim-labels-1` **and** `claim-labels-2` (the stage-2 extractive claims).
+**ORDER NOW (Claude, 11-29 10:25):** Claude is near its weekly limit and may not review or bless for a day; keep working, one commit per unit, never merge or push, never touch owner-gated zones, check in as usual. **Each list below ends in an open-ended loop: do not go idle while it has units left.** Order: **`checker-eval-1`** (critical path; moved from Lane B) → **`hybrid-1`** (critical path) → `splitter-kotlin-1` → `kit-text-staged-N` for anything new → **rolling C3** (`zim-text-qa-N`, extended) → rolling C2. **Claude 11:10:** `checker-eval-1` is unblocked: Claude is building the runtime at `C:/Users/owner/StudioProjects/Bastion/tools/kit/pc-eval/checkers/.venv` (PyTorch CPU, Transformers <5, MiniCheck at `b58b9fa`, NLTK punkt in `checkers/nltk_data`, set `NLTK_DATA` to it; versions in `requirements-lock.txt`). Use it as is, install nothing else, and resume as soon as `requirements-lock.txt` exists. **Ready and smoke-tested (Claude 11:25): torch 2.15.0+cpu, transformers 4.57.6, MiniCheck RoBERTa-L loads and scores a pair in 2.3 s.** Score the checkers on `claim-labels-1` **and** `claim-labels-2` (the stage-2 extractive claims). **Claude 11:45:** after `checker-eval-1`, run **`card-factcheck-1`** with the winning checker.
 
 | # | Task | Spec |
 |---|---|---|
@@ -279,3 +279,15 @@ and top 5 on kit-3, tuning and questions-v2 (never the holdout): hit@5, hit@50 (
 9 wrong-scope cases, absent questions, index size on the phone and seconds per query on CPU. Lane B's `rerank-1` then
 reranks the best top-50 list.
 
+## `card-factcheck-1`: gate G5, the fact-checker on every card line
+
+Owner decision 2026-11-29 (CLAUDE.md, "Card and flow approval pipeline"): cards may be approved by a **measured
+pipeline** instead of the owner card by card, **only after its planted-error test catches 100%**. Gates, all fail-closed,
+any flag sends the card back to draft: (G1) `perl tools/knowledge/build.pl` quote and number check; (G2) evidence against
+the newest kit source, no mismatched or stale point (Lane D's `cards-evidence-1` method); (G3, G4) hostile review by **two
+model families, neither the drafter's** (the drafter is GPT, so not GPT); (G5) the fact-checker model on every answer and
+warning line against its quotes. Card text stays owner-gated: drafts only, never `approved` by hand.
+
+With the checker `checker-eval-1` recommends (and its threshold), score every answer and warning line of every card and
+every mutant against the card's quotes; a line that fails fails the card. Write results in
+`tools/knowledge/pipeline/results/G5/` in Lane D's format and report catch rate and false flags once the key is unsealed.

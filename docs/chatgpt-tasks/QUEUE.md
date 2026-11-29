@@ -208,6 +208,8 @@ Skills* 1987 (post-disaster ZIM); current ATP 4-02.11 2026 says never remove exc
 incomplete beside ATP 4-02.11 2026 (fallback ranking handles it); the USDA coyote guide's zoonosis list mixes pet-only
 parvovirus with rabies; the pistol TC's text layer is confirmed unusable (held).
 
+**Owner 11-29 11:45: card approval pipeline.** Cards may be approved by a measured pipeline (CLAUDE.md) once its planted-error test catches 100%; until then the owner approves, with "Approve all ready" on the review page (52 cards loaded: 29 ready, 23 needs fix). D `card-pipeline-1` + `card-mutation-1`, E `card-redraft-1` (23 flagged + 3 drafts), B `card-hostile-1` (G3/G4, non-GPT), C `card-factcheck-1` (G5). Claude writes "Card pipeline vN passed the planted-error test" here only after verifying it.
+
 **Blind review 11-29 11:10 (`answer-review-2`): today's path 51 shown / 31 wrong; quote-first X 71 / 42 wrong.** Quote-first does not fix it: the search hands the model wrong passages (quiz pages, the wrong condition). New critical path: kit-3 mirror fix + **cross-encoder reranking** (B `rerank-1`), fact checkers (C `checker-eval-1`, runtime by Claude), junk-page exclusion (E `page-hygiene-N`), then a new blind review (D `answer-review-3`). Read-these panel: rule E for now.
 
 **Answer pipeline, 11-29 10:25:** quote-first extractive answers (X) displayed **71/155** on the PC vs today's 51, and 0/61 traps; correctness pending Lane D's blind review (`answer-review-2`). Strict scope filtering dropped (51 → 5 displays; MeSH missed 6 of 9 wrong-scope cases): ranking signal only. ICU structured splitter adopted (29/300 errors). Checker test moved to Lane C (`checker-eval-1`).

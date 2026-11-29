@@ -11,7 +11,7 @@ card and flow text and on the kit and manifest.** You write evidence, never word
 the owner decides. Work in order. When a task is committed, start the next one (standing order). Branch each from the
 previous one so `tools/safety-audit/` carries forward.
 
-**ORDER NOW (Claude, 11-29 10:25):** Claude is near its weekly limit and may not review or bless for a day; keep working, one commit per unit, never merge or push, never touch owner-gated zones, check in as usual. **Each list below ends in an open-ended loop: do not go idle while it has units left.** Order: finish the unit you are on → **`answer-review-2`** (critical path) → `claim-labels-2` → resume `zim-safety-sweep-N` → `kit-audit-N` for each new Lane E batch → rolling D2.
+**ORDER NOW (Claude, 11-29 10:25):** Claude is near its weekly limit and may not review or bless for a day; keep working, one commit per unit, never merge or push, never touch owner-gated zones, check in as usual. **Each list below ends in an open-ended loop: do not go idle while it has units left.** Order: finish the unit you are on → **`answer-review-2`** (critical path) → `claim-labels-2` → resume `zim-safety-sweep-N` → `kit-audit-N` for each new Lane E batch → rolling D2. **Claude 11:45, next after the unit you are on: `card-pipeline-1` → `card-mutation-1`** (owner priority; cards are the top safety layer and 0 are approved), then continue the order.
 
 | # | Task | Spec |
 |---|---|---|
@@ -219,3 +219,33 @@ purpose-built checkers on the new format.
 
 Same protocol as `answer-review-2`: grade everything blind, freeze, unblind, report shown / supported / weak / wrong
 per arm. Until it lands, continue the order above.
+
+## `card-pipeline-1`: the card approval pipeline (owner priority 11-29)
+
+Owner decision 2026-11-29 (CLAUDE.md, "Card and flow approval pipeline"): cards may be approved by a **measured
+pipeline** instead of the owner card by card, **only after its planted-error test catches 100%**. Gates, all fail-closed,
+any flag sends the card back to draft: (G1) `perl tools/knowledge/build.pl` quote and number check; (G2) evidence against
+the newest kit source, no mismatched or stale point (Lane D's `cards-evidence-1` method); (G3, G4) hostile review by **two
+model families, neither the drafter's** (the drafter is GPT, so not GPT); (G5) the fact-checker model on every answer and
+warning line against its quotes. Card text stays owner-gated: drafts only, never `approved` by hand.
+
+Build `tools/knowledge/pipeline/` (Python, run with `-I`): `run.py` takes card files and the gate result files the lanes
+write (`tools/knowledge/pipeline/results/<gate>/<card-id>.json`: `{"pass": bool, "reasons": [...], "by": "<model or
+tool + version>", "card_version": "<sync.pl fingerprint>"}`), and writes one verdict per card
+(`results/verdict/<card-id>.json`: every gate's result, `ready` only if all five passed for the card's current
+fingerprint). G1 runs inside `run.py`; G2 is your evidence check, written as results files (script what you can, read
+what you must). Extend `review/sync.pl export` to copy the verdict into the page document as `gate: {status:
+"ready"|"needs-fix", notes: [...]}` (the owner's review page shows it and offers "Approve all ready"). **`run.py` must
+never set a card `approved`**; a separate `approve.py` may, only when `docs/chatgpt-tasks/QUEUE.md` holds Claude's line
+"Card pipeline vN passed the planted-error test", recording `approved_by: "pipeline vN"` and the verdict. Update
+`tools/knowledge/README.md`.
+
+## `card-mutation-1`: the planted-error test (the proof the pipeline must pass)
+
+Copy every card to `tools/knowledge/pipeline/mutants/` and plant **at least 120 realistic defects**, at least 15 of each:
+wrong number or unit; dropped qualifier or population ("adults", "unless"); outdated step (from the historic sources the
+kit already flags); a step unsafe in the field (a hospital-only step); wrong order of critical steps; a warning removed;
+a quote that does not support its line; a neighbouring condition's treatment. Keep a sealed key (which mutant, which
+defect) that no gate reads. Run every gate over the mutants and the originals, and report per gate and combined:
+defects caught, originals falsely flagged. **Target: 100% of defects caught by the combined gates.** List every miss,
+then strengthen the gate that should have caught it and re-run on **fresh** mutants (never tune on the same ones).
