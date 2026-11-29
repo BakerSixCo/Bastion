@@ -2,6 +2,11 @@
 
 Newest first. Three lines per cycle: health, actions, needs owner.
 
+## 2026-11-29 11:10 (status)
+- Blind review: baseline 51/31 wrong, quote-first X 71/42 wrong. Root cause is retrieval relevance. Checker test blocked
+  (no PyTorch): Claude building `checkers/.venv`. A alive on a long emulator run. C, E idle -> refilled.
+- Queued B `kit3-zero-1`, `rerank-1`, `rerank-answers-1`, `read-these-rank-2`; E `page-hygiene-N`; D `answer-review-3`.
+
 ## 2026-11-29 10:25 (status)
 - A on a long emulator run (`combined-retrieval-1`, app process up); B `read-these-rank-1`; **C idle again** -> `checker-eval-1`;
   D -> `answer-review-2` first; E replacement sources. RAM 3.0 GB. 361 `chatgpt/*` branches unmerged.
