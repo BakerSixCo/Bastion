@@ -1,0 +1,92 @@
+[
+  {
+    "file": "Army-TB-MED-508-Cold-Weather-Injuries-2026.pdf",
+    "pages": [
+      54,
+      126
+    ],
+    "reason": "Physical p. 126 contains an iloprost dose-time dimension error and unlabeled example rates that correspond to the maximum rather than the starting rate. It also prints mismatched storage temperature units. Physical p. 54 pairs 50°F with 16°C for the chilblain exposure boundary."
+  },
+  {
+    "file": "Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+    "pages": [
+      83,
+      84,
+      95,
+      102,
+      190,
+      191
+    ],
+    "reason": "Unresponsive choking and pediatric two-rescuer CPR instructions conflict with matched MedlinePlus guidance. A fixed pediatric auto-injector amount lacks weight scope. Suspected exertional hyponatremia fluid direction and frostbite thawing omit or differ from conditions in the specialist Army medical guides."
+  },
+  {
+    "file": "Army-ATP-3-50.21-Survival-2018.pdf",
+    "pages": [
+      27,
+      36,
+      42,
+      43,
+      48,
+      49,
+      51,
+      52,
+      68,
+      77,
+      82,
+      83
+    ],
+    "reason": "Older first-aid and water passages give incomplete CPR and chest-wound instructions, forceful irrigation, unknown-plant edibility and general emesis, constricting snakebite care, a dry-skin heatstroke claim, incomplete frostbite and swallowing safeguards, and a higher high-elevation boiling trigger."
+  },
+  {
+    "file": "Army-ATP-4-02.85-Chemical-Casualties-2016.pdf",
+    "pages": [
+      169
+    ],
+    "reason": "Ethylene glycol gastric decontamination is presented as a standing sequence without the clinical selection and professional-direction safeguards found in current MedlinePlus guidance for that exposure."
+  },
+  {
+    "file": "Army-TB-MED-577-Field-Water-Supplies-2010.pdf",
+    "pages": [
+      31,
+      38,
+      144
+    ],
+    "reason": "The discussion can imply ordinary chlorine or iodine treatment is adequate when Cryptosporidium is expected or for any type of water, conflicting with CDC organism and contamination limits."
+  },
+  {
+    "file": "Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf",
+    "pages": [
+      39,
+      59
+    ],
+    "reason": "The drink-volume supply estimate can be extracted above the routine Army heat intake ceiling, and the iodine statement generalizes disinfection to any type of water despite CDC limitations."
+  },
+  {
+    "file": "Army-FM-7-22-Holistic-Health-and-Fitness-2020.pdf",
+    "pages": [
+      86
+    ],
+    "reason": "The printed sodium mass concentration and teaspoon volume pair does not reconcile using the book's own table-salt sodium equivalence on physical p. 90."
+  },
+  {
+    "file": "AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf",
+    "pages": [
+      39
+    ],
+    "reason": "The potassium iodide table collapses the adolescent dose band without the weight distinction documented in current MedlinePlus guidance. It needs its clinical and public-direction safeguards."
+  },
+  {
+    "file": "Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf",
+    "pages": [
+      76
+    ],
+    "reason": "The potassium iodide table omits the weight distinction for adolescents documented in current MedlinePlus guidance. Adjacent Army text separately conditions repeat dosing."
+  },
+  {
+    "file": "Army-TB-MED-593-Field-Waste-Management-2006.pdf",
+    "pages": [
+      56
+    ],
+    "reason": "The reverse-osmosis glossary claims potable output from any water source, while the installed Army field-water guide recognizes industrial contaminant limitations and source selection."
+  }
+]
