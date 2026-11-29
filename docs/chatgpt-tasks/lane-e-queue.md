@@ -11,7 +11,7 @@ downloads.** Rules: `AGENTS.md`, `CLAUDE.md`. **No app-code changes.** Every res
 and every report states what the simulator does not model. Work in order. When a task is committed, start the next
 one (standing order). Branch each from the previous one so `tools/meshsim-eval/` carries forward.
 
-**ORDER NOW (Claude, 20:55):** finish `kit-14` → **`kit-11b`** (quick, owner-approved) → `kit-15` … `kit-19` (`kit-20` waits for the owner's regions). Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
+**ORDER NOW (Claude, 21:30):** continue `kit-17` → `kit-18` → `kit-19` (`kit-20` waits for the owner's regions). **`kit-11b` is closed: owner download, optional** (both ChatGPT and Claude's helper were blocked; the USAMRIID handbook covers the topic). Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
 
 | # | Task | Spec |
 |---|---|---|
