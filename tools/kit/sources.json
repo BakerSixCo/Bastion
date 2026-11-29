@@ -2273,6 +2273,45 @@
         "source-url-unrecorded",
         "licence-unconfirmed"
       ]
+    },
+    {
+      "id": "dli-spanish-dlpt5-public",
+      "file": "reference/DLIFLC-Spanish-DLPT5-CA-FamGuide.pdf",
+      "title": "Spanish DLPT5-CA Familiarization Guide",
+      "publisher": "Defense Language Institute Foreign Language Center",
+      "edition": "2023-12-20",
+      "sha256": "bd231c76e1d11555a7d1fc2a1ffc77bb0645f0d4cdd7f05704b9b35ac8697f67",
+      "origin": "url",
+      "url": "https://www.dliflc.edu/wp-content/uploads/2024/04/Spanish_DLPT5-CA-FamGuideMC_RC-and-LC_12202023-1.pdf",
+      "licence": "Official public familiarization guide. DLIFLC site permits copying of public information unless otherwise specified. In-file security restriction concerns actual DLPT-CA test content.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "pc-cameroon-french",
+      "file": "reference/Peace-Corps-Cameroon-French-Pre-Departure.pdf",
+      "title": "French Language Pre-Departure Online Training Program",
+      "publisher": "Peace Corps Cameroon",
+      "edition": "2007-05-30",
+      "sha256": "c55c7f52aeac201a5a89d71d552d065b2121b934b06773167631d7b2aa34a5fd",
+      "origin": "url",
+      "url": "https://files.peacecorps.gov/multimedia/audio/languagelessons/cameroon/CM_French_Language_Lessons.pdf",
+      "licence": "Peace Corps public-domain publication; no separate in-work notice. Date from official PDF metadata.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "pc-romania-survival-romanian",
+      "file": "reference/Peace-Corps-Romania-Survival-Romanian-2006.pdf",
+      "title": "Survival Romanian Language Lessons \u2014 Pre-Departure On-Line Training",
+      "publisher": "Peace Corps Romania",
+      "edition": "2006-12",
+      "sha256": "e9176545d1a3baf00c5305d83019e670f07fd1b021ecb91c1851391fd7eae093",
+      "origin": "url",
+      "url": "https://files.peacecorps.gov/multimedia/audio/languagelessons/romania/RO_Romanian_Language_Lessons.pdf",
+      "licence": "Peace Corps public-domain publication; no separate in-work notice.",
+      "tier": "reference",
+      "flags": []
     }
   ]
 }
