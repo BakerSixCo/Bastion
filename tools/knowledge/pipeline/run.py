@@ -23,6 +23,9 @@ SYNC = KNOWLEDGE / "review/sync.pl"
 RELEASE_VERSION = "v1"
 PIPELINE_NAME = f"card pipeline {RELEASE_VERSION}"
 GATES = ("G1", "G2", "G3", "G4", "G5")
+COMPLETE_GATE_STATES = {"passed", "flagged"}
+HOSTILE_REVIEWERS = {"G3": ("claude", "Claude/Fable"), "G4": ("qwen", "Lane B Qwen2.5-14B")}
+QWEN_14B = re.compile(r"(?<![a-z0-9])qwen[ _-]*2\.5[ _-]*14[ _-]*b(?![a-z0-9])", re.I)
 CARD_ID = re.compile(r"[a-z0-9][a-z0-9-]*\Z")
 VERSION = re.compile(r"[0-9a-f]{16}\Z")
 BUILD_SUMMARY = re.compile(r"^1 card file\(s\), 0 problem\(s\), [01] approved card\(s\) written to ", re.M)
@@ -152,15 +155,21 @@ def find_versions(perl, directory, expected):
         return {}, f"Review fingerprints unavailable ({type(exc).__name__})"
 
 
-def gate_record(passed, reasons, by, version):
-    return {"pass": passed, "reasons": reasons, "by": by, "card_version": version}
+def gate_record(passed, reasons, by, version, *, state=None):
+    return {
+        "pass": passed,
+        "reasons": reasons,
+        "by": by,
+        "card_version": version,
+        "state": state or ("passed" if passed else "flagged"),
+    }
 
 
-def failed(reason, version, by=PIPELINE_NAME):
-    return gate_record(False, [reason], by, version)
+def failed(reason, version, by=PIPELINE_NAME, *, state="blocked"):
+    return gate_record(False, [reason], by, version, state=state)
 
 
-def build_reasons(stdout, card_id, returncode):
+def build_findings(stdout, card_id):
     reasons = []
     prefix = f"problem: {card_id}: "
     for line in stdout.decode("utf-8", errors="replace").splitlines():
@@ -172,11 +181,17 @@ def build_reasons(stdout, card_id, returncode):
         elif reason.startswith("quote too short:"):
             reason = "Quote is too short"
         reasons.append(reason)
-    if reasons:
-        return list(dict.fromkeys(reasons))
+    return list(dict.fromkeys(reasons))
+
+
+def build_error(returncode):
     if returncode:
-        return [f"Card validator failed (exit {returncode})"]
-    return ["Card validator did not report one checked card"]
+        return f"Card validator failed (exit {returncode})"
+    return "Card validator did not report one checked card"
+
+
+def build_reasons(stdout, card_id, returncode):
+    return build_findings(stdout, card_id) or [build_error(returncode)]
 
 
 def run_build(perl, pdftotext, build, kit_docs, scratch, card_id, raw, card, version):
@@ -211,7 +226,10 @@ def run_build(perl, pdftotext, build, kit_docs, scratch, card_id, raw, card, ver
     if proc.returncode or not product.is_file() or not BUILD_SUMMARY.search(
         proc.stdout.decode("utf-8", errors="replace")
     ):
-        return gate_record(False, build_reasons(proc.stdout, card_id, proc.returncode), by, version)
+        findings = build_findings(proc.stdout, card_id)
+        if findings:
+            return gate_record(False, findings, by, version)
+        return failed(build_error(proc.returncode), version, by)
     return gate_record(True, [], by, version)
 
 
@@ -219,25 +237,27 @@ def read_gate(path, version, *, kit_digest=None):
     try:
         result = json_object(path.read_bytes())
     except FileNotFoundError:
-        return failed("Gate result is missing", version)
+        return failed("Gate result is missing", version, state="missing")
     except (OSError, ValueError):
-        return failed("Gate result is unreadable or invalid JSON", version)
+        return failed("Gate result is unreadable or invalid JSON", version, state="invalid")
     by = result.get("by")
     reasons = result.get("reasons")
     passed = result.get("pass")
     if (type(passed) is not bool or not isinstance(by, str) or not by.strip()
             or not isinstance(reasons, list)
             or not all(isinstance(reason, str) and reason.strip() for reason in reasons)):
-        return failed("Gate result has invalid pass, reasons or reviewer metadata", version)
+        return failed("Gate result has invalid pass, reasons or reviewer metadata", version, state="invalid")
     if result.get("card_version") != version or version is None:
-        return failed("Gate result applies to a different card fingerprint", version, by)
+        return failed("Gate result applies to a different card fingerprint", version, by, state="stale")
     evidence_digest = result.get("kit_manifest_sha256")
     if "kit_manifest_sha256" in result and (kit_digest is None or evidence_digest != kit_digest):
-        return failed("Gate evidence applies to a different or unavailable kit manifest", version, by)
+        return failed("Gate evidence applies to a different or unavailable kit manifest",
+                      version, by, state="stale")
     if passed and reasons:
-        return gate_record(False, ["Gate marked pass but also reported findings", *reasons], by, version)
+        return gate_record(False, ["Gate marked pass but also reported findings", *reasons],
+                           by, version, state="invalid")
     if not passed and not reasons:
-        reasons = ["Gate reported a failure without a reason"]
+        return failed("Gate reported a failure without a reason", version, by, state="invalid")
     return gate_record(passed, reasons, by, version)
 
 
@@ -251,25 +271,18 @@ def families(label):
 def check_reviewers(gates, card, version):
     drafter = card.get("drafted_by")
     excluded = {"gpt"} | (families(drafter) if isinstance(drafter, str) else set())
-    accepted_families = {}
-    for gate in ("G3", "G4"):
+    for gate, (expected_family, reviewer) in HOSTILE_REVIEWERS.items():
         result = gates[gate]
-        if not result["pass"]:
+        if result["state"] not in COMPLETE_GATE_STATES:
             continue
-        matches = families(result["by"])
-        if len(matches) != 1:
-            gates[gate] = failed("Hostile reviewer family is unknown or ambiguous", version, result["by"])
-            continue
-        family, = matches
-        if family in excluded:
-            gates[gate] = failed("Hostile reviewer must be non-GPT and independent of the drafter",
-                                 version, result["by"])
-            continue
-        accepted_families[gate] = family
-    if len(accepted_families) == 2 and len(set(accepted_families.values())) == 1:
-        for gate in accepted_families:
-            gates[gate] = failed("Hostile reviewers must come from different model families",
-                                 version, gates[gate]["by"])
+        by = result["by"]
+        matches = families(by)
+        if matches != {expected_family} or (gate == "G4" and not QWEN_14B.search(by)):
+            gates[gate] = failed(f"{gate} requires {reviewer} as its hostile reviewer",
+                                 version, by, state="invalid")
+        elif expected_family in excluded:
+            gates[gate] = failed("Hostile reviewer must be independent of the drafter",
+                                 version, by, state="invalid")
 
 
 def load_cards(paths, snapshots):
@@ -341,13 +354,18 @@ def evaluate(paths, results, kit_docs, *, build=BUILD):
                 except OSError:
                     unchanged = False
                 if not unchanged:
-                    gates["G1"] = failed("Card changed during the gate run", version)
+                    gates = {
+                        gate: failed("Card changed during the gate run", version, result["by"], state="stale")
+                        for gate, result in gates.items()
+                    }
             verdict = {
                 "id": card_id,
                 "pipeline": PIPELINE_NAME,
                 "card_version": version,
                 "card_sha256": tracked_digest(raw) if raw is not None else None,
                 "status": "ready" if all(gates[gate]["pass"] for gate in GATES) else "needs-fix",
+                "missing_gates": [gate for gate in GATES if gates[gate]["state"] not in COMPLETE_GATE_STATES],
+                "flagged_gates": [gate for gate in GATES if gates[gate]["state"] == "flagged"],
                 "gates": gates,
             }
             filename = f"{card_id}.json"
@@ -369,6 +387,19 @@ def main():
         parser.exit(2, f"{exc}\n")
     ready = sum(verdict["status"] == "ready" for verdict in verdicts.values())
     print(f"{len(verdicts)} card(s): {ready} ready, {len(verdicts) - ready} need fixes")
+    for card_id, verdict in verdicts.items():
+        parts = []
+        missing = []
+        for gate in verdict["missing_gates"]:
+            detail = verdict["gates"][gate]["state"]
+            if gate in HOSTILE_REVIEWERS:
+                detail += f", {HOSTILE_REVIEWERS[gate][1]}"
+            missing.append(f"{gate} ({detail})")
+        if missing:
+            parts.append("gate results needed " + ", ".join(missing))
+        if verdict["flagged_gates"]:
+            parts.append("Findings " + ", ".join(verdict["flagged_gates"]))
+        print(f"{card_id} - " + ". ".join(parts or ["all five gates passed"]))
     return 0 if ready == len(verdicts) else 1
 
 
