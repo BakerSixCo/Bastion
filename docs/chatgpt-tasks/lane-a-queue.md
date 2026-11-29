@@ -10,7 +10,7 @@ text, `ai/CheckedAnswer.kt`, `ai/QueryPlan.kt`, Meshtastic device pages and rout
 committed, start the next one (standing order). Each task branches from `origin/claude/hello-e9r4rq` unless its spec
 says otherwise.
 
-**ORDER NOW (Claude, 18:10):** finish `checked-answer-eval-1` → **`identify-rule-1`** → `release-package-2` (only if both show 0 wrong) → **`eval-trim-alias-1`** (quick) → `cap-reserve-1` → `radio-one-message-1` → `zim-eval-14-1` → `kit-coverage-holdout-2` → `release-smoke-fix-1` → `stream-order-apply-1` → `normalize-fix-2` (demoted: 0 retrieval change in the mirror) → Section D. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
+**ORDER NOW (Claude, 18:45):** finish `checked-answer-eval-1` → **`identify-rule-1`** → **`checked-answer-eval-5k`** (control) → `release-package-2` (only if the answer gates show 0 wrong) → `eval-trim-alias-1` → `cap-reserve-1` → `radio-one-message-1` → `zim-eval-14-1` → `kit-coverage-holdout-2` → `release-smoke-fix-1` → `stream-order-apply-1` → `normalize-fix-2` → Section D. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
 
 | # | Task | Spec |
 |---|---|---|
@@ -228,6 +228,16 @@ sets. Port it into `DocExtract.normalizePdf` with the vectors as a JVM test, run
 
 `stream-order-override-1` (Lane C, merged) proposes `tools/pdftext/override.json`: five exact filenames that read
 better in stream order (DOE Residential Renewable Energy 2022, USDA Beef 1973, USFS One Moving Part parts 01 and 10,
-and the fifth in the file), positional sorting stays the default. Ship the list as an asset, apply it at extraction,
+and the fifth in the file), positional sorting stays the default. **Lane B's `stream-order-mirror-1`: apply only four:
+keep the USDA historic beef bulletin positional** (stream order lost `bu01` and `bu02`; the other four lose nothing). Ship the list as an asset, apply it at extraction,
 re-import those five, and report kit-3/tuning and the splice flags on the device. It does **not** fix the JTS
 Airway/TBI dose pairings (Claude handles those as curated tables).
+
+## `checked-answer-eval-5k`: the same answer review on the 5,000 cap (control)
+
+Your in-progress `checked-answer-eval-1` review (20,000 cap) marks many shown answers **wrong** (dropped qualifiers,
+neighbouring-question answers). To learn whether the cap caused it, run the **identical** protocol (same questions,
+same review rubric, same reviewer instructions) on a build with `MAX_CANDIDATES = 5000` and everything else equal to
+the `identify-rule-1` head. Report both side by side: shown, supported, weak, wrong, by id, and which wrong answers are
+common to both. Do not change `ai/CheckedAnswer.kt` or `ai/QueryPlan.kt`.
+
