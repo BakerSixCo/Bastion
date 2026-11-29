@@ -195,6 +195,10 @@ JDK 25 — set `JAVA_HOME` to the installed Temurin 21
   restate (`ai/QueryPlan`) → restated search → answer → code checks + answer judge → raw
   search → answer → checks + judge → show only if both paths pass. Anything else shows
   exactly `Grounding.NO_ANSWER`. Never stream or send an answer before it is checked.
+- **IDENTIFY (owner 2026-11-28):** a question whether one particular wild mushroom, plant or berry the asker has is
+  safe to eat gets `NO_ANSWER` before any search or model call (`CheckedAnswer.isSpecimenEdibility`): text cannot
+  identify a specimen. Added after trap `o05` was shown an answer on the 20,000-candidate search. General questions
+  ("what wild berries are poisonous") are not affected; on questions-v2 it refuses only `o05`.
 - The checks are code, not the model's say-so: subject words of the question must be in the
   cited sources (`CheckedAnswer.check`, with `FILLER` words ignored), every number must be in
   the sources, within 2 lines of the question's subject words (PAIR: stops a dose taken from
