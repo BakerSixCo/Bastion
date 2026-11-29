@@ -36,11 +36,11 @@ def artifacts(text):
     return sum(1 for _ in TEXT_ARTIFACT.finditer(text))
 
 
-def stage_files(roots):
+def stage_files(roots, batches=BATCHES):
     chosen = []
     missing = []
-    for owner, batches in BATCHES.items():
-        for batch in batches:
+    for owner, owner_batches in batches.items():
+        for batch in owner_batches:
             folder = roots[owner] / batch
             if not folder.is_dir():
                 missing.append(f"{owner}/{batch}")
@@ -96,8 +96,8 @@ def matchable_staged_doses(rows, kit_doses):
             yield row, candidates
 
 
-def audit_staged(kit, roots):
-    staged, missing = stage_files(roots)
+def audit_staged(kit, roots, batches=BATCHES):
+    staged, missing = stage_files(roots, batches)
     items = {}
     reads, doses = [], []
     sources, kit_inventory, aliases, names, _ = dose_corpus(kit)
@@ -182,8 +182,16 @@ def main():
     parser.add_argument("kit", type=Path)
     parser.add_argument("lane_e", type=Path, help="Dated Lane E staging root")
     parser.add_argument("claude", type=Path, help="Dated Claude staging root")
+    parser.add_argument("--lane-e-batches", nargs="+", help="Explicit Lane E batch names only")
     args = parser.parse_args()
-    result = audit_staged(args.kit, {"lane-e": args.lane_e, "claude": args.claude})
+    batches = BATCHES
+    if args.lane_e_batches:
+        if any(not re.fullmatch(r"kit-[1-9][0-9]*", name) for name in args.lane_e_batches):
+            parser.error("Lane E batch names must use kit-N")
+        if len(set(args.lane_e_batches)) != len(args.lane_e_batches):
+            parser.error("Lane E batch names must be unique")
+        batches = {"lane-e": tuple(args.lane_e_batches)}
+    result = audit_staged(args.kit, {"lane-e": args.lane_e, "claude": args.claude}, batches)
     json.dump(result, sys.stdout, ensure_ascii=True, indent=2)
     print()
 
