@@ -11,7 +11,7 @@ card and flow text and on the kit and manifest.** You write evidence, never word
 the owner decides. Work in order. When a task is committed, start the next one (standing order). Branch each from the
 previous one so `tools/safety-audit/` carries forward.
 
-**ORDER NOW (Claude, 20:15):** `trap-identification-1` is **taken by Claude** (a helper is doing it; skip it) → **`gated-docs-safety-1`** → `zim-safety-values-1` → `dosing-audit-2` → `historic-content-2` → `kit-audit-N` as kit batches land. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
+**ORDER NOW (Claude, 20:20):** **`trap-identification-1`** (Session 4 started it at 20:13; Claude's helper stopped, so it is yours) → **`gated-docs-safety-1`** → `zim-safety-values-1` → `dosing-audit-2` → `historic-content-2` → `kit-audit-N` as kit batches land. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
 
 | # | Task | Spec |
 |---|---|---|
