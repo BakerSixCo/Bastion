@@ -802,8 +802,47 @@
   {
     "file": "USDA-Complete-Guide-to-Home-Canning-2015.pdf",
     "pages": [
-      42
+      35,
+      42,
+      69,
+      71
     ],
-    "reason": "The legacy text cache separates pack, jar and individual altitude/value columns. The original and PdfBox preserve horizontal grouping. Hold only unstructured numeric retrieval from the defective format."
+    "reason": "The extracted pages expose hidden or overpainted peach-table text and production-note fragments. At p. 42 those fragments collide with the visible special-diet prose and the separately rendered baby-food table. Hold the unbound extraction and use the visibly rendered source for table attribution."
+  },
+  {
+    "file": "USDA-Historic-FB876-Making-Butter-on-the-Farm-1924.pdf",
+    "pages": [
+      19
+    ],
+    "reason": "The historic butter-cream pasteurization figure is lower and can be shorter than both matched installed vat-processing references."
+  },
+  {
+    "file": "USDA-Historic-FB2152-Slaughtering-Cutting-Processing-Lamb-Mutton-1967.pdf",
+    "pages": [
+      17
+    ],
+    "reason": "The old cured/smoked lamb room-temperature storage statement lacks independently matched validation for general household shelf stability."
+  },
+  {
+    "file": "USDA-Historic-Slaughtering-Cutting-Processing-Beef-on-the-Farm-1973.pdf",
+    "pages": [
+      19
+    ],
+    "reason": "The historical deep/internal temperature statement is different from the measurement site in the modern establishment comparator. Hold against inferring a validated household or deep-tissue cooling guarantee."
+  },
+  {
+    "file": "USDA-FB2265-Pork-Slaughtering-Cutting-Preserving-Cooking-on-the-Farm-1981.txt",
+    "lines": [
+      1542,
+      1544
+    ],
+    "reason": "The historic sentence groups fresh pork and smoked products under one internal temperature. The installed FSIS chart and smoking article distinguish whole cuts, ground, raw smoked and fully cooked reheating conditions."
+  },
+  {
+    "file": "USDA-Historic-FB1775-Homemade-Bread-Cake-Pastry-1942.pdf",
+    "pages": [
+      11
+    ],
+    "reason": "The text layer represents a degree symbol as a zero and yields a 750 F-looking value. The rendered original clearly shows 75 °F for a baking-stage temperature."
   }
 ]
