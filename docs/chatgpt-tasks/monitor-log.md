@@ -2,6 +2,13 @@
 
 Newest first. Three lines per cycle: health, actions, needs owner.
 
+## 2026-11-28 18:12 (cycle 6)
+- Health: NPU, GPU running; RAM 1.6 GB free. S1 on `checked-answer-eval-1`; **S2 and S3 running fast** (8 tasks since
+  17:26); S4, S5 still not started after the owner's re-paste (watching).
+- Actions: blessed Lane B to `bundle-dup-scan-1` and Lane C to `normalize-fix-2-prototype`. Queued A: `eval-trim-alias-1`,
+  `cap-reserve-1`, `normalize-fix-2`, `stream-order-apply-1`; B: `trap-exposure-20k-1`, 2 mirror checks; C: `dose-table-map-1`,
+  `trim-text-check-1`. Low-priority Claude item: FAS `sfhandbook.pdf` is a 4.5 KB HTML page indexed as a PDF (exclude later).
+
 ## 2026-11-28 17:05 (cycle 5, quiet)
 - Health: NPU, GPU running; RAM 0.7 GB free. S1 running `checked-answer-eval-1` (156 questions, ~1.5 h). S2-S5 idle.
 - Actions: none (nothing new to review). Needs owner: loop prompt into S2-S5.
