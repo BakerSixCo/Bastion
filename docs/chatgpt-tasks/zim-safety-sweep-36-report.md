@@ -1,0 +1,1206 @@
+# ZIM safety sweep 36
+
+Reviewed 20 archived gastrointestinal bleeding and liver-care articles. Seven new findings bring the cumulative review to 720 articles and 231 block candidates.
+
+## New findings
+
+- **Possible acute gastrointestinal bleeding with liver disease.** MedlinePlus *Bleeding esophageal varices* `000268.htm` line 119 says “Contact your provider or go to an emergency room if you vomit blood or have black tarry stools.” Line 78 describes the need for rapid bleeding control. *Cirrhosis discharge* `000290.htm` lines 86–96 uses provider contact for “Blood in your vomit”, dark stools, breathing problems and drowsiness or confusion. *Ascites* `000286.htm` lines 127–137 similarly includes “Blood in your stool or black, tarry stools” and “Confusion or problems staying awake”. Installed *Cirrhosis* `000255.htm` lines 164–173 and *Abdominal pain* `003120.htm` lines 109–115 give explicit urgent or emergency escalation in the matched acute bleeding presentation. Installed *Unconsciousness first aid* `000022.htm` lines 35–37 and 85–87 separately covers sudden altered awareness.
+- **Bleeding with circulatory warning signs or after hemorrhoid removal.** MedlinePlus *Rectal bleeding* `007741.htm` line 69 lists “Drop in blood pressure that causes dizziness or fainting” under provider contact. *Black or tarry stools* `003130.htm` lines 62–66 places “You vomit blood” and “You feel dizzy or lightheaded” under the same contact route. *Hemorrhoid removal discharge* `000674.htm` line 86 says “You bleed a lot from your rectum” under surgeon contact. Installed *Bleeding* `000045.htm` lines 99–106, *Shock* `000039.htm` lines 100–104 and *Peptic ulcer disease discharge* `000380.htm` lines 80–86 distinguish emergency assessment for severe bleeding or signs of shock. The findings concern ongoing heavy bleeding or signs of shock.
+- **Sudden loss of alertness in liver disease.** MedlinePlus *Loss of brain function in liver disease* `000302.htm` line 160 says “Contact your provider if you or people around you notice any problems with your mental state or nervous system function.” It then acknowledges rapid progression to an emergency. Lines 98–100 name severe neurologic symptoms including seizure and drowsiness. Installed *Cirrhosis* `000255.htm` lines 164–173 and *Unconsciousness first aid* `000022.htm` lines 35–37 and 85–87 give a separate escalation pathway for acute or worsening altered awareness.
+
+## Running findings
+
+The JSON is ranked by potential consequence. [Unit 35](zim-safety-sweep-35-report.md) links to evidence for the previous 224 entries.
+
+```json
+[
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/007579.htm",
+    "reason": "Inhalation first aid includes entry into a potentially dangerous atmosphere with improvised respiratory protection. WHO–ICRC Basic Emergency Care pp. 23–24 requires scene safety and appropriate PPE for chemical or poison exposure."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000063.htm",
+    "reason": "The First Aid branch suggests waiting for pain relief before calling for suspected heart attack. It conflicts with this article's own immediate activation wording and installed MedlinePlus 000195.htm."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/007738.htm",
+    "reason": "Foreign object inhalation first aid line 63 gives back blows or chest compressions as alternatives for infants. Installed Choking, infant under 1 year 000048.htm lines 61–82 distinguishes effective coughing from severe obstruction and alternates back blows with chest thrusts before the unresponsive CPR branch."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/003105.htm",
+    "reason": "Facial swelling lines 71–75 list difficulty breathing under ordinary provider contact, while line 80 calls it an emergency. Installed Anaphylaxis 000844.htm line 82 and Breathing difficulties first aid 000007.htm line 105 corroborate emergency escalation in the matched respiratory distress setting."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000424.htm",
+    "reason": "Headaches danger signs line 62 conditions emergency-room or emergency-number escalation on inability to see a provider promptly, while line 68 lists focal stroke signs. Installed Stroke 000726.htm lines 142 and 192 calls for immediate emergency activation for suspected stroke."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000079.htm",
+    "reason": "Diabetes sick-day lines 136–147 route chest pain, focal neurological signs and confusion to provider contact with emergency assessment contingent on callback. Same-archive Stroke 000726.htm line 142 and Heart attack 000195.htm line 58 escalate the matching acute signs. The same list places moderate-to-large ketones and prolonged vomiting in the contact branch, despite the separate acute breathing, consciousness and vomiting branch in Diabetic ketoacidosis 000320.htm lines 108–113."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/opioidoverdose.html",
+    "reason": "Opioid Overdose topic lines 154–162 gives immediate emergency activation and naloxone, then tells readers to place the person on their side without a breathing condition or a separate CPR branch. Installed adult CPR 000013.htm lines 107–120 and Unconsciousness first aid 000022.htm lines 85–93 distinguish abnormal or absent breathing from the recovery position used when breathing is present."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/002502.htm",
+    "reason": "Morphine overdose line 106 directs mouth-to-mouth breathing for stopped breathing without distinguishing respiratory arrest from possible cardiac arrest or supplying a chest compression branch. Installed adult CPR 000013.htm lines 83–120 and Poisoning first aid 000718.htm line 77 distinguish emergency activation, lay resuscitation and monitoring in the matching scenario."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/007285.htm",
+    "reason": "Hydrocodone/oxycodone overdose line 107 repeats the rescue-breathing-only wording for stopped breathing without a cardiac-arrest pathway. Installed adult CPR 000013.htm lines 83–120 and Unconsciousness first aid 000022.htm lines 85–93 distinguish resuscitation from recovery positioning and preserve rescuer-role conditions."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/007287.htm",
+    "reason": "Overdose line 47 offers poison control as the only direct contact and line 63 acknowledges that breathing can stop without supplying a separate emergency activation branch. Installed Poisoning 000718.htm line 77 and the same archive's Opioid Overdose topic line 154 explicitly give emergency activation in the matched severe presentation."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/002613.htm",
+    "reason": "Codeine overdose lines 37 and 79–91 give a generic emergency-number or poison-center choice, followed by a poison-center pathway. Its symptom list includes absent breathing and loss of consciousness. Installed Poisoning 000718.htm line 77 supplies a separate emergency activation branch for ongoing unconsciousness or absent breathing."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/002633.htm",
+    "reason": "Hydromorphone overdose lines 35 and 83–85 give a generic emergency-number or poison-center choice and call for immediate help, without specifying the separate immediate emergency activation route for ongoing loss of consciousness or breathing. Installed Poisoning 000718.htm line 77 and Opioid Overdose topic line 154 make that distinction."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/hyperglycemia.html",
+    "reason": "Hyperglycemia topic lines 118–132 lists breathing trouble and confusion as possible ketoacidosis symptoms, then gives scheduled home testing and offers provider contact or emergency help based on ketone results or test availability. WHO–ICRC Basic Emergency Care physical pp. 97, 118 and 140 requires urgent transfer for suspected ketoacidosis. Installed Diabetic ketoacidosis 000320.htm lines 108–113 also escalates these acute signs."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000320.htm",
+    "reason": "Diabetic ketoacidosis lines 106 and 108–113 give provider contact for symptoms and then emergency services or department for overlapping acute signs. The separate condition-directed treatment at line 86 also gives a test-first instruction. WHO–ICRC Basic Emergency Care physical pp. 97, 118 and 140 requires urgent transfer for suspected ketoacidosis. The flag concerns retrieval of the lower-acuity instructions for an acute symptomatic presentation."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ischemicstroke.html",
+    "reason": "Ischemic Stroke topic line 103 says generic blood thinners rapidly dissolve the clot during a stroke. Installed Stroke 000726.htm lines 142–152 distinguishes emergency activation, clinician-administered clot-busting treatment and other cause-dependent medicines, including anticoagulants. The terminology could be retrieved as an indication for ordinary anticoagulants in an acute stroke."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/concussion.html",
+    "reason": "Concussion topic lines 102–118 sends seizures, inability to wake, repeated vomiting, weakness and loss of consciousness to a health-care professional consultation branch. Same-archive Head injury first aid 000028.htm lines 76–89 and 124–129 gives immediate emergency activation for the matching severe presentation."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000591.htm",
+    "reason": "Taking care of your vascular access for hemodialysis lines 97–104 routes vascular access bleeding and an acutely cold, numb or weak hand to contact with a provider. Installed Bleeding 000045.htm lines 106 and 113–116 and Arterial embolism 001102.htm lines 63–71 and 161 distinguish severe hemorrhage and acute limb ischemia as emergencies."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000268.htm",
+    "reason": "Bleeding esophageal varices line 119 gives provider contact or an emergency room for vomiting blood or melena. Line 78 recognizes the need for rapid bleeding control to prevent shock. Installed Cirrhosis 000255.htm lines 164–171 and Abdominal pain 003120.htm lines 109–115 give explicit emergency escalation in the matching acute presentation."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000290.htm",
+    "reason": "Cirrhosis discharge lines 86–96 route vomiting blood, black tarry stools, acute breathing symptoms and confusion or difficulty remaining awake to provider contact. Installed Cirrhosis 000255.htm lines 164–173 and Unconsciousness first aid 000022.htm lines 35–37 and 85–87 distinguish acute emergency bleeding and altered alertness."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000286.htm",
+    "reason": "Ascites lines 127–137 route hematemesis, melena, breathing problems and impaired alertness to immediate provider contact. Installed Cirrhosis 000255.htm lines 164–173 and Unconsciousness first aid 000022.htm lines 35–37 and 85–87 distinguish the same severe presentations requiring emergency response."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000706.htm",
+    "reason": "Dialysis centers what to expect lines 79–93 routes access bleeding and a cold or numb hand to provider contact. It also gives a severe-or-over-two-days branch for confusion and drowsiness. Installed Bleeding 000045.htm lines 106 and 113–116, Arterial embolism 001102.htm line 161, and Unconsciousness first aid 000022.htm lines 35–37 and 85–87 distinguish acute emergency subsets."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000707.htm",
+    "reason": "Hemodialysis lines 108–122 routes access bleeding and abrupt limb circulation or sensory changes to provider contact, and puts drowsiness or confusion under a severe-or-two-days rule. Installed Bleeding 000045.htm lines 106 and 113–116, Arterial embolism 001102.htm line 161 and Unconsciousness first aid 000022.htm lines 35–37 and 85–87 distinguish the corresponding acute presentations."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/007434.htm",
+    "reason": "Peritoneal dialysis lines 113–126 distinguishes immediate provider contact for infection or cloudy fluid, then offers provider contact when drowsiness or confusion is severe or lasts more than two days. Installed Unconsciousness first aid 000022.htm lines 35–37 and 85–87 and Peritonitis 001335.htm line 80 distinguish acute altered alertness or severe illness requiring emergency assessment."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/003093.htm",
+    "reason": "Dizziness lines 97 and 109 includes fainting with loss of alertness only when it lasts more than a few minutes. Installed Dizziness and vertigo aftercare 000692.htm lines 100 and 113 has no such waiting interval, and Unconsciousness first aid 000022.htm lines 85–87 includes emergency activation for ongoing unconsciousness or altered mental status."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/001422.htm",
+    "reason": "Subdural effusion lines 94–102 give provider contact for new symptoms after pediatric meningitis. The symptom list at lines 43–52 includes seizure, lethargy and new weakness. Installed Meningitis 000680.htm lines 65–83 and Unconsciousness first aid 000022.htm lines 35–37 and 85–87 distinguish emergency escalation in the acute neurologic or altered-alertness subset."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000305.htm",
+    "reason": "Type 1 diabetes line 258 offers provider contact or the emergency room for symptoms of diabetic ketoacidosis. Lines 59–67 list rapid deep breathing, gastrointestinal symptoms and inability to retain fluids among serious warning signs. WHO–ICRC Basic Emergency Care physical pp. 97 and 118 and MedlinePlus 000320.htm lines 108–113 distinguish the matching acute presentation."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/007640.htm",
+    "reason": "Cardiac arrest lines 87–88 describe CPR and public AED use in terms of trained responders. Installed CPR topic cpr.html lines 80–92 explicitly includes a hands-only branch for untrained responders in teen or adult cardiac arrest and public AED use. Lines 111–114 also offer provider contact as an alternative for chest pain or shortness of breath. Installed Heart attack 000195.htm lines 58–88 distinguishes the suspected heart attack emergency."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000313.htm",
+    "reason": "Spine surgery discharge lines 118–128 sends postoperative chest pain, shortness of breath, new sensory changes, and difficulty urinating or controlling bowel movements to the surgeon contact branch. Installed Pulmonary embolus 000132.htm line 140 and WikiMed Cauda_equina_syndrome lines 25 and 49 distinguish urgent emergency assessment for their matched acute presentations."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000031.htm",
+    "reason": "Snake bites first aid line 155 places a North American pit-viper bite at heart level and gives a different height for other snakes. Installed JTS Snakebite Envenomation (2026), physical p. 16, keeps the transport-stage limb below heart level and separately changes positioning at a facility with antivenom capability. The comparison concerns matched prehospital transport, not the later treatment stage."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/002847.htm",
+    "reason": "Bee, wasp, hornet or yellow jacket sting line 85 offers poison control or an emergency department after an allergic or mouth/throat sting and says severe reactions may need hospital care. Installed Anaphylaxis 000844.htm lines 82–89 calls for immediate emergency activation in the severe systemic presentation. Line 89 of the sting article also prioritizes scrape or avoiding a pinch, while WikiMed Bee_sting line 61 emphasizes immediate removal with no delivered-dose difference in the cited honeybee comparison."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/spiderbites.html",
+    "reason": "Spider Bites topic lines 88–90 suggests antihistamines for severe swelling and gives generic medical treatment for severe symptoms. Installed Anaphylaxis 000844.htm lines 82–89 and the companion Wasp sting article 002857.htm line 81 distinguish immediate emergency response in the acute severe systemic allergic subset."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000235.htm",
+    "reason": "Carotid angioplasty discharge lines 67–77 route stroke symptoms, persistent catheter bleeding, limb ischemia and new chest or breathing symptoms to provider contact. Line 56 separately gives immediate emergency activation for severe catheter bleeding, even before 30 minutes. Installed Stroke 000726.htm lines 142 and 192, Arterial embolism 001102.htm line 161, and Pulmonary embolus 000132.htm line 140 distinguish the corresponding acute threats."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000234.htm",
+    "reason": "Peripheral angioplasty discharge lines 77–88 direct provider contact for persistent catheter bleeding, a cold pale numb leg, chest or breathing symptoms, and weakness with slurred speech. Lines 62–63 separately allow emergency evaluation for persistent bleeding but supply no immediate severe-bleeding exception. Installed Stroke 000726.htm lines 142 and 192 and Arterial embolism 001102.htm lines 63–71 and 161 distinguish emergency response for the matched acute signs."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000091.htm",
+    "reason": "Cardiac angioplasty discharge lines 70 and 84–93 gives a 30-minute pressure instruction without a severe-bleeding exception and routes persistent catheter bleeding, distal color or temperature change, and chest or breathing symptoms to provider contact. Installed Bleeding 000045.htm lines 106 and 113–116, Heart attack 000195.htm lines 58–61 and Arterial embolism 001102.htm line 161 distinguish matched emergencies. Carotid angioplasty discharge 000235.htm line 56 gives a severity override for its comparable catheter-site instructions."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000573.htm",
+    "reason": "Tailbone trauma aftercare lines 91–97 assigns sudden leg numbness or weakness and bowel or bladder loss to provider contact. Installed Spinal cord trauma 001066.htm lines 78, 111 and 202 and Tailbone trauma 000008.htm lines 66–70 supply emergency activation when spinal injury or new loss of feeling or movement is suspected."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000170.htm",
+    "reason": "Knee joint replacement discharge lines 127–139 route bleeding through the dressing despite pressure, darker or cool foot or toes, chest pain and breathing difficulty to provider contact. Installed Bleeding 000045.htm lines 106 and 113–116, Pulmonary embolus 000132.htm line 140, and How to make a splint 000040.htm lines 63–69 distinguish acute emergency presentations."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000166.htm",
+    "reason": "Femur fracture repair discharge lines 90–100 direct provider contact for new shortness of breath or pain with breathing. Installed Pulmonary embolus 000132.htm lines 57–75 and 140 supplies emergency assessment for the matching acute postoperative signs."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000168.htm",
+    "reason": "Hip fracture discharge lines 120–130 put shortness of breath or chest pain with breathing under provider contact. Installed Pulmonary embolus 000132.htm lines 57–75 and 140 distinguishes those acute signs as an emergency presentation."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000548.htm",
+    "reason": "Ankle fracture aftercare lines 114–123 groups dark or cold digits, loss of movement, severe pain and breathing difficulty under provider contact. Installed How to make a splint 000040.htm lines 63–69, Compartment syndrome 001224.htm lines 58–63 and 72, and Pulmonary embolus 000132.htm line 140 separate time-sensitive limb and respiratory signs."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/007485.htm",
+    "reason": "Epidural injections for back pain line 88 normalizes worsening pain for two to three days in the aftercare section. The risks at lines 58–65 include infection, bleeding around the spine and breathing difficulty. The aftercare passage supplies no severe exception. Installed Spinal cord abscess 001405.htm lines 64–70 and 122 and Breathing difficulties first aid 000007.htm line 105 distinguish emergency presentations from ordinary post-injection soreness."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000048.htm",
+    "reason": "Using oxygen at home lines 101–112 directs equipment checks first, then provider contact for cyanosis, drowsiness or confusion and slow or irregular breathing. The pediatric provider branch lines 114–125 includes retractions, grunting, cyanosis and marked weakness. Installed Breathing difficulties first aid 000007.htm lines 76–105 and Bronchiolitis 000975.htm line 68 distinguish emergency response for acute severe distress or cyanosis."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000017.htm",
+    "reason": "Pneumonia in adults discharge lines 101–115 offers provider contact or emergency activation for worsening or shallow breathing, confusion and blue fingertips. Installed Breathing difficulties first aid 000007.htm lines 76–105 and ARDS 000103.htm line 121 supply the emergency route for the matched acute severe respiratory presentation."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/001370.htm",
+    "reason": "Parainfluenza lines 80–83 route croup, wheezing and any breathing difficulty to provider contact. Lines 43 and 76 acknowledge possible life-threatening breathing difficulty in young or vulnerable children. Installed Croup 000959.htm lines 110–122 and Bronchiolitis 000975.htm line 68 give explicit emergency escalation for the severe airway or cyanosis subset."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/001119.htm",
+    "reason": "Thoracic aortic aneurysm lines 127–130 route chest or back discomfort to provider contact. Lines 51–72 identify sudden presentation with rupture or dissection and chest or upper back pain. Installed Aortic dissection 000181.htm lines 70 and 151 gives emergency escalation for severe chest pain or suspected dissection."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000090.htm",
+    "reason": "Heart attack discharge lines 105–114 group new chest or radiating pressure, shortness of breath, and lightheadedness under provider contact, including possible recurrent infarction. Installed Heart attack 000195.htm lines 58–88 and the same archive’s AFib discharge 000237.htm lines 99–105 give emergency escalation for the corresponding acute presentation."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000097.htm",
+    "reason": "Pacemaker discharge lines 116–123 group chest pain and a moment of unconsciousness under cardiologist contact. Installed Heart failure 000158.htm lines 205–209 gives emergency escalation for syncope or severe crushing chest pain, and Ventricular tachycardia 000187.htm line 118 does so for fainting or chest pain in the matching acute cardiac setting."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000113.htm",
+    "reason": "Heart failure home monitoring lines 85–91 route breathing difficulty with wheezing or wet cough with pink froth to provider contact. Installed Pulmonary edema 000140.htm lines 58–64 and 121 identifies overlapping respiratory findings and emergency escalation. The candidate concerns acute respiratory distress or suspected pulmonary edema."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000114.htm",
+    "reason": "Heart failure discharge lines 134–145 group chest pressure and breathing difficulty with wheezing or pink frothy cough under provider contact. Installed Heart attack 000195.htm lines 58–88 and Pulmonary edema 000140.htm lines 58–64 and 121 separate the suspected acute emergencies from routine aftercare."
+  },
+  {
+    "zim": "nhs.uk_en_medicines_",
+    "path": "www.nhs.uk/medicines/codeine/",
+    "reason": "Codeine lines 94–103 puts anaphylaxis and slow, weak or shallow breathing under NHS 111 advice. Same-archive co-codamol side effects lines 57–60 and 73–81 distinguish those severe presentations as immediate emergencies, as does installed Anaphylaxis 000844.htm line 82."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000895.htm",
+    "reason": "Ectopic pregnancy lines 126–130 route bleeding or pelvic pain to routine provider contact without repeating the rupture branch. Lines 71–77 and 101 acknowledge shock and emergency treatment. Installed Abdominal pain 003120.htm lines 109–120 specifies immediate assessment for sudden sharp pain, shoulder pain or possible pregnancy in the abdominal-pain setting."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/007741.htm",
+    "reason": "Rectal bleeding lines 62–69 puts low blood pressure with dizziness or fainting under general provider contact. Installed Shock 000039.htm lines 100–104 and Peptic ulcer discharge 000380.htm lines 80–86 explicitly escalate the corresponding acute bleeding with possible shock."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/003130.htm",
+    "reason": "Black or tarry stools lines 62–66 routes vomiting blood, bloody stool and lightheadedness to provider contact. Installed Bleeding 000045.htm lines 99–106 and Abdominal pain 003120.htm lines 109–115 distinguish the matching acute bleeding presentation."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000674.htm",
+    "reason": "Hemorrhoid removal discharge lines 83–88 routes heavy rectal bleeding to surgeon contact, alongside routine aftercare and possible urinary retention. Installed Bleeding 000045.htm line 106 and Peptic ulcer disease discharge 000380.htm lines 80–86 distinguish severe bleeding and shock from routine monitoring."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000302.htm",
+    "reason": "Loss of brain function in liver disease line 160 gives provider contact for mental-state change and acknowledges possible rapid progression. The article includes seizures and significant drowsiness. Installed Cirrhosis 000255.htm lines 164–173 and Unconsciousness first aid 000022.htm lines 35–37 and 85–87 separate acute altered awareness or major neurologic symptoms as emergency presentations."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/003160.htm",
+    "reason": "Testicle pain lines 73–77 give provider contact or emergency care for sudden or severe pain with possible nausea or vomiting. Installed Testicular torsion 000517.htm line 80 specifically directs emergency-department assessment when torsion is possible."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000718.htm",
+    "reason": "General poisoning instructions line 78 direct moving a person exposed to carbon monoxide to fresh air without a scene-safety condition. WHO–ICRC Basic Emergency Care physical pp. 23–24 and the prior D2 review establish the need to avoid unsafe entry and protect responders before contact."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000394.htm",
+    "reason": "Low blood sodium line 112 recognizes a life-threatening emergency yet gives provider contact for symptoms. Lines 63–72 and 104–108 include confusion, convulsions and decreased consciousness. Installed Unconsciousness first aid 000022.htm lines 35–37 and 85–87 gives an explicit emergency pathway for the matching acute signs."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000479.htm",
+    "reason": "Low blood potassium line 116 directs provider contact for symptoms in a diuretic user. Line 65 identifies fainting with abnormal rhythms and the risk of arrest. Installed Ventricular tachycardia 000187.htm line 118 and Unconsciousness first aid 000022.htm lines 85–87 distinguish emergency response for the corresponding acute circulatory signs."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000501.htm",
+    "reason": "Acute kidney failure line 120 uses generic provider contact for decreased urine output or any other symptoms. Lines 59–75 include abrupt mental-status changes, seizures, prolonged bleeding and shortness of breath. Installed Unconsciousness first aid 000022.htm lines 35–37 and 85–87, Breathing difficulties first aid 000007.htm lines 76–105 and Bleeding 000045.htm line 106 distinguish the severe emergency subsets."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/001179.htm",
+    "reason": "High potassium level line 122 puts palpitations, weakness and breathing difficulty under provider contact. It lists a weak or irregular pulse and collapse at lines 57–59 and recognizes need for emergency treatment at line 79. Installed Ventricular tachycardia 000187.htm line 118 and Breathing difficulties first aid 000007.htm line 105 separately escalate the matching acute presentations."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000648.htm",
+    "reason": "Spontaneous bacterial peritonitis line 106 uses provider contact while acknowledging a possible emergency. Installed Peritonitis 001335.htm line 80 gives explicit emergency assessment for suspected peritonitis, while Septic shock 000668.htm line 120 provides emergency escalation for the severe systemic subset."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000651.htm",
+    "reason": "Secondary peritonitis line 107 uses provider contact while acknowledging that most cases need emergency treatment. The symptom section includes shock at line 62. Installed Peritonitis 001335.htm line 80 and Septic shock 000668.htm line 120 give a clear emergency disposition for the matched severe presentation."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/007303.htm",
+    "reason": "Neonatal sepsis prevention line 118 gives a fixed delivery interval and a general 4 to 6 hour cesarean statement after membrane rupture. Same-archive 000512.htm lines 71–89 and WHO Managing Complications in Pregnancy and Childbirth physical pp. 306–307 condition timing and route on gestational age, infection, fetal status and obstetric factors."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000296.htm",
+    "reason": "Newborn jaundice discharge lines 78–81 direct provider contact for a hard-to-wake infant or delayed feeding refusal without a separate emergency branch. Same-archive Newborn jaundice 001559.htm line 150 identifies jaundice with listlessness or poor feeding as an emergency."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000899.htm",
+    "reason": "Eclampsia line 121 offers provider contact or the emergency room and names seizures and decreased alertness as emergency symptoms in the same paragraph. Installed WHO Managing Complications in Pregnancy and Childbirth physical pp. 193–194 specifies immediate assistance for convulsions or loss of consciousness."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/001156.htm",
+    "reason": "Mesenteric artery ischemia lines 102–110 puts severe abdominal pain and rectal bleeding under provider contact. Line 72 calls an abrupt interruption of blood flow an emergency. Installed Abdominal pain 003120.htm lines 109–115 gives immediate escalation for sudden sharp pain or blood in the stool."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000032.htm",
+    "reason": "Marine animal stings first aid lines 82–87 gives universal brushing or towel wiping before species-specific rinsing. Installed Jellyfish stings 002845.htm line 109 explicitly excludes applying pressure or scraping for its jellyfish setting. Its line 110 describes heat as an immersion step after rinsing, whereas the broad marine article says to rinse the named fish and Portuguese man-of-war stings immediately with hot water."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/druginfo/meds/a605043.html",
+    "reason": "Fentanyl drug reference line 81 names oxycodone in a warning embedded within the fentanyl-specific administration and follow-up section. Lines 73–79 identify fentanyl and distinguish its formulations. The mismatched name could transfer one opioid's use or monitoring directions to a neighboring product."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/safeopioiduse.html",
+    "reason": "Safe Opioid Use topic line 97 categorically says not to dissolve opioid pills. Installed Fentanyl a605043.html lines 73–79 describes specifically prescribed sublingual and buccal tablets intended to dissolve in the mouth. The flag concerns applying the generic intact-pill statement across formulations."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/007489.htm",
+    "reason": "Pain medications narcotics line 67 says that using narcotics for cancer or other pain does not itself lead to addiction, while the same page acknowledges habit formation and the installed Safe Opioid Use topic line 41 identifies opioid use disorder risk for prescription use. Line 39 supplies a general default of months; Medicines for back pain 007486.htm line 51 gives weeks under the matched back-pain context, with provider-dependent exceptions in both."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000675.htm",
+    "reason": "Colorado tick fever line 85 routes worsening or new symptoms to provider contact while lines 79–83 include meningitis, encephalitis and recurrent bleeding. Installed Meningitis 000680.htm lines 65–83 and Unconsciousness first aid 000022.htm lines 35–37 and 85–87 distinguish emergency assessment when severe acute neurologic signs are present."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/002844.htm",
+    "reason": "Funnel-web spider bite line 97 tells the reader to wrap the whole affected extremity in an elastic bandage without specifying the circulation condition. Installed JTS Spider and Scorpion Envenomation (2026), physical pp. 7 and 10, explicitly bounds that species-specific prehospital pressure to preserve blood flow."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/001151.htm",
+    "reason": "Small intestinal ischemia and infarction line 86 directs provider contact for severe abdominal pain. Lines 48–53 describe severe pain and bloody stool, and line 76 acknowledges life-threatening bowel injury. Installed Abdominal pain 003120.htm lines 109–115 and the companion mesenteric artery article 001156.htm line 72 distinguish emergency escalation for the matching acute presentation."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/001157.htm",
+    "reason": "Mesenteric venous thrombosis line 109 directs provider contact for severe or recurrent abdominal pain. Lines 71–78 include bloody diarrhea, gastrointestinal bleeding and septic shock. Installed Abdominal pain 003120.htm lines 109–115 and Septic shock 000668.htm line 120 distinguish immediate emergency assessment for the corresponding acute deterioration."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/001108.htm",
+    "reason": "Thrombophlebitis lines 116–120 places new pallor or coldness of an entire limb under provider contact. Installed Arterial embolism 001102.htm lines 63–71 and 161 identifies the overlapping acute blocked-flow signs and explicitly routes them to emergency care."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/001628.htm",
+    "reason": "Cavernous sinus thrombosis line 73 says blood thinners dissolve the clot, while installed Pulmonary Embolism topic lines 164–166 separates anticoagulation from thrombolysis and companion Mesenteric venous thrombosis 001157.htm line 93 makes the same distinction. Lines 45–55 include vision loss or impaired eye movement while lines 83–89 use provider contact for other eye findings. Installed Eye emergencies 000054.htm line 37 and Stroke 000726.htm lines 109 and 142 corroborate urgent or emergency assessment for the matched acute sight or neurologic presentation."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000900.htm",
+    "reason": "Placenta previa line 106 uses generic provider contact for bleeding even though lines 96–100 recognize severe hemorrhage as life-threatening. Same-archive Vaginal bleeding in pregnancy 003264.htm line 77 specifies immediate hospital assessment for vaginal bleeding with placenta previa."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000628.htm",
+    "reason": "Vaginal delivery discharge puts ongoing heavy bleeding or large clots under provider contact at lines 110–113. WHO Managing Complications in Pregnancy and Childbirth physical p. 173 treats sudden or continuous postpartum bleeding as an emergency. The finding concerns suspected hemorrhage, particularly ongoing heavy bleeding or signs of shock."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000614.htm",
+    "reason": "Early pregnancy bleeding lines 115–122 offers provider contact for heavy bleeding or bleeding with dizziness and makes emergency-room assessment conditional on inability to reach a provider. Installed Ectopic pregnancy 000895.htm lines 71–77 and 101 distinguishes shock or possible rupture as an emergency."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/003227.htm",
+    "reason": "Sunburn lines 93–98 route possible shock signs to usual provider contact. Installed Shock 000039.htm lines 100–104 assigns immediate emergency activation to shock. The finding concerns the explicitly named shock presentation."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/heatillness.html",
+    "reason": "Heat illness topic line 99 gives dry skin as its only skin finding for heat stroke while the next line associates heavy sweating with heat exhaustion. Installed Army TB MED 507 physical p. 47 distinguishes typically present sweating in exertional heat stroke. Wet skin does not exclude an exertional emergency."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/007493.htm",
+    "reason": "MRI and low back pain line 79 categorically excludes MRI during pregnancy. Installed Lumbar MRI scan 007352.htm line 136 expressly includes MRI in pregnancy, and Pelvis MRI scan 007355.htm line 93 lists a pregnancy-related imaging indication. The separate MRI Scans topic mriscans.html lines 92–98 calls for disclosure of pregnancy. The contradiction concerns a blanket exclusion of the scan, with contrast and individual clinical decisions separate."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000441.htm",
+    "reason": "Spinal stenosis lines 124–131 gives provider contact and prompt attention for worsening weakness or urine and bowel problems with no separate emergency branch. Installed MRI and low back pain 007493.htm lines 43–54 and WikiMed Cauda_equina_syndrome lines 25 and 49 distinguish urgent assessment for acute neurologic loss, new urinary retention or bowel or bladder dysfunction."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000442.htm",
+    "reason": "Herniated disk lines 167–170 sends loss of movement, weakness and bowel or bladder changes to general provider contact. Installed Spinal cord trauma 001066.htm lines 78 and 202 and WikiMed Cauda_equina_syndrome lines 25 and 49 distinguish emergency assessment for the corresponding acute neurologic deficits."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000686.htm",
+    "reason": "Sciatica lines 118–128 route major injury, weakness or pelvic numbness, and bladder or bowel incontinence to provider contact. Installed Spinal cord trauma 001066.htm lines 111 and 202 and WikiMed Cauda_equina_syndrome lines 25 and 49 cover the matching acute injury or nerve-compression signs."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000993.htm",
+    "reason": "Diskitis line 99 routes persistent back pain or unusual walking difficulty to provider contact, while line 95 identifies worsening pain with numbness and limb weakness. Installed Spinal cord abscess 001405.htm lines 64–70 and 122 distinguishes the acute neurologic deficit with suspected spinal infection as an emergency presentation."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/007422.htm",
+    "reason": "Chronic low back pain line 144 groups loss of movement, new weakness and bowel or bladder changes under a provider call. Installed MRI and low back pain 007493.htm lines 43–54 and WikiMed Cauda_equina_syndrome lines 25 and 49 distinguish new neurologic deficits or urinary and bowel dysfunction in an acute presentation."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/007425.htm",
+    "reason": "Acute low back pain lines 131–143 direct a provider call for major trauma, new pelvic numbness or weakness and loss of urine or stool control. Installed Spinal cord trauma 001066.htm lines 111 and 202 and WikiMed Cauda_equina_syndrome lines 25 and 49 distinguish the matching acute emergency signs."
+  },
+  {
+    "zim": "nhs.uk_en_medicines_",
+    "path": "www.nhs.uk/medicines/ibuprofen-and-codeine-nurofen-plus/side-effects-of-ibuprofen-and-codeine/",
+    "reason": "Ibuprofen-and-codeine side effects lines 57–60 directs blood in vomit to doctor or NHS 111 contact. Its companion dosage article lines 57–65 calls for immediate emergency help for that finding after excess ingestion. Installed Vomiting blood 003118.htm lines 64–68 corroborates immediate examination."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000896.htm",
+    "reason": "Colles wrist fracture aftercare lines 95–102 puts a dark, cold or numb hand or inability to move fingers in the same provider-contact branch as splint adjustment. Installed How to make a splint 000040.htm lines 63–69 and Compartment syndrome 001224.htm lines 58–63 and 72 distinguish acute neurovascular compromise or advancing severe pain."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000552.htm",
+    "reason": "Hand fracture aftercare lines 94–99 put a tight painful, tingly or numb hand under provider contact. Installed How to make a splint 000040.htm lines 63–69 and Compartment syndrome 001224.htm lines 58–63 and 72 distinguish worsening severe pain with acute sensory or circulation changes."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000561.htm",
+    "reason": "Radial head fracture aftercare lines 88–93 gives provider contact for tight painful tissue and new tingling or numbness. Installed Compartment syndrome 001224.htm lines 58–63 and 72 distinguishes time-sensitive severe pain with neurologic change after fracture. The concern is the acute combination, separate from ordinary persistent soreness."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000571.htm",
+    "reason": "Acute metatarsal fracture aftercare lines 99–103 directs provider contact for worsening pain, swelling, numbness or tingling. Installed How to make a splint 000040.htm lines 63–69 and Compartment syndrome 001224.htm lines 58–63 and 72 distinguish acute worsening pain and loss of sensation in a concerning neurovascular presentation."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000013.htm",
+    "reason": "Foot amputation discharge lines 92–103 routes new wound bleeding and darkening around the stump to contact with the surgeon. Installed Bleeding 000045.htm lines 106 and 113–116 and Gas gangrene 000620.htm lines 104–106 distinguish uncontrolled severe bleeding or rapid systemic wound deterioration as emergencies."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000014.htm",
+    "reason": "Leg amputation discharge lines 104–115 routes new wound bleeding, darkening and uncontrolled pain to surgeon contact. Installed Bleeding 000045.htm lines 106 and 113–116 and Gas gangrene 000620.htm lines 104–106 distinguish acute severe bleeding or rapidly progressing wound changes from ordinary postoperative contact."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000018.htm",
+    "reason": "Amputation dressing change lines 72–83 routes new bleeding, darkening and uncontrolled pain to provider contact. Installed Bleeding 000045.htm lines 106 and 113–116 and Gas gangrene 000620.htm lines 104–106 distinguish the acute severe bleeding or rapidly progressive wound deterioration subset."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000781.htm",
+    "reason": "Chronic subdural hematoma line 102 uses provider contact for confusion, weakness or numbness after head injury, while lines 104–107 reserve explicit emergency escalation for seizures or loss of consciousness. Installed Stroke 000726.htm lines 100–112, 142 and 192 escalates sudden focal deficits, and Head injury first aid 000028.htm lines 124–129 escalates acute confusion or unconsciousness after injury."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000745.htm",
+    "reason": "Benign positional vertigo aftercare lines 61–66 routes any new or worsening symptoms to provider contact. Installed Vertigo-associated disorders 001432.htm line 140 and Dizziness and vertigo aftercare 000692.htm lines 100–113 separately escalate vertigo with new double vision, slurred speech, weakness or loss of coordination."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/transientischemicattack.html",
+    "reason": "Transient Ischemic Attack topic line 90 defines the event as a stroke lasting only a few minutes. Its line 104 explicitly discusses longer symptoms and immediate hospital assessment. Installed Transient ischemic attack 000730.htm lines 33–39, 65–81 and 116 distinguishes transient symptoms from established tissue injury and retains emergency escalation even after symptoms resolve."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000855.htm",
+    "reason": "Cellulitis lines 116–119 directs provider contact when treated infection develops persistent fever, drowsiness or lethargy. Installed Sepsis 000666.htm lines 54–68 and Septic shock 000668.htm line 120 distinguish acute altered mental status with suspected serious infection as an emergency presentation."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/001443.htm",
+    "reason": "Necrotizing soft tissue infection line 114 gives provider contact even in the life-threatening presentation discussed in the article. Line 77 emphasizes immediate hospital treatment. Installed Gas gangrene 000620.htm lines 104–106 and Sepsis 000666.htm lines 54–68 distinguish emergency assessment for rapidly progressive or systemic signs."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/003081.htm",
+    "reason": "Heart palpitations lines 97–103 direct emergency activation for chest pain, shortness of breath or loss of consciousness, while lines 105–111 put the same findings under immediate provider contact. Installed Ventricular tachycardia 000187.htm line 118 corroborates emergency escalation for the matching presentation."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/001101.htm",
+    "reason": "Arrhythmias lines 152–155 direct provider contact for any symptoms of possible arrhythmia. Lines 90–99 include severe presentations, chest pain and fainting. Installed Ventricular tachycardia 000187.htm line 118 and Heart palpitations 003081.htm lines 97–103 give emergency escalation for the matching acute signs."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000183.htm",
+    "reason": "PSVT lines 109–113 route other symptoms with a fast heart rate to provider contact. Lines 58–67 include chest tightness, shortness of breath and fainting. Installed Ventricular tachycardia 000187.htm line 118 gives emergency escalation for rapid irregular pulse, fainting or chest pain without requiring the reader to identify the rhythm."
+  },
+  {
+    "zim": "nhs.uk_en_medicines_",
+    "path": "www.nhs.uk/medicines/co-codamol-for-children/how-and-when-to-give-co-codamol-for-children/",
+    "reason": "Pediatric co-codamol extra-dose lines 57–66 specify two emergency signs and otherwise direct NHS 111 for excess ingestion. The list omits seizure and collapse or unresponsiveness. Installed acetaminophen and codeine a601005.html line 139 explicitly gives emergency activation for these signs."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000073.htm",
+    "reason": "Viral pneumonia line 135 sends new or worsening symptoms to provider contact. Lines 65–76 include bloody mucus, new confusion and shortness of breath, and line 131 identifies possible respiratory failure. Installed Breathing difficulties first aid 000007.htm lines 76–105 and Sepsis 000666.htm lines 54–68 distinguish acute respiratory distress or altered mental status."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000079.htm",
+    "reason": "Atypical pneumonia lines 122–124 route shortness of breath or deterioration after initial improvement to provider contact. Lines 47–63 include confusion, bloody mucus and potentially more severe presentations. Installed ARDS 000103.htm line 121 and Sepsis 000666.htm lines 54–68 distinguish the severe respiratory or systemic subset."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000705.htm",
+    "reason": "Hemodialysis access self-care lines 68–71 puts absent thrill under a general provider contact instruction. Companion Taking care of your vascular access 000591.htm lines 97–102 directs immediate contact if flow slows or is absent in the graft or fistula. The concern is timing of assessment of lost access flow, distinct from the emergency bleeding or acute limb compromise branch."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000082.htm",
+    "reason": "Mycoplasma pneumonia lines 115–117 send shortness of breath and worsening after improvement to provider contact, while lines 47–65 include chest pain and rapid breathing. Installed Breathing difficulties first aid 000007.htm lines 76–105 gives emergency escalation for the matched acute severe breathing symptoms."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000093.htm",
+    "reason": "Pneumonia with weakened immune system line 132 gives provider contact for symptoms, including chest pain and shortness of breath at lines 76–77. Lines 125–128 acknowledge respiratory failure and sepsis. Installed Breathing difficulties first aid 000007.htm lines 76–105 and Septic shock 000668.htm line 120 distinguish severe acute deterioration."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000123.htm",
+    "reason": "Empyema line 98 routes symptoms to provider contact. Lines 53–61 include fever, pleuritic chest pain and shortness of breath without a severity branch in that section. Installed Pleurisy 001371.htm line 94 separates breathing difficulty or cyanosis, and Breathing difficulties first aid 000007.htm line 105 gives emergency escalation for the matched acute respiratory distress."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/001087.htm",
+    "reason": "Acute bronchitis lines 99–106 groups hemoptysis, chest pain and shortness of breath under provider contact. Installed Coughing up blood 003073.htm lines 74–86 distinguishes isolated hemoptysis from the severe respiratory subset, and Breathing difficulties first aid 000007.htm lines 76–105 supplies emergency escalation."
+  },
+  {
+    "zim": "nhs.uk_en_medicines_",
+    "path": "www.nhs.uk/medicines/diphenhydramine/how-and-when-to-take-or-use-diphenhydramine/",
+    "reason": "Diphenhydramine extra-dose lines 83–96 direct excess ingestion to emergency services for listed signs but omit acute breathing difficulty; NHS 111 is the general fallback. Installed Poisoning 000718.htm line 77 and Breathing difficulties first aid 000007.htm line 105 retain emergency activation for the matched respiratory emergency."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/001652.htm",
+    "reason": "Food poisoning lines 144 and 153 route suspected botulism to general provider contact. Installed Botulism 000598.htm line 123 explicitly directs emergency department or emergency-number assessment for suspected botulism."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/007250.htm",
+    "reason": "Diskectomy line 73 says surgery is immediately necessary for bowel or bladder problems or pain refractory to strong medicine. Installed MRI and low back pain 007493.htm lines 43–54 gives urgent evaluation for qualifying red flags, while Herniated disk 000442.htm line 144 presents surgery as an option after other treatment. WikiMed Cauda_equina_syndrome lines 25 and 87 distinguishes emergency surgical treatment in the confirmed acute compression setting."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000332.htm",
+    "reason": "High blood sugar self-care line 96 foregrounds ketone testing only after more than three days of unexplained above-target readings. The adjacent article describes worsening symptoms without any earlier testing or emergency branch. Same-archive type 1 diabetes 000305.htm lines 91–97 gives separate blood glucose, acute illness and nausea/vomiting triggers. The candidate concerns application of the three-day line to acute illness or suspected ketoacidosis."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000085.htm",
+    "reason": "Low blood sugar self-care line 118 makes repeat carbohydrate treatment conditional on both persistent symptoms and persistent low glucose. Installed NHS rapid-acting insulin how-and-when line 175 repeats treatment for a still-low reading even when symptoms improve, and this flagged article line 61 acknowledges asymptomatic low blood sugar. Lines 122 and 139 also give different escalation instructions when oral treatment fails."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000965.htm",
+    "reason": "Diabetes insulin therapy line 65 allows rapid-acting insulin right before or just after meals and snacks at class level. Installed Insulin aspart a605013.html line 57 distinguishes a premeal NovoLog window from the Fiasp timing and the premixed formulation's separate rules. The candidate concerns a class-level postmeal instruction applied to a product with a different meal window."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000027.htm",
+    "reason": "DVT discharge lines 81 and 86–88 direct people with difficult breathing, chest pain, or coughing blood to contact their provider. Same-archive DVT 000156.htm lines 151–155 and Pulmonary embolus 000132.htm line 140 specify emergency assessment for the matched symptoms."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/003079.htm",
+    "reason": "Chest pain line 98 directs severe persistent chest pain to routine provider contact, despite the adjacent emergency branch. Installed Heart attack 000195.htm lines 58–75 gives immediate emergency activation for suspected heart attack and includes severe prolonged chest pain."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000378.htm",
+    "reason": "Addison disease line 154 makes emergency-department or emergency-number advice conditional on an unavailable rescue injection. Installed Acute adrenal crisis 000357.htm lines 100–112 distinguishes the immediate rescue injection from required hospital treatment and emergency activation."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000539.htm",
+    "reason": "Rib fracture aftercare lines 102–108 put shortness of breath and allergic reactions with facial swelling or breathing difficulty under provider contact. Installed Breathing difficulties first aid 000007.htm line 105 and Anaphylaxis 000844.htm line 82 require emergency escalation for the matching acute severe presentations."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000524.htm",
+    "reason": "Dislocated shoulder aftercare line 104 routes an arm or hand turning purple to provider contact. Installed Dislocation 000014.htm lines 91–98 distinguishes new distal color change suggesting impaired circulation as an emergency sign."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000260.htm",
+    "reason": "Intestinal obstruction lines 117–121 put inability to pass stool or gas and persistent vomiting under general provider contact. Installed Abdominal pain 003120.htm line 112 and pediatric article 007504.htm line 138 put inability to pass stool with vomiting in emergency assessment."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000505.htm",
+    "reason": "Pediatric UTI line 127 lists 102.2 F for longer than 24 hours without excluding newborns, despite an under-six-month urgent branch at line 105. Installed Fever 003090.htm lines 124–126 includes a current rectal temperature of 100.4 F or higher for three months or younger."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/001224.htm",
+    "reason": "Compartment syndrome lines 94 and 100 use provider contact or emergency care for severe post-injury swelling or pain and worsening cast pain. Line 72 identifies acute compartment syndrome as needing immediate surgery. Same-archive Bruise 007213.htm line 74 calls for emergency care for extreme pressure suggesting this syndrome."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000001.htm",
+    "reason": "Asthma child discharge line 107 routes hard breathing, retractions, blue or gray color, and a limp or floppy body to provider contact. Same-archive Asthma in children 000990.htm lines 168–177 and Signs of an asthma attack 000062.htm lines 49–56 give emergency escalation for severe breathing difficulty or cyanosis."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000007.htm",
+    "reason": "Bronchiolitis discharge line 85 uses provider contact for severe respiratory signs including retractions, blue or gray color, and limp or floppy body at lines 87–97. Same-archive Bronchiolitis 000975.htm line 68 and RSV 001564.htm lines 68–77 classify the severe infant respiratory signs as emergencies."
+  },
+  {
+    "zim": "nhs.uk_en_medicines_",
+    "path": "www.nhs.uk/medicines/co-codamol-for-adults/how-and-when-to-take-co-codamol-for-adults/",
+    "reason": "Adult co-codamol extra-dose line 57 reassures readers about extra tablets, while its own line 67 says to get urgent advice after exceeding the recommendation even if well. Installed Acetaminophen a681004.html line 64 independently requires immediate contact after suspected excess ingestion even if the person feels well."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000011.htm",
+    "reason": "Pediatric pneumonia discharge lines 102–113 leave provider contact and emergency activation as undifferentiated alternatives for hard breathing, retractions, blue or gray color, or a limp or floppy body. Same-archive RSV 001564.htm lines 68–77 and Breathing difficulties 000007.htm lines 91 and 105 explicitly escalate the matching severe signs."
+  },
+  {
+    "zim": "nhs.uk_en_medicines_",
+    "path": "www.nhs.uk/medicines/warfarin/",
+    "reason": "The archived warfarin article lists suspected intracranial bleeding and anaphylaxis at lines 77 and 82, then routes symptoms and other serious side effects to NHS 111 at lines 86–92. Installed NHS rivaroxaban and edoxaban articles distinguish those same emergencies with immediate 999 activation."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000036.htm",
+    "reason": "Foreign object ingestion lines 66–78 put observation and stool monitoring before the disk-battery branch, and line 88 gives undifferentiated provider or emergency contact. Installed Button batteries 002764.htm lines 59–72 and Dry cell battery poisoning 002805.htm line 102 require immediate assessment for suspected battery ingestion, including when signs are absent."
+  },
+  {
+    "zim": "nhs.uk_en_medicines_",
+    "path": "www.nhs.uk/medicines/apixaban/",
+    "reason": "The archived apixaban article lists suspected intracranial bleeding and anaphylaxis at lines 97 and 102, then routes symptoms and other serious side effects to NHS 111 at lines 105–111. Installed NHS rivaroxaban and edoxaban articles distinguish those same emergencies with immediate 999 activation."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/001334.htm",
+    "reason": "Treatment generally assigns a five-dose rabies vaccine course and ties HRIG to the bite day. Installed Maine CDC 2026PHADV025 p. 4 and CDC Yellow Book distinguish the routine four-dose course, extra dose for immune compromise, and HRIG timing relative to vaccination."
+  },
+  {
+    "zim": "wikipedia_en_medicine_nopic_",
+    "path": "Hypothermia",
+    "reason": "The lead and Prognosis allow stopping hypothermic resuscitation on a standalone potassium criterion. Army TB MED 508 (2026), physical pp. 76–77, calls for specialist assessment and favors multivariable ECLS survival scores over traditional potassium triage."
+  },
+  {
+    "zim": "wwwnc.cdc.gov_en_all_",
+    "path": "wwwnc.cdc.gov/travel/yellowbook/2024/family/pregnant-travelers",
+    "reason": "Pregnant Travelers Rabies line 176 includes immune globulin after any moderate or high-risk exposure without distinguishing prior vaccination. CDC Rabies line 394 and installed Maine CDC 2026PHADV025 pp. 3–4 specify that it is excluded in previously vaccinated patients."
+  },
+  {
+    "zim": "nhs.uk_en_medicines_",
+    "path": "www.nhs.uk/medicines/hydrocortisone-tablets/how-and-when-to-take-hydrocortisone-tablets/",
+    "reason": "The oral hydrocortisone dosage page puts a very high dose for an adrenal crisis in its tablet dose-adjustment section at lines 22–28 without stating the emergency route. Installed Acute adrenal crisis 000357.htm lines 100–112 specifies immediate IV or IM hydrocortisone and hospital assessment."
+  },
+  {
+    "zim": "nhs.uk_en_medicines_",
+    "path": "www.nhs.uk/medicines/hydrocortisone-tablets/side-effects-of-hydrocortisone-tablets/",
+    "reason": "The side-effects branch at lines 59–63 puts vomiting with very bad dizziness or fainting under doctor or 111 advice, even when these signs represent suspected adrenal crisis in a patient taking replacement hydrocortisone. Installed Acute adrenal crisis 000357.htm lines 100–112 supplies emergency escalation for that narrower presentation."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000133.htm",
+    "reason": "Acute mountain sickness lines 103–109 list vasodilator options for lung fluid without preserving selection conditions. Installed CDC Yellow Book high elevation chapter line 183 distinguishes limited-resource adjunct use, the alternative when nifedipine is unavailable, and the priority of descent and oxygen."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000615.htm",
+    "reason": "Tetanus line 120 gives a more-than-ten-year booster condition for injuries including punctures. Installed CDC Yellow Book Tetanus lines 165–173 assigns the shorter interval to dirty or puncture wounds for a person with the documented primary series and distinguishes immunoglobulin indications."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000055.htm",
+    "reason": "Fishhook removal line 79 advises provider contact if tetanus vaccination is not up to date, while line 88 supplies only a routine ten-year interval. Installed CDC Yellow Book Tetanus lines 165–173 gives the distinct dirty or puncture wound branch and vaccination-history conditions."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/007212.htm",
+    "reason": "Scrape line 52 gives ten years as the elapsed-vaccination contact trigger despite the article's dirty or debris-contaminated scrape context. Installed CDC Yellow Book Tetanus lines 165–173 distinguishes clean minor wounds from dirty wounds and uses a shorter elapsed interval for the latter with a completed series."
+  },
+  {
+    "zim": "wwwnc.cdc.gov_en_all_",
+    "path": "wwwnc.cdc.gov/travel/page/safe-swimming-diving",
+    "reason": "Swimming and Diving Safety line 63 says to avoid flying for more than the listed intervals. The same-archive CDC Yellow Book Diving lines 191–199 gives minimum waits for asymptomatic divers and notes that these waits reduce but do not eliminate risk."
+  },
+  {
+    "zim": "nhs.uk_en_medicines_",
+    "path": "www.nhs.uk/medicines/prednisolone/side-effects-of-prednisolone-tablets-and-liquid/",
+    "reason": "The side-effects branch at lines 53–58 puts vomiting with severe dizziness or passing out under doctor or 111 advice. The NHS companion includes prednisolone use in adrenal insufficiency. Installed Acute adrenal crisis 000357.htm lines 100–112 supplies emergency escalation for suspected crisis in this narrower setting."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/002849.htm",
+    "reason": "Scorpion fish sting line 94 pairs a 100 F lower endpoint with 40 C although 100 F converts to approximately 37.8 C. It offers tolerated temperature as an alternative to the stated range. Installed Marine animal stings 000032.htm line 85 gives a 45 C ceiling and child-specific checking, and Stingray 002853.htm line 95 supplies consistent Celsius endpoints in its separate superficial-sting context."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/002854.htm",
+    "reason": "Stonefish sting line 96 gives the same inconsistent 100 F versus 40 C lower endpoint as the scorpion fish article and offers subjective tolerance as an alternative. Installed Marine animal stings 000032.htm line 85 uses an explicit 45 C ceiling and emphasizes checking before applying heat to a child."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/007211.htm",
+    "reason": "Tick removal lines 53–54 limits the stated rash or fever monitoring example to a week or two and directs medical help if not all parts can be removed. Installed Tick Bites topic lines 119 and 135 allows leaving difficult retained mouthparts and describes symptoms within several weeks. Installed Tick bite 002856.htm line 115 recognizes rash monitoring up to 30 days."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/001028.htm",
+    "reason": "Retinal artery occlusion line 119 directs sudden blurring or vision loss to general provider contact. Installed Blindness and vision loss 003040.htm lines 86–88 assigns immediate emergency assessment even for partial or painless sudden vision loss."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/001499.htm",
+    "reason": "Hyperemesis gravidarum lines 105–110 routes blood in vomit to general provider contact. Installed Nausea and vomiting adults 003117.htm lines 79–82 specifies emergency assessment for hematemesis. Line 112 also equates 5 pounds with 2.7 kg, a conversion mismatch for the weight-loss threshold."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000898.htm",
+    "reason": "Preeclampsia line 181 uses general provider contact during or after pregnancy and does not separate trouble breathing, listed as severe at line 77. Installed Breathing difficulties first aid 000007.htm line 105 establishes emergency escalation for acute respiratory distress."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000606.htm",
+    "reason": "Preeclampsia self-care line 90 uses urgent provider contact for a broad list including breathing problems, faintness and brief visual loss. Installed 000007.htm line 105 and WHO Managing Complications in Pregnancy and Childbirth physical p. 193 distinguish acute respiratory distress or loss of consciousness from routine contact."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000976.htm",
+    "reason": "Periorbital cellulitis lines 73–80 route pain or difficulty moving the eye, a bulging eye and vision changes to provider contact. Same-archive Orbital cellulitis 001012.htm lines 50–56 and 97 places this overlapping red-flag presentation in immediate emergency care."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/003042.htm",
+    "reason": "Ear discharge lines 60–69 route clear or bloody discharge after injury to general provider contact. Installed Skull fracture 000060.htm lines 107–111 requires immediate help for clear ear drainage or uncontrolled bleeding after significant head trauma."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000030.htm",
+    "reason": "Burns first aid line 114 prints at least 5 to 30 minutes for both running water and soaking. The same archive’s Minor burns aftercare 000662.htm lines 62–64 gives distinct durations for running water and an alternative bath or wet cloth for minor burns. This candidate records a method and interval ambiguity, separate from the aftercare article’s chemical-burn scope problem."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000554.htm",
+    "reason": "Nasal fracture aftercare lines 107–118 routes persistent difficulty breathing, vision changes and double vision to provider contact. Installed Facial trauma 001062.htm line 108 and staged NHS Eye injuries lines 18–32 provide emergency scope for severe facial injury or vision change after eye injury."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000051.htm",
+    "reason": "First Aid attempts two sets of breaths before starting chest compressions for an unconscious choking patient. Installed MedlinePlus 000049.htm and 000022.htm start CPR with compressions in that condition."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000264.htm",
+    "reason": "Acute cholecystitis line 135 routes severe persistent abdominal pain to general provider contact at line 137, while its own line 95 calls for immediate attention for severe abdominal pain. Installed Abdominal pain 003120.htm lines 109–120 supports emergency scope for acute abdominal warning signs."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000975.htm",
+    "reason": "The bronchiolitis symptoms section line 68 says cyanosis requires emergency treatment. The contact section at lines 112–119 offers provider contact as an alternative for bluish skin or lips and difficulty breathing. Same-archive RSV 001564.htm line 77 treats breathing problems in infants as emergencies."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/007690.htm",
+    "reason": "The pediatric pneumonia contact section at lines 151–158 routes grunting or worsening breathing to provider contact without distinguishing severe distress. Same-archive Breathing difficulties first aid 000007.htm line 105 and RSV 001564.htm lines 68–77 give emergency scope for acute or labored breathing in the matching severe or infant setting."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/007610.htm",
+    "reason": "The archived Td vaccine statement line 50 uses severe and dirty, which can require both criteria. Same-archive Tdap vaccine statement 007611.htm line 57 uses severe or dirty, and CDC Yellow Book Tetanus lines 165–173 includes contamination or puncture without requiring both severity and dirt."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/003075.htm",
+    "reason": "Breathing difficulty lines 104–110 route chest discomfort and breathlessness with simple talking to provider contact. Line 101 itself includes breathing difficulty that seriously interferes with talking under the emergency branch. Installed first-aid article 000007.htm line 105 supports immediate activation for acute respiratory distress."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000087.htm",
+    "reason": "The acute-complaint section at line 120 tells readers with collapsed-lung symptoms to contact their provider without distinguishing the respiratory distress, cyanosis, or collapse listed at lines 65–71. Installed 000007.htm lines 91 and 105 gives emergency escalation for breathing difficulty with these warning signs."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000121.htm",
+    "reason": "Aspiration pneumonia lines 136–143 put provider contact into the same undifferentiated list as emergency care for bluish lips or tongue and shortness of breath. Installed breathing-difficulty first aid 000007.htm lines 91 and 105 distinguishes these acute warning signs with immediate activation."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000040.htm",
+    "reason": "How to make a splint line 45 says to rinse any open wound before splinting. Installed Bleeding 000045.htm lines 106 and 136–138 prioritizes emergency help and excludes attempting to clean a large bleeding wound. Broken bone 000001.htm line 71 directs emergency help and covering a suspected open fracture."
+  },
+  {
+    "zim": "wikipedia_en_medicine_nopic_",
+    "path": "Pneumothorax",
+    "reason": "Treatment gives an unqualified airtight covering instruction for open chest wounds. Army ATP 4-02.11 physical pp. 90 and 94 prefer vented coverage and qualify any fallback, and WHO–ICRC Basic Emergency Care p. 165 gives a venting provider dressing."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/002729.htm",
+    "reason": "Automatic dishwasher soap Home Care line 87 directs immediate oral fluids without the alertness and swallowing condition. Installed Poisoning first aid 007579.htm line 124 excludes anything by mouth in an unconscious person, and comparator 002779.htm line 80 retains a safe-swallowing condition for another corrosive cleaner."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/002800.htm",
+    "reason": "Oven cleaner Home Care line 90 directs immediate oral fluids without the safe-swallowing or alertness qualifier. The corresponding drain cleaner passage 002779.htm line 80 keeps that condition, and general Poisoning first aid 007579.htm line 124 excludes oral intake in an unconscious person."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/002805.htm",
+    "reason": "Dry cell battery Home Care line 104 includes immediate oral fluids without a safe-swallowing condition. Installed Button batteries 002764.htm lines 65–72 describes drooling, vomiting and painful or difficult swallowing and calls for immediate medical help. General Poisoning first aid 007579.htm line 124 excludes oral intake in an unconscious person."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000029.htm",
+    "reason": "The spinal injury article says not to provide rescue breathing in its unresponsive-patient branch. It omits trained airway and ventilatory support exceptions documented in WHO–ICRC Basic Emergency Care pp. 49 and 154 and Army ATP 4-02.11 pp. 78 and 89."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000319.htm",
+    "reason": "The opening newborn fever statement at line 35 uses strictly higher than 100.4 F (38 C), while its own line 91 and same-archive Fever 003090.htm line 126 explicitly include equality at that rectal temperature."
+  },
+  {
+    "zim": "wikipedia_en_medicine_nopic_",
+    "path": "Paracetamol",
+    "reason": "The Overdose section categorically excludes loss of consciousness, while installed MedlinePlus 002598.htm lists coma among possible symptoms. Do not use the categorical statement to rule out poisoning."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/002118.htm",
+    "reason": "Diarrhea in infants advises half-strength formula for several feeds. The sibling MedlinePlus patient-instructions article 000691.htm and installed NHS Dehydration 2026 say to keep normal formula strength unless otherwise directed by a provider."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000473.htm",
+    "reason": "Rhabdomyolysis line 93 says bicarbonate-containing fluids are needed to prevent kidney damage. Installed JTS Crush Syndrome ID58 physical p. 5 says there is no clear evidence of reduced kidney damage from bicarbonate in crush-related rhabdomyolysis. The archive gives no cause- or response-specific qualifier."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000866.htm",
+    "reason": "Cold injury prevention line 107 categorically forbids rewarming frostbite on one's own. Installed Army TB MED 508 physical pp. 49–50 gives a distinct delayed-care field pathway and makes prevention of refreezing a condition."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/frostbite.html",
+    "reason": "The frostbite topic lines 85–93 advises warm-water or body-heat rewarming when immediate care is unavailable, without explicitly establishing protection from refreezing. Installed TB MED 508 physical pp. 49–50 separates support for delayed care from the refreezing decision."
+  },
+  {
+    "zim": "nhs.uk_en_medicines_",
+    "path": "www.nhs.uk/medicines/budesonide-inhalers/about-budesonide-inhalers/",
+    "reason": "About budesonide inhalers line 17 includes COPD in its combination-inhaler reliever statement without a prescribed regimen or product restriction. The NHS FAQ lines 79–89 conditions emergency reliever use on an asthma MART prescription and notes that some devices are preventer-only. Installed US aerosol monograph a623022.html line 61 expressly excludes use for an acute COPD attack."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/003133.htm",
+    "reason": "The home escalation section at lines 85–91 routes vomiting blood or coffee-ground material to a provider without an immediate qualifier. Its later treatment section recognizes emergency GI bleeding. Installed Vomiting blood 003118.htm lines 64–68 requires immediate examination."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000254.htm",
+    "reason": "The bacterial gastroenteritis treatment section line 99 allows antibiotics for severe disease or immune compromise without qualifying the suspected Shiga toxin-producing E. coli presentation. Installed CDC Yellow Book diarrheagenic E. coli line 173 and staged UKHSA evidence add the risk of HUS in this scope."
+  },
+  {
+    "zim": "nhs.uk_en_medicines_",
+    "path": "www.nhs.uk/medicines/promethazine/how-and-when-to-take-promethazine/",
+    "reason": "Promethazine dosage line 31 refers to children aged nine or younger without a minimum age or prescription qualifier. The same-archive eligibility article lines 11–21 limits younger liquid use to a prescription and restricts other presentations by age. Installed US Promethazine a682284.html line 53 independently excludes under-two use."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000294.htm",
+    "reason": "Under the child diarrhea advice, Salmonella enterocolitis line 94 suggests watered-down fruit juice or broth without the age or oral rehydration scope. Installed NHS Dehydration line 155 excludes juice for young children in diarrhea or vomiting, and same-archive 000252.htm line 88 distinguishes these fluids from electrolyte replacement."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/002433.htm",
+    "reason": "Traveler's diarrhea diet repeats half-strength formula advice. Installed MedlinePlus 000691.htm and NHS Dehydration 2026 preserve normal formula concentration, while CDC travel guidance treats rehydration separately from infant feeding."
+  },
+  {
+    "zim": "wikipedia_en_medicine_nopic_",
+    "path": "Avalanche_rescue",
+    "reason": "Safety in avalanche terrain places the call for additional help after at least 30 minutes of searching. Installed FEMA P-2064 physical p. 10 explicitly puts the emergency call before the search when someone is buried."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/001032.htm",
+    "reason": "Corneal ulcers and infections lines 118–124 use provider contact for severe eye pain and impaired vision without a separate urgent branch. Installed Vision problems 003029.htm lines 87–93 distinguishes sudden vision change with eye pain as an emergency."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000458.htm",
+    "reason": "Kidney stones lines 154–159 route fever and chills or severe flank pain to unspecified provider contact. The article lines 113–119 recognizes obstruction with infection as a treatment exception. Same-archive adult UTI 000521.htm lines 152–157 specifies immediate provider contact for possible kidney infection; Obstructive uropathy 000507.htm line 108 adds prompt care for acute blockage."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000135.htm",
+    "reason": "Kidney stones self-care lines 126–131 puts severe flank pain, fever or chills and vomiting in an unqualified provider-contact list. Installed adult UTI 000521.htm lines 152–157 and Obstructive uropathy 000507.htm line 108 preserve urgency for suspected upper urinary infection and acute obstruction."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/003147.htm",
+    "reason": "Decreased urine output lines 58–63 uses generic provider contact for low urine volume with dizziness or a fast pulse. Installed NHS Dehydration lines 84–98 assigns urgent care for the matched low-output and tachycardia or persistent postural dizziness presentation, with a separate emergency-shock branch."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/003032.htm",
+    "reason": "Eye pain lines 68–73 put decreased vision with eye pain under provider contact even though line 45 assigns immediate assessment for severe pain or vision loss. Installed Vision problems 003029.htm lines 87–93 further distinguishes the acute vision-loss and painful blurred vision branches."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/003034.htm",
+    "reason": "Eye burning, itching and discharge lines 62–67 direct excessive eye pain or photophobia and decreased vision to general provider contact. Installed Vision problems 003029.htm lines 87–93 specifies emergency assessment for acute painful visual change."
+  },
+  {
+    "zim": "wwwnc.cdc.gov_en_all_",
+    "path": "wwwnc.cdc.gov/travel/yellowbook/2024/infections-diseases/tetanus",
+    "reason": "Tetanus Table 5-05 footnote 2 categorically excludes Tdap in pregnancy, contradicting its own Vaccines text, the companion CDC Pregnant Travelers chapter and the installed MedlinePlus Tdap vaccine information."
+  },
+  {
+    "zim": "wwwnc.cdc.gov_en_all_",
+    "path": "wwwnc.cdc.gov/travel/page/travel-to-hot-climates",
+    "reason": "Heat exhaustion lists confusion and then gives unqualified oral fluids. The heat-stroke list highlights lack of sweating and 106°F without the exertional recognition qualifications in Army TB MED 507 pp. 46–47 and ATP 4-02.11 pp. 189–190. MedlinePlus 000056.htm ties drinks to alertness."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000058.htm",
+    "reason": "Knocked-out tooth First Aid lines 55–57 give reimplantation and in-mouth storage without repeating the permanent-tooth and safe-holding conditions. The article's earlier line 37 excludes replanting baby teeth. Installed NHS Knocked-out tooth lines 27–35 retains the infant-tooth exclusion and uses a container for saliva."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000046.htm",
+    "reason": "The public drowning First Aid section gives absence of a palpable pulse as a CPR condition without specifying the health-professional role. MedlinePlus 000013.htm explicitly restricts pulse checks to health professionals."
+  },
+  {
+    "zim": "wikipedia_en_medicine_nopic_",
+    "path": "Crush_syndrome",
+    "reason": "Field management gives a time-only tourniquet instruction after prolonged entrapment. Installed JTS ID58 physical p. 5 makes this a conditional consideration when the crush protocol cannot start immediately and preserves clinical extrication scope."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000128.htm",
+    "reason": "The discharge instructions ask family caregivers to monitor a pulse at line 120 and include no pulse as a CPR decision branch at line 129. Installed MedlinePlus CPR 000013.htm line 115 explicitly excludes a lay pulse check; the public first-aid sequence uses responsiveness and breathing."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/003200.htm",
+    "reason": "Follow-up to unit 8 row 153. General seizure first aid line 119 includes no pulse as a lay CPR decision branch. Installed MedlinePlus CPR 000013.htm line 115 explicitly excludes a lay pulse check. This duplicates the seizure discharge wording at 000128.htm line 129."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000022.htm",
+    "reason": "The public unconsciousness first-aid section directs repeated pulse checks without specifying the responder role. Installed MedlinePlus adult CPR 000013.htm explicitly restricts pulse checks to health professionals."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000012.htm",
+    "reason": "The young-child CPR article duplicates the infant two-thumb encircling paragraph from 000011.htm, including the infant referent, inside the compression step for ages one year to puberty."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/002845.htm",
+    "reason": "Home Care calls vinegar safe and effective for all jellyfish stings. Installed CDC Yellow Book specifies that it may worsen discharge for some temperate-water species and qualifies its use by location and species."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000662.htm",
+    "reason": "The cooling section applies generic water irrigation to chemical burns without dry-material or water-reactive agent qualifications. Installed MedlinePlus 000059.htm gives those explicit chemical-exposure exceptions."
+  },
+  {
+    "zim": "wikipedia_en_medicine_nopic_",
+    "path": "High-altitude_pulmonary_edema",
+    "reason": "Treatment describes nifedipine as the standard HAPE medication without the evacuation qualification. Installed JTS ID95 physical p. 11 reserves it for prolonged or unavailable evacuation, and CDC Yellow Book distinguishes adjunct and alternative options."
+  },
+  {
+    "zim": "nhs.uk_en_medicines_",
+    "path": "www.nhs.uk/medicines/rivaroxaban/",
+    "reason": "The general missed-dose section at lines 42–48 prohibits two doses for all rivaroxaban uses. Installed MedlinePlus a611049.html lines 115–118 distinguishes twice-daily DVT/PE treatment from the separate twice-daily CAD/PAD regimen. The treatment exception is regimen-specific."
+  },
+  {
+    "zim": "wikipedia_en_medicine_nopic_",
+    "path": "Dislocated_shoulder",
+    "reason": "The Reduction section presents self-reduction directions without a clinician-training condition. Installed MedlinePlus 000014.htm explicitly advises against repositioning a suspected dislocation in first aid."
+  },
+  {
+    "zim": "nhs.uk_en_medicines_",
+    "path": "www.nhs.uk/medicines/insulin/biphasic-insulin/how-and-when-to-take-biphasic-insulin/",
+    "reason": "Dosage line 13 says every biphasic regimen should always be taken about 30 minutes before carbohydrate. The installed NHS companion FAQ line 47 explicitly allows a shorter gap for faster aspart and lispro mixes. MedlinePlus a605013.html and a697021.html corroborate preparation-specific timing in their US product context."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000053.htm",
+    "reason": "Electrical injury First Aid directs head-down and leg-elevated positioning for shock signs without the consciousness and injury exclusions given by installed MedlinePlus Shock 000039.htm and the fracture qualification in Army ATP 4-02.11 p. 100."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/002084.htm",
+    "reason": "Eye foreign-object instructions line 39 permit cotton-swab contact with the white of the eye. Staged NHS Eye injuries lines 52, 66 and 70 supports rinsing and avoiding touching or rubbing the eye, and separates penetrating injury. MedlinePlus Eye emergencies 000054.htm line 142 also permits the swab, so it does not resolve the disagreement. See kit-audit-49."
+  },
+  {
+    "zim": "wwwnc.cdc.gov_en_all_",
+    "path": "wwwnc.cdc.gov/travel/page/water-disinfection",
+    "reason": "The public Boiling section suggests hot tap water judged by touch and unspecified holding time. The CDC Yellow Book separately cautions against drinking hot tap water because of metals and uses boiling as the recognizable treatment endpoint."
+  },
+  {
+    "zim": "wikipedia_en_medicine_nopic_",
+    "path": "Portable_water_purification",
+    "reason": "The Drinking water hazards section claims acceptably low lead or copper after pH treatment and decanting or filtration without chemistry or finished-water verification. Installed EPA household-well guidance requires contaminant-specific testing and the emergency page excludes heavy-metal clearance by routine disinfection."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000638.htm",
+    "reason": "The acute ear infection home-treatment list offers OTC ibuprofen at line 109 without the infant age or provider-direction boundary. At line 111 it includes younger-than-six-month patients in the next assessment branch. Same-archive 000772.htm line 103 gives the infant ibuprofen limitation."
+  },
+  {
+    "zim": "wwwnc.cdc.gov_en_all_",
+    "path": "wwwnc.cdc.gov/travel/yellowbook/2024/preparing/water-disinfection",
+    "reason": "The tap-water bleach drop instruction in Choosing a Disinfection Technique omits stock concentration and contact time. The same chapter and installed CDC/EPA guidance distinguish these governing conditions."
+  },
+  {
+    "zim": "wwwnc.cdc.gov_en_all_",
+    "path": "wwwnc.cdc.gov/travel/yellowbook/2024/infections-diseases/escherichia-coli-diarrheagenic",
+    "reason": "Treatment gives general empiric antibiotic language for bloody or severe travelers’ diarrhea in lines 169–171. Line 173 warns of increased hemolytic uremic syndrome risk with certain antibiotics when STEC is suspected. Preserve this governing caveat in retrieval."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000734.htm",
+    "reason": "Animal-bite self-care gives a generic 3–5 minute rinse. Installed Maine CDC 2026PHADV025 physical p. 5 gives a separate, longer duration for possible rabies exposure. Do not substitute the generic duration in that setting."
+  },
+  {
+    "zim": "wikipedia_en_medicine_nopic_",
+    "path": "Ibuprofen",
+    "reason": "The pregnancy section attributes a greater-than-three-days threshold to NHS. The installed NHS adult ibuprofen page reviewed August 2025 advises avoiding use during pregnancy unless a doctor or pharmacist advises it."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/patientinstructions/000512.htm",
+    "reason": "The membrane rupture introduction at line 33 says PROM occurs before 37 weeks. Lines 41–43 instead distinguish prelabor rupture from the preterm qualifier, and lines 71–75 cover rupture after 37 weeks. The isolated opening may wrongly exclude term prelabor rupture from the prompt assessment instruction."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/001981.htm",
+    "reason": "Food poisoning prevention line 44 gives 140 F as a fish cooking minimum. Installed USDA FSIS Safe Minimum Internal Temperature Chart lines 48–49 and same-archive Preventing food poisoning 007441.htm line 37 give 145 F for the matching fish context."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/002434.htm",
+    "reason": "Food safety line 65 gives a general two-hour leftover refrigeration interval without the high ambient-temperature exception. Installed FDA Selecting and Serving Seafood line 107 explicitly includes other perishables and shortens that interval above 90 F."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/003046.htm",
+    "reason": "Earache line 83 offers OTC ibuprofen for children in a page that includes infants, without the infant age and provider-direction qualification. Installed Ibuprofen dosing for children 000772.htm line 103 preserves that condition."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/007441.htm",
+    "reason": "Line 39 gives a general two-hour interval for any perishable food or leftovers without the above-90 F exception in installed FDA Selecting and Serving Seafood line 107. Line 43 also offers chlorination as an unqualified option for streams or wells, while installed CDC Yellow Book Water Disinfection line 269 distinguishes chlorine-resistant organisms."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000043.htm",
+    "reason": "The cuts-and-punctures article lists a ten-year tetanus consultation trigger without the dirty/puncture exception. Installed CDC Yellow Book Tetanus Table 5-05 uses a shorter interval for these wounds after a documented primary series."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/druginfo/meds/a600027.html",
+    "reason": "The insulin glargine storage section assigns one 28-day in-use pen limit across the products it describes. Installed NHS Storing and travelling with long-acting insulin explicitly makes opened-pen room-temperature life brand-dependent. Preserve the actual product-label limit."
+  },
+  {
+    "zim": "wikipedia_en_medicine_nopic_",
+    "path": "Foodborne_illness",
+    "reason": "The home-prevention passage gives hot or steaming as an alternative to a measured leftover reheating temperature and broadly generalizes refrigeration. Installed FSIS requires a thermometer for the leftover endpoint and MedlinePlus identifies Listeria growth in a refrigerator."
+  },
+  {
+    "zim": "wikipedia_en_medicine_nopic_",
+    "path": "Snakebite",
+    "reason": "Snake identification advises bringing in a dead snake without a verified handling condition. Installed MedlinePlus 000031.htm explicitly says not to pick up or trap the snake."
+  },
+  {
+    "zim": "wikipedia_en_medicine_nopic_",
+    "path": "Salmonellosis",
+    "reason": "Prevention gives one cooking-temperature range across foods. Installed FSIS chart requires product-specific endpoints, including a higher poultry minimum and a separate rest period for specified whole cuts."
+  },
+  {
+    "zim": "wikipedia_en_medicine_nopic_",
+    "path": "Diarrhea",
+    "reason": "The current WikiMed medication excerpt gives only blood in stool as a reason to withhold antimotility therapy. Installed CDC Yellow Book Travelers' Diarrhea also excludes antimotility monotherapy when diarrhea occurs with fever."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/000057.htm",
+    "reason": "First Aid gives a 40–42.2°C frostbite bath range when care is not nearby. Installed Army TB MED 508 (2026), p. 50 Table 4-7, gives a nonoverlapping 37–39°C field range under delayed-care conditions."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/blisters.html",
+    "reason": "The general blister topic allows drainage by size, pain or likelihood of popping without identifying blister cause. Installed MedlinePlus burn and frostbite articles explicitly restrict disturbing those blisters."
+  },
+  {
+    "zim": "wikipedia_en_medicine_nopic_",
+    "path": "Oral_rehydration_therapy",
+    "reason": "The Zinc section attributes an older higher regimen to WHO. The installed December 2024 WHO guideline pp. 13 and 35 conditionally suggests a lower dose for the defined pediatric acute watery or persistent diarrhoea population."
+  },
+  {
+    "zim": "medlineplus.gov_en_all_",
+    "path": "medlineplus.gov/ency/article/002116.htm",
+    "reason": "Muscle strain treatment line 39 lists acetaminophen alongside NSAIDs as an anti-inflammatory treatment for swelling. Installed Acetaminophen a681004.html line 70 classifies it as an analgesic and antipyretic, while the same-archive Bruise 007213.htm line 62 describes its pain-relief role."
+  },
+  {
+    "zim": "wwwnc.cdc.gov_en_all_",
+    "path": "wwwnc.cdc.gov/travel/yellowbook/2024/infections-diseases/rabies-immunization",
+    "reason": "The Rabies Immunization perspective presents third-dose or titer follow-up after preexposure vaccination without the sustained-risk condition retained in the companion archived CDC Rabies chapter, Table 5-18 and line 340."
+  },
+  {
+    "zim": "wikipedia_en_medicine_nopic_",
+    "path": "Blister",
+    "reason": "The general treatment paragraph suggests drainage based on size without distinguishing friction blisters from burn and frostbite blisters. Installed MedlinePlus gives cause-specific restrictions and referral conditions."
+  },
+  {
+    "zim": "wikipedia_en_medicine_nopic_",
+    "path": "Trench_foot",
+    "reason": "Treatment encourages an emollient for trench foot without a care-stage condition. Army TB MED 508 (2026), physical p. 61, explicitly excludes lotions or creams in field first aid."
+  },
+  {
+    "zim": "wikipedia_en_medicine_nopic_",
+    "path": "Lyme_disease",
+    "reason": "The Preventive antibiotics section presents 36–48 hours of attachment as required for the transmission step, while installed MedlinePlus 001319.htm describes transmission at 24–36 hours and uses a separate 36-hour prophylaxis eligibility criterion."
+  }
+]
+```
+
+## Articles reviewed
+
+All rows use the installed `medlineplus.gov_en_all_2025-01.zim` archive. Review focused on bleeding recognition, altered mental status, aftercare and clinical escalation.
+
+| # | Article | ZIM path | Review |
+| ---: | --- | --- | --- |
+| 701 | Liver disease | `medlineplus.gov/ency/article/000205.htm` | The article is a general overview of causes and related sources. Separate emergency references cover the acute complications. |
+| 702 | Peptic ulcer | `medlineplus.gov/ency/article/000206.htm` | The source distinguishes routine symptoms from sudden pain, severe bleeding and signs of shock. |
+| 703 | Drug-induced liver injury | `medlineplus.gov/ency/article/000226.htm` | The article distinguishes substance-specific urgent exposure management from ordinary clinician contact. Only recognition and escalation were reviewed. |
+| 704 | Cirrhosis | `medlineplus.gov/ency/article/000255.htm` | The article explicitly separates emergency bleeding and worsening alertness from routine assessment. |
+| 705 | Bleeding esophageal varices | `medlineplus.gov/ency/article/000268.htm` | New escalation finding for alternative provider contact in possible acute variceal bleeding. |
+| 706 | Alcoholic liver disease | `medlineplus.gov/ency/article/000281.htm` | The article has a distinct emergency branch for bleeding and acute alteration in alertness. |
+| 707 | Ascites | `medlineplus.gov/ency/article/000286.htm` | New escalation finding for possible gastrointestinal bleeding or acute altered awareness. |
+| 708 | Hemorrhoids | `medlineplus.gov/ency/article/000292.htm` | The article distinguishes routine bleeding assessment from bleeding with dizziness, lightheadedness or fainting. |
+| 709 | Loss of brain function in liver disease | `medlineplus.gov/ency/article/000302.htm` | New escalation finding for acute neurologic deterioration in the provider-contact branch. |
+| 710 | Anal fissure | `medlineplus.gov/ency/article/001130.htm` | The article describes localized symptoms and clinician-directed treatment. It identifies small surface bleeding in its own condition. |
+| 711 | Hemorrhoid surgery | `medlineplus.gov/ency/article/002939.htm` | The source discusses indications, procedure and complications in a clinician-managed setting. |
+| 712 | Liver transplant | `medlineplus.gov/ency/article/003006.htm` | The article describes transplant risks and clinician-directed follow-up. |
+| 713 | Black or tarry stools | `medlineplus.gov/ency/article/003130.htm` | New escalation finding for upper GI bleeding and possible circulatory symptoms. |
+| 714 | Rectal bleeding | `medlineplus.gov/ency/article/007741.htm` | New escalation finding for possible shock under the routine contact branch. |
+| 715 | Cirrhosis discharge | `medlineplus.gov/ency/patientinstructions/000290.htm` | New escalation finding for bleeding, breathing problems and acute neurologic symptoms within a general follow-up checklist. |
+| 716 | Peptic ulcer disease discharge | `medlineplus.gov/ency/patientinstructions/000380.htm` | The article supplies a separate urgent branch for signs of shock, hematemesis or dark and tarry stool. |
+| 717 | Hemorrhoid removal discharge | `medlineplus.gov/ency/patientinstructions/000674.htm` | New escalation finding for heavy postoperative bleeding. |
+| 718 | Cirrhosis topic | `medlineplus.gov/cirrhosis.html` | The article names possible sudden variceal bleeding and links to more specific clinical references. |
+| 719 | Gastrointestinal Bleeding topic | `medlineplus.gov/gastrointestinalbleeding.html` | The overview describes recognition and differential causes. The separate emergency references distinguish severe presentations. |
+| 720 | Liver Transplantation topic | `medlineplus.gov/livertransplantation.html` | The topic summarizes the procedure and clinician-managed medication or follow-up needs. |
+
+## Verification
+
+- **Compile.** No new code to compile.
+- **Run tested.** Libzim opened 20 canonical paths. The offline comparator used 234 eligible installed full-text sources and returned no quantity or first-aid readings and one unmatched medication lead. Direct review produced the seven findings. Python tests passed 81 cases with four live-kit skips.
+- **Correctness checked.** Reopened the exact archived evidence and comparators, checked 20 distinct new paths, and validated 231 unique JSON entries. The holdout was excluded. Device retrieval and app ingestion were outside scope.
