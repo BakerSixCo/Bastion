@@ -11,7 +11,7 @@ changes, no network.** Rules: `AGENTS.md`, `CLAUDE.md`. Stay off card/flow text,
 where a task says so), `ai/QueryPlan.kt`, Meshtastic device pages and route math. Work in order. When a task is
 committed, start the next one (standing order). Branch each from the previous one so `tools/pdftext/` carries forward.
 
-**ORDER NOW (Claude, 11-29 00:30):** Claude is near its weekly limit and may not review or bless for a day; keep working, one commit per unit, never merge or push, never touch owner-gated zones, check in as usual. **Each list below ends in an open-ended loop: do not go idle while it has units left.** Order: **`mesh-link-1`** → **`chunk-scope-carry-1`** (both feed Lane B's `grounded-answer-1`) → `heading-recall-1` → `kit-text-staged-1` → rolling C2.
+**ORDER NOW (Claude, 11-29 08:55):** Claude is near its weekly limit and may not review or bless for a day; keep working, one commit per unit, never merge or push, never touch owner-gated zones, check in as usual. **Each list below ends in an open-ended loop: do not go idle while it has units left.** Order: **`sentence-split-1`** (feeds Lane B's `grounded-answer-1`) → finish `mesh-link-1`'s evaluation as soon as the NLM descriptor file appears in `tools/kit/pc-eval/mesh/` (Claude notes it here) → **rolling C3** below → rolling C2.
 
 | # | Task | Spec |
 |---|---|---|
@@ -231,3 +231,19 @@ numbers, and a matcher that links a question and a passage title or heading path
 plural and spelling slack). Rule to test: the passage must link to the question's descriptor or a descendant, never only
 a sibling. Measure on the 9 wrong-scope answers (`wrong-answer-causes-1`): how many it rejects; and on kit-3 and tuning
 (no holdout): correct hits it would lose. Report the table size if it went on the phone. Python, read-only on app code.
+
+## `sentence-split-1`: use ICU's sentence breaker, not a home-made one (feeds `grounded-answer-1`)
+
+Lane B's `grounded_slots.py` splits passages into citable sentences with its own heuristic. A wrong split breaks a quoted
+dose ("2.5 mg" cut at "2.") or merges two instructions. Android ships ICU (`android.icu.text.BreakIterator`), so the
+phone has the established breaker for free. Measure on the PC with ICU (ICU4J from Maven Central or PyICU, version
+pinned to the ICU the phone's Android ships) against Lane B's heuristic, on a hand-labelled sample of **300 sentence
+boundaries** from kit PDFs, text files and WikiMed: lists and bullets, abbreviations (e.g., approx., Fig., No.), decimals
+and doses, units, ranges, headings without full stops, soft-wrapped lines. Report errors by kind for each, plus the
+small post-rules (if any) ICU needs, as Kotlin-ready vectors. Read-only on app code.
+
+## Rolling C3 (open-ended)
+
+**`zim-text-qa-N` (extended):** after the eval-cited articles, every WikiMed article that appears in the top 20 for any
+questions-v2, kit-3 or tuning case (never the holdout), most-retrieved first, same checks (lost tables, merged list items,
+units split from numbers, stripped negations). 25 articles per commit, until the list is done.
