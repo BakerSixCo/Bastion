@@ -35,7 +35,8 @@ and everything is critical in an emergency.
 - `quotes`: every claim in `answer`/`warnings` must rest on a quote. `doc` is a file in
   `tools/kit/docs/`; `text` must appear in it **word for word** (spacing and quote marks aside).
 - `status`: `draft` → `reviewed` (a second model checked it against the quotes) → `approved`
-  (the owner signed it off). **Only `approved` cards reach the phone.**
+  (the measured card approval pipeline signed it off, `tools/knowledge/pipeline/`, CLAUDE.md "Card and flow
+  approval pipeline"; the owner does not approve cards one by one). **Only `approved` cards reach the phone.**
 
 ## Find passages locally (no AI tokens)
 

@@ -290,15 +290,18 @@ Do not use `gradlew connectedDebugAndroidTest` on an emulator that holds a set-u
   are written to `assets/knowledge/flows.json`. The phone re-validates and rejects invalid flows.
 - Flows are life-safety content: drafted, then put through a **hostile** adversarial review by a different
   model than the drafter — the reviewer assumes the flow is wrong and dangerous and tries to kill it (a wrong
-  value, a dangerous step, a missing safety step), fail-closed — then approved by the owner, like cards.
+  value, a dangerous step, a missing safety step), fail-closed — then approved through the card approval pipeline
+  below, like cards.
 - **Card and flow approval pipeline (owner 2026-11-29).** Approval may come from the measured pipeline
   (`tools/knowledge/pipeline/`) instead of the owner card by card, **only once its planted-error test catches 100%**
   of seeded defects (wrong number, dropped qualifier, outdated step, unsafe-in-the-field step, wrong population…).
   Gates, all fail-closed, any flag sends the card back to draft: `build.pl` quote/number check; evidence against the
   newest kit source (no mismatch or stale point); hostile review by **two model families, neither the drafter's**; the
   fact-checker model on every line against its quote. A pipeline approval records `approved_by: "pipeline vN"` and its
-  gate results; the owner gets a digest, keeps a veto and spot-checks 1 in 5. Until the test reaches 100%, the owner
-  approves (the review page's "Approve all ready" covers the cards every gate passed).
+  gate results. **The owner does not approve cards one by one** (owner 2026-11-29: "I will never approve anything; it
+  must go through our process"): until the planted-error test reaches 100%, **no card ships**. The owner gets a digest
+  of pipeline approvals and may veto any. Hostile reviewer G3 is a strong frontier model of a non-GPT family (Claude);
+  G4 is a local non-GPT model (Qwen2.5-14B on the GPU).
   Never hand-write protocol text in code. (`tools/gpu/gpu_screen.py` runs a first-pass hostile review on the
   GPU with a strong 14B — Qwen2.5-14B-Instruct, a different family from the E4B drafter; it surfaces the gap
   list but is only a review aid, never the shipping gate, which stays a strong model plus owner approval.)

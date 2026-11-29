@@ -345,7 +345,8 @@ model families, neither the drafter's** (the drafter is GPT, so not GPT); (G5) t
 warning line against its quotes. Card text stays owner-gated: drafts only, never `approved` by hand.
 
 G3: Qwen2.5-14B-Instruct with `tools/gpu/gpu_screen.py`'s hostile prompt (assume the card is wrong and dangerous; find the
-wrong value, the dangerous step, the missing safety step; fail closed). G4: a second non-GPT family. Pick it by the
+wrong value, the dangerous step, the missing safety step; fail closed). G4 (changed, Claude 14:55): **G3 is Claude** (a strong non-GPT frontier model, run by Claude/Fable),
+so you run only **Qwen2.5-14B as G4**. Ignore the rest of this sentence: a second non-GPT family. Pick it by the
 planted-error test from local models you have or can name (Gemma, Phi, Mistral, Llama families); models come through
 Claude, so list exactly what you need (repo, commit, file, size). Run both over every card and every mutant, write the
 results files in `tools/knowledge/pipeline/results/G3/` and `G4/` in Lane D's format, and report each reviewer's catch
