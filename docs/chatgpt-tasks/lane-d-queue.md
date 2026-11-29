@@ -118,6 +118,9 @@ the list into `historic-bundles.json` entries.
 ## `staged-kit-audit-1`: audit the batches Lane E has staged (before Claude accepts them)
 
 Lane E staged `kit-8` … `kit-12` in `C:/Users/owner/StudioProjects/Bastion-chatgpt5/tools/kit/incoming/2026-11-28/`
-(read-only for you). Run the safety-values, dosing and first-aid comparators on each staged file against the current kit,
+(read-only for you), **and Claude's helper batches** in the main checkout:
+`C:/Users/owner/StudioProjects/Bastion/tools/kit/incoming/2026-11-28/kit-8-claude/` (Army TC 3-22.9 rifle; the pistol TC is
+held for a garbled text layer), `kit-9-claude/` (27 AFWA trapping BMP and USDA APHIS files) and `kit-10-claude/` (when it
+lands). Run the safety-values, dosing and first-aid comparators on each staged file against the current kit,
 report contradictions and anything outside the owner's boundaries (firearms beyond handling/maintenance/marksmanship/law;
 biological beyond defensive/medical). Claude reads this before accepting the files.
