@@ -57,9 +57,10 @@
     "file": "Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf",
     "pages": [
       39,
+      57,
       59
     ],
-    "reason": "The drink-volume supply estimate can be extracted above the routine Army heat intake ceiling, and the iodine statement generalizes disinfection to any type of water despite CDC limitations."
+    "reason": "The drink-volume supply estimate can be extracted above the routine Army heat intake ceiling, and the iodine statement generalizes disinfection to any type of water despite CDC limitations. Physical p. 57 also repeats the printed stock concentration mismatch in TC 4-02.3."
   },
   {
     "file": "Army-FM-7-22-Holistic-Health-and-Fitness-2020.pdf",
@@ -88,5 +89,32 @@
       56
     ],
     "reason": "The reverse-osmosis glossary claims potable output from any water source, while the installed Army field-water guide recognizes industrial contaminant limitations and source selection."
+  },
+  {
+    "file": "Army-TC-4-02.3-Field-Hygiene-and-Sanitation-2015.pdf",
+    "pages": [
+      34,
+      35
+    ],
+    "reason": "The listed mass, available chlorine and volume yield a stock concentration about 31% above the printed value. The adjacent dose table omits the separate concentrate definition found in the newer Army table, creating a large cross-reference risk."
+  },
+  {
+    "file": "army-tm-3-34-46-electrical-systems.pdf",
+    "pages": [
+      127,
+      130,
+      148
+    ],
+    "reason": "Enclosed generator operation belongs to engineered military installation and maintenance contexts. Retrieval as household portable-generator advice conflicts with the installed CPSC indoor prohibition."
+  },
+  {
+    "file": "Army-TC-21-3-Cold-Weather-Operations-Survival-2025.pdf",
+    "pages": [
+      30,
+      60,
+      61,
+      62
+    ],
+    "reason": "Paired temperature labels disagree. The hypothermia boundary and thermometer wording differ from Army TB MED 508, while oral intake and deep frostbite passages omit material alertness and delayed-care/no-refreezing conditions."
   }
 ]
