@@ -208,6 +208,8 @@ Skills* 1987 (post-disaster ZIM); current ATP 4-02.11 2026 says never remove exc
 incomplete beside ATP 4-02.11 2026 (fallback ranking handles it); the USDA coyote guide's zoonosis list mixes pet-only
 parvovirus with rabies; the pistol TC's text layer is confirmed unusable (held).
 
+**Answer pipeline, 11-29 10:25:** quote-first extractive answers (X) displayed **71/155** on the PC vs today's 51, and 0/61 traps; correctness pending Lane D's blind review (`answer-review-2`). Strict scope filtering dropped (51 → 5 displays; MeSH missed 6 of 9 wrong-scope cases): ranking signal only. ICU structured splitter adopted (29/300 errors). Checker test moved to Lane C (`checker-eval-1`).
+
 **Owner 11-29 09:10: when Ask won't answer, it says so and points to the right sources.** "Not answered" (it could be wrong) + verified cards + up to 3 sources with the matching sentence and Open; "Not in your library" when nothing relevant. Lane B `read-these-rank-1` (rule, measured: absent cases must show no sources), Lane A `read-these-1` (display only; the answer path is untouched).
 
 **Validation sources (owner 11-29 08:55), every lane:** you may download sources of truth from reputable places (government and public-health agencies, standards bodies, official publishers) to validate work on the PC **without asking**: put them git-ignored under `tools/kit/pc-eval/<name>/` with URL, date, size and SHA256 recorded beside the file and in your report. Not models or software (ask Claude), nothing for the app or phone, and the kit keeps its own rules.

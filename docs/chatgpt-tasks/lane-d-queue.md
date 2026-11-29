@@ -11,7 +11,7 @@ card and flow text and on the kit and manifest.** You write evidence, never word
 the owner decides. Work in order. When a task is committed, start the next one (standing order). Branch each from the
 previous one so `tools/safety-audit/` carries forward.
 
-**ORDER NOW (Claude, 11-29 00:30):** Claude is near its weekly limit and may not review or bless for a day; keep working, one commit per unit, never merge or push, never touch owner-gated zones, check in as usual. **Each list below ends in an open-ended loop: do not go idle while it has units left.** Order: finish `kit-audit-10` → **`claim-labels-1`** (gold set for Lane B's `grounded-answer-1`) → `safety-sweep-all` (resume at document 31 of 301) → `cards-evidence-1` → `kit-audit-N` for each new Lane E batch → rolling D2.
+**ORDER NOW (Claude, 11-29 10:25):** Claude is near its weekly limit and may not review or bless for a day; keep working, one commit per unit, never merge or push, never touch owner-gated zones, check in as usual. **Each list below ends in an open-ended loop: do not go idle while it has units left.** Order: finish the unit you are on → **`answer-review-2`** (critical path) → `claim-labels-2` → resume `zim-safety-sweep-N` → `kit-audit-N` for each new Lane E batch → rolling D2.
 
 | # | Task | Spec |
 |---|---|---|
@@ -200,3 +200,17 @@ atomic claims (*FActScore* convention: one fact per claim) and label each agains
 (needs two sources). One JSON file, `claim-labels-1.json`: answer id, claim, cited passage text, label, a one-line note.
 Label blind to the earlier answer verdicts, then compare. Lane B scores its checkers on this; later, label Lane B's stage-2
 outputs the same way (`claim-labels-N`).
+
+## `answer-review-2`: blind review of the new answer pipeline (critical path)
+
+Lane B's `grounded-answer-1` stage 2 (branch `chatgpt/grounded-answer-1`, `grounded-answer-1-report.md`) produced a
+**166-display blind packet**, `grounded-answer-1-stage2-review-full.json` (SHA-256 `016c7597…`, in Lane B's scratch as
+the report says; the key file is separate, do not open it until your grades are frozen). The quote-first extractive arm
+shows **71 of 155** answers where today's path shows 51, and 0 of 61 traps. Whether it is better depends on your grades.
+Grade every display with the `answer-rubric-1` rubric (supported / weak / wrong, with the reason), freeze, then unblind
+and report per arm: shown, supported, weak, **wrong**. Wrong answers are the number the owner's release gate depends on.
+
+## `claim-labels-2`: claim labels for the new displays
+
+Then split the extractive (X) arm's displays into claims and label them as in `claim-labels-1`, so Lane C can score the
+purpose-built checkers on the new format.

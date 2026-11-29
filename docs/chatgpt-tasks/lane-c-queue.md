@@ -11,7 +11,7 @@ changes, no network.** Rules: `AGENTS.md`, `CLAUDE.md`. Stay off card/flow text,
 where a task says so), `ai/QueryPlan.kt`, Meshtastic device pages and route math. Work in order. When a task is
 committed, start the next one (standing order). Branch each from the previous one so `tools/pdftext/` carries forward.
 
-**ORDER NOW (Claude, 11-29 08:55):** Claude is near its weekly limit and may not review or bless for a day; keep working, one commit per unit, never merge or push, never touch owner-gated zones, check in as usual. **Each list below ends in an open-ended loop: do not go idle while it has units left.** Order: **finish `mesh-link-1`'s evaluation: the NLM file is there** (Claude 08:55): `C:/Users/ccie5/StudioProjects/Bastion/tools/kit/pc-eval/mesh/desc2026.gz` (MeSH 2026, 16,812,612 bytes, 31,110 descriptors, SHA256 `ccd4d0d33bebfd4c836a59e7dd0c635b1d4e20c4f5a6abc55e2eb0ba4c8716dd`, provenance in `desc2026.gz.source.txt`). Run the nine wrong-scope cases, kit-3 and tuning, and give Lane B the pinned table → **`sentence-split-1`** (feeds Lane B's `grounded-answer-1`) → **rolling C3** below → rolling C2.
+**ORDER NOW (Claude, 11-29 10:25):** Claude is near its weekly limit and may not review or bless for a day; keep working, one commit per unit, never merge or push, never touch owner-gated zones, check in as usual. **Each list below ends in an open-ended loop: do not go idle while it has units left.** Order: **`checker-eval-1`** (critical path; moved from Lane B) → `splitter-kotlin-1` → `kit-text-staged-N` for anything new → **rolling C3** (`zim-text-qa-N`, extended) → rolling C2.
 
 | # | Task | Spec |
 |---|---|---|
@@ -247,3 +247,23 @@ small post-rules (if any) ICU needs, as Kotlin-ready vectors. Read-only on app c
 **`zim-text-qa-N` (extended):** after the eval-cited articles, every WikiMed article that appears in the top 20 for any
 questions-v2, kit-3 or tuning case (never the holdout), most-retrieved first, same checks (lost tables, merged list items,
 units split from numbers, stripped negations). 25 articles per commit, until the list is done.
+
+## `checker-eval-1`: test the purpose-built fact checkers (critical path, moved from Lane B's stage 1)
+
+The owner approved four checkers; they are downloaded and verified in
+`C:/Users/ccie5/StudioProjects/Bastion/tools/kit/pc-eval/checkers/` (manifest `checkers.json`: pinned commits, SHA256,
+licences): MiniCheck RoBERTa-L, DeBERTa-v3-L, Flan-T5-L and HHEM-2.1-Open (+ the flan-t5-base tokenizer HHEM loads).
+Score each on the 482 claim/evidence pairs of Lane D's `claim-labels-1` exactly as Lane B scored Gemma in
+`grounded-answer-1-report.md` (branch `chatgpt/grounded-answer-1`): defective claims caught, supported claims wrongly
+flagged, precision/recall, and per category (broader, wrong-scope, unsupported, blended). Baseline: Gemma caught 22/109,
+falsely flagged 48/373. Also: seconds per claim on CPU, and the int8 size of each (ONNX or OpenVINO export). Rules: the
+**authors' own scoring code** (MiniCheck's package from its GitHub at a pinned commit; HHEM's repo code, read before
+`trust_remote_code`, tokenizer pointed at the local `google__flan-t5-base` folder, `HF_HUB_OFFLINE=1`); CPU PyTorch +
+transformers from PyPI in a separate venv in your worktree, versions pinned; MiniCheck's `pytorch_model.bin` only with
+`weights_only=True`; one model at a time (RAM is tight). Recommend a winner, and a threshold, with the numbers.
+
+## `splitter-kotlin-1`: the ICU structured splitter, ready for the phone
+
+`sentence-split-1` chose ICU with explicit structure and soft-wrap handling (29 errors in 300 vs 38 heuristic, 56 raw
+ICU). Write it as a Kotlin-ready spec on `android.icu.text.BreakIterator` (ICU 78.3 on API 37; note behaviour on older
+ICU in the app's minimum API) with all 300 labelled positions as test vectors, and list the 29 residual errors by kind.
