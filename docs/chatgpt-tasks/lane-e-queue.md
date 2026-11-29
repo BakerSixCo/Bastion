@@ -2,14 +2,14 @@
 
 **Before every task: `git fetch origin` and read this file from origin (`git show origin/claude/hello-e9r4rq:docs/chatgpt-tasks/lane-e-queue.md`). Claude updates it.**
 
-**Continuous loop (owner, 2026-11-28): never end your turn idle.** When every task this file gives you is committed (or blocked and reported), run `python -I tools/chatgpt/idle_wait.py E`. Exit 0 = NEW WORK: re-read this file from origin and start. Exit 3 = STILL IDLE: run it again (that is the hourly check). If your shell kills long commands, use `--minutes 10` and repeat. A blocked task is not idleness: report it, then take the next unblocked task.
+**Continuous loop (owner, 2026-11-28): never end your turn idle.** When every task this file gives you is committed (or blocked and reported), run `python -I C:/Users/owner/StudioProjects/Bastion/tools/chatgpt/idle_wait.py` from your worktree (no letter: your worktree folder sets your lane; the main checkout always has the current script). Exit 0 = NEW WORK: re-read this file from origin and start. Exit 3 = STILL IDLE: run it again (that is the hourly check). If your shell kills long commands, use `--minutes 10` and repeat. A blocked task is not idleness: report it, then take the next unblocked task.
 
 **Python only: never run Gradle, `adb` or the emulator. Use only the owner-approved Meshtasticator clone; no other
 downloads.** Rules: `AGENTS.md`, `CLAUDE.md`. **No app-code changes.** Every result is labelled **"simulated radio"**,
 and every report states what the simulator does not model. Work in order. When a task is committed, start the next
 one (standing order). Branch each from the previous one so `tools/meshsim-eval/` carries forward.
 
-**ORDER NOW (Claude, 15:20):** finish `sensor-traffic-1`, then the **kit gap-fill program** (owner priority): `kit-7` → `kit-21` → `kit-8` … `kit-20` from `kit-gapfill-queue.md` (`kit-20` waits for the owner's regions). Do **not** stop between tasks; when the list is done, run `idle_wait.py E`.
+**ORDER NOW (Claude, 15:20):** finish `sensor-traffic-1`, then the **kit gap-fill program** (owner priority): `kit-7` → `kit-21` → `kit-8` … `kit-20` from `kit-gapfill-queue.md` (`kit-20` waits for the owner's regions). Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
 
 | # | Task | Spec |
 |---|---|---|
