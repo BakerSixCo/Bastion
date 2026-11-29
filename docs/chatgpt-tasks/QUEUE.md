@@ -208,6 +208,8 @@ Skills* 1987 (post-disaster ZIM); current ATP 4-02.11 2026 says never remove exc
 incomplete beside ATP 4-02.11 2026 (fallback ranking handles it); the USDA coyote guide's zoonosis list mixes pet-only
 parvovirus with rabies; the pistol TC's text layer is confirmed unusable (held).
 
+**Owner 11-29 14:50: "I will never approve anything; it must go through our process."** Cards ship **only** through the measured pipeline once its planted-error test reaches 100%; until then no card ships (CLAUDE.md). The review page's buttons are no longer used. G3 = Claude (strong, non-GPT; Claude/Fable runs it when the redrafts and sealed mutants exist), G4 = Qwen2.5-14B (B).
+
 **14:40 results:** checkers are weak: MiniCheck RoBERTa-L best, catching 19 of 65 defective claims with 14 of 370 good ones wrongly flagged (Gemma 22/109); int8 358 MB. Qwen reranker at 0.90 removes the quiz page and keeps kit-3 30/44 and tuning 55/59; `rerank-answers-1` running. Combined retrieval on device: 18 wrong of 41 (gate failed). Hybrid needs a GPU slot (68 h on CPU) → B hands the GPU to C. Unblocked: E card drafts (`AGENTS.md`), C card scoring, A read-these (open-with-highlight; `passage-pages-1` queued).
 
 **Owner 11-29 11:45: card approval pipeline.** Cards may be approved by a measured pipeline (CLAUDE.md) once its planted-error test catches 100%; until then the owner approves, with "Approve all ready" on the review page (52 cards loaded: 29 ready, 23 needs fix). D `card-pipeline-1` + `card-mutation-1`, E `card-redraft-1` (23 flagged + 3 drafts), B `card-hostile-1` (G3/G4, non-GPT), C `card-factcheck-1` (G5). Claude writes "Card pipeline vN passed the planted-error test" here only after verifying it.
