@@ -12,7 +12,7 @@ text, `ai/CheckedAnswer.kt`, `ai/QueryPlan.kt`, Meshtastic device pages and rout
 committed, start the next one (standing order). Each task branches from `origin/claude/hello-e9r4rq` unless its spec
 says otherwise.
 
-**ORDER NOW (Claude, 22:20):** finish **`identify-rule-1`** → **`ui-tour-1`** (quick, owner asked 22:30) → **`checked-answer-eval-5k`** (the control that decides whether the 20,000 cap caused the 18 wrong answers) → **`article-answer-block-1`** → `bundle-historic-tier-1` → **`combined-retrieval-1`** (replaces `cap-reserve-1` and `subject-floor-1`) → `eval-trim-alias-1` → `radio-one-message-1` → `zim-eval-14-1` → `kit-coverage-holdout-2` → `release-smoke-fix-1` → `stream-order-apply-1` → `normalize-fix-2` → Section D. `release-package-2` only when the answer gates show 0 wrong. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
+**ORDER NOW (Claude, 22:20):** finish **`identify-rule-1`** → **`ui-tour-1`** (quick, owner asked 22:30) → **`checked-answer-eval-5k`** (the control that decides whether the 20,000 cap caused the 18 wrong answers) → **`article-answer-block-1`** → `bundle-historic-tier-1` → **`kit-packs-1`** → **`combined-retrieval-1`** (replaces `cap-reserve-1` and `subject-floor-1`) → `eval-trim-alias-1` → `radio-one-message-1` → `zim-eval-14-1` → `kit-coverage-holdout-2` → `release-smoke-fix-1` → `stream-order-apply-1` → `normalize-fix-2` → Section D. `release-package-2` only when the answer gates show 0 wrong. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
 
 | # | Task | Spec |
 |---|---|---|
@@ -314,4 +314,15 @@ Also Home, Ask and Map **sideways**, and Home and Ask in **dark mode**. Save the
 names like `home-1.png`, plus `index.md` listing each file with one line on what it shows and anything that looks broken
 (clipped text, content under the status bar, overlapping, unreadable contrast). No other changes. Commit on
 `chatgpt/ui-tour-1`.
+
+## `kit-packs-1`: firearms, trapping and tactical packs + a device subset of the new kit (Claude 23:00)
+
+`kit-accept-1` (merged `ac7f2c0`) added 122 files (277 MB; verify 267/0/0/0). The manifest flags `firearms`, `trapping`
+and `tactical` are not read by the app yet. Owner rule (`kit-gapfill-queue.md`): those documents also go in their own
+packs, **`mesh_ok` off, `in_ask` on**, so the owner can switch a category off later. Implement that from the manifest
+flags (a small generated asset, `library/kit-packs.json`, written by a `tools/kit` script from `sources.json`; the app
+assigns matching filenames to the packs at import), with a JVM test and `PackScopeTest` still green. Then push a **test
+subset** to the emulator (storage allows about 1.6 GB: the trimmed rifle TC, 3 trapping guides, one tactical trim and
+5 small kit-13..19 files), Rescan, and confirm the packs appear with the right switches and that Ask can cite one of each.
+Usual retrieval gates unchanged.
 
