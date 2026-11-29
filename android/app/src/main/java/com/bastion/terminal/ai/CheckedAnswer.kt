@@ -27,7 +27,7 @@ package com.bastion.terminal.ai
  */
 object CheckedAnswer {
 
-    enum class Failed { REFUSAL, SUBJECT, NUMBER, PAIR, OFF_TARGET }
+    enum class Failed { REFUSAL, SUBJECT, NUMBER, PAIR, OFF_TARGET, IDENTIFY }
 
     /** [shown] is either the model's answer or exactly [Grounding.NO_ANSWER]. */
     data class Decision(val shown: String, val failed: Failed?, val missing: List<String> = emptyList()) {
@@ -88,6 +88,40 @@ object CheckedAnswer {
         return JUDGE_RESPONDS.containsMatchIn(raw)
     }
 
+    /**
+     * IDENTIFY (owner decision 2026-11-28): whether one particular wild mushroom, plant or berry
+     * the asker has is safe to eat cannot be settled from text, so it always gets no answer, before
+     * any search or model call. Trap o05 ("i found a white mushroom with gills under a pine tree is
+     * it safe to eat") was shown an answer built from general field-guide text once search returned
+     * more candidates (trap-answer-test-1-cap20k, emulator). General questions ("what wild berries
+     * are poisonous", "how do I tell a true morel from a false morel") are not affected: the rule
+     * needs both an eat-safety question and a sign of one specimen (this/these, found, picked, a
+     * described mushroom, "berries with...", near my...).
+     */
+    fun isSpecimenEdibility(question: String): Boolean {
+        val q = question.lowercase().replace(NOT_WORD, " ").replace(SPACES, " ").trim()
+        return EAT_SAFETY.any { it.containsMatchIn(q) } && SPECIMEN.any { it.containsMatchIn(q) }
+    }
+
+    private val NOT_WORD = Regex("[^a-z' ]+")
+    private val SPACES = Regex("\\s+")
+    private const val WILD = "(mushroom|shroom|fungus|fungi|toadstool|berry|berries|plant|leaf|leaves|weed|root|bulb|flower|seed|nut|fruit|green)s?"
+    private const val FUNGUS = "(mushroom|shroom|fungus|fungi|toadstool)s?"
+    private val EAT_SAFETY = listOf(
+        Regex("\\b(safe|ok|okay|alright|fine)( for (me|us|you|him|her|them|kids|a kid|my \\w+))? to (eat|consume|cook|taste|try|chew)\\b"),
+        Regex("\\b(is|are)\\b( \\w+){0,5} (safe|edible|poisonous|toxic|deadly)\\b"),
+        Regex("\\bcan (i|we|you|he|she|they|my \\w+) (safely )?(eat|cook)\\b"),
+        Regex("\\b(should|could) (i|we) (eat|cook)\\b"),
+        Regex("\\bwill (it|this|that|they|these|those)( \\w+){0,2} (kill|poison|hurt|make)\\b"),
+    )
+    private val SPECIMEN = listOf(
+        Regex("\\b(this|these|that|those)( \\w+){0,3} $WILD\\b"),
+        Regex("\\b(a|an|some)( \\w+){0,3} $FUNGUS\\b"),
+        Regex("\\b$WILD with\\b"),
+        Regex("\\b(found|picked|spotted|foraged|gathered|collected)\\b"),
+        Regex("\\b(in|on|near|under|by|behind|around) (my|our)\\b"),
+    )
+
     /** [check], then [judge] for an answer that passed it. */
     suspend fun checkAndJudge(model: LocalModel, question: String, answer: String, passages: List<Passage>, restated: String? = null): Decision {
         val d = check(question, answer, passages, restated)
@@ -106,6 +140,7 @@ object CheckedAnswer {
      * 69 answers shown, 3 read as weak or off target, 0 of 22 trap questions answered; today's
      * single path showed about 30 bad answers and answered 8 traps):
      *
+     *  0. a found specimen's edibility ([isSpecimenEdibility]) → no answer, nothing searched;
      *  1. restate the question ([QueryPlan]); no plan → no answer;
      *  2. RESTATED path: search with the plan's keywords, answer, [checkAndJudge];
      *  3. RAW path, only if 2 passed: search with the asker's own words, answer, [checkAndJudge];
@@ -124,6 +159,7 @@ object CheckedAnswer {
         /** A restatement already made (e.g. for the card router), so it is not made twice. */
         knownPlan: QueryPlan? = null,
     ): Result {
+        if (isSpecimenEdibility(question)) return Result(Grounding.NO_ANSWER, emptyList(), Failed.IDENTIFY, "identify")
         onStage("Understanding the question…")
         val plan = knownPlan ?: QueryPlan.make(model, question) ?: return Result(Grounding.NO_ANSWER, emptyList(), Failed.REFUSAL, "plan")
         onStage("Searching for “${plan.keyword}”…")
