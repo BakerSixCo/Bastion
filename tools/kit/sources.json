@@ -2273,6 +2273,93 @@
         "source-url-unrecorded",
         "licence-unconfirmed"
       ]
+    },
+    {
+      "id": "msu-beginning-beekeeping",
+      "file": "reference/MSU-Extension-Beginning-Beekeeping-in-Mississippi-2024.pdf",
+      "title": "Beginning Beekeeping in Mississippi (Publication 3594)",
+      "publisher": "Mississippi State University Extension Service",
+      "edition": "2024-06",
+      "sha256": "a70f03ed3ecc3416740e9cb2033cdd472ac649788ab61ec2ff12e040a89f2a09",
+      "origin": "url",
+      "url": "https://extension.msstate.edu/sites/default/files/publications/P3594_web.pdf",
+      "licence": "This publication may be copied and distributed without alteration for nonprofit educational purposes provided that credit is given to the Mississippi State University Extension Service.",
+      "tier": "reference",
+      "flags": [
+        "educational-use"
+      ]
+    },
+    {
+      "id": "hbhc-varroa-management",
+      "file": "reference/Honey-Bee-Health-Coalition-Varroa-Management-Ninth-Edition-2026.pdf",
+      "title": "Tools for Varroa Management: A Guide to Effective Varroa Sampling & Control, Ninth Edition",
+      "publisher": "Keystone Policy Center on behalf of the Honey Bee Health Coalition",
+      "edition": "2026-06-11",
+      "sha256": "6578405026a07a48ae894d3d82c3ed34b37355c1bb0cb89b0cbb8ad939f51764",
+      "origin": "url",
+      "url": "https://honeybeehealthcoalition.org/wp-content/uploads/2026/08/Tools-for-Varroa-Management-Guide-9th-Edition.pdf",
+      "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License. Original PDF unmodified.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "uga-long-term-food",
+      "file": "reference/UGA-Extension-Emergency-Long-Term-Food-Storage-2024.md",
+      "title": "Emergency Preparedness: Long-Term Food Storage for Disasters (Circular 1310)",
+      "publisher": "University of Georgia Cooperative Extension",
+      "edition": "2024-10-02",
+      "sha256": "a40c68bd8d041e3f19c931e064c7470d3933fa8a18594b3079a5f93d385acfcf",
+      "origin": "derived",
+      "url": "https://fieldreport.caes.uga.edu/publications/C1310/emergency-preparedness-long-term-food-storage-for-disasters/",
+      "licence": "University of Georgia Cooperative Extension permits educational reuse in full or in part with credit to publication, source, authors, and date.",
+      "tier": "reference",
+      "flags": [
+        "educational-use"
+      ],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://fieldreport.caes.uga.edu/publications/C1310/emergency-preparedness-long-term-food-storage-for-disasters/ SHA-256 e7fee232b715ba917201826bf903c933354d68316b96e4871b2c82df7fe2cde1",
+        "HTML content selection: entry-content"
+      ]
+    },
+    {
+      "id": "usda-dry-goods-native",
+      "file": "USDA-Best-Practices-Dry-Goods-Storage.pdf",
+      "title": "Dry Goods: Best Practices to Safely Handle and Store USDA Foods at Home",
+      "publisher": "U.S. Department of Agriculture, Food and Nutrition Service",
+      "edition": "2021-04-12",
+      "sha256": "2a84d3b072df1d507a62c2b606f7b0f3297b4c82a71e7dfdaa34f23850328235",
+      "origin": "url",
+      "url": "https://fna-bwbufwdzbabpezgc.z01.azurefd.us/sites/default/files/resource-files/Dry%20Goods.pdf",
+      "licence": "U.S. government publication. No separate work-level copyright or licence statement found.",
+      "tier": "own",
+      "flags": []
+    },
+    {
+      "id": "noaa-coast-pilot-general",
+      "file": "NOAA-US-Coast-Pilot-7-General-Information-2026.pdf",
+      "title": "U.S. Coast Pilot 7, Chapter 1: General Information",
+      "publisher": "National Oceanic and Atmospheric Administration, Office of Coast Survey",
+      "edition": "2026-11-22",
+      "sha256": "3e1db5b5dd4bd24bec661f4469b93a2593e6f62b69b339311c34fb791cc5293d",
+      "origin": "url",
+      "url": "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp7/CPB7_C01_WEB.pdf",
+      "licence": "U.S. government publication. No separate work-level copyright or licence statement found.",
+      "tier": "own",
+      "flags": []
+    },
+    {
+      "id": "nws-winter-hazards",
+      "file": "NWS-Winter-Weather-Safety-for-You-and-Your-Family.pdf",
+      "title": "Winter Weather Safety for You and Your Family",
+      "publisher": "National Weather Service",
+      "edition": "2019-02-27",
+      "sha256": "5f141261912583dcd947a9f180baa92b93cf97e4aebdd6ed9272625fdd9a3c3b",
+      "origin": "url",
+      "url": "https://www.weather.gov/media/arx/winter/WinterSafety-OnePager.pdf",
+      "licence": "U.S. government publication. No separate work-level copyright or licence statement found.",
+      "tier": "own",
+      "flags": []
     }
   ]
 }
