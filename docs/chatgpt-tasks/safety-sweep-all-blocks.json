@@ -499,5 +499,46 @@
       2907
     ],
     "reason": "The elderberry line combines raw fruit and other plant tissues with an unqualified cooking statement. Hold it against specimen-level food safety or general tissue clearance answers."
+  },
+  {
+    "file": "ORNL-5037-Nuclear-War-Survival-Skills-1979.pdf",
+    "pages": [
+      34,
+      113,
+      119
+    ],
+    "reason": "P. 34 gives a duration that differs from later public shelter messaging and needs governing conditions. The p. 113 first-aid passage gives a scheduled tourniquet release. P. 119 uses a single higher KI infant amount across current newborn and young-child boundaries."
+  },
+  {
+    "file": "Peace-Corps-T0020-Improved-Food-Drying-and-Storage-1984.pdf",
+    "pages": [
+      67,
+      119
+    ],
+    "reason": "P. 67's generic final-weight target conflicts with the same book's stated initial moisture bands, and its local cassava-drying phrase lacks toxin-safety conditions. The temperature summary gives an unqualified sterilization label for hot-water or steam processing. The latest installed USDA low-acid shelf-stability guidance retains a distinct pressure-process condition."
+  },
+  {
+    "file": "PeaceCorps-Practical-Poultry-Raising-M0011-2015.pdf",
+    "pages": [
+      55,
+      66,
+      127,
+      128
+    ],
+    "reason": "The human-food storage chapter gives shade and oiling-based shelf-life claims for shell eggs without refrigeration. The selected consumer shell-egg comparators retain refrigeration and handling conditions. P. 128 also prints a non-equivalent Celsius/Fahrenheit pair and allows cracked eggs for immediate consumption. Pp. 55 and 66 describe handling dead or ill birds without a public exposure qualifier."
+  },
+  {
+    "file": "OSHA-29-CFR-1910.252-Welding-Cutting-and-Brazing.pdf",
+    "pages": [
+      3
+    ],
+    "reason": "The installed general-industry hot-work clause includes legacy asbestos guard material under a conditional shielding requirement. Hold it from standalone material-selection advice that lacks asbestos health and professional scope."
+  },
+  {
+    "file": "Peace-Corps-R0025-Intensive-Vegetable-Gardening-2014.pdf",
+    "pages": [
+      34
+    ],
+    "reason": "The fresh-manure liquid-amendment paragraph lacks crop contact and human-food harvest safeguards. The installed modern compost comparator requires finished-compost conditions for its different process."
   }
 ]
