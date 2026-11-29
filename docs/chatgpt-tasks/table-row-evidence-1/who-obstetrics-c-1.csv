@@ -1,0 +1,161 @@
+pdf_file,physical_page,table,row_id,row_label,column_header,cell_text,x_min_pt,y_min_pt,x_max_pt,y_max_pt,box_kind,status
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,25,TABLE C-1. Rapid initial assessmentᵃ,header-p25,,Assess,Assess,64.632,140.881,88.696,147.082,glyph,header
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,25,TABLE C-1. Rapid initial assessmentᵃ,header-p25,,Danger Signs,Danger Signs,156.144,140.863,206.913,148.900,glyph,header
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,25,TABLE C-1. Rapid initial assessmentᵃ,header-p25,,Consider,Consider,293.151,140.863,327.574,147.091,glyph,header
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,25,TABLE C-1. Rapid initial assessmentᵃ,r01,"Airway and
+breathing",Assess,"Airway and
+breathing",46.392,155.983,91.376,174.343,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,25,TABLE C-1. Rapid initial assessmentᵃ,r01,"Airway and
+breathing",Danger Signs,"LOOK FOR:
+• cyanosis (blueness)
+• respiratory distress
+EXAMINE:
+• skin: pallor
+• lungs: wheezing or rales",113.154,155.992,209.364,228.532,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,25,TABLE C-1. Rapid initial assessmentᵃ,r01,"Airway and
+breathing",Consider,"• severe anaemia
+• heart failure
+• pneumonia
+• asthma
+See Difficulty in breathing,
+page S-149",256.137,156.334,359.196,218.344,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,25,TABLE C-1. Rapid initial assessmentᵃ,r02,"Circulation
+(signs of shock)",Assess,"Circulation
+(signs of shock)",46.680,231.823,103.497,250.057,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,25,TABLE C-1. Rapid initial assessmentᵃ,r02,"Circulation
+(signs of shock)",Danger Signs,"EXAMINE:
+• skin: cool and clammy
+• pulse: fast (110 or more) and weak
+• blood pressure: low (systolic less
+than 90 mmHg)",113.163,231.841,247.460,283.060,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,25,TABLE C-1. Rapid initial assessmentᵃ,r02,"Circulation
+(signs of shock)",Consider,"Shock, page S-1",256.434,231.832,316.069,239.860,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,25,TABLE C-1. Rapid initial assessmentᵃ,r03,"Vaginal
+bleeding
+(early or late
+pregnancy or
+after childbirth)",Assess,"Vaginal
+bleeding
+(early or late
+pregnancy or
+after childbirth)",46.302,286.363,102.659,335.602,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,25,TABLE C-1. Rapid initial assessmentᵃ,r03,"Vaginal
+bleeding
+(early or late
+pregnancy or
+after childbirth)",Danger Signs,"ASK IF:
+• pregnant, length of gestation
+• recently given birth
+• placenta delivered
+EXAMINE:
+• vulva: amount of bleeding,
+placenta retained, obvious tears
+• uterus: atony
+• bladder: full
+Do not do a vaginal exam at this
+stage.",113.055,286.372,235.995,422.515,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,25,TABLE C-1. Rapid initial assessmentᵃ,r03,"Vaginal
+bleeding
+(early or late
+pregnancy or
+after childbirth)",Consider,"• abortion
+• ectopic pregnancy
+• molar pregnancy
+See Vaginal bleeding in
+early pregnancy, page S-7
+• abruptio placentae
+• ruptured uterus
+• placenta praevia
+See Vaginal bleeding in
+later pregnancy and labour,
+page S-21
+• atonic uterus
+• tears of cervix and vagina
+• retained placenta
+• inverted uterus
+See Vaginal bleeding after
+childbirth, page S-29",256.128,286.714,362.989,487.207,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,26,TABLE C-1. Rapid initial assessmentᵃ,header-p26,,Assess,Assess,64.632,62.041,88.696,68.242,glyph,header
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,26,TABLE C-1. Rapid initial assessmentᵃ,header-p26,,Danger Signs,Danger Signs,156.144,62.023,206.913,70.060,glyph,header
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,26,TABLE C-1. Rapid initial assessmentᵃ,header-p26,,Consider,Consider,293.151,62.023,327.574,68.251,glyph,header
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,26,TABLE C-1. Rapid initial assessmentᵃ,r04,"Unconscious or
+convulsing",Assess,"Unconscious or
+convulsing",46.527,77.083,104.910,95.497,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,26,TABLE C-1. Rapid initial assessmentᵃ,r04,"Unconscious or
+convulsing",Danger Signs,"ASK IF:
+• pregnant, length of gestation
+EXAMINE:
+• blood pressure: high (diastolic
+90 mmHg or more)
+• temperature: 38°C or more",113.055,77.092,231.000,149.011,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,26,TABLE C-1. Rapid initial assessmentᵃ,r04,"Unconscious or
+convulsing",Consider,"• eclampsia
+• malaria
+• epilepsy
+• tetanus
+See Elevated blood
+pressure, heading, blurred
+vision, convulsions or loss of
+consciousness, page S-49",256.047,77.425,365.010,160.189,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,26,TABLE C-1. Rapid initial assessmentᵃ,r05,"Dangerous
+fever",Assess,"Dangerous
+fever",46.437,163.507,87.464,179.905,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,26,TABLE C-1. Rapid initial assessmentᵃ,r05,"Dangerous
+fever",Danger Signs,"ASK IF:
+• weak, lethargic
+• frequent, painful urination
+EXAMINE:
+• temperature: 38°C or more
+• unconscious
+• neck: stiffness
+• lungs: shallow breathing,
+consolidation
+• abdomen: severe tenderness
+• vulva: purulent discharge
+• breasts: tender",113.055,163.372,222.598,299.362,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,26,TABLE C-1. Rapid initial assessmentᵃ,r05,"Dangerous
+fever",Consider,"• urinary tract infection
+• malaria
+See Fever during pregnancy
+and labour, page S-113
+• endometritis
+• pelvic abscess
+• peritonitis
+• breast infection
+See Fever after childbirth,
+page S-127
+• complications of abortion
+See Vaginal bleeding in
+early pregnancy, page S-7
+• pneumonia
+See Difficulty in breathing,
+page S-149",256.137,163.696,364.060,362.821,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,26,TABLE C-1. Rapid initial assessmentᵃ,r06,"Abdominal
+pain",Assess,"Abdominal
+pain",46.392,365.983,89.241,384.379,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,26,TABLE C-1. Rapid initial assessmentᵃ,r06,"Abdominal
+pain",Danger Signs,"ASK IF:
+• pregnant, length of gestation
+EXAMINE:
+• blood pressure: low (systolic less
+than 90 mmHg)
+• pulse: fast (110 or more)
+• temperature: 38°C or more
+• uterus: state of pregnancy",113.055,365.992,241.227,459.898,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,26,TABLE C-1. Rapid initial assessmentᵃ,r06,"Abdominal
+pain",Consider,"• ovarian cyst
+• appendicitis
+• ectopic pregnancy
+See Abdominal pain in
+early pregnancy, page S-137
+• possible term or preterm
+labour
+• amnionitis
+• abruptio placentae
+• ruptured uterus
+See Abdominal pain in later
+pregnancy and after
+childbirth, page S-141",256.137,366.334,364.326,513.124,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,26,TABLE C-1. Rapid initial assessmentᵃ,footnote-a,,,"ᵃ This list does not include all of the problems a woman might face in pregnancy or the
+puerperal period. It identifies those problems that put the woman at greatest risk of
+maternal morbidity and mortality.",45.342,518.899,357.323,547.780,glyph,verified

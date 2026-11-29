@@ -1,0 +1,92 @@
+pdf_file,physical_page,table,row_id,row_label,column_header,cell_text,x_min_pt,y_min_pt,x_max_pt,y_max_pt,box_kind,status
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,23,Appendix G. Wound Management Summary Table,p023-r01,Goals of Wound Care,,Goals of Wound Care,59.761,87.226,146.853,94.18,glyph,header
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,23,Appendix G. Wound Management Summary Table,p023-r02,"Goals of Wound Care
+• Hemorrhage control
+• Minimize risk of infection
+• Promote optimal healing
+• Reduce discomfort
+• Minimize disability/loss of function associated with treatment
+• Implement definitive care when possible",,"• Hemorrhage control
+• Minimize risk of infection
+• Promote optimal healing
+• Reduce discomfort
+• Minimize disability/loss of function associated with treatment
+• Implement definitive care when possible",63.756,101.7,297.946,174.399,glyph,verified
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,23,Appendix G. Wound Management Summary Table,p023-r03,Types of Wounds,,Types of Wounds,59.46,180.466,130.77,189.084,glyph,header
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,23,Appendix G. Wound Management Summary Table,p023-r04,"Types of Wounds
+• Abrasion
+• Burn
+• Puncture
+• Laceration
+• Gunshot
+• Blast
+• Crush injury",,"• Abrasion
+• Burn
+• Puncture
+• Laceration
+• Gunshot
+• Blast
+• Crush injury",63.756,195.06,205.709,240.195,glyph,verified
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,23,Appendix G. Wound Management Summary Table,p023-r05,☎ Telemedicine,,☎ Telemedicine,60.242,248.425,125.729,255.88,glyph,header
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,23,Appendix G. Wound Management Summary Table,p023-r06,"☎ Telemedicine
+• Large or complex wounds
+• Associated injury to bone, blood vessel, tendon, nerve
+• Penetrating chest or abdominal wound
+• Infected wounds
+• Chronic, nonhealing wounds",,"• Large or complex wounds
+• Associated injury to bone, blood vessel, tendon, nerve
+• Penetrating chest or abdominal wound
+• Infected wounds
+• Chronic, nonhealing wounds",63.756,264.66,269.802,324.276,glyph,verified
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,23,Appendix G. Wound Management Summary Table,p023-r07,Irrigation,,Irrigation,60.091,331.157,97.425,339.574,glyph,header
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,23,Appendix G. Wound Management Summary Table,p023-r08,"Irrigation
+Best",,Best,60.021,346.572,75.471,352.35,glyph,verified
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,23,Appendix G. Wound Management Summary Table,p023-r08,"Irrigation
+Best",,Irrigate wounds with dilute Dakin’s solution or sterile isotonic solution.,140.256,346.104,397.33,353.853,glyph,verified
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,23,Appendix G. Wound Management Summary Table,p023-r09,"Irrigation
+Better",,Better,60.021,363.132,82.876,368.91,glyph,verified
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,23,Appendix G. Wound Management Summary Table,p023-r09,"Irrigation
+Better",,Irrigate wounds with clean potable tap water.,140.256,362.7,305.942,370.413,glyph,verified
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,23,Appendix G. Wound Management Summary Table,p023-r10,"Irrigation
+Minimum",,Minimum,60.021,384.693,95.532,390.75,glyph,verified
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,23,Appendix G. Wound Management Summary Table,p023-r10,"Irrigation
+Minimum",,"Irrigate wounds with the cleanest water available (nonpotable water should be boiled for a minimum of 3
+minutes and then cooled to body temperature).",140.175,384.423,524.773,403.233,glyph,verified
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,23,Appendix G. Wound Management Summary Table,p023-r11,Debridement,,Debridement,60.091,409.226,114.317,416.14,glyph,header
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,23,Appendix G. Wound Management Summary Table,p023-r12,"Debridement
+Best",,Best,60.021,424.152,75.471,429.93,glyph,verified
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,23,Appendix G. Wound Management Summary Table,p023-r12,"Debridement
+Best",,"Use an assistant, remove nonviable tissue using sharp dissection (sterile scalpel or scissors) and control bleeding
+using tourniquet, topical hemostatic dressings, direct pressure, clamping, suture ligation, and/or electrocautery.
+Questionably viable tissue may be retained with repeat debridement once every 24–48 hours until arrival at
+surgical facility.",139.86,423.603,548.94,464.373,glyph,verified
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,23,Appendix G. Wound Management Summary Table,p023-r13,"Debridement
+Better",,Better,60.021,470.592,82.876,476.37,glyph,verified
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,23,Appendix G. Wound Management Summary Table,p023-r13,"Debridement
+Better",,"Remove nonviable tissue using sharp dissection, control bleeding using tourniquet, topical hemostatic dressings,
+direct pressure, clamping, and/or suture ligation. Repeat debridement or delayed primary closure in 3–5 days.",139.923,470.16,549.445,488.853,glyph,verified
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,23,Appendix G. Wound Management Summary Table,p023-r14,"Debridement
+Minimum",,Minimum,60.021,494.793,95.532,500.85,glyph,verified
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,23,Appendix G. Wound Management Summary Table,p023-r14,"Debridement
+Minimum",,"When unable to evacuate and resources for serial debridement every 24–48 hours are not available, remove all
+nonviable and questionably viable tissue using sharp dissection (clean blade or scissors) and control bleeding
+with tourniquet and/or direct pressure. Leave clean dressing in place then delayed primary closure in 4–7 days if
+no sign of infection (ICRC wound care method).",139.734,494.604,550.101,535.293,glyph,verified
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,23,Appendix G. Wound Management Summary Table,p023-r15,Dressings – Shallow wounds or abrasions,,Dressings – Shallow wounds or abrasions,60.091,541.346,229.462,549.934,glyph,header
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,23,Appendix G. Wound Management Summary Table,p023-r16,"Dressings – Shallow wounds or abrasions
+Best",,Best,60.021,556.212,75.471,561.99,glyph,verified
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,23,Appendix G. Wound Management Summary Table,p023-r16,"Dressings – Shallow wounds or abrasions
+Best",,"• Abrasions: Apply antibiotic ointment (e.g., Bacitracin or Silvadene) to skin, place nonadherent dressing over the
+area (e.g., Adaptic or Telfa), cover with absorbent gauze dressing, repeat daily. Alternative: Apply Silverlon
+dressing to a clean wound, cover with gauze, moisten gauze daily. Replace Silverlon every 3–5 days.
+• Puncture wounds or small open wounds: Apply absorbent gauze dressing, change when saturated with
+exudate or otherwise dirty, or at least once every 24 hours.
+• Small, clean lacerations: suture or Dermabond",138.396,555.663,550.494,622.092,glyph,verified
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,23,Appendix G. Wound Management Summary Table,p023-r17,"Dressings – Shallow wounds or abrasions
+Better",,Better,60.021,628.632,82.876,634.41,glyph,verified
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,23,Appendix G. Wound Management Summary Table,p023-r17,"Dressings – Shallow wounds or abrasions
+Better",,Apply any available sterile gauze dressing.,139.653,628.2,292.14,635.913,glyph,verified
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,23,Appendix G. Wound Management Summary Table,p023-r18,"Dressings – Shallow wounds or abrasions
+Minimum",,Minimum,60.021,641.793,95.532,647.85,glyph,verified
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,23,Appendix G. Wound Management Summary Table,p023-r18,"Dressings – Shallow wounds or abrasions
+Minimum",,Apply any available clean dressing.,139.653,641.64,265.378,649.353,glyph,verified

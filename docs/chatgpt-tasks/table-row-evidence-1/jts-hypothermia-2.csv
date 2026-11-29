@@ -1,0 +1,120 @@
+pdf_file,physical_page,table,row_id,row_label,column_header,cell_text,x_min_pt,y_min_pt,x_max_pt,y_max_pt,box_kind,status
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,caption,,Table title,Table 2. Active Rewarming Methods,54.802,75.034,229.747,84.443,glyph,header
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,evidence-key,,Evidence level and rewarming key,"▪ Level A: Evidence from multiple randomized trials or meta-analyses.
+▪ Level B: Evidence from a single randomized trial or non-randomized studies.
+▪ Level C: Expert opinion, case studies, or standards of care
+▪ NE = not effective; √ = mildly effective; √√ = moderately effective; √√√ = highly effective",90.904,94.424,497.422,144.142,glyph,header
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,columns,,Active Rewarming Methods,"Active
+Rewarming
+Methods",59.570,160.607,105.229,191.600,glyph,header
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,columns,,Prehospital,Prehospital,118.742,171.206,163.249,179.794,glyph,header
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,columns,,Reference,Reference,204.242,171.166,244.330,178.100,glyph,header
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,columns,,Rewarming,Rewarming,280.742,171.527,322.432,179.794,glyph,header
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,columns,,Level,Level,334.742,171.206,352.493,178.100,glyph,header
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,columns,,Comments,Comments,365.871,171.607,409.114,178.100,glyph,header
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,chemical-packs,Small Chemical Packs,Prehospital,"Small Chemical
+Packs",118.215,194.040,172.457,210.252,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,chemical-packs,Small Chemical Packs,Reference,"Co-author
+Consensus",203.823,194.040,241.838,210.252,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,chemical-packs,Small Chemical Packs,Rewarming,NE,297.156,194.463,306.147,200.178,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,chemical-packs,Small Chemical Packs,Level,C,342.243,194.400,346.374,200.223,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,chemical-packs,Small Chemical Packs,Comments,"Small chemical heat packs used for hands are
+insufficient heat transfer to core or to prevent
+further heat loss. Better options available.",365.562,194.004,533.952,221.733,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,warm-fluids,Warm IV/IO fluids/blood products,Prehospital,"Warm IV/IO
+fluids/blood
+products",118.062,224.178,161.561,252.270,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,warm-fluids,Warm IV/IO fluids/blood products,Reference,"Lehavi et al.10
+Haverkamp et
+al.11",203.805,223.794,254.606,250.749,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,warm-fluids,Warm IV/IO fluids/blood products,Rewarming,NE,297.156,224.943,306.147,230.658,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,warm-fluids,Warm IV/IO fluids/blood products,Level,A,341.793,224.925,346.698,230.658,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,warm-fluids,Warm IV/IO fluids/blood products,Comments,"Do not infuse fluids less than 100°F (38°C). Fluids
+alone not effective for core temperature
+rewarming. Use fluids adjunctively with HPMK
+during MEDEVAC",365.805,224.403,543.418,262.233,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,skin-contact,Body to body skin contact,Prehospital,"Body to body skin
+contact",118.296,265.020,182.225,281.232,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,skin-contact,Body to body skin contact,Reference,"Giesbrecht et al.3
+Hultzer et al.12",203.796,264.294,265.896,281.232,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,skin-contact,Body to body skin contact,Rewarming,√,299.256,265.317,303.477,271.167,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,skin-contact,Body to body skin contact,Level,B,342.516,265.452,346.260,271.140,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,skin-contact,Body to body skin contact,Comments,"Suppresses shivering in victim with skin-to-skin
+contact; no more effective than shivering for mild
+accidental hypothermia; lack of evidence for any
+benefit in non-shivering hypothermic patient; loss
+of manpower.",365.715,265.020,547.549,312.753,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,water-bottles,Hot water bottles,Prehospital,Hot water bottles,118.656,315.540,181.899,321.732,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,water-bottles,Hot water bottles,Reference,"Co-author
+Consensus",203.823,315.540,241.838,331.752,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,water-bottles,Hot water bottles,Rewarming,√,299.256,315.837,303.477,321.687,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,water-bottles,Hot water bottles,Level,C,342.243,315.900,346.374,321.723,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,water-bottles,Hot water bottles,Comments,"Impractical. Insufficient to transfer heat to effect
+core temperature. Many bottles are needed; hot
+water replacement every 20 min.",365.634,315.504,543.573,343.233,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,walking,Walking,Prehospital,Walking,118.170,346.020,147.081,353.733,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,walking,Walking,Reference,"Giesbrecht et
+al.13",203.796,346.020,252.331,362.232,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,walking,Walking,Rewarming,√√,297.036,346.317,305.757,352.167,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,walking,Walking,Level,B,342.516,346.452,346.260,352.140,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,walking,Walking,Comments,"Use to generate heat production in cold-stressed
+(>35°C (95°F)) victims with shivering intact, well
+protected from cold, wet and wind and with
+observer; use with caution – may cause afterdrop,
+0.91°C core temperature decrease lasting nearly
+30 minutes.",365.715,346.020,548.296,402.252,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,ready-heat,Ready-Heat Blanket,Prehospital,Ready-Heat Blanket,118.656,406.560,189.870,414.273,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,ready-heat,Ready-Heat Blanket,Reference,Allen et al.5,203.553,405.888,244.848,412.752,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,ready-heat,Ready-Heat Blanket,Rewarming,√√,297.036,406.857,305.757,412.707,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,ready-heat,Ready-Heat Blanket,Level,C,342.243,406.920,346.374,412.743,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,ready-heat,Ready-Heat Blanket,Comments,"Prospective Randomized Study - Whole body heat
+blanket – 8 hours at 104 F (40°C); wrap torso and
+avoid direct placement on skin; use vapor barrier
+as outside layer.",365.805,406.560,547.651,444.273,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,heatpac,HeatPac,Prehospital,HeatPac,118.656,447.465,147.819,453.252,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,heatpac,HeatPac,Reference,"Giesbrecht et
+al.13
+Kulkarni et al.14",203.796,447.060,259.308,473.232,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,heatpac,HeatPac,Rewarming,√√√,294.816,447.357,308.037,453.207,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,heatpac,HeatPac,Level,B,342.516,447.492,346.260,453.180,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,heatpac,HeatPac,Comments,"Effective to deliver heat and maintain thermal
+balance; costly; long-term experience in
+Scandinavian militaries and in research studies;
+resource dependent; uses charcoal as a
+consumable; potential carbon monoxide risk in low
+ventilation space; use outdoors only. Newer
+options available.",365.553,447.024,552.154,514.773,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,hpmk-allen,HPMK,Prehospital,HPMK,118.656,517.965,140.304,523.698,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,hpmk-allen,HPMK,Reference,Allen et al.5,203.553,516.888,244.848,523.752,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,hpmk-allen,HPMK,Rewarming,√√√,294.816,517.857,308.037,523.707,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,hpmk-allen,HPMK,Level,C,342.243,517.920,346.374,523.743,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,hpmk-allen,HPMK,Comments,"Prospective Randomized. Did not use human
+volunteers, but simulated torso with fluid bladder
+system. Effective outcome compared to all active
+heating systems studied. Committee on TCCC, JTS
+and DoD preferred system since 2006; outer vapor
+barrier garment and 10-hour (110°F) chemical
+blanket; low cost, weight, and size.; Effective
+system only for short-term use due to lack of
+insulation; patients will get cold <60 min use in
+cold environments per Dutta et al.15",365.553,517.560,550.321,615.273,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,uas,Improvised hypothermia wrap UAS,Prehospital,"Improvised
+hypothermia wrap
+UAS",118.575,618.078,185.333,644.229,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,uas,Improvised hypothermia wrap UAS,Reference,Dutta et al.15,204.156,617.364,249.948,624.252,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,uas,Improvised hypothermia wrap UAS,Rewarming,√√√√,292.536,618.357,310.257,624.207,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,uas,Improvised hypothermia wrap UAS,Level,B,342.516,618.492,346.260,624.180,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,doctor-down,Doctor Down Rescue Wrap (DD),Prehospital,"Doctor Down
+Rescue Wrap (DD)",118.656,654.492,184.011,671.733,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,doctor-down,Doctor Down Rescue Wrap (DD),Reference,Dutta et al.15,204.156,653.364,249.948,660.252,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,doctor-down,Doctor Down Rescue Wrap (DD),Rewarming,√√√√,292.536,654.357,310.257,660.207,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,doctor-down,Doctor Down Rescue Wrap (DD),Level,B,342.516,654.492,346.260,660.180,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,hpmk-dutta,HPMK,Prehospital,HPMK,118.656,674.925,140.304,680.658,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,hpmk-dutta,HPMK,Reference,Dutta et al.15,204.156,673.824,249.948,680.712,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,hpmk-dutta,HPMK,Rewarming,√√,297.036,674.817,305.757,680.667,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,hpmk-dutta,HPMK,Level,B,342.516,674.952,346.260,680.640,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,hpmk-dutta,HPMK,Comments,"Randomized control study with human volunteers.
+HPMK was least effective due to lack of insulation.",366.156,674.520,549.842,690.732,glyph,verified
+JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf,14,Table 2. Active Rewarming Methods,uas-and-doctor-down,Improvised hypothermia wrap UAS / Doctor Down Rescue Wrap (DD),Comments,"Randomized controlled study with human
+volunteers. The user-assembled and Doctor Down
+systems were most effective.",365.553,618.060,547.621,645.750,glyph,verified

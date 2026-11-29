@@ -1,0 +1,143 @@
+pdf_file,physical_page,table,row_id,row_label,column_header,cell_text,x_min_pt,y_min_pt,x_max_pt,y_max_pt,box_kind,status
+Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf,52,Table 3-2. Recommended field water chlorine residuals,p052-r01,Potable water requirements,,Potable water requirements,238.329,97.257,356.09,105.573,glyph,header
+Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf,52,Table 3-2. Recommended field water chlorine residuals,p052-r02,,Action/location,Action/location,127.35,118.749,192.392,125.499,glyph,header
+Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf,52,Table 3-2. Recommended field water chlorine residuals,p052-r02,,Chlorine residual,Chlorine residual,261.135,118.749,334.398,125.508,glyph,header
+Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf,52,Table 3-2. Recommended field water chlorine residuals,p052-r02,,Comments,Comments,411.615,118.749,457.362,125.508,glyph,header
+Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf,52,Table 3-2. Recommended field water chlorine residuals,p052-r03,"Potable water requirements
+Point of production and initial distribution
+into storage or transportation containers, or
+into a distribution system.",Action/location,"Point of production and initial distribution
+into storage or transportation containers, or
+into a distribution system.",72.594,134.949,244.324,164.121,glyph,verified
+Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf,52,Table 3-2. Recommended field water chlorine residuals,p052-r03,"Potable water requirements
+Point of production and initial distribution
+into storage or transportation containers, or
+into a distribution system.",Chlorine residual,2 mg/L FAC,258.981,145.269,306.507,153.801,glyph,verified
+Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf,52,Table 3-2. Recommended field water chlorine residuals,p052-r03,"Potable water requirements
+Point of production and initial distribution
+into storage or transportation containers, or
+into a distribution system.",Comments,After a 30-minute contact time.,346.2,145.269,468.043,152.028,glyph,verified
+Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf,52,Table 3-2. Recommended field water chlorine residuals,p052-r04,"Potable water requirements
+Delivery to secondary storage or distribution
+containers and systems.",Action/location,"Delivery to secondary storage or distribution
+containers and systems.",72.351,189.177,247.03,207.924,glyph,verified
+Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf,52,Table 3-2. Recommended field water chlorine residuals,p052-r04,"Potable water requirements
+Delivery to secondary storage or distribution
+containers and systems.",Chlorine residual,1 mg/L FAC,259.704,194.235,306.51,202.767,glyph,verified
+Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf,52,Table 3-2. Recommended field water chlorine residuals,p052-r04,"Potable water requirements
+Delivery to secondary storage or distribution
+containers and systems.",Comments,"If between 0.2 and 1 mg/L, rechlorinate to
+1 mg/L and deliver.
+If less than 0.2 mg/L, rechlorinate to 2 mg/L
+and ensure that at least 1 mg/L FAC
+remains after 30 minutes.",346.524,166.509,519.129,228.708,glyph,verified
+Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf,52,Table 3-2. Recommended field water chlorine residuals,p052-r05,"Potable water requirements
+Delivery to unit-level storage containers (for
+example, 400-gallon water trailers and five-gallon water cans).",Action/location,"Delivery to unit-level storage containers (for
+example, 400-gallon water trailers and five-gallon water cans).",72.288,250.149,245.884,279.327,glyph,ambiguous
+Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf,52,Table 3-2. Recommended field water chlorine residuals,p052-r05,"Potable water requirements
+Delivery to unit-level storage containers (for
+example, 400-gallon water trailers and five-gallon water cans).",Chlorine residual,1 mg/L FAC,259.704,260.472,306.51,269.004,glyph,verified
+Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf,52,Table 3-2. Recommended field water chlorine residuals,p052-r05,"Potable water requirements
+Delivery to unit-level storage containers (for
+example, 400-gallon water trailers and five-gallon water cans).",Comments,"If between 0.2 and 1 mg/L, rechlorinate to
+1 mg/L and deliver.
+If less than 0.2 mg/L, rechlorinate to 1 mg/L
+and ensure that at least 1 mg/L FAC
+remains after 30 minutes.",346.524,232.749,519.132,294.948,glyph,verified
+Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf,52,Table 3-2. Recommended field water chlorine residuals,p052-r06,"Potable water requirements
+Filling canteens, personal hydration
+systems, and other individual-use
+containers.",Action/location,"Filling canteens, personal hydration
+systems, and other individual-use
+containers.",72.279,304.257,213.063,331.662,glyph,verified
+Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf,52,Table 3-2. Recommended field water chlorine residuals,p052-r06,"Potable water requirements
+Filling canteens, personal hydration
+systems, and other individual-use
+containers.",Chlorine residual,0.2 mg/L FAC,259.092,314.472,314.061,323.004,glyph,verified
+Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf,52,Table 3-2. Recommended field water chlorine residuals,p052-r06,"Potable water requirements
+Filling canteens, personal hydration
+systems, and other individual-use
+containers.",Comments,"If less than 0.2 mg/L (or lowest measurable
+value), rechlorinate to 1 mg/L and ensure
+that at least 1 mg/L FAC remains after 30
+minutes.",346.317,298.989,517.995,336.819,glyph,verified
+Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf,52,Table 3-2. Recommended field water chlorine residuals,p052-r07,"Potable water requirements
+Bottled water.",Action/location,Bottled water.,72.657,346.137,126.4,352.779,glyph,verified
+Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf,52,Table 3-2. Recommended field water chlorine residuals,p052-r07,"Potable water requirements
+Bottled water.",Chlorine residual,No requirement,259.407,346.137,320.802,354.462,glyph,verified
+Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf,52,Table 3-2. Recommended field water chlorine residuals,p052-r07,"Potable water requirements
+Bottled water.",Comments,"Vendor must be approved by veterinary
+service.",346.236,340.977,503.858,357.939,glyph,verified
+Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf,52,Table 3-2. Recommended field water chlorine residuals,p052-r08,"Potable water requirements
+Packaged field water—when filling package
+(pouch, bottle, or other container).",Action/location,"Packaged field water—when filling package
+(pouch, bottle, or other container).",72.549,377.589,245.353,396.444,glyph,verified
+Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf,52,Table 3-2. Recommended field water chlorine residuals,p052-r08,"Potable water requirements
+Packaged field water—when filling package
+(pouch, bottle, or other container).",Chlorine residual,1 mg/L FAC,259.704,382.755,306.51,391.287,glyph,verified
+Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf,52,Table 3-2. Recommended field water chlorine residuals,p052-r08,"Potable water requirements
+Packaged field water—when filling package
+(pouch, bottle, or other container).",Comments,"Use of a lower or no residual after
+disinfection may be acceptable, but only
+after veterinary service and/or preventive
+medicine evaluation of equipment,
+operations, and water quality.",346.497,362.109,509.005,412.041,glyph,verified
+Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf,52,Table 3-2. Recommended field water chlorine residuals,p052-r09,Fresh water approved for drinking,,Fresh water approved for drinking,224.271,420.069,370.172,428.601,glyph,header
+Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf,52,Table 3-2. Recommended field water chlorine residuals,p052-r10,"Fresh water approved for drinking
+Ground water approved by preventive
+medicine for drinking after only disinfection.",Action/location,"Ground water approved by preventive
+medicine for drinking after only disinfection.",72.477,436.389,243.88,455.361,glyph,verified
+Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf,52,Table 3-2. Recommended field water chlorine residuals,p052-r10,"Fresh water approved for drinking
+Ground water approved by preventive
+medicine for drinking after only disinfection.",Chlorine residual,2 mg/L FAC,258.981,441.549,306.507,450.081,glyph,verified
+Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf,52,Table 3-2. Recommended field water chlorine residuals,p052-r10,"Fresh water approved for drinking
+Ground water approved by preventive
+medicine for drinking after only disinfection.",Comments,"After a 30-minute contact time, prior to
+distribution.",346.2,436.389,498.952,453.579,glyph,verified
+Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf,52,Table 3-2. Recommended field water chlorine residuals,p052-r11,"Fresh water approved for drinking
+Emergency only – Disinfecting natural
+surface water or well water under the direct
+influence of surface water for drinking—no
+other treatment available.",Action/location,"Emergency only – Disinfecting natural
+surface water or well water under the direct
+influence of surface water for drinking—no
+other treatment available.",72.279,483.549,244.12,521.268,glyph,verified
+Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf,52,Table 3-2. Recommended field water chlorine residuals,p052-r11,"Fresh water approved for drinking
+Emergency only – Disinfecting natural
+surface water or well water under the direct
+influence of surface water for drinking—no
+other treatment available.",Chlorine residual,5 mg/L FAC,259.092,499.038,306.501,507.57,glyph,verified
+Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf,52,Table 3-2. Recommended field water chlorine residuals,p052-r11,"Fresh water approved for drinking
+Emergency only – Disinfecting natural
+surface water or well water under the direct
+influence of surface water for drinking—no
+other treatment available.",Comments,"After a 30-minute contact time. Alternate
+emergency treatment is boiling fresh water
+for five minutes. Where Cryptosporidium
+parvum is suspected to be present in
+untreated water, boiling is the
+recommended emergency water treatment
+method because of the relative
+ineffectiveness of chlorine and iodine
+against that organism.",346.119,457.629,516.004,548.961,glyph,verified
+Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf,52,Table 3-2. Recommended field water chlorine residuals,p052-r12,Nonpotable water for showers and personal sanitation,,Nonpotable water for showers and personal sanitation,181.125,556.989,413.193,565.413,glyph,header
+Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf,52,Table 3-2. Recommended field water chlorine residuals,p052-r13,"Nonpotable water for showers and personal sanitation
+Point of production and initial distribution
+into storage or transportation containers. 1 mg/L FAC After a 30-minute contact time.",Action/location / Chlorine residual / Comments,"Point of production and initial distribution
+into storage or transportation containers. 1 mg/L FAC After a 30-minute contact time.",72.594,573.309,468.039,592.281,glyph,verified
+Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf,52,Table 3-2. Recommended field water chlorine residuals,p052-r14,"Nonpotable water for showers and personal sanitation
+Delivery to intermediate storage or
+distribution containers and systems. 1 mg/L FAC If used.",Action/location / Chlorine residual / Comments,"Delivery to intermediate storage or
+distribution containers and systems. 1 mg/L FAC If used.",72.306,594.657,375.039,613.401,glyph,verified
+Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf,52,Table 3-2. Recommended field water chlorine residuals,p052-r15,"Nonpotable water for showers and personal sanitation
+Deliver to unit-level containers. 1 mg/L FAC For example, shower point storage
+containers.",Action/location / Chlorine residual / Comments,"Deliver to unit-level containers. 1 mg/L FAC For example, shower point storage
+containers.",72.693,615.897,484.523,632.859,glyph,verified
+Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf,52,Table 3-2. Recommended field water chlorine residuals,p052-r16,"Nonpotable water for showers and personal sanitation
+Legend:
+FAC free available chlorine
+mg/L milligrams per liter",Action/location / Chlorine residual / Comments,"Legend:
+FAC free available chlorine
+mg/L milligrams per liter",72.531,639.003,178.366,666.838,glyph,verified
+Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf,52,Table 3-2. Recommended field water chlorine residuals,p052-r17,,,"Source: Table adapted from Technical Bulletin Medical 577/NAVMED P-5010-10/AFMAN 48-138_IP, page 17, table 2-6.",72.289,673.618,501.923,681.24,glyph,verified

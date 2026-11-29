@@ -1,0 +1,34 @@
+pdf_file,physical_page,table,row_id,row_label,column_header,cell_text,x_min_pt,y_min_pt,x_max_pt,y_max_pt,box_kind,status
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,102,TABLE C-8. Diagnosis of stage and phase of labour based on cervical dilatation,header-p102,,Symptoms and Signs,Symptoms and Signs,89.268,92.683,168.437,100.720,glyph,header
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,102,TABLE C-8. Diagnosis of stage and phase of labour based on cervical dilatation,header-p102,,Stage,Stage,244.488,92.692,264.801,100.720,glyph,header
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,102,TABLE C-8. Diagnosis of stage and phase of labour based on cervical dilatation,header-p102,,Phase,Phase,320.145,92.827,342.206,98.902,glyph,header
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,102,TABLE C-8. Diagnosis of stage and phase of labour based on cervical dilatation,r01,"False labour/
+not in labour",Symptoms and Signs,• Cervix not dilated,45.741,118.819,124.700,125.191,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,102,TABLE C-8. Diagnosis of stage and phase of labour based on cervical dilatation,r01,"False labour/
+not in labour",Stage,"False labour/
+not in labour",217.854,113.359,264.685,130.042,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,102,TABLE C-8. Diagnosis of stage and phase of labour based on cervical dilatation,r01,"False labour/
+not in labour",Phase,,,,,,,blank
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,102,TABLE C-8. Diagnosis of stage and phase of labour based on cervical dilatation,r02,First,Symptoms and Signs,• Cervix dilated less than 4 cm,45.741,140.959,164.493,147.331,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,102,TABLE C-8. Diagnosis of stage and phase of labour based on cervical dilatation,r02,First,Stage,First,217.944,140.599,234.315,146.962,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,102,TABLE C-8. Diagnosis of stage and phase of labour based on cervical dilatation,r02,First,Phase,Latent,296.880,140.887,319.704,146.962,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,102,TABLE C-8. Diagnosis of stage and phase of labour based on cervical dilatation,r03,First,Symptoms and Signs,"• Cervix dilated 4 cm up to 10 cm
+• Rate of dilatation typically 1 cm per hour
+or more
+• Fetal descent begins",45.741,158.179,208.560,198.700,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,102,TABLE C-8. Diagnosis of stage and phase of labour based on cervical dilatation,r03,First,Stage,First,217.944,174.019,234.315,180.382,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,102,TABLE C-8. Diagnosis of stage and phase of labour based on cervical dilatation,r03,First,Phase,Active,296.772,174.019,320.487,180.382,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,102,TABLE C-8. Diagnosis of stage and phase of labour based on cervical dilatation,r04,Second,Symptoms and Signs,"• Cervix fully dilated (10 cm)
+• Fetal descent continues
+• No urge to push",45.741,207.799,160.379,237.940,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,102,TABLE C-8. Diagnosis of stage and phase of labour based on cervical dilatation,r04,Second,Stage,Second,218.367,218.419,244.314,224.791,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,102,TABLE C-8. Diagnosis of stage and phase of labour based on cervical dilatation,r04,Second,Phase,"Early
+(nonexpulsive)",296.889,213.259,350.435,231.742,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,102,TABLE C-8. Diagnosis of stage and phase of labour based on cervical dilatation,r05,Second,Symptoms and Signs,"• Cervix fully dilated (10 cm)
+• Presenting part of fetus reaches pelvic
+floor
+• Woman has the urge to push",45.741,246.979,196.565,287.680,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,102,TABLE C-8. Diagnosis of stage and phase of labour based on cervical dilatation,r05,Second,Stage,Second,218.367,262.819,244.314,269.191,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,102,TABLE C-8. Diagnosis of stage and phase of labour based on cervical dilatation,r05,Second,Phase,Late (expulsive),296.880,262.819,355.168,270.982,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,102,TABLE C-8. Diagnosis of stage and phase of labour based on cervical dilatation,table-note,,,"The third stage of labour begins with the birth of the baby and ends with the expulsion
+of the placenta.",45.570,295.939,356.172,314.422,glyph,verified

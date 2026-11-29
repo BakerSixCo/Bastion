@@ -1,0 +1,16 @@
+pdf_file,physical_page,table,row_id,row_label,column_header,cell_text,x_min_pt,y_min_pt,x_max_pt,y_max_pt,box_kind,status
+JTS-CPG-Drowning_Management_17_Mar_2025_ID64_v1.1.pdf,9,Table 2. Cardiopulmonary resuscitation (CPR) in the Drowning Patient,p009-r01,,,Cardiopulmonary resuscitation (CPR) in the Drowning Patient,59.964,232.964,356.952,243.404,glyph,header
+JTS-CPG-Drowning_Management_17_Mar_2025_ID64_v1.1.pdf,9,Table 2. Cardiopulmonary resuscitation (CPR) in the Drowning Patient,p009-r02,,CPR,CPR,59.916,253.453,76.529,260.557,glyph,header
+JTS-CPG-Drowning_Management_17_Mar_2025_ID64_v1.1.pdf,9,Table 2. Cardiopulmonary resuscitation (CPR) in the Drowning Patient,p009-r02,,Recommendation,Recommendation,162.642,253.036,240.414,260.568,glyph,header
+JTS-CPG-Drowning_Management_17_Mar_2025_ID64_v1.1.pdf,9,Table 2. Cardiopulmonary resuscitation (CPR) in the Drowning Patient,p009-r03,When to initiate,CPR,When to initiate,59.701,271.606,125.011,278.5,glyph,verified
+JTS-CPG-Drowning_Management_17_Mar_2025_ID64_v1.1.pdf,9,Table 2. Cardiopulmonary resuscitation (CPR) in the Drowning Patient,p009-r03,When to initiate,Recommendation,"• Patient with respiratory distress or respiratory arrest
+• Submerged for < 60 min with no obvious physical evidence of death (dismemberment,
+rigor mortis, decomposition, decapitation)",166.162,271.606,533.228,306.654,glyph,verified
+JTS-CPG-Drowning_Management_17_Mar_2025_ID64_v1.1.pdf,9,Table 2. Cardiopulmonary resuscitation (CPR) in the Drowning Patient,p009-r04,Continue until,CPR,Continue until,59.871,315.226,116.424,322.12,glyph,verified
+JTS-CPG-Drowning_Management_17_Mar_2025_ID64_v1.1.pdf,9,Table 2. Cardiopulmonary resuscitation (CPR) in the Drowning Patient,p009-r04,Continue until,Recommendation,"• Signs of life reappear, rescuers are exhausted, advanced-life-support team takes over, or
+scene becomes unsafe for rescuer",166.162,315.186,543.075,334.36,glyph,verified
+JTS-CPG-Drowning_Management_17_Mar_2025_ID64_v1.1.pdf,9,Table 2. Cardiopulmonary resuscitation (CPR) in the Drowning Patient,p009-r05,When to terminate,CPR,When to terminate,59.701,344.626,136.965,351.52,glyph,verified
+JTS-CPG-Drowning_Management_17_Mar_2025_ID64_v1.1.pdf,9,Table 2. Cardiopulmonary resuscitation (CPR) in the Drowning Patient,p009-r05,When to terminate,Recommendation,"• After 30 minutes of high-quality CPR without return of vital signs for a patient submerged
+in warm water (i.e. non-hypothermic)
+• After hypothermic patient has been rewarmed to 30-34 °C/86-93 °F and asystole has
+persisted for >20 minutes for a patient submerged in cold water",166.162,344.586,545.64,391.854,glyph,verified

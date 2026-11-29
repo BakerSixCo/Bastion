@@ -1,0 +1,120 @@
+pdf_file,physical_page,table,row_id,row_label,column_header,cell_text,x_min_pt,y_min_pt,x_max_pt,y_max_pt,box_kind,status
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,231,CRITICAL ACTIONS FOR HIGH-RISK CONDITIONS,p231-r01,,,CRITICAL ACTIONS FOR HIGH-RISK CONDITIONS,35.793,478.281,240.58,485.232,glyph,header
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,231,CRITICAL ACTIONS FOR HIGH-RISK CONDITIONS,p231-r02,For all shock:,,For all shock:,36.143,494.031,91.002,501.232,glyph,header
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,231,CRITICAL ACTIONS FOR HIGH-RISK CONDITIONS,p231-r03,"• Give oxygen
+• Give IV fluids
+– ADULTS: 1 liter RL or NS bolus
+– CHILDREN with NO severe anaemia, NO malnutrition, NO fluid overload: 10–20 ml/kg bolus
+– CHILDREN with malnutrition or severe anaemia: give 10–15 ml/kg dextrose-containing fluid over 1 hour and assess for
+fluid overload every 5 minutes.
+– For suspected heart attack with shock, give smaller boluses, and monitor closely for fluid overload.
+• Monitor vital signs, mental status, breathing and urine output",,"• Give oxygen
+• Give IV fluids
+– ADULTS: 1 liter RL or NS bolus
+– CHILDREN with NO severe anaemia, NO malnutrition, NO fluid overload: 10–20 ml/kg bolus
+– CHILDREN with malnutrition or severe anaemia: give 10–15 ml/kg dextrose-containing fluid over 1 hour and assess for
+fluid overload every 5 minutes.
+– For suspected heart attack with shock, give smaller boluses, and monitor closely for fluid overload.
+• Monitor vital signs, mental status, breathing and urine output",35.783,510.232,539.866,616.032,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,231,CRITICAL ACTIONS FOR HIGH-RISK CONDITIONS,p231-r04,AND for specific conditions:,,AND for specific conditions:,35.643,625.581,153.942,634.762,glyph,header
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,231,CRITICAL ACTIONS FOR HIGH-RISK CONDITIONS,p231-r05,,SEVERE ALLER-GIC REACTION,SEVERE ALLER-GIC REACTION,35.748,641.912,93.276,658.166,glyph,header
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,231,CRITICAL ACTIONS FOR HIGH-RISK CONDITIONS,p231-r05,,"TENSION
+PNEUMO-THORAX","TENSION
+PNEUMO-THORAX",102.123,641.912,140.256,668.165,glyph,header
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,231,CRITICAL ACTIONS FOR HIGH-RISK CONDITIONS,p231-r05,,TAMPONADE,TAMPONADE,168.741,641.912,219.501,648.167,glyph,header
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,231,CRITICAL ACTIONS FOR HIGH-RISK CONDITIONS,p231-r05,,FEVER,FEVER,235.926,641.966,259.551,648.077,glyph,header
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,231,CRITICAL ACTIONS FOR HIGH-RISK CONDITIONS,p231-r05,,"WATERY
+DIARRHOEA","WATERY
+DIARRHOEA",287.865,641.966,334.755,658.166,glyph,header
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,231,CRITICAL ACTIONS FOR HIGH-RISK CONDITIONS,p231-r05,,"POSTPARTUM
+BLEEDING","POSTPARTUM
+BLEEDING",363.015,641.912,416.096,658.13,glyph,header
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,231,CRITICAL ACTIONS FOR HIGH-RISK CONDITIONS,p231-r05,,DKA,DKA,429.156,641.966,445.527,648.131,glyph,header
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,231,CRITICAL ACTIONS FOR HIGH-RISK CONDITIONS,p231-r05,,TRAUMA,TRAUMA,478.665,641.966,512.837,648.167,glyph,header
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,231,CRITICAL ACTIONS FOR HIGH-RISK CONDITIONS,p231-r06,"IM adrenaline
+Monitor for
+recurrence,
+may need
+repeat doses",SEVERE ALLER-GIC REACTION,"IM adrenaline
+Monitor for
+recurrence,
+may need
+repeat doses",35.964,676.94,86.256,729.356,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,231,CRITICAL ACTIONS FOR HIGH-RISK CONDITIONS,p231-r06,"IM adrenaline
+Monitor for
+recurrence,
+may need
+repeat doses","TENSION
+PNEUMO-THORAX","Rapid needle
+decompression
+Transfer for
+chest tube",102.06,676.94,159.093,717.674,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,231,CRITICAL ACTIONS FOR HIGH-RISK CONDITIONS,p231-r06,"IM adrenaline
+Monitor for
+recurrence,
+may need
+repeat doses",TAMPONADE,"Rapid transfer
+to advanced
+provider for
+drainage",168.84,676.841,220.778,715.199,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,231,CRITICAL ACTIONS FOR HIGH-RISK CONDITIONS,p231-r06,"IM adrenaline
+Monitor for
+recurrence,
+may need
+repeat doses",FEVER,"Antibiotics
+(and anti-malarials if
+indicated)
+Assess for
+source of
+infection",235.521,676.94,275.706,747.671,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,231,CRITICAL ACTIONS FOR HIGH-RISK CONDITIONS,p231-r06,"IM adrenaline
+Monitor for
+recurrence,
+may need
+repeat doses","WATERY
+DIARRHOEA","Full contact
+precautions
+Monitor output
+and continue
+fluids
+Assess for cholera
+and notify public
+health authorities",287.964,676.94,353.52,761.927,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,231,CRITICAL ACTIONS FOR HIGH-RISK CONDITIONS,p231-r06,"IM adrenaline
+Monitor for
+recurrence,
+may need
+repeat doses","POSTPARTUM
+BLEEDING","Oxytocin
+and uterine
+massage
+Direct pressure
+for perineal
+and vaginal
+tears
+Rapid transfer
+to advanced
+obstetric care",362.511,677.165,418.49,781.925,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,231,CRITICAL ACTIONS FOR HIGH-RISK CONDITIONS,p231-r06,"IM adrenaline
+Monitor for
+recurrence,
+may need
+repeat doses",DKA,"Close
+monitor-ing for
+fluid over-load in
+children
+Handover/
+transfer for
+insulin",428.688,676.94,469.431,773.411,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,231,CRITICAL ACTIONS FOR HIGH-RISK CONDITIONS,p231-r06,"IM adrenaline
+Monitor for
+recurrence,
+may need
+repeat doses",TRAUMA,"Control external
+haemorrhage with
+direct pressure,
+wound packing, tour-niquet if indicated
+Calculate fluid needs
+based on burn size
+Rapid transfer for sur-gery/transfusion as
+needed",478.764,676.931,558.962,781.916,glyph,verified

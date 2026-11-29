@@ -1,0 +1,40 @@
+pdf_file,physical_page,table,row_id,row_label,column_header,cell_text,x_min_pt,y_min_pt,x_max_pt,y_max_pt,box_kind,status
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,10,Common IV Meds Cheat Sheet,title,,Table title,Common IV Meds Cheat Sheet,59.828,85.367,189.495,93.492,glyph,header
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,10,Common IV Meds Cheat Sheet,column-headers,,,,54.000,98.670,157.500,114.600,cell,blank
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,10,Common IV Meds Cheat Sheet,column-headers,,Moderate Pain,Moderate Pain,163.481,102.926,218.427,110.210,glyph,header
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,10,Common IV Meds Cheat Sheet,column-headers,,Pain Dose Range,Pain Dose Range,294.001,102.926,360.109,112.194,glyph,header
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,10,Common IV Meds Cheat Sheet,column-headers,,Sedation,Sedation,428.701,102.805,462.502,110.220,glyph,header
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,10,Common IV Meds Cheat Sheet,ketamine,Ketamine,,Ketamine,59.949,119.136,90.235,125.679,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,10,Common IV Meds Cheat Sheet,ketamine,Ketamine,Moderate Pain,20mg IV,163.107,119.109,190.262,127.461,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,10,Common IV Meds Cheat Sheet,ketamine,Ketamine,Pain Dose Range,0.1–0.2mg/kg IV,293.697,119.028,347.044,127.461,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,10,Common IV Meds Cheat Sheet,ketamine,Ketamine,Sedation,1mg/kg IV,429.192,119.028,461.525,127.461,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,10,Common IV Meds Cheat Sheet,midazolam,Midazolam,,Midazolam,59.949,134.496,94.518,141.039,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,10,Common IV Meds Cheat Sheet,midazolam,Midazolam,Moderate Pain,1mg IV,163.692,134.469,186.187,142.821,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,10,Common IV Meds Cheat Sheet,midazolam,Midazolam,Pain Dose Range,0.5–2mg IV,293.697,134.469,331.024,142.821,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,10,Common IV Meds Cheat Sheet,midazolam,Midazolam,Sedation,1mg every 1–6 hours,429.192,134.469,497.442,142.821,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,10,Common IV Meds Cheat Sheet,morphine,Morphine,,Morphine,59.949,149.796,89.811,158.022,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,10,Common IV Meds Cheat Sheet,morphine,Morphine,Moderate Pain,5mg IV,163.197,149.796,186.187,158.121,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,10,Common IV Meds Cheat Sheet,morphine,Morphine,Pain Dose Range,2.5–10mg IV,293.607,149.769,335.155,158.121,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,10,Common IV Meds Cheat Sheet,morphine,Morphine,Sedation,,422.999,145.260,540.000,161.130,cell,blank
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,10,Common IV Meds Cheat Sheet,fentanyl-iv,Fentanyl IV,,Fentanyl IV,60.021,165.156,96.601,173.481,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,10,Common IV Meds Cheat Sheet,fentanyl-iv,Fentanyl IV,Moderate Pain,25μg IV,163.107,165.030,188.221,173.481,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,10,Common IV Meds Cheat Sheet,fentanyl-iv,Fentanyl IV,Pain Dose Range,25–100μg IV,293.607,165.030,335.157,173.481,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,10,Common IV Meds Cheat Sheet,fentanyl-iv,Fentanyl IV,Sedation,,422.999,161.130,540.000,175.920,cell,blank
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,10,Common IV Meds Cheat Sheet,hydromorphone,Hydromorphone,,Hydromorphone,59.967,180.456,111.943,188.781,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,10,Common IV Meds Cheat Sheet,hydromorphone,Hydromorphone,Moderate Pain,0.5–1mg IV,163.197,180.429,200.523,188.781,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,10,Common IV Meds Cheat Sheet,hydromorphone,Hydromorphone,Pain Dose Range,0.25–2mg IV,293.697,180.429,335.155,188.781,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,10,Common IV Meds Cheat Sheet,hydromorphone,Hydromorphone,Sedation,,422.999,175.920,540.000,191.790,cell,blank
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,10,Common IV Meds Cheat Sheet,otfc,OTFC,,OTFC,59.778,195.639,79.182,202.299,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,10,Common IV Meds Cheat Sheet,otfc,OTFC,Merged medication instructions,800μg pop: between cheek and gum,163.188,195.630,281.748,204.081,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,10,Common IV Meds Cheat Sheet,opioid-overdose,Opioid overdose,,Opioid overdose,59.778,210.999,112.792,219.342,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,10,Common IV Meds Cheat Sheet,opioid-overdose,Opioid overdose,Merged medication instructions,Naloxone: Dilute 0.4mg (1mL) with 9mL normal saline. Give 1ml slowly. Repeat dose PRN,163.449,211.008,456.739,219.441,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,10,Common IV Meds Cheat Sheet,benzodiazepine-overdose,Benzodiazepine overdose,,Benzodiazepine overdose,59.949,226.416,143.971,234.642,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,10,Common IV Meds Cheat Sheet,benzodiazepine-overdose,Benzodiazepine overdose,Merged medication instructions,"Flumazenil:
+▪ Draw 1mL (0.5mg)
+▪ Dilute with 4mL sterile water (0.1mg/mL)
+▪ Give 3mL/0.3mg over 15 seconds
+▪ Additional 1mL/0.1mg every 1 minute PRN
+Maximum dose, 1mg/h (can cause seizures)",163.449,226.416,336.839,296.421,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,10,Common IV Meds Cheat Sheet,scope-note,,Table note,"The moderate-pain category follows this clinical practice guideline philosophy: Prolonged field care analgesia/sedation should begin with smaller
+amounts of a drug first: START LOW, GO SLOW. The doses are not all inclusive; therefore, the dose by weight or a safe range is also included.",59.456,303.270,529.327,320.196,glyph,header
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,10,Common IV Meds Cheat Sheet,abbreviations,,Abbreviations,"IV, intravenous; OTFC, oral transmucosal fentanyl citrate; PRN, as needed.",54.670,326.102,293.698,332.972,glyph,header

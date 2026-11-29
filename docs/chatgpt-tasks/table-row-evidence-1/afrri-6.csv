@@ -1,0 +1,116 @@
+pdf_file,physical_page,table,row_id,row_label,column_header,cell_text,x_min_pt,y_min_pt,x_max_pt,y_max_pt,box_kind,status
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,37,Table 6. Dose Schedules for Drug or Treatment Modalities.,header-p37,,Treatment,Treatment,200.520,170.460,275.760,184.140,cell,header
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,37,Table 6. Dose Schedules for Drug or Treatment Modalities.,header-p37,,Dosage,Dosage,275.760,170.460,411.300,184.140,cell,header
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,37,Table 6. Dose Schedules for Drug or Treatment Modalities.,r01,Acetylcysteine (NAC),Treatment,Acetylcysteine (NAC),200.520,184.140,275.760,204.480,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,37,Table 6. Dose Schedules for Drug or Treatment Modalities.,r01,Acetylcysteine (NAC),Dosage,"FDA does not specify age. IV 300 mg/kg in
+5% dextrose in water over 24 hours.",275.760,184.140,411.300,204.480,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,37,Table 6. Dose Schedules for Drug or Treatment Modalities.,r02,"Deferoxamine
+(DFOA)",Treatment,"Deferoxamine
+(DFOA)",200.520,204.480,275.760,258.120,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,37,Table 6. Dose Schedules for Drug or Treatment Modalities.,r02,"Deferoxamine
+(DFOA)",Dosage,"FDA does not specify age. Deferoxamine
+mesylate injectable; IM is preferred. 1 g IM
+or IV (2 ampules) slowly (15 mg kg⁻¹ h⁻¹);
+repeat as indicated as 500 mg IM or IV
+every 4 h x 2 doses; then 500 mg IM or IV
+every 12 h for 3 days.",275.760,204.480,411.300,258.120,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,37,Table 6. Dose Schedules for Drug or Treatment Modalities.,r03,"Diethylenetriamine-
+pentaacetate
+(DTPA, calcium or
+zinc)",Treatment,"Diethylenetriamine-
+pentaacetate
+(DTPA, calcium or
+zinc)",200.520,258.120,275.760,357.480,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,37,Table 6. Dose Schedules for Drug or Treatment Modalities.,r03,"Diethylenetriamine-
+pentaacetate
+(DTPA, calcium or
+zinc)",Dosage,"Adults: IV 1 g in 5 mL IV push over 3–4
+minutes, or IV infusion over 30 minutes,
+diluted in 250 mL of 5% dextrose in water,
+Ringer’s lactate, or normal saline (NS).
+
+Nebulized inhalation: 1g in 1:1 dilution
+with sterile water or NS.
+
+Children under 12 years: 14 mg kg⁻¹ IV
+as above, not to exceed 1 g.
+
+IM: 1 g can be given with procaine to
+reduce pain (not FDA approved).",275.760,258.120,411.300,357.480,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,37,Table 6. Dose Schedules for Drug or Treatment Modalities.,r04,Dimercaprol (BAL),Treatment,Dimercaprol (BAL),200.520,357.480,275.760,394.560,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,37,Table 6. Dose Schedules for Drug or Treatment Modalities.,r04,Dimercaprol (BAL),Dosage,"FDA does not specify age. IM 300 mg per
+vial for deep IM use, 2.5 mg kg⁻¹ (or less)
+every 4 h for 2 days, then twice daily for 1
+day, then daily for days 5–10.",275.760,357.480,411.300,394.560,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,37,Table 6. Dose Schedules for Drug or Treatment Modalities.,r05,"Edetate calcium
+disodium (EDTA)",Treatment,"Edetate calcium
+disodium (EDTA)",200.520,394.560,275.760,423.000,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,37,Table 6. Dose Schedules for Drug or Treatment Modalities.,r05,"Edetate calcium
+disodium (EDTA)",Dosage,"FDA does not specify age. Ca-EDTA; 1000
+mg m⁻² d⁻¹ added to 500 mL D5NS infused
+over 8–12 hours.",275.760,394.560,411.300,423.000,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,37,Table 6. Dose Schedules for Drug or Treatment Modalities.,r06,Penicillamine,Treatment,Penicillamine,200.520,423.000,275.760,451.800,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,37,Table 6. Dose Schedules for Drug or Treatment Modalities.,r06,Penicillamine,Dosage,"FDA does not specify age. Oral: 250 mg
+daily between meals and at bedtime. May
+increase to 4 or 5 g daily in divided doses.",275.760,423.000,411.300,451.800,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,38,Table 6. Dose Schedules for Drug or Treatment Modalities.,header-p38,,Treatment,Treatment,202.140,146.160,276.840,159.660,cell,header
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,38,Table 6. Dose Schedules for Drug or Treatment Modalities.,header-p38,,Dosage,Dosage,276.840,146.160,411.840,159.660,cell,header
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,38,Table 6. Dose Schedules for Drug or Treatment Modalities.,r07,"Phosphorus therapy:
+Potassium phos-
+phate, dibasic",Treatment,"Phosphorus therapy:
+Potassium phos-
+phate, dibasic",202.140,159.660,276.840,221.400,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,38,Table 6. Dose Schedules for Drug or Treatment Modalities.,r07,"Phosphorus therapy:
+Potassium phos-
+phate, dibasic",Dosage,"Oral: 250 mg phosphorus per tablet.
+
+Adults: 1–2 tabs oral four times daily with
+full glass of water each time, with meals
+and at bedtime.
+
+Children over 4 years: 1 tab orally four
+times daily.",276.840,159.660,411.840,221.400,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,38,Table 6. Dose Schedules for Drug or Treatment Modalities.,r08,Potassium iodide (KI),Treatment,Potassium iodide (KI),202.140,221.400,276.840,257.760,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,38,Table 6. Dose Schedules for Drug or Treatment Modalities.,r08,Potassium iodide (KI),Dosage,"Oral: Tablets or liquid. Drug dose varies
+between 16 mg and 130 mg daily depend-
+ing on age, thyroid exposure level, and
+whether pregnant or lactating.",276.840,221.400,411.840,257.760,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,38,Table 6. Dose Schedules for Drug or Treatment Modalities.,r09,"Propylthiouracil
+(PTU)",Treatment,"Propylthiouracil
+(PTU)",202.140,257.760,276.840,277.920,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,38,Table 6. Dose Schedules for Drug or Treatment Modalities.,r09,"Propylthiouracil
+(PTU)",Dosage,"FDA does not specify age. Oral: 50 mg
+tabs, 2 tabs three times daily for 8 days.",276.840,257.760,411.840,277.920,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,38,Table 6. Dose Schedules for Drug or Treatment Modalities.,r10,Prussian blue,Treatment,Prussian blue,202.140,277.920,276.840,306.720,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,38,Table 6. Dose Schedules for Drug or Treatment Modalities.,r10,Prussian blue,Dosage,"Oral: Adults and adolescents 3 g three
+times daily. Children 2–12 years: 1 g three
+times daily.",276.840,277.920,411.840,306.720,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,38,Table 6. Dose Schedules for Drug or Treatment Modalities.,r11,"Radium and
+strontium therapy",Treatment,"Radium and
+strontium therapy",202.140,306.720,276.840,363.960,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,38,Table 6. Dose Schedules for Drug or Treatment Modalities.,r11,"Radium and
+strontium therapy",Dosage,"Aluminum hydroxide. PO: 60–100 mL
+once. 10% calcium chloride suspension.
+Adults: IV; 200 mg to 1 g every 1–3 d, slow
+IV, not to exceed 1 mL min⁻¹
+
+Calcium gluconate. PO: 10 g powder in a
+30-cc vial; add water and drink.",276.840,306.720,411.840,363.960,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,38,Table 6. Dose Schedules for Drug or Treatment Modalities.,r12,"Sodium bicarbonate
+(for uranium only)",Treatment,"Sodium bicarbonate
+(for uranium only)",202.140,363.960,276.840,384.480,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,38,Table 6. Dose Schedules for Drug or Treatment Modalities.,r12,"Sodium bicarbonate
+(for uranium only)",Dosage,Oral or IV.,276.840,363.960,411.840,384.480,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,38,Table 6. Dose Schedules for Drug or Treatment Modalities.,r13,"Succimer (DMSA)
+(Chemet)",Treatment,"Succimer (DMSA)
+(Chemet)",202.140,384.480,276.840,445.680,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,38,Table 6. Dose Schedules for Drug or Treatment Modalities.,r13,"Succimer (DMSA)
+(Chemet)",Dosage,"FDA-approved pediatric dosing: Start dos-
+age at 10 mg kg⁻¹ or 350 mg m⁻² oral
+every 8 h for 5 days. Reduce frequency of
+administration to 10 mg kg⁻¹ or 350 mg
+m⁻² every 12 h (two-thirds of initial daily
+dosage) for an additional 2 weeks of thera-
+py. A course of treatment lasts 19 days.",276.840,384.480,411.840,445.680,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,38,Table 6. Dose Schedules for Drug or Treatment Modalities.,r14,Water diuresis,Treatment,Water diuresis,202.140,445.680,276.840,457.560,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,38,Table 6. Dose Schedules for Drug or Treatment Modalities.,r14,Water diuresis,Dosage,Oral: Fluids more than 3–4 L d⁻¹,276.840,445.680,411.840,457.560,cell,verified
