@@ -2,6 +2,10 @@
 
 Newest first. Three lines per cycle: health, actions, needs owner.
 
+## 2026-11-29 00:30 (owner: S-tier answers)
+- Queued `grounded-answer-1` (B, priority, stage 1 before `pc-parity-2`), `mesh-link-1` + `chunk-scope-carry-1` first in C,
+  `claim-labels-1` in D after `kit-audit-10`. Published methods only; app code untouched.
+
 ## 2026-11-29 00:10 (status + refill)
 - Health: NPU and GPU queues running, Lane B's llama-server up; RAM 0.4 GB. A, D, E working; **B idle (parity blocker),
   C idle (backlog done)**. 24 unmerged `chatgpt/*` branches.
