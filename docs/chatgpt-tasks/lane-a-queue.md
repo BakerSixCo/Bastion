@@ -12,7 +12,7 @@ text, `ai/CheckedAnswer.kt`, `ai/QueryPlan.kt`, Meshtastic device pages and rout
 committed, start the next one (standing order). Each task branches from `origin/claude/hello-e9r4rq` unless its spec
 says otherwise.
 
-**ORDER NOW (Claude, 23:30):** finish `ui-tour-1` → **`identify-ask-guard-1`** (quick) → **`checked-answer-eval-5k`** → **`article-answer-block-1`** → `bundle-historic-tier-1` → `kit-packs-1` → `combined-retrieval-1` → `eval-trim-alias-1` → `radio-one-message-1` → `zim-eval-14-1` → `kit-coverage-holdout-2` → `release-smoke-fix-1` → `stream-order-apply-1` → `normalize-fix-2` → Section D. `release-package-2` only when the answer gates show 0 wrong. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
+**ORDER NOW (Claude, 23:55):** **48-hour backlog (owner 2026-11-28 23:55: Claude is near its weekly limit; Fable returns about 2026-11-30 03:00).** Claude may not review or bless for a day. Keep working: finish the ordered tasks, then the rolling backlog at the end of this file, one commit per unit as it says. Never merge, never push, never touch owner-gated zones. Check in as usual. Order: finish `ui-tour-1` → `identify-ask-guard-1` → `checked-answer-eval-5k` → `article-answer-block-1` → `bundle-historic-tier-1` → `kit-packs-1` → `combined-retrieval-1` → `eval-trim-alias-1` → `radio-one-message-1` → `zim-eval-14-1` → `kit-coverage-holdout-2` → `release-smoke-fix-1` → `stream-order-apply-1` → Section D UI tasks (`a11y-insets-1`, `perf-statfs-1`, `perf-libsearch-1`, `feat-reader-textsize-1`, `a11y-semantics-1`, `gui-icon-1`, `mem-tilecache-1`, `perf-strictmode-1`, `test-lint-1`) → **rolling A** below. `release-package-2` only when the answer gates show 0 wrong.
 
 | # | Task | Spec |
 |---|---|---|
@@ -339,3 +339,12 @@ Usual retrieval gates unchanged.
 **`claude/identify-ask-guard-1`** (`2a315e2`) moves the check to the start of `AskSession.answer()`. Build it, run the JVM
 tests, and on the emulator ask o05's wording: the refusal and IDENTIFY reason appear with **no model load and no plan**
 (logcat `stage=identify` and no "Understanding the question" stage). A general question still answers normally.
+
+## Rolling A (48-hour backlog, one branch and commit per item)
+
+1. **`ui-fix-N`:** every problem `ui-tour-1/index.md` lists (clipped text, content under the status bar, overlap,
+   contrast), one fix per branch `chatgpt/ui-fix-<n>`, with a before/after screenshot. UI code only; no change to Ask's
+   answer logic, cards, flows, `ai/CheckedAnswer.kt`, `ai/QueryPlan.kt` or route math.
+2. **`sideways-N`:** Ask, Mesh and Library sideways with the keyboard open (never tested): fix what breaks, one per branch.
+3. **`device-gate-N`:** after each of your app-code branches, run `RetrievalEvalTest`, `ZimRetrievalEvalTest` (WikiMed
+   only) and the 61-trap set on it and put the numbers in its report.

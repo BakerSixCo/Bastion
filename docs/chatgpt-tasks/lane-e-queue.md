@@ -11,7 +11,7 @@ downloads.** Rules: `AGENTS.md`, `CLAUDE.md`. **No app-code changes.** Every res
 and every report states what the simulator does not model. Work in order. When a task is committed, start the next
 one (standing order). Branch each from the previous one so `tools/meshsim-eval/` carries forward.
 
-**ORDER NOW (Claude, 23:30):** **`kit-30`** → `kit-31` (`kit-20` waits for the owner's regions; `kit-11b` is an optional owner download). Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
+**ORDER NOW (Claude, 23:55):** **48-hour backlog (owner 2026-11-28 23:55: Claude is near its weekly limit; Fable returns about 2026-11-30 03:00).** Claude may not review or bless for a day. Keep working: finish the ordered tasks, then the rolling backlog at the end of this file, one commit per unit as it says. Never merge, never push, never touch owner-gated zones. Check in as usual. Order: `kit-30` → `kit-31` → **rolling E** below (`kit-20` waits for the owner's regions; `kit-11b` is an optional owner download). Staged batches wait for Claude's acceptance; keep staging.
 
 | # | Task | Spec |
 |---|---|---|
@@ -135,3 +135,17 @@ answers lean on these.
 
 USDA APHIS and extension (public) material on livestock in disasters, sheltering and evacuating animals, and common
 livestock emergencies, where not already covered by `kit-21`'s animal sources.
+
+## Rolling E: `kit-gap-sweep` (48-hour backlog, one commit per 5 topics)
+
+For each topic: check `tools/kit/sources.json` for a current official source; if none, stage one (government,
+Distribution A or free to share, notice recorded word for word) under `tools/kit/incoming/<date>/gap-sweep-<n>/`. Usual
+boundaries. Topics, in order: wound care and infection; fractures and splinting; eye injuries; dental emergencies
+(official only); emergency childbirth (official); sanitation and latrines (CDC/WHO WASH); household water storage;
+generator and carbon-monoxide safety (CPSC/CDC); wildfire smoke (EPA/AirNow); earthquakes (USGS/FEMA); winter storms (NWS);
+power outages and medical devices (FDA); insulin and medicine storage without power (FDA/CDC); diabetes, asthma and
+seizure emergencies (CDC); tick-borne disease; mosquito-borne disease; hantavirus and plague (CDC; Idaho-relevant);
+radiation emergencies (CDC/REMM); chemical emergencies (CDC); avalanche safety (USFS/NWS); ice safety; boating and cold
+water (USCG); signaling and distress (USCG); knots and rope (Army); vegetable gardening and seed saving (extension);
+small engines and chainsaw safety (OSHA/USFS); solar and battery safety (DOE/NREL); sewing and clothing repair
+(extension); pet first aid (official); food safety after floods (USDA).
