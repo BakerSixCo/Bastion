@@ -2,6 +2,10 @@
 
 **All three widths return 13/14 on the WikiMed fixture.** Width 3 gains CPR and loses Burn, then exposes one additional trap to risk-3 evidence. Width 8 keeps all width-5 fixture verdicts and the same total risk-3 exposure, with some risk-3 passages moving earlier. The two confirmed tuning targets supply no qualifying passage in the final five at any tested width.
 
+## Queue dependency
+
+As of 18:58 local time on 2026-11-28, `enrichment-zim-notes-1` is waiting for the completed Appropedia notes. The job still reports `running`. Its JSONL grew between consecutive checks and held 9,586 newline-terminated records at the later check. The uncapped relevant-only queue estimates about 22,300 articles. The producer has yet to emit its completion line. Retrieval with the complete notes remains untested.
+
 ## Scope and implementation
 
 **Tested on PC.** The setting changes the full-text limit **per eligible archive**. In `Retriever.kt:94,200`, the default normal text limit is five and wide mode doubles it. `ZimLibrary.kt:215–239` asks native search for up to four times the requested width on its strict query, then ranks and limits each archive's full-text candidates. Fallback queries use the requested width. Retriever prepends the existing title suggestions and deduplicates the combined articles by lowercase title at `Retriever.kt:97`. That union can hold more than the numeric width. The title path and final passage selection remain the ordinary mirror implementation. The three trials make fresh native text calls at each actual width.
