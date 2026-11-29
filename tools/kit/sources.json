@@ -2515,6 +2515,72 @@
         "https://www.nature.scot/doc/protecting-trees-beavers-using-wire-mesh SHA-256 bbd9e60da93a705fb22f2ab524a071a01f89aee073044aceeca92b2f2d004394",
         "HTML content selection: default main content region"
       ]
+    },
+    {
+      "id": "who-standard-ipc-static",
+      "file": "reference/WHO-Standard-Precautions-Aide-Memoire-2022.pdf",
+      "title": "Standard precautions for the prevention and control of infections: aide-memoire",
+      "publisher": "World Health Organization",
+      "edition": "2022-06-20",
+      "sha256": "a54ca1150fb78987e3ffe4d756c909a8d90b7f8e19d9449def67e81fe803e163",
+      "origin": "url",
+      "url": "https://cdn.who.int/media/docs/default-source/mca-documents/nbh/enc-course/revised-resources/supplemental-materials/infection-prevention/who-ipc-aide-memoire-standard-precautions.pdf",
+      "licence": "This work is available under the CC BY-NC-SA 3.0 IGO licence.",
+      "tier": "reference",
+      "flags": [
+        "infection-prevention"
+      ]
+    },
+    {
+      "id": "who-unicef-community-hand-hygiene",
+      "file": "reference/WHO-UNICEF-Community-Hand-Hygiene-Executive-Summary-2025.pdf",
+      "title": "Guidelines on hand hygiene in community settings, executive summary",
+      "publisher": "World Health Organization and UNICEF",
+      "edition": "2025",
+      "sha256": "3c108ba44a6e2da3dffced279c8ad0f85a0196a6eb5e6f3c875e083661f69425",
+      "origin": "url",
+      "url": "https://cdn.who.int/media/docs/default-source/wash-documents/hand-hygiene/hand-hygiene-guidelines_executive-summary.pdf",
+      "licence": "Licence: CC BY-NC-SA 3.0 IGO.",
+      "tier": "reference",
+      "flags": [
+        "infection-prevention"
+      ]
+    },
+    {
+      "id": "who-tertiary-ipc-assessment",
+      "file": "reference/WHO-IPC-Tertiary-Facilities-Assessment-2023.pdf",
+      "title": "Assessment tool on infection prevention and control minimum requirements for tertiary health care facilities",
+      "publisher": "World Health Organization",
+      "edition": "2023",
+      "sha256": "72640b43789a99f7623b392d0dfadc76fa7387b7f249e6b7699d7ba826a3c955",
+      "origin": "url",
+      "url": "https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/ipc/ipc-global-survey-2023/who-uhl-ihs-ipc-2023.5-eng.pdf",
+      "licence": "This work is available under the CC BY-NC-SA 3.0 IGO license.",
+      "tier": "reference",
+      "flags": [
+        "infection-prevention"
+      ]
+    },
+    {
+      "id": "ukhsa-adult-social-care-outbreaks",
+      "file": "UKHSA-Managing-Outbreaks-in-Adult-Social-Care.md",
+      "title": "Managing outbreaks in adult social care settings",
+      "publisher": "UK Health Security Agency and Department of Health and Social Care",
+      "edition": "2026-10-28",
+      "sha256": "b4421ffc3a7194b77ed4698ca310c9570dc195ed0f0452a699e2532837046fc0",
+      "origin": "derived",
+      "url": "https://www.gov.uk/government/publications/infection-prevention-and-control-ipc-in-adult-social-care-asc/managing-outbreaks-in-adult-social-care-settings",
+      "licence": "This publication is licensed under the terms of the Open Government Licence v3.0 except where otherwise stated.",
+      "tier": "own",
+      "flags": [
+        "england",
+        "infection-prevention"
+      ],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://www.gov.uk/government/publications/infection-prevention-and-control-ipc-in-adult-social-care-asc/managing-outbreaks-in-adult-social-care-settings SHA-256 56ebc06d3d421f936eabfe846151c794bc149433c1ccd7ebbfe2ea4e8c84be07",
+        "HTML content selection: govspeak"
+      ]
     }
   ]
 }
