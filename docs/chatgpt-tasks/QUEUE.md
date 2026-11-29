@@ -191,6 +191,14 @@ needs a decode or OCR pass). `kit-9-claude`: **27 trapping files, 80 MB**: AFWA 
 photocopied.") + 22 species guides (no own notice; Claude's call: free-to-share via the introduction, tier REFERENCE as
 an association, trapping pack), USDA APHIS Technical Series beaver and coyote and the foothold/cage-trap risk assessments
 (OFFICIAL). Accepted into the kit only after Lane D's `staged-kit-audit-1`.
+`kit-10-claude`: **TC 3-21.75** Warrior Ethos and Soldier Combat Skills (2013, 54 MB, Distribution A) and **ATP 3-21.8**
+Infantry Rifle Platoon and Squad (2024 + C1 2025, 27 MB, Distribution A). ATP 3-37.34 Survivability Operations is **not
+public** (CAC login, `DR_d`): dropped. **Claude's trim decision (explosives boundary):** TC 3-21.75 remove PDF 245-276
+(ch. 14 mines/demolitions/breaching, ch. 15 UXO/IED types) but **keep 277-279** (avoid/mark/report safety), remove 136-141
+(grenade-first building entry and room clearing, hand grenades), 170 (M203), 174-177 (MK 19, M72/AT4/M141), 288 (IED
+explosive capacities); keep A-2 (mine policy) and A-7 (report form). ATP 3-21.8 remove PDF 523-554 (App. D shoulder-launched
+munitions) and 470-474 (HE mortar effects); keep 199 (definitions only) and the patrolling chapter (one-line mentions).
+Applied with `kit.py trim` at acceptance.
 
 **ZIM safety findings (`zim-safety-values-1`, Lane D, 20:34):** (1) the FAS Military Medicine bundle's **Navy Corpsman
 2000 handbook prints adult CPR 15:2 / 5:1 at 80-100/min**, in an OFFICIAL-tier source → `bundle-historic-tier-1` (A) makes
