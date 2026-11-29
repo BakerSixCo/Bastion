@@ -2117,6 +2117,101 @@
         "source-url-unrecorded",
         "licence-unconfirmed"
       ]
+    },
+    {
+      "id": "army-soldier-health-and-fitness",
+      "file": "Army-ATP-6-22.5-Soldier-Health-and-Fitness-2016.pdf",
+      "title": "A Leader\u2019s Guide to Soldier Health and Fitness (ATP 6-22.5)",
+      "publisher": "Headquarters, Department of the Army",
+      "edition": "2016-02",
+      "sha256": "64f3d8ce593f6c61b5e926daca2e5ecb2ac010a0d1a4de0c8a0acf3cf3bfa444",
+      "origin": "url",
+      "url": "https://safety.army.mil/Portals/0/Documents/ON-DUTY/MILITARYOPERATIONSANDTRAINING/Standard/A_Leaders_Guide_to_Soldier_Health_and_Fitness.pdf",
+      "licence": "Approved for public release; distribution is unlimited.",
+      "tier": "own",
+      "flags": []
+    },
+    {
+      "id": "nctsn-ncptsd-psychological-first-aid",
+      "file": "reference/NCTSN-NCPTSD-Psychological-First-Aid-2006.pdf",
+      "title": "Psychological First Aid: Field Operations Guide, second edition",
+      "publisher": "National Child Traumatic Stress Network and National Center for PTSD",
+      "edition": "2006",
+      "sha256": "ec33967dd4e3113ce70a2b9a4f241e43bcd06548b92a32bcf89bc27d026ee7fc",
+      "origin": "url",
+      "url": "https://www.ptsd.va.gov/disaster_events/for_providers/PFA/PFA_V2.pdf",
+      "licence": "Unchanged, credited, no-fee redistribution expressly permitted by the notice on PDF page 2. Adaptation or commercial use requires permission.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "cvm-animal-doctor",
+      "file": "reference/CVM-Where-There-Is-No-Animal-Doctor-English.pdf",
+      "title": "Where There Is No Animal Doctor (English, revised edition)",
+      "publisher": "Christian Veterinary Mission",
+      "edition": "2021",
+      "sha256": "6562c40a1073dcf6ca2d64baecd16d7be1c2330499adb46f73ab8fedbd925923",
+      "origin": "url",
+      "url": "https://cvm.org/Files/Books/WTINAD%20English%20A4%20Oct%2023%202024.pdf",
+      "licence": "PDF page 3 permits copying, reproduction or adaptation to meet local needs with credit to CVM and the authors, free or at cost and not for profit.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "jts-k9-responsibilities",
+      "file": "JTS-K9-Healthcare-Provider-Responsibilities-2026.pdf",
+      "title": "Healthcare Provider Responsibilities (K9 CPG: 1)",
+      "publisher": "Joint Trauma System, Defense Health Agency",
+      "edition": "2026-06-22",
+      "sha256": "4cd9690f376b922218a4aa4e667d3482256c89378d2759b37bbbef167f8b49ec",
+      "origin": "url",
+      "url": "https://jts.health.mil/assets/docs/cpgs/K9_Healthcare_Provider_Responsibilities_CPG_C1_22_Jun_2026.pdf",
+      "licence": "U.S. government work under 17 U.S.C. \u00a7\u00a7101, 105. No separate work-level release notice identified.",
+      "tier": "own",
+      "flags": []
+    },
+    {
+      "id": "defra-goat-welfare",
+      "file": "Defra-Code-of-Recommendations-Goat-Welfare-2023.pdf",
+      "title": "Code of recommendations for the welfare of livestock: goats",
+      "publisher": "UK Department for Environment, Food & Rural Affairs",
+      "edition": "2023-08-15",
+      "sha256": "30723185126cd67454de68507f6c72bd7b68c8c77f4909e9bef2f27edd0261d2",
+      "origin": "url",
+      "url": "https://assets.publishing.service.gov.uk/media/64a2d59545b6a2000c3d47bd/Code_of_recommendations_for_the_welfare_of_livestock_goats.pdf",
+      "licence": "Open Government Licence v3.0, except where otherwise stated, per Defra's companion HTML edition.",
+      "tier": "own",
+      "flags": [
+        "england"
+      ]
+    },
+    {
+      "id": "defra-sheep-welfare",
+      "file": "Defra-Code-of-Recommendations-Sheep-Welfare-2023.pdf",
+      "title": "Code of recommendations for the welfare of livestock: sheep (PB5162)",
+      "publisher": "UK Department for Environment, Food & Rural Affairs",
+      "edition": "2003-08",
+      "sha256": "6d883b6fb9ae5d3e1d418e2829300791dcaece28c8e16a7c877c0bb8cc028ef5",
+      "origin": "url",
+      "url": "https://assets.publishing.service.gov.uk/media/63d298018fa8f53fead8ee8c/Code_of_recommendations_for_the_welfare_of_livestock_-_sheep.pdf",
+      "licence": "\u00a9 Crown Copyright July 2002 PB5162. Open Government Licence v3.0, except where otherwise stated, per Defra's companion HTML edition.",
+      "tier": "own",
+      "flags": [
+        "england"
+      ]
+    },
+    {
+      "id": "jts-k9-normal",
+      "file": "JTS-K9-Normal-Clinical-Parameters-2025.pdf",
+      "title": "Normal Clinical Parameters for MWDs (K9 CPG: 02), v1.2",
+      "publisher": "Joint Trauma System, Defense Health Agency",
+      "edition": "2025-05-05",
+      "sha256": "78900884b376a9f96de1cdc76fa2831f7e63cae6ffd81424a03f46ade5d57707",
+      "origin": "url",
+      "url": "https://jts.health.mil/assets/docs/cpgs/Normal_Clinical_Parameters_MWD_c2_05_May_2025_v1.2.pdf",
+      "licence": "U.S. government work under 17 U.S.C. \u00a7\u00a7101, 105. No separate work-level release notice identified.",
+      "tier": "own",
+      "flags": []
     }
   ]
 }
