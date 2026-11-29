@@ -11,7 +11,7 @@ card and flow text and on the kit and manifest.** You write evidence, never word
 the owner decides. Work in order. When a task is committed, start the next one (standing order). Branch each from the
 previous one so `tools/safety-audit/` carries forward.
 
-**ORDER NOW (Claude, 20:40):** **`dosing-audit-2`** → `historic-content-2` → **`bundle-safety-sweep-1`** → **`staged-kit-audit-1`** → `kit-audit-N` as Claude accepts batches. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
+**ORDER NOW (Claude, 21:45):** **`kit-audit-2`** (gate for Claude's kit acceptance) → `misprint-scan-1` → `historic-bundles-list-1` → `kit-audit-N` as batches land. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
 
 | # | Task | Spec |
 |---|---|---|
@@ -124,3 +124,24 @@ held for a garbled text layer), `kit-9-claude/` (27 AFWA trapping BMP and USDA A
 lands). Run the safety-values, dosing and first-aid comparators on each staged file against the current kit,
 report contradictions and anything outside the owner's boundaries (firearms beyond handling/maintenance/marksmanship/law;
 biological beyond defensive/medical). Claude reads this before accepting the files.
+
+## `kit-audit-2`: audit the rest of the staged batches (priority: Claude accepts after this)
+
+Same as `staged-kit-audit-1`, for Lane E's `kit-21` and `kit-13` … `kit-19` in
+`C:/Users/owner/StudioProjects/Bastion-chatgpt5/tools/kit/incoming/2026-11-28/` (read-only). Rank contradictions with the
+current kit, outdated life-safety instructions, text-layer defects and anything outside the owner's boundaries.
+
+## `misprint-scan-1`: find printed dose and unit misprints across the whole kit
+
+`dosing-audit-2` found "Ceftriaxone 2mg IV q24h" (2 g intended) in a current JTS guideline and "dopamine (2.5 kg/minute)"
+in SOF 2001. These pass the answer checks because the number is in the source. Scan every kit document for doses whose
+magnitude or unit is implausible for the drug and route (compare with every other mention of the same drug in the kit,
+and flag mass units like kg in a dose, mcg/mg/g mismatches, arithmetic that does not reproduce). Output, worst first:
+file, physical page, verbatim text, the comparison that shows the misprint. Claude adds confirmed pages to the answer
+block list.
+
+## `historic-bundles-list-1`: the bundle-historic candidate list, ready to paste
+
+From `bundle-safety-sweep-1`, write every bundle PDF that should become a labelled fallback in the exact format of the
+planned `library/historic-bundles.json` (`{"zim": "<zim filename prefix>", "path": "<archive path>", "reason": "..."}`),
+one entry per document, with the finding that justifies it. Claude reviews and commits the list.

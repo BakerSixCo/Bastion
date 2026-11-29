@@ -2,6 +2,12 @@
 
 Newest first. Three lines per cycle: health, actions, needs owner.
 
+## 2026-11-28 21:45 (cycle 12)
+- Health: NPU, GPU running; RAM 0.6 GB. **S4 and S5 emptied their queues and are in `idle_wait`** (the loop works). S1, S2, S3
+  still no check-in after the owner's re-paste prompt at ~21:20.
+- Actions: read `staged-kit-audit-1`, `bundle-safety-sweep-1`, kit-17..19. Refilled D (`kit-audit-2`, `misprint-scan-1`,
+  `historic-bundles-list-1`) and E (`kit-22`, `kit-23`, `kit-24`). Kit acceptance waits for `kit-audit-2`.
+
 ## 2026-11-28 21:15 (cycle 11)
 - Health: NPU, GPU running; RAM 0.6 GB, C: 215 GB. S4 on `bundle-safety-sweep-1`, S5 on `kit-17` (kit-13..16 staged, kit-11b
   declined -> Claude helper). **S1, S2, S3: no check-in or commit for ~2 h** (Lane A device gates blocked).
