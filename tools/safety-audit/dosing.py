@@ -311,7 +311,7 @@ def review_leads(value, sentence, all_values, context):
     return tuple(leads)
 
 
-def scan_medications(source, page_number, raw_page, aliases, names):
+def scan_medications(source, page_number, raw_page, aliases, names, *, location=None):
     fragments = tuple(snippets(raw_page))
     animal_care = bool(ANIMAL_CARE.search(SPACE.sub(" ", raw_page)))
     for index, (offset, quote, sentence) in enumerate(fragments):
@@ -345,7 +345,8 @@ def scan_medications(source, page_number, raw_page, aliases, names):
             if label_offset is not None:
                 assert raw_page[label_offset:label_offset + len(label_quote)] == label_quote
             yield Reading(
-                source, page_number if source.document.casefold().endswith(".pdf") else None,
+                source, location if location is not None else (
+                    page_number if source.document.casefold().endswith(".pdf") else None),
                 raw_page.count("\n", 0, offset) + 1, offset, quote, drug.canonical,
                 drug.spelling, "same excerpt" if local else "adjacent heading",
                 label_quote, label_offset, value, tuple(details.items()), leads,
