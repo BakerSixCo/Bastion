@@ -844,5 +844,34 @@
       11
     ],
     "reason": "The text layer represents a degree symbol as a zero and yields a 750 F-looking value. The rendered original clearly shows 75 °F for a baking-stage temperature."
+  },
+  {
+    "file": "WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf",
+    "pages": [
+      83,
+      334,
+      346
+    ],
+    "reason": "The published ketamine drop-rate equivalence implies a drop factor that the passage does not state. The factor printed in a separate hemorrhage table is explicitly scoped to that table. Legacy p. 83 detaches the named plain formulation from its row values. P. 334 gives a per-site volume that depends on the stock defined on p. 333."
+  },
+  {
+    "file": "WHO-Model-List-Essential-Medicines-24th-2025.pdf",
+    "pages": [
+      10,
+      53,
+      60
+    ],
+    "reason": "The original ORS formulation table treats mEq and mmol as interchangeable for neutral glucose and multivalent citrate. The same extracted page also separates an adjacent zinc strength from its label and indication. P. 10 splits the antidote product form across the drug name. P. 60 places the distinct co-packaged strengths ahead of their component labels in PdfBox."
+  },
+  {
+    "file": "WHO-ICRC-Basic-Emergency-Care-2018.pdf",
+    "pages": [
+      202,
+      206,
+      226,
+      236,
+      237
+    ],
+    "reason": "P. 202's fixed child anaphylaxis row lacks a weight band and has a neighboring separately scoped asthma row. Pp. 206 and 236 need clinical, route and formulation conditions for their pediatric analgesic frequency. P. 206 omits a drop factor for a standalone conversion. PdfBox p. 226 joins off-crop trauma text to the visible pediatric airway panel. On p. 237 the pediatric analgesic sentence is duplicated off-crop from p. 236."
   }
 ]
