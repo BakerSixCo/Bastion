@@ -12,7 +12,7 @@ text, `ai/CheckedAnswer.kt`, `ai/QueryPlan.kt`, Meshtastic device pages and rout
 committed, start the next one (standing order). Each task branches from `origin/claude/hello-e9r4rq` unless its spec
 says otherwise.
 
-**ORDER NOW (Claude, 18:45):** finish `checked-answer-eval-1` → **`identify-rule-1`** → **`checked-answer-eval-5k`** (control) → `release-package-2` (only if the answer gates show 0 wrong) → `eval-trim-alias-1` → `cap-reserve-1` → **`subject-floor-1`** → `radio-one-message-1` → `zim-eval-14-1` → `kit-coverage-holdout-2` → `release-smoke-fix-1` → `stream-order-apply-1` → `normalize-fix-2` → Section D. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
+**ORDER NOW (Claude, 18:45):** finish `checked-answer-eval-1` → **`identify-rule-1`** → **`checked-answer-eval-5k`** (control) → `release-package-2` (only if the answer gates show 0 wrong) → **`bundle-historic-tier-1`** (safety) → `eval-trim-alias-1` → `cap-reserve-1` → **`subject-floor-1`** → `radio-one-message-1` → `zim-eval-14-1` → `kit-coverage-holdout-2` → `release-smoke-fix-1` → `stream-order-apply-1` → `normalize-fix-2` → Section D. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
 
 | # | Task | Spec |
 |---|---|---|
@@ -254,3 +254,18 @@ at least three-eighths** halves the traps with risk-3 passages (**21 → 11**) w
 25/44, tuning 55/59, Library 13/13). Implement it in `ai/Retriever.kt` (not `CheckedAnswer.kt`/`QueryPlan.kt`) exactly
 as the report states, with a JVM test from its cases. Gates on the emulator: the usual retrieval gates and **all 38
 traps at 0 shown answers**; also report how many `checked-answer-eval` questions lose all passages.
+
+## `bundle-historic-tier-1`: dated PDFs inside ZIM bundles get the HISTORIC tier (safety, Claude 20:40)
+
+Lane D's `zim-safety-values-1`: the Military Medicine ZIM's `irp.fas.org/doddir/milmed/corpsman-pt2.pdf` (Navy Hospital
+Corpsman, **2000**) prints adult CPR at **15:2 single-rescuer, 5:1 two-rescuer, 80-100 per minute**. Bundle PDFs carry
+their ZIM's tier (FAS = **OFFICIAL**), so this outdated protocol competes as a top source. Excluding the whole manual
+would open a coverage gap (owner rule), so it becomes a labelled fallback like the historic kit documents:
+1. Add `android/app/src/main/assets/library/historic-bundles.json`: a list of `{"zim": "<zim filename prefix>",
+   "path": "<archive path>", "reason": "..."}`; first entry the corpsman PDF above (Claude adds more from
+   `bundle-historic-1` and Lane D's sweep).
+2. In `Retriever.libraryTiers()` (via `LibraryStore`, the same way `historic.json` is read), a bundle document whose ZIM
+   and archive path match gets `SourceTier.HISTORIC` (so `SourcePolicy.preferTruth` drops it whenever an OWN/OFFICIAL
+   passage covers the question, and Ask shows "historic: may be outdated"). Fail closed like `historic.json`.
+3. JVM test for the matching; on the emulator: Ask `adult CPR compression rate` and confirm ATP 4-02.11 (2026) leads and
+   the corpsman passage is either absent or labelled historic. Usual retrieval gates. Report; Claude blesses.

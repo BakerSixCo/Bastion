@@ -184,6 +184,12 @@ is owner-gated (not in the manifest, so historic enforcement cannot reach it) bu
 found its plain-lidocaine ceiling of **50 cc of 1% = 500 mg**, against WHO's **4 mg/kg (240 mg at 60 kg)**. Lane D's
 `gated-docs-safety-1` audits all 8 gated documents.
 
+**ZIM safety findings (`zim-safety-values-1`, Lane D, 20:34):** (1) the FAS Military Medicine bundle's **Navy Corpsman
+2000 handbook prints adult CPR 15:2 / 5:1 at 80-100/min**, in an OFFICIAL-tier source → `bundle-historic-tier-1` (A) makes
+dated bundle PDFs a labelled fallback; (2) CDC Yellow Book 2024 heat-stroke temperature conversion error; (3) CDC frostbite
+bath 104-108 °F vs Army TB MED 508 2026; (4) the already-excluded `ships.pdf` (confirmed); (5) WikiMed boil-water altitude
+cutoff. (2), (3) and (5) are ZIM articles: Claude proposes an article-level answer exclusion to the owner.
+
 **Safety findings in the owner-gated documents (`gated-docs-safety-1`, Lane D, 20:25; Claude to triage, owner decides):**
 SOF Medical Handbook 2001 (becoming HISTORIC = labelled fallback in `kit-7`): a **printed unit defect in the dopamine entry
 (PDF p. 414)**; plain-lidocaine ceiling 500 mg vs WHO 240 mg; **snakebite suction and constricting band, which JTS
