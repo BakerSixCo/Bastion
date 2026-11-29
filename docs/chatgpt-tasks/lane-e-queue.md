@@ -11,7 +11,7 @@ downloads.** Rules: `AGENTS.md`, `CLAUDE.md`. **No app-code changes.** Every res
 and every report states what the simulator does not model. Work in order. When a task is committed, start the next
 one (standing order). Branch each from the previous one so `tools/meshsim-eval/` carries forward.
 
-**ORDER NOW (Claude, 11-29 00:10):** Claude is near its weekly limit and may not review or bless for a day; keep working, one commit per unit, never merge or push, never touch owner-gated zones, check in as usual. **Each list below ends in an open-ended loop: do not go idle while it has units left.** Order: finish the `kit-gap-sweep` topic list → **rolling E2** below (`kit-20` waits for the owner's regions; `kit-11b` is an optional owner download). Staged batches wait for Claude's acceptance; keep staging. **Check phone storage budget: report the staged total in every commit.**
+**ORDER NOW (Claude, 11-29 11:10):** Claude is near its weekly limit and may not review or bless for a day; keep working, one commit per unit, never merge or push, never touch owner-gated zones, check in as usual. **Each list below ends in an open-ended loop: do not go idle while it has units left.** Order: **`page-hygiene-N`** (below; the wrong answers include quiz pages passed off as instructions) → resume rolling E2 whenever new flags arrive. (`kit-20` waits for the owner's regions; `kit-11b` is an optional owner download.)
 
 | # | Task | Spec |
 |---|---|---|
@@ -160,3 +160,14 @@ small engines and chainsaw safety (OSHA/USFS); solar and battery safety (DOE/NRE
    not. 5 per commit.
 3. **`edition-check-N`:** for every document in `tools/kit/sources.json`, check whether the publisher has a newer edition;
    record it and stage the newer one (the old one stays until Claude decides). 20 documents per commit.
+
+## `page-hygiene-N`: find the pages that should never feed an answer (one commit per 10 documents)
+
+`answer-review-2` found a rattlesnake answer built from a **multiple-choice quiz page** (FAS corpsman workbook, p. 224)
+and answers built from out-of-context fragments. For every PDF in `tools/kit/sources.json`, alphabetical, classify each
+page by code first (patterns: numbered questions with a-d options, "answer key", "review questions", "test your
+knowledge", tables of contents, indexes, glossaries, reference lists, forms, blank or scan-only pages), then confirm
+by reading: list every page that is not instructional prose in the exact `answer-block.json` format (`{"file": ...,
+"pages": [...], "reason": "quiz" | "answer key" | "contents" | "index" | "glossary" | "references" | "form" | "blank"}`).
+Pages stay readable in the Library; this only keeps them out of AI answers. Never flag a page that also contains
+instructions.

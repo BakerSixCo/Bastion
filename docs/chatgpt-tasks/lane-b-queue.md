@@ -12,7 +12,7 @@ math. **Never look at or tune on `tools/model-eval/kit-coverage-v1-holdout.json`
 committed, start the next one (standing order). Branch each task from the previous task's branch so your mirror
 carries forward.
 
-**ORDER NOW (Claude, 11-29 07:50):** Claude is near its weekly limit and may not review or bless for a day; keep working, one commit per unit, never merge or push, never touch owner-gated zones, check in as usual. **Each list below ends in an open-ended loop: do not go idle while it has units left.** **Parity gate dropped:** llama.cpp on the PC and LiteRT-LM on the phone decode differently, and seeding moved full agreement only 88 -> 92/155, so stop work on parity. PC results now **rank** options; the winner is confirmed on the emulator by Lane A after the owner approves the app change. Order: finish the stage you are on → **`read-these-rank-1`** (owner priority 11-29; retrieval mirror only, no GPU) → **`grounded-answer-1` stage 2** on the PC with Gemma as the stand-in checker → **stage 1 with the purpose-built checkers: they are ready** (owner-approved, Claude 08:28): `C:/Users/ccie5/StudioProjects/Bastion/tools/kit/pc-eval/checkers/`, manifest `checkers.json` (pinned commits, SHA256, licences): MiniCheck RoBERTa-L, DeBERTa-v3-L, Flan-T5-L and HHEM-2.1-Open, plus the flan-t5-base tokenizer HHEM loads. Rules: use the **authors' own scoring code** (MiniCheck's package from its GitHub at a pinned commit; HHEM's repo code) rather than a reimplementation; install CPU PyTorch + transformers from PyPI into a separate venv in your worktree, versions pinned; MiniCheck's `pytorch_model.bin` only with `weights_only=True`; read HHEM's modeling code before `trust_remote_code`, point its tokenizer at the local `google__flan-t5-base` folder, `HF_HUB_OFFLINE=1`. RAM is tight: run one checker at a time, CPU or OpenVINO, and stop the llama-server while they run. Report each checker against the Gemma baseline on `claim-labels-1`, plus seconds per claim and quantized size → stage 3 → `eval-sweep-1` answer cells (ranking only) → rolling B2. MiniCheck ships `pytorch_model.bin` (pickle): load only with `torch.load(..., weights_only=True)`. GPU rules as before. **Claude 10:25:** (1) Stage 1 with the purpose-built checkers **moved to Lane C** (`checker-eval-1`): skip it. (2) **Strict scope as a hard filter is dropped:** it cut displays 51 → 5, and MeSH linked only 3 of the 9 wrong-scope cases while removing correct hits. Keep heading/MeSH scope as a **ranking signal only**; scope-bypass X is the main arm. (3) Use Lane C's ICU structured splitter (`sentence-split-1`: 29 errors in 300 vs your heuristic's 38). (4) Lane D reviews your 166-display packet (`answer-review-2`).
+**ORDER NOW (Claude, 11-29 11:10):** Claude is near its weekly limit and may not review or bless for a day; keep working, one commit per unit, never merge or push, never touch owner-gated zones, check in as usual. **Each list below ends in an open-ended loop: do not go idle while it has units left.** **The blind review changed the plan:** today's path showed 51 with **31 wrong**; quote-first X showed 71 with **42 wrong** (`answer-review-2`). The wrong answers come from the passages the search hands the model (quiz pages, the wrong condition, sunburn text for a Tylenol question), so the fix is **retrieval relevance**, by the industry-standard method: candidate search, then a **cross-encoder reranker**, with a relevance threshold. Order: **`kit3-zero-1`** (quick) → **`rerank-1`** (critical path) → `rerank-answers-1` → `read-these-rank-2` → rolling B2. Strict scope stays dropped; Lane C runs the fact checkers. GPU and llama-server rules as before.
 
 | # | Task | Spec |
 |---|---|---|
@@ -305,3 +305,32 @@ empty panel (**must be 21/21**), traps whose panel would mislead (hand-checked),
 1-2 sentences to show from each passage (term overlap over ICU sentences, Lane C's `sentence-split-1`) and check that
 they contain the question's subject. Choose the best rule with 21/21 empty absent panels; write it Kotlin-ready with
 test vectors for Lane A.
+
+## `kit3-zero-1`: why every read-these rule found 0 of 44 kit-3 documents (quick)
+
+`read-these-rank-1`: even rule A (subject words in the body) found **0/44** expected kit-3 files while finding 37/59
+tuning files. Find out whether the kit-3 documents are missing from the mirror database (accepted after it was built),
+named differently, or never retrieved, and fix the mirror before `rerank-1` measures anything.
+
+## `rerank-1`: cross-encoder reranking (critical path; established method, not an invention)
+
+Standard retrieval pipeline: take the current top **50** candidates (FTS + subject floor as today), score each
+(question, passage) pair with a **cross-encoder reranker**, keep the top 5 above a threshold. Candidates, all open:
+the local **Qwen reranker** already on the PC (639 MB, from your inventory), **bge-reranker-v2-m3** (BAAI, Apache-2.0)
+and a small **ms-marco MiniLM cross-encoder** (Apache-2.0) as the phone-sized floor. Models and software come through
+Claude: list exactly what you need (repo, commit, file, size) in your report and Claude fetches it; use the checker venv
+`tools/kit/pc-eval/checkers/.venv` (PyTorch CPU + Transformers, being set up 11-29 11:10) for anything PyTorch.
+Measure on kit-3, tuning and questions-v2 (never the holdout): hit@1/@5, the 9 wrong-scope and the quiz-page cases from
+`answer-review-2` (are their bad passages pushed out of the top 5?), absent questions where every candidate falls
+below the threshold, seconds per question on CPU, and the int8 size. Recommend a model and a threshold.
+
+## `rerank-answers-1`: rerun the PC answer gate with the reranked passages
+
+Today's path and quote-first X, with the winning reranker's top 5, on questions-v2 + the 61 traps; produce a new blind
+packet for Lane D (`answer-review-3`) exactly like stage 2. This is the number that decides the release.
+
+## `read-these-rank-2`: the read-these panel with the reranker's threshold
+
+Rule E kept absent questions empty but found only 5/59 tuning documents. Use the reranker score as the relevance rule:
+the panel shows sources above the threshold, empty otherwise. Same gates (21/21 absent empty, 0 misleading traps), and
+report hit@3 against rule E.

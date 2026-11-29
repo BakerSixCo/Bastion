@@ -214,3 +214,8 @@ and report per arm: shown, supported, weak, **wrong**. Wrong answers are the num
 
 Then split the extractive (X) arm's displays into claims and label them as in `claim-labels-1`, so Lane C can score the
 purpose-built checkers on the new format.
+
+## `answer-review-3`: blind review of the reranked answers (when Lane B's `rerank-answers-1` lands)
+
+Same protocol as `answer-review-2`: grade everything blind, freeze, unblind, report shown / supported / weak / wrong
+per arm. Until it lands, continue the order above.
