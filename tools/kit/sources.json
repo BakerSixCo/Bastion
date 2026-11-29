@@ -2368,6 +2368,37 @@
       "licence": "U.S. government work under 17 U.S.C. \u00a7\u00a7101, 105. No separate work-level release notice identified.",
       "tier": "own",
       "flags": []
+    },
+    {
+      "id": "doj-safe-firearms-storage",
+      "file": "DOJ-Safe-Storage-of-Firearms-2024.pdf",
+      "title": "Safe Storage of Firearms",
+      "publisher": "U.S. Department of Justice",
+      "edition": "2024-01",
+      "sha256": "8f02233966a1723a6d53ff1cbe990f4b42506902d03d2156190de71c545e2374",
+      "origin": "url",
+      "url": "https://www.justice.gov/media/1337981/dl",
+      "licence": "U.S. government work. No separate document-level licence. DOJ website copyright policy applies subject to separately credited material.",
+      "tier": "own",
+      "flags": [
+        "firearms"
+      ]
+    },
+    {
+      "id": "idaho-hunter-education-rules",
+      "file": "Idaho-IDAPA-13.01.02-Hunter-Education-and-Mentoring.pdf",
+      "title": "IDAPA 13.01.02: Rules Governing Mandatory Education, Mentored Hunting, and Shooting Ranges",
+      "publisher": "Idaho Department of Fish and Game / Idaho Office of the Administrative Rules Coordinator",
+      "edition": "2025-07-01",
+      "sha256": "b0208e2c12a0d728393e1ead5e7fe4e701af3a25d3261c180a4b67a79af83f84",
+      "origin": "url",
+      "url": "https://files.dfm.idaho.gov/dfm-admin-website/rules/current/13/130102.pdf",
+      "licence": "State administrative rule text in the public domain under the government edicts doctrine. No separate notice printed.",
+      "tier": "own",
+      "flags": [
+        "firearms",
+        "idaho"
+      ]
     }
   ]
 }
