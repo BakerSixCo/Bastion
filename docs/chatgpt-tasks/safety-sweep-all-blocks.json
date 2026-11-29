@@ -163,5 +163,56 @@
       50
     ],
     "reason": "The granular chlorine paragraph lacks a clear label-strength and contact-time condition. The separate iodine paragraph lacks applicable precautions noted by installed CDC guidance."
+  },
+  {
+    "file": "HHS-Ships-Medicine-Chest-2003-kit-trim.pdf",
+    "pages": [
+      48,
+      122,
+      246,
+      248
+    ],
+    "reason": "The delivered trim retains the older avulsed-tooth sequence without the primary-tooth condition, and separate obsolete CPR and unresponsive choking checklist pages. The approved trim only removed original pp. 264–267. Retained p. 48 gives a categorical heatstroke temperature that is not a reliable exclusion threshold under newer Army heat diagnosis guidance."
+  },
+  {
+    "file": "FDA-Potassium-Iodide-Guidance-2001.pdf",
+    "pages": [
+      9,
+      10
+    ],
+    "reason": "The printed table and surrounding prose differ at exact dose-related eligibility boundaries, and both installed text caches lose equality signs from the rendered table."
+  },
+  {
+    "file": "FDA-Potassium-Iodide-QA-2002.pdf",
+    "pages": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "reason": "The actionable pages are visibly marked Draft — Not for Implementation. The retrieved threshold glyphs also lose equality at verified locations."
+  },
+  {
+    "file": "FEMA-Are-You-Ready-P-2064-2020.pdf",
+    "pages": [
+      15
+    ],
+    "reason": "Older generic post-outage refrigerated medicine discard language lacks the newer FDA life-sustaining medicine and no replacement exception."
+  },
+  {
+    "file": "FEMA-ORNL-6404-Simplified-Wood-Gas-Generator-1989.pdf",
+    "pages": [
+      78
+    ],
+    "reason": "Older vehicle wood-gas CO first aid and enclosed-garage context are unsuitable as current generic exposure response or portable-generator guidance."
+  },
+  {
+    "file": "HHS-CHEMM-SALT-Triage-2026.md",
+    "lines": [
+      52,
+      114
+    ],
+    "reason": "Flattened chart labels and questions lose the original branch relationships. Use attributable explanatory material with responder and incident context."
   }
 ]
