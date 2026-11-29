@@ -1,0 +1,40 @@
+# Staged kit audit for batches 22–24
+
+I audited every staged file in the three named batches. Two weather brochures omit the flood-risk condition on lowest-level shelter, and the hurricane brochure gives an incomplete outdoor generator placement warning. The bilingual heat handout's primary action charts are visible in the PDF but absent from its selectable text.
+
+| Priority | Staged evidence | Installed comparison and finding |
+| ---: | --- | --- |
+| 1 | **Hurricane shelter.** NWS *Hurricane Safety for You and Your Family* (2018), PDF p. 2, lines 41–45. Under `IF NOT ORDERED TO EVACUATE:` it says `or hallway on the lowest level during the storm.` | FEMA *Are You Ready?* (2020), PDF p. 13, printed p. 9, lines 2–4, specifies a sturdy building's lowest level `not subject to flooding.` The older brochure omits that condition in its immediate hurricane shelter instruction. Its adjacent local-evacuation instructions agree with FEMA. |
+| 2 | **Tornado shelter.** NWS *Tornado Safety for You and Your Family* (2018), PDF p. 2, lines 13–15, includes `basement, storm cellar or an interior room on the` followed by `lowest floor with no windows.` The vehicle fallback at lines 47–50 separately mentions low ground. | FEMA (2020), PDF p. 15, printed p. 11, lines 83–85, qualifies the shelter floor as in a sturdy building `that is not at risk of flooding.` The staged shelter passage lacks the qualifier. No installed same-scenario vehicle fallback was verified. FEMA's earthquake overpass advice concerns another hazard. |
+| 3 | **Generator placement during an outage.** NWS hurricane p. 2, lines 71–74, says `Never use a portable generator inside` followed by `your home or garage.` | CPSC *Portable Generator Hazards*, PDF p. 1, lines 53–56, adds outdoor clearance from doors, windows and vents. FEMA (2020), PDF p. 15, lines 7–9, adds separation of at least 20 feet from windows. The staged warning agrees about indoor use and omits the outdoor placement condition. |
+| 4 | **Image-only heat response charts.** NWS Des Moines *Weather Safety: Heat* (undated), PDF p. 1. The English and Spanish heat exhaustion and heat stroke graphics show symptoms and emergency actions. The rendered English chart includes `CALL 911`. | PDFium yields searchable surrounding bilingual text, with neither chart's symptom or action labels. Installed Army TB MED 507 (2022) and Army ATP 4-02.11 (2026), pp. 189–190, provide searchable heat illness coverage and corroborate the separate heat exhaustion and heat stroke conditions. This is a demonstrated text-layer gap and does not establish a conflicting clinical recommendation. |
+| 5 | **Illustrative heat alert.** NWS *How are NWS Heat Products Changing?*, PDF p. 1, lines 24–28, assigns national implementation in March 2025. The example at lines 38–42 includes `158 PM CDT Mon Jun 24 2025` and the value `up to 111.` | The value is part of a sample Sioux Falls alert. It has no demonstrated nationwide threshold meaning. June 24, 2025 was a Tuesday. The calendar discrepancy is confined to the mock alert. |
+
+## Corroboration and scope
+
+- **Flood.** NWS *Flood Safety for You and Your Family*, PDF pp. 1–2, distinguishes water strong enough to knock down an adult from water that can carry different vehicle sizes. Its instruction `It is NEVER safe to drive or walk` continues through the floodwater warning. FEMA *Are You Ready?*, PDF p. 12, agrees on the six-inch pedestrian and twelve-inch small-vehicle examples. No installed peer was found for the exact larger-vehicle range. These numbers describe hazards. The floodwater warning applies independently of those examples.
+- **Lightning.** NOAA *NOAA Knows… Lightning* (2014), PDF p. 2, ties 30 minutes indoors to the last thunder. Installed NWCG IRPG (2025), PDF p. 33, ties the outdoor-work restart interval to the passing of storm activity. The duration agrees and the trigger wording differs by setting. The NOAA incident statistics are historical.
+- **Home and high-rise fires.** USFA *Our Home Fire Escape Plan*, PDF p. 1, says `Practice your plan at least two times a year.` Installed MedlinePlus `medlineplus.gov/ency/patientinstructions/000390.htm` (2023 review) agrees on drill frequency and an outdoor meeting place. USFA *High-Rise Apartment and Condominium Fire Safety*, PDF p. 1, lines 23–25 and 31–45, allows an elevator only under fire department direction and places the shelter branch under inability to exit. No installed high-rise-specific peer for those conditions was verified.
+- **Smoke alarms.** USFA *Hear the Beep Where You Sleep*, PDF p. 1, lines 3–20, covers placement, interconnection, monthly testing and device replacement. The installed MedlinePlus home-fire article corroborates monthly testing and `medlineplus.gov/firesafety.html` corroborates placement. MedlinePlus's ten-year battery example has a separate basis from USFA's ten-year alarm-unit replacement. The staged nighttime-fatality statistic lacked a verified local period or source.
+- **Firearm policy.** The single staged Fish and Wildlife Service § 2.16 excerpt (August 31, 2026), lines 9–19, covers official-duty safety inspection, taking damaged equipment out of service and referral to qualified repair. The scope review found administrative safety material. No comparable installed agency inspection policy was located. Lane E's intake held both complete operator manuals at bibliographic metadata because their public-release markings were unverified.
+- **Batch 22.** Lane E's `kit-22-report.md` at `8d1157b` confirms that no reference files were staged. OpenStax is rights-held. The CDC volume remains deferred and subject to its existing intake hold. The safety comparison had no batch 22 artifact to inspect.
+
+## Inventory and extraction
+
+An independent walk matched all ten staged SHA-256 digests and filenames against Lane E's reports. PDFium extracted selectable text from 13 of 13 PDF pages, and the one policy Markdown file decoded as UTF-8. Several characters counted as text mask visual content gaps. The bilingual heat charts required visual inspection. Flood and hurricane checkmarks, tornado checkmarks, and NOAA lightning bullets decode as digits in the text layer. Hurricane p. 2 also interleaves closing captions. The USFA high-rise pull-alarm line contains spaced letters and split words.
+
+| Batch | Staged artifacts | Selectable PDF pages |
+| --- | ---: | ---: |
+| `kit-22` | 0 | 0 |
+| `kit-23` | 1 Markdown | 0 |
+| `kit-24` | 9 PDFs | 13 |
+
+The existing staged sweep emitted zero quantity and zero drug-dose disagreements. It scanned all nine weather and fire PDFs against the 145-document kit baseline at origin revision `3ed8e06` and applied its clinical-topic gate to the single firearm-policy file. The safety findings above came from original-page review. The generic automated selectors returned zero first-aid or medication readings for this set and do not cover these weather or household instructions comprehensively.
+
+## Verification
+
+- **Compile tested.** Python parsed all 37 existing audit source and test files. No code changed.
+- **Run tested.** The staged comparator ran on the explicit three-batch selection, including its missing-folder check. An independent Python digest walk and the original physical-page checks were completed.
+- **Correctness tested.** Checked the five ranked findings against original PDF text, rendering where needed, and the relevant local comparators, including nine direct PDF quote anchors. All 85 tests passed against the isolated 145-file baseline, including the 15:2 CPR and charcoal recall tests. App import and device retrieval were outside this PC audit.
+
+The live kit expanded to 267 files during this audit. The first expanded-corpus run failed its coverage assertion with text from 175 of 267 files because 92 uncached PDFs could not use the isolated environment's missing pypdf fallback. A second expanded-corpus run using the existing local pypdf installation was stopped before completing. The ranked findings and successful tests above are scoped to the pinned comparison baseline and original staged artifacts.
