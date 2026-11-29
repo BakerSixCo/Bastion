@@ -10,7 +10,7 @@ math. **Never look at or tune on `tools/model-eval/kit-coverage-v1-holdout.json`
 committed, start the next one (standing order). Branch each task from the previous task's branch so your mirror
 carries forward.
 
-**ORDER NOW (Claude, 19:15):** **`conflict-in-top5-1`** → `combined-config-1` → `bundle-historic-1` → `enrichment-zim-notes-1` (when the GPU's Appropedia notes finish: 9,586 of ~22,300 at 18:58). Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
+**ORDER NOW (Claude, 19:15):** **`conflict-in-top5-1`** → `combined-config-1` → `bundle-historic-1` → `enrichment-zim-notes-1` (**unblocked**: the GPU finished 9,974 relevant Appropedia notes at ~19:30, `tools/gpu/out/zim-notes/appropedia_en_all_maxi_2026-02.jsonl` in the main checkout). Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
 
 | # | Task | Spec |
 |---|---|---|
