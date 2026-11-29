@@ -2117,6 +2117,97 @@
         "source-url-unrecorded",
         "licence-unconfirmed"
       ]
+    },
+    {
+      "id": "usfs-wood-fastenings",
+      "file": "USFS-Wood-Handbook-Chapter-8-Fastenings-2021.pdf",
+      "title": "Wood Handbook, Chapter 8: Fastenings (FPL-GTR-282)",
+      "publisher": "USDA Forest Service, Forest Products Laboratory",
+      "edition": "2021",
+      "sha256": "a594c30febba26f0fc346b02c96cb3fe4e11c705f0b968aedb20776a09a5a216",
+      "origin": "url",
+      "url": "https://research.fs.usda.gov/download/treesearch/62253.pdf",
+      "licence": "U.S. government publication. No separate work-level licence notice found.",
+      "tier": "own",
+      "flags": []
+    },
+    {
+      "id": "epa-plumbing-leaks",
+      "file": "EPA-WaterSense-Leak-Detection-and-Repair-2023.pdf",
+      "title": "WaterSense at Work, Section 2.2: Leak Detection and Repair",
+      "publisher": "U.S. Environmental Protection Agency",
+      "edition": "2023-11",
+      "sha256": "6dd3d8cbec94b5bc6d8c9fda37bd792ea78473d2c1904e90f5f43389180a1dd8",
+      "origin": "url",
+      "url": "https://www.epa.gov/system/files/documents/2023-11/ws-commercial-bmp-watersenseatwork_section2.2_leakdetectionandrepair.pdf",
+      "licence": "U.S. government publication. No separate work-level licence notice found.",
+      "tier": "own",
+      "flags": []
+    },
+    {
+      "id": "govinfo-machinery-guarding",
+      "file": "OSHA-29-CFR-1910.212-Machine-Guarding-2025.pdf",
+      "title": "29 CFR \u00a7 1910.212: General requirements for all machines",
+      "publisher": "U.S. Department of Labor, Occupational Safety and Health Administration",
+      "edition": "2025-07-01",
+      "sha256": "6a1ae0ac860e91b7c6622ae3004cd615482b3f0e04771f575e5ecc3ff220e2c2",
+      "origin": "url",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-212.pdf",
+      "licence": "Federal regulatory text in the U.S. public domain. No separate rights notice printed.",
+      "tier": "own",
+      "flags": []
+    },
+    {
+      "id": "osha-welding-requirements",
+      "file": "OSHA-29-CFR-1910.252-Welding-Cutting-and-Brazing.pdf",
+      "title": "29 CFR \u00a7 1910.252: General requirements for welding, cutting and brazing",
+      "publisher": "U.S. Department of Labor, Occupational Safety and Health Administration",
+      "edition": "2025-07-01",
+      "sha256": "9f7250cc58d9c53afe32d6ba32e7655e5b2d35fce8b85780582307fd142466a9",
+      "origin": "url",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-252.pdf",
+      "licence": "Federal regulatory text in the U.S. public domain. No separate rights notice printed.",
+      "tier": "own",
+      "flags": []
+    },
+    {
+      "id": "osha-concrete-masonry",
+      "file": "OSHA-29-CFR-1926-Subpart-Q-Concrete-and-Masonry-2025.pdf",
+      "title": "29 CFR Part 1926, Subpart Q: Concrete and Masonry Construction",
+      "publisher": "U.S. Department of Labor, Occupational Safety and Health Administration",
+      "edition": "2025-07-01",
+      "sha256": "ded2937ebacbecf92e8bfedbccb68a21c72ca851c638f60b4438c83979aefd71",
+      "origin": "url",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-part1926-subpartQ.pdf",
+      "licence": "Federal regulatory text in the U.S. public domain. No separate rights notice printed.",
+      "tier": "own",
+      "flags": []
+    },
+    {
+      "id": "cpsc-electrical-safety",
+      "file": "CPSC-513-Home-Electrical-Safety-Checklist.pdf",
+      "title": "Home Electrical Safety Checklist (CPSC Publication 513)",
+      "publisher": "U.S. Consumer Product Safety Commission",
+      "edition": "2015",
+      "sha256": "6cdf87362ede2d56ce2df27fe146a3f6aa8af628b89071fce3f008d05253ff2a",
+      "origin": "url",
+      "url": "https://www.cpsc.gov/s3fs-public/513.pdf",
+      "licence": "U.S. government publication. No separate work-level licence notice found.",
+      "tier": "own",
+      "flags": []
+    },
+    {
+      "id": "doe-car-maintenance",
+      "file": "DOE-EPA-Fuel-Saving-and-Vehicle-Maintenance-Tips-2026.pdf",
+      "title": "Save Money with our Gas Mileage Tips! (2026-G03039)",
+      "publisher": "U.S. Department of Energy and U.S. Environmental Protection Agency",
+      "edition": "2026",
+      "sha256": "ea5c1d9c66757ab4293701260fe9865ae370b72760671031c78a1b6df6e76c15",
+      "origin": "url",
+      "url": "https://www.fueleconomy.gov/feg/toolkit/pdfs/fuel_tips/2026-G03039-FEG-Gas-Tips.pdf",
+      "licence": "U.S. government publication. No separate work-level licence notice found.",
+      "tier": "own",
+      "flags": []
     }
   ]
 }
