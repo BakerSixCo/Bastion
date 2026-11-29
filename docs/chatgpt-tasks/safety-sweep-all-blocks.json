@@ -635,5 +635,51 @@
       3
     ],
     "reason": "The ten-day observation branch does not name species or health eligibility in the short clause. Hold it against standalone wildlife or generic animal waiting advice."
+  },
+  {
+    "file": "reference/NWS-During-Extremely-Cold-Weather.md",
+    "lines": [
+      62,
+      62
+    ],
+    "reason": "The original says to administer CPR when unconscious without requiring respiratory or circulatory assessment. Installed hypothermia references preserve those conditions, including severe-cold assessment."
+  },
+  {
+    "file": "reference/NHLBI-Living-with-High-Blood-Pressure.md",
+    "lines": [
+      160,
+      161
+    ],
+    "reason": "The delivered urgent stroke recognition sentence contains an embedded glossary definition before the action clause. The original HTML separates that definition as an embedded glossary element."
+  },
+  {
+    "file": "reference/MSU-Extension-Food-Safety-Deer-Processors-2026.pdf",
+    "pages": [
+      3
+    ],
+    "reason": "The four-hour danger-zone statement is in a commercial processing context. A detached household-outage answer would lose the stricter food and exposure conditions in installed USDA guidance."
+  },
+  {
+    "file": "reference/NHS-Cholera.md",
+    "lines": [
+      97,
+      97
+    ],
+    "reason": "The conjunction in the returned-traveler watery-diarrhea bullet can require vomiting when retrieved alone. The installed MedlinePlus cholera article accepts severe watery diarrhea without that qualifier as a reason to contact a provider."
+  },
+  {
+    "file": "reference/NIDDK-Concentracion-baja-glucosa-hipoglucemia-es.md",
+    "lines": [
+      165,
+      165
+    ],
+    "reason": "The oral carbohydrate example includes honey without an infant age boundary. The full self-care and inability-to-self-treat contexts should remain separate."
+  },
+  {
+    "file": "reference/NDSU-Food-Storage-Guide-FN579.pdf",
+    "pages": [
+      13
+    ],
+    "reason": "The baby-food table assigns two refrigerated days to unspecified formula. Installed MedlinePlus uses up to 24 hours for formula prepared at home and gives separate unopened-product conditions."
   }
 ]
