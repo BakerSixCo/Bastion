@@ -184,6 +184,13 @@ is owner-gated (not in the manifest, so historic enforcement cannot reach it) bu
 found its plain-lidocaine ceiling of **50 cc of 1% = 500 mg**, against WHO's **4 mg/kg (240 mg at 60 kg)**. Lane D's
 `gated-docs-safety-1` audits all 8 gated documents.
 
+**Bundle sweep (`bundle-safety-sweep-1`, 21:21):** outdated tourniquet advice ("release pressure every five minutes",
+"loosen about every 15 minutes") in the USMC *Wilderness Medicine Course* 2002 (Medicine ZIM) and *Nuclear War Survival
+Skills* 1987 (post-disaster ZIM); current ATP 4-02.11 2026 says never remove except by medical personnel. These join
+`historic-bundles.json` (A). **Staged audit (`staged-kit-audit-1`):** TC 3-21.75's 2013 cardiac-arrest passage is
+incomplete beside ATP 4-02.11 2026 (fallback ranking handles it); the USDA coyote guide's zoonosis list mixes pet-only
+parvovirus with rabies; the pistol TC's text layer is confirmed unusable (held).
+
 **Owner 21:30:** explosives pages in the Ranger Handbook (ch. 5) and TC 21-3 (pp. 46-47) **stay readable, blocked from AI
 answers** (answer block list); ATP 4-02.84 is an optional owner download.
 

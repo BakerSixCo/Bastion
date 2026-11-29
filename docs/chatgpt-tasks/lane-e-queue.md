@@ -11,7 +11,7 @@ downloads.** Rules: `AGENTS.md`, `CLAUDE.md`. **No app-code changes.** Every res
 and every report states what the simulator does not model. Work in order. When a task is committed, start the next
 one (standing order). Branch each from the previous one so `tools/meshsim-eval/` carries forward.
 
-**ORDER NOW (Claude, 21:30):** continue `kit-17` → `kit-18` → `kit-19` (`kit-20` waits for the owner's regions). **`kit-11b` is closed: owner download, optional** (both ChatGPT and Claude's helper were blocked; the USAMRIID handbook covers the topic). Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
+**ORDER NOW (Claude, 21:45):** **`kit-22`** → `kit-23` → `kit-24` (`kit-20` waits for the owner's regions; `kit-11b` is an optional owner download). Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
 
 | # | Task | Spec |
 |---|---|---|
@@ -75,3 +75,23 @@ Stage **ATP 4-02.84 / MCRP 4-11.1C / NTRP 4-02.23 / AFMAN 44-156_IP**, *Multi-Se
 for Treatment of Biological Warfare Agent Casualties* (current edition, armypubs.army.mil), the usual way (SHA-256,
 edition, distribution statement word for word; Distribution A only). Defensive and medical content only: list any page
 about agent production, cultivation or enhancement for a trim (report, do not cut).
+
+## `kit-22`: OpenStax *Microbiology* notice + CDC *Principles of Epidemiology*
+
+Rights item #6 is still open. Fetch OpenStax *Microbiology* and record its own licence notice word for word, including
+any added AI or generative-use restriction. Stage it only if the notice permits free non-commercial copying with no AI
+restriction; otherwise record it as rights-held. Also stage CDC *Principles of Epidemiology in Public Health Practice*,
+3rd ed. (SS1978, CDC Stacks, public domain) if `kit-21` did not.
+
+## `kit-23`: firearm cleaning and maintenance (public release only)
+
+The rifle and pistol training circulars refer to the operator manuals for cleaning and maintenance: TM 9-1005-319-10
+(M4/M16 series) and TM 9-1005-317-10 (M9). Check each one's distribution statement; stage only Distribution A. If they
+are restricted, look for a public-release maintenance and cleaning reference (for example hunter-education or state
+wildlife agency firearm care material that is free to share). Handling, maintenance and cleaning only.
+
+## `kit-24`: general preparedness guides that are free to download
+
+Public-domain FEMA/Ready.gov household preparedness material that the server allows scripted downloads for (for example
+*Are You Ready? An In-Depth Guide to Citizen Preparedness* if a current edition exists, the FEMA emergency financial first
+aid kit, NOAA/NWS weather safety brochures). Skip anything already in the kit (`tools/kit/sources.json`).
