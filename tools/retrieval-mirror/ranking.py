@@ -1,7 +1,7 @@
 """Query preparation, scoring and source policy from BASTION's Android retrieval."""
 
 from collections import Counter
-from collections.abc import Callable, Sequence
+from collections.abc import Callable, Sequence, Set
 from dataclasses import dataclass
 from enum import IntEnum
 import math
@@ -406,21 +406,26 @@ class Bm25:
         return sorted(kept, key=lambda row: row.score, reverse=True)
 
 
-# ai/SourceTier.kt:14–56
+# ai/SourceTier.kt:15–65
 class SourceTier(IntEnum):
     OWN = 0
     OFFICIAL = 1
     REFERENCE = 2
-    FORUM = 3
-    UNRATED = 4
+    HISTORIC = 3
+    FORUM = 4
+    UNRATED = 5
 
     @property
     def used_for_answers(self) -> bool:
-        return self <= SourceTier.REFERENCE
+        return self <= SourceTier.HISTORIC
 
     @property
     def is_truth(self) -> bool:
         return self <= SourceTier.OFFICIAL
+
+    @property
+    def is_fallback(self) -> bool:
+        return self in (SourceTier.REFERENCE, SourceTier.HISTORIC)
 
     @classmethod
     def for_zim(cls, file: str) -> "SourceTier":
@@ -433,6 +438,13 @@ class SourceTier(IntEnum):
             return cls.REFERENCE
         match = FROM_ZIM.search(provenance)
         return cls.for_zim(match[1]) if match else cls.OWN
+
+    @classmethod
+    def for_library_document(
+        cls, filename: str, provenance: str, historical_filenames: Set[str],
+    ) -> "SourceTier":
+        name = filename.rsplit("/", 1)[-1].rsplit("\\", 1)[-1]
+        return cls.HISTORIC if name in historical_filenames else cls.for_provenance(provenance)
 
 
 ZIM_RULES = (
@@ -449,7 +461,7 @@ FROM_ZIM = re.compile(r"\(([^()]+\.zim)\)")
 REFERENCE_DOCS_PROVENANCE = "From BASTION's reference docs folder"
 
 
-# ai/SourceTier.kt:61–108
+# ai/SourceTier.kt:67–116
 SAME_TEXT = 0.5
 STRONG = 0.5
 SHINGLE = 5
@@ -480,7 +492,7 @@ def prefer_truth(
     )
     allowed = (
         index for index, (tier, _) in enumerate(items)
-        if tier.used_for_answers and not (truth_covers and tier == SourceTier.REFERENCE)
+        if tier.used_for_answers and not (truth_covers and tier.is_fallback)
     )
     order = sorted(allowed, key=lambda index: (items[index][0], -scores[index] if scores is not None else index))
     kept_shingles: list[set[str]] = []
