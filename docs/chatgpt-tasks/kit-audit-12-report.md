@@ -1,0 +1,18 @@
+# Safety audit of Lane E gap-sweep batch 5
+
+The Wisconsin DNR release adds public natural-ice hazard awareness. Its caution that ice conditions can change quickly is intact. The notice supplies neither a safe thickness threshold nor an after-immersion escalation protocol. The Lane E intake report's reference to rescue escalation overstates what the staged text contains.
+
+| Review point | Staged evidence | Installed comparison and finding |
+| --- | --- | --- |
+| **Flotation readiness** | Wisconsin DNR, *No Ice Is 100% Safe*, February 19, 2026, line 23, says `take or wear a floatation device`. | U.S. Coast Guard *A Boater's Guide* (2023), physical p. 13, distinguishes carrying an accessible device from wearing it underway. Its cold-water survival section on p. 42 describes the benefit once immersed. Army TB MED 508 (2026), pp. 24 and 75, shows why sudden immersion leaves little time to act. This is a scope distinction. The boating publication does not establish a Wisconsin on-ice legal rule. Carrying a device and having its protection at immersion should not be treated as equivalent. |
+| **Accidental immersion and escalation** | Lines 17–33 contain recreational preparation reminders and refer readers to the DNR's fuller ice resource. The staged body gives no emergency-call, safe-rescuer or medical-assessment branch. | Installed MedlinePlus *Non-fatal drowning*, `000046.htm` (2023), lines 106, 115 and 119, addresses rescuers, emergency activation and medical assessment. MedlinePlus *Hypothermia*, `000038.htm` (2023), lines 79 and 97, and Army TB MED 508, p. 75, add cold-injury emergency scope. JTS *Drowning Management* (2025), pp. 7 and 20, separates trained care and rescuer safety. Use this notice for prevention evidence within its scope. The listed sources cover escalation separately. |
+| **Variable ice and local advice** | Lines 9–21 describe variable conditions, underlying current and localized thinning, and identify local monitoring. Line 29 warns about night travel. No value in this notice establishes a safe thickness or guarantees a crossing. | Installed NWS *Winter Weather Safety for You and Your Family*, p. 2, and Army TB MED 508, pp. 24 and 75, corroborate the cold-exposure hazard. They do not supply a matched Wisconsin recreational site assessment. No verified same-condition contradiction or quantitative threshold emerged. |
+| **Extracted references** | Lines 31 and 33 preserve the names of the trail report and the more detailed DNR ice-safety page, while the staged Markdown omits their destination attributes. | The pinned HTML contains both links. This is a local extract limitation. The excerpt's own surveillance and guidance boundaries remain visible. |
+
+## Verification
+
+- **Compile.** This report has no application or tool changes to compile.
+- **Run tested.** The 2,212-byte staged file matched Lane E's manifest, report and review copy. The SHA-256 of its publisher HTML matched the pinned input. Python's HTML parser found all 13 substantive staged lines in publisher order after removing Markdown bullet markers and normalizing whitespace. The inherited staged quantity, dosing and first-aid scan ran against 301 installed manifest entries and returned zero strict disagreement leads. Python tests ran 85 cases, with 81 passing and four live-kit fixtures skipped.
+- **Correctness checked.** Reviewed the public prevention and medical escalation scope against the cited local sources. The audit did not test live conditions, application ingestion or device retrieval.
+
+Staged file SHA-256 `7112a41d644b6c1c5d59c39297edb819e1d07c676b839c90b6c4b060380c2b11`. Publisher HTML SHA-256 `9afe08c7b9494ff24c969a92462921cdda9be8546546d8ff5111d41f0d94bd47`.
