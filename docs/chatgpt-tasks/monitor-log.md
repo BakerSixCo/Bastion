@@ -2,6 +2,12 @@
 
 Newest first. Three lines per cycle: health, actions, needs owner.
 
+## 2026-11-28 23:58 (handoff: Claude near its weekly limit)
+- State: all five lanes working with 48-hour rolling backlogs; NPU ~59 h queued; GPU paused for Lane B's PC answer gate
+  (Lane B restarts the GPU queue). Kit 301 verified. Answer gate failed (18 wrong of 43 at 20,000); identify rule blessed.
+- Paused: Claude's hourly cycle, blessing and kit acceptance. Next monitor (Fable ~2026-11-30 03:00) starts with: review
+  `chatgpt/*` branches newer than this entry, accept staged kit batches after Lane D audits, restart GPU if still stopped.
+
 ## 2026-11-28 22:55 (cycle 14)
 - Health: NPU running; **GPU queue stopped by Claude at 22:50** (window for Lane B's PC answer gate; RAM 0.5 -> 10 GB free).
   S1 on `identify-rule-1` (device), S3, S4 working; S2 and S5 idle -> refilled.
