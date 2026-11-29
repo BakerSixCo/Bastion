@@ -1,0 +1,694 @@
+pdf_file,physical_page,table,row_id,row_label,column_header,cell_text,x_min_pt,y_min_pt,x_max_pt,y_max_pt,box_kind,status
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r01,,GENERIC NAME,GENERIC NAME,126.50,345.07,187.92,350.97,glyph,header
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r01,,CLASS,CLASS,243.50,345.07,269.77,350.98,glyph,header
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r01,,DOSE/ROUTE,DOSE/ROUTE,310.06,345.07,361.94,350.98,glyph,header
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r01,,INDICATION,INDICATION,404.52,345.07,449.99,350.97,glyph,header
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r01,,NOTES,NOTES,498.89,345.07,525.37,350.98,glyph,header
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r02,Systemic Antibiotics,,Systemic Antibiotics,282.17,359.71,360.09,367.19,glyph,header
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r03,metronidazole,GENERIC NAME,metronidazole,132.65,375.11,182.02,380.91,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r03,metronidazole,CLASS,Antibiotic,229.76,375.11,262.15,380.91,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r03,metronidazole,DOSE/ROUTE,"7.5 mg/kg PO/IV q 6 hrs
+(maximum 4 grams qd)",289.27,370.38,373.92,387.11,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r03,metronidazole,INDICATION,Anaerobic infections,388.32,375.01,460.06,380.91,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r03,metronidazole,NOTES,,468.75,367.75,554.75,387.25,cell,blank
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r04,gentamicin,GENERIC NAME,gentamicin,138.14,394.97,176.03,402.35,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r04,gentamicin,CLASS,Antibiotic,229.75,394.97,262.17,400.77,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r04,gentamicin,DOSE/ROUTE,"3-5 mg/kg/day IV in
+divided doses",289.17,390.25,357.26,405.33,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r04,gentamicin,INDICATION,Gram (–) infections,388.74,394.87,456.02,402.35,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r04,gentamicin,NOTES,"Monitor peak and
+trough levels",471.80,390.35,532.85,406.91,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r05,ciprofloxacin,GENERIC NAME,ciprofloxacin,135.31,414.73,178.88,422.12,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r05,ciprofloxacin,CLASS,Antibiotic,229.72,414.83,262.09,420.63,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r05,ciprofloxacin,DOSE/ROUTE,500 mg PO/IV qd,289.14,414.72,349.60,422.21,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r05,ciprofloxacin,INDICATION,"Bacterial prophylaxis
+when neutropenic",388.34,410.21,464.03,426.68,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r05,ciprofloxacin,NOTES,,468.75,407.25,554.75,427.25,cell,blank
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r06,ampicillin,GENERIC NAME,ampicillin,141.05,434.63,173.14,441.92,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r06,ampicillin,CLASS,Antibiotic,229.74,434.63,262.17,440.43,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r06,ampicillin,DOSE/ROUTE,"150-200 mg/kg/day in
+divided doses q 3-4 hrs",289.17,429.97,371.24,446.54,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r06,ampicillin,INDICATION,Gram (+) infections,388.74,434.53,456.26,442.01,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r06,ampicillin,NOTES,,468.75,427.25,554.75,447.00,cell,blank
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r07,vancomycin,GENERIC NAME,vancomycin,136.18,454.49,177.72,461.87,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r07,vancomycin,CLASS,Antibiotic,229.70,454.49,262.07,460.29,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r07,vancomycin,DOSE/ROUTE,1 gram IV q 12 hrs,289.66,454.46,354.31,461.87,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r07,vancomycin,INDICATION,Gram (+) infections,388.66,454.39,456.24,461.87,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r07,vancomycin,NOTES,"Monitor peak and
+trough levels",471.80,449.93,532.85,466.49,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r08,Topical Antibiotics,,Topical Antibiotics,285.65,470.15,356.61,477.42,glyph,header
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r09,mafenide acetate,GENERIC NAME,mafenide acetate,127.07,494.53,187.51,500.43,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r09,mafenide acetate,CLASS,Antibiotic,229.72,494.63,262.07,500.43,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r09,mafenide acetate,DOSE/ROUTE,Apply 1/16” qd or bid,288.85,494.53,362.09,502.01,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r09,mafenide acetate,INDICATION,"Gram (-) and gram
+(+) infections,
+including
+pseudomonas",388.74,480.73,454.02,515.72,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r09,mafenide acetate,NOTES,"Adjunctive therapy for
+patients with second-
+degree and third-
+degree burns",471.66,480.73,549.01,515.81,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r10,silver sulfadiazine,GENERIC NAME,silver sulfadiazine,125.89,532.81,188.31,538.71,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r10,silver sulfadiazine,CLASS,Antibiotic,229.63,532.91,262.00,538.71,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r10,silver sulfadiazine,DOSE/ROUTE,Apply 1/16” qd or bid,288.78,532.81,362.06,540.29,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r10,silver sulfadiazine,INDICATION,"Gram (-) and gram
+(+) infections,
+including
+pseudomonas",388.74,519.01,454.02,554.00,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r10,silver sulfadiazine,NOTES,"Adjunctive therapy for
+patients with second-
+degree and third-
+degree burns",471.66,519.01,549.01,554.09,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r11,Systemic Antifungal Agents,,Systemic Antifungal Agents,268.37,557.65,373.92,565.13,glyph,header
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r12,"amphotericin B, lipid complex",GENERIC NAME,"amphotericin B, lipid complex",105.47,577.67,209.09,584.96,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r12,"amphotericin B, lipid complex",CLASS,Antifungal,229.67,577.57,264.66,585.05,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r12,"amphotericin B, lipid complex",DOSE/ROUTE,5 mg/kg/day IV,289.15,577.57,342.02,585.05,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r12,"amphotericin B, lipid complex",INDICATION,"Invasive fungal
+infections",388.85,572.95,441.14,588.03,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r12,"amphotericin B, lipid complex",NOTES,"Use if refractory to or
+intolerant of
+amphotericin B",471.95,568.33,546.40,594.14,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r13,"amphotericin B, liposome",GENERIC NAME,"amphotericin B, liposome",112.61,606.71,201.70,614.00,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r13,"amphotericin B, liposome",CLASS,Antifungal,229.63,606.61,264.61,614.09,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r13,"amphotericin B, liposome",DOSE/ROUTE,3-5 mg/kg/day IV,289.09,606.61,349.15,614.09,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r13,"amphotericin B, liposome",INDICATION,"Invasive fungal
+infections",388.85,601.99,441.14,617.07,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r13,"amphotericin B, liposome",NOTES,"Use if refractory to or
+intolerant of
+amphotericin B",471.95,597.37,546.40,623.18,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r14,fluconazole,GENERIC NAME,fluconazole,137.05,631.03,177.09,636.93,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r14,fluconazole,CLASS,Antifungal,229.68,631.03,264.68,638.51,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r14,fluconazole,DOSE/ROUTE,400 mg PO/IV qd,288.93,631.02,349.61,638.51,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r14,fluconazole,INDICATION,"Fungal prophylaxis
+when neutropenic",388.34,626.57,455.21,643.04,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r14,fluconazole,NOTES,,468.75,623.75,554.75,643.50,cell,blank
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r15,amphotericin B,GENERIC NAME,amphotericin B,130.85,650.99,183.45,658.28,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r15,amphotericin B,CLASS,Antifungal,229.72,650.89,264.71,658.37,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r15,amphotericin B,DOSE/ROUTE,0.5-1.5 mg/kg/day IV,289.19,650.89,362.63,658.37,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r15,amphotericin B,INDICATION,"Invasive fungal
+infections",388.85,646.27,441.14,661.41,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,93,Table A-1. Medications,p093-r15,amphotericin B,NOTES,"Slow IV, extreme side
+effects",471.96,646.27,548.70,661.41,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r01,,GENERIC NAME,GENERIC NAME,109.22,92.53,170.64,98.43,glyph,header
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r01,,CLASS,CLASS,231.02,92.53,257.29,98.44,glyph,header
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r01,,DOSE/ROUTE,DOSE/ROUTE,294.09,92.53,345.98,98.44,glyph,header
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r01,,INDICATION,INDICATION,377.10,92.53,422.57,98.43,glyph,header
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r01,,NOTES,NOTES,468.71,92.53,495.19,98.44,glyph,header
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r02,Systemic Antiviral Agents,,Systemic Antiviral Agents,248.63,103.15,346.59,110.63,glyph,header
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r03,gancylovir,GENERIC NAME,gancylovir,122.24,123.11,158.10,130.49,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r03,gancylovir,CLASS,Antiviral,213.26,123.11,241.16,128.91,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r03,gancylovir,DOSE/ROUTE,"5 mg/kg IV bid for
+7 days then 5 mg/kg
+IV qd",280.90,113.83,352.07,139.58,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r03,gancylovir,INDICATION,Cytomegalovirus,365.08,123.01,423.92,130.49,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r03,gancylovir,NOTES,,437.25,111.25,525.75,140.25,cell,blank
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r04,acyclovir,GENERIC NAME,acyclovir,124.67,147.59,155.60,154.97,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r04,acyclovir,CLASS,Antiviral,213.24,147.59,241.18,153.39,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r04,acyclovir,DOSE/ROUTE,"400 mg PO tid or 500
+mg IV tid",280.66,142.86,356.19,159.53,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r04,acyclovir,INDICATION,"Viral prophylaxis
+when neutropenic",364.70,142.97,427.79,159.44,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r04,acyclovir,NOTES,,437.25,140.25,525.75,159.75,cell,blank
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r05,Colony Stimulating Factors (CSF),,Colony Stimulating Factors (CSF),234.32,162.73,361.07,170.21,glyph,header
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r06,sargramostim,GENERIC NAME,sargramostim,115.99,178.07,163.60,185.45,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r06,sargramostim,CLASS,CSF,213.60,177.97,228.81,183.87,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r06,sargramostim,DOSE/ROUTE,500 mcg SQ qd,280.87,177.96,335.45,185.45,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r06,sargramostim,INDICATION,Neutropenia,365.26,178.07,407.89,185.36,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r06,sargramostim,NOTES,"Hematopoietic Growth
+Factor",440.98,173.35,518.85,188.49,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r07,oprelvekin,GENERIC NAME,oprelvekin,122.00,193.31,157.61,200.60,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r07,oprelvekin,CLASS,CSF,213.59,193.21,228.80,199.11,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r07,oprelvekin,DOSE/ROUTE,50 mcg/kg SQ qd,280.87,193.20,341.75,200.69,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r07,oprelvekin,INDICATION,Thrombocytopenia,364.83,193.31,430.58,200.69,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r07,oprelvekin,NOTES,Questionable efficacy,440.69,193.20,516.77,200.69,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r08,filgrastim,GENERIC NAME,filgrastim,124.03,208.45,155.42,215.93,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r08,filgrastim,CLASS,CSF,213.58,208.45,228.79,214.35,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r08,filgrastim,DOSE/ROUTE,5 mcg/kg SQ/IV qd,280.86,208.44,347.06,215.93,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r08,filgrastim,INDICATION,Neutropenia,365.23,208.55,407.87,215.84,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r08,filgrastim,NOTES,"Hematopoietic Growth
+Factor",440.98,203.89,518.85,218.97,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r09,erythropoietin,GENERIC NAME,erythropoietin,116.04,228.41,163.60,235.79,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r09,erythropoietin,CLASS,CSF,213.64,228.31,228.85,234.21,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r09,erythropoietin,DOSE/ROUTE,"150-300 units SQ/IV
+three times per week",280.70,223.68,354.82,240.32,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r09,erythropoietin,INDICATION,Anemia,364.68,228.41,391.45,234.21,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r09,erythropoietin,NOTES,"Questionable use for
+radiation casualties",440.68,223.68,514.22,238.83,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r10,"General Comments: In order to achieve the maximum clinical response, G-CSF or GM-CSF should be started within 24 to 72
+hours subsequent to the exposure. This provides the opportunity for maximum recovery. Colony stimulating factor
+administration should continue daily to reach the desired effect of an absolute neutrophil count of 1.0 x 10⁹/l. The predominant
+side effect noted with administration of G-CSF (filgrastim) is medullary bone pain, which may be observed shortly after initiation
+of G-CSF treatment, and again just before onset of neutrophil recovery from nadir. Granulocyte-colony stimulating factor may
+also exacerbate preexisting inflammatory conditions. The most noted side effects with administration of GM-CSF
+(sargramostim) are fever, nausea, fatigue, headache, bone pain, and myalgia. Both G-CSF and GM-CSF patients should be
+monitored for splenic enlargement and risk of splenic rupture.",,"General Comments: In order to achieve the maximum clinical response, G-CSF or GM-CSF should be started within 24 to 72
+hours subsequent to the exposure. This provides the opportunity for maximum recovery. Colony stimulating factor
+administration should continue daily to reach the desired effect of an absolute neutrophil count of 1.0 x 10⁹/l. The predominant
+side effect noted with administration of G-CSF (filgrastim) is medullary bone pain, which may be observed shortly after initiation
+of G-CSF treatment, and again just before onset of neutrophil recovery from nadir. Granulocyte-colony stimulating factor may
+also exacerbate preexisting inflammatory conditions. The most noted side effects with administration of GM-CSF
+(sargramostim) are fever, nausea, fatigue, headache, bone pain, and myalgia. Both G-CSF and GM-CSF patients should be
+monitored for splenic enlargement and risk of splenic rupture.",72.25,243.55,523.46,315.41,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r11,Antidiarrheal Agents,,Antidiarrheal Agents,258.36,318.71,336.64,326.09,glyph,header
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r12,loperamide,GENERIC NAME,loperamide,120.69,343.13,159.36,350.42,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r12,loperamide,CLASS,Antidiarrheal,213.22,343.13,257.51,348.93,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r12,loperamide,DOSE/ROUTE,"4 mg PO then 2 mg
+after each unformed
+stool (maximum 16
+mg qd)",280.66,329.22,351.53,364.31,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r12,loperamide,INDICATION,Diarrhea,365.29,343.13,394.93,348.93,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r12,loperamide,NOTES,"Rule out infectious
+cause first",440.65,338.47,505.82,353.55,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r13,diphenoxylate,GENERIC NAME,diphenoxylate,115.53,372.17,164.22,379.55,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r13,diphenoxylate,CLASS,Antidiarrheal,213.21,372.17,257.51,377.97,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r13,diphenoxylate,DOSE/ROUTE,"2 tablets PO qid or
+10 ml PO qid",280.79,367.50,346.91,384.08,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r13,diphenoxylate,INDICATION,Diarrhea,365.29,372.17,394.94,377.97,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r13,diphenoxylate,NOTES,"Rule out infectious
+cause first",440.65,367.51,505.82,382.59,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r14,Gastric Acid “Neutralizers”,,Gastric Acid “Neutralizers”,246.50,387.37,348.64,393.27,glyph,header
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r15,aluminum hydroxide,GENERIC NAME,aluminum hydroxide,104.45,402.71,175.37,410.09,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r15,aluminum hydroxide,CLASS,Antacid,213.21,402.71,239.31,408.51,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r15,aluminum hydroxide,DOSE/ROUTE,"10 ml q 4-6 hrs as
+needed",281.09,398.06,344.25,413.07,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r15,aluminum hydroxide,INDICATION,Hyperacidity,365.32,402.71,408.67,410.09,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r15,aluminum hydroxide,NOTES,,437.25,395.25,525.75,415.25,cell,blank
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r16,sucralfate,GENERIC NAME,sucralfate,122.89,427.03,156.96,432.93,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r16,sucralfate,CLASS,Cytoprotectant,213.61,427.03,265.11,434.51,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r16,sucralfate,DOSE/ROUTE,1 gram PO qid,281.40,427.02,331.50,434.51,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r16,sucralfate,INDICATION,"Erosive
+esophagitis/gastritis",364.98,422.57,434.62,439.13,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r16,sucralfate,NOTES,"Another indication is
+gastroesophageal
+reflux disorder",440.34,417.95,512.06,442.17,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r17,(Histamine Receptor Antagonists),,(Histamine Receptor Antagonists),233.69,446.89,361.71,454.37,glyph,header
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r18,omeprazole,GENERIC NAME,omeprazole,119.30,466.85,160.46,474.14,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r18,omeprazole,CLASS,"Gastric acid
+pump inhibitor",213.66,462.13,263.53,478.70,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r18,omeprazole,DOSE/ROUTE,20 mg PO qd,280.79,466.74,327.08,474.23,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r18,omeprazole,INDICATION,"Erosive
+esophagitis/gastritis",364.98,462.23,434.62,478.79,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r18,omeprazole,NOTES,"Another indication is
+gastroesophageal
+reflux disorder",440.34,457.61,512.06,481.83,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r19,cimetidine,GENERIC NAME,cimetidine,122.29,505.07,157.66,510.87,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r19,cimetidine,CLASS,H2 Blocker,213.83,505.04,252.40,510.87,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r19,cimetidine,DOSE/ROUTE,"800 mg bid for
+erosive esophagitis
+and gastritis or 300
+mg 3-4 times/day for
+antiulcer usage",280.85,486.61,353.56,530.87,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r19,cimetidine,INDICATION,"Erosive esophagitis
+and gastritis",364.97,500.51,433.78,517.07,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r19,cimetidine,NOTES,"Parenteral doses for
+erosive esophagitis
+and gastritis
+unestablished",440.63,491.17,512.42,524.67,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r20,ranitidine,GENERIC NAME,ranitidine,124.24,538.73,155.83,544.53,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r20,ranitidine,CLASS,H2 Blocker,213.87,538.70,252.42,544.53,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r20,ranitidine,DOSE/ROUTE,"150 mg PO bid or 50
+mg IV q 8 hrs",281.09,534.00,353.96,550.73,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r20,ranitidine,INDICATION,"Erosive
+esophagitis/gastritis",364.98,534.11,434.62,550.73,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r20,ranitidine,NOTES,,437.25,531.25,525.75,551.25,cell,blank
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r21,"General Comments: The term “neutralizer” is used here in general sense to refer to agents that decrease the effects of gastric
+acid on the lining of the GI tract, even though the mechanism may be different. Aluminum hydroxide directly neutralizes the
+effect of gastric acid; sucralfate forms a sucrafate-albumin film that provides a barrier to diffusion of hydrogen ions and protects
+the lining of the gastrointestinal tract; omeprazole suppresses gastric acid secretion by specific inhibition of the H⁺/K⁺ ATPase
+enzyme system at the secretory surface of the gastric parietal cell; and ranitidine and cimetidine inhibit basal gastric acid
+secretions by reversibly inhibiting the action of histamine at the histamine H₂-receptors, including those on the gastric cells.",,"General Comments: The term “neutralizer” is used here in general sense to refer to agents that decrease the effects of gastric
+acid on the lining of the GI tract, even though the mechanism may be different. Aluminum hydroxide directly neutralizes the
+effect of gastric acid; sucralfate forms a sucrafate-albumin film that provides a barrier to diffusion of hydrogen ions and protects
+the lining of the gastrointestinal tract; omeprazole suppresses gastric acid secretion by specific inhibition of the H⁺/K⁺ ATPase
+enzyme system at the secretory surface of the gastric parietal cell; and ranitidine and cimetidine inhibit basal gastric acid
+secretions by reversibly inhibiting the action of histamine at the histamine H₂-receptors, including those on the gastric cells.",72.14,553.87,523.43,608.51,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r22,Antiemetics,,Antiemetics,275.04,611.75,319.95,617.55,glyph,header
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r23,prochlorperazine,GENERIC NAME,prochlorperazine,110.69,627.05,169.39,634.34,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r23,prochlorperazine,CLASS,Antiemetic,213.23,627.05,250.46,632.85,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r23,prochlorperazine,DOSE/ROUTE,"5-10 mg PO/IV/IM q 6
+hrs",280.90,622.32,357.54,637.41,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r23,prochlorperazine,INDICATION,Nausea/Anxiety,365.29,626.95,420.65,634.43,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r23,prochlorperazine,NOTES,,437.25,619.75,525.75,639.25,cell,blank
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r24,granisetron,GENERIC NAME,granisetron,120.20,646.85,159.35,654.23,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r24,granisetron,CLASS,Antiemetic,213.25,646.85,250.47,652.65,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r24,granisetron,DOSE/ROUTE,"10 mcg/kg IV qd or
+1 mg PO bid",281.43,642.19,347.74,658.85,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r24,granisetron,INDICATION,Nausea/Vomiting,365.29,646.75,425.02,654.23,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r24,granisetron,NOTES,,437.25,639.25,525.75,659.25,cell,blank
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r25,promethazine,GENERIC NAME,promethazine,116.27,666.71,163.83,674.00,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r25,promethazine,CLASS,Antiemetic,213.24,666.71,250.47,672.51,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r25,promethazine,DOSE/ROUTE,"12.5-50 mg PO/IM/PR
+q 4-6 hrs",280.84,662.04,359.12,678.62,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r25,promethazine,INDICATION,Nausea,365.29,666.71,391.87,672.51,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r25,promethazine,NOTES,,437.25,659.25,525.75,679.25,cell,blank
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r26,metoclopramide,GENERIC NAME,metoclopramide,112.01,686.57,168.02,693.86,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r26,metoclopramide,CLASS,"Antiemetic/
+Prokinetic",213.24,681.85,252.84,696.99,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r26,metoclopramide,DOSE/ROUTE,10 mg PO/IM/IV qid,281.43,686.46,349.76,693.95,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r26,metoclopramide,INDICATION,Nausea,365.28,686.57,391.86,692.37,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r26,metoclopramide,NOTES,,437.25,679.25,525.75,698.75,cell,blank
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r27,ondansetron,GENERIC NAME,ondansetron,117.98,706.43,161.58,712.23,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r27,ondansetron,CLASS,Antiemetic,213.25,706.43,250.47,712.23,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r27,ondansetron,DOSE/ROUTE,"8 mg IV q 6-8 hrs or
+8 mg PO q 8-12 hrs",280.89,701.78,351.36,718.37,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r27,ondansetron,INDICATION,Nausea/Vomiting,365.29,706.33,425.02,713.81,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,94,Table A-1. Medications,p094-r27,ondansetron,NOTES,,437.25,698.75,525.75,718.75,cell,blank
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r01,,GENERIC NAME,GENERIC NAME,127.22,92.53,188.64,98.43,glyph,header
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r01,,CLASS,CLASS,249.02,92.53,275.29,98.44,glyph,header
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r01,,DOSE/ROUTE,DOSE/ROUTE,312.09,92.53,363.98,98.44,glyph,header
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r01,,INDICATION,INDICATION,395.10,92.53,440.57,98.43,glyph,header
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r01,,NOTES,NOTES,486.71,92.53,513.19,98.44,glyph,header
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r02,Analgesics,,Analgesics,294.60,103.25,336.39,110.63,glyph,header
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r03,meperidine,GENERIC NAME,meperidine,138.71,118.49,177.40,125.78,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r03,meperidine,CLASS,Opioid Analgesic,231.63,118.38,291.18,125.87,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r03,meperidine,DOSE/ROUTE,"50-150 mg PO/IV/IM
+q 3-4 hrs",298.84,113.82,370.85,130.40,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r03,meperidine,INDICATION,Pain/Rigor,383.29,118.39,420.15,125.87,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r03,meperidine,NOTES,"Consider as premed
+for amphotericin B",458.41,113.83,529.74,130.40,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r04,hydromorphone,GENERIC NAME,hydromorphone,130.49,142.97,185.64,150.35,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r04,hydromorphone,CLASS,Opioid Analgesic,231.66,142.86,291.17,150.35,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r04,hydromorphone,DOSE/ROUTE,"2-4 mg PO q 4-6 hrs
+or 1-2 mg IV/IM q 4-6
+hrs",298.79,133.68,373.75,157.95,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r04,hydromorphone,INDICATION,Pain,383.29,142.97,398.13,148.77,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r04,hydromorphone,NOTES,,455.25,130.75,543.75,159.75,cell,blank
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r05,morphine sulfate,GENERIC NAME,morphine sulfate,128.93,171.91,187.19,179.30,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r05,morphine sulfate,CLASS,Opioid Analgesic,231.64,171.90,291.19,179.39,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r05,morphine sulfate,DOSE/ROUTE,"0.1-0.2 mg/kg (up to
+15 mg) SQ/IV/IM q 4
+hrs",298.90,162.73,371.07,186.99,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r05,morphine sulfate,INDICATION,Pain,383.29,172.01,398.13,177.81,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r05,morphine sulfate,NOTES,,455.25,159.75,543.75,189.00,cell,blank
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r06,oxycodone and acetaminophen,GENERIC NAME,oxycodone and acetaminophen,102.62,196.49,213.01,203.87,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r06,oxycodone and acetaminophen,CLASS,Opioid Analgesic,231.64,196.38,291.17,203.87,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r06,oxycodone and acetaminophen,DOSE/ROUTE,"1-2 tablets PO q 4-6
+hrs",299.09,191.76,369.73,206.85,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r06,oxycodone and acetaminophen,INDICATION,Pain,383.30,196.49,398.13,202.29,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r06,oxycodone and acetaminophen,NOTES,,455.25,189.00,543.75,208.75,cell,blank
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r07,acetaminophen,GENERIC NAME,acetaminophen,130.91,220.91,184.71,228.20,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r07,acetaminophen,CLASS,"Analgesic/
+Antipyretic",231.24,216.19,268.49,232.91,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r07,acetaminophen,DOSE/ROUTE,"650-1000 mg PO q 6
+hrs",298.86,216.18,372.40,231.33,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r07,acetaminophen,INDICATION,Pain/Fevers,383.29,220.81,425.04,226.71,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r07,acetaminophen,NOTES,"Use as premed for
+amphotericin B and
+blood products",458.63,211.63,526.63,237.38,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r08,acetaminophen and codeine,GENERIC NAME,acetaminophen and codeine,107.99,240.77,207.83,248.06,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r08,acetaminophen and codeine,CLASS,Opioid Analgesic,231.59,240.66,291.16,248.15,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r08,acetaminophen and codeine,DOSE/ROUTE,1-2 tablets PO q 4 hrs,299.39,240.66,376.01,248.06,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r08,acetaminophen and codeine,INDICATION,Pain,383.33,240.77,398.16,246.57,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r08,acetaminophen and codeine,NOTES,,455.25,237.75,543.75,248.50,cell,blank
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r09,Selective Gut Decontamination,,Selective Gut Decontamination,257.09,251.29,373.97,257.20,glyph,header
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r10,norfloxacin,GENERIC NAME,norfloxacin,139.13,266.53,176.71,272.43,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r10,norfloxacin,CLASS,Antibiotic,231.27,266.63,263.64,272.43,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r10,norfloxacin,DOSE/ROUTE,400 mg bid PO,298.69,266.52,351.53,274.01,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r10,norfloxacin,INDICATION,"Selective Gut
+Decontamination",383.04,261.97,442.12,277.05,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r10,norfloxacin,NOTES,,455.25,259.25,543.75,279.00,cell,blank
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r11,"cotrimoxazole
+(trimethoprim-sulfamethoxazole)",GENERIC NAME,"cotrimoxazole
+(trimethoprim-sulfamethoxazole)",101.11,286.49,214.98,303.11,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r11,"cotrimoxazole
+(trimethoprim-sulfamethoxazole)",CLASS,Antibiotic,231.24,291.11,263.62,296.91,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r11,"cotrimoxazole
+(trimethoprim-sulfamethoxazole)",DOSE/ROUTE,"2 tablets (160/800
+mg) q 8 hrs PO (total
+of 6 tablets qd)",298.79,281.83,372.22,307.67,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r11,"cotrimoxazole
+(trimethoprim-sulfamethoxazole)",INDICATION,"Selective Gut
+Decontamination",383.04,286.39,442.12,301.53,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r11,"cotrimoxazole
+(trimethoprim-sulfamethoxazole)",NOTES,,455.25,279.00,543.75,308.25,cell,blank
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r12,nystatin,GENERIC NAME,nystatin,144.71,316.13,171.14,323.51,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r12,nystatin,CLASS,Antifungal Agent,231.22,316.03,289.84,323.51,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r12,nystatin,DOSE/ROUTE,"6 x 10⁶ International
+Units/day",298.86,308.83,368.56,328.67,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r12,nystatin,INDICATION,"Selective Gut
+Decontamination",383.04,311.41,442.12,326.55,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r12,nystatin,NOTES,,455.25,308.25,543.75,329.25,cell,blank
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r13,"General Comments: Antibiotics and antifungal agents can be used to reduce the colonization of intestinal mucosa by
+opportunistic pathogens. Total intestinal decontamination is difficult to achieve and it creates further vulnerability to colonization
+by antibiotic-resistant pathogens. However, selective decontamination with oral antibiotics has already been tested clinically
+and it offers promise for the management of mass casualties who have been exposed to midlethal radiation. The oral
+administration of specific antibiotics eliminates opportunistic pathogens but leaves intact the relatively benign intestinal flora.
+These benign flora increase resistance to colonization by occupying binding sites and creating an environment that is
+inhospitable to pathogens. This approach eliminates the need for elaborate methods of isolation.",,"General Comments: Antibiotics and antifungal agents can be used to reduce the colonization of intestinal mucosa by
+opportunistic pathogens. Total intestinal decontamination is difficult to achieve and it creates further vulnerability to colonization
+by antibiotic-resistant pathogens. However, selective decontamination with oral antibiotics has already been tested clinically
+and it offers promise for the management of mass casualties who have been exposed to midlethal radiation. The oral
+administration of specific antibiotics eliminates opportunistic pathogens but leaves intact the relatively benign intestinal flora.
+These benign flora increase resistance to colonization by occupying binding sites and creating an environment that is
+inhospitable to pathogens. This approach eliminates the need for elaborate methods of isolation.",90.18,331.87,541.43,394.55,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r14,Antihistamines,,Antihistamines,287.04,397.79,343.96,403.59,glyph,header
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r15,"fexofenadine
+HCL",GENERIC NAME,"fexofenadine
+HCL",135.13,408.37,180.50,423.45,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r15,"fexofenadine
+HCL",CLASS,Antihistamine,231.24,413.03,278.90,418.83,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r15,"fexofenadine
+HCL",DOSE/ROUTE,60 mg PO bid,298.79,412.92,346.77,420.41,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r15,"fexofenadine
+HCL",INDICATION,Allergies,382.63,413.03,412.97,420.41,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r15,"fexofenadine
+HCL",NOTES,"Used for bone pain
+due to filgrastim",458.61,408.37,525.38,425.03,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r16,diphenhydramine,GENERIC NAME,diphenhydramine,127.53,437.51,188.26,444.89,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r16,diphenhydramine,CLASS,Antihistamine,231.25,437.51,278.91,443.31,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r16,diphenhydramine,DOSE/ROUTE,"25-50 mg PO/IV/IM q
+4-6 hrs",298.66,432.78,373.11,447.87,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r16,diphenhydramine,INDICATION,Nausea/Allergies,383.29,437.41,442.85,444.89,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r16,diphenhydramine,NOTES,"Use as premed for
+amphotericin B and
+blood products",458.63,428.17,526.63,453.98,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r17,loratadine,GENERIC NAME,loratadine,140.91,457.31,175.18,463.11,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r17,loratadine,CLASS,Antihistamine,231.25,457.31,278.90,463.11,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r17,loratadine,DOSE/ROUTE,10 mg qd,299.36,457.28,331.23,464.69,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r17,loratadine,INDICATION,Allergies/Urticaria,382.63,457.21,444.94,464.69,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r17,loratadine,NOTES,Relief of itching in CRS,458.87,457.21,540.02,464.69,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r18,Therapeutic Agents for Cutaneous Radiation Syndrome (CRS),,Therapeutic Agents for Cutaneous Radiation Syndrome (CRS),198.11,467.89,433.05,475.37,glyph,header
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r19,"Topical Steroids (mometasone is an example of a
+medium-strength corticosteroid shown to be successful)","GENERIC NAME
+CLASS","Topical Steroids (mometasone is an example of a
+medium-strength corticosteroid shown to be successful)",90.18,478.51,287.13,495.23,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r19,"Topical Steroids (mometasone is an example of a
+medium-strength corticosteroid shown to be successful)",DOSE/ROUTE,Apply topically bid,298.56,483.23,361.96,490.61,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r19,"Topical Steroids (mometasone is an example of a
+medium-strength corticosteroid shown to be successful)",INDICATION,"Erythema,
+inflammation",383.21,478.61,427.47,493.65,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r19,"Topical Steroids (mometasone is an example of a
+medium-strength corticosteroid shown to be successful)",NOTES,"Rx of manifest stage of
+CRS",458.74,478.51,540.39,493.65,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r20,Linoleic Acid,"GENERIC NAME
+CLASS",Linoleic Acid,169.72,503.09,213.50,508.89,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r20,Linoleic Acid,DOSE/ROUTE,Apply topically qd,298.57,503.09,360.20,510.47,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r20,Linoleic Acid,INDICATION,Skin Dryness,383.04,502.99,429.43,510.47,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r20,Linoleic Acid,NOTES,"Rx of manifest stage of
+CRS",458.74,498.37,540.39,513.51,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r21,tretinoin,GENERIC NAME,tretinoin,143.90,527.51,171.63,533.31,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r21,tretinoin,CLASS,,228.25,515.25,295.75,544.50,cell,blank
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r21,tretinoin,DOSE/ROUTE,Apply topically qd,298.56,527.51,360.18,534.89,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r21,tretinoin,INDICATION,Keratoses,383.24,527.51,418.36,533.31,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r21,tretinoin,NOTES,"Rx of chronic stage of
+CRS; causes skin
+irritation, dryness",458.74,518.23,535.96,544.13,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r22,acitretin,GENERIC NAME,acitretin,144.23,565.79,171.38,571.59,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r22,acitretin,CLASS,Retinoid,231.85,565.79,259.97,571.59,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r22,acitretin,DOSE/ROUTE,"25-50 mg qd with the
+main meal",298.79,561.14,372.93,576.15,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r22,acitretin,INDICATION,Keratoses,383.26,565.79,418.37,571.59,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r22,acitretin,NOTES,"Rx of chronic stage of
+CRS; multiple side
+effects, administered
+only with physician
+supervision",458.59,547.27,535.96,591.44,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r23,interferon gamma,GENERIC NAME,interferon gamma,127.13,599.35,188.96,606.83,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r23,interferon gamma,CLASS,,228.25,591.75,295.75,611.75,cell,blank
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r23,interferon gamma,DOSE/ROUTE,"50 mcg SQ 3 x per
+week for 18 months",298.58,594.72,368.06,609.81,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r23,interferon gamma,INDICATION,"Severe radiation
+fibrosis",382.75,594.73,440.30,609.81,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r23,interferon gamma,NOTES,"Rx of chronic stage of
+CRS",458.74,594.73,535.96,609.81,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r24,"pentoxifylline
+and
+Vitamin E",GENERIC NAME,"pentoxifylline
+and
+Vitamin E",135.35,628.39,180.69,652.65,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r24,"pentoxifylline
+and
+Vitamin E",CLASS,,228.25,611.75,295.75,668.25,cell,blank
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r24,"pentoxifylline
+and
+Vitamin E",DOSE/ROUTE,"Pentoxifylline 400 mg
+PO tid
+and
+Vitamin E 300 mg PO
+qd for a minimum of 6
+months",299.17,614.59,376.22,666.45,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r24,"pentoxifylline
+and
+Vitamin E",INDICATION,Radiation fibrosis,383.31,637.57,443.72,643.47,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r24,"pentoxifylline
+and
+Vitamin E",NOTES,"Rx of chronic stage of
+CRS",458.74,632.95,535.96,648.09,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,95,Table A-1. Medications,p095-r25,"General Comments: Experience in the management of the manifest stage of CRS is limited to radiotherapy patients. The
+treatment modalities for the chronic stage of CRS were developed from treatment of clinical sequelae in victims of the
+Chernobyl incident and from treatment of clinical sequelae in therapeutic irradiation patients.",,"General Comments: Experience in the management of the manifest stage of CRS is limited to radiotherapy patients. The
+treatment modalities for the chronic stage of CRS were developed from treatment of clinical sequelae in victims of the
+Chernobyl incident and from treatment of clinical sequelae in therapeutic irradiation patients.",90.14,671.23,541.10,697.13,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r01,,GENERIC NAME,GENERIC NAME,109.22,92.53,170.64,98.43,glyph,header
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r01,,CLASS,CLASS,231.02,92.53,257.29,98.44,glyph,header
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r01,,DOSE/ROUTE,DOSE/ROUTE,294.09,92.53,345.98,98.44,glyph,header
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r01,,INDICATION,INDICATION,377.10,92.53,422.57,98.43,glyph,header
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r01,,NOTES,NOTES,468.71,92.53,495.19,98.44,glyph,header
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r02,Medications for Treating Internal Contamination,,Medications for Treating Internal Contamination,207.15,103.15,388.26,110.63,glyph,header
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r03,"Prussian blue
+(ferrihexacyano-ferrate [II])",GENERIC NAME,"Prussian blue
+(ferrihexacyano-ferrate [II])",93.13,123.11,187.01,139.67,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r03,"Prussian blue
+(ferrihexacyano-ferrate [II])",CLASS,"Absorption
+Reducer and
+Mobilizing Agent",213.24,118.49,271.89,144.29,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r03,"Prussian blue
+(ferrihexacyano-ferrate [II])",DOSE/ROUTE,"1 gm in 100-200 ml of
+water PO tid for
+several days",280.58,118.39,358.22,144.29,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r03,"Prussian blue
+(ferrihexacyano-ferrate [II])",INDICATION,"Rx for internal
+contamination with
+cesium, rubidium,
+and thallium",364.97,113.83,430.36,147.33,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r03,"Prussian blue
+(ferrihexacyano-ferrate [II])",NOTES,"Most effective when
+given early after
+ingestion and serially
+thereafter",440.48,113.83,514.98,147.33,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r04,"General comments: Not absorbed by the GI tract. Decreases the absorption of radionuclides into the GI tract and removes
+some radionuclides from the capillary bed surrounding the intestine and prevents their absorption.",,"General comments: Not absorbed by the GI tract. Decreases the absorption of radionuclides into the GI tract and removes
+some radionuclides from the capillary bed surrounding the intestine and prevents their absorption.",72.25,152.05,523.11,168.77,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r05,potassium iodide,GENERIC NAME,potassium iodide,110.45,204.23,169.63,211.52,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r05,potassium iodide,CLASS,Blocking Agent,213.81,204.23,266.53,211.61,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r05,potassium iodide,DOSE/ROUTE,"130 mg PO followed
+by 130 mg qd x 7
+days if indicated.
+This dose is for
+adults. Consult FDA
+recommended doses
+for infants and
+children.",280.63,171.90,359.48,242.19,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r05,potassium iodide,INDICATION,"Rx for internal
+contamination with
+iodine",364.99,171.91,434.47,196.23,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r05,potassium iodide,NOTES,"Decreases the uptake
+of iodine in the thyroid
+gland",440.60,172.01,523.09,197.81,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r06,"General Comments: If given within 30 minutes of exposure to iodine-131, potassium iodide prevents the uptake of iodine-131
+by the thyroid gland. If given within the first 6 hours, the blocking effectiveness is 50 percent. At 24 hours, its blocking effect is
+zero. Potassium perchlorate (200 milligrams by mouth daily) may be given to individuals who are sensitive to iodine.",,"General Comments: If given within 30 minutes of exposure to iodine-131, potassium iodide prevents the uptake of iodine-131
+by the thyroid gland. If given within the first 6 hours, the blocking effectiveness is 50 percent. At 24 hours, its blocking effect is
+zero. Potassium perchlorate (200 milligrams by mouth daily) may be given to individuals who are sensitive to iodine.",72.16,246.97,523.12,272.81,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r07,strontium lactate,GENERIC NAME,strontium lactate,110.89,289.91,169.00,295.71,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r07,strontium lactate,CLASS,Blocking Agent,213.84,289.91,266.55,297.29,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r07,strontium lactate,DOSE/ROUTE,"500 to 1,500 mg PO
+qd for several weeks",280.84,285.18,353.53,301.82,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r07,strontium lactate,INDICATION,"Rx for internal
+contamination with
+strontium-85 and
+strontium-90",364.93,276.01,430.36,309.51,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r07,strontium lactate,NOTES,"Decreases uptake in
+bone and testes",440.86,285.29,512.66,300.33,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r08,"propylthiouracil, methimazole, and
+potassium thiocyanate",GENERIC NAME,"propylthiouracil, methimazole, and
+potassium thiocyanate",72.53,337.37,192.76,353.93,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r08,"propylthiouracil, methimazole, and
+potassium thiocyanate",CLASS,Blocking Agents,213.82,341.93,270.23,349.31,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r08,"propylthiouracil, methimazole, and
+potassium thiocyanate",DOSE/ROUTE,"propylthiouracil: 100
+mg PO q 8 hrs for 8
+days
+methimazole: 10 mg
+PO q 8 hrs for 2 days;
+reduced to 5 mg PO q
+8 hrs for 6 days",280.83,314.30,358.22,376.91,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r08,"propylthiouracil, methimazole, and
+potassium thiocyanate",INDICATION,"Rx for internal
+contamination with
+iodine",364.99,332.65,430.36,356.97,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r08,"propylthiouracil, methimazole, and
+potassium thiocyanate",NOTES,,437.25,311.25,525.75,377.25,cell,blank
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r09,"General Comments: Propylthiouracil, methimazole, and potassium thiocyanate increase the rate of excretion of iodine.
+However, the toxicity of these three drugs and their relative ineffectiveness make them less appealing than potassium iodide.",,"General Comments: Propylthiouracil, methimazole, and potassium thiocyanate increase the rate of excretion of iodine.
+However, the toxicity of these three drugs and their relative ineffectiveness make them less appealing than potassium iodide.",72.42,380.11,522.64,396.77,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r10,ammonium chloride,GENERIC NAME,ammonium chloride,105.35,413.87,174.47,419.67,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r10,ammonium chloride,CLASS,"Mobilizing
+Agent/De-
+mineralizing
+Agent",213.24,400.07,255.39,435.05,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r10,ammonium chloride,DOSE/ROUTE,3 gm tid PO,280.90,413.76,322.41,421.25,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r10,ammonium chloride,INDICATION,"Rx for internal
+contamination with
+strontium",364.93,404.53,430.36,428.85,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r10,ammonium chloride,NOTES,,437.25,397.25,525.75,435.25,cell,blank
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r11,"General Comments: Ammonium chloride mobilizes strontium from body tissues and, if given with calcium gluconate
+intravenously, causes a 40 percent to 75 percent decrease in body stores of strontium over a period of 3 to 6 days. The
+combined treatment is most effective if given early after strontium deposition, but some effectiveness is still demonstrated if
+given as late as 2 weeks after deposition.",,"General Comments: Ammonium chloride mobilizes strontium from body tissues and, if given with calcium gluconate
+intravenously, causes a 40 percent to 75 percent decrease in body stores of strontium over a period of 3 to 6 days. The
+combined treatment is most effective if given early after strontium deposition, but some effectiveness is still demonstrated if
+given as late as 2 weeks after deposition.",72.26,438.19,523.68,473.27,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r12,water,GENERIC NAME,water,130.22,485.87,149.83,491.55,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r12,water,CLASS,,210.25,473.75,277.75,502.75,cell,blank
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r12,water,DOSE/ROUTE,Force fluids,281.21,485.65,321.57,491.55,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r12,water,INDICATION,"Rx for internal
+contamination with
+tritium",364.82,476.41,430.36,500.73,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r12,water,NOTES,Isotopic Dilution,441.08,485.75,496.31,493.04,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r13,sodium bicarbonate,GENERIC NAME,sodium bicarbonate,105.31,519.41,174.48,525.21,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r13,sodium bicarbonate,CLASS,,210.25,502.75,277.75,540.75,cell,blank
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r13,sodium bicarbonate,DOSE/ROUTE,"Slow IV infusion of
+bicarbonated
+physiological solution
+(250 ml at 14%)",280.92,505.51,355.59,540.59,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r13,sodium bicarbonate,INDICATION,"Rx for internal
+contamination with
+uranium",364.99,510.07,430.36,534.39,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r13,sodium bicarbonate,NOTES,"Alkalinizes the urine
+and reduces the
+chance of ATN from
+uranium toxicity",440.34,505.61,511.14,540.59,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r14,"dimercaprol
+(British Anti-Lewisite)",GENERIC NAME,"dimercaprol
+(British Anti-Lewisite)",102.91,558.23,177.24,574.79,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r14,"dimercaprol
+(British Anti-Lewisite)",CLASS,,210.25,540.75,277.75,589.75,cell,blank
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r14,"dimercaprol
+(British Anti-Lewisite)",DOSE/ROUTE,"One ampule (300 mg)
+IM q 4 hrs for 3 days
+(first test for
+sensitivity with ¼
+ampule)",280.81,543.72,358.01,589.13,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r14,"dimercaprol
+(British Anti-Lewisite)",INDICATION,"Rx for internal
+contamination with
+polonium, mercury,
+arsenic, bismuth,
+and gold",364.97,544.33,431.94,588.59,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r14,"dimercaprol
+(British Anti-Lewisite)",NOTES,"Promotes excretion
+May cause toxicity",440.93,558.23,508.67,574.79,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r15,calcium gluconate,GENERIC NAME,calcium gluconate,108.25,601.61,171.59,608.99,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r15,calcium gluconate,CLASS,,210.25,589.75,277.75,618.75,cell,blank
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r15,calcium gluconate,DOSE/ROUTE,"20% solution, 10 ml
+given IV qd or bid
+may be tried",280.79,592.33,349.81,618.23,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r15,calcium gluconate,INDICATION,"Rx for internal
+contamination with
+radium",364.99,592.33,430.36,616.65,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r15,calcium gluconate,NOTES,Displaces the radium,440.95,601.61,514.51,608.90,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r16,barium sulfate,GENERIC NAME,barium sulfate,115.36,635.17,164.72,641.07,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r16,barium sulfate,CLASS,,210.25,618.75,277.75,656.75,cell,blank
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r16,barium sulfate,DOSE/ROUTE,"100 gm BaSO4 in 250
+ml of water",281.09,630.54,358.79,645.69,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r16,barium sulfate,INDICATION,"Rx for internal
+contamination with
+strontium and
+radium",364.93,621.37,430.36,654.87,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r16,barium sulfate,NOTES,Inhibits absorption,441.08,635.27,504.69,642.56,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r17,sodium alginate,GENERIC NAME,sodium alginate,112.21,668.93,167.62,676.31,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r17,sodium alginate,CLASS,,210.25,656.75,277.75,685.75,cell,blank
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r17,sodium alginate,DOSE/ROUTE,"10 gm in a large glass
+of water",280.82,664.28,358.53,679.35,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r17,sodium alginate,INDICATION,"Rx for internal
+contamination with
+calcium and barium",364.99,659.65,433.51,683.91,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,96,Table A-1. Medications,p096-r17,sodium alginate,NOTES,Inhibits absorption,441.08,668.93,504.69,676.22,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,97,Table A-1. Medications,p097-r01,,GENERIC NAME,GENERIC NAME,127.22,92.53,188.64,98.43,glyph,header
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,97,Table A-1. Medications,p097-r01,,CLASS,CLASS,249.02,92.53,275.29,98.44,glyph,header
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,97,Table A-1. Medications,p097-r01,,DOSE/ROUTE,DOSE/ROUTE,312.09,92.53,363.98,98.44,glyph,header
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,97,Table A-1. Medications,p097-r01,,INDICATION,INDICATION,395.10,92.53,440.57,98.43,glyph,header
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,97,Table A-1. Medications,p097-r01,,NOTES,NOTES,486.71,92.53,513.19,98.44,glyph,header
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,97,Table A-1. Medications,p097-r02,D-Penicillamine,GENERIC NAME,D-Penicillamine,130.81,121.67,185.42,127.47,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,97,Table A-1. Medications,p097-r02,D-Penicillamine,CLASS,Chelation Agent,231.57,121.57,288.01,129.05,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,97,Table A-1. Medications,p097-r02,D-Penicillamine,DOSE/ROUTE,"1 gm IV qd or 0.9 mg
+PO q 4-6 hrs",299.17,117.02,372.72,133.58,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,97,Table A-1. Medications,p097-r02,D-Penicillamine,INDICATION,"Rx for internal
+contamination with
+copper, polonium,
+lead, mercury, and
+gold",382.94,103.15,448.36,147.47,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,97,Table A-1. Medications,p097-r02,D-Penicillamine,NOTES,,455.25,100.25,543.75,147.75,cell,blank
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,97,Table A-1. Medications,p097-r03,CaEDTA,GENERIC NAME,CaEDTA,142.60,173.59,173.71,179.49,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,97,Table A-1. Medications,p097-r03,CaEDTA,CLASS,Chelation Agent,231.65,173.59,288.02,181.07,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,97,Table A-1. Medications,p097-r03,CaEDTA,DOSE/ROUTE,"75 mg/kg/day in 250-
+500 ml in 5% glucose
+in water;
+Maximum total dose
+not to exceed 550
+mg/kg",298.90,150.61,374.27,204.11,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,97,Table A-1. Medications,p097-r03,CaEDTA,INDICATION,"Primarily recom-
+mended Rx for lead",383.21,169.13,451.87,184.11,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,97,Table A-1. Medications,p097-r03,CaEDTA,NOTES,,455.25,147.75,543.75,204.25,cell,blank
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,97,Table A-1. Medications,p097-r04,"General Comments: CaEDTA (calcium ethylenediaminetetraacetate) was used extensively in the past. Given IV or IM, it is
+associated with a lot of local pain at the injection site and significant side effects including GI upset, bone marrow depression,
+and nephrotoxicity.",,"General Comments: CaEDTA (calcium ethylenediaminetetraacetate) was used extensively in the past. Given IV or IM, it is
+associated with a lot of local pain at the injection site and significant side effects including GI upset, bone marrow depression,
+and nephrotoxicity.",90.29,207.25,541.09,233.15,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,97,Table A-1. Medications,p097-r05,DTPA,GENERIC NAME,DTPA,147.91,268.61,168.61,274.32,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,97,Table A-1. Medications,p097-r05,DTPA,CLASS,Chelation Agent,231.66,268.51,288.06,275.99,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,97,Table A-1. Medications,p097-r05,DTPA,DOSE/ROUTE,"1 gm CaDTPA in
+500 ml 5% dextrose
+in water IV over 60
+minutes or 1 gm
+(4 ml) in 6 ml of 5%
+dextrose in water by
+slow IV injection
+(1 minute).",298.81,236.29,370.09,308.21,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,97,Table A-1. Medications,p097-r05,DTPA,INDICATION,"FDA specifically
+recommends Rx for
+plutonium,
+americium, and
+curium",382.97,250.09,452.54,292.83,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,97,Table A-1. Medications,p097-r05,DTPA,NOTES,,455.25,233.50,543.75,308.75,cell,blank
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,97,Table A-1. Medications,p097-r06,"General Comments: The chelator DTPA (diethylenetriaminepentaacetic acid), in the zinc or calcium salt state, forms stable
+soluble complexes with a large number of metal ions. When DTPA releases its calcium or zinc, it binds to soluble plutonium,
+americium, or curium and carries it to the kidneys where it is then excreted in the urine. No accumulation of DTPA occurs in
+tissues or specific organs. Calcium DTPA (CaDTPA) is approximately ten times more effective than ZnDTPA (zinc DTPA) for
+initial chelation of transuranics. Therefore, CaDTPA should be used whenever larger body burdens of transuranics are
+involved. DTPA has been shown to greatly reduce the uptake of absorbed Pu-239 if given within an hour of contamination.
+With repeated dosing, CaDTPA can deplete the body of zinc and, to a lesser extent, manganese. Zinc replacement therapy is
+recommended when repeated dosing is done due to loss of the body's zinc stores. The most effective dose schedules have
+not been determined, but as with other therapies, it is more effective the earlier it is given.",,"General Comments: The chelator DTPA (diethylenetriaminepentaacetic acid), in the zinc or calcium salt state, forms stable
+soluble complexes with a large number of metal ions. When DTPA releases its calcium or zinc, it binds to soluble plutonium,
+americium, or curium and carries it to the kidneys where it is then excreted in the urine. No accumulation of DTPA occurs in
+tissues or specific organs. Calcium DTPA (CaDTPA) is approximately ten times more effective than ZnDTPA (zinc DTPA) for
+initial chelation of transuranics. Therefore, CaDTPA should be used whenever larger body burdens of transuranics are
+involved. DTPA has been shown to greatly reduce the uptake of absorbed Pu-239 if given within an hour of contamination.
+With repeated dosing, CaDTPA can deplete the body of zinc and, to a lesser extent, manganese. Zinc replacement therapy is
+recommended when repeated dosing is done due to loss of the body's zinc stores. The most effective dose schedules have
+not been determined, but as with other therapies, it is more effective the earlier it is given.",90.10,311.35,541.54,392.45,glyph,verified
+Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf,97,Table A-1. Medications,p097-r07,"LEGEND:	ATN	acute tubular necrosis	kg	kilogram
+bid	twice a day	mcg	micrograms
+CRS	cutaneous radiation syndrome	mg	milligram
+CSF	colony-stimulating factor	ml	milliliter
+FDA	Food and Drug Administration	PO	by mouth
+G-CSF	granulocyte colony-stimulating factor	PR	by rectum
+GI	gastrointestinal	q	every
+gm	gram	qd	every day
+GM-CSF	granulocyte-macrophage colony-stimulating factor	qid	four times a day
+hrs	hours	Rx	treatment
+IM	intramuscular	SQ	subcutaneous
+IV	intravenous	tid	three times a day",,"LEGEND:	ATN	acute tubular necrosis	kg	kilogram
+bid	twice a day	mcg	micrograms
+CRS	cutaneous radiation syndrome	mg	milligram
+CSF	colony-stimulating factor	ml	milliliter
+FDA	Food and Drug Administration	PO	by mouth
+G-CSF	granulocyte colony-stimulating factor	PR	by rectum
+GI	gastrointestinal	q	every
+gm	gram	qd	every day
+GM-CSF	granulocyte-macrophage colony-stimulating factor	qid	four times a day
+hrs	hours	Rx	treatment
+IM	intramuscular	SQ	subcutaneous
+IV	intravenous	tid	three times a day",90.54,401.39,458.69,496.53,glyph,verified

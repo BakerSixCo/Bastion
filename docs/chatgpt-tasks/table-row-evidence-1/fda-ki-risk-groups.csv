@@ -1,0 +1,66 @@
+pdf_file,physical_page,table,row_id,row_label,column_header,cell_text,x_min_pt,y_min_pt,x_max_pt,y_max_pt,box_kind,status
+FDA-Potassium-Iodide-Guidance-2001.pdf,9,Threshold Thyroid Radioactive Exposures and Recommended Doses of KI for Different Risk Groups,p009-title,,,"Threshold Thyroid Radioactive Exposures and
+Recommended Doses of KI for Different Risk Groups",162.23,296.06,434.61,320.56,glyph,header
+FDA-Potassium-Iodide-Guidance-2001.pdf,9,Threshold Thyroid Radioactive Exposures and Recommended Doses of KI for Different Risk Groups,p009-hdr,,,,80.50,321.00,229.25,356.00,cell,blank
+FDA-Potassium-Iodide-Guidance-2001.pdf,9,Threshold Thyroid Radioactive Exposures and Recommended Doses of KI for Different Risk Groups,p009-hdr,,"Predicted
+Thyroid
+exposure(cGy)","Predicted
+Thyroid
+exposure(cGy)",235.37,323.52,294.27,355.59,glyph,header
+FDA-Potassium-Iodide-Guidance-2001.pdf,9,Threshold Thyroid Radioactive Exposures and Recommended Doses of KI for Different Risk Groups,p009-hdr,,KI dose (mg),KI dose (mg),316.37,323.52,369.25,332.79,glyph,header
+FDA-Potassium-Iodide-Guidance-2001.pdf,9,Threshold Thyroid Radioactive Exposures and Recommended Doses of KI for Different Risk Groups,p009-hdr,,"# of 130 mg
+tablets","# of 130 mg
+tablets",388.30,323.53,437.21,342.13,glyph,header
+FDA-Potassium-Iodide-Guidance-2001.pdf,9,Threshold Thyroid Radioactive Exposures and Recommended Doses of KI for Different Risk Groups,p009-hdr,,"# of 65
+mg tablets","# of 65
+mg tablets",455.48,323.53,497.05,344.19,glyph,header
+FDA-Potassium-Iodide-Guidance-2001.pdf,9,Threshold Thyroid Radioactive Exposures and Recommended Doses of KI for Different Risk Groups,p009-r01,Adults over 40 yrs,,Adults over 40 yrs,86.48,358.32,161.06,367.59,glyph,verified
+FDA-Potassium-Iodide-Guidance-2001.pdf,9,Threshold Thyroid Radioactive Exposures and Recommended Doses of KI for Different Risk Groups,p009-r01,Adults over 40 yrs,"Predicted
+Thyroid
+exposure(cGy)",≥500,229.25,356.00,310.25,368.00,cell,verified
+FDA-Potassium-Iodide-Guidance-2001.pdf,9,Threshold Thyroid Radioactive Exposures and Recommended Doses of KI for Different Risk Groups,p009-r02,Adults over 18 through 40 yrs,,Adults over 18 through 40 yrs,86.48,370.32,206.12,379.59,glyph,verified
+FDA-Potassium-Iodide-Guidance-2001.pdf,9,Threshold Thyroid Radioactive Exposures and Recommended Doses of KI for Different Risk Groups,p009-r02,Adults over 18 through 40 yrs,"Predicted
+Thyroid
+exposure(cGy)",≥10,229.25,368.00,310.25,380.00,cell,verified
+FDA-Potassium-Iodide-Guidance-2001.pdf,9,Threshold Thyroid Radioactive Exposures and Recommended Doses of KI for Different Risk Groups,p009-r01-r03,"Adults over 40 yrs
+Adults over 18 through 40 yrs
+Pregnant or lactating women",KI dose (mg),130,317.39,381.90,330.93,388.91,glyph,verified
+FDA-Potassium-Iodide-Guidance-2001.pdf,9,Threshold Thyroid Radioactive Exposures and Recommended Doses of KI for Different Risk Groups,p009-r01-r03,"Adults over 40 yrs
+Adults over 18 through 40 yrs
+Pregnant or lactating women","# of 130 mg
+tablets",1,389.39,381.90,392.06,388.80,glyph,verified
+FDA-Potassium-Iodide-Guidance-2001.pdf,9,Threshold Thyroid Radioactive Exposures and Recommended Doses of KI for Different Risk Groups,p009-r01-r03,"Adults over 40 yrs
+Adults over 18 through 40 yrs
+Pregnant or lactating women","# of 65
+mg tablets",2,455.61,381.90,460.07,388.80,glyph,verified
+FDA-Potassium-Iodide-Guidance-2001.pdf,9,Threshold Thyroid Radioactive Exposures and Recommended Doses of KI for Different Risk Groups,p009-r03,Pregnant or lactating women,,Pregnant or lactating women,86.57,393.72,202.21,402.99,glyph,verified
+FDA-Potassium-Iodide-Guidance-2001.pdf,9,Threshold Thyroid Radioactive Exposures and Recommended Doses of KI for Different Risk Groups,p009-r03-r07,"Pregnant or lactating women
+Adoles. over 12 through 18 yrs*
+Children over 3 through 12 yrs
+Over 1 month through 3 years
+Birth through 1 month","Predicted
+Thyroid
+exposure(cGy)",≥ 5,229.25,380.00,310.25,475.25,cell,verified
+FDA-Potassium-Iodide-Guidance-2001.pdf,9,Threshold Thyroid Radioactive Exposures and Recommended Doses of KI for Different Risk Groups,p009-r04,Adoles. over 12 through 18 yrs*,,Adoles. over 12 through 18 yrs*,86.48,429.72,215.93,438.99,glyph,verified
+FDA-Potassium-Iodide-Guidance-2001.pdf,9,Threshold Thyroid Radioactive Exposures and Recommended Doses of KI for Different Risk Groups,p009-r05,Children over 3 through 12 yrs,,Children over 3 through 12 yrs,86.77,441.72,210.26,450.99,glyph,verified
+FDA-Potassium-Iodide-Guidance-2001.pdf,9,Threshold Thyroid Radioactive Exposures and Recommended Doses of KI for Different Risk Groups,p009-r06,Over 1 month through 3 years,,Over 1 month through 3 years,86.76,453.72,206.13,462.99,glyph,verified
+FDA-Potassium-Iodide-Guidance-2001.pdf,9,Threshold Thyroid Radioactive Exposures and Recommended Doses of KI for Different Risk Groups,p009-r07,Birth through 1 month,,Birth through 1 month,86.57,465.72,176.96,474.99,glyph,verified
+FDA-Potassium-Iodide-Guidance-2001.pdf,9,Threshold Thyroid Radioactive Exposures and Recommended Doses of KI for Different Risk Groups,p009-r04-r05,"Adoles. over 12 through 18 yrs*
+Children over 3 through 12 yrs",KI dose (mg),65,316.64,441.30,326.03,448.31,glyph,verified
+FDA-Potassium-Iodide-Guidance-2001.pdf,9,Threshold Thyroid Radioactive Exposures and Recommended Doses of KI for Different Risk Groups,p009-r04-r05,"Adoles. over 12 through 18 yrs*
+Children over 3 through 12 yrs","# of 130 mg
+tablets",1/2,389.39,441.12,400.52,448.33,glyph,verified
+FDA-Potassium-Iodide-Guidance-2001.pdf,9,Threshold Thyroid Radioactive Exposures and Recommended Doses of KI for Different Risk Groups,p009-r04-r05,"Adoles. over 12 through 18 yrs*
+Children over 3 through 12 yrs","# of 65
+mg tablets",1,456.59,441.30,459.26,448.20,glyph,verified
+FDA-Potassium-Iodide-Guidance-2001.pdf,9,Threshold Thyroid Radioactive Exposures and Recommended Doses of KI for Different Risk Groups,p009-r06,Over 1 month through 3 years,KI dose (mg),32,316.62,453.90,326.27,460.91,glyph,verified
+FDA-Potassium-Iodide-Guidance-2001.pdf,9,Threshold Thyroid Radioactive Exposures and Recommended Doses of KI for Different Risk Groups,p009-r06,Over 1 month through 3 years,"# of 130 mg
+tablets",1/4,389.39,453.72,400.59,460.93,glyph,verified
+FDA-Potassium-Iodide-Guidance-2001.pdf,9,Threshold Thyroid Radioactive Exposures and Recommended Doses of KI for Different Risk Groups,p009-r06,Over 1 month through 3 years,"# of 65
+mg tablets",1/2,456.59,453.72,467.72,460.93,glyph,verified
+FDA-Potassium-Iodide-Guidance-2001.pdf,9,Threshold Thyroid Radioactive Exposures and Recommended Doses of KI for Different Risk Groups,p009-r07,Birth through 1 month,KI dose (mg),16,317.39,465.90,326.30,472.91,glyph,verified
+FDA-Potassium-Iodide-Guidance-2001.pdf,9,Threshold Thyroid Radioactive Exposures and Recommended Doses of KI for Different Risk Groups,p009-r07,Birth through 1 month,"# of 130 mg
+tablets",1/8,389.39,465.72,400.35,472.93,glyph,verified
+FDA-Potassium-Iodide-Guidance-2001.pdf,9,Threshold Thyroid Radioactive Exposures and Recommended Doses of KI for Different Risk Groups,p009-r07,Birth through 1 month,"# of 65
+mg tablets",1/4,456.59,465.72,467.79,472.93,glyph,verified
+FDA-Potassium-Iodide-Guidance-2001.pdf,9,Threshold Thyroid Radioactive Exposures and Recommended Doses of KI for Different Risk Groups,p009-note01,*,,*Adolescents approaching adult size (≥ 70 kg) should receive the full adult dose (130 mg).,108.85,477.67,472.11,488.19,glyph,verified

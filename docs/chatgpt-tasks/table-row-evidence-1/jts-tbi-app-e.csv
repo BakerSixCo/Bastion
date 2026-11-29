@@ -1,0 +1,223 @@
+pdf_file,physical_page,table,row_id,row_label,column_header,cell_text,x_min_pt,y_min_pt,x_max_pt,y_max_pt,box_kind,status
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,20,Management of Traumatic Brain Injury Summary,p20-title,,Table title,Management of Traumatic Brain Injury Summary,59.541,91.404,241.778,99.153,glyph,header
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,20,Management of Traumatic Brain Injury Summary,p20-columns,,GOAL,GOAL,59.207,106.889,77.600,112.100,glyph,header
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,20,Management of Traumatic Brain Injury Summary,p20-columns,,MINIMUM,MINIMUM,165.131,106.953,199.741,112.100,glyph,header
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,20,Management of Traumatic Brain Injury Summary,p20-columns,,BETTER,BETTER,313.631,106.977,337.594,112.036,glyph,header
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,20,Management of Traumatic Brain Injury Summary,p20-columns,,BEST,BEST,430.631,106.889,446.167,112.100,glyph,header
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,20,Management of Traumatic Brain Injury Summary,neuro,Neurological Assessment,Section heading,Neurological Assessment,59.471,119.674,141.746,126.512,glyph,header
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,20,Management of Traumatic Brain Injury Summary,neuro,Neurological Assessment,GOAL,"Goal: Rapidly identify TBI and
+associated injuries; assess TBI
+severity.",59.119,131.942,154.344,156.814,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,20,Management of Traumatic Brain Injury Summary,neuro,Neurological Assessment,MINIMUM,"Primary survey: Perform rapid trauma
+survey to assess all injuries. Determine and
+record Glasgow Coma Score. Assess pupils
+and motor function in all four extremities.
+Recognize Cushing’s triad.",164.779,131.942,303.661,174.817,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,20,Management of Traumatic Brain Injury Summary,neuro,Neurological Assessment,BETTER,"Secondary survey: Evaluate for
+TBI red flags. Perform detailed
+neurologic examination.",313.016,131.942,412.987,156.814,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,20,Management of Traumatic Brain Injury Summary,neuro,Neurological Assessment,BEST,"Consider: If patient is unconscious,
+measure a baseline optic nerve sheath
+diameter with ultrasound using a 10(–
+5)MHz linear probe.",430.335,131.942,554.542,165.815,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,20,Management of Traumatic Brain Injury Summary,neuro,Neurological Assessment,Merged guidance,"ONSD should not be attempted on any patient with an open globe injury to the eye.
+Cushing’s triad: increased SBP/widened pulse pressure, bradycardia, irregular breathing (typically rapid/shallow)",59.175,187.414,423.052,203.253,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,20,Management of Traumatic Brain Injury Summary,monitoring,Monitoring,Section heading,Monitoring,59.471,213.229,96.206,219.932,glyph,header
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,20,Management of Traumatic Brain Injury Summary,monitoring,Monitoring,GOAL,"Prevent secondary brain
+injury, maintain adequate
+oxygenation and ventilation,
+avoid hypotension, detect
+elevated ICP.",59.151,226.354,151.024,267.844,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,20,Management of Traumatic Brain Injury Summary,monitoring,Monitoring,MINIMUM,"Blood pressure cuff, stethoscope, pulse
+oximeter, method to monitor urine output.
+If advanced airway is in place, monitor
+EtCO2 with capnometer. Check pupils and
+GCS hourly or as often as possible.",164.811,226.322,304.364,269.193,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,20,Management of Traumatic Brain Injury Summary,monitoring,Monitoring,BETTER,,308.640,222.540,425.640,271.620,cell,blank
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,20,Management of Traumatic Brain Injury Summary,monitoring,Monitoring,BEST,"Portable monitor with continuous vital-
+signs display, Foley catheter to monitor
+urine output. If advanced airway in place,
+monitor end-tidal CO2 (EtCO2) with
+capnography. Check pupils and GCS hourly.",430.279,226.354,569.549,269.193,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,20,Management of Traumatic Brain Injury Summary,monitoring,Monitoring,Merged guidance,"Neurologic examination and vital-sign trends are essential to identifying a deteriorating patient with TBI.
+Monitoring EtCO2 is critical for severe TBI patients. Bring the correct equipment whenever possible.",59.470,275.162,397.466,291.032,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,20,Management of Traumatic Brain Injury Summary,hemodynamic,Management Hemodynamic Control,Section heading,Management Hemodynamic Control,57.191,299.254,177.168,306.092,glyph,header
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,20,Management of Traumatic Brain Injury Summary,hemodynamic,Management Hemodynamic Control,GOAL,"Maintain systolic pressure
+>110mmHg",57.031,312.994,141.113,328.832,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,20,Management of Traumatic Brain Injury Summary,hemodynamic,Management Hemodynamic Control,MINIMUM,"Stop all external bleeding. Manage internal
+bleeding to the extent possible with
+available resources. Administer TXA per
+TCCC guidelines. Avoid medications that
+may lower the blood pressure.",162.356,312.994,301.609,355.837,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,20,Management of Traumatic Brain Injury Summary,hemodynamic,Management Hemodynamic Control,BETTER,"If there is evidence of bleeding
+and no blood products are
+available, 0.9% sodium chloride
+1L. Target SBP: >110mmHg",311.159,312.962,412.855,346.835,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,20,Management of Traumatic Brain Injury Summary,hemodynamic,Management Hemodynamic Control,BEST,"If evidence of bleeding, transfuse whole
+blood or, if not available, transfuse blood
+products per TCCC guidelines. Target SBP:
+>110mmHg",428.191,312.962,562.964,346.835,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,20,Management of Traumatic Brain Injury Summary,hemodynamic,Management Hemodynamic Control,Merged guidance,"Brain injury in the presence of hemorrhagic shock requires balancing hemorrhage control with cerebral perfusion.
+Telemedicine consultation is strongly encouraged.
+Do not neglect scalp bleeding. Take care to inspect for skull fractures. DO NOT tightly pack an open head wound.
+Hypotonic fluids (to include lactated Ringer’s) should be avoided whenever possible because they can worsen cerebral edema.",56.696,367.442,466.434,401.312,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,20,Management of Traumatic Brain Injury Summary,airway,"Management: Airway, Oxygenation/Ventilation",Section heading,"Management: Airway, Oxygenation/Ventilation",57.191,408.867,214.705,416.072,glyph,header
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,20,Management of Traumatic Brain Injury Summary,airway,"Management: Airway, Oxygenation/Ventilation",GOAL,"Maintain or secure airway. If
+GCS score ≤8 or there is facial
+trauma or other airway
+compromise, consider
+definitive airway placement.",56.768,421.862,152.136,464.737,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,20,Management of Traumatic Brain Injury Summary,airway,"Management: Airway, Oxygenation/Ventilation",MINIMUM,"Nasopharyngeal airway and bag-valve-mask
+with PEEP. Supplemental oxygen, if
+available. Maintain SpO2 >93%.",162.507,421.894,304.560,446.734,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,20,Management of Traumatic Brain Injury Summary,airway,"Management: Airway, Oxygenation/Ventilation",BETTER,"Perform cricothyroidotomy/ETT or
+place supraglottic airway followed
+by continuous sedation,
+supplemental O2, portable
+ventilator. Target SpO2: >95%,
+EtCO2: 35-45mmHg",310.939,421.590,423.121,473.732,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,20,Management of Traumatic Brain Injury Summary,airway,"Management: Airway, Oxygenation/Ventilation",BEST,"Perform cricothyroidotomy/ETT followed by
+continuous sedation, supplemental O2,
+portable ventilator. Target SpO2 >95%,
+EtCO2 35-45mmHg. Check arterial blood
+gas values. PEEP: 5cmH2O (increase up to
+15cmH2O if needed).",428.002,421.590,571.184,473.653,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,20,Management of Traumatic Brain Injury Summary,airway,"Management: Airway, Oxygenation/Ventilation",Merged guidance,Avoid hyperventilation except in extreme cases where imminent cerebral herniation is suspected.,56.776,484.234,373.264,491.072,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,20,Management of Traumatic Brain Injury Summary,icp,Management ICP,Section heading,Management ICP,57.191,497.737,113.382,504.272,glyph,header
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,20,Management of Traumatic Brain Injury Summary,icp,Management ICP,GOAL,"Suspect high ICP in any head
+injury patient with GCS score
+≤8 or declining findings on
+neurologic examination.
+Minimize factors that could
+contribute to elevated ICP,
+such as pain, anxiety, and
+fever.",56.784,509.734,150.352,578.232,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,20,Management of Traumatic Brain Injury Summary,icp,Management ICP,MINIMUM,"· Elevate HOB 30–45°
+· Neck midline, loosen collar
+· SBP >110mmHg (or at least > 100mmHg)
+· SpO2 >93% or 95% on ventilator
+· EtCO2 35-45mmHg
+· Core temp 96–99.5°F
+· Prevent/treat seizure
+· Last choice if sign of herniation:
+hyperventilate to EtCO2 35mmHg × 20
+minutes.",162.968,509.734,301.442,596.224,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,20,Management of Traumatic Brain Injury Summary,icp,Management ICP,BETTER,"In addition to minimum steps,
+ensure adequate sedation and
+analgesia.
+If SBP >160mmHg or agitated:
+· Ketamine 20mg IV/IO
+· Hydromorphone 0.5–2mg IV/IO
+· Fentanyl 25–50μg IV/IO
+· Midazolam 1–2mg IV/IO",311.159,509.750,420.753,579.578,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,20,Management of Traumatic Brain Injury Summary,icp,Management ICP,BEST,"In addition to minimum and better steps,
+give osmotic therapy IV/IO:
+· HTS 3% 250mL over 20 minutes. Repeat
+every 3 hours if needed.
+· Mannitol (If no bleeding and SBP
+>110mmHg) 1g/kg IV/IO over 20 minutes,
+repeat 0.5g/kg every 3 hours, if needed.",428.007,509.734,570.263,570.578,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,20,Management of Traumatic Brain Injury Summary,icp,Management ICP,Merged guidance,Telemedicine consultation early and often in the patient with elevated ICP.,56.696,602.102,299.185,608.972,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,20,Management of Traumatic Brain Injury Summary,infection,Management: Infection Control,Section heading,Management: Infection Control,57.191,617.882,160.960,624.752,glyph,header
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,20,Management of Traumatic Brain Injury Summary,infection,Management: Infection Control,GOAL,"Dress all wounds and
+administer antibiotic
+prophylaxis for penetrating
+brain injuries and open
+wounds.",56.847,631.474,144.949,672.968,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,20,Management of Traumatic Brain Injury Summary,infection,Management: Infection Control,MINIMUM,"Dress all wounds to prevent further
+introduction of infection. Optimize wound
+care and patient hygiene to extent possible.",162.651,631.442,304.261,656.314,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,20,Management of Traumatic Brain Injury Summary,infection,Management: Infection Control,BETTER,"Ertapenem 1g IV/IO every 24
+hours and moxifloxacin 400mg PO
+every 24 hours for 5 days.",311.159,631.590,421.228,658.236,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,20,Management of Traumatic Brain Injury Summary,infection,Management: Infection Control,BEST,"Use an antibiotic with strong CNS
+penetration.
+· Ceftriaxone 2 gm IV/IO every 24 hours or
+cefazolin 2g IV/IO every 8 hours for 5
+days
+· Add metronidazole 500mg IV/IO every 8
+hours if wounds contaminated with
+organic debris.",428.398,631.474,568.162,701.312,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,20,Management of Traumatic Brain Injury Summary,infection,Management: Infection Control,Merged guidance,"Moxifloxacin may be replaced with levofloxacin 750 mg PO daily to provide better coverage of bacteria found in wet terrain/ jungle environment.
+Ertapenam and moxifloxacin may increase the risk of seizure and ertapenam may not penetrate an intact blood-brain barrier.
+If recommended antibiotics are not available or significant drug allergies are present, obtain teleconsultation to discuss alternative medications.",57.310,705.990,527.919,732.632,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,21,Management of Traumatic Brain Injury Summary,p21-title,,Table title,Management of Traumatic Brain Injury Summary,59.541,59.304,241.778,67.053,glyph,header
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,21,Management of Traumatic Brain Injury Summary,p21-columns,,GOAL,GOAL,59.207,74.849,77.600,80.060,glyph,header
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,21,Management of Traumatic Brain Injury Summary,p21-columns,,MINIMUM,MINIMUM,165.131,74.913,199.741,80.060,glyph,header
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,21,Management of Traumatic Brain Injury Summary,p21-columns,,BETTER,BETTER,313.631,74.937,337.594,79.996,glyph,header
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,21,Management of Traumatic Brain Injury Summary,p21-columns,,BEST,BEST,430.631,74.849,446.167,80.060,glyph,header
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,21,Management of Traumatic Brain Injury Summary,seizures,Management: Seizures,Section heading,Management: Seizures,57.191,86.809,132.243,93.512,glyph,header
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,21,Management of Traumatic Brain Injury Summary,seizures,Management: Seizures,GOAL,"Rapidly identify and manage
+seizures.",56.959,99.842,148.541,114.364,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,21,Management of Traumatic Brain Injury Summary,seizures,Management: Seizures,MINIMUM,"For a witnessed or suspected seizure,
+ensure safety and airway is clear. Treat with
+rapid-acting benzodiazepine:
+· Midazolam 5mg IV/IO/IM every 5 minutes
+until seizure stops",162.659,99.890,305.566,142.714,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,21,Management of Traumatic Brain Injury Summary,seizures,Management: Seizures,BETTER,,308.640,96.060,425.640,167.280,cell,blank
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,21,Management of Traumatic Brain Injury Summary,seizures,Management: Seizures,BEST,"Levetiracetam 1,500mg IV/IO loading dose
+over 15 minutes + 1000mg every 12 hours.
+Alternate therapy:
+· Phenytoin 1.5g IV/IO load + 100mg IV/IO
+every 8 hours
+· Phenobarbital 1.5g IV/IO load + 100mg
+IV/IO daily.",427.936,99.570,566.387,160.717,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,21,Management of Traumatic Brain Injury Summary,seizures,Management: Seizures,Merged guidance,"Consider nonconvulsive seizures in any TBI patient with GCS score ≤8 who is not improving with appropriate treatments.
+If not already placed, consider a definitive airway in any patient who experiences seizure. Perform after seizures are controlled.",57.015,169.334,469.382,185.253,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,21,Management of Traumatic Brain Injury Summary,fever,Management: Fever Control,Section heading,Management: Fever Control,57.191,193.534,149.621,200.372,glyph,header
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,21,Management of Traumatic Brain Injury Summary,fever,Management: Fever Control,GOAL,"Maintain core temperature
+between 96°F and 99.5°F.
+Treat fever aggressively.",56.696,207.109,144.951,231.694,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,21,Management of Traumatic Brain Injury Summary,fever,Management: Fever Control,MINIMUM,"Remove patient from heat or sun. Remove
+clothing. Use surface cooling measures with
+misting and fan cooling",162.651,206.822,304.216,231.694,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,21,Management of Traumatic Brain Injury Summary,fever,Management: Fever Control,BETTER,"Apply cold packs to axillary,
+posterior cervical, and groin
+regions.",310.936,206.854,401.175,231.694,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,21,Management of Traumatic Brain Injury Summary,fever,Management: Fever Control,BEST,"Acetaminophen 650mg every 4 hours PO or
+rectally for rectal temperature >99.5°F. Cold
+saline IV bolus if available.",427.936,206.854,570.719,230.344,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,21,Management of Traumatic Brain Injury Summary,fever,Management: Fever Control,Merged guidance,"Avoid NSAIDs, such as ibuprofen, naproxen, and ketorolac, because these agents may increase intracranial hemorrhage, if present.",56.776,241.262,480.406,248.132,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,21,Management of Traumatic Brain Injury Summary,sodium,Management: Sodium Control,Section heading,Management: Sodium Control,57.191,253.594,156.406,260.432,glyph,header
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,21,Management of Traumatic Brain Injury Summary,sodium,Management: Sodium Control,GOAL,"Avoid hyponatremia. Mild
+hypernatremia optimal.
+Target sodium level: 145–
+160mmol/L.",56.696,265.894,140.694,299.407,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,21,Management of Traumatic Brain Injury Summary,sodium,Management: Sodium Control,MINIMUM,"Avoid administration of free water or
+hypotonic fluids.",162.436,265.862,283.274,281.732,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,21,Management of Traumatic Brain Injury Summary,sodium,Management: Sodium Control,BETTER,,308.640,262.020,425.640,311.100,cell,blank
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,21,Management of Traumatic Brain Injury Summary,sodium,Management: Sodium Control,BEST,"Monitor serum sodium via laboratory blood
+samples. If patient is stable, check levels
+every 6 hours. In an unstable patient or one
+receiving HTS, check sodium level every 3
+hours and adjust fluids as needed.",428.119,265.894,569.577,308.732,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,21,Management of Traumatic Brain Injury Summary,sodium,Management: Sodium Control,Merged guidance,Numerous conditions can rapidly affect sodium levels in TBI patients. Monitor sodium and urine output whenever possible.,57.310,313.262,455.760,320.132,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,21,Management of Traumatic Brain Injury Summary,blood-glucose,Management: Blood Glucose Control,Section heading,Management: Blood Glucose Control,57.191,327.394,178.647,334.232,glyph,header
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,21,Management of Traumatic Brain Injury Summary,blood-glucose,Management: Blood Glucose Control,GOAL,"Avoid both hypo- and
+hyperglycemia. Target blood
+glucose 100–180mg/dL.",56.776,339.694,148.681,364.534,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,21,Management of Traumatic Brain Injury Summary,blood-glucose,Management: Blood Glucose Control,MINIMUM,"Monitor for signs and symptoms of
+hypoglycemia. Allow patient to eat as long
+as they are able.",162.659,339.662,299.870,364.534,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,21,Management of Traumatic Brain Injury Summary,blood-glucose,Management: Blood Glucose Control,BETTER,,308.640,335.820,425.640,378.720,cell,blank
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,21,Management of Traumatic Brain Injury Summary,blood-glucose,Management: Blood Glucose Control,BEST,"Check blood glucose every 6 hours with
+handheld glucometer. If <100mg/dL, give
+25g (50mL) dextrose 50% (D50) IV/IO or
+5tsp sugar/4tsp honey PO/NG.",428.175,339.694,561.155,373.535,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,21,Management of Traumatic Brain Injury Summary,transport,Transportation,Section heading,Transportation,56.688,380.989,105.868,387.684,glyph,header
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,21,Management of Traumatic Brain Injury Summary,transport,Transportation,GOAL,"TBI patients for ground and/or
+air transport to higher levels of
+care.",56.696,393.750,157.377,417.544,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,21,Management of Traumatic Brain Injury Summary,transport,Transportation,MINIMUM,"Dose sedative/analgesic medications,
+osmotic therapies, and/or benzodiazepines
+before any significant ground or air
+transport if possible.",162.428,393.750,302.302,427.895,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,21,Management of Traumatic Brain Injury Summary,transport,Transportation,BETTER,,308.640,390.240,425.640,432.660,cell,blank
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,21,Management of Traumatic Brain Injury Summary,transport,Transportation,BEST,"Provide a detailed brief to the transport
+assets specifically highlighting any
+neurologic deficits and treatments and/or
+accommodations required during transport.",428.159,394.022,570.027,427.895,glyph,verified
+JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf,21,Management of Traumatic Brain Injury Summary,transport,Transportation,Merged guidance,"Neuromuscular blockers should only be used when the benefit outweighs the risks.
+Most patients should be transported in the supine position with the HOB elevated at least 30°.
+**For fixed-wing aircrafts: load patient with head to the front of the aircraft to minimize G-forces transmitted to the brain.
+**For altitudes >8000 ft, TBI patients are at risk of hypobaric hypoxia and high-altitude cerebral edema (HACE), which can worsen brain injuries.",57.254,434.822,523.224,468.692,glyph,verified

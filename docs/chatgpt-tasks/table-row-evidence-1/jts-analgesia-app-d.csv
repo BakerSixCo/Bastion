@@ -1,0 +1,307 @@
+pdf_file,physical_page,table,row_id,row_label,column_header,cell_text,x_min_pt,y_min_pt,x_max_pt,y_max_pt,box_kind,status
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,11,Recommended Pain and Sedation Medication,p11-title,,Table title,Recommended Pain and Sedation Medication,36.659,84.947,230.379,93.072,glyph,header
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,11,Recommended Pain and Sedation Medication,p11-columns,,Name,Name,36.549,102.396,55.773,108.939,glyph,header
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,11,Recommended Pain and Sedation Medication,p11-columns,,Purpose/Dose,Purpose/Dose,73.440,102.288,122.199,110.604,glyph,header
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,11,Recommended Pain and Sedation Medication,p11-columns,,Side Effects and Notes,Side Effects and Notes,280.170,102.288,359.481,108.948,glyph,header
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,11,Recommended Pain and Sedation Medication,p11-columns,,Pharmacology,Pharmacology,554.940,102.396,605.121,110.721,glyph,header
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,11,Recommended Pain and Sedation Medication,p11-ketamine,Ketamine (Ketalar),Name,Ketamine (Ketalar),42.996,222.991,61.941,255.351,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,11,Recommended Pain and Sedation Medication,p11-ketamine,Ketamine (Ketalar),Purpose/Dose,"Background pain:
+• Use low dose 10–20mg (0.1–0.2mg/kg) OV/IO PRN.
+• Avoid oversedation
+Breakthrough pain in hemodynamically stable or unstable
+patient:
+IV/IO push: dose every 5 minutes until goal achieved or
+nystagmus occurs or RR < 10/min.
+• 10–20mg (or 0.1–0.2mg/kg) slow push
+IM/IN: every 15 minutes until goal achieved or nystagmus
+occurs
+• 40–60mg (or 0.5–0.75mg/kg)
+Sedation:
+IM sedation dose:
+• 250–400mg (or 4–5mg/kg)
+IV/IO sedation loading dose:
+• 1mg/kg IV push over 60 seconds
+Then IV/IO drip for ongoing sedation (load above dose,
+then drip):
+• Nonintubated: 1mg/kg/h
+• Intubated 1–2mg/kg/h",73.053,117.456,265.298,363.081,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,11,Recommended Pain and Sedation Medication,p11-ketamine,Ketamine (Ketalar),Side Effects and Notes,"• Cataleptic-like state (dissociated from the surrounding environment)
+• Respiratory depression at higher doses (>1mg/kg), especially with fast
+administration IV/IO
+• Sialorrhea (hypersalivation) (can be problematic in an austere setting).
+• Releases endogenous catecholamines (epinephrine, norepinephrine),
+which maintain (or increase) blood pressure and heart rate.
+• Consider adding midazolam to avoid emergence phenomenon (e.g.,
+delusions, agitation, irrational/violent behavior) in adults with higher doses
+(>0.3mg/kg IV/IO)
+• Consider glycopyrrolate if significant sialorrhea
+• Consider antiemetic (e.g., odansatron) empirically (may vomit when
+recovering from sedation)
+• To avoid rapid respiratory depression, IV/IO administration should be slow:
+Push no faster than over 60 seconds
+• No additional sedation or analgesic effects with doses >1.5mg/kg—only
+longer duration of effects.
+• There are no absolute contraindications for the use of ketamine; ketamine
+is safe for use in TBI and/or eye injury.",280.746,117.528,540.604,311.700,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,11,Recommended Pain and Sedation Medication,p11-ketamine,Ketamine (Ketalar),Pharmacology,"• NMDA antagonist
+• Time to onset: 30 seconds IV or 1–5 minutes IM
+• Duration of action: 10–15 minutes IV or 20–30
+• minutes IM
+• S(+) ketamine has four times the affinity of R(−)
+ketamine for the NMDA receptor (S ketamine is
+common in non-US pharmacies)
+• In practice, S(+) ketamine (e.g., Esketamin, Ketanest)
+is twice as potent; use half the recommended dose in
+mg as racemic (“regular”) ketamine
+• Mid-range dose (0.3–0.8mg/kg IV/IO) has the highest
+incidence of emergence reactions and dysphoria.
+AVOID THIS DOSE WHENEVER POSSIBLE. Treat
+with midazolam or other benzodiazepine (or rebolus
+ketamine with sedation dose)
+• Metabolized in the liver to an active metabolite,
+norketamine, which has a potency one-third that of
+ketamine
+• Renal excretion",555.246,117.636,746.298,319.089,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,11,Recommended Pain and Sedation Medication,p11-hydromorphone,"Hydromorphone
+(Dilaudid)*",Name,"Hydromorphone
+(Dilaudid)*",42.996,376.763,61.941,433.320,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,11,Recommended Pain and Sedation Medication,p11-hydromorphone,"Hydromorphone
+(Dilaudid)*",Purpose/Dose,"Breakthrough pain in hemodynamically stable patient:
+IV/IO/ IN: dose every 5 minutes until goal achieved or RR <
+10/min.
+• Nonintubated: 0.25–2mg
+• Intubated: 1–4mg
+IM: not recommended",73.449,368.076,265.899,430.539,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,11,Recommended Pain and Sedation Medication,p11-hydromorphone,"Hydromorphone
+(Dilaudid)*",Side Effects and Notes,"• Respiratory/cardiac/mental status depression
+• Nausea/vomiting
+• Pruritus (itching)
+• Constipation",280.746,368.148,444.067,410.862,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,11,Recommended Pain and Sedation Medication,p11-hydromorphone,"Hydromorphone
+(Dilaudid)*",Pharmacology,"• Onset <5 minutes
+• Duration of action 1–4 hours
+• Hepatic metabolism
+• Renal clearance (~10% as unchanged drug)
+• Caution in hepatic/renal impairment (reduce dose by
+25%)
+• IM dose variable and delayed",555.246,368.139,742.464,444.201,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,12,Recommended Pain and Sedation Medication,p12-title,,Table title,Recommended Pain and Sedation Medication,36.659,59.087,230.379,67.212,glyph,header
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,12,Recommended Pain and Sedation Medication,p12-columns,,Name,Name,36.549,76.596,55.773,83.139,glyph,header
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,12,Recommended Pain and Sedation Medication,p12-columns,,Purpose/Dose,Purpose/Dose,73.440,76.488,122.199,84.804,glyph,header
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,12,Recommended Pain and Sedation Medication,p12-columns,,Side Effects and Notes,Side Effects and Notes,280.170,76.488,359.481,83.148,glyph,header
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,12,Recommended Pain and Sedation Medication,p12-columns,,Pharmacology,Pharmacology,554.940,76.596,605.121,84.921,glyph,header
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,12,Recommended Pain and Sedation Medication,p12-fentanyl,Fentanyl*** (Actiq),Name,Fentanyl*** (Actiq),42.888,147.950,61.941,186.171,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,12,Recommended Pain and Sedation Medication,p12-fentanyl,Fentanyl*** (Actiq),Purpose/Dose,"Background pain:
+Oral: only in NONINTUBATED, awake patients, per TCCC
+guidelines
+• OTFC 800μg
+• Place lozenge between the cheek and the gum
+• Do not chew the lozenge
+Breakthrough pain in hemodynamically stable patient:
+IV/IO/ IN: dose every 5 minutes until goal achieved or RR <
+10/min.
+• Nonintubated: 25–50μg
+• Intubated: 50–200μg
+**IV push should be over 30–60 seconds, monitor for
+difficulty breathing (e.g., rigid chest syndrome)
+IM: not recommended",73.116,91.596,265.900,243.099,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,12,Recommended Pain and Sedation Medication,p12-fentanyl,Fentanyl*** (Actiq),Side Effects and Notes,"• Respiratory/cardiac/mental status depression
+• Nausea/vomiting
+• Pruritus (itching)
+• Constipation
+Unique concerns:
+• Chest-wall muscle rigidity with rapid IV infusion (rare)
+• Bradycardia (rare)
+• QT-interval prolongation (rare)
+• Highly lipophilic",280.467,91.668,469.994,202.920,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,12,Recommended Pain and Sedation Medication,p12-fentanyl,Fentanyl*** (Actiq),Pharmacology,"• Rapid IV onset (<2 minutes)
+• Duration of action: 30–60 minutes
+• Hepatic metabolism
+• Renal clearance (~10% as unchanged drug)
+• Caution in hepatic/renal impairment (reduce dose by
+25%)",555.246,91.668,742.464,156.255,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,12,Recommended Pain and Sedation Medication,p12-morphine,Morphine**,Name,Morphine**,48.228,262.478,56.544,300.678,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,12,Recommended Pain and Sedation Medication,p12-morphine,Morphine**,Purpose/Dose,"Breakthrough pain in hemodynamically stable patient:
+IV/IO/ IN: dose every 5 minutes until goal achieved or RR <
+10/min.
+• Nonintubated: 2.5–10mg
+• Intubated: 5–10mg
+IM: not preferred; can give 5–10mg IM if necessary",73.440,249.816,265.899,313.101,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,12,Recommended Pain and Sedation Medication,p12-morphine,Morphine**,Side Effects and Notes,"• Respiratory/cardiac/mental status depression
+• Nausea/vomiting
+• Pruritus (itching)
+• Constipation
+• Anticholinergic like effects, particularly urinary retention",280.746,249.888,476.539,304.161,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,12,Recommended Pain and Sedation Medication,p12-morphine,Morphine**,Pharmacology,"• Onset <5 minutes.
+• Active metabolites.
+• Duration of action: 1–4 hours
+• 85% renal clearance; 7%–10% bile/stool clearance
+• Significantly reduced clearance in renal failure
+• IM dose variable and delayed",555.246,249.879,737.266,315.621,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,12,Recommended Pain and Sedation Medication,p12-percocet,Percocet,Name,Percocet,48.336,342.282,54.879,372.780,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,12,Recommended Pain and Sedation Medication,p12-percocet,Percocet,Purpose/Dose,"Background pain
+Contains oxycodone (5mg) AND acetaminophen (325mg)
+PO/enteral (may be crushed): 1–2 tabs every 4–6 hours.
+• DO NOT exceed 4,000mg total acetaminophen per
+day.",73.251,320.616,262.221,373.452,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,12,Recommended Pain and Sedation Medication,p12-percocet,Percocet,Side Effects and Notes,"• Respiratory/cardiac/mental status depression
+• Nausea/vomiting
+• Pruritus (itching)
+• Constipation
+• Hypersensitivity (rare)
+• Liver toxicity (acetaminophen) at high doses or if compromised liver
+function at baseline",280.746,320.688,517.258,394.959,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,12,Recommended Pain and Sedation Medication,p12-percocet,Percocet,Pharmacology,"• Oxycodone
+• Hepatic metabolism
+• Active metabolites
+• Urinary excretion
+• Duration of effect: 4–6 hours
+Acetaminophen (see below)",554.400,320.679,671.553,386.292,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,12,Recommended Pain and Sedation Medication,p12-midazolam,"Midazolam
+(Versed)",Name,"Midazolam
+(Versed)",42.996,420.449,61.941,457.158,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,12,Recommended Pain and Sedation Medication,p12-midazolam,"Midazolam
+(Versed)",Purpose/Dose,"Sedation (includes anxiety or agitation):
+IV/IO: dose every 5 minutes until goal achieved or RR <
+10/min.
+• Nonintubated: 0.5–2mg
+• Intubated: 1–4mg
+IM: not recommended",73.170,401.628,254.436,475.539,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,12,Recommended Pain and Sedation Medication,p12-midazolam,"Midazolam
+(Versed)",Side Effects and Notes,"• Respiratory/cardiac/mental status depression
+• Amnestic
+• Nausea/vomiting
+• Hypotension
+• Constipation
+• Personnel and equipment needed for standard respiratory resuscitation
+should be available during midazolam administration.",280.746,401.808,529.004,477.861,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,12,Recommended Pain and Sedation Medication,p12-midazolam,"Midazolam
+(Versed)",Pharmacology,"• Onset: 1–5 minutes
+• Duration of effect: 1–4 hours
+• Hepatic metabolism (active metabolites)
+• Renal excretion",555.246,401.799,701.889,442.839,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,12,Recommended Pain and Sedation Medication,p12-glycopyrrolate,"Glycopyrrolate
+(Robinul)",Name,"Glycopyrrolate
+(Robinul)",42.468,487.654,62.481,539.040,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,12,Recommended Pain and Sedation Medication,p12-glycopyrrolate,"Glycopyrrolate
+(Robinul)",Purpose/Dose,"Antisialogogue (i.e., to stop hypersalivation from ketamine)
+SC/IM/IV/IO:
+• 0.1–0.2mg every 4 hours",72.900,482.748,263.931,512.961,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,12,Recommended Pain and Sedation Medication,p12-glycopyrrolate,"Glycopyrrolate
+(Robinul)",Side Effects and Notes,"• Tachycardia/palpitations
+• Nausea/vomiting
+• Flushing
+• Urinary retention
+• Not to exceed 4 doses/d",280.746,482.928,376.214,535.413,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,12,Recommended Pain and Sedation Medication,p12-glycopyrrolate,"Glycopyrrolate
+(Robinul)",Pharmacology,"• Anticholinergic
+• Rapid onset
+• Duration of effect: 2–6 hours
+• Renal excretion (85%, 80% unchanged)",555.246,483.036,701.401,525.738,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,13,Recommended Pain and Sedation Medication,p13-title,,Table title,Recommended Pain and Sedation Medication,36.659,59.087,230.379,67.212,glyph,header
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,13,Recommended Pain and Sedation Medication,p13-columns,,Name,Name,36.549,76.596,55.773,83.139,glyph,header
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,13,Recommended Pain and Sedation Medication,p13-columns,,Purpose/Dose,Purpose/Dose,73.440,76.488,122.199,84.804,glyph,header
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,13,Recommended Pain and Sedation Medication,p13-columns,,Side Effects and Notes,Side Effects and Notes,280.170,76.488,359.481,83.148,glyph,header
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,13,Recommended Pain and Sedation Medication,p13-columns,,Pharmacology,Pharmacology,554.940,76.596,605.121,84.921,glyph,header
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,13,Recommended Pain and Sedation Medication,p13-acetaminophen,Acetaminophen (Tylenol),Name,Acetaminophen (Tylenol),42.576,95.041,62.481,148.680,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,13,Recommended Pain and Sedation Medication,p13-acetaminophen,Acetaminophen (Tylenol),Purpose/Dose,"For mild to moderate pain:
+IV/PO: 500–1000mg every 6 hours",73.404,91.596,186.211,111.261,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,13,Recommended Pain and Sedation Medication,p13-acetaminophen,Acetaminophen (Tylenol),Side Effects and Notes,"• Hypersensitivity (rare)
+• Increased serum transaminases
+• Nausea/vomiting (IV)
+• Acute liver failure: limit daily dose of acetaminophen and
+acetaminophen-containing products (e.g., Percocet) to 4,000mg",280.746,91.668,519.595,144.801,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,13,Recommended Pain and Sedation Medication,p13-acetaminophen,Acetaminophen (Tylenol),Pharmacology,"• Onset: <1 hour PO, 5–10 minutes IV
+• Duration of effect: 4–6 hours
+• Hepatic metabolism
+• Renal excretion",555.246,91.659,690.666,132.699,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,13,Recommended Pain and Sedation Medication,p13-odansatron,"Odansatron
+(Zofran)",Name,"Odansatron
+(Zofran)",42.888,162.314,61.941,202.836,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,13,Recommended Pain and Sedation Medication,p13-odansatron,"Odansatron
+(Zofran)",Purpose/Dose,"For nausea and vomiting:
+• 4mg ODT/IV/IO/IM, every 4–8 hours PRN
+• Can repeat once at 15 minutes if nausea and vomiting
+are not improved",73.521,158.676,266.243,200.202,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,13,Recommended Pain and Sedation Medication,p13-odansatron,"Odansatron
+(Zofran)",Side Effects and Notes,"• Maximum 8mg in any 8-hour interval
+• QT-interval prolongation (rare)
+• Constipation
+• Dizziness/headache",280.746,158.829,415.810,199.773,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,13,Recommended Pain and Sedation Medication,p13-odansatron,"Odansatron
+(Zofran)",Pharmacology,"• Selective serotonin 5-HT3 receptor antagonist
+• Hepatic metabolism
+• Excreted in the urine and feces",555.246,158.748,721.563,188.316,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,13,Recommended Pain and Sedation Medication,p13-flumazenil,"Flumazenil
+(Romazicon)",Name,"Flumazenil
+(Romazicon)",42.996,217.106,61.941,260.562,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,13,Recommended Pain and Sedation Medication,p13-flumazenil,"Flumazenil
+(Romazicon)",Purpose/Dose,"For reversal of benzodiazepine overdose (e.g., midazolam)
+• 0.2mg IV over 15 seconds",73.521,213.048,265.180,233.001,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,13,Recommended Pain and Sedation Medication,p13-flumazenil,"Flumazenil
+(Romazicon)",Side Effects and Notes,"• DO NOT USE IN CHRONIC BENZODIAZEPINE USERS! (May cause
+seizures)
+• Use only to reverse benzodiazepines YOU have given the patient.",280.746,213.159,524.724,243.441,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,13,Recommended Pain and Sedation Medication,p13-flumazenil,"Flumazenil
+(Romazicon)",Pharmacology,"• Specific benzodiazepine receptor antagonist
+• Resedation may occur 20–60 minutes after initial
+dose, may require redosing
+• Hepatic metabolism
+• Renal excretion",555.246,213.228,741.984,264.579,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,13,Recommended Pain and Sedation Medication,p13-naloxone,"Naloxone
+(Narcan)",Name,"Naloxone
+(Narcan)",42.996,286.401,61.941,318.771,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,13,Recommended Pain and Sedation Medication,p13-naloxone,"Naloxone
+(Narcan)",Purpose/Dose,"For reversal of opioid overdose
+• 0.4–2mg IV/IM/SC/IN; repeat every 2–3 minutes PRN;
+not to exceed 10mg (0.01mg/kg)",73.521,271.248,266.112,301.524,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,13,Recommended Pain and Sedation Medication,p13-naloxone,"Naloxone
+(Narcan)",Side Effects and Notes,"• Withdrawal reaction precipitated
+• Abrupt reversal of opioid depression may result in nausea, vomiting,
+sweating, tachycardia, increased blood pressure, and tremulousness
+• Short duration of action relative to longer-acting opioids (e.g.,
+morphine); may need to redose before opioid effect has worn off",280.746,271.536,523.543,323.424,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,13,Recommended Pain and Sedation Medication,p13-naloxone,"Naloxone
+(Narcan)",Pharmacology,"• Competitive opioid antagonist
+• Onset: 2 minutes IV; 2–5 minutes IM/SC
+• Duration of effect: 30–60 minutes, may require
+redosing
+• Hepatic metabolism
+• Renal excretion",555.246,271.428,733.516,334.242,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,13,Recommended Pain and Sedation Medication,p13-diphenhydramine,"Diphenhydramine
+(Benadryl)",Name,"Diphenhydramine
+(Benadryl)",42.996,346.637,61.941,408.129,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,13,Recommended Pain and Sedation Medication,p13-diphenhydramine,"Diphenhydramine
+(Benadryl)",Purpose/Dose,"For itching or allergic reaction (may also cause drowsiness)
+• 25–50mg IV/IO/PO every 4–6 hours PRN (maximum:
+400mg daily)",73.521,340.908,266.448,371.181,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,13,Recommended Pain and Sedation Medication,p13-diphenhydramine,"Diphenhydramine
+(Benadryl)",Side Effects and Notes,"• May potentiate the effect of other sedative agents
+• May reduce seizure threshold
+• May cause paradoxical CNS stimulation (e.g., agitation or anxiety) and/or
+psychosis
+• Mild anticholinergic and may cause dry secretions (dry mouth, constipation,
+urinary retention), blurred vision, flushing, fever, tachycardia
+• May reduce nausea",280.746,341.088,541.995,416.001,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,13,Recommended Pain and Sedation Medication,p13-diphenhydramine,"Diphenhydramine
+(Benadryl)",Pharmacology,"• Histamine receptor (H1) antagonist
+• Hepatic metabolism
+• Renal excretion",555.246,341.088,685.804,370.659,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,13,Recommended Pain and Sedation Medication,p13-abbreviations,,Abbreviations,"CNS, central nervous system; IM, intramuscular; IN, intranasal; IO, interosseous; IV, intravenous; NMDA, N-methyl-d-aspartate; ODT, oral disintegrating tablet; OTFC, oral transmucosal fentanyl citrate; PO, per os (by mouth); PRN, as needed; RR,
+respiratory rate; SC, subcutaneous; TBI, traumatic brain injury; TCCC, Tactical Combat Casualty Care.",36.311,425.703,750.884,442.365,glyph,header
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,13,Recommended Pain and Sedation Medication,p13-hydromorphone-note,,*Hydromorphone,"*Hydromorphone is selected as the opioid medication of choice in the PFC setting for the following reasons:
+1. Long acting
+2. Lower likelihood of accumulating in the setting of organ dysfunction (particularly renal injury/insufficiency) and, therefore, less likely to cause respiratory depression or hypotension
+3. Smaller doses produce greater effect; thus, less medication needs to be carried for longer duration of treatment
+4. Less histamine activation, less pruritus, better tolerated",36.120,444.065,578.557,488.162,glyph,header
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,13,Recommended Pain and Sedation Medication,p13-morphine-note,,**Morphine,"**Morphine
+1. Long acting
+2. Can give IM if necessary, but not preferred
+3. More side-effects compared with hydromorphone (e.g., higher rate of respiratory depression,
+hypotension, and pruritus)",36.088,498.911,330.008,543.099,glyph,header
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,13,Recommended Pain and Sedation Medication,p13-fentanyl-note,,***Fentanyl,"***Fentanyl
+1. Short acting
+2. Faster onset
+3. Greatest risk of respiratory depression; highly recommend monitoring SpO2 (oxygen saturation)
+4. Be prepared to support breathing if necessary
+5. Reserved for severe pain or procedures",392.488,498.911,695.731,552.200,glyph,header

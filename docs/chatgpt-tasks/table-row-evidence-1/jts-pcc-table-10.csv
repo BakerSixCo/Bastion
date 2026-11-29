@@ -1,0 +1,420 @@
+pdf_file,physical_page,table,row_id,row_label,column_header,cell_text,x_min_pt,y_min_pt,x_max_pt,y_max_pt,box_kind,status
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,33,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),p33-title,,Table title,PCC Role-based Guideline for Pain Management (Analgesia and Sedation),150.522,99.007,484.444,108.634,glyph,header
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,33,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),communication,,Merged guidance,"Complete Basic TCCC Communication Plan for Pain Management then:
+▪ Administer meloxicam and acetaminophen (pain medications in Joint First Aid Kit [JFAK]) per
+TCCC guidelines if not already given.
+▪ Identify painful conditions that can be treated without the use of medications.
+▪ Fractures - apply splint per TCCC guidelines.
+▪ Exposed burns - burn care per TCCC guidelines.
+▪ Tourniquets will cause significant pain - DO NOT remove a tourniquet in an attempt to
+alleviate pain unless directed to do so by a higher medical authority.",151.758,121.347,537.095,215.370,glyph,header
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,33,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),columns-1,,Drug/Interactions/Dose,Drug/Interactions/Dose,152.037,220.369,246.988,229.283,glyph,header
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,33,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),columns-1,,Onset,Onset,298.078,221.136,321.379,227.600,glyph,header
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,33,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),columns-1,,Duration,Duration,343.677,221.066,377.947,227.600,glyph,header
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,33,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),columns-1,,Side Effects,Side Effects,406.189,220.707,452.176,227.600,glyph,header
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,33,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),acetaminophen,Acetaminophen,Drug/Interactions/Dose,"Acetaminophen
+▪ Mild-moderate pain, able to
+fight
+▪ Use with meloxicam
+▪ 1 gram every 6 hours",151.310,236.467,275.654,293.847,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,33,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),acetaminophen,Acetaminophen,Onset,"<1 hr
+when
+given by
+mouth",297.859,233.467,331.221,279.675,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,33,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),acetaminophen,Acetaminophen,Duration,4-6 hours,343.069,233.347,381.015,240.200,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,33,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),acetaminophen,Acetaminophen,Side Effects,"▪ Allergic Reaction (rare)
+▪ Liver damage: limit daily dose of
+acetaminophen and
+acetaminophen-containing
+products (e.g., Percocet) to
+4,000mg/day",406.677,233.338,546.859,302.967,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,33,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),meloxicam,Meloxicam,Drug/Interactions/Dose,"Meloxicam
+▪ Mild-moderate pain, able to
+fight
+▪ Use with acetaminophen
+▪ 15 mg daily",151.887,313.867,275.644,371.243,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,33,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),meloxicam,Meloxicam,Onset,"<1 hr
+when
+given by
+mouth",297.859,310.867,331.221,357.075,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,33,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),meloxicam,Meloxicam,Duration,24 hours,343.398,310.747,378.017,317.600,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,33,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),meloxicam,Meloxicam,Side Effects,"▪ Reflux
+▪ Abdominal pain
+▪ Nausea/vomiting
+▪ Diarrhea and/or constipation",406.677,310.827,533.232,356.005,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,33,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),jfak,,Merged guidance,Administer meloxicam and acetaminophen (in JFAK) per TCCC guidelines if not already given.,151.369,375.178,527.162,383.843,glyph,header
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,33,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),general-1,,Merged guidance,"▪ Pain medications should be given when feasible after injury or as soon as possible after the
+management of MARCH and appropriately documented (medication administered, dose, route
+and time).
+▪ Pain meds initiated in TCCC can often be continued in the PCC environment for both ongoing
+analgesia and sedation, as long as the duration and cumulative side effects are well understood
+and mitigated.",154.317,389.307,549.165,458.845,glyph,header
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,33,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),columns-2,,Drug/Interactions/Dose,Drug/Interactions/Dose,152.037,469.009,246.988,477.923,glyph,header
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,33,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),columns-2,,Onset,Onset,298.078,469.776,321.379,476.240,glyph,header
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,33,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),columns-2,,Duration,Duration,345.477,469.706,379.747,476.240,glyph,header
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,33,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),columns-2,,Side Effects,Side Effects,406.189,469.347,452.176,476.240,glyph,header
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,33,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),otfc,OTFC (Oral Transmucosal Fentanyl Citrate),Drug/Interactions/Dose,"OTFC (Oral Transmucosal
+Fentanyl Citrate)
+▪ Moderate to severe pain,
+unable to fight without
+hemorrhagic shock or
+respiratory distress
+▪ 800 mcg every 30 min",152.037,484.598,263.287,576.443,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,33,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),otfc,OTFC (Oral Transmucosal Fentanyl Citrate),Onset,"5 mins
+when
+given by
+mouth",299.419,485.066,332.781,530.955,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,33,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),otfc,OTFC (Oral Transmucosal Fentanyl Citrate),Duration,"20-40
+minutes",346.758,485.136,378.734,504.680,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,33,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),otfc,OTFC (Oral Transmucosal Fentanyl Citrate),Side Effects,"▪ Respiratory/cardiac/mental status
+depression
+▪ Nausea/vomiting
+▪ Pruritus (itching)
+▪ Constipation",406.677,484.369,554.417,542.005,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,33,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),ketamine-1,Ketamine,Drug/Interactions/Dose,"Ketamine
+▪ Moderate to severe pain,
+unable to fight with
+hemorrhagic shock or
+respiratory distress
+▪ 30 mg (or 0.3 mg/kg) slow IV
+or IO push every 20 min
+▪ May repeat
+▪ Ketamine 50-100 mg (or 0.5-1
+mg/kg) IM or IN every 20-30
+min",152.037,583.797,281.955,712.460,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,33,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),ketamine-1,Ketamine,Onset,"30 secs
+IV or 1-5
+mins IM",299.658,581.016,333.144,613.638,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,33,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),ketamine-1,Ketamine,Duration,"10-15 mins
+IV or 20-30
+mins IM",346.947,580.946,390.737,613.638,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,33,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),ketamine-1,Ketamine,Side Effects,"▪ Cataleptic-like state (dissociated
+from the surrounding
+environment)
+▪ Respiratory depression at higher
+doses (>1mg/kg), especially with
+fast administration IV/IO
+▪ Hypersalivation (can be
+problematic in an austere setting)
+▪ Increased blood pressure and
+heart rate.
+▪ Nausea/vomiting",406.677,580.498,552.460,711.210,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,34,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),p34-title,,Table title,PCC Role-based Guideline for Pain Management (Analgesia and Sedation),150.522,79.567,484.444,89.194,glyph,header
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,34,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),ketamine-1,Ketamine,Drug/Interactions/Dose,"▪ May repeat
+For Sedation
+▪ 1-2 mg/kg slow IV push
+initial dose
+▪ 300 mg IM (or 2-3 mg/kg IM)
+initial dose
+▪ May repeat",152.037,98.225,284.482,182.603,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,34,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),ketamine-1,Ketamine,Onset,,292.200,94.800,339.360,183.720,cell,blank
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,34,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),ketamine-1,Ketamine,Duration,,339.360,94.800,400.560,183.720,cell,blank
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,34,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),ketamine-1,Ketamine,Side Effects,,400.560,94.800,562.560,183.720,cell,blank
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,34,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),ondansetron,Ondansetron (Zofran),Drug/Interactions/Dose,"Ondansetron (Zofran)
+▪ For nausea/vomiting
+▪ 1-2 tabs PO/SL every 4-6 hours
+PRN
+▪ 4 mg IV, may repeat 1 time in
+2 hours if N/V returns",151.588,189.638,285.736,258.880,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,34,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),ondansetron,Ondansetron (Zofran),Onset,"30 min -
+hr when
+given PO
+or SL, 5-
+10 mins
+when
+given IV",297.139,187.106,332.148,274.269,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,34,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),ondansetron,Ondansetron (Zofran),Duration,3-6 hours,346.698,186.667,384.375,193.520,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,34,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),ondansetron,Ondansetron (Zofran),Side Effects,"▪ Drowsiness
+▪ Fatigue
+▪ Anxiety",406.677,187.106,461.538,219.684,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,34,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),naloxone,Naloxone (Narcan),Drug/Interactions/Dose,"Naloxone (Narcan)
+▪ For complete or partial
+reversal of opioid depression
+(respiratory/cardiac/mental)
+▪ 0.4-2 mg IV/IM/IO
+▪ May repeat every 2-3 minutes
+(MAX dose 10 mg)",151.887,290.318,282.976,372.209,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,34,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),naloxone,Naloxone (Narcan),Onset,"1-2
+minutes
+IV or 2–
+5
+minutes
+IM/IO",298.088,287.856,330.134,361.344,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,34,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),naloxone,Naloxone (Narcan),Duration,"30-90 mins
+Note: some
+opioids have
+longer
+duration so
+naloxone
+may need to
+be repeated",344.358,286.226,394.960,372.442,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,34,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),naloxone,Naloxone (Narcan),Side Effects,"▪ Abrupt withdrawal reaction from
+opioid depression should be
+anticipated and preparations
+should be made.
+▪ This reaction may include
+vomiting, sweating, tachycardia,
+increased blood pressure,
+agitation.",408.237,287.427,549.396,381.443,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,34,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),general-2,,Merged guidance,"▪ Pain medications should be given when feasible after injury or as soon as possible after the
+management of MARCH and appropriately documented (medication administered, dose, route
+and time).
+▪ Pain meds that are initiated in TCCC can often be continued in the PCC environment for both
+ongoing analgesia and sedation, as long as the duration and cumulative side effects are well
+understood and mitigated.",152.877,385.587,546.145,455.245,glyph,header
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,34,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),columns-3,,Drug/Interactions/Dose,Drug/Interactions/Dose,152.037,465.289,246.988,474.203,glyph,header
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,34,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),columns-3,,Onset,Onset,298.078,466.056,321.379,472.520,glyph,header
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,34,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),columns-3,,Duration,Duration,357.237,465.986,391.507,472.520,glyph,header
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,34,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),columns-3,,Side Effects,Side Effects,406.189,465.627,452.176,472.520,glyph,header
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,34,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),fentanyl,Fentanyl,Drug/Interactions/Dose,"Fentanyl
+▪ Moderate to severe pain,
+unable to fight without
+hemorrhagic shock or
+respiratory distress
+▪ 50 mcg IV (0.5-1 mcg/kg) or
+100 mcg IN, may repeat every
+1-2 hours",151.887,481.747,280.700,574.040,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,34,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),fentanyl,Fentanyl,Onset,"1-2
+minutes
+when given
+IV",297.859,479.136,343.395,525.014,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,34,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),fentanyl,Fentanyl,Duration,"30-60
+minutes",356.898,479.136,388.934,498.680,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,34,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),fentanyl,Fentanyl,Side Effects,"▪ Respiratory/cardiac/ mental status
+depression
+▪ Nausea/vomiting
+▪ Pruritus (itching)
+▪ Constipation",406.677,478.369,554.420,536.125,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,34,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),ketamine-2,Ketamine,Drug/Interactions/Dose,"Ketamine
+▪ Moderate to severe pain,
+unable to fight with
+hemorrhagic shock or
+respiratory distress
+▪ 30 mg (or 0.3 mg/kg) slow IV
+or IO push every 20min
+▪ May repeat
+▪ Ketamine 50-100 mg (or 0.5-1
+mg/kg) IM or IN every 20-30
+min",151.887,583.077,280.391,711.740,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,34,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),ketamine-2,Ketamine,Onset,"30 secs IV
+or 1–5 mins
+IM",298.038,580.296,344.892,612.977,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,34,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),ketamine-2,Ketamine,Duration,"10–15
+mins IV
+or 20–30
+mins IM",356.838,580.296,392.176,626.234,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,34,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),ketamine-2,Ketamine,Side Effects,"▪ Cataleptic-like state (dissociated
+from the surrounding
+environment)
+▪ Respiratory depression at higher
+doses (>1mg/kg), especially with
+fast administration IV/IO
+▪ Hypersalivation (can be
+problematic in an austere setting)
+▪ Increased blood pressure and
+heart rate.
+▪ Nausea/vomiting",406.647,579.778,550.886,710.490,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,35,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),p35-title,,Table title,PCC Role-based Guideline for Pain Management (Analgesia and Sedation),150.522,79.567,484.444,89.194,glyph,header
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,35,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),ketamine-2,Ketamine,Drug/Interactions/Dose,"▪ May repeat
+For sedation
+▪ 1-2 mg/kg slow IV push initial
+dose
+▪ 300 mg IM (or 2-3 mg/kg IM)
+initial dose
+For longer duration analgesia
+▪ Slow IV infusion 0.3 mg/kg in
+100 ml 0.9% sodium chloride
+over 5-15 minutes every 45
+minutes prn for IV or IO",151.887,98.225,278.138,234.443,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,35,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),ketamine-2,Ketamine,Onset,,292.200,94.800,351.001,235.560,cell,blank
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,35,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),ketamine-2,Ketamine,Duration,,351.001,94.800,400.560,235.560,cell,blank
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,35,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),ketamine-2,Ketamine,Side Effects,,400.560,94.800,562.560,235.560,cell,blank
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,35,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),general-3,,Merged guidance,"▪ When available and applicable, other medications can be considered.
+▪ These medications should be used based on local protocols and policies put in place by your
+medical director or through direct teleconsultation guidance.",151.317,238.627,532.738,271.523,glyph,header
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,35,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),columns-4,,Drug/Interactions/Dose,Drug/Interactions/Dose,152.037,278.329,246.988,287.243,glyph,header
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,35,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),columns-4,,Onset,Onset,298.078,277.536,321.379,284.000,glyph,header
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,35,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),columns-4,,Duration,Duration,357.237,277.466,391.507,284.000,glyph,header
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,35,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),columns-4,,Side Effects,Side Effects,406.189,277.107,452.176,284.000,glyph,header
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,35,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),midazolam,Midazolam (Versed),Drug/Interactions/Dose,"Midazolam (Versed)
+▪ For sedation and anxiolysis;
+will also cause anterograde
+amnesia
+▪ 2-4 mg IM
+▪ 0.5-1mg IV (push slowly over
+1-2 minutes)",151.167,294.278,276.431,376.063,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,35,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),midazolam,Midazolam (Versed),Onset,"15-20 mins
+when given
+IM, 2 mins
+when given
+IV",297.859,290.186,343.395,336.619,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,35,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),midazolam,Midazolam (Versed),Duration,"1-6 hrs
+when
+given IM,
+15 min-6
+hrs
+(HIGH
+variabilit
+y)",356.569,289.867,393.245,368.362,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,35,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),midazolam,Midazolam (Versed),Side Effects,"▪ Drowsiness
+▪ Respiratory depression ESPECIALLY
+when used with any narcotic
+▪ Nausea/vomiting",405.957,291.746,556.224,336.565,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,35,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),acetaminophen-hydrocodone,Acetaminophen/Hydrocodone (Norco),Drug/Interactions/Dose,"Acetaminophen/Hydrocodone
+(Norco)
+▪ For moderate-severe pain
+▪ Comes in multiple strengths of
+hydrocodone - 5/7.5.10 mg
+▪ 1-2 tabs PO every 4-6 hours
+PRN for 5mg hydrocodone
+strength",151.310,382.889,283.823,477.330,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,35,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),acetaminophen-hydrocodone,Acetaminophen/Hydrocodone (Norco),Onset,"10-20
+minutes",298.347,380.736,330.134,400.280,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,35,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),acetaminophen-hydrocodone,Acetaminophen/Hydrocodone (Norco),Duration,3-4 hours,356.898,380.227,394.575,387.080,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,35,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),acetaminophen-hydrocodone,Acetaminophen/Hydrocodone (Norco),Side Effects,"▪ Drowsiness
+▪ Respiratory depression
+▪ Sedation
+▪ Nausea/vomiting
+▪ Itching
+Note: contains acetaminophen. Be
+aware of total dose when given with
+other drugs that contain
+acetaminophen",405.568,380.666,552.328,489.319,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,35,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),acetaminophen-oxycodone,Acetaminophen/Oxycodone (Percocet),Drug/Interactions/Dose,"Acetaminophen/Oxycodone
+(Percocet)
+▪ For moderate-severe pain
+▪ Comes in multiple strengths of
+oxycodone - 5/7.5/10 mg
+▪ 1-2 tabs PO every 4-6 hours
+PRN for 5mg oxycodone dose",151.310,505.169,283.823,587.369,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,35,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),acetaminophen-oxycodone,Acetaminophen/Oxycodone (Percocet),Onset,"10-20
+minutes",298.347,503.016,330.134,521.600,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,35,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),acetaminophen-oxycodone,Acetaminophen/Oxycodone (Percocet),Duration,3-4 hours,356.898,502.627,394.575,509.480,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,35,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),acetaminophen-oxycodone,Acetaminophen/Oxycodone (Percocet),Side Effects,"▪ Drowsiness
+▪ Respiratory depression
+▪ Sedation
+▪ Nausea/vomiting
+▪ Itching
+Note: contains acetaminophen. Be
+aware of total dose when given with
+other drugs that contain
+acetaminophen",405.558,502.946,552.319,608.723,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,35,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),hydromorphone,Hydromorphone (Dilaudid),Drug/Interactions/Dose,"Hydromorphone (Dilaudid)
+▪ For severe pain
+▪ 1-2 mg IM
+▪ 0.5 - 1 mg IV",151.320,617.078,262.729,662.366,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,35,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),hydromorphone,Hydromorphone (Dilaudid),Onset,"15-20 mins
+when given
+IM, 2 mins
+when given
+IV",297.859,612.986,343.395,659.419,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,35,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),hydromorphone,Hydromorphone (Dilaudid),Duration,3-4 hours,356.898,614.107,394.575,620.960,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,35,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),hydromorphone,Hydromorphone (Dilaudid),Side Effects,"▪ Drowsiness
+▪ Respiratory depression
+▪ Sedation
+▪ Nausea/vomiting
+▪ Itching",405.957,614.546,507.073,671.486,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,35,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),morphine,Morphine,Drug/Interactions/Dose,"Morphine
+▪ For severe pain
+▪ 5-10 mg IM",151.317,680.227,221.000,713.123,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,35,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),morphine,Morphine,Onset,"15-20 mins
+when given
+IM, 2-5",297.859,675.986,343.395,703.884,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,35,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),morphine,Morphine,Duration,3-4 hours,356.898,677.107,394.575,683.960,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,35,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),morphine,Morphine,Side Effects,"▪ Drowsiness
+▪ Respiratory depression
+▪ Sedation",405.957,677.546,507.073,708.441,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,36,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),p36-title,,Table title,PCC Role-based Guideline for Pain Management (Analgesia and Sedation),150.522,79.567,484.444,89.194,glyph,header
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,36,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),morphine,Morphine,Drug/Interactions/Dose,▪ 2 - 4 mg IV,151.317,98.136,202.290,106.283,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,36,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),morphine,Morphine,Onset,"mins when
+given IV",297.859,96.307,341.112,114.803,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,36,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),morphine,Morphine,Duration,,351.001,94.800,400.560,123.240,cell,blank
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,36,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),morphine,Morphine,Side Effects,"▪ Nausea/vomiting
+▪ Itching",405.957,97.369,483.558,118.523,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,36,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),tramadol,Tramadol (Ultram),Drug/Interactions/Dose,"Tramadol (Ultram)
+▪ For moderate-severe pain
+▪ 1-2 tabs PO every 4-6 hours
+PRN (DO NOT exceed 400 mg
+tramadol/day)",150.540,129.178,277.877,186.687,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,36,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),tramadol,Tramadol (Ultram),Onset,"10-20
+minutes",298.347,126.696,330.134,146.240,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,36,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),tramadol,Tramadol (Ultram),Duration,4-6 hours,356.629,126.187,394.575,133.040,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,36,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),tramadol,Tramadol (Ultram),Side Effects,"▪ Drowsiness
+▪ Respiratory depression
+▪ Sedation
+▪ Nausea/vomiting
+▪ CNS stimulation including seizures
+at high doses
+▪ Note: Some preparations (i.e.,
+Ultram) contain acetaminophen.
+Be aware of total dose when given
+with other drugs that contain
+acetaminophen.",405.957,126.626,553.644,256.883,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,36,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),codeine,Codeine/acetaminophen,Drug/Interactions/Dose,"Codeine/acetaminophen
+▪ For moderate-severe pain
+▪ 1-2 tabs PO every 4-6 hours
+PRN (for tabs with 15mg
+Codeine)",151.310,263.609,271.443,321.347,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,36,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),codeine,Codeine/acetaminophen,Onset,"30 minutes
+- 1 hour",297.939,261.386,342.497,281.000,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,36,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),codeine,Codeine/acetaminophen,Duration,4-6 hours,356.629,260.947,394.575,267.800,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,36,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),codeine,Codeine/acetaminophen,Side Effects,"▪ Drowsiness
+▪ Respiratory depression
+▪ Sedation
+▪ Nausea/vomiting
+▪ Itching
+▪ Note: Contains acetaminophen. Be
+aware of total dose when given
+with other drugs that contain
+acetaminophen.",405.957,261.386,555.284,367.283,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,36,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),general-4,,Merged guidance,"▪ In some cases, local anesthetics or even limited regional anesthesia is the best option for pain
+control (For more information, see Military Analgesia Regional Anesthesia Guidelines.)
+▪ While side effects are real and toxic levels of these drugs must be understood and avoided, the
+benefit can often be achieved without sedation when appropriate for the tactical environment.",152.037,371.427,547.647,416.603,glyph,header
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,33,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),p33-role-asm,TCCC-ASM,Role band,"T
+C
+C
+C
+-
+A
+S
+M",77.700,116.945,85.658,200.180,glyph,header
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,33,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),p33-role-cls,TCCC-CLS,Role band,"T
+C
+C
+C
+-
+C
+L
+S",97.860,116.945,102.840,200.260,glyph,header
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,33,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),p33-role-cmc,TCCC-CMC,Role band,"T
+C
+C
+C
+-
+C
+M
+C",115.020,116.945,122.978,200.250,glyph,header
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,33,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),p33-role-cpp,TCCC-CPP,Role band,"T
+C
+C
+C
+-
+C
+P
+P",134.700,116.945,139.680,200.180,glyph,header
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,34,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),p34-role-cmc,TCCC-CMC,Role band,,109.560,94.800,129.360,382.560,cell,blank
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,34,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),p34-role-cpp-general,TCCC-CPP,Role band,,129.360,94.800,145.800,475.680,cell,blank
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,34,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),p34-role-cpp-fentanyl,TCCC-CPP,Role band,,129.360,475.680,145.800,576.840,cell,blank
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,34,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),p34-role-cpp-ketamine,TCCC-CPP,Role band,,129.360,576.840,145.800,715.200,cell,blank
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,35,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),p35-role-cpp-general,TCCC-CPP,Role band,,129.360,94.800,145.800,611.160,cell,blank
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,35,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),p35-role-cpp-hydromorphone,TCCC-CPP,Role band,,129.360,611.160,145.800,674.160,cell,blank
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,35,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),p35-role-cpp-morphine,TCCC-CPP,Role band,,129.360,674.160,145.800,714.240,cell,blank
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,36,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),p36-role-cpp-morphine,TCCC-CPP,Role band,,129.360,94.800,145.800,123.240,cell,blank
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,36,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),p36-role-cpp-tramadol,TCCC-CPP,Role band,,129.360,123.240,145.800,258.000,cell,blank
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,36,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),p36-role-cpp-codeine,TCCC-CPP,Role band,,129.360,258.000,145.800,417.720,cell,blank
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,36,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),legend,,Legend,Legend:,78.477,441.327,108.852,449.843,glyph,header
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,36,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),legend,,TCCC-ASM,TCCC - ASM,131.470,441.696,177.839,448.160,glyph,header
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,36,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),legend,,TCCC-CLS,TCCC-CLS,203.470,441.696,240.972,448.160,glyph,header
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,36,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),legend,,TCCC-CMC,TCCC-CMC,266.470,441.706,309.239,448.150,glyph,header
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,36,Table 10. PCC Role-based Guideline for Pain Management (Analgesia and Sedation),legend,,TCCC-CPP,TCCC-CPP,329.470,441.706,368.420,448.150,glyph,header

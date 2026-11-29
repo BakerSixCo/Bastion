@@ -1,0 +1,31 @@
+pdf_file,physical_page,table,row_id,row_label,column_header,cell_text,x_min_pt,y_min_pt,x_max_pt,y_max_pt,box_kind,status
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,39,Table 7. Potassium Iodide Recommended Doses.,r01,"Adults > 40 years of age
+with thyroid exposure ≥ 5 Gy (500 rad)",,"Adults > 40 years of age
+with thyroid exposure ≥ 5 Gy (500 rad)",199.800,217.440,353.700,241.200,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,39,Table 7. Potassium Iodide Recommended Doses.,r01,"Adults > 40 years of age
+with thyroid exposure ≥ 5 Gy (500 rad)",,130 mg d⁻¹,353.700,217.440,410.580,241.200,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,39,Table 7. Potassium Iodide Recommended Doses.,r02,"Adults 18–40 years of age
+with thyroid exposure ≥ 0.1 Gy (10 rad)",,"Adults 18–40 years of age
+with thyroid exposure ≥ 0.1 Gy (10 rad)",199.800,241.200,353.700,264.240,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,39,Table 7. Potassium Iodide Recommended Doses.,r02,"Adults 18–40 years of age
+with thyroid exposure ≥ 0.1 Gy (10 rad)",,130 mg d⁻¹,353.700,241.200,410.580,264.240,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,39,Table 7. Potassium Iodide Recommended Doses.,r03,"Pregnant or lactating women
+with thyroid exposure ≥ 0.05 Gy (5 rad)",,"Pregnant or lactating women
+with thyroid exposure ≥ 0.05 Gy (5 rad)",199.800,264.240,353.700,287.640,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,39,Table 7. Potassium Iodide Recommended Doses.,r03,"Pregnant or lactating women
+with thyroid exposure ≥ 0.05 Gy (5 rad)",,130 mg d⁻¹,353.700,264.240,410.580,287.640,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,39,Table 7. Potassium Iodide Recommended Doses.,r04,"Children and adolescents 3–18 years of age
+with thyroid exposure ≥ 0.05 Gy (5 rad)",,"Children and adolescents 3–18 years of age
+with thyroid exposure ≥ 0.05 Gy (5 rad)",199.800,287.640,353.700,310.680,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,39,Table 7. Potassium Iodide Recommended Doses.,r04,"Children and adolescents 3–18 years of age
+with thyroid exposure ≥ 0.05 Gy (5 rad)",,65 mg d⁻¹,353.700,287.640,410.580,310.680,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,39,Table 7. Potassium Iodide Recommended Doses.,r05,"Infants 1 month to 3 years of age
+with thyroid exposure ≥ 0.05 Gy (5 rad)",,"Infants 1 month to 3 years of age
+with thyroid exposure ≥ 0.05 Gy (5 rad)",199.800,310.680,353.700,334.080,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,39,Table 7. Potassium Iodide Recommended Doses.,r05,"Infants 1 month to 3 years of age
+with thyroid exposure ≥ 0.05 Gy (5 rad)",,32 mg d⁻¹,353.700,310.680,410.580,334.080,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,39,Table 7. Potassium Iodide Recommended Doses.,r06,"Neonates from birth to 1 month
+with thyroid exposure ≥ 0.05 Gy (5 rad)",,"Neonates from birth to 1 month
+with thyroid exposure ≥ 0.05 Gy (5 rad)",199.800,334.080,353.700,357.120,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,39,Table 7. Potassium Iodide Recommended Doses.,r06,"Neonates from birth to 1 month
+with thyroid exposure ≥ 0.05 Gy (5 rad)",,16 mg d⁻¹,353.700,334.080,410.580,357.120,cell,verified

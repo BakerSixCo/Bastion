@@ -1,0 +1,55 @@
+pdf_file,physical_page,table,row_id,row_label,column_header,cell_text,x_min_pt,y_min_pt,x_max_pt,y_max_pt,box_kind,status
+Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf,98,Table 7-1. General Indicators of Shock,p098-r01,,"Blood Volume
+Remaining","Blood Volume
+Remaining",86.76,235.796,146.898,254.501,glyph,header
+Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf,98,Table 7-1. General Indicators of Shock,p098-r01,,"Blood Volume
+Loss","Blood Volume
+Loss",189.74,235.796,251.525,252.719,glyph,header
+Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf,98,Table 7-1. General Indicators of Shock,p098-r01,,Signs and Symptoms,Signs and Symptoms,262.898,235.688,353.834,244.121,glyph,header
+Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf,98,Table 7-1. General Indicators of Shock,p098-r01,,Effects and Outcomes,Effects and Outcomes,410.449,235.688,505.057,242.348,glyph,header
+Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf,98,Table 7-1. General Indicators of Shock,p098-r02,"4,500cc","Blood Volume
+Remaining","4,500cc",86.517,260.489,117.765,268.229,glyph,verified
+Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf,98,Table 7-1. General Indicators of Shock,p098-r02,"4,500cc","Blood Volume
+Loss",500cc,189.758,260.489,213.266,267.059,glyph,verified
+Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf,98,Table 7-1. General Indicators of Shock,p098-r02,"4,500cc",Signs and Symptoms,Possible increased HR.,263.033,260.516,355.031,267.059,glyph,verified
+Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf,98,Table 7-1. General Indicators of Shock,p098-r02,"4,500cc",Effects and Outcomes,"Usually, no effects.",410.791,260.408,485.284,268.841,glyph,verified
+Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf,98,Table 7-1. General Indicators of Shock,p098-r03,"4,000cc","Blood Volume
+Remaining","4,000cc",86.517,276.209,117.765,283.949,glyph,verified
+Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf,98,Table 7-1. General Indicators of Shock,p098-r03,"4,000cc","Blood Volume
+Loss","1,000cc",190.361,276.209,220.745,283.949,glyph,verified
+Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf,98,Table 7-1. General Indicators of Shock,p098-r03,"4,000cc",Signs and Symptoms,"Radial pulse >100.
+Breathing is probably normal.",262.997,276.209,378.565,296.981,glyph,verified
+Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf,98,Table 7-1. General Indicators of Shock,p098-r03,"4,000cc",Effects and Outcomes,"Unlikely to die from this
+amount of loss.",410.404,276.128,507.28,293.159,glyph,verified
+Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf,98,Table 7-1. General Indicators of Shock,p098-r04,"3,500cc","Blood Volume
+Remaining","3,500cc",86.778,302.909,117.765,310.649,glyph,verified
+Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf,98,Table 7-1. General Indicators of Shock,p098-r04,"3,500cc","Blood Volume
+Loss","1,500cc",190.361,302.909,220.745,310.649,glyph,verified
+Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf,98,Table 7-1. General Indicators of Shock,p098-r04,"3,500cc",Signs and Symptoms,"Change in mental status.
+Weak radial pulse >100.
+Increased respirations.",262.448,302.828,361.07,335.942,glyph,verified
+Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf,98,Table 7-1. General Indicators of Shock,p098-r04,"3,500cc",Effects and Outcomes,"If there is no further
+blood loss, still unlikely
+to die.",410.242,302.828,507.7,330.239,glyph,verified
+Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf,98,Table 7-1. General Indicators of Shock,p098-r05,"3,000cc","Blood Volume
+Remaining","3,000cc",86.778,341.969,117.765,349.709,glyph,verified
+Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf,98,Table 7-1. General Indicators of Shock,p098-r05,"3,000cc","Blood Volume
+Loss","2,000cc",189.641,341.969,220.745,349.709,glyph,verified
+Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf,98,Table 7-1. General Indicators of Shock,p098-r05,"3,000cc",Signs and Symptoms,"Confusion and lethargy.
+Very weak radial pulse >120.
+High respiratory rate >35.",262.376,341.888,377.324,375.041,glyph,verified
+Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf,98,Table 7-1. General Indicators of Shock,p098-r05,"3,000cc",Effects and Outcomes,"Very possibly fatal if not
+managed.",410.116,341.888,507.478,360.701,glyph,verified
+Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf,98,Table 7-1. General Indicators of Shock,p098-r06,"2,500cc","Blood Volume
+Remaining","2,500cc",86.661,381.029,117.765,388.769,glyph,verified
+Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf,98,Table 7-1. General Indicators of Shock,p098-r06,"2,500cc","Blood Volume
+Loss","2,500cc",189.641,381.029,220.745,388.769,glyph,verified
+Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf,98,Table 7-1. General Indicators of Shock,p098-r06,"2,500cc",Signs and Symptoms,"Unconscious.
+No radial pulse, carotid pulse,
+HR >140.
+Respirations >35.",263.024,381.056,380.051,426.382,glyph,verified
+Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf,98,Table 7-1. General Indicators of Shock,p098-r06,"2,500cc",Effects and Outcomes,"Fatal without immediate
+and rapid interventions.",410.404,381.056,507.19,399.662,glyph,verified
+Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf,98,Table 7-1. General Indicators of Shock,p098-r07,,,"Legend:
+cc cubic centimeter HR heart rate
+> greater than",87.014,430.226,291.279,456.028,glyph,verified

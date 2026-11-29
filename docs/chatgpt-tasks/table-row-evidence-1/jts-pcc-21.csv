@@ -1,0 +1,30 @@
+pdf_file,physical_page,table,row_id,row_label,column_header,cell_text,x_min_pt,y_min_pt,x_max_pt,y_max_pt,box_kind,status
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,60,Table 21. Triage Assessment,p060-r01,,,Each Patient Triage Assessment Should Be Complete in Less Than 60 Seconds,56.802,93.893,405.973,103.354,glyph,header
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,60,Table 21. Triage Assessment,p060-r02,,Category,Category,56.428,113.726,93.051,121.883,glyph,header
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,60,Table 21. Triage Assessment,p060-r02,,Examples,Examples,231.927,113.347,270.302,121.873,glyph,header
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,60,Table 21. Triage Assessment,p060-r03,Category I: Immediate (red chemlite),Category,Category I: Immediate (red chemlite),56.428,129.038,208.619,137.723,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,60,Table 21. Triage Assessment,p060-r03,Category I: Immediate (red chemlite),Examples,"▪ (Any MARCH issue)
+▪ Airway obstruction
+▪ Flail/open chest wound
+▪ Tension- Pneumothorax/hemothorax
+▪ Massive hemorrhage
+▪ 20-70% Burns
+▪ Unstable Vital Signs
+▪ Severe TBI (unconscious alive Pt)",240.687,128.218,409.087,213.823,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,60,Table 21. Triage Assessment,p060-r04,Category II: Delayed (green chemlite),Category,Category II: Delayed (green chemlite),56.428,217.478,209.49,226.163,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,60,Table 21. Triage Assessment,p060-r04,Category II: Delayed (green chemlite),Examples,"▪ Open fractures w/PMS intact
+▪ Soft tissue injuries
+▪ Moderate TBI (stable vital signs)
+▪ Open abdominal wounds",240.717,216.529,387.816,258.443,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,60,Table 21. Triage Assessment,p060-r05,,Category,,56.658,261.988,205.014,282.923,glyph,ambiguous
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,60,Table 21. Triage Assessment,p060-r05,,Examples,"▪ Minor abrasions, burns, sprains lacerations
+▪ Moderate/Mild anxiety
+▪ Fractures/dislocations w/PMS
+▪ Mild TBI",240.717,261.427,432.135,301.28,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,60,Table 21. Triage Assessment,p060-r06,"**Category IV: Expectant or Hero (blue
+chemlite)",Category,"**Category IV: Expectant or Hero (blue
+chemlite)",56.389,306.508,217.253,327.263,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,60,Table 21. Triage Assessment,p060-r06,"**Category IV: Expectant or Hero (blue
+chemlite)",Examples,"▪ Massive head or spinal injury
+▪ Third degree burns > 70% BSA
+▪ Injuries incompatible with life",240.717,305.947,379.631,336.439,glyph,verified

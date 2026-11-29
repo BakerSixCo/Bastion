@@ -1,0 +1,13 @@
+pdf_file,physical_page,table,row_id,row_label,column_header,cell_text,x_min_pt,y_min_pt,x_max_pt,y_max_pt,box_kind,status
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,14,REGIONAL ANESTHESIA - RECOMMENDATIONS,local-anesthetic-header,,RECOMMENDED LOCAL ANESTHETIC,RECOMMENDED LOCAL ANESTHETIC,299.01,485.32,539.34,512.33,cell,header
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,14,REGIONAL ANESTHESIA - RECOMMENDATIONS,local-anesthetic,RECOMMENDED LOCAL ANESTHETIC,RECOMMENDED LOCAL ANESTHETIC,"ROPIVACAINE (0.2 % - 2mg/mL or 0.5% - 5mg/mL)
+is the local anesthetic of choice due to its excellent
+efficacy and improved cardiovascular safety profile.
+MAXIMUM CUMULATIVE DOSE: 3 mg/kg (all
+blocks at multiple sites combined)
+□ 0.2% solution: 1.5mL/kg
+□ 0.5% solution: 0.6mL/kg
+ONSET & DURATION: approximately 20 minutes
+from injection to onset of block. An effective dose
+provides 4-8 hours of anesthesia. The analgesic effect
+lasts for 5-12 hours.",299.01,512.33,539.34,662.3,cell,verified

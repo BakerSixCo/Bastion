@@ -1,0 +1,63 @@
+pdf_file,physical_page,table,row_id,row_label,column_header,cell_text,x_min_pt,y_min_pt,x_max_pt,y_max_pt,box_kind,status
+USDA-Complete-Guide-to-Home-Canning-2015.pdf,89,Recommended process time for Tomato Juice in a weighted-gauge pressure canner,p089-r01,,,Canner Pressure (PSI) at Altitudes of,281.697,346.189,436.973,354.51,glyph,header
+USDA-Complete-Guide-to-Home-Canning-2015.pdf,89,Recommended process time for Tomato Juice in a weighted-gauge pressure canner,p089-r02,,"Style
+of Pack","Style
+of Pack",114.56,359.149,145.737,376.03,glyph,header
+USDA-Complete-Guide-to-Home-Canning-2015.pdf,89,Recommended process time for Tomato Juice in a weighted-gauge pressure canner,p089-r02,,"Jar
+Size","Jar
+Size",167.911,359.256,185.2,376.039,glyph,header
+USDA-Complete-Guide-to-Home-Canning-2015.pdf,89,Recommended process time for Tomato Juice in a weighted-gauge pressure canner,p089-r02,,"Process
+Time","Process
+Time",221.706,359.256,255.645,376.03,glyph,header
+USDA-Complete-Guide-to-Home-Canning-2015.pdf,89,Recommended process time for Tomato Juice in a weighted-gauge pressure canner,p089-r02,,"0–
+1,000 ft","0–
+1,000 ft",281.653,359.229,311.774,377.346,glyph,header
+USDA-Complete-Guide-to-Home-Canning-2015.pdf,89,Recommended process time for Tomato Juice in a weighted-gauge pressure canner,p089-r02,,"Above
+1,000 ft","Above
+1,000 ft",389.998,359.257,420.492,377.346,glyph,header
+USDA-Complete-Guide-to-Home-Canning-2015.pdf,89,Recommended process time for Tomato Juice in a weighted-gauge pressure canner,p089-r03,"Hot / Pints
+or
+Quarts","Style
+of Pack",Hot,115.19,383.638,128.235,390.191,glyph,verified
+USDA-Complete-Guide-to-Home-Canning-2015.pdf,89,Recommended process time for Tomato Juice in a weighted-gauge pressure canner,p089-r03,"Hot / Pints
+or
+Quarts","Jar
+Size","Pints
+or
+Quarts",168.293,383.638,194.303,411.459,glyph,verified
+USDA-Complete-Guide-to-Home-Canning-2015.pdf,89,Recommended process time for Tomato Juice in a weighted-gauge pressure canner,p089-r03,"Hot / Pints
+or
+Quarts","Process
+Time",20 min,222.018,383.611,247.796,390.191,glyph,verified
+USDA-Complete-Guide-to-Home-Canning-2015.pdf,89,Recommended process time for Tomato Juice in a weighted-gauge pressure canner,p089-r03,"Hot / Pints
+or
+Quarts","0–
+1,000 ft",5 lb,281.893,383.638,295.47,390.191,glyph,verified
+USDA-Complete-Guide-to-Home-Canning-2015.pdf,89,Recommended process time for Tomato Juice in a weighted-gauge pressure canner,p089-r03,"Hot / Pints
+or
+Quarts","Above
+1,000 ft",10 lb,391.208,383.611,409.128,390.191,glyph,verified
+USDA-Complete-Guide-to-Home-Canning-2015.pdf,89,Recommended process time for Tomato Juice in a weighted-gauge pressure canner,p089-r04,"Hot / Pints
+or
+Quarts","Process
+Time",15,222.727,397.535,231.279,404.115,glyph,verified
+USDA-Complete-Guide-to-Home-Canning-2015.pdf,89,Recommended process time for Tomato Juice in a weighted-gauge pressure canner,p089-r04,"Hot / Pints
+or
+Quarts","0–
+1,000 ft",10,282.488,397.531,290.968,404.111,glyph,verified
+USDA-Complete-Guide-to-Home-Canning-2015.pdf,89,Recommended process time for Tomato Juice in a weighted-gauge pressure canner,p089-r04,"Hot / Pints
+or
+Quarts","Above
+1,000 ft",15,391.206,397.531,399.757,404.111,glyph,verified
+USDA-Complete-Guide-to-Home-Canning-2015.pdf,89,Recommended process time for Tomato Juice in a weighted-gauge pressure canner,p089-r05,"Hot / Pints
+or
+Quarts","Process
+Time",10,222.727,411.93,231.208,418.51,glyph,verified
+USDA-Complete-Guide-to-Home-Canning-2015.pdf,89,Recommended process time for Tomato Juice in a weighted-gauge pressure canner,p089-r05,"Hot / Pints
+or
+Quarts","0–
+1,000 ft",15,282.488,411.931,291.039,418.511,glyph,verified
+USDA-Complete-Guide-to-Home-Canning-2015.pdf,89,Recommended process time for Tomato Juice in a weighted-gauge pressure canner,p089-r05,"Hot / Pints
+or
+Quarts","Above
+1,000 ft",Not recommended,390.913,411.958,462.636,418.511,glyph,verified
