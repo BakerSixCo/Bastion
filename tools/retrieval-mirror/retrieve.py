@@ -7,6 +7,7 @@ from dataclasses import asdict, dataclass, replace
 from pathlib import Path
 
 from build_index import chunk, trim, utf16_length, slice_utf16
+from md_heading_candidates import promote_heading_candidates
 from ranking import (
     Bm25, Item, SourceTier, aspect, aspect_weight, is_page_furniture, key_terms, keyword_query,
     mark_terms, plain_text, prefer_truth, strip_vote_counts, subject_of, word_tokens,
@@ -70,7 +71,7 @@ def selection(scored, length_of, wide):
 class Retriever:
     def __init__(self, db, zims=None, *, general_in_ask=True, general_mesh_ok=False,
                  candidate_cap=DEFAULT_CANDIDATE_CAP, excluded_filenames=(), chunk_target=700,
-                 historic_filenames=()):
+                 historic_filenames=(), markdown_headings=False):
         if candidate_cap is not None and candidate_cap <= 0:
             raise ValueError("candidate_cap must be positive or None")
         self.db = db
@@ -78,6 +79,7 @@ class Retriever:
         self.excluded_filenames = frozenset(excluded_filenames)
         self.historic_filenames = frozenset(historic_filenames)
         self.chunk_target = chunk_target
+        self.markdown_headings = markdown_headings
         # The experimental note index matches on notes and returns the original body.
         note_index = db.execute(
             "SELECT 1 FROM sqlite_master WHERE type = 'table' AND name = 'chunk_verbatim'"
@@ -126,6 +128,8 @@ class Retriever:
         allowed = self.allowed_docs(scope)
         if allowed is not None:
             scored = [sc for sc in scored if sc.doc_id in allowed]
+        if self.markdown_headings:
+            scored = promote_heading_candidates(self.db, terms, scored)
         passages = []
         for sc in selection(scored, lengths.__getitem__, wide):
             row = self.db.execute(self.chunk_text_sql, (sc.id,)).fetchone()
@@ -275,6 +279,7 @@ def main():
     parser.add_argument("--candidate-cap", type=int, default=DEFAULT_CANDIDATE_CAP,
                         help="Candidate row limit (use 0 for unlimited)")
     parser.add_argument("--chunk-target", type=int, choices=(500, 700, 900), default=700)
+    parser.add_argument("--markdown-headings", action="store_true", help="Use the experimental Markdown heading index")
     parser.add_argument("--wide", type=int, default=0, help="Use Android's wider candidate selection")
     parser.add_argument("--kit", type=Path, help="Read the four device ZIMs in this directory")
     parser.add_argument("--include-text", action="store_true", help="Include passage text in batch JSON")
@@ -283,7 +288,8 @@ def main():
     db = sqlite3.connect(args.index.resolve().as_uri() + "?mode=ro", uri=True)
     try:
         search = Retriever(db, ZimLibrary.kit(args.kit) if args.kit else None,
-                           candidate_cap=args.candidate_cap or None, chunk_target=args.chunk_target)
+                           candidate_cap=args.candidate_cap or None, chunk_target=args.chunk_target,
+                           markdown_headings=args.markdown_headings)
         if args.batch is not None:
             result = evaluate(search, args.batch, include_text=args.include_text)
         else:

@@ -24,12 +24,16 @@ class Variant:
     index: Path
     cap: int | None
     chunk_target: int
+    markdown_headings: bool = False
 
 
 def parse_variant(spec):
     try:
         name, info = spec.split("=", 1)
         parts = info.split(",")
+        markdown_headings = parts[-1] == "headings"
+        if markdown_headings:
+            parts.pop()
         if len(parts) not in (2, 3) or not name or not parts[0]:
             raise ValueError(spec)
         index, cap_value, *target = parts
@@ -38,8 +42,8 @@ def parse_variant(spec):
         if (cap is not None and cap <= 0) or chunk_target <= 0:
             raise ValueError(spec)
     except ValueError:
-        raise argparse.ArgumentTypeError("Expected NAME=INDEX,CAP[,CHUNK_TARGET].") from None
-    return Variant(name, Path(index).resolve(), cap, chunk_target)
+        raise argparse.ArgumentTypeError("Expected NAME=INDEX,CAP[,CHUNK_TARGET][,headings].") from None
+    return Variant(name, Path(index).resolve(), cap, chunk_target, markdown_headings)
 
 
 def variant_details(variant, db):
@@ -47,6 +51,7 @@ def variant_details(variant, db):
         "index": str(variant.index),
         "candidate_cap": variant.cap,
         "chunk_target": variant.chunk_target,
+        "markdown_headings": variant.markdown_headings,
         "index_bytes": variant.index.stat().st_size,
         "documents": db.execute("SELECT COUNT(*) FROM docs").fetchone()[0],
         "chunks": db.execute("SELECT COUNT(*) FROM chunks").fetchone()[0],
@@ -54,7 +59,8 @@ def variant_details(variant, db):
 
 
 def evaluate_case(db, zims, case, variant):
-    mirror = TimedRetriever(db, zims, candidate_cap=variant.cap, chunk_target=variant.chunk_target)
+    mirror = TimedRetriever(db, zims, candidate_cap=variant.cap, chunk_target=variant.chunk_target,
+                            markdown_headings=variant.markdown_headings)
     mirror.library_ms = 0
     started = perf_counter()
     passages = mirror.retrieve(case["question"])
@@ -176,7 +182,7 @@ def study(variants, baseline, eval_dir, zims, previous):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--variant", type=parse_variant, action="append", required=True,
-                        metavar="NAME=INDEX,CAP[,CHUNK_TARGET]")
+                        metavar="NAME=INDEX,CAP[,CHUNK_TARGET][,headings]")
     parser.add_argument("--baseline")
     parser.add_argument("--prior", type=Path)
     parser.add_argument("--kit", type=Path, default=DEFAULT_KIT)
