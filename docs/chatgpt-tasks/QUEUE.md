@@ -184,6 +184,13 @@ is owner-gated (not in the manifest, so historic enforcement cannot reach it) bu
 found its plain-lidocaine ceiling of **50 cc of 1% = 500 mg**, against WHO's **4 mg/kg (240 mg at 60 kg)**. Lane D's
 `gated-docs-safety-1` audits all 8 gated documents.
 
+**Printed dose errors (`dosing-audit-2`, Lane D, 20:45):** **JTS Infection Prevention in Combat Injuries (3 Nov 2026), p. 20:
+"Ceftriaxone 2mg IV q24h"** in the CNS-wound rows (2 g intended; a current OFFICIAL source, and the number check passes
+because the number is in the source); SOF 2001 dopamine "2.5 kg/minute" (p. 414), midazolam loading vs induction conflict
+and broken infusion arithmetic (pp. 424-427); WHO MCPC 2017 ketamine rate vs drip count (p. 346); ORNL 1979 vs ATP 4-02.83
+potassium-iodide infant doses. **Claude's call:** these pages join the owner-approved answer block list
+(`article-answer-block-1`, A), and the dose tables Claude curates use the corrected source rows with the misprint noted.
+
 **Claude's kit helpers (20:50):** `kit-8-claude`: Army TC 3-22.9 Rifle and Carbine (2016 + C1-C3, Distribution A),
 keep-only trim **decided** (215 of 252 pages kept: safety, function, optics, marksmanship, malfunctions, ammunition ID,
 external ballistics, drills A-K, zeroing tables; 37 removed: grenade launchers/M26, weapons-control and overmatch, combat
