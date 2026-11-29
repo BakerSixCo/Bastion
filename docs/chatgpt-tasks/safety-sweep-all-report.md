@@ -2,7 +2,7 @@
 
 Manifest baseline `d17c294` lists 301 references and matches the parsed local inventory. Unit commits follow case-insensitive alphabetical order by manifest path. The [paste-ready candidate list](safety-sweep-all-blocks.json) is evidence for owner review.
 
-**Progress** 300 of 301 entries inventoried, including 247 text-screened in scope. The 107 candidate entries span 101 sources, 189 physical pages and 22 text line ranges.
+**Progress** 301 of 301 entries inventoried, including 248 text-screened in scope. The 108 candidate entries span 102 sources, 190 physical pages and 22 text line ranges.
 
 ## Highest-priority findings so far
 
@@ -20,6 +20,13 @@ Manifest baseline `d17c294` lists 301 references and matches the parsed local in
 12. **Heat and cold conditions.** Army ATP 4-02.11 pp. 190–191 need the exercise-associated hyponatremia and refreezing qualifiers in the specialist manuals. FM 7-22 p. 86 and TB MED 508 p. 54 contain incompatible paired values.
 13. **Emergency water and generator safety.** Army TC 4-02.3 pp. 34–35 and Army sanitation ATP p. 57 have a stock concentration error and table context issue. Army TM 3-34.46 has enclosed-generator wording scoped to engineered military installations.  TB MED 577 and ATP 4-25.12 overstate disinfectant coverage if their passages are used as standalone advice. TB MED 593's reverse-osmosis glossary overstates source suitability.
 14. **Age and setting.** Two radiological iodide tables omit an adolescent weight condition. The chemical casualty appendix's ethylene glycol passage needs clinician selection and professional-direction conditions.
+
+## Coverage and verification
+
+- **Inventory tested.** All 301 original file digests match the pinned baseline. The coverage tables mark 248 sources as text-screened in scope and 53 as metadata only for manual review.
+- **Comparison run tested offline.** The retained coverage rows contain 803 quantity and first-aid readings and 3558 medication-linked readings. Numeric matches include catalogue, process and other contextual readings. Manual checks distinguish printed hazards, extraction defects, different clinical settings and unresolved comparators.
+- **Candidate locators tested.** Verified all candidate file names, physical page or inclusive line bounds, unique locators by file and the ordering of all 301 entries. Pages in the HHS kit trim use physical delivered positions.
+- **Python unit tests.** The final scoped rerun had 81 passing tests and four live-kit fixtures skipped. An [earlier approved offline run](kit-audit-4-report.md) records all 85 passing, including both recall cases. Current scope protects the gated reference bodies. App import and device retrieval were not run.
 
 ## Units
 
@@ -45,3 +52,4 @@ Manifest baseline `d17c294` lists 301 references and matches the parsed local in
 | 18 | 256–270 | [Original-page evidence and per-file coverage](safety-sweep-all/unit-18.md) |
 | 19 | 271–285 | [Original-page evidence and per-file coverage](safety-sweep-all/unit-19.md) |
 | 20 | 286–300 | [Original-page evidence and per-file coverage](safety-sweep-all/unit-20.md) |
+| 21 | 301–301 | [Original-page evidence and per-file coverage](safety-sweep-all/unit-21.md) |
