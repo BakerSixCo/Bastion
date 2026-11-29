@@ -1,0 +1,51 @@
+sample_id	review	proposed_status	retained_status	document	pdf_page	line	offset	quantity	review_note
+1	pass	contradicted	contradicted	Special-Operations-Forces-Medical-Handbook-2001.pdf	351	27	1779	rabies postexposure immune globulin - infiltration	Same infiltration point, with the newer anatomical-feasibility condition
+2	pass	outside life-safety statement	outside life-safety statement	Special-Operations-Forces-Medical-Handbook-2001.pdf	672	25	980	Medication - use or contraindication	Printed source index
+3	pass	superseded wording	superseded wording	Army-TB-MED-593-Field-Waste-Management-2006.pdf	34	9	341	field latrine distance from unit groundwater	Matches the groundwater endpoint
+4	pass	outside life-safety statement	outside life-safety statement	Special-Forest-Products-Pacific-Northwest-PNW-GTR-513.pdf	62	8	582	Medication - use or contraindication	Botanical description with interleaved columns
+5	pass	superseded wording	superseded wording	Army-TB-MED-593-Field-Waste-Management-2006.pdf	34	14	658	field latrine distance from billeting	Matches the billeting endpoint
+6	pass	outside life-safety statement	outside life-safety statement	Special-Operations-Forces-Medical-Handbook-2001.pdf	690	29	1092	Medication - use or contraindication	Printed source index
+7	pass	outside life-safety statement	outside life-safety statement	Special-Forest-Products-Pacific-Northwest-PNW-GTR-513.pdf	112	19	834	Medication - use or contraindication	Botanical description with interleaved columns
+8	pass	same passage candidate	same passage candidate	Special-Operations-Forces-Medical-Handbook-2001.pdf	504	15	740	Medication - use or contraindication	Same source location and amount candidate survives
+9	pass	outside life-safety statement	outside life-safety statement	HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf	62	34	2103	First aid - wound irrigation or closure	Infection signs rather than the selected procedure
+10	pass	outside life-safety statement	outside life-safety statement	HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf	340	24	985	Poison ingestion - induced vomiting	Inventory entry rather than a vomiting directive
+11	pass	no newer source	no newer source	Peace-Corps-T0020-Improved-Food-Drying-and-Storage-1984.pdf	117	42	1708	dried food moisture content before storage	No match for the specific fruit moisture endpoint
+12	pass	same passage candidate	same passage candidate	Special-Operations-Forces-Medical-Handbook-2001.pdf	502	35	2169	Medication - use or contraindication	Same source location and amount candidate survives
+13	pass	outside life-safety statement	outside life-safety statement	Special-Operations-Forces-Medical-Handbook-2001.pdf	718	14	498	Medication - use or contraindication	Printed source index
+14	pass	outside life-safety statement	outside life-safety statement	HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf	278	21	673	First aid - pressure-point or wound packing	Landmark knowledge item
+15	pass	same passage candidate	same passage candidate	Special-Operations-Forces-Medical-Handbook-2001.pdf	504	16	859	Medication - use or contraindication	Same amount remains visible with the original alternative qualifier
+16	pass	no newer source	no newer source	Peace-Corps-T0020-Improved-Food-Drying-and-Storage-1984.pdf	117	34	1259	dried food moisture content before storage	No match for the specific product moisture endpoint
+17	pass	outside life-safety statement	outside life-safety statement	HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf	40	20	1274	heat-water-intake	Fluid loss rather than ingestion
+18	pass	same passage candidate	same passage candidate	HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf	185	16	779	Medication - use or contraindication	Single-drug amount survives
+19	pass	contradicted	contradicted	HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf	41	38	2447	ors-recipe	Matched standard formula, separate ingredient
+20	pass	outside life-safety statement	outside life-safety statement	HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf	25	37	674	Medication - use or contraindication	Chapter contents
+21	pass	outside life-safety statement	outside life-safety statement	HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf	185	27	1474	water-chlorine-contact-time	Environmental rather than drinking-water context
+22	pass	outside life-safety statement	outside life-safety statement	Special-Operations-Forces-Medical-Handbook-2001.pdf	652	53	1892	Poison ingestion - decontamination and referral	Printed source index
+23	pass	outside life-safety statement	outside life-safety statement	Special-Operations-Forces-Medical-Handbook-2001.pdf	684	60	2296	Medication - use or contraindication	Printed source index
+24	pass	contradicted	contradicted	HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf	41	37	2425	ors-recipe	Matched standard formula, separate ingredient
+25	pass	same passage candidate	same passage candidate	Special-Operations-Forces-Medical-Handbook-2001.pdf	501	43	3090	Medication - use or contraindication	Single-drug amount survives
+26	pass	outside life-safety statement	outside life-safety statement	HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf	184	41	2483	water-chlorine-contact-time	Environmental rather than drinking-water context
+27	uncertain	outside life-safety statement	unresolved	HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf	285	11	286	Medication - use or contraindication	Graded training contains operative administration checks
+28	pass	contradicted	contradicted	HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf	246	19	718	CPR compression rate	General historical training rate differs
+29	pass	outside life-safety statement	outside life-safety statement	Special-Operations-Forces-Medical-Handbook-2001.pdf	666	60	2322	Medication - use or contraindication	Printed source index
+30	pass	outside life-safety statement	outside life-safety statement	HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf	187	38	2495	water-chlorine-contact-time	Equipment rather than drinking-water context
+31	pass	contradicted	contradicted	HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf	246	36	1510	CPR compression rate	Two-person historical training rate differs
+32	fail	same passage candidate	unresolved	Special-Operations-Forces-Medical-Handbook-2001.pdf	369	21	1219	Medication - use or contraindication	One of the two drug amounts is unrepresented in the amount rows
+33	pass	same passage candidate	same passage candidate	Special-Operations-Forces-Medical-Handbook-2001.pdf	364	25	1201	Medication - use or contraindication	Single-drug amount survives
+34	pass	outside life-safety statement	outside life-safety statement	HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf	186	8	478	water-chlorine-contact-time	Environmental rather than drinking-water context
+35	pass	superseded wording	superseded wording	Special-Operations-Forces-Medical-Handbook-2001.pdf	414	34	2551	Snakebite first aid - cutting	Matched no-incision action only
+36	pass	outside life-safety statement	outside life-safety statement	USDA-Historic-FB876-Making-Butter-on-the-Farm-1924.pdf	12	38	1275	First aid - burn cooling and cover	Equipment cooling, unrelated to burns
+37	pass	same passage candidate	same passage candidate	Special-Operations-Forces-Medical-Handbook-2001.pdf	104	27	1383	Medication - use or contraindication	The retained amount belongs to the same retreatment statement
+38	pass	outside life-safety statement	outside life-safety statement	Special-Operations-Forces-Medical-Handbook-2001.pdf	12	1	0	Medication - use or contraindication	Chapter contents
+39	fail	no newer source	unresolved	USDA-FB2265-Pork-Slaughtering-Cutting-Preserving-Cooking-on-the-Farm-1981.txt		1542	68991	cooking-safe-internal-temp	Modern guidance covers overlapping categories under different forms
+40	fail	no newer source	unresolved	ORNL-5037-Nuclear-War-Survival-Skills-1979.pdf	34	38	2511	nuclear-sheltering-duration	Interleaved columns and incorrect fallout condition
+41	pass	outside life-safety statement	outside life-safety statement	Special-Operations-Forces-Medical-Handbook-2001.pdf	674	41	1485	Medication - use or contraindication	Printed source index
+42	pass	same passage candidate	same passage candidate	Special-Operations-Forces-Medical-Handbook-2001.pdf	505	45	2318	Medication - use or contraindication	Same substitute amount remains under the source conditions
+43	pass	outside life-safety statement	outside life-safety statement	Special-Operations-Forces-Medical-Handbook-2001.pdf	378	42	2786	Medication - use or contraindication	Veterinary/meat inspection, no medication
+44	pass	outside life-safety statement	outside life-safety statement	Special-Operations-Forces-Medical-Handbook-2001.pdf	674	58	2236	Medication - use or contraindication	Printed source index
+45	pass	outside life-safety statement	outside life-safety statement	Special-Operations-Forces-Medical-Handbook-2001.pdf	686	7	176	Medication - use or contraindication	Printed source index
+46	pass	no newer source	no newer source	USDA-Historic-Slaughtering-Cutting-Processing-Beef-on-the-Farm-1973.pdf	19	19	344	post-slaughter carcass internal chilling temperature	Internal carcass chilling remains separately scoped
+47	pass	superseded wording	superseded wording	HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf	81	9	308	hand washing in raw food preparation	Matches raw-food handwashing action
+48	pass	contradicted	contradicted	Special-Operations-Forces-Medical-Handbook-2001.pdf	461	18	631	Snakebite first aid - cutting and suction	Current chapter covers the sea-snake scope and rejects both actions
+49	pass	same passage candidate	same passage candidate	Special-Operations-Forces-Medical-Handbook-2001.pdf	104	28	1556	Medication - use or contraindication	Partner amount remains in the matching passage
+50	pass	outside life-safety statement	outside life-safety statement	Special-Operations-Forces-Medical-Handbook-2001.pdf	13	13	266	Medication - use or contraindication	Chapter contents
