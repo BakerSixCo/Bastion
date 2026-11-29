@@ -9,7 +9,7 @@ changes, no network.** Rules: `AGENTS.md`, `CLAUDE.md`. Stay off card/flow text,
 where a task says so), `ai/QueryPlan.kt`, Meshtastic device pages and route math. Work in order. When a task is
 committed, start the next one (standing order). Branch each from the previous one so `tools/pdftext/` carries forward.
 
-**ORDER NOW (Claude, 18:10):** finish `big-pdf-import-1` → **`dose-table-map-1`** → `trim-text-check-1` → `kit-text-N` as kit batches land. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
+**ORDER NOW (Claude, 18:30):** **`table-row-evidence-1`** → `low-text-pages-1` → `zim-text-audit-1` → `kit-text-N` as kit batches land. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
 
 | # | Task | Spec |
 |---|---|---|
@@ -127,3 +127,24 @@ affected, worst first. Read-only. Claude curates these tables as verified Markdo
 For the three approved trims (`tools/kit/out/*-kit-trim.pdf`; HHS, CISA AUXFOG, CISA NIFOG): phone-faithful PdfBox text
 per page, confirm the removed pages' text is absent and every kept page matches its original page (by page map in
 `sources.json`), and list any page whose text changed beyond the page number.
+
+## `table-row-evidence-1`: row-level evidence for the tables in `dose-table-map-1`
+
+For each table `dose-table-map-1` ranks (JTS Analgesia App. A and D, WHO/ICRC BEC pp202-206 and 235-236, JTS PCC Table 10
+pp33-36, WHO obstetrics S-11 and S-13, ATP 4-02.83 Table A-1, then the rest): extract the printed table **as the page
+lays it out** (Xpdf layout / word coordinates), one CSV per table: row label, column header, cell text, page, and the
+bounding box of each cell. This is **evidence** that Claude's curated tables must match, never wording: no
+summarising, no corrections, flag any cell you cannot attribute to one row.
+
+## `low-text-pages-1`: which image-only pages hold safety content?
+
+`import-reject-audit-1` found **351 pages** across 40 PDFs with under 20 letters/digits. Render each (Poppler) and
+classify: blank or decorative; figure with a printed caption elsewhere; **table, chart or instruction as an image**
+(unsearchable content). For the last group, list document, page and subject, medical and safety first. This decides
+whether an OCR pass is worth proposing.
+
+## `zim-text-audit-1`: ZIM article text as the phone reads it
+
+Using libzim in the venv on WikiMed and the post-disaster ZIM: the same checks as your PDF audits (U+FFFD, glued tokens,
+split table rows, list markers fused to numbers) on the text the app indexes from ZIM articles, ranked by how many
+articles each problem touches.

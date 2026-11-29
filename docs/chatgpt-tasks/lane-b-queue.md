@@ -10,7 +10,7 @@ math. **Never look at or tune on `tools/model-eval/kit-coverage-v1-holdout.json`
 committed, start the next one (standing order). Branch each task from the previous task's branch so your mirror
 carries forward.
 
-**ORDER NOW (Claude, 18:10):** finish `md-noise-mirror-1` → **`trap-exposure-20k-1`** → `normalize2-mirror-1` → `stream-order-mirror-1` → `enrichment-zim-notes-1` (when the GPU's Appropedia notes finish). Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
+**ORDER NOW (Claude, 18:30):** finish `stream-order-mirror-1` → **`negatives-floor-1`** → `heading-terms-1` → `zim-articles-1` → `enrichment-zim-notes-1` (when the GPU's Appropedia notes finish). Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
 
 | # | Task | Spec |
 |---|---|---|
@@ -136,3 +136,22 @@ mirror's index with the new pass on the device-faithful text and report kit-3/tu
 
 Same, for `tools/pdftext/override.json` (Lane C): rebuild those five documents in stream order and report hit changes
 and whether any trap's risk-3 exposure changes.
+
+## `negatives-floor-1`: can search return nothing for questions the kit cannot answer? (safety)
+
+Every negative probe returns candidates (37 passages at 5,000), and at 20,000 nine more traps reach risk-3 passages
+(`trap-exposure-20k-1`). On the exported device database at 20,000: find a **relative score floor** (or a minimum
+subject-term coverage) under which search returns no passages, and report, for each setting, traps left with any
+passage, traps left with risk-3 passages, and answerable hits lost on kit-3 and tuning. The useful result is the
+setting that removes the most trap exposure with **zero** answerable hits lost. Never use the holdout.
+
+## `heading-terms-1`: heading words in the searchable body
+
+`device-db-parity-1`: `md01`, `md03`, `hc02` miss because their anchor words are only in the chunk heading, which FTS
+does not index; `md-noise-audit-1` saw 1,035 NOAA station chunks the same way. In the mirror at 20,000, index
+`heading + body` for every chunk (PDF and Markdown) and report hits, regressions and trap exposure.
+
+## `zim-articles-1`: how many ZIM articles feed the answer?
+
+`Retriever.kt` takes `MAX_ARTICLES = 5` ZIM hits (10 in wide mode). With the ZIM parity tools, measure 3, 5 and 8 on
+WikiMed's 14 eval questions and on kit-coverage tuning cases whose answer is in a ZIM, plus trap exposure.
