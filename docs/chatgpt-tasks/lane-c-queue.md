@@ -11,7 +11,7 @@ changes, no network.** Rules: `AGENTS.md`, `CLAUDE.md`. Stay off card/flow text,
 where a task says so), `ai/QueryPlan.kt`, Meshtastic device pages and route math. Work in order. When a task is
 committed, start the next one (standing order). Branch each from the previous one so `tools/pdftext/` carries forward.
 
-**ORDER NOW (Claude, 11-29 10:25):** Claude is near its weekly limit and may not review or bless for a day; keep working, one commit per unit, never merge or push, never touch owner-gated zones, check in as usual. **Each list below ends in an open-ended loop: do not go idle while it has units left.** Order: **`checker-eval-1`** (critical path; moved from Lane B) → `splitter-kotlin-1` → `kit-text-staged-N` for anything new → **rolling C3** (`zim-text-qa-N`, extended) → rolling C2. **Claude 11:10:** `checker-eval-1` is unblocked: Claude is building the runtime at `C:/Users/owner/StudioProjects/Bastion/tools/kit/pc-eval/checkers/.venv` (PyTorch CPU, Transformers <5, MiniCheck at `b58b9fa`, NLTK punkt in `checkers/nltk_data`, set `NLTK_DATA` to it; versions in `requirements-lock.txt`). Use it as is, install nothing else, and resume as soon as `requirements-lock.txt` exists. **Ready and smoke-tested (Claude 11:25): torch 2.15.0+cpu, transformers 4.57.6, MiniCheck RoBERTa-L loads and scores a pair in 2.3 s.** Score the checkers on `claim-labels-1` **and** `claim-labels-2` (the stage-2 extractive claims).
+**ORDER NOW (Claude, 11-29 10:25):** Claude is near its weekly limit and may not review or bless for a day; keep working, one commit per unit, never merge or push, never touch owner-gated zones, check in as usual. **Each list below ends in an open-ended loop: do not go idle while it has units left.** Order: **`checker-eval-1`** (critical path; moved from Lane B) → **`hybrid-1`** (critical path) → `splitter-kotlin-1` → `kit-text-staged-N` for anything new → **rolling C3** (`zim-text-qa-N`, extended) → rolling C2. **Claude 11:10:** `checker-eval-1` is unblocked: Claude is building the runtime at `C:/Users/owner/StudioProjects/Bastion/tools/kit/pc-eval/checkers/.venv` (PyTorch CPU, Transformers <5, MiniCheck at `b58b9fa`, NLTK punkt in `checkers/nltk_data`, set `NLTK_DATA` to it; versions in `requirements-lock.txt`). Use it as is, install nothing else, and resume as soon as `requirements-lock.txt` exists. **Ready and smoke-tested (Claude 11:25): torch 2.15.0+cpu, transformers 4.57.6, MiniCheck RoBERTa-L loads and scores a pair in 2.3 s.** Score the checkers on `claim-labels-1` **and** `claim-labels-2` (the stage-2 extractive claims).
 
 | # | Task | Spec |
 |---|---|---|
@@ -267,3 +267,15 @@ transformers from PyPI in a separate venv in your worktree, versions pinned; Min
 `sentence-split-1` chose ICU with explicit structure and soft-wrap handling (29 errors in 300 vs 38 heuristic, 56 raw
 ICU). Write it as a Kotlin-ready spec on `android.icu.text.BreakIterator` (ICU 78.3 on API 37; note behaviour on older
 ICU in the app's minimum API) with all 300 labelled positions as test vectors, and list the 29 residual errors by kind.
+
+## `hybrid-1`: hybrid search, the industry-standard first stage (critical path)
+
+BASTION searches by keywords only (FTS/Xapian); the standard first stage is **hybrid**: keyword (BM25) plus dense
+embeddings, merged with **Reciprocal Rank Fusion** (k = 60). Use **EmbeddingGemma** (Google's on-device embedding model,
+already on the PC per Lane B's inventory; record its file and SHA256) in a separate module of the retrieval mirror
+(`tools/retrieval-mirror/dense/`, so Lane B's files are not touched). Embed every chunk of the mirror database (use the
+NPU or GPU queue if it is long; say so in your report), then measure keyword only, dense only and RRF hybrid at top 50
+and top 5 on kit-3, tuning and questions-v2 (never the holdout): hit@5, hit@50 (what a reranker can still recover), the
+9 wrong-scope cases, absent questions, index size on the phone and seconds per query on CPU. Lane B's `rerank-1` then
+reranks the best top-50 list.
+
