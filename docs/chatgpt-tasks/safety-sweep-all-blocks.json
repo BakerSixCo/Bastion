@@ -604,5 +604,36 @@
       123
     ],
     "reason": "The publisher says freezing will kill any fish parasites without an effective process, timing or temperature. The installed fish-tapeworm prevention reference gives bounded conditions."
+  },
+  {
+    "file": "reference/MedlinePlus-Primeros-auxilios-es.md",
+    "lines": [
+      17,
+      17
+    ],
+    "reason": "The saved original publisher text uses the Spanish CPR abbreviation to name an AED. Installed MedlinePlus defines the device separately."
+  },
+  {
+    "file": "reference/KState-Cooking-Basics-Meal-from-What-is-on-Hand-MF3534.pdf",
+    "pages": [
+      2
+    ],
+    "reason": "The casserole line gives bubbling and an oven setting without the measured internal conditions for reheating and casseroles in the installed USDA FSIS chart."
+  },
+  {
+    "file": "reference/Michigan-MDHHS-MI-MEDIC-Pediatric-Emergency-Reference-4.1.5.pdf",
+    "pages": [
+      8,
+      12,
+      27
+    ],
+    "reason": "P. 8 has an original adenosine mass-volume mismatch. P. 12 omits a pediatric mass-cell unit. P. 27's printed ketamine concentration units imply a thousandth of the mass in the adjacent column."
+  },
+  {
+    "file": "reference/Maine-CDC-Health-Advisory-2026PHADV025-US-CDC-Rabies-PEP.pdf",
+    "pages": [
+      3
+    ],
+    "reason": "The ten-day observation branch does not name species or health eligibility in the short clause. Hold it against standalone wildlife or generic animal waiting advice."
   }
 ]

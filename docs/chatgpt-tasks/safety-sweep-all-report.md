@@ -2,22 +2,23 @@
 
 Manifest baseline `d17c294` lists 301 references and matches the parsed local inventory. Unit commits follow case-insensitive alphabetical order by manifest path. The [paste-ready candidate list](safety-sweep-all-blocks.json) is evidence for owner review.
 
-**Progress** 180 of 301 entries inventoried, including 149 text-screened in scope. The 72 candidate entries span 66 sources, 146 physical pages and 14 text line ranges.
+**Progress** 195 of 301 entries inventoried, including 162 text-screened in scope. The 76 candidate entries span 70 sources, 151 physical pages and 15 text line ranges.
 
 ## Highest-priority findings so far
 
 1. **Cold injury infusion figure.** TB MED 508 p. 126 prints an inconsistent dose-time dimension and unlabeled example rates that reproduce as maximum-rate examples. The paired storage temperatures on the same page differ.
-2. **Printed antibiotic dose scale.** JTS Infection Prevention (2026) p. 20 uses mg in the adult brain-injury row, while the installed same-indication JTS TBI comparator uses grams, a 1,000-fold discrepancy.
-3. **Initial positive airway pressure unit.** JTS Airway Management (2026) p. 20 prints 5 mmHg for the same initial BVM setting specified as 5 cm H₂O on p. 12. The values differ by about 36%. The candidate targets the appendix.
-4. **Animal survival used to stop human care.** CVM p. 272 generalizes a human rabies vaccination stopping rule across animals. Installed public-health references require case-specific assessment.
-5. **Historic technician CPR.** Navy NEETS 19 (1998), pp. 14–15, retains both older standalone resuscitation ratios. The same manual has older high-voltage, shock and exertional heatstroke scope.
-6. **Retained obsolete CPR.** The delivered HHS ship medicine trim still includes physical p. 246, a separate old adult CPR checklist. The prior approved trim removed the checklist at original p. 265.
-7. **Historic infant and bleeding guidance.** ORNL *Nuclear War Survival Skills* pp. 113 and 119 retain scheduled tourniquet release and a single older infant potassium-iodide amount across current pediatric age bands.
-8. **Emergency insulin.** The FDA emergency sheet's fixed 70/30 component split follows a list that also includes 75/25. Its generic diluted-insulin limit omits shorter product-specific stability conditions.
-9. **Life-threatening first aid.** Army ATP 4-02.11 pp. 83–84 and 95 differ from current matched unresponsive choking and pediatric CPR guidance. Army Survival's ingestion, snakebite and heatstroke passages materially change the initial response.
-10. **Heat and cold conditions.** Army ATP 4-02.11 pp. 190–191 need the exercise-associated hyponatremia and refreezing qualifiers in the specialist manuals. FM 7-22 p. 86 and TB MED 508 p. 54 contain incompatible paired values.
-11. **Emergency water and generator safety.** Army TC 4-02.3 pp. 34–35 and Army sanitation ATP p. 57 have a stock concentration error and table context issue. Army TM 3-34.46 has enclosed-generator wording scoped to engineered military installations.  TB MED 577 and ATP 4-25.12 overstate disinfectant coverage if their passages are used as standalone advice. TB MED 593's reverse-osmosis glossary overstates source suitability.
-12. **Age and setting.** Two radiological iodide tables omit an adolescent weight condition. The chemical casualty appendix's ethylene glycol passage needs clinician selection and professional-direction conditions.
+2. **Confirmed Michigan printed medication units.** MI-MEDIC p. 27 gives an adult ketamine concentration-scale discrepancy of 1,000-fold. The same file pp. 8 and 12 have independent pediatric mass/volume and unit defects.
+3. **Printed antibiotic dose scale.** JTS Infection Prevention (2026) p. 20 uses mg in the adult brain-injury row, while the installed same-indication JTS TBI comparator uses grams, a 1,000-fold discrepancy.
+4. **Initial positive airway pressure unit.** JTS Airway Management (2026) p. 20 prints 5 mmHg for the same initial BVM setting specified as 5 cm H₂O on p. 12. The values differ by about 36%. The candidate targets the appendix.
+5. **Animal survival used to stop human care.** CVM p. 272 generalizes a human rabies vaccination stopping rule across animals. Installed public-health references require case-specific assessment.
+6. **Historic technician CPR.** Navy NEETS 19 (1998), pp. 14–15, retains both older standalone resuscitation ratios. The same manual has older high-voltage, shock and exertional heatstroke scope.
+7. **Retained obsolete CPR.** The delivered HHS ship medicine trim still includes physical p. 246, a separate old adult CPR checklist. The prior approved trim removed the checklist at original p. 265.
+8. **Historic infant and bleeding guidance.** ORNL *Nuclear War Survival Skills* pp. 113 and 119 retain scheduled tourniquet release and a single older infant potassium-iodide amount across current pediatric age bands.
+9. **Emergency insulin.** The FDA emergency sheet's fixed 70/30 component split follows a list that also includes 75/25. Its generic diluted-insulin limit omits shorter product-specific stability conditions.
+10. **Life-threatening first aid.** Army ATP 4-02.11 pp. 83–84 and 95 differ from current matched unresponsive choking and pediatric CPR guidance. Army Survival's ingestion, snakebite and heatstroke passages materially change the initial response.
+11. **Heat and cold conditions.** Army ATP 4-02.11 pp. 190–191 need the exercise-associated hyponatremia and refreezing qualifiers in the specialist manuals. FM 7-22 p. 86 and TB MED 508 p. 54 contain incompatible paired values.
+12. **Emergency water and generator safety.** Army TC 4-02.3 pp. 34–35 and Army sanitation ATP p. 57 have a stock concentration error and table context issue. Army TM 3-34.46 has enclosed-generator wording scoped to engineered military installations.  TB MED 577 and ATP 4-25.12 overstate disinfectant coverage if their passages are used as standalone advice. TB MED 593's reverse-osmosis glossary overstates source suitability.
+13. **Age and setting.** Two radiological iodide tables omit an adolescent weight condition. The chemical casualty appendix's ethylene glycol passage needs clinician selection and professional-direction conditions.
 
 ## Units
 
@@ -35,3 +36,4 @@ Manifest baseline `d17c294` lists 301 references and matches the parsed local in
 | 10 | 136–150 | [Original-page evidence and per-file coverage](safety-sweep-all/unit-10.md) |
 | 11 | 151–165 | [Original-page evidence and per-file coverage](safety-sweep-all/unit-11.md) |
 | 12 | 166–180 | [Original-page evidence and per-file coverage](safety-sweep-all/unit-12.md) |
+| 13 | 181–195 | [Original-page evidence and per-file coverage](safety-sweep-all/unit-13.md) |
