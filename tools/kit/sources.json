@@ -2117,6 +2117,58 @@
         "source-url-unrecorded",
         "licence-unconfirmed"
       ]
+    },
+    {
+      "id": "who-doing-what-matters",
+      "file": "reference/WHO-Doing-What-Matters-in-Times-of-Stress-2020.pdf",
+      "title": "Doing What Matters in Times of Stress: An Illustrated Guide",
+      "publisher": "World Health Organization",
+      "edition": "2020-04-29",
+      "sha256": "c1fdb7db032233874d5cf92604e212787d9beb065aa60351baef67f40a809478",
+      "origin": "url",
+      "url": "https://cdn.who.int/media/docs/default-source/thailand/doing-what-matters-in-times-of-stress-eng.pdf",
+      "licence": "Creative Commons Attribution-NonCommercial-ShareAlike 3.0 IGO (CC BY-NC-SA 3.0 IGO), PDF page 4.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "aspr-mch-emergency",
+      "file": "HHS-ASPR-Maternal-Child-Health-Emergency-Planning-Toolkit.pdf",
+      "title": "HHS Maternal-Child Health Emergency Planning Toolkit",
+      "publisher": "U.S. Department of Health and Human Services, HHS/ASPR At-Risk Individuals Program",
+      "edition": "2021-05",
+      "sha256": "d98121fa8de00e958d9f8ccf8cc73b1df702e9d8ee8121975261757f4fb56408",
+      "origin": "url",
+      "url": "https://www.aspr.gov/sites/default/files/basic_page_documents/MCH-Emergency-Plng-Toolkit-508.pdf",
+      "licence": "U.S. government work. No separate document-level licence or third-party image credit found.",
+      "tier": "own",
+      "flags": []
+    },
+    {
+      "id": "nidcr-brushing-caregivers",
+      "file": "NIH-NIDCR-Brushing-Information-for-Caregivers.pdf",
+      "title": "Brushing: Information for Caregivers",
+      "publisher": "National Institute of Dental and Craniofacial Research, National Institutes of Health",
+      "edition": "2020-08",
+      "sha256": "4f275dc29ab5e861a996bad2507fe0ec2106f4a3f140cf01335ad7b34b1d5766",
+      "origin": "url",
+      "url": "https://www.nidcr.nih.gov/sites/default/files/2023-12/oral-health-aging-brushing.pdf",
+      "licence": "This information is not copyrighted. Make as many photocopies as you need.",
+      "tier": "own",
+      "flags": []
+    },
+    {
+      "id": "va-caregiver-safe-transfer",
+      "file": "VA-Caregiver-Safe-Transfer-Tip-Sheet-2024.pdf",
+      "title": "Safe Transfer Tip Sheet",
+      "publisher": "U.S. Department of Veterans Affairs, Caregiver Support Program",
+      "edition": "2024-01",
+      "sha256": "821401aa39a15fa311ca2f5546572a50d59e8bc495e9815411f1c179c6b1ae9d",
+      "origin": "url",
+      "url": "https://www.caregiver.va.gov/support/docs/docs2024/Caregiver-Resource_Home_Safety_Tip_Sheet-Final_v2.pdf",
+      "licence": "U.S. government work. No separate document-level copyright statement found.",
+      "tier": "own",
+      "flags": []
     }
   ]
 }
