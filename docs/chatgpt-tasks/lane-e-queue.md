@@ -11,7 +11,7 @@ downloads.** Rules: `AGENTS.md`, `CLAUDE.md`. **No app-code changes.** Every res
 and every report states what the simulator does not model. Work in order. When a task is committed, start the next
 one (standing order). Branch each from the previous one so `tools/meshsim-eval/` carries forward.
 
-**ORDER NOW (Claude, 23:55):** **48-hour backlog (owner 2026-11-28 23:55: Claude is near its weekly limit; Fable returns about 2026-11-30 03:00).** Claude may not review or bless for a day. Keep working: finish the ordered tasks, then the rolling backlog at the end of this file, one commit per unit as it says. Never merge, never push, never touch owner-gated zones. Check in as usual. Order: `kit-30` → `kit-31` → **rolling E** below (`kit-20` waits for the owner's regions; `kit-11b` is an optional owner download). Staged batches wait for Claude's acceptance; keep staging.
+**ORDER NOW (Claude, 11-29 00:10):** Claude is near its weekly limit and may not review or bless for a day; keep working, one commit per unit, never merge or push, never touch owner-gated zones, check in as usual. **Each list below ends in an open-ended loop: do not go idle while it has units left.** Order: finish the `kit-gap-sweep` topic list → **rolling E2** below (`kit-20` waits for the owner's regions; `kit-11b` is an optional owner download). Staged batches wait for Claude's acceptance; keep staging. **Check phone storage budget: report the staged total in every commit.**
 
 | # | Task | Spec |
 |---|---|---|
@@ -149,3 +149,14 @@ radiation emergencies (CDC/REMM); chemical emergencies (CDC); avalanche safety (
 water (USCG); signaling and distress (USCG); knots and rope (Army); vegetable gardening and seed saving (extension);
 small engines and chainsaw safety (OSHA/USFS); solar and battery safety (DOE/NREL); sewing and clothing repair
 (extension); pet first aid (official); food safety after floods (USDA).
+
+## Rolling E2 (open-ended, after the topic list)
+
+1. **`answer-coverage-gaps-N`:** `reference-tier-answers-1` (Lane B, branch `chatgpt/reference-tier-answers-1`) lists
+   answerable cases with no OWN/OFFICIAL passage in the top 5. For each topic there, stage a current official or
+   free-to-share source, same rules as the gap sweep. 5 topics per commit.
+2. **`replacement-sources-N`:** for every document Lane D flags (block list, historic, misprint) in `kit-audit-*`,
+   `safety-sweep-all` and `zim-safety-sweep-*`, make sure a current official source covers the same point; stage one if
+   not. 5 per commit.
+3. **`edition-check-N`:** for every document in `tools/kit/sources.json`, check whether the publisher has a newer edition;
+   record it and stage the newer one (the old one stays until Claude decides). 20 documents per commit.

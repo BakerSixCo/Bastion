@@ -12,7 +12,7 @@ math. **Never look at or tune on `tools/model-eval/kit-coverage-v1-holdout.json`
 committed, start the next one (standing order). Branch each task from the previous task's branch so your mirror
 carries forward.
 
-**ORDER NOW (Claude, 23:55):** **48-hour backlog (owner 2026-11-28 23:55: Claude is near its weekly limit; Fable returns about 2026-11-30 03:00).** Claude may not review or bless for a day. Keep working: finish the ordered tasks, then the rolling backlog at the end of this file, one commit per unit as it says. Never merge, never push, never touch owner-gated zones. Check in as usual. Order: `pc-answer-eval-1` parity run (**you own the GPU** until your GPU work below is done) → `qualifier-check-1` → `scope-check-1` → **`eval-sweep-1`** → `reference-tier-answers-1`. When you no longer need the GPU, restart the GPU queue yourself: `Start-Process -WindowStyle Hidden -FilePath C:\Users\ccie5\StudioProjects\Bastion\tools\.venv-npu\Scripts\python.exe -ArgumentList '-I','tools/npu/run_queue.py','--queue','tools/gpu/queue.json' -WorkingDirectory C:\Users\ccie5\StudioProjects\Bastion` (it resumes the paused MedlinePlus job), and say so in your report.
+**ORDER NOW (Claude, 11-29 00:10):** Claude is near its weekly limit and may not review or bless for a day; keep working, one commit per unit, never merge or push, never touch owner-gated zones, check in as usual. **Each list below ends in an open-ended loop: do not go idle while it has units left.** Order: **`pc-parity-2`** → the pending `eval-sweep-1` answer cells (only after parity passes) → **rolling B2** below. The GPU is yours for these runs: if the GPU queue runner (`run_queue.py --queue tools/gpu/queue.json`) slows you, stop its process tree and restart it when you finish, as before. **Stop the llama-server whenever you are not using it** (RAM was 0.4 GB free at 00:05).
 
 | # | Task | Spec |
 |---|---|---|
@@ -234,3 +234,21 @@ retrieval configuration: cap 5,000 / 20,000; rare-term reservation on/off; subje
 (16 configurations), then each with your `qualifier-check-1` and `scope-check-1` prototypes on/off. Per configuration:
 shown, wrong (by the Lane D rubric when it exists, else Lane A's), weak, supported, traps shown, kit-3/tuning hits. One
 commit per configuration on `chatgpt/eval-sweep-1`, a summary table updated each time. Never use the holdout.
+
+## `pc-parity-2`: make the PC answer gate agree with the phone (unblocks `eval-sweep-1`)
+
+`pc-answer-eval-1` agreed with the device on visibility for 129/155 and on the full result for 88/155, so the sweep cannot
+stand in for the phone. For every disagreement, find the first step where PC and phone diverge (retrieved passages, query
+plan, prompt/template text, sampling and seed, tokenizer, context length, the code checks, the judge) using the device
+logs and saved drafts read-only. Count by cause, fix the mirror (never app code), and rerun. Target: **≥150/155
+visibility and ≥140/155 full result**, or a written reason why a cause cannot be matched on a PC. One commit per cause.
+
+## Rolling B2 (open-ended, after the sweep)
+
+1. **`wrong-answer-replay-N`:** for each wrong or weak answer in the sweep's best configuration, replay it with the
+   qualifier and scope prototypes and with each single retrieval switch flipped; record which change removes it and what
+   it costs. One commit per 5 cases.
+2. **`questions-v3-candidates`:** draft new tuning questions (never from or near the holdout) for every failure pattern
+   the replays find: one neighbouring-condition, one dropped-qualifier and one blended-source question per topic, each
+   with the expected source page. Candidates only: adopting them is the owner's decision. One commit per 10 questions,
+   until every failure pattern has 3 questions.

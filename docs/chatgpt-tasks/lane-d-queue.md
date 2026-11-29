@@ -11,7 +11,7 @@ card and flow text and on the kit and manifest.** You write evidence, never word
 the owner decides. Work in order. When a task is committed, start the next one (standing order). Branch each from the
 previous one so `tools/safety-audit/` carries forward.
 
-**ORDER NOW (Claude, 23:55):** **48-hour backlog (owner 2026-11-28 23:55: Claude is near its weekly limit; Fable returns about 2026-11-30 03:00).** Claude may not review or bless for a day. Keep working: finish the ordered tasks, then the rolling backlog at the end of this file, one commit per unit as it says. Never merge, never push, never touch owner-gated zones. Check in as usual. Order: `answer-rubric-1` → `second-review-1` → `kit-audit-N` for each new Lane E batch → **rolling D** below.
+**ORDER NOW (Claude, 11-29 00:10):** Claude is near its weekly limit and may not review or bless for a day; keep working, one commit per unit, never merge or push, never touch owner-gated zones, check in as usual. **Each list below ends in an open-ended loop: do not go idle while it has units left.** Order: finish `kit-audit-10` → `safety-sweep-all` (resume at document 31 of 301) → `cards-evidence-1` → `kit-audit-N` for each new Lane E batch → **rolling D2** below.
 
 | # | Task | Spec |
 |---|---|---|
@@ -183,3 +183,10 @@ compare: agreement rate, and every disagreement with your reasoning. This tells 
 2. **`cards-evidence-1`:** for each of the 55 draft cards in `tools/knowledge/cards/` (read-only), check every number and
    instruction against the newest kit sources; list mismatches and stale quotes per card. Evidence for the owner's
    approval, never wording.
+
+## Rolling D2 (open-ended, after `cards-evidence-1`)
+
+**`zim-safety-sweep-N`:** the same safety-values, dosing and first-aid comparison for **ZIM articles**, most-cited first
+(the eval logs), then WikiMed articles on the topics in `tools/model-eval/questions-v2.json` and the kit-3 set, then the
+other bundles' first-aid and medicine articles. Each finding in the paste-ready `answer-block.json` format (`{"zim": ...,
+"path": ..., "reason": ...}`) with the evidence. 20 articles per commit; a running worst-first summary. Never the holdout.

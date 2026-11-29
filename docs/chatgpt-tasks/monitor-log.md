@@ -2,6 +2,12 @@
 
 Newest first. Three lines per cycle: health, actions, needs owner.
 
+## 2026-11-29 00:10 (status + refill)
+- Health: NPU and GPU queues running, Lane B's llama-server up; RAM 0.4 GB. A, D, E working; **B idle (parity blocker),
+  C idle (backlog done)**. 24 unmerged `chatgpt/*` branches.
+- Actions: refilled B (`pc-parity-2`), C (`heading-recall-1`, `kit-text-staged-1`, `chunk-scope-carry-1`), open-ended loops
+  for B, C, D, E. No blessing (weekly limit).
+
 ## 2026-11-28 23:58 (handoff: Claude near its weekly limit)
 - State: all five lanes working with 48-hour rolling backlogs; NPU ~59 h queued; GPU paused for Lane B's PC answer gate
   (Lane B restarts the GPU queue). Kit 301 verified. Answer gate failed (18 wrong of 43 at 20,000); identify rule blessed.
