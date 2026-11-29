@@ -17,8 +17,9 @@ they apply to you in full** — read it first; this file only adds how you work 
 
 - Only the files and folders your task file (`docs/chatgpt-tasks/<task>.md`) names. If you need to touch
   anything else, stop and write why in your report instead.
-- Never edit: `CLAUDE.md`, `AGENTS.md`, `tools/knowledge/cards/*`, anything under `android/` unless the
-  task says so, or any managed asset (models, ZIMs, map packs, kit documents).
+- Never edit: `CLAUDE.md`, `AGENTS.md`, `tools/knowledge/cards/*` (except card drafts, below), anything under
+  `android/` unless the task says so, or any managed asset (models, ZIMs, map packs, kit documents).
+- Reading card files (to score, review or copy them as mutants) is always allowed.
 
 ## Network and downloads
 
@@ -29,6 +30,12 @@ they apply to you in full** — read it first; this file only adds how you work 
 
 - You do not write medical, survival or other life-safety content that the app shows. That goes through
   the card pipeline (draft, independent review, owner approval). You may be asked to *review* it.
+- **Exception, card drafts (owner decision 2026-11-29, CLAUDE.md "Card and flow approval pipeline"):** when your
+  task is a `card-redraft-*` task, you may edit `tools/knowledge/cards/<id>.json` as a **draft only**: `status`
+  stays `draft`, `reviewed_by`/`approved_by` stay empty, every line rests on word-for-word quotes from kit documents,
+  and `perl tools/knowledge/build.pl` passes with 0 problems. A draft never ships on its own: it must pass every
+  pipeline gate (two hostile reviewers from non-GPT model families, the evidence check, the fact-checker) and then
+  owner or measured-pipeline approval.
 
 ## Quality bar (owner: "S-tier")
 
