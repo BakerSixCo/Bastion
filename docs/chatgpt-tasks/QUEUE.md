@@ -184,6 +184,9 @@ is owner-gated (not in the manifest, so historic enforcement cannot reach it) bu
 found its plain-lidocaine ceiling of **50 cc of 1% = 500 mg**, against WHO's **4 mg/kg (240 mg at 60 kg)**. Lane D's
 `gated-docs-safety-1` audits all 8 gated documents.
 
+**Owner 21:30:** explosives pages in the Ranger Handbook (ch. 5) and TC 21-3 (pp. 46-47) **stay readable, blocked from AI
+answers** (answer block list); ATP 4-02.84 is an optional owner download.
+
 **Printed dose errors (`dosing-audit-2`, Lane D, 20:45):** **JTS Infection Prevention in Combat Injuries (3 Nov 2026), p. 20:
 "Ceftriaxone 2mg IV q24h"** in the CNS-wound rows (2 g intended; a current OFFICIAL source, and the number check passes
 because the number is in the source); SOF 2001 dopamine "2.5 kg/minute" (p. 414), midazolam loading vs induction conflict

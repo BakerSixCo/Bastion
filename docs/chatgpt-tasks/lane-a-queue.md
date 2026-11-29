@@ -285,6 +285,10 @@ articles stay readable in the Library and in search results, but are **never use
    catch it because the number is in the source), `Special-Operations-Forces-Medical-Handbook-2001.pdf` pages 414 and
    424-427 (dopamine "2.5 kg/minute", midazolam loading/induction conflict, invalid infusion arithmetic),
    `WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf` page 346 (ketamine rate and drip count disagree).
+   **Owner decision 2026-11-28 21:30 (explosives: keep readable, block from answers):**
+   `Army-TC-3-21.76-Ranger-Handbook-2025.pdf` pages 109-118 (chapter 5, Demolitions) and
+   `Army-TC-21-3-Cold-Weather-Operations-Survival-2025.pdf` pages 46-47 (mortars, rockets, grenades, C-4 in the cold). Both
+   manuals stay whole in the Library; these pages never feed an AI answer.
 2. In `ai/Retriever.kt` drop matching ZIM hits from the answer candidates (both paths), fail closed if the asset is
    unreadable (no ZIM passages for answers), JVM test. Ask's Library/search display is unchanged.
 3. On the emulator: an Ask about heat stroke no longer cites that Yellow Book article; WikiMed 13/14 or better; usual
