@@ -1,0 +1,16 @@
+# Safety audit of Lane E replacement-sources batch 9
+
+Both staged excerpts match their intake pins. The EPA source provides the label and surface distinction missing from the earlier tick handout. The NPS source adds Olympic-specific prevention and witnessed-event context but leaves emergency dispatch incomplete.
+
+| Review point | Staged evidence | Installed comparison and disposition |
+| --- | --- | --- |
+| **Repellent-treated clothing.** | EPA *Repellent-Treated Clothing*, February 2026, lines 8–14, limits factory-treated protection to covered skin and pests listed on the label. It separately addresses products registered for clothing and requires following the product label. | The Minnesota *Prevent Tickborne Diseases* handout, physical p. 2, groups example ingredients without specifying their use surface. Installed CDC Yellow Book 2024, *Mosquitoes, Ticks, and Other Arthropods*, Precautions and Use on Clothing & Gear, separates repellent permethrin for clothing from repellent for exposed skin. Army ATP 4-25.12, p. 24, independently preserves the distinction in its setting. The staged EPA text supports product-specific use. Listing an active ingredient supplies no skin or fabric permission across formulations. The separate Minnesota tick-removal finding remains outside this replacement. |
+| **Avalanche alert and prevention scope.** | NPS Olympic *Winter 2026–2027 Bugler*, November 2026 update, lines 7 and 10, identifies the Northwest Avalanche Center Olympic forecast and the local visitor contact point. | Installed FEMA P-2064 (2020), p. 10, supports current avalanche, snowpack and weather information. The previously staged Glacier National Park excerpt, line 13, is a separate site source. The static Olympic text does not establish a current forecast, closure or universal terrain threshold. Route and rescue methods were outside Lane D scope. |
+| **Witnessed avalanche escalation.** | NPS Olympic lines 12–26 condition the list on observing an avalanche. Line 24's help instruction assumes an extra person. The excerpt supplies no emergency-service channel or fallback for a sole witness. | Installed FEMA P-2064, p. 10, lines 23–24, independently specifies calling 911 when a partner or another person is buried. Preserve that burial condition and do not make emergency notification contingent on an extra group member. Neither text establishes a medical triage or stopping threshold. |
+
+## Verification
+
+- **Compile.** This report has no new code to compile.
+- **Run tested.** Both SHA-256 values matched the manifest, intake report and local review copies. The staged size was 2,744 bytes. Both frozen publisher HTML inputs matched their hashes. All 14 substantive staged lines matched after normalization. The added NPS forecast-reference label is editorial metadata.
+- **Comparator run.** The inherited quantity, first-aid and dose pass used 234 full-scope installed texts out of 301 inventory entries and returned no strict stage leads. The label and witness conditions were checked directly. The Python suite passed 81 cases with four live-kit skips.
+- **Correctness checked.** Verified the named installed comparators and the stage conditions. Live forecast, product application, app import and device retrieval were outside scope.
