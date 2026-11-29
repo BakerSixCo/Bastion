@@ -2117,6 +2117,162 @@
         "source-url-unrecorded",
         "licence-unconfirmed"
       ]
+    },
+    {
+      "id": "army-atp-3-50-21-survival-2018",
+      "file": "Army-ATP-3-50.21-Survival-2018.pdf",
+      "title": "Survival (ATP 3-50.21)",
+      "publisher": "U.S. Department of the Army",
+      "edition": "2018-09-18",
+      "sha256": "440035273e6e2ddab5f6ba8b79a4b0d5c901f3804538998381b343092512a813",
+      "origin": "owner-download",
+      "url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/ARN12086_ATP%203-50x21%20FINAL%20WEB%202.pdf",
+      "licence": "Approved for public release; distribution is unlimited.",
+      "tier": "own",
+      "flags": []
+    },
+    {
+      "id": "army-atp-6-02-53-tactical-radios-and-retransmission-2025",
+      "file": "Army-ATP-6-02.53-Tactical-Radios-and-Retransmission-2025.pdf",
+      "title": "Techniques for Tactical Radios and Retransmission (ATP 6-02.53)",
+      "publisher": "U.S. Department of the Army",
+      "edition": "2025-07-31",
+      "sha256": "a3298c64f3201a52226130b54eda80fa58aaafa00866d36ee52d33fc944b2f03",
+      "origin": "owner-download",
+      "url": null,
+      "licence": "Approved for public release; distribution is unlimited.",
+      "tier": "own",
+      "flags": [
+        "source-url-unrecorded",
+        "third-party-mirror-copy"
+      ],
+      "trim": {
+        "output": "Army-ATP-6-02.53-2025-kit-trim.pdf",
+        "ranges": [
+          {
+            "pdfStart": 1,
+            "pdfEnd": 3,
+            "printed": "cover–i"
+          },
+          {
+            "pdfStart": 51,
+            "pdfEnd": 66,
+            "printed": "41–56"
+          },
+          {
+            "pdfStart": 93,
+            "pdfEnd": 109,
+            "printed": "83–99"
+          },
+          {
+            "pdfStart": 117,
+            "pdfEnd": 124,
+            "printed": "107–114"
+          },
+          {
+            "pdfStart": 125,
+            "pdfEnd": 156,
+            "printed": "115–146"
+          }
+        ]
+      }
+    },
+    {
+      "id": "army-tc-21-3-cold-weather-operations-survival-2025",
+      "file": "Army-TC-21-3-Cold-Weather-Operations-Survival-2025.pdf",
+      "title": "Soldier's Handbook for Individual Operations and Survival in Cold-Weather Areas (TC 21-3)",
+      "publisher": "U.S. Department of the Army",
+      "edition": "2025-09-30",
+      "sha256": "6b30ad48fd05573b3dd7da1bd45bdee651047e2d4f85c757428d97a22187dd29",
+      "origin": "owner-download",
+      "url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN45217-TC_21-3-000-WEB-1.pdf",
+      "licence": "Approved for public release; distribution is unlimited.",
+      "tier": "own",
+      "flags": [
+        "excluded-content-trim-proposed"
+      ]
+    },
+    {
+      "id": "army-tc-3-21-76-ranger-handbook-2025",
+      "file": "Army-TC-3-21.76-Ranger-Handbook-2025.pdf",
+      "title": "Ranger Handbook (TC 3-21.76)",
+      "publisher": "U.S. Department of the Army",
+      "edition": "2025-09-19",
+      "sha256": "9f3200372a6f5e555ade0f6ea59f9471ca6ab9735313bda0563567f5c0c440f6",
+      "origin": "owner-download",
+      "url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN45113-TC_3-21.76-000-WEB-2.pdf",
+      "licence": "Approved for public release; distribution is unlimited.",
+      "tier": "own",
+      "flags": [
+        "excluded-content-trim-proposed"
+      ]
+    },
+    {
+      "id": "usamriid-medical-management-biological-casualties-10th-2025",
+      "file": "USAMRIID-Medical-Management-Biological-Casualties-10th-2025.pdf",
+      "title": "USAMRIID Medical Management of Biological Casualties Handbook, Tenth Edition",
+      "publisher": "U.S. Army Medical Research Institute of Infectious Diseases",
+      "edition": "2025-11",
+      "sha256": "7a88d795aa46fb1c8d11f714659da3458166b888e6321fd7b766f4e0dbe90ac3",
+      "origin": "owner-download",
+      "url": "https://usamriid.health.mil/assets/docs/training/Blue_Book_10th_Edition.pdf",
+      "licence": "Reproduction in whole, or in part, of any content of USAMRIID Medical Management of Biological Casualties Handbook, without prior permission, is strictly prohibited.",
+      "tier": "own",
+      "flags": [
+        "rights-held"
+      ]
+    },
+    {
+      "id": "idfg-upland-game-turkey-furbearer-2026-2027",
+      "file": "Idaho-Upland-Game-Turkey-Furbearer-2026-2027.pdf",
+      "title": "Idaho Upland Game, Turkey and Furbearer, 2026 and 2027 Seasons and Rules",
+      "publisher": "Idaho Department of Fish and Game",
+      "edition": "2026-10",
+      "sha256": "71af0f38e7e50d5a256bd800ccd8e052b86582d82598cc287e8ac0eeba512e56",
+      "origin": "owner-download",
+      "url": "https://idfg.idaho.gov/sites/default/files/seasons-rules-upland-game-2026-2027.pdf",
+      "licence": null,
+      "tier": "own",
+      "flags": [
+        "licence-unconfirmed",
+        "third-party-figure"
+      ]
+    },
+    {
+      "id": "nws-noaa-weather-radio-stations-us-2026",
+      "file": "NOAA-Weather-Radio-Stations-US.md",
+      "title": "NOAA Weather Radio stations (United States)",
+      "publisher": "National Weather Service",
+      "edition": "2026-11-22",
+      "sha256": "a7e3210c0ff1a721d44a93228682f162eda1f7ed88a0492e0ba9d3b43b6662de",
+      "origin": "owner-download",
+      "url": null,
+      "licence": "U.S. government work (public domain).",
+      "tier": "own",
+      "flags": [
+        "derived-script-unrecorded",
+        "source-url-unrecorded"
+      ],
+      "inputs": [
+        "National Weather Service NOAA Weather Radio station listing, downloaded 2026-11-22 (file header); exact source files and generator not recorded"
+      ]
+    },
+    {
+      "id": "ussocom-sof-medical-handbook-2001",
+      "file": "Special-Operations-Forces-Medical-Handbook-2001.pdf",
+      "title": "Special Operations Forces Medical Handbook, First Edition",
+      "publisher": "U.S. Special Operations Command; Teton New Media",
+      "edition": "2001-06-01",
+      "sha256": "8af797930c9884a0824fa481a4a4721eb6cb056ae48b051130dab9169a6fd1f7",
+      "origin": "owner-download",
+      "url": null,
+      "licence": null,
+      "tier": "own",
+      "flags": [
+        "historic",
+        "source-url-unrecorded",
+        "licence-unconfirmed"
+      ]
     }
   ]
 }
