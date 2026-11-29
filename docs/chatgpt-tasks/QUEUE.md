@@ -208,6 +208,8 @@ Skills* 1987 (post-disaster ZIM); current ATP 4-02.11 2026 says never remove exc
 incomplete beside ATP 4-02.11 2026 (fallback ranking handles it); the USDA coyote guide's zoonosis list mixes pet-only
 parvovirus with rabies; the pistol TC's text layer is confirmed unusable (held).
 
+**Validation sources (owner 11-29 08:55), every lane:** you may download sources of truth from reputable places (government and public-health agencies, standards bodies, official publishers) to validate work on the PC **without asking**: put them git-ignored under `tools/kit/pc-eval/<name>/` with URL, date, size and SHA256 recorded beside the file and in your report. Not models or software (ask Claude), nothing for the app or phone, and the kit keeps its own rules.
+
 **Owner 11-29 00:30: fix wrong answers without withholding more, with established methods.** `grounded-answer-1` (B): contextual chunk headers + MeSH condition matching (C: `chunk-scope-carry-1`, `mesh-link-1`), quote-first slot answers with sentence citations (ALCE), claim-level checking with a purpose-built checker from the LLM-AggreFact leaderboard (MiniCheck / HHEM / Granite Guardian), dropping failed claims instead of withholding the answer. Gold labels: `claim-labels-1` (D). App changes and a phone checker model stay the owner's decision on the numbers.
 
 **Refill 11-29 00:10:** the 48-hour backlogs ran out far faster than sized (B and C idle within an hour). B is blocked on PC/phone parity (129/155 visibility, 88/155 full result) → `pc-parity-2`. C finished `kit-text-sweep` (301/301) and `heading-detection-2` (97.9% precision, 36.8% recall). Every lane now ends in an open-ended loop. 24 `chatgpt/*` branches are waiting for review and blessing.

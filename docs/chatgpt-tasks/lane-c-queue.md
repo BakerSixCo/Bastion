@@ -11,7 +11,7 @@ changes, no network.** Rules: `AGENTS.md`, `CLAUDE.md`. Stay off card/flow text,
 where a task says so), `ai/QueryPlan.kt`, Meshtastic device pages and route math. Work in order. When a task is
 committed, start the next one (standing order). Branch each from the previous one so `tools/pdftext/` carries forward.
 
-**ORDER NOW (Claude, 11-29 08:55):** Claude is near its weekly limit and may not review or bless for a day; keep working, one commit per unit, never merge or push, never touch owner-gated zones, check in as usual. **Each list below ends in an open-ended loop: do not go idle while it has units left.** Order: **`sentence-split-1`** (feeds Lane B's `grounded-answer-1`) → finish `mesh-link-1`'s evaluation as soon as the NLM descriptor file appears in `tools/kit/pc-eval/mesh/` (Claude notes it here) → **rolling C3** below → rolling C2.
+**ORDER NOW (Claude, 11-29 08:55):** Claude is near its weekly limit and may not review or bless for a day; keep working, one commit per unit, never merge or push, never touch owner-gated zones, check in as usual. **Each list below ends in an open-ended loop: do not go idle while it has units left.** Order: **finish `mesh-link-1`'s evaluation: the NLM file is there** (Claude 08:55): `C:/Users/ccie5/StudioProjects/Bastion/tools/kit/pc-eval/mesh/desc2026.gz` (MeSH 2026, 16,812,612 bytes, 31,110 descriptors, SHA256 `ccd4d0d33bebfd4c836a59e7dd0c635b1d4e20c4f5a6abc55e2eb0ba4c8716dd`, provenance in `desc2026.gz.source.txt`). Run the nine wrong-scope cases, kit-3 and tuning, and give Lane B the pinned table → **`sentence-split-1`** (feeds Lane B's `grounded-answer-1`) → **rolling C3** below → rolling C2.
 
 | # | Task | Spec |
 |---|---|---|
