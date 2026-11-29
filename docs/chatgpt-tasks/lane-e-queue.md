@@ -11,7 +11,7 @@ downloads.** Rules: `AGENTS.md`, `CLAUDE.md`. **No app-code changes.** Every res
 and every report states what the simulator does not model. Work in order. When a task is committed, start the next
 one (standing order). Branch each from the previous one so `tools/meshsim-eval/` carries forward.
 
-**ORDER NOW (Claude, 11-29 11:10):** Claude is near its weekly limit and may not review or bless for a day; keep working, one commit per unit, never merge or push, never touch owner-gated zones, check in as usual. **Each list below ends in an open-ended loop: do not go idle while it has units left.** Order: **`page-hygiene-N`** (below; the wrong answers include quiz pages passed off as instructions) → resume rolling E2 whenever new flags arrive. (`kit-20` waits for the owner's regions; `kit-11b` is an optional owner download.)
+**ORDER NOW (Claude, 11-29 11:10):** Claude is near its weekly limit and may not review or bless for a day; keep working, one commit per unit, never merge or push, never touch owner-gated zones, check in as usual. **Each list below ends in an open-ended loop: do not go idle while it has units left.** Order: **`page-hygiene-N`** (below; the wrong answers include quiz pages passed off as instructions) → resume rolling E2 whenever new flags arrive. (`kit-20` waits for the owner's regions; `kit-11b` is an optional owner download.) **Claude 11:45, next after the unit you are on: `card-redraft-1`** (owner priority), then continue the order.
 
 | # | Task | Spec |
 |---|---|---|
@@ -171,3 +171,21 @@ by reading: list every page that is not instructional prose in the exact `answer
 "pages": [...], "reason": "quiz" | "answer key" | "contents" | "index" | "glossary" | "references" | "form" | "blank"}`).
 Pages stay readable in the Library; this only keeps them out of AI answers. Never flag a page that also contains
 instructions.
+
+## `card-redraft-1`: redraft the 23 flagged cards and the 3 drafts from the newest sources
+
+Owner decision 2026-11-29 (CLAUDE.md, "Card and flow approval pipeline"): cards may be approved by a **measured
+pipeline** instead of the owner card by card, **only after its planted-error test catches 100%**. Gates, all fail-closed,
+any flag sends the card back to draft: (G1) `perl tools/knowledge/build.pl` quote and number check; (G2) evidence against
+the newest kit source, no mismatched or stale point (Lane D's `cards-evidence-1` method); (G3, G4) hostile review by **two
+model families, neither the drafter's** (the drafter is GPT, so not GPT); (G5) the fact-checker model on every answer and
+warning line against its quotes. Card text stays owner-gated: drafts only, never `approved` by hand.
+
+Redraft, in `tools/knowledge/cards/<id>.json` (status stays `draft`; never `approved`), every card that Lane D's
+`cards-evidence-1` report flags with a mismatched, stale or unresolved point, plus `heat-stroke-signs-treatment`, and the
+three drafts (`choking-adult`, `drowning-rescue-care`, `wound-cleaning`). For each: fix exactly the points the report
+names using the **newest matching kit source** (population, setting and responder as the card's), quote it word for word
+(`perl tools/knowledge/find.pl` finds paragraphs), keep every number in a quote, and drop any line you cannot support
+rather than paraphrase. Where official sources disagree (bleach dose, boil time at altitude), state the newest
+official instruction and put the disagreement in the card's `conflict` field. `perl tools/knowledge/build.pl` must pass
+with 0 problems. One commit per 5 cards; list each change and its source in the report.
