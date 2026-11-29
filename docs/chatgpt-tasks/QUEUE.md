@@ -184,6 +184,14 @@ is owner-gated (not in the manifest, so historic enforcement cannot reach it) bu
 found its plain-lidocaine ceiling of **50 cc of 1% = 500 mg**, against WHO's **4 mg/kg (240 mg at 60 kg)**. Lane D's
 `gated-docs-safety-1` audits all 8 gated documents.
 
+**Claude's kit helpers (20:50):** `kit-8-claude`: Army TC 3-22.9 Rifle and Carbine (2016 + C1-C3, Distribution A),
+keep-only trim being drawn (handling, function, marksmanship, zeroing, ballistics, ammunition ID; out: grenade launchers,
+wound ballistics, combat drills); TC 3-23.35 Pistol **held** (text layer shifted by 29 code points on 132 of 140 pages:
+needs a decode or OCR pass). `kit-9-claude`: **27 trapping files, 80 MB**: AFWA BMP introduction ("Document may be
+photocopied.") + 22 species guides (no own notice; Claude's call: free-to-share via the introduction, tier REFERENCE as
+an association, trapping pack), USDA APHIS Technical Series beaver and coyote and the foothold/cage-trap risk assessments
+(OFFICIAL). Accepted into the kit only after Lane D's `staged-kit-audit-1`.
+
 **ZIM safety findings (`zim-safety-values-1`, Lane D, 20:34):** (1) the FAS Military Medicine bundle's **Navy Corpsman
 2000 handbook prints adult CPR 15:2 / 5:1 at 80-100/min**, in an OFFICIAL-tier source → `bundle-historic-tier-1` (A) makes
 dated bundle PDFs a labelled fallback; (2) CDC Yellow Book 2024 heat-stroke temperature conversion error; (3) CDC frostbite
