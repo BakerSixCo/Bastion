@@ -558,5 +558,51 @@
       2
     ],
     "reason": "For chemical eye exposures the page puts contact-lens removal before irrigation. Installed immediate first aid prioritizes flushing, which the old order can delay."
+  },
+  {
+    "file": "reference/FEMA-P-2131-Plan-de-comunicacion-familiar-para-emergencias-2018.pdf",
+    "pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "reason": "The tested PDFium fallback reverses words in all eight physical pages, including the p. 4 emergency call sentence and p. 8 form. Hold only when the searchable layer uses the defective order."
+  },
+  {
+    "file": "reference/FDA-Insulin-Pump-Backup-and-Preparedness.md",
+    "lines": [
+      303,
+      303
+    ],
+    "reason": "The room-temperature storage period applies to compatible insulin products under their product conditions. It can be misread as an in-use infusion-set allowance if served independently."
+  },
+  {
+    "file": "reference/FDA-Seguridad-alimentaria-agua-apagones-inundaciones-2023.pdf",
+    "pages": [
+      2,
+      3
+    ],
+    "reason": "The Spanish outage text gives a 45 °F prompt-use statement beside a separate 40 °F discard trigger. The isolated 45 °F citation omits the elapsed-time and product conditions used in installed USDA outage guidance. P. 3 gives a boil time without the higher-elevation exception and gives household chemical disinfection without the requisite product concentration and label scope."
+  },
+  {
+    "file": "reference/FDA-Selecting-Serving-Seafood.md",
+    "lines": [
+      93,
+      93
+    ],
+    "reason": "The FDA publisher text gives clear flesh as a fish doneness cue. Both matched installed MedlinePlus recipes give opaque flesh with the same flaking cue and internal minimum."
+  },
+  {
+    "file": "reference/FDA-Selecting-Serving-Seafood.md",
+    "lines": [
+      123,
+      123
+    ],
+    "reason": "The publisher says freezing will kill any fish parasites without an effective process, timing or temperature. The installed fish-tapeworm prevention reference gives bounded conditions."
   }
 ]

@@ -2,7 +2,7 @@
 
 Manifest baseline `d17c294` lists 301 references and matches the parsed local inventory. Unit commits follow case-insensitive alphabetical order by manifest path. The [paste-ready candidate list](safety-sweep-all-blocks.json) is evidence for owner review.
 
-**Progress** 165 of 301 entries inventoried, including 134 text-screened in scope. The 67 candidate entries span 62 sources, 136 physical pages and 11 text line ranges.
+**Progress** 180 of 301 entries inventoried, including 149 text-screened in scope. The 72 candidate entries span 66 sources, 146 physical pages and 14 text line ranges.
 
 ## Highest-priority findings so far
 
@@ -34,3 +34,4 @@ Manifest baseline `d17c294` lists 301 references and matches the parsed local in
 | 09 | 121–135 | [Original-page evidence and per-file coverage](safety-sweep-all/unit-09.md) |
 | 10 | 136–150 | [Original-page evidence and per-file coverage](safety-sweep-all/unit-10.md) |
 | 11 | 151–165 | [Original-page evidence and per-file coverage](safety-sweep-all/unit-11.md) |
+| 12 | 166–180 | [Original-page evidence and per-file coverage](safety-sweep-all/unit-12.md) |
