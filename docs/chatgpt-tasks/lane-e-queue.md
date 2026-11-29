@@ -11,7 +11,7 @@ downloads.** Rules: `AGENTS.md`, `CLAUDE.md`. **No app-code changes.** Every res
 and every report states what the simulator does not model. Work in order. When a task is committed, start the next
 one (standing order). Branch each from the previous one so `tools/meshsim-eval/` carries forward.
 
-**ORDER NOW (Claude, 21:45):** **`kit-22`** → `kit-23` → `kit-24` (`kit-20` waits for the owner's regions; `kit-11b` is an optional owner download). Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
+**ORDER NOW (Claude, 22:20):** **`kit-25`** → `kit-26` → `kit-27` (`kit-20` waits for the owner's regions; `kit-11b` is an optional owner download). Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
 
 | # | Task | Spec |
 |---|---|---|
@@ -95,3 +95,21 @@ wildlife agency firearm care material that is free to share). Handling, maintena
 Public-domain FEMA/Ready.gov household preparedness material that the server allows scripted downloads for (for example
 *Are You Ready? An In-Depth Guide to Citizen Preparedness* if a current edition exists, the FEMA emergency financial first
 aid kit, NOAA/NWS weather safety brochures). Skip anything already in the kit (`tools/kit/sources.json`).
+
+## `kit-25`: current official replacements for the blocked articles
+
+Three ZIM articles are being blocked from AI answers for wrong safety numbers (CDC Yellow Book heat illness and
+frostbite, WikiMed boil-water advisory). So answers keep correct coverage, stage the **current official** sources on the
+same points: CDC/NIOSH heat-related illness guidance, a current cold-injury/frostbite reference (official), and CDC/EPA
+boil-water and altitude guidance, where not already in the kit (check `tools/kit/sources.json`).
+
+## `kit-26`: paediatric dosing references (free to share)
+
+Dosing audits found fixed paediatric amounts without weight bands. Stage free-to-share paediatric dosing references,
+for example WHO *Model Formulary for Children* or WHO *Pocket Book of Hospital Care for Children* (record the WHO licence,
+typically CC BY-NC-SA 3.0 IGO), and any current U.S. government paediatric emergency dosing guide.
+
+## `kit-27`: rabies exposure and post-exposure care (current, official)
+
+`kit-audit-2` found a human rabies vaccination stopping rule inside a veterinary reference. Stage current CDC rabies
+exposure assessment and post-exposure prophylaxis guidance (public domain) and WHO rabies guidance if free to share.

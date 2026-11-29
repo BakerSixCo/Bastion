@@ -12,7 +12,7 @@ math. **Never look at or tune on `tools/model-eval/kit-coverage-v1-holdout.json`
 committed, start the next one (standing order). Branch each task from the previous task's branch so your mirror
 carries forward.
 
-**ORDER NOW (Claude, 19:15):** **`conflict-in-top5-1`** → `combined-config-1` → `bundle-historic-1` → `enrichment-zim-notes-1` (**unblocked**: the GPU finished 9,974 relevant Appropedia notes at ~19:30, `tools/gpu/out/zim-notes/appropedia_en_all_maxi_2026-02.jsonl` in the main checkout). Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
+**ORDER NOW (Claude, 22:20):** finish `enrichment-zim-notes-1` → **`wrong-answer-causes-1`** (priority) → `reference-tier-answers-1`. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
 
 | # | Task | Spec |
 |---|---|---|
@@ -179,3 +179,19 @@ id, traps with any passage, risk-3 traps and passages. Recommend the best combin
 PDFs (`Nuclear Threats (5).pdf`, `Water (7).pdf`), which carry the ZIM's tier, not HISTORIC, so they skip the
 "may be outdated" label. Measure how often those bundle pages reach the top 5 for kit, tuning and questions-v2
 cases, and which questions they would answer. Read-only; Claude decides on a label or an exclusion.
+
+## `wrong-answer-causes-1`: where each of the 18 wrong answers went wrong (priority)
+
+`checked-answer-eval-1` (merged): at 20,000, **43 shown, 18 wrong, 8 weak, 17 supported**. For each wrong and weak case
+(report and saved drafts in `C:/Users/owner/StudioProjects/Bastion-chatgpt/android/build/checked-answer-eval-1/`, read-only),
+classify the cause: (a) retrieval gave the wrong scope (neighbouring condition, wrong population); (b) the right passage
+was retrieved but its governing condition was in a heading or the previous chunk; (c) the model dropped or broadened a
+qualifier present in the passage; (d) the model blended two sources; (e) the source itself is wrong or outdated. Count by
+cause and by source tier (WikiMed/REFERENCE vs OFFICIAL vs OWN). Then, in the mirror, test whether **REFERENCE-tier
+passages excluded from answers when any OFFICIAL/OWN passage is in the top 20** would have removed the wrong cases and
+how many supported answers it costs. Read-only on app code.
+
+## `reference-tier-answers-1`: what the answer path loses without WikiMed
+
+On the 20,000 mirror: for questions-v2, kit-3 and tuning, how many answerable cases have **no** OWN/OFFICIAL passage in
+the top 5 (so they depend on REFERENCE). List them by topic. This sizes the coverage cost of any REFERENCE restriction.

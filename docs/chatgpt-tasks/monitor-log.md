@@ -2,6 +2,12 @@
 
 Newest first. Three lines per cycle: health, actions, needs owner.
 
+## 2026-11-28 22:20 (cycle 13)
+- Health: NPU, GPU running; RAM 1.1 GB. **All five sessions checked in** (S1 21:49 on `identify-rule-1`, S2 22:07, S3 21:46);
+  S4 and S5 idle again after finishing their queues.
+- Actions: blessed `checked-answer-eval-1` (18 wrong of 43 shown: gate failed), Lane B to `bundle-historic-1`, Lane D to
+  `historic-bundles-list-1`. Refilled A (`combined-retrieval-1`), B, D, E. Started the kit acceptance helper.
+
 ## 2026-11-28 21:45 (cycle 12)
 - Health: NPU, GPU running; RAM 0.6 GB. **S4 and S5 emptied their queues and are in `idle_wait`** (the loop works). S1, S2, S3
   still no check-in after the owner's re-paste prompt at ~21:20.

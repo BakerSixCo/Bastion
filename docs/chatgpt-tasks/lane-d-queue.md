@@ -11,7 +11,7 @@ card and flow text and on the kit and manifest.** You write evidence, never word
 the owner decides. Work in order. When a task is committed, start the next one (standing order). Branch each from the
 previous one so `tools/safety-audit/` carries forward.
 
-**ORDER NOW (Claude, 21:45):** **`kit-audit-2`** (gate for Claude's kit acceptance) → `misprint-scan-1` → `historic-bundles-list-1` → `kit-audit-N` as batches land. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
+**ORDER NOW (Claude, 22:20):** **`answer-block-list-1`** → `wrong-answer-sources-1` → `kit-audit-3` → `kit-audit-N` as batches land. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
 
 | # | Task | Spec |
 |---|---|---|
@@ -145,3 +145,20 @@ block list.
 From `bundle-safety-sweep-1`, write every bundle PDF that should become a labelled fallback in the exact format of the
 planned `library/historic-bundles.json` (`{"zim": "<zim filename prefix>", "path": "<archive path>", "reason": "..."}`),
 one entry per document, with the finding that justifies it. Claude reviews and commits the list.
+
+## `answer-block-list-1`: the answer block list, ready to paste
+
+From `misprint-scan-1`, `dosing-audit-2`, `zim-safety-values-1` and `kit-audit-2`, write every confirmed entry in the
+exact `library/answer-block.json` format (`{"zim": ..., "path": ..., "reason": ...}` for ZIM articles, `{"file": ...,
+"pages": [...], "reason": ...}` for kit PDFs), including the owner's two explosives ranges (Ranger Handbook pp. 109-118,
+TC 21-3 pp. 46-47). One entry per document, with the finding. Claude reviews and commits.
+
+## `wrong-answer-sources-1`: were the sources of the 18 wrong answers themselves right?
+
+For each wrong answer in `checked-answer-eval-1`, compare the cited passage with the newest kit source on the same point:
+is the cited source accurate and current (so the model mis-stated it) or outdated/wrong (so the source must be demoted
+or blocked)? Output per case.
+
+## `kit-audit-3`: audit `kit-22` … `kit-24`
+
+Same as `kit-audit-2`, for Lane E's latest batches in `C:/Users/owner/StudioProjects/Bastion-chatgpt5/tools/kit/incoming/2026-11-28/`.

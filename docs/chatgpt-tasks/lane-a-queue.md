@@ -12,7 +12,7 @@ text, `ai/CheckedAnswer.kt`, `ai/QueryPlan.kt`, Meshtastic device pages and rout
 committed, start the next one (standing order). Each task branches from `origin/claude/hello-e9r4rq` unless its spec
 says otherwise.
 
-**ORDER NOW (Claude, 18:45):** finish `checked-answer-eval-1` → **`identify-rule-1`** → **`checked-answer-eval-5k`** (control) → `release-package-2` (only if the answer gates show 0 wrong) → **`article-answer-block-1`** (safety, now **first after the answer gates**: a 2 mg ceftriaxone misprint) → **`bundle-historic-tier-1`** (safety) → `eval-trim-alias-1` → `cap-reserve-1` → **`subject-floor-1`** → `radio-one-message-1` → `zim-eval-14-1` → `kit-coverage-holdout-2` → `release-smoke-fix-1` → `stream-order-apply-1` → `normalize-fix-2` → Section D. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
+**ORDER NOW (Claude, 22:20):** finish **`identify-rule-1`** → **`checked-answer-eval-5k`** (the control that decides whether the 20,000 cap caused the 18 wrong answers) → **`article-answer-block-1`** → `bundle-historic-tier-1` → **`combined-retrieval-1`** (replaces `cap-reserve-1` and `subject-floor-1`) → `eval-trim-alias-1` → `radio-one-message-1` → `zim-eval-14-1` → `kit-coverage-holdout-2` → `release-smoke-fix-1` → `stream-order-apply-1` → `normalize-fix-2` → Section D. `release-package-2` only when the answer gates show 0 wrong. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
 
 | # | Task | Spec |
 |---|---|---|
@@ -293,3 +293,12 @@ articles stay readable in the Library and in search results, but are **never use
    unreadable (no ZIM passages for answers), JVM test. Ask's Library/search display is unchanged.
 3. On the emulator: an Ask about heat stroke no longer cites that Yellow Book article; WikiMed 13/14 or better; usual
    gates. Report; Claude blesses.
+
+## `combined-retrieval-1`: rare-term reservation + subject floor, one device trial (replaces two tasks)
+
+Lane B's `combined-config-1` (merged): reservation (2 rarest prefixes, 1,000 postings each) **plus** the subject-coverage
+floor keeps every hit, adds three (kit-3 25 → 27/44, tuning 55 → 56/59) and leaves risk-3 passages in **10 traps instead
+of 21**. Implement both exactly as `cap-tuning-1` and `negatives-floor-1` describe (`LibraryStore.kt`, `Retriever.kt`;
+not `CheckedAnswer.kt`/`QueryPlan.kt`). Gates: retrieval gates, all 38 + 24 traps at 0 shown, and a `CheckedAnswerEvalTest`
+run with the same review rubric as `checked-answer-eval-1` (18 wrong of 43 shown at 20,000): report shown, supported,
+weak, wrong.
