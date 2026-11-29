@@ -27,6 +27,8 @@ handoff: any Claude session (Fable returns about 2026-11-30 03:00) can pick up f
    - Heartbeats: each worktree's `bastion-checkin.json` (`git -C <worktree> rev-parse --git-path bastion-checkin.json`),
      written by `tools/chatgpt/checkin.py` and by `idle_wait.py` every 10 min while idle. Older than an hour
      with no commit = stopped.
+     **Stale heartbeat (over 45 min, no commit) on a lane with queued work: send the owner a push notification** naming
+     the session, since only the owner can restart it.
    - Machine: free RAM and disk. Emulator storage when Lane A reports it.
    - `ReadNotifications` when notices are pending.
 2. **Review** every new lane commit since the last cycle: read the report, check its evidence (test output, gate

@@ -12,7 +12,7 @@ math. **Never look at or tune on `tools/model-eval/kit-coverage-v1-holdout.json`
 committed, start the next one (standing order). Branch each task from the previous task's branch so your mirror
 carries forward.
 
-**ORDER NOW (Claude, 22:20):** finish `enrichment-zim-notes-1` → **`wrong-answer-causes-1`** (priority) → `reference-tier-answers-1`. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
+**ORDER NOW (Claude, 22:45):** finish `wrong-answer-causes-1` → **`pc-answer-eval-1`** (priority: takes the answer gate off the emulator) → `reference-tier-answers-1`. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
 
 | # | Task | Spec |
 |---|---|---|
@@ -195,3 +195,20 @@ how many supported answers it costs. Read-only on app code.
 
 On the 20,000 mirror: for questions-v2, kit-3 and tuning, how many answerable cases have **no** OWN/OFFICIAL passage in
 the top 5 (so they depend on REFERENCE). List them by topic. This sizes the coverage cost of any REFERENCE restriction.
+
+## `pc-answer-eval-1`: the checked-answer gate on the PC, in minutes (priority; Claude 22:45)
+
+Today the answer gate (`CheckedAnswerEvalTest`, 155 questions, Gemma 4 E2B on the emulator's CPU) takes about 3 hours
+and blocks Lane A, the only emulator lane. Your mirror already reproduces the device's retrieval (52/52). Build the
+**answer** half on the PC:
+1. Port `ai/CheckedAnswer.twoPaths` exactly: `QueryPlan` restatement, restated search, answer, `check` (REFUSAL,
+   SUBJECT with `FILLER`, NUMBER, PAIR), the judge, raw search, answer, check, judge. Read the Kotlin and the prompts
+   (`Grounding.SYSTEM_INSTRUCTION`, `QueryPlan.SYSTEM`, `JUDGE_SYSTEM`) from the integration head; never change them.
+   Earlier PC tools exist in `tools/model-eval/` (`ansjudge.pl`, `gate.pl`): reuse what fits.
+2. Model: the same Gemma 4 E2B weights through the PC's llama.cpp server (the GPU queue already runs llama.cpp; ask
+   Claude for a time slot via your report if the GPU is busy, or run on CPU), with the device's sampling settings.
+3. **Parity check:** run the 155 questions and compare stage-by-stage with Lane A's `checked-answer-eval-1` capture
+   (shown vs no-answer, failing stage and reason per case). Report agreement; list every disagreement with its cause.
+If agreement is high, this becomes the fast answer gate (minutes per change), and the emulator only confirms finalists.
+Never use the holdout.
+
