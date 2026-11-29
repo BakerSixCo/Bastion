@@ -1,0 +1,270 @@
+pdf_file,physical_page,table,row_id,row_label,column_header,cell_text,x_min_pt,y_min_pt,x_max_pt,y_max_pt,box_kind,status
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,19,Post-Injury Antimicrobial Agent Selection and Duration,p019-r01,,,Post-Injury Antimicrobial Agent Selection and Duration,262.188,132.36,534.697,142.644,glyph,header
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,19,Post-Injury Antimicrobial Agent Selection and Duration,p019-r02,,Injury,Injury,126.528,155.544,153.552,165.564,glyph,header
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,19,Post-Injury Antimicrobial Agent Selection and Duration,p019-r02,,Preferred Agent(s),Preferred Agent(s),288.888,155.004,377.375,165.564,glyph,header
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,19,Post-Injury Antimicrobial Agent Selection and Duration,p019-r02,,Alternate Agent(s),Alternate Agent(s),490.884,155.004,579.455,165.564,glyph,header
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,19,Post-Injury Antimicrobial Agent Selection and Duration,p019-r02,,Duration,Duration,647.688,155.544,688.956,163.536,glyph,header
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,19,Post-Injury Antimicrobial Agent Selection and Duration,p019-r03,"Extremity Wounds (Includes Skin, Soft Tissue, and Bone)",,"Extremity Wounds (Includes Skin, Soft Tissue, and Bone)",259.068,175.38,537.826,185.832,glyph,header
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,19,Post-Injury Antimicrobial Agent Selection and Duration,p019-r04,"Extremity Wounds (Includes Skin, Soft Tissue, and Bone)
+Skin, soft tissue, no open
+fractures",Injury,"Skin, soft tissue, no open
+fractures",77.819,190.848,178.272,208.76,glyph,verified
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,19,Post-Injury Antimicrobial Agent Selection and Duration,p019-r04,"Extremity Wounds (Includes Skin, Soft Tissue, and Bone)
+Skin, soft tissue, no open
+fractures",Preferred Agent(s),"If able to take PO meds: Cefadroxil 1 gram PO q24h
+OR
+Cephalexin 500mg QID x4
+If unable to take PO meds: Cefazolin, 2gm IV q6-8h†‡",212.868,190.728,427.627,238.399,glyph,verified
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,19,Post-Injury Antimicrobial Agent Selection and Duration,p019-r04,"Extremity Wounds (Includes Skin, Soft Tissue, and Bone)
+Skin, soft tissue, no open
+fractures",Alternate Agent(s),"Clindamycin (450mg PO TID or
+900mg IV q8h) (for a history of
+anaphylaxis or severe allergy to
+penicillin or cephalosporins)",464.798,190.758,591.735,232.395,glyph,verified
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,19,Post-Injury Antimicrobial Agent Selection and Duration,p019-r04,"Extremity Wounds (Includes Skin, Soft Tissue, and Bone)
+Skin, soft tissue, no open
+fractures",Duration,24 hours,617.958,190.768,652.576,197.72,glyph,verified
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,19,Post-Injury Antimicrobial Agent Selection and Duration,p019-r05,"Extremity Wounds (Includes Skin, Soft Tissue, and Bone)
+Skin, soft tissue, with open
+fractures, exposed bone, or
+open joints",Injury,"Skin, soft tissue, with open
+fractures, exposed bone, or
+open joints",77.819,246.648,189.306,277.279,glyph,verified
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,19,Post-Injury Antimicrobial Agent Selection and Duration,p019-r05,"Extremity Wounds (Includes Skin, Soft Tissue, and Bone)
+Skin, soft tissue, with open
+fractures, exposed bone, or
+open joints",Preferred Agent(s),"Cefazolin, 2gm IV q6-8h†‡ §
+Type I or II open fractures: If able to take PO meds:
+Cefadroxil 1 gram PO q24h
+OR
+Cephalexin 500mg QID x4
+If unable to take PO Meds: Cefazolin, 2gm IV q6-8h†‡
+Type III open fractures: Ceftriaxone 2g q24hr",212.46,246.528,428.224,331.27,glyph,verified
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,19,Post-Injury Antimicrobial Agent Selection and Duration,p019-r05,"Extremity Wounds (Includes Skin, Soft Tissue, and Bone)
+Skin, soft tissue, with open
+fractures, exposed bone, or
+open joints",Alternate Agent(s),"Clindamycin 900mg IV q8h (for a
+history of anaphylaxis or severe
+allergy to penicillin or
+cephalosporins)",464.838,246.558,595.765,288.195,glyph,verified
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,19,Post-Injury Antimicrobial Agent Selection and Duration,p019-r05,"Extremity Wounds (Includes Skin, Soft Tissue, and Bone)
+Skin, soft tissue, with open
+fractures, exposed bone, or
+open joints",Duration,"24 hours initially and
+repeat with each
+subsequent I&D until
+soft tissue coverage.",617.798,246.688,702.578,288.195,glyph,verified
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,19,Post-Injury Antimicrobial Agent Selection and Duration,p019-r06,Thoracic Wounds,,Thoracic Wounds,355.272,336.84,441.096,345.12,glyph,header
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,19,Post-Injury Antimicrobial Agent Selection and Duration,p019-r07,"Thoracic Wounds
+Penetrating chest injury
+without esophageal
+disruption",Injury,"Penetrating chest injury
+without esophageal
+disruption",77.899,353.728,174.495,384.319,glyph,verified
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,19,Post-Injury Antimicrobial Agent Selection and Duration,p019-r07,"Thoracic Wounds
+Penetrating chest injury
+without esophageal
+disruption",Preferred Agent(s),"If able to take PO meds: Cefadroxil 1 gram PO q24h
+OR
+Cephalexin 500mg QID x4
+OR
+Cefazolin, 2gm IV q6-8h†‡",212.868,353.568,419.473,414.316,glyph,verified
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,19,Post-Injury Antimicrobial Agent Selection and Duration,p019-r07,"Thoracic Wounds
+Penetrating chest injury
+without esophageal
+disruption",Alternate Agent(s),"Clindamycin 450mg PO TID or 900
+mg IV q8h (for a history of
+anaphylaxis or severe allergy to
+penicillin or cephalosporins)",464.848,353.728,601.943,395.235,glyph,verified
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,19,Post-Injury Antimicrobial Agent Selection and Duration,p019-r07,"Thoracic Wounds
+Penetrating chest injury
+without esophageal
+disruption",Duration,1 day,618.247,353.628,639.144,362.243,glyph,verified
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,19,Post-Injury Antimicrobial Agent Selection and Duration,p019-r08,"Thoracic Wounds
+Penetrating chest injury with
+esophageal disruption",Injury,"Penetrating chest injury with
+esophageal disruption",78.088,421.168,194.226,440.723,glyph,verified
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,19,Post-Injury Antimicrobial Agent Selection and Duration,p019-r08,"Thoracic Wounds
+Penetrating chest injury with
+esophageal disruption",Preferred Agent(s),"Cefazolin, 2gm IV q6-8h†‡ PLUS metronidazole 500mg IV
+q8-12h PLUS Diflucan 400mg q24h",212.868,421.128,442.885,440.723,glyph,verified
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,19,Post-Injury Antimicrobial Agent Selection and Duration,p019-r08,"Thoracic Wounds
+Penetrating chest injury with
+esophageal disruption",Alternate Agent(s),"Ertapenem 1gm IV x 1 dose, OR
+Moxifloxacin 400mg IV x 1 dose",465.237,421.188,592.125,440.723,glyph,verified
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,19,Post-Injury Antimicrobial Agent Selection and Duration,p019-r08,"Thoracic Wounds
+Penetrating chest injury with
+esophageal disruption",Duration,"Stop 24 hours after
+definitive closure",617.749,421.128,695.466,439.04,glyph,verified
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,19,Post-Injury Antimicrobial Agent Selection and Duration,p019-r09,Abdominal Wounds,,Abdominal Wounds,349.092,447.48,447.455,455.76,glyph,header
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,19,Post-Injury Antimicrobial Agent Selection and Duration,p019-r10,"Abdominal Wounds
+Penetrating abdominal injury
+with suspected/known hollow
+viscus injury and soilage; may
+apply to rectal/perineal
+injuries as well
+Ceftriaxone 2gm IV/IO/IM q24h PLUS metronidazole
+500mg IV q8-12h
+OR
+Cefazolin, 2gm IV q6-8h†‡ PLUS metronidazole 500mg IV
+q8-12h
+Ertapenem 1gm IV x 1 dose, OR
+Moxifloxacin 400mg IV x 1 dose
+Stop 24 hours after
+control of contamination",Alternate Agent(s) / Duration / Injury / Preferred Agent(s),"Penetrating abdominal injury
+with suspected/known hollow
+viscus injury and soilage; may
+apply to rectal/perineal
+injuries as well
+Ceftriaxone 2gm IV/IO/IM q24h PLUS metronidazole
+500mg IV q8-12h
+OR
+Cefazolin, 2gm IV q6-8h†‡ PLUS metronidazole 500mg IV
+q8-12h
+Ertapenem 1gm IV x 1 dose, OR
+Moxifloxacin 400mg IV x 1 dose
+Stop 24 hours after
+control of contamination",77.809,463.139,718.028,520.037,glyph,verified
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,20,Post-Injury Antimicrobial Agent Selection and Duration,p020-r01,,,Post-Injury Antimicrobial Agent Selection and Duration,262.188,76.08,534.697,86.364,glyph,header
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,20,Post-Injury Antimicrobial Agent Selection and Duration,p020-r02,,Injury,Injury,126.528,99.264,153.552,109.284,glyph,header
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,20,Post-Injury Antimicrobial Agent Selection and Duration,p020-r02,,Preferred Agent(s),Preferred Agent(s),288.888,98.724,377.375,109.284,glyph,header
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,20,Post-Injury Antimicrobial Agent Selection and Duration,p020-r02,,Alternate Agent(s),Alternate Agent(s),490.884,98.724,579.455,109.284,glyph,header
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,20,Post-Injury Antimicrobial Agent Selection and Duration,p020-r02,,Duration,Duration,647.688,99.264,688.956,107.256,glyph,header
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,20,Post-Injury Antimicrobial Agent Selection and Duration,p020-r03,Maxillofacial And Neck Wounds,,Maxillofacial And Neck Wounds,320.028,117.792,477.097,126.12,glyph,header
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,20,Post-Injury Antimicrobial Agent Selection and Duration,p020-r04,"Maxillofacial And Neck Wounds
+Open maxillofacial fractures,
+or maxillofacial fractures with
+foreign body or fixation
+device",Injury,"Open maxillofacial fractures,
+or maxillofacial fractures with
+foreign body or fixation
+device",77.819,133.728,197.602,173.592,glyph,verified
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,20,Post-Injury Antimicrobial Agent Selection and Duration,p020-r04,"Maxillofacial And Neck Wounds
+Open maxillofacial fractures,
+or maxillofacial fractures with
+foreign body or fixation
+device",Preferred Agent(s),"If able to take PO meds:
+Cefadroxil 1 gram PO q24h
+OR
+Cephalexin 500mg QID x4
+If unable to take PO meds:
+Ceftriaxone 2g q24h",212.868,133.608,320.114,207.314,glyph,verified
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,20,Post-Injury Antimicrobial Agent Selection and Duration,p020-r04,"Maxillofacial And Neck Wounds
+Open maxillofacial fractures,
+or maxillofacial fractures with
+foreign body or fixation
+device",Alternate Agent(s),"Ampicillin/sulbactam 1.5g IV q6h
+OR
+Clindamycin 900mg IV q8h (for a
+history of anaphylaxis or severe
+allergy to penicillin or
+cephalosporins)",464.569,133.259,597.308,201.308,glyph,verified
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,20,Post-Injury Antimicrobial Agent Selection and Duration,p020-r04,"Maxillofacial And Neck Wounds
+Open maxillofacial fractures,
+or maxillofacial fractures with
+foreign body or fixation
+device",Duration,24 hours,617.958,133.648,652.576,140.6,glyph,verified
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,20,Post-Injury Antimicrobial Agent Selection and Duration,p020-r05,"Maxillofacial And Neck Wounds
+Exposed cartilage (nose/ear)
+*Evidence supporting routine
+use of antibiotics is limited. In
+high-risk wounds with heavy
+contamination, prophylaxis is
+reasonable.",Injury,"Exposed cartilage (nose/ear)
+*Evidence supporting routine
+use of antibiotics is limited. In
+high-risk wounds with heavy
+contamination, prophylaxis is
+reasonable.",78.088,211.739,197.957,276.063,glyph,verified
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,20,Post-Injury Antimicrobial Agent Selection and Duration,p020-r05,"Maxillofacial And Neck Wounds
+Exposed cartilage (nose/ear)
+*Evidence supporting routine
+use of antibiotics is limited. In
+high-risk wounds with heavy
+contamination, prophylaxis is
+reasonable.",Preferred Agent(s),"If able to take PO meds: Ciprofloxacin 500mg PO q12h
+OR
+Moxifloxacin 400mg PO q24h If unable to take PO meds:
+Ciprofloxacin 400mg IV q12h
+OR
+Levofloxacin 500mg IV q24",212.868,212.088,440.542,283.752,glyph,verified
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,20,Post-Injury Antimicrobial Agent Selection and Duration,p020-r05,"Maxillofacial And Neck Wounds
+Exposed cartilage (nose/ear)
+*Evidence supporting routine
+use of antibiotics is limited. In
+high-risk wounds with heavy
+contamination, prophylaxis is
+reasonable.",Alternate Agent(s),"Clindamycin 450mg PO TID or
+900mg IV q8h PLUS
+Trimethoprim/Sulfamethoxazole
+160mg/800mg PO q12h
+(for a history of anaphylaxis or
+severe allergy to penicillin or
+cephalosporins)",464.47,212.248,596.687,288.795,glyph,verified
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,20,Post-Injury Antimicrobial Agent Selection and Duration,p020-r05,"Maxillofacial And Neck Wounds
+Exposed cartilage (nose/ear)
+*Evidence supporting routine
+use of antibiotics is limited. In
+high-risk wounds with heavy
+contamination, prophylaxis is
+reasonable.",Duration,"24 hours or up to 72
+hours in heavily
+contaminated wounds",617.838,212.248,708.129,241.036,glyph,verified
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,20,Post-Injury Antimicrobial Agent Selection and Duration,p020-r06,Central Nervous System Wounds,,Central Nervous System Wounds,317.148,294.96,479.734,305.232,glyph,header
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,20,Post-Injury Antimicrobial Agent Selection and Duration,p020-r07,"Central Nervous System Wounds
+Penetrating brain injury",Injury,Penetrating brain injury,78.477,310.768,173.893,319.403,glyph,verified
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,20,Post-Injury Antimicrobial Agent Selection and Duration,p020-r07,"Central Nervous System Wounds
+Penetrating brain injury",Preferred Agent(s),"Ceftriaxone 2mg IV q24h. Consider adding metronidazole
+500mg IV q8-12h if gross contamination with organic
+debris.",212.868,310.848,444.286,339.796,glyph,verified
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,20,Post-Injury Antimicrobial Agent Selection and Duration,p020-r07,"Central Nervous System Wounds
+Penetrating brain injury",Alternate Agent(s),"Cefazolin 2gm IV q6-8h.
+†‡Consider adding metronidazole
+500mg IV q8-12h if gross
+contamination with organic debris
+For patients with a history of
+anaphylaxis or severe allergies to
+cephalosporins, vancomycin 15-
+20mg/kg IV q 8-12h PLUS
+ciprofloxacin 400mg IV q8-12h",464.838,310.848,603.376,409.387,glyph,verified
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,20,Post-Injury Antimicrobial Agent Selection and Duration,p020-r07,"Central Nervous System Wounds
+Penetrating brain injury",Duration,"Up to 72 hours or until
+CSF leak is closed,
+whichever is longer",617.659,310.888,708.823,341.479,glyph,verified
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,20,Post-Injury Antimicrobial Agent Selection and Duration,p020-r08,"Central Nervous System Wounds
+Penetrating spinal cord injury",Injury,Penetrating spinal cord injury,78.477,414.328,197.173,422.963,glyph,verified
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,20,Post-Injury Antimicrobial Agent Selection and Duration,p020-r08,"Central Nervous System Wounds
+Penetrating spinal cord injury",Preferred Agent(s),"Ceftriaxone 2mg IV q24h. Consider adding metronidazole
+500mg IV q8-12h if abdominal cavity with hollow viscous
+injuries are involved.",212.868,414.288,444.286,444.919,glyph,verified
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,20,Post-Injury Antimicrobial Agent Selection and Duration,p020-r08,"Central Nervous System Wounds
+Penetrating spinal cord injury",Alternate Agent(s),As above.,464.569,414.328,503.023,421.28,glyph,verified
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,20,Post-Injury Antimicrobial Agent Selection and Duration,p020-r08,"Central Nervous System Wounds
+Penetrating spinal cord injury",Duration,"Stop 24 to 48 hours after
+control of contamination",617.749,414.288,718.746,432.2,glyph,verified
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,20,Post-Injury Antimicrobial Agent Selection and Duration,p020-r09,Eye Wounds,,Eye Wounds,368.268,451.224,428.856,461.472,glyph,header
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,20,Post-Injury Antimicrobial Agent Selection and Duration,p020-r10,"Eye Wounds
+Eye injury, burn or abrasion",Injury,"Eye injury, burn or abrasion",78.477,466.888,189.193,475.523,glyph,verified
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,20,Post-Injury Antimicrobial Agent Selection and Duration,p020-r10,"Eye Wounds
+Eye injury, burn or abrasion",Preferred Agent(s),"Topical: Erythromycin or Bacitracin ophthalmic ointment
+QID and PRN for symptomatic relief.
+Systemic: No systemic treatment required",212.47,467.008,442.218,499.523,glyph,verified
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,20,Post-Injury Antimicrobial Agent Selection and Duration,p020-r10,"Eye Wounds
+Eye injury, burn or abrasion",Alternate Agent(s),"1% Chloramphenicol ointment QID
+and PRN for symptomatic relief
+(1st line internationally)",464.848,467.008,605.322,497.603,glyph,verified
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,20,Post-Injury Antimicrobial Agent Selection and Duration,p020-r10,"Eye Wounds
+Eye injury, burn or abrasion",Duration,"Until epithelium healed
+(no fluorescein staining)",618.047,467.008,714.689,486.563,glyph,verified
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,20,Post-Injury Antimicrobial Agent Selection and Duration,p020-r11,"Eye Wounds
+Eye injury penetrating",Injury,Eye injury penetrating,78.477,504.766,167.24,513.083,glyph,verified
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,20,Post-Injury Antimicrobial Agent Selection and Duration,p020-r11,"Eye Wounds
+Eye injury penetrating",Preferred Agent(s),"Levofloxacin 750mg IV/PO once daily. Prior to primary
+repair, no topical agents should be used unless directed by
+ophthalmology",212.838,504.179,450.363,535.039,glyph,verified
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,20,Post-Injury Antimicrobial Agent Selection and Duration,p020-r11,"Eye Wounds
+Eye injury penetrating",Alternate Agent(s),"Moxifloxacin 400mg IV/PO once
+daily",464.868,504.179,594.168,524.123,glyph,verified
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,20,Post-Injury Antimicrobial Agent Selection and Duration,p020-r11,"Eye Wounds
+Eye injury penetrating",Duration,"7 days or until evaluated
+by an ophthalmologist",617.878,504.568,716.693,524.123,glyph,verified

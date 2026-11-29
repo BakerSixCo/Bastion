@@ -1,0 +1,29 @@
+pdf_file,physical_page,table,row_id,row_label,column_header,cell_text,x_min_pt,y_min_pt,x_max_pt,y_max_pt,box_kind,status
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,159,TABLE S-6. Family planning methods,header-p159,,Type of Contraceptive,Type of Contraceptive,66.384,80.803,151.898,88.840,glyph,header
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,159,TABLE S-6. Family planning methods,header-p159,,Advise to Start,Advise to Start,240.612,80.803,297.996,87.040,glyph,header
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,159,TABLE S-6. Family planning methods,r01,"Hormonal (pills, ring,
+injections, implants)",Type of Contraceptive,"Hormonal (pills, ring,
+injections, implants)",51.273,97.399,129.287,115.900,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,159,TABLE S-6. Family planning methods,r01,"Hormonal (pills, ring,
+injections, implants)",Advise to Start,"• Immediately
+• No additional contraceptive protection is
+needed",179.001,98.059,334.372,125.722,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,159,TABLE S-6. Family planning methods,r02,Condom,Type of Contraceptive,Condom,51.444,135.019,82.080,141.391,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,159,TABLE S-6. Family planning methods,r02,Condom,Advise to Start,• Immediately,179.001,135.679,232.986,143.860,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,159,TABLE S-6. Family planning methods,r03,"Diaphragm, cap",Type of Contraceptive,"Diaphragm, cap",51.273,151.339,108.349,159.520,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,159,TABLE S-6. Family planning methods,r03,"Diaphragm, cap",Advise to Start,"• Unsuitable until six weeks after second-
+trimester abortion",179.001,151.999,331.307,168.682,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,159,TABLE S-6. Family planning methods,r04,Intrauterine device,Type of Contraceptive,Intrauterine device,51.345,177.979,118.589,184.342,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,159,TABLE S-6. Family planning methods,r04,Intrauterine device,Advise to Start,"• Immediately
+• If infection is present or suspected, delay
+insertion until cleared
+• If haemoglobin is less than 7 g/dL, delay until
+anaemia improves
+• Provide an interim method (e.g. condom)",179.001,178.639,353.117,240.460,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,159,TABLE S-6. Family planning methods,r05,Voluntary tubal ligation,Type of Contraceptive,Voluntary tubal ligation,51.201,247.939,137.715,256.120,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,159,TABLE S-6. Family planning methods,r05,Voluntary tubal ligation,Advise to Start,"• Immediately
+• If infection is present or suspected, delay
+surgery until cleared
+• If haemoglobin is less than 7 g/dL, delay until
+anaemia improves
+• Provide an interim method (e.g. condom)",179.001,248.599,353.117,310.480,glyph,verified

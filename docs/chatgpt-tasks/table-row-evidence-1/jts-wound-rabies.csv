@@ -1,0 +1,81 @@
+pdf_file,physical_page,table,row_id,row_label,column_header,cell_text,x_min_pt,y_min_pt,x_max_pt,y_max_pt,box_kind,status
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,21,Rabies Postexposure Immunization,p021-r01,,,Rabies Postexposure Immunization21,65.431,276.393,217.186,285.804,glyph,header
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,21,Rabies Postexposure Immunization,p021-r02,,Animal Type,Animal Type,64.839,291.9,110.976,299.604,glyph,header
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,21,Rabies Postexposure Immunization,p021-r02,,Evaluation & Disposition of Animal,Evaluation & Disposition of Animal,213.021,291.864,341.994,299.604,glyph,header
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,21,Rabies Postexposure Immunization,p021-r02,,Recommendations for Prophylaxis,Recommendations for Prophylaxis,361.521,291.864,489.017,299.604,glyph,header
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,21,Rabies Postexposure Immunization,p021-r03,"Dogs, cats, ferrets",Animal Type,"Dogs, cats, ferrets",65.496,306.264,130.122,314.013,glyph,verified
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,21,Rabies Postexposure Immunization,p021-r03,"Dogs, cats, ferrets",Evaluation & Disposition of Animal,"Healthy and available for 10-day
+observation",212.796,306.264,330.444,323.472,glyph,verified
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,21,Rabies Postexposure Immunization,p021-r03,"Dogs, cats, ferrets",Recommendations for Prophylaxis,"Do not start unless animal develops symptoms,
+then immediately begin HRIG + vaccine",361.044,306.3,533.065,324.993,glyph,verified
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,21,Rabies Postexposure Immunization,p021-r04,,Animal Type,,59.0,328.0,207.0,343.0,cell,blank
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,21,Rabies Postexposure Immunization,p021-r04,,Evaluation & Disposition of Animal,Rabid or suspected rabid,213.156,330.78,302.447,338.493,glyph,verified
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,21,Rabies Postexposure Immunization,p021-r04,,Recommendations for Prophylaxis,Immediate HRIG + vaccine,361.656,330.798,456.449,336.972,glyph,verified
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,21,Rabies Postexposure Immunization,p021-r05,,Animal Type,,59.0,343.0,207.0,358.5,cell,blank
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,21,Rabies Postexposure Immunization,p021-r05,,Evaluation & Disposition of Animal,Unknown (escaped),213.147,345.963,284.625,353.793,glyph,verified
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,21,Rabies Postexposure Immunization,p021-r05,,Recommendations for Prophylaxis,Consult public health officials,361.323,346.044,467.689,353.793,glyph,verified
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,21,Rabies Postexposure Immunization,p021-r06,"Skunks, raccoons, bats, foxes,
+coyotes, most carnivores",Animal Type,"Skunks, raccoons, bats, foxes,
+coyotes, most carnivores",65.055,361.344,172.333,380.073,glyph,verified
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,21,Rabies Postexposure Immunization,p021-r06,"Skunks, raccoons, bats, foxes,
+coyotes, most carnivores",Evaluation & Disposition of Animal,Regard as rabid,213.156,361.38,268.423,369.093,glyph,verified
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,21,Rabies Postexposure Immunization,p021-r06,"Skunks, raccoons, bats, foxes,
+coyotes, most carnivores",Recommendations for Prophylaxis,Immediate vaccination,361.656,361.398,443.633,367.572,glyph,verified
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,21,Rabies Postexposure Immunization,p021-r07,"Livestock, horses, rodents, rabbits;
+includes hares, squirrels, hamsters,
+guinea pigs, gerbils, chipmunks, rats,
+mice, woodchucks",Animal Type,"Livestock, horses, rodents, rabbits;
+includes hares, squirrels, hamsters,
+guinea pigs, gerbils, chipmunks, rats,
+mice, woodchucks",64.974,385.86,198.134,426.189,glyph,verified
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,21,Rabies Postexposure Immunization,p021-r07,"Livestock, horses, rodents, rabbits;
+includes hares, squirrels, hamsters,
+guinea pigs, gerbils, chipmunks, rats,
+mice, woodchucks",Evaluation & Disposition of Animal,Consider case-by-case,212.823,385.86,292.771,393.573,glyph,verified
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,21,Rabies Postexposure Immunization,p021-r07,"Livestock, horses, rodents, rabbits;
+includes hares, squirrels, hamsters,
+guinea pigs, gerbils, chipmunks, rats,
+mice, woodchucks",Recommendations for Prophylaxis,"Consult public health officials. Bites of squirrels,
+hamsters, guinea pigs, gerbils, chipmunks, rats,
+mice, other small rodents, rabbits, and hares
+almost never require postexposure immunization.",361.305,385.824,543.299,426.513,glyph,verified
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,21,Rabies Postexposure Immunization,p021-r08,If Not Previously Vaccinated,,If Not Previously Vaccinated,65.361,436.104,169.467,443.844,glyph,header
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,21,Rabies Postexposure Immunization,p021-r09,,Treatment,Treatment,64.794,454.572,104.091,460.35,glyph,header
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,21,Rabies Postexposure Immunization,p021-r09,,Regimen,Regimen,213.021,454.293,244.661,461.853,glyph,header
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,21,Rabies Postexposure Immunization,p021-r10,"If Not Previously Vaccinated
+Local wound cleaning
+biilbli",Treatment,"Local wound cleaning
+biilbli",65.582,468.566,151.788,477.154,glyph,ambiguous
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,21,Rabies Postexposure Immunization,p021-r10,"If Not Previously Vaccinated
+Local wound cleaning
+biilbli",Regimen,"All post-exposure treatment should begin with immediate, thorough
+20 ikbdihid0f illfiblhfll",212.57,468.566,489.831,477.154,glyph,ambiguous
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,21,Rabies Postexposure Immunization,p021-r11,"If Not Previously Vaccinated
+Human rabies immune globulin
+(HRIG)",Treatment,"Human rabies immune globulin
+(HRIG)",65.391,483.386,191.391,504.113,glyph,verified
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,21,Rabies Postexposure Immunization,p021-r11,"If Not Previously Vaccinated
+Human rabies immune globulin
+(HRIG)",Regimen,"20 units per kg body weight given once on day 0. If anatomically feasible, the full
+dose should be infiltrated around the wound(s), or the rest should be
+administered IM in the gluteal area. If the calculated dose of HIRG is insufficient to
+inject all the wounds, it should be diluted with normal saline to allow infiltration
+around additional wound areas. HRIG should not be administered in the same
+syringe or into the same anatomical site as vaccine, or more than 7 days after the
+initiation of vaccine. Because HRIG may partially suppress active production of
+antibody, no more than the recommended dose should be given.",212.801,483.346,546.748,577.5,glyph,verified
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,21,Rabies Postexposure Immunization,p021-r12,"If Not Previously Vaccinated
+Vaccine",Treatment,Vaccine,64.91,583.907,95.77,590.48,glyph,verified
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,21,Rabies Postexposure Immunization,p021-r12,"If Not Previously Vaccinated
+Vaccine",Regimen,"Human diploid cell vaccine (HDCV), rabies vaccine adsorbed (RVA), or purified
+chick embryo cell vaccine (PCECV) 1 mL IM (deltoid area), one each days 0, 3, 7,
+14.",212.841,583.396,533.764,614.855,glyph,verified
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,21,Rabies Postexposure Immunization,p021-r13,If Previously Vaccinated,,If Previously Vaccinated,65.361,622.404,153.501,630.144,glyph,header
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,21,Rabies Postexposure Immunization,p021-r14,"If Previously Vaccinated
+HRIG",Treatment,HRIG,65.582,637.917,84.564,644.42,glyph,verified
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,21,Rabies Postexposure Immunization,p021-r14,"If Previously Vaccinated
+HRIG",Regimen,Do not give,213.242,637.847,258.251,646.114,glyph,verified
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,21,Rabies Postexposure Immunization,p021-r15,"If Previously Vaccinated
+Vaccine",Treatment,Vaccine,64.91,652.727,95.77,659.3,glyph,verified
+JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf,21,Rabies Postexposure Immunization,p021-r15,"If Previously Vaccinated
+Vaccine",Regimen,"HDCV or PCECV 1mL IM (deltoid area), one each on days 0 and 3.",213.242,652.276,475.047,660.994,glyph,verified

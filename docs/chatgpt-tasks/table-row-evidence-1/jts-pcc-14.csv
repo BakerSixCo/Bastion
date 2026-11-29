@@ -1,0 +1,51 @@
+pdf_file,physical_page,table,row_id,row_label,column_header,cell_text,x_min_pt,y_min_pt,x_max_pt,y_max_pt,box_kind,status
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,40,Table 14. Sepsis Treatments/Interventions,p040-r01,,,Intervention Paradigm,85.407,117.795,368.741,127.234,glyph,header
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,40,Table 14. Sepsis Treatments/Interventions,p040-r02,"Antimicrobial
+Therapy",,"Antimicrobial
+Therapy",84.35,148.627,139.844,169.274,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,40,Table 14. Sepsis Treatments/Interventions,p040-r02,"Antimicrobial
+Therapy",,"▪ Minimum - Moxifloxacin 400 mg PO daily
+▪ Better - Ertapenem 1 gram IV/IO every 24 hours OR ceftriaxone 2 grams IV/IO every 24 hrs
+▪ Best - ceftriaxone 2 grams IV/IO every 24 hrs., PLUS vancomycin 15 mg/kg IV/IO every 12
+hours, PLUS metronidazole 500 mg IV/PO/IO every 8 hours",159.229,135.749,538.702,180.928,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,40,Table 14. Sepsis Treatments/Interventions,p040-r03,"Antiparasitic
+Regimens",,"Antiparasitic
+Regimens",86.15,196.197,138.295,216.804,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,40,Table 14. Sepsis Treatments/Interventions,p040-r03,"Antiparasitic
+Regimens",,"▪ Minimum - Atovaquone/progauanil (Malarone) 4x3 regimen - 4 tablets PO daily for 3 days
+▪ Better/Best - Artemether/lumefantrine (Coartem) 4 tablets PO initially, then 4 tablets
+after 8 hours, then 4 tablets PO twice daily for 2 more days (24 tablets total)",159.216,189.892,537.002,223.168,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,40,Table 14. Sepsis Treatments/Interventions,p040-r04,"Antifungal
+Regimens",,"Antifungal
+Regimens",91.07,232.707,133.723,253.524,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,40,Table 14. Sepsis Treatments/Interventions,p040-r04,"Antifungal
+Regimens",,▪ Minimum/Better/Best - Fluconazole 400 mg PO/IV daily,159.236,238.414,400.232,247.408,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,40,Table 14. Sepsis Treatments/Interventions,p040-r05,"Fluid
+Resuscitation",,"Fluid
+Resuscitation",85.409,309.187,139.758,328.3,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,40,Table 14. Sepsis Treatments/Interventions,p040-r05,"Fluid
+Resuscitation",,"▪ Minimum - In the absence of IV/IO capability, have the patient drink water
+▪ If available, include electrolyte oral rehydration solution, especially for patients who
+cannot consume food
+▪ Better - IV/IO crystalloids:
+▪ Initial rapid infusion of 30 ml/kg should be given upon identification of sepsis
+▪ LR or NS to maintain SBP > 90mmHg or MAP ≥ 65 mmHg
+▪ If plasma is being given that volume can count toward the 30 ml/kg goal
+▪ Best - The same fluid resuscitation strategy as above with the addition of a urinary
+catheter for more precise measuring of UOP",159.212,263.212,512.186,371.855,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,40,Table 14. Sepsis Treatments/Interventions,p040-r06,Vasopressors,,Vasopressors,85.19,420.875,139.87,428.953,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,40,Table 14. Sepsis Treatments/Interventions,p040-r06,Vasopressors,,"▪ After fluid resuscitation, if there is no observed positive change in SBP, MAP, UOP and/or
+mental status, vasopressor medications should be given
+▪ All use of pressers should be administered by role-based approved protocols or
+teleconsultation approval
+▪ First-line - norepinephrine infusion
+▪ Second-line - epinephrine infusion
+▪ Refer to Drip table below for preparation, starting dose, and drip rates",159.212,383.326,532.49,465.566,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,40,Table 14. Sepsis Treatments/Interventions,p040-r07,"Additional
+Medications",,"Additional
+Medications",87.564,488.347,137.941,507.341,glyph,verified
+JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf,40,Table 14. Sepsis Treatments/Interventions,p040-r07,"Additional
+Medications",,"▪ Consider hydrocortisone or dexamethasone administration for possible adrenal
+insufficiency if there is a poor response to vasopressor initiation/titration
+▪ Administer antipyretics (acetaminophen, if available. Non-steroidal anti-inflammatory
+drugs [NSAIDs] should be avoided as they may impair renal function)",159.236,473.666,537.379,518.964,glyph,verified

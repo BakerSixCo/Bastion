@@ -1,0 +1,166 @@
+pdf_file,physical_page,table,row_id,row_label,column_header,cell_text,x_min_pt,y_min_pt,x_max_pt,y_max_pt,box_kind,status
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,header-p20,,"Dose
+(Gy)","Dose
+(Gy)",197.640,365.940,222.480,402.480,cell,header
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,header-p20,,% emesis,% emesis,222.480,365.940,254.160,402.480,cell,header
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,header-p20,,"Median
+onset of
+emesis
+(h)","Median
+onset of
+emesis
+(h)",254.160,365.940,285.120,402.480,cell,header
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,header-p20,,"Absolute lym-
+phocyte count;
+% of normal
+in first 24 h","Absolute lym-
+phocyte count;
+% of normal
+in first 24 h",285.120,365.940,329.760,402.480,cell,header
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,header-p20,,"Relative
+increase in
+serum amy-
+lase, day 1","Relative
+increase in
+serum amy-
+lase, day 1",329.760,365.940,370.440,402.480,cell,header
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,header-p20,,"Number of
+dicentrics
+per 50
+metaphases","Number of
+dicentrics
+per 50
+metaphases",370.440,365.940,409.860,402.480,cell,header
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,r01,0,"Dose
+(Gy)",0,197.640,402.480,222.480,411.840,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,r01,0,% emesis,-,222.480,402.480,254.160,411.840,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,r01,0,"Median
+onset of
+emesis
+(h)",-,254.160,402.480,285.120,411.840,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,r01,0,"Absolute lym-
+phocyte count;
+% of normal
+in first 24 h",100,285.120,402.480,329.760,411.840,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,r01,0,"Relative
+increase in
+serum amy-
+lase, day 1",1,329.760,402.480,370.440,411.840,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,r01,0,"Number of
+dicentrics
+per 50
+metaphases",0.05–0.1,370.440,402.480,409.860,411.840,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,r02,1,"Dose
+(Gy)",1,197.640,411.840,222.480,421.200,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,r02,1,% emesis,19,222.480,411.840,254.160,421.200,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,r02,1,"Median
+onset of
+emesis
+(h)",-,254.160,411.840,285.120,421.200,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,r02,1,"Absolute lym-
+phocyte count;
+% of normal
+in first 24 h",88,285.120,411.840,329.760,421.200,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,r02,1,"Relative
+increase in
+serum amy-
+lase, day 1",2,329.760,411.840,370.440,421.200,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,r02,1,"Number of
+dicentrics
+per 50
+metaphases",4,370.440,411.840,409.860,421.200,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,r03,2,"Dose
+(Gy)",2,197.640,421.200,222.480,430.560,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,r03,2,% emesis,35,222.480,421.200,254.160,430.560,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,r03,2,"Median
+onset of
+emesis
+(h)",4.6,254.160,421.200,285.120,430.560,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,r03,2,"Absolute lym-
+phocyte count;
+% of normal
+in first 24 h",78,285.120,421.200,329.760,430.560,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,r03,2,"Relative
+increase in
+serum amy-
+lase, day 1",4,329.760,421.200,370.440,430.560,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,r03,2,"Number of
+dicentrics
+per 50
+metaphases",12,370.440,421.200,409.860,430.560,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,r04,3,"Dose
+(Gy)",3,197.640,430.560,222.480,440.280,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,r04,3,% emesis,54,222.480,430.560,254.160,440.280,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,r04,3,"Median
+onset of
+emesis
+(h)",2.6,254.160,430.560,285.120,440.280,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,r04,3,"Absolute lym-
+phocyte count;
+% of normal
+in first 24 h",69,285.120,430.560,329.760,440.280,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,r04,3,"Relative
+increase in
+serum amy-
+lase, day 1",6,329.760,430.560,370.440,440.280,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,r04,3,"Number of
+dicentrics
+per 50
+metaphases",22,370.440,430.560,409.860,440.280,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,r05,4,"Dose
+(Gy)",4,197.640,440.280,222.480,449.640,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,r05,4,% emesis,72,222.480,440.280,254.160,449.640,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,r05,4,"Median
+onset of
+emesis
+(h)",1.7,254.160,440.280,285.120,449.640,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,r05,4,"Absolute lym-
+phocyte count;
+% of normal
+in first 24 h",60,285.120,440.280,329.760,449.640,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,r05,4,"Relative
+increase in
+serum amy-
+lase, day 1",10,329.760,440.280,370.440,449.640,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,r05,4,"Number of
+dicentrics
+per 50
+metaphases",35,370.440,440.280,409.860,449.640,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,r06,5,"Dose
+(Gy)",5,197.640,449.640,222.480,459.000,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,r06,5,% emesis,86,222.480,449.640,254.160,459.000,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,r06,5,"Median
+onset of
+emesis
+(h)",1.3,254.160,449.640,285.120,459.000,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,r06,5,"Absolute lym-
+phocyte count;
+% of normal
+in first 24 h",53,285.120,449.640,329.760,459.000,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,r06,5,"Relative
+increase in
+serum amy-
+lase, day 1",13,329.760,449.640,370.440,459.000,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,r06,5,"Number of
+dicentrics
+per 50
+metaphases",51,370.440,449.640,409.860,459.000,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,r07,> 6,"Dose
+(Gy)",> 6,197.640,459.000,222.480,468.540,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,r07,> 6,% emesis,90–100,222.480,459.000,254.160,468.540,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,r07,> 6,"Median
+onset of
+emesis
+(h)",1.0,254.160,459.000,285.120,468.540,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,r07,> 6,"Absolute lym-
+phocyte count;
+% of normal
+in first 24 h",< 47,285.120,459.000,329.760,468.540,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,r07,> 6,"Relative
+increase in
+serum amy-
+lase, day 1",> 15,329.760,459.000,370.440,468.540,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,20,Table 3. Multiple Parameter Biodosimetry.,r07,> 6,"Number of
+dicentrics
+per 50
+metaphases",-,370.440,459.000,409.860,468.540,cell,verified

@@ -1,0 +1,116 @@
+pdf_file,physical_page,table,row_id,row_label,column_header,cell_text,x_min_pt,y_min_pt,x_max_pt,y_max_pt,box_kind,status
+FEMA-Nuclear-Detonation-First-72-Hours-2023.pdf,96,Table 11. EAST Tool to Assess Radiation Exposure after Nuclear Detonation,p096-r01,,"ARS Severity
+Prediction","ARS Severity
+Prediction",102.513,266.966,160.8,287.03,glyph,header
+FEMA-Nuclear-Detonation-First-72-Hours-2023.pdf,96,Table 11. EAST Tool to Assess Radiation Exposure after Nuclear Detonation,p096-r01,,"Severe ARS
+(>600 rad)","Severe ARS
+(>600 rad)",221.793,264.566,273.466,290.913,glyph,header
+FEMA-Nuclear-Detonation-First-72-Hours-2023.pdf,96,Table 11. EAST Tool to Assess Radiation Exposure after Nuclear Detonation,p096-r01,,Moderate ARS,Moderate ARS,333.086,273.206,398.393,280.79,glyph,header
+FEMA-Nuclear-Detonation-First-72-Hours-2023.pdf,96,Table 11. EAST Tool to Assess Radiation Exposure after Nuclear Detonation,p096-r01,,"Mild ARS
+(<200 rad)","Mild ARS
+(<200 rad)",458.273,264.566,506.658,290.913,glyph,header
+FEMA-Nuclear-Detonation-First-72-Hours-2023.pdf,96,Table 11. EAST Tool to Assess Radiation Exposure after Nuclear Detonation,p096-r02,"Absolute Lymphocyte
+Count (if available)","ARS Severity
+Prediction","Absolute Lymphocyte
+Count (if available)",79.469,307.152,172.83,328.824,glyph,verified
+FEMA-Nuclear-Detonation-First-72-Hours-2023.pdf,96,Table 11. EAST Tool to Assess Radiation Exposure after Nuclear Detonation,p096-r02,"Absolute Lymphocyte
+Count (if available)","Severe ARS
+(>600 rad)","< 0.7 at 24 h
+< 0.4 at 48 h",197.045,304.591,255.413,329.52,glyph,verified
+FEMA-Nuclear-Detonation-First-72-Hours-2023.pdf,96,Table 11. EAST Tool to Assess Radiation Exposure after Nuclear Detonation,p096-r02,"Absolute Lymphocyte
+Count (if available)",Moderate ARS,"0.7 – 1.1 at 24 h
+0.4 – 0.9 at 48 h",313.495,304.591,390.156,329.52,glyph,verified
+FEMA-Nuclear-Detonation-First-72-Hours-2023.pdf,96,Table 11. EAST Tool to Assess Radiation Exposure after Nuclear Detonation,p096-r02,"Absolute Lymphocyte
+Count (if available)","Mild ARS
+(<200 rad)",">1.1 at 24 h
+>0.9 at 48 h",430.982,304.591,486.381,329.52,glyph,verified
+FEMA-Nuclear-Detonation-First-72-Hours-2023.pdf,96,Table 11. EAST Tool to Assess Radiation Exposure after Nuclear Detonation,p096-r03,Vomiting time to onset,"ARS Severity
+Prediction",Vomiting time to onset,79.473,353.476,181.41,362.882,glyph,verified
+FEMA-Nuclear-Detonation-First-72-Hours-2023.pdf,96,Table 11. EAST Tool to Assess Radiation Exposure after Nuclear Detonation,p096-r03,Vomiting time to onset,"Severe ARS
+(>600 rad)","Rapid (within 1 h)
+after exposure",196.696,347.095,273.751,368.91,glyph,verified
+FEMA-Nuclear-Detonation-First-72-Hours-2023.pdf,96,Table 11. EAST Tool to Assess Radiation Exposure after Nuclear Detonation,p096-r03,Vomiting time to onset,Moderate ARS,"Intermediate
+(1-4 h)",313.786,344.832,368.935,371.063,glyph,verified
+FEMA-Nuclear-Detonation-First-72-Hours-2023.pdf,96,Table 11. EAST Tool to Assess Radiation Exposure after Nuclear Detonation,p096-r03,Vomiting time to onset,"Mild ARS
+(<200 rad)",Delayed > 4 h,430.996,353.322,492.423,362.783,glyph,verified
+FEMA-Nuclear-Detonation-First-72-Hours-2023.pdf,96,Table 11. EAST Tool to Assess Radiation Exposure after Nuclear Detonation,p096-r04,Vomiting per day,"ARS Severity
+Prediction",Vomiting per day,79.473,393.436,154.696,402.842,glyph,verified
+FEMA-Nuclear-Detonation-First-72-Hours-2023.pdf,96,Table 11. EAST Tool to Assess Radiation Exposure after Nuclear Detonation,p096-r04,Vomiting per day,"Severe ARS
+(>600 rad)","> 6x or worsening with
+time",196.332,387.055,296.844,407.17,glyph,verified
+FEMA-Nuclear-Detonation-First-72-Hours-2023.pdf,96,Table 11. EAST Tool to Assess Radiation Exposure after Nuclear Detonation,p096-r04,Vomiting per day,Moderate ARS,"Moderate
+(3-6x)",313.775,384.913,355.481,411.144,glyph,verified
+FEMA-Nuclear-Detonation-First-72-Hours-2023.pdf,96,Table 11. EAST Tool to Assess Radiation Exposure after Nuclear Detonation,p096-r04,Vomiting per day,"Mild ARS
+(<200 rad)",1-2 or resolved,431.096,393.293,497.586,400.932,glyph,verified
+FEMA-Nuclear-Detonation-First-72-Hours-2023.pdf,96,Table 11. EAST Tool to Assess Radiation Exposure after Nuclear Detonation,p096-r05,"IMAAC 12-24 h
+estimated dose map","ARS Severity
+Prediction","IMAAC 12-24 h
+estimated dose map",79.848,439.602,171.667,461.428,glyph,verified
+FEMA-Nuclear-Detonation-First-72-Hours-2023.pdf,96,Table 11. EAST Tool to Assess Radiation Exposure after Nuclear Detonation,p096-r05,"IMAAC 12-24 h
+estimated dose map","Severe ARS
+(>600 rad)",">600 rad
+(modify to 200-600
+rad if good shelter for
+24 h)",196.751,424.731,291.28,476.188,glyph,verified
+FEMA-Nuclear-Detonation-First-72-Hours-2023.pdf,96,Table 11. EAST Tool to Assess Radiation Exposure after Nuclear Detonation,p096-r05,"IMAAC 12-24 h
+estimated dose map",Moderate ARS,"200-600 rad
+(modify to < 200 rad if
+good shelter for 24h)",313.356,430.973,412.02,470.275,glyph,verified
+FEMA-Nuclear-Detonation-First-72-Hours-2023.pdf,96,Table 11. EAST Tool to Assess Radiation Exposure after Nuclear Detonation,p096-r05,"IMAAC 12-24 h
+estimated dose map","Mild ARS
+(<200 rad)",< 200 rad,430.82,445.853,475.016,453.492,glyph,verified
+FEMA-Nuclear-Detonation-First-72-Hours-2023.pdf,96,Table 11. EAST Tool to Assess Radiation Exposure after Nuclear Detonation,p096-r06,"Location in damage or
+fallout zone 12-24 h
+(non-IMAAC map)","ARS Severity
+Prediction","Location in damage or
+fallout zone 12-24 h
+(non-IMAAC map)",79.606,496.036,178.733,530.183,glyph,verified
+FEMA-Nuclear-Detonation-First-72-Hours-2023.pdf,96,Table 11. EAST Tool to Assess Radiation Exposure after Nuclear Detonation,p096-r06,"Location in damage or
+fallout zone 12-24 h
+(non-IMAAC map)","Severe ARS
+(>600 rad)","In damage or fallout
+zone with minimal /
+no sheltering",196.564,495.893,290.117,530.393,glyph,verified
+FEMA-Nuclear-Detonation-First-72-Hours-2023.pdf,96,Table 11. EAST Tool to Assess Radiation Exposure after Nuclear Detonation,p096-r06,"Location in damage or
+fallout zone 12-24 h
+(non-IMAAC map)",Moderate ARS,"In damage or fallout
+zone with good
+sheltering (e.g.,
+concrete)",313.202,489.644,402.435,536.299,glyph,verified
+FEMA-Nuclear-Detonation-First-72-Hours-2023.pdf,96,Table 11. EAST Tool to Assess Radiation Exposure after Nuclear Detonation,p096-r06,"Location in damage or
+fallout zone 12-24 h
+(non-IMAAC map)","Mild ARS
+(<200 rad)","Not in damage or
+fallout zone",430.113,502.396,507.645,522.368,glyph,verified
+FEMA-Nuclear-Detonation-First-72-Hours-2023.pdf,96,Table 11. EAST Tool to Assess Radiation Exposure after Nuclear Detonation,p096-r07,Diarrhea (per day),"ARS Severity
+Prediction",Diarrhea (per day),80.356,549.916,160.58,559.223,glyph,verified
+FEMA-Nuclear-Detonation-First-72-Hours-2023.pdf,96,Table 11. EAST Tool to Assess Radiation Exposure after Nuclear Detonation,p096-r07,Diarrhea (per day),"Severe ARS
+(>600 rad)",Severe (> 6x),196.442,549.773,255.751,559.113,glyph,verified
+FEMA-Nuclear-Detonation-First-72-Hours-2023.pdf,96,Table 11. EAST Tool to Assess Radiation Exposure after Nuclear Detonation,p096-r07,Diarrhea (per day),Moderate ARS,Mild / moderate (< 6x),314.128,549.773,414.65,559.113,glyph,verified
+FEMA-Nuclear-Detonation-First-72-Hours-2023.pdf,96,Table 11. EAST Tool to Assess Radiation Exposure after Nuclear Detonation,p096-r07,Diarrhea (per day),"Mild ARS
+(<200 rad)",None,431.141,549.916,453.909,557.412,glyph,verified
+FEMA-Nuclear-Detonation-First-72-Hours-2023.pdf,96,Table 11. EAST Tool to Assess Radiation Exposure after Nuclear Detonation,p096-r08,Headache,"ARS Severity
+Prediction",Headache,80.356,578.956,125.572,586.452,glyph,verified
+FEMA-Nuclear-Detonation-First-72-Hours-2023.pdf,96,Table 11. EAST Tool to Assess Radiation Exposure after Nuclear Detonation,p096-r08,Headache,"Severe ARS
+(>600 rad)","Severe, interferes with
+activities",196.431,572.575,294.562,592.69,glyph,verified
+FEMA-Nuclear-Detonation-First-72-Hours-2023.pdf,96,Table 11. EAST Tool to Assess Radiation Exposure after Nuclear Detonation,p096-r08,Headache,Moderate ARS,Mild/moderate,313.996,578.956,381.286,588.153,glyph,verified
+FEMA-Nuclear-Detonation-First-72-Hours-2023.pdf,96,Table 11. EAST Tool to Assess Radiation Exposure after Nuclear Detonation,p096-r08,Headache,"Mild ARS
+(<200 rad)",None/minimal,430.996,578.956,495.14,588.153,glyph,verified
+FEMA-Nuclear-Detonation-First-72-Hours-2023.pdf,96,Table 11. EAST Tool to Assess Radiation Exposure after Nuclear Detonation,p096-r09,Fever (unexplained),"ARS Severity
+Prediction",Fever (unexplained),80.356,614.236,168.514,623.433,glyph,verified
+FEMA-Nuclear-Detonation-First-72-Hours-2023.pdf,96,Table 11. EAST Tool to Assess Radiation Exposure after Nuclear Detonation,p096-r09,Fever (unexplained),"Severe ARS
+(>600 rad)",High/sustained,197.236,614.236,265.747,623.642,glyph,verified
+FEMA-Nuclear-Detonation-First-72-Hours-2023.pdf,96,Table 11. EAST Tool to Assess Radiation Exposure after Nuclear Detonation,p096-r09,Fever (unexplained),Moderate ARS,"Low (<101 F) or
+resolved",313.94,607.734,383.447,627.849,glyph,verified
+FEMA-Nuclear-Detonation-First-72-Hours-2023.pdf,96,Table 11. EAST Tool to Assess Radiation Exposure after Nuclear Detonation,p096-r09,Fever (unexplained),"Mild ARS
+(<200 rad)",None,430.996,614.236,453.764,621.732,glyph,verified
+FEMA-Nuclear-Detonation-First-72-Hours-2023.pdf,96,Table 11. EAST Tool to Assess Radiation Exposure after Nuclear Detonation,p096-r10,Skin burns (beta),"ARS Severity
+Prediction",Skin burns (beta),79.55,651.533,156.865,660.873,glyph,verified
+FEMA-Nuclear-Detonation-First-72-Hours-2023.pdf,96,Table 11. EAST Tool to Assess Radiation Exposure after Nuclear Detonation,p096-r10,Skin burns (beta),"Severe ARS
+(>600 rad)","Burns/blisters
+> 3% of body",197.248,643.032,260.872,669.616,glyph,verified
+FEMA-Nuclear-Detonation-First-72-Hours-2023.pdf,96,Table 11. EAST Tool to Assess Radiation Exposure after Nuclear Detonation,p096-r10,Skin burns (beta),Moderate ARS,"Burns/blisters
+< 3% of body",313.83,643.032,377.632,669.616,glyph,verified
+FEMA-Nuclear-Detonation-First-72-Hours-2023.pdf,96,Table 11. EAST Tool to Assess Radiation Exposure after Nuclear Detonation,p096-r10,Skin burns (beta),"Mild ARS
+(<200 rad)",None,430.996,651.676,453.764,659.172,glyph,verified

@@ -1,0 +1,45 @@
+pdf_file,physical_page,table,row_id,row_label,column_header,cell_text,x_min_pt,y_min_pt,x_max_pt,y_max_pt,box_kind,status
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,16,Appendix A. Recommendations to Prevent Infections Linked to Combat-Related Injuries,p016-r01,,,Recommendations to Prevent Infections Linked to Combat-Related Injuries,237.282,184.089,578.025,193.594,glyph,header
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,16,Appendix A. Recommendations to Prevent Infections Linked to Combat-Related Injuries,p016-r02,,"Common Surgical
+Diagnoses","Common Surgical
+Diagnoses",89.799,202.742,166.708,225.754,glyph,header
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,16,Appendix A. Recommendations to Prevent Infections Linked to Combat-Related Injuries,p016-r02,,Care Category Recommendations,Care Category Recommendations,191.679,200.964,543.395,210.514,glyph,header
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,16,Appendix A. Recommendations to Prevent Infections Linked to Combat-Related Injuries,p016-r03,Role 1 (Prehospital),"Common Surgical
+Diagnoses",Role 1 (Prehospital),78.762,231.847,167.262,241.463,glyph,verified
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,16,Appendix A. Recommendations to Prevent Infections Linked to Combat-Related Injuries,p016-r03,Role 1 (Prehospital),Care Category Recommendations,"Initial care
+in the field
+▪ Perform early wound cleaning.
+▪ Hand hygiene is essential even at this level of care and should not be underestimated.
+▪ Bandage wounds with sterile dressings (avoid pressure over eye wounds).
+▪ Stabilize fractures.
+▪ Transfer to surgical support as soon as feasible.",190.918,231.858,666.419,295.234,glyph,verified
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,16,Appendix A. Recommendations to Prevent Infections Linked to Combat-Related Injuries,p016-r04,Role 1 (Prehospital),Care Category Recommendations,"Post-injury
+antimicrobials
+▪ Provide single dose point of injury antimicrobials (Appendix B). If evacuation is delayed or expected
+to be delayed, provide 24 hours of appropriate antimicrobial coverage.",190.697,299.439,725.936,322.594,glyph,verified
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,16,Appendix A. Recommendations to Prevent Infections Linked to Combat-Related Injuries,p016-r05,"Role 1 and
+Presurgical Care","Common Surgical
+Diagnoses","Role 1 and
+Presurgical Care",78.762,327.053,151.035,349.954,glyph,verified
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,16,Appendix A. Recommendations to Prevent Infections Linked to Combat-Related Injuries,p016-r05,"Role 1 and
+Presurgical Care",Care Category Recommendations,"Post-injury
+antimicrobials
+▪ Provide PO/oral or intravenous antimicrobials (Appendix B) within 3 hours of injury, as indicated by
+injury pattern/patient condition for open wounds.
+▪ Provide tetanus toxoid and immune globulin as appropriate. (See Appendix C.)
+▪ Gram-negative coverage with aminoglycoside or fluoroquinolone are not indicated.
+▪ Antibiotics used should be expected to prevent clostridial gangrene or streptococcal infection.
+▪ Re-dose antimicrobials if large volume blood product resuscitation (>1500cc blood loss).
+▪ Use only topical antimicrobials for burns.
+▪ Irrigate wounds with 3-6 liters of water to remove gross contamination.
+▪ Hibiclens/CHG, dilute betadine, or Dakin's solution should be used for irrigation and scrubbing
+of wounds.",190.697,326.512,726.123,455.488,glyph,verified
+JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf,16,Appendix A. Recommendations to Prevent Infections Linked to Combat-Related Injuries,p016-r06,"Role 1 and
+Presurgical Care",Care Category Recommendations,"Debridement
+and irrigation
+▪ Irrigate minor wounds to remove gross contamination with normal saline, sterile, or potable water
+without additives.
+▪ Debridement and irrigation of large wounds should be done at a surgical facility (Role 2b or 3).
+▪ Do not attempt to remove retained deep soft tissue fragments meeting criteria listed above.
+▪ Provide a maximum of 24 hours of appropriate antibiotics prior to the procedure (see below).
+▪ Refer to the CPG-31, War Wounds: Debridement and Irrigation.",190.697,461.702,723.874,538.474,glyph,verified

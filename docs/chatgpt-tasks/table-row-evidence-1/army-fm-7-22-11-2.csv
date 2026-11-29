@@ -1,0 +1,16 @@
+pdf_file,physical_page,table,row_id,row_label,column_header,cell_text,x_min_pt,y_min_pt,x_max_pt,y_max_pt,box_kind,status
+Army-FM-7-22-Holistic-Health-and-Fitness-2020.pdf,125,Table 11-2. Caffeine dose for optimal alertness,p125-r01,,Type of sleep challenge,Type of sleep challenge,105.98,367.538,205.43,375.971,glyph,header
+Army-FM-7-22-Holistic-Health-and-Fitness-2020.pdf,125,Table 11-2. Caffeine dose for optimal alertness,p125-r01,,Dose,Dose,271.277,367.646,292.202,374.189,glyph,header
+Army-FM-7-22-Holistic-Health-and-Fitness-2020.pdf,125,Table 11-2. Caffeine dose for optimal alertness,p125-r02,Sustained operations,Type of sleep challenge,Sustained operations,105.224,381.938,194.918,390.254,glyph,verified
+Army-FM-7-22-Holistic-Health-and-Fitness-2020.pdf,125,Table 11-2. Caffeine dose for optimal alertness,p125-r02,Sustained operations,Dose,"• 200 mg at midnight
+• 200 mg again at 0400 and 0800 if needed
+• Use during daytime (1200 and 1600) only if needed",282.158,381.539,494.185,417.731,glyph,verified
+Army-FM-7-22-Holistic-Health-and-Fitness-2020.pdf,125,Table 11-2. Caffeine dose for optimal alertness,p125-r03,Night operations with daytime sleep,Type of sleep challenge,Night operations with daytime sleep,105.566,426.946,256.124,435.271,glyph,verified
+Army-FM-7-22-Holistic-Health-and-Fitness-2020.pdf,125,Table 11-2. Caffeine dose for optimal alertness,p125-r03,Night operations with daytime sleep,Dose,"• 200 mg at start of night shift
+• 200 mg again 4 hours later
+• Late dose: at least 6 hours prior to start of daytime sleep",282.158,426.358,514.987,462.511,glyph,verified
+Army-FM-7-22-Holistic-Health-and-Fitness-2020.pdf,125,Table 11-2. Caffeine dose for optimal alertness,p125-r04,Restricted sleep (6 hours of sleep),Type of sleep challenge,Restricted sleep (6 hours of sleep),105.557,471.478,249.071,479.911,glyph,verified
+Army-FM-7-22-Holistic-Health-and-Fitness-2020.pdf,125,Table 11-2. Caffeine dose for optimal alertness,p125-r04,Restricted sleep (6 hours of sleep),Dose,"• 200 mg upon awakening
+• 200 mg again 4 hours later
+• Last dose: at least 6 hours prior to sleep period",282.158,471.199,477.952,507.172,glyph,verified
+Army-FM-7-22-Holistic-Health-and-Fitness-2020.pdf,125,Table 11-2. Caffeine dose for optimal alertness,p125-r05,,,mg milligram,105.431,513.313,189.077,520.75,glyph,verified
