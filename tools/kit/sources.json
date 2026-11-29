@@ -2273,6 +2273,200 @@
         "source-url-unrecorded",
         "licence-unconfirmed"
       ]
+    },
+    {
+      "id": "epa-private-well-testing",
+      "file": "reference/EPA-Private-Well-Testing-2026.md",
+      "title": "Protect Your Home\u2019s Water",
+      "publisher": "U.S. Environmental Protection Agency",
+      "edition": "2026-02-26",
+      "sha256": "793394c327f897bde214d4ff884bf40f8ca64bc9d7d4b85fcc6455564a40cfd7",
+      "origin": "derived",
+      "url": "https://www.epa.gov/privatewells/protect-your-homes-water",
+      "licence": "EPA terms permit noncommercial, scientific and educational distribution for agency material without a separate restriction",
+      "tier": "reference",
+      "flags": [],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://www.epa.gov/privatewells/protect-your-homes-water SHA-256 e46ae1375b363a515151c7891a7851d5ef155b690e0380829aade3cb2b0ec5cc",
+        "HTML content ID main"
+      ]
+    },
+    {
+      "id": "fda-seafood-safety",
+      "file": "reference/FDA-Selecting-Serving-Seafood.md",
+      "title": "Selecting and Serving Fresh and Frozen Seafood Safely",
+      "publisher": "U.S. Food and Drug Administration",
+      "edition": "2024-03-05",
+      "sha256": "9c376db432c188f1589e16abfb4a15ff8cbf124bdce6553110ca695239ffd86a",
+      "origin": "derived",
+      "url": "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-fresh-and-frozen-seafood-safely",
+      "licence": "U.S. public-domain agency text per FDA website policy",
+      "tier": "reference",
+      "flags": [],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-fresh-and-frozen-seafood-safely SHA-256 c0bd72a1789e68b8a06a91c6c654c2c6464998fd52dc7bd2de4ca36311b7dd94",
+        "HTML content ID main-content"
+      ]
+    },
+    {
+      "id": "nhs-avulsed-tooth",
+      "file": "reference/NHS-Knocked-Out-Tooth-2025.md",
+      "title": "Knocked-out tooth",
+      "publisher": "NHS",
+      "edition": "2025-02-06",
+      "sha256": "ea61c53b56f00a77112929ccefcf9ccb4848163cc69c230c3c781678a555c8e3",
+      "origin": "derived",
+      "url": "https://www.nhs.uk/conditions/knocked-out-tooth/",
+      "licence": "Crown copyright, Open Government Licence v3.0, NHS terms for dated snapshots",
+      "tier": "reference",
+      "flags": [],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://www.nhs.uk/conditions/knocked-out-tooth/ SHA-256 d896a3d8fe1edd78d98b51aeac094035b41358bb8553d58d83c078bc747e6c87",
+        "HTML content ID maincontent"
+      ]
+    },
+    {
+      "id": "usda-imps-beef-100",
+      "file": "reference/USDA-AMS-IMPS-100-Fresh-Beef.pdf",
+      "title": "Institutional Meat Purchase Specifications \u2014 Fresh Beef, Series 100",
+      "publisher": "USDA Agricultural Marketing Service",
+      "edition": "2014-11",
+      "sha256": "fe7413bd8e30a3bf58a2d887ca22e4803e723b986f1f0c8c1bae4ae59dbbd569",
+      "origin": "url",
+      "url": "https://www.ams.usda.gov/sites/default/files/media/IMPS_100_Fresh_Beef%5B1%5D.pdf",
+      "licence": "U.S. public-domain federal specification; no separate work notice",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "usda-imps-lamb-200",
+      "file": "reference/USDA-AMS-IMPS-200-Fresh-Lamb-and-Mutton.pdf",
+      "title": "Institutional Meat Purchase Specifications \u2014 Fresh Lamb, Series 200",
+      "publisher": "USDA Agricultural Marketing Service",
+      "edition": "2014-11",
+      "sha256": "456e323a05a85fe33927e21485e4530d0a5965166db5fcd1618302f1680730eb",
+      "origin": "url",
+      "url": "https://www.ams.usda.gov/sites/default/files/media/IMPS_200_Fresh_Lamb_and_Mutton%5B1%5D.pdf",
+      "licence": "U.S. public-domain federal specification; no separate work notice",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "usda-imps-pork-400",
+      "file": "reference/USDA-AMS-IMPS-400-Fresh-Pork.pdf",
+      "title": "Institutional Meat Purchase Specifications \u2014 Fresh Pork, Series 400",
+      "publisher": "USDA Agricultural Marketing Service",
+      "edition": "2014-11",
+      "sha256": "be6a926b6f6507bf7d9bc4d2dea0b96537e641dfdf42071eeb9b8abd0fc0fdcf",
+      "origin": "url",
+      "url": "https://www.ams.usda.gov/sites/default/files/media/IMPS_400_Fresh_Pork%5B1%5D.pdf",
+      "licence": "U.S. public-domain federal specification; no separate work notice",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "fsis-beef-stec",
+      "file": "reference/USDA-FSIS-Guideline-STEC-Beef-Slaughter-2021.pdf",
+      "title": "Industry Guideline for Minimizing the Risk of Shiga Toxin-Producing Escherichia coli (STEC) in Beef (including Veal) Slaughter Operations",
+      "publisher": "USDA Food Safety and Inspection Service",
+      "edition": "2021-07",
+      "sha256": "9249921b1093866f2cd2d18538ad440e88c4e990aa6d1d12d6928fc6a110d16c",
+      "origin": "url",
+      "url": "https://www.ncagr.gov/meat-poultry-inspection/IndustryGuidelineSTECBeefSlaughterOperations2021/download?attachment=",
+      "licence": "U.S. public-domain federal guidance; no separate work notice",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "fsis-rte-establishment",
+      "file": "reference/USDA-FSIS-RTE-Fermented-Salt-Cured-Dried-Guideline-2023.pdf",
+      "title": "Ready-to-Eat Fermented, Salt-Cured, and Dried Products Guideline",
+      "publisher": "USDA Food Safety and Inspection Service",
+      "edition": "2023-05",
+      "sha256": "67607766c4e77cf94deddfbfb0283aadfaa2b7cc0023876f2f16a19c31e3c070",
+      "origin": "url",
+      "url": "https://fsistraining.fsis.usda.gov/pluginfile.php/34201/mod_resource/content/1/FSIS%20Ready-to-Eat%20Fermented%2C%20Salt-Cured%2C%20and%20Dried%20Products%20Guideline%20.pdf",
+      "licence": "U.S. public-domain federal guidance; no separate work notice",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "hse-diver-fitness",
+      "file": "reference/HSE-MA1-Working-Diver-Medical-Examination-2023.pdf",
+      "title": "Medical examination and assessment of working divers (MA1)",
+      "publisher": "UK Health and Safety Executive",
+      "edition": "2023-06",
+      "sha256": "ade7763e9e4ac299f29ffe94c4c6a0b5b724f41594a0afce30ec51807ed56cbc",
+      "origin": "url",
+      "url": "https://www.hse.gov.uk/pubns/ma1.pdf",
+      "licence": "Crown copyright. Open Government Licence v3.0 via HSE copyright terms",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "usda-cream-pasteurization",
+      "file": "reference/USDA-7-CFR-58-334-Pasteurization.pdf",
+      "title": "7 CFR \u00a7 58.334, Pasteurization, official CFR page",
+      "publisher": "USDA Agricultural Marketing Service; U.S. Government Publishing Office",
+      "edition": "2026",
+      "sha256": "2453cc30c08ac9367db519be7bef619d1eb0a0935b5e4704e831b2bcd1c6c84f",
+      "origin": "url",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title7-vol3/pdf/CFR-2026-title7-vol3-sec58-334.pdf",
+      "licence": "U.S. public-domain federal regulatory text; no separate work notice",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "msu-deer-processors-2026",
+      "file": "reference/MSU-Extension-Food-Safety-Deer-Processors-2026.pdf",
+      "title": "Food Safety and Risk Reduction for Deer Processors",
+      "publisher": "Mississippi State University Extension Service",
+      "edition": "2026-05",
+      "sha256": "8fc3369f3fbb5c2eb220cca73e6ee2a91578de7e8a02685f5b6ebc556816b044",
+      "origin": "url",
+      "url": "https://extension.msstate.edu/sites/default/files/publications/P3049_web.pdf",
+      "licence": "Copyright 2026 by Mississippi State University; copying and distribution without alteration allowed for credited nonprofit educational use",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "ndsu-drying-fruit-html",
+      "file": "reference/NDSU-Drying-Fruits-FN1587.md",
+      "title": "Food Preservation: Drying Fruits \u2014 Testing for Dryness",
+      "publisher": "Julie Garden-Robinson, North Dakota State University Extension",
+      "edition": "2022-08",
+      "sha256": "80fb35e1611aa00c8e410265bfe04ce43628b7b5a6b8fe6a96457b6351f46a6d",
+      "origin": "derived",
+      "url": "https://www.ndsu.edu/agriculture/extension/publications/food-preservation-drying-fruits",
+      "licence": "CC BY-NC-SA 3.0. Attributed selected text. Photographs omitted.",
+      "tier": "reference",
+      "flags": [],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://www.ndsu.edu/agriculture/extension/publications/food-preservation-drying-fruits SHA-256 574e237acf6cdb48d55d9c40e16cf04735b4e34721a6a825adaf692328dc140f",
+        "Native HTML paragraphs-item-12357"
+      ]
+    },
+    {
+      "id": "ndsu-drying-vegetable-html",
+      "file": "reference/NDSU-Drying-Vegetables-FN1588.md",
+      "title": "Food Preservation: Drying Vegetables \u2014 Testing for Dryness",
+      "publisher": "Julie Garden-Robinson, North Dakota State University Extension",
+      "edition": "2022-08",
+      "sha256": "b6556ca95b59ead770b1ede672a4b8498a55acd3e820601c0d5049e8d3e92a9d",
+      "origin": "derived",
+      "url": "https://www.ndsu.edu/agriculture/extension/publications/food-preservation-drying-vegetables",
+      "licence": "CC BY-NC-SA 3.0. Attributed selected text. Photographs omitted.",
+      "tier": "reference",
+      "flags": [],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://www.ndsu.edu/agriculture/extension/publications/food-preservation-drying-vegetables SHA-256 a0aa456d32d04d6454189a8a80305626512f45eecfcd8886a6a8910efb3f8f26",
+        "Source Testing for Dryness paragraph, Table 1 produce and endpoint columns, and source footnotes. See extraction recipe in report."
+      ]
     }
   ]
 }
