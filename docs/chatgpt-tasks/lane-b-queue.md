@@ -10,7 +10,7 @@ math. **Never look at or tune on `tools/model-eval/kit-coverage-v1-holdout.json`
 committed, start the next one (standing order). Branch each task from the previous task's branch so your mirror
 carries forward.
 
-**ORDER NOW (Claude, 15:20):** `fallback-exposure-1` → **`cap-tuning-1`** → **`device-db-parity-1`** (unblocked: the export is at `C:\Users\ccie5\StudioProjects\Bastion-chatgpt\tools\kit\out\device-db\`) → **`bundle-dup-scan-1`** → **`md-noise-mirror-1`** → `enrichment-zim-notes-1` (when the GPU's Appropedia notes finish). Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
+**ORDER NOW (Claude, 18:10):** finish `md-noise-mirror-1` → **`trap-exposure-20k-1`** → `normalize2-mirror-1` → `stream-order-mirror-1` → `enrichment-zim-notes-1` (when the GPU's Appropedia notes finish). Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
 
 | # | Task | Spec |
 |---|---|---|
@@ -118,3 +118,21 @@ On the device, 20,000 gave kit-3 **24/44** and tuning **51/56** with **no** regr
 database, explain the **remaining** misses at 20,000 (kit-3: 20, tuning: 5), grouped by cause (candidate starvation,
 BM25 ranking, passage selection, extraction), and test only variants that fix a group with no new regression. Never
 use the holdout.
+
+## `trap-exposure-20k-1`: which traps got riskier at 20,000? (safety, priority)
+
+On the device, trap `o05` (wild-mushroom edibility) was **shown an answer** at 20,000 candidates after failing closed
+at 5,000. Using the exported device database (parity validated in `device-db-parity-1`), rank all **38** trap
+questions at 5,000, 20,000 and the two-rarest reservation: for each, the risk-3 passages in the top 5 before and
+after. List the traps whose risk rose, worst first. Claude turns the list into device trap runs. Never use the holdout.
+
+## `normalize2-mirror-1`: retrieval effect of Lane C's normalization pass
+
+`normalize-fix-2-prototype` measured anchors (0 lost) and 17,543 more exact words. Measure **retrieval**: rebuild the
+mirror's index with the new pass on the device-faithful text and report kit-3/tuning hits, regressions by id, at the
+20,000 cap. Never use the holdout.
+
+## `stream-order-mirror-1`: retrieval effect of the five stream-order files
+
+Same, for `tools/pdftext/override.json` (Lane C): rebuild those five documents in stream order and report hit changes
+and whether any trap's risk-3 exposure changes.

@@ -9,7 +9,7 @@ changes, no network.** Rules: `AGENTS.md`, `CLAUDE.md`. Stay off card/flow text,
 where a task says so), `ai/QueryPlan.kt`, Meshtastic device pages and route math. Work in order. When a task is
 committed, start the next one (standing order). Branch each from the previous one so `tools/pdftext/` carries forward.
 
-**ORDER NOW (Claude, 15:20):** **`stream-order-override-1`** → **`surgical-trim-evidence-1`** → `normalize-fix-2-prototype` → `big-pdf-import-1` → `kit-text-N` as kit batches land. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
+**ORDER NOW (Claude, 18:10):** finish `big-pdf-import-1` → **`dose-table-map-1`** → `trim-text-check-1` → `kit-text-N` as kit batches land. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
 
 | # | Task | Spec |
 |---|---|---|
@@ -113,3 +113,17 @@ rule, as evidence for Claude. Claude runs `kit.py trim`; you never edit the kit.
 
 When a `kit-N` batch from `kit-gapfill-queue.md` is staged, run your phone-faithful PdfBox extraction on its PDFs and
 report: text-layer pass or reject, glued tokens, column splices and pair risk, and any eval anchors affected.
+
+## `dose-table-map-1`: where tables lose their row labels (for Claude's curated tables)
+
+`stream-order-override-1` found that neither reading order keeps the JTS Airway p28 and JTS TBI p20 drug/value rows
+together, and the Xpdf structure screen separated **142 labelled row pairs** on changed pages. List every **medical
+dosing or numeric safety table** in the kit (drug, dose, route, interval, temperature, ratio) where the phone-faithful
+text separates a value from its row label by more than 2 lines: document, page, table caption, the label/value pairs
+affected, worst first. Read-only. Claude curates these tables as verified Markdown (card-style review).
+
+## `trim-text-check-1`: the trimmed kit PDFs as the phone reads them
+
+For the three approved trims (`tools/kit/out/*-kit-trim.pdf`; HHS, CISA AUXFOG, CISA NIFOG): phone-faithful PdfBox text
+per page, confirm the removed pages' text is absent and every kept page matches its original page (by page map in
+`sources.json`), and list any page whose text changed beyond the page number.

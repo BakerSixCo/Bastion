@@ -97,6 +97,8 @@ no app code. It's life-safety-adjacent and only 2-node-tested today, so the cove
 | 11-28 | **`cap-fix-1`** (A, app: 20,000 candidates) | integration | device kit-3 **5→24/44**, tuning **31→51/56**, 0 regressions, median latency lower; Library 13/13, WikiMed 13/14. Answer-check pending (`trap-answer-test-1`, `checked-answer-eval-1`) before the next package |
 | 11-28 | `trap-answer-test-1` (A, report) | integration | 20/20 riskiest traps → exactly `NO_ANSWER` on the 5,000 cap (Gemma 4 E2B, CPU, tested on emulator); 20,000 re-run in progress |
 | 11-28 | `trap-answer-test-1-cap20k` (A, report) | integration | **GATE FAILED: 19/20 at 20,000; trap `o05` (is this described wild mushroom safe to eat?) got a shown answer.** Integration head is **not packageable** until the owner decides the fix |
+| 11-28 | Lane B chain to `bundle-dup-scan-1` (`fallback-exposure-1`, `cap-tuning-1`, `device-db-parity-1`) | integration | PC mirror now matches the device: 52/52 verdicts, top-3 order 84.6%; FAS `ships.pdf` = HHS minus only the trimmed CPR pages (exclusion loses nothing); rare-term reservation 80/100 (device trial queued) |
+| 11-28 | Lane C chain to `normalize-fix-2-prototype` (`stream-order-override-1`, `surgical-trim-evidence-1`) | integration | normalization pass: +17,543 searchable words, 0 anchors lost; 5-file stream-order proposal; JTS dose pairings need curated tables |
 | 11-28 | `release-package-1` (A, report) | integration | first R&D release candidate, recorded in `docs/status.md` |
 | 11-28 | `sensor-traffic-1` (E) | integration | simulated radio, future planning |
 | 11-28 | Claude follow-ups | integration | trimmed CISA AUXFOG keeps HISTORIC; FAS `ships.pdf` (retired 15:2 CPR) excluded; Lane A verifies in `release-package-1` |

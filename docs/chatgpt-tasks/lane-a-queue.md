@@ -10,7 +10,7 @@ text, `ai/CheckedAnswer.kt`, `ai/QueryPlan.kt`, Meshtastic device pages and rout
 committed, start the next one (standing order). Each task branches from `origin/claude/hello-e9r4rq` unless its spec
 says otherwise.
 
-**ORDER NOW (Claude, 16:55):** finish `checked-answer-eval-1` → **`identify-rule-1`** → `release-package-2` (only if both show 0 wrong answers) → `radio-one-message-1` → `zim-eval-14-1` → `kit-coverage-holdout-2` → `release-smoke-fix-1` → Section D. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
+**ORDER NOW (Claude, 18:10):** finish `checked-answer-eval-1` → **`identify-rule-1`** → `release-package-2` (only if both show 0 wrong) → **`eval-trim-alias-1`** (quick) → `cap-reserve-1` → `normalize-fix-2` → `radio-one-message-1` → `zim-eval-14-1` → `kit-coverage-holdout-2` → `release-smoke-fix-1` → `stream-order-apply-1` → Section D. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
 
 | # | Task | Spec |
 |---|---|---|
@@ -197,3 +197,35 @@ Commit the report on `chatgpt/identify-rule-1`. Claude blesses the branch.
 
 Same steps as `release-package-1`, built from the integration head after Claude blesses `identify-rule-1`. Include the
 `checked-answer-eval-1` and trap results in `PACKAGE.txt`. If either showed a wrong answer, skip this task and say so.
+
+## `eval-trim-alias-1`: a trimmed file counts as its original in the evals (quick)
+
+Lane B's `cap-tuning-1`: at 20,000, three of the five tuning misses (`kc035`, `kc176`: CISA NIFOG; `kc187`: HHS) are
+misses only because the phone now holds the **approved trim** under its own filename. In the eval harness (not the
+question files, which stay frozen), treat each `trim.output` in `tools/kit/sources.json` as the same document as its
+`file` (copy the 3 pairs into the test assets or read them from a small JSON you generate). Re-score the saved
+20,000-cap captures and report the corrected tuning count. Retrieval code unchanged.
+
+## `cap-reserve-1`: device trial of the rare-term reservation (after `release-package-2`)
+
+`cap-tuning-1` (Lane B, merged): on the exported device database, reserving up to **1,000 early postings for each of
+the two rarest query prefixes** before filling the 20,000-row window reached **80/100** (gains `ln04`, `fo04`,
+`kc242`, no loss) against the plain 20,000 replay. Implement exactly the report's described change at
+`data/LibraryStore.kt:446-449` on the integration head. Gates on the emulator: `RetrievalEvalTest` 13/13, WikiMed
+13/14 or better, `KitRetrievalEvalTest` and kit-coverage **tuning** not lower, latency median/p95, **and the 20-trap
+set plus the identification traps at 0 shown answers** (more candidates changed answers last time). Report; do not merge.
+
+## `normalize-fix-2`: Lane C's second normalization pass (after `cap-reserve-1`)
+
+`normalize-fix-2-prototype` (Lane C, merged): Kotlin-ready passes after the existing `normalizePdf`, 48 test vectors
+(`normalize2-vectors.json`), **17,543 more exact searchable words and 0 removed**, 0 anchors lost on all three eval
+sets. Port it into `DocExtract.normalizePdf` with the vectors as a JVM test, run `RegexLiteralPortabilityTest` and
+`RegexInitializationSmokeTest`, re-import the kit on the emulator, and measure the same gates as `cap-reserve-1`.
+
+## `stream-order-apply-1`: per-PDF stream order for five files (lower priority)
+
+`stream-order-override-1` (Lane C, merged) proposes `tools/pdftext/override.json`: five exact filenames that read
+better in stream order (DOE Residential Renewable Energy 2022, USDA Beef 1973, USFS One Moving Part parts 01 and 10,
+and the fifth in the file), positional sorting stays the default. Ship the list as an asset, apply it at extraction,
+re-import those five, and report kit-3/tuning and the splice flags on the device. It does **not** fix the JTS
+Airway/TBI dose pairings (Claude handles those as curated tables).
