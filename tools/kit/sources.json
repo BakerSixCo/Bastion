@@ -2137,15 +2137,12 @@
       "title": "Techniques for Tactical Radios and Retransmission (ATP 6-02.53)",
       "publisher": "U.S. Department of the Army",
       "edition": "2025-07-31",
-      "sha256": "a3298c64f3201a52226130b54eda80fa58aaafa00866d36ee52d33fc944b2f03",
-      "origin": "owner-download",
-      "url": null,
+      "sha256": "1b34ad599f578c963d24b74338884aa584bc472d4c0fbf8d35d79862f019d7b3",
+      "origin": "url",
+      "url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN44497-ATP_6-02.53-000-WEB-1.pdf",
       "licence": "Approved for public release; distribution is unlimited.",
       "tier": "own",
-      "flags": [
-        "source-url-unrecorded",
-        "third-party-mirror-copy"
-      ],
+      "flags": [],
       "trim": {
         "output": "Army-ATP-6-02.53-2025-kit-trim.pdf",
         "ranges": [
@@ -3419,6 +3416,835 @@
         "https://www.nhs.uk/conditions/cholera/ SHA-256 c656c47c17e3f20f47389d04fc34ee792d48743ecae8ba687612fc7f6240fc67",
         "HTML content id maincontent"
       ]
+    },
+    {
+      "id": "usda-mending",
+      "file": "USDA-Farmers-Bulletin-1925-ABCs-of-Mending-1946.pdf",
+      "title": "ABC\u2019s of Mending (Farmers\u2019 Bulletin 1925)",
+      "publisher": "U.S. Department of Agriculture",
+      "edition": "1946-10",
+      "sha256": "00ca6d88104058f799b9015ebad84dd34eecfb0544c7227ab21247d3a9259cd5",
+      "origin": "url",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/ABC%27s_of_mending_%28IA_CAT87205377%29.pdf",
+      "licence": "U.S. government publication. No separate work-level licence notice found.",
+      "tier": "own",
+      "flags": [
+        "historic"
+      ]
+    },
+    {
+      "id": "west-repair-shoes",
+      "file": "reference/Frank-West-How-to-Repair-Shoes-1912.pdf",
+      "title": "How to Repair Shoes",
+      "publisher": "Institute Press, Tuskegee Institute (Frank L. West)",
+      "edition": "1912",
+      "sha256": "9039fc44bcf95fd44c4f457afe2f91bdb0176962f2462cce9dced7fb424c9077",
+      "origin": "url",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/How_to_repair_shoes_%28IA_howtorepairshoes00west%29.pdf",
+      "licence": "Copyright, 1912 By Frank L. West. In the U.S. public domain by publication date.",
+      "tier": "reference",
+      "flags": [
+        "historic"
+      ]
+    },
+    {
+      "id": "nps-leather-care",
+      "file": "NPS-Museum-Handbook-Leather-and-Skin-Care-Appendix-S.pdf",
+      "title": "Museum Handbook, Part I, Appendix S: Curatorial Care of Objects Made From Leather and Skin Products",
+      "publisher": "National Park Service",
+      "edition": "1996",
+      "sha256": "2e45c8a69636ab9e77ba75887fda6408b88c0d1ae584e01dce33a1608809d908",
+      "origin": "url",
+      "url": "https://www.nps.gov/subjects/museums/upload/MHI_AppS_LeatherSkin.pdf",
+      "licence": "U.S. government publication. No separate work-level licence notice found.",
+      "tier": "own",
+      "flags": [
+        "historic"
+      ]
+    },
+    {
+      "id": "federalist-loc-1-10",
+      "file": "reference/Federalist-1-10.md",
+      "title": "The Federalist Papers, Nos. 1\u201310 (essays of 1787\u20131788)",
+      "publisher": "Library of Congress, from a transcription credited to Project Gutenberg",
+      "edition": "1788",
+      "sha256": "36d2b721b9e31a2570fd76ceb952d84d31f7e61079e28066dcfbbd102140f759",
+      "origin": "derived",
+      "url": "https://guides.loc.gov/federalist-papers/text-1-10",
+      "licence": "U.S. public-domain original essay text; Library of Congress presentation of a transcription credited to Project Gutenberg",
+      "tier": "reference",
+      "flags": [
+        "historic"
+      ],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://guides.loc.gov/federalist-papers/text-1-10 SHA-256 47f00bc0f3c9d5208df240f7051d6a00c2e29540555486f85b4e99c17abdeeb0",
+        "Official essay column s-lg-col-1"
+      ]
+    },
+    {
+      "id": "federalist-loc-11-20",
+      "file": "reference/Federalist-11-20.md",
+      "title": "The Federalist Papers, Nos. 11\u201320 (essays of 1787\u20131788)",
+      "publisher": "Library of Congress, from a transcription credited to Project Gutenberg",
+      "edition": "1788",
+      "sha256": "ef1e249d6a513192a57ea3cfce7153b8b6e7c252686435e66274327c4a8d6b17",
+      "origin": "derived",
+      "url": "https://guides.loc.gov/federalist-papers/text-11-20",
+      "licence": "U.S. public-domain original essay text; Library of Congress presentation of a transcription credited to Project Gutenberg",
+      "tier": "reference",
+      "flags": [
+        "historic"
+      ],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://guides.loc.gov/federalist-papers/text-11-20 SHA-256 521b2330e4507a5b81eb3decd3854bfdad1adb46bd0963356bd3ccb510a73109",
+        "Official essay column s-lg-col-1"
+      ]
+    },
+    {
+      "id": "federalist-loc-21-30",
+      "file": "reference/Federalist-21-30.md",
+      "title": "The Federalist Papers, Nos. 21\u201330 (essays of 1787\u20131788)",
+      "publisher": "Library of Congress, from a transcription credited to Project Gutenberg",
+      "edition": "1788",
+      "sha256": "259598314229ab3aa35f1f160e314afe0837e5e52a423bccd6eb384d2ee4099f",
+      "origin": "derived",
+      "url": "https://guides.loc.gov/federalist-papers/text-21-30",
+      "licence": "U.S. public-domain original essay text; Library of Congress presentation of a transcription credited to Project Gutenberg",
+      "tier": "reference",
+      "flags": [
+        "historic"
+      ],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://guides.loc.gov/federalist-papers/text-21-30 SHA-256 5584b7326dc471e6c8f11e5ff1ff99726d87c99a3058cce45d40def561936fef",
+        "Official essay column s-lg-col-1"
+      ]
+    },
+    {
+      "id": "federalist-loc-31-40",
+      "file": "reference/Federalist-31-40.md",
+      "title": "The Federalist Papers, Nos. 31\u201340 (essays of 1787\u20131788)",
+      "publisher": "Library of Congress, from a transcription credited to Project Gutenberg",
+      "edition": "1788",
+      "sha256": "f7f3bb20052d606b59c3d3bf2835a1e2d2a1d90a06fc23b4665e3f5e33e09c32",
+      "origin": "derived",
+      "url": "https://guides.loc.gov/federalist-papers/text-31-40",
+      "licence": "U.S. public-domain original essay text; Library of Congress presentation of a transcription credited to Project Gutenberg",
+      "tier": "reference",
+      "flags": [
+        "historic"
+      ],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://guides.loc.gov/federalist-papers/text-31-40 SHA-256 110f2f5919cdfa1e7cb5e63397d46b8c89e3c5a77659cc0ec27e8326673fc63d",
+        "Official essay column s-lg-col-1"
+      ]
+    },
+    {
+      "id": "federalist-loc-41-50",
+      "file": "reference/Federalist-41-50.md",
+      "title": "The Federalist Papers, Nos. 41\u201350 (essays of 1787\u20131788)",
+      "publisher": "Library of Congress, from a transcription credited to Project Gutenberg",
+      "edition": "1788",
+      "sha256": "7486710ea0ad9e4af1e498f8c79bbf967b26932377785723faff0ea1be328a24",
+      "origin": "derived",
+      "url": "https://guides.loc.gov/federalist-papers/text-41-50",
+      "licence": "U.S. public-domain original essay text; Library of Congress presentation of a transcription credited to Project Gutenberg",
+      "tier": "reference",
+      "flags": [
+        "historic"
+      ],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://guides.loc.gov/federalist-papers/text-41-50 SHA-256 62672b1f5e91d830a33afea86488752626569581d4b40026df2cba4db69f6c95",
+        "Official essay column s-lg-col-1"
+      ]
+    },
+    {
+      "id": "federalist-loc-51-60",
+      "file": "reference/Federalist-51-60.md",
+      "title": "The Federalist Papers, Nos. 51\u201360 (essays of 1787\u20131788)",
+      "publisher": "Library of Congress, from a transcription credited to Project Gutenberg",
+      "edition": "1788",
+      "sha256": "97e30007126d0f6d1eaa5cf4404b44fcc568d622b7cd3e6ceed4429a44ddcb29",
+      "origin": "derived",
+      "url": "https://guides.loc.gov/federalist-papers/text-51-60",
+      "licence": "U.S. public-domain original essay text; Library of Congress presentation of a transcription credited to Project Gutenberg",
+      "tier": "reference",
+      "flags": [
+        "historic"
+      ],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://guides.loc.gov/federalist-papers/text-51-60 SHA-256 2d03f18763e20236fada40f5fa9af854f532bce8f62838d0b2702407d33f3f5c",
+        "Official essay column s-lg-col-1"
+      ]
+    },
+    {
+      "id": "federalist-loc-61-70",
+      "file": "reference/Federalist-61-70.md",
+      "title": "The Federalist Papers, Nos. 61\u201370 (essays of 1787\u20131788)",
+      "publisher": "Library of Congress, from a transcription credited to Project Gutenberg",
+      "edition": "1788",
+      "sha256": "e00a52f22175d73780b9ae3df3d199a1bd60b3bfffc344be652ef743483d51a5",
+      "origin": "derived",
+      "url": "https://guides.loc.gov/federalist-papers/text-61-70",
+      "licence": "U.S. public-domain original essay text; Library of Congress presentation of a transcription credited to Project Gutenberg",
+      "tier": "reference",
+      "flags": [
+        "historic"
+      ],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://guides.loc.gov/federalist-papers/text-61-70 SHA-256 3627acce66b868292f2670b6f8705bc8b05e1c56382d4f794292320eff713b1d",
+        "Official essay column s-lg-col-1"
+      ]
+    },
+    {
+      "id": "federalist-loc-71-80",
+      "file": "reference/Federalist-71-80.md",
+      "title": "The Federalist Papers, Nos. 71\u201380 (essays of 1787\u20131788)",
+      "publisher": "Library of Congress, from a transcription credited to Project Gutenberg",
+      "edition": "1788",
+      "sha256": "4f9d300b06e3eda6c2ce9f1bd659383614648c8052cdc5f93ee164d2400b6dda",
+      "origin": "derived",
+      "url": "https://guides.loc.gov/federalist-papers/text-71-80",
+      "licence": "U.S. public-domain original essay text; Library of Congress presentation of a transcription credited to Project Gutenberg",
+      "tier": "reference",
+      "flags": [
+        "historic"
+      ],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://guides.loc.gov/federalist-papers/text-71-80 SHA-256 f1244d701fafcdb4c64cb38464b50471c842ecdee56de86d5d8f66cd39470d0f",
+        "Official essay column s-lg-col-1"
+      ]
+    },
+    {
+      "id": "federalist-loc-81-85",
+      "file": "reference/Federalist-81-85.md",
+      "title": "The Federalist Papers, Nos. 81\u201385 (essays of 1787\u20131788)",
+      "publisher": "Library of Congress, from a transcription credited to Project Gutenberg",
+      "edition": "1788",
+      "sha256": "09430d94207e31987621c1f611d0e1fcaefb294bcfca6f723d15a0a5fb51447f",
+      "origin": "derived",
+      "url": "https://guides.loc.gov/federalist-papers/text-81-85",
+      "licence": "U.S. public-domain original essay text; Library of Congress presentation of a transcription credited to Project Gutenberg",
+      "tier": "reference",
+      "flags": [
+        "historic"
+      ],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://guides.loc.gov/federalist-papers/text-81-85 SHA-256 c73af23d58de49c1bce67777e32267b6ebdd25704f0a833014263882ec478916",
+        "Official essay column s-lg-col-1"
+      ]
+    },
+    {
+      "id": "ray-1885-scan",
+      "file": "reference/Rays-Practical-Arithmetic-1885.pdf",
+      "title": "Ray's Arithmetic, Third Book: Practical Arithmetic, by Induction and Analysis",
+      "publisher": "Van Antwerp, Bragg & Co.; University of California Libraries scan via Internet Archive",
+      "edition": "1885",
+      "sha256": "1f8f86381534d290c54e82b7856870c5fdbc1c4b963dc55d610ea5dd569109fb",
+      "origin": "url",
+      "url": "https://dn760006.eu.archive.org/0/items/prac00ticalarithmerayjrich/prac00ticalarithmerayjrich.pdf",
+      "licence": "U.S. public domain; original publisher\u2019s historical 1857 and 1885 notices on PDF p. 8",
+      "tier": "reference",
+      "flags": [
+        "historic"
+      ]
+    },
+    {
+      "id": "robert-nv",
+      "file": "reference/Roberts-Rules-1915-Constitution-Society.pdf",
+      "title": "Robert's Rules of Order Revised (1915 version, 1996 Constitution Society adaptation)",
+      "publisher": "Scott, Foresman and Company; Constitution Society adaptation via Nevada DPBH",
+      "edition": "1915",
+      "sha256": "581eb8aa3ba9b36f8f8c101c56f4e665df5d445ec66e00f17377716904c4a401",
+      "origin": "url",
+      "url": "https://www.dpbh.nv.gov/siteassets/boards/bhpac/robertsrules.pdf",
+      "licence": "Public-domain original; adaptation expressly permits nonprofit copying and use with attribution and retention of Constitution Society links (PDF p. 1)",
+      "tier": "reference",
+      "flags": [
+        "historic"
+      ]
+    },
+    {
+      "id": "usda-root-cellar-119",
+      "file": "reference/USDA-Historic-Root-Cellar-Storage-Bulletin-119-1966.pdf",
+      "title": "Storing Vegetables and Fruits in Basements, Cellars, Outbuildings, and Pits, Home and Garden Bulletin 119",
+      "publisher": "USDA Agricultural Research Service",
+      "edition": "1966-12",
+      "sha256": "61c078c58635746b97b1b039da9218f863958ace3cc8c3c70d4bcfdfd3d7f06f",
+      "origin": "url",
+      "url": "https://npr.brightspotcdn.com/b1/5f/4fdf090d4a77a47b2152487f118c/archivalfoodstorage.pdf",
+      "licence": "U.S. public-domain federal publication. No separate work notice.",
+      "tier": "reference",
+      "flags": [
+        "historic"
+      ]
+    },
+    {
+      "id": "army-tc-3-22-9-rifle-and-carbine-2016-c3",
+      "file": "Army-TC-3-22.9-Rifle-and-Carbine-2016-C3-2019.pdf",
+      "title": "Rifle and Carbine (TC 3-22.9), incorporating Changes 1-3",
+      "publisher": "Headquarters, Department of the Army",
+      "edition": "2019-11-20",
+      "sha256": "268941c0ed41e71e6aa838e39a84f54b7cde853d66f75852b95469f0f0344354",
+      "origin": "url",
+      "url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/ARN19927_TC_3-22x9_C3_FINAL_WEB.pdf",
+      "licence": "DISTRIBUTION RESTRICTION: Approved for public release; distribution is unlimited.",
+      "tier": "own",
+      "flags": [
+        "firearms"
+      ],
+      "trim": {
+        "output": "Army-TC-3-22.9-Rifle-and-Carbine-2016-C3-kit-trim.pdf",
+        "ranges": [
+          {
+            "pdfStart": 1,
+            "pdfEnd": 1,
+            "printed": "cover"
+          },
+          {
+            "pdfStart": 11,
+            "pdfEnd": 29,
+            "printed": "i\u20131-9"
+          },
+          {
+            "pdfStart": 35,
+            "pdfEnd": 77,
+            "printed": "2-1\u20134-1"
+          },
+          {
+            "pdfStart": 80,
+            "pdfEnd": 85,
+            "printed": "4-4\u20135-3"
+          },
+          {
+            "pdfStart": 91,
+            "pdfEnd": 151,
+            "printed": "6-1\u20138-13"
+          },
+          {
+            "pdfStart": 157,
+            "pdfEnd": 183,
+            "printed": "A-1\u2013B-7"
+          },
+          {
+            "pdfStart": 189,
+            "pdfEnd": 206,
+            "printed": "C-1\u2013C-18"
+          },
+          {
+            "pdfStart": 210,
+            "pdfEnd": 249,
+            "printed": "D-4\u2013Index-1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "afwa-bmp-trapping-introduction-2022",
+      "file": "reference/AFWA-BMP-Trapping-Introduction-2022.pdf",
+      "title": "Best Management Practices for Trapping in the United States: Introduction",
+      "publisher": "Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group",
+      "edition": "2022",
+      "sha256": "46866f0af908761dcf94d3cdcbbe499cd946833c08f0ea5ae9b6967a102bc436",
+      "origin": "url",
+      "url": "https://www.fishwildlife.org/application/files/9016/5479/0289/Introduction_2022.pdf",
+      "licence": "Copyright AFWA 2006. Document may be photocopied.",
+      "tier": "reference",
+      "flags": [
+        "trapping"
+      ]
+    },
+    {
+      "id": "afwa-bmp-trapping-badger-2019",
+      "file": "reference/AFWA-BMP-Trapping-Badger-2019.pdf",
+      "title": "Best Management Practices for Trapping Badger in the United States",
+      "publisher": "Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group",
+      "edition": "2019",
+      "sha256": "b57399c32c109c1d36ed6c60a6c97976ab43ac338a120992548b242695b478bc",
+      "origin": "url",
+      "url": "https://www.fishwildlife.org/application/files/3915/6763/6847/Badger_BMP_2019_Final.pdf",
+      "licence": "No notice in this file. The series Introduction (reference/AFWA-BMP-Trapping-Introduction-2022.pdf) reads \u201cCopyright AFWA 2006\u201d and \u201cDocument may be photocopied.\u201d",
+      "tier": "reference",
+      "flags": [
+        "trapping"
+      ]
+    },
+    {
+      "id": "afwa-bmp-trapping-beaver-2016",
+      "file": "reference/AFWA-BMP-Trapping-Beaver-2016.pdf",
+      "title": "Best Management Practices for Trapping Beaver in the United States",
+      "publisher": "Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group",
+      "edition": "2016",
+      "sha256": "9a1f990f6cb31a03cfb6bac50cb880d933094de1d852c5805487b999c812091c",
+      "origin": "url",
+      "url": "https://www.fishwildlife.org/application/files/2615/2105/0542/Beaver_BMP_2016.pdf",
+      "licence": "No notice in this file. The series Introduction (reference/AFWA-BMP-Trapping-Introduction-2022.pdf) reads \u201cCopyright AFWA 2006\u201d and \u201cDocument may be photocopied.\u201d",
+      "tier": "reference",
+      "flags": [
+        "trapping"
+      ]
+    },
+    {
+      "id": "afwa-bmp-trapping-bobcat-2025",
+      "file": "reference/AFWA-BMP-Trapping-Bobcat-2025.pdf",
+      "title": "Best Management Practices for Trapping Bobcats in the United States",
+      "publisher": "Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group",
+      "edition": "2025",
+      "sha256": "5cca8da6d54786bbb7852dbda433e378be06c353fd7e111b024d3115ab62a5b8",
+      "origin": "url",
+      "url": "https://www.fishwildlife.org/application/files/7017/4068/2697/Bobcat_BMP_2025-EDITED.pdf",
+      "licence": "No notice in this file. The series Introduction (reference/AFWA-BMP-Trapping-Introduction-2022.pdf) reads \u201cCopyright AFWA 2006\u201d and \u201cDocument may be photocopied.\u201d",
+      "tier": "reference",
+      "flags": [
+        "trapping"
+      ]
+    },
+    {
+      "id": "afwa-bmp-trapping-canada-lynx",
+      "file": "reference/AFWA-BMP-Trapping-Canada-Lynx.pdf",
+      "title": "Best Management Practices for Trapping Canada Lynx in the United States",
+      "publisher": "Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group",
+      "edition": null,
+      "sha256": "3c34c8c5c5e52d28bacd0084796f22012315ce5a6e1448d69de9d6f57792fd78",
+      "origin": "url",
+      "url": "https://www.fishwildlife.org/application/files/2115/2105/0816/Lynx_BMP_F.pdf",
+      "licence": "No notice in this file. The series Introduction (reference/AFWA-BMP-Trapping-Introduction-2022.pdf) reads \u201cCopyright AFWA 2006\u201d and \u201cDocument may be photocopied.\u201d",
+      "tier": "reference",
+      "flags": [
+        "trapping",
+        "edition-unrecorded"
+      ]
+    },
+    {
+      "id": "afwa-bmp-trapping-coyote-eastern-2025",
+      "file": "reference/AFWA-BMP-Trapping-Coyote-Eastern-US-2025.pdf",
+      "title": "Best Management Practices Trapping Coyotes in the Eastern United States",
+      "publisher": "Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group",
+      "edition": "2025",
+      "sha256": "4e0eb1a320209ee6b53969fd18dd6acb85518652f2d2213f62ff81107dc8c4fd",
+      "origin": "url",
+      "url": "https://www.fishwildlife.org/application/files/1017/4068/2752/EasternCoyote_BMP_2025_EDITED.pdf",
+      "licence": "No notice in this file. The series Introduction (reference/AFWA-BMP-Trapping-Introduction-2022.pdf) reads \u201cCopyright AFWA 2006\u201d and \u201cDocument may be photocopied.\u201d",
+      "tier": "reference",
+      "flags": [
+        "trapping"
+      ]
+    },
+    {
+      "id": "afwa-bmp-trapping-coyote-western-2025",
+      "file": "reference/AFWA-BMP-Trapping-Coyote-Western-US-2025.pdf",
+      "title": "Best Management Practices Trapping Coyotes in the Western United States",
+      "publisher": "Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group",
+      "edition": "2025",
+      "sha256": "8e31281ab56d7fd566689a7159760edf4c950a00d2441109a98ccb8df4c04f73",
+      "origin": "url",
+      "url": "https://www.fishwildlife.org/application/files/8317/4068/2806/Western_Coyotes_BMP_2025_EDITED.pdf",
+      "licence": "No notice in this file. The series Introduction (reference/AFWA-BMP-Trapping-Introduction-2022.pdf) reads \u201cCopyright AFWA 2006\u201d and \u201cDocument may be photocopied.\u201d",
+      "tier": "reference",
+      "flags": [
+        "trapping"
+      ]
+    },
+    {
+      "id": "afwa-bmp-trapping-fisher-2014",
+      "file": "reference/AFWA-BMP-Trapping-Fisher-2014.pdf",
+      "title": "Best Management Practices for Trapping Fisher in the United States",
+      "publisher": "Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group",
+      "edition": "2014",
+      "sha256": "53bfa09c9cffb89e54daa14a0d9f3bc38f85e77ee8076e2ebde224a40a780b26",
+      "origin": "url",
+      "url": "https://www.fishwildlife.org/application/files/1915/2105/2121/Fisher_BMP_2014_F.pdf",
+      "licence": "No notice in this file. The series Introduction (reference/AFWA-BMP-Trapping-Introduction-2022.pdf) reads \u201cCopyright AFWA 2006\u201d and \u201cDocument may be photocopied.\u201d",
+      "tier": "reference",
+      "flags": [
+        "trapping"
+      ]
+    },
+    {
+      "id": "afwa-bmp-trapping-arctic-fox-2020",
+      "file": "reference/AFWA-BMP-Trapping-Arctic-Fox-2020.pdf",
+      "title": "Best Management Practices Trapping Arctic Fox in the United States",
+      "publisher": "Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group",
+      "edition": "2020",
+      "sha256": "c224d449485989f59a7fa04cb4d1769b7ffccec6340896a612763877299a535e",
+      "origin": "url",
+      "url": "https://www.fishwildlife.org/application/files/7316/0988/4337/ArcticFoxBMP_2020.pdf",
+      "licence": "No notice in this file. The series Introduction (reference/AFWA-BMP-Trapping-Introduction-2022.pdf) reads \u201cCopyright AFWA 2006\u201d and \u201cDocument may be photocopied.\u201d",
+      "tier": "reference",
+      "flags": [
+        "trapping"
+      ]
+    },
+    {
+      "id": "afwa-bmp-trapping-gray-fox-2020",
+      "file": "reference/AFWA-BMP-Trapping-Gray-Fox-2020.pdf",
+      "title": "Best Management Practices for Trapping Gray Foxes in the United States",
+      "publisher": "Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group",
+      "edition": "2020",
+      "sha256": "9eabee37169a0704084d682afaafe39035bc41e7a0bbbcb9d29a7a8a9d42cecf",
+      "origin": "url",
+      "url": "https://www.fishwildlife.org/application/files/4216/0988/4109/GrayFox_BMP_2020_Final.pdf",
+      "licence": "No notice in this file. The series Introduction (reference/AFWA-BMP-Trapping-Introduction-2022.pdf) reads \u201cCopyright AFWA 2006\u201d and \u201cDocument may be photocopied.\u201d",
+      "tier": "reference",
+      "flags": [
+        "trapping"
+      ]
+    },
+    {
+      "id": "afwa-bmp-trapping-red-fox-2025",
+      "file": "reference/AFWA-BMP-Trapping-Red-Fox-2025.pdf",
+      "title": "Best Management Practices Trapping Red Foxes in the United States",
+      "publisher": "Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group",
+      "edition": "2025",
+      "sha256": "bca5b8d9e057a6092bb837f90728e48ebde73567bdc0bdd05a3770f5432c5f3c",
+      "origin": "url",
+      "url": "https://www.fishwildlife.org/application/files/2017/4068/2855/Red_Fox_BMP_2025_EDITED.pdf",
+      "licence": "No notice in this file. The series Introduction (reference/AFWA-BMP-Trapping-Introduction-2022.pdf) reads \u201cCopyright AFWA 2006\u201d and \u201cDocument may be photocopied.\u201d",
+      "tier": "reference",
+      "flags": [
+        "trapping"
+      ]
+    },
+    {
+      "id": "afwa-bmp-trapping-swift-and-kit-foxes",
+      "file": "reference/AFWA-BMP-Trapping-Swift-and-Kit-Foxes.pdf",
+      "title": "Best Management Practices for Trapping Swift and Kit Foxes in the United States",
+      "publisher": "Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group",
+      "edition": null,
+      "sha256": "8dff6ef801de2936b7ef8f0ef4b9e68e4b6565f1c82df099cd408bb90c80f2a1",
+      "origin": "url",
+      "url": "https://www.fishwildlife.org/application/files/3015/2105/2508/Swift_KitFoxes_Final.pdf",
+      "licence": "No notice in this file. The series Introduction (reference/AFWA-BMP-Trapping-Introduction-2022.pdf) reads \u201cCopyright AFWA 2006\u201d and \u201cDocument may be photocopied.\u201d",
+      "tier": "reference",
+      "flags": [
+        "trapping",
+        "edition-unrecorded"
+      ]
+    },
+    {
+      "id": "afwa-bmp-trapping-american-marten-2014",
+      "file": "reference/AFWA-BMP-Trapping-American-Marten-2014.pdf",
+      "title": "Best Management Practices for Trapping American Marten in the United States",
+      "publisher": "Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group",
+      "edition": "2014",
+      "sha256": "9e7aae98c546446ebdbd9b8c5250c408116766a5b7737750984f7eff43d9df28",
+      "origin": "url",
+      "url": "https://www.fishwildlife.org/application/files/9115/2105/2578/Marten_BMP_2014_F.pdf",
+      "licence": "No notice in this file. The series Introduction (reference/AFWA-BMP-Trapping-Introduction-2022.pdf) reads \u201cCopyright AFWA 2006\u201d and \u201cDocument may be photocopied.\u201d",
+      "tier": "reference",
+      "flags": [
+        "trapping"
+      ]
+    },
+    {
+      "id": "afwa-bmp-trapping-mink",
+      "file": "reference/AFWA-BMP-Trapping-Mink.pdf",
+      "title": "Best Management Practices for Trapping Mink in the United States",
+      "publisher": "Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group",
+      "edition": null,
+      "sha256": "a0cd894af0f14527ebab4e9512aa25f0440f1dbdc47deb0887624bb4de76d276",
+      "origin": "url",
+      "url": "https://www.fishwildlife.org/application/files/2015/2105/2663/MinkRV3.pdf",
+      "licence": "No notice in this file. The series Introduction (reference/AFWA-BMP-Trapping-Introduction-2022.pdf) reads \u201cCopyright AFWA 2006\u201d and \u201cDocument may be photocopied.\u201d",
+      "tier": "reference",
+      "flags": [
+        "trapping",
+        "edition-unrecorded"
+      ]
+    },
+    {
+      "id": "afwa-bmp-trapping-muskrat-2022",
+      "file": "reference/AFWA-BMP-Trapping-Muskrat-2022.pdf",
+      "title": "Best Management Practices for Trapping Muskrats in the United States",
+      "publisher": "Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group",
+      "edition": "2022",
+      "sha256": "a3d8d7f78daf034d5c6c849dc8d17d40cf7dd2331b40dc69e1db6544803c64da",
+      "origin": "url",
+      "url": "https://www.fishwildlife.org/application/files/5916/6990/9997/Muskrat_BMP_2022.pdf",
+      "licence": "No notice in this file. The series Introduction (reference/AFWA-BMP-Trapping-Introduction-2022.pdf) reads \u201cCopyright AFWA 2006\u201d and \u201cDocument may be photocopied.\u201d",
+      "tier": "reference",
+      "flags": [
+        "trapping"
+      ]
+    },
+    {
+      "id": "afwa-bmp-trapping-nutria-2020",
+      "file": "reference/AFWA-BMP-Trapping-Nutria-2020.pdf",
+      "title": "Best Management Practices for Trapping Nutria in the United States",
+      "publisher": "Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group",
+      "edition": "2020",
+      "sha256": "49d9815f25d266e2d04223dbeec0431286fd1a0b12510d1cffd0c4e79fc149d5",
+      "origin": "url",
+      "url": "https://www.fishwildlife.org/application/files/8016/0988/4394/Nutria_BMP_2020.pdf",
+      "licence": "No notice in this file. The series Introduction (reference/AFWA-BMP-Trapping-Introduction-2022.pdf) reads \u201cCopyright AFWA 2006\u201d and \u201cDocument may be photocopied.\u201d",
+      "tier": "reference",
+      "flags": [
+        "trapping"
+      ]
+    },
+    {
+      "id": "afwa-bmp-trapping-opossum-2025",
+      "file": "reference/AFWA-BMP-Trapping-Opossum-2025.pdf",
+      "title": "Best Management Practices for Trapping Opossums in the United States",
+      "publisher": "Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group",
+      "edition": "2025",
+      "sha256": "0f04eb80c9a375602d830f5033870e0b603a0f36fff6b50a3f4f94058f155599",
+      "origin": "url",
+      "url": "https://www.fishwildlife.org/application/files/8317/4068/2907/Opossum_BMP_2025_EDITED.pdf",
+      "licence": "No notice in this file. The series Introduction (reference/AFWA-BMP-Trapping-Introduction-2022.pdf) reads \u201cCopyright AFWA 2006\u201d and \u201cDocument may be photocopied.\u201d",
+      "tier": "reference",
+      "flags": [
+        "trapping"
+      ]
+    },
+    {
+      "id": "afwa-bmp-trapping-raccoon-2025",
+      "file": "reference/AFWA-BMP-Trapping-Raccoon-2025.pdf",
+      "title": "Best Management Practices Trapping Raccoons in the United States",
+      "publisher": "Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group",
+      "edition": "2025",
+      "sha256": "f47577767f0e2a71c33b41b7f5e16bfe5e9d11e07ae021aa88af83940054319b",
+      "origin": "url",
+      "url": "https://www.fishwildlife.org/application/files/9917/4068/2954/Raccoon_BMP_2025_EDITED.pdf",
+      "licence": "No notice in this file. The series Introduction (reference/AFWA-BMP-Trapping-Introduction-2022.pdf) reads \u201cCopyright AFWA 2006\u201d and \u201cDocument may be photocopied.\u201d",
+      "tier": "reference",
+      "flags": [
+        "trapping"
+      ]
+    },
+    {
+      "id": "afwa-bmp-trapping-ringtail",
+      "file": "reference/AFWA-BMP-Trapping-Ringtail.pdf",
+      "title": "Best Management Practices for Trapping Ringtail in the United States",
+      "publisher": "Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group",
+      "edition": null,
+      "sha256": "0fda8f4a348f242af849c41b13995a94e5d9ebf0f17d259e882daf39e28f09e6",
+      "origin": "url",
+      "url": "https://www.fishwildlife.org/application/files/5815/2105/3155/Ringtail_BMP_Final.pdf",
+      "licence": "No notice in this file. The series Introduction (reference/AFWA-BMP-Trapping-Introduction-2022.pdf) reads \u201cCopyright AFWA 2006\u201d and \u201cDocument may be photocopied.\u201d",
+      "tier": "reference",
+      "flags": [
+        "trapping",
+        "edition-unrecorded"
+      ]
+    },
+    {
+      "id": "afwa-bmp-trapping-river-otter-2023",
+      "file": "reference/AFWA-BMP-Trapping-River-Otter-2023.pdf",
+      "title": "Best Management Practices for Trapping River Otter in the United States",
+      "publisher": "Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group",
+      "edition": "2023",
+      "sha256": "69788da3b83ce14cfef137fb600776dbecfd8db3982591150065d6c7b1809949",
+      "origin": "url",
+      "url": "https://www.fishwildlife.org/application/files/5116/9265/2621/Otter_BMP_final_2023.pdf",
+      "licence": "No notice in this file. The series Introduction (reference/AFWA-BMP-Trapping-Introduction-2022.pdf) reads \u201cCopyright AFWA 2006\u201d and \u201cDocument may be photocopied.\u201d",
+      "tier": "reference",
+      "flags": [
+        "trapping"
+      ]
+    },
+    {
+      "id": "afwa-bmp-trapping-striped-skunk",
+      "file": "reference/AFWA-BMP-Trapping-Striped-Skunk.pdf",
+      "title": "Best Management Practices for Trapping Striped Skunk in the United States",
+      "publisher": "Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group",
+      "edition": null,
+      "sha256": "489c6001674360621b498729640ae3861b463009236ddf3d0a169826e645a7a7",
+      "origin": "url",
+      "url": "https://www.fishwildlife.org/application/files/9915/2105/3256/SkunkRV3.pdf",
+      "licence": "No notice in this file. The series Introduction (reference/AFWA-BMP-Trapping-Introduction-2022.pdf) reads \u201cCopyright AFWA 2006\u201d and \u201cDocument may be photocopied.\u201d",
+      "tier": "reference",
+      "flags": [
+        "trapping",
+        "edition-unrecorded"
+      ]
+    },
+    {
+      "id": "afwa-bmp-trapping-weasels",
+      "file": "reference/AFWA-BMP-Trapping-Weasels.pdf",
+      "title": "Best Management Practices for Trapping Weasels in the United States",
+      "publisher": "Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group",
+      "edition": null,
+      "sha256": "33367afe1c38d10abb1fb3b1d3232ca80adc061927d2ff63a646e1125df187bc",
+      "origin": "url",
+      "url": "https://www.fishwildlife.org/application/files/4415/2105/3337/WeaselBMP_final.pdf",
+      "licence": "No notice in this file. The series Introduction (reference/AFWA-BMP-Trapping-Introduction-2022.pdf) reads \u201cCopyright AFWA 2006\u201d and \u201cDocument may be photocopied.\u201d",
+      "tier": "reference",
+      "flags": [
+        "trapping",
+        "edition-unrecorded"
+      ]
+    },
+    {
+      "id": "afwa-bmp-trapping-wolves-2019",
+      "file": "reference/AFWA-BMP-Trapping-Wolves-2019.pdf",
+      "title": "Best Management Practices for Trapping Wolves in the United States",
+      "publisher": "Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group",
+      "edition": "2019",
+      "sha256": "8d428a7b5740d3acd8e135bf6bedfac99681bef5752565d4083c0e1e68065923",
+      "origin": "url",
+      "url": "https://www.fishwildlife.org/application/files/5215/6763/7204/Wolf_BMP_2019_final.pdf",
+      "licence": "No notice in this file. The series Introduction (reference/AFWA-BMP-Trapping-Introduction-2022.pdf) reads \u201cCopyright AFWA 2006\u201d and \u201cDocument may be photocopied.\u201d",
+      "tier": "reference",
+      "flags": [
+        "trapping"
+      ]
+    },
+    {
+      "id": "usda-aphis-wdm-technical-series-beavers-2017",
+      "file": "USDA-APHIS-WDM-Technical-Series-Beavers-2017.pdf",
+      "title": "Beavers (Wildlife Damage Management Technical Series)",
+      "publisher": "U.S. Department of Agriculture, Animal and Plant Health Inspection Service, Wildlife Services",
+      "edition": "2017-03",
+      "sha256": "72608463a800c0e92410f3618040a912f09d36f1c2fefa6408f980296483f2d9",
+      "origin": "url",
+      "url": "https://www.aphis.usda.gov/sites/default/files/Beaver-WDM-Technical-Series.pdf",
+      "licence": "No copyright, public-domain or reuse statement in the PDF. U.S. Department of Agriculture publication.",
+      "tier": "own",
+      "flags": [
+        "trapping",
+        "third-party-figure",
+        "licence-unconfirmed"
+      ]
+    },
+    {
+      "id": "usda-aphis-wdm-technical-series-coyotes-2020",
+      "file": "USDA-APHIS-WDM-Technical-Series-Coyotes-2020.pdf",
+      "title": "Coyotes (Wildlife Damage Management Technical Series)",
+      "publisher": "U.S. Department of Agriculture, Animal and Plant Health Inspection Service, Wildlife Services",
+      "edition": "2020-11",
+      "sha256": "a2fbfbdcf5c5dc6099139e428561fcb3aebfcf6e7c7c37a21cb2418f055717fb",
+      "origin": "url",
+      "url": "https://www.aphis.usda.gov/sites/default/files/coyotes-wdm-technical-series.pdf",
+      "licence": "No copyright, public-domain or reuse statement in the PDF. U.S. Department of Agriculture publication.",
+      "tier": "own",
+      "flags": [
+        "trapping",
+        "third-party-figure"
+      ]
+    },
+    {
+      "id": "usda-aphis-ws-risk-assessment-foothold-traps-2019",
+      "file": "USDA-APHIS-WS-Risk-Assessment-Ch4-Foothold-Traps-2019.pdf",
+      "title": "Human Health and Ecological Risk Assessment for the Use of Wildlife Damage Management Methods by USDA-APHIS-Wildlife Services, Chapter IV: The Use of Foothold Traps in Wildlife Damage Management",
+      "publisher": "U.S. Department of Agriculture, Animal and Plant Health Inspection Service, Wildlife Services",
+      "edition": "2019-02",
+      "sha256": "93e8ffdca60ec1cb03c5eb519e190318632b771633b68bab16cb73c58f14c232",
+      "origin": "url",
+      "url": "https://www.aphis.usda.gov/sites/default/files/4-foothold-trap-peer-reviewed.pdf",
+      "licence": "No copyright, public-domain or reuse statement in the PDF. U.S. Department of Agriculture publication.",
+      "tier": "own",
+      "flags": [
+        "trapping"
+      ]
+    },
+    {
+      "id": "usda-aphis-ws-risk-assessment-cage-traps-2019",
+      "file": "USDA-APHIS-WS-Risk-Assessment-Ch2-Cage-Traps-2019.pdf",
+      "title": "Human Health and Ecological Risk Assessment for the Use of Wildlife Damage Management Methods by USDA-APHIS-Wildlife Services, Chapter II: The Use of Cage Traps in Wildlife Damage Management",
+      "publisher": "U.S. Department of Agriculture, Animal and Plant Health Inspection Service, Wildlife Services",
+      "edition": "2019-09",
+      "sha256": "24c56d5f07233548f58225495b757685e6dd5c7e9275a1adc0af2cf8e2fbd746",
+      "origin": "url",
+      "url": "https://www.aphis.usda.gov/sites/default/files/2-cage-trap-peer-reviewed.pdf",
+      "licence": "No copyright, public-domain or reuse statement in the PDF. U.S. Department of Agriculture publication.",
+      "tier": "own",
+      "flags": [
+        "trapping"
+      ]
+    },
+    {
+      "id": "army-tc-3-21-75-warrior-ethos-soldier-combat-skills-2013",
+      "file": "Army-TC-3-21.75-Warrior-Ethos-Soldier-Combat-Skills-2013.pdf",
+      "title": "The Warrior Ethos and Soldier Combat Skills (TC 3-21.75)",
+      "publisher": "Headquarters, Department of the Army",
+      "edition": "2013-08-13",
+      "sha256": "cd5c89210884ec0689f366ca08d000f4028e0ac67afe42f823a0016bc060a7e9",
+      "origin": "url",
+      "url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/tc3_21x75.pdf",
+      "licence": "DISTRIBUTION RESTRICTION. Approved for public release; distribution is unlimited.",
+      "tier": "own",
+      "flags": [
+        "tactical"
+      ],
+      "trim": {
+        "output": "Army-TC-3-21.75-2013-kit-trim.pdf",
+        "ranges": [
+          {
+            "pdfStart": 1,
+            "pdfEnd": 135,
+            "printed": "cover\u20138-5"
+          },
+          {
+            "pdfStart": 142,
+            "pdfEnd": 169,
+            "printed": "8-12\u201310-5"
+          },
+          {
+            "pdfStart": 171,
+            "pdfEnd": 173,
+            "printed": "10-7\u201310-9"
+          },
+          {
+            "pdfStart": 178,
+            "pdfEnd": 244,
+            "printed": "10-14\u201313-20"
+          },
+          {
+            "pdfStart": 277,
+            "pdfEnd": 287,
+            "printed": "15-15\u2013A-7"
+          },
+          {
+            "pdfStart": 289,
+            "pdfEnd": 308,
+            "printed": "A-9\u2013back cover"
+          }
+        ]
+      }
+    },
+    {
+      "id": "army-atp-3-21-8-infantry-rifle-platoon-and-squad-2024-c1",
+      "file": "Army-ATP-3-21.8-Infantry-Rifle-Platoon-and-Squad-2024-C1-2025.pdf",
+      "title": "Infantry Rifle Platoon and Squad (ATP 3-21.8), incorporating Change 1",
+      "publisher": "Headquarters, Department of the Army",
+      "edition": "2025-06-23",
+      "sha256": "2f8da7a0b91f42e02b3fd5cdaf818612dc9d6ce981f53fac5b009026c59b8700",
+      "origin": "url",
+      "url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN44065-ATP_3-21.8-001-WEB-3.pdf",
+      "licence": "DISTRIBUTION RESTRICTION: Approved for public release; distribution is unlimited.",
+      "tier": "own",
+      "flags": [
+        "tactical"
+      ],
+      "trim": {
+        "output": "Army-ATP-3-21.8-2024-C1-kit-trim.pdf",
+        "ranges": [
+          {
+            "pdfStart": 1,
+            "pdfEnd": 469,
+            "printed": "cover\u2013B-17"
+          },
+          {
+            "pdfStart": 475,
+            "pdfEnd": 522,
+            "printed": "B-23\u2013C-40"
+          },
+          {
+            "pdfStart": 555,
+            "pdfEnd": 598,
+            "printed": "E-1\u2013back cover"
+          }
+        ]
+      }
     }
   ]
 }
