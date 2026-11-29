@@ -21,7 +21,7 @@ Gradle build would make every worker slower, so the two sessions split by resour
 immediately. Do not wait to be asked. Before every new task, run `git fetch origin` and read your queue FROM
 ORIGIN (`git show origin/claude/hello-e9r4rq:docs/chatgpt-tasks/lane-X-queue.md`), because Claude reorders
 and adds tasks and your worktree's copy goes stale.** Read the task file first. If your queue is empty, say so in your report and
-run `python -I tools/chatgpt/idle_wait.py X` (your lane letter) until Claude adds more: **never end your turn idle**
+run `python -I C:/Users/ccie5/StudioProjects/Bastion/tools/chatgpt/idle_wait.py` from your worktree until Claude adds more: **never end your turn idle**
 (continuous loop, owner 2026-11-28; it checks origin every 10 min and returns within the hour).
 
 **Each lane's full ordered queue is in its own file. Read yours: `lane-a-queue.md` … `lane-e-queue.md`.**

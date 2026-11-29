@@ -2,14 +2,14 @@
 
 **Before every task: `git fetch origin` and read this file from origin (`git show origin/claude/hello-e9r4rq:docs/chatgpt-tasks/lane-d-queue.md`). Claude updates it.**
 
-**Continuous loop (owner, 2026-11-28): never end your turn idle.** When every task this file gives you is committed (or blocked and reported), run `python -I tools/chatgpt/idle_wait.py D`. Exit 0 = NEW WORK: re-read this file from origin and start. Exit 3 = STILL IDLE: run it again (that is the hourly check). If your shell kills long commands, use `--minutes 10` and repeat. A blocked task is not idleness: report it, then take the next unblocked task.
+**Continuous loop (owner, 2026-11-28): never end your turn idle.** When every task this file gives you is committed (or blocked and reported), run `python -I C:/Users/ccie5/StudioProjects/Bastion/tools/chatgpt/idle_wait.py` from your worktree (no letter: your worktree folder sets your lane; the main checkout always has the current script). Exit 0 = NEW WORK: re-read this file from origin and start. Exit 3 = STILL IDLE: run it again (that is the hourly check). If your shell kills long commands, use `--minutes 10` and repeat. A blocked task is not idleness: report it, then take the next unblocked task.
 
 **Python only: never run Gradle, `adb` or the emulator. No network.** Rules: `AGENTS.md`, `CLAUDE.md`. **Read-only on
 card and flow text and on the kit and manifest.** You write evidence, never wording. Claude reviews every finding and
 the owner decides. Work in order. When a task is committed, start the next one (standing order). Branch each from the
 previous one so `tools/safety-audit/` carries forward.
 
-**ORDER NOW (Claude, 16:35):** **`trap-identification-1`** (priority) → **`gated-docs-safety-1`** → `zim-safety-values-1` → `dosing-audit-2` → `historic-content-2` → `kit-audit-N` as kit batches land. Do **not** stop between tasks; when the list is done, run `idle_wait.py D`.
+**ORDER NOW (Claude, 16:35):** **`trap-identification-1`** (priority) → **`gated-docs-safety-1`** → `zim-safety-values-1` → `dosing-audit-2` → `historic-content-2` → `kit-audit-N` as kit batches land. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
 
 | # | Task | Spec |
 |---|---|---|

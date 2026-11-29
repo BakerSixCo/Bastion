@@ -11,7 +11,7 @@ handoff: any Claude session (Fable returns about 2026-11-30 03:00) can pick up f
 |---|---|---|
 | NPU | `tools/npu/run_queue.py` (background) | re-reads `tools/npu/queue.json` hourly (`--idle-poll`, default 3600 s) |
 | GPU | `run_queue.py --queue tools/gpu/queue.json` (background) | same, on the GPU queue |
-| Sessions 1–5 (lanes A–E) | standing order in each `lane-X-queue.md` | `python -I tools/chatgpt/idle_wait.py X`: fetches every 10 min, returns on a queue change or after 60 min, then runs again |
+| Sessions 1–5 (lanes A–E) | standing order in each `lane-X-queue.md` | `python -I C:/Users/ccie5/StudioProjects/Bastion/tools/chatgpt/idle_wait.py` run from the worktree (the folder sets the lane): fetches every 10 min, returns on a queue change or after 60 min, then runs again |
 | Claude | this cycle | at least hourly |
 
 ## Each cycle

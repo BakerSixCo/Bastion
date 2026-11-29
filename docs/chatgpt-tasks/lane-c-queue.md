@@ -2,14 +2,14 @@
 
 **Before every task: `git fetch origin` and read this file from origin (`git show origin/claude/hello-e9r4rq:docs/chatgpt-tasks/lane-c-queue.md`). Claude updates it.**
 
-**Continuous loop (owner, 2026-11-28): never end your turn idle.** When every task this file gives you is committed (or blocked and reported), run `python -I tools/chatgpt/idle_wait.py C`. Exit 0 = NEW WORK: re-read this file from origin and start. Exit 3 = STILL IDLE: run it again (that is the hourly check). If your shell kills long commands, use `--minutes 10` and repeat. A blocked task is not idleness: report it, then take the next unblocked task.
+**Continuous loop (owner, 2026-11-28): never end your turn idle.** When every task this file gives you is committed (or blocked and reported), run `python -I C:/Users/ccie5/StudioProjects/Bastion/tools/chatgpt/idle_wait.py` from your worktree (no letter: your worktree folder sets your lane; the main checkout always has the current script). Exit 0 = NEW WORK: re-read this file from origin and start. Exit 3 = STILL IDLE: run it again (that is the hourly check). If your shell kills long commands, use `--minutes 10` and repeat. A blocked task is not idleness: report it, then take the next unblocked task.
 
 **PC-light: one JVM at a time with `-Xmx1g`, plain `javac`/`java`; never Gradle, `adb` or the emulator. No app-code
 changes, no network.** Rules: `AGENTS.md`, `CLAUDE.md`. Stay off card/flow text, `ai/CheckedAnswer.kt` (read only
 where a task says so), `ai/QueryPlan.kt`, Meshtastic device pages and route math. Work in order. When a task is
 committed, start the next one (standing order). Branch each from the previous one so `tools/pdftext/` carries forward.
 
-**ORDER NOW (Claude, 15:20):** **`stream-order-override-1`** → **`surgical-trim-evidence-1`** → `normalize-fix-2-prototype` → `big-pdf-import-1` → `kit-text-N` as kit batches land. Do **not** stop between tasks; when the list is done, run `idle_wait.py C`.
+**ORDER NOW (Claude, 15:20):** **`stream-order-override-1`** → **`surgical-trim-evidence-1`** → `normalize-fix-2-prototype` → `big-pdf-import-1` → `kit-text-N` as kit batches land. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
 
 | # | Task | Spec |
 |---|---|---|
