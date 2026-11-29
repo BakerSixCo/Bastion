@@ -282,5 +282,105 @@
       30
     ],
     "reason": "PdfBox interleaves separate numbered eye-irrigation procedure captions on both physical pages. The original layout scopes the device instructions and pH endpoint to specific captions. Hold the two flattened pages."
+  },
+  {
+    "file": "JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf",
+    "pages": [
+      20,
+      21
+    ],
+    "reason": "P. 20 prints adult ceftriaxone prophylaxis in mg rather than the 1,000-fold larger matched TBI prophylaxis source unit. P. 21's cefazolin mass bands leave the interval from 80 to under 81 kg unclassified."
+  },
+  {
+    "file": "JTS-K9-Normal-Clinical-Parameters-2025.pdf",
+    "pages": [
+      3
+    ],
+    "reason": "The fallback PDF text layer moves the bicarbonate ion charge to the line before the positive venous value. The original table keeps the charge with HCO3 and places results in labeled arterial and venous columns."
+  },
+  {
+    "file": "JTS-CPG-Frostbite_and_Immersion_Foot_Care_26_Jan_2017_ID_59.pdf",
+    "pages": [
+      3,
+      6
+    ],
+    "reason": "The original pages give a warmer frostbite rewarming bath range than Army TB MED 508 (2026), p. 51, in matched frostbite bath scope. Maintain the separate no-refreezing condition."
+  },
+  {
+    "file": "JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf",
+    "pages": [
+      3,
+      10
+    ],
+    "reason": "The printed out-of-range temperature triggers use mutually exclusive conditions joined by and. P. 9 uses or and identifies the non-core measurement. P. 10 also changes the lower threshold."
+  },
+  {
+    "file": "JTS-CPG-Nursing_Interventions_PCC_08_July_2025_ID70_v1.1.pdf",
+    "pages": [
+      19
+    ],
+    "reason": "The text converts a cited per-hour change in mortality odds into a 48-hour percentage change in mortality risk without preserving the outcome measure or stating a model."
+  },
+  {
+    "file": "JTS-CPG-Ocular_Injuries_Vision-Threatening_Conditions_PFC_01_Dec_2017_ID66.pdf",
+    "pages": [
+      15
+    ],
+    "reason": "The measured ocular irrigation endpoint is printed as exactly pH 7. The newer JTS Eye Trauma device-specific instructions use a 7.0–7.5 endpoint range. Hold the exact endpoint as a standalone rule pending method-specific review."
+  },
+  {
+    "file": "JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf",
+    "pages": [
+      38
+    ],
+    "reason": "PdfBox joins an open-fracture contamination qualifier to the next column's allergy heading, and puts the remaining word on the wrong row. The original table uses separate cells."
+  },
+  {
+    "file": "JTS-CPG-Sepsis_Management_PFC_28_Oct_2020_ID83.pdf",
+    "pages": [
+      24
+    ],
+    "reason": "The original IV-push reference combines a separately timed intermittent-dose statement with a continuous-rate-looking 10-minute statement. The intended relation is unclear, and a literal full-interval calculation does not equal an individual dose."
+  },
+  {
+    "file": "JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf",
+    "pages": [
+      16,
+      17
+    ],
+    "reason": "P. 17 prints an unresolved 33% sodium chloride diluent in a product-specific antivenom row. P. 16 interleaves clinical signs and the corresponding management column in cached text."
+  },
+  {
+    "file": "JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf",
+    "pages": [
+      7,
+      10,
+      11,
+      20
+    ],
+    "reason": "P. 7's specialist temporary hyperventilation value differs from the JTS PCC 2021 matched setting. Pp. 10–11 give a printed six-unit estimate that does not reproduce the stated threshold under the source's own per-unit approximation. P. 20 also flattens independent treatment columns and repeats the p. 7 temporary target."
+  },
+  {
+    "file": "JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf",
+    "pages": [
+      4,
+      21
+    ],
+    "reason": "The original wound solution box equates incompatible tsp and mL amounts, and the later dilution does not reproduce the adjacent stated concentration under the printed stock strength and dilution. P. 21 omits the product-specific HRIG diluent exception and the additional visit for immunocompromised patients."
+  },
+  {
+    "file": "JTS-CPG-Snakebite_Envenomation_CPG_ID81_26_Apr_2026_v1.1.pdf",
+    "pages": [
+      11,
+      18
+    ],
+    "reason": "P. 11 places an adult-sized fixed fluid parenthetical beside a weight-based bolus after separate adult and pediatric lines, without identifying the adult scope. The short evacuation-to-antivenom assertion is unsafe as a standalone excerpt. It needs the specialist symptom and product context and the clinically monitored asymptomatic pathway, which the p. 8 text layer omits."
+  },
+  {
+    "file": "JTS-CPG-Orthopaedic_Trauma_Extremity_Fractures_ID56_22_Jun_2026.pdf",
+    "pages": [
+      6
+    ],
+    "reason": "The short open-fracture prophylaxis row gives a coverage-based stopping condition without the final-fixation qualifier on p. 5. The hold targets isolated retrieval of the shortened row."
   }
 ]
