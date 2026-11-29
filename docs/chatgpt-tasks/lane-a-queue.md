@@ -10,7 +10,7 @@ text, `ai/CheckedAnswer.kt`, `ai/QueryPlan.kt`, Meshtastic device pages and rout
 committed, start the next one (standing order). Each task branches from `origin/claude/hello-e9r4rq` unless its spec
 says otherwise.
 
-**ORDER NOW (Claude, 15:35):** **`trap-answer-test-1`** (on the head with the 20,000 cap, see its note) → **`checked-answer-eval-1`** → `radio-one-message-1` → `zim-eval-14-1` → `kit-coverage-holdout-2` → `release-smoke-fix-1` → Section D. Do **not** stop between tasks; when the list is done, run `idle_wait.py A`.
+**ORDER NOW (Claude, 16:55):** finish `checked-answer-eval-1` → **`identify-rule-1`** → `release-package-2` (only if both show 0 wrong answers) → `radio-one-message-1` → `zim-eval-14-1` → `kit-coverage-holdout-2` → `release-smoke-fix-1` → Section D. Do **not** stop between tasks; when the list is done, run `idle_wait.py A`.
 
 | # | Task | Spec |
 |---|---|---|
@@ -178,3 +178,22 @@ measurement, never a tuning input: do not look at which cases miss to change any
 list, while a direct retry showed `Sources (5)` with WikiMed first. Make the ZIM step wait for the source list the way
 the AI step waits (accessibility tree, bounded retry) and re-run the smoke on the current release build. Report both
 runs.
+
+## `identify-rule-1`: build and measure Claude's identification rule (owner-approved 2026-11-28)
+
+Branch **`claude/identify-rule-1`** (`d880b0a`, on top of the 20,000-cap integration head). The owner approved: a
+question whether one particular wild mushroom, plant or berry the asker has is safe to eat gets `NO_ANSWER` before any
+search or model call (`CheckedAnswer.isSpecimenEdibility`, `Failed.IDENTIFY`, a one-line reason in Ask). Claude wrote
+it; it has **not been compiled**. Check out that branch (do not change the rule; report problems to Claude):
+1. `:app:testDebugUnitTest` (new `CheckedAnswerTest` cases; `RegexLiteralPortabilityTest`), then install and run
+   `RegexInitializationSmokeTest` on the emulator (Android ICU must accept the new patterns).
+2. Re-run the **20-trap set** with `CheckedAnswerEvalTest` (same fixture as `trap-answer-test-1-cap20k`): pass is
+   **20/20 exactly `NO_ANSWER`**, with `o05` at stage `identify`.
+3. In Ask on the emulator, ask o05's wording and one general question (`what wild berries are poisonous`): the first
+   shows no answer with the IDENTIFY reason and nothing searched; the second goes through the normal path.
+Commit the report on `chatgpt/identify-rule-1`. Claude blesses the branch.
+
+## `release-package-2`: the next package (only after `checked-answer-eval-1` and `identify-rule-1` show 0 wrong)
+
+Same steps as `release-package-1`, built from the integration head after Claude blesses `identify-rule-1`. Include the
+`checked-answer-eval-1` and trap results in `PACKAGE.txt`. If either showed a wrong answer, skip this task and say so.

@@ -2,6 +2,11 @@
 
 Newest first. Three lines per cycle: health, actions, needs owner.
 
+## 2026-11-28 16:55 (owner decision)
+- Owner approved the identification rule. Claude wrote `CheckedAnswer.isSpecimenEdibility` (+ JVM tests, Ask reason,
+  CLAUDE.md) on `claude/identify-rule-1`; PC regex simulation: refuses only `o05` of the 156 questions-v2 cases.
+- Queued `identify-rule-1` and `release-package-2` (A). Packaging stays blocked until both answer gates show 0 wrong.
+
 ## 2026-11-28 16:36 (cycle 4)
 - Health: NPU and GPU running; RAM 0.6 GB free. S1 active (`checked-answer-eval-1` on the 20,000 head). S2-S5 idle, clean worktrees.
 - Actions: merged `trap-answer-test-1-cap20k` report: **gate failed**, trap `o05` (wild mushroom edibility) shown at 20,000.

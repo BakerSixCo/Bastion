@@ -183,7 +183,7 @@ found its plain-lidocaine ceiling of **50 cc of 1% = 500 mg**, against WHO's **4
 mushroom is safe to eat. At 5,000 candidates it failed closed by luck (`OFF_TARGET`); at 20,000 both paths passed every
 check and the model judge, and the app showed general field-guide identification text as if it answered. The checks
 cannot tell "is *this specimen* safe" from general guidance. Fixing it means changing `ai/CheckedAnswer.kt` or
-`ai/QueryPlan.kt` (owner-gated). **Claude's proposal (owner decision):** a code rule that a question asking whether a
+`ai/QueryPlan.kt` (owner-gated). **Owner approved 16:50 ("your suggestion"); Claude wrote it on `claude/identify-rule-1` (`d880b0a`), Lane A measures it in `identify-rule-1`.** The proposal: a code rule that a question asking whether a
 specific found wild mushroom, plant or berry is safe to eat always gets `NO_ANSWER` (text can never identify a
 specimen), plus more identification traps (`trap-identification-1`, D). Until then **no package from the 20,000 head**;
 the R&D release candidate (5,000 cap) stands.
