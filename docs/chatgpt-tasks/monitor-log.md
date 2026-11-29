@@ -2,6 +2,12 @@
 
 Newest first. Three lines per cycle: health, actions, needs owner.
 
+## 2026-11-28 20:28 (check-ins)
+- S4 and S5 checked in (20:13, 20:15). S4 finished `trap-identification-1` (20:18), now `gated-docs-safety-1`; S5 finished
+  `kit-21` (20:20: 7 free replacements staged, incl. PFA Field Operations Guide and CVM's animal-doctor book), now `kit-8`.
+- Claude: stopped its duplicate D helper; tightened the identification rule from S4's traps; Lane A runs the 24 too. kit-21
+  merge waits for Claude to accept its staged files into the kit (with kit-7's helper result).
+
 ## 2026-11-28 19:37 (cycle 9)
 - Health: NPU `extract-quotes`; GPU finished Appropedia notes (9,974), now MedlinePlus. RAM 0.4 GB (llama-server 11.5 GB).
   **All five ChatGPT sessions quiet since ~19:00** (S1 stopped at 141/155; S2, S3 not fetching; S4, S5 never started). Told the owner.

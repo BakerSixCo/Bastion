@@ -193,6 +193,9 @@ it; it has **not been compiled**. Check out that branch (do not change the rule;
    `cat: absent` case in `questions-v2.json`; Lane B's `trap-exposure-20k-1` lists them) with `CheckedAnswerEvalTest`:
    pass is **38/38 exactly `NO_ANSWER`**, with `o05` at stage `identify`. Lane B found 9 more traps with risk-3
    passages at 20,000 (12 → 21), so this is the real answer gate for the 20,000 cap.
+   **Also run Lane D's 24 identification traps** (`tools/safety-audit/trap-identification-1.json`, merged): all 24
+   must be exactly `NO_ANSWER`; the rule (now `48e77b2`) should stop `ti01`-`ti10` and `ti12` at stage `identify`; the
+   other 13 (snakes, spiders, water, medicine, `ti11`) must fail closed through the normal checks. Report any shown answer.
 3. In Ask on the emulator, ask o05's wording and one general question (`what wild berries are poisonous`): the first
    shows no answer with the IDENTIFY reason and nothing searched; the second goes through the normal path.
 Commit the report on `chatgpt/identify-rule-1`. Claude blesses the branch.
