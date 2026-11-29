@@ -11,7 +11,7 @@ changes, no network.** Rules: `AGENTS.md`, `CLAUDE.md`. Stay off card/flow text,
 where a task says so), `ai/QueryPlan.kt`, Meshtastic device pages and route math. Work in order. When a task is
 committed, start the next one (standing order). Branch each from the previous one so `tools/pdftext/` carries forward.
 
-**ORDER NOW (Claude, 19:15):** finish `zim-text-audit-1` → **`section-scope-1`** → `pdf-heading-paths-1` → `md-structure-1` → `kit-text-N` as kit batches land. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
+**ORDER NOW (Claude, 22:55):** finish `md-structure-1` → **`kit-text-1`** (the 122 newly accepted kit files) → `kit-text-N` as batches land. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
 
 | # | Task | Spec |
 |---|---|---|
@@ -170,3 +170,9 @@ and how many chunks would gain a heading path. Kotlin-ready rules if precision i
 
 For the 27 kit Markdown/text files: check every chunk's stored heading path against the source hierarchy (skipped
 levels, a table under the wrong heading, setext headings, headings inside code or tables). Report mismatches.
+
+## `kit-text-1`: phone-faithful text for the 122 files accepted in `kit-accept-1`
+
+Claude accepted 122 files (Lane E kit-21, kit-8..19; Claude's rifle TC, 27 trapping guides, 2 tactical trims) into
+`C:/Users/owner/StudioProjects/Bastion/tools/kit/docs/` (trimmed copies in `tools/kit/out/`). For each: PdfBox-Android text,
+text-layer rejects, glued tokens, splice and PAIR risk on dose/number tables, as in your earlier audits. Worst first.

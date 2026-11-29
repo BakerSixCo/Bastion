@@ -2,6 +2,12 @@
 
 Newest first. Three lines per cycle: health, actions, needs owner.
 
+## 2026-11-28 22:55 (cycle 14)
+- Health: NPU running; **GPU queue stopped by Claude at 22:50** (window for Lane B's PC answer gate; RAM 0.5 -> 10 GB free).
+  S1 on `identify-rule-1` (device), S3, S4 working; S2 and S5 idle -> refilled.
+- Actions: merged kit-accept-1 (122 files, verify 267/0), `pc-answer-eval-1`, `section-scope-1`, `pdf-heading-paths-1`,
+  `wrong-answer-sources-1`, `answer-block-list-1`, `kit-audit-3`. Queued B qualifier/scope checks, C `kit-text-1`, E kit-28/29.
+
 ## 2026-11-28 22:20 (cycle 13)
 - Health: NPU, GPU running; RAM 1.1 GB. **All five sessions checked in** (S1 21:49 on `identify-rule-1`, S2 22:07, S3 21:46);
   S4 and S5 idle again after finishing their queues.

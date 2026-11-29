@@ -12,7 +12,7 @@ math. **Never look at or tune on `tools/model-eval/kit-coverage-v1-holdout.json`
 committed, start the next one (standing order). Branch each task from the previous task's branch so your mirror
 carries forward.
 
-**ORDER NOW (Claude, 22:45):** finish `wrong-answer-causes-1` → **`pc-answer-eval-1`** (priority: takes the answer gate off the emulator) → `reference-tier-answers-1`. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
+**ORDER NOW (Claude, 22:55):** **`pc-answer-eval-1` live parity run: the GPU is yours now** (Claude stopped the GPU queue at 22:50; about 10 GB RAM free; start the pinned E2B llama-server from `tools/kit/pc-eval/` and run all 155) → `qualifier-check-1` → `scope-check-1`. When the parity run ends, say so in your report (Claude restarts the GPU queue). Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
 
 | # | Task | Spec |
 |---|---|---|
@@ -212,3 +212,17 @@ and blocks Lane A, the only emulator lane. Your mirror already reproduces the de
 If agreement is high, this becomes the fast answer gate (minutes per change), and the emulator only confirms finalists.
 Never use the holdout.
 
+## `qualifier-check-1`: can code catch a dropped qualifier? (PC prototype, read-only on app code)
+
+`wrong-answer-causes-1`: 7 of the 18 wrong answers dropped a qualifier that **was in the cited passage** ("for
+partial-thickness burns", "in a medical facility"). Prototype a code check in the style of `CheckedAnswer.check`: find
+governing conditions in the cited source sentence an answer reuses (if/when/for/only/unless/except/in X setting,
+population words), and fail when the answer reuses the instruction without the condition. Measure on the 43 shown
+answers of `checked-answer-eval-1`: wrong caught, supported lost. Report the rule and numbers; changing
+`CheckedAnswer.kt` is the owner's decision.
+
+## `scope-check-1`: catch the neighbouring-condition answers
+
+9 of the 18 wrong answers used evidence from the wrong scope (cold stress for hypothermia symptoms, another diagnosis's
+treatment). Prototype a check comparing the question's subject with the cited passage's heading path / article title
+(e.g. require the question's condition term in the passage's title or heading when one exists). Same measurement.

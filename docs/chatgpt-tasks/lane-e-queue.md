@@ -11,7 +11,7 @@ downloads.** Rules: `AGENTS.md`, `CLAUDE.md`. **No app-code changes.** Every res
 and every report states what the simulator does not model. Work in order. When a task is committed, start the next
 one (standing order). Branch each from the previous one so `tools/meshsim-eval/` carries forward.
 
-**ORDER NOW (Claude, 22:20):** **`kit-25`** → `kit-26` → `kit-27` (`kit-20` waits for the owner's regions; `kit-11b` is an optional owner download). Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
+**ORDER NOW (Claude, 22:55):** **`kit-28`** → `kit-29` (`kit-20` waits for the owner's regions; `kit-11b` is an optional owner download). Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
 
 | # | Task | Spec |
 |---|---|---|
@@ -113,3 +113,14 @@ typically CC BY-NC-SA 3.0 IGO), and any current U.S. government paediatric emerg
 
 `kit-audit-2` found a human rabies vaccination stopping rule inside a veterinary reference. Stage current CDC rabies
 exposure assessment and post-exposure prophylaxis guidance (public domain) and WHO rabies guidance if free to share.
+
+## `kit-28`: current sources for the historic-only topics still uncovered
+
+`historic-only-topics-1` listed 10 topics covered only by dated documents; `kit-17` addressed butchering and food
+safety. Check the rest against `tools/kit/sources.json` and stage current official or free-to-share sources for any
+topic still only historic.
+
+## `kit-29`: Spanish-language first aid and health (official, free)
+
+Spanish editions of official public-health material: MedlinePlus en español topics as PDFs where offered, CDC
+Spanish emergency/first-aid fact sheets, Ready.gov en español household preparedness. Record licence and edition.

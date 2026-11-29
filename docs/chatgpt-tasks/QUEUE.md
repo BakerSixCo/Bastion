@@ -185,6 +185,13 @@ is owner-gated (not in the manifest, so historic enforcement cannot reach it) bu
 found its plain-lidocaine ceiling of **50 cc of 1% = 500 mg**, against WHO's **4 mg/kg (240 mg at 60 kg)**. Lane D's
 `gated-docs-safety-1` audits all 8 gated documents.
 
+**Why the 18 answers were wrong (`wrong-answer-causes-1`, `wrong-answer-sources-1`, 22:30):** 9 used evidence from the
+wrong scope (a neighbouring condition), 7 dropped a qualifier that was in the cited passage, 2 blended sources; only 1
+source (m34) disagrees with current official guidance. **Restricting WikiMed would fix only 4 of 18 and costs supported
+answers (12 → 9): not the fix.** Next: PC prototypes `qualifier-check-1` and `scope-check-1` (B); the answer-path change is
+the owner's decision once they are measured. **GPU paused 22:50** for Lane B's PC answer-gate parity run (`pc-answer-eval-1`);
+Claude restarts the GPU queue when it ends.
+
 **Answer gate, confirmed (`checked-answer-eval-1`, Session 1, 22:00): at 20,000 candidates 43 shown, 18 wrong, 8 weak,
 17 supported (absent: 1 shown of 21).** Wrong answers mostly drop a qualifier, answer a neighbouring condition or blend
 sources; most cite WikiMed. Packaging stays blocked. Next: `checked-answer-eval-5k` (A) decides whether the cap caused it;
