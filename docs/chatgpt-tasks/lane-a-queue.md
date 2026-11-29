@@ -278,7 +278,7 @@ articles stay readable in the Library and in search results, but are **never use
    path>", "reason": "..."}]`, with Claude's first three entries: `wwwnc.cdc.gov_en_all` +
    `wwwnc.cdc.gov/travel/yellowbook/2024/environmental-hazards-risks/extremes-of-temperature` (heat-stroke conversion
    error; frostbite bath 104-108 °F vs TB MED 508 2026), and `wikipedia_en_medicine` + `Boil-water_advisory` (altitude
-   cutoff). Claude maintains the list. **Extended by Claude 21:15 to printed dose errors in kit PDFs** (Lane D
+   cutoff). Claude maintains the list. **The paste-ready list is `docs/chatgpt-tasks/answer-block-list-1.json`** (Lane D, merged: 1 ZIM article + 8 PDFs, 21 pages; add the 2 Yellow Book/WikiMed articles above if missing). **Extended by Claude 21:15 to printed dose errors in kit PDFs** (Lane D
    `dosing-audit-2`): entries may also be `{"file": "<kit filename>", "pages": [..], "reason": "..."}` and every chunk of
    those physical pages is kept out of AI answers. First entries: `JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf`
    page 20 (**"Ceftriaxone 2mg IV q24h"**, a printed dose error in a current official source; the number check cannot
