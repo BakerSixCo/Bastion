@@ -2273,6 +2273,360 @@
         "source-url-unrecorded",
         "licence-unconfirmed"
       ]
+    },
+    {
+      "id": "fda-disaster-medicine",
+      "file": "reference/FDA-Safe-Drug-Use-After-Natural-Disaster.md",
+      "title": "Safe Drug Use After a Natural Disaster",
+      "publisher": "U.S. Food and Drug Administration",
+      "edition": "2026-09-01",
+      "sha256": "706e8dcb9a1d4d1a4ab2bd5741305e317746cc30f21ebd9960b50498c2031403",
+      "origin": "derived",
+      "url": "https://www.fda.gov/drugs/emergency-preparedness-drugs/safe-drug-use-after-natural-disaster",
+      "licence": "U.S. public-domain federal publication. No separate work notice.",
+      "tier": "reference",
+      "flags": [],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://www.fda.gov/drugs/emergency-preparedness-drugs/safe-drug-use-after-natural-disaster SHA-256 33b71247610c480c136ebd61f0b5133fe085d4884ff5fe39e6e5c14dcffabaa2",
+        "HTML content id main-content"
+      ]
+    },
+    {
+      "id": "fda-insulin-pump-backup",
+      "file": "reference/FDA-Insulin-Pump-Backup-and-Preparedness.md",
+      "title": "Insulin Pumps \u2014 Tips for Using Your Insulin Pump at Home",
+      "publisher": "U.S. Food and Drug Administration",
+      "edition": "2024-10-15",
+      "sha256": "49dd2c80e9cb9b0d13e9551270b3ef3212df10730175edd18e24727869a73163",
+      "origin": "derived",
+      "url": "https://www.fda.gov/medical-devices/infusion-pumps/insulin-pumps-tips-using-your-insulin-pump-home",
+      "licence": "U.S. public-domain federal publication. No separate work notice.",
+      "tier": "reference",
+      "flags": [],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://www.fda.gov/medical-devices/infusion-pumps/insulin-pumps-tips-using-your-insulin-pump-home SHA-256 d4b87e83f59e570e91cea3900e652d13cba4f89b24cd82262bc631a16b6e828a",
+        "HTML content id main-content"
+      ]
+    },
+    {
+      "id": "nhlbi-blood-pressure-continuity",
+      "file": "reference/NHLBI-Living-with-High-Blood-Pressure.md",
+      "title": "Living With High Blood Pressure",
+      "publisher": "NIH National Heart, Lung, and Blood Institute",
+      "edition": "2024-04-30",
+      "sha256": "fc3f41467f43a9feded749dd8c407dc8a7d841f02bc6494a2e80983fa89e0ec1",
+      "origin": "derived",
+      "url": "https://www.nhlbi.nih.gov/health/high-blood-pressure/living-with",
+      "licence": "U.S. public-domain federal publication. No separate work notice.",
+      "tier": "reference",
+      "flags": [],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://www.nhlbi.nih.gov/health/high-blood-pressure/living-with SHA-256 f1442074f9af777a213dd66a15122396ea8b4e13a919df11e282374cf86c28a4",
+        "HTML content class node--type-health-topics"
+      ]
+    },
+    {
+      "id": "cdc-epilepsy-archived",
+      "file": "reference/CDC-Epilepsy-Disaster-Preparedness-2023.md",
+      "title": "Epilepsy & Disaster Preparedness \u2014 Archived CDC Guidance",
+      "publisher": "U.S. Centers for Disease Control and Prevention",
+      "edition": "2023-03-29",
+      "sha256": "d6617a46aebcd61c696c285b000ac7cfd843778704a4a9af0b1c7cd61243c284",
+      "origin": "derived",
+      "url": "https://archive.cdc.gov/www_cdc_gov/epilepsy/emergency/index.htm",
+      "licence": "U.S. public-domain federal publication. No separate work notice.",
+      "tier": "reference",
+      "flags": [],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://archive.cdc.gov/www_cdc_gov/epilepsy/emergency/index.htm SHA-256 64d972be229383729981536195ff9649e4d7e30e19df40f48bf8da6a6e168976",
+        "HTML content class order-lg-2"
+      ]
+    },
+    {
+      "id": "nhs-child-dehydration",
+      "file": "reference/NHS-Dehydration-2026.md",
+      "title": "Dehydration",
+      "publisher": "NHS",
+      "edition": "2026-05-01",
+      "sha256": "ff296a4bdcf9e32ab9fc28d1478057238d2c95ea4e1cff8f294e73d8f4d3fcb4",
+      "origin": "derived",
+      "url": "https://www.nhs.uk/conditions/dehydration/",
+      "licence": "Crown copyright, Open Government Licence v3.0; source attribution and notice included.",
+      "tier": "reference",
+      "flags": [],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://www.nhs.uk/conditions/dehydration/ SHA-256 b726be1fc84bad508774f35df87004bf62add63dc009c74594385bc5daf4498d",
+        "HTML content id maincontent"
+      ]
+    },
+    {
+      "id": "ukhsa-outbreak-local-health",
+      "file": "reference/UKHSA-Communicable-Disease-Outbreak-Management-2026.md",
+      "title": "Communicable Disease Outbreak Management Guidance",
+      "publisher": "UK Health Security Agency",
+      "edition": "2026-07-29",
+      "sha256": "2d2892a12fbe905cf90f2cd355d17bef30d7053ecf289cdc5fffd4981436fa04",
+      "origin": "derived",
+      "url": "https://www.gov.uk/government/publications/communicable-disease-outbreak-management-guidance/communicable-disease-outbreak-management-guidance-principles-to-support-local-health-protection-systems",
+      "licence": "Crown copyright, Open Government Licence v3.0; source attribution and notice included.",
+      "tier": "reference",
+      "flags": [],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://www.gov.uk/government/publications/communicable-disease-outbreak-management-guidance/communicable-disease-outbreak-management-guidance-principles-to-support-local-health-protection-systems SHA-256 cda0258ab0460457cd07b0d7dff65485692bab52174505ea65cceec89cb3832c",
+        "HTML content class govspeak"
+      ]
+    },
+    {
+      "id": "ukhsa-shigella",
+      "file": "reference/UKHSA-Shigella-Dysentery-2026.md",
+      "title": "What Is Shigella? How Do You Catch It and How Can It Be Avoided?",
+      "publisher": "UK Health Security Agency",
+      "edition": "2026-03-26",
+      "sha256": "c310c63b8a3c786fe77ec26dead2a550a4531f42960f91a24586ecbae308d3fa",
+      "origin": "derived",
+      "url": "https://ukhsa.blog.gov.uk/2026/03/26/what-is-shigella-how-do-you-catch-it-and-how-can-it-be-avoided/",
+      "licence": "Crown copyright, Open Government Licence v3.0; source attribution and notice included.",
+      "tier": "reference",
+      "flags": [],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://ukhsa.blog.gov.uk/2026/03/26/what-is-shigella-how-do-you-catch-it-and-how-can-it-be-avoided/ SHA-256 d228997bbfa69e13d226a928018192d7c1c1accb7e7e2e988ff5dac6fab1c6e6",
+        "HTML content class entry-content"
+      ]
+    },
+    {
+      "id": "doe-whole-house-weatherize",
+      "file": "reference/DOE-Whole-House-Weatherization.md",
+      "title": "Whole-House Weatherization",
+      "publisher": "U.S. Department of Energy",
+      "edition": "2025-03-31",
+      "sha256": "9c9c44a74f4e9a9efeb3dc79880543f40597bb1a67501d36b214ba66463198e4",
+      "origin": "derived",
+      "url": "https://www.energy.gov/cmei/scep/wap/whole-house-weatherization",
+      "licence": "U.S. public-domain federal publication. No separate work notice.",
+      "tier": "reference",
+      "flags": [],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://www.energy.gov/cmei/scep/wap/whole-house-weatherization SHA-256 35680916ef7659b422c806d21b695acc20aeebdc0fea9386f31107a047971be2",
+        "HTML content id main-content"
+      ]
+    },
+    {
+      "id": "fda-pets-disaster",
+      "file": "reference/FDA-Take-Care-of-Pets-Before-Disaster.md",
+      "title": "Take Care of Your Pets Before Disaster Strikes",
+      "publisher": "U.S. Food and Drug Administration",
+      "edition": "2024-05-22",
+      "sha256": "9bb6b6fd267cc15388b9a788e439de022b7bca06b4f584ca2f80de55c5711228",
+      "origin": "derived",
+      "url": "https://www.fda.gov/animal-veterinary/animal-health-literacy/take-care-your-pets-disaster-strikes",
+      "licence": "U.S. public-domain federal publication. No separate work notice.",
+      "tier": "reference",
+      "flags": [],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://www.fda.gov/animal-veterinary/animal-health-literacy/take-care-your-pets-disaster-strikes SHA-256 f7adf51588e4262b1f833e985e281b29afb45876ecc0948ede17b4a300f6e6ed",
+        "HTML content id main-content"
+      ]
+    },
+    {
+      "id": "fda-soap-use",
+      "file": "reference/FDA-Frequently-Asked-Questions-on-Soap.md",
+      "title": "Frequently Asked Questions on Soap",
+      "publisher": "U.S. Food and Drug Administration",
+      "edition": "2024-08-20",
+      "sha256": "f740d4dda6e0480fd65996cdcfa1db2aa6b7c9335e9539f24cf02fa4e8deeb65",
+      "origin": "derived",
+      "url": "https://www.fda.gov/cosmetics/cosmetic-products/frequently-asked-questions-soap",
+      "licence": "U.S. public-domain federal publication. No separate work notice.",
+      "tier": "reference",
+      "flags": [],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://www.fda.gov/cosmetics/cosmetic-products/frequently-asked-questions-soap SHA-256 ab5b0eb298855425ce03ea5fb630cbc0dd1f54d466d5cf5d3f814bd1b2f5161d",
+        "HTML content id main-content"
+      ]
+    },
+    {
+      "id": "who-diarrhoea-wash-summary",
+      "file": "reference/WHO-WASH-IPC-Infectious-Diarrhoea-Summary.pdf",
+      "title": "WASH and IPC for Infectious Diarrhoea in Health-Care Settings \u2014 A Summary",
+      "publisher": "World Health Organization",
+      "edition": "2025-02-18",
+      "sha256": "966ab9516414631fadc776f19c33b58d29d1fc7e71b2cf3ff48742bb0f557f5d",
+      "origin": "url",
+      "url": "https://cdn.who.int/media/docs/default-source/ipc---wash/who_whe_infectious_diarrhoea_summary-%283%29-%281%29.pdf",
+      "licence": "WHO publication under CC BY-NC-SA 3.0 IGO publisher terms. No separate notice on the one-page summary.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "epa-wildfire-smoke-at-risk",
+      "file": "reference/EPA-Wildfire-Smoke-At-Risk-2026.pdf",
+      "title": "Wildfire Smoke \u2014 At-Risk Groups",
+      "publisher": "U.S. Environmental Protection Agency",
+      "edition": "2026-06",
+      "sha256": "ade46b31b408d70604c3d9bda1ce8f9f378c9818961316ff80e1a1c5fc8d17ee",
+      "origin": "url",
+      "url": "https://www.epa.gov/system/files/documents/2026-06/at-risk-groups-factsheet.pdf",
+      "licence": "EPA terms permit noncommercial, scientific and educational distribution for agency material without a separate restriction.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "epa-asthma-action-plan",
+      "file": "reference/EPA-Asthma-Action-Plan.pdf",
+      "title": "Asthma Action Plan",
+      "publisher": "U.S. Environmental Protection Agency; National Heart, Lung, and Blood Institute",
+      "edition": "2020-12",
+      "sha256": "07ee97b0988376c025884fa52ff79aacf034051831106b76d5da7badd9a9cff3",
+      "origin": "url",
+      "url": "https://www.epa.gov/system/files/documents/2023-04/Asthma-Action-Plan-2020_rev_508.pdf",
+      "licence": "EPA terms permit noncommercial, scientific and educational distribution for agency material without a separate restriction.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "nrcs-urban-soil-health",
+      "file": "reference/USDA-NRCS-TN470-04-Urban-Soil-Health-2024.pdf",
+      "title": "Conservation Practices for Soil Health in Urban and Small-Scale Agriculture, TN 470-04",
+      "publisher": "USDA Natural Resources Conservation Service",
+      "edition": "2024-05",
+      "sha256": "17ae0800bdeefe7367a1242a7abdd8868b4d6c7803896acc60d94f7a9d4feaa5",
+      "origin": "url",
+      "url": "https://directives.nrcs.usda.gov/sites/default/files2/1714580563/TN%20470-04%20Conservation%20Practices%20for%20Soil%20Health%20in%20Urban%20and%20Small%20Scale%20Agriculture.pdf",
+      "licence": "U.S. public-domain federal publication. No separate work notice.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "msu-composting-gardener",
+      "file": "reference/MSU-Composting-Mississippi-Gardener-P1782.pdf",
+      "title": "Composting for the Mississippi Gardener, Publication 1782",
+      "publisher": "Mississippi State University Extension Service",
+      "edition": "2021",
+      "sha256": "88e8311c6134aec36555bd5d17749b5619081fb033b1b50da776e4c54cfcd204",
+      "origin": "url",
+      "url": "https://extension.msstate.edu/sites/default/files/publications/P1782_web.pdf",
+      "licence": "Copyright by Mississippi State University; intact copying and distribution allowed for attributed nonprofit education.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "msu-meat-goat-native",
+      "file": "reference/MSU-Meat-Goat-Management-P2781.pdf",
+      "title": "Meat Goat Management, Publication 2781",
+      "publisher": "Mississippi State University Extension Service",
+      "edition": "2025-06",
+      "sha256": "7d01ef11fc0f7f536709a1724e7a6508317198a0f18361d91a38facc469aae1c",
+      "origin": "url",
+      "url": "https://extension.msstate.edu/sites/default/files/2025-08/P2781_web.pdf",
+      "licence": "Copyright by Mississippi State University; intact copying and distribution allowed for attributed nonprofit education.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "ndsu-food-storage-guide",
+      "file": "reference/NDSU-Food-Storage-Guide-FN579.pdf",
+      "title": "Food Storage Guide, FN579",
+      "publisher": "North Dakota State University Extension",
+      "edition": "2020-05",
+      "sha256": "c476864f6b00fb28b9696dbdfe973c2d8624ac9a11826c115bbb4c1b4fef2686",
+      "origin": "url",
+      "url": "https://www.ndsu.edu/agriculture/sites/default/files/2022-08/fn579.pdf",
+      "licence": "Noncommercial Creative Commons work licence with attribution and share alike (CC BY-NC-SA 3.0).",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "ndsu-drylot-beef",
+      "file": "reference/NDSU-Drylot-Beef-Cow-Calf-Production-AS974.pdf",
+      "title": "Drylot Beef Cow-Calf Production, AS974",
+      "publisher": "North Dakota State University Extension",
+      "edition": "2023-03",
+      "sha256": "bf691e0cca71bdca48d4a9ed3bb227944f080062445e067b01f15063b8404983",
+      "origin": "url",
+      "url": "https://www.ndsu.edu/agriculture/sites/default/files/2023-03/as974.pdf",
+      "licence": "Noncommercial Creative Commons work licence with attribution and share alike (CC BY-NC-SA 3.0).",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "ilri-pig-feeding",
+      "file": "reference/ILRI-Pig-Feeding-Strategies-Manual-16.pdf",
+      "title": "Pig Feeding Strategies, ILRI Manual 16",
+      "publisher": "International Livestock Research Institute",
+      "edition": "2015-03",
+      "sha256": "92bc1bff0b1740210456640db3bfb3a92991fda7766a12ab907427fe251c6e47",
+      "origin": "url",
+      "url": "https://cgspace.cgiar.org/bitstreams/3ccb7dca-bb8b-4f59-b631-612a762d5e1e/download",
+      "licence": "CC BY-NC-SA 3.0 Unported, as stated in the publication.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "usfa-candle-fall-2026-handout",
+      "file": "reference/USFA-Holiday-Fire-Safety-at-Home-Handout.pdf",
+      "title": "Holiday Safety at Home, A Simple Checklist for Your Family",
+      "publisher": "U.S. Fire Administration",
+      "edition": "2026-11-06",
+      "sha256": "5ea2934280913604e76fedf987df366a8c17dae7a1fbc459dfebfbae08ea9417",
+      "origin": "url",
+      "url": "https://www.usfa.fema.gov/downloads/pdf/publications/holiday-fire-safety-at-home-handout.pdf",
+      "licence": "U.S. public-domain federal publication. No separate work notice.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "kstate-cooking-on-hand",
+      "file": "reference/KState-Cooking-Basics-Meal-from-What-is-on-Hand-MF3534.pdf",
+      "title": "Cooking Basics \u2014 Making a Meal From What\u2019s on Hand, MF3534",
+      "publisher": "Tandy Rundus, Kansas State University Research and Extension",
+      "edition": "2020-06",
+      "sha256": "ebe7c226c47e296e9b2b933df5d46e0add0fc29e973c78fb98f8b030c46d144b",
+      "origin": "url",
+      "url": "https://bookstore.ksre.ksu.edu/pubs/making-a-meal-from-whats-on-hand-cooking-basics_MF3534.pdf",
+      "licence": "Freely reproducible for educational purposes with the attribution in the publication.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "govinfo-interstate-quarantine-definitions",
+      "file": "reference/US-CFR-42-70-1-General-Definitions-2025.pdf",
+      "title": "42 CFR \u00a7 70.1, General Definitions \u2014 Interstate Quarantine",
+      "publisher": "HHS Public Health Service; U.S. Government Publishing Office",
+      "edition": "2025",
+      "sha256": "606ba221145b6f5d40bb10a43876aebbdf93337603365c621b730a25279f469d",
+      "origin": "url",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol1/pdf/CFR-2025-title42-vol1-sec70-1.pdf",
+      "licence": "U.S. public-domain federal publication. No separate work notice.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "nhs-cholera",
+      "file": "reference/NHS-Cholera.md",
+      "title": "Cholera",
+      "publisher": "NHS",
+      "edition": "2024-06-12",
+      "sha256": "13629fc5b530fc516bedf052c3ad725cf727178087eece1076b0bd9d529e097a",
+      "origin": "derived",
+      "url": "https://www.nhs.uk/conditions/cholera/",
+      "licence": "Crown copyright, Open Government Licence v3.0; source attribution and notice included.",
+      "tier": "reference",
+      "flags": [],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://www.nhs.uk/conditions/cholera/ SHA-256 c656c47c17e3f20f47389d04fc34ee792d48743ecae8ba687612fc7f6240fc67",
+        "HTML content id maincontent"
+      ]
     }
   ]
 }
