@@ -114,6 +114,10 @@ Thank you. [Your name] · [contact email] · [project link]
 
 ---
 
+**USAMRIID *Medical Management of Biological Casualties* (10th ed., 2025):** its notice prohibits reproduction without prior
+permission. Owner decision 2026-11-28: keep it in the owner's own kit as a resource, no email; add ATP 4-02.84 (free,
+official) as the current source (`kit-11b`).
+
 **Also pending (not rights, just access):** NIA *Caregiver's Handbook*, SAMHSA survivor tips, the CDC infant-feeding
 toolkit, CDC water pages, Peace Corps M0009, the CERT manuals and ATF P 5300.4 are public-domain or public-release, but
 their servers blocked scripted downloads (HTTP 403/405). Claude fetches them with the built-in browser.

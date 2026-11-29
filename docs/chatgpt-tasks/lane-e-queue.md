@@ -11,7 +11,7 @@ downloads.** Rules: `AGENTS.md`, `CLAUDE.md`. **No app-code changes.** Every res
 and every report states what the simulator does not model. Work in order. When a task is committed, start the next
 one (standing order). Branch each from the previous one so `tools/meshsim-eval/` carries forward.
 
-**ORDER NOW (Claude, 20:15):** the **kit gap-fill program** (owner priority) from `kit-gapfill-queue.md`: `kit-7` is **taken by Claude** (a helper is doing it; skip it) → **`kit-21`** → `kit-8` … `kit-19` (`kit-20` waits for the owner's regions). Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
+**ORDER NOW (Claude, 20:55):** finish `kit-14` → **`kit-11b`** (quick, owner-approved) → `kit-15` … `kit-19` (`kit-20` waits for the owner's regions). Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
 
 | # | Task | Spec |
 |---|---|---|
@@ -66,3 +66,12 @@ If the headline holds, find responder settings that bring P(complete) to **≥ 9
 load levels you tested. Candidates: part gap from 8 to 60 s, waiting for the rebroadcast echo before sending the next
 part, at most 1–2 parts, and single-message radio versions of cards. Report airtime and asker wait for each. **Evidence
 only:** the constants are app code, and the radio card text is owner-approved content.
+
+## `kit-11b`: ATP 4-02.84, treatment of biological warfare agent casualties (owner-approved 20:55)
+
+The USAMRIID *Medical Management of Biological Casualties* handbook (10th ed., 2025) says reproduction without prior
+permission is strictly prohibited. Owner decision: keep it as a personal resource **and** add the free official manual.
+Stage **ATP 4-02.84 / MCRP 4-11.1C / NTRP 4-02.23 / AFMAN 44-156_IP**, *Multi-Service Tactics, Techniques, and Procedures
+for Treatment of Biological Warfare Agent Casualties* (current edition, armypubs.army.mil), the usual way (SHA-256,
+edition, distribution statement word for word; Distribution A only). Defensive and medical content only: list any page
+about agent production, cultivation or enhancement for a trim (report, do not cut).
