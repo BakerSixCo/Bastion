@@ -2117,6 +2117,45 @@
         "source-url-unrecorded",
         "licence-unconfirmed"
       ]
+    },
+    {
+      "id": "who-rainwater-storage",
+      "file": "reference/WHO-Sanitary-Inspection-Rainwater-Collection-and-Storage.pdf",
+      "title": "Sanitary inspection package (drinking-water): rainwater collection and storage",
+      "publisher": "World Health Organization",
+      "edition": "2024-02-15",
+      "sha256": "d3608bfa83425c2092cd6c4533e46448810f6eee876fe2115246f12549e89a9f",
+      "origin": "url",
+      "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/water-safety-planning/sanitary-inspection-packages/6.-rainwater-collection-and-storage_web.pdf?download=true&sfvrsn=fcd299a4_6",
+      "licence": "CC BY-NC-SA 3.0 IGO under WHO's 2024 parent publication ISBN 9789240089006. Original standalone publisher extract has no separate licence notice.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "who-dug-well-handpump",
+      "file": "reference/WHO-Sanitary-Inspection-Dug-Well-with-Handpump.pdf",
+      "title": "Sanitary inspection package (drinking-water): dug well with a hand pump",
+      "publisher": "World Health Organization",
+      "edition": "2024-02-15",
+      "sha256": "9cf71ebbe65342ee466d006482d419b8d296d5f8a9da78a39962dc3b22965a0e",
+      "origin": "url",
+      "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/water-safety-planning/sanitary-inspection-packages/1.-dug-well-with-a-hand-pump_web.pdf?download=true&sfvrsn=45bfa382_8",
+      "licence": "CC BY-NC-SA 3.0 IGO under WHO's 2024 parent publication ISBN 9789240089006. Original standalone publisher extract has no separate licence notice.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "epa-private-well-flood",
+      "file": "EPA-816-F-05-021-What-to-Do-After-the-Flood.pdf",
+      "title": "What to Do After the Flood (EPA 816-F-05-021)",
+      "publisher": "U.S. Environmental Protection Agency, Office of Water",
+      "edition": "2024-10",
+      "sha256": "ebf9465e7a23d1a546217bcfc33eaf034895b4836bb36965338ac1c05dff3fcc",
+      "origin": "url",
+      "url": "https://www.epa.gov/sites/default/files/2015-05/documents/epa816f05021.pdf",
+      "licence": "U.S. government work. No separate document-level licence or third-party image credit found.",
+      "tier": "own",
+      "flags": []
     }
   ]
 }
