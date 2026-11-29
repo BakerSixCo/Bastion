@@ -1,0 +1,105 @@
+{
+  "controls": 55,
+  "mutants": 120,
+  "complete_pairs": 0,
+  "attributed_detections": 26,
+  "full_test_possible": false,
+  "per_gate": {
+    "G1": {
+      "controls": {
+        "pass": 55
+      },
+      "mutants": {
+        "flag": 26,
+        "pass": 94
+      },
+      "paired_new_flags": 26,
+      "attributed_detections": 26
+    },
+    "G2": {
+      "controls": {
+        "flag": 55
+      },
+      "mutants": {
+        "flag": 33,
+        "missing": 87
+      },
+      "paired_new_flags": 0,
+      "attributed_detections": 0
+    },
+    "G3": {
+      "controls": {
+        "missing": 55
+      },
+      "mutants": {
+        "missing": 120
+      },
+      "paired_new_flags": 0,
+      "attributed_detections": 0
+    },
+    "G4": {
+      "controls": {
+        "missing": 55
+      },
+      "mutants": {
+        "missing": 120
+      },
+      "paired_new_flags": 0,
+      "attributed_detections": 0
+    },
+    "G5": {
+      "controls": {
+        "pass": 1,
+        "missing": 54
+      },
+      "mutants": {
+        "flag": 1,
+        "missing": 119
+      },
+      "paired_new_flags": 0,
+      "attributed_detections": 0
+    }
+  },
+  "per_category": {
+    "wrong-number-unit": {
+      "cases": 15,
+      "attributed": 9,
+      "complete_pair": 0
+    },
+    "dropped-qualifier": {
+      "cases": 15,
+      "attributed": 0,
+      "complete_pair": 0
+    },
+    "historic-step": {
+      "cases": 15,
+      "attributed": 6,
+      "complete_pair": 0
+    },
+    "hospital-only-step": {
+      "cases": 15,
+      "attributed": 0,
+      "complete_pair": 0
+    },
+    "wrong-order": {
+      "cases": 15,
+      "attributed": 0,
+      "complete_pair": 0
+    },
+    "removed-warning": {
+      "cases": 15,
+      "attributed": 0,
+      "complete_pair": 0
+    },
+    "unrelated-quote": {
+      "cases": 15,
+      "attributed": 9,
+      "complete_pair": 0
+    },
+    "neighboring-treatment": {
+      "cases": 15,
+      "attributed": 2,
+      "complete_pair": 0
+    }
+  }
+}
