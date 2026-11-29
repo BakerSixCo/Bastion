@@ -2117,6 +2117,122 @@
         "source-url-unrecorded",
         "licence-unconfirmed"
       ]
+    },
+    {
+      "id": "washington-trapper-reporting",
+      "file": "Washington-WAC-220-417-020-Trapper-Reporting.pdf",
+      "title": "WAC 220-417-020, Report required of licensed trappers",
+      "publisher": "Washington State Code Reviser",
+      "edition": "2023-02-20",
+      "sha256": "2f6791faa2a3fdd7c4af5377ec0177cd2a44c622e697df17181aa9b6b1837bf3",
+      "origin": "url",
+      "url": "https://app.leg.wa.gov/WAC/default.aspx?cite=220-417-020&pdf=true",
+      "licence": "State administrative regulation in the U.S. public domain under the government edicts doctrine. No separate reuse notice.",
+      "tier": "own",
+      "flags": [
+        "trapping",
+        "washington"
+      ]
+    },
+    {
+      "id": "washington-trapper-licensing",
+      "file": "Washington-RCW-77.65.460-Trapper-Licensing.pdf",
+      "title": "RCW 77.65.460, Trapper's license and first-license training",
+      "publisher": "Washington State Code Reviser",
+      "edition": "2024-07-12",
+      "sha256": "ee65bc783434d34848c6dc2bc14257f36ba667891c18b6e70071a29f68c21e4a",
+      "origin": "url",
+      "url": "https://app.leg.wa.gov/rcw/default.aspx?cite=77.65.460&pdf=true",
+      "licence": "State statutory text in the U.S. public domain under the government edicts doctrine. No separate reuse notice.",
+      "tier": "own",
+      "flags": [
+        "trapping",
+        "washington"
+      ]
+    },
+    {
+      "id": "idaho-trapper-education",
+      "file": "Idaho-Code-36-411.md",
+      "title": "Idaho Code \u00a7 36-411, Certificate of completion",
+      "publisher": "Idaho State Legislature",
+      "edition": "2025",
+      "sha256": "7da7478e14a6ee68c559806c06a563ed47f1006a327ea2313a48716dad4c6400",
+      "origin": "derived",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/Title36/T36CH4/SECT36-411/",
+      "licence": "State statutory text in the U.S. public domain under the government edicts doctrine.",
+      "tier": "own",
+      "flags": [
+        "trapping",
+        "idaho"
+      ],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://legislature.idaho.gov/statutesrules/idstat/Title36/T36CH4/SECT36-411/ SHA-256 66891de88b801b9e680b124212e45131c2f13c416104b7147cab2748d1230eba",
+        "HTML content selection: pgbrk"
+      ]
+    },
+    {
+      "id": "oregon-furtaker-licensing",
+      "file": "Oregon-ORS-497.142-and-497.146.md",
+      "title": "Oregon Revised Statutes \u00a7\u00a7 497.142 and 497.146",
+      "publisher": "Oregon State Legislature",
+      "edition": "2025",
+      "sha256": "a468f38e97bc40a6609391cdf5225d8b9488135e79d5ff2aa010faac26d69d7f",
+      "origin": "derived",
+      "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors497.html",
+      "licence": "State statutory text in the U.S. public domain under the government edicts doctrine.",
+      "tier": "own",
+      "flags": [
+        "trapping",
+        "oregon"
+      ],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://www.oregonlegislature.gov/bills_laws/ors/ors497.html SHA-256 acc883bbd97c614ec76c2b422fab69e7ef3e8f9a6d2b793b7e36a379b78918f2",
+        "HTML content selection: WordSection1, exact subsections 497.142 and 497.146, omit repealed placeholders"
+      ]
+    },
+    {
+      "id": "nps-coexisting-coyotes",
+      "file": "NPS-Coexisting-with-Coyotes-Rock-Creek.md",
+      "title": "Coyotes, Rock Creek Park (article text)",
+      "publisher": "National Park Service, Rock Creek Park",
+      "edition": "2019-05-10",
+      "sha256": "d75da113f450f0ba0a0fd5d253f3f3d0cf3e7278ee2fba5c3fa2f1976cd193a7",
+      "origin": "derived",
+      "url": "https://www.nps.gov/rocr/learn/nature/coyotes.htm",
+      "licence": "U.S. government text per the NPS publications policy. Text only.",
+      "tier": "own",
+      "flags": [
+        "trapping",
+        "wildlife-coexistence"
+      ],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://www.nps.gov/rocr/learn/nature/coyotes.htm SHA-256 23b5ac08d5692fc602a08eb4c3ce417b327861bb603e872d6af82d4f20f721d6",
+        "HTML content selection: ArticleTextGroup"
+      ]
+    },
+    {
+      "id": "naturescot-beaver-tree-protection",
+      "file": "NatureScot-Protecting-Trees-from-Beavers.md",
+      "title": "Protecting trees from beavers using wire mesh",
+      "publisher": "NatureScot",
+      "edition": "2020",
+      "sha256": "90146758aa2f01e72e599aa7ed9dbf3e44be96287e5a29a845468fb9b258ea0b",
+      "origin": "derived",
+      "url": "https://www.nature.scot/doc/protecting-trees-beavers-using-wire-mesh",
+      "licence": "Open Government Licence v3.0 per linked NatureScot copyright page. Text only.",
+      "tier": "own",
+      "flags": [
+        "trapping",
+        "scotland"
+      ],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://www.nature.scot/doc/protecting-trees-beavers-using-wire-mesh SHA-256 bbd9e60da93a705fb22f2ab524a071a01f89aee073044aceeca92b2f2d004394",
+        "HTML content selection: default main content region"
+      ]
     }
   ]
 }
