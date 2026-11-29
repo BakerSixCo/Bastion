@@ -2,6 +2,12 @@
 
 Newest first. Three lines per cycle: health, actions, needs owner.
 
+## 2026-11-28 18:45 (cycle 7)
+- Health: NPU, GPU running; RAM 1.1 GB. S1 115/155 into `checked-answer-eval-1`; S2 on `negatives-floor-1`, S3 on
+  `table-row-evidence-1`; S4 no activity yet; S5 not started.
+- **Preliminary (S1 working files, not its report): of 40 shown answers at 20,000, its review marks 17 wrong, 7 weak, 16
+  supported** (dropped qualifiers, neighbouring answers). Queued `checked-answer-eval-5k` control. Stream-order apply cut to 4 files.
+
 ## 2026-11-28 18:31 (cycle 6b, refill)
 - S2 and S3 nearly empty (S3 ran idle_wait at 18:22). S4 no activity in its folder yet; S5 still not started.
 - Blessed `normalize2-mirror-1` (B) and `trim-text-check-1` (C). 9 more traps exposed at 20,000 -> Lane A trap gate
