@@ -4468,6 +4468,37 @@
       "licence": "\u00a9 World Health Organization 2024. Some rights reserved. Creative Commons Attribution-NonCommercial-ShareAlike 3.0 IGO. Attribution, noncommercial sharing, same licence for adaptations. Work-specific conditions cover third-party material and WHO identity.",
       "tier": "reference",
       "flags": []
+    },
+    {
+      "id": "maine-cdc-han-rabies",
+      "file": "reference/Maine-CDC-Health-Advisory-2026PHADV025-US-CDC-Rabies-PEP.pdf",
+      "title": "U.S. CDC: Nationwide Increase in Reported Human Rabies Exposures: Rabies Post-exposure Prophylaxis Administration (Maine HAN 2026PHADV025)",
+      "publisher": "Maine Center for Disease Control and Prevention, incorporating U.S. Centers for Disease Control and Prevention",
+      "edition": "2026-09-15",
+      "sha256": "bb1b18024f62a79e709e2cf7a2a22dcf5fd6e5d04530c104a8b793a510e2436f",
+      "origin": "url",
+      "url": "https://www1.maine.gov/dhhs/mecdc/sites/maine.gov.dhhs.mecdc/files/health-professionals/advisories/2026-09-Create%20Health%20Advisories/2026PHADV025RabiesIncrease.pdf",
+      "licence": "Public state and federal health advisory. No separate reuse notice in the file. Underlying U.S. CDC alert is federal public domain under 17 U.S.C. \u00a7 105. Maine's original cover and publisher marks retained.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "ukhsa-rabies-risk-assessment",
+      "file": "reference/UKHSA-Rabies-Post-Exposure-Risk-Assessment-2026.md",
+      "title": "Rabies post-exposure risk assessment information",
+      "publisher": "UK Health Security Agency",
+      "edition": "2026-11-20",
+      "sha256": "15f3dd8f924122486384bc718c77d9064cb6c6941ef3302ddedc17bbc50de972",
+      "origin": "derived",
+      "url": "https://www.gov.uk/government/publications/rabies-post-exposure-risk-assessment/rabies-post-exposure-risk-assessment-information",
+      "licence": "\u00a9 Crown copyright 2026. \u201cThis publication is licensed under the terms of the Open Government Licence v3.0 except where otherwise stated.\u201d Text-only attributed extract. England jurisdiction.",
+      "tier": "reference",
+      "flags": [],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://www.gov.uk/government/publications/rabies-post-exposure-risk-assessment/rabies-post-exposure-risk-assessment-information SHA-256 799f104cde805b37c3ce5d26b607061694deea12549134004f7ff428468d6857",
+        "Default main article root; attributed text only, preserving England jurisdiction and licence."
+      ]
     }
   ]
 }
