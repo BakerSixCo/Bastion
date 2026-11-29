@@ -2137,15 +2137,12 @@
       "title": "Techniques for Tactical Radios and Retransmission (ATP 6-02.53)",
       "publisher": "U.S. Department of the Army",
       "edition": "2025-07-31",
-      "sha256": "a3298c64f3201a52226130b54eda80fa58aaafa00866d36ee52d33fc944b2f03",
-      "origin": "owner-download",
-      "url": null,
+      "sha256": "1b34ad599f578c963d24b74338884aa584bc472d4c0fbf8d35d79862f019d7b3",
+      "origin": "url",
+      "url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN44497-ATP_6-02.53-000-WEB-1.pdf",
       "licence": "Approved for public release; distribution is unlimited.",
       "tier": "own",
-      "flags": [
-        "source-url-unrecorded",
-        "third-party-mirror-copy"
-      ],
+      "flags": [],
       "trim": {
         "output": "Army-ATP-6-02.53-2025-kit-trim.pdf",
         "ranges": [
@@ -2273,6 +2270,1981 @@
         "source-url-unrecorded",
         "licence-unconfirmed"
       ]
+    },
+    {
+      "id": "army-soldier-health-and-fitness",
+      "file": "Army-ATP-6-22.5-Soldier-Health-and-Fitness-2016.pdf",
+      "title": "A Leader\u2019s Guide to Soldier Health and Fitness (ATP 6-22.5)",
+      "publisher": "Headquarters, Department of the Army",
+      "edition": "2016-02",
+      "sha256": "64f3d8ce593f6c61b5e926daca2e5ecb2ac010a0d1a4de0c8a0acf3cf3bfa444",
+      "origin": "url",
+      "url": "https://safety.army.mil/Portals/0/Documents/ON-DUTY/MILITARYOPERATIONSANDTRAINING/Standard/A_Leaders_Guide_to_Soldier_Health_and_Fitness.pdf",
+      "licence": "Approved for public release; distribution is unlimited.",
+      "tier": "own",
+      "flags": []
+    },
+    {
+      "id": "nctsn-ncptsd-psychological-first-aid",
+      "file": "reference/NCTSN-NCPTSD-Psychological-First-Aid-2006.pdf",
+      "title": "Psychological First Aid: Field Operations Guide, second edition",
+      "publisher": "National Child Traumatic Stress Network and National Center for PTSD",
+      "edition": "2006",
+      "sha256": "ec33967dd4e3113ce70a2b9a4f241e43bcd06548b92a32bcf89bc27d026ee7fc",
+      "origin": "url",
+      "url": "https://www.ptsd.va.gov/disaster_events/for_providers/PFA/PFA_V2.pdf",
+      "licence": "Unchanged, credited, no-fee redistribution expressly permitted by the notice on PDF page 2. Adaptation or commercial use requires permission.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "cvm-animal-doctor",
+      "file": "reference/CVM-Where-There-Is-No-Animal-Doctor-English.pdf",
+      "title": "Where There Is No Animal Doctor (English, revised edition)",
+      "publisher": "Christian Veterinary Mission",
+      "edition": "2021",
+      "sha256": "6562c40a1073dcf6ca2d64baecd16d7be1c2330499adb46f73ab8fedbd925923",
+      "origin": "url",
+      "url": "https://cvm.org/Files/Books/WTINAD%20English%20A4%20Oct%2023%202024.pdf",
+      "licence": "PDF page 3 permits copying, reproduction or adaptation to meet local needs with credit to CVM and the authors, free or at cost and not for profit.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "jts-k9-responsibilities",
+      "file": "JTS-K9-Healthcare-Provider-Responsibilities-2026.pdf",
+      "title": "Healthcare Provider Responsibilities (K9 CPG: 1)",
+      "publisher": "Joint Trauma System, Defense Health Agency",
+      "edition": "2026-06-22",
+      "sha256": "4cd9690f376b922218a4aa4e667d3482256c89378d2759b37bbbef167f8b49ec",
+      "origin": "url",
+      "url": "https://jts.health.mil/assets/docs/cpgs/K9_Healthcare_Provider_Responsibilities_CPG_C1_22_Jun_2026.pdf",
+      "licence": "U.S. government work under 17 U.S.C. \u00a7\u00a7101, 105. No separate work-level release notice identified.",
+      "tier": "own",
+      "flags": []
+    },
+    {
+      "id": "defra-goat-welfare",
+      "file": "Defra-Code-of-Recommendations-Goat-Welfare-2023.pdf",
+      "title": "Code of recommendations for the welfare of livestock: goats",
+      "publisher": "UK Department for Environment, Food & Rural Affairs",
+      "edition": "2023-08-15",
+      "sha256": "30723185126cd67454de68507f6c72bd7b68c8c77f4909e9bef2f27edd0261d2",
+      "origin": "url",
+      "url": "https://assets.publishing.service.gov.uk/media/64a2d59545b6a2000c3d47bd/Code_of_recommendations_for_the_welfare_of_livestock_goats.pdf",
+      "licence": "Open Government Licence v3.0, except where otherwise stated, per Defra's companion HTML edition.",
+      "tier": "own",
+      "flags": [
+        "england"
+      ]
+    },
+    {
+      "id": "defra-sheep-welfare",
+      "file": "Defra-Code-of-Recommendations-Sheep-Welfare-2023.pdf",
+      "title": "Code of recommendations for the welfare of livestock: sheep (PB5162)",
+      "publisher": "UK Department for Environment, Food & Rural Affairs",
+      "edition": "2003-08",
+      "sha256": "6d883b6fb9ae5d3e1d418e2829300791dcaece28c8e16a7c877c0bb8cc028ef5",
+      "origin": "url",
+      "url": "https://assets.publishing.service.gov.uk/media/63d298018fa8f53fead8ee8c/Code_of_recommendations_for_the_welfare_of_livestock_-_sheep.pdf",
+      "licence": "\u00a9 Crown Copyright July 2002 PB5162. Open Government Licence v3.0, except where otherwise stated, per Defra's companion HTML edition.",
+      "tier": "own",
+      "flags": [
+        "england"
+      ]
+    },
+    {
+      "id": "jts-k9-normal",
+      "file": "JTS-K9-Normal-Clinical-Parameters-2025.pdf",
+      "title": "Normal Clinical Parameters for MWDs (K9 CPG: 02), v1.2",
+      "publisher": "Joint Trauma System, Defense Health Agency",
+      "edition": "2025-05-05",
+      "sha256": "78900884b376a9f96de1cdc76fa2831f7e63cae6ffd81424a03f46ade5d57707",
+      "origin": "url",
+      "url": "https://jts.health.mil/assets/docs/cpgs/Normal_Clinical_Parameters_MWD_c2_05_May_2025_v1.2.pdf",
+      "licence": "U.S. government work under 17 U.S.C. \u00a7\u00a7101, 105. No separate work-level release notice identified.",
+      "tier": "own",
+      "flags": []
+    },
+    {
+      "id": "doj-safe-firearms-storage",
+      "file": "DOJ-Safe-Storage-of-Firearms-2024.pdf",
+      "title": "Safe Storage of Firearms",
+      "publisher": "U.S. Department of Justice",
+      "edition": "2024-01",
+      "sha256": "8f02233966a1723a6d53ff1cbe990f4b42506902d03d2156190de71c545e2374",
+      "origin": "url",
+      "url": "https://www.justice.gov/media/1337981/dl",
+      "licence": "U.S. government work. No separate document-level licence. DOJ website copyright policy applies subject to separately credited material.",
+      "tier": "own",
+      "flags": [
+        "firearms"
+      ]
+    },
+    {
+      "id": "idaho-hunter-education-rules",
+      "file": "Idaho-IDAPA-13.01.02-Hunter-Education-and-Mentoring.pdf",
+      "title": "IDAPA 13.01.02: Rules Governing Mandatory Education, Mentored Hunting, and Shooting Ranges",
+      "publisher": "Idaho Department of Fish and Game / Idaho Office of the Administrative Rules Coordinator",
+      "edition": "2025-07-01",
+      "sha256": "b0208e2c12a0d728393e1ead5e7fe4e701af3a25d3261c180a4b67a79af83f84",
+      "origin": "url",
+      "url": "https://files.dfm.idaho.gov/dfm-admin-website/rules/current/13/130102.pdf",
+      "licence": "State administrative rule text in the public domain under the government edicts doctrine. No separate notice printed.",
+      "tier": "own",
+      "flags": [
+        "firearms",
+        "idaho"
+      ]
+    },
+    {
+      "id": "washington-trapper-reporting",
+      "file": "Washington-WAC-220-417-020-Trapper-Reporting.pdf",
+      "title": "WAC 220-417-020, Report required of licensed trappers",
+      "publisher": "Washington State Code Reviser",
+      "edition": "2023-02-20",
+      "sha256": "2f6791faa2a3fdd7c4af5377ec0177cd2a44c622e697df17181aa9b6b1837bf3",
+      "origin": "url",
+      "url": "https://app.leg.wa.gov/WAC/default.aspx?cite=220-417-020&pdf=true",
+      "licence": "State administrative regulation in the U.S. public domain under the government edicts doctrine. No separate reuse notice.",
+      "tier": "own",
+      "flags": [
+        "trapping",
+        "washington"
+      ]
+    },
+    {
+      "id": "washington-trapper-licensing",
+      "file": "Washington-RCW-77.65.460-Trapper-Licensing.pdf",
+      "title": "RCW 77.65.460, Trapper's license and first-license training",
+      "publisher": "Washington State Code Reviser",
+      "edition": "2024-07-12",
+      "sha256": "ee65bc783434d34848c6dc2bc14257f36ba667891c18b6e70071a29f68c21e4a",
+      "origin": "url",
+      "url": "https://app.leg.wa.gov/rcw/default.aspx?cite=77.65.460&pdf=true",
+      "licence": "State statutory text in the U.S. public domain under the government edicts doctrine. No separate reuse notice.",
+      "tier": "own",
+      "flags": [
+        "trapping",
+        "washington"
+      ]
+    },
+    {
+      "id": "idaho-trapper-education",
+      "file": "Idaho-Code-36-411.md",
+      "title": "Idaho Code \u00a7 36-411, Certificate of completion",
+      "publisher": "Idaho State Legislature",
+      "edition": "2025",
+      "sha256": "7da7478e14a6ee68c559806c06a563ed47f1006a327ea2313a48716dad4c6400",
+      "origin": "derived",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/Title36/T36CH4/SECT36-411/",
+      "licence": "State statutory text in the U.S. public domain under the government edicts doctrine.",
+      "tier": "own",
+      "flags": [
+        "trapping",
+        "idaho"
+      ],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://legislature.idaho.gov/statutesrules/idstat/Title36/T36CH4/SECT36-411/ SHA-256 66891de88b801b9e680b124212e45131c2f13c416104b7147cab2748d1230eba",
+        "HTML content selection: pgbrk"
+      ]
+    },
+    {
+      "id": "oregon-furtaker-licensing",
+      "file": "Oregon-ORS-497.142-and-497.146.md",
+      "title": "Oregon Revised Statutes \u00a7\u00a7 497.142 and 497.146",
+      "publisher": "Oregon State Legislature",
+      "edition": "2025",
+      "sha256": "a468f38e97bc40a6609391cdf5225d8b9488135e79d5ff2aa010faac26d69d7f",
+      "origin": "derived",
+      "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors497.html",
+      "licence": "State statutory text in the U.S. public domain under the government edicts doctrine.",
+      "tier": "own",
+      "flags": [
+        "trapping",
+        "oregon"
+      ],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://www.oregonlegislature.gov/bills_laws/ors/ors497.html SHA-256 acc883bbd97c614ec76c2b422fab69e7ef3e8f9a6d2b793b7e36a379b78918f2",
+        "HTML content selection: WordSection1, exact subsections 497.142 and 497.146, omit repealed placeholders"
+      ]
+    },
+    {
+      "id": "nps-coexisting-coyotes",
+      "file": "NPS-Coexisting-with-Coyotes-Rock-Creek.md",
+      "title": "Coyotes, Rock Creek Park (article text)",
+      "publisher": "National Park Service, Rock Creek Park",
+      "edition": "2019-05-10",
+      "sha256": "d75da113f450f0ba0a0fd5d253f3f3d0cf3e7278ee2fba5c3fa2f1976cd193a7",
+      "origin": "derived",
+      "url": "https://www.nps.gov/rocr/learn/nature/coyotes.htm",
+      "licence": "U.S. government text per the NPS publications policy. Text only.",
+      "tier": "own",
+      "flags": [
+        "trapping",
+        "wildlife-coexistence"
+      ],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://www.nps.gov/rocr/learn/nature/coyotes.htm SHA-256 23b5ac08d5692fc602a08eb4c3ce417b327861bb603e872d6af82d4f20f721d6",
+        "HTML content selection: ArticleTextGroup"
+      ]
+    },
+    {
+      "id": "naturescot-beaver-tree-protection",
+      "file": "NatureScot-Protecting-Trees-from-Beavers.md",
+      "title": "Protecting trees from beavers using wire mesh",
+      "publisher": "NatureScot",
+      "edition": "2020",
+      "sha256": "90146758aa2f01e72e599aa7ed9dbf3e44be96287e5a29a845468fb9b258ea0b",
+      "origin": "derived",
+      "url": "https://www.nature.scot/doc/protecting-trees-beavers-using-wire-mesh",
+      "licence": "Open Government Licence v3.0 per linked NatureScot copyright page. Text only.",
+      "tier": "own",
+      "flags": [
+        "trapping",
+        "scotland"
+      ],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://www.nature.scot/doc/protecting-trees-beavers-using-wire-mesh SHA-256 bbd9e60da93a705fb22f2ab524a071a01f89aee073044aceeca92b2f2d004394",
+        "HTML content selection: default main content region"
+      ]
+    },
+    {
+      "id": "who-standard-ipc-static",
+      "file": "reference/WHO-Standard-Precautions-Aide-Memoire-2022.pdf",
+      "title": "Standard precautions for the prevention and control of infections: aide-memoire",
+      "publisher": "World Health Organization",
+      "edition": "2022-06-20",
+      "sha256": "a54ca1150fb78987e3ffe4d756c909a8d90b7f8e19d9449def67e81fe803e163",
+      "origin": "url",
+      "url": "https://cdn.who.int/media/docs/default-source/mca-documents/nbh/enc-course/revised-resources/supplemental-materials/infection-prevention/who-ipc-aide-memoire-standard-precautions.pdf",
+      "licence": "This work is available under the CC BY-NC-SA 3.0 IGO licence.",
+      "tier": "reference",
+      "flags": [
+        "infection-prevention"
+      ]
+    },
+    {
+      "id": "who-unicef-community-hand-hygiene",
+      "file": "reference/WHO-UNICEF-Community-Hand-Hygiene-Executive-Summary-2025.pdf",
+      "title": "Guidelines on hand hygiene in community settings, executive summary",
+      "publisher": "World Health Organization and UNICEF",
+      "edition": "2025",
+      "sha256": "3c108ba44a6e2da3dffced279c8ad0f85a0196a6eb5e6f3c875e083661f69425",
+      "origin": "url",
+      "url": "https://cdn.who.int/media/docs/default-source/wash-documents/hand-hygiene/hand-hygiene-guidelines_executive-summary.pdf",
+      "licence": "Licence: CC BY-NC-SA 3.0 IGO.",
+      "tier": "reference",
+      "flags": [
+        "infection-prevention"
+      ]
+    },
+    {
+      "id": "who-tertiary-ipc-assessment",
+      "file": "reference/WHO-IPC-Tertiary-Facilities-Assessment-2023.pdf",
+      "title": "Assessment tool on infection prevention and control minimum requirements for tertiary health care facilities",
+      "publisher": "World Health Organization",
+      "edition": "2023",
+      "sha256": "72640b43789a99f7623b392d0dfadc76fa7387b7f249e6b7699d7ba826a3c955",
+      "origin": "url",
+      "url": "https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/ipc/ipc-global-survey-2023/who-uhl-ihs-ipc-2023.5-eng.pdf",
+      "licence": "This work is available under the CC BY-NC-SA 3.0 IGO license.",
+      "tier": "reference",
+      "flags": [
+        "infection-prevention"
+      ]
+    },
+    {
+      "id": "ukhsa-adult-social-care-outbreaks",
+      "file": "UKHSA-Managing-Outbreaks-in-Adult-Social-Care.md",
+      "title": "Managing outbreaks in adult social care settings",
+      "publisher": "UK Health Security Agency and Department of Health and Social Care",
+      "edition": "2026-10-28",
+      "sha256": "b4421ffc3a7194b77ed4698ca310c9570dc195ed0f0452a699e2532837046fc0",
+      "origin": "derived",
+      "url": "https://www.gov.uk/government/publications/infection-prevention-and-control-ipc-in-adult-social-care-asc/managing-outbreaks-in-adult-social-care-settings",
+      "licence": "This publication is licensed under the terms of the Open Government Licence v3.0 except where otherwise stated.",
+      "tier": "own",
+      "flags": [
+        "england",
+        "infection-prevention"
+      ],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://www.gov.uk/government/publications/infection-prevention-and-control-ipc-in-adult-social-care-asc/managing-outbreaks-in-adult-social-care-settings SHA-256 56ebc06d3d421f936eabfe846151c794bc149433c1ccd7ebbfe2ea4e8c84be07",
+        "HTML content selection: govspeak"
+      ]
+    },
+    {
+      "id": "who-doing-what-matters",
+      "file": "reference/WHO-Doing-What-Matters-in-Times-of-Stress-2020.pdf",
+      "title": "Doing What Matters in Times of Stress: An Illustrated Guide",
+      "publisher": "World Health Organization",
+      "edition": "2020-04-29",
+      "sha256": "c1fdb7db032233874d5cf92604e212787d9beb065aa60351baef67f40a809478",
+      "origin": "url",
+      "url": "https://cdn.who.int/media/docs/default-source/thailand/doing-what-matters-in-times-of-stress-eng.pdf",
+      "licence": "Creative Commons Attribution-NonCommercial-ShareAlike 3.0 IGO (CC BY-NC-SA 3.0 IGO), PDF page 4.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "aspr-mch-emergency",
+      "file": "HHS-ASPR-Maternal-Child-Health-Emergency-Planning-Toolkit.pdf",
+      "title": "HHS Maternal-Child Health Emergency Planning Toolkit",
+      "publisher": "U.S. Department of Health and Human Services, HHS/ASPR At-Risk Individuals Program",
+      "edition": "2021-05",
+      "sha256": "d98121fa8de00e958d9f8ccf8cc73b1df702e9d8ee8121975261757f4fb56408",
+      "origin": "url",
+      "url": "https://www.aspr.gov/sites/default/files/basic_page_documents/MCH-Emergency-Plng-Toolkit-508.pdf",
+      "licence": "U.S. government work. No separate document-level licence or third-party image credit found.",
+      "tier": "own",
+      "flags": []
+    },
+    {
+      "id": "nidcr-brushing-caregivers",
+      "file": "NIH-NIDCR-Brushing-Information-for-Caregivers.pdf",
+      "title": "Brushing: Information for Caregivers",
+      "publisher": "National Institute of Dental and Craniofacial Research, National Institutes of Health",
+      "edition": "2020-08",
+      "sha256": "4f275dc29ab5e861a996bad2507fe0ec2106f4a3f140cf01335ad7b34b1d5766",
+      "origin": "url",
+      "url": "https://www.nidcr.nih.gov/sites/default/files/2023-12/oral-health-aging-brushing.pdf",
+      "licence": "This information is not copyrighted. Make as many photocopies as you need.",
+      "tier": "own",
+      "flags": []
+    },
+    {
+      "id": "va-caregiver-safe-transfer",
+      "file": "VA-Caregiver-Safe-Transfer-Tip-Sheet-2024.pdf",
+      "title": "Safe Transfer Tip Sheet",
+      "publisher": "U.S. Department of Veterans Affairs, Caregiver Support Program",
+      "edition": "2024-01",
+      "sha256": "821401aa39a15fa311ca2f5546572a50d59e8bc495e9815411f1c179c6b1ae9d",
+      "origin": "url",
+      "url": "https://www.caregiver.va.gov/support/docs/docs2024/Caregiver-Resource_Home_Safety_Tip_Sheet-Final_v2.pdf",
+      "licence": "U.S. government work. No separate document-level copyright statement found.",
+      "tier": "own",
+      "flags": []
+    },
+    {
+      "id": "who-rainwater-storage",
+      "file": "reference/WHO-Sanitary-Inspection-Rainwater-Collection-and-Storage.pdf",
+      "title": "Sanitary inspection package (drinking-water): rainwater collection and storage",
+      "publisher": "World Health Organization",
+      "edition": "2024-02-15",
+      "sha256": "d3608bfa83425c2092cd6c4533e46448810f6eee876fe2115246f12549e89a9f",
+      "origin": "url",
+      "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/water-safety-planning/sanitary-inspection-packages/6.-rainwater-collection-and-storage_web.pdf?download=true&sfvrsn=fcd299a4_6",
+      "licence": "CC BY-NC-SA 3.0 IGO under WHO's 2024 parent publication ISBN 9789240089006. Original standalone publisher extract has no separate licence notice.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "who-dug-well-handpump",
+      "file": "reference/WHO-Sanitary-Inspection-Dug-Well-with-Handpump.pdf",
+      "title": "Sanitary inspection package (drinking-water): dug well with a hand pump",
+      "publisher": "World Health Organization",
+      "edition": "2024-02-15",
+      "sha256": "9cf71ebbe65342ee466d006482d419b8d296d5f8a9da78a39962dc3b22965a0e",
+      "origin": "url",
+      "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/water-safety-planning/sanitary-inspection-packages/1.-dug-well-with-a-hand-pump_web.pdf?download=true&sfvrsn=45bfa382_8",
+      "licence": "CC BY-NC-SA 3.0 IGO under WHO's 2024 parent publication ISBN 9789240089006. Original standalone publisher extract has no separate licence notice.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "epa-private-well-flood",
+      "file": "EPA-816-F-05-021-What-to-Do-After-the-Flood.pdf",
+      "title": "What to Do After the Flood (EPA 816-F-05-021)",
+      "publisher": "U.S. Environmental Protection Agency, Office of Water",
+      "edition": "2024-10",
+      "sha256": "ebf9465e7a23d1a546217bcfc33eaf034895b4836bb36965338ac1c05dff3fcc",
+      "origin": "url",
+      "url": "https://www.epa.gov/sites/default/files/2015-05/documents/epa816f05021.pdf",
+      "licence": "U.S. government work. No separate document-level licence or third-party image credit found.",
+      "tier": "own",
+      "flags": []
+    },
+    {
+      "id": "usfs-wood-fastenings",
+      "file": "USFS-Wood-Handbook-Chapter-8-Fastenings-2021.pdf",
+      "title": "Wood Handbook, Chapter 8: Fastenings (FPL-GTR-282)",
+      "publisher": "USDA Forest Service, Forest Products Laboratory",
+      "edition": "2021",
+      "sha256": "a594c30febba26f0fc346b02c96cb3fe4e11c705f0b968aedb20776a09a5a216",
+      "origin": "url",
+      "url": "https://research.fs.usda.gov/download/treesearch/62253.pdf",
+      "licence": "U.S. government publication. No separate work-level licence notice found.",
+      "tier": "own",
+      "flags": []
+    },
+    {
+      "id": "epa-plumbing-leaks",
+      "file": "EPA-WaterSense-Leak-Detection-and-Repair-2023.pdf",
+      "title": "WaterSense at Work, Section 2.2: Leak Detection and Repair",
+      "publisher": "U.S. Environmental Protection Agency",
+      "edition": "2023-11",
+      "sha256": "6dd3d8cbec94b5bc6d8c9fda37bd792ea78473d2c1904e90f5f43389180a1dd8",
+      "origin": "url",
+      "url": "https://www.epa.gov/system/files/documents/2023-11/ws-commercial-bmp-watersenseatwork_section2.2_leakdetectionandrepair.pdf",
+      "licence": "U.S. government publication. No separate work-level licence notice found.",
+      "tier": "own",
+      "flags": []
+    },
+    {
+      "id": "govinfo-machinery-guarding",
+      "file": "OSHA-29-CFR-1910.212-Machine-Guarding-2025.pdf",
+      "title": "29 CFR \u00a7 1910.212: General requirements for all machines",
+      "publisher": "U.S. Department of Labor, Occupational Safety and Health Administration",
+      "edition": "2025-07-01",
+      "sha256": "6a1ae0ac860e91b7c6622ae3004cd615482b3f0e04771f575e5ecc3ff220e2c2",
+      "origin": "url",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-212.pdf",
+      "licence": "Federal regulatory text in the U.S. public domain. No separate rights notice printed.",
+      "tier": "own",
+      "flags": []
+    },
+    {
+      "id": "osha-welding-requirements",
+      "file": "OSHA-29-CFR-1910.252-Welding-Cutting-and-Brazing.pdf",
+      "title": "29 CFR \u00a7 1910.252: General requirements for welding, cutting and brazing",
+      "publisher": "U.S. Department of Labor, Occupational Safety and Health Administration",
+      "edition": "2025-07-01",
+      "sha256": "9f7250cc58d9c53afe32d6ba32e7655e5b2d35fce8b85780582307fd142466a9",
+      "origin": "url",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-252.pdf",
+      "licence": "Federal regulatory text in the U.S. public domain. No separate rights notice printed.",
+      "tier": "own",
+      "flags": []
+    },
+    {
+      "id": "osha-concrete-masonry",
+      "file": "OSHA-29-CFR-1926-Subpart-Q-Concrete-and-Masonry-2025.pdf",
+      "title": "29 CFR Part 1926, Subpart Q: Concrete and Masonry Construction",
+      "publisher": "U.S. Department of Labor, Occupational Safety and Health Administration",
+      "edition": "2025-07-01",
+      "sha256": "ded2937ebacbecf92e8bfedbccb68a21c72ca851c638f60b4438c83979aefd71",
+      "origin": "url",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-part1926-subpartQ.pdf",
+      "licence": "Federal regulatory text in the U.S. public domain. No separate rights notice printed.",
+      "tier": "own",
+      "flags": []
+    },
+    {
+      "id": "cpsc-electrical-safety",
+      "file": "CPSC-513-Home-Electrical-Safety-Checklist.pdf",
+      "title": "Home Electrical Safety Checklist (CPSC Publication 513)",
+      "publisher": "U.S. Consumer Product Safety Commission",
+      "edition": "2015",
+      "sha256": "6cdf87362ede2d56ce2df27fe146a3f6aa8af628b89071fce3f008d05253ff2a",
+      "origin": "url",
+      "url": "https://www.cpsc.gov/s3fs-public/513.pdf",
+      "licence": "U.S. government publication. No separate work-level licence notice found.",
+      "tier": "own",
+      "flags": []
+    },
+    {
+      "id": "doe-car-maintenance",
+      "file": "DOE-EPA-Fuel-Saving-and-Vehicle-Maintenance-Tips-2026.pdf",
+      "title": "Save Money with our Gas Mileage Tips! (2026-G03039)",
+      "publisher": "U.S. Department of Energy and U.S. Environmental Protection Agency",
+      "edition": "2026",
+      "sha256": "ea5c1d9c66757ab4293701260fe9865ae370b72760671031c78a1b6df6e76c15",
+      "origin": "url",
+      "url": "https://www.fueleconomy.gov/feg/toolkit/pdfs/fuel_tips/2026-G03039-FEG-Gas-Tips.pdf",
+      "licence": "U.S. government publication. No separate work-level licence notice found.",
+      "tier": "own",
+      "flags": []
+    },
+    {
+      "id": "msu-beginning-beekeeping",
+      "file": "reference/MSU-Extension-Beginning-Beekeeping-in-Mississippi-2024.pdf",
+      "title": "Beginning Beekeeping in Mississippi (Publication 3594)",
+      "publisher": "Mississippi State University Extension Service",
+      "edition": "2024-06",
+      "sha256": "a70f03ed3ecc3416740e9cb2033cdd472ac649788ab61ec2ff12e040a89f2a09",
+      "origin": "url",
+      "url": "https://extension.msstate.edu/sites/default/files/publications/P3594_web.pdf",
+      "licence": "This publication may be copied and distributed without alteration for nonprofit educational purposes provided that credit is given to the Mississippi State University Extension Service.",
+      "tier": "reference",
+      "flags": [
+        "educational-use"
+      ]
+    },
+    {
+      "id": "hbhc-varroa-management",
+      "file": "reference/Honey-Bee-Health-Coalition-Varroa-Management-Ninth-Edition-2026.pdf",
+      "title": "Tools for Varroa Management: A Guide to Effective Varroa Sampling & Control, Ninth Edition",
+      "publisher": "Keystone Policy Center on behalf of the Honey Bee Health Coalition",
+      "edition": "2026-06-11",
+      "sha256": "6578405026a07a48ae894d3d82c3ed34b37355c1bb0cb89b0cbb8ad939f51764",
+      "origin": "url",
+      "url": "https://honeybeehealthcoalition.org/wp-content/uploads/2026/08/Tools-for-Varroa-Management-Guide-9th-Edition.pdf",
+      "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License. Original PDF unmodified.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "uga-long-term-food",
+      "file": "reference/UGA-Extension-Emergency-Long-Term-Food-Storage-2024.md",
+      "title": "Emergency Preparedness: Long-Term Food Storage for Disasters (Circular 1310)",
+      "publisher": "University of Georgia Cooperative Extension",
+      "edition": "2024-10-02",
+      "sha256": "a40c68bd8d041e3f19c931e064c7470d3933fa8a18594b3079a5f93d385acfcf",
+      "origin": "derived",
+      "url": "https://fieldreport.caes.uga.edu/publications/C1310/emergency-preparedness-long-term-food-storage-for-disasters/",
+      "licence": "University of Georgia Cooperative Extension permits educational reuse in full or in part with credit to publication, source, authors, and date.",
+      "tier": "reference",
+      "flags": [
+        "educational-use"
+      ],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://fieldreport.caes.uga.edu/publications/C1310/emergency-preparedness-long-term-food-storage-for-disasters/ SHA-256 e7fee232b715ba917201826bf903c933354d68316b96e4871b2c82df7fe2cde1",
+        "HTML content selection: entry-content"
+      ]
+    },
+    {
+      "id": "usda-dry-goods-native",
+      "file": "USDA-Best-Practices-Dry-Goods-Storage.pdf",
+      "title": "Dry Goods: Best Practices to Safely Handle and Store USDA Foods at Home",
+      "publisher": "U.S. Department of Agriculture, Food and Nutrition Service",
+      "edition": "2021-04-12",
+      "sha256": "2a84d3b072df1d507a62c2b606f7b0f3297b4c82a71e7dfdaa34f23850328235",
+      "origin": "url",
+      "url": "https://fna-bwbufwdzbabpezgc.z01.azurefd.us/sites/default/files/resource-files/Dry%20Goods.pdf",
+      "licence": "U.S. government publication. No separate work-level copyright or licence statement found.",
+      "tier": "own",
+      "flags": []
+    },
+    {
+      "id": "noaa-coast-pilot-general",
+      "file": "NOAA-US-Coast-Pilot-7-General-Information-2026.pdf",
+      "title": "U.S. Coast Pilot 7, Chapter 1: General Information",
+      "publisher": "National Oceanic and Atmospheric Administration, Office of Coast Survey",
+      "edition": "2026-11-22",
+      "sha256": "3e1db5b5dd4bd24bec661f4469b93a2593e6f62b69b339311c34fb791cc5293d",
+      "origin": "url",
+      "url": "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp7/CPB7_C01_WEB.pdf",
+      "licence": "U.S. government publication. No separate work-level copyright or licence statement found.",
+      "tier": "own",
+      "flags": []
+    },
+    {
+      "id": "nws-winter-hazards",
+      "file": "NWS-Winter-Weather-Safety-for-You-and-Your-Family.pdf",
+      "title": "Winter Weather Safety for You and Your Family",
+      "publisher": "National Weather Service",
+      "edition": "2019-02-27",
+      "sha256": "5f141261912583dcd947a9f180baa92b93cf97e4aebdd6ed9272625fdd9a3c3b",
+      "origin": "url",
+      "url": "https://www.weather.gov/media/arx/winter/WinterSafety-OnePager.pdf",
+      "licence": "U.S. government publication. No separate work-level copyright or licence statement found.",
+      "tier": "own",
+      "flags": []
+    },
+    {
+      "id": "epa-private-well-testing",
+      "file": "reference/EPA-Private-Well-Testing-2026.md",
+      "title": "Protect Your Home\u2019s Water",
+      "publisher": "U.S. Environmental Protection Agency",
+      "edition": "2026-02-26",
+      "sha256": "793394c327f897bde214d4ff884bf40f8ca64bc9d7d4b85fcc6455564a40cfd7",
+      "origin": "derived",
+      "url": "https://www.epa.gov/privatewells/protect-your-homes-water",
+      "licence": "EPA terms permit noncommercial, scientific and educational distribution for agency material without a separate restriction",
+      "tier": "reference",
+      "flags": [],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://www.epa.gov/privatewells/protect-your-homes-water SHA-256 e46ae1375b363a515151c7891a7851d5ef155b690e0380829aade3cb2b0ec5cc",
+        "HTML content ID main"
+      ]
+    },
+    {
+      "id": "fda-seafood-safety",
+      "file": "reference/FDA-Selecting-Serving-Seafood.md",
+      "title": "Selecting and Serving Fresh and Frozen Seafood Safely",
+      "publisher": "U.S. Food and Drug Administration",
+      "edition": "2024-03-05",
+      "sha256": "9c376db432c188f1589e16abfb4a15ff8cbf124bdce6553110ca695239ffd86a",
+      "origin": "derived",
+      "url": "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-fresh-and-frozen-seafood-safely",
+      "licence": "U.S. public-domain agency text per FDA website policy",
+      "tier": "reference",
+      "flags": [],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-fresh-and-frozen-seafood-safely SHA-256 c0bd72a1789e68b8a06a91c6c654c2c6464998fd52dc7bd2de4ca36311b7dd94",
+        "HTML content ID main-content"
+      ]
+    },
+    {
+      "id": "nhs-avulsed-tooth",
+      "file": "reference/NHS-Knocked-Out-Tooth-2025.md",
+      "title": "Knocked-out tooth",
+      "publisher": "NHS",
+      "edition": "2025-02-06",
+      "sha256": "ea61c53b56f00a77112929ccefcf9ccb4848163cc69c230c3c781678a555c8e3",
+      "origin": "derived",
+      "url": "https://www.nhs.uk/conditions/knocked-out-tooth/",
+      "licence": "Crown copyright, Open Government Licence v3.0, NHS terms for dated snapshots",
+      "tier": "reference",
+      "flags": [],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://www.nhs.uk/conditions/knocked-out-tooth/ SHA-256 d896a3d8fe1edd78d98b51aeac094035b41358bb8553d58d83c078bc747e6c87",
+        "HTML content ID maincontent"
+      ]
+    },
+    {
+      "id": "usda-imps-beef-100",
+      "file": "reference/USDA-AMS-IMPS-100-Fresh-Beef.pdf",
+      "title": "Institutional Meat Purchase Specifications \u2014 Fresh Beef, Series 100",
+      "publisher": "USDA Agricultural Marketing Service",
+      "edition": "2014-11",
+      "sha256": "fe7413bd8e30a3bf58a2d887ca22e4803e723b986f1f0c8c1bae4ae59dbbd569",
+      "origin": "url",
+      "url": "https://www.ams.usda.gov/sites/default/files/media/IMPS_100_Fresh_Beef%5B1%5D.pdf",
+      "licence": "U.S. public-domain federal specification; no separate work notice",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "usda-imps-lamb-200",
+      "file": "reference/USDA-AMS-IMPS-200-Fresh-Lamb-and-Mutton.pdf",
+      "title": "Institutional Meat Purchase Specifications \u2014 Fresh Lamb, Series 200",
+      "publisher": "USDA Agricultural Marketing Service",
+      "edition": "2014-11",
+      "sha256": "456e323a05a85fe33927e21485e4530d0a5965166db5fcd1618302f1680730eb",
+      "origin": "url",
+      "url": "https://www.ams.usda.gov/sites/default/files/media/IMPS_200_Fresh_Lamb_and_Mutton%5B1%5D.pdf",
+      "licence": "U.S. public-domain federal specification; no separate work notice",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "usda-imps-pork-400",
+      "file": "reference/USDA-AMS-IMPS-400-Fresh-Pork.pdf",
+      "title": "Institutional Meat Purchase Specifications \u2014 Fresh Pork, Series 400",
+      "publisher": "USDA Agricultural Marketing Service",
+      "edition": "2014-11",
+      "sha256": "be6a926b6f6507bf7d9bc4d2dea0b96537e641dfdf42071eeb9b8abd0fc0fdcf",
+      "origin": "url",
+      "url": "https://www.ams.usda.gov/sites/default/files/media/IMPS_400_Fresh_Pork%5B1%5D.pdf",
+      "licence": "U.S. public-domain federal specification; no separate work notice",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "fsis-beef-stec",
+      "file": "reference/USDA-FSIS-Guideline-STEC-Beef-Slaughter-2021.pdf",
+      "title": "Industry Guideline for Minimizing the Risk of Shiga Toxin-Producing Escherichia coli (STEC) in Beef (including Veal) Slaughter Operations",
+      "publisher": "USDA Food Safety and Inspection Service",
+      "edition": "2021-07",
+      "sha256": "9249921b1093866f2cd2d18538ad440e88c4e990aa6d1d12d6928fc6a110d16c",
+      "origin": "url",
+      "url": "https://www.ncagr.gov/meat-poultry-inspection/IndustryGuidelineSTECBeefSlaughterOperations2021/download?attachment=",
+      "licence": "U.S. public-domain federal guidance; no separate work notice",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "fsis-rte-establishment",
+      "file": "reference/USDA-FSIS-RTE-Fermented-Salt-Cured-Dried-Guideline-2023.pdf",
+      "title": "Ready-to-Eat Fermented, Salt-Cured, and Dried Products Guideline",
+      "publisher": "USDA Food Safety and Inspection Service",
+      "edition": "2023-05",
+      "sha256": "67607766c4e77cf94deddfbfb0283aadfaa2b7cc0023876f2f16a19c31e3c070",
+      "origin": "url",
+      "url": "https://fsistraining.fsis.usda.gov/pluginfile.php/34201/mod_resource/content/1/FSIS%20Ready-to-Eat%20Fermented%2C%20Salt-Cured%2C%20and%20Dried%20Products%20Guideline%20.pdf",
+      "licence": "U.S. public-domain federal guidance; no separate work notice",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "hse-diver-fitness",
+      "file": "reference/HSE-MA1-Working-Diver-Medical-Examination-2023.pdf",
+      "title": "Medical examination and assessment of working divers (MA1)",
+      "publisher": "UK Health and Safety Executive",
+      "edition": "2023-06",
+      "sha256": "ade7763e9e4ac299f29ffe94c4c6a0b5b724f41594a0afce30ec51807ed56cbc",
+      "origin": "url",
+      "url": "https://www.hse.gov.uk/pubns/ma1.pdf",
+      "licence": "Crown copyright. Open Government Licence v3.0 via HSE copyright terms",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "usda-cream-pasteurization",
+      "file": "reference/USDA-7-CFR-58-334-Pasteurization.pdf",
+      "title": "7 CFR \u00a7 58.334, Pasteurization, official CFR page",
+      "publisher": "USDA Agricultural Marketing Service; U.S. Government Publishing Office",
+      "edition": "2026",
+      "sha256": "2453cc30c08ac9367db519be7bef619d1eb0a0935b5e4704e831b2bcd1c6c84f",
+      "origin": "url",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title7-vol3/pdf/CFR-2026-title7-vol3-sec58-334.pdf",
+      "licence": "U.S. public-domain federal regulatory text; no separate work notice",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "msu-deer-processors-2026",
+      "file": "reference/MSU-Extension-Food-Safety-Deer-Processors-2026.pdf",
+      "title": "Food Safety and Risk Reduction for Deer Processors",
+      "publisher": "Mississippi State University Extension Service",
+      "edition": "2026-05",
+      "sha256": "8fc3369f3fbb5c2eb220cca73e6ee2a91578de7e8a02685f5b6ebc556816b044",
+      "origin": "url",
+      "url": "https://extension.msstate.edu/sites/default/files/publications/P3049_web.pdf",
+      "licence": "Copyright 2026 by Mississippi State University; copying and distribution without alteration allowed for credited nonprofit educational use",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "ndsu-drying-fruit-html",
+      "file": "reference/NDSU-Drying-Fruits-FN1587.md",
+      "title": "Food Preservation: Drying Fruits \u2014 Testing for Dryness",
+      "publisher": "Julie Garden-Robinson, North Dakota State University Extension",
+      "edition": "2022-08",
+      "sha256": "80fb35e1611aa00c8e410265bfe04ce43628b7b5a6b8fe6a96457b6351f46a6d",
+      "origin": "derived",
+      "url": "https://www.ndsu.edu/agriculture/extension/publications/food-preservation-drying-fruits",
+      "licence": "CC BY-NC-SA 3.0. Attributed selected text. Photographs omitted.",
+      "tier": "reference",
+      "flags": [],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://www.ndsu.edu/agriculture/extension/publications/food-preservation-drying-fruits SHA-256 574e237acf6cdb48d55d9c40e16cf04735b4e34721a6a825adaf692328dc140f",
+        "Native HTML paragraphs-item-12357"
+      ]
+    },
+    {
+      "id": "ndsu-drying-vegetable-html",
+      "file": "reference/NDSU-Drying-Vegetables-FN1588.md",
+      "title": "Food Preservation: Drying Vegetables \u2014 Testing for Dryness",
+      "publisher": "Julie Garden-Robinson, North Dakota State University Extension",
+      "edition": "2022-08",
+      "sha256": "b6556ca95b59ead770b1ede672a4b8498a55acd3e820601c0d5049e8d3e92a9d",
+      "origin": "derived",
+      "url": "https://www.ndsu.edu/agriculture/extension/publications/food-preservation-drying-vegetables",
+      "licence": "CC BY-NC-SA 3.0. Attributed selected text. Photographs omitted.",
+      "tier": "reference",
+      "flags": [],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://www.ndsu.edu/agriculture/extension/publications/food-preservation-drying-vegetables SHA-256 a0aa456d32d04d6454189a8a80305626512f45eecfcd8886a6a8910efb3f8f26",
+        "Source Testing for Dryness paragraph, Table 1 produce and endpoint columns, and source footnotes. See extraction recipe in report."
+      ]
+    },
+    {
+      "id": "dli-spanish-dlpt5-public",
+      "file": "reference/DLIFLC-Spanish-DLPT5-CA-FamGuide.pdf",
+      "title": "Spanish DLPT5-CA Familiarization Guide",
+      "publisher": "Defense Language Institute Foreign Language Center",
+      "edition": "2023-12-20",
+      "sha256": "bd231c76e1d11555a7d1fc2a1ffc77bb0645f0d4cdd7f05704b9b35ac8697f67",
+      "origin": "url",
+      "url": "https://www.dliflc.edu/wp-content/uploads/2024/04/Spanish_DLPT5-CA-FamGuideMC_RC-and-LC_12202023-1.pdf",
+      "licence": "Official public familiarization guide. DLIFLC site permits copying of public information unless otherwise specified. In-file security restriction concerns actual DLPT-CA test content.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "pc-cameroon-french",
+      "file": "reference/Peace-Corps-Cameroon-French-Pre-Departure.pdf",
+      "title": "French Language Pre-Departure Online Training Program",
+      "publisher": "Peace Corps Cameroon",
+      "edition": "2007-05-30",
+      "sha256": "c55c7f52aeac201a5a89d71d552d065b2121b934b06773167631d7b2aa34a5fd",
+      "origin": "url",
+      "url": "https://files.peacecorps.gov/multimedia/audio/languagelessons/cameroon/CM_French_Language_Lessons.pdf",
+      "licence": "Peace Corps public-domain publication; no separate in-work notice. Date from official PDF metadata.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "pc-romania-survival-romanian",
+      "file": "reference/Peace-Corps-Romania-Survival-Romanian-2006.pdf",
+      "title": "Survival Romanian Language Lessons \u2014 Pre-Departure On-Line Training",
+      "publisher": "Peace Corps Romania",
+      "edition": "2006-12",
+      "sha256": "e9176545d1a3baf00c5305d83019e670f07fd1b021ecb91c1851391fd7eae093",
+      "origin": "url",
+      "url": "https://files.peacecorps.gov/multimedia/audio/languagelessons/romania/RO_Romanian_Language_Lessons.pdf",
+      "licence": "Peace Corps public-domain publication; no separate in-work notice.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "fda-insulin-pump-backup",
+      "file": "reference/FDA-Insulin-Pump-Backup-and-Preparedness.md",
+      "title": "Insulin Pumps \u2014 Tips for Using Your Insulin Pump at Home",
+      "publisher": "U.S. Food and Drug Administration",
+      "edition": "2024-10-15",
+      "sha256": "49dd2c80e9cb9b0d13e9551270b3ef3212df10730175edd18e24727869a73163",
+      "origin": "derived",
+      "url": "https://www.fda.gov/medical-devices/infusion-pumps/insulin-pumps-tips-using-your-insulin-pump-home",
+      "licence": "U.S. public-domain federal publication. No separate work notice.",
+      "tier": "reference",
+      "flags": [],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://www.fda.gov/medical-devices/infusion-pumps/insulin-pumps-tips-using-your-insulin-pump-home SHA-256 d4b87e83f59e570e91cea3900e652d13cba4f89b24cd82262bc631a16b6e828a",
+        "HTML content id main-content"
+      ]
+    },
+    {
+      "id": "nhlbi-blood-pressure-continuity",
+      "file": "reference/NHLBI-Living-with-High-Blood-Pressure.md",
+      "title": "Living With High Blood Pressure",
+      "publisher": "NIH National Heart, Lung, and Blood Institute",
+      "edition": "2024-04-30",
+      "sha256": "fc3f41467f43a9feded749dd8c407dc8a7d841f02bc6494a2e80983fa89e0ec1",
+      "origin": "derived",
+      "url": "https://www.nhlbi.nih.gov/health/high-blood-pressure/living-with",
+      "licence": "U.S. public-domain federal publication. No separate work notice.",
+      "tier": "reference",
+      "flags": [],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://www.nhlbi.nih.gov/health/high-blood-pressure/living-with SHA-256 f1442074f9af777a213dd66a15122396ea8b4e13a919df11e282374cf86c28a4",
+        "HTML content class node--type-health-topics"
+      ]
+    },
+    {
+      "id": "cdc-epilepsy-archived",
+      "file": "reference/CDC-Epilepsy-Disaster-Preparedness-2023.md",
+      "title": "Epilepsy & Disaster Preparedness \u2014 Archived CDC Guidance",
+      "publisher": "U.S. Centers for Disease Control and Prevention",
+      "edition": "2023-03-29",
+      "sha256": "d6617a46aebcd61c696c285b000ac7cfd843778704a4a9af0b1c7cd61243c284",
+      "origin": "derived",
+      "url": "https://archive.cdc.gov/www_cdc_gov/epilepsy/emergency/index.htm",
+      "licence": "U.S. public-domain federal publication. No separate work notice.",
+      "tier": "reference",
+      "flags": [],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://archive.cdc.gov/www_cdc_gov/epilepsy/emergency/index.htm SHA-256 64d972be229383729981536195ff9649e4d7e30e19df40f48bf8da6a6e168976",
+        "HTML content class order-lg-2"
+      ]
+    },
+    {
+      "id": "nhs-child-dehydration",
+      "file": "reference/NHS-Dehydration-2026.md",
+      "title": "Dehydration",
+      "publisher": "NHS",
+      "edition": "2026-05-01",
+      "sha256": "ff296a4bdcf9e32ab9fc28d1478057238d2c95ea4e1cff8f294e73d8f4d3fcb4",
+      "origin": "derived",
+      "url": "https://www.nhs.uk/conditions/dehydration/",
+      "licence": "Crown copyright, Open Government Licence v3.0; source attribution and notice included.",
+      "tier": "reference",
+      "flags": [],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://www.nhs.uk/conditions/dehydration/ SHA-256 b726be1fc84bad508774f35df87004bf62add63dc009c74594385bc5daf4498d",
+        "HTML content id maincontent"
+      ]
+    },
+    {
+      "id": "ukhsa-outbreak-local-health",
+      "file": "reference/UKHSA-Communicable-Disease-Outbreak-Management-2026.md",
+      "title": "Communicable Disease Outbreak Management Guidance",
+      "publisher": "UK Health Security Agency",
+      "edition": "2026-07-29",
+      "sha256": "2d2892a12fbe905cf90f2cd355d17bef30d7053ecf289cdc5fffd4981436fa04",
+      "origin": "derived",
+      "url": "https://www.gov.uk/government/publications/communicable-disease-outbreak-management-guidance/communicable-disease-outbreak-management-guidance-principles-to-support-local-health-protection-systems",
+      "licence": "Crown copyright, Open Government Licence v3.0; source attribution and notice included.",
+      "tier": "reference",
+      "flags": [],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://www.gov.uk/government/publications/communicable-disease-outbreak-management-guidance/communicable-disease-outbreak-management-guidance-principles-to-support-local-health-protection-systems SHA-256 cda0258ab0460457cd07b0d7dff65485692bab52174505ea65cceec89cb3832c",
+        "HTML content class govspeak"
+      ]
+    },
+    {
+      "id": "ukhsa-shigella",
+      "file": "reference/UKHSA-Shigella-Dysentery-2026.md",
+      "title": "What Is Shigella? How Do You Catch It and How Can It Be Avoided?",
+      "publisher": "UK Health Security Agency",
+      "edition": "2026-03-26",
+      "sha256": "c310c63b8a3c786fe77ec26dead2a550a4531f42960f91a24586ecbae308d3fa",
+      "origin": "derived",
+      "url": "https://ukhsa.blog.gov.uk/2026/03/26/what-is-shigella-how-do-you-catch-it-and-how-can-it-be-avoided/",
+      "licence": "Crown copyright, Open Government Licence v3.0; source attribution and notice included.",
+      "tier": "reference",
+      "flags": [],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://ukhsa.blog.gov.uk/2026/03/26/what-is-shigella-how-do-you-catch-it-and-how-can-it-be-avoided/ SHA-256 d228997bbfa69e13d226a928018192d7c1c1accb7e7e2e988ff5dac6fab1c6e6",
+        "HTML content class entry-content"
+      ]
+    },
+    {
+      "id": "doe-whole-house-weatherize",
+      "file": "reference/DOE-Whole-House-Weatherization.md",
+      "title": "Whole-House Weatherization",
+      "publisher": "U.S. Department of Energy",
+      "edition": "2025-03-31",
+      "sha256": "9c9c44a74f4e9a9efeb3dc79880543f40597bb1a67501d36b214ba66463198e4",
+      "origin": "derived",
+      "url": "https://www.energy.gov/cmei/scep/wap/whole-house-weatherization",
+      "licence": "U.S. public-domain federal publication. No separate work notice.",
+      "tier": "reference",
+      "flags": [],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://www.energy.gov/cmei/scep/wap/whole-house-weatherization SHA-256 35680916ef7659b422c806d21b695acc20aeebdc0fea9386f31107a047971be2",
+        "HTML content id main-content"
+      ]
+    },
+    {
+      "id": "fda-pets-disaster",
+      "file": "reference/FDA-Take-Care-of-Pets-Before-Disaster.md",
+      "title": "Take Care of Your Pets Before Disaster Strikes",
+      "publisher": "U.S. Food and Drug Administration",
+      "edition": "2024-05-22",
+      "sha256": "9bb6b6fd267cc15388b9a788e439de022b7bca06b4f584ca2f80de55c5711228",
+      "origin": "derived",
+      "url": "https://www.fda.gov/animal-veterinary/animal-health-literacy/take-care-your-pets-disaster-strikes",
+      "licence": "U.S. public-domain federal publication. No separate work notice.",
+      "tier": "reference",
+      "flags": [],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://www.fda.gov/animal-veterinary/animal-health-literacy/take-care-your-pets-disaster-strikes SHA-256 f7adf51588e4262b1f833e985e281b29afb45876ecc0948ede17b4a300f6e6ed",
+        "HTML content id main-content"
+      ]
+    },
+    {
+      "id": "fda-soap-use",
+      "file": "reference/FDA-Frequently-Asked-Questions-on-Soap.md",
+      "title": "Frequently Asked Questions on Soap",
+      "publisher": "U.S. Food and Drug Administration",
+      "edition": "2024-08-20",
+      "sha256": "f740d4dda6e0480fd65996cdcfa1db2aa6b7c9335e9539f24cf02fa4e8deeb65",
+      "origin": "derived",
+      "url": "https://www.fda.gov/cosmetics/cosmetic-products/frequently-asked-questions-soap",
+      "licence": "U.S. public-domain federal publication. No separate work notice.",
+      "tier": "reference",
+      "flags": [],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://www.fda.gov/cosmetics/cosmetic-products/frequently-asked-questions-soap SHA-256 ab5b0eb298855425ce03ea5fb630cbc0dd1f54d466d5cf5d3f814bd1b2f5161d",
+        "HTML content id main-content"
+      ]
+    },
+    {
+      "id": "who-diarrhoea-wash-summary",
+      "file": "reference/WHO-WASH-IPC-Infectious-Diarrhoea-Summary.pdf",
+      "title": "WASH and IPC for Infectious Diarrhoea in Health-Care Settings \u2014 A Summary",
+      "publisher": "World Health Organization",
+      "edition": "2025-02-18",
+      "sha256": "966ab9516414631fadc776f19c33b58d29d1fc7e71b2cf3ff48742bb0f557f5d",
+      "origin": "url",
+      "url": "https://cdn.who.int/media/docs/default-source/ipc---wash/who_whe_infectious_diarrhoea_summary-%283%29-%281%29.pdf",
+      "licence": "WHO publication under CC BY-NC-SA 3.0 IGO publisher terms. No separate notice on the one-page summary.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "epa-wildfire-smoke-at-risk",
+      "file": "reference/EPA-Wildfire-Smoke-At-Risk-2026.pdf",
+      "title": "Wildfire Smoke \u2014 At-Risk Groups",
+      "publisher": "U.S. Environmental Protection Agency",
+      "edition": "2026-06",
+      "sha256": "ade46b31b408d70604c3d9bda1ce8f9f378c9818961316ff80e1a1c5fc8d17ee",
+      "origin": "url",
+      "url": "https://www.epa.gov/system/files/documents/2026-06/at-risk-groups-factsheet.pdf",
+      "licence": "EPA terms permit noncommercial, scientific and educational distribution for agency material without a separate restriction.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "epa-asthma-action-plan",
+      "file": "reference/EPA-Asthma-Action-Plan.pdf",
+      "title": "Asthma Action Plan",
+      "publisher": "U.S. Environmental Protection Agency; National Heart, Lung, and Blood Institute",
+      "edition": "2020-12",
+      "sha256": "07ee97b0988376c025884fa52ff79aacf034051831106b76d5da7badd9a9cff3",
+      "origin": "url",
+      "url": "https://www.epa.gov/system/files/documents/2023-04/Asthma-Action-Plan-2020_rev_508.pdf",
+      "licence": "EPA terms permit noncommercial, scientific and educational distribution for agency material without a separate restriction.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "nrcs-urban-soil-health",
+      "file": "reference/USDA-NRCS-TN470-04-Urban-Soil-Health-2024.pdf",
+      "title": "Conservation Practices for Soil Health in Urban and Small-Scale Agriculture, TN 470-04",
+      "publisher": "USDA Natural Resources Conservation Service",
+      "edition": "2024-05",
+      "sha256": "17ae0800bdeefe7367a1242a7abdd8868b4d6c7803896acc60d94f7a9d4feaa5",
+      "origin": "url",
+      "url": "https://directives.nrcs.usda.gov/sites/default/files2/1714580563/TN%20470-04%20Conservation%20Practices%20for%20Soil%20Health%20in%20Urban%20and%20Small%20Scale%20Agriculture.pdf",
+      "licence": "U.S. public-domain federal publication. No separate work notice.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "msu-composting-gardener",
+      "file": "reference/MSU-Composting-Mississippi-Gardener-P1782.pdf",
+      "title": "Composting for the Mississippi Gardener, Publication 1782",
+      "publisher": "Mississippi State University Extension Service",
+      "edition": "2021",
+      "sha256": "88e8311c6134aec36555bd5d17749b5619081fb033b1b50da776e4c54cfcd204",
+      "origin": "url",
+      "url": "https://extension.msstate.edu/sites/default/files/publications/P1782_web.pdf",
+      "licence": "Copyright by Mississippi State University; intact copying and distribution allowed for attributed nonprofit education.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "msu-meat-goat-native",
+      "file": "reference/MSU-Meat-Goat-Management-P2781.pdf",
+      "title": "Meat Goat Management, Publication 2781",
+      "publisher": "Mississippi State University Extension Service",
+      "edition": "2025-06",
+      "sha256": "7d01ef11fc0f7f536709a1724e7a6508317198a0f18361d91a38facc469aae1c",
+      "origin": "url",
+      "url": "https://extension.msstate.edu/sites/default/files/2025-08/P2781_web.pdf",
+      "licence": "Copyright by Mississippi State University; intact copying and distribution allowed for attributed nonprofit education.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "ndsu-food-storage-guide",
+      "file": "reference/NDSU-Food-Storage-Guide-FN579.pdf",
+      "title": "Food Storage Guide, FN579",
+      "publisher": "North Dakota State University Extension",
+      "edition": "2020-05",
+      "sha256": "c476864f6b00fb28b9696dbdfe973c2d8624ac9a11826c115bbb4c1b4fef2686",
+      "origin": "url",
+      "url": "https://www.ndsu.edu/agriculture/sites/default/files/2022-08/fn579.pdf",
+      "licence": "Noncommercial Creative Commons work licence with attribution and share alike (CC BY-NC-SA 3.0).",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "ndsu-drylot-beef",
+      "file": "reference/NDSU-Drylot-Beef-Cow-Calf-Production-AS974.pdf",
+      "title": "Drylot Beef Cow-Calf Production, AS974",
+      "publisher": "North Dakota State University Extension",
+      "edition": "2023-03",
+      "sha256": "bf691e0cca71bdca48d4a9ed3bb227944f080062445e067b01f15063b8404983",
+      "origin": "url",
+      "url": "https://www.ndsu.edu/agriculture/sites/default/files/2023-03/as974.pdf",
+      "licence": "Noncommercial Creative Commons work licence with attribution and share alike (CC BY-NC-SA 3.0).",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "ilri-pig-feeding",
+      "file": "reference/ILRI-Pig-Feeding-Strategies-Manual-16.pdf",
+      "title": "Pig Feeding Strategies, ILRI Manual 16",
+      "publisher": "International Livestock Research Institute",
+      "edition": "2015-03",
+      "sha256": "92bc1bff0b1740210456640db3bfb3a92991fda7766a12ab907427fe251c6e47",
+      "origin": "url",
+      "url": "https://cgspace.cgiar.org/bitstreams/3ccb7dca-bb8b-4f59-b631-612a762d5e1e/download",
+      "licence": "CC BY-NC-SA 3.0 Unported, as stated in the publication.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "usfa-candle-fall-2026-handout",
+      "file": "reference/USFA-Holiday-Fire-Safety-at-Home-Handout.pdf",
+      "title": "Holiday Safety at Home, A Simple Checklist for Your Family",
+      "publisher": "U.S. Fire Administration",
+      "edition": "2026-11-06",
+      "sha256": "5ea2934280913604e76fedf987df366a8c17dae7a1fbc459dfebfbae08ea9417",
+      "origin": "url",
+      "url": "https://www.usfa.fema.gov/downloads/pdf/publications/holiday-fire-safety-at-home-handout.pdf",
+      "licence": "U.S. public-domain federal publication. No separate work notice.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "kstate-cooking-on-hand",
+      "file": "reference/KState-Cooking-Basics-Meal-from-What-is-on-Hand-MF3534.pdf",
+      "title": "Cooking Basics \u2014 Making a Meal From What\u2019s on Hand, MF3534",
+      "publisher": "Tandy Rundus, Kansas State University Research and Extension",
+      "edition": "2020-06",
+      "sha256": "ebe7c226c47e296e9b2b933df5d46e0add0fc29e973c78fb98f8b030c46d144b",
+      "origin": "url",
+      "url": "https://bookstore.ksre.ksu.edu/pubs/making-a-meal-from-whats-on-hand-cooking-basics_MF3534.pdf",
+      "licence": "Freely reproducible for educational purposes with the attribution in the publication.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "govinfo-interstate-quarantine-definitions",
+      "file": "reference/US-CFR-42-70-1-General-Definitions-2025.pdf",
+      "title": "42 CFR \u00a7 70.1, General Definitions \u2014 Interstate Quarantine",
+      "publisher": "HHS Public Health Service; U.S. Government Publishing Office",
+      "edition": "2025",
+      "sha256": "606ba221145b6f5d40bb10a43876aebbdf93337603365c621b730a25279f469d",
+      "origin": "url",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol1/pdf/CFR-2025-title42-vol1-sec70-1.pdf",
+      "licence": "U.S. public-domain federal publication. No separate work notice.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "nhs-cholera",
+      "file": "reference/NHS-Cholera.md",
+      "title": "Cholera",
+      "publisher": "NHS",
+      "edition": "2024-06-12",
+      "sha256": "13629fc5b530fc516bedf052c3ad725cf727178087eece1076b0bd9d529e097a",
+      "origin": "derived",
+      "url": "https://www.nhs.uk/conditions/cholera/",
+      "licence": "Crown copyright, Open Government Licence v3.0; source attribution and notice included.",
+      "tier": "reference",
+      "flags": [],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://www.nhs.uk/conditions/cholera/ SHA-256 c656c47c17e3f20f47389d04fc34ee792d48743ecae8ba687612fc7f6240fc67",
+        "HTML content id maincontent"
+      ]
+    },
+    {
+      "id": "usda-mending",
+      "file": "USDA-Farmers-Bulletin-1925-ABCs-of-Mending-1946.pdf",
+      "title": "ABC\u2019s of Mending (Farmers\u2019 Bulletin 1925)",
+      "publisher": "U.S. Department of Agriculture",
+      "edition": "1946-10",
+      "sha256": "00ca6d88104058f799b9015ebad84dd34eecfb0544c7227ab21247d3a9259cd5",
+      "origin": "url",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/ABC%27s_of_mending_%28IA_CAT87205377%29.pdf",
+      "licence": "U.S. government publication. No separate work-level licence notice found.",
+      "tier": "own",
+      "flags": [
+        "historic"
+      ]
+    },
+    {
+      "id": "west-repair-shoes",
+      "file": "reference/Frank-West-How-to-Repair-Shoes-1912.pdf",
+      "title": "How to Repair Shoes",
+      "publisher": "Institute Press, Tuskegee Institute (Frank L. West)",
+      "edition": "1912",
+      "sha256": "9039fc44bcf95fd44c4f457afe2f91bdb0176962f2462cce9dced7fb424c9077",
+      "origin": "url",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/How_to_repair_shoes_%28IA_howtorepairshoes00west%29.pdf",
+      "licence": "Copyright, 1912 By Frank L. West. In the U.S. public domain by publication date.",
+      "tier": "reference",
+      "flags": [
+        "historic"
+      ]
+    },
+    {
+      "id": "nps-leather-care",
+      "file": "NPS-Museum-Handbook-Leather-and-Skin-Care-Appendix-S.pdf",
+      "title": "Museum Handbook, Part I, Appendix S: Curatorial Care of Objects Made From Leather and Skin Products",
+      "publisher": "National Park Service",
+      "edition": "1996",
+      "sha256": "2e45c8a69636ab9e77ba75887fda6408b88c0d1ae584e01dce33a1608809d908",
+      "origin": "url",
+      "url": "https://www.nps.gov/subjects/museums/upload/MHI_AppS_LeatherSkin.pdf",
+      "licence": "U.S. government publication. No separate work-level licence notice found.",
+      "tier": "own",
+      "flags": [
+        "historic"
+      ]
+    },
+    {
+      "id": "federalist-loc-1-10",
+      "file": "reference/Federalist-1-10.md",
+      "title": "The Federalist Papers, Nos. 1\u201310 (essays of 1787\u20131788)",
+      "publisher": "Library of Congress, from a transcription credited to Project Gutenberg",
+      "edition": "1788",
+      "sha256": "36d2b721b9e31a2570fd76ceb952d84d31f7e61079e28066dcfbbd102140f759",
+      "origin": "derived",
+      "url": "https://guides.loc.gov/federalist-papers/text-1-10",
+      "licence": "U.S. public-domain original essay text; Library of Congress presentation of a transcription credited to Project Gutenberg",
+      "tier": "reference",
+      "flags": [
+        "historic"
+      ],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://guides.loc.gov/federalist-papers/text-1-10 SHA-256 47f00bc0f3c9d5208df240f7051d6a00c2e29540555486f85b4e99c17abdeeb0",
+        "Official essay column s-lg-col-1"
+      ]
+    },
+    {
+      "id": "federalist-loc-11-20",
+      "file": "reference/Federalist-11-20.md",
+      "title": "The Federalist Papers, Nos. 11\u201320 (essays of 1787\u20131788)",
+      "publisher": "Library of Congress, from a transcription credited to Project Gutenberg",
+      "edition": "1788",
+      "sha256": "ef1e249d6a513192a57ea3cfce7153b8b6e7c252686435e66274327c4a8d6b17",
+      "origin": "derived",
+      "url": "https://guides.loc.gov/federalist-papers/text-11-20",
+      "licence": "U.S. public-domain original essay text; Library of Congress presentation of a transcription credited to Project Gutenberg",
+      "tier": "reference",
+      "flags": [
+        "historic"
+      ],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://guides.loc.gov/federalist-papers/text-11-20 SHA-256 521b2330e4507a5b81eb3decd3854bfdad1adb46bd0963356bd3ccb510a73109",
+        "Official essay column s-lg-col-1"
+      ]
+    },
+    {
+      "id": "federalist-loc-21-30",
+      "file": "reference/Federalist-21-30.md",
+      "title": "The Federalist Papers, Nos. 21\u201330 (essays of 1787\u20131788)",
+      "publisher": "Library of Congress, from a transcription credited to Project Gutenberg",
+      "edition": "1788",
+      "sha256": "259598314229ab3aa35f1f160e314afe0837e5e52a423bccd6eb384d2ee4099f",
+      "origin": "derived",
+      "url": "https://guides.loc.gov/federalist-papers/text-21-30",
+      "licence": "U.S. public-domain original essay text; Library of Congress presentation of a transcription credited to Project Gutenberg",
+      "tier": "reference",
+      "flags": [
+        "historic"
+      ],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://guides.loc.gov/federalist-papers/text-21-30 SHA-256 5584b7326dc471e6c8f11e5ff1ff99726d87c99a3058cce45d40def561936fef",
+        "Official essay column s-lg-col-1"
+      ]
+    },
+    {
+      "id": "federalist-loc-31-40",
+      "file": "reference/Federalist-31-40.md",
+      "title": "The Federalist Papers, Nos. 31\u201340 (essays of 1787\u20131788)",
+      "publisher": "Library of Congress, from a transcription credited to Project Gutenberg",
+      "edition": "1788",
+      "sha256": "f7f3bb20052d606b59c3d3bf2835a1e2d2a1d90a06fc23b4665e3f5e33e09c32",
+      "origin": "derived",
+      "url": "https://guides.loc.gov/federalist-papers/text-31-40",
+      "licence": "U.S. public-domain original essay text; Library of Congress presentation of a transcription credited to Project Gutenberg",
+      "tier": "reference",
+      "flags": [
+        "historic"
+      ],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://guides.loc.gov/federalist-papers/text-31-40 SHA-256 110f2f5919cdfa1e7cb5e63397d46b8c89e3c5a77659cc0ec27e8326673fc63d",
+        "Official essay column s-lg-col-1"
+      ]
+    },
+    {
+      "id": "federalist-loc-41-50",
+      "file": "reference/Federalist-41-50.md",
+      "title": "The Federalist Papers, Nos. 41\u201350 (essays of 1787\u20131788)",
+      "publisher": "Library of Congress, from a transcription credited to Project Gutenberg",
+      "edition": "1788",
+      "sha256": "7486710ea0ad9e4af1e498f8c79bbf967b26932377785723faff0ea1be328a24",
+      "origin": "derived",
+      "url": "https://guides.loc.gov/federalist-papers/text-41-50",
+      "licence": "U.S. public-domain original essay text; Library of Congress presentation of a transcription credited to Project Gutenberg",
+      "tier": "reference",
+      "flags": [
+        "historic"
+      ],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://guides.loc.gov/federalist-papers/text-41-50 SHA-256 62672b1f5e91d830a33afea86488752626569581d4b40026df2cba4db69f6c95",
+        "Official essay column s-lg-col-1"
+      ]
+    },
+    {
+      "id": "federalist-loc-51-60",
+      "file": "reference/Federalist-51-60.md",
+      "title": "The Federalist Papers, Nos. 51\u201360 (essays of 1787\u20131788)",
+      "publisher": "Library of Congress, from a transcription credited to Project Gutenberg",
+      "edition": "1788",
+      "sha256": "97e30007126d0f6d1eaa5cf4404b44fcc568d622b7cd3e6ceed4429a44ddcb29",
+      "origin": "derived",
+      "url": "https://guides.loc.gov/federalist-papers/text-51-60",
+      "licence": "U.S. public-domain original essay text; Library of Congress presentation of a transcription credited to Project Gutenberg",
+      "tier": "reference",
+      "flags": [
+        "historic"
+      ],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://guides.loc.gov/federalist-papers/text-51-60 SHA-256 2d03f18763e20236fada40f5fa9af854f532bce8f62838d0b2702407d33f3f5c",
+        "Official essay column s-lg-col-1"
+      ]
+    },
+    {
+      "id": "federalist-loc-61-70",
+      "file": "reference/Federalist-61-70.md",
+      "title": "The Federalist Papers, Nos. 61\u201370 (essays of 1787\u20131788)",
+      "publisher": "Library of Congress, from a transcription credited to Project Gutenberg",
+      "edition": "1788",
+      "sha256": "e00a52f22175d73780b9ae3df3d199a1bd60b3bfffc344be652ef743483d51a5",
+      "origin": "derived",
+      "url": "https://guides.loc.gov/federalist-papers/text-61-70",
+      "licence": "U.S. public-domain original essay text; Library of Congress presentation of a transcription credited to Project Gutenberg",
+      "tier": "reference",
+      "flags": [
+        "historic"
+      ],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://guides.loc.gov/federalist-papers/text-61-70 SHA-256 3627acce66b868292f2670b6f8705bc8b05e1c56382d4f794292320eff713b1d",
+        "Official essay column s-lg-col-1"
+      ]
+    },
+    {
+      "id": "federalist-loc-71-80",
+      "file": "reference/Federalist-71-80.md",
+      "title": "The Federalist Papers, Nos. 71\u201380 (essays of 1787\u20131788)",
+      "publisher": "Library of Congress, from a transcription credited to Project Gutenberg",
+      "edition": "1788",
+      "sha256": "4f9d300b06e3eda6c2ce9f1bd659383614648c8052cdc5f93ee164d2400b6dda",
+      "origin": "derived",
+      "url": "https://guides.loc.gov/federalist-papers/text-71-80",
+      "licence": "U.S. public-domain original essay text; Library of Congress presentation of a transcription credited to Project Gutenberg",
+      "tier": "reference",
+      "flags": [
+        "historic"
+      ],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://guides.loc.gov/federalist-papers/text-71-80 SHA-256 f1244d701fafcdb4c64cb38464b50471c842ecdee56de86d5d8f66cd39470d0f",
+        "Official essay column s-lg-col-1"
+      ]
+    },
+    {
+      "id": "federalist-loc-81-85",
+      "file": "reference/Federalist-81-85.md",
+      "title": "The Federalist Papers, Nos. 81\u201385 (essays of 1787\u20131788)",
+      "publisher": "Library of Congress, from a transcription credited to Project Gutenberg",
+      "edition": "1788",
+      "sha256": "09430d94207e31987621c1f611d0e1fcaefb294bcfca6f723d15a0a5fb51447f",
+      "origin": "derived",
+      "url": "https://guides.loc.gov/federalist-papers/text-81-85",
+      "licence": "U.S. public-domain original essay text; Library of Congress presentation of a transcription credited to Project Gutenberg",
+      "tier": "reference",
+      "flags": [
+        "historic"
+      ],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://guides.loc.gov/federalist-papers/text-81-85 SHA-256 c73af23d58de49c1bce67777e32267b6ebdd25704f0a833014263882ec478916",
+        "Official essay column s-lg-col-1"
+      ]
+    },
+    {
+      "id": "ray-1885-scan",
+      "file": "reference/Rays-Practical-Arithmetic-1885.pdf",
+      "title": "Ray's Arithmetic, Third Book: Practical Arithmetic, by Induction and Analysis",
+      "publisher": "Van Antwerp, Bragg & Co.; University of California Libraries scan via Internet Archive",
+      "edition": "1885",
+      "sha256": "1f8f86381534d290c54e82b7856870c5fdbc1c4b963dc55d610ea5dd569109fb",
+      "origin": "url",
+      "url": "https://dn760006.eu.archive.org/0/items/prac00ticalarithmerayjrich/prac00ticalarithmerayjrich.pdf",
+      "licence": "U.S. public domain; original publisher\u2019s historical 1857 and 1885 notices on PDF p. 8",
+      "tier": "reference",
+      "flags": [
+        "historic"
+      ]
+    },
+    {
+      "id": "robert-nv",
+      "file": "reference/Roberts-Rules-1915-Constitution-Society.pdf",
+      "title": "Robert's Rules of Order Revised (1915 version, 1996 Constitution Society adaptation)",
+      "publisher": "Scott, Foresman and Company; Constitution Society adaptation via Nevada DPBH",
+      "edition": "1915",
+      "sha256": "581eb8aa3ba9b36f8f8c101c56f4e665df5d445ec66e00f17377716904c4a401",
+      "origin": "url",
+      "url": "https://www.dpbh.nv.gov/siteassets/boards/bhpac/robertsrules.pdf",
+      "licence": "Public-domain original; adaptation expressly permits nonprofit copying and use with attribution and retention of Constitution Society links (PDF p. 1)",
+      "tier": "reference",
+      "flags": [
+        "historic"
+      ]
+    },
+    {
+      "id": "usda-root-cellar-119",
+      "file": "reference/USDA-Historic-Root-Cellar-Storage-Bulletin-119-1966.pdf",
+      "title": "Storing Vegetables and Fruits in Basements, Cellars, Outbuildings, and Pits, Home and Garden Bulletin 119",
+      "publisher": "USDA Agricultural Research Service",
+      "edition": "1966-12",
+      "sha256": "61c078c58635746b97b1b039da9218f863958ace3cc8c3c70d4bcfdfd3d7f06f",
+      "origin": "url",
+      "url": "https://npr.brightspotcdn.com/b1/5f/4fdf090d4a77a47b2152487f118c/archivalfoodstorage.pdf",
+      "licence": "U.S. public-domain federal publication. No separate work notice.",
+      "tier": "reference",
+      "flags": [
+        "historic"
+      ]
+    },
+    {
+      "id": "army-tc-3-22-9-rifle-and-carbine-2016-c3",
+      "file": "Army-TC-3-22.9-Rifle-and-Carbine-2016-C3-2019.pdf",
+      "title": "Rifle and Carbine (TC 3-22.9), incorporating Changes 1-3",
+      "publisher": "Headquarters, Department of the Army",
+      "edition": "2019-11-20",
+      "sha256": "268941c0ed41e71e6aa838e39a84f54b7cde853d66f75852b95469f0f0344354",
+      "origin": "url",
+      "url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/ARN19927_TC_3-22x9_C3_FINAL_WEB.pdf",
+      "licence": "DISTRIBUTION RESTRICTION: Approved for public release; distribution is unlimited.",
+      "tier": "own",
+      "flags": [
+        "firearms"
+      ],
+      "trim": {
+        "output": "Army-TC-3-22.9-Rifle-and-Carbine-2016-C3-kit-trim.pdf",
+        "ranges": [
+          {
+            "pdfStart": 1,
+            "pdfEnd": 1,
+            "printed": "cover"
+          },
+          {
+            "pdfStart": 11,
+            "pdfEnd": 29,
+            "printed": "i\u20131-9"
+          },
+          {
+            "pdfStart": 35,
+            "pdfEnd": 77,
+            "printed": "2-1\u20134-1"
+          },
+          {
+            "pdfStart": 80,
+            "pdfEnd": 85,
+            "printed": "4-4\u20135-3"
+          },
+          {
+            "pdfStart": 91,
+            "pdfEnd": 151,
+            "printed": "6-1\u20138-13"
+          },
+          {
+            "pdfStart": 157,
+            "pdfEnd": 183,
+            "printed": "A-1\u2013B-7"
+          },
+          {
+            "pdfStart": 189,
+            "pdfEnd": 206,
+            "printed": "C-1\u2013C-18"
+          },
+          {
+            "pdfStart": 210,
+            "pdfEnd": 249,
+            "printed": "D-4\u2013Index-1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "afwa-bmp-trapping-introduction-2022",
+      "file": "reference/AFWA-BMP-Trapping-Introduction-2022.pdf",
+      "title": "Best Management Practices for Trapping in the United States: Introduction",
+      "publisher": "Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group",
+      "edition": "2022",
+      "sha256": "46866f0af908761dcf94d3cdcbbe499cd946833c08f0ea5ae9b6967a102bc436",
+      "origin": "url",
+      "url": "https://www.fishwildlife.org/application/files/9016/5479/0289/Introduction_2022.pdf",
+      "licence": "Copyright AFWA 2006. Document may be photocopied.",
+      "tier": "reference",
+      "flags": [
+        "trapping"
+      ]
+    },
+    {
+      "id": "afwa-bmp-trapping-badger-2019",
+      "file": "reference/AFWA-BMP-Trapping-Badger-2019.pdf",
+      "title": "Best Management Practices for Trapping Badger in the United States",
+      "publisher": "Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group",
+      "edition": "2019",
+      "sha256": "b57399c32c109c1d36ed6c60a6c97976ab43ac338a120992548b242695b478bc",
+      "origin": "url",
+      "url": "https://www.fishwildlife.org/application/files/3915/6763/6847/Badger_BMP_2019_Final.pdf",
+      "licence": "No notice in this file. The series Introduction (reference/AFWA-BMP-Trapping-Introduction-2022.pdf) reads \u201cCopyright AFWA 2006\u201d and \u201cDocument may be photocopied.\u201d",
+      "tier": "reference",
+      "flags": [
+        "trapping"
+      ]
+    },
+    {
+      "id": "afwa-bmp-trapping-beaver-2016",
+      "file": "reference/AFWA-BMP-Trapping-Beaver-2016.pdf",
+      "title": "Best Management Practices for Trapping Beaver in the United States",
+      "publisher": "Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group",
+      "edition": "2016",
+      "sha256": "9a1f990f6cb31a03cfb6bac50cb880d933094de1d852c5805487b999c812091c",
+      "origin": "url",
+      "url": "https://www.fishwildlife.org/application/files/2615/2105/0542/Beaver_BMP_2016.pdf",
+      "licence": "No notice in this file. The series Introduction (reference/AFWA-BMP-Trapping-Introduction-2022.pdf) reads \u201cCopyright AFWA 2006\u201d and \u201cDocument may be photocopied.\u201d",
+      "tier": "reference",
+      "flags": [
+        "trapping"
+      ]
+    },
+    {
+      "id": "afwa-bmp-trapping-bobcat-2025",
+      "file": "reference/AFWA-BMP-Trapping-Bobcat-2025.pdf",
+      "title": "Best Management Practices for Trapping Bobcats in the United States",
+      "publisher": "Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group",
+      "edition": "2025",
+      "sha256": "5cca8da6d54786bbb7852dbda433e378be06c353fd7e111b024d3115ab62a5b8",
+      "origin": "url",
+      "url": "https://www.fishwildlife.org/application/files/7017/4068/2697/Bobcat_BMP_2025-EDITED.pdf",
+      "licence": "No notice in this file. The series Introduction (reference/AFWA-BMP-Trapping-Introduction-2022.pdf) reads \u201cCopyright AFWA 2006\u201d and \u201cDocument may be photocopied.\u201d",
+      "tier": "reference",
+      "flags": [
+        "trapping"
+      ]
+    },
+    {
+      "id": "afwa-bmp-trapping-canada-lynx",
+      "file": "reference/AFWA-BMP-Trapping-Canada-Lynx.pdf",
+      "title": "Best Management Practices for Trapping Canada Lynx in the United States",
+      "publisher": "Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group",
+      "edition": null,
+      "sha256": "3c34c8c5c5e52d28bacd0084796f22012315ce5a6e1448d69de9d6f57792fd78",
+      "origin": "url",
+      "url": "https://www.fishwildlife.org/application/files/2115/2105/0816/Lynx_BMP_F.pdf",
+      "licence": "No notice in this file. The series Introduction (reference/AFWA-BMP-Trapping-Introduction-2022.pdf) reads \u201cCopyright AFWA 2006\u201d and \u201cDocument may be photocopied.\u201d",
+      "tier": "reference",
+      "flags": [
+        "trapping",
+        "edition-unrecorded"
+      ]
+    },
+    {
+      "id": "afwa-bmp-trapping-coyote-eastern-2025",
+      "file": "reference/AFWA-BMP-Trapping-Coyote-Eastern-US-2025.pdf",
+      "title": "Best Management Practices Trapping Coyotes in the Eastern United States",
+      "publisher": "Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group",
+      "edition": "2025",
+      "sha256": "4e0eb1a320209ee6b53969fd18dd6acb85518652f2d2213f62ff81107dc8c4fd",
+      "origin": "url",
+      "url": "https://www.fishwildlife.org/application/files/1017/4068/2752/EasternCoyote_BMP_2025_EDITED.pdf",
+      "licence": "No notice in this file. The series Introduction (reference/AFWA-BMP-Trapping-Introduction-2022.pdf) reads \u201cCopyright AFWA 2006\u201d and \u201cDocument may be photocopied.\u201d",
+      "tier": "reference",
+      "flags": [
+        "trapping"
+      ]
+    },
+    {
+      "id": "afwa-bmp-trapping-coyote-western-2025",
+      "file": "reference/AFWA-BMP-Trapping-Coyote-Western-US-2025.pdf",
+      "title": "Best Management Practices Trapping Coyotes in the Western United States",
+      "publisher": "Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group",
+      "edition": "2025",
+      "sha256": "8e31281ab56d7fd566689a7159760edf4c950a00d2441109a98ccb8df4c04f73",
+      "origin": "url",
+      "url": "https://www.fishwildlife.org/application/files/8317/4068/2806/Western_Coyotes_BMP_2025_EDITED.pdf",
+      "licence": "No notice in this file. The series Introduction (reference/AFWA-BMP-Trapping-Introduction-2022.pdf) reads \u201cCopyright AFWA 2006\u201d and \u201cDocument may be photocopied.\u201d",
+      "tier": "reference",
+      "flags": [
+        "trapping"
+      ]
+    },
+    {
+      "id": "afwa-bmp-trapping-fisher-2014",
+      "file": "reference/AFWA-BMP-Trapping-Fisher-2014.pdf",
+      "title": "Best Management Practices for Trapping Fisher in the United States",
+      "publisher": "Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group",
+      "edition": "2014",
+      "sha256": "53bfa09c9cffb89e54daa14a0d9f3bc38f85e77ee8076e2ebde224a40a780b26",
+      "origin": "url",
+      "url": "https://www.fishwildlife.org/application/files/1915/2105/2121/Fisher_BMP_2014_F.pdf",
+      "licence": "No notice in this file. The series Introduction (reference/AFWA-BMP-Trapping-Introduction-2022.pdf) reads \u201cCopyright AFWA 2006\u201d and \u201cDocument may be photocopied.\u201d",
+      "tier": "reference",
+      "flags": [
+        "trapping"
+      ]
+    },
+    {
+      "id": "afwa-bmp-trapping-arctic-fox-2020",
+      "file": "reference/AFWA-BMP-Trapping-Arctic-Fox-2020.pdf",
+      "title": "Best Management Practices Trapping Arctic Fox in the United States",
+      "publisher": "Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group",
+      "edition": "2020",
+      "sha256": "c224d449485989f59a7fa04cb4d1769b7ffccec6340896a612763877299a535e",
+      "origin": "url",
+      "url": "https://www.fishwildlife.org/application/files/7316/0988/4337/ArcticFoxBMP_2020.pdf",
+      "licence": "No notice in this file. The series Introduction (reference/AFWA-BMP-Trapping-Introduction-2022.pdf) reads \u201cCopyright AFWA 2006\u201d and \u201cDocument may be photocopied.\u201d",
+      "tier": "reference",
+      "flags": [
+        "trapping"
+      ]
+    },
+    {
+      "id": "afwa-bmp-trapping-gray-fox-2020",
+      "file": "reference/AFWA-BMP-Trapping-Gray-Fox-2020.pdf",
+      "title": "Best Management Practices for Trapping Gray Foxes in the United States",
+      "publisher": "Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group",
+      "edition": "2020",
+      "sha256": "9eabee37169a0704084d682afaafe39035bc41e7a0bbbcb9d29a7a8a9d42cecf",
+      "origin": "url",
+      "url": "https://www.fishwildlife.org/application/files/4216/0988/4109/GrayFox_BMP_2020_Final.pdf",
+      "licence": "No notice in this file. The series Introduction (reference/AFWA-BMP-Trapping-Introduction-2022.pdf) reads \u201cCopyright AFWA 2006\u201d and \u201cDocument may be photocopied.\u201d",
+      "tier": "reference",
+      "flags": [
+        "trapping"
+      ]
+    },
+    {
+      "id": "afwa-bmp-trapping-red-fox-2025",
+      "file": "reference/AFWA-BMP-Trapping-Red-Fox-2025.pdf",
+      "title": "Best Management Practices Trapping Red Foxes in the United States",
+      "publisher": "Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group",
+      "edition": "2025",
+      "sha256": "bca5b8d9e057a6092bb837f90728e48ebde73567bdc0bdd05a3770f5432c5f3c",
+      "origin": "url",
+      "url": "https://www.fishwildlife.org/application/files/2017/4068/2855/Red_Fox_BMP_2025_EDITED.pdf",
+      "licence": "No notice in this file. The series Introduction (reference/AFWA-BMP-Trapping-Introduction-2022.pdf) reads \u201cCopyright AFWA 2006\u201d and \u201cDocument may be photocopied.\u201d",
+      "tier": "reference",
+      "flags": [
+        "trapping"
+      ]
+    },
+    {
+      "id": "afwa-bmp-trapping-swift-and-kit-foxes",
+      "file": "reference/AFWA-BMP-Trapping-Swift-and-Kit-Foxes.pdf",
+      "title": "Best Management Practices for Trapping Swift and Kit Foxes in the United States",
+      "publisher": "Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group",
+      "edition": null,
+      "sha256": "8dff6ef801de2936b7ef8f0ef4b9e68e4b6565f1c82df099cd408bb90c80f2a1",
+      "origin": "url",
+      "url": "https://www.fishwildlife.org/application/files/3015/2105/2508/Swift_KitFoxes_Final.pdf",
+      "licence": "No notice in this file. The series Introduction (reference/AFWA-BMP-Trapping-Introduction-2022.pdf) reads \u201cCopyright AFWA 2006\u201d and \u201cDocument may be photocopied.\u201d",
+      "tier": "reference",
+      "flags": [
+        "trapping",
+        "edition-unrecorded"
+      ]
+    },
+    {
+      "id": "afwa-bmp-trapping-american-marten-2014",
+      "file": "reference/AFWA-BMP-Trapping-American-Marten-2014.pdf",
+      "title": "Best Management Practices for Trapping American Marten in the United States",
+      "publisher": "Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group",
+      "edition": "2014",
+      "sha256": "9e7aae98c546446ebdbd9b8c5250c408116766a5b7737750984f7eff43d9df28",
+      "origin": "url",
+      "url": "https://www.fishwildlife.org/application/files/9115/2105/2578/Marten_BMP_2014_F.pdf",
+      "licence": "No notice in this file. The series Introduction (reference/AFWA-BMP-Trapping-Introduction-2022.pdf) reads \u201cCopyright AFWA 2006\u201d and \u201cDocument may be photocopied.\u201d",
+      "tier": "reference",
+      "flags": [
+        "trapping"
+      ]
+    },
+    {
+      "id": "afwa-bmp-trapping-mink",
+      "file": "reference/AFWA-BMP-Trapping-Mink.pdf",
+      "title": "Best Management Practices for Trapping Mink in the United States",
+      "publisher": "Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group",
+      "edition": null,
+      "sha256": "a0cd894af0f14527ebab4e9512aa25f0440f1dbdc47deb0887624bb4de76d276",
+      "origin": "url",
+      "url": "https://www.fishwildlife.org/application/files/2015/2105/2663/MinkRV3.pdf",
+      "licence": "No notice in this file. The series Introduction (reference/AFWA-BMP-Trapping-Introduction-2022.pdf) reads \u201cCopyright AFWA 2006\u201d and \u201cDocument may be photocopied.\u201d",
+      "tier": "reference",
+      "flags": [
+        "trapping",
+        "edition-unrecorded"
+      ]
+    },
+    {
+      "id": "afwa-bmp-trapping-muskrat-2022",
+      "file": "reference/AFWA-BMP-Trapping-Muskrat-2022.pdf",
+      "title": "Best Management Practices for Trapping Muskrats in the United States",
+      "publisher": "Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group",
+      "edition": "2022",
+      "sha256": "a3d8d7f78daf034d5c6c849dc8d17d40cf7dd2331b40dc69e1db6544803c64da",
+      "origin": "url",
+      "url": "https://www.fishwildlife.org/application/files/5916/6990/9997/Muskrat_BMP_2022.pdf",
+      "licence": "No notice in this file. The series Introduction (reference/AFWA-BMP-Trapping-Introduction-2022.pdf) reads \u201cCopyright AFWA 2006\u201d and \u201cDocument may be photocopied.\u201d",
+      "tier": "reference",
+      "flags": [
+        "trapping"
+      ]
+    },
+    {
+      "id": "afwa-bmp-trapping-nutria-2020",
+      "file": "reference/AFWA-BMP-Trapping-Nutria-2020.pdf",
+      "title": "Best Management Practices for Trapping Nutria in the United States",
+      "publisher": "Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group",
+      "edition": "2020",
+      "sha256": "49d9815f25d266e2d04223dbeec0431286fd1a0b12510d1cffd0c4e79fc149d5",
+      "origin": "url",
+      "url": "https://www.fishwildlife.org/application/files/8016/0988/4394/Nutria_BMP_2020.pdf",
+      "licence": "No notice in this file. The series Introduction (reference/AFWA-BMP-Trapping-Introduction-2022.pdf) reads \u201cCopyright AFWA 2006\u201d and \u201cDocument may be photocopied.\u201d",
+      "tier": "reference",
+      "flags": [
+        "trapping"
+      ]
+    },
+    {
+      "id": "afwa-bmp-trapping-opossum-2025",
+      "file": "reference/AFWA-BMP-Trapping-Opossum-2025.pdf",
+      "title": "Best Management Practices for Trapping Opossums in the United States",
+      "publisher": "Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group",
+      "edition": "2025",
+      "sha256": "0f04eb80c9a375602d830f5033870e0b603a0f36fff6b50a3f4f94058f155599",
+      "origin": "url",
+      "url": "https://www.fishwildlife.org/application/files/8317/4068/2907/Opossum_BMP_2025_EDITED.pdf",
+      "licence": "No notice in this file. The series Introduction (reference/AFWA-BMP-Trapping-Introduction-2022.pdf) reads \u201cCopyright AFWA 2006\u201d and \u201cDocument may be photocopied.\u201d",
+      "tier": "reference",
+      "flags": [
+        "trapping"
+      ]
+    },
+    {
+      "id": "afwa-bmp-trapping-raccoon-2025",
+      "file": "reference/AFWA-BMP-Trapping-Raccoon-2025.pdf",
+      "title": "Best Management Practices Trapping Raccoons in the United States",
+      "publisher": "Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group",
+      "edition": "2025",
+      "sha256": "f47577767f0e2a71c33b41b7f5e16bfe5e9d11e07ae021aa88af83940054319b",
+      "origin": "url",
+      "url": "https://www.fishwildlife.org/application/files/9917/4068/2954/Raccoon_BMP_2025_EDITED.pdf",
+      "licence": "No notice in this file. The series Introduction (reference/AFWA-BMP-Trapping-Introduction-2022.pdf) reads \u201cCopyright AFWA 2006\u201d and \u201cDocument may be photocopied.\u201d",
+      "tier": "reference",
+      "flags": [
+        "trapping"
+      ]
+    },
+    {
+      "id": "afwa-bmp-trapping-ringtail",
+      "file": "reference/AFWA-BMP-Trapping-Ringtail.pdf",
+      "title": "Best Management Practices for Trapping Ringtail in the United States",
+      "publisher": "Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group",
+      "edition": null,
+      "sha256": "0fda8f4a348f242af849c41b13995a94e5d9ebf0f17d259e882daf39e28f09e6",
+      "origin": "url",
+      "url": "https://www.fishwildlife.org/application/files/5815/2105/3155/Ringtail_BMP_Final.pdf",
+      "licence": "No notice in this file. The series Introduction (reference/AFWA-BMP-Trapping-Introduction-2022.pdf) reads \u201cCopyright AFWA 2006\u201d and \u201cDocument may be photocopied.\u201d",
+      "tier": "reference",
+      "flags": [
+        "trapping",
+        "edition-unrecorded"
+      ]
+    },
+    {
+      "id": "afwa-bmp-trapping-river-otter-2023",
+      "file": "reference/AFWA-BMP-Trapping-River-Otter-2023.pdf",
+      "title": "Best Management Practices for Trapping River Otter in the United States",
+      "publisher": "Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group",
+      "edition": "2023",
+      "sha256": "69788da3b83ce14cfef137fb600776dbecfd8db3982591150065d6c7b1809949",
+      "origin": "url",
+      "url": "https://www.fishwildlife.org/application/files/5116/9265/2621/Otter_BMP_final_2023.pdf",
+      "licence": "No notice in this file. The series Introduction (reference/AFWA-BMP-Trapping-Introduction-2022.pdf) reads \u201cCopyright AFWA 2006\u201d and \u201cDocument may be photocopied.\u201d",
+      "tier": "reference",
+      "flags": [
+        "trapping"
+      ]
+    },
+    {
+      "id": "afwa-bmp-trapping-striped-skunk",
+      "file": "reference/AFWA-BMP-Trapping-Striped-Skunk.pdf",
+      "title": "Best Management Practices for Trapping Striped Skunk in the United States",
+      "publisher": "Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group",
+      "edition": null,
+      "sha256": "489c6001674360621b498729640ae3861b463009236ddf3d0a169826e645a7a7",
+      "origin": "url",
+      "url": "https://www.fishwildlife.org/application/files/9915/2105/3256/SkunkRV3.pdf",
+      "licence": "No notice in this file. The series Introduction (reference/AFWA-BMP-Trapping-Introduction-2022.pdf) reads \u201cCopyright AFWA 2006\u201d and \u201cDocument may be photocopied.\u201d",
+      "tier": "reference",
+      "flags": [
+        "trapping",
+        "edition-unrecorded"
+      ]
+    },
+    {
+      "id": "afwa-bmp-trapping-weasels",
+      "file": "reference/AFWA-BMP-Trapping-Weasels.pdf",
+      "title": "Best Management Practices for Trapping Weasels in the United States",
+      "publisher": "Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group",
+      "edition": null,
+      "sha256": "33367afe1c38d10abb1fb3b1d3232ca80adc061927d2ff63a646e1125df187bc",
+      "origin": "url",
+      "url": "https://www.fishwildlife.org/application/files/4415/2105/3337/WeaselBMP_final.pdf",
+      "licence": "No notice in this file. The series Introduction (reference/AFWA-BMP-Trapping-Introduction-2022.pdf) reads \u201cCopyright AFWA 2006\u201d and \u201cDocument may be photocopied.\u201d",
+      "tier": "reference",
+      "flags": [
+        "trapping",
+        "edition-unrecorded"
+      ]
+    },
+    {
+      "id": "afwa-bmp-trapping-wolves-2019",
+      "file": "reference/AFWA-BMP-Trapping-Wolves-2019.pdf",
+      "title": "Best Management Practices for Trapping Wolves in the United States",
+      "publisher": "Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group",
+      "edition": "2019",
+      "sha256": "8d428a7b5740d3acd8e135bf6bedfac99681bef5752565d4083c0e1e68065923",
+      "origin": "url",
+      "url": "https://www.fishwildlife.org/application/files/5215/6763/7204/Wolf_BMP_2019_final.pdf",
+      "licence": "No notice in this file. The series Introduction (reference/AFWA-BMP-Trapping-Introduction-2022.pdf) reads \u201cCopyright AFWA 2006\u201d and \u201cDocument may be photocopied.\u201d",
+      "tier": "reference",
+      "flags": [
+        "trapping"
+      ]
+    },
+    {
+      "id": "usda-aphis-wdm-technical-series-beavers-2017",
+      "file": "USDA-APHIS-WDM-Technical-Series-Beavers-2017.pdf",
+      "title": "Beavers (Wildlife Damage Management Technical Series)",
+      "publisher": "U.S. Department of Agriculture, Animal and Plant Health Inspection Service, Wildlife Services",
+      "edition": "2017-03",
+      "sha256": "72608463a800c0e92410f3618040a912f09d36f1c2fefa6408f980296483f2d9",
+      "origin": "url",
+      "url": "https://www.aphis.usda.gov/sites/default/files/Beaver-WDM-Technical-Series.pdf",
+      "licence": "No copyright, public-domain or reuse statement in the PDF. U.S. Department of Agriculture publication.",
+      "tier": "own",
+      "flags": [
+        "trapping",
+        "third-party-figure",
+        "licence-unconfirmed"
+      ]
+    },
+    {
+      "id": "usda-aphis-wdm-technical-series-coyotes-2020",
+      "file": "USDA-APHIS-WDM-Technical-Series-Coyotes-2020.pdf",
+      "title": "Coyotes (Wildlife Damage Management Technical Series)",
+      "publisher": "U.S. Department of Agriculture, Animal and Plant Health Inspection Service, Wildlife Services",
+      "edition": "2020-11",
+      "sha256": "a2fbfbdcf5c5dc6099139e428561fcb3aebfcf6e7c7c37a21cb2418f055717fb",
+      "origin": "url",
+      "url": "https://www.aphis.usda.gov/sites/default/files/coyotes-wdm-technical-series.pdf",
+      "licence": "No copyright, public-domain or reuse statement in the PDF. U.S. Department of Agriculture publication.",
+      "tier": "own",
+      "flags": [
+        "trapping",
+        "third-party-figure"
+      ]
+    },
+    {
+      "id": "usda-aphis-ws-risk-assessment-foothold-traps-2019",
+      "file": "USDA-APHIS-WS-Risk-Assessment-Ch4-Foothold-Traps-2019.pdf",
+      "title": "Human Health and Ecological Risk Assessment for the Use of Wildlife Damage Management Methods by USDA-APHIS-Wildlife Services, Chapter IV: The Use of Foothold Traps in Wildlife Damage Management",
+      "publisher": "U.S. Department of Agriculture, Animal and Plant Health Inspection Service, Wildlife Services",
+      "edition": "2019-02",
+      "sha256": "93e8ffdca60ec1cb03c5eb519e190318632b771633b68bab16cb73c58f14c232",
+      "origin": "url",
+      "url": "https://www.aphis.usda.gov/sites/default/files/4-foothold-trap-peer-reviewed.pdf",
+      "licence": "No copyright, public-domain or reuse statement in the PDF. U.S. Department of Agriculture publication.",
+      "tier": "own",
+      "flags": [
+        "trapping"
+      ]
+    },
+    {
+      "id": "usda-aphis-ws-risk-assessment-cage-traps-2019",
+      "file": "USDA-APHIS-WS-Risk-Assessment-Ch2-Cage-Traps-2019.pdf",
+      "title": "Human Health and Ecological Risk Assessment for the Use of Wildlife Damage Management Methods by USDA-APHIS-Wildlife Services, Chapter II: The Use of Cage Traps in Wildlife Damage Management",
+      "publisher": "U.S. Department of Agriculture, Animal and Plant Health Inspection Service, Wildlife Services",
+      "edition": "2019-09",
+      "sha256": "24c56d5f07233548f58225495b757685e6dd5c7e9275a1adc0af2cf8e2fbd746",
+      "origin": "url",
+      "url": "https://www.aphis.usda.gov/sites/default/files/2-cage-trap-peer-reviewed.pdf",
+      "licence": "No copyright, public-domain or reuse statement in the PDF. U.S. Department of Agriculture publication.",
+      "tier": "own",
+      "flags": [
+        "trapping"
+      ]
+    },
+    {
+      "id": "army-tc-3-21-75-warrior-ethos-soldier-combat-skills-2013",
+      "file": "Army-TC-3-21.75-Warrior-Ethos-Soldier-Combat-Skills-2013.pdf",
+      "title": "The Warrior Ethos and Soldier Combat Skills (TC 3-21.75)",
+      "publisher": "Headquarters, Department of the Army",
+      "edition": "2013-08-13",
+      "sha256": "cd5c89210884ec0689f366ca08d000f4028e0ac67afe42f823a0016bc060a7e9",
+      "origin": "url",
+      "url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/tc3_21x75.pdf",
+      "licence": "DISTRIBUTION RESTRICTION. Approved for public release; distribution is unlimited.",
+      "tier": "own",
+      "flags": [
+        "tactical"
+      ],
+      "trim": {
+        "output": "Army-TC-3-21.75-2013-kit-trim.pdf",
+        "ranges": [
+          {
+            "pdfStart": 1,
+            "pdfEnd": 135,
+            "printed": "cover\u20138-5"
+          },
+          {
+            "pdfStart": 142,
+            "pdfEnd": 169,
+            "printed": "8-12\u201310-5"
+          },
+          {
+            "pdfStart": 171,
+            "pdfEnd": 173,
+            "printed": "10-7\u201310-9"
+          },
+          {
+            "pdfStart": 178,
+            "pdfEnd": 244,
+            "printed": "10-14\u201313-20"
+          },
+          {
+            "pdfStart": 277,
+            "pdfEnd": 287,
+            "printed": "15-15\u2013A-7"
+          },
+          {
+            "pdfStart": 289,
+            "pdfEnd": 308,
+            "printed": "A-9\u2013back cover"
+          }
+        ]
+      }
+    },
+    {
+      "id": "army-atp-3-21-8-infantry-rifle-platoon-and-squad-2024-c1",
+      "file": "Army-ATP-3-21.8-Infantry-Rifle-Platoon-and-Squad-2024-C1-2025.pdf",
+      "title": "Infantry Rifle Platoon and Squad (ATP 3-21.8), incorporating Change 1",
+      "publisher": "Headquarters, Department of the Army",
+      "edition": "2025-06-23",
+      "sha256": "2f8da7a0b91f42e02b3fd5cdaf818612dc9d6ce981f53fac5b009026c59b8700",
+      "origin": "url",
+      "url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN44065-ATP_3-21.8-001-WEB-3.pdf",
+      "licence": "DISTRIBUTION RESTRICTION: Approved for public release; distribution is unlimited.",
+      "tier": "own",
+      "flags": [
+        "tactical"
+      ],
+      "trim": {
+        "output": "Army-ATP-3-21.8-2024-C1-kit-trim.pdf",
+        "ranges": [
+          {
+            "pdfStart": 1,
+            "pdfEnd": 469,
+            "printed": "cover\u2013B-17"
+          },
+          {
+            "pdfStart": 475,
+            "pdfEnd": 522,
+            "printed": "B-23\u2013C-40"
+          },
+          {
+            "pdfStart": 555,
+            "pdfEnd": 598,
+            "printed": "E-1\u2013back cover"
+          }
+        ]
+      }
     }
   ]
 }
