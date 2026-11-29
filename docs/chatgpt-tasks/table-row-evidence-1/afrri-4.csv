@@ -1,0 +1,26 @@
+pdf_file,physical_page,table,row_id,row_label,column_header,cell_text,x_min_pt,y_min_pt,x_max_pt,y_max_pt,box_kind,status
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,24,Table 4. Physician Guidance on Biodosimetry Methods.,header-p24,,Dose range (Gy),Dose range (Gy),200.340,324.540,271.080,334.440,cell,header
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,24,Table 4. Physician Guidance on Biodosimetry Methods.,header-p24,,Dosimetry method,Dosimetry method,271.080,324.540,341.640,334.440,cell,header
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,24,Table 4. Physician Guidance on Biodosimetry Methods.,header-p24,,Clinical symptoms,Clinical symptoms,341.640,324.540,411.120,334.440,cell,header
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,24,Table 4. Physician Guidance on Biodosimetry Methods.,r01,0.1 – 1,Dose range (Gy),0.1 – 1,200.340,334.440,271.080,350.280,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,24,Table 4. Physician Guidance on Biodosimetry Methods.,r01,0.1 – 1,Dosimetry method,Dicentric/PCC,271.080,334.440,341.640,350.280,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,24,Table 4. Physician Guidance on Biodosimetry Methods.,r01,0.1 – 1,Clinical symptoms,"None to slight decrease in
+blood count",341.640,334.440,411.120,350.280,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,24,Table 4. Physician Guidance on Biodosimetry Methods.,r02,1 – 3.5,Dose range (Gy),1 – 3.5,200.340,350.280,271.080,366.480,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,24,Table 4. Physician Guidance on Biodosimetry Methods.,r02,1 – 3.5,Dosimetry method,"Lymphocyte depletion kinetics/
+dicentrics/PCC",271.080,350.280,341.640,366.480,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,24,Table 4. Physician Guidance on Biodosimetry Methods.,r02,1 – 3.5,Clinical symptoms,"Mild to severe bone marrow
+damage",341.640,350.280,411.120,366.480,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,24,Table 4. Physician Guidance on Biodosimetry Methods.,r03,3.5 – 7.5,Dose range (Gy),3.5 – 7.5,200.340,366.480,271.080,382.680,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,24,Table 4. Physician Guidance on Biodosimetry Methods.,r03,3.5 – 7.5,Dosimetry method,"Lymphocyte depletion
+kinetics/PCC",271.080,366.480,341.640,382.680,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,24,Table 4. Physician Guidance on Biodosimetry Methods.,r03,3.5 – 7.5,Clinical symptoms,"Pancytopenia, mild to moder-
+ate GI damage at 5–6 Gy",341.640,366.480,411.120,382.680,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,24,Table 4. Physician Guidance on Biodosimetry Methods.,r04,7.5 – 10,Dose range (Gy),7.5 – 10,200.340,382.680,271.080,398.160,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,24,Table 4. Physician Guidance on Biodosimetry Methods.,r04,7.5 – 10,Dosimetry method,"Lymphocyte depletion
+kinetics/PCC",271.080,382.680,341.640,398.160,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,24,Table 4. Physician Guidance on Biodosimetry Methods.,r04,7.5 – 10,Clinical symptoms,Bone marrow and GI damage,341.640,382.680,411.120,398.160,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,24,Table 4. Physician Guidance on Biodosimetry Methods.,r05,> 10,Dose range (Gy),> 10,200.340,398.160,271.080,414.540,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,24,Table 4. Physician Guidance on Biodosimetry Methods.,r05,> 10,Dosimetry method,PCC,271.080,398.160,341.640,414.540,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,24,Table 4. Physician Guidance on Biodosimetry Methods.,r05,> 10,Clinical symptoms,"GI, neurological, and cardio-
+vascular damage",341.640,398.160,411.120,414.540,cell,verified

@@ -1,0 +1,236 @@
+pdf_file,physical_page,table,row_id,row_label,column_header,cell_text,x_min_pt,y_min_pt,x_max_pt,y_max_pt,box_kind,status
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,60,Table 8. Radiation Injuries and Effects of Radiation Exposure of Personnel.,header-p60,,RES,RES,197.640,192.420,232.020,222.660,cell,header
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,60,Table 8. Radiation Injuries and Effects of Radiation Exposure of Personnel.,header-p60,,"Long-term
+health effects
+(ICRP 60; 103)","Long-term
+health effects
+(ICRP 60; 103)",232.020,192.420,290.700,222.660,cell,header
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,60,Table 8. Radiation Injuries and Effects of Radiation Exposure of Personnel.,header-p60,,Medical note,Medical note,290.700,192.420,349.920,222.660,cell,header
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,60,Table 8. Radiation Injuries and Effects of Radiation Exposure of Personnel.,header-p60,,Medical actions,Medical actions,349.920,192.420,408.780,222.660,cell,header
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,60,Table 8. Radiation Injuries and Effects of Radiation Exposure of Personnel.,r01,"RES-0
+(< 0.05
+cGy)",RES,"RES-0
+(< 0.05
+cGy)",197.640,222.660,232.020,286.740,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,60,Table 8. Radiation Injuries and Effects of Radiation Exposure of Personnel.,r01,"RES-0
+(< 0.05
+cGy)","Long-term
+health effects
+(ICRP 60; 103)",Normal risk,232.020,222.660,290.700,286.740,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,60,Table 8. Radiation Injuries and Effects of Radiation Exposure of Personnel.,r01,"RES-0
+(< 0.05
+cGy)",Medical note,"U.S. baseline
+37-41% lifetime
+risk of fatal can-
+cer (gender, race
+and ethnicity
+dependent).",290.700,222.660,349.920,286.740,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,60,Table 8. Radiation Injuries and Effects of Radiation Exposure of Personnel.,r01,"RES-0
+(< 0.05
+cGy)",Medical actions,"Record in
+Exposure Record
+of normally
+monitored per-
+sonnel.",349.920,222.660,408.780,286.740,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,60,Table 8. Radiation Injuries and Effects of Radiation Exposure of Personnel.,r02,"RES-1A
+(0.05–
+0.5 cGy)",RES,"RES-1A
+(0.05–
+0.5 cGy)",197.640,286.740,232.020,338.940,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,60,Table 8. Radiation Injuries and Effects of Radiation Exposure of Personnel.,r02,"RES-1A
+(0.05–
+0.5 cGy)","Long-term
+health effects
+(ICRP 60; 103)","Up to 0.03%
+increased risk
+of lifetime fatal
+cancer",232.020,286.740,290.700,338.940,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,60,Table 8. Radiation Injuries and Effects of Radiation Exposure of Personnel.,r02,"RES-1A
+(0.05–
+0.5 cGy)",Medical note,"None (0.001 Sv
+annual general
+population expo-
+sure limit).",290.700,286.740,349.920,338.940,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,60,Table 8. Radiation Injuries and Effects of Radiation Exposure of Personnel.,r02,"RES-1A
+(0.05–
+0.5 cGy)",Medical actions,"Record as his-
+tory in Medical
+Record: tactical
+operational
+exposure.",349.920,286.740,408.780,338.940,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,60,Table 8. Radiation Injuries and Effects of Radiation Exposure of Personnel.,r03,"RES-1B
+(0.5–5
+cGy)",RES,"RES-1B
+(0.5–5
+cGy)",197.640,338.940,232.020,383.220,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,60,Table 8. Radiation Injuries and Effects of Radiation Exposure of Personnel.,r03,"RES-1B
+(0.5–5
+cGy)","Long-term
+health effects
+(ICRP 60; 103)","Occupational
+risk 0.03–0.25%
+increased risk of
+lifetime cancer",232.020,338.940,290.700,383.220,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,60,Table 8. Radiation Injuries and Effects of Radiation Exposure of Personnel.,r03,"RES-1B
+(0.5–5
+cGy)",Medical note,"Reassurance
+(0.05 Sv U.S.
+annual occupa-
+tional limit).",290.700,338.940,349.920,383.220,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,60,Table 8. Radiation Injuries and Effects of Radiation Exposure of Personnel.,r03,"RES-1B
+(0.5–5
+cGy)",Medical actions,"Record in
+Medical Record:
+tactical opera-
+tional exposure.",349.920,338.940,408.780,383.220,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,60,Table 8. Radiation Injuries and Effects of Radiation Exposure of Personnel.,r04,"RES-1C
+(5–10
+cGy)",RES,"RES-1C
+(5–10
+cGy)",197.640,383.220,232.020,435.420,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,60,Table 8. Radiation Injuries and Effects of Radiation Exposure of Personnel.,r04,"RES-1C
+(5–10
+cGy)","Long-term
+health effects
+(ICRP 60; 103)","0.25–0.50%
+increased risk
+of lifetime fatal
+cancer",232.020,383.220,290.700,435.420,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,60,Table 8. Radiation Injuries and Effects of Radiation Exposure of Personnel.,r04,"RES-1C
+(5–10
+cGy)",Medical note,"Counsel regard-
+ing increased
+long-term risk.
+No live virus vac-
+cines x 3 months.",290.700,383.220,349.920,435.420,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,60,Table 8. Radiation Injuries and Effects of Radiation Exposure of Personnel.,r04,"RES-1C
+(5–10
+cGy)",Medical actions,"Record in
+Medical Record:
+tactical opera-
+tional exposure.",349.920,383.220,408.780,435.420,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,60,Table 8. Radiation Injuries and Effects of Radiation Exposure of Personnel.,r05,"RES-1D
+(10–25
+cGy)",RES,"RES-1D
+(10–25
+cGy)",197.640,435.420,232.020,487.800,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,60,Table 8. Radiation Injuries and Effects of Radiation Exposure of Personnel.,r05,"RES-1D
+(10–25
+cGy)","Long-term
+health effects
+(ICRP 60; 103)","0.50–1.3%
+increased risk
+of lifetime fatal
+cancer",232.020,435.420,290.700,487.800,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,60,Table 8. Radiation Injuries and Effects of Radiation Exposure of Personnel.,r05,"RES-1D
+(10–25
+cGy)",Medical note,"Potential for
+increased mor-
+bidity of other
+injuries or inci-
+dental disease.",290.700,435.420,349.920,487.800,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,60,Table 8. Radiation Injuries and Effects of Radiation Exposure of Personnel.,r05,"RES-1D
+(10–25
+cGy)",Medical actions,"Record in
+Medical Record:
+tactical opera-
+tional exposure.",349.920,435.420,408.780,487.800,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,61,Table 8. Radiation Injuries and Effects of Radiation Exposure of Personnel.,header-p61,,RES,RES,199.059,167.294,233.788,197.576,cell,header
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,61,Table 8. Radiation Injuries and Effects of Radiation Exposure of Personnel.,header-p61,,"Long-term
+health effects
+(ICRP 60; 103)","Long-term
+health effects
+(ICRP 60; 103)",233.788,167.294,293.082,197.576,cell,header
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,61,Table 8. Radiation Injuries and Effects of Radiation Exposure of Personnel.,header-p61,,Medical note,Medical note,293.082,167.294,352.800,197.576,cell,header
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,61,Table 8. Radiation Injuries and Effects of Radiation Exposure of Personnel.,header-p61,,Medical actions,Medical actions,352.800,167.294,412.306,197.576,cell,header
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,61,Table 8. Radiation Injuries and Effects of Radiation Exposure of Personnel.,r06,"RES-1E
+(25-75
+cGy)",RES,"RES-1E
+(25-75
+cGy)",199.059,197.576,233.788,241.835,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,61,Table 8. Radiation Injuries and Effects of Radiation Exposure of Personnel.,r06,"RES-1E
+(25-75
+cGy)","Long-term
+health effects
+(ICRP 60; 103)","1.3–3.8%
+increased risk
+of lifetime fatal
+cancer",233.788,197.576,293.082,241.835,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,61,Table 8. Radiation Injuries and Effects of Radiation Exposure of Personnel.,r06,"RES-1E
+(25-75
+cGy)",Medical note,"Increased mor-
+bidity of other
+injuries or inci-
+dental disease.",293.082,197.576,352.800,241.835,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,61,Table 8. Radiation Injuries and Effects of Radiation Exposure of Personnel.,r06,"RES-1E
+(25-75
+cGy)",Medical actions,"Record in
+Medical Record:
+tactical opera-
+tional exposure.",352.800,197.576,412.306,241.835,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,61,Table 8. Radiation Injuries and Effects of Radiation Exposure of Personnel.,r07,"RES-2
+(75-125
+cGy)",RES,"RES-2
+(75-125
+cGy)",199.059,241.835,233.788,328.024,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,61,Table 8. Radiation Injuries and Effects of Radiation Exposure of Personnel.,r07,"RES-2
+(75-125
+cGy)","Long-term
+health effects
+(ICRP 60; 103)","3.8-6.3%
+increased risk
+of lifetime fatal
+cancer",233.788,241.835,293.082,328.024,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,61,Table 8. Radiation Injuries and Effects of Radiation Exposure of Personnel.,r07,"RES-2
+(75-125
+cGy)",Medical note,"Increased mor-
+bidity of other
+injuries or inci-
+dental disease.
+Mild nausea,
+vomiting <20%,
+onset ≥ 6 hrs.",293.082,241.835,352.800,328.024,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,61,Table 8. Radiation Injuries and Effects of Radiation Exposure of Personnel.,r07,"RES-2
+(75-125
+cGy)",Medical actions,"Record in
+Medical Record:
+tactical opera-
+tional exposure.
+Consider routine
+evacuation from
+theater per com-
+mander’s opera-
+tional guidance.",352.800,241.835,412.306,328.024,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,61,Table 8. Radiation Injuries and Effects of Radiation Exposure of Personnel.,r08,"RES-3
+(>125
+cGy)",RES,"RES-3
+(>125
+cGy)",199.059,328.024,233.788,422.471,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,61,Table 8. Radiation Injuries and Effects of Radiation Exposure of Personnel.,r08,"RES-3
+(>125
+cGy)","Long-term
+health effects
+(ICRP 60; 103)","6.3%+ increased
+risk of lifetime
+fatal cancer",233.788,328.024,293.082,422.471,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,61,Table 8. Radiation Injuries and Effects of Radiation Exposure of Personnel.,r08,"RES-3
+(>125
+cGy)",Medical note,"Increased mor-
+bidity of other
+injuries or inci-
+dental disease.
+Nausea, vomiting
+>20%, onset < 6
+hrs, fatigue.",293.082,328.024,352.800,422.471,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,61,Table 8. Radiation Injuries and Effects of Radiation Exposure of Personnel.,r08,"RES-3
+(>125
+cGy)",Medical actions,"Record in
+Medical Record:
+tactical opera-
+tional exposure.
+Consider expe-
+dited evacuation
+from theater per
+commander’s
+operational guid-
+ance.",352.800,328.024,412.306,422.471,cell,verified

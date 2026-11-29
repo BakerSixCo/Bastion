@@ -1,0 +1,83 @@
+pdf_file,physical_page,table,row_id,row_label,column_header,cell_text,x_min_pt,y_min_pt,x_max_pt,y_max_pt,box_kind,status
+Army-TB-MED-508-Cold-Weather-Injuries-2026.pdf,39,Table 4–1. Degrees of frostbite and associated signs and symptoms,p039-r01,,"Modern
+Classification","Modern
+Classification",77.87,114.87,141.76,133.67,glyph,header
+Army-TB-MED-508-Cold-Weather-Injuries-2026.pdf,39,Table 4–1. Degrees of frostbite and associated signs and symptoms,p039-r01,,"Traditional
+Classification","Traditional
+Classification",159.33,114.87,223.48,133.67,glyph,header
+Army-TB-MED-508-Cold-Weather-Injuries-2026.pdf,39,Table 4–1. Degrees of frostbite and associated signs and symptoms,p039-r01,,Signs and Symptoms,Signs and Symptoms,241.20,120.51,342.12,129.89,glyph,header
+Army-TB-MED-508-Cold-Weather-Injuries-2026.pdf,39,Table 4–1. Degrees of frostbite and associated signs and symptoms,p039-r01,,Picture,Picture,355.28,120.63,388.13,127.91,glyph,header
+Army-TB-MED-508-Cold-Weather-Injuries-2026.pdf,39,Table 4–1. Degrees of frostbite and associated signs and symptoms,p039-r02-r03,"Superficial
+(Freezing
+limited to skin)","Modern
+Classification","Superficial
+(Freezing
+limited to skin)",77.85,376.47,140.96,408.90,glyph,verified
+Army-TB-MED-508-Cold-Weather-Injuries-2026.pdf,39,Table 4–1. Degrees of frostbite and associated signs and symptoms,p039-r02,"1ˢᵗ degree
+(Superficial skin
+freezing)","Traditional
+Classification","1ˢᵗ degree
+(Superficial skin
+freezing)",159.21,253.76,229.03,286.86,glyph,verified
+Army-TB-MED-508-Cold-Weather-Injuries-2026.pdf,39,Table 4–1. Degrees of frostbite and associated signs and symptoms,p039-r02,"1ˢᵗ degree
+(Superficial skin
+freezing)",Signs and Symptoms,"Absence of initial
+lesion
+Erythema
+Edema (2-3 hours;
+may continue for 1
+month)
+Minimal or absent
+initial lesions
+Blisters occasionally
+seen, but not often
+Occasional
+desquamation of
+skin (5-10 days
+later), but no deep
+tissue loss
+Patient notes early
+transient tingling or
+burning, but
+generally intact
+sensation",240.84,138.75,343.50,400.61,glyph,verified
+Army-TB-MED-508-Cold-Weather-Injuries-2026.pdf,39,Table 4–1. Degrees of frostbite and associated signs and symptoms,p039-r02,"1ˢᵗ degree
+(Superficial skin
+freezing)",Picture,,348.75,135.75,542.25,402.75,cell,ambiguous
+Army-TB-MED-508-Cold-Weather-Injuries-2026.pdf,39,Table 4–1. Degrees of frostbite and associated signs and symptoms,p039-r03,"2ⁿᵈ degree (Full
+thickness skin
+freezing
+[epidermis and
+dermis])","Traditional
+Classification","2ⁿᵈ degree (Full
+thickness skin
+freezing
+[epidermis and
+dermis])",159.20,497.62,227.36,553.87,glyph,verified
+Army-TB-MED-508-Cold-Weather-Injuries-2026.pdf,39,Table 4–1. Degrees of frostbite and associated signs and symptoms,p039-r03,"2ⁿᵈ degree (Full
+thickness skin
+freezing
+[epidermis and
+dermis])",Signs and Symptoms,"Erythema
+Edema is likely, but
+disappears within
+a few days
+Initial lesion on distal
+phalanges
+Blisters with clear fluid
+(favorable
+prognosis) or
+hemorrhagic
+(unfavorable)
+Hyperhidrosis (second
+or third week)
+Desquamation of skin
+Patient notes throbbing
+and aching pain
+lasting 3-10 days
+after injury",241.56,405.87,343.07,646.61,glyph,verified
+Army-TB-MED-508-Cold-Weather-Injuries-2026.pdf,39,Table 4–1. Degrees of frostbite and associated signs and symptoms,p039-r03,"2ⁿᵈ degree (Full
+thickness skin
+freezing
+[epidermis and
+dermis])",Picture,,348.75,402.75,542.25,647.50,cell,ambiguous

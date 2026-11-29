@@ -1,0 +1,56 @@
+pdf_file,physical_page,table,row_id,row_label,column_header,cell_text,x_min_pt,y_min_pt,x_max_pt,y_max_pt,box_kind,status
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,205,TABLE S-13. Antihypertensive medications and dosing options for acute treatment of severe hypertension,header-p205,,"Antihypertensive
+Options","Antihypertensive
+Options",53.652,89.683,119.329,108.025,glyph,header
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,205,TABLE S-13. Antihypertensive medications and dosing options for acute treatment of severe hypertension,header-p205,,Dosing,Dosing,233.643,94.849,259.806,102.886,glyph,header
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,205,TABLE S-13. Antihypertensive medications and dosing options for acute treatment of severe hypertension,r01,Hydralazine,"Antihypertensive
+Options",Hydralazine,50.913,112.279,94.531,120.460,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,205,TABLE S-13. Antihypertensive medications and dosing options for acute treatment of severe hypertension,r01,Hydralazine,Dosing,"Intravenous treatment:
+• Administer 5 mg IV, slowly.
+• Repeat every five minutes until the blood pressure goal has
+been achieved.
+• Repeat hourly as needed or give 12.5 mg IM every two
+hours as needed.
+• The maximum dose is 20 mg per 24 hours.",133.468,112.567,355.354,185.152,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,205,TABLE S-13. Antihypertensive medications and dosing options for acute treatment of severe hypertension,r02,Labetalol,"Antihypertensive
+Options",Labetalol,50.940,187.819,84.577,194.182,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,205,TABLE S-13. Antihypertensive medications and dosing options for acute treatment of severe hypertension,r02,Labetalol,Dosing,"Oral treatment:
+• Administer 200 mg.
+• Repeat dose after one hour until the treatment goal is
+achieved.
+• The maximum dose is 1200 mg in 24 hours.
+Intravenous treatment:
+• Administer 10 mg IV.
+• If response is inadequate after 10 minutes, administer 20 mg
+IV.
+• The dose can be doubled to 40 mg and then 80 mg with
+10-minute intervals between each increased dose until blood
+pressure is lowered below threshold.
+• The maximum total dose is 300 mg; then switch to oral
+treatment.
+Note: Women with congestive heart failure, hypovolaemic
+shock or predisposition to bronchospasm (asthma) should not
+receive labetalol.",133.083,187.819,359.652,385.009,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,205,TABLE S-13. Antihypertensive medications and dosing options for acute treatment of severe hypertension,r03,"Nifedipine
+immediate-release
+capsule","Antihypertensive
+Options","Nifedipine
+immediate-release
+capsule",50.652,389.479,116.468,418.342,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,205,TABLE S-13. Antihypertensive medications and dosing options for acute treatment of severe hypertension,r03,"Nifedipine
+immediate-release
+capsule",Dosing,"Oral treatment:
+• Administer 5–10 mg orally.
+• Repeat dose after 30 minutes if response is inadequate until
+optimal blood pressure is reached.
+• The maximum total dose is 30 mg in the acute treatment
+setting.ᵃ",133.515,389.479,356.218,451.303,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,205,TABLE S-13. Antihypertensive medications and dosing options for acute treatment of severe hypertension,r04,Alpha methyldopa,"Antihypertensive
+Options",Alpha methyldopa,50.832,453.979,117.557,462.160,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,205,TABLE S-13. Antihypertensive medications and dosing options for acute treatment of severe hypertension,r04,Alpha methyldopa,Dosing,"Oral treatment:
+• Administer 750 mg orally.
+• Repeat dose after three hours until the treatment goal is
+achieved.
+• The maximum dose is 3 g in 24 hours.",133.568,453.979,341.032,505.549,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,205,TABLE S-13. Antihypertensive medications and dosing options for acute treatment of severe hypertension,footnote-a,,,"ᵃ Other treatment options should be considered if blood pressure is not lowered within
+the acute treatment phase of 90 minutes with 30 mg immediate-release nifedipine.",45.453,508.159,355.101,526.717,glyph,verified

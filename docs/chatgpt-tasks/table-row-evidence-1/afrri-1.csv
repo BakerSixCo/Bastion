@@ -1,0 +1,48 @@
+pdf_file,physical_page,table,row_id,row_label,column_header,cell_text,x_min_pt,y_min_pt,x_max_pt,y_max_pt,box_kind,status
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,3,Table 1. Triage Categories.,header-p3,,"Physical injury
+without
+irradiation","Physical injury
+without
+irradiation",200.880,259.920,248.760,298.440,cell,header
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,3,Table 1. Triage Categories.,header-group,,"Expected changes in triage categories after
+whole-body irradiation","Expected changes in triage categories after
+whole-body irradiation",248.760,259.920,412.380,275.400,cell,header
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,3,Table 1. Triage Categories.,header-p3,,"< 2 Gy
+Vomit > 4 h","< 2 Gy
+Vomit > 4 h",248.760,275.400,295.560,298.440,cell,header
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,3,Table 1. Triage Categories.,header-p3,,"2–6 Gy
+Vomit 1–4 h","2–6 Gy
+Vomit 1–4 h",295.560,275.400,357.840,298.440,cell,header
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,3,Table 1. Triage Categories.,header-p3,,"> 6 Gy
+Vomit < 1 h
+early erythema","> 6 Gy
+Vomit < 1 h
+early erythema",357.840,275.400,412.380,298.440,cell,header
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,3,Table 1. Triage Categories.,r01,Uninjured,"Physical injury
+without
+irradiation",Uninjured,200.880,298.440,248.760,317.160,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,3,Table 1. Triage Categories.,r01,Uninjured,"< 2 Gy
+Vomit > 4 h","Ambulatory
+monitoring",248.760,298.440,295.560,317.160,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,3,Table 1. Triage Categories.,r01,Uninjured,"2–6 Gy
+Vomit 1–4 h","Ambulatory monitoring,
+Administer cytokines and
+delay hospitalization",295.560,298.440,357.840,317.160,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,3,Table 1. Triage Categories.,r02,Minimal,"Physical injury
+without
+irradiation",Minimal,200.880,317.160,248.760,326.160,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,3,Table 1. Triage Categories.,r03,Delayed,"Physical injury
+without
+irradiation",Delayed,200.880,326.160,248.760,334.080,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,3,Table 1. Triage Categories.,r04,Immediate,"Physical injury
+without
+irradiation",Immediate,200.880,334.080,248.760,342.360,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,3,Table 1. Triage Categories.,r05,Expectant,"Physical injury
+without
+irradiation",Expectant,200.880,342.360,248.760,350.640,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,3,Table 1. Triage Categories.,graphic-01,,,Minimal,259.560,317.880,286.200,325.440,glyph,ambiguous
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,3,Table 1. Triage Categories.,graphic-02,,,Delayed,262.440,326.160,288.720,333.360,glyph,ambiguous
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,3,Table 1. Triage Categories.,graphic-03,,,Delayed,315.000,317.880,341.280,325.800,glyph,ambiguous
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,3,Table 1. Triage Categories.,graphic-04,,,Immediate,268.560,334.800,303.480,342.000,glyph,ambiguous
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,3,Table 1. Triage Categories.,graphic-05,,,Variable,322.200,329.760,348.120,337.320,glyph,ambiguous
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,3,Table 1. Triage Categories.,graphic-06,,,Expectant,365.400,340.920,394.920,349.560,glyph,ambiguous

@@ -1,0 +1,23 @@
+pdf_file,physical_page,table,row_id,row_label,column_header,cell_text,x_min_pt,y_min_pt,x_max_pt,y_max_pt,box_kind,status
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,291,TABLE S-21. Possible dosing regimens of magnesium sulfate,header-p291,,Route,Route,52.311,81.187,74.919,87.262,glyph,header
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,291,TABLE S-21. Possible dosing regimens of magnesium sulfate,header-p291,,Initial dose,Initial dose,115.875,81.043,158.265,87.262,glyph,header
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,291,TABLE S-21. Possible dosing regimens of magnesium sulfate,header-p291,,Maintenance dose,Maintenance dose,244.632,81.043,313.423,87.262,glyph,header
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,291,TABLE S-21. Possible dosing regimens of magnesium sulfate,r01,,Route,"4 g over
+20
+minutes",48.312,99.301,77.841,126.202,glyph,ambiguous
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,291,TABLE S-21. Possible dosing regimens of magnesium sulfate,r01,,Initial dose,"1 g per hour for 24 hours or
+until birth, whichever occurs
+earlier",84.906,99.139,188.100,126.202,glyph,ambiguous
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,291,TABLE S-21. Possible dosing regimens of magnesium sulfate,r01,,Maintenance dose,,,,,,,blank
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,291,TABLE S-21. Possible dosing regimens of magnesium sulfate,r02,IV,Route,IV,48.465,136.747,57.618,142.831,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,291,TABLE S-21. Possible dosing regimens of magnesium sulfate,r02,IV,Initial dose,"• IV 4 g over 30 minutes
+OR
+• IV bolus of 4 g given as
+single dose and IV 6 g
+over 20–30 minutes",85.212,137.116,180.194,185.536,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,291,TABLE S-21. Possible dosing regimens of magnesium sulfate,r02,IV,Maintenance dose,2 g per hour,195.309,136.450,238.938,144.631,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,291,TABLE S-21. Possible dosing regimens of magnesium sulfate,r03,IM,Route,IM,48.465,196.087,59.049,202.045,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,291,TABLE S-21. Possible dosing regimens of magnesium sulfate,r03,IM,Initial dose,5 g,85.350,196.087,96.033,203.980,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,291,TABLE S-21. Possible dosing regimens of magnesium sulfate,r03,IM,Maintenance dose,"5 g every four hours for 24 hours or until the
+woman has given birth, whichever occurs
+earlier",195.174,195.799,355.905,222.862,glyph,verified

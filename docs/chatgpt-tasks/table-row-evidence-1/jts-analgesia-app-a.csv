@@ -1,0 +1,109 @@
+pdf_file,physical_page,table,row_id,row_label,column_header,cell_text,x_min_pt,y_min_pt,x_max_pt,y_max_pt,box_kind,status
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,8,Appendix A: PFC ANALGESIA AND SEDATION GUIDELINE,p8-header,,,,48.599,122.820,74.340,148.710,cell,blank
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,8,Appendix A: PFC ANALGESIA AND SEDATION GUIDELINE,p8-header,,"Standard Analgesia
+(Most Patients)","Standard Analgesia
+(Most Patients)",80.027,127.091,154.085,145.728,glyph,header
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,8,Appendix A: PFC ANALGESIA AND SEDATION GUIDELINE,p8-header,,"Difficult Analgesia or Sedation Needed
+(e.g., Polytrauma/Litter Bound/Mission Demand)","Difficult Analgesia or Sedation Needed
+(e.g., Polytrauma/Litter Bound/Mission Demand)",240.911,127.091,386.960,145.728,glyph,header
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,8,Appendix A: PFC ANALGESIA AND SEDATION GUIDELINE,p8-header,,"Protected Airway
+(e.g., Intubated/Cricothyrotomy + Assisted Ventilation","Protected Airway
+(e.g., Intubated/Cricothyrotomy + Assisted Ventilation",411.551,127.186,565.582,145.728,glyph,header
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,8,Appendix A: PFC ANALGESIA AND SEDATION GUIDELINE,p8-header,,Shock Present,Shock Present,581.687,127.091,636.820,132.996,glyph,header
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,8,Appendix A: PFC ANALGESIA AND SEDATION GUIDELINE,p8-goal,Goal,,Goal,58.068,173.442,64.719,192.408,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,8,Appendix A: PFC ANALGESIA AND SEDATION GUIDELINE,p8-goal,Goal,"Standard Analgesia
+(Most Patients)","Minimize pain and anxiety and maintain normal
+physiology:
+• Airway – mental status adequate to protect airway
+(i.e., coughs, not snoring or obstructing airway)
+• Breathing – adequate ventilation (RR > 12/min,
+EtCO2 < 50mmHg) and oxygenation (SpO2 > 96%1
+• Perfusion – systolic blood pressure > 90mmHg",80.099,150.526,228.990,215.988,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,8,Appendix A: PFC ANALGESIA AND SEDATION GUIDELINE,p8-goal,Goal,"Difficult Analgesia or Sedation Needed
+(e.g., Polytrauma/Litter Bound/Mission Demand)","In addition to standard analgesia goals:
+• Control pain unresponsive to standard analgesia
+• Achieve quiet, calm casualty who can still be aroused",240.719,150.526,399.030,178.246,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,8,Appendix A: PFC ANALGESIA AND SEDATION GUIDELINE,p8-goal,Goal,"Protected Airway
+(e.g., Intubated/Cricothyrotomy + Assisted Ventilation","• Maintain airway device (deep sedation)
+• Achieve patient-ventilator synchrony
+• Maintain blood pressure",411.359,150.431,528.580,178.158,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,8,Appendix A: PFC ANALGESIA AND SEDATION GUIDELINE,p8-goal,Goal,Shock Present,"• Initiate treatment for shock before giving analgesia or
+sedation
+• Do not worsen shock",581.600,150.431,739.957,175.648,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,8,Appendix A: PFC ANALGESIA AND SEDATION GUIDELINE,p8-minimum,Minimum,,Minimum,58.176,228.751,64.719,267.081,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,8,Appendix A: PFC ANALGESIA AND SEDATION GUIDELINE,p8-minimum,Minimum,"Standard Analgesia
+(Most Patients)","• Give: acetaminophen 1,000mg PO every 6 hours
+• Give: meloxicam 15mg PO daily
+• Give: OTFC 800μg per TCCC guidelines
+• Give: ketamine push1
+• Give: ondansetron 4mg ODT/IV/IO/IM every 4
+hours PRN",80.083,219.663,225.855,275.488,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,8,Appendix A: PFC ANALGESIA AND SEDATION GUIDELINE,p8-minimum,Minimum,"Difficult Analgesia or Sedation Needed
+(e.g., Polytrauma/Litter Bound/Mission Demand)","• Give: Standard analgesia
+plus
+• Give: hydromorphone or alternate opioid2
+• Give: ondansetron 4mg ODT/IV/IO/IM every 4 hours
+PRN",240.304,219.671,395.605,264.180,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,8,Appendix A: PFC ANALGESIA AND SEDATION GUIDELINE,p8-minimum,Minimum,"Protected Airway
+(e.g., Intubated/Cricothyrotomy + Assisted Ventilation","• Give: ketamine push1
+• Give: hydromorphone or alternate opioid2
+• Give: ondansetron 4mg ODT/IV/IO/IM every 4 hours
+PRN",411.359,219.671,566.265,255.000,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,8,Appendix A: PFC ANALGESIA AND SEDATION GUIDELINE,p8-minimum,Minimum,Shock Present,"• Give: ketamine push1
+• Give: ondansetron 4mg IV/IO every 4 hours PRN",581.759,219.671,727.193,237.348,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,8,Appendix A: PFC ANALGESIA AND SEDATION GUIDELINE,p8-better,Better,,Better,58.176,290.928,64.719,316.323,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,8,Appendix A: PFC ANALGESIA AND SEDATION GUIDELINE,p8-better,Better,"Standard Analgesia
+(Most Patients)","• After initial pain control with OTFC and/or
+ketamine
+• Give: acetaminophen/oxycodone (e.g., Percocet;
+if able to take PO)2",79.963,280.751,225.200,316.725,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,8,Appendix A: PFC ANALGESIA AND SEDATION GUIDELINE,p8-better,Better,"Difficult Analgesia or Sedation Needed
+(e.g., Polytrauma/Litter Bound/Mission Demand)","• Give: Standard analgesia
+plus
+• Give: hydromorphone or alternate opioid2
+• Give: midazolam2",240.304,280.751,363.977,316.170,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,8,Appendix A: PFC ANALGESIA AND SEDATION GUIDELINE,p8-better,Better,"Protected Airway
+(e.g., Intubated/Cricothyrotomy + Assisted Ventilation","• Give: ketamine push1
+• Give: hydromorphone or alternate opioid2
+• Give: midazolam2
+• Give: ondansetron 4mg ODT/IV/IO/IM every 4 hours
+PRN",411.358,280.751,566.277,326.280,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,8,Appendix A: PFC ANALGESIA AND SEDATION GUIDELINE,p8-better,Better,Shock Present,• Same as minimum,581.759,280.751,639.339,286.656,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,8,Appendix A: PFC ANALGESIA AND SEDATION GUIDELINE,p8-best,Best,,Best,58.176,350.397,64.719,369.063,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,8,Appendix A: PFC ANALGESIA AND SEDATION GUIDELINE,p8-best,Best,"Standard Analgesia
+(Most Patients)","• Give: Regional nerve block for limb trauma (See
+Appendix E)",79.740,331.631,223.199,348.288,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,8,Appendix A: PFC ANALGESIA AND SEDATION GUIDELINE,p8-best,Best,"Difficult Analgesia or Sedation Needed
+(e.g., Polytrauma/Litter Bound/Mission Demand)","• Standard analgesia plus
+• Give: hydromorphone or alternate Opioid 2,5
+• Give: midazolam2
+• Consider: ketamine load, then drip (for sedation)3,4",240.719,331.631,390.392,369.648,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,8,Appendix A: PFC ANALGESIA AND SEDATION GUIDELINE,p8-best,Best,"Protected Airway
+(e.g., Intubated/Cricothyrotomy + Assisted Ventilation","• Give: ketamine load, then drip (for sedation) 3,4
+• Give: hydromorphone or alternate opioid 2,5
+• Give: midazolam2",411.359,331.631,549.992,357.868,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,8,Appendix A: PFC ANALGESIA AND SEDATION GUIDELINE,p8-best,Best,Shock Present,"• Give: ketamine push1 OR
+• Consider: ketamine load, then drip (for sedation)3,4
+If additional sedation needed AND blood pressure will
+tolerate:
+• Consider: hydromorphone or alternate opioid 2,5
+• Consider: midazolam2",581.528,331.623,736.724,387.448,glyph,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,8,Appendix A: PFC ANALGESIA AND SEDATION GUIDELINE,p8-study-reference,,Reference 1,"1. Ginde AA. Strategy to Avoid Excessive Oxygen (SAVE-O2) in Critically Ill Trauma Patients: A Multicenter Cluster-Randomized, Stepped Wedge Trial for Targeted Normoxemia. Scientific Plenary Presentation
+(MHSRS-23-10446), Military Health System Research Symposium; August 14, 2023",54.678,401.150,727.758,417.876,glyph,header
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,8,Appendix A: PFC ANALGESIA AND SEDATION GUIDELINE,p8-abbreviations,,Abbreviations,"EtCO2, end-tidal carbon dioxide; IM, intramuscular; IO, intraosseous; IV, intravenous; OTFC, oral transmucosal fentanyl citrate; PO, per os (by mouth); PRN, as needed; RR, respiratory rate; SpO2, oxygen saturation; TCCC, Tactical Combat Casualty Care.",49.956,419.982,695.964,426.567,glyph,header
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,8,Appendix A: PFC ANALGESIA AND SEDATION GUIDELINE,p8-lowest-dose-note,,Note,"Note: Lower doses of pain/sedation medications given more frequently are best for steady control. START LOW, GO SLOW.",54.259,428.027,390.809,434.605,glyph,header
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,8,Appendix A: PFC ANALGESIA AND SEDATION GUIDELINE,p8-footnote-1,,Footnote 1,"1Ketamine push (for pain): 20mg (range, 0.1–0.2mg/kg) IV/IO every 10–30 minutes PRN. If an IV/IO is not available, quadruple the ketamine dose to give 80mg IM (range, 0.4–0.8mg/kg IM).",54.396,435.964,533.309,442.647,glyph,header
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,8,Appendix A: PFC ANALGESIA AND SEDATION GUIDELINE,p8-footnote-2,,Footnote 2,"2To identify the effective dose of pain or sedation medication, give the lowest dose every 2–5 minutes until therapeutic target achieved or maximum dose is given. The effective dose is the amount required to achieve the desired effect (i.e., pain control or sedation). If
+unable to achieve target with maximum-dose opioid, add midazolam.
+• Hydromorphone 0.5mg (range, 0.25–2mg) IV/IO every 1–6 hours PRN (long acting, effective, fewest side-effects)
+• ALTERNATIVE opioid:
+o Fentanyl 50μg (range, 25–100μg) IV/IO every 30 minutes to 2 hours PRN (short acting, extremely fast onset, good for severe pain/procedures, greatest risk of respiratory depression)
+o Morphine 5mg (range, 2.5–10mg) IV/IO every 1–6 hours PRN (Long acting, more side-effects)
+• Midazolam 1mg (range, 0.5–2 mg) IV/IO every 1–6 hours PRN (sedation, amnesia)
+• Percocet 1–2 tab PO every 4 hours PRN (slower onset but provides steady pain control for up to 6 hours). Can supplement with effective dose of IV/IO opioids or ketamine for breakthrough pain. Contains 650mg acetaminophen. Do not exceed 4,000mg acetaminophen
+per day.",54.104,444.005,743.208,517.046,glyph,header
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,8,Appendix A: PFC ANALGESIA AND SEDATION GUIDELINE,p8-footnote-3,,Footnote 3,"3Ketamine loading dose (for sedation): 1mg/kg IV push over 60 seconds, then drip for continuous sedation. See mixture and dosing tables in Appendix B. Ketamine may be used for either pain control or sedation, depending on the dose.",54.189,518.405,696.777,525.087,glyph,header
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,8,Appendix A: PFC ANALGESIA AND SEDATION GUIDELINE,p8-footnote-4,,Footnote 4,4A continuous ketamine drip may take an hour to take full effect or wear off. Always start with a loading dose and augment with an effective dose of opioid and/or midazolam if additional sedation is needed. Increase or decrease drip gradually.,54.041,526.458,665.363,533.127,glyph,header
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,8,Appendix A: PFC ANALGESIA AND SEDATION GUIDELINE,p8-footnote-5,,Footnote 5,"5If breakthrough pain occurs on ketamine drip, give an effective dose of opioid. If effective dose is needed twice in 1 hour, increase drip rate to next higher level. If no breakthrough pain in past 2 hours, decrease drip rate to next lower level.",54.148,534.543,657.027,541.167,glyph,header
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,8,Appendix A: PFC ANALGESIA AND SEDATION GUIDELINE,p8-rass-note,,Note,Note: Consider using the RASS score as a method to trend the patient’s sedation level. See Appendix F.,54.264,542.627,337.214,549.205,glyph,header
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,8,Appendix A: PFC ANALGESIA AND SEDATION GUIDELINE,p8-telemedicine-note,,Note,Call telemedicine consult if you are having difficulty managing pain or sedation.,54.548,550.669,271.515,557.247,glyph,header

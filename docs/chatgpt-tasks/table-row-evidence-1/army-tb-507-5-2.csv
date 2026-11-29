@@ -1,0 +1,52 @@
+pdf_file,physical_page,table,row_id,row_label,column_header,cell_text,x_min_pt,y_min_pt,x_max_pt,y_max_pt,box_kind,status
+Army-TB-MED-507-Heat-Stress-Control-2022.pdf,55,Table 5–2. Recommended use of iced sheets in the treatment of suspected exertional heat illness¹,p055-r01,Step 1,,Step 1,72.00,118.00,243.00,247.50,cell,ambiguous
+Army-TB-MED-507-Heat-Stress-Control-2022.pdf,55,Table 5–2. Recommended use of iced sheets in the treatment of suspected exertional heat illness¹,p055-r01,Step 1,,"Preparation
+• Fill ice-chest 1/3 cool water and 2/3 ice
+• Place ordinary bed sheets in iced water (5 per
+anticipated heat casualty)
+• Pre-soak sheets or immerse when Service member’s
+clothing is being removed
+• Maintain at training site, on evacuation vehicle, or at
+MTF depending on risk assessment",249.28,120.75,518.94,213.14,glyph,verified
+Army-TB-MED-507-Heat-Stress-Control-2022.pdf,55,Table 5–2. Recommended use of iced sheets in the treatment of suspected exertional heat illness¹,p055-r02,Step 2,,Step 2,72.00,247.50,243.00,346.00,cell,ambiguous
+Army-TB-MED-507-Heat-Stress-Control-2022.pdf,55,Table 5–2. Recommended use of iced sheets in the treatment of suspected exertional heat illness¹,p055-r02,Step 2,,"Application
+• Lay first sheet down on litter or stretcher
+• Place casualty on top of first sheet
+• Place wadded or rolled iced sheets in the casualty’s
+groin, and armpits, and around neck
+• Place an additional iced sheet over the top of the torso
+and/or legs",248.50,249.89,525.50,331.01,glyph,verified
+Army-TB-MED-507-Heat-Stress-Control-2022.pdf,55,Table 5–2. Recommended use of iced sheets in the treatment of suspected exertional heat illness¹,p055-r03,Step 3,,"peak
+(3 min)
+Cooling Power (W)
+400
+300
+200
+100
+0
+-100
+apply
+ice sheets
+re-ice
+(5 min)
+Heat
+Loss
+Gain
+0 10 20 30
+Time (min)
+Step 3",72.00,346.00,243.00,505.50,cell,ambiguous
+Army-TB-MED-507-Heat-Stress-Control-2022.pdf,55,Table 5–2. Recommended use of iced sheets in the treatment of suspected exertional heat illness¹,p055-r03,Step 3,,"Re-application
+• Re-wet or replace iced sheets every 3 minutes to
+achieve maximum rates of body cooling
+• Controlled studies with heated manikins show significant
+body heat extraction potential using iced sheets with
+peak cooling power occurring at 3 minutes
+• Iced sheets provide continuous cooling power for
+approximately 5 minutes and should therefore not be left
+in place for more than 5 minutes before re-icing
+• Failure to re-ice or remove applied iced sheets after 5
+minutes results in heat trapping and heat gain",249.30,348.80,534.28,476.01,glyph,verified
+Army-TB-MED-507-Heat-Stress-Control-2022.pdf,55,Table 5–2. Recommended use of iced sheets in the treatment of suspected exertional heat illness¹,p055-r04,Note:,,"Note:
+¹ When possible, cool in shade/under cover and use fanning to complement iced sheet body cooling;
+overcooling with iced sheets is very unlikely - do not disrupt cooling with iced sheets until reaching
+definitive care.",78.12,508.20,521.43,550.12,glyph,verified

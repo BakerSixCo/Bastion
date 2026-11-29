@@ -1,0 +1,131 @@
+pdf_file,physical_page,table,row_id,row_label,column_header,cell_text,x_min_pt,y_min_pt,x_max_pt,y_max_pt,box_kind,status
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,235,MEDICATIONS,header-p235,,MEDICATION,MEDICATION,37.390,104.955,92.220,111.905,glyph,header
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,235,MEDICATIONS,header-p235,,DOSAGE,DOSAGE,116.930,104.955,152.870,111.905,glyph,header
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,235,MEDICATIONS,header-p235,,INDICATION,INDICATION,474.100,104.955,524.740,111.905,glyph,header
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,235,MEDICATIONS,r01,"Adrenaline
+(Epinephrine)",MEDICATION,"Adrenaline
+(Epinephrine)",37.100,123.545,92.839,143.615,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,235,MEDICATIONS,r01,"Adrenaline
+(Epinephrine)",DOSAGE,"Solution: 1mg in 1ml ampoule (1:1000)
+Adults:
+50 kg or above: 0.5 mg IM (0.5 ml of 1:1000)
+40 kg: 0.4 mg (0.4 ml IM of 1:1000)
+30 kg: 0.3 mg (0.3 ml IM of 1:1000)
+Repeat every 5 minutes as needed
+Children:
+Anaphylaxis: 0.15 mg IM (0.15ml of 1:1000). Repeat every 5–15 minutes as needed
+Severe Asthma: 0.01 mg/kg IM up to 0.3mg. Repeat every 15 minutes as needed",116.370,123.543,457.336,254.843,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,235,MEDICATIONS,r01,"Adrenaline
+(Epinephrine)",INDICATION,"Anaphylaxis/severe
+allergic reaction and
+severe wheezing",473.640,123.523,557.339,154.703,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,235,MEDICATIONS,r02,"Acetylsalicylic
+acid (Aspirin)",MEDICATION,"Acetylsalicylic
+acid (Aspirin)",37.100,264.373,94.499,284.443,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,235,MEDICATIONS,r02,"Acetylsalicylic
+acid (Aspirin)",DOSAGE,"Oral Tablet: 100 mg, 300 mg
+300 mg (preferably chewed or in water) immediately as single dose.",116.580,264.373,395.516,288.923,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,235,MEDICATIONS,r02,"Acetylsalicylic
+acid (Aspirin)",INDICATION,"Suspected heart
+attack",473.740,264.373,541.059,282.573,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,235,MEDICATIONS,r03,Diazepam,MEDICATION,Diazepam,37.610,298.773,78.040,307.533,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,235,MEDICATIONS,r03,Diazepam,DOSAGE,"Oral Tablet: 2 mg, 5 mg
+Solution: 5 mg /1 ml ampoule
+Adults:
+First dose: 10 mg slow IV push or 20 mg rectally
+Second dose after 10 minutes: 5 mg slow IV push or 10 mg rectally
+Maximum IV Dose: 30 mg
+Children:
+First dose: 0.2 mg/kg slow IV push or 0.5 mg/kg rectally. Can repeat half of first
+dose after 10 minutes if seizures/convulsions continue. Max IV Dose: 20 mg
+MONITOR BREATHING CLOSELY in all patients given diazepam.",116.430,298.463,446.824,440.643,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,235,MEDICATIONS,r03,Diazepam,INDICATION,"Seizures/
+convulsions",473.770,298.693,522.300,316.643,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,235,MEDICATIONS,r04,"Glucose
+(Dextrose)",MEDICATION,"Glucose
+(Dextrose)",37.210,450.293,79.260,469.593,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,235,MEDICATIONS,r04,"Glucose
+(Dextrose)",DOSAGE,"Solution: 50% dextrose (D50), 25% dextrose (D25), or 10% Dextrose (D10)
+Adults and children greater than 40kg:
+25–50 ml IV of D50, or 125–250 ml IV of D10
+Children up to 40kg:
+5 ml/kg IV of D10 (PREFERRED)
+2 ml/kg IV of D25
+1 ml/kg IV of D50
+If no IV access: 2–5 ml of 50% Dextrose OR sugar solution in buccal space",116.430,450.293,431.975,566.223,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,235,MEDICATIONS,r04,"Glucose
+(Dextrose)",INDICATION,"Hypoglycaemia
+(low blood sugar)",474.030,450.283,545.620,470.463,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,235,MEDICATIONS,r05,"Magnesium
+Sulphate",MEDICATION,"Magnesium
+Sulphate",37.270,576.233,85.310,595.953,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,235,MEDICATIONS,r05,"Magnesium
+Sulphate",DOSAGE,"Solution: 1 g in 2 ml ampoule (50% or 500 mg/ml), 5 g in 10 ml ampoule (50% or
+500 mg/ml)
+Give 4 g IV (dilute to a 20% solution and give 20ml) slowly over 20 minutes
+AND give 10 g IM: 5 g (10 ml of 50% solution) with 1 ml of 2% lidocaine in each
+buttock.
+If unable to give IV, give 10 g IM injection only (as above, 5 g in each buttock).
+If seizures/convulsions recur: after 15 minutes give additional 2 g (10 ml of 20%) IV
+over 20 minutes.
+If transport delayed continue: Give 5 g of 50% solution IM with 1 ml of 2%
+lidocaine every 4h in alternate buttocks.",116.430,575.945,461.917,705.495,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,235,MEDICATIONS,r05,"Magnesium
+Sulphate",INDICATION,"Eclampsia or
+Pregnant with
+seizure/convulsion",473.780,575.935,550.750,605.425,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,235,MEDICATIONS,r06,Naloxone,MEDICATION,Naloxone,37.610,715.035,76.130,722.235,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,235,MEDICATIONS,r06,Naloxone,DOSAGE,"Solution: 400 mcg/ml (hydrochloride) in 1 ml ampoule
+IV: 100 mcg single dose OR
+IM: 400 mcg single dose
+May repeat every 5 minutes as needed. May require 0.4 mg/hr infusion for several
+hours for long-acting opioids.",116.630,715.035,452.405,780.965,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,235,MEDICATIONS,r06,Naloxone,INDICATION,Opioid overdose,473.750,715.025,541.949,724.095,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,236,MEDICATIONS,header-p236,,MEDICATION,MEDICATION,38.239,49.089,93.069,56.039,glyph,header
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,236,MEDICATIONS,header-p236,,DOSAGE,DOSAGE,117.779,49.089,153.719,56.039,glyph,header
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,236,MEDICATIONS,header-p236,,INDICATION,INDICATION,474.949,49.089,525.589,56.039,glyph,header
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,236,MEDICATIONS,r07,Oxytocin,MEDICATION,Oxytocin,38.059,67.929,74.439,76.979,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,236,MEDICATIONS,r07,Oxytocin,DOSAGE,"Solution: 10 IU in 1ml ampule
+Initial Dose: Give 10 IU IM AND start IV fluids with 20 IU/L at 60 drops/minute.
+Once placenta is delivered, continue IV fluids with 20 IU/L at 30 drops/minute if
+still bleeding.
+If placenta has to be manually removed or uterus does not contract: Repeat 10 IU
+IM.
+Continue IV fluids with 20 IU/L at 20 drops/minute for one hour after bleeding
+stops.
+Max Dose: 3 L of IV fluids containing oxytocin.",117.429,67.679,461.663,186.229,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,236,MEDICATIONS,r07,Oxytocin,INDICATION,"Treatment of
+postpartum
+haemorrhage",474.239,67.559,530.679,98.849,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,236,MEDICATIONS,r08,"Paracetamol
+(acetaminophen)",MEDICATION,"Paracetamol
+(acetaminophen)",38.339,195.769,105.125,215.839,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,236,MEDICATIONS,r08,"Paracetamol
+(acetaminophen)",DOSAGE,"Oral Tablet: 250 mg, 500 mg.
+Rectal Suppositories: 250 mg, 500 mg
+Adults: 500 mg–1 g oral/rectal every 6hrs
+Max 4 g daily or max 2 g daily if liver impairment, cirrhosis
+Children: 10–15 mg/kg oral/rectal up to six times per day",117.279,195.769,356.125,266.069,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,236,MEDICATIONS,r08,"Paracetamol
+(acetaminophen)",INDICATION,"Mild to moderate
+pain, fever,
+headache",474.819,195.759,546.098,224.959,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,236,MEDICATIONS,r09,"Salbutamol
+(Albuterol)",MEDICATION,"Salbutamol
+(Albuterol)",38.119,275.609,84.609,294.909,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,236,MEDICATIONS,r09,"Salbutamol
+(Albuterol)",DOSAGE,"Inhaler: 100 mcg per puff
+• Adult: Prime with 5 puffs and give 2 puffs via spacer every 2 minutes until
+improved.
+• Child: Prime with 5 puffs and give 2 puffs into spacer. Keep spacer in mouth for
+3–5 breaths. Repeat until 6 puffs given for < 5 years, or 12 puffs for > 5 years.
+Nebulizer: (ADULT) 5 mg in 5 ml sterile saline. (CHILD) 2.5 mg in 3 ml sterile saline.
+For severe wheezing, above doses can be given several times in an hour.",117.379,275.609,457.864,370.619,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,236,MEDICATIONS,r09,"Salbutamol
+(Albuterol)",INDICATION,Severe wheezing,474.659,275.599,544.259,284.779,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,236,MEDICATIONS,r10,Tetanus Vaccine,MEDICATION,Tetanus Vaccine,37.699,380.629,103.390,387.479,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,236,MEDICATIONS,r10,Tetanus Vaccine,DOSAGE,"IM Injection: 0.5 ml (Give for children not up to date; adults with none in 5 years; or
+status unknown)",117.459,380.169,461.714,399.579,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,236,MEDICATIONS,r10,Tetanus Vaccine,INDICATION,"Wounds (including
+burns and open
+fractures)",474.379,380.279,552.149,410.579,glyph,verified
