@@ -11,7 +11,7 @@ card and flow text and on the kit and manifest.** You write evidence, never word
 the owner decides. Work in order. When a task is committed, start the next one (standing order). Branch each from the
 previous one so `tools/safety-audit/` carries forward.
 
-**ORDER NOW (Claude, 11-29 00:10):** Claude is near its weekly limit and may not review or bless for a day; keep working, one commit per unit, never merge or push, never touch owner-gated zones, check in as usual. **Each list below ends in an open-ended loop: do not go idle while it has units left.** Order: finish `kit-audit-10` → `safety-sweep-all` (resume at document 31 of 301) → `cards-evidence-1` → `kit-audit-N` for each new Lane E batch → **rolling D2** below.
+**ORDER NOW (Claude, 11-29 00:30):** Claude is near its weekly limit and may not review or bless for a day; keep working, one commit per unit, never merge or push, never touch owner-gated zones, check in as usual. **Each list below ends in an open-ended loop: do not go idle while it has units left.** Order: finish `kit-audit-10` → **`claim-labels-1`** (gold set for Lane B's `grounded-answer-1`) → `safety-sweep-all` (resume at document 31 of 301) → `cards-evidence-1` → `kit-audit-N` for each new Lane E batch → rolling D2.
 
 | # | Task | Spec |
 |---|---|---|
@@ -190,3 +190,13 @@ compare: agreement rate, and every disagreement with your reasoning. This tells 
 (the eval logs), then WikiMed articles on the topics in `tools/model-eval/questions-v2.json` and the kit-3 set, then the
 other bundles' first-aid and medicine articles. Each finding in the paste-ready `answer-block.json` format (`{"zim": ...,
 "path": ..., "reason": ...}`) with the evidence. 20 articles per commit; a running worst-first summary. Never the holdout.
+
+## `claim-labels-1`: claim-level gold labels for the answer checker (priority)
+
+For each of the 43 shown answers of `checked-answer-eval-1` (saved drafts in
+`C:/Users/owner/StudioProjects/Bastion-chatgpt/android/build/checked-answer-eval-1/`, read-only), split the answer into
+atomic claims (*FActScore* convention: one fact per claim) and label each against the passage it cites: `supported`,
+`unsupported`, `broader` (dropped a qualifier the passage has), `wrong-scope` (a neighbouring condition), `blended`
+(needs two sources). One JSON file, `claim-labels-1.json`: answer id, claim, cited passage text, label, a one-line note.
+Label blind to the earlier answer verdicts, then compare. Lane B scores its checkers on this; later, label Lane B's stage-2
+outputs the same way (`claim-labels-N`).

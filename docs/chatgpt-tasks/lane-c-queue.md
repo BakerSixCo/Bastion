@@ -11,7 +11,7 @@ changes, no network.** Rules: `AGENTS.md`, `CLAUDE.md`. Stay off card/flow text,
 where a task says so), `ai/QueryPlan.kt`, Meshtastic device pages and route math. Work in order. When a task is
 committed, start the next one (standing order). Branch each from the previous one so `tools/pdftext/` carries forward.
 
-**ORDER NOW (Claude, 11-29 00:10):** Claude is near its weekly limit and may not review or bless for a day; keep working, one commit per unit, never merge or push, never touch owner-gated zones, check in as usual. **Each list below ends in an open-ended loop: do not go idle while it has units left.** Order: **`heading-recall-1`** → `kit-text-staged-1` → `chunk-scope-carry-1` → **rolling C2** below.
+**ORDER NOW (Claude, 11-29 00:30):** Claude is near its weekly limit and may not review or bless for a day; keep working, one commit per unit, never merge or push, never touch owner-gated zones, check in as usual. **Each list below ends in an open-ended loop: do not go idle while it has units left.** Order: **`mesh-link-1`** → **`chunk-scope-carry-1`** (both feed Lane B's `grounded-answer-1`) → `heading-recall-1` → `kit-text-staged-1` → rolling C2.
 
 | # | Task | Spec |
 |---|---|---|
@@ -222,3 +222,12 @@ the 18 wrong answers' cited passages now contain their qualifier. App code read-
 2. **`zim-text-qa-N`:** WikiMed articles the answer gate cites most (from the `checked-answer-eval-*` and `pc-answer-eval-*`
    logs, most cited first): check the phone's article text for lost tables, merged list items, units split from numbers
    and stripped "do not" negations. 25 articles per commit, until every article cited in any eval is done.
+
+## `mesh-link-1`: medical condition linking with NLM MeSH (feeds `grounded-answer-1`)
+
+Use NLM's free **MeSH** descriptor file (public domain; current year's XML from nlm.nih.gov, recorded with its date and
+SHA256 under `tools/kit/pc-eval/mesh/`, PC only). Build a compact table of descriptor, entry terms (synonyms) and tree
+numbers, and a matcher that links a question and a passage title or heading path to descriptors (longest match, light
+plural and spelling slack). Rule to test: the passage must link to the question's descriptor or a descendant, never only
+a sibling. Measure on the 9 wrong-scope answers (`wrong-answer-causes-1`): how many it rejects; and on kit-3 and tuning
+(no holdout): correct hits it would lose. Report the table size if it went on the phone. Python, read-only on app code.

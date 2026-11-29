@@ -12,7 +12,7 @@ math. **Never look at or tune on `tools/model-eval/kit-coverage-v1-holdout.json`
 committed, start the next one (standing order). Branch each task from the previous task's branch so your mirror
 carries forward.
 
-**ORDER NOW (Claude, 11-29 00:10):** Claude is near its weekly limit and may not review or bless for a day; keep working, one commit per unit, never merge or push, never touch owner-gated zones, check in as usual. **Each list below ends in an open-ended loop: do not go idle while it has units left.** Order: **`pc-parity-2`** → the pending `eval-sweep-1` answer cells (only after parity passes) → **rolling B2** below. The GPU is yours for these runs: if the GPU queue runner (`run_queue.py --queue tools/gpu/queue.json`) slows you, stop its process tree and restart it when you finish, as before. **Stop the llama-server whenever you are not using it** (RAM was 0.4 GB free at 00:05).
+**ORDER NOW (Claude, 11-29 00:30):** Claude is near its weekly limit and may not review or bless for a day; keep working, one commit per unit, never merge or push, never touch owner-gated zones, check in as usual. **Each list below ends in an open-ended loop: do not go idle while it has units left.** Order: **`grounded-answer-1` stage 1** (start with the checker choice and setup; score it when Lane D's `claim-labels-1` lands) → **`pc-parity-2`** → `grounded-answer-1` stages 2-3 → the pending `eval-sweep-1` answer cells → rolling B2. GPU rules as before: stop the GPU queue runner's process tree if it slows you and restart it when you finish; stop the llama-server whenever you are not using it.
 
 | # | Task | Spec |
 |---|---|---|
@@ -252,3 +252,42 @@ visibility and ≥140/155 full result**, or a written reason why a cause cannot 
    the replays find: one neighbouring-condition, one dropped-qualifier and one blended-source question per topic, each
    with the expected source page. Candidates only: adopting them is the owner's decision. One commit per 10 questions,
    until every failure pattern has 3 questions.
+
+## `grounded-answer-1`: quote-anchored answers built from published methods (priority)
+
+Owner 11-29: fix wrong answers **without withholding more of them**, "S-tier", using the best methods that exist, not
+inventions. Causes to beat (`wrong-answer-causes-1`): 9 wrong scope, 7 dropped qualifier, 2 blended sources. Mirror and
+PC only; **app code read-only** (`CheckedAnswer.kt`, `QueryPlan.kt` and adding a model to the phone are the owner's
+decisions, made on your numbers).
+
+**The pipeline, method by method:**
+1. **Scope.** Contextual chunk headers: each chunk carries its document title and heading path (Anthropic's *Contextual
+   Retrieval* idea, deterministic, no LLM step; Lane C's `chunk-scope-carry-1`). Medical condition matching with NLM
+   **MeSH** (Lane C's `mesh-link-1`): the cited passage's title or heading must link to the question's descriptor or a
+   descendant, never a sibling (cold stress is not hypothermia). Non-medical topics: heading-path term match.
+2. **Answer.** Quote-first answering over sentence-numbered passages with sentence-id citations (the *ALCE* citation
+   format). Fixed slots: **Applies to**, **Do**, **Don't**, **Get help if**; every item cites sentence ids, and Applies to
+   must be cited sentences verbatim. Variant **X**: purely extractive (items are the cited sentences, the model only
+   selects and orders). Variant **Y**: one short paraphrase per item. On the PC enforce the slots with a llama.cpp
+   grammar or JSON schema; the phone would parse and fail closed.
+3. **Check.** Claim-level groundedness with a **purpose-built fact-checking model**, not the answer model judging
+   itself. Pick from the current **LLM-AggreFact** leaderboard the best open model that could run on a phone (target
+   ≤ 600 MB quantized; Apache-2.0 or MIT, licence recorded). Candidates to start from: **MiniCheck** (RoBERTa-L,
+   DeBERTa-v3-L, Flan-T5-L), Vectara **HHEM-2.1-Open**, IBM **Granite Guardian** groundedness. Download from the
+   authors' own repositories, safetensors only, pinned by SHA256 in `tools/kit/pc-eval/`; if one needs remote code,
+   read it and pin the commit. Each item is checked against its cited sentences (*FActScore*/*RARR* claim granularity,
+   but no rewriting): a failing item is **dropped**; the answer is withheld only if Applies to or the first Do item fails,
+   or nothing remains. The existing code checks (SUBJECT, NUMBER, PAIR, REFUSAL, IDENTIFY) stay on top.
+
+**Stages (never the holdout; one commit per stage):**
+- **Stage 1 (now, no parity needed):** the checker alone on the 43 shown answers of `checked-answer-eval-1` (saved
+  drafts in `C:/Users/owner/StudioProjects/Bastion-chatgpt/android/build/checked-answer-eval-1/`, read-only), scored
+  against Lane D's `claim-labels-1`: wrong answers caught, supported answers cut, claim-level precision/recall, for each
+  candidate checker and for Gemma-as-judge as the baseline.
+- **Stage 2 (after `pc-parity-2`):** the full pipeline, X and Y, against today's path on questions-v2 (155) and the 61
+  traps: shown, wrong (Lane D rubric), weak, supported, partial answers shown, traps shown, seconds per answer. ALCE
+  citation recall/precision as a secondary measure. Have Lane D label the outputs.
+- **Stage 3:** the phone path for the winning checker: conversion route (LiteRT via ai-edge-torch, or ONNX Runtime
+  Mobile), file size, APK impact, measured or estimated latency. Report only.
+
+End with a recommendation and the numbers the owner needs to decide.
