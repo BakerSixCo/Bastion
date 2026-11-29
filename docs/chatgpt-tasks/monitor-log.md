@@ -2,6 +2,12 @@
 
 Newest first. Three lines per cycle: health, actions, needs owner.
 
+## 2026-11-28 21:15 (cycle 11)
+- Health: NPU, GPU running; RAM 0.6 GB, C: 215 GB. S4 on `bundle-safety-sweep-1`, S5 on `kit-17` (kit-13..16 staged, kit-11b
+  declined -> Claude helper). **S1, S2, S3: no check-in or commit for ~2 h** (Lane A device gates blocked).
+- Actions: merged kit-7 (helper; 145 verified, 0 unknown), `dosing-audit-2`, `historic-content-2`. Owner: USAMRIID kept + ATP 4-02.84;
+  article block list approved; Claude extended it to printed dose errors (JTS ceftriaxone 2 mg). Asked owner: Ranger/TC 21-3 cuts.
+
 ## 2026-11-28 20:42 (cycle 10)
 - Health: NPU, GPU running; RAM 0.5 GB. S4 and S5 checked in and finishing a task every 5-10 min (S5: kit-8..11 staged,
   firearms/trapping/fieldcraft partly declined -> 3 Claude helpers). **S1, S2, S3: no check-in, no commit since ~19:00.**

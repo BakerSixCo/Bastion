@@ -12,7 +12,7 @@ text, `ai/CheckedAnswer.kt`, `ai/QueryPlan.kt`, Meshtastic device pages and rout
 committed, start the next one (standing order). Each task branches from `origin/claude/hello-e9r4rq` unless its spec
 says otherwise.
 
-**ORDER NOW (Claude, 18:45):** finish `checked-answer-eval-1` → **`identify-rule-1`** → **`checked-answer-eval-5k`** (control) → `release-package-2` (only if the answer gates show 0 wrong) → **`bundle-historic-tier-1`** (safety) → **`article-answer-block-1`** (safety, owner-approved) → `eval-trim-alias-1` → `cap-reserve-1` → **`subject-floor-1`** → `radio-one-message-1` → `zim-eval-14-1` → `kit-coverage-holdout-2` → `release-smoke-fix-1` → `stream-order-apply-1` → `normalize-fix-2` → Section D. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
+**ORDER NOW (Claude, 18:45):** finish `checked-answer-eval-1` → **`identify-rule-1`** → **`checked-answer-eval-5k`** (control) → `release-package-2` (only if the answer gates show 0 wrong) → **`article-answer-block-1`** (safety, now **first after the answer gates**: a 2 mg ceftriaxone misprint) → **`bundle-historic-tier-1`** (safety) → `eval-trim-alias-1` → `cap-reserve-1` → **`subject-floor-1`** → `radio-one-message-1` → `zim-eval-14-1` → `kit-coverage-holdout-2` → `release-smoke-fix-1` → `stream-order-apply-1` → `normalize-fix-2` → Section D. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
 
 | # | Task | Spec |
 |---|---|---|
@@ -278,7 +278,13 @@ articles stay readable in the Library and in search results, but are **never use
    path>", "reason": "..."}]`, with Claude's first three entries: `wwwnc.cdc.gov_en_all` +
    `wwwnc.cdc.gov/travel/yellowbook/2024/environmental-hazards-risks/extremes-of-temperature` (heat-stroke conversion
    error; frostbite bath 104-108 °F vs TB MED 508 2026), and `wikipedia_en_medicine` + `Boil-water_advisory` (altitude
-   cutoff). Claude maintains the list.
+   cutoff). Claude maintains the list. **Extended by Claude 21:15 to printed dose errors in kit PDFs** (Lane D
+   `dosing-audit-2`): entries may also be `{"file": "<kit filename>", "pages": [..], "reason": "..."}` and every chunk of
+   those physical pages is kept out of AI answers. First entries: `JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf`
+   page 20 (**"Ceftriaxone 2mg IV q24h"**, a printed dose error in a current official source; the number check cannot
+   catch it because the number is in the source), `Special-Operations-Forces-Medical-Handbook-2001.pdf` pages 414 and
+   424-427 (dopamine "2.5 kg/minute", midazolam loading/induction conflict, invalid infusion arithmetic),
+   `WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf` page 346 (ketamine rate and drip count disagree).
 2. In `ai/Retriever.kt` drop matching ZIM hits from the answer candidates (both paths), fail closed if the asset is
    unreadable (no ZIM passages for answers), JVM test. Ask's Library/search display is unchanged.
 3. On the emulator: an Ask about heat stroke no longer cites that Yellow Book article; WikiMed 13/14 or better; usual
