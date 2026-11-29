@@ -4245,6 +4245,174 @@
           }
         ]
       }
+    },
+    {
+      "id": "fda-spanish-food-water-pdf",
+      "file": "reference/FDA-Seguridad-alimentaria-agua-apagones-inundaciones-2023.pdf",
+      "title": "Seguridad alimentaria y del agua en caso de apagones el\u00e9ctricos e inundaciones",
+      "publisher": "U.S. Food and Drug Administration",
+      "edition": "2023-01",
+      "sha256": "3f0dc0d5dfeb5f965cd421228ebeadb375259c6d55ee1bfd2112e9ee9e335e69",
+      "origin": "url",
+      "url": "https://www.fda.gov/media/72126/download",
+      "licence": "U.S. Government public domain under 17 U.S.C. \u00a7 105. No separate work-specific licence notice. Original federal publication with issuer marks retained.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "fema-spanish-family-plan",
+      "file": "reference/FEMA-P-2131-Plan-de-comunicacion-familiar-para-emergencias-2018.pdf",
+      "title": "Crear su plan de comunicaci\u00f3n familiar para emergencias (FEMA P-2131)",
+      "publisher": "Federal Emergency Management Agency, Ready campaign, Government Publishing Office archive",
+      "edition": "2018-07",
+      "sha256": "2a9f44b597aa5b1b32e77ce7ac67e7f860e2e1113534db85582c3228c9bacc36",
+      "origin": "url",
+      "url": "https://www.govinfo.gov/content/pkg/GOVPUB-HS5_100-PURL-gpo159537/pdf/GOVPUB-HS5_100-PURL-gpo159537.pdf",
+      "licence": "U.S. Government public domain under 17 U.S.C. \u00a7 105. No separate work-specific licence notice. Original federal publication with issuer marks retained.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "usfa-spanish-home-fire",
+      "file": "reference/USFA-Seguridad-contra-incendios-en-el-hogar.pdf",
+      "title": "Seguridad contra incendios en el hogar (FA-354S)",
+      "publisher": "U.S. Fire Administration, Federal Emergency Management Agency",
+      "edition": "2020-08",
+      "sha256": "2874a8596f38f6d7cfeae7aa9e7ee2447788a83c6b9f9dc594dd787a05a0d3ca",
+      "origin": "url",
+      "url": "https://www.usfa.fema.gov/downloads/pdf/publications/home-fire-safety-poster-brochure-spanish-press.pdf",
+      "licence": "U.S. Government public domain under 17 U.S.C. \u00a7 105. No separate work-specific licence notice. Original federal publication with issuer marks retained.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "usfa-spanish-co",
+      "file": "reference/USFA-Seguridad-contra-el-monoxido-de-carbono.pdf",
+      "title": "Seguridad contra el mon\u00f3xido de carbono",
+      "publisher": "U.S. Fire Administration, Federal Emergency Management Agency",
+      "edition": "2025-12",
+      "sha256": "da2fce1d1feddd57e141c42cd2ba508d7e84c105c58d3ffa9b77527929d374d6",
+      "origin": "url",
+      "url": "https://www.usfa.fema.gov/downloads/pdf/publications/co_safety_flyer_spanish.pdf?cacheKey=1789862400126",
+      "licence": "U.S. Government public domain under 17 U.S.C. \u00a7 105. No separate work-specific licence notice. Original federal publication with issuer marks retained.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "usfa-spanish-wildfire",
+      "file": "reference/USFA-Incendios-forestales-Protejase-y-proteja-su-comunidad.pdf",
+      "title": "Incendios forestales: Prot\u00e9jase a s\u00ed mismo y a la Comunidad (FA-337S)",
+      "publisher": "U.S. Fire Administration, Federal Emergency Management Agency",
+      "edition": "2020-08",
+      "sha256": "58c10956af662c8df1ccf51207069036ed1bb5b12c2f8dc4e258053fa269b3d2",
+      "origin": "url",
+      "url": "https://www.usfa.fema.gov/downloads/pdf/publications/wildfires_protect_yourself_and_your_community_spanish.pdf",
+      "licence": "U.S. Government public domain under 17 U.S.C. \u00a7 105. No separate work-specific licence notice. Original federal publication with issuer marks retained.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "usfa-spanish-generator",
+      "file": "reference/USFA-Los-generadores-portatiles-y-las-tormentas-de-invierno.pdf",
+      "title": "Los generadores port\u00e1tiles y las tormentas de invierno",
+      "publisher": "U.S. Fire Administration, Federal Emergency Management Agency",
+      "edition": "2020-01",
+      "sha256": "4fa43ea2a66ef3917f17a4fd3393569a2966bdda5983a3e5d9cfd7f3011fe457",
+      "origin": "url",
+      "url": "https://www.usfa.fema.gov/downloads/pdf/publications/portable_generators_winter_storms_flyer_spanish.pdf",
+      "licence": "U.S. Government public domain under 17 U.S.C. \u00a7 105. No separate work-specific licence notice. Original federal publication with issuer marks retained.",
+      "tier": "reference",
+      "flags": []
+    },
+    {
+      "id": "medlineplus-first-aid-es",
+      "file": "reference/MedlinePlus-Primeros-auxilios-es.md",
+      "title": "Primeros auxilios",
+      "publisher": "MedlinePlus, National Library of Medicine, National Institutes of Health",
+      "edition": "2026-07-22",
+      "sha256": "80a017f453b3318aa45ddbaa0725b6b29a75065ebaeb50331a9bcaa77a99138c",
+      "origin": "derived",
+      "url": "https://medlineplus.gov/spanish/firstaid.html",
+      "licence": "NLM policy places health-topic introductions in the U.S. public domain. Original Spanish Introducci\u00f3n only, with the publisher's requested source credit.",
+      "tier": "reference",
+      "flags": [],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://medlineplus.gov/spanish/firstaid.html SHA-256 43521b5a0b3f5a214cf91bfcb9849b17d5f85553deb4a90db4bf35e022cf4258",
+        "--root-id topic-summary; text and attribution only."
+      ]
+    },
+    {
+      "id": "medlineplus-ems-es",
+      "file": "reference/MedlinePlus-Servicios-de-emergencias-medicas-es.md",
+      "title": "Servicios de emergencias m\u00e9dicas",
+      "publisher": "MedlinePlus, National Library of Medicine, National Institutes of Health",
+      "edition": "2026-07-24",
+      "sha256": "624c4a033e897cfe79bfeb6dfc78ad9f1dd7ed2f3d1763813a8d91d533df7cf9",
+      "origin": "derived",
+      "url": "https://medlineplus.gov/spanish/emergencymedicalservices.html",
+      "licence": "NLM policy places health-topic introductions in the U.S. public domain. Original Spanish Introducci\u00f3n only, with the publisher's requested source credit.",
+      "tier": "reference",
+      "flags": [],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://medlineplus.gov/spanish/emergencymedicalservices.html SHA-256 44b67989c64463ba3b76b0b3342bbc5f15824e199e7ed3a60a088b3a4ed06f14",
+        "--root-id topic-summary; text and attribution only."
+      ]
+    },
+    {
+      "id": "medlineplus-disaster-es",
+      "file": "reference/MedlinePlus-Preparativos-y-recuperacion-ante-un-desastre-es.md",
+      "title": "Preparativos y recuperaci\u00f3n ante un desastre",
+      "publisher": "MedlinePlus, National Library of Medicine, National Institutes of Health",
+      "edition": "2025-05-12",
+      "sha256": "67ec6812361941741a6fc6a0be8b3576600cb90fe2a3acc60be58b918cd293ef",
+      "origin": "derived",
+      "url": "https://medlineplus.gov/spanish/disasterpreparationandrecovery.html",
+      "licence": "NLM policy places health-topic introductions in the U.S. public domain. Original Spanish Introducci\u00f3n only, with the publisher's requested source credit.",
+      "tier": "reference",
+      "flags": [],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://medlineplus.gov/spanish/disasterpreparationandrecovery.html SHA-256 519b228e57d28b4d54684706286dcecafde6498605d81225470d7b3ddbde5762",
+        "--root-id topic-summary; text and attribution only."
+      ]
+    },
+    {
+      "id": "medlineplus-injuries-es",
+      "file": "reference/MedlinePlus-Heridas-y-lesiones-es.md",
+      "title": "Heridas y lesiones",
+      "publisher": "MedlinePlus, National Library of Medicine, National Institutes of Health",
+      "edition": "2021-12-14",
+      "sha256": "0e7dddce3542a519722fc7070f58dec45089b643925019203dba1a605a7d0fe8",
+      "origin": "derived",
+      "url": "https://medlineplus.gov/spanish/woundsandinjuries.html",
+      "licence": "NLM policy places health-topic introductions in the U.S. public domain. Original Spanish Introducci\u00f3n only, with the publisher's requested source credit.",
+      "tier": "reference",
+      "flags": [],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://medlineplus.gov/spanish/woundsandinjuries.html SHA-256 206e37c3fedea77d432d7fd5d5a6f0c85110054e030b5f815c28632463d4803e",
+        "--root-id topic-summary; text and attribution only."
+      ]
+    },
+    {
+      "id": "niddk-hypoglycemia-es",
+      "file": "reference/NIDDK-Concentracion-baja-glucosa-hipoglucemia-es.md",
+      "title": "Concentraci\u00f3n baja de glucosa en la sangre (hipoglucemia)",
+      "publisher": "National Institute of Diabetes and Digestive and Kidney Diseases, National Institutes of Health",
+      "edition": "2021-07",
+      "sha256": "6ceb342d776ae837db75666fe546bde933d9401febf1722de8252d39a3913937",
+      "origin": "derived",
+      "url": "https://www.niddk.nih.gov/health-information/informacion-de-la-salud/diabetes/informacion-general/prevenir-problemas/hipoglucemia",
+      "licence": "NIDDK's federal text may be reproduced with source acknowledgement. No separate work-specific notice. Attributed Spanish article text only.",
+      "tier": "reference",
+      "flags": [],
+      "script": "tools/kit-build/webtext.py",
+      "inputs": [
+        "https://www.niddk.nih.gov/health-information/informacion-de-la-salud/diabetes/informacion-general/prevenir-problemas/hipoglucemia SHA-256 b0faf6e3394c42b1b23cd3525edc0b2488fe2c486c7f0690b103247c1c2db1f0",
+        "--root-class dk-content; text and attribution only."
+      ]
     }
   ]
 }
