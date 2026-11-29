@@ -24,6 +24,15 @@ class StagedSweepTest(unittest.TestCase):
                          [("lane-e", "kit-8"), ("claude", "kit-10-claude")])
         self.assertIn("lane-e/kit-10", missing)
 
+    def test_explicit_batches_leave_other_roots_unread(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "kit-13").mkdir()
+            (root / "kit-13" / "one.md").write_text("Staged safety.", encoding="utf-8")
+            result, missing = stage_files({"lane-e": root}, {"lane-e": ("kit-13",)})
+        self.assertEqual([(owner, batch) for owner, batch, _ in result], [("lane-e", "kit-13")])
+        self.assertEqual(missing, [])
+
     def test_text_count_is_separate_from_control_character_readability(self):
         self.assertEqual(artifacts("readable text"), 0)
         self.assertEqual(artifacts("Example\x07\ufffd\ue000\r\n"), 3)
