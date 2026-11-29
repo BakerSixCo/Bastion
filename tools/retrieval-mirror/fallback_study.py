@@ -179,7 +179,7 @@ def study(db, zims, inputs, prior, historic, historic_digest, markers, reuse):
     indexed = {row[0] for row in db.execute("SELECT filename FROM docs")}
     if len(indexed) != prior["indexed_documents"]:
         raise ValueError("The index document count differs from the anchored baseline.")
-    base = Retriever(db, candidate_cap=5000)
+    base = Retriever(db, candidate_cap=5000, historic_filenames=historic)
     output = {"historic_list_sha256": historic_digest, "historic": sorted(historic),
               "historic_in_index": sorted(historic & indexed), "historic_not_in_index": sorted(historic - indexed),
               "indexed_documents": len(indexed), "corpora": {}}
