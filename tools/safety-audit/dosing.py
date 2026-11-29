@@ -19,7 +19,7 @@ SPACE = re.compile(r"\s+")
 DOSE_SIGNAL = re.compile(
     r"(?i)(?:\d|[¼½¾⅓⅔])\s*(?:[-–—]\s*)?(?:"
     r"[µμu]g|mcg|mg|g(?:m|ram)?s?|kg|m[lL]|cc|"
-    r"units?|I\.?U\.?|mmol|mEq|drops?|tablets?|puffs?|capsules?|%"
+    r"units?|I\.?U\.?|mmol|mEq|drops?|gtts?|tablets?|puffs?|capsules?|%"
     r")(?!\w)|\b\d+\s*:\s*\d{2,}\b"
 )
 ADMIN = re.compile(
@@ -74,6 +74,7 @@ ROUTES = {
 # A condition label is an evidence gate, not a therapeutic classification.
 INDICATIONS = {
     "antivenom-associated anaphylaxis": r"\bantivenom\b(?=.{0,410}\b(?:anaphylax\w*|severe reactions?)\b)|\b(?:anaphylax\w*|severe reactions?)\b(?=.{0,410}\bantivenom\b)",
+    "severe asthma": r"\bsevere asthma\b",
     "anaphylaxis": r"\b(?:anaphylax\w*|anaphylactic (?:shock|reaction))\b",
     "cardiac arrest": r"\b(?:cardiac arrest|pulseless(?:ness)?)\b",
     "opioid overdose": r"\b(?:(?:opioid|opiate)(?:[- ]induced)? (?:overdose|toxicity|poisoning|respiratory depression))\b",
@@ -401,7 +402,7 @@ def groups(readings):
             }
 
 
-def audit_doses(kit, cache=None):
+def dose_corpus(kit, cache=None):
     sources, inventory = load_corpus(kit, cache)
     essential = [page for source, pages in sources
                  if "essential-medicines" in source.document.casefold() for page in pages]
@@ -409,10 +410,15 @@ def audit_doses(kit, cache=None):
                for alias, name in build_lexicon(essential).items() if alias.strip()}
     names = drug_pattern(aliases)
     sources, _ = load_corpus(kit, cache)
+    return sources, inventory, aliases, names, len(essential)
+
+
+def audit_doses(kit, cache=None):
+    sources, inventory, aliases, names, essentials_pages = dose_corpus(kit, cache)
     readings = [reading for source, pages in sources for number, page in enumerate(pages, 1)
                 for reading in scan_medications(source, number, page, aliases, names)]
     return {
-        "inventory": inventory, "aliases": len(aliases), "essentials_pages": len(essential),
+        "inventory": inventory, "aliases": len(aliases), "essentials_pages": essentials_pages,
         "rows": [asdict(reading) for reading in readings],
         "drugs": dict(sorted(Counter(row.drug for row in readings).items())),
         "roles": dict(sorted(Counter(row.measurement.role for row in readings).items())),
