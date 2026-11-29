@@ -13,6 +13,9 @@ from tempfile import NamedTemporaryFile
 from unicodedata import category
 
 from import_order import order_device_imports, read_transfer_ledger
+from md_heading_candidates import add_heading_index
+from md_search_text import markdown_search_text
+from md_table_rows import find_table_rows, keep_row_whole
 
 
 DEFAULT_KIT = Path("C:/Users/owner/StudioProjects/Bastion/tools/kit")
@@ -21,7 +24,8 @@ DEFAULT_DB = Path(__file__).with_name("index.sqlite3")
 # data/LibraryStore.kt:649–658, ai/SourceTier.kt:43–50
 DOCS_PROVENANCE = "From BASTION's docs folder"
 REFERENCE_PROVENANCE = "From BASTION's reference docs folder"
-DOC_TYPES = {".md", ".markdown", ".txt", ".pdf", ".epub"}
+MARKDOWN_TYPES = {".md", ".markdown"}
+DOC_TYPES = MARKDOWN_TYPES | {".txt", ".pdf", ".epub"}
 MAX_BULK_BYTES = 200 * 1024 * 1024
 _EXTENSION = re.compile(r"\.(md|txt|markdown|pdf|epub)$", re.IGNORECASE)
 
@@ -209,7 +213,7 @@ def _paragraphs(text):
                 yield sub_start, sub_end
 
 
-def _split_long(text, start, end, max_size):
+def _split_long(text, start, end, max_size, table_rows):
     minimum = max_size // 3
     while end - start > max_size:
         window = text[start:start + max_size]
@@ -219,14 +223,16 @@ def _split_long(text, start, end, max_size):
         if cut < minimum:
             last_space = window.rfind(" ")
             cut = max_size if last_space < minimum else last_space + 1
-        yield start, start + cut
-        start += cut
+        stop = keep_row_whole(table_rows, start, start + cut, start + max_size) if table_rows else start + cut
+        yield start, stop
+        start = stop
     if start < end:
         yield start, end
 
 
 # data/Retrieval.kt:18–72
-def _chunk_units(text, target, max_size):
+def _chunk_units(text, target, max_size, *, markdown_rows=False):
+    table_rows = find_table_rows(text, max_size) if markdown_rows else ()
     out = []
     heading = None
     path = []
@@ -265,17 +271,17 @@ def _chunk_units(text, target, max_size):
         elif end - start <= max_size:
             add(start, end)
         else:
-            for piece_start, piece_end in _split_long(text, start, end, max_size):
+            for piece_start, piece_end in _split_long(text, start, end, max_size, table_rows):
                 add(piece_start, piece_end)
     flush()
     return out
 
 
-def chunk(text, target=700, max_size=1000):
+def chunk(text, target=700, max_size=1000, *, markdown_rows=False):
     """Return original UTF-16 spans with the nearest heading path."""
     if max_size <= 0:
         raise ValueError("max_size must be positive")
-    return _chunk_units(_utf16_units(text), target, max_size)
+    return _chunk_units(_utf16_units(text), target, max_size, markdown_rows=markdown_rows)
 
 
 # data/LibraryStore.kt:70–80, 104–124. Omit doc_fts, which serves the
@@ -320,7 +326,8 @@ def connect(path=":memory:", *, with_page_notes=False):
 # keep its original SHA and byte size when the caller supplies them.
 def add_document(
     db, filename, text, *, provenance=DOCS_PROVENANCE, sha256=None, size_bytes=None,
-    title=None, pack_id=None, chunk_target=700, notes=(),
+    title=None, pack_id=None, chunk_target=700, notes=(), markdown_cleanup=False,
+    markdown_rows=False,
 ):
     if sha256 is None or size_bytes is None:
         encoded = text.encode("utf-8", errors="replace")
@@ -341,9 +348,13 @@ def add_document(
         return None
 
     doc_id = document.lastrowid
+    is_markdown = Path(filename).suffix.lower() in MARKDOWN_TYPES
+    if is_markdown and markdown_cleanup:
+        text = markdown_search_text(text)
     units = _utf16_units(text)
     note_ends = [end for _, end, _ in notes]
-    for ordinal, span in enumerate(_chunk_units(units, chunk_target, 1000)):
+    spans = _chunk_units(units, chunk_target, 1000, markdown_rows=is_markdown and markdown_rows)
+    for ordinal, span in enumerate(spans):
         body = trim(units[span.start:span.end])
         chunk_id = db.execute(
             "INSERT INTO chunks(doc_id, ord, heading, len) VALUES (?, ?, ?, ?)",
@@ -435,7 +446,7 @@ def _usable_pdf_text(text, size):
 
 
 def _populate(db, kit, cache_dir, device_log, extract_missing, transfer_ledger, resume_last,
-              replace_replacement_chars, chunk_target, page_notes):
+              replace_replacement_chars, chunk_target, page_notes, markdown_cleanup, markdown_rows):
     docs_dir = kit / "docs"
     if not docs_dir.is_dir() or not cache_dir.is_dir():
         raise ValueError(f"Expected directories {docs_dir} and {cache_dir}")
@@ -503,7 +514,8 @@ def _populate(db, kit, cache_dir, device_log, extract_missing, transfer_ledger, 
         with path.open("rb") as original_file:
             digest = hashlib.file_digest(original_file, "sha256").hexdigest()
         if add_document(db, path.name, text, provenance=provenance, sha256=digest, size_bytes=size,
-                        chunk_target=chunk_target, notes=notes) is None:
+                        chunk_target=chunk_target, notes=notes, markdown_cleanup=markdown_cleanup,
+                        markdown_rows=markdown_rows) is None:
             result.duplicate.append(relative)
         else:
             setattr(result, kind, getattr(result, kind) + 1)
@@ -519,7 +531,8 @@ def _populate(db, kit, cache_dir, device_log, extract_missing, transfer_ledger, 
 
 def build_index(kit, db_path, *, text_cache=None, device_log=None, extract_missing=False,
                 transfer_ledger=None, resume_last=(), replace_replacement_chars=False,
-                chunk_target=700, page_notes=None):
+                chunk_target=700, page_notes=None, markdown_cleanup=False, markdown_rows=False,
+                markdown_headings=False):
     """Build a fresh database beside the destination and replace it on success."""
     if transfer_ledger is not None and device_log is None:
         raise ValueError("transfer_ledger requires device_log")
@@ -538,7 +551,9 @@ def build_index(kit, db_path, *, text_cache=None, device_log=None, extract_missi
         with closing(connect(staged, with_page_notes=notes is not None)) as db, db:
             cache_dir = kit / ".textcache" if text_cache is None else text_cache
             result = _populate(db, kit, cache_dir, device_log, extract_missing, transfer_ledger, resume_last,
-                               replace_replacement_chars, chunk_target, notes)
+                               replace_replacement_chars, chunk_target, notes, markdown_cleanup, markdown_rows)
+            if markdown_headings:
+                add_heading_index(db)
         staged.replace(db_path)
         return result
     finally:
@@ -559,12 +574,17 @@ def main():
     parser.add_argument("--chunk-target", choices=(500, 700, 900), type=int, default=700,
                         help="Target library chunk size in UTF-16 units (default: 700)")
     parser.add_argument("--page-notes", type=Path, help="Opt in to GPU notes in the FTS projection")
+    parser.add_argument("--markdown-cleanup", action="store_true", help="Remove generated provenance and link destinations from Markdown")
+    parser.add_argument("--markdown-rows", action="store_true", help="Keep fitting Markdown table rows together")
+    parser.add_argument("--markdown-headings", action="store_true", help="Build the experimental Markdown heading index")
     args = parser.parse_args()
     result = build_index(args.kit, args.db, text_cache=args.text_cache,
                          device_log=args.device_log, extract_missing=args.extract_missing,
                          transfer_ledger=args.transfer_ledger, resume_last=args.resume_last,
                          replace_replacement_chars=args.replace_replacement_chars,
-                         chunk_target=args.chunk_target, page_notes=args.page_notes)
+                         chunk_target=args.chunk_target, page_notes=args.page_notes,
+                         markdown_cleanup=args.markdown_cleanup, markdown_rows=args.markdown_rows,
+                         markdown_headings=args.markdown_headings)
     print(f"{result.documents} documents, {result.chunks} chunks in {args.db}")
     print(f"Sources: {result.cached_pdfs} cached PDFs, {result.extracted_pdfs} PDFium PDFs, {result.plain_text} text files")
     if args.page_notes is not None:
