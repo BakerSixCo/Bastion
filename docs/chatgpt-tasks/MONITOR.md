@@ -24,6 +24,9 @@ handoff: any Claude session (Fable returns about 2026-11-30 03:00) can pick up f
      plus the branch each worktree has checked out (`git worktree list`). A lane with no commit for 3 h and no report
      is **possibly stalled**: note it on the board and tell the owner (Claude cannot type into a ChatGPT session).
      A lane working off its queue's ORDER NOW is **off-order**: fix the queue and tell the owner.
+   - Heartbeats: each worktree's `bastion-checkin.json` (`git -C <worktree> rev-parse --git-path bastion-checkin.json`),
+     written by `tools/chatgpt/checkin.py` and by `idle_wait.py` every 10 min while idle. Older than an hour
+     with no commit = stopped.
    - Machine: free RAM and disk. Emulator storage when Lane A reports it.
    - `ReadNotifications` when notices are pending.
 2. **Review** every new lane commit since the last cycle: read the report, check its evidence (test output, gate
