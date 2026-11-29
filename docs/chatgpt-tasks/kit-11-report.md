@@ -1,0 +1,40 @@
+# Kit-11 defensive infection prevention and outbreak response
+
+Staged four publications totaling 1,746,823 bytes at `tools/kit/incoming/2026-11-28/kit-11/`. The WHO and WHO/UNICEF works cover standard precautions, community hand hygiene and facility preparedness. The UKHSA and DHSC chapter covers outbreak recognition, reporting, response and review in adult social care in England.
+
+| Work | Publisher, edition and text evidence | Exact reuse evidence |
+| --- | --- | --- |
+| *Standard precautions for the prevention and control of infections*, aide-memoire | World Health Organization, 20 June 2022, WHO/UHL/IHS/IPC/2022.1. Selectable text on 5/5 pages. The original WHO training resource published the same edition. | “© World Health Organization 2022. Some rights reserved. This work is available under the CC BY-NC-SA 3.0 IGO licence.” PDF page 1. [WHO publication record](https://www.who.int/publications/i/item/WHO-UHL-IHS-IPC-2022.1) [WHO static PDF](https://cdn.who.int/media/docs/default-source/mca-documents/nbh/enc-course/revised-resources/supplemental-materials/infection-prevention/who-ipc-aide-memoire-standard-precautions.pdf) |
+| *Guidelines on hand hygiene in community settings*, executive summary | World Health Organization and UNICEF, 2025. Selectable text on 4/4 pages. | “Licence: CC BY-NC-SA 3.0 IGO.” PDF page 2, in the suggested citation. [WHO PDF](https://cdn.who.int/media/docs/default-source/wash-documents/hand-hygiene/hand-hygiene-guidelines_executive-summary.pdf) |
+| *Assessment tool on infection prevention and control minimum requirements for tertiary health care facilities* | World Health Organization, 2023, WHO/UHL/IHS/IPC/2023.5. Selectable text on 9/9 pages. | “© WHO 2023. Some rights reserved. This work is available under the CC BY-NC-SA 3.0 IGO license.” PDF page 9. [WHO PDF](https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/ipc/ipc-global-survey-2023/who-uhl-ihs-ipc-2023.5-eng.pdf) |
+| *Managing outbreaks in adult social care settings* | UK Health Security Agency and Department of Health and Social Care, 28 October 2026, England. The original is HTML. The Markdown preserves the text in the publisher's `govspeak` section. | “© Crown copyright 2026” and “This publication is licensed under the terms of the Open Government Licence v3.0 except where otherwise stated.” Notice printed on the chapter. [Official GOV.UK chapter](https://www.gov.uk/government/publications/infection-prevention-and-control-ipc-in-adult-social-care-asc/managing-outbreaks-in-adult-social-care-settings) |
+
+The three unchanged WHO copies are in `reference/` as noncommercial, attributed works. The UK chapter includes the original government source and attribution in the Markdown header. The HTML SHA-256 is `56ebc06d3d421f936eabfe846151c794bc149433c1ccd7ebbfe2ea4e8c84be07`.
+
+| Staged file | Bytes | SHA-256 |
+| --- | ---: | --- |
+| reference/WHO-Standard-Precautions-Aide-Memoire-2022.pdf | 1,118,306 | a54ca1150fb78987e3ffe4d756c909a8d90b7f8e19d9449def67e81fe803e163 |
+| reference/WHO-UNICEF-Community-Hand-Hygiene-Executive-Summary-2025.pdf | 405,881 | 3c108ba44a6e2da3dffced279c8ad0f85a0196a6eb5e6f3c875e083661f69425 |
+| reference/WHO-IPC-Tertiary-Facilities-Assessment-2023.pdf | 199,903 | 72640b43789a99f7623b392d0dfadc76fa7387b7f249e6b7699d7ba826a3c955 |
+| UKHSA-Managing-Outbreaks-in-Adult-Social-Care.md | 22,733 | b4421ffc3a7194b77ed4698ca310c9570dc195ed0f0452a699e2532837046fc0 |
+
+## Deferred and held sources
+
+| Candidate | Disposition |
+| --- | --- |
+| CDC core healthcare IPC, 2024, and Stacks record 134781 | Deferred for browser copy. The CDC HTML and archive PDF both returned HTTP 403 to the kit tool. [CDC HTML](https://www.cdc.gov/infection-control/hcp/core-practices/) [CDC archive PDF](https://stacks.cdc.gov/view/cdc/134781/cdc_134781_DS1.pdf) |
+| CDC *Conducting a Field Investigation*, 2025 | Deferred for browser copy. HTTP 403. CDC's publishing reference states that CDC-authored material is public domain and identifies separate third-party rights for other material. [CDC chapter](https://www.cdc.gov/field-epi-manual/php/chapters/field-investigation.html) [Publishing reference](https://www.cdc.gov/field-epi-manual/php/about/publishing-reference.html) |
+| CDC *How CDC Helps Resolve Outbreaks in Healthcare Facilities*, CS257322B | Deferred for browser copy. The current CDC download returned HTTP 403. Stacks dates the original 15 November 2015, marks it “Public Domain” and lists SHA-256 `5058fcb3c6c27a50a721ec1624842c629bb7dd77f05f1aa08995634d42ea1e50`. [CDC download](https://www.cdc.gov/healthcare-associated-infections/media/pdfs/how-cdc-help-resolves-outbreaks-hc-facilities-508.pdf) [CDC rights and pin](https://stacks.cdc.gov/view/cdc/103129) |
+| CDC *Guide to Infection Prevention for Outpatient Settings*, v2.3, September 2016 | Deferred for browser copy. The Library of Congress archival copy returned HTTP 403. CDC Stacks labels the document “Public Domain”. [Library of Congress archive](https://webarchive-beta.loc.gov/playback-services/general/20240226015429mp_/https%3A/www.cdc.gov/infectioncontrol/pdf/outpatient/guide.pdf) [CDC catalogue](https://stacks.cdc.gov/view/cdc/257020) |
+| CDC *Principles of Epidemiology in Public Health Practice*, 3rd edition, May 2012 update | The Stacks download remains deferred for browser copy from kit-21. Automatic approval review rejected the attempted complete alternate government copy because of potential mixed dual-use content. That alternate was not acquired. [CDC Stacks record](https://stacks.cdc.gov/view/cdc/13178) |
+| WHO *Minimum Requirements for Infection Prevention and Control Programmes*, 18 November 2019, and facility-level outbreak IPC framework, 6 September 2022 | Deferred for browser copy. Both institutional repository links returned a 755-byte DSpace HTML shell in place of a PDF. The same repository issue affected the standard precautions link, whose separate WHO static publication is staged above. [WHO 2019 catalogue](https://www.who.int/publications/i/item/9789241516945/) [WHO 2022 facility framework and rights](https://www.who.int/publications/b/63453) |
+| PAHO *Clinical management of hantavirus infection, including Andes virus disease*, 2026, PAHO/PHE/IHM/26-0001 | Held for third-party illustration rights. The PDF's page 4 states “© Pan American Health Organization, 2026” and “Some rights reserved. This work is available under the Creative Commons Attribution-NonCommercial-ShareAlike 3.0 IGO license (CC BY-NC-SA 3.0 IGO).” The figure on PDF page 38 credits a separate publisher. The reviewed PDF had text on 46/48 pages. |
+| AHRQ *A Unit Guide to Infection Prevention for Long-Term Care Staff* | Publisher delivered an empty response, so edition, text layer and reuse notice could not be verified locally. [AHRQ publication](https://www.ahrq.gov/hai/quality/tools/cauti-ltc/modules/resources/guides/infection-prevent.html) |
+| OpenStax *Microbiology* | The book includes cultivation and remains outside this batch. The current publisher preface says CC BY-NC-SA and restricts LLM use “without OpenStax's prior written permission.” PDF-specific notices were unverified. Rights requests remain Claude's task. [Publisher licence section](https://openstax.org/books/microbiology/pages/preface#citation) |
+| USAMRIID handbook | Kit-7 handles that disposition. Kit-11 did not acquire, inspect or duplicate the handbook. |
+
+## Verification
+
+- **Tested on PC.** The three PDFs passed pypdf identity, licence and selectable-text checks. The UKHSA HTML conversion ran twice through `tools/kit-build/webtext.py --root-class govspeak` and reproduced identical bytes. Both conversions contained the closing outbreak review section.
+- **Tested on PC.** `python -I -B tools/kit/kit.py --manifest tools/kit/incoming/2026-11-28/.review-kit-11/staged-sources.json verify tools/kit/incoming/2026-11-28/kit-11` checked the four SHA-256 pins. `python -I -B tools/kit/test_kit.py -v` passed all seven tests.
+- **Untested.** App import, phone text extraction and clinical audit remain pending.
