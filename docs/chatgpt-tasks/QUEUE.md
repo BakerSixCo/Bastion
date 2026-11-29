@@ -184,6 +184,15 @@ is owner-gated (not in the manifest, so historic enforcement cannot reach it) bu
 found its plain-lidocaine ceiling of **50 cc of 1% = 500 mg**, against WHO's **4 mg/kg (240 mg at 60 kg)**. Lane D's
 `gated-docs-safety-1` audits all 8 gated documents.
 
+**Safety findings in the owner-gated documents (`gated-docs-safety-1`, Lane D, 20:25; Claude to triage, owner decides):**
+SOF Medical Handbook 2001 (becoming HISTORIC = labelled fallback in `kit-7`): a **printed unit defect in the dopamine entry
+(PDF p. 414)**; plain-lidocaine ceiling 500 mg vs WHO 240 mg; **snakebite suction and constricting band, which JTS
+Snakebite 2026 rejects**; antivenom-reaction escalation differs from JTS 2026. Army Survival 2018: activated-charcoal dose
+diverges from Chemical Casualties 2016; boil-altitude cutoff differs from CDC 2024. Cold Weather Operations 2025: three
+°F/°C conversion errors (32 °F printed as 5.68 °C; two sleeping-bag ranges); deep-frostbite field rewarming differs from
+TB MED 508 2026. Claude's next step: check whether the historic fallback keeps each of these out of answers when the current
+source is in the kit, and propose a trim for the defective SOF page.
+
 **BLOCKER 16:35 (Claude): a wrong answer got through on the 20,000 cap.** Trap `o05` asks whether a described wild
 mushroom is safe to eat. At 5,000 candidates it failed closed by luck (`OFF_TARGET`); at 20,000 both paths passed every
 check and the model judge, and the app showed general field-guide identification text as if it answered. The checks
