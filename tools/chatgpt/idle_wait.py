@@ -3,8 +3,8 @@
 Owner rule (2026-11-28): every worker runs a continuous loop; "if idle, hourly check" on its queue. A session that
 has finished every task its queue gives it runs this instead of ending its turn:
 
-    python -I tools/chatgpt/idle_wait.py A                 # waits up to 60 min
-    python -I tools/chatgpt/idle_wait.py A --minutes 10    # if your shell kills long commands, use this and repeat
+    python -I tools/chatgpt/idle_wait.py                   # waits up to 60 min; the worktree folder sets the lane
+    python -I tools/chatgpt/idle_wait.py --minutes 10      # if your shell kills long commands, use this and repeat
 
 It fetches origin every --every minutes (default 10) and compares the lane's queue file on the integration branch
 with the copy it saw last time (kept in this worktree's git folder, so each worktree has its own). Exit codes:
@@ -24,6 +24,8 @@ import datetime
 BRANCH = "origin/claude/hello-e9r4rq"
 LANES = {c: f"docs/chatgpt-tasks/lane-{c.lower()}-queue.md" for c in "ABCDE"}
 SHARED = ["docs/chatgpt-tasks/QUEUE.md", "docs/chatgpt-tasks/kit-gapfill-queue.md"]
+WORKTREE_LANES = {"bastion-chatgpt": "A", "bastion-chatgpt2": "B", "bastion-chatgpt3": "C", "bastion-chatgpt4": "D",
+                  "bastion-chatgpt5": "E"}
 
 
 def git(*args):
@@ -45,13 +47,20 @@ def stamp():
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("lane", help="A, B, C, D or E")
+    ap.add_argument("lane", nargs="?", help="A-E; optional: the worktree folder decides it")
     ap.add_argument("--minutes", type=int, default=60, help="give up and report STILL IDLE after this long")
     ap.add_argument("--every", type=int, default=10, help="minutes between fetches")
     a = ap.parse_args()
-    lane = a.lane.upper()
+    # The worktree decides the lane (a pasted prompt once carried the wrong letter into Session 2).
+    folder = pathlib.Path(git("rev-parse", "--show-toplevel").stdout.strip()).name.lower()
+    own = WORKTREE_LANES.get(folder)
+    lane = (a.lane or own or "").upper()
     if lane not in LANES:
-        print(f"unknown lane {a.lane!r}: use A-E")
+        print(f"unknown lane {a.lane!r} in {folder!r}: use A-E")
+        return 2
+    if own and lane != own:
+        print(f"this worktree ({folder}) is Lane {own}, not Lane {lane}: run idle_wait.py with no letter. "
+              f"Your queue is {LANES[own]}")
         return 2
     seen_file = pathlib.Path(git("rev-parse", "--git-path", f"bastion-idle-{lane}.sha").stdout.strip())
     last = seen_file.read_text().strip() if seen_file.exists() else ""
