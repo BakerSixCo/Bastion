@@ -540,5 +540,23 @@
       34
     ],
     "reason": "The fresh-manure liquid-amendment paragraph lacks crop contact and human-food harvest safeguards. The installed modern compost comparator requires finished-compost conditions for its different process."
+  },
+  {
+    "file": "reference/CVM-Where-There-Is-No-Animal-Doctor-English.pdf",
+    "pages": [
+      181,
+      272,
+      299,
+      300,
+      362
+    ],
+    "reason": "Pp. 181 and 300 generalize a human brucellosis post-exposure medicine decision without case assessment. P. 272 makes a human rabies prophylaxis stopping decision from generic animal survival. P. 299 gives an unqualified Trichinella freezing claim. P. 362 generalizes human medication use across animal species."
+  },
+  {
+    "file": "reference/EPA-Recognition-Management-Pesticide-Poisonings-6e-Chapter-3.pdf",
+    "pages": [
+      2
+    ],
+    "reason": "For chemical eye exposures the page puts contact-lens removal before irrigation. Installed immediate first aid prioritizes flushing, which the old order can delay."
   }
 ]
