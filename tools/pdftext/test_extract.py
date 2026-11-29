@@ -1,6 +1,7 @@
 """Offline integration checks for PDF assets, normalization, and cache page framing."""
 
 import argparse
+import csv
 from pathlib import Path
 import shutil
 import subprocess
@@ -92,15 +93,29 @@ class ExtractionTests(unittest.TestCase):
                 self.assertEqual("".join(raw.split()), "\u65e5\u672c")
 
             stream_cache = kit / "stream"
+            timings = kit / "timings"
             failure = subprocess.run([*command, "--stream-order"], capture_output=True, text=True)
             self.assertNotEqual(failure.returncode, 0)
             self.assertIn("requires a separate --output", failure.stderr)
             subprocess.run([
                 *command, "--stream-order", "--output", stream_cache, "--pdf", "ordered-pages.pdf",
+                "--timings", timings,
             ], check=True)
             first, blank, last, eof = (stream_cache / "ordered-pages.pdf.txt").read_text(encoding="utf-8").split("\f")
             self.assertLess(first.index("coding"), first.index("Test en-"))
             self.assertEqual((blank, last, eof), ("", "Tail page", ""))
+            with (timings / "page-times.tsv").open(encoding="utf-8", newline="") as result:
+                measured = list(csv.DictReader(result, delimiter="\t"))
+            self.assertEqual([row["page"] for row in measured], ["1", "2", "3"])
+            self.assertGreater(int(measured[0]["strip_page_ns"]), 0)
+            self.assertGreater(int(measured[2]["strip_page_ns"]), 0)
+            self.assertEqual(measured[1]["strip_page_ns"], "")
+            with (timings / "document-times.tsv").open(encoding="utf-8", newline="") as result:
+                document, = csv.DictReader(result, delimiter="\t")
+            self.assertEqual(document["pages"], "3")
+            self.assertEqual(document["gate_pass"], "true")
+            self.assertGreaterEqual(int(document["strip_ns"]),
+                                    sum(int(row["strip_page_ns"] or "0") for row in measured))
             self.assertEqual((output / "ordered-pages.pdf.txt").read_bytes(), b"Test encoding\f\fTail page\f")
 
 
