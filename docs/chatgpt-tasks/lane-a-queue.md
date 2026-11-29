@@ -12,7 +12,7 @@ text, `ai/CheckedAnswer.kt`, `ai/QueryPlan.kt`, Meshtastic device pages and rout
 committed, start the next one (standing order). Each task branches from `origin/claude/hello-e9r4rq` unless its spec
 says otherwise.
 
-**ORDER NOW (Claude, 18:45):** finish `checked-answer-eval-1` → **`identify-rule-1`** → **`checked-answer-eval-5k`** (control) → `release-package-2` (only if the answer gates show 0 wrong) → **`bundle-historic-tier-1`** (safety) → `eval-trim-alias-1` → `cap-reserve-1` → **`subject-floor-1`** → `radio-one-message-1` → `zim-eval-14-1` → `kit-coverage-holdout-2` → `release-smoke-fix-1` → `stream-order-apply-1` → `normalize-fix-2` → Section D. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
+**ORDER NOW (Claude, 18:45):** finish `checked-answer-eval-1` → **`identify-rule-1`** → **`checked-answer-eval-5k`** (control) → `release-package-2` (only if the answer gates show 0 wrong) → **`bundle-historic-tier-1`** (safety) → **`article-answer-block-1`** (safety, owner-approved) → `eval-trim-alias-1` → `cap-reserve-1` → **`subject-floor-1`** → `radio-one-message-1` → `zim-eval-14-1` → `kit-coverage-holdout-2` → `release-smoke-fix-1` → `stream-order-apply-1` → `normalize-fix-2` → Section D. Do **not** stop between tasks; when the list is done, run `idle_wait.py`.
 
 | # | Task | Spec |
 |---|---|---|
@@ -269,3 +269,17 @@ would open a coverage gap (owner rule), so it becomes a labelled fallback like t
    passage covers the question, and Ask shows "historic: may be outdated"). Fail closed like `historic.json`.
 3. JVM test for the matching; on the emulator: Ask `adult CPR compression rate` and confirm ATP 4-02.11 (2026) leads and
    the corpsman passage is either absent or labelled historic. Usual retrieval gates. Report; Claude blesses.
+
+## `article-answer-block-1`: specific ZIM articles never feed AI answers (owner-approved 2026-11-28 20:50)
+
+Lane D's `zim-safety-values-1` found wrong safety numbers in three ZIM articles. The owner approved a block list: the
+articles stay readable in the Library and in search results, but are **never used as AI-answer passages**.
+1. Add `android/app/src/main/assets/library/answer-block.json`: `[{"zim": "<zim filename prefix>", "path": "<article
+   path>", "reason": "..."}]`, with Claude's first three entries: `wwwnc.cdc.gov_en_all` +
+   `wwwnc.cdc.gov/travel/yellowbook/2024/environmental-hazards-risks/extremes-of-temperature` (heat-stroke conversion
+   error; frostbite bath 104-108 °F vs TB MED 508 2026), and `wikipedia_en_medicine` + `Boil-water_advisory` (altitude
+   cutoff). Claude maintains the list.
+2. In `ai/Retriever.kt` drop matching ZIM hits from the answer candidates (both paths), fail closed if the asset is
+   unreadable (no ZIM passages for answers), JVM test. Ask's Library/search display is unchanged.
+3. On the emulator: an Ask about heat stroke no longer cites that Yellow Book article; WikiMed 13/14 or better; usual
+   gates. Report; Claude blesses.
