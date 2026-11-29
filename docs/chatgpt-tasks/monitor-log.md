@@ -2,6 +2,11 @@
 
 Newest first. Three lines per cycle: health, actions, needs owner.
 
+## 2026-11-28 19:37 (cycle 9)
+- Health: NPU `extract-quotes`; GPU finished Appropedia notes (9,974), now MedlinePlus. RAM 0.4 GB (llama-server 11.5 GB).
+  **All five ChatGPT sessions quiet since ~19:00** (S1 stopped at 141/155; S2, S3 not fetching; S4, S5 never started). Told the owner.
+- Actions: Lane B `enrichment-zim-notes-1` marked unblocked. Nothing to review.
+
 ## 2026-11-28 19:15 (cycle 8)
 - Health: NPU, GPU running; RAM 0.8 GB. S1 141/155 into `checked-answer-eval-1`; S2 idle-bound (notes dependency),
   S3 on `zim-text-audit-1`; S4, S5 still no fetch since 13:57/14:56.
