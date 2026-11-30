@@ -119,6 +119,8 @@ Both Gemma checkpoints have now run the same first 25 sealed IDs. This covers al
 
 Each Gemma returned two valid controls and two unavailable controls. Both valid E2B controls carried false-only flags. E4B's first valid control carried a false-only flag. Its second, `card-r2-138e6b8e4ec8de6b42af78b1`, independently identified the genuine A4 source conflict already classified in the control ledger. It also falsely claimed the existing W1 warning was missing. Thus two E4B controls contained false findings, but only one was a false-only disposition. The Qwen prefixes are smaller and cannot support a matched 25-case comparison.
 
+Qwen3.5 4B reached 14 frozen attempts before batch 30. Three of 13 planted reviews were valid and ten were unavailable. Its only attempted control was unavailable. The valid reviews raised other issues around the changed lines. One noticed a missing setup detail at another position, while accepting the historic substitution and claiming that its already displayed warning was absent. None identified the specific keyed error or its consequence, so there are zero attributable catches. A control false-flag rate remains unavailable. I stopped the runner and verified that no Lane D inference process remained.
+
 ## Verification
 
 - Compiled the Python pipeline modules and invoked all five changed or dependent CLIs with isolated Python and `--help`.
