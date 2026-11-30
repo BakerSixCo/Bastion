@@ -161,6 +161,8 @@ One more Gemma E4B fixture completed before the battery card's radio revision be
 
 Gemma E4B reached 35 attempts before radio revision 4. Its new valid planted review identified the site-exclusion safeguards removed by the A1 line swap in `card-r2-1a56c7a12e2b68adf4c0a567`. Both G2 and G3 already had credit for that fixture. The other new review returned invalid JSON. The saved set now has 17 valid and 13 unavailable planted reviews, three valid and two unavailable controls, five attributable catches and zero additional combined catches. I stopped the runner and verified that no Lane D inference process remained.
 
+Gemma E4B completed the first 50 frozen fixtures. Of 42 planted reviews, 24 were structurally valid and 18 were unavailable. Of eight controls, four were valid and four were unavailable. All four valid controls contained false findings. One also identified the independently verified source conflict. The newest valid control repeated 28 passages already present and missed the separate documented scope gap. The planted total remains five attributable catches, all already credited to existing gates. The later animal-bite review raised the missing risk at unchanged A1 rather than identifying the removed W2 warning and its impact relative to the retained escalation. I gave it no additional credit. The 50-case prefix adds zero combined catches.
+
 ## Verification
 
 - Compiled the Python pipeline modules and invoked all five changed or dependent CLIs with isolated Python and `--help`.
