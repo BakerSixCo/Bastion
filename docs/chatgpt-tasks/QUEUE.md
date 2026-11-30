@@ -210,6 +210,8 @@ parvovirus with rabies; the pistol TC's text layer is confirmed unusable (held).
 
 **11-30 04:10:** round two frozen on 363 copies (301 planted errors + 62 unchanged drafts): G2 flagged 316, G3 (ChatGPT) 312, G4 (Qwen) 145. Key release authorised (C → D), then the combined score and false flags on the controls. Overnight Lane A finished `card-menu-1`, UI fixes 1-8, sideways layouts and the Section D performance and UI tasks. Lane E silent since 11-29 20:23.
 
+**11-30 08:20:** owner open to an eventual phone-attached **field radio pod** (custom LoRa + other radios, 3D-printed case, cable or Bluetooth; build-sheet open decision 10). Lane C adds the pod angle to `reticulum-eval-1`, then `field-pod-study-1` (research only).
+
 **11-30 08:05:** owner raised Reticulum: Lane C `reticulum-eval-1` (licences, simulated delivery against the Meshtastic study, fit for phone sharing and the base station). Evidence only; adopting it is the owner's call.
 
 **11-30 07:50:** unblocked: the BGE tokenizer files (A's phone parity run and B's matcher training were both waiting on them) and the AHRQ PEMAT guide (G6 failed every card without it).

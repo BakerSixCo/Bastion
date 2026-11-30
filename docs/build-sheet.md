@@ -185,3 +185,21 @@ with Meshtastic and ATAK").
 - Radio answers are for people without BASTION; cards go over radio only as approved short versions.
 - Organic Maps dropped; BASTION's map does driving routes (`docs/navigation-design.md`).
 - ChatGPT may be used as a read-only reviewer (`docs/chatgpt-review-tasks.md`); building side by side later.
+
+## Owner decisions, 2026-11-30
+
+- **Sharing between phones** approved over local Wi-Fi (CLAUDE.md "Sharing between phones"): files BASTION to
+  BASTION through Android's share sheet; the library to any browser through libkiwix's own server on a local-only
+  hotspot, `share_ok` default off. Never internet.
+- **Field radio pod (eventual, not now; not the base station):** the owner is open to a custom LoRa radio in a 3D-printed
+  case, with other radio parts, attached to each phone by **cable or Bluetooth** to add capabilities. Until it is
+  designed and decided: radio and sensor access stays behind small interfaces with emulator test doubles; the
+  Meshtastic rule is unchanged (BASTION never takes over the Meshtastic app's radio; a pod radio would be a separate
+  radio). Cable first is the default proposal (no pairing, no Bluetooth permission); Bluetooth needs its own documented
+  decision. Open decision 10 below.
+- **Reticulum** is under evaluation (`reticulum-eval-1`), including as the pod's radio protocol (RNode firmware).
+
+10. **Field radio pod** (owner 2026-11-30, eventual): which radios and sensors (LoRa with RNode or Meshtastic firmware,
+    better GNSS, receive-only SDR for NOAA Weather Radio alerts, environment or radiation sensors, battery), cable or
+    Bluetooth, case, cost and licensing (915 MHz ISM is licence-free within power limits; GMRS and ham transmit need
+    licences). Study first (`field-pod-study-1`), after the phone MVP work in progress.

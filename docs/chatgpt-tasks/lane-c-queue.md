@@ -358,3 +358,19 @@ Answer with evidence, not opinion:
 4. **Recommendation** in three lines: adopt as a companion app / base-station only / not now, with the reasons.
 Allowed downloads: `rns`, `lxmf` (pinned, SHA-256 recorded) and the source of the apps for reading their licences. No
 app code changes, no Bluetooth, nothing on the emulator.
+
+## `reticulum-eval-1` addition and `field-pod-study-1` (owner 11-30)
+
+The owner is open to an eventual **field radio pod**: a custom LoRa radio plus other radio parts in a 3D-printed case,
+attached to each phone by cable or Bluetooth (field units, not the base station; `docs/build-sheet.md` open decision 10).
+In `reticulum-eval-1`, also answer: how would a phone-attached RNode (USB cable or Bluetooth) work with Columba or
+Sideband, and could BASTION hand text to that app the way it does to Meshtastic?
+
+**`field-pod-study-1`** (after `reticulum-eval-1`; PC research only, no purchases): for a phone-attached pod, compare
+candidate parts with price, power, size and licence: LoRa boards (including modular RAK WisBlock, Heltec, LilyGo; RNode or
+Meshtastic firmware), multi-band GNSS, a receive-only SDR or receiver chip for NOAA Weather Radio SAME alerts, environment
+and radiation sensors, battery. Cable (USB-C OTG serial: power, Android USB host, no Bluetooth permission) against
+Bluetooth LE (needs its own owner decision; must never take over the Meshtastic app's radio). FCC rules: 915 MHz ISM
+licence-free within power limits; GMRS and ham transmit need licences; receive-only needs none. End with two or three
+pod configurations, what each adds to BASTION, and their cost. The case design reuses `hardware/printed-parts/`
+(OpenSCAD) later.
