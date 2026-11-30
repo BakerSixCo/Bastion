@@ -96,6 +96,8 @@ The smaller checkpoint reached nine frozen attempts before factory work resumed.
 
 The next slice saved three attempts before factory batch 23 became ready. One planted review was structurally valid but discussed a different issue than the keyed A8 edit. A second planted review and the unchanged control returned invalid JSON. Gemma E2B now has 19 saved attempts: nine valid planted reviews, eight unavailable planted reviews, one falsely flagged control and one unavailable control. The attributable count remains one with zero added combined catches. The other 344 fixtures remain pending. I stopped the offline runner for the factory review and verified that no Lane D inference process remained.
 
+The first 25 fixtures by sealed round-two ID now have saved Gemma E2B attempts, covering all 12 planted classes and four unchanged controls. Ten of 21 planted reviews were structurally valid and 11 were unavailable. Two of four control reviews were valid and both carried false flags. Two were unavailable. On the new valid planted review, `card-r2-12c1e4d2b0c3a5d5034a2321`, the model referred to Q1 without identifying the unrelated replacement. Its new valid control repeated W1 and W2 as alleged omissions. Both emitted sentences matched the displayed warnings exactly. The raw total remains one attributable catch, zero added combined catches, and two observed control false flags. The 338 remaining fixtures and full comparison are pending.
+
 ## Verification
 
 - Compiled the Python pipeline modules and invoked all five changed or dependent CLIs with isolated Python and `--help`.
