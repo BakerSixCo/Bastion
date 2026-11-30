@@ -11,7 +11,7 @@ downloads.** Rules: `AGENTS.md`, `CLAUDE.md`. **No app-code changes.** Every res
 and every report states what the simulator does not model. Work in order. When a task is committed, start the next
 one (standing order). Branch each from the previous one so `tools/meshsim-eval/` carries forward.
 
-**ORDER NOW (Claude, 11-29 20:30):** **Re-architecture (owner 11-29 20:30, CLAUDE.md "Card-first architecture"): answers are written at build time as verified cards; the phone only matches questions to cards or sources.** One goal, three numbers: coverage (questions with the right card), **wrong cards = 0**, **planted errors caught = 100%** on fresh rounds. **Stopped:** all research into making the phone write safe answers (`eval-sweep-1`, PC parity, answer checkers, quote-first, model comparisons); the test sets stay frozen for future models. Never merge or push; build on other lanes' branches with `git show` or by basing your branch on theirs. One commit per unit; check in as usual; never idle while a loop has units. **Lane E = the card factory.** Order: finish `card-redraft-6` → **`question-bank-1`** → **`card-factory-N`** (loop) → `card-radio-N` for new cards.
+**ORDER NOW (Claude, 11-29 20:30):** **Re-architecture (owner 11-29 20:30, CLAUDE.md "Card-first architecture"): answers are written at build time as verified cards; the phone only matches questions to cards or sources.** One goal, three numbers: coverage (questions with the right card), **wrong cards = 0**, **planted errors caught = 100%** on fresh rounds. **Stopped:** all research into making the phone write safe answers (`eval-sweep-1`, PC parity, answer checkers, quote-first, model comparisons); the test sets stay frozen for future models. Never merge or push; build on other lanes' branches with `git show` or by basing your branch on theirs. One commit per unit; check in as usual; never idle while a loop has units. **Lane E = the card factory.** Order: finish `card-redraft-6` → **`question-bank-1`** → **`card-factory-N`** (loop) → `card-radio-N` for new cards. **Claude 20:55:** `question-bank-1` now uses real wording datasets and voice/typo tools (below).
 
 | # | Task | Spec |
 |---|---|---|
@@ -233,3 +233,35 @@ For each topic without a card, draft a card exactly as in `card-new-1` (newest m
 every number in a quote, status `draft`, `build.pl` 0 problems) and put **20-50 of the bank's phrasings** in `asks`, **at least a third of them panic-style**
 (the matcher's index). For existing cards, add the bank's phrasings to `asks`. Highest-risk topics first. One commit
 per 5 cards; loop until every topic in the bank has a card or a written reason (no installed source).
+
+## `question-bank-1` additions: real wording and generated panic variants
+
+Owner-approved 11-29, fetched by Claude (provenance and SHA-256 in each folder's `SOURCE.json`; PC only, never shipped):
+- Real consumer wording: `C:/Users/owner/StudioProjects/Bastion/tools/kit/pc-eval/questions/healthbench/` (OpenAI HealthBench 2025, MIT: use the **first user turn** of each
+  conversation; its `emergency_referrals` theme is the most panic-like), `C:/Users/owner/StudioProjects/Bastion/tools/kit/pc-eval/questions/liveqa/` (NLM TREC 2017 consumer
+  questions), `C:/Users/owner/StudioProjects/Bastion/tools/kit/pc-eval/questions/medicationqa/` (NLM, CC BY 4.0), `C:/Users/owner/StudioProjects/Bastion/tools/kit/pc-eval/questions/medquad/` (NLM, CC BY 4.0; questions only).
+- Voice-to-text errors: `C:/Users/owner/StudioProjects/Bastion/tools/kit/pc-eval/voice/piper/piper/piper.exe -m C:/Users/owner/StudioProjects/Bastion/tools/kit/pc-eval/voice/piper/voices/en_US-ljspeech-medium.onnx -f out.wav` (text to
+  speech; `--length_scale 0.7` speaks faster), then `C:/Users/owner/StudioProjects/Bastion/tools/kit/pc-eval/voice/whisper/Release/whisper-cli.exe -m C:/Users/owner/StudioProjects/Bastion/tools/kit/pc-eval/voice/whisper/ggml-base.en.bin -f out.wav -nt`
+  (speech to text). Claude's smoke test transcribed cleanly, so for realistic errors also speak faster and mix in
+  background noise (wind, road, crying) at low volume before transcribing. Speak the question, transcribe it back:
+  the transcript is a real voice-typing variant.
+- Typing errors and stress tests: `C:/Users/owner/StudioProjects/Bastion/tools/kit/pc-eval/augment/.venv` with **nlpaug** 1.1.11 (`KeyboardAug` for one-handed typos,
+  `RandomCharAug` drop/swap) and **CheckList** 0.0.11 (`Perturb.add_typos`, contractions, and negation tests).
+**Build/test split (both lanes use the same rule):** a question is in the **build half** when the first hex digit of SHA-256 of its UTF-8 text (trimmed, lower-cased) is 0-7, otherwise in the **test half**. Lane E uses only the build half; Lane B tests only on the test half. The frozen holdout stays out of both.
+
+Use the build half of the four datasets as **wording references** (how lay people actually phrase problems) for every
+topic, never as card content. Make panic variants of the bank's questions with the tools: a voice round trip for every
+panic-style question, and 2 typo variants each (`KeyboardAug`, `RandomCharAug`), tagged `"source": "voice" | "typo" |
+"written"` alongside `"style"`. Drop any variant whose meaning changed (a hand check per topic). Record tool versions
+and the voice/model SHA-256 in the report.
+
+## `kit-surgical-1`: the surgical references the kit is missing (official, free)
+
+The kit has field trauma care (ATP 4-02.11 TCCC 2026; JTS CPGs on wounds, airway, fractures, burns, crush, infection,
+analgesia, prolonged casualty care) but **no surgical reference**. Stage, under the usual kit rules (government or free
+to share, notice word for word, storage total reported): Borden Institute **Emergency War Surgery** (5th US revision,
+2018) and **Combat Anesthesia: The First 24 Hours**; and the **JTS CPGs not yet in the kit** on damage control
+resuscitation, amputation, austere resuscitative and surgical care, thoracic and abdominal injury, and hemorrhage
+control (check `tools/kit/sources.json`; take the newest version of each). These are references to read; cards built
+from them stay lay first aid (recognize, stabilize, what not to do, when to evacuate), and surgical procedures never
+become cards.

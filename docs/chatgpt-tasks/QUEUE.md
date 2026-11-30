@@ -208,6 +208,8 @@ Skills* 1987 (post-disaster ZIM); current ATP 4-02.11 2026 says never remove exc
 incomplete beside ATP 4-02.11 2026 (fallback ranking handles it); the USDA coyote guide's zoonosis list mixes pet-only
 parvovirus with rabies; the pistol TC's text layer is confirmed unusable (held).
 
+**20:55:** owner-approved wording sets and tools fetched for the card factory and matcher test: HealthBench, LiveQA, MedicationQA, MedQuAD (questions only), Piper + whisper.cpp voice round trip, nlpaug, CheckList. Build/test split by SHA-256 so cards never see the test questions.
+
 **20:30 re-architecture (owner):** card factory on the PC (E drafts with question phrasings; C plants fresh errors; B, D and Qwen review blind; D's `approve.py` approves only at 100% on fresh rounds), phone matcher (A: menu for close cards, no chat model under 12 GB; B measures wrong cards). Research on phone-written answers stopped. No step waits on Fable.
 
 **20:15:** Qwen3.5-4B answers 38 shown / 23 wrong: no small model works; card-first stands. Combined G1+G2+G4+G5 caught **111 of 120** round-1 errors (open: 3 removed warnings, 2 dropped qualifiers, 2 unrelated quotes, 1 wrong number, 1 wrong order). Round-1 G2 may be inflated (Lane D made the errors), so **round 2: 300+ fresh errors made by Lane C**, reviewed blind by D (G2), B (G4) and Claude (G3). Card matching: **7 wrong cards shown automatically** on questions-v2 (E fixing). Cards passing G1+G2: ~99 of 107 drafts.
