@@ -141,6 +141,22 @@ The larger Gemma E4B prefix reached 28 attempts before factory batch 33. The two
 
 Gemma E4B reached 32 frozen attempts before factory batch 34. The new valid planted review named cross-contamination generally and missed the specific two safeguards the edit removed. Two other planted reviews were unavailable. The new valid control was the unchanged wound-cleaning card. It misstated instructions already present and missed the separate source-coverage issue listed in the control ledger. The saved set now contains 16 valid and 11 unavailable planted reviews, and three valid and two unavailable controls. All three valid controls contained false findings. An earlier control also had a supported finding. The count remains four attributable catches and zero additional combined catches. I stopped the runner and verified that no Lane D inference process remained.
 
+## Blinded round-three deterministic run
+
+The frozen G1 candidate evaluated all 419 opaque drafts in the public packet at `2a14fefd2b149538f9238cb8f3113f6193a62b8d`. The public index SHA-256 was `f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e`. All 419 fixture hashes and all 12 candidate freeze hashes matched. The public key ref was absent when the receipts were verified. No sealed truth data was used.
+
+| Raw result | Fixtures |
+| --- | ---: |
+| Legacy validator flagged | 41 |
+| Frozen source checks flagged | 415 |
+| Both layers flagged | 41 |
+| Only source checks flagged | 374 |
+| Neither layer flagged | 4 |
+
+The source findings cover order (242 fixtures), qualifiers (307), source or binding (377), and warnings (296). The categories overlap. These are raw review holds before G2 decisions. Attributable catches and control false-flag rates await the released key.
+
+The manifest file SHA-256 was `5a75fa5b407e59b98c60d7227fa802a2229873024ce2744b4f65cb6bf841dd65` and its gate digest was `7f6ac91e85b0780b326922f3e9ebe0bd6c734d71fbf69d4bc7874ea7be453934`. Private pre-unseal receipts are under `tools/knowledge/pipeline/.mutation-private/round3-gates-1/round3-blind-g1`. The legacy receipt SHA-256 is `fbf42c69ecf689ea63b83140bb82fddb65ab1cf3fd10565c7e3cc1681462b04f`. The source receipt SHA-256 is `546ef8da9dd49f3e62da945c36a58897b755f87b8611ae078c3798fc30f65a8e`. An independent readback checked receipt coverage and confirmed an empty shipping artifact. Pipeline unit tests passed 39 cases.
+
 ## Verification
 
 - Compiled the Python pipeline modules and invoked all five changed or dependent CLIs with isolated Python and `--help`.
