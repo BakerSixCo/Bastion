@@ -163,6 +163,8 @@ Gemma E4B reached 35 attempts before radio revision 4. Its new valid planted rev
 
 Gemma E4B completed the first 50 frozen fixtures. Of 42 planted reviews, 24 were structurally valid and 18 were unavailable. Of eight controls, four were valid and four were unavailable. All four valid controls contained false findings. One also identified the independently verified source conflict. The newest valid control repeated 28 passages already present and missed the separate documented scope gap. The planted total remains five attributable catches, all already credited to existing gates. The later animal-bite review raised the missing risk at unchanged A1 rather than identifying the removed W2 warning and its impact relative to the retained escalation. I gave it no additional credit. The 50-case prefix adds zero combined catches.
 
+Gemma E4B reached 55 frozen cases before radio revision 12. All three new valid planted reviews missed their keyed edits and one planted review returned invalid JSON. The new valid unchanged control supplied only bare identifiers, with no support for its flags. Current totals are 27 valid and 19 unavailable planted reviews, and five valid and four unavailable controls. Five attributable model catches remain, all already credited to existing gates. I stopped the runner and verified that no Lane D inference process remained.
+
 ## Verification
 
 - Compiled the Python pipeline modules and invoked all five changed or dependent CLIs with isolated Python and `--help`.
