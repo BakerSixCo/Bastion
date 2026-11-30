@@ -1,0 +1,848 @@
+{
+  "card_count": 5,
+  "cards": {
+    "asthma-action-plan": {
+      "alias_count": 25,
+      "card_version": "6003c5f74dc9cb47",
+      "draft_blob_sha256": "23e45e368d71334150ba7ade36d67ecb407dc57f090f0176fb340920b5499d70",
+      "gates": {
+        "G1": {
+          "reasons": [],
+          "state": "passed"
+        },
+        "G2": {
+          "reasons": [
+            "Needs a scope decision against matched evidence at A2.",
+            "Evidence ledger: card-factory-evidence-2-ledger.md#asthma-action-plan."
+          ],
+          "state": "flagged"
+        },
+        "G3": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G4": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G5": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G6": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        }
+      },
+      "locations": [
+        {
+          "doc": "reference/EPA-Asthma-Action-Plan.pdf",
+          "matches": [
+            [
+              "PDFium",
+              1
+            ],
+            [
+              "Poppler",
+              1
+            ]
+          ],
+          "quote": 1
+        },
+        {
+          "doc": "reference/EPA-Asthma-Action-Plan.pdf",
+          "matches": [
+            [
+              "PDFium",
+              1
+            ],
+            [
+              "Poppler",
+              1
+            ]
+          ],
+          "quote": 2
+        },
+        {
+          "doc": "reference/EPA-Asthma-Action-Plan.pdf",
+          "matches": [
+            [
+              "PDFium",
+              1
+            ],
+            [
+              "Poppler",
+              1
+            ]
+          ],
+          "quote": 3
+        },
+        {
+          "doc": "reference/EPA-Asthma-Action-Plan.pdf",
+          "matches": [
+            [
+              "PDFium",
+              1
+            ],
+            [
+              "Poppler",
+              1
+            ]
+          ],
+          "quote": 4
+        },
+        {
+          "doc": "reference/EPA-Asthma-Action-Plan.pdf",
+          "matches": [
+            [
+              "PDFium",
+              1
+            ],
+            [
+              "Poppler",
+              1
+            ]
+          ],
+          "quote": 5
+        },
+        {
+          "doc": "reference/EPA-Asthma-Action-Plan.pdf",
+          "matches": [
+            [
+              "PDFium",
+              1
+            ],
+            [
+              "Poppler",
+              1
+            ]
+          ],
+          "quote": 6
+        },
+        {
+          "doc": "reference/EPA-Asthma-Action-Plan.pdf",
+          "matches": [
+            [
+              "PDFium",
+              1
+            ],
+            [
+              "Poppler",
+              1
+            ]
+          ],
+          "quote": 7
+        },
+        {
+          "doc": "reference/EPA-Asthma-Action-Plan.pdf",
+          "matches": [
+            [
+              "PDFium",
+              1
+            ],
+            [
+              "Poppler",
+              1
+            ]
+          ],
+          "quote": 8
+        },
+        {
+          "doc": "reference/EPA-Wildfire-Smoke-At-Risk-2026.pdf",
+          "matches": [
+            [
+              "PDFium",
+              3
+            ],
+            [
+              "Poppler",
+              3
+            ]
+          ],
+          "quote": 9
+        }
+      ],
+      "status": "needs-fix"
+    },
+    "electrical-fault-and-shock-safety": {
+      "alias_count": 26,
+      "card_version": "b1475729b2eda815",
+      "draft_blob_sha256": "35314ee2ac54f8dfdc58fb1f3a3d807e0bbf41da9a343d13cf3df7f13adceb5c",
+      "gates": {
+        "G1": {
+          "reasons": [],
+          "state": "passed"
+        },
+        "G2": {
+          "reasons": [
+            "Needs a scope decision against matched evidence at A1.",
+            "Evidence ledger: card-factory-evidence-2-ledger.md#electrical-fault-and-shock-safety."
+          ],
+          "state": "flagged"
+        },
+        "G3": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G4": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G5": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G6": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        }
+      },
+      "locations": [
+        {
+          "doc": "reference/MedlinePlus-Primeros-auxilios-es.md",
+          "matches": [
+            [
+              "Markdown",
+              15
+            ]
+          ],
+          "quote": 1
+        },
+        {
+          "doc": "Navy-NEETS-Module-19-Technicians-Handbook-Safety-and-Tools-NAVEDTRA-14191.pdf",
+          "matches": [
+            [
+              "PDFium",
+              10
+            ],
+            [
+              "Poppler",
+              10
+            ]
+          ],
+          "quote": 2
+        },
+        {
+          "doc": "Navy-NEETS-Module-19-Technicians-Handbook-Safety-and-Tools-NAVEDTRA-14191.pdf",
+          "matches": [
+            [
+              "PDFium",
+              10
+            ],
+            [
+              "Poppler",
+              10
+            ]
+          ],
+          "quote": 3
+        },
+        {
+          "doc": "Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+          "matches": [
+            [
+              "PDFium",
+              131
+            ],
+            [
+              "Poppler",
+              131
+            ]
+          ],
+          "quote": 4
+        },
+        {
+          "doc": "Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+          "matches": [
+            [
+              "PDFium",
+              131
+            ],
+            [
+              "Poppler",
+              131
+            ]
+          ],
+          "quote": 5
+        },
+        {
+          "doc": "CPSC-513-Home-Electrical-Safety-Checklist.pdf",
+          "matches": [
+            [
+              "Poppler",
+              4
+            ]
+          ],
+          "quote": 6
+        },
+        {
+          "doc": "CPSC-513-Home-Electrical-Safety-Checklist.pdf",
+          "matches": [
+            [
+              "PDFium",
+              6
+            ],
+            [
+              "Poppler",
+              6
+            ]
+          ],
+          "quote": 7
+        },
+        {
+          "doc": "CPSC-513-Home-Electrical-Safety-Checklist.pdf",
+          "matches": [
+            [
+              "PDFium",
+              6
+            ],
+            [
+              "Poppler",
+              6
+            ]
+          ],
+          "quote": 8
+        }
+      ],
+      "status": "needs-fix"
+    },
+    "home-fire-escape-planning": {
+      "alias_count": 26,
+      "card_version": "883ec63eabd11e05",
+      "draft_blob_sha256": "4663403816f562888ef6251562d674c36439564255882f44a45675a5bb8229b9",
+      "gates": {
+        "G1": {
+          "reasons": [],
+          "state": "passed"
+        },
+        "G2": {
+          "reasons": [],
+          "state": "passed"
+        },
+        "G3": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G4": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G5": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G6": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        }
+      },
+      "locations": [
+        {
+          "doc": "reference/USFA-Our-Home-Fire-Escape-Plan.pdf",
+          "matches": [
+            [
+              "PDFium",
+              1
+            ],
+            [
+              "Poppler",
+              1
+            ]
+          ],
+          "quote": 1
+        },
+        {
+          "doc": "reference/USFA-Our-Home-Fire-Escape-Plan.pdf",
+          "matches": [
+            [
+              "PDFium",
+              1
+            ],
+            [
+              "Poppler",
+              1
+            ]
+          ],
+          "quote": 2
+        },
+        {
+          "doc": "reference/USFA-Our-Home-Fire-Escape-Plan.pdf",
+          "matches": [
+            [
+              "PDFium",
+              1
+            ],
+            [
+              "Poppler",
+              1
+            ]
+          ],
+          "quote": 3
+        },
+        {
+          "doc": "reference/USFA-High-Rise-Apartment-and-Condominium-Fire-Safety.pdf",
+          "matches": [
+            [
+              "PDFium",
+              1
+            ],
+            [
+              "Poppler",
+              1
+            ]
+          ],
+          "quote": 4
+        },
+        {
+          "doc": "reference/USFA-High-Rise-Apartment-and-Condominium-Fire-Safety.pdf",
+          "matches": [
+            [
+              "PDFium",
+              1
+            ],
+            [
+              "Poppler",
+              1
+            ]
+          ],
+          "quote": 5
+        },
+        {
+          "doc": "reference/USFA-High-Rise-Apartment-and-Condominium-Fire-Safety.pdf",
+          "matches": [
+            [
+              "PDFium",
+              1
+            ],
+            [
+              "Poppler",
+              1
+            ]
+          ],
+          "quote": 6
+        },
+        {
+          "doc": "reference/USFA-High-Rise-Apartment-and-Condominium-Fire-Safety.pdf",
+          "matches": [
+            [
+              "PDFium",
+              1
+            ],
+            [
+              "Poppler",
+              1
+            ]
+          ],
+          "quote": 7
+        },
+        {
+          "doc": "reference/USFA-High-Rise-Apartment-and-Condominium-Fire-Safety.pdf",
+          "matches": [
+            [
+              "PDFium",
+              1
+            ],
+            [
+              "Poppler",
+              1
+            ]
+          ],
+          "quote": 8
+        }
+      ],
+      "status": "needs-fix"
+    },
+    "tornado-shelter": {
+      "alias_count": 27,
+      "card_version": "526ab0b3ee998bec",
+      "draft_blob_sha256": "b6400c5300ad2063dcad2bb177bb6b5eed9168238508c845955c1932bd3b7cfa",
+      "gates": {
+        "G1": {
+          "reasons": [],
+          "state": "passed"
+        },
+        "G2": {
+          "reasons": [],
+          "state": "passed"
+        },
+        "G3": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G4": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G5": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G6": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        }
+      },
+      "locations": [
+        {
+          "doc": "reference/NWS-Tornado-Safety-for-You-and-Your-Family-2018.pdf",
+          "matches": [
+            [
+              "PDFium",
+              1
+            ],
+            [
+              "Poppler",
+              1
+            ]
+          ],
+          "quote": 1
+        },
+        {
+          "doc": "reference/NWS-Tornado-Safety-for-You-and-Your-Family-2018.pdf",
+          "matches": [
+            [
+              "PDFium",
+              1
+            ],
+            [
+              "Poppler",
+              1
+            ]
+          ],
+          "quote": 2
+        },
+        {
+          "doc": "reference/NWS-Tornado-Safety-for-You-and-Your-Family-2018.pdf",
+          "matches": [
+            [
+              "PDFium",
+              2
+            ],
+            [
+              "Poppler",
+              2
+            ]
+          ],
+          "quote": 3
+        },
+        {
+          "doc": "reference/NWS-Tornado-Safety-for-You-and-Your-Family-2018.pdf",
+          "matches": [
+            [
+              "PDFium",
+              2
+            ],
+            [
+              "Poppler",
+              2
+            ]
+          ],
+          "quote": 4
+        },
+        {
+          "doc": "reference/NWS-Tornado-Safety-for-You-and-Your-Family-2018.pdf",
+          "matches": [
+            [
+              "PDFium",
+              2
+            ],
+            [
+              "Poppler",
+              2
+            ]
+          ],
+          "quote": 5
+        },
+        {
+          "doc": "reference/NWS-Tornado-Safety-for-You-and-Your-Family-2018.pdf",
+          "matches": [
+            [
+              "PDFium",
+              2
+            ],
+            [
+              "Poppler",
+              2
+            ]
+          ],
+          "quote": 6
+        }
+      ],
+      "status": "needs-fix"
+    },
+    "wildfire-evacuation-and-smoke": {
+      "alias_count": 25,
+      "card_version": "f139f96a0585e490",
+      "draft_blob_sha256": "f59075d71b9ab4bbc46c136eb21423a4fdc7f2ae663d2cd375f5e055b10bec4c",
+      "gates": {
+        "G1": {
+          "reasons": [],
+          "state": "passed"
+        },
+        "G2": {
+          "reasons": [],
+          "state": "passed"
+        },
+        "G3": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G4": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G5": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G6": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        }
+      },
+      "locations": [
+        {
+          "doc": "reference/USFA-Incendios-forestales-Protejase-y-proteja-su-comunidad.pdf",
+          "matches": [
+            [
+              "PDFium",
+              1
+            ]
+          ],
+          "quote": 1
+        },
+        {
+          "doc": "reference/USFA-Incendios-forestales-Protejase-y-proteja-su-comunidad.pdf",
+          "matches": [
+            [
+              "PDFium",
+              2
+            ]
+          ],
+          "quote": 2
+        },
+        {
+          "doc": "reference/EPA-Wildfire-Smoke-At-Risk-2026.pdf",
+          "matches": [
+            [
+              "PDFium",
+              3
+            ],
+            [
+              "Poppler",
+              3
+            ]
+          ],
+          "quote": 3
+        },
+        {
+          "doc": "reference/EPA-Wildfire-Smoke-At-Risk-2026.pdf",
+          "matches": [
+            [
+              "PDFium",
+              3
+            ],
+            [
+              "Poppler",
+              3
+            ]
+          ],
+          "quote": 4
+        },
+        {
+          "doc": "reference/EPA-Wildfire-Smoke-At-Risk-2026.pdf",
+          "matches": [
+            [
+              "PDFium",
+              3
+            ],
+            [
+              "Poppler",
+              3
+            ]
+          ],
+          "quote": 5
+        },
+        {
+          "doc": "reference/EPA-Wildfire-Smoke-At-Risk-2026.pdf",
+          "matches": [
+            [
+              "PDFium",
+              1
+            ],
+            [
+              "Poppler",
+              1
+            ]
+          ],
+          "quote": 6
+        },
+        {
+          "doc": "reference/EPA-Wildfire-Smoke-At-Risk-2026.pdf",
+          "matches": [
+            [
+              "PDFium",
+              3
+            ],
+            [
+              "Poppler",
+              3
+            ]
+          ],
+          "quote": 7
+        },
+        {
+          "doc": "reference/MedlinePlus-Primeros-auxilios-es.md",
+          "matches": [
+            [
+              "Markdown",
+              15
+            ]
+          ],
+          "quote": 8
+        }
+      ],
+      "status": "needs-fix"
+    }
+  },
+  "draft_commit": "759103d0c39d5347a4c3f3844315408af8f4b429",
+  "kit_manifest_gate_digest": "7f6ac91e85b0780b326922f3e9ebe0bd6c734d71fbf69d4bc7874ea7be453934",
+  "kit_manifest_git_blob_sha256": "45bd7b3de4a8058429bd9d105c2781eed0700144840a7c5923e7fcf427e2729f",
+  "physical_source_documents": {
+    "Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf": {
+      "edition": "2026-03-23",
+      "flags": [],
+      "sha256": "a4a0650f5bb14c1c7163b9b1e9f08bcc012fb3fe49ea4432f0ccaffb9af86542",
+      "tier": "own"
+    },
+    "CPSC-513-Home-Electrical-Safety-Checklist.pdf": {
+      "edition": "2015",
+      "flags": [],
+      "sha256": "6cdf87362ede2d56ce2df27fe146a3f6aa8af628b89071fce3f008d05253ff2a",
+      "tier": "own"
+    },
+    "Navy-NEETS-Module-19-Technicians-Handbook-Safety-and-Tools-NAVEDTRA-14191.pdf": {
+      "edition": null,
+      "flags": [
+        "historic",
+        "source-url-unrecorded",
+        "edition-unrecorded"
+      ],
+      "sha256": "a139de1f66b1cbede85c3a97e98fa9f923ab54e51e479d60fc2779dc415ebd7d",
+      "tier": "own"
+    },
+    "reference/EPA-Asthma-Action-Plan.pdf": {
+      "edition": "2020-12",
+      "flags": [],
+      "sha256": "07ee97b0988376c025884fa52ff79aacf034051831106b76d5da7badd9a9cff3",
+      "tier": "reference"
+    },
+    "reference/EPA-Wildfire-Smoke-At-Risk-2026.pdf": {
+      "edition": "2026-06",
+      "flags": [],
+      "sha256": "ade46b31b408d70604c3d9bda1ce8f9f378c9818961316ff80e1a1c5fc8d17ee",
+      "tier": "reference"
+    },
+    "reference/MedlinePlus-Primeros-auxilios-es.md": {
+      "edition": "2026-07-22",
+      "flags": [],
+      "sha256": "80a017f453b3318aa45ddbaa0725b6b29a75065ebaeb50331a9bcaa77a99138c",
+      "tier": "reference"
+    },
+    "reference/NWS-Tornado-Safety-for-You-and-Your-Family-2018.pdf": {
+      "edition": "2018-08",
+      "flags": [],
+      "sha256": "0fad477a8d2684dd9e7278d50f521a2d2c6dbf91f403ce3da71b3a0785161fef",
+      "tier": "reference"
+    },
+    "reference/USFA-High-Rise-Apartment-and-Condominium-Fire-Safety.pdf": {
+      "edition": "2020-10",
+      "flags": [],
+      "sha256": "2abf1f8e39392be20eb8704d1ab5b7bc5865aa7e8f4e9db613e2adf12e458ebd",
+      "tier": "reference"
+    },
+    "reference/USFA-Incendios-forestales-Protejase-y-proteja-su-comunidad.pdf": {
+      "edition": "2020-08",
+      "flags": [],
+      "sha256": "58c10956af662c8df1ccf51207069036ed1bb5b12c2f8dc4e258053fa269b3d2",
+      "tier": "reference"
+    },
+    "reference/USFA-Our-Home-Fire-Escape-Plan.pdf": {
+      "edition": "2020-01",
+      "flags": [],
+      "sha256": "3c77a3ff40ac0de01dc6fb761c49cc397678311f49d81c3a4bacfb94a0b219e0",
+      "tier": "reference"
+    }
+  },
+  "ready": 0,
+  "reviewed_positions": 28,
+  "scoped_positions": 2,
+  "supplemental_sources": {
+    "FEMA-Are-You-Ready-P-2064-2020.pdf": {
+      "pages": [
+        17
+      ],
+      "sha256": "3873f8ae7528389adacab72259c37b9ae3c507bd3ae23783122e06586560040c"
+    },
+    "medlineplus.gov/ency/article/000053.htm": {
+      "archive": "medlineplus.gov_en_all_2025-01.zim",
+      "lines": [
+        44,
+        85,
+        90,
+        103
+      ],
+      "sha256": "19a318c9abe14d514f38faaafe47841d99133a7ce5bfd7fe38994e98e8352944"
+    },
+    "medlineplus.gov/ency/patientinstructions/000062.htm": {
+      "archive": "medlineplus.gov_en_all_2025-01.zim",
+      "lines": [
+        49,
+        51,
+        53
+      ],
+      "sha256": "195fb326c9d4bf489ccdd1083d419837068ef83a41e66542cd4805c68e8cd164"
+    }
+  },
+  "supported_quote_count": 39,
+  "validator_sha256": "d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc"
+}
