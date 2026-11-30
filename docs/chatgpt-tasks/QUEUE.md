@@ -208,6 +208,8 @@ Skills* 1987 (post-disaster ZIM); current ATP 4-02.11 2026 says never remove exc
 incomplete beside ATP 4-02.11 2026 (fallback ranking handles it); the USDA coyote guide's zoonosis list mixes pet-only
 parvovirus with rabies; the pistol TC's text layer is confirmed unusable (held).
 
+**21:15:** more owner-approved tools: MedlinePlus and RxNorm vocabularies (lay and brand names), CDC Clear Communication Index and PEMAT (new gate **G6, readability**), Docling + RapidOCR (cleaner kit text, OCR for scans; C evaluates kit text sidecars), SymSpell typo correction and synonym expansion (B measures, wrong cards must stay 0), FFmpeg noise for voice variants. Consumer Health Vocabulary skipped: its site is down and the UMLS copy needs a licence.
+
 **20:55:** owner-approved wording sets and tools fetched for the card factory and matcher test: HealthBench, LiveQA, MedicationQA, MedQuAD (questions only), Piper + whisper.cpp voice round trip, nlpaug (CheckList does not build on Python 3.12; its test kinds are written by hand). Build/test split by SHA-256 so cards never see the test questions.
 
 **20:30 re-architecture (owner):** card factory on the PC (E drafts with question phrasings; C plants fresh errors; B, D and Qwen review blind; D's `approve.py` approves only at 100% on fresh rounds), phone matcher (A: menu for close cards, no chat model under 12 GB; B measures wrong cards). Research on phone-written answers stopped. No step waits on Fable.

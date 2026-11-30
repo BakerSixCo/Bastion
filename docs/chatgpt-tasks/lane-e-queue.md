@@ -11,7 +11,7 @@ downloads.** Rules: `AGENTS.md`, `CLAUDE.md`. **No app-code changes.** Every res
 and every report states what the simulator does not model. Work in order. When a task is committed, start the next
 one (standing order). Branch each from the previous one so `tools/meshsim-eval/` carries forward.
 
-**ORDER NOW (Claude, 11-29 20:30):** **Re-architecture (owner 11-29 20:30, CLAUDE.md "Card-first architecture"): answers are written at build time as verified cards; the phone only matches questions to cards or sources.** One goal, three numbers: coverage (questions with the right card), **wrong cards = 0**, **planted errors caught = 100%** on fresh rounds. **Stopped:** all research into making the phone write safe answers (`eval-sweep-1`, PC parity, answer checkers, quote-first, model comparisons); the test sets stay frozen for future models. Never merge or push; build on other lanes' branches with `git show` or by basing your branch on theirs. One commit per unit; check in as usual; never idle while a loop has units. **Lane E = the card factory.** Order: finish `card-redraft-6` → **`question-bank-1`** → **`card-factory-N`** (loop) → `card-radio-N` for new cards. **Claude 20:55:** `question-bank-1` now uses real wording datasets and voice/typo tools (below).
+**ORDER NOW (Claude, 11-29 20:30):** **Re-architecture (owner 11-29 20:30, CLAUDE.md "Card-first architecture"): answers are written at build time as verified cards; the phone only matches questions to cards or sources.** One goal, three numbers: coverage (questions with the right card), **wrong cards = 0**, **planted errors caught = 100%** on fresh rounds. **Stopped:** all research into making the phone write safe answers (`eval-sweep-1`, PC parity, answer checkers, quote-first, model comparisons); the test sets stay frozen for future models. Never merge or push; build on other lanes' branches with `git show` or by basing your branch on theirs. One commit per unit; check in as usual; never idle while a loop has units. **Lane E = the card factory.** Order: finish `card-redraft-6` → **`question-bank-1`** → **`card-factory-N`** (loop) → `card-radio-N` for new cards. **Claude 20:55:** `question-bank-1` now uses real wording datasets and voice/typo tools (below). **Claude 21:15:** the question bank and cards now use lay terms and noise (below); also fetch **PEMAT**.
 
 | # | Task | Spec |
 |---|---|---|
@@ -265,3 +265,14 @@ resuscitation, amputation, austere resuscitative and surgical care, thoracic and
 control (check `tools/kit/sources.json`; take the newest version of each). These are references to read; cards built
 from them stay lay first aid (recognize, stabilize, what not to do, when to evacuate), and surgical procedures never
 become cards.
+
+## `question-bank-1` and `card-factory-N` additions: lay names, noise, PEMAT
+
+Fetched by Claude 11-29 (owner: "everything that will make this work better"; provenance in each folder's `SOURCE.txt`, PC only): `C:/Users/ccie5/StudioProjects/Bastion/tools/kit/pc-eval/vocab/medlineplus/` (NLM health topics XML with "also called" names), `C:/Users/ccie5/StudioProjects/Bastion/tools/kit/pc-eval/vocab/rxnorm/` (RxNorm prescribable: brand and generic drug names), `C:/Users/ccie5/StudioProjects/Bastion/tools/kit/pc-eval/vocab/cdc-ccindex/` (CDC Clear Communication Index), `C:/Users/ccie5/StudioProjects/Bastion/tools/kit/pc-eval/ffmpeg/` (FFmpeg), `C:/Users/ccie5/StudioProjects/Bastion/tools/kit/pc-eval/docling/.venv` (IBM Docling + RapidOCR, models in `docling/models`; run with `HF_HUB_OFFLINE=1` and `artifacts_path`), and `symspellpy` + `textstat` in `C:/Users/ccie5/StudioProjects/Bastion/tools/kit/pc-eval/augment/.venv` (set `NLTK_DATA=C:/Users/ccie5/StudioProjects/Bastion/tools/kit/pc-eval/augment/nltk_data` for textstat). Claude smoke-tested each: SymSpell fixed tourniqet/hypothermai/rattlesnak/bleding; textstat graded a plain line 0.7 and a jargon line 19.4; FFmpeg mixed noise; Docling converted a 4-page CDC form offline to clean Markdown with headings.
+
+Use MedlinePlus "also called" names and RxNorm brand names in the bank's questions and cards' `asks` (how people really
+name things). For voice variants, mix noise with FFmpeg before transcribing, for example
+`C:/Users/ccie5/StudioProjects/Bastion/tools/kit/pc-eval/ffmpeg/ffmpeg-master-latest-win64-gpl/bin/ffmpeg.exe -i in.wav -f lavfi -i "anoisesrc=color=pink:amplitude=0.05"
+-filter_complex amix=inputs=2:duration=first out.wav` (pink or brown noise for wind and road; vary the amplitude). Fetch
+the **AHRQ PEMAT** guide (PEMAT-P) as a browser copy (ahrq.gov answers scripted downloads with 403) into
+`C:/Users/ccie5/StudioProjects/Bastion/tools/kit/pc-eval/vocab/pemat/` with `SOURCE.txt` (URL, date, SHA-256) for Lane D's G6.

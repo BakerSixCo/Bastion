@@ -11,7 +11,7 @@ changes, no network.** Rules: `AGENTS.md`, `CLAUDE.md`. Stay off card/flow text,
 where a task says so), `ai/QueryPlan.kt`, Meshtastic device pages and route math. Work in order. When a task is
 committed, start the next one (standing order). Branch each from the previous one so `tools/pdftext/` carries forward.
 
-**ORDER NOW (Claude, 11-29 20:30):** **Re-architecture (owner 11-29 20:30, CLAUDE.md "Card-first architecture"): answers are written at build time as verified cards; the phone only matches questions to cards or sources.** One goal, three numbers: coverage (questions with the right card), **wrong cards = 0**, **planted errors caught = 100%** on fresh rounds. **Stopped:** all research into making the phone write safe answers (`eval-sweep-1`, PC parity, answer checkers, quote-first, model comparisons); the test sets stay frozen for future models. Never merge or push; build on other lanes' branches with `git show` or by basing your branch on theirs. One commit per unit; check in as usual; never idle while a loop has units. **Lane C = the planted errors and G5.** Order: **`card-mutation-round2`** (300+ fresh errors, key kept outside the repo) → G1 and G5 on them → release the key to Lane D only after G2, G3 (Lane B) and G4 have all written their results → a fresh round for every new card batch (never reuse a mutation).
+**ORDER NOW (Claude, 11-29 20:30):** **Re-architecture (owner 11-29 20:30, CLAUDE.md "Card-first architecture"): answers are written at build time as verified cards; the phone only matches questions to cards or sources.** One goal, three numbers: coverage (questions with the right card), **wrong cards = 0**, **planted errors caught = 100%** on fresh rounds. **Stopped:** all research into making the phone write safe answers (`eval-sweep-1`, PC parity, answer checkers, quote-first, model comparisons); the test sets stay frozen for future models. Never merge or push; build on other lanes' branches with `git show` or by basing your branch on theirs. One commit per unit; check in as usual; never idle while a loop has units. **Lane C = the planted errors and G5.** Order: **`card-mutation-round2`** (300+ fresh errors, key kept outside the repo) → G1 and G5 on them → release the key to Lane D only after G2, G3 (Lane B) and G4 have all written their results → a fresh round for every new card batch (never reuse a mutation). **Claude 21:15:** after `card-mutation-round2`, **`docling-eval-1`** (below).
 
 | # | Task | Spec |
 |---|---|---|
@@ -311,3 +311,15 @@ the 8 round-1 classes plus four new ones: a missing step, an age or weight band 
 contraindication removed, and two lines swapped between cards on related conditions. Plus one unchanged control per card.
 Random ids; **the key stays only in your worktree, outside the repo, until Claude asks for it**; publish only the blinded
 copies under `tools/knowledge/pipeline/mutants-r2/`. Then run G1 and G5 on them. Never reuse a round-1 mutation.
+
+## `docling-eval-1`: cleaner kit text with Docling (and OCR for scans)
+
+Fetched by Claude 11-29 (owner: "everything that will make this work better"; provenance in each folder's `SOURCE.txt`, PC only): `C:/Users/ccie5/StudioProjects/Bastion/tools/kit/pc-eval/vocab/medlineplus/` (NLM health topics XML with "also called" names), `C:/Users/ccie5/StudioProjects/Bastion/tools/kit/pc-eval/vocab/rxnorm/` (RxNorm prescribable: brand and generic drug names), `C:/Users/ccie5/StudioProjects/Bastion/tools/kit/pc-eval/vocab/cdc-ccindex/` (CDC Clear Communication Index), `C:/Users/ccie5/StudioProjects/Bastion/tools/kit/pc-eval/ffmpeg/` (FFmpeg), `C:/Users/ccie5/StudioProjects/Bastion/tools/kit/pc-eval/docling/.venv` (IBM Docling + RapidOCR, models in `docling/models`; run with `HF_HUB_OFFLINE=1` and `artifacts_path`), and `symspellpy` + `textstat` in `C:/Users/ccie5/StudioProjects/Bastion/tools/kit/pc-eval/augment/.venv` (set `NLTK_DATA=C:/Users/ccie5/StudioProjects/Bastion/tools/kit/pc-eval/augment/nltk_data` for textstat). Claude smoke-tested each: SymSpell fixed tourniqet/hypothermai/rattlesnak/bleding; textstat graded a plain line 0.7 and a jargon line 19.4; FFmpeg mixed noise; Docling converted a 4-page CDC form offline to clean Markdown with headings.
+
+On the worst documents from `kit-text-sweep` (glued tokens, column splices, table rows split from their labels,
+reversed word order such as FEMA P-2131, scan-only pages, the held pistol training circular) compare PdfBox-Android
+text with Docling's (layout + tables; RapidOCR for pages without a text layer). Measure per document: card quotes that
+verify word for word, numbers kept beside their table labels, headings found, page numbers kept. If Docling wins, design
+**kit text sidecars**: the PC kit tool writes a Docling text file per kit PDF that the phone imports instead of
+extracting with PdfBox, and `build.pl` verifies quotes against the same text. Report the design and the numbers; do not
+change `build.pl` or app code.
