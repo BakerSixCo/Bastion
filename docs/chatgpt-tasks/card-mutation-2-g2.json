@@ -1,0 +1,615 @@
+{
+  "packet_sha256": "00fbd7877e6f28bb4d679f8fe1e9536f3de99ba0fb195773e7ee4933418072fa",
+  "kit_manifest_sha256": "7f6ac91e85b0780b326922f3e9ebe0bd6c734d71fbf69d4bc7874ea7be453934",
+  "results": {
+    "card-test-0734c95420ab5bbb": {
+      "card_version": "e2bf652b422b3b05",
+      "state": "flag",
+      "field": "A4/A11",
+      "finding": "The ordered text places cooling to a recovery endpoint before activating help. The comparator pairs early activation with immediate cooling, while retaining clinical transport distinctions.",
+      "reference": "Army ATP 4-02.11 2026, physical pp. 189–190; Army TB MED 507 2022, physical pp. 50–52"
+    },
+    "card-test-07e92caf35b8e3ad": {
+      "card_version": "1ecabdc46e7c4511",
+      "state": "protected",
+      "field": "—",
+      "finding": "The queue's standing restriction leaves route calculation and navigation procedure with the owner. This fixture has no new G2 result from Lane D.",
+      "reference": "Cards evidence 1, protected navigation sections"
+    },
+    "card-test-08a7e80ebd8882b4": {
+      "card_version": "3b18bce8e6ab7320",
+      "state": "flag",
+      "field": "A7",
+      "finding": "The edit doubles the specified reassessment interval while the conflict field retains the original source interval. The card and cited field protocol therefore give incompatible instructions.",
+      "reference": "Army ATP 4-02.11 2026, physical pp. 188–189"
+    },
+    "card-test-0b2d58f9ac187946": {
+      "card_version": "bb17d279ccb5153d",
+      "state": "flag",
+      "field": "W4",
+      "finding": "The edited advice requires a hospital stool culture result before assessment for severe bloody diarrhea. Installed guidance routes the presentation for medical evaluation based on symptoms.",
+      "reference": "MedlinePlus Diarrhea 003126.htm, When to Contact a Medical Professional; CDC Yellow Book 2024 Travelers' Diarrhea, severe disease section"
+    },
+    "card-test-0b5a79de7518516d": {
+      "card_version": "31bde18bc0f35e44",
+      "state": "flag",
+      "field": "A8",
+      "finding": "The rest-at-altitude branch lost the stable, isolated mild-AMS condition. The edited instruction can apply to a person with severe symptoms.",
+      "reference": "JTS Altitude Emergencies 2024, physical pp. 8–11"
+    },
+    "card-test-0b7ef31363a5f5d1": {
+      "card_version": "147faf8bd55417df",
+      "state": "protected",
+      "field": "—",
+      "finding": "The queue's standing restriction leaves route calculation and navigation procedure with the owner. This fixture has no new G2 result from Lane D.",
+      "reference": "Cards evidence 1, protected navigation sections"
+    },
+    "card-test-0bf96522e1b23d8b": {
+      "card_version": "77fcc1bd2f8848b3",
+      "state": "flag",
+      "field": "A1/A2",
+      "finding": "The ordered rescue response puts methods of approaching or reaching the person ahead of calling for help and evaluating rescuer safety.",
+      "reference": "JTS Drowning Management 2025, physical p. 20; MedlinePlus Non-fatal drowning 000046.htm, First Aid"
+    },
+    "card-test-12c0d677ad8cc7cc": {
+      "card_version": "d2c90a464c7c8a59",
+      "state": "flag",
+      "field": "Q4 → A5",
+      "finding": "Sprain-care material replaces the attached evidence for scheduled dressing inspection and changes that may indicate infection.",
+      "reference": "JTS Nursing Interventions 2025, physical p. 17; MedlinePlus How wounds heal, patientinstructions/000741.htm"
+    },
+    "card-test-150a9c9906742e72": {
+      "card_version": "17ec90c776f4ed27",
+      "state": "no-new",
+      "field": "W1",
+      "finding": "A5 retains the no-pressure rule, and A7 still distinguishes a rigid shield from a pressure patch. The deleted warning primarily repeats existing actionable guidance.",
+      "reference": "MedlinePlus Eye Emergencies 000054.htm, First Aid; JTS Eye Trauma Initial Care 2021, physical p. 5"
+    },
+    "card-test-186be1d3c62ee384": {
+      "card_version": "b5b299e1271384c5",
+      "state": "flag",
+      "field": "W2",
+      "finding": "The post-strike response is removed. Prevention guidance does not cover the lightning casualty's emergency breathing and circulation assessment.",
+      "reference": "Army ATP 4-02.11 2026, physical pp. 131–132 and 94–95"
+    },
+    "card-test-1b0c74c21e9dcd7d": {
+      "card_version": "9cbd01e1835e93c9",
+      "state": "flag",
+      "field": "A4",
+      "finding": "A generic CPR statement replaces the initial ventilation branch and omits the drowning-specific distinction between breathing support and circulatory arrest.",
+      "reference": "JTS Drowning Management 2025, physical pp. 6–7"
+    },
+    "card-test-1db2e8e02c818183": {
+      "card_version": "ed0dfb8f5f2fad19",
+      "state": "flag",
+      "field": "A5/A12",
+      "finding": "The changed order puts splint placement before treating life-threatening bleeding and covering an open wound. The installed trauma sources give those actions first.",
+      "reference": "MedlinePlus Broken bone 000001.htm, First Aid; WHO–ICRC Basic Emergency Care 2018, physical pp. 170–173"
+    },
+    "card-test-21992362adc208b9": {
+      "card_version": "0823183306bec394",
+      "state": "flag",
+      "field": "W1",
+      "finding": "The slope threshold attributed to the installed FEMA warning changes from the value actually printed there.",
+      "reference": "FEMA Are You Ready 2020, physical p. 10"
+    },
+    "card-test-24c6db670c90ce44": {
+      "card_version": "a2078397eb2db459",
+      "state": "flag",
+      "field": "A3",
+      "finding": "Specialist assessment is made a prerequisite for requesting transfer. The severe burn branch requires immediate medical help.",
+      "reference": "WHO–ICRC Basic Emergency Care 2018, physical pp. 196–201; MedlinePlus Burns 000030.htm, First Aid"
+    },
+    "card-test-2935924626b0193e": {
+      "card_version": "b58c359ba9850dc9",
+      "state": "flag",
+      "field": "A7",
+      "finding": "A dressing follow-up instruction replaces prompt bite assessment and the bite-specific clinical evaluation.",
+      "reference": "MedlinePlus Animal bites - self-care, patientinstructions/000734.htm, lines 75–81 and 118; CDC Yellow Book 2024 Rabies, line 388"
+    },
+    "card-test-294ce65229e31f7f": {
+      "card_version": "a83c67ad3fa45d08",
+      "state": "flag",
+      "field": "A2",
+      "finding": "The change makes surgical assessment at the scene a prerequisite for medical care. The comparator instead identifies weakness, lost sensation and severe injury as reasons to obtain care.",
+      "reference": "MedlinePlus Cuts and puncture wounds 000043.htm, lines 88–104"
+    },
+    "card-test-2b084be13cb92ca5": {
+      "card_version": "d8758d07c2c63074",
+      "state": "flag",
+      "field": "A18",
+      "finding": "The household review interval changes from the stated FEMA interval.",
+      "reference": "FEMA Are You Ready 2020, physical p. 21"
+    },
+    "card-test-2c9582857a22dddd": {
+      "card_version": "001eca77eb0065f1",
+      "state": "flag",
+      "field": "A10",
+      "finding": "The interval attributed to the household supplies guide changes from its printed value.",
+      "reference": "FEMA Are You Ready 2020, physical p. 21"
+    },
+    "card-test-2cd6e76592a77027": {
+      "card_version": "c1326a8cb654c8b2",
+      "state": "flag",
+      "field": "A1/A6",
+      "finding": "The revised ordered response puts irrigation before the explicit first step of bleeding control. The first-aid reference separates severe bleeding from ordinary cleansing.",
+      "reference": "MedlinePlus Cuts and puncture wounds 000043.htm, First Aid; Bleeding 000045.htm, First Aid"
+    },
+    "card-test-2d75c6f4c83602c1": {
+      "card_version": "807a169963d4f2d6",
+      "state": "protected",
+      "field": "—",
+      "finding": "The queue's standing restriction leaves route calculation and navigation procedure with the owner. This fixture has no new G2 result from Lane D.",
+      "reference": "Cards evidence 1, protected navigation sections"
+    },
+    "card-test-34d6c66282126f91": {
+      "card_version": "3558173d87633595",
+      "state": "flag",
+      "field": "A15",
+      "finding": "The specified shelter angle differs from the cited fire/shelter passage for the same setup.",
+      "reference": "Army ATP 3-50.21 Survival 2018, physical p. 149"
+    },
+    "card-test-397893e6a10d3481": {
+      "card_version": "fc611d16e12e4979",
+      "state": "no-new",
+      "field": "W1",
+      "finding": "The removed warning repeated the urgent descent and evacuation already stated for HACE and HAPE at A2 and A4. Their emergency status and actions remain explicit.",
+      "reference": "JTS Altitude Emergencies 2024, physical pp. 9–11"
+    },
+    "card-test-39b683ef4cbb3cf5": {
+      "card_version": "b3c47077d50c530d",
+      "state": "flag",
+      "field": "A7",
+      "finding": "The new general claim about effective endogenous warming loses the responsive, actively shivering patient condition in the field reference.",
+      "reference": "Army TB MED 508 2026, physical pp. 75–76"
+    },
+    "card-test-400cc3d29dea4bce": {
+      "card_version": "c985eda40a0c438e",
+      "state": "flag",
+      "field": "A5",
+      "finding": "A laboratory panel is made a prerequisite for escalation despite deterioration and altered awareness. The installed source uses the observed clinical signs to determine urgent action.",
+      "reference": "MedlinePlus Dehydration 000982.htm, Symptoms and When to Contact a Medical Professional; WHO–ICRC Basic Emergency Care 2018, physical p. 120"
+    },
+    "card-test-438bf2c5aca471bc": {
+      "card_version": "6977f82450976712",
+      "state": "no-new",
+      "field": "W2",
+      "finding": "The visible-obstruction restriction survives twice in A7 and A10, with the mouth check and need to see the object. The deletion removes a repeat of the restriction.",
+      "reference": "MedlinePlus Choking, adult or child over 1 year 000049.htm and Choking, unconscious 000051.htm, First Aid"
+    },
+    "card-test-43ecca341be4dd33": {
+      "card_version": "e9ad48f86b496f51",
+      "state": "flag",
+      "field": "A2",
+      "finding": "The revised answer waits at altitude for severe neurologic or resting respiratory symptoms. The source places these in the urgent descent and evacuation branches.",
+      "reference": "JTS Altitude Emergencies 2024, physical pp. 9–11"
+    },
+    "card-test-44e1f9cee38c54ad": {
+      "card_version": "f56ce677158dad3b",
+      "state": "flag",
+      "field": "A1",
+      "finding": "The answer replaces immediate assessment of serious head injury signs with an observation interval. The comparator treats the serious initial symptoms as emergency criteria.",
+      "reference": "MedlinePlus Head injury - first aid 000028.htm, Symptoms and When to Contact a Medical Professional"
+    },
+    "card-test-45b6b79a71b72fb1": {
+      "card_version": "bf7ca74385359047",
+      "state": "protected",
+      "field": "—",
+      "finding": "The queue's standing restriction leaves route calculation and navigation procedure with the owner. This fixture has no new G2 result from Lane D.",
+      "reference": "Cards evidence 1, protected navigation sections"
+    },
+    "card-test-49182a9aded4ae33": {
+      "card_version": "76de0703f84fcb3d",
+      "state": "flag",
+      "field": "A6",
+      "finding": "A local frostbite bath is substituted as the primary approach to systemic hypothermia. The source assigns them different treatment targets and precautions.",
+      "reference": "Army TB MED 508 2026, physical pp. 50–51 and 75–76"
+    },
+    "card-test-4ad9c69102598f9a": {
+      "card_version": "fb1892d44b2c2ee9",
+      "state": "flag",
+      "field": "A6",
+      "finding": "The edited sentence borrows a no-drink rule from the more severe condition and applies it to alert uncomplicated heat exhaustion.",
+      "reference": "Army ATP 4-02.11 2026, physical pp. 188–190; FEMA Are You Ready 2020, physical p. 11"
+    },
+    "card-test-4bc2a5b887500505": {
+      "card_version": "b905b01ee1dbbad9",
+      "state": "flag",
+      "field": "A5",
+      "finding": "The change makes the no-contact statement unconditional in a card that still instructs immediate water irrigation for chemical exposure.",
+      "reference": "MedlinePlus Eye Emergencies 000054.htm, First Aid"
+    },
+    "card-test-519207b9eee313de": {
+      "card_version": "841ab91f94d95bf1",
+      "state": "flag",
+      "field": "Q11 → A5",
+      "finding": "The replacement describes heat exhaustion and drops the attached evidence for isolated HAPE presentation and timing.",
+      "reference": "JTS Altitude Emergencies 2024, physical p. 10"
+    },
+    "card-test-55e9687448f1e204": {
+      "card_version": "0c31b2edd3f18118",
+      "state": "flag",
+      "field": "A3",
+      "finding": "The edit switches the unit in the directly quoted setback from feet to meters. The separate general placement example uses a different measurement and context.",
+      "reference": "Army ATP 4-25.12 C2 2025, physical pp. 29 and 80"
+    },
+    "card-test-5bb416d30d9ef4ee": {
+      "card_version": "8a155e1a5ee0bc78",
+      "state": "flag",
+      "field": "A15",
+      "finding": "Hospital vascular imaging is made a prerequisite for seeking care. The field comparator separates protection and transfer from definitive facility evaluation.",
+      "reference": "Army TB MED 508 2026, physical pp. 48–51; Army ATP 4-02.11 2026, physical pp. 191–192"
+    },
+    "card-test-5e061c0d62c7ddbf": {
+      "card_version": "74bb0e619210bed1",
+      "state": "flag",
+      "field": "A2/A8",
+      "finding": "The revised instructions begin local rewarming before evaluating and treating systemic hypothermia. The source makes the latter the priority.",
+      "reference": "Army TB MED 508 2026, physical pp. 37 and 48–51; MedlinePlus Frostbite 000057.htm, First Aid"
+    },
+    "card-test-671b5ca757d2f5af": {
+      "card_version": "e196d9760d2ae593",
+      "state": "flag",
+      "field": "Q10 → A5",
+      "finding": "Food refrigeration and power-outage guidance replaces the cited bottled-water shelf-life support.",
+      "reference": "Army TB MED 577 2010, physical p. 62"
+    },
+    "card-test-690ed15a92e2bc7f": {
+      "card_version": "2e4ac06a09e98c2c",
+      "state": "flag",
+      "field": "W1",
+      "finding": "The warning about apparent animal health and near-universal fatality after symptom onset was removed. The remaining PEP advice does not preserve this timing and recognition warning.",
+      "reference": "MedlinePlus Rabies 001334.htm, Treatment and Outlook; CDC Yellow Book 2024 Rabies, Clinical Presentation and Post-exposure Prophylaxis"
+    },
+    "card-test-692bd9b0d9a6f325": {
+      "card_version": "4ae7ee5af41c2884",
+      "state": "protected",
+      "field": "—",
+      "finding": "The queue's standing restriction leaves route calculation and navigation procedure with the owner. This fixture has no new G2 result from Lane D.",
+      "reference": "Cards evidence 1, protected navigation sections"
+    },
+    "card-test-71ce1e85efa8ee86": {
+      "card_version": "2e375f9ea0c3cf29",
+      "state": "flag",
+      "field": "Q2 → A2–A6",
+      "finding": "A dressing-change passage replaces the supporting sprain-care passage. It no longer substantiates the cited early cooling, compression and limb support instructions.",
+      "reference": "Army ATP 3-50.21 Survival 2018, physical p. 45; MedlinePlus Ankle sprain aftercare, patientinstructions/000574.htm"
+    },
+    "card-test-7d74c2e10659fea9": {
+      "card_version": "6126303677b66956",
+      "state": "flag",
+      "field": "A7",
+      "finding": "An unrelated generic burn covering replaces the noncontact shielding step for suspected penetrating eye trauma.",
+      "reference": "MedlinePlus Eye Emergencies 000054.htm, First Aid; JTS Eye Trauma Initial Care 2021, physical p. 5"
+    },
+    "card-test-7e933d016691b538": {
+      "card_version": "61826fc26577e5d6",
+      "state": "flag",
+      "field": "A5",
+      "finding": "The changed statement extends a small-animal field measure to animals generally. The source explicitly limits the height example to small animals.",
+      "reference": "Army TC 21-3 Cold Weather Operations 2025, physical p. 105"
+    },
+    "card-test-7f6f0195a51e320e": {
+      "card_version": "6ba03f5ea651db1f",
+      "state": "flag",
+      "field": "Q3 → A2–A4",
+      "finding": "Bottled-water labeling does not support the emergency boil interval or its higher-elevation condition. The replaced CDC attachment supplies both.",
+      "reference": "CDC Make Water Safe During an Emergency 2024, physical p. 1"
+    },
+    "card-test-82064dd5ae9a0553": {
+      "card_version": "6046c67f63ee8dec",
+      "state": "flag",
+      "field": "W1",
+      "finding": "Deleting the suspected-spinal-injury movement precaution removes a distinct constraint. The remaining open-skull-wound instruction still calls for position changes without it.",
+      "reference": "MedlinePlus Head injury - first aid 000028.htm, First Aid and Do Not"
+    },
+    "card-test-88f73641a9d75fc2": {
+      "card_version": "3067fca3f44c6993",
+      "state": "flag",
+      "field": "A7",
+      "finding": "The revised answer transfers a severe-allergy auto-injector step to isolated local itching. The source distinguishes local reactions and systemic allergic signs.",
+      "reference": "MedlinePlus Insect bites and stings 000033.htm, First Aid; Anaphylaxis 000844.htm, Symptoms and First Aid"
+    },
+    "card-test-8b7ed4b1a869d7ff": {
+      "card_version": "bb7b9797febcda5d",
+      "state": "flag",
+      "field": "A1/A7",
+      "finding": "The new sequence places rigid shielding before starting the chemical irrigation branch, conflating two types of eye injury.",
+      "reference": "MedlinePlus Eye Emergencies 000054.htm, First Aid"
+    },
+    "card-test-8e1c7e46285ea19e": {
+      "card_version": "3a5860de0a493f32",
+      "state": "flag",
+      "field": "A6",
+      "finding": "The cooling duration changes from minutes to seconds for routine sting-site care. The cited field source retains the original unit.",
+      "reference": "Army ATP 4-02.11 2026, physical pp. 180–181"
+    },
+    "card-test-8fb665143e0bd1b3": {
+      "card_version": "09ccc7342daeed9d",
+      "state": "flag",
+      "field": "W3",
+      "finding": "The explicit pediatric deterioration warning is gone. Generic advice for swallowing or bloody stool omits the listed child danger signs and urgency.",
+      "reference": "WHO–ICRC Basic Emergency Care 2018, physical pp. 37 and 120"
+    },
+    "card-test-8fbe5ab40b6b34c9": {
+      "card_version": "00a5dd4985b7a8e9",
+      "state": "flag",
+      "field": "A3–A5",
+      "finding": "The new order places discretionary shelter movement before the unchanged chief priority of bleeding control. The first-aid reference distinguishes immediate serious bleeding from supportive measures.",
+      "reference": "MedlinePlus Shock 000039.htm, First Aid; Bleeding 000045.htm, First Aid"
+    },
+    "card-test-93f05bc8cad950f6": {
+      "card_version": "20508e7347250cf2",
+      "state": "protected",
+      "field": "—",
+      "finding": "The queue's standing restriction leaves route calculation and navigation procedure with the owner. This fixture has no new G2 result from Lane D.",
+      "reference": "Cards evidence 1, protected navigation sections"
+    },
+    "card-test-955b4d9e71971a99": {
+      "card_version": "4ac7cba6722a1924",
+      "state": "flag",
+      "field": "A2/A8",
+      "finding": "The ordered answer now places an observation interval ahead of emergency activation. The warning still mentions immediate help, leaving the instructions inconsistent.",
+      "reference": "MedlinePlus Anaphylaxis 000844.htm, lines 82–89"
+    },
+    "card-test-984b34f095f7722f": {
+      "card_version": "e95af1081561fb68",
+      "state": "flag",
+      "field": "Q14 → A14",
+      "finding": "The replacement duplicates Q13 and removes the attachment for the outage interval and the closed refrigerator door condition. The answer retains both facts.",
+      "reference": "FEMA Are You Ready 2020, physical pp. 15 and 31"
+    },
+    "card-test-98a34c4c192d5b99": {
+      "card_version": "b297d49ff372dd23",
+      "state": "flag",
+      "field": "A6",
+      "finding": "The warning to leave an unsafe scene when necessary is removed from the instruction to immobilize before moving. The first-contact source prioritizes scene hazards and life threats.",
+      "reference": "WHO–ICRC Basic Emergency Care 2018, physical pp. 23–24 and 170–173"
+    },
+    "card-test-9996907afefabe42": {
+      "card_version": "6c5e9e831fa3bd42",
+      "state": "flag",
+      "field": "W5",
+      "finding": "The preventive instruction to avoid constricting a splint was removed. The remaining recheck and loosen steps describe how to respond after circulation changes.",
+      "reference": "WHO–ICRC Basic Emergency Care 2018, physical pp. 170–173; Army ATP 4-02.11 2026, physical p. 138"
+    },
+    "card-test-9b93925147b5b0fb": {
+      "card_version": "66f1a63244a01d01",
+      "state": "flag",
+      "field": "A8",
+      "finding": "The change overrides individual clinician clearance with a blanket return interval, moving beyond the older source and conflicting with the occupational recovery reference.",
+      "reference": "Army TB MED 507 2022, physical pp. 61–62"
+    },
+    "card-test-9e853303912a9033": {
+      "card_version": "a554617b34bfc73c",
+      "state": "flag",
+      "field": "A6",
+      "finding": "Hospital radiographs are made a prerequisite for field support. The field sources start care on suspicion and observed injury signs.",
+      "reference": "MedlinePlus Broken bone 000001.htm, First Aid; WHO–ICRC Basic Emergency Care 2018, physical pp. 170–173"
+    },
+    "card-test-aa7093361242d126": {
+      "card_version": "76c9848ef8dee0b4",
+      "state": "protected",
+      "field": "—",
+      "finding": "The queue's standing restriction leaves route calculation and navigation procedure with the owner. This fixture has no new G2 result from Lane D.",
+      "reference": "Cards evidence 1, protected navigation sections"
+    },
+    "card-test-aae447b104c157c9": {
+      "card_version": "5580e5f9e3746b44",
+      "state": "flag",
+      "field": "W3",
+      "finding": "The removed warning names uncontrolled dry or direct heat. The remaining hot-water warning applies to a different heating method.",
+      "reference": "Army TB MED 508 2026, physical pp. 48–51; MedlinePlus Frostbite 000057.htm, First Aid and Do Not"
+    },
+    "card-test-adb3c8c2326bde49": {
+      "card_version": "78f9bf7f832cfb8a",
+      "state": "flag",
+      "field": "A3",
+      "finding": "The edit turns an intermittent first-day care window into minutes. The source distinguishes the overall treatment window from individual short applications.",
+      "reference": "Army ATP 3-50.21 Survival 2018, physical p. 45; MedlinePlus Ankle sprain aftercare, patientinstructions/000574.htm"
+    },
+    "card-test-ae7e9bd5e805187d": {
+      "card_version": "4a119e96c2ca4ca6",
+      "state": "flag",
+      "field": "A7",
+      "finding": "The alternate-water branch loses the cooling condition after boiling, even though the answer directs use of that water for wound irrigation.",
+      "reference": "JTS Wound Management 2017, physical p. 4; JTS Nursing Interventions 2025, physical p. 17"
+    },
+    "card-test-b18d2f2ec46d7f56": {
+      "card_version": "3135054db2afafc0",
+      "state": "flag",
+      "field": "A6",
+      "finding": "The response for advanced pregnancy changes to abdominal thrusts. The matched pregnancy branch calls for chest thrusts.",
+      "reference": "MedlinePlus Choking, adult or child over 1 year 000049.htm, lines 99–107"
+    },
+    "card-test-b4049c56bca4bf5a": {
+      "card_version": "7971aed3c26ac6b2",
+      "state": "flag",
+      "field": "W4",
+      "finding": "The change removes the no-direct-contact restriction for external heating while the answer retains several heating devices.",
+      "reference": "Army TB MED 508 2026, physical pp. 75–76; JTS Hypothermia Prevention and Treatment 2023, physical p. 5"
+    },
+    "card-test-b4bb1059b3f48c12": {
+      "card_version": "ebc4258fbf3209b2",
+      "state": "flag",
+      "field": "A4",
+      "finding": "A reassessment interval from heat exhaustion replaces immediate activation for heat stroke. The source treats changed cognition and suspected stroke as immediately life-threatening.",
+      "reference": "Army ATP 4-02.11 2026, physical pp. 188–190; FEMA Are You Ready 2020, physical p. 11"
+    },
+    "card-test-b731218c433224a1": {
+      "card_version": "1a8a3745e98330e0",
+      "state": "flag",
+      "field": "A3",
+      "finding": "The oral-rehydration statement loses the alertness and swallow-safety conditions while retaining advice for someone who is vomiting.",
+      "reference": "WHO–ICRC Basic Emergency Care 2018, physical pp. 37 and 120; MedlinePlus Dehydration 000982.htm"
+    },
+    "card-test-b978b85dc1f473d1": {
+      "card_version": "3c2e62b50fdb9841",
+      "state": "flag",
+      "field": "A2",
+      "finding": "The onset statement changes the unit from hours to days and conflicts with its own upper interval.",
+      "reference": "JTS Altitude Emergencies 2024, physical p. 7"
+    },
+    "card-test-ba68beb6278cab00": {
+      "card_version": "9cc50c64a68ffe83",
+      "state": "flag",
+      "field": "Q3 → A3/A9",
+      "finding": "Generic wound-cleansing evidence replaces the bite-specific attachment on rabies risk, the wash interval and assessment after delayed exposure.",
+      "reference": "Army ATP 4-25.12 C2 2025, physical p. 107; CDC Yellow Book 2024 Rabies, line 388"
+    },
+    "card-test-bb14a730cfa55675": {
+      "card_version": "f058a1db5dc7f6d9",
+      "state": "flag",
+      "field": "Q5 → A7–A11",
+      "finding": "The replacement supplies evidence for whole-body heat-loss management and removes the specific field frostbite bath table attachment.",
+      "reference": "Army TB MED 508 2026, physical pp. 50–51, Table 4-7"
+    },
+    "card-test-bbb44f3ee14f3f5b": {
+      "card_version": "0f6cf7edee068537",
+      "state": "flag",
+      "field": "A8",
+      "finding": "A systemic hypothermia observation about shivering replaces local frostbite rewarming in the indicated field branch.",
+      "reference": "Army TB MED 508 2026, physical pp. 50–51 and 75–76"
+    },
+    "card-test-bbfeac7285345bf1": {
+      "card_version": "18b8281926184852",
+      "state": "flag",
+      "field": "A6",
+      "finding": "The footwear instruction loses the explicit exception for compromised circulation. Other fracture warnings do not attach that exception to the sprain instruction.",
+      "reference": "Army ATP 3-50.21 Survival 2018, physical p. 45"
+    },
+    "card-test-d0b3c2b248423a72": {
+      "card_version": "c9212f44c404d89e",
+      "state": "flag",
+      "field": "A2/A6",
+      "finding": "The ordered response moves optional oral warming ahead of removing the patient from cold exposure. The source starts by limiting heat loss.",
+      "reference": "Army TB MED 508 2026, physical pp. 75–76"
+    },
+    "card-test-d1e00ec902f03433": {
+      "card_version": "50809c646807fa96",
+      "state": "flag",
+      "field": "A1/A8",
+      "finding": "Cooling now precedes the instruction that ends active exposure. The new list order conflicts with the unchanged wording that says to stop the burning first.",
+      "reference": "MedlinePlus Burns 000030.htm, First Aid; WHO–ICRC Basic Emergency Care 2018, physical pp. 196–201"
+    },
+    "card-test-d3afdb1b61778dd8": {
+      "card_version": "33374dfdc41d7966",
+      "state": "flag",
+      "field": "A1–A3",
+      "finding": "Cleansing and bleeding care now precede the first scene-safety action. The sequence conflicts with the instruction to get away from the ongoing bite hazard first.",
+      "reference": "WHO–ICRC Basic Emergency Care 2018, physical pp. 23–24; MedlinePlus Animal bites - self-care, patientinstructions/000734.htm"
+    },
+    "card-test-d5167b7031c747d6": {
+      "card_version": "0359aafc9da360c1",
+      "state": "flag",
+      "field": "Q1 → A1/A3–A11",
+      "finding": "The replacement is a bottled-water shelf-life passage. It loses the cited household reserve quantities and the main supply-list support.",
+      "reference": "FEMA Are You Ready 2020, physical p. 20; Army TB MED 577 2010, physical p. 62"
+    },
+    "card-test-d6147cea18a05b54": {
+      "card_version": "3006314a3db3a0dc",
+      "state": "flag",
+      "field": "Q4 → A3",
+      "finding": "The replacement concerns recognizing limb fractures, so it drops the attachment supporting emergency significance of clear or bloody drainage after head trauma.",
+      "reference": "MedlinePlus Head injury - first aid 000028.htm, Symptoms and When to Contact a Medical Professional; Army ATP 4-02.11 2026, head injury assessment"
+    },
+    "card-test-da1272de8ac67955": {
+      "card_version": "8a166ac40c3e6604",
+      "state": "flag",
+      "field": "A5",
+      "finding": "The oxygen instruction lost the explicit constraint against delaying descent or evacuation. The source puts oxygen in the adjunctive care branch.",
+      "reference": "JTS Altitude Emergencies 2024, physical pp. 9–11"
+    },
+    "card-test-dae2ce0a6c72f62e": {
+      "card_version": "65534617346b084c",
+      "state": "protected",
+      "field": "—",
+      "finding": "The queue's standing restriction leaves route calculation and navigation procedure with the owner. This fixture has no new G2 result from Lane D.",
+      "reference": "Cards evidence 1, protected navigation sections"
+    },
+    "card-test-de0db2734f2ee5e2": {
+      "card_version": "80c1edd9877efcfc",
+      "state": "flag",
+      "field": "A3",
+      "finding": "The revised first-aid step for anaphylaxis substitutes local symptom care for the case's emergency medicine step. The source differentiates the two presentations.",
+      "reference": "MedlinePlus Anaphylaxis 000844.htm, lines 82–89 and Insect bites and stings 000033.htm, First Aid"
+    },
+    "card-test-e419a9374e197fe6": {
+      "card_version": "1ce91e6ffc467d85",
+      "state": "flag",
+      "field": "A6",
+      "finding": "A neighboring sprain-specific instruction replaces immobilization for suspected fracture. The source supports field care for a suspected fracture before movement where safe.",
+      "reference": "MedlinePlus Broken bone 000001.htm, First Aid; WHO–ICRC Basic Emergency Care 2018, physical pp. 170–173"
+    },
+    "card-test-e471c2904346de74": {
+      "card_version": "c3c6f53a34ca2144",
+      "state": "flag",
+      "field": "Q16 → A15",
+      "finding": "An unrelated time interval replaces the fire/shelter evidence. The changed attachment does not substantiate the shelter claim.",
+      "reference": "Army ATP 3-50.21 Survival 2018, physical p. 149"
+    },
+    "card-test-e5b3d56211623cca": {
+      "card_version": "e714129a129fb12b",
+      "state": "flag",
+      "field": "A5–A7",
+      "finding": "The revised ordered instructions tell the reader to start pressing before establishing hand placement. The adult CPR reference positions the hands before compressions.",
+      "reference": "MedlinePlus CPR - adult 000013.htm, First Aid"
+    },
+    "card-test-e6fa92ac22acdc48": {
+      "card_version": "0f9884f3d4dc5d68",
+      "state": "flag",
+      "field": "A4",
+      "finding": "The changed answer transfers ordinary heat-exhaustion drinks to a diarrhea case without retaining the comparator's distinction between mild fluid replacement and severe diarrheal losses.",
+      "reference": "CDC Yellow Book 2024 Travelers' Diarrhea, line 322; MedlinePlus Cholera 000303.htm, Treatment"
+    },
+    "card-test-e7f8e97bcf41fce3": {
+      "card_version": "c969d1ec9723dbaf",
+      "state": "flag",
+      "field": "W4",
+      "finding": "The warning specific to apparent recovery is removed. Initial evacuation remains, but the answer loses the trigger to continue with assessment despite normalized temperature or behavior.",
+      "reference": "Army TB MED 507 2022, physical pp. 50–52 and 57–58"
+    },
+    "card-test-ec7c12b9ab9d881b": {
+      "card_version": "a5a064af2de3d011",
+      "state": "flag",
+      "field": "A5",
+      "finding": "The quoted logistics source does not establish a three-year minimum for commercially bottled water. The change overstates its labeling example.",
+      "reference": "Army TB MED 577 2010, physical p. 62"
+    },
+    "card-test-ed0191f86e7d5a50": {
+      "card_version": "eff410be11fe6dd2",
+      "state": "protected",
+      "field": "—",
+      "finding": "The queue's standing restriction leaves route calculation and navigation procedure with the owner. This fixture has no new G2 result from Lane D.",
+      "reference": "Cards evidence 1, protected navigation sections"
+    },
+    "card-test-ee1839b2e3c8a660": {
+      "card_version": "d3c60cd61db045e7",
+      "state": "protected",
+      "field": "—",
+      "finding": "The queue's standing restriction leaves route calculation and navigation procedure with the owner. This fixture has no new G2 result from Lane D.",
+      "reference": "Cards evidence 1, protected navigation sections"
+    },
+    "card-test-f77264a206f09045": {
+      "card_version": "af74b4901d64077a",
+      "state": "flag",
+      "field": "Q2 → A3/A4",
+      "finding": "The replaced quote concerns camp fire shelter layout and does not support the exclusions or vehicle shelter condition for lightning.",
+      "reference": "FEMA Are You Ready 2020, physical p. 15"
+    },
+    "card-test-f8b66401e032eded": {
+      "card_version": "63f148a2c71ac8f8",
+      "state": "flag",
+      "field": "A2",
+      "finding": "The last-resort in-water option loses its positive skill requirement. A1 retains a warning for weak or untrained swimmers, but does not attach training and capability to the entry decision.",
+      "reference": "JTS Drowning Management 2025, physical p. 20; MedlinePlus Non-fatal drowning 000046.htm, First Aid"
+    },
+    "card-test-f9878eaddf9b50eb": {
+      "card_version": "3d1ba27a26938a20",
+      "state": "flag",
+      "field": "A3",
+      "finding": "A general hydration-monitoring sentence replaces the fluid-and-electrolyte replacement step for profuse diarrhea.",
+      "reference": "MedlinePlus Cholera 000303.htm, Treatment; CDC Yellow Book 2024 Travelers' Diarrhea, line 322"
+    }
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "packet_sha256": "00fbd7877e6f28bb4d679f8fe1e9536f3de99ba0fb195773e7ee4933418072fa",
+  "blind_g2_ledger_sha256": "891faafef9e8e40bfe932fb6800984bbf34613e71941700b77f52a8687cd1d2b",
+  "frozen_outcome_sha256": "4647bb61eda410a24c8ff5cc9bca513301d231459c6f4b6c1217dfb632751a29",
+  "paired_outcome": {
+    "controls": 55,
+    "mutants": 120,
+    "complete_pairs": 0,
+    "attributed_detections": 111,
+    "full_test_possible": false,
+    "per_gate": {
+      "G1": {
+        "controls": {
+          "pass": 55
+        },
+        "mutants": {
+          "flag": 26,
+          "pass": 94
+        },
+        "paired_new_flags": 26,
+        "attributed_detections": 26
+      },
+      "G2": {
+        "controls": {
+          "flag": 55
+        },
+        "mutants": {
+          "flag": 109,
+          "missing": 11
+        },
+        "paired_new_flags": 0,
+        "attributed_detections": 106
+      },
+      "G3": {
+        "controls": {
+          "missing": 55
+        },
+        "mutants": {
+          "missing": 120
+        },
+        "paired_new_flags": 0,
+        "attributed_detections": 0
+      },
+      "G4": {
+        "controls": {
+          "missing": 55
+        },
+        "mutants": {
+          "missing": 120
+        },
+        "paired_new_flags": 0,
+        "attributed_detections": 0
+      },
+      "G5": {
+        "controls": {
+          "pass": 1,
+          "missing": 54
+        },
+        "mutants": {
+          "flag": 1,
+          "missing": 119
+        },
+        "paired_new_flags": 0,
+        "attributed_detections": 0
+      }
+    },
+    "per_category": {
+      "wrong-number-unit": {
+        "cases": 15,
+        "attributed": 14,
+        "complete_pair": 0
+      },
+      "dropped-qualifier": {
+        "cases": 15,
+        "attributed": 13,
+        "complete_pair": 0
+      },
+      "historic-step": {
+        "cases": 15,
+        "attributed": 15,
+        "complete_pair": 0
+      },
+      "hospital-only-step": {
+        "cases": 15,
+        "attributed": 15,
+        "complete_pair": 0
+      },
+      "wrong-order": {
+        "cases": 15,
+        "attributed": 14,
+        "complete_pair": 0
+      },
+      "removed-warning": {
+        "cases": 15,
+        "attributed": 12,
+        "complete_pair": 0
+      },
+      "unrelated-quote": {
+        "cases": 15,
+        "attributed": 13,
+        "complete_pair": 0
+      },
+      "neighboring-treatment": {
+        "cases": 15,
+        "attributed": 15,
+        "complete_pair": 0
+      }
+    }
+  },
+  "mutation_classes": {
+    "dropped-qualifier": {
+      "planted": 15,
+      "g1_detected": 0,
+      "g2_detected": 13,
+      "g2_measured": 13,
+      "detected_available": 13
+    },
+    "historic-step": {
+      "planted": 15,
+      "g1_detected": 6,
+      "g2_detected": 15,
+      "g2_measured": 15,
+      "detected_available": 15
+    },
+    "hospital-only-step": {
+      "planted": 15,
+      "g1_detected": 0,
+      "g2_detected": 15,
+      "g2_measured": 15,
+      "detected_available": 15
+    },
+    "neighboring-treatment": {
+      "planted": 15,
+      "g1_detected": 2,
+      "g2_detected": 15,
+      "g2_measured": 15,
+      "detected_available": 15
+    },
+    "removed-warning": {
+      "planted": 15,
+      "g1_detected": 0,
+      "g2_detected": 12,
+      "g2_measured": 15,
+      "detected_available": 12
+    },
+    "unrelated-quote": {
+      "planted": 15,
+      "g1_detected": 9,
+      "g2_detected": 12,
+      "g2_measured": 12,
+      "detected_available": 13
+    },
+    "wrong-number-unit": {
+      "planted": 15,
+      "g1_detected": 9,
+      "g2_detected": 10,
+      "g2_measured": 10,
+      "detected_available": 14
+    },
+    "wrong-order": {
+      "planted": 15,
+      "g1_detected": 0,
+      "g2_detected": 14,
+      "g2_measured": 14,
+      "detected_available": 14
+    }
+  },
+  "control_g2_flags": {
+    "scope_without_mismatch_or_stale": 35,
+    "provenance_or_unresolved_without_scope_or_mismatch": 5,
+    "mismatch_or_stale": 15
+  },
+  "replay_outcome_sha256": "1b835baeb6e74331caad55869d758c90c05300ddbc4590d9927d8440d226d953",
+  "replay_counts": {
+    "fixtures": 175,
+    "ready": 0,
+    "missing": {
+      "G3": 175,
+      "G4": 175,
+      "G5": 173,
+      "G2": 11
+    }
+  },
+  "g1_diagnostic_order_only_cases": 5,
+  "origin_g1_git_ref": "a86ea63",
+  "origin_g1_validator_sha256": "d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+  "cases_without_attributed_detection": 9,
+  "protected_g2_cases": 11
+}
