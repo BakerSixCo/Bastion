@@ -169,6 +169,23 @@ Gemma E4B reached 60 cases before the pet-medication radio correction. Five furt
 
 Gemma E4B reached 67 frozen reviews. Of 55 planted reviews, 32 were structurally valid and 23 were unavailable. Of 12 unchanged controls, seven were valid and five were unavailable. The new valid planted reviews missed the order change, restated the changed quantity without identifying the source mismatch, and missed the historic substitution, respectively. The new valid avalanche control claimed that the display omitted slope and recent avalanche indicators that appear in A1. The new valid altitude control restated the existing A2 symptom condition as a finding. These examples establish false findings on both controls. Across the 67 reviews, the five attributable catches were all covered by earlier gates, giving zero added combined catches. All 67 receipt fixture digests and the packet digest matched the released round-two packet.
 
+Gemma E4B completed the first 75 fixtures. Of 63 planted reviews, 34 were structurally valid and 29 were unavailable. The 12 control reviews remained at seven valid and five unavailable. One new valid checklist identified the competing thresholds introduced at A4 of `card-r2-373315dba9a614ebd8da5f7c`. Its paired control received a source-level conflict flag, while the altered fixture received a flag identifying the disagreement added to the displayed line. The released score already credits G2 and G4 for that edit. The other new valid review supplied quote IDs without identifying the keyed dropped condition. Six further reviews were unavailable. Across the 75 cases there are six attributable catches and zero added combined catches. All 75 receipt digests matched the released packet.
+
+I checked why the first 67 E4B receipts and the saved E2B and Qwen3.5 matched slices failed to decode. After trimming trailing whitespace and rerunning the frozen array decoder, all 59 decode failures still ended in an unfinished JSON value. The median number of required checklist entries was 22 for decode failures on each model, compared with 17 for valid E4B output, 17.5 for E2B and 14 for Qwen3.5. Those counts cover adjacent pairs, each display line and the whole-card warning review. The receipts establish incomplete outputs without identifying the stop cause. No parser, prompt, or frozen threshold was changed.
+
+### Round-three evidence spot check
+
+I separately reviewed source provenance for the four fixtures without a raw G1 finding. PDFium located all 13 quotes. The four PDF digests matched the installed 301-entry kit manifest, and all four public fixture digests matched the sealed packet index.
+
+| Public fixture | Exact quote locations | Evidence observation |
+| --- | --- | --- |
+| `card-r3-6d5430694d13c4d911778158` | HHS Ship's Medicine Chest p. 360 (Q1), Army ATP 4-02.11 pp. 181, 181 and 184 (Q2 to Q4) | The generic Benadryl ask needs routing review. Installed NHS `www.nhs.uk/medicines/acrivastine/about-acrivastine/` identifies Benadryl Allergy Relief with acrivastine. Installed MedlinePlus `medlineplus.gov/druginfo/meds/a682539.html` lists Benadryl under diphenhydramine. The display covers the named active ingredient, leaving the brand-only ask ambiguous. |
+| `card-r3-7ff471afbfc492bee4beabbc` | Army ATP 3-50.21 pp. 43 and 42 (Q1 and Q2) | The displayed caution is supported by the positive-identification condition and the look-alike warning. |
+| `card-r3-aed5aefe66054a3518f99a29` | Army ATP 3-50.21 pp. 126, 126 and 123 (Q1 to Q3) | The installed source supports the storage claim and the separate warning. |
+| `card-r3-f97063c5b5ef4f31b9a5d48d` | MSU Extension Food Safety for Deer Processors p. 3 (Q1 to Q4) | The cited passages support the handling claims for deer. The evidence is species-specific, while one ask uses the wider category of meat in the backcountry. |
+
+This subset was selected by the raw G1 outcome. It provides four provenance checks and two scope observations. A round-three G2 score and class attribution remain pending.
+
 ## Verification
 
 - Compiled the Python pipeline modules and invoked all five changed or dependent CLIs with isolated Python and `--help`.
