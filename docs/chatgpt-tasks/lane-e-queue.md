@@ -288,3 +288,14 @@ bleeding).
 2. **Near misses:** for every card, tag 5 to 10 bank questions on the same topic that the card does **not** answer with
    `"near_miss_of": "<card-id>"` (for example "how do I build an emergency toilet" for a hand-washing card). Lane B trains
    the matcher on them as hard negatives. Build half only, as before.
+
+## `kit-parks-phrases-1` (low priority, after the factory work): park maps and emergency phrases
+
+Gap found 11-30 by comparing BASTION with Prepper Disk (a commercial Raspberry Pi offline library built on Internet-in-a-Box and Kiwix). Low priority: after the tasks above.
+1. **National Park Service maps:** the official park maps (public domain, NPS). Stage the parks in the kit's regions first,
+   report the size per park and the storage total, and add the rest only as an optional region pack (the owner's rule:
+   check phone storage before adding large files).
+2. **Emergency phrases in other languages:** find an official multilingual emergency phrasebook that is free to share (for
+   example a government health service's emergency multilingual phrasebook under an open licence). Report the source,
+   licence, languages and size; stage it as a readable reference only. No phrase becomes a card and nothing is machine
+   translated.

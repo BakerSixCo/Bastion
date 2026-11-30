@@ -460,3 +460,12 @@ matcher; the phone has no embedder to run it. Build the phone side now, model-ag
 - Measure on the emulator: phone vectors against PC vectors on 200 bank questions (cosine at least 0.9999, identical
   decisions), RAM and latency per question, and APK size change. Use the base `BAAI/bge-small-en-v1.5` ONNX file until
   Lane B names the final one (allowed download: that file at a pinned Hugging Face revision, SHA-256 recorded).
+
+## `morse-signal-1` (low priority, after `matcher-phone-1` and `factory-gates-1`): signal with the phone
+
+Gap found 11-30 by comparing BASTION with Prepper Disk (a commercial Raspberry Pi offline library built on Internet-in-a-Box and Kiwix). Low priority: after the tasks above.
+A **Signal** tool: SOS and typed text sent as Morse by the flashlight (`CameraManager.setTorchMode`, no new permission),
+full-screen flashing, and tone; and Morse typed back into text. The code table comes from a kit source (NIFOG v2.02 or
+the Army survival manual), quoted in a test, never written by hand or by a model. Timing follows the standard (dot 1
+unit, dash 3, gap 1 within a letter, 3 between letters, 7 between words), adjustable speed, computed, no AI. Works with
+no model and no library. Tested on the emulator (screen and tone; torch reported as untested without a physical phone).
