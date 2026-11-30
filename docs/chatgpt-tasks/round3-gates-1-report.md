@@ -135,7 +135,9 @@ The last Qwen3.5 control produced no scoreable checklist. E2B, E4B and Qwen3.5 n
 | Gemma E4B | 13 / 21 | 4 | 0 | 2 / 4 | 1 | 1 |
 | Qwen3.5 4B | 3 / 21 | 0 | 0 | 0 / 4 | 0 | 0 |
 
-The Qwen3.5 control categories have zero observed cases because all four were unavailable. Its control false-flag rate cannot be estimated. Qwen2.5 14B remains at nine saved attempts because the earlier run made the Lane D shell unresponsive. These results describe a fixed slice with the existing settings. Full round-two comparison and fresh-round qualification remain pending.
+The Qwen3.5 control categories have zero observed cases because all four were unavailable. Its control false-flag rate cannot be estimated. Qwen2.5 14B remains at nine saved attempts after the Lane D shell became unresponsive during its earlier run. These results describe a fixed slice with the existing settings. Full round-two comparison and fresh-round qualification remain pending.
+
+The larger Gemma E4B prefix reached 28 attempts before factory batch 33. The two new valid reviews missed their keyed order and contraindication changes, and the third review returned invalid JSON. The accumulated split is 15 valid and nine unavailable planted reviews, plus two valid and two unavailable controls. The totals remain four attributable catches, no incremental combined catch, one false-only control and one mixed control. I stopped the runner and verified that no Lane D inference process remained.
 
 ## Verification
 
