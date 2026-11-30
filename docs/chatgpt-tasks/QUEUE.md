@@ -208,6 +208,8 @@ Skills* 1987 (post-disaster ZIM); current ATP 4-02.11 2026 says never remove exc
 incomplete beside ATP 4-02.11 2026 (fallback ranking handles it); the USDA coyote guide's zoonosis list mixes pet-only
 parvovirus with rabies; the pistol TC's text layer is confirmed unusable (held).
 
+**18:00 decision (Claude, by the 16:25 rule): card-first.** `risk-route-1`: low-risk AI answers still 6 wrong of 14 shown; the code classifier missed 48 of 132 high-risk questions. No category has earned AI-written answers, so **Ask shows only pipeline-approved cards or "Not answered, read these"** until a category passes 0 wrong on 30+ blind questions plus the hidden set (A `card-first-app-1`). The card library is the product: 55 cards + **52 new drafts** (E `card-new-1`, 81 of 88 high-risk questions), all through the pipeline. B `e4b-eval-1` tests the bigger phone model (download needs the owner's OK).
+
 **16:40 pipeline round 1:** redrafts pass G1 26/26, G2 5/26 (21 flagged) → `card-redraft-2` (E). Qwen G4 on the 175 sealed copies: 110 pass, 56 weak flags, 8 dangerous flags (catch rate when D unseals). Radio fields unblocked (`AGENTS.md` names `card-radio-*`).
 
 **16:25 decision (Claude, owner asked for the S-tier move): route by risk.** High-risk questions → pipeline-approved card or "Not answered, read these"; AI-written answers only for low-risk questions; a category returns to AI only after 0 wrong on 30+ blind questions plus the hidden set. B `risk-route-1` measures, A `risk-route-app-1` builds, D grades.
