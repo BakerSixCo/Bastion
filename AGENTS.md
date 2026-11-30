@@ -31,7 +31,7 @@ they apply to you in full** — read it first; this file only adds how you work 
 - You do not write medical, survival or other life-safety content that the app shows. That goes through
   the card pipeline (draft, independent review, owner approval). You may be asked to *review* it.
 - **Exception, card drafts (owner decision 2026-11-29, CLAUDE.md "Card and flow approval pipeline"):** when your
-  task is a `card-redraft-*`, `card-new-*` or `card-radio-*` task, you may edit `tools/knowledge/cards/<id>.json` as a
+  task is a `card-redraft-*`, `card-new-*`, `card-factory-*` or `card-radio-*` task, you may edit `tools/knowledge/cards/<id>.json` as a
   **draft only** (a `card-radio-*` task changes only the `radio` field and nothing else): `status` stays `draft`, `reviewed_by`/`approved_by` stay empty, every line rests on word-for-word quotes from kit documents,
   and `perl tools/knowledge/build.pl` passes with 0 problems. A draft never ships on its own: it must pass every
   pipeline gate (two hostile reviewers from non-GPT model families, the evidence check, the fact-checker) and then
