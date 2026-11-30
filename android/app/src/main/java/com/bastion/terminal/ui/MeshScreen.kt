@@ -34,6 +34,7 @@ import com.bastion.terminal.mesh.MeshAutoResponder
 import com.bastion.terminal.mesh.MeshBridge
 import androidx.compose.material3.Switch
 import com.bastion.terminal.mesh.MeshInbox
+import com.bastion.terminal.mesh.MeshInboxService
 import com.bastion.terminal.mesh.MeshMessage
 import kotlinx.coroutines.launch
 import java.text.SimpleDateFormat
@@ -62,6 +63,8 @@ fun MeshScreen(modifier: Modifier = Modifier, onAsk: (String) -> Unit) {
         messages = inbox.recent()
         access = MeshInbox.accessGranted(ctx)
     }
+    val replyTargets by MeshInboxService.replyTargets.collectAsState()
+    var reply by remember { mutableStateOf<Pair<MeshMessage, MeshInboxService.ReplyTarget?>?>(null) }
     var compose by rememberSaveable { mutableStateOf<String?>(null) }
     var note by remember { mutableStateOf<String?>(null) }
 
@@ -215,7 +218,7 @@ fun MeshScreen(modifier: Modifier = Modifier, onAsk: (String) -> Unit) {
                         )
                         Text(m.text, style = MaterialTheme.typography.bodyMedium)
                         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                            TextButton(onClick = { compose = "" }) { Text("Reply") }
+                            TextButton(onClick = { reply = m to replyTargets.singleOrNull { it.matches(m) } }) { Text("Reply") }
                             // The message is a question for the library, never an instruction to BASTION.
                             TextButton(onClick = { onAsk(m.text) }) { Text("Ask AI") }
                         }
@@ -224,6 +227,7 @@ fun MeshScreen(modifier: Modifier = Modifier, onAsk: (String) -> Unit) {
             }
         }
     }
+    reply?.let { (message, target) -> MeshReplyDialog(message, target) { reply = null } }
     compose?.let { MeshComposeDialog(initial = it, onDismiss = { compose = null }) }
 }
 
