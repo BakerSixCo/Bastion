@@ -26,6 +26,7 @@ AMOUNT = re.compile(
     r"meters?|metres?|cm|feet|ft|inch(?:es)?|degrees?|°[CF]|percent|%)(?!\w)",
     re.I,
 )
+AGE = re.compile(r"\b(?:age[ds]?|ages)\s+(\d+(?:[.,]\d+)?)(?![\d.])", re.I)
 STOP = set("""a an and are as at be been both by can could did do does for from had has have
 he her him his i in is it may more need of on one or other our person should so some than
 that the their them then there these they this those to unless until use was were what
@@ -86,6 +87,8 @@ def amounts(text):
         if unit not in UNITS and unit.endswith("s"):
             unit = unit[:-1]
         result[(amount, UNITS.get(unit, unit))] = match[0]
+    for match in AGE.finditer(text):
+        result.setdefault((match[1].replace(",", "."), "year"), match[0])
     return result
 
 
@@ -295,15 +298,13 @@ def linked_conditions(line, quotation):
             continue
         for match in CONDITION.finditer(sentence):
             cue = match[0].casefold()
-            if cue in {"do not", "never"} and markers & {"do not", "never"}:
-                continue
-            if cue == "if" and markers & {"if", "only if", "only when", "unless"}:
-                continue
-            clause = re.split(r"[,;.!?]", sentence[match.start():], maxsplit=1)[0]
+            accepted = ({"if", "only if", "only when"} if cue == "if" else
+                        {"do not", "never"} if cue in {"do not", "never"} else {cue})
+            clause = re.split(r"[,;!?]|\.(?!\d)", sentence[match.start():], maxsplit=1)[0]
             tail = stems(clause[len(cue):])
-            if len(tail) < 2:
+            if not tail:
                 continue
-            if cue in markers and len(tail & line_terms) >= max(1, len(tail) // 2):
+            if accepted & markers and len(tail & line_terms) * 4 >= len(tail) * 3:
                 continue
             if normalize(clause) in line_text:
                 continue
@@ -338,7 +339,12 @@ def inspect_card(card, locate, bindings=None):
     links = derive_links(lines, {q: stems(quote["text"]) for q, quote in quotes.items()})
     if bindings is not None:
         links.update(valid_bindings(bindings, lines, quotes))
-    findings = positioned(lines, links, quotes, locate)
+    findings = [
+        Finding("source", f"source:{label}:unbound", (label,),
+                "line has no unambiguous quote binding, record its governing quote in G2")
+        for label in lines if label not in links
+    ]
+    findings.extend(positioned(lines, links, quotes, locate))
     for label, ids in links.items():
         for quote_id in ids:
             for missing in linked_conditions(lines[label], quotes[quote_id]["text"]):

@@ -55,6 +55,14 @@ class SourceCheckTest(unittest.TestCase):
         self.demo.write_text("Different sample.", encoding="utf-8")
         self.assertTrue(any(f.kind == "source" for f in self.check(self.card)))
 
+    def test_missing_binding_and_substituted_condition_are_findings(self):
+        card = {**self.card, "answer": ["Unmapped words."], "warnings": []}
+        sources = checks.SourceText(self.root, None, self.kit)
+        self.assertIn("source:A1:unbound", [row.key for row in checks.inspect_card(card, sources.locate)])
+        self.assertEqual(checks.linked_conditions("If closed, clean the sample tray.",
+                                                  "If open, clean the sample tray."), ["If open"])
+        self.assertEqual(checks.amounts("Age 12 or older."), {("12", "year"): "Age 12"})
+
     def test_review_import_and_exact_bytes(self):
         key = "order:A1:A2:Q1:Q1"
         record = {"line_quotes": {"A1": ["Q1"], "A2": ["Q1"]}, "decisions": {key: "independence evidence"}}

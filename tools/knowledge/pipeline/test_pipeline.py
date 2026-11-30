@@ -197,7 +197,7 @@ class IntegrationTest(unittest.TestCase):
                 "id": "fixture", "kind": "fact", "title": "Demo \u00e9tiquette",
                 "answer": ["The dial has 7 marked positions."],
                 "asks": ["Position count?", "How many positions?", "Count the dial marks."],
-                "warnings": ["This card is a classroom fixture."],
+                "warnings": [QUOTE],
                 "quotes": [{"doc": "fixture.md", "text": QUOTE}],
                 "status": "reviewed", "drafted_by": "GPT-6",
             }

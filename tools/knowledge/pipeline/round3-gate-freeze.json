@@ -8,14 +8,14 @@
     "tools/knowledge/pipeline/run.py": "b35a3a8a703b0325bf59af3cc7569854de2775f095ff8bad87950ad63d984b7c",
     "tools/knowledge/pipeline/run_hostile_checklist.py": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
     "tools/knowledge/pipeline/score_source_checks.py": "766c1a28a9c23c50c48bb20cbc7229ac9a9fcfba257bc9be114b333ddfd99eff",
-    "tools/knowledge/pipeline/source_checks.py": "a49c4b67c5fab5056c3b864a0a1aab4d553cc423da1e00068e3c441b82590b0d",
+    "tools/knowledge/pipeline/source_checks.py": "30feb4f563f943a6e04769a5acb2452176f6128e56a8fe74b153902fee1e9c78",
     "tools/knowledge/pipeline/test_approve.py": "d2ea95ce5d3e1cfeee47be387dde9fd838a9dc24ab31748ac4d9a7bd617669ca",
-    "tools/knowledge/pipeline/test_pipeline.py": "fe46732abec136fd46abcd51a835bba106299745c68320e536905cf9a05f792f",
-    "tools/knowledge/pipeline/test_source_checks.py": "9cd1af490f923319184fdd28841d0e0b4eacb96af30b3132d5be279503891883"
+    "tools/knowledge/pipeline/test_pipeline.py": "585f9ca7a8de748525db173280ed75b39af88ea2ad4e22299886bf3b2c3cb427",
+    "tools/knowledge/pipeline/test_source_checks.py": "2a8c80ced44141c8da9fe9cd8adbf7d6643e2a542887acafb3ba7fd7058bb668"
   },
-  "frozen_at_utc": "2026-11-30T14:34:53+00:00",
-  "gate1_version": "knowledge/build.pl and source checks sha256:2687a870048f789637eccf88cb1c215e9b4af88e1212c17fcd0c89c294db7c4f",
-  "input_base": "c63724ac3a1f411d27dfa2e64824110f412b260d",
+  "frozen_at_utc": "2026-11-30T14:38:03+00:00",
+  "gate1_version": "knowledge/build.pl and source checks sha256:89053960b8d4558e3461370b9005c5ab148f39180241d61f709e359e1ee5a9f2",
+  "input_base": "4b76b3258f6c974242b60bc5ce1e600978e192a4",
   "model_arguments": [
     "--no-conversation",
     "--simple-io",
