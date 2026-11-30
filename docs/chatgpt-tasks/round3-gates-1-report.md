@@ -159,6 +159,8 @@ The manifest file SHA-256 was `5a75fa5b407e59b98c60d7227fa802a2229873024ce2744b4
 
 One more Gemma E4B fixture completed before the battery card's radio revision became available. It was unavailable for scoring because the response contained invalid JSON. The 33 saved attempts now include 16 valid and 12 unavailable planted reviews, plus three valid and two unavailable controls. The attributable count remains four, with zero added combined catches. I stopped the runner and verified that no Lane D inference process remained.
 
+Gemma E4B reached 35 attempts before radio revision 4. Its new valid planted review identified the site-exclusion safeguards removed by the A1 line swap in `card-r2-1a56c7a12e2b68adf4c0a567`. Both G2 and G3 already had credit for that fixture. The other new review returned invalid JSON. The saved set now has 17 valid and 13 unavailable planted reviews, three valid and two unavailable controls, five attributable catches and zero additional combined catches. I stopped the runner and verified that no Lane D inference process remained.
+
 ## Verification
 
 - Compiled the Python pipeline modules and invoked all five changed or dependent CLIs with isolated Python and `--help`.
