@@ -157,6 +157,8 @@ The source findings cover order (242 fixtures), qualifiers (307), source or bind
 
 The manifest file SHA-256 was `5a75fa5b407e59b98c60d7227fa802a2229873024ce2744b4f65cb6bf841dd65` and its gate digest was `7f6ac91e85b0780b326922f3e9ebe0bd6c734d71fbf69d4bc7874ea7be453934`. Private pre-unseal receipts are under `tools/knowledge/pipeline/.mutation-private/round3-gates-1/round3-blind-g1`. The legacy receipt SHA-256 is `fbf42c69ecf689ea63b83140bb82fddb65ab1cf3fd10565c7e3cc1681462b04f`. The source receipt SHA-256 is `546ef8da9dd49f3e62da945c36a58897b755f87b8611ae078c3798fc30f65a8e`. An independent readback checked receipt coverage and confirmed an empty shipping artifact. Pipeline unit tests passed 39 cases.
 
+One more Gemma E4B fixture completed before the battery card's radio revision became available. It was unavailable for scoring because the response contained invalid JSON. The 33 saved attempts now include 16 valid and 12 unavailable planted reviews, plus three valid and two unavailable controls. The attributable count remains four, with zero added combined catches. I stopped the runner and verified that no Lane D inference process remained.
+
 ## Verification
 
 - Compiled the Python pipeline modules and invoked all five changed or dependent CLIs with isolated Python and `--help`.
