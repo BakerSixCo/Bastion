@@ -11,7 +11,7 @@ card and flow text and on the kit and manifest.** You write evidence, never word
 the owner decides. Work in order. When a task is committed, start the next one (standing order). Branch each from the
 previous one so `tools/safety-audit/` carries forward.
 
-**ORDER NOW (Claude, 11-29 20:30):** **Re-architecture (owner 11-29 20:30, CLAUDE.md "Card-first architecture"): answers are written at build time as verified cards; the phone only matches questions to cards or sources.** One goal, three numbers: coverage (questions with the right card), **wrong cards = 0**, **planted errors caught = 100%** on fresh rounds. **Stopped:** all research into making the phone write safe answers (`eval-sweep-1`, PC parity, answer checkers, quote-first, model comparisons); the test sets stay frozen for future models. Never merge or push; build on other lanes' branches with `git show` or by basing your branch on theirs. One commit per unit; check in as usual; never idle while a loop has units. **Lane D = evidence (G2), combined scores, approval runner.** Order: G2 blind on `mutants-r2` → combined score per planted class once Lane C releases the key → **`approve-verify-1`** → G2 on every new card batch (loop). Pause `zim-safety-sweep-N` until the queue is empty.
+**ORDER NOW (Claude, 11-29 20:30):** **Re-architecture (owner 11-29 20:30, CLAUDE.md "Card-first architecture"): answers are written at build time as verified cards; the phone only matches questions to cards or sources.** One goal, three numbers: coverage (questions with the right card), **wrong cards = 0**, **planted errors caught = 100%** on fresh rounds. **Stopped:** all research into making the phone write safe answers (`eval-sweep-1`, PC parity, answer checkers, quote-first, model comparisons); the test sets stay frozen for future models. Never merge or push; build on other lanes' branches with `git show` or by basing your branch on theirs. One commit per unit; check in as usual; never idle while a loop has units. **Lane D = evidence (G2), combined scores, approval runner.** Order: G2 blind on `mutants-r2` → combined score per planted class once Lane C releases the key → **`approve-verify-1`** → G2 on every new card batch (loop). Pause `zim-safety-sweep-N` until the queue is empty. **Claude 21:15:** add **gate G6, readability** (`card-g6-1`, below) to the pipeline.
 
 | # | Task | Spec |
 |---|---|---|
@@ -258,3 +258,14 @@ SHA-256 recorded) scored **100%** combined with the same gate versions; and the 
 (`tools/knowledge/pipeline/veto.txt`). `approve.py <ids>` (without `--verify`) sets `status: approved`,
 `approved_by: "pipeline v<N>"` and writes the digest `docs/chatgpt-tasks/card-digest.md` (what was approved, when, by
 which gate versions) for the owner. Tests for every refusal path.
+
+## `card-g6-1`: gate G6, can someone follow this card while scared?
+
+Fetched by Claude 11-29 (owner: "everything that will make this work better"; provenance in each folder's `SOURCE.txt`, PC only): `C:/Users/owner/StudioProjects/Bastion/tools/kit/pc-eval/vocab/medlineplus/` (NLM health topics XML with "also called" names), `C:/Users/owner/StudioProjects/Bastion/tools/kit/pc-eval/vocab/rxnorm/` (RxNorm prescribable: brand and generic drug names), `C:/Users/owner/StudioProjects/Bastion/tools/kit/pc-eval/vocab/cdc-ccindex/` (CDC Clear Communication Index), `C:/Users/owner/StudioProjects/Bastion/tools/kit/pc-eval/ffmpeg/` (FFmpeg), `C:/Users/owner/StudioProjects/Bastion/tools/kit/pc-eval/docling/.venv` (IBM Docling + RapidOCR, models in `docling/models`; run with `HF_HUB_OFFLINE=1` and `artifacts_path`), and `symspellpy` + `textstat` in `C:/Users/owner/StudioProjects/Bastion/tools/kit/pc-eval/augment/.venv` (set `NLTK_DATA=C:/Users/owner/StudioProjects/Bastion/tools/kit/pc-eval/augment/nltk_data` for textstat). Claude smoke-tested each: SymSpell fixed tourniqet/hypothermai/rattlesnak/bleding; textstat graded a plain line 0.7 and a jargon line 19.4; FFmpeg mixed noise; Docling converted a 4-page CDC form offline to clean Markdown with headings.
+
+The other gates prove a card is correct; G6 proves it is usable. Score every card with the **CDC Clear Communication
+Index** criteria that apply to a short instruction (one main message, the action first, plain words, numbers people can
+use) and the **PEMAT** understandability and actionability items (Lane E fetches the AHRQ guide), plus `textstat`
+reading grade per line. Fail-closed thresholds you propose and justify (for example: the first line is an action; no
+line above grade 8; no undefined medical term without its lay name). Results in `results/G6/` in your format;
+`run.py` requires G6 too. A G6 failure sends the card back to Lane E with the line and the reason.
