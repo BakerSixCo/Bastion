@@ -208,6 +208,8 @@ Skills* 1987 (post-disaster ZIM); current ATP 4-02.11 2026 says never remove exc
 incomplete beside ATP 4-02.11 2026 (fallback ranking handles it); the USDA coyote guide's zoonosis list mixes pet-only
 parvovirus with rabies; the pistol TC's text layer is confirmed unusable (held).
 
+**16:25 decision (Claude, owner asked for the S-tier move): route by risk.** High-risk questions → pipeline-approved card or "Not answered, read these"; AI-written answers only for low-risk questions; a category returns to AI only after 0 wrong on 30+ blind questions plus the hidden set. B `risk-route-1` measures, A `risk-route-app-1` builds, D grades.
+
 **16:10: reranking did not fix it.** `answer-review-3`: reranked today's path 54 shown / **30 wrong**; reranked quote-first 60 / **36 wrong** (on cases shown in both, 21 → 18 wrong). Hybrid search raises kit-3 phrase hit@5 27 → 35 but not wrong-scope passages. Read-these panel on device: 21/21 absent empty, 3 of 30 panels off-topic. Next: `risk-route-1` (B) measures routing high-risk questions to cards and sources and letting AI answer only low-risk ones. Lane E will not draft cards until the owner tells Session 5 directly (its session instructions forbid card text).
 
 **15:30:** reranked answers done (B): today's path 54/155 shown, quote-first X 60/155, 0/61 traps; correctness = D `answer-review-3` (now). Card mutants sealed (D, 175 copies: 55 controls + 120 planted errors, 8 classes × 15). Lanes reordered so the first planted-error scores (G1, G2, G4, G5) land today; **G3 (Claude) is run by Claude/Fable** over `chatgpt/card-mutation-1:tools/knowledge/pipeline/mutants/` into `results/G3/`.
