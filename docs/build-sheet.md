@@ -197,7 +197,7 @@ with Meshtastic and ATAK").
   Meshtastic rule is unchanged (BASTION never takes over the Meshtastic app's radio; a pod radio would be a separate
   radio). Cable first is the default proposal (no pairing, no Bluetooth permission); Bluetooth needs its own documented
   decision. Open decision 10 below.
-- **Garmin inReach:** the owner is buying one (2026-11-30). First use: BASTION hands text to the Garmin Messenger app and the user sends it (CLAUDE.md, Mesh notes). Model and plan: owner's choice; Claude suggested the inReach Mini 3 (standalone touchscreen if the phone fails; text only) on a month-to-month plan.
+- **Garmin inReach:** the owner plans to buy one (2026-11-30). Satellite SMS as a BASTION channel stays on hold (CLAUDE.md) until the owner approves a specific use; the proposed first use is handing text to the Garmin Messenger app for the user to send. Model and plan: owner's choice; Claude suggested the inReach Mini 3.
 - **Reticulum** is under evaluation (`reticulum-eval-1`), including as the pod's radio protocol (RNode firmware).
 
 10. **Field radio pod** (owner 2026-11-30, eventual): which radios and sensors (LoRa with RNode or Meshtastic firmware,
