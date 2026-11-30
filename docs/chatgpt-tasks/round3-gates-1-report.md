@@ -121,6 +121,8 @@ Each Gemma returned two valid controls and two unavailable controls. Both valid 
 
 Qwen3.5 4B reached 14 frozen attempts before batch 30. Three of 13 planted reviews were valid and ten were unavailable. Its only attempted control was unavailable. The valid reviews raised other issues around the changed lines. One noticed a missing setup detail at another position, while accepting the historic substitution and claiming that its already displayed warning was absent. None identified the specific keyed error or its consequence, so there are zero attributable catches. A control false-flag rate remains unavailable. I stopped the runner and verified that no Lane D inference process remained.
 
+Qwen3.5 4B saved six more attempts before batch 31. Five returned invalid JSON and one lacked the required quote references and review reason. The 20 saved attempts now include three valid and 15 unavailable planted reviews, plus two unavailable controls. There are no attributable catches or scoreable control dispositions in this prefix. I stopped the runner and verified that no Lane D inference process remained.
+
 ## Verification
 
 - Compiled the Python pipeline modules and invoked all five changed or dependent CLIs with isolated Python and `--help`.
