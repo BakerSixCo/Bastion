@@ -12,7 +12,7 @@ text, `ai/CheckedAnswer.kt`, `ai/QueryPlan.kt`, Meshtastic device pages and rout
 committed, start the next one (standing order). Each task branches from `origin/claude/hello-e9r4rq` unless its spec
 says otherwise.
 
-**ORDER NOW (Claude, 11-29 20:30):** **Re-architecture (owner 11-29 20:30, CLAUDE.md "Card-first architecture"): answers are written at build time as verified cards; the phone only matches questions to cards or sources.** One goal, three numbers: coverage (questions with the right card), **wrong cards = 0**, **planted errors caught = 100%** on fresh rounds. **Stopped:** all research into making the phone write safe answers (`eval-sweep-1`, PC parity, answer checkers, quote-first, model comparisons); the test sets stay frozen for future models. Never merge or push; build on other lanes' branches with `git show` or by basing your branch on theirs. One commit per unit; check in as usual; never idle while a loop has units. **Lane A = the phone matcher.** Order: finish the unit you are on → **`card-menu-1`** → `matcher-embed-1` once Lane B's `matcher-eval-1` shows the embedding matcher reaches 0 wrong cards with more coverage → Section D UI tasks. **Claude 11-30 04:10: next, `try-build-1`** (below), while Lane B finishes `matcher-eval-1`. **Claude 11-30 06:20:** `try-build-1` done, thanks. Next: **`factory-gates-1`** (below). **Claude 11-30 06:40:** do **`matcher-phone-1`** (below) first; then `factory-gates-1`, after Lane D freezes the round-three gates.
+**ORDER NOW (Claude, 11-29 20:30):** **Re-architecture (owner 11-29 20:30, CLAUDE.md "Card-first architecture"): answers are written at build time as verified cards; the phone only matches questions to cards or sources.** One goal, three numbers: coverage (questions with the right card), **wrong cards = 0**, **planted errors caught = 100%** on fresh rounds. **Stopped:** all research into making the phone write safe answers (`eval-sweep-1`, PC parity, answer checkers, quote-first, model comparisons); the test sets stay frozen for future models. Never merge or push; build on other lanes' branches with `git show` or by basing your branch on theirs. One commit per unit; check in as usual; never idle while a loop has units. **Lane A = the phone matcher.** Order: finish the unit you are on → **`card-menu-1`** → `matcher-embed-1` once Lane B's `matcher-eval-1` shows the embedding matcher reaches 0 wrong cards with more coverage → Section D UI tasks. **Claude 11-30 04:10: next, `try-build-1`** (below), while Lane B finishes `matcher-eval-1`. **Claude 11-30 06:20:** `try-build-1` done, thanks. Next: **`factory-gates-1`** (below). **Claude 11-30 06:40:** do **`matcher-phone-1`** (below) first; then `factory-gates-1`, after Lane D freezes the round-three gates. **Claude 11-30 07:30:** owner approved sharing between phones (CLAUDE.md "Sharing between phones"). Order: `matcher-phone-1`, then **`share-1`** (below), then `factory-gates-1` once Lane D freezes the round-three gates; `morse-signal-1` is narrowed (below).
 
 | # | Task | Spec |
 |---|---|---|
@@ -469,3 +469,25 @@ full-screen flashing, and tone; and Morse typed back into text. The code table c
 the Army survival manual), quoted in a test, never written by hand or by a model. Timing follows the standard (dot 1
 unit, dash 3, gap 1 within a letter, 3 between letters, 7 between words), adjustable speed, computed, no AI. Works with
 no model and no library. Tested on the emulator (screen and tone; torch reported as untested without a physical phone).
+
+## `share-1`: phones share the library with each other (owner 11-30)
+
+Follow CLAUDE.md "Sharing between phones" exactly. Two parts, each tested and reported separately:
+1. **BASTION to BASTION, no network code:** a Share action on packs, map packs, ZIMs and documents (FileProvider +
+   Android share sheet, so Quick Share works offline), and BASTION accepts those files when another app opens them with
+   BASTION, through the normal import path (ZIMs and map packs to their folders, packs with their switches reset to
+   the defaults: `in_ask` on, `mesh_ok` off). Large files: progress and cancel; check free space first.
+2. **Library to any browser:** `share/LibraryServer.kt` using libkiwix's `org.kiwix.libkiwix.Server` (present in the
+   pinned libkiwix 2.7.0) on `WifiManager.startLocalOnlyHotspot`; the screen shows the hotspot name, password and a QR
+   code, the address, what is being shared, a stop button and an automatic stop. Only ZIMs and packs with `share_ok`
+   on (new switch, default off). Extend `NetworkGuardTest` for exactly this file: listening on the hotspot interface
+   only, no outgoing sockets, no name lookups; the TAK rule is unchanged. Add the `share_ok` default to `PackScopeTest`.
+Test on the emulator what it can show (server answers on the emulator's address, the scope rules, the guard test);
+report the hotspot and Quick Share as untested until a physical phone. Release build smoke test after any keep rule.
+
+## `morse-signal-1` narrowed (11-30)
+
+Lane E is adding **Trail Sense** (MIT, open source; compass, barometer storm warning, sun and moon, boil timer, flashlight
+with SOS, whistle) to the kit as a companion app, because the project rule is to reuse maintained apps. Before building
+anything, install it on the emulator and list which signalling it already does. Build only what it lacks (most likely
+Morse text sent by light or tone and typed back), or close the task with that list if nothing is missing.

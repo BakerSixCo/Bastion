@@ -299,3 +299,17 @@ Gap found 11-30 by comparing BASTION with Prepper Disk (a commercial Raspberry P
    example a government health service's emergency multilingual phrasebook under an open licence). Report the source,
    licence, languages and size; stage it as a readable reference only. No phrase becomes a card and nothing is machine
    translated.
+
+## `kit-companions-2` (after the factory work): tools from the owner's Reddit thread (11-30)
+
+1. **Trail Sense** as a companion app in the kit: the newest release APK from its official GitHub or F-Droid, MIT, pinned
+   version and SHA-256, installed only from the kit folder by `DeviceManager` like the other companions.
+2. **Kiwix's prepper ZIMs** (the `zimgit-*` collection: water, food preparation, knots, medicine and others; post-disaster
+   is already in): list each with publisher, licence, size and the tier it would get; stage the free-to-share ones after
+   checking storage.
+3. **wikiHow** (about 15 GB, CC BY-NC-SA, community-written): report licence, size and quality on 20 safety topics against
+   the kit's official sources. Recommend keep or skip; if kept, readable only, never used for answers.
+4. **Offline world map ZIMs with satellite imagery** ("Offline World Map" by Anthony Karam, about 19 GiB, and StreetZim):
+   report the imagery licence (Sentinel-2 cloudless is CC BY 4.0 for 2016 and CC BY-NC-SA 4.0 for later years), the
+   OpenStreetMap source (planet extract, not bulk tile downloads), size, and whether BASTION's reader can show them. For
+   satellite in BASTION's own map packs, compare public-domain USGS imagery and report its size per state.

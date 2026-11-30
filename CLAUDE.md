@@ -32,7 +32,8 @@ home-control agent), cloud AI fallback in field mode, custom ROMs/rooting
   TAK server on the same phone, which Android won't allow without it. That
   is enforced by code and by `NetworkGuardTest`, not by Android. Any other
   network use is a new explicit, documented owner decision, never a
-  dependency side effect.
+  dependency side effect. The one such decision so far: local sharing
+  between phones (see "Sharing between phones").
 - Documents are retrieved and cited, not "learned": import → preserve
   original → extract text → index → retrieve → infer → cite real records.
 - Honest states everywhere: missing model, missing companion app, missing
@@ -230,6 +231,22 @@ JDK 25 — set `JAVA_HOME` to the installed Temurin 21
 - Library documents: the docs folder (`Android/media/com.bastion.terminal/docs/`, kit `tools/kit/docs/`)
   is OWN; its `reference/` subfolder is REFERENCE (community or volunteer docs the owner kept, e.g. the
   Meshtastic user guide), by provenance (`SourceTier.REFERENCE_DOCS_PROVENANCE`). Only government works or material published free to share go in the kit.
+
+## Sharing between phones (owner 2026-11-30)
+
+- Owner: "Phones should be able to share in between themselves as well not just base station." Library sharing
+  between phones, and later from the base station, over local Wi-Fi is approved. It never reaches the internet.
+- Two ways, simplest first:
+  1. **Files between BASTION phones** (packs, map packs, ZIMs, documents, notes the user chooses): Android's share
+     sheet sends them (Quick Share works with no internet); BASTION imports what it receives through the normal
+     import path. No BASTION network code.
+  2. **The library to any phone's browser** (people without BASTION): libkiwix's own `Server` (already a
+     dependency) on Android's local-only hotspot, like Kiwix's "host books". Off by default, started by the user,
+     stopped when the user stops it or after a time limit; read-only; serves only ZIMs and packs marked shareable
+     (`share_ok`, default **off**, like `mesh_ok`); never notes, contacts, the casualty log, PINs, approved radios or
+     keys. Its code lives in one file in `share/`; `NetworkGuardTest` is extended for exactly that file: listen on the
+     hotspot only, no outgoing connections, no name lookups.
+- Shared pages are reference pages, not checked answers; the share screen says so.
 
 ## Packs (Library)
 
