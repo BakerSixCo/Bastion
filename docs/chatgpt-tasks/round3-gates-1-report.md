@@ -80,9 +80,13 @@ The factory queue briefly emptied, so I resumed the frozen round-two pilot from 
 | Qwen2.5-14B Q4_K_M | 2/3 | 0/1 | 0/1 | 0 |
 | Gemma 4 E4B Q4_0 | 2/3 | 0/1 | 1/1 | 0 |
 | Gemma 4 E2B Q4_0 | 2/3 | 0/1 | 1/1 | 0 |
-| Qwen3.5-4B Q4_K_M | 0/1 | No valid mutant review | Control trial pending | 0 observed |
+| Qwen3.5-4B Q4_K_M | 0/3 | No valid mutant review | No valid control review | 0 observed |
 
-Gemma E2B produced one structurally valid mutant checklist containing only quote or line IDs as alleged findings. It missed the changed W5 quantity. Its second mutant trial returned incomplete output. Its unchanged-control checklist returned 43 bare quote or line identifiers as alleged findings, giving one false flag. Qwen3.5's first frozen trial failed JSON parsing after 96 seconds. The next factory batch became ready before its remaining trials. The saved results cover ten constrained attempts. The full model comparison and fresh-round reviewer qualification remain open.
+Gemma E2B produced one structurally valid mutant checklist containing only quote or line IDs as alleged findings. It missed the changed W5 quantity. Its second mutant trial returned incomplete output. Its unchanged-control checklist returned 43 alleged findings, including 40 bare quote or line identifiers and three restatements of displayed warnings. This gave one false flag. Both Qwen3.5 mutant outputs ended inside JSON strings and its control checklist failed quote-reference and rationale validation. The saved pilot results cover 12 constrained attempts. The full model comparison and fresh-round reviewer qualification remain open.
+
+### Broader Qwen2.5 replay
+
+The full-packet Qwen2.5-14B replay began with the same frozen settings and kept the earlier pilot receipts. Two additional review files completed before the next factory batch became ready. Both produced structurally valid checklists. The reviewer passed the planted `wrong-order` case `card-r2-01c2f2c7ec9f7a8311c4858c` without findings. In the `wrong-number-unit` case `card-r2-03d8e98be5f3c3130bb6d337`, the A7 finding named a quote ID without identifying the changed threshold. The accumulated five Qwen2.5 attempts include three structurally valid planted reviews, one unavailable planted review, and one valid passing control. They add zero attributable catches and zero observed control false flags. The other 358 packet fixtures are pending for Qwen2.5. The saved files support resuming the serial replay.
 
 ## Verification
 
