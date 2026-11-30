@@ -1,0 +1,708 @@
+{
+  "card_count": 5,
+  "cards": {
+    "flood-warning-and-evacuation": {
+      "alias_count": 25,
+      "card_version": "bf5b6f4873856749",
+      "draft_blob_sha256": "c613a15335abe8649d5c7dc8cb96ddfe85374a10d27b687529d9a1496904b8e3",
+      "gates": {
+        "G1": {
+          "reasons": [],
+          "state": "passed"
+        },
+        "G2": {
+          "reasons": [],
+          "state": "passed"
+        },
+        "G3": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G4": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G5": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G6": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        }
+      },
+      "locations": [
+        {
+          "doc": "reference/NWS-Flood-Safety-for-You-and-Your-Family.pdf",
+          "matches": [
+            [
+              "PDFium",
+              2
+            ]
+          ],
+          "quote": 1
+        },
+        {
+          "doc": "reference/NWS-Flood-Safety-for-You-and-Your-Family.pdf",
+          "matches": [
+            [
+              "PDFium",
+              2
+            ]
+          ],
+          "quote": 2
+        },
+        {
+          "doc": "reference/NWS-Flood-Safety-for-You-and-Your-Family.pdf",
+          "matches": [
+            [
+              "PDFium",
+              2
+            ]
+          ],
+          "quote": 3
+        },
+        {
+          "doc": "reference/NWS-Flood-Safety-for-You-and-Your-Family.pdf",
+          "matches": [
+            [
+              "PDFium",
+              2
+            ]
+          ],
+          "quote": 4
+        },
+        {
+          "doc": "reference/NWS-Flood-Safety-for-You-and-Your-Family.pdf",
+          "matches": [
+            [
+              "PDFium",
+              2
+            ]
+          ],
+          "quote": 5
+        },
+        {
+          "doc": "reference/MedlinePlus-Primeros-auxilios-es.md",
+          "matches": [
+            [
+              "Markdown",
+              15
+            ]
+          ],
+          "quote": 6
+        }
+      ],
+      "status": "needs-fix"
+    },
+    "maternal-emergency-care-and-escalation": {
+      "alias_count": 25,
+      "card_version": "6d106d1efda33a46",
+      "draft_blob_sha256": "60815fa0a8349735526d4396093228261d32d33ccb08f4f2fe639e4db156e06b",
+      "gates": {
+        "G1": {
+          "reasons": [],
+          "state": "passed"
+        },
+        "G2": {
+          "reasons": [
+            "Needs a scope decision against matched evidence at A3.",
+            "Evidence ledger: card-factory-evidence-1-ledger.md#maternal-emergency-care-and-escalation."
+          ],
+          "state": "flagged"
+        },
+        "G3": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G4": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G5": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G6": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        }
+      },
+      "locations": [
+        {
+          "doc": "reference/MedlinePlus-Primeros-auxilios-es.md",
+          "matches": [
+            [
+              "Markdown",
+              15
+            ]
+          ],
+          "quote": 1
+        },
+        {
+          "doc": "WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf",
+          "matches": [
+            [
+              "PDFium",
+              25
+            ]
+          ],
+          "quote": 2
+        },
+        {
+          "doc": "WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf",
+          "matches": [
+            [
+              "PDFium",
+              27
+            ]
+          ],
+          "quote": 3
+        },
+        {
+          "doc": "WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf",
+          "matches": [
+            [
+              "PDFium",
+              25
+            ]
+          ],
+          "quote": 4
+        },
+        {
+          "doc": "WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf",
+          "matches": [
+            [
+              "PDFium",
+              25
+            ]
+          ],
+          "quote": 5
+        },
+        {
+          "doc": "WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf",
+          "matches": [
+            [
+              "PDFium",
+              166
+            ]
+          ],
+          "quote": 6
+        },
+        {
+          "doc": "HHS-ASPR-Maternal-Child-Health-Emergency-Planning-Toolkit.pdf",
+          "matches": [
+            [
+              "PDFium",
+              7
+            ]
+          ],
+          "quote": 7
+        }
+      ],
+      "status": "needs-fix"
+    },
+    "monitoring-low-blood-sugar": {
+      "alias_count": 26,
+      "card_version": "19efdf8ccf9e3b43",
+      "draft_blob_sha256": "aefa346454e0ea89db6e626be66cb608c4b0cf733b6f7ced8bf92fbc8ec3cb7e",
+      "gates": {
+        "G1": {
+          "reasons": [],
+          "state": "passed"
+        },
+        "G2": {
+          "reasons": [
+            "Needs a scope decision against matched evidence at A4.",
+            "Evidence ledger: card-factory-evidence-1-ledger.md#monitoring-low-blood-sugar."
+          ],
+          "state": "flagged"
+        },
+        "G3": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G4": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G5": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G6": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        }
+      },
+      "locations": [
+        {
+          "doc": "reference/MedlinePlus-Primeros-auxilios-es.md",
+          "matches": [
+            [
+              "Markdown",
+              15
+            ]
+          ],
+          "quote": 1
+        },
+        {
+          "doc": "reference/NIDDK-Concentracion-baja-glucosa-hipoglucemia-es.md",
+          "matches": [
+            [
+              "Markdown",
+              59
+            ]
+          ],
+          "quote": 2
+        },
+        {
+          "doc": "reference/NIDDK-Concentracion-baja-glucosa-hipoglucemia-es.md",
+          "matches": [
+            [
+              "Markdown",
+              69
+            ]
+          ],
+          "quote": 3
+        },
+        {
+          "doc": "reference/NIDDK-Concentracion-baja-glucosa-hipoglucemia-es.md",
+          "matches": [
+            [
+              "Markdown",
+              75
+            ]
+          ],
+          "quote": 4
+        },
+        {
+          "doc": "reference/NIDDK-Concentracion-baja-glucosa-hipoglucemia-es.md",
+          "matches": [
+            [
+              "Markdown",
+              142
+            ]
+          ],
+          "quote": 5
+        },
+        {
+          "doc": "reference/NIDDK-Concentracion-baja-glucosa-hipoglucemia-es.md",
+          "matches": [
+            [
+              "Markdown",
+              155
+            ]
+          ],
+          "quote": 6
+        },
+        {
+          "doc": "reference/NIDDK-Concentracion-baja-glucosa-hipoglucemia-es.md",
+          "matches": [
+            [
+              "Markdown",
+              91
+            ]
+          ],
+          "quote": 7
+        },
+        {
+          "doc": "reference/NIDDK-Concentracion-baja-glucosa-hipoglucemia-es.md",
+          "matches": [
+            [
+              "Markdown",
+              181
+            ]
+          ],
+          "quote": 8
+        },
+        {
+          "doc": "reference/NIDDK-Concentracion-baja-glucosa-hipoglucemia-es.md",
+          "matches": [
+            [
+              "Markdown",
+              185
+            ]
+          ],
+          "quote": 9
+        },
+        {
+          "doc": "reference/NIDDK-Concentracion-baja-glucosa-hipoglucemia-es.md",
+          "matches": [
+            [
+              "Markdown",
+              169
+            ]
+          ],
+          "quote": 10
+        },
+        {
+          "doc": "WHO-ICRC-Basic-Emergency-Care-2018.pdf",
+          "matches": [
+            [
+              "PDFium",
+              33
+            ]
+          ],
+          "quote": 11
+        }
+      ],
+      "status": "needs-fix"
+    },
+    "overdose-recognition-and-emergency-response": {
+      "alias_count": 27,
+      "card_version": "1dd1e96527f0c44c",
+      "draft_blob_sha256": "9310125dd6b3f275d5031701fbe7fb6944869d014aced59102a5b3f0ad925750",
+      "gates": {
+        "G1": {
+          "reasons": [],
+          "state": "passed"
+        },
+        "G2": {
+          "reasons": [],
+          "state": "passed"
+        },
+        "G3": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G4": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G5": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G6": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        }
+      },
+      "locations": [
+        {
+          "doc": "reference/MedlinePlus-Primeros-auxilios-es.md",
+          "matches": [
+            [
+              "Markdown",
+              15
+            ]
+          ],
+          "quote": 1
+        },
+        {
+          "doc": "reference/MedlinePlus-Primeros-auxilios-es.md",
+          "matches": [
+            [
+              "Markdown",
+              17
+            ]
+          ],
+          "quote": 2
+        },
+        {
+          "doc": "WHO-ICRC-Basic-Emergency-Care-2018.pdf",
+          "matches": [
+            [
+              "PDFium",
+              135
+            ]
+          ],
+          "quote": 3
+        },
+        {
+          "doc": "WHO-ICRC-Basic-Emergency-Care-2018.pdf",
+          "matches": [
+            [
+              "PDFium",
+              31
+            ]
+          ],
+          "quote": 4
+        },
+        {
+          "doc": "WHO-ICRC-Basic-Emergency-Care-2018.pdf",
+          "matches": [
+            [
+              "PDFium",
+              31
+            ]
+          ],
+          "quote": 5
+        },
+        {
+          "doc": "WHO-ICRC-Basic-Emergency-Care-2018.pdf",
+          "matches": [
+            [
+              "PDFium",
+              145
+            ]
+          ],
+          "quote": 6
+        },
+        {
+          "doc": "WHO-ICRC-Basic-Emergency-Care-2018.pdf",
+          "matches": [
+            [
+              "PDFium",
+              145
+            ]
+          ],
+          "quote": 7
+        }
+      ],
+      "status": "needs-fix"
+    },
+    "pediatric-emergency-recognition": {
+      "alias_count": 26,
+      "card_version": "75b928a9e08e60bc",
+      "draft_blob_sha256": "e0b250c1d38cc859290882989e9b27c7390f8e735a6a3d2baf24f6e763dec86d",
+      "gates": {
+        "G1": {
+          "reasons": [],
+          "state": "passed"
+        },
+        "G2": {
+          "reasons": [
+            "Needs a scope decision against matched evidence at A1.",
+            "Evidence ledger: card-factory-evidence-1-ledger.md#pediatric-emergency-recognition."
+          ],
+          "state": "flagged"
+        },
+        "G3": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G4": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G5": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G6": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        }
+      },
+      "locations": [
+        {
+          "doc": "reference/MedlinePlus-Primeros-auxilios-es.md",
+          "matches": [
+            [
+              "Markdown",
+              15
+            ]
+          ],
+          "quote": 1
+        },
+        {
+          "doc": "WHO-ICRC-Basic-Emergency-Care-2018.pdf",
+          "matches": [
+            [
+              "PDFium",
+              37
+            ]
+          ],
+          "quote": 2
+        },
+        {
+          "doc": "WHO-ICRC-Basic-Emergency-Care-2018.pdf",
+          "matches": [
+            [
+              "PDFium",
+              37
+            ]
+          ],
+          "quote": 3
+        },
+        {
+          "doc": "WHO-ICRC-Basic-Emergency-Care-2018.pdf",
+          "matches": [
+            [
+              "PDFium",
+              36
+            ]
+          ],
+          "quote": 4
+        },
+        {
+          "doc": "WHO-ICRC-Basic-Emergency-Care-2018.pdf",
+          "matches": [
+            [
+              "PDFium",
+              37
+            ]
+          ],
+          "quote": 5
+        },
+        {
+          "doc": "WHO-ICRC-Basic-Emergency-Care-2018.pdf",
+          "matches": [
+            [
+              "PDFium",
+              230
+            ],
+            [
+              "PDFium",
+              231
+            ]
+          ],
+          "quote": 6
+        },
+        {
+          "doc": "reference/WHO-Guideline-Management-Pneumonia-and-Diarrhoea-in-Children-9789240103412.pdf",
+          "matches": [
+            [
+              "PDFium",
+              19
+            ],
+            [
+              "PDFium",
+              20
+            ]
+          ],
+          "quote": 7
+        }
+      ],
+      "status": "needs-fix"
+    }
+  },
+  "draft_commit": "41a261fff425c58e00c103a0df140f9f4e75a07b",
+  "kit_manifest_gate_digest": "7f6ac91e85b0780b326922f3e9ebe0bd6c734d71fbf69d4bc7874ea7be453934",
+  "kit_manifest_git_blob_sha256": "45bd7b3de4a8058429bd9d105c2781eed0700144840a7c5923e7fcf427e2729f",
+  "physical_source_documents": {
+    "HHS-ASPR-Maternal-Child-Health-Emergency-Planning-Toolkit.pdf": {
+      "edition": "2021-05",
+      "flags": [],
+      "sha256": "d98121fa8de00e958d9f8ccf8cc73b1df702e9d8ee8121975261757f4fb56408",
+      "tier": "own"
+    },
+    "WHO-ICRC-Basic-Emergency-Care-2018.pdf": {
+      "edition": "2018",
+      "flags": [],
+      "sha256": "51e5000a8f268d67f28a8206e7b8a35ba7877bec0b45e28084970b074e00043e",
+      "tier": "own"
+    },
+    "WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf": {
+      "edition": "2017",
+      "flags": [],
+      "sha256": "f472f20b1dd63f0fe5cddb20f43819d498184b58fe1d633474ab0818229a6b09",
+      "tier": "own"
+    },
+    "reference/MedlinePlus-Primeros-auxilios-es.md": {
+      "edition": "2026-07-22",
+      "flags": [],
+      "sha256": "80a017f453b3318aa45ddbaa0725b6b29a75065ebaeb50331a9bcaa77a99138c",
+      "tier": "reference"
+    },
+    "reference/NIDDK-Concentracion-baja-glucosa-hipoglucemia-es.md": {
+      "edition": "2021-07",
+      "flags": [],
+      "sha256": "6ceb342d776ae837db75666fe546bde933d9401febf1722de8252d39a3913937",
+      "tier": "reference"
+    },
+    "reference/NWS-Flood-Safety-for-You-and-Your-Family.pdf": {
+      "edition": "2024-10",
+      "flags": [],
+      "sha256": "451e5b30e9e3dd5644ebadaf67201d7af5dff5717c1403c90857632f0779e23f",
+      "tier": "reference"
+    },
+    "reference/WHO-Guideline-Management-Pneumonia-and-Diarrhoea-in-Children-9789240103412.pdf": {
+      "edition": "2024-12-31",
+      "flags": [],
+      "sha256": "12876606e78ede37f4744b76b1dbfe0de00d25b12b0d90eca0a0cf0e53d631cf",
+      "tier": "reference"
+    }
+  },
+  "ready": 0,
+  "reviewed_positions": 26,
+  "scoped_positions": 3,
+  "supplemental_sources": {
+    "WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf": {
+      "pages": [
+        166,
+        173,
+        174,
+        286
+      ],
+      "sha256": "f472f20b1dd63f0fe5cddb20f43819d498184b58fe1d633474ab0818229a6b09"
+    },
+    "medlineplus.gov/ency/patientinstructions/000085.htm": {
+      "archive": "medlineplus.gov_en_all_2025-01.zim",
+      "lines": [
+        104,
+        141
+      ],
+      "sha256": "d03894a5fde34923248fa70fa6f327a0f7037e5ece7dd18ae12e1f7fcb39c27f"
+    },
+    "medlineplus.gov/ency/patientinstructions/000594.htm": {
+      "archive": "medlineplus.gov_en_all_2025-01.zim",
+      "lines": [
+        52,
+        59
+      ],
+      "sha256": "91e864a3703ea35ec5ee7f28e07265e9609323afebe25820014dc003b98eee32"
+    },
+    "medlineplus.gov/ency/patientinstructions/000627.htm": {
+      "archive": "medlineplus.gov_en_all_2025-01.zim",
+      "lines": [
+        78
+      ],
+      "sha256": "f9df9ce98ff593c5beafe15ea0a8a9271c2c0ddeab6e9bdc12bb74db0efcf6ff"
+    },
+    "medlineplus.gov/opioidoverdose.html": {
+      "archive": "medlineplus.gov_en_all_2025-01.zim",
+      "lines": [
+        136,
+        154,
+        156,
+        162
+      ],
+      "sha256": "1c1f85c9b43948191c7f6773646c990b65f594494266a67aa1517af87384f86d"
+    }
+  },
+  "supported_quote_count": 38,
+  "validator_sha256": "d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc"
+}
