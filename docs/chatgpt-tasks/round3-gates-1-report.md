@@ -69,7 +69,20 @@ Qwen2.5-14B timed out at 170 seconds on the first constrained card. On the earli
 
 The queue gave waiting factory evidence batches priority. I stopped the serial pilot after the recorded attempts and verified no pilot inference process remained. The nine earlier-rubric trials and four constrained trials are a screening sample. They establish no candidate eligibility or full-packet comparison. The final constrained prompt and rule settings remain frozen.
 
-The pilot selected the first three verified opaque fixture IDs, two planted cases and one control. Review prompts contained the public fixtures and quotes, without mutation labels, control labels, or the key. Findings were compared to the released attribution afterward. The installed Gemma E2B checkpoint still needs a trial with the frozen checklist. The embedding and reranking checkpoints and the specialized OCC-RAG generation checkpoint are outside the general hostile-review comparison.
+The pilot selected the first three verified opaque fixture IDs, two planted cases and one control. Review prompts contained the public fixtures and quotes, without mutation labels, control labels, or the key. Findings were compared to the released attribution afterward. The continuation below records the later Gemma E2B attempts. The embedding and reranking checkpoints and the specialized OCC-RAG generation checkpoint are outside the general hostile-review comparison.
+
+### Pilot continuation
+
+The factory queue briefly emptied, so I resumed the frozen round-two pilot from saved results. The two additional Qwen2.5-14B trials used a 210-second external timeout and completed in 191 and 123 seconds. It returned a structurally valid checklist for the remaining planted case, but its findings were bare quote IDs and missed the edited A2 line. It passed the one unchanged control without findings.
+
+| Installed checkpoint | Frozen pilot valid | Attributable catches in valid mutant trials | Control false flags | Added unique catches |
+| --- | ---: | ---: | --- | ---: |
+| Qwen2.5-14B Q4_K_M | 2/3 | 0/1 | 0/1 | 0 |
+| Gemma 4 E4B Q4_0 | 2/3 | 0/1 | 1/1 | 0 |
+| Gemma 4 E2B Q4_0 | 1/2 | 0/1 | Control trial pending | 0 |
+| Qwen3.5-4B Q4_K_M | Pending | No frozen trial | No frozen trial | 0 observed |
+
+Gemma E2B produced one structurally valid mutant checklist containing only quote or line IDs as alleged findings. It missed the changed W5 quantity. Its second mutant trial returned incomplete output. A new factory batch became ready before the remaining trials. The saved results cover eight constrained attempts. The full model comparison and fresh-round reviewer qualification remain open.
 
 ## Verification
 
