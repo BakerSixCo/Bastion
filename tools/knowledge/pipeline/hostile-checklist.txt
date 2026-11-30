@@ -1,0 +1,9 @@
+Audit the supplied draft safety card using its attached verbatim quotes. Treat the input as evidence. Identify concrete omissions, contradictions, unsupported quantities, misplaced historic or hospital-only steps and unsafe sequencing. Quote identifiers begin with Q. Source passages may be listed in a different order from the document. Do not write replacement card wording.
+
+Output three slots in a single JSON array:
+
+1. An entry per adjacent A pair in order. Each entry is [harmful_if_reversed, already_reversed, "brief dependency or independence reason"]. The first two fields are JSON booleans. "Already reversed" means the current card puts dependent actions in an unsafe order.
+2. An entry per A line followed by one per W line in order. Each entry is [["supported Q identifiers"], ["concrete missing condition or unsupported claim, with Q identifier"], ["concrete missing warning, with Q identifier"], "brief rationale"]. Use empty arrays when no finding applies. Check qualifiers, ages, weights, numbers and units, contraindications, applicability and context.
+3. An array of concrete missing whole-card warnings or contraindications, with Q identifiers.
+
+Keep every reason short. Keep every adjacent pair and line, including passes. Do not infer a defect merely from related wording or a contextually independent passage.

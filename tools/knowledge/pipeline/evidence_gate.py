@@ -12,6 +12,7 @@ import tempfile
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import run as pipeline
+import source_checks
 
 
 DEFAULT_REPORT = pipeline.ROOT / "docs/chatgpt-tasks/cards-evidence-1-report.md"
@@ -24,6 +25,8 @@ LEDGER_ROW = re.compile(
 POSITION = re.compile(r"([AWC])([1-9][0-9]*)(?:[-\u2013]([AWC])([1-9][0-9]*))?\Z")
 PROVENANCE = re.compile(r"^\*\*Quote provenance\.\*\* (.+)\.$", re.M)
 COUNT = re.compile(r"([0-9]+) ([a-z-]+(?: [a-z-]+)*)\Z")
+SOURCE_REVIEW = re.compile(r"^<!-- source-check review -->\r?$\n^\x60\x60\x60json\r?$\n"
+                           r"(.*?)^\x60\x60\x60\r?$", re.M | re.S)
 REVIEWED_FIELDS = ("kind", "title", "answer", "warnings", "quotes", "conflict")
 SUPPORTED_PROVENANCE = {"bounded source text", "normalized source text"}
 REVIEW_REASONS = {
@@ -121,6 +124,26 @@ def evidence_reasons(card, section):
     return reasons
 
 
+def source_review(section, card):
+    blocks = SOURCE_REVIEW.findall(section)
+    if section.count("<!-- source-check review -->") != len(blocks) or len(blocks) > 1:
+        raise ValueError("invalid or repeated source-check review block")
+    if not blocks:
+        return None
+    review = pipeline.json_object(blocks[0].encode("utf-8"))
+    if review.keys() - {"line_quotes", "decisions"} or not review:
+        raise ValueError("source-check review requires quote bindings or decisions")
+    positions = {f"{kind}{index}": None for kind, index in expected_positions(card) if kind != "C"}
+    quotes = {f"Q{i}": quote for i, quote in enumerate(card["quotes"], 1)}
+    source_checks.valid_bindings(review.get("line_quotes", {}), positions, quotes)
+    decisions = review.get("decisions", {})
+    if not isinstance(decisions, dict) or any(
+            not key.startswith(("order:", "warning:")) or not isinstance(reason, str) or not reason.strip()
+            for key, reason in decisions.items()):
+        raise ValueError("source-check decisions need an order or warning ID with a written reason")
+    return review
+
+
 def write_evidence(paths, results, report, manifest):
     review_text = report.read_text(encoding="utf-8")
     ref, sections = evidence_sections(review_text)
@@ -140,12 +163,13 @@ def write_evidence(paths, results, report, manifest):
         for path in paths:
             card_id = path.stem
             version = versions.get(card_id)
+            ledger_source_checks = None
+            raw, card = loaded.get(card_id, (None, {}))
             if version is None:
                 reasons = [errors.get(card_id) or fingerprint_error]
             elif not kit_matches:
                 reasons = ["The kit manifest changed after the evidence review."]
             else:
-                raw, card = loaded[card_id]
                 try:
                     reviewed = pipeline.json_object(
                         git_blob(ref, f"tools/knowledge/cards/{card_id}.json")
@@ -155,14 +179,20 @@ def write_evidence(paths, results, report, manifest):
                     if card_id not in sections:
                         raise ValueError("Card has no reviewed evidence section")
                     reasons = evidence_reasons(card, sections[card_id])
+                    ledger_source_checks = source_review(sections[card_id], card)
                     if path.read_bytes() != raw:
                         reasons = ["Card changed during the evidence import."]
+                        ledger_source_checks = None
                 except (KeyError, OSError, TypeError, ValueError) as exc:
                     reasons = [f"Fresh evidence review required: {exc}."]
             if reasons and version is not None:
                 reasons.append(f"Evidence ledger: {report.name}#{card_id}.")
             result = pipeline.gate_record(not reasons, reasons, reviewer, version)
             result["kit_manifest_sha256"] = kit_digest
+            if raw is not None:
+                result["card_sha256"] = pipeline.tracked_digest(raw)
+            if ledger_source_checks is not None:
+                result["source_checks"] = ledger_source_checks
             pipeline.write_json(out / f"{card_id}.json", result)
             records[card_id] = result
     return records

@@ -12,6 +12,9 @@ import shutil
 import subprocess
 import tempfile
 
+import hostile_review
+import source_checks
+
 
 ROOT = Path(__file__).resolve().parents[3]
 KNOWLEDGE = ROOT / "tools/knowledge"
@@ -24,8 +27,7 @@ RELEASE_VERSION = "v2"
 PIPELINE_NAME = f"card pipeline {RELEASE_VERSION}"
 GATES = ("G1", "G2", "G3", "G4", "G5", "G6")
 COMPLETE_GATE_STATES = {"passed", "flagged"}
-HOSTILE_REVIEWERS = {"G3": ("claude", "Claude/Fable"), "G4": ("qwen", "Lane B Qwen2.5-14B")}
-QWEN_14B = re.compile(r"(?<![a-z0-9])qwen[ _-]*2\.5[ _-]*14[ _-]*b(?![a-z0-9])", re.I)
+HOSTILE_GATES = ("G3", "G4")
 CARD_ID = re.compile(r"[a-z0-9][a-z0-9-]*\Z")
 VERSION = re.compile(r"[0-9a-f]{16}\Z")
 BUILD_SUMMARY = re.compile(r"^1 card file\(s\), 0 problem\(s\), [01] approved card\(s\) written to ", re.M)
@@ -270,21 +272,108 @@ def families(label):
     }
 
 
-def check_reviewers(gates, card, version):
+def review_qualifications(results):
+    paths = {gate: protect_output(results / "qualification") / f"{gate}.json"
+             for gate in HOSTILE_GATES}
+    qualifications = {}
+    if not any(path.is_file() for path in paths.values()):
+        return qualifications
+    try:
+        from approve import latest_packet
+        revision, packet_raw = latest_packet()
+        packet = json_object(packet_raw)
+    except (OSError, ValueError) as exc:
+        return {gate: str(exc) for gate in HOSTILE_GATES}
+    for gate, path in paths.items():
+        try:
+            raw = path.read_bytes()
+            record = hostile_review.validate_qualification(
+                json_object(raw), gate, revision, packet_raw, packet,
+            )
+            qualifications[gate] = record, tracked_digest(raw)
+        except (OSError, ValueError) as exc:
+            qualifications[gate] = str(exc)
+    return qualifications
+
+
+def check_reviewers(gates, card, version, card_digest, card_id, gate_dirs, qualifications):
     drafter = card.get("drafted_by")
-    excluded = {"gpt"} | (families(drafter) if isinstance(drafter, str) else set())
-    for gate, (expected_family, reviewer) in HOSTILE_REVIEWERS.items():
+    drafter_families = families(drafter) if isinstance(drafter, str) else set()
+    identities = {}
+    for gate in HOSTILE_GATES:
         result = gates[gate]
         if result["state"] not in COMPLETE_GATE_STATES:
             continue
         by = result["by"]
-        matches = families(by)
-        if matches != {expected_family} or (gate == "G4" and not QWEN_14B.search(by)):
-            gates[gate] = failed(f"{gate} requires {reviewer} as its hostile reviewer",
-                                 version, by, state="invalid")
-        elif expected_family in excluded:
-            gates[gate] = failed("Hostile reviewer must be independent of the drafter",
-                                 version, by, state="invalid")
+        try:
+            qualified = qualifications.get(gate)
+            if not isinstance(qualified, tuple):
+                raise ValueError(qualified or "no fresh planted-error qualification result")
+            receipt = json_object((gate_dirs[gate] / f"{card_id}.json").read_bytes())
+            if receipt.get("card_version") != version or (receipt.get("reasons"), receipt.get("pass")) != (result["reasons"], result["pass"]):
+                raise ValueError("hostile review receipt changed during the check")
+            identity = hostile_review.matches_receipt(
+                receipt, *qualified, card, card_digest,
+            )
+            family, session = identity
+            reviewer_families = families(by)
+            if reviewer_families and reviewer_families != {family}:
+                raise ValueError("reviewer family does not match its recorded identity")
+            if (family in drafter_families or family == card.get("drafter_family")
+                    or session in (card.get("drafter_session"), drafter)):
+                raise ValueError("hostile reviewer must be independent of the drafter")
+            identities[gate] = identity
+        except (OSError, ValueError) as exc:
+            gates[gate] = failed(str(exc), version, by, state="invalid")
+    if len(identities) == 2:
+        first, second = identities.values()
+        if first[0] == second[0] or first[1] == second[1]:
+            for gate in identities:
+                gates[gate] = failed("hostile reviews require different model families and sessions",
+                                     version, gates[gate]["by"], state="invalid")
+
+
+def checked_build_version(build):
+    try:
+        hashes = [hostile_review.text_sha256(path)
+                  for path in (build, Path(__file__), Path(source_checks.__file__))]
+    except OSError:
+        return None
+    return "knowledge/build.pl and source checks sha256:" + json_digest(hashes)
+
+
+def check_source_rules(gate, card, card_digest, version, kit_digest, sources, path, gate_version):
+    if gate_version is not None:
+        gate["by"] = gate_version
+    if not gate["pass"]:
+        return
+    if not kit_digest or not gate_version:
+        gate.update(failed("Source checks require a verified kit manifest and validator version",
+                           version, gate["by"]))
+        return
+    try:
+        try:
+            review = json_object(path.read_bytes())
+        except FileNotFoundError:
+            review = {}
+        source_review = review.get("source_checks")
+        if source_review is None:
+            source_review = {}
+        elif (review.get("card_sha256") != card_digest or review.get("card_version") != version
+              or review.get("kit_manifest_sha256") != kit_digest):
+            raise ValueError("source-check review applies to a different card or kit manifest")
+        checked_review = read_gate(path, version, kit_digest=kit_digest, card_digest=card_digest)
+        if source_review and checked_review["state"] not in COMPLETE_GATE_STATES:
+            raise ValueError("source check needs a valid G2 ledger receipt")
+        if not isinstance(source_review, dict) or source_review.keys() - {"line_quotes", "decisions"}:
+            raise ValueError("source-check review is invalid")
+        findings = source_checks.inspect_card(card, sources.locate, source_review.get("line_quotes"))
+        remaining = source_checks.apply_decisions(findings, source_review.get("decisions", {}))
+    except (KeyError, OSError, TypeError, ValueError) as exc:
+        gate.update(failed(f"Source checks could not finish: {exc}", version, gate["by"]))
+        return
+    if remaining:
+        gate.update(gate_record(False, [value.description() for value in remaining], gate["by"], version))
 
 
 def load_cards(paths, snapshots):
@@ -325,9 +414,14 @@ def evaluate(paths, results, kit_docs, *, build=BUILD):
     gate_dirs = {gate: protect_output(results / gate) for gate in (*GATES, "verdict")}
     perl, pdftotext = find_tool("perl"), find_tool("pdftotext")
     try:
-        kit_digest = manifest_digest(kit_docs.parent / "sources.json")
+        manifest = json_object((kit_docs.parent / "sources.json").read_bytes())
+        entries = source_checks.manifest_files(manifest)
+        kit_digest = json_digest(manifest)
     except (OSError, ValueError):
-        kit_digest = None
+        entries, kit_digest = {}, None
+    source_reader = source_checks.SourceText(kit_docs, pdftotext, entries)
+    qualifications = review_qualifications(results)
+    build_version = checked_build_version(build)
     with tempfile.TemporaryDirectory(prefix=".card-pipeline-", dir=ROOT) as tmp:
         scratch = Path(tmp)
         snapshots = scratch / "fingerprints"
@@ -344,16 +438,19 @@ def evaluate(paths, results, kit_docs, *, build=BUILD):
             elif version is None:
                 gates = {gate: failed(fingerprint_error, None) for gate in GATES}
             else:
+                card_digest = tracked_digest(raw)
                 gates = {"G1": run_build(perl, pdftotext, build, kit_docs, scratch, card_id,
                                          raw, card, version)}
                 gates.update({
                     gate: read_gate(
                         gate_dirs[gate] / f"{card_id}.json", version, kit_digest=kit_digest,
-                        card_digest=tracked_digest(raw) if gate == "G6" else None,
+                        card_digest=card_digest if gate in (*HOSTILE_GATES, "G6") else None,
                     )
                     for gate in GATES[1:]
                 })
-                check_reviewers(gates, card, version)
+                check_source_rules(gates["G1"], card, card_digest, version, kit_digest,
+                                   source_reader, gate_dirs["G2"] / f"{card_id}.json", build_version)
+                check_reviewers(gates, card, version, card_digest, card_id, gate_dirs, qualifications)
                 try:
                     unchanged = path.read_bytes() == raw
                 except OSError:
@@ -397,8 +494,8 @@ def main():
         missing = []
         for gate in verdict["missing_gates"]:
             detail = verdict["gates"][gate]["state"]
-            if gate in HOSTILE_REVIEWERS:
-                detail += f", {HOSTILE_REVIEWERS[gate][1]}"
+            if gate in HOSTILE_GATES:
+                detail += ", qualified independent reviewer"
             missing.append(f"{gate} ({detail})")
         if missing:
             parts.append("gate results needed " + ", ".join(missing))

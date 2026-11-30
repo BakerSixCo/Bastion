@@ -191,6 +191,15 @@ def plan_approval(paths, results, kit_docs, proof):
                 if gate == "G2" and record.get("kit_manifest_sha256") != kit_hash:
                     raise ValueError(f"{path.stem} G2 evidence applies to a different kit manifest")
                 (target / path.name).write_bytes(raw)
+        for gate in pipeline.HOSTILE_GATES:
+            name = f"{gate}.json"
+            receipt_path = pipeline.protect_output(results / "qualification") / name
+            if receipt_path.is_file():
+                raw = receipt_path.read_bytes()
+                source_receipts[receipt_path] = raw
+                (scratch / "qualification").mkdir(exist_ok=True)
+                # Receipts are pinned to the original file bytes, including formatting.
+                (scratch / "qualification" / name).write_bytes(raw)
         verdicts = pipeline.evaluate(paths, scratch, kit_docs)
 
     planned = {}

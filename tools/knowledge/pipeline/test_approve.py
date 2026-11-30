@@ -9,6 +9,7 @@ from unittest import mock
 
 import approve
 import run
+from test_pipeline import fixture_hostile_receipt, fixture_qualification
 
 
 REVISION = "1" * 40
@@ -30,10 +31,12 @@ class ApprovalTest(unittest.TestCase):
         self.lock = self.root / "lock"
         self.manifest = self.kit_docs.parent / "sources.json"
         self.veto.write_text("# owner veto\n", encoding="utf-8")
-        run.write_json(self.manifest, {"entries": []})
         (self.kit_docs / "fixture.md").write_text(QUOTE, encoding="utf-8")
+        run.write_json(self.manifest, {"entries": [
+            {"file": "fixture.md", "sha256": run.tracked_digest((self.kit_docs / "fixture.md").read_bytes())},
+        ]})
         self.versions = {
-            "G1": f"knowledge/build.pl sha256:{run.tracked_digest(run.BUILD.read_bytes())}",
+            "G1": run.checked_build_version(run.BUILD),
             "G2": "Lane D evidence v1",
             "G3": "Claude-Fable-5",
             "G4": "Qwen2.5-14B-Instruct",
@@ -53,11 +56,10 @@ class ApprovalTest(unittest.TestCase):
         self.paths = [self.cards / f"{i}.json" for i in ("fixture", "second-card")]
         for path in self.paths:
             run.write_json(path, {**self.card, "id": path.stem})
-        self._receipt_files(VERSION)
         self.key = b'{"unit_test_key":true}\n'
         self.key_hash = run.tracked_digest(self.key)
         self.packet = {
-            "schema": 1, "fixture_count": 3, "planted_defects": 2, "original_controls": 1,
+            "schema": 1, "round": "card-mutation-round3", "fixture_count": 3, "planted_defects": 2, "original_controls": 1,
             "class_counts": {"number": 1, "order": 1}, "key_sha256": self.key_hash,
             "files": {f"f-{i}.json": "a" * 64 for i in range(3)},
         }
@@ -70,6 +72,7 @@ class ApprovalTest(unittest.TestCase):
             "per_class": {"number": {"caught": 1, "total": 1}, "order": {"caught": 1, "total": 1}},
         }
         self._release_files()
+        self._receipt_files(VERSION)
         stack = contextlib.ExitStack()
         self.addCleanup(stack.close)
         stack.enter_context(mock.patch.object(run, "CARDS", self.cards))
@@ -91,6 +94,17 @@ class ApprovalTest(unittest.TestCase):
                 record = run.gate_record(True, [], self.versions[gate], version)
                 record["card_sha256"] = run.tracked_digest(path.read_bytes())
                 record["gate_version"] = self.versions[gate]
+                if gate in run.HOSTILE_GATES:
+                    family = "claude" if gate == "G3" else "qwen"
+                    qualified = self.results / "qualification" / f"{gate}.json"
+                    eligibility = fixture_qualification(
+                        gate, self.versions[gate], family, gate, self.packet, self.packet_raw, REVISION
+                    )
+                    run.write_json(qualified, eligibility)
+                    raw = path.read_bytes()
+                    record = fixture_hostile_receipt(
+                        record, eligibility, run.tracked_digest(qualified.read_bytes()), run.json_object(raw), raw
+                    )
                 if gate == "G2":
                     record["kit_manifest_sha256"] = run.manifest_digest(self.manifest)
                 run.write_json(self.results / gate / path.name, record)
