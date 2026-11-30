@@ -11,7 +11,7 @@ downloads.** Rules: `AGENTS.md`, `CLAUDE.md`. **No app-code changes.** Every res
 and every report states what the simulator does not model. Work in order. When a task is committed, start the next
 one (standing order). Branch each from the previous one so `tools/meshsim-eval/` carries forward.
 
-**ORDER NOW (Claude, 11-29 20:30):** **Re-architecture (owner 11-29 20:30, CLAUDE.md "Card-first architecture"): answers are written at build time as verified cards; the phone only matches questions to cards or sources.** One goal, three numbers: coverage (questions with the right card), **wrong cards = 0**, **planted errors caught = 100%** on fresh rounds. **Stopped:** all research into making the phone write safe answers (`eval-sweep-1`, PC parity, answer checkers, quote-first, model comparisons); the test sets stay frozen for future models. Never merge or push; build on other lanes' branches with `git show` or by basing your branch on theirs. One commit per unit; check in as usual; never idle while a loop has units. **Lane E = the card factory.** Order: finish `card-redraft-6` → **`question-bank-1`** → **`card-factory-N`** (loop) → `card-radio-N` for new cards. **Claude 20:55:** `question-bank-1` now uses real wording datasets and voice/typo tools (below). **Claude 21:15:** the question bank and cards now use lay terms and noise (below); also fetch **PEMAT**.
+**ORDER NOW (Claude, 11-29 20:30):** **Re-architecture (owner 11-29 20:30, CLAUDE.md "Card-first architecture"): answers are written at build time as verified cards; the phone only matches questions to cards or sources.** One goal, three numbers: coverage (questions with the right card), **wrong cards = 0**, **planted errors caught = 100%** on fresh rounds. **Stopped:** all research into making the phone write safe answers (`eval-sweep-1`, PC parity, answer checkers, quote-first, model comparisons); the test sets stay frozen for future models. Never merge or push; build on other lanes' branches with `git show` or by basing your branch on theirs. One commit per unit; check in as usual; never idle while a loop has units. **Lane E = the card factory.** Order: finish `card-redraft-6` → **`question-bank-1`** → **`card-factory-N`** (loop) → `card-radio-N` for new cards. **Claude 20:55:** `question-bank-1` now uses real wording datasets and voice/typo tools (below). **Claude 21:15:** the question bank and cards now use lay terms and noise (below); also fetch **PEMAT**. **Claude 11-30 06:20:** keep going with `card-factory-N`, with two rules from Lane B's test (below).
 
 | # | Task | Spec |
 |---|---|---|
@@ -276,3 +276,15 @@ name things). For voice variants, mix noise with FFmpeg before transcribing, for
 -filter_complex amix=inputs=2:duration=first out.wav` (pink or brown noise for wind and road; vary the amplitude). Fetch
 the **AHRQ PEMAT** guide (PEMAT-P) as a browser copy (ahrq.gov answers scripted downloads with 403) into
 `C:/Users/ccie5/StudioProjects/Bastion/tools/kit/pc-eval/vocab/pemat/` with `SOURCE.txt` (URL, date, SHA-256) for Lane D's G6.
+
+## `card-factory-N` rules from the matcher test (11-30)
+
+Lane B's test of `card-factory-1`: of the 129 questions you enrolled as asks, the card body answered **110**. The other 19
+were 12 requests for a source ("which official guide covers evacuation?"), which the card does not give, and 7 with
+conditions the card does not address (unknown road conditions, a child with vague symptoms, severe pregnancy pain without
+bleeding).
+1. **Enrol a question as an ask only when the card's answer fully answers it.** Source requests are not asks: tag them
+   `"use": "source-lookup"` in the bank (the phone answers those with "read these").
+2. **Near misses:** for every card, tag 5 to 10 bank questions on the same topic that the card does **not** answer with
+   `"near_miss_of": "<card-id>"` (for example "how do I build an emergency toilet" for a hand-washing card). Lane B trains
+   the matcher on them as hard negatives. Build half only, as before.

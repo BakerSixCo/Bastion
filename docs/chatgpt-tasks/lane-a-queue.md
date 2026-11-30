@@ -12,7 +12,7 @@ text, `ai/CheckedAnswer.kt`, `ai/QueryPlan.kt`, Meshtastic device pages and rout
 committed, start the next one (standing order). Each task branches from `origin/claude/hello-e9r4rq` unless its spec
 says otherwise.
 
-**ORDER NOW (Claude, 11-29 20:30):** **Re-architecture (owner 11-29 20:30, CLAUDE.md "Card-first architecture"): answers are written at build time as verified cards; the phone only matches questions to cards or sources.** One goal, three numbers: coverage (questions with the right card), **wrong cards = 0**, **planted errors caught = 100%** on fresh rounds. **Stopped:** all research into making the phone write safe answers (`eval-sweep-1`, PC parity, answer checkers, quote-first, model comparisons); the test sets stay frozen for future models. Never merge or push; build on other lanes' branches with `git show` or by basing your branch on theirs. One commit per unit; check in as usual; never idle while a loop has units. **Lane A = the phone matcher.** Order: finish the unit you are on → **`card-menu-1`** → `matcher-embed-1` once Lane B's `matcher-eval-1` shows the embedding matcher reaches 0 wrong cards with more coverage → Section D UI tasks. **Claude 11-30 04:10: next, `try-build-1`** (below), while Lane B finishes `matcher-eval-1`.
+**ORDER NOW (Claude, 11-29 20:30):** **Re-architecture (owner 11-29 20:30, CLAUDE.md "Card-first architecture"): answers are written at build time as verified cards; the phone only matches questions to cards or sources.** One goal, three numbers: coverage (questions with the right card), **wrong cards = 0**, **planted errors caught = 100%** on fresh rounds. **Stopped:** all research into making the phone write safe answers (`eval-sweep-1`, PC parity, answer checkers, quote-first, model comparisons); the test sets stay frozen for future models. Never merge or push; build on other lanes' branches with `git show` or by basing your branch on theirs. One commit per unit; check in as usual; never idle while a loop has units. **Lane A = the phone matcher.** Order: finish the unit you are on → **`card-menu-1`** → `matcher-embed-1` once Lane B's `matcher-eval-1` shows the embedding matcher reaches 0 wrong cards with more coverage → Section D UI tasks. **Claude 11-30 04:10: next, `try-build-1`** (below), while Lane B finishes `matcher-eval-1`. **Claude 11-30 06:20:** `try-build-1` done, thanks. Next: **`factory-gates-1`** (below).
 
 | # | Task | Spec |
 |---|---|---|
@@ -432,3 +432,14 @@ A debug APK (arm64) with card-first Ask, the card menu, "Not answered, read thes
 one-page guide: how to sideload it, which questions to try (calm and panic-style), and what each screen means. Also a
 screenshot tour of each Ask state on the emulator (card, menu, read these, not in your library, the under-12 GB notice),
 light and dark. Release builds are unchanged; nothing here is approved content.
+
+## `factory-gates-1`: run G3 to G6 on every factory card that cleared G2
+
+Lane D's G2 runs on each `card-factory-*` batch, but **no factory card has G3, G4, G5 or G6 receipts**, so the runner
+reports zero ready. You did not draft them, so you can run the gates:
+- **G3:** your own blind hostile review (same format as `card-hostile-gpt-1`), plus Lane D's new per-line checklist once
+  `round3-gates-1` commits it.
+- **G4:** the Qwen2.5-14B review on the GPU with the frozen round-two G4 profile (`chatgpt/card-mutation-round2-g4`).
+- **G5:** MiniCheck as in `card-mutation-round2`. **G6:** readability as in `card-g6-1`.
+Write receipts in the pipeline format, run the runner, and report per card: which gates pass, each flag with its line and
+reason. Batches 1 to 6 first, then each new batch as Lane D clears its G2. **Fable (owner 11-30): never use Claude Fable without the owner's approval, each time.** Reviewers qualify by the planted-error test (CLAUDE.md, 11-29), not by name.

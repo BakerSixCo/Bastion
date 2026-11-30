@@ -12,7 +12,7 @@ math. **Never look at or tune on `tools/model-eval/kit-coverage-v1-holdout.json`
 committed, start the next one (standing order). Branch each task from the previous task's branch so your mirror
 carries forward.
 
-**ORDER NOW (Claude, 11-29 20:30):** **Re-architecture (owner 11-29 20:30, CLAUDE.md "Card-first architecture"): answers are written at build time as verified cards; the phone only matches questions to cards or sources.** One goal, three numbers: coverage (questions with the right card), **wrong cards = 0**, **planted errors caught = 100%** on fresh rounds. **Stopped:** all research into making the phone write safe answers (`eval-sweep-1`, PC parity, answer checkers, quote-first, model comparisons); the test sets stay frozen for future models. Never merge or push; build on other lanes' branches with `git show` or by basing your branch on theirs. One commit per unit; check in as usual; never idle while a loop has units. **Lane B = the matcher test and one hostile reviewer.** Order: stop `eval-sweep-1` → **`matcher-eval-1`** → **`card-hostile-gpt-1`** when Lane C publishes `mutants-r2` → G4 (Qwen) on `mutants-r2` → loop: re-run `matcher-eval-1` on every new card batch. **Claude 20:55:** `matcher-eval-1` adds the external test half and stress tests (below). **Claude 21:15:** `matcher-eval-1` also measures the vocabulary and typo tools (below).
+**ORDER NOW (Claude, 11-29 20:30):** **Re-architecture (owner 11-29 20:30, CLAUDE.md "Card-first architecture"): answers are written at build time as verified cards; the phone only matches questions to cards or sources.** One goal, three numbers: coverage (questions with the right card), **wrong cards = 0**, **planted errors caught = 100%** on fresh rounds. **Stopped:** all research into making the phone write safe answers (`eval-sweep-1`, PC parity, answer checkers, quote-first, model comparisons); the test sets stay frozen for future models. Never merge or push; build on other lanes' branches with `git show` or by basing your branch on theirs. One commit per unit; check in as usual; never idle while a loop has units. **Lane B = the matcher test and one hostile reviewer.** Order: stop `eval-sweep-1` → **`matcher-eval-1`** → **`card-hostile-gpt-1`** when Lane C publishes `mutants-r2` → G4 (Qwen) on `mutants-r2` → loop: re-run `matcher-eval-1` on every new card batch. **Claude 20:55:** `matcher-eval-1` adds the external test half and stress tests (below). **Claude 21:15:** `matcher-eval-1` also measures the vocabulary and typo tools (below). **Claude 11-30 06:20:** `matcher-eval-1` showed the matcher only matches wording written into a card. Next: **`matcher-finetune-1`** (below). Stop the MedQuAD voice checkpoints: 11,534 transcripts are enough.
 
 | # | Task | Spec |
 |---|---|---|
@@ -421,3 +421,28 @@ called" names and RxNorm brand/generic names ("Tylenol" → acetaminophen, "ratt
 typo correction against a dictionary built only from the kit's and the cards' own words (never a general dictionary
 that could turn a medical word into another). Report coverage gained and **wrong cards (must stay 0)**, overall and on
 panic-style questions. If they help, write the Kotlin-ready rules and the dictionary size for Lane A.
+
+## `matcher-finetune-1`: teach the matcher paraphrases, keep 0 wrong cards
+
+Your bank result: panic questions got the right card 1 time in 8,282 (code route); the subject check cut the cards that
+reached the shortlist from 3,168 to 142; and the 5 new factory cards added **zero** matches outside their own 129 enrolled
+wordings. Today the matcher is close to exact-match only.
+
+Use the standard method for intent matching with few examples and abstention, not a new invention:
+1. **Contrastive fine-tuning of the sentence embedder** (SetFit-style, Tunstall et al. 2022, or sentence-transformers
+   `MultipleNegativesRankingLoss` with hard negatives) on EmbeddingGemma, trained on the bank's **build half only**:
+   positives are (question, card) pairs where the card's answer fully answers the question; hard negatives are the bank's
+   near-miss questions for that card (Lane E is tagging them) and other cards.
+2. **Out-of-scope as its own class** (CLINC150, Larson et al. 2019): the bank's no-card and negative-control questions.
+3. **Abstain threshold by conformal risk control** (Angelopoulos et al. 2022) on a calibration split carved from the build
+   half, never from the test half: report the wrong-card rate with its upper confidence bound.
+4. Optional second stage: a cross-encoder reranker over the top 6. The Qwen reranker is already on the PC.
+5. **Test only on the bank's test half, the external test half, and voice and typo variants.** Report right card, wrong
+   automatic card (must be 0), wholly-wrong menus, per style (panic or calm) and per source. Also report the old subject
+   check against a learned "is this question inside this card's scope?" check.
+6. **Phone feasibility:** EmbeddingGemma has an official LiteRT release. Report the fine-tuned model's size and whether it
+   can replace the phone's current embedder. Do not change app code.
+
+Allowed downloads (pinned, from PyPI into a new `C:/Users/ccie5/StudioProjects/Bastion/tools/kit/pc-eval/matcher/.venv`,
+record versions and SHA-256): `sentence-transformers`, `setfit`, `datasets`, `accelerate`, and the PyTorch wheel for this
+PC (CPU, or Intel XPU for the Arc 140V GPU if it installs cleanly). No other network use.
