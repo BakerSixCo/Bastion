@@ -5,7 +5,9 @@ from collections import Counter
 from dataclasses import asdict
 from pathlib import Path
 import re
+import sys
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 import run as pipeline
 import source_checks as checks
 
