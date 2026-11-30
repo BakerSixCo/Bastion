@@ -102,6 +102,17 @@ Qwen3.5 4B resumed on the same ordered prefix. Two more planted reviews complete
 
 Gemma E4B's old pilot receipts identified runner `92737cb5`. The current frozen runner is `fb310f1e`. The diff between the two versions only adds explicit local imports for isolated Python. I kept the earlier pilot separate and reran the first fixtures into a new output directory. The earlier three errors and finding lists were reproduced exactly. In the six current-runner attempts, two of five planted reviews were structurally valid and three were unavailable. The one control produced a valid checklist with false flags. Gemma E4B identified the keyed A7 duration mismatch against Q6 in `card-r2-03d8e98be5f3c3130bb6d337`, the same case caught by E2B and already credited to G1, G2 and G3. That gives one attributable catch and zero additional combined catches in this slice. The runner was stopped for factory batch 26 and no Lane D inference process remained.
 
+The frozen E4B replay reached 18 attempts before batch 27. Three newly attributable findings identify the changed A7 measurement in `card-r2-0504beccac42f20d5fe8b9dc`, the loss of the original A1 partner condition in `card-r2-06843ec14b483ec9f0826b12`, and the A2 chemical-contamination limitation lost in `card-r2-06c226b36158b2269b2b1a41`. The released attribution already credits existing gates for each. The total is four attributable catches, zero added combined catches and one observed control false flag. The other control returned invalid output. I stopped the runner and verified that no Lane D inference process remained.
+
+| Frozen checkpoint | Saved attempts | Valid planted / attempted | Attributable catches | False flags / valid controls | Added combined catches |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Gemma E2B | 25 | 10 / 21 | 1 | 2 / 2 | 0 |
+| Gemma E4B | 18 | 10 / 16 | 4 | 1 / 1 | 0 |
+| Qwen2.5 14B | 9 | 4 / 8 | 0 | 0 / 1 | 0 |
+| Qwen3.5 4B | 5 | 0 / 4 | 0 | 0 / 0 | 0 |
+
+These are ordered prefixes of different sizes. The full comparison, especially the control rate, remains pending.
+
 ## Verification
 
 - Compiled the Python pipeline modules and invoked all five changed or dependent CLIs with isolated Python and `--help`.
