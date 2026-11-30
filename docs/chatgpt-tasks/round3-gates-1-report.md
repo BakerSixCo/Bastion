@@ -167,6 +167,8 @@ Gemma E4B reached 55 frozen cases before radio revision 12. All three new valid 
 
 Gemma E4B reached 60 cases before the pet-medication radio correction. Five further planted attempts produced two valid checklists and three unavailable responses. The two valid reviews missed the keyed historic replacements. Aggregate counts are 29 valid and 22 unavailable planted reviews, and five valid and four unavailable controls. There are still five attributable catches and zero added combined catches. I stopped the runner and verified that no Lane D inference process remained.
 
+Gemma E4B reached 67 frozen reviews. Of 55 planted reviews, 32 were structurally valid and 23 were unavailable. Of 12 unchanged controls, seven were valid and five were unavailable. The new valid planted reviews missed the order change, restated the changed quantity without identifying the source mismatch, and missed the historic substitution, respectively. The new valid avalanche control claimed that the display omitted slope and recent avalanche indicators that appear in A1. The new valid altitude control restated the existing A2 symptom condition as a finding. These examples establish false findings on both controls. Across the 67 reviews, the five attributable catches were all covered by earlier gates, giving zero added combined catches. All 67 receipt fixture digests and the packet digest matched the released round-two packet.
+
 ## Verification
 
 - Compiled the Python pipeline modules and invoked all five changed or dependent CLIs with isolated Python and `--help`.
