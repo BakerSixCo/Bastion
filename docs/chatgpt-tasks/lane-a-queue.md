@@ -491,3 +491,12 @@ Lane E is adding **Trail Sense** (MIT, open source; compass, barometer storm war
 with SOS, whistle) to the kit as a companion app, because the project rule is to reuse maintained apps. Before building
 anything, install it on the emulator and list which signalling it already does. Build only what it lacks (most likely
 Morse text sent by light or tone and typed back), or close the task with that list if nothing is missing.
+
+## `inreach-handoff-1` (low priority, after `share-1`): send by satellite through Garmin Messenger
+
+The owner is buying a Garmin inReach (CLAUDE.md Mesh notes, exception of 11-30). Build the same door as `mesh/MeshBridge`:
+a **Send by satellite** action that composes text from computed sources only (position and time from `nav/Nav`, a status
+the user picks or types, or a card's approved radio text), shows the exact text and its length, and hands it to the
+Garmin Messenger app with an Android share (if that app accepts shared text) or copies it to the clipboard with an
+instruction, never sends by itself. No AI-written text. No notification reading, no Bluetooth, no Garmin SDK. Test on the
+emulator with a stand-in receiving app; label the real Garmin app untested until the device arrives.
