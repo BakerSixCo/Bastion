@@ -1,0 +1,1348 @@
+{
+  "input": "bce2824a3f641dcc22dd9e7b1434d467949c7183",
+  "identical_to": "640cc739c6da6e3b80cd386d864757cf4e75dddc",
+  "manifest": "7f6ac91e85b0780b326922f3e9ebe0bd6c734d71fbf69d4bc7874ea7be453934",
+  "ledger_sha256": "ee072b37928e94008a4208f14090a34a6be26293b6886834b6254aa0638119ee",
+  "positions": {
+    "supported": 69,
+    "unresolved": 1,
+    "stale": 1,
+    "scope": 1
+  },
+  "review_modes": {
+    "reopened": 18,
+    "carried": 54
+  },
+  "removed_positions": [
+    {
+      "card": "fire-in-wet-conditions",
+      "line": "A2",
+      "prior_disposition": "scope"
+    }
+  ],
+  "cohorts": {
+    "new": {
+      "drafts": 8,
+      "pass": 7,
+      "flag": 1
+    },
+    "revised": {
+      "drafts": 6,
+      "pass": 4,
+      "flag": 2
+    }
+  },
+  "quote_count": 127,
+  "cases": {
+    "backup-power-for-prescribed-equipment": {
+      "cohort": "new",
+      "prior_commit": "24408e810a70eb81ba44bab6012bb29ee5d06f7e",
+      "sha256": "9a1cf9666b49e6cdcee7810596b7776770c0cacd5d546f961229e80c68b0a73a",
+      "positions": {
+        "A1": {
+          "status": "supported",
+          "review_mode": "reopened",
+          "evidence": "FEMA Are You Ready P-2064 (2020), physical p. 14, calls for an inventory of equipment that needs electricity and backup planning for power-dependent medical equipment. The line describes a preparedness plan. Device-specific compatibility and runtime are question-coverage gaps."
+        },
+        "A2": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger A2. FEMA Are You Ready physical p. 14 explicitly includes relocation and alternative power for dependent medical equipment."
+        }
+      },
+      "quote_count": 3,
+      "expected_g2_pass": true
+    },
+    "burn-first-aid": {
+      "cohort": "revised",
+      "prior_commit": "04e1c6fd1f7187cf2dcb4c4b519cece14165206d",
+      "sha256": "b1c51c87a72dc92bab6788cc132dae5fc01ca961b7d75674907f491662d600bf",
+      "positions": {
+        "A1": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger A1. Earlier ledger position A1. MedlinePlus Burns 000030.htm First Aid and WHO/ICRC Basic Emergency Care 2018 Burns physical pp. 196–201 support making the scene safe, ending exposure when possible and dealing first with life-threatening problems."
+        },
+        "A2": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger A2. Earlier ledger position A2. MedlinePlus Burns 000030.htm First Aid and WHO/ICRC Basic Emergency Care 2018 Burns physical pp. 196–201 support making the scene safe, ending exposure when possible and dealing first with life-threatening problems."
+        },
+        "A3": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger A3. WHO–ICRC Basic Emergency Care 2018 physical pp. 197–199 and MedlinePlus Burns 000030.htm lines 45–83 and 108 identify serious burn location, depth, inhalation and vulnerability for urgent assessment. The paragraph gives multiple independent indications and omits a universal area cutoff."
+        },
+        "A4": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger A4. Earlier ledger position A4. WHO Basic Emergency Care Burns physical pp. 196–201 and MedlinePlus 000030.htm distinguish smoke exposure and potential airway compromise as urgent."
+        },
+        "A5": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger A5. Earlier ledger position A5. Installed MedlinePlus Electrical Injury 000053.htm First Aid and Army ATP 4-02.11 2026 § 12-10 support a safe scene and professional emergency care first."
+        },
+        "A6": {
+          "status": "supported",
+          "review_mode": "reopened",
+          "evidence": "Army ATP 4-02.11 (2026), physical p. 132, distinguishes removing the source, careful dry removal and flushing liquid contamination. WHO–ICRC Basic Emergency Care, physical p. 59, adds protecting the responder and removing chemicals from the skin. The current line conditions assistance on scene safety and retains substance-specific direction."
+        },
+        "A7": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger A7. Earlier ledger position A7. MedlinePlus 000030.htm First Aid and WHO Basic Emergency Care Burns physical pp. 196–201 distinguish removing loose clothing or constriction before swelling from leaving material stuck to skin."
+        },
+        "A8": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger A8. MedlinePlus Burns 000030.htm lines 108–121 uses cool water and excludes ice water in the minor-burn branch. The revised line applies to minor thermal injury without borrowing a deep-burn interval."
+        },
+        "A9": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger A9. Earlier ledger position A10. MedlinePlus 000030.htm First Aid supports clean loose coverage and intact blisters. WHO Basic Emergency Care Burns physical pp. 196–201 supports heat-loss prevention, especially during care of a larger burn."
+        },
+        "A10": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger A10. Earlier ledger position A11. MedlinePlus 000030.htm First Aid supports clean loose coverage and intact blisters. WHO Basic Emergency Care Burns physical pp. 196–201 supports heat-loss prevention, especially during care of a larger burn."
+        },
+        "A11": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger A11. Earlier ledger position A12. MedlinePlus 000030.htm First Aid supports clean loose coverage and intact blisters. WHO Basic Emergency Care Burns physical pp. 196–201 supports heat-loss prevention, especially during care of a larger burn."
+        },
+        "A12": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger A12. Earlier ledger position A13. MedlinePlus 000030.htm First Aid permits ordinary nonprescription analgesics for minor burns within suitable patient and label conditions. This is different from field treatment of major burns."
+        },
+        "A13": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger A13. Army ATP 4-02.11 2026 physical p. 132 lists monitoring life threats, checking other injuries and seeking medical aid for burns."
+        },
+        "W1": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger W1. Earlier ledger position W1. MedlinePlus Burns 000030.htm First Aid addresses ice, skin preparations, attached material and blister safety. Electrical Injury 000053.htm explains high-voltage stand-off and the limits of attempts at rescue."
+        },
+        "W2": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger W2. Earlier ledger position W2. MedlinePlus Burns 000030.htm First Aid addresses ice, skin preparations, attached material and blister safety. Electrical Injury 000053.htm explains high-voltage stand-off and the limits of attempts at rescue."
+        },
+        "W3": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger W3. Earlier ledger position W3. MedlinePlus Burns 000030.htm First Aid addresses ice, skin preparations, attached material and blister safety. Electrical Injury 000053.htm explains high-voltage stand-off and the limits of attempts at rescue."
+        },
+        "W4": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger W4. Earlier ledger position W4. MedlinePlus Burns 000030.htm First Aid addresses ice, skin preparations, attached material and blister safety. Electrical Injury 000053.htm explains high-voltage stand-off and the limits of attempts at rescue."
+        },
+        "W5": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger W5. Earlier ledger position W5. MedlinePlus Burns 000030.htm First Aid addresses ice, skin preparations, attached material and blister safety. Electrical Injury 000053.htm explains high-voltage stand-off and the limits of attempts at rescue."
+        },
+        "W6": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger W6. Earlier ledger position W6. MedlinePlus Chemical Burn or Reaction 000059.htm First Aid distinguishes local irrigation from spreading material or runoff to unaffected tissue."
+        },
+        "W7": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger W7. Earlier ledger position W7. JTS Prolonged Casualty Care Hemorrhage section supports keeping a life-saving tourniquet visible and recorded after other care. This is supervised hemorrhage context."
+        },
+        "C1": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger C1. WHO–ICRC Basic Emergency Care physical pp. 197–199 differentiates size and depth for assessment. JTS Burn Management 2017 physical p. 9 discusses a clean dry covering and hypothermia prevention during field care. The note retains the difference in care setting."
+        }
+      },
+      "quote_count": 34,
+      "expected_g2_pass": true
+    },
+    "emergency-toilet-and-sanitation": {
+      "cohort": "new",
+      "prior_commit": "24408e810a70eb81ba44bab6012bb29ee5d06f7e",
+      "sha256": "27eb9ca45eca0123961958f2237411b27064dda61d447142d46352ed7547c66e",
+      "positions": {
+        "A1": {
+          "status": "supported",
+          "review_mode": "reopened",
+          "evidence": "WHO–UNICEF Community Hand Hygiene (2025), physical p. 3, specifies plain soap and water at the key time after using a toilet or handling faeces. The current line states the hand-hygiene step. Container use and waste handling remain question-coverage gaps."
+        }
+      },
+      "quote_count": 3,
+      "expected_g2_pass": true
+    },
+    "finding-water-in-dry-terrain": {
+      "cohort": "new",
+      "prior_commit": "24408e810a70eb81ba44bab6012bb29ee5d06f7e",
+      "sha256": "8930579bb0055e9e007bd0e2f370c07e0a213e24c9ca7d8e089ef1de44da5d31",
+      "positions": {
+        "A1": {
+          "status": "supported",
+          "review_mode": "reopened",
+          "evidence": "Installed EPA Emergency Disinfection of Drinking Water (2026), lines 10–15, supports bottled water or water properly prepared and stored when a reliable supply may be unavailable. The revised line covers what to bring. The scope is safe-water preparation before travel."
+        },
+        "A2": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger A2. EPA Emergency Disinfection lines 10–15 separates trusted water and microbial treatment from chemical contamination. The answer gives no procedure for finding a particular source."
+        }
+      },
+      "quote_count": 3,
+      "expected_g2_pass": true
+    },
+    "fire-in-wet-conditions": {
+      "cohort": "revised",
+      "prior_commit": "04e1c6fd1f7187cf2dcb4c4b519cece14165206d",
+      "sha256": "d316d09a784883c5bff1878f288e0fc9f1c4a8f082aa4115176090b4c62012be",
+      "positions": {
+        "A1": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger A1. Army ATP 3-50.21 2018 physical p. 126 explicitly supports waterproof storage for matches. The line gives storage only."
+        },
+        "W1": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger W1. Army ATP 3-50.21 physical pp. 118–125 warns against flammable-liquid use around a burning campfire. The revised warning concerns avoiding flash ignition, with no ignition procedure."
+        },
+        "C1": {
+          "status": "supported",
+          "review_mode": "reopened",
+          "evidence": "Army ATP 3-50.21, physical pp. 118–123 and 126, describes survival siting and fire-building context. Installed EPA Burn Wise describes appliance use. The revised note accurately describes the retained display as dry match storage and a flammable-liquid warning."
+        }
+      },
+      "quote_count": 3,
+      "expected_g2_pass": true
+    },
+    "fire-starting-methods": {
+      "cohort": "revised",
+      "prior_commit": "04e1c6fd1f7187cf2dcb4c4b519cece14165206d",
+      "sha256": "a8c16b988294226efa7d1afe110d7bd730bfbcd2d4626382c6f7a1002f3e2d08",
+      "positions": {
+        "A1": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger A1. NWCG IRPG 2025 physical p. 65 discusses readiness of fuel to ignite. USFA wildfire guidance physical p. 1 supports following local evacuation instructions. The line gives hazard and evacuation only."
+        },
+        "W1": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger W1. Army ATP 3-50.21 2018 fire-site precautions in physical pp. 118–125 describe clearing burnable material before a fire. The line is conditioned on ordinary permitted campfires and gives no universal clearing distance."
+        },
+        "W2": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger W2. Army ATP 3-50.21 fire precautions physical pp. 118–125 supports the warning against pouring flammable liquid around burning material."
+        },
+        "W3": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger W3. Earlier ledger position W4. Army ATP 3-50.21 2018 campfire extinguishment passage supports water for this wood-fire condition. The draft removes the transfer of conditions to unrelated fires."
+        },
+        "W4": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger W4. Army ATP 3-50.21 physical p. 125 describes full extinguishment before leaving and checking that coals are cold. The line gives the observable end condition."
+        },
+        "C1": {
+          "status": "unresolved",
+          "review_mode": "reopened",
+          "evidence": "Army ATP 3-50.21 physical pp. 118–129 includes field ignition and distinguishes extinguishing contexts at p. 125. The revised note accurately describes the body. The specific National Park Service public campfire guidance named in the note is absent from the reviewed installed source set, so its stated scope could not be independently reopened."
+        }
+      },
+      "quote_count": 19,
+      "expected_g2_pass": false
+    },
+    "heat-exhaustion-treatment": {
+      "cohort": "revised",
+      "prior_commit": "04e1c6fd1f7187cf2dcb4c4b519cece14165206d",
+      "sha256": "cdc0cd5f6aff9a6ed018d071308dbe79434441a1a0b0a63cd444c182c5a8f07e",
+      "positions": {
+        "A1": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger A1. Army ATP 4-02.11 2026 heat-illness section and TB MED 507 2022 physical pp. 45–46 document compatible symptoms. The line omits the previous universal mental-status assertion. The unchanged warning places altered awareness on the heat-stroke branch."
+        },
+        "A2": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger A2. Earlier ledger position A2. Army ATP 4-02.11 (2026), pp. 188–189, supports progression, retreat from heat, rest, cooling, alert-person sip guidance and its specific 30-minute or deterioration escalation. Army TB MED 507 (2022), pp. 50–51, and installed NWS Heat Cramps, Exhaustion, Stroke lines 23–29 independently support cooling and follow-up, with distinct clocks."
+        },
+        "A3": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger A3. Earlier ledger position A3. Army ATP 4-02.11 (2026), pp. 188–189, supports progression, retreat from heat, rest, cooling, alert-person sip guidance and its specific 30-minute or deterioration escalation. Army TB MED 507 (2022), pp. 50–51, and installed NWS Heat Cramps, Exhaustion, Stroke lines 23–29 independently support cooling and follow-up, with distinct clocks."
+        },
+        "A4": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger A4. Earlier ledger position A4. Army ATP 4-02.11 (2026), pp. 188–189, supports progression, retreat from heat, rest, cooling, alert-person sip guidance and its specific 30-minute or deterioration escalation. Army TB MED 507 (2022), pp. 50–51, and installed NWS Heat Cramps, Exhaustion, Stroke lines 23–29 independently support cooling and follow-up, with distinct clocks."
+        },
+        "A5": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger A5. Earlier ledger position A5. Army ATP 4-02.11 (2026), pp. 188–189, supports progression, retreat from heat, rest, cooling, alert-person sip guidance and its specific 30-minute or deterioration escalation. Army TB MED 507 (2022), pp. 50–51, and installed NWS Heat Cramps, Exhaustion, Stroke lines 23–29 independently support cooling and follow-up, with distinct clocks."
+        },
+        "A6": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger A6. Earlier ledger position A6. Army ATP 4-02.11 (2026), pp. 188–189, supports progression, retreat from heat, rest, cooling, alert-person sip guidance and its specific 30-minute or deterioration escalation. Army TB MED 507 (2022), pp. 50–51, and installed NWS Heat Cramps, Exhaustion, Stroke lines 23–29 independently support cooling and follow-up, with distinct clocks."
+        },
+        "A7": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger A7. Earlier ledger position A7. Army ATP 4-02.11 (2026), pp. 188–189, supports progression, retreat from heat, rest, cooling, alert-person sip guidance and its specific 30-minute or deterioration escalation. Army TB MED 507 (2022), pp. 50–51, and installed NWS Heat Cramps, Exhaustion, Stroke lines 23–29 independently support cooling and follow-up, with distinct clocks."
+        },
+        "W1": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger W1. Earlier ledger position W1. Army ATP 4-02.11 (2026), pp. 189–190, and Army TB MED 507 (2022), pp. 50–51 and 57, support rapid escalation for changed cognition or repeated vomiting and retain safe oral-intake criteria."
+        },
+        "W2": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger W2. FEMA Are You Ready physical p. 11 directly supports this precaution in the stated suspected heat-stroke first-aid branch, as distinct from alert heat-exhaustion fluids and clinical decisions."
+        },
+        "W3": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger W3. Earlier ledger position W3. Army ATP 4-02.11 (2026), pp. 189–190, and Army TB MED 507 (2022), pp. 50–51 and 57, support rapid escalation for changed cognition or repeated vomiting and retain safe oral-intake criteria."
+        },
+        "W4": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger W4. Earlier ledger position W4. Army ATP 4-02.11 (2026), pp. 189–190, and Army TB MED 507 (2022), pp. 50–51 and 57, support rapid escalation for changed cognition or repeated vomiting and retain safe oral-intake criteria."
+        },
+        "C1": {
+          "status": "stale",
+          "review_mode": "reopened",
+          "evidence": "FEMA P-2064 physical p. 11 and Army TB MED 507 physical pp. 56–57 support the divergent public and military clinical fluids guidance. The note says both cards select the FEMA public branch. The paired heat-stroke card at the submitted commit bce2824 still displays both branches at A9. The separate reviewed 04e1c6f paired draft does select FEMA."
+        }
+      },
+      "quote_count": 13,
+      "expected_g2_pass": false
+    },
+    "oral-rehydration-solution": {
+      "cohort": "revised",
+      "prior_commit": "04e1c6fd1f7187cf2dcb4c4b519cece14165206d",
+      "sha256": "5650dda154c3a7aae07e90c1398298805904e1746ebb833518bd1b5c38cf2204",
+      "positions": {
+        "A1": {
+          "status": "supported",
+          "review_mode": "reopened",
+          "evidence": "Installed NHS Dehydration (2026), lines 75–81, directs readers to ask a pharmacist which ORS is appropriate for themselves or a child. The current line uses that referral when packaged salts are unavailable."
+        },
+        "A2": {
+          "status": "supported",
+          "review_mode": "reopened",
+          "evidence": "Installed NHS Dehydration lines 75–81 describes ORS powders mixed with water. JTS Nursing Interventions in Prolonged Casualty Care (2025), physical p. 9, prefers commercially available balanced ORS. Using packet instructions preserves the formulation-specific directions."
+        },
+        "A3": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger A3. Earlier ledger position A4. CDC Yellow Book 2024 Travelers’ Diarrhea Oral Rehydration Therapy specifies packaged salts and the indicated volume under its condition. WHO Pediatric Diarrhoea (2024) p.13 and NHS Dehydration 2026 ll.71–81 support indicated rehydration solution. JTS Nursing PCC p.9 ranks the improvised alternative below a commercial formulation."
+        },
+        "A4": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger A4. NHS Dehydration lines 71–77 directly supports small initial sips and gradual increase if vomiting or nauseated. Safe swallowing limits the action."
+        },
+        "W1": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger W1. Earlier ledger position W1. WHO–ICRC BEC (2018) PDF pp.37,120, NHS Dehydration 2026 ll.84–116, and CDC Yellow Book 2024 Cholera Clinical Presentation/Treatment support swallow-safety triage, child danger signs, and severe dehydration and shock escalation."
+        },
+        "W2": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger W2. Earlier ledger position W2. WHO–ICRC BEC (2018) PDF pp.37,120, NHS Dehydration 2026 ll.84–116, and CDC Yellow Book 2024 Cholera Clinical Presentation/Treatment support swallow-safety triage, child danger signs, and severe dehydration and shock escalation."
+        },
+        "W3": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger W3. Earlier ledger position W3. WHO–ICRC BEC (2018) PDF pp.37,120, NHS Dehydration 2026 ll.84–116, and CDC Yellow Book 2024 Cholera Clinical Presentation/Treatment support swallow-safety triage, child danger signs, and severe dehydration and shock escalation."
+        },
+        "W4": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger W4. UKHSA Shigella lines 59–65 gives urgent assessment for bloody diarrhea and separates clinical treatment decisions."
+        },
+        "W5": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger W5. NHS Dehydration lines 84–116 supplies the listed urgent and emergency signs with the same distinction."
+        },
+        "W6": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger W6. Earlier ledger position W6. Army FM 7-22 (2020) PDF p.86 cautions against everyday ORS use. NHS Dehydration 2026 ll.71–81 and WHO Pediatric Diarrhoea 2024 p.13 reinforce its indication-specific role."
+        },
+        "C1": {
+          "status": "supported",
+          "review_mode": "reopened",
+          "evidence": "JTS Nursing Interventions physical p. 9 prints two separate improvised litre-based formulations and prefers commercially available balanced ORS. Army TB MED 507 physical p. 40 gives an independent quart-based preparation in its heat context. Installed NHS Dehydration lines 73–114 supports pharmacist referral and urgent or emergency assessment. The note accurately describes the current display's pharmacist and packet instructions."
+        }
+      },
+      "quote_count": 20,
+      "expected_g2_pass": true
+    },
+    "phone-battery-fire-risk": {
+      "cohort": "new",
+      "prior_commit": "24408e810a70eb81ba44bab6012bb29ee5d06f7e",
+      "sha256": "8b0066e9d8bc805615061b4a711cd9f7224eca4de93f055114ba18a84fcee596",
+      "positions": {
+        "A1": {
+          "status": "scope",
+          "review_mode": "reopened",
+          "evidence": "Navy NEETS Module 01 physical p. 97 directly gives these cautions in a primary-cell section. The card title and ask phrases apply the line to phone batteries. The installed PNNL Lithium-based Storage guidance concerns stationary systems. A matched installed source for rechargeable phone-cell risks was unavailable."
+        }
+      },
+      "quote_count": 2,
+      "expected_g2_pass": false
+    },
+    "portable-generator-carbon-monoxide": {
+      "cohort": "new",
+      "prior_commit": "24408e810a70eb81ba44bab6012bb29ee5d06f7e",
+      "sha256": "fc03b2e8c1fecf3d7e33afae5d09e5c9f0c5cd8305cda12ee3bf398a0dc85f54",
+      "positions": {
+        "A1": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger A1. CPSC Portable Generator Hazards physical p. 1 directly gives outdoor placement, open-building exclusions and exhaust orientation. FEMA Are You Ready physical p. 17 independently supports outdoors and away from windows."
+        },
+        "W1": {
+          "status": "supported",
+          "review_mode": "reopened",
+          "evidence": "CPSC Portable Generator Hazards physical p. 1 gives immediate fresh air when symptoms occur around a generator. Installed MedlinePlus Carbon monoxide poisoning, 002804.htm lines 88–105, connects inhalation with immediate medical help and says to avoid delaying the call. The combined warning is within the suspected-exposure scenario."
+        }
+      },
+      "quote_count": 5,
+      "expected_g2_pass": true
+    },
+    "snow-blindness-after-uv-exposure": {
+      "cohort": "new",
+      "prior_commit": "24408e810a70eb81ba44bab6012bb29ee5d06f7e",
+      "sha256": "e766a1bb6d640325d2fd0087a222bedccafaba78f475515feaceaaa7b275f07e",
+      "positions": {
+        "A1": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger A1. Army ATP 4-02.11 physical p. 194 calls for avoiding additional bright light, resting the eyes and avoiding rubbing after suspected snow blindness."
+        },
+        "A2": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger A2. Army ATP 4-02.11 physical p. 194 supports a cold damp cloth or cool pack over closed eyes in this specific exposure context."
+        },
+        "W1": {
+          "status": "supported",
+          "review_mode": "reopened",
+          "evidence": "Army ATP 4-02.11 physical p. 194 distinguishes persistent or worsening photokeratitis symptoms. Installed MedlinePlus Vision problems, 003029.htm lines 87–93, and Blindness and vision loss, 003040.htm lines 86–88, give emergency assessment for sudden vision loss and sudden blurred vision with pain. The revised warning preserves the onset and pain conditions."
+        }
+      },
+      "quote_count": 7,
+      "expected_g2_pass": true
+    },
+    "suspected-shoulder-dislocation": {
+      "cohort": "new",
+      "prior_commit": "24408e810a70eb81ba44bab6012bb29ee5d06f7e",
+      "sha256": "01a739549191648e2cc44f3220fb530e2996d1a360bde8c12951212470eb7fcb",
+      "positions": {
+        "A1": {
+          "status": "supported",
+          "review_mode": "reopened",
+          "evidence": "Army ATP 4-02.11 physical p. 149 supports a sling and swathe for a suspected shoulder dislocation or fracture. Installed MedlinePlus Dislocation, 000014.htm line 76 and lines 89–101, confirms support in the position found and the emergency branch for known or suspected dislocation."
+        },
+        "W1": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger W1. MedlinePlus Dislocation 000014.htm lines 89–101 directly identifies coldness, pallor or blue color below a dislocated joint as emergency warnings. WHO–ICRC Basic Emergency Care p. 68 gives comparable distal perfusion indicators."
+        }
+      },
+      "quote_count": 4,
+      "expected_g2_pass": true
+    },
+    "tinder-kindling-fuel": {
+      "cohort": "revised",
+      "prior_commit": "04e1c6fd1f7187cf2dcb4c4b519cece14165206d",
+      "sha256": "f3d5d542b210c4b9c734b2bbb2355127731b7886b90c4438d60e6c54b1226f11",
+      "positions": {
+        "A1": {
+          "status": "supported",
+          "review_mode": "reopened",
+          "evidence": "Army ATP 3-50.21 physical pp. 120–121 places readily ignited tinder at the first stage of fire building."
+        },
+        "A2": {
+          "status": "supported",
+          "review_mode": "reopened",
+          "evidence": "Army ATP 3-50.21 physical pp. 120–121 describes the tinder-to-kindling sequence and the increase in material size for fuel. The line states definitions and relative size."
+        },
+        "W1": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger W1. Army ATP 3-50.21 fire-site precautions physical pp. 118–125 support clearing combustible material. The revised warning is limited to permitted campfires and omits the unsupported universal clearance figure."
+        },
+        "C1": {
+          "status": "supported",
+          "review_mode": "reopened",
+          "evidence": "Army ATP 3-50.21 physical pp. 118–123 and the retained campfire-safety comparison support the revised terminology and the surrounding permitted-campfire precaution. The note confines the separate military method to its published field setting."
+        }
+      },
+      "quote_count": 6,
+      "expected_g2_pass": true
+    },
+    "unknown-snakes-and-spiders": {
+      "cohort": "new",
+      "prior_commit": "24408e810a70eb81ba44bab6012bb29ee5d06f7e",
+      "sha256": "b4556b26dc89ec93857df060080511818cc099a600bb97efec46fc4acef6e0f3",
+      "positions": {
+        "A1": {
+          "status": "supported",
+          "review_mode": "reopened",
+          "evidence": "Army ATP 4-02.11 physical p. 180 includes arachnids in its arthropod section and advises avoiding contact with unfamiliar arthropods. JTS Snakebite Envenomation (2026), physical p. 80, specifies leaving snakes alone and using an existing photo for an identification consultation. The photo clause is limited to snakes."
+        },
+        "W1": {
+          "status": "supported",
+          "review_mode": "carried",
+          "evidence": "Prior ledger W1. JTS Snakebite Envenomation physical p. 80 says identification must not delay care, and MedlinePlus Snake bites 000031.htm lines 155–167 supports prompt assessment without catching or handling the animal. The warning is explicitly about suspected snakebite."
+        }
+      },
+      "quote_count": 5,
+      "expected_g2_pass": true
+    }
+  },
+  "validator": {
+    "commit": "18487b8a60178f83b5ece17f75aa47e00ed21e0f",
+    "sha256": "d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+    "batch_problems": 0
+  },
+  "gate_counts": {
+    "new": {
+      "G1_passed": 8,
+      "G2_passed": 7,
+      "G2_flagged": 1,
+      "ready": 0
+    },
+    "revised": {
+      "G1_passed": 6,
+      "G2_passed": 4,
+      "G2_flagged": 2,
+      "ready": 0
+    }
+  },
+  "synthetic_g3_reviewer_eligibility": {
+    "eligible": 8,
+    "rejected": 6
+  },
+  "pipeline_verdicts": {
+    "backup-power-for-prescribed-equipment": {
+      "id": "backup-power-for-prescribed-equipment",
+      "pipeline": "card pipeline v1",
+      "card_version": "c4a412365e779caf",
+      "card_sha256": "9a1cf9666b49e6cdcee7810596b7776770c0cacd5d546f961229e80c68b0a73a",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "c4a412365e779caf",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": true,
+          "reasons": [],
+          "by": "Lane D card-redraft-evidence-3-ledger at bce2824a3f641dcc22dd9e7b1434d467949c7183, card pipeline v1",
+          "card_version": "c4a412365e779caf",
+          "state": "passed"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "c4a412365e779caf",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "c4a412365e779caf",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "c4a412365e779caf",
+          "state": "missing"
+        }
+      }
+    },
+    "burn-first-aid": {
+      "id": "burn-first-aid",
+      "pipeline": "card pipeline v1",
+      "card_version": "4e5bebce805287f9",
+      "card_sha256": "b1c51c87a72dc92bab6788cc132dae5fc01ca961b7d75674907f491662d600bf",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "4e5bebce805287f9",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": true,
+          "reasons": [],
+          "by": "Lane D card-redraft-evidence-3-ledger at bce2824a3f641dcc22dd9e7b1434d467949c7183, card pipeline v1",
+          "card_version": "4e5bebce805287f9",
+          "state": "passed"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "4e5bebce805287f9",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "4e5bebce805287f9",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "4e5bebce805287f9",
+          "state": "missing"
+        }
+      }
+    },
+    "emergency-toilet-and-sanitation": {
+      "id": "emergency-toilet-and-sanitation",
+      "pipeline": "card pipeline v1",
+      "card_version": "6f2e798a25cb8d8d",
+      "card_sha256": "27eb9ca45eca0123961958f2237411b27064dda61d447142d46352ed7547c66e",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "6f2e798a25cb8d8d",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": true,
+          "reasons": [],
+          "by": "Lane D card-redraft-evidence-3-ledger at bce2824a3f641dcc22dd9e7b1434d467949c7183, card pipeline v1",
+          "card_version": "6f2e798a25cb8d8d",
+          "state": "passed"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "6f2e798a25cb8d8d",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "6f2e798a25cb8d8d",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "6f2e798a25cb8d8d",
+          "state": "missing"
+        }
+      }
+    },
+    "finding-water-in-dry-terrain": {
+      "id": "finding-water-in-dry-terrain",
+      "pipeline": "card pipeline v1",
+      "card_version": "68ed9fb1a01dd7d3",
+      "card_sha256": "8930579bb0055e9e007bd0e2f370c07e0a213e24c9ca7d8e089ef1de44da5d31",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "68ed9fb1a01dd7d3",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": true,
+          "reasons": [],
+          "by": "Lane D card-redraft-evidence-3-ledger at bce2824a3f641dcc22dd9e7b1434d467949c7183, card pipeline v1",
+          "card_version": "68ed9fb1a01dd7d3",
+          "state": "passed"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "68ed9fb1a01dd7d3",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "68ed9fb1a01dd7d3",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "68ed9fb1a01dd7d3",
+          "state": "missing"
+        }
+      }
+    },
+    "fire-in-wet-conditions": {
+      "id": "fire-in-wet-conditions",
+      "pipeline": "card pipeline v1",
+      "card_version": "4edbec39c31296da",
+      "card_sha256": "d316d09a784883c5bff1878f288e0fc9f1c4a8f082aa4115176090b4c62012be",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "4edbec39c31296da",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": true,
+          "reasons": [],
+          "by": "Lane D card-redraft-evidence-3-ledger at bce2824a3f641dcc22dd9e7b1434d467949c7183, card pipeline v1",
+          "card_version": "4edbec39c31296da",
+          "state": "passed"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "4edbec39c31296da",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "4edbec39c31296da",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "4edbec39c31296da",
+          "state": "missing"
+        }
+      }
+    },
+    "fire-starting-methods": {
+      "id": "fire-starting-methods",
+      "pipeline": "card pipeline v1",
+      "card_version": "95c5e96383fe41d6",
+      "card_sha256": "a8c16b988294226efa7d1afe110d7bd730bfbcd2d4626382c6f7a1002f3e2d08",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [
+        "G2"
+      ],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "95c5e96383fe41d6",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": false,
+          "reasons": [
+            "Evidence remains unresolved at C1.",
+            "Evidence ledger: card-redraft-evidence-3-ledger.md#fire-starting-methods."
+          ],
+          "by": "Lane D card-redraft-evidence-3-ledger at bce2824a3f641dcc22dd9e7b1434d467949c7183, card pipeline v1",
+          "card_version": "95c5e96383fe41d6",
+          "state": "flagged"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "95c5e96383fe41d6",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "95c5e96383fe41d6",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "95c5e96383fe41d6",
+          "state": "missing"
+        }
+      }
+    },
+    "heat-exhaustion-treatment": {
+      "id": "heat-exhaustion-treatment",
+      "pipeline": "card pipeline v1",
+      "card_version": "50a80723af4b2535",
+      "card_sha256": "cdc0cd5f6aff9a6ed018d071308dbe79434441a1a0b0a63cd444c182c5a8f07e",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [
+        "G2"
+      ],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "50a80723af4b2535",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": false,
+          "reasons": [
+            "Stale evidence at C1.",
+            "Evidence ledger: card-redraft-evidence-3-ledger.md#heat-exhaustion-treatment."
+          ],
+          "by": "Lane D card-redraft-evidence-3-ledger at bce2824a3f641dcc22dd9e7b1434d467949c7183, card pipeline v1",
+          "card_version": "50a80723af4b2535",
+          "state": "flagged"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "50a80723af4b2535",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "50a80723af4b2535",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "50a80723af4b2535",
+          "state": "missing"
+        }
+      }
+    },
+    "oral-rehydration-solution": {
+      "id": "oral-rehydration-solution",
+      "pipeline": "card pipeline v1",
+      "card_version": "890e90867170fb9d",
+      "card_sha256": "5650dda154c3a7aae07e90c1398298805904e1746ebb833518bd1b5c38cf2204",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "890e90867170fb9d",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": true,
+          "reasons": [],
+          "by": "Lane D card-redraft-evidence-3-ledger at bce2824a3f641dcc22dd9e7b1434d467949c7183, card pipeline v1",
+          "card_version": "890e90867170fb9d",
+          "state": "passed"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "890e90867170fb9d",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "890e90867170fb9d",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "890e90867170fb9d",
+          "state": "missing"
+        }
+      }
+    },
+    "phone-battery-fire-risk": {
+      "id": "phone-battery-fire-risk",
+      "pipeline": "card pipeline v1",
+      "card_version": "e18a4656c40e4c8a",
+      "card_sha256": "8b0066e9d8bc805615061b4a711cd9f7224eca4de93f055114ba18a84fcee596",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [
+        "G2"
+      ],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "e18a4656c40e4c8a",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": false,
+          "reasons": [
+            "Needs a scope decision against matched evidence at A1.",
+            "Evidence ledger: card-redraft-evidence-3-ledger.md#phone-battery-fire-risk."
+          ],
+          "by": "Lane D card-redraft-evidence-3-ledger at bce2824a3f641dcc22dd9e7b1434d467949c7183, card pipeline v1",
+          "card_version": "e18a4656c40e4c8a",
+          "state": "flagged"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "e18a4656c40e4c8a",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "e18a4656c40e4c8a",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "e18a4656c40e4c8a",
+          "state": "missing"
+        }
+      }
+    },
+    "portable-generator-carbon-monoxide": {
+      "id": "portable-generator-carbon-monoxide",
+      "pipeline": "card pipeline v1",
+      "card_version": "ca53f9c7b0b327a7",
+      "card_sha256": "fc03b2e8c1fecf3d7e33afae5d09e5c9f0c5cd8305cda12ee3bf398a0dc85f54",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "ca53f9c7b0b327a7",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": true,
+          "reasons": [],
+          "by": "Lane D card-redraft-evidence-3-ledger at bce2824a3f641dcc22dd9e7b1434d467949c7183, card pipeline v1",
+          "card_version": "ca53f9c7b0b327a7",
+          "state": "passed"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "ca53f9c7b0b327a7",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "ca53f9c7b0b327a7",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "ca53f9c7b0b327a7",
+          "state": "missing"
+        }
+      }
+    },
+    "snow-blindness-after-uv-exposure": {
+      "id": "snow-blindness-after-uv-exposure",
+      "pipeline": "card pipeline v1",
+      "card_version": "8e5c80faf85d9c7b",
+      "card_sha256": "e766a1bb6d640325d2fd0087a222bedccafaba78f475515feaceaaa7b275f07e",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "8e5c80faf85d9c7b",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": true,
+          "reasons": [],
+          "by": "Lane D card-redraft-evidence-3-ledger at bce2824a3f641dcc22dd9e7b1434d467949c7183, card pipeline v1",
+          "card_version": "8e5c80faf85d9c7b",
+          "state": "passed"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "8e5c80faf85d9c7b",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "8e5c80faf85d9c7b",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "8e5c80faf85d9c7b",
+          "state": "missing"
+        }
+      }
+    },
+    "suspected-shoulder-dislocation": {
+      "id": "suspected-shoulder-dislocation",
+      "pipeline": "card pipeline v1",
+      "card_version": "4d17d77ab28545ee",
+      "card_sha256": "01a739549191648e2cc44f3220fb530e2996d1a360bde8c12951212470eb7fcb",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "4d17d77ab28545ee",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": true,
+          "reasons": [],
+          "by": "Lane D card-redraft-evidence-3-ledger at bce2824a3f641dcc22dd9e7b1434d467949c7183, card pipeline v1",
+          "card_version": "4d17d77ab28545ee",
+          "state": "passed"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "4d17d77ab28545ee",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "4d17d77ab28545ee",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "4d17d77ab28545ee",
+          "state": "missing"
+        }
+      }
+    },
+    "tinder-kindling-fuel": {
+      "id": "tinder-kindling-fuel",
+      "pipeline": "card pipeline v1",
+      "card_version": "940d32c8c94a453a",
+      "card_sha256": "f3d5d542b210c4b9c734b2bbb2355127731b7886b90c4438d60e6c54b1226f11",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "940d32c8c94a453a",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": true,
+          "reasons": [],
+          "by": "Lane D card-redraft-evidence-3-ledger at bce2824a3f641dcc22dd9e7b1434d467949c7183, card pipeline v1",
+          "card_version": "940d32c8c94a453a",
+          "state": "passed"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "940d32c8c94a453a",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "940d32c8c94a453a",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "940d32c8c94a453a",
+          "state": "missing"
+        }
+      }
+    },
+    "unknown-snakes-and-spiders": {
+      "id": "unknown-snakes-and-spiders",
+      "pipeline": "card pipeline v1",
+      "card_version": "bbc151aa847b684a",
+      "card_sha256": "b4556b26dc89ec93857df060080511818cc099a600bb97efec46fc4acef6e0f3",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "bbc151aa847b684a",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": true,
+          "reasons": [],
+          "by": "Lane D card-redraft-evidence-3-ledger at bce2824a3f641dcc22dd9e7b1434d467949c7183, card pipeline v1",
+          "card_version": "bbc151aa847b684a",
+          "state": "passed"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "bbc151aa847b684a",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "bbc151aa847b684a",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "bbc151aa847b684a",
+          "state": "missing"
+        }
+      }
+    }
+  }
+}
