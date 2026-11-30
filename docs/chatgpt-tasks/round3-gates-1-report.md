@@ -123,6 +123,8 @@ Qwen3.5 4B reached 14 frozen attempts before batch 30. Three of 13 planted revie
 
 Qwen3.5 4B saved six more attempts before batch 31. Five returned invalid JSON and one lacked the required quote references and review reason. The 20 saved attempts now include three valid and 15 unavailable planted reviews, plus two unavailable controls. There are no attributable catches or scoreable control dispositions in this prefix. I stopped the runner and verified that no Lane D inference process remained.
 
+Four more Qwen3.5 attempts completed before batch 32 and all were unavailable for scoring. The current frozen count is 24. Three of 21 planted checklists were valid, with zero attributable catches. All three attempted controls were unavailable. One control remains in the matched 25-case slice. I stopped the runner and verified that no Lane D inference process remained.
+
 ## Verification
 
 - Compiled the Python pipeline modules and invoked all five changed or dependent CLIs with isolated Python and `--help`.
