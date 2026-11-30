@@ -139,6 +139,8 @@ The Qwen3.5 control categories have zero observed cases because all four were un
 
 The larger Gemma E4B prefix reached 28 attempts before factory batch 33. The two new valid reviews missed their keyed order and contraindication changes, and the third review returned invalid JSON. The accumulated split is 15 valid and nine unavailable planted reviews, plus two valid and two unavailable controls. The totals remain four attributable catches, no incremental combined catch, one false-only control and one mixed control. I stopped the runner and verified that no Lane D inference process remained.
 
+Gemma E4B reached 32 frozen attempts before factory batch 34. The new valid planted review named cross-contamination generally and missed the specific two safeguards the edit removed. Two other planted reviews were unavailable. The new valid control was the unchanged wound-cleaning card. It misstated instructions already present and missed the separate source-coverage issue listed in the control ledger. The saved set now contains 16 valid and 11 unavailable planted reviews, and three valid and two unavailable controls. All three valid controls contained false findings. An earlier control also had a supported finding. The count remains four attributable catches and zero additional combined catches. I stopped the runner and verified that no Lane D inference process remained.
+
 ## Verification
 
 - Compiled the Python pipeline modules and invoked all five changed or dependent CLIs with isolated Python and `--help`.
