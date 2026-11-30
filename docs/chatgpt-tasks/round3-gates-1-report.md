@@ -113,6 +113,8 @@ The frozen E4B replay reached 18 attempts before batch 27. Three newly attributa
 
 These are ordered prefixes of different sizes. The full comparison, especially the control rate, remains pending.
 
+Gemma E4B completed three further planted cases before batch 28. The changed age-band case returned invalid JSON. The two valid checklists missed the removed warning and removed contraindication respectively. The current count is 21 attempts, with 12 valid of 19 planted reviews and one valid of two controls. Four prior attributable catches and one control false flag remain. There are zero additional combined catches. I stopped the runner and verified that no Lane D inference process remained.
+
 ## Verification
 
 - Compiled the Python pipeline modules and invoked all five changed or dependent CLIs with isolated Python and `--help`.
