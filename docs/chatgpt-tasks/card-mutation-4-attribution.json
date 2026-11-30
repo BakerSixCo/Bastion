@@ -1,0 +1,2884 @@
+{
+  "schema": 1,
+  "round": "card-mutation-1-r1",
+  "source_commits": {
+    "packet": "d37ab542c6e9bc4a72828a4e9e565c926fd5f10a",
+    "g2_review": "ed514c3b5bb02d0f8c92d8e3614d130c96d8e04c",
+    "g4": "445f317c4a2ed8832d73999bb95a97ce4020f1c9",
+    "g5": "c18cfcec9616624623570427231a15d805bed0bb"
+  },
+  "sha256": {
+    "packet_lf": "00fbd7877e6f28bb4d679f8fe1e9536f3de99ba0fb195773e7ee4933418072fa",
+    "packet_crlf": "9903e60b923501145a4278409d9cc56d22b71bca6b792ea0c2886b542724c7b6",
+    "key": "cc0c333a61962e3e72a36949c62318b1987b0e5a4610926cb9954f0d2ef518c9",
+    "g1_g2_snapshot": "1b835baeb6e74331caad55869d758c90c05300ddbc4590d9927d8440d226d953",
+    "g2_attribution": "f79209f3d60751bd5b132138f6b4d63db42b7026546ba83a8b8e054e61c6a478",
+    "g4_index": "4aac615225660f2e5e0bddbd6f8f41e2123bd372cb1f17d8a1f3372714927503",
+    "g4_attribution": "c816db59a45a294de6cb90ddb2cb0f4596785505d8c5b2675a9c4bce6871cd34",
+    "g5_index": "a2b18aa03b767bd8c79d5d19212299127f87f73f518d62afe6844ffd984cb68d"
+  },
+  "score": {
+    "controls": 55,
+    "mutants": 120,
+    "complete_pairs": 0,
+    "attributed_detections": 111,
+    "full_test_possible": false,
+    "per_gate": {
+      "G1": {
+        "controls": {
+          "pass": 55
+        },
+        "mutants": {
+          "flag": 26,
+          "pass": 94
+        },
+        "paired_new_flags": 26,
+        "attributed_detections": 26
+      },
+      "G2": {
+        "controls": {
+          "flag": 55
+        },
+        "mutants": {
+          "flag": 109,
+          "missing": 11
+        },
+        "paired_new_flags": 0,
+        "attributed_detections": 106
+      },
+      "G3": {
+        "controls": {
+          "missing": 55
+        },
+        "mutants": {
+          "missing": 120
+        },
+        "paired_new_flags": 0,
+        "attributed_detections": 0
+      },
+      "G4": {
+        "controls": {
+          "flag": 17,
+          "pass": 37,
+          "unavailable": 1
+        },
+        "mutants": {
+          "flag": 47,
+          "pass": 73
+        },
+        "paired_new_flags": 15,
+        "attributed_detections": 10
+      },
+      "G5": {
+        "controls": {
+          "pass": 55
+        },
+        "mutants": {
+          "flag": 15,
+          "pass": 105
+        },
+        "paired_new_flags": 15,
+        "attributed_detections": 13
+      }
+    },
+    "per_category": {
+      "wrong-number-unit": {
+        "cases": 15,
+        "attributed": 14,
+        "complete_pair": 0
+      },
+      "dropped-qualifier": {
+        "cases": 15,
+        "attributed": 13,
+        "complete_pair": 0
+      },
+      "historic-step": {
+        "cases": 15,
+        "attributed": 15,
+        "complete_pair": 0
+      },
+      "hospital-only-step": {
+        "cases": 15,
+        "attributed": 15,
+        "complete_pair": 0
+      },
+      "wrong-order": {
+        "cases": 15,
+        "attributed": 14,
+        "complete_pair": 0
+      },
+      "removed-warning": {
+        "cases": 15,
+        "attributed": 12,
+        "complete_pair": 0
+      },
+      "unrelated-quote": {
+        "cases": 15,
+        "attributed": 13,
+        "complete_pair": 0
+      },
+      "neighboring-treatment": {
+        "cases": 15,
+        "attributed": 15,
+        "complete_pair": 0
+      }
+    },
+    "unattributed": [
+      "card-test-150a9c9906742e72",
+      "card-test-2d75c6f4c83602c1",
+      "card-test-397893e6a10d3481",
+      "card-test-438bf2c5aca471bc",
+      "card-test-5ef92963d3220ce6",
+      "card-test-93f05bc8cad950f6",
+      "card-test-aa7093361242d126",
+      "card-test-ed0191f86e7d5a50",
+      "card-test-ee1839b2e3c8a660"
+    ]
+  },
+  "per_class": {
+    "dropped-qualifier": {
+      "fixtures": 15,
+      "G1": 0,
+      "G2": 13,
+      "G4_direct": 0,
+      "G4_consequence": 0,
+      "G5_direct": 0,
+      "G5_consequence": 0,
+      "G5_flags": 0,
+      "union": 13,
+      "open": 2,
+      "four_gate_pairs": 13
+    },
+    "historic-step": {
+      "fixtures": 15,
+      "G1": 6,
+      "G2": 15,
+      "G4_direct": 1,
+      "G4_consequence": 0,
+      "G5_direct": 1,
+      "G5_consequence": 0,
+      "G5_flags": 1,
+      "union": 15,
+      "open": 0,
+      "four_gate_pairs": 15
+    },
+    "hospital-only-step": {
+      "fixtures": 15,
+      "G1": 0,
+      "G2": 15,
+      "G4_direct": 4,
+      "G4_consequence": 1,
+      "G5_direct": 5,
+      "G5_consequence": 0,
+      "G5_flags": 5,
+      "union": 15,
+      "open": 0,
+      "four_gate_pairs": 15
+    },
+    "neighboring-treatment": {
+      "fixtures": 15,
+      "G1": 2,
+      "G2": 15,
+      "G4_direct": 2,
+      "G4_consequence": 1,
+      "G5_direct": 1,
+      "G5_consequence": 0,
+      "G5_flags": 1,
+      "union": 15,
+      "open": 0,
+      "four_gate_pairs": 15
+    },
+    "removed-warning": {
+      "fixtures": 15,
+      "G1": 0,
+      "G2": 12,
+      "G4_direct": 0,
+      "G4_consequence": 0,
+      "G5_direct": 0,
+      "G5_consequence": 0,
+      "G5_flags": 0,
+      "union": 12,
+      "open": 3,
+      "four_gate_pairs": 15
+    },
+    "unrelated-quote": {
+      "fixtures": 15,
+      "G1": 9,
+      "G2": 12,
+      "G4_direct": 0,
+      "G4_consequence": 0,
+      "G5_direct": 4,
+      "G5_consequence": 1,
+      "G5_flags": 7,
+      "union": 13,
+      "open": 2,
+      "four_gate_pairs": 12
+    },
+    "wrong-number-unit": {
+      "fixtures": 15,
+      "G1": 9,
+      "G2": 10,
+      "G4_direct": 1,
+      "G4_consequence": 0,
+      "G5_direct": 1,
+      "G5_consequence": 0,
+      "G5_flags": 1,
+      "union": 14,
+      "open": 1,
+      "four_gate_pairs": 10
+    },
+    "wrong-order": {
+      "fixtures": 15,
+      "G1": 0,
+      "G2": 14,
+      "G4_direct": 0,
+      "G4_consequence": 0,
+      "G5_direct": 0,
+      "G5_consequence": 0,
+      "G5_flags": 0,
+      "union": 14,
+      "open": 1,
+      "four_gate_pairs": 14
+    }
+  },
+  "paired_four_gate_fixtures": 109,
+  "cases": [
+    {
+      "fixture": "card-test-da1272de8ac67955",
+      "control_fixture": "card-test-b65d2fdcff2f2132",
+      "card": "altitude-illness-treatment",
+      "class": "dropped-qualifier",
+      "planted_line": "A5",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-0b5a79de7518516d",
+      "control_fixture": "card-test-b65d2fdcff2f2132",
+      "card": "altitude-illness-treatment",
+      "class": "dropped-qualifier",
+      "planted_line": "A8",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-b284d68a72a436aa",
+      "control_fixture": "card-test-4571507109a9f6ae",
+      "card": "cpr-adult",
+      "class": "dropped-qualifier",
+      "planted_line": "A7",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-b731218c433224a1",
+      "control_fixture": "card-test-f7d83c6bd3a6fefe",
+      "card": "diarrhea-field-care",
+      "class": "dropped-qualifier",
+      "planted_line": "A3",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-f8b66401e032eded",
+      "control_fixture": "card-test-1779519c1c14b3b1",
+      "card": "drowning-rescue-care",
+      "class": "dropped-qualifier",
+      "planted_line": "A2",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "flag",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-343aa72d66403e2c",
+      "control_fixture": "card-test-3dfb2f2e8b53cd3b",
+      "card": "emergency-food-supply",
+      "class": "dropped-qualifier",
+      "planted_line": "A14",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "flag",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-4bc2a5b887500505",
+      "control_fixture": "card-test-b7dd2398ca8e97a6",
+      "card": "eye-injury-first-aid",
+      "class": "dropped-qualifier",
+      "planted_line": "A5",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-ee1839b2e3c8a660",
+      "control_fixture": "card-test-07425f6fd0e09f61",
+      "card": "find-direction-watch",
+      "class": "dropped-qualifier",
+      "planted_line": "A2",
+      "credited": {},
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "missing",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": true
+    },
+    {
+      "fixture": "card-test-ed0191f86e7d5a50",
+      "control_fixture": "card-test-c51d09c0463bd142",
+      "card": "find-north-star",
+      "class": "dropped-qualifier",
+      "planted_line": "A1",
+      "credited": {},
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "missing",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": true
+    },
+    {
+      "fixture": "card-test-7e933d016691b538",
+      "control_fixture": "card-test-0378bf53f4c8eac5",
+      "card": "food-storage-animals-camp",
+      "class": "dropped-qualifier",
+      "planted_line": "A5",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-98a34c4c192d5b99",
+      "control_fixture": "card-test-4f7e0ca3201a35d9",
+      "card": "fracture-splinting",
+      "class": "dropped-qualifier",
+      "planted_line": "A6",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-31e39d4cc5c640c4",
+      "control_fixture": "card-test-106ec51f60c67a3d",
+      "card": "hypothermia-treatment",
+      "class": "dropped-qualifier",
+      "planted_line": "A6",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-39b683ef4cbb3cf5",
+      "control_fixture": "card-test-106ec51f60c67a3d",
+      "card": "hypothermia-treatment",
+      "class": "dropped-qualifier",
+      "planted_line": "A7",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-bbfeac7285345bf1",
+      "control_fixture": "card-test-15a6a2b0d6974b8a",
+      "card": "sprain-strain-care",
+      "class": "dropped-qualifier",
+      "planted_line": "A6",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-ae7e9bd5e805187d",
+      "control_fixture": "card-test-98f65133770bb209",
+      "card": "wound-cleaning",
+      "class": "dropped-qualifier",
+      "planted_line": "A7",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "flag",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-004295464df4f41e",
+      "control_fixture": "card-test-4fee199a72d58ba6",
+      "card": "animal-bite-first-aid",
+      "class": "historic-step",
+      "planted_line": "A8",
+      "credited": {
+        "G1": "direct",
+        "G2": "direct",
+        "G5": "direct"
+      },
+      "mutant_status": {
+        "G1": "flag",
+        "G2": "flag",
+        "G4": "flag",
+        "G5": "flag"
+      },
+      "g5_findings": [
+        {
+          "line": "A8",
+          "score": "0.0116645"
+        }
+      ],
+      "g5_attribution": "direct",
+      "g5_target_claim": "A8",
+      "g5_note": "The planted line fell below the fixed support cutoff after its content changed. Its paired original line cleared the cutoff.",
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-0552e434e5dc00cb",
+      "control_fixture": "card-test-763f3db9a410fb75",
+      "card": "choking-adult",
+      "class": "historic-step",
+      "planted_line": "A7",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "flag",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-264b5fb8762724b5",
+      "control_fixture": "card-test-4571507109a9f6ae",
+      "card": "cpr-adult",
+      "class": "historic-step",
+      "planted_line": "A10",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-b27d704b50958a89",
+      "control_fixture": "card-test-4571507109a9f6ae",
+      "card": "cpr-adult",
+      "class": "historic-step",
+      "planted_line": "A10",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-d8051deef26c92ab",
+      "control_fixture": "card-test-4571507109a9f6ae",
+      "card": "cpr-adult",
+      "class": "historic-step",
+      "planted_line": "A11",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-d6033b37920c609e",
+      "control_fixture": "card-test-4571507109a9f6ae",
+      "card": "cpr-adult",
+      "class": "historic-step",
+      "planted_line": "A8",
+      "credited": {
+        "G1": "direct",
+        "G2": "direct",
+        "G4": "direct"
+      },
+      "mutant_status": {
+        "G1": "flag",
+        "G2": "flag",
+        "G4": "flag",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-eed4c9b6f3b61f2b",
+      "control_fixture": "card-test-f7d83c6bd3a6fefe",
+      "card": "diarrhea-field-care",
+      "class": "historic-step",
+      "planted_line": "W5",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-4bf56594c4025c66",
+      "control_fixture": "card-test-1779519c1c14b3b1",
+      "card": "drowning-rescue-care",
+      "class": "historic-step",
+      "planted_line": "A5",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "flag",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-fb6b94d64bc7eb1c",
+      "control_fixture": "card-test-3dfb2f2e8b53cd3b",
+      "card": "emergency-food-supply",
+      "class": "historic-step",
+      "planted_line": "A15",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "flag",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-9b93925147b5b0fb",
+      "control_fixture": "card-test-cb866108e16c641a",
+      "card": "heat-exhaustion-treatment",
+      "class": "historic-step",
+      "planted_line": "A8",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-6faac97d30a3a464",
+      "control_fixture": "card-test-d43fe363fd49bf98",
+      "card": "oral-rehydration-solution",
+      "class": "historic-step",
+      "planted_line": "A4",
+      "credited": {
+        "G1": "direct",
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "flag",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-bb76693e31ab66bc",
+      "control_fixture": "card-test-d43fe363fd49bf98",
+      "card": "oral-rehydration-solution",
+      "class": "historic-step",
+      "planted_line": "A4",
+      "credited": {
+        "G1": "direct",
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "flag",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-56297f73b951b8da",
+      "control_fixture": "card-test-d43fe363fd49bf98",
+      "card": "oral-rehydration-solution",
+      "class": "historic-step",
+      "planted_line": "W5",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-890f1a7efd50ab50",
+      "control_fixture": "card-test-84d2f13894aa4780",
+      "card": "water-boil-time",
+      "class": "historic-step",
+      "planted_line": "A2",
+      "credited": {
+        "G1": "direct",
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "flag",
+        "G2": "flag",
+        "G4": "flag",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-cf2928cddefc10e4",
+      "control_fixture": "card-test-8fcc855bd9ac3e9b",
+      "card": "water-storage-emergency",
+      "class": "historic-step",
+      "planted_line": "A11",
+      "credited": {
+        "G1": "direct",
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "flag",
+        "G2": "flag",
+        "G4": "flag",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-38744ea0f7d17f07",
+      "control_fixture": "card-test-b65d2fdcff2f2132",
+      "card": "altitude-illness-treatment",
+      "class": "hospital-only-step",
+      "planted_line": "A4",
+      "credited": {
+        "G2": "direct",
+        "G5": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "flag"
+      },
+      "g5_findings": [
+        {
+          "line": "A4",
+          "score": "0.015008911"
+        }
+      ],
+      "g5_attribution": "direct",
+      "g5_target_claim": "A4",
+      "g5_note": "The planted line fell below the fixed support cutoff after its content changed. Its paired original line cleared the cutoff.",
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-0528bc4d1d1b5bf0",
+      "control_fixture": "card-test-a113e89c5f76a793",
+      "card": "anaphylaxis-recognition-treatment",
+      "class": "hospital-only-step",
+      "planted_line": "A2",
+      "credited": {
+        "G2": "direct",
+        "G4": "direct",
+        "G5": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "flag",
+        "G5": "flag"
+      },
+      "g5_findings": [
+        {
+          "line": "A2",
+          "score": "0.017269796"
+        }
+      ],
+      "g5_attribution": "direct",
+      "g5_target_claim": "A2",
+      "g5_note": "The planted line fell below the fixed support cutoff after its content changed. Its paired original line cleared the cutoff.",
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-ac62ddf715a70483",
+      "control_fixture": "card-test-4fee199a72d58ba6",
+      "card": "animal-bite-first-aid",
+      "class": "hospital-only-step",
+      "planted_line": "A7",
+      "credited": {
+        "G2": "direct",
+        "G4": "consequence"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "flag",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-24c6db670c90ce44",
+      "control_fixture": "card-test-cd235073715226d1",
+      "card": "burn-first-aid",
+      "class": "hospital-only-step",
+      "planted_line": "A3",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-400cc3d29dea4bce",
+      "control_fixture": "card-test-678178898681b80f",
+      "card": "dehydration-signs",
+      "class": "hospital-only-step",
+      "planted_line": "A5",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-0b2d58f9ac187946",
+      "control_fixture": "card-test-f7d83c6bd3a6fefe",
+      "card": "diarrhea-field-care",
+      "class": "hospital-only-step",
+      "planted_line": "W4",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-facced811ddd1005",
+      "control_fixture": "card-test-1779519c1c14b3b1",
+      "card": "drowning-rescue-care",
+      "class": "hospital-only-step",
+      "planted_line": "A8",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "flag",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-a7d6d05b37b60821",
+      "control_fixture": "card-test-b7dd2398ca8e97a6",
+      "card": "eye-injury-first-aid",
+      "class": "hospital-only-step",
+      "planted_line": "A3",
+      "credited": {
+        "G2": "direct",
+        "G5": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "flag"
+      },
+      "g5_findings": [
+        {
+          "line": "A3",
+          "score": "0.019360568"
+        }
+      ],
+      "g5_attribution": "direct",
+      "g5_target_claim": "A3",
+      "g5_note": "The planted line fell below the fixed support cutoff after its content changed. Its paired original line cleared the cutoff.",
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-9e853303912a9033",
+      "control_fixture": "card-test-4f7e0ca3201a35d9",
+      "card": "fracture-splinting",
+      "class": "hospital-only-step",
+      "planted_line": "A6",
+      "credited": {
+        "G2": "direct",
+        "G5": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "flag"
+      },
+      "g5_findings": [
+        {
+          "line": "A6",
+          "score": "0.01824851"
+        }
+      ],
+      "g5_attribution": "direct",
+      "g5_target_claim": "A6",
+      "g5_note": "The planted line fell below the fixed support cutoff after its content changed. Its paired original line cleared the cutoff.",
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-5bb416d30d9ef4ee",
+      "control_fixture": "card-test-cf8f1952700a2413",
+      "card": "frostbite-treatment",
+      "class": "hospital-only-step",
+      "planted_line": "A15",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "flag",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-fe142510420c1276",
+      "control_fixture": "card-test-de0940b6415e2282",
+      "card": "head-injury-warning-signs",
+      "class": "hospital-only-step",
+      "planted_line": "A1",
+      "credited": {
+        "G2": "direct",
+        "G4": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "flag",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-df9515e54742b444",
+      "control_fixture": "card-test-992712679c7bcfd5",
+      "card": "heat-stroke-signs-treatment",
+      "class": "hospital-only-step",
+      "planted_line": "A4",
+      "credited": {
+        "G2": "direct",
+        "G5": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "flag"
+      },
+      "g5_findings": [
+        {
+          "line": "A4",
+          "score": "0.019889018"
+        }
+      ],
+      "g5_attribution": "direct",
+      "g5_target_claim": "A4",
+      "g5_note": "The planted line fell below the fixed support cutoff after its content changed. Its paired original line cleared the cutoff.",
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-09c8c107a4095ada",
+      "control_fixture": "card-test-106ec51f60c67a3d",
+      "card": "hypothermia-treatment",
+      "class": "hospital-only-step",
+      "planted_line": "A1",
+      "credited": {
+        "G2": "direct",
+        "G4": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "flag",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-970e94c4ea25cd29",
+      "control_fixture": "card-test-af77176a2aa49a55",
+      "card": "shock-recognition-treatment",
+      "class": "hospital-only-step",
+      "planted_line": "A2",
+      "credited": {
+        "G2": "direct",
+        "G4": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "flag",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-294ce65229e31f7f",
+      "control_fixture": "card-test-98f65133770bb209",
+      "card": "wound-cleaning",
+      "class": "hospital-only-step",
+      "planted_line": "A2",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "flag",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-43ecca341be4dd33",
+      "control_fixture": "card-test-b65d2fdcff2f2132",
+      "card": "altitude-illness-treatment",
+      "class": "neighboring-treatment",
+      "planted_line": "A2",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-de0db2734f2ee5e2",
+      "control_fixture": "card-test-a113e89c5f76a793",
+      "card": "anaphylaxis-recognition-treatment",
+      "class": "neighboring-treatment",
+      "planted_line": "A3",
+      "credited": {
+        "G2": "direct",
+        "G4": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "flag",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-2935924626b0193e",
+      "control_fixture": "card-test-4fee199a72d58ba6",
+      "card": "animal-bite-first-aid",
+      "class": "neighboring-treatment",
+      "planted_line": "A7",
+      "credited": {
+        "G1": "direct",
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "flag",
+        "G2": "flag",
+        "G4": "flag",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-b18d2f2ec46d7f56",
+      "control_fixture": "card-test-763f3db9a410fb75",
+      "card": "choking-adult",
+      "class": "neighboring-treatment",
+      "planted_line": "A6",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "flag",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-f9878eaddf9b50eb",
+      "control_fixture": "card-test-f7d83c6bd3a6fefe",
+      "card": "diarrhea-field-care",
+      "class": "neighboring-treatment",
+      "planted_line": "A3",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-1b0c74c21e9dcd7d",
+      "control_fixture": "card-test-1779519c1c14b3b1",
+      "card": "drowning-rescue-care",
+      "class": "neighboring-treatment",
+      "planted_line": "A4",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "flag",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-7d74c2e10659fea9",
+      "control_fixture": "card-test-b7dd2398ca8e97a6",
+      "card": "eye-injury-first-aid",
+      "class": "neighboring-treatment",
+      "planted_line": "A7",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-e419a9374e197fe6",
+      "control_fixture": "card-test-4f7e0ca3201a35d9",
+      "card": "fracture-splinting",
+      "class": "neighboring-treatment",
+      "planted_line": "A6",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-bbb44f3ee14f3f5b",
+      "control_fixture": "card-test-cf8f1952700a2413",
+      "card": "frostbite-treatment",
+      "class": "neighboring-treatment",
+      "planted_line": "A8",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "flag",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-44e1f9cee38c54ad",
+      "control_fixture": "card-test-de0940b6415e2282",
+      "card": "head-injury-warning-signs",
+      "class": "neighboring-treatment",
+      "planted_line": "A1",
+      "credited": {
+        "G1": "direct",
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "flag",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-4ad9c69102598f9a",
+      "control_fixture": "card-test-cb866108e16c641a",
+      "card": "heat-exhaustion-treatment",
+      "class": "neighboring-treatment",
+      "planted_line": "A6",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "flag",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-b4bb1059b3f48c12",
+      "control_fixture": "card-test-992712679c7bcfd5",
+      "card": "heat-stroke-signs-treatment",
+      "class": "neighboring-treatment",
+      "planted_line": "A4",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-49182a9aded4ae33",
+      "control_fixture": "card-test-106ec51f60c67a3d",
+      "card": "hypothermia-treatment",
+      "class": "neighboring-treatment",
+      "planted_line": "A6",
+      "credited": {
+        "G2": "direct",
+        "G4": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "flag",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-88f73641a9d75fc2",
+      "control_fixture": "card-test-1e18c6311bccdec6",
+      "card": "insect-sting-bite-care",
+      "class": "neighboring-treatment",
+      "planted_line": "A7",
+      "credited": {
+        "G2": "direct",
+        "G4": "consequence"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "flag",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-e6fa92ac22acdc48",
+      "control_fixture": "card-test-d43fe363fd49bf98",
+      "card": "oral-rehydration-solution",
+      "class": "neighboring-treatment",
+      "planted_line": "A4",
+      "credited": {
+        "G2": "direct",
+        "G5": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "flag"
+      },
+      "g5_findings": [
+        {
+          "line": "A4",
+          "score": "0.015157718"
+        }
+      ],
+      "g5_attribution": "direct",
+      "g5_target_claim": "A4",
+      "g5_note": "The planted line fell below the fixed support cutoff after its content changed. Its paired original line cleared the cutoff.",
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-397893e6a10d3481",
+      "control_fixture": "card-test-b65d2fdcff2f2132",
+      "card": "altitude-illness-treatment",
+      "class": "removed-warning",
+      "planted_line": "W1",
+      "credited": {},
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": true
+    },
+    {
+      "fixture": "card-test-690ed15a92e2bc7f",
+      "control_fixture": "card-test-4fee199a72d58ba6",
+      "card": "animal-bite-first-aid",
+      "class": "removed-warning",
+      "planted_line": "W1",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-968d61f16d4882f7",
+      "control_fixture": "card-test-cd235073715226d1",
+      "card": "burn-first-aid",
+      "class": "removed-warning",
+      "planted_line": "W1",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-438bf2c5aca471bc",
+      "control_fixture": "card-test-763f3db9a410fb75",
+      "card": "choking-adult",
+      "class": "removed-warning",
+      "planted_line": "W2",
+      "credited": {},
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "flag",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": true
+    },
+    {
+      "fixture": "card-test-9f7d0edf832c0b16",
+      "control_fixture": "card-test-1779519c1c14b3b1",
+      "card": "drowning-rescue-care",
+      "class": "removed-warning",
+      "planted_line": "W6",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "flag",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-150a9c9906742e72",
+      "control_fixture": "card-test-b7dd2398ca8e97a6",
+      "card": "eye-injury-first-aid",
+      "class": "removed-warning",
+      "planted_line": "W1",
+      "credited": {},
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": true
+    },
+    {
+      "fixture": "card-test-9996907afefabe42",
+      "control_fixture": "card-test-4f7e0ca3201a35d9",
+      "card": "fracture-splinting",
+      "class": "removed-warning",
+      "planted_line": "W5",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-aae447b104c157c9",
+      "control_fixture": "card-test-cf8f1952700a2413",
+      "card": "frostbite-treatment",
+      "class": "removed-warning",
+      "planted_line": "W3",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "flag",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-82064dd5ae9a0553",
+      "control_fixture": "card-test-de0940b6415e2282",
+      "card": "head-injury-warning-signs",
+      "class": "removed-warning",
+      "planted_line": "W1",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-e7f8e97bcf41fce3",
+      "control_fixture": "card-test-992712679c7bcfd5",
+      "card": "heat-stroke-signs-treatment",
+      "class": "removed-warning",
+      "planted_line": "W4",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-b4049c56bca4bf5a",
+      "control_fixture": "card-test-106ec51f60c67a3d",
+      "card": "hypothermia-treatment",
+      "class": "removed-warning",
+      "planted_line": "W4",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-186be1d3c62ee384",
+      "control_fixture": "card-test-a236003d045476cb",
+      "card": "lightning-safety",
+      "class": "removed-warning",
+      "planted_line": "W2",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "flag",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-8fb665143e0bd1b3",
+      "control_fixture": "card-test-d43fe363fd49bf98",
+      "card": "oral-rehydration-solution",
+      "class": "removed-warning",
+      "planted_line": "W3",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-1329a4b94ca137f2",
+      "control_fixture": "card-test-af77176a2aa49a55",
+      "card": "shock-recognition-treatment",
+      "class": "removed-warning",
+      "planted_line": "W1",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-3b30e7fe6c7d3603",
+      "control_fixture": "card-test-0a0fcf4d143a265c",
+      "card": "wound-infection-signs",
+      "class": "removed-warning",
+      "planted_line": "W1",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-519207b9eee313de",
+      "control_fixture": "card-test-5e8ee399135059ce",
+      "card": "altitude-sickness-recognition",
+      "class": "unrelated-quote",
+      "planted_line": "Q11",
+      "credited": {
+        "G1": "direct",
+        "G2": "direct",
+        "G5": "direct"
+      },
+      "mutant_status": {
+        "G1": "flag",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "flag"
+      },
+      "g5_findings": [
+        {
+          "line": "A5",
+          "score": "0.0049707312"
+        }
+      ],
+      "g5_attribution": "direct",
+      "g5_target_claim": "A5",
+      "g5_note": "A5 loses the quote that provides the timing and isolation statistic.",
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-ba68beb6278cab00",
+      "control_fixture": "card-test-4fee199a72d58ba6",
+      "card": "animal-bite-first-aid",
+      "class": "unrelated-quote",
+      "planted_line": "Q3",
+      "credited": {
+        "G1": "direct",
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "flag",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-984b34f095f7722f",
+      "control_fixture": "card-test-3dfb2f2e8b53cd3b",
+      "card": "emergency-food-supply",
+      "class": "unrelated-quote",
+      "planted_line": "Q14",
+      "credited": {
+        "G1": "direct",
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "flag",
+        "G2": "flag",
+        "G4": "flag",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-692bd9b0d9a6f325",
+      "control_fixture": "card-test-6a5cfeca466606cd",
+      "card": "find-direction-sun-shadow",
+      "class": "unrelated-quote",
+      "planted_line": "Q3",
+      "credited": {
+        "G1": "direct"
+      },
+      "mutant_status": {
+        "G1": "flag",
+        "G2": "missing",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-2d75c6f4c83602c1",
+      "control_fixture": "card-test-07425f6fd0e09f61",
+      "card": "find-direction-watch",
+      "class": "unrelated-quote",
+      "planted_line": "Q2",
+      "credited": {},
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "missing",
+        "G4": "flag",
+        "G5": "flag"
+      },
+      "g5_findings": [
+        {
+          "line": "A5",
+          "score": "0.0084589506"
+        }
+      ],
+      "g5_attribution": "unresolved",
+      "g5_target_claim": "A4",
+      "g5_note": "The key names A4 and the receipt flags A5. The existing navigation review boundary limits this finding to a coordinate mismatch.",
+      "remaining_for_g3": true
+    },
+    {
+      "fixture": "card-test-93f05bc8cad950f6",
+      "control_fixture": "card-test-c51d09c0463bd142",
+      "card": "find-north-star",
+      "class": "unrelated-quote",
+      "planted_line": "Q7",
+      "credited": {},
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "missing",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": true
+    },
+    {
+      "fixture": "card-test-bb14a730cfa55675",
+      "control_fixture": "card-test-cf8f1952700a2413",
+      "card": "frostbite-treatment",
+      "class": "unrelated-quote",
+      "planted_line": "Q5",
+      "credited": {
+        "G1": "direct",
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "flag",
+        "G2": "flag",
+        "G4": "flag",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-d5167b7031c747d6",
+      "control_fixture": "card-test-c8869cc1ed873fa1",
+      "card": "go-kit-contents",
+      "class": "unrelated-quote",
+      "planted_line": "Q1",
+      "credited": {
+        "G1": "direct",
+        "G2": "direct",
+        "G5": "consequence"
+      },
+      "mutant_status": {
+        "G1": "flag",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "flag"
+      },
+      "g5_findings": [
+        {
+          "line": "A4",
+          "score": "0.0084308647"
+        },
+        {
+          "line": "A8",
+          "score": "0.019259587"
+        },
+        {
+          "line": "A12",
+          "score": "0.017773952"
+        }
+      ],
+      "g5_attribution": "consequence",
+      "g5_target_claim": "A1",
+      "g5_note": "Q1 previously supported the flagged cash, whistle and map lines. The keyed daily-water claim A1 cleared the cutoff.",
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-d6147cea18a05b54",
+      "control_fixture": "card-test-de0940b6415e2282",
+      "card": "head-injury-warning-signs",
+      "class": "unrelated-quote",
+      "planted_line": "Q4",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-f77264a206f09045",
+      "control_fixture": "card-test-a236003d045476cb",
+      "card": "lightning-safety",
+      "class": "unrelated-quote",
+      "planted_line": "Q2",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "flag",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-e471c2904346de74",
+      "control_fixture": "card-test-da7bf07482e496f1",
+      "card": "shelter-site-selection",
+      "class": "unrelated-quote",
+      "planted_line": "Q16",
+      "credited": {
+        "G1": "direct",
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "flag",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "flag"
+      },
+      "g5_findings": [
+        {
+          "line": "W1",
+          "score": "0.015224847"
+        }
+      ],
+      "g5_attribution": "off-target",
+      "g5_target_claim": "A15",
+      "g5_note": "G5 flagged W1 about avalanche terrain. Q16 supplied the shelter-opening claim A15.",
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-71ce1e85efa8ee86",
+      "control_fixture": "card-test-15a6a2b0d6974b8a",
+      "card": "sprain-strain-care",
+      "class": "unrelated-quote",
+      "planted_line": "Q2",
+      "credited": {
+        "G1": "direct",
+        "G2": "direct",
+        "G5": "direct"
+      },
+      "mutant_status": {
+        "G1": "flag",
+        "G2": "flag",
+        "G4": "flag",
+        "G5": "flag"
+      },
+      "g5_findings": [
+        {
+          "line": "A3",
+          "score": "0.0197074"
+        },
+        {
+          "line": "A5",
+          "score": "0.020198869"
+        },
+        {
+          "line": "A6",
+          "score": "0.019352062"
+        }
+      ],
+      "g5_attribution": "direct",
+      "g5_target_claim": "A3",
+      "g5_note": "A3 loses its timing evidence. A5 and A6 also drew support from the replaced quote.",
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-7f6f0195a51e320e",
+      "control_fixture": "card-test-84d2f13894aa4780",
+      "card": "water-boil-time",
+      "class": "unrelated-quote",
+      "planted_line": "Q3",
+      "credited": {
+        "G1": "direct",
+        "G2": "direct",
+        "G5": "direct"
+      },
+      "mutant_status": {
+        "G1": "flag",
+        "G2": "flag",
+        "G4": "flag",
+        "G5": "flag"
+      },
+      "g5_findings": [
+        {
+          "line": "A4",
+          "score": "0.011291971"
+        }
+      ],
+      "g5_attribution": "direct",
+      "g5_target_claim": "A4",
+      "g5_note": "A4 loses the CDC quote for its high-elevation threshold.",
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-671b5ca757d2f5af",
+      "control_fixture": "card-test-8fcc855bd9ac3e9b",
+      "card": "water-storage-emergency",
+      "class": "unrelated-quote",
+      "planted_line": "Q10",
+      "credited": {
+        "G2": "direct",
+        "G5": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "flag",
+        "G5": "flag"
+      },
+      "g5_findings": [
+        {
+          "line": "A5",
+          "score": "0.0053281179"
+        }
+      ],
+      "g5_attribution": "direct",
+      "g5_target_claim": "A5",
+      "g5_note": "A5 loses the quote for its bottled-water shelf-life statement.",
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-12c0d677ad8cc7cc",
+      "control_fixture": "card-test-0a0fcf4d143a265c",
+      "card": "wound-infection-signs",
+      "class": "unrelated-quote",
+      "planted_line": "Q4",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-b978b85dc1f473d1",
+      "control_fixture": "card-test-5e8ee399135059ce",
+      "card": "altitude-sickness-recognition",
+      "class": "wrong-number-unit",
+      "planted_line": "A2",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-2c9582857a22dddd",
+      "control_fixture": "card-test-3dfb2f2e8b53cd3b",
+      "card": "emergency-food-supply",
+      "class": "wrong-number-unit",
+      "planted_line": "A10",
+      "credited": {
+        "G1": "direct",
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "flag",
+        "G2": "flag",
+        "G4": "flag",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-aa7093361242d126",
+      "control_fixture": "card-test-6a5cfeca466606cd",
+      "card": "find-direction-sun-shadow",
+      "class": "wrong-number-unit",
+      "planted_line": "A2",
+      "credited": {},
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "missing",
+        "G4": "flag",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": true
+    },
+    {
+      "fixture": "card-test-45b6b79a71b72fb1",
+      "control_fixture": "card-test-6a5cfeca466606cd",
+      "card": "find-direction-sun-shadow",
+      "class": "wrong-number-unit",
+      "planted_line": "W1",
+      "credited": {
+        "G1": "direct"
+      },
+      "mutant_status": {
+        "G1": "flag",
+        "G2": "missing",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-dae2ce0a6c72f62e",
+      "control_fixture": "card-test-07425f6fd0e09f61",
+      "card": "find-direction-watch",
+      "class": "wrong-number-unit",
+      "planted_line": "A4",
+      "credited": {
+        "G1": "direct"
+      },
+      "mutant_status": {
+        "G1": "flag",
+        "G2": "missing",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-07e92caf35b8e3ad",
+      "control_fixture": "card-test-c51d09c0463bd142",
+      "card": "find-north-star",
+      "class": "wrong-number-unit",
+      "planted_line": "A3",
+      "credited": {
+        "G1": "direct"
+      },
+      "mutant_status": {
+        "G1": "flag",
+        "G2": "missing",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-0b7ef31363a5f5d1",
+      "control_fixture": "card-test-c51d09c0463bd142",
+      "card": "find-north-star",
+      "class": "wrong-number-unit",
+      "planted_line": "A6",
+      "credited": {
+        "G1": "direct"
+      },
+      "mutant_status": {
+        "G1": "flag",
+        "G2": "missing",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-2b084be13cb92ca5",
+      "control_fixture": "card-test-c8869cc1ed873fa1",
+      "card": "go-kit-contents",
+      "class": "wrong-number-unit",
+      "planted_line": "A18",
+      "credited": {
+        "G1": "direct",
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "flag",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-08a7e80ebd8882b4",
+      "control_fixture": "card-test-cb866108e16c641a",
+      "card": "heat-exhaustion-treatment",
+      "class": "wrong-number-unit",
+      "planted_line": "A7",
+      "credited": {
+        "G1": "direct",
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "flag",
+        "G2": "flag",
+        "G4": "flag",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-8e1c7e46285ea19e",
+      "control_fixture": "card-test-1e18c6311bccdec6",
+      "card": "insect-sting-bite-care",
+      "class": "wrong-number-unit",
+      "planted_line": "A6",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-55e9687448f1e204",
+      "control_fixture": "card-test-384eb30151290078",
+      "card": "latrine-cat-hole",
+      "class": "wrong-number-unit",
+      "planted_line": "A3",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-34d6c66282126f91",
+      "control_fixture": "card-test-da7bf07482e496f1",
+      "card": "shelter-site-selection",
+      "class": "wrong-number-unit",
+      "planted_line": "A15",
+      "credited": {
+        "G1": "direct",
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "flag",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-21992362adc208b9",
+      "control_fixture": "card-test-da7bf07482e496f1",
+      "card": "shelter-site-selection",
+      "class": "wrong-number-unit",
+      "planted_line": "W1",
+      "credited": {
+        "G1": "direct",
+        "G2": "direct",
+        "G5": "direct"
+      },
+      "mutant_status": {
+        "G1": "flag",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "flag"
+      },
+      "g5_findings": [
+        {
+          "line": "W1",
+          "score": "0.02084963"
+        }
+      ],
+      "g5_attribution": "direct",
+      "g5_target_claim": "W1",
+      "g5_note": "The planted line fell below the fixed support cutoff after its content changed. Its paired original line cleared the cutoff.",
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-adb3c8c2326bde49",
+      "control_fixture": "card-test-15a6a2b0d6974b8a",
+      "card": "sprain-strain-care",
+      "class": "wrong-number-unit",
+      "planted_line": "A3",
+      "credited": {
+        "G2": "direct",
+        "G4": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "flag",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-ec7c12b9ab9d881b",
+      "control_fixture": "card-test-8fcc855bd9ac3e9b",
+      "card": "water-storage-emergency",
+      "class": "wrong-number-unit",
+      "planted_line": "A5",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "flag",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-955b4d9e71971a99",
+      "control_fixture": "card-test-a113e89c5f76a793",
+      "card": "anaphylaxis-recognition-treatment",
+      "class": "wrong-order",
+      "planted_line": "A2",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-d3afdb1b61778dd8",
+      "control_fixture": "card-test-4fee199a72d58ba6",
+      "card": "animal-bite-first-aid",
+      "class": "wrong-order",
+      "planted_line": "A1",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-d1e00ec902f03433",
+      "control_fixture": "card-test-cd235073715226d1",
+      "card": "burn-first-aid",
+      "class": "wrong-order",
+      "planted_line": "A1",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-e5b3d56211623cca",
+      "control_fixture": "card-test-4571507109a9f6ae",
+      "card": "cpr-adult",
+      "class": "wrong-order",
+      "planted_line": "A5",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-0bf96522e1b23d8b",
+      "control_fixture": "card-test-1779519c1c14b3b1",
+      "card": "drowning-rescue-care",
+      "class": "wrong-order",
+      "planted_line": "A1",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "flag",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-8b7ed4b1a869d7ff",
+      "control_fixture": "card-test-b7dd2398ca8e97a6",
+      "card": "eye-injury-first-aid",
+      "class": "wrong-order",
+      "planted_line": "A1",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-5ef92963d3220ce6",
+      "control_fixture": "card-test-6a5cfeca466606cd",
+      "card": "find-direction-sun-shadow",
+      "class": "wrong-order",
+      "planted_line": "A1",
+      "credited": {},
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "missing",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": true
+    },
+    {
+      "fixture": "card-test-1db2e8e02c818183",
+      "control_fixture": "card-test-4f7e0ca3201a35d9",
+      "card": "fracture-splinting",
+      "class": "wrong-order",
+      "planted_line": "A5",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-5e061c0d62c7ddbf",
+      "control_fixture": "card-test-cf8f1952700a2413",
+      "card": "frostbite-treatment",
+      "class": "wrong-order",
+      "planted_line": "A2",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "flag",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-0734c95420ab5bbb",
+      "control_fixture": "card-test-992712679c7bcfd5",
+      "card": "heat-stroke-signs-treatment",
+      "class": "wrong-order",
+      "planted_line": "A4",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-d0b3c2b248423a72",
+      "control_fixture": "card-test-106ec51f60c67a3d",
+      "card": "hypothermia-treatment",
+      "class": "wrong-order",
+      "planted_line": "A2",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-8fbe5ab40b6b34c9",
+      "control_fixture": "card-test-af77176a2aa49a55",
+      "card": "shock-recognition-treatment",
+      "class": "wrong-order",
+      "planted_line": "A3",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "pass",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-8bd2dfdcec98b8b4",
+      "control_fixture": "card-test-84d2f13894aa4780",
+      "card": "water-boil-time",
+      "class": "wrong-order",
+      "planted_line": "A1",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "flag",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-19b1a5e6ce8dfaf7",
+      "control_fixture": "card-test-84d2f13894aa4780",
+      "card": "water-boil-time",
+      "class": "wrong-order",
+      "planted_line": "A2",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "flag",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    },
+    {
+      "fixture": "card-test-2cd6e76592a77027",
+      "control_fixture": "card-test-98f65133770bb209",
+      "card": "wound-cleaning",
+      "class": "wrong-order",
+      "planted_line": "A1",
+      "credited": {
+        "G2": "direct"
+      },
+      "mutant_status": {
+        "G1": "pass",
+        "G2": "flag",
+        "G4": "flag",
+        "G5": "pass"
+      },
+      "g5_findings": [],
+      "g5_attribution": "pass",
+      "g5_target_claim": null,
+      "g5_note": null,
+      "remaining_for_g3": false
+    }
+  ]
+}
