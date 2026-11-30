@@ -381,7 +381,7 @@ On the bank (`question-bank-1`, Lane E) and the frozen test sets (never the hold
 (a) `CardRouter`'s code shortlist + subject check (Lane C's Python port, `chatgpt/card-match-eval-1`), (b) the same plus
 **EmbeddingGemma** nearest-phrasing search over every card's `asks` (the model already on the PC), (c) (b) plus showing
 up to 3 close cards as a menu. Per method: right card automatically, **wrong card automatically (target 0)**, menu
-containing the right card, menu without it, no card. Hand-check every wrong card. Report the thresholds that give 0
+containing the right card, menu without it, no card. Report every number **separately for panic-style and calm questions** (the bank tags them); the 0-wrong-card target holds for both. Hand-check every wrong card. Report the thresholds that give 0
 wrong cards and the coverage they keep, and the phone cost of (b) (model file size, RAM, ms per query).
 
 ## `card-hostile-gpt-1`: hostile review G3, blind

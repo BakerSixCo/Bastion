@@ -216,13 +216,20 @@ One commit per 5 cards; list each change against the ledger position.
 
 Build `tools/knowledge/questions/bank.json`: every question in questions-v2, kit-3, tuning, the radio question sets, the
 88 high-risk aliases, plus **realistic questions per kit topic** (how a stressed person types: short, misspelled, partial)
-until each topic in `tools/kit/sources.json` and each existing card has at least 20. Never copy or paraphrase the
+until each topic in `tools/kit/sources.json` and each existing card has at least 20. **Panic phrasing is required (owner 11-29):** at
+least **10 of each topic's questions must read the way someone types or speaks while panicking**, tagged `"style":
+"panic"`: fragments and single keywords ("bleeding wont stop", "snake bite"); all caps and no punctuation ("HELP HE
+CANT BREATHE"); typos, missing letters and phone autocorrect ("tourniqet", "hypothermic" for "hypothermia"); voice-to-text
+errors; one-handed short messages; wrong or lay terms ("bit by a rattler", "blue lips", "cold and confused"); about
+someone else ("my son", "she fell", "dad collapsed"); two problems at once ("cut deep and dizzy"); emotional words
+("please", "im scared", "is he dying"); and questions that only describe what they see ("red streaks up arm").
+Keep the rest calm (`"style": "calm"`). Report the panic share per topic. Never copy or paraphrase the
 holdout files. Group them into topics (one future card each) with the existing card that covers each, if any. Report
 topics, questions, and topics with no card.
 
 ## `card-factory-N`: one card per uncovered topic, with its question phrasings (loop)
 
 For each topic without a card, draft a card exactly as in `card-new-1` (newest matching kit source, word-for-word quotes,
-every number in a quote, status `draft`, `build.pl` 0 problems) and put **20-50 of the bank's phrasings** in `asks`
+every number in a quote, status `draft`, `build.pl` 0 problems) and put **20-50 of the bank's phrasings** in `asks`, **at least a third of them panic-style**
 (the matcher's index). For existing cards, add the bank's phrasings to `asks`. Highest-risk topics first. One commit
 per 5 cards; loop until every topic in the bank has a card or a written reason (no installed source).
