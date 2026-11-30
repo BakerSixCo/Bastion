@@ -246,7 +246,7 @@ Owner-approved 11-29, fetched by Claude (provenance and SHA-256 in each folder's
   background noise (wind, road, crying) at low volume before transcribing. Speak the question, transcribe it back:
   the transcript is a real voice-typing variant.
 - Typing errors and stress tests: `C:/Users/ccie5/StudioProjects/Bastion/tools/kit/pc-eval/augment/.venv` with **nlpaug** 1.1.11 (`KeyboardAug` for one-handed typos,
-  `RandomCharAug` drop/swap) and **CheckList** 0.0.11 (`Perturb.add_typos`, contractions, and negation tests).
+  `RandomCharAug` drop/swap) (smoke-tested). **CheckList** 0.0.11 does not build on Python 3.12, so write its kinds of test by hand from its templates: typos, contractions, negation pairs, other-person wording.
 **Build/test split (both lanes use the same rule):** a question is in the **build half** when the first hex digit of SHA-256 of its UTF-8 text (trimmed, lower-cased) is 0-7, otherwise in the **test half**. Lane E uses only the build half; Lane B tests only on the test half. The frozen holdout stays out of both.
 
 Use the build half of the four datasets as **wording references** (how lay people actually phrase problems) for every
