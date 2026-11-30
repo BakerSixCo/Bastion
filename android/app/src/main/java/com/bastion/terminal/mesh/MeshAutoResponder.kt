@@ -1,10 +1,7 @@
 package com.bastion.terminal.mesh
 
 import android.app.Notification
-import android.app.RemoteInput
 import android.content.Context
-import android.content.Intent
-import android.os.Bundle
 import android.util.Log
 import com.bastion.terminal.ai.AskSession
 import com.bastion.terminal.ai.Card
@@ -226,7 +223,7 @@ object MeshAutoResponder {
         )
         // Plain ASCII for radio screens: the degree sign showed as "##" on the simulated node.
         val text = navigationReply(body)
-        send(app, job.reply, text)
+        MeshReply.send(app, job.reply, text)
         MeshInbox.get(app).add(System.currentTimeMillis(), "BASTION NAV → $who", job.msg.channel, text)
         Log.i(TAG, "nav-answered sender=$who bytes=${MeshBridge.byteLength(text)}")
         _status.value = "Sent $who a position for “$target”."
@@ -242,7 +239,7 @@ object MeshAutoResponder {
             val parts = routePackets(summary, legs)
             for (part in parts) {
                 delay(PART_GAP_MS)
-                send(app, job.reply, part)
+                MeshReply.send(app, job.reply, part)
                 MeshInbox.get(app).add(System.currentTimeMillis(), "BASTION NAV → $who", job.msg.channel, part)
             }
             Log.i(TAG, "nav-route sender=$who parts=${parts.size} legs=${route.legs.size}")
@@ -332,10 +329,7 @@ object MeshAutoResponder {
     }
 
     private fun cardReply(card: Card): List<String> {
-        val approved = card.answer + card.warnings
-        if (card.radio.isNotEmpty() && card.radio.all { it.isNotBlank() && it in approved }) {
-            val body = card.radio.mapIndexed { i, line -> "${i + 1}. $line" }
-                .joinToString("\n", prefix = card.title + "\n")
+        MeshReply.cardBody(card)?.let { body ->
             MeshBridge.split(body, MAX_PARTS, ::prefix)?.let { return it }
         }
         val unavailable = "Not available by radio: ${card.title}. $UNAVAILABLE_SUFFIX"
@@ -358,7 +352,7 @@ object MeshAutoResponder {
         }
         for ((i, text) in parts.withIndex()) {
             if (i > 0) delay(PART_GAP_MS)
-            send(app, job.reply, text)
+            MeshReply.send(app, job.reply, text)
             MeshInbox.get(app).add(System.currentTimeMillis(), "BASTION CARD → $who", job.msg.channel, text)
         }
         Log.i(TAG, "auto-answered sender=$who parts=${parts.size}")
@@ -385,7 +379,7 @@ object MeshAutoResponder {
             )
         }
         val text = navigationReply(body)
-        send(app, job.reply, text)
+        MeshReply.send(app, job.reply, text)
         MeshInbox.get(app).add(System.currentTimeMillis(), "BASTION NAV → $who", job.msg.channel, text)
         Log.i(TAG, "nav-nearest sender=$who kind=$kind found=${found.size} bytes=${MeshBridge.byteLength(text)}")
         _status.value = "Sent $who the nearest ${kind.lowercase()}."
@@ -397,7 +391,7 @@ object MeshAutoResponder {
         val parts = routePackets(summary, legs)
         for (part in parts) {
             delay(PART_GAP_MS)
-            send(app, job.reply, part)
+            MeshReply.send(app, job.reply, part)
             MeshInbox.get(app).add(System.currentTimeMillis(), "BASTION NAV → $who", job.msg.channel, part)
         }
         Log.i(TAG, "nav-route sender=$who parts=${parts.size} legs=${route.legs.size}")
@@ -412,14 +406,4 @@ object MeshAutoResponder {
     private fun routePackets(summary: String, legs: List<String>): List<String> =
         MeshBridge.splitForNavigation(summary.replace("°", " deg"), legs.map { it.replace("°", " deg") })
 
-    /** Fires Meshtastic's own direct-reply action with [text]. */
-    private fun send(app: Context, action: Notification.Action, text: String) {
-        require(MeshBridge.byteLength(text) <= MeshBridge.MAX_BYTES) { "Reply exceeds the mesh byte limit" }
-        val inputs = action.remoteInputs ?: error("reply action has no text input")
-        val results = Bundle()
-        inputs.forEach { results.putCharSequence(it.resultKey, text) }
-        val intent = Intent()
-        RemoteInput.addResultsToIntent(inputs, intent, results)
-        action.actionIntent.send(app, 0, intent)
-    }
 }

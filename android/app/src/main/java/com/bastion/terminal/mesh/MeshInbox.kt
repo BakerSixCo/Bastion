@@ -1,5 +1,6 @@
 package com.bastion.terminal.mesh
 
+import android.app.PendingIntent
 import android.content.ComponentName
 import android.content.ContentValues
 import android.content.Context
@@ -114,13 +115,89 @@ class MeshInbox private constructor(app: Context) {
  * is open in Meshtastic. Positions and node lists are not available this way.
  */
 class MeshInboxService : NotificationListenerService() {
-
-    override fun onListenerConnected() {
-        // Pick up messages that arrived before BASTION was listening.
-        runCatching { activeNotifications?.forEach(::ingest) }
+    internal data class ReplyTarget(
+        val key: String, val time: Long, val sender: String, val channel: String, val text: String,
+    ) {
+        fun matches(message: MeshMessage): Boolean =
+            time == message.time && sender == message.sender && channel == message.channel && text == message.text
     }
 
-    override fun onNotificationPosted(sbn: StatusBarNotification) = ingest(sbn)
+    private val targets = mutableMapOf<String, List<ReplyTarget>>()
+
+    override fun onListenerConnected() {
+        connected = this
+        targets.clear()
+        runCatching { activeNotifications?.forEach(::onNotificationPosted) }
+        publishTargets()
+    }
+
+    override fun onListenerDisconnected() {
+        if (connected === this) {
+            connected = null
+            liveReplies.value = emptyList()
+        }
+        targets.clear()
+        super.onListenerDisconnected()
+    }
+
+    override fun onNotificationPosted(sbn: StatusBarNotification) {
+        if (sbn.packageName != MeshBridge.MESHTASTIC_PACKAGE) return
+        val current = targetsFor(sbn)
+        if (current.isEmpty()) targets.remove(sbn.key) else targets[sbn.key] = current
+        publishTargets()
+        ingest(sbn)
+    }
+
+    override fun onNotificationRemoved(sbn: StatusBarNotification) {
+        if (targets.remove(sbn.key) != null) publishTargets()
+    }
+
+    private fun publishTargets() {
+        if (connected === this) liveReplies.value = targets.values.flatten()
+    }
+
+    private fun targetsFor(sbn: StatusBarNotification): List<ReplyTarget> {
+        if (sbn.packageName != MeshBridge.MESHTASTIC_PACKAGE) return emptyList()
+        val notification = sbn.notification ?: return emptyList()
+        if (notification.category != NotificationCompat.CATEGORY_MESSAGE || MeshReply.action(notification) == null) {
+            return emptyList()
+        }
+        val style = runCatching {
+            NotificationCompat.MessagingStyle.extractMessagingStyleFromNotification(notification)
+        }.getOrNull() ?: return emptyList()
+        val channel = style.conversationTitle?.toString().orEmpty()
+        if (style.isGroupConversation && channel.isBlank()) return emptyList()
+        return style.messages.mapNotNull { message ->
+            val sender = message.person?.name?.toString()?.takeIf(String::isNotBlank) ?: return@mapNotNull null
+            val text = message.text?.toString()?.takeIf(String::isNotBlank) ?: return@mapNotNull null
+            ReplyTarget(sbn.key, message.timestamp, sender, channel, text)
+        }.distinct()
+    }
+
+    private fun handOff(message: MeshMessage, target: ReplyTarget, text: String): Boolean {
+        if (!MeshReply.canSend(text) || liveReplies.value.singleOrNull { it.matches(message) } != target) return false
+        if (message.time <= com.bastion.terminal.security.AppLock.wipedAt(this)) return false
+        return try {
+            val current = getActiveNotifications(arrayOf(target.key))?.singleOrNull() ?: return false
+            if (target !in targetsFor(current)) return false
+            val action = MeshReply.action(current.notification) ?: return false
+            MeshReply.send(this, action, text)
+            true
+        } catch (_: PendingIntent.CanceledException) {
+            false
+        } catch (_: SecurityException) {
+            false
+        }
+    }
+
+    companion object {
+        private var connected: MeshInboxService? = null
+        private val liveReplies = MutableStateFlow<List<ReplyTarget>>(emptyList())
+        internal val replyTargets: StateFlow<List<ReplyTarget>> = liveReplies
+
+        internal fun reply(message: MeshMessage, target: ReplyTarget, text: String): Boolean =
+            connected?.handOff(message, target, text) == true
+    }
 
     private fun ingest(sbn: StatusBarNotification) {
         if (sbn.packageName != MeshBridge.MESHTASTIC_PACKAGE) return
@@ -134,7 +211,7 @@ class MeshInboxService : NotificationListenerService() {
         // (including the user's own sent texts).
         val auto = MeshAutoResponder.isEnabled(this)
         // Meshtastic's own direct-reply action (the one with a text input), if offered.
-        val reply = n.actions?.firstOrNull { !it.remoteInputs.isNullOrEmpty() }
+        val reply = MeshReply.action(n)
         val wipedAt = com.bastion.terminal.security.AppLock.wipedAt(this)
         for (m in style.messages) {
             val text = m.text?.toString() ?: continue
