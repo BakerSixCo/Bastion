@@ -1,0 +1,1 @@
+# List one vetoed card ID per line. Text after # is a comment.
