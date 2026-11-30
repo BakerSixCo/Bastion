@@ -90,6 +90,10 @@ The full-packet Qwen2.5-14B replay began with the same frozen settings and kept 
 
 The smaller Gemma E2B checkpoint completed one extra attempt before the next factory batch arrived. Its review of the planted `card-r2-01c2f2c7ec9f7a8311c4858c` order case ended inside a JSON string and was unusable. This gives four total constrained E2B attempts, one structurally valid mutant review, two unavailable mutant reviews, and one falsely flagged control. It adds zero attributable catches. The frozen files were untouched.
 
+### Broader Gemma E2B replay
+
+The smaller checkpoint reached nine frozen attempts before factory work resumed. Four planted cases had structurally valid checklists, four planted cases were unavailable, and one unchanged control was falsely flagged. The model identified the exact A7 quantity change against Q6 in `card-r2-03d8e98be5f3c3130bb6d337`, although it placed the finding under a different pair label. The released attribution already credits G1, G2, and G3 for that case. This gives one attributable model catch and zero additional catches over the earlier combined result. The other 354 packet fixtures are pending for this model.
+
 ## Verification
 
 - Compiled the Python pipeline modules and invoked all five changed or dependent CLIs with isolated Python and `--help`.
