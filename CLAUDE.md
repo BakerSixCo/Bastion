@@ -165,6 +165,13 @@ JDK 25 — set `JAVA_HOME` to the installed Temurin 21
   `tools/model-eval/radio-questions.json` (tuning) and the frozen
   `radio-questions-holdout.json` (never tune on it), with `RadioCardCodeEvalTest` on
   the JVM and `RadioCardEvalTest` on device: wrong card must stay 0 on both.
+- **Typed replies (owner 2026-11-30):** asked "Should I go ahead with typed replies from BASTION through Meshtastic's
+  reply button? Yes or not yet.", the owner answered "Ok." So the user may reply from BASTION's mesh inbox through
+  Meshtastic's notification reply action: only on the user's tap, only text the user typed (or an approved card's radio
+  text the user picks), never AI-written or model-prefilled, one whole message within `MeshBridge.MAX_BYTES`, only to
+  the conversation that notification belongs to, shown as "handed to Meshtastic" (BASTION cannot confirm delivery). If
+  the notification is gone, say so and offer the share. New conversations still go through the share (`mesh/MeshBridge`);
+  Meshtastic Android 2.8.5 still exports no send service.
 - Android's ICU regex rejects some patterns the JVM accepts (a bare `}`), so JVM tests
   cannot prove a regex works: `RegexLiteralPortabilityTest` (JVM) and
   `RegexInitializationSmokeTest` (device) guard this.

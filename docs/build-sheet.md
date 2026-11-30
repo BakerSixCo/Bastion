@@ -106,7 +106,7 @@ Milestone 2.
 5. BASTION as launcher — not now; revisit after M3.
 6. Voice in/out — optional later investigation.
 7. Distribution beyond prototype APK (store/sideload/kit image) — M4.
-8. Custom ROM — not selected; requires a demonstrated need.
+8. Custom ROM — not selected; requires a demonstrated need. Owner asked about GrapheneOS (2026-11-30). Claude's recommendation: keep BASTION built for stock Android, and test GrapheneOS on the Pixel 9a (the S24+ cannot run it): stronger whole-phone duress wipe, USB data lock, no Google services by default, per-app network switch. To check on the phone: BASTION's native libraries under its hardened memory allocator, ATAK, Quick Share (likely needs sandboxed Google Play), and two defaults that would break field use (auto-reboot after 18 h locked stops auto-answer until unlocked; USB data off while locked would cut a future pod). Owner's call.
 9. **Compatible-device list** (owner, 2026-11-26) — to be published with the kit (M4) and grown
    from phone passes. Three tiers, each labelled like any result: **Verified** (named phone, tested:
    model loads and answers, ZIM search, maps and routing, GPS, Meshtastic text share and inbox,
