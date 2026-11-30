@@ -1,0 +1,826 @@
+{
+  "commit": "6b494709a00cd5c7bf82245c29acd425b86c4f86",
+  "origin": "4a62ef82ff14e761f48a325c1a4033e2b28308b9",
+  "manifest": "7f6ac91e85b0780b326922f3e9ebe0bd6c734d71fbf69d4bc7874ea7be453934",
+  "cards": {
+    "avalanche-avoidance-and-emergency": {
+      "sha256": "316f9ccd0b3ede9f80832cfd90442d30afad0d71ffee0afd25ecda4cb1d4cdfa",
+      "before": "dbecb5d",
+      "changed_fields": [
+        "asks",
+        "title"
+      ],
+      "quote_count": 5,
+      "quote_locations": [
+        {
+          "doc": "FEMA-Are-You-Ready-P-2064-2020.pdf",
+          "pages": [
+            10
+          ],
+          "sha256": "340f6418b77058471be15d0e1d3af05cf7fb18041c669444ae0f2249ef7fa229"
+        },
+        {
+          "doc": "FEMA-Are-You-Ready-P-2064-2020.pdf",
+          "pages": [
+            10
+          ],
+          "sha256": "71dd6d83d2f5b80f775c65c157769a3ef268b9e5321c8fbba48086ac4e6d5adc"
+        },
+        {
+          "doc": "FEMA-Are-You-Ready-P-2064-2020.pdf",
+          "pages": [
+            10
+          ],
+          "sha256": "2b6fcf104b8b577a4117ec50deeef85c2c90e037af16dc2c719b2234c1d499bc"
+        },
+        {
+          "doc": "Army-TC-21-3-Cold-Weather-Operations-Survival-2025.pdf",
+          "pages": [
+            91
+          ],
+          "sha256": "ec96ffdac8703c9ef54786540c794a31009fa645c6ee0655f2841e0833036bbf"
+        },
+        {
+          "doc": "FEMA-Are-You-Ready-P-2064-2020.pdf",
+          "pages": [
+            10
+          ],
+          "sha256": "d504bd62665322384788d990dcef458fe4ef82bd236bda1db31b290684ee8fc9"
+        }
+      ]
+    },
+    "fire-starting-methods": {
+      "sha256": "d946be53fb12c79b5086f83165554d419844c04768b9cc1c0121cabbd71536f7",
+      "before": "dbecb5d",
+      "changed_fields": [
+        "conflict",
+        "quotes",
+        "review"
+      ],
+      "quote_count": 6,
+      "quote_locations": [
+        {
+          "doc": "Army-ATP-3-50.21-Survival-2018.pdf",
+          "pages": [
+            123
+          ],
+          "sha256": "6a1d3ec9a944c144efb0799647caa75223a798600b6d1eeae413fe33f4b24a82"
+        },
+        {
+          "doc": "Army-ATP-3-50.21-Survival-2018.pdf",
+          "pages": [
+            118
+          ],
+          "sha256": "9575faa2c8d415ee6120baf1011329d4558e689607e5a43834e5958015950646"
+        },
+        {
+          "doc": "Army-ATP-3-50.21-Survival-2018.pdf",
+          "pages": [
+            125
+          ],
+          "sha256": "0adc5d6c161c60dc9847675df1523db4f67616e653c54cdac7bd3abf1bcb8230"
+        },
+        {
+          "doc": "Army-ATP-3-50.21-Survival-2018.pdf",
+          "pages": [
+            125
+          ],
+          "sha256": "597d1cf14596feb6941e04161f21916dd3360a3701b64d47459a9b2439b23fa5"
+        },
+        {
+          "doc": "NWCG-IRPG-Incident-Response-Pocket-Guide-PMS-461-2025.pdf",
+          "pages": [
+            65
+          ],
+          "sha256": "43dfaa5f6d0abfd9582ccde786832d3312690e99c49d9eb0386d4c9525a903c3"
+        },
+        {
+          "doc": "reference/USFA-Incendios-forestales-Protejase-y-proteja-su-comunidad.pdf",
+          "pages": [
+            1
+          ],
+          "sha256": "a1f981bafedd3013545301838c9543763b57c9665e22ea1e2c7548737d3ebd74"
+        }
+      ]
+    },
+    "heat-exhaustion-treatment": {
+      "sha256": "f18403c3a779056f7538eb8fef454d74881e1be9c594bfbc15e19edcb1bef110",
+      "before": "dbecb5d",
+      "changed_fields": [],
+      "quote_count": 13,
+      "quote_locations": [
+        {
+          "doc": "Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+          "pages": [
+            188
+          ],
+          "sha256": "d82cb072646a7033e94b2c12b1ae68626ed4db4e4171b11c411d495dc3b754d1"
+        },
+        {
+          "doc": "Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+          "pages": [
+            189
+          ],
+          "sha256": "f9f1652577c41927f6a9c98de59324549fc9476f1c1efef4b96e2be6f3390e65"
+        },
+        {
+          "doc": "JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf",
+          "pages": [
+            24
+          ],
+          "sha256": "92545ec31733608768ed3ad0a65f6603e339b59e408d29f9fec0b6a742412337"
+        },
+        {
+          "doc": "HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf",
+          "pages": [
+            48
+          ],
+          "sha256": "c0a4afd2ac764d2ad90ebe8ce1bfe8bd9b883c948a16f60c49bd84d648051601"
+        },
+        {
+          "doc": "HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf",
+          "pages": [
+            48
+          ],
+          "sha256": "4748d9ad3dc9dcaa91d8962de84c557dce26a20e84a84f72cb4d385073f13689"
+        },
+        {
+          "doc": "Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+          "pages": [
+            189
+          ],
+          "sha256": "e79f6a90c947e271f9a03b25238179b529e6ab37f6881d93bdd319d3bd66ab34"
+        },
+        {
+          "doc": "Army-TB-MED-507-Heat-Stress-Control-2022.pdf",
+          "pages": [
+            51
+          ],
+          "sha256": "f1085cbee90fd90a22474236a28ab49a97b04595f7006e25860c9a3d702b7b1a"
+        },
+        {
+          "doc": "Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+          "pages": [
+            189
+          ],
+          "sha256": "b6cd4b07e6760f63f8bc83a599aedcfb7cfb5f89dce6f858803065ac2e14e1ca"
+        },
+        {
+          "doc": "Army-TB-MED-507-Heat-Stress-Control-2022.pdf",
+          "pages": [
+            51
+          ],
+          "sha256": "c9c034c380c1263ea0b9a2185d3e60ecbe51204f027dafd0cec5c7217fee1533"
+        },
+        {
+          "doc": "FEMA-Are-You-Ready-P-2064-2020.pdf",
+          "pages": [
+            11
+          ],
+          "sha256": "d0244d4bd1b339942112af958fe3c69a440a765fc0207e7fec2fe2e61f255857"
+        },
+        {
+          "doc": "Army-TB-MED-507-Heat-Stress-Control-2022.pdf",
+          "pages": [
+            51
+          ],
+          "sha256": "c2d71b460347efea31174b36f8b8afcf851803b85b3f74ab4dc52141d2bc73bd",
+          "extractor": "Poppler column order and normalized bullet"
+        },
+        {
+          "doc": "Army-TB-MED-507-Heat-Stress-Control-2022.pdf",
+          "pages": [
+            57
+          ],
+          "sha256": "f3cffb5651c8708eb54722c147c537d88addb582e07d1179e1269033a74d0780"
+        },
+        {
+          "doc": "Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf",
+          "pages": [
+            122
+          ],
+          "sha256": "b19eadd374348cf765ce150ddf48a5e18b23a408e1906860410548f86e689f56"
+        }
+      ]
+    },
+    "heat-stroke-signs-treatment": {
+      "sha256": "98c4147356cedc21e90ccf831debf64c97df4f4c3f1af394444478f98a0d2586",
+      "before": "dbecb5d",
+      "changed_fields": [],
+      "quote_count": 22,
+      "quote_locations": [
+        {
+          "doc": "Army-TB-MED-507-Heat-Stress-Control-2022.pdf",
+          "pages": [
+            78
+          ],
+          "sha256": "dc7cfb62ca876b15283ae9226c37575c04d2b36293932689b82020bb35c9aed5"
+        },
+        {
+          "doc": "Army-TB-MED-507-Heat-Stress-Control-2022.pdf",
+          "pages": [
+            50
+          ],
+          "sha256": "636ba8103a23088be0fbf336868e9bf06b76f0b73091e1891aa7b1e04e5f3da9"
+        },
+        {
+          "doc": "Army-TB-MED-507-Heat-Stress-Control-2022.pdf",
+          "pages": [
+            51
+          ],
+          "sha256": "d0248fe2f8c8c1593590da82e274c21a24c8c31ca9340533a53686ce3ef02d96",
+          "extractor": "Poppler column order and normalized bullet"
+        },
+        {
+          "doc": "Army-TB-MED-507-Heat-Stress-Control-2022.pdf",
+          "pages": [
+            51
+          ],
+          "sha256": "79a31554cc72e15540b4125f6d4e24962d4889e5df434364a5e022ca7434065f"
+        },
+        {
+          "doc": "Army-TB-MED-507-Heat-Stress-Control-2022.pdf",
+          "pages": [
+            52
+          ],
+          "sha256": "af8fae1606ebef0b72b9138856b11bfc91f8c6f89df2e2ed88f205d23d0b5167"
+        },
+        {
+          "doc": "Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf",
+          "pages": [
+            121
+          ],
+          "sha256": "5724e2839538e8dd2556ec315f2ecf197c531c52bd623e3fde48cfd9b5b8ed68"
+        },
+        {
+          "doc": "HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf",
+          "pages": [
+            48
+          ],
+          "sha256": "134f98f4434f4a11969c12f4080c121745f442d293fbeab795472c0bc5da2ee4"
+        },
+        {
+          "doc": "Army-TB-MED-507-Heat-Stress-Control-2022.pdf",
+          "pages": [
+            51
+          ],
+          "sha256": "c2d71b460347efea31174b36f8b8afcf851803b85b3f74ab4dc52141d2bc73bd",
+          "extractor": "Poppler column order and normalized bullet"
+        },
+        {
+          "doc": "Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+          "pages": [
+            189
+          ],
+          "sha256": "f094f9e7a2360f64b353a9bb3fdb61604d287c64176a8efca542d6cbee6cdcf7"
+        },
+        {
+          "doc": "Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+          "pages": [
+            190
+          ],
+          "sha256": "15fb092cae26cb637e2ca955ef7f92c7b6edc5081f2fc7950e12de2071651a6e"
+        },
+        {
+          "doc": "Army-TB-MED-507-Heat-Stress-Control-2022.pdf",
+          "pages": [
+            51
+          ],
+          "sha256": "a5b89e1204f95429b6e800713d90677b3f38e8b9173b9283a576b69a421e9e3b"
+        },
+        {
+          "doc": "FEMA-Are-You-Ready-P-2064-2020.pdf",
+          "pages": [
+            11
+          ],
+          "sha256": "19450a76aa57f09ba4c4e80b67c19109b707d56c3e003df3db580c9400f71c36"
+        },
+        {
+          "doc": "Army-TB-MED-507-Heat-Stress-Control-2022.pdf",
+          "pages": [
+            57
+          ],
+          "sha256": "f3cffb5651c8708eb54722c147c537d88addb582e07d1179e1269033a74d0780"
+        },
+        {
+          "doc": "Army-TB-MED-507-Heat-Stress-Control-2022.pdf",
+          "pages": [
+            46
+          ],
+          "sha256": "e81a6e23ece5652c6743f7fb96860c21e48764d191de08d79ab1f1df28e3f838"
+        },
+        {
+          "doc": "Army-TB-MED-507-Heat-Stress-Control-2022.pdf",
+          "pages": [
+            52
+          ],
+          "sha256": "100cc631ebc0530022b4b923c11135234bc1b93970e1466c245a69cbb4bb9c1f"
+        },
+        {
+          "doc": "Army-TB-MED-507-Heat-Stress-Control-2022.pdf",
+          "pages": [
+            53
+          ],
+          "sha256": "d72b9b9a0bdacc390654ff1a41547f7324ec4f4c8f0591e47b60c850c328fbdd"
+        },
+        {
+          "doc": "Army-TB-MED-507-Heat-Stress-Control-2022.pdf",
+          "pages": [
+            56
+          ],
+          "sha256": "fbe3acdcbcb81fc17b22e7f145311dba6b7418cfacbae75a35bc13921747b562"
+        },
+        {
+          "doc": "Army-TB-MED-507-Heat-Stress-Control-2022.pdf",
+          "pages": [
+            55
+          ],
+          "sha256": "5266f2305bec8329acf4a5523879b01f0304cbc6102c5cc93bc0df58420da719"
+        },
+        {
+          "doc": "Army-TB-MED-507-Heat-Stress-Control-2022.pdf",
+          "pages": [
+            58
+          ],
+          "sha256": "992de36c525d143f18d99a683e4c370d738b5319b5f02891aa57d3d57c4e3bc6"
+        },
+        {
+          "doc": "Army-TB-MED-507-Heat-Stress-Control-2022.pdf",
+          "pages": [
+            58
+          ],
+          "sha256": "61f20620d9cfeb58860880627ccc9c3d5d4ab33d5c446ebf9fbdbf38cef36b46"
+        },
+        {
+          "doc": "HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf",
+          "pages": [
+            48
+          ],
+          "sha256": "f16bc6a6af19e644ac17bba5863b94ce2e2f8e99d71656d62b670eda8ec5f976"
+        },
+        {
+          "doc": "NWCG-IRPG-Incident-Response-Pocket-Guide-PMS-461-2025.pdf",
+          "pages": [
+            127
+          ],
+          "sha256": "b0bb6da241987a0c129e1211c69fd44281345d373a6ff5ed75f1c6ddc7c7f6ef"
+        }
+      ]
+    },
+    "phone-battery-fire-risk": {
+      "sha256": "7e436971b86cd20fa51d8dfd227200db61e625ccdaeff1cecaf88b716d72bcbe",
+      "before": "bce2824",
+      "changed_fields": [
+        "answer",
+        "asks",
+        "quotes",
+        "title"
+      ],
+      "quote_count": 3,
+      "quote_locations": [
+        {
+          "doc": "Navy-NEETS-Module-01-Matter-Energy-and-Direct-Current-NAVEDTRA-14173A.pdf",
+          "pages": [
+            96
+          ],
+          "sha256": "6876d0ea5f6b63e062b18365028af445cb8a3732d285ec5f7652a8a51a9d3291"
+        },
+        {
+          "doc": "Navy-NEETS-Module-01-Matter-Energy-and-Direct-Current-NAVEDTRA-14173A.pdf",
+          "pages": [
+            97
+          ],
+          "sha256": "32fae89cc83dc6c273aa08603bbf1a84c7c5bdbc683a99cf48f855298c32dd62"
+        },
+        {
+          "doc": "Navy-NEETS-Module-01-Matter-Energy-and-Direct-Current-NAVEDTRA-14173A.pdf",
+          "pages": [
+            97
+          ],
+          "sha256": "c80042fb54ff6c4c458d5f7625d8a05297db15c59c0ccf12a4794ec197a8f7b1"
+        }
+      ]
+    }
+  },
+  "ledger_sha256": "d1fb71e50e30c8a463731b092a7a43ac6fb87663ee18862bb847e38b81787d9d",
+  "positions": 38,
+  "quotes": 49,
+  "builder_sha256": "d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+  "g2_receipts": {
+    "avalanche-avoidance-and-emergency": {
+      "pass": true,
+      "reasons": [],
+      "by": "Lane D card-redraft-evidence-5-ledger at 6b494709a00cd5c7bf82245c29acd425b86c4f86, card pipeline v2",
+      "card_version": "88e98d0e4f216510",
+      "state": "passed",
+      "kit_manifest_sha256": "7f6ac91e85b0780b326922f3e9ebe0bd6c734d71fbf69d4bc7874ea7be453934",
+      "card_sha256": "316f9ccd0b3ede9f80832cfd90442d30afad0d71ffee0afd25ecda4cb1d4cdfa",
+      "gate_version": "Lane D source evidence v1 sha256:f5d76320e0780b425952eff6fcefc855692e782e7a431949b73cb6d082e06f4e"
+    },
+    "fire-starting-methods": {
+      "pass": true,
+      "reasons": [],
+      "by": "Lane D card-redraft-evidence-5-ledger at 6b494709a00cd5c7bf82245c29acd425b86c4f86, card pipeline v2",
+      "card_version": "0b32ac655420d98b",
+      "state": "passed",
+      "kit_manifest_sha256": "7f6ac91e85b0780b326922f3e9ebe0bd6c734d71fbf69d4bc7874ea7be453934",
+      "card_sha256": "d946be53fb12c79b5086f83165554d419844c04768b9cc1c0121cabbd71536f7",
+      "gate_version": "Lane D source evidence v1 sha256:f5d76320e0780b425952eff6fcefc855692e782e7a431949b73cb6d082e06f4e"
+    },
+    "heat-exhaustion-treatment": {
+      "pass": true,
+      "reasons": [],
+      "by": "Lane D card-redraft-evidence-5-ledger at 6b494709a00cd5c7bf82245c29acd425b86c4f86, card pipeline v2",
+      "card_version": "50a80723af4b2535",
+      "state": "passed",
+      "kit_manifest_sha256": "7f6ac91e85b0780b326922f3e9ebe0bd6c734d71fbf69d4bc7874ea7be453934",
+      "card_sha256": "f18403c3a779056f7538eb8fef454d74881e1be9c594bfbc15e19edcb1bef110",
+      "gate_version": "Lane D source evidence v1 sha256:f5d76320e0780b425952eff6fcefc855692e782e7a431949b73cb6d082e06f4e"
+    },
+    "heat-stroke-signs-treatment": {
+      "pass": true,
+      "reasons": [],
+      "by": "Lane D card-redraft-evidence-5-ledger at 6b494709a00cd5c7bf82245c29acd425b86c4f86, card pipeline v2",
+      "card_version": "6b506c5cd3907c2e",
+      "state": "passed",
+      "kit_manifest_sha256": "7f6ac91e85b0780b326922f3e9ebe0bd6c734d71fbf69d4bc7874ea7be453934",
+      "card_sha256": "98c4147356cedc21e90ccf831debf64c97df4f4c3f1af394444478f98a0d2586",
+      "gate_version": "Lane D source evidence v1 sha256:f5d76320e0780b425952eff6fcefc855692e782e7a431949b73cb6d082e06f4e"
+    },
+    "phone-battery-fire-risk": {
+      "pass": true,
+      "reasons": [],
+      "by": "Lane D card-redraft-evidence-5-ledger at 6b494709a00cd5c7bf82245c29acd425b86c4f86, card pipeline v2",
+      "card_version": "cad9f2e1c187013a",
+      "state": "passed",
+      "kit_manifest_sha256": "7f6ac91e85b0780b326922f3e9ebe0bd6c734d71fbf69d4bc7874ea7be453934",
+      "card_sha256": "7e436971b86cd20fa51d8dfd227200db61e625ccdaeff1cecaf88b716d72bcbe",
+      "gate_version": "Lane D source evidence v1 sha256:f5d76320e0780b425952eff6fcefc855692e782e7a431949b73cb6d082e06f4e"
+    }
+  },
+  "verdicts": {
+    "avalanche-avoidance-and-emergency": {
+      "id": "avalanche-avoidance-and-emergency",
+      "pipeline": "card pipeline v2",
+      "card_version": "88e98d0e4f216510",
+      "card_sha256": "316f9ccd0b3ede9f80832cfd90442d30afad0d71ffee0afd25ecda4cb1d4cdfa",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [
+        "G6"
+      ],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "88e98d0e4f216510",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": true,
+          "reasons": [],
+          "by": "Lane D card-redraft-evidence-5-ledger at 6b494709a00cd5c7bf82245c29acd425b86c4f86, card pipeline v2",
+          "card_version": "88e98d0e4f216510",
+          "state": "passed"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v2",
+          "card_version": "88e98d0e4f216510",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v2",
+          "card_version": "88e98d0e4f216510",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v2",
+          "card_version": "88e98d0e4f216510",
+          "state": "missing"
+        },
+        "G6": {
+          "pass": false,
+          "reasons": [
+            "Checklist reference is unavailable: ahrq-pemat",
+            "A1 reading grade 8.85 exceeds 8",
+            "T One stated purpose and one central message. Pre-trip planning and response to an actual companion burial are different reader situations in one short fact card."
+          ],
+          "by": "Lane D G6 clarity review",
+          "card_version": "88e98d0e4f216510",
+          "state": "flagged"
+        }
+      }
+    },
+    "fire-starting-methods": {
+      "id": "fire-starting-methods",
+      "pipeline": "card pipeline v2",
+      "card_version": "0b32ac655420d98b",
+      "card_sha256": "d946be53fb12c79b5086f83165554d419844c04768b9cc1c0121cabbd71536f7",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [
+        "G6"
+      ],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "0b32ac655420d98b",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": true,
+          "reasons": [],
+          "by": "Lane D card-redraft-evidence-5-ledger at 6b494709a00cd5c7bf82245c29acd425b86c4f86, card pipeline v2",
+          "card_version": "0b32ac655420d98b",
+          "state": "passed"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v2",
+          "card_version": "0b32ac655420d98b",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v2",
+          "card_version": "0b32ac655420d98b",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v2",
+          "card_version": "0b32ac655420d98b",
+          "state": "missing"
+        },
+        "G6": {
+          "pass": false,
+          "reasons": [
+            "Checklist reference is unavailable: ahrq-pemat",
+            "A1 reading grade 16.63 exceeds 8",
+            "W1 reading grade 14.25 exceeds 8",
+            "W2 reading grade 10.73 exceeds 8",
+            "W3 reading grade 8.37 exceeds 8",
+            "A1 One stated purpose and one central message. The opening shifts from campfire hazard to evacuation during a wildfire before the following campfire-specific steps."
+          ],
+          "by": "Lane D G6 clarity review",
+          "card_version": "0b32ac655420d98b",
+          "state": "flagged"
+        }
+      }
+    },
+    "heat-exhaustion-treatment": {
+      "id": "heat-exhaustion-treatment",
+      "pipeline": "card pipeline v2",
+      "card_version": "50a80723af4b2535",
+      "card_sha256": "f18403c3a779056f7538eb8fef454d74881e1be9c594bfbc15e19edcb1bef110",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [
+        "G6"
+      ],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "50a80723af4b2535",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": true,
+          "reasons": [],
+          "by": "Lane D card-redraft-evidence-5-ledger at 6b494709a00cd5c7bf82245c29acd425b86c4f86, card pipeline v2",
+          "card_version": "50a80723af4b2535",
+          "state": "passed"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v2",
+          "card_version": "50a80723af4b2535",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v2",
+          "card_version": "50a80723af4b2535",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v2",
+          "card_version": "50a80723af4b2535",
+          "state": "missing"
+        },
+        "G6": {
+          "pass": false,
+          "reasons": [
+            "Checklist reference is unavailable: ahrq-pemat",
+            "A1 reading grade 15.14 exceeds 8",
+            "A2 reading grade 9.08 exceeds 8",
+            "A3 reading grade 9.13 exceeds 8",
+            "A5 reading grade 12.61 exceeds 8",
+            "A7 reading grade 8.76 exceeds 8",
+            "W1 reading grade 20.86 exceeds 8",
+            "W3 reading grade 16.63 exceeds 8",
+            "A1 The main message or applicable first action comes first. A long symptom description precedes the first cooling or relocation action at A3."
+          ],
+          "by": "Lane D G6 clarity review",
+          "card_version": "50a80723af4b2535",
+          "state": "flagged"
+        }
+      }
+    },
+    "heat-stroke-signs-treatment": {
+      "id": "heat-stroke-signs-treatment",
+      "pipeline": "card pipeline v2",
+      "card_version": "6b506c5cd3907c2e",
+      "card_sha256": "98c4147356cedc21e90ccf831debf64c97df4f4c3f1af394444478f98a0d2586",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [
+        "G6"
+      ],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "6b506c5cd3907c2e",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": true,
+          "reasons": [],
+          "by": "Lane D card-redraft-evidence-5-ledger at 6b494709a00cd5c7bf82245c29acd425b86c4f86, card pipeline v2",
+          "card_version": "6b506c5cd3907c2e",
+          "state": "passed"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v2",
+          "card_version": "6b506c5cd3907c2e",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v2",
+          "card_version": "6b506c5cd3907c2e",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v2",
+          "card_version": "6b506c5cd3907c2e",
+          "state": "missing"
+        },
+        "G6": {
+          "pass": false,
+          "reasons": [
+            "Checklist reference is unavailable: ahrq-pemat",
+            "A1 reading grade 10.45 exceeds 8",
+            "A2 reading grade 10.63 exceeds 8",
+            "A4 reading grade 11.09 exceeds 8",
+            "A8 reading grade 8.27 exceeds 8",
+            "A10 reading grade 11.8 exceeds 8",
+            "A11 reading grade 11.1 exceeds 8",
+            "W1 reading grade 8.41 exceeds 8",
+            "W2 reading grade 11.07 exceeds 8",
+            "W4 reading grade 13.73 exceeds 8",
+            "A1 The main message or applicable first action comes first. The reader sees three recognition lines before emergency activation and cooling at A4.",
+            "A2 Plain and direct language with unfamiliar terms explained. Clinical measurement sites and associated technical terms are combined before the first response."
+          ],
+          "by": "Lane D G6 clarity review",
+          "card_version": "6b506c5cd3907c2e",
+          "state": "flagged"
+        }
+      }
+    },
+    "phone-battery-fire-risk": {
+      "id": "phone-battery-fire-risk",
+      "pipeline": "card pipeline v2",
+      "card_version": "cad9f2e1c187013a",
+      "card_sha256": "7e436971b86cd20fa51d8dfd227200db61e625ccdaeff1cecaf88b716d72bcbe",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [
+        "G6"
+      ],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "cad9f2e1c187013a",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": true,
+          "reasons": [],
+          "by": "Lane D card-redraft-evidence-5-ledger at 6b494709a00cd5c7bf82245c29acd425b86c4f86, card pipeline v2",
+          "card_version": "cad9f2e1c187013a",
+          "state": "passed"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v2",
+          "card_version": "cad9f2e1c187013a",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v2",
+          "card_version": "cad9f2e1c187013a",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v2",
+          "card_version": "cad9f2e1c187013a",
+          "state": "missing"
+        },
+        "G6": {
+          "pass": false,
+          "reasons": [
+            "Checklist reference is unavailable: ahrq-pemat",
+            "A1 reading grade 10.72 exceeds 8",
+            "T Plain and direct language with unfamiliar terms explained. Primary lithium cells is a specialist product category at the entry point. The short answer does not identify how the reader can recognize that category."
+          ],
+          "by": "Lane D G6 clarity review",
+          "card_version": "cad9f2e1c187013a",
+          "state": "flagged"
+        }
+      }
+    }
+  }
+}
