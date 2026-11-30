@@ -191,7 +191,16 @@ JDK 25 — set `JAVA_HOME` to the installed Temurin 21
 
 ## Checked answers (owner requirement 2026-11-24: never show a wrong answer)
 
-- Every AI answer shown in Ask goes through `ai/CheckedAnswer.twoPaths` (the radio sends no AI-written text):
+- **Card-first architecture (2026-11-29).** Blind reviews put every on-phone model at 49–61% wrong among shown answers
+  (Gemma 4 E2B 30/54, E4B 28/57, Qwen3.5-4B 23/38), and better search did not change it. So answers are **written at
+  build time, not on the phone**: the card factory (strong models on the PC + the card approval pipeline below) writes
+  verified cards with many verified question phrasings; the phone **matches** a question to a card (code shortlist +
+  subject check; close matches shown as a short menu for the user to pick) or shows "Not answered, read these" / "Not
+  in your library". AI-written answers are off in release builds (debug switch only, for evals). The match is measured
+  like an answer: **0 wrong cards**. Phones under 12 GB run Ask without the chat model and say so; on larger phones the
+  model may only break ties between close cards, and only if that measures 0 wrong picks. A topic returns to
+  AI-written answers only after 0 wrong on 30+ blind questions plus the hidden set.
+- When generation is used (debug/evals), every AI answer goes through `ai/CheckedAnswer.twoPaths` (the radio sends no AI-written text):
   restate (`ai/QueryPlan`) → restated search → answer → code checks + answer judge → raw
   search → answer → checks + judge → show only if both paths pass. Anything else shows
   exactly `Grounding.NO_ANSWER`. Never stream or send an answer before it is checked.
@@ -300,8 +309,10 @@ Do not use `gradlew connectedDebugAndroidTest` on an emulator that holds a set-u
   fact-checker model on every line against its quote. A pipeline approval records `approved_by: "pipeline vN"` and its
   gate results. **The owner does not approve cards one by one** (owner 2026-11-29: "I will never approve anything; it
   must go through our process"): until the planted-error test reaches 100%, **no card ships**. The owner gets a digest
-  of pipeline approvals and may veto any. Hostile reviewer G3 is a strong frontier model of a non-GPT family (Claude);
-  G4 is a local non-GPT model (Qwen2.5-14B on the GPU).
+  of pipeline approvals and may veto any. **Which reviewers qualify is decided by the planted-error test, not assumed**
+  (owner 2026-11-29: no waiting on Fable): G3 and G4 are two independent hostile reviews, neither run by the session
+  that drafted the card, blind to the key; Qwen2.5-14B (local GPU) and a ChatGPT reviewer lane are the defaults, Claude
+  only when available. The errors are planted by a lane that runs no judgement gate, fresh each round.
   Never hand-write protocol text in code. (`tools/gpu/gpu_screen.py` runs a first-pass hostile review on the
   GPU with a strong 14B — Qwen2.5-14B-Instruct, a different family from the E4B drafter; it surfaces the gap
   list but is only a review aid, never the shipping gate, which stays a strong model plus owner approval.)

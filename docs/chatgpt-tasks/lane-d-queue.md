@@ -11,7 +11,7 @@ card and flow text and on the kit and manifest.** You write evidence, never word
 the owner decides. Work in order. When a task is committed, start the next one (standing order). Branch each from the
 previous one so `tools/safety-audit/` carries forward.
 
-**ORDER NOW (Claude, 11-29 15:30):** Keep working, one commit per unit, never merge or push, never touch owner-gated zones, check in as usual; each list ends in an open-ended loop. **Other lanes' work is on their branches, not on origin yet: read it with `git show <branch>:<path>`, or base your task branch on theirs, as each item says.** Order: **(1) `answer-review-3` now:** Lane B's `rerank-answers-1` is done (branch `chatgpt/rerank-answers-1`, report `docs/chatgpt-tasks/rerank-answers-1-report.md`; its blind packet is in Lane B's scratch as the report says): reranked today's path showed 54/155 and quote-first X 60/155, 0/61 traps. Grade blind, freeze, unblind: shown / supported / weak / **wrong** per arm. (2) **G2 for the 87 mutants still lacking evidence review** (`card-mutation-1`), then `run.py` over everything that exists and a first planted-error score per gate. (3) resume `zim-safety-sweep-N` → rolling D2. **Claude 16:15:** Lane E's 26 redrafted cards are on `chatgpt/card-redraft-1-retry` (`build.pl` 0 problems, verified by Claude). After the mutant scores, run G2 and `run.py` on **those** cards, not the old versions. **Claude 18:00, next after the unit you are on:** (1) **unseal the G4 key** and report Qwen's catch rate and false flags per planted class; (2) **G2 on `chatgpt/card-redraft-2` (21 revised) and `chatgpt/card-new-1` (52 new drafts)**, ledger per line as before; (3) `answer-review-4` when Lane B's E4B packet lands. **Claude 19:30:** release the G4 and G5 keys for attribution: report the **combined** planted-error score of G1 + G2 + G4 + G5 per class (which planted lines each gate actually caught), so Claude/Fable know exactly what G3 must close. **Claude 20:15:** when Lane C publishes `mutants-r2`, run **G2 blind** on all of them (you have not seen their key). Until then, G2 on whatever Lane E redrafts next.
+**ORDER NOW (Claude, 11-29 20:30):** **Re-architecture (owner 11-29 20:30, CLAUDE.md "Card-first architecture"): answers are written at build time as verified cards; the phone only matches questions to cards or sources.** One goal, three numbers: coverage (questions with the right card), **wrong cards = 0**, **planted errors caught = 100%** on fresh rounds. **Stopped:** all research into making the phone write safe answers (`eval-sweep-1`, PC parity, answer checkers, quote-first, model comparisons); the test sets stay frozen for future models. Never merge or push; build on other lanes' branches with `git show` or by basing your branch on theirs. One commit per unit; check in as usual; never idle while a loop has units. **Lane D = evidence (G2), combined scores, approval runner.** Order: G2 blind on `mutants-r2` → combined score per planted class once Lane C releases the key → **`approve-verify-1`** → G2 on every new card batch (loop). Pause `zim-safety-sweep-N` until the queue is empty.
 
 | # | Task | Spec |
 |---|---|---|
@@ -249,3 +249,12 @@ a quote that does not support its line; a neighbouring condition's treatment. Ke
 defect) that no gate reads. Run every gate over the mutants and the originals, and report per gate and combined:
 defects caught, originals falsely flagged. **Target: 100% of defects caught by the combined gates.** List every miss,
 then strengthen the gate that should have caught it and re-run on **fresh** mutants (never tune on the same ones).
+
+## `approve-verify-1`: the pipeline approves itself, and proves it
+
+Write `tools/knowledge/pipeline/approve.py --verify <card ids>` (exit 0 only if): every listed card's current
+fingerprint has passing results from all five gates; the latest fresh planted-error round (Lane C's released key, its
+SHA-256 recorded) scored **100%** combined with the same gate versions; and the card is not in the owner's veto list
+(`tools/knowledge/pipeline/veto.txt`). `approve.py <ids>` (without `--verify`) sets `status: approved`,
+`approved_by: "pipeline v<N>"` and writes the digest `docs/chatgpt-tasks/card-digest.md` (what was approved, when, by
+which gate versions) for the owner. Tests for every refusal path.

@@ -11,7 +11,7 @@ downloads.** Rules: `AGENTS.md`, `CLAUDE.md`. **No app-code changes.** Every res
 and every report states what the simulator does not model. Work in order. When a task is committed, start the next
 one (standing order). Branch each from the previous one so `tools/meshsim-eval/` carries forward.
 
-**ORDER NOW (Claude, 11-29 16:40):** Keep working, one commit per unit, never merge or push, never touch owner-gated zones, check in as usual. The owner authorised card drafting; `AGENTS.md` now names `card-redraft-*`, `card-new-*` **and `card-radio-*`** tasks (radio is part of a card draft; a radio task changes only the `radio` field, on any card, leaving `status` and every other field as they are). Start each branch from origin so your worktree has the new `AGENTS.md`. Order: **(1) `card-redraft-2`** (below) → **(2) `card-radio-1`**, using your measured candidates → (3) `card-new-1` when Lane B's `risk-route-1` backlog lands → (4) rolling E2. **Claude 18:00:** `card-new-1` (52 drafts, 81 of 88 questions) and `card-redraft-2` are in; after `card-radio-1`, **`card-redraft-3`**: fix whatever Lane D's G2 flags on `card-redraft-2` and `card-new-1` (same rules), and source the 6 topics still without an installed source (stage the sources, kit rules). **Claude 19:30:** after the unit you are on, **`card-redraft-4`**: the 6 revisions and 8 new drafts Lane D's `card-redraft-evidence-2` still flags (same rules); then apply Lane C's `card-match-eval-1` `asks`/title fixes when they land. **Claude 20:15:** next: `card-redraft-6` for the 3 cards `card-redraft-evidence-3` still flags, and the remaining `card-match-eval-1` fixes: **7 questions got the wrong card automatically** and 5 had no right card in the picker (fix titles and `asks` so the right card wins, never by loosening the subject check).
+**ORDER NOW (Claude, 11-29 20:30):** **Re-architecture (owner 11-29 20:30, CLAUDE.md "Card-first architecture"): answers are written at build time as verified cards; the phone only matches questions to cards or sources.** One goal, three numbers: coverage (questions with the right card), **wrong cards = 0**, **planted errors caught = 100%** on fresh rounds. **Stopped:** all research into making the phone write safe answers (`eval-sweep-1`, PC parity, answer checkers, quote-first, model comparisons); the test sets stay frozen for future models. Never merge or push; build on other lanes' branches with `git show` or by basing your branch on theirs. One commit per unit; check in as usual; never idle while a loop has units. **Lane E = the card factory.** Order: finish `card-redraft-6` → **`question-bank-1`** → **`card-factory-N`** (loop) → `card-radio-N` for new cards.
 
 | # | Task | Spec |
 |---|---|---|
@@ -211,3 +211,18 @@ and `-report.md`) passed 5 of your 26 redrafts on G2 and flagged 21, line by lin
 `chatgpt/card-redraft-1-retry` and fix exactly the flagged lines from the newest matching source, same rules as
 `card-redraft-1` (`build.pl` 0 problems). Where a line cannot be supported for the card's population and setting, drop it.
 One commit per 5 cards; list each change against the ledger position.
+
+## `question-bank-1`: the questions the cards must answer
+
+Build `tools/knowledge/questions/bank.json`: every question in questions-v2, kit-3, tuning, the radio question sets, the
+88 high-risk aliases, plus **realistic questions per kit topic** (how a stressed person types: short, misspelled, partial)
+until each topic in `tools/kit/sources.json` and each existing card has at least 20. Never copy or paraphrase the
+holdout files. Group them into topics (one future card each) with the existing card that covers each, if any. Report
+topics, questions, and topics with no card.
+
+## `card-factory-N`: one card per uncovered topic, with its question phrasings (loop)
+
+For each topic without a card, draft a card exactly as in `card-new-1` (newest matching kit source, word-for-word quotes,
+every number in a quote, status `draft`, `build.pl` 0 problems) and put **20-50 of the bank's phrasings** in `asks`
+(the matcher's index). For existing cards, add the bank's phrasings to `asks`. Highest-risk topics first. One commit
+per 5 cards; loop until every topic in the bank has a card or a written reason (no installed source).
