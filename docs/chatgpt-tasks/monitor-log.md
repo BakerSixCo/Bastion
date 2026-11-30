@@ -2,6 +2,9 @@
 
 Newest first. Three lines per cycle: health, actions, needs owner.
 
+## 2026-11-29 20:15 (handoff update for Fable)
+- G3 = Claude: review **blind** both round 1 (`chatgpt/card-mutation-1`, 175) and round 2 (`tools/knowledge/pipeline/mutants-r2/` from Lane C, 300+, key with Lane C), plus the current drafts. Round 2 is the real test. Card matching must reach 0 wrong cards (C `card-match-eval-1`, 7 wrong now).
+
 ## 2026-11-29 18:00 (handoff to Fable, ~03:00 11-30)
 - **Decision: card-first** (QUEUE.md 18:00). Owner never approves cards: pipeline only (CLAUDE.md). 107 card drafts.
 - **Fable, first:** (1) **G3 = Claude hostile review** of all 175 sealed copies (`chatgpt/card-mutation-1:tools/knowledge/

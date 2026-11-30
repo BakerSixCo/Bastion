@@ -11,7 +11,7 @@ changes, no network.** Rules: `AGENTS.md`, `CLAUDE.md`. Stay off card/flow text,
 where a task says so), `ai/QueryPlan.kt`, Meshtastic device pages and route math. Work in order. When a task is
 committed, start the next one (standing order). Branch each from the previous one so `tools/pdftext/` carries forward.
 
-**ORDER NOW (Claude, 11-29 15:30):** Keep working, one commit per unit, never merge or push, never touch owner-gated zones, check in as usual; each list ends in an open-ended loop. **Other lanes' work is on their branches, not on origin yet: read it with `git show <branch>:<path>`, or base your task branch on theirs, as each item says.** Order: **(1) keep the `hybrid-1` index building on the GPU** (it outranks the GPU queue's enrichment jobs; restart the GPU queue when it is built) **and meanwhile (2) `card-factcheck-1` on the CPU:** base a branch on `chatgpt/card-mutation-1`, run G5 (MiniCheck RoBERTa-L at the calibrated cutoff from `checker-eval-1`) on every answer and warning line of all 175 copies into `results/G5/`. (3) finish `hybrid-1`'s comparison → `splitter-kotlin-1` if not done → rolling C3. **Claude 19:30: `card-match-eval-1` (below) now; it is the new wrong-answer risk in card-first.**
+**ORDER NOW (Claude, 11-29 15:30):** Keep working, one commit per unit, never merge or push, never touch owner-gated zones, check in as usual; each list ends in an open-ended loop. **Other lanes' work is on their branches, not on origin yet: read it with `git show <branch>:<path>`, or base your task branch on theirs, as each item says.** Order: **(1) keep the `hybrid-1` index building on the GPU** (it outranks the GPU queue's enrichment jobs; restart the GPU queue when it is built) **and meanwhile (2) `card-factcheck-1` on the CPU:** base a branch on `chatgpt/card-mutation-1`, run G5 (MiniCheck RoBERTa-L at the calibrated cutoff from `checker-eval-1`) on every answer and warning line of all 175 copies into `results/G5/`. (3) finish `hybrid-1`'s comparison → `splitter-kotlin-1` if not done → rolling C3. **Claude 19:30: `card-match-eval-1` (below) now; it is the new wrong-answer risk in card-first.** **Claude 20:15: `card-mutation-round2` (below) now; you are the only lane that runs no judgement gate, so you make the errors.**
 
 | # | Task | Spec |
 |---|---|---|
@@ -301,3 +301,13 @@ the current drafts (`chatgpt/card-redraft-2` + `chatgpt/card-new-1`, 107 cards),
 **wrong card** (hand-checked), or an ambiguous shortlist the model would choose from (list it). Target **0 wrong cards**.
 For every wrong or ambiguous match, propose the `asks` or title change that fixes it (as a list for Lane E; you do not
 edit cards). Report kit coverage: high-risk questions with the right card.
+
+## `card-mutation-round2`: 300 fresh planted errors, made by a lane that judges nothing
+
+Round 1 was made by Lane D, which also runs G2, so G2's round-1 score (106/109) may be inflated. Round 2 must be made by
+someone who runs no judgement gate: you (G5 is an automated model score, blind by construction). From the **current**
+drafts (`chatgpt/card-redraft-5`, which includes the round-4 fixes) make **at least 300 mutants**, at least 25 of each class:
+the 8 round-1 classes plus four new ones: a missing step, an age or weight band changed (child dose given for adults), a
+contraindication removed, and two lines swapped between cards on related conditions. Plus one unchanged control per card.
+Random ids; **the key stays only in your worktree, outside the repo, until Claude asks for it**; publish only the blinded
+copies under `tools/knowledge/pipeline/mutants-r2/`. Then run G1 and G5 on them. Never reuse a round-1 mutation.
