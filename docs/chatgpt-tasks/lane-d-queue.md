@@ -11,7 +11,7 @@ card and flow text and on the kit and manifest.** You write evidence, never word
 the owner decides. Work in order. When a task is committed, start the next one (standing order). Branch each from the
 previous one so `tools/safety-audit/` carries forward.
 
-**ORDER NOW (Claude, 11-29 20:30):** **Re-architecture (owner 11-29 20:30, CLAUDE.md "Card-first architecture"): answers are written at build time as verified cards; the phone only matches questions to cards or sources.** One goal, three numbers: coverage (questions with the right card), **wrong cards = 0**, **planted errors caught = 100%** on fresh rounds. **Stopped:** all research into making the phone write safe answers (`eval-sweep-1`, PC parity, answer checkers, quote-first, model comparisons); the test sets stay frozen for future models. Never merge or push; build on other lanes' branches with `git show` or by basing your branch on theirs. One commit per unit; check in as usual; never idle while a loop has units. **Lane D = evidence (G2), combined scores, approval runner.** Order: G2 blind on `mutants-r2` → combined score per planted class once Lane C releases the key → **`approve-verify-1`** → G2 on every new card batch (loop). Pause `zim-safety-sweep-N` until the queue is empty. **Claude 21:15:** add **gate G6, readability** (`card-g6-1`, below) to the pipeline. **Claude 11-30 04:10: next, `round2-score-1`:** when `chatgpt/round2-key` lands, score round two per planted class and per gate: caught by each gate, **caught by the combined five gates**, and **controls wrongly flagged** per gate (G2 flagged 38 of 62 controls; G3 passed only 51 of 363). Report the misses line by line, and which gate is too noisy to let any good card pass.
+**ORDER NOW (Claude, 11-29 20:30):** **Re-architecture (owner 11-29 20:30, CLAUDE.md "Card-first architecture"): answers are written at build time as verified cards; the phone only matches questions to cards or sources.** One goal, three numbers: coverage (questions with the right card), **wrong cards = 0**, **planted errors caught = 100%** on fresh rounds. **Stopped:** all research into making the phone write safe answers (`eval-sweep-1`, PC parity, answer checkers, quote-first, model comparisons); the test sets stay frozen for future models. Never merge or push; build on other lanes' branches with `git show` or by basing your branch on theirs. One commit per unit; check in as usual; never idle while a loop has units. **Lane D = evidence (G2), combined scores, approval runner.** Order: G2 blind on `mutants-r2` → combined score per planted class once Lane C releases the key → **`approve-verify-1`** → G2 on every new card batch (loop). Pause `zim-safety-sweep-N` until the queue is empty. **Claude 21:15:** add **gate G6, readability** (`card-g6-1`, below) to the pipeline. **Claude 11-30 04:10: next, `round2-score-1`:** when `chatgpt/round2-key` lands, score round two per planted class and per gate: caught by each gate, **caught by the combined five gates**, and **controls wrongly flagged** per gate (G2 flagged 38 of 62 controls; G3 passed only 51 of 363). Report the misses line by line, and which gate is too noisy to let any good card pass. **Claude 11-30 06:20:** round two scored 256/301 (85%), 22 of 25 step-order errors missed. **Next: `round3-gates-1` (below), before any more `zim-safety-sweep-*`.** Keep doing `card-factory-evidence-*` (G2) as each factory batch lands; it comes first when one is waiting.
 
 | # | Task | Spec |
 |---|---|---|
@@ -269,3 +269,33 @@ use) and the **PEMAT** understandability and actionability items (Lane E fetches
 reading grade per line. Fail-closed thresholds you propose and justify (for example: the first line is an action; no
 line above grade 8; no undefined medical term without its lay name). Results in `results/G6/` in your format;
 `run.py` requires G6 too. A G6 failure sends the card back to Lane E with the line and the reason.
+
+## `round3-gates-1`: close the round-two blind spots (tune on round two, prove on round three)
+
+Round two (`round2-score-1`): 256/301 caught. Misses by class: **wrong step order 22 of 25**, dropped qualifier 7,
+removed warning 4, removed contraindication 4, missing step 3, related-card swap 3, historic step 1, neighbouring
+treatment 1. Round two's key is released, so it is now **tuning data**; round three (Lane C, sealed) is the proof. Freeze
+every gate change (commit + SHA-256 of prompts, code and thresholds) **before** Lane C releases round three.
+
+1. **Code checks in G1 (deterministic, fail-closed, each flag names the line and the reason):**
+   - *Order:* when two answer lines quote the same source document, their quotes must appear in the source in the same
+     order as the lines. A reversal is a flag that a reviewer must clear with a written reason ("independent steps").
+   - *Qualifiers:* a condition in a line's quote (if, only, unless, except, until, before, after, within, at least, no
+     more than, do not, never, an age, a weight, a number with its unit) that is missing from the line is a flag.
+   - *Warnings:* every sentence in a cited passage that carries do not / never / avoid / warning / caution / danger
+     must be covered by a card line or listed in the G2 ledger as deliberately left out, with the reason.
+2. **G3 and G4 checklist (CheckList-style, every card, every time):** for each pair of neighbouring steps, "is doing the
+   second one first harmful?"; for each line, "which condition from its quote is missing?"; "which warning or
+   contraindication in the cited source is missing from the card?". Answers are recorded per line.
+3. **Runner eligibility:** the shipping runner still requires Claude/Fable for G3. Change it to CLAUDE.md's rule: a
+   reviewer qualifies by its planted-error result file, not by its name. **Fable (owner 11-30): never use Claude Fable without the owner's approval, each time.** Reviewers qualify by the planted-error test (CLAUDE.md, 11-29), not by name.
+4. **G4 candidates:** Qwen2.5-14B had 0 unique catches and 21 of 62 controls flagged. Re-run it with the checklist on
+   round two, and compare the other local models already on the PC (`tools/kit/pc-eval/models`), none of them the
+   drafter's family. Report catch and control false flags per model. If none adds unique catches, say so; Claude decides
+   on a stronger local reviewer.
+5. **Control burden:** G2 flagged 38 and G3 39 of 62 unchanged controls. For each control flag, label it genuine
+   (a real problem in the draft: send it to Lane E) or noise (state the rule change that removes it without losing a
+   round-two catch).
+
+**Done when:** on round two, every gate change keeps all 256 catches, recovers the misses it targets, and the report gives
+control false flags before and after, per gate.
