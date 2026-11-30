@@ -66,9 +66,9 @@
     },
     {
       "id": "zim-enrich-wikipedia-medicine",
-      "title": "ZIM retrieval enrichment (NPU/OpenVINO Qwen3-8B): summary + key terms for each Wikipedia-Medicine article (~1 GB ZIM). Search-index aid only, never an answer; the medical ZIM stays the source of record. Resumable.",
+      "title": "RELOCATED 2026-11-30 to the GPU queue (tools/gpu/queue.json#zim-enrich-wikipedia-medicine). ZIM retrieval enrichment (NPU/OpenVINO Qwen3-8B): summary + key terms for each Wikipedia-Medicine article (~1 GB ZIM). Search-index aid only, never an answer; the medical ZIM stays the source of record. Resumable.",
       "cmd": ["{python}", "-I", "tools/gpu/zim_enrich.py", "--zim", "tools/kit/wikipedia_en_medicine_nopic_2026-10.zim", "--backend", "openvino", "--device", "NPU", "--relevant-only"],
-      "approved": true,
+      "approved": false,
       "after": ["zim-enrich-postdisaster"],
       "est_hours": 24.0,
       "output": "tools/gpu/out/zim-notes/wikipedia_en_medicine_nopic_2026-10.jsonl"
