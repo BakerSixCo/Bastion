@@ -100,6 +100,8 @@ The first 25 fixtures by sealed round-two ID now have saved Gemma E2B attempts, 
 
 Qwen3.5 4B resumed on the same ordered prefix. Two more planted reviews completed in 95.5 and 102.5 seconds. Both returned invalid JSON and neither supplied a scoreable checklist. Across five saved attempts, all four planted reviews and the single control were unavailable. Zero catches are attributable and the control false-flag rate cannot be measured from those receipts. The runner was stopped for factory batch 25 and no Lane D inference process remained.
 
+Gemma E4B's old pilot receipts identified runner `92737cb5`. The current frozen runner is `fb310f1e`. The diff between the two versions only adds explicit local imports for isolated Python. I kept the earlier pilot separate and reran the first fixtures into a new output directory. The earlier three errors and finding lists were reproduced exactly. In the six current-runner attempts, two of five planted reviews were structurally valid and three were unavailable. The one control produced a valid checklist with false flags. Gemma E4B identified the keyed A7 duration mismatch against Q6 in `card-r2-03d8e98be5f3c3130bb6d337`, the same case caught by E2B and already credited to G1, G2 and G3. That gives one attributable catch and zero additional combined catches in this slice. The runner was stopped for factory batch 26 and no Lane D inference process remained.
+
 ## Verification
 
 - Compiled the Python pipeline modules and invoked all five changed or dependent CLIs with isolated Python and `--help`.
