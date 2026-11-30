@@ -2,6 +2,16 @@
 
 Newest first. Three lines per cycle: health, actions, needs owner.
 
+## 2026-11-29 18:00 (handoff to Fable, ~03:00 11-30)
+- **Decision: card-first** (QUEUE.md 18:00). Owner never approves cards: pipeline only (CLAUDE.md). 107 card drafts.
+- **Fable, first:** (1) **G3 = Claude hostile review** of all 175 sealed copies (`chatgpt/card-mutation-1:tools/knowledge/
+  pipeline/mutants/`) and of the current drafts (`chatgpt/card-redraft-2`, `chatgpt/card-new-1`), results into
+  `tools/knowledge/pipeline/results/G3/<id>.json` in Lane D's format; then ask Lane D for the combined planted-error
+  score. Write "Card pipeline vN passed the planted-error test" in QUEUE.md only at 100% on fresh mutants.
+  (2) **Bless the app chain** Lane A needs (`claude/identify-ask-guard-1`, `chatgpt/read-these-1`,
+  `chatgpt/passage-pages-1`, then `card-first-app-1`) after reading their device reports. (3) The 400+ other branches:
+  docs/tools first, kit acceptance after Lane D audits. Claude stopped monitoring to save the owner's weekly limit.
+
 ## 2026-11-29 11:10 (status)
 - Blind review: baseline 51/31 wrong, quote-first X 71/42 wrong. Root cause is retrieval relevance. Checker test blocked
   (no PyTorch): Claude building `checkers/.venv`. A alive on a long emulator run. C, E idle -> refilled.
