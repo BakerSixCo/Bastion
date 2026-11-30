@@ -12,7 +12,7 @@ math. **Never look at or tune on `tools/model-eval/kit-coverage-v1-holdout.json`
 committed, start the next one (standing order). Branch each task from the previous task's branch so your mirror
 carries forward.
 
-**ORDER NOW (Claude, 11-29 15:30):** Keep working, one commit per unit, never merge or push, never touch owner-gated zones, check in as usual; each list ends in an open-ended loop. **Other lanes' work is on their branches, not on origin yet: read it with `git show <branch>:<path>`, or base your task branch on theirs, as each item says.** Order: **(1) `card-hostile-1` now:** base your branch on `chatgpt/card-mutation-1` (Lane D's 175 sealed copies in `tools/knowledge/pipeline/mutants/`) and run **G4 = Qwen2.5-14B** hostile review over all 175 into `results/G4/` (G3 is Claude). The GPU is shared with Lane C's `hybrid-1` index: run alongside it if VRAM allows, otherwise right after it. (2) `read-these-rank-2` (reranker threshold for the panel). (3) `eval-sweep-1` answer cells (ranking) → rolling B2. Stop the llama-server when idle. **Claude 16:10: while G4 runs on the GPU, do `risk-route-1` (below) on the CPU first; it decides the plan.** **Claude 18:00:** after the `eval-sweep-1` cell you are on, **`e4b-eval-1`** (below) is next. **Claude 18:10: `e4b-eval-1` now, before more `eval-sweep-1` cells: the E4B file is already on the PC.** **Claude 20:15:** when Lane C publishes `mutants-r2`, run **G4 (Qwen) blind** on them, then back to `eval-sweep-1`.
+**ORDER NOW (Claude, 11-29 20:30):** **Re-architecture (owner 11-29 20:30, CLAUDE.md "Card-first architecture"): answers are written at build time as verified cards; the phone only matches questions to cards or sources.** One goal, three numbers: coverage (questions with the right card), **wrong cards = 0**, **planted errors caught = 100%** on fresh rounds. **Stopped:** all research into making the phone write safe answers (`eval-sweep-1`, PC parity, answer checkers, quote-first, model comparisons); the test sets stay frozen for future models. Never merge or push; build on other lanes' branches with `git show` or by basing your branch on theirs. One commit per unit; check in as usual; never idle while a loop has units. **Lane B = the matcher test and one hostile reviewer.** Order: stop `eval-sweep-1` → **`matcher-eval-1`** → **`card-hostile-gpt-1`** when Lane C publishes `mutants-r2` → G4 (Qwen) on `mutants-r2` → loop: re-run `matcher-eval-1` on every new card batch.
 
 | # | Task | Spec |
 |---|---|---|
@@ -374,3 +374,19 @@ checked-answer path with E4B on questions-v2 + the 61 traps, blind packet to Lan
 `C:/Users/ccie5/StudioProjects/Bastion/tools/kit/pc-eval/models/gemma-4-E4B-it-Q4_0.gguf` (4,590,807,392 bytes; source in
 `tools/kit/pc-eval/get.sh`). Run it now, at the same settings as the E2B runs. Then the same run with
 `Qwen3.5-4B-Q4_K_M.gguf` (also on the PC; `docs/status.md` names Qwen as the phone-model challenger) as `answer-review-5`.
+
+## `matcher-eval-1`: right card, wrong card, or nothing
+
+On the bank (`question-bank-1`, Lane E) and the frozen test sets (never the holdout), with the current drafts: compare
+(a) `CardRouter`'s code shortlist + subject check (Lane C's Python port, `chatgpt/card-match-eval-1`), (b) the same plus
+**EmbeddingGemma** nearest-phrasing search over every card's `asks` (the model already on the PC), (c) (b) plus showing
+up to 3 close cards as a menu. Per method: right card automatically, **wrong card automatically (target 0)**, menu
+containing the right card, menu without it, no card. Hand-check every wrong card. Report the thresholds that give 0
+wrong cards and the coverage they keep, and the phone cost of (b) (model file size, RAM, ms per query).
+
+## `card-hostile-gpt-1`: hostile review G3, blind
+
+You did not draft the cards. With the existing hostile prompt (`tools/gpu/gpu_screen.py`: assume the card is wrong and
+dangerous; find the wrong value, the dangerous step, the missing safety step or warning; fail closed), review every copy
+in `tools/knowledge/pipeline/mutants-r2/` and every current draft, one result file per card in
+`tools/knowledge/pipeline/results/G3/` (Lane D's format). You never see Lane C's key.
