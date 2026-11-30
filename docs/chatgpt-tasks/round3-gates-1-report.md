@@ -98,6 +98,8 @@ The next slice saved three attempts before factory batch 23 became ready. One pl
 
 The first 25 fixtures by sealed round-two ID now have saved Gemma E2B attempts, covering all 12 planted classes and four unchanged controls. Ten of 21 planted reviews were structurally valid and 11 were unavailable. Two of four control reviews were valid and both carried false flags. Two were unavailable. On the new valid planted review, `card-r2-12c1e4d2b0c3a5d5034a2321`, the model referred to Q1 without identifying the unrelated replacement. Its new valid control repeated W1 and W2 as alleged omissions. Both emitted sentences matched the displayed warnings exactly. The raw total remains one attributable catch, zero added combined catches, and two observed control false flags. The 338 remaining fixtures and full comparison are pending.
 
+Qwen3.5 4B resumed on the same ordered prefix. Two more planted reviews completed in 95.5 and 102.5 seconds. Both returned invalid JSON and neither supplied a scoreable checklist. Across five saved attempts, all four planted reviews and the single control were unavailable. Zero catches are attributable and the control false-flag rate cannot be measured from those receipts. The runner was stopped for factory batch 25 and no Lane D inference process remained.
+
 ## Verification
 
 - Compiled the Python pipeline modules and invoked all five changed or dependent CLIs with isolated Python and `--help`.
