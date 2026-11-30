@@ -210,7 +210,7 @@ parvovirus with rabies; the pistol TC's text layer is confirmed unusable (held).
 
 **11-30 04:10:** round two frozen on 363 copies (301 planted errors + 62 unchanged drafts): G2 flagged 316, G3 (ChatGPT) 312, G4 (Qwen) 145. Key release authorised (C → D), then the combined score and false flags on the controls. Overnight Lane A finished `card-menu-1`, UI fixes 1-8, sideways layouts and the Section D performance and UI tasks. Lane E silent since 11-29 20:23.
 
-**11-30 08:50:** owner is buying a Garmin inReach. First use only: BASTION hands text to Garmin Messenger and the user sends it (CLAUDE.md exception). Lane A `inreach-handoff-1`, low priority after `share-1`.
+**11-30 08:50:** owner plans to buy a Garmin inReach. Satellite SMS stays on hold (CLAUDE.md) until the owner approves a use; Lane A `inreach-handoff-1` is parked.
 
 **11-30 08:35:** owner asked about Garmin inReach: satellite options (inReach beside BASTION, phone-native satellite texting, an Iridium modem in the pod) added to `field-pod-study-1`, research only; satellite SMS stays on hold until the owner decides.
 
