@@ -208,6 +208,8 @@ Skills* 1987 (post-disaster ZIM); current ATP 4-02.11 2026 says never remove exc
 incomplete beside ATP 4-02.11 2026 (fallback ranking handles it); the USDA coyote guide's zoonosis list mixes pet-only
 parvovirus with rabies; the pistol TC's text layer is confirmed unusable (held).
 
+**11-30 15:40:** owner approved Claude (Opus, not Fable) as a hostile reviewer for round three. The pipeline bars a model from reviewing its own family's drafts, and Fable drafted 248 of the 419 fixtures, so Claude reviews the 171 drafted by GPT alone (running now, blind, receipts hashed before key release). GPT reviews the 115 drafted by Fable alone (Lane B `card-hostile-gpt-2`); the 133 touched by both need two local families (Lane D `local-reviewer-2`: local reviews failed because the output cap cut their checklists short).
+
 **11-30 13:41:** owner approved typed replies from BASTION's mesh inbox through Meshtastic's reply button (CLAUDE.md "Typed replies"): Lane A `mesh-reply-1`, after the matcher parity run. Owner asked about GrapheneOS: owner declined a GrapheneOS test; stock Android stays (build-sheet decision 8).
 
 **11-30 09:59:** owner asked to message straight from BASTION without opening Meshtastic. Checked: Meshtastic v2.8.5 still exports no send service. Lane C `field-pod-study-1` now also studies a second radio on USB that BASTION drives itself (simulated third node). Typed replies through Meshtastic's reply button wait on the owner's yes.
