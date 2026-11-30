@@ -1,0 +1,861 @@
+{
+  "card_count": 5,
+  "cards": {
+    "incident-triage-awareness": {
+      "alias_count": 27,
+      "card_version": "50b3e54eeefa42ae",
+      "draft_blob_sha256": "ce12caa50b8184810f53225e1a6eb1634945cfaba65c15c29fe7c0bb875e1d31",
+      "gates": {
+        "G1": {
+          "reasons": [],
+          "state": "passed"
+        },
+        "G2": {
+          "reasons": [
+            "Needs a scope decision against matched evidence at A4.",
+            "Evidence ledger: card-factory-evidence-4-ledger.md#incident-triage-awareness."
+          ],
+          "state": "flagged"
+        },
+        "G3": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G4": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G5": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G6": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        }
+      },
+      "locations": [
+        {
+          "doc": "WHO-ICRC-Basic-Emergency-Care-2018.pdf",
+          "matches": [
+            [
+              "PDFium",
+              24
+            ],
+            [
+              "Poppler",
+              24
+            ]
+          ],
+          "quote": 1
+        },
+        {
+          "doc": "WHO-ICRC-Basic-Emergency-Care-2018.pdf",
+          "matches": [
+            [
+              "PDFium",
+              23
+            ],
+            [
+              "Poppler",
+              23
+            ]
+          ],
+          "quote": 2
+        },
+        {
+          "doc": "WHO-ICRC-Basic-Emergency-Care-2018.pdf",
+          "matches": [
+            [
+              "PDFium",
+              23
+            ],
+            [
+              "Poppler",
+              23
+            ]
+          ],
+          "quote": 3
+        },
+        {
+          "doc": "reference/USFA-High-Rise-Apartment-and-Condominium-Fire-Safety.pdf",
+          "matches": [
+            [
+              "PDFium",
+              1
+            ],
+            [
+              "Poppler",
+              1
+            ]
+          ],
+          "quote": 4
+        },
+        {
+          "doc": "HHS-CHEMM-START-Triage-2026.md",
+          "matches": [
+            [
+              "Markdown",
+              11
+            ]
+          ],
+          "quote": 5
+        },
+        {
+          "doc": "HHS-CHEMM-START-Triage-2026.md",
+          "matches": [
+            [
+              "Markdown",
+              27
+            ]
+          ],
+          "quote": 6
+        },
+        {
+          "doc": "HHS-CHEMM-START-Triage-2026.md",
+          "matches": [
+            [
+              "Markdown",
+              31
+            ]
+          ],
+          "quote": 7
+        },
+        {
+          "doc": "HHS-CHEMM-START-Triage-2026.md",
+          "matches": [
+            [
+              "Markdown",
+              35
+            ]
+          ],
+          "quote": 8
+        },
+        {
+          "doc": "HHS-CHEMM-START-Triage-2026.md",
+          "matches": [
+            [
+              "Markdown",
+              39
+            ]
+          ],
+          "quote": 9
+        },
+        {
+          "doc": "HHS-CHEMM-SALT-Triage-2026.md",
+          "matches": [
+            [
+              "Markdown",
+              11
+            ]
+          ],
+          "quote": 10
+        },
+        {
+          "doc": "HHS-CHEMM-SALT-Triage-2026.md",
+          "matches": [
+            [
+              "Markdown",
+              197
+            ]
+          ],
+          "quote": 11
+        },
+        {
+          "doc": "HHS-CHEMM-SALT-Triage-2026.md",
+          "matches": [
+            [
+              "Markdown",
+              201
+            ]
+          ],
+          "quote": 12
+        }
+      ],
+      "status": "needs-fix"
+    },
+    "infection-prevention-and-outbreak-reporting": {
+      "alias_count": 26,
+      "card_version": "6ddb7d2f80a10b11",
+      "draft_blob_sha256": "a184433a4dc5e165ee321837674da1f5095ab586411f4884063cb987ece2cafd",
+      "gates": {
+        "G1": {
+          "reasons": [],
+          "state": "passed"
+        },
+        "G2": {
+          "reasons": [
+            "Needs a scope decision against matched evidence at A4.",
+            "Evidence ledger: card-factory-evidence-4-ledger.md#infection-prevention-and-outbreak-reporting."
+          ],
+          "state": "flagged"
+        },
+        "G3": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G4": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G5": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G6": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        }
+      },
+      "locations": [
+        {
+          "doc": "WHO-ICRC-Basic-Emergency-Care-2018.pdf",
+          "matches": [
+            [
+              "PDFium",
+              24
+            ],
+            [
+              "Poppler",
+              24
+            ]
+          ],
+          "quote": 1
+        },
+        {
+          "doc": "reference/WHO-UNICEF-Community-Hand-Hygiene-Executive-Summary-2025.pdf",
+          "matches": [
+            [
+              "PDFium",
+              3
+            ],
+            [
+              "Poppler",
+              3
+            ]
+          ],
+          "quote": 2
+        },
+        {
+          "doc": "reference/WHO-UNICEF-Community-Hand-Hygiene-Executive-Summary-2025.pdf",
+          "matches": [
+            [
+              "PDFium",
+              3
+            ],
+            [
+              "Poppler",
+              3
+            ]
+          ],
+          "quote": 3
+        },
+        {
+          "doc": "UKHSA-Managing-Outbreaks-in-Adult-Social-Care.md",
+          "matches": [
+            [
+              "Markdown",
+              251
+            ]
+          ],
+          "quote": 4
+        },
+        {
+          "doc": "WHO-ICRC-Basic-Emergency-Care-2018.pdf",
+          "matches": [
+            [
+              "PDFium",
+              24
+            ],
+            [
+              "Poppler",
+              24
+            ]
+          ],
+          "quote": 5
+        },
+        {
+          "doc": "UKHSA-Managing-Outbreaks-in-Adult-Social-Care.md",
+          "matches": [
+            [
+              "Markdown",
+              117
+            ]
+          ],
+          "quote": 6
+        },
+        {
+          "doc": "UKHSA-Managing-Outbreaks-in-Adult-Social-Care.md",
+          "matches": [
+            [
+              "Markdown",
+              119
+            ]
+          ],
+          "quote": 7
+        }
+      ],
+      "status": "needs-fix"
+    },
+    "insulin-storage-and-backup-planning": {
+      "alias_count": 26,
+      "card_version": "e0bb539fc8bc887b",
+      "draft_blob_sha256": "f18dbe42a4d8aee35e564d51383e2ece6c29cc12c61e432818053b854ca9d1c7",
+      "gates": {
+        "G1": {
+          "reasons": [],
+          "state": "passed"
+        },
+        "G2": {
+          "reasons": [],
+          "state": "passed"
+        },
+        "G3": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G4": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G5": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G6": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        }
+      },
+      "locations": [
+        {
+          "doc": "FDA-Insulin-Storage-Switching-Emergency.md",
+          "matches": [
+            [
+              "Markdown",
+              33
+            ]
+          ],
+          "quote": 1
+        },
+        {
+          "doc": "FDA-Insulin-Storage-Switching-Emergency.md",
+          "matches": [
+            [
+              "Markdown",
+              29
+            ]
+          ],
+          "quote": 2
+        },
+        {
+          "doc": "FDA-Insulin-Storage-Switching-Emergency.md",
+          "matches": [
+            [
+              "Markdown",
+              31
+            ]
+          ],
+          "quote": 3
+        },
+        {
+          "doc": "FDA-Insulin-Storage-Switching-Emergency.md",
+          "matches": [
+            [
+              "Markdown",
+              31
+            ]
+          ],
+          "quote": 4
+        },
+        {
+          "doc": "FDA-Insulin-Storage-Switching-Emergency.md",
+          "matches": [
+            [
+              "Markdown",
+              33
+            ]
+          ],
+          "quote": 5
+        },
+        {
+          "doc": "FDA-Insulin-Storage-Switching-Emergency.md",
+          "matches": [
+            [
+              "Markdown",
+              63
+            ]
+          ],
+          "quote": 6
+        },
+        {
+          "doc": "FDA-Insulin-Storage-Switching-Emergency.md",
+          "matches": [
+            [
+              "Markdown",
+              69
+            ]
+          ],
+          "quote": 7
+        },
+        {
+          "doc": "reference/FDA-Insulin-Pump-Backup-and-Preparedness.md",
+          "matches": [
+            [
+              "Markdown",
+              73
+            ]
+          ],
+          "quote": 8
+        },
+        {
+          "doc": "reference/FDA-Insulin-Pump-Backup-and-Preparedness.md",
+          "matches": [
+            [
+              "Markdown",
+              297
+            ]
+          ],
+          "quote": 9
+        },
+        {
+          "doc": "reference/FDA-Insulin-Pump-Backup-and-Preparedness.md",
+          "matches": [
+            [
+              "Markdown",
+              299
+            ]
+          ],
+          "quote": 10
+        },
+        {
+          "doc": "reference/FDA-Insulin-Pump-Backup-and-Preparedness.md",
+          "matches": [
+            [
+              "Markdown",
+              305
+            ]
+          ],
+          "quote": 11
+        },
+        {
+          "doc": "reference/FDA-Insulin-Pump-Backup-and-Preparedness.md",
+          "matches": [
+            [
+              "Markdown",
+              305
+            ]
+          ],
+          "quote": 12
+        },
+        {
+          "doc": "reference/FDA-Insulin-Pump-Backup-and-Preparedness.md",
+          "matches": [
+            [
+              "Markdown",
+              201
+            ]
+          ],
+          "quote": 13
+        }
+      ],
+      "status": "needs-fix"
+    },
+    "seizure-preparedness": {
+      "alias_count": 25,
+      "card_version": "122ae892a9b21830",
+      "draft_blob_sha256": "4ec0a0a02d26a550b1e77b40b9c48bba1682f8efac4ded2c30ad41af9a4b5e7f",
+      "gates": {
+        "G1": {
+          "reasons": [],
+          "state": "passed"
+        },
+        "G2": {
+          "reasons": [
+            "Needs a scope decision against matched evidence at A1.",
+            "Evidence ledger: card-factory-evidence-4-ledger.md#seizure-preparedness."
+          ],
+          "state": "flagged"
+        },
+        "G3": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G4": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G5": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G6": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        }
+      },
+      "locations": [
+        {
+          "doc": "WHO-ICRC-Basic-Emergency-Care-2018.pdf",
+          "matches": [
+            [
+              "PDFium",
+              141
+            ],
+            [
+              "Poppler",
+              141
+            ]
+          ],
+          "quote": 1
+        },
+        {
+          "doc": "reference/CDC-Epilepsy-Disaster-Preparedness-2023.md",
+          "matches": [
+            [
+              "Markdown",
+              40
+            ]
+          ],
+          "quote": 2
+        },
+        {
+          "doc": "reference/CDC-Epilepsy-Disaster-Preparedness-2023.md",
+          "matches": [
+            [
+              "Markdown",
+              40
+            ]
+          ],
+          "quote": 3
+        },
+        {
+          "doc": "reference/CDC-Epilepsy-Disaster-Preparedness-2023.md",
+          "matches": [
+            [
+              "Markdown",
+              42
+            ]
+          ],
+          "quote": 4
+        },
+        {
+          "doc": "reference/CDC-Epilepsy-Disaster-Preparedness-2023.md",
+          "matches": [
+            [
+              "Markdown",
+              44
+            ]
+          ],
+          "quote": 5
+        },
+        {
+          "doc": "reference/CDC-Epilepsy-Disaster-Preparedness-2023.md",
+          "matches": [
+            [
+              "Markdown",
+              48
+            ]
+          ],
+          "quote": 6
+        },
+        {
+          "doc": "reference/CDC-Epilepsy-Disaster-Preparedness-2023.md",
+          "matches": [
+            [
+              "Markdown",
+              52
+            ]
+          ],
+          "quote": 7
+        }
+      ],
+      "status": "needs-fix"
+    },
+    "smoke-alarms": {
+      "alias_count": 25,
+      "card_version": "3a51b80327477a69",
+      "draft_blob_sha256": "f7009128b1c1966df61b4ebd4e6d5d39b27b5d2a9ed648db38e34c2776047cf7",
+      "gates": {
+        "G1": {
+          "reasons": [],
+          "state": "passed"
+        },
+        "G2": {
+          "reasons": [],
+          "state": "passed"
+        },
+        "G3": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G4": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G5": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G6": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        }
+      },
+      "locations": [
+        {
+          "doc": "reference/USFA-Hear-the-Beep-Where-You-Sleep.pdf",
+          "matches": [
+            [
+              "PDFium",
+              1
+            ],
+            [
+              "Poppler",
+              1
+            ]
+          ],
+          "quote": 1
+        },
+        {
+          "doc": "reference/USFA-Hear-the-Beep-Where-You-Sleep.pdf",
+          "matches": [
+            [
+              "PDFium",
+              1
+            ],
+            [
+              "Poppler",
+              1
+            ]
+          ],
+          "quote": 2
+        },
+        {
+          "doc": "reference/USFA-Hear-the-Beep-Where-You-Sleep.pdf",
+          "matches": [
+            [
+              "PDFium",
+              1
+            ],
+            [
+              "Poppler",
+              1
+            ]
+          ],
+          "quote": 3
+        },
+        {
+          "doc": "reference/USFA-Hear-the-Beep-Where-You-Sleep.pdf",
+          "matches": [
+            [
+              "PDFium",
+              1
+            ],
+            [
+              "Poppler",
+              1
+            ]
+          ],
+          "quote": 4
+        },
+        {
+          "doc": "reference/USFA-Holiday-Fire-Safety-at-Home-Handout.pdf",
+          "matches": [
+            [
+              "PDFium",
+              1
+            ],
+            [
+              "Poppler",
+              1
+            ]
+          ],
+          "quote": 5
+        },
+        {
+          "doc": "reference/USFA-Hear-the-Beep-Where-You-Sleep.pdf",
+          "matches": [
+            [
+              "PDFium",
+              1
+            ],
+            [
+              "Poppler",
+              1
+            ]
+          ],
+          "quote": 6
+        },
+        {
+          "doc": "reference/USFA-Hear-the-Beep-Where-You-Sleep.pdf",
+          "matches": [
+            [
+              "PDFium",
+              1
+            ],
+            [
+              "Poppler",
+              1
+            ]
+          ],
+          "quote": 7
+        },
+        {
+          "doc": "reference/USFA-Hear-the-Beep-Where-You-Sleep.pdf",
+          "matches": [
+            [
+              "PDFium",
+              1
+            ],
+            [
+              "Poppler",
+              1
+            ]
+          ],
+          "quote": 8
+        }
+      ],
+      "status": "needs-fix"
+    }
+  },
+  "draft_commit": "f7d7af9caa11308892dd24afd7d4e9eda311b97a",
+  "kit_manifest_gate_digest": "7f6ac91e85b0780b326922f3e9ebe0bd6c734d71fbf69d4bc7874ea7be453934",
+  "kit_manifest_git_blob_sha256": "45bd7b3de4a8058429bd9d105c2781eed0700144840a7c5923e7fcf427e2729f",
+  "physical_source_documents": {
+    "FDA-Insulin-Storage-Switching-Emergency.md": {
+      "edition": "2026-09-28",
+      "flags": [],
+      "sha256": "80468c2a0a0b4813dbd0f7bb0f869f0ece7eaa05312f2e259c20bb5049730790",
+      "tier": "own"
+    },
+    "HHS-CHEMM-SALT-Triage-2026.md": {
+      "edition": null,
+      "flags": [],
+      "sha256": "3628f498845a16ca7eccbf67159437b73189dde7b2f2d2735ead9a71c96f748c",
+      "tier": "own"
+    },
+    "HHS-CHEMM-START-Triage-2026.md": {
+      "edition": null,
+      "flags": [],
+      "sha256": "3c81fb06da15509bd1d6beb557d4a5bab4a127c60cc3cbde5bd2006b3e859fd5",
+      "tier": "own"
+    },
+    "UKHSA-Managing-Outbreaks-in-Adult-Social-Care.md": {
+      "edition": "2026-10-28",
+      "flags": [
+        "england",
+        "infection-prevention"
+      ],
+      "sha256": "b4421ffc3a7194b77ed4698ca310c9570dc195ed0f0452a699e2532837046fc0",
+      "tier": "own"
+    },
+    "WHO-ICRC-Basic-Emergency-Care-2018.pdf": {
+      "edition": "2018",
+      "flags": [],
+      "sha256": "51e5000a8f268d67f28a8206e7b8a35ba7877bec0b45e28084970b074e00043e",
+      "tier": "own"
+    },
+    "reference/CDC-Epilepsy-Disaster-Preparedness-2023.md": {
+      "edition": "2023-03-29",
+      "flags": [],
+      "sha256": "d6617a46aebcd61c696c285b000ac7cfd843778704a4a9af0b1c7cd61243c284",
+      "tier": "reference"
+    },
+    "reference/FDA-Insulin-Pump-Backup-and-Preparedness.md": {
+      "edition": "2024-10-15",
+      "flags": [],
+      "sha256": "49dd2c80e9cb9b0d13e9551270b3ef3212df10730175edd18e24727869a73163",
+      "tier": "reference"
+    },
+    "reference/USFA-Hear-the-Beep-Where-You-Sleep.pdf": {
+      "edition": "2025-11",
+      "flags": [],
+      "sha256": "48d729a832d07bef206664df229bd0aa0cf7a29a03158e6c97ea837e0f87b60f",
+      "tier": "reference"
+    },
+    "reference/USFA-High-Rise-Apartment-and-Condominium-Fire-Safety.pdf": {
+      "edition": "2020-10",
+      "flags": [],
+      "sha256": "2abf1f8e39392be20eb8704d1ab5b7bc5865aa7e8f4e9db613e2adf12e458ebd",
+      "tier": "reference"
+    },
+    "reference/USFA-Holiday-Fire-Safety-at-Home-Handout.pdf": {
+      "edition": "2026-11-06",
+      "flags": [],
+      "sha256": "5ea2934280913604e76fedf987df366a8c17dae7a1fbc459dfebfbae08ea9417",
+      "tier": "reference"
+    },
+    "reference/WHO-UNICEF-Community-Hand-Hygiene-Executive-Summary-2025.pdf": {
+      "edition": "2025",
+      "flags": [
+        "infection-prevention"
+      ],
+      "sha256": "3c108ba44a6e2da3dffced279c8ad0f85a0196a6eb5e6f3c875e083661f69425",
+      "tier": "reference"
+    }
+  },
+  "ready": 0,
+  "reviewed_positions": 25,
+  "scoped_positions": 3,
+  "supplemental_sources": {
+    "medlineplus.gov/ency/article/003200.htm": {
+      "archive": "medlineplus.gov_en_all_2025-01.zim",
+      "lines": [
+        125,
+        127,
+        128
+      ],
+      "sha256": "7ed1dd9d41d3d3aa8119d976b7861ca388aeebf474d7e82f4fdd70d9367a27a1"
+    },
+    "medlineplus.gov/norovirusinfections.html": {
+      "archive": "medlineplus.gov_en_all_2025-01.zim",
+      "lines": [
+        100
+      ],
+      "sha256": "575997b452cf322ddcce78e8ae43ded037fa5d4dc04fbd4b1b44a6606e73bbc7"
+    }
+  },
+  "supported_quote_count": 47,
+  "validator_sha256": "d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc"
+}
