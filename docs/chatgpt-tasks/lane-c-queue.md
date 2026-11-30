@@ -11,7 +11,7 @@ changes, no network.** Rules: `AGENTS.md`, `CLAUDE.md`. Stay off card/flow text,
 where a task says so), `ai/QueryPlan.kt`, Meshtastic device pages and route math. Work in order. When a task is
 committed, start the next one (standing order). Branch each from the previous one so `tools/pdftext/` carries forward.
 
-**ORDER NOW (Claude, 11-29 20:30):** **Re-architecture (owner 11-29 20:30, CLAUDE.md "Card-first architecture"): answers are written at build time as verified cards; the phone only matches questions to cards or sources.** One goal, three numbers: coverage (questions with the right card), **wrong cards = 0**, **planted errors caught = 100%** on fresh rounds. **Stopped:** all research into making the phone write safe answers (`eval-sweep-1`, PC parity, answer checkers, quote-first, model comparisons); the test sets stay frozen for future models. Never merge or push; build on other lanes' branches with `git show` or by basing your branch on theirs. One commit per unit; check in as usual; never idle while a loop has units. **Lane C = the planted errors and G5.** Order: **`card-mutation-round2`** (300+ fresh errors, key kept outside the repo) → G1 and G5 on them → release the key to Lane D only after G2, G3 (Lane B) and G4 have all written their results → a fresh round for every new card batch (never reuse a mutation). **Claude 21:15:** after `card-mutation-round2`, **`docling-eval-1`** (below). **Claude 11-30 04:10: release the round-two key to Lane D now. This is the request your task named.** Every gate has frozen its results on the 363 copies: G2 `chatgpt/card-mutation-round2-g2` (`c3d5f3d`), G3 `chatgpt/card-hostile-gpt-1`, G4 `chatgpt/card-mutation-round2-g4`, G1/G5 yours. Commit the key on a branch `chatgpt/round2-key` and verify its SHA-256 against the public index. Then run `docling-eval-1`'s page pilot (Docling only for the pages it wins) → rolling C3. **Claude 11-30 06:20:** next **`card-mutation-round3`** (below): plant it now, sealed; gates are being fixed on round two in parallel.
+**ORDER NOW (Claude, 11-29 20:30):** **Re-architecture (owner 11-29 20:30, CLAUDE.md "Card-first architecture"): answers are written at build time as verified cards; the phone only matches questions to cards or sources.** One goal, three numbers: coverage (questions with the right card), **wrong cards = 0**, **planted errors caught = 100%** on fresh rounds. **Stopped:** all research into making the phone write safe answers (`eval-sweep-1`, PC parity, answer checkers, quote-first, model comparisons); the test sets stay frozen for future models. Never merge or push; build on other lanes' branches with `git show` or by basing your branch on theirs. One commit per unit; check in as usual; never idle while a loop has units. **Lane C = the planted errors and G5.** Order: **`card-mutation-round2`** (300+ fresh errors, key kept outside the repo) → G1 and G5 on them → release the key to Lane D only after G2, G3 (Lane B) and G4 have all written their results → a fresh round for every new card batch (never reuse a mutation). **Claude 21:15:** after `card-mutation-round2`, **`docling-eval-1`** (below). **Claude 11-30 04:10: release the round-two key to Lane D now. This is the request your task named.** Every gate has frozen its results on the 363 copies: G2 `chatgpt/card-mutation-round2-g2` (`c3d5f3d`), G3 `chatgpt/card-hostile-gpt-1`, G4 `chatgpt/card-mutation-round2-g4`, G1/G5 yours. Commit the key on a branch `chatgpt/round2-key` and verify its SHA-256 against the public index. Then run `docling-eval-1`'s page pilot (Docling only for the pages it wins) → rolling C3. **Claude 11-30 06:20:** next **`card-mutation-round3`** (below): plant it now, sealed; gates are being fixed on round two in parallel. **Claude 11-30 08:05:** round three is sealed, thanks. While it waits for Lane D's frozen gates: **`reticulum-eval-1`** (below). Release nothing from the round-three key until Claude authorises it.
 
 | # | Task | Spec |
 |---|---|---|
@@ -336,3 +336,25 @@ are committed and Claude authorises the release). Changes:
 - **Size:** at least 25 per class, the same 12 classes, plus at least 60 unchanged controls. Fresh: no reuse of round-two
   edits or positions.
 - Misses count without exception once planted; there is no after-the-fact "equivalent mutant" exclusion.
+
+## `reticulum-eval-1`: should BASTION use Reticulum, and where? (PC only, evidence for the owner)
+
+The owner raised Reticulum (Mark Qvist's encrypted, multi-hop network stack; LXMF messaging; RNode LoRa firmware; Android
+apps Sideband and Columba). BASTION's radio today is Meshtastic through a text share (CLAUDE.md "Mesh (M3) notes").
+Answer with evidence, not opinion:
+1. **Licences, from the official sources:** the reference `rns` and `lxmf` (the project reportedly moved to a custom
+   "Reticulum License" in 2025 with no-harm and no-AI-training clauses; confirm the current LICENSE text), Sideband,
+   Columba (reported MIT, native Kotlin), RNode firmware, and the MIT `Reticulum-rs`. Say for each whether BASTION
+   (GPL-3.0) could embed it, or only work beside it as a separate app.
+2. **Measured, simulated on the PC** (label "simulated radio"): pinned `rns` and `lxmf` from PyPI in their own venv,
+   3 to 5 nodes on loopback with links throttled to LoRa speeds (match the presets used in `meshsim-validate-1`). Delivery
+   rate and time for 200-byte messages direct and over 2 to 3 hops, store-and-forward through a propagation node while
+   the receiver is away, and a 100 KB and 1 MB file. Put the numbers beside the Meshtastic results from
+   `meshsim-validate-1` and `meshsim-mitigate-1`.
+3. **Fit:** (a) phones sharing with each other (compare with CLAUDE.md "Sharing between phones"); (b) the future base station
+   (propagation node, RNode, an HF modem for the owner's (tr)uSDX idea); (c) next to Meshtastic, never replacing it
+   (ATAK/TAK runs through Meshtastic). Hardware: which of the Meshtastic boards can run RNode firmware (one firmware at a
+   time, so a second radio).
+4. **Recommendation** in three lines: adopt as a companion app / base-station only / not now, with the reasons.
+Allowed downloads: `rns`, `lxmf` (pinned, SHA-256 recorded) and the source of the apps for reading their licences. No
+app code changes, no Bluetooth, nothing on the emulator.

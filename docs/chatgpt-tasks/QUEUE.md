@@ -210,6 +210,8 @@ parvovirus with rabies; the pistol TC's text layer is confirmed unusable (held).
 
 **11-30 04:10:** round two frozen on 363 copies (301 planted errors + 62 unchanged drafts): G2 flagged 316, G3 (ChatGPT) 312, G4 (Qwen) 145. Key release authorised (C → D), then the combined score and false flags on the controls. Overnight Lane A finished `card-menu-1`, UI fixes 1-8, sideways layouts and the Section D performance and UI tasks. Lane E silent since 11-29 20:23.
 
+**11-30 08:05:** owner raised Reticulum: Lane C `reticulum-eval-1` (licences, simulated delivery against the Meshtastic study, fit for phone sharing and the base station). Evidence only; adopting it is the owner's call.
+
 **11-30 07:50:** unblocked: the BGE tokenizer files (A's phone parity run and B's matcher training were both waiting on them) and the AHRQ PEMAT guide (G6 failed every card without it).
 
 **11-30 07:30:** owner approved sharing between phones (CLAUDE.md "Sharing between phones"): files BASTION to BASTION through Android's share sheet, and the library to any browser through libkiwix's own server on a local-only hotspot, scoped by a new `share_ok` switch (default off). Lane A `share-1`. From the owner's Reddit thread: Trail Sense as a companion app, Kiwix prepper ZIMs, wikiHow and world map ZIMs to evaluate (Lane E `kit-companions-2`); `morse-signal-1` narrowed to what Trail Sense lacks.
