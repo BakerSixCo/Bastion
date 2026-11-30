@@ -12,7 +12,7 @@ math. **Never look at or tune on `tools/model-eval/kit-coverage-v1-holdout.json`
 committed, start the next one (standing order). Branch each task from the previous task's branch so your mirror
 carries forward.
 
-**ORDER NOW (Claude, 11-29 15:30):** Keep working, one commit per unit, never merge or push, never touch owner-gated zones, check in as usual; each list ends in an open-ended loop. **Other lanes' work is on their branches, not on origin yet: read it with `git show <branch>:<path>`, or base your task branch on theirs, as each item says.** Order: **(1) `card-hostile-1` now:** base your branch on `chatgpt/card-mutation-1` (Lane D's 175 sealed copies in `tools/knowledge/pipeline/mutants/`) and run **G4 = Qwen2.5-14B** hostile review over all 175 into `results/G4/` (G3 is Claude). The GPU is shared with Lane C's `hybrid-1` index: run alongside it if VRAM allows, otherwise right after it. (2) `read-these-rank-2` (reranker threshold for the panel). (3) `eval-sweep-1` answer cells (ranking) → rolling B2. Stop the llama-server when idle.
+**ORDER NOW (Claude, 11-29 15:30):** Keep working, one commit per unit, never merge or push, never touch owner-gated zones, check in as usual; each list ends in an open-ended loop. **Other lanes' work is on their branches, not on origin yet: read it with `git show <branch>:<path>`, or base your task branch on theirs, as each item says.** Order: **(1) `card-hostile-1` now:** base your branch on `chatgpt/card-mutation-1` (Lane D's 175 sealed copies in `tools/knowledge/pipeline/mutants/`) and run **G4 = Qwen2.5-14B** hostile review over all 175 into `results/G4/` (G3 is Claude). The GPU is shared with Lane C's `hybrid-1` index: run alongside it if VRAM allows, otherwise right after it. (2) `read-these-rank-2` (reranker threshold for the panel). (3) `eval-sweep-1` answer cells (ranking) → rolling B2. Stop the llama-server when idle. **Claude 16:10: while G4 runs on the GPU, do `risk-route-1` (below) on the CPU first; it decides the plan.**
 
 | # | Task | Spec |
 |---|---|---|
@@ -351,3 +351,17 @@ planted-error test from local models you have or can name (Gemma, Phi, Mistral, 
 Claude, so list exactly what you need (repo, commit, file, size). Run both over every card and every mutant, write the
 results files in `tools/knowledge/pipeline/results/G3/` and `G4/` in Lane D's format, and report each reviewer's catch
 rate and false flags on the sealed key once Lane D unseals it.
+
+## `risk-route-1`: would routing by risk get AI answers to 0 wrong? (priority, offline, no GPU)
+
+Four blind reviews say a small on-phone model writing safety answers stays near 55-60% wrong among shown (51/31, 71/42,
+54/30, 60/36), reranker or not. The industry pattern for high-stakes questions is to answer them from **curated,
+verified content** and let generation handle only low-risk ones. Measure it on the answers already graded
+(`answer-review-2`, `answer-review-3`, `checked-answer-eval-1`; no new generation): classify every questions-v2 case
+and every trap as **high-risk** (treatment, medicine or dose, poisoning, bites and stings, injuries, illness, edibility,
+water safety, hazards such as CO, lightning, cold or heat, anything where a wrong answer can hurt) or **low-risk**
+(gear, knots, fire, shelter building, navigation method, food storage, general facts), by code first (keyword lists +
+Lane C's MeSH linker for medical terms, branch `chatgpt/mesh-link-1`), then hand-check every case. Report: wrong and
+shown among low-risk only, per arm and review; how many high-risk cases a card covers today (`tools/knowledge/cards/`)
+and which high-risk questions have no card (the card backlog, as a list of question → proposed card title). Never the
+holdout.
