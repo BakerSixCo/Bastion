@@ -11,7 +11,7 @@ changes, no network.** Rules: `AGENTS.md`, `CLAUDE.md`. Stay off card/flow text,
 where a task says so), `ai/QueryPlan.kt`, Meshtastic device pages and route math. Work in order. When a task is
 committed, start the next one (standing order). Branch each from the previous one so `tools/pdftext/` carries forward.
 
-**ORDER NOW (Claude, 11-29 15:30):** Keep working, one commit per unit, never merge or push, never touch owner-gated zones, check in as usual; each list ends in an open-ended loop. **Other lanes' work is on their branches, not on origin yet: read it with `git show <branch>:<path>`, or base your task branch on theirs, as each item says.** Order: **(1) keep the `hybrid-1` index building on the GPU** (it outranks the GPU queue's enrichment jobs; restart the GPU queue when it is built) **and meanwhile (2) `card-factcheck-1` on the CPU:** base a branch on `chatgpt/card-mutation-1`, run G5 (MiniCheck RoBERTa-L at the calibrated cutoff from `checker-eval-1`) on every answer and warning line of all 175 copies into `results/G5/`. (3) finish `hybrid-1`'s comparison → `splitter-kotlin-1` if not done → rolling C3.
+**ORDER NOW (Claude, 11-29 15:30):** Keep working, one commit per unit, never merge or push, never touch owner-gated zones, check in as usual; each list ends in an open-ended loop. **Other lanes' work is on their branches, not on origin yet: read it with `git show <branch>:<path>`, or base your task branch on theirs, as each item says.** Order: **(1) keep the `hybrid-1` index building on the GPU** (it outranks the GPU queue's enrichment jobs; restart the GPU queue when it is built) **and meanwhile (2) `card-factcheck-1` on the CPU:** base a branch on `chatgpt/card-mutation-1`, run G5 (MiniCheck RoBERTa-L at the calibrated cutoff from `checker-eval-1`) on every answer and warning line of all 175 copies into `results/G5/`. (3) finish `hybrid-1`'s comparison → `splitter-kotlin-1` if not done → rolling C3. **Claude 19:30: `card-match-eval-1` (below) now; it is the new wrong-answer risk in card-first.**
 
 | # | Task | Spec |
 |---|---|---|
@@ -291,3 +291,13 @@ warning line against its quotes. Card text stays owner-gated: drafts only, never
 With the checker `checker-eval-1` recommends (and its threshold), score every answer and warning line of every card and
 every mutant against the card's quotes; a line that fails fails the card. Write results in
 `tools/knowledge/pipeline/results/G5/` in Lane D's format and report catch rate and false flags once the key is unsealed.
+
+## `card-match-eval-1`: does Ask pick the right card? (card-first's version of a wrong answer)
+
+With card-first (`chatgpt/card-first-app-1`), a **wrong card** shown is a wrong answer. Port `CardRouter`'s code
+shortlist and subject check to Python exactly (read `android/app/src/main/java/com/bastion/terminal/ai/CardRouter.kt`), load
+the current drafts (`chatgpt/card-redraft-2` + `chatgpt/card-new-1`, 107 cards), and run questions-v2, kit-3, tuning, the
+61 traps and the 88 high-risk aliases from `risk-route-1` (never the holdout). Per question: no card, the right card, a
+**wrong card** (hand-checked), or an ambiguous shortlist the model would choose from (list it). Target **0 wrong cards**.
+For every wrong or ambiguous match, propose the `asks` or title change that fixes it (as a list for Lane E; you do not
+edit cards). Report kit coverage: high-risk questions with the right card.
