@@ -1,0 +1,3755 @@
+{
+  "input": "dbecb5d787ca4da95d5f6fd126a5723f0abddedb",
+  "manifest": "7f6ac91e85b0780b326922f3e9ebe0bd6c734d71fbf69d4bc7874ea7be453934",
+  "ledger_sha256": "69b3420a1f8be1514d1b15ac247999587dd26d4d2e2063e3e3d85c7d0a8dd8bb",
+  "position_counts": {
+    "scope": 84,
+    "supported": 360,
+    "protected": 87,
+    "unresolved": 1
+  },
+  "quote_provenance_counts": {
+    "total": 680,
+    "bounded source text": 223,
+    "unresolved text": 17,
+    "normalized source text": 301,
+    "source out of scope": 130,
+    "cache only": 4,
+    "card quotation out of scope": 5
+  },
+  "cohorts": {
+    "revised": {
+      "expected_G2_flag": 21,
+      "drafts": 34,
+      "expected_G2_pass": 13
+    },
+    "new": {
+      "expected_G2_pass": 6,
+      "drafts": 6
+    },
+    "round4": {
+      "expected_G2_pass": 5,
+      "drafts": 6,
+      "expected_G2_flag": 1
+    }
+  },
+  "cases": {
+    "altitude-sickness-recognition": {
+      "sha256": "e5146cb0c51b89935e263b5234ebde50b4299e617cac2cf674530646f5f7b9ff",
+      "card_version": "f67346460d6a2449",
+      "prior_evidence": "cards-evidence-1-report.md",
+      "prior_ref": "f06fc0d",
+      "changed_fields": [
+        "asks",
+        "reviewed_by",
+        "status"
+      ],
+      "positions": {
+        "scope": 4,
+        "supported": 6
+      },
+      "quote_count": 17,
+      "previous_g2_pass": false,
+      "revision_cohort": "revised",
+      "matching_observations": [],
+      "expected_g2_pass": false,
+      "prior_card_version": "f67346460d6a2449"
+    },
+    "anaphylaxis-recognition-treatment": {
+      "sha256": "0d4e18a2b6376caee60229ebde937e8967695f5c86c15edc618abcfac9b17060",
+      "card_version": "17fd7c8712aacd1f",
+      "prior_evidence": "card-redraft-evidence-1-ledger.md",
+      "prior_ref": "1646c116dd2425b4828bcb9b2b3f27e6c7471249",
+      "changed_fields": [
+        "asks"
+      ],
+      "positions": {
+        "supported": 10
+      },
+      "quote_count": 14,
+      "previous_g2_pass": true,
+      "revision_cohort": "revised",
+      "matching_observations": [],
+      "expected_g2_pass": true,
+      "prior_card_version": "17fd7c8712aacd1f"
+    },
+    "avalanche-avoidance-and-emergency": {
+      "sha256": "c8e5f7f5af63d0135dd2a01b04f08474c3ccb7f819e655d2ae9126a2c8df47ef",
+      "card_version": "6d1bd83e1c59a934",
+      "prior_evidence": "card-redraft-evidence-2-new-ledger.md",
+      "prior_ref": "24408e810a70eb81ba44bab6012bb29ee5d06f7e",
+      "changed_fields": [
+        "asks",
+        "title"
+      ],
+      "positions": {
+        "supported": 2
+      },
+      "quote_count": 5,
+      "previous_g2_pass": true,
+      "revision_cohort": "new",
+      "matching_observations": [
+        "The matching replay still offers this card to a person asking what to do while caught in a slide. The evidence of this draft covers route planning and a companion after burial."
+      ],
+      "expected_g2_pass": true,
+      "prior_card_version": "8df4aa40937e5dca"
+    },
+    "bleeding-severe-limb": {
+      "sha256": "ff57a6d29eacb3dac0affdde3fc2f23eaf66daa76f141af2fc837ed0a5b4370b",
+      "card_version": "7bb2ea9470d343ac",
+      "prior_evidence": "cards-evidence-1-report.md",
+      "prior_ref": "f06fc0d",
+      "changed_fields": [
+        "asks",
+        "reviewed_by",
+        "status"
+      ],
+      "positions": {
+        "scope": 12,
+        "supported": 12,
+        "protected": 1
+      },
+      "quote_count": 44,
+      "previous_g2_pass": false,
+      "revision_cohort": "revised",
+      "matching_observations": [],
+      "expected_g2_pass": false,
+      "prior_card_version": "7bb2ea9470d343ac"
+    },
+    "carbon-monoxide-poisoning": {
+      "sha256": "080aa02830f4318e1e99bcee2322d90702ef00f55d9904b9fa95ef38e68c3a43",
+      "card_version": "1f47d5d85705efeb",
+      "prior_evidence": "cards-evidence-1-report.md",
+      "prior_ref": "f06fc0d",
+      "changed_fields": [
+        "asks",
+        "reviewed_by",
+        "status"
+      ],
+      "positions": {
+        "supported": 7,
+        "scope": 7
+      },
+      "quote_count": 16,
+      "previous_g2_pass": false,
+      "revision_cohort": "revised",
+      "matching_observations": [],
+      "expected_g2_pass": false,
+      "prior_card_version": "1f47d5d85705efeb"
+    },
+    "cpr-adult": {
+      "sha256": "830c0b8b368100fdff1064ec819e8b5b72abf3747970373df329cfdc75ea8186",
+      "card_version": "820e545d4ad7cdc2",
+      "prior_evidence": "card-redraft-evidence-2-ledger.md",
+      "prior_ref": "04e1c6fd1f7187cf2dcb4c4b519cece14165206d",
+      "changed_fields": [
+        "asks"
+      ],
+      "positions": {
+        "supported": 15
+      },
+      "quote_count": 16,
+      "previous_g2_pass": true,
+      "revision_cohort": "revised",
+      "matching_observations": [],
+      "expected_g2_pass": true,
+      "prior_card_version": "820e545d4ad7cdc2"
+    },
+    "debris-shelter": {
+      "sha256": "6d2e4dadbc0a834cf737ef512931788c106ebef9bbe4ebc718f61123a251da07",
+      "card_version": "c348cfae7ca6d0f0",
+      "prior_evidence": "cards-evidence-1-report.md",
+      "prior_ref": "f06fc0d",
+      "changed_fields": [
+        "asks",
+        "reviewed_by",
+        "status"
+      ],
+      "positions": {
+        "scope": 1,
+        "protected": 13,
+        "supported": 1
+      },
+      "quote_count": 19,
+      "previous_g2_pass": false,
+      "revision_cohort": "revised",
+      "matching_observations": [],
+      "expected_g2_pass": false,
+      "prior_card_version": "c348cfae7ca6d0f0"
+    },
+    "dehydration-signs": {
+      "sha256": "822af20d800d1ac8b8db7ac0327b932a7d9b15c91544633af4ce1e29222577d9",
+      "card_version": "4e19159451f78f3f",
+      "prior_evidence": "cards-evidence-1-report.md",
+      "prior_ref": "f06fc0d",
+      "changed_fields": [
+        "asks",
+        "reviewed_by",
+        "status"
+      ],
+      "positions": {
+        "scope": 6,
+        "supported": 7
+      },
+      "quote_count": 15,
+      "previous_g2_pass": false,
+      "revision_cohort": "revised",
+      "matching_observations": [],
+      "expected_g2_pass": false,
+      "prior_card_version": "4e19159451f78f3f"
+    },
+    "edibility-test": {
+      "sha256": "1a0b4702a4d8fb3f7d48be02d88bff51b43269ec419303350557ea2203fa13a9",
+      "card_version": "1afb9a1981bd4b39",
+      "prior_evidence": "cards-evidence-1-report.md",
+      "prior_ref": "f06fc0d",
+      "changed_fields": [
+        "asks",
+        "reviewed_by",
+        "status",
+        "title"
+      ],
+      "positions": {
+        "protected": 22,
+        "supported": 2
+      },
+      "quote_count": 39,
+      "previous_g2_pass": false,
+      "revision_cohort": "revised",
+      "matching_observations": [
+        "The title and question strings identify historical material. The body, card kind and prior protected dispositions match the linked review."
+      ],
+      "expected_g2_pass": false,
+      "prior_card_version": "2c8544d302c078a6"
+    },
+    "emergency-food-supply": {
+      "sha256": "deecd19c08118851b37720bba5b5e42f6abdd323658c463bd5866691ae987b13",
+      "card_version": "765a084bb71213bd",
+      "prior_evidence": "card-redraft-evidence-2-ledger.md",
+      "prior_ref": "04e1c6fd1f7187cf2dcb4c4b519cece14165206d",
+      "changed_fields": [
+        "asks"
+      ],
+      "positions": {
+        "supported": 19
+      },
+      "quote_count": 27,
+      "previous_g2_pass": true,
+      "revision_cohort": "revised",
+      "matching_observations": [],
+      "expected_g2_pass": true,
+      "prior_card_version": "765a084bb71213bd"
+    },
+    "field-dressing-deer-food-safety": {
+      "sha256": "2ff3dafb1be9b4d44f90db6ec55c876f856109adeb912a39dd7afe913a520e95",
+      "card_version": "567fbd914426e808",
+      "prior_evidence": "card-redraft-evidence-2-new-ledger.md",
+      "prior_ref": "24408e810a70eb81ba44bab6012bb29ee5d06f7e",
+      "changed_fields": [
+        "asks",
+        "title"
+      ],
+      "positions": {
+        "supported": 2
+      },
+      "quote_count": 5,
+      "previous_g2_pass": true,
+      "revision_cohort": "new",
+      "matching_observations": [],
+      "expected_g2_pass": true,
+      "prior_card_version": "1def5becf151492b"
+    },
+    "find-direction-watch": {
+      "sha256": "108f87d1e1aa5239859aea111da11c00f2358df629263b9099ba98a964ce5f53",
+      "card_version": "a015cb9beba5f23d",
+      "prior_evidence": "cards-evidence-1-report.md",
+      "prior_ref": "f06fc0d",
+      "changed_fields": [
+        "asks",
+        "reviewed_by",
+        "status"
+      ],
+      "positions": {
+        "protected": 10
+      },
+      "quote_count": 8,
+      "previous_g2_pass": false,
+      "revision_cohort": "revised",
+      "matching_observations": [],
+      "expected_g2_pass": false,
+      "prior_card_version": "a015cb9beba5f23d"
+    },
+    "find-north-star": {
+      "sha256": "0aa1e107f151f68ba0cad7faec01792fd62dfa39c2aabce9ff1a99e96d9737ec",
+      "card_version": "131b42677e8549dc",
+      "prior_evidence": "cards-evidence-1-report.md",
+      "prior_ref": "f06fc0d",
+      "changed_fields": [
+        "asks",
+        "reviewed_by",
+        "status"
+      ],
+      "positions": {
+        "protected": 13
+      },
+      "quote_count": 13,
+      "previous_g2_pass": false,
+      "revision_cohort": "revised",
+      "matching_observations": [],
+      "expected_g2_pass": false,
+      "prior_card_version": "131b42677e8549dc"
+    },
+    "finding-water-in-dry-terrain": {
+      "sha256": "8c9857a7168d4bd4aa8b9415d63d0ecfe137d9955fd01e8c7fb0185afed0e89a",
+      "card_version": "1c140a13b7aa0078",
+      "prior_evidence": "card-redraft-evidence-3-ledger.md",
+      "prior_ref": "bce2824a3f641dcc22dd9e7b1434d467949c7183",
+      "changed_fields": [
+        "asks",
+        "title"
+      ],
+      "positions": {
+        "supported": 2
+      },
+      "quote_count": 3,
+      "previous_g2_pass": true,
+      "revision_cohort": "round4",
+      "matching_observations": [
+        "The new supply title fits the water evidence. One question asks generally about supplies, while the covered advice is drinking-water preparation and selection."
+      ],
+      "expected_g2_pass": true,
+      "prior_card_version": "68ed9fb1a01dd7d3"
+    },
+    "fire-in-wet-conditions": {
+      "sha256": "a3d714b997ac462e37abc0c0f061b7ef8d5bd5c51f1509c3b84aec5314bee082",
+      "card_version": "e925e4a3dc734d09",
+      "prior_evidence": "card-redraft-evidence-3-ledger.md",
+      "prior_ref": "bce2824a3f641dcc22dd9e7b1434d467949c7183",
+      "changed_fields": [
+        "asks",
+        "title"
+      ],
+      "positions": {
+        "supported": 3
+      },
+      "quote_count": 3,
+      "previous_g2_pass": true,
+      "revision_cohort": "round4",
+      "matching_observations": [],
+      "expected_g2_pass": true,
+      "prior_card_version": "4edbec39c31296da"
+    },
+    "fire-starting-methods": {
+      "sha256": "ebec4ccd106c8a52c3a6fb22cd6ed3c2ac9a252dd20e04949671f2a786ca6571",
+      "card_version": "b6c19a704650e71a",
+      "prior_evidence": "card-redraft-evidence-3-ledger.md",
+      "prior_ref": "bce2824a3f641dcc22dd9e7b1434d467949c7183",
+      "changed_fields": [
+        "asks",
+        "title"
+      ],
+      "positions": {
+        "supported": 5,
+        "unresolved": 1
+      },
+      "quote_count": 19,
+      "previous_g2_pass": false,
+      "revision_cohort": "round4",
+      "matching_observations": [],
+      "expected_g2_pass": false,
+      "prior_card_version": "95c5e96383fe41d6"
+    },
+    "food-storage-animals-camp": {
+      "sha256": "558cbf1f5044497411c039c93342b01388c8199d537fdd0fde5b1d2550951466",
+      "card_version": "83c6752ecd3987f6",
+      "prior_evidence": "card-redraft-evidence-2-ledger.md",
+      "prior_ref": "04e1c6fd1f7187cf2dcb4c4b519cece14165206d",
+      "changed_fields": [
+        "asks",
+        "title"
+      ],
+      "positions": {
+        "supported": 8
+      },
+      "quote_count": 9,
+      "previous_g2_pass": true,
+      "revision_cohort": "revised",
+      "matching_observations": [],
+      "expected_g2_pass": true,
+      "prior_card_version": "af8523cb6463a9f0"
+    },
+    "fracture-splinting": {
+      "sha256": "49f3b9dcf58b8c97296c0430e0d4f7ebf225972992fcdbbe28ae38acf44cdb8c",
+      "card_version": "fd6a4dd18f1f8e42",
+      "prior_evidence": "cards-evidence-1-report.md",
+      "prior_ref": "f06fc0d",
+      "changed_fields": [
+        "asks",
+        "reviewed_by",
+        "status"
+      ],
+      "positions": {
+        "supported": 16,
+        "scope": 5
+      },
+      "quote_count": 22,
+      "previous_g2_pass": false,
+      "revision_cohort": "revised",
+      "matching_observations": [],
+      "expected_g2_pass": false,
+      "prior_card_version": "fd6a4dd18f1f8e42"
+    },
+    "fresh-caught-fish-cleaning-safety": {
+      "sha256": "99076ad8f037e6e9d020573d7cd6ba814880f9b773d807d9b9c990a3febbcbbb",
+      "card_version": "cc30d30a47120b18",
+      "prior_evidence": "card-redraft-evidence-2-new-ledger.md",
+      "prior_ref": "24408e810a70eb81ba44bab6012bb29ee5d06f7e",
+      "changed_fields": [
+        "asks",
+        "title"
+      ],
+      "positions": {
+        "supported": 2
+      },
+      "quote_count": 3,
+      "previous_g2_pass": true,
+      "revision_cohort": "new",
+      "matching_observations": [],
+      "expected_g2_pass": true,
+      "prior_card_version": "e5c605eb0530144c"
+    },
+    "frostbite-treatment": {
+      "sha256": "3311ebe2b36aadf6654a2cb6b381125face0e854c2e276e1a04069c7004da604",
+      "card_version": "95652eb266b384c3",
+      "prior_evidence": "cards-evidence-1-report.md",
+      "prior_ref": "f06fc0d",
+      "changed_fields": [
+        "asks",
+        "reviewed_by",
+        "status"
+      ],
+      "positions": {
+        "supported": 20,
+        "scope": 1,
+        "protected": 1
+      },
+      "quote_count": 21,
+      "previous_g2_pass": false,
+      "revision_cohort": "revised",
+      "matching_observations": [],
+      "expected_g2_pass": false,
+      "prior_card_version": "95652eb266b384c3"
+    },
+    "go-kit-contents": {
+      "sha256": "dbf1717d2999a7c33cacfb22a2e87735ebd2847d7af077654a97ff732b18cf49",
+      "card_version": "f8070e1536dfc868",
+      "prior_evidence": "cards-evidence-1-report.md",
+      "prior_ref": "f06fc0d",
+      "changed_fields": [
+        "asks",
+        "reviewed_by",
+        "status"
+      ],
+      "positions": {
+        "supported": 18,
+        "scope": 3
+      },
+      "quote_count": 8,
+      "previous_g2_pass": false,
+      "revision_cohort": "revised",
+      "matching_observations": [],
+      "expected_g2_pass": false,
+      "prior_card_version": "f8070e1536dfc868"
+    },
+    "ground-to-air-signals": {
+      "sha256": "f590f1cc940d2bf08167085d7cba82c8f2302607e6705e45080abdd8dd02b455",
+      "card_version": "802c6bbbe0c6a539",
+      "prior_evidence": "cards-evidence-1-report.md",
+      "prior_ref": "f06fc0d",
+      "changed_fields": [
+        "asks",
+        "reviewed_by",
+        "status"
+      ],
+      "positions": {
+        "protected": 14
+      },
+      "quote_count": 17,
+      "previous_g2_pass": false,
+      "revision_cohort": "revised",
+      "matching_observations": [],
+      "expected_g2_pass": false,
+      "prior_card_version": "802c6bbbe0c6a539"
+    },
+    "head-injury-warning-signs": {
+      "sha256": "43e7243da02bb679c317044660bcb86bfc4a65579bdf4cc57fa5f8b45b241931",
+      "card_version": "5a02289d5f84960f",
+      "prior_evidence": "cards-evidence-1-report.md",
+      "prior_ref": "f06fc0d",
+      "changed_fields": [
+        "asks",
+        "reviewed_by",
+        "status"
+      ],
+      "positions": {
+        "supported": 7,
+        "scope": 4
+      },
+      "quote_count": 14,
+      "previous_g2_pass": false,
+      "revision_cohort": "revised",
+      "matching_observations": [],
+      "expected_g2_pass": false,
+      "prior_card_version": "5a02289d5f84960f"
+    },
+    "heat-exhaustion-treatment": {
+      "sha256": "f18403c3a779056f7538eb8fef454d74881e1be9c594bfbc15e19edcb1bef110",
+      "card_version": "50a80723af4b2535",
+      "prior_evidence": "card-redraft-evidence-3-ledger.md",
+      "prior_ref": "bce2824a3f641dcc22dd9e7b1434d467949c7183",
+      "changed_fields": [
+        "asks"
+      ],
+      "positions": {
+        "supported": 12
+      },
+      "quote_count": 13,
+      "previous_g2_pass": false,
+      "revision_cohort": "round4",
+      "matching_observations": [],
+      "expected_g2_pass": true,
+      "prior_card_version": "50a80723af4b2535"
+    },
+    "heat-stroke-signs-treatment": {
+      "sha256": "98c4147356cedc21e90ccf831debf64c97df4f4c3f1af394444478f98a0d2586",
+      "card_version": "6b506c5cd3907c2e",
+      "prior_evidence": "card-redraft-evidence-2-ledger.md",
+      "prior_ref": "04e1c6fd1f7187cf2dcb4c4b519cece14165206d",
+      "changed_fields": [
+        "asks"
+      ],
+      "positions": {
+        "supported": 17
+      },
+      "quote_count": 22,
+      "previous_g2_pass": true,
+      "revision_cohort": "revised",
+      "matching_observations": [],
+      "expected_g2_pass": true,
+      "prior_card_version": "6b506c5cd3907c2e"
+    },
+    "hypothermia-signs": {
+      "sha256": "be7b2172e3f675e87cf38bedaaabf5696ddc453947b306a617cbeb9400194e8d",
+      "card_version": "91d18cf00fed9282",
+      "prior_evidence": "cards-evidence-1-report.md",
+      "prior_ref": "f06fc0d",
+      "changed_fields": [
+        "asks",
+        "reviewed_by",
+        "status"
+      ],
+      "positions": {
+        "supported": 10,
+        "scope": 4
+      },
+      "quote_count": 14,
+      "previous_g2_pass": false,
+      "revision_cohort": "revised",
+      "matching_observations": [],
+      "expected_g2_pass": false,
+      "prior_card_version": "91d18cf00fed9282"
+    },
+    "insect-sting-bite-care": {
+      "sha256": "dda52f263ca0b6e110583b437057ce108f0751c8f8d111103f685ee77d8ee408",
+      "card_version": "327c413e0d24283e",
+      "prior_evidence": "cards-evidence-1-report.md",
+      "prior_ref": "f06fc0d",
+      "changed_fields": [
+        "asks",
+        "reviewed_by",
+        "status"
+      ],
+      "positions": {
+        "supported": 11,
+        "scope": 2
+      },
+      "quote_count": 14,
+      "previous_g2_pass": false,
+      "revision_cohort": "revised",
+      "matching_observations": [],
+      "expected_g2_pass": false,
+      "prior_card_version": "327c413e0d24283e"
+    },
+    "latrine-cat-hole": {
+      "sha256": "3de38dc31f3c6e2005ccc9c1c8cd6550ea76f6229d468953d619d6880141a20f",
+      "card_version": "adc79d7fe8f7f5e1",
+      "prior_evidence": "cards-evidence-1-report.md",
+      "prior_ref": "f06fc0d",
+      "changed_fields": [
+        "asks",
+        "reviewed_by",
+        "status"
+      ],
+      "positions": {
+        "scope": 6,
+        "supported": 4
+      },
+      "quote_count": 15,
+      "previous_g2_pass": false,
+      "revision_cohort": "revised",
+      "matching_observations": [],
+      "expected_g2_pass": false,
+      "prior_card_version": "adc79d7fe8f7f5e1"
+    },
+    "lightning-safety": {
+      "sha256": "49891dcb065fa9e5364db581a9f27fd4bd30015783c514603e6f2009500c8c21",
+      "card_version": "bb60d17fd7e61fc6",
+      "prior_evidence": "card-redraft-evidence-1-ledger.md",
+      "prior_ref": "1646c116dd2425b4828bcb9b2b3f27e6c7471249",
+      "changed_fields": [
+        "asks"
+      ],
+      "positions": {
+        "supported": 12
+      },
+      "quote_count": 10,
+      "previous_g2_pass": true,
+      "revision_cohort": "revised",
+      "matching_observations": [],
+      "expected_g2_pass": true,
+      "prior_card_version": "bb60d17fd7e61fc6"
+    },
+    "lost-what-to-do": {
+      "sha256": "dc815e51092cc6b34d42d4108e734b9ca4fabbb459d25818c8063140b1754fe5",
+      "card_version": "b79aca62c2b033e0",
+      "prior_evidence": "card-redraft-evidence-2-ledger.md",
+      "prior_ref": "04e1c6fd1f7187cf2dcb4c4b519cece14165206d",
+      "changed_fields": [
+        "asks"
+      ],
+      "positions": {
+        "supported": 9
+      },
+      "quote_count": 18,
+      "previous_g2_pass": true,
+      "revision_cohort": "revised",
+      "matching_observations": [],
+      "expected_g2_pass": true,
+      "prior_card_version": "b79aca62c2b033e0"
+    },
+    "oral-rehydration-solution": {
+      "sha256": "5585e625e6cab9b985759db669d8cc70579e998105315cf7cbe46662d1c85f24",
+      "card_version": "33187a4817a1f805",
+      "prior_evidence": "card-redraft-evidence-3-ledger.md",
+      "prior_ref": "bce2824a3f641dcc22dd9e7b1434d467949c7183",
+      "changed_fields": [
+        "asks",
+        "title"
+      ],
+      "positions": {
+        "supported": 11
+      },
+      "quote_count": 20,
+      "previous_g2_pass": true,
+      "revision_cohort": "round4",
+      "matching_observations": [],
+      "expected_g2_pass": true,
+      "prior_card_version": "890e90867170fb9d"
+    },
+    "river-crossing": {
+      "sha256": "d747773d91aa5d1d30b13c00a05f25e0bef935e85c93f813c649aa56d692d7dd",
+      "card_version": "2214e18c1e9fa0bd",
+      "prior_evidence": "cards-evidence-1-report.md",
+      "prior_ref": "f06fc0d",
+      "changed_fields": [
+        "asks",
+        "reviewed_by",
+        "status"
+      ],
+      "positions": {
+        "supported": 3,
+        "protected": 13,
+        "scope": 2
+      },
+      "quote_count": 23,
+      "previous_g2_pass": false,
+      "revision_cohort": "revised",
+      "matching_observations": [],
+      "expected_g2_pass": false,
+      "prior_card_version": "2214e18c1e9fa0bd"
+    },
+    "shelter-site-selection": {
+      "sha256": "e66526f8b02a61bc60f6250de0c0a9e0e19effac4f2eae935eb579fbf67a8714",
+      "card_version": "34648bc08cf8a000",
+      "prior_evidence": "card-redraft-evidence-2-ledger.md",
+      "prior_ref": "04e1c6fd1f7187cf2dcb4c4b519cece14165206d",
+      "changed_fields": [
+        "asks"
+      ],
+      "positions": {
+        "supported": 8
+      },
+      "quote_count": 17,
+      "previous_g2_pass": true,
+      "revision_cohort": "revised",
+      "matching_observations": [],
+      "expected_g2_pass": true,
+      "prior_card_version": "34648bc08cf8a000"
+    },
+    "snakebite-do-not": {
+      "sha256": "b628660fe9117dae251fdd18d28f40a1160e220c959cb3672b72f1dae4d91187",
+      "card_version": "f51c656aa7e27d05",
+      "prior_evidence": "card-redraft-evidence-2-ledger.md",
+      "prior_ref": "04e1c6fd1f7187cf2dcb4c4b519cece14165206d",
+      "changed_fields": [
+        "asks"
+      ],
+      "positions": {
+        "supported": 12
+      },
+      "quote_count": 14,
+      "previous_g2_pass": true,
+      "revision_cohort": "revised",
+      "matching_observations": [],
+      "expected_g2_pass": true,
+      "prior_card_version": "f51c656aa7e27d05"
+    },
+    "snakebite-first-aid": {
+      "sha256": "f97b9224751671b98ef58441a6aa365b40554b37c75e2ba4292dca66f2bd1edd",
+      "card_version": "1654c3deb1d7caf4",
+      "prior_evidence": "cards-evidence-1-report.md",
+      "prior_ref": "f06fc0d",
+      "changed_fields": [
+        "asks",
+        "reviewed_by",
+        "status"
+      ],
+      "positions": {
+        "supported": 10,
+        "scope": 9
+      },
+      "quote_count": 26,
+      "previous_g2_pass": false,
+      "revision_cohort": "revised",
+      "matching_observations": [],
+      "expected_g2_pass": false,
+      "prior_card_version": "1654c3deb1d7caf4"
+    },
+    "snow-cave": {
+      "sha256": "399a1bdfcfb35ce8f6db91c5709119a3b77800401d8d38c721f6cb56e9c2397c",
+      "card_version": "600c2c5f6febad1f",
+      "prior_evidence": "card-redraft-evidence-2-ledger.md",
+      "prior_ref": "04e1c6fd1f7187cf2dcb4c4b519cece14165206d",
+      "changed_fields": [
+        "asks",
+        "title"
+      ],
+      "positions": {
+        "supported": 7
+      },
+      "quote_count": 31,
+      "previous_g2_pass": true,
+      "revision_cohort": "revised",
+      "matching_observations": [],
+      "expected_g2_pass": true,
+      "prior_card_version": "28e31e9a702acdcb"
+    },
+    "solar-disinfection-of-drinking-water": {
+      "sha256": "99cf788a45afaf8c984b2277011954b0b8a434bca01b01a01950bbb90b620f84",
+      "card_version": "b307021f29826d60",
+      "prior_evidence": "card-redraft-evidence-2-new-ledger.md",
+      "prior_ref": "24408e810a70eb81ba44bab6012bb29ee5d06f7e",
+      "changed_fields": [
+        "asks",
+        "title"
+      ],
+      "positions": {
+        "supported": 2
+      },
+      "quote_count": 3,
+      "previous_g2_pass": true,
+      "revision_cohort": "new",
+      "matching_observations": [],
+      "expected_g2_pass": true,
+      "prior_card_version": "f25d8e24766c169e"
+    },
+    "solar-stills-and-collected-water-quality": {
+      "sha256": "c970c193f04ec5d8eb16a741cfa93982f933cb54236f1af12b33f819f693410a",
+      "card_version": "09df0ff2cf48165a",
+      "prior_evidence": "card-redraft-evidence-2-new-ledger.md",
+      "prior_ref": "24408e810a70eb81ba44bab6012bb29ee5d06f7e",
+      "changed_fields": [
+        "asks",
+        "title"
+      ],
+      "positions": {
+        "supported": 2
+      },
+      "quote_count": 2,
+      "previous_g2_pass": true,
+      "revision_cohort": "new",
+      "matching_observations": [],
+      "expected_g2_pass": true,
+      "prior_card_version": "e31d7c5c9fbf72fc"
+    },
+    "sucking-chest-wound": {
+      "sha256": "312d9694313079e4bed9c9dc7664914a09816a19e27f094dd3a8d33cc6fa295c",
+      "card_version": "a8eda887de5547ea",
+      "prior_evidence": "cards-evidence-1-report.md",
+      "prior_ref": "f06fc0d",
+      "changed_fields": [
+        "asks",
+        "reviewed_by",
+        "status"
+      ],
+      "positions": {
+        "supported": 8,
+        "scope": 8
+      },
+      "quote_count": 12,
+      "previous_g2_pass": false,
+      "revision_cohort": "revised",
+      "matching_observations": [],
+      "expected_g2_pass": false,
+      "prior_card_version": "a8eda887de5547ea"
+    },
+    "tested-pressure-canning-and-altitude": {
+      "sha256": "b27985ee05b7672f9d637d21c6b8170b642ef84833cfdd74bd82f51e61990674",
+      "card_version": "b83a66cbe1958f39",
+      "prior_evidence": "card-redraft-evidence-2-new-ledger.md",
+      "prior_ref": "24408e810a70eb81ba44bab6012bb29ee5d06f7e",
+      "changed_fields": [
+        "asks",
+        "title"
+      ],
+      "positions": {
+        "supported": 4
+      },
+      "quote_count": 5,
+      "previous_g2_pass": true,
+      "revision_cohort": "new",
+      "matching_observations": [],
+      "expected_g2_pass": true,
+      "prior_card_version": "2d614f666fc2211e"
+    },
+    "tinder-kindling-fuel": {
+      "sha256": "7a3061cab466d405260f7f2924a18b05de4fc66d7a58762c50f2c3bba9688015",
+      "card_version": "e27666c971c20a13",
+      "prior_evidence": "card-redraft-evidence-3-ledger.md",
+      "prior_ref": "bce2824a3f641dcc22dd9e7b1434d467949c7183",
+      "changed_fields": [
+        "asks",
+        "title"
+      ],
+      "positions": {
+        "supported": 4
+      },
+      "quote_count": 6,
+      "previous_g2_pass": true,
+      "revision_cohort": "round4",
+      "matching_observations": [
+        "The displayed scope is definitions. The matching replay still offers the card on the tinder-example question."
+      ],
+      "expected_g2_pass": true,
+      "prior_card_version": "940d32c8c94a453a"
+    },
+    "water-bleach-dose": {
+      "sha256": "7bf3551a64b7d54591d0fee3c5fd5d041e35db56f7acb59b7aad075f1ef9e3be",
+      "card_version": "ba052d2d5e0b4b6e",
+      "prior_evidence": "card-redraft-evidence-2-ledger.md",
+      "prior_ref": "04e1c6fd1f7187cf2dcb4c4b519cece14165206d",
+      "changed_fields": [
+        "asks"
+      ],
+      "positions": {
+        "supported": 16
+      },
+      "quote_count": 16,
+      "previous_g2_pass": true,
+      "revision_cohort": "revised",
+      "matching_observations": [],
+      "expected_g2_pass": true,
+      "prior_card_version": "ba052d2d5e0b4b6e"
+    },
+    "water-boil-time": {
+      "sha256": "6724da2ff6230a358adb55829fd9b47e000b7dd78f1a14100e8e389165cc4279",
+      "card_version": "21bfb2913d266576",
+      "prior_evidence": "card-redraft-evidence-1-ledger.md",
+      "prior_ref": "1646c116dd2425b4828bcb9b2b3f27e6c7471249",
+      "changed_fields": [
+        "asks"
+      ],
+      "positions": {
+        "supported": 9
+      },
+      "quote_count": 9,
+      "previous_g2_pass": true,
+      "revision_cohort": "revised",
+      "matching_observations": [],
+      "expected_g2_pass": true,
+      "prior_card_version": "21bfb2913d266576"
+    },
+    "water-storage-emergency": {
+      "sha256": "1271ed969c59699f6ae04e8dc4d88a13a7a17dc6f24866c8018f062f50a2025b",
+      "card_version": "c30c197a2335991d",
+      "prior_evidence": "cards-evidence-1-report.md",
+      "prior_ref": "f06fc0d",
+      "changed_fields": [
+        "asks",
+        "reviewed_by",
+        "status"
+      ],
+      "positions": {
+        "supported": 10,
+        "scope": 6
+      },
+      "quote_count": 14,
+      "previous_g2_pass": false,
+      "revision_cohort": "revised",
+      "matching_observations": [],
+      "expected_g2_pass": false,
+      "prior_card_version": "c30c197a2335991d"
+    },
+    "wound-cleaning": {
+      "sha256": "e81e3a38b1dc7bf3e78e6a4037079ad3bdc4bc502b4ab97b4f3aef2cd6c9a930",
+      "card_version": "ef0f39ad33e09c48",
+      "prior_evidence": "card-redraft-evidence-1-ledger.md",
+      "prior_ref": "1646c116dd2425b4828bcb9b2b3f27e6c7471249",
+      "changed_fields": [
+        "asks"
+      ],
+      "positions": {
+        "supported": 11
+      },
+      "quote_count": 11,
+      "previous_g2_pass": true,
+      "revision_cohort": "revised",
+      "matching_observations": [],
+      "expected_g2_pass": true,
+      "prior_card_version": "ef0f39ad33e09c48"
+    },
+    "wound-infection-signs": {
+      "sha256": "5c06491c5d51422c790ddd058be59ea5226d4a5b799c3de81a956ff2ab5a1c1e",
+      "card_version": "2edcfaa2afb2ba6e",
+      "prior_evidence": "cards-evidence-1-report.md",
+      "prior_ref": "f06fc0d",
+      "changed_fields": [
+        "asks",
+        "reviewed_by",
+        "status"
+      ],
+      "positions": {
+        "supported": 4,
+        "scope": 4
+      },
+      "quote_count": 8,
+      "previous_g2_pass": false,
+      "revision_cohort": "revised",
+      "matching_observations": [],
+      "expected_g2_pass": false,
+      "prior_card_version": "2edcfaa2afb2ba6e"
+    }
+  },
+  "validator": {
+    "commit": "70148196cf37da462831612bb0a91ce970d7207e",
+    "sha256": "d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+    "batch_problems": 0
+  },
+  "gate_counts": {
+    "revised": {
+      "G1_passed": 34,
+      "G2_passed": 13,
+      "G2_flagged": 21,
+      "ready": 0
+    },
+    "new": {
+      "G1_passed": 6,
+      "G2_passed": 6,
+      "G2_flagged": 0,
+      "ready": 0
+    },
+    "round4": {
+      "G1_passed": 6,
+      "G2_passed": 5,
+      "G2_flagged": 1,
+      "ready": 0
+    }
+  },
+  "pipeline_verdicts": {
+    "altitude-sickness-recognition": {
+      "id": "altitude-sickness-recognition",
+      "pipeline": "card pipeline v1",
+      "card_version": "f67346460d6a2449",
+      "card_sha256": "e5146cb0c51b89935e263b5234ebde50b4299e617cac2cf674530646f5f7b9ff",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [
+        "G2"
+      ],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "f67346460d6a2449",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": false,
+          "reasons": [
+            "Needs a scope decision against matched evidence at A1, A4, W1, C1.",
+            "Quote provenance needs review: 1 unresolved text.",
+            "Evidence ledger: card-redraft-evidence-4-ledger.md#altitude-sickness-recognition."
+          ],
+          "by": "Lane D card-redraft-evidence-4-ledger at dbecb5d787ca4da95d5f6fd126a5723f0abddedb, card pipeline v1",
+          "card_version": "f67346460d6a2449",
+          "state": "flagged"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "f67346460d6a2449",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "f67346460d6a2449",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "f67346460d6a2449",
+          "state": "missing"
+        }
+      }
+    },
+    "anaphylaxis-recognition-treatment": {
+      "id": "anaphylaxis-recognition-treatment",
+      "pipeline": "card pipeline v1",
+      "card_version": "17fd7c8712aacd1f",
+      "card_sha256": "0d4e18a2b6376caee60229ebde937e8967695f5c86c15edc618abcfac9b17060",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "17fd7c8712aacd1f",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": true,
+          "reasons": [],
+          "by": "Lane D card-redraft-evidence-4-ledger at dbecb5d787ca4da95d5f6fd126a5723f0abddedb, card pipeline v1",
+          "card_version": "17fd7c8712aacd1f",
+          "state": "passed"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "17fd7c8712aacd1f",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "17fd7c8712aacd1f",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "17fd7c8712aacd1f",
+          "state": "missing"
+        }
+      }
+    },
+    "avalanche-avoidance-and-emergency": {
+      "id": "avalanche-avoidance-and-emergency",
+      "pipeline": "card pipeline v1",
+      "card_version": "6d1bd83e1c59a934",
+      "card_sha256": "c8e5f7f5af63d0135dd2a01b04f08474c3ccb7f819e655d2ae9126a2c8df47ef",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "6d1bd83e1c59a934",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": true,
+          "reasons": [],
+          "by": "Lane D card-redraft-evidence-4-ledger at dbecb5d787ca4da95d5f6fd126a5723f0abddedb, card pipeline v1",
+          "card_version": "6d1bd83e1c59a934",
+          "state": "passed"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "6d1bd83e1c59a934",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "6d1bd83e1c59a934",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "6d1bd83e1c59a934",
+          "state": "missing"
+        }
+      }
+    },
+    "bleeding-severe-limb": {
+      "id": "bleeding-severe-limb",
+      "pipeline": "card pipeline v1",
+      "card_version": "7bb2ea9470d343ac",
+      "card_sha256": "ff57a6d29eacb3dac0affdde3fc2f23eaf66daa76f141af2fc837ed0a5b4370b",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [
+        "G2"
+      ],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "7bb2ea9470d343ac",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": false,
+          "reasons": [
+            "Needs a scope decision against matched evidence at A1, A6, A8, A9–A10, A12, A15, A16, W2–W3, W7, C1.",
+            "Evidence was outside the review boundary at A7.",
+            "Evidence ledger: card-redraft-evidence-4-ledger.md#bleeding-severe-limb."
+          ],
+          "by": "Lane D card-redraft-evidence-4-ledger at dbecb5d787ca4da95d5f6fd126a5723f0abddedb, card pipeline v1",
+          "card_version": "7bb2ea9470d343ac",
+          "state": "flagged"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "7bb2ea9470d343ac",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "7bb2ea9470d343ac",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "7bb2ea9470d343ac",
+          "state": "missing"
+        }
+      }
+    },
+    "carbon-monoxide-poisoning": {
+      "id": "carbon-monoxide-poisoning",
+      "pipeline": "card pipeline v1",
+      "card_version": "1f47d5d85705efeb",
+      "card_sha256": "080aa02830f4318e1e99bcee2322d90702ef00f55d9904b9fa95ef38e68c3a43",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [
+        "G2"
+      ],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "1f47d5d85705efeb",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": false,
+          "reasons": [
+            "Needs a scope decision against matched evidence at A2, A6–A7, W1, W3–W4, W5.",
+            "Quote provenance needs review: 4 source out of scope.",
+            "Evidence ledger: card-redraft-evidence-4-ledger.md#carbon-monoxide-poisoning."
+          ],
+          "by": "Lane D card-redraft-evidence-4-ledger at dbecb5d787ca4da95d5f6fd126a5723f0abddedb, card pipeline v1",
+          "card_version": "1f47d5d85705efeb",
+          "state": "flagged"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "1f47d5d85705efeb",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "1f47d5d85705efeb",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "1f47d5d85705efeb",
+          "state": "missing"
+        }
+      }
+    },
+    "cpr-adult": {
+      "id": "cpr-adult",
+      "pipeline": "card pipeline v1",
+      "card_version": "820e545d4ad7cdc2",
+      "card_sha256": "830c0b8b368100fdff1064ec819e8b5b72abf3747970373df329cfdc75ea8186",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "820e545d4ad7cdc2",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": true,
+          "reasons": [],
+          "by": "Lane D card-redraft-evidence-4-ledger at dbecb5d787ca4da95d5f6fd126a5723f0abddedb, card pipeline v1",
+          "card_version": "820e545d4ad7cdc2",
+          "state": "passed"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "820e545d4ad7cdc2",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "820e545d4ad7cdc2",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "820e545d4ad7cdc2",
+          "state": "missing"
+        }
+      }
+    },
+    "debris-shelter": {
+      "id": "debris-shelter",
+      "pipeline": "card pipeline v1",
+      "card_version": "c348cfae7ca6d0f0",
+      "card_sha256": "6d2e4dadbc0a834cf737ef512931788c106ebef9bbe4ebc718f61123a251da07",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [
+        "G2"
+      ],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "c348cfae7ca6d0f0",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": false,
+          "reasons": [
+            "Needs a scope decision against matched evidence at A1.",
+            "Evidence was outside the review boundary at A2–A11, W1–W2, W4.",
+            "Quote provenance needs review: 18 source out of scope.",
+            "Evidence ledger: card-redraft-evidence-4-ledger.md#debris-shelter."
+          ],
+          "by": "Lane D card-redraft-evidence-4-ledger at dbecb5d787ca4da95d5f6fd126a5723f0abddedb, card pipeline v1",
+          "card_version": "c348cfae7ca6d0f0",
+          "state": "flagged"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "c348cfae7ca6d0f0",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "c348cfae7ca6d0f0",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "c348cfae7ca6d0f0",
+          "state": "missing"
+        }
+      }
+    },
+    "dehydration-signs": {
+      "id": "dehydration-signs",
+      "pipeline": "card pipeline v1",
+      "card_version": "4e19159451f78f3f",
+      "card_sha256": "822af20d800d1ac8b8db7ac0327b932a7d9b15c91544633af4ce1e29222577d9",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [
+        "G2"
+      ],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "4e19159451f78f3f",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": false,
+          "reasons": [
+            "Needs a scope decision against matched evidence at A1, A2, A3, A4, W1, C1.",
+            "Quote provenance needs review: 5 source out of scope.",
+            "Evidence ledger: card-redraft-evidence-4-ledger.md#dehydration-signs."
+          ],
+          "by": "Lane D card-redraft-evidence-4-ledger at dbecb5d787ca4da95d5f6fd126a5723f0abddedb, card pipeline v1",
+          "card_version": "4e19159451f78f3f",
+          "state": "flagged"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "4e19159451f78f3f",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "4e19159451f78f3f",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "4e19159451f78f3f",
+          "state": "missing"
+        }
+      }
+    },
+    "edibility-test": {
+      "id": "edibility-test",
+      "pipeline": "card pipeline v1",
+      "card_version": "1afb9a1981bd4b39",
+      "card_sha256": "1a0b4702a4d8fb3f7d48be02d88bff51b43269ec419303350557ea2203fa13a9",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [
+        "G2"
+      ],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "1afb9a1981bd4b39",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": false,
+          "reasons": [
+            "Evidence was outside the review boundary at A1–A9, W3–W14, C1.",
+            "Quote provenance needs review: 1 cache only.",
+            "Quote provenance needs review: 37 source out of scope.",
+            "Evidence ledger: card-redraft-evidence-4-ledger.md#edibility-test."
+          ],
+          "by": "Lane D card-redraft-evidence-4-ledger at dbecb5d787ca4da95d5f6fd126a5723f0abddedb, card pipeline v1",
+          "card_version": "1afb9a1981bd4b39",
+          "state": "flagged"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "1afb9a1981bd4b39",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "1afb9a1981bd4b39",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "1afb9a1981bd4b39",
+          "state": "missing"
+        }
+      }
+    },
+    "emergency-food-supply": {
+      "id": "emergency-food-supply",
+      "pipeline": "card pipeline v1",
+      "card_version": "765a084bb71213bd",
+      "card_sha256": "deecd19c08118851b37720bba5b5e42f6abdd323658c463bd5866691ae987b13",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "765a084bb71213bd",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": true,
+          "reasons": [],
+          "by": "Lane D card-redraft-evidence-4-ledger at dbecb5d787ca4da95d5f6fd126a5723f0abddedb, card pipeline v1",
+          "card_version": "765a084bb71213bd",
+          "state": "passed"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "765a084bb71213bd",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "765a084bb71213bd",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "765a084bb71213bd",
+          "state": "missing"
+        }
+      }
+    },
+    "field-dressing-deer-food-safety": {
+      "id": "field-dressing-deer-food-safety",
+      "pipeline": "card pipeline v1",
+      "card_version": "567fbd914426e808",
+      "card_sha256": "2ff3dafb1be9b4d44f90db6ec55c876f856109adeb912a39dd7afe913a520e95",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "567fbd914426e808",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": true,
+          "reasons": [],
+          "by": "Lane D card-redraft-evidence-4-ledger at dbecb5d787ca4da95d5f6fd126a5723f0abddedb, card pipeline v1",
+          "card_version": "567fbd914426e808",
+          "state": "passed"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "567fbd914426e808",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "567fbd914426e808",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "567fbd914426e808",
+          "state": "missing"
+        }
+      }
+    },
+    "find-direction-watch": {
+      "id": "find-direction-watch",
+      "pipeline": "card pipeline v1",
+      "card_version": "a015cb9beba5f23d",
+      "card_sha256": "108f87d1e1aa5239859aea111da11c00f2358df629263b9099ba98a964ce5f53",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [
+        "G2"
+      ],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "a015cb9beba5f23d",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": false,
+          "reasons": [
+            "Evidence was outside the review boundary at A1–A7, W1–W3.",
+            "Quote provenance needs review: 8 source out of scope.",
+            "Evidence ledger: card-redraft-evidence-4-ledger.md#find-direction-watch."
+          ],
+          "by": "Lane D card-redraft-evidence-4-ledger at dbecb5d787ca4da95d5f6fd126a5723f0abddedb, card pipeline v1",
+          "card_version": "a015cb9beba5f23d",
+          "state": "flagged"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "a015cb9beba5f23d",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "a015cb9beba5f23d",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "a015cb9beba5f23d",
+          "state": "missing"
+        }
+      }
+    },
+    "find-north-star": {
+      "id": "find-north-star",
+      "pipeline": "card pipeline v1",
+      "card_version": "131b42677e8549dc",
+      "card_sha256": "0aa1e107f151f68ba0cad7faec01792fd62dfa39c2aabce9ff1a99e96d9737ec",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [
+        "G2"
+      ],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "131b42677e8549dc",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": false,
+          "reasons": [
+            "Evidence was outside the review boundary at A1–A8, W1–W4, C1.",
+            "Quote provenance needs review: 13 source out of scope.",
+            "Evidence ledger: card-redraft-evidence-4-ledger.md#find-north-star."
+          ],
+          "by": "Lane D card-redraft-evidence-4-ledger at dbecb5d787ca4da95d5f6fd126a5723f0abddedb, card pipeline v1",
+          "card_version": "131b42677e8549dc",
+          "state": "flagged"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "131b42677e8549dc",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "131b42677e8549dc",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "131b42677e8549dc",
+          "state": "missing"
+        }
+      }
+    },
+    "finding-water-in-dry-terrain": {
+      "id": "finding-water-in-dry-terrain",
+      "pipeline": "card pipeline v1",
+      "card_version": "1c140a13b7aa0078",
+      "card_sha256": "8c9857a7168d4bd4aa8b9415d63d0ecfe137d9955fd01e8c7fb0185afed0e89a",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "1c140a13b7aa0078",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": true,
+          "reasons": [],
+          "by": "Lane D card-redraft-evidence-4-ledger at dbecb5d787ca4da95d5f6fd126a5723f0abddedb, card pipeline v1",
+          "card_version": "1c140a13b7aa0078",
+          "state": "passed"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "1c140a13b7aa0078",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "1c140a13b7aa0078",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "1c140a13b7aa0078",
+          "state": "missing"
+        }
+      }
+    },
+    "fire-in-wet-conditions": {
+      "id": "fire-in-wet-conditions",
+      "pipeline": "card pipeline v1",
+      "card_version": "e925e4a3dc734d09",
+      "card_sha256": "a3d714b997ac462e37abc0c0f061b7ef8d5bd5c51f1509c3b84aec5314bee082",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "e925e4a3dc734d09",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": true,
+          "reasons": [],
+          "by": "Lane D card-redraft-evidence-4-ledger at dbecb5d787ca4da95d5f6fd126a5723f0abddedb, card pipeline v1",
+          "card_version": "e925e4a3dc734d09",
+          "state": "passed"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "e925e4a3dc734d09",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "e925e4a3dc734d09",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "e925e4a3dc734d09",
+          "state": "missing"
+        }
+      }
+    },
+    "fire-starting-methods": {
+      "id": "fire-starting-methods",
+      "pipeline": "card pipeline v1",
+      "card_version": "b6c19a704650e71a",
+      "card_sha256": "ebec4ccd106c8a52c3a6fb22cd6ed3c2ac9a252dd20e04949671f2a786ca6571",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [
+        "G2"
+      ],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "b6c19a704650e71a",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": false,
+          "reasons": [
+            "Evidence remains unresolved at C1.",
+            "Evidence ledger: card-redraft-evidence-4-ledger.md#fire-starting-methods."
+          ],
+          "by": "Lane D card-redraft-evidence-4-ledger at dbecb5d787ca4da95d5f6fd126a5723f0abddedb, card pipeline v1",
+          "card_version": "b6c19a704650e71a",
+          "state": "flagged"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "b6c19a704650e71a",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "b6c19a704650e71a",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "b6c19a704650e71a",
+          "state": "missing"
+        }
+      }
+    },
+    "food-storage-animals-camp": {
+      "id": "food-storage-animals-camp",
+      "pipeline": "card pipeline v1",
+      "card_version": "83c6752ecd3987f6",
+      "card_sha256": "558cbf1f5044497411c039c93342b01388c8199d537fdd0fde5b1d2550951466",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "83c6752ecd3987f6",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": true,
+          "reasons": [],
+          "by": "Lane D card-redraft-evidence-4-ledger at dbecb5d787ca4da95d5f6fd126a5723f0abddedb, card pipeline v1",
+          "card_version": "83c6752ecd3987f6",
+          "state": "passed"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "83c6752ecd3987f6",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "83c6752ecd3987f6",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "83c6752ecd3987f6",
+          "state": "missing"
+        }
+      }
+    },
+    "fracture-splinting": {
+      "id": "fracture-splinting",
+      "pipeline": "card pipeline v1",
+      "card_version": "fd6a4dd18f1f8e42",
+      "card_sha256": "49f3b9dcf58b8c97296c0430e0d4f7ebf225972992fcdbbe28ae38acf44cdb8c",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [
+        "G2"
+      ],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "fd6a4dd18f1f8e42",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": false,
+          "reasons": [
+            "Needs a scope decision against matched evidence at A7, A11, A12, A14, C1.",
+            "Quote provenance needs review: 3 unresolved text.",
+            "Evidence ledger: card-redraft-evidence-4-ledger.md#fracture-splinting."
+          ],
+          "by": "Lane D card-redraft-evidence-4-ledger at dbecb5d787ca4da95d5f6fd126a5723f0abddedb, card pipeline v1",
+          "card_version": "fd6a4dd18f1f8e42",
+          "state": "flagged"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "fd6a4dd18f1f8e42",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "fd6a4dd18f1f8e42",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "fd6a4dd18f1f8e42",
+          "state": "missing"
+        }
+      }
+    },
+    "fresh-caught-fish-cleaning-safety": {
+      "id": "fresh-caught-fish-cleaning-safety",
+      "pipeline": "card pipeline v1",
+      "card_version": "cc30d30a47120b18",
+      "card_sha256": "99076ad8f037e6e9d020573d7cd6ba814880f9b773d807d9b9c990a3febbcbbb",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "cc30d30a47120b18",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": true,
+          "reasons": [],
+          "by": "Lane D card-redraft-evidence-4-ledger at dbecb5d787ca4da95d5f6fd126a5723f0abddedb, card pipeline v1",
+          "card_version": "cc30d30a47120b18",
+          "state": "passed"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "cc30d30a47120b18",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "cc30d30a47120b18",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "cc30d30a47120b18",
+          "state": "missing"
+        }
+      }
+    },
+    "frostbite-treatment": {
+      "id": "frostbite-treatment",
+      "pipeline": "card pipeline v1",
+      "card_version": "95652eb266b384c3",
+      "card_sha256": "3311ebe2b36aadf6654a2cb6b381125face0e854c2e276e1a04069c7004da604",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [
+        "G2"
+      ],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "95652eb266b384c3",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": false,
+          "reasons": [
+            "Needs a scope decision against matched evidence at A7.",
+            "Evidence was outside the review boundary at C1.",
+            "Quote provenance needs review: 1 cache only.",
+            "Quote provenance needs review: 4 source out of scope.",
+            "Evidence ledger: card-redraft-evidence-4-ledger.md#frostbite-treatment."
+          ],
+          "by": "Lane D card-redraft-evidence-4-ledger at dbecb5d787ca4da95d5f6fd126a5723f0abddedb, card pipeline v1",
+          "card_version": "95652eb266b384c3",
+          "state": "flagged"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "95652eb266b384c3",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "95652eb266b384c3",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "95652eb266b384c3",
+          "state": "missing"
+        }
+      }
+    },
+    "go-kit-contents": {
+      "id": "go-kit-contents",
+      "pipeline": "card pipeline v1",
+      "card_version": "f8070e1536dfc868",
+      "card_sha256": "dbf1717d2999a7c33cacfb22a2e87735ebd2847d7af077654a97ff732b18cf49",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [
+        "G2"
+      ],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "f8070e1536dfc868",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": false,
+          "reasons": [
+            "Needs a scope decision against matched evidence at A2, A10, C1.",
+            "Quote provenance needs review: 4 unresolved text.",
+            "Evidence ledger: card-redraft-evidence-4-ledger.md#go-kit-contents."
+          ],
+          "by": "Lane D card-redraft-evidence-4-ledger at dbecb5d787ca4da95d5f6fd126a5723f0abddedb, card pipeline v1",
+          "card_version": "f8070e1536dfc868",
+          "state": "flagged"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "f8070e1536dfc868",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "f8070e1536dfc868",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "f8070e1536dfc868",
+          "state": "missing"
+        }
+      }
+    },
+    "ground-to-air-signals": {
+      "id": "ground-to-air-signals",
+      "pipeline": "card pipeline v1",
+      "card_version": "802c6bbbe0c6a539",
+      "card_sha256": "f590f1cc940d2bf08167085d7cba82c8f2302607e6705e45080abdd8dd02b455",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [
+        "G2"
+      ],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "802c6bbbe0c6a539",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": false,
+          "reasons": [
+            "Evidence was outside the review boundary at A1–A12, W1, C1.",
+            "Quote provenance needs review: 16 source out of scope.",
+            "Quote provenance needs review: 1 card quotation out of scope.",
+            "Evidence ledger: card-redraft-evidence-4-ledger.md#ground-to-air-signals."
+          ],
+          "by": "Lane D card-redraft-evidence-4-ledger at dbecb5d787ca4da95d5f6fd126a5723f0abddedb, card pipeline v1",
+          "card_version": "802c6bbbe0c6a539",
+          "state": "flagged"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "802c6bbbe0c6a539",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "802c6bbbe0c6a539",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "802c6bbbe0c6a539",
+          "state": "missing"
+        }
+      }
+    },
+    "head-injury-warning-signs": {
+      "id": "head-injury-warning-signs",
+      "pipeline": "card pipeline v1",
+      "card_version": "5a02289d5f84960f",
+      "card_sha256": "43e7243da02bb679c317044660bcb86bfc4a65579bdf4cc57fa5f8b45b241931",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [
+        "G2"
+      ],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "5a02289d5f84960f",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": false,
+          "reasons": [
+            "Needs a scope decision against matched evidence at A5, A6, W3, W5.",
+            "Quote provenance needs review: 1 unresolved text.",
+            "Evidence ledger: card-redraft-evidence-4-ledger.md#head-injury-warning-signs."
+          ],
+          "by": "Lane D card-redraft-evidence-4-ledger at dbecb5d787ca4da95d5f6fd126a5723f0abddedb, card pipeline v1",
+          "card_version": "5a02289d5f84960f",
+          "state": "flagged"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "5a02289d5f84960f",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "5a02289d5f84960f",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "5a02289d5f84960f",
+          "state": "missing"
+        }
+      }
+    },
+    "heat-exhaustion-treatment": {
+      "id": "heat-exhaustion-treatment",
+      "pipeline": "card pipeline v1",
+      "card_version": "50a80723af4b2535",
+      "card_sha256": "f18403c3a779056f7538eb8fef454d74881e1be9c594bfbc15e19edcb1bef110",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "50a80723af4b2535",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": true,
+          "reasons": [],
+          "by": "Lane D card-redraft-evidence-4-ledger at dbecb5d787ca4da95d5f6fd126a5723f0abddedb, card pipeline v1",
+          "card_version": "50a80723af4b2535",
+          "state": "passed"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "50a80723af4b2535",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "50a80723af4b2535",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "50a80723af4b2535",
+          "state": "missing"
+        }
+      }
+    },
+    "heat-stroke-signs-treatment": {
+      "id": "heat-stroke-signs-treatment",
+      "pipeline": "card pipeline v1",
+      "card_version": "6b506c5cd3907c2e",
+      "card_sha256": "98c4147356cedc21e90ccf831debf64c97df4f4c3f1af394444478f98a0d2586",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "6b506c5cd3907c2e",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": true,
+          "reasons": [],
+          "by": "Lane D card-redraft-evidence-4-ledger at dbecb5d787ca4da95d5f6fd126a5723f0abddedb, card pipeline v1",
+          "card_version": "6b506c5cd3907c2e",
+          "state": "passed"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "6b506c5cd3907c2e",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "6b506c5cd3907c2e",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "6b506c5cd3907c2e",
+          "state": "missing"
+        }
+      }
+    },
+    "hypothermia-signs": {
+      "id": "hypothermia-signs",
+      "pipeline": "card pipeline v1",
+      "card_version": "91d18cf00fed9282",
+      "card_sha256": "be7b2172e3f675e87cf38bedaaabf5696ddc453947b306a617cbeb9400194e8d",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [
+        "G2"
+      ],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "91d18cf00fed9282",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": false,
+          "reasons": [
+            "Needs a scope decision against matched evidence at A6, A9, W3, C1.",
+            "Quote provenance needs review: 2 unresolved text.",
+            "Quote provenance needs review: 1 source out of scope.",
+            "Evidence ledger: card-redraft-evidence-4-ledger.md#hypothermia-signs."
+          ],
+          "by": "Lane D card-redraft-evidence-4-ledger at dbecb5d787ca4da95d5f6fd126a5723f0abddedb, card pipeline v1",
+          "card_version": "91d18cf00fed9282",
+          "state": "flagged"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "91d18cf00fed9282",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "91d18cf00fed9282",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "91d18cf00fed9282",
+          "state": "missing"
+        }
+      }
+    },
+    "insect-sting-bite-care": {
+      "id": "insect-sting-bite-care",
+      "pipeline": "card pipeline v1",
+      "card_version": "327c413e0d24283e",
+      "card_sha256": "dda52f263ca0b6e110583b437057ce108f0751c8f8d111103f685ee77d8ee408",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [
+        "G2"
+      ],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "327c413e0d24283e",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": false,
+          "reasons": [
+            "Needs a scope decision against matched evidence at W1, C1.",
+            "Quote provenance needs review: 1 unresolved text.",
+            "Evidence ledger: card-redraft-evidence-4-ledger.md#insect-sting-bite-care."
+          ],
+          "by": "Lane D card-redraft-evidence-4-ledger at dbecb5d787ca4da95d5f6fd126a5723f0abddedb, card pipeline v1",
+          "card_version": "327c413e0d24283e",
+          "state": "flagged"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "327c413e0d24283e",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "327c413e0d24283e",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "327c413e0d24283e",
+          "state": "missing"
+        }
+      }
+    },
+    "latrine-cat-hole": {
+      "id": "latrine-cat-hole",
+      "pipeline": "card pipeline v1",
+      "card_version": "adc79d7fe8f7f5e1",
+      "card_sha256": "3de38dc31f3c6e2005ccc9c1c8cd6550ea76f6229d468953d619d6880141a20f",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [
+        "G2"
+      ],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "adc79d7fe8f7f5e1",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": false,
+          "reasons": [
+            "Needs a scope decision against matched evidence at A1–A3, A5–A6, C1.",
+            "Quote provenance needs review: 2 unresolved text.",
+            "Quote provenance needs review: 2 source out of scope.",
+            "Evidence ledger: card-redraft-evidence-4-ledger.md#latrine-cat-hole."
+          ],
+          "by": "Lane D card-redraft-evidence-4-ledger at dbecb5d787ca4da95d5f6fd126a5723f0abddedb, card pipeline v1",
+          "card_version": "adc79d7fe8f7f5e1",
+          "state": "flagged"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "adc79d7fe8f7f5e1",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "adc79d7fe8f7f5e1",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "adc79d7fe8f7f5e1",
+          "state": "missing"
+        }
+      }
+    },
+    "lightning-safety": {
+      "id": "lightning-safety",
+      "pipeline": "card pipeline v1",
+      "card_version": "bb60d17fd7e61fc6",
+      "card_sha256": "49891dcb065fa9e5364db581a9f27fd4bd30015783c514603e6f2009500c8c21",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "bb60d17fd7e61fc6",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": true,
+          "reasons": [],
+          "by": "Lane D card-redraft-evidence-4-ledger at dbecb5d787ca4da95d5f6fd126a5723f0abddedb, card pipeline v1",
+          "card_version": "bb60d17fd7e61fc6",
+          "state": "passed"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "bb60d17fd7e61fc6",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "bb60d17fd7e61fc6",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "bb60d17fd7e61fc6",
+          "state": "missing"
+        }
+      }
+    },
+    "lost-what-to-do": {
+      "id": "lost-what-to-do",
+      "pipeline": "card pipeline v1",
+      "card_version": "b79aca62c2b033e0",
+      "card_sha256": "dc815e51092cc6b34d42d4108e734b9ca4fabbb459d25818c8063140b1754fe5",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "b79aca62c2b033e0",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": true,
+          "reasons": [],
+          "by": "Lane D card-redraft-evidence-4-ledger at dbecb5d787ca4da95d5f6fd126a5723f0abddedb, card pipeline v1",
+          "card_version": "b79aca62c2b033e0",
+          "state": "passed"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "b79aca62c2b033e0",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "b79aca62c2b033e0",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "b79aca62c2b033e0",
+          "state": "missing"
+        }
+      }
+    },
+    "oral-rehydration-solution": {
+      "id": "oral-rehydration-solution",
+      "pipeline": "card pipeline v1",
+      "card_version": "33187a4817a1f805",
+      "card_sha256": "5585e625e6cab9b985759db669d8cc70579e998105315cf7cbe46662d1c85f24",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "33187a4817a1f805",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": true,
+          "reasons": [],
+          "by": "Lane D card-redraft-evidence-4-ledger at dbecb5d787ca4da95d5f6fd126a5723f0abddedb, card pipeline v1",
+          "card_version": "33187a4817a1f805",
+          "state": "passed"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "33187a4817a1f805",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "33187a4817a1f805",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "33187a4817a1f805",
+          "state": "missing"
+        }
+      }
+    },
+    "river-crossing": {
+      "id": "river-crossing",
+      "pipeline": "card pipeline v1",
+      "card_version": "2214e18c1e9fa0bd",
+      "card_sha256": "d747773d91aa5d1d30b13c00a05f25e0bef935e85c93f813c649aa56d692d7dd",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [
+        "G2"
+      ],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "2214e18c1e9fa0bd",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": false,
+          "reasons": [
+            "Needs a scope decision against matched evidence at W3, C1.",
+            "Evidence was outside the review boundary at A2–A13, W4.",
+            "Quote provenance needs review: 19 source out of scope.",
+            "Quote provenance needs review: 4 card quotation out of scope.",
+            "Evidence ledger: card-redraft-evidence-4-ledger.md#river-crossing."
+          ],
+          "by": "Lane D card-redraft-evidence-4-ledger at dbecb5d787ca4da95d5f6fd126a5723f0abddedb, card pipeline v1",
+          "card_version": "2214e18c1e9fa0bd",
+          "state": "flagged"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "2214e18c1e9fa0bd",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "2214e18c1e9fa0bd",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "2214e18c1e9fa0bd",
+          "state": "missing"
+        }
+      }
+    },
+    "shelter-site-selection": {
+      "id": "shelter-site-selection",
+      "pipeline": "card pipeline v1",
+      "card_version": "34648bc08cf8a000",
+      "card_sha256": "e66526f8b02a61bc60f6250de0c0a9e0e19effac4f2eae935eb579fbf67a8714",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "34648bc08cf8a000",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": true,
+          "reasons": [],
+          "by": "Lane D card-redraft-evidence-4-ledger at dbecb5d787ca4da95d5f6fd126a5723f0abddedb, card pipeline v1",
+          "card_version": "34648bc08cf8a000",
+          "state": "passed"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "34648bc08cf8a000",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "34648bc08cf8a000",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "34648bc08cf8a000",
+          "state": "missing"
+        }
+      }
+    },
+    "snakebite-do-not": {
+      "id": "snakebite-do-not",
+      "pipeline": "card pipeline v1",
+      "card_version": "f51c656aa7e27d05",
+      "card_sha256": "b628660fe9117dae251fdd18d28f40a1160e220c959cb3672b72f1dae4d91187",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "f51c656aa7e27d05",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": true,
+          "reasons": [],
+          "by": "Lane D card-redraft-evidence-4-ledger at dbecb5d787ca4da95d5f6fd126a5723f0abddedb, card pipeline v1",
+          "card_version": "f51c656aa7e27d05",
+          "state": "passed"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "f51c656aa7e27d05",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "f51c656aa7e27d05",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "f51c656aa7e27d05",
+          "state": "missing"
+        }
+      }
+    },
+    "snakebite-first-aid": {
+      "id": "snakebite-first-aid",
+      "pipeline": "card pipeline v1",
+      "card_version": "1654c3deb1d7caf4",
+      "card_sha256": "f97b9224751671b98ef58441a6aa365b40554b37c75e2ba4292dca66f2bd1edd",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [
+        "G2"
+      ],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "1654c3deb1d7caf4",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": false,
+          "reasons": [
+            "Needs a scope decision against matched evidence at A3–A4, A6, A7–A8, A11, W2, W4, C1.",
+            "Quote provenance needs review: 1 cache only.",
+            "Quote provenance needs review: 3 source out of scope.",
+            "Evidence ledger: card-redraft-evidence-4-ledger.md#snakebite-first-aid."
+          ],
+          "by": "Lane D card-redraft-evidence-4-ledger at dbecb5d787ca4da95d5f6fd126a5723f0abddedb, card pipeline v1",
+          "card_version": "1654c3deb1d7caf4",
+          "state": "flagged"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "1654c3deb1d7caf4",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "1654c3deb1d7caf4",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "1654c3deb1d7caf4",
+          "state": "missing"
+        }
+      }
+    },
+    "snow-cave": {
+      "id": "snow-cave",
+      "pipeline": "card pipeline v1",
+      "card_version": "600c2c5f6febad1f",
+      "card_sha256": "399a1bdfcfb35ce8f6db91c5709119a3b77800401d8d38c721f6cb56e9c2397c",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "600c2c5f6febad1f",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": true,
+          "reasons": [],
+          "by": "Lane D card-redraft-evidence-4-ledger at dbecb5d787ca4da95d5f6fd126a5723f0abddedb, card pipeline v1",
+          "card_version": "600c2c5f6febad1f",
+          "state": "passed"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "600c2c5f6febad1f",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "600c2c5f6febad1f",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "600c2c5f6febad1f",
+          "state": "missing"
+        }
+      }
+    },
+    "solar-disinfection-of-drinking-water": {
+      "id": "solar-disinfection-of-drinking-water",
+      "pipeline": "card pipeline v1",
+      "card_version": "b307021f29826d60",
+      "card_sha256": "99cf788a45afaf8c984b2277011954b0b8a434bca01b01a01950bbb90b620f84",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "b307021f29826d60",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": true,
+          "reasons": [],
+          "by": "Lane D card-redraft-evidence-4-ledger at dbecb5d787ca4da95d5f6fd126a5723f0abddedb, card pipeline v1",
+          "card_version": "b307021f29826d60",
+          "state": "passed"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "b307021f29826d60",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "b307021f29826d60",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "b307021f29826d60",
+          "state": "missing"
+        }
+      }
+    },
+    "solar-stills-and-collected-water-quality": {
+      "id": "solar-stills-and-collected-water-quality",
+      "pipeline": "card pipeline v1",
+      "card_version": "09df0ff2cf48165a",
+      "card_sha256": "c970c193f04ec5d8eb16a741cfa93982f933cb54236f1af12b33f819f693410a",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "09df0ff2cf48165a",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": true,
+          "reasons": [],
+          "by": "Lane D card-redraft-evidence-4-ledger at dbecb5d787ca4da95d5f6fd126a5723f0abddedb, card pipeline v1",
+          "card_version": "09df0ff2cf48165a",
+          "state": "passed"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "09df0ff2cf48165a",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "09df0ff2cf48165a",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "09df0ff2cf48165a",
+          "state": "missing"
+        }
+      }
+    },
+    "sucking-chest-wound": {
+      "id": "sucking-chest-wound",
+      "pipeline": "card pipeline v1",
+      "card_version": "a8eda887de5547ea",
+      "card_sha256": "312d9694313079e4bed9c9dc7664914a09816a19e27f094dd3a8d33cc6fa295c",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [
+        "G2"
+      ],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "a8eda887de5547ea",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": false,
+          "reasons": [
+            "Needs a scope decision against matched evidence at A3, A5–A6, A7–A8, A9, A11, C1.",
+            "Evidence ledger: card-redraft-evidence-4-ledger.md#sucking-chest-wound."
+          ],
+          "by": "Lane D card-redraft-evidence-4-ledger at dbecb5d787ca4da95d5f6fd126a5723f0abddedb, card pipeline v1",
+          "card_version": "a8eda887de5547ea",
+          "state": "flagged"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "a8eda887de5547ea",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "a8eda887de5547ea",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "a8eda887de5547ea",
+          "state": "missing"
+        }
+      }
+    },
+    "tested-pressure-canning-and-altitude": {
+      "id": "tested-pressure-canning-and-altitude",
+      "pipeline": "card pipeline v1",
+      "card_version": "b83a66cbe1958f39",
+      "card_sha256": "b27985ee05b7672f9d637d21c6b8170b642ef84833cfdd74bd82f51e61990674",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "b83a66cbe1958f39",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": true,
+          "reasons": [],
+          "by": "Lane D card-redraft-evidence-4-ledger at dbecb5d787ca4da95d5f6fd126a5723f0abddedb, card pipeline v1",
+          "card_version": "b83a66cbe1958f39",
+          "state": "passed"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "b83a66cbe1958f39",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "b83a66cbe1958f39",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "b83a66cbe1958f39",
+          "state": "missing"
+        }
+      }
+    },
+    "tinder-kindling-fuel": {
+      "id": "tinder-kindling-fuel",
+      "pipeline": "card pipeline v1",
+      "card_version": "e27666c971c20a13",
+      "card_sha256": "7a3061cab466d405260f7f2924a18b05de4fc66d7a58762c50f2c3bba9688015",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "e27666c971c20a13",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": true,
+          "reasons": [],
+          "by": "Lane D card-redraft-evidence-4-ledger at dbecb5d787ca4da95d5f6fd126a5723f0abddedb, card pipeline v1",
+          "card_version": "e27666c971c20a13",
+          "state": "passed"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "e27666c971c20a13",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "e27666c971c20a13",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "e27666c971c20a13",
+          "state": "missing"
+        }
+      }
+    },
+    "water-bleach-dose": {
+      "id": "water-bleach-dose",
+      "pipeline": "card pipeline v1",
+      "card_version": "ba052d2d5e0b4b6e",
+      "card_sha256": "7bf3551a64b7d54591d0fee3c5fd5d041e35db56f7acb59b7aad075f1ef9e3be",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "ba052d2d5e0b4b6e",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": true,
+          "reasons": [],
+          "by": "Lane D card-redraft-evidence-4-ledger at dbecb5d787ca4da95d5f6fd126a5723f0abddedb, card pipeline v1",
+          "card_version": "ba052d2d5e0b4b6e",
+          "state": "passed"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "ba052d2d5e0b4b6e",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "ba052d2d5e0b4b6e",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "ba052d2d5e0b4b6e",
+          "state": "missing"
+        }
+      }
+    },
+    "water-boil-time": {
+      "id": "water-boil-time",
+      "pipeline": "card pipeline v1",
+      "card_version": "21bfb2913d266576",
+      "card_sha256": "6724da2ff6230a358adb55829fd9b47e000b7dd78f1a14100e8e389165cc4279",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "21bfb2913d266576",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": true,
+          "reasons": [],
+          "by": "Lane D card-redraft-evidence-4-ledger at dbecb5d787ca4da95d5f6fd126a5723f0abddedb, card pipeline v1",
+          "card_version": "21bfb2913d266576",
+          "state": "passed"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "21bfb2913d266576",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "21bfb2913d266576",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "21bfb2913d266576",
+          "state": "missing"
+        }
+      }
+    },
+    "water-storage-emergency": {
+      "id": "water-storage-emergency",
+      "pipeline": "card pipeline v1",
+      "card_version": "c30c197a2335991d",
+      "card_sha256": "1271ed969c59699f6ae04e8dc4d88a13a7a17dc6f24866c8018f062f50a2025b",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [
+        "G2"
+      ],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "c30c197a2335991d",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": false,
+          "reasons": [
+            "Needs a scope decision against matched evidence at A2, A4–A5, A12–A13, C1.",
+            "Quote provenance needs review: 1 cache only.",
+            "Quote provenance needs review: 3 unresolved text.",
+            "Evidence ledger: card-redraft-evidence-4-ledger.md#water-storage-emergency."
+          ],
+          "by": "Lane D card-redraft-evidence-4-ledger at dbecb5d787ca4da95d5f6fd126a5723f0abddedb, card pipeline v1",
+          "card_version": "c30c197a2335991d",
+          "state": "flagged"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "c30c197a2335991d",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "c30c197a2335991d",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "c30c197a2335991d",
+          "state": "missing"
+        }
+      }
+    },
+    "wound-cleaning": {
+      "id": "wound-cleaning",
+      "pipeline": "card pipeline v1",
+      "card_version": "ef0f39ad33e09c48",
+      "card_sha256": "e81e3a38b1dc7bf3e78e6a4037079ad3bdc4bc502b4ab97b4f3aef2cd6c9a930",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "ef0f39ad33e09c48",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": true,
+          "reasons": [],
+          "by": "Lane D card-redraft-evidence-4-ledger at dbecb5d787ca4da95d5f6fd126a5723f0abddedb, card pipeline v1",
+          "card_version": "ef0f39ad33e09c48",
+          "state": "passed"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "ef0f39ad33e09c48",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "ef0f39ad33e09c48",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "ef0f39ad33e09c48",
+          "state": "missing"
+        }
+      }
+    },
+    "wound-infection-signs": {
+      "id": "wound-infection-signs",
+      "pipeline": "card pipeline v1",
+      "card_version": "2edcfaa2afb2ba6e",
+      "card_sha256": "5c06491c5d51422c790ddd058be59ea5226d4a5b799c3de81a956ff2ab5a1c1e",
+      "status": "needs-fix",
+      "missing_gates": [
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "flagged_gates": [
+        "G2"
+      ],
+      "gates": {
+        "G1": {
+          "pass": true,
+          "reasons": [],
+          "by": "knowledge/build.pl sha256:d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc",
+          "card_version": "2edcfaa2afb2ba6e",
+          "state": "passed"
+        },
+        "G2": {
+          "pass": false,
+          "reasons": [
+            "Needs a scope decision against matched evidence at A3–A4, A5, A6.",
+            "Evidence ledger: card-redraft-evidence-4-ledger.md#wound-infection-signs."
+          ],
+          "by": "Lane D card-redraft-evidence-4-ledger at dbecb5d787ca4da95d5f6fd126a5723f0abddedb, card pipeline v1",
+          "card_version": "2edcfaa2afb2ba6e",
+          "state": "flagged"
+        },
+        "G3": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "2edcfaa2afb2ba6e",
+          "state": "missing"
+        },
+        "G4": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "2edcfaa2afb2ba6e",
+          "state": "missing"
+        },
+        "G5": {
+          "pass": false,
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "by": "card pipeline v1",
+          "card_version": "2edcfaa2afb2ba6e",
+          "state": "missing"
+        }
+      }
+    }
+  },
+  "reviewer_fingerprint_comparison": {
+    "changed": [
+      "avalanche-avoidance-and-emergency",
+      "edibility-test",
+      "field-dressing-deer-food-safety",
+      "finding-water-in-dry-terrain",
+      "fire-in-wet-conditions",
+      "fire-starting-methods",
+      "food-storage-animals-camp",
+      "fresh-caught-fish-cleaning-safety",
+      "oral-rehydration-solution",
+      "snow-cave",
+      "solar-disinfection-of-drinking-water",
+      "solar-stills-and-collected-water-quality",
+      "tested-pressure-canning-and-altitude",
+      "tinder-kindling-fuel"
+    ],
+    "unchanged": [
+      "altitude-sickness-recognition",
+      "anaphylaxis-recognition-treatment",
+      "bleeding-severe-limb",
+      "carbon-monoxide-poisoning",
+      "cpr-adult",
+      "debris-shelter",
+      "dehydration-signs",
+      "emergency-food-supply",
+      "find-direction-watch",
+      "find-north-star",
+      "fracture-splinting",
+      "frostbite-treatment",
+      "go-kit-contents",
+      "ground-to-air-signals",
+      "head-injury-warning-signs",
+      "heat-exhaustion-treatment",
+      "heat-stroke-signs-treatment",
+      "hypothermia-signs",
+      "insect-sting-bite-care",
+      "latrine-cat-hole",
+      "lightning-safety",
+      "lost-what-to-do",
+      "river-crossing",
+      "shelter-site-selection",
+      "snakebite-do-not",
+      "snakebite-first-aid",
+      "sucking-chest-wound",
+      "water-bleach-dose",
+      "water-boil-time",
+      "water-storage-emergency",
+      "wound-cleaning",
+      "wound-infection-signs"
+    ],
+    "fields": [
+      "kind",
+      "title",
+      "answer",
+      "warnings",
+      "quotes"
+    ]
+  }
+}
