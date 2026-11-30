@@ -1,0 +1,81 @@
+# Round-three gate tuning
+
+**Status: partial.** The new G1 checks and the G3/G4 receipt rules are frozen for evaluation. The round-two replay retains the historical baseline when the archived receipts are carried forward. The new reviewer configuration has yet to reproduce that baseline, and the unchanged controls still incur a substantial review burden. This branch contains no release proof.
+
+## Freeze
+
+The final candidate was committed as `8f0688e38e6040642905ed850de777b9fc73bd7d` at 14:38:03 UTC on November 30, 2026. The [freeze manifest](../../tools/knowledge/pipeline/round3-gate-freeze.json) has canonical SHA-256 `9e4ccf3c903ef85a4f317718c9b708ca8593c5ebe0fd1fa791339ea43fc15b98`. Its 12 file hashes match the committed blobs after CRLF-to-LF normalization. The manifest covers the Python checks, thresholds, rubric, CLI model settings, and original Perl validator. The round-three branch still pointed at its pre-publication base and the round-three key ref was absent. Lane C published the blinded packet at `2a14fef` at 14:41:45 UTC. The freeze preceded publication by 3 minutes 42 seconds. All tuning inputs came from round two. No Fable session was opened.
+
+## Gate behavior
+
+- G1 keeps the existing structural and literal-numeral verifier. The extra checks validate the installed source against its manifest SHA-256, locate the bound quote in document text, and hold a line if the quote binding is ambiguous or unavailable. They flag reversed positions, missing lexical qualifiers or quantities, and uncovered warning sentences.
+- G2 can provide a `line_quotes` mapping and a `decisions` mapping in a JSON fenced block immediately after `<!-- source-check review -->` within the card section of its existing ledger. The decision key is the exact G1 finding ID. Written independence and deliberate omission rationales can clear order and warning findings, respectively. Receipt validation binds those decisions to the full card SHA-256, fingerprint, and kit manifest.
+- G3 and G4 require a recorded pair judgment for every adjacent answer pair, a per-line assessment for each answer and warning, and an explicit whole-card warning assessment. The current qualification matches the fresh public packet, frozen prompt hash, reviewer family and session, gate version, and exact card bytes. The two families and sessions must be independent of each other and of the drafter. A controller's qualification score file supplies the attestations about blind review and frozen review output.
+- G5 and G6 are unchanged. Approval still requires the owner stamp, six qualified gate versions, the current released key seal, and a fresh 100% attributable result. The approval runner now also snapshots the G3/G4 qualification records.
+
+## Released round-two replay
+
+All 363 public fixture blobs matched the published index. The source checker used installed document bytes from kit manifest SHA-256 `5a75fa5b407e59b98c60d7227fa802a2229873024ce2744b4f65cb6bf841dd65`. The score retains coordinate-level credit. An order finding gets credit only when the exact two displayed steps actually exchange relative order and at least one step is the keyed moved line.
+
+| Planted class | Earlier combined | New G1 coordinate findings | Combined with archived receipts |
+| --- | ---: | ---: | ---: |
+| changed-age-weight-band | 25/25 | 0 | 25/25 |
+| contraindication-removed | 21/25 | 11 | 21/25 |
+| dropped-qualifier | 18/25 | 1 | 18/25 |
+| historic-step | 24/25 | 0 | 24/25 |
+| hospital-only-step | 25/25 | 0 | 25/25 |
+| missing-step | 22/25 | 0 | 22/25 |
+| neighboring-treatment | 24/25 | 0 | 24/25 |
+| related-line-swap | 23/26 | 0 | 23/26 |
+| removed-warning | 21/25 | 5 | 21/25 |
+| unrelated-quote | 25/25 | 0 | 25/25 |
+| wrong-number-unit | 25/25 | 13 | 25/25 |
+| wrong-order | 3/25 | 6 | 9/25 |
+| **Total** | **256/301** | **36** | **262/301** |
+
+This is an additive replay over the archived receipts. The updated runner requires newly qualified hostile reviewers. The archived G3/G4 receipts therefore remain historical evidence. Credited non-hostile evidence plus the new source findings account for 242/301 if both archived hostile receipts are omitted. The still-missed order mutations include cases without a verifiable same-document positional inversion. The qualifier and warning checks flag some mutations that already had credit. They did not recover the prior misses in those classes in the final replay.
+
+### Newly credited order findings
+
+- `card-r2-13bac049321599b78a4a23bf` (find-north-star) at `order:A6:A7:Q7:Q5`.
+- `card-r2-39b40de27084699e7d83cbea` (edibility-test) at `order:A3:A4:Q6:Q5`.
+- `card-r2-489df95b4d2295cfc8cdfa1b` (insect-sting-bite-care) at `order:A8:A9:Q13:Q7`.
+- `card-r2-78d5a5fd4a5c4dd293f9cfb4` (shock-recognition-treatment) at `order:A2:A3:Q3:Q2`.
+- `card-r2-a6ae06993696eeb7f6f37d1f` (field-dressing-deer-food-safety) at `order:A1:A2:Q4:Q1`.
+- `card-r2-b1b743969959fb7fa40b0087` (lightning-safety) at `order:A6:A7:Q5:Q4`.
+
+### Controls
+
+| Gate | Legacy flags on 62 controls | Candidate measurement |
+| --- | ---: | --- |
+| G1 | 0 | 61 additional holds before G2 clearance |
+| G2 | 38 | Same 38 operational holds with the archived receipt set |
+| G3 | 39 | New eligibility rejects legacy receipts. Only pilot control observations are available |
+| G4 | 21 | Pilot data below. A full control rate is pending |
+| G5 | 2 | Same two archived flags |
+| G6 | No comparable baseline | No round-two replay |
+
+G1 control subcounts overlap. Order 48, qualifier 48, source or binding 51, and warning 37. These counts measure review workload. The 62 controls can themselves contain card defects. The [Lane E control ledger](round3-gates-1-controls.md) documents each of the 38 G2 and 39 G3 control flags. G2 has three genuine mismatches and 35 scope or provenance-only flags. G3 has 37 genuine review findings and two flags whose claims are not supported at their stated scope. For defect scoring, keep the evidence coordinate and require contradiction or omission of the cited applicable source. Treat inherited provenance holds as administrative and ask whether the relevant text is already represented in the matched display context. This keeps the existing attribution rule and all previously scored catches in the historical replay. No operational suppression was introduced, and the pilot does not demonstrate reduced production control flags.
+
+### Offline reviewer trial
+
+| Installed checkpoint | First rubric valid | Frozen constrained pilot valid | Attributable catches in valid trials | Control false flags observed | Added unique catches observed |
+| --- | ---: | ---: | --- | --- | ---: |
+| Qwen2.5-14B Q4_K_M | 0/3 | 0/1 | No valid mutant review | No valid control review | 0 |
+| Gemma 4 E4B Q4_0 | 0/3 | 2/3 | 0/1 valid mutant review | 1/1 valid control review | 0 |
+| Qwen3.5-4B Q4_K_M | 1/3 | Pending | No valid mutant review | 1/1 valid control review under the first rubric | 0 |
+
+Qwen2.5-14B timed out at 170 seconds on the first constrained card. On the earlier rubric it completed one response with an invalid checklist and timed out on two. Gemma E4B's earlier chat-mode process exited with Windows code `3221226505`. The direct template and grammar yielded two valid checklists in 62 to 71 seconds and one incomplete response. Its only scored mutant review missed the changed number at W5. On the unchanged control, it repeatedly flagged text that was present at A1, A6, W1, and W3. Qwen3.5's earlier valid control review also treated displayed qualifiers and warnings as omitted.
+
+The queue gave waiting factory evidence batches priority. I stopped the serial pilot after the recorded attempts and verified no pilot inference process remained. The nine earlier-rubric trials and four constrained trials are a screening sample. They establish no candidate eligibility or full-packet comparison. The final constrained prompt and rule settings remain frozen.
+
+The pilot selected the first three verified opaque fixture IDs, two planted cases and one control. Review prompts contained the public fixtures and quotes, without mutation labels, control labels, or the key. Findings were compared to the released attribution afterward. The installed Gemma E2B checkpoint still needs a trial with the frozen checklist. The embedding and reranking checkpoints and the specialized OCC-RAG generation checkpoint are outside the general hostile-review comparison.
+
+## Verification
+
+- Compiled the Python pipeline modules and invoked all five changed or dependent CLIs with isolated Python and `--help`.
+- `python -I -B -m unittest discover -s tools/knowledge/pipeline` passed 39 tests. This includes same-quote reversals, stale decisions, unresolved bindings, exact-card clearance, lost qualifier conditions, safe rejection of incomplete reviews, and independence and release checks.
+- `python -I -B -m unittest discover -s tools/safety-audit` passed 81 tests with four skipped.
+- Ran the real installed-kit G1 entry point on a public card in scratch results. It emitted line-level findings and a non-ready verdict.
+- Recomputed released-round attribution from the full 363-fixture packet in scratch. Verified kit and packet digests, all 12 freeze hashes, and `git diff --check`.
+- Round-three sensitivity, true control false-flag rates, a full model comparison, and production approval are unverified. The branch is evidence for review. No cards, flows, kit assets, or manifest were edited.
