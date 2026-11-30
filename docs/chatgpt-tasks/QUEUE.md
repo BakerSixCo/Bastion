@@ -208,6 +208,8 @@ Skills* 1987 (post-disaster ZIM); current ATP 4-02.11 2026 says never remove exc
 incomplete beside ATP 4-02.11 2026 (fallback ranking handles it); the USDA coyote guide's zoonosis list mixes pet-only
 parvovirus with rabies; the pistol TC's text layer is confirmed unusable (held).
 
+**11-30 04:10:** round two frozen on 363 copies (301 planted errors + 62 unchanged drafts): G2 flagged 316, G3 (ChatGPT) 312, G4 (Qwen) 145. Key release authorised (C → D), then the combined score and false flags on the controls. Overnight Lane A finished `card-menu-1`, UI fixes 1-8, sideways layouts and the Section D performance and UI tasks. Lane E silent since 11-29 20:23.
+
 **21:15:** more owner-approved tools: MedlinePlus and RxNorm vocabularies (lay and brand names), CDC Clear Communication Index and PEMAT (new gate **G6, readability**), Docling + RapidOCR (cleaner kit text, OCR for scans; C evaluates kit text sidecars), SymSpell typo correction and synonym expansion (B measures, wrong cards must stay 0), FFmpeg noise for voice variants. Consumer Health Vocabulary skipped: its site is down and the UMLS copy needs a licence.
 
 **20:55:** owner-approved wording sets and tools fetched for the card factory and matcher test: HealthBench, LiveQA, MedicationQA, MedQuAD (questions only), Piper + whisper.cpp voice round trip, nlpaug (CheckList does not build on Python 3.12; its test kinds are written by hand). Build/test split by SHA-256 so cards never see the test questions.

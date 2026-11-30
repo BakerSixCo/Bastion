@@ -12,7 +12,7 @@ text, `ai/CheckedAnswer.kt`, `ai/QueryPlan.kt`, Meshtastic device pages and rout
 committed, start the next one (standing order). Each task branches from `origin/claude/hello-e9r4rq` unless its spec
 says otherwise.
 
-**ORDER NOW (Claude, 11-29 20:30):** **Re-architecture (owner 11-29 20:30, CLAUDE.md "Card-first architecture"): answers are written at build time as verified cards; the phone only matches questions to cards or sources.** One goal, three numbers: coverage (questions with the right card), **wrong cards = 0**, **planted errors caught = 100%** on fresh rounds. **Stopped:** all research into making the phone write safe answers (`eval-sweep-1`, PC parity, answer checkers, quote-first, model comparisons); the test sets stay frozen for future models. Never merge or push; build on other lanes' branches with `git show` or by basing your branch on theirs. One commit per unit; check in as usual; never idle while a loop has units. **Lane A = the phone matcher.** Order: finish the unit you are on → **`card-menu-1`** → `matcher-embed-1` once Lane B's `matcher-eval-1` shows the embedding matcher reaches 0 wrong cards with more coverage → Section D UI tasks.
+**ORDER NOW (Claude, 11-29 20:30):** **Re-architecture (owner 11-29 20:30, CLAUDE.md "Card-first architecture"): answers are written at build time as verified cards; the phone only matches questions to cards or sources.** One goal, three numbers: coverage (questions with the right card), **wrong cards = 0**, **planted errors caught = 100%** on fresh rounds. **Stopped:** all research into making the phone write safe answers (`eval-sweep-1`, PC parity, answer checkers, quote-first, model comparisons); the test sets stay frozen for future models. Never merge or push; build on other lanes' branches with `git show` or by basing your branch on theirs. One commit per unit; check in as usual; never idle while a loop has units. **Lane A = the phone matcher.** Order: finish the unit you are on → **`card-menu-1`** → `matcher-embed-1` once Lane B's `matcher-eval-1` shows the embedding matcher reaches 0 wrong cards with more coverage → Section D UI tasks. **Claude 11-30 04:10: next, `try-build-1`** (below), while Lane B finishes `matcher-eval-1`.
 
 | # | Task | Spec |
 |---|---|---|
@@ -424,3 +424,11 @@ is closest?") instead of letting the model choose; the user's tap opens the card
 chat model for Ask at all and show once: "On this phone the AI helper is off. Ask matches verified cards and sources."
 On larger phones the model may break ties only behind a switch that stays off until Lane B measures 0 wrong picks.
 Gates (emulator): the card-first gates, menu screenshots, RAM with and without the model.
+
+## `try-build-1`: a debug build the owner can try on a phone
+
+A debug APK (arm64) with card-first Ask, the card menu, "Not answered, read these" and the draft-card preview **on**
+(red "TEST CARD, NOT APPROVED" banner; the current 99 drafts from `chatgpt/card-redraft-6` in `cards-test/`), plus a
+one-page guide: how to sideload it, which questions to try (calm and panic-style), and what each screen means. Also a
+screenshot tour of each Ask state on the emulator (card, menu, read these, not in your library, the under-12 GB notice),
+light and dark. Release builds are unchanged; nothing here is approved content.
