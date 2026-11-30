@@ -125,6 +125,18 @@ Qwen3.5 4B saved six more attempts before batch 31. Five returned invalid JSON a
 
 Four more Qwen3.5 attempts completed before batch 32 and all were unavailable for scoring. The current frozen count is 24. Three of 21 planted checklists were valid, with zero attributable catches. All three attempted controls were unavailable. One control remains in the matched 25-case slice. I stopped the runner and verified that no Lane D inference process remained.
 
+### Matched 25-case comparison
+
+The last Qwen3.5 control produced no scoreable checklist. E2B, E4B and Qwen3.5 now have the same 25 frozen fixture IDs, including all 12 planted classes. The counts below distinguish false-only dispositions from reviews containing both a supported and a false finding.
+
+| Checkpoint | Valid planted / attempted | Attributable catches | Added combined catches | Valid controls / attempted | False-only controls | Mixed controls |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Gemma E2B | 10 / 21 | 1 | 0 | 2 / 4 | 2 | 0 |
+| Gemma E4B | 13 / 21 | 4 | 0 | 2 / 4 | 1 | 1 |
+| Qwen3.5 4B | 3 / 21 | 0 | 0 | 0 / 4 | 0 | 0 |
+
+The Qwen3.5 control categories have zero observed cases because all four were unavailable. Its control false-flag rate cannot be estimated. Qwen2.5 14B remains at nine saved attempts because the earlier run made the Lane D shell unresponsive. These results describe a fixed slice with the existing settings. Full round-two comparison and fresh-round qualification remain pending.
+
 ## Verification
 
 - Compiled the Python pipeline modules and invoked all five changed or dependent CLIs with isolated Python and `--help`.
