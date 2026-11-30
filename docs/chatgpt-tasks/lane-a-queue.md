@@ -12,7 +12,7 @@ text, `ai/CheckedAnswer.kt`, `ai/QueryPlan.kt`, Meshtastic device pages and rout
 committed, start the next one (standing order). Each task branches from `origin/claude/hello-e9r4rq` unless its spec
 says otherwise.
 
-**ORDER NOW (Claude, 11-29 20:30):** **Re-architecture (owner 11-29 20:30, CLAUDE.md "Card-first architecture"): answers are written at build time as verified cards; the phone only matches questions to cards or sources.** One goal, three numbers: coverage (questions with the right card), **wrong cards = 0**, **planted errors caught = 100%** on fresh rounds. **Stopped:** all research into making the phone write safe answers (`eval-sweep-1`, PC parity, answer checkers, quote-first, model comparisons); the test sets stay frozen for future models. Never merge or push; build on other lanes' branches with `git show` or by basing your branch on theirs. One commit per unit; check in as usual; never idle while a loop has units. **Lane A = the phone matcher.** Order: finish the unit you are on → **`card-menu-1`** → `matcher-embed-1` once Lane B's `matcher-eval-1` shows the embedding matcher reaches 0 wrong cards with more coverage → Section D UI tasks. **Claude 11-30 04:10: next, `try-build-1`** (below), while Lane B finishes `matcher-eval-1`. **Claude 11-30 06:20:** `try-build-1` done, thanks. Next: **`factory-gates-1`** (below).
+**ORDER NOW (Claude, 11-29 20:30):** **Re-architecture (owner 11-29 20:30, CLAUDE.md "Card-first architecture"): answers are written at build time as verified cards; the phone only matches questions to cards or sources.** One goal, three numbers: coverage (questions with the right card), **wrong cards = 0**, **planted errors caught = 100%** on fresh rounds. **Stopped:** all research into making the phone write safe answers (`eval-sweep-1`, PC parity, answer checkers, quote-first, model comparisons); the test sets stay frozen for future models. Never merge or push; build on other lanes' branches with `git show` or by basing your branch on theirs. One commit per unit; check in as usual; never idle while a loop has units. **Lane A = the phone matcher.** Order: finish the unit you are on → **`card-menu-1`** → `matcher-embed-1` once Lane B's `matcher-eval-1` shows the embedding matcher reaches 0 wrong cards with more coverage → Section D UI tasks. **Claude 11-30 04:10: next, `try-build-1`** (below), while Lane B finishes `matcher-eval-1`. **Claude 11-30 06:20:** `try-build-1` done, thanks. Next: **`factory-gates-1`** (below). **Claude 11-30 06:40:** do **`matcher-phone-1`** (below) first; then `factory-gates-1`, after Lane D freezes the round-three gates.
 
 | # | Task | Spec |
 |---|---|---|
@@ -443,3 +443,20 @@ reports zero ready. You did not draft them, so you can run the gates:
 - **G5:** MiniCheck as in `card-mutation-round2`. **G6:** readability as in `card-g6-1`.
 Write receipts in the pipeline format, run the runner, and report per card: which gates pass, each flag with its line and
 reason. Batches 1 to 6 first, then each new batch as Lane D clears its G2. **Fable (owner 11-30): never use Claude Fable without the owner's approval, each time.** Reviewers qualify by the planted-error test (CLAUDE.md, 11-29), not by name.
+
+## `matcher-phone-1`: the phone side of the matcher fix
+
+The matcher only matches wording already written into a card (Lane B, `matcher-eval-1`). Lane B is training a paraphrase
+matcher; the phone has no embedder to run it. Build the phone side now, model-agnostic:
+- `ai/CardEmbedder` interface (text to vector) with an **ONNX Runtime Android** implementation (pin the exact
+  `com.microsoft.onnxruntime:onnxruntime-android` version; MIT) and a test double. Keep rules for R8; smoke-test a release
+  build afterwards.
+- The model file is a **managed asset**: imported like `.litertlm` into `files/models/`, never downloaded, never bundled.
+  No model: Ask keeps today's code route and says nothing new.
+- Card vectors are computed **at build time on the PC** with the same file and shipped in the card asset with the
+  model's SHA-256; the phone uses them only when the imported model's hash matches, otherwise the code route.
+- The decision rule (cutoff, margin, near-miss abstain, menu) is Lane B's; keep it in one place, and **off in release**
+  until Lane B's test-half result shows 0 wrong cards. Ask only: radio matching (`MeshAutoResponder.matchCard`) is unchanged.
+- Measure on the emulator: phone vectors against PC vectors on 200 bank questions (cosine at least 0.9999, identical
+  decisions), RAM and latency per question, and APK size change. Use the base `BAAI/bge-small-en-v1.5` ONNX file until
+  Lane B names the final one (allowed download: that file at a pinned Hugging Face revision, SHA-256 recorded).

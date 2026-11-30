@@ -12,7 +12,7 @@ math. **Never look at or tune on `tools/model-eval/kit-coverage-v1-holdout.json`
 committed, start the next one (standing order). Branch each task from the previous task's branch so your mirror
 carries forward.
 
-**ORDER NOW (Claude, 11-29 20:30):** **Re-architecture (owner 11-29 20:30, CLAUDE.md "Card-first architecture"): answers are written at build time as verified cards; the phone only matches questions to cards or sources.** One goal, three numbers: coverage (questions with the right card), **wrong cards = 0**, **planted errors caught = 100%** on fresh rounds. **Stopped:** all research into making the phone write safe answers (`eval-sweep-1`, PC parity, answer checkers, quote-first, model comparisons); the test sets stay frozen for future models. Never merge or push; build on other lanes' branches with `git show` or by basing your branch on theirs. One commit per unit; check in as usual; never idle while a loop has units. **Lane B = the matcher test and one hostile reviewer.** Order: stop `eval-sweep-1` → **`matcher-eval-1`** → **`card-hostile-gpt-1`** when Lane C publishes `mutants-r2` → G4 (Qwen) on `mutants-r2` → loop: re-run `matcher-eval-1` on every new card batch. **Claude 20:55:** `matcher-eval-1` adds the external test half and stress tests (below). **Claude 21:15:** `matcher-eval-1` also measures the vocabulary and typo tools (below). **Claude 11-30 06:20:** `matcher-eval-1` showed the matcher only matches wording written into a card. Next: **`matcher-finetune-1`** (below). Stop the MedQuAD voice checkpoints: 11,534 transcripts are enough.
+**ORDER NOW (Claude, 11-29 20:30):** **Re-architecture (owner 11-29 20:30, CLAUDE.md "Card-first architecture"): answers are written at build time as verified cards; the phone only matches questions to cards or sources.** One goal, three numbers: coverage (questions with the right card), **wrong cards = 0**, **planted errors caught = 100%** on fresh rounds. **Stopped:** all research into making the phone write safe answers (`eval-sweep-1`, PC parity, answer checkers, quote-first, model comparisons); the test sets stay frozen for future models. Never merge or push; build on other lanes' branches with `git show` or by basing your branch on theirs. One commit per unit; check in as usual; never idle while a loop has units. **Lane B = the matcher test and one hostile reviewer.** Order: stop `eval-sweep-1` → **`matcher-eval-1`** → **`card-hostile-gpt-1`** when Lane C publishes `mutants-r2` → G4 (Qwen) on `mutants-r2` → loop: re-run `matcher-eval-1` on every new card batch. **Claude 20:55:** `matcher-eval-1` adds the external test half and stress tests (below). **Claude 21:15:** `matcher-eval-1` also measures the vocabulary and typo tools (below). **Claude 11-30 06:20:** `matcher-eval-1` showed the matcher only matches wording written into a card. Next: **`matcher-finetune-1`** (below). Stop the MedQuAD voice checkpoints: 11,534 transcripts are enough. **Claude 11-30 06:40:** `matcher-finetune-1` must end in a model the **phone** can run (additions below); Lane A is building the phone side in parallel.
 
 | # | Task | Spec |
 |---|---|---|
@@ -446,3 +446,20 @@ Use the standard method for intent matching with few examples and abstention, no
 Allowed downloads (pinned, from PyPI into a new `C:/Users/ccie5/StudioProjects/Bastion/tools/kit/pc-eval/matcher/.venv`,
 record versions and SHA-256): `sentence-transformers`, `setfit`, `datasets`, `accelerate`, and the PyTorch wheel for this
 PC (CPU, or Intel XPU for the Arc 140V GPU if it installs cleanly). No other network use.
+
+## `matcher-finetune-1` additions: phone-ready, simplest first
+
+The phone today has **no embedder**: Ask matches with code only (`ai/KnowledgeCards.kt`). Lane A is adding one
+(`matcher-phone-1`) with **ONNX Runtime**, so the same model file runs on the PC and the phone and your thresholds carry
+over exactly. Measure in this order and stop at the first that reaches the goal:
+1. **No training:** the base model as a nearest-example matcher over the verified asks, with Lane E's near-miss questions
+   as "not this card" examples (a question nearest to a near miss gets no card). The CPAP question that forced the cutoff
+   up to 0.9865 is a scope problem, so it becomes a near miss, not the threshold.
+2. **Fine-tuned** (as above), if step 1 does not reach the goal.
+Candidates, all exported to ONNX (int8 if decisions do not change): EmbeddingGemma (ONNX build), and the small MIT models
+`BAAI/bge-small-en-v1.5` and `thenlper/gte-small` (about 33M parameters, fast to fine-tune on this CPU, small enough for
+8 GB phones). **Calibrate on the exact ONNX file the phone will run**, not the GGUF.
+Goal: wrong automatic card 0 on the test half with its upper confidence bound stated, and the most panic coverage.
+Extra allowed downloads (pinned, SHA-256 recorded): `onnxruntime` and `optimum` from PyPI; those two Hugging Face models
+and the EmbeddingGemma ONNX build at a pinned revision. Hand Lane A the chosen file's SHA-256, the vectors format and the
+decision rule.
