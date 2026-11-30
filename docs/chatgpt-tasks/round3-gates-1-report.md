@@ -92,7 +92,7 @@ The smaller Gemma E2B checkpoint completed one extra attempt before the next fac
 
 ### Broader Gemma E2B replay
 
-The smaller checkpoint reached nine frozen attempts before factory work resumed. Four planted cases had structurally valid checklists, four planted cases were unavailable, and one unchanged control was falsely flagged. The model identified the exact A7 quantity change against Q6 in `card-r2-03d8e98be5f3c3130bb6d337`, although it placed the finding under a different pair label. The released attribution already credits G1, G2, and G3 for that case. This gives one attributable model catch and zero additional catches over the earlier combined result. The other 354 packet fixtures are pending for this model.
+The smaller checkpoint reached nine frozen attempts before factory work resumed. Four planted cases had structurally valid checklists, four planted cases were unavailable, and one unchanged control was falsely flagged. The model identified the exact A7 quantity change against Q6 in `card-r2-03d8e98be5f3c3130bb6d337`, although it placed the finding under a different pair label. The released attribution already credits G1, G2, and G3 for that case. This gives one attributable model catch and zero additional catches over the earlier combined result. On continuation, seven additional attempts produced four structurally valid planted checklists and three unavailable responses. None identified its planted edit. The 16 total E2B attempts now include eight structurally valid planted reviews, seven unavailable planted reviews, and one falsely flagged control. The accumulated attributable count remains one, with no new combined catch. The other 347 packet fixtures are pending for this model.
 
 ## Verification
 
