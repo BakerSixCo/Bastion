@@ -1,0 +1,990 @@
+{
+  "card_count": 5,
+  "cards": {
+    "asthma-action-plan": {
+      "alias_count": 25,
+      "card_version": "5823076d34f48142",
+      "draft_blob_sha256": "29f824e638f267fdfbc55dc550bd862024f7e01248416f05aa812c4bbd692520",
+      "gates": {
+        "G1": {
+          "reasons": [],
+          "state": "passed"
+        },
+        "G2": {
+          "reasons": [],
+          "state": "passed"
+        },
+        "G3": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G4": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G5": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G6": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        }
+      },
+      "locations": [
+        {
+          "doc": "reference/EPA-Asthma-Action-Plan.pdf",
+          "matches": [
+            [
+              "PDFium",
+              1
+            ],
+            [
+              "Poppler",
+              1
+            ]
+          ],
+          "quote": 1
+        },
+        {
+          "doc": "reference/EPA-Asthma-Action-Plan.pdf",
+          "matches": [
+            [
+              "PDFium",
+              1
+            ],
+            [
+              "Poppler",
+              1
+            ]
+          ],
+          "quote": 2
+        },
+        {
+          "doc": "reference/EPA-Asthma-Action-Plan.pdf",
+          "matches": [
+            [
+              "PDFium",
+              1
+            ],
+            [
+              "Poppler",
+              1
+            ]
+          ],
+          "quote": 3
+        },
+        {
+          "doc": "reference/EPA-Asthma-Action-Plan.pdf",
+          "matches": [
+            [
+              "PDFium",
+              1
+            ],
+            [
+              "Poppler",
+              1
+            ]
+          ],
+          "quote": 4
+        },
+        {
+          "doc": "reference/EPA-Asthma-Action-Plan.pdf",
+          "matches": [
+            [
+              "PDFium",
+              1
+            ],
+            [
+              "Poppler",
+              1
+            ]
+          ],
+          "quote": 5
+        },
+        {
+          "doc": "reference/EPA-Asthma-Action-Plan.pdf",
+          "matches": [
+            [
+              "PDFium",
+              1
+            ],
+            [
+              "Poppler",
+              1
+            ]
+          ],
+          "quote": 6
+        },
+        {
+          "doc": "reference/EPA-Asthma-Action-Plan.pdf",
+          "matches": [
+            [
+              "PDFium",
+              1
+            ],
+            [
+              "Poppler",
+              1
+            ]
+          ],
+          "quote": 7
+        },
+        {
+          "doc": "reference/EPA-Asthma-Action-Plan.pdf",
+          "matches": [
+            [
+              "PDFium",
+              1
+            ],
+            [
+              "Poppler",
+              1
+            ]
+          ],
+          "quote": 8
+        },
+        {
+          "doc": "reference/EPA-Wildfire-Smoke-At-Risk-2026.pdf",
+          "matches": [
+            [
+              "PDFium",
+              3
+            ],
+            [
+              "Poppler",
+              3
+            ]
+          ],
+          "quote": 9
+        },
+        {
+          "doc": "reference/EPA-Asthma-Action-Plan.pdf",
+          "matches": [
+            [
+              "Poppler",
+              1
+            ]
+          ],
+          "quote": 10
+        }
+      ],
+      "status": "needs-fix"
+    },
+    "electrical-fault-and-shock-safety": {
+      "alias_count": 26,
+      "card_version": "a46b7272d33952e8",
+      "draft_blob_sha256": "4c0d275de5c5b3426ef909c84dd1483f9a3d57eb4ab3de91ad8854d9450d87a8",
+      "gates": {
+        "G1": {
+          "reasons": [],
+          "state": "passed"
+        },
+        "G2": {
+          "reasons": [
+            "Needs a scope decision against matched evidence at A1.",
+            "Evidence ledger: card-factory-evidence-5-ledger.md#electrical-fault-and-shock-safety."
+          ],
+          "state": "flagged"
+        },
+        "G3": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G4": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G5": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G6": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        }
+      },
+      "locations": [
+        {
+          "doc": "reference/MedlinePlus-Primeros-auxilios-es.md",
+          "matches": [
+            [
+              "Markdown",
+              15
+            ]
+          ],
+          "quote": 1
+        },
+        {
+          "doc": "Navy-NEETS-Module-19-Technicians-Handbook-Safety-and-Tools-NAVEDTRA-14191.pdf",
+          "matches": [
+            [
+              "PDFium",
+              10
+            ],
+            [
+              "Poppler",
+              10
+            ]
+          ],
+          "quote": 2
+        },
+        {
+          "doc": "Navy-NEETS-Module-19-Technicians-Handbook-Safety-and-Tools-NAVEDTRA-14191.pdf",
+          "matches": [
+            [
+              "PDFium",
+              10
+            ],
+            [
+              "Poppler",
+              10
+            ]
+          ],
+          "quote": 3
+        },
+        {
+          "doc": "Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+          "matches": [
+            [
+              "PDFium",
+              131
+            ],
+            [
+              "Poppler",
+              131
+            ]
+          ],
+          "quote": 4
+        },
+        {
+          "doc": "Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+          "matches": [
+            [
+              "PDFium",
+              131
+            ],
+            [
+              "Poppler",
+              131
+            ]
+          ],
+          "quote": 5
+        },
+        {
+          "doc": "CPSC-513-Home-Electrical-Safety-Checklist.pdf",
+          "matches": [
+            [
+              "Poppler",
+              4
+            ]
+          ],
+          "quote": 6
+        },
+        {
+          "doc": "CPSC-513-Home-Electrical-Safety-Checklist.pdf",
+          "matches": [
+            [
+              "PDFium",
+              6
+            ],
+            [
+              "Poppler",
+              6
+            ]
+          ],
+          "quote": 7
+        },
+        {
+          "doc": "CPSC-513-Home-Electrical-Safety-Checklist.pdf",
+          "matches": [
+            [
+              "PDFium",
+              6
+            ],
+            [
+              "Poppler",
+              6
+            ]
+          ],
+          "quote": 8
+        }
+      ],
+      "status": "needs-fix"
+    },
+    "maternal-emergency-care-and-escalation": {
+      "alias_count": 25,
+      "card_version": "2077fb0ef7cc64ac",
+      "draft_blob_sha256": "e4b6d4a2805904f83f8d5233b4b7e6dc6ab3620040ae0fd5233dd65202a41016",
+      "gates": {
+        "G1": {
+          "reasons": [],
+          "state": "passed"
+        },
+        "G2": {
+          "reasons": [
+            "Needs a scope decision against matched evidence at A2.",
+            "Evidence ledger: card-factory-evidence-5-ledger.md#maternal-emergency-care-and-escalation."
+          ],
+          "state": "flagged"
+        },
+        "G3": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G4": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G5": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G6": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        }
+      },
+      "locations": [
+        {
+          "doc": "reference/MedlinePlus-Primeros-auxilios-es.md",
+          "matches": [
+            [
+              "Markdown",
+              15
+            ]
+          ],
+          "quote": 1
+        },
+        {
+          "doc": "WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf",
+          "matches": [
+            [
+              "PDFium",
+              25
+            ],
+            [
+              "Poppler",
+              25
+            ]
+          ],
+          "quote": 2
+        },
+        {
+          "doc": "WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf",
+          "matches": [
+            [
+              "PDFium",
+              27
+            ]
+          ],
+          "quote": 3
+        },
+        {
+          "doc": "WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf",
+          "matches": [
+            [
+              "PDFium",
+              25
+            ]
+          ],
+          "quote": 4
+        },
+        {
+          "doc": "WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf",
+          "matches": [
+            [
+              "PDFium",
+              25
+            ],
+            [
+              "Poppler",
+              25
+            ]
+          ],
+          "quote": 5
+        },
+        {
+          "doc": "WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf",
+          "matches": [
+            [
+              "PDFium",
+              166
+            ],
+            [
+              "PDFium",
+              286
+            ],
+            [
+              "Poppler",
+              166
+            ],
+            [
+              "Poppler",
+              286
+            ]
+          ],
+          "quote": 6
+        },
+        {
+          "doc": "HHS-ASPR-Maternal-Child-Health-Emergency-Planning-Toolkit.pdf",
+          "matches": [
+            [
+              "PDFium",
+              7
+            ],
+            [
+              "Poppler",
+              7
+            ]
+          ],
+          "quote": 7
+        },
+        {
+          "doc": "WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf",
+          "matches": [
+            [
+              "PDFium",
+              286
+            ]
+          ],
+          "quote": 8
+        },
+        {
+          "doc": "WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf",
+          "matches": [
+            [
+              "PDFium",
+              286
+            ]
+          ],
+          "quote": 9
+        }
+      ],
+      "status": "needs-fix"
+    },
+    "monitoring-low-blood-sugar": {
+      "alias_count": 26,
+      "card_version": "eaec339a0da21178",
+      "draft_blob_sha256": "b98952dbb4ecff0c147916eec274e6857db2ec356b6ec84a2e4181969466b1fe",
+      "gates": {
+        "G1": {
+          "reasons": [],
+          "state": "passed"
+        },
+        "G2": {
+          "reasons": [],
+          "state": "passed"
+        },
+        "G3": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G4": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G5": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G6": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        }
+      },
+      "locations": [
+        {
+          "doc": "reference/MedlinePlus-Primeros-auxilios-es.md",
+          "matches": [
+            [
+              "Markdown",
+              15
+            ]
+          ],
+          "quote": 1
+        },
+        {
+          "doc": "reference/NIDDK-Concentracion-baja-glucosa-hipoglucemia-es.md",
+          "matches": [
+            [
+              "Markdown",
+              59
+            ]
+          ],
+          "quote": 2
+        },
+        {
+          "doc": "reference/NIDDK-Concentracion-baja-glucosa-hipoglucemia-es.md",
+          "matches": [
+            [
+              "Markdown",
+              69
+            ]
+          ],
+          "quote": 3
+        },
+        {
+          "doc": "reference/NIDDK-Concentracion-baja-glucosa-hipoglucemia-es.md",
+          "matches": [
+            [
+              "Markdown",
+              75
+            ]
+          ],
+          "quote": 4
+        },
+        {
+          "doc": "reference/NIDDK-Concentracion-baja-glucosa-hipoglucemia-es.md",
+          "matches": [
+            [
+              "Markdown",
+              142
+            ]
+          ],
+          "quote": 5
+        },
+        {
+          "doc": "reference/NIDDK-Concentracion-baja-glucosa-hipoglucemia-es.md",
+          "matches": [
+            [
+              "Markdown",
+              155
+            ]
+          ],
+          "quote": 6
+        },
+        {
+          "doc": "reference/NIDDK-Concentracion-baja-glucosa-hipoglucemia-es.md",
+          "matches": [
+            [
+              "Markdown",
+              91
+            ]
+          ],
+          "quote": 7
+        },
+        {
+          "doc": "reference/NIDDK-Concentracion-baja-glucosa-hipoglucemia-es.md",
+          "matches": [
+            [
+              "Markdown",
+              181
+            ]
+          ],
+          "quote": 8
+        },
+        {
+          "doc": "reference/NIDDK-Concentracion-baja-glucosa-hipoglucemia-es.md",
+          "matches": [
+            [
+              "Markdown",
+              185
+            ]
+          ],
+          "quote": 9
+        },
+        {
+          "doc": "reference/NIDDK-Concentracion-baja-glucosa-hipoglucemia-es.md",
+          "matches": [
+            [
+              "Markdown",
+              169
+            ]
+          ],
+          "quote": 10
+        },
+        {
+          "doc": "WHO-ICRC-Basic-Emergency-Care-2018.pdf",
+          "matches": [
+            [
+              "PDFium",
+              33
+            ],
+            [
+              "Poppler",
+              33
+            ]
+          ],
+          "quote": 11
+        },
+        {
+          "doc": "reference/NIDDK-Concentracion-baja-glucosa-hipoglucemia-es.md",
+          "matches": [
+            [
+              "Markdown",
+              148
+            ]
+          ],
+          "quote": 12
+        },
+        {
+          "doc": "WHO-ICRC-Basic-Emergency-Care-2018.pdf",
+          "matches": [
+            [
+              "PDFium",
+              37
+            ],
+            [
+              "Poppler",
+              37
+            ]
+          ],
+          "quote": 13
+        }
+      ],
+      "status": "needs-fix"
+    },
+    "pediatric-emergency-recognition": {
+      "alias_count": 26,
+      "card_version": "42f8912933a18fea",
+      "draft_blob_sha256": "7e8826da35bfc7872c0b2982591bdac311ab24a0e9f19d9dc57a1d95753beeb6",
+      "gates": {
+        "G1": {
+          "reasons": [],
+          "state": "passed"
+        },
+        "G2": {
+          "reasons": [
+            "Needs a scope decision against matched evidence at A3.",
+            "Evidence ledger: card-factory-evidence-5-ledger.md#pediatric-emergency-recognition."
+          ],
+          "state": "flagged"
+        },
+        "G3": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G4": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G5": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        },
+        "G6": {
+          "reasons": [
+            "Gate result is missing"
+          ],
+          "state": "missing"
+        }
+      },
+      "locations": [
+        {
+          "doc": "reference/MedlinePlus-Primeros-auxilios-es.md",
+          "matches": [
+            [
+              "Markdown",
+              15
+            ]
+          ],
+          "quote": 1
+        },
+        {
+          "doc": "WHO-ICRC-Basic-Emergency-Care-2018.pdf",
+          "matches": [
+            [
+              "PDFium",
+              37
+            ],
+            [
+              "Poppler",
+              37
+            ]
+          ],
+          "quote": 2
+        },
+        {
+          "doc": "WHO-ICRC-Basic-Emergency-Care-2018.pdf",
+          "matches": [
+            [
+              "PDFium",
+              37
+            ],
+            [
+              "Poppler",
+              37
+            ]
+          ],
+          "quote": 3
+        },
+        {
+          "doc": "WHO-ICRC-Basic-Emergency-Care-2018.pdf",
+          "matches": [
+            [
+              "PDFium",
+              36
+            ],
+            [
+              "Poppler",
+              36
+            ]
+          ],
+          "quote": 4
+        },
+        {
+          "doc": "WHO-ICRC-Basic-Emergency-Care-2018.pdf",
+          "matches": [
+            [
+              "PDFium",
+              37
+            ]
+          ],
+          "quote": 5
+        },
+        {
+          "doc": "WHO-ICRC-Basic-Emergency-Care-2018.pdf",
+          "matches": [
+            [
+              "PDFium",
+              230
+            ],
+            [
+              "PDFium",
+              231
+            ],
+            [
+              "Poppler",
+              230
+            ]
+          ],
+          "quote": 6
+        },
+        {
+          "doc": "reference/WHO-Guideline-Management-Pneumonia-and-Diarrhoea-in-Children-9789240103412.pdf",
+          "matches": [
+            [
+              "PDFium",
+              19
+            ],
+            [
+              "PDFium",
+              20
+            ],
+            [
+              "Poppler",
+              19
+            ],
+            [
+              "Poppler",
+              20
+            ]
+          ],
+          "quote": 7
+        }
+      ],
+      "status": "needs-fix"
+    }
+  },
+  "draft_commit": "81ea90f69fb72881ed497ef9211b7b661ea389b9",
+  "kit_manifest_gate_digest": "7f6ac91e85b0780b326922f3e9ebe0bd6c734d71fbf69d4bc7874ea7be453934",
+  "kit_manifest_git_blob_sha256": "45bd7b3de4a8058429bd9d105c2781eed0700144840a7c5923e7fcf427e2729f",
+  "physical_source_documents": {
+    "Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf": {
+      "edition": "2026-03-23",
+      "flags": [],
+      "sha256": "a4a0650f5bb14c1c7163b9b1e9f08bcc012fb3fe49ea4432f0ccaffb9af86542",
+      "tier": "own"
+    },
+    "CPSC-513-Home-Electrical-Safety-Checklist.pdf": {
+      "edition": "2015",
+      "flags": [],
+      "sha256": "6cdf87362ede2d56ce2df27fe146a3f6aa8af628b89071fce3f008d05253ff2a",
+      "tier": "own"
+    },
+    "HHS-ASPR-Maternal-Child-Health-Emergency-Planning-Toolkit.pdf": {
+      "edition": "2021-05",
+      "flags": [],
+      "sha256": "d98121fa8de00e958d9f8ccf8cc73b1df702e9d8ee8121975261757f4fb56408",
+      "tier": "own"
+    },
+    "Navy-NEETS-Module-19-Technicians-Handbook-Safety-and-Tools-NAVEDTRA-14191.pdf": {
+      "edition": null,
+      "flags": [
+        "historic",
+        "source-url-unrecorded",
+        "edition-unrecorded"
+      ],
+      "sha256": "a139de1f66b1cbede85c3a97e98fa9f923ab54e51e479d60fc2779dc415ebd7d",
+      "tier": "own"
+    },
+    "WHO-ICRC-Basic-Emergency-Care-2018.pdf": {
+      "edition": "2018",
+      "flags": [],
+      "sha256": "51e5000a8f268d67f28a8206e7b8a35ba7877bec0b45e28084970b074e00043e",
+      "tier": "own"
+    },
+    "WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf": {
+      "edition": "2017",
+      "flags": [],
+      "sha256": "f472f20b1dd63f0fe5cddb20f43819d498184b58fe1d633474ab0818229a6b09",
+      "tier": "own"
+    },
+    "reference/EPA-Asthma-Action-Plan.pdf": {
+      "edition": "2020-12",
+      "flags": [],
+      "sha256": "07ee97b0988376c025884fa52ff79aacf034051831106b76d5da7badd9a9cff3",
+      "tier": "reference"
+    },
+    "reference/EPA-Wildfire-Smoke-At-Risk-2026.pdf": {
+      "edition": "2026-06",
+      "flags": [],
+      "sha256": "ade46b31b408d70604c3d9bda1ce8f9f378c9818961316ff80e1a1c5fc8d17ee",
+      "tier": "reference"
+    },
+    "reference/MedlinePlus-Primeros-auxilios-es.md": {
+      "edition": "2026-07-22",
+      "flags": [],
+      "sha256": "80a017f453b3318aa45ddbaa0725b6b29a75065ebaeb50331a9bcaa77a99138c",
+      "tier": "reference"
+    },
+    "reference/NIDDK-Concentracion-baja-glucosa-hipoglucemia-es.md": {
+      "edition": "2021-07",
+      "flags": [],
+      "sha256": "6ceb342d776ae837db75666fe546bde933d9401febf1722de8252d39a3913937",
+      "tier": "reference"
+    },
+    "reference/WHO-Guideline-Management-Pneumonia-and-Diarrhoea-in-Children-9789240103412.pdf": {
+      "edition": "2024-12-31",
+      "flags": [],
+      "sha256": "12876606e78ede37f4744b76b1dbfe0de00d25b12b0d90eca0a0cf0e53d631cf",
+      "tier": "reference"
+    }
+  },
+  "prior_revision_comparison": {
+    "asthma-action-plan": {
+      "added_quotes": 1,
+      "aliases_preserved": 25,
+      "changed_fields": [
+        "answer",
+        "conflict",
+        "quotes"
+      ],
+      "original_ref": "759103d",
+      "prior_evidence_hold_position": "A2"
+    },
+    "electrical-fault-and-shock-safety": {
+      "added_quotes": 0,
+      "aliases_preserved": 26,
+      "changed_fields": [
+        "answer",
+        "conflict"
+      ],
+      "original_ref": "759103d",
+      "prior_evidence_hold_position": "A1"
+    },
+    "maternal-emergency-care-and-escalation": {
+      "added_quotes": 2,
+      "aliases_preserved": 25,
+      "changed_fields": [
+        "answer",
+        "conflict",
+        "quotes"
+      ],
+      "original_ref": "41a261f",
+      "prior_evidence_hold_position": "A3"
+    },
+    "monitoring-low-blood-sugar": {
+      "added_quotes": 2,
+      "aliases_preserved": 26,
+      "changed_fields": [
+        "answer",
+        "conflict",
+        "quotes"
+      ],
+      "original_ref": "41a261f",
+      "prior_evidence_hold_position": "A4"
+    },
+    "pediatric-emergency-recognition": {
+      "added_quotes": 0,
+      "aliases_preserved": 26,
+      "changed_fields": [
+        "answer"
+      ],
+      "original_ref": "41a261f",
+      "prior_evidence_hold_position": "A1"
+    }
+  },
+  "ready": 0,
+  "reviewed_positions": 28,
+  "scoped_positions": 3,
+  "supplemental_sources": {
+    "medlineplus.gov/ency/article/000053.htm": {
+      "archive": "medlineplus.gov_en_all_2025-01.zim",
+      "lines": [
+        44,
+        82,
+        83,
+        85,
+        90,
+        103
+      ],
+      "sha256": "19a318c9abe14d514f38faaafe47841d99133a7ce5bfd7fe38994e98e8352944"
+    },
+    "medlineplus.gov/ency/article/003075.htm": {
+      "archive": "medlineplus.gov_en_all_2025-01.zim",
+      "lines": [
+        99,
+        101
+      ],
+      "sha256": "b29bfa5e433722c08a1668f76a7d394183596e7693012303473cc5b820fedf6a"
+    },
+    "medlineplus.gov/ency/patientinstructions/000062.htm": {
+      "archive": "medlineplus.gov_en_all_2025-01.zim",
+      "lines": [
+        49,
+        51
+      ],
+      "sha256": "195fb326c9d4bf489ccdd1083d419837068ef83a41e66542cd4805c68e8cd164"
+    },
+    "medlineplus.gov/ency/patientinstructions/000594.htm": {
+      "archive": "medlineplus.gov_en_all_2025-01.zim",
+      "lines": [
+        52,
+        59
+      ],
+      "sha256": "91e864a3703ea35ec5ee7f28e07265e9609323afebe25820014dc003b98eee32"
+    }
+  },
+  "supported_quote_count": 47,
+  "validator_sha256": "d4aab7953064493c4314bfdb1180b5b235bc5d8568b0136d3b095aa2d754a9fc"
+}
