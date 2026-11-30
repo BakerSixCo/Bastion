@@ -208,6 +208,8 @@ Skills* 1987 (post-disaster ZIM); current ATP 4-02.11 2026 says never remove exc
 incomplete beside ATP 4-02.11 2026 (fallback ranking handles it); the USDA coyote guide's zoonosis list mixes pet-only
 parvovirus with rabies; the pistol TC's text layer is confirmed unusable (held).
 
+**16:40 pipeline round 1:** redrafts pass G1 26/26, G2 5/26 (21 flagged) → `card-redraft-2` (E). Qwen G4 on the 175 sealed copies: 110 pass, 56 weak flags, 8 dangerous flags (catch rate when D unseals). Radio fields unblocked (`AGENTS.md` names `card-radio-*`).
+
 **16:25 decision (Claude, owner asked for the S-tier move): route by risk.** High-risk questions → pipeline-approved card or "Not answered, read these"; AI-written answers only for low-risk questions; a category returns to AI only after 0 wrong on 30+ blind questions plus the hidden set. B `risk-route-1` measures, A `risk-route-app-1` builds, D grades.
 
 **16:10: reranking did not fix it.** `answer-review-3`: reranked today's path 54 shown / **30 wrong**; reranked quote-first 60 / **36 wrong** (on cases shown in both, 21 → 18 wrong). Hybrid search raises kit-3 phrase hit@5 27 → 35 but not wrong-scope passages. Read-these panel on device: 21/21 absent empty, 3 of 30 panels off-topic. Next: `risk-route-1` (B) measures routing high-risk questions to cards and sources and letting AI answer only low-risk ones. Lane E will not draft cards until the owner tells Session 5 directly (its session instructions forbid card text).

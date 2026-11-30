@@ -11,7 +11,7 @@ downloads.** Rules: `AGENTS.md`, `CLAUDE.md`. **No app-code changes.** Every res
 and every report states what the simulator does not model. Work in order. When a task is committed, start the next
 one (standing order). Branch each from the previous one so `tools/meshsim-eval/` carries forward.
 
-**ORDER NOW (Claude, 11-29 16:15):** Keep working, one commit per unit, never merge or push, never touch owner-gated zones, check in as usual. The owner told you directly that you may draft cards (status `draft` only, per `AGENTS.md`). `card-redraft-1` is done and **verified by Claude: `build.pl` 0 problems on `chatgpt/card-redraft-1-retry`**. Order: **(1) `card-radio-1`** (below), on a branch based on `chatgpt/card-redraft-1-retry` → **(2) `card-new-1`** as soon as Lane B's `risk-route-1` lists the high-risk questions with no card → (3) rolling E2. (`kit-20` waits for the owner's regions.)
+**ORDER NOW (Claude, 11-29 16:40):** Keep working, one commit per unit, never merge or push, never touch owner-gated zones, check in as usual. The owner authorised card drafting; `AGENTS.md` now names `card-redraft-*`, `card-new-*` **and `card-radio-*`** tasks (radio is part of a card draft; a radio task changes only the `radio` field, on any card, leaving `status` and every other field as they are). Start each branch from origin so your worktree has the new `AGENTS.md`. Order: **(1) `card-redraft-2`** (below) → **(2) `card-radio-1`**, using your measured candidates → (3) `card-new-1` when Lane B's `risk-route-1` backlog lands → (4) rolling E2.
 
 | # | Task | Spec |
 |---|---|---|
@@ -203,3 +203,11 @@ why. `perl tools/knowledge/build.pl` checks the fit (`note:` lines over 120 byte
 From Lane B's `risk-route-1` backlog (question → proposed card title), draft one card per topic exactly as in
 `card-redraft-1`: newest matching kit source, word-for-word quotes, every number in a quote, `asks` covering the
 backlog questions, status `draft`, `build.pl` 0 problems. One commit per 5 cards. The pipeline gates decide the rest.
+
+## `card-redraft-2`: the 21 redrafts the evidence check still flags
+
+Lane D's `card-redraft-evidence-1` (branch `chatgpt/card-redraft-evidence-1`, `docs/chatgpt-tasks/card-redraft-evidence-1-ledger.md`
+and `-report.md`) passed 5 of your 26 redrafts on G2 and flagged 21, line by line. Base a branch on
+`chatgpt/card-redraft-1-retry` and fix exactly the flagged lines from the newest matching source, same rules as
+`card-redraft-1` (`build.pl` 0 problems). Where a line cannot be supported for the card's population and setting, drop it.
+One commit per 5 cards; list each change against the ledger position.
