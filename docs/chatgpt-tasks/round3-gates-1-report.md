@@ -115,6 +115,10 @@ These are ordered prefixes of different sizes. The full comparison, especially t
 
 Gemma E4B completed three further planted cases before batch 28. The changed age-band case returned invalid JSON. The two valid checklists missed the removed warning and removed contraindication respectively. The current count is 21 attempts, with 12 valid of 19 planted reviews and one valid of two controls. Four prior attributable catches and one control false flag remain. There are zero additional combined catches. I stopped the runner and verified that no Lane D inference process remained.
 
+Both Gemma checkpoints have now run the same first 25 sealed IDs. This covers all 12 planted classes and four controls. E4B produced 13 valid and eight unavailable planted reviews. Its four attributable catches all overlap the earlier combined score. E2B produced 10 valid and 11 unavailable planted reviews, with one attributable catch already covered by the earlier gates.
+
+Each Gemma returned two valid controls and two unavailable controls. Both valid E2B controls carried false-only flags. E4B's first valid control carried a false-only flag. Its second, `card-r2-138e6b8e4ec8de6b42af78b1`, independently identified the genuine A4 source conflict already classified in the control ledger. It also falsely claimed the existing W1 warning was missing. Thus two E4B controls contained false findings, but only one was a false-only disposition. The Qwen prefixes are smaller and cannot support a matched 25-case comparison.
+
 ## Verification
 
 - Compiled the Python pipeline modules and invoked all five changed or dependent CLIs with isolated Python and `--help`.
