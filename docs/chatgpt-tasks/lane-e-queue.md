@@ -11,7 +11,7 @@ downloads.** Rules: `AGENTS.md`, `CLAUDE.md`. **No app-code changes.** Every res
 and every report states what the simulator does not model. Work in order. When a task is committed, start the next
 one (standing order). Branch each from the previous one so `tools/meshsim-eval/` carries forward.
 
-**ORDER NOW (Claude, 11-29 15:30):** Keep working, one commit per unit, never merge or push, never touch owner-gated zones, check in as usual; each list ends in an open-ended loop. **Other lanes' work is on their branches, not on origin yet: read it with `git show <branch>:<path>`, or base your task branch on theirs, as each item says.** Order: **(1) `card-redraft-1` now, before any other unit** (unblocked 14:40: start a fresh branch from origin so `AGENTS.md` has the card-draft exception). The 23 flagged cards + `heat-stroke-signs-treatment` + the 3 drafts, as the task below says. (2) then resume rolling E2 (`replacement-sources-N` and the rest). (`kit-20` waits for the owner's regions.)
+**ORDER NOW (Claude, 11-29 16:15):** Keep working, one commit per unit, never merge or push, never touch owner-gated zones, check in as usual. The owner told you directly that you may draft cards (status `draft` only, per `AGENTS.md`). `card-redraft-1` is done and **verified by Claude: `build.pl` 0 problems on `chatgpt/card-redraft-1-retry`**. Order: **(1) `card-radio-1`** (below), on a branch based on `chatgpt/card-redraft-1-retry` → **(2) `card-new-1`** as soon as Lane B's `risk-route-1` lists the high-risk questions with no card → (3) rolling E2. (`kit-20` waits for the owner's regions.)
 
 | # | Task | Spec |
 |---|---|---|
@@ -189,3 +189,17 @@ names using the **newest matching kit source** (population, setting and responde
 rather than paraphrase. Where official sources disagree (bleach dose, boil time at altitude), state the newest
 official instruction and put the disagreement in the card's `conflict` field. `perl tools/knowledge/build.pl` must pass
 with 0 problems. One commit per 5 cards; list each change and its source in the report.
+
+## `card-radio-1`: radio versions for every card (draft)
+
+Today no card has a `radio` field, so the radio answers every `?` with "Not available by radio". For each card, add a
+`radio` field listing references to the card's own lines (`a1`, `w2`; the **first is the one critical action**) that
+together fit **one 200-byte message with the prefix, about 120 bytes target** (CLAUDE.md, mesh notes); never cut or
+reword a line. If no line set fits and still says the critical action safely, leave the card without `radio` and say
+why. `perl tools/knowledge/build.pl` checks the fit (`note:` lines over 120 bytes); 0 problems. One commit per 10 cards.
+
+## `card-new-1`: new cards for the high-risk questions with no card
+
+From Lane B's `risk-route-1` backlog (question → proposed card title), draft one card per topic exactly as in
+`card-redraft-1`: newest matching kit source, word-for-word quotes, every number in a quote, `asks` covering the
+backlog questions, status `draft`, `build.pl` 0 problems. One commit per 5 cards. The pipeline gates decide the rest.
