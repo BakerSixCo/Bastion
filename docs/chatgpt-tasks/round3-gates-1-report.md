@@ -165,6 +165,8 @@ Gemma E4B completed the first 50 frozen fixtures. Of 42 planted reviews, 24 were
 
 Gemma E4B reached 55 frozen cases before radio revision 12. All three new valid planted reviews missed their keyed edits and one planted review returned invalid JSON. The new valid unchanged control supplied only bare identifiers, with no support for its flags. Current totals are 27 valid and 19 unavailable planted reviews, and five valid and four unavailable controls. Five attributable model catches remain, all already credited to existing gates. I stopped the runner and verified that no Lane D inference process remained.
 
+Gemma E4B reached 60 cases before the pet-medication radio correction. Five further planted attempts produced two valid checklists and three unavailable responses. The two valid reviews missed the keyed historic replacements. Aggregate counts are 29 valid and 22 unavailable planted reviews, and five valid and four unavailable controls. There are still five attributable catches and zero added combined catches. I stopped the runner and verified that no Lane D inference process remained.
+
 ## Verification
 
 - Compiled the Python pipeline modules and invoked all five changed or dependent CLIs with isolated Python and `--help`.
