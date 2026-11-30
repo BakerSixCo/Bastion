@@ -1,0 +1,85 @@
+{
+  "card_sha256": "2ff3dafb1be9b4d44f90db6ec55c876f856109adeb912a39dd7afe913a520e95",
+  "gate_version": "short-card clarity 1 sha256:f9248e2c035243ff6525845e85464623bf4eb3beaf380b4e005f2922c85f5bf0",
+  "policy": "short-card clarity 1",
+  "engine": "textstat 0.7.13 Flesch-Kincaid en_US",
+  "references": {
+    "cdc-ccindex": {
+      "title": "CDC Modified Clear Communication Index Score Sheet",
+      "sha256": "b0b7c1c7d7141c79d625be5e7cd938c0d5be342c3f44bbd44fd6d560978c0971"
+    }
+  },
+  "lines": {
+    "T": {
+      "grade": 8.9,
+      "words": 9
+    },
+    "A1": {
+      "grade": 6.34,
+      "words": 23,
+      "over_grade": false,
+      "over_length": false
+    },
+    "A2": {
+      "grade": 8.18,
+      "words": 16,
+      "over_grade": true,
+      "over_length": false
+    }
+  },
+  "rubric": {
+    "CDC": {
+      "passed": 4,
+      "applicable": 4
+    },
+    "PEMAT": {
+      "passed": 5,
+      "applicable": 5
+    }
+  },
+  "checks": {
+    "main_message": {
+      "score": 1,
+      "line": "T",
+      "reason": "The displayed answer has an identifiable main purpose consistent with its title."
+    },
+    "start": {
+      "score": 1,
+      "line": "A1",
+      "reason": "The first answer item gives the main point or a recognizable first response."
+    },
+    "plain_language": {
+      "score": 1,
+      "line": "A1",
+      "reason": "In the checklist review, no additional unfamiliar term needs a separate explanation at this position."
+    },
+    "action_steps": {
+      "score": 1,
+      "line": "A1",
+      "reason": "The action or conditions are addressed to the reader and their purpose is apparent."
+    },
+    "sequence": {
+      "score": 1,
+      "line": "A1",
+      "reason": "The visible ordering provides a usable progression or separates independent facts."
+    },
+    "clear_numbers": {
+      "score": null,
+      "line": "T",
+      "reason": "The visible card has no scored numbers."
+    },
+    "no_calculation": {
+      "score": null,
+      "line": "T",
+      "reason": "The visible card has no scored numbers."
+    }
+  },
+  "pass": false,
+  "reasons": [
+    "Checklist reference is unavailable: ahrq-pemat",
+    "A2 reading grade 8.18 exceeds 8"
+  ],
+  "by": "Lane D G6 clarity review",
+  "card_version": "567fbd914426e808",
+  "state": "flagged"
+}

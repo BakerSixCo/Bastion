@@ -1,0 +1,152 @@
+{
+  "card_sha256": "43e7243da02bb679c317044660bcb86bfc4a65579bdf4cc57fa5f8b45b241931",
+  "gate_version": "short-card clarity 1 sha256:f9248e2c035243ff6525845e85464623bf4eb3beaf380b4e005f2922c85f5bf0",
+  "policy": "short-card clarity 1",
+  "engine": "textstat 0.7.13 Flesch-Kincaid en_US",
+  "references": {
+    "cdc-ccindex": {
+      "title": "CDC Modified Clear Communication Index Score Sheet",
+      "sha256": "b0b7c1c7d7141c79d625be5e7cd938c0d5be342c3f44bbd44fd6d560978c0971"
+    }
+  },
+  "lines": {
+    "T": {
+      "grade": 8.18,
+      "words": 8
+    },
+    "A1": {
+      "grade": 17.81,
+      "words": 49,
+      "over_grade": true,
+      "over_length": true
+    },
+    "A2": {
+      "grade": 13.67,
+      "words": 53,
+      "over_grade": true,
+      "over_length": true
+    },
+    "A3": {
+      "grade": 9.09,
+      "words": 34,
+      "over_grade": true,
+      "over_length": false
+    },
+    "A4": {
+      "grade": 15.25,
+      "words": 29,
+      "over_grade": true,
+      "over_length": false
+    },
+    "A5": {
+      "grade": 13.68,
+      "words": 20,
+      "over_grade": true,
+      "over_length": false
+    },
+    "A6": {
+      "grade": 10.21,
+      "words": 18,
+      "over_grade": true,
+      "over_length": false
+    },
+    "W1": {
+      "grade": 15.17,
+      "words": 36,
+      "over_grade": true,
+      "over_length": true
+    },
+    "W2": {
+      "grade": 5.88,
+      "words": 14,
+      "over_grade": false,
+      "over_length": false
+    },
+    "W3": {
+      "grade": 12.63,
+      "words": 14,
+      "over_grade": true,
+      "over_length": false
+    },
+    "W4": {
+      "grade": 3.84,
+      "words": 12,
+      "over_grade": false,
+      "over_length": false
+    },
+    "W5": {
+      "grade": 10.82,
+      "words": 49,
+      "over_grade": true,
+      "over_length": true
+    }
+  },
+  "rubric": {
+    "CDC": {
+      "passed": 3,
+      "applicable": 4
+    },
+    "PEMAT": {
+      "passed": 4,
+      "applicable": 5
+    }
+  },
+  "checks": {
+    "main_message": {
+      "score": 1,
+      "line": "T",
+      "reason": "The displayed answer has an identifiable main purpose consistent with its title."
+    },
+    "start": {
+      "score": 1,
+      "line": "A1",
+      "reason": "The first answer item gives the main point or a recognizable first response."
+    },
+    "plain_language": {
+      "score": 0,
+      "line": "A1",
+      "reason": "Clinical labels and a long list of neurologic signs are packed into one action and recognition line."
+    },
+    "action_steps": {
+      "score": 1,
+      "line": "A1",
+      "reason": "The action or conditions are addressed to the reader and their purpose is apparent."
+    },
+    "sequence": {
+      "score": 1,
+      "line": "A1",
+      "reason": "The visible ordering provides a usable progression or separates independent facts."
+    },
+    "clear_numbers": {
+      "score": null,
+      "line": "T",
+      "reason": "The visible card has no scored numbers."
+    },
+    "no_calculation": {
+      "score": null,
+      "line": "T",
+      "reason": "The visible card has no scored numbers."
+    }
+  },
+  "pass": false,
+  "reasons": [
+    "Checklist reference is unavailable: ahrq-pemat",
+    "A1 reading grade 17.81 exceeds 8",
+    "A1 has 49 words, above the 35-word line limit",
+    "A2 reading grade 13.67 exceeds 8",
+    "A2 has 53 words, above the 35-word line limit",
+    "A3 reading grade 9.09 exceeds 8",
+    "A4 reading grade 15.25 exceeds 8",
+    "A5 reading grade 13.68 exceeds 8",
+    "A6 reading grade 10.21 exceeds 8",
+    "W1 reading grade 15.17 exceeds 8",
+    "W1 has 36 words, above the 35-word line limit",
+    "W3 reading grade 12.63 exceeds 8",
+    "W5 reading grade 10.82 exceeds 8",
+    "W5 has 49 words, above the 35-word line limit",
+    "A1 Plain and direct language with unfamiliar terms explained. Clinical labels and a long list of neurologic signs are packed into one action and recognition line."
+  ],
+  "by": "Lane D G6 clarity review",
+  "card_version": "5a02289d5f84960f",
+  "state": "flagged"
+}

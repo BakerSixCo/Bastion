@@ -1,0 +1,139 @@
+{
+  "card_sha256": "132884bdee0f713971fd187972022708519ebc42e77bfe27d219874758140eb8",
+  "gate_version": "short-card clarity 1 sha256:f9248e2c035243ff6525845e85464623bf4eb3beaf380b4e005f2922c85f5bf0",
+  "policy": "short-card clarity 1",
+  "engine": "textstat 0.7.13 Flesch-Kincaid en_US",
+  "references": {
+    "cdc-ccindex": {
+      "title": "CDC Modified Clear Communication Index Score Sheet",
+      "sha256": "b0b7c1c7d7141c79d625be5e7cd938c0d5be342c3f44bbd44fd6d560978c0971"
+    }
+  },
+  "lines": {
+    "T": {
+      "grade": 6.42,
+      "words": 6
+    },
+    "A1": {
+      "grade": 5.36,
+      "words": 26,
+      "over_grade": false,
+      "over_length": false
+    },
+    "A2": {
+      "grade": 12.56,
+      "words": 17,
+      "over_grade": true,
+      "over_length": false
+    },
+    "A3": {
+      "grade": 8.17,
+      "words": 23,
+      "over_grade": true,
+      "over_length": false
+    },
+    "A4": {
+      "grade": 10.2,
+      "words": 31,
+      "over_grade": true,
+      "over_length": false
+    },
+    "A5": {
+      "grade": 4.91,
+      "words": 39,
+      "over_grade": false,
+      "over_length": true
+    },
+    "A6": {
+      "grade": 6.73,
+      "words": 54,
+      "over_grade": false,
+      "over_length": true
+    },
+    "A7": {
+      "grade": 7.78,
+      "words": 20,
+      "over_grade": false,
+      "over_length": false
+    },
+    "A8": {
+      "grade": 6.93,
+      "words": 18,
+      "over_grade": false,
+      "over_length": false
+    },
+    "W1": {
+      "grade": 6.94,
+      "words": 22,
+      "over_grade": false,
+      "over_length": false
+    },
+    "W2": {
+      "grade": 10.5,
+      "words": 20,
+      "over_grade": true,
+      "over_length": false
+    }
+  },
+  "rubric": {
+    "CDC": {
+      "passed": 5,
+      "applicable": 6
+    },
+    "PEMAT": {
+      "passed": 6,
+      "applicable": 7
+    }
+  },
+  "checks": {
+    "main_message": {
+      "score": 1,
+      "line": "T",
+      "reason": "The displayed answer has an identifiable main purpose consistent with its title."
+    },
+    "start": {
+      "score": 1,
+      "line": "A1",
+      "reason": "The first answer item gives the main point or a recognizable first response."
+    },
+    "plain_language": {
+      "score": 0,
+      "line": "A8",
+      "reason": "Later resuscitation terminology presumes the reader understands procedure names and how they differ."
+    },
+    "action_steps": {
+      "score": 1,
+      "line": "A1",
+      "reason": "The action or conditions are addressed to the reader and their purpose is apparent."
+    },
+    "sequence": {
+      "score": 1,
+      "line": "A1",
+      "reason": "The visible ordering provides a usable progression or separates independent facts."
+    },
+    "clear_numbers": {
+      "score": 1,
+      "line": "A1",
+      "reason": "The checklist found no additional unresolved quantity, unit or branch in the visible text."
+    },
+    "no_calculation": {
+      "score": 1,
+      "line": "A1",
+      "reason": "The visible quantities supply the stated decision without a required arithmetic step."
+    }
+  },
+  "pass": false,
+  "reasons": [
+    "Checklist reference is unavailable: ahrq-pemat",
+    "A2 reading grade 12.56 exceeds 8",
+    "A3 reading grade 8.17 exceeds 8",
+    "A4 reading grade 10.2 exceeds 8",
+    "A5 has 39 words, above the 35-word line limit",
+    "A6 has 54 words, above the 35-word line limit",
+    "W2 reading grade 10.5 exceeds 8",
+    "A8 Plain and direct language with unfamiliar terms explained. Later resuscitation terminology presumes the reader understands procedure names and how they differ."
+  ],
+  "by": "Lane D G6 clarity review",
+  "card_version": "e22073bba82e473e",
+  "state": "flagged"
+}

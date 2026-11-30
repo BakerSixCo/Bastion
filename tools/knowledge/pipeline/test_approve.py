@@ -38,6 +38,7 @@ class ApprovalTest(unittest.TestCase):
             "G3": "Claude-Fable-5",
             "G4": "Qwen2.5-14B-Instruct",
             "G5": "Line classifier v1",
+            "G6": "Readability v1",
         }
         self.card = {
             "id": "fixture",
@@ -112,7 +113,8 @@ class ApprovalTest(unittest.TestCase):
             receipts = {"G1": run.gate_record(True, [], self.versions["G1"], VERSION)}
             receipts.update({
                 gate: run.read_gate(results / gate / path.name, VERSION,
-                                    kit_digest=run.manifest_digest(self.manifest))
+                                    kit_digest=run.manifest_digest(self.manifest),
+                                    card_digest=run.tracked_digest(raw) if gate == "G6" else None)
                 for gate in run.GATES[1:]
             })
             verdicts[path.stem] = {
@@ -140,7 +142,7 @@ class ApprovalTest(unittest.TestCase):
 
     def test_refuses_stale_packet_and_key(self):
         for field, value in (("packet_revision", "2" * 40), ("packet_index_sha256", "b" * 64),
-                             ("key_sha256", "c" * 64), ("pipeline", "card pipeline v2")):
+                             ("key_sha256", "c" * 64), ("pipeline", "card pipeline v999")):
             with self.subTest(field=field):
                 self._release_files(**{field: value})
                 self._assert_refuses("latest published mutation round")

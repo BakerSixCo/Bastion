@@ -1,0 +1,86 @@
+{
+  "card_sha256": "01a739549191648e2cc44f3220fb530e2996d1a360bde8c12951212470eb7fcb",
+  "gate_version": "short-card clarity 1 sha256:f9248e2c035243ff6525845e85464623bf4eb3beaf380b4e005f2922c85f5bf0",
+  "policy": "short-card clarity 1",
+  "engine": "textstat 0.7.13 Flesch-Kincaid en_US",
+  "references": {
+    "cdc-ccindex": {
+      "title": "CDC Modified Clear Communication Index Score Sheet",
+      "sha256": "b0b7c1c7d7141c79d625be5e7cd938c0d5be342c3f44bbd44fd6d560978c0971"
+    }
+  },
+  "lines": {
+    "T": {
+      "grade": 20.98,
+      "words": 3
+    },
+    "A1": {
+      "grade": 8.39,
+      "words": 23,
+      "over_grade": true,
+      "over_length": false
+    },
+    "W1": {
+      "grade": 5.42,
+      "words": 20,
+      "over_grade": false,
+      "over_length": false
+    }
+  },
+  "rubric": {
+    "CDC": {
+      "passed": 3,
+      "applicable": 4
+    },
+    "PEMAT": {
+      "passed": 4,
+      "applicable": 5
+    }
+  },
+  "checks": {
+    "main_message": {
+      "score": 1,
+      "line": "T",
+      "reason": "The displayed answer has an identifiable main purpose consistent with its title."
+    },
+    "start": {
+      "score": 1,
+      "line": "A1",
+      "reason": "The first answer item gives the main point or a recognizable first response."
+    },
+    "plain_language": {
+      "score": 0,
+      "line": "T",
+      "reason": "The medical label is repeated in A1 without an everyday description of the presentation."
+    },
+    "action_steps": {
+      "score": 1,
+      "line": "A1",
+      "reason": "The action or conditions are addressed to the reader and their purpose is apparent."
+    },
+    "sequence": {
+      "score": 1,
+      "line": "A1",
+      "reason": "The visible ordering provides a usable progression or separates independent facts."
+    },
+    "clear_numbers": {
+      "score": null,
+      "line": "T",
+      "reason": "The visible card has no scored numbers."
+    },
+    "no_calculation": {
+      "score": null,
+      "line": "T",
+      "reason": "The visible card has no scored numbers."
+    }
+  },
+  "pass": false,
+  "reasons": [
+    "Checklist reference is unavailable: ahrq-pemat",
+    "A1 reading grade 8.39 exceeds 8",
+    "T Plain and direct language with unfamiliar terms explained. The medical label is repeated in A1 without an everyday description of the presentation."
+  ],
+  "by": "Lane D G6 clarity review",
+  "card_version": "4d17d77ab28545ee",
+  "state": "flagged"
+}

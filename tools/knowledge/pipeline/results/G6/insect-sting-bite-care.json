@@ -1,0 +1,155 @@
+{
+  "card_sha256": "dda52f263ca0b6e110583b437057ce108f0751c8f8d111103f685ee77d8ee408",
+  "gate_version": "short-card clarity 1 sha256:f9248e2c035243ff6525845e85464623bf4eb3beaf380b4e005f2922c85f5bf0",
+  "policy": "short-card clarity 1",
+  "engine": "textstat 0.7.13 Flesch-Kincaid en_US",
+  "references": {
+    "cdc-ccindex": {
+      "title": "CDC Modified Clear Communication Index Score Sheet",
+      "sha256": "b0b7c1c7d7141c79d625be5e7cd938c0d5be342c3f44bbd44fd6d560978c0971"
+    }
+  },
+  "lines": {
+    "T": {
+      "grade": 0.52,
+      "words": 6
+    },
+    "A1": {
+      "grade": 12.29,
+      "words": 30,
+      "over_grade": true,
+      "over_length": false
+    },
+    "A2": {
+      "grade": 13.16,
+      "words": 47,
+      "over_grade": true,
+      "over_length": true
+    },
+    "A3": {
+      "grade": 10.21,
+      "words": 25,
+      "over_grade": true,
+      "over_length": false
+    },
+    "A4": {
+      "grade": 7.08,
+      "words": 35,
+      "over_grade": false,
+      "over_length": false
+    },
+    "A5": {
+      "grade": 4.83,
+      "words": 10,
+      "over_grade": false,
+      "over_length": false
+    },
+    "A6": {
+      "grade": 9.96,
+      "words": 27,
+      "over_grade": true,
+      "over_length": false
+    },
+    "A7": {
+      "grade": 11.74,
+      "words": 34,
+      "over_grade": true,
+      "over_length": false
+    },
+    "A8": {
+      "grade": 7.77,
+      "words": 12,
+      "over_grade": false,
+      "over_length": false
+    },
+    "A9": {
+      "grade": 7.61,
+      "words": 48,
+      "over_grade": false,
+      "over_length": true
+    },
+    "W1": {
+      "grade": 12.55,
+      "words": 41,
+      "over_grade": true,
+      "over_length": true
+    },
+    "W2": {
+      "grade": 9.09,
+      "words": 17,
+      "over_grade": true,
+      "over_length": false
+    },
+    "W3": {
+      "grade": 10.44,
+      "words": 18,
+      "over_grade": true,
+      "over_length": false
+    }
+  },
+  "rubric": {
+    "CDC": {
+      "passed": 6,
+      "applicable": 6
+    },
+    "PEMAT": {
+      "passed": 7,
+      "applicable": 7
+    }
+  },
+  "checks": {
+    "main_message": {
+      "score": 1,
+      "line": "T",
+      "reason": "The displayed answer has an identifiable main purpose consistent with its title."
+    },
+    "start": {
+      "score": 1,
+      "line": "A1",
+      "reason": "The first answer item gives the main point or a recognizable first response."
+    },
+    "plain_language": {
+      "score": 1,
+      "line": "A1",
+      "reason": "In the checklist review, no additional unfamiliar term needs a separate explanation at this position."
+    },
+    "action_steps": {
+      "score": 1,
+      "line": "A1",
+      "reason": "The action or conditions are addressed to the reader and their purpose is apparent."
+    },
+    "sequence": {
+      "score": 1,
+      "line": "A1",
+      "reason": "The visible ordering provides a usable progression or separates independent facts."
+    },
+    "clear_numbers": {
+      "score": 1,
+      "line": "A1",
+      "reason": "The checklist found no additional unresolved quantity, unit or branch in the visible text."
+    },
+    "no_calculation": {
+      "score": 1,
+      "line": "A1",
+      "reason": "The visible quantities supply the stated decision without a required arithmetic step."
+    }
+  },
+  "pass": false,
+  "reasons": [
+    "Checklist reference is unavailable: ahrq-pemat",
+    "A1 reading grade 12.29 exceeds 8",
+    "A2 reading grade 13.16 exceeds 8",
+    "A2 has 47 words, above the 35-word line limit",
+    "A3 reading grade 10.21 exceeds 8",
+    "A6 reading grade 9.96 exceeds 8",
+    "A7 reading grade 11.74 exceeds 8",
+    "A9 has 48 words, above the 35-word line limit",
+    "W1 reading grade 12.55 exceeds 8",
+    "W1 has 41 words, above the 35-word line limit",
+    "W2 reading grade 9.09 exceeds 8",
+    "W3 reading grade 10.44 exceeds 8"
+  ],
+  "by": "Lane D G6 clarity review",
+  "card_version": "327c413e0d24283e",
+  "state": "flagged"
+}

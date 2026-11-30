@@ -1,0 +1,207 @@
+{
+  "card_sha256": "dbf1717d2999a7c33cacfb22a2e87735ebd2847d7af077654a97ff732b18cf49",
+  "gate_version": "short-card clarity 1 sha256:f9248e2c035243ff6525845e85464623bf4eb3beaf380b4e005f2922c85f5bf0",
+  "policy": "short-card clarity 1",
+  "engine": "textstat 0.7.13 Flesch-Kincaid en_US",
+  "references": {
+    "cdc-ccindex": {
+      "title": "CDC Modified Clear Communication Index Score Sheet",
+      "sha256": "b0b7c1c7d7141c79d625be5e7cd938c0d5be342c3f44bbd44fd6d560978c0971"
+    }
+  },
+  "lines": {
+    "T": {
+      "grade": 7.59,
+      "words": 9
+    },
+    "A1": {
+      "grade": 5.8,
+      "words": 34,
+      "over_grade": false,
+      "over_length": false
+    },
+    "A2": {
+      "grade": 16.62,
+      "words": 38,
+      "over_grade": true,
+      "over_length": true
+    },
+    "A3": {
+      "grade": 3.76,
+      "words": 8,
+      "over_grade": false,
+      "over_length": false
+    },
+    "A4": {
+      "grade": 7.35,
+      "words": 19,
+      "over_grade": false,
+      "over_length": false
+    },
+    "A5": {
+      "grade": 8.96,
+      "words": 20,
+      "over_grade": true,
+      "over_length": false
+    },
+    "A6": {
+      "grade": 9.57,
+      "words": 4,
+      "over_grade": true,
+      "over_length": false
+    },
+    "A7": {
+      "grade": 0.0,
+      "words": 3,
+      "over_grade": false,
+      "over_length": false
+    },
+    "A8": {
+      "grade": 8.4,
+      "words": 1,
+      "over_grade": true,
+      "over_length": false
+    },
+    "A9": {
+      "grade": 6.51,
+      "words": 18,
+      "over_grade": false,
+      "over_length": false
+    },
+    "A10": {
+      "grade": 5.68,
+      "words": 7,
+      "over_grade": false,
+      "over_length": false
+    },
+    "A11": {
+      "grade": 9.05,
+      "words": 7,
+      "over_grade": true,
+      "over_length": false
+    },
+    "A12": {
+      "grade": 2.89,
+      "words": 2,
+      "over_grade": false,
+      "over_length": false
+    },
+    "A13": {
+      "grade": 44.83,
+      "words": 103,
+      "over_grade": true,
+      "over_length": true
+    },
+    "A14": {
+      "grade": 11.62,
+      "words": 25,
+      "over_grade": true,
+      "over_length": false
+    },
+    "A15": {
+      "grade": 13.62,
+      "words": 29,
+      "over_grade": true,
+      "over_length": false
+    },
+    "A16": {
+      "grade": 10.24,
+      "words": 27,
+      "over_grade": true,
+      "over_length": false
+    },
+    "A17": {
+      "grade": 8.27,
+      "words": 23,
+      "over_grade": true,
+      "over_length": false
+    },
+    "A18": {
+      "grade": 5.99,
+      "words": 15,
+      "over_grade": false,
+      "over_length": false
+    },
+    "A19": {
+      "grade": 6.71,
+      "words": 8,
+      "over_grade": false,
+      "over_length": false
+    },
+    "A20": {
+      "grade": 8.61,
+      "words": 19,
+      "over_grade": true,
+      "over_length": false
+    }
+  },
+  "rubric": {
+    "CDC": {
+      "passed": 4,
+      "applicable": 6
+    },
+    "PEMAT": {
+      "passed": 5,
+      "applicable": 7
+    }
+  },
+  "checks": {
+    "main_message": {
+      "score": 1,
+      "line": "T",
+      "reason": "The displayed answer has an identifiable main purpose consistent with its title."
+    },
+    "start": {
+      "score": 1,
+      "line": "A1",
+      "reason": "The first answer item gives the main point or a recognizable first response."
+    },
+    "plain_language": {
+      "score": 1,
+      "line": "A1",
+      "reason": "In the checklist review, no additional unfamiliar term needs a separate explanation at this position."
+    },
+    "action_steps": {
+      "score": 1,
+      "line": "A1",
+      "reason": "The action or conditions are addressed to the reader and their purpose is apparent."
+    },
+    "sequence": {
+      "score": 1,
+      "line": "A1",
+      "reason": "The visible ordering provides a usable progression or separates independent facts."
+    },
+    "clear_numbers": {
+      "score": 0,
+      "line": "A2",
+      "reason": "A professional hot-climate water range sits next to a household preparedness amount and several storage durations."
+    },
+    "no_calculation": {
+      "score": 0,
+      "line": "A1",
+      "reason": "The household amount is per person per day, and readers must combine their household size and chosen number of days."
+    }
+  },
+  "pass": false,
+  "reasons": [
+    "Checklist reference is unavailable: ahrq-pemat",
+    "A2 reading grade 16.62 exceeds 8",
+    "A2 has 38 words, above the 35-word line limit",
+    "A5 reading grade 8.96 exceeds 8",
+    "A6 reading grade 9.57 exceeds 8",
+    "A8 reading grade 8.4 exceeds 8",
+    "A11 reading grade 9.05 exceeds 8",
+    "A13 reading grade 44.83 exceeds 8",
+    "A13 has 103 words, above the 35-word line limit",
+    "A14 reading grade 11.62 exceeds 8",
+    "A15 reading grade 13.62 exceeds 8",
+    "A16 reading grade 10.24 exceeds 8",
+    "A17 reading grade 8.27 exceeds 8",
+    "A20 reading grade 8.61 exceeds 8",
+    "A2 Numbers identify their quantity, units and governing conditions. A professional hot-climate water range sits next to a household preparedness amount and several storage durations.",
+    "A1 The intended reader need not calculate a result. The household amount is per person per day, and readers must combine their household size and chosen number of days."
+  ],
+  "by": "Lane D G6 clarity review",
+  "card_version": "f8070e1536dfc868",
+  "state": "flagged"
+}

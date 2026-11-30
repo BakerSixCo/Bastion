@@ -1,0 +1,143 @@
+{
+  "card_sha256": "5585e625e6cab9b985759db669d8cc70579e998105315cf7cbe46662d1c85f24",
+  "gate_version": "short-card clarity 1 sha256:f9248e2c035243ff6525845e85464623bf4eb3beaf380b4e005f2922c85f5bf0",
+  "policy": "short-card clarity 1",
+  "engine": "textstat 0.7.13 Flesch-Kincaid en_US",
+  "references": {
+    "cdc-ccindex": {
+      "title": "CDC Modified Clear Communication Index Score Sheet",
+      "sha256": "b0b7c1c7d7141c79d625be5e7cd938c0d5be342c3f44bbd44fd6d560978c0971"
+    }
+  },
+  "lines": {
+    "T": {
+      "grade": 12.32,
+      "words": 5
+    },
+    "A1": {
+      "grade": 12.27,
+      "words": 21,
+      "over_grade": true,
+      "over_length": false
+    },
+    "A2": {
+      "grade": 4.2,
+      "words": 14,
+      "over_grade": false,
+      "over_length": false
+    },
+    "A3": {
+      "grade": 9.55,
+      "words": 10,
+      "over_grade": true,
+      "over_length": false
+    },
+    "A4": {
+      "grade": 8.47,
+      "words": 18,
+      "over_grade": true,
+      "over_length": false
+    },
+    "W1": {
+      "grade": 7.99,
+      "words": 28,
+      "over_grade": false,
+      "over_length": false
+    },
+    "W2": {
+      "grade": 14.51,
+      "words": 21,
+      "over_grade": true,
+      "over_length": false
+    },
+    "W3": {
+      "grade": 14.63,
+      "words": 20,
+      "over_grade": true,
+      "over_length": false
+    },
+    "W4": {
+      "grade": 10.14,
+      "words": 20,
+      "over_grade": true,
+      "over_length": false
+    },
+    "W5": {
+      "grade": 13.63,
+      "words": 37,
+      "over_grade": true,
+      "over_length": true
+    },
+    "W6": {
+      "grade": 9.09,
+      "words": 16,
+      "over_grade": true,
+      "over_length": false
+    }
+  },
+  "rubric": {
+    "CDC": {
+      "passed": 2,
+      "applicable": 4
+    },
+    "PEMAT": {
+      "passed": 3,
+      "applicable": 5
+    }
+  },
+  "checks": {
+    "main_message": {
+      "score": 1,
+      "line": "T",
+      "reason": "The displayed answer has an identifiable main purpose consistent with its title."
+    },
+    "start": {
+      "score": 0,
+      "line": "A1",
+      "reason": "The no-packet exception precedes the packaged-packet action that the title and main ask identify."
+    },
+    "plain_language": {
+      "score": 0,
+      "line": "W1",
+      "reason": "IV is used to describe a care boundary without an everyday expansion."
+    },
+    "action_steps": {
+      "score": 1,
+      "line": "A1",
+      "reason": "The action or conditions are addressed to the reader and their purpose is apparent."
+    },
+    "sequence": {
+      "score": 1,
+      "line": "A1",
+      "reason": "The visible ordering provides a usable progression or separates independent facts."
+    },
+    "clear_numbers": {
+      "score": null,
+      "line": "T",
+      "reason": "The visible card has no scored numbers."
+    },
+    "no_calculation": {
+      "score": null,
+      "line": "T",
+      "reason": "The visible card has no scored numbers."
+    }
+  },
+  "pass": false,
+  "reasons": [
+    "Checklist reference is unavailable: ahrq-pemat",
+    "A1 reading grade 12.27 exceeds 8",
+    "A3 reading grade 9.55 exceeds 8",
+    "A4 reading grade 8.47 exceeds 8",
+    "W2 reading grade 14.51 exceeds 8",
+    "W3 reading grade 14.63 exceeds 8",
+    "W4 reading grade 10.14 exceeds 8",
+    "W5 reading grade 13.63 exceeds 8",
+    "W5 has 37 words, above the 35-word line limit",
+    "W6 reading grade 9.09 exceeds 8",
+    "A1 The main message or applicable first action comes first. The no-packet exception precedes the packaged-packet action that the title and main ask identify.",
+    "W1 Plain and direct language with unfamiliar terms explained. IV is used to describe a care boundary without an everyday expansion."
+  ],
+  "by": "Lane D G6 clarity review",
+  "card_version": "33187a4817a1f805",
+  "state": "flagged"
+}

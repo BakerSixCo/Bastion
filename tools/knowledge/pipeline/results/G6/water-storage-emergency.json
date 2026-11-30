@@ -1,0 +1,175 @@
+{
+  "card_sha256": "1271ed969c59699f6ae04e8dc4d88a13a7a17dc6f24866c8018f062f50a2025b",
+  "gate_version": "short-card clarity 1 sha256:f9248e2c035243ff6525845e85464623bf4eb3beaf380b4e005f2922c85f5bf0",
+  "policy": "short-card clarity 1",
+  "engine": "textstat 0.7.13 Flesch-Kincaid en_US",
+  "references": {
+    "cdc-ccindex": {
+      "title": "CDC Modified Clear Communication Index Score Sheet",
+      "sha256": "b0b7c1c7d7141c79d625be5e7cd938c0d5be342c3f44bbd44fd6d560978c0971"
+    }
+  },
+  "lines": {
+    "T": {
+      "grade": 5.82,
+      "words": 13
+    },
+    "A1": {
+      "grade": 5.68,
+      "words": 28,
+      "over_grade": false,
+      "over_length": false
+    },
+    "A2": {
+      "grade": 12.11,
+      "words": 53,
+      "over_grade": true,
+      "over_length": true
+    },
+    "A3": {
+      "grade": 7.19,
+      "words": 10,
+      "over_grade": false,
+      "over_length": false
+    },
+    "A4": {
+      "grade": 10.45,
+      "words": 38,
+      "over_grade": true,
+      "over_length": true
+    },
+    "A5": {
+      "grade": 9.26,
+      "words": 13,
+      "over_grade": true,
+      "over_length": false
+    },
+    "A6": {
+      "grade": 2.48,
+      "words": 6,
+      "over_grade": false,
+      "over_length": false
+    },
+    "A7": {
+      "grade": 7.69,
+      "words": 25,
+      "over_grade": false,
+      "over_length": false
+    },
+    "A8": {
+      "grade": 2.48,
+      "words": 6,
+      "over_grade": false,
+      "over_length": false
+    },
+    "A9": {
+      "grade": 9.21,
+      "words": 19,
+      "over_grade": true,
+      "over_length": false
+    },
+    "A10": {
+      "grade": 8.64,
+      "words": 25,
+      "over_grade": true,
+      "over_length": false
+    },
+    "A11": {
+      "grade": 7.7,
+      "words": 17,
+      "over_grade": false,
+      "over_length": false
+    },
+    "A12": {
+      "grade": 8.73,
+      "words": 40,
+      "over_grade": true,
+      "over_length": true
+    },
+    "A13": {
+      "grade": 4.79,
+      "words": 11,
+      "over_grade": false,
+      "over_length": false
+    },
+    "W1": {
+      "grade": 10.5,
+      "words": 20,
+      "over_grade": true,
+      "over_length": false
+    },
+    "W2": {
+      "grade": 13.56,
+      "words": 19,
+      "over_grade": true,
+      "over_length": false
+    }
+  },
+  "rubric": {
+    "CDC": {
+      "passed": 4,
+      "applicable": 6
+    },
+    "PEMAT": {
+      "passed": 5,
+      "applicable": 7
+    }
+  },
+  "checks": {
+    "main_message": {
+      "score": 1,
+      "line": "T",
+      "reason": "The displayed answer has an identifiable main purpose consistent with its title."
+    },
+    "start": {
+      "score": 1,
+      "line": "A1",
+      "reason": "The first answer item gives the main point or a recognizable first response."
+    },
+    "plain_language": {
+      "score": 1,
+      "line": "A1",
+      "reason": "In the checklist review, no additional unfamiliar term needs a separate explanation at this position."
+    },
+    "action_steps": {
+      "score": 1,
+      "line": "A1",
+      "reason": "The action or conditions are addressed to the reader and their purpose is apparent."
+    },
+    "sequence": {
+      "score": 1,
+      "line": "A1",
+      "reason": "The visible ordering provides a usable progression or separates independent facts."
+    },
+    "clear_numbers": {
+      "score": 0,
+      "line": "A2",
+      "reason": "A military hot-weather range follows the public household baseline, asking one stressed reader to interpret two different consumption contexts."
+    },
+    "no_calculation": {
+      "score": 0,
+      "line": "A1",
+      "reason": "The reader needs household size and chosen duration to convert the per-person daily amount into a usable total."
+    }
+  },
+  "pass": false,
+  "reasons": [
+    "Checklist reference is unavailable: ahrq-pemat",
+    "A2 reading grade 12.11 exceeds 8",
+    "A2 has 53 words, above the 35-word line limit",
+    "A4 reading grade 10.45 exceeds 8",
+    "A4 has 38 words, above the 35-word line limit",
+    "A5 reading grade 9.26 exceeds 8",
+    "A9 reading grade 9.21 exceeds 8",
+    "A10 reading grade 8.64 exceeds 8",
+    "A12 reading grade 8.73 exceeds 8",
+    "A12 has 40 words, above the 35-word line limit",
+    "W1 reading grade 10.5 exceeds 8",
+    "W2 reading grade 13.56 exceeds 8",
+    "A2 Numbers identify their quantity, units and governing conditions. A military hot-weather range follows the public household baseline, asking one stressed reader to interpret two different consumption contexts.",
+    "A1 The intended reader need not calculate a result. The reader needs household size and chosen duration to convert the per-person daily amount into a usable total."
+  ],
+  "by": "Lane D G6 clarity review",
+  "card_version": "c30c197a2335991d",
+  "state": "flagged"
+}

@@ -1,0 +1,179 @@
+{
+  "card_sha256": "98c4147356cedc21e90ccf831debf64c97df4f4c3f1af394444478f98a0d2586",
+  "gate_version": "short-card clarity 1 sha256:f9248e2c035243ff6525845e85464623bf4eb3beaf380b4e005f2922c85f5bf0",
+  "policy": "short-card clarity 1",
+  "engine": "textstat 0.7.13 Flesch-Kincaid en_US",
+  "references": {
+    "cdc-ccindex": {
+      "title": "CDC Modified Clear Communication Index Score Sheet",
+      "sha256": "b0b7c1c7d7141c79d625be5e7cd938c0d5be342c3f44bbd44fd6d560978c0971"
+    }
+  },
+  "lines": {
+    "T": {
+      "grade": 0.0,
+      "words": 7
+    },
+    "A1": {
+      "grade": 10.45,
+      "words": 35,
+      "over_grade": true,
+      "over_length": false
+    },
+    "A2": {
+      "grade": 10.63,
+      "words": 30,
+      "over_grade": true,
+      "over_length": false
+    },
+    "A3": {
+      "grade": 0.87,
+      "words": 21,
+      "over_grade": false,
+      "over_length": false
+    },
+    "A4": {
+      "grade": 11.09,
+      "words": 18,
+      "over_grade": true,
+      "over_length": false
+    },
+    "A5": {
+      "grade": 6.14,
+      "words": 16,
+      "over_grade": false,
+      "over_length": false
+    },
+    "A6": {
+      "grade": 6.42,
+      "words": 6,
+      "over_grade": false,
+      "over_length": false
+    },
+    "A7": {
+      "grade": 4.86,
+      "words": 25,
+      "over_grade": false,
+      "over_length": false
+    },
+    "A8": {
+      "grade": 8.27,
+      "words": 24,
+      "over_grade": true,
+      "over_length": false
+    },
+    "A9": {
+      "grade": 5.86,
+      "words": 11,
+      "over_grade": false,
+      "over_length": false
+    },
+    "A10": {
+      "grade": 11.8,
+      "words": 26,
+      "over_grade": true,
+      "over_length": false
+    },
+    "A11": {
+      "grade": 11.1,
+      "words": 18,
+      "over_grade": true,
+      "over_length": false
+    },
+    "A12": {
+      "grade": 7.16,
+      "words": 27,
+      "over_grade": false,
+      "over_length": false
+    },
+    "W1": {
+      "grade": 8.41,
+      "words": 14,
+      "over_grade": true,
+      "over_length": false
+    },
+    "W2": {
+      "grade": 11.07,
+      "words": 19,
+      "over_grade": true,
+      "over_length": false
+    },
+    "W3": {
+      "grade": 6.47,
+      "words": 17,
+      "over_grade": false,
+      "over_length": false
+    },
+    "W4": {
+      "grade": 13.73,
+      "words": 27,
+      "over_grade": true,
+      "over_length": false
+    }
+  },
+  "rubric": {
+    "CDC": {
+      "passed": 4,
+      "applicable": 6
+    },
+    "PEMAT": {
+      "passed": 5,
+      "applicable": 7
+    }
+  },
+  "checks": {
+    "main_message": {
+      "score": 1,
+      "line": "T",
+      "reason": "The displayed answer has an identifiable main purpose consistent with its title."
+    },
+    "start": {
+      "score": 0,
+      "line": "A1",
+      "reason": "The reader sees three recognition lines before emergency activation and cooling at A4."
+    },
+    "plain_language": {
+      "score": 0,
+      "line": "A2",
+      "reason": "Clinical measurement sites and associated technical terms are combined before the first response."
+    },
+    "action_steps": {
+      "score": 1,
+      "line": "A1",
+      "reason": "The action or conditions are addressed to the reader and their purpose is apparent."
+    },
+    "sequence": {
+      "score": 1,
+      "line": "A1",
+      "reason": "The visible ordering provides a usable progression or separates independent facts."
+    },
+    "clear_numbers": {
+      "score": 1,
+      "line": "A1",
+      "reason": "The checklist found no additional unresolved quantity, unit or branch in the visible text."
+    },
+    "no_calculation": {
+      "score": 1,
+      "line": "A1",
+      "reason": "The visible quantities supply the stated decision without a required arithmetic step."
+    }
+  },
+  "pass": false,
+  "reasons": [
+    "Checklist reference is unavailable: ahrq-pemat",
+    "A1 reading grade 10.45 exceeds 8",
+    "A2 reading grade 10.63 exceeds 8",
+    "A4 reading grade 11.09 exceeds 8",
+    "A8 reading grade 8.27 exceeds 8",
+    "A10 reading grade 11.8 exceeds 8",
+    "A11 reading grade 11.1 exceeds 8",
+    "W1 reading grade 8.41 exceeds 8",
+    "W2 reading grade 11.07 exceeds 8",
+    "W4 reading grade 13.73 exceeds 8",
+    "A1 The main message or applicable first action comes first. The reader sees three recognition lines before emergency activation and cooling at A4.",
+    "A2 Plain and direct language with unfamiliar terms explained. Clinical measurement sites and associated technical terms are combined before the first response."
+  ],
+  "by": "Lane D G6 clarity review",
+  "card_version": "6b506c5cd3907c2e",
+  "state": "flagged"
+}

@@ -80,7 +80,7 @@ class GateTest(unittest.TestCase):
             self.assertEqual(run.main(), 1)
         self.assertIn("fixture - gate results needed G3 (missing, Claude/Fable), "
                       "G4 (stale, Lane B Qwen2.5-14B). Findings G2", output.getvalue())
-        self.assertIn("ready - all five gates passed", output.getvalue())
+        self.assertIn("ready - all six gates passed", output.getvalue())
 
     def test_evidence_requires_full_coverage_and_resolves_nonblocking_source_matches(self):
         card = {"answer": ["One.", "Two."], "warnings": ["Three."], "quotes": [{}]}
@@ -104,7 +104,7 @@ class GateTest(unittest.TestCase):
     def test_only_standalone_versioned_stamp_and_unmodified_ready_card_apply(self):
         self.assertTrue(approve.stamp_present(f"- **{approve.STAMP}**\n"))
         self.assertFalse(approve.stamp_present(f'The owner writes "{approve.STAMP}" after review.'))
-        self.assertFalse(approve.stamp_present(approve.STAMP.replace("v1", "v2")))
+        self.assertFalse(approve.stamp_present(approve.STAMP.replace(run.RELEASE_VERSION, "v999")))
         raw = b'{"id":"fixture","status":"reviewed","answer":["Example"]}'
         verdict = {
             "id": "fixture", "status": "ready", "card_sha256": run.tracked_digest(raw),
@@ -112,7 +112,7 @@ class GateTest(unittest.TestCase):
             "gates": {gate: run.gate_record(True, [], "Fixture v1", VERSION) for gate in run.GATES},
         }
         approved = approve.approved_card(raw, verdict)
-        self.assertEqual(approved["approved_by"], "pipeline v1")
+        self.assertEqual(approved["approved_by"], f"pipeline {run.RELEASE_VERSION}")
         self.assertEqual(approved["answer"], ["Example"])
         self.assertEqual(approved["approval_verdict"], verdict)
         self.assertIsNone(approve.approved_card(raw + b"\n", verdict))
@@ -146,14 +146,17 @@ class IntegrationTest(unittest.TestCase):
             self.assertFalse(first["fixture-mutant"]["gates"]["G1"]["pass"])
             self.assertIn("numbers not in the quotes", first["fixture-mutant"]["gates"]["G1"]["reasons"][0])
             self.assertEqual(first["fixture"]["status"], "needs-fix")
-            self.assertEqual(first["fixture"]["missing_gates"], ["G2", "G3", "G4", "G5"])
+            self.assertEqual(first["fixture"]["missing_gates"], list(run.GATES[1:]))
             self.assertEqual(first["fixture"]["flagged_gates"], [])
             self.assertEqual(first["fixture-mutant"]["flagged_gates"], ["G1"])
 
             version = first["fixture"]["card_version"]
-            reviewers = ("evidence tool v1", "Claude-Fable-5", "Qwen2.5-14B-Instruct", "checker v2")
+            reviewers = ("evidence tool v1", "Claude-Fable-5", "Qwen2.5-14B-Instruct", "checker v2", "readability v1")
             for gate, reviewer in zip(run.GATES[1:], reviewers):
-                run.write_json(results / gate / path.name, run.gate_record(True, [], reviewer, version))
+                result = run.gate_record(True, [], reviewer, version)
+                if gate == "G6":
+                    result["card_sha256"] = run.tracked_digest(raw)
+                run.write_json(results / gate / path.name, result)
             final = run.evaluate(paths, results, docs)
             self.assertEqual(final["fixture"]["status"], "ready")
             self.assertEqual(final["fixture"]["missing_gates"], [])
@@ -188,7 +191,7 @@ class IntegrationTest(unittest.TestCase):
             base = Path(directory)
             card = base / "fixture.json"
             run.write_json(card, {"id": "fixture", "drafted_by": "GPT-6"})
-            reviewers = ("evidence v1", "Claude-Fable-5", "Qwen2.5-14B-Instruct", "checker v2")
+            reviewers = ("evidence v1", "Claude-Fable-5", "Qwen2.5-14B-Instruct", "checker v2", "readability v1")
             for gate, reviewer in zip(run.GATES[1:], reviewers):
                 run.write_json(base / "results" / gate / card.name, run.gate_record(True, [], reviewer, VERSION))
 

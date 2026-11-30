@@ -1,0 +1,192 @@
+{
+  "card_sha256": "d747773d91aa5d1d30b13c00a05f25e0bef935e85c93f813c649aa56d692d7dd",
+  "gate_version": "short-card clarity 1 sha256:f9248e2c035243ff6525845e85464623bf4eb3beaf380b4e005f2922c85f5bf0",
+  "policy": "short-card clarity 1",
+  "engine": "textstat 0.7.13 Flesch-Kincaid en_US",
+  "references": {
+    "cdc-ccindex": {
+      "title": "CDC Modified Clear Communication Index Score Sheet",
+      "sha256": "b0b7c1c7d7141c79d625be5e7cd938c0d5be342c3f44bbd44fd6d560978c0971"
+    }
+  },
+  "lines": {
+    "T": {
+      "grade": 2.31,
+      "words": 7
+    },
+    "A1": {
+      "grade": 7.29,
+      "words": 42,
+      "over_grade": false,
+      "over_length": true
+    },
+    "A2": {
+      "grade": 2.79,
+      "words": 27,
+      "over_grade": false,
+      "over_length": false
+    },
+    "A3": {
+      "grade": 3.76,
+      "words": 8,
+      "over_grade": false,
+      "over_length": false
+    },
+    "A4": {
+      "grade": 15.02,
+      "words": 34,
+      "over_grade": true,
+      "over_length": false
+    },
+    "A5": {
+      "grade": 7.89,
+      "words": 43,
+      "over_grade": false,
+      "over_length": true
+    },
+    "A6": {
+      "grade": 22.35,
+      "words": 51,
+      "over_grade": true,
+      "over_length": true
+    },
+    "A7": {
+      "grade": 8.33,
+      "words": 18,
+      "over_grade": true,
+      "over_length": false
+    },
+    "A8": {
+      "grade": 4.82,
+      "words": 36,
+      "over_grade": false,
+      "over_length": true
+    },
+    "A9": {
+      "grade": 4.36,
+      "words": 40,
+      "over_grade": false,
+      "over_length": true
+    },
+    "A10": {
+      "grade": 8.6,
+      "words": 47,
+      "over_grade": true,
+      "over_length": true
+    },
+    "A11": {
+      "grade": 7.29,
+      "words": 33,
+      "over_grade": false,
+      "over_length": false
+    },
+    "A12": {
+      "grade": 5.46,
+      "words": 28,
+      "over_grade": false,
+      "over_length": false
+    },
+    "A13": {
+      "grade": 9.14,
+      "words": 30,
+      "over_grade": true,
+      "over_length": false
+    },
+    "W1": {
+      "grade": 12.29,
+      "words": 15,
+      "over_grade": true,
+      "over_length": false
+    },
+    "W2": {
+      "grade": 10.11,
+      "words": 36,
+      "over_grade": true,
+      "over_length": true
+    },
+    "W3": {
+      "grade": 16.77,
+      "words": 67,
+      "over_grade": true,
+      "over_length": true
+    },
+    "W4": {
+      "grade": 5.82,
+      "words": 13,
+      "over_grade": false,
+      "over_length": false
+    }
+  },
+  "rubric": {
+    "CDC": {
+      "passed": 4,
+      "applicable": 6
+    },
+    "PEMAT": {
+      "passed": 5,
+      "applicable": 7
+    }
+  },
+  "checks": {
+    "main_message": {
+      "score": 0,
+      "line": "A1",
+      "reason": "The general foot-crossing purpose begins with a flooded-roadway example and later changes to body of water selection."
+    },
+    "start": {
+      "score": 0,
+      "line": "A1",
+      "reason": "The first item leads with risk description and a roadway case. Its heading asks about travel on foot."
+    },
+    "plain_language": {
+      "score": 1,
+      "line": "A1",
+      "reason": "In the checklist review, no additional unfamiliar term needs a separate explanation at this position."
+    },
+    "action_steps": {
+      "score": 1,
+      "line": "A1",
+      "reason": "The action or conditions are addressed to the reader and their purpose is apparent."
+    },
+    "sequence": {
+      "score": 1,
+      "line": "A1",
+      "reason": "The visible ordering provides a usable progression or separates independent facts."
+    },
+    "clear_numbers": {
+      "score": 1,
+      "line": "A1",
+      "reason": "The checklist found no additional unresolved quantity, unit or branch in the visible text."
+    },
+    "no_calculation": {
+      "score": 1,
+      "line": "A1",
+      "reason": "The visible quantities supply the stated decision without a required arithmetic step."
+    }
+  },
+  "pass": false,
+  "reasons": [
+    "Checklist reference is unavailable: ahrq-pemat",
+    "A1 has 42 words, above the 35-word line limit",
+    "A4 reading grade 15.02 exceeds 8",
+    "A5 has 43 words, above the 35-word line limit",
+    "A6 reading grade 22.35 exceeds 8",
+    "A6 has 51 words, above the 35-word line limit",
+    "A7 reading grade 8.33 exceeds 8",
+    "A8 has 36 words, above the 35-word line limit",
+    "A9 has 40 words, above the 35-word line limit",
+    "A10 reading grade 8.6 exceeds 8",
+    "A10 has 47 words, above the 35-word line limit",
+    "A13 reading grade 9.14 exceeds 8",
+    "W1 reading grade 12.29 exceeds 8",
+    "W2 reading grade 10.11 exceeds 8",
+    "W2 has 36 words, above the 35-word line limit",
+    "W3 reading grade 16.77 exceeds 8",
+    "W3 has 67 words, above the 35-word line limit",
+    "A1 One stated purpose and one central message. The general foot-crossing purpose begins with a flooded-roadway example and later changes to body of water selection.",
+    "A1 The main message or applicable first action comes first. The first item leads with risk description and a roadway case. Its heading asks about travel on foot."
+  ],
+  "by": "Lane D G6 clarity review",
+  "card_version": "2214e18c1e9fa0bd",
+  "state": "flagged"
+}

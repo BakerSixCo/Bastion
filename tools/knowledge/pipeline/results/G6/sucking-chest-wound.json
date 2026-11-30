@@ -1,0 +1,174 @@
+{
+  "card_sha256": "312d9694313079e4bed9c9dc7664914a09816a19e27f094dd3a8d33cc6fa295c",
+  "gate_version": "short-card clarity 1 sha256:f9248e2c035243ff6525845e85464623bf4eb3beaf380b4e005f2922c85f5bf0",
+  "policy": "short-card clarity 1",
+  "engine": "textstat 0.7.13 Flesch-Kincaid en_US",
+  "references": {
+    "cdc-ccindex": {
+      "title": "CDC Modified Clear Communication Index Score Sheet",
+      "sha256": "b0b7c1c7d7141c79d625be5e7cd938c0d5be342c3f44bbd44fd6d560978c0971"
+    }
+  },
+  "lines": {
+    "T": {
+      "grade": 3.67,
+      "words": 4
+    },
+    "A1": {
+      "grade": 12.19,
+      "words": 28,
+      "over_grade": true,
+      "over_length": false
+    },
+    "A2": {
+      "grade": 6.72,
+      "words": 23,
+      "over_grade": false,
+      "over_length": false
+    },
+    "A3": {
+      "grade": 5.82,
+      "words": 13,
+      "over_grade": false,
+      "over_length": false
+    },
+    "A4": {
+      "grade": 9.93,
+      "words": 15,
+      "over_grade": true,
+      "over_length": false
+    },
+    "A5": {
+      "grade": 9.66,
+      "words": 52,
+      "over_grade": true,
+      "over_length": true
+    },
+    "A6": {
+      "grade": 7.97,
+      "words": 19,
+      "over_grade": false,
+      "over_length": false
+    },
+    "A7": {
+      "grade": 8.19,
+      "words": 51,
+      "over_grade": true,
+      "over_length": true
+    },
+    "A8": {
+      "grade": 3.36,
+      "words": 14,
+      "over_grade": false,
+      "over_length": false
+    },
+    "A9": {
+      "grade": 11.69,
+      "words": 19,
+      "over_grade": true,
+      "over_length": false
+    },
+    "A10": {
+      "grade": 10.35,
+      "words": 6,
+      "over_grade": true,
+      "over_length": false
+    },
+    "A11": {
+      "grade": 6.26,
+      "words": 45,
+      "over_grade": false,
+      "over_length": true
+    },
+    "W1": {
+      "grade": 3.84,
+      "words": 12,
+      "over_grade": false,
+      "over_length": false
+    },
+    "W2": {
+      "grade": 4.79,
+      "words": 11,
+      "over_grade": false,
+      "over_length": false
+    },
+    "W3": {
+      "grade": 6.34,
+      "words": 29,
+      "over_grade": false,
+      "over_length": false
+    },
+    "W4": {
+      "grade": 9.93,
+      "words": 15,
+      "over_grade": true,
+      "over_length": false
+    }
+  },
+  "rubric": {
+    "CDC": {
+      "passed": 4,
+      "applicable": 6
+    },
+    "PEMAT": {
+      "passed": 5,
+      "applicable": 7
+    }
+  },
+  "checks": {
+    "main_message": {
+      "score": 1,
+      "line": "T",
+      "reason": "The displayed answer has an identifiable main purpose consistent with its title."
+    },
+    "start": {
+      "score": 0,
+      "line": "A1",
+      "reason": "The symptom list appears before the immediate response in a procedural card."
+    },
+    "plain_language": {
+      "score": 1,
+      "line": "A1",
+      "reason": "In the checklist review, no additional unfamiliar term needs a separate explanation at this position."
+    },
+    "action_steps": {
+      "score": 0,
+      "line": "A7",
+      "reason": "Alternative equipment and several ordered physical actions are combined into one long line."
+    },
+    "sequence": {
+      "score": 1,
+      "line": "A1",
+      "reason": "The visible ordering provides a usable progression or separates independent facts."
+    },
+    "clear_numbers": {
+      "score": 1,
+      "line": "A1",
+      "reason": "The checklist found no additional unresolved quantity, unit or branch in the visible text."
+    },
+    "no_calculation": {
+      "score": 1,
+      "line": "A1",
+      "reason": "The visible quantities supply the stated decision without a required arithmetic step."
+    }
+  },
+  "pass": false,
+  "reasons": [
+    "Checklist reference is unavailable: ahrq-pemat",
+    "A1 reading grade 12.19 exceeds 8",
+    "A4 reading grade 9.93 exceeds 8",
+    "A5 reading grade 9.66 exceeds 8",
+    "A5 has 52 words, above the 35-word line limit",
+    "A7 reading grade 8.19 exceeds 8",
+    "A7 has 51 words, above the 35-word line limit",
+    "A9 reading grade 11.69 exceeds 8",
+    "A10 reading grade 10.35 exceeds 8",
+    "A11 has 45 words, above the 35-word line limit",
+    "W4 reading grade 9.93 exceeds 8",
+    "A1 The main message or applicable first action comes first. The symptom list appears before the immediate response in a procedural card.",
+    "A7 Applicable actions are addressed to the reader in usable steps. Alternative equipment and several ordered physical actions are combined into one long line."
+  ],
+  "by": "Lane D G6 clarity review",
+  "card_version": "a8eda887de5547ea",
+  "state": "flagged"
+}

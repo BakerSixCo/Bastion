@@ -1,0 +1,237 @@
+{
+  "card_sha256": "1a0b4702a4d8fb3f7d48be02d88bff51b43269ec419303350557ea2203fa13a9",
+  "gate_version": "short-card clarity 1 sha256:f9248e2c035243ff6525845e85464623bf4eb3beaf380b4e005f2922c85f5bf0",
+  "policy": "short-card clarity 1",
+  "engine": "textstat 0.7.13 Flesch-Kincaid en_US",
+  "references": {
+    "cdc-ccindex": {
+      "title": "CDC Modified Clear Communication Index Score Sheet",
+      "sha256": "b0b7c1c7d7141c79d625be5e7cd938c0d5be342c3f44bbd44fd6d560978c0971"
+    }
+  },
+  "lines": {
+    "T": {
+      "grade": 12.32,
+      "words": 6
+    },
+    "A1": {
+      "grade": 9.93,
+      "words": 23,
+      "over_grade": true,
+      "over_length": false
+    },
+    "A2": {
+      "grade": 7.13,
+      "words": 46,
+      "over_grade": false,
+      "over_length": true
+    },
+    "A3": {
+      "grade": 6.34,
+      "words": 29,
+      "over_grade": false,
+      "over_length": false
+    },
+    "A4": {
+      "grade": 1.87,
+      "words": 24,
+      "over_grade": false,
+      "over_length": false
+    },
+    "A5": {
+      "grade": 4.39,
+      "words": 25,
+      "over_grade": false,
+      "over_length": false
+    },
+    "A6": {
+      "grade": 3.06,
+      "words": 19,
+      "over_grade": false,
+      "over_length": false
+    },
+    "A7": {
+      "grade": 6.01,
+      "words": 49,
+      "over_grade": false,
+      "over_length": true
+    },
+    "A8": {
+      "grade": 7.98,
+      "words": 35,
+      "over_grade": false,
+      "over_length": false
+    },
+    "A9": {
+      "grade": 7.15,
+      "words": 29,
+      "over_grade": false,
+      "over_length": false
+    },
+    "W1": {
+      "grade": 9.55,
+      "words": 51,
+      "over_grade": true,
+      "over_length": true
+    },
+    "W2": {
+      "grade": 10.25,
+      "words": 31,
+      "over_grade": true,
+      "over_length": false
+    },
+    "W3": {
+      "grade": 12.18,
+      "words": 99,
+      "over_grade": true,
+      "over_length": true
+    },
+    "W4": {
+      "grade": 17.78,
+      "words": 86,
+      "over_grade": true,
+      "over_length": true
+    },
+    "W5": {
+      "grade": 12.4,
+      "words": 58,
+      "over_grade": true,
+      "over_length": true
+    },
+    "W6": {
+      "grade": 12.0,
+      "words": 93,
+      "over_grade": true,
+      "over_length": true
+    },
+    "W7": {
+      "grade": 17.67,
+      "words": 27,
+      "over_grade": true,
+      "over_length": false
+    },
+    "W8": {
+      "grade": 14.46,
+      "words": 25,
+      "over_grade": true,
+      "over_length": false
+    },
+    "W9": {
+      "grade": 16.11,
+      "words": 50,
+      "over_grade": true,
+      "over_length": true
+    },
+    "W10": {
+      "grade": 19.25,
+      "words": 37,
+      "over_grade": true,
+      "over_length": true
+    },
+    "W11": {
+      "grade": 7.58,
+      "words": 46,
+      "over_grade": false,
+      "over_length": true
+    },
+    "W12": {
+      "grade": 13.87,
+      "words": 28,
+      "over_grade": true,
+      "over_length": false
+    },
+    "W13": {
+      "grade": 8.38,
+      "words": 29,
+      "over_grade": true,
+      "over_length": false
+    },
+    "W14": {
+      "grade": 8.76,
+      "words": 24,
+      "over_grade": true,
+      "over_length": false
+    }
+  },
+  "rubric": {
+    "CDC": {
+      "passed": 4,
+      "applicable": 6
+    },
+    "PEMAT": {
+      "passed": 4,
+      "applicable": 7
+    }
+  },
+  "checks": {
+    "main_message": {
+      "score": 0,
+      "line": "T",
+      "reason": "The title labels archival material, while its answer fields present an operational sequence."
+    },
+    "start": {
+      "score": 0,
+      "line": "A1",
+      "reason": "The opening body reads as an instruction instead of making the archival purpose clear."
+    },
+    "plain_language": {
+      "score": 1,
+      "line": "A1",
+      "reason": "In the checklist review, no additional unfamiliar term needs a separate explanation at this position."
+    },
+    "action_steps": {
+      "score": 1,
+      "line": "A1",
+      "reason": "The action or conditions are addressed to the reader and their purpose is apparent."
+    },
+    "sequence": {
+      "score": 0,
+      "line": "A8",
+      "reason": "Several dependent waiting intervals and condition changes are grouped in one answer line."
+    },
+    "clear_numbers": {
+      "score": 1,
+      "line": "A1",
+      "reason": "The checklist found no additional unresolved quantity, unit or branch in the visible text."
+    },
+    "no_calculation": {
+      "score": 1,
+      "line": "A1",
+      "reason": "The visible quantities supply the stated decision without a required arithmetic step."
+    }
+  },
+  "pass": false,
+  "reasons": [
+    "Checklist reference is unavailable: ahrq-pemat",
+    "A1 reading grade 9.93 exceeds 8",
+    "A2 has 46 words, above the 35-word line limit",
+    "A7 has 49 words, above the 35-word line limit",
+    "W1 reading grade 9.55 exceeds 8",
+    "W1 has 51 words, above the 35-word line limit",
+    "W2 reading grade 10.25 exceeds 8",
+    "W3 reading grade 12.18 exceeds 8",
+    "W3 has 99 words, above the 35-word line limit",
+    "W4 reading grade 17.78 exceeds 8",
+    "W4 has 86 words, above the 35-word line limit",
+    "W5 reading grade 12.4 exceeds 8",
+    "W5 has 58 words, above the 35-word line limit",
+    "W6 reading grade 12 exceeds 8",
+    "W6 has 93 words, above the 35-word line limit",
+    "W7 reading grade 17.67 exceeds 8",
+    "W8 reading grade 14.46 exceeds 8",
+    "W9 reading grade 16.11 exceeds 8",
+    "W9 has 50 words, above the 35-word line limit",
+    "W10 reading grade 19.25 exceeds 8",
+    "W10 has 37 words, above the 35-word line limit",
+    "W11 has 46 words, above the 35-word line limit",
+    "W12 reading grade 13.87 exceeds 8",
+    "W13 reading grade 8.38 exceeds 8",
+    "W14 reading grade 8.76 exceeds 8",
+    "T One stated purpose and one central message. The title labels archival material, while its answer fields present an operational sequence.",
+    "A1 The main message or applicable first action comes first. The opening body reads as an instruction instead of making the archival purpose clear.",
+    "A8 Information and applicable steps follow a logical, manageable order. Several dependent waiting intervals and condition changes are grouped in one answer line."
+  ],
+  "by": "Lane D G6 clarity review",
+  "card_version": "1afb9a1981bd4b39",
+  "state": "flagged"
+}

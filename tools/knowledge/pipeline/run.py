@@ -1,4 +1,4 @@
-"""Run the five card gates and write evidence without changing cards."""
+"""Run the card gates and write evidence without changing cards."""
 
 from __future__ import annotations
 
@@ -20,9 +20,9 @@ CARDS = KNOWLEDGE / "cards"
 RESULTS = PIPELINE / "results"
 BUILD = KNOWLEDGE / "build.pl"
 SYNC = KNOWLEDGE / "review/sync.pl"
-RELEASE_VERSION = "v1"
+RELEASE_VERSION = "v2"
 PIPELINE_NAME = f"card pipeline {RELEASE_VERSION}"
-GATES = ("G1", "G2", "G3", "G4", "G5")
+GATES = ("G1", "G2", "G3", "G4", "G5", "G6")
 COMPLETE_GATE_STATES = {"passed", "flagged"}
 HOSTILE_REVIEWERS = {"G3": ("claude", "Claude/Fable"), "G4": ("qwen", "Lane B Qwen2.5-14B")}
 QWEN_14B = re.compile(r"(?<![a-z0-9])qwen[ _-]*2\.5[ _-]*14[ _-]*b(?![a-z0-9])", re.I)
@@ -233,7 +233,7 @@ def run_build(perl, pdftotext, build, kit_docs, scratch, card_id, raw, card, ver
     return gate_record(True, [], by, version)
 
 
-def read_gate(path, version, *, kit_digest=None):
+def read_gate(path, version, *, kit_digest=None, card_digest=None):
     try:
         result = json_object(path.read_bytes())
     except FileNotFoundError:
@@ -249,6 +249,8 @@ def read_gate(path, version, *, kit_digest=None):
         return failed("Gate result has invalid pass, reasons or reviewer metadata", version, state="invalid")
     if result.get("card_version") != version or version is None:
         return failed("Gate result applies to a different card fingerprint", version, by, state="stale")
+    if card_digest is not None and result.get("card_sha256") != card_digest:
+        return failed("Gate result applies to different card bytes", version, by, state="stale")
     evidence_digest = result.get("kit_manifest_sha256")
     if "kit_manifest_sha256" in result and (kit_digest is None or evidence_digest != kit_digest):
         return failed("Gate evidence applies to a different or unavailable kit manifest",
@@ -345,7 +347,10 @@ def evaluate(paths, results, kit_docs, *, build=BUILD):
                 gates = {"G1": run_build(perl, pdftotext, build, kit_docs, scratch, card_id,
                                          raw, card, version)}
                 gates.update({
-                    gate: read_gate(gate_dirs[gate] / f"{card_id}.json", version, kit_digest=kit_digest)
+                    gate: read_gate(
+                        gate_dirs[gate] / f"{card_id}.json", version, kit_digest=kit_digest,
+                        card_digest=tracked_digest(raw) if gate == "G6" else None,
+                    )
                     for gate in GATES[1:]
                 })
                 check_reviewers(gates, card, version)
@@ -399,7 +404,7 @@ def main():
             parts.append("gate results needed " + ", ".join(missing))
         if verdict["flagged_gates"]:
             parts.append("Findings " + ", ".join(verdict["flagged_gates"]))
-        print(f"{card_id} - " + ". ".join(parts or ["all five gates passed"]))
+        print(f"{card_id} - " + ". ".join(parts or ["all six gates passed"]))
     return 0 if ready == len(verdicts) else 1
 
 

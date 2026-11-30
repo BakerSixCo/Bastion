@@ -1,0 +1,136 @@
+{
+  "card_sha256": "3de38dc31f3c6e2005ccc9c1c8cd6550ea76f6229d468953d619d6880141a20f",
+  "gate_version": "short-card clarity 1 sha256:f9248e2c035243ff6525845e85464623bf4eb3beaf380b4e005f2922c85f5bf0",
+  "policy": "short-card clarity 1",
+  "engine": "textstat 0.7.13 Flesch-Kincaid en_US",
+  "references": {
+    "cdc-ccindex": {
+      "title": "CDC Modified Clear Communication Index Score Sheet",
+      "sha256": "b0b7c1c7d7141c79d625be5e7cd938c0d5be342c3f44bbd44fd6d560978c0971"
+    }
+  },
+  "lines": {
+    "T": {
+      "grade": 1.57,
+      "words": 11
+    },
+    "A1": {
+      "grade": 5.21,
+      "words": 39,
+      "over_grade": false,
+      "over_length": true
+    },
+    "A2": {
+      "grade": 8.62,
+      "words": 48,
+      "over_grade": true,
+      "over_length": true
+    },
+    "A3": {
+      "grade": 10.36,
+      "words": 41,
+      "over_grade": true,
+      "over_length": true
+    },
+    "A4": {
+      "grade": 7.47,
+      "words": 22,
+      "over_grade": false,
+      "over_length": false
+    },
+    "A5": {
+      "grade": 4.82,
+      "words": 12,
+      "over_grade": false,
+      "over_length": false
+    },
+    "A6": {
+      "grade": 5.04,
+      "words": 14,
+      "over_grade": false,
+      "over_length": false
+    },
+    "A7": {
+      "grade": 6.28,
+      "words": 9,
+      "over_grade": false,
+      "over_length": false
+    },
+    "W1": {
+      "grade": 17.28,
+      "words": 70,
+      "over_grade": true,
+      "over_length": true
+    },
+    "W2": {
+      "grade": 9.93,
+      "words": 30,
+      "over_grade": true,
+      "over_length": false
+    }
+  },
+  "rubric": {
+    "CDC": {
+      "passed": 4,
+      "applicable": 6
+    },
+    "PEMAT": {
+      "passed": 5,
+      "applicable": 7
+    }
+  },
+  "checks": {
+    "main_message": {
+      "score": 1,
+      "line": "T",
+      "reason": "The displayed answer has an identifiable main purpose consistent with its title."
+    },
+    "start": {
+      "score": 1,
+      "line": "A1",
+      "reason": "The first answer item gives the main point or a recognizable first response."
+    },
+    "plain_language": {
+      "score": 1,
+      "line": "A1",
+      "reason": "In the checklist review, no additional unfamiliar term needs a separate explanation at this position."
+    },
+    "action_steps": {
+      "score": 0,
+      "line": "A3",
+      "reason": "Multiple distances and sources for the same step are mixed into one decision item."
+    },
+    "sequence": {
+      "score": 1,
+      "line": "A1",
+      "reason": "The visible ordering provides a usable progression or separates independent facts."
+    },
+    "clear_numbers": {
+      "score": 0,
+      "line": "A2",
+      "reason": "Two military distances and watershed direction conditions appear together for one siting decision."
+    },
+    "no_calculation": {
+      "score": 1,
+      "line": "A1",
+      "reason": "The visible quantities supply the stated decision without a required arithmetic step."
+    }
+  },
+  "pass": false,
+  "reasons": [
+    "Checklist reference is unavailable: ahrq-pemat",
+    "A1 has 39 words, above the 35-word line limit",
+    "A2 reading grade 8.62 exceeds 8",
+    "A2 has 48 words, above the 35-word line limit",
+    "A3 reading grade 10.36 exceeds 8",
+    "A3 has 41 words, above the 35-word line limit",
+    "W1 reading grade 17.28 exceeds 8",
+    "W1 has 70 words, above the 35-word line limit",
+    "W2 reading grade 9.93 exceeds 8",
+    "A3 Applicable actions are addressed to the reader in usable steps. Multiple distances and sources for the same step are mixed into one decision item.",
+    "A2 Numbers identify their quantity, units and governing conditions. Two military distances and watershed direction conditions appear together for one siting decision."
+  ],
+  "by": "Lane D G6 clarity review",
+  "card_version": "adc79d7fe8f7f5e1",
+  "state": "flagged"
+}

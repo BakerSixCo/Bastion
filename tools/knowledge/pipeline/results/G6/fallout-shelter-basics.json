@@ -1,0 +1,203 @@
+{
+  "card_sha256": "61a6022f010a86e7776ae0edc77b5cf9cd2497fb44594596821dd2649844888f",
+  "gate_version": "short-card clarity 1 sha256:f9248e2c035243ff6525845e85464623bf4eb3beaf380b4e005f2922c85f5bf0",
+  "policy": "short-card clarity 1",
+  "engine": "textstat 0.7.13 Flesch-Kincaid en_US",
+  "references": {
+    "cdc-ccindex": {
+      "title": "CDC Modified Clear Communication Index Score Sheet",
+      "sha256": "b0b7c1c7d7141c79d625be5e7cd938c0d5be342c3f44bbd44fd6d560978c0971"
+    }
+  },
+  "lines": {
+    "T": {
+      "grade": 9.45,
+      "words": 13
+    },
+    "A1": {
+      "grade": 14.93,
+      "words": 23,
+      "over_grade": true,
+      "over_length": false
+    },
+    "A2": {
+      "grade": 5.81,
+      "words": 12,
+      "over_grade": false,
+      "over_length": false
+    },
+    "A3": {
+      "grade": 11.0,
+      "words": 24,
+      "over_grade": true,
+      "over_length": false
+    },
+    "A4": {
+      "grade": 11.98,
+      "words": 23,
+      "over_grade": true,
+      "over_length": false
+    },
+    "A5": {
+      "grade": 12.19,
+      "words": 46,
+      "over_grade": true,
+      "over_length": true
+    },
+    "A6": {
+      "grade": 11.07,
+      "words": 38,
+      "over_grade": true,
+      "over_length": true
+    },
+    "A7": {
+      "grade": 15.98,
+      "words": 28,
+      "over_grade": true,
+      "over_length": false
+    },
+    "A8": {
+      "grade": 8.73,
+      "words": 31,
+      "over_grade": true,
+      "over_length": false
+    },
+    "A9": {
+      "grade": 13.37,
+      "words": 22,
+      "over_grade": true,
+      "over_length": false
+    },
+    "A10": {
+      "grade": 7.84,
+      "words": 40,
+      "over_grade": false,
+      "over_length": true
+    },
+    "A11": {
+      "grade": 5.81,
+      "words": 12,
+      "over_grade": false,
+      "over_length": false
+    },
+    "A12": {
+      "grade": 3.84,
+      "words": 12,
+      "over_grade": false,
+      "over_length": false
+    },
+    "A13": {
+      "grade": 12.3,
+      "words": 40,
+      "over_grade": true,
+      "over_length": true
+    },
+    "A14": {
+      "grade": 24.95,
+      "words": 54,
+      "over_grade": true,
+      "over_length": true
+    },
+    "A15": {
+      "grade": 18.48,
+      "words": 75,
+      "over_grade": true,
+      "over_length": true
+    },
+    "A16": {
+      "grade": 16.56,
+      "words": 30,
+      "over_grade": true,
+      "over_length": false
+    },
+    "W1": {
+      "grade": 9.93,
+      "words": 30,
+      "over_grade": true,
+      "over_length": false
+    },
+    "W2": {
+      "grade": 14.93,
+      "words": 23,
+      "over_grade": true,
+      "over_length": false
+    }
+  },
+  "rubric": {
+    "CDC": {
+      "passed": 4,
+      "applicable": 6
+    },
+    "PEMAT": {
+      "passed": 4,
+      "applicable": 7
+    }
+  },
+  "checks": {
+    "main_message": {
+      "score": 1,
+      "line": "T",
+      "reason": "The displayed answer has an identifiable main purpose consistent with its title."
+    },
+    "start": {
+      "score": 1,
+      "line": "A1",
+      "reason": "The first answer item gives the main point or a recognizable first response."
+    },
+    "plain_language": {
+      "score": 1,
+      "line": "A1",
+      "reason": "In the checklist review, no additional unfamiliar term needs a separate explanation at this position."
+    },
+    "action_steps": {
+      "score": 1,
+      "line": "A1",
+      "reason": "The action or conditions are addressed to the reader and their purpose is apparent."
+    },
+    "sequence": {
+      "score": 0,
+      "line": "A14",
+      "reason": "Several response windows and conditions are combined after the initial shelter choice."
+    },
+    "clear_numbers": {
+      "score": 0,
+      "line": "A13",
+      "reason": "Several agency-specific elapsed-time windows are presented close together without a single prioritized decision for the initial reader."
+    },
+    "no_calculation": {
+      "score": 0,
+      "line": "A10",
+      "reason": "The shielding examples rely on ratios or percentage comparisons for choosing a protective barrier."
+    }
+  },
+  "pass": false,
+  "reasons": [
+    "Checklist reference is unavailable: ahrq-pemat",
+    "A1 reading grade 14.93 exceeds 8",
+    "A3 reading grade 11 exceeds 8",
+    "A4 reading grade 11.98 exceeds 8",
+    "A5 reading grade 12.19 exceeds 8",
+    "A5 has 46 words, above the 35-word line limit",
+    "A6 reading grade 11.07 exceeds 8",
+    "A6 has 38 words, above the 35-word line limit",
+    "A7 reading grade 15.98 exceeds 8",
+    "A8 reading grade 8.73 exceeds 8",
+    "A9 reading grade 13.37 exceeds 8",
+    "A10 has 40 words, above the 35-word line limit",
+    "A13 reading grade 12.3 exceeds 8",
+    "A13 has 40 words, above the 35-word line limit",
+    "A14 reading grade 24.95 exceeds 8",
+    "A14 has 54 words, above the 35-word line limit",
+    "A15 reading grade 18.48 exceeds 8",
+    "A15 has 75 words, above the 35-word line limit",
+    "A16 reading grade 16.56 exceeds 8",
+    "W1 reading grade 9.93 exceeds 8",
+    "W2 reading grade 14.93 exceeds 8",
+    "A14 Information and applicable steps follow a logical, manageable order. Several response windows and conditions are combined after the initial shelter choice.",
+    "A13 Numbers identify their quantity, units and governing conditions. Several agency-specific elapsed-time windows are presented close together without a single prioritized decision for the initial reader.",
+    "A10 The intended reader need not calculate a result. The shielding examples rely on ratios or percentage comparisons for choosing a protective barrier."
+  ],
+  "by": "Lane D G6 clarity review",
+  "card_version": "3f86bcca4d986cae",
+  "state": "flagged"
+}
