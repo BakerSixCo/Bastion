@@ -79,10 +79,10 @@ The factory queue briefly emptied, so I resumed the frozen round-two pilot from 
 | --- | ---: | ---: | --- | ---: |
 | Qwen2.5-14B Q4_K_M | 2/3 | 0/1 | 0/1 | 0 |
 | Gemma 4 E4B Q4_0 | 2/3 | 0/1 | 1/1 | 0 |
-| Gemma 4 E2B Q4_0 | 1/2 | 0/1 | Control trial pending | 0 |
-| Qwen3.5-4B Q4_K_M | Pending | No frozen trial | No frozen trial | 0 observed |
+| Gemma 4 E2B Q4_0 | 2/3 | 0/1 | 1/1 | 0 |
+| Qwen3.5-4B Q4_K_M | 0/1 | No valid mutant review | Control trial pending | 0 observed |
 
-Gemma E2B produced one structurally valid mutant checklist containing only quote or line IDs as alleged findings. It missed the changed W5 quantity. Its second mutant trial returned incomplete output. A new factory batch became ready before the remaining trials. The saved results cover eight constrained attempts. The full model comparison and fresh-round reviewer qualification remain open.
+Gemma E2B produced one structurally valid mutant checklist containing only quote or line IDs as alleged findings. It missed the changed W5 quantity. Its second mutant trial returned incomplete output. Its unchanged-control checklist returned 43 bare quote or line identifiers as alleged findings, giving one false flag. Qwen3.5's first frozen trial failed JSON parsing after 96 seconds. The next factory batch became ready before its remaining trials. The saved results cover ten constrained attempts. The full model comparison and fresh-round reviewer qualification remain open.
 
 ## Verification
 
