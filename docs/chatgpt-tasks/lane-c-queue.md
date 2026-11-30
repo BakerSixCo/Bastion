@@ -374,3 +374,17 @@ Bluetooth LE (needs its own owner decision; must never take over the Meshtastic 
 licence-free within power limits; GMRS and ham transmit need licences; receive-only needs none. End with two or three
 pod configurations, what each adds to BASTION, and their cost. The case design reuses `hardware/printed-parts/`
 (OpenSCAD) later.
+
+## `field-pod-study-1` addition: satellite messaging (owner asked about Garmin inReach, 11-30)
+
+CLAUDE.md has satellite SMS on hold; this is research only. Compare, with cost per month and per message, coverage and what
+BASTION could do with each (labelled from documentation, not tested):
+1. **Garmin inReach beside BASTION:** does the Garmin Messenger Android app accept text shared from another app
+   (`ACTION_SEND`), or only the clipboard? What do Garmin's inReach developer offers require (the "BT API (Android & iOS)"
+   and the server-side IPC Inbound/Outbound APIs on developer.garmin.com/inreach-portal, access by request): terms, an SDK
+   licence compatible with a GPL-3.0 app or not, Bluetooth.
+2. **Satellite texting built into phones:** what the Galaxy S24+ and Pixel 9a support today (carrier satellite texting such
+   as T-Mobile's, Satellite SOS), and whether another app can hand text to it.
+3. **An Iridium Short Burst Data modem in the pod** (for example RockBLOCK 9603 or 9704): serial over USB, message size,
+   price per message, and where the messages land (they reach an internet server, not another phone directly).
+End with which one to try first and what it would need from the owner.
