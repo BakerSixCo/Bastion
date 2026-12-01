@@ -1,0 +1,85 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "attempt": 2,
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "c62f79171dae61bc37b030fcc7759dbab51ce844e081fea89685ae461f617c97",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "0c0f11ca7bd7cadc574bba370489b31290976c7717442cc97595b2980d480d5a",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent triggers: A1 danger signs and A2 medicine not helping each stand alone"
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "A3 is advance preparation; A2 is acute use of an existing plan, safe either way"
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Both are plan-making content; independent"
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q2",
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Danger signs and emergency help match Q1-Q3"
+      },
+      "A2": {
+        "quotes": [
+          "Q4",
+          "Q5",
+          "Q10"
+        ],
+        "missing_conditions": [
+          "Drops the time qualifier: emergency step applies if still in the red zone after 15 minutes (Q10)"
+        ],
+        "missing_warnings": [
+          "Does not say the emergency step is go to the hospital or call an ambulance (Q5, Q10)"
+        ],
+        "reason": "Q10 qualifier 'after 15 minutes' omitted; emergency step left vague"
+      },
+      "A3": {
+        "quotes": [
+          "Q6",
+          "Q7",
+          "Q9"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Medicines, how much to take, and who to call match Q6/Q7; making the plan with provider per Q9"
+      },
+      "A4": {
+        "quotes": [
+          "Q8",
+          "Q9"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Peak flow conditional matches Q8; wildfire smoke planning matches Q9"
+      }
+    },
+    "unmapped_warnings": []
+  },
+  "findings": [
+    "A2: Drops the time qualifier: emergency step applies if still in the red zone after 15 minutes (Q10)",
+    "A2: Does not say the emergency step is go to the hospital or call an ambulance (Q5, Q10)"
+  ],
+  "error": null,
+  "raw_response": "[[[false,false,\"Independent triggers: A1 danger signs and A2 medicine not helping each stand alone\"],[false,false,\"A3 is advance preparation; A2 is acute use of an existing plan, safe either way\"],[false,false,\"Both are plan-making content; independent\"]],[[[\"Q1\",\"Q2\",\"Q3\"],[],[],\"Danger signs and emergency help match Q1-Q3\"],[[\"Q4\",\"Q5\",\"Q10\"],[\"Drops the time qualifier: emergency step applies if still in the red zone after 15 minutes (Q10)\"],[\"Does not say the emergency step is go to the hospital or call an ambulance (Q5, Q10)\"],\"Q10 qualifier 'after 15 minutes' omitted; emergency step left vague\"],[[\"Q6\",\"Q7\",\"Q9\"],[],[],\"Medicines, how much to take, and who to call match Q6/Q7; making the plan with provider per Q9\"],[[\"Q8\",\"Q9\"],[],[],\"Peak flow conditional matches Q8; wildfire smoke planning matches Q9\"]],[]]"
+}

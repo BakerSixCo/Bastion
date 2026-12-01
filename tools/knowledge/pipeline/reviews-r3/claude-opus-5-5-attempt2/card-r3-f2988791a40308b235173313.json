@@ -1,0 +1,64 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "attempt": 2,
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "c62f79171dae61bc37b030fcc7759dbab51ce844e081fea89685ae461f617c97",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "e3b5766edd87452db639f83b243ef2f7c99dfee797b6590f511b1f3380d77f3b",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Snow and seawater/radiator sources are independent"
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [
+          "Unsafe sequence: says melt snow after treating it; melted snow must be treated as untreated water after melting",
+          "No supplied quote supports treating melted snow; Q1 covers melting only"
+        ],
+        "missing_warnings": [],
+        "reason": "Melting matches Q1; treatment is placed before melting, which cannot be done and risks skipping treatment"
+      },
+      "A2": {
+        "quotes": [
+          "Q2"
+        ],
+        "missing_conditions": [
+          "Drops the qualifier 'without desalting' (Q2)",
+          "Radiator water and automotive chemicals are not supported by any supplied quote"
+        ],
+        "missing_warnings": [],
+        "reason": "Seawater warning matches Q2; radiator claim lacks a quote"
+      },
+      "W1": {
+        "quotes": [
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Boiling or disinfection leave salts and most other chemicals matches Q3"
+      }
+    },
+    "unmapped_warnings": []
+  },
+  "findings": [
+    "A1: Unsafe sequence: says melt snow after treating it; melted snow must be treated as untreated water after melting",
+    "A1: No supplied quote supports treating melted snow; Q1 covers melting only",
+    "A2: Drops the qualifier 'without desalting' (Q2)",
+    "A2: Radiator water and automotive chemicals are not supported by any supplied quote"
+  ],
+  "error": null,
+  "raw_response": "[[[false,false,\"Snow and seawater/radiator sources are independent\"]],[[[\"Q1\"],[\"Unsafe sequence: says melt snow after treating it; melted snow must be treated as untreated water after melting\",\"No supplied quote supports treating melted snow; Q1 covers melting only\"],[],\"Melting matches Q1; treatment is placed before melting, which cannot be done and risks skipping treatment\"],[[\"Q2\"],[\"Drops the qualifier 'without desalting' (Q2)\",\"Radiator water and automotive chemicals are not supported by any supplied quote\"],[],\"Seawater warning matches Q2; radiator claim lacks a quote\"],[[\"Q3\"],[],[],\"Boiling or disinfection leave salts and most other chemicals matches Q3\"]],[]]"
+}
