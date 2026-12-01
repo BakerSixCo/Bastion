@@ -41,7 +41,7 @@ internal object ExitHistory {
         7 -> "failed to start"               // REASON_INITIALIZATION_FAILURE
         8 -> "a permission changed"          // REASON_PERMISSION_CHANGE
         9 -> "used too many resources"       // REASON_EXCESSIVE_RESOURCE_USAGE
-        10 -> "stopped from the app list"    // REASON_USER_REQUESTED
+        10 -> "force-stopped or closed from Recents" // REASON_USER_REQUESTED
         11 -> "stopped by the user"          // REASON_USER_STOPPED
         12 -> "something it needs stopped"   // REASON_DEPENDENCY_DIED
         13 -> "other"                        // REASON_OTHER
