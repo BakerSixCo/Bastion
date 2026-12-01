@@ -54,8 +54,14 @@ Set up offline with no accounts, then `tools/provision.ps1` over USB (debug buil
   Sim B sent on LongFast; the message appeared in BASTION's inbox; a typed reply through Meshtastic's reply action
   (`mesh-reply-1`) was received at Sim B from the phone's node `!cc00000a` with the exact text. Real LoRa radios: not
   yet owned, untested.
-- **Not tested yet on the phone:** model import and Ask, map drawing and routes, ZIM search, PDF import, TAK link,
-  phone-to-phone sharing (one phone so far), the release build.
+- **Tested on Galaxy S24+ (owner, 11-30 evening):** map packs draw; walking and driving routes work; GPS first fix 62 s
+  offline (±15 m) once Android Location was turned on. Map panning: 10.7% janky frames, 99th percentile 117 ms, UI-thread
+  bound (`map-drive-1`). ZIM search over 19 files ~1.4 s. Gemma 4 E4B on the **GPU** backend: load 14.1 s (9.1 s warm),
+  prefill 810 tok/s, decode 16.3 tok/s, app RAM 1.7 GB; "How do I treat hypothermia?" passed both checked paths and was
+  shown (correctness not reviewed); "how to make a splint" was refused (NO_ANSWER) with wrong-sense sources (shin
+  splints, soldering splint): `context-rerank-1`. Found and fixed: model import picker empty (media index), answer
+  button off screen (`e6ae2fb`); queued: Location-off message, question text in the system log.
+- **Not tested yet on the phone:** PDF import, TAK link, phone-to-phone sharing (one phone so far), the release build.
 
 ### Cloud build session (2026-11-21, no emulator)
 
