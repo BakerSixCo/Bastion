@@ -1,0 +1,52 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "ec26dfb06a37ea213f2410d4d13405409ded60e99c1b955a74017c920378bbe5",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "b1d4de024d93d0282fc034ce94774ec6ffa0d844259637e5483dfa517180b486",
+  "checklist": {
+    "pairs": {},
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q2"
+        ],
+        "missing_conditions": [
+          "Following the filter's verified performance claims and manufacturer's directions is not stated in any quote"
+        ],
+        "missing_warnings": [],
+        "reason": "Filters not removing bacteria or viruses matches Q1; filtered water may need additional treatment matches Q2"
+      },
+      "W1": {
+        "quotes": [
+          "Q3"
+        ],
+        "missing_conditions": [
+          "'Use a different confirmed safe source' is not stated in the quotes; Q3 only says boiling or disinfection will not remove chemicals"
+        ],
+        "missing_warnings": [
+          "Q3: heavy metals and salts are also not removed by boiling or disinfection"
+        ],
+        "reason": "Chemical contamination limit is supported by Q3"
+      }
+    },
+    "unmapped_warnings": [
+      "Q3: boiling or disinfection will not destroy heavy metals, salts and most other chemicals"
+    ]
+  },
+  "findings": [
+    "A1: Following the filter's verified performance claims and manufacturer's directions is not stated in any quote",
+    "W1: 'Use a different confirmed safe source' is not stated in the quotes; Q3 only says boiling or disinfection will not remove chemicals",
+    "W1: Q3: heavy metals and salts are also not removed by boiling or disinfection",
+    "Q3: boiling or disinfection will not destroy heavy metals, salts and most other chemicals"
+  ],
+  "error": null,
+  "raw_response": "[[],[[[\"Q1\",\"Q2\"],[\"Following the filter's verified performance claims and manufacturer's directions is not stated in any quote\"],[],\"Filters not removing bacteria or viruses matches Q1; filtered water may need additional treatment matches Q2\"],[[\"Q3\"],[\"'Use a different confirmed safe source' is not stated in the quotes; Q3 only says boiling or disinfection will not remove chemicals\"],[\"Q3: heavy metals and salts are also not removed by boiling or disinfection\"],\"Chemical contamination limit is supported by Q3\"]],[\"Q3: boiling or disinfection will not destroy heavy metals, salts and most other chemicals\"]]\n"
+}

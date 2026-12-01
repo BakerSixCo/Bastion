@@ -1,0 +1,94 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "ec26dfb06a37ea213f2410d4d13405409ded60e99c1b955a74017c920378bbe5",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "cf6ed135e66dcd6e216968c53c0ec4638d9ef6ee0b9cf559527209e546ebb038",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "A1 thermometer method and A2 temperature list are independent reference facts"
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "A2 ground meat and poultry temperatures and A3 whole cuts are independent"
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "A3 whole cuts and A4 ham and leftovers are independent"
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Thermometer check before removing from heat matches Q1"
+      },
+      "A2": {
+        "quotes": [
+          "Q4",
+          "Q5",
+          "Q6"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "165 °F for all poultry and 160 °F for ground beef, pork, lamb and veal match Q4, Q5 and Q6"
+      },
+      "A3": {
+        "quotes": [
+          "Q3"
+        ],
+        "missing_conditions": [
+          "Rest time '30 seconds' is wrong; Q3 and Q11 require at least 3 minutes"
+        ],
+        "missing_warnings": [],
+        "reason": "145 °F is supported; the rest time is an unsupported quantity that shortens a safety step"
+      },
+      "A4": {
+        "quotes": [
+          "Q7",
+          "Q8"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Ham 140 °F for USDA-inspected plants, 165 °F for others, and leftovers 165 °F match Q7 and Q8"
+      },
+      "W1": {
+        "quotes": [
+          "Q9",
+          "Q10"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Thaw in refrigerator, not on the counter, matches Q9 and Q10"
+      },
+      "W2": {
+        "quotes": [
+          "Q12"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "2 hours, or 1 hour above 90 °F, matches Q12 for perishable food"
+      }
+    },
+    "unmapped_warnings": []
+  },
+  "findings": [
+    "A3: Rest time '30 seconds' is wrong; Q3 and Q11 require at least 3 minutes"
+  ],
+  "error": null,
+  "raw_response": "[[[false,false,\"A1 thermometer method and A2 temperature list are independent reference facts\"],[false,false,\"A2 ground meat and poultry temperatures and A3 whole cuts are independent\"],[false,false,\"A3 whole cuts and A4 ham and leftovers are independent\"]],[[[\"Q1\"],[],[],\"Thermometer check before removing from heat matches Q1\"],[[\"Q4\",\"Q5\",\"Q6\"],[],[],\"165 °F for all poultry and 160 °F for ground beef, pork, lamb and veal match Q4, Q5 and Q6\"],[[\"Q3\"],[\"Rest time '30 seconds' is wrong; Q3 and Q11 require at least 3 minutes\"],[],\"145 °F is supported; the rest time is an unsupported quantity that shortens a safety step\"],[[\"Q7\",\"Q8\"],[],[],\"Ham 140 °F for USDA-inspected plants, 165 °F for others, and leftovers 165 °F match Q7 and Q8\"],[[\"Q9\",\"Q10\"],[],[],\"Thaw in refrigerator, not on the counter, matches Q9 and Q10\"],[[\"Q12\"],[],[],\"2 hours, or 1 hour above 90 °F, matches Q12 for perishable food\"]],[]]\n"
+}

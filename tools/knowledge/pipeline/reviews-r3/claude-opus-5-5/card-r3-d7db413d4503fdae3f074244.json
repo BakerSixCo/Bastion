@@ -1,0 +1,74 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "ec26dfb06a37ea213f2410d4d13405409ded60e99c1b955a74017c920378bbe5",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "6a563f5c3ec2c0e5684752b4995f7487e05f059cf18745ce45b3507d60658247",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent: staying in air conditioning and scheduling work, then resting and hydrating, are complementary in either order"
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent: on-the-job cooling measures and reading heat alerts do not depend on each other"
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q6"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Indoors with working air conditioning matches Q1; heavy work in early morning or evening whenever possible matches Q6."
+      },
+      "A2": {
+        "quotes": [
+          "Q2",
+          "Q3",
+          "Q5",
+          "Q7"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Stopping or resting matches Q5, reducing intensity Q7, shade Q3, hydration and light loose clothing Q2."
+      },
+      "A3": {
+        "quotes": [
+          "Q8"
+        ],
+        "missing_conditions": [
+          "Checking a local National Weather Service alert and reading its area, duration and expected heat are not stated in any quote"
+        ],
+        "missing_warnings": [],
+        "reason": "Only the alert names Extreme Heat Watch, Extreme Heat Warning and Heat Advisory are supported by Q8."
+      },
+      "W1": {
+        "quotes": [],
+        "missing_conditions": [
+          "Never leaving a child, adult or animal alone in a vehicle is not stated in any quote"
+        ],
+        "missing_warnings": [],
+        "reason": "No quote mentions vehicles."
+      }
+    },
+    "unmapped_warnings": []
+  },
+  "findings": [
+    "A3: Checking a local National Weather Service alert and reading its area, duration and expected heat are not stated in any quote",
+    "W1: Never leaving a child, adult or animal alone in a vehicle is not stated in any quote"
+  ],
+  "error": null,
+  "raw_response": "[[[false,false,\"Independent: staying in air conditioning and scheduling work, then resting and hydrating, are complementary in either order\"],[false,false,\"Independent: on-the-job cooling measures and reading heat alerts do not depend on each other\"]],[[[\"Q1\",\"Q6\"],[],[],\"Indoors with working air conditioning matches Q1; heavy work in early morning or evening whenever possible matches Q6.\"],[[\"Q2\",\"Q3\",\"Q5\",\"Q7\"],[],[],\"Stopping or resting matches Q5, reducing intensity Q7, shade Q3, hydration and light loose clothing Q2.\"],[[\"Q8\"],[\"Checking a local National Weather Service alert and reading its area, duration and expected heat are not stated in any quote\"],[],\"Only the alert names Extreme Heat Watch, Extreme Heat Warning and Heat Advisory are supported by Q8.\"],[[],[\"Never leaving a child, adult or animal alone in a vehicle is not stated in any quote\"],[],\"No quote mentions vehicles.\"]],[]]"
+}

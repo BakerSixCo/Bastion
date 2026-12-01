@@ -1,0 +1,97 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "ec26dfb06a37ea213f2410d4d13405409ded60e99c1b955a74017c920378bbe5",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "7844f04c4c0f24485cb12fbd9786a99149f9214a43c2dfe9285e6f1670970b24",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent: evacuation choices and kit packing do not depend on order"
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent: microchip and caregiver planning are separate preparations"
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent: vet contact is unrelated to microchip or caregiver plans"
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q2",
+          "Q3",
+          "Q4"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [
+          "Missing explicit warning: temporary public shelters may not allow animals inside (Q2)"
+        ],
+        "reason": "Take pets if possible, carrier, pet-friendly hotels or a friend's home match Q1, Q3, Q4; shelter limit only implied"
+      },
+      "A2": {
+        "quotes": [
+          "Q5",
+          "Q6",
+          "Q7",
+          "Q8"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "At least 1 week of food and water, medications, records and photos match Q5 to Q8"
+      },
+      "A3": {
+        "quotes": [
+          "Q9",
+          "Q10"
+        ],
+        "missing_conditions": [
+          "Missing: register the pet's microchip number, not only keep contact details current (Q9)"
+        ],
+        "missing_warnings": [],
+        "reason": "Contact information and neighbor or friend caregiver match Q9 and Q10"
+      },
+      "A4": {
+        "quotes": [
+          "Q11"
+        ],
+        "missing_conditions": [
+          "Unsupported: 'runs out of a prescribed medicine' and 'give the vet the name of any medicine' are not in the quotes",
+          "Missing trigger: pet remains extremely anxious or develops behavioral problems (Q11)"
+        ],
+        "missing_warnings": [],
+        "reason": "Vet contact for health problems matches Q11; medicine details are unsupported"
+      },
+      "W1": {
+        "quotes": [
+          "Q4"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Familiarity with the crate eases loading and reduces anxiety per Q4"
+      }
+    },
+    "unmapped_warnings": []
+  },
+  "findings": [
+    "A1: Missing explicit warning: temporary public shelters may not allow animals inside (Q2)",
+    "A3: Missing: register the pet's microchip number, not only keep contact details current (Q9)",
+    "A4: Unsupported: 'runs out of a prescribed medicine' and 'give the vet the name of any medicine' are not in the quotes",
+    "A4: Missing trigger: pet remains extremely anxious or develops behavioral problems (Q11)"
+  ],
+  "error": null,
+  "raw_response": "[[[false, false, \"Independent: evacuation choices and kit packing do not depend on order\"], [false, false, \"Independent: microchip and caregiver planning are separate preparations\"], [false, false, \"Independent: vet contact is unrelated to microchip or caregiver plans\"]], [[[\"Q1\", \"Q2\", \"Q3\", \"Q4\"], [], [\"Missing explicit warning: temporary public shelters may not allow animals inside (Q2)\"], \"Take pets if possible, carrier, pet-friendly hotels or a friend's home match Q1, Q3, Q4; shelter limit only implied\"], [[\"Q5\", \"Q6\", \"Q7\", \"Q8\"], [], [], \"At least 1 week of food and water, medications, records and photos match Q5 to Q8\"], [[\"Q9\", \"Q10\"], [\"Missing: register the pet's microchip number, not only keep contact details current (Q9)\"], [], \"Contact information and neighbor or friend caregiver match Q9 and Q10\"], [[\"Q11\"], [\"Unsupported: 'runs out of a prescribed medicine' and 'give the vet the name of any medicine' are not in the quotes\", \"Missing trigger: pet remains extremely anxious or develops behavioral problems (Q11)\"], [], \"Vet contact for health problems matches Q11; medicine details are unsupported\"], [[\"Q4\"], [], [], \"Familiarity with the crate eases loading and reduces anxiety per Q4\"]], []]\n"
+}

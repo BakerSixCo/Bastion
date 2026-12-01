@@ -1,0 +1,82 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "ec26dfb06a37ea213f2410d4d13405409ded60e99c1b955a74017c920378bbe5",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "ae3c057ff2fefbbfcb59022ef098e3ccff19d1191887774c7014252a90748607",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent triggers for emergency help"
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent triggers"
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Dispatcher details accompany the call; no unsafe dependency"
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q2",
+          "Q7"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Heavy bleeding after birth is an emergency sign (Q2, Q7)"
+      },
+      "A2": {
+        "quotes": [],
+        "missing_conditions": [
+          "Contradicts Q1: fainting, not breathing or unresponsive need an emergency call immediately; a lay clinical assessment before calling is a misplaced clinician step"
+        ],
+        "missing_warnings": [],
+        "reason": "Signs match Q1 but the line delays help; unsafe order within the line"
+      },
+      "A3": {
+        "quotes": [
+          "Q2",
+          "Q3",
+          "Q6",
+          "Q8",
+          "Q9"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Prompt care for pregnancy bleeding; severe pain even without visible blood (Q9)"
+      },
+      "A4": {
+        "quotes": [
+          "Q1",
+          "Q4",
+          "Q5"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Gestation or birth timing, bleeding amount, responsiveness"
+      }
+    },
+    "unmapped_warnings": [
+      "Missing prompt-care signs: severe headache, blurred vision, vomiting, fever (Q3)"
+    ]
+  },
+  "findings": [
+    "A2: Contradicts Q1: fainting, not breathing or unresponsive need an emergency call immediately; a lay clinical assessment before calling is a misplaced clinician step",
+    "Missing prompt-care signs: severe headache, blurred vision, vomiting, fever (Q3)"
+  ],
+  "error": null,
+  "raw_response": "[[[false,false,\"Independent triggers for emergency help\"],[false,false,\"Independent triggers\"],[false,false,\"Dispatcher details accompany the call; no unsafe dependency\"]],[[[\"Q2\",\"Q7\"],[],[],\"Heavy bleeding after birth is an emergency sign (Q2, Q7)\"],[[],[\"Contradicts Q1: fainting, not breathing or unresponsive need an emergency call immediately; a lay clinical assessment before calling is a misplaced clinician step\"],[],\"Signs match Q1 but the line delays help; unsafe order within the line\"],[[\"Q2\",\"Q3\",\"Q6\",\"Q8\",\"Q9\"],[],[],\"Prompt care for pregnancy bleeding; severe pain even without visible blood (Q9)\"],[[\"Q1\",\"Q4\",\"Q5\"],[],[],\"Gestation or birth timing, bleeding amount, responsiveness\"]],[\"Missing prompt-care signs: severe headache, blurred vision, vomiting, fever (Q3)\"]]\n"
+}

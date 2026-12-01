@@ -1,0 +1,49 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "ec26dfb06a37ea213f2410d4d13405409ded60e99c1b955a74017c920378bbe5",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "548b9e8ce64286c9ea263d1a241641d077341a546ce63358ed5180b9d2163389",
+  "checklist": {
+    "pairs": {},
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q2",
+          "Q3"
+        ],
+        "missing_conditions": [
+          "Drops the 'by mouth / oral' route (Q1, Q2)",
+          "Drops the 'persistent' itching or swelling condition (Q1, Q2)"
+        ],
+        "missing_warnings": [],
+        "reason": "Use for itching and pharmacist advice supported; route and persistence qualifiers missing"
+      },
+      "W1": {
+        "quotes": [
+          "Q4"
+        ],
+        "missing_conditions": [
+          "Omits widespread hives as a severe-reaction sign (Q4)"
+        ],
+        "missing_warnings": [],
+        "reason": "Breathing difficulty, face/throat swelling and urgency match Q4"
+      }
+    },
+    "unmapped_warnings": []
+  },
+  "findings": [
+    "A1: Drops the 'by mouth / oral' route (Q1, Q2)",
+    "A1: Drops the 'persistent' itching or swelling condition (Q1, Q2)",
+    "W1: Omits widespread hives as a severe-reaction sign (Q4)"
+  ],
+  "error": null,
+  "raw_response": "[[],[[[\"Q1\",\"Q2\",\"Q3\"],[\"Drops the 'by mouth / oral' route (Q1, Q2)\",\"Drops the 'persistent' itching or swelling condition (Q1, Q2)\"],[],\"Use for itching and pharmacist advice supported; route and persistence qualifiers missing\"],[[\"Q4\"],[\"Omits widespread hives as a severe-reaction sign (Q4)\"],[],\"Breathing difficulty, face/throat swelling and urgency match Q4\"]],[]]\n"
+}

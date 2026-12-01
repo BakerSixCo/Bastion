@@ -1,0 +1,17 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "ec26dfb06a37ea213f2410d4d13405409ded60e99c1b955a74017c920378bbe5",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "3f5e57e16beb4f48d226babbb2acfa31df95b5e7a180a3ab4eb873aadd49e31d",
+  "checklist": null,
+  "findings": null,
+  "error": "model checklist omitted card lines",
+  "raw_response": "[[false,false,\"A1 urgent-help triggers and A2 emergency triggers are independent lists\"],[false,false,\"A3 hand hygiene is prevention, independent of A2\"],[false,false,\"A4 outbreak reporting is independent of A3 hand washing\"]],[[[\"Q1\",\"Q2\",\"Q3\",\"Q6\",\"Q7\",\"Q8\",\"Q14\"],[\"'A sick adolescent who cannot drink or nurse' is the wrong population: Q6 and Q7 are child danger signs (cannot drink or breastfeed), not adolescents\",\"Q13: severe watery diarrhoea is a cholera sign for someone who has been in a cholera area; that condition is dropped\"],[\"Q14: vomiting with severe watery diarrhoea\"],\"Blood in stool (Q8), peeing less (Q2) and persistent dizziness on standing (Q1, Q3) are supported\"],[[\"Q4\",\"Q5\"],[\"'Confused' is not in the quotes; Q4 says sleepier than normal or difficult to wake\"],[],\"Hard to wake matches Q4; Q5 links these signs to shock\"],[[\"Q10\"],[],[],\"Soap and water after the toilet and before preparing food or eating matches Q10\"],[[\"Q11\",\"Q12\"],[],[],\"Reporting cases linked by time, place or common exposure to local public health matches Q11 and Q12\"],[[\"Q9\"],[],[\"Q9: also stay off work, school or nursery until symptom-free for at least 48 hours\"],\"At least 48 hours after symptoms stop before preparing food for others matches Q9\"]],[\"Q6, Q7: a child or baby who cannot drink or breastfeed needs urgent attention (card names adolescents instead)\",\"Q9: stay away from work and keep children off nursery or school until symptom-free for at least 48 hours\",\"Q13: severe watery diarrhoea after being in a cholera area\"]]\n"
+}

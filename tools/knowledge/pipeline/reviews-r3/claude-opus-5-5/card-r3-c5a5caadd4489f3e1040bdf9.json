@@ -1,0 +1,98 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "ec26dfb06a37ea213f2410d4d13405409ded60e99c1b955a74017c920378bbe5",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "d7d41a63affa90c72e6323c62b57238a4772d59f2cfd208825c8ac01037218d1",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "A1 following evacuation instructions and A2 calling when cut off are independent"
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "A2 emergency call and A3 conditional sheltering from smoke are independent"
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "A3 limiting outdoor time and A4 filtration and air quality checks are independent"
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [
+          "'Check their alerts for current routes and orders' is not stated in the quotes"
+        ],
+        "missing_warnings": [],
+        "reason": "Following local emergency officials' evacuation instructions matches Q1"
+      },
+      "A2": {
+        "quotes": [
+          "Q8"
+        ],
+        "missing_conditions": [
+          "Wildfire cut-off scenario and 'state your location and what is blocking your route' are not in the quotes; Q8 covers life-threatening emergencies generally"
+        ],
+        "missing_warnings": [],
+        "reason": "Calling in a life-threatening emergency is supported only generally"
+      },
+      "A3": {
+        "quotes": [
+          "Q4"
+        ],
+        "missing_conditions": [
+          "Omits Q4's alternative: if you cannot stay cool indoors, go to a place with cleaner and cooler air"
+        ],
+        "missing_warnings": [],
+        "reason": "Limiting outdoor time when smoky and staying in cleaner, cooler air match Q4; the 'no order to leave' condition is consistent with Q1"
+      },
+      "A4": {
+        "quotes": [
+          "Q3",
+          "Q5"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Indoor air filtration and checking local air quality and officials' updates match Q3 and Q5"
+      },
+      "W1": {
+        "quotes": [
+          "Q6",
+          "Q7"
+        ],
+        "missing_conditions": [
+          "Q6 says smoke can trigger severe breathing responses; 'make worse' understates severity",
+          "Q7 says make a plan with your health care provider; the line assumes a plan already exists"
+        ],
+        "missing_warnings": [],
+        "reason": "Lung disease warning is supported but softened"
+      }
+    },
+    "unmapped_warnings": [
+      "Missing: prepare an evacuation plan and practise it (Q2)"
+    ]
+  },
+  "findings": [
+    "A1: 'Check their alerts for current routes and orders' is not stated in the quotes",
+    "A2: Wildfire cut-off scenario and 'state your location and what is blocking your route' are not in the quotes; Q8 covers life-threatening emergencies generally",
+    "A3: Omits Q4's alternative: if you cannot stay cool indoors, go to a place with cleaner and cooler air",
+    "W1: Q6 says smoke can trigger severe breathing responses; 'make worse' understates severity",
+    "W1: Q7 says make a plan with your health care provider; the line assumes a plan already exists",
+    "Missing: prepare an evacuation plan and practise it (Q2)"
+  ],
+  "error": null,
+  "raw_response": "[[[false,false,\"A1 following evacuation instructions and A2 calling when cut off are independent\"],[false,false,\"A2 emergency call and A3 conditional sheltering from smoke are independent\"],[false,false,\"A3 limiting outdoor time and A4 filtration and air quality checks are independent\"]],[[[\"Q1\"],[\"'Check their alerts for current routes and orders' is not stated in the quotes\"],[],\"Following local emergency officials' evacuation instructions matches Q1\"],[[\"Q8\"],[\"Wildfire cut-off scenario and 'state your location and what is blocking your route' are not in the quotes; Q8 covers life-threatening emergencies generally\"],[],\"Calling in a life-threatening emergency is supported only generally\"],[[\"Q4\"],[\"Omits Q4's alternative: if you cannot stay cool indoors, go to a place with cleaner and cooler air\"],[],\"Limiting outdoor time when smoky and staying in cleaner, cooler air match Q4; the 'no order to leave' condition is consistent with Q1\"],[[\"Q3\",\"Q5\"],[],[],\"Indoor air filtration and checking local air quality and officials' updates match Q3 and Q5\"],[[\"Q6\",\"Q7\"],[\"Q6 says smoke can trigger severe breathing responses; 'make worse' understates severity\",\"Q7 says make a plan with your health care provider; the line assumes a plan already exists\"],[],\"Lung disease warning is supported but softened\"]],[\"Missing: prepare an evacuation plan and practise it (Q2)\"]]\n"
+}

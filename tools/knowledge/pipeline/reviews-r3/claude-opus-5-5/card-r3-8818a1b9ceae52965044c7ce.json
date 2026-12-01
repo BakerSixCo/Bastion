@@ -1,0 +1,91 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "ec26dfb06a37ea213f2410d4d13405409ded60e99c1b955a74017c920378bbe5",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "9d1e0f9efb2ee14d17700b46ac7df919b0c46619a3ac283f7beaca8222aedd8a",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Postpartum bleeding and collapse/breathing triggers are independent emergency triggers"
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Collapse triggers and pregnancy bleeding/pain triggers are independent"
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Dispatcher information follows any call; order between trigger list and report content is not safety-critical"
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q2",
+          "Q7"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Vaginal bleeding after childbirth and heavy postpartum bleeding risk support the trigger"
+      },
+      "A2": {
+        "quotes": [
+          "Q1",
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Fainting, breathing trouble and unresponsiveness warrant an immediate emergency call (Q1); fainting and respiratory distress need prompt attention (Q3)"
+      },
+      "A3": {
+        "quotes": [
+          "Q2",
+          "Q3",
+          "Q6",
+          "Q8",
+          "Q9"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [
+          "Q6/Q9 severe abdominal pain may decrease after rupture; easing pain is not reassurance, not stated"
+        ],
+        "reason": "Prompt care for pregnancy bleeding, emergency for heavy bleeding, and severe abdominal pain with possibly hidden bleeding (Q8, Q9) are supported"
+      },
+      "A4": {
+        "quotes": [
+          "Q4",
+          "Q5"
+        ],
+        "missing_conditions": [
+          "Q4/Q5 also ask whether the placenta was delivered or retained; omitted"
+        ],
+        "missing_warnings": [],
+        "reason": "Length of gestation, recent birth and amount of bleeding are supported"
+      }
+    },
+    "unmapped_warnings": [
+      "Other signs needing prompt attention are omitted: severe headaches, blurred vision, fever, vomiting, pallor, weakness, ruptured membranes, show with contractions (Q3)",
+      "Postpartum women are also at risk of infection (Q7)",
+      "Severe abdominal pain may decrease after rupture, so easing pain is not a sign of improvement (Q6, Q9)"
+    ]
+  },
+  "findings": [
+    "A3: Q6/Q9 severe abdominal pain may decrease after rupture; easing pain is not reassurance, not stated",
+    "A4: Q4/Q5 also ask whether the placenta was delivered or retained; omitted",
+    "Other signs needing prompt attention are omitted: severe headaches, blurred vision, fever, vomiting, pallor, weakness, ruptured membranes, show with contractions (Q3)",
+    "Postpartum women are also at risk of infection (Q7)",
+    "Severe abdominal pain may decrease after rupture, so easing pain is not a sign of improvement (Q6, Q9)"
+  ],
+  "error": null,
+  "raw_response": "[[[false, false, \"Postpartum bleeding and collapse/breathing triggers are independent emergency triggers\"], [false, false, \"Collapse triggers and pregnancy bleeding/pain triggers are independent\"], [false, false, \"Dispatcher information follows any call; order between trigger list and report content is not safety-critical\"]], [[[\"Q2\", \"Q7\"], [], [], \"Vaginal bleeding after childbirth and heavy postpartum bleeding risk support the trigger\"], [[\"Q1\", \"Q3\"], [], [], \"Fainting, breathing trouble and unresponsiveness warrant an immediate emergency call (Q1); fainting and respiratory distress need prompt attention (Q3)\"], [[\"Q2\", \"Q3\", \"Q6\", \"Q8\", \"Q9\"], [], [\"Q6/Q9 severe abdominal pain may decrease after rupture; easing pain is not reassurance, not stated\"], \"Prompt care for pregnancy bleeding, emergency for heavy bleeding, and severe abdominal pain with possibly hidden bleeding (Q8, Q9) are supported\"], [[\"Q4\", \"Q5\"], [\"Q4/Q5 also ask whether the placenta was delivered or retained; omitted\"], [], \"Length of gestation, recent birth and amount of bleeding are supported\"]], [\"Other signs needing prompt attention are omitted: severe headaches, blurred vision, fever, vomiting, pallor, weakness, ruptured membranes, show with contractions (Q3)\", \"Postpartum women are also at risk of infection (Q7)\", \"Severe abdominal pain may decrease after rupture, so easing pain is not a sign of improvement (Q6, Q9)\"]]\n"
+}

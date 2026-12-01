@@ -1,0 +1,104 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "ec26dfb06a37ea213f2410d4d13405409ded60e99c1b955a74017c920378bbe5",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "5bc5c01b6e5b26b68156314143cbb174da02080408fc19e1b27dcab1e6c49061",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent: staying back and calling for help and shutting off power can occur in either order without added contact risk"
+      },
+      "A2>A3": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "A3 approach and first-aid checks depend on A2 power being off (Q2); reversing would put contact before power shut-off"
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent: casualty care and household equipment checks are separate situations"
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q2",
+          "Q5"
+        ],
+        "missing_conditions": [
+          "Calling because the shock caused an injury or the person fell is not stated in any quote; Q1 lists fainting, not breathing or not responding"
+        ],
+        "missing_warnings": [],
+        "reason": "Staying away from a person still in contact with the source matches Q2 and Q5; the extra call triggers are unsupported."
+      },
+      "A2": {
+        "quotes": [
+          "Q2",
+          "Q3",
+          "Q4",
+          "Q5"
+        ],
+        "missing_conditions": [
+          "The qualifier only if you can do it safely is not in Q3 or Q4, which make shutting off the power the first step"
+        ],
+        "missing_warnings": [],
+        "reason": "Shutting off exposed power sources and not touching the person or live parts until then match Q2 to Q5."
+      },
+      "A3": {
+        "quotes": [
+          "Q1",
+          "Q2"
+        ],
+        "missing_conditions": [
+          "Q2 sets the condition as after the power is shut off; when it is safe to approach is vaguer",
+          "Following the dispatcher's first-aid instructions is not stated in any quote"
+        ],
+        "missing_warnings": [],
+        "reason": "Checking responsiveness and breathing ties to Q1 triggers; first aid must wait for power shut-off per Q2."
+      },
+      "A4": {
+        "quotes": [
+          "Q6",
+          "Q7",
+          "Q8"
+        ],
+        "missing_conditions": [
+          "Having a hot outlet or device checked by a qualified electrician is not stated in any quote",
+          "Stopping use of the equipment is not stated; Q7 and Q8 only describe signs of damage"
+        ],
+        "missing_warnings": [],
+        "reason": "Smoke, sparks, noises, irregular operation and unusually warm outlets as damage signs match Q6 to Q8."
+      },
+      "W1": {
+        "quotes": [],
+        "missing_conditions": [
+          "Leaving a burned-looking or burned-smelling charger unplugged and not plugging it back in is not stated in any quote"
+        ],
+        "missing_warnings": [],
+        "reason": "No quote mentions chargers."
+      }
+    },
+    "unmapped_warnings": []
+  },
+  "findings": [
+    "A1: Calling because the shock caused an injury or the person fell is not stated in any quote; Q1 lists fainting, not breathing or not responding",
+    "A2: The qualifier only if you can do it safely is not in Q3 or Q4, which make shutting off the power the first step",
+    "A3: Q2 sets the condition as after the power is shut off; when it is safe to approach is vaguer",
+    "A3: Following the dispatcher's first-aid instructions is not stated in any quote",
+    "A4: Having a hot outlet or device checked by a qualified electrician is not stated in any quote",
+    "A4: Stopping use of the equipment is not stated; Q7 and Q8 only describe signs of damage",
+    "W1: Leaving a burned-looking or burned-smelling charger unplugged and not plugging it back in is not stated in any quote"
+  ],
+  "error": null,
+  "raw_response": "[[[false,false,\"Independent: staying back and calling for help and shutting off power can occur in either order without added contact risk\"],[true,false,\"A3 approach and first-aid checks depend on A2 power being off (Q2); reversing would put contact before power shut-off\"],[false,false,\"Independent: casualty care and household equipment checks are separate situations\"]],[[[\"Q1\",\"Q2\",\"Q5\"],[\"Calling because the shock caused an injury or the person fell is not stated in any quote; Q1 lists fainting, not breathing or not responding\"],[],\"Staying away from a person still in contact with the source matches Q2 and Q5; the extra call triggers are unsupported.\"],[[\"Q2\",\"Q3\",\"Q4\",\"Q5\"],[\"The qualifier only if you can do it safely is not in Q3 or Q4, which make shutting off the power the first step\"],[],\"Shutting off exposed power sources and not touching the person or live parts until then match Q2 to Q5.\"],[[\"Q1\",\"Q2\"],[\"Q2 sets the condition as after the power is shut off; when it is safe to approach is vaguer\",\"Following the dispatcher's first-aid instructions is not stated in any quote\"],[],\"Checking responsiveness and breathing ties to Q1 triggers; first aid must wait for power shut-off per Q2.\"],[[\"Q6\",\"Q7\",\"Q8\"],[\"Having a hot outlet or device checked by a qualified electrician is not stated in any quote\",\"Stopping use of the equipment is not stated; Q7 and Q8 only describe signs of damage\"],[],\"Smoke, sparks, noises, irregular operation and unusually warm outlets as damage signs match Q6 to Q8.\"],[[],[\"Leaving a burned-looking or burned-smelling charger unplugged and not plugging it back in is not stated in any quote\"],[],\"No quote mentions chargers.\"]],[]]"
+}

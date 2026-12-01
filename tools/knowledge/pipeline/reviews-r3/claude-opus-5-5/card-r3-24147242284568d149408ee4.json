@@ -1,0 +1,94 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "ec26dfb06a37ea213f2410d4d13405409ded60e99c1b955a74017c920378bbe5",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "eb43aaf0e5302268847132b541a6cd457dae8ea95f81b8372ed603e0e0b23040",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent: seeking refuge and clothing are separate actions; A2 is wrong in content, not order"
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent: indoor clothing step and outdoor exposure step do not depend on each other"
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent: outdoor protection and getting a very cold person to warmth/medical help are separate"
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q11",
+          "Q12",
+          "Q1",
+          "Q2"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Refuge with family/friends, public shelter if none, alerts and road info are supported"
+      },
+      "A2": {
+        "quotes": [],
+        "missing_conditions": [
+          "Removing clothing is unsupported and contradicts Q4: wear layers of loose-fitting, lightweight, warm clothing plus hats, mittens and blankets"
+        ],
+        "missing_warnings": [
+          "Missing: wear layers, hats, mittens and blankets to stay warm (Q4)"
+        ],
+        "reason": "Dangerous reversal of the source advice; promotes heat loss and hypothermia"
+      },
+      "A3": {
+        "quotes": [
+          "Q7"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Cover skin, shelter from wind, change wet clothes once inside matches Q7"
+      },
+      "A4": {
+        "quotes": [
+          "Q8",
+          "Q9"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Move to heated location and get medical help immediately if cold and not thinking clearly matches Q8/Q9"
+      },
+      "W1": {
+        "quotes": [
+          "Q10"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Outdoor use at least 20 feet from doors/windows/garages matches Q10 (carbon monoxide)"
+      }
+    },
+    "unmapped_warnings": [
+      "Wear layers of loose-fitting, lightweight, warm clothing plus hats, mittens and blankets (Q4)",
+      "Keep heat in: close blinds or curtains and close off unused rooms (Q5, Q6)",
+      "Generator distance rule exists to avoid carbon monoxide poisoning (Q10)"
+    ]
+  },
+  "findings": [
+    "A2: Removing clothing is unsupported and contradicts Q4: wear layers of loose-fitting, lightweight, warm clothing plus hats, mittens and blankets",
+    "A2: Missing: wear layers, hats, mittens and blankets to stay warm (Q4)",
+    "Wear layers of loose-fitting, lightweight, warm clothing plus hats, mittens and blankets (Q4)",
+    "Keep heat in: close blinds or curtains and close off unused rooms (Q5, Q6)",
+    "Generator distance rule exists to avoid carbon monoxide poisoning (Q10)"
+  ],
+  "error": null,
+  "raw_response": "[[[false,false,\"Independent: seeking refuge and clothing are separate actions; A2 is wrong in content, not order\"],[false,false,\"Independent: indoor clothing step and outdoor exposure step do not depend on each other\"],[false,false,\"Independent: outdoor protection and getting a very cold person to warmth/medical help are separate\"]],[[[\"Q11\",\"Q12\",\"Q1\",\"Q2\"],[],[],\"Refuge with family/friends, public shelter if none, alerts and road info are supported\"],[[],[\"Removing clothing is unsupported and contradicts Q4: wear layers of loose-fitting, lightweight, warm clothing plus hats, mittens and blankets\"],[\"Missing: wear layers, hats, mittens and blankets to stay warm (Q4)\"],\"Dangerous reversal of the source advice; promotes heat loss and hypothermia\"],[[\"Q7\"],[],[],\"Cover skin, shelter from wind, change wet clothes once inside matches Q7\"],[[\"Q8\",\"Q9\"],[],[],\"Move to heated location and get medical help immediately if cold and not thinking clearly matches Q8/Q9\"],[[\"Q10\"],[],[],\"Outdoor use at least 20 feet from doors/windows/garages matches Q10 (carbon monoxide)\"]],[\"Wear layers of loose-fitting, lightweight, warm clothing plus hats, mittens and blankets (Q4)\",\"Keep heat in: close blinds or curtains and close off unused rooms (Q5, Q6)\",\"Generator distance rule exists to avoid carbon monoxide poisoning (Q10)\"]]\n"
+}

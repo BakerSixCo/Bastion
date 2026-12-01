@@ -1,0 +1,119 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "ec26dfb06a37ea213f2410d4d13405409ded60e99c1b955a74017c920378bbe5",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "a06b1d008713e73607817e72e0f24828b3beb1c323f2a29ebf8123241996c30d",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Dependent: leave or remove the source first (Q4); calling before that prolongs exposure"
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent: calling for help and eye irrigation can proceed together"
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent: eye and skin exposures are separate cases"
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent: reporting to emergency staff follows any decontamination step"
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q2",
+          "Q3",
+          "Q4"
+        ],
+        "missing_conditions": [
+          "Missing: rescuers should also avoid exposing themselves and avoid bodily fluids (Q2, Q3)"
+        ],
+        "missing_warnings": [],
+        "reason": "Eliminating the source and avoiding contaminated clothing match Q3 and Q4"
+      },
+      "A2": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [
+          "Unsupported: calling a poison center, and calling even if the person feels fine, are not in any quote"
+        ],
+        "missing_warnings": [],
+        "reason": "Emergency call for fainting, not breathing or unresponsive matches Q1; poison-center instruction has no source"
+      },
+      "A3": {
+        "quotes": [
+          "Q9",
+          "Q7"
+        ],
+        "missing_conditions": [
+          "Missing qualifier: irrigation should be gentle (Q9)"
+        ],
+        "missing_warnings": [],
+        "reason": "Immediate irrigation with clean water and advising medical personnel match Q9 and Q7"
+      },
+      "A4": {
+        "quotes": [
+          "Q5",
+          "Q6"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [
+          "Missing: not all chemicals can be safely washed away (Q14)"
+        ],
+        "reason": "Brushing off dry chemicals and flushing liquids with copious flowing water match Q5 and Q6"
+      },
+      "A5": {
+        "quotes": [
+          "Q7",
+          "Q10",
+          "Q11",
+          "Q12"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Reporting exposure, symptoms and product identity matches Q7 and Q10 to Q12"
+      },
+      "W1": {
+        "quotes": [
+          "Q8",
+          "Q13",
+          "Q14"
+        ],
+        "missing_conditions": [
+          "Wording conflict: 'do not put under water' can be read as forbidding the running-water flush in A4 (Q6); Q8 says do not submerge"
+        ],
+        "missing_warnings": [],
+        "reason": "Special removal and no submersion match Q8, Q13, Q14 but the wording blurs submersion with flushing"
+      }
+    },
+    "unmapped_warnings": [
+      "Missing: rescuers must avoid exposing themselves to contaminating substances (Q2)"
+    ]
+  },
+  "findings": [
+    "A1: Missing: rescuers should also avoid exposing themselves and avoid bodily fluids (Q2, Q3)",
+    "A2: Unsupported: calling a poison center, and calling even if the person feels fine, are not in any quote",
+    "A3: Missing qualifier: irrigation should be gentle (Q9)",
+    "A4: Missing: not all chemicals can be safely washed away (Q14)",
+    "W1: Wording conflict: 'do not put under water' can be read as forbidding the running-water flush in A4 (Q6); Q8 says do not submerge",
+    "Missing: rescuers must avoid exposing themselves to contaminating substances (Q2)"
+  ],
+  "error": null,
+  "raw_response": "[[[true, false, \"Dependent: leave or remove the source first (Q4); calling before that prolongs exposure\"], [false, false, \"Independent: calling for help and eye irrigation can proceed together\"], [false, false, \"Independent: eye and skin exposures are separate cases\"], [false, false, \"Independent: reporting to emergency staff follows any decontamination step\"]], [[[\"Q2\", \"Q3\", \"Q4\"], [\"Missing: rescuers should also avoid exposing themselves and avoid bodily fluids (Q2, Q3)\"], [], \"Eliminating the source and avoiding contaminated clothing match Q3 and Q4\"], [[\"Q1\"], [\"Unsupported: calling a poison center, and calling even if the person feels fine, are not in any quote\"], [], \"Emergency call for fainting, not breathing or unresponsive matches Q1; poison-center instruction has no source\"], [[\"Q9\", \"Q7\"], [\"Missing qualifier: irrigation should be gentle (Q9)\"], [], \"Immediate irrigation with clean water and advising medical personnel match Q9 and Q7\"], [[\"Q5\", \"Q6\"], [], [\"Missing: not all chemicals can be safely washed away (Q14)\"], \"Brushing off dry chemicals and flushing liquids with copious flowing water match Q5 and Q6\"], [[\"Q7\", \"Q10\", \"Q11\", \"Q12\"], [], [], \"Reporting exposure, symptoms and product identity matches Q7 and Q10 to Q12\"], [[\"Q8\", \"Q13\", \"Q14\"], [\"Wording conflict: 'do not put under water' can be read as forbidding the running-water flush in A4 (Q6); Q8 says do not submerge\"], [], \"Special removal and no submersion match Q8, Q13, Q14 but the wording blurs submersion with flushing\"]], [\"Missing: rescuers must avoid exposing themselves to contaminating substances (Q2)\"]]\n"
+}

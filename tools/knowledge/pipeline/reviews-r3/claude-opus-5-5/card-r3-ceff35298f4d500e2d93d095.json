@@ -1,0 +1,85 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "ec26dfb06a37ea213f2410d4d13405409ded60e99c1b955a74017c920378bbe5",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "61e8a535827d824c6e247c5ffc6da20851bb840c5d5c5fa339284e70ba18b11e",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "A1 when to call for help and A2 medicine supply are independent"
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "A2 medicine supply and A3 medical ID and telling helpers are independent"
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [
+          "'First known seizure' as a call trigger is not in the quotes",
+          "Q1 calls for rapid transfer whenever the seizure continues; making that call conditional on not knowing their plan weakens Q1",
+          "'Do not wake as usual afterward' differs from Q1's 'does not wake up between seizures'"
+        ],
+        "missing_warnings": [
+          "Missing: monitor the airway while arranging transfer (Q1)"
+        ],
+        "reason": "Repeated seizures without waking are supported; the continuing-seizure trigger is qualified without support"
+      },
+      "A2": {
+        "quotes": [
+          "Q2",
+          "Q3",
+          "Q7"
+        ],
+        "missing_conditions": [
+          "Omits the 3-day supply quantity (Q3)",
+          "Omits that the supply is carried when you leave your house (Q3)"
+        ],
+        "missing_warnings": [],
+        "reason": "Waterproof storage, taking medicine on time and keeping provider and pharmacy numbers match Q2, Q3 and Q7"
+      },
+      "A3": {
+        "quotes": [
+          "Q4",
+          "Q5",
+          "Q6"
+        ],
+        "missing_conditions": [
+          "'Seizure plan' is not named in the quotes; Q6 says talk with people about what to do if you have a seizure"
+        ],
+        "missing_warnings": [],
+        "reason": "Medical alert ID and preparing family, friends and shelter responders match Q4, Q5 and Q6"
+      }
+    },
+    "unmapped_warnings": [
+      "Missing: if the person keeps seizing or does not wake between seizures, arrange rapid transfer and monitor the airway (Q1)",
+      "Missing: carry a 3-day supply of medicine when leaving home (Q3)"
+    ]
+  },
+  "findings": [
+    "A1: 'First known seizure' as a call trigger is not in the quotes",
+    "A1: Q1 calls for rapid transfer whenever the seizure continues; making that call conditional on not knowing their plan weakens Q1",
+    "A1: 'Do not wake as usual afterward' differs from Q1's 'does not wake up between seizures'",
+    "A1: Missing: monitor the airway while arranging transfer (Q1)",
+    "A2: Omits the 3-day supply quantity (Q3)",
+    "A2: Omits that the supply is carried when you leave your house (Q3)",
+    "A3: 'Seizure plan' is not named in the quotes; Q6 says talk with people about what to do if you have a seizure",
+    "Missing: if the person keeps seizing or does not wake between seizures, arrange rapid transfer and monitor the airway (Q1)",
+    "Missing: carry a 3-day supply of medicine when leaving home (Q3)"
+  ],
+  "error": null,
+  "raw_response": "[[[false,false,\"A1 when to call for help and A2 medicine supply are independent\"],[false,false,\"A2 medicine supply and A3 medical ID and telling helpers are independent\"]],[[[\"Q1\"],[\"'First known seizure' as a call trigger is not in the quotes\",\"Q1 calls for rapid transfer whenever the seizure continues; making that call conditional on not knowing their plan weakens Q1\",\"'Do not wake as usual afterward' differs from Q1's 'does not wake up between seizures'\"],[\"Missing: monitor the airway while arranging transfer (Q1)\"],\"Repeated seizures without waking are supported; the continuing-seizure trigger is qualified without support\"],[[\"Q2\",\"Q3\",\"Q7\"],[\"Omits the 3-day supply quantity (Q3)\",\"Omits that the supply is carried when you leave your house (Q3)\"],[],\"Waterproof storage, taking medicine on time and keeping provider and pharmacy numbers match Q2, Q3 and Q7\"],[[\"Q4\",\"Q5\",\"Q6\"],[\"'Seizure plan' is not named in the quotes; Q6 says talk with people about what to do if you have a seizure\"],[],\"Medical alert ID and preparing family, friends and shelter responders match Q4, Q5 and Q6\"]],[\"Missing: if the person keeps seizing or does not wake between seizures, arrange rapid transfer and monitor the airway (Q1)\",\"Missing: carry a 3-day supply of medicine when leaving home (Q3)\"]]\n"
+}

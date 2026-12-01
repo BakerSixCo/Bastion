@@ -1,0 +1,73 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "ec26dfb06a37ea213f2410d4d13405409ded60e99c1b955a74017c920378bbe5",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "53d39ad39cfe428dfcfefcb2d7d1d787ee8d85adc71b386397db7d661657652d",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Placement and testing/replacement are independent instructions"
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Testing/replacement and interconnection/waking others are independent"
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Bedrooms, outside sleeping areas, every level including basement match Q1"
+      },
+      "A2": {
+        "quotes": [
+          "Q3",
+          "Q4",
+          "Q5"
+        ],
+        "missing_conditions": [
+          "Replacement at 20 years is wrong; Q4 and Q5 say replace alarms at 10 years old or older"
+        ],
+        "missing_warnings": [],
+        "reason": "Monthly test-button testing matches Q3; replacement age contradicts Q4, Q5"
+      },
+      "A3": {
+        "quotes": [
+          "Q2",
+          "Q6"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Interconnected alarms and someone to wake others match Q2, Q6"
+      },
+      "W1": {
+        "quotes": [
+          "Q7",
+          "Q8"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Get outside, stay outside, call from outside match Q7, Q8"
+      }
+    },
+    "unmapped_warnings": []
+  },
+  "findings": [
+    "A2: Replacement at 20 years is wrong; Q4 and Q5 say replace alarms at 10 years old or older"
+  ],
+  "error": null,
+  "raw_response": "[[[false,false,\"Placement and testing/replacement are independent instructions\"],[false,false,\"Testing/replacement and interconnection/waking others are independent\"]],[[[\"Q1\"],[],[],\"Bedrooms, outside sleeping areas, every level including basement match Q1\"],[[\"Q3\",\"Q4\",\"Q5\"],[\"Replacement at 20 years is wrong; Q4 and Q5 say replace alarms at 10 years old or older\"],[],\"Monthly test-button testing matches Q3; replacement age contradicts Q4, Q5\"],[[\"Q2\",\"Q6\"],[],[],\"Interconnected alarms and someone to wake others match Q2, Q6\"],[[\"Q7\",\"Q8\"],[],[],\"Get outside, stay outside, call from outside match Q7, Q8\"]],[]]\n"
+}

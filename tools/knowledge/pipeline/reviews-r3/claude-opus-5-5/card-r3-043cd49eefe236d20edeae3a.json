@@ -1,0 +1,121 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "ec26dfb06a37ea213f2410d4d13405409ded60e99c1b955a74017c920378bbe5",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "3d5273ae1f3d273d165dc168b1e99fe071145fae0e882f9ddcccd69a33e49738",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "A1 safe-source rule is conditional and stands alone; inspection in A2 does not depend on it"
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Inspection and screen/testing advice are independent checks"
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Testing advice and health-office/alternative-source advice do not depend on order; A1 already covers switching source"
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q8"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Contamination during collection/storage (Q1) and seeking an alternative safe source (Q8) support the line; clear-looking wording is a fair gloss"
+      },
+      "A2": {
+        "quotes": [
+          "Q3",
+          "Q4",
+          "Q5",
+          "Q11"
+        ],
+        "missing_conditions": [
+          "Q11 requires the first flush system and filter box themselves to be clean and in good condition; card only says to use a diverter",
+          "Q4 lid should also be lockable"
+        ],
+        "missing_warnings": [
+          "Q4 also guards against unauthorized access; not mentioned"
+        ],
+        "reason": "Roof/gutter check, sealed tank, tight lid and first-flush diversion are supported; droppings is an illustrative gloss of Q11 clean"
+      },
+      "A3": {
+        "quotes": [
+          "Q2",
+          "Q6",
+          "Q7"
+        ],
+        "missing_conditions": [
+          "Q2 says only 'this type of filter'; 'coarse screen catches leaves and dirt' is not stated in the quote",
+          "Q7 calls for periodic disinfection as well as testing after dry spells or maintenance; card says only check again"
+        ],
+        "missing_warnings": [],
+        "reason": "Testing before commissioning (Q6) and re-testing after dry spell/maintenance (Q7) supported; disinfection dropped"
+      },
+      "A4": {
+        "quotes": [
+          "Q1",
+          "Q8"
+        ],
+        "missing_conditions": [
+          "Q9 is about consulting local health authorities before draining the storage tank, not about how to test or treat water",
+          "The trigger 'waste from people or animals got into the water' is not stated in Q8"
+        ],
+        "missing_warnings": [
+          "Q9 consult local health authorities before draining the tank is missing"
+        ],
+        "reason": "Treat-before-drinking has Q1 support; health-office use misapplies Q9 and the fecal trigger is unsourced"
+      },
+      "W1": {
+        "quotes": [
+          "Q10"
+        ],
+        "missing_conditions": [
+          "Q10 covers all materials used, not only roof and tank (gutters, pipes, fittings omitted)",
+          "'Get it checked' if materials are unknown is not stated in Q10"
+        ],
+        "missing_warnings": [],
+        "reason": "Material safety supported by Q10; scope narrowed and the check step added without source"
+      }
+    },
+    "unmapped_warnings": [
+      "Rain collected for drinking should be treated/disinfected (Q1); card never states this directly",
+      "Periodic disinfection after long dry periods or maintenance (Q7)",
+      "Consult local health authorities before draining the storage tank (Q9)",
+      "Inspection hatch lid should be lockable to stop unauthorized access (Q4)"
+    ]
+  },
+  "findings": [
+    "A2: Q11 requires the first flush system and filter box themselves to be clean and in good condition; card only says to use a diverter",
+    "A2: Q4 lid should also be lockable",
+    "A2: Q4 also guards against unauthorized access; not mentioned",
+    "A3: Q2 says only 'this type of filter'; 'coarse screen catches leaves and dirt' is not stated in the quote",
+    "A3: Q7 calls for periodic disinfection as well as testing after dry spells or maintenance; card says only check again",
+    "A4: Q9 is about consulting local health authorities before draining the storage tank, not about how to test or treat water",
+    "A4: The trigger 'waste from people or animals got into the water' is not stated in Q8",
+    "A4: Q9 consult local health authorities before draining the tank is missing",
+    "W1: Q10 covers all materials used, not only roof and tank (gutters, pipes, fittings omitted)",
+    "W1: 'Get it checked' if materials are unknown is not stated in Q10",
+    "Rain collected for drinking should be treated/disinfected (Q1); card never states this directly",
+    "Periodic disinfection after long dry periods or maintenance (Q7)",
+    "Consult local health authorities before draining the storage tank (Q9)",
+    "Inspection hatch lid should be lockable to stop unauthorized access (Q4)"
+  ],
+  "error": null,
+  "raw_response": "[[[false, false, \"A1 safe-source rule is conditional and stands alone; inspection in A2 does not depend on it\"], [false, false, \"Inspection and screen/testing advice are independent checks\"], [false, false, \"Testing advice and health-office/alternative-source advice do not depend on order; A1 already covers switching source\"]], [[[\"Q1\", \"Q8\"], [], [], \"Contamination during collection/storage (Q1) and seeking an alternative safe source (Q8) support the line; clear-looking wording is a fair gloss\"], [[\"Q3\", \"Q4\", \"Q5\", \"Q11\"], [\"Q11 requires the first flush system and filter box themselves to be clean and in good condition; card only says to use a diverter\", \"Q4 lid should also be lockable\"], [\"Q4 also guards against unauthorized access; not mentioned\"], \"Roof/gutter check, sealed tank, tight lid and first-flush diversion are supported; droppings is an illustrative gloss of Q11 clean\"], [[\"Q2\", \"Q6\", \"Q7\"], [\"Q2 says only 'this type of filter'; 'coarse screen catches leaves and dirt' is not stated in the quote\", \"Q7 calls for periodic disinfection as well as testing after dry spells or maintenance; card says only check again\"], [], \"Testing before commissioning (Q6) and re-testing after dry spell/maintenance (Q7) supported; disinfection dropped\"], [[\"Q1\", \"Q8\"], [\"Q9 is about consulting local health authorities before draining the storage tank, not about how to test or treat water\", \"The trigger 'waste from people or animals got into the water' is not stated in Q8\"], [\"Q9 consult local health authorities before draining the tank is missing\"], \"Treat-before-drinking has Q1 support; health-office use misapplies Q9 and the fecal trigger is unsourced\"], [[\"Q10\"], [\"Q10 covers all materials used, not only roof and tank (gutters, pipes, fittings omitted)\", \"'Get it checked' if materials are unknown is not stated in Q10\"], [], \"Material safety supported by Q10; scope narrowed and the check step added without source\"]], [\"Rain collected for drinking should be treated/disinfected (Q1); card never states this directly\", \"Periodic disinfection after long dry periods or maintenance (Q7)\", \"Consult local health authorities before draining the storage tank (Q9)\", \"Inspection hatch lid should be lockable to stop unauthorized access (Q4)\"]]\n"
+}

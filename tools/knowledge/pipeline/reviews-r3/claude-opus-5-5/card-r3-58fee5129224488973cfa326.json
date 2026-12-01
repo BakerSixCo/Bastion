@@ -1,0 +1,119 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "ec26dfb06a37ea213f2410d4d13405409ded60e99c1b955a74017c920378bbe5",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "74baed82f17054748cc3237665b9709e120dded36253ae49974a883cdc37360f",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent: recognizing signs and measuring are separate facts"
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent: emergency call criteria do not depend on a meter reading"
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Different conditions: severe/unresponsive versus alert with a low reading"
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Alternatives by whether a reading is available"
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q2",
+          "Q3",
+          "Q4"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Shaky, dizzy, confused and rapid onset supported; Q2 also notes symptoms vary between people"
+      },
+      "A2": {
+        "quotes": [
+          "Q5",
+          "Q6"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Measuring with a blood glucose meter when symptoms appear supported"
+      },
+      "A3": {
+        "quotes": [
+          "Q1",
+          "Q7",
+          "Q8",
+          "Q9"
+        ],
+        "missing_conditions": [
+          "'Seizure' as a trigger is not in the quotes; Q1 names fainting, not breathing or unresponsive"
+        ],
+        "missing_warnings": [
+          "Missing: give glucagon if available and call 911 immediately after, or if there is no glucagon kit (Q9)"
+        ],
+        "reason": "Passing out and inability to self-treat supported; glucagon step omitted"
+      },
+      "A4": {
+        "quotes": [
+          "Q10",
+          "Q11",
+          "Q12"
+        ],
+        "missing_conditions": [
+          "Q11 requires the person can speak and swallow; card says alert and can swallow",
+          "Q10 says repeat treatment until glucose returns to target range; card says only check again"
+        ],
+        "missing_warnings": [],
+        "reason": "Treat per plan with oral glucose and recheck broadly supported"
+      },
+      "A5": {
+        "quotes": [
+          "Q13"
+        ],
+        "missing_conditions": [
+          "'Set an emergency treatment plan yourself without waiting for medical advice' is unsupported and conflicts with Q12 (consult the care team on how to treat)"
+        ],
+        "missing_warnings": [],
+        "reason": "Treating a possible low without a reading is supported by Q13; self-made plan instruction is unsafe and unsourced"
+      },
+      "W1": {
+        "quotes": [
+          "Q11"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Oral treatment only if able to speak and swallow (Q11)"
+      }
+    },
+    "unmapped_warnings": [
+      "Missing: if the person cannot self-treat, give glucagon if available, then call 911 immediately, or call 911 if no glucagon kit (Q9)",
+      "Missing: severe hypoglycemia is dangerous and must be treated immediately (Q7)"
+    ]
+  },
+  "findings": [
+    "A3: 'Seizure' as a trigger is not in the quotes; Q1 names fainting, not breathing or unresponsive",
+    "A3: Missing: give glucagon if available and call 911 immediately after, or if there is no glucagon kit (Q9)",
+    "A4: Q11 requires the person can speak and swallow; card says alert and can swallow",
+    "A4: Q10 says repeat treatment until glucose returns to target range; card says only check again",
+    "A5: 'Set an emergency treatment plan yourself without waiting for medical advice' is unsupported and conflicts with Q12 (consult the care team on how to treat)",
+    "Missing: if the person cannot self-treat, give glucagon if available, then call 911 immediately, or call 911 if no glucagon kit (Q9)",
+    "Missing: severe hypoglycemia is dangerous and must be treated immediately (Q7)"
+  ],
+  "error": null,
+  "raw_response": "[[[false,false,\"Independent: recognizing signs and measuring are separate facts\"],[false,false,\"Independent: emergency call criteria do not depend on a meter reading\"],[false,false,\"Different conditions: severe/unresponsive versus alert with a low reading\"],[false,false,\"Alternatives by whether a reading is available\"]],[[[\"Q2\",\"Q3\",\"Q4\"],[],[],\"Shaky, dizzy, confused and rapid onset supported; Q2 also notes symptoms vary between people\"],[[\"Q5\",\"Q6\"],[],[],\"Measuring with a blood glucose meter when symptoms appear supported\"],[[\"Q1\",\"Q7\",\"Q8\",\"Q9\"],[\"'Seizure' as a trigger is not in the quotes; Q1 names fainting, not breathing or unresponsive\"],[\"Missing: give glucagon if available and call 911 immediately after, or if there is no glucagon kit (Q9)\"],\"Passing out and inability to self-treat supported; glucagon step omitted\"],[[\"Q10\",\"Q11\",\"Q12\"],[\"Q11 requires the person can speak and swallow; card says alert and can swallow\",\"Q10 says repeat treatment until glucose returns to target range; card says only check again\"],[],\"Treat per plan with oral glucose and recheck broadly supported\"],[[\"Q13\"],[\"'Set an emergency treatment plan yourself without waiting for medical advice' is unsupported and conflicts with Q12 (consult the care team on how to treat)\"],[],\"Treating a possible low without a reading is supported by Q13; self-made plan instruction is unsafe and unsourced\"],[[\"Q11\"],[],[],\"Oral treatment only if able to speak and swallow (Q11)\"]],[\"Missing: if the person cannot self-treat, give glucagon if available, then call 911 immediately, or call 911 if no glucagon kit (Q9)\",\"Missing: severe hypoglycemia is dangerous and must be treated immediately (Q7)\"]]\n"
+}

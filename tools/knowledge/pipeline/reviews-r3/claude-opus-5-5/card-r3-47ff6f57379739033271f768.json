@@ -1,0 +1,99 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "ec26dfb06a37ea213f2410d4d13405409ded60e99c1b955a74017c920378bbe5",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "f92a248faa8d95b6ba80f3c7968236f88c1f41bf37622b38adc0dba8ece3348a",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "A1 evacuation zone and orders and A2 family plan and kit are independent preparation steps"
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "A2 plan and kit and A3 checking updates are independent"
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "A3 updates and A4 sheltering or returning home are independent"
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q2"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Checking the evacuation area with emergency officials and leaving immediately if ordered match Q1 and Q2"
+      },
+      "A2": {
+        "quotes": [
+          "Q3",
+          "Q4",
+          "Q5",
+          "Q11"
+        ],
+        "missing_conditions": [
+          "Kit list omits glasses alongside prescription medicines (Q11)"
+        ],
+        "missing_warnings": [],
+        "reason": "Family plan, kit and a copy of the plan match Q3, Q4 and Q5"
+      },
+      "A3": {
+        "quotes": [
+          "Q6",
+          "Q7"
+        ],
+        "missing_conditions": [
+          "'Local news' as an update source is not in Q6",
+          "Q7 describes the inland water as life-threatening, stronger than 'dangerous'"
+        ],
+        "missing_warnings": [],
+        "reason": "Weather office and emergency management office match Q6; storm surge description is broadly supported"
+      },
+      "A4": {
+        "quotes": [
+          "Q8",
+          "Q9"
+        ],
+        "missing_conditions": [
+          "Omits skylights from what to stay away from (Q8)"
+        ],
+        "missing_warnings": [],
+        "reason": "Staying away from windows and glass doors and returning only when officials say it is safe match Q8 and Q9"
+      },
+      "W1": {
+        "quotes": [
+          "Q10"
+        ],
+        "missing_conditions": [
+          "Omits 'drive only if necessary' (Q10)"
+        ],
+        "missing_warnings": [],
+        "reason": "Avoiding flooded roads and washed-out bridges matches Q10"
+      }
+    },
+    "unmapped_warnings": []
+  },
+  "findings": [
+    "A2: Kit list omits glasses alongside prescription medicines (Q11)",
+    "A3: 'Local news' as an update source is not in Q6",
+    "A3: Q7 describes the inland water as life-threatening, stronger than 'dangerous'",
+    "A4: Omits skylights from what to stay away from (Q8)",
+    "W1: Omits 'drive only if necessary' (Q10)"
+  ],
+  "error": null,
+  "raw_response": "[[[false,false,\"A1 evacuation zone and orders and A2 family plan and kit are independent preparation steps\"],[false,false,\"A2 plan and kit and A3 checking updates are independent\"],[false,false,\"A3 updates and A4 sheltering or returning home are independent\"]],[[[\"Q1\",\"Q2\"],[],[],\"Checking the evacuation area with emergency officials and leaving immediately if ordered match Q1 and Q2\"],[[\"Q3\",\"Q4\",\"Q5\",\"Q11\"],[\"Kit list omits glasses alongside prescription medicines (Q11)\"],[],\"Family plan, kit and a copy of the plan match Q3, Q4 and Q5\"],[[\"Q6\",\"Q7\"],[\"'Local news' as an update source is not in Q6\",\"Q7 describes the inland water as life-threatening, stronger than 'dangerous'\"],[],\"Weather office and emergency management office match Q6; storm surge description is broadly supported\"],[[\"Q8\",\"Q9\"],[\"Omits skylights from what to stay away from (Q8)\"],[],\"Staying away from windows and glass doors and returning only when officials say it is safe match Q8 and Q9\"],[[\"Q10\"],[\"Omits 'drive only if necessary' (Q10)\"],[],\"Avoiding flooded roads and washed-out bridges matches Q10\"]],[]]\n"
+}
