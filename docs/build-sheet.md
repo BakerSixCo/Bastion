@@ -204,3 +204,12 @@ with Meshtastic and ATAK").
     better GNSS, receive-only SDR for NOAA Weather Radio alerts, environment or radiation sensors, battery), cable or
     Bluetooth, case, cost and licensing (915 MHz ISM is licence-free within power limits; GMRS and ham transmit need
     licences). Study first (`field-pod-study-1`), after the phone MVP work in progress.
+11. **Wi-Fi between phones** (owner 2026-11-30, reserved for later): "let's reserve WiFi between phones for later
+    that would be a good way to transfer in the fields." Not approved yet; BASTION adds no phone-to-phone network code
+    beyond the approved read-only library server (CLAUDE.md "Sharing between phones"). Until LoRa radios arrive, mesh
+    tests use the PC's simulated radios over the USB cable.
+12. **Kit from phone to phone** (owner 2026-11-30, later): set up a new phone from another BASTION phone, no PC.
+    Files (apps, models, ZIMs, documents) can already move by Android's share sheet into BASTION's normal import; the
+    device-manager role is the PC-only step today (`adb dpm set-device-owner`). Android's welcome-screen QR setup could
+    replace it, with the first phone serving BASTION's APK on its local-only hotspot; that is phone-to-phone Wi-Fi
+    (decision 11), so it waits for that decision.
