@@ -182,6 +182,10 @@ JDK 25 — set `JAVA_HOME` to the installed Temurin 21
 - Android's ICU regex rejects some patterns the JVM accepts (a bare `}`), so JVM tests
   cannot prove a regex works: `RegexLiteralPortabilityTest` (JVM) and
   `RegexInitializationSmokeTest` (device) guard this.
+- **Pod and voice (owner 2026-12-01, "Yes" to the gap plan's six recommendations, `docs/build-sheet.md`):** the pod link
+  runs in `BastionService` as a `connectedDevice` foreground service. Speech input is push-to-talk with the on-device
+  recognizer only (`RECORD_AUDIO`); **no dictation into radio messages** (a transcript is model output). Directions
+  are spoken only with an offline voice (`nav/OfflineVoice`).
 - SMS / satellite SMS as a channel: on hold (owner). Long range = Starlink
   Mini bridging meshes.
 - Privacy: backups are off (`allowBackup=false` + extraction rules); keep

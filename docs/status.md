@@ -131,6 +131,30 @@ silent and says so on the navigation card ("No voice"); `<queries>` lists the TT
 `OfflineVoiceTest` (JVM) 3/3. **Tested on Galaxy S24+** (`OfflineVoiceDeviceTest`): Google speech engine, 51 English
 voices of which 9 installed offline, 23 online-only, 34 not downloaded; chosen `en-us-x-tpf-local`. Spoken directions in
 airplane mode during a real drive: not tested. Plan for the remaining gaps: `docs/gap-plan-2026-12-01.md` (Fable).
+**Gap plan, first pass (12-01; owner "Yes" to all downloads and six decisions, `docs/build-sheet.md`).**
+- **Toolchain:** AGP 8.7.3 → 8.13.2, compileSdk 35 → 36 (targetSdk 35 unchanged). valhalla-mobile needs 36;
+  Meshtastic `protobufs-android` needs 37 (AGP 9), so the pod will use its JVM build. Debug and release builds and
+  all JVM tests pass. Release APK arm64 36.7 MB (unchanged).
+- **Release smoke on the new R8, tested on emulator (debug-key-signed release build):** ZIM PASS (WikiMed,
+  20 results), PDF PASS (PdfBox text layer). AI: the script still expected an "Answer" button that release builds no
+  longer have (AI answers off since 11-30); now it checks that policy instead. The re-run with the new check was not
+  done. LiteRT-LM's native code is not exercised in release by this smoke. Also fixed: `release-smoke.ps1` failed at
+  once under Windows PowerShell 5.1 (`java -version` writes to stderr).
+- **Lint gate on:** 1 real bug fixed (BiometricPrompt without `USE_BIOMETRIC`: Settings' screen-lock gate would
+  throw), 84 reviewed findings baselined, warnings are errors. `ManifestPermissionsTest` lists every permission with
+  its reason. No app icon is set: an open gap.
+- **Dependency verification (SHA-256)** and **CI** (`.github/workflows/android.yml`: JVM tests + lint on every push;
+  pinned actions, no secrets). The first CI run has not been seen yet.
+- **Pod framing (3.5):** `mesh/pod/FrameCodec`, `PodTransport`, `FrameReader`; `FrameCodecTest` 7/7 (JVM; every split
+  point, debug text, corruption). Not tested with a radio.
+- **`.bmap` → MBTiles converter (2.3):** `tools/map-convert/bmap_to_mbtiles.py`, 3/3 tests. Sawtooths converted to
+  topo, land, elev and sat MBTiles (914 + 802 tiles, every tile in the packs). Not yet drawn by MapLibre.
+- **Screen-tour fixes:** the whole "cloudy" row toggles (`CalcUiTest`, emulator); each tab keeps its state, so Map
+  keeps its view (**tested on Galaxy S24+**: panned, Home, back to Map, same view); Back closes the route steps first
+  (code-reviewed + wiring test, not tried on the phone); packs read "Idaho state map", not "state-id"; release Ask no
+  longer says "the local AI may use" these passages.
+- JVM 326/0 (2 skipped). Compose UI tests 7/7 on the emulator. **On the S24+ they cannot run:** BASTION's kiosk
+  (lock task) stops the test screen from closing, so teardown hangs. `phone-check.ps1` now reports kiosk state.
 
 ### Cloud build session (2026-11-21, no emulator)
 

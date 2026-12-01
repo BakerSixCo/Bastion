@@ -132,6 +132,11 @@ else { Check 'Question text in log' (-not $leaky) 'release build logs no questio
 $cred = ((A shell 'dumpsys lock_settings') -split "`r?`n" | Where-Object { $_ -match 'CredentialType:' } | Select-Object -First 1) -replace '.*CredentialType:\s*', ''
 Info 'Screen lock' $(if ($cred -eq 'NONE') { 'none: anyone holding the phone can open it and BASTION''s device controls (set an app PIN or a screen lock)' } else { $cred.Trim() })
 
+# Kiosk (lock task). While LOCKED, Android will not let a test activity finish, so Compose UI tests hang at teardown
+# ("Activity never becomes requested state DESTROYED"; S24+ 12-01). Run UI tests on the emulator, not on a kiosk phone.
+$lockTask = ((A shell 'dumpsys activity activities') -split "`r?`n" | Where-Object { $_ -match 'mLockTaskModeState=' } | Select-Object -First 1) -replace '.*mLockTaskModeState=', ''
+Info 'Kiosk (lock task)' $(if ($lockTask.Trim() -eq 'LOCKED') { 'LOCKED: instrumented UI tests cannot run on this phone (run them on the emulator)' } else { $lockTask.Trim() })
+
 $df = (A shell df -h /data) -split "`n" | Select-Object -Last 1
 Info 'Storage' ($df -replace '\s+', ' ')
 
