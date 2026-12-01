@@ -510,3 +510,9 @@ machines (ranked 100%). "put splint" pulled an iPhone SIM guide and espresso par
    for a medical question unless the question names a device.
 3. Report before/after on the eval sets and the 3 phone questions, phone cost (ms per query on the emulator), and any
    case that got worse. FORUM/UNRATED rules unchanged. Search is the "read these" fallback while cards ship.
+4. **The filter feeds the AI (owner 11-30: "the results should be the filter that matches context while the ai
+   generates the result from those filtered references"):** passages below the meaning threshold are neither shown
+   nor passed to the model; both checked-answer search paths use the same filtered set. Do this in retrieval
+   (`LibraryStore` / ZIM search / re-ranker), not in `ai/CheckedAnswer.kt` (owner-gated): its checks stay exactly as
+   they are. Measure on `questions-v2` with `CheckedAnswerEvalTest`: shown answers, wrong among shown (read, not only
+   word-scored), and refusals, before and after; never loosen a check to raise the count.
