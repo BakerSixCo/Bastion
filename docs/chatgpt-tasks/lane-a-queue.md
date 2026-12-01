@@ -568,6 +568,8 @@ fails if a release-path log call includes the query. `tools/phone-check.ps1` now
 
 ## `ask-button-1`: put the answer action where people see it (found on the S24+, Claude 11-30)
 
+**Done by Claude 11-30 (owner testing live): skip this task.** Button and answer now come before the sources; label "AI answer from sources below".
+
 Owner asked several questions and only saw search results: "Answer from these sources" sits below every source passage
 in `AskScreen`, off screen on a phone. Put the answer control (and the model loading line) above the source list, or
 keep it pinned at the bottom of the screen while sources scroll. Same rules as now: nothing generated before the tap,
