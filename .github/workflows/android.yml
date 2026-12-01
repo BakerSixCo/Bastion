@@ -7,8 +7,10 @@ on:
   pull_request:
 permissions:
   contents: read
+# One run per branch: the push run and the pull-request run of the same change share a slot (two at once on an empty
+# cache got HTTP 429 from Maven Central, 12-01); a newer change cancels the older run.
 concurrency:
-  group: android-${{ github.ref }}
+  group: android-${{ github.head_ref || github.ref_name }}
   cancel-in-progress: true
 jobs:
   test:

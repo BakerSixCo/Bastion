@@ -14,12 +14,15 @@ internal data class DeviceReport(
     val facts: DeviceFacts,
     val verdict: DeviceVerdict,
     val measurements: DeviceMeasurementResult? = null,
+    /** Android's record of how BASTION last stopped (gap plan 5f); null when not read. */
+    val exits: List<AppExit>? = null,
 ) {
     fun toJson(): JSONObject = JSONObject()
         .put("schemaVersion", 1)
         .put("facts", facts.toJson())
         .put("verdict", verdict.toJson())
         .put("measurements", measurements?.toJson() ?: JSONObject.NULL)
+        .put("exits", ExitHistory.toJson(exits))
 
     fun summary(): String = buildString {
         for (line in facts.describeLines()) appendLine(line)
@@ -29,6 +32,8 @@ internal data class DeviceReport(
         for (line in measurements?.describeLines() ?: listOf("Optional measurements have not been run.")) {
             appendLine(line)
         }
+        appendLine()
+        for (line in ExitHistory.describeLines(exits, facts.sdk)) appendLine(line)
     }.trimEnd()
 }
 

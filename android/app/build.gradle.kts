@@ -85,6 +85,9 @@ android {
         warningsAsErrors = true
         abortOnError = true
         checkDependencies = false
+        // "A newer version is available" checks ask the network and change with the date, so CI (online) and the PC
+        // (offline) disagree (CI run 12-01). Versions are pinned on purpose and moved under the two-week rule.
+        disable += setOf("GradleDependency", "NewerVersionAvailable", "AndroidGradlePluginVersion")
     }
     packaging {
         // Compress native libraries inside the APK (smaller sideload file; Android extracts

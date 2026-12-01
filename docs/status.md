@@ -135,16 +135,21 @@ airplane mode during a real drive: not tested. Plan for the remaining gaps: `doc
 - **Toolchain:** AGP 8.7.3 → 8.13.2, compileSdk 35 → 36 (targetSdk 35 unchanged). valhalla-mobile needs 36;
   Meshtastic `protobufs-android` needs 37 (AGP 9), so the pod will use its JVM build. Debug and release builds and
   all JVM tests pass. Release APK arm64 36.7 MB (unchanged).
-- **Release smoke on the new R8, tested on emulator (debug-key-signed release build):** ZIM PASS (WikiMed,
-  20 results), PDF PASS (PdfBox text layer). AI: the script still expected an "Answer" button that release builds no
-  longer have (AI answers off since 11-30); now it checks that policy instead. The re-run with the new check was not
-  done. LiteRT-LM's native code is not exercised in release by this smoke. Also fixed: `release-smoke.ps1` failed at
-  once under Windows PowerShell 5.1 (`java -version` writes to stderr).
+- **Release smoke on the new R8, tested on emulator (debug-key-signed release build):** PASS on all three: ZIM
+  (WikiMed search), PDF (PdfBox text layer), AI (release Ask retrieves this run's PDF and offers no AI-written answer,
+  per AiAnswerPolicy). LiteRT-LM's native code is not exercised in release by this smoke. Getting there fixed three
+  things: `release-smoke.ps1` failed at once under Windows PowerShell 5.1 (`java -version` writes to stderr); its AI
+  step still expected the "Answer" button release builds dropped on 11-30; and Ask, now keeping its scroll between
+  tabs, opened new results scrolled down (a new search now starts at the top).
 - **Lint gate on:** 1 real bug fixed (BiometricPrompt without `USE_BIOMETRIC`: Settings' screen-lock gate would
   throw), 84 reviewed findings baselined, warnings are errors. `ManifestPermissionsTest` lists every permission with
   its reason. No app icon is set: an open gap.
 - **Dependency verification (SHA-256)** and **CI** (`.github/workflows/android.yml`: JVM tests + lint on every push;
-  pinned actions, no secrets). The first CI run has not been seen yet.
+  pinned actions, no secrets). First runs: checksums regenerated from a refreshed cache (3 parent POMs were missing);
+  Maven Central rate-limited two parallel runs (HTTP 429), so push and PR runs now share one slot; lint's online
+  "newer version" checks turned off (they differ online and offline). JVM tests passed on Linux.
+- **Version code** from the commit time (29 936 016 today) and **exit record** in Phone check (last 10 exits from
+  Android's record, no message text): JVM-tested, not yet looked at on a phone.
 - **Pod framing (3.5):** `mesh/pod/FrameCodec`, `PodTransport`, `FrameReader`; `FrameCodecTest` 7/7 (JVM; every split
   point, debug text, corruption). Not tested with a radio.
 - **`.bmap` → MBTiles converter (2.3):** `tools/map-convert/bmap_to_mbtiles.py`, 3/3 tests. Sawtooths converted to
@@ -153,7 +158,7 @@ airplane mode during a real drive: not tested. Plan for the remaining gaps: `doc
   keeps its view (**tested on Galaxy S24+**: panned, Home, back to Map, same view); Back closes the route steps first
   (code-reviewed + wiring test, not tried on the phone); packs read "Idaho state map", not "state-id"; release Ask no
   longer says "the local AI may use" these passages.
-- JVM 326/0 (2 skipped). Compose UI tests 7/7 on the emulator. **On the S24+ they cannot run:** BASTION's kiosk
+- JVM 331/0 (2 skipped). Compose UI tests 7/7 on the emulator. **On the S24+ they cannot run:** BASTION's kiosk
   (lock task) stops the test screen from closing, so teardown hangs. `phone-check.ps1` now reports kiosk state.
 
 ### Cloud build session (2026-11-21, no emulator)
