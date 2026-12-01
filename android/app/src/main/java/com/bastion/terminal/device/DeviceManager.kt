@@ -138,12 +138,17 @@ val alias = ComponentName(c.packageName, c.packageName + ".HomeAlias")
         return found
     }
 
-    /** Brings back any call, text or contacts app an older BASTION hid (runs at every start through [refreshKiosk]). */
+    /**
+     * Brings back any call, text or contacts app that is hidden (runs at every start through [refreshKiosk]). Asks
+     * Android, not BASTION's own record: the wipe PIN erases that record, and an older BASTION hid these apps.
+     */
     fun restorePhoneApps(c: Context): Int {
         if (!isOwner(c)) return 0
         val hidden = HashSet(hiddenApps(c))
-        val back = hidden.intersect(phoneApps(c)).count { pkg ->
-            runCatching { dpm(c).setApplicationHidden(admin(c), pkg, false) }.isSuccess.also { if (it) hidden -= pkg }
+        val back = phoneApps(c).count { pkg ->
+            runCatching {
+                dpm(c).isApplicationHidden(admin(c), pkg) && dpm(c).setApplicationHidden(admin(c), pkg, false)
+            }.getOrDefault(false).also { if (it) hidden -= pkg }
         }
         if (back > 0) {
             hiddenPrefs(c).edit().putStringSet("hidden", hidden).apply()
