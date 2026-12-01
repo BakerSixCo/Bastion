@@ -22,7 +22,7 @@ class ExitHistoryTest {
             ApplicationExitInfo.REASON_INITIALIZATION_FAILURE to "failed to start",
             ApplicationExitInfo.REASON_PERMISSION_CHANGE to "a permission changed",
             ApplicationExitInfo.REASON_EXCESSIVE_RESOURCE_USAGE to "used too many resources",
-            ApplicationExitInfo.REASON_USER_REQUESTED to "stopped from the app list",
+            ApplicationExitInfo.REASON_USER_REQUESTED to "force-stopped or closed from Recents",
             ApplicationExitInfo.REASON_USER_STOPPED to "stopped by the user",
             ApplicationExitInfo.REASON_DEPENDENCY_DIED to "something it needs stopped",
             ApplicationExitInfo.REASON_OTHER to "other",

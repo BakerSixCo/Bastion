@@ -149,7 +149,7 @@ airplane mode during a real drive: not tested. Plan for the remaining gaps: `doc
   Maven Central rate-limited two parallel runs (HTTP 429), so push and PR runs now share one slot; lint's online
   "newer version" checks turned off (they differ online and offline). JVM tests passed on Linux.
 - **Version code** from the commit time (29 936 016 today) and **exit record** in Phone check (last 10 exits from
-  Android's record, no message text): JVM-tested, not yet looked at on a phone.
+  Android's record, no message text): JVM-tested; the exit list **checked on Galaxy S24+** (shows today's updates and test force-stops).
 - **Pod framing (3.5):** `mesh/pod/FrameCodec`, `PodTransport`, `FrameReader`; `FrameCodecTest` 7/7 (JVM; every split
   point, debug text, corruption). Not tested with a radio.
 - **`.bmap` → MBTiles converter (2.3):** `tools/map-convert/bmap_to_mbtiles.py`, 3/3 tests. Sawtooths converted to
