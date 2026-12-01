@@ -62,7 +62,6 @@ fun AskScreen(
         modifier.fillMaxSize().padding(16.dp),
         verticalArrangement = Arrangement.spacedBy(12.dp),
     ) {
-        item { Text("Ask", style = MaterialTheme.typography.headlineMedium) }
         item {
             Card {
                 Text(

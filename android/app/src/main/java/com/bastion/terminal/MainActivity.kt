@@ -1,5 +1,6 @@
 package com.bastion.terminal
 
+import android.content.Intent
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -15,6 +16,12 @@ class MainActivity : ComponentActivity() {
                 BastionApp()
             }
         }
+    }
+
+    /** BASTION is the home screen and the Home button was pressed: show Home (singleTask, like a launcher). */
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        if (intent.hasCategory(Intent.CATEGORY_HOME)) com.bastion.terminal.ui.HomePress.count.value++
     }
 
     override fun onResume() {

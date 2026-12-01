@@ -52,11 +52,12 @@ class PhoneAppsKeptTest {
 
     @Test
     fun homeOffersPhoneAndMessages() {
-        val home = read("ui/HomeScreen.kt")
-        assertTrue("Home must show PhoneAndTextCard", "PhoneAndTextCard()" in home)
-        assertTrue("Phone button opens the dialer", "Intent(Intent.ACTION_DIAL)" in home)
-        assertTrue("Messages button opens the messaging app", "Intent.CATEGORY_APP_MESSAGING" in home)
-        assertTrue("Settings button opens Android Settings", "Settings.ACTION_SETTINGS" in home)
+        assertTrue("Home shows the Apps grid", "AppsGrid(" in read("ui/HomeScreen.kt"))
+        val apps = read("ui/AppsGrid.kt")
+        assertTrue("Phone tile opens the dialer", "Intent(Intent.ACTION_DIAL)" in apps)
+        assertTrue("Messages tile opens the messaging app", "Intent.CATEGORY_APP_MESSAGING" in apps)
+        assertTrue("Phone settings opens Android Settings, from BASTION Settings",
+            "Settings.ACTION_SETTINGS" in read("ui/SettingsScreen.kt") && "Text(\"Phone settings\")" in read("ui/SettingsScreen.kt"))
         val manifest = read("AndroidManifest.xml")
         assertTrue("manifest must query DIAL and SENDTO smsto", "android.intent.action.DIAL" in manifest && "smsto" in manifest)
     }
