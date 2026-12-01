@@ -41,6 +41,22 @@ Implemented (v0.1.0, `android/`):
 
 ## Test evidence
 
+### First physical phone — Galaxy S24+ (2026-11-30)
+
+SM-S926U1, Snapdragon 8 Gen 3, Android 17 / One UI 9.0 (patch 2026-10-05), 12 GB advertised (11.6 GB usable), 223 GB.
+Set up offline with no accounts, then `tools/provision.ps1` over USB (debug build of `c45b9c3`).
+- **Tested on Galaxy S24+:** BASTION became device owner; "Install kit apps" installed Meshtastic 2.8.4 (F-Droid),
+  ATAK-CIV 5.5.1.8 and Kiwix 4.0.1 silently; "Apply setup" granted their permissions and made BASTION the home screen.
+  The kit copy (19 ZIMs, 301 documents, both models, 10 map packs; 179 GB left) needed two script fixes found here:
+  document subfolders and map packs were not copied (`7a99ce9`, `084852b`).
+- **Tested on Galaxy S24+ with simulated radio:** the phone's Meshtastic linked over the USB cable (`adb reverse`
+  tcp:4403 to a PC forwarder piping into WSL Sim A; WSL's localhost forwarding refused Windows connections that day).
+  Sim B sent on LongFast; the message appeared in BASTION's inbox; a typed reply through Meshtastic's reply action
+  (`mesh-reply-1`) was received at Sim B from the phone's node `!cc00000a` with the exact text. Real LoRa radios: not
+  yet owned, untested.
+- **Not tested yet on the phone:** model import and Ask, map drawing and routes, ZIM search, PDF import, TAK link,
+  phone-to-phone sharing (one phone so far), the release build.
+
 ### Cloud build session (2026-11-21, no emulator)
 
 | Claim | Status |
