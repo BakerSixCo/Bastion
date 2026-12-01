@@ -678,10 +678,14 @@ private fun MapView(store: MapPacks, packs: List<MapPack>, modifier: Modifier) {
                             colors = androidx.compose.material3.ButtonDefaults.buttonColors(containerColor = Color(0xFFB71C1C)),
                             modifier = Modifier.weight(1f).height(56.dp),
                         ) { Text("Blocked ahead", fontSize = 18.sp) }
-                        OutlinedButton(onClick = { rs.toggleVoice() }, modifier = Modifier.height(56.dp)) {
-                            Text(if (voiceOn) "Voice on" else "Voice off")
+                        // No offline voice: nothing is spoken (a network voice could send the words out), and it says so below.
+                        OutlinedButton(onClick = { rs.toggleVoice() }, enabled = rs.voiceNote.isEmpty(), modifier = Modifier.height(56.dp)) {
+                            Text(if (rs.voiceNote.isNotEmpty()) "No voice" else if (voiceOn) "Voice on" else "Voice off")
                         }
                         OutlinedButton(onClick = { rs.endNav() }, modifier = Modifier.height(56.dp)) { Text("End") }
+                    }
+                    if (rs.voiceNote.isNotEmpty()) {
+                        Text(rs.voiceNote, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                     }
                 }
             }

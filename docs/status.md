@@ -124,6 +124,13 @@ now turns the scrim off (its screens already keep clear of the bar) and the bar 
 check: `phone-check.ps1` reports the screen lock (INFO) and lists the bar colours as a person item;
 `HomeLayoutTest` guards the scrim line. Left as found: Upright, "Same as phone", Calculator on Home. phone-check: all
 automatic checks pass. **Not tested:** TalkBack, 200% font on the phone, the screen-lock prompt (the S24+ has no lock).
+**Route voice: offline voices only (gap plan 4a, 12-01).** `RouteSession` created `TextToSpeech` and set the language
+with no check that the voice works without a network; an online voice hands the words to another app that may send
+them out. Now `nav/OfflineVoice.pick` chooses only an installed voice that needs no network, and with none BASTION stays
+silent and says so on the navigation card ("No voice"); `<queries>` lists the TTS service (Android 11+).
+`OfflineVoiceTest` (JVM) 3/3. **Tested on Galaxy S24+** (`OfflineVoiceDeviceTest`): Google speech engine, 51 English
+voices of which 9 installed offline, 23 online-only, 34 not downloaded; chosen `en-us-x-tpf-local`. Spoken directions in
+airplane mode during a real drive: not tested. Plan for the remaining gaps: `docs/gap-plan-2026-12-01.md` (Fable).
 
 ### Cloud build session (2026-11-21, no emulator)
 

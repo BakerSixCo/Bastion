@@ -25,6 +25,10 @@
     <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
 
     <queries>
+        <!-- Text-to-speech engines (Android 11+ hides them otherwise); only an offline voice is used (nav/OfflineVoice). -->
+        <intent>
+            <action android:name="android.intent.action.TTS_SERVICE" />
+        </intent>
         <package android:name="org.kiwix.kiwixmobile" />
         <package android:name="com.geeksville.mesh" />
         <package android:name="com.atakmap.app.civ" />
