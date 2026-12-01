@@ -23,6 +23,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
+import androidx.activity.compose.BackHandler
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.Card
@@ -78,6 +79,7 @@ import com.bastion.terminal.link.LinkClient
 import com.bastion.terminal.link.TakContact
 import com.bastion.terminal.map.Dem
 import com.bastion.terminal.map.Geo
+import com.bastion.terminal.map.PackLabel
 import com.bastion.terminal.map.MapPack
 import com.bastion.terminal.map.Mgrs
 import com.bastion.terminal.map.MapPacks
@@ -317,7 +319,9 @@ private fun MapView(store: MapPacks, packs: List<MapPack>, modifier: Modifier) {
     var sharePin by remember { mutableStateOf<String?>(null) }
     var nearKind by remember { mutableStateOf("") }
     var nearList by remember { mutableStateOf<List<MapPacks.Place>?>(null) }
-    var showLegs by remember { mutableStateOf(false) }
+    var showLegs by rememberSaveable { mutableStateOf(false) }
+    // Back closes the route steps first, then leaves Map (screen tour 12-01: Back left Map with the steps open).
+    BackHandler(enabled = showLegs) { showLegs = false }
     var drive by rs::drive
     var vehicle by rs::vehicle
     val drives = rs.drives
@@ -836,7 +840,7 @@ private fun MapView(store: MapPacks, packs: List<MapPack>, modifier: Modifier) {
                     TextButton(onClick = {
                         cx = (Geo.x(p.west) + Geo.x(p.east)) / 2; cy = (Geo.y(p.north) + Geo.y(p.south)) / 2
                         zoom = ((p.topo?.maxZoom ?: 13) - 3).toDouble().coerceIn(minZoom, maxZoom); showLayers = false
-                    }) { Text("${p.name} — detail to zoom ${p.topo?.maxZoom ?: "-"}, built ${p.built}") }
+                    }) { Text("${PackLabel.of(p.name)} — detail to zoom ${p.topo?.maxZoom ?: "-"}, built ${p.built}") }
                 }
                 Text(
                     packs.map { it.credits }.filter { it.isNotBlank() }.distinct().joinToString(" ") + " Lines (roads, trails) appear when zoomed in.",
@@ -920,7 +924,7 @@ private fun MapView(store: MapPacks, packs: List<MapPack>, modifier: Modifier) {
 @Composable
 private fun DriveRouteInfo(route: RoadGraph.Route) {
     if (route.packsUsed.isNotEmpty()) {
-        Text("Road packs used · " + route.packsUsed.joinToString(", "), style = MaterialTheme.typography.bodySmall)
+        Text("Maps used · " + route.packsUsed.joinToString(", ") { PackLabel.of(it) }, style = MaterialTheme.typography.bodySmall)
     }
     Text(
         "Times assume speed limits and no traffic. The map does not know closures, washouts, snow, gates, road damage or private land.",

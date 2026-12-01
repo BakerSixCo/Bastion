@@ -137,7 +137,9 @@ fun AskScreen(
         if (s.passages.isNotEmpty()) {
             item {
                 Text(
-                    "Sources (${s.passages.size}) — these exact passages are what the local AI may use:",
+                    // Release builds write no AI answers (AiAnswerPolicy), so they do not say the AI may use these.
+                    if (com.bastion.terminal.ai.AiAnswerPolicy.generationAllowed) "Sources (${s.passages.size}) — these exact passages are what the local AI may use:"
+                    else "Sources (${s.passages.size}) — the passages that match, from your library and references:",
                     style = MaterialTheme.typography.labelLarge,
                 )
             }
@@ -169,7 +171,12 @@ private fun zimIntro(z: ZimState): String = when (z) {
     is ZimState.NoZim -> "No offline reference (ZIM) added — add one in Settings to search Wikipedia-style content."
 }
 
-private fun aiIntro(s: AiState): String = when (s) {
+/** Ask's intro in release builds, which write no answers of their own (card-first; AiAnswerPolicy). */
+internal const val RELEASE_ASK_INTRO =
+    "Ask shows a verified answer when one matches your question, and always the matching passages from your library " +
+        "and references, which you can open. It never writes answers of its own. Nothing leaves this phone."
+
+private fun aiIntro(s: AiState): String = if (!com.bastion.terminal.ai.AiAnswerPolicy.generationAllowed) RELEASE_ASK_INTRO else when (s) {
     is AiState.NoModel ->
         "Local AI is not installed. Ask searches your library and shows real matching passages — " +
             "retrieval only, no generated answers. Import a model in Settings to enable answers."

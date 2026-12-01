@@ -15,6 +15,15 @@ import java.io.File
 class NetworkGuardTest {
     private val src = sequenceOf(File("src/main/java"), File("app/src/main/java")).first { it.isDirectory }
 
+    /**
+     * Every source set that can reach an APK (gap plan 3.1 point 4, 2026-12-01): main and any build-type or flavour
+     * folder. Test-only network code (the PC simulator over TCP) lives in src/test, which never reaches an APK.
+     */
+    private val apkSources: List<File> = src.parentFile.parentFile.listFiles().orEmpty()
+        .filter { it.isDirectory && it.name != "test" && !it.name.startsWith("androidTest") && !it.name.startsWith("test") }
+        .flatMap { listOf(File(it, "java"), File(it, "kotlin")) }
+        .filter { it.isDirectory }
+
     private val networkApis = listOf(
         "java.net.", "javax.net.", "HttpURLConnection", "HttpsURLConnection", "okhttp", "OkHttp",
         "Socket(", "ServerSocket", "DatagramSocket", "URL(", "openConnection", "WebView", "ktor", "retrofit",
@@ -22,11 +31,18 @@ class NetworkGuardTest {
 
     @Test
     fun networkCodeLivesOnlyInTakClient() {
-        val offenders = src.walkTopDown().filter { it.isFile && it.extension == "kt" }
+        val offenders = apkSources.asSequence().flatMap { it.walkTopDown() }.filter { it.isFile && it.extension in setOf("kt", "java") }
             .filterNot { it.invariantSeparatorsPath.endsWith("link/TakClient.kt") }
             .flatMap { f -> networkApis.filter { f.readText().contains(it) }.map { "${f.name}: $it" } }
             .toList()
         assertEquals("network API used outside link/TakClient.kt", emptyList<String>(), offenders)
+    }
+
+    @Test
+    fun everyApkSourceSetIsScanned() {
+        val names = apkSources.map { it.parentFile.name }.toSet()
+        assertTrue("main is scanned", "main" in names)
+        assertFalse("test sources may hold the simulator client", names.any { it.startsWith("test") || it.startsWith("androidTest") })
     }
 
     @Test

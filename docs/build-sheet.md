@@ -219,3 +219,22 @@ with Meshtastic and ATAK").
     (c) release key created now (`~/.bastion/`, not in git; the owner backs it up); (d) the wipe PIN wipes the whole
     phone on device-owner phones; (e) "zero wrong" rules are certified as measured bounds (≤1% at 95% on fresh sealed
     sets; planted-error rounds of fixed size, a control ceiling, two consecutive passes, an expert audit sample).
+
+## Owner decisions, 2026-12-01
+
+Asked (gap plan `docs/gap-plan-2026-12-01.md` section 8): "Do you approve the downloads and all six of my
+recommendations, or do you want to pick item by item?" Owner: **"Yes"**.
+
+- **Downloads approved:** one online Gradle run for MapLibre Native 13.7.1 (OpenGL and Vulkan builds),
+  valhalla-mobile 0.6.6 (+ valhalla-models), androidx benchmark / profileinstaller / baseline-profile 1.4.1,
+  `lint-gradle`, and AGP + SDK platform 36 if they are needed; then `org.meshtastic:protobufs` 2.8.2, Meshtastic SDK
+  0.2.0 (comparison only, never in the APK) and `usb-serial-for-android` 3.12.0 (JitPack, scoped to that one group,
+  after dependency verification is in place).
+- **Valhalla gate:** at least 1 legal route on every one of the 14 trips (alternates shown when Valhalla finds them),
+  peak PSS ≤ 400 MB for the worst trip with the rest of the app loaded.
+- **Pod service type:** `FOREGROUND_SERVICE_CONNECTED_DEVICE` for the USB pod link in `BastionService`.
+- **Microphone:** `RECORD_AUDIO` for speech input, push-to-talk only, on-device recognizer only
+  (`createOnDeviceSpeechRecognizer`), never a wake word or always-listening.
+- **No dictation into radio messages:** a transcript is model output; mesh text stays "only text the user typed".
+- **CI:** GitHub Actions runs the JVM tests and lint on every push; no secrets, no release key in CI.
+- **Re-provisioning the S24+ with the release build** (erases BASTION's data once): later; Claude asks before doing it.

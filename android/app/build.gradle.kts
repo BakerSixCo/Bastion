@@ -10,7 +10,7 @@ android {
     // -PunitTestHeap=256m runs the JVM tests in a phone-size heap (StatePackRouteTest memory checks).
     testOptions.unitTests.all { t -> (project.findProperty("unitTestHeap") as String?)?.let { t.maxHeapSize = it } }
     namespace = "com.bastion.terminal"
-    compileSdk = 35
+    compileSdk = 36
 
     // Release signing key (owner 2026-11-30): never in git. Absent key -> unsigned release APK.
     val keystoreFile = (project.findProperty("bastion.keystore") as String?)?.let(::file)
@@ -70,6 +70,13 @@ android {
         compose = true
         // BuildConfig.DEBUG gates the guide's test-flow folder (guide/FlowStore): release builds never read it.
         buildConfig = true
+    }
+    // Lint gate (gap plan 5d): known issues are frozen in the baseline; any new warning or error fails the build.
+    lint {
+        baseline = file("lint-baseline.xml")
+        warningsAsErrors = true
+        abortOnError = true
+        checkDependencies = false
     }
     packaging {
         // Compress native libraries inside the APK (smaller sideload file; Android extracts

@@ -6,6 +6,8 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material3.Card
@@ -21,6 +23,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
@@ -62,9 +65,15 @@ fun BleachCalculator(modifier: Modifier = Modifier) {
                     FilterChip(selected = strength == s, onClick = { strength = s }, label = { Text(s.label) })
                 }
             }
-            Row(verticalAlignment = Alignment.CenterVertically) {
-                Checkbox(checked = cloudy, onCheckedChange = { cloudy = it })
-                Text("Water is cloudy, colored or very cold")
+            // The whole row is one toggle (Material: a checkbox and its label are one 48 dp target; screen tour 12-01
+            // found the words did nothing).
+            Row(
+                Modifier.fillMaxWidth().heightIn(min = 48.dp)
+                    .toggleable(value = cloudy, onValueChange = { cloudy = it }, role = Role.Checkbox),
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                Checkbox(checked = cloudy, onCheckedChange = null)
+                Text("Water is cloudy, colored or very cold", Modifier.padding(start = 8.dp))
             }
             if (result == null) {
                 Text("Enter an amount of water (more than 0, up to 1000).", color = MaterialTheme.colorScheme.error)

@@ -41,6 +41,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.saveable.rememberSaveableStateHolder
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
@@ -62,6 +63,10 @@ object HomePress {
 @Composable
 fun BastionApp() {
     var tab by rememberSaveable { mutableStateOf(Tab.HOME) }
+    // Each tab keeps its own saved state (map view, scroll, typed text) while another tab, Settings or a reader is
+    // open, like Navigation's back stack (screen tour 12-01: reopening Map jumped back to the phone mid-route).
+    // Declared before the early returns below so the saved states outlive those screens.
+    val tabStates = rememberSaveableStateHolder()
     var readerDocId by rememberSaveable { mutableLongStateOf(-1L) }
     var readerQuery by rememberSaveable { mutableStateOf("") }
     var readerZimPath by rememberSaveable { mutableStateOf<String?>(null) }
@@ -216,7 +221,7 @@ fun BastionApp() {
                 }
             }
             val page = Modifier.weight(1f).fillMaxHeight()
-            when (tab) {
+            tabStates.SaveableStateProvider(tab.name) { when (tab) {
                 Tab.HOME -> HomeScreen(
                     page,
                     onEmergency = { emergency = true },
@@ -247,7 +252,7 @@ fun BastionApp() {
                     },
                 )
                 Tab.LIBRARY -> LibraryScreen(page, onOpen = open)
-            }
+            } }
         }
     }
 }
