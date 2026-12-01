@@ -84,6 +84,14 @@ if (Test-Path $Kit) {
         foreach ($f in Get-ChildItem $docs -File) {
             Write-Host "Document: $($f.Name)"; A push $f.FullName "$docDir/$($f.Name)" | Select-Object -Last 1
         }
+        # Subfolders keep their names: docs\reference\ is the REFERENCE tier (SourceTier.REFERENCE_DOCS_PROVENANCE).
+        foreach ($d in Get-ChildItem $docs -Directory) {
+            Write-Host "Document folder: $($d.Name)"
+            A shell mkdir -p "$docDir/$($d.Name)" | Out-Null
+            foreach ($f in Get-ChildItem $d.FullName -File) {
+                A push $f.FullName "$docDir/$($d.Name)/$($f.Name)" | Select-Object -Last 1
+            }
+        }
     }
 } else {
     Write-Host "No kit folder at $Kit - skipping companion apps."
