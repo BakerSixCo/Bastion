@@ -165,3 +165,8 @@ Newest first. Three lines per cycle: health, actions, needs owner.
 - Health: NPU drained 22:48 (Energypedia and post-disaster done). GPU was on Wikipedia-Medicine enrichment with the reviewer calibration waiting.
 - Actions: moved the rest of Wikipedia-Medicine to the NPU (resumes the same file); the GPU now runs local-reviewer-2 calibration (round-three critical path). S24+ on-device evals recorded in status.md; phone-apps fix installed and verified.
 - Next: when the lanes send them, queue their GPU/NPU jobs (context-rerank-1 scoring); after calibration, freeze the runner and queue round three locally.
+
+## 12-01 06:25
+- Health: ChatGPT reset; A and B checked in and work (B committed context-rerank-1, now on card-hostile-gpt-2). C, D, E checked in, got the RETIRED stop and made no changes; their heartbeats said "working" because checkin.py wrote the heartbeat before reading STATUS (fixed: a retired lane now records "retired"). GPU had been idle since 23:04: the Gemma calibration wrote 24 of 25 valid reviews, exited 1 for the one timeout, and that blocked the Qwen job.
+- Actions: blessed context-rerank-1 (fixed its import under python -I); new tools/gpu/with_llama_server.py (local server for endpoint jobs, smoke-tested); GPU runs Qwen calibration, then 7,361 draft relevance labels; NPU scoring jobs queued unapproved: they need `tokenizers` installed (owner OK).
+- Next: review the Qwen calibration, freeze the runner, queue round three locally; audit 50 draft labels when they finish.

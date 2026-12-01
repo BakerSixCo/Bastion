@@ -63,12 +63,14 @@ def main():
     if f.returncode != 0:
         print(f"fetch failed: {f.stderr.strip()[:300]}")
         return 2
-    state = "done" if a.done else ("working" if a.task else "started")
+    folder = pathlib.Path(git("rev-parse", "--show-toplevel").stdout.strip()).name.lower()
+    status, retired = lane_status(WORKTREE_LANES[folder]) if folder in WORKTREE_LANES else ("", False)
+    # A retired lane's heartbeat says "retired", never "working" (12-01: C, D, E checked in and showed "working").
+    state = "retired" if retired else ("done" if a.done else ("working" if a.task else "started"))
     lane, msg = record(state, a.task)
     print(msg)
     if not lane:
         return 2
-    status, retired = lane_status(lane)
     if retired:
         print(status)
         print(RETIRED_NOTE)
