@@ -213,3 +213,9 @@ with Meshtastic and ATAK").
     device-manager role is the PC-only step today (`adb dpm set-device-owner`). Android's welcome-screen QR setup could
     replace it, with the first phone serving BASTION's APK on its local-only hotspot; that is phone-to-phone Wi-Fi
     (decision 11), so it waits for that decision.
+13. **Design audit decisions** (owner 2026-11-30: "Approve all five", `docs/design-audit-2026-11-30.md`; rules in
+    CLAUDE.md): (a) spike MapLibre Native + Valhalla and replace the custom renderer and driving router if they beat
+    the S24+ baseline and the 14 route trips; (b) the USB pod with Meshtastic's client API is the standard mesh path;
+    (c) release key created now (`~/.bastion/`, not in git; the owner backs it up); (d) the wipe PIN wipes the whole
+    phone on device-owner phones; (e) "zero wrong" rules are certified as measured bounds (≤1% at 95% on fresh sealed
+    sets; planted-error rounds of fixed size, a control ceiling, two consecutive passes, an expert audit sample).
