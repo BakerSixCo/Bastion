@@ -504,15 +504,21 @@ machines (ranked 100%). "put splint" pulled an iPhone SIM guide and espresso par
 1. **Cases first:** add these three to `ZimRetrievalEvalTest` (and its PC port) as new failure modes: wrong-sense
    sources (shin splints, soldering splint, hypothermia machines, device repair) must not be in the shown top 5.
    Keep the existing 14/14 and `RetrievalEvalTest` 13/13 (CLAUDE.md).
-2. **Fix by meaning:** re-rank candidate passages with the BGE-small embedding already exported for card matching
-   (`matcher-phone-1`, same ONNX file, same pinned revision), and treat known multiword terms ("shin splints",
-   condition names) as one unit (Lane C's MeSH linker, `chatgpt/mesh-link-1`). Device-repair ZIMs (iFixit) never rank
-   for a medical question unless the question names a device.
+2. **Fix by meaning, compared (Claude 11-30, revised after the owner asked for an honest view):** keep word search
+   (Xapian / BM25) for recall, then re-rank its top 20-30 candidates. Compare (a) the BGE-small bi-encoder already
+   exported for card matching (`matcher-phone-1`, same pinned ONNX), and (b) a **cross-encoder** that reads question and
+   passage together, which is the stronger tool for sense errors like splint vs shin splints:
+   `C:/Users/owner/StudioProjects/Bastion/tools/kit/pc-eval/models/ms-marco-MiniLM-L6-v2/` (owner-approved 11-30,
+   Apache-2.0, revision `233902d2`, SHA-256 in its `SOURCE.json` matching the publisher's LFS digests; `onnx/model.onnx`
+   fp32 91 MB for the PC, `onnx/model_qint8_arm64.onnx` 23 MB for the phone). Also: treat known multiword terms
+   ("shin splints") as one unit (Lane C's MeSH linker, `chatgpt/mesh-link-1`), and route a medical question to medical
+   sources (device-repair ZIMs such as iFixit only when the question names a device). Report each part's effect.
 3. Report before/after on the eval sets and the 3 phone questions, phone cost (ms per query on the emulator), and any
    case that got worse. FORUM/UNRATED rules unchanged. Search is the "read these" fallback while cards ship.
 4. **The filter feeds the AI (owner 11-30: "the results should be the filter that matches context while the ai
    generates the result from those filtered references"):** passages below the meaning threshold are neither shown
-   nor passed to the model; both checked-answer search paths use the same filtered set. Do this in retrieval
+   nor passed to the model, and the threshold is set on the build half so it **drops no right passage** (report recall
+   of the right passage at the cutoff; a cutoff that hides right sources is worse than none); both checked-answer search paths use the same filtered set. Do this in retrieval
    (`LibraryStore` / ZIM search / re-ranker), not in `ai/CheckedAnswer.kt` (owner-gated): its checks stay exactly as
    they are. Measure on `questions-v2` with `CheckedAnswerEvalTest`: shown answers, wrong among shown (read, not only
    word-scored), and refusals, before and after; never loosen a check to raise the count.

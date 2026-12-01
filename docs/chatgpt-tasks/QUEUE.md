@@ -208,6 +208,8 @@ Skills* 1987 (post-disaster ZIM); current ATP 4-02.11 2026 says never remove exc
 incomplete beside ATP 4-02.11 2026 (fallback ranking handles it); the USDA coyote guide's zoonosis list mixes pet-only
 parvovirus with rabies; the pistol TC's text layer is confirmed unusable (held).
 
+**11-30 19:45:** owner on the S24+: search matches words, not meaning ("splint" → shin splints). Lane B `context-rerank-1` moved first: word search for recall, then a meaning re-ranker (BGE-small bi-encoder vs a MiniLM cross-encoder; owner approved downloading the cross-encoder, Apache-2.0, pinned and hashed), medical questions to medical sources; the AI answers only from the filtered set, checks unchanged. Claude's honest view to the owner: this fixes wrong sources, not the measured ~50% wrong AI answers; cards stay the answer path.
+
 **11-30 18:45:** first physical phone (Galaxy S24+) set up: BASTION device owner, kit apps installed, maps copied, typed mesh reply verified over simulated radio, GPS fix in 62 s offline. Owner feedback: driving view with turn instructions and smoother map (Lane A `map-drive-1`), Android Auto study (Lane C `android-auto-study-1`), Location-off message bug (Lane A `gps-off-1`).
 
 **11-30 15:40:** owner approved Claude (Opus, not Fable) as a hostile reviewer for round three. The pipeline bars a model from reviewing its own family's drafts, and Fable drafted 248 of the 419 fixtures, so Claude reviews the 171 drafted by GPT alone (running now, blind, receipts hashed before key release). GPT reviews the 115 drafted by Fable alone (Lane B `card-hostile-gpt-2`); the 133 touched by both need two local families (Lane D `local-reviewer-2`: local reviews failed because the output cap cut their checklists short).
