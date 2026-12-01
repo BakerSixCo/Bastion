@@ -37,6 +37,8 @@ class PhoneAppsKeptTest {
         assertTrue("setLockTaskPackages only through refreshKiosk", dm.split("setLockTaskPackages(").size == 2)
         assertTrue("kiosk must refresh before locking", "DeviceManager.refreshKiosk(activity)" in read("ui/DeviceCard.kt"))
         assertTrue("every start repairs phone apps an older version hid", "restorePhoneApps(c)" in kiosk)
+        val restore = body(dm, "fun restorePhoneApps(")
+        assertTrue("repair asks Android, not the wipeable record", "isApplicationHidden(admin(c), pkg)" in restore)
     }
 
     @Test
@@ -54,6 +56,7 @@ class PhoneAppsKeptTest {
         assertTrue("Home must show PhoneAndTextCard", "PhoneAndTextCard()" in home)
         assertTrue("Phone button opens the dialer", "Intent(Intent.ACTION_DIAL)" in home)
         assertTrue("Messages button opens the messaging app", "Intent.CATEGORY_APP_MESSAGING" in home)
+        assertTrue("Settings button opens Android Settings", "Settings.ACTION_SETTINGS" in home)
         val manifest = read("AndroidManifest.xml")
         assertTrue("manifest must query DIAL and SENDTO smsto", "android.intent.action.DIAL" in manifest && "smsto" in manifest)
     }

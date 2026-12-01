@@ -6,6 +6,15 @@ end; they add no user-visible text.
 
 ---
 
+**Owner decision 11-30 (supersedes the versionCode rule below):** "Only when the term change". Ask again **only when the
+terms version changes**, not after every app update (standard practice: re-consent on a change of terms; asking at every
+update trains people to tap through). So: show the screen when (a) no acceptance is stored, or (b) the stored
+**terms version** is lower than the current one (`disclaimer_version`, an integer resource, now 1). An app update with
+the same terms shows nothing. Still record versionCode and versionName with each acceptance. Term 13 below is the
+owner-approved wording for this (Claude's draft, chosen by the owner 11-30). Tests: shown on first install; shown again
+after a terms-version increase; **not** shown after a versionCode increase with the same terms; not shown again for the
+same terms. On the emulator: screenshots after a fresh install and after a local terms-version bump (uncommitted).
+
 **Standard: clickwrap consent.** Terms shown clearly, an unticked box the user must tick, an explicit "I agree" button,
 and a record of the acceptance. Use the text below exactly as written; never edit or invent legal text. Put it in
 `res/values/strings` (`disclaimer_*`), not in code.
@@ -31,7 +40,7 @@ and a record of the acceptance. Use the text below exactly as written; never edi
 
 BASTION is a reference tool, not a doctor, rescuer or guide. It does not give medical, legal or other professional advice, and it does not diagnose or treat anyone. Its information can be wrong, incomplete or out of date. Maps and routes do not know about rivers, cliffs, closures, weather, private land or other hazards. Radio messages may not arrive. Call emergency services whenever you can reach them, and get trained help as soon as you can. You use BASTION at your own risk.
 
-## FULL TERMS (version 1) — VERBATIM
+## FULL TERMS (version 1) — VERBATIM (term 13 as changed by the owner 11-30)
 
 1. Not professional advice. BASTION provides general reference information for education and emergency preparedness. It is not medical, legal, survival or other professional advice, and it is not a substitute for professional care, training or judgment. Nothing in BASTION creates a doctor-patient or any other professional relationship.
 2. No guarantee of accuracy. Information in BASTION comes from third-party sources and may be wrong, incomplete, outdated or not right for your situation. AI-generated text, where present, can be wrong even when it cites sources. Always check the sources shown and use your own judgment.
@@ -45,7 +54,7 @@ BASTION is a reference tool, not a doctor, rescuer or guide. It does not give me
 10. Assumption of risk. You use BASTION voluntarily and at your own risk. You are responsible for your decisions and actions, and for the safety of anyone you assist.
 11. Where the law limits these terms. Some places do not allow certain warranty exclusions or liability limits. In those places, these terms apply to the fullest extent the law allows.
 12. Licence. BASTION is free software under the GNU General Public License version 3. The licence's own warranty disclaimer and limitation of liability (sections 15 and 16) also apply.
-13. Changes. These terms may change with updates. You will be asked to accept them again after each update.
+13. Changes. These terms may change with updates. When they change, you will be asked to accept the new terms before using BASTION again.
 
 **Done when:** the tests pass, it is shown on the emulator after a fresh install and after a versionCode bump, and the
 screenshots are in the report. Report as usual; do not change any other text.

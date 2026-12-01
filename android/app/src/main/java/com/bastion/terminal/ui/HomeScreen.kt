@@ -417,9 +417,10 @@ private fun PhoneAndTextCard() {
     }
     Card {
         Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-            Text("Phone and texts", style = MaterialTheme.typography.titleMedium)
+            Text("Phone, texts and settings", style = MaterialTheme.typography.titleMedium)
             Text(
-                "Opens this phone's own Phone and Messages apps. They need a cell signal; BASTION does not call or text.",
+                "Opens this phone's own Phone, Messages and Settings apps. Calls and texts need a cell signal; " +
+                    "BASTION does not call or text.",
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
@@ -432,6 +433,10 @@ private fun PhoneAndTextCard() {
                     onClick = { open(Intent.makeMainSelectorActivity(Intent.ACTION_MAIN, Intent.CATEGORY_APP_MESSAGING), "messaging") },
                     modifier = Modifier.heightIn(min = 48.dp),
                 ) { Text("Messages") }
+                OutlinedButton(
+                    onClick = { open(Intent(android.provider.Settings.ACTION_SETTINGS), "settings") },
+                    modifier = Modifier.heightIn(min = 48.dp),
+                ) { Text("Settings") }
             }
             missing?.let { Text(it, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.error) }
         }
