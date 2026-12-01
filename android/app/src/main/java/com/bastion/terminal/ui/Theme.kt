@@ -152,6 +152,10 @@ fun BastionTheme(content: @Composable () -> Unit) {
                 isAppearanceLightStatusBars = !dark
                 isAppearanceLightNavigationBars = !dark
             }
+            // No system scrim behind 3-button navigation: every screen keeps its content clear of the bar (Scaffold
+            // insets, safeDrawingPadding), so the bar shows BASTION's own background. With the scrim on, the S24+ drew
+            // a dark band under the light scheme (12-01). Android's edge-to-edge guidance for apps that pad their content.
+            window.isNavigationBarContrastEnforced = false
             // Before Android 15 the bars are not drawn behind the app: give them the app's background.
             if (Build.VERSION.SDK_INT < Build.VERSION_CODES.VANILLA_ICE_CREAM) {
                 @Suppress("DEPRECATION")

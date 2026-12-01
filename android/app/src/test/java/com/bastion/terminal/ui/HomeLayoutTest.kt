@@ -74,6 +74,7 @@ class HomeLayoutTest {
     fun homeButtonReturnsToHome() {
         assertTrue("singleTask, like a launcher", "android:launchMode=\"singleTask\"" in read("AndroidManifest.xml"))
         assertTrue("Home press resets to Home", "intent.hasCategory(Intent.CATEGORY_HOME)" in read("MainActivity.kt"))
+        assertTrue("no dark system scrim under the light scheme (S24+ 12-01)", "window.isNavigationBarContrastEnforced = false" in read("ui/Theme.kt"))
     }
 
     @Test

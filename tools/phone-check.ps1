@@ -127,6 +127,11 @@ $leaky = $leaks -match 'query=\[|titleLookup|zimArticles='
 if ($debuggable) { Info 'Question text in log' ("debug build: " + $(if ($leaky) { 'present (allowed in debug only)' } else { 'none seen' })) }
 else { Check 'Question text in log' (-not $leaky) 'release build logs no question words or titles' }
 
+# Who can change BASTION's device controls (12-01: the S24+ had no screen lock and no app PIN, so Settings shows them
+# to anyone holding the phone). The owner's choice, so INFO, not FAIL.
+$cred = ((A shell 'dumpsys lock_settings') -split "`r?`n" | Where-Object { $_ -match 'CredentialType:' } | Select-Object -First 1) -replace '.*CredentialType:\s*', ''
+Info 'Screen lock' $(if ($cred -eq 'NONE') { 'none: anyone holding the phone can open it and BASTION''s device controls (set an app PIN or a screen lock)' } else { $cred.Trim() })
+
 $df = (A shell df -h /data) -split "`n" | Select-Object -Last 1
 Info 'Storage' ($df -replace '\s+', ' ')
 
@@ -137,4 +142,5 @@ Write-Host '  - Mesh: Meshtastic linked to a simulated or real radio; a typed re
 Write-Host '  - Map: pan and zoom 10 s, then "adb shell dumpsys gfxinfo com.bastion.terminal" (target under 2% janky, 99th under 33 ms).'
 Write-Host '  - Ask: import a model, ask "How do I treat hypothermia?"; note load time, GPU or CPU, and what is shown.'
 Write-Host '  - Routing: a walking route and a driving route across two state packs.'
+Write-Host '  - Colours: Settings, Screen, Light: the bottom bar is light with a dark back button; Dark: the reverse (S24+ 12-01 drew a dark band).'
 if ($script:fails) { Write-Host "`n$($script:fails) check(s) failed."; exit 1 } else { Write-Host "`nAll automatic checks passed." }

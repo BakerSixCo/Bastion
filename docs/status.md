@@ -112,7 +112,18 @@ androidx.test set moved to 1.7.0 / Espresso 3.7.0 because 3.5–3.6 crash on And
 emulator** (API 37): Home order and headings, Quick Ask, colours follow the choice, Apps edit mode + Undo with a test
 list, Settings headings and the device-manager gate, gear/Back return Home. JVM 305/0 (2 skipped). Light and dark Home
 **seen on the emulator** (screenshots; the emulator's own launcher and System UI hang at 96% full storage, not
-BASTION). Installed on the S24+ (debug); **not yet checked on the S24+** (phone locked).
+BASTION). **Tested on Galaxy S24+ (Android 17, debug `bf7aeca1`, 12-01):** Home upright in the dark scheme (phone
+in dark mode): order, "Last known position, last fix 2 h ago" until a fix came, then "Your position ± 21 m"; Copy grid
+showed Android's own "Copied." and no second notice; the gear opened Settings, Back returned; Light switched
+everything at once; the device-manager gate showed the no-lock warning (the S24+ has **no screen lock and no app
+PIN**: its lock screen is a swipe); long-press Calculator → edit mode → × → "Removed Calculator." with Undo → Undo
+put it back (the first try timed out after 10 s and it was re-added through Add app); the keyboard left Quick Ask in
+view; Sideways showed two panes with the gear atop the rail; the Home button closed Settings and showed Home.
+**Found and fixed on the phone:** in Light the 3-button bar kept a dark band (Android's contrast scrim); BASTION
+now turns the scrim off (its screens already keep clear of the bar) and the bar matches both schemes. Became a
+check: `phone-check.ps1` reports the screen lock (INFO) and lists the bar colours as a person item;
+`HomeLayoutTest` guards the scrim line. Left as found: Upright, "Same as phone", Calculator on Home. phone-check: all
+automatic checks pass. **Not tested:** TalkBack, 200% font on the phone, the screen-lock prompt (the S24+ has no lock).
 
 ### Cloud build session (2026-11-21, no emulator)
 
