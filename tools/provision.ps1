@@ -18,6 +18,8 @@ param(
     [string]$Serial = '',
     [string]$Apk = '',
     [string]$Kit = (Join-Path $PSScriptRoot 'kit'),
+    # Map packs built by tools\map-build.ps1. A state pack with roads replaces the same state without them.
+    [string]$Maps = (Join-Path $PSScriptRoot 'maps'),
     # Put reference (.zim) files on the phone's SD card instead of its internal storage.
     [switch]$Sd
 )
@@ -95,6 +97,18 @@ if (Test-Path $Kit) {
     }
 } else {
     Write-Host "No kit folder at $Kit - skipping companion apps."
+}
+if (Test-Path $Maps) {
+    $mapDir = "/sdcard/Android/media/$pkg/maps"
+    A shell mkdir -p "$mapDir" | Out-Null
+    $packs = Get-ChildItem $Maps -File -Filter '*.bmap' | Where-Object { $_.BaseName -notmatch '^roadtest|roadsonly$' }
+    foreach ($f in $packs) {
+        # Skip state-xx.bmap when state-xx-roads.bmap is there: the phone would draw the same state twice.
+        if ($packs.BaseName -contains "$($f.BaseName)-roads") { continue }
+        Write-Host "Map pack: $($f.Name)"; A push $f.FullName "$mapDir/$($f.Name)" | Select-Object -Last 1
+    }
+} else {
+    Write-Host "No map folder at $Maps - skipping map packs."
 }
 
 A shell am start -n "$pkg/.MainActivity" | Out-Null
