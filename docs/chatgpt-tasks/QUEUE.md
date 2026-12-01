@@ -208,6 +208,8 @@ Skills* 1987 (post-disaster ZIM); current ATP 4-02.11 2026 says never remove exc
 incomplete beside ATP 4-02.11 2026 (fallback ranking handles it); the USDA coyote guide's zoonosis list mixes pet-only
 parvovirus with rabies; the pistol TC's text layer is confirmed unusable (held).
 
+**11-30 22:20:** owner: ChatGPT hit its 5-hour limit; condense to two channels. **Lane A** (Android) unchanged. **Lane B** becomes the one PC lane and takes Lane C's open work: `context-rerank-1` → `card-hostile-gpt-2` → `build-verify-1` → `valhalla-spike-1` (resumed in place) → `matcher-zero-wrong-1` → `planted-protocol-2` → `android-auto-study-1` → kit tasks. Lane C retired; its sealed round-three key stays in its worktree Git metadata, and Lane B is barred from it (blind reviewer). Claude finishes Lane D's `local-reviewer-2` on the GPU queue. Nothing dropped.
+
 **11-30 22:00:** owner: decommission Lanes D and E to save tokens. Lane D finishes `local-reviewer-2` to its freeze (round-two calibration, frozen runner + GPU command), then stops; Claude runs round three's local reviews on the GPU queue and scores round three with the committed scorer. `build-verify-1` (critical) moved to Lane C after `valhalla-spike-1`. Lane E stops now; the card factory is paused until the planted-error test qualifies (no card ships before then); its unfinished source tasks (`kit-30`, `kit-31`, `kit-parks-phrases-1`, `kit-companions-2`) moved to the end of Lane C, audited by Claude. Nothing dropped.
 
 **11-30 21:45:** owner: rename Home to Settings, make a new Home, Settings far right. Claude (best practice, Material 3: 3-5 bar destinations, settings behind a top-bar icon) recommended Settings behind a gear at the top right and an emergency-first Home; owner: "Yes". Lane A `nav-home-1`.
