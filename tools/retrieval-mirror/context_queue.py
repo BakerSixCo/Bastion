@@ -6,9 +6,12 @@ from math import isfinite
 from pathlib import Path
 from urllib.parse import urlparse
 from urllib.request import ProxyHandler, build_opener, Request
+import sys
 
-from ranking import SourceTier
-from retrieve import Passage
+# The queue runs Python with -I, which leaves this folder off the import path.
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from ranking import SourceTier  # noqa: E402
+from retrieve import Passage  # noqa: E402
 
 
 def unpack(row):
