@@ -1,0 +1,102 @@
+# BASTION phone check (PC side, read-only). Run after tools\provision.ps1 on every physical phone.
+# Every problem found on a real phone becomes a check here (owner 2026-11-30), so the next phone is tested for it.
+#
+#   powershell -File tools\phone-check.ps1                    # the only connected device
+#   powershell -File tools\phone-check.ps1 -Serial R5CX154TE5L
+#
+# Prints PASS / FAIL / INFO per item, then the checks that still need a person. Exit code 1 if any FAIL.
+# It changes nothing on the phone.
+param(
+    [string]$Serial = '',
+    [string]$Kit = (Join-Path $PSScriptRoot 'kit'),
+    [string]$Maps = (Join-Path $PSScriptRoot 'maps')
+)
+$ErrorActionPreference = 'Stop'
+$adb = Join-Path $env:LOCALAPPDATA 'Android\Sdk\platform-tools\adb.exe'
+$pkg = 'com.bastion.terminal'
+function A { $out = if ($Serial) { & $adb -s $Serial @args 2>$null } else { & $adb @args 2>$null }; ($out | Out-String).Trim() }
+$script:fails = 0
+function Check([string]$name, [bool]$ok, [string]$detail, [string]$found = '') {
+    $tag = if ($ok) { 'PASS' } else { $script:fails++; 'FAIL' }
+    $line = "[$tag] $name - $detail"
+    if ($found) { $line += "  (found $found)" }
+    Write-Host $line
+}
+function Info([string]$name, [string]$detail) { Write-Host "[INFO] $name - $detail" }
+
+$abi = A shell getprop ro.product.cpu.abi
+if (-not $abi) { throw 'No device found. Connect the phone with USB debugging on.' }
+$model = A shell getprop ro.product.model
+$sdk = [int](A shell getprop ro.build.version.sdk)
+Info 'Phone' "$model, Android $(A shell getprop ro.build.version.release) (SDK $sdk), $abi"
+Check 'ABI' ($abi -eq 'arm64-v8a') 'arm64-v8a'
+Check 'Android version' ($sdk -ge 29) 'Android 10 or later'
+
+# Device manager and home screen.
+$owners = A shell dpm list-owners
+Check 'Device manager' ($owners -match [regex]::Escape("$pkg/")) 'BASTION is device owner'
+$homeApp = A shell cmd package resolve-activity -c android.intent.category.HOME -a android.intent.action.MAIN
+Check 'Home screen' ($homeApp -match "$pkg\.HomeAlias") 'BASTION is the home screen ("Apply setup")'
+
+# Kit apps (found 11-30: Install kit apps must be tapped; Organic Maps was dropped 11-25).
+$packages = A shell pm list packages
+Check 'Meshtastic installed' ($packages -match 'package:com\.geeksville\.mesh\b') 'com.geeksville.mesh'
+Check 'ATAK-CIV installed' ($packages -match 'package:com\.atakmap\.app\.civ\b') 'com.atakmap.app.civ'
+Check 'Kiwix installed' ($packages -match 'package:org\.kiwix\.kiwixmobile') 'org.kiwix.kiwixmobile(.standalone)'
+Check 'Organic Maps absent' (-not ($packages -match 'organicmaps')) 'not a companion app since 11-25'
+
+# Permissions and access.
+$listeners = A shell settings get secure enabled_notification_listeners
+Check 'Mesh inbox access' ($listeners -match [regex]::Escape("$pkg/")) 'notification access for MeshInboxService'
+$perms = A shell dumpsys package $pkg
+Check 'Location permission' ($perms -match 'ACCESS_FINE_LOCATION: granted=true') 'BASTION has fine location'
+
+# Location (found 11-30: set up offline, Android's Location was off and BASTION said nothing).
+$locMode = A shell settings get secure location_mode
+Check 'Location on' ($locMode -ne '0') 'Android Location setting is on' "location_mode=$locMode"
+
+# Models (found 11-30: models pushed over adb were not in the media index, so the import picker showed nothing).
+# No --where clause: Windows PowerShell 5.1 mangles nested quotes in native arguments.
+$indexed = A shell content query --uri content://media/external/file --projection _display_name
+$inDownload = A shell 'ls /sdcard/Download/'
+$expected = @(Get-ChildItem $Kit -File -Filter '*.litertlm' -ErrorAction SilentlyContinue)
+foreach ($m in $expected) {
+    if ($inDownload -match [regex]::Escape($m.Name)) {
+        Check "Model indexed: $($m.Name)" ($indexed -match [regex]::Escape($m.Name)) 'visible to the import picker'
+    } else {
+        Info "Model $($m.Name)" 'not in Download (already imported or not copied)'
+    }
+}
+$imported = A shell run-as $pkg ls files/models
+if ($LASTEXITCODE -eq 0 -and $imported) { Info 'Imported models' ($imported -replace "`r?`n", ', ') }
+else { Info 'Imported models' 'none readable (none imported, or a release build)' }
+
+# Reference files, documents, maps (found 11-30: doc subfolders and map packs were not copied).
+$media = "/sdcard/Android/media/$pkg"
+$zimKit = @(Get-ChildItem $Kit -File -Filter '*.zim' -ErrorAction SilentlyContinue).Count
+$zimPhone = [int](A shell "ls $media/zim/*.zim 2>/dev/null | wc -l")
+Check 'Reference ZIMs' ($zimPhone -ge $zimKit) "$zimKit from the kit" "$zimPhone"
+$docKit = @(Get-ChildItem (Join-Path $Kit 'docs') -File -Recurse -ErrorAction SilentlyContinue).Count
+$docPhone = [int](A shell "find $media/docs -type f 2>/dev/null | wc -l")
+Check 'Documents (with subfolders)' ($docPhone -ge $docKit) "$docKit from the kit" "$docPhone"
+$refKit = @(Get-ChildItem (Join-Path $Kit 'docs\reference') -File -ErrorAction SilentlyContinue).Count
+if ($refKit -gt 0) {
+    $refPhone = [int](A shell "ls $media/docs/reference 2>/dev/null | wc -l")
+    Check 'Reference documents' ($refPhone -ge $refKit) "$refKit in docs\reference" "$refPhone"
+}
+$packs = @(Get-ChildItem $Maps -File -Filter '*.bmap' -ErrorAction SilentlyContinue | Where-Object { $_.BaseName -notmatch '^roadtest|roadsonly$' })
+$mapKit = @($packs | Where-Object { -not ($packs.BaseName -contains "$($_.BaseName)-roads") }).Count
+$mapPhone = [int](A shell "ls $media/maps/*.bmap 2>/dev/null | wc -l")
+Check 'Map packs' ($mapPhone -ge 1 -and $mapPhone -ge $mapKit) "$mapKit from tools\maps" "$mapPhone"
+
+$df = (A shell df -h /data) -split "`n" | Select-Object -Last 1
+Info 'Storage' ($df -replace '\s+', ' ')
+
+Write-Host ''
+Write-Host 'Still needs a person (record results in docs/status.md, labelled "tested on <phone>"):'
+Write-Host '  - GPS: first fix outdoors with no internet (S24+ 11-30: 62 s).'
+Write-Host '  - Mesh: Meshtastic linked to a simulated or real radio; a typed reply from the BASTION inbox arrives with the exact text.'
+Write-Host '  - Map: pan and zoom 10 s, then "adb shell dumpsys gfxinfo com.bastion.terminal" (target under 2% janky, 99th under 33 ms).'
+Write-Host '  - Ask: import a model, ask "How do I treat hypothermia?"; note load time, GPU or CPU, and what is shown.'
+Write-Host '  - Routing: a walking route and a driving route across two state packs.'
+if ($script:fails) { Write-Host "`n$($script:fails) check(s) failed."; exit 1 } else { Write-Host "`nAll automatic checks passed." }
