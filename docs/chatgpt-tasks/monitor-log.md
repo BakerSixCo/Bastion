@@ -160,3 +160,8 @@ Newest first. Three lines per cycle: health, actions, needs owner.
 - Health: ChatGPT at its 5-hour limit, so no lane responds; STATUS lines will be read when it resets (A, B active; C, D, E retired). NPU: Energypedia enrichment. GPU: Wikipedia-Medicine enrichment.
 - Actions: queued Lane D's local-reviewer-2 round-two calibration on the GPU (Gemma E4B, 11 of 25 left; then Qwen2.5-14B, 25); the 14 existing receipts match the current runner and prompt.
 - Next: review the calibration, freeze the runner, queue round three locally.
+
+## 11-30 22:58
+- Health: NPU drained 22:48 (Energypedia and post-disaster done). GPU was on Wikipedia-Medicine enrichment with the reviewer calibration waiting.
+- Actions: moved the rest of Wikipedia-Medicine to the NPU (resumes the same file); the GPU now runs local-reviewer-2 calibration (round-three critical path). S24+ on-device evals recorded in status.md; phone-apps fix installed and verified.
+- Next: when the lanes send them, queue their GPU/NPU jobs (context-rerank-1 scoring); after calibration, freeze the runner and queue round three locally.
