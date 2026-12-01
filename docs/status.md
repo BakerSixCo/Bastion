@@ -63,6 +63,26 @@ Set up offline with no accounts, then `tools/provision.ps1` over USB (debug buil
   button off screen (`e6ae2fb`); queued: Location-off message, question text in the system log.
 - **Not tested yet on the phone:** PDF import, TAK link, phone-to-phone sharing (one phone so far), the release build.
 
+**On-device evals (tested on Galaxy S24+, 2026-11-30 20:30–21:51; debug build `c149579d`; `tools/device-evals.ps1`;
+Gemma 4 E4B on the GPU through LiteRT-LM 0.19.1):**
+- `RetrievalEvalTest`: **13/13**.
+- `ZimRetrievalEvalTest`: skipped by design (it needs WikiMed as the only ZIM; the phone has 19).
+- `RadioCardEvalTest`: holdout 59 cases, **0 wrong** (4 right, 23 menus with the right card); tuning 91 cases, **1 wrong**
+  ("stray dog bite broke skin do we need rabies shots" got `dangerous-animals-encounter`, not `animal-bite-first-aid`).
+  The emulator had shown 0. The test passed anyway: it checks `wrong == 0` only without the model. Lane A
+  `radio-wrong-s24-1`. No radio cards ship yet.
+- `CheckedAnswerEvalTest` (questions-v2, 156 questions, 73 min, median 25 s each): **48 answers shown**, all to
+  answerable questions. **0 shown for the 22 not-in-library questions.** The identification trap `o05` was refused.
+  Four of the riskiest were read: the paracetamol maximum, rattlesnake bite and frostbite answers match their sources;
+  "when is elk season in Idaho" said "August 2026 – February 2027" (the span of all elk hunts) and is too broad to
+  count as right. The other 44 have not been read. AI-written answers are off in release builds (`AiAnswerPolicy`).
+
+**Phone and texts (tested on Galaxy S24+, 2026-11-30):** "Hide other apps" had hidden the Samsung dialer and both
+messaging apps, so normal calls and texts did not work; emergency calls still did (Samsung's separate emergency
+dialer). Fixed at the cause (`DeviceManager.phoneApps`, `restorePhoneApps`, `PhoneAppsKeptTest`); Home has Phone,
+Messages and Settings. On install, BASTION brought back 4 phone apps by itself. `phone-check.ps1` now checks dialling,
+texting and the emergency call screen: all automatic checks pass (build `464f0013`).
+
 ### Cloud build session (2026-11-21, no emulator)
 
 | Claim | Status |
