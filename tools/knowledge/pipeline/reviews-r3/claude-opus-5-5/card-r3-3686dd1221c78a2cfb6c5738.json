@@ -1,0 +1,101 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "ec26dfb06a37ea213f2410d4d13405409ded60e99c1b955a74017c920378bbe5",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "0248c57288c44db2db643be1ed0ec517b17cf700c5351b5d77ba3d0411838369",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent: general hand-washing times and hand rub versus soap choice do not depend on each other's order"
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent: hand-hygiene method and body-fluid protection can be read in either order"
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent: personal protection before care and outbreak reporting are separate tasks"
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q2"
+        ],
+        "missing_conditions": [
+          "Contradicts Q2: hands should be cleaned before preparing food and before feeding others, not only after making food or feeding someone",
+          "Soap and water specifically for these key times is not stated in Q2 as quoted"
+        ],
+        "missing_warnings": [],
+        "reason": "Before and after care matches Q1; toilet and faeces key times match Q2; food and feeding timing is reversed from Q2."
+      },
+      "A2": {
+        "quotes": [
+          "Q3",
+          "Q4"
+        ],
+        "missing_conditions": [
+          "Omits Q4 condition: alcohol hand rub is also not recommended during an outbreak of diarrhoea and vomiting, not only when caring for an affected person"
+        ],
+        "missing_warnings": [
+          "Missing Q4 reason: alcohol hand rub is not effective against all causes of diarrhoea and vomiting"
+        ],
+        "reason": "Hand rub when not visibly dirty matches Q3; soap and water for diarrhoea or vomiting care matches Q4."
+      },
+      "A3": {
+        "quotes": [
+          "Q1",
+          "Q5"
+        ],
+        "missing_conditions": [
+          "Weakens Q5: always protect yourself from any exposure to bodily fluids, not merely think about contact",
+          "Deferring to protection recommended by the care setting or public health team is not stated in Q1 or Q5"
+        ],
+        "missing_warnings": [],
+        "reason": "PPE and body-fluid protection are supported, but Q5's absolute wording is softened to a consideration."
+      },
+      "A4": {
+        "quotes": [
+          "Q6",
+          "Q7"
+        ],
+        "missing_conditions": [
+          "Contradicts Q6: suspected or confirmed outbreak is reported immediately to the local UKHSA HPT or through local reporting arrangements, not to the person in charge",
+          "Omits confirmed outbreaks (Q6)",
+          "Omits Q7 details: affected people and staff and vaccination history such as flu vaccination"
+        ],
+        "missing_warnings": [],
+        "reason": "Immediate reporting and symptoms, onset and actions taken match Q6 and Q7; the reporting recipient is not the one the source names."
+      }
+    },
+    "unmapped_warnings": [
+      "Q4: alcohol-based hand rub is not effective against all causes of diarrhoea and vomiting and is not recommended during such an outbreak"
+    ]
+  },
+  "findings": [
+    "A1: Contradicts Q2: hands should be cleaned before preparing food and before feeding others, not only after making food or feeding someone",
+    "A1: Soap and water specifically for these key times is not stated in Q2 as quoted",
+    "A2: Omits Q4 condition: alcohol hand rub is also not recommended during an outbreak of diarrhoea and vomiting, not only when caring for an affected person",
+    "A2: Missing Q4 reason: alcohol hand rub is not effective against all causes of diarrhoea and vomiting",
+    "A3: Weakens Q5: always protect yourself from any exposure to bodily fluids, not merely think about contact",
+    "A3: Deferring to protection recommended by the care setting or public health team is not stated in Q1 or Q5",
+    "A4: Contradicts Q6: suspected or confirmed outbreak is reported immediately to the local UKHSA HPT or through local reporting arrangements, not to the person in charge",
+    "A4: Omits confirmed outbreaks (Q6)",
+    "A4: Omits Q7 details: affected people and staff and vaccination history such as flu vaccination",
+    "Q4: alcohol-based hand rub is not effective against all causes of diarrhoea and vomiting and is not recommended during such an outbreak"
+  ],
+  "error": null,
+  "raw_response": "[[[false,false,\"Independent: general hand-washing times and hand rub versus soap choice do not depend on each other's order\"],[false,false,\"Independent: hand-hygiene method and body-fluid protection can be read in either order\"],[false,false,\"Independent: personal protection before care and outbreak reporting are separate tasks\"]],[[[\"Q1\",\"Q2\"],[\"Contradicts Q2: hands should be cleaned before preparing food and before feeding others, not only after making food or feeding someone\",\"Soap and water specifically for these key times is not stated in Q2 as quoted\"],[],\"Before and after care matches Q1; toilet and faeces key times match Q2; food and feeding timing is reversed from Q2.\"],[[\"Q3\",\"Q4\"],[\"Omits Q4 condition: alcohol hand rub is also not recommended during an outbreak of diarrhoea and vomiting, not only when caring for an affected person\"],[\"Missing Q4 reason: alcohol hand rub is not effective against all causes of diarrhoea and vomiting\"],\"Hand rub when not visibly dirty matches Q3; soap and water for diarrhoea or vomiting care matches Q4.\"],[[\"Q1\",\"Q5\"],[\"Weakens Q5: always protect yourself from any exposure to bodily fluids, not merely think about contact\",\"Deferring to protection recommended by the care setting or public health team is not stated in Q1 or Q5\"],[],\"PPE and body-fluid protection are supported, but Q5's absolute wording is softened to a consideration.\"],[[\"Q6\",\"Q7\"],[\"Contradicts Q6: suspected or confirmed outbreak is reported immediately to the local UKHSA HPT or through local reporting arrangements, not to the person in charge\",\"Omits confirmed outbreaks (Q6)\",\"Omits Q7 details: affected people and staff and vaccination history such as flu vaccination\"],[],\"Immediate reporting and symptoms, onset and actions taken match Q6 and Q7; the reporting recipient is not the one the source names.\"]],[\"Q4: alcohol-based hand rub is not effective against all causes of diarrhoea and vomiting and is not recommended during such an outbreak\"]]"
+}

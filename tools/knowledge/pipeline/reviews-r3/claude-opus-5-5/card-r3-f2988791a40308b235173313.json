@@ -1,0 +1,17 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "ec26dfb06a37ea213f2410d4d13405409ded60e99c1b955a74017c920378bbe5",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "e3b5766edd87452db639f83b243ef2f7c99dfee797b6590f511b1f3380d77f3b",
+  "checklist": null,
+  "findings": null,
+  "error": "model needs three checklist slots",
+  "raw_response": "[[false,false,\"A1 snow and A2 seawater/radiator are separate sources; no dependency\"]],[[[\"Q1\"],[\"Melting 'after treating' puts treatment before melting; treatment must follow melting, and no quote supports treating before melting\",\"Treating snow as untreated water is not stated in any quote\"],[],\"Melting snow is supported by Q1 (dark material in sunlight); the treat-then-melt order is unsafe and unsupported\"],[[\"Q2\"],[\"Q2 says do not drink seawater without desalting; the desalting qualifier is dropped\",\"Radiator water containing automotive chemicals is not stated in any quote\"],[],\"Seawater warning matches Q2 in substance; radiator claim has no source\"],[[\"Q3\"],[],[\"Q3: heavy metals are also not removed\"],\"Boiling and disinfection leave salts and most other chemicals, matching Q3\"]],[\"Q2: seawater must be desalted before drinking\",\"Q3: boiling or disinfection will not remove heavy metals, salts or most other chemicals\"]]\n"
+}

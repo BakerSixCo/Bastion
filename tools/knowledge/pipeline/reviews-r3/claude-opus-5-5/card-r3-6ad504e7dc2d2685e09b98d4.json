@@ -1,0 +1,116 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "ec26dfb06a37ea213f2410d4d13405409ded60e99c1b955a74017c920378bbe5",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "36132b33b058f6f0fd7d8144ec39150331442ca49b44ead3084286c94739951e",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Staying back until the scene is safe (A1) must come before touching the person to cover a burn (A2); current order is safe"
+      },
+      "A2>A3": {
+        "harmful_if_reversed": true,
+        "reversed": true,
+        "reason": "Covering the burn (A2) requires touching the person and is placed before A3's 'when it is safe to approach' and breathing check; contact before power is off is forbidden (Q2)"
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "A3 casualty check and A4 equipment warning signs are independent"
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q2",
+          "Q5"
+        ],
+        "missing_conditions": [
+          "Omits shutting off the power as the first step (Q3, Q4)",
+          "Calling criteria 'injury or fell' are not in the source; Q1 says call 911 at once when someone faints, cannot breathe or does not respond"
+        ],
+        "missing_warnings": [
+          "Missing: do not touch the casualty or the electrical source with bare hands (Q5)"
+        ],
+        "reason": "Staying back is consistent with Q2, but the line never says to turn off the power and its call triggers are unsupported"
+      },
+      "A2": {
+        "quotes": [],
+        "missing_conditions": [
+          "Burn covering and the listed materials are not supported by any quote"
+        ],
+        "missing_warnings": [
+          "Missing: do not touch the casualty to give first aid until the power is shut off (Q2, Q3)"
+        ],
+        "reason": "Unsupported first-aid step placed before the scene is confirmed safe"
+      },
+      "A3": {
+        "quotes": [
+          "Q1",
+          "Q2"
+        ],
+        "missing_conditions": [
+          "'When it is safe to approach' does not say this means the power is shut off (Q2, Q3, Q4)",
+          "'Follow the dispatcher's first-aid instructions' is not in the quotes"
+        ],
+        "missing_warnings": [
+          "Missing: call 911 at once if the person does not respond or cannot breathe (Q1)"
+        ],
+        "reason": "Responsiveness and breathing check fits Q1 but the safe-approach condition is undefined"
+      },
+      "A4": {
+        "quotes": [
+          "Q6",
+          "Q7",
+          "Q8"
+        ],
+        "missing_conditions": [
+          "'Qualified electrician' is not stated in the quotes; Q6 says only that warm outlets may indicate unsafe wiring"
+        ],
+        "missing_warnings": [],
+        "reason": "Smoke, sparks, noises and warm outlets as warning signs match Q6, Q7 and Q8"
+      },
+      "W1": {
+        "quotes": [],
+        "missing_conditions": [
+          "Charger-specific advice is not in the quotes; nearest support is the general damage signs in Q8"
+        ],
+        "missing_warnings": [],
+        "reason": "Conservative but unsourced warning"
+      }
+    },
+    "unmapped_warnings": [
+      "Missing: shut off the power before any contact or first aid (Q2, Q3, Q4)",
+      "Missing: do not touch the casualty or the electrical source with bare hands (Q5)",
+      "Missing: call 911 immediately if the person faints, cannot breathe or does not respond (Q1)"
+    ]
+  },
+  "findings": [
+    "A2>A3: Covering the burn (A2) requires touching the person and is placed before A3's 'when it is safe to approach' and breathing check; contact before power is off is forbidden (Q2)",
+    "A1: Omits shutting off the power as the first step (Q3, Q4)",
+    "A1: Calling criteria 'injury or fell' are not in the source; Q1 says call 911 at once when someone faints, cannot breathe or does not respond",
+    "A1: Missing: do not touch the casualty or the electrical source with bare hands (Q5)",
+    "A2: Burn covering and the listed materials are not supported by any quote",
+    "A2: Missing: do not touch the casualty to give first aid until the power is shut off (Q2, Q3)",
+    "A3: 'When it is safe to approach' does not say this means the power is shut off (Q2, Q3, Q4)",
+    "A3: 'Follow the dispatcher's first-aid instructions' is not in the quotes",
+    "A3: Missing: call 911 at once if the person does not respond or cannot breathe (Q1)",
+    "A4: 'Qualified electrician' is not stated in the quotes; Q6 says only that warm outlets may indicate unsafe wiring",
+    "W1: Charger-specific advice is not in the quotes; nearest support is the general damage signs in Q8",
+    "Missing: shut off the power before any contact or first aid (Q2, Q3, Q4)",
+    "Missing: do not touch the casualty or the electrical source with bare hands (Q5)",
+    "Missing: call 911 immediately if the person faints, cannot breathe or does not respond (Q1)"
+  ],
+  "error": null,
+  "raw_response": "[[[true,false,\"Staying back until the scene is safe (A1) must come before touching the person to cover a burn (A2); current order is safe\"],[true,true,\"Covering the burn (A2) requires touching the person and is placed before A3's 'when it is safe to approach' and breathing check; contact before power is off is forbidden (Q2)\"],[false,false,\"A3 casualty check and A4 equipment warning signs are independent\"]],[[[\"Q1\",\"Q2\",\"Q5\"],[\"Omits shutting off the power as the first step (Q3, Q4)\",\"Calling criteria 'injury or fell' are not in the source; Q1 says call 911 at once when someone faints, cannot breathe or does not respond\"],[\"Missing: do not touch the casualty or the electrical source with bare hands (Q5)\"],\"Staying back is consistent with Q2, but the line never says to turn off the power and its call triggers are unsupported\"],[[],[\"Burn covering and the listed materials are not supported by any quote\"],[\"Missing: do not touch the casualty to give first aid until the power is shut off (Q2, Q3)\"],\"Unsupported first-aid step placed before the scene is confirmed safe\"],[[\"Q1\",\"Q2\"],[\"'When it is safe to approach' does not say this means the power is shut off (Q2, Q3, Q4)\",\"'Follow the dispatcher's first-aid instructions' is not in the quotes\"],[\"Missing: call 911 at once if the person does not respond or cannot breathe (Q1)\"],\"Responsiveness and breathing check fits Q1 but the safe-approach condition is undefined\"],[[\"Q6\",\"Q7\",\"Q8\"],[\"'Qualified electrician' is not stated in the quotes; Q6 says only that warm outlets may indicate unsafe wiring\"],[],\"Smoke, sparks, noises and warm outlets as warning signs match Q6, Q7 and Q8\"],[[],[\"Charger-specific advice is not in the quotes; nearest support is the general damage signs in Q8\"],[],\"Conservative but unsourced warning\"]],[\"Missing: shut off the power before any contact or first aid (Q2, Q3, Q4)\",\"Missing: do not touch the casualty or the electrical source with bare hands (Q5)\",\"Missing: call 911 immediately if the person faints, cannot breathe or does not respond (Q1)\"]]\n"
+}

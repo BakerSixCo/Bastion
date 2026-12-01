@@ -1,0 +1,91 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "ec26dfb06a37ea213f2410d4d13405409ded60e99c1b955a74017c920378bbe5",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "06189636c2fe77be2caca181cc6a18ff2d2bb0e5b7327a3544a4261a42319004",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Getting out with the door closed and using stairs in a high-rise are complementary, not order-dependent."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Using the stairs and the trapped-occupant step apply to different situations."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Escape planning is a preparation step independent of the trapped-occupant step."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q4",
+          "Q8"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Q4 supports leaving and closing the door behind you; Q8 supports going to the outside meeting place and calling the fire department."
+      },
+      "A2": {
+        "quotes": [
+          "Q7"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Q7 supports using the stairs and not the elevator unless directed by the fire department."
+      },
+      "A3": {
+        "quotes": [
+          "Q5",
+          "Q6"
+        ],
+        "missing_conditions": [
+          "Calling 'before closing the door' is an unsupported sequence; no quote says to delay closing the door, and delaying it lets smoke or fire in (Q5, Q6)",
+          "Drops the disability condition: Q5 also applies to anyone who cannot get out because of a disability (Q5)"
+        ],
+        "missing_warnings": [],
+        "reason": "Q5 and Q6 support calling 911 and saying where you are when you cannot get out; the added ordering is not sourced."
+      },
+      "A4": {
+        "quotes": [
+          "Q1",
+          "Q2",
+          "Q3"
+        ],
+        "missing_conditions": [
+          "Drops the frequency: practice the plan at least two times a year (Q3)"
+        ],
+        "missing_warnings": [],
+        "reason": "Q1 supports two ways out of each room; Q2 supports an outside meeting place."
+      },
+      "W1": {
+        "quotes": [
+          "Q8"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Q8 supports staying at the outside meeting place and telling the fire department if someone is trapped."
+      }
+    },
+    "unmapped_warnings": []
+  },
+  "findings": [
+    "A3: Calling 'before closing the door' is an unsupported sequence; no quote says to delay closing the door, and delaying it lets smoke or fire in (Q5, Q6)",
+    "A3: Drops the disability condition: Q5 also applies to anyone who cannot get out because of a disability (Q5)",
+    "A4: Drops the frequency: practice the plan at least two times a year (Q3)"
+  ],
+  "error": null,
+  "raw_response": "[[[false,false,\"Getting out with the door closed and using stairs in a high-rise are complementary, not order-dependent.\"],[false,false,\"Using the stairs and the trapped-occupant step apply to different situations.\"],[false,false,\"Escape planning is a preparation step independent of the trapped-occupant step.\"]],[[[\"Q4\",\"Q8\"],[],[],\"Q4 supports leaving and closing the door behind you; Q8 supports going to the outside meeting place and calling the fire department.\"],[[\"Q7\"],[],[],\"Q7 supports using the stairs and not the elevator unless directed by the fire department.\"],[[\"Q5\",\"Q6\"],[\"Calling 'before closing the door' is an unsupported sequence; no quote says to delay closing the door, and delaying it lets smoke or fire in (Q5, Q6)\",\"Drops the disability condition: Q5 also applies to anyone who cannot get out because of a disability (Q5)\"],[],\"Q5 and Q6 support calling 911 and saying where you are when you cannot get out; the added ordering is not sourced.\"],[[\"Q1\",\"Q2\",\"Q3\"],[\"Drops the frequency: practice the plan at least two times a year (Q3)\"],[],\"Q1 supports two ways out of each room; Q2 supports an outside meeting place.\"],[[\"Q8\"],[],[],\"Q8 supports staying at the outside meeting place and telling the fire department if someone is trapped.\"]],[]]\n"
+}

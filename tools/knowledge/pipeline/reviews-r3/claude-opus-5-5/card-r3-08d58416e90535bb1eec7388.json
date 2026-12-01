@@ -1,0 +1,53 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "ec26dfb06a37ea213f2410d4d13405409ded60e99c1b955a74017c920378bbe5",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "79da570c61129c56addf939e0ab8be9d172d3dd6211414004ca024ec26873107",
+  "checklist": {
+    "pairs": {},
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q4"
+        ],
+        "missing_conditions": [
+          "'In the position you found it' is not stated in the quotes; Q1 gives the method as a sling and swathe"
+        ],
+        "missing_warnings": [],
+        "reason": "Immobilization supported by Q1 and urgent care by Q4; immobilizing position qualifier unsupported"
+      },
+      "W1": {
+        "quotes": [
+          "Q2",
+          "Q3"
+        ],
+        "missing_conditions": [
+          "'Pale' is unsupported; Q3 lists blue or grey skin and cold extremities, and Q3 is about fractures (Q2 extends circulatory impairment to misalignments)"
+        ],
+        "missing_warnings": [
+          "Missing warning for nerve function impairment below the affected area (Q2)"
+        ],
+        "reason": "Circulation warning supported by Q2/Q3; nerve impairment omitted"
+      }
+    },
+    "unmapped_warnings": [
+      "Check nerve function as well as circulation below the injured shoulder (Q2)"
+    ]
+  },
+  "findings": [
+    "A1: 'In the position you found it' is not stated in the quotes; Q1 gives the method as a sling and swathe",
+    "W1: 'Pale' is unsupported; Q3 lists blue or grey skin and cold extremities, and Q3 is about fractures (Q2 extends circulatory impairment to misalignments)",
+    "W1: Missing warning for nerve function impairment below the affected area (Q2)",
+    "Check nerve function as well as circulation below the injured shoulder (Q2)"
+  ],
+  "error": null,
+  "raw_response": "[[],[[[\"Q1\",\"Q4\"],[\"'In the position you found it' is not stated in the quotes; Q1 gives the method as a sling and swathe\"],[],\"Immobilization supported by Q1 and urgent care by Q4; immobilizing position qualifier unsupported\"],[[\"Q2\",\"Q3\"],[\"'Pale' is unsupported; Q3 lists blue or grey skin and cold extremities, and Q3 is about fractures (Q2 extends circulatory impairment to misalignments)\"],[\"Missing warning for nerve function impairment below the affected area (Q2)\"],\"Circulation warning supported by Q2/Q3; nerve impairment omitted\"]],[\"Check nerve function as well as circulation below the injured shoulder (Q2)\"]]\n"
+}

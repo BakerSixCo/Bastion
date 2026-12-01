@@ -1,0 +1,50 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "ec26dfb06a37ea213f2410d4d13405409ded60e99c1b955a74017c920378bbe5",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "c0f6d88437613ba48b5003deaf2f5f4c28071b67a300e304adc1e85240d377ac",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "General post-quake hazards and tsunami evacuation are independent; A1 does not delay A2"
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q2",
+          "Q4"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [
+          "Q2: when trapped, cover your mouth for protection and use a whistle instead of shouting"
+        ],
+        "reason": "Aftershocks, hazards and signalling when trapped match Q1, Q2, Q4"
+      },
+      "A2": {
+        "quotes": [
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Inland or higher ground right after shaking stops matches Q3"
+      }
+    },
+    "unmapped_warnings": []
+  },
+  "findings": [
+    "A1: Q2: when trapped, cover your mouth for protection and use a whistle instead of shouting"
+  ],
+  "error": null,
+  "raw_response": "[[[false,false,\"General post-quake hazards and tsunami evacuation are independent; A1 does not delay A2\"]],[[[\"Q1\",\"Q2\",\"Q4\"],[],[\"Q2: when trapped, cover your mouth for protection and use a whistle instead of shouting\"],\"Aftershocks, hazards and signalling when trapped match Q1, Q2, Q4\"],[[\"Q3\"],[],[],\"Inland or higher ground right after shaking stops matches Q3\"]],[]]\n"
+}

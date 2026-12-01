@@ -1,0 +1,97 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "ec26dfb06a37ea213f2410d4d13405409ded60e99c1b955a74017c920378bbe5",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "356c23dc64dae2b264afb59ceebdbf755cbce6aa86b24d389014e033ad14c927",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent emergency triggers; either order calls for help"
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent emergency triggers"
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "A4 describes what to say once a call is made; order is not safety-critical"
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q2",
+          "Q7"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Heavy postpartum bleeding is a listed emergency sign (Q2, Q7)"
+      },
+      "A2": {
+        "quotes": [
+          "Q1",
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Fainting, breathing trouble and unresponsiveness match Q1 and Q3"
+      },
+      "A3": {
+        "quotes": [
+          "Q2",
+          "Q3",
+          "Q6",
+          "Q8",
+          "Q9"
+        ],
+        "missing_conditions": [
+          "Q9: severe abdominal pain with intra-abdominal bleeding is an emergency even without visible vaginal bleeding; card ties pain only to vaginal bleeding"
+        ],
+        "missing_warnings": [
+          "Q6: severe pain may decrease after rupture, so easing pain is not reassurance",
+          "Q8: bleeding after 22 weeks may be retained in the uterus, so visible amount can understate it"
+        ],
+        "reason": "Bleeding with pain, fainting or weakness matches Q3, Q6, Q8, Q9 but hidden-bleeding cautions are missing"
+      },
+      "A4": {
+        "quotes": [
+          "Q1",
+          "Q4",
+          "Q5"
+        ],
+        "missing_conditions": [
+          "Q4/Q5: whether the placenta has been delivered or retained is omitted"
+        ],
+        "missing_warnings": [],
+        "reason": "Gestation, time since birth and amount of bleeding match Q4 and Q5"
+      }
+    },
+    "unmapped_warnings": [
+      "Q3: severe headaches, blurred vision, vomiting, fever, pallor or ruptured membranes also need prompt attention",
+      "Q9: severe abdominal pain alone may mean internal bleeding",
+      "Q7: postpartum infection is also a risk"
+    ]
+  },
+  "findings": [
+    "A3: Q9: severe abdominal pain with intra-abdominal bleeding is an emergency even without visible vaginal bleeding; card ties pain only to vaginal bleeding",
+    "A3: Q6: severe pain may decrease after rupture, so easing pain is not reassurance",
+    "A3: Q8: bleeding after 22 weeks may be retained in the uterus, so visible amount can understate it",
+    "A4: Q4/Q5: whether the placenta has been delivered or retained is omitted",
+    "Q3: severe headaches, blurred vision, vomiting, fever, pallor or ruptured membranes also need prompt attention",
+    "Q9: severe abdominal pain alone may mean internal bleeding",
+    "Q7: postpartum infection is also a risk"
+  ],
+  "error": null,
+  "raw_response": "[[[false,false,\"Independent emergency triggers; either order calls for help\"],[false,false,\"Independent emergency triggers\"],[false,false,\"A4 describes what to say once a call is made; order is not safety-critical\"]],[[[\"Q2\",\"Q7\"],[],[],\"Heavy postpartum bleeding is a listed emergency sign (Q2, Q7)\"],[[\"Q1\",\"Q3\"],[],[],\"Fainting, breathing trouble and unresponsiveness match Q1 and Q3\"],[[\"Q2\",\"Q3\",\"Q6\",\"Q8\",\"Q9\"],[\"Q9: severe abdominal pain with intra-abdominal bleeding is an emergency even without visible vaginal bleeding; card ties pain only to vaginal bleeding\"],[\"Q6: severe pain may decrease after rupture, so easing pain is not reassurance\",\"Q8: bleeding after 22 weeks may be retained in the uterus, so visible amount can understate it\"],\"Bleeding with pain, fainting or weakness matches Q3, Q6, Q8, Q9 but hidden-bleeding cautions are missing\"],[[\"Q1\",\"Q4\",\"Q5\"],[\"Q4/Q5: whether the placenta has been delivered or retained is omitted\"],[],\"Gestation, time since birth and amount of bleeding match Q4 and Q5\"]],[\"Q3: severe headaches, blurred vision, vomiting, fever, pallor or ruptured membranes also need prompt attention\",\"Q9: severe abdominal pain alone may mean internal bleeding\",\"Q7: postpartum infection is also a risk\"]]\n"
+}

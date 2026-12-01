@@ -1,0 +1,88 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "ec26dfb06a37ea213f2410d4d13405409ded60e99c1b955a74017c920378bbe5",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "aed3056102f60b4e6a0834fa5480f7f8842b31b9d7ad7de60485ad48ee104699",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent: warmed-insulin handling and pump backup planning are separate topics"
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "A3 refers to the plan made in A2, but both are preparation guidance; listing order carries no hazard"
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q2",
+          "Q5",
+          "Q6"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [
+          "Missing: do not use insulin that has been frozen (Q3)"
+        ],
+        "reason": "Follow product directions, ask manufacturer about suitability, replace exposed insulin are supported"
+      },
+      "A2": {
+        "quotes": [
+          "Q8",
+          "Q9",
+          "Q10"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Backup plan with supplies, spare pump parts, batteries if applicable match Q8-Q10"
+      },
+      "A3": {
+        "quotes": [
+          "Q8",
+          "Q11",
+          "Q12",
+          "Q13"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Paper copy of numbers, follow backup plan, call pump maker or provider match Q11-Q13"
+      },
+      "W1": {
+        "quotes": [
+          "Q6",
+          "Q7"
+        ],
+        "missing_conditions": [
+          "Dropped qualifier: Q7 says switch insulin under a doctor's care with close monitoring of blood sugar"
+        ],
+        "missing_warnings": [],
+        "reason": "Doctor involvement and following storage/pump instructions supported; monitoring omitted"
+      }
+    },
+    "unmapped_warnings": [
+      "Do not use insulin that has been frozen (Q3)",
+      "Keep insulin away from direct heat and out of direct sunlight (Q4)",
+      "When switching insulin, monitor blood sugar closely (Q7)"
+    ]
+  },
+  "findings": [
+    "A1: Missing: do not use insulin that has been frozen (Q3)",
+    "W1: Dropped qualifier: Q7 says switch insulin under a doctor's care with close monitoring of blood sugar",
+    "Do not use insulin that has been frozen (Q3)",
+    "Keep insulin away from direct heat and out of direct sunlight (Q4)",
+    "When switching insulin, monitor blood sugar closely (Q7)"
+  ],
+  "error": null,
+  "raw_response": "[[[false,false,\"Independent: warmed-insulin handling and pump backup planning are separate topics\"],[false,false,\"A3 refers to the plan made in A2, but both are preparation guidance; listing order carries no hazard\"]],[[[\"Q1\",\"Q2\",\"Q5\",\"Q6\"],[],[\"Missing: do not use insulin that has been frozen (Q3)\"],\"Follow product directions, ask manufacturer about suitability, replace exposed insulin are supported\"],[[\"Q8\",\"Q9\",\"Q10\"],[],[],\"Backup plan with supplies, spare pump parts, batteries if applicable match Q8-Q10\"],[[\"Q8\",\"Q11\",\"Q12\",\"Q13\"],[],[],\"Paper copy of numbers, follow backup plan, call pump maker or provider match Q11-Q13\"],[[\"Q6\",\"Q7\"],[\"Dropped qualifier: Q7 says switch insulin under a doctor's care with close monitoring of blood sugar\"],[],\"Doctor involvement and following storage/pump instructions supported; monitoring omitted\"]],[\"Do not use insulin that has been frozen (Q3)\",\"Keep insulin away from direct heat and out of direct sunlight (Q4)\",\"When switching insulin, monitor blood sugar closely (Q7)\"]]\n"
+}

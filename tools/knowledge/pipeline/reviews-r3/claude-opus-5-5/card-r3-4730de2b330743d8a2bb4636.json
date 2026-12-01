@@ -1,0 +1,105 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "ec26dfb06a37ea213f2410d4d13405409ded60e99c1b955a74017c920378bbe5",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "b6754796eb65d55fea1569c114baa99cd20940caac38d6974a42e799b51c7444",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Relocating to a heated place and in-home warmth measures are independent choices"
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Indoor warmth steps and outdoor exposure steps are independent"
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Outdoor exposure advice and care of a very cold person are independent; the unsafe order is inside A4 itself"
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q2",
+          "Q11",
+          "Q12"
+        ],
+        "missing_conditions": [
+          "Q11 trigger includes loss of power or heat for more than a few hours or no supplies to stay warm overnight; timing qualifier dropped",
+          "'If it is safe to travel' is not stated in any quote"
+        ],
+        "missing_warnings": [],
+        "reason": "Refuge with family/friends, public shelter when no other refuge, local alerts and road reports are supported"
+      },
+      "A2": {
+        "quotes": [
+          "Q4",
+          "Q5",
+          "Q6"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Layers, hat, blankets, closing curtains and closing off rooms are supported"
+      },
+      "A3": {
+        "quotes": [
+          "Q7"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Cover skin, get out of wind and change wet clothing once inside are supported"
+      },
+      "A4": {
+        "quotes": [
+          "Q8"
+        ],
+        "missing_conditions": [
+          "'Complete a medical assessment yourself before asking for help' contradicts Q8 'Get medical attention immediately' and Q9 'see a doctor immediately'",
+          "Self-assessment step is not stated in any quote"
+        ],
+        "missing_warnings": [
+          "Q8/Q9 require immediate medical attention for a person who is very cold and cannot think clearly; card delays it"
+        ],
+        "reason": "Moving to a heated location is supported, but the card puts self-assessment before getting help, an unsafe delay"
+      },
+      "W1": {
+        "quotes": [
+          "Q10"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [
+          "Q10 gives the reason: to avoid carbon monoxide poisoning; not stated"
+        ],
+        "reason": "Outdoor use and 20 feet from doors/windows/garages are supported by Q10"
+      }
+    },
+    "unmapped_warnings": [
+      "Get medical attention immediately for someone very cold, sluggish or not thinking clearly (Q8, Q9); A4 instead delays help",
+      "Generator placement rule exists to avoid carbon monoxide poisoning (Q10)"
+    ]
+  },
+  "findings": [
+    "A1: Q11 trigger includes loss of power or heat for more than a few hours or no supplies to stay warm overnight; timing qualifier dropped",
+    "A1: 'If it is safe to travel' is not stated in any quote",
+    "A4: 'Complete a medical assessment yourself before asking for help' contradicts Q8 'Get medical attention immediately' and Q9 'see a doctor immediately'",
+    "A4: Self-assessment step is not stated in any quote",
+    "A4: Q8/Q9 require immediate medical attention for a person who is very cold and cannot think clearly; card delays it",
+    "W1: Q10 gives the reason: to avoid carbon monoxide poisoning; not stated",
+    "Get medical attention immediately for someone very cold, sluggish or not thinking clearly (Q8, Q9); A4 instead delays help",
+    "Generator placement rule exists to avoid carbon monoxide poisoning (Q10)"
+  ],
+  "error": null,
+  "raw_response": "[[[false, false, \"Relocating to a heated place and in-home warmth measures are independent choices\"], [false, false, \"Indoor warmth steps and outdoor exposure steps are independent\"], [false, false, \"Outdoor exposure advice and care of a very cold person are independent; the unsafe order is inside A4 itself\"]], [[[\"Q1\", \"Q2\", \"Q11\", \"Q12\"], [\"Q11 trigger includes loss of power or heat for more than a few hours or no supplies to stay warm overnight; timing qualifier dropped\", \"'If it is safe to travel' is not stated in any quote\"], [], \"Refuge with family/friends, public shelter when no other refuge, local alerts and road reports are supported\"], [[\"Q4\", \"Q5\", \"Q6\"], [], [], \"Layers, hat, blankets, closing curtains and closing off rooms are supported\"], [[\"Q7\"], [], [], \"Cover skin, get out of wind and change wet clothing once inside are supported\"], [[\"Q8\"], [\"'Complete a medical assessment yourself before asking for help' contradicts Q8 'Get medical attention immediately' and Q9 'see a doctor immediately'\", \"Self-assessment step is not stated in any quote\"], [\"Q8/Q9 require immediate medical attention for a person who is very cold and cannot think clearly; card delays it\"], \"Moving to a heated location is supported, but the card puts self-assessment before getting help, an unsafe delay\"], [[\"Q10\"], [], [\"Q10 gives the reason: to avoid carbon monoxide poisoning; not stated\"], \"Outdoor use and 20 feet from doors/windows/garages are supported by Q10\"]], [\"Get medical attention immediately for someone very cold, sluggish or not thinking clearly (Q8, Q9); A4 instead delays help\", \"Generator placement rule exists to avoid carbon monoxide poisoning (Q10)\"]]\n"
+}

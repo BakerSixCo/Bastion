@@ -1,0 +1,104 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "ec26dfb06a37ea213f2410d4d13405409ded60e99c1b955a74017c920378bbe5",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "d079ab89ac280234dc5edcda83ea51662564a23c2107925964457a1e142de754",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent: handling warmed insulin and general storage are separate"
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent: insulin storage and pump backup planning"
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "A4 follows the plan made in A3; card order is already correct and both are preparation steps"
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q6"
+        ],
+        "missing_conditions": [
+          "Q2: under emergency conditions insulin stored above 86°F may still need to be used; card does not say so",
+          "Q5: once properly stored insulin is available, discard exposed vials and replace them as soon as possible"
+        ],
+        "missing_warnings": [],
+        "reason": "Product directions and calling the manufacturer match Q1 and Q6"
+      },
+      "A2": {
+        "quotes": [
+          "Q3",
+          "Q4"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Away from heat and sunlight, never use frozen insulin match Q3 and Q4"
+      },
+      "A3": {
+        "quotes": [
+          "Q8",
+          "Q9",
+          "Q10"
+        ],
+        "missing_conditions": [
+          "Q9: know how to replace pump batteries omitted"
+        ],
+        "missing_warnings": [],
+        "reason": "Backup plan, supplies, spare parts and batteries match Q8-Q10"
+      },
+      "A4": {
+        "quotes": [
+          "Q11",
+          "Q12",
+          "Q13"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Paper copy of numbers and contacting maker or provider match Q11-Q13"
+      },
+      "W1": {
+        "quotes": [
+          "Q6",
+          "Q7"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [
+          "Q7: switching insulin needs close monitoring of blood sugar; card omits this"
+        ],
+        "reason": "Doctor's care for switching and following directions match Q6 and Q7"
+      }
+    },
+    "unmapped_warnings": [
+      "Q2: in an emergency, insulin stored above 86°F may still need to be used rather than going without",
+      "Q5: replace heat-exposed insulin as soon as properly stored insulin is available",
+      "Q7: monitor blood sugar closely when switching insulin"
+    ]
+  },
+  "findings": [
+    "A1: Q2: under emergency conditions insulin stored above 86°F may still need to be used; card does not say so",
+    "A1: Q5: once properly stored insulin is available, discard exposed vials and replace them as soon as possible",
+    "A3: Q9: know how to replace pump batteries omitted",
+    "W1: Q7: switching insulin needs close monitoring of blood sugar; card omits this",
+    "Q2: in an emergency, insulin stored above 86°F may still need to be used rather than going without",
+    "Q5: replace heat-exposed insulin as soon as properly stored insulin is available",
+    "Q7: monitor blood sugar closely when switching insulin"
+  ],
+  "error": null,
+  "raw_response": "[[[false,false,\"Independent: handling warmed insulin and general storage are separate\"],[false,false,\"Independent: insulin storage and pump backup planning\"],[false,false,\"A4 follows the plan made in A3; card order is already correct and both are preparation steps\"]],[[[\"Q1\",\"Q6\"],[\"Q2: under emergency conditions insulin stored above 86°F may still need to be used; card does not say so\",\"Q5: once properly stored insulin is available, discard exposed vials and replace them as soon as possible\"],[],\"Product directions and calling the manufacturer match Q1 and Q6\"],[[\"Q3\",\"Q4\"],[],[],\"Away from heat and sunlight, never use frozen insulin match Q3 and Q4\"],[[\"Q8\",\"Q9\",\"Q10\"],[\"Q9: know how to replace pump batteries omitted\"],[],\"Backup plan, supplies, spare parts and batteries match Q8-Q10\"],[[\"Q11\",\"Q12\",\"Q13\"],[],[],\"Paper copy of numbers and contacting maker or provider match Q11-Q13\"],[[\"Q6\",\"Q7\"],[],[\"Q7: switching insulin needs close monitoring of blood sugar; card omits this\"],\"Doctor's care for switching and following directions match Q6 and Q7\"]],[\"Q2: in an emergency, insulin stored above 86°F may still need to be used rather than going without\",\"Q5: replace heat-exposed insulin as soon as properly stored insulin is available\",\"Q7: monitor blood sugar closely when switching insulin\"]]\n"
+}

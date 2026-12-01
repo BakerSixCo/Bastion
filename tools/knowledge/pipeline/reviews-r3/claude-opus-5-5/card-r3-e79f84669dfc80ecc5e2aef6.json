@@ -1,0 +1,73 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "ec26dfb06a37ea213f2410d4d13405409ded60e99c1b955a74017c920378bbe5",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "671374ace211babbb3543188cc3f773e7ed694c79b74cd283775cb784e150d9b",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent: moving to higher ground and refusing to cross floodwater apply together; neither order creates a hazard"
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent: avoiding floodwater and staying informed or calling for help do not depend on each other"
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q2"
+        ],
+        "missing_conditions": [
+          "Narrows Q1 condition: Q1 says get to higher ground if you are in an area subject to flooding, not only when already in danger"
+        ],
+        "missing_warnings": [],
+        "reason": "Higher ground, evacuation orders and warning signs match Q1 and Q2; trigger condition is narrower than the source."
+      },
+      "A2": {
+        "quotes": [
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Never walking or driving through floodwater matches Q3."
+      },
+      "A3": {
+        "quotes": [
+          "Q4"
+        ],
+        "missing_conditions": [
+          "Calling for emergency help when unable to reach safe ground is not supported; Q6 covers calling for life-threatening medical emergencies such as fainting or not breathing, not flood entrapment"
+        ],
+        "missing_warnings": [],
+        "reason": "Local news updates match Q4; the emergency-call condition leans on an unrelated Q6 passage."
+      },
+      "W1": {
+        "quotes": [
+          "Q5"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Waiting for the all-clear before returning matches Q5."
+      }
+    },
+    "unmapped_warnings": []
+  },
+  "findings": [
+    "A1: Narrows Q1 condition: Q1 says get to higher ground if you are in an area subject to flooding, not only when already in danger",
+    "A3: Calling for emergency help when unable to reach safe ground is not supported; Q6 covers calling for life-threatening medical emergencies such as fainting or not breathing, not flood entrapment"
+  ],
+  "error": null,
+  "raw_response": "[[[false,false,\"Independent: moving to higher ground and refusing to cross floodwater apply together; neither order creates a hazard\"],[false,false,\"Independent: avoiding floodwater and staying informed or calling for help do not depend on each other\"]],[[[\"Q1\",\"Q2\"],[\"Narrows Q1 condition: Q1 says get to higher ground if you are in an area subject to flooding, not only when already in danger\"],[],\"Higher ground, evacuation orders and warning signs match Q1 and Q2; trigger condition is narrower than the source.\"],[[\"Q3\"],[],[],\"Never walking or driving through floodwater matches Q3.\"],[[\"Q4\"],[\"Calling for emergency help when unable to reach safe ground is not supported; Q6 covers calling for life-threatening medical emergencies such as fainting or not breathing, not flood entrapment\"],[],\"Local news updates match Q4; the emergency-call condition leans on an unrelated Q6 passage.\"],[[\"Q5\"],[],[],\"Waiting for the all-clear before returning matches Q5.\"]],[]]"
+}
