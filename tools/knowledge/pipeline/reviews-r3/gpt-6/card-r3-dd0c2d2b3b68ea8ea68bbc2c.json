@@ -1,0 +1,219 @@
+{
+  "settings": {
+    "model": "GPT-6",
+    "family": "gpt",
+    "session": "Lane B",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "6034ce8cf0f360634fa4be8cc93742f305ef02606829d53c30bb3ced6d6ab5ab",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "These are immediate, alternative, or concurrent instructions."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Classify suspected chest-wall injury before covering."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "These are immediate, alternative, or concurrent instructions."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "These are immediate, alternative, or concurrent instructions."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Apply a commercial seal before reinforcing leaks."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "These are immediate, alternative, or concurrent instructions."
+      },
+      "A7>A8": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "These are immediate, alternative, or concurrent instructions."
+      },
+      "A8>A9": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "These are immediate, alternative, or concurrent instructions."
+      },
+      "A9>A10": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "These are immediate, alternative, or concurrent instructions."
+      },
+      "A10>A11": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Assess deterioration before choosing the indicated response."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [
+          "Q1 also lists puncture wound and blood-tinged sputum."
+        ],
+        "missing_warnings": [],
+        "reason": "The cited evidence supports the remaining details."
+      },
+      "A2": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited evidence supports the remaining details."
+      },
+      "A3": {
+        "quotes": [
+          "Q2"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited evidence supports the remaining details."
+      },
+      "A4": {
+        "quotes": [
+          "Q3",
+          "Q12"
+        ],
+        "missing_conditions": [
+          "Q12 requires immediately reporting severe injury; the card does not explicitly establish that timing."
+        ],
+        "missing_warnings": [],
+        "reason": "The cited evidence supports the remaining details."
+      },
+      "A5": {
+        "quotes": [
+          "Q4",
+          "Q5"
+        ],
+        "missing_conditions": [
+          "Q5 specifies placing the vent directly over the wound for a vented device."
+        ],
+        "missing_warnings": [],
+        "reason": "The cited evidence supports the remaining details."
+      },
+      "A6": {
+        "quotes": [
+          "Q5"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited evidence supports the remaining details."
+      },
+      "A7": {
+        "quotes": [
+          "Q6",
+          "Q7",
+          "Q8",
+          "Q10"
+        ],
+        "missing_conditions": [
+          "Q7 requires cleaning the skin before the improvised seal; Q10 requires continuous observation, which A7 omits at the decision point."
+        ],
+        "missing_warnings": [],
+        "reason": "The cited evidence supports the remaining details."
+      },
+      "A8": {
+        "quotes": [
+          "Q9"
+        ],
+        "missing_conditions": [
+          "Q9 specifies a commercial seal for a back wound; the ambiguous 'same way' can refer to the improvised method."
+        ],
+        "missing_warnings": [],
+        "reason": "The cited evidence supports the remaining details."
+      },
+      "A9": {
+        "quotes": [
+          "Q9"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited evidence supports the remaining details."
+      },
+      "A10": {
+        "quotes": [
+          "Q9",
+          "Q10"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited evidence supports the remaining details."
+      },
+      "A11": {
+        "quotes": [
+          "Q9",
+          "Q10",
+          "Q11"
+        ],
+        "missing_conditions": [
+          "Q10 also calls for removal if perfusion worsens, not solely if breathing worsens."
+        ],
+        "missing_warnings": [],
+        "reason": "The cited evidence supports the remaining details."
+      },
+      "W1": {
+        "quotes": [
+          "Q12"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited evidence supports the remaining details."
+      },
+      "W2": {
+        "quotes": [
+          "Q5",
+          "Q7"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited evidence supports the remaining details."
+      },
+      "W3": {
+        "quotes": [
+          "Q10"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited evidence supports the remaining details."
+      },
+      "W4": {
+        "quotes": [
+          "Q10"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited evidence supports the remaining details."
+      }
+    },
+    "unmapped_warnings": []
+  },
+  "findings": [
+    "A1: Q1 also lists puncture wound and blood-tinged sputum.",
+    "A4: Q12 requires immediately reporting severe injury; the card does not explicitly establish that timing.",
+    "A5: Q5 specifies placing the vent directly over the wound for a vented device.",
+    "A7: Q7 requires cleaning the skin before the improvised seal; Q10 requires continuous observation, which A7 omits at the decision point.",
+    "A8: Q9 specifies a commercial seal for a back wound; the ambiguous 'same way' can refer to the improvised method.",
+    "A11: Q10 also calls for removal if perfusion worsens, not solely if breathing worsens."
+  ],
+  "error": null,
+  "raw_response": "[[[false, false, \"These are immediate, alternative, or concurrent instructions.\"], [true, false, \"Classify suspected chest-wall injury before covering.\"], [false, false, \"These are immediate, alternative, or concurrent instructions.\"], [false, false, \"These are immediate, alternative, or concurrent instructions.\"], [true, false, \"Apply a commercial seal before reinforcing leaks.\"], [false, false, \"These are immediate, alternative, or concurrent instructions.\"], [false, false, \"These are immediate, alternative, or concurrent instructions.\"], [false, false, \"These are immediate, alternative, or concurrent instructions.\"], [false, false, \"These are immediate, alternative, or concurrent instructions.\"], [true, false, \"Assess deterioration before choosing the indicated response.\"]], [[[\"Q1\"], [\"Q1 also lists puncture wound and blood-tinged sputum.\"], [], \"The cited evidence supports the remaining details.\"], [[\"Q1\"], [], [], \"The cited evidence supports the remaining details.\"], [[\"Q2\"], [], [], \"The cited evidence supports the remaining details.\"], [[\"Q3\", \"Q12\"], [\"Q12 requires immediately reporting severe injury; the card does not explicitly establish that timing.\"], [], \"The cited evidence supports the remaining details.\"], [[\"Q4\", \"Q5\"], [\"Q5 specifies placing the vent directly over the wound for a vented device.\"], [], \"The cited evidence supports the remaining details.\"], [[\"Q5\"], [], [], \"The cited evidence supports the remaining details.\"], [[\"Q6\", \"Q7\", \"Q8\", \"Q10\"], [\"Q7 requires cleaning the skin before the improvised seal; Q10 requires continuous observation, which A7 omits at the decision point.\"], [], \"The cited evidence supports the remaining details.\"], [[\"Q9\"], [\"Q9 specifies a commercial seal for a back wound; the ambiguous 'same way' can refer to the improvised method.\"], [], \"The cited evidence supports the remaining details.\"], [[\"Q9\"], [], [], \"The cited evidence supports the remaining details.\"], [[\"Q9\", \"Q10\"], [], [], \"The cited evidence supports the remaining details.\"], [[\"Q9\", \"Q10\", \"Q11\"], [\"Q10 also calls for removal if perfusion worsens, not solely if breathing worsens.\"], [], \"The cited evidence supports the remaining details.\"], [[\"Q12\"], [], [], \"The cited evidence supports the remaining details.\"], [[\"Q5\", \"Q7\"], [], [], \"The cited evidence supports the remaining details.\"], [[\"Q10\"], [], [], \"The cited evidence supports the remaining details.\"], [[\"Q10\"], [], [], \"The cited evidence supports the remaining details.\"]], []]"
+}

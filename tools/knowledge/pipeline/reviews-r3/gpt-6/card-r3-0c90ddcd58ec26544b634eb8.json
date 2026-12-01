@@ -1,0 +1,281 @@
+{
+  "settings": {
+    "model": "GPT-6",
+    "family": "gpt",
+    "session": "Lane B",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "ee50129444e14edddf378c7a8acfe107769229e9cfd51b8b6ef5db168c4b0867",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Recognition and help are concurrent."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Evacuation planning follows the same urgency."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Spinal movement restriction applies independently."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Movement restriction and bleeding control address distinct decisions."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Treat immediate threats before splinting."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The prior line states when to splint, rather than applying it."
+      },
+      "A7>A8": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Loosening and recording status can be done before fitting."
+      },
+      "A8>A9": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Gathering materials need not wait for assessment."
+      },
+      "A9>A10": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Size the support before padding it."
+      },
+      "A10>A11": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Both apply before securing the limb."
+      },
+      "A11>A12": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Choose the found position before tying."
+      },
+      "A12>A13": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "The final circulation check follows tightening."
+      },
+      "A13>A14": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Check access and circulation before adding support."
+      },
+      "A14>A15": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Swelling monitoring continues regardless of sling use."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Signs match."
+      },
+      "A2": {
+        "quotes": [
+          "Q16",
+          "Q19"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Temporary support and urgency match."
+      },
+      "A3": {
+        "quotes": [
+          "Q10",
+          "Q18"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported handover and injury scope."
+      },
+      "A4": {
+        "quotes": [
+          "Q21"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Exception retained."
+      },
+      "A5": {
+        "quotes": [
+          "Q2",
+          "Q8"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Urgent measures precede dressing and splinting."
+      },
+      "A6": {
+        "quotes": [
+          "Q16",
+          "Q17"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Matches conditional movement restriction."
+      },
+      "A7": {
+        "quotes": [
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Boot exceptions retained."
+      },
+      "A8": {
+        "quotes": [
+          "Q4",
+          "Q5"
+        ],
+        "missing_conditions": [
+          "Q5: explicitly check a distal pulse before application."
+        ],
+        "missing_warnings": [],
+        "reason": "Other circulation observations match."
+      },
+      "A9": {
+        "quotes": [
+          "Q5",
+          "Q6"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Support span and fallback are covered."
+      },
+      "A10": {
+        "quotes": [
+          "Q7"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Pressure sites covered."
+      },
+      "A11": {
+        "quotes": [
+          "Q8",
+          "Q9"
+        ],
+        "missing_conditions": [
+          "Q8: the Army prohibition on attempted repositioning is not conditional on a good pulse."
+        ],
+        "missing_warnings": [],
+        "reason": "The narrower source qualification may be read as permission in the alternate case."
+      },
+      "A12": {
+        "quotes": [
+          "Q5",
+          "Q11",
+          "Q12"
+        ],
+        "missing_conditions": [
+          "Q5: the specified square-knot type is omitted."
+        ],
+        "missing_warnings": [],
+        "reason": "Placement and count match."
+      },
+      "A13": {
+        "quotes": [
+          "Q5",
+          "Q13",
+          "Q14"
+        ],
+        "missing_conditions": [
+          "Q5: explicitly recheck distal pulse after application."
+        ],
+        "missing_warnings": [],
+        "reason": "Addresses signs of excessive tightness."
+      },
+      "A14": {
+        "quotes": [
+          "Q15"
+        ],
+        "missing_conditions": [
+          "Q15: sling support pressure belongs on the uninjured side."
+        ],
+        "missing_warnings": [],
+        "reason": "Hand position and visibility are supported."
+      },
+      "A15": {
+        "quotes": [
+          "Q13"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Continued review is supported."
+      },
+      "W1": {
+        "quotes": [
+          "Q20"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [
+          "Q20: the explicit prohibition on pushing protruding bone back under the skin is absent."
+        ],
+        "reason": "Dressing advice matches."
+      },
+      "W2": {
+        "quotes": [
+          "Q21"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Quoted risk retained."
+      },
+      "W3": {
+        "quotes": [
+          "Q18"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Deformity caution retained."
+      },
+      "W4": {
+        "quotes": [
+          "Q22"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Narrow tie prohibition supported."
+      },
+      "W5": {
+        "quotes": [
+          "Q13"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Tight wrap caution supported."
+      }
+    },
+    "unmapped_warnings": []
+  },
+  "findings": [
+    "A8: Q5: explicitly check a distal pulse before application.",
+    "A11: Q8: the Army prohibition on attempted repositioning is not conditional on a good pulse.",
+    "A12: Q5: the specified square-knot type is omitted.",
+    "A13: Q5: explicitly recheck distal pulse after application.",
+    "A14: Q15: sling support pressure belongs on the uninjured side.",
+    "W1: Q20: the explicit prohibition on pushing protruding bone back under the skin is absent."
+  ],
+  "error": null,
+  "raw_response": "[[[false, false, \"Recognition and help are concurrent.\"], [false, false, \"Evacuation planning follows the same urgency.\"], [false, false, \"Spinal movement restriction applies independently.\"], [false, false, \"Movement restriction and bleeding control address distinct decisions.\"], [true, false, \"Treat immediate threats before splinting.\"], [false, false, \"The prior line states when to splint, rather than applying it.\"], [false, false, \"Loosening and recording status can be done before fitting.\"], [false, false, \"Gathering materials need not wait for assessment.\"], [true, false, \"Size the support before padding it.\"], [false, false, \"Both apply before securing the limb.\"], [true, false, \"Choose the found position before tying.\"], [true, false, \"The final circulation check follows tightening.\"], [true, false, \"Check access and circulation before adding support.\"], [false, false, \"Swelling monitoring continues regardless of sling use.\"]], [[[\"Q1\"], [], [], \"Signs match.\"], [[\"Q16\", \"Q19\"], [], [], \"Temporary support and urgency match.\"], [[\"Q10\", \"Q18\"], [], [], \"Supported handover and injury scope.\"], [[\"Q21\"], [], [], \"Exception retained.\"], [[\"Q2\", \"Q8\"], [], [], \"Urgent measures precede dressing and splinting.\"], [[\"Q16\", \"Q17\"], [], [], \"Matches conditional movement restriction.\"], [[\"Q3\"], [], [], \"Boot exceptions retained.\"], [[\"Q4\", \"Q5\"], [\"Q5: explicitly check a distal pulse before application.\"], [], \"Other circulation observations match.\"], [[\"Q5\", \"Q6\"], [], [], \"Support span and fallback are covered.\"], [[\"Q7\"], [], [], \"Pressure sites covered.\"], [[\"Q8\", \"Q9\"], [\"Q8: the Army prohibition on attempted repositioning is not conditional on a good pulse.\"], [], \"The narrower source qualification may be read as permission in the alternate case.\"], [[\"Q5\", \"Q11\", \"Q12\"], [\"Q5: the specified square-knot type is omitted.\"], [], \"Placement and count match.\"], [[\"Q5\", \"Q13\", \"Q14\"], [\"Q5: explicitly recheck distal pulse after application.\"], [], \"Addresses signs of excessive tightness.\"], [[\"Q15\"], [\"Q15: sling support pressure belongs on the uninjured side.\"], [], \"Hand position and visibility are supported.\"], [[\"Q13\"], [], [], \"Continued review is supported.\"], [[\"Q20\"], [], [\"Q20: the explicit prohibition on pushing protruding bone back under the skin is absent.\"], \"Dressing advice matches.\"], [[\"Q21\"], [], [], \"Quoted risk retained.\"], [[\"Q18\"], [], [], \"Deformity caution retained.\"], [[\"Q22\"], [], [], \"Narrow tie prohibition supported.\"], [[\"Q13\"], [], [], \"Tight wrap caution supported.\"]], []]"
+}

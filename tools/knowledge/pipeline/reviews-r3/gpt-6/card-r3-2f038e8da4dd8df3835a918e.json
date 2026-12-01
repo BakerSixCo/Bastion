@@ -1,0 +1,134 @@
+{
+  "settings": {
+    "model": "GPT-6",
+    "family": "gpt",
+    "session": "Lane B",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "9af511658c72d50ea55b7143972eab6bbd2e78630f7d1315dbfd030213478fe8",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The quoted care components and recognition information do not impose this adjacent order."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The quoted care components and recognition information do not impose this adjacent order."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The quoted care components and recognition information do not impose this adjacent order."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The quoted care components and recognition information do not impose this adjacent order."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The quoted care components and recognition information do not impose this adjacent order."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The quoted care components and recognition information do not impose this adjacent order."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited wording supports this line."
+      },
+      "A2": {
+        "quotes": [
+          "Q2"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited wording supports this line."
+      },
+      "A3": {
+        "quotes": [
+          "Q2"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited wording supports this line."
+      },
+      "A4": {
+        "quotes": [
+          "Q2"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited wording supports this line."
+      },
+      "A5": {
+        "quotes": [
+          "Q2"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited wording supports this line."
+      },
+      "A6": {
+        "quotes": [
+          "Q2"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited wording supports this line."
+      },
+      "A7": {
+        "quotes": [
+          "Q1",
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited wording supports this line."
+      },
+      "W1": {
+        "quotes": [
+          "Q4",
+          "Q6"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited wording supports this line."
+      },
+      "W2": {
+        "quotes": [
+          "Q5"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited wording supports this line."
+      },
+      "W3": {
+        "quotes": [
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited wording supports this line."
+      }
+    },
+    "unmapped_warnings": []
+  },
+  "findings": [],
+  "error": null,
+  "raw_response": "[[[false, false, \"The quoted care components and recognition information do not impose this adjacent order.\"], [false, false, \"The quoted care components and recognition information do not impose this adjacent order.\"], [false, false, \"The quoted care components and recognition information do not impose this adjacent order.\"], [false, false, \"The quoted care components and recognition information do not impose this adjacent order.\"], [false, false, \"The quoted care components and recognition information do not impose this adjacent order.\"], [false, false, \"The quoted care components and recognition information do not impose this adjacent order.\"]], [[[\"Q1\", \"Q3\"], [], [], \"The cited wording supports this line.\"], [[\"Q2\"], [], [], \"The cited wording supports this line.\"], [[\"Q2\"], [], [], \"The cited wording supports this line.\"], [[\"Q2\"], [], [], \"The cited wording supports this line.\"], [[\"Q2\"], [], [], \"The cited wording supports this line.\"], [[\"Q2\"], [], [], \"The cited wording supports this line.\"], [[\"Q1\", \"Q3\"], [], [], \"The cited wording supports this line.\"], [[\"Q4\", \"Q6\"], [], [], \"The cited wording supports this line.\"], [[\"Q5\"], [], [], \"The cited wording supports this line.\"], [[\"Q3\"], [], [], \"The cited wording supports this line.\"]], []]"
+}

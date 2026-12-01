@@ -1,0 +1,284 @@
+{
+  "settings": {
+    "model": "GPT-6",
+    "family": "gpt",
+    "session": "Lane B",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "21d1bf6e114b37b3410c466f883579a8ed38a46c953cb4bc47b32baa05bb2b52",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent checklist entries."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent checklist entries."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent checklist entries."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent checklist entries."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent checklist entries."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent checklist entries."
+      },
+      "A7>A8": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent checklist entries."
+      },
+      "A8>A9": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent checklist entries."
+      },
+      "A9>A10": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent checklist entries."
+      },
+      "A10>A11": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent checklist entries."
+      },
+      "A11>A12": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent checklist entries."
+      },
+      "A12>A13": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent checklist entries."
+      },
+      "A13>A14": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent checklist entries."
+      },
+      "A14>A15": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent checklist entries."
+      },
+      "A15>A16": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Separate storage, maintenance or evacuation statements."
+      },
+      "A16>A17": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Separate storage, maintenance or evacuation statements."
+      },
+      "A17>A18": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Separate storage, maintenance or evacuation statements."
+      },
+      "A18>A19": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Separate storage, maintenance or evacuation statements."
+      },
+      "A19>A20": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Separate storage, maintenance or evacuation statements."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q7"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited passage supports the remaining content."
+      },
+      "A2": {
+        "quotes": [
+          "Q4"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited passage supports the remaining content."
+      },
+      "A3": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited passage supports the remaining content."
+      },
+      "A4": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited passage supports the remaining content."
+      },
+      "A5": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited passage supports the remaining content."
+      },
+      "A6": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited passage supports the remaining content."
+      },
+      "A7": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited passage supports the remaining content."
+      },
+      "A8": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited passage supports the remaining content."
+      },
+      "A9": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited passage supports the remaining content."
+      },
+      "A10": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited passage supports the remaining content."
+      },
+      "A11": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited passage supports the remaining content."
+      },
+      "A12": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited passage supports the remaining content."
+      },
+      "A13": {
+        "quotes": [
+          "Q2"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited passage supports the remaining content."
+      },
+      "A14": {
+        "quotes": [
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited passage supports the remaining content."
+      },
+      "A15": {
+        "quotes": [
+          "Q7"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited passage supports the remaining content."
+      },
+      "A16": {
+        "quotes": [
+          "Q5"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited passage supports the remaining content."
+      },
+      "A17": {
+        "quotes": [
+          "Q5"
+        ],
+        "missing_conditions": [
+          "Q5 states at least 24 hours; A17 incorrectly says 12 hours."
+        ],
+        "missing_warnings": [],
+        "reason": "The cited passage supports the remaining content."
+      },
+      "A18": {
+        "quotes": [
+          "Q6"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited passage supports the remaining content."
+      },
+      "A19": {
+        "quotes": [
+          "Q8"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited passage supports the remaining content."
+      },
+      "A20": {
+        "quotes": [
+          "Q2"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited passage supports the remaining content."
+      }
+    },
+    "unmapped_warnings": [
+      "Q8: follow local evacuation instructions and monitor local information while evacuating."
+    ]
+  },
+  "findings": [
+    "A17: Q5 states at least 24 hours; A17 incorrectly says 12 hours.",
+    "Q8: follow local evacuation instructions and monitor local information while evacuating."
+  ],
+  "error": null,
+  "raw_response": "[[[false, false, \"Independent checklist entries.\"], [false, false, \"Independent checklist entries.\"], [false, false, \"Independent checklist entries.\"], [false, false, \"Independent checklist entries.\"], [false, false, \"Independent checklist entries.\"], [false, false, \"Independent checklist entries.\"], [false, false, \"Independent checklist entries.\"], [false, false, \"Independent checklist entries.\"], [false, false, \"Independent checklist entries.\"], [false, false, \"Independent checklist entries.\"], [false, false, \"Independent checklist entries.\"], [false, false, \"Independent checklist entries.\"], [false, false, \"Independent checklist entries.\"], [false, false, \"Independent checklist entries.\"], [false, false, \"Separate storage, maintenance or evacuation statements.\"], [false, false, \"Separate storage, maintenance or evacuation statements.\"], [false, false, \"Separate storage, maintenance or evacuation statements.\"], [false, false, \"Separate storage, maintenance or evacuation statements.\"], [false, false, \"Separate storage, maintenance or evacuation statements.\"]], [[[\"Q1\", \"Q7\"], [], [], \"The cited passage supports the remaining content.\"], [[\"Q4\"], [], [], \"The cited passage supports the remaining content.\"], [[\"Q1\"], [], [], \"The cited passage supports the remaining content.\"], [[\"Q1\"], [], [], \"The cited passage supports the remaining content.\"], [[\"Q1\"], [], [], \"The cited passage supports the remaining content.\"], [[\"Q1\"], [], [], \"The cited passage supports the remaining content.\"], [[\"Q1\"], [], [], \"The cited passage supports the remaining content.\"], [[\"Q1\"], [], [], \"The cited passage supports the remaining content.\"], [[\"Q1\"], [], [], \"The cited passage supports the remaining content.\"], [[\"Q1\"], [], [], \"The cited passage supports the remaining content.\"], [[\"Q1\"], [], [], \"The cited passage supports the remaining content.\"], [[\"Q1\"], [], [], \"The cited passage supports the remaining content.\"], [[\"Q2\"], [], [], \"The cited passage supports the remaining content.\"], [[\"Q3\"], [], [], \"The cited passage supports the remaining content.\"], [[\"Q7\"], [], [], \"The cited passage supports the remaining content.\"], [[\"Q5\"], [], [], \"The cited passage supports the remaining content.\"], [[\"Q5\"], [\"Q5 states at least 24 hours; A17 incorrectly says 12 hours.\"], [], \"The cited passage supports the remaining content.\"], [[\"Q6\"], [], [], \"The cited passage supports the remaining content.\"], [[\"Q8\"], [], [], \"The cited passage supports the remaining content.\"], [[\"Q2\"], [], [], \"The cited passage supports the remaining content.\"]], [\"Q8: follow local evacuation instructions and monitor local information while evacuating.\"]]"
+}

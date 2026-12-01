@@ -1,0 +1,198 @@
+{
+  "settings": {
+    "model": "GPT-6",
+    "family": "gpt",
+    "session": "Lane B",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "12cb94cdaf13867c7fa2e026577c56910d580c0adbbad0d03eccd436dd2eb64b",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "These are recognition details or separate species and severity branches."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "These are recognition details or separate species and severity branches."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Emergency treatment should precede routine wound care."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "These are recognition details or separate species and severity branches."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "These are recognition details or separate species and severity branches."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "These are recognition details or separate species and severity branches."
+      },
+      "A7>A8": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "These are recognition details or separate species and severity branches."
+      },
+      "A8>A9": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "These are recognition details or separate species and severity branches."
+      },
+      "A9>A10": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "These are recognition details or separate species and severity branches."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Relevant attached evidence supports the remaining details."
+      },
+      "A2": {
+        "quotes": [
+          "Q2",
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Relevant attached evidence supports the remaining details."
+      },
+      "A3": {
+        "quotes": [
+          "Q4",
+          "Q5"
+        ],
+        "missing_conditions": [
+          "Q4 specifies the casualty's auto-injector and immediate help; the draft allows any available injector and places the call after it."
+        ],
+        "missing_warnings": [],
+        "reason": "Relevant attached evidence supports the remaining details."
+      },
+      "A4": {
+        "quotes": [
+          "Q10",
+          "Q21"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Relevant attached evidence supports the remaining details."
+      },
+      "A5": {
+        "quotes": [
+          "Q21"
+        ],
+        "missing_conditions": [
+          "Q21 describes patient observation; clarify that this interval does not justify delaying evaluation for serious or progressive symptoms."
+        ],
+        "missing_warnings": [],
+        "reason": "Relevant attached evidence supports the remaining details."
+      },
+      "A6": {
+        "quotes": [
+          "Q8",
+          "Q9",
+          "Q11"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Relevant attached evidence supports the remaining details."
+      },
+      "A7": {
+        "quotes": [
+          "Q12",
+          "Q14",
+          "Q15"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Relevant attached evidence supports the remaining details."
+      },
+      "A8": {
+        "quotes": [
+          "Q18",
+          "Q19",
+          "Q20"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Relevant attached evidence supports the remaining details."
+      },
+      "A9": {
+        "quotes": [
+          "Q23",
+          "Q24"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Relevant attached evidence supports the remaining details."
+      },
+      "A10": {
+        "quotes": [
+          "Q25",
+          "Q26"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Relevant attached evidence supports the remaining details."
+      },
+      "W1": {
+        "quotes": [
+          "Q21"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Relevant attached evidence supports the remaining details."
+      },
+      "W2": {
+        "quotes": [
+          "Q15",
+          "Q16",
+          "Q17"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Relevant attached evidence supports the remaining details."
+      },
+      "W3": {
+        "quotes": [
+          "Q22"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Relevant attached evidence supports the remaining details."
+      },
+      "W4": {
+        "quotes": [
+          "Q6"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Relevant attached evidence supports the remaining details."
+      }
+    },
+    "unmapped_warnings": []
+  },
+  "findings": [
+    "A3: Q4 specifies the casualty's auto-injector and immediate help; the draft allows any available injector and places the call after it.",
+    "A5: Q21 describes patient observation; clarify that this interval does not justify delaying evaluation for serious or progressive symptoms."
+  ],
+  "error": null,
+  "raw_response": "[[[false, false, \"These are recognition details or separate species and severity branches.\"], [false, false, \"These are recognition details or separate species and severity branches.\"], [true, false, \"Emergency treatment should precede routine wound care.\"], [false, false, \"These are recognition details or separate species and severity branches.\"], [false, false, \"These are recognition details or separate species and severity branches.\"], [false, false, \"These are recognition details or separate species and severity branches.\"], [false, false, \"These are recognition details or separate species and severity branches.\"], [false, false, \"These are recognition details or separate species and severity branches.\"], [false, false, \"These are recognition details or separate species and severity branches.\"]], [[[\"Q1\"], [], [], \"Relevant attached evidence supports the remaining details.\"], [[\"Q2\", \"Q3\"], [], [], \"Relevant attached evidence supports the remaining details.\"], [[\"Q4\", \"Q5\"], [\"Q4 specifies the casualty's auto-injector and immediate help; the draft allows any available injector and places the call after it.\"], [], \"Relevant attached evidence supports the remaining details.\"], [[\"Q10\", \"Q21\"], [], [], \"Relevant attached evidence supports the remaining details.\"], [[\"Q21\"], [\"Q21 describes patient observation; clarify that this interval does not justify delaying evaluation for serious or progressive symptoms.\"], [], \"Relevant attached evidence supports the remaining details.\"], [[\"Q8\", \"Q9\", \"Q11\"], [], [], \"Relevant attached evidence supports the remaining details.\"], [[\"Q12\", \"Q14\", \"Q15\"], [], [], \"Relevant attached evidence supports the remaining details.\"], [[\"Q18\", \"Q19\", \"Q20\"], [], [], \"Relevant attached evidence supports the remaining details.\"], [[\"Q23\", \"Q24\"], [], [], \"Relevant attached evidence supports the remaining details.\"], [[\"Q25\", \"Q26\"], [], [], \"Relevant attached evidence supports the remaining details.\"], [[\"Q21\"], [], [], \"Relevant attached evidence supports the remaining details.\"], [[\"Q15\", \"Q16\", \"Q17\"], [], [], \"Relevant attached evidence supports the remaining details.\"], [[\"Q22\"], [], [], \"Relevant attached evidence supports the remaining details.\"], [[\"Q6\"], [], [], \"Relevant attached evidence supports the remaining details.\"]], []]"
+}

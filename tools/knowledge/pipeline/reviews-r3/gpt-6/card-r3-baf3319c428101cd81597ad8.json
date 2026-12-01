@@ -1,0 +1,172 @@
+{
+  "settings": {
+    "model": "GPT-6",
+    "family": "gpt",
+    "session": "Lane B",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "0ac9c58e060518158bff21e8157f17586094fdddc305668ddc22cdf92240da45",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Identify the emergency signs before the conditional drug action."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Adjacent items are separate responses or compatible supporting care."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Adjacent items are separate responses or compatible supporting care."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Prompt removal takes priority over cleaning."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Adjacent items are separate responses or compatible supporting care."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Adjacent items are separate responses or compatible supporting care."
+      },
+      "A7>A8": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Adjacent items are separate responses or compatible supporting care."
+      },
+      "A8>A9": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Adjacent items are separate responses or compatible supporting care."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q8"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The relevant quote supports remaining details."
+      },
+      "A2": {
+        "quotes": [
+          "Q9",
+          "Q10"
+        ],
+        "missing_conditions": [
+          "Q9 specifies the casualty's injector and calls for immediate help; the current order can imply waiting to call."
+        ],
+        "missing_warnings": [],
+        "reason": "The relevant quote supports remaining details."
+      },
+      "A3": {
+        "quotes": [
+          "Q12"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The relevant quote supports remaining details."
+      },
+      "A4": {
+        "quotes": [
+          "Q2"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The relevant quote supports remaining details."
+      },
+      "A5": {
+        "quotes": [
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The relevant quote supports remaining details."
+      },
+      "A6": {
+        "quotes": [
+          "Q4"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The relevant quote supports remaining details."
+      },
+      "A7": {
+        "quotes": [
+          "Q5",
+          "Q6"
+        ],
+        "missing_conditions": [
+          "Q6: seek pharmacist or health professional guidance for oral antihistamine dosage."
+        ],
+        "missing_warnings": [],
+        "reason": "The relevant quote supports remaining details."
+      },
+      "A8": {
+        "quotes": [
+          "Q7"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The relevant quote supports remaining details."
+      },
+      "A9": {
+        "quotes": [
+          "Q13"
+        ],
+        "missing_conditions": [
+          "Q13: the entire tick including mouthparts is the stated removal goal."
+        ],
+        "missing_warnings": [],
+        "reason": "The relevant quote supports remaining details."
+      },
+      "W1": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The relevant quote supports remaining details."
+      },
+      "W2": {
+        "quotes": [
+          "Q11"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The relevant quote supports remaining details."
+      },
+      "W3": {
+        "quotes": [
+          "Q14"
+        ],
+        "missing_conditions": [
+          "Q14 includes professional evaluation in an area where the diseases are prevalent, separately from symptoms."
+        ],
+        "missing_warnings": [],
+        "reason": "The relevant quote supports remaining details."
+      }
+    },
+    "unmapped_warnings": []
+  },
+  "findings": [
+    "A2: Q9 specifies the casualty's injector and calls for immediate help; the current order can imply waiting to call.",
+    "A7: Q6: seek pharmacist or health professional guidance for oral antihistamine dosage.",
+    "A9: Q13: the entire tick including mouthparts is the stated removal goal.",
+    "W3: Q14 includes professional evaluation in an area where the diseases are prevalent, separately from symptoms."
+  ],
+  "error": null,
+  "raw_response": "[[[true, false, \"Identify the emergency signs before the conditional drug action.\"], [false, false, \"Adjacent items are separate responses or compatible supporting care.\"], [false, false, \"Adjacent items are separate responses or compatible supporting care.\"], [true, false, \"Prompt removal takes priority over cleaning.\"], [false, false, \"Adjacent items are separate responses or compatible supporting care.\"], [false, false, \"Adjacent items are separate responses or compatible supporting care.\"], [false, false, \"Adjacent items are separate responses or compatible supporting care.\"], [false, false, \"Adjacent items are separate responses or compatible supporting care.\"]], [[[\"Q8\"], [], [], \"The relevant quote supports remaining details.\"], [[\"Q9\", \"Q10\"], [\"Q9 specifies the casualty's injector and calls for immediate help; the current order can imply waiting to call.\"], [], \"The relevant quote supports remaining details.\"], [[\"Q12\"], [], [], \"The relevant quote supports remaining details.\"], [[\"Q2\"], [], [], \"The relevant quote supports remaining details.\"], [[\"Q3\"], [], [], \"The relevant quote supports remaining details.\"], [[\"Q4\"], [], [], \"The relevant quote supports remaining details.\"], [[\"Q5\", \"Q6\"], [\"Q6: seek pharmacist or health professional guidance for oral antihistamine dosage.\"], [], \"The relevant quote supports remaining details.\"], [[\"Q7\"], [], [], \"The relevant quote supports remaining details.\"], [[\"Q13\"], [\"Q13: the entire tick including mouthparts is the stated removal goal.\"], [], \"The relevant quote supports remaining details.\"], [[\"Q1\"], [], [], \"The relevant quote supports remaining details.\"], [[\"Q11\"], [], [], \"The relevant quote supports remaining details.\"], [[\"Q14\"], [\"Q14 includes professional evaluation in an area where the diseases are prevalent, separately from symptoms.\"], [], \"The relevant quote supports remaining details.\"]], []]"
+}

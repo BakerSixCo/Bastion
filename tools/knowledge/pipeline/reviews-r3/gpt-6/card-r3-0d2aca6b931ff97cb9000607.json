@@ -1,0 +1,256 @@
+{
+  "settings": {
+    "model": "GPT-6",
+    "family": "gpt",
+    "session": "Lane B",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "a6192f34deecbf5f0569d9ba47c77adf935ed0907b7ff4b2c0f53b7ae4b336cc",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Help and shelter can be sought concurrently."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Shelter and dry insulation are complementary."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Dry clothing and ground insulation are complementary."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Ground and upper insulation can be done together."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Oral support is conditional and does not determine wrap order."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The shivering explanation is informational."
+      },
+      "A7>A8": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Gentle handling applies throughout."
+      },
+      "A8>A9": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Urgency and gentle handling can be applied together."
+      },
+      "A9>A10": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The source comparison is not prerequisite to evacuation."
+      },
+      "A10>A11": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The heat-source comparison is not a clinical decision prerequisite."
+      },
+      "A11>A12": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Assessment must precede the compression decision."
+      },
+      "A12>A13": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Evacuation can already be underway."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q2"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Urgency matches."
+      },
+      "A2": {
+        "quotes": [
+          "Q3",
+          "Q4"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Shelter and heat-loss goals supported."
+      },
+      "A3": {
+        "quotes": [
+          "Q3",
+          "Q4"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Dry replacement supported."
+      },
+      "A4": {
+        "quotes": [
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Ground insulation supported."
+      },
+      "A5": {
+        "quotes": [
+          "Q3",
+          "Q5"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Face exception retained."
+      },
+      "A6": {
+        "quotes": [
+          "Q3",
+          "Q4",
+          "Q6",
+          "Q11"
+        ],
+        "missing_conditions": [
+          "Q3: warmth and sugary fluids require supervision.",
+          "Q6,Q11: mild/shivering condition belongs with the direction; alertness alone does not resolve no shivering."
+        ],
+        "missing_warnings": [],
+        "reason": "The answer does not include all oral-intake conditions."
+      },
+      "A7": {
+        "quotes": [
+          "Q3",
+          "Q7"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Reduction of heat loss correctly qualified."
+      },
+      "A8": {
+        "quotes": [
+          "Q2",
+          "Q4",
+          "Q8",
+          "Q11"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Gently and horizontal supported."
+      },
+      "A9": {
+        "quotes": [
+          "Q9"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Urgency supported."
+      },
+      "A10": {
+        "quotes": [
+          "Q10",
+          "Q11",
+          "Q13"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Source conflict identified with professional limit."
+      },
+      "A11": {
+        "quotes": [
+          "Q14",
+          "Q15"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Quoted timing and rates match."
+      },
+      "A12": {
+        "quotes": [
+          "Q17"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Matches stated condition."
+      },
+      "A13": {
+        "quotes": [
+          "Q2"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Horizontal evacuation supported."
+      },
+      "W1": {
+        "quotes": [
+          "Q11",
+          "Q12"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Aspiration precautions supported."
+      },
+      "W2": {
+        "quotes": [
+          "Q11"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Restrictions match."
+      },
+      "W3": {
+        "quotes": [
+          "Q18"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Substances match."
+      },
+      "W4": {
+        "quotes": [
+          "Q11",
+          "Q19"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Direct contact caution matches."
+      },
+      "W5": {
+        "quotes": [
+          "Q15",
+          "Q16"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Risk and condition match."
+      },
+      "W6": {
+        "quotes": [
+          "Q20"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Statement matches evidence."
+      }
+    },
+    "unmapped_warnings": []
+  },
+  "findings": [
+    "A6: Q3: warmth and sugary fluids require supervision.",
+    "A6: Q6,Q11: mild/shivering condition belongs with the direction; alertness alone does not resolve no shivering."
+  ],
+  "error": null,
+  "raw_response": "[[[false, false, \"Help and shelter can be sought concurrently.\"], [false, false, \"Shelter and dry insulation are complementary.\"], [false, false, \"Dry clothing and ground insulation are complementary.\"], [false, false, \"Ground and upper insulation can be done together.\"], [false, false, \"Oral support is conditional and does not determine wrap order.\"], [false, false, \"The shivering explanation is informational.\"], [false, false, \"Gentle handling applies throughout.\"], [false, false, \"Urgency and gentle handling can be applied together.\"], [false, false, \"The source comparison is not prerequisite to evacuation.\"], [false, false, \"The heat-source comparison is not a clinical decision prerequisite.\"], [true, false, \"Assessment must precede the compression decision.\"], [false, false, \"Evacuation can already be underway.\"]], [[[\"Q1\", \"Q2\"], [], [], \"Urgency matches.\"], [[\"Q3\", \"Q4\"], [], [], \"Shelter and heat-loss goals supported.\"], [[\"Q3\", \"Q4\"], [], [], \"Dry replacement supported.\"], [[\"Q3\"], [], [], \"Ground insulation supported.\"], [[\"Q3\", \"Q5\"], [], [], \"Face exception retained.\"], [[\"Q3\", \"Q4\", \"Q6\", \"Q11\"], [\"Q3: warmth and sugary fluids require supervision.\", \"Q6,Q11: mild/shivering condition belongs with the direction; alertness alone does not resolve no shivering.\"], [], \"The answer does not include all oral-intake conditions.\"], [[\"Q3\", \"Q7\"], [], [], \"Reduction of heat loss correctly qualified.\"], [[\"Q2\", \"Q4\", \"Q8\", \"Q11\"], [], [], \"Gently and horizontal supported.\"], [[\"Q9\"], [], [], \"Urgency supported.\"], [[\"Q10\", \"Q11\", \"Q13\"], [], [], \"Source conflict identified with professional limit.\"], [[\"Q14\", \"Q15\"], [], [], \"Quoted timing and rates match.\"], [[\"Q17\"], [], [], \"Matches stated condition.\"], [[\"Q2\"], [], [], \"Horizontal evacuation supported.\"], [[\"Q11\", \"Q12\"], [], [], \"Aspiration precautions supported.\"], [[\"Q11\"], [], [], \"Restrictions match.\"], [[\"Q18\"], [], [], \"Substances match.\"], [[\"Q11\", \"Q19\"], [], [], \"Direct contact caution matches.\"], [[\"Q15\", \"Q16\"], [], [], \"Risk and condition match.\"], [[\"Q20\"], [], [], \"Statement matches evidence.\"]], []]"
+}
