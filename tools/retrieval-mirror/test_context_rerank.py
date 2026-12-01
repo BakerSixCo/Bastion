@@ -55,3 +55,19 @@ class ContextFilterTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+MINILM = __import__("pathlib").Path(__file__).resolve().parents[1] / "kit" / "pc-eval" / "models" / "ms-marco-MiniLM-L6-v2"
+
+
+@unittest.skipUnless((MINILM / "onnx" / "model.onnx").is_file(), "needs the pinned MiniLM model in tools/kit/pc-eval")
+class OpenVinoScorerTest(unittest.TestCase):
+    """12-01: the OpenVINO path pads every input to 512 tokens, and the overlength check counted the padding, so the
+    NPU job saved -inf for every question. A short question must score finite, the same as on the CPU."""
+
+    def test_padded_path_scores_a_short_question(self):
+        from context_models import OnnxScorer
+        scorer = OnnxScorer(MINILM, "minilm", device="OV:CPU")
+        scores = scorer.score("how do I stop severe bleeding", [passage("Bleeding: apply firm direct pressure")])
+        self.assertEqual(len(scores), 1)
+        self.assertTrue(-100 < scores[0] < 100, scores)

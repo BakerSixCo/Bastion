@@ -187,7 +187,7 @@
   },
   {
    "id": "context-rerank-1-bge",
-   "title": "Lane B context-rerank-1: bge scores on the NPU for every question of the frozen 258-question candidate pool (resumes per question). NEEDS the 'tokenizers' package in tools/.venv-npu (not installed; owner OK to install).",
+   "title": "Lane B context-rerank-1: bge scores on the NPU for every question of the frozen 258-question candidate pool (resumes per question). tokenizers 0.23.3 installed 12-01 (owner OK). Smoke-tested on the NPU: matches OpenVINO CPU (MiniLM within 0.012, BGE within 0.0002).",
    "cmd": [
     "{python}",
     "-I",
@@ -199,15 +199,17 @@
     "--out",
     "tools/gpu/out/context-rerank-1",
     "--model",
-    "tools/kit/pc-eval/matcher/bge-small-en-v1.5-5c38ec7"
+    "tools/kit/pc-eval/matcher/bge-small-en-v1.5-5c38ec7",
+    "--device",
+    "NPU"
    ],
-   "approved": false,
+   "approved": true,
    "est_hours": 1.0,
    "output": "tools/gpu/out/context-rerank-1"
   },
   {
    "id": "context-rerank-1-minilm",
-   "title": "Lane B context-rerank-1: minilm scores on the NPU for every question of the frozen 258-question candidate pool (resumes per question). NEEDS the 'tokenizers' package in tools/.venv-npu (not installed; owner OK to install).",
+   "title": "Lane B context-rerank-1: minilm scores on the NPU for every question of the frozen 258-question candidate pool (resumes per question). tokenizers 0.23.3 installed 12-01 (owner OK). Smoke-tested on the NPU: matches OpenVINO CPU (MiniLM within 0.012, BGE within 0.0002).",
    "cmd": [
     "{python}",
     "-I",
@@ -219,9 +221,11 @@
     "--out",
     "tools/gpu/out/context-rerank-1",
     "--model",
-    "tools/kit/pc-eval/models/ms-marco-MiniLM-L6-v2"
+    "tools/kit/pc-eval/models/ms-marco-MiniLM-L6-v2",
+    "--device",
+    "NPU"
    ],
-   "approved": false,
+   "approved": true,
    "est_hours": 1.0,
    "output": "tools/gpu/out/context-rerank-1"
   }
