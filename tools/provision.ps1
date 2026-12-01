@@ -111,6 +111,9 @@ if (Test-Path $Maps) {
     Write-Host "No map folder at $Maps - skipping map packs."
 }
 
+# Files pushed over adb are not in Android's media index until it rescans, so the file picker
+# (model import in Home > Local AI) would not show the models in Download.
+A shell content call --uri content://media/ --method scan_volume --arg external_primary | Out-Null
 A shell am start -n "$pkg/.MainActivity" | Out-Null
 Write-Host ''
 Write-Host 'Done. On the phone: BASTION > Home > Device manager > "Install kit apps", then "Apply setup".'
