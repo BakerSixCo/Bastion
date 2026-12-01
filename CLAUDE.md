@@ -102,7 +102,7 @@ storage denies for file-picker descriptors (`/dev/fd/N: Permission denied`).
 there over USB. Do not add MANAGE_EXTERNAL_STORAGE without an explicit,
 documented decision. Every .zim in BASTION's reference folders is opened
 and searched (phone storage and SD card — `externalMediaDirs`, no
-permission); the same article in two ZIMs is kept once. Home → Rescan picks
+permission); the same article in two ZIMs is kept once. Settings → Rescan picks
 up files copied over USB.
 
 Owner's Windows PC: Gradle 8.14.3 cannot run on Android Studio's bundled

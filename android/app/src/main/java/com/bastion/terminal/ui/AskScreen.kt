@@ -164,16 +164,16 @@ private fun zimIntro(z: ZimState): String = when (z) {
                 unused.joinToString { "“${it.title}” (${SourceTier.forZim(it.file.ifEmpty { it.fileName }).label.substringBefore(" —")})" } + ".")
     }
     is ZimState.Opening -> "Opening the offline reference…"
-    is ZimState.Copying -> "Copying the offline reference into BASTION (see Home)…"
+    is ZimState.Copying -> "Copying the offline reference into BASTION (see Settings)…"
     is ZimState.Failed -> "Offline reference unavailable: ${z.reason}"
-    is ZimState.NoZim -> "No offline reference (ZIM) added — add one on Home to search Wikipedia-style content."
+    is ZimState.NoZim -> "No offline reference (ZIM) added — add one in Settings to search Wikipedia-style content."
 }
 
 private fun aiIntro(s: AiState): String = when (s) {
     is AiState.NoModel ->
         "Local AI is not installed. Ask searches your library and shows real matching passages — " +
-            "retrieval only, no generated answers. Import a model on the Home tab to enable answers."
-    is AiState.Importing -> "A model is being imported (see Home). Retrieval works meanwhile."
+            "retrieval only, no generated answers. Import a model in Settings to enable answers."
+    is AiState.Importing -> "A model is being imported (see Settings). Retrieval works meanwhile."
     is AiState.Ready, is AiState.Loaded, is AiState.Loading ->
         "Search first: Ask shows the matching passages. Then the on-device model can answer " +
             "using only those passages, with [n] citations you can open. Nothing leaves this phone."
