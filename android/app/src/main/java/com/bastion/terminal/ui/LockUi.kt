@@ -82,11 +82,7 @@ fun SecurityCard() {
 
     Card {
         Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-            Text(
-                (if (hasApp) "● " else "○ ") + "App lock",
-                style = MaterialTheme.typography.titleMedium,
-                color = if (hasApp) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurface,
-            )
+            StatusTitle("App lock", hasApp, okWord = "on", notWord = "off")
             Text(
                 when {
                     !hasApp -> "No PIN. Anyone who opens this phone can open BASTION."

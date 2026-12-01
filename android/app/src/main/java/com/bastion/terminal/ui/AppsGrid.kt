@@ -4,8 +4,11 @@ import android.content.ActivityNotFoundException
 import android.content.Context
 import android.content.Intent
 import android.graphics.drawable.Drawable
+import androidx.activity.compose.BackHandler
+import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.combinedClickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
@@ -16,12 +19,12 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.verticalScroll
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.Close
-import androidx.compose.material.icons.filled.Email
 import androidx.compose.material.icons.filled.Phone
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Icon
@@ -40,10 +43,14 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
@@ -77,7 +84,7 @@ internal fun homeApps(c: Context): List<AppTile> {
     tiles += AppTile("phone", "Phone", Intent(Intent.ACTION_DIAL), false, Icons.Filled.Phone)
     tiles += AppTile(
         "messages", "Messages",
-        Intent.makeMainSelectorActivity(Intent.ACTION_MAIN, Intent.CATEGORY_APP_MESSAGING), false, Icons.Filled.Email,
+        Intent.makeMainSelectorActivity(Intent.ACTION_MAIN, Intent.CATEGORY_APP_MESSAGING), false, BastionIcons.Sms,
     )
     for (choices in COMPANION_APPS) {
         val pkg = choices.firstOrNull { pm.getLaunchIntentForPackage(it) != null } ?: continue
@@ -100,35 +107,54 @@ private fun iconOf(c: Context, tile: AppTile): Drawable? = runCatching {
 private fun Drawable.image(): ImageBitmap = toBitmap(144, 144).asImageBitmap()
 
 /**
- * The Apps grid on Home: each app's own icon and name, the same 48 dp+ target for all, and "Add app" last. Removing
- * is only in edit mode ("Edit" in the header, a visible alternative to long-press), so a stray tap never removes one.
+ * The Apps grid on Home, like a launcher's: each app's own icon and name, one large target per app, "Add app" last.
+ * Removing is only in edit mode: "Edit" in the header, or a long press on a tile (the launcher gesture; the button is
+ * its visible alternative). A stray tap never removes an app; Back or "Done" leaves edit mode.
  */
+@OptIn(ExperimentalFoundationApi::class)
 @Composable
 internal fun AppsGrid(onMessage: (String) -> Unit) {
     val ctx = LocalContext.current
+    val haptics = LocalHapticFeedback.current
     var tick by remember { mutableIntStateOf(0) }
     var editing by rememberSaveable { mutableStateOf(false) }
     var picking by rememberSaveable { mutableStateOf(false) }
-    var tiles by remember { mutableStateOf<List<AppTile>>(emptyList()) }
+    var tiles by remember { mutableStateOf<List<AppTile>?>(null) }   // null: not read yet
     var icons by remember { mutableStateOf<Map<String, ImageBitmap>>(emptyMap()) }
     LaunchedEffect(tick) {
         val t = withContext(Dispatchers.IO) { homeApps(ctx) }
         tiles = t
+        if (t.none { it.removable }) editing = false   // nothing left to remove
         icons = withContext(Dispatchers.IO) { t.mapNotNull { tile -> iconOf(ctx, tile)?.let { tile.key to it.image() } }.toMap() }
     }
+    val shown = tiles
+    val canEdit = shown.orEmpty().any { it.removable }
+    BackHandler(enabled = editing) { editing = false }
 
     Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
-        Row(verticalAlignment = Alignment.CenterVertically) {
+        Row(Modifier.heightIn(min = 48.dp), verticalAlignment = Alignment.CenterVertically) {
             Text("Apps", style = MaterialTheme.typography.titleMedium, modifier = Modifier.weight(1f).semantics { heading() })
-            if (tiles.any { it.removable } || editing) {
+            if (canEdit || editing) {
                 TextButton(onClick = { editing = !editing }, modifier = Modifier.heightIn(min = 48.dp)) {
                     Text(if (editing) "Done" else "Edit")
                 }
             }
         }
+        if (editing) {
+            Text(
+                "Tap × to take an app off Home. Phone, Messages and the kit apps stay.",
+                style = MaterialTheme.typography.bodyMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+        }
         BoxWithConstraints(Modifier.fillMaxWidth()) {
-            val columns = (maxWidth / 88.dp).toInt().coerceIn(4, 8)
-            val cells: List<AppTile?> = tiles + if (editing) emptyList() else listOf(null)   // null = "Add app"
+            if (shown == null) {
+                // One row high while the apps are read, so the cards below do not jump when the tiles appear.
+                Spacer(Modifier.heightIn(min = 88.dp))
+                return@BoxWithConstraints
+            }
+            val columns = HomeText.appColumns(maxWidth.value, LocalDensity.current.fontScale)
+            val cells: List<AppTile?> = shown + if (editing) emptyList() else listOf(null)   // null = "Add app"
             Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
                 cells.chunked(columns).forEach { row ->
                     Row(Modifier.fillMaxWidth()) {
@@ -137,25 +163,32 @@ internal fun AppsGrid(onMessage: (String) -> Unit) {
                                 if (tile == null) {
                                     Tile("Add app", null, Icons.Filled.Add) { picking = true }
                                 } else {
-                                    Tile(tile.label, icons[tile.key], tile.fallback, onClick = {
-                                        if (editing) return@Tile
-                                        try {
-                                            ctx.startActivity(Intent(tile.intent).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
-                                        } catch (_: ActivityNotFoundException) {
-                                            onMessage("${tile.label} is not available on this phone.")
-                                        } catch (_: SecurityException) {
-                                            onMessage("${tile.label} is not available on this phone.")
-                                        }
-                                    })
+                                    Tile(
+                                        tile.label, icons[tile.key], tile.fallback,
+                                        enabled = !editing,
+                                        onLongClick = if (canEdit) {
+                                            { haptics.performHapticFeedback(HapticFeedbackType.LongPress); editing = true }
+                                        } else null,
+                                        onClick = {
+                                            if (editing) return@Tile
+                                            try {
+                                                ctx.startActivity(Intent(tile.intent).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
+                                            } catch (_: ActivityNotFoundException) {
+                                                onMessage("${tile.label} is not available on this phone.")
+                                            } catch (_: SecurityException) {
+                                                onMessage("${tile.label} is not available on this phone.")
+                                            }
+                                        },
+                                    )
                                     if (editing && tile.removable) {
-                                        Surface(
-                                            shape = MaterialTheme.shapes.extraLarge,
-                                            color = MaterialTheme.colorScheme.errorContainer,
-                                            modifier = Modifier.align(Alignment.TopEnd),
+                                        // A small badge on the icon's corner, with a full 48 dp touch target around it.
+                                        IconButton(
+                                            onClick = { onMessage(DeviceManager.removeApp(ctx, tile.key)); tick++ },
+                                            modifier = Modifier.align(Alignment.TopEnd).size(48.dp),
                                         ) {
-                                            IconButton(onClick = { onMessage(DeviceManager.removeApp(ctx, tile.key)); tick++ }) {
+                                            Surface(shape = CircleShape, color = MaterialTheme.colorScheme.error, modifier = Modifier.size(28.dp)) {
                                                 Icon(Icons.Filled.Close, contentDescription = "Remove ${tile.label} from Home",
-                                                    tint = MaterialTheme.colorScheme.onErrorContainer)
+                                                    tint = MaterialTheme.colorScheme.onError, modifier = Modifier.padding(4.dp))
                                             }
                                         }
                                     }
@@ -171,26 +204,42 @@ internal fun AppsGrid(onMessage: (String) -> Unit) {
     if (picking) AddAppDialog(onDismiss = { picking = false }, onAdded = { onMessage(it); picking = false; tick++ })
 }
 
+@OptIn(ExperimentalFoundationApi::class)
 @Composable
-private fun Tile(label: String, image: ImageBitmap?, fallback: ImageVector?, onClick: () -> Unit) {
+private fun Tile(
+    label: String,
+    image: ImageBitmap?,
+    fallback: ImageVector?,
+    enabled: Boolean = true,
+    onLongClick: (() -> Unit)? = null,
+    onClick: () -> Unit,
+) {
     Column(
         Modifier
             .fillMaxWidth()
             .heightIn(min = 88.dp)
-            .clickable(role = Role.Button, onClick = onClick)
-            .padding(vertical = 6.dp, horizontal = 2.dp),
+            .clip(MaterialTheme.shapes.medium)
+            .combinedClickable(
+                enabled = enabled,
+                role = Role.Button,
+                onLongClickLabel = if (onLongClick != null) "edit the apps on Home" else null,
+                onLongClick = onLongClick,
+                onClick = onClick,
+            )
+            .padding(vertical = 8.dp, horizontal = 4.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.spacedBy(4.dp),
     ) {
         when {
             image != null -> Image(image, contentDescription = null, modifier = Modifier.size(48.dp))
-            fallback != null -> Surface(shape = MaterialTheme.shapes.extraLarge, color = MaterialTheme.colorScheme.secondaryContainer) {
+            fallback != null -> Surface(shape = CircleShape, color = MaterialTheme.colorScheme.secondaryContainer) {
                 Icon(fallback, contentDescription = null, modifier = Modifier.padding(12.dp).size(24.dp),
                     tint = MaterialTheme.colorScheme.onSecondaryContainer)
             }
             else -> Spacer(Modifier.size(48.dp))
         }
-        Text(label, style = MaterialTheme.typography.labelMedium, maxLines = 1, overflow = TextOverflow.Ellipsis, textAlign = TextAlign.Center)
+        // Two lines, so a long name ("Meshtastic") is not cut at large font sizes.
+        Text(label, style = MaterialTheme.typography.labelLarge, maxLines = 2, overflow = TextOverflow.Ellipsis, textAlign = TextAlign.Center)
     }
 }
 
@@ -211,17 +260,18 @@ private fun AddAppDialog(onDismiss: () -> Unit, onAdded: (String) -> Unit) {
         onDismissRequest = onDismiss,
         title = { Text("Add an app to Home") },
         text = {
-            Column(Modifier.verticalScroll(rememberScrollState())) {
-                val list = choices
-                when {
-                    list == null -> Text("Looking for apps…")
-                    list.isEmpty() -> Text("Every installed app is already on Home. Install more with F-Droid.")
-                    else -> list.forEach { (label, pkg) ->
+            val list = choices
+            when {
+                list == null -> Text("Looking for apps…")
+                list.isEmpty() -> Text("Every installed app is already on Home. Install more with F-Droid.")
+                // A lazy list: a phone can have a hundred apps or more.
+                else -> LazyColumn {
+                    items(list, key = { it.second }) { (label, pkg) ->
                         Row(
                             Modifier
                                 .fillMaxWidth()
                                 .heightIn(min = 56.dp)
-                                .clickable { onAdded(DeviceManager.addApp(ctx, pkg)) }
+                                .clickable(role = Role.Button, onClickLabel = "add to Home") { onAdded(DeviceManager.addApp(ctx, pkg)) }
                                 .padding(horizontal = 4.dp),
                             verticalAlignment = Alignment.CenterVertically,
                             horizontalArrangement = Arrangement.spacedBy(16.dp),

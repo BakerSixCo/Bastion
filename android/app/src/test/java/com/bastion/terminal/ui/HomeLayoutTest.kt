@@ -23,6 +23,10 @@ class HomeLayoutTest {
         assertTrue("gear in the top app bar upright", "TopAppBar(title = { Text(title) }, actions = { gear() })" in app)
         assertTrue("gear heads the rail sideways", "NavigationRail(header = { gear() })" in app)
         assertTrue("Mesh is not shown as email", "Icons.Filled.Email" !in app && "BastionIcons.Forum" in app)
+        assertFalse("a labelled destination is announced once, not twice", "Icon(icon, contentDescription = name)" in app)
+        assertTrue("Back returns to Home from the other destinations", "BackHandler(enabled = tab != Tab.HOME) { tab = Tab.HOME }" in app)
+        assertTrue("the rail scrolls, so no destination is cut off sideways",
+            Regex("""NavigationRail\(header = \{ gear\(\) \}\) \{\s*(//[^\n]*\s*)*Column\(Modifier\.verticalScroll\(""").containsMatchIn(app))
     }
 
     @Test
@@ -34,6 +38,8 @@ class HomeLayoutTest {
         listOf("DeviceCard(", "SecurityCard(", "LocalAiCard(", "ZimCard(", "ScreenCard(", "SetupCard(", "ACTION_SETTINGS",
             "v0.1", "Open” only launches").forEach { assertFalse("Home must not contain $it", it in home) }
         assertTrue("no approved guides is said plainly", "No approved emergency guides yet." in home)
+        assertTrue("an old grid is headed as last known", "HomeText.positionTitle(p)" in home)
+        assertTrue("mesh is not called quiet before the inbox is read", "HomeText.MESH_CHECKING" in home)
     }
 
     @Test
@@ -45,6 +51,12 @@ class HomeLayoutTest {
         assertTrue("device-manager controls sit behind the PIN gate", "DeviceCard()" in gate)
         assertTrue("the gate never wipes", "AppLock.confirm(ctx, pin)" in settings && "AppLock.submit" !in settings)
         assertFalse("only one thing is called Settings", Regex("""Text\("Settings"\)""").findAll(settings).count() > 1)
+        val phone = settings.substring(settings.indexOf("private fun PhoneSettingsCard()"))
+        assertTrue("Phone settings is said to be Android's, in its own section",
+            "Section(\"Phone\")" in settings && "Android's own settings" in phone.substringBefore("private val KIT_NAMES"))
+        listOf("ui/SettingsScreen.kt", "ui/DeviceCard.kt", "ui/LockUi.kt", "ui/SetupGuide.kt").forEach {
+            assertFalse("$it: state is an icon and a spoken word, not a ● glyph", "\"● \"" in read(it))
+        }
     }
 
     @Test
@@ -58,5 +70,8 @@ class HomeLayoutTest {
         val apps = read("ui/AppsGrid.kt")
         assertTrue("remove only while editing", "if (editing && tile.removable)" in apps)
         assertTrue("a tap does nothing while editing", "if (editing) return@Tile" in apps)
+        assertTrue("and the tile says so (disabled) to a screen reader", "enabled = !editing" in apps)
+        assertTrue("Back leaves edit mode", "BackHandler(enabled = editing) { editing = false }" in apps)
+        assertTrue("Messages is not shown as email", "Icons.Filled.Email" !in apps)
     }
 }

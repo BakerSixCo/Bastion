@@ -2,7 +2,14 @@ package com.bastion.terminal.ui
 
 import androidx.activity.compose.BackHandler
 import android.content.res.Configuration
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.SnackbarHost
+import androidx.compose.material3.SnackbarHostState
+import androidx.compose.runtime.rememberCoroutineScope
+import kotlinx.coroutines.launch
 import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.safeDrawingPadding
@@ -155,7 +162,17 @@ fun BastionApp() {
         IconButton(onClick = { settings = true }) { Icon(Icons.Filled.Settings, contentDescription = "Settings") }
     }
     val title = items.first { it.first == tab }.second.let { if (tab == Tab.HOME) "BASTION" else it }
+    // Back from another top-level screen returns to Home, the start destination (Android navigation principles);
+    // a screen's own back handlers, composed later, still come first. On Home, Back does nothing, like a launcher.
+    BackHandler(enabled = tab != Tab.HOME) { tab = Tab.HOME }
+    // Short confirmations ("Removed X.") are Material snackbars: brief, announced by TalkBack, never left on screen.
+    val snackbar = androidx.compose.runtime.remember { SnackbarHostState() }
+    val scope = rememberCoroutineScope()
+    val say: (String) -> Unit = { text ->
+        scope.launch { snackbar.currentSnackbarData?.dismiss(); snackbar.showSnackbar(text) }
+    }
     Scaffold(
+        snackbarHost = { SnackbarHost(snackbar) },
         topBar = { if (!sideways) TopAppBar(title = { Text(title) }, actions = { gear() }) },
         bottomBar = {
             if (!sideways) NavigationBar {
@@ -163,7 +180,7 @@ fun BastionApp() {
                     NavigationBarItem(
                         selected = tab == t,
                         onClick = { tab = t },
-                        icon = { Icon(icon, contentDescription = name) },
+                        icon = { Icon(icon, contentDescription = null) },   // the label names it
                         label = { Text(name) },
                     )
                 }
@@ -172,13 +189,16 @@ fun BastionApp() {
     ) { pad ->
         Row(Modifier.padding(pad)) {
             if (sideways) NavigationRail(header = { gear() }) {
-                items.forEach { (t, name, icon) ->
-                    NavigationRailItem(
-                        selected = tab == t,
-                        onClick = { tab = t },
-                        icon = { Icon(icon, contentDescription = name) },
-                        label = { Text(name) },
-                    )
+                // Scrolls: five destinations do not fit a short screen at large font sizes, and none may be cut off.
+                Column(Modifier.verticalScroll(rememberScrollState())) {
+                    items.forEach { (t, name, icon) ->
+                        NavigationRailItem(
+                            selected = tab == t,
+                            onClick = { tab = t },
+                            icon = { Icon(icon, contentDescription = null) },   // the label names it
+                            label = { Text(name) },
+                        )
+                    }
                 }
             }
             val page = Modifier.weight(1f).fillMaxHeight()
@@ -188,6 +208,7 @@ fun BastionApp() {
                     onEmergency = { emergency = true },
                     onOpenMap = { tab = Tab.MAP },
                     onOpenMesh = { tab = Tab.MESH },
+                    onMessage = say,
                     onAsk = { q ->
                         com.bastion.terminal.ai.AskSession.get(ctx).let { it.query = q; it.search() }
                         tab = Tab.ASK

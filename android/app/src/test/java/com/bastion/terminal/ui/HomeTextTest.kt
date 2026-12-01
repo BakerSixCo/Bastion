@@ -48,8 +48,62 @@ class HomeTextTest {
         assertEquals("4 new messages, newest from Alpha", HomeText.mesh(true, 4, "Alpha"))
         assertEquals("Battery unknown", HomeText.battery(null, false))
         assertEquals("Battery 82% (charging)", HomeText.battery(82, true))
+        assertEquals("Battery 82%", HomeText.battery(82, false))
         assertEquals("GPS off", HomeText.gps(true, false, false))
         assertEquals("GPS searching", HomeText.gps(true, true, false))
         assertEquals("Radio unknown", HomeText.RADIO)
+    }
+
+    /** A grid that is not current is headed and flagged as last known, in every state that shows one. */
+    @Test
+    fun anOldGridIsHeadedLastKnown() {
+        val fresh = HomeText.position(true, true, boise, 12_000)
+        assertTrue(fresh.grid)
+        assertEquals("Your position", HomeText.positionTitle(fresh))
+        val stale = HomeText.position(true, true, boise, HomeText.STALE_MS + 1)
+        assertTrue(stale.grid)
+        assertEquals("Last known position", HomeText.positionTitle(stale))
+        val off = HomeText.position(true, gpsOn = false, fix = boise, ageMs = 3 * 3_600_000L)
+        assertEquals("Last known position", HomeText.positionTitle(off))
+        // States that show no grid are not grids, whatever they say.
+        listOf(
+            HomeText.position(false, true, boise, 1_000), HomeText.position(true, false, null, null),
+            HomeText.position(true, true, null, null), HomeText.position(true, true, Nav.Fix(85.0, 10.0), 1_000),
+        ).forEach { assertFalse(it.main, it.grid); assertEquals("Your position", HomeText.positionTitle(it)) }
+        // Whenever a grid is shown, current and the title agree.
+        for (age in listOf(0L, HomeText.STALE_MS, HomeText.STALE_MS + 1, 86_400_000L)) {
+            val p = HomeText.position(true, true, boise, age)
+            assertEquals(p.current, HomeText.positionTitle(p) == "Your position")
+        }
+    }
+
+    @Test
+    fun aGridIsSpokenOneCharacterAtATime() {
+        assertEquals("1 1 T N K 6 4 3 6 2 9 4 8", HomeText.spokenGrid("11T NK 6436 2948"))
+    }
+
+    /** Low battery is said in words, not only in colour (WCAG 1.4.1), and never while charging. */
+    @Test
+    fun lowBatteryIsSaidInWords() {
+        assertEquals("Battery 15% (low)", HomeText.battery(15, false))
+        assertTrue(HomeText.batteryLow(15, false))
+        assertEquals("Battery 16%", HomeText.battery(16, false))
+        assertFalse(HomeText.batteryLow(16, false))
+        assertEquals("Battery 9% (charging)", HomeText.battery(9, true))
+        assertFalse(HomeText.batteryLow(9, true))
+        assertFalse("unknown is not low", HomeText.batteryLow(null, false))
+        assertEquals("Status: Battery 9% (low), GPS off, Radio unknown", HomeText.statusSpoken(HomeText.battery(9, false), "GPS off"))
+    }
+
+    /** Four across on a phone like a launcher; fewer, wider tiles as the font grows; never under 3 or over 8. */
+    @Test
+    fun appColumnsFollowWidthAndFontSize() {
+        assertEquals(4, HomeText.appColumns(328f, 1f))     // 360 dp phone, 16 dp margins
+        assertEquals(4, HomeText.appColumns(379f, 1f))     // 411 dp phone
+        assertEquals(3, HomeText.appColumns(328f, 1.5f))
+        assertEquals(3, HomeText.appColumns(328f, 2f))     // 200% font
+        assertEquals(3, HomeText.appColumns(200f, 1f))
+        assertEquals(8, HomeText.appColumns(1200f, 1f))
+        assertEquals(4, HomeText.appColumns(328f, 0.85f))  // a small font does not shrink the targets
     }
 }
