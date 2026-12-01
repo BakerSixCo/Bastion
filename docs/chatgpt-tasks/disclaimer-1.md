@@ -91,5 +91,5 @@ screenshots are in the report. Report as usual; do not change any other text.
    revert). Use `installDebug` + `am instrument` (CLAUDE.md), never `connectedDebugAndroidTest` on the set-up emulator.
    Compose UI testing adds `androidx.compose.ui:ui-test-junit4` (androidTest only, versioned by the Compose BOM) and
    `ui-test-manifest` (debug only). No other new dependencies.
-9. **Settings → Legal.** Until `nav-home-1` moves today's Home into Settings, put Legal in today's Home screen; it moves
-   with the rest. Show the full terms (same strings), the accepted-at time, and the version name accepted.
+9. **Settings → Legal.** `nav-home-1` is done (12-01): put Legal in Settings (`ui/SettingsScreen.kt`), in the About
+   section. Show the full terms (same strings), the accepted-at time, and the version name accepted.

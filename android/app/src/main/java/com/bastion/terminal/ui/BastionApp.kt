@@ -11,11 +11,13 @@ import androidx.compose.material3.NavigationRail
 import androidx.compose.material3.NavigationRailItem
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.Email
 import androidx.compose.material.icons.filled.Home
-import androidx.compose.material.icons.filled.List
-import androidx.compose.material.icons.filled.Place
 import androidx.compose.material.icons.filled.Search
+import androidx.compose.material.icons.filled.Settings
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.TopAppBar
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.NavigationBar
@@ -36,6 +38,15 @@ import com.bastion.terminal.kiwix.ZimLibrary
 
 private enum class Tab { HOME, ASK, MAP, MESH, LIBRARY }
 
+/**
+ * The device's Home button was pressed while BASTION is the home screen (MainActivity.onNewIntent). Like any
+ * launcher, BASTION then shows Home: Settings, readers and the emergency screen close (a running guide keeps its step).
+ */
+object HomePress {
+    val count = kotlinx.coroutines.flow.MutableStateFlow(0)
+}
+
+@OptIn(androidx.compose.material3.ExperimentalMaterial3Api::class)
 @Composable
 fun BastionApp() {
     var tab by rememberSaveable { mutableStateOf(Tab.HOME) }
@@ -44,6 +55,15 @@ fun BastionApp() {
     var readerZimPath by rememberSaveable { mutableStateOf<String?>(null) }
     var readerZimFile by rememberSaveable { mutableStateOf("") }
     var emergency by rememberSaveable { mutableStateOf(false) }
+    var settings by rememberSaveable { mutableStateOf(false) }
+    val presses by HomePress.count.collectAsState()
+    var handledPress by rememberSaveable { mutableIntStateOf(HomePress.count.value) }
+    LaunchedEffect(presses) {
+        if (presses != handledPress) {
+            handledPress = presses
+            tab = Tab.HOME; settings = false; emergency = false; readerDocId = -1L; readerZimPath = null
+        }
+    }
 
     // Open every ZIM in BASTION's reference folders (phone storage and SD card).
     val ctx = LocalContext.current
@@ -72,6 +92,10 @@ fun BastionApp() {
         Surface(color = MaterialTheme.colorScheme.background) { LockScreen(onOpen = { locked = false }) }
         return
     }
+
+    // Opening Mesh counts its messages as seen (Home shows how many came in since).
+    val meshChanges by androidx.compose.runtime.remember { com.bastion.terminal.mesh.MeshInbox.get(ctx) }.changes.collectAsState()
+    LaunchedEffect(tab, meshChanges) { if (tab == Tab.MESH) com.bastion.terminal.mesh.MeshInbox.get(ctx).markSeen() }
 
     if (emergency) {
         // Clear of the status and gesture bars (Android 15 draws apps edge to edge), so the TEST banner and
@@ -105,6 +129,11 @@ fun BastionApp() {
         return
     }
 
+    if (settings) {
+        Surface(Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) { SettingsScreen(onClose = { settings = false }) }
+        return
+    }
+
     val open: (Long, String) -> Unit = { id, q ->
         readerDocId = id
         readerQuery = q
@@ -113,14 +142,21 @@ fun BastionApp() {
     val items = listOf(
         Triple(Tab.HOME, "Home", Icons.Filled.Home),
         Triple(Tab.ASK, "Ask", Icons.Filled.Search),
-        Triple(Tab.MAP, "Map", Icons.Filled.Place),
-        Triple(Tab.MESH, "Mesh", Icons.Filled.Email),
-        Triple(Tab.LIBRARY, "Library", Icons.Filled.List),
+        Triple(Tab.MAP, "Map", BastionIcons.Map),
+        Triple(Tab.MESH, "Mesh", BastionIcons.Forum),
+        Triple(Tab.LIBRARY, "Library", BastionIcons.Book),
     )
     // Sideways there is little height to spare, so the tabs move to the left edge.
     val sideways = LocalConfiguration.current.orientation == Configuration.ORIENTATION_LANDSCAPE
 
+    // BASTION's settings: the gear at the top right of every top-level screen (Material 3 top app bar action;
+    // owner 11-30). Sideways the bar would take too much height, so the gear heads the navigation rail instead.
+    val gear: @Composable () -> Unit = {
+        IconButton(onClick = { settings = true }) { Icon(Icons.Filled.Settings, contentDescription = "Settings") }
+    }
+    val title = items.first { it.first == tab }.second.let { if (tab == Tab.HOME) "BASTION" else it }
     Scaffold(
+        topBar = { if (!sideways) TopAppBar(title = { Text(title) }, actions = { gear() }) },
         bottomBar = {
             if (!sideways) NavigationBar {
                 items.forEach { (t, name, icon) ->
@@ -135,7 +171,7 @@ fun BastionApp() {
         }
     ) { pad ->
         Row(Modifier.padding(pad)) {
-            if (sideways) NavigationRail {
+            if (sideways) NavigationRail(header = { gear() }) {
                 items.forEach { (t, name, icon) ->
                     NavigationRailItem(
                         selected = tab == t,
@@ -147,7 +183,16 @@ fun BastionApp() {
             }
             val page = Modifier.weight(1f).fillMaxHeight()
             when (tab) {
-                Tab.HOME -> HomeScreen(page, onEmergency = { emergency = true })
+                Tab.HOME -> HomeScreen(
+                    page,
+                    onEmergency = { emergency = true },
+                    onOpenMap = { tab = Tab.MAP },
+                    onOpenMesh = { tab = Tab.MESH },
+                    onAsk = { q ->
+                        com.bastion.terminal.ai.AskSession.get(ctx).let { it.query = q; it.search() }
+                        tab = Tab.ASK
+                    },
+                )
                 Tab.ASK -> AskScreen(
                     page,
                     onOpen = open,

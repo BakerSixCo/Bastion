@@ -29,7 +29,7 @@ class AppStoreKeptTest {
         assertTrue("F-Droid is a companion (never hidden, allowed in kiosk)", DeviceManager.FDROID in DeviceManager.COMPANIONS)
         val dm = read("device/DeviceManager.kt")
         assertTrue("kiosk must allow Android's install screen", "\"com.google.android.packageinstaller\"" in dm)
-        assertTrue("Home lists F-Droid", "\"org.fdroid.fdroid\"" in read("ui/HomeScreen.kt"))
+        assertTrue("Home's apps include F-Droid", "listOf(DeviceManager.FDROID)" in read("ui/AppsGrid.kt"))
         assertTrue("manifest must query F-Droid", "<package android:name=\"org.fdroid.fdroid\" />" in read("AndroidManifest.xml"))
     }
 
@@ -44,9 +44,9 @@ class AppStoreKeptTest {
             "isApplicationHidden(admin(c), pkg)" in body(dm, "fun addableApps("))
         assertTrue("the list has its own prefs file", "getSharedPreferences(\"added_apps\"" in dm)
         assertTrue("the wipe erases the list", "added_apps" !in com.bastion.terminal.security.AppLock.KEEP_PREFS)
-        val home = read("ui/HomeScreen.kt")
-        assertTrue("Home offers Add app", "Text(\"Add app\")" in home && "DeviceManager.addApp(ctx, pkg)" in home)
-        assertTrue("Home lets the user remove an added app", "DeviceManager.removeApp(ctx, pkg)" in home)
+        val apps = read("ui/AppsGrid.kt")
+        assertTrue("Home offers Add app", "Tile(\"Add app\"" in apps && "DeviceManager.addApp(ctx, pkg)" in apps)
+        assertTrue("an added app can be removed (edit mode)", "DeviceManager.removeApp(ctx, tile.key)" in apps)
     }
 
     @Test

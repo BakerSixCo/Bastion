@@ -129,7 +129,6 @@ fun LibraryScreen(modifier: Modifier = Modifier, onOpen: (Long, String) -> Unit)
         modifier.fillMaxSize().padding(16.dp),
         verticalArrangement = Arrangement.spacedBy(10.dp),
     ) {
-        item { Text("Library", style = MaterialTheme.typography.headlineMedium) }
         item {
             Text(
                 "Keep each plan in its own pack. A pack can be a trip, a hunting plan, a bug-out plan or a " +

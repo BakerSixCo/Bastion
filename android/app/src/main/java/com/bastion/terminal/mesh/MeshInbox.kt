@@ -25,6 +25,9 @@ data class MeshMessage(val id: Long, val time: Long, val sender: String, val cha
  */
 class MeshInbox private constructor(app: Context) {
 
+    /** The newest message id the user has seen in the Mesh tab (ids only grow: AUTOINCREMENT). Erased by the wipe. */
+    private val seen = app.getSharedPreferences("mesh_seen", Context.MODE_PRIVATE)
+
     private val helper = object : SQLiteOpenHelper(app, "mesh.db", null, 1) {
         override fun onCreate(db: SQLiteDatabase) {
             db.execSQL(
@@ -59,6 +62,26 @@ class MeshInbox private constructor(app: Context) {
             "SELECT id,time,sender,channel,text FROM messages ORDER BY time DESC, id DESC LIMIT $limit", null,
         ).use { c ->
             buildList { while (c.moveToNext()) add(MeshMessage(c.getLong(0), c.getLong(1), c.getString(2), c.getString(3), c.getString(4))) }
+        }
+    }
+
+    /** Messages that arrived since the Mesh tab was last open: how many, and the newest of them (for Home). */
+    suspend fun unread(): Pair<Int, MeshMessage?> = withContext(Dispatchers.IO) {
+        val after = arrayOf(seen.getLong("id", 0L).toString())
+        val db = helper.readableDatabase
+        val n = db.rawQuery("SELECT COUNT(*) FROM messages WHERE id > ?", after).use { c -> if (c.moveToFirst()) c.getInt(0) else 0 }
+        val newest = if (n == 0) null else db.rawQuery(
+            "SELECT id,time,sender,channel,text FROM messages WHERE id > ? ORDER BY time DESC, id DESC LIMIT 1", after,
+        ).use { c -> if (c.moveToFirst()) MeshMessage(c.getLong(0), c.getLong(1), c.getString(2), c.getString(3), c.getString(4)) else null }
+        n to newest
+    }
+
+    /** The Mesh tab is open: every message so far counts as seen. */
+    suspend fun markSeen() = withContext(Dispatchers.IO) {
+        val max = helper.readableDatabase.rawQuery("SELECT MAX(id) FROM messages", null).use { c -> if (c.moveToFirst()) c.getLong(0) else 0L }
+        if (max > seen.getLong("id", 0L)) {
+            seen.edit().putLong("id", max).apply()
+            _changes.value = _changes.value + 1
         }
     }
 

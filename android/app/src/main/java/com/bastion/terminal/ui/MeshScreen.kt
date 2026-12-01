@@ -72,7 +72,6 @@ fun MeshScreen(modifier: Modifier = Modifier, onAsk: (String) -> Unit) {
         modifier.fillMaxSize().padding(16.dp),
         verticalArrangement = Arrangement.spacedBy(12.dp),
     ) {
-        item { Text("Mesh", style = MaterialTheme.typography.headlineMedium) }
         item {
             Card {
                 Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {

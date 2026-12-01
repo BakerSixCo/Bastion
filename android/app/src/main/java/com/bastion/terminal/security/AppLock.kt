@@ -98,6 +98,19 @@ object AppLock {
         }
     }
 
+    /**
+     * Asks for the app PIN again before a sensitive setting (the device-manager controls), like Android's "confirm your
+     * PIN" before security settings. Shares the lock screen's slow-down after wrong tries. Never wipes: like the other
+     * settings dialogs ([checkAppPin]), a wipe PIN typed here is just a wrong PIN.
+     */
+    fun confirm(c: Context, pin: String, now: Long = System.currentTimeMillis()): Result {
+        if (now < lockedUntil) return Result.LOCKED_OUT
+        if (checkAppPin(c, pin)) { wrongTries = 0; return Result.OPEN }
+        wrongTries++
+        if (wrongTries >= 5) lockedUntil = now + 30_000L * (1L shl minOf(wrongTries - 5, 6))
+        return Result.WRONG
+    }
+
     fun lockedForSeconds(now: Long = System.currentTimeMillis()): Long = ((lockedUntil - now + 999) / 1000).coerceAtLeast(0)
 
     /**

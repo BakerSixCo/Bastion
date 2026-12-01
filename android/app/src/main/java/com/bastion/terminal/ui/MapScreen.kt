@@ -114,7 +114,6 @@ fun MapScreen(modifier: Modifier = Modifier) {
 
     if (packs.isEmpty()) {
         Column(modifier.fillMaxSize().padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-            Text("Map", style = MaterialTheme.typography.headlineMedium)
             if (scanned) {
                 Text(
                     "No map on this phone yet. BASTION never goes online, so maps are made on a PC and copied over:\n\n" +
