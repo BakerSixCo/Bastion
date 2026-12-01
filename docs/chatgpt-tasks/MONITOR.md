@@ -50,7 +50,7 @@ Session 5). Lanes A and B keep the 3-task minimum.
    **Never blessed by Claude:** approving card or flow text (`status: approved` stays the owner's), merges to
    `main`, new network use, changes to owner-gated zones the owner did not ask for. Those go to the owner as a
    decision list.
-4. **Distribute.** Every live lane (A and B) keeps **at least 3 unblocked tasks**. Write follow-ups from findings, move tasks
+4. **Distribute.** Offload first (owner 11-30): any lane step that is bulk model inference or long compute goes on the GPU queue (LLM jobs) or NPU queue (OpenVINO embeddings, cross-encoders); ChatGPT lanes keep only work that needs a strong model. Queue each "queue: <command>" a lane reports in the same cycle. Every live lane (A and B) keeps **at least 3 unblocked tasks**. Write follow-ups from findings, move tasks
    between lanes, and update each lane's ORDER NOW line. Keep the lane rules (only Lane A runs Gradle, `adb` or the
    emulator).
 5. **Package**, at most daily and only after an app-code blessing since the last package. A retrieval or answer-path
