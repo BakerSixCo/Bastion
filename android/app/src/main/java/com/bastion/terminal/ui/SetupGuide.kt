@@ -98,7 +98,7 @@ fun rememberSetupStatus(): SetupStatus {
     }
 }
 
-/** Home card that opens the guide. */
+/** Settings card that opens the guide. */
 @Composable
 fun SetupCard(status: SetupStatus, onOpen: () -> Unit) {
     val done = status.coreDone == status.coreTotal
@@ -168,7 +168,7 @@ fun SetupGuide(status: SetupStatus, onClose: () -> Unit) {
             steps = listOf(
                 "Download “gemma-4-E2B-it.litertlm” (2.6 GB, free, Apache-2.0) from huggingface.co/litert-community/gemma-4-E2B-it-litert-lm.",
                 "If you downloaded it on a computer, copy it to this phone over USB (the Download folder is fine).",
-                "On Home, under Local AI, tap “Import model file” and pick it. The copy takes a minute or two.",
+                "In Settings (the gear at the top right), under Local AI, tap “Import model file” and pick it. The copy takes a minute or two.",
                 "Needs about 3 GB of free storage and a phone with 8 GB of RAM or more.",
             ),
         )
@@ -177,7 +177,7 @@ fun SetupGuide(status: SetupStatus, onClose: () -> Unit) {
             state = "${status.zimCount} offline reference file(s), ${status.docCount} of your own document(s).",
             steps = listOf(
                 "Offline Wikipedia: download a .zim file from library.kiwix.org. “WikiMed” (medicine, about 1 GB) is a good first one; “Wikipedia top 1M, no pictures” is about 16 GB.",
-                "On Home, under Offline reference, tap “Add ZIM” and pick the file — or copy big files over USB into $zimFolder and tap Rescan.",
+                "In Settings, under Offline reference (ZIM), tap “Add ZIM” and pick the file — or copy big files over USB into $zimFolder and tap Rescan.",
                 "Your own plans: Library tab → “New pack” → pick what it is (trip, hunting plan, bug-out plan, team plan, contact list) and fill in the form. Or import files (.txt, .md, .pdf with real text, .epub).",
                 "The “Use in Ask” switch controls whether Ask searches a pack.",
             ),

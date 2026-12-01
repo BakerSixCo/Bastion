@@ -70,6 +70,16 @@ class HomeLayoutTest {
         }
     }
 
+    /** Setup moved to Settings (nav-home-1): no screen may still send the user to Home for it (S24+ screen tour 12-01). */
+    @Test
+    fun setupIsNeverSaidToBeOnHome() {
+        val stale = Regex("""(On Home, under|on the Home tab|see Home\)|add one on Home|Import a model on Home)""")
+        val hits = src.walkTopDown().filter { it.extension == "kt" }.flatMap { f ->
+            stale.findAll(f.readText()).map { "${f.name}: ${it.value}" }
+        }.toList()
+        assertTrue("say Settings instead: $hits", hits.isEmpty())
+    }
+
     @Test
     fun homeButtonReturnsToHome() {
         assertTrue("singleTask, like a launcher", "android:launchMode=\"singleTask\"" in read("AndroidManifest.xml"))
