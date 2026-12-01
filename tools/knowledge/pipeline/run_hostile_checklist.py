@@ -18,7 +18,18 @@ import run as pipeline
 PROMPT = hostile_review.PROMPT
 SETTINGS = ("--no-conversation", "--simple-io", "--no-display-prompt",
             "--no-warmup", "--no-context-shift", "--temp", "0",
-            "--seed", "21", "-c", "12288", "-n", "1400", "-ngl", "99", "-t", "3", "-tb", "3", "-fa", "on")
+            "--seed", "21", "-c", "16384", "-ngl", "99", "-t", "3", "-tb", "3", "-fa", "on")
+OUTPUT_TOKENS_PER_ENTRY = 110
+OUTPUT_TOKEN_OVERHEAD = 200
+GENERATED_TOKENS_PER_SECOND = 8
+
+
+def review_budget(card, timeout_floor):
+    answers = len(card["answer"])
+    entries = max(0, answers - 1) + answers + len(card.get("warnings", [])) + 1
+    output_tokens = OUTPUT_TOKEN_OVERHEAD + OUTPUT_TOKENS_PER_ENTRY * entries
+    generation_seconds = (output_tokens + GENERATED_TOKENS_PER_SECOND - 1) // GENERATED_TOKENS_PER_SECOND
+    return output_tokens, timeout_floor + generation_seconds
 
 
 def review_input(card):
@@ -107,8 +118,11 @@ def main(argv=None):
     parser.add_argument("--model", type=Path, required=True)
     parser.add_argument("--family", required=True, choices=("qwen", "gemma"))
     parser.add_argument("--limit", type=int)
-    parser.add_argument("--timeout", type=int, default=240)
+    parser.add_argument("--timeout", type=int, default=210,
+                        help="Base timeout before the per-checklist generation allowance")
     args = parser.parse_args(argv)
+    if args.timeout <= 0 or (args.limit is not None and args.limit <= 0):
+        parser.error("timeout and limit must be positive")
     output = pipeline.protect_output(args.output)
     output.parent.mkdir(parents=True, exist_ok=True)
     packet = pipeline.json_object((args.packet / "packet-index.txt").read_bytes())
@@ -116,11 +130,11 @@ def main(argv=None):
     if args.limit is not None:
         fixture_names = fixture_names[:args.limit]
     prompt = PROMPT.read_text(encoding="utf-8")
-    settings = {
+    shared_settings = {
         "model": args.model.name, "family": args.family,
         "prompt_sha256": hostile_review.text_sha256(PROMPT),
         "runner_sha256": hostile_review.text_sha256(Path(__file__)),
-        "arguments": list(SETTINGS), "packet_sha256": pipeline.tracked_digest(
+        "packet_sha256": pipeline.tracked_digest(
             (args.packet / "packet-index.txt").read_bytes()),
     }
     valid = attempts = 0
@@ -135,6 +149,9 @@ def main(argv=None):
             drafter = card.get("drafted_by", "")
             if args.family in pipeline.families(drafter):
                 continue
+            output_tokens, timeout = review_budget(card, args.timeout)
+            arguments = (*SETTINGS, "-n", str(output_tokens))
+            settings = {**shared_settings, "arguments": list(arguments), "timeout_seconds": timeout}
             path = output / name
             if path.exists():
                 existing = pipeline.json_object(path.read_bytes())
@@ -152,8 +169,8 @@ def main(argv=None):
             findings = None
             try:
                 process = subprocess.run([str(args.engine.resolve()), "-m", str(args.model.resolve()),
-                                          "-f", str(prompt_file), "--grammar-file", str(grammar_file), *SETTINGS],
-                                         input=b"", capture_output=True, timeout=args.timeout, check=False,
+                                          "-f", str(prompt_file), "--grammar-file", str(grammar_file), *arguments],
+                                         input=b"", capture_output=True, timeout=timeout, check=False,
                                          creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
                 response = process.stdout.decode("utf-8", errors="replace")
                 if process.returncode:
