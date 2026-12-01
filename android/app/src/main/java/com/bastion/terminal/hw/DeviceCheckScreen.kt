@@ -60,7 +60,8 @@ internal fun DeviceCheckScreen(modifier: Modifier, onClose: () -> Unit) {
     LaunchedEffect(context) {
         try {
             val facts = withContext(Dispatchers.IO) { DeviceCheck.readFacts(context) }
-            val current = DeviceReport(facts, DeviceCheck.evaluate(facts))
+            val exits = withContext(Dispatchers.IO) { ExitHistory.read(context) }
+            val current = DeviceReport(facts, DeviceCheck.evaluate(facts), exits = exits)
             report = current
             save(current, onlyIfNew = true)
         } catch (cancelled: CancellationException) {
