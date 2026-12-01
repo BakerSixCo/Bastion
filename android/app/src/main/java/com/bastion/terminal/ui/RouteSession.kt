@@ -44,6 +44,10 @@ class RouteSession private constructor(private val app: Context) {
     val blockedAt = mutableStateListOf<Pair<Double, Double>>()
     var navigating by mutableStateOf(false); private set
     var voiceOn by mutableStateOf(true)
+    /** Empty while the voice is fine; otherwise why nothing is spoken ([com.bastion.terminal.nav.OfflineVoice.NONE]). */
+    var voiceNote by mutableStateOf("")
+    /** True only once an offline voice is chosen: nothing is spoken before that, or with a network voice. */
+    private var offlineVoiceReady = false
     var navState by mutableStateOf<Guidance.State?>(null); private set
     /** Bumped whenever a new route list arrives, so the screen can reset its own view state. */
     var planned by mutableStateOf(0); private set
@@ -133,7 +137,7 @@ class RouteSession private constructor(private val app: Context) {
     /** Starts turn-by-turn from where the phone is. */
     fun startNav() {
         navState = null; offCount = 0; lastFix = null; mph = 0.0; planOnFix = false
-        if (tts == null) tts = TextToSpeech(app) { ok -> if (ok == TextToSpeech.SUCCESS) tts?.language = Locale.US }
+        if (tts == null) tts = TextToSpeech(app) { ok -> if (ok == TextToSpeech.SUCCESS) chooseOfflineVoice() else voiceNote = com.bastion.terminal.nav.OfflineVoice.NONE }
         navigating = true
         location.fast(true)
         // Planned from a chosen start: plan again from here (on a current fix; plan() waits for one).
@@ -168,7 +172,26 @@ class RouteSession private constructor(private val app: Context) {
     }
 
     private fun say(text: String) {
-        if (voiceOn) tts?.speak(text, TextToSpeech.QUEUE_FLUSH, null, "bastion-nav")
+        if (voiceOn && offlineVoiceReady) tts?.speak(text, TextToSpeech.QUEUE_FLUSH, null, "bastion-nav")
+    }
+
+    /**
+     * Uses only a voice that needs no network (gap plan 4a): a network voice would hand the words to another app that
+     * may send them out. With none installed, BASTION stays silent and says so ([voiceNote]).
+     */
+    private fun chooseOfflineVoice() {
+        val t = tts ?: return
+        val voices = runCatching { t.voices?.toList() }.getOrNull().orEmpty()
+        val options = voices.map { v ->
+            com.bastion.terminal.nav.OfflineVoice.Option(
+                v.name, v.locale.language, v.locale.country, v.isNetworkConnectionRequired,
+                v.features?.contains(com.bastion.terminal.nav.OfflineVoice.NOT_INSTALLED) == true, v.quality,
+            )
+        }
+        val chosen = com.bastion.terminal.nav.OfflineVoice.pick(options)
+        val voice = chosen?.let { c -> voices.firstOrNull { it.name == c.name } }
+        offlineVoiceReady = voice != null && runCatching { t.setVoice(voice) == TextToSpeech.SUCCESS }.getOrDefault(false)
+        voiceNote = if (offlineVoiceReady) "" else com.bastion.terminal.nav.OfflineVoice.NONE
     }
 
     private fun onFix(f: Nav.Fix) {
