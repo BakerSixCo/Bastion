@@ -3,10 +3,13 @@ package com.bastion.terminal.ui
 import androidx.activity.compose.BackHandler
 import android.content.res.Configuration
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.consumeWindowInsets
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.SnackbarDuration
 import androidx.compose.material3.SnackbarHost
+import androidx.compose.material3.SnackbarResult
 import androidx.compose.material3.SnackbarHostState
 import androidx.compose.runtime.rememberCoroutineScope
 import kotlinx.coroutines.launch
@@ -41,6 +44,8 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.semantics.heading
+import androidx.compose.ui.semantics.semantics
 import com.bastion.terminal.kiwix.ZimLibrary
 
 private enum class Tab { HOME, ASK, MAP, MESH, LIBRARY }
@@ -171,9 +176,17 @@ fun BastionApp() {
     val say: (String) -> Unit = { text ->
         scope.launch { snackbar.currentSnackbarData?.dismiss(); snackbar.showSnackbar(text) }
     }
+    // With Undo: shown long (an action needs time to reach; SnackbarHost also stretches it for accessibility settings).
+    val sayUndoable: (String, () -> Unit) -> Unit = { text, undo ->
+        scope.launch {
+            snackbar.currentSnackbarData?.dismiss()
+            if (snackbar.showSnackbar(text, actionLabel = "Undo", duration = SnackbarDuration.Long) == SnackbarResult.ActionPerformed) undo()
+        }
+    }
     Scaffold(
         snackbarHost = { SnackbarHost(snackbar) },
-        topBar = { if (!sideways) TopAppBar(title = { Text(title) }, actions = { gear() }) },
+        // The title is the screen's heading, so a screen reader can jump to it.
+        topBar = { if (!sideways) TopAppBar(title = { Text(title, Modifier.semantics { heading() }) }, actions = { gear() }) },
         bottomBar = {
             if (!sideways) NavigationBar {
                 items.forEach { (t, name, icon) ->
@@ -187,7 +200,8 @@ fun BastionApp() {
             }
         }
     ) { pad ->
-        Row(Modifier.padding(pad)) {
+        // The bars' space is marked as used, so a screen's imePadding adds only the keyboard above them.
+        Row(Modifier.padding(pad).consumeWindowInsets(pad)) {
             if (sideways) NavigationRail(header = { gear() }) {
                 // Scrolls: five destinations do not fit a short screen at large font sizes, and none may be cut off.
                 Column(Modifier.verticalScroll(rememberScrollState())) {
@@ -209,6 +223,7 @@ fun BastionApp() {
                     onOpenMap = { tab = Tab.MAP },
                     onOpenMesh = { tab = Tab.MESH },
                     onMessage = say,
+                    onUndoable = sayUndoable,
                     onAsk = { q ->
                         com.bastion.terminal.ai.AskSession.get(ctx).let { it.query = q; it.search() }
                         tab = Tab.ASK

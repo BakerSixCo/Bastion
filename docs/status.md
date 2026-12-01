@@ -98,6 +98,21 @@ with Open and Remove, added it to the lock-task list, and it opened with the pho
 BASTION was restarted; Remove took it off Home and out of the lock-task list. Calculator was added back and left on.
 **Not tested:** installing an app through F-Droid (needs internet or a nearby phone, and the user allowing F-Droid to
 install apps).
+**Home/Settings S-tier list (12-01, owner "Fix the not s-tier stuff"):** a light (day) colour scheme beside the dark
+one, chosen in Settings → Screen ("Same as phone" by default, Light, Dark), both checked for contrast
+(`ThemeContrastTest`: body text 7:1 on every surface, accents 4.5:1, borders 3:1); search highlights follow the scheme.
+The keyboard no longer covers Quick Ask (`adjustResize` + `imePadding`). **Bug found and fixed:** Home's "Allow GPS",
+the map's "Me" and the TAK card asked Android for precise location alone, which Android 12+ silently ignores; all three
+now ask for precise + approximate together (`ui/LocationAsk.kt`) and, once location is turned down for good, open
+BASTION's page in Phone settings and say what to switch on (`LocationAskTest`). Removing an app offers Undo; "Copy
+grid" copies the MGRS grid, with "(last fix N min ago)" when it is old. The top bar titles are headings. Device-manager
+controls: app PIN if set, otherwise the phone's screen lock (Android BiometricPrompt), otherwise open with a plain
+warning (`AdminGateTest`). Compose UI tests added (owner's OK in the same message; `ui-test-junit4` from BOM 2024.12.01,
+androidx.test set moved to 1.7.0 / Espresso 3.7.0 because 3.5–3.6 crash on Android 16+): `HomeUiTest` 6/6 **tested on
+emulator** (API 37): Home order and headings, Quick Ask, colours follow the choice, Apps edit mode + Undo with a test
+list, Settings headings and the device-manager gate, gear/Back return Home. JVM 305/0 (2 skipped). Light and dark Home
+**seen on the emulator** (screenshots; the emulator's own launcher and System UI hang at 96% full storage, not
+BASTION). Installed on the S24+ (debug); **not yet checked on the S24+** (phone locked).
 
 ### Cloud build session (2026-11-21, no emulator)
 

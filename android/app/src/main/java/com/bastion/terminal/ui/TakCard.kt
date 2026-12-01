@@ -41,9 +41,8 @@ fun TakCard() {
     LaunchedEffect(Unit) { link.start() }
     val loc = remember { com.bastion.terminal.nav.LocationSource.get(ctx) }
     val me by loc.fix.collectAsState()
-    val locPermission = androidx.activity.compose.rememberLauncherForActivityResult(
-        androidx.activity.result.contract.ActivityResultContracts.RequestPermission()
-    ) { granted -> if (granted) loc.start() }
+    // Precise and approximate together (Android 12+ drops a request for precise alone); Phone settings once turned down.
+    val locPermission = rememberLocationAsk(onGranted = { loc.start() })
     LaunchedEffect(Unit) { loc.start() }
     var draft by rememberSaveable { mutableStateOf("") }
     var note by remember { mutableStateOf<String?>(null) }
@@ -112,8 +111,8 @@ fun TakCard() {
                     style = MaterialTheme.typography.bodySmall,
                 )
                 if (here == null && !loc.hasPermission()) OutlinedButton(onClick = {
-                    locPermission.launch(android.Manifest.permission.ACCESS_FINE_LOCATION)
-                }) { Text("Use this phone's location") }
+                    locPermission.ask()
+                }) { Text(if (locPermission.blocked) "Allow location in Phone settings" else "Use this phone's location") }
                 Text("Units (${contacts.size})", style = MaterialTheme.typography.labelLarge)
                 if (contacts.isEmpty()) Text(
                     "None reported yet. Nodes appear when they send a position.",

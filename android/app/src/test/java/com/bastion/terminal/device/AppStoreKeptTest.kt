@@ -46,7 +46,8 @@ class AppStoreKeptTest {
         assertTrue("the wipe erases the list", "added_apps" !in com.bastion.terminal.security.AppLock.KEEP_PREFS)
         val apps = read("ui/AppsGrid.kt")
         assertTrue("Home offers Add app", "Tile(\"Add app\"" in apps && "DeviceManager.addApp(ctx, pkg)" in apps)
-        assertTrue("an added app can be removed (edit mode)", "DeviceManager.removeApp(ctx, tile.key)" in apps)
+        assertTrue("an added app can be removed (edit mode), through DeviceManager unless a test gives its own list",
+            "source.remove(ctx, pkg)" in apps && "val remove: (Context, String) -> String = DeviceManager::removeApp" in apps)
     }
 
     @Test

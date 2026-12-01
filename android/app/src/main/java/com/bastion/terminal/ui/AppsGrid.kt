@@ -97,6 +97,13 @@ internal fun homeApps(c: Context): List<AppTile> {
     return tiles
 }
 
+/** Where the Apps grid reads and changes its apps: the phone's, or a test's (AppsGridUiTest). */
+internal class AppsSource(
+    val list: (Context) -> List<AppTile> = ::homeApps,
+    val remove: (Context, String) -> String = DeviceManager::removeApp,
+    val add: (Context, String) -> String = DeviceManager::addApp,
+)
+
 private fun iconOf(c: Context, tile: AppTile): Drawable? = runCatching {
     val pm = c.packageManager
     if (tile.removable || tile.fallback == null) pm.getApplicationIcon(tile.key)
@@ -113,7 +120,11 @@ private fun Drawable.image(): ImageBitmap = toBitmap(144, 144).asImageBitmap()
  */
 @OptIn(ExperimentalFoundationApi::class)
 @Composable
-internal fun AppsGrid(onMessage: (String) -> Unit) {
+internal fun AppsGrid(
+    onMessage: (String) -> Unit,
+    onUndoable: (String, () -> Unit) -> Unit = { m, _ -> onMessage(m) },
+    source: AppsSource = remember { AppsSource() },
+) {
     val ctx = LocalContext.current
     val haptics = LocalHapticFeedback.current
     var tick by remember { mutableIntStateOf(0) }
@@ -122,7 +133,7 @@ internal fun AppsGrid(onMessage: (String) -> Unit) {
     var tiles by remember { mutableStateOf<List<AppTile>?>(null) }   // null: not read yet
     var icons by remember { mutableStateOf<Map<String, ImageBitmap>>(emptyMap()) }
     LaunchedEffect(tick) {
-        val t = withContext(Dispatchers.IO) { homeApps(ctx) }
+        val t = withContext(Dispatchers.IO) { source.list(ctx) }
         tiles = t
         if (t.none { it.removable }) editing = false   // nothing left to remove
         icons = withContext(Dispatchers.IO) { t.mapNotNull { tile -> iconOf(ctx, tile)?.let { tile.key to it.image() } }.toMap() }
@@ -183,7 +194,12 @@ internal fun AppsGrid(onMessage: (String) -> Unit) {
                                     if (editing && tile.removable) {
                                         // A small badge on the icon's corner, with a full 48 dp touch target around it.
                                         IconButton(
-                                            onClick = { onMessage(DeviceManager.removeApp(ctx, tile.key)); tick++ },
+                                            onClick = {
+                                                // Undo in the snackbar (Material: an action that takes something away offers Undo).
+                                                val pkg = tile.key
+                                                onUndoable(source.remove(ctx, pkg)) { source.add(ctx, pkg); tick++ }
+                                                tick++
+                                            },
                                             modifier = Modifier.align(Alignment.TopEnd).size(48.dp),
                                         ) {
                                             Surface(shape = CircleShape, color = MaterialTheme.colorScheme.error, modifier = Modifier.size(28.dp)) {

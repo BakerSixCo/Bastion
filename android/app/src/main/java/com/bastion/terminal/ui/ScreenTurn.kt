@@ -5,13 +5,15 @@ import android.content.Context
 import android.content.pm.ActivityInfo
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Card
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -50,11 +52,13 @@ object ScreenTurn {
     }
 }
 
-/** Home card: choose which way up BASTION opens. */
+/** Settings card: which way up BASTION opens, and day or night colours. Chips wrap at large font sizes. */
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun ScreenCard() {
     val ctx = LocalContext.current
     var mode by remember { mutableStateOf(ScreenTurn.mode(ctx)) }
+    val theme by ThemeChoice.mode.collectAsState()
     Card {
         Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
             Text("Screen", style = MaterialTheme.typography.titleMedium)
@@ -62,13 +66,23 @@ fun ScreenCard() {
                 "BASTION always opens this way and stays this way.",
                 style = MaterialTheme.typography.bodyMedium,
             )
-            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 ScreenTurn.Mode.entries.forEach { m ->
                     FilterChip(
                         selected = mode == m,
                         onClick = { mode = m; (ctx as? Activity)?.let { ScreenTurn.set(it, m) } },
                         label = { Text(m.label) },
                     )
+                }
+            }
+            Text("Colours", style = MaterialTheme.typography.titleSmall, modifier = Modifier.padding(top = 8.dp))
+            Text(
+                "Light reads best in sunlight; dark at night. \"Same as phone\" follows Android's dark theme setting.",
+                style = MaterialTheme.typography.bodyMedium,
+            )
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                ThemeChoice.Mode.entries.forEach { m ->
+                    FilterChip(selected = theme == m, onClick = { ThemeChoice.set(ctx, m) }, label = { Text(m.label) })
                 }
             }
         }

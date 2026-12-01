@@ -19,10 +19,17 @@ internal object HomeText {
      * [grid]: [main] is an MGRS grid (not a state like "Location is off"). [current]: the fix is fresh; a grid that is
      * not current is a last-known position and must be shown as one ([positionTitle]).
      */
-    data class Position(val main: String, val detail: String, val current: Boolean, val grid: Boolean = false)
+    data class Position(val main: String, val detail: String, val current: Boolean, val grid: Boolean = false, val age: String? = null)
 
     /** The position card's heading: an old grid is never headed as where you are now. */
     fun positionTitle(p: Position): String = if (p.grid && !p.current) "Last known position" else "Your position"
+
+    /** What "Copy grid" copies: the grid, and how old it is when it is not current, so a pasted grid is never taken as now. */
+    fun gridToCopy(p: Position): String? = when {
+        !p.grid -> null
+        p.current -> p.main
+        else -> "${p.main} (last fix ${p.age ?: "time unknown"})"
+    }
 
     /**
      * A grid for a screen reader, one character at a time ("1 1 T N K 4 2…"), the way grids are read aloud; otherwise
@@ -49,12 +56,12 @@ internal object HomeText {
             val acc = fix.accuracyM?.let { "± ${it.roundToInt()} m · " }.orEmpty()
             if (grid.isNullOrBlank()) null else Triple(grid, acc, age(ageMs))
         } else null
-        if (!gpsOn) return if (last != null) Position(last.first, "Location is off. Last fix ${last.third}.", false, grid = true)
+        if (!gpsOn) return if (last != null) Position(last.first, "Location is off. Last fix ${last.third}.", false, grid = true, age = last.third)
         else Position("Location is off", "Turn on Location in Phone settings to see your grid.", false)
         if (fix != null && grid.isNullOrBlank()) return Position("Outside the MGRS grid", "MGRS covers 80°S to 84°N.", ageMs != null && ageMs <= STALE_MS)
         if (last == null) return Position("Waiting for GPS…", "A first fix outdoors can take a minute or more.", false)
-        return if (ageMs!! <= STALE_MS) Position(last.first, "${last.second}${last.third}", true, grid = true)
-        else Position(last.first, "Last fix ${last.third}. Waiting for a new one…", false, grid = true)
+        return if (ageMs!! <= STALE_MS) Position(last.first, "${last.second}${last.third}", true, grid = true, age = last.third)
+        else Position(last.first, "Last fix ${last.third}. Waiting for a new one…", false, grid = true, age = last.third)
     }
 
     /** Shown until the inbox has been read; "No new messages" is only said once it is known. */

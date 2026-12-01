@@ -20,7 +20,10 @@ class HomeLayoutTest {
         assertEquals("five top-level destinations", "private enum class Tab { HOME, ASK, MAP, MESH, LIBRARY }",
             Regex("""private enum class Tab \{[^}]*\}""").find(app)?.value)
         assertTrue("gear opens Settings", "Icon(Icons.Filled.Settings, contentDescription = \"Settings\")" in app && "settings = true" in app)
-        assertTrue("gear in the top app bar upright", "TopAppBar(title = { Text(title) }, actions = { gear() })" in app)
+        assertTrue("gear in the top app bar upright, the title a heading",
+            "TopAppBar(title = { Text(title, Modifier.semantics { heading() }) }, actions = { gear() })" in app)
+        assertTrue("the bars' space is used up, so imePadding adds only the keyboard", "Row(Modifier.padding(pad).consumeWindowInsets(pad))" in app)
+        assertTrue("removing offers Undo", "actionLabel = \"Undo\"" in app && "SnackbarResult.ActionPerformed) undo()" in app)
         assertTrue("gear heads the rail sideways", "NavigationRail(header = { gear() })" in app)
         assertTrue("Mesh is not shown as email", "Icons.Filled.Email" !in app && "BastionIcons.Forum" in app)
         assertFalse("a labelled destination is announced once, not twice", "Icon(icon, contentDescription = name)" in app)
@@ -40,6 +43,10 @@ class HomeLayoutTest {
         assertTrue("no approved guides is said plainly", "No approved emergency guides yet." in home)
         assertTrue("an old grid is headed as last known", "HomeText.positionTitle(p)" in home)
         assertTrue("mesh is not called quiet before the inbox is read", "HomeText.MESH_CHECKING" in home)
+        assertEquals("the keyboard never covers Quick Ask (both layouts)", 2, Regex("""fillMaxSize\(\)\.imePadding\(\)\.verticalScroll""").findAll(home).count())
+        assertTrue("adjustResize, so Android sends the keyboard's size", "android:windowSoftInputMode=\"adjustResize\"" in read("AndroidManifest.xml"))
+        assertTrue("a grid can be copied, with its age when old", "HomeText.gridToCopy(p)" in home && "Text(\"Copy grid\")" in home)
+        assertTrue("location is asked for the way Android requires", "rememberLocationAsk(" in home)
     }
 
     @Test
@@ -50,6 +57,10 @@ class HomeLayoutTest {
         val gate = settings.substring(settings.indexOf("AdminGate {"), settings.indexOf("Section(\"Storage\")"))
         assertTrue("device-manager controls sit behind the PIN gate", "DeviceCard()" in gate)
         assertTrue("the gate never wipes", "AppLock.confirm(ctx, pin)" in settings && "AppLock.submit" !in settings)
+        assertTrue("without an app PIN, the phone's screen lock guards it",
+            "AdminGateKind.of(com.bastion.terminal.security.AppLock.hasAppPin(ctx), screenLockSet(ctx))" in settings &&
+                "DEVICE_CREDENTIAL" in settings)
+        assertTrue("the Settings title is a heading", "title = { Text(\"Settings\", Modifier.semantics { heading() }) }" in settings)
         assertFalse("only one thing is called Settings", Regex("""Text\("Settings"\)""").findAll(settings).count() > 1)
         val phone = settings.substring(settings.indexOf("private fun PhoneSettingsCard()"))
         assertTrue("Phone settings is said to be Android's, in its own section",
@@ -73,5 +84,7 @@ class HomeLayoutTest {
         assertTrue("and the tile says so (disabled) to a screen reader", "enabled = !editing" in apps)
         assertTrue("Back leaves edit mode", "BackHandler(enabled = editing) { editing = false }" in apps)
         assertTrue("Messages is not shown as email", "Icons.Filled.Email" !in apps)
+        assertTrue("Undo puts the app back", "onUndoable(source.remove(ctx, pkg)) { source.add(ctx, pkg); tick++ }" in apps &&
+            "val remove: (Context, String) -> String = DeviceManager::removeApp" in apps)
     }
 }
