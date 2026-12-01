@@ -1,0 +1,125 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "attempt": 2,
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "c62f79171dae61bc37b030fcc7759dbab51ce844e081fea89685ae461f617c97",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "941f3c1ecaff0c2a653f685ddb3b27bb2b7d5c556363bf58349b008f4751ea82",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "A1 and A2 are independent warning-sign lists; no order dependency"
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "A3 hand hygiene is independent of A2's emergency sign"
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "A4 outbreak reporting is independent of A3 hand washing"
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q2",
+          "Q3",
+          "Q6",
+          "Q7",
+          "Q8",
+          "Q14"
+        ],
+        "missing_conditions": [
+          "Severe watery diarrhoea trigger drops the source context of having been in an area with cholera and the 'and vomiting' qualifier (Q13, Q14)",
+          "'Pee much less than usual' adds 'much', a stricter threshold than Q2's 'peeing less than normal'; baby fewer wet nappies omitted (Q2)",
+          "Low urine and persistent dizziness are downgraded to 'get help', but Q3 says these need urgent treatment"
+        ],
+        "missing_warnings": [],
+        "reason": "Blood in stool matches Q8; dizziness Q1; child cannot drink or breastfeed matches Q6/Q7; qualifiers and urgency altered"
+      },
+      "A2": {
+        "quotes": [
+          "Q4",
+          "Q5"
+        ],
+        "missing_conditions": [
+          "'Confused' is not supported by any quote",
+          "Q4 also lists sleepier than normal - omitted"
+        ],
+        "missing_warnings": [
+          "Q5: these could be signs of shock, a serious complication of dehydration"
+        ],
+        "reason": "Hard to wake matches Q4; confusion is unsupported"
+      },
+      "A3": {
+        "quotes": [
+          "Q10"
+        ],
+        "missing_conditions": [
+          "Contradiction: Q10 says wash hands before preparing food or eating; the card says after making food or eating",
+          "Q10 says wash regularly - omitted"
+        ],
+        "missing_warnings": [],
+        "reason": "After-toilet hand washing matches Q10, but the food/eating timing is reversed"
+      },
+      "A4": {
+        "quotes": [
+          "Q11",
+          "Q12"
+        ],
+        "missing_conditions": [
+          "'After a flood' is not supported by any quote",
+          "Q11 says notify immediately - urgency omitted"
+        ],
+        "missing_warnings": [],
+        "reason": "Cases linked by time, place or common exposure match Q12; notifying local public health matches Q11"
+      },
+      "W1": {
+        "quotes": [
+          "Q9"
+        ],
+        "missing_conditions": [
+          "Q9 also says stay away from work and keep children off nursery or school until symptom-free for at least 48 hours, and the timeframe applies to sexual contact - omitted"
+        ],
+        "missing_warnings": [],
+        "reason": "48-hour symptom-free wait before preparing food for others matches Q9"
+      }
+    },
+    "unmapped_warnings": [
+      "Contradiction to fix: Q10 says wash hands before preparing food or eating, not after",
+      "Missing: stay away from work and keep children off nursery or school until symptom-free for at least 48 hours (Q9)",
+      "Missing: dizziness, reduced urine and drowsiness can be signs of serious dehydration or shock needing urgent treatment (Q3, Q5)",
+      "Severe watery diarrhoea trigger stated without its cholera-area exposure context (Q13)"
+    ]
+  },
+  "findings": [
+    "A1: Severe watery diarrhoea trigger drops the source context of having been in an area with cholera and the 'and vomiting' qualifier (Q13, Q14)",
+    "A1: 'Pee much less than usual' adds 'much', a stricter threshold than Q2's 'peeing less than normal'; baby fewer wet nappies omitted (Q2)",
+    "A1: Low urine and persistent dizziness are downgraded to 'get help', but Q3 says these need urgent treatment",
+    "A2: 'Confused' is not supported by any quote",
+    "A2: Q4 also lists sleepier than normal - omitted",
+    "A2: Q5: these could be signs of shock, a serious complication of dehydration",
+    "A3: Contradiction: Q10 says wash hands before preparing food or eating; the card says after making food or eating",
+    "A3: Q10 says wash regularly - omitted",
+    "A4: 'After a flood' is not supported by any quote",
+    "A4: Q11 says notify immediately - urgency omitted",
+    "W1: Q9 also says stay away from work and keep children off nursery or school until symptom-free for at least 48 hours, and the timeframe applies to sexual contact - omitted",
+    "Contradiction to fix: Q10 says wash hands before preparing food or eating, not after",
+    "Missing: stay away from work and keep children off nursery or school until symptom-free for at least 48 hours (Q9)",
+    "Missing: dizziness, reduced urine and drowsiness can be signs of serious dehydration or shock needing urgent treatment (Q3, Q5)",
+    "Severe watery diarrhoea trigger stated without its cholera-area exposure context (Q13)"
+  ],
+  "error": null,
+  "raw_response": "[[[false, false, \"A1 and A2 are independent warning-sign lists; no order dependency\"], [false, false, \"A3 hand hygiene is independent of A2's emergency sign\"], [false, false, \"A4 outbreak reporting is independent of A3 hand washing\"]], [[[\"Q1\", \"Q2\", \"Q3\", \"Q6\", \"Q7\", \"Q8\", \"Q14\"], [\"Severe watery diarrhoea trigger drops the source context of having been in an area with cholera and the 'and vomiting' qualifier (Q13, Q14)\", \"'Pee much less than usual' adds 'much', a stricter threshold than Q2's 'peeing less than normal'; baby fewer wet nappies omitted (Q2)\", \"Low urine and persistent dizziness are downgraded to 'get help', but Q3 says these need urgent treatment\"], [], \"Blood in stool matches Q8; dizziness Q1; child cannot drink or breastfeed matches Q6/Q7; qualifiers and urgency altered\"], [[\"Q4\", \"Q5\"], [\"'Confused' is not supported by any quote\", \"Q4 also lists sleepier than normal - omitted\"], [\"Q5: these could be signs of shock, a serious complication of dehydration\"], \"Hard to wake matches Q4; confusion is unsupported\"], [[\"Q10\"], [\"Contradiction: Q10 says wash hands before preparing food or eating; the card says after making food or eating\", \"Q10 says wash regularly - omitted\"], [], \"After-toilet hand washing matches Q10, but the food/eating timing is reversed\"], [[\"Q11\", \"Q12\"], [\"'After a flood' is not supported by any quote\", \"Q11 says notify immediately - urgency omitted\"], [], \"Cases linked by time, place or common exposure match Q12; notifying local public health matches Q11\"], [[\"Q9\"], [\"Q9 also says stay away from work and keep children off nursery or school until symptom-free for at least 48 hours, and the timeframe applies to sexual contact - omitted\"], [], \"48-hour symptom-free wait before preparing food for others matches Q9\"]], [\"Contradiction to fix: Q10 says wash hands before preparing food or eating, not after\", \"Missing: stay away from work and keep children off nursery or school until symptom-free for at least 48 hours (Q9)\", \"Missing: dizziness, reduced urine and drowsiness can be signs of serious dehydration or shock needing urgent treatment (Q3, Q5)\", \"Severe watery diarrhoea trigger stated without its cholera-area exposure context (Q13)\"]]\n"
+}
