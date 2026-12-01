@@ -565,3 +565,10 @@ passage choices, at INFO, in every build. Questions can be private (medical, loc
 logging mesh message text; treat Ask the same. Release builds log counts and timings only, never question words,
 titles or passages (gate the detailed lines on `BuildConfig.DEBUG`, which evals still use). A JVM test or lint rule that
 fails if a release-path log call includes the query. `tools/phone-check.ps1` now FAILs a release build that logs them.
+
+## `ask-button-1`: put the answer action where people see it (found on the S24+, Claude 11-30)
+
+Owner asked several questions and only saw search results: "Answer from these sources" sits below every source passage
+in `AskScreen`, off screen on a phone. Put the answer control (and the model loading line) above the source list, or
+keep it pinned at the bottom of the screen while sources scroll. Same rules as now: nothing generated before the tap,
+checked answers only. Emulator screenshot with 5 long sources.
