@@ -104,11 +104,7 @@ fun SetupCard(status: SetupStatus, onOpen: () -> Unit) {
     val done = status.coreDone == status.coreTotal
     Card {
         Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-            Text(
-                (if (done) "● " else "○ ") + "Setup guide",
-                style = MaterialTheme.typography.titleMedium,
-                color = if (done) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurface,
-            )
+            StatusTitle("Setup guide", done, okWord = "done", notWord = "not finished")
             Text(
                 if (done) "The essentials are set up. Open the guide for the optional extras and how each piece works."
                 else "${status.coreDone} of ${status.coreTotal} essentials ready. The guide walks through what to " +

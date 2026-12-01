@@ -51,11 +51,7 @@ fun DeviceCard() {
 
     Card {
         Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-            Text(
-                (if (owner) "● " else "○ ") + "Device manager",
-                style = MaterialTheme.typography.titleMedium,
-                color = if (owner) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurface,
-            )
+            StatusTitle("Device manager", owner, okWord = "on", notWord = "off")
             Text(
                 if (owner) "BASTION manages this phone: it installs the companion apps from the kit folder, grants " +
                     "their permissions, and is the home screen."

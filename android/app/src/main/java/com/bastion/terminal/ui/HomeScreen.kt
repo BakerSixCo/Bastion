@@ -9,9 +9,11 @@ import android.os.BatteryManager
 import android.os.SystemClock
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
-import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -22,14 +24,15 @@ import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Card
+import androidx.compose.material3.FilledTonalButton
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -46,19 +49,20 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.clearAndSetSemantics
+import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.ImeAction
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.bastion.terminal.guide.Flow
 import com.bastion.terminal.guide.FlowSession
 import com.bastion.terminal.guide.FlowStore
 import com.bastion.terminal.mesh.MeshInbox
-import com.bastion.terminal.mesh.MeshMessage
 import com.bastion.terminal.nav.LocationSource
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
@@ -66,8 +70,9 @@ import kotlinx.coroutines.withContext
 
 /**
  * Home, field first (`nav-home-1`, owner 11-30; review `docs/home-review-2026-12-01.md`): the emergency guides, then
- * the apps, then where you are, what came in over the mesh, battery/GPS/radio, and a quick Ask box. Setup lives in
- * Settings behind the gear. Every state is honest ([HomeText]).
+ * battery/GPS/radio, the apps, then where you are, what came in over the mesh, and a quick Ask box. Setup lives in
+ * Settings behind the gear. Every state is honest ([HomeText]). Short messages ("Removed X.") go to [onMessage], which
+ * the app shell shows as a Material snackbar.
  */
 @Composable
 fun HomeScreen(
@@ -76,20 +81,34 @@ fun HomeScreen(
     onOpenMap: () -> Unit = {},
     onOpenMesh: () -> Unit = {},
     onAsk: (String) -> Unit = {},
+    onMessage: (String) -> Unit = {},
 ) {
-    var message by remember { mutableStateOf<String?>(null) }
     val field = rememberFieldState()
-    Column(
-        modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(16.dp),
-        verticalArrangement = Arrangement.spacedBy(16.dp),
-    ) {
+    val act: @Composable () -> Unit = {
         EmergencySection(onEmergency)
         StatusLine(field)
-        AppsGrid(onMessage = { message = it })
-        message?.let { Text(it, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant) }
+        AppsGrid(onMessage = onMessage)
+    }
+    val know: @Composable () -> Unit = {
         PositionCard(field, onOpenMap)
         MeshCard(onOpenMesh)
         QuickAsk(onAsk)
+    }
+    val gap = Arrangement.spacedBy(16.dp)
+    BoxWithConstraints(modifier.fillMaxSize()) {
+        // Material 3 window size classes: from 600 dp wide (a phone sideways, a tablet) two panes, so the emergency
+        // button and the position are both on screen without scrolling.
+        if (maxWidth >= 600.dp) {
+            Row(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(16.dp), horizontalArrangement = gap) {
+                Column(Modifier.weight(1f), verticalArrangement = gap) { act() }
+                Column(Modifier.weight(1f), verticalArrangement = gap) { know() }
+            }
+        } else {
+            Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(16.dp), verticalArrangement = gap) {
+                act()
+                know()
+            }
+        }
     }
 }
 
@@ -103,48 +122,77 @@ private fun EmergencySection(onEmergency: () -> Unit) {
         EmergencyButton(onEmergency)
         val g = guides
         when {
-            g == null -> Unit
+            // A line while loading, so what is below does not jump under a finger when the guides arrive.
+            g == null -> Text("Loading guides…", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
             g.isEmpty() -> Text("No approved emergency guides yet.", style = MaterialTheme.typography.bodyMedium)
             else -> g.forEach { f ->
                 Button(
                     onClick = { FlowSession.get(ctx).open(f); onEmergency() },
                     modifier = Modifier.fillMaxWidth().heightIn(min = 64.dp),
                     colors = ButtonDefaults.buttonColors(containerColor = EmergencyRed, contentColor = Color.White),
-                ) { Text(f.title, fontSize = 20.sp, fontWeight = FontWeight.Bold) }
+                ) { Text(f.title, fontSize = 20.sp, fontWeight = FontWeight.Bold, textAlign = TextAlign.Center) }
             }
         }
     }
 }
 
-/** Battery · GPS · radio, one line. "Unknown" where BASTION cannot tell. */
+/**
+ * Battery, GPS, radio. "Unknown" where BASTION cannot tell. Each item wraps whole at large font sizes; a low battery
+ * is said in words and marked in colour (never colour alone); a screen reader hears one sentence.
+ */
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun StatusLine(s: FieldState) {
     val ctx = LocalContext.current
     val battery = remember(s.now) { batteryOf(ctx) }
-    Text(
-        listOf(HomeText.battery(battery.first, battery.second), HomeText.gps(s.permission, s.gpsOn, s.position.current), HomeText.RADIO)
-            .joinToString("  ·  "),
-        style = MaterialTheme.typography.bodyMedium,
-        color = MaterialTheme.colorScheme.onSurfaceVariant,
-    )
+    val batteryText = HomeText.battery(battery.first, battery.second)
+    val gpsText = HomeText.gps(s.permission, s.gpsOn, s.position.current)
+    FlowRow(
+        Modifier.fillMaxWidth().clearAndSetSemantics { contentDescription = HomeText.statusSpoken(batteryText, gpsText) },
+        horizontalArrangement = Arrangement.spacedBy(20.dp),
+        verticalArrangement = Arrangement.spacedBy(4.dp),
+    ) {
+        StatusItem(batteryText, warn = HomeText.batteryLow(battery.first, battery.second))
+        StatusItem(gpsText)
+        StatusItem(HomeText.RADIO)
+    }
 }
 
 @Composable
+private fun StatusItem(text: String, warn: Boolean = false) {
+    Text(
+        text,
+        style = MaterialTheme.typography.bodyLarge,
+        fontWeight = if (warn) FontWeight.Bold else FontWeight.Normal,
+        color = if (warn) MaterialTheme.colorScheme.error else MaterialTheme.colorScheme.onSurfaceVariant,
+    )
+}
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
 private fun PositionCard(s: FieldState, onOpenMap: () -> Unit) {
+    val p = s.position
     Card(Modifier.fillMaxWidth()) {
         Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-            Text("Your position", style = MaterialTheme.typography.titleMedium, modifier = Modifier.semantics { heading() })
-            Text(
-                s.position.main,
-                style = if (s.position.main.firstOrNull()?.isDigit() == true) MaterialTheme.typography.headlineSmall.copy(fontFamily = FontFamily.Monospace)
-                else MaterialTheme.typography.titleLarge,
-            )
-            Text(s.position.detail, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
-            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            Text(HomeText.positionTitle(p), style = MaterialTheme.typography.titleMedium, modifier = Modifier.semantics { heading() })
+            if (p.grid) {
+                // A current grid is bold and bright; a last-known one is headed "Last known position" and dimmed.
+                Text(
+                    p.main,
+                    style = MaterialTheme.typography.headlineSmall.copy(fontFamily = FontFamily.Monospace),
+                    fontWeight = if (p.current) FontWeight.Bold else FontWeight.Normal,
+                    color = if (p.current) MaterialTheme.colorScheme.onSurface else MaterialTheme.colorScheme.onSurfaceVariant,
+                    modifier = Modifier.semantics { contentDescription = HomeText.spokenGrid(p.main) },
+                )
+            } else {
+                Text(p.main, style = MaterialTheme.typography.titleLarge)
+            }
+            Text(p.detail, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 if (!s.permission) {
-                    OutlinedButton(onClick = s.askPermission, modifier = Modifier.heightIn(min = 48.dp)) { Text("Allow GPS") }
+                    FilledTonalButton(onClick = s.askPermission, modifier = Modifier.heightIn(min = 48.dp)) { Text("Allow GPS") }
                 } else if (!s.gpsOn) {
-                    OutlinedButton(onClick = { s.openLocationSettings() }, modifier = Modifier.heightIn(min = 48.dp)) { Text("Turn on Location") }
+                    FilledTonalButton(onClick = { s.openLocationSettings() }, modifier = Modifier.heightIn(min = 48.dp)) { Text("Turn on Location") }
                 }
                 TextButton(onClick = onOpenMap, modifier = Modifier.heightIn(min = 48.dp)) { Text("Open map") }
             }
@@ -152,22 +200,32 @@ private fun PositionCard(s: FieldState, onOpenMap: () -> Unit) {
     }
 }
 
+/** New mesh messages; the whole card opens Mesh (a Material 3 clickable card, with an arrow to show it). */
 @Composable
 private fun MeshCard(onOpenMesh: () -> Unit) {
     val ctx = LocalContext.current
     val inbox = remember { MeshInbox.get(ctx) }
     val changes by inbox.changes.collectAsState()
-    var unread by remember { mutableStateOf<Pair<Int, MeshMessage?>>(0 to null) }
-    var access by remember { mutableStateOf(true) }
-    LaunchedEffect(changes) { unread = inbox.unread(); access = MeshInbox.accessGranted(ctx) }
-    Card(Modifier.fillMaxWidth().clickable(role = Role.Button, onClick = onOpenMesh)) {
-        Column(Modifier.padding(16.dp).heightIn(min = 48.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-            Text("Mesh", style = MaterialTheme.typography.titleMedium, modifier = Modifier.semantics { heading() })
-            Text(
-                HomeText.mesh(access, unread.first, unread.second?.sender),
-                style = MaterialTheme.typography.bodyLarge,
-                fontWeight = if (unread.first > 0) FontWeight.Bold else FontWeight.Normal,
-            )
+    // Null until the inbox is read: "No new messages" is never shown as a guess.
+    var state by remember { mutableStateOf<Triple<Boolean, Int, String?>?>(null) }
+    LaunchedEffect(changes) {
+        val unread = inbox.unread()
+        state = Triple(MeshInbox.accessGranted(ctx), unread.first, unread.second?.sender)
+    }
+    val st = state
+    val fresh = st != null && st.first && st.second > 0
+    Card(onClick = onOpenMesh, modifier = Modifier.fillMaxWidth()) {
+        Row(Modifier.padding(16.dp).heightIn(min = 48.dp), verticalAlignment = Alignment.CenterVertically) {
+            Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                Text("Mesh", style = MaterialTheme.typography.titleMedium)
+                Text(
+                    if (st == null) HomeText.MESH_CHECKING else HomeText.mesh(st.first, st.second, st.third),
+                    style = MaterialTheme.typography.bodyLarge,
+                    fontWeight = if (fresh) FontWeight.Bold else FontWeight.Normal,
+                    color = if (fresh) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurface,
+                )
+            }
+            Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, contentDescription = null, tint = MaterialTheme.colorScheme.onSurfaceVariant)
         }
     }
 }

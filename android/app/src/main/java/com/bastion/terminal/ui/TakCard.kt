@@ -57,11 +57,7 @@ fun TakCard() {
 
     Card(Modifier.fillMaxWidth()) {
         Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-            Text(
-                (if (state.connected) "● " else "○ ") + "Units and TAK",
-                style = MaterialTheme.typography.titleMedium,
-                color = if (state.connected) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurface,
-            )
+            StatusTitle("Units and TAK", state.connected, okWord = "connected", notWord = "not connected")
             Text(
                 when (state.state) {
                     "not_set_up" -> "Not set up. In Meshtastic → Settings → Advanced → TAK Server: switch on the server " +

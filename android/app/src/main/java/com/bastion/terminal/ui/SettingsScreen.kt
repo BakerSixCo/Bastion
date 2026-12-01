@@ -8,6 +8,10 @@ import android.content.Intent
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.size
+import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
@@ -43,6 +47,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.semantics.heading
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.ui.semantics.semantics
 import com.bastion.terminal.ai.AiState
 import com.bastion.terminal.device.DeviceManager
@@ -134,6 +139,9 @@ fun SettingsScreen(onClose: () -> Unit) {
             Section("Apps")
             AppsSettingsCard()
 
+            Section("Phone")
+            PhoneSettingsCard()
+
             Section("Device manager")
             AdminGate {
                 DeviceCard()
@@ -143,9 +151,11 @@ fun SettingsScreen(onClose: () -> Unit) {
             Section("Storage")
             val freeBytes = remember { StatFs(ctx.filesDir.path).availableBytes }
             StatusCard(
-                title = "Storage",
+                title = "Free space",
                 ok = freeBytes > 500_000_000L,
-                body = "${TextUtil.formatSize(freeBytes)} free in app storage.",
+                body = "${TextUtil.formatSize(freeBytes)} free in app storage." +
+                    if (freeBytes > 500_000_000L) "" else " Low: free some space before adding large files.",
+                okWord = "enough", notWord = "low",
             )
 
             Section("About")
@@ -179,39 +189,45 @@ private fun AdminGate(content: @Composable () -> Unit) {
     }
     var pin by remember { mutableStateOf("") }
     var note by remember { mutableStateOf<String?>(null) }
-    Card {
+    val unlock = {
+        if (pin.length >= 4) {
+            note = when (com.bastion.terminal.security.AppLock.confirm(ctx, pin)) {
+                com.bastion.terminal.security.AppLock.Result.OPEN -> { open = true; null }
+                com.bastion.terminal.security.AppLock.Result.LOCKED_OUT ->
+                    "Too many wrong tries. Wait ${com.bastion.terminal.security.AppLock.lockedForSeconds()} s."
+                else -> "Wrong PIN."
+            }
+            pin = ""
+        }
+    }
+    Card(Modifier.fillMaxWidth()) {
         Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
             Text("Enter the app PIN to change how BASTION manages this phone.", style = MaterialTheme.typography.bodyMedium)
             androidx.compose.material3.OutlinedTextField(
                 value = pin,
-                onValueChange = { v -> pin = v.filter { it.isDigit() }.take(12) },
+                onValueChange = { v -> pin = v.filter { it.isDigit() }.take(12); if (pin.isNotEmpty()) note = null },
                 label = { Text("App PIN") },
                 singleLine = true,
+                isError = note != null,
+                supportingText = note?.let { n -> { Text(n) } },
+                keyboardActions = androidx.compose.foundation.text.KeyboardActions(onDone = { unlock() }),
                 visualTransformation = androidx.compose.ui.text.input.PasswordVisualTransformation(),
                 keyboardOptions = androidx.compose.foundation.text.KeyboardOptions(
                     keyboardType = androidx.compose.ui.text.input.KeyboardType.NumberPassword,
+                    imeAction = androidx.compose.ui.text.input.ImeAction.Done,
                 ),
                 modifier = Modifier.fillMaxWidth(),
             )
-            OutlinedButton(
+            androidx.compose.material3.Button(
                 enabled = pin.length >= 4,
                 modifier = Modifier.heightIn(min = 48.dp),
-                onClick = {
-                    note = when (com.bastion.terminal.security.AppLock.confirm(ctx, pin)) {
-                        com.bastion.terminal.security.AppLock.Result.OPEN -> { open = true; null }
-                        com.bastion.terminal.security.AppLock.Result.LOCKED_OUT ->
-                            "Too many wrong tries. Wait ${com.bastion.terminal.security.AppLock.lockedForSeconds()} s."
-                        else -> "Wrong PIN."
-                    }
-                    pin = ""
-                },
+                onClick = { unlock() },
             ) { Text("Unlock") }
-            note?.let { Text(it, color = MaterialTheme.colorScheme.error, style = MaterialTheme.typography.bodySmall) }
         }
     }
 }
 
-/** Apps on Home, and Android's own settings ("Phone settings": the phone's settings app, not BASTION's). */
+/** The apps on Home: the kit apps and the ones the user added (also removable in Home's edit mode). */
 @Composable
 private fun AppsSettingsCard() {
     val ctx = LocalContext.current
@@ -220,7 +236,7 @@ private fun AppsSettingsCard() {
     val added = remember(tick) {
         DeviceManager.addedApps(ctx).map { DeviceManager.appLabel(ctx, it) to it }.sortedBy { it.first.lowercase() }
     }
-    Card {
+    Card(Modifier.fillMaxWidth()) {
         Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
             Text("Kit apps", style = MaterialTheme.typography.titleSmall)
             COMPANION_APPS.forEach { choices ->
@@ -241,6 +257,26 @@ private fun AppsSettingsCard() {
                     }
                 }
             }
+            note?.let { Text(it, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant) }
+        }
+    }
+}
+
+/**
+ * Android's own settings. Named "Phone settings" everywhere and said to be Android's, so it is never taken for
+ * BASTION's settings (owner 12-01; Nielsen's consistency heuristic: one name per thing).
+ */
+@Composable
+private fun PhoneSettingsCard() {
+    val ctx = LocalContext.current
+    var note by remember { mutableStateOf<String?>(null) }
+    Card(Modifier.fillMaxWidth()) {
+        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            Text(
+                "Wi-Fi, Bluetooth, display and sound are in Android's own settings, outside BASTION. " +
+                    "BASTION's settings are this screen.",
+                style = MaterialTheme.typography.bodyMedium,
+            )
             OutlinedButton(
                 modifier = Modifier.heightIn(min = 48.dp),
                 onClick = {
@@ -254,12 +290,7 @@ private fun AppsSettingsCard() {
                     }
                 },
             ) { Text("Phone settings") }
-            Text(
-                "Android's own settings: Wi-Fi, Bluetooth, display, sound.",
-                style = MaterialTheme.typography.bodySmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-            )
-            note?.let { Text(it, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant) }
+            note?.let { Text(it, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.error) }
         }
     }
 }
@@ -273,7 +304,7 @@ private val KIT_NAMES = mapOf(
 private fun AboutCard() {
     val ctx = LocalContext.current
     val info = remember { runCatching { ctx.packageManager.getPackageInfo(ctx.packageName, 0) }.getOrNull() }
-    Card {
+    Card(Modifier.fillMaxWidth()) {
         Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
             Text("BASTION ${info?.versionName.orEmpty()}", style = MaterialTheme.typography.titleMedium)
             Text("Backcountry AI & Situational Terminal for Information & Off-grid Networking.", style = MaterialTheme.typography.bodyMedium)
@@ -286,21 +317,43 @@ private fun AboutCard() {
     }
 }
 
+/**
+ * A card title with its state: a check when it is ready, an open ring when it is not. The state is an icon and a
+ * spoken word ([okWord] / [notWord]), not a "●" glyph (TalkBack read that as "black circle") and never colour alone.
+ */
 @Composable
-private fun StatusCard(title: String, ok: Boolean, body: String) {
-    Card {
+internal fun StatusTitle(title: String, ok: Boolean, okWord: String = "ready", notWord: String = "not set up") {
+    Row(
+        Modifier.semantics(mergeDescendants = true) { stateDescription = if (ok) okWord else notWord },
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(8.dp),
+    ) {
+        androidx.compose.material3.Icon(
+            if (ok) androidx.compose.material.icons.Icons.Filled.CheckCircle else BastionIcons.Ring,
+            contentDescription = null,
+            tint = if (ok) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurfaceVariant,
+            modifier = Modifier.size(20.dp),
+        )
+        Text(
+            title,
+            style = MaterialTheme.typography.titleMedium,
+            color = if (ok) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurface,
+        )
+    }
+}
+
+@Composable
+private fun StatusCard(title: String, ok: Boolean, body: String, okWord: String = "ready", notWord: String = "not set up") {
+    Card(Modifier.fillMaxWidth()) {
         Column(Modifier.padding(16.dp)) {
-            Text(
-                (if (ok) "● " else "○ ") + title,
-                style = MaterialTheme.typography.titleMedium,
-                color = if (ok) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurface,
-            )
+            StatusTitle(title, ok, okWord, notWord)
             Spacer(Modifier.height(4.dp))
             Text(body, style = MaterialTheme.typography.bodyMedium)
         }
     }
 }
 
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun LocalAiCard() {
     val ctx = LocalContext.current
@@ -316,11 +369,7 @@ private fun LocalAiCard() {
     Card {
         Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
             val ok = state is AiState.Ready || state is AiState.Loaded
-            Text(
-                (if (ok) "● " else "○ ") + "Local AI",
-                style = MaterialTheme.typography.titleMedium,
-                color = if (ok) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurface,
-            )
+            StatusTitle("Local AI", ok, okWord = "ready", notWord = "not ready")
             Text(localAiBody(state), style = MaterialTheme.typography.bodyMedium)
             (state as? AiState.Importing)?.let { s ->
                 val total = s.totalBytes
@@ -331,7 +380,7 @@ private fun LocalAiCard() {
                 }
             }
             if (state is AiState.Loading) LinearProgressIndicator(Modifier.fillMaxWidth())
-            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 OutlinedButton(
                     enabled = !busy,
                     onClick = {
@@ -379,7 +428,7 @@ private fun LocalAiCard() {
                     ModelBackend.GPU -> "GPU only"
                     ModelBackend.CPU -> "CPU only"
                 }, style = MaterialTheme.typography.bodySmall)
-                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     ModelBackend.entries.forEach { b ->
                         FilterChip(
                             selected = backend == b,
@@ -415,6 +464,7 @@ private fun localAiBody(s: AiState): String = when (s) {
     is AiState.Failed -> s.reason + (s.file?.let { " File: ${it.name}." } ?: "")
 }
 
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun ZimCard() {
     val ctx = LocalContext.current
@@ -441,11 +491,7 @@ private fun ZimCard() {
     Card {
         Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
             val ok = state is ZimState.Ready
-            Text(
-                (if (ok) "● " else "○ ") + "Offline reference (ZIM)",
-                style = MaterialTheme.typography.titleMedium,
-                color = if (ok) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurface,
-            )
+            StatusTitle("Offline reference (ZIM)", ok, okWord = "ready", notWord = "not ready")
             when (val s = state) {
                 is ZimState.Ready -> {
                     Text(
@@ -491,7 +537,7 @@ private fun ZimCard() {
                 else LinearProgressIndicator(Modifier.fillMaxWidth())
             }
             if (state is ZimState.Opening) LinearProgressIndicator(Modifier.fillMaxWidth())
-            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 OutlinedButton(enabled = !busy, onClick = { pick(false) }) { Text("Add ZIM") }
                 if (sd != null) OutlinedButton(enabled = !busy, onClick = { pick(true) }) { Text("Add to SD card") }
                 TextButton(enabled = !busy, onClick = {
