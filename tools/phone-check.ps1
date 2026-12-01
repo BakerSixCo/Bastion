@@ -89,6 +89,14 @@ $mapKit = @($packs | Where-Object { -not ($packs.BaseName -contains "$($_.BaseNa
 $mapPhone = [int](A shell "ls $media/maps/*.bmap 2>/dev/null | wc -l")
 Check 'Map packs' ($mapPhone -ge 1 -and $mapPhone -ge $mapKit) "$mapKit from tools\maps" "$mapPhone"
 
+# Privacy (found 11-30: BastionZim / BastionAI logged the user's question words and article titles). Debug builds
+# may log for evals; a release build must not put question text in the system log.
+$debuggable = $perms -match 'flags=\[[^\]]*DEBUGGABLE'
+$leaks = A shell 'logcat -d -s BastionZim:I BastionAI:I'
+$leaky = $leaks -match 'query=\[|titleLookup|zimArticles='
+if ($debuggable) { Info 'Question text in log' ("debug build: " + $(if ($leaky) { 'present (allowed in debug only)' } else { 'none seen' })) }
+else { Check 'Question text in log' (-not $leaky) 'release build logs no question words or titles' }
+
 $df = (A shell df -h /data) -split "`n" | Select-Object -Last 1
 Info 'Storage' ($df -replace '\s+', ' ')
 
