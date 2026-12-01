@@ -96,7 +96,7 @@ fun SettingsScreen(onClose: () -> Unit) {
     androidx.compose.material3.Scaffold(
         topBar = {
             androidx.compose.material3.TopAppBar(
-                title = { Text("Settings") },
+                title = { Text("Settings", Modifier.semantics { heading() }) },
                 navigationIcon = {
                     androidx.compose.material3.IconButton(onClick = onClose) {
                         androidx.compose.material3.Icon(
@@ -176,15 +176,25 @@ private fun Section(title: String) {
 }
 
 /**
- * Shows [content] only after the app PIN is typed again, when one is set (like Android's "confirm your PIN" before
- * security settings). Never wipes ([com.bastion.terminal.security.AppLock.confirm]). Unlocked until Settings closes.
+ * Shows [content] only after the owner proves who they are, like Android's own "confirm your PIN" before security
+ * settings: the app PIN when one is set (never wipes, [com.bastion.terminal.security.AppLock.confirm]); otherwise the
+ * phone's own screen lock (Android's BiometricPrompt, [ScreenLockGate]); with neither, the controls are open and the
+ * card says plainly that anyone holding the phone can change them. Unlocked until Settings closes.
  */
 @Composable
 private fun AdminGate(content: @Composable () -> Unit) {
     val ctx = LocalContext.current
-    var open by remember { mutableStateOf(!com.bastion.terminal.security.AppLock.hasAppPin(ctx)) }
+    val gate = remember { AdminGateKind.of(com.bastion.terminal.security.AppLock.hasAppPin(ctx), screenLockSet(ctx)) }
+    var open by remember { mutableStateOf(gate == AdminGateKind.NONE) }
     if (open) {
+        if (gate == AdminGateKind.NONE) {
+            Text(AdminGateKind.NO_LOCK_WARNING, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.error)
+        }
         content()
+        return
+    }
+    if (gate == AdminGateKind.SCREEN_LOCK) {
+        ScreenLockGate(onOpen = { open = true })
         return
     }
     var pin by remember { mutableStateOf("") }
@@ -225,6 +235,73 @@ private fun AdminGate(content: @Composable () -> Unit) {
             ) { Text("Unlock") }
         }
     }
+}
+
+/** Which check guards the device-manager controls (AdminGateTest). */
+internal enum class AdminGateKind {
+    APP_PIN, SCREEN_LOCK, NONE;
+
+    companion object {
+        fun of(appPin: Boolean, screenLock: Boolean): AdminGateKind = when {
+            appPin -> APP_PIN
+            screenLock -> SCREEN_LOCK
+            else -> NONE
+        }
+
+        const val NO_LOCK_WARNING = "No app PIN or screen lock is set, so anyone holding this phone can change these. " +
+            "Set an app PIN under Security."
+    }
+}
+
+private fun screenLockSet(c: android.content.Context): Boolean =
+    runCatching { c.getSystemService(android.app.KeyguardManager::class.java)?.isDeviceSecure == true }.getOrDefault(false)
+
+/**
+ * The phone's own screen lock (fingerprint, face or the phone's PIN), through Android's BiometricPrompt, the platform's
+ * standard way to confirm the owner. Android draws the prompt; BASTION never sees the PIN.
+ */
+@Composable
+private fun ScreenLockGate(onOpen: () -> Unit) {
+    val ctx = LocalContext.current
+    var note by remember { mutableStateOf<String?>(null) }
+    Card(Modifier.fillMaxWidth()) {
+        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            Text("Confirm your screen lock to change how BASTION manages this phone.", style = MaterialTheme.typography.bodyMedium)
+            androidx.compose.material3.Button(
+                modifier = Modifier.heightIn(min = 48.dp),
+                onClick = {
+                    note = null
+                    val activity = ctx.findActivity()
+                    if (activity == null) note = "Could not show the screen lock here." else confirmScreenLock(activity, onOpen) { note = it }
+                },
+            ) { Text("Confirm screen lock") }
+            note?.let { Text(it, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.error) }
+        }
+    }
+}
+
+private fun confirmScreenLock(activity: android.app.Activity, onOk: () -> Unit, onFail: (String) -> Unit) {
+    val b = android.hardware.biometrics.BiometricPrompt.Builder(activity)
+        .setTitle("Device manager")
+        .setSubtitle("Confirm it is you")
+    if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.R) {
+        b.setAllowedAuthenticators(
+            android.hardware.biometrics.BiometricManager.Authenticators.BIOMETRIC_STRONG or
+                android.hardware.biometrics.BiometricManager.Authenticators.DEVICE_CREDENTIAL,
+        )
+    } else {
+        @Suppress("DEPRECATION") b.setDeviceCredentialAllowed(true)
+    }
+    runCatching {
+        b.build().authenticate(
+            android.os.CancellationSignal(), activity.mainExecutor,
+            object : android.hardware.biometrics.BiometricPrompt.AuthenticationCallback() {
+                override fun onAuthenticationSucceeded(result: android.hardware.biometrics.BiometricPrompt.AuthenticationResult?) = onOk()
+                override fun onAuthenticationError(errorCode: Int, errString: CharSequence?) =
+                    onFail(errString?.toString()?.takeIf { it.isNotBlank() } ?: "Not confirmed.")
+            },
+        )
+    }.onFailure { onFail("Could not show the screen lock here.") }
 }
 
 /** The apps on Home: the kit apps and the ones the user added (also removable in Home's edit mode). */

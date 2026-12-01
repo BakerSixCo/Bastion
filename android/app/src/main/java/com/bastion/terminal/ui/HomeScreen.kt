@@ -1,14 +1,11 @@
 package com.bastion.terminal.ui
 
-import android.Manifest
 import android.content.Context
 import android.content.Intent
 import android.content.IntentFilter
 import android.location.LocationManager
 import android.os.BatteryManager
 import android.os.SystemClock
-import androidx.activity.compose.rememberLauncherForActivityResult
-import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
@@ -18,6 +15,7 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.imePadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.text.KeyboardActions
@@ -82,29 +80,32 @@ fun HomeScreen(
     onOpenMesh: () -> Unit = {},
     onAsk: (String) -> Unit = {},
     onMessage: (String) -> Unit = {},
+    onUndoable: (String, () -> Unit) -> Unit = { m, _ -> onMessage(m) },
 ) {
     val field = rememberFieldState()
     val act: @Composable () -> Unit = {
         EmergencySection(onEmergency)
         StatusLine(field)
-        AppsGrid(onMessage = onMessage)
+        AppsGrid(onMessage = onMessage, onUndoable = onUndoable)
     }
     val know: @Composable () -> Unit = {
-        PositionCard(field, onOpenMap)
+        PositionCard(field, onOpenMap, onMessage)
         MeshCard(onOpenMesh)
         QuickAsk(onAsk)
     }
     val gap = Arrangement.spacedBy(16.dp)
     BoxWithConstraints(modifier.fillMaxSize()) {
+        // imePadding: the keyboard shortens the scrolling area instead of covering the Ask box at the bottom (the app
+        // shell marks the bars' space as used, so only the part of the keyboard above them is added).
         // Material 3 window size classes: from 600 dp wide (a phone sideways, a tablet) two panes, so the emergency
         // button and the position are both on screen without scrolling.
         if (maxWidth >= 600.dp) {
-            Row(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(16.dp), horizontalArrangement = gap) {
+            Row(Modifier.fillMaxSize().imePadding().verticalScroll(rememberScrollState()).padding(16.dp), horizontalArrangement = gap) {
                 Column(Modifier.weight(1f), verticalArrangement = gap) { act() }
                 Column(Modifier.weight(1f), verticalArrangement = gap) { know() }
             }
         } else {
-            Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(16.dp), verticalArrangement = gap) {
+            Column(Modifier.fillMaxSize().imePadding().verticalScroll(rememberScrollState()).padding(16.dp), verticalArrangement = gap) {
                 act()
                 know()
             }
@@ -170,8 +171,9 @@ private fun StatusItem(text: String, warn: Boolean = false) {
 
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
-private fun PositionCard(s: FieldState, onOpenMap: () -> Unit) {
+private fun PositionCard(s: FieldState, onOpenMap: () -> Unit, onMessage: (String) -> Unit) {
     val p = s.position
+    val ctx = LocalContext.current
     Card(Modifier.fillMaxWidth()) {
         Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
             Text(HomeText.positionTitle(p), style = MaterialTheme.typography.titleMedium, modifier = Modifier.semantics { heading() })
@@ -188,13 +190,25 @@ private fun PositionCard(s: FieldState, onOpenMap: () -> Unit) {
                 Text(p.main, style = MaterialTheme.typography.titleLarge)
             }
             Text(p.detail, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            if (!s.permission && s.locationBlocked) {
+                Text(LocationPermission.BLOCKED_HELP, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            }
             FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 if (!s.permission) {
-                    FilledTonalButton(onClick = s.askPermission, modifier = Modifier.heightIn(min = 48.dp)) { Text("Allow GPS") }
+                    FilledTonalButton(onClick = s.askPermission, modifier = Modifier.heightIn(min = 48.dp)) {
+                        Text(LocationPermission.action(s.locationBlocked))
+                    }
                 } else if (!s.gpsOn) {
                     FilledTonalButton(onClick = { s.openLocationSettings() }, modifier = Modifier.heightIn(min = 48.dp)) { Text("Turn on Location") }
                 }
                 TextButton(onClick = onOpenMap, modifier = Modifier.heightIn(min = 48.dp)) { Text("Open map") }
+                if (p.grid) {
+                    // A grid is read out or typed elsewhere (ATAK, a message): copy it, with its age when it is old.
+                    TextButton(
+                        onClick = { HomeClipboard.copy(ctx, HomeText.gridToCopy(p))?.let(onMessage) },
+                        modifier = Modifier.heightIn(min = 48.dp),
+                    ) { Text("Copy grid") }
+                }
             }
         }
     }
@@ -253,6 +267,8 @@ private class FieldState(
     val gpsOn: Boolean,
     val position: HomeText.Position,
     val now: Long,
+    /** Turned down for good: "Allow GPS" opens BASTION's page in Phone settings ([rememberLocationAsk]). */
+    val locationBlocked: Boolean,
     val askPermission: () -> Unit,
     val openLocationSettings: () -> Unit,
 )
@@ -265,10 +281,7 @@ private fun rememberFieldState(): FieldState {
     var permission by remember { mutableStateOf(loc.hasPermission()) }
     var gpsOn by remember { mutableStateOf(gpsEnabled(ctx)) }
     var now by remember { mutableLongStateOf(SystemClock.elapsedRealtime()) }
-    val ask = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
-        permission = granted
-        if (granted) loc.start()
-    }
+    val ask = rememberLocationAsk(onGranted = { permission = true; loc.start() })
     LaunchedEffect(Unit) {
         while (true) {
             permission = loc.hasPermission()
@@ -281,7 +294,8 @@ private fun rememberFieldState(): FieldState {
     val age = fix?.let { f -> f.elapsedMs?.let { now - it } ?: (System.currentTimeMillis() - f.time) }
     return FieldState(
         permission, gpsOn, HomeText.position(permission, gpsOn, fix, age), now,
-        askPermission = { ask.launch(Manifest.permission.ACCESS_FINE_LOCATION) },
+        locationBlocked = ask.blocked,
+        askPermission = { ask.ask() },
         openLocationSettings = {
             runCatching {
                 ctx.startActivity(Intent(android.provider.Settings.ACTION_LOCATION_SOURCE_SETTINGS).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
@@ -302,4 +316,23 @@ private fun batteryOf(c: Context): Pair<Int?, Boolean> {
     val status = i.getIntExtra(BatteryManager.EXTRA_STATUS, -1)
     val pct = if (level >= 0 && scale > 0) level * 100 / scale else null
     return pct to (status == BatteryManager.BATTERY_STATUS_CHARGING || status == BatteryManager.BATTERY_STATUS_FULL)
+}
+
+/**
+ * Copies text to the clipboard. Android 13 and later show their own "Copied" confirmation, so BASTION says nothing
+ * there (Android's guidance: no duplicate notice); before 13 it returns a short message for the snackbar.
+ */
+private object HomeClipboard {
+    fun copy(c: Context, text: String?): String? {
+        if (text == null) return null
+        val ok = runCatching {
+            (c.getSystemService(Context.CLIPBOARD_SERVICE) as android.content.ClipboardManager)
+                .setPrimaryClip(android.content.ClipData.newPlainText("MGRS grid", text))
+        }.isSuccess
+        return when {
+            !ok -> "Could not copy the grid."
+            android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.TIRAMISU -> null
+            else -> "Grid copied."
+        }
+    }
 }

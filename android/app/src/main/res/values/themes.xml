@@ -1,8 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <style name="Theme.Bastion" parent="android:Theme.Material.NoActionBar">
-        <item name="android:windowBackground">#0E120F</item>
-        <item name="android:statusBarColor">#0E120F</item>
-        <item name="android:navigationBarColor">#0E120F</item>
+    <!-- Day: matches BastionTheme's light scheme, so the first frame is not a dark flash (values-night has the night one).
+         Settings → Screen can override the phone's setting; Theme.kt then sets the bar icons. -->
+    <style name="Theme.Bastion" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#F7F9F2</item>
+        <item name="android:statusBarColor">#F7F9F2</item>
+        <item name="android:navigationBarColor">#F7F9F2</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
     </style>
 </resources>

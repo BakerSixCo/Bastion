@@ -77,6 +77,18 @@ class HomeTextTest {
         }
     }
 
+    /** A copied grid that is not current carries its age, so it is never pasted somewhere as where you are now. */
+    @Test
+    fun aCopiedOldGridSaysHowOld() {
+        val fresh = HomeText.position(true, true, boise, 12_000)
+        assertEquals(fresh.main, HomeText.gridToCopy(fresh))
+        val stale = HomeText.position(true, true, boise, 10 * 60_000L)
+        assertEquals("${stale.main} (last fix 10 min ago)", HomeText.gridToCopy(stale))
+        val off = HomeText.position(true, gpsOn = false, fix = boise, ageMs = 3 * 3_600_000L)
+        assertEquals("${off.main} (last fix 3 h ago)", HomeText.gridToCopy(off))
+        assertEquals("no grid, nothing to copy", null, HomeText.gridToCopy(HomeText.position(true, true, null, null)))
+    }
+
     @Test
     fun aGridIsSpokenOneCharacterAtATime() {
         assertEquals("1 1 T N K 6 4 3 6 2 9 4 8", HomeText.spokenGrid("11T NK 6436 2948"))

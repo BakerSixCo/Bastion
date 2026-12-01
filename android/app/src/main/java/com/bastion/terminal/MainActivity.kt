@@ -11,6 +11,7 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         com.bastion.terminal.ui.ScreenTurn.apply(this)
+        com.bastion.terminal.ui.ThemeChoice.load(this)
         setContent {
             BastionTheme {
                 BastionApp()

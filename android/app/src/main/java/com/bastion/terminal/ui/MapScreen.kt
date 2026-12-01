@@ -244,9 +244,8 @@ private fun MapView(store: MapPacks, packs: List<MapPack>, modifier: Modifier) {
     val location = remember { LocationSource.get(ctx) }
     val fix by location.fix.collectAsState()
     var hasGps by remember { mutableStateOf(location.hasPermission()) }
-    val askGps = androidx.activity.compose.rememberLauncherForActivityResult(
-        androidx.activity.result.contract.ActivityResultContracts.RequestPermission()
-    ) { hasGps = it; if (it) location.start() }
+    // Precise and approximate together (Android 12+ drops a request for precise alone); Phone settings once turned down.
+    val askGps = rememberLocationAsk(onGranted = { hasGps = true })
     LaunchedEffect(hasGps) { if (hasGps) location.start() }
     val contacts by remember { LinkClient.get(ctx) }.contacts.collectAsState()
 
@@ -634,7 +633,8 @@ private fun MapView(store: MapPacks, packs: List<MapPack>, modifier: Modifier) {
             FilledTonalButton(onClick = { showGoTo = true }) { Text("Go to") }
             FilledTonalButton(onClick = {
                 val f = fix
-                if (!hasGps) askGps.launch(android.Manifest.permission.ACCESS_FINE_LOCATION)
+                if (!hasGps) hasGps = location.hasPermission()   // allowed in Phone settings since
+                if (!hasGps) { if (askGps.blocked) routeNote = LocationPermission.BLOCKED_HELP; askGps.ask() }
                 else if (f != null && store.covers(f.lat, f.lon)) { cx = Geo.x(f.lon); cy = Geo.y(f.lat); if (zoom < 14) zoom = 14.0.coerceAtMost(maxZoom) }
                 else routeNote = if (f == null) "No GPS position yet. Outdoors it can take a minute." else "You are off the maps on this phone."
             }) { Text("Me") }

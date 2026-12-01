@@ -106,7 +106,8 @@ private fun ReaderLayout(title: String?, provenance: String?, text: String?, que
                 TextUtil.stripHeadings(if (truncated) body.take(MAX_DISPLAY_CHARS) else body)
             }
             val ranges = remember(display, query) { TextUtil.highlightRanges(display, query) }
-            val annotated = remember(display, ranges) {
+            val highlight = HighlightColor   // follows the day/night scheme
+            val annotated = remember(display, ranges, highlight) {
                 buildAnnotatedString {
                     append(display)
                     for (h in headingRanges) {
@@ -114,7 +115,7 @@ private fun ReaderLayout(title: String?, provenance: String?, text: String?, que
                     }
                     for (r in ranges) {
                         addStyle(
-                            SpanStyle(color = HighlightColor, fontWeight = FontWeight.Bold),
+                            SpanStyle(color = highlight, fontWeight = FontWeight.Bold),
                             r.first,
                             r.last + 1,
                         )
