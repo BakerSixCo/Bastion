@@ -13,7 +13,7 @@ Milestone 4; nothing here re-opens the discarded 12V bus or home automation.
 | Mini PC terminal (MeLE/N150, Pelican 1500) | **Replaced** by an Android phone (model not yet selected) |
 | Jackery 300-class + SolarSaga 100W | **Owned** (confirmed by owner, 30 Jul 2026 session). Kit power module; the phone runs on its own battery |
 | Starlink Mini | **Owned** (same confirmation). Optional uplink, own case; irrelevant to field-mode software |
-| Wio Tracker L1 Pro, Baofeng/Wouxun handhelds, RTL-SDR v4, switched USB hub | **Planned, not verified owned.** Verify inventory before any test that assumes them |
+| Baofeng/Wouxun handhelds, RTL-SDR v4, switched USB hub (Wio Tracker L1 Pro: 2 ordered, see Hardware) | **Planned, not verified owned.** Verify inventory before any test that assumes them |
 | Kiwix / local AI / library | **Carried over** as Android components (see reuse assessment) |
 | Home Assistant / home agent / N.O.M.A.D. stack | **Dropped** — out of scope |
 | Nested Faraday-bag EMP doctrine | **Carried over** as a physical requirement; never a software claim |
@@ -60,9 +60,13 @@ endpoint later, subject to its actual TAK/Meshtastic app capabilities).
 | 12 GB kit phone | Samsung Galaxy S24+, 12 GB RAM / 256 GB, black | $374 | Chip (U.S. units are Snapdragon 8 Gen 3; others Exynos 2400); Android/One UI version; GPU (OpenCL) backend; Gemma 4 E4B fits; factory reset, no Google or Samsung account before device-owner setup. No microSD slot. |
 | 8 GB test phone | Google Pixel 9a, 8 GB RAM / 256 GB, Iris | $370 | Tensor G4; whether the GPU backend loads or BASTION falls back to CPU; Gemma 4 E2B at the 8 GB floor. No microSD slot. |
 
-LoRa radios for Meshtastic: ordered 2026-11-26, in transit (model to record on arrival; verify
-hardware, firmware and US 915 MHz region before configuring). The first tests on them replace
-"simulated radio" with "tested on named physical hardware".
+LoRa radios for Meshtastic: ordered 2026-11-26, in transit: **2× Seeed Wio Tracker L1 Pro** (owner 12-01; nRF52840 +
+SX1262, GPS, OLED, battery, case, Meshtastic pre-installed). Verify hardware, firmware and US 915 MHz region before
+configuring. The first tests on them replace "simulated radio" with "tested on named physical hardware". Plan
+(12-01): they are the phones' Bluetooth radios (Meshtastic app + TAK); pod development starts by plugging one into the
+S24+ over USB while the Meshtastic app is disconnected from it, the other as the far radio. The full setup (both
+paths at once on each phone) needs two more pod radios (same model) and USB-C data cables, bought once the pod software
+passes on one. The L1 is not on Reticulum's RNode list: a Reticulum test needs a listed board (e.g. RAK4631).
 
 Neither phone has a microSD slot: references, maps and models go in the 256 GB internal storage
 (enough for the current kit: about 12 GB of references, 2.6 GB model, state map packs of 0.8–1.7 GB
