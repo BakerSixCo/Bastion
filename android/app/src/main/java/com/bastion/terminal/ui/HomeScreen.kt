@@ -4,7 +4,9 @@ import android.content.ActivityNotFoundException
 import android.os.StatFs
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
+import android.content.Intent
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -118,6 +120,8 @@ fun HomeScreen(modifier: Modifier = Modifier, onEmergency: () -> Unit = {}) {
 
         DeviceCard()
         OutlinedButton(onClick = { showPhoneCheck = true }) { Text("Phone check") }
+
+        PhoneAndTextCard()
 
         Card {
             Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
@@ -390,6 +394,46 @@ private fun ZimCard() {
             message?.let {
                 Text(it, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
+        }
+    }
+}
+
+/**
+ * Calls and texts go through the phone's own Phone and Messages apps; BASTION never dials or sends SMS itself. BASTION
+ * is the home screen on a set-up phone, so these buttons are how someone reaches them (owner on the S24+, 11-30).
+ */
+@Composable
+private fun PhoneAndTextCard() {
+    val ctx = LocalContext.current
+    var missing by remember { mutableStateOf<String?>(null) }
+    fun open(intent: Intent, what: String) {
+        missing = try {
+            ctx.startActivity(intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)); null
+        } catch (_: ActivityNotFoundException) {
+            "No $what app is available on this phone."
+        } catch (_: SecurityException) {
+            "No $what app is available on this phone."
+        }
+    }
+    Card {
+        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            Text("Phone and texts", style = MaterialTheme.typography.titleMedium)
+            Text(
+                "Opens this phone's own Phone and Messages apps. They need a cell signal; BASTION does not call or text.",
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+            Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                OutlinedButton(
+                    onClick = { open(Intent(Intent.ACTION_DIAL), "phone") },
+                    modifier = Modifier.heightIn(min = 48.dp),
+                ) { Text("Phone") }
+                OutlinedButton(
+                    onClick = { open(Intent.makeMainSelectorActivity(Intent.ACTION_MAIN, Intent.CATEGORY_APP_MESSAGING), "messaging") },
+                    modifier = Modifier.heightIn(min = 48.dp),
+                ) { Text("Messages") }
+            }
+            missing?.let { Text(it, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.error) }
         }
     }
 }

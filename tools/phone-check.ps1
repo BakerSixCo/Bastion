@@ -58,6 +58,13 @@ Check 'Meshtastic installed' ($packages -match 'package:com\.geeksville\.mesh\b'
 Check 'ATAK-CIV installed' ($packages -match 'package:com\.atakmap\.app\.civ\b') 'com.atakmap.app.civ'
 Check 'Kiwix installed' ($packages -match 'package:org\.kiwix\.kiwixmobile') 'org.kiwix.kiwixmobile(.standalone)'
 Check 'Organic Maps absent' (-not ($packages -match 'organicmaps')) 'not a companion app since 11-25'
+# A BASTION phone is still a phone (S24+ 11-30: "Hide other apps" had hidden the dialer and messaging apps).
+$dial = A shell cmd package resolve-activity --brief -a android.intent.action.DIAL
+$text = A shell cmd package resolve-activity --brief -a android.intent.action.SENDTO -d smsto:0
+$sos = A shell cmd package resolve-activity --brief -a android.intent.action.CALL_EMERGENCY -d tel:911
+Check 'Phone app' ($dial -notmatch 'No activity found') 'something handles normal calls (dialer not hidden)' (($dial -split "`n")[-1])
+Check 'Messages app' ($text -notmatch 'No activity found') 'something handles texts (messaging not hidden)' (($text -split "`n")[-1])
+Check 'Emergency calls' ($sos -notmatch 'No activity found') 'the emergency call screen is reachable' (($sos -split "`n")[-1])
 
 # Permissions and access.
 $listeners = A shell settings get secure enabled_notification_listeners

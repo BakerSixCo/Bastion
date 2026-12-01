@@ -11,7 +11,10 @@ import android.content.Intent
 import android.content.IntentFilter
 import android.content.pm.PackageInstaller
 import android.content.pm.PackageManager
+import android.net.Uri
 import android.os.Build
+import android.provider.Telephony
+import android.telecom.TelecomManager
 import android.util.Log
 import java.io.File
 
@@ -98,15 +101,63 @@ val alias = ComponentName(c.packageName, c.packageName + ".HomeAlias")
             d.addPersistentPreferredActivity(a, home, alias)
             out += "BASTION is the home screen."
         }.onFailure { out += "Could not set the home screen: ${it.message}" }
-        runCatching {
-            d.setLockTaskPackages(a, (listOf(c.packageName) + COMPANIONS.keys + EXTRA_KIOSK).toTypedArray())
-        }
+        refreshKiosk(c)
         Log.i(TAG, out.joinToString(" | "))
         return out
     }
 
     /** Settings and the file picker stay reachable in kiosk mode (pairing a radio, importing files). */
     private val EXTRA_KIOSK = listOf("com.android.settings", "com.google.android.documentsui", "com.android.documentsui")
+
+    /** The apps kiosk mode allows: BASTION, its companions, Settings, the file picker and the phone's call and text apps. */
+    fun refreshKiosk(c: Context) {
+        if (!isOwner(c)) return
+        restorePhoneApps(c)
+        runCatching {
+            dpm(c).setLockTaskPackages(admin(c), (listOf(c.packageName) + COMPANIONS.keys + EXTRA_KIOSK + phoneApps(c)).toTypedArray())
+        }
+    }
+
+    /**
+     * The phone's own call, text and contacts apps. A BASTION phone is still a phone: these are never hidden and kiosk
+     * mode allows them (S24+ 11-30: "Hide other apps" had hidden the dialer and both messaging apps, so normal calls
+     * and texts stopped working). Found by what handles dialling and texting, plus the common package names, because
+     * an app that is already hidden no longer answers those queries.
+     */
+    fun phoneApps(c: Context): Set<String> {
+        val pm = c.packageManager
+        val found = HashSet(KNOWN_PHONE_APPS)
+        listOf(
+            Intent(Intent.ACTION_DIAL),
+            Intent(Intent.ACTION_SENDTO, Uri.parse("smsto:")),
+            Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_APP_MESSAGING),
+            Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_APP_CONTACTS),
+        ).forEach { i -> runCatching { pm.queryIntentActivities(i, 0).mapTo(found) { it.activityInfo.packageName } } }
+        runCatching { c.getSystemService(TelecomManager::class.java)?.defaultDialerPackage }.getOrNull()?.let(found::add)
+        runCatching { Telephony.Sms.getDefaultSmsPackage(c) }.getOrNull()?.let(found::add)
+        return found
+    }
+
+    /** Brings back any call, text or contacts app an older BASTION hid (runs at every start through [refreshKiosk]). */
+    fun restorePhoneApps(c: Context): Int {
+        if (!isOwner(c)) return 0
+        val hidden = HashSet(hiddenApps(c))
+        val back = hidden.intersect(phoneApps(c)).count { pkg ->
+            runCatching { dpm(c).setApplicationHidden(admin(c), pkg, false) }.isSuccess.also { if (it) hidden -= pkg }
+        }
+        if (back > 0) {
+            hiddenPrefs(c).edit().putStringSet("hidden", hidden).apply()
+            Log.i(TAG, "brought back $back phone app(s)")
+        }
+        return back
+    }
+
+    internal val KNOWN_PHONE_APPS = setOf(
+        "com.samsung.android.dialer", "com.google.android.dialer", "com.android.dialer",
+        "com.samsung.android.messaging", "com.google.android.apps.messaging", "com.android.messaging",
+        "com.samsung.android.app.contacts", "com.google.android.contacts", "com.android.contacts",
+        "com.android.phone", "com.android.server.telecom", "com.samsung.android.incallui",
+    )
 
     /** Installs every .apk in the kit folder silently. Needs the device-manager role. */
     fun installKit(c: Context): List<String> {
@@ -157,13 +208,16 @@ val alias = ComponentName(c.packageName, c.packageName + ".HomeAlias")
      * hidden, not deleted (Android keeps them in a read-only area), which on
      * a dedicated device comes to the same thing. System parts without an
      * icon (keyboard, Bluetooth, the launcher that draws the recent-apps
-     * screen) are never touched. Also blocks adding accounts.
+     * screen) are never touched, and neither are the phone's call, text and contacts apps ([phoneApps]); any of
+     * those an older version hid are brought back. Also blocks adding accounts.
      */
     fun hideOtherApps(c: Context): String {
         if (!isOwner(c)) return "BASTION is not this phone's device manager, so it cannot hide apps."
-        val keep = ESSENTIAL + COMPANIONS.keys + c.packageName
+        val phone = phoneApps(c)
+        val keep = ESSENTIAL + COMPANIONS.keys + c.packageName + phone
         val launcher = Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_LAUNCHER)
         val withIcons = c.packageManager.queryIntentActivities(launcher, 0).map { it.activityInfo.packageName }.toSet()
+        restorePhoneApps(c)
         val hidden = HashSet(hiddenApps(c))
         var count = 0
         for (pkg in withIcons - keep) {
@@ -173,8 +227,9 @@ val alias = ComponentName(c.packageName, c.packageName + ".HomeAlias")
         }
         hiddenPrefs(c).edit().putStringSet("hidden", hidden).apply()
         runCatching { dpm(c).addUserRestriction(admin(c), android.os.UserManager.DISALLOW_MODIFY_ACCOUNTS) }
+        refreshKiosk(c)
         Log.i(TAG, "hid $count app(s)")
-        return "Hid $count app(s). ${hidden.size} hidden in total; adding accounts is blocked."
+        return "Hid $count app(s). ${hidden.size} hidden in total; Phone and Messages stay. Adding accounts is blocked."
     }
 
     /** Brings back every app BASTION hid and allows accounts again. */
