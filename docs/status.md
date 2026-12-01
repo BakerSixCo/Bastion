@@ -83,6 +83,18 @@ dialer). Fixed at the cause (`DeviceManager.phoneApps`, `restorePhoneApps`, `Pho
 Messages and Settings. On install, BASTION brought back 4 phone apps by itself. `phone-check.ps1` now checks dialling,
 texting and the emergency call screen: all automatic checks pass (build `464f0013`).
 
+**App store (tested on Galaxy S24+, 2026-12-01):** the owner chose F-Droid over the Play Store (no Google account,
+which "Hide other apps" blocks). Kit item `app-fdroid`: F-Droid 2.0.3, downloaded from f-droid.org/repo and checked
+two ways (good PGP signature from F-Droid's admin key `37D2…2E89`; APK signing certificate `43238d…ccab`, as F-Droid
+publishes). It is a companion app (never hidden, allowed in kiosk), and kiosk now allows Android's install screen (the
+S24+ was locked, which would have blocked every install). Installed with adb; BASTION's own "Install kit apps" path
+was not used for it. With the phone locked to BASTION, F-Droid opened and asked for notification permission ("Apply
+setup" grants it). Home has **Add app**: the user adds installed apps, which are then never hidden and allowed in kiosk
+(`AppStoreKeptTest`, JVM 282/0). `phone-check.ps1` checks F-Droid and the install screen: all pass (build `aad99e1e`).
+**Not tested:** installing an app through F-Droid (needs internet or a nearby phone, and the user allowing F-Droid to
+install apps), and the Add app screen on a device (the S24+ was on its lock screen; the emulator is 96% full and
+refused the install).
+
 ### Cloud build session (2026-11-21, no emulator)
 
 | Claim | Status |

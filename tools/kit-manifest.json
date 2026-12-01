@@ -63,6 +63,18 @@
       "note": "Kiwix Android 4.0.1 standalone (package org.kiwix.kiwixmobile.standalone). Optional: BASTION searches ZIM files itself."
     },
     {
+      "id": "app-fdroid",
+      "title": "App: F-Droid (app store for free, open-source apps; no account)",
+      "kind": "app",
+      "default": true,
+      "file": "org.fdroid.fdroid_2000053.apk",
+      "url": "https://f-droid.org/repo/org.fdroid.fdroid_2000053.apk",
+      "sha256": "dac55a0d17b1edf7e7286b48cfbd70c7c52fbb32a00af062c68830a437c47959",
+      "bytes": 12774751,
+      "licence": "GPL-3.0-or-later",
+      "note": "F-Droid 2.0.3 (package org.fdroid.fdroid), the version f-droid.org suggested on 2026-12-01. Checked 12-01: good PGP signature (.apk.asc) from F-Droid <admin@f-droid.org>, key 37D2 C987 89D8 3119 4839 4E3E 41E7 044E 1DBA 2E89, and APK signing certificate SHA-256 43238d512c1e5eb2d6569f4a3afbf5523418b82e0a3ed1552770abb9a9c9ccab, both as published at f-droid.org/docs/Release_Channels_and_Signing_Keys. The owner chose it over the Play Store (11-30), which needs a Google account. Installing apps needs internet, or Nearby swap with another phone."
+    },
+    {
       "id": "ref-mechanics",
       "title": "Reference: Motor Vehicle Mechanics Q&A (Stack Exchange)",
       "kind": "reference",

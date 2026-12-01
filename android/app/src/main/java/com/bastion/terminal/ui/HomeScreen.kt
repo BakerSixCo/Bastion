@@ -17,6 +17,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Card
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
@@ -40,6 +41,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import com.bastion.terminal.ai.AiState
+import com.bastion.terminal.device.DeviceManager
 import com.bastion.terminal.ai.LocalAi
 import com.bastion.terminal.kiwix.ZimLibrary
 import com.bastion.terminal.kiwix.ZimState
@@ -54,6 +56,7 @@ private val COMPANIONS = listOf(
     CompanionApp("Kiwix", "org.kiwix.kiwixmobile", "Offline ZIM library (Wikipedia and more)"),
     CompanionApp("Meshtastic", "com.geeksville.mesh", "LoRa mesh messaging — needs external radio hardware"),
     CompanionApp("ATAK-CIV", "com.atakmap.app.civ", "Tactical mapping"),
+    CompanionApp("F-Droid", "org.fdroid.fdroid", "App store for free, open-source apps — needs internet or another phone nearby"),
 )
 
 @Composable
@@ -406,9 +409,14 @@ private fun ZimCard() {
 private fun PhoneAndTextCard() {
     val ctx = LocalContext.current
     var missing by remember { mutableStateOf<String?>(null) }
-    fun open(intent: Intent, what: String) {
+    var tick by remember { mutableIntStateOf(0) }
+    var picking by remember { mutableStateOf(false) }
+    val added = remember(tick) {
+        DeviceManager.addedApps(ctx).map { DeviceManager.appLabel(ctx, it) to it }.sortedBy { it.first.lowercase() }
+    }
+    fun open(intent: Intent?, what: String) {
         missing = try {
-            ctx.startActivity(intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)); null
+            if (intent == null) "$what is not available on this phone." else { ctx.startActivity(intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)); null }
         } catch (_: ActivityNotFoundException) {
             "No $what app is available on this phone."
         } catch (_: SecurityException) {
@@ -438,7 +446,41 @@ private fun PhoneAndTextCard() {
                     modifier = Modifier.heightIn(min = 48.dp),
                 ) { Text("Settings") }
             }
-            missing?.let { Text(it, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.error) }
+            // Apps the user added: kept when other apps are hidden and allowed when the phone is locked to BASTION.
+            added.forEach { (label, pkg) ->
+                Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                    Text(label, Modifier.weight(1f), style = MaterialTheme.typography.bodyLarge)
+                    TextButton(
+                        onClick = { open(ctx.packageManager.getLaunchIntentForPackage(pkg), label) },
+                        modifier = Modifier.heightIn(min = 48.dp),
+                    ) { Text("Open") }
+                    TextButton(
+                        onClick = { missing = DeviceManager.removeApp(ctx, pkg); tick++ },
+                        modifier = Modifier.heightIn(min = 48.dp),
+                    ) { Text("Remove") }
+                }
+            }
+            OutlinedButton(onClick = { picking = true }, modifier = Modifier.heightIn(min = 48.dp)) { Text("Add app") }
+            missing?.let { Text(it, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant) }
         }
+    }
+    if (picking) {
+        val choices = remember { DeviceManager.addableApps(ctx) }
+        AlertDialog(
+            onDismissRequest = { picking = false },
+            title = { Text("Add an app") },
+            text = {
+                Column(Modifier.verticalScroll(rememberScrollState())) {
+                    if (choices.isEmpty()) Text("No other apps are installed. Install one with F-Droid first.")
+                    choices.forEach { (label, pkg) ->
+                        TextButton(
+                            onClick = { missing = DeviceManager.addApp(ctx, pkg); picking = false; tick++ },
+                            modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp),
+                        ) { Text(label, Modifier.fillMaxWidth()) }
+                    }
+                }
+            },
+            confirmButton = { TextButton(onClick = { picking = false }) { Text("Cancel") } },
+        )
     }
 }

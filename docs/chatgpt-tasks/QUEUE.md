@@ -209,6 +209,7 @@ incomplete beside ATP 4-02.11 2026 (fallback ranking handles it); the USDA coyot
 parvovirus with rabies; the pistol TC's text layer is confirmed unusable (held).
 
 **11-30 22:40:** owner wrote `disclaimer-1` (clickwrap disclaimer on first install and after every update, with fixed legal text). Queued first for Lane A (`disclaimer-1.md`), with implementation notes: the text is frozen by a hash test, the record includes the text hash, the gate is UI only (background radio services keep running), and the wipe is proven by a JVM keep-list test, never a real wipe.
+**12-01 05:50:** owner chose F-Droid as the app store. Claude added it to the kit (pinned, PGP and certificate checked), allowed Android's install screen in kiosk, and built Home's Add app list (the part of `nav-home-1` that the owner asked for); Lane A keeps the instrumented tests for it.
 
 **11-30 22:20:** owner: ChatGPT hit its 5-hour limit; condense to two channels. **Lane A** (Android) unchanged. **Lane B** becomes the one PC lane and takes Lane C's open work: `context-rerank-1` → `card-hostile-gpt-2` → `build-verify-1` → `valhalla-spike-1` (resumed in place) → `matcher-zero-wrong-1` → `planted-protocol-2` → `android-auto-study-1` → kit tasks. Lane C retired; its sealed round-three key stays in its worktree Git metadata, and Lane B is barred from it (blind reviewer). Claude finishes Lane D's `local-reviewer-2` on the GPU queue. Nothing dropped.
 

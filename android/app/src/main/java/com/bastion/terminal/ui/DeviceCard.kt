@@ -73,7 +73,7 @@ fun DeviceCard() {
                     Column(Modifier.weight(1f)) {
                         Text("Lock phone to BASTION", style = MaterialTheme.typography.titleSmall)
                         Text(
-                            "Only BASTION, Meshtastic, ATAK, maps, Kiwix, Settings and the file picker can be opened.",
+                            "Only BASTION, its companion apps, Phone, Messages, Settings, the file picker and apps you add can be opened.",
                             style = MaterialTheme.typography.bodySmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
                         )
@@ -89,8 +89,8 @@ fun DeviceCard() {
                     Column(Modifier.weight(1f)) {
                         Text("Hide other apps", style = MaterialTheme.typography.titleSmall)
                         Text(
-                            "Hides the browser, app store, mail, video and every other app that isn't BASTION or " +
-                                "one of its companions. Phone, Messages and Contacts always stay. Hidden apps can't run or update. " +
+                            "Hides the browser, Play Store, mail, video and every other app that isn't BASTION, one of " +
+                                "its companions or an app you added. Phone, Messages and Contacts always stay. Hidden apps can't run or update. " +
                                 "Switch off to bring them back.",
                             style = MaterialTheme.typography.bodySmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
