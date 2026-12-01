@@ -208,7 +208,8 @@ JDK 25 — set `JAVA_HOME` to the installed Temurin 21
   build time, not on the phone**: the card factory (strong models on the PC + the card approval pipeline below) writes
   verified cards with many verified question phrasings; the phone **matches** a question to a card (code shortlist +
   subject check; close matches shown as a short menu for the user to pick) or shows "Not answered, read these" / "Not
-  in your library". AI-written answers are off in release builds (debug switch only, for evals). The match is measured
+  in your library". AI-written answers are off in release builds (debug switch only, for evals; enforced by `ai/AiAnswerPolicy`
+  and `AiAnswerGateTest` since 2026-11-30, when the design audit found the rule was not in code). The match is measured
   like an answer: **0 wrong cards**. Phones under 12 GB run Ask without the chat model and say so; on larger phones the
   model may only break ties between close cards, and only if that measures 0 wrong picks. A topic returns to
   AI-written answers only after 0 wrong on 30+ blind questions plus the hidden set.

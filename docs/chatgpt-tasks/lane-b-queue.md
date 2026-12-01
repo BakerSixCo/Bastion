@@ -517,8 +517,11 @@ machines (ranked 100%). "put splint" pulled an iPhone SIM guide and espresso par
    case that got worse. FORUM/UNRATED rules unchanged. Search is the "read these" fallback while cards ship.
 4. **The filter feeds the AI (owner 11-30: "the results should be the filter that matches context while the ai
    generates the result from those filtered references"):** passages below the meaning threshold are neither shown
-   nor passed to the model, and the threshold is set on the build half so it **drops no right passage** (report recall
-   of the right passage at the cutoff; a cutoff that hides right sources is worse than none); both checked-answer search paths use the same filtered set. Do this in retrieval
+   nor passed to the model, and the threshold is chosen on the build half and **reported on held-out questions**: recall of the
+   right passage at the cutoff (design audit 11-30: "drops none on the build half" alone is overfit); both checked-answer search paths use the same filtered set. Do this in retrieval
    (`LibraryStore` / ZIM search / re-ranker), not in `ai/CheckedAnswer.kt` (owner-gated): its checks stay exactly as
    they are. Measure on `questions-v2` with `CheckedAnswerEvalTest`: shown answers, wrong among shown (read, not only
    word-scored), and refusals, before and after; never loosen a check to raise the count.
+5. **Judged retrieval set (design audit item 13):** build a set of at least 200 field questions with judged relevant
+   passages across the kit ZIMs and documents (never the holdout), and report recall@20 for the first stage and
+   nDCG@10 after re-ranking, alongside the pass/fail evals.

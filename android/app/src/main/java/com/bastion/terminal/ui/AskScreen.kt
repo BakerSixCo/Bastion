@@ -208,6 +208,18 @@ private fun SourceCard(p: Passage, cited: Boolean, onClick: () -> Unit) {
 
 @Composable
 private fun AnswerControls(aiState: AiState, generating: Boolean, onAnswer: () -> Unit, onStop: () -> Unit) {
+    val context = androidx.compose.ui.platform.LocalContext.current
+    val hasCards = remember(context) { com.bastion.terminal.ai.CardStore.get(context).isNotEmpty() }
+    // Release builds never show AI-written answers (AiAnswerPolicy); the button only checks verified cards.
+    val ai = com.bastion.terminal.ai.AiAnswerPolicy.generationAllowed
+    if (!ai && !hasCards) {
+        Text(
+            "No verified answers on this phone yet. Read the sources below.",
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+        return
+    }
     when (aiState) {
         is AiState.NoModel, is AiState.Importing -> Text(
             "No local model installed — answers unavailable. The sources below are the evidence.",
@@ -216,7 +228,9 @@ private fun AnswerControls(aiState: AiState, generating: Boolean, onAnswer: () -
         )
         else -> Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                Button(enabled = !generating, onClick = onAnswer) { Text("AI answer from sources below") }
+                Button(enabled = !generating, onClick = onAnswer) {
+                    Text(if (ai) "AI answer from sources below (test build)" else "Check verified answers")
+                }
                 if (generating) OutlinedButton(onClick = onStop) { Text("Stop") }
             }
             if (aiState is AiState.Loading) {
