@@ -9,6 +9,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
@@ -37,6 +38,8 @@ import com.bastion.terminal.ai.LocalModel
 import com.bastion.terminal.ai.Passage
 import com.bastion.terminal.ai.SourceTier
 import com.bastion.terminal.mesh.MeshBridge
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
@@ -57,9 +60,17 @@ fun AskScreen(
     var showBleach by rememberSaveable { mutableStateOf(false) }
     var showAngles by rememberSaveable { mutableStateOf(false) }
     var showBallistics by rememberSaveable { mutableStateOf(false) }
+    // Ask keeps its scroll position while another tab is open (BastionApp's tab states), but a new search always
+    // starts at the top, so its first result and the Sources heading are in view (found by the release smoke 12-01).
+    val list = rememberLazyListState()
+    var shownSearch by rememberSaveable { mutableIntStateOf(-1) }
+    LaunchedEffect(s.searchNo) {
+        if (s.searchNo != shownSearch) { shownSearch = s.searchNo; list.scrollToItem(0) }
+    }
 
     LazyColumn(
         modifier.fillMaxSize().padding(16.dp),
+        state = list,
         verticalArrangement = Arrangement.spacedBy(12.dp),
     ) {
         item {

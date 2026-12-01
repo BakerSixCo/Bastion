@@ -24,6 +24,12 @@ class ScreenTourFixesTest {
     }
 
     @Test
+    fun aNewSearchStartsAtTheTopEvenThoughAskKeepsItsScroll() {
+        val ask = ui.resolve("AskScreen.kt").readText()
+        assertTrue("LaunchedEffect(s.searchNo)" in ask && "list.scrollToItem(0)" in ask && "state = list," in ask)
+    }
+
+    @Test
     fun releaseAskNeverPromisesAnAiAnswer() {
         // Found by the release smoke 12-01: release Ask still said "these exact passages are what the local AI may use".
         val ask = ui.resolve("AskScreen.kt").readText()

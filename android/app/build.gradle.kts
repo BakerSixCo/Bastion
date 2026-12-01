@@ -6,6 +6,11 @@ plugins {
     alias(libs.plugins.kotlin.compose)
 }
 
+/** Minutes since 1970 of HEAD's commit (versionCode), or 1 when git is not available. */
+val commitMinutes: Int = runCatching {
+    providers.exec { commandLine("git", "log", "-1", "--format=%ct") }.standardOutput.asText.get().trim().toLong().div(60).toInt()
+}.getOrDefault(1)
+
 android {
     // -PunitTestHeap=256m runs the JVM tests in a phone-size heap (StatePackRouteTest memory checks).
     testOptions.unitTests.all { t -> (project.findProperty("unitTestHeap") as String?)?.let { t.maxHeapSize = it } }
@@ -34,7 +39,10 @@ android {
         applicationId = "com.bastion.terminal"
         minSdk = 29
         targetSdk = 35
-        versionCode = 1
+        // Gap plan 5h: rises with every commit so an update always installs over an older build. Minutes since
+        // 1970 of the commit being built: the same for every build of one commit, and it works in CI's shallow clone.
+        // Without git it falls back to 1 (VersionCodeTest fails then, so a release is never built that way).
+        versionCode = commitMinutes
         versionName = "0.1.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }

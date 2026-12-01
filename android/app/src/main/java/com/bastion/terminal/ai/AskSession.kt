@@ -3,6 +3,7 @@ package com.bastion.terminal.ai
 import android.content.Context
 import android.util.Log
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import kotlinx.coroutines.CancellationException
@@ -31,6 +32,9 @@ class AskSession private constructor(context: Context) {
     var passages by mutableStateOf<List<Passage>>(emptyList())
         private set
     var searched by mutableStateOf(false)
+        private set
+    /** Counts finished searches, so the screen can show each new result list from its top. */
+    var searchNo by mutableIntStateOf(0)
         private set
     var searching by mutableStateOf(false)
         private set
@@ -73,6 +77,7 @@ class AskSession private constructor(context: Context) {
             passages = retriever.retrieve(q)
             searched = true
             searching = false
+            searchNo++
             Log.i(TAG, "retrieved ${passages.size} | zimArticles=${retriever.lastZimArticles} | ${passages.map { it.label }}")
             Log.i(TAG, "choice ${retriever.lastChoice}")
         }

@@ -35,9 +35,19 @@ function Set-Check([string]$Check, [string]$Status, [string]$Reason) {
     Write-Host "[$script:TargetLabel] $Check $Status - $Reason"
 }
 
+function Invoke-Native([scriptblock]$Call) {
+    # Windows PowerShell 5.1 turns a native program's stderr lines into errors when they are merged with 2>&1, and
+    # 'Stop' then ends the script (java -version prints to stderr; found 2026-12-01). Run the call with 'Continue'
+    # and judge it by its exit code only.
+    $saved = $ErrorActionPreference
+    $ErrorActionPreference = 'Continue'
+    try { return @(& $Call | ForEach-Object { $_.ToString() }) } finally { $ErrorActionPreference = $saved }
+}
+
 function Invoke-Adb {
     # Keep native ADB flags positional, including -p, -r, and -f.
-    $lines = & $script:AdbPath -s $script:DeviceSerial @args 2>&1
+    $adbArgs = $args
+    $lines = Invoke-Native { & $script:AdbPath -s $script:DeviceSerial @adbArgs 2>&1 }
     $status = $LASTEXITCODE
     $text = ($lines | ForEach-Object { $_.ToString() }) -join "`n"
     if ($status -ne 0) { throw "adb $($args[0]) failed ($status): $text" }
@@ -67,7 +77,7 @@ function Resolve-Jdk {
         if (-not $path) { continue }
         $java = Join-Path $path 'bin/java.exe'
         if (-not (Test-Path -LiteralPath $java)) { continue }
-        $version = (& $java -version 2>&1) -join ' '
+        $version = (Invoke-Native { & $java -version 2>&1 }) -join ' '
         if ($LASTEXITCODE -eq 0 -and $version -match 'version "(1[7-9]|2[0-4])\.') { return $path }
     }
     throw 'A local JDK 17-24 is required. Supply -Jdk, for example the installed Temurin 21.'
@@ -319,11 +329,10 @@ function Invoke-PdfCheck {
 }
 
 function Invoke-AiCheck([string]$State) {
-    if ($State -eq 'absent') {
-        Set-Check AI SKIP 'no model imported (see preflight screenshot)'
-        return
-    }
-    if ($State -ne 'present') { throw "A model is not ready for generation (state: $State)." }
+    # Release builds never write AI answers (CLAUDE.md card-first; ai/AiAnswerPolicy since 2026-11-30): Ask matches
+    # verified cards or shows "No verified answer... Read the sources below." This check proves the policy holds in
+    # the shrunk build: the search retrieves this run's PDF and no generation button exists. LiteRT-LM's own JNI is
+    # not exercised here (release uses the model only for card tie-breaks on 12 GB+ phones); say so in the report.
     if ($script:Checks.PDF -ne 'PASS') { throw 'The fixture passage was not established by the PDF check.' }
     Tap-Node (Wait-Node '^.*Back$' -Attempts 5)
     Tap-Node (Wait-Node '^Ask$')
@@ -342,44 +351,12 @@ function Invoke-AiCheck([string]$State) {
         Start-Sleep -Seconds 1
     }
     if (-not $fixtureRetrieved) { throw 'The current Ask search did not retrieve the PDF imported by this run.' }
-    $answer = Wait-Node '^Answer from these sources$' -Attempts 11 -Scroll
-    $marker = Begin-Log 'ai'
-    Tap-Node $answer
-    Confirm-AiAnswer $marker
-}
-
-function Confirm-AiAnswer([string]$Marker) {
-    $timer = [Diagnostics.Stopwatch]::StartNew()
-    while ($timer.Elapsed.TotalSeconds -lt $AnswerTimeoutSeconds) {
-        $log = Read-Log $Marker
-        if ($log -match 'verified card:') { throw 'The app used a verified card instead of model generation.' }
-        if ($log -match 'FATAL EXCEPTION' -and $log -match 'Process: com\.bastion\.terminal,') {
-            throw 'Android logged a BASTION fatal exception during generation.'
-        }
-        # CPU is the last backend in Auto, so its load failure cannot fall back again.
-        $cpuFailure = $log -split "`n" | Where-Object { $_ -match 'BastionAI.*backend CPU failed:' } |
-            Select-Object -First 1
-        if ($cpuFailure) { throw $cpuFailure.Trim() }
-        $failure = $null
-        $errorPattern = '^Generation failed:|^Model failed to load:|^Not enough free storage to start the model:|' +
-            '^Local AI is not available\.|^The library does not contain an answer to that\.'
-        try { $failure = Find-Node (Get-Tree) $errorPattern $package } catch {}
-        if ($null -ne $failure) { throw $failure.GetAttribute('text') }
-        $done = $log -split "`n" | Where-Object { $_ -match 'BastionAI.*done .*noAnswer=' } | Select-Object -Last 1
-        if ($done) {
-            if ($log -notmatch 'checked answer: stage=both failed=null' -or
-                $done -notmatch 'cited=\[[^\]]+\] invalid=\[\].*noAnswer=false withheld=null') {
-                throw "The checked answer did not pass: $done"
-            }
-            [void](Wait-Node '^Local AI answer$' -Attempts 7 -Scroll)
-            [void](Wait-Node '(?s)signal mirror.*\[\d+\]|\[\d+\].*signal mirror' -Attempts 6)
-            [void](Save-Screen 'ai-answer')
-            Set-Check AI PASS $done.Trim()
-            return
-        }
-        Start-Sleep -Seconds 2
-    }
-    throw "No accepted AI answer was generated within $AnswerTimeoutSeconds seconds."
+    [void](Wait-Node '^No verified answers? (on this phone yet|for this yet)\. Read the sources below\.$' -Attempts 6 -Scroll)
+    $generate = $null
+    try { $generate = Find-Node (Get-Tree) '^Answer from these sources$' $package } catch {}
+    if ($null -ne $generate) { throw 'A release build offers AI-written answers (AiAnswerPolicy broken).' }
+    [void](Save-Screen 'ask-release')
+    Set-Check AI PASS "Release Ask retrieved this run's PDF and offers no AI-written answer (model: $State; LiteRT-LM JNI not exercised)."
 }
 
 function Invoke-SmokeCheck([string]$Name, [scriptblock]$Action) {
@@ -396,7 +373,7 @@ function Invoke-SmokeCheck([string]$Name, [scriptblock]$Action) {
 try {
     $sdk = Resolve-Sdk
     $script:AdbPath = Join-Path $sdk 'platform-tools/adb.exe'
-    $devices = & $script:AdbPath devices -l 2>&1
+    $devices = Invoke-Native { & $script:AdbPath devices -l 2>&1 }
     if ($LASTEXITCODE -ne 0) { throw "Cannot list Android devices: $($devices -join ' ')" }
     $attached = @(foreach ($line in $devices) {
         if ($line -match '^(?<serial>\S+)\s+device(?:\s|$)') { $Matches.serial }
