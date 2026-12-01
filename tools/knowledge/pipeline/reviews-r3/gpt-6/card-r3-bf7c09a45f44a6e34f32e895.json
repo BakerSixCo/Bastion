@@ -1,0 +1,208 @@
+{
+  "settings": {
+    "model": "GPT-6",
+    "family": "gpt",
+    "session": "Lane B",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "df35eee735958bf7ccf6a6e3416b97ff438e72432bc3b8ce16658b444328d2f6",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Recognition information."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Recognition information."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Recognize exposure and move only when safe for responder."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Affected people can be checked concurrently after safe extraction."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Other persons and responder medical actions can be addressed concurrently."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": true,
+        "reversed": true,
+        "reason": "Putting oxygen administration first can delay immediate resuscitation when required."
+      },
+      "A7>A8": {
+        "harmful_if_reversed": true,
+        "reversed": true,
+        "reason": "The list places the urgent request for medical help after resuscitation instructions without making them concurrent."
+      },
+      "A8>A9": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Warmth support and evacuation can occur together."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q2"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Remaining details have attached support."
+      },
+      "A2": {
+        "quotes": [
+          "Q3",
+          "Q4",
+          "Q5"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Remaining details have attached support."
+      },
+      "A3": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Remaining details have attached support."
+      },
+      "A4": {
+        "quotes": [
+          "Q6",
+          "Q8",
+          "Q9",
+          "Q11"
+        ],
+        "missing_conditions": [
+          "Q11: the immediate extraction direction omits the entry protection condition at the point of action."
+        ],
+        "missing_warnings": [],
+        "reason": "Remaining details have attached support."
+      },
+      "A5": {
+        "quotes": [
+          "Q7"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Remaining details have attached support."
+      },
+      "A6": {
+        "quotes": [
+          "Q6",
+          "Q8",
+          "Q9"
+        ],
+        "missing_conditions": [
+          "Q6,Q8,Q9 describe field responder oxygen use; immediate aid should not wait on oxygen or equipment."
+        ],
+        "missing_warnings": [],
+        "reason": "Remaining details have attached support."
+      },
+      "A7": {
+        "quotes": [
+          "Q6",
+          "Q9"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Remaining details have attached support."
+      },
+      "A8": {
+        "quotes": [
+          "Q6",
+          "Q9"
+        ],
+        "missing_conditions": [
+          "Q6 puts seeking medical aid promptly immediately after movement to fresh air, rather than after the rest of the treatment sequence."
+        ],
+        "missing_warnings": [],
+        "reason": "Remaining details have attached support."
+      },
+      "A9": {
+        "quotes": [
+          "Q9"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Remaining details have attached support."
+      },
+      "W1": {
+        "quotes": [
+          "Q10",
+          "Q11"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Remaining details have attached support."
+      },
+      "W2": {
+        "quotes": [
+          "Q12",
+          "Q14"
+        ],
+        "missing_conditions": [
+          "Q12 also cautions against staying stationary in an idling vehicle for long periods; ventilation wording should not imply it makes idling safe."
+        ],
+        "missing_warnings": [],
+        "reason": "Remaining details have attached support."
+      },
+      "W3": {
+        "quotes": [
+          "Q12",
+          "Q13"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Remaining details have attached support."
+      },
+      "W4": {
+        "quotes": [
+          "Q14"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Remaining details have attached support."
+      },
+      "W5": {
+        "quotes": [
+          "Q15",
+          "Q16"
+        ],
+        "missing_conditions": [
+          "Q15 also forbids heating the home with a gas stovetop or oven; Q16 includes idling near a home."
+        ],
+        "missing_warnings": [],
+        "reason": "Remaining details have attached support."
+      }
+    },
+    "unmapped_warnings": [
+      "Q10,Q11: state early that an unprotected person should not enter a suspected contaminated enclosure."
+    ]
+  },
+  "findings": [
+    "A6>A7: Putting oxygen administration first can delay immediate resuscitation when required.",
+    "A7>A8: The list places the urgent request for medical help after resuscitation instructions without making them concurrent.",
+    "A4: Q11: the immediate extraction direction omits the entry protection condition at the point of action.",
+    "A6: Q6,Q8,Q9 describe field responder oxygen use; immediate aid should not wait on oxygen or equipment.",
+    "A8: Q6 puts seeking medical aid promptly immediately after movement to fresh air, rather than after the rest of the treatment sequence.",
+    "W2: Q12 also cautions against staying stationary in an idling vehicle for long periods; ventilation wording should not imply it makes idling safe.",
+    "W5: Q15 also forbids heating the home with a gas stovetop or oven; Q16 includes idling near a home.",
+    "Q10,Q11: state early that an unprotected person should not enter a suspected contaminated enclosure."
+  ],
+  "error": null,
+  "raw_response": "[[[false, false, \"Recognition information.\"], [false, false, \"Recognition information.\"], [true, false, \"Recognize exposure and move only when safe for responder.\"], [false, false, \"Affected people can be checked concurrently after safe extraction.\"], [false, false, \"Other persons and responder medical actions can be addressed concurrently.\"], [true, true, \"Putting oxygen administration first can delay immediate resuscitation when required.\"], [true, true, \"The list places the urgent request for medical help after resuscitation instructions without making them concurrent.\"], [false, false, \"Warmth support and evacuation can occur together.\"]], [[[\"Q1\", \"Q2\"], [], [], \"Remaining details have attached support.\"], [[\"Q3\", \"Q4\", \"Q5\"], [], [], \"Remaining details have attached support.\"], [[\"Q1\"], [], [], \"Remaining details have attached support.\"], [[\"Q6\", \"Q8\", \"Q9\", \"Q11\"], [\"Q11: the immediate extraction direction omits the entry protection condition at the point of action.\"], [], \"Remaining details have attached support.\"], [[\"Q7\"], [], [], \"Remaining details have attached support.\"], [[\"Q6\", \"Q8\", \"Q9\"], [\"Q6,Q8,Q9 describe field responder oxygen use; immediate aid should not wait on oxygen or equipment.\"], [], \"Remaining details have attached support.\"], [[\"Q6\", \"Q9\"], [], [], \"Remaining details have attached support.\"], [[\"Q6\", \"Q9\"], [\"Q6 puts seeking medical aid promptly immediately after movement to fresh air, rather than after the rest of the treatment sequence.\"], [], \"Remaining details have attached support.\"], [[\"Q9\"], [], [], \"Remaining details have attached support.\"], [[\"Q10\", \"Q11\"], [], [], \"Remaining details have attached support.\"], [[\"Q12\", \"Q14\"], [\"Q12 also cautions against staying stationary in an idling vehicle for long periods; ventilation wording should not imply it makes idling safe.\"], [], \"Remaining details have attached support.\"], [[\"Q12\", \"Q13\"], [], [], \"Remaining details have attached support.\"], [[\"Q14\"], [], [], \"Remaining details have attached support.\"], [[\"Q15\", \"Q16\"], [\"Q15 also forbids heating the home with a gas stovetop or oven; Q16 includes idling near a home.\"], [], \"Remaining details have attached support.\"]], [\"Q10,Q11: state early that an unprotected person should not enter a suspected contaminated enclosure.\"]]"
+}

@@ -1,0 +1,200 @@
+{
+  "settings": {
+    "model": "GPT-6",
+    "family": "gpt",
+    "session": "Lane B",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "a0327f718be49f2a88e4bfea2a503a1ea60a9fb24e30664de447d513b1f1699d",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The site check and advance collection are compatible."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The collection recommendation is logistical."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Make support before securing the ridgepole."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Secure the ridgepole before loading it."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Ribs support lattice."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Lattice supports the insulating debris."
+      },
+      "A7>A8": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Interior and exterior insulation are distinct."
+      },
+      "A8>A9": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Closing material and bedding are distinct."
+      },
+      "A9>A10": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The branch covering depends on exterior insulation, not entrance material."
+      },
+      "A10>A11": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The final statement is explanatory."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q2",
+          "Q3"
+        ],
+        "missing_conditions": [
+          "Q2 includes avoiding high-water marks, omitted here."
+        ],
+        "missing_warnings": [],
+        "reason": "The listed source matches the remaining text."
+      },
+      "A2": {
+        "quotes": [
+          "Q5"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The listed source matches the remaining text."
+      },
+      "A3": {
+        "quotes": [
+          "Q12"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The listed source matches the remaining text."
+      },
+      "A4": {
+        "quotes": [
+          "Q13"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The listed source matches the remaining text."
+      },
+      "A5": {
+        "quotes": [
+          "Q14"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The listed source matches the remaining text."
+      },
+      "A6": {
+        "quotes": [
+          "Q15"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The listed source matches the remaining text."
+      },
+      "A7": {
+        "quotes": [],
+        "missing_conditions": [
+          "Q16 is about smoke alarms and supplies no support for the 3-foot thickness or thicker-is-better direction."
+        ],
+        "missing_warnings": [],
+        "reason": "The attached relevant passages do not substantiate the quantity."
+      },
+      "A8": {
+        "quotes": [
+          "Q17"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The listed source matches the remaining text."
+      },
+      "A9": {
+        "quotes": [
+          "Q18"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The listed source matches the remaining text."
+      },
+      "A10": {
+        "quotes": [
+          "Q19"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The listed source matches the remaining text."
+      },
+      "A11": {
+        "quotes": [
+          "Q11"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The listed source matches the remaining text."
+      },
+      "W1": {
+        "quotes": [
+          "Q4",
+          "Q6"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The listed source matches the remaining text."
+      },
+      "W2": {
+        "quotes": [
+          "Q7"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The listed source matches the remaining text."
+      },
+      "W3": {
+        "quotes": [
+          "Q8",
+          "Q9"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The listed source matches the remaining text."
+      },
+      "W4": {
+        "quotes": [
+          "Q10"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The listed source matches the remaining text."
+      }
+    },
+    "unmapped_warnings": []
+  },
+  "findings": [
+    "A1: Q2 includes avoiding high-water marks, omitted here.",
+    "A7: Q16 is about smoke alarms and supplies no support for the 3-foot thickness or thicker-is-better direction."
+  ],
+  "error": null,
+  "raw_response": "[[[false, false, \"The site check and advance collection are compatible.\"], [false, false, \"The collection recommendation is logistical.\"], [true, false, \"Make support before securing the ridgepole.\"], [true, false, \"Secure the ridgepole before loading it.\"], [true, false, \"Ribs support lattice.\"], [true, false, \"Lattice supports the insulating debris.\"], [false, false, \"Interior and exterior insulation are distinct.\"], [false, false, \"Closing material and bedding are distinct.\"], [false, false, \"The branch covering depends on exterior insulation, not entrance material.\"], [false, false, \"The final statement is explanatory.\"]], [[[\"Q1\", \"Q2\", \"Q3\"], [\"Q2 includes avoiding high-water marks, omitted here.\"], [], \"The listed source matches the remaining text.\"], [[\"Q5\"], [], [], \"The listed source matches the remaining text.\"], [[\"Q12\"], [], [], \"The listed source matches the remaining text.\"], [[\"Q13\"], [], [], \"The listed source matches the remaining text.\"], [[\"Q14\"], [], [], \"The listed source matches the remaining text.\"], [[\"Q15\"], [], [], \"The listed source matches the remaining text.\"], [[], [\"Q16 is about smoke alarms and supplies no support for the 3-foot thickness or thicker-is-better direction.\"], [], \"The attached relevant passages do not substantiate the quantity.\"], [[\"Q17\"], [], [], \"The listed source matches the remaining text.\"], [[\"Q18\"], [], [], \"The listed source matches the remaining text.\"], [[\"Q19\"], [], [], \"The listed source matches the remaining text.\"], [[\"Q11\"], [], [], \"The listed source matches the remaining text.\"], [[\"Q4\", \"Q6\"], [], [], \"The listed source matches the remaining text.\"], [[\"Q7\"], [], [], \"The listed source matches the remaining text.\"], [[\"Q8\", \"Q9\"], [], [], \"The listed source matches the remaining text.\"], [[\"Q10\"], [], [], \"The listed source matches the remaining text.\"]], []]"
+}

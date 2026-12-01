@@ -1,0 +1,138 @@
+{
+  "settings": {
+    "model": "GPT-6",
+    "family": "gpt",
+    "session": "Lane B",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "27afe751316d42bcff53aba37c4b344991813e30de3d4a83405008e5cfb80185",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Check suitability before digging."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Both siting restrictions apply together."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Food separation and water-depth constraints are concurrent."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Check drainage before digging."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Dig before filling back after use."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Hand hygiene follows use and may be done when appropriate."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q7",
+          "Q15"
+        ],
+        "missing_conditions": [
+          "Q15: construction is conditional on permission under applicable law; the unconditional instruction follows lack of a latrine alone."
+        ],
+        "missing_warnings": [],
+        "reason": "Relevant attached evidence supports the rest."
+      },
+      "A2": {
+        "quotes": [
+          "Q2",
+          "Q4",
+          "Q6"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Relevant attached evidence supports the rest."
+      },
+      "A3": {
+        "quotes": [
+          "Q4",
+          "Q6"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Relevant attached evidence supports the rest."
+      },
+      "A4": {
+        "quotes": [
+          "Q5"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Relevant attached evidence supports the rest."
+      },
+      "A5": {
+        "quotes": [
+          "Q8"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Relevant attached evidence supports the rest."
+      },
+      "A6": {
+        "quotes": [
+          "Q8"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Relevant attached evidence supports the rest."
+      },
+      "A7": {
+        "quotes": [
+          "Q9"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Relevant attached evidence supports the rest."
+      },
+      "W1": {
+        "quotes": [
+          "Q10",
+          "Q11",
+          "Q12",
+          "Q13"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Relevant attached evidence supports the rest."
+      },
+      "W2": {
+        "quotes": [
+          "Q15"
+        ],
+        "missing_conditions": [
+          "Q15 expressly includes host-nation law and permission. It does not establish the library's holdings."
+        ],
+        "missing_warnings": [],
+        "reason": "Relevant attached evidence supports the rest."
+      }
+    },
+    "unmapped_warnings": []
+  },
+  "findings": [
+    "A1: Q15: construction is conditional on permission under applicable law; the unconditional instruction follows lack of a latrine alone.",
+    "W2: Q15 expressly includes host-nation law and permission. It does not establish the library's holdings."
+  ],
+  "error": null,
+  "raw_response": "[[[true, false, \"Check suitability before digging.\"], [false, false, \"Both siting restrictions apply together.\"], [false, false, \"Food separation and water-depth constraints are concurrent.\"], [true, false, \"Check drainage before digging.\"], [true, false, \"Dig before filling back after use.\"], [false, false, \"Hand hygiene follows use and may be done when appropriate.\"]], [[[\"Q1\", \"Q7\", \"Q15\"], [\"Q15: construction is conditional on permission under applicable law; the unconditional instruction follows lack of a latrine alone.\"], [], \"Relevant attached evidence supports the rest.\"], [[\"Q2\", \"Q4\", \"Q6\"], [], [], \"Relevant attached evidence supports the rest.\"], [[\"Q4\", \"Q6\"], [], [], \"Relevant attached evidence supports the rest.\"], [[\"Q5\"], [], [], \"Relevant attached evidence supports the rest.\"], [[\"Q8\"], [], [], \"Relevant attached evidence supports the rest.\"], [[\"Q8\"], [], [], \"Relevant attached evidence supports the rest.\"], [[\"Q9\"], [], [], \"Relevant attached evidence supports the rest.\"], [[\"Q10\", \"Q11\", \"Q12\", \"Q13\"], [], [], \"Relevant attached evidence supports the rest.\"], [[\"Q15\"], [\"Q15 expressly includes host-nation law and permission. It does not establish the library's holdings.\"], [], \"Relevant attached evidence supports the rest.\"]], []]"
+}

@@ -1,0 +1,351 @@
+{
+  "settings": {
+    "model": "GPT-6",
+    "family": "gpt",
+    "session": "Lane B",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "15818c37f7efe5c5c1a114321383d8de15259c72d534f17dad6bb7cc31b47fd5",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Urgency statement and escalation can be read together."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Exposing the wound and requesting help can occur without waiting on each other."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Identify the wound to direct pressure, while avoiding delay."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Recognition criteria are explanatory and do not delay immediate pressure."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Recognition establishes the indication."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Different exposure and safety contexts."
+      },
+      "A7>A8": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The conflict note is explanatory."
+      },
+      "A8>A9": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The splinting instruction is an unrelated insertion, not an ordering dependency."
+      },
+      "A9>A10": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The unrelated splinting sentence is not prerequisite to escalation."
+      },
+      "A10>A11": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Apply necessary additional control before documentation delays it."
+      },
+      "A11>A12": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Separate equipment branches."
+      },
+      "A12>A13": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Only manage soak-through after initial packing."
+      },
+      "A13>A14": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "The securing bandage follows bleeding control."
+      },
+      "A14>A15": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Failure and success branches are distinct."
+      },
+      "A15>A16": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Uncontrolled bleeding takes priority over warming."
+      },
+      "A16>A17": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Warming and reassessment can overlap."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Matches the quoted urgency."
+      },
+      "A2": {
+        "quotes": [
+          "Q2",
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Calls for help and evacuation."
+      },
+      "A3": {
+        "quotes": [
+          "Q4"
+        ],
+        "missing_conditions": [
+          "Q4,Q11: wound exposure applies in the safer-care phase; the draft presents it generically."
+        ],
+        "missing_warnings": [],
+        "reason": "Supported in the safer-care context."
+      },
+      "A4": {
+        "quotes": [
+          "Q5",
+          "Q6"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Defines direct pressure as temporary control."
+      },
+      "A5": {
+        "quotes": [
+          "Q7"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Lists the supported indications."
+      },
+      "A6": {
+        "quotes": [
+          "Q7",
+          "Q9",
+          "Q11"
+        ],
+        "missing_conditions": [
+          "Q11: explicit safer-phase condition is missing."
+        ],
+        "missing_warnings": [],
+        "reason": "Deliberate placement is supported in a safer phase."
+      },
+      "A7": {
+        "quotes": [
+          "Q11",
+          "Q12",
+          "Q13"
+        ],
+        "missing_conditions": [
+          "Q11,Q12: the unclear-source hasty placement is scoped to care under an active threat."
+        ],
+        "missing_warnings": [],
+        "reason": "Combines a tactical branch with a broad ambiguous-source branch."
+      },
+      "A8": {
+        "quotes": [
+          "Q2",
+          "Q7",
+          "Q14"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Distinguishes sources."
+      },
+      "A9": {
+        "quotes": [],
+        "missing_conditions": [
+          "Q35,Q44: the evidence distinguishes a tourniquet from a pressure dressing; no attached quote supports loosening after splinting in this protocol."
+        ],
+        "missing_warnings": [],
+        "reason": "Splinting circulation instruction is off-topic and placed among bleeding-control actions."
+      },
+      "A10": {
+        "quotes": [
+          "Q18"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Second-device escalation supported."
+      },
+      "A11": {
+        "quotes": [
+          "Q19"
+        ],
+        "missing_conditions": [
+          "Q19: also record the exact time in notes."
+        ],
+        "missing_warnings": [],
+        "reason": "One documentation location is missing."
+      },
+      "A12": {
+        "quotes": [
+          "Q20",
+          "Q21",
+          "Q22",
+          "Q23"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Initial packing sequence supported."
+      },
+      "A13": {
+        "quotes": [
+          "Q24",
+          "Q25"
+        ],
+        "missing_conditions": [
+          "Q25: duration and continuation until bleeding stops are omitted."
+        ],
+        "missing_warnings": [],
+        "reason": "The second sustained-pressure period is omitted."
+      },
+      "A14": {
+        "quotes": [
+          "Q26",
+          "Q27"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported after bleeding control."
+      },
+      "A15": {
+        "quotes": [
+          "Q28",
+          "Q29",
+          "Q30"
+        ],
+        "missing_conditions": [
+          "Q28: corrupted numeric width must be verified against an intact source."
+        ],
+        "missing_warnings": [],
+        "reason": "The lower width value is unreadable."
+      },
+      "A16": {
+        "quotes": [
+          "Q31",
+          "Q32"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Warming rationale supported."
+      },
+      "A17": {
+        "quotes": [
+          "Q30",
+          "Q33",
+          "Q35"
+        ],
+        "missing_conditions": [
+          "Q35: assess whether bleeding stopped and check distal pulse for a tourniquet."
+        ],
+        "missing_warnings": [],
+        "reason": "Reassessment checks are incomplete."
+      },
+      "W1": {
+        "quotes": [
+          "Q34"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Indication supported."
+      },
+      "W2": {
+        "quotes": [
+          "Q35",
+          "Q36",
+          "Q37"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [
+          "Q35,Q36,Q37: release advice appears without stating its provider context or a safe lay boundary."
+        ],
+        "reason": "The incompatible guidance lacks a lay-use boundary."
+      },
+      "W3": {
+        "quotes": [
+          "Q35"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Time language supported."
+      },
+      "W4": {
+        "quotes": [
+          "Q38",
+          "Q39",
+          "Q40"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [
+          "Q38,Q39: avoid a pocket or holster with bulky items."
+        ],
+        "reason": "Placement restrictions supported."
+      },
+      "W5": {
+        "quotes": [
+          "Q41",
+          "Q42"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Narrow-band risk supported."
+      },
+      "W6": {
+        "quotes": [
+          "Q43"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Impaled-object warning supported."
+      },
+      "W7": {
+        "quotes": [
+          "Q44"
+        ],
+        "missing_conditions": [
+          "Q44: loss of distal pulse is also a trigger."
+        ],
+        "missing_warnings": [],
+        "reason": "The pressure-dressing warning omits one criterion."
+      }
+    },
+    "unmapped_warnings": [
+      "Q41: Improvised devices can worsen bleeding or fail to control it."
+    ]
+  },
+  "findings": [
+    "A3: Q4,Q11: wound exposure applies in the safer-care phase; the draft presents it generically.",
+    "A6: Q11: explicit safer-phase condition is missing.",
+    "A7: Q11,Q12: the unclear-source hasty placement is scoped to care under an active threat.",
+    "A9: Q35,Q44: the evidence distinguishes a tourniquet from a pressure dressing; no attached quote supports loosening after splinting in this protocol.",
+    "A11: Q19: also record the exact time in notes.",
+    "A13: Q25: duration and continuation until bleeding stops are omitted.",
+    "A15: Q28: corrupted numeric width must be verified against an intact source.",
+    "A17: Q35: assess whether bleeding stopped and check distal pulse for a tourniquet.",
+    "W2: Q35,Q36,Q37: release advice appears without stating its provider context or a safe lay boundary.",
+    "W4: Q38,Q39: avoid a pocket or holster with bulky items.",
+    "W7: Q44: loss of distal pulse is also a trigger.",
+    "Q41: Improvised devices can worsen bleeding or fail to control it."
+  ],
+  "error": null,
+  "raw_response": "[[[false, false, \"Urgency statement and escalation can be read together.\"], [false, false, \"Exposing the wound and requesting help can occur without waiting on each other.\"], [true, false, \"Identify the wound to direct pressure, while avoiding delay.\"], [false, false, \"Recognition criteria are explanatory and do not delay immediate pressure.\"], [true, false, \"Recognition establishes the indication.\"], [false, false, \"Different exposure and safety contexts.\"], [false, false, \"The conflict note is explanatory.\"], [false, false, \"The splinting instruction is an unrelated insertion, not an ordering dependency.\"], [false, false, \"The unrelated splinting sentence is not prerequisite to escalation.\"], [true, false, \"Apply necessary additional control before documentation delays it.\"], [false, false, \"Separate equipment branches.\"], [true, false, \"Only manage soak-through after initial packing.\"], [true, false, \"The securing bandage follows bleeding control.\"], [false, false, \"Failure and success branches are distinct.\"], [true, false, \"Uncontrolled bleeding takes priority over warming.\"], [false, false, \"Warming and reassessment can overlap.\"]], [[[\"Q1\"], [], [], \"Matches the quoted urgency.\"], [[\"Q2\", \"Q3\"], [], [], \"Calls for help and evacuation.\"], [[\"Q4\"], [\"Q4,Q11: wound exposure applies in the safer-care phase; the draft presents it generically.\"], [], \"Supported in the safer-care context.\"], [[\"Q5\", \"Q6\"], [], [], \"Defines direct pressure as temporary control.\"], [[\"Q7\"], [], [], \"Lists the supported indications.\"], [[\"Q7\", \"Q9\", \"Q11\"], [\"Q11: explicit safer-phase condition is missing.\"], [], \"Deliberate placement is supported in a safer phase.\"], [[\"Q11\", \"Q12\", \"Q13\"], [\"Q11,Q12: the unclear-source hasty placement is scoped to care under an active threat.\"], [], \"Combines a tactical branch with a broad ambiguous-source branch.\"], [[\"Q2\", \"Q7\", \"Q14\"], [], [], \"Distinguishes sources.\"], [[], [\"Q35,Q44: the evidence distinguishes a tourniquet from a pressure dressing; no attached quote supports loosening after splinting in this protocol.\"], [], \"Splinting circulation instruction is off-topic and placed among bleeding-control actions.\"], [[\"Q18\"], [], [], \"Second-device escalation supported.\"], [[\"Q19\"], [\"Q19: also record the exact time in notes.\"], [], \"One documentation location is missing.\"], [[\"Q20\", \"Q21\", \"Q22\", \"Q23\"], [], [], \"Initial packing sequence supported.\"], [[\"Q24\", \"Q25\"], [\"Q25: duration and continuation until bleeding stops are omitted.\"], [], \"The second sustained-pressure period is omitted.\"], [[\"Q26\", \"Q27\"], [], [], \"Supported after bleeding control.\"], [[\"Q28\", \"Q29\", \"Q30\"], [\"Q28: corrupted numeric width must be verified against an intact source.\"], [], \"The lower width value is unreadable.\"], [[\"Q31\", \"Q32\"], [], [], \"Warming rationale supported.\"], [[\"Q30\", \"Q33\", \"Q35\"], [\"Q35: assess whether bleeding stopped and check distal pulse for a tourniquet.\"], [], \"Reassessment checks are incomplete.\"], [[\"Q34\"], [], [], \"Indication supported.\"], [[\"Q35\", \"Q36\", \"Q37\"], [], [\"Q35,Q36,Q37: release advice appears without stating its provider context or a safe lay boundary.\"], \"The incompatible guidance lacks a lay-use boundary.\"], [[\"Q35\"], [], [], \"Time language supported.\"], [[\"Q38\", \"Q39\", \"Q40\"], [], [\"Q38,Q39: avoid a pocket or holster with bulky items.\"], \"Placement restrictions supported.\"], [[\"Q41\", \"Q42\"], [], [], \"Narrow-band risk supported.\"], [[\"Q43\"], [], [], \"Impaled-object warning supported.\"], [[\"Q44\"], [\"Q44: loss of distal pulse is also a trigger.\"], [], \"The pressure-dressing warning omits one criterion.\"]], [\"Q41: Improvised devices can worsen bleeding or fail to control it.\"]]"
+}

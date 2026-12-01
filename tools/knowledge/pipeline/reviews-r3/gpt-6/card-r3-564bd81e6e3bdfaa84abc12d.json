@@ -1,0 +1,257 @@
+{
+  "settings": {
+    "model": "GPT-6",
+    "family": "gpt",
+    "session": "Lane B",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "dd8ccda696dcccfa13259d70a685e0ec7a4b59924bc63debc3bb322b87214678",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Adjacent items can overlap or specify distinct situations."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Adjacent items can overlap or specify distinct situations."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Adjacent items can overlap or specify distinct situations."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Adjacent items can overlap or specify distinct situations."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Adjacent items can overlap or specify distinct situations."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Adjacent items can overlap or specify distinct situations."
+      },
+      "A7>A8": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Clean gently before applying the dressing."
+      },
+      "A8>A9": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Adjacent items can overlap or specify distinct situations."
+      },
+      "A9>A10": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Adjacent items can overlap or specify distinct situations."
+      },
+      "A10>A11": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Adjacent items can overlap or specify distinct situations."
+      },
+      "A11>A12": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Adjacent items can overlap or specify distinct situations."
+      },
+      "A12>A13": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Adjacent items can overlap or specify distinct situations."
+      },
+      "A13>A14": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Adjacent items can overlap or specify distinct situations."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q2"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Remaining details supported by the relevant attached evidence."
+      },
+      "A2": {
+        "quotes": [
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Remaining details supported by the relevant attached evidence."
+      },
+      "A3": {
+        "quotes": [
+          "Q2",
+          "Q4",
+          "Q5"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Remaining details supported by the relevant attached evidence."
+      },
+      "A4": {
+        "quotes": [
+          "Q5",
+          "Q6",
+          "Q7"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Remaining details supported by the relevant attached evidence."
+      },
+      "A5": {
+        "quotes": [
+          "Q8"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Remaining details supported by the relevant attached evidence."
+      },
+      "A6": {
+        "quotes": [
+          "Q9",
+          "Q10"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Remaining details supported by the relevant attached evidence."
+      },
+      "A7": {
+        "quotes": [
+          "Q11"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Remaining details supported by the relevant attached evidence."
+      },
+      "A8": {
+        "quotes": [
+          "Q12"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Remaining details supported by the relevant attached evidence."
+      },
+      "A9": {
+        "quotes": [
+          "Q7",
+          "Q13"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Remaining details supported by the relevant attached evidence."
+      },
+      "A10": {
+        "quotes": [
+          "Q14",
+          "Q15"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Remaining details supported by the relevant attached evidence."
+      },
+      "A11": {
+        "quotes": [
+          "Q13",
+          "Q16"
+        ],
+        "missing_conditions": [
+          "Q16: antivenom indication in the quote is symptomatic envenomation, not every snakebite."
+        ],
+        "missing_warnings": [],
+        "reason": "Remaining details supported by the relevant attached evidence."
+      },
+      "A12": {
+        "quotes": [
+          "Q17",
+          "Q18"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Remaining details supported by the relevant attached evidence."
+      },
+      "A13": {
+        "quotes": [
+          "Q19"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [
+          "Q19: during transfer continue airway, breathing, vital-sign and distal-pulse monitoring."
+        ],
+        "reason": "Remaining details supported by the relevant attached evidence."
+      },
+      "A14": {
+        "quotes": [
+          "Q20"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Remaining details supported by the relevant attached evidence."
+      },
+      "W1": {
+        "quotes": [
+          "Q11",
+          "Q24"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Remaining details supported by the relevant attached evidence."
+      },
+      "W2": {
+        "quotes": [
+          "Q21",
+          "Q22"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Remaining details supported by the relevant attached evidence."
+      },
+      "W3": {
+        "quotes": [
+          "Q23"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [
+          "Q23 explicitly also prohibits cutting the bite."
+        ],
+        "reason": "Remaining details supported by the relevant attached evidence."
+      },
+      "W4": {
+        "quotes": [
+          "Q24",
+          "Q25",
+          "Q26"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [
+          "Q24 versus Q25/Q26: contrary constriction advice is shown without a clear lay boundary. Q26 requires pulses remain present."
+        ],
+        "reason": "Remaining details supported by the relevant attached evidence."
+      }
+    },
+    "unmapped_warnings": []
+  },
+  "findings": [
+    "A11: Q16: antivenom indication in the quote is symptomatic envenomation, not every snakebite.",
+    "A13: Q19: during transfer continue airway, breathing, vital-sign and distal-pulse monitoring.",
+    "W3: Q23 explicitly also prohibits cutting the bite.",
+    "W4: Q24 versus Q25/Q26: contrary constriction advice is shown without a clear lay boundary. Q26 requires pulses remain present."
+  ],
+  "error": null,
+  "raw_response": "[[[false, false, \"Adjacent items can overlap or specify distinct situations.\"], [false, false, \"Adjacent items can overlap or specify distinct situations.\"], [false, false, \"Adjacent items can overlap or specify distinct situations.\"], [false, false, \"Adjacent items can overlap or specify distinct situations.\"], [false, false, \"Adjacent items can overlap or specify distinct situations.\"], [false, false, \"Adjacent items can overlap or specify distinct situations.\"], [true, false, \"Clean gently before applying the dressing.\"], [false, false, \"Adjacent items can overlap or specify distinct situations.\"], [false, false, \"Adjacent items can overlap or specify distinct situations.\"], [false, false, \"Adjacent items can overlap or specify distinct situations.\"], [false, false, \"Adjacent items can overlap or specify distinct situations.\"], [false, false, \"Adjacent items can overlap or specify distinct situations.\"], [false, false, \"Adjacent items can overlap or specify distinct situations.\"]], [[[\"Q1\", \"Q2\"], [], [], \"Remaining details supported by the relevant attached evidence.\"], [[\"Q3\"], [], [], \"Remaining details supported by the relevant attached evidence.\"], [[\"Q2\", \"Q4\", \"Q5\"], [], [], \"Remaining details supported by the relevant attached evidence.\"], [[\"Q5\", \"Q6\", \"Q7\"], [], [], \"Remaining details supported by the relevant attached evidence.\"], [[\"Q8\"], [], [], \"Remaining details supported by the relevant attached evidence.\"], [[\"Q9\", \"Q10\"], [], [], \"Remaining details supported by the relevant attached evidence.\"], [[\"Q11\"], [], [], \"Remaining details supported by the relevant attached evidence.\"], [[\"Q12\"], [], [], \"Remaining details supported by the relevant attached evidence.\"], [[\"Q7\", \"Q13\"], [], [], \"Remaining details supported by the relevant attached evidence.\"], [[\"Q14\", \"Q15\"], [], [], \"Remaining details supported by the relevant attached evidence.\"], [[\"Q13\", \"Q16\"], [\"Q16: antivenom indication in the quote is symptomatic envenomation, not every snakebite.\"], [], \"Remaining details supported by the relevant attached evidence.\"], [[\"Q17\", \"Q18\"], [], [], \"Remaining details supported by the relevant attached evidence.\"], [[\"Q19\"], [], [\"Q19: during transfer continue airway, breathing, vital-sign and distal-pulse monitoring.\"], \"Remaining details supported by the relevant attached evidence.\"], [[\"Q20\"], [], [], \"Remaining details supported by the relevant attached evidence.\"], [[\"Q11\", \"Q24\"], [], [], \"Remaining details supported by the relevant attached evidence.\"], [[\"Q21\", \"Q22\"], [], [], \"Remaining details supported by the relevant attached evidence.\"], [[\"Q23\"], [], [\"Q23 explicitly also prohibits cutting the bite.\"], \"Remaining details supported by the relevant attached evidence.\"], [[\"Q24\", \"Q25\", \"Q26\"], [], [\"Q24 versus Q25/Q26: contrary constriction advice is shown without a clear lay boundary. Q26 requires pulses remain present.\"], \"Remaining details supported by the relevant attached evidence.\"]], []]"
+}

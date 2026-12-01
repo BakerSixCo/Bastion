@@ -1,0 +1,135 @@
+{
+  "settings": {
+    "model": "GPT-6",
+    "family": "gpt",
+    "session": "Lane B",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "71d9122572e72fe478de91eadbb26134a1bea8d5ca051708d28ce1384e4e4f18",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Criteria and timing are independent descriptions."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Timing and a different syndrome profile do not impose action order."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The two severe syndromes are independent profiles."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Symptoms and presentation timing are explanatory."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Differential discussion is independent."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q2",
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Threshold and symptom combination supported; feet are a rounded conversion."
+      },
+      "A2": {
+        "quotes": [
+          "Q2"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Both onset windows match."
+      },
+      "A3": {
+        "quotes": [
+          "Q6",
+          "Q7"
+        ],
+        "missing_conditions": [
+          "Q5 is unrelated and Q6–Q7 do not establish that HACE usually follows worsening AMS."
+        ],
+        "missing_warnings": [],
+        "reason": "Brain swelling and emergency neurological signs are supported."
+      },
+      "A4": {
+        "quotes": [
+          "Q8",
+          "Q9",
+          "Q10"
+        ],
+        "missing_conditions": [
+          "Q8: the diagnostic context requires a combination of signs and symptoms, omitted in the syndrome list."
+        ],
+        "missing_warnings": [],
+        "reason": "Symptoms and indicator signs are otherwise supported."
+      },
+      "A5": {
+        "quotes": [
+          "Q11"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Timing and proportion supported."
+      },
+      "A6": {
+        "quotes": [
+          "Q3",
+          "Q4"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Differentials match the evidence."
+      },
+      "W1": {
+        "quotes": [
+          "Q12",
+          "Q13",
+          "Q14",
+          "Q15"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Evacuation and risk supported."
+      },
+      "W2": {
+        "quotes": [
+          "Q14",
+          "Q16"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Progression and risk supported."
+      },
+      "W3": {
+        "quotes": [
+          "Q17"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Retains the usual-treatment qualifier."
+      }
+    },
+    "unmapped_warnings": []
+  },
+  "findings": [
+    "A3: Q5 is unrelated and Q6–Q7 do not establish that HACE usually follows worsening AMS.",
+    "A4: Q8: the diagnostic context requires a combination of signs and symptoms, omitted in the syndrome list."
+  ],
+  "error": null,
+  "raw_response": "[[[false, false, \"Criteria and timing are independent descriptions.\"], [false, false, \"Timing and a different syndrome profile do not impose action order.\"], [false, false, \"The two severe syndromes are independent profiles.\"], [false, false, \"Symptoms and presentation timing are explanatory.\"], [false, false, \"Differential discussion is independent.\"]], [[[\"Q1\", \"Q2\", \"Q3\"], [], [], \"Threshold and symptom combination supported; feet are a rounded conversion.\"], [[\"Q2\"], [], [], \"Both onset windows match.\"], [[\"Q6\", \"Q7\"], [\"Q5 is unrelated and Q6–Q7 do not establish that HACE usually follows worsening AMS.\"], [], \"Brain swelling and emergency neurological signs are supported.\"], [[\"Q8\", \"Q9\", \"Q10\"], [\"Q8: the diagnostic context requires a combination of signs and symptoms, omitted in the syndrome list.\"], [], \"Symptoms and indicator signs are otherwise supported.\"], [[\"Q11\"], [], [], \"Timing and proportion supported.\"], [[\"Q3\", \"Q4\"], [], [], \"Differentials match the evidence.\"], [[\"Q12\", \"Q13\", \"Q14\", \"Q15\"], [], [], \"Evacuation and risk supported.\"], [[\"Q14\", \"Q16\"], [], [], \"Progression and risk supported.\"], [[\"Q17\"], [], [], \"Retains the usual-treatment qualifier.\"]], []]"
+}
