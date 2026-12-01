@@ -1,6 +1,6 @@
 # Lane A queue: Gradle, adb and the emulator (Session 1, `Bastion-chatgpt`)
 
-**STATUS (Claude 11-30 22:20): ACTIVE, one of two ChatGPT channels** (owner: ChatGPT hit its 5-hour limit; Lanes C, D and E are retired). You are the only lane that runs Gradle, `adb` or the emulator. Next, in order: **`disclaimer-1`** (owner 11-30, spec and the owner's verbatim legal text in `disclaimer-1.md`; never edit that text) → `gps-off-1` → `log-privacy-1` → `nav-home-1` → `mesh-auth-1` + `one-message-1` → `maplibre-spike-1` → `pod-client-1` → `wipe-2` → `harden-1` (specs below). Branch each from `origin/claude/hello-e9r4rq`; never push or merge. **Save tokens:** short reports, no restating specs, one commit per unit. This line overrides the ORDER NOW line where they differ. **Offload rule (owner 11-30: "divert more to the GPU and NPU"; ChatGPT runs at low effort):** use this session only for what needs a strong model: writing code, judgement, hostile review, research and reports. Anything that is many model calls or long compute (relevance-label drafts, embedding or re-rank scoring, paraphrase or question generation, training or calibration sweeps, local reviews, tile builds, long evals) must not run in your shell: commit a resumable command (one item per step, skips finished items, writes to one output folder) and say "queue: <command>" in your report; Claude puts it on the GPU queue (LLM jobs: llama.cpp on the Arc) or the NPU queue (OpenVINO: embeddings, cross-encoders, small models). Take the next task while it runs; read the results when Claude reports them done. For you: device and emulator evals that run for hours (`CheckedAnswerEvalTest`, `RadioCardEvalTest`) run unattended with `am instrument` in the background; don't watch them turn by turn.
+**STATUS (Claude 11-30 22:20): ACTIVE, one of two ChatGPT channels** (owner: ChatGPT hit its 5-hour limit; Lanes C, D and E are retired). You are the only lane that runs Gradle, `adb` or the emulator. Next, in order: **`disclaimer-1`** (owner 11-30, spec and the owner's verbatim legal text in `disclaimer-1.md`; never edit that text) → **`radio-wrong-s24-1`** (below) → `gps-off-1` → `log-privacy-1` → `nav-home-1` → `mesh-auth-1` + `one-message-1` → `maplibre-spike-1` → `pod-client-1` → `wipe-2` → `harden-1` (specs below). Branch each from `origin/claude/hello-e9r4rq`; never push or merge. **Save tokens:** short reports, no restating specs, one commit per unit. This line overrides the ORDER NOW line where they differ. **Offload rule (owner 11-30: "divert more to the GPU and NPU"; ChatGPT runs at low effort):** use this session only for what needs a strong model: writing code, judgement, hostile review, research and reports. Anything that is many model calls or long compute (relevance-label drafts, embedding or re-rank scoring, paraphrase or question generation, training or calibration sweeps, local reviews, tile builds, long evals) must not run in your shell: commit a resumable command (one item per step, skips finished items, writes to one output folder) and say "queue: <command>" in your report; Claude puts it on the GPU queue (LLM jobs: llama.cpp on the Arc) or the NPU queue (OpenVINO: embeddings, cross-encoders, small models). Take the next task while it runs; read the results when Claude reports them done. For you: device and emulator evals that run for hours (`CheckedAnswerEvalTest`, `RadioCardEvalTest`) run unattended with `am instrument` in the background; don't watch them turn by turn.
 
 **Before every task: `git fetch origin` and read this file from origin (`git show origin/claude/hello-e9r4rq:docs/chatgpt-tasks/lane-a-queue.md`). Claude updates it.**
 
@@ -658,3 +658,19 @@ owner approved:
 5. Compose UI tests (the design audit found none): the bar has exactly the five destinations, the gear opens
    Settings, Home shows the honest states with no flows, no fix and no messages. Emulator screenshots upright and
    sideways. Claude checks the S24+.
+
+## `radio-wrong-s24-1`: a wrong radio card on the S24+ (Claude 11-30, tested on Galaxy S24+)
+
+`tools/device-evals.ps1` on the S24+ (Gemma 4 E4B on its GPU, debug build `c149579d`) ran `RadioCardEvalTest`:
+holdout 59 cases, **0 wrong**; tuning `radio-questions.json` 91 cases, **1 wrong**. Case 4, "stray dog bite broke skin do
+we need rabies shots", expected `animal-bite-first-aid`, got `dangerous-animals-encounter`. The emulator runs had shown
+0, so the phone's GPU model picked differently. CLAUDE.md: wrong card must stay 0 on both corpora, on JVM and device.
+And the test passed anyway: `RadioCardEvalTest` checks `wrong == 0` only in `codeOnly` mode.
+1. Make the device test fail on any wrong card in model mode too (`check(wrong == 0)` after the SUMMARY line).
+2. Find which stage accepted the pick (`CardRouter.route` re-check or `RadioCardFallback.supportsChoice`) and why a
+   question about a bite and rabies passed the subject check for an encounter card. Fix it fail-closed: a wrong pick
+   must become a menu or "Not covered by radio", never a different card. The model may only pick; code decides.
+3. Add the case and the failure mode to the JVM tests (`RadioCardCodeEvalTest` or a unit test with a stubbed model pick
+   of `dangerous-animals-encounter`). Tune only on `radio-questions.json`; never look at or tune on the holdout.
+4. Report right/menu/not-covered before and after on both corpora (JVM; emulator). Claude re-runs it on the S24+.
+
