@@ -11,8 +11,14 @@ handoff: any Claude session (Fable returns about 2026-11-30 03:00) can pick up f
 |---|---|---|
 | NPU | `tools/npu/run_queue.py` (background) | re-reads `tools/npu/queue.json` hourly (`--idle-poll`, default 3600 s) |
 | GPU | `run_queue.py --queue tools/gpu/queue.json` (background) | same, on the GPU queue |
-| Sessions 1–5 (lanes A–E) | standing order in each `lane-X-queue.md` | `python -I C:/Users/ccie5/StudioProjects/Bastion/tools/chatgpt/idle_wait.py` run from the worktree (the folder sets the lane): fetches every 10 min, returns on a queue change or after 60 min, then runs again |
+| Sessions 1–3 (lanes A–C; D and E decommissioned 11-30) | standing order in each `lane-X-queue.md` | `python -I C:/Users/ccie5/StudioProjects/Bastion/tools/chatgpt/idle_wait.py` run from the worktree (the folder sets the lane): fetches every 10 min, returns on a queue change or after 60 min, then runs again |
 | Claude | this cycle | at least hourly |
+
+**Lanes D and E are decommissioned (owner 11-30 22:00, to save tokens).** Do not refill them, send them work,
+or report them as stalled; their heartbeats are expected to stop. Their remaining duties: round-three local reviews
+and scoring run by Claude on the GPU queue with Lane D's committed runner and scorer; kit batches audited by Claude;
+the card factory paused until the planted-error test qualifies, then assigned to a live lane (or the owner restarts
+Session 5). Lanes A–C keep the 3-task minimum.
 
 ## Each cycle
 
@@ -44,7 +50,7 @@ handoff: any Claude session (Fable returns about 2026-11-30 03:00) can pick up f
    **Never blessed by Claude:** approving card or flow text (`status: approved` stays the owner's), merges to
    `main`, new network use, changes to owner-gated zones the owner did not ask for. Those go to the owner as a
    decision list.
-4. **Distribute.** Every lane keeps **at least 3 unblocked tasks**. Write follow-ups from findings, move tasks
+4. **Distribute.** Every live lane (A–C) keeps **at least 3 unblocked tasks**. Write follow-ups from findings, move tasks
    between lanes, and update each lane's ORDER NOW line. Keep the lane rules (only Lane A runs Gradle, `adb` or the
    emulator).
 5. **Package**, at most daily and only after an app-code blessing since the last package. A retrieval or answer-path
@@ -53,5 +59,5 @@ handoff: any Claude session (Fable returns about 2026-11-30 03:00) can pick up f
    `release-package-N` (arm64 release build from the integration branch head, smoke test: ZIM search, PDF import, an
    AI answer; APK SHA-256; `kit.py verify`). Claude checks the evidence and records the package in `docs/status.md`
    as *release candidate (R&D sideload, debug key)*. What goes to `main` or onto the phones is the owner's call.
-6. **Log** three lines in `monitor-log.md`: time, health (NPU, GPU, lanes A–E), actions (reviewed, blessed, queued,
+6. **Log** three lines in `monitor-log.md`: time, health (NPU, GPU, lanes A–C), actions (reviewed, blessed, queued,
    needs owner).
