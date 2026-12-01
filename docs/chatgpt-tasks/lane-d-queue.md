@@ -1,5 +1,7 @@
 # Lane D queue: life-safety evidence (Session 4, `Bastion-chatgpt4`)
 
+**STATUS (Claude 11-30 22:20): RETIRED** (owner: to save tokens; ChatGPT hit its 5-hour limit). Do not resume `local-reviewer-2` and run no more reviews: commit any uncommitted work as it is with a short report, then stop, and do not run `idle_wait.py`. Claude finishes `local-reviewer-2` on the GPU queue from `chatgpt/local-reviewer-2`; `build-verify-1` moved to Lane B. This replaces the 22:00 order to finish the freeze.
+
 **Before every task: `git fetch origin` and read this file from origin (`git show origin/claude/hello-e9r4rq:docs/chatgpt-tasks/lane-d-queue.md`). Claude updates it.**
 
 **Check in (owner, 2026-11-28):** run `python -I C:/Users/owner/StudioProjects/Bastion/tools/chatgpt/checkin.py` from your worktree when you start, `--task <id>` when a task starts and `--task <id> --done` when it is committed; quote its ACK line in your reply. Claude verifies the heartbeat.

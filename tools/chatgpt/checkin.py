@@ -6,12 +6,15 @@
 
 Run it from your worktree: the folder sets the lane (Bastion-chatgpt = A ... Bastion-chatgpt5 = E). It writes
 bastion-checkin.json in the worktree's own git folder (time, lane, branch, task, state, origin head) and prints an ACK
-line to quote in your reply, then your lane's ORDER NOW line from origin. Read-only on the working tree.
+line to quote in your reply, then your lane's STATUS line and ORDER NOW line from origin. Read-only on the working tree.
+Exit 4 = your lane is RETIRED (its queue's STATUS line says so): commit any uncommitted work with a short report,
+then stop; do not run idle_wait.py.
 """
 import argparse
 import datetime
 import json
 import pathlib
+import re
 import subprocess
 import sys
 
@@ -39,6 +42,17 @@ def record(state, task=None):
     return lane, f"ACK lane {lane} {state}{' ' + task if task else ''} at {now}, origin {head}"
 
 
+def lane_status(lane):
+    """The queue's STATUS line on origin (Claude sets it) and whether it retires the lane."""
+    queue = git("show", f"{BRANCH}:docs/chatgpt-tasks/lane-{lane.lower()}-queue.md").stdout
+    status = next((line for line in queue.splitlines() if line.startswith("**STATUS")), "")
+    return status, bool(re.match(r"\*\*STATUS[^*]*RETIRED", status))   # only the bold heading counts
+
+
+RETIRED_NOTE = ("STOP: this lane is RETIRED. Commit any uncommitted work with a short report, then stop. "
+                "Do not start a task and do not run idle_wait.py.")
+
+
 def main():
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     ap = argparse.ArgumentParser()
@@ -54,9 +68,16 @@ def main():
     print(msg)
     if not lane:
         return 2
+    status, retired = lane_status(lane)
+    if retired:
+        print(status)
+        print(RETIRED_NOTE)
+        return 4
     queue = git("show", f"{BRANCH}:docs/chatgpt-tasks/lane-{lane.lower()}-queue.md").stdout
     order = next((line for line in queue.splitlines() if line.startswith("**ORDER NOW")), "(no ORDER NOW line)")
     print(f"Your queue: git show {BRANCH}:docs/chatgpt-tasks/lane-{lane.lower()}-queue.md")
+    if status:
+        print(status)   # newest instruction first; it overrides the ORDER NOW line where they differ
     print(order)
     return 0
 

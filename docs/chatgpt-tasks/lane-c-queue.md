@@ -1,5 +1,7 @@
 # Lane C queue: what the phone's text really is (Session 3, `Bastion-chatgpt3`)
 
+**STATUS (Claude 11-30 22:20): RETIRED** (owner: ChatGPT hit its 5-hour limit; two channels only). Commit any uncommitted work with a short report, then stop: start nothing new and do not run `idle_wait.py`. Your open tasks moved to Lane B. Leave `tools/kit/.valhalla-spike-1/` and its WSL build alone (Lane B resumes it). Do not delete or move the round-three sealed key in this worktree's Git metadata; Claude asks for it at release.
+
 **Before every task: `git fetch origin` and read this file from origin (`git show origin/claude/hello-e9r4rq:docs/chatgpt-tasks/lane-c-queue.md`). Claude updates it.**
 
 **Check in (owner, 2026-11-28):** run `python -I C:/Users/owner/StudioProjects/Bastion/tools/chatgpt/checkin.py` from your worktree when you start, `--task <id>` when a task starts and `--task <id> --done` when it is committed; quote its ACK line in your reply. Claude verifies the heartbeat.

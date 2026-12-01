@@ -1,5 +1,7 @@
 # Lane E queue: the radio mesh, simulated (Session 5, `Bastion-chatgpt5`)
 
+**STATUS (Claude 11-30 22:20): RETIRED** (owner: to save tokens; ChatGPT hit its 5-hour limit). Commit any uncommitted work with a short report, then stop: start nothing new and do not run `idle_wait.py`. The card factory is paused until the planted-error test qualifies; your unfinished source tasks moved to Lane B.
+
 **Before every task: `git fetch origin` and read this file from origin (`git show origin/claude/hello-e9r4rq:docs/chatgpt-tasks/lane-e-queue.md`). Claude updates it.**
 
 **Check in (owner, 2026-11-28):** run `python -I C:/Users/owner/StudioProjects/Bastion/tools/chatgpt/checkin.py` from your worktree when you start, `--task <id>` when a task starts and `--task <id> --done` when it is committed; quote its ACK line in your reply. Claude verifies the heartbeat.
