@@ -553,4 +553,7 @@ computed route is shown and followed. Everything stated is computed, never from 
    lay the banner and map out for sideways.
 5. **Clunky map:** smooth pinch zoom between levels, fling panning, double-tap zoom, no full redraw on every drag frame.
    Measure frame jank with `dumpsys gfxinfo` on the emulator before and after; Claude measures the S24+.
+   **S24+ baseline (Claude 11-30, owner panning and zooming ~10 s, 120 Hz screen):** 1,127 frames, 10.7% janky,
+   median 9 ms, 90th 22 ms, 95th 42 ms, 99th 117 ms, 114 slow UI-thread frames, 0 slow bitmap uploads. The UI thread is
+   the bottleneck: move tile decoding and line-layer work off it. Target on the S24+: under 2% janky, 99th under 33 ms.
 Emulator screenshots of the driving view upright and sideways. Physical phone checks are Claude's.
