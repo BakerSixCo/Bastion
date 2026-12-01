@@ -659,6 +659,8 @@ owner approved:
    Settings, Home shows the honest states with no flows, no fix and no messages. Emulator screenshots upright and
    sideways. Claude checks the S24+.
 
+**Claude 11-30 (owner on the S24+: "How does someone use the phone or text in the app?"):** today's Home now has a "Phone and texts" card (`PhoneAndTextCard`: Phone opens the dialer, Messages the default messaging app), and "Hide other apps" and kiosk mode keep the call, text and contacts apps (`DeviceManager.phoneApps`). The new Home keeps both buttons near the top, next to the emergency guides; `PhoneAppsKeptTest` guards it.
+
 ## `radio-wrong-s24-1`: a wrong radio card on the S24+ (Claude 11-30, tested on Galaxy S24+)
 
 `tools/device-evals.ps1` on the S24+ (Gemma 4 E4B on its GPU, debug build `c149579d`) ran `RadioCardEvalTest`:

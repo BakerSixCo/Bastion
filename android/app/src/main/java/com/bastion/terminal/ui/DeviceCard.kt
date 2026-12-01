@@ -34,6 +34,7 @@ object Kiosk {
     /** Applies the setting to this activity. Only does anything when BASTION is device manager. */
     fun sync(activity: Activity) {
         if (!DeviceManager.isOwner(activity)) return
+        DeviceManager.refreshKiosk(activity)
         runCatching { if (isOn(activity)) activity.startLockTask() else activity.stopLockTask() }
     }
 }
@@ -89,7 +90,8 @@ fun DeviceCard() {
                         Text("Hide other apps", style = MaterialTheme.typography.titleSmall)
                         Text(
                             "Hides the browser, app store, mail, video and every other app that isn't BASTION or " +
-                                "one of its companions. Hidden apps can't run or update. Switch off to bring them back.",
+                                "one of its companions. Phone, Messages and Contacts always stay. Hidden apps can't run or update. " +
+                                "Switch off to bring them back.",
                             style = MaterialTheme.typography.bodySmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
                         )
