@@ -49,4 +49,10 @@ class FrameReader(private val transport: PodTransport, private val decoder: Fram
     fun send(payload: ByteArray) = transport.write(FrameCodec.encode(payload))
 
     val droppedBytes: Long get() = decoder.droppedBytes
+
+    /** Forgets half-read and unread frames (a new start on the link). */
+    fun reset() {
+        ready.clear()
+        decoder.reset()
+    }
 }

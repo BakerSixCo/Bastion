@@ -16,6 +16,10 @@ lifecycleCompose = "2.8.3"
 espresso = "3.7.0"
 libkiwix = "2.7.0"
 pdfbox = "2.0.27.0"
+# Mesh pod (owner 12-01). protobufs-android needs compileSdk 37 (AGP 9), so the same release's JVM build is used: Wire-generated
+# Kotlin with no Android code. Switch to org.meshtastic:protobufs when the toolchain reaches compileSdk 37.
+meshtasticProtobufs = "2.8.2"
+usbSerial = "3.12.0"
 
 [libraries]
 pdfbox-android = { group = "com.tom-roush", name = "pdfbox-android", version.ref = "pdfbox" }
@@ -39,6 +43,8 @@ litertlm-android = { group = "com.google.ai.edge.litertlm", name = "litertlm-and
 androidx-test-runner = { group = "androidx.test", name = "runner", version.ref = "androidxTestRunner" }
 androidx-test-ext-junit = { group = "androidx.test.ext", name = "junit", version.ref = "androidxTestExtJunit" }
 libkiwix = { group = "org.kiwix", name = "libkiwix", version.ref = "libkiwix" }
+meshtastic-protobufs = { group = "org.meshtastic", name = "protobufs-jvm", version.ref = "meshtasticProtobufs" }
+usb-serial = { group = "com.github.mik3y", name = "usb-serial-for-android", version.ref = "usbSerial" }
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
