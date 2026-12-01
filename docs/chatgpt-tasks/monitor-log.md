@@ -155,3 +155,8 @@ Newest first. Three lines per cycle: health, actions, needs owner.
   (S2-S4 sitting on finished tasks: probably idle), S5 `sensor-traffic-1` (off-order: the kit program comes first).
 - Actions: runner hourly idle poll, `tools/chatgpt/idle_wait.py`, loop order in every lane file, this cycle.
 - Needs owner: paste the loop prompt into Sessions 1-5 (they cannot be woken by Claude).
+
+## 11-30 20:25
+- Health: ChatGPT at its 5-hour limit, so no lane responds; STATUS lines will be read when it resets (A, B active; C, D, E retired). NPU: Energypedia enrichment. GPU: Wikipedia-Medicine enrichment.
+- Actions: queued Lane D's local-reviewer-2 round-two calibration on the GPU (Gemma E4B, 11 of 25 left; then Qwen2.5-14B, 25); the 14 existing receipts match the current runner and prompt.
+- Next: review the calibration, freeze the runner, queue round three locally.
