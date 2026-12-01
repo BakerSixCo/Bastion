@@ -52,7 +52,8 @@ class OnnxScorer:
             self.output = "last_hidden_state"
         self.tokenizer.enable_truncation(max_length=512, strategy="only_second" if self.cross_encoder else "longest_first")
         self.tokenizer.enable_padding(pad_id=self.tokenizer.token_to_id("[PAD]"), pad_token="[PAD]")
-        self.npu = device == "NPU"
+        # "NPU" or "OV:CPU" run through OpenVINO with a static [1, 512] shape; "CPU" uses onnxruntime.
+        self.npu = device in ("NPU", "OV:CPU")
         if self.npu:
             from openvino import Core
 
@@ -63,7 +64,7 @@ class OnnxScorer:
             graph.reshape({name: [1, 512] for name in self.inputs})
             self.tokenizer.enable_padding(length=512, pad_id=self.tokenizer.token_to_id("[PAD]"),
                                           pad_token="[PAD]")
-            self.session = core.compile_model(graph, "NPU")
+            self.session = core.compile_model(graph, "CPU" if device == "OV:CPU" else device)
             self.npu_output = self.session.output(self.output)
         else:
             if device != "CPU":
@@ -97,7 +98,9 @@ class OnnxScorer:
             return []
         # The pinned MiniLM pair tokenizer reserves separator tokens. Reject an
         # overlength question even without its passage rather than truncating its intent.
-        if len(self.tokenizer.encode(question, add_special_tokens=False).ids) >= 509:
+        # Count real tokens only: the OpenVINO path pads every input to 512 (12-01: counting the padding marked
+        # every question overlength, so the NPU job saved -inf for everything).
+        if sum(self.tokenizer.encode(question, add_special_tokens=False).attention_mask) >= 509:
             return [float("-inf")] * len(passages)
         texts = [f"{passage.label}\n{passage.plain_text}" for passage in passages]
         if self.cross_encoder:
@@ -111,4 +114,7 @@ class OnnxScorer:
                 vectors = self.encode(texts[i:i + 8])[:, 0]
                 vectors /= np.linalg.norm(vectors, axis=1, keepdims=True)
                 values.append(vectors @ q)
-        return np.concatenate(values).tolist()
+        scores = np.concatenate(values)
+        if not np.all(np.isfinite(scores)):
+            raise ValueError("non-finite scores; refusing to save them")
+        return scores.tolist()

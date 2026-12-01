@@ -44,6 +44,8 @@ def main():
     parser.add_argument("--out", required=True, type=Path)
     parser.add_argument("--model", required=True)
     parser.add_argument("--endpoint", default="http://127.0.0.1:8080/v1/chat/completions")
+    parser.add_argument("--device", default="NPU", choices=("NPU", "OV:CPU", "CPU"),
+                        help="scoring device: NPU (default), OpenVINO CPU, or onnxruntime CPU")
     args = parser.parse_args()
     raw = args.input.read_bytes()
     digest = sha256(raw).hexdigest()
@@ -80,7 +82,7 @@ def main():
                     nonlocal scorer
                     if scorer is None:
                         from context_models import OnnxScorer
-                        scorer = OnnxScorer(args.model, args.job, device="NPU")
+                        scorer = OnnxScorer(args.model, args.job, device=args.device)
                     scores = scorer.score(row["question"], candidates)
                     return {"scores": [x if isfinite(x) else None for x in scores]}
                 save([group, row["id"]], score)

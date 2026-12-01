@@ -19,3 +19,15 @@ python -I -B tools/retrieval-mirror/context_queue.py draft --input $pool --out $
 Use the worker's Python with OpenVINO, NumPy and tokenizers for NPU. Audit a seeded random sample of at least 50 relevance grades before using draft labels. Full-corpus first-stage recall@20, nDCG@10, held-out cutoff recall and regressions await those outputs. Lane A owns Android fixtures, shared filter integration on device, emulator timing and the checked-answer comparison.
 
 **Compile tested:** parsed the Python sources. **Run tested:** 38 Python tests passed and both pinned ONNX files scored the fixture pools on CPU before the offload instruction. **Correctness tested on PC:** fixture outcomes above. NPU and GPU worker execution, Android and filtered answer correctness remain unverified.
+
+## Claude's review (12-01, blessed with fixes)
+
+- `context_queue.py` could not run as handed off: `python -I` leaves the script's folder off the import path, so
+  `from ranking import …` failed. It now adds its own folder.
+- The NPU path saved `-inf` for every question: it pads every input to 512 tokens, and the overlength check counted
+  the padding. The check now counts real tokens; `score()` refuses non-finite scores instead of saving them; a test
+  (`OpenVinoScorerTest`) fails on the old check. NPU scores now match OpenVINO CPU (MiniLM within 0.012, BGE within
+  0.0002) on the smoke question. Lesson: run the offload path on a sample before handing it off.
+- `tokenizers` 0.23.3 installed in `tools/.venv-npu` (owner OK). Jobs queued: NPU `context-rerank-1-bge` and
+  `-minilm` (after the Wikipedia-Medicine enrichment); GPU `context-rerank-1-draft-labels` (after the Qwen
+  calibration), via the new `tools/gpu/with_llama_server.py`. Output: `tools/gpu/out/context-rerank-1/`.
