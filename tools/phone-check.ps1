@@ -32,6 +32,20 @@ Info 'Phone' "$model, Android $(A shell getprop ro.build.version.release) (SDK $
 Check 'ABI' ($abi -eq 'arm64-v8a') 'arm64-v8a'
 Check 'Android version' ($sdk -ge 29) 'Android 10 or later'
 
+# BASTION is the newest build of its type made on this PC (11-30: the phone ran an older build than the one tested).
+$pkgInfo = A shell dumpsys package $pkg
+$type = if ($pkgInfo -match 'pkgFlags=\[[^\]]*DEBUGGABLE') { 'debug' } else { 'release' }
+$apkPath = ((A shell pm path $pkg) -replace 'package:', '').Trim()
+$phoneHash = if ($apkPath) { ((A shell sha256sum "'$apkPath'") -split '\s+')[0] } else { '' }
+$local = Get-ChildItem (Join-Path $PSScriptRoot "..\android\app\build\outputs\apk\$type") -Filter "*$abi*.apk" -ErrorAction SilentlyContinue |
+    Sort-Object LastWriteTime -Descending | Select-Object -First 1
+if (-not $phoneHash) { Check 'BASTION installed' $false 'com.bastion.terminal is installed' }
+elseif (-not $local) { Info 'BASTION build' "$type build installed; no local $type APK to compare (build it first)" }
+else {
+    $localHash = (Get-FileHash $local.FullName -Algorithm SHA256).Hash.ToLower()
+    Check 'BASTION build is current' ($phoneHash -eq $localHash) "$type APK built $($local.LastWriteTime.ToString('MM-dd HH:mm')) ($($localHash.Substring(0, 12)))" $phoneHash.Substring(0, 12)
+}
+
 # Device manager and home screen.
 $owners = A shell dpm list-owners
 Check 'Device manager' ($owners -match [regex]::Escape("$pkg/")) 'BASTION is device owner'
