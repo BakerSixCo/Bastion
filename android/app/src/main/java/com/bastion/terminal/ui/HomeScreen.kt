@@ -101,6 +101,10 @@ fun HomeScreen(modifier: Modifier = Modifier, onEmergency: () -> Unit = {}) {
             color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
 
+        // Apps first, like any home screen (owner 12-01: the new apps were below nine setup cards).
+        PhoneAndTextCard()
+        CompanionAppsCard()
+
         SetupCard(setup, onOpen = { showGuide = true })
 
         StatusCard(
@@ -123,54 +127,6 @@ fun HomeScreen(modifier: Modifier = Modifier, onEmergency: () -> Unit = {}) {
 
         DeviceCard()
         OutlinedButton(onClick = { showPhoneCheck = true }) { Text("Phone check") }
-
-        PhoneAndTextCard()
-
-        Card {
-            Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                Text("Companion apps", style = MaterialTheme.typography.titleMedium)
-                COMPANIONS.forEach { comp ->
-                    // The same app published outside the Play Store has a different package name.
-                    val altPkg = when (comp.pkg) {
-                        "org.kiwix.kiwixmobile" -> "org.kiwix.kiwixmobile.standalone"
-                        else -> null
-                    }
-                    val launch = remember(comp.pkg) {
-                        ctx.packageManager.getLaunchIntentForPackage(comp.pkg)
-                            ?: altPkg?.let { ctx.packageManager.getLaunchIntentForPackage(it) }
-                    }
-                    Row(
-                        Modifier.fillMaxWidth(),
-                        horizontalArrangement = Arrangement.SpaceBetween,
-                        verticalAlignment = Alignment.CenterVertically,
-                    ) {
-                        Column(Modifier.weight(1f)) {
-                            Text(comp.label, style = MaterialTheme.typography.bodyLarge)
-                            Text(
-                                comp.role,
-                                style = MaterialTheme.typography.bodySmall,
-                                color = MaterialTheme.colorScheme.onSurfaceVariant,
-                            )
-                        }
-                        if (launch != null) {
-                            TextButton(onClick = { ctx.startActivity(launch) }) { Text("Open") }
-                        } else {
-                            Text(
-                                "not installed",
-                                style = MaterialTheme.typography.bodySmall,
-                                color = MaterialTheme.colorScheme.onSurfaceVariant,
-                            )
-                        }
-                    }
-                }
-                Text(
-                    "“Open” only launches the app. No live data integration exists yet; " +
-                        "when one does, its exact capabilities will be documented here.",
-                    style = MaterialTheme.typography.bodySmall,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                )
-            }
-        }
 
         val freeBytes = remember { StatFs(ctx.filesDir.path).availableBytes }
         StatusCard(
@@ -405,6 +361,57 @@ private fun ZimCard() {
  * Calls and texts go through the phone's own Phone and Messages apps; BASTION never dials or sends SMS itself. BASTION
  * is the home screen on a set-up phone, so these buttons are how someone reaches them (owner on the S24+, 11-30).
  */
+/** Kit companion apps (Kiwix, Meshtastic, ATAK, F-Droid) with an Open button each. */
+@Composable
+private fun CompanionAppsCard() {
+    val ctx = LocalContext.current
+    Card {
+        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            Text("Companion apps", style = MaterialTheme.typography.titleMedium)
+            COMPANIONS.forEach { comp ->
+                // The same app published outside the Play Store has a different package name.
+                val altPkg = when (comp.pkg) {
+                    "org.kiwix.kiwixmobile" -> "org.kiwix.kiwixmobile.standalone"
+                    else -> null
+                }
+                val launch = remember(comp.pkg) {
+                    ctx.packageManager.getLaunchIntentForPackage(comp.pkg)
+                        ?: altPkg?.let { ctx.packageManager.getLaunchIntentForPackage(it) }
+                }
+                Row(
+                    Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    Column(Modifier.weight(1f)) {
+                        Text(comp.label, style = MaterialTheme.typography.bodyLarge)
+                        Text(
+                            comp.role,
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        )
+                    }
+                    if (launch != null) {
+                        TextButton(onClick = { ctx.startActivity(launch) }) { Text("Open") }
+                    } else {
+                        Text(
+                            "not installed",
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        )
+                    }
+                }
+            }
+            Text(
+                "“Open” only launches the app. No live data integration exists yet; " +
+                    "when one does, its exact capabilities will be documented here.",
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+        }
+    }
+}
+
 @Composable
 private fun PhoneAndTextCard() {
     val ctx = LocalContext.current
