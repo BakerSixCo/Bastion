@@ -116,6 +116,25 @@ fun AskScreen(
             }
         }
 
+        // Answer control and answer come before the sources: on a phone, anything below the sources is off screen
+        // (found on the Galaxy S24+, owner 11-30).
+        if (s.passages.isNotEmpty()) {
+            item {
+                AnswerControls(
+                    aiState = aiState,
+                    generating = s.generating,
+                    onAnswer = { s.answer() },
+                    onStop = { s.stop() },
+                )
+            }
+        }
+
+        if (s.answer.isNotEmpty() || s.answerError != null) {
+            item { AnswerCard(s.answer, s.answerError, s.modelLabel, s.stats, s.check, s.generating, s.withheld, s.stage, s.card) }
+            // A verified bleach answer comes with the calculator for other amounts of water.
+            if (s.card?.id == "water-bleach-dose" && !showBleach) item { BleachCalculator() }
+        }
+
         if (s.passages.isNotEmpty()) {
             item {
                 Text(
@@ -132,20 +151,6 @@ fun AskScreen(
                     if (path != null && file != null) onOpenZim(file, path, hl) else onOpen(p.docId, hl)
                 }
             }
-            item {
-                AnswerControls(
-                    aiState = aiState,
-                    generating = s.generating,
-                    onAnswer = { s.answer() },
-                    onStop = { s.stop() },
-                )
-            }
-        }
-
-        if (s.answer.isNotEmpty() || s.answerError != null) {
-            item { AnswerCard(s.answer, s.answerError, s.modelLabel, s.stats, s.check, s.generating, s.withheld, s.stage, s.card) }
-            // A verified bleach answer comes with the calculator for other amounts of water.
-            if (s.card?.id == "water-bleach-dose" && !showBleach) item { BleachCalculator() }
         }
     }
 }
@@ -205,13 +210,13 @@ private fun SourceCard(p: Passage, cited: Boolean, onClick: () -> Unit) {
 private fun AnswerControls(aiState: AiState, generating: Boolean, onAnswer: () -> Unit, onStop: () -> Unit) {
     when (aiState) {
         is AiState.NoModel, is AiState.Importing -> Text(
-            "No local model installed — answers unavailable. The passages above are the evidence.",
+            "No local model installed — answers unavailable. The sources below are the evidence.",
             style = MaterialTheme.typography.bodySmall,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
         else -> Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                Button(enabled = !generating, onClick = onAnswer) { Text("Answer from these sources") }
+                Button(enabled = !generating, onClick = onAnswer) { Text("AI answer from sources below") }
                 if (generating) OutlinedButton(onClick = onStop) { Text("Stop") }
             }
             if (aiState is AiState.Loading) {
