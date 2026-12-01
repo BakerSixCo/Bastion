@@ -1,5 +1,7 @@
 # Lane A queue: Gradle, adb and the emulator (Session 1, `Bastion-chatgpt`)
 
+**STATUS (Claude 11-30 22:20): ACTIVE, one of two ChatGPT channels** (owner: ChatGPT hit its 5-hour limit; Lanes C, D and E are retired). You are the only lane that runs Gradle, `adb` or the emulator. Next, in order: `gps-off-1` → `log-privacy-1` → `nav-home-1` → `mesh-auth-1` + `one-message-1` → `maplibre-spike-1` → `pod-client-1` → `wipe-2` → `harden-1` (specs below). Branch each from `origin/claude/hello-e9r4rq`; never push or merge. **Save tokens:** short reports, no restating specs, one commit per unit. This line overrides the ORDER NOW line where they differ.
+
 **Before every task: `git fetch origin` and read this file from origin (`git show origin/claude/hello-e9r4rq:docs/chatgpt-tasks/lane-a-queue.md`). Claude updates it.**
 
 **Check in (owner, 2026-11-28):** run `python -I C:/Users/ccie5/StudioProjects/Bastion/tools/chatgpt/checkin.py` from your worktree when you start, `--task <id>` when a task starts and `--task <id> --done` when it is committed; quote its ACK line in your reply. Claude verifies the heartbeat.

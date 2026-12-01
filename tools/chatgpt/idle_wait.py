@@ -11,6 +11,7 @@ with the copy it saw last time (kept in this worktree's git folder, so each work
   0  NEW WORK  the queue changed (or this is the first check): re-read it from origin and start the next task
   3  STILL IDLE  nothing changed within --minutes: run this again (that is the hourly check)
   2  error (fetch failed, unknown lane): report it and run this again
+  4  RETIRED  the lane's queue STATUS line retires it: commit any uncommitted work with a short report, then stop
 Read-only: it never pulls, merges or changes the working tree.
 """
 import argparse
@@ -74,6 +75,12 @@ def main():
         if f.returncode != 0:
             print(f"{stamp()} fetch failed: {f.stderr.strip()[:300]}")
             return 2
+        status, retired = checkin.lane_status(lane)
+        if retired:
+            checkin.record("retired")
+            print(f"{stamp()} {status}")
+            print(checkin.RETIRED_NOTE)
+            return 4
         cur = snapshot(lane)
         checkin.record("idle-wait")   # heartbeat Claude reads (bastion-checkin.json)
         if cur != last:
