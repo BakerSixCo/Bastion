@@ -115,6 +115,9 @@ dependencies {
     implementation(libs.litertlm.android)
     implementation(libs.libkiwix)
     implementation(libs.pdfbox.android)
+    // Mesh pod (gap plan 3): Meshtastic's official messages (JVM build, see the catalog) and the USB serial driver.
+    implementation(libs.meshtastic.protobufs)
+    implementation(libs.usb.serial)
     testImplementation(libs.junit)
     // Real org.json for JVM unit tests (the Android stub throws); test-only, not in the APK.
     testImplementation(libs.json)
