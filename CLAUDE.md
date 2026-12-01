@@ -294,6 +294,10 @@ JDK 25 — set `JAVA_HOME` to the installed Temurin 21
   (`tools/provision.ps1` sets it over USB; needs a device with no accounts).
   Test it on the clean AVD `Bastion_Clean`, never by removing the account
   from the main AVD.
+- **Every problem found on a physical phone becomes a check** (owner 2026-11-30: "make sure as we run into these
+  things like indexing its part of the process"): fix the cause (usually `provision.ps1` or the app) and add an
+  automatic check to `tools/phone-check.ps1` (read-only, PASS/FAIL, exit 1 on any FAIL), or a person-only item in
+  its printed list. Run it after `provision.ps1` on every phone; record the person-only results in `docs/status.md`.
 - `DeviceManager` installs APKs only from the kit folder on the phone — it
   never downloads. Downloading/verifying the kit is the PC tool's job.
 - The home-screen entry is the `HomeAlias` activity-alias, disabled unless
