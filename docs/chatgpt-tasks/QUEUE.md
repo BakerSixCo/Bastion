@@ -208,6 +208,8 @@ Skills* 1987 (post-disaster ZIM); current ATP 4-02.11 2026 says never remove exc
 incomplete beside ATP 4-02.11 2026 (fallback ranking handles it); the USDA coyote guide's zoonosis list mixes pet-only
 parvovirus with rabies; the pistol TC's text layer is confirmed unusable (held).
 
+**11-30 21:30:** owner: "Approve all five" (design audit): spike MapLibre + Valhalla and replace if they win (Lane A `maplibre-spike-1`, Lane C `valhalla-spike-1`); the USB pod is the standard mesh path (Lane A `pod-client-1`); release key created now (Claude); whole-phone wipe on device-owner phones (Lane A `wipe-2`); zero rules restated as bounds (Lane B target, Lane C `planted-protocol-2`). All recorded in CLAUDE.md.
+
 **11-30 21:00:** design audit done (`docs/design-audit-2026-11-30.md`): 18 findings; critical: AI answers were not gated off in release builds (Claude fixed, `AiAnswerGateTest`), and `build.pl` ships any card labelled approved (Lane D `build-verify-1`). Queued: Lane A `mesh-auth-1`, `harden-1`; Lane B judged retrieval set. Five owner decisions listed in the audit (maps stack, USB pod, release key now, whole-phone wipe, zero rules as bounds).
 
 **11-30 20:00:** owner: "you are from now on not let us make bad design decisions and to only go of known best practices" (CLAUDE.md Working conventions) and "this is our 3rd swerve". Claude is running a one-time best-practice audit of the whole design (maps and routing; search, matching and answers; app, security and privacy; mesh, TAK and sharing), four independent reviewers on Claude Fable (owner: "use fable for this please"). Lane A `map-drive-1` on hold until the map verdict.

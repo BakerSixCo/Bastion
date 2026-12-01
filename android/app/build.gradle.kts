@@ -1,3 +1,5 @@
+import java.util.Properties
+
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
@@ -9,6 +11,24 @@ android {
     testOptions.unitTests.all { t -> (project.findProperty("unitTestHeap") as String?)?.let { t.maxHeapSize = it } }
     namespace = "com.bastion.terminal"
     compileSdk = 35
+
+    // Release signing key (owner 2026-11-30): never in git. Absent key -> unsigned release APK.
+    val keystoreFile = (project.findProperty("bastion.keystore") as String?)?.let(::file)
+        ?: file("${System.getProperty("user.home")}/.bastion/keystore.properties")
+    if (keystoreFile.isFile) {
+        val keys = Properties().apply { keystoreFile.inputStream().use(::load) }
+        signingConfigs.create("release") {
+            storeFile = file(keys.getProperty("storeFile"))
+            storePassword = keys.getProperty("storePassword")
+            keyAlias = keys.getProperty("keyAlias")
+            keyPassword = keys.getProperty("keyPassword")
+            storeType = "pkcs12"
+            enableV2Signing = true
+            enableV3Signing = true // v3 allows key rotation later
+        }
+    } else {
+        logger.warn("BASTION: no release key at $keystoreFile; release APKs will be unsigned.")
+    }
 
     defaultConfig {
         applicationId = "com.bastion.terminal"
@@ -36,9 +56,10 @@ android {
             // libraries are kept whole in proguard-rules.pro.
             isMinifyEnabled = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
-            // R&D sideload builds: signed with the local debug key so they install. A real
-            // release key is an M4 (distribution) decision.
-            signingConfig = signingConfigs.getByName("debug")
+            // Release key (owner 2026-11-30, design audit): kept outside git in
+            // ~/.bastion/keystore.properties (or -Pbastion.keystore=<file>). Without it the release APK is
+            // left unsigned (fail-closed): it never falls back to the debug key.
+            signingConfig = signingConfigs.findByName("release")
         }
     }
     compileOptions {

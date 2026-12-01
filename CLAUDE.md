@@ -84,8 +84,8 @@ PdfBox-Android `com.tom-roush:pdfbox-android` 2.0.27.0 (Apache-2.0; PDF text
 layer). APKs are split per ABI (`splits.abi`: arm64-v8a for phones, x86_64
 for the emulator; no universal APK) — install the matching file. Release
 builds use R8 (`app/proguard-rules.pro` keeps the JNI-bound libraries whole),
-compressed native libs, and the local **debug key** (R&D sideload only; a
-real release key is an M4 decision): arm64 release ≈ 36 MB, debug ≈ 117 MB.
+compressed native libs, and a **release key** (owner 2026-11-30, "Approve all five" on `docs/design-audit-2026-11-30.md`): created now, not at M4, kept outside git
+and backed up by the owner; debug builds keep the debug key (emulator data). arm64 release ≈ 36 MB, debug ≈ 117 MB.
 After changing keep rules, smoke-test a release build (ZIM search, PDF
 import, an AI answer) — R8 can break JNI. Never use `latest.release` — pin
 versions.
@@ -139,9 +139,11 @@ JDK 25 — set `JAVA_HOME` to the installed Temurin 21
   simulator + emulator + BASTION. Label results "simulated radio".
 - Meshtastic Android (2.8.4) exports no bindable service; BASTION's only
   supported door is a text share (`mesh/MeshBridge`). The user presses Send
-  in Meshtastic. Do not add a Bluetooth permission or a direct radio client
-  without an explicit, documented decision (it would lock the Meshtastic app
-  and its TAK server out of the radio).
+  in Meshtastic. Do not add a Bluetooth permission or a direct link to the phone's own radio (it would lock
+  the Meshtastic app and its TAK server out of it). **Decided (owner 2026-11-30, "Approve all five" on `docs/design-audit-2026-11-30.md`):** the standard send/receive path
+  is a **second radio on USB (the pod)** that BASTION drives through Meshtastic's official client API (serial
+  stream + protobufs), which gives node IDs, public keys and delivery state; the notification bridge stays as the
+  fallback until the pod works.
 - Receiving: `mesh/MeshInboxService` reads **only** Meshtastic's message
   notifications (user-granted notification access). Keep that package +
   category filter; never read other apps' notifications. Received text is
@@ -168,7 +170,8 @@ JDK 25 — set `JAVA_HOME` to the installed Temurin 21
   truncated, never split. A NAV route is its own standalone message after the position. Measured on
   `tools/model-eval/radio-questions.json` (tuning) and the frozen
   `radio-questions-holdout.json` (never tune on it), with `RadioCardCodeEvalTest` on
-  the JVM and `RadioCardEvalTest` on device: wrong card must stay 0 on both.
+  the JVM and `RadioCardEvalTest` on device: wrong card must stay 0 on both, and the release claim is the same
+  bound as Ask's matcher (≤1% at 95% on a fresh sealed set).
 - **Typed replies (owner 2026-11-30):** asked "Should I go ahead with typed replies from BASTION through Meshtastic's
   reply button? Yes or not yet.", the owner answered "Ok." So the user may reply from BASTION's mesh inbox through
   Meshtastic's notification reply action: only on the user's tap, only text the user typed (or an approved card's radio
@@ -210,7 +213,8 @@ JDK 25 — set `JAVA_HOME` to the installed Temurin 21
   subject check; close matches shown as a short menu for the user to pick) or shows "Not answered, read these" / "Not
   in your library". AI-written answers are off in release builds (debug switch only, for evals; enforced by `ai/AiAnswerPolicy`
   and `AiAnswerGateTest` since 2026-11-30, when the design audit found the rule was not in code). The match is measured
-  like an answer: **0 wrong cards**. Phones under 12 GB run Ask without the chat model and say so; on larger phones the
+  like an answer: **0 wrong cards** observed, certified as a bound (owner 2026-11-30, "Approve all five" on `docs/design-audit-2026-11-30.md`): at most 1% wrong automatic
+  cards at 95% confidence on a fresh sealed holdout (about 300 automatic matches; "zero" cannot be certified). Phones under 12 GB run Ask without the chat model and say so; on larger phones the
   model may only break ties between close cards, and only if that measures 0 wrong picks. A topic returns to
   AI-written answers only after 0 wrong on 30+ blind questions plus the hidden set.
 - When generation is used (debug/evals), every AI answer goes through `ai/CheckedAnswer.twoPaths` (the radio sends no AI-written text):
@@ -291,7 +295,10 @@ JDK 25 — set `JAVA_HOME` to the installed Temurin 21
 - `security/AppLock`: optional app PIN + wipe PIN (salted PBKDF2). The wipe
   erases everything except `KEEP_FILE_DIRS` / `KEEP_PREFS` — keep it a
   keep-list so new private data is wiped by default. Never run the wipe in
-  an instrumented test (it would erase the device's real data).
+  an instrumented test (it would erase the device's real data). **Decided (owner 2026-11-30, "Approve all five" on `docs/design-audit-2026-11-30.md`):** on device-owner
+  phones the wipe PIN wipes the whole phone (`DevicePolicyManager.wipeData`, like GrapheneOS's duress PIN); on
+  ordinary installs, private data is encrypted under a Keystore key that the wipe deletes, and the screen says
+  plainly what is and is not erased (companion apps' data is not).
 
 ## Device-manager mode (`device/`) and provisioning
 
@@ -324,6 +331,12 @@ Do not use `gradlew connectedDebugAndroidTest` on an emulator that holds a set-u
 - Driving routes use the pack's road network (`layers/streets/x/y.bin`): OpenStreetMap roads (ODbL, credited in the pack) fetched per grid cell by `map-build.ps1` and cut at junctions by `tools/RoadGraph.java`. `map/RoadGraph.kt` reads cells only as the search reaches them, offers up to 3 alternatives, and routes around roads the user marks blocked (kept as positions, since road ids differ between packs). Times assume the speed limit and no traffic; the screen says it does not know closures, washouts, snow or gates. Organic Maps is no longer a companion app (owner decision 2026-11-25).
 - Cross-state drives (`map/RoadPackRouting.kt`, merged 2026-11-26): when no single pack routes a trip, packs on the same grid are joined **only at junctions with the same OSM id and identical stored coordinates** (never a straight-line link); turn rules stay per pack. The screen lists the packs used and names a missing state pack. `StatePackRouteTest` (with `BASTION_MAPS`, `-PunitTestHeap=256m`) has 8 in-state and 6 cross-state trips; peaks reach ~255 MiB of 256, so treat new memory use in routing as a regression. Snapping uses `RoadSnapIndex` (same results as the old full scan, `RoadGraphSnapTest`).
 - `tools/maps/` (built packs and their working folders) is never committed.
+- **Map stack (owner 2026-11-30, "Approve all five" on `docs/design-audit-2026-11-30.md`):** spike MapLibre Native (drawing; local `mbtiles://` / `pmtiles://` / `file://`
+  sources only) and Valhalla (driving routes, with Ferrostar-style guidance) on the S24+; replace the custom renderer
+  and driving router only if the spikes beat the measured baseline (10.7% janky frames, 99th percentile 117 ms) and
+  pass the 14 `StatePackRouteTest` trips within the memory ceiling. MapLibre's own HTTP code is the one allowed
+  exception, scoped by `NetworkGuardTest` and verified to make no outgoing connection. Walking routes (`TerrainRoute`),
+  `nav/Nav`, MGRS, slope and sun overlays and every "does not know" notice stay.
 
 ## Field guide (`guide/`, design in `docs/field-guide-design.md`)
 
@@ -336,6 +349,8 @@ Do not use `gradlew connectedDebugAndroidTest` on an emulator that holds a set-u
   below, like cards.
 - **Card and flow approval pipeline (owner 2026-11-29).** Approval may come from the measured pipeline
   (`tools/knowledge/pipeline/`) instead of the owner card by card, **only once its planted-error test catches 100%**
+  ((owner 2026-11-30, "Approve all five" on `docs/design-audit-2026-11-30.md`): on a round whose size is fixed in advance, at least 60 per class; with a ceiling on clean
+  controls flagged; on two consecutive fresh rounds with frozen gates; plus an expert audit sample of approved cards)
   of seeded defects (wrong number, dropped qualifier, outdated step, unsafe-in-the-field step, wrong population…).
   Gates, all fail-closed, any flag sends the card back to draft: `build.pl` quote/number check; evidence against the
   newest kit source (no mismatch or stale point); hostile review by **two model families, neither the drafter's**; the
