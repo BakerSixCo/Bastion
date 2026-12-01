@@ -208,6 +208,8 @@ Skills* 1987 (post-disaster ZIM); current ATP 4-02.11 2026 says never remove exc
 incomplete beside ATP 4-02.11 2026 (fallback ranking handles it); the USDA coyote guide's zoonosis list mixes pet-only
 parvovirus with rabies; the pistol TC's text layer is confirmed unusable (held).
 
+**11-30 22:00:** owner: decommission Lanes D and E to save tokens. Lane D finishes `local-reviewer-2` to its freeze (round-two calibration, frozen runner + GPU command), then stops; Claude runs round three's local reviews on the GPU queue and scores round three with the committed scorer. `build-verify-1` (critical) moved to Lane C after `valhalla-spike-1`. Lane E stops now; the card factory is paused until the planted-error test qualifies (no card ships before then); its unfinished source tasks (`kit-30`, `kit-31`, `kit-parks-phrases-1`, `kit-companions-2`) moved to the end of Lane C, audited by Claude. Nothing dropped.
+
 **11-30 21:45:** owner: rename Home to Settings, make a new Home, Settings far right. Claude (best practice, Material 3: 3-5 bar destinations, settings behind a top-bar icon) recommended Settings behind a gear at the top right and an emergency-first Home; owner: "Yes". Lane A `nav-home-1`.
 
 **11-30 21:30:** owner: "Approve all five" (design audit): spike MapLibre + Valhalla and replace if they win (Lane A `maplibre-spike-1`, Lane C `valhalla-spike-1`); the USB pod is the standard mesh path (Lane A `pod-client-1`); release key created now (Claude); whole-phone wipe on device-owner phones (Lane A `wipe-2`); zero rules restated as bounds (Lane B target, Lane C `planted-protocol-2`). All recorded in CLAUDE.md.
