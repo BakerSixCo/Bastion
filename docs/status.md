@@ -91,9 +91,13 @@ S24+ was locked, which would have blocked every install). Installed with adb; BA
 was not used for it. With the phone locked to BASTION, F-Droid opened and asked for notification permission ("Apply
 setup" grants it). Home has **Add app**: the user adds installed apps, which are then never hidden and allowed in kiosk
 (`AppStoreKeptTest`, JVM 282/0). `phone-check.ps1` checks F-Droid and the install screen: all pass (build `aad99e1e`).
+**Add app (tested on Galaxy S24+, build `33607471`, 12-01):** the owner saw no change on Home because the apps sat
+below nine setup cards; Phone/Messages/Settings, Add app and the companion apps now come first. Add app listed the
+installed apps including the ones "Hide other apps" hid (read from Android); adding Calculator unhid it, put it on Home
+with Open and Remove, added it to the lock-task list, and it opened with the phone locked to BASTION. It stayed after
+BASTION was restarted; Remove took it off Home and out of the lock-task list. Calculator was added back and left on.
 **Not tested:** installing an app through F-Droid (needs internet or a nearby phone, and the user allowing F-Droid to
-install apps), and the Add app screen on a device (the S24+ was on its lock screen; the emulator is 96% full and
-refused the install).
+install apps).
 
 ### Cloud build session (2026-11-21, no emulator)
 
