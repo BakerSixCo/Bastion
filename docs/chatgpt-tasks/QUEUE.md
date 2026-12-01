@@ -208,6 +208,8 @@ Skills* 1987 (post-disaster ZIM); current ATP 4-02.11 2026 says never remove exc
 incomplete beside ATP 4-02.11 2026 (fallback ranking handles it); the USDA coyote guide's zoonosis list mixes pet-only
 parvovirus with rabies; the pistol TC's text layer is confirmed unusable (held).
 
+**11-30 20:00:** owner: "you are from now on not let us make bad design decisions and to only go of known best practices" (CLAUDE.md Working conventions) and "this is our 3rd swerve". Claude is running a one-time best-practice audit of the whole design (maps and routing; search, matching and answers; app, security and privacy; mesh, TAK and sharing), four independent Opus reviewers. Lane A `map-drive-1` on hold until the map verdict.
+
 **11-30 19:45:** owner on the S24+: search matches words, not meaning ("splint" → shin splints). Lane B `context-rerank-1` moved first: word search for recall, then a meaning re-ranker (BGE-small bi-encoder vs a MiniLM cross-encoder; owner approved downloading the cross-encoder, Apache-2.0, pinned and hashed), medical questions to medical sources; the AI answers only from the filtered set, checks unchanged. Claude's honest view to the owner: this fixes wrong sources, not the measured ~50% wrong AI answers; cards stay the answer path.
 
 **11-30 18:45:** first physical phone (Galaxy S24+) set up: BASTION device owner, kit apps installed, maps copied, typed mesh reply verified over simulated radio, GPS fix in 62 s offline. Owner feedback: driving view with turn instructions and smoother map (Lane A `map-drive-1`), Android Auto study (Lane C `android-auto-study-1`), Location-off message bug (Lane A `gps-off-1`).
