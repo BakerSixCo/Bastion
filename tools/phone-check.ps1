@@ -57,6 +57,7 @@ $packages = A shell pm list packages
 Check 'Meshtastic installed' ($packages -match 'package:com\.geeksville\.mesh\b') 'com.geeksville.mesh'
 Check 'ATAK-CIV installed' ($packages -match 'package:com\.atakmap\.app\.civ\b') 'com.atakmap.app.civ'
 Check 'Kiwix installed' ($packages -match 'package:org\.kiwix\.kiwixmobile') 'org.kiwix.kiwixmobile(.standalone)'
+Check 'F-Droid installed' ($packages -match 'package:org\.fdroid\.fdroid\b') 'org.fdroid.fdroid (app store, owner 11-30)'
 Check 'Organic Maps absent' (-not ($packages -match 'organicmaps')) 'not a companion app since 11-25'
 # A BASTION phone is still a phone (S24+ 11-30: "Hide other apps" had hidden the dialer and messaging apps).
 $dial = A shell cmd package resolve-activity --brief -a android.intent.action.DIAL
@@ -65,6 +66,14 @@ $sos = A shell cmd package resolve-activity --brief -a android.intent.action.CAL
 Check 'Phone app' ($dial -notmatch 'No activity found') 'something handles normal calls (dialer not hidden)' (($dial -split "`n")[-1])
 Check 'Messages app' ($text -notmatch 'No activity found') 'something handles texts (messaging not hidden)' (($text -split "`n")[-1])
 Check 'Emergency calls' ($sos -notmatch 'No activity found') 'the emergency call screen is reachable' (($sos -split "`n")[-1])
+# Kiosk mode must allow Android's install screen, or F-Droid cannot install anything (S24+ 12-01: kiosk was locked).
+$kiosk = A shell dumpsys activity activities
+if ($kiosk -match 'mLockTaskModeState=LOCKED') {
+    $installer = ((A shell pm list packages) -split "`r?`n" | ForEach-Object { $_.Trim() } | Where-Object { $_ -match '^package:com\.(google\.)?android\.packageinstaller$' } | Select-Object -First 1)
+    $installer = if ($installer) { "$installer" -replace '^package:', '' } else { '' }
+    $lockTask = ((A shell dumpsys device_policy) -split "`n" | Where-Object { $_ -match 'LockTaskPolicy \{mPackages=' } | Select-Object -Last 1)
+    Check 'Install screen allowed in kiosk' ($installer -and $lockTask -match ([regex]::Escape($installer) + '[,;]')) 'lock-task packages include the package installer' $installer
+} else { Info 'Kiosk' 'not locked (install screen check skipped)' }
 
 # Permissions and access.
 $listeners = A shell settings get secure enabled_notification_listeners

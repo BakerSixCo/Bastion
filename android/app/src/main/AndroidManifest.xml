@@ -28,6 +28,7 @@
         <package android:name="org.kiwix.kiwixmobile" />
         <package android:name="com.geeksville.mesh" />
         <package android:name="com.atakmap.app.civ" />
+        <package android:name="org.fdroid.fdroid" />
         <!-- The same apps as published outside the Play Store (different package names). -->
         <package android:name="org.kiwix.kiwixmobile.standalone" />
         <!-- Device manager's "Hide other apps" needs to see every app that has a launcher

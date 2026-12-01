@@ -53,7 +53,10 @@ object DeviceManager {
         "org.kiwix.kiwixmobile" to listOf(Manifest.permission.POST_NOTIFICATIONS),
         // The same apps as published outside the Play Store (the builds the kit uses).
         "org.kiwix.kiwixmobile.standalone" to listOf(Manifest.permission.POST_NOTIFICATIONS),
+        // The app store (owner 11-30): free, open-source apps, no account. Needs internet, or another phone nearby.
+        FDROID to listOf(Manifest.permission.POST_NOTIFICATIONS),
     )
+    const val FDROID = "org.fdroid.fdroid"
     private val OWN = listOf(
         Manifest.permission.ACCESS_FINE_LOCATION, Manifest.permission.ACCESS_COARSE_LOCATION,
         Manifest.permission.POST_NOTIFICATIONS, "android.permission.ACCESS_LOCAL_NETWORK",
@@ -106,15 +109,24 @@ val alias = ComponentName(c.packageName, c.packageName + ".HomeAlias")
         return out
     }
 
-    /** Settings and the file picker stay reachable in kiosk mode (pairing a radio, importing files). */
-    private val EXTRA_KIOSK = listOf("com.android.settings", "com.google.android.documentsui", "com.android.documentsui")
+    /**
+     * Settings, the file picker and Android's "Install this app?" screen stay reachable in kiosk mode (pairing a radio,
+     * importing files, installing from F-Droid; S24+ 12-01: kiosk was on, so the install screen must be allowed).
+     */
+    private val EXTRA_KIOSK = listOf(
+        "com.android.settings", "com.google.android.documentsui", "com.android.documentsui",
+        "com.google.android.packageinstaller", "com.android.packageinstaller",
+    )
 
-    /** The apps kiosk mode allows: BASTION, its companions, Settings, the file picker and the phone's call and text apps. */
+    /**
+     * The apps kiosk mode allows: BASTION, its companions, Settings, the file picker, the install screen, the phone's
+     * call and text apps, and the apps the user added ([addedApps]).
+     */
     fun refreshKiosk(c: Context) {
         if (!isOwner(c)) return
         restorePhoneApps(c)
         runCatching {
-            dpm(c).setLockTaskPackages(admin(c), (listOf(c.packageName) + COMPANIONS.keys + EXTRA_KIOSK + phoneApps(c)).toTypedArray())
+            dpm(c).setLockTaskPackages(admin(c), (listOf(c.packageName) + COMPANIONS.keys + EXTRA_KIOSK + phoneApps(c) + addedApps(c)).toTypedArray())
         }
     }
 
@@ -213,13 +225,13 @@ val alias = ComponentName(c.packageName, c.packageName + ".HomeAlias")
      * hidden, not deleted (Android keeps them in a read-only area), which on
      * a dedicated device comes to the same thing. System parts without an
      * icon (keyboard, Bluetooth, the launcher that draws the recent-apps
-     * screen) are never touched, and neither are the phone's call, text and contacts apps ([phoneApps]); any of
-     * those an older version hid are brought back. Also blocks adding accounts.
+     * screen) are never touched, and neither are the phone's call, text and contacts apps ([phoneApps]) or the apps
+     * the user added ([addedApps]); phone apps an older version hid are brought back. Also blocks adding accounts.
      */
     fun hideOtherApps(c: Context): String {
         if (!isOwner(c)) return "BASTION is not this phone's device manager, so it cannot hide apps."
         val phone = phoneApps(c)
-        val keep = ESSENTIAL + COMPANIONS.keys + c.packageName + phone
+        val keep = ESSENTIAL + COMPANIONS.keys + c.packageName + phone + addedApps(c)
         val launcher = Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_LAUNCHER)
         val withIcons = c.packageManager.queryIntentActivities(launcher, 0).map { it.activityInfo.packageName }.toSet()
         restorePhoneApps(c)
@@ -234,7 +246,58 @@ val alias = ComponentName(c.packageName, c.packageName + ".HomeAlias")
         runCatching { dpm(c).addUserRestriction(admin(c), android.os.UserManager.DISALLOW_MODIFY_ACCOUNTS) }
         refreshKiosk(c)
         Log.i(TAG, "hid $count app(s)")
-        return "Hid $count app(s). ${hidden.size} hidden in total; Phone and Messages stay. Adding accounts is blocked."
+        return "Hid $count app(s). ${hidden.size} hidden in total; Phone, Messages and apps you added stay. Adding accounts is blocked."
+    }
+
+    /**
+     * Apps the user added (owner 11-30: Phone and Messages are the defaults, "we should be able to add additional").
+     * An added app is never hidden and kiosk mode allows it. The defaults (BASTION, companions, phone apps) are not in
+     * this list and cannot be removed. Kept in its own prefs file, which the wipe PIN erases like the rest.
+     */
+    fun addedApps(c: Context): Set<String> = addedPrefs(c).getStringSet("added", emptySet()).orEmpty()
+    private fun addedPrefs(c: Context) = c.getSharedPreferences("added_apps", Context.MODE_PRIVATE)
+
+    /**
+     * Apps the user may add: every app with a launcher icon that isn't already kept, including apps "Hide other apps"
+     * hid. Hidden apps are found from Android's own state ([DevicePolicyManager.isApplicationHidden]), not only from
+     * BASTION's record, which the wipe PIN erases.
+     */
+    fun addableApps(c: Context): List<Pair<String, String>> {
+        val pm = c.packageManager
+        val launcher = Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_LAUNCHER)
+        val all = runCatching {
+            pm.queryIntentActivities(launcher, PackageManager.MATCH_UNINSTALLED_PACKAGES).map { it.activityInfo.packageName }
+        }.getOrDefault(emptyList()).toSet()
+        val usable = all.filter { pkg ->
+            runCatching { pm.getApplicationInfo(pkg, 0) }.isSuccess ||
+                (isOwner(c) && runCatching { dpm(c).isApplicationHidden(admin(c), pkg) }.getOrDefault(false))
+        }
+        val kept = ESSENTIAL + COMPANIONS.keys + c.packageName + phoneApps(c) + addedApps(c)
+        return (usable + hiddenApps(c)).toSet().minus(kept).map { appLabel(c, it) to it }.sortedBy { it.first.lowercase() }
+    }
+
+    /** The app's name as Android shows it, or the package name if Android can't say (e.g. it was uninstalled). */
+    fun appLabel(c: Context, pkg: String): String = runCatching {
+        val pm = c.packageManager
+        pm.getApplicationLabel(pm.getApplicationInfo(pkg, PackageManager.MATCH_UNINSTALLED_PACKAGES)).toString()
+    }.getOrDefault(pkg)
+
+    /** Adds an app: brings it back if BASTION hid it, keeps it from being hidden, and allows it in kiosk mode. */
+    fun addApp(c: Context, pkg: String): String {
+        addedPrefs(c).edit().putStringSet("added", HashSet(addedApps(c)).apply { add(pkg) }).apply()
+        if (isOwner(c) && runCatching { dpm(c).isApplicationHidden(admin(c), pkg) }.getOrDefault(false)) {
+            runCatching { dpm(c).setApplicationHidden(admin(c), pkg, false) }
+        }
+        hiddenPrefs(c).edit().putStringSet("hidden", HashSet(hiddenApps(c)).apply { remove(pkg) }).apply()
+        refreshKiosk(c)
+        return "Added ${appLabel(c, pkg)}."
+    }
+
+    /** Removes an added app from the list. It is hidden again the next time "Hide other apps" is switched on. */
+    fun removeApp(c: Context, pkg: String): String {
+        addedPrefs(c).edit().putStringSet("added", HashSet(addedApps(c)).apply { remove(pkg) }).apply()
+        refreshKiosk(c)
+        return "Removed ${appLabel(c, pkg)}."
     }
 
     /** Brings back every app BASTION hid and allows accounts again. */
