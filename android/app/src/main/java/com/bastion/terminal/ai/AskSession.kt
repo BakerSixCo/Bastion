@@ -85,6 +85,12 @@ class AskSession private constructor(context: Context) {
         val sources = passages
         val question = askedFor
         job = scope.launch {
+            // Release with no verified cards: nothing for the model to do (it may not write answers).
+            if (!AiAnswerPolicy.generationAllowed && CardStore.get(app).isEmpty()) {
+                answer = AiAnswerPolicy.NOT_VERIFIED
+                generating = false
+                return@launch
+            }
             val model = ai.obtain()
             if (model == null) {
                 answerError = (ai.state.value as? AiState.Failed)?.reason ?: "Local AI is not available."
@@ -107,6 +113,8 @@ class AskSession private constructor(context: Context) {
                         return@launch
                     }
                 }
+                // Release builds never show AI-written text (AiAnswerPolicy): no card matched, so read the sources.
+                if (!AiAnswerPolicy.generationAllowed) { answer = AiAnswerPolicy.NOT_VERIFIED; return@launch }
                 // Not streamed to the screen: the answer is checked first (CheckedAnswer.twoPaths), so
                 // a wrong answer is never shown, even briefly. Anything that fails shows exactly
                 // Grounding.NO_ANSWER. The search shown before (raw words) is the second path.
