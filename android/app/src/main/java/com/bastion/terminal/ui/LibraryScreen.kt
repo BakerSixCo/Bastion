@@ -253,10 +253,10 @@ private fun PackCard(
             docs.forEach { d ->
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Column(Modifier.weight(1f).clickable { onOpen(d) }) {
-                        Text(d.title, style = MaterialTheme.typography.titleSmall)
+                        Text(TextBreaks.soft(d.title), style = MaterialTheme.typography.titleSmall)
                         Text(
                             "${TextUtil.formatSize(d.sizeBytes)} · ${DATE.format(Date(d.importedAt))}" +
-                                if (d.isNote) " · written here" else " · ${d.filename}",
+                                if (d.isNote) " · written here" else " · ${TextBreaks.soft(d.filename)}",
                             style = MaterialTheme.typography.labelSmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
                         )

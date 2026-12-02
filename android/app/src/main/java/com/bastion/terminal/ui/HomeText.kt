@@ -93,7 +93,8 @@ internal object HomeText {
      * font grows so names still fit (3 across at 150% font and above). Never fewer than 3 or more than 8.
      */
     fun appColumns(widthDp: Float, fontScale: Float): Int =
-        (widthDp / (76f * fontScale.coerceIn(1f, 1.5f))).toInt().coerceIn(3, 8)
+        // Large fonts get fewer, wider tiles so labels stay whole ("Meshtasti|c" at 200% in three columns, 12-01).
+        (widthDp / (76f * fontScale.coerceIn(1f, 2f))).toInt().coerceIn(2, 8)
 
     /** Short GPS word for the status line. */
     fun gps(permission: Boolean, gpsOn: Boolean, current: Boolean): String = when {

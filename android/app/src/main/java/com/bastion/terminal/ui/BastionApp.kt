@@ -36,6 +36,9 @@ import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.unit.Density
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableLongStateOf
@@ -199,7 +202,7 @@ fun BastionApp() {
                         selected = tab == t,
                         onClick = { tab = t },
                         icon = { Icon(icon, contentDescription = null) },   // the label names it
-                        label = { Text(name) },
+                        label = { NavLabel(name) },
                     )
                 }
             }
@@ -215,7 +218,7 @@ fun BastionApp() {
                             selected = tab == t,
                             onClick = { tab = t },
                             icon = { Icon(icon, contentDescription = null) },   // the label names it
-                            label = { Text(name) },
+                            label = { NavLabel(name) },
                         )
                     }
                 }
@@ -254,5 +257,18 @@ fun BastionApp() {
                 Tab.LIBRARY -> LibraryScreen(page, onOpen = open)
             } }
         }
+    }
+}
+
+/**
+ * A navigation label: one line, its growth capped at 150% of normal. The bar's items have a fixed width, so at 200%
+ * "Library" broke into "Librar|y" (FontScaleUiTest, 12-01). The icon beside it still names the tab; text elsewhere
+ * scales fully.
+ */
+@Composable
+private fun NavLabel(name: String) {
+    val d = LocalDensity.current
+    CompositionLocalProvider(LocalDensity provides Density(d.density, d.fontScale.coerceAtMost(1.5f))) {
+        Text(name, maxLines = 1, softWrap = false)
     }
 }
