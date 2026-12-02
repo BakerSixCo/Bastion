@@ -107,14 +107,14 @@ class HomeTextTest {
         assertEquals("Status: Battery 9% (low), GPS off, Radio unknown", HomeText.statusSpoken(HomeText.battery(9, false), "GPS off"))
     }
 
-    /** Four across on a phone like a launcher; fewer, wider tiles as the font grows; never under 3 or over 8. */
+    /** Four across on a phone like a launcher; fewer, wider tiles as the font grows; never under 2 or over 8. */
     @Test
     fun appColumnsFollowWidthAndFontSize() {
         assertEquals(4, HomeText.appColumns(328f, 1f))     // 360 dp phone, 16 dp margins
         assertEquals(4, HomeText.appColumns(379f, 1f))     // 411 dp phone
-        assertEquals(3, HomeText.appColumns(328f, 1.5f))
-        assertEquals(3, HomeText.appColumns(328f, 2f))     // 200% font
-        assertEquals(3, HomeText.appColumns(200f, 1f))
+        assertEquals(2, HomeText.appColumns(328f, 1.5f))   // wider tiles: "Meshtastic" stays whole
+        assertEquals(2, HomeText.appColumns(328f, 2f))     // 200% font
+        assertEquals(2, HomeText.appColumns(200f, 1f))     // a narrow split-screen pane
         assertEquals(8, HomeText.appColumns(1200f, 1f))
         assertEquals(4, HomeText.appColumns(328f, 0.85f))  // a small font does not shrink the targets
     }
