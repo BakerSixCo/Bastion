@@ -250,4 +250,12 @@ recommendations, or do you want to pick item by item?" Owner: **"Yes"**.
   `docs/FAQ.md`) explains how to do it in Meshtastic, and has a section for other companion-app tasks.
 - **Sky tool** built (stars, moon, twilight; computed, true bearings). **Bowditch**: NGA's portal is down; owner to
   choose between waiting and an archived copy of NGA's file.
+- **The whole TAK picture comes into BASTION, read-only; acting on it happens in ATAK** (owner: "I'm of the mindset
+  of centralizing information but to act on it you would use the app", then "It's all" to the ranked list). Built:
+  team alerts (911, ring the bell, troops in contact, geofence, custom; cancels honoured) as a red Home banner and a
+  loud notification with computed distance/bearing; CASEVAC 9-line requests in plain words; units and markers in
+  MIL-STD-2525 affiliation colours with notes, accuracy and stale state; routes, lines, areas, rectangles, circles and
+  range lines on BASTION's map; deletions honoured. Formats checked against ATAK-CIV's own source. "Open ATAK" to act;
+  Map → Go to computes BASTION's own route. BASTION sends none of it. Video, sensors, mission sync, imagery and plugin
+  data stay in ATAK.
 

@@ -38,6 +38,8 @@ fun TakCard() {
     val state by link.state.collectAsState()
     val contacts by link.contacts.collectAsState()
     val chats by link.chats.collectAsState()
+    val drawings by link.drawings.collectAsState()
+    val alerts by link.alerts.collectAsState()
     LaunchedEffect(Unit) { link.start() }
     val loc = remember { com.bastion.terminal.nav.LocationSource.get(ctx) }
     val me by loc.fix.collectAsState()
@@ -113,12 +115,37 @@ fun TakCard() {
                 if (here == null && !loc.hasPermission()) OutlinedButton(onClick = {
                     locPermission.ask()
                 }) { Text(if (locPermission.blocked) "Allow location in Phone settings" else "Use this phone's location") }
-                Text("Units (${contacts.size})", style = MaterialTheme.typography.labelLarge)
+                Text("Units and markers (${contacts.size})", style = MaterialTheme.typography.labelLarge)
                 if (contacts.isEmpty()) Text(
                     "None reported yet. Nodes appear when they send a position.",
                     style = MaterialTheme.typography.bodySmall,
                 )
                 contacts.take(30).forEach { c -> ContactRow(c, here) }
+                // Every alert heard, including ones hidden from Home, until cancelled or a day old.
+                if (alerts.isNotEmpty()) {
+                    HorizontalDivider()
+                    Text("Team alerts (${alerts.size})", style = MaterialTheme.typography.labelLarge)
+                    alerts.forEach { a ->
+                        Text(TeamAlertText.alertTitle(a) + (if (a.dismissed) " (hidden on Home)" else ""), style = MaterialTheme.typography.bodyMedium)
+                        Text(TeamAlertText.alertDetail(a, here, System.currentTimeMillis()), style = MaterialTheme.typography.labelSmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    }
+                }
+                if (drawings.isNotEmpty()) {
+                    HorizontalDivider()
+                    Text("Routes and shapes (${drawings.size}), drawn on the map", style = MaterialTheme.typography.labelLarge)
+                    drawings.take(30).forEach { d ->
+                        val now = System.currentTimeMillis()
+                        Text("${d.name} — ${d.kind.label}" + (d.radiusM?.let { " ${com.bastion.terminal.nav.Nav.distanceText(it)} radius" } ?: ""),
+                            style = MaterialTheme.typography.bodyMedium)
+                        Text("heard ${com.bastion.terminal.nav.Nav.ageText(d.seenAt, now)}" +
+                            (if (d.staleAt != null && now > d.staleAt) " · old (past its stale time)" else "") +
+                            (d.remarks?.let { " · notes: $it" } ?: ""),
+                            style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    }
+                    Text("Edit routes and shapes in ATAK. To go somewhere, BASTION's map computes its own route.",
+                        style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                }
                 HorizontalDivider()
                 Text("TAK chat", style = MaterialTheme.typography.labelLarge)
                 chats.take(20).forEach { m ->
@@ -160,8 +187,11 @@ private fun ContactRow(c: TakContact, me: com.bastion.terminal.nav.Nav.Fix?) {
         )
         Text(
             (if (c.hasPosition) String.format(Locale.US, "%.5f, %.5f", c.lat, c.lon) else "no position") +
-                " · seen $seen" + (c.team?.let { " · $it" } ?: "") + (c.battery?.let { " · $it%" } ?: "") +
-                (if (c.isMeshNode) " · mesh node" else ""),
+                (c.accuracyM?.let { " ±${Math.round(it)} m" } ?: "") +
+                " · seen $seen" + (if (c.isStale(System.currentTimeMillis())) " · STALE (last known position)" else "") +
+                (if (c.affiliation != com.bastion.terminal.link.Affiliation.FRIEND) " · ${c.affiliation.label}" else "") +
+                (c.team?.let { " · $it" } ?: "") + (c.battery?.let { " · $it%" } ?: "") +
+                (if (c.isMeshNode) " · mesh node" else "") + (c.remarks?.let { " · notes: ${it.take(200)}" } ?: ""),
             style = MaterialTheme.typography.labelSmall,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
         )

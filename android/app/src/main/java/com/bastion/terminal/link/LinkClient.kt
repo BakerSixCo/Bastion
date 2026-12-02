@@ -38,6 +38,21 @@ class LinkClient private constructor(private val app: Context) {
     private val _chats = MutableStateFlow<List<TakChat>>(emptyList())
     val chats: StateFlow<List<TakChat>> = _chats
 
+    // The rest of the TAK picture (owner 12-01): alerts, routes and shapes, CASEVAC requests. Read-only; acted on in ATAK.
+    private val picture = TakPicture()
+    private val _alerts = MutableStateFlow<List<AlertState>>(emptyList())
+    val alerts: StateFlow<List<AlertState>> = _alerts
+    private val _drawings = MutableStateFlow<List<TakDrawing>>(emptyList())
+    val drawings: StateFlow<List<TakDrawing>> = _drawings
+    private val _casevacs = MutableStateFlow<List<CasevacState>>(emptyList())
+    val casevacs: StateFlow<List<CasevacState>> = _casevacs
+    private val pruner = object : Runnable {
+        override fun run() {
+            if (picture.prune(System.currentTimeMillis())) publish()
+            main.postDelayed(this, PRUNE_MS)
+        }
+    }
+
     private val main = Handler(Looper.getMainLooper())
     private var tak: TakClient? = null
 
@@ -56,11 +71,14 @@ class LinkClient private constructor(private val app: Context) {
             onState = { s, d -> main.post { if (tak != null) _state.value = LinkState(s, d) } },
             onEvent = { xml -> main.post { onEvent(xml) } },
         ).also { it.start() }
+        main.removeCallbacks(pruner)
+        main.postDelayed(pruner, PRUNE_MS)
     }
 
     fun stop() {
         tak?.stop()
         tak = null
+        main.removeCallbacks(pruner)
         _state.value = LinkState(if (isSetUp()) "idle" else "not_set_up")
     }
 
@@ -93,7 +111,8 @@ class LinkClient private constructor(private val app: Context) {
     fun forget() {
         stop()
         TakConfig.clear(app)
-        _contacts.value = emptyList()
+        picture.clear()
+        publish()
         _chats.value = emptyList()
         _state.value = LinkState("not_set_up")
     }
@@ -109,15 +128,25 @@ class LinkClient private constructor(private val app: Context) {
         return true
     }
 
-    private fun onEvent(xml: String) {
-        when (val e = Cot.parse(xml)) {
-            is Cot.Event.Contact -> {
-                val others = _contacts.value.filterNot { it.uid == e.contact.uid }
-                _contacts.value = (listOf(e.contact) + others).take(MAX_CONTACTS)
-            }
-            is Cot.Event.Chat -> _chats.value = (listOf(e.chat) + _chats.value).take(MAX_CHATS)
-            Cot.Event.Other -> Unit
-        }
+    /** Hides an alert's banner on this phone (it is still listed; the sender cancels it in ATAK). */
+    fun dismissAlert(uid: String) { picture.dismissAlert(uid); publish() }
+    fun dismissCasevac(uid: String) { picture.dismissCasevac(uid); publish() }
+
+    /** One CoT event from the TAK server, on the main thread. Internal so device tests can feed sample CoT. */
+    internal fun onEvent(xml: String) {
+        val e = Cot.parse(xml)
+        if (e is Cot.Event.Chat) { _chats.value = (listOf(e.chat) + _chats.value).take(MAX_CHATS); return }
+        if (e == Cot.Event.Other) return
+        val news = picture.apply(e, System.currentTimeMillis())
+        publish()
+        news?.let { TeamAlertNotifier.post(app, it) }
+    }
+
+    private fun publish() {
+        _contacts.value = picture.contacts
+        _alerts.value = picture.alerts
+        _drawings.value = picture.drawings
+        _casevacs.value = picture.casevacs
     }
 
     /** A random id for this install, used as BASTION's TAK uid (not tied to the person or phone). */
@@ -128,8 +157,8 @@ class LinkClient private constructor(private val app: Context) {
     }
 
     companion object {
-        private const val MAX_CONTACTS = 200
         private const val MAX_CHATS = 100
+        private const val PRUNE_MS = 60_000L
         private const val ORIGINAL = "original.zip"
 
         @Volatile private var inst: LinkClient? = null
