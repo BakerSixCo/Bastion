@@ -19,5 +19,9 @@ TAK v2 test traffic: `tak-v2.py` (usage in its header) sends test alerts, marker
 B, logs what a node hears, and replays a captured packet. It needs Meshtastic's compression dictionaries, extracted
 from the Meshtastic APK on the test device (never committed).
 
+What ATAK itself sends: `cot-sink.py` (usage in its header) is a plain-TCP CoT endpoint that ATAK on the emulator
+reaches through `adb reverse` (ATAK's UDP outputs and 10.0.2.2 do not work there). It logs each event's type, keeps
+the full XML of the types you name, and can hand ATAK one CoT file. Remove the server from ATAK afterwards.
+
 Each node runs in its own network namespace on a bridge: the nodes mesh over
 Meshtastic's UDP multicast, which only one process per network stack can bind.

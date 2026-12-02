@@ -239,6 +239,27 @@ class CotTest {
      * Measured 12-02 (ATAK 5.5.1.8 → Meshtastic Android 2.8.4 → radios on 2.8.3): ATAK's CASEVAC crosses the mesh as a
      * plain marker (the SDK picks "marker" before "CASEVAC" because ATAK adds a colour), so it arrives with no 9-line.
      */
+    /**
+     * The 9-line as Meshtastic rebuilds an ATAK 5.5.1.8 CASEVAC once its SDK keeps it (TAKPacket-SDK fix, measured
+     * end to end 12-02): ATAK's list positions for Lines 6/7, `nonus_*`, and freq "0.0" for "none entered".
+     */
+    @Test
+    fun casevac_atakFormatEndToEnd() {
+        val f = (Cot.parse(ev("casevac-4", "b-r-f-h-c",
+            "<contact callsign='SDK FIX TEST'/><_medevac_ title='SDK FIX TEST' freq='0.0' urgent='1' priority='2' " +
+                "hoist='true' litter='1' ambulatory='1' security='1' hlz_marking='2' us_military='1' us_civilian='1' " +
+                "nonus_military='1' nonus_civilian='1' terrain_slope='true' terrain_slope_dir='N' terrain_loose='true'/>"))
+            as Cot.Event.Casevac).casevac.fields.toMap()
+        assertTrue("no frequency entered is not shown", f.keys.none { "frequency" in it })
+        assertEquals("P - Possible enemy troops in area", f["Line 6 security at pickup site"])
+        assertEquals("C - Smoke", f["Line 7 pickup site marking"])
+        assertEquals("1", f["Line 8 non-US military"])
+        assertEquals("1", f["Line 8 non-US civilian"])
+        assertEquals("N", f["Line 9 slope direction"])
+        assertEquals("38.90", (Cot.parse(ev("casevac-5", "b-r-f-h-c", "<_medevac_ freq='38.90'/>")) as Cot.Event.Casevac)
+            .casevac.fields.toMap()["Line 2 radio frequency"])
+    }
+
     @Test
     fun casevac_markerOnlyArrivalHasNoFields() {
         val c = (Cot.parse(ev("casevac-3", "b-r-f-h-c", "<contact callsign='MONARCH.1'/><color argb='-1'/>")) as Cot.Event.Casevac).casevac
