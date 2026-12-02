@@ -57,11 +57,25 @@ The Meshtastic app does not let other apps send for it. BASTION hands your text 
 ## What do "?" and "@" do at the start of a message?
 "?" asks BASTION's auto-answer for a card, and "@" asks where a unit is ("@base" is this phone). Anything else is chat and is never answered automatically. Auto-answer is off until you switch it on, and then answers only radios you approved.
 
-## Can BASTION show our channel's QR code?
-Not yet. Show it from the Meshtastic app's channel screen, in person: anyone who sees that code can read the channel. Once BASTION drives its own USB radio, it can show the same code full screen, with screenshots blocked.
-
 ## Can BASTION tell me a message arrived?
-Not through the Meshtastic app: BASTION can only say it handed the message to Meshtastic. With the USB pod, BASTION will say "delivered" only when the other radio confirms it; a channel message can only ever show "heard by the mesh".
+Not through the Meshtastic app: BASTION can only say it handed the message to Meshtastic, so check delivery in Meshtastic. With the USB pod, BASTION will say "delivered" only when the other radio confirms it; a channel message can only ever show "heard by the mesh".
+
+# Doing it in Meshtastic, ATAK and Kiwix
+
+## How do I share our channel with someone?
+In Meshtastic, not BASTION. Open Meshtastic → Settings → Channels: it shows a QR code for your channels. The other person scans it in their own Meshtastic app (on its channel screen, Scan QR code). If their app asks, they should add the channel rather than replace their channels. Do it in person and never send the code or its link by text, email or photo: anyone who has it can read the channel. Only scan codes from people you trust, because scanning also changes the radio's settings.
+
+## How do I connect my radio?
+In Meshtastic → Connection, pair the radio over Bluetooth (the PIN is on the radio's screen, or 123456 on radios without one). Set your region when Meshtastic asks (United States = US); a radio transmits nothing until its region is set. Then send a test message in Meshtastic. Settings → Setup guide, step 3, has the same steps.
+
+## How do I make a private channel?
+In Meshtastic → Settings → Channels, add a channel, give it your own name and let the app make a new key. The default channel (LongFast) uses a key everyone knows, so anyone in range can read it. Settings → Setup guide, step 5.
+
+## How do I see mesh radios on the ATAK map?
+In Meshtastic → Settings → Advanced → TAK Server, switch on the local TAK server, set the TAK mesh channel to your private channel, and export the TAK data package. Import it in BASTION (Mesh → Units and TAK), save the package for ATAK there, and import that file in ATAK. Settings → Setup guide, step 9, has every step.
+
+## Where are Wikipedia pages with pictures?
+In the Kiwix app, if it is installed. BASTION searches its own copies of the reference files; files downloaded inside Kiwix are not shared with BASTION.
 
 # Privacy and security
 

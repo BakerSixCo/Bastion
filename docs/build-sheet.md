@@ -242,3 +242,12 @@ recommendations, or do you want to pick item by item?" Owner: **"Yes"**.
 - **No dictation into radio messages:** a transcript is model output; mesh text stays "only text the user typed".
 - **CI:** GitHub Actions runs the JVM tests and lint on every push; no secrets, no release key in CI.
 - **Re-provisioning the S24+ with the release build** (erases BASTION's data once): later; Claude asks before doing it.
+
+## Owner decisions, 2026-12-01 (later)
+
+- **Channel QR codes stay in Meshtastic** (owner: "It should be done from meshtastic we just need a faq or something
+  for shit like that"). BASTION does not show or handle channel keys; the in-app FAQ (Settings → Questions and answers,
+  `docs/FAQ.md`) explains how to do it in Meshtastic, and has a section for other companion-app tasks.
+- **Sky tool** built (stars, moon, twilight; computed, true bearings). **Bowditch**: NGA's portal is down; owner to
+  choose between waiting and an archived copy of NGA's file.
+
