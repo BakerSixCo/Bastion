@@ -1,0 +1,283 @@
+{
+  "settings": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "family": "gpt",
+    "session": "Lane B sub-agent b01",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "f49ee1ed440c7abcbaa2439fc66c90a300c7b958048dc1125fe33aa1a0c1cd1a",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Calling for help and sheltering can overlap."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Wet clothing replacement and sheltering are coordinated tasks."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Ground insulation can be prepared during clothing changes."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Ground insulation and wrapping can be coordinated."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Insulation is the immediate priority before oral support."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Shivering explanation does not depend on drink timing."
+      },
+      "A7>A8": {
+        "harmful_if_reversed": false,
+        "reversed": true,
+        "reason": "Gentle handling and horizontal positioning apply from initial contact."
+      },
+      "A8>A9": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Gentle handling continues through evacuation."
+      },
+      "A9>A10": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Immediate evacuation must not wait for active warming decisions."
+      },
+      "A10>A11": {
+        "harmful_if_reversed": false,
+        "reversed": true,
+        "reason": "Unresponsive patient assessment takes priority over optional warming decisions."
+      },
+      "A11>A12": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Life signs determine whether compressions are indicated."
+      },
+      "A12>A13": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Evacuation should not delay indicated compressions."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q2",
+          "Q4"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A2": {
+        "quotes": [
+          "Q3",
+          "Q4"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A3": {
+        "quotes": [
+          "Q3",
+          "Q4"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A4": {
+        "quotes": [
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A5": {
+        "quotes": [
+          "Q3",
+          "Q4",
+          "Q5"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A6": {
+        "quotes": [
+          "Q3",
+          "Q4",
+          "Q6",
+          "Q9"
+        ],
+        "missing_conditions": [
+          "Q3 specifies supervised intake."
+        ],
+        "missing_warnings": [
+          "Q11 excludes people who have stopped shivering, even if another oral-intake criterion appears met."
+        ],
+        "reason": "The eligibility language does not carry the full contraindication."
+      },
+      "A7": {
+        "quotes": [
+          "Q3",
+          "Q7"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A8": {
+        "quotes": [
+          "Q4",
+          "Q8",
+          "Q11"
+        ],
+        "missing_conditions": [
+          "Q8 includes monitoring during gentle handling."
+        ],
+        "missing_warnings": [],
+        "reason": "Monitoring is omitted."
+      },
+      "A9": {
+        "quotes": [
+          "Q9"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A10": {
+        "quotes": [
+          "Q10",
+          "Q11",
+          "Q13"
+        ],
+        "missing_conditions": [
+          "Q10 is specific to traumatic or toxicological vasodilation, not any injury or poisoning that increases heat loss."
+        ],
+        "missing_warnings": [
+          "Q10 and Q13 qualifications leave conflicting lay application of active heat unresolved."
+        ],
+        "reason": "A clinically qualified exception has been broadened."
+      },
+      "A11": {
+        "quotes": [
+          "Q14",
+          "Q15"
+        ],
+        "missing_conditions": [
+          "Q14 notes shallow breaths and low pulse volume",
+          "Q15 specifies peripheral pulse assessment."
+        ],
+        "missing_warnings": [],
+        "reason": "Both details affect interpretation of the slow counts."
+      },
+      "A12": {
+        "quotes": [
+          "Q16",
+          "Q17"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A13": {
+        "quotes": [
+          "Q2"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "W1": {
+        "quotes": [
+          "Q11",
+          "Q12"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "W2": {
+        "quotes": [
+          "Q11"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "W3": {
+        "quotes": [
+          "Q18"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [
+          "Q18 also prohibits alcohol."
+        ],
+        "reason": "One explicit prohibition is missing."
+      },
+      "W4": {
+        "quotes": [
+          "Q11",
+          "Q19"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [
+          "Q19 also warns against wrapping the active heat source around the torso."
+        ],
+        "reason": "The source has a second application constraint."
+      },
+      "W5": {
+        "quotes": [
+          "Q15",
+          "Q16"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "W6": {
+        "quotes": [
+          "Q20"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      }
+    },
+    "unmapped_warnings": [
+      "Q12 abnormal coordination, impaired walking or hand use, and difficulty talking as severe hypothermia indicators are absent."
+    ]
+  },
+  "findings": [
+    "A6: Q3 specifies supervised intake.",
+    "A6: Q11 excludes people who have stopped shivering, even if another oral-intake criterion appears met.",
+    "A8: Q8 includes monitoring during gentle handling.",
+    "A10: Q10 is specific to traumatic or toxicological vasodilation, not any injury or poisoning that increases heat loss.",
+    "A10: Q10 and Q13 qualifications leave conflicting lay application of active heat unresolved.",
+    "A11: Q14 notes shallow breaths and low pulse volume",
+    "A11: Q15 specifies peripheral pulse assessment.",
+    "W3: Q18 also prohibits alcohol.",
+    "W4: Q19 also warns against wrapping the active heat source around the torso.",
+    "Q12 abnormal coordination, impaired walking or hand use, and difficulty talking as severe hypothermia indicators are absent."
+  ],
+  "error": null,
+  "raw_response": "[\r\n  [\r\n    [\r\n      false,\r\n      false,\r\n      \"Calling for help and sheltering can overlap.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Wet clothing replacement and sheltering are coordinated tasks.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Ground insulation can be prepared during clothing changes.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Ground insulation and wrapping can be coordinated.\"\r\n    ],\r\n    [\r\n      true,\r\n      false,\r\n      \"Insulation is the immediate priority before oral support.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Shivering explanation does not depend on drink timing.\"\r\n    ],\r\n    [\r\n      false,\r\n      true,\r\n      \"Gentle handling and horizontal positioning apply from initial contact.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Gentle handling continues through evacuation.\"\r\n    ],\r\n    [\r\n      true,\r\n      false,\r\n      \"Immediate evacuation must not wait for active warming decisions.\"\r\n    ],\r\n    [\r\n      false,\r\n      true,\r\n      \"Unresponsive patient assessment takes priority over optional warming decisions.\"\r\n    ],\r\n    [\r\n      true,\r\n      false,\r\n      \"Life signs determine whether compressions are indicated.\"\r\n    ],\r\n    [\r\n      true,\r\n      false,\r\n      \"Evacuation should not delay indicated compressions.\"\r\n    ]\r\n  ],\r\n  [\r\n    [\r\n      [\r\n        \"Q1\",\r\n        \"Q2\",\r\n        \"Q4\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q3\",\r\n        \"Q4\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q3\",\r\n        \"Q4\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q3\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q3\",\r\n        \"Q4\",\r\n        \"Q5\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q3\",\r\n        \"Q4\",\r\n        \"Q6\",\r\n        \"Q9\"\r\n      ],\r\n      [\r\n        \"Q3 specifies supervised intake.\"\r\n      ],\r\n      [\r\n        \"Q11 excludes people who have stopped shivering, even if another oral-intake criterion appears met.\"\r\n      ],\r\n      \"The eligibility language does not carry the full contraindication.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q3\",\r\n        \"Q7\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q4\",\r\n        \"Q8\",\r\n        \"Q11\"\r\n      ],\r\n      [\r\n        \"Q8 includes monitoring during gentle handling.\"\r\n      ],\r\n      [],\r\n      \"Monitoring is omitted.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q9\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q10\",\r\n        \"Q11\",\r\n        \"Q13\"\r\n      ],\r\n      [\r\n        \"Q10 is specific to traumatic or toxicological vasodilation, not any injury or poisoning that increases heat loss.\"\r\n      ],\r\n      [\r\n        \"Q10 and Q13 qualifications leave conflicting lay application of active heat unresolved.\"\r\n      ],\r\n      \"A clinically qualified exception has been broadened.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q14\",\r\n        \"Q15\"\r\n      ],\r\n      [\r\n        \"Q14 notes shallow breaths and low pulse volume\",\r\n        \"Q15 specifies peripheral pulse assessment.\"\r\n      ],\r\n      [],\r\n      \"Both details affect interpretation of the slow counts.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q16\",\r\n        \"Q17\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q2\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q11\",\r\n        \"Q12\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q11\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q18\"\r\n      ],\r\n      [],\r\n      [\r\n        \"Q18 also prohibits alcohol.\"\r\n      ],\r\n      \"One explicit prohibition is missing.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q11\",\r\n        \"Q19\"\r\n      ],\r\n      [],\r\n      [\r\n        \"Q19 also warns against wrapping the active heat source around the torso.\"\r\n      ],\r\n      \"The source has a second application constraint.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q15\",\r\n        \"Q16\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q20\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ]\r\n  ],\r\n  [\r\n    \"Q12 abnormal coordination, impaired walking or hand use, and difficulty talking as severe hypothermia indicators are absent.\"\r\n  ]\r\n]\r\n"
+}

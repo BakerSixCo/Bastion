@@ -1,0 +1,145 @@
+{
+  "settings": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "family": "gpt",
+    "session": "Lane B sub-agent b03",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "d86c81bf9236eeb1197436ed9b90f0db4eda79d73761e2e3c24518231fbe7cbd",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "AMS findings and typical onset are complementary facts."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "HACE can present independently of recognized AMS."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "HACE and HAPE recognition are independent."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "HAPE timing adds context without changing the symptom pattern."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Differential diagnoses can be considered at any point."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q2",
+          "Q3",
+          "Q9"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The AMS threshold, symptom combinations and rarity below the lower elevation match."
+      },
+      "A2": {
+        "quotes": [
+          "Q2"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Both onset windows match."
+      },
+      "A3": {
+        "quotes": [
+          "Q5",
+          "Q6",
+          "Q7",
+          "Q13"
+        ],
+        "missing_conditions": [
+          "Q5: Isolated HACE is reported; listing the usual progression alone leaves that exception implicit."
+        ],
+        "missing_warnings": [],
+        "reason": "The classic features and urgently concerning findings are supported."
+      },
+      "A4": {
+        "quotes": [
+          "Q8",
+          "Q9",
+          "Q10"
+        ],
+        "missing_conditions": [
+          "Q8: The attached formal criteria require a combination of two signs and two symptoms, including the one-field qualification for auscultation findings."
+        ],
+        "missing_warnings": [
+          "Q8,Q10: The formal cyanosis criterion is central; blue fingertips appear in a separate severe-distress warning and do not establish central cyanosis."
+        ],
+        "reason": "The descriptions are supported but two different uses of cyanosis are merged."
+      },
+      "A5": {
+        "quotes": [
+          "Q11"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The proportion and second-night timing match."
+      },
+      "A6": {
+        "quotes": [
+          "Q3",
+          "Q4"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The listed alternatives and the dehydration mimic are supported."
+      },
+      "W1": {
+        "quotes": [
+          "Q12",
+          "Q13",
+          "Q14",
+          "Q15"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Emergency status, evacuation and the fatal time window are supported."
+      },
+      "W2": {
+        "quotes": [
+          "Q14",
+          "Q16"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Both risk and unusual progression are supported."
+      },
+      "W3": {
+        "quotes": [
+          "Q17"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The normal-treatment qualifier is preserved."
+      }
+    },
+    "unmapped_warnings": [
+      "Q5: Missing that HACE can present without preceding recognized AMS."
+    ]
+  },
+  "findings": [
+    "A3: Q5: Isolated HACE is reported; listing the usual progression alone leaves that exception implicit.",
+    "A4: Q8: The attached formal criteria require a combination of two signs and two symptoms, including the one-field qualification for auscultation findings.",
+    "A4: Q8,Q10: The formal cyanosis criterion is central; blue fingertips appear in a separate severe-distress warning and do not establish central cyanosis.",
+    "Q5: Missing that HACE can present without preceding recognized AMS."
+  ],
+  "error": null,
+  "raw_response": "[\r\n  [\r\n    [\r\n      false,\r\n      false,\r\n      \"AMS findings and typical onset are complementary facts.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"HACE can present independently of recognized AMS.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"HACE and HAPE recognition are independent.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"HAPE timing adds context without changing the symptom pattern.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Differential diagnoses can be considered at any point.\"\r\n    ]\r\n  ],\r\n  [\r\n    [\r\n      [\r\n        \"Q1\",\r\n        \"Q2\",\r\n        \"Q3\",\r\n        \"Q9\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The AMS threshold, symptom combinations and rarity below the lower elevation match.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q2\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Both onset windows match.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q5\",\r\n        \"Q6\",\r\n        \"Q7\",\r\n        \"Q13\"\r\n      ],\r\n      [\r\n        \"Q5: Isolated HACE is reported; listing the usual progression alone leaves that exception implicit.\"\r\n      ],\r\n      [],\r\n      \"The classic features and urgently concerning findings are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q8\",\r\n        \"Q9\",\r\n        \"Q10\"\r\n      ],\r\n      [\r\n        \"Q8: The attached formal criteria require a combination of two signs and two symptoms, including the one-field qualification for auscultation findings.\"\r\n      ],\r\n      [\r\n        \"Q8,Q10: The formal cyanosis criterion is central; blue fingertips appear in a separate severe-distress warning and do not establish central cyanosis.\"\r\n      ],\r\n      \"The descriptions are supported but two different uses of cyanosis are merged.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q11\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The proportion and second-night timing match.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q3\",\r\n        \"Q4\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The listed alternatives and the dehydration mimic are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q12\",\r\n        \"Q13\",\r\n        \"Q14\",\r\n        \"Q15\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Emergency status, evacuation and the fatal time window are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q14\",\r\n        \"Q16\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Both risk and unusual progression are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q17\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The normal-treatment qualifier is preserved.\"\r\n    ]\r\n  ],\r\n  [\r\n    \"Q5: Missing that HACE can present without preceding recognized AMS.\"\r\n  ]\r\n]\r\n"
+}
