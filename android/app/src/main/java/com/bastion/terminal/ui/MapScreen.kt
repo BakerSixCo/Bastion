@@ -249,7 +249,11 @@ private fun MapView(store: MapPacks, packs: List<MapPack>, modifier: Modifier) {
     // Precise and approximate together (Android 12+ drops a request for precise alone); Phone settings once turned down.
     val askGps = rememberLocationAsk(onGranted = { hasGps = true })
     LaunchedEffect(hasGps) { if (hasGps) location.start() }
-    val contacts by remember { LinkClient.get(ctx) }.contacts.collectAsState()
+    val link = remember { LinkClient.get(ctx) }
+    val contacts by link.contacts.collectAsState()
+    val takDrawings by link.drawings.collectAsState()
+    val takAlerts by link.alerts.collectAsState()
+    val takCasevacs by link.casevacs.collectAsState()
 
     // What the packs cover together.
     val west = packs.minOf { it.west }; val east = packs.maxOf { it.east }
@@ -280,7 +284,7 @@ private fun MapView(store: MapPacks, packs: List<MapPack>, modifier: Modifier) {
             if (lines.none { it.id == TRAILS } && packs.any { p -> p.layers.any { it.id == MOTO } }) add(TRAILS to "Trails")
             if (packs.any { it.elevZoom != null }) { add(SLOPE to "Steepness"); add(SHADE to "Shaded relief") }
             add(GRID to "Military grid (MGRS)")
-            add("team" to "Team positions")
+            add("team" to "Team (TAK units, markers, routes and shapes)")
             // Extras: there when wanted, off until then.
             if (packs.any { it.elevZoom != null }) add(SUN to "Sun and shade")
             packs.flatMap { it.layers }.distinctBy { it.id }.filter { it.id in EXTRAS }.forEach { add(it.id to it.title) }
@@ -598,17 +602,19 @@ private fun MapView(store: MapPacks, packs: List<MapPack>, modifier: Modifier) {
             start?.let { (la, lo) -> marker(text, sx(Geo.x(lo)), sy(Geo.y(la)), Color(0xFF2E7D32), "S", density) }
             dest?.let { (la, lo) -> marker(text, sx(Geo.x(lo)), sy(Geo.y(la)), Color(0xFFC62828), "X", density) }
 
-            // Team.
-            if ("team" in on) contacts.filter { it.hasPosition }.forEach { c ->
-                val x = sx(Geo.x(c.lon)); val y = sy(Geo.y(c.lat))
-                if (x < -50 || y < -50 || x > size.width + 50 || y > size.height + 50) return@forEach
-                drawCircle(Color.White, 8f * density, Offset(x, y))
-                drawCircle(Color(0xFFEF6C00), 6f * density, Offset(x, y))
-                label(text, c.callsign.substringBefore(" - "), x + 10 * density, y - 8 * density)
-            }
-
             // Ground metres per screen pixel here.
             val mpp = Geo.metersPerPixel(Geo.lat(cy), 0) * Geo.TILE / s
+
+            // The TAK picture: routes, shapes, units and markers; alerts and CASEVAC sites always (they are emergencies).
+            drawTakPicture(
+                text, density, zoom, System.currentTimeMillis(), mpp,
+                contacts = if ("team" in on) contacts else emptyList(),
+                drawings = if ("team" in on) takDrawings else emptyList(),
+                alerts = takAlerts, casevacs = takCasevacs,
+                at = { la, lo -> Offset(sx(Geo.x(lo)), sy(Geo.y(la))) },
+                marker = { x, y, c, g -> marker(text, x, y, c, g, density) },
+                label = { str, x, y -> label(text, str, x, y) },
+            )
 
             // This phone.
             fix?.let { f ->
@@ -906,6 +912,16 @@ private fun MapView(store: MapPacks, packs: List<MapPack>, modifier: Modifier) {
                             }) { Text("★ " + p.name + (if (p.from.isBlank()) "" else "  (from ${p.from})")) }
                         }
                         Text("Team", style = MaterialTheme.typography.titleSmall)
+                    }
+                    // Team alerts and CASEVAC pickup sites first: going to help is the likeliest trip.
+                    val sos = takAlerts.mapNotNull { a -> a.alert.lat?.let { la -> a.alert.lon?.let { lo -> Triple("⚠ " + a.alert.kind.label + ": " + a.alert.sender, la, lo) } } } +
+                        takCasevacs.mapNotNull { c -> c.casevac.lat?.let { la -> c.casevac.lon?.let { lo -> Triple("✚ CASEVAC " + c.casevac.title, la, lo) } } }
+                    sos.forEach { (name, la, lo) ->
+                        val inside = store.covers(la, lo)
+                        TextButton(enabled = inside, onClick = {
+                            dest = la to lo; destName = name.drop(2); showGoTo = false
+                            cx = Geo.x(lo); cy = Geo.y(la); plan()
+                        }) { Text(name + (if (inside) "" else "  (off the map)")) }
                     }
                     if (units.isEmpty()) Text("No team positions known yet (they come from the TAK link on the Mesh tab).")
                     units.forEach { c: TakContact ->

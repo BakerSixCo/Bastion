@@ -46,6 +46,7 @@ class FaqTest {
         assertTrue("loopback only", "127.0.0.1" in text && "byteArrayOf(127, 0, 0, 1)" in code("link/TakClient.kt"))
         assertTrue("wipe keeps the model", "keeps the PINs, the AI model" in text && "KEEP_FILE_DIRS = setOf(\"models\")" in code("security/AppLock.kt"))
         assertTrue("true bearings", "true bearings" in text && "true" in code("nav/SkyReport.kt"))
+        assertTrue("stale TAK units kept 12 hours", "for 12 hours" in text && "STALE_GRACE_MS = 12 * 3_600_000L" in code("link/TakPicture.kt"))
         assertTrue("'?' and '@' commands", "\"?\" asks" in text && "t.startsWith(\"@\")" in code("mesh/MeshAutoResponder.kt"))
     }
 

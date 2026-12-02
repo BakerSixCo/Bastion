@@ -84,6 +84,8 @@ fun HomeScreen(
 ) {
     val field = rememberFieldState()
     val act: @Composable () -> Unit = {
+        // TAK team alerts and CASEVAC requests come first: someone on the team needs help now.
+        TeamAlertBanner(onOpenMap = onOpenMap)
         EmergencySection(onEmergency)
         StatusLine(field)
         AppsGrid(onMessage = onMessage, onUndoable = onUndoable)

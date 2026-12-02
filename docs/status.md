@@ -41,6 +41,17 @@ Implemented (v0.1.0, `android/`):
 
 ## Test evidence
 
+### TAK picture in BASTION (2026-12-01)
+
+Owner: "It's all" — everything ATAK shares, read-only, acted on in ATAK. CoT formats checked against ATAK-CIV's source
+(EmergencyManager, RangeAndBearingMapItem, DrawingCircle/Rectangle/Shape, ShapeDetailHandler, MedLineView).
+- **JVM:** `CotTest` 12, `TakPictureTest` 5, `TeamAlertTextTest` 2, `FaqTest` pass; all 390+ unit tests and lint pass.
+- **Tested on emulator (simulated CoT, no ATAK or radio):** `TeamAlertUiTest` 1/1 (911 alert + CASEVAC on Home, 9-line
+  in words, repeats add no second banner, "Hide here", cancel clears it); Home look checked by screenshot.
+- **Tested on Galaxy S24+:** debug build installs and opens Home with no crash; no alerts on the network, so no banner.
+- **Not tested:** real ATAK traffic through Meshtastic's TAK server (needs ATAK's licence accepted on a test device —
+  owner's call), map overlays on device (code-reviewed only), the notification on a real alert.
+
 ### First physical phone — Galaxy S24+ (2026-11-30)
 
 SM-S926U1, Snapdragon 8 Gen 3, Android 17 / One UI 9.0 (patch 2026-10-05), 12 GB advertised (11.6 GB usable), 223 GB.

@@ -219,6 +219,11 @@ JDK 25 — set `JAVA_HOME` to the installed Temurin 21
   127.0.0.1; no name lookups; no new network dependency. `NetworkGuardTest`
   enforces this — extend it, never weaken it. Android also adds
   `ACCESS_LOCAL_NETWORK` implicitly on Android 17.
+- **Read-only TAK picture (owner 2026-12-01, "It's all"):** `link/Cot` reads alerts, CASEVAC, markers, routes, shapes
+  and deletes; `link/TakPicture` keeps it honest (stale, deletes; an alert stays until its sender cancels it, the user
+  hides it here, or a day passes — ATAK re-sends alerts with a 10 s stale and a mesh drops some). Shown on Home
+  (`ui/TeamAlerts`), the TAK card and the map (`ui/TakMapLayer`); acted on in ATAK. BASTION never sends any of it, and
+  never edits TAK items. CoT formats follow ATAK-CIV's source (cited in `Cot.kt`); test with its formats (`CotTest`).
 
 ## Checked answers (owner requirement 2026-11-24: never show a wrong answer)
 
