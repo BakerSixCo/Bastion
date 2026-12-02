@@ -233,6 +233,8 @@ JDK 25 — set `JAVA_HOME` to the installed Temurin 21
   Measured 12-02 on 2.8.3 simulators (`tools/meshsim/tak-v2.py`): everything arrives, except that ATAK's CASEVAC
   crosses as a plain marker (Meshtastic's SDK), so its 9-line is lost; the banner says so. Never word a missing
   9-line as "none was sent". Meshtastic rebuilds CoT with letters/names for Lines 6/7 (`Cot.coded` reads both).
+  Fix submitted to Meshtastic (branch fix/casevac-atak-9-line on the BakerSixCo fork (https://github.com/BakerSixCo/TAKPacket-SDK/tree/fix/casevac-atak-9-line; CI green on all five bindings; upstream PR awaiting the owner's OK)): ATAK's own format is list positions and `nonus_*`; once it ships, Meshtastic
+  writes positions, which `Cot.coded` already reads. `tools/meshsim/cot-sink.py` shows what ATAK really sends.
 
 ## Checked answers (owner requirement 2026-11-24: never show a wrong answer)
 
