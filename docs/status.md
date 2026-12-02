@@ -83,6 +83,18 @@ Owner: "It's all" — everything ATAK shares, read-only, acted on in ATAK. CoT f
     output does not work on the emulator, and its database is encrypted).
   - Meshtastic also saves every received route as a data package in the phone's Downloads (its own behaviour).
   - Reported to Meshtastic with the owner's OK: https://github.com/meshtastic/TAKPacket-SDK/issues/261
+- **CASEVAC fix for Meshtastic (owner "fix it so it works", 12-02):** pull request branch fix/casevac-atak-9-line on the BakerSixCo fork (https://github.com/BakerSixCo/TAKPacket-SDK/tree/fix/casevac-atak-9-line; CI green on all five bindings; upstream PR awaiting the owner's OK), all five SDK bindings.
+  - Captured ATAK 5.5.1.8's real CASEVAC over a plain-TCP TAK endpoint (`tools/meshsim/cot-sink.py`): Lines 6/7 are
+    list positions (`security="1"` = P, `hlz_marking="2"` = Smoke), nationality is `nonus_*`, and it carries a
+    `<color>` and a parent `<link>`.
+  - Also measured: ATAK reads Lines 6/7 with `Integer.parseInt`, so a CASEVAC rebuilt with `security="P"` made ATAK
+    log `NumberFormatException` and show "N - No enemy troops in area". Fixed in the SDK's builder too.
+  - Verified end to end (simulated radio, tested on emulator): the patched SDK's frame for the real capture, sent from
+    radio B, reached BASTION with the full 9-line (Line 6 "P - Possible enemy", Line 7 "C - Smoke", Lines 3-5, 8, 9).
+    The patched builder's XML opened in ATAK 5.5.1.8 shows every line as entered.
+  - SDK tests: Kotlin 523/523 + spotless/detekt/apiCheck and Python 519 run here; Swift, TypeScript and C# in CI.
+  - In the field it takes effect when Meshtastic ships an app with the new SDK (sender side). Until then BASTION's
+    banner keeps saying the 9-line was lost. BASTION now also hides ATAK's `freq="0.0"` (no frequency entered).
 - **Not tested:** the alert notification and vibration from a real mesh alert on the S24+ (the vibration itself was
   verified 12-01 with the sample).
 
