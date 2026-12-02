@@ -224,6 +224,8 @@ JDK 25 — set `JAVA_HOME` to the installed Temurin 21
   hides it here, or a day passes — ATAK re-sends alerts with a 10 s stale and a mesh drops some). Shown on Home
   (`ui/TeamAlerts`), the TAK card and the map (`ui/TakMapLayer`); acted on in ATAK. BASTION never sends any of it, and
   never edits TAK items. CoT formats follow ATAK-CIV's source (cited in `Cot.kt`); test with its formats (`CotTest`).
+  Alerts vibrate, felt not heard (`TeamAlertBuzz`, owner 12-01): played by BASTION at alarm priority, because One UI
+  replaces notification-channel vibration patterns; the channels themselves stay silent.
 
 ## Checked answers (owner requirement 2026-11-24: never show a wrong answer)
 

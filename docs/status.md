@@ -49,6 +49,9 @@ Owner: "It's all" — everything ATAK shares, read-only, acted on in ATAK. CoT f
 - **Tested on emulator (simulated CoT, no ATAK or radio):** `TeamAlertUiTest` 1/1 (911 alert + CASEVAC on Home, 9-line
   in words, repeats add no second banner, "Hide here", cancel clears it); Home look checked by screenshot.
 - **Tested on Galaxy S24+:** debug build installs and opens Home with no crash; no alerts on the network, so no banner.
+- **Team alert vibration (owner 12-01, felt not heard):** tested on Galaxy S24+: a channel vibration pattern was
+  replaced by One UI's own 1.1 s buzz, so BASTION plays it itself (alarm priority, channel silent); `dumpsys vibrator_manager` then showed our waveform finished, 10,523 ms, strength 18%/39%. Not felt by a person yet
+  (phone-check item); vibration on Mute follows Android's alarm rule, not tested on Mute.
 - **Not tested:** real ATAK traffic through Meshtastic's TAK server (needs ATAK's licence accepted on a test device —
   owner's call), map overlays on device (code-reviewed only), the notification on a real alert.
 

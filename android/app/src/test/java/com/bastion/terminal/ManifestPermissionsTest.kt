@@ -23,7 +23,8 @@ class ManifestPermissionsTest {
         "android.permission.FOREGROUND_SERVICE" to "always-on BastionService (owner 2026-11-22)",
         "android.permission.FOREGROUND_SERVICE_SPECIAL_USE" to "BastionService type",
         "android.permission.FOREGROUND_SERVICE_LOCATION" to "BastionService location for @ locate",
-        "android.permission.POST_NOTIFICATIONS" to "the service's permanent notification",
+        "android.permission.POST_NOTIFICATIONS" to "the service's permanent notification and TAK team alerts",
+        "android.permission.VIBRATE" to "TAK team alerts: slow, quiet vibration played by BASTION (owner 2026-12-01)",
         "android.permission.REQUEST_INSTALL_PACKAGES" to "device manager installs kit APKs from the phone",
     )
 
