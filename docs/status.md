@@ -67,9 +67,11 @@ Tested on named physical hardware (Galaxy S24+ SM-S926U1, Android 17):
   warnings (33 in 300 log lines before the fix, during the first-start import), and Bowditch is searchable. Not
   re-observed: a screen opened during a long first-start import (that import had finished); a 15 MB labelled test file
   imported later while searches kept answering.
-- **Left on the phone by the test:** that test file is now one of the 419 documents, and BASTION has no way to remove a
-  single document (only packs). Owner decision pending: reset BASTION's data once more before the owner's setup steps,
-  or wait for a "remove document" feature.
+- **Test file removed (owner "A"):** the labelled test file had become one of 419 documents and BASTION cannot remove a
+  single document (only packs; a gap for users too). BASTION's data was reset once more the same way (files moved
+  aside, role released, reinstall, files back, `provision.ps1`). **During the new first-start import, tested on the
+  S24+:** Library and Settings showed live counts (145 → 238 → 270 documents, "Adding …"), never "No documents yet";
+  0 connection waits. `phone-check.ps1`: only "Apply setup" and the location permission left (owner steps).
 - Release key: not yet backed up (owner told; prerequisite for later updates).
 
 ### TAK picture in BASTION (2026-12-01)
