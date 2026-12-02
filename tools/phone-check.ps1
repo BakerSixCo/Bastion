@@ -137,6 +137,10 @@ Info 'Screen lock' $(if ($cred -eq 'NONE') { 'none: anyone holding the phone can
 $lockTask = ((A shell 'dumpsys activity activities') -split "`r?`n" | Where-Object { $_ -match 'mLockTaskModeState=' } | Select-Object -First 1) -replace '.*mLockTaskModeState=', ''
 Info 'Kiosk (lock task)' $(if ($lockTask.Trim() -eq 'LOCKED') { 'LOCKED: instrumented UI tests cannot run on this phone (run them on the emulator)' } else { $lockTask.Trim() })
 
+# Push-to-talk needs the Vosk speech model from the kit (12-01: the S24+ had no offline speech pack of its own).
+$speechModel = (A shell 'ls /sdcard/Android/media/com.bastion.terminal/speech/*/am/final.mdl 2>/dev/null') -match 'final\.mdl'
+Check 'Speech model' $speechModel 'push-to-talk model in BASTION''s speech folder (provision.ps1 copies kit\speech)'
+
 $df = (A shell df -h /data) -split "`n" | Select-Object -Last 1
 Info 'Storage' ($df -replace '\s+', ' ')
 
@@ -144,7 +148,8 @@ Write-Host ''
 Write-Host 'Still needs a person (record results in docs/status.md, labelled "tested on <phone>"):'
 Write-Host '  - GPS: first fix outdoors with no internet (S24+ 11-30: 62 s).'
 Write-Host '  - Mesh: Meshtastic linked to a simulated or real radio; a typed reply from the BASTION inbox arrives with the exact text.'
-Write-Host '  - Map: pan and zoom 10 s, then "adb shell dumpsys gfxinfo com.bastion.terminal" (target under 2% janky, 99th under 33 ms).'
+Write-Host '  - Map: open Map, then "python -I tools/map-journey.py --serial <phone> --label <build>" (SurfaceFlinger frames; target 0 frozen, p99 under 33 ms).'
+Write-Host '  - Voice: in Ask, tap the microphone, allow it once, say "how do I treat a burn"; the words appear, then it searches after 2 s.'
 Write-Host '  - Ask: import a model, ask "How do I treat hypothermia?"; note load time, GPU or CPU, and what is shown.'
 Write-Host '  - Routing: a walking route and a driving route across two state packs.'
 Write-Host '  - Colours: Settings, Screen, Light: the bottom bar is light with a dark back button; Dark: the reverse (S24+ 12-01 drew a dark band).'

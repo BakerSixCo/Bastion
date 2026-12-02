@@ -15,6 +15,10 @@
     <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
 
+    <!-- Push-to-talk in Ask (owner 2026-12-01: RECORD_AUDIO, push-to-talk only, Vosk on the phone). The microphone
+         is open only while the person's tap keeps it on; nothing is recorded or sent; never used for mesh messages. -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-feature android:name="android.hardware.microphone" android:required="false" />
     <!-- Settings' screen-lock gate (ui/SettingsScreen confirmScreenLock) asks with BiometricPrompt, which throws
          SecurityException without this install-time permission (found by lint 2026-12-01; the S24+ has swipe lock
          only, so the gate had never run there). It lets BASTION ask the system to confirm the phone's own lock;

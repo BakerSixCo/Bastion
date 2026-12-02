@@ -15,3 +15,9 @@
 -dontwarn org.jetbrains.annotations.**
 # Keep native method names generally
 -keepclasseswithmembernames class * { native <methods>; }
+
+# Vosk (offline push-to-talk, owner 12-01) reaches libvosk through JNA, which finds classes and fields by reflection.
+-keep class com.sun.jna.** { *; }
+-keepclassmembers class * extends com.sun.jna.** { public *; }
+-keep class org.vosk.** { *; }
+-dontwarn java.awt.**

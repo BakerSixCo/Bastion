@@ -1,5 +1,12 @@
 package com.bastion.terminal.ui
 
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import com.bastion.terminal.speech.PushToTalk
+import com.bastion.terminal.speech.SpeechText
+import kotlinx.coroutines.delay
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -62,6 +69,29 @@ fun AskScreen(
     var showBallistics by rememberSaveable { mutableStateOf(false) }
     // Ask keeps its scroll position while another tab is open (BastionApp's tab states), but a new search always
     // starts at the top, so its first result and the Sources heading are in view (found by the release smoke 12-01).
+    // Push-to-talk: the phrase goes into the box, shown for 2 s ("Searching for ...") so a mishearing can be changed
+    // before anything is searched (gap plan 4.3). Never used for mesh messages.
+    val ptt = remember { PushToTalk.get(ctx) }
+    val talk by ptt.state.collectAsState()
+    var voiceSearch by remember { mutableStateOf<String?>(null) }
+    var micRefused by rememberSaveable { mutableStateOf(false) }
+    val askMic = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { ok ->
+        micRefused = !ok
+        if (ok) ptt.start()
+    }
+    LaunchedEffect(Unit) { ptt.refresh() }
+    LaunchedEffect(talk) {
+        val heard = talk as? PushToTalk.State.Heard ?: return@LaunchedEffect
+        s.query = heard.text
+        voiceSearch = heard.text
+        ptt.consumed()
+    }
+    LaunchedEffect(voiceSearch) {
+        val q = voiceSearch ?: return@LaunchedEffect
+        delay(VOICE_PAUSE_MS)
+        if (voiceSearch == q && s.query == q) s.search()
+        voiceSearch = null
+    }
     val list = rememberLazyListState()
     var shownSearch by rememberSaveable { mutableIntStateOf(-1) }
     LaunchedEffect(s.searchNo) {
@@ -86,10 +116,30 @@ fun AskScreen(
         item {
             OutlinedTextField(
                 value = s.query,
-                onValueChange = { s.query = it },
+                onValueChange = { s.query = it; voiceSearch = null },   // typing cancels a spoken question's search
                 label = { Text("Question or keywords") },
                 modifier = Modifier.fillMaxWidth(),
+                trailingIcon = {
+                    // Push-to-talk (owner 12-01): one phrase per tap, shown here before anything is searched.
+                    val listening = talk is PushToTalk.State.Listening || talk is PushToTalk.State.Loading
+                    IconButton(
+                        enabled = talk !is PushToTalk.State.NoModel && !s.searching && !s.generating,
+                        onClick = {
+                            when {
+                                listening -> ptt.stop()
+                                ptt.micAllowed() -> { voiceSearch = null; ptt.start() }
+                                else -> askMic.launch(android.Manifest.permission.RECORD_AUDIO)
+                            }
+                        },
+                    ) {
+                        Icon(
+                            if (listening) BastionIcons.Stop else BastionIcons.Mic,
+                            contentDescription = if (listening) "Stop listening" else "Speak your question",
+                        )
+                    }
+                },
             )
+            VoiceLine(talk, voiceSearch, micRefused)
         }
         item {
             Button(
@@ -358,4 +408,24 @@ private fun withheldReason(d: CheckedAnswer.Decision): String = when (d.failed) 
     CheckedAnswer.Failed.IDENTIFY -> "BASTION does not say whether a particular wild mushroom, plant or berry is safe to eat: " +
         "a description cannot identify it."
     else -> ""
+}
+
+/** Pause between hearing a question and searching for it, so a mishearing can be seen and changed. */
+private const val VOICE_PAUSE_MS = 2_000L
+
+@Composable
+private fun VoiceLine(talk: PushToTalk.State, voiceSearch: String?, micRefused: Boolean) {
+    val line = when {
+        voiceSearch != null -> "Searching for “$voiceSearch” in 2 s. Change the text to stop it."
+        talk is PushToTalk.State.Listening -> "Listening… " + talk.partial.ifBlank { "say your question" }
+        talk is PushToTalk.State.Loading -> "Opening the microphone…"
+        talk is PushToTalk.State.Failed -> talk.reason
+        talk is PushToTalk.State.NoModel -> talk.reason
+        micRefused -> "The microphone is not allowed. Allow it in Phone settings to speak questions."
+        else -> null
+    } ?: return
+    Text(line, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
+        modifier = Modifier.padding(top = 4.dp))
+    if (talk is PushToTalk.State.Listening) Text(SpeechText.PRIVACY, style = MaterialTheme.typography.labelSmall,
+        color = MaterialTheme.colorScheme.onSurfaceVariant)
 }
