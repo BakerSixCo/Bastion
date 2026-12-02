@@ -91,11 +91,13 @@ fun SettingsScreen(onClose: () -> Unit) {
     val tick by store.changeCounter.collectAsState()
     var docCount by remember { mutableIntStateOf(0) }
     var docBytes by remember { mutableLongStateOf(0L) }
+    var counted by remember { mutableStateOf(false) }
     val bulk by store.bulkStatus.collectAsState()
     LaunchedEffect(tick) {
         val (c, b) = store.stats()
         docCount = c
         docBytes = b
+        counted = true
     }
 
     androidx.compose.material3.Scaffold(
@@ -129,10 +131,12 @@ fun SettingsScreen(onClose: () -> Unit) {
             StatusCard(
                 title = "Library",
                 ok = docCount > 0,
-                body = if (docCount > 0) {
-                    "$docCount document(s), ${TextUtil.formatSize(docBytes)} indexed. Full-text search works fully offline."
-                } else {
-                    "No documents yet. Import text, Markdown, PDF or EPUB files in the Library tab."
+                body = when {
+                    // Unknown until the first count returns: never claim "no documents" before it does.
+                    !counted -> "Counting documents…"
+                    docCount > 0 ->
+                        "$docCount document(s), ${TextUtil.formatSize(docBytes)} indexed. Full-text search works fully offline."
+                    else -> "No documents yet. Import text, Markdown, PDF or EPUB files in the Library tab."
                 } + (if (bulk.isBlank()) "" else "\n$bulk"),
             )
             LocalAiCard()
