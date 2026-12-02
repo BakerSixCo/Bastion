@@ -197,6 +197,55 @@ class CotTest {
         assertEquals("N - No enemy troops in area", calm["Line 6 security at pickup site"])
     }
 
+    /**
+     * A CASEVAC that crossed the mesh is rebuilt by Meshtastic's TAKPacket-SDK (`CotXmlBuilder`), which writes letters
+     * and names, not ATAK's list positions, plus the HLZ brief and ZMIST lines. Attribute set from the SDK's own fixture
+     * `casevac_medline.xml` and builder (read 12-02).
+     */
+    @Test
+    fun casevac_readsMeshtasticSpellings() {
+        val xml = ev("casevac-2", "b-r-f-h-c",
+            "<contact callsign='M-1'/><_medevac_ title='M-1' medline_remarks='2 litter 1 amb' freq='38.90' precedence='Urgent' " +
+                "urgent='2' priority='1' hoist='true' extraction_equipment='true' litter='2' ambulatory='1' security='P' " +
+                "hlz_marking='Smoke' zone_prot_marker='Green smoke' us_military='2' non_us_military='1' terrain_slope='true' " +
+                "terrain_slope_dir='NE' terrain_loose='true' marked_by='VS-17 panel' winds_are_from='270'>" +
+                "<zMistsMap><zMist title='P1' z='Z1' m='GSW' i='left leg' s='alert' t='TQ'/><zMist title='P2'/></zMistsMap></_medevac_>")
+        val f = (Cot.parse(xml) as Cot.Event.Casevac).casevac.fields.toMap()
+        assertEquals("Urgent", f["Line 3 precedence"])
+        assertEquals("yes", f["Line 4 extraction equipment"])
+        assertEquals("P - Possible enemy troops in area", f["Line 6 security at pickup site"])
+        assertEquals("C - Smoke", f["Line 7 pickup site marking"])
+        assertEquals("1", f["Line 8 non-US military"])
+        assertEquals("NE", f["Line 9 slope direction"])
+        assertEquals("VS-17 panel", f["HLZ brief: marked by"])
+        assertEquals("270", f["HLZ brief: winds from"])
+        assertEquals("2 litter 1 amb", f["Remarks"])
+        assertEquals("zap number Z1; mechanism GSW; injuries left leg; signs alert; treatment TQ", f["ZMIST P1"])
+        assertTrue("an empty ZMIST line is left out", "ZMIST P2" !in f)
+        // Every security letter and marking name; unknown text is shown as sent, never guessed.
+        fun sec(v: String) = (Cot.parse(xml.replace("security='P'", "security='$v'")) as Cot.Event.Casevac).casevac.fields.toMap()["Line 6 security at pickup site"]
+        assertEquals("N - No enemy troops in area", sec("N"))
+        assertEquals("E - Enemy troops, approach with caution", sec("E"))
+        assertEquals("X - Enemy troops, armed escort required", sec("X"))
+        assertEquals("Hostile ridge", sec("Hostile ridge"))
+        fun hlz(v: String) = (Cot.parse(xml.replace("hlz_marking='Smoke'", "hlz_marking='$v'")) as Cot.Event.Casevac).casevac.fields.toMap()["Line 7 pickup site marking"]
+        assertEquals("A - Panels", hlz("Panels"))
+        assertEquals("B - Pyrotechnic signal", hlz("Pyro"))
+        assertEquals("D - None", hlz("None"))
+        assertEquals("E - Other", hlz("Other"))
+    }
+
+    /**
+     * Measured 12-02 (ATAK 5.5.1.8 → Meshtastic Android 2.8.4 → radios on 2.8.3): ATAK's CASEVAC crosses the mesh as a
+     * plain marker (the SDK picks "marker" before "CASEVAC" because ATAK adds a colour), so it arrives with no 9-line.
+     */
+    @Test
+    fun casevac_markerOnlyArrivalHasNoFields() {
+        val c = (Cot.parse(ev("casevac-3", "b-r-f-h-c", "<contact callsign='MONARCH.1'/><color argb='-1'/>")) as Cot.Event.Casevac).casevac
+        assertEquals("MONARCH.1", c.title)
+        assertTrue(c.fields.isEmpty())
+    }
+
     @Test
     fun time_parsesCotTimesAndRejectsJunk() {
         assertEquals(0L, Cot.time("1970-01-01T00:00:00.000Z"))

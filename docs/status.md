@@ -63,9 +63,28 @@ Owner: "It's all" — everything ATAK shares, read-only, acted on in ATAK. CoT f
   - ATAK 5.5's Import → Choose App greys out .zip files, so BASTION's old instruction did not work. Replaced by
     "Send to ATAK" (FileProvider share to ATAK alone): tested on emulator, ATAK opened and imported the package.
     `SendToAtakDeviceTest` 1/1 on the emulator.
-  - Not yet measured: v2 alerts, shapes, routes and CASEVAC arriving from another radio and shown in BASTION (needs the
-    simulators on firmware 2.8.1; a software update, owner's call).
-- **Not tested:** map overlays on device (code-reviewed only), the notification on a real alert.
+- **Firmware 2.8 measurement (owner "Yes", 12-02; same emulator, simulators upgraded to meshtasticd 2.8.3 from
+  Meshtastic's alpha channel: the beta channel only has 2.7.26 and 2.8.1 is no longer published):**
+  - ATAK's 911 alert now crosses the mesh as a v2 packet (port 78, 86 bytes). Format, decoded on radio B: one flags byte
+    (dictionary 0) plus a zstd frame without its magic, using Meshtastic's dictionaries from its APK
+    (`tools/meshsim/tak-v2.py`).
+  - From radio B to BASTION on the emulator (simulated radio, tested on emulator): 911 alert (red Home banner),
+    hostile marker, route, polygon area, 300 m circle and a CASEVAC with its 9-line all arrived. The map drew each
+    one where the packet put it (route ~1.4 km, area ~450 × 480 m, circle 300 m); a cancel cleared the alert. ATAK on
+    the same emulator showed them too.
+  - **ATAK's CASEVAC loses its 9-line on the mesh** (measured twice): Meshtastic's TAKPacket-SDK picks "marker" before
+    "CASEVAC" when it compresses, and ATAK's CASEVAC carries a colour element, so it is sent as a white marker with no
+    9-line fields. BASTION now says so on the banner, without a tap: "No 9-line details arrived … Ask the sender for it
+    by radio or chat." (It used to say "No 9-line fields were sent", which was wrong.)
+  - Meshtastic's SDK writes Lines 6/7 as letters and names (N/P/E/X; Panels/Pyro/Smoke/None/Other), not ATAK's list
+    positions; BASTION read them raw ("N"). Now mapped to the full wording, plus precedence, the HLZ brief and ZMIST
+    lines (`CotTest.casevac_readsMeshtasticSpellings`). Source reading also shows the SDK would shift ATAK's numeric
+    Line 6/7 by one (ATAK's 0 = "N"; the SDK's 1 = "N") if the first bug were fixed: not measured live (ATAK's UDP
+    output does not work on the emulator, and its database is encrypted).
+  - Meshtastic also saves every received route as a data package in the phone's Downloads (its own behaviour).
+  - Upstream report drafted for Meshtastic (`docs/upstream/meshtastic-casevac.md`); not posted.
+- **Not tested:** the alert notification and vibration from a real mesh alert on the S24+ (the vibration itself was
+  verified 12-01 with the sample).
 
 ### First physical phone — Galaxy S24+ (2026-11-30)
 

@@ -213,7 +213,7 @@ object Cot {
                     .mapNotNull { (k, v) -> casevacValue(k, v)?.let { k to it } }
                     .sortedBy { (k, _) -> order.indexOf(k).let { if (it < 0) Int.MAX_VALUE else it } }
                     .map { (k, v) -> (CASEVAC_LABELS[k] ?: k.replace('_', ' ')) to v }
-                    .take(40).toList() + listOfNotNull(remarks(xml)?.let { "remarks" to it.take(500) })
+                    .take(40).toList() + zmist(xml) + listOfNotNull(remarks(xml)?.let { "remarks" to it.take(500) })
                 Event.Casevac(TakCasevac(uid, (attrIn(med, "title") ?: name(xml, "CASEVAC")).take(80), p?.first, p?.second, fields, now, stale))
             }
             type == "b-m-r" -> {
@@ -284,41 +284,73 @@ object Cot {
         ?: attr(xml, "color", "argb") ?: attr(xml, "color", "value"))?.toLongOrNull()?.toInt()
 
     /**
-     * ATAK's 9-line attribute names (ATAK-CIV `MedLineView`), in line order, with plain labels. Any other attribute is
-     * shown with its own name after these.
+     * 9-line attribute names, in line order, with plain labels: ATAK's (ATAK-CIV `MedLineView`) and the spellings
+     * Meshtastic's TAKPacket-SDK `CotXmlBuilder` writes when it rebuilds a CASEVAC that crossed the mesh (`none`,
+     * `non_us_*`, the HLZ brief). Any other attribute is shown with its own name after these.
      */
     val CASEVAC_LABELS = linkedMapOf(
-        "freq" to "Line 2 radio frequency",
+        "freq" to "Line 2 radio frequency", "precedence" to "Line 3 precedence",
         "urgent" to "Line 3 urgent patients", "urgent_surgical" to "Line 3 urgent surgical patients",
         "priority" to "Line 3 priority patients", "routine" to "Line 3 routine patients", "convenience" to "Line 3 convenience patients",
-        "equipment_none" to "Line 4 no special equipment", "hoist" to "Line 4 hoist",
-        "extraction_equipment" to "Line 4 extraction equipment", "ventilator" to "Line 4 ventilator",
+        "equipment_none" to "Line 4 no special equipment", "none" to "Line 4 no special equipment", "hoist" to "Line 4 hoist",
+        "extraction_equipment" to "Line 4 extraction equipment", "ventilator" to "Line 4 ventilator", "blood" to "Line 4 blood",
         "equipment_other" to "Line 4 other equipment", "equipment_detail" to "Line 4 equipment detail",
         "litter" to "Line 5 litter patients", "ambulatory" to "Line 5 ambulatory patients",
         "security" to "Line 6 security at pickup site", "hlz_marking" to "Line 7 pickup site marking",
         "hlz_other" to "Line 7 marking detail", "zone_prot_marker" to "Line 7 marker",
-        "us_military" to "Line 8 US military", "us_civilian" to "Line 8 US civilian", "nonus_military" to "Line 8 non-US military",
-        "nonus_civilian" to "Line 8 non-US civilian", "epw" to "Line 8 EPW", "child" to "Line 8 children",
+        "us_military" to "Line 8 US military", "us_civilian" to "Line 8 US civilian",
+        "nonus_military" to "Line 8 non-US military", "non_us_military" to "Line 8 non-US military",
+        "nonus_civilian" to "Line 8 non-US civilian", "non_us_civilian" to "Line 8 non-US civilian",
+        "epw" to "Line 8 EPW", "child" to "Line 8 children",
         "terrain_none" to "Line 9 terrain: none", "terrain_slope" to "Line 9 terrain: slope",
         "terrain_slope_dir" to "Line 9 slope direction", "terrain_rough" to "Line 9 terrain: rough",
-        "terrain_loose" to "Line 9 terrain: loose", "terrain_other" to "Line 9 terrain: other",
+        "terrain_loose" to "Line 9 terrain: loose", "terrain_trees" to "Line 9 terrain: trees",
+        "terrain_wires" to "Line 9 terrain: wires", "terrain_other" to "Line 9 terrain: other",
         "terrain_other_detail" to "Line 9 terrain detail",
+        "zone_protected_coord" to "HLZ brief: protected coordinate", "marked_by" to "HLZ brief: marked by",
+        "obstacles" to "HLZ brief: obstacles", "winds_are_from" to "HLZ brief: winds from",
+        "friendlies" to "HLZ brief: friendlies", "enemy" to "HLZ brief: enemy", "hlz_remarks" to "HLZ brief: remarks",
+        "medline_remarks" to "Remarks",
     )
 
-    /** ATAK stores lines 6 and 7 as positions in these lists (ATAK-CIV res/values/arrays.xml and strings.xml). */
+    /**
+     * Lines 6 and 7 (ATAK-CIV res/values/arrays.xml and strings.xml). ATAK's own form stores the list position
+     * (MedLineView: `"" + getSelectedItemPosition()`); Meshtastic's SDK writes the letter or name (N/P/E/X;
+     * Panels/Pyro/Smoke/None/Other). Both are read here; anything else is shown as sent.
+     */
     private val SECURITY = listOf("N - No enemy troops in area", "P - Possible enemy troops in area",
         "E - Enemy troops, approach with caution", "X - Enemy troops, armed escort required")
+    private val SECURITY_NAMES = mapOf("N" to 0, "NO ENEMY" to 0, "P" to 1, "POSSIBLE ENEMY" to 1,
+        "E" to 2, "ENEMY IN AREA" to 2, "X" to 3, "ENEMY IN ARMED CONTACT" to 3)
     private val HLZ_MARKING = listOf("A - Panels", "B - Pyrotechnic signal", "C - Smoke", "D - None", "E - Other")
+    private val HLZ_NAMES = mapOf("PANELS" to 0, "PYRO" to 1, "PYROTECHNIC" to 1, "PYROTECHNIC SIGNAL" to 1,
+        "SMOKE" to 2, "NONE" to 3, "OTHER" to 4)
+
+    private fun coded(v: String, list: List<String>, names: Map<String, Int>): String? =
+        (v.toIntOrNull() ?: names[v.trim().uppercase(Locale.ROOT)])?.let { list.getOrNull(it) } ?: v.take(80).ifEmpty { null }
 
     /** The value to show, or null to leave the attribute out (blank, unticked, zero patients, internal). */
     private fun casevacValue(key: String, v: String): String? = when {
         key == "title" || key == "uid" -> null
-        key == "security" -> v.toIntOrNull()?.let { SECURITY.getOrNull(it) } ?: v.take(80).ifEmpty { null }
-        key == "hlz_marking" -> v.toIntOrNull()?.let { HLZ_MARKING.getOrNull(it) } ?: v.take(80).ifEmpty { null }
+        key == "security" -> coded(v, SECURITY, SECURITY_NAMES)
+        key == "hlz_marking" -> coded(v, HLZ_MARKING, HLZ_NAMES)
         v.isEmpty() || v == "false" || v == "0" -> null
         v == "true" -> "yes"
         else -> v.take(200)
     }
+
+    /**
+     * ZMIST lines (one per patient: zap number, mechanism of injury, injuries, signs, treatment), as ATAK's MedLine
+     * and Meshtastic's SDK write them: `<zMistsMap><zMist title z m i s t/></zMistsMap>`.
+     */
+    private fun zmist(xml: String): List<Pair<String, String>> =
+        Regex("<zMist\\b[^>]*>").findAll(xml).take(10).mapIndexedNotNull { n, m ->
+            val e = m.value
+            val parts = listOf("z" to "zap number", "m" to "mechanism", "i" to "injuries", "s" to "signs", "t" to "treatment")
+                .mapNotNull { (a, label) -> attrIn(e, a)?.trim()?.takeIf { it.isNotEmpty() }?.let { "$label ${it.take(200)}" } }
+            if (parts.isEmpty()) null
+            else ("ZMIST " + (attrIn(e, "title")?.trim()?.takeIf { it.isNotEmpty() }?.take(40) ?: "patient ${n + 1}")) to parts.joinToString("; ")
+        }.toList()
 
     /** The point [meters] away from (lat, lon) on [bearingDeg] true (spherical earth; good to metres at TAK ranges). */
     fun destination(lat: Double, lon: Double, bearingDeg: Double, meters: Double): Pair<Double, Double> {

@@ -230,6 +230,9 @@ JDK 25 — set `JAVA_HOME` to the installed Temurin 21
   packet (needs radio firmware 2.8.1+; older radios carry positions and chat only, and Meshtastic drops the rest), and
   Meshtastic's TAK server does not pass ATAK's own reports to BASTION on the same phone. The package goes to ATAK
   by "Send to ATAK" (FileProvider `res/xml/shared_files.xml`: cache `share/` only, granted to ATAK alone).
+  Measured 12-02 on 2.8.3 simulators (`tools/meshsim/tak-v2.py`): everything arrives, except that ATAK's CASEVAC
+  crosses as a plain marker (Meshtastic's SDK), so its 9-line is lost; the banner says so. Never word a missing
+  9-line as "none was sent". Meshtastic rebuilds CoT with letters/names for Lines 6/7 (`Cot.coded` reads both).
 
 ## Checked answers (owner requirement 2026-11-24: never show a wrong answer)
 
