@@ -88,6 +88,10 @@ android {
         // "A newer version is available" checks ask the network and change with the date, so CI (online) and the PC
         // (offline) disagree (CI run 12-01). Versions are pinned on purpose and moved under the two-week rule.
         disable += setOf("GradleDependency", "NewerVersionAvailable", "AndroidGradlePluginVersion")
+        // Timber (a MapLibre dependency, debug only) ships lint rules telling apps to log through Timber; BASTION uses
+        // android.util.Log on purpose (no new logging library) and keeps its own no-message-text logging rule.
+        disable += setOf("LogNotTimber", "StringFormatInTimber", "ThrowableNotAtBeginning", "BinaryOperationInTimber",
+            "TimberArgCount", "TimberArgTypes", "TimberTagLength", "TimberExceptionLogging")
     }
     packaging {
         // Compress native libraries inside the APK (smaller sideload file; Android extracts
@@ -118,6 +122,9 @@ dependencies {
     // Mesh pod (gap plan 3): Meshtastic's official messages (JVM build, see the catalog) and the USB serial driver.
     implementation(libs.meshtastic.protobufs)
     implementation(libs.usb.serial)
+    // MapLibre spike (gap plan 2): debug builds only, so release APKs are unchanged until the renderer gate passes.
+    debugImplementation(libs.maplibre.android)
+    debugImplementation(libs.okhttp) // MapLibre's own HTTP client, named only to switch it off (map/MapLibreHost)
     testImplementation(libs.junit)
     // Real org.json for JVM unit tests (the Android stub throws); test-only, not in the APK.
     testImplementation(libs.json)
