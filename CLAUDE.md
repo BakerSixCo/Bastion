@@ -226,6 +226,10 @@ JDK 25 — set `JAVA_HOME` to the installed Temurin 21
   never edits TAK items. CoT formats follow ATAK-CIV's source (cited in `Cot.kt`); test with its formats (`CotTest`).
   Alerts vibrate, felt not heard (`TeamAlertBuzz`, owner 12-01): played by BASTION at alarm priority, because One UI
   replaces notification-channel vibration patterns; the channels themselves stay silent.
+  Measured 12-01 with live ATAK: alerts, markers, shapes, routes and CASEVAC cross the mesh only as Meshtastic's v2
+  packet (needs radio firmware 2.8.1+; older radios carry positions and chat only, and Meshtastic drops the rest), and
+  Meshtastic's TAK server does not pass ATAK's own reports to BASTION on the same phone. The package goes to ATAK
+  by "Send to ATAK" (FileProvider `res/xml/shared_files.xml`: cache `share/` only, granted to ATAK alone).
 
 ## Checked answers (owner requirement 2026-11-24: never show a wrong answer)
 

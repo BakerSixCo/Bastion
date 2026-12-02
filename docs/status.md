@@ -52,8 +52,20 @@ Owner: "It's all" — everything ATAK shares, read-only, acted on in ATAK. CoT f
 - **Team alert vibration (owner 12-01, felt not heard):** tested on Galaxy S24+: a channel vibration pattern was
   replaced by One UI's own 1.1 s buzz, so BASTION plays it itself (alarm priority, channel silent); `dumpsys vibrator_manager` then showed our waveform finished, 10,523 ms, strength 18%/39%. Not felt by a person yet
   (phone-check item); vibration on Mute follows Android's alarm rule, not tested on Mute.
-- **Not tested:** real ATAK traffic through Meshtastic's TAK server (needs ATAK's licence accepted on a test device —
-  owner's call), map overlays on device (code-reviewed only), the notification on a real alert.
+- **Live ATAK measurement (owner "Yes accept it", 12-01; emulator, ATAK-CIV 5.5.1.8, Meshtastic 2.8.4, two simulated
+  radios on meshtasticd 2.7.26):** ATAK's EULA accepted on the test emulator (camera, microphone, Bluetooth denied).
+  - ATAK's position report crossed the mesh (72-byte TAK packet heard on radio B).
+  - ATAK's 911 alert and its cancel did **not**: Meshtastic logged "Dropping CoT for legacy v1 radio: type=b-a-o-tbl …
+    Upgrade radio firmware to >= 2.8.0". Alerts, markers, shapes, routes and CASEVAC use the v2 packet (port
+    ATAK_PLUGIN_V2), which needs firmware 2.8.x on every radio; 2.8.0 was withdrawn, so 2.8.1.
+  - Meshtastic's TAK server does not pass one local app's reports to another: BASTION on the same phone did not see
+    ATAK's own position or alert. BASTION sees what arrives from the mesh.
+  - ATAK 5.5's Import → Choose App greys out .zip files, so BASTION's old instruction did not work. Replaced by
+    "Send to ATAK" (FileProvider share to ATAK alone): tested on emulator, ATAK opened and imported the package.
+    `SendToAtakDeviceTest` 1/1 on the emulator.
+  - Not yet measured: v2 alerts, shapes, routes and CASEVAC arriving from another radio and shown in BASTION (needs the
+    simulators on firmware 2.8.1; a software update, owner's call).
+- **Not tested:** map overlays on device (code-reviewed only), the notification on a real alert.
 
 ### First physical phone — Galaxy S24+ (2026-11-30)
 

@@ -262,4 +262,8 @@ recommendations, or do you want to pick item by item?" Owner: **"Yes"**.
   seven slow, soft pulses at low strength, about ten seconds (the length of a Wireless Emergency Alert signal), then
   it stops; alarm priority, so it also works on Mute and through Do Not Disturb's default. BASTION plays it itself
   (One UI overrides notification channel patterns). Turning the channel off stops it. Mesh → Units and TAK has a sample.
+- **ATAK licence accepted on the test emulator** (owner: "Yes accept it") to measure live TAK traffic. Result: with
+  radio firmware below 2.8, Meshtastic carries only TAK positions and chat; alerts, markers, shapes, routes and CASEVAC
+  need **firmware 2.8.1 or newer on every radio** (2.8.0 was withdrawn). The two L1 Pro radios must be on 2.8.1+.
+  "Send to ATAK" replaces the save-and-import steps (ATAK 5.5's Choose App rejects .zip files).
 
