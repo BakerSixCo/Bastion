@@ -14,7 +14,9 @@ param(
 $ErrorActionPreference = 'Stop'
 $adb = Join-Path $env:LOCALAPPDATA 'Android\Sdk\platform-tools\adb.exe'
 $pkg = 'com.bastion.terminal'
-function A { $out = if ($Serial) { & $adb -s $Serial @args 2>$null } else { & $adb @args 2>$null }; ($out | Out-String).Trim() }
+# 'Continue' inside: in Windows PowerShell 5.1 a native command's stderr under 'Stop' is a terminating error, even with
+# 2>$null (found 12-02: a release build's "run-as: package not debuggable" ended the whole check).
+function A { $ErrorActionPreference = 'Continue'; $out = if ($Serial) { & $adb -s $Serial @args 2>$null } else { & $adb @args 2>$null }; ($out | Out-String).Trim() }
 $script:fails = 0
 function Check([string]$name, [bool]$ok, [string]$detail, [string]$found = '') {
     $tag = if ($ok) { 'PASS' } else { $script:fails++; 'FAIL' }
@@ -149,12 +151,13 @@ Write-Host 'Still needs a person (record results in docs/status.md, labelled "te
 Write-Host '  - GPS: first fix outdoors with no internet (S24+ 11-30: 62 s).'
 Write-Host '  - Mesh: Meshtastic linked to a simulated or real radio; a typed reply from the BASTION inbox arrives with the exact text.'
 Write-Host '  - Map: open Map, then "python -I tools/map-journey.py --serial <phone> --label <build>" (SurfaceFlinger frames; target 0 frozen, p99 under 33 ms).'
-Write-Host '  - Channel QR (FAQ, from Meshtastic docs, not yet seen): Meshtastic > Settings > Channels shows the QR; a second phone scans it and adds the channel. Fix the FAQ if the screens differ. (Contact QR from the owner 12-01: share = Nodes > your radio > Actions > Share contact; import = scan it with the phone's camera app, the link opens in Meshtastic, add the contact.)'
+Write-Host '  - Channel QR (FAQ, from Meshtastic docs, not yet seen): Meshtastic > Settings > Channels shows the QR; a second phone scans it and adds the channel. Fix the FAQ if the screens differ. (Contact QR from the owner 12-01: share = Nodes > your radio > Actions > Share contact; import = scan it with the phone''s camera app, the link opens in Meshtastic, add the contact.)'
 Write-Host '  - Team alert vibration: Mesh > Units and TAK > "Feel the team alert vibration": felt in a front pocket, not heard at arm''s length in a quiet room; also with the phone on Mute (alarm vibrations ignore Mute).'
 Write-Host '  - ATAK: Mesh > Units and TAK > "Send to ATAK"; ATAK imports it and its TAK server dot turns green (emulator 12-01: Import > Choose App greys out .zip files).'
 Write-Host '  - Radio firmware: every radio on 2.8.1 or newer (Meshtastic > Connection shows it). Older radios carry TAK positions and chat only: alerts, markers, shapes and CASEVAC are dropped (measured 12-01).'
 Write-Host '  - Voice: in Ask, tap the microphone, allow it once, say "how do I treat a burn"; the words appear, then it searches after 2 s.'
 Write-Host '  - Ask: import a model, ask "How do I treat hypothermia?"; note load time, GPU or CPU, and what is shown.'
 Write-Host '  - Routing: a walking route and a driving route across two state packs.'
+Write-Host '  - Library on first start: while documents are being added, Library and Settings show progress, never "No documents yet" or "0 document(s)" (S24+ 12-02, release build: both shown while 214 were already indexed; the indexer held the database).'
 Write-Host '  - Colours: Settings, Screen, Light: the bottom bar is light with a dark back button; Dark: the reverse (S24+ 12-01 drew a dark band).'
 if ($script:fails) { Write-Host "`n$($script:fails) check(s) failed."; exit 1 } else { Write-Host "`nAll automatic checks passed." }
