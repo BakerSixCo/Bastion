@@ -217,6 +217,25 @@ with Meshtastic and ATAK").
     device-manager role is the PC-only step today (`adb dpm set-device-owner`). Android's welcome-screen QR setup could
     replace it, with the first phone serving BASTION's APK on its local-only hotspot; that is phone-to-phone Wi-Fi
     (decision 11), so it waits for that decision.
+    - **Owner idea (12-02), for decisions 11 and 12; design note only, nothing approved:** "Can I host the install
+      files on a phone and share via hotspot to other phones that don't have the applications?" A BASTION phone would
+      serve the app files (BASTION, Meshtastic, Kiwix, F-Droid; ATAK-CIV only if its licence allows passing it on) to
+      nearby phones over its local-only hotspot, with no PC and no internet.
+      1. **Status:** deferred with decision 11 (reserved for later); needs an explicit owner decision before any code.
+      2. **Works today, no new code** (prefer these maintained tools first): Android's share sheet (Quick Share) sends
+         app files with no internet; F-Droid's Nearby swap (F-Droid is in the kit) shares installed apps over local
+         Wi-Fi or a hotspot, and a phone without F-Droid can fetch it from a QR code or a browser address.
+      3. **If BASTION builds it later,** it follows the approved library server's rules: local-only hotspot, started by
+         the user, off by default, stopped by the user or a time limit; read-only, never connects out, no name lookups;
+         serves only kit files whose SHA-256 matches `tools/kit/sources.json` or the kit manifest; all code in one file
+         in `share/`, with `NetworkGuardTest` extended to exactly that file; never serves notes, contacts, the casualty
+         log, PINs, approved radios or keys.
+      4. **The receiving phone's user installs each app** (allowing "Install unknown apps"); BASTION never installs on
+         another phone.
+      5. **Device manager on the new phone** still needs the PC (`adb`); the welcome-screen QR setup with the first phone
+         serving BASTION's app file is decision 12 and waits for decision 11.
+      6. **Licences:** GPL and Apache apps may be passed on; ATAK-CIV has its own licence agreement, to be checked before
+         it is ever served.
 13. **Design audit decisions** (owner 2026-11-30: "Approve all five", `docs/design-audit-2026-11-30.md`; rules in
     CLAUDE.md): (a) spike MapLibre Native + Valhalla and replace the custom renderer and driving router if they beat
     the S24+ baseline and the 14 route trips; (b) the USB pod with Meshtastic's client API is the standard mesh path;
