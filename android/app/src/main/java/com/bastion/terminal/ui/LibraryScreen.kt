@@ -77,12 +77,17 @@ fun LibraryScreen(modifier: Modifier = Modifier, onOpen: (Long, String) -> Unit)
     // Which pack the next picked file goes into (-1 = general library).
     var importTarget by remember { mutableLongStateOf(-1L) }
 
+    // Loading is not empty: until the first list and each new search return, say so instead of "0" or "No matches."
+    var docsLoaded by remember { mutableStateOf(false) }
+    var searchedFor by remember { mutableStateOf<String?>(null) }
     LaunchedEffect(tick) {
         docs = store.listDocs()
         packs = store.listPacks()
+        docsLoaded = true
     }
     LaunchedEffect(query, tick) {
         hits = if (query.isBlank()) emptyList() else store.search(query)
+        searchedFor = query
     }
 
     val picker = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
@@ -158,7 +163,12 @@ fun LibraryScreen(modifier: Modifier = Modifier, onOpen: (Long, String) -> Unit)
 
         if (query.isNotBlank()) {
             items(hits) { h -> HitCard(h, query, onOpen) }
-            if (hits.isEmpty()) item { Text("No matches.", color = MaterialTheme.colorScheme.onSurfaceVariant) }
+            if (hits.isEmpty()) item {
+                Text(
+                    if (searchedFor == query) "No matches." else "Searching…",
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
             return@LazyColumn
         }
 
@@ -186,7 +196,7 @@ fun LibraryScreen(modifier: Modifier = Modifier, onOpen: (Long, String) -> Unit)
             val mine = docs.filter { d -> d.packId == null || packs.none { it.id == d.packId } }
             PackCard(
                 title = "General library",
-                subtitle = "Documents not in a pack · ${mine.size} document(s)",
+                subtitle = "Documents not in a pack · " + if (docsLoaded) "${mine.size} document(s)" else "loading…",
                 inAsk = store.generalInAsk().also { tick },
                 meshOk = store.generalMeshOk(),
                 onInAsk = { v -> store.setGeneral(inAsk = v) },

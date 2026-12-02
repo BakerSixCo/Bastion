@@ -60,6 +60,16 @@ Tested on named physical hardware (Galaxy S24+ SM-S926U1, Android 17):
   "0 document(s)" / "No matches." and Settings "No documents yet", although 214 documents were already indexed. The
   importer holds the only SQLite connection (no WAL), so the screens' queries wait and show their empty default. Fix
   proposed: write-ahead logging plus a "counting…" state. Person check added to `phone-check.ps1`.
+- **Fixed (owner "Now", 12-02):** `LibraryStore` turns on SQLite write-ahead logging (readers no longer wait behind an
+  import); Settings says "Counting documents…" and Library "loading…" / "Searching…" until their query returns, instead
+  of "No documents yet" / "0" / "No matches.". JVM tests 395/395, lint clean, release build. Tested on the S24+ (release
+  build installed as an update, data kept): both screens show 418–419 documents, 0 "unable to grant a connection"
+  warnings (33 in 300 log lines before the fix, during the first-start import), and Bowditch is searchable. Not
+  re-observed: a screen opened during a long first-start import (that import had finished); a 15 MB labelled test file
+  imported later while searches kept answering.
+- **Left on the phone by the test:** that test file is now one of the 419 documents, and BASTION has no way to remove a
+  single document (only packs). Owner decision pending: reset BASTION's data once more before the owner's setup steps,
+  or wait for a "remove document" feature.
 - Release key: not yet backed up (owner told; prerequisite for later updates).
 
 ### TAK picture in BASTION (2026-12-01)

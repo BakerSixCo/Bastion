@@ -88,6 +88,13 @@ class LibraryStore private constructor(
     internal suspend fun listHistoricFilenames(): Set<String>? = withContext(Dispatchers.IO) { historicFilenames }
 
     private val helper = object : SQLiteOpenHelper(app, dbName, null, DB_VERSION) {
+        init {
+            // Write-ahead logging: readers (Library list, search, Settings count, Ask) keep working while an import
+            // holds a long write transaction. Without it Android gives the database one connection, and the screens
+            // waited behind the first-start import and showed "No documents yet" (S24+, 2026-12-02).
+            setWriteAheadLoggingEnabled(true)
+        }
+
         override fun onCreate(db: SQLiteDatabase) {
             db.execSQL(
                 "CREATE TABLE docs(" +
