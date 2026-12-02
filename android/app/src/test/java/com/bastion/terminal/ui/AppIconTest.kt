@@ -34,7 +34,7 @@ class AppIconTest {
     @Test
     fun adaptiveIconsUseAllThreeLayersAndContainNoTextElements() {
         for (name in listOf("ic_launcher", "ic_launcher_round")) {
-            val icon = root(File(res, "mipmap-anydpi-v26/$name.xml"))
+            val icon = root(File(res, "mipmap-anydpi/$name.xml"))
             assertEquals("adaptive-icon", icon.tagName)
             for ((tag, resource) in layers) {
                 val entries = icon.getElementsByTagName(tag)
