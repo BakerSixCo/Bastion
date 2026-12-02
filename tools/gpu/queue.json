@@ -204,6 +204,26 @@
    "output": "C:/Users/ccie5/StudioProjects/Bastion-chatgpt4/tools/knowledge/pipeline/.mutation-private/local-reviewer-3/trial-phi-4"
   },
   {
+   "id": "local-reviewer-3-trial-qwen35-9b",
+   "title": "Reviewer trial, Qwen3.5-9B Q6_K (Qwen family, a generation newer than the failed Qwen2.5-14B): same 68 released round-two fixtures and frozen checklist prompt as the Phi-4 trial, runner claude/local-reviewer-3 c65c1f1 (Qwen3.5 template: empty think block). Owner 2026-12-02 ('A'): second local reviewer; Qwen3-30B-A3B did not fit in free memory. Hostile-review receipts for measurement only: nothing approves a card.",
+   "cmd": [
+    "{python}",
+    "-I",
+    "C:/Users/ccie5/StudioProjects/Bastion-reviewer3/tools/knowledge/pipeline/run_hostile_checklist.py",
+    "C:/Users/ccie5/StudioProjects/Bastion-chatgpt4/tools/knowledge/pipeline/.mutation-private/local-reviewer-3/trial-packet",
+    "C:/Users/ccie5/StudioProjects/Bastion-chatgpt4/tools/knowledge/pipeline/.mutation-private/local-reviewer-3/trial-qwen3.5-9b",
+    "--engine",
+    "tools/kit/pc-eval/llama-vulkan/llama-completion.exe",
+    "--model",
+    "tools/kit/pc-eval/models/Qwen3.5-9B-Q6_K.gguf",
+    "--family",
+    "qwen"
+   ],
+   "approved": true,
+   "est_hours": 3.0,
+   "output": "C:/Users/ccie5/StudioProjects/Bastion-chatgpt4/tools/knowledge/pipeline/.mutation-private/local-reviewer-3/trial-qwen3.5-9b"
+  },
+  {
    "id": "zim-enrich-ifixit",
    "title": "ZIM retrieval enrichment (GPU/llama, gemma-4-E4B): summary + key terms for every iFixit repair guide (3.4 GB ZIM). Repair is otherwise only browsable; this makes the right guide findable by symptom/part/tool. Search-index aid only, never an answer. Resumable.",
    "cmd": [
