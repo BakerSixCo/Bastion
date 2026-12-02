@@ -105,8 +105,29 @@ class LinkClient private constructor(private val app: Context) {
         runCatching {
             val src = java.io.File(java.io.File(app.filesDir, "tak"), ORIGINAL)
             app.contentResolver.openOutputStream(uri)!!.use { out -> src.inputStream().use { AtakPackage.repack(it, out) } }
-            "Saved. In ATAK: Import → Choose App → pick this file. ATAK then connects to Meshtastic by itself."
+            "Saved. To load it into ATAK on this phone, use “Send to ATAK” (ATAK 5.5's Import → Choose App does not accept .zip files)."
         }.getOrElse { "Could not save: ${it.message ?: it.javaClass.simpleName}" }
+    }
+
+    /**
+     * An intent that hands the ATAK-ready package to ATAK alone (its ImportFileActivity accepts a shared .zip and
+     * connects to Meshtastic's TAK server; tested on the emulator 12-01). Through a FileProvider in BASTION's private
+     * cache, so the package — it holds the client key — is not left in Downloads. Null when ATAK is not installed.
+     */
+    suspend fun sendToAtakIntent(): android.content.Intent? = withContext(Dispatchers.IO) {
+        if (app.packageManager.getLaunchIntentForPackage(ATAK) == null) return@withContext null
+        val src = java.io.File(java.io.File(app.filesDir, "tak"), ORIGINAL)
+        if (!src.isFile) return@withContext null
+        val dir = java.io.File(app.cacheDir, "share").apply { mkdirs() }
+        val out = java.io.File(dir, "BASTION_ATAK_package.zip")
+        out.outputStream().use { o -> src.inputStream().use { AtakPackage.repack(it, o) } }
+        val uri = androidx.core.content.FileProvider.getUriForFile(app, app.packageName + ".files", out)
+        android.content.Intent(android.content.Intent.ACTION_SEND)
+            .setType("application/zip")
+            .setPackage(ATAK)
+            .putExtra(android.content.Intent.EXTRA_STREAM, uri)
+            .addFlags(android.content.Intent.FLAG_GRANT_READ_URI_PERMISSION or android.content.Intent.FLAG_ACTIVITY_NEW_TASK)
+            .apply { clipData = android.content.ClipData.newRawUri("TAK package", uri) }
     }
 
     /** Forgets the imported certificates and disconnects. */
@@ -162,6 +183,7 @@ class LinkClient private constructor(private val app: Context) {
         private const val MAX_CHATS = 100
         private const val PRUNE_MS = 60_000L
         private const val ORIGINAL = "original.zip"
+        const val ATAK = "com.atakmap.app.civ"
 
         @Volatile private var inst: LinkClient? = null
         fun get(context: Context): LinkClient =

@@ -151,6 +151,8 @@ Write-Host '  - Mesh: Meshtastic linked to a simulated or real radio; a typed re
 Write-Host '  - Map: open Map, then "python -I tools/map-journey.py --serial <phone> --label <build>" (SurfaceFlinger frames; target 0 frozen, p99 under 33 ms).'
 Write-Host '  - Channel QR (FAQ, from Meshtastic docs, not yet seen): Meshtastic > Settings > Channels shows the QR; a second phone scans it and adds the channel. Fix the FAQ if the screens differ. (Contact QR from the owner 12-01: share = Nodes > your radio > Actions > Share contact; import = scan it with the phone's camera app, the link opens in Meshtastic, add the contact.)'
 Write-Host '  - Team alert vibration: Mesh > Units and TAK > "Feel the team alert vibration": felt in a front pocket, not heard at arm''s length in a quiet room; also with the phone on Mute (alarm vibrations ignore Mute).'
+Write-Host '  - ATAK: Mesh > Units and TAK > "Send to ATAK"; ATAK imports it and its TAK server dot turns green (emulator 12-01: Import > Choose App greys out .zip files).'
+Write-Host '  - Radio firmware: every radio on 2.8.1 or newer (Meshtastic > Connection shows it). Older radios carry TAK positions and chat only: alerts, markers, shapes and CASEVAC are dropped (measured 12-01).'
 Write-Host '  - Voice: in Ask, tap the microphone, allow it once, say "how do I treat a burn"; the words appear, then it searches after 2 s.'
 Write-Host '  - Ask: import a model, ask "How do I treat hypothermia?"; note load time, GPU or CPU, and what is shown.'
 Write-Host '  - Routing: a walking route and a driving route across two state packs.'

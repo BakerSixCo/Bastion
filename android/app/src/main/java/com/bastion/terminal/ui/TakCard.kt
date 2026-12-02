@@ -82,6 +82,18 @@ fun TakCard() {
                 if (state.state != "not_set_up") androidx.compose.material3.TextButton(onClick = { link.forget() }) { Text("Forget") }
             }
             if (state.state != "not_set_up" && link.canExportForAtak()) {
+                // One tap: hands the package to ATAK on this phone (standard Android share to one app).
+                OutlinedButton(onClick = {
+                    note = null
+                    scope.launch {
+                        val i = link.sendToAtakIntent()
+                        note = when {
+                            i == null -> "ATAK is not installed on this phone."
+                            runCatching { ctx.startActivity(i) }.isSuccess -> "Sent to ATAK. It connects to Meshtastic by itself."
+                            else -> "ATAK did not accept the package."
+                        }
+                    }
+                }) { Text("Send to ATAK") }
                 OutlinedButton(onClick = {
                     note = null
                     try { saver.launch("BASTION_ATAK_package.zip") } catch (_: android.content.ActivityNotFoundException) {
@@ -89,7 +101,7 @@ fun TakCard() {
                     }
                 }) { Text("Save package for ATAK") }
                 Text(
-                    "ATAK ignores the package as Meshtastic exports it. This saves a copy ATAK accepts — import it in ATAK once.",
+                    "ATAK ignores the package as Meshtastic exports it; BASTION makes a copy ATAK accepts. Send it once.",
                     style = MaterialTheme.typography.labelSmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
@@ -152,6 +164,10 @@ fun TakCard() {
                     else "BASTION may not show notifications: allow them in the phone's settings for BASTION."
                 }) { Text("Feel the team alert vibration") }
                 Text("Alerts vibrate slowly for about ten seconds, with no sound, like an alarm (also on Mute). Turning off team alerts in the phone's notification settings stops it.",
+                    style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                // Measured 12-01: Meshtastic drops alerts, markers and shapes for radios older than 2.8 ("legacy v1").
+                Text("Alerts, markers, routes, shapes and CASEVAC cross the mesh only when every radio has firmware 2.8.1 or newer. " +
+                    "Older radios carry positions and chat only.",
                     style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 HorizontalDivider()
                 Text("TAK chat", style = MaterialTheme.typography.labelLarge)

@@ -62,5 +62,10 @@ class FaqTest {
             assertTrue("setup guide has step ${m.groupValues[1]}", "n = ${m.groupValues[1]}," in guide)
         }
         assertTrue("channel sharing is done in Meshtastic", "In Meshtastic, not BASTION" in text)
+        // ATAK 5.5's Import > Choose App greys out .zip files (emulator 12-01): BASTION hands the package over instead.
+        val link = code("link/LinkClient.kt")
+        assertTrue("Send to ATAK, not Choose App", "Send to ATAK" in guide && "Send to ATAK" in text && "Choose App → pick" !in guide + link)
+        // Measured 12-01: Meshtastic drops alerts and shapes for radios older than 2.8 (2.8.0 withdrawn, so 2.8.1).
+        assertTrue("firmware 2.8.1 for alerts", "2.8.1 or newer" in guide && "2.8.1 or newer" in text)
     }
 }
