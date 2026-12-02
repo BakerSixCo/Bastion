@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 108 108">
+  <title>BASTION fort point</title>
+  <g id="artwork">
+    <path fill="#264D08" d="M0,0 H108 V108 H0 Z"/>
+    <path fill="#F7F9F2" fill-rule="evenodd" d="M54,23 L79,42 L72,64 L60,63 L60,79 L48,79 L48,63 L36,64 L29,42 Z M54,38 L43,47 L46,55 L54,52 L62,55 L65,47 Z"/>
+  </g>
+  <g id="safe-zone-guide" display="none">
+    <circle cx="54" cy="54" r="33" fill="none" stroke="#FF00FF" stroke-width="1"/>
+  </g>
+</svg>

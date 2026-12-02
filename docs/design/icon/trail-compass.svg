@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 108 108">
+  <title>BASTION trail compass</title>
+  <g id="artwork">
+    <path fill="#9CCC65" d="M0,0 H108 V108 H0 Z"/>
+    <path fill="#0E120F" fill-rule="evenodd" d="M54,22 L62,43 L84,53 L62,61 L54,84 L45,62 L24,54 L45,45 Z M54,41 L48,51 L40,54 L50,57 L54,67 L58,56 L67,53 L57,50 Z"/>
+  </g>
+  <g id="safe-zone-guide" display="none">
+    <circle cx="54" cy="54" r="33" fill="none" stroke="#FF00FF" stroke-width="1"/>
+  </g>
+</svg>
