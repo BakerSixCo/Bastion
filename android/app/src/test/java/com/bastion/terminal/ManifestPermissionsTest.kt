@@ -19,6 +19,7 @@ class ManifestPermissionsTest {
         "android.permission.ACCESS_FINE_LOCATION" to "GPS position (nav/LocationSource)",
         "android.permission.ACCESS_COARSE_LOCATION" to "asked together with FINE on Android 12+ (ui/LocationAsk)",
         "android.permission.USE_BIOMETRIC" to "Settings' screen-lock gate through BiometricPrompt",
+        "android.permission.RECORD_AUDIO" to "push-to-talk in Ask only (owner 2026-12-01, Vosk on the phone)",
         "android.permission.FOREGROUND_SERVICE" to "always-on BastionService (owner 2026-11-22)",
         "android.permission.FOREGROUND_SERVICE_SPECIAL_USE" to "BastionService type",
         "android.permission.FOREGROUND_SERVICE_LOCATION" to "BastionService location for @ locate",

@@ -20,6 +20,9 @@ pdfbox = "2.0.27.0"
 # Kotlin with no Android code. Switch to org.meshtastic:protobufs when the toolchain reaches compileSdk 37.
 meshtasticProtobufs = "2.8.2"
 usbSerial = "3.12.0"
+# Push-to-talk speech (owner 12-01: "Vosk"): offline recogniser; Vosk loads its native library through JNA (the Android aar).
+vosk = "0.3.75"
+jna = "5.17.0"  # 5.13.0 (what Vosk names) is not 16 KB page-aligned on x86_64; 5.17.0 is on both ABIs (checked 12-01)
 # MapLibre Native (owner 11-30 + 12-01): spike only, debug builds only, until its gate in docs/gap-plan-2026-12-01.md 2.8 passes.
 maplibre = "13.7.1"
 # The OkHttp MapLibre 13.7.1 itself uses; named only so MapLibreHost can switch it off.
@@ -49,6 +52,8 @@ androidx-test-ext-junit = { group = "androidx.test.ext", name = "junit", version
 libkiwix = { group = "org.kiwix", name = "libkiwix", version.ref = "libkiwix" }
 meshtastic-protobufs = { group = "org.meshtastic", name = "protobufs-jvm", version.ref = "meshtasticProtobufs" }
 usb-serial = { group = "com.github.mik3y", name = "usb-serial-for-android", version.ref = "usbSerial" }
+vosk-android = { group = "com.alphacephei", name = "vosk-android", version.ref = "vosk" }
+jna = { group = "net.java.dev.jna", name = "jna", version.ref = "jna" }
 maplibre-android = { group = "org.maplibre.gl", name = "android-sdk", version.ref = "maplibre" }
 okhttp = { group = "com.squareup.okhttp3", name = "okhttp", version.ref = "okhttp" }
 

@@ -71,8 +71,8 @@ Retrieval changes must keep `RetrievalEvalTest` at 13/13 and
 loosening them). The ZIM eval needs WikiMed (`wikipedia_en_medicine_*.zim`) in
 BASTION's ZIM folder on the device and is skipped (not failed) without it.
 
-Requires JDK 17+, Android SDK (platform 35, build-tools 35.0.0). Pinned:
-Gradle 8.14.3 (wrapper), AGP 8.7.3, Kotlin 2.4.21, Compose BOM 2024.12.01,
+Requires JDK 17+, Android SDK (platform 36, build-tools 35.0.0). Pinned:
+Gradle 8.14.3 (wrapper), AGP 8.13.2 (12-01; compileSdk 36, targetSdk 35), Kotlin 2.4.21, Compose BOM 2024.12.01,
 LiteRT-LM `com.google.ai.edge.litertlm:litertlm-android` 0.19.1 (M2 on-device
 inference; ships arm64-v8a + x86_64 native libs, adds ~50 MB to the APK).
 Kotlin moved 2.1.0 → 2.4.21 on 2026-11-21 because LiteRT-LM 0.19.x carries
@@ -89,6 +89,18 @@ and backed up by the owner; debug builds keep the debug key (emulator data). arm
 After changing keep rules, smoke-test a release build (ZIM search, PDF
 import, an AI answer) — R8 can break JNI. Never use `latest.release` — pin
 versions.
+
+Also pinned (12-01, owner-approved): `org.meshtastic:protobufs-jvm` 2.8.2 (the Android build needs compileSdk 37),
+`usb-serial-for-android` 3.12.0 (JitPack, scoped to its one group), Vosk `vosk-android` 0.3.75 with JNA 5.17.0 (aar;
+5.13.0 is not 16 KB page-aligned), and MapLibre 13.7.1 + OkHttp 4.12.0 as **debugImplementation only** (spike). Every
+artifact's SHA-256 is in `gradle/verification-metadata.xml`: after adding or changing a dependency, regenerate with
+`--refresh-dependencies --write-verification-metadata sha256` (a warm cache misses parent POMs and CI then fails).
+Lint is a gate (`app/lint-baseline.xml`, warnings are errors); CI (`.github/workflows/android.yml`) runs JVM tests and
+lint on every push.
+
+The speech model (`tools/kit/speech/vosk-model-small-en-us-0.15/`, Apache-2.0) is a managed asset like ZIMs: copied to
+`Android/media/com.bastion.terminal/speech/` by `provision.ps1`, never downloaded by the app. Push-to-talk is in Ask
+only (owner 12-01): one phrase per tap, shown for 2 s before it searches, never used for mesh messages (`SpeechTest`).
 
 Model files (`.litertlm`) are managed assets: the user imports them into
 app storage (`files/models/`) via the file picker; the app never downloads

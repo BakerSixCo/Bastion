@@ -110,6 +110,16 @@ if (Test-Path $Maps) {
 } else {
     Write-Host "No map folder at $Maps - skipping map packs."
 }
+# Speech model for push-to-talk (owner 2026-12-01, Vosk): kit\speech\<model folder> -> BASTION's speech folder.
+# Only unpacked model folders (with am\final.mdl) are copied; the .zip the kit keeps for its checksum is not.
+$speech = Join-Path $Kit 'speech'
+if (Test-Path $speech) {
+    foreach ($m in Get-ChildItem $speech -Directory | Where-Object { Test-Path (Join-Path $_.FullName 'am\final.mdl') }) {
+        Write-Host "Speech model: $($m.Name)"
+        A shell mkdir -p "/sdcard/Android/media/$pkg/speech" | Out-Null
+        A push $m.FullName "/sdcard/Android/media/$pkg/speech/" | Select-Object -Last 1
+    }
+}
 
 # Files pushed over adb are not in Android's media index until it rescans, so the file picker
 # (model import in Home > Local AI) would not show the models in Download.
