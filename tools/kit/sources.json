@@ -4842,6 +4842,38 @@
    "licence": "US government work (public domain)",
    "tier": "own",
    "flags": []
+  },
+  {
+   "id": "doc-nga-pub-9-bowditch-american-practical-navigator-vol-1-2024",
+   "file": "NGA-Pub-9-Bowditch-American-Practical-Navigator-Vol-1-2024.pdf",
+   "title": "The American Practical Navigator (Bowditch), Pub. No. 9, Volume I",
+   "publisher": "National Geospatial-Intelligence Agency",
+   "edition": "2024",
+   "sha256": "6ca29d067778c10be8665fb66389e98bac614e90b181a380d7277f2b2c925c6f",
+   "origin": "url",
+   "url": "https://web.archive.org/web/20240616025028id_/https://msi.nga.mil/api/publications/download?key=16693975/SFH00000/Bowditch_Vol_1_LoRes.pdf&type=view",
+   "licence": "US government work: no domestic copyright claimed under 17 U.S.C.; NGA reserves rights outside the US; certain sections subject to third-party protection",
+   "tier": "own",
+   "flags": [
+    "archived-official-copy",
+    "third-party-sections"
+   ]
+  },
+  {
+   "id": "doc-nga-pub-9-bowditch-american-practical-navigator-vol-2-2024",
+   "file": "NGA-Pub-9-Bowditch-American-Practical-Navigator-Vol-2-2024.pdf",
+   "title": "The American Practical Navigator (Bowditch), Pub. No. 9, Volume II",
+   "publisher": "National Geospatial-Intelligence Agency",
+   "edition": "2024",
+   "sha256": "d3c5979f526b545831f9544ae3d91f7c2ebdf692338239585c121f4e95b32575",
+   "origin": "url",
+   "url": "https://web.archive.org/web/20250626034226id_/https://msi.nga.mil/api/publications/download?key=16693975%2FSFH00000%2FBowditch_Vol_2_LoRes.pdf&type=view",
+   "licence": "US government work: no domestic copyright claimed under 17 U.S.C.; NGA reserves rights outside the US; certain sections subject to third-party protection",
+   "tier": "own",
+   "flags": [
+    "archived-official-copy",
+    "third-party-sections"
+   ]
   }
  ]
 }

@@ -167,25 +167,6 @@
    "relocated_to": "tools/gpu/queue.json#figure-descriptions"
   },
   {
-   "id": "zim-enrich-wikipedia-medicine-npu",
-   "title": "ZIM retrieval enrichment (NPU/OpenVINO Qwen3-8B), Wikipedia-Medicine: FINISHES the GPU run (moved back 11-30 22:55 so the GPU can start the reviewer calibration, which is on the round-three critical path). Resumes per article from the same output file. SEARCH-INDEX AID ONLY, never an answer; the medical ZIM stays the source of record.",
-   "cmd": [
-    "{python}",
-    "-I",
-    "tools/gpu/zim_enrich.py",
-    "--zim",
-    "tools/kit/wikipedia_en_medicine_nopic_2026-10.zim",
-    "--backend",
-    "openvino",
-    "--device",
-    "NPU",
-    "--relevant-only"
-   ],
-   "approved": true,
-   "est_hours": 8.0,
-   "output": "tools/gpu/out/zim-notes/wikipedia_en_medicine_nopic_2026-10.jsonl"
-  },
-  {
    "id": "context-rerank-1-bge",
    "title": "Lane B context-rerank-1: bge scores on the NPU for every question of the frozen 258-question candidate pool (resumes per question). tokenizers 0.23.3 installed 12-01 (owner OK). Smoke-tested on the NPU: matches OpenVINO CPU (MiniLM within 0.012, BGE within 0.0002).",
    "cmd": [
@@ -228,6 +209,25 @@
    "approved": true,
    "est_hours": 1.0,
    "output": "tools/gpu/out/context-rerank-1"
+  },
+  {
+   "id": "zim-enrich-wikipedia-medicine-npu",
+   "title": "ZIM retrieval enrichment (NPU/OpenVINO Qwen3-8B), Wikipedia-Medicine: FINISHES the GPU run (moved back 11-30 22:55 so the GPU can start the reviewer calibration, which is on the round-three critical path). Resumes per article from the same output file. SEARCH-INDEX AID ONLY, never an answer; the medical ZIM stays the source of record.",
+   "cmd": [
+    "{python}",
+    "-I",
+    "tools/gpu/zim_enrich.py",
+    "--zim",
+    "tools/kit/wikipedia_en_medicine_nopic_2026-10.zim",
+    "--backend",
+    "openvino",
+    "--device",
+    "NPU",
+    "--relevant-only"
+   ],
+   "approved": true,
+   "est_hours": 8.0,
+   "output": "tools/gpu/out/zim-notes/wikipedia_en_medicine_nopic_2026-10.jsonl"
   }
  ]
 }

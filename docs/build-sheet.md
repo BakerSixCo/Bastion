@@ -248,8 +248,10 @@ recommendations, or do you want to pick item by item?" Owner: **"Yes"**.
 - **Channel QR codes stay in Meshtastic** (owner: "It should be done from meshtastic we just need a faq or something
   for shit like that"). BASTION does not show or handle channel keys; the in-app FAQ (Settings → Questions and answers,
   `docs/FAQ.md`) explains how to do it in Meshtastic, and has a section for other companion-app tasks.
-- **Sky tool** built (stars, moon, twilight; computed, true bearings). **Bowditch**: NGA's portal is down; owner to
-  choose between waiting and an archived copy of NGA's file.
+- **Sky tool** built (stars, moon, twilight; computed, true bearings). **Bowditch** (owner "A", 12-02: use the
+  archived copy): NGA Pub. 9, 2024 edition, both volumes (low-resolution, same text) added to the kit from Internet
+  Archive captures of NGA's own download links, each matching the archive's content digest; NGA's site was still down.
+  Rights: no domestic copyright claimed (17 U.S.C.); NGA reserves foreign rights; some sections third-party protected.
 - **The whole TAK picture comes into BASTION, read-only; acting on it happens in ATAK** (owner: "I'm of the mindset
   of centralizing information but to act on it you would use the app", then "It's all" to the ranked list). Built:
   team alerts (911, ring the bell, troops in contact, geofence, custom; cancels honoured) as a red Home banner and a
