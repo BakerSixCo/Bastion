@@ -1,6 +1,6 @@
 # Draft report for Meshtastic: ATAK CASEVAC loses its 9-line over the mesh
 
-**Status: draft, not posted.** Posting it on GitHub is public and needs the owner's OK. Target:
+**Status: posted 2026-12-02 with the owner's OK:** https://github.com/meshtastic/TAKPacket-SDK/issues/261 . Target:
 `meshtastic/TAKPacket-SDK` (the parser lives there; Meshtastic Android uses it through `TakSdkCompressor`).
 
 ---

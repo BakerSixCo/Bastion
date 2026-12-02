@@ -269,5 +269,5 @@ recommendations, or do you want to pick item by item?" Owner: **"Yes"**.
 - **Firmware 2.8 measured end to end (owner "Yes", 12-02; simulated radios on 2.8.3):** alerts, markers, routes,
   shapes and CASEVAC from another radio reach BASTION and its map. One gap, upstream: ATAK's CASEVAC crosses the mesh
   as a plain marker, so its 9-line is lost (Meshtastic's TAKPacket-SDK). BASTION says so and tells the user to ask the
-  sender; a report for Meshtastic is drafted in `docs/upstream/meshtastic-casevac.md` (posting it is the owner's call).
+  sender; reported to Meshtastic (owner OK): https://github.com/meshtastic/TAKPacket-SDK/issues/261 .
 

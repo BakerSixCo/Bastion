@@ -82,7 +82,7 @@ Owner: "It's all" — everything ATAK shares, read-only, acted on in ATAK. CoT f
     Line 6/7 by one (ATAK's 0 = "N"; the SDK's 1 = "N") if the first bug were fixed: not measured live (ATAK's UDP
     output does not work on the emulator, and its database is encrypted).
   - Meshtastic also saves every received route as a data package in the phone's Downloads (its own behaviour).
-  - Upstream report drafted for Meshtastic (`docs/upstream/meshtastic-casevac.md`); not posted.
+  - Reported to Meshtastic with the owner's OK: https://github.com/meshtastic/TAKPacket-SDK/issues/261
 - **Not tested:** the alert notification and vibration from a real mesh alert on the S24+ (the vibration itself was
   verified 12-01 with the sample).
 
