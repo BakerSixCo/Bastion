@@ -69,7 +69,7 @@ In Meshtastic, not BASTION. Open Meshtastic → Settings → Channels: it shows 
 In Meshtastic → Nodes, tap your radio, then under Actions tap Share contact. A QR code appears ("Share Contact"). The code holds your radio's name, number and public key, not the channel key: it does not let anyone read your channel. Settings → Setup guide, step 5.
 
 ## How do I add someone else's radio from their contact QR code?
-With your radio connected, open Meshtastic → Nodes and tap Import Contact. Choose Scan Shared Contact QR Code, point the camera at their code, and confirm Import Shared Contact. You can then send their radio encrypted direct messages.
+Scan their contact code with the phone's camera app (not inside Meshtastic). The link opens in Meshtastic, which offers to add the contact; with your radio connected, confirm it. You can then send their radio encrypted direct messages.
 
 ## How do I connect my radio?
 In Meshtastic → Connection, pair the radio over Bluetooth (the PIN is on the radio's screen, or 123456 on radios without one). Set your region when Meshtastic asks (United States = US); a radio transmits nothing until its region is set. Then send a test message in Meshtastic. Settings → Setup guide, step 3, has the same steps.

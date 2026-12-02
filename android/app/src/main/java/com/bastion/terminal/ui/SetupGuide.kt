@@ -218,7 +218,7 @@ fun SetupGuide(status: SetupStatus, onClose: () -> Unit) {
                 "Use that channel for anything sensitive. Direct messages between two radios are encrypted separately.",
                 // Steps seen by the owner on Meshtastic 2.8 (12-01).
                 "To let someone send your radio direct messages, share it as a contact: Meshtastic → Nodes → tap your radio → under Actions, Share contact. A contact code holds your radio's name, number and public key, not the channel key.",
-                "To add their radio: Meshtastic → Nodes → Import Contact → Scan Shared Contact QR Code, point the camera at their code, then confirm Import Shared Contact.",
+                "To add their radio: scan their contact code with the phone's camera app. The link opens in Meshtastic, which offers to add the contact.",
                 "Radio traffic can still be detected and located even when it can't be read.",
             ),
             actions = if (status.meshtasticInstalled) listOf("Open Meshtastic" to { launch(MeshBridge.MESHTASTIC_PACKAGE, "Meshtastic") }) else emptyList(),
