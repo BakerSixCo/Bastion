@@ -83,7 +83,7 @@ Owner: "It's all" — everything ATAK shares, read-only, acted on in ATAK. CoT f
     output does not work on the emulator, and its database is encrypted).
   - Meshtastic also saves every received route as a data package in the phone's Downloads (its own behaviour).
   - Reported to Meshtastic with the owner's OK: https://github.com/meshtastic/TAKPacket-SDK/issues/261
-- **CASEVAC fix for Meshtastic (owner "fix it so it works", 12-02):** pull request branch fix/casevac-atak-9-line on the BakerSixCo fork (https://github.com/BakerSixCo/TAKPacket-SDK/tree/fix/casevac-atak-9-line; CI green on all five bindings; upstream PR awaiting the owner's OK), all five SDK bindings.
+- **CASEVAC fix for Meshtastic (owner "fix it so it works", 12-02):** pull request https://github.com/meshtastic/TAKPacket-SDK/pull/262 (opened with the owner's OK, 12-02; CI green on all five bindings), all five SDK bindings.
   - Captured ATAK 5.5.1.8's real CASEVAC over a plain-TCP TAK endpoint (`tools/meshsim/cot-sink.py`): Lines 6/7 are
     list positions (`security="1"` = P, `hlz_marking="2"` = Smoke), nationality is `nonus_*`, and it carries a
     `<color>` and a parent `<link>`.

@@ -270,7 +270,7 @@ recommendations, or do you want to pick item by item?" Owner: **"Yes"**.
   shapes and CASEVAC from another radio reach BASTION and its map. One gap, upstream: ATAK's CASEVAC crosses the mesh
   as a plain marker, so its 9-line is lost (Meshtastic's TAKPacket-SDK). BASTION says so and tells the user to ask the
   sender; reported to Meshtastic (owner OK): https://github.com/meshtastic/TAKPacket-SDK/issues/261 .
-- **Fix submitted upstream (owner "fix it so it works", 12-02):** branch fix/casevac-atak-9-line on the BakerSixCo fork (https://github.com/BakerSixCo/TAKPacket-SDK/tree/fix/casevac-atak-9-line; CI green on all five bindings; upstream PR awaiting the owner's OK) keeps the 9-line and writes Lines 6/7 the
+- **Fix submitted upstream (owner "fix it so it works", 12-02):** https://github.com/meshtastic/TAKPacket-SDK/pull/262 (opened with the owner's OK, 12-02; CI green on all five bindings) keeps the 9-line and writes Lines 6/7 the
   way ATAK reads them, in all five SDK bindings, with a redacted real ATAK 5.5.1.8 capture as the test fixture.
   Verified end to end on the emulator with simulated radios. Live once Meshtastic releases it.
 
