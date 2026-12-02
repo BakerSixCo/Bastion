@@ -40,7 +40,7 @@ class BastionService : Service() {
             this, 0, Intent(this, MainActivity::class.java), PendingIntent.FLAG_IMMUTABLE,
         )
         val n: Notification = Notification.Builder(this, CHANNEL)
-            .setSmallIcon(android.R.drawable.stat_notify_sync_noanim)
+            .setSmallIcon(R.drawable.ic_stat_bastion)
             .setContentTitle("BASTION is on")
             .setContentText("Receiving mesh messages. Turn off in BASTION → Mesh.")
             .setOngoing(true)
