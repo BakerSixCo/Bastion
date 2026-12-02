@@ -67,6 +67,7 @@ fun AskScreen(
     var showBleach by rememberSaveable { mutableStateOf(false) }
     var showAngles by rememberSaveable { mutableStateOf(false) }
     var showBallistics by rememberSaveable { mutableStateOf(false) }
+    var showSky by rememberSaveable { mutableStateOf(false) }
     // Ask keeps its scroll position while another tab is open (BastionApp's tab states), but a new search always
     // starts at the top, so its first result and the Sources heading are in view (found by the release smoke 12-01).
     // Push-to-talk: the phrase goes into the box, shown for 2 s ("Searching for ...") so a mishearing can be changed
@@ -165,6 +166,12 @@ fun AskScreen(
             }
         }
         if (showBallistics) item { BallisticCalculator() }
+        item {
+            OutlinedButton(onClick = { showSky = !showSky }) {
+                Text(if (showSky) "Hide sky" else "Sky: north star, moon and twilight")
+            }
+        }
+        if (showSky) item { SkyTool(onRead = { q -> s.query = q; s.search() }) }
         if (s.searching) item { LinearProgressIndicator(Modifier.fillMaxWidth()) }
 
         if (s.searched && !s.searching && s.passages.isEmpty()) {

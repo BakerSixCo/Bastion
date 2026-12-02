@@ -170,6 +170,13 @@ airplane mode during a real drive: not tested. Plan for the remaining gaps: `doc
 - **Speech input check, tested on Galaxy S24+:** on-device recogniser present but no language installed (no-account
   phone): push-to-talk needs either the English pack installed during setup or a bundled recogniser (owner's call).
 - **Field trial kit:** `tools/field-trial.ps1 -Before/-After` (tried on the S24+) and `docs/field-trial-form.md`.
+- **Sky tool (owner 12-01 "Yes"), tested on Galaxy S24+:** Ask → "Sky: north star, moon and twilight": a north-up
+  sky chart and lines for Polaris (or the south celestial pole), the Big Dipper, Cassiopeia, Southern Cross, Pointers,
+  Orion's Belt, the moon (phase, % lit, rise/set) and sun/twilight times, all computed (`nav/Sky`, `nav/SkyReport`);
+  true bearings, with what it cannot know. `SkyTest` 9/9 against Meeus' worked examples and USNO data (sun events
+  within 2 min, 3 at Fairbanks; moonrise/set within 5 min, 10 at Fairbanks); `SkyReportTest` 4/4. Star positions
+  from SIMBAD. On the S24+ the times matched USNO's Boise figures within a minute.
+- **Push-to-talk (Vosk):** see `docs/gap-plan-2026-12-01.md` section 10; synthetic speech 3/3 on emulator and S24+.
 - JVM 331/0 (2 skipped). Compose UI tests 7/7 on the emulator. **On the S24+ they cannot run:** BASTION's kiosk
   (lock task) stops the test screen from closing, so teardown hangs. `phone-check.ps1` now reports kiosk state.
 
