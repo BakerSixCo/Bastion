@@ -146,6 +146,13 @@ fun TakCard() {
                     Text("Edit routes and shapes in ATAK. To go somewhere, BASTION's map computes its own route.",
                         style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
+                // Team alerts vibrate slowly and quietly, with no sound (owner 12-01); this lets the person feel it.
+                OutlinedButton(onClick = {
+                    note = if (com.bastion.terminal.link.TeamAlertNotifier.sample(ctx)) null
+                    else "BASTION may not show notifications: allow them in the phone's settings for BASTION."
+                }) { Text("Feel the team alert vibration") }
+                Text("Alerts vibrate slowly for about ten seconds, with no sound, like an alarm (also on Mute). Turning off team alerts in the phone's notification settings stops it.",
+                    style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 HorizontalDivider()
                 Text("TAK chat", style = MaterialTheme.typography.labelLarge)
                 chats.take(20).forEach { m ->

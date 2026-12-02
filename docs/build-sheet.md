@@ -258,4 +258,8 @@ recommendations, or do you want to pick item by item?" Owner: **"Yes"**.
   range lines on BASTION's map; deletions honoured. Formats checked against ATAK-CIV's own source. "Open ATAK" to act;
   Map → Go to computes BASTION's own route. BASTION sends none of it. Video, sensors, mission sync, imagery and plugin
   data stay in ATAK.
+- **Team alerts vibrate, felt not heard** (owner: "a slow low vibration that can be felt but not heard"): no sound;
+  seven slow, soft pulses at low strength, about ten seconds (the length of a Wireless Emergency Alert signal), then
+  it stops; alarm priority, so it also works on Mute and through Do Not Disturb's default. BASTION plays it itself
+  (One UI overrides notification channel patterns). Turning the channel off stops it. Mesh → Units and TAK has a sample.
 

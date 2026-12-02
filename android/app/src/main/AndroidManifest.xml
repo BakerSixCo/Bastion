@@ -30,6 +30,9 @@
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- Team alerts vibrate slowly and quietly (owner 12-01). Played by BASTION itself: Samsung's One UI replaces a
+         notification channel's vibration with its own pattern. A normal permission; no prompt. -->
+    <uses-permission android:name="android.permission.VIBRATE" />
     <!-- Silent installs from the kit folder; only honoured when BASTION is device manager. -->
     <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
 

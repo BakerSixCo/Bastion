@@ -73,6 +73,8 @@ class LinkClient private constructor(private val app: Context) {
         ).also { it.start() }
         main.removeCallbacks(pruner)
         main.postDelayed(pruner, PRUNE_MS)
+        // Made now, so the person can find and adjust it in the phone's notification settings before an alert.
+        runCatching { TeamAlertNotifier.ensureChannel(app) }
     }
 
     fun stop() {
