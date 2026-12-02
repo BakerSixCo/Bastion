@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 108 108">
+  <title>BASTION contour</title>
+  <g id="artwork">
+    <path fill="#0E120F" d="M0,0 H108 V108 H0 Z"/>
+    <path fill="#9CCC65" fill-rule="evenodd" d="M54,23 L78,39 L81,61 L65,79 L42,81 L26,64 L28,43 Z M54,34 L38,48 L37,60 L46,70 L60,68 L70,57 L68,46 Z M54,44 L61,49 L62,56 L56,62 L48,62 L44,56 L46,50 Z"/>
+  </g>
+  <g id="safe-zone-guide" display="none">
+    <circle cx="54" cy="54" r="33" fill="none" stroke="#FF00FF" stroke-width="1"/>
+  </g>
+</svg>
