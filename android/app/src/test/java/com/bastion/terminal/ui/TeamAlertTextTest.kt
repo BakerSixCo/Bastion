@@ -3,7 +3,9 @@ package com.bastion.terminal.ui
 import com.bastion.terminal.link.Affiliation
 import com.bastion.terminal.link.AlertKind
 import com.bastion.terminal.link.AlertState
+import com.bastion.terminal.link.CasevacState
 import com.bastion.terminal.link.TakAlert
+import com.bastion.terminal.link.TakCasevac
 import com.bastion.terminal.link.TakContact
 import com.bastion.terminal.nav.Nav
 import org.junit.Assert.assertEquals
@@ -25,6 +27,18 @@ class TeamAlertTextTest {
         val repeated = alert.copy(lastAt = 10 * 60_000)
         assertTrue(TeamAlertText.alertDetail(repeated, null, 12 * 60_000).endsWith("first heard 12 min ago, last 2 min ago"))
         assertTrue("ATAK" in TeamAlertText.act(false) && "not installed" in TeamAlertText.act(false))
+    }
+
+    @Test
+    fun casevac_missingNineLineIsExplainedWithoutATap() {
+        val bare = CasevacState(TakCasevac("c", "MONARCH.1", 39.0, -105.0, emptyList(), 0, null), firstAt = 0)
+        // Shown whether or not the user opened it, and it never claims the sender sent none.
+        assertEquals(TeamAlertText.NO_NINE_LINE, TeamAlertText.casevacBody(bare, open = false))
+        assertTrue("lost on the way" in TeamAlertText.NO_NINE_LINE && "Ask the sender" in TeamAlertText.NO_NINE_LINE)
+        assertTrue("were sent" !in TeamAlertText.NO_NINE_LINE)
+        val full = bare.copy(casevac = bare.casevac.copy(fields = listOf("Line 2 radio frequency" to "38.90", "Line 3 urgent patients" to "1")))
+        assertEquals(null, TeamAlertText.casevacBody(full, open = false))
+        assertEquals("Line 2 radio frequency: 38.90\nLine 3 urgent patients: 1", TeamAlertText.casevacBody(full, open = true))
     }
 
     @Test

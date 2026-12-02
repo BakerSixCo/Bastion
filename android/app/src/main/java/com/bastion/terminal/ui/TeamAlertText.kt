@@ -27,4 +27,19 @@ object TeamAlertText {
 
     fun casevacDetail(c: CasevacState, from: Nav.Fix?, now: Long) =
         "Pickup site ${where(c.casevac.lat, c.casevac.lon, from)} · heard ${Nav.ageText(c.firstAt, now)}"
+
+    /**
+     * Shown, without a tap, when a CASEVAC arrives with no 9-line. Measured 12-02 (ATAK 5.5.1.8, Meshtastic Android
+     * 2.8.4, radios on 2.8.3): Meshtastic's TAKPacket-SDK sends ATAK's CASEVAC as a plain marker, so the sender filled in
+     * a 9-line that never crossed the mesh. Never say "none was sent".
+     */
+    const val NO_NINE_LINE = "No 9-line details arrived. Meshtastic currently sends an ATAK CASEVAC request as a map " +
+        "marker only, so the sender's 9-line is lost on the way. Ask the sender for it by radio or chat."
+
+    /** The 9-line text to show under a CASEVAC: always when it is missing, otherwise only when opened. */
+    fun casevacBody(c: CasevacState, open: Boolean): String? = when {
+        c.casevac.fields.isEmpty() -> NO_NINE_LINE
+        open -> c.casevac.fields.joinToString("\n") { (k, v) -> "$k: $v" }
+        else -> null
+    }
 }

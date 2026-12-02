@@ -19,7 +19,9 @@ export DEBIAN_FRONTEND=noninteractive
 command -v meshtasticd >/dev/null || {
   apt-get update -qq
   apt-get install -y -qq software-properties-common
-  add-apt-repository -y ppa:meshtastic/beta
+  # Alpha channel: TAK v2 packets (alerts, markers, shapes, routes, CASEVAC) need firmware 2.8.x, and the beta
+  # channel still has 2.7.26 (checked 12-02; measured on 2.8.3.67). 2.8.0 was withdrawn.
+  add-apt-repository -y ppa:meshtastic/alpha
   apt-get install -y -qq meshtasticd
 }
 apt-get install -y -qq socat iproute2 python3-venv >/dev/null

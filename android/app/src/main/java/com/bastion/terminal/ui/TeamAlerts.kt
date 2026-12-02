@@ -69,8 +69,10 @@ fun TeamAlertBanner(modifier: Modifier = Modifier, onOpenMap: () -> Unit = {}) {
             var open by remember(c.casevac.uid) { mutableStateOf(false) }
             AlertCard(
                 TeamAlertText.casevacTitle(c), TeamAlertText.casevacDetail(c, fix, now),
-                if (open) c.casevac.fields.joinToString("\n") { (k, v) -> "$k: $v" }.ifEmpty { "No 9-line fields were sent." } else null,
-                openAtak, onOpenMap, onShowMore = { open = !open }, moreLabel = if (open) "Hide 9-line" else "Read 9-line",
+                TeamAlertText.casevacBody(c, open),
+                openAtak, onOpenMap,
+                onShowMore = if (c.casevac.fields.isEmpty()) null else { { open = !open } },
+                moreLabel = if (open) "Hide 9-line" else "Read 9-line",
             ) { link.dismissCasevac(c.casevac.uid) }
         }
     }

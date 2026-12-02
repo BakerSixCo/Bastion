@@ -266,4 +266,8 @@ recommendations, or do you want to pick item by item?" Owner: **"Yes"**.
   radio firmware below 2.8, Meshtastic carries only TAK positions and chat; alerts, markers, shapes, routes and CASEVAC
   need **firmware 2.8.1 or newer on every radio** (2.8.0 was withdrawn). The two L1 Pro radios must be on 2.8.1+.
   "Send to ATAK" replaces the save-and-import steps (ATAK 5.5's Choose App rejects .zip files).
+- **Firmware 2.8 measured end to end (owner "Yes", 12-02; simulated radios on 2.8.3):** alerts, markers, routes,
+  shapes and CASEVAC from another radio reach BASTION and its map. One gap, upstream: ATAK's CASEVAC crosses the mesh
+  as a plain marker, so its 9-line is lost (Meshtastic's TAKPacket-SDK). BASTION says so and tells the user to ask the
+  sender; a report for Meshtastic is drafted in `docs/upstream/meshtastic-casevac.md` (posting it is the owner's call).
 
