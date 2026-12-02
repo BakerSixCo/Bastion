@@ -1,5 +1,7 @@
 package com.bastion.terminal.data
 
+import android.annotation.SuppressLint
+
 import android.content.ContentValues
 import android.content.Context
 import android.database.sqlite.SQLiteDatabase
@@ -160,7 +162,10 @@ class LibraryStore private constructor(
     /** PDF text layer (PdfBox-Android). Pages and detected paragraphs become blank-line breaks for the chunker. */
     private fun pdfText(bytes: ByteArray, captureTitle: (String?) -> Unit): String {
         com.tom_roush.pdfbox.android.PDFBoxResourceLoader.init(app)
-        com.tom_roush.pdfbox.pdmodel.PDDocument.load(bytes).use { doc ->
+        // Scratch data beyond 32 MB goes to a temp file, not memory (12-01: the 109 MB U.S. Chart No. 1 drove the app
+        // to about 3 GB and Android's low-memory killer stopped it, again on every start).
+        com.tom_roush.pdfbox.pdmodel.PDDocument.load(bytes, "", null, null,
+            com.tom_roush.pdfbox.io.MemoryUsageSetting.setupMixed(PDF_MAIN_MEMORY_BYTES).setTempDir(app.cacheDir)).use { doc ->
             captureTitle(runCatching { doc.documentInformation?.title }.getOrNull())
             val s = com.tom_roush.pdfbox.text.PDFTextStripper()
             s.sortByPosition = true
@@ -309,6 +314,20 @@ class LibraryStore private constructor(
                     changeCounter.value += 1
                 }
             }
+            // A file still marked in progress means reading it killed the app last time: leave it out for good (until
+            // the file changes) instead of dying on it at every start (12-01: crash loop on a 109 MB PDF).
+            val killedBy = bulkPrefs.all.filterValues { it == IN_PROGRESS }.keys
+            if (killedBy.isNotEmpty()) {
+                val memo = bulkPrefs.edit()
+                for (key in killedBy) {
+                    memo.putString(key, KILLED_IMPORT)
+                    problems += "${key.split('|').getOrElse(1) { key }}: $KILLED_IMPORT"
+                }
+                memo.apply()
+            }
+            /** Saved synchronously, so the mark survives the process being killed while the file is read. */
+            @SuppressLint("ApplySharedPref")
+            fun starting(key: String) { bulkPrefs.edit().putString(key, IN_PROGRESS).commit() }
             fun record(key: String, label: String, r: ImportResult) {
                 bulkPrefs.edit().putString(key, if (r is ImportResult.Ok) "ok" else (r as ImportResult.Rejected).reason).apply()
                 if (r is ImportResult.Ok) added++
@@ -327,6 +346,7 @@ class LibraryStore private constructor(
                 val key = "file|${f.name}|${f.length()}"
                 if (bulkPrefs.contains(key)) continue
                 bulkStatus.value = "Adding ${f.name} to the library…"
+                starting(key)
                 record(key, f.name, runCatching {
                     if (f.length() > BULK_MAX_BYTES) ImportResult.Rejected("larger than ${TextUtil.formatSize(BULK_MAX_BYTES)}")
                     else indexBytes(f.readBytes(), f.name, provenanceNote, bulk = true)
@@ -346,6 +366,7 @@ class LibraryStore private constructor(
                     }
                 } else if (previous != null) continue
                 bulkStatus.value = "Adding ${pdf.name} from ${pdf.archive.title}…"
+                starting(pdf.memoKey)
                 val result = runCatching {
                     val bytes = zims.fileBytes(pdf.archive.file, pdf.path, BULK_MAX_BYTES)
                     if (bytes == null) ImportResult.Rejected("could not be read from ${pdf.archiveName}")
@@ -668,6 +689,10 @@ class LibraryStore private constructor(
         private const val DB_VERSION = 3
         private val DOC_TYPES = setOf("pdf", "md", "markdown", "txt", "epub")
         private const val BULK_MAX_BYTES = 200L * 1024 * 1024
+        /** PdfBox keeps at most this much scratch data in memory; the rest goes to a temp file. */
+        private const val PDF_MAIN_MEMORY_BYTES = 32L * 1024 * 1024
+        internal const val IN_PROGRESS = "in progress"
+        internal const val KILLED_IMPORT = "BASTION stopped while reading it (most likely not enough memory on this phone), so it was left out"
         private val GENERIC_NAME = Regex(".*\\(\\d+\\)$")
         private const val EXCLUDED_TITLE = "excluded-title:"
         const val NOTE_PROVENANCE = "Written in BASTION"

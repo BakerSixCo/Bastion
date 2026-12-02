@@ -409,3 +409,31 @@ Large ZIMs (Wikipedia, Wikibooks/Wikisource, Gutenberg, LibreTexts): **later**, 
 5. **"Not free" sources — DROPPED (for now).** Hesperian "Where There Is No Doctor", WHO Psychological First Aid, FAO, "Where There Is No Animal Doctor": not pursued; rely on the free government / public-health sources already in the kit.
 
 **Hardware (owner 2026-11-26):** keep BOTH the NPU and the Arc 140V GPU always tasked, in parallel. NPU = per-page batch work (tagging, source packs, conflict scan, figure descriptions); GPU (llama.cpp Vulkan) = generation/eval work (checked-answer eval runs, answer-quality screening, draft/paraphrase generation — all drafting aids, never shipped unchecked).
+
+## Boating, climbing and odd encounters (owner 12-01: "Boating shit, climbing shit. Think about the odd and obscure that someone could come across")
+
+Official or free-to-share sources only; each goes through `tools/kit/sources.json` (URL, SHA-256, licence, tier) and
+the normal import. Status as of 2026-12-01:
+
+| Topic | Source | Status |
+|---|---|---|
+| Rules of the road (boating) | USCG *Navigation Rules and Regulations Handbook* (2022) | **Added** (a 2024-08-08 correction exists; not checked) |
+| Chart symbols | NOAA/NGA *U.S. Chart No. 1* (2025) | **Added** (109 MB; imports on the S24+; heavy for small phones) |
+| Mountain and cold-weather movement | Army ATP 3-90.97 (2016) | **Added** |
+| Avalanches | USDA Forest Service *Avalanche Handbook*, AH-489 (1976) | **Added** (historic; current practice has moved on) |
+| Old munitions found in the field | DoD 3Rs (Recognize, Retreat, Report), wildland guide (2022) | **Added** |
+| Abandoned mines | MSHA Stay Out–Stay Alive (2016) and safety alert (2026) | **Added** |
+| Rope work, anchors, rappelling | Army TC 3-97.61 *Military Mountaineering* (2012) | Waiting: the official portal needs a login; the public mirror served a bot check |
+| Hazmat placards, isolation distances | PHMSA *Emergency Response Guidebook* 2024 | Waiting: PHMSA refuses scripted downloads; fetch by hand in a browser |
+| Celestial and marine navigation | NGA Pub. 9 *Bowditch* | Waiting: NGA's portal is under maintenance (owner to choose: wait or archive copy) |
+| Lightning in the backcountry | NWS lightning safety pages | Next (web page to text, verbatim) |
+| Flash floods, slot canyons | NWS / NPS | Next |
+| Rip currents, cold-water immersion | NWS / NOAA | Next |
+| A found or set-off rescue beacon (EPIRB/PLB/ELT) | NOAA SARSAT | Next |
+| Bears, moose, bison, cougars | NPS and Interagency Grizzly Bear Committee | Next (check IGBC licence) |
+| Livestock guardian dogs on public land | USDA / Forest Service | Next |
+| Illegal grow sites (traps, pesticides) | USDA Forest Service | Next |
+| A fallen weather balloon (radiosonde) | NWS | Next |
+| Sinkholes, volcanic ash, landslides | USGS | Next |
+| Caves (white-nose syndrome decontamination) | USFWS | Next |
+| Ice on lakes and rivers | state agencies (licence varies) or USACE | Next (check licence) |
