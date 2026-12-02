@@ -32,7 +32,7 @@ class FaqTest {
 
     @Test
     fun searchFindsByAnyWords() {
-        assertTrue(Faq.filter(faq, "qr code").flatMap { it.items }.any { "QR" in it.question })
+        assertTrue(Faq.filter(faq, "qr code").flatMap { it.items }.any { it.question == "How do I share our channel with someone?" })
         assertTrue(Faq.filter(faq, "zzzz").isEmpty())
         assertEquals(faq, Faq.filter(faq, "  "))
     }
@@ -47,5 +47,18 @@ class FaqTest {
         assertTrue("wipe keeps the model", "keeps the PINs, the AI model" in text && "KEEP_FILE_DIRS = setOf(\"models\")" in code("security/AppLock.kt"))
         assertTrue("true bearings", "true bearings" in text && "true" in code("nav/SkyReport.kt"))
         assertTrue("'?' and '@' commands", "\"?\" asks" in text && "t.startsWith(\"@\")" in code("mesh/MeshAutoResponder.kt"))
+    }
+
+    /** Companion-app steps in the FAQ use the setup guide's paths (tested on the emulator), so the two agree. */
+    @Test
+    fun companionAppStepsMatchTheSetupGuide() {
+        val guide = code("ui/SetupGuide.kt")
+        val paths = Regex("""Meshtastic → [A-Z][A-Za-z]+(?: → [A-Z][A-Za-z ]*[A-Za-z])*""").findAll(text).map { it.value }.toSet()
+        assertTrue("the FAQ names Meshtastic screens: $paths", paths.size >= 3)
+        for (p in paths) assertTrue("\"$p\" is in the setup guide", p in guide)
+        for (m in Regex("""Setup guide, step (\d+)""").findAll(text)) {
+            assertTrue("setup guide has step ${m.groupValues[1]}", "n = ${m.groupValues[1]}," in guide)
+        }
+        assertTrue("channel sharing is done in Meshtastic", "In Meshtastic, not BASTION" in text)
     }
 }
