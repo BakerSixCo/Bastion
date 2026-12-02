@@ -184,6 +184,26 @@
    "output": "tools/gpu/out/zim-notes/appropedia_en_all_maxi_2026-02.jsonl"
   },
   {
+   "id": "local-reviewer-3-trial-phi4",
+   "title": "Reviewer trial, Phi-4 14B (Microsoft family): 68 released round-two fixtures (4 per defect class + 20 controls, seed 20261202) with the frozen checklist prompt, runner claude/local-reviewer-3 c65c1f1. Owner 2026-12-02 ('A'): stronger local reviewers, measured on tuning data before any sealed round-three run; ahead of iFixit (owner: cards first). Hostile-review receipts for measurement only: nothing approves a card.",
+   "cmd": [
+    "{python}",
+    "-I",
+    "C:/Users/owner/StudioProjects/Bastion-reviewer3/tools/knowledge/pipeline/run_hostile_checklist.py",
+    "C:/Users/owner/StudioProjects/Bastion-chatgpt4/tools/knowledge/pipeline/.mutation-private/local-reviewer-3/trial-packet",
+    "C:/Users/owner/StudioProjects/Bastion-chatgpt4/tools/knowledge/pipeline/.mutation-private/local-reviewer-3/trial-phi-4",
+    "--engine",
+    "tools/kit/pc-eval/llama-vulkan/llama-completion.exe",
+    "--model",
+    "tools/kit/pc-eval/models/phi-4-Q4_K.gguf",
+    "--family",
+    "phi"
+   ],
+   "approved": true,
+   "est_hours": 3.0,
+   "output": "C:/Users/owner/StudioProjects/Bastion-chatgpt4/tools/knowledge/pipeline/.mutation-private/local-reviewer-3/trial-phi-4"
+  },
+  {
    "id": "zim-enrich-ifixit",
    "title": "ZIM retrieval enrichment (GPU/llama, gemma-4-E4B): summary + key terms for every iFixit repair guide (3.4 GB ZIM). Repair is otherwise only browsable; this makes the right guide findable by symptom/part/tool. Search-index aid only, never an answer. Resumable.",
    "cmd": [
@@ -194,9 +214,8 @@
     "tools/kit/ifixit_en_all_2025-12.zim",
     "--relevant-only"
    ],
-   "approved": false,
-   "dropped": true,
-   "note": "DROPPED 2026-11-27 after the step-1 coverage diagnostic: enrichment is a modest lever and iFixit is ~3.4 GB of mostly consumer-electronics repair that barely survives the survival relevance filter. Not worth ~60h. Re-enable if gear-repair coverage is wanted.",
+   "approved": true,
+   "note": "RE-ENABLED 2026-12-02 (owner \"Yes\" to queuing it on the idle GPU): 60,207 relevant guides, ~40 h. Earlier: DROPPED 2026-11-27 after the step-1 coverage diagnostic: enrichment is a modest lever and iFixit is ~3.4 GB of mostly consumer-electronics repair that barely survives the survival relevance filter. Not worth ~60h. Re-enable if gear-repair coverage is wanted.",
    "after": [
     "zim-enrich-appropedia"
    ],
