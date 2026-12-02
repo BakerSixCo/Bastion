@@ -334,6 +334,8 @@ object Cot {
         key == "title" || key == "uid" -> null
         key == "security" -> coded(v, SECURITY, SECURITY_NAMES)
         key == "hlz_marking" -> coded(v, HLZ_MARKING, HLZ_NAMES)
+        // ATAK writes freq="0.0" when no frequency was entered (measured, ATAK 5.5.1.8).
+        key == "freq" && v.toDoubleOrNull() == 0.0 -> null
         v.isEmpty() || v == "false" || v == "0" -> null
         v == "true" -> "yes"
         else -> v.take(200)
