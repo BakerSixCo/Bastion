@@ -242,6 +242,9 @@ recommendations, or do you want to pick item by item?" Owner: **"Yes"**.
 - **No dictation into radio messages:** a transcript is model output; mesh text stays "only text the user typed".
 - **CI:** GitHub Actions runs the JVM tests and lint on every push; no secrets, no release key in CI.
 - **Re-provisioning the S24+ with the release build** (erases BASTION's data once): later; Claude asks before doing it.
+  **Owner 12-02 ("A"): before the field trial**, the next time the S24+ is on USB; Claude asks once more right before
+  anything is erased, then runs `provision.ps1`, `phone-check.ps1` and the release smoke test (ZIM search, PDF import,
+  maps; R8 can break JNI). Prerequisite: the owner's backup of the release key folder (`~/.bastion/`).
 
 ## Owner decisions, 2026-12-01 (later)
 
