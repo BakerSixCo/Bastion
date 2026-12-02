@@ -149,7 +149,7 @@ Write-Host 'Still needs a person (record results in docs/status.md, labelled "te
 Write-Host '  - GPS: first fix outdoors with no internet (S24+ 11-30: 62 s).'
 Write-Host '  - Mesh: Meshtastic linked to a simulated or real radio; a typed reply from the BASTION inbox arrives with the exact text.'
 Write-Host '  - Map: open Map, then "python -I tools/map-journey.py --serial <phone> --label <build>" (SurfaceFlinger frames; target 0 frozen, p99 under 33 ms).'
-Write-Host '  - Channel QR (FAQ, from Meshtastic docs, not yet seen with a radio): Meshtastic > Settings > Channels shows the QR; a second phone scans it and adds the channel. Fix the FAQ if the screens differ.'
+Write-Host '  - Channel QR (FAQ, from Meshtastic docs, not yet seen): Meshtastic > Settings > Channels shows the QR; a second phone scans it and adds the channel. Fix the FAQ if the screens differ. (Contact QR seen by the owner 12-01: Nodes > your radio > Actions > Share contact.)'
 Write-Host '  - Voice: in Ask, tap the microphone, allow it once, say "how do I treat a burn"; the words appear, then it searches after 2 s.'
 Write-Host '  - Ask: import a model, ask "How do I treat hypothermia?"; note load time, GPU or CPU, and what is shown.'
 Write-Host '  - Routing: a walking route and a driving route across two state packs.'

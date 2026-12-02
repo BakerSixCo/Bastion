@@ -63,7 +63,10 @@ Not through the Meshtastic app: BASTION can only say it handed the message to Me
 # Doing it in Meshtastic, ATAK and Kiwix
 
 ## How do I share our channel with someone?
-In Meshtastic, not BASTION. Open Meshtastic → Settings → Channels: it shows a QR code for your channels. The other person scans it in their own Meshtastic app (on its channel screen, Scan QR code). If their app asks, they should add the channel rather than replace their channels. Do it in person and never send the code or its link by text, email or photo: anyone who has it can read the channel. Only scan codes from people you trust, because scanning also changes the radio's settings.
+In Meshtastic, not BASTION. Open Meshtastic → Settings → Channels: it shows a QR code for your channels. The other person scans it in their own Meshtastic app (on its channel screen, Scan QR code). If their app asks, they should add the channel rather than replace their channels. Do it in person and never send the code or its link by text, email or photo: anyone who has it can read the channel. Only scan codes from people you trust, because scanning also changes the radio's settings. This is not the same as sharing your radio as a contact (next question).
+
+## How do I share my radio as a contact?
+In Meshtastic → Nodes, tap your radio, then under Actions tap Share contact. A QR code appears ("Share Contact"); the other person scans it in their own Meshtastic to add your radio, so they can send it encrypted direct messages. The code holds your radio's name, number and public key, not the channel key: it does not let anyone read your channel. Settings → Setup guide, step 5.
 
 ## How do I connect my radio?
 In Meshtastic → Connection, pair the radio over Bluetooth (the PIN is on the radio's screen, or 123456 on radios without one). Set your region when Meshtastic asks (United States = US); a radio transmits nothing until its region is set. Then send a test message in Meshtastic. Settings → Setup guide, step 3, has the same steps.
