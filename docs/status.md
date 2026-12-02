@@ -165,6 +165,11 @@ airplane mode during a real drive: not tested. Plan for the remaining gaps: `doc
 - **MapLibre spike, tested on Galaxy S24+ (debug build, Idaho + Sawtooths MBTiles):** 0 ms frozen and p99 8 ms over
   the scripted pan, against the custom renderer's ~1.4 s frozen (p99 200 ms) even as a release build; 0 network bytes.
   Details and what is not measured yet: `docs/gap-plan-2026-12-01.md` section 10.
+- **200% font (tested on emulator `Bastion_Clean`):** `FontScaleUiTest` found words split mid-word on Home app
+  tiles, the bottom bar and long library titles; all three fixed; 14/14 UI tests pass.
+- **Speech input check, tested on Galaxy S24+:** on-device recogniser present but no language installed (no-account
+  phone): push-to-talk needs either the English pack installed during setup or a bundled recogniser (owner's call).
+- **Field trial kit:** `tools/field-trial.ps1 -Before/-After` (tried on the S24+) and `docs/field-trial-form.md`.
 - JVM 331/0 (2 skipped). Compose UI tests 7/7 on the emulator. **On the S24+ they cannot run:** BASTION's kiosk
   (lock task) stops the test screen from closing, so teardown hangs. `phone-check.ps1` now reports kiosk state.
 
