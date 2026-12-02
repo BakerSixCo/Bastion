@@ -71,6 +71,11 @@ fun SettingsScreen(onClose: () -> Unit) {
     val setup = rememberSetupStatus()
     var showGuide by androidx.compose.runtime.saveable.rememberSaveable { mutableStateOf(false) }
     var showPhoneCheck by androidx.compose.runtime.saveable.rememberSaveable { mutableStateOf(false) }
+    var showFaq by androidx.compose.runtime.saveable.rememberSaveable { mutableStateOf(false) }
+    if (showFaq) {
+        FaqScreen(onClose = { showFaq = false })
+        return
+    }
     if (showGuide) {
         androidx.activity.compose.BackHandler { showGuide = false }
         androidx.compose.foundation.layout.Box(Modifier.fillMaxSize().safeDrawingPadding()) { SetupGuide(setup, onClose = { showGuide = false }) }
@@ -116,6 +121,9 @@ fun SettingsScreen(onClose: () -> Unit) {
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
             SetupCard(setup, onOpen = { showGuide = true })
+            androidx.compose.material3.OutlinedButton(onClick = { showFaq = true }, modifier = Modifier.heightIn(min = 48.dp)) {
+                Text("Questions and answers")
+            }
 
             Section("Library and AI")
             StatusCard(
