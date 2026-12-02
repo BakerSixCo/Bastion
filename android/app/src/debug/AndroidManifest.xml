@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Debug builds only (merged into the debug manifest). Release builds never contain these. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <!-- MapLibre renderer spike (gap plan 2): opened over USB with
+             adb shell am start -n com.bastion.terminal/.map.MapLibreSpikeActivity
+             Exported so adb's shell can start it; debug builds only. -->
+        <activity
+            android:name=".map.MapLibreSpikeActivity"
+            android:exported="true"
+            android:label="MapLibre test"
+            android:theme="@style/Theme.Bastion" />
+    </application>
+</manifest>

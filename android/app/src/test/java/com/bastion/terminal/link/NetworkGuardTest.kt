@@ -33,9 +33,38 @@ class NetworkGuardTest {
     fun networkCodeLivesOnlyInTakClient() {
         val offenders = apkSources.asSequence().flatMap { it.walkTopDown() }.filter { it.isFile && it.extension in setOf("kt", "java") }
             .filterNot { it.invariantSeparatorsPath.endsWith("link/TakClient.kt") }
-            .flatMap { f -> networkApis.filter { f.readText().contains(it) }.map { "${f.name}: $it" } }
+            .flatMap { f ->
+                // MapLibreHost may name MapLibre's HTTP client (to disable it) and nothing else (gap plan 2.5).
+                val allowed = if (f.invariantSeparatorsPath.endsWith("map/MapLibreHost.kt")) setOf("okhttp", "OkHttp") else emptySet()
+                networkApis.filter { it !in allowed && f.readText().contains(it) }.map { "${f.name}: $it" }
+            }
             .toList()
         assertEquals("network API used outside link/TakClient.kt", emptyList<String>(), offenders)
+    }
+
+    /** Gap plan 2.5: MapLibre links OkHttp; BASTION turns it off in one file and never hands it a web address. */
+    @Test
+    fun mapLibreIsOfflineAndItsHttpClientRefusesEverything() {
+        val hosts = apkSources.flatMap { it.walkTopDown().filter { f -> f.isFile && f.name == "MapLibreHost.kt" }.toList() }
+        if (hosts.isEmpty()) return // no MapLibre in this tree
+        val text = hosts.single().readText()
+        assertTrue("MapLibre told it is offline", "MapLibre.setConnected(false)" in text)
+        assertTrue("its HTTP client is replaced", "HttpRequestUtil.setOkHttpClient(" in text)
+        assertTrue("every request is refused", Regex("""Interceptor \{[^}]*throw IOException""").containsMatchIn(text))
+        assertFalse("no other OkHttp use", "newCall(" in text || ".url(" in text)
+        val others = apkSources.flatMap { it.walkTopDown().toList() }.filter { it.isFile && it.extension == "kt" && it.name != "MapLibreHost.kt" }
+            .filter { "HttpRequestUtil" in it.readText() || "MapLibre.setConnected(true" in it.readText() }
+        assertEquals("only MapLibreHost touches MapLibre's network switches", emptyList<File>(), others)
+    }
+
+    /** No web address in any map code string (styles, sources, glyphs): only local schemes (MapStyle.isLocalOnly). */
+    @Test
+    fun mapCodeNamesNoWebAddress() {
+        val literal = Regex(""""[^"\n]*https?://[^"\n]*"""")
+        val offenders = apkSources.flatMap { it.walkTopDown().toList() }
+            .filter { it.isFile && it.extension == "kt" && "/map/" in it.invariantSeparatorsPath }
+            .flatMap { f -> f.readLines().filter { l -> !l.trimStart().startsWith("*") && !l.trimStart().startsWith("//") && literal.containsMatchIn(l) }.map { "${f.name}: ${it.trim()}" } }
+        assertEquals(emptyList<String>(), offenders)
     }
 
     @Test

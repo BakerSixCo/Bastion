@@ -158,6 +158,13 @@ airplane mode during a real drive: not tested. Plan for the remaining gaps: `doc
   keeps its view (**tested on Galaxy S24+**: panned, Home, back to Map, same view); Back closes the route steps first
   (code-reviewed + wiring test, not tried on the phone); packs read "Idaho state map", not "state-id"; release Ask no
   longer says "the local AI may use" these passages.
+- **Pod client (simulated radio):** Meshtastic's official protobufs; `PodClientTest` 8/8; live against the WSL
+  simulators a channel message from Sim A reaches Sim B with A's node number. Direct messages fail inside the
+  simulator's encryption (Meshtastic's own CLI gets the same NAK), so "delivered" waits for the L1 Pros. USB transport
+  compiles, not tested.
+- **MapLibre spike, tested on Galaxy S24+ (debug build, Idaho + Sawtooths MBTiles):** 0 ms frozen and p99 8 ms over
+  the scripted pan, against the custom renderer's ~1.4 s frozen (p99 200 ms) even as a release build; 0 network bytes.
+  Details and what is not measured yet: `docs/gap-plan-2026-12-01.md` section 10.
 - JVM 331/0 (2 skipped). Compose UI tests 7/7 on the emulator. **On the S24+ they cannot run:** BASTION's kiosk
   (lock task) stops the test screen from closing, so teardown hangs. `phone-check.ps1` now reports kiosk state.
 
