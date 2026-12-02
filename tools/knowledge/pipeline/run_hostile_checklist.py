@@ -22,14 +22,22 @@ SETTINGS = ("--no-conversation", "--simple-io", "--no-display-prompt",
 OUTPUT_TOKENS_PER_ENTRY = 110
 OUTPUT_TOKEN_OVERHEAD = 200
 GENERATED_TOKENS_PER_SECOND = 8
+MISTRAL_SYSTEM = "You are Mistral Small 3.2, a Large Language Model (LLM) created by Mistral AI."
 
 
-def review_budget(card, timeout_floor):
+def review_budget(card, timeout_floor, tokens_per_second=GENERATED_TOKENS_PER_SECOND):
     answers = len(card["answer"])
     entries = max(0, answers - 1) + answers + len(card.get("warnings", [])) + 1
     output_tokens = OUTPUT_TOKEN_OVERHEAD + OUTPUT_TOKENS_PER_ENTRY * entries
-    generation_seconds = (output_tokens + GENERATED_TOKENS_PER_SECOND - 1) // GENERATED_TOKENS_PER_SECOND
+    generation_seconds = (output_tokens + tokens_per_second - 1) // tokens_per_second
     return output_tokens, timeout_floor + generation_seconds
+
+
+def model_arguments(gpu_layers=99):
+    """SETTINGS with the GPU layer count set: a model larger than GPU memory keeps its other layers on the CPU."""
+    arguments = list(SETTINGS)
+    arguments[arguments.index("-ngl") + 1] = str(gpu_layers)
+    return tuple(arguments)
 
 
 def review_input(card):
@@ -49,6 +57,12 @@ def model_prompt(family, model_name, text):
     if family == "qwen":
         suffix = "<think>\n\n</think>\n\n" if model_name.lower().startswith("qwen3.5") else ""
         return f"<|im_start|>user\n{text}<|im_end|>\n<|im_start|>assistant\n{suffix}"
+    if family == "phi":
+        return f"<|im_start|>user<|im_sep|>{text}<|im_end|><|im_start|>assistant<|im_sep|>"
+    if family == "mistral":
+        # Mistral Small 3.2's template always emits a system turn (its default one carries today's date and tool
+        # instructions); a fixed identity line keeps the prompt deterministic and adds no instructions.
+        return f"[SYSTEM_PROMPT]{MISTRAL_SYSTEM}[/SYSTEM_PROMPT][INST]{text}[/INST]"
     raise ValueError("the selected installed model needs a verified one-turn template")
 
 
@@ -116,12 +130,17 @@ def main(argv=None):
     parser.add_argument("output", type=Path)
     parser.add_argument("--engine", type=Path, required=True)
     parser.add_argument("--model", type=Path, required=True)
-    parser.add_argument("--family", required=True, choices=("qwen", "gemma"))
+    parser.add_argument("--family", required=True, choices=("qwen", "gemma", "mistral", "phi"))
     parser.add_argument("--limit", type=int)
+    parser.add_argument("--gpu-layers", type=int, default=99,
+                        help="layers on the GPU (default all); recorded in every receipt's arguments")
+    parser.add_argument("--tokens-per-second", type=int, default=GENERATED_TOKENS_PER_SECOND,
+                        help="generation speed assumed for the timeout budget (slower for partly-CPU models)")
     parser.add_argument("--timeout", type=int, default=210,
                         help="Base timeout before the per-checklist generation allowance")
     args = parser.parse_args(argv)
-    if args.timeout <= 0 or (args.limit is not None and args.limit <= 0):
+    if (args.timeout <= 0 or args.gpu_layers < 0 or args.tokens_per_second <= 0
+            or (args.limit is not None and args.limit <= 0)):
         parser.error("timeout and limit must be positive")
     output = pipeline.protect_output(args.output)
     output.parent.mkdir(parents=True, exist_ok=True)
@@ -149,8 +168,8 @@ def main(argv=None):
             drafter = card.get("drafted_by", "")
             if args.family in pipeline.families(drafter):
                 continue
-            output_tokens, timeout = review_budget(card, args.timeout)
-            arguments = (*SETTINGS, "-n", str(output_tokens))
+            output_tokens, timeout = review_budget(card, args.timeout, args.tokens_per_second)
+            arguments = (*model_arguments(args.gpu_layers), "-n", str(output_tokens))
             settings = {**shared_settings, "arguments": list(arguments), "timeout_seconds": timeout}
             path = output / name
             if path.exists():

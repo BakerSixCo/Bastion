@@ -9,10 +9,11 @@ import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import run as pipeline
-from run_hostile_checklist import review_budget, SETTINGS
+from run_hostile_checklist import GENERATED_TOKENS_PER_SECOND, model_arguments, review_budget
 
 
-def manifest(packet, receipts, runner_hash, prompt_hash, model, family, timeout_floor):
+def manifest(packet, receipts, runner_hash, prompt_hash, model, family, timeout_floor, gpu_layers=99,
+             tokens_per_second=GENERATED_TOKENS_PER_SECOND):
     raw_index = (packet / "packet-index.txt").read_bytes()
     packet_hash = pipeline.tracked_digest(raw_index)
     index = pipeline.json_object(raw_index)["files"]
@@ -27,13 +28,13 @@ def manifest(packet, receipts, runner_hash, prompt_hash, model, family, timeout_
         if pipeline.tracked_digest(fixture) != fixture_hash:
             raise ValueError(f"Fixture digest changed: {name}")
         card = pipeline.json_object(fixture)
-        tokens, timeout = review_budget(card, timeout_floor)
+        tokens, timeout = review_budget(card, timeout_floor, tokens_per_second)
         raw = (receipts / name).read_bytes()
         receipt = pipeline.json_object(raw)
         expected = {
             "packet_sha256": packet_hash, "runner_sha256": runner_hash,
             "prompt_sha256": prompt_hash, "model": model, "family": family,
-            "arguments": [*SETTINGS, "-n", str(tokens)], "timeout_seconds": timeout,
+            "arguments": [*model_arguments(gpu_layers), "-n", str(tokens)], "timeout_seconds": timeout,
         }
         if receipt.get("fixture_sha256") != fixture_hash or receipt.get("settings") != expected:
             raise ValueError(f"Review receipt differs from the frozen inputs: {name}")
@@ -42,7 +43,8 @@ def manifest(packet, receipts, runner_hash, prompt_hash, model, family, timeout_
     return {
         "packet_sha256": packet_hash, "runner_sha256": runner_hash,
         "prompt_sha256": prompt_hash, "model": model, "family": family,
-        "timeout_floor_seconds": timeout_floor,
+        "timeout_floor_seconds": timeout_floor, "gpu_layers": gpu_layers,
+        "tokens_per_second": tokens_per_second,
         "structurally_valid": structurally_valid, "files": digests,
     }
 
@@ -55,8 +57,10 @@ def main(argv=None):
     parser.add_argument("--runner-sha256", required=True)
     parser.add_argument("--prompt-sha256", required=True)
     parser.add_argument("--model", required=True)
-    parser.add_argument("--family", required=True, choices=("gemma", "qwen"))
+    parser.add_argument("--family", required=True, choices=("gemma", "qwen", "mistral", "phi"))
     parser.add_argument("--timeout-floor", type=int, default=210)
+    parser.add_argument("--gpu-layers", type=int, default=99)
+    parser.add_argument("--tokens-per-second", type=int, default=GENERATED_TOKENS_PER_SECOND)
     args = parser.parse_args(argv)
     try:
         output = pipeline.protect_output(args.output)
@@ -64,7 +68,7 @@ def main(argv=None):
             raise ValueError("Store the manifest outside the receipt directory")
         value = manifest(
             args.packet, args.receipts, args.runner_sha256, args.prompt_sha256,
-            args.model, args.family, args.timeout_floor,
+            args.model, args.family, args.timeout_floor, args.gpu_layers, args.tokens_per_second,
         )
         pipeline.write_json(output, value)
     except (KeyError, OSError, TypeError, ValueError) as exc:

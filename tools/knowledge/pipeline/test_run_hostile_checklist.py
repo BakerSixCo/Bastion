@@ -5,7 +5,7 @@ import unittest
 import local_review_manifest
 import run
 
-from run_hostile_checklist import SETTINGS, review_budget
+from run_hostile_checklist import SETTINGS, model_arguments, review_budget
 
 
 class ReviewBudgetTest(unittest.TestCase):
@@ -47,3 +47,34 @@ class ReviewBudgetTest(unittest.TestCase):
             run.write_json(receipt, value)
             with self.assertRaisesRegex(ValueError, "frozen inputs"):
                 local_review_manifest.manifest(*args)
+
+
+class ModelPromptTest(unittest.TestCase):
+    def test_phi_uses_im_sep_turns(self):
+        from run_hostile_checklist import model_prompt
+        self.assertEqual(model_prompt("phi", "phi-4-Q4_K.gguf", "X"),
+                         "<|im_start|>user<|im_sep|>X<|im_end|><|im_start|>assistant<|im_sep|>")
+
+    def test_qwen3_instruct_has_no_think_prefix(self):
+        from run_hostile_checklist import model_prompt
+        self.assertEqual(model_prompt("qwen", "Qwen3-30B-A3B-Instruct-2507-Q4_K_M.gguf", "X"),
+                         "<|im_start|>user\nX<|im_end|>\n<|im_start|>assistant\n")
+
+    def test_unknown_family_is_refused(self):
+        from run_hostile_checklist import model_prompt
+        with self.assertRaises(ValueError):
+            model_prompt("llama", "x.gguf", "X")
+
+
+class ModelArgumentsTest(unittest.TestCase):
+    def test_default_keeps_frozen_settings(self):
+        self.assertEqual(model_arguments(), SETTINGS)
+
+    def test_gpu_layers_replace_only_the_layer_count(self):
+        args = model_arguments(30)
+        self.assertEqual(args[args.index("-ngl") + 1], "30")
+        self.assertEqual(len(args), len(SETTINGS))
+
+    def test_slower_speed_lengthens_only_the_timeout(self):
+        card = {"answer": ["one", "two", "three"], "warnings": ["warning"]}
+        self.assertEqual(review_budget(card, 210, 4), (970, 453))
