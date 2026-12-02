@@ -1,7 +1,7 @@
 # Draft report for Meshtastic: ATAK CASEVAC loses its 9-line over the mesh
 
 **Status: posted 2026-12-02 with the owner's OK:** https://github.com/meshtastic/TAKPacket-SDK/issues/261 .
-**Fix:** branch fix/casevac-atak-9-line on the BakerSixCo fork (https://github.com/BakerSixCo/TAKPacket-SDK/tree/fix/casevac-atak-9-line; CI green on all five bindings; upstream PR awaiting the owner's OK) (owner: "fix it so it works"). A live capture of ATAK 5.5.1.8 confirmed the second issue below
+**Fix:** https://github.com/meshtastic/TAKPacket-SDK/pull/262 (opened with the owner's OK, 12-02; CI green on all five bindings) (owner: "fix it so it works"). A live capture of ATAK 5.5.1.8 confirmed the second issue below
 (`security="1"` for "P"), and showed a third: ATAK reads Lines 6/7 with `Integer.parseInt`, so the SDK's letters
 made a receiving ATAK show "N - No enemy". Target:
 `meshtastic/TAKPacket-SDK` (the parser lives there; Meshtastic Android uses it through `TakSdkCompressor`).
