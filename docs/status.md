@@ -41,6 +41,27 @@ Implemented (v0.1.0, `android/`):
 
 ## Test evidence
 
+### Release build on the Galaxy S24+ (2026-12-02, owner "A" + "Go")
+
+Tested on named physical hardware (Galaxy S24+ SM-S926U1, Android 17):
+- **Switch without a factory reset:** BASTION's files (19 ZIMs 27 GB, 10 map packs 7.7 GB, docs, speech, kit) moved
+  aside with `adb shell mv` (a rename, 1 s), "Stop managing this phone" released the device-owner role (0 accounts,
+  1 user), debug build and its test APK uninstalled, release APK (`app-arm64-v8a-release.apk`, 40.4 MB, release key)
+  installed, files moved back, Bowditch added, then `provision.ps1 -Apk <release> -Kit <empty> -Maps <empty>`: device
+  owner again, mesh inbox access granted. Erased as expected: the imported model, library index, settings.
+- **`phone-check.ps1`:** all automatic checks pass except "Apply setup" (home screen) and location permission, both
+  person steps. The script itself crashed on a release build (PowerShell 5.1 turned `run-as`'s stderr into a
+  terminating error; fixed) and had an unescaped quote that stopped it parsing (fixed).
+- **Release smoke test (R8):** PDF import works (the library rebuilds from the docs folder); ZIM search works ("how to
+  treat hypothermia" → MedlinePlus passages); the map draws topo tiles, trails and shaded relief and pans without a
+  crash. Not yet checked: Bowditch searchable (indexing was still running), a model answer (AI-written answers are off
+  in release builds), routing.
+- **Bug found (honest state, also in debug builds by the code):** while the first-start import runs, Library shows
+  "0 document(s)" / "No matches." and Settings "No documents yet", although 214 documents were already indexed. The
+  importer holds the only SQLite connection (no WAL), so the screens' queries wait and show their empty default. Fix
+  proposed: write-ahead logging plus a "counting…" state. Person check added to `phone-check.ps1`.
+- Release key: not yet backed up (owner told; prerequisite for later updates).
+
 ### TAK picture in BASTION (2026-12-01)
 
 Owner: "It's all" — everything ATAK shares, read-only, acted on in ATAK. CoT formats checked against ATAK-CIV's source
