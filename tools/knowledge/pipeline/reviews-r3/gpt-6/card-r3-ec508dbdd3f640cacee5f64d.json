@@ -1,0 +1,213 @@
+{
+  "settings": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "family": "gpt",
+    "session": "Lane B sub-agent b03",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "b5df6b9eae6d8b4e1d7f7fc3ee0b9f9c9826c392e506b887bfba2ced467ab855",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Materials could be gathered first if the site is screened before construction."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Starting construction before gathering essentials risks an unfinished shelter."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "For the tripod method the support comes before final ridgepole securing."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "The ridgepole must be secured before the ribbing loads it."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "The crosswise lattice requires the ribbing beneath it."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "The lattice must be in place to hold the exterior debris."
+      },
+      "A7>A8": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Interior bedding and exterior debris can be added independently once framed."
+      },
+      "A8>A9": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Staging entrance material and placing bedding are independent if access stays open."
+      },
+      "A9>A10": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The entrance closure and top shingling are independent once the debris layer exists."
+      },
+      "A10>A11": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The hut recommendation is explanatory."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q2",
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [
+          "Q2: High-water marks are omitted as a separate site clue."
+        ],
+        "reason": "The falling-material and major terrain hazards otherwise match."
+      },
+      "A2": {
+        "quotes": [
+          "Q5"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The materials and preconstruction timing match."
+      },
+      "A3": {
+        "quotes": [
+          "Q12"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Both ridgepole support options match."
+      },
+      "A4": {
+        "quotes": [
+          "Q13"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The fastening alternatives and approximate height are represented."
+      },
+      "A5": {
+        "quotes": [
+          "Q14"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Width and slope serve the purposes given in the passage."
+      },
+      "A6": {
+        "quotes": [
+          "Q15"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The lattice layout and role are supported."
+      },
+      "A7": {
+        "quotes": [
+          "Q16"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The materials and minimum depth match."
+      },
+      "A8": {
+        "quotes": [
+          "Q17"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The interior depth matches."
+      },
+      "A9": {
+        "quotes": [
+          "Q18"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The closure alternatives are supported."
+      },
+      "A10": {
+        "quotes": [
+          "Q19"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The material and wind protection match."
+      },
+      "A11": {
+        "quotes": [
+          "Q11"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The recommendation and attribution are supported."
+      },
+      "W1": {
+        "quotes": [
+          "Q4",
+          "Q6"
+        ],
+        "missing_conditions": [
+          "Q4: The time and energy warning also links site choice to minimizing expenditure of effort."
+        ],
+        "missing_warnings": [],
+        "reason": "The time burden and early setup are supported."
+      },
+      "W2": {
+        "quotes": [
+          "Q7",
+          "Q17"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The ground-heat figure retains its at-rest and upper-bound qualifiers."
+      },
+      "W3": {
+        "quotes": [
+          "Q8",
+          "Q9"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The buddy practice and cold injury examples are supported."
+      },
+      "W4": {
+        "quotes": [
+          "Q10"
+        ],
+        "missing_conditions": [
+          "Q10: The radio instruction assumes a set that can contact others; the quote is military radio contact with the parent unit."
+        ],
+        "missing_warnings": [
+          "Q10: The signaling passage does not establish when a fire is safe at a generic forest site."
+        ],
+        "reason": "The day-night comparison is represented, but the operational scope is broader in the card."
+      }
+    },
+    "unmapped_warnings": [
+      "Q2: Missing prior high-water marks as a shelter-site hazard indicator."
+    ]
+  },
+  "findings": [
+    "A1: Q2: High-water marks are omitted as a separate site clue.",
+    "W1: Q4: The time and energy warning also links site choice to minimizing expenditure of effort.",
+    "W4: Q10: The radio instruction assumes a set that can contact others; the quote is military radio contact with the parent unit.",
+    "W4: Q10: The signaling passage does not establish when a fire is safe at a generic forest site.",
+    "Q2: Missing prior high-water marks as a shelter-site hazard indicator."
+  ],
+  "error": null,
+  "raw_response": "[\r\n  [\r\n    [\r\n      false,\r\n      false,\r\n      \"Materials could be gathered first if the site is screened before construction.\"\r\n    ],\r\n    [\r\n      true,\r\n      false,\r\n      \"Starting construction before gathering essentials risks an unfinished shelter.\"\r\n    ],\r\n    [\r\n      true,\r\n      false,\r\n      \"For the tripod method the support comes before final ridgepole securing.\"\r\n    ],\r\n    [\r\n      true,\r\n      false,\r\n      \"The ridgepole must be secured before the ribbing loads it.\"\r\n    ],\r\n    [\r\n      true,\r\n      false,\r\n      \"The crosswise lattice requires the ribbing beneath it.\"\r\n    ],\r\n    [\r\n      true,\r\n      false,\r\n      \"The lattice must be in place to hold the exterior debris.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Interior bedding and exterior debris can be added independently once framed.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Staging entrance material and placing bedding are independent if access stays open.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"The entrance closure and top shingling are independent once the debris layer exists.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"The hut recommendation is explanatory.\"\r\n    ]\r\n  ],\r\n  [\r\n    [\r\n      [\r\n        \"Q1\",\r\n        \"Q2\",\r\n        \"Q3\"\r\n      ],\r\n      [],\r\n      [\r\n        \"Q2: High-water marks are omitted as a separate site clue.\"\r\n      ],\r\n      \"The falling-material and major terrain hazards otherwise match.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q5\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The materials and preconstruction timing match.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q12\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Both ridgepole support options match.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q13\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The fastening alternatives and approximate height are represented.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q14\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Width and slope serve the purposes given in the passage.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q15\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The lattice layout and role are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q16\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The materials and minimum depth match.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q17\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The interior depth matches.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q18\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The closure alternatives are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q19\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The material and wind protection match.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q11\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The recommendation and attribution are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q4\",\r\n        \"Q6\"\r\n      ],\r\n      [\r\n        \"Q4: The time and energy warning also links site choice to minimizing expenditure of effort.\"\r\n      ],\r\n      [],\r\n      \"The time burden and early setup are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q7\",\r\n        \"Q17\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The ground-heat figure retains its at-rest and upper-bound qualifiers.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q8\",\r\n        \"Q9\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The buddy practice and cold injury examples are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q10\"\r\n      ],\r\n      [\r\n        \"Q10: The radio instruction assumes a set that can contact others; the quote is military radio contact with the parent unit.\"\r\n      ],\r\n      [\r\n        \"Q10: The signaling passage does not establish when a fire is safe at a generic forest site.\"\r\n      ],\r\n      \"The day-night comparison is represented, but the operational scope is broader in the card.\"\r\n    ]\r\n  ],\r\n  [\r\n    \"Q2: Missing prior high-water marks as a shelter-site hazard indicator.\"\r\n  ]\r\n]\r\n"
+}

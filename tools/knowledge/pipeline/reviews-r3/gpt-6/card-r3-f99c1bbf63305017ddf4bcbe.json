@@ -1,0 +1,180 @@
+{
+  "settings": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "family": "gpt",
+    "session": "Lane B sub-agent b05",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "0a4514119d8828427909eefde068dbcf092db19923b6db4d2739dd7357e1d454",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "General symptoms and physical signs are independent observations."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "A thirst limitation does not depend on skin or refill observations."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Thirst and urine are independent indicators."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Urine appearance and worsening findings can be assessed independently."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Adult progression and pediatric signs are distinct contexts."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Pediatric recognition and water-availability advice have no procedural dependency."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q2",
+          "Q6"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The list combines supported symptoms across the quotes."
+      },
+      "A2": {
+        "quotes": [
+          "Q1",
+          "Q5",
+          "Q6",
+          "Q13"
+        ],
+        "missing_conditions": [
+          "Q13: The only attached numeric normal capillary-refill threshold appears in the pediatric passage, but the card states it without an age context."
+        ],
+        "missing_warnings": [],
+        "reason": "Slow return and delayed nail refill are supported signs."
+      },
+      "A3": {
+        "quotes": [
+          "Q1",
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Thirst is explicitly insufficient as an early indicator."
+      },
+      "A4": {
+        "quotes": [
+          "Q4",
+          "Q7"
+        ],
+        "missing_conditions": [
+          "Q4: The categorical dark-yellow or brown statement drops the cold-weather urine-in-snow context."
+        ],
+        "missing_warnings": [],
+        "reason": "Q7 supports darker low-volume urine as a possible sign."
+      },
+      "A5": {
+        "quotes": [
+          "Q8"
+        ],
+        "missing_conditions": [
+          "Q8: Lists findings from adult assessment without retaining the adult qualifier."
+        ],
+        "missing_warnings": [],
+        "reason": "The stated changes are supported in the adult passage."
+      },
+      "A6": {
+        "quotes": [
+          "Q13"
+        ],
+        "missing_conditions": [
+          "Q13: The ‘only older than 6 months’ cutoff is unsupported and excludes younger infants covered by the source's under-one-year qualifier.",
+          "Q13: The pediatric list omits delayed capillary refill and the infant diaper-count proxy for urine output."
+        ],
+        "missing_warnings": [],
+        "reason": "Most pediatric findings are supported, but the age and completeness differ."
+      },
+      "A7": {
+        "quotes": [
+          "Q15"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The water-availability condition and steady output are supported."
+      },
+      "W1": {
+        "quotes": [
+          "Q2"
+        ],
+        "missing_conditions": [
+          "Q2: The red-skin evacuation cue comes from cold-weather military guidance and is presented as a universal dehydration sign."
+        ],
+        "missing_warnings": [],
+        "reason": "The urgency is supported in the quoted context."
+      },
+      "W2": {
+        "quotes": [
+          "Q9"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Every stated serious complication is supported."
+      },
+      "W3": {
+        "quotes": [
+          "Q10",
+          "Q11",
+          "Q12"
+        ],
+        "missing_conditions": [
+          "Q12: Omits lack of response to treatment as a trigger to seek advice.",
+          "Q10,Q11: The IV route is cited descriptively in a shipboard medical section without explaining that context."
+        ],
+        "missing_warnings": [],
+        "reason": "The two routes and early consultation are supported."
+      },
+      "W4": {
+        "quotes": [
+          "Q14"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The comparative and infant risk statements are supported."
+      },
+      "W5": {
+        "quotes": [
+          "Q15"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Fatal low sodium from overhydration is supported."
+      }
+    },
+    "unmapped_warnings": []
+  },
+  "findings": [
+    "A2: Q13: The only attached numeric normal capillary-refill threshold appears in the pediatric passage, but the card states it without an age context.",
+    "A4: Q4: The categorical dark-yellow or brown statement drops the cold-weather urine-in-snow context.",
+    "A5: Q8: Lists findings from adult assessment without retaining the adult qualifier.",
+    "A6: Q13: The ‘only older than 6 months’ cutoff is unsupported and excludes younger infants covered by the source's under-one-year qualifier.",
+    "A6: Q13: The pediatric list omits delayed capillary refill and the infant diaper-count proxy for urine output.",
+    "W1: Q2: The red-skin evacuation cue comes from cold-weather military guidance and is presented as a universal dehydration sign.",
+    "W3: Q12: Omits lack of response to treatment as a trigger to seek advice.",
+    "W3: Q10,Q11: The IV route is cited descriptively in a shipboard medical section without explaining that context."
+  ],
+  "error": null,
+  "raw_response": "[\n  [\n    [\n      false,\n      false,\n      \"General symptoms and physical signs are independent observations.\"\n    ],\n    [\n      false,\n      false,\n      \"A thirst limitation does not depend on skin or refill observations.\"\n    ],\n    [\n      false,\n      false,\n      \"Thirst and urine are independent indicators.\"\n    ],\n    [\n      false,\n      false,\n      \"Urine appearance and worsening findings can be assessed independently.\"\n    ],\n    [\n      false,\n      false,\n      \"Adult progression and pediatric signs are distinct contexts.\"\n    ],\n    [\n      false,\n      false,\n      \"Pediatric recognition and water-availability advice have no procedural dependency.\"\n    ]\n  ],\n  [\n    [\n      [\n        \"Q1\",\n        \"Q2\",\n        \"Q6\"\n      ],\n      [],\n      [],\n      \"The list combines supported symptoms across the quotes.\"\n    ],\n    [\n      [\n        \"Q1\",\n        \"Q5\",\n        \"Q6\",\n        \"Q13\"\n      ],\n      [\n        \"Q13: The only attached numeric normal capillary-refill threshold appears in the pediatric passage, but the card states it without an age context.\"\n      ],\n      [],\n      \"Slow return and delayed nail refill are supported signs.\"\n    ],\n    [\n      [\n        \"Q1\",\n        \"Q3\"\n      ],\n      [],\n      [],\n      \"Thirst is explicitly insufficient as an early indicator.\"\n    ],\n    [\n      [\n        \"Q4\",\n        \"Q7\"\n      ],\n      [\n        \"Q4: The categorical dark-yellow or brown statement drops the cold-weather urine-in-snow context.\"\n      ],\n      [],\n      \"Q7 supports darker low-volume urine as a possible sign.\"\n    ],\n    [\n      [\n        \"Q8\"\n      ],\n      [\n        \"Q8: Lists findings from adult assessment without retaining the adult qualifier.\"\n      ],\n      [],\n      \"The stated changes are supported in the adult passage.\"\n    ],\n    [\n      [\n        \"Q13\"\n      ],\n      [\n        \"Q13: The \\u2018only older than 6 months\\u2019 cutoff is unsupported and excludes younger infants covered by the source's under-one-year qualifier.\",\n        \"Q13: The pediatric list omits delayed capillary refill and the infant diaper-count proxy for urine output.\"\n      ],\n      [],\n      \"Most pediatric findings are supported, but the age and completeness differ.\"\n    ],\n    [\n      [\n        \"Q15\"\n      ],\n      [],\n      [],\n      \"The water-availability condition and steady output are supported.\"\n    ],\n    [\n      [\n        \"Q2\"\n      ],\n      [\n        \"Q2: The red-skin evacuation cue comes from cold-weather military guidance and is presented as a universal dehydration sign.\"\n      ],\n      [],\n      \"The urgency is supported in the quoted context.\"\n    ],\n    [\n      [\n        \"Q9\"\n      ],\n      [],\n      [],\n      \"Every stated serious complication is supported.\"\n    ],\n    [\n      [\n        \"Q10\",\n        \"Q11\",\n        \"Q12\"\n      ],\n      [\n        \"Q12: Omits lack of response to treatment as a trigger to seek advice.\",\n        \"Q10,Q11: The IV route is cited descriptively in a shipboard medical section without explaining that context.\"\n      ],\n      [],\n      \"The two routes and early consultation are supported.\"\n    ],\n    [\n      [\n        \"Q14\"\n      ],\n      [],\n      [],\n      \"The comparative and infant risk statements are supported.\"\n    ],\n    [\n      [\n        \"Q15\"\n      ],\n      [],\n      [],\n      \"Fatal low sodium from overhydration is supported.\"\n    ]\n  ],\n  []\n]\n"
+}

@@ -1,0 +1,173 @@
+{
+  "settings": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "family": "gpt",
+    "session": "Lane B sub-agent b02",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "599a1b5bd4962a7eb469106bf46f07fe2909844c7d46e39be7b433cdb6a4f801",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Both are recognition lists; none must be completed before urgent help."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Physical drainage and open-wound warnings apply whether other signs have been checked."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The two lines give independent emergency triggers."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Delayed onset does not change the urgency of signs already present."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Ongoing checks do not require waiting for the delayed-onset explanation."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q2"
+        ],
+        "missing_conditions": [
+          "Q2 also recognizes a positive structural brain injury detection result if such a device is available."
+        ],
+        "missing_warnings": [],
+        "reason": "Immediate evaluation and all listed findings match."
+      },
+      "A2": {
+        "quotes": [
+          "Q3"
+        ],
+        "missing_conditions": [
+          "Q3 includes bleeding or other discharge from the scalp as well as nose and ears; A3 covers only the nose and ears."
+        ],
+        "missing_warnings": [],
+        "reason": "The listed signs and orientation examples match."
+      },
+      "A3": {
+        "quotes": [
+          "Q4",
+          "Q5"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [
+          "Q4 includes clear fluid or blood from the wound itself as an emergency finding, in addition to the nose and ears."
+        ],
+        "reason": "The two stated emergency conditions are supported."
+      },
+      "A4": {
+        "quotes": [
+          "Q6",
+          "Q7"
+        ],
+        "missing_conditions": [
+          "Q6 includes a gaze preference as an example of an associated focal sign."
+        ],
+        "missing_warnings": [],
+        "reason": "The possible severe outcome and prompt evacuation are supported."
+      },
+      "A5": {
+        "quotes": [
+          "Q8",
+          "Q9"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Delayed onset and commonly preserved consciousness in concussion match."
+      },
+      "A6": {
+        "quotes": [
+          "Q10"
+        ],
+        "missing_conditions": [
+          "Q10 includes response to verbal commands along with consciousness and orientation. The frequent waking wording comes from shipboard guidance for ongoing monitoring; the card omits that context."
+        ],
+        "missing_warnings": [
+          "Q10 identifies depressed respirations as a possible sign with increasing drowsiness after head injury."
+        ],
+        "reason": "Continual checks and the wording on waking are directly supported in Q10."
+      },
+      "W1": {
+        "quotes": [
+          "Q11"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Stabilization and the immediate-danger exception match."
+      },
+      "W2": {
+        "quotes": [
+          "Q12"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The oral intake prohibition matches."
+      },
+      "W3": {
+        "quotes": [
+          "Q10"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The central nervous system depressant caution is supported."
+      },
+      "W4": {
+        "quotes": [
+          "Q12",
+          "Q14"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The prohibition on removing protruding material is supported."
+      },
+      "W5": {
+        "quotes": [
+          "Q13",
+          "Q14"
+        ],
+        "missing_conditions": [
+          "Q14 specifies protruding brain tissue for the moist dressing approach, prefers sterile normal saline if available, and includes a first aid dressing over the loose moist layer."
+        ],
+        "missing_warnings": [
+          "Q11's stabilization precaution applies before moving a blunt-trauma patient to elevate the head. Q13 explicitly prohibits a pressure dressing."
+        ],
+        "reason": "The wound protections and urgency are supported in the narrower context."
+      }
+    },
+    "unmapped_warnings": [
+      "Q4: Missing severe-injury flag for clear fluid or blood draining directly from the head wound.",
+      "Q10: Missing depressed respirations as a possible sign of swelling or bleeding after head injury.",
+      "Q11 and Q14: The open-skull positioning advice lacks an explicit safeguard for suspected concomitant spinal injury during repositioning."
+    ]
+  },
+  "findings": [
+    "A1: Q2 also recognizes a positive structural brain injury detection result if such a device is available.",
+    "A2: Q3 includes bleeding or other discharge from the scalp as well as nose and ears; A3 covers only the nose and ears.",
+    "A3: Q4 includes clear fluid or blood from the wound itself as an emergency finding, in addition to the nose and ears.",
+    "A4: Q6 includes a gaze preference as an example of an associated focal sign.",
+    "A6: Q10 includes response to verbal commands along with consciousness and orientation. The frequent waking wording comes from shipboard guidance for ongoing monitoring; the card omits that context.",
+    "A6: Q10 identifies depressed respirations as a possible sign with increasing drowsiness after head injury.",
+    "W5: Q14 specifies protruding brain tissue for the moist dressing approach, prefers sterile normal saline if available, and includes a first aid dressing over the loose moist layer.",
+    "W5: Q11's stabilization precaution applies before moving a blunt-trauma patient to elevate the head. Q13 explicitly prohibits a pressure dressing.",
+    "Q4: Missing severe-injury flag for clear fluid or blood draining directly from the head wound.",
+    "Q10: Missing depressed respirations as a possible sign of swelling or bleeding after head injury.",
+    "Q11 and Q14: The open-skull positioning advice lacks an explicit safeguard for suspected concomitant spinal injury during repositioning."
+  ],
+  "error": null,
+  "raw_response": "[[[false,false,\"Both are recognition lists; none must be completed before urgent help.\"],[false,false,\"Physical drainage and open-wound warnings apply whether other signs have been checked.\"],[false,false,\"The two lines give independent emergency triggers.\"],[false,false,\"Delayed onset does not change the urgency of signs already present.\"],[false,false,\"Ongoing checks do not require waiting for the delayed-onset explanation.\"]],[[[\"Q1\",\"Q2\"],[\"Q2 also recognizes a positive structural brain injury detection result if such a device is available.\"],[],\"Immediate evaluation and all listed findings match.\"],[[\"Q3\"],[\"Q3 includes bleeding or other discharge from the scalp as well as nose and ears; A3 covers only the nose and ears.\"],[],\"The listed signs and orientation examples match.\"],[[\"Q4\",\"Q5\"],[],[\"Q4 includes clear fluid or blood from the wound itself as an emergency finding, in addition to the nose and ears.\"],\"The two stated emergency conditions are supported.\"],[[\"Q6\",\"Q7\"],[\"Q6 includes a gaze preference as an example of an associated focal sign.\"],[],\"The possible severe outcome and prompt evacuation are supported.\"],[[\"Q8\",\"Q9\"],[],[],\"Delayed onset and commonly preserved consciousness in concussion match.\"],[[\"Q10\"],[\"Q10 includes response to verbal commands along with consciousness and orientation. The frequent waking wording comes from shipboard guidance for ongoing monitoring; the card omits that context.\"],[\"Q10 identifies depressed respirations as a possible sign with increasing drowsiness after head injury.\"],\"Continual checks and the wording on waking are directly supported in Q10.\"],[[\"Q11\"],[],[],\"Stabilization and the immediate-danger exception match.\"],[[\"Q12\"],[],[],\"The oral intake prohibition matches.\"],[[\"Q10\"],[],[],\"The central nervous system depressant caution is supported.\"],[[\"Q12\",\"Q14\"],[],[],\"The prohibition on removing protruding material is supported.\"],[[\"Q13\",\"Q14\"],[\"Q14 specifies protruding brain tissue for the moist dressing approach, prefers sterile normal saline if available, and includes a first aid dressing over the loose moist layer.\"],[\"Q11's stabilization precaution applies before moving a blunt-trauma patient to elevate the head. Q13 explicitly prohibits a pressure dressing.\"],\"The wound protections and urgency are supported in the narrower context.\"]],[\"Q4: Missing severe-injury flag for clear fluid or blood draining directly from the head wound.\",\"Q10: Missing depressed respirations as a possible sign of swelling or bleeding after head injury.\",\"Q11 and Q14: The open-skull positioning advice lacks an explicit safeguard for suspected concomitant spinal injury during repositioning.\"]]"
+}

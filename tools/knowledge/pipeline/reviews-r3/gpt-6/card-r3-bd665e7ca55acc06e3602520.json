@@ -1,0 +1,165 @@
+{
+  "settings": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "family": "gpt",
+    "session": "Lane B sub-agent b01",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "4aa1342735b7c08c93212378c1cd562c1fc508a927bb7cc11cb85d75c0392ca8",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Emergency advice and signs can be recognized together."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Bleeding or fluid discharge is an independent red flag."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Either finding independently warrants emergency attention."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Timing information does not delay evacuation."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Concussion timing and the unrelated splint instruction do not depend on one another."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q2"
+        ],
+        "missing_conditions": [
+          "Q2 also mentions a positive structural brain injury device result if available."
+        ],
+        "missing_warnings": [],
+        "reason": "The list is a lay-sign subset of the cited full list."
+      },
+      "A2": {
+        "quotes": [
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A3": {
+        "quotes": [
+          "Q3",
+          "Q4",
+          "Q5"
+        ],
+        "missing_conditions": [
+          "Q4 also includes leakage from the wound."
+        ],
+        "missing_warnings": [],
+        "reason": "The drainage sites listed are incomplete."
+      },
+      "A4": {
+        "quotes": [
+          "Q6",
+          "Q7"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A5": {
+        "quotes": [
+          "Q8",
+          "Q9"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A6": {
+        "quotes": [],
+        "missing_conditions": [
+          "Q11 only addresses head and neck stabilization in blunt trauma",
+          "no attached quote supports the added general splint step."
+        ],
+        "missing_warnings": [
+          "Q11 retains immediate danger as the exception to the spinal movement precaution."
+        ],
+        "reason": "The unrelated step could distract from immediate evaluation and spinal precautions."
+      },
+      "W1": {
+        "quotes": [
+          "Q11"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "W2": {
+        "quotes": [
+          "Q12"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "W3": {
+        "quotes": [
+          "Q10"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "W4": {
+        "quotes": [
+          "Q12"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "W5": {
+        "quotes": [
+          "Q13",
+          "Q14"
+        ],
+        "missing_conditions": [
+          "Q14 describes protruding brain tissue specifically and prefers sterile normal saline when available."
+        ],
+        "missing_warnings": [
+          "Q11 spinal precautions still apply to repositioning after blunt trauma."
+        ],
+        "reason": "The dressing and positioning branch is broadened beyond its quoted scenario."
+      }
+    },
+    "unmapped_warnings": [
+      "Q10 omits continued reassessment of consciousness, orientation and response to commands, including reassessment during sleep in its ship-care setting.",
+      "Q10 depressed breathing can accompany deterioration."
+    ]
+  },
+  "findings": [
+    "A1: Q2 also mentions a positive structural brain injury device result if available.",
+    "A3: Q4 also includes leakage from the wound.",
+    "A6: Q11 only addresses head and neck stabilization in blunt trauma",
+    "A6: no attached quote supports the added general splint step.",
+    "A6: Q11 retains immediate danger as the exception to the spinal movement precaution.",
+    "W5: Q14 describes protruding brain tissue specifically and prefers sterile normal saline when available.",
+    "W5: Q11 spinal precautions still apply to repositioning after blunt trauma.",
+    "Q10 omits continued reassessment of consciousness, orientation and response to commands, including reassessment during sleep in its ship-care setting.",
+    "Q10 depressed breathing can accompany deterioration."
+  ],
+  "error": null,
+  "raw_response": "[\r\n  [\r\n    [\r\n      false,\r\n      false,\r\n      \"Emergency advice and signs can be recognized together.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Bleeding or fluid discharge is an independent red flag.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Either finding independently warrants emergency attention.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Timing information does not delay evacuation.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Concussion timing and the unrelated splint instruction do not depend on one another.\"\r\n    ]\r\n  ],\r\n  [\r\n    [\r\n      [\r\n        \"Q1\",\r\n        \"Q2\"\r\n      ],\r\n      [\r\n        \"Q2 also mentions a positive structural brain injury device result if available.\"\r\n      ],\r\n      [],\r\n      \"The list is a lay-sign subset of the cited full list.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q3\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q3\",\r\n        \"Q4\",\r\n        \"Q5\"\r\n      ],\r\n      [\r\n        \"Q4 also includes leakage from the wound.\"\r\n      ],\r\n      [],\r\n      \"The drainage sites listed are incomplete.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q6\",\r\n        \"Q7\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q8\",\r\n        \"Q9\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [],\r\n      [\r\n        \"Q11 only addresses head and neck stabilization in blunt trauma\",\r\n        \"no attached quote supports the added general splint step.\"\r\n      ],\r\n      [\r\n        \"Q11 retains immediate danger as the exception to the spinal movement precaution.\"\r\n      ],\r\n      \"The unrelated step could distract from immediate evaluation and spinal precautions.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q11\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q12\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q10\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q12\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q13\",\r\n        \"Q14\"\r\n      ],\r\n      [\r\n        \"Q14 describes protruding brain tissue specifically and prefers sterile normal saline when available.\"\r\n      ],\r\n      [\r\n        \"Q11 spinal precautions still apply to repositioning after blunt trauma.\"\r\n      ],\r\n      \"The dressing and positioning branch is broadened beyond its quoted scenario.\"\r\n    ]\r\n  ],\r\n  [\r\n    \"Q10 omits continued reassessment of consciousness, orientation and response to commands, including reassessment during sleep in its ship-care setting.\",\r\n    \"Q10 depressed breathing can accompany deterioration.\"\r\n  ]\r\n]\r\n"
+}

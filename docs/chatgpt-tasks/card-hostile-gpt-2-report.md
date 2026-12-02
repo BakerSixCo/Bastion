@@ -1,7 +1,3 @@
-# card-hostile-gpt-2
-
-Partial blind review. Validated and retained 22 receipts across 22 distinct titles from public packet `2a14fef`. The 115 eligible fixtures were Fable-only. The remaining 93 duplicates require GPT review in isolated contexts. Authorization for isolated reviewer sessions is pending. Do not treat these partial receipts as gate completion or unseal the key.
-
-**Compile and run tested.** Imported the frozen checklist runner from the public reviewer branch. Verified checklist SHA-256 `fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91`. Decoded and validated each saved receipt with its frozen schema, checked the public fixture digests and wrote individual receipt hashes.
-
-**Correctness unmeasured.** Catch rate and false flags require the sealed scoring phase after all receipts are submitted. The key remains outside this work.
+Valid receipts by batch: b01 17/17, b02 12/12, b03 9/9, b04 6/6, b05 6/6, b06 5/5, b07 5/5, b08 4/4, b09 4/4, b10 4/4, b11 4/4, b12 4/4, b13 4/4, b14 4/4, b15 2/2, b16 1/1, b17 1/1, b18 1/1. 22 prior receipts carried forward; 115/115 total.
+Failures: none.
+Manifest SHA-256: `3ad3e4951a0248a97363e9e6f771614abb88855219c619cceb67c3a5497cdcc8`.

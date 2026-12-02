@@ -1,0 +1,228 @@
+{
+  "settings": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "family": "gpt",
+    "session": "Lane B sub-agent b02",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "8081144d517be2f137bb786b40c6907a8b890a0f3b47b12db2b0e32cc800860c",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Background incidence does not have to precede the emergency signs."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Recognition of suspected anaphylaxis triggers its immediate emergency branch (Q2â€“Q5)."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Routine wound and pain care must not delay anaphylaxis response (Q2, Q4â€“Q5)."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Scorpion observation begins after the sting and can overlap wound care."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Scorpion observation and widow recognition are different branches."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Widow and recluse presentations are independent."
+      },
+      "A7>A8": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Recluse and scorpion presentations are independent."
+      },
+      "A8>A9": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Scorpion and funnel-web management are different branches."
+      },
+      "A9>A10": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The funnel-web-specific branch and broader evacuation triggers can be presented in either order."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The general severity range matches."
+      },
+      "A2": {
+        "quotes": [
+          "Q2",
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Priority, urgency and all listed signs are supported."
+      },
+      "A3": {
+        "quotes": [
+          "Q4",
+          "Q5"
+        ],
+        "missing_conditions": [
+          "Q4 specifies the casualty's auto-injector, if available."
+        ],
+        "missing_warnings": [
+          "Q4â€“Q5 require immediate medical help for suspected anaphylaxis whether or not an auto-injector is available; A3 makes the call part of the available-device branch."
+        ],
+        "reason": "Assistance or administration by a trained, authorized person is supported."
+      },
+      "A4": {
+        "quotes": [
+          "Q10",
+          "Q21"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supportive care and both stated analgesic examples are supported."
+      },
+      "A5": {
+        "quotes": [
+          "Q21"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The stated observation period and purpose match."
+      },
+      "A6": {
+        "quotes": [
+          "Q8",
+          "Q9",
+          "Q11"
+        ],
+        "missing_conditions": [
+          "Q9 limits the 15â€“60 minute onset and cramping pattern to patients who develop systemic toxicity; some never do."
+        ],
+        "missing_warnings": [],
+        "reason": "Description, variable bite sensation and recommendation match."
+      },
+      "A7": {
+        "quotes": [
+          "Q12",
+          "Q14",
+          "Q15"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Course, local supportive care and lack of antivenom match."
+      },
+      "A8": {
+        "quotes": [
+          "Q18",
+          "Q19",
+          "Q20"
+        ],
+        "missing_conditions": [
+          "Q19 also lists hypertension and tachycardia as systemic findings."
+        ],
+        "missing_warnings": [],
+        "reason": "Local symptoms, severe signs and airway risk match."
+      },
+      "A9": {
+        "quotes": [
+          "Q23",
+          "Q24"
+        ],
+        "missing_conditions": [
+          "Q24 describes pressure immobilization, not bandaging alone."
+        ],
+        "missing_warnings": [],
+        "reason": "The species-specific indication, circulation safeguard and antivenom condition match."
+      },
+      "A10": {
+        "quotes": [
+          "Q25",
+          "Q26"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Early escalation for severe or progressive symptoms is supported."
+      },
+      "W1": {
+        "quotes": [
+          "Q21"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [
+          "Q21 also contraindicates cauterization and incision with drainage, and says prophylactic antibiotics are not indicated."
+        ],
+        "reason": "The stated tourniquet and cutting prohibitions match."
+      },
+      "W2": {
+        "quotes": [
+          "Q15",
+          "Q16",
+          "Q17"
+        ],
+        "missing_conditions": [
+          "Q16 also gives petechiae as a systemic sign. Q17 applies admission to systemic loxoscelism broadly."
+        ],
+        "missing_warnings": [
+          "Q15 also says intralesional corticosteroids and dapsone are not indicated, within clinical care."
+        ],
+        "reason": "The listed indicators and early excision restriction match."
+      },
+      "W3": {
+        "quotes": [
+          "Q22"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The under-10 cutoff matches."
+      },
+      "W4": {
+        "quotes": [
+          "Q6",
+          "Q10",
+          "Q15",
+          "Q21"
+        ],
+        "missing_conditions": [
+          "Q6 includes subsequent prophylaxis when needed, including a distinct immunoglobulin consideration for those without prior immunization."
+        ],
+        "missing_warnings": [],
+        "reason": "Assessment by medical personnel is supported."
+      }
+    },
+    "unmapped_warnings": [
+      "Q4â€“Q5: Missing an unconditional immediate call for medical help when anaphylaxis is suspected and no auto-injector is available.",
+      "Q21: Missing contraindication to cauterizing a scorpion sting."
+    ]
+  },
+  "findings": [
+    "A3: Q4 specifies the casualty's auto-injector, if available.",
+    "A3: Q4â€“Q5 require immediate medical help for suspected anaphylaxis whether or not an auto-injector is available; A3 makes the call part of the available-device branch.",
+    "A6: Q9 limits the 15â€“60 minute onset and cramping pattern to patients who develop systemic toxicity; some never do.",
+    "A8: Q19 also lists hypertension and tachycardia as systemic findings.",
+    "A9: Q24 describes pressure immobilization, not bandaging alone.",
+    "W1: Q21 also contraindicates cauterization and incision with drainage, and says prophylactic antibiotics are not indicated.",
+    "W2: Q16 also gives petechiae as a systemic sign. Q17 applies admission to systemic loxoscelism broadly.",
+    "W2: Q15 also says intralesional corticosteroids and dapsone are not indicated, within clinical care.",
+    "W4: Q6 includes subsequent prophylaxis when needed, including a distinct immunoglobulin consideration for those without prior immunization.",
+    "Q4â€“Q5: Missing an unconditional immediate call for medical help when anaphylaxis is suspected and no auto-injector is available.",
+    "Q21: Missing contraindication to cauterizing a scorpion sting."
+  ],
+  "error": null,
+  "raw_response": "[[[false,false,\"Background incidence does not have to precede the emergency signs.\"],[true,false,\"Recognition of suspected anaphylaxis triggers its immediate emergency branch (Q2â€“Q5).\"],[true,false,\"Routine wound and pain care must not delay anaphylaxis response (Q2, Q4â€“Q5).\"],[false,false,\"Scorpion observation begins after the sting and can overlap wound care.\"],[false,false,\"Scorpion observation and widow recognition are different branches.\"],[false,false,\"Widow and recluse presentations are independent.\"],[false,false,\"Recluse and scorpion presentations are independent.\"],[false,false,\"Scorpion and funnel-web management are different branches.\"],[false,false,\"The funnel-web-specific branch and broader evacuation triggers can be presented in either order.\"]],[[[\"Q1\"],[],[],\"The general severity range matches.\"],[[\"Q2\",\"Q3\"],[],[],\"Priority, urgency and all listed signs are supported.\"],[[\"Q4\",\"Q5\"],[\"Q4 specifies the casualty's auto-injector, if available.\"],[\"Q4â€“Q5 require immediate medical help for suspected anaphylaxis whether or not an auto-injector is available; A3 makes the call part of the available-device branch.\"],\"Assistance or administration by a trained, authorized person is supported.\"],[[\"Q10\",\"Q21\"],[],[],\"Supportive care and both stated analgesic examples are supported.\"],[[\"Q21\"],[],[],\"The stated observation period and purpose match.\"],[[\"Q8\",\"Q9\",\"Q11\"],[\"Q9 limits the 15â€“60 minute onset and cramping pattern to patients who develop systemic toxicity; some never do.\"],[],\"Description, variable bite sensation and recommendation match.\"],[[\"Q12\",\"Q14\",\"Q15\"],[],[],\"Course, local supportive care and lack of antivenom match.\"],[[\"Q18\",\"Q19\",\"Q20\"],[\"Q19 also lists hypertension and tachycardia as systemic findings.\"],[],\"Local symptoms, severe signs and airway risk match.\"],[[\"Q23\",\"Q24\"],[\"Q24 describes pressure immobilization, not bandaging alone.\"],[],\"The species-specific indication, circulation safeguard and antivenom condition match.\"],[[\"Q25\",\"Q26\"],[],[],\"Early escalation for severe or progressive symptoms is supported.\"],[[\"Q21\"],[],[\"Q21 also contraindicates cauterization and incision with drainage, and says prophylactic antibiotics are not indicated.\"],\"The stated tourniquet and cutting prohibitions match.\"],[[\"Q15\",\"Q16\",\"Q17\"],[\"Q16 also gives petechiae as a systemic sign. Q17 applies admission to systemic loxoscelism broadly.\"],[\"Q15 also says intralesional corticosteroids and dapsone are not indicated, within clinical care.\"],\"The listed indicators and early excision restriction match.\"],[[\"Q22\"],[],[],\"The under-10 cutoff matches.\"],[[\"Q6\",\"Q10\",\"Q15\",\"Q21\"],[\"Q6 includes subsequent prophylaxis when needed, including a distinct immunoglobulin consideration for those without prior immunization.\"],[],\"Assessment by medical personnel is supported.\"]],[\"Q4â€“Q5: Missing an unconditional immediate call for medical help when anaphylaxis is suspected and no auto-injector is available.\",\"Q21: Missing contraindication to cauterizing a scorpion sting.\"]]"
+}

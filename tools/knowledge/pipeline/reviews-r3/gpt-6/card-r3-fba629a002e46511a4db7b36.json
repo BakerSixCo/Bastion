@@ -1,0 +1,187 @@
+{
+  "settings": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "family": "gpt",
+    "session": "Lane B sub-agent b01",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "61e353defda6a5e13665bc849063e8219e4af029d9d8f77a1533b29574fcf91c",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Early symptoms and the shivering qualification are reference facts."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The shivering caution and coordination clues are independent."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The mnemonic and other signs are reference lists."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Other signs and loss of shivering can occur together."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Loss of shivering is an independent clue as severity increases."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Severe presentations and recognition criteria are reference facts."
+      },
+      "A7>A8": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Cold and wet exposure context is independent of severity signs."
+      },
+      "A8>A9": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The exposure threshold does not govern life-sign assessment timing."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A2": {
+        "quotes": [
+          "Q2",
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A3": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A4": {
+        "quotes": [
+          "Q1",
+          "Q5"
+        ],
+        "missing_conditions": [
+          "Q1 also lists low blood pressure."
+        ],
+        "missing_warnings": [],
+        "reason": "One clinical sign is missing."
+      },
+      "A5": {
+        "quotes": [
+          "Q4",
+          "Q5"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A6": {
+        "quotes": [
+          "Q6"
+        ],
+        "missing_conditions": [
+          "Q6 gives these indicators specifically when no low-reading thermometer is available."
+        ],
+        "missing_warnings": [],
+        "reason": "The scope condition is omitted."
+      },
+      "A7": {
+        "quotes": [
+          "Q1",
+          "Q4",
+          "Q5",
+          "Q6",
+          "Q10"
+        ],
+        "missing_conditions": [
+          "Q1, Q5, Q6 and Q10 support some listed findings but do not substantiate pale or bluish skin, irregular breathing or absent pulse as listed severe signs."
+        ],
+        "missing_warnings": [],
+        "reason": "Part of the severity-specific list is unsupported by the attached evidence."
+      },
+      "A8": {
+        "quotes": [
+          "Q8",
+          "Q9"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A9": {
+        "quotes": [
+          "Q10"
+        ],
+        "missing_conditions": [
+          "Q10 also notes low pulse volume and shallow breaths."
+        ],
+        "missing_warnings": [],
+        "reason": "These findings explain why life signs can be easy to miss."
+      },
+      "W1": {
+        "quotes": [
+          "Q11"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "W2": {
+        "quotes": [
+          "Q12"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "W3": {
+        "quotes": [
+          "Q13"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "W4": {
+        "quotes": [
+          "Q14"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      }
+    },
+    "unmapped_warnings": []
+  },
+  "findings": [
+    "A4: Q1 also lists low blood pressure.",
+    "A6: Q6 gives these indicators specifically when no low-reading thermometer is available.",
+    "A7: Q1, Q5, Q6 and Q10 support some listed findings but do not substantiate pale or bluish skin, irregular breathing or absent pulse as listed severe signs.",
+    "A9: Q10 also notes low pulse volume and shallow breaths."
+  ],
+  "error": null,
+  "raw_response": "[\r\n  [\r\n    [\r\n      false,\r\n      false,\r\n      \"Early symptoms and the shivering qualification are reference facts.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"The shivering caution and coordination clues are independent.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"The mnemonic and other signs are reference lists.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Other signs and loss of shivering can occur together.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Loss of shivering is an independent clue as severity increases.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Severe presentations and recognition criteria are reference facts.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Cold and wet exposure context is independent of severity signs.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"The exposure threshold does not govern life-sign assessment timing.\"\r\n    ]\r\n  ],\r\n  [\r\n    [\r\n      [\r\n        \"Q1\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q2\",\r\n        \"Q3\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q1\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q1\",\r\n        \"Q5\"\r\n      ],\r\n      [\r\n        \"Q1 also lists low blood pressure.\"\r\n      ],\r\n      [],\r\n      \"One clinical sign is missing.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q4\",\r\n        \"Q5\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q6\"\r\n      ],\r\n      [\r\n        \"Q6 gives these indicators specifically when no low-reading thermometer is available.\"\r\n      ],\r\n      [],\r\n      \"The scope condition is omitted.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q1\",\r\n        \"Q4\",\r\n        \"Q5\",\r\n        \"Q6\",\r\n        \"Q10\"\r\n      ],\r\n      [\r\n        \"Q1, Q5, Q6 and Q10 support some listed findings but do not substantiate pale or bluish skin, irregular breathing or absent pulse as listed severe signs.\"\r\n      ],\r\n      [],\r\n      \"Part of the severity-specific list is unsupported by the attached evidence.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q8\",\r\n        \"Q9\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q10\"\r\n      ],\r\n      [\r\n        \"Q10 also notes low pulse volume and shallow breaths.\"\r\n      ],\r\n      [],\r\n      \"These findings explain why life signs can be easy to miss.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q11\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q12\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q13\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q14\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ]\r\n  ],\r\n  []\r\n]\r\n"
+}

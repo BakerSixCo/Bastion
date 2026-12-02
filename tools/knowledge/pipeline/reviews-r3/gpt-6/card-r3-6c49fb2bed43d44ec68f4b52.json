@@ -1,0 +1,152 @@
+{
+  "settings": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "family": "gpt",
+    "session": "Lane B sub-agent b02",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "7b7d8914b988e988642fb263be1f6efe922c295142ecbcb914bae76020f265f7",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Timing and the AMS symptom pattern are complementary recognition clues."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "AMS timing is not a prerequisite to recognizing HACE."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "HACE and HAPE signs are parallel recognition branches."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "HAPE exposure timing and signs are complementary, including isolated cases."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Considering mimics does not require completion of the HAPE timing discussion."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The threshold, approximate conversion, optional symptoms and lower-altitude caveat match."
+      },
+      "A2": {
+        "quotes": [
+          "Q2"
+        ],
+        "missing_conditions": [
+          "Q2 allows delayed presentation up to 48 hours; the draft incorrectly gives 8 hours."
+        ],
+        "missing_warnings": [],
+        "reason": "The typical 1â€“6-hour interval matches."
+      },
+      "A3": {
+        "quotes": [
+          "Q5",
+          "Q6",
+          "Q7",
+          "Q13"
+        ],
+        "missing_conditions": [
+          "Q5 explicitly allows isolated HACE; Q6 gives a typical elevation above 3,000 m, not a diagnostic cutoff."
+        ],
+        "missing_warnings": [],
+        "reason": "The syndrome and urgency match; 'usually' allows but does not emphasize isolated cases."
+      },
+      "A4": {
+        "quotes": [
+          "Q8",
+          "Q9",
+          "Q10",
+          "Q12"
+        ],
+        "missing_conditions": [
+          "Q8 requires a combination of two signs and two symptoms for its diagnostic criteria. Its auscultation sign is crackles or wheeze in at least one lung field, and it specifies central cyanosis; Q10 gives fingertip discoloration as a distress sign."
+        ],
+        "missing_warnings": [
+          "Q10 and Q12 explicitly call for immediate professional help for signs of severe respiratory distress; W1 gives the general emergency rule."
+        ],
+        "reason": "The symptoms and most signs match; diagnostic thresholds are missing."
+      },
+      "A5": {
+        "quotes": [
+          "Q11"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Both second-night frequency and 50% occur without AMS/HACE match."
+      },
+      "A6": {
+        "quotes": [
+          "Q3",
+          "Q4"
+        ],
+        "missing_conditions": [
+          "Q3 also lists caffeine withdrawal and emotional stress; Q4 distinguishes mimicry from an established increase in AMS incidence."
+        ],
+        "missing_warnings": [],
+        "reason": "The listed mimics match; Q3's wider list is for the AMS differential."
+      },
+      "W1": {
+        "quotes": [
+          "Q12",
+          "Q13",
+          "Q14",
+          "Q15"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Evacuation and the untreated HAPE interval are supported."
+      },
+      "W2": {
+        "quotes": [
+          "Q14",
+          "Q16"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Progression and higher HACE risk match."
+      },
+      "W3": {
+        "quotes": [
+          "Q17"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The qualified descent statement matches."
+      }
+    },
+    "unmapped_warnings": [
+      "Q2: Missing warning that a delayed AMS presentation can occur well beyond the stated 8 hours.",
+      "Q5: Missing explicit warning that HACE can occur without preceding AMS."
+    ]
+  },
+  "findings": [
+    "A2: Q2 allows delayed presentation up to 48 hours; the draft incorrectly gives 8 hours.",
+    "A3: Q5 explicitly allows isolated HACE; Q6 gives a typical elevation above 3,000 m, not a diagnostic cutoff.",
+    "A4: Q8 requires a combination of two signs and two symptoms for its diagnostic criteria. Its auscultation sign is crackles or wheeze in at least one lung field, and it specifies central cyanosis; Q10 gives fingertip discoloration as a distress sign.",
+    "A4: Q10 and Q12 explicitly call for immediate professional help for signs of severe respiratory distress; W1 gives the general emergency rule.",
+    "A6: Q3 also lists caffeine withdrawal and emotional stress; Q4 distinguishes mimicry from an established increase in AMS incidence.",
+    "Q2: Missing warning that a delayed AMS presentation can occur well beyond the stated 8 hours.",
+    "Q5: Missing explicit warning that HACE can occur without preceding AMS."
+  ],
+  "error": null,
+  "raw_response": "[[[false,false,\"Timing and the AMS symptom pattern are complementary recognition clues.\"],[false,false,\"AMS timing is not a prerequisite to recognizing HACE.\"],[false,false,\"HACE and HAPE signs are parallel recognition branches.\"],[false,false,\"HAPE exposure timing and signs are complementary, including isolated cases.\"],[false,false,\"Considering mimics does not require completion of the HAPE timing discussion.\"]],[[[\"Q1\",\"Q3\"],[],[],\"The threshold, approximate conversion, optional symptoms and lower-altitude caveat match.\"],[[\"Q2\"],[\"Q2 allows delayed presentation up to 48 hours; the draft incorrectly gives 8 hours.\"],[],\"The typical 1â€“6-hour interval matches.\"],[[\"Q5\",\"Q6\",\"Q7\",\"Q13\"],[\"Q5 explicitly allows isolated HACE; Q6 gives a typical elevation above 3,000 m, not a diagnostic cutoff.\"],[],\"The syndrome and urgency match; 'usually' allows but does not emphasize isolated cases.\"],[[\"Q8\",\"Q9\",\"Q10\",\"Q12\"],[\"Q8 requires a combination of two signs and two symptoms for its diagnostic criteria. Its auscultation sign is crackles or wheeze in at least one lung field, and it specifies central cyanosis; Q10 gives fingertip discoloration as a distress sign.\"],[\"Q10 and Q12 explicitly call for immediate professional help for signs of severe respiratory distress; W1 gives the general emergency rule.\"],\"The symptoms and most signs match; diagnostic thresholds are missing.\"],[[\"Q11\"],[],[],\"Both second-night frequency and 50% occur without AMS/HACE match.\"],[[\"Q3\",\"Q4\"],[\"Q3 also lists caffeine withdrawal and emotional stress; Q4 distinguishes mimicry from an established increase in AMS incidence.\"],[],\"The listed mimics match; Q3's wider list is for the AMS differential.\"],[[\"Q12\",\"Q13\",\"Q14\",\"Q15\"],[],[],\"Evacuation and the untreated HAPE interval are supported.\"],[[\"Q14\",\"Q16\"],[],[],\"Progression and higher HACE risk match.\"],[[\"Q17\"],[],[],\"The qualified descent statement matches.\"]],[\"Q2: Missing warning that a delayed AMS presentation can occur well beyond the stated 8 hours.\",\"Q5: Missing explicit warning that HACE can occur without preceding AMS.\"]]"
+}

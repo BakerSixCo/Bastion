@@ -1,0 +1,291 @@
+{
+  "settings": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "family": "gpt",
+    "session": "Lane B sub-agent b03",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "8351f2d5461359288898a6946a36ec704328ad242213202fd6e3e0f89cc3d435",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Baseline storage and the military heat example are inventory context."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Heat-related water needs and food stocks are independent."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Food and cash are independent checklist entries."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Cash and radios are independent checklist entries."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Radios and flashlight are independent checklist entries."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Lighting and first aid supplies are independent."
+      },
+      "A7>A8": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "First aid supplies and signaling equipment are independent."
+      },
+      "A8>A9": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Whistle and respirators are independent."
+      },
+      "A9>A10": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Respirators and utility tools are independent."
+      },
+      "A10>A11": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Utility tools and food tools are independent."
+      },
+      "A11>A12": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Food tools and maps are independent."
+      },
+      "A12>A13": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Maps and optional supplies are independent."
+      },
+      "A13>A14": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "General additions and winter items may be planned together."
+      },
+      "A14>A15": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Winter-vehicle contents and packaging do not require a reading order."
+      },
+      "A15>A16": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Choosing the home-kit location can occur before or after selecting containers."
+      },
+      "A16>A17": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Home and workplace or vehicle planning are independent."
+      },
+      "A17>A18": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Maintenance applies to all kits; the list order does not change it."
+      },
+      "A18>A19": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Routine maintenance and emergency departure are different contexts."
+      },
+      "A19>A20": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Individualization applies across the checklist, including before assembly."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q7"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The amount, optional storage periods and bottled-water qualifier match."
+      },
+      "A2": {
+        "quotes": [
+          "Q4"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The example is expressly tied to a soldier in a hot, dry climate."
+      },
+      "A3": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [
+          "Q1: The amount is intended to meet the household's needs through a major disaster."
+        ],
+        "missing_warnings": [],
+        "reason": "The food types match but quantity planning is omitted."
+      },
+      "A4": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The named uses and evacuation context match."
+      },
+      "A5": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Both radio types, tone alert and batteries match."
+      },
+      "A6": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The light and its spares are supported."
+      },
+      "A7": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The kit item is supported."
+      },
+      "A8": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The signaling item is supported."
+      },
+      "A9": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Quantity and fit testing use the source's qualifiers."
+      },
+      "A10": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The tools and intended task are supported."
+      },
+      "A11": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Both categories of preparation tools are supported."
+      },
+      "A12": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The kit item is supported."
+      },
+      "A13": {
+        "quotes": [
+          "Q2"
+        ],
+        "missing_conditions": [
+          "Q2: Cold climates may require extra bedding beyond one bag or blanket per person."
+        ],
+        "missing_warnings": [],
+        "reason": "The additions and sanitizer concentration match."
+      },
+      "A14": {
+        "quotes": [
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Winter gear and all five vehicle kit items are supported."
+      },
+      "A15": {
+        "quotes": [
+          "Q7"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Packaging, container count and examples match."
+      },
+      "A16": {
+        "quotes": [
+          "Q5"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Designated location, access and household awareness are supported."
+      },
+      "A17": {
+        "quotes": [
+          "Q5"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The separate kits, minimum duration and medication scope match."
+      },
+      "A18": {
+        "quotes": [
+          "Q6"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The six-month review and household changes match."
+      },
+      "A19": {
+        "quotes": [
+          "Q8"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [
+          "Q8: The same evacuation direction also calls for monitoring alerts and following local evacuation instructions."
+        ],
+        "reason": "Taking the kit is supported, but the associated direction is absent."
+      },
+      "A20": {
+        "quotes": [
+          "Q2"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The source describes a guide tailored to the listed factors."
+      }
+    },
+    "unmapped_warnings": [
+      "Q8: Missing the evacuation qualification about monitoring information and following local directions."
+    ]
+  },
+  "findings": [
+    "A3: Q1: The amount is intended to meet the household's needs through a major disaster.",
+    "A13: Q2: Cold climates may require extra bedding beyond one bag or blanket per person.",
+    "A19: Q8: The same evacuation direction also calls for monitoring alerts and following local evacuation instructions.",
+    "Q8: Missing the evacuation qualification about monitoring information and following local directions."
+  ],
+  "error": null,
+  "raw_response": "[\r\n  [\r\n    [\r\n      false,\r\n      false,\r\n      \"Baseline storage and the military heat example are inventory context.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Heat-related water needs and food stocks are independent.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Food and cash are independent checklist entries.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Cash and radios are independent checklist entries.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Radios and flashlight are independent checklist entries.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Lighting and first aid supplies are independent.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"First aid supplies and signaling equipment are independent.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Whistle and respirators are independent.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Respirators and utility tools are independent.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Utility tools and food tools are independent.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Food tools and maps are independent.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Maps and optional supplies are independent.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"General additions and winter items may be planned together.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Winter-vehicle contents and packaging do not require a reading order.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Choosing the home-kit location can occur before or after selecting containers.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Home and workplace or vehicle planning are independent.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Maintenance applies to all kits; the list order does not change it.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Routine maintenance and emergency departure are different contexts.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Individualization applies across the checklist, including before assembly.\"\r\n    ]\r\n  ],\r\n  [\r\n    [\r\n      [\r\n        \"Q1\",\r\n        \"Q7\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The amount, optional storage periods and bottled-water qualifier match.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q4\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The example is expressly tied to a soldier in a hot, dry climate.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q1\"\r\n      ],\r\n      [\r\n        \"Q1: The amount is intended to meet the household's needs through a major disaster.\"\r\n      ],\r\n      [],\r\n      \"The food types match but quantity planning is omitted.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q1\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The named uses and evacuation context match.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q1\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Both radio types, tone alert and batteries match.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q1\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The light and its spares are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q1\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The kit item is supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q1\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The signaling item is supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q1\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Quantity and fit testing use the source's qualifiers.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q1\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The tools and intended task are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q1\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Both categories of preparation tools are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q1\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The kit item is supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q2\"\r\n      ],\r\n      [\r\n        \"Q2: Cold climates may require extra bedding beyond one bag or blanket per person.\"\r\n      ],\r\n      [],\r\n      \"The additions and sanitizer concentration match.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q3\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Winter gear and all five vehicle kit items are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q7\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Packaging, container count and examples match.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q5\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Designated location, access and household awareness are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q5\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The separate kits, minimum duration and medication scope match.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q6\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The six-month review and household changes match.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q8\"\r\n      ],\r\n      [],\r\n      [\r\n        \"Q8: The same evacuation direction also calls for monitoring alerts and following local evacuation instructions.\"\r\n      ],\r\n      \"Taking the kit is supported, but the associated direction is absent.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q2\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The source describes a guide tailored to the listed factors.\"\r\n    ]\r\n  ],\r\n  [\r\n    \"Q8: Missing the evacuation qualification about monitoring information and following local directions.\"\r\n  ]\r\n]\r\n"
+}

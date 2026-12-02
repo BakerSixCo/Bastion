@@ -1,0 +1,304 @@
+{
+  "settings": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "family": "gpt",
+    "session": "Lane B sub-agent b02",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "404b6a81626cf19fdae8839252b6a21f2c2b4c3d0bc515c01f48436429e93d53",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The field water example contextualizes, rather than sequences, packing."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Water and food are independent supply items."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Food and emergency cash may be gathered in either order."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Cash and radios are independent supply items."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Radio and flashlight supplies are independent."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Flashlights and first aid supplies are independent."
+      },
+      "A7>A8": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "First aid kit and whistle are independent items."
+      },
+      "A8>A9": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Whistle and respirators are independent items."
+      },
+      "A9>A10": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Respirators and utility tools are independent items."
+      },
+      "A10>A11": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Utility tools and food prep tools are independent items."
+      },
+      "A11>A12": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Food prep tools and maps are independent items."
+      },
+      "A12>A13": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Maps and the optional additions have no sequencing dependency."
+      },
+      "A13>A14": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Winter vehicle supplies can be planned alongside other options."
+      },
+      "A14>A15": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Packing methods and choice of winter items need not be decided in order."
+      },
+      "A15>A16": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "A storage location can be designated before or after packing."
+      },
+      "A16>A17": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Home and vehicle/workplace kits are separate preparations."
+      },
+      "A17>A18": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "A review cadence can be established while kits are being prepared."
+      },
+      "A18>A19": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "An evacuation takes priority over the calendar review."
+      },
+      "A19>A20": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Household factors apply throughout planning."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q7"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Quantity, optional durations and bottled-water condition match."
+      },
+      "A2": {
+        "quotes": [
+          "Q4"
+        ],
+        "missing_conditions": [
+          "Q4 is specifically a drinking-water example for a Soldier on normal duties in hot, dry conditions; it is not a FEMA kit allowance."
+        ],
+        "missing_warnings": [],
+        "reason": "The line retains the Soldier, activity and climate qualifiers."
+      },
+      "A3": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [
+          "Q1 calls for the quantity the family would need to survive a major disaster; A3 only gives food types."
+        ],
+        "missing_warnings": [],
+        "reason": "The food types are supported."
+      },
+      "A4": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "All three purposes and the lodging estimate match."
+      },
+      "A5": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Radio types, tone alert and extra batteries for both match."
+      },
+      "A6": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Both items match."
+      },
+      "A7": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The listed kit matches."
+      },
+      "A8": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The listed whistle matches."
+      },
+      "A9": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "N95, number described and fit testing match."
+      },
+      "A10": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The tools and purpose match."
+      },
+      "A11": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Both tool categories match."
+      },
+      "A12": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Local maps are listed."
+      },
+      "A13": {
+        "quotes": [
+          "Q2"
+        ],
+        "missing_conditions": [
+          "Q2 also notes that cold climates may require extra bedding for each person."
+        ],
+        "missing_warnings": [],
+        "reason": "The listed items and minimum alcohol concentration match."
+      },
+      "A14": {
+        "quotes": [
+          "Q3"
+        ],
+        "missing_conditions": [
+          "Q3 also says to keep the vehicle fuel tank full."
+        ],
+        "missing_warnings": [],
+        "reason": "Both winter warmth supplies and listed vehicle items match."
+      },
+      "A15": {
+        "quotes": [
+          "Q7"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Packaging, container count and examples match."
+      },
+      "A16": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [
+          "Q1 supports a home kit but no supplied quote gives the designated place, ready-to-leave placement or household notification conditions."
+        ],
+        "missing_warnings": [],
+        "reason": "Only the home location is supported by the attached quotes."
+      },
+      "A17": {
+        "quotes": [
+          "Q1",
+          "Q2"
+        ],
+        "missing_conditions": [
+          "Q1 supports storing supplies at work and in the vehicle. No quote supports smaller kits, a 24-hour minimum, or essential medications in every kit; Q2 lists prescriptions as an optional addition."
+        ],
+        "missing_warnings": [],
+        "reason": "Locations are supported; size, duration and medication mandates are not substantiated."
+      },
+      "A18": {
+        "quotes": [
+          "Q6"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Six-month checks and updates for changed needs match."
+      },
+      "A19": {
+        "quotes": [
+          "Q8"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [
+          "Q8 also warns to monitor communications and follow local evacuation instructions."
+        ],
+        "reason": "Taking the kit during evacuation matches."
+      },
+      "A20": {
+        "quotes": [
+          "Q2"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The guide caveat and all five factors match."
+      }
+    },
+    "unmapped_warnings": [
+      "Q8: Missing follow-local-instructions condition during evacuation."
+    ]
+  },
+  "findings": [
+    "A2: Q4 is specifically a drinking-water example for a Soldier on normal duties in hot, dry conditions; it is not a FEMA kit allowance.",
+    "A3: Q1 calls for the quantity the family would need to survive a major disaster; A3 only gives food types.",
+    "A13: Q2 also notes that cold climates may require extra bedding for each person.",
+    "A14: Q3 also says to keep the vehicle fuel tank full.",
+    "A16: Q1 supports a home kit but no supplied quote gives the designated place, ready-to-leave placement or household notification conditions.",
+    "A17: Q1 supports storing supplies at work and in the vehicle. No quote supports smaller kits, a 24-hour minimum, or essential medications in every kit; Q2 lists prescriptions as an optional addition.",
+    "A19: Q8 also warns to monitor communications and follow local evacuation instructions.",
+    "Q8: Missing follow-local-instructions condition during evacuation."
+  ],
+  "error": null,
+  "raw_response": "[[[false,false,\"The field water example contextualizes, rather than sequences, packing.\"],[false,false,\"Water and food are independent supply items.\"],[false,false,\"Food and emergency cash may be gathered in either order.\"],[false,false,\"Cash and radios are independent supply items.\"],[false,false,\"Radio and flashlight supplies are independent.\"],[false,false,\"Flashlights and first aid supplies are independent.\"],[false,false,\"First aid kit and whistle are independent items.\"],[false,false,\"Whistle and respirators are independent items.\"],[false,false,\"Respirators and utility tools are independent items.\"],[false,false,\"Utility tools and food prep tools are independent items.\"],[false,false,\"Food prep tools and maps are independent items.\"],[false,false,\"Maps and the optional additions have no sequencing dependency.\"],[false,false,\"Winter vehicle supplies can be planned alongside other options.\"],[false,false,\"Packing methods and choice of winter items need not be decided in order.\"],[false,false,\"A storage location can be designated before or after packing.\"],[false,false,\"Home and vehicle/workplace kits are separate preparations.\"],[false,false,\"A review cadence can be established while kits are being prepared.\"],[false,false,\"An evacuation takes priority over the calendar review.\"],[false,false,\"Household factors apply throughout planning.\"]],[[[\"Q1\",\"Q7\"],[],[],\"Quantity, optional durations and bottled-water condition match.\"],[[\"Q4\"],[\"Q4 is specifically a drinking-water example for a Soldier on normal duties in hot, dry conditions; it is not a FEMA kit allowance.\"],[],\"The line retains the Soldier, activity and climate qualifiers.\"],[[\"Q1\"],[\"Q1 calls for the quantity the family would need to survive a major disaster; A3 only gives food types.\"],[],\"The food types are supported.\"],[[\"Q1\"],[],[],\"All three purposes and the lodging estimate match.\"],[[\"Q1\"],[],[],\"Radio types, tone alert and extra batteries for both match.\"],[[\"Q1\"],[],[],\"Both items match.\"],[[\"Q1\"],[],[],\"The listed kit matches.\"],[[\"Q1\"],[],[],\"The listed whistle matches.\"],[[\"Q1\"],[],[],\"N95, number described and fit testing match.\"],[[\"Q1\"],[],[],\"The tools and purpose match.\"],[[\"Q1\"],[],[],\"Both tool categories match.\"],[[\"Q1\"],[],[],\"Local maps are listed.\"],[[\"Q2\"],[\"Q2 also notes that cold climates may require extra bedding for each person.\"],[],\"The listed items and minimum alcohol concentration match.\"],[[\"Q3\"],[\"Q3 also says to keep the vehicle fuel tank full.\"],[],\"Both winter warmth supplies and listed vehicle items match.\"],[[\"Q7\"],[],[],\"Packaging, container count and examples match.\"],[[\"Q1\"],[\"Q1 supports a home kit but no supplied quote gives the designated place, ready-to-leave placement or household notification conditions.\"],[],\"Only the home location is supported by the attached quotes.\"],[[\"Q1\",\"Q2\"],[\"Q1 supports storing supplies at work and in the vehicle. No quote supports smaller kits, a 24-hour minimum, or essential medications in every kit; Q2 lists prescriptions as an optional addition.\"],[],\"Locations are supported; size, duration and medication mandates are not substantiated.\"],[[\"Q6\"],[],[],\"Six-month checks and updates for changed needs match.\"],[[\"Q8\"],[],[\"Q8 also warns to monitor communications and follow local evacuation instructions.\"],\"Taking the kit during evacuation matches.\"],[[\"Q2\"],[],[],\"The guide caveat and all five factors match.\"]],[\"Q8: Missing follow-local-instructions condition during evacuation.\"]]"
+}

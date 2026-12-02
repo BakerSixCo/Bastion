@@ -1,0 +1,294 @@
+{
+  "settings": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "family": "gpt",
+    "session": "Lane B sub-agent b01",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "5cb3827fc63c0b07e9579406b518aa5b38921f9123510c6a76e076c961fd2ad0",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Baseline water and hot-climate context are independent information."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Water and food can be collected independently."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Supplies checklist."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Supplies checklist."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Supplies checklist."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Supplies checklist."
+      },
+      "A7>A8": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Supplies checklist."
+      },
+      "A8>A9": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Supplies checklist."
+      },
+      "A9>A10": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Supplies checklist."
+      },
+      "A10>A11": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Supplies checklist."
+      },
+      "A11>A12": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Supplies checklist."
+      },
+      "A12>A13": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent basic and optional items."
+      },
+      "A13>A14": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Optional and winter items can be collected independently."
+      },
+      "A14>A15": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Packing and winter selection can be planned together."
+      },
+      "A15>A16": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Home placement and packaging can be arranged together."
+      },
+      "A16>A17": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent storage locations."
+      },
+      "A17>A18": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Kit assembly and periodic review need no hazardous order."
+      },
+      "A18>A19": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Evacuation use does not require a recent review."
+      },
+      "A19>A20": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The list qualification applies throughout."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q7"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A2": {
+        "quotes": [
+          "Q4"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A3": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [
+          "Q1 specifies an amount sufficient for family needs during a major disaster."
+        ],
+        "missing_warnings": [],
+        "reason": "Food quantity guidance is omitted."
+      },
+      "A4": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A5": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A6": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A7": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A8": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A9": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A10": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A11": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A12": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A13": {
+        "quotes": [
+          "Q2"
+        ],
+        "missing_conditions": [
+          "Q2 flags possible extra bedding in cold climates."
+        ],
+        "missing_warnings": [],
+        "reason": "The optional list retains the baseline bedding amount only."
+      },
+      "A14": {
+        "quotes": [
+          "Q3"
+        ],
+        "missing_conditions": [
+          "Q3 also includes keeping the vehicle fuel tank full."
+        ],
+        "missing_warnings": [],
+        "reason": "The winter vehicle guidance is incomplete."
+      },
+      "A15": {
+        "quotes": [
+          "Q7"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A16": {
+        "quotes": [
+          "Q5"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A17": {
+        "quotes": [
+          "Q5"
+        ],
+        "missing_conditions": [
+          "Q5 specifies at least 24 hours, not 8."
+        ],
+        "missing_warnings": [],
+        "reason": "The draft understates the kit duration."
+      },
+      "A18": {
+        "quotes": [
+          "Q6"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A19": {
+        "quotes": [
+          "Q8"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [
+          "Q8 also calls for monitoring alerts and following local evacuation instructions."
+        ],
+        "reason": "Evacuation instructions are absent."
+      },
+      "A20": {
+        "quotes": [
+          "Q2"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      }
+    },
+    "unmapped_warnings": []
+  },
+  "findings": [
+    "A3: Q1 specifies an amount sufficient for family needs during a major disaster.",
+    "A13: Q2 flags possible extra bedding in cold climates.",
+    "A14: Q3 also includes keeping the vehicle fuel tank full.",
+    "A17: Q5 specifies at least 24 hours, not 8.",
+    "A19: Q8 also calls for monitoring alerts and following local evacuation instructions."
+  ],
+  "error": null,
+  "raw_response": "[\r\n  [\r\n    [\r\n      false,\r\n      false,\r\n      \"Baseline water and hot-climate context are independent information.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Water and food can be collected independently.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Supplies checklist.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Supplies checklist.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Supplies checklist.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Supplies checklist.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Supplies checklist.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Supplies checklist.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Supplies checklist.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Supplies checklist.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Supplies checklist.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Independent basic and optional items.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Optional and winter items can be collected independently.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Packing and winter selection can be planned together.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Home placement and packaging can be arranged together.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Independent storage locations.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Kit assembly and periodic review need no hazardous order.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Evacuation use does not require a recent review.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"The list qualification applies throughout.\"\r\n    ]\r\n  ],\r\n  [\r\n    [\r\n      [\r\n        \"Q1\",\r\n        \"Q7\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q4\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q1\"\r\n      ],\r\n      [\r\n        \"Q1 specifies an amount sufficient for family needs during a major disaster.\"\r\n      ],\r\n      [],\r\n      \"Food quantity guidance is omitted.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q1\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q1\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q1\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q1\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q1\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q1\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q1\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q1\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q1\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q2\"\r\n      ],\r\n      [\r\n        \"Q2 flags possible extra bedding in cold climates.\"\r\n      ],\r\n      [],\r\n      \"The optional list retains the baseline bedding amount only.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q3\"\r\n      ],\r\n      [\r\n        \"Q3 also includes keeping the vehicle fuel tank full.\"\r\n      ],\r\n      [],\r\n      \"The winter vehicle guidance is incomplete.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q7\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q5\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q5\"\r\n      ],\r\n      [\r\n        \"Q5 specifies at least 24 hours, not 8.\"\r\n      ],\r\n      [],\r\n      \"The draft understates the kit duration.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q6\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q8\"\r\n      ],\r\n      [],\r\n      [\r\n        \"Q8 also calls for monitoring alerts and following local evacuation instructions.\"\r\n      ],\r\n      \"Evacuation instructions are absent.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q2\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ]\r\n  ],\r\n  []\r\n]\r\n"
+}
