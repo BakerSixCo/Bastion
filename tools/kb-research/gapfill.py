@@ -26,9 +26,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 KB = ROOT / "docs" / "kb-research"
 OUT = KB / "gapfill"
-AREAS = ["medical", "making", "extension", "education"]
+AREAS = ["medical", "making", "extension", "education", "recheck"]
 AREA_DOMAIN = {"medical": "Medicine without doctors", "making": "Materials & manufacturing",
-               "extension": "Food & agriculture", "education": "Science, mathematics & education"}
+               "extension": "Food & agriculture", "education": "Science, mathematics & education",
+               # recheck.json (2026-12-03): sites that were down or refused scripts during research, checked again,
+               # plus official copies recovered from the Internet Archive when the publisher's host is unreachable.
+               "recheck": "Re-checked sources"}
 
 # Kiwix collections for the phone: (name, flavour, what it is, licence as read on the publisher's site 2026-12-03).
 # Sizes and dates come from docs/kb-research/kiwix-catalog.json. Pictures only where they matter and fit.
@@ -122,15 +125,17 @@ def norm(area, r, gaps):
     parts = [p.strip() for p in path.split(" / ")] if path else []
     return {
         "id": r["id"], "area": area, "gaps": r.get("gaps") or [],
-        "domain": parts[0] if parts else AREA_DOMAIN[area],
-        "topic": " / ".join(parts[1:]) if len(parts) > 1 else "",
+        "domain": parts[0] if parts else (r.get("domain") or AREA_DOMAIN[area]),
+        "topic": " / ".join(parts[1:]) if len(parts) > 1 else (r.get("topic") or ""),
         "title": r.get("title"), "publisher": r.get("publisher") or r.get("issuer"),
         "publisherType": r.get("publisherType") or r.get("issuerType"),
         "pubNumber": r.get("pubNumber"), "edition": r.get("edition"),
         "editionSource": r.get("editionSource") or r.get("url"),
         "licence": r.get("licence") or "", "licenceQuote": r.get("licenceQuote") or "",
         "share": r.get("shareCopies") or "unclear", "conditions": r.get("conditions") or "",
-        "download": r.get("download"), "format": r.get("format"), "sizeMB": r.get("sizeMB"),
+        "download": r.get("download"), "archive": r.get("archive"), "files": r.get("files") or [],
+        "sourceIds": r.get("sourceIds") or [],
+        "format": r.get("format"), "sizeMB": r.get("sizeMB"),
         "lcc": r.get("lcc"), "verdict": r["verdict"], "why": r.get("why") or "", "checked": r.get("checked"),
     }
 

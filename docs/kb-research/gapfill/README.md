@@ -2,8 +2,8 @@
 
 Owner, 2026-12-03, asked where the gap sources come from and answered **"We should have them."** Rule (`docs/library-plan.md`): a non-government source fills a gap only if its licence lets us keep an offline copy **and** pass copies on. Each source below was checked on its publisher's own site on 2026-12-03, licence quoted, in `medical.json`, `making.json`, `extension.json` and `education.json` (merged in `gapfill.json`; built by `tools/kb-research/gapfill.py`). Nothing is downloaded yet.
 
-- Checked: 176 sources. include 122, exclude-not-shareable 28, exclude-unclear 15, not-found 8, exclude-outdated 2, paid 1.
-- Coming in: 122 (108 free to pass on; 14 Extension publications whose sharing terms are not stated: kept, but not offered for phone-to-phone sharing).
+- Checked: 208 sources. include 146, exclude-not-shareable 28, exclude-unclear 16, not-found 12, exclude-outdated 5, paid 1.
+- Coming in: 146 (131 free to pass on; 15 Extension publications whose sharing terms are not stated: kept, but not offered for phone-to-phone sharing).
 - Non-commercial licences (OpenStax, iFixit, Hesperian-style "free or at cost", CC BY-NC-ND guides) are fine while BASTION is free; they would have to come out of a kit that is sold (`docs/build-sheet.md`, licensing watchlist).
 
 ## Storage on the S24+ (measured 2026-12-03)
@@ -14,7 +14,7 @@ Owner, 2026-12-03, asked where the gap sources come from and answered **"We shou
 | Used by other apps and the system | about 20 |
 | Government core (estimate; DailyMed and Army PDFs measured at download) | 45-60 |
 | Gap-fill Kiwix collections (below) | 95.5 |
-| Gap-fill single files (PDFs, EPUBs, StatPearls archive) | 6.5 |
+| Gap-fill single files (PDFs, EPUBs, StatPearls archive) | 6.9 |
 | Maps, speech and AI model (on the phone now) | about 13 |
 | **Left free** | **about 28 to 43** |
 
@@ -44,15 +44,24 @@ Not chosen now (room permitting): Wikipedia with pictures (instead of text only)
 
 ## Coming in, by subject
 
+### CBRN & hazardous materials
+
+- **CDC disease pages for bioterrorism agents: anthrax, plague, tularemia, botulism, viral hemorrhagic fevers (smallpox page moved)** (Centers for Disease Control and Prevention; Live pages, each answered 200 in a browser on 2026-12-03; /smallpox/index.html now 404 (find its new address at capture)). US federal government work (public domain). CDC's agent A-Z is gone; the same information now sits on each disease's own site, which is the current public-level source.
+- **Chemical, Biological, Radiological, and Nuclear (CBRN) Respiratory Protection Handbook** (National Institute for Occupational Safety and Health (CDC); Revised September 2025 (cover); updates Publication No. 2018-166. 239 pages). US federal government work (public domain); 7 MB. Current NIOSH reference on respirators and canisters against CBRN hazards.
+- **Non-occupational Uses of Respiratory Protection: What Public Health Organizations and Users Need to Know (NIOSH Science Blog) and Respiratory Protection Resources (NIOSH Science Bulletin 2026)** (National Institute for Occupational Safety and Health (CDC); 2018 blog post and 2026 bulletin page, both opened 2026-12-03). US federal government work (public domain). NIOSH's current guidance to the public on choosing and wearing a respirator in an emergency.
+
 ### Electronics, radio & computing
 
+- **Small Business Cybersecurity: Non-Employer Firms (NIST CSWP 50)** (National Institute of Standards and Technology; Final, November 2, 2026 (title page); supersedes NIST IR 7621 Rev. 1 (2016). 33 pages). US federal government work (public domain); 2 MB. NIST's current plain-language cybersecurity basics for a one-person business, built on CSF 2.0; replaces IR 7621.
 - **Navy Electricity and Electronics Training Series (NEETS), Modules 1-24 (NAVEDTRA 14173A-14196A)** (US Navy, Naval Education and Training Professional Development and Technology Center (NETPDTC); mirror: Internet Archive item neetsmodules_202003; 2011 'A' revisions (Module 1: NAVEDTRA 14173A, June 2011, '2011 Edition'); mirror has 21 modules with an A suffix, modules 14, 19 and 20 without. Older full set: September 1998 editions (archive.org NEETSModules); everyspec lists NAVEDTRA 14173 (Sep 1998) as 'Inactive'.). US government work; Distribution Statement A; 132 MB. Federal work marked approved for public release with unlimited distribution; the newest (2011) set is complete on one mirror.
+- **International Code of Signals for Visual, Sound, and Radio Communications, US Edition** (National Geospatial-Intelligence Agency; 1969 edition, revised 2020 (title page); NGA's file as served 2026-08-04; 159 pages). US federal government work (public domain); 3 MB. The international signal flags, Morse, sound and radio signals and distress codes.
 - **Meshtastic documentation (meshtastic.org/docs; source repository meshtastic/meshtastic)** (Meshtastic project; Live documentation (Git repository, default branch master)). GPL-3.0 (repository LICENSE). The documentation repository is GPL-3.0, which allows offline copies and redistribution.
 
 ### Emergency & trauma care
 
 - **MDWiki Medical Encyclopedia (Kiwix ZIM mdwiki_en_all_maxi)** (WikiProjectMed (mdwiki.org), packaged by Kiwix; mdwiki_en_all_maxi_2025-11 (Kiwix catalogue updated 2025-11-12); no newer mdwiki ZIM on download.kiwix.org). CC BY-SA 3.0 / 4.0 (text); 2303 MB. Openly licensed text with a ready-made offline ZIM; check or remove the 3 non-free files.
 - **IFRC International First Aid, Resuscitation and Education Guidelines** (International Federation of Red Cross and Red Crescent Societies (IFRC); Guidelines 2025 (594 pages; dated 18/03/2026 on IFRC's document page; previous edition 2020). Resuscitation pp. 151-230). Non-commercial copies allowed with the source acknowledged (2025 imprint, read in a browser 2026-12-03); 6 MB. The current international evidence review for first aid and CPR (Red Cross Red Crescent); no government publishes a shareable CPR guideline.
+- **Alaska Acute Frostbite Management Guidelines (Frostbite Care in Alaska 2025)** (State of Alaska, Trauma Systems Review Committee; Approved by Alaska Trauma Systems Review Committee on 11/12/2025 (every page header). 19 pages). None stated; 0 MB; **sharing terms not stated**. Current US state frostbite guidance (2025), from the state with the longest record of cold-injury guidelines.
 
 ### Energy & power
 
@@ -73,9 +82,12 @@ Not chosen now (room permitting): Wikipedia with pictures (instead of text only)
 - **Owning a dairy cow or goat** (Oregon State University Extension Service; Published September 2010; reviewed 2025). Licence: see quote; 1 MB; **sharing terms not stated**. Family dairy animal: selection, feed, breeding, milk hygiene; says all milk should be pasteurized; reuse terms not stated.
 - **Processing Farm-Raised Poultry** (K-State Research and Extension, Kansas State University; March 2000 (printed); bookstore lists 'updated September 2023'). Licence: see quote; 0 MB. Step-by-step home slaughter and dressing of poultry; 4 pages; reusable.
 - **Steps of Small Ruminant Slaughter** (Virginia Cooperative Extension (Virginia Tech and Virginia State University); Published January 22, 2025). Licence: see quote. Current (2025) humane stunning and slaughter steps for a sheep or goat at home; reusable.
+- **Food and Water in an Emergency (FEMA 477)** (Federal Emergency Management Agency and American Red Cross; Undated booklet, 16 pages (library catalogues give 2004); still served by fema.gov on 2026-12-03). US federal government work (public domain); co-published with the American Red Cross; 1 MB. The only federal booklet on stocking, rationing and treating food and water in an emergency.
 - **Complete Guide to Home Canning** (USDA National Institute of Food and Agriculture (electronic copy hosted by the National Center for Home Food Preservation, University of Georgia); 'December 2009 Revised 2015' (title pages); no later edition found). Licence: see quote. 2015 revision is still the latest; print copies sold by Purdue Extension.
 - **Foundational Small Ruminant Management and Husbandry** (University of Florida IFAS Extension (College of Veterinary Medicine); Original publication date June 2025). Licence: see quote; 1 MB. Current overview of sheep and goat nutrition, health and preventive management; open licence.
 - **The Kentucky Beef Book** (University of Kentucky Cooperative Extension Service; 'Revised 2-2021' (record: publication date March 23, 2021, status Major Revision). Record notes: 'This document was archived before April 24, 2026 and may not reflect current practices'). Licence: see quote; 4 MB. 160-page beef handbook: forages, handling and facilities, reproduction and calving management, health and management techniques (ch. 7), feeding, records; reusable; no newer edition found.
+- **Stored-Grain Insect Reference** (USDA Agricultural Marketing Service, Federal Grain Inspection Service; September 2016 (title page); revises Agriculture Handbook 500. 64 pages). US federal government work (public domain); 3 MB. Identification and control of the insects that ruin stored grain; the current successor to AH 500.
+- **The Container Tree Nursery Manual (Agriculture Handbook 674), volumes 1-7** (USDA Forest Service; Seven volumes, 1989-2010; volume 7 dated March 2010 (title page, 208 pages). Volume list on its inside cover). US federal government work (public domain); 14 MB. The Forest Service's standard manual for raising tree and shrub seedlings in containers.
 
 ### Governance, law, security & community
 
@@ -88,6 +100,10 @@ Not chosen now (room permitting): Wikipedia with pictures (instead of text only)
 - **World History, Volume 2: from 1400** (OpenStax (Rice University); OpenStax CMS: live, publish date 2022-12-14). CC BY-NC-SA 4.0; 133 MB. Shareable for non-commercial use; current edition with a free PDF.
 - **Law of Armed Conflict Documentary Supplement (2024)** (The Judge Advocate General's Legal Center & School, U.S. Army (National Security Law Department); 2024 (GPO FDLP archive, SuDoc D 108.10/4:, archive page dated 2026-08-12)). US government work (no copyright notice in the volume); 4 MB. Official US copy of the Geneva Conventions and all three Additional Protocols; fills G107 from a government source.
 - **Psychology 2e** (OpenStax (Rice University); OpenStax CMS: live, publish date 2020-04-22). CC BY-NC-SA 4.0; 58 MB. Shareable for non-commercial use; current edition with a free PDF.
+
+### Hazards & disasters
+
+- **USGS earthquake FAQs (what to do during an earthquake, preparedness) and Volcano Hazards Program pages** (U.S. Geological Survey; Live pages, opened 2026-12-03; e.g. 'What should I do DURING an earthquake?' Updated Date: September 6, 2024). US federal government work (public domain). USGS's current public guidance on earthquakes and volcanoes, unverified during the research because the site was down.
 
 ### Materials & manufacturing
 
@@ -112,7 +128,9 @@ Not chosen now (room permitting): Wikipedia with pictures (instead of text only)
 
 ### Medicine without doctors
 
+- **Integrated care for older people (ICOPE): guidance for person-centred assessment and pathways in primary care, second edition** (World Health Organization; Second edition, © World Health Organization 2024 (imprint page); WHO page dated 22 September 2025. 168 pages). CC BY-NC-SA 3.0 IGO; 3 MB. WHO's current primary-care handbook for older people: cognition, mobility, nutrition, continence, carer support and a care plan.
 - **StatPearls** (StatPearls Publishing LLC (hosted on NCBI Bookshelf); Continuously updated; NCBI bulk archive statpearls_NBK430685.tar.gz last updated 2026-11-29 (publication year 2026)). CC BY-NC-ND 4.0; 2069 MB. Open licence that allows keeping and passing on unaltered copies non-commercially; NCBI publishes a whole-book bulk archive.
+- **Standard Treatment Guidelines and Essential Medicines List for South Africa: Primary Healthcare Level** (National Department of Health, South Africa (Essential Drugs Programme); 2024 edition (eighth; published July 2025), last updated September 2026 (title page). 763 pages; palliative care medicines pp. 694-707). Free reproduction and adaptation if copies are given away free of charge; 20 MB. A current government formulary with protocols and adult and child doses for primary care, including palliative care medicines: what Fable found missing (WHO's formulary stopped in 2008).
 - **Primary Surgery, Volume One: Non-Trauma** (Third World Network, Deutsche Gesellschaft für Globale und Tropenchirurgie, and Global HELP (ed. M. Cotton; originally Maurice King et al.); Second Edition 2024 (First Edition 1990)). CC BY-NC-ND 4.0; 60 MB. Current 2024 edition under an open CC licence that allows offline copies and passing them on non-commercially.
 - **Primary Surgery, Volume Two: Trauma** (Global HELP (GHO Publications; ed. M. Cotton); 2nd Edition (year not stated on the Global HELP page)). Global HELP permission for non-profit copying (book's own notice not read); 128 MB. The publisher's site gives explicit permission to copy for non-profit purposes; check the volume's own notice on fetch.
 - **War Surgery: Working with limited resources in armed conflict and other situations of violence, Volume 1** (International Committee of the Red Cross (ICRC); Volume 1, ICRC ref. 0973 (ICRC publication page dated 05-04-2022; no newer edition listed)). ICRC terms of use: non-commercial copying, whole and unmodified; 7 MB. ICRC's own terms allow non-commercial copying of whole, unmodified documents.
@@ -122,6 +140,7 @@ Not chosen now (room permitting): Wikipedia with pictures (instead of text only)
 
 - **Biosand Filter Construction Manual** (CAWST (Centre for Affordable Water and Sanitation Technology); August 2012 (file 'BSF PI_Construction Manual_2012-08_en.pdf', dated 2012-07-31 on CAWST WASH Resources; covers the Version 10 filter)). CC BY 3.0 Unported; 6 MB. Open CC BY licence; latest English construction manual on CAWST's site.
 - **WEDC Guides (latrine series, e.g. G022 An introduction to pit latrines, G023 Latrine pit design, G025 Simple pit latrines, G028 Latrine superstructures)** (WEDC, Loughborough University; G028 Latrine superstructures: © WEDC, Loughborough University, 2014 (series booklets, dated individually)). WEDC free-copy permission (non-commercial, acknowledged); 2 MB. Explicit permission to copy and distribute free, with acknowledgement.
+- **USGS Water Science School** (U.S. Geological Survey; Live website, opened 2026-12-03 (www.usgs.gov was down for the research on 12-02)). US federal government work (public domain). Plain-language water science: the water cycle, groundwater, water quality and measurements.
 - **The Texas Manual on Rainwater Harvesting** (Texas Water Development Board; Third Edition, 2005 (newest listed by TWDB)). TWDB permission to copy and distribute; 3 MB. State agency publication with an explicit permission to copy and distribute.
 
 ### Science, mathematics & education
@@ -184,6 +203,7 @@ Not chosen now (room permitting): Wikipedia with pictures (instead of text only)
 - **Big Game from Hunt to Home** (Oregon State University Extension, Washington State University Extension and University of Idaho Extension (Pacific Northwest Extension); Revised August 2022, Reviewed 2023). Licence: see quote; 1 MB; **sharing terms not stated**. Most complete free field-to-freezer guide found (field dressing, cooling, transport, aging, butchering, disease cautions) for deer, elk, moose and bear; 14 pages; ask OSU before sharing.
 - **Care and Handling of Deer from Field to Table** (K-State Research and Extension, Kansas State University; November 2010). Licence: see quote; 0 MB. Short, reusable field-to-table deer handling sheet (adapted from NDSU's pocket guide).
 - **Wild Side of the Menu No. 2: Field to Freezer** (NDSU Extension (North Dakota State University); September 2003; reviewed November 2017; 'FN125 (Reviewed Aug. 2022)'). Licence: see quote; 1 MB; **sharing terms not stated**. Handling game from harvest through processing; companions FN124 (care and cookery) and FN155 (preserving game meats).
+- **Land Search and Rescue Addendum to the National Search and Rescue Supplement** (National Search and Rescue Committee (USCG Office of Search and Rescue); Version 1.0, November 2011 (title page, read 2026-12-03; 278 pages). No later edition found: still the only Land SAR Addendum NSARC lists). US federal government work (public domain); 6 MB. The federal standard for land searches (lost-person behaviour, search planning, search tactics); current edition, official file verified.
 - **Alaska wild berry fact sheets (14 species, e.g., Wild Strawberries)** (University of Alaska Fairbanks Cooperative Extension Service; FNH-00105 'Revised May 2021'; the other 13 sheets not checked one by one). Licence: see quote; 0 MB; **sharing terms not stated**. Free species sheets for Alaska's main wild berries (identification, harvest, use); no comprehensive free Alaska edible/poisonous plant guide found.
 - **Culturally and economically important nontimber forest products of northern Maine** (USDA Forest Service, Northern Research Station; 2010). Licence: see quote; 3 MB. Northeast background: profiles of 30 gathered products (e.g., fiddleheads, blueberries, highbush cranberry); ethnobotany, not an identification guide.
 - **Forgotten Foods: Introduction to Wild Edible Plants** (Mississippi State University Extension Service; Copyright 2026 (POD-01-26; PDF uploaded February 2026)). Licence: see quote; 0 MB. Only current reusable extension wild-edibles guide found (Southeast; 25-species table, look-alike warnings). 4 pages, no ID photos, and it suggests a skin 'touch test' that BASTION must not present as a safety check.
@@ -191,9 +211,19 @@ Not chosen now (room permitting): Wikipedia with pictures (instead of text only)
 
 ### Transport & navigation
 
+- **American Practical Navigator (Bowditch), Volumes I and II** (National Geospatial-Intelligence Agency; 2024 edition (title pages of both volumes); Vol. I 821 pages, Vol. II 544 pages; NGA's files as served 2025). US federal government work (public domain); 207 MB. The standard navigation reference: dead reckoning, celestial, tides, weather, and the tables in Vol. II.
+- **Radar Navigation and Maneuvering Board Manual** (National Geospatial-Intelligence Agency; Seventh edition, 2001 (title page; still NGA's current edition, as served 2025-11-18); 413 pages). US federal government work (public domain); 51 MB. Radar navigation and collision-avoidance plotting (maneuvering board).
+- **Sight Reduction Tables for Air Navigation, Volumes 2 and 3** (National Geospatial-Intelligence Agency; Permanent tables (the foreword says Vols. 2 and 3 are permanent); NIMA printing). US federal government work (public domain); 9 MB. Quick sun, moon and planet sight reduction for all latitudes, to the nearest minute.
+- **Sight Reduction Tables for Marine Navigation, Volumes 2-4 (latitudes 15°-60°)** (National Geospatial-Intelligence Agency; Permanent tables (NIMA printing; no edition date on the title page); Vols. 2, 3, 4 of 6). US federal government work (public domain); 16 MB. Celestial sight reduction for latitudes 15°-60°: every US state except Alaska north of 60°.
 - **Farm Fuel Storage and Handling** (Alberta Agriculture and Rural Development (Government of Alberta); Manual September 2008 (Agdex 769-1); combined PDF published to the web Feb 26, 2015, reviewed Mar 6, 2015). Licence: see quote; 2 MB; **sharing terms not stated**. Only government text found with storage life: gasoline 'at least 6 months' if kept nearly full and cool, diesel '6-12 months' clean, cool and dry, longer with stabilisers and biocides; also tanks, siting, spills. Alberta codes.
 - **Maine Farm Safety Program: Farm Fuel Safety** (University of Maine Cooperative Extension; '© 2002, 2020' (file updated 2020)). Licence: see quote; 0 MB; **sharing terms not stated**. Fire and static safety for gasoline, diesel and LP-gas, containers and above-ground tanks; no storage-life or stabiliser advice.
 - **Reducing the Risk of Groundwater Contamination by Improving Petroleum Product Storage** (University of Missouri Extension; Originally published September 2017; reviewed March 2026). Licence: see quote; **sharing terms not stated**. Farmstead fuel tank siting, installation, leak detection, spills and closure; no storage-life advice. Permission covers printing, not digital copies.
+- **The Universal Grids and the Transverse Mercator and Polar Stereographic Map Projections** (National Geospatial-Intelligence Agency; Version 2.0.0, 2014-03-25 (title page; revision of DMA TM 8358.2, 1989); 86 pages). US federal government work (public domain); 2 MB. The official UTM and UPS projection formulas behind MGRS and every UTM grid.
+- **Universal Grids and Grid Reference Systems** (National Geospatial-Intelligence Agency; Version 2.0.0, 2014-02-28 (title page); 101 pages). US federal government work (public domain); 10 MB. The MGRS and other grid reference systems, defined by NGA.
+- **Distances Between Ports** (National Geospatial-Intelligence Agency; Eleventh edition, 2001 (title page: supersedes all previous editions; still NGA's current file, as served 2025-09-19)). US federal government work (public domain); 2 MB. Sailing distances in nautical miles between the world's ports.
+- **List of Lights, Radio Aids and Fog Signals, Pubs. 110 and 112-116** (National Geospatial-Intelligence Agency; Per volume (title pages): Pub. 110 2024, 112 2026, 113 2025, 114 2026, 115 2023, 116 2024; Pub. 111 not found). US federal government work (public domain); 75 MB. Lights, fog signals and radio aids along the world's coasts outside the US.
+- **Radio Navigational Aids** (National Geospatial-Intelligence Agency; 2014 edition (title page: cancels all previous editions); NGA's file as served 2026-02-10; 710 pages). US federal government work (public domain); 5 MB. Worldwide radio stations for mariners: time signals, navigational warnings, distress and safety (GMDSS).
+- **World Port Index (Pub. 150), data file** (National Geospatial-Intelligence Agency; UpdatedPub150.csv as served 2026-09-29: 3,807 ports, 100+ fields per port (the current form of Pub. 150)). US federal government work (public domain); 0 MB. Location, facilities and services of every major port; current data.
 - **Gas and Oil Engines, Simply Explained: An Elementary Instruction Book for Amateurs and Engine Attendants (Walter C. Runciman)** (Project Gutenberg ebook #27286; PG release 2008-11-17 (PG's auto-generated summary gives 1905)). Public domain in the USA. Public-domain small-engine primer.
 - **Motor-Car Principles: The Gasoline Automobile (Roger B. Whitman)** (Project Gutenberg ebook #70194 (imprint: D. Appleton, 1907, copyright 1909, pubdate 1910); 1909/1910 printing per PG record; PG release 2023-03-03). Public domain in the USA. Public-domain early-automobile principles text.
 - **TM 9-8000 Principles of Automotive Vehicles** (Headquarters, Department of the Army; 25 October 1985, with Change 1 dated 14 November 1988; supersedes TM 9-8000 of 27 January 1956; everyspec status 'Active'). US government work; no distribution statement printed; 18 MB. Current edition of a federal manual distributed through the GPO depository system; mirror copy needed because the Army host is login-only.
@@ -254,6 +284,7 @@ These would come in if the publisher says yes. Asking means sending an email on 
 - **Encyclopédie de l'environnement (English edition)** (Université Grenoble Alpes): Text may be shared non-commercially and unchanged, but the ZIM includes permission-only figures and the notice contradicts itself.
 - **ICRC IHL Databases: treaty texts (Geneva Conventions and Additional Protocols)** (International Committee of the Red Cross): Redistribution in a library may count as 'publication'; not needed, since the US Army 2024 supplement carries the same treaties.
 - **Khan Academy (Kiwix khanacademy_en_all)** (Khan Academy): Partner videos are outside the CC licence, and the terms could not be read; also too large for a phone.
+- **Ready for Wildfire: Go! Evacuation Guide** (CAL FIRE (State of California)): A government homeowner evacuation checklist for wildfire, the item G031 lacks.
 
 ### paid
 
@@ -263,6 +294,9 @@ These would come in if the publisher says yes. Asking means sending an email on 
 
 - **Beef / Lamb / Pork Slaughtering, Cutting, Preserving, and Cooking on the Farm (USDA Farmers' Bulletins 2263, 2264, 2265)** (US Department of Agriculture): Latest federal home-slaughter manuals are 1977-83; curing and food-safety advice predates current FSIS guidance; only non-issuer copies found.
 - **Don't Pick Poison When Gathering Mushrooms for Food in Michigan** (Michigan State University Extension): 2002 bulletin; search results describe the archive copy as not for current recommendations; could not be opened today.
+- **ATSDR Medical Management Guidelines for Acute Chemical Exposures** (Agency for Toxic Substances and Disease Registry): Archived and no longer updated; not a current source.
+- **Handbook on Emergency Telecommunications** (International Telecommunication Union): Twenty-one years old; ITU's current emergency-telecom work is national planning guidance, not a field handbook.
+- **Sight Reduction Tables for Air Navigation, Volume 1 (selected stars), Epoch 2020** (National Geospatial-Intelligence Agency): Vol. 1 is computed for one epoch and meant for about 5 years; Epoch 2020 is past that.
 
 ### not-found
 
@@ -274,10 +308,14 @@ These would come in if the publisher says yes. Asking means sending an email on 
 - **Comprehensive free government/extension edible wild plant identification guides for the West, Midwest, Northeast and Alaska** (None): Not found. Only thin items: USDA Indigenous Food Sovereignty Initiative regional plant lists (one-page posters, 2022, no ID or look-alike warnings), a Mt. Baker-Snoqualmie NF berry handout, county extension pages; regional field guides are commercial.
 - **US federal guide to home or farm storage life of gasoline and diesel (stabilisers, containers)** (None): None found. The earlier list already has NREL's Biodiesel Handling and Use Guide (6th ed., 2023) for diesel storage stability; EPA, OSHA and USFA pages were not checked one by one; DOE's ethanol-blend handbook (February 2016) is for fuelling sites.
 - **USDA FSIS consumer guidance on handling wild game** (USDA Food Safety and Inspection Service): fsis.usda.gov returned HTTP 403 to automated fetch today, as in the earlier pass; no federal field-dressing guide verified.
+- **State of Alaska Cold Injuries Guidelines (hypothermia, cold water drowning, avalanche rescue, frostbite)** (State of Alaska, Department of Health, EMS): The hypothermia and cold-water parts are still the gap; the 2025 frostbite guideline covers frostbite only.
+- **PACA Field Guide (Peace Corps M0127)** (Peace Corps): Participatory community analysis and facilitation; ATP 3-07.31 (Nov 2026) remains the verified fallback for G111.
+- **Wildland Fire Incident Management Field Guide (NWCG PMS 210)** (National Wildfire Coordinating Group): Incident field guide for wildland fire; under revision.
+- **GEOnet Names Server (GNS) data files** (National Geospatial-Intelligence Agency): World place names with coordinates.
 
 ## Fable's gaps, after this pass
 
-Of the 143 gaps in Fable's map: 60 are filled by a source above; 8 are covered by a chosen collection that Fable named for them; 15 need nothing more (Fable's own note); 21 are government sources whose site was down or refused during the research, to re-check at download; **39 are still open**:
+Of the 143 gaps in Fable's map: 71 are filled by a source above; 8 are covered by a chosen collection that Fable named for them; 15 need nothing more (Fable's own note); 10 are government sources whose site was down or refused during the research, to re-check at download; **39 are still open**:
 
 - G002 **Emergency & trauma care / First aid basics & CPR / Lay first-aid manual**: FEMA 'You Are the Help Until Help Arrives' could not be found: community.fema.gov does not resolve and ready.gov/until-help-arrives is 404; DHS's Stop the Bleed page is archived (last updated 04/21/2025) and has no manual. CERT Basic Traini
 - G003 **Emergency & trauma care / Prolonged field care / Lay medical guide for days without a doctor**: The UK Ship Captain's Medical Guide is now the 24th edition (MIN 718, published 20 December 2024) and is sold by TSO, not free; only the withdrawn 22nd edition is free under OGL. US 'The Ship's Medicine Chest and Medical Aid at Sea' (USPHS)
@@ -321,24 +359,13 @@ Of the 143 gaps in Fable's map: 60 are filled by a source above; 8 are covered b
 
 Re-check at download (government source exists but its site did not answer the research):
 
-- G006 Emergency & trauma care / Heat, cold, altitude, drowning, lightning / Lightning first aid, drowning rescue technique, cold-water survival
 - G007 Emergency & trauma care / Bites, stings, envenomation, poisoning / Poison first aid and marine envenomation
-- G013 Medicine without doctors / Pharmacy: drugs, dosing, antibiotics, shelf life, essential medicines
-- G019 Medicine without doctors / Elder care, disability, palliative care
-- G026 Public health, water & sanitation / Water science (hydrology, water quality testing)
 - G029 Hazards & disasters / Landslides & avalanches / Avalanches
 - G031 Hazards & disasters / Wildfire (evacuation, home defense, smoke) / Homeowner evacuation checklist
-- G032 Hazards & disasters / Earthquakes and Volcanoes / USGS web pages
-- G035 CBRN & hazardous materials / Biological threats & pandemics / CDC bioterrorism agent pages
-- G036 CBRN & hazardous materials / Decontamination & personal protection (masks, respirators) / Improvised respiratory protection for the public
-- G045 Survival & fieldcraft / Lost person, signalling & search and rescue
-- G052 Food & agriculture / Emergency food supplies & rationing
 - G071 Energy & power / Wood heat, firewood & charcoal / Stove installation, chimneys, creosote
 - G082 Electronics, radio & computing / Preserving digital data & media longevity / Flash, SSD, hard disk and tape life
-- G083 Electronics, radio & computing / Cybersecurity & information security basics / Small-organisation guide
 - G098 Science, mathematics & education / Teaching methods, child development & running a school
 - G109 Governance, law, security & community / Community security & defence (guard, patrol, observation, physical security, firearms safety)
 - G111 Governance, law, security & community / Conflict resolution, negotiation & mediation
 - G128 Public health, water & sanitation / Specialist references / Water, sanitation and laboratory job aids
-- G133 Food & agriculture / Specialist references / Older USDA handbooks
 - G138 Electronics, radio & computing / Specialist references / ITU handbooks and propagation

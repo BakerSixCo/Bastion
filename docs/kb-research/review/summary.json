@@ -1,37 +1,38 @@
 {
- "sources": 1203,
- "fable": 1045,
- "gapfillRows": 122,
+ "sources": 1220,
+ "fable": 1049,
+ "gapfillRows": 135,
  "both": 32,
  "chatgptOnly": 36,
- "verified": 1102,
+ "verified": 1122,
  "links": {
-  "ok": 969,
-  "blocked": 210,
+  "ok": 977,
+  "blocked": 214,
   "server error": 5,
-  "error": 3,
+  "error": 4,
   "gone": 2,
-  "unreachable": 8,
-  "unchecked": 6
+  "unreachable": 1,
+  "unchecked": 5,
+  "archived": 12
  },
  "priority": {
   "life-critical": 331,
-  "specialist": 117,
-  "essential": 517,
+  "specialist": 118,
+  "essential": 520,
   "enrichment": 80,
   "added by ChatGPT": 36,
-  "gap fill": 122
+  "gap fill": 135
  },
  "issuerType": {
-  "us-federal": 950,
-  "foreign-government": 12,
-  "intergovernmental": 113,
-  "us-state": 10,
+  "us-federal": 964,
+  "foreign-government": 13,
+  "intergovernmental": 114,
+  "us-state": 11,
   "extension": 36,
   "non-government": 61,
   "public-domain-mirror": 21
  },
- "sizeGB": 154.0,
+ "sizeGB": 154.3,
  "domains": {
   "Governance, law, security & community": {
    "essential": 113,
@@ -51,7 +52,7 @@
    "life-critical": 100,
    "specialist": 4,
    "added by ChatGPT": 1,
-   "gap fill": 2
+   "gap fill": 3
   },
   "Food & agriculture": {
    "essential": 53,
@@ -59,14 +60,14 @@
    "life-critical": 9,
    "specialist": 16,
    "added by ChatGPT": 4,
-   "gap fill": 16
+   "gap fill": 19
   },
   "Medicine without doctors": {
    "essential": 46,
    "life-critical": 43,
    "specialist": 4,
    "added by ChatGPT": 2,
-   "gap fill": 5
+   "gap fill": 7
   },
   "Public health, water & sanitation": {
    "life-critical": 46,
@@ -74,7 +75,7 @@
    "enrichment": 2,
    "specialist": 3,
    "added by ChatGPT": 6,
-   "gap fill": 3
+   "gap fill": 4
   },
   "Shelter, construction & civil works": {
    "essential": 55,
@@ -94,27 +95,29 @@
    "life-critical": 43,
    "essential": 10,
    "specialist": 15,
-   "added by ChatGPT": 5
+   "added by ChatGPT": 5,
+   "gap fill": 1
   },
   "CBRN & hazardous materials": {
    "life-critical": 47,
    "specialist": 11,
-   "added by ChatGPT": 1
+   "added by ChatGPT": 1,
+   "gap fill": 3
+  },
+  "Transport & navigation": {
+   "life-critical": 3,
+   "essential": 29,
+   "enrichment": 6,
+   "specialist": 13,
+   "added by ChatGPT": 3,
+   "gap fill": 7
   },
   "Survival & fieldcraft": {
    "life-critical": 23,
    "essential": 14,
    "specialist": 3,
    "added by ChatGPT": 2,
-   "gap fill": 15
-  },
-  "Transport & navigation": {
-   "life-critical": 3,
-   "essential": 26,
-   "enrichment": 6,
-   "specialist": 12,
-   "added by ChatGPT": 3,
-   "gap fill": 7
+   "gap fill": 16
   },
   "Weather, climate & earth": {
    "essential": 15,
@@ -126,7 +129,7 @@
    "enrichment": 5,
    "specialist": 4,
    "added by ChatGPT": 3,
-   "gap fill": 2
+   "gap fill": 3
   },
   "Energy & power": {
    "essential": 26,
@@ -138,19 +141,19 @@
   }
  },
  "gapfill": {
-  "checked": 176,
+  "checked": 208,
   "verdicts": {
    "exclude-not-shareable": 28,
-   "include": 122,
-   "exclude-unclear": 15,
+   "include": 146,
+   "exclude-unclear": 16,
    "paid": 1,
-   "not-found": 8,
-   "exclude-outdated": 2
+   "not-found": 12,
+   "exclude-outdated": 5
   },
-  "include": 122,
-  "shareYes": 108,
+  "include": 146,
+  "shareYes": 131,
   "zimGB": 95.5,
-  "filesGB": 6.5,
+  "filesGB": 6.9,
   "phone": {
    "total": 223,
    "free_measured": 165,
@@ -324,9 +327,9 @@
    }
   ],
   "gaps": {
-   "filled": 60,
+   "filled": 71,
    "open": 39,
-   "unreachable": 21,
+   "unreachable": 10,
    "none needed": 15,
    "collection": 8
   },
