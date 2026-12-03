@@ -1,5 +1,8 @@
 # BASTION knowledge library plan
 
+How sources are ranked, cut into sections and shown (current vs. older guidance) is in `docs/library-method.md`
+(owner 2026-12-02).
+
 Owner decisions, 2026-11-24. The AI does not learn this material: it searches the library and
 reads passages when asked, so the library *is* its knowledge. A bad source means bad answers.
 

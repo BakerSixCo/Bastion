@@ -270,6 +270,12 @@ JDK 25 — set `JAVA_HOME` to the installed Temurin 21
 
 ## Sources of truth (owner decision 2026-11-24, `docs/library-plan.md`)
 
+- **Library method (owner 2026-12-02, `docs/library-method.md`; being built, P1 first):** choose current sources before
+  searching or writing cards. Which source is current is decided per subject: authority class first, then edition date.
+  A real tie between current specialist sources is shown side by side. The machine only *labels* older guidance (with
+  a banner naming the current section) and never removes it; only superseded editions of the same publication are
+  dropped. PDFs are cut into a section tree on the PC (Docling: heading tree, tables, page boxes). The phone shows the
+  original page. Cards quote only current sections. Measured by a currency eval, plus the existing retrieval evals.
 - Every source has a tier (`ai/SourceTier.kt`): OWN (owner's documents, kit docs folder),
   OFFICIAL (government, military, public health), REFERENCE (WikiMed, iFixit, Appropedia,
   Energypedia, mixed bundles), FORUM (all Stack Exchange, blogs), UNRATED (anything not listed).
