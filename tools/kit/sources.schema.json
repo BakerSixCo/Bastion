@@ -44,7 +44,27 @@
           "minItems": 1,
           "items": { "type": "string", "minLength": 1 }
         },
-        "trim": { "$ref": "#/$defs/trim" }
+        "trim": { "$ref": "#/$defs/trim" },
+        "pubNumber": {
+          "description": "Publication number or series as printed in the document (ATP 4-02.11, TB MED 508, PMS 461).",
+          "type": "string", "minLength": 1
+        },
+        "editionPrinted": { "$ref": "#/$defs/printed" },
+        "supersedes": {
+          "description": "What the document itself says it supersedes or replaces, quoted with the page.",
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/supersession" }
+        },
+        "audience": {
+          "description": "Who the document says it is written for: lay (the public), trained (non-medical personnel with training, first responders), clinician, official (governments and planners).",
+          "enum": ["lay", "trained", "clinician", "official"]
+        },
+        "subjects": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/subject" }
+        }
       },
       "allOf": [
         {
@@ -64,6 +84,62 @@
           "then": { "properties": { "file": { "pattern": "^reference/" } } }
         }
       ]
+    },
+    "printed": {
+      "description": "The edition date exactly as printed, and the page it is printed on (page of the file; 1 for .md and .txt).",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["text", "page"],
+      "properties": {
+        "text": { "type": "string", "minLength": 4 },
+        "page": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "supersession": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["quote", "page"],
+      "properties": {
+        "quote": { "type": "string", "pattern": "[Ss]upersed|[Rr]eplaces|revision of" },
+        "page": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "subject": {
+      "description": "A subject the document covers. class: 1 the issuer's dedicated publication on the subject, 2 an official publication that covers it in passing or for another setting, 3 teaching or community material. outdated: evidence that the document should no longer be relied on for this subject.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["area", "class"],
+      "properties": {
+        "area": {
+          "enum": [
+          "first-aid", "trauma-care", "burns", "wound-care", "eye-injury", "cold-injury",
+          "heat-illness", "altitude-illness", "envenomation", "drowning", "infection", "medicines",
+          "obstetrics", "cbrn-medical", "radiation-protection", "triage", "caregiving",
+          "veterinary", "health-fitness", "water-treatment", "sanitation", "food-safety",
+          "food-preservation", "cooking", "butchering", "gardening", "livestock", "foraging",
+          "survival", "cold-weather", "avalanche", "land-navigation", "marine-navigation",
+          "weather", "radio-regulations", "radio-operations", "electronics", "power-energy",
+          "emergency-preparedness", "incident-management", "hazards", "hunting-fishing-rules",
+          "trapping", "wildlife", "tools", "building-repair", "vehicles", "textiles-leather",
+          "law-civics", "firearms", "tactical", "tak", "units-measurement"
+          ]
+        },
+        "class": { "enum": [1, 2, 3] },
+        "outdated": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["evidence"],
+          "properties": {
+            "evidence": { "type": "string", "minLength": 20 },
+            "cards": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" }
+            }
+          }
+        }
+      }
     },
     "trim": {
       "type": "object",

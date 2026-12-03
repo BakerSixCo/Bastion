@@ -6,3 +6,5 @@
 !/sources.schema.json
 !/kit.py
 !/test_kit.py
+!/currency_review.py
+!/historic_list.py

@@ -5,6 +5,8 @@ import importlib.util
 import io
 import json
 import re
+import shutil
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -103,6 +105,118 @@ class ManifestTest(unittest.TestCase):
         self.assertIn("CISA-AUXFOG-v1.1-kit-trim.pdf", expected)
         asset = HERE.parents[1] / "android/app/src/main/assets/library/historic.json"
         self.assertEqual(expected, json.loads(asset.read_text(encoding="utf-8")))
+
+
+MEDICAL = {
+    "first-aid", "trauma-care", "burns", "wound-care", "eye-injury", "cold-injury", "heat-illness",
+    "altitude-illness", "envenomation", "drowning", "infection", "medicines", "obstetrics",
+    "cbrn-medical", "triage", "caregiving",
+}
+
+
+def squash(text):
+    """Whitespace and dash differences do not count when looking for a publication number."""
+    return re.sub(r"\s", "", text).replace("\u2013", "-").replace("\u2014", "-").casefold()
+
+
+def edition_matches(edition, printed):
+    """The register's edition year is in the printed text, as 2025 or as in '7-1-25 Edition'."""
+    return edition[:4] in printed or re.search(r"[\u2013/-]" + edition[2:4] + r"\b", printed) is not None
+
+
+class RegisterTest(unittest.TestCase):
+    """The source register of docs/library-method.md: what each document says about itself."""
+
+    def setUp(self):
+        self.entries = list(kit.load_manifest().values())
+        self.own = [entry for entry in self.entries if entry["tier"] == "own"]
+
+    def test_every_own_document_is_classified(self):
+        cards = HERE.parents[1] / "tools/knowledge/cards"
+        for entry in self.own:
+            with self.subTest(file=entry["file"]):
+                subjects = entry.get("subjects")
+                self.assertTrue(subjects, "an own-tier document needs subjects with an authority class")
+                areas = [subject["area"] for subject in subjects]
+                self.assertEqual(len(areas), len(set(areas)), "a subject is listed once")
+                if MEDICAL & set(areas) and entry["id"] != "fake-entry":
+                    self.assertIn("audience", entry, "a document with a medical subject states its audience")
+                if "historic" in entry["flags"]:
+                    self.assertTrue(all("outdated" in subject for subject in subjects),
+                                    "a historic document is outdated for every subject")
+                for subject in subjects:
+                    for card in subject.get("outdated", {}).get("cards", []):
+                        self.assertTrue((cards / f"{card}.json").is_file(), f"no card {card}")
+
+    def test_printed_edition_agrees_with_edition_or_is_flagged(self):
+        for entry in self.entries:
+            printed = entry.get("editionPrinted")
+            if not printed or not entry["edition"]:
+                self.assertNotIn("edition-printed-differs", entry["flags"], entry["file"])
+                continue
+            with self.subTest(file=entry["file"]):
+                differs = not edition_matches(entry["edition"], printed["text"])
+                self.assertEqual(differs, "edition-printed-differs" in entry["flags"],
+                                 f"edition {entry['edition']} against printed {printed['text']!r}")
+
+    def test_quotes_are_in_the_documents(self):
+        docs = HERE / "docs"
+        pdftotext = shutil.which("pdftotext")
+        checked = 0
+        for entry in self.entries:
+            printed = entry.get("editionPrinted")
+            supersedes = entry.get("supersedes", [])
+            number = entry.get("pubNumber")
+            source = docs / entry["file"]
+            if not (printed or supersedes or number) or not source.is_file():
+                continue
+            needed = max([10] + [item["page"] for item in supersedes] + ([printed["page"]] if printed else []))
+            if source.suffix == ".pdf":
+                if not pdftotext:
+                    continue
+                text = subprocess.run(
+                    [pdftotext, "-q", "-enc", "UTF-8", "-f", "1", "-l", str(needed), str(source), "-"],
+                    capture_output=True, check=True).stdout.decode("utf-8", errors="replace")
+                pages = [" ".join(page.split()) for page in text.split("\f")]
+            else:
+                pages = [" ".join(source.read_text(encoding="utf-8", errors="replace").split())]
+            checked += 1
+            with self.subTest(file=entry["file"]):
+                for label, quote, page in (
+                        [("editionPrinted", printed["text"], printed["page"])] if printed else []) + [
+                        ("supersedes", item["quote"], item["page"]) for item in supersedes]:
+                    self.assertLessEqual(page, len(pages), f"{label}: no page {page}")
+                    self.assertIn(quote, pages[page - 1], f"{label}: not on page {page}")
+                if number:
+                    self.assertIn(squash(number), squash(" ".join(pages[:10])),
+                                  "pubNumber is not printed in the first 10 pages")
+        if not checked:
+            self.skipTest("kit documents or pdftotext are not on this machine; quotes not checked")
+
+    def test_schema_rejects_bad_register_fields(self):
+        schema = json.loads((HERE / "sources.schema.json").read_text(encoding="utf-8"))
+        good = KitTest.entry("manual.txt", b"data")
+        good.update({
+            "pubNumber": "TB FAKE 1",
+            "editionPrinted": {"text": "1 January 2026", "page": 1},
+            "supersedes": [{"quote": "This bulletin supersedes TB FAKE 1, dated 1 January 2000.", "page": 1}],
+            "audience": "lay",
+            "subjects": [{"area": "first-aid", "class": 2,
+                          "outdated": {"evidence": "Fictitious evidence for the test only.", "cards": ["fake-card"]}}],
+        })
+        validate_schema(good, schema["$defs"]["entry"], schema)
+        for field, bad in [
+                ("subjects", [{"area": "first-aid", "class": 4}]),
+                ("subjects", [{"area": "not-a-subject", "class": 1}]),
+                ("subjects", [{"area": "first-aid", "class": 1, "outdated": {}}]),
+                ("subjects", []),
+                ("supersedes", [{"quote": "An earlier edition exists.", "page": 1}]),
+                ("editionPrinted", {"text": "1 January 2026"}),
+                ("audience", "everyone"),
+        ]:
+            with self.subTest(field=field, bad=bad):
+                with self.assertRaises(AssertionError):
+                    validate_schema(dict(good, **{field: bad}), schema["$defs"]["entry"], schema)
 
 
 class KitTest(unittest.TestCase):
