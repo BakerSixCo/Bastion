@@ -243,9 +243,10 @@
     "--tokens-per-second",
     "3"
    ],
-   "approved": true,
+   "approved": false,
    "est_hours": 7.0,
-   "output": "C:/Users/owner/StudioProjects/Bastion-chatgpt4/tools/knowledge/pipeline/.mutation-private/local-reviewer-3/trial-mistral-small-3.2"
+   "output": "C:/Users/owner/StudioProjects/Bastion-chatgpt4/tools/knowledge/pipeline/.mutation-private/local-reviewer-3/trial-mistral-small-3.2",
+   "dropped": "12-02 21:30: the Vulkan driver reports 'device lost' while loading this model at any GPU layer count (28, 20, 4, even 0 with op offload); Phi-4 loads fine right after, so it is this model on the Arc 140V. CPU only (-dev none) works: 11 tokens/s prompt, 3 tokens/s output, so the 68-card trial would take about 1-1.5 days with iFixit paused, and the runner cannot pass -dev none yet."
   },
   {
    "id": "zim-enrich-ifixit",
