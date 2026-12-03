@@ -287,6 +287,11 @@ JDK 25 — set `JAVA_HOME` to the installed Temurin 21
 - Library documents: the docs folder (`Android/media/com.bastion.terminal/docs/`, kit `tools/kit/docs/`)
   is OWN; its `reference/` subfolder is REFERENCE (community or volunteer docs the owner kept, e.g. the
   Meshtastic user guide), by provenance (`SourceTier.REFERENCE_DOCS_PROVENANCE`). Only government works or material published free to share go in the kit.
+- **Gap fills (owner 2026-12-03, "We should have them"):** where no current government source covers a topic, the
+  best free non-government source fills it (REFERENCE tier), only if its licence lets us keep an offline copy and pass
+  copies on; free-to-read, all-rights-reserved material stays out. Checked list, storage plan and the publishers to ask
+  for permission (Hesperian requires it for any digital copy): `docs/kb-research/gapfill/`. Non-commercial licences
+  are on the build sheet's licensing watchlist.
 
 ## Sharing between phones (owner 2026-11-30)
 

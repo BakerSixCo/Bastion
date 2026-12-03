@@ -1,0 +1,1279 @@
+[
+ {
+  "topic": "Emergency & trauma care / First aid basics & CPR / CPR and AED",
+  "gap": "No free, current government-authored CPR/AED guideline. US guidance is the American Heart Association's (2025 guidelines); MedlinePlus's CPR articles are A.D.A.M. copyright; the NHS 'First aid' page now redirects to St John Ambulance; CDC points to Red Cross/AHA courses.",
+  "option": "American Heart Association 2025 CPR & ECC Guidelines (free to read, copyrighted, not redistributable); IFRC International First Aid, Resuscitation and Education Guidelines 2020 (free PDF, IFRC copyright)",
+  "notes": [
+   "Not for inclusion without owner OK. ATP 4-02.11 (2026) is the only public-domain current first-aid manual and is trauma-centred."
+  ],
+  "id": "G001"
+ },
+ {
+  "topic": "Emergency & trauma care / First aid basics & CPR / Lay first-aid manual",
+  "gap": "FEMA 'You Are the Help Until Help Arrives' could not be found: community.fema.gov does not resolve and ready.gov/until-help-arrives is 404; DHS's Stop the Bleed page is archived (last updated 04/21/2025) and has no manual. CERT Basic Training participant manual not located (fema.gov CERT page lists no downloads; ready.gov/cert 403).",
+  "option": "American College of Surgeons STOP THE BLEED course booklet (free PDF, ACS copyright)",
+  "notes": [
+   "Ready.gov Kiwix ZIM (2026-10, 2.06 GB) may still contain CERT material - check its contents."
+  ],
+  "id": "G002"
+ },
+ {
+  "topic": "Emergency & trauma care / Prolonged field care / Lay medical guide for days without a doctor",
+  "gap": "The UK Ship Captain's Medical Guide is now the 24th edition (MIN 718, published 20 December 2024) and is sold by TSO, not free; only the withdrawn 22nd edition is free under OGL. US 'The Ship's Medicine Chest and Medical Aid at Sea' (USPHS) and WHO 'International Medical Guide for Ships' (3rd ed.) were not checked this session. Special Operations Forces Medical Handbook: no free official edition was found on any issuer page checked (APD lists none).",
+  "option": "Hesperian 'Where There Is No Doctor' (free to read online; Hesperian open-copyright with conditions)",
+  "notes": [
+   "Borden 'Prolonged Care' (2025), 'Fieldcraft' series and JTS PCC CPGs cover the medic level; nothing current and free covers the untrained-layperson level."
+  ],
+  "id": "G003"
+ },
+ {
+  "topic": "Emergency & trauma care / Triage, casualty movement & evacuation / Civil EMS protocols and field triage",
+  "gap": "National Model EMS Clinical Guidelines are NASEMSO's (an association) though federally funded; ems.gov and nasemso.org refused automated access so version/date/licence are unverified. The 2021 National Guideline for the Field Triage of Injured Patients is ACS's; the last CDC edition is 2011.",
+  "option": "NASEMSO National Model EMS Clinical Guidelines (free PDF; NASEMSO copyright)",
+  "notes": [
+   "Owner decision needed on whether federally funded association guidelines count as 'government'."
+  ],
+  "id": "G004"
+ },
+ {
+  "topic": "Emergency & trauma care / Pediatric & special populations in emergencies / Pediatric trauma and obstetrics CPGs",
+  "gap": "The JTS index has no pediatric trauma, obstetric, anaphylaxis, rabies/animal-bite, chemical-burn or electrical-injury CPG (hints listed a Pediatric Trauma CPG: not on the index today). WHO children's books (Pocket Book 2013, ETAT 2016) are 'All rights reserved'.",
+  "option": "",
+  "notes": [
+   "Use Borden 'Pediatric Surgery and Medicine for Hostile Environments' (2nd ed.) and WHO-ICRC Basic Emergency Care (CC BY-NC-SA)."
+  ],
+  "id": "G005"
+ },
+ {
+  "topic": "Emergency & trauma care / Heat, cold, altitude, drowning, lightning / Lightning first aid, drowning rescue technique, cold-water survival",
+  "gap": "CDC lightning 'About' page and the NWS page give no first-aid procedure; CDC drowning pages are prevention only; USCG cold-water survival page returned 403; State of Alaska 'Cold Injuries Guidelines' URL guess was 404; US Navy Diving Manual page blocked (403).",
+  "option": "Wilderness Medical Society clinical practice guidelines (lightning, drowning, frostbite, hypothermia, altitude; free to read, journal copyright)",
+  "notes": [
+   "Re-check these issuer pages by hand; JTS Drowning Management ID64 (2025) covers resuscitation."
+  ],
+  "id": "G006"
+ },
+ {
+  "topic": "Emergency & trauma care / Bites, stings, envenomation, poisoning / Poison first aid and marine envenomation",
+  "gap": "HRSA Poison Help blocked (403); ATSDR Medical Management Guidelines URL guess 404 (not verified); no federal first-aid page found for jellyfish/stonefish/cone-snail stings apart from the Yellow Book chapter. healthdirect (Australia) covers them but forbids redistribution. WHO AFRO snakebite guideline (2010) not checked.",
+  "option": "",
+  "notes": [
+   "MedlinePlus per-poison articles are A.D.A.M. copyright."
+  ],
+  "id": "G007"
+ },
+ {
+  "topic": "Emergency & trauma care / Encyclopedia tier (all topics)",
+  "gap": "MedlinePlus is the natural encyclopedia source, but its Medical Encyclopedia (the step-by-step first-aid articles) is licensed A.D.A.M. content and its drug monographs are ASHP's: 'requires the written permission of the copyright owners' for reuse. Only the health-topic summaries are public domain.",
+  "option": "WikiMed / Wikipedia medicine ZIM (CC BY-SA) - already REFERENCE tier in BASTION",
+  "notes": [
+   "A phone owner may hold the Kiwix MedlinePlus ZIM for personal use; BASTION should not redistribute it or quote A.D.A.M. text in cards without permission."
+  ],
+  "id": "G008"
+ },
+ {
+  "topic": "Medicine without doctors / General medical encyclopedia",
+  "gap": "No government book is a true 'village health care handbook'. The US one-volume guide (Ship's Medicine Chest) is from 2003; the UK Ship Captain's Medical Guide 24th edition (20 December 2024) is NOT free ('Due to intellectual property included in the latest edition, the SCMG is not freely available from www.gov.uk'); Canada's FNIHB nursing guidelines have been moved behind the OneHealth portal; Queensland's Primary Clinical Care Manual could not be verified.",
+  "option": "Hesperian 'Where There Is No Doctor' (Hesperian open-copyright terms: free for non-commercial, not-for-profit use with conditions — read their current terms); MSF 'Clinical guidelines' and 'Essential drugs' (MSF, CC BY-NC-SA 4.0 by recollection — check); WikiMed ZIM (CC BY-SA)",
+  "notes": [
+   "Not for inclusion without owner OK. MSF's two guides are the strongest current non-government fit for diagnosis and dosing."
+  ],
+  "id": "G009"
+ },
+ {
+  "topic": "Medicine without doctors / General medical encyclopedia",
+  "gap": "MedlinePlus Medical Encyclopedia (over 4,000 articles) is A.D.A.M./Ebix content: '© 1997-2026 A.D.A.M. ... Any duplication or distribution of the information contained herein is strictly prohibited'. MedlinePlus drug pages are ASHP (AHFS) copyright; herb/supplement monographs are Natural Medicines copyright. The Kiwix MedlinePlus ZIM (2025-01, 1.8 GB) contains all of these.",
+  "option": "StatPearls on NCBI Bookshelf (StatPearls Publishing LLC, CC BY-NC-ND 4.0: may be redistributed unaltered, non-commercially) — clinician-level articles on nearly every condition",
+  "notes": [
+   "For a government-only library use the MedlinePlus health-topic XML (public domain), DailyMed, NIH institute pages and NIH ODS/NCCIH instead of the encyclopedia, drug and herb sections. StatPearls is hosted by NIH but is not a government work."
+  ],
+  "id": "G010"
+ },
+ {
+  "topic": "Medicine without doctors / Dentistry & oral health",
+  "gap": "No current free government guide teaches a lone non-dentist to diagnose toothache, drain an abscess, place a temporary filling or extract a tooth. NIDCR is prevention only; Army TC 8-20-1 (2017) is for dental assistants; ATP 4-02.19 Dental Services (07/31/2026) is unit doctrine; the Navy Hospital Corpsman manual's emergency dental chapter has no official public download.",
+  "option": "Hesperian 'Where There Is No Dentist' (Hesperian open-copyright terms, non-commercial)",
+  "notes": [
+   "Not for inclusion without owner OK."
+  ],
+  "id": "G011"
+ },
+ {
+  "topic": "Medicine without doctors / Pregnancy, childbirth, midwifery & newborn care",
+  "gap": "WHO guides assume a trained midwife and a facility. No government text is written for an untrained birth attendant at home.",
+  "option": "Hesperian 'A Book for Midwives' (Hesperian open-copyright terms, non-commercial)",
+  "notes": [
+   "Not for inclusion without owner OK. WHO's 'Essential newborn care course' (2nd ed.) was not checked — search budget ran out."
+  ],
+  "id": "G012"
+ },
+ {
+  "topic": "Medicine without doctors / Pharmacy: drugs, dosing, antibiotics, shelf life, essential medicines",
+  "gap": "No free, current, government formulary with adult and child doses in one book: WHO Model Formulary stopped at 2008 (children 2010). DailyMed has every label but is about 50 GB. FDA publishes no product-by-product shelf-life extension table (SLEP results belong to DoD and cover federal stockpiles only).",
+  "option": "MSF 'Essential drugs' (licence to check); BNF / BNF for Children (NICE, UK — free to read in the UK only, not redistributable)",
+  "notes": [
+   "South Africa's 'Standard Treatment Guidelines and Essential Medicines List' (National Department of Health — a government source, primary-care and hospital levels) is probably the best free government formulary-with-protocols; I could not verify its current edition or licence (URL guess returned 404; search budget ran out). Worth a follow-up."
+  ],
+  "id": "G013"
+ },
+ {
+  "topic": "Medicine without doctors / Chronic disease management (diabetes, hypertension, asthma, epilepsy, heart)",
+  "gap": "No government source addresses managing insulin-dependent diabetes, epilepsy or heart failure once the drug supply ends; all guidance assumes continuing supply. No VA/DoD guideline exists for epilepsy or heart failure.",
+  "option": "None found",
+  "notes": [
+   "WHO mhGAP-IG covers epilepsy treatment with four basic drugs; WHO PEN covers diabetes/heart/asthma with essential medicines only."
+  ],
+  "id": "G014"
+ },
+ {
+  "topic": "Medicine without doctors / Medicinal plants & supplements (government sources only)",
+  "gap": "Government sources (NCCIH, ODS, Forest Service) say what evidence exists and what is unsafe; none gives identification-to-preparation-to-dose instructions for medicinal plants. WHO's 'Monographs on selected medicinal plants' (vols 1-4, 1999-2009) do give dosage forms and doses but were not checked (licence likely 'all rights reserved').",
+  "option": "None recommended",
+  "notes": [
+   "Follow-up: verify WHO monographs on selected medicinal plants on who.int/iris."
+  ],
+  "id": "G015"
+ },
+ {
+  "topic": "Medicine without doctors / Eye, ear, skin",
+  "gap": "No verified free government field text on skin infections and infestations for non-specialists. Borden 'Military Dermatology' (1994) appears in the Borden series list but no download link was confirmed (site's TLS certificate failed for my fetch).",
+  "option": "DermNet (CC BY-NC-ND 3.0 NZ for text; image terms differ)",
+  "notes": [
+   "Not for inclusion without owner OK."
+  ],
+  "id": "G016"
+ },
+ {
+  "topic": "Medicine without doctors / Anatomy & physiology (teaching future clinicians)",
+  "gap": "Only one government anatomy course exists (NCI SEER, introductory). Nothing government-written at medical-school depth, and no government pathology, pharmacology or clinical-examination textbook.",
+  "option": "OpenStax 'Anatomy and Physiology 2e' (CC BY 4.0); OpenStax 'Microbiology', 'Pharmacology for Nurses', 'Clinical Nursing Skills' (CC BY 4.0); StatPearls (CC BY-NC-ND 4.0)",
+  "notes": [
+   "OpenStax CC BY permits redistribution; owner OK needed because it is not a government source."
+  ],
+  "id": "G017"
+ },
+ {
+  "topic": "Medicine without doctors / Surgery, anesthesia & nursing in low-resource settings",
+  "gap": "WHO's only full surgical/anaesthesia manual is from 2003 and 'all rights reserved'. The Special Operations Forces Medical Handbook (2nd ed.) is listed in the GPO bookstore only as sold-out CD-ROM / unavailable ePub — no free official download found. Navy Hospital Corpsman manual (NAVEDTRA 14295B): no official public download found.",
+  "option": "'Primary Surgery' (Maurice King; free online via Global-HELP, licence to check); ICRC 'War Surgery' vols 1-2 (ICRC, free PDF, ICRC copyright)",
+  "notes": [
+   "Not for inclusion without owner OK. ICRC is an international organisation but not intergovernmental."
+  ],
+  "id": "G018"
+ },
+ {
+  "topic": "Medicine without doctors / Elder care, disability, palliative care",
+  "gap": "No government bedside palliative-care handbook with doses for the lay carer; WHO's guides are for planners. NIA pages could not be fetched (HTTP 405). WHO ICOPE (integrated care for older people) handbook not checked.",
+  "option": "Hesperian 'Disabled Village Children' and 'Helping Health Workers Learn' (Hesperian terms)",
+  "notes": [
+   "NCI PDQ supportive-care summaries are the best government substitute for symptom control."
+  ],
+  "id": "G019"
+ },
+ {
+  "topic": "Medicine without doctors / Remote medicine (Antarctic, wilderness)",
+  "gap": "No public government Antarctic or expedition medical manual was found or checked.",
+  "option": "None checked",
+  "notes": [
+   "Search budget ran out before this hint could be examined."
+  ],
+  "id": "G020"
+ },
+ {
+  "topic": "Public health, water & sanitation / Humanitarian minimum standards (water quantities, shelter space, camp layout)",
+  "gap": "The standard reference, the Sphere Handbook (2018), is published by a non-government association. Government-body substitutes exist only in part: UNHCR's Emergency Handbook entry is marked 'outdated and under revision' and both UNHCR items have no open licence shown.",
+  "option": "The Sphere Handbook: Humanitarian Charter and Minimum Standards in Humanitarian Response, 4th edition 2018, Sphere Association (licence believed Creative Commons non-commercial no-derivatives — not checked today)",
+  "notes": [
+   "Not for inclusion without owner OK. Shelter space and camp layout numbers were not verified in any government source in this pass (UNHCR handbook shelter and site-planning entries were not opened)."
+  ],
+  "id": "G021"
+ },
+ {
+  "topic": "Public health, water & sanitation / Sanitation: latrines, sewage, septic, greywater, solid waste",
+  "gap": "No current US federal guide to building a household latrine or emergency toilet was found. The best government-body sources are WHO's 1992 on-site sanitation guide (all rights reserved), WHO Technical Notes 13–14 (2013) and Army ATP 4-25.12 / TB MED 593 (military field devices).",
+  "option": "Compendium of Sanitation Systems and Technologies, 2nd ed., Eawag (Swiss federal research institute — arguably foreign-government; licence not checked); WEDC Loughborough latrine guides",
+  "notes": [
+   "Eawag is a Swiss federal institute, so the owner may accept it as 'foreign government'. Greywater reuse and composting toilets have no verified government guide here."
+  ],
+  "id": "G022"
+ },
+ {
+  "topic": "Public health, water & sanitation / Community water systems & treatment engineering (slow sand filters, chlorination, distribution)",
+  "gap": "The hinted USAID 'Water for the World' technical notes (1982) could not be reached: dec.usaid.gov does not resolve (DNS failure on 2026-12-02) and searches of usaid.gov returned nothing. No current US federal construction guide for slow sand filters or gravity-flow systems was verified.",
+  "option": "CAWST Biosand Filter construction manuals (licence believed Creative Commons — not checked); mirrors of 'Water for the World' on third-party sites (public domain text, unverified copies)",
+  "notes": [
+   "WHO's 2025 Compendium of drinking-water systems and technologies fills most of this at description level. EPA small-system and slow-sand documents (NEPIS) were not searched — search budget ran out."
+  ],
+  "id": "G023"
+ },
+ {
+  "topic": "Public health, water & sanitation / Hygiene & handwashing, soap",
+  "gap": "No government source found for making soap, or for low-water handwashing devices (tippy tap) beyond a CDC poster section that was not opened.",
+  "option": "None verified",
+  "notes": [
+   "Soap making may be covered by the crafts/chemistry slice (extension publications)."
+  ],
+  "id": "G024"
+ },
+ {
+  "topic": "Public health, water & sanitation / Water sources, wells, springs, rainwater, storage",
+  "gap": "Rainwater catchment: no government guide verified (CDC's drinking-water hub lists no rainwater page; EPA rainwater material not searched). Hand pumps: none verified. TM 3-34.49 (well drilling) has no public PDF on the Army site — it sits behind Navy registration.",
+  "option": "Texas Water Development Board 'Texas Manual on Rainwater Harvesting' (US state agency — allowed if verified; not checked today)",
+  "notes": [
+   "Other Peace Corps water manuals in the hint (water purification/distribution/sewage; rural water projects) were not individually checked; ERIC (eric.ed.gov) hosts the Peace Corps ICE series and search there returned several."
+  ],
+  "id": "G025"
+ },
+ {
+  "topic": "Public health, water & sanitation / Water science (hydrology, water quality testing)",
+  "gap": "USGS Water Science School could not be verified today (usgs.gov timed out three times). No government how-to for field bacteriological testing without a lab was found beyond WHO Technical Note 11 (chlorine) and the WHO sanitary inspection packages.",
+  "option": "None verified",
+  "notes": [
+   "Retry usgs.gov; the site must be captured (no ZIM)."
+  ],
+  "id": "G026"
+ },
+ {
+  "topic": "Public health, water & sanitation / Vector & pest control (mosquitoes, ticks, rodents, flies, lice, bed bugs)",
+  "gap": "AFPMB Technical Guide 24 (Contingency Pest Management / Pesticide Usage Guide, August 2021) is restricted to CAC holders. The AFPMB site uses a DoD certificate chain that ordinary clients reject, so its list page could not be fetched; dates come from search results on acq.osd.mil.",
+  "option": "None needed — the public AFPMB guides and CDC/EPA pages cover the topic",
+  "notes": [
+   "WHO vector-control manuals (for example 'Vector control: methods for use by individuals and communities', 1997) were not checked."
+  ],
+  "id": "G027"
+ },
+ {
+  "topic": "Public health, water & sanitation / Offline packaging (Kiwix)",
+  "gap": "No Kiwix ZIM of CDC, WHO, EPA, FEMA or USGS content was found: the Kiwix catalogue search for 'cdc' returned 0 entries. The only water ZIM is 'Water Treatment Library' (zimgit-water_en, 2024-08, 20 MB), a third-party compilation whose contents and licences were not inspected.",
+  "option": "Kiwix 'Water Treatment Library' zimgit-water_en_2024-08.zim (20 MB; contents unverified); Appropedia ZIM (CC BY-SA, already REFERENCE tier in the app)",
+  "notes": [
+   "Everything in this slice is PDF download or page capture."
+  ],
+  "id": "G028"
+ },
+ {
+  "topic": "Hazards & disasters / Landslides & avalanches / Avalanches",
+  "gap": "No complete federal avalanche-safety reference confirmed. Ready.gov has a short page and sheet. The Forest Service National Avalanche Center pages could not be found (fs.usda.gov URLs tried returned 404); avalanche.org (HTTP 200, has an 'Avalanche Encyclopedia') is a partnership of the USFS National Avalanche Center with the non-government American Avalanche Association.",
+  "option": "avalanche.org Avalanche Encyclopedia and safety tutorial (American Avalanche Association + USFS NAC; licence not stated - not for inclusion without owner OK)",
+  "notes": [
+   "A foreign-government option worth checking: Avalanche Canada is non-government; Parks Canada has little. Not checked."
+  ],
+  "id": "G029"
+ },
+ {
+  "topic": "Hazards & disasters / Community response (CERT, ICS/NIMS, damage assessment, light search & rescue) / Search and rescue markings and field guides",
+  "gap": "FEMA's US&R page (last updated October 28, 2026) links no US&R Field Operations Guide or structure-marking document; the USFA ICS Field Operations Guide and FEMA ICS Resource Center could not be reached (training.fema.gov HTTP 522).",
+  "option": "FIRESCOPE Field Operations Guide ICS 420-1 (California state programme, i.e. us-state, not non-government) - not checked",
+  "notes": [
+   "CERT manual Unit 5/6 covers light search and rescue and markings and is verified."
+  ],
+  "id": "G030"
+ },
+ {
+  "topic": "Hazards & disasters / Wildfire (evacuation, home defense, smoke) / Homeowner evacuation checklist",
+  "gap": "No single federal 'Ready, Set, Go' homeowner booklet confirmed; CAL FIRE (us-state) and the IAFC programme (non-government) publish it. NWCG PMS 210 (Wildland Fire Incident Management Field Guide) page returned 404 and NWCG says publications are under revision.",
+  "option": "IAFC Ready, Set, Go! Personal Wildland Fire Action Guide (not for inclusion without owner OK)",
+  "notes": [
+   "CAL FIRE readyforwildfire.org would be an allowed us-state source; not checked."
+  ],
+  "id": "G031"
+ },
+ {
+  "topic": "Hazards & disasters / Earthquakes and Volcanoes / USGS web pages",
+  "gap": "www.usgs.gov was down (504 / no response) for every request on 2026-12-02, so the Earthquake Hazards and Volcano Hazards program pages, earthquake FAQs and landslide preparedness page are unverified. pubs.usgs.gov and volcanoes.usgs.gov worked.",
+  "option": "",
+  "notes": [
+   "Re-check when the site is up; also look for a newer USGS/partner replacement for GIP 15 (2005)."
+  ],
+  "id": "G032"
+ },
+ {
+  "topic": "CBRN & hazardous materials / Expedient fallout shelters, radiation meters & long-term post-attack survival / Legacy civil-defense publications",
+  "gap": "FEMA/DCPA civil-defense publications (H-20 'Protection in the Nuclear Age', H-14 'In Time of Emergency', CPG 2-17 radiological defense, TR-87 shelter standards, FEMA 160 'Recovery from Nuclear Attack') were not found on fema.gov, training.fema.gov, govinfo, hsdl.org, OSTI or DTIC in one issuer-restricted search; the search budget ran out before a second attempt.",
+  "option": "Scans on private archive sites (public-domain federal text, but third-party hosting - provenance must be checked)",
+  "notes": [
+   "The ORNL reports on OSTI (NWSS, KFM, shelter handbook) are verified and cover the same ground better."
+  ],
+  "id": "G033"
+ },
+ {
+  "topic": "CBRN & hazardous materials / Chemical agents & toxic industrial chemicals / USAMRICD handbooks",
+  "gap": "USAMRICD 'Medical Management of Chemical Casualties Handbook' (5th ed., 2014 per a Borden citation) and 'Field Management of Chemical Casualties Handbook' have no download link on usamricd.health.mil (Products and Training pages show none).",
+  "option": "",
+  "notes": [
+   "Use ATP 4-02.85, the JTS CBRN CPGs and the Borden 'Field Management of Chemical and Biological Casualties Handbook' instead."
+  ],
+  "id": "G034"
+ },
+ {
+  "topic": "CBRN & hazardous materials / Biological threats & pandemics / CDC bioterrorism agent pages",
+  "gap": "https://www.cdc.gov/bioterrorism/index.html returned 404 and emergency.cdc.gov now redirects to www.cdc.gov/emergency/index.html, which has no bioterrorism section or agent A-Z list. Agent information now sits only under each disease's own CDC site (anthrax, plague, smallpox...).",
+  "option": "",
+  "notes": [
+   "USAMRIID Blue Book 10th edition (verified) fills this for clinicians; a public-level per-agent source needs a per-disease capture from cdc.gov."
+  ],
+  "id": "G035"
+ },
+ {
+  "topic": "CBRN & hazardous materials / Decontamination & personal protection (masks, respirators) / Improvised respiratory protection for the public",
+  "gap": "No current federal document on improvised or expedient respiratory protection for the public was confirmed; NIOSH respirator pages were unreachable (403/404).",
+  "option": "",
+  "notes": [
+   "Nuclear War Survival Skills and the AirNow smoke guide touch on it; re-check NIOSH."
+  ],
+  "id": "G036"
+ },
+ {
+  "topic": "Survival & fieldcraft / Wild food: edible plants, trapping, fishing",
+  "gap": "No current government guide to identifying edible wild plants was found. ATP 3-50.21 has plant material; the Forest Service ethnobotany pages are background only; USDA PLANTS has no edibility data. State Extension foraging guides were not located (search budget ran out).",
+  "option": "None named: regional field guides are commercial and copyrighted. Not for inclusion without owner OK.",
+  "notes": [
+   "Edibility of a particular specimen cannot be settled by text (BASTION's IDENTIFY rule); treat this gap as acceptable rather than fill it with weak sources."
+  ],
+  "id": "G037"
+ },
+ {
+  "topic": "Survival & fieldcraft / Dangerous wildlife, poisonous plants & fungi / poisonous plants",
+  "gap": "USDA ARS Poisonous Plant Research site shows 'Website Update in Progress'; the page for 'Plants Poisonous to Livestock in the Western States' (Bulletin 415) returned 404 and the bulletin was not found. FDA Poisonous Plant Database and the NIOSH poisonous-plants page were not reachable/checked.",
+  "option": "None named.",
+  "notes": [
+   "Retry ars.usda.gov later; check NIOSH 'Outdoor Workers' sibling pages (poisonous plants, insects, spiders) in a browser."
+  ],
+  "id": "G038"
+ },
+ {
+  "topic": "Survival & fieldcraft / Hunting, game care & field dressing",
+  "gap": "No free federal field-dressing guide was verified. USDA FSIS game page blocked automated access. Penn State's guide is sold ($1.25) and copyrighted; Alaska's pages are State copyright. No hunter-education manual from a government was verified (the common ones are produced by a non-government publisher for the states).",
+  "option": "IHEA-USA / Kalkomey 'Today's Hunter' state manuals (copyrighted, not shareable). Not for inclusion without owner OK.",
+  "notes": [
+   "Ask Alaska ADF&G for permission, or use FSIS text (public domain) once fetched by hand."
+  ],
+  "id": "G039"
+ },
+ {
+  "topic": "Transport & navigation / Celestial & marine navigation / Nautical Almanac",
+  "gap": "The Nautical Almanac and Air Almanac are sold through the Government Publishing Office; USNO's site mentions no free PDF. Without an almanac for the year, sextant sights cannot be reduced.",
+  "option": "None recommended. Bowditch (free) contains long-term almanac methods; USNO's online celestial navigation data service is free but needs a connection.",
+  "notes": [
+   "Option: pre-generate and store USNO celestial navigation tables for chosen dates, or compute ephemerides in code. Owner decision."
+  ],
+  "id": "G040"
+ },
+ {
+  "topic": "Transport & navigation / Vehicle maintenance & repair; Engines",
+  "gap": "TM 9-8000 is active but login-only on APD. Navy NAVEDTRA courses (Construction Mechanic Basic/Advanced, Engineman, Basic Machines) could not be checked: no official public index was reached and the hint numbers are unverified. No government small-engine repair text and no NHTSA maintenance page were verified (nhtsa.gov blocked automated access).",
+  "option": "Third-party scans of TM 9-8000 and NAVEDTRA courses (US federal works, but mirrors — edition and completeness unverified). Not for inclusion without owner OK.",
+  "notes": [
+   "FAA AMT Powerplant and General handbooks (2023) are the best verified free government engine/workshop texts in the meantime."
+  ],
+  "id": "G041"
+ },
+ {
+  "topic": "Transport & navigation / Fuels & lubricants: storage, stabilisation, substitutes",
+  "gap": "No verified government guide on storing gasoline and diesel at home or farm scale (storage life, stabilisers, containers). Extension fuel-storage publications were not located; EPA/USFA pages not checked.",
+  "option": "None named.",
+  "notes": [
+   "Next step: find one land-grant Extension 'farm fuel storage' bulletin and the AFDC/NREL biodiesel and ethanol handling guides."
+  ],
+  "id": "G042"
+ },
+ {
+  "topic": "Transport & navigation / Bicycles, pack animals & carts",
+  "gap": "No government bicycle repair source exists as far as checked. The current pack-animal manual (ATP 3-18.13, 2024) is login-only. Forest Service pack-stock publications and FAO / Peace Corps animal-traction manuals were not located in this session.",
+  "option": "Park Tool repair help and Sheldon Brown's site (both copyrighted, not shareable); WikiHow/iFixit bicycle guides (iFixit is CC BY-NC-SA and already has a Kiwix ZIM). Not for inclusion without owner OK.",
+  "notes": [
+   "FAO draught-animal and Peace Corps 'Animal Traction' manuals are worth a follow-up search."
+  ],
+  "id": "G043"
+ },
+ {
+  "topic": "Survival & fieldcraft / Environments / sea survival; Seamanship",
+  "gap": "USCG Boat Crew Handbooks (BCH 16114.2/.3/.4) have no reachable official download page; uscg.mil sites refuse automated requests. Edition (December 2017) rests on a USCG bulletin and Auxiliary mirrors.",
+  "option": "Coast Guard Auxiliary District 7 site copies (mirror of a federal work).",
+  "notes": [
+   "Owner to fetch from the USCG directives site in a browser and confirm the date on the cover."
+  ],
+  "id": "G044"
+ },
+ {
+  "topic": "Survival & fieldcraft / Lost person, signalling & search and rescue",
+  "gap": "Land SAR Addendum (2011) and the Coast Guard Addendum (16130.2H) could not be opened; dates unconfirmed. The NPS Technical Rescue Handbook (rope rescue) was not looked for.",
+  "option": "None named.",
+  "notes": [
+   "Open the dco.uscg.mil SAR Manuals page by hand."
+  ],
+  "id": "G045"
+ },
+ {
+  "topic": "Food & agriculture / Animal health & veterinary care",
+  "gap": "No current free government veterinary manual with diagnoses and drug doses. FAO's 1994 primary animal health manual is 'all rights reserved' and dated; APHIS covers reportable disease and biosecurity, not treatment.",
+  "option": "Merck Veterinary Manual online (copyright Merck & Co., free to read, not redistributable); 'Where There Is No Animal Doctor' (Christian Veterinary Mission, priced)",
+  "notes": [
+   "Not for inclusion without owner OK. Ask FAO for permission on the 1994 manual; it is the best fit."
+  ],
+  "id": "G046"
+ },
+ {
+  "topic": "Food & agriculture / Dairy, slaughter, butchering & meat inspection",
+  "gap": "No current free government how-to for home dairy (cheese, butter, yoghurt) or for home slaughter of pigs, sheep, goats and poultry was verified. The old USDA Farmers' Bulletins (2209 beef, 2265 pork, 2264 lamb; hint numbers unchecked) are public domain but could not be located on NAL today. FAO 'Village milk processing' and 'Small-scale sausage production' could not be located (FAO repository blocked automated access and the search budget ran out).",
+  "option": "None recommended yet",
+  "notes": [
+   "Next step: look up the Farmers' Bulletins on NAL Digital Collections (search.nal.usda.gov) and the FAO titles on openknowledge.fao.org from a browser."
+  ],
+  "id": "G047"
+ },
+ {
+  "topic": "Food & agriculture / Food preservation: canning, drying, fermenting, curing, smoking, root cellars",
+  "gap": "No current government guide to preserving meat by dry-curing or cold-smoking at home (FSIS covers hot smoking and jerky only; NCHFP's curing and smoking section is the nearest). No current federal root-cellar construction guide: the USDA Home and Garden Bulletin on storing vegetables and fruits in basements, cellars, outbuildings and pits is old and was not located today.",
+  "option": "None recommended",
+  "notes": [
+   "FAO Animal Production and Health Paper 79 fills the meat gap if FAO grants permission."
+  ],
+  "id": "G048"
+ },
+ {
+  "topic": "Food & agriculture / Grain & food storage, milling & baking",
+  "gap": "No government source found for milling grain by hand or small mill, or for baking bread from whole grain without commercial yeast. Utah State Extension pages cover storage and using stored wheat only.",
+  "option": "Appropedia (CC BY-SA 4.0; Kiwix ZIM appropedia_en_all_maxi_2026-02, 582 MB) and the CD3WD collection (Kiwix ZIM cd3wdproject.org_en_all, 2026-11, 573 MB; mixed copyrights, many FAO, Peace Corps, GTZ and VITA books)",
+  "notes": [
+   "Not for inclusion without owner OK. CD3WD contains many of the FAO and Peace Corps titles listed here but its right to redistribute them is unclear."
+  ],
+  "id": "G049"
+ },
+ {
+  "topic": "Food & agriculture / Beekeeping",
+  "gap": "The only full federal handbook (AH 335, 1980) pre-dates Varroa mites, so its disease and pest chapters are unsafe to rely on. Penn State's 'Beekeeping Basics' is priced ($25), not free.",
+  "option": "Honey Bee Health Coalition 'Tools for Varroa Management' (free PDF, copyright Keystone Policy Center)",
+  "notes": [
+   "FAO 'Good beekeeping practices for sustainable apiculture' (2021, listed on the NAL beekeeping page) is the likely government fix; its licence (probably CC BY-NC-SA 3.0 IGO) was not checked."
+  ],
+  "id": "G050"
+ },
+ {
+  "topic": "Food & agriculture / Livestock & poultry husbandry (cattle, goats, sheep, pigs, chickens, rabbits)",
+  "gap": "No single current free government husbandry manual per species for cattle, goats, sheep and pigs was verified; coverage is by 1980s Peace Corps manuals plus scattered extension pages. Peace Corps swine manual from the hints was not found in ERIC.",
+  "option": "None recommended",
+  "notes": [
+   "Candidates to check next: Langston University (land-grant) web-based goat handbook; FAO 'Better Farming Series' (could not be located today); state extension small-ruminant and swine handbooks."
+  ],
+  "id": "G051"
+ },
+ {
+  "topic": "Food & agriculture / Emergency food supplies & rationing",
+  "gap": "No verified government source on rationing or minimum-calorie planning for a long emergency. FEMA 477 'Food and Water in an Emergency' is no longer linked from Ready.gov and the old fema.gov PDF address returned 403.",
+  "option": "Sphere Handbook 2018 (CC BY-NC-ND; food security and nutrition standards)",
+  "notes": [
+   "Check WHO/UNHCR/WFP 'The management of nutrition in major emergencies' (WHO, 2000) and UNHCR/WFP ration guidance from a browser; not checked today."
+  ],
+  "id": "G052"
+ },
+ {
+  "topic": "Food & agriculture / Climate, seasons & planting calendars (hardiness zones, frost dates)",
+  "gap": "No national government planting calendar exists; vegetable planting dates are published state by state by Cooperative Extension.",
+  "option": "None needed",
+  "notes": [
+   "Pick the extension planting guide for each state the owner operates in, and pair it with the NCEI station freeze dates."
+  ],
+  "id": "G053"
+ },
+ {
+  "topic": "Food & agriculture / Draft animals, hand tools & small-farm mechanisation",
+  "gap": "FAO 'Draught animal power manual' and any government hand-tool manual could not be located today. Only Peace Corps 'Animal Traction' (1982) is verified.",
+  "option": "Tillers International guides (non-profit, priced or free PDFs; licence varies)",
+  "notes": [
+   "Peace Corps 'Remote Areas Development Manual' R-36 (ERIC ED242881, 1981) exists and may cover tools; not opened."
+  ],
+  "id": "G054"
+ },
+ {
+  "topic": "Materials & manufacturing / Textiles: fibre, spinning, weaving, sewing, clothing & footwear repair",
+  "gap": "No current government source found for hand spinning, weaving, loom building, knitting, dyeing or shoemaking. Found: extension sewing and clothing-care guides (NMSU), the USDA Cotton Ginners Handbook (no free file found), and ILO technical memoranda on weaving and footwear that are not online at ilo.org.",
+  "option": "Appropedia (ZIM appropedia_en_all_maxi_2026-02, about 555 MB, CC BY-SA 4.0); Project Gutenberg technology shelf (Kiwix ZIM gutenberg_en_lcc-t_2026-03, 12 GB, public-domain texts of the 'Cyclopedia of Textile Work' era); 1911 Encyclopaedia Britannica articles (public domain); Practical Action technical briefs (free to read, (c) Practical Action).",
+  "notes": [
+   "Not for inclusion without the owner's OK. USDA Home and Garden Bulletins on sewing (HG 59, HG 107) are public domain but I could not reach a USDA host for them."
+  ],
+  "id": "G055"
+ },
+ {
+  "topic": "Materials & manufacturing / Ceramics, pottery, glass & refractories",
+  "gap": "No government how-to found for pottery, kilns, glazes, glassmaking or refractories. Only brick: ILO TM 6 (full text not online) and stabilised soil blocks (UN-Habitat, verified). NPS Conserve O Grams cover care of ceramics and glass only.",
+  "option": "Appropedia ZIM (CC BY-SA 4.0); Project Gutenberg technology ZIM (public domain, e.g. Binns 'The Potter's Craft', 1910); CD3WD collection (mixed copyrights, unclear licence); 1911 Britannica 'Ceramics', 'Glass' (public domain).",
+  "notes": [
+   "Not for inclusion without the owner's OK. UNIDO small-scale glass/lime/foundry manuals from the hint were not looked for on unido.org."
+  ],
+  "id": "G056"
+ },
+ {
+  "topic": "Materials & manufacturing / Paper, ink, printing & bookbinding",
+  "gap": "No government source found for making paper by hand, building or running a press, or binding a book. Found: NBS ink circulars (formulas), GPO Style Manual (composition rules), NPS and Library of Congress care leaflets. GPO's apprentice texts ('Theory and Practice of Bookbinding', 'Presswork', 'Composition') were not looked up on govinfo.",
+  "option": "Project Gutenberg ZIM (public domain, e.g. Cockerell 'Bookbinding and the Care of Books', 1901; De Vinne 'The Practice of Typography'); Appropedia (CC BY-SA 4.0); 1911 Britannica 'Paper', 'Printing', 'Bookbinding'.",
+  "notes": [
+   "Not for inclusion without the owner's OK. The Forest Products Laboratory site (papermaking and pulp reports) was down (502) all session."
+  ],
+  "id": "G057"
+ },
+ {
+  "topic": "Materials & manufacturing / Metallurgy: ores, smelting, iron & steel, non-ferrous, foundry/casting",
+  "gap": "No government source found for small-scale smelting (bloomery, cupola), foundry practice or pattern-making. Found: DOE Material Science handbook (theory), NBS Monograph 88 (heat treatment), USGS commodity data. The Navy 'Foundry Manual' and the Molder/Patternmaker rate manuals have no public official host.",
+  "option": "Appropedia; Open Source Ecology wiki (CC BY-SA 4.0; induction furnace and foundry pages); Project Gutenberg technology ZIM (public-domain foundry and metallurgy texts); CD3WD (mixed copyrights). Gingery's 'Charcoal Foundry' books are in copyright - not free.",
+  "notes": [
+   "Not for inclusion without the owner's OK. US Bureau of Mines bulletins on iron and lime exist as scans on UNT/HathiTrust (not issuer hosts); none was confirmed on a .gov host."
+  ],
+  "id": "G058"
+ },
+ {
+  "topic": "Materials & manufacturing / Blacksmithing, forging & heat treatment",
+  "gap": "Government coverage exists but with defects: FAO 88/1 and 88/2 are online only as HTML under 'all rights reserved' (permission needed to redistribute); 88/3 was not found; the Peace Corps trainer's manual has no file on ERIC.",
+  "option": "Project Gutenberg ZIM (public domain: Drew 'Farm Blacksmithing' 1901; Holmstrom 'Modern Blacksmithing' 1904; Bacon 'Forge-Practice'); Appropedia (CC BY-SA 4.0).",
+  "notes": [
+   "Not for inclusion without the owner's OK. Ask FAO (copyright@fao.org) for permission for 88/1-88/3."
+  ],
+  "id": "G059"
+ },
+ {
+  "topic": "Materials & manufacturing / Leather & tanning; rope & cordage",
+  "gap": "No current government tanning guide. Found: FAO flaying/curing (1955) and a 2009 overview, NMSU pelt preparation, a 1937 Texas extension bulletin; USDA FB 1334 and FAO 'Rural tanning techniques' were not found on issuer hosts. Nothing government on making rope from fibre (Army TM 3-34.86 covers using rope, knots and splices).",
+  "option": "Appropedia (CC BY-SA 4.0: tanning, ropemaking); Project Gutenberg ZIM (public-domain leather and cordage texts; 'Henley's Twentieth Century Formulas'); Practical Action briefs on tanning and rope ((c) Practical Action).",
+  "notes": [
+   "Not for inclusion without the owner's OK. NMSU Guide L-103 (tanning deer hides) has been withdrawn from the NMSU site."
+  ],
+  "id": "G060"
+ },
+ {
+  "topic": "Materials & manufacturing / Woodworking & joinery",
+  "gap": "No government text on furniture joinery or bench woodworking beyond Army TM 3-34.47 Carpentry and the FPL Wood Handbook (materials, adhesives); HSE covers machine safety only.",
+  "option": "Project Gutenberg ZIM (public domain: Fairham 'Woodwork Joints'; Griffith 'Essentials of Woodworking'; Noyes 'Handwork in Wood'); Appropedia (CC BY-SA 4.0).",
+  "notes": [
+   "Not for inclusion without the owner's OK."
+  ],
+  "id": "G061"
+ },
+ {
+  "topic": "Materials & manufacturing / Basic industrial chemistry: soap, lye, lime, charcoal, potash, acids, alkalis, salt, glue, tanning agents, fertilizer",
+  "gap": "Government sources are historical and descriptive (NBS Circulars 30 and 62; FAO charcoal papers). Nothing government gives safe small-scale procedures for lye from ash, potash, acids, soda, salt works or glue.",
+  "option": "'Henley's Twentieth Century Formulas' and other public-domain formularies in the Project Gutenberg ZIM; Appropedia (CC BY-SA 4.0); Wikipedia ZIM for chemistry background (CC BY-SA).",
+  "notes": [
+   "Not for inclusion without the owner's OK. Any formulary content is hazardous-chemistry text and would need the card pipeline's safety review before it is quoted."
+  ],
+  "id": "G062"
+ },
+ {
+  "topic": "Shelter, construction & civil works / Rigging, lifting & hoisting",
+  "gap": "The free federal standards (DOE-STD-1090-2020, NAVFAC P-307) defer to ASME B30 for sling capacity tables, which is not free. Army TM 3-34.86 (2012) remains the only free government source with full rope, tackle and gin-pole tables.",
+  "option": "None needed if TM 3-34.86 and the older DOE-STD-1090-2011 (full tables, still on energy.gov) are kept.",
+  "notes": [
+   "Keep DOE-STD-1090-2011 beside the 2020 edition, labelled superseded."
+  ],
+  "id": "G063"
+ },
+ {
+  "topic": "Shelter, construction & civil works / Emergency & transitional shelter; repairs after disaster",
+  "gap": "Government/intergovernmental coverage is thin on construction detail: the UNHCR handbook entry is marked outdated and under revision, and the minimum standards it cites are Sphere's (non-government). The IFRC/Oxfam 'Plastic Sheeting' guide and Shelter Centre's 'Transitional Shelter Guidelines' are non-government.",
+  "option": "The Sphere Handbook 2018 (free PDF/EPUB at spherestandards.org; Creative Commons licence, exact terms not read today); IFRC/Oxfam 'Plastic Sheeting' (free, (c) IFRC/Oxfam); Shelter Centre/IOM 'Transitional Shelter Guidelines' (free, (c) Shelter Centre).",
+  "notes": [
+   "Not for inclusion without the owner's OK. Licence strings for these three were not read today."
+  ],
+  "id": "G064"
+ },
+ {
+  "topic": "Shelter, construction & civil works / Heating, stoves, chimneys, insulation & ventilation",
+  "gap": "No current government how-to for building a masonry chimney, fireplace or masonry heater; USDA Farmers' Bulletin 1889 was not reachable on a USDA host. EPA Burn Wise is frozen (see the first part of this slice).",
+  "option": "Appropedia (rocket stoves, masonry heaters; CC BY-SA 4.0). NFPA 211 is not free.",
+  "notes": [
+   "Not for inclusion without the owner's OK."
+  ],
+  "id": "G065"
+ },
+ {
+  "topic": "Materials & manufacturing / Geology, prospecting, mining & quarrying; mineral identification",
+  "gap": "USGS has no current mineral-identification field key; the best government material is from state geological surveys (Kentucky, Pennsylvania, Utah found). MRDS is a web database: usable offline only after converting its download on a PC.",
+  "option": "Wikipedia ZIM (mineral articles, CC BY-SA). mindat.org is not openly licensed.",
+  "notes": [
+   "Pick the state-survey guides for the owner's own region."
+  ],
+  "id": "G066"
+ },
+ {
+  "topic": "Shelter, construction & civil works / Plumbing, pipefitting & building water supply",
+  "gap": "No free model plumbing code: UFC 3-420-01 amends the International Plumbing Code, which is not free. Practical free coverage = Army TM 3-34.70, HUD Rehab Guide vol. 8, Healthy Housing Reference Manual, Peace Corps R-29.",
+  "option": "None recommended.",
+  "notes": [],
+  "id": "G067"
+ },
+ {
+  "topic": "Materials & manufacturing / Machining & machine tools (lathe, mill, drill), metrology",
+  "gap": "The Navy Machinery Repairman manual has no public official host; the free thread standard is the 1969 NBS H28 (current ASME B1 is not free).",
+  "option": "South Bend 'How to Run a Lathe' (early editions public domain; check each edition); Project Gutenberg machine-shop texts (public domain).",
+  "notes": [
+   "Not for inclusion without the owner's OK."
+  ],
+  "id": "G068"
+ },
+ {
+  "topic": "Energy & power / Solar electricity (PV) & solar thermal/cooking, Wind, Micro-hydro, Lighting & refrigeration (encyclopedia level)",
+  "gap": "DOE's Energy Saver topic pages (wood and pellet heating, microhydropower, off-grid systems, small wind, solar water heaters, home solar planning, lighting, appliances) return 404 on 2026-12-02 at every address tried; the section is now an 'Energy Savings Hub' with only a thin Home Heating page (updated May 14, 2026). No government encyclopedia-type site on home renewable energy remains except the Small Wind Guidebook and the 2022 Energy Saver PDF.",
+  "option": "Energypedia (Kiwix ZIM energypedia_en_all, 2026-06, 689 to 763 MB; CC BY-SA) and Appropedia (Kiwix ZIM appropedia_en_all, 2026-02, 582 MB; CC BY-SA). Both REFERENCE tier, not government.",
+  "notes": [
+   "Not for inclusion without owner OK. A person could look for the old Energy Saver pages in a browser; I could not search further (search budget ran out)."
+  ],
+  "id": "G069"
+ },
+ {
+  "topic": "Energy & power / Solar electricity (PV) & solar thermal/cooking / Solar cookers and dryers",
+  "gap": "No current government how-to found (not searched fully; search budget ran out).",
+  "option": "Solar Cookers International wiki (CC BY-SA); Appropedia.",
+  "notes": [
+   "Peace Corps and USAID reprints may exist on the USAID DEC archive; not checked."
+  ],
+  "id": "G070"
+ },
+ {
+  "topic": "Energy & power / Wood heat, firewood & charcoal / Stove installation, chimneys, creosote",
+  "gap": "EPA Burn Wise is frozen (not updated since October 30, 2025) and covers burning practice, not installation clearances. Forest Products Laboratory site was down (HTTP 502). No Extension firewood guide was checked.",
+  "option": "NFPA 211 (free read-only online; not shareable).",
+  "notes": [
+   "Land-grant Extension firewood and wood-stove bulletins exist in several states; needs a follow-up search."
+  ],
+  "id": "G071"
+ },
+ {
+  "topic": "Energy & power / Batteries & energy storage / Lithium (LiFePO4) care and battery reconditioning",
+  "gap": "Government material covers lithium fire safety only. Nothing found on charging profiles or care of LiFePO4 banks, nor on reconditioning lead-acid batteries. The lead-acid primer is from 1995.",
+  "option": "Battery University (free to read, copyrighted; not shareable).",
+  "notes": [],
+  "id": "G072"
+ },
+ {
+  "topic": "Energy & power / Electrical fundamentals, wiring & electrical safety / House wiring how-to",
+  "gap": "The National Electrical Code (NFPA 70) is not a government work: free read-only access, no offline copy allowed. No current free government house-wiring manual was found. The Army's interior wiring manual named in the hint (FM 5-424 / TM 3-34.46) could not be looked up: the Army TM index is not a single page.",
+  "option": "None shareable. Wikibooks 'Electrical wiring' is thin.",
+  "notes": [
+   "A person should check armypubs for TM 3-34.46 and the Navy Construction Electrician manuals."
+  ],
+  "id": "G073"
+ },
+ {
+  "topic": "Energy & power / The grid & restarting utilities (basics) / Black start and restoration",
+  "gap": "No public government how-to on restarting a grid found; the DOE primer explains structure only and was not opened (over 5 MB).",
+  "option": "NERC and regional operator restoration manuals (PJM Manual 36 is public but copyrighted).",
+  "notes": [],
+  "id": "G074"
+ },
+ {
+  "topic": "Energy & power / Steam & mechanical power / Building and safely firing a small boiler; water wheels and mechanical windmills",
+  "gap": "Only industrial efficiency guidance and theory found. Historic USDA Farmers' Bulletins on water wheels and windmills were not searched. Navy Boiler Technician and Basic Machines manuals have no public official host.",
+  "option": "Appropedia; Project Gutenberg steam texts (public domain, old).",
+  "notes": [
+   "Boilers kill when built by amateurs: any card on this must come from a real authoritative guide."
+  ],
+  "id": "G075"
+ },
+ {
+  "topic": "Energy & power / Biogas, biofuels, alcohol & wood gas / Making biodiesel; household-scale digesters",
+  "gap": "NREL's guide covers handling and use, not production. FAO's small-digester and wood gas books are 'All rights reserved' (1986 to 1997), so they may not be passed on without FAO's permission. NREL was renamed National Laboratory of the Rockies (nlr.gov); two legacy SERI PDFs (gasifier handbook, Fuel from Farms 2nd edition) returned 404 today.",
+  "option": "Appropedia and Energypedia articles (CC BY-SA).",
+  "notes": [
+   "Ask FAO (copyright@fao.org) whether the open-access licence covers these older titles."
+  ],
+  "id": "G076"
+ },
+ {
+  "topic": "Electronics, radio & computing / Electronics fundamentals (NEETS) and Navy manuals",
+  "gap": "No public official download of NEETS or the Navy rate training manuals was found; netc.navy.mil refuses automated requests. Only mirrors exist.",
+  "option": "Mirror copies of the same public-domain text (everyspec.com, archive.org).",
+  "notes": [
+   "The text is public domain, so a mirror is legally fine, but it fails the 'issuer's own site' rule. The Army TC 9-60, 9-62, 9-64 and 9-72 are verified active substitutes."
+  ],
+  "id": "G077"
+ },
+ {
+  "topic": "Electronics, radio & computing / Mesh & LoRa networks (Meshtastic), packet/digital modes",
+  "gap": "No government source on Meshtastic, LoRa mesh planning, packet radio, APRS or Winlink. Only the Part 15 and Part 97 rules.",
+  "option": "Meshtastic documentation (meshtastic.org/docs; the project is GPLv3 per its legal page; the documentation's own licence was not confirmed). ARRL material is copyrighted.",
+  "notes": [
+   "The kit already carries the Meshtastic user guide as REFERENCE."
+  ],
+  "id": "G078"
+ },
+ {
+  "topic": "Electronics, radio & computing / Emergency & amateur radio operating / Band plans and amateur operating practice",
+  "gap": "Part 97 gives the legal bands only. Band plans and operating practice are ARRL (copyrighted). CISA's AUXFOG is no longer on its guides page. FCC service pages return 403.",
+  "option": "ARRL band plan pages (copyrighted); Ham Radio Stack Exchange ZIM is FORUM tier and excluded.",
+  "notes": [
+   "NIFOG 2.02 carries many of the useful tables."
+  ],
+  "id": "G079"
+ },
+ {
+  "topic": "Electronics, radio & computing / Wire telephony & field telephones / How telephones and switchboards work",
+  "gap": "Only the Army cable and wire handbook found; no current government text on telephone theory or field telephone operation was checked.",
+  "option": "Wikipedia (in the Kiwix ZIM).",
+  "notes": [],
+  "id": "G080"
+ },
+ {
+  "topic": "Electronics, radio & computing / Computing fundamentals, digital logic & programming / Programming",
+  "gap": "No government programming textbook exists. TC 9-72 (2005) covers computer fundamentals only.",
+  "option": "Python documentation (PSF licence; Kiwix has a docs.python.org ZIM), Wikibooks (CC BY-SA), OpenStax (CC BY).",
+  "notes": [
+   "Not for inclusion without owner OK."
+  ],
+  "id": "G081"
+ },
+ {
+  "topic": "Electronics, radio & computing / Preserving digital data & media longevity / Flash, SSD, hard disk and tape life",
+  "gap": "Government guidance found covers formats and optical discs (2003). Nothing current found on how long flash memory or SSDs hold data unpowered, which matters most for a phone-based library. A guessed NARA optical-media page returned 404.",
+  "option": "JEDEC and manufacturer retention notes (copyrighted).",
+  "notes": [
+   "Library of Congress 'care' pages and NARA should be searched again."
+  ],
+  "id": "G082"
+ },
+ {
+  "topic": "Electronics, radio & computing / Cybersecurity & information security basics / Small-organisation guide",
+  "gap": "NIST IR 7621 Rev. 1 'Small Business Information Security: The Fundamentals' was withdrawn on November 2, 2026 and superseded by NIST CSWP 50, whose page I could not find (a guessed address returned 404).",
+  "option": "",
+  "notes": [
+   "Find CSWP 50 on csrc.nist.gov; it is one month old and is probably the best current basic guide."
+  ],
+  "id": "G083"
+ },
+ {
+  "topic": "Electronics, radio & computing / Lightning/EMP protection of electronics (physical) / Protecting home electronics from lightning",
+  "gap": "NWS lightning pages cover people, not equipment. Detailed protection is in MIL-HDBK-419A (1987, official index not reached) and the UFC criteria (not readable without a browser).",
+  "option": "",
+  "notes": [],
+  "id": "G084"
+ },
+ {
+  "topic": "Science, mathematics & education / General encyclopedia & dictionary; atlas & gazetteer (world facts)",
+  "gap": "No government general encyclopedia exists.",
+  "option": "Kiwix Wikipedia ZIMs (CC BY-SA): wikipedia_en_all maxi 2026-08-25 127,418 MB; nopic 2026-06-17 52,691 MB; mini 2026-09-09 14,387 MB. 'Best of Wikipedia' wikipedia_en_top (2026-09-14) maxi 6,991 MB / nopic 2,746 MB / mini 297 MB. wikipedia_en_100 2026-11-18 365 MB. Simple English wikipedia_en-simple_all (2026-09-27) maxi 3,121 MB / nopic 1,095 MB / mini 530 MB. Children's Vikidia vikidia_en_all maxi 2026-09-14 78 MB / nopic 2026-09-11 11 MB (CC BY-SA)",
+  "notes": [
+   "Sizes and dates from the Kiwix catalog (library.kiwix.org) on 2026-12-03. Licences are as generally stated by each project and were NOT re-checked here. Non-government: not for inclusion without owner OK. Subject cuts also exist: wikipedia_en_physics 2026-10-14 (maxi 912 / nopic 321 / mini 53 MB), wikipedia_en_chemistry 2026-10-15 (384 / 138 / 23 MB), wikipedia_en_mathematics (maxi 996 and nopic 366 MB 2026-09-15; mini 58 MB 2026-06-17), wikipedia_en_geography 2026-10-12 (1,233 / 615 MB), wikipedia_en_astronomy 2026-11-22 (1,296 / 584 MB)."
+  ],
+  "id": "G085"
+ },
+ {
+  "topic": "Science, mathematics & education / General encyclopedia & dictionary; atlas & gazetteer (world facts)",
+  "gap": "No free government English dictionary. The GPO Style Manual covers style only.",
+  "option": "Kiwix wiktionary_en_all nopic 2026-11-02 14,848 MB; wiktionary_en-simple_all nopic 2026-10-15 31 MB (CC BY-SA)",
+  "notes": [
+   "Sizes and dates from the Kiwix catalog (library.kiwix.org) on 2026-12-03. Licences are as generally stated by each project and were NOT re-checked here. Non-government: not for inclusion without owner OK"
+  ],
+  "id": "G086"
+ },
+ {
+  "topic": "Science, mathematics & education / General encyclopedia & dictionary; atlas & gazetteer (world facts)",
+  "gap": "CIA World Factbook was discontinued (CIA article 2026-02-04) and cia.gov offers no archive; the NGA GNS host was unreachable; the USGS National Atlas named in the hint was not checked. No current government world atlas or country handbook was found.",
+  "option": "Kiwix theworldfactbook_en_all (catalog title 'CIA World Factbook - 2020', updated 2026-02-06, 407 MB; a US government work packaged by Kiwix); wikivoyage_en_all 2026-09-13 maxi 1,071 MB / nopic 272 MB (CC BY-SA)",
+  "notes": [
+   "Check which Factbook year the ZIM contains and label it frozen. Sizes and dates from the Kiwix catalog (library.kiwix.org) on 2026-12-03. Licences are as generally stated by each project and were NOT re-checked here. Non-government: not for inclusion without owner OK"
+  ],
+  "id": "G087"
+ },
+ {
+  "topic": "Science, mathematics & education / Arithmetic through calculus; geometry, trigonometry, statistics; mathematical tables",
+  "gap": "No full mathematics textbook series from government: the DOE handbook is a two-volume refresher and NAVEDTRA 14139-14142 have no official public host. NIST's DLMF is online-only and carries a NIST copyright notice. I did not find or check an official NIST-hosted PDF of the NBS Handbook of Mathematical Functions (AMS 55, 1964), so printed-style tables are a gap.",
+  "option": "Kiwix libretexts.org_en_math 2026-01-16 831 MB and libretexts.org_en_stats 2026-01-16 216 MB (LibreTexts, mixed Creative Commons); wikibooks_en_all 2026-10-25 maxi 4,740 MB / nopic 3,545 MB (CC BY-SA); khanacademy_en_all 2023-03-01 180,007 MB (video; CC BY-NC-SA); matheducators.stackexchange.com_en_all 59 MB (FORUM tier). OpenStax textbooks (CC BY) - no OpenStax ZIM in the Kiwix catalog; CK-12 - no ZIM in the catalog",
+  "notes": [
+   "Sizes and dates from the Kiwix catalog (library.kiwix.org) on 2026-12-03. Licences are as generally stated by each project and were NOT re-checked here. Non-government: not for inclusion without owner OK. AMS 55 needs a human check for an official copy."
+  ],
+  "id": "G088"
+ },
+ {
+  "topic": "Science, mathematics & education / Physics",
+  "gap": "Government offers training handbooks (DOE) and NASA pages, not a complete physics textbook. The UNESCO source book is unverified and its licence unchecked.",
+  "option": "OpenStax physics textbooks (CC BY; PDFs from openstax.org, not checked here); Kiwix libretexts.org_en_phys 2026-01-16 560 MB; phet_en_all 2026-11-23 115 MB and phet_mul_all 155 MB (PhET simulations)",
+  "notes": [
+   "Sizes and dates from the Kiwix catalog (library.kiwix.org) on 2026-12-03. Licences are as generally stated by each project and were NOT re-checked here. Non-government: not for inclusion without owner OK"
+  ],
+  "id": "G089"
+ },
+ {
+  "topic": "Science, mathematics & education / Chemistry (incl. periodic table, lab technique & chemical safety)",
+  "gap": "No government general chemistry textbook or lab-technique manual found; NIST Chemistry WebBook is online-only and copyrighted; NIOSH 2007-107 could not be fetched.",
+  "option": "OpenStax Chemistry (CC BY; not checked here); Kiwix libretexts.org_en_chem 2025-01-16 2,183 MB",
+  "notes": [
+   "Sizes and dates from the Kiwix catalog (library.kiwix.org) on 2026-12-03. Licences are as generally stated by each project and were NOT re-checked here. Non-government: not for inclusion without owner OK"
+  ],
+  "id": "G090"
+ },
+ {
+  "topic": "Science, mathematics & education / Biology, genetics, microbiology & evolution",
+  "gap": "NIGMS booklets' host no longer resolves; the NIH curriculum supplements host (science.education.nih.gov) did not respond; NCBI Bookshelf is behind a browser check, so which titles are government works was not established. No government biology or microbiology textbook verified.",
+  "option": "OpenStax Biology and Microbiology (CC BY; not checked here); Kiwix libretexts.org_en_bio 2025-01-16 2,241 MB",
+  "notes": [
+   "Sizes and dates from the Kiwix catalog (library.kiwix.org) on 2026-12-03. Licences are as generally stated by each project and were NOT re-checked here. Non-government: not for inclusion without owner OK"
+  ],
+  "id": "G091"
+ },
+ {
+  "topic": "Science, mathematics & education / Human anatomy & physiology (school level)",
+  "gap": "SEER modules are the only government course found; no government textbook.",
+  "option": "OpenStax Anatomy and Physiology (CC BY; not checked here); Kiwix libretexts.org_en_med 2025-01-16 1,193 MB",
+  "notes": [
+   "Sizes and dates from the Kiwix catalog (library.kiwix.org) on 2026-12-03. Licences are as generally stated by each project and were NOT re-checked here. Non-government: not for inclusion without owner OK"
+  ],
+  "id": "G092"
+ },
+ {
+  "topic": "Science, mathematics & education / Earth & space science (school level)",
+  "gap": "Government material is spread across agencies (NOAA, USGS, NASA) rather than one school textbook.",
+  "option": "Kiwix libretexts.org_en_geo 2026-01-16 1,188 MB; libretexts.org_en_k12 2026-01-16 370 MB; crashcourse_en_all 2026-11-24 24,750 MB (video)",
+  "notes": [
+   "Sizes and dates from the Kiwix catalog (library.kiwix.org) on 2026-12-03. Licences are as generally stated by each project and were NOT re-checked here. Non-government: not for inclusion without owner OK"
+  ],
+  "id": "G093"
+ },
+ {
+  "topic": "Science, mathematics & education / Engineering & technology education",
+  "gap": "No single government engineering curriculum found.",
+  "option": "Kiwix libretexts.org_en_eng 2025-01-16 678 MB; libretexts.org_en_workforce 2026-01-16 514 MB; wikiversity_en_all 2026-11-02 maxi 2,110 MB / nopic 1,615 MB (CC BY-SA)",
+  "notes": [
+   "Sizes and dates from the Kiwix catalog (library.kiwix.org) on 2026-12-03. Licences are as generally stated by each project and were NOT re-checked here. Non-government: not for inclusion without owner OK"
+  ],
+  "id": "G094"
+ },
+ {
+  "topic": "Science, mathematics & education / Libraries, classification & how to organise knowledge",
+  "gap": "The generational tier needs the books themselves (literature, history, older technical books), which no government source provides; no government how-to for cataloguing a small library was found.",
+  "option": "Kiwix Project Gutenberg: gutenberg_en_all 2025-11-25 221,252 MB; per-class ZIMs dated 2026-11-13, e.g. gutenberg_en_lcc-q 12,883 MB, gutenberg_en_lcc-t 9,566 MB, gutenberg_en_lcc-s 3,422 MB, gutenberg_en_lcc-r 1,533 MB, gutenberg_en_lcc-l 451 MB, gutenberg_en_lcc-g 6,259 MB, gutenberg_en_lcc-a 9,673 MB; wikisource_en_all 2026-09-08 maxi 8,616 MB / nopic 3,906 MB",
+  "notes": [
+   "The per-class Gutenberg ZIMs use Library of Congress class letters, matching the LCC Outline in sources. Sizes and dates from the Kiwix catalog (library.kiwix.org) on 2026-12-03. Licences are as generally stated by each project and were NOT re-checked here. Non-government: not for inclusion without owner OK"
+  ],
+  "id": "G095"
+ },
+ {
+  "topic": "Science, mathematics & education / Languages, translation, sign language & Braille",
+  "gap": "No government ASL course or sign dictionary (NIDCD has a fact sheet only). The braille course manual NLS points to (Manual for Braille Transcribing, UEB Edition, 2015) is published by the National Federation of the Blind. FSI courses have no official host; DLI products could not be confirmed downloadable.",
+  "option": "NFB Manual for Braille Transcribing, UEB Edition 2015 (nfb.org; licence not checked); BANA 'The ABCs of UEB' (brailleauthority.org; licence not checked); Wiktionary ZIMs for word translation",
+  "notes": [
+   "Not for inclusion without owner OK."
+  ],
+  "id": "G096"
+ },
+ {
+  "topic": "Science, mathematics & education / Teaching reading & writing (to children and adults)",
+  "gap": "Government sources explain how to teach reading but supply no actual primer, graded readers, handwriting or spelling books.",
+  "option": "Public-domain school readers in Project Gutenberg (within gutenberg_en_lcc-pe 620 MB and gutenberg_en_lcc-l 451 MB; contents not checked); Vikidia and Simple English Wikipedia as easy reading",
+  "notes": [
+   "Old primers are dated in content; owner OK needed."
+  ],
+  "id": "G097"
+ },
+ {
+  "topic": "Science, mathematics & education / Teaching methods, child development & running a school",
+  "gap": "No verified government handbook on setting up and running a small school. UNESCO material was not fetched (unesdoc.unesco.org returns 403 to automated tools). Facts for Life and the Department of Education 'Helping Your Child' series could not be verified.",
+  "option": "None selected",
+  "notes": [
+   "The Peace Corps manuals in sources cover teaching practice, not school administration."
+  ],
+  "id": "G098"
+ },
+ {
+  "topic": "Weather, climate & earth / Marine & mountain weather",
+  "gap": "No dedicated government mountain-weather handbook found; the NWS marine page is forecast products and service notices, not a textbook. NOAA SciJinks (scijinks.gov) no longer resolves.",
+  "option": "None selected",
+  "notes": [
+   "The FAA Aviation Weather Handbook (government; colleague's slice) is the nearest government text."
+  ],
+  "id": "G099"
+ },
+ {
+  "topic": "Weather, climate & earth / Climate data & normals (what to expect where/when)",
+  "gap": "Normals cover the US only and come as CSV archives that need converting to a phone-readable form; no free government world climate tables were verified. climate.gov now redirects to www.noaa.gov/climate.",
+  "option": "Climate tables inside the Wikipedia ZIMs (CC BY-SA)",
+  "notes": [
+   "WMO normals were not checked."
+  ],
+  "id": "G100"
+ },
+ {
+  "topic": "Weather, climate & earth / Astronomy & the sky (seasons, eclipses, stars)",
+  "gap": "USNO data services are online forms; no free government star atlas or planisphere was verified; NASA Space Math (spacemath.gsfc.nasa.gov) no longer resolves.",
+  "option": "Kiwix wikipedia_en_astronomy 2026-11-22 maxi 1,296 MB / nopic 584 MB (CC BY-SA)",
+  "notes": [
+   "The NOAA solar spreadsheets and NASA eclipse and moon-phase catalogs in sources cover sun, moon and eclipses offline."
+  ],
+  "id": "G101"
+ },
+ {
+  "topic": "Weather, climate & earth / Post-catastrophe climate (nuclear winter, volcanic winter, impact)",
+  "gap": "Only 1980s US government documents found (GAO 1986; a DOE-laboratory paper of about 1987); OTA 1979 has no confirmed .gov host; no current government assessment of nuclear winter, nothing found on impact winter or on farming through multi-year cooling.",
+  "option": "None selected",
+  "notes": [
+   "Any card on this topic must state the age of the science."
+  ],
+  "id": "G102"
+ },
+ {
+  "topic": "Weather, climate & earth / Ecology, forests, wildlife & natural-resource stewardship",
+  "gap": "FEIS has moved to feis-crs.org (not .gov) with no bulk download seen; the PLANTS download list was unread; Agriculture Handbook 519 was not located; no wildlife-management handbook was verified.",
+  "option": "Kiwix encyclopedie-environnement.org_en_all 2026-11-01 4,306 MB (licence not checked)",
+  "notes": [
+   "Silvics of North America is in a colleague's slice."
+  ],
+  "id": "G103"
+ },
+ {
+  "topic": "Governance, law, security & community / Civics, elections & running meetings / local government",
+  "gap": "No government manual of meeting procedure for ordinary assemblies. Jefferson's Manual / House Rules are legislative and hard to use.",
+  "option": "Robert's Rules of Order Revised, 4th ed. 1915 (public domain; Project Gutenberg) - not for inclusion without owner OK",
+  "notes": [
+   "The current Robert's Rules (12th ed.) is copyrighted. Presence of the 1915 text in the Kiwix Gutenberg ZIM was not checked."
+  ],
+  "id": "G104"
+ },
+ {
+  "topic": "Governance, law, security & community / Law, courts & justice basics (criminal procedure, evidence, due process, juries)",
+  "gap": "No government-published model criminal code or general law primer. Federal rules cover procedure and evidence, not what the crimes are; the Manual for Courts-Martial is the only complete government code found.",
+  "option": "American Law Institute Model Penal Code (copyright ALI, not free); Wikipedia / Wikibooks law articles (CC BY-SA) - not for inclusion without owner OK",
+  "notes": [
+   "A state's criminal code from its legislature site would be a government alternative (none selected or checked)."
+  ],
+  "id": "G105"
+ },
+ {
+  "topic": "Governance, law, security & community / Founding documents & constitutional government",
+  "gap": "State constitutions and a model charter / bylaws were not checked. No single federal host carries all state constitutions.",
+  "option": "National Civic League Model City Charter (copyrighted); Wikisource state constitutions (in the wikisource ZIM) - not for inclusion without owner OK",
+  "notes": [
+   "Each state legislature publishes its own; pick the owner's state."
+  ],
+  "id": "G106"
+ },
+ {
+  "topic": "Governance, law, security & community / Human rights, law of armed conflict & treatment of detainees / displaced people",
+  "gap": "Full texts of the four 1949 Geneva Conventions could not be read on a government host (OHCHR 403; LoC Military Legal Resources not reachable; UNTS vol. 75 not searched).",
+  "option": "ICRC IHL Databases treaty texts (ICRC copyright; free to read) - not for inclusion without owner OK",
+  "notes": [
+   "Recheck ohchr.org and treaties.un.org in a browser."
+  ],
+  "id": "G107"
+ },
+ {
+  "topic": "Governance, law, security & community / Camp & settlement management for displaced people",
+  "gap": "Minimum humanitarian standards are set by a non-government body.",
+  "option": "The Sphere Handbook 2018 (Sphere Association; Creative Commons non-commercial - confirm exact licence) - not for inclusion without owner OK",
+  "notes": [
+   "The UNHCR Emergency Handbook's settlement entry is flagged 'outdated and under revision' (21 Oct 2026)."
+  ],
+  "id": "G108"
+ },
+ {
+  "topic": "Governance, law, security & community / Community security & defence (guard, patrol, observation, physical security, firearms safety)",
+  "gap": "No free government civilian firearms-safety or hunter-education manual was confirmed. ATF pages returned 403; Texas Parks and Wildlife offers a free online course but no manual PDF on the page fetched.",
+  "option": "State hunter-education student manuals are mostly published by Kalkomey (copyrighted); NSSF Project ChildSafe leaflets (non-government) - not for inclusion without owner OK",
+  "notes": [
+   "Army TC 3-22.9 and TC 3-23.35 carry weapon-safety rules. ATF 'Federal Firearms Regulations Reference Guide' (2014, from hint) not verified."
+  ],
+  "id": "G109"
+ },
+ {
+  "topic": "Governance, law, security & community / Policing, de-escalation & use of force",
+  "gap": "Could not verify: FBI Law Enforcement Bulletin crisis-negotiation articles (leb.fbi.gov 403), DHS use-of-force policy, NIJ publications, the DOJ/HHS 2023 guidance on emergency responses to people with behavioural-health disabilities (seen in a justice.gov search result only).",
+  "option": "Police Executive Research Forum ICAT training guide (free PDF, copyrighted) - not for inclusion without owner OK",
+  "notes": [
+   "No search budget left for these."
+  ],
+  "id": "G110"
+ },
+ {
+  "topic": "Governance, law, security & community / Conflict resolution, negotiation & mediation",
+  "gap": "Government mediation / facilitation handbooks could not be verified: the USIP publications library has gone from usip.org; Peace Corps PACA field guide (M0086) and Culture Matters (T0087) pages returned 403; DOJ Community Relations Service pages returned 403; the FMCS page was unreadable.",
+  "option": "Beyond Intractability knowledge base (free to read; licence to confirm) - not for inclusion without owner OK",
+  "notes": [
+   "Peace Corps and USIP PDFs may survive on other government hosts or archives; verify in a browser. ATP 3-07.31 (Nov 2026) is the verified fallback."
+  ],
+  "id": "G111"
+ },
+ {
+  "topic": "Governance, law, security & community / Psychology of disaster, morale, grief, children in crisis",
+  "gap": "Could not verify SAMHSA items (samhsa.gov returned 403): 'Tips for Survivors' series, TIP 57 Trauma-Informed Care, Disaster Technical Assistance Center. No current Army combat-and-operational-stress publication found: ATP 6-22.5 and any ATP 4-02.51 are absent from the active ATP listing, FM 4-02.51 is absent from the active FM listing.",
+  "option": "WHO 'Psychological first aid: Guide for field workers' 2011 (intergovernmental; covered by another researcher)",
+  "notes": [
+   "Recheck SAMHSA in a browser. FM 7-22 (2020, C2) carries the Army's mental-readiness material."
+  ],
+  "id": "G112"
+ },
+ {
+  "topic": "Governance, law, security & community / Economics: money, trade, accounting, weights & measures, cooperatives",
+  "gap": "USDA Rural Development cooperative reports (CIR 55 'Co-ops 101', CIR 7 'How to Start a Cooperative') could not be verified: rd.usda.gov returned 403. No government economics textbook exists. U.S. Mint / Treasury history-of-money pages not checked.",
+  "option": "OpenStax Principles of Economics 3e (CC BY 4.0); CORE Econ 'The Economy' (Creative Commons; confirm terms) - not for inclusion without owner OK",
+  "notes": [
+   "Recheck rd.usda.gov in a browser."
+  ],
+  "id": "G113"
+ },
+ {
+  "topic": "Governance, law, security & community / Vital records, census, land records & surveying of property",
+  "gap": "No government how-to for a county recorder / register of deeds, or for marriage registration, was looked for or found.",
+  "option": "None identified",
+  "notes": [
+   "A state 'county clerk / recorder handbook' is the likely source; not searched (budget)."
+  ],
+  "id": "G114"
+ },
+ {
+  "topic": "Governance, law, security & community / Preserving records, books & archives for generations",
+  "gap": "No government source on making long-lived paper, ink and bindings; the best practical preservation leaflets are non-government.",
+  "option": "NEDCC Preservation Leaflets (free to read, copyrighted); public-domain bookbinding manuals on Project Gutenberg - not for inclusion without owner OK",
+  "notes": [
+   "FEMA / Heritage Emergency National Task Force 'Emergency Response and Salvage Wheel' not checked."
+  ],
+  "id": "G115"
+ },
+ {
+  "topic": "Governance, law, security & community / History: U.S., world, and history of science & technology",
+  "gap": "No current government survey textbook of U.S. or world history was verified. Not checked or unreachable: State Department 'Outline of U.S. History / Government / Economy / Literature / Geography'; Army CMH 'American Military History' vols 1-2 (history.army.mil 403); LoC Country Studies (loc.gov 403); UNESCO 'History of Humanity' and 'General History of Africa' (unesco.org connection reset).",
+  "option": "OpenStax U.S. History and World History vols 1-2 (CC BY 4.0); Wikipedia ZIM; Kiwix gutenberg_en_lcc-d_2025-12 (history, general and Old World, 37 GB), lcc-e_2026-03 (America, 9.5 GB), lcc-f_2026-03 (America, local, 9.2 GB), lcc-q_2026-03 (science, 17 GB), lcc-t_2026-03 (technology, 12 GB) - not for inclusion without owner OK",
+  "notes": [
+   "The CIA World Factbook was discontinued on 4 Feb 2026; Kiwix holds a final ZIM (388 MB)."
+  ],
+  "id": "G116"
+ },
+ {
+  "topic": "Governance, law, security & community / Religion, philosophy, arts, music & recreation (the Library of Congress classes B, M, N, P, G-recreation)",
+  "gap": "Government publishes almost nothing here. National Gallery of Art open-access images and Smithsonian Open Access returned 403 and are too large to carry whole; LoC National Jukebox / sheet music not checked.",
+  "option": "Kiwix Project Gutenberg subsets by Library of Congress class (public-domain texts): gutenberg_en_lcc-b_2026-03 (philosophy, psychology, religion) 5.9 GB; lcc-m_2026-03 (music) 3.7 GB; lcc-n_2026-03 (fine arts) 21 GB; lcc-g_2026-03 (geography, anthropology, recreation) 7.5 GB; lcc-pr (English literature) 15 GB; lcc-ps (American literature) 15 GB; lcc-pz (fiction and juvenile) 18 GB; whole gutenberg_en_all_2025-11 206 GB. Wikisource: wikisource_en_all_nopic_2026-09 3.6 GB / maxi 8.0 GB. Wikiquote: wikiquote_en_all_nopic_2026-10 383 MB. Music scores: IMSLP and Mutopia (no ZIM seen) - not for inclusion without owner OK",
+  "notes": [
+   "Sizes read from download.kiwix.org on 2026-12-02. Also relevant to this domain: gutenberg_en_lcc-k (law) 235 MB, lcc-j (political science) 435 MB, lcc-h (social sciences) 4.2 GB, lcc-l (education) 600 MB. No govinfo or founding-documents ZIM was seen in the gutenberg, wikisource, wikiquote or other folders."
+  ],
+  "id": "G117"
+ },
+ {
+  "topic": "Governance, law, security & community / Organising a response: incident command, planning, logistics",
+  "gap": "Joint Publication 3-07 (Stability), JP 3-29 and JP 3-57 editions could not be verified: jcs.mil doctrine pages returned 403 and the full list is behind CAC login (JEL+).",
+  "option": "None needed",
+  "notes": [
+   "Army FM 3-07 (2014) and ADP 3-07 (2019) are verified substitutes."
+  ],
+  "id": "G118"
+ },
+ {
+  "topic": "Governance, law, security & community / Volunteer & workforce management; occupational skills catalogue",
+  "gap": "FEMA Independent Study course materials (IS-244, IS-100, 200, 700, 800) unverified: training.fema.gov answered HTTP 522 all session.",
+  "option": "None needed",
+  "notes": [
+   "Retry training.fema.gov; course codes may have changed."
+  ],
+  "id": "G119"
+ },
+ {
+  "topic": "CBRN & hazardous materials / Specialist references / Hazmat decision support",
+  "gap": "NLM WISER is gone: wiser.nlm.nih.gov no longer resolves (DNS not found on 2026-12-03). It was the app that joined ERG, NIOSH and CHEMM/REMM data offline.",
+  "option": "none needed",
+  "notes": [
+   "Replace with the set verified here: ERG2024 PDF + app, CAMEO Chemicals Android app (official, offline), NIOSH Pocket Guide PDF, CHEMM installable copy, Mobile REMM 6.0."
+  ],
+  "id": "G120"
+ },
+ {
+  "topic": "Survival & fieldcraft / Specialist references / Poisonous plants",
+  "gap": "FDA Poisonous Plant Database is decommissioned (FDA page, content current as of 01/07/2022; it indexed literature only up to about 2007). No current federal poisonous-plant identification database was found; the offline download of USDA PLANTS (already listed) was not checked by me.",
+  "option": "none identified in this pass; a land-grant extension poisonous-plant guide would be the allowed route",
+  "notes": [
+   "Colleagues' USDA/extension entries and the FDA Bad Bug Book (natural toxins) remain the best free coverage."
+  ],
+  "id": "G121"
+ },
+ {
+  "topic": "Emergency & trauma care / Specialist references / Venomous animals worldwide",
+  "gap": "AFPMB Living Hazards Database could not be found: the AFPMB site's home page now links to the WHO Snakebite Information and Data Platform (an online tool), and the old afpmb.org country pages are cited only in older reports.",
+  "option": "none",
+  "notes": [
+   "GAP: online-only (WHO platform). Offline substitutes already listed: WHO snakebite guidelines, JTS snakebite and spider/scorpion CPGs. NAVMED P-5099 'Poisonous Snakes of the World' was not checked."
+  ],
+  "id": "G122"
+ },
+ {
+  "topic": "Emergency & trauma care / Specialist references / Army pocket cards (Graphic Training Aids)",
+  "gap": "Army GTAs (e.g. GTA 08-05-062, listed on armypubs as 'Health Threat Information and Countermeasures: Army Guide to Staying Healthy', active) are indexed at https://armypubs.army.mil/ProductMaps/PubForm/GTA.aspx, but the files are only on the Central Army Registry, which needs a CAC login.",
+  "option": "third-party mirrors exist but do not count",
+  "notes": [
+   "Not obtainable from an official public host. The MEDEVAC request and heat tables are in ATP 4-02.2 and TB MED 507, already listed."
+  ],
+  "id": "G123"
+ },
+ {
+  "topic": "Emergency & trauma care / Specialist references / TCCC card and medic handbooks",
+  "gap": "Not checked, or no official free host found in this pass: DD Form 1380 TCCC Card (the DoD forms site refused the request), Deployed Medicine app and its offline downloads (site needs a full browser), Ranger Medic Handbook, Pararescue Medical Operations Handbook, Special Operations Forces Medical Handbook.",
+  "option": "none recommended",
+  "notes": [
+   "JTS forms zip (added) and the TCCC guidelines (listed) cover most of the need."
+  ],
+  "id": "G124"
+ },
+ {
+  "topic": "Hazards & disasters / Specialist references / Disaster assessment pocket guide",
+  "gap": "USAID/OFDA 'Field Operations Guide for Disaster Assessment and Response' v4.0 (September 2005) has no live agency host. A library catalogue gives GPO's permanent link https://purl.fdlp.gov/GPO/LPS78325, which still answers (HTTP 200), but I did not confirm what it serves.",
+  "option": "Sphere Handbook (Sphere Association; free PDF, licence to be checked) for humanitarian planning figures",
+  "notes": [
+   "If the GPO link serves the PDF it is a legitimate government copy of a 2005 public-domain work; otherwise use the UNDAC Field Handbook (added)."
+  ],
+  "id": "G125"
+ },
+ {
+  "topic": "Hazards & disasters / Specialist references / Shelter operations, shoring, incident field guide",
+  "gap": "FEMA 'Shelter Field Guide' (P-785) was not found on fema.gov (only course announcements that use it). The USACE US&R Structures Specialist FOG and Shoring Operations Guide were not found on a government site. NWCG 'Wildland Fire Incident Management Field Guide' (PMS 210) is no longer in the NWCG publications list (its page is gone). A 'Field Operations Guide' PDF on usfa.fema.gov (2.7 MB) exists but I could not read its title page.",
+  "option": "non-government hosts of the USACE StS FOG/SOG (government-authored)",
+  "notes": [
+   "The DHS Field Guide for Building Stabilization and Shoring Techniques (added) is the government-hosted substitute for shoring."
+  ],
+  "id": "G126"
+ },
+ {
+  "topic": "Transport & navigation / Specialist references / Tides, almanac and online calculators",
+  "gap": "GAP: online-only tools with no official offline form found: USNO Data Services (sun/moon tables, celestial navigation data - web forms), the NOAA WMM online calculator, AFDC's interactive fuel tool. NOAA's tide predictions page offers only 'previously published' tide tables as books; per-station predictions must be saved before the trip (colleagues' entry). USNO's 'Astronomical Phenomena' PDF is hosted by the UK Hydrographic Office, not USNO.",
+  "option": "none",
+  "notes": [
+   "Offline substitutes: The Air Almanac PDF (added) for sun/moon/star data; the WMM coefficient file, CrowdMag, or Android's built-in model for declination. NGA Sailing Directions were seen only as a menu item on msi.nga.mil - not checked."
+  ],
+  "id": "G127"
+ },
+ {
+  "topic": "Public health, water & sanitation / Specialist references / Water, sanitation and laboratory job aids",
+  "gap": "No new government pocket guide for water or sanitation was found beyond those colleagues listed. CDC DPDx offers no download (page last reviewed October 5, 2023): GAP: online-only, capture needed. CDC STI pocket guide / wall chart and Epi Info mobile pages returned 404 at the addresses tried - not verified.",
+  "option": "none",
+  "notes": [
+   "WHO bench aids (listed) remain the offline parasite-identification source."
+  ],
+  "id": "G128"
+ },
+ {
+  "topic": "Food & agriculture / Specialist references / Crop suitability (Ecocrop)",
+  "gap": "GAP: online-only. FAO Ecocrop now lives as a JavaScript page inside FAO's GAEZ portal (gaez.fao.org/pages/ecocrop, title 'ECOCROP'); no downloadable data set was seen.",
+  "option": "none identified",
+  "notes": [
+   "A crop-by-crop table of temperature, rainfall, soil pH and day-length limits would be decisive for choosing crops; needs a PC-side export if FAO offers one."
+  ],
+  "id": "G129"
+ },
+ {
+  "topic": "Food & agriculture / Specialist references / Germplasm (GRIN-Global)",
+  "gap": "GAP: online-only. npgsweb.ars-grin.gov returned HTTP 503 on 2026-12-03; it is a query tool with no bulk offline form known.",
+  "option": "none",
+  "notes": [
+   "Low value offline; skip."
+  ],
+  "id": "G130"
+ },
+ {
+  "topic": "Food & agriculture / Specialist references / NRCS handbooks",
+  "gap": "nrcs.usda.gov and directives.nrcs.usda.gov did not answer this network. Not checked: National Range and Pasture Handbook, Engineering Field Handbook (NEH Part 650) chapter list, Conservation Practice Standards, Agronomy Technical Notes, crop nutrient tool.",
+  "option": "none needed",
+  "notes": [
+   "All are on NRCS eDirectives; needs a browser session."
+  ],
+  "id": "G131"
+ },
+ {
+  "topic": "Food & agriculture / Specialist references / Meat curing calculations",
+  "gap": "FSIS 'Processing Inspectors' Calculations Handbook' (Directive 7620.3: nitrite and other curing-ingredient limits) and the 'Meat and Poultry Hazards and Controls Guide' could not be checked: fsis.usda.gov returns HTTP 403 to both fetch tools.",
+  "option": "none needed",
+  "notes": [
+   "Hint URL fsis.usda.gov/policy/fsis-directives/7620.3; check in a browser. High value: the nitrite limits are safety-critical numbers."
+  ],
+  "id": "G132"
+ },
+ {
+  "topic": "Food & agriculture / Specialist references / Older USDA handbooks",
+  "gap": "Not found on an issuer host in this pass: AH 102 Food Yields Summarized by Different Stages of Preparation; AH 8 Composition of Foods; AH 500 Stored-Grain Insects and the FGIS stored-grain insect reference (guessed AMS URL returned 404); AH 506 Principles and Practices of Seed Storage; AH 450; Container Tree Nursery Manual (AH 674); Farmers' Bulletin and Home and Garden Bulletin indexes.",
+  "option": "Internet Archive / HathiTrust scans (public-domain federal works; not issuer hosts)",
+  "notes": [
+   "Guessed ARS Beltsville pages returned 404; NAL Digital Collections host did not answer. NAL is the right issuer host."
+  ],
+  "id": "G133"
+ },
+ {
+  "topic": "Shelter, construction & civil works / Specialist references / USACE Engineer Manuals",
+  "gap": "publications.usace.army.mil returns HTTP 403 to scripted fetches, so the Engineer Manuals index could not be read. Not checked: Coastal Engineering Manual (EM 1110-2-1100), surveying, slope stability, levee and small-structure manuals.",
+  "option": "none needed",
+  "notes": [
+   "Only EM 385-1-1 (15 March 2024) was confirmed, through search."
+  ],
+  "id": "G134"
+ },
+ {
+  "topic": "Shelter, construction & civil works / Specialist references / Low-volume roads",
+  "gap": "USFS 'Low-Volume Roads Engineering: Best Management Practices Field Guide' was not found on a Forest Service host in this pass (search returned other documents). The Forest Service National Technology and Development Program site (fs.usda.gov/t-d) is public and reachable.",
+  "option": "none needed",
+  "notes": [
+   "Search the t-d site in a browser."
+  ],
+  "id": "G135"
+ },
+ {
+  "topic": "Materials & manufacturing / Specialist references / Military materials handbooks",
+  "gap": "Not checked on ASSIST (quicksearch.dla.mil needs each document's ident number or its search form): MIL-HDBK-216, -454, -694 (aluminum), -698 (copper), -700 (plastics), -723 (steel), -132, -205, MIL-HDBK-5, FED-STD-H28, and the AMCP 706 Engineering Design Handbook series (DTIC). ASSIST itself is public and fetchable: MIL-STD-1472H was confirmed there.",
+  "option": "none needed",
+  "notes": [
+   "A dla.mil copy of MIL-HDBK-454B (15 April 2007, superseding 454A) surfaced in search; its current status was not checked. Many of the older materials handbooks are likely cancelled; ASSIST still serves cancelled documents."
+  ],
+  "id": "G136"
+ },
+ {
+  "topic": "Materials & manufacturing / Specialist references / Navy technical manuals",
+  "gap": "No public official host found or known for Naval Ships' Technical Manual chapters (welding, wire rope and rigging, batteries).",
+  "option": "third-party mirrors only (not for inclusion)",
+  "notes": [
+   "Not searched further."
+  ],
+  "id": "G137"
+ },
+ {
+  "topic": "Electronics, radio & computing / Specialist references / ITU handbooks and propagation",
+  "gap": "Not confirmed: ITU Handbook on Emergency Telecommunications (guessed ITU hub URL returned 404) and ITU-R P-series propagation Recommendations (page fetched but unreadable).",
+  "option": "none",
+  "notes": [
+   "ITU-R Recommendations are free PDFs at itu.int/rec/R-REC-P; check in a browser."
+  ],
+  "id": "G138"
+ },
+ {
+  "topic": "Electronics, radio & computing / Specialist references / NGA radio navigational aids",
+  "gap": "NGA Pub. 117 (Radio Navigational Aids) and the WGS 84 standard (NGA.STND.0036 / TR8350.2): msi.nga.mil and earth-info.nga.mil did not answer this network.",
+  "option": "none needed",
+  "notes": [
+   "Check in a browser."
+  ],
+  "id": "G139"
+ },
+ {
+  "topic": "Energy & power / Specialist references / Steam tables",
+  "gap": "No offline government steam table confirmed. NISTIR 5078 was not found at the guessed nist.gov URL (404); the NIST Chemistry WebBook fluid properties are GAP: online-only.",
+  "option": "none identified",
+  "notes": [
+   "The DOE Fundamentals Handbook (Thermodynamics) already listed includes steam-table excerpts."
+  ],
+  "id": "G140"
+ },
+ {
+  "topic": "Weather, climate & earth / Specialist references / Meteorological tables",
+  "gap": "Smithsonian Meteorological Tables: repository.si.edu answered with a bot-verification page (HTTP 403); not checked. Federal Meteorological Handbook No. 1: icams-portal.gov returned HTTP 403.",
+  "option": "none needed",
+  "notes": [
+   "Check both in a browser."
+  ],
+  "id": "G141"
+ },
+ {
+  "topic": "Science, mathematics & education / Specialist references / Almanacs",
+  "gap": "The Nautical Almanac and Astronomical Almanac are sold, not free (USNO page lists free errata and constants files only; 'The Astronomical Almanac Online - current to 2018'). Only the Air Almanac is a free whole-edition download.",
+  "option": "none needed",
+  "notes": [
+   "The Air Almanac covers the navigation need."
+  ],
+  "id": "G142"
+ },
+ {
+  "topic": "Governance, law, security & community / Specialist references / Forensic and DSCA handbooks",
+  "gap": "Not confirmed on a public issuer host: FBI Handbook of Forensic Services (fbi.gov returned 302 then HTTP 403); GTA 90-01-020 DSCA Handbook and GTA 90-01-021 (not found); CALL 'Disaster Response Staff Officer's Handbook' and 'Money as a Weapons System' (not in the public list read); BLM glossary of surveying terms (guessed URL 404); FJC pocket guides; Census enumerator manuals; UNHCR registration handbook.",
+  "option": "none needed",
+  "notes": [
+   "ATP 3-28.1 is the public DSCA reference."
+  ],
+  "id": "G143"
+ }
+]

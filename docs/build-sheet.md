@@ -130,6 +130,13 @@ ATAK-CIV distribution terms (TAK.gov), Meshtastic (GPL-3.0 app — launch/
 integrate via supported interfaces, don't embed), Kiwix (GPL-3.0 — same).
 A public download is not automatically commercial-redistribution rights.
 
+**Non-commercial gap fills (2026-12-03, `docs/kb-research/gapfill/`):** current OpenStax books are CC BY-NC-SA 4.0
+(only retired editions are still CC BY; checked on OpenStax's catalogue API), Hesperian's books and *Where There Is No
+Animal Doctor* may be copied only free or at cost, the Honey Bee Health Coalition Varroa guide and CORE Econ are
+CC BY-NC-ND, and PhET became CC BY-NC on 2026-03-29 (PhET counts institutional distribution programmes as
+commercial). Fine while BASTION is free and not sold (GPL-3.0, owner 11-22); they would have to come out of any kit
+that is sold. Card text adapted from a ShareAlike source carries that source's licence.
+
 ## Owner decisions, 2026-11-22 (asked one by one)
 
 | # | Decision | Answer |

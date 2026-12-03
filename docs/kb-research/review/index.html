@@ -12,7 +12,7 @@
    PICTURE: fifteen subject rows, each a bar split by priority, so the shape of the whole library reads at a glance.
    COLOUR and TYPE: oxford blue band, white panels, magenta for life-critical; Red Hat Display titles, Red Hat Text body.
    LAYOUT: band with the finding and four figures, the subject bars, decisions, findings, then the searchable shelf list. */
-:root{color-scheme:light dark;--bg:light-dark(#f4f6fa,#070f26);--panel:light-dark(#fff,#0f1c3d);--ink:light-dark(#0e1530,#e8ecf6);--soft:light-dark(#55607a,#a4adc6);--line:light-dark(#dfe3ec,#22305a);--band:#0b1f4b;--mag:#e0115f;--ess:light-dark(#2f5fb3,#7aa2ec);--spec:light-dark(#7a8fb8,#9fb0d6);--enr:light-dark(#c4cde0,#4a5a82);--add:light-dark(#e9a23b,#e9a23b)}
+:root{color-scheme:light dark;--bg:light-dark(#f4f6fa,#070f26);--panel:light-dark(#fff,#0f1c3d);--ink:light-dark(#0e1530,#e8ecf6);--soft:light-dark(#55607a,#a4adc6);--line:light-dark(#dfe3ec,#22305a);--band:#0b1f4b;--mag:#e0115f;--ess:light-dark(#2f5fb3,#7aa2ec);--spec:light-dark(#7a8fb8,#9fb0d6);--enr:light-dark(#c4cde0,#4a5a82);--add:light-dark(#e9a23b,#e9a23b);--gap:light-dark(#11806f,#3cc6b6)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
@@ -51,25 +51,27 @@ input:focus,select:focus,button:focus{outline:3px solid var(--mag);outline-offse
 .lc{background:var(--mag);color:#fff;border-color:var(--mag)}.es{background:var(--ess);color:#fff;border-color:var(--ess)}
 .bad{border-color:var(--mag);color:var(--mag)}
 .more{margin:18px auto 0;display:block}
+.gp{background:var(--gap);color:#fff;border-color:var(--gap)}
+table{border-collapse:collapse;width:100%;font-size:14px;margin-top:8px}td,th{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}tr.tot td{font-weight:700;border-bottom:2px solid var(--ink)}.scroll{overflow-x:auto}
 @media(max-width:600px){.bar{grid-template-columns:minmax(0,1fr) 3em}.bar .lb{grid-column:1/-1}.ctl{grid-template-columns:1fr 1fr}.ctl input{grid-column:1/-1}.row{grid-template-columns:1fr}.tags{justify-content:flex-start}}
 @media(prefers-reduced-motion:no-preference){.bar .tr i{transition:width .5s ease}}
 </style>
 </head>
 <body>
 <header class="band top"><div class="wrap">
-<h1>1,081 government sources for BASTION's new library, ready for one approval</h1>
-<p>Fable and ChatGPT each researched, independently and from the same brief, what the library needs from a backpacking trip to rebuilding after an extinction-level event, and the latest free government source for each topic. Claude compared the two, checked every link and merged them. Nothing has been downloaded or put on the phone.</p>
+<h1>BASTION's new library: 1,081 government sources, plus 121 checked sources where no government publishes one</h1>
+<p>Fable and ChatGPT each researched, independently and from the same brief, what the library needs from a backpacking trip to rebuilding after an extinction-level event, and the latest free government source for each topic. Claude compared the two, checked every link and merged them. Where no government source exists, you said "We should have them" (3 December): four checks then read each candidate's licence and latest edition on its publisher's own site, and only those we may keep and pass on come in. Nothing has been downloaded or put on the phone.</p>
 <div class="figs">
 <div class="fig1"><b id="f-src">1,081</b><span>sources in 15 subjects</span></div>
 <div class="fig1"><b id="f-ver">980</b><span>edition checked on the issuer's site by a researcher</span></div>
-<div class="fig1"><b id="f-ln">854</b><span>links answered Claude's check; 217 refuse scripts or did not resolve</span></div>
+<div class="fig1"><b id="f-ln">854</b><span>links answered Claude's check</span></div>
 <div class="fig1"><b>331</b><span>life-critical sources</span></div>
 </div></div></header>
 
 <section class="band"><div class="wrap"><div class="panel">
 <h2>What the library covers, by subject</h2>
 <div class="bars" id="bars"></div>
-<div class="key"><span><i style="background:var(--mag)"></i>life-critical</span><span><i style="background:var(--ess)"></i>essential</span><span><i style="background:var(--spec)"></i>specialist reference</span><span><i style="background:var(--enr)"></i>enrichment</span><span><i style="background:var(--add)"></i>added by ChatGPT, not yet rated</span></div>
+<div class="key"><span><i style="background:var(--mag)"></i>life-critical</span><span><i style="background:var(--ess)"></i>essential</span><span><i style="background:var(--spec)"></i>specialist reference</span><span><i style="background:var(--enr)"></i>enrichment</span><span><i style="background:var(--add)"></i>added by ChatGPT, not yet rated</span><span><i style="background:var(--gap)"></i>gap fill (not government; licence checked)</span></div>
 </div>
 
 <div class="cols">
@@ -77,7 +79,7 @@ input:focus,select:focus,button:focus{outline:3px solid var(--mag);outline-offse
 <li><b>The 936 US federal sources</b> are the core. Approve them as the new library.</li>
 <li><b>Other government bodies:</b> 113 intergovernmental (WHO, FAO, IAEA, UN), 10 foreign governments, 9 US states, 13 Cooperative Extension. Some WHO material is licensed non-commercial share-alike. Include them, labelled?</li>
 <li><b>Very large items:</b> FDA DailyMed, every drug label, is about 17 GB; take a subset. The Army publications ZIM is about 8 GB but dated December 2024 and missing the 2025–26 editions, so take the current PDFs one by one instead.</li>
-<li><b>Gaps the government-only rule leaves:</b> a general encyclopedia, dictionary and school textbooks; lay medical, dental and midwifery handbooks; spinning, pottery, glass, smelting, small-engine and car repair; lay veterinary care; edible wild plants. No government publishes these. Fable names the best free non-government option for each, not included without your OK.</li>
+<li><b>Gaps the government-only rule leaves:</b> answered 3 December, "We should have them." 121 sources come in (below). Still yours: <b>ask 11 publishers for permission?</b> Hesperian (<i>Where There Is No Doctor</i>, <i>Dentist</i>, <i>A Book for Midwives</i> and two more) requires written permission for any digital copy and says it grants it without fees; MSF, IFRC, Sphere, Eawag and the Library of Congress braille course likewise. Asking means emailing them on your behalf.</li>
 </ol></div>
 <div class="panel"><h2>What the research found</h2><ul>
 <li>Army first aid: TC 4-02.1 is inactive; ATP 4-02.11 (23 March 2026) replaces it. TB MED 508 is February 2026.</li>
@@ -90,6 +92,15 @@ input:focus,select:focus,button:focus{outline:3px solid var(--mag);outline-offse
 <li>NGA's maritime site (Bowditch, List of Lights, sight-reduction tables) does not resolve from the PC; NRCS soil and water pages block scripts but open in a browser.</li>
 </ul></div>
 </div>
+<div class="panel" style="margin-top:18px"><h2>Gap fills: what comes in, and whether it fits the S24+</h2>
+<p class="count" id="gf-sum">Loading…</p>
+<div class="cols" style="margin-top:6px">
+<div class="scroll"><h3>Storage (GB)</h3><table id="gf-store"></table></div>
+<div><h3>Needs the publisher's permission first</h3><ul id="gf-ask"></ul></div>
+</div>
+<h3 style="margin-top:18px">Kiwix collections chosen</h3><div class="scroll"><table id="gf-zim"></table></div>
+<p class="count">Filter the shelf list by priority “gap fill” to see all 121, each with its licence. Non-commercial licences (current OpenStax books, iFixit, “free or at cost” books) are fine while BASTION is free; they would have to come out of any kit that is sold.</p>
+</div>
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="wrap"><div class="panel">
@@ -98,9 +109,9 @@ input:focus,select:focus,button:focus{outline:3px solid var(--mag);outline-offse
 <div class="ctl">
 <input id="q" type="search" placeholder="Search, e.g. snakebite, ERG, TB MED" aria-label="Search sources">
 <select id="fd" aria-label="Subject"><option value="">All subjects</option></select>
-<select id="fp" aria-label="Priority"><option value="">All priorities</option><option>life-critical</option><option>essential</option><option>specialist</option><option>enrichment</option><option value="added by ChatGPT">added by ChatGPT</option></select>
+<select id="fp" aria-label="Priority"><option value="">All priorities</option><option>life-critical</option><option>essential</option><option>specialist</option><option>enrichment</option><option value="added by ChatGPT">added by ChatGPT</option><option value="gap fill">gap fill</option></select>
 <select id="fl" aria-label="Link"><option value="">All links</option><option value="ok">link answered</option><option value="blocked">refuses scripts</option><option value="unreachable">did not resolve</option><option value="gone">gone</option><option value="server error">server error</option><option value="error">other error</option></select>
-<select id="fi" aria-label="Issuer type"><option value="">All issuers</option><option value="us-federal">US federal</option><option value="intergovernmental">intergovernmental</option><option value="foreign-government">foreign government</option><option value="us-state">US state</option><option value="extension">Extension</option></select>
+<select id="fi" aria-label="Issuer type"><option value="">All issuers</option><option value="us-federal">US federal</option><option value="intergovernmental">intergovernmental</option><option value="foreign-government">foreign government</option><option value="us-state">US state</option><option value="extension">Extension</option><option value="non-government">non-government</option><option value="public-domain-mirror">public-domain copy</option></select>
 </div>
 <p class="count" id="cnt">Loading the list…</p>
 <div id="list"></div>
@@ -111,8 +122,8 @@ input:focus,select:focus,button:focus{outline:3px solid var(--mag);outline-offse
 {
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeUrl=u=>/^https:\/\//i.test(u||'')?u:'';
-const COL={'life-critical':'var(--mag)','essential':'var(--ess)','specialist':'var(--spec)','enrichment':'var(--enr)','added by ChatGPT':'var(--add)'};
-const ORDER=['life-critical','essential','specialist','enrichment','added by ChatGPT'];
+const COL={'life-critical':'var(--mag)','essential':'var(--ess)','specialist':'var(--spec)','enrichment':'var(--enr)','added by ChatGPT':'var(--add)','gap fill':'var(--gap)'};
+const ORDER=['life-critical','essential','specialist','enrichment','added by ChatGPT','gap fill'];
 const LN={ok:'link answered',blocked:'refuses scripts',unreachable:'did not resolve',gone:'gone','server error':'server error',error:'error',unchecked:'unchecked'};
 let all=[],shown=0;const PAGE=150;
 const $=id=>document.getElementById(id);
@@ -121,6 +132,14 @@ function bars(s){
   $('bars').innerHTML=doms.map(([d,c])=>{const n=Object.values(c).reduce((a,b)=>a+b,0);
     const seg=ORDER.filter(p=>c[p]).map(p=>`<i title="${esc(p)}: ${c[p]}" style="width:${(c[p]/max*100).toFixed(2)}%;background:${COL[p]}"></i>`).join('');
     return `<div class="bar"><span class="lb">${esc(d)}</span><span class="tr">${seg}</span><span class="n">${n}</span></div>`}).join('');
+}
+function gapfill(g){
+  if(!g)return;const ph=g.phone,f=x=>Number(x).toFixed(1);
+  $('gf-sum').textContent=`${g.checked} candidates checked on the publishers' sites; ${g.include} come in (${g.shareYes} free to pass on; the rest are Extension publications that do not state sharing terms, kept but not shared between phones). Of Fable's ${Object.values(g.gaps).reduce((a,b)=>a+b,0)} gaps: ${g.gaps.filled} filled, ${g.gaps.collection} covered by a chosen collection, ${g.gaps['none needed']} need nothing more, ${g.gaps.unreachable} wait on a government site that was down, ${g.gaps.open} still open.`;
+  const rows=[['Phone storage',ph.total],['Other apps and the system','about '+ph.other_apps],['Government core (estimate)',ph.core_low+'–'+ph.core_high],['Gap-fill collections',f(g.zimGB)],['Gap-fill single files',f(g.filesGB)],['Maps, speech, AI model','about '+ph.maps_models]];
+  $('gf-store').innerHTML=rows.map(([a,b])=>`<tr><td>${esc(a)}</td><td class="n">${esc(b)}</td></tr>`).join('')+`<tr class="tot"><td>Left free</td><td class="n">about ${esc(g.leftGB[0])}–${esc(g.leftGB[1])}</td></tr>`;
+  $('gf-ask').innerHTML=g.ask.map(a=>`<li><b>${esc(a.ti)}</b> <span class="count">${esc(a.pub)}</span></li>`).join('');
+  $('gf-zim').innerHTML='<tr><th>Collection</th><th>Date</th><th class="n">GB</th><th>What</th><th>Licence</th></tr>'+g.zims.map(z=>`<tr><td>${esc(z.file.replace('.zim',''))}</td><td>${esc(z.date)}</td><td class="n">${esc(f(z.gb))}</td><td>${esc(z.what)}</td><td>${esc(z.lic)}</td></tr>`).join('');
 }
 function match(r){
   const q=$('q').value.trim().toLowerCase();
@@ -133,10 +152,11 @@ function match(r){
 }
 function rowHtml(r){
   const u=safeUrl(r.url);
-  const pc=r.p==='life-critical'?'lc':r.p==='essential'?'es':'';
+  const pc=r.p==='life-critical'?'lc':r.p==='essential'?'es':r.p==='gap fill'?'gp':'';
   const tags=[`<span class="tag ${pc}">${esc(r.p||'unrated')}</span>`,`<span class="tag">${esc(r.role==='encyclopedia'?'encyclopedia':'guide')}</span>`,
     `<span class="tag ${['gone','unreachable','error','server error'].includes(r.ln)?'bad':''}">${esc(LN[r.ln]||r.ln)}</span>`,
     r.v?'':'<span class="tag bad">edition not verified</span>', r.by==='both'?'<span class="tag">found by both</span>':r.by==='chatgpt'?'<span class="tag">ChatGPT only</span>':'',
+    r.lic&&r.by==='gapfill'?`<span class="tag">${esc(r.lic)}</span>`:'', r.sh&&r.sh!=='yes'?'<span class="tag">sharing terms not stated</span>':'',
     r.mb?`<span class="tag">${r.mb>=1024?(r.mb/1024).toFixed(1)+' GB':Math.round(r.mb)+' MB'}</span>`:''].join('');
   return `<div class="row"><div><div class="ti">${u?`<a href="${esc(u)}">${esc(r.ti)}</a>`:esc(r.ti)}</div>
 <div class="meta">${esc(r.iss)}${r.pub?' · '+esc(r.pub):''} · ${esc(r.ed||'edition not stated')}</div>
@@ -158,7 +178,7 @@ function render(reset){
 async function load(){
   try{
     const [s,rows]=await Promise.all([fetch('summary.json').then(r=>r.json()),fetch('sources.json').then(r=>r.json())]);
-    bars(s);
+    bars(s);gapfill(s.gapfill);
     $('f-src').textContent=s.sources.toLocaleString();$('f-ver').textContent=s.verified.toLocaleString();$('f-ln').textContent=(s.links.ok||0).toLocaleString();
     const dorder=Object.keys(s.domains);
     all=rows.sort((a,b)=>dorder.indexOf(a.d)-dorder.indexOf(b.d)||a.t.localeCompare(b.t)||ORDER.indexOf(a.p)-ORDER.indexOf(b.p)||a.ti.localeCompare(b.ti));
