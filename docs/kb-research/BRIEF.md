@@ -46,6 +46,17 @@ century. Then check your coverage against established frameworks (for coverage o
 - **It must work offline.** For each source: format (PDF, HTML site, ZIM), approximate size, and how it gets onto the
   phone (download the PDF; an existing Kiwix ZIM of the site; or a site that would have to be captured).
 
+## Owner addendum (2026-12-02, sent to both researchers)
+
+1. **Find the obscure, high-value government references** a specialist would know, the kind of thing the Emergency
+   Response Guidebook (DOT/PHMSA, hazardous materials) is: specialized handbooks, pocket guides, field guides, job
+   aids, data tables and databases that rarely show up in general lists but are decisive in their niche. Search each
+   domain specifically for them rather than stopping at the well-known agency pages. The ERG itself belongs in the
+   list (latest edition, verified). Add a section "Specialist references" to `knowledge-map.md`.
+2. **BASTION is phone-only:** there is no PC in the field. Every source must be usable on the phone alone. A web
+   database or interactive tool counts only if an offline copy exists or can be made (PDF, ZIM, downloadable data);
+   say which, or list it as a gap.
+
 ## What to deliver
 
 Write `knowledge-map.md` and `sources.json` (paths in your task instructions).
