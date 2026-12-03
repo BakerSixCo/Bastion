@@ -224,6 +224,30 @@
    "output": "C:/Users/owner/StudioProjects/Bastion-chatgpt4/tools/knowledge/pipeline/.mutation-private/local-reviewer-3/trial-qwen3.5-9b"
   },
   {
+   "id": "local-reviewer-3-trial-mistral",
+   "title": "Reviewer trial, Mistral Small 3.2 24B Q4_K_M (Mistral family): same 68 released round-two fixtures and frozen checklist prompt as the Phi-4 and Qwen3.5-9B trials, runner claude/local-reviewer-3 c65c1f1, 28 of 40 layers on the Arc GPU (the whole model does not fit its 16 GB share). Owner 2026-12-02: no Gemini, so Mistral is the remaining third reviewer family; ahead of iFixit (owner: cards first; iFixit resumes per article). Hostile-review receipts for measurement only: nothing approves a card.",
+   "cmd": [
+    "{python}",
+    "-I",
+    "C:/Users/owner/StudioProjects/Bastion-reviewer3/tools/knowledge/pipeline/run_hostile_checklist.py",
+    "C:/Users/owner/StudioProjects/Bastion-chatgpt4/tools/knowledge/pipeline/.mutation-private/local-reviewer-3/trial-packet",
+    "C:/Users/owner/StudioProjects/Bastion-chatgpt4/tools/knowledge/pipeline/.mutation-private/local-reviewer-3/trial-mistral-small-3.2",
+    "--engine",
+    "tools/kit/pc-eval/llama-vulkan/llama-completion.exe",
+    "--model",
+    "tools/kit/pc-eval/models/mistralai_Mistral-Small-3.2-24B-Instruct-2506-Q4_K_M.gguf",
+    "--family",
+    "mistral",
+    "--gpu-layers",
+    "28",
+    "--tokens-per-second",
+    "3"
+   ],
+   "approved": true,
+   "est_hours": 7.0,
+   "output": "C:/Users/owner/StudioProjects/Bastion-chatgpt4/tools/knowledge/pipeline/.mutation-private/local-reviewer-3/trial-mistral-small-3.2"
+  },
+  {
    "id": "zim-enrich-ifixit",
    "title": "ZIM retrieval enrichment (GPU/llama, gemma-4-E4B): summary + key terms for every iFixit repair guide (3.4 GB ZIM). Repair is otherwise only browsable; this makes the right guide findable by symptom/part/tool. Search-index aid only, never an answer. Resumable.",
    "cmd": [
