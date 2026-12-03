@@ -448,6 +448,8 @@ private fun LocalAiCard() {
     val ctx = LocalContext.current
     val ai = remember { LocalAi.get(ctx) }
     val state by ai.state.collectAsState()
+    val kitNote by ai.kitNote.collectAsState()
+    LaunchedEffect(Unit) { ai.checkKit() }
     val scope = rememberCoroutineScope()
     var message by remember { mutableStateOf<String?>(null) }
     val picker = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
@@ -528,7 +530,7 @@ private fun LocalAiCard() {
                     }
                 }
             }
-            message?.let {
+            (message ?: kitNote)?.let {
                 Text(it, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
             Text(
@@ -542,7 +544,8 @@ private fun LocalAiCard() {
 
 private fun localAiBody(s: AiState): String = when (s) {
     is AiState.NoModel -> "Not installed. No model file is present, so Ask returns matching library " +
-        "passages only. Import a LiteRT-LM model (.litertlm), e.g. Gemma 4 E2B, copied onto this phone."
+        "passages only. The PC setup tool copies the model that suits this phone, and BASTION imports it on start. " +
+        "Or import a LiteRT-LM model (.litertlm), e.g. Gemma 4 E2B, copied onto this phone."
     is AiState.Importing -> "Importing model… ${TextUtil.formatSize(s.copiedBytes)}" +
         (s.totalBytes?.let { " of ${TextUtil.formatSize(it)}" } ?: "")
     is AiState.Ready -> "Model file present: ${s.file.name} (${TextUtil.formatSize(s.file.length())}). " +
@@ -631,6 +634,7 @@ private fun ZimCard() {
                 if (sd != null) OutlinedButton(enabled = !busy, onClick = { pick(true) }) { Text("Add to SD card") }
                 TextButton(enabled = !busy, onClick = {
                     message = null
+                    LocalAi.get(ctx).checkKit()
                     scope.launch { zim.restore(); message = "Rescanned the reference folders." }
                 }) { Text("Rescan") }
             }

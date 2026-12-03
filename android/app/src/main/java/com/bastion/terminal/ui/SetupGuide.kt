@@ -166,6 +166,7 @@ fun SetupGuide(status: SetupStatus, onClose: () -> Unit) {
             n = 1, title = "AI model", done = status.modelReady,
             state = if (status.modelReady) "A model is installed." else "No model yet — Ask can only show matching passages.",
             steps = listOf(
+                "Set up with the PC tool? It copies the model that suits this phone's memory and BASTION imports it by itself. Otherwise:",
                 "Download “gemma-4-E2B-it.litertlm” (2.6 GB, free, Apache-2.0) from huggingface.co/litert-community/gemma-4-E2B-it-litert-lm.",
                 "If you downloaded it on a computer, copy it to this phone over USB (the Download folder is fine).",
                 "In Settings (the gear at the top right), under Local AI, tap “Import model file” and pick it. The copy takes a minute or two.",

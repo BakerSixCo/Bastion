@@ -87,6 +87,20 @@ Tested on named physical hardware (Galaxy S24+ SM-S926U1, Android 17):
     imported it in BASTION: connected. The TAK channel is 0: LongFast because the simulated radios have no private
     channel since the 2.8.3 upgrade (simulated radio, no RF); real radios must use a private channel.
   - JVM tests 398/398, lint clean. Person checks added to `phone-check.ps1`.
+- **AI model chosen by the phone's memory, no file picker (owner 12-02: "Can't we pick the model automatically by
+  detecting ram").** BASTION already chose among imported models (the largest no bigger than 35% of memory, else the
+  smallest); the import itself was the chore. Now `provision.ps1` copies only the model that suits the phone (E4B on
+  the S24+'s 12 GB, E2B on 8 GB) to BASTION's `models` folder, and BASTION imports it at start, when Settings opens and
+  on Rescan (BASTION is the home screen on a managed phone and seldom restarts), then deletes the folder copy. A model
+  the phone would not use stays in the folder and Settings names it; a byte-identical copy of an imported model is
+  deleted. `ModelPickTest` (9): the pick, what to import, the byte comparison, and that `provision.ps1` and
+  `phone-check.ps1` use the same 35%. **Tested on the S24+, release build:** with E4B already imported by hand, the
+  folder's E4B copy was found identical and deleted and E2B was left and named; a 3.76 GB test file
+  (`zz-test-not-a-model`) became the pick and was imported in 8 s with no picker, then removed in Settings, leaving
+  E4B in use. Found during the test: start-up alone missed a file copied in later, so the check also runs when
+  Settings opens. `phone-check.ps1`: new automatic check "AI model imported"; all automatic checks pass. JVM tests
+  407/407, lint clean. Not tested: `provision.ps1` end to end on a fresh phone (its model choice was run against
+  the S24+: E4B).
 - Release key: not yet backed up (owner told; prerequisite for later updates).
 
 ### TAK picture in BASTION (2026-12-01)

@@ -10,7 +10,8 @@
 #     account (no Google sign-in). Android refuses the device-manager role otherwise.
 #   - Enable USB debugging (Settings > About > tap Build number 7 times > Developer options).
 #   - Put companion app .apk files in tools\kit\ (Meshtastic, ATAK-CIV, Kiwix),
-#     plus optionally a .litertlm model and .zim files. BASTION installs the apps itself.
+#     plus optionally .litertlm models and .zim files. BASTION installs the apps itself, and
+#     imports the one model that suits the phone's memory when it starts.
 #
 # Build the kit folder first with tools\kit-build.ps1 (downloads from official sources and
 # verifies every file). Add -Sd to put reference files on the phone's SD card.
@@ -74,9 +75,20 @@ if (Test-Path $Kit) {
         switch -Regex ($f.Extension) {
             '\.apk$'      { Write-Host "Kit app: $($f.Name)";   A push $f.FullName "$media/kit/$($f.Name)" | Select-Object -Last 1 }
             '\.zim$'      { Write-Host "Reference: $($f.Name)"; A push $f.FullName "$zimDir/$($f.Name)" | Select-Object -Last 1 }
-            '\.litertlm$' { Write-Host "AI model: $($f.Name) -> Download (import it in BASTION > Home > Local AI)"
-                            A push $f.FullName "/sdcard/Download/$($f.Name)" | Select-Object -Last 1 }
         }
+    }
+    # AI model: only the one that suits this phone's memory, by LocalAi.pick's rule (the largest no bigger than
+    # MEMORY_SHARE of the memory, else the smallest; ModelPickTest checks the share matches). BASTION imports it
+    # from its models folder when it starts, then deletes this copy. Found 12-02: the file-picker import was a chore.
+    $models = @(Get-ChildItem $Kit -File -Filter '*.litertlm' | Sort-Object Length)
+    if ($models) {
+        $memKb = [long](("$(A shell grep MemTotal /proc/meminfo)") -replace '\D', '')
+        $share = 0.35
+        $fit = @($models | Where-Object { $_.Length -le $memKb * 1024 * $share })
+        $m = if ($fit) { $fit[-1] } else { $models[0] }
+        Write-Host ("AI model: {0} (suits this phone's {1:N1} GB of usable memory; BASTION imports it on start)" -f $m.Name, ($memKb / 1MB))
+        A shell mkdir -p "$media/models" | Out-Null
+        A push $m.FullName "$media/models/$($m.Name)" | Select-Object -Last 1
     }
     # Documents (PDF, text, Markdown, EPUB) in kit\docs: BASTION adds them to its library when it starts.
     $docs = Join-Path $Kit 'docs'
@@ -122,7 +134,7 @@ if (Test-Path $speech) {
 }
 
 # Files pushed over adb are not in Android's media index until it rescans, so the file picker
-# (model import in Home > Local AI) would not show the models in Download.
+# would not show them.
 A shell content call --uri content://media/ --method scan_volume --arg external_primary | Out-Null
 A shell am start -n "$pkg/.MainActivity" | Out-Null
 Write-Host ''
