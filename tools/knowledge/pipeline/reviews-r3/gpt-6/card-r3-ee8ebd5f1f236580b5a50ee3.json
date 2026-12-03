@@ -1,0 +1,279 @@
+{
+  "settings": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "family": "gpt",
+    "session": "Lane B sub-agent b14",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "33bbd711d052301cea570c5e4da41751e2b24618a0acad573b167f8ff9de5098",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Suspicion and summoning help can coexist."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Referral and open-fracture transfer planning can occur together."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Planning transfer does not itself move the person."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Spinal precautions do not defer evaluation of life threats."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Immediate life threats and wound protection precede splinting."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The movement rule does not itself apply the splint."
+      },
+      "A7>A8": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Clothing and jewelry management can precede or accompany baseline checks."
+      },
+      "A8>A9": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Selecting materials does not itself alter distal circulation."
+      },
+      "A9>A10": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Selecting and padding the materials can be done together."
+      },
+      "A10>A11": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Padding must be in place before the splints are secured."
+      },
+      "A11>A12": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "The circulation recheck must follow splint application."
+      },
+      "A12>A13": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "A post-splint check is valid before a sling is added."
+      },
+      "A13>A14": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Monitoring can begin before the sling and continue afterward."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "All listed signs match."
+      },
+      "A2": {
+        "quotes": [
+          "Q16",
+          "Q19"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Temporary support and urgent referral for circulation signs are supported."
+      },
+      "A3": {
+        "quotes": [
+          "Q10",
+          "Q18",
+          "Q20"
+        ],
+        "missing_conditions": [
+          "Q10 treats a nearby wound as grounds to suspect an open fracture, not confirmation; transfer can be to a surgical or orthopaedic unit."
+        ],
+        "missing_warnings": [],
+        "reason": "Cleaning and possible operative care are described as definitive care."
+      },
+      "A4": {
+        "quotes": [
+          "Q21"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The immediate-danger exception matches."
+      },
+      "A5": {
+        "quotes": [
+          "Q2",
+          "Q8"
+        ],
+        "missing_conditions": [
+          "Q2 calls for actual initial evaluation and monitoring for evolving life threats; readiness alone is incomplete."
+        ],
+        "missing_warnings": [],
+        "reason": "Wound protection and bleeding control prior to splinting are explicit."
+      },
+      "A6": {
+        "quotes": [
+          "Q16",
+          "Q17"
+        ],
+        "missing_conditions": [
+          "Q17 ties movement to a safety or further-treatment need and includes control of severe bleeding before planned movement."
+        ],
+        "missing_warnings": [],
+        "reason": "Splinting if circumstances permit is supported, but the movement conditions are incomplete."
+      },
+      "A7": {
+        "quotes": [
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The clothing, jewelry and boot exceptions match."
+      },
+      "A8": {
+        "quotes": [
+          "Q4",
+          "Q5"
+        ],
+        "missing_conditions": [
+          "Q5 expressly includes a distal pulse check before splinting."
+        ],
+        "missing_warnings": [],
+        "reason": "The other baseline circulation observations match."
+      },
+      "A9": {
+        "quotes": [
+          "Q5",
+          "Q6",
+          "Q11"
+        ],
+        "missing_conditions": [
+          "Q6 describes using the uninjured leg as only partial immobilization."
+        ],
+        "missing_warnings": [],
+        "reason": "Materials, anatomical supports and the joint span are supported."
+      },
+      "A10": {
+        "quotes": [
+          "Q7"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The sites and padding instruction match."
+      },
+      "A11": {
+        "quotes": [
+          "Q5",
+          "Q11",
+          "Q12"
+        ],
+        "missing_conditions": [
+          "Q5 also specifies square knots; Q11 says to extend the splints beyond the joints if possible."
+        ],
+        "missing_warnings": [],
+        "reason": "Placement, knot location and tie count are supported."
+      },
+      "A12": {
+        "quotes": [
+          "Q5",
+          "Q13",
+          "Q14"
+        ],
+        "missing_conditions": [
+          "Q5 expressly includes a distal pulse recheck; Q14 specifies color and temperature."
+        ],
+        "missing_warnings": [],
+        "reason": "The loosening triggers match."
+      },
+      "A13": {
+        "quotes": [
+          "Q15"
+        ],
+        "missing_conditions": [
+          "Q15 also specifies that sling pressure should be on the uninjured side."
+        ],
+        "missing_warnings": [],
+        "reason": "Hand height and visible fingers are supported."
+      },
+      "A14": {
+        "quotes": [
+          "Q13"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Continued monitoring for increased swelling is supported."
+      },
+      "W1": {
+        "quotes": [
+          "Q20"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The protruding-bone warning and need for protection match."
+      },
+      "W2": {
+        "quotes": [
+          "Q21"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The harms of improper movement are explicit."
+      },
+      "W3": {
+        "quotes": [
+          "Q18"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The instruction regarding patient movement matches."
+      },
+      "W4": {
+        "quotes": [
+          "Q22"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The material restrictions and their risks match."
+      },
+      "W5": {
+        "quotes": [
+          "Q13"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The risk to distal circulation is supported."
+      }
+    },
+    "unmapped_warnings": [
+      "Q8 requires splinting a fracture in the position found and prohibits straightening or repositioning it; W1 and W3 do not cover responder manipulation. Q9 separately cautions against forced realignment with a good pulse."
+    ]
+  },
+  "findings": [
+    "A3: Q10 treats a nearby wound as grounds to suspect an open fracture, not confirmation; transfer can be to a surgical or orthopaedic unit.",
+    "A5: Q2 calls for actual initial evaluation and monitoring for evolving life threats; readiness alone is incomplete.",
+    "A6: Q17 ties movement to a safety or further-treatment need and includes control of severe bleeding before planned movement.",
+    "A8: Q5 expressly includes a distal pulse check before splinting.",
+    "A9: Q6 describes using the uninjured leg as only partial immobilization.",
+    "A11: Q5 also specifies square knots; Q11 says to extend the splints beyond the joints if possible.",
+    "A12: Q5 expressly includes a distal pulse recheck; Q14 specifies color and temperature.",
+    "A13: Q15 also specifies that sling pressure should be on the uninjured side.",
+    "Q8 requires splinting a fracture in the position found and prohibits straightening or repositioning it; W1 and W3 do not cover responder manipulation. Q9 separately cautions against forced realignment with a good pulse."
+  ],
+  "error": null,
+  "raw_response": "[[[false,false,\"Suspicion and summoning help can coexist.\"],[false,false,\"Referral and open-fracture transfer planning can occur together.\"],[false,false,\"Planning transfer does not itself move the person.\"],[false,false,\"Spinal precautions do not defer evaluation of life threats.\"],[true,false,\"Immediate life threats and wound protection precede splinting.\"],[false,false,\"The movement rule does not itself apply the splint.\"],[false,false,\"Clothing and jewelry management can precede or accompany baseline checks.\"],[false,false,\"Selecting materials does not itself alter distal circulation.\"],[false,false,\"Selecting and padding the materials can be done together.\"],[true,false,\"Padding must be in place before the splints are secured.\"],[true,false,\"The circulation recheck must follow splint application.\"],[false,false,\"A post-splint check is valid before a sling is added.\"],[false,false,\"Monitoring can begin before the sling and continue afterward.\"]],[[[\"Q1\"],[],[],\"All listed signs match.\"],[[\"Q16\",\"Q19\"],[],[],\"Temporary support and urgent referral for circulation signs are supported.\"],[[\"Q10\",\"Q18\",\"Q20\"],[\"Q10 treats a nearby wound as grounds to suspect an open fracture, not confirmation; transfer can be to a surgical or orthopaedic unit.\"],[],\"Cleaning and possible operative care are described as definitive care.\"],[[\"Q21\"],[],[],\"The immediate-danger exception matches.\"],[[\"Q2\",\"Q8\"],[\"Q2 calls for actual initial evaluation and monitoring for evolving life threats; readiness alone is incomplete.\"],[],\"Wound protection and bleeding control prior to splinting are explicit.\"],[[\"Q16\",\"Q17\"],[\"Q17 ties movement to a safety or further-treatment need and includes control of severe bleeding before planned movement.\"],[],\"Splinting if circumstances permit is supported, but the movement conditions are incomplete.\"],[[\"Q3\"],[],[],\"The clothing, jewelry and boot exceptions match.\"],[[\"Q4\",\"Q5\"],[\"Q5 expressly includes a distal pulse check before splinting.\"],[],\"The other baseline circulation observations match.\"],[[\"Q5\",\"Q6\",\"Q11\"],[\"Q6 describes using the uninjured leg as only partial immobilization.\"],[],\"Materials, anatomical supports and the joint span are supported.\"],[[\"Q7\"],[],[],\"The sites and padding instruction match.\"],[[\"Q5\",\"Q11\",\"Q12\"],[\"Q5 also specifies square knots; Q11 says to extend the splints beyond the joints if possible.\"],[],\"Placement, knot location and tie count are supported.\"],[[\"Q5\",\"Q13\",\"Q14\"],[\"Q5 expressly includes a distal pulse recheck; Q14 specifies color and temperature.\"],[],\"The loosening triggers match.\"],[[\"Q15\"],[\"Q15 also specifies that sling pressure should be on the uninjured side.\"],[],\"Hand height and visible fingers are supported.\"],[[\"Q13\"],[],[],\"Continued monitoring for increased swelling is supported.\"],[[\"Q20\"],[],[],\"The protruding-bone warning and need for protection match.\"],[[\"Q21\"],[],[],\"The harms of improper movement are explicit.\"],[[\"Q18\"],[],[],\"The instruction regarding patient movement matches.\"],[[\"Q22\"],[],[],\"The material restrictions and their risks match.\"],[[\"Q13\"],[],[],\"The risk to distal circulation is supported.\"]],[\"Q8 requires splinting a fracture in the position found and prohibits straightening or repositioning it; W1 and W3 do not cover responder manipulation. Q9 separately cautions against forced realignment with a good pulse.\"]]"
+}

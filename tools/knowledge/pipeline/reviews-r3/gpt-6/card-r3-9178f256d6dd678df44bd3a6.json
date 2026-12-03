@@ -1,0 +1,147 @@
+{
+  "settings": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "family": "gpt",
+    "session": "Lane B sub-agent b01",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "dec98a6439778cd86a9808d225b36a5b9a7f24fe7345f4dd7288e5dd4a4af6f6",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The overview imposes no timing prerequisite."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Rest and intermittent cooling can start together."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Cooling and support can be coordinated."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Stabilization and elevation can be coordinated."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Boot precautions apply whenever ankle support is considered."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The signs and boot precaution do not impose a step order."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A2": {
+        "quotes": [
+          "Q2"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A3": {
+        "quotes": [
+          "Q2"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A4": {
+        "quotes": [
+          "Q2"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A5": {
+        "quotes": [
+          "Q2"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A6": {
+        "quotes": [
+          "Q2"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A7": {
+        "quotes": [
+          "Q1",
+          "Q3"
+        ],
+        "missing_conditions": [
+          "Q3 also lists swelling, cramping, inflammation and occasional loss of muscle function in severe strains."
+        ],
+        "missing_warnings": [],
+        "reason": "The common list omits cited strain presentations."
+      },
+      "W1": {
+        "quotes": [
+          "Q4"
+        ],
+        "missing_conditions": [
+          "Q4 does not establish proximity to bone alone as a criterion."
+        ],
+        "missing_warnings": [
+          "Q4 also flags significant pain with marked swelling."
+        ],
+        "reason": "The fracture screening list omits a supported sign and adds an unsupported criterion."
+      },
+      "W2": {
+        "quotes": [
+          "Q5"
+        ],
+        "missing_conditions": [
+          "Q5 frames the escalation in suspected extremity fractures."
+        ],
+        "missing_warnings": [],
+        "reason": "The symptom list is supported, with broader scope in this card."
+      },
+      "W3": {
+        "quotes": [
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      }
+    },
+    "unmapped_warnings": []
+  },
+  "findings": [
+    "A7: Q3 also lists swelling, cramping, inflammation and occasional loss of muscle function in severe strains.",
+    "W1: Q4 does not establish proximity to bone alone as a criterion.",
+    "W1: Q4 also flags significant pain with marked swelling.",
+    "W2: Q5 frames the escalation in suspected extremity fractures."
+  ],
+  "error": null,
+  "raw_response": "[\r\n  [\r\n    [\r\n      false,\r\n      false,\r\n      \"The overview imposes no timing prerequisite.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Rest and intermittent cooling can start together.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Cooling and support can be coordinated.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Stabilization and elevation can be coordinated.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Boot precautions apply whenever ankle support is considered.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"The signs and boot precaution do not impose a step order.\"\r\n    ]\r\n  ],\r\n  [\r\n    [\r\n      [\r\n        \"Q1\",\r\n        \"Q3\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q2\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q2\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q2\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q2\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q2\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q1\",\r\n        \"Q3\"\r\n      ],\r\n      [\r\n        \"Q3 also lists swelling, cramping, inflammation and occasional loss of muscle function in severe strains.\"\r\n      ],\r\n      [],\r\n      \"The common list omits cited strain presentations.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q4\"\r\n      ],\r\n      [\r\n        \"Q4 does not establish proximity to bone alone as a criterion.\"\r\n      ],\r\n      [\r\n        \"Q4 also flags significant pain with marked swelling.\"\r\n      ],\r\n      \"The fracture screening list omits a supported sign and adds an unsupported criterion.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q5\"\r\n      ],\r\n      [\r\n        \"Q5 frames the escalation in suspected extremity fractures.\"\r\n      ],\r\n      [],\r\n      \"The symptom list is supported, with broader scope in this card.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q3\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ]\r\n  ],\r\n  []\r\n]\r\n"
+}

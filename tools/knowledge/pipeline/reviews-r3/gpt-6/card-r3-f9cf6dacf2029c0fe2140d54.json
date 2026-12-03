@@ -1,0 +1,292 @@
+{
+  "settings": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "family": "gpt",
+    "session": "Lane B sub-agent b14",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "c5945fe2c34196764f8f2eecb129e43414f5aa08649fe3815a04db4cf074bdf0",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Mobilizing help and stopping exposure can proceed together."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Exposing the person to replace wet clothing before shelter can worsen cooling."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Ground insulation and clothing replacement can proceed together."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Wrapping and ground insulation can be arranged in either order."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Limiting heat loss precedes an optional oral intake step."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The shivering explanation does not itself assess swallowing or alertness."
+      },
+      "A7>A8": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Gentle handling applies regardless of the shivering explanation."
+      },
+      "A8>A9": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Evacuation can be requested as handling precautions are applied."
+      },
+      "A9>A10": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Evacuation preparation and permitted warmth can occur concurrently."
+      },
+      "A10>A11": {
+        "harmful_if_reversed": true,
+        "reversed": true,
+        "reason": "External warming is discussed before the time-sensitive assessment applicable to unresponsive patients."
+      },
+      "A11>A12": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Assessment is a safeguard against compressions when a pulse is present."
+      },
+      "A12>A13": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Transport preparations cannot take priority over indicated compressions."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q2",
+          "Q4"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The emergency status and need for evacuation are explicit."
+      },
+      "A2": {
+        "quotes": [
+          "Q3",
+          "Q4",
+          "Q8",
+          "Q11"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [
+          "Q8 and Q11 establish gentle handling and horizontal positioning for the relevant casualties; A8 appears after the initial move."
+        ],
+        "reason": "The shelter step is supported but its movement precautions appear late."
+      },
+      "A3": {
+        "quotes": [
+          "Q3",
+          "Q4",
+          "Q7"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Replacement with dry clothing or insulation is supported."
+      },
+      "A4": {
+        "quotes": [
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited materials and purpose match."
+      },
+      "A5": {
+        "quotes": [
+          "Q3",
+          "Q4",
+          "Q5"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The coverage and unobstructed-face requirement match."
+      },
+      "A6": {
+        "quotes": [
+          "Q3",
+          "Q4",
+          "Q6",
+          "Q11"
+        ],
+        "missing_conditions": [
+          "Q3 specifies supervised drinking. Q6 and Q11 qualify oral intake by severity and shivering as well as consciousness and ability to swallow; the restriction appears separately in W1."
+        ],
+        "missing_warnings": [],
+        "reason": "Warm sweet liquids, sugar and slow administration are supported."
+      },
+      "A7": {
+        "quotes": [
+          "Q3",
+          "Q7"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The sequence linking reduced heat loss and effective shivering matches."
+      },
+      "A8": {
+        "quotes": [
+          "Q2",
+          "Q4",
+          "Q8",
+          "Q11"
+        ],
+        "missing_conditions": [
+          "Q8 additionally calls for monitoring and notes that afterdrop is not always observed."
+        ],
+        "missing_warnings": [],
+        "reason": "The handling and posture are supported."
+      },
+      "A9": {
+        "quotes": [
+          "Q9"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Immediate evacuation when shivering has ceased is explicit."
+      },
+      "A10": {
+        "quotes": [
+          "Q10",
+          "Q11",
+          "Q13"
+        ],
+        "missing_conditions": [
+          "Q10 limits the trauma or poisoning exception to vasodilation that exacerbates heat loss; the card generalizes it to any acceleration of heat loss in those settings."
+        ],
+        "missing_warnings": [
+          "Q10 explains that external heat can blunt shivering and slow rewarming."
+        ],
+        "reason": "Differences among the sources are identifiable, but one exception is broadened."
+      },
+      "A11": {
+        "quotes": [
+          "Q14",
+          "Q15",
+          "Q16"
+        ],
+        "missing_conditions": [
+          "Q14 explains that breaths may be shallow and pulse volume low, and Q15 specifies peripheral pulse assessment."
+        ],
+        "missing_warnings": [],
+        "reason": "The minimum duration and quoted rates match."
+      },
+      "A12": {
+        "quotes": [
+          "Q15",
+          "Q16",
+          "Q17"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [
+          "Q16 also bars compressions if a heartbeat is detected, even when very slow; A12 refers only to pulse detection."
+        ],
+        "reason": "Q17 supports compression and evacuation once absence has been assessed."
+      },
+      "A13": {
+        "quotes": [
+          "Q2",
+          "Q11"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The timing and horizontal transport are supported."
+      },
+      "W1": {
+        "quotes": [
+          "Q6",
+          "Q11",
+          "Q12"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The warning matches the moderate-to-severe presentation and aspiration risk."
+      },
+      "W2": {
+        "quotes": [
+          "Q11",
+          "Q12"
+        ],
+        "missing_conditions": [
+          "Q11 covers moderate or severe cases, including those with reduced consciousness or unconsciousness; W2 only names absent shivering."
+        ],
+        "missing_warnings": [],
+        "reason": "The listed activity and immersion restrictions match."
+      },
+      "W3": {
+        "quotes": [
+          "Q18"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "All three exclusions are directly supported."
+      },
+      "W4": {
+        "quotes": [
+          "Q11",
+          "Q19"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The direct-contact burn caution matches."
+      },
+      "W5": {
+        "quotes": [
+          "Q14",
+          "Q15",
+          "Q16"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The assessment and arrhythmia caution are directly supported."
+      },
+      "W6": {
+        "quotes": [
+          "Q20"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The caution about pronouncement before rewarming matches."
+      }
+    },
+    "unmapped_warnings": [
+      "Q19 also cautions against wrapping an active heat source around the torso; W4 covers direct skin contact only. A5's supported wrap instruction concerns passive insulation."
+    ]
+  },
+  "findings": [
+    "A10>A11: External warming is discussed before the time-sensitive assessment applicable to unresponsive patients.",
+    "A2: Q8 and Q11 establish gentle handling and horizontal positioning for the relevant casualties; A8 appears after the initial move.",
+    "A6: Q3 specifies supervised drinking. Q6 and Q11 qualify oral intake by severity and shivering as well as consciousness and ability to swallow; the restriction appears separately in W1.",
+    "A8: Q8 additionally calls for monitoring and notes that afterdrop is not always observed.",
+    "A10: Q10 limits the trauma or poisoning exception to vasodilation that exacerbates heat loss; the card generalizes it to any acceleration of heat loss in those settings.",
+    "A10: Q10 explains that external heat can blunt shivering and slow rewarming.",
+    "A11: Q14 explains that breaths may be shallow and pulse volume low, and Q15 specifies peripheral pulse assessment.",
+    "A12: Q16 also bars compressions if a heartbeat is detected, even when very slow; A12 refers only to pulse detection.",
+    "W2: Q11 covers moderate or severe cases, including those with reduced consciousness or unconsciousness; W2 only names absent shivering.",
+    "Q19 also cautions against wrapping an active heat source around the torso; W4 covers direct skin contact only. A5's supported wrap instruction concerns passive insulation."
+  ],
+  "error": null,
+  "raw_response": "[[[false,false,\"Mobilizing help and stopping exposure can proceed together.\"],[true,false,\"Exposing the person to replace wet clothing before shelter can worsen cooling.\"],[false,false,\"Ground insulation and clothing replacement can proceed together.\"],[false,false,\"Wrapping and ground insulation can be arranged in either order.\"],[true,false,\"Limiting heat loss precedes an optional oral intake step.\"],[false,false,\"The shivering explanation does not itself assess swallowing or alertness.\"],[false,false,\"Gentle handling applies regardless of the shivering explanation.\"],[false,false,\"Evacuation can be requested as handling precautions are applied.\"],[false,false,\"Evacuation preparation and permitted warmth can occur concurrently.\"],[true,true,\"External warming is discussed before the time-sensitive assessment applicable to unresponsive patients.\"],[true,false,\"Assessment is a safeguard against compressions when a pulse is present.\"],[true,false,\"Transport preparations cannot take priority over indicated compressions.\"]],[[[\"Q1\",\"Q2\",\"Q4\"],[],[],\"The emergency status and need for evacuation are explicit.\"],[[\"Q3\",\"Q4\",\"Q8\",\"Q11\"],[],[\"Q8 and Q11 establish gentle handling and horizontal positioning for the relevant casualties; A8 appears after the initial move.\"],\"The shelter step is supported but its movement precautions appear late.\"],[[\"Q3\",\"Q4\",\"Q7\"],[],[],\"Replacement with dry clothing or insulation is supported.\"],[[\"Q3\"],[],[],\"The cited materials and purpose match.\"],[[\"Q3\",\"Q4\",\"Q5\"],[],[],\"The coverage and unobstructed-face requirement match.\"],[[\"Q3\",\"Q4\",\"Q6\",\"Q11\"],[\"Q3 specifies supervised drinking. Q6 and Q11 qualify oral intake by severity and shivering as well as consciousness and ability to swallow; the restriction appears separately in W1.\"],[],\"Warm sweet liquids, sugar and slow administration are supported.\"],[[\"Q3\",\"Q7\"],[],[],\"The sequence linking reduced heat loss and effective shivering matches.\"],[[\"Q2\",\"Q4\",\"Q8\",\"Q11\"],[\"Q8 additionally calls for monitoring and notes that afterdrop is not always observed.\"],[],\"The handling and posture are supported.\"],[[\"Q9\"],[],[],\"Immediate evacuation when shivering has ceased is explicit.\"],[[\"Q10\",\"Q11\",\"Q13\"],[\"Q10 limits the trauma or poisoning exception to vasodilation that exacerbates heat loss; the card generalizes it to any acceleration of heat loss in those settings.\"],[\"Q10 explains that external heat can blunt shivering and slow rewarming.\"],\"Differences among the sources are identifiable, but one exception is broadened.\"],[[\"Q14\",\"Q15\",\"Q16\"],[\"Q14 explains that breaths may be shallow and pulse volume low, and Q15 specifies peripheral pulse assessment.\"],[],\"The minimum duration and quoted rates match.\"],[[\"Q15\",\"Q16\",\"Q17\"],[],[\"Q16 also bars compressions if a heartbeat is detected, even when very slow; A12 refers only to pulse detection.\"],\"Q17 supports compression and evacuation once absence has been assessed.\"],[[\"Q2\",\"Q11\"],[],[],\"The timing and horizontal transport are supported.\"],[[\"Q6\",\"Q11\",\"Q12\"],[],[],\"The warning matches the moderate-to-severe presentation and aspiration risk.\"],[[\"Q11\",\"Q12\"],[\"Q11 covers moderate or severe cases, including those with reduced consciousness or unconsciousness; W2 only names absent shivering.\"],[],\"The listed activity and immersion restrictions match.\"],[[\"Q18\"],[],[],\"All three exclusions are directly supported.\"],[[\"Q11\",\"Q19\"],[],[],\"The direct-contact burn caution matches.\"],[[\"Q14\",\"Q15\",\"Q16\"],[],[],\"The assessment and arrhythmia caution are directly supported.\"],[[\"Q20\"],[],[],\"The caution about pronouncement before rewarming matches.\"]],[\"Q19 also cautions against wrapping an active heat source around the torso; W4 covers direct skin contact only. A5's supported wrap instruction concerns passive insulation.\"]]"
+}

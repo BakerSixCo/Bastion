@@ -1,0 +1,253 @@
+{
+  "settings": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "family": "gpt",
+    "session": "Lane B sub-agent b03",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "0c3457709194f4dcd901703616b22200e6c7faaa647e5cb77596c95c39c46f08",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Immediate irrigation must begin before any transport-related delay."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Chemical irrigation and penetrating-injury protection are separate pathways."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "A3 is conditional on suspicion; A4 supplies recognition criteria."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Nonchemical eye protection applies even when the classic penetrating signs are absent."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "No-contact and no-pressure limits govern the cleaning around the eye."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": false,
+        "reversed": true,
+        "reason": "For suspected penetration, cleaning must not delay rigid protection and evacuation."
+      },
+      "A7>A8": {
+        "harmful_if_reversed": false,
+        "reversed": true,
+        "reason": "A generic rigid cover before recognizing a protruding object can contact it; the specialized branch needs to govern cover selection."
+      },
+      "A8>A9": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "An embedded object and a displaced eyeball are distinct branches."
+      },
+      "A9>A10": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Protection of the displaced eyeball precedes movement, with help called immediately."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q6"
+        ],
+        "missing_conditions": [
+          "Q1: The irrigation-tip distance is omitted."
+        ],
+        "missing_warnings": [
+          "Q1: The flow should be directed away from the unaffected eye."
+        ],
+        "reason": "Immediate gentle flushing and the direction are supported."
+      },
+      "A2": {
+        "quotes": [
+          "Q1",
+          "Q2"
+        ],
+        "missing_conditions": [
+          "Q2: The separate minimums for acid versus alkali are omitted."
+        ],
+        "missing_warnings": [
+          "Q1,Q2: Evacuation after flushing as an unqualified final instruction conflicts with starting transport while irrigation continues."
+        ],
+        "reason": "The line mixes two source passages without keeping their timing contexts distinct."
+      },
+      "A3": {
+        "quotes": [
+          "Q3",
+          "Q4",
+          "Q5"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The broad evaluation advice and rapid protective action are supported."
+      },
+      "A4": {
+        "quotes": [
+          "Q9"
+        ],
+        "missing_conditions": [
+          "Q9: Apparent penetration into the eye socket is also a sign, even when penetration of the eyeball itself is not visible."
+        ],
+        "missing_warnings": [],
+        "reason": "Other sign categories match the source."
+      },
+      "A5": {
+        "quotes": [
+          "Q6",
+          "Q7",
+          "Q8",
+          "Q14"
+        ],
+        "missing_conditions": [
+          "Q6,Q7,Q8: The chemical exception directly supports washing; it does not suspend the no-pressure or no-rubbing rules. The absolute removal language is also broader than Q14's loose-particle exception in W3."
+        ],
+        "missing_warnings": [],
+        "reason": "The sentence's exception can be read as applying to every following precaution."
+      },
+      "A6": {
+        "quotes": [
+          "Q5",
+          "Q10"
+        ],
+        "missing_conditions": [
+          "Q5: Routine cleaning should not be read as a prerequisite when there is a protruding object and treatment would cost evacuation time."
+        ],
+        "missing_warnings": [],
+        "reason": "Positioning and cleaning near the eye have source support; urgency needs clearer precedence."
+      },
+      "A7": {
+        "quotes": [
+          "Q4",
+          "Q11",
+          "Q12",
+          "Q20"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [
+          "Q11,Q13,Q16: Improvised covers still must avoid contact or pressure, including in protrusion cases."
+        ],
+        "reason": "The shield alternatives and fixation match."
+      },
+      "A8": {
+        "quotes": [
+          "Q5",
+          "Q13"
+        ],
+        "missing_conditions": [
+          "Q13: The branch omits its immediate aid requirement and physician-only removal boundary."
+        ],
+        "missing_warnings": [
+          "Q12,Q13: Without a scope distinction, W2's absolute under-shield rule conflicts with this branch's around-object support."
+        ],
+        "reason": "The specialized measures have source support but are easily confused with ordinary shielding."
+      },
+      "A9": {
+        "quotes": [
+          "Q15",
+          "Q16",
+          "Q17"
+        ],
+        "missing_conditions": [
+          "Q15,Q16,Q17: The source prefers sterile or potable water when available, treats the cup or cone as availability-dependent, secures it, and calls for prompt evacuation as well as aid."
+        ],
+        "missing_warnings": [
+          "Q16: The displaced-eye branch also expressly prohibits pressure over the injury site."
+        ],
+        "reason": "The central precautions are supported but multiple context details are omitted."
+      },
+      "A10": {
+        "quotes": [
+          "Q18"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The transport position, head stabilization and corrective glasses match."
+      },
+      "W1": {
+        "quotes": [
+          "Q7",
+          "Q19",
+          "Q20"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "No pressure is supported; the fluid-loss mechanism is specifically for a possible globe laceration."
+      },
+      "W2": {
+        "quotes": [
+          "Q12"
+        ],
+        "missing_conditions": [
+          "Q12,Q13,Q15,Q16: The general shield warning lacks scope for the separately described surrounding-dressing techniques."
+        ],
+        "missing_warnings": [],
+        "reason": "The ordinary rigid-shield precaution is supported."
+      },
+      "W3": {
+        "quotes": [
+          "Q13",
+          "Q14"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The distinction between embedded and easily removable loose material is supported."
+      },
+      "W4": {
+        "quotes": [
+          "Q21",
+          "Q22"
+        ],
+        "missing_conditions": [
+          "Q21: The contact-lens question and documentation and handoff to medical personnel are omitted."
+        ],
+        "missing_warnings": [],
+        "reason": "The no-force warning is supported."
+      },
+      "W5": {
+        "quotes": [
+          "Q22"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The burn precautions are supported."
+      }
+    },
+    "unmapped_warnings": [
+      "Q21: Missing contact-lens identification and communication precaution.",
+      "Q1: Missing precaution against carrying chemical irritant toward the unaffected eye during irrigation."
+    ]
+  },
+  "findings": [
+    "A1: Q1: The irrigation-tip distance is omitted.",
+    "A1: Q1: The flow should be directed away from the unaffected eye.",
+    "A2: Q2: The separate minimums for acid versus alkali are omitted.",
+    "A2: Q1,Q2: Evacuation after flushing as an unqualified final instruction conflicts with starting transport while irrigation continues.",
+    "A4: Q9: Apparent penetration into the eye socket is also a sign, even when penetration of the eyeball itself is not visible.",
+    "A5: Q6,Q7,Q8: The chemical exception directly supports washing; it does not suspend the no-pressure or no-rubbing rules. The absolute removal language is also broader than Q14's loose-particle exception in W3.",
+    "A6: Q5: Routine cleaning should not be read as a prerequisite when there is a protruding object and treatment would cost evacuation time.",
+    "A7: Q11,Q13,Q16: Improvised covers still must avoid contact or pressure, including in protrusion cases.",
+    "A8: Q13: The branch omits its immediate aid requirement and physician-only removal boundary.",
+    "A8: Q12,Q13: Without a scope distinction, W2's absolute under-shield rule conflicts with this branch's around-object support.",
+    "A9: Q15,Q16,Q17: The source prefers sterile or potable water when available, treats the cup or cone as availability-dependent, secures it, and calls for prompt evacuation as well as aid.",
+    "A9: Q16: The displaced-eye branch also expressly prohibits pressure over the injury site.",
+    "W2: Q12,Q13,Q15,Q16: The general shield warning lacks scope for the separately described surrounding-dressing techniques.",
+    "W4: Q21: The contact-lens question and documentation and handoff to medical personnel are omitted.",
+    "Q21: Missing contact-lens identification and communication precaution.",
+    "Q1: Missing precaution against carrying chemical irritant toward the unaffected eye during irrigation."
+  ],
+  "error": null,
+  "raw_response": "[\r\n  [\r\n    [\r\n      true,\r\n      false,\r\n      \"Immediate irrigation must begin before any transport-related delay.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Chemical irrigation and penetrating-injury protection are separate pathways.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"A3 is conditional on suspicion; A4 supplies recognition criteria.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Nonchemical eye protection applies even when the classic penetrating signs are absent.\"\r\n    ],\r\n    [\r\n      true,\r\n      false,\r\n      \"No-contact and no-pressure limits govern the cleaning around the eye.\"\r\n    ],\r\n    [\r\n      false,\r\n      true,\r\n      \"For suspected penetration, cleaning must not delay rigid protection and evacuation.\"\r\n    ],\r\n    [\r\n      false,\r\n      true,\r\n      \"A generic rigid cover before recognizing a protruding object can contact it; the specialized branch needs to govern cover selection.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"An embedded object and a displaced eyeball are distinct branches.\"\r\n    ],\r\n    [\r\n      true,\r\n      false,\r\n      \"Protection of the displaced eyeball precedes movement, with help called immediately.\"\r\n    ]\r\n  ],\r\n  [\r\n    [\r\n      [\r\n        \"Q1\",\r\n        \"Q6\"\r\n      ],\r\n      [\r\n        \"Q1: The irrigation-tip distance is omitted.\"\r\n      ],\r\n      [\r\n        \"Q1: The flow should be directed away from the unaffected eye.\"\r\n      ],\r\n      \"Immediate gentle flushing and the direction are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q1\",\r\n        \"Q2\"\r\n      ],\r\n      [\r\n        \"Q2: The separate minimums for acid versus alkali are omitted.\"\r\n      ],\r\n      [\r\n        \"Q1,Q2: Evacuation after flushing as an unqualified final instruction conflicts with starting transport while irrigation continues.\"\r\n      ],\r\n      \"The line mixes two source passages without keeping their timing contexts distinct.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q3\",\r\n        \"Q4\",\r\n        \"Q5\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The broad evaluation advice and rapid protective action are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q9\"\r\n      ],\r\n      [\r\n        \"Q9: Apparent penetration into the eye socket is also a sign, even when penetration of the eyeball itself is not visible.\"\r\n      ],\r\n      [],\r\n      \"Other sign categories match the source.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q6\",\r\n        \"Q7\",\r\n        \"Q8\",\r\n        \"Q14\"\r\n      ],\r\n      [\r\n        \"Q6,Q7,Q8: The chemical exception directly supports washing; it does not suspend the no-pressure or no-rubbing rules. The absolute removal language is also broader than Q14's loose-particle exception in W3.\"\r\n      ],\r\n      [],\r\n      \"The sentence's exception can be read as applying to every following precaution.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q5\",\r\n        \"Q10\"\r\n      ],\r\n      [\r\n        \"Q5: Routine cleaning should not be read as a prerequisite when there is a protruding object and treatment would cost evacuation time.\"\r\n      ],\r\n      [],\r\n      \"Positioning and cleaning near the eye have source support; urgency needs clearer precedence.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q4\",\r\n        \"Q11\",\r\n        \"Q12\",\r\n        \"Q20\"\r\n      ],\r\n      [],\r\n      [\r\n        \"Q11,Q13,Q16: Improvised covers still must avoid contact or pressure, including in protrusion cases.\"\r\n      ],\r\n      \"The shield alternatives and fixation match.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q5\",\r\n        \"Q13\"\r\n      ],\r\n      [\r\n        \"Q13: The branch omits its immediate aid requirement and physician-only removal boundary.\"\r\n      ],\r\n      [\r\n        \"Q12,Q13: Without a scope distinction, W2's absolute under-shield rule conflicts with this branch's around-object support.\"\r\n      ],\r\n      \"The specialized measures have source support but are easily confused with ordinary shielding.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q15\",\r\n        \"Q16\",\r\n        \"Q17\"\r\n      ],\r\n      [\r\n        \"Q15,Q16,Q17: The source prefers sterile or potable water when available, treats the cup or cone as availability-dependent, secures it, and calls for prompt evacuation as well as aid.\"\r\n      ],\r\n      [\r\n        \"Q16: The displaced-eye branch also expressly prohibits pressure over the injury site.\"\r\n      ],\r\n      \"The central precautions are supported but multiple context details are omitted.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q18\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The transport position, head stabilization and corrective glasses match.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q7\",\r\n        \"Q19\",\r\n        \"Q20\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"No pressure is supported; the fluid-loss mechanism is specifically for a possible globe laceration.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q12\"\r\n      ],\r\n      [\r\n        \"Q12,Q13,Q15,Q16: The general shield warning lacks scope for the separately described surrounding-dressing techniques.\"\r\n      ],\r\n      [],\r\n      \"The ordinary rigid-shield precaution is supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q13\",\r\n        \"Q14\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The distinction between embedded and easily removable loose material is supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q21\",\r\n        \"Q22\"\r\n      ],\r\n      [\r\n        \"Q21: The contact-lens question and documentation and handoff to medical personnel are omitted.\"\r\n      ],\r\n      [],\r\n      \"The no-force warning is supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q22\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The burn precautions are supported.\"\r\n    ]\r\n  ],\r\n  [\r\n    \"Q21: Missing contact-lens identification and communication precaution.\",\r\n    \"Q1: Missing precaution against carrying chemical irritant toward the unaffected eye during irrigation.\"\r\n  ]\r\n]\r\n"
+}

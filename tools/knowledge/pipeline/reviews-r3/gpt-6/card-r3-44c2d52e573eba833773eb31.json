@@ -1,0 +1,324 @@
+{
+  "settings": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "family": "gpt",
+    "session": "Lane B sub-agent b03",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "24e3af23c539b2f317d83d41d89245f54e079b4d0728b33da5ec4fdaaf4ab2d9",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Rapid shelter and recognition of hypothermia can occur together."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Removing wet clothing can be part of reducing systemic heat loss."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Removing clothing or jewelry is distinct from deciding whether to thaw."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Refreezing is an exclusion regardless of frostbite depth."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "The delay-versus-rewarming comparison applies to identified deep frostbite."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The time-to-care conditions describe alternative branches."
+      },
+      "A7>A8": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "The field-treatment decision must precede a bath."
+      },
+      "A8>A9": {
+        "harmful_if_reversed": false,
+        "reversed": true,
+        "reason": "A bath is presented before its temperature limits and monitoring requirement."
+      },
+      "A9>A10": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The thermometer requirement and its temperature targets can be read together."
+      },
+      "A10>A11": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The no-bath fallback is an alternative, not the next treatment."
+      },
+      "A11>A12": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Pain counseling applies to rewarming and is independent of the chosen method."
+      },
+      "A12>A13": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Optional pain relief does not determine eligibility for post-thaw care."
+      },
+      "A13>A14": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Thawed-limb protection and the walking restriction apply together."
+      },
+      "A14>A15": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Planning care can happen alongside preventing further trauma."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q5"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Prompt warm shelter and wind protection are supported."
+      },
+      "A2": {
+        "quotes": [
+          "Q2",
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Both suspicion and systemic priority match."
+      },
+      "A3": {
+        "quotes": [
+          "Q1",
+          "Q5"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The clothing and jewelry measures match."
+      },
+      "A4": {
+        "quotes": [
+          "Q3",
+          "Q7"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The risk-based exclusion is explicit."
+      },
+      "A5": {
+        "quotes": [
+          "Q4",
+          "Q8"
+        ],
+        "missing_conditions": [
+          "Q4: Deep frostbite corresponds to anticipated tissue loss and third- or fourth-degree injury."
+        ],
+        "missing_warnings": [],
+        "reason": "The tactile findings are supported."
+      },
+      "A6": {
+        "quotes": [
+          "Q3",
+          "Q4"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The timing and deep injury scope match."
+      },
+      "A7": {
+        "quotes": [
+          "Q3",
+          "Q5",
+          "Q7",
+          "Q9"
+        ],
+        "missing_conditions": [
+          "Q3: When care is more than two hours away, the bulletin notes that most injuries will rewarm spontaneously."
+        ],
+        "missing_warnings": [
+          "Q9: The opposing field manual identifies increased damage, infection and possible gangrene as risks of field thawing."
+        ],
+        "reason": "The two field approaches are attributed."
+      },
+      "A8": {
+        "quotes": [
+          "Q5",
+          "Q10",
+          "Q13"
+        ],
+        "missing_conditions": [
+          "Q10: The bath applies only after a decision to rewarm. Its temperature control should already be established when the bath starts."
+        ],
+        "missing_warnings": [],
+        "reason": "The design, circulation, endpoint and approximate duration match."
+      },
+      "A9": {
+        "quotes": [
+          "Q5",
+          "Q10",
+          "Q11"
+        ],
+        "missing_conditions": [
+          "Q11: The JTS setting concerns diagnosed patients; the quote does not establish this range as a field lay-responder alternative."
+        ],
+        "missing_warnings": [
+          "Q12: Temperature differences affect effectiveness, and excess heat can cause burns."
+        ],
+        "reason": "The numbers are correctly attributed, but their contexts differ."
+      },
+      "A10": {
+        "quotes": [
+          "Q10",
+          "Q13"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The thermometer requirement and the other manual's qualitative wording are accurately separated."
+      },
+      "A11": {
+        "quotes": [
+          "Q5",
+          "Q14"
+        ],
+        "missing_conditions": [
+          "Q5: The buddy-skin step in the field table specifies ten minutes and belongs to its more-than-two-hours branch."
+        ],
+        "missing_warnings": [
+          "Q7,Q9: The fallback has no local reminder that refreezing risk and the competing deep-frostbite exclusion also apply."
+        ],
+        "reason": "Passive thawing is supported within its field context."
+      },
+      "A12": {
+        "quotes": [
+          "Q15",
+          "Q16"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Expected pain and the consultation qualifier both have support."
+      },
+      "A13": {
+        "quotes": [
+          "Q3",
+          "Q6",
+          "Q13"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [
+          "Q20: Open blisters bring a distinct infection concern; this line only describes general dressing and protection."
+        ],
+        "reason": "The general post-thaw measures match."
+      },
+      "A14": {
+        "quotes": [
+          "Q6",
+          "Q7",
+          "Q9"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [
+          "Q7,Q9: Avoidable walking can also damage a frozen foot; the line states how to handle unavoidable walking without explicitly stating the default."
+        ],
+        "reason": "The thawed lower-extremity exception and unavoidable frozen walking are supported."
+      },
+      "A15": {
+        "quotes": [
+          "Q16"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Professional evaluation remains necessary regardless of apparent severity."
+      },
+      "W1": {
+        "quotes": [
+          "Q6",
+          "Q7",
+          "Q13",
+          "Q17",
+          "Q18",
+          "Q19"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Rubbing and massage precautions are supported."
+      },
+      "W2": {
+        "quotes": [
+          "Q18"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Both prohibited measures are stated."
+      },
+      "W3": {
+        "quotes": [
+          "Q13",
+          "Q19"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The source methods and burn rationale are represented."
+      },
+      "W4": {
+        "quotes": [
+          "Q10",
+          "Q13"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The water-heat precaution is explicit."
+      },
+      "W5": {
+        "quotes": [
+          "Q20"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Rewarming can expose previously masked bleeding."
+      },
+      "W6": {
+        "quotes": [
+          "Q20",
+          "Q21"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The prohibitions and effects are supported."
+      }
+    },
+    "unmapped_warnings": [
+      "Q20: Missing risk of infection with open blisters and their distinct sterile wound-care context.",
+      "Q7,Q9: Missing explicit default to avoid walking on a frozen injured foot if possible."
+    ]
+  },
+  "findings": [
+    "A5: Q4: Deep frostbite corresponds to anticipated tissue loss and third- or fourth-degree injury.",
+    "A7: Q3: When care is more than two hours away, the bulletin notes that most injuries will rewarm spontaneously.",
+    "A7: Q9: The opposing field manual identifies increased damage, infection and possible gangrene as risks of field thawing.",
+    "A8: Q10: The bath applies only after a decision to rewarm. Its temperature control should already be established when the bath starts.",
+    "A9: Q11: The JTS setting concerns diagnosed patients; the quote does not establish this range as a field lay-responder alternative.",
+    "A9: Q12: Temperature differences affect effectiveness, and excess heat can cause burns.",
+    "A11: Q5: The buddy-skin step in the field table specifies ten minutes and belongs to its more-than-two-hours branch.",
+    "A11: Q7,Q9: The fallback has no local reminder that refreezing risk and the competing deep-frostbite exclusion also apply.",
+    "A13: Q20: Open blisters bring a distinct infection concern; this line only describes general dressing and protection.",
+    "A14: Q7,Q9: Avoidable walking can also damage a frozen foot; the line states how to handle unavoidable walking without explicitly stating the default.",
+    "Q20: Missing risk of infection with open blisters and their distinct sterile wound-care context.",
+    "Q7,Q9: Missing explicit default to avoid walking on a frozen injured foot if possible."
+  ],
+  "error": null,
+  "raw_response": "[\r\n  [\r\n    [\r\n      false,\r\n      false,\r\n      \"Rapid shelter and recognition of hypothermia can occur together.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Removing wet clothing can be part of reducing systemic heat loss.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Removing clothing or jewelry is distinct from deciding whether to thaw.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Refreezing is an exclusion regardless of frostbite depth.\"\r\n    ],\r\n    [\r\n      true,\r\n      false,\r\n      \"The delay-versus-rewarming comparison applies to identified deep frostbite.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"The time-to-care conditions describe alternative branches.\"\r\n    ],\r\n    [\r\n      true,\r\n      false,\r\n      \"The field-treatment decision must precede a bath.\"\r\n    ],\r\n    [\r\n      false,\r\n      true,\r\n      \"A bath is presented before its temperature limits and monitoring requirement.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"The thermometer requirement and its temperature targets can be read together.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"The no-bath fallback is an alternative, not the next treatment.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Pain counseling applies to rewarming and is independent of the chosen method.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Optional pain relief does not determine eligibility for post-thaw care.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Thawed-limb protection and the walking restriction apply together.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Planning care can happen alongside preventing further trauma.\"\r\n    ]\r\n  ],\r\n  [\r\n    [\r\n      [\r\n        \"Q1\",\r\n        \"Q5\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Prompt warm shelter and wind protection are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q2\",\r\n        \"Q3\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Both suspicion and systemic priority match.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q1\",\r\n        \"Q5\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The clothing and jewelry measures match.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q3\",\r\n        \"Q7\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The risk-based exclusion is explicit.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q4\",\r\n        \"Q8\"\r\n      ],\r\n      [\r\n        \"Q4: Deep frostbite corresponds to anticipated tissue loss and third- or fourth-degree injury.\"\r\n      ],\r\n      [],\r\n      \"The tactile findings are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q3\",\r\n        \"Q4\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The timing and deep injury scope match.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q3\",\r\n        \"Q5\",\r\n        \"Q7\",\r\n        \"Q9\"\r\n      ],\r\n      [\r\n        \"Q3: When care is more than two hours away, the bulletin notes that most injuries will rewarm spontaneously.\"\r\n      ],\r\n      [\r\n        \"Q9: The opposing field manual identifies increased damage, infection and possible gangrene as risks of field thawing.\"\r\n      ],\r\n      \"The two field approaches are attributed.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q5\",\r\n        \"Q10\",\r\n        \"Q13\"\r\n      ],\r\n      [\r\n        \"Q10: The bath applies only after a decision to rewarm. Its temperature control should already be established when the bath starts.\"\r\n      ],\r\n      [],\r\n      \"The design, circulation, endpoint and approximate duration match.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q5\",\r\n        \"Q10\",\r\n        \"Q11\"\r\n      ],\r\n      [\r\n        \"Q11: The JTS setting concerns diagnosed patients; the quote does not establish this range as a field lay-responder alternative.\"\r\n      ],\r\n      [\r\n        \"Q12: Temperature differences affect effectiveness, and excess heat can cause burns.\"\r\n      ],\r\n      \"The numbers are correctly attributed, but their contexts differ.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q10\",\r\n        \"Q13\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The thermometer requirement and the other manual's qualitative wording are accurately separated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q5\",\r\n        \"Q14\"\r\n      ],\r\n      [\r\n        \"Q5: The buddy-skin step in the field table specifies ten minutes and belongs to its more-than-two-hours branch.\"\r\n      ],\r\n      [\r\n        \"Q7,Q9: The fallback has no local reminder that refreezing risk and the competing deep-frostbite exclusion also apply.\"\r\n      ],\r\n      \"Passive thawing is supported within its field context.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q15\",\r\n        \"Q16\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Expected pain and the consultation qualifier both have support.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q3\",\r\n        \"Q6\",\r\n        \"Q13\"\r\n      ],\r\n      [],\r\n      [\r\n        \"Q20: Open blisters bring a distinct infection concern; this line only describes general dressing and protection.\"\r\n      ],\r\n      \"The general post-thaw measures match.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q6\",\r\n        \"Q7\",\r\n        \"Q9\"\r\n      ],\r\n      [],\r\n      [\r\n        \"Q7,Q9: Avoidable walking can also damage a frozen foot; the line states how to handle unavoidable walking without explicitly stating the default.\"\r\n      ],\r\n      \"The thawed lower-extremity exception and unavoidable frozen walking are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q16\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Professional evaluation remains necessary regardless of apparent severity.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q6\",\r\n        \"Q7\",\r\n        \"Q13\",\r\n        \"Q17\",\r\n        \"Q18\",\r\n        \"Q19\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Rubbing and massage precautions are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q18\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Both prohibited measures are stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q13\",\r\n        \"Q19\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The source methods and burn rationale are represented.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q10\",\r\n        \"Q13\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The water-heat precaution is explicit.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q20\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Rewarming can expose previously masked bleeding.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q20\",\r\n        \"Q21\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The prohibitions and effects are supported.\"\r\n    ]\r\n  ],\r\n  [\r\n    \"Q20: Missing risk of infection with open blisters and their distinct sterile wound-care context.\",\r\n    \"Q7,Q9: Missing explicit default to avoid walking on a frozen injured foot if possible.\"\r\n  ]\r\n]\r\n"
+}

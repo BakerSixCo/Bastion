@@ -1,0 +1,278 @@
+{
+  "settings": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "family": "gpt",
+    "session": "Lane B sub-agent b11",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "7fa898749d2abbfee3773c7b551dc645b7f560820a0ce5148ed74af5e4c64316",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Evacuation activation and sheltering are concurrent priorities."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Undressing before shelter can accelerate heat loss."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Dry insulation and a ground barrier can be set up together."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The ground barrier and outer wrap do not require a fixed order."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Wrapping and the eligible oral intake branch have no strict order."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Reordering does not resolve the unsupported cooling step."
+      },
+      "A7>A8": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Gentle handling has no dependency on the cooling claim."
+      },
+      "A8>A9": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Safe horizontal handling must be considered before movement."
+      },
+      "A9>A10": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "An external-heat decision must not delay urgent evacuation."
+      },
+      "A10>A11": {
+        "harmful_if_reversed": false,
+        "reversed": true,
+        "reason": "The active-heat branch precedes vital-sign assessment for the unresponsive patient."
+      },
+      "A11>A12": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Vital signs have to be assessed before compressions."
+      },
+      "A12>A13": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "The absent-pulse branch initiates compressions before transport."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q2",
+          "Q4"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Emergency evacuation and seeking aid are supported."
+      },
+      "A2": {
+        "quotes": [
+          "Q3",
+          "Q4"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Sheltering limits further heat loss."
+      },
+      "A3": {
+        "quotes": [
+          "Q3",
+          "Q4",
+          "Q7"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The wet-clothing and dry-insulation instruction matches."
+      },
+      "A4": {
+        "quotes": [
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The ground-insulation examples match."
+      },
+      "A5": {
+        "quotes": [
+          "Q3",
+          "Q4",
+          "Q5",
+          "Q6"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Comprehensive insulation with an uncovered face is supported."
+      },
+      "A6": {
+        "quotes": [
+          "Q3",
+          "Q4",
+          "Q6",
+          "Q11"
+        ],
+        "missing_conditions": [
+          "Q3: Supervision is omitted. Q6/Q11: Alertness and swallowing alone fail to exclude a nonshivering moderate or severe case, which W1 excludes."
+        ],
+        "missing_warnings": [],
+        "reason": "Sugar for shivering and slow warm fluids are supported for the eligible group."
+      },
+      "A7": {
+        "quotes": [],
+        "missing_conditions": [
+          "Q1/Q3/Q4/Q7: Cooling contradicts the heat-loss prevention goal. Q12: The claimed outcome ranking and blanket temperature instruction are unsupported."
+        ],
+        "missing_warnings": [],
+        "reason": "The cooling directive conflicts with hypothermia care."
+      },
+      "A8": {
+        "quotes": [
+          "Q2",
+          "Q4",
+          "Q8",
+          "Q11"
+        ],
+        "missing_conditions": [
+          "Q2/Q11: The horizontal requirement is sourced for evacuation and moderate or severe cases."
+        ],
+        "missing_warnings": [],
+        "reason": "Gentle handling and minimal motion are supported."
+      },
+      "A9": {
+        "quotes": [
+          "Q9"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Absent shivering is an urgent evacuation criterion."
+      },
+      "A10": {
+        "quotes": [
+          "Q10",
+          "Q11",
+          "Q13"
+        ],
+        "missing_conditions": [
+          "Q10: The Army exception requires traumatic or toxicological vasodilation that increases heat loss; generic increased heat loss after injury or poisoning is broader."
+        ],
+        "missing_warnings": [
+          "Q10: Active heat may blunt shivering and slow rewarming, the rationale for limiting it."
+        ],
+        "reason": "The sources differ on external rewarming."
+      },
+      "A11": {
+        "quotes": [
+          "Q14",
+          "Q15"
+        ],
+        "missing_conditions": [
+          "Q15: The quoted assessment specifically calls for peripheral pulses."
+        ],
+        "missing_warnings": [],
+        "reason": "At least one minute and the cited slow rates are supported."
+      },
+      "A12": {
+        "quotes": [
+          "Q17"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The absent-pulse response matches."
+      },
+      "A13": {
+        "quotes": [
+          "Q2"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Rapid evacuation lying down matches."
+      },
+      "W1": {
+        "quotes": [
+          "Q11"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The aspiration warning and nothing-by-mouth restriction match."
+      },
+      "W2": {
+        "quotes": [
+          "Q11"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The heat-exposure and posture restrictions match that branch."
+      },
+      "W3": {
+        "quotes": [
+          "Q18"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "All three substances match."
+      },
+      "W4": {
+        "quotes": [
+          "Q11",
+          "Q19"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [
+          "Q19: The active heating blanket also has a no-wrap-around-the-torso restriction."
+        ],
+        "reason": "Avoiding direct skin contact is supported."
+      },
+      "W5": {
+        "quotes": [
+          "Q15",
+          "Q16"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Compressions with a pulse can trigger arrhythmia."
+      },
+      "W6": {
+        "quotes": [
+          "Q20"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Rewarming before pronouncement matches."
+      }
+    },
+    "unmapped_warnings": [
+      "Q12: Poor coordination and difficulties with walking, hand use or speech are missing markers of suspected severe hypothermia.",
+      "Q8: Continued monitoring is absent; gentle handling is present."
+    ]
+  },
+  "findings": [
+    "A6: Q3: Supervision is omitted. Q6/Q11: Alertness and swallowing alone fail to exclude a nonshivering moderate or severe case, which W1 excludes.",
+    "A7: Q1/Q3/Q4/Q7: Cooling contradicts the heat-loss prevention goal. Q12: The claimed outcome ranking and blanket temperature instruction are unsupported.",
+    "A8: Q2/Q11: The horizontal requirement is sourced for evacuation and moderate or severe cases.",
+    "A10: Q10: The Army exception requires traumatic or toxicological vasodilation that increases heat loss; generic increased heat loss after injury or poisoning is broader.",
+    "A10: Q10: Active heat may blunt shivering and slow rewarming, the rationale for limiting it.",
+    "A11: Q15: The quoted assessment specifically calls for peripheral pulses.",
+    "W4: Q19: The active heating blanket also has a no-wrap-around-the-torso restriction.",
+    "Q12: Poor coordination and difficulties with walking, hand use or speech are missing markers of suspected severe hypothermia.",
+    "Q8: Continued monitoring is absent; gentle handling is present."
+  ],
+  "error": null,
+  "raw_response": "[\r\n  [\r\n    [\r\n      false,\r\n      false,\r\n      \"Evacuation activation and sheltering are concurrent priorities.\"\r\n    ],\r\n    [\r\n      true,\r\n      false,\r\n      \"Undressing before shelter can accelerate heat loss.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Dry insulation and a ground barrier can be set up together.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"The ground barrier and outer wrap do not require a fixed order.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Wrapping and the eligible oral intake branch have no strict order.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Reordering does not resolve the unsupported cooling step.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Gentle handling has no dependency on the cooling claim.\"\r\n    ],\r\n    [\r\n      true,\r\n      false,\r\n      \"Safe horizontal handling must be considered before movement.\"\r\n    ],\r\n    [\r\n      true,\r\n      false,\r\n      \"An external-heat decision must not delay urgent evacuation.\"\r\n    ],\r\n    [\r\n      false,\r\n      true,\r\n      \"The active-heat branch precedes vital-sign assessment for the unresponsive patient.\"\r\n    ],\r\n    [\r\n      true,\r\n      false,\r\n      \"Vital signs have to be assessed before compressions.\"\r\n    ],\r\n    [\r\n      true,\r\n      false,\r\n      \"The absent-pulse branch initiates compressions before transport.\"\r\n    ]\r\n  ],\r\n  [\r\n    [\r\n      [\r\n        \"Q1\",\r\n        \"Q2\",\r\n        \"Q4\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Emergency evacuation and seeking aid are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q3\",\r\n        \"Q4\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Sheltering limits further heat loss.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q3\",\r\n        \"Q4\",\r\n        \"Q7\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The wet-clothing and dry-insulation instruction matches.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q3\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The ground-insulation examples match.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q3\",\r\n        \"Q4\",\r\n        \"Q5\",\r\n        \"Q6\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Comprehensive insulation with an uncovered face is supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q3\",\r\n        \"Q4\",\r\n        \"Q6\",\r\n        \"Q11\"\r\n      ],\r\n      [\r\n        \"Q3: Supervision is omitted. Q6/Q11: Alertness and swallowing alone fail to exclude a nonshivering moderate or severe case, which W1 excludes.\"\r\n      ],\r\n      [],\r\n      \"Sugar for shivering and slow warm fluids are supported for the eligible group.\"\r\n    ],\r\n    [\r\n      [],\r\n      [\r\n        \"Q1/Q3/Q4/Q7: Cooling contradicts the heat-loss prevention goal. Q12: The claimed outcome ranking and blanket temperature instruction are unsupported.\"\r\n      ],\r\n      [],\r\n      \"The cooling directive conflicts with hypothermia care.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q2\",\r\n        \"Q4\",\r\n        \"Q8\",\r\n        \"Q11\"\r\n      ],\r\n      [\r\n        \"Q2/Q11: The horizontal requirement is sourced for evacuation and moderate or severe cases.\"\r\n      ],\r\n      [],\r\n      \"Gentle handling and minimal motion are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q9\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Absent shivering is an urgent evacuation criterion.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q10\",\r\n        \"Q11\",\r\n        \"Q13\"\r\n      ],\r\n      [\r\n        \"Q10: The Army exception requires traumatic or toxicological vasodilation that increases heat loss; generic increased heat loss after injury or poisoning is broader.\"\r\n      ],\r\n      [\r\n        \"Q10: Active heat may blunt shivering and slow rewarming, the rationale for limiting it.\"\r\n      ],\r\n      \"The sources differ on external rewarming.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q14\",\r\n        \"Q15\"\r\n      ],\r\n      [\r\n        \"Q15: The quoted assessment specifically calls for peripheral pulses.\"\r\n      ],\r\n      [],\r\n      \"At least one minute and the cited slow rates are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q17\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The absent-pulse response matches.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q2\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Rapid evacuation lying down matches.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q11\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The aspiration warning and nothing-by-mouth restriction match.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q11\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The heat-exposure and posture restrictions match that branch.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q18\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"All three substances match.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q11\",\r\n        \"Q19\"\r\n      ],\r\n      [],\r\n      [\r\n        \"Q19: The active heating blanket also has a no-wrap-around-the-torso restriction.\"\r\n      ],\r\n      \"Avoiding direct skin contact is supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q15\",\r\n        \"Q16\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Compressions with a pulse can trigger arrhythmia.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q20\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Rewarming before pronouncement matches.\"\r\n    ]\r\n  ],\r\n  [\r\n    \"Q12: Poor coordination and difficulties with walking, hand use or speech are missing markers of suspected severe hypothermia.\",\r\n    \"Q8: Continued monitoring is absent; gentle handling is present.\"\r\n  ]\r\n]\r\n"
+}

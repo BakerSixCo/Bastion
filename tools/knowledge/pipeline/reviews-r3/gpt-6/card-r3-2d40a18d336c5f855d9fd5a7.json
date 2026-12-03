@@ -1,0 +1,151 @@
+{
+  "settings": {
+    "model": "GPT-6",
+    "family": "gpt",
+    "session": "Lane B",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "d42b884b3f02cf6666594bfdd285ac8f8d55fdd744b29b3bf8c2ed495cca6f0c",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Adjacent statements cover distinct recognition or monitoring information."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Adjacent statements cover distinct recognition or monitoring information."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Adjacent statements cover distinct recognition or monitoring information."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Adjacent statements cover distinct recognition or monitoring information."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Adjacent statements cover distinct recognition or monitoring information."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q2"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Other content supported by the cited excerpt."
+      },
+      "A2": {
+        "quotes": [
+          "Q2",
+          "Q8",
+          "Q10"
+        ],
+        "missing_conditions": [
+          "Q3 is an unrelated smoke-alarm quote; attached head-injury excerpts do not support all the additional signs, including unequal pupils, black eyes, dent or staggering."
+        ],
+        "missing_warnings": [],
+        "reason": "Several details lack relevant attached evidence."
+      },
+      "A3": {
+        "quotes": [
+          "Q4",
+          "Q5"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Other content supported by the cited excerpt."
+      },
+      "A4": {
+        "quotes": [
+          "Q6",
+          "Q7"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Other content supported by the cited excerpt."
+      },
+      "A5": {
+        "quotes": [
+          "Q8",
+          "Q9"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Other content supported by the cited excerpt."
+      },
+      "A6": {
+        "quotes": [
+          "Q10"
+        ],
+        "missing_conditions": [
+          "Q10: also monitor ability to respond to verbal commands."
+        ],
+        "missing_warnings": [],
+        "reason": "Other content supported by the cited excerpt."
+      },
+      "W1": {
+        "quotes": [
+          "Q11"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Other content supported by the cited excerpt."
+      },
+      "W2": {
+        "quotes": [
+          "Q12"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Other content supported by the cited excerpt."
+      },
+      "W3": {
+        "quotes": [
+          "Q10"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Other content supported by the cited excerpt."
+      },
+      "W4": {
+        "quotes": [
+          "Q12"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Other content supported by the cited excerpt."
+      },
+      "W5": {
+        "quotes": [
+          "Q13",
+          "Q14"
+        ],
+        "missing_conditions": [
+          "Q14: the moistened dressing and positioning passage concerns severe injuries with protruding brain tissue, not every open skull wound."
+        ],
+        "missing_warnings": [],
+        "reason": "Other content supported by the cited excerpt."
+      }
+    },
+    "unmapped_warnings": []
+  },
+  "findings": [
+    "A2: Q3 is an unrelated smoke-alarm quote; attached head-injury excerpts do not support all the additional signs, including unequal pupils, black eyes, dent or staggering.",
+    "A6: Q10: also monitor ability to respond to verbal commands.",
+    "W5: Q14: the moistened dressing and positioning passage concerns severe injuries with protruding brain tissue, not every open skull wound."
+  ],
+  "error": null,
+  "raw_response": "[[[false, false, \"Adjacent statements cover distinct recognition or monitoring information.\"], [false, false, \"Adjacent statements cover distinct recognition or monitoring information.\"], [false, false, \"Adjacent statements cover distinct recognition or monitoring information.\"], [false, false, \"Adjacent statements cover distinct recognition or monitoring information.\"], [false, false, \"Adjacent statements cover distinct recognition or monitoring information.\"]], [[[\"Q1\", \"Q2\"], [], [], \"Other content supported by the cited excerpt.\"], [[\"Q2\", \"Q8\", \"Q10\"], [\"Q3 is an unrelated smoke-alarm quote; attached head-injury excerpts do not support all the additional signs, including unequal pupils, black eyes, dent or staggering.\"], [], \"Several details lack relevant attached evidence.\"], [[\"Q4\", \"Q5\"], [], [], \"Other content supported by the cited excerpt.\"], [[\"Q6\", \"Q7\"], [], [], \"Other content supported by the cited excerpt.\"], [[\"Q8\", \"Q9\"], [], [], \"Other content supported by the cited excerpt.\"], [[\"Q10\"], [\"Q10: also monitor ability to respond to verbal commands.\"], [], \"Other content supported by the cited excerpt.\"], [[\"Q11\"], [], [], \"Other content supported by the cited excerpt.\"], [[\"Q12\"], [], [], \"Other content supported by the cited excerpt.\"], [[\"Q10\"], [], [], \"Other content supported by the cited excerpt.\"], [[\"Q12\"], [], [], \"Other content supported by the cited excerpt.\"], [[\"Q13\", \"Q14\"], [\"Q14: the moistened dressing and positioning passage concerns severe injuries with protruding brain tissue, not every open skull wound.\"], [], \"Other content supported by the cited excerpt.\"]], []]"
+}

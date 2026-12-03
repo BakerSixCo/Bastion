@@ -1,0 +1,215 @@
+{
+  "settings": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "family": "gpt",
+    "session": "Lane B sub-agent b01",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "afc2bb02b3236e05e90919321f56c3f52d57d1486a5fa7f51b4a9c7b5bbde6df",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "General planning and hot-climate context are reference facts."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Water quantity and source can be planned together."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Acquisition and storage conditions are planning guidance."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Storage instruction and labeled shelf life are independent."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Pet supplies are separate from shelf life."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Store pet and human supplies where needed."
+      },
+      "A7>A8": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Kit placement and routine review are independent."
+      },
+      "A8>A9": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "A purifier can be considered during any review."
+      },
+      "A9>A10": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Device inclusion and choice of supply are independent."
+      },
+      "A10>A11": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Source selection and cooling advice are for different situations."
+      },
+      "A11>A12": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Boiled water storage and finding an alternative source are independent."
+      },
+      "A12>A13": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Water must be obtained before treatment and treated before use."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A2": {
+        "quotes": [
+          "Q2"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A3": {
+        "quotes": [
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A4": {
+        "quotes": [
+          "Q9"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A5": {
+        "quotes": [
+          "Q10"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A6": {
+        "quotes": [
+          "Q4"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A7": {
+        "quotes": [
+          "Q1",
+          "Q6",
+          "Q7"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A8": {
+        "quotes": [
+          "Q8"
+        ],
+        "missing_conditions": [
+          "Q8 also calls for updating as needs change."
+        ],
+        "missing_warnings": [],
+        "reason": "Checking does not capture the update instruction."
+      },
+      "A9": {
+        "quotes": [
+          "Q5"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A10": {
+        "quotes": [
+          "Q11",
+          "Q13"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A11": {
+        "quotes": [
+          "Q12"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A12": {
+        "quotes": [
+          "Q13"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A13": {
+        "quotes": [
+          "Q13"
+        ],
+        "missing_conditions": [
+          "Q13 calls for treatment according to the referenced instructions."
+        ],
+        "missing_warnings": [
+          "Q13 does not support waiting until after use to treat water."
+        ],
+        "reason": "The line explicitly reverses safe use and treatment."
+      },
+      "W1": {
+        "quotes": [
+          "Q13"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "W2": {
+        "quotes": [
+          "Q14"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      }
+    },
+    "unmapped_warnings": []
+  },
+  "findings": [
+    "A8: Q8 also calls for updating as needs change.",
+    "A13: Q13 calls for treatment according to the referenced instructions.",
+    "A13: Q13 does not support waiting until after use to treat water."
+  ],
+  "error": null,
+  "raw_response": "[\r\n  [\r\n    [\r\n      false,\r\n      false,\r\n      \"General planning and hot-climate context are reference facts.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Water quantity and source can be planned together.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Acquisition and storage conditions are planning guidance.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Storage instruction and labeled shelf life are independent.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Pet supplies are separate from shelf life.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Store pet and human supplies where needed.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Kit placement and routine review are independent.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"A purifier can be considered during any review.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Device inclusion and choice of supply are independent.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Source selection and cooling advice are for different situations.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Boiled water storage and finding an alternative source are independent.\"\r\n    ],\r\n    [\r\n      true,\r\n      false,\r\n      \"Water must be obtained before treatment and treated before use.\"\r\n    ]\r\n  ],\r\n  [\r\n    [\r\n      [\r\n        \"Q1\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q2\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q3\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q9\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q10\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q4\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q1\",\r\n        \"Q6\",\r\n        \"Q7\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q8\"\r\n      ],\r\n      [\r\n        \"Q8 also calls for updating as needs change.\"\r\n      ],\r\n      [],\r\n      \"Checking does not capture the update instruction.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q5\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q11\",\r\n        \"Q13\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q12\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q13\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q13\"\r\n      ],\r\n      [\r\n        \"Q13 calls for treatment according to the referenced instructions.\"\r\n      ],\r\n      [\r\n        \"Q13 does not support waiting until after use to treat water.\"\r\n      ],\r\n      \"The line explicitly reverses safe use and treatment.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q13\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q14\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ]\r\n  ],\r\n  []\r\n]\r\n"
+}

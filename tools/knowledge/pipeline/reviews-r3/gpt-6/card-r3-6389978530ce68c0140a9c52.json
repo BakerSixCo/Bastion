@@ -1,0 +1,251 @@
+{
+  "settings": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "family": "gpt",
+    "session": "Lane B sub-agent b02",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "8e81d248c5a97101cdb62da40395d9d2e41babba216e37215911ad612b5feaee",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Immediate irrigation precedes continuation during transport (Q1)."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Chemical irrigation and rigid shielding for suspected penetration have distinct indications."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "A3 is conditional; the reader can use either order to associate the signs with that condition."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Avoiding contact and pressure is precautionary even before completing the signs checklist."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The no-contact limit applies throughout; cleaning applies to the surrounding area."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": false,
+        "reversed": true,
+        "reason": "General cleaning appears before shielding with no express exception for cases where it could delay urgent protection (Q4â€“Q5)."
+      },
+      "A7>A8": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "A8 supplies an object-specific alternative and orders its own protection steps."
+      },
+      "A8>A9": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "An embedded object and a displaced globe have distinct procedures."
+      },
+      "A9>A10": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "A9's immediate aid request and protection precede transfer when feasible (Q16â€“Q18)."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q6"
+        ],
+        "missing_conditions": [
+          "Q1 specifies a tip distance of 1 to 1Â½ inches and directing irrigation away from the unaffected eye."
+        ],
+        "missing_warnings": [],
+        "reason": "Immediate water irrigation, sources and flow direction match."
+      },
+      "A2": {
+        "quotes": [
+          "Q1",
+          "Q2"
+        ],
+        "missing_conditions": [
+          "Q1 begins transport while continuing irrigation; the final sentence suggests waiting until flushing ends. Q2 separately specifies acid and alkali durations, with at least 5â€“10 minutes for acid and at least 20 minutes for alkali."
+        ],
+        "missing_warnings": [
+          "Q1: The card's mixed sequence can delay transport while flushing."
+        ],
+        "reason": "The general duration and continued washing during transport are supported by Q1."
+      },
+      "A3": {
+        "quotes": [
+          "Q3",
+          "Q4",
+          "Q5"
+        ],
+        "missing_conditions": [
+          "Q5's instruction against further treatment specifically addresses a protruding object; the card applies it to all suspected penetration."
+        ],
+        "missing_warnings": [],
+        "reason": "Urgent evaluation and rigid shielding for suspected penetration are supported."
+      },
+      "A4": {
+        "quotes": [
+          "Q9"
+        ],
+        "missing_conditions": [
+          "Q9 includes obvious penetration into the eye socket, in addition to the eyeball."
+        ],
+        "missing_warnings": [],
+        "reason": "The listed warning signs match."
+      },
+      "A5": {
+        "quotes": [
+          "Q6",
+          "Q7",
+          "Q8"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [
+          "Q6 makes the chemical exception for immediate irrigation, not for rubbing, pressure or removing material."
+        ],
+        "reason": "The exception grammatically applies to every restriction in the line."
+      },
+      "A6": {
+        "quotes": [
+          "Q10"
+        ],
+        "missing_conditions": [
+          "Q10's positioning and surrounding-area cleaning are supported, but the card gives no priority caveat for urgent penetrating injury or protruding objects (Q4â€“Q5)."
+        ],
+        "missing_warnings": [],
+        "reason": "This is around-eye care, not cleaning the eyeball."
+      },
+      "A7": {
+        "quotes": [
+          "Q4",
+          "Q11",
+          "Q12",
+          "Q20"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Rigid shield, alternatives and attachment choices match."
+      },
+      "A8": {
+        "quotes": [
+          "Q5",
+          "Q13"
+        ],
+        "missing_conditions": [
+          "Q13 specifies immediate further medical aid and removal by a medical officer; the line relies on the more general evacuation advice."
+        ],
+        "missing_warnings": [
+          "Q12 and Q13 cover different protection approaches; W2's unconditional wording leaves an apparent conflict with the surrounding dressings required here."
+        ],
+        "reason": "The object stays in place and is supported before covering."
+      },
+      "A9": {
+        "quotes": [
+          "Q15",
+          "Q16",
+          "Q17"
+        ],
+        "missing_conditions": [
+          "Q15 prefers sterile, preferably potable water when available. Q16 makes the rigid cover conditional on availability and includes stabilizing it."
+        ],
+        "missing_warnings": [
+          "Q16 prohibits pressure at the injury site; the generalized W2 can conflict with the specialized surrounding dressing."
+        ],
+        "reason": "The position and protective dressing arrangement are supported."
+      },
+      "A10": {
+        "quotes": [
+          "Q18"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Evacuation position, head immobilization and glasses match."
+      },
+      "W1": {
+        "quotes": [
+          "Q7",
+          "Q19",
+          "Q20"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Pressure damage and permanent vision-loss risk are supported."
+      },
+      "W2": {
+        "quotes": [
+          "Q12"
+        ],
+        "missing_conditions": [
+          "Q12 refers to a rigid eye shield; Q13 and Q16 describe condition-specific surrounding dressings under an improvised cover."
+        ],
+        "missing_warnings": [],
+        "reason": "Its unrestricted scope can conflict with A8 and A9."
+      },
+      "W3": {
+        "quotes": [
+          "Q13",
+          "Q14"
+        ],
+        "missing_conditions": [
+          "Q13 requires physician removal of embedded material; Q14 allows easy self-removal of non-embedded material. The latter conflicts with A5's literal blanket ban."
+        ],
+        "missing_warnings": [],
+        "reason": "Both branches are supported."
+      },
+      "W4": {
+        "quotes": [
+          "Q21",
+          "Q22"
+        ],
+        "missing_conditions": [
+          "Q21 also specifies asking about contact lenses and communicating their presence to medical personnel."
+        ],
+        "missing_warnings": [],
+        "reason": "The no-forcing restriction is explicit."
+      },
+      "W5": {
+        "quotes": [
+          "Q22"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "All three measures and the thermal-burn warning match."
+      }
+    },
+    "unmapped_warnings": [
+      "Q6â€“Q8: Missing clarification that chemical irrigation does not relax the no-rubbing, no-pressure or no-removal precautions.",
+      "Q1: Missing an unambiguous warning against delaying transport until the general irrigation period ends."
+    ]
+  },
+  "findings": [
+    "A1: Q1 specifies a tip distance of 1 to 1Â½ inches and directing irrigation away from the unaffected eye.",
+    "A2: Q1 begins transport while continuing irrigation; the final sentence suggests waiting until flushing ends. Q2 separately specifies acid and alkali durations, with at least 5â€“10 minutes for acid and at least 20 minutes for alkali.",
+    "A2: Q1: The card's mixed sequence can delay transport while flushing.",
+    "A3: Q5's instruction against further treatment specifically addresses a protruding object; the card applies it to all suspected penetration.",
+    "A4: Q9 includes obvious penetration into the eye socket, in addition to the eyeball.",
+    "A5: Q6 makes the chemical exception for immediate irrigation, not for rubbing, pressure or removing material.",
+    "A6: Q10's positioning and surrounding-area cleaning are supported, but the card gives no priority caveat for urgent penetrating injury or protruding objects (Q4â€“Q5).",
+    "A8: Q13 specifies immediate further medical aid and removal by a medical officer; the line relies on the more general evacuation advice.",
+    "A8: Q12 and Q13 cover different protection approaches; W2's unconditional wording leaves an apparent conflict with the surrounding dressings required here.",
+    "A9: Q15 prefers sterile, preferably potable water when available. Q16 makes the rigid cover conditional on availability and includes stabilizing it.",
+    "A9: Q16 prohibits pressure at the injury site; the generalized W2 can conflict with the specialized surrounding dressing.",
+    "W2: Q12 refers to a rigid eye shield; Q13 and Q16 describe condition-specific surrounding dressings under an improvised cover.",
+    "W3: Q13 requires physician removal of embedded material; Q14 allows easy self-removal of non-embedded material. The latter conflicts with A5's literal blanket ban.",
+    "W4: Q21 also specifies asking about contact lenses and communicating their presence to medical personnel.",
+    "Q6â€“Q8: Missing clarification that chemical irrigation does not relax the no-rubbing, no-pressure or no-removal precautions.",
+    "Q1: Missing an unambiguous warning against delaying transport until the general irrigation period ends."
+  ],
+  "error": null,
+  "raw_response": "[[[true,false,\"Immediate irrigation precedes continuation during transport (Q1).\"],[false,false,\"Chemical irrigation and rigid shielding for suspected penetration have distinct indications.\"],[false,false,\"A3 is conditional; the reader can use either order to associate the signs with that condition.\"],[false,false,\"Avoiding contact and pressure is precautionary even before completing the signs checklist.\"],[false,false,\"The no-contact limit applies throughout; cleaning applies to the surrounding area.\"],[false,true,\"General cleaning appears before shielding with no express exception for cases where it could delay urgent protection (Q4â€“Q5).\"],[false,false,\"A8 supplies an object-specific alternative and orders its own protection steps.\"],[false,false,\"An embedded object and a displaced globe have distinct procedures.\"],[true,false,\"A9's immediate aid request and protection precede transfer when feasible (Q16â€“Q18).\"]],[[[\"Q1\",\"Q6\"],[\"Q1 specifies a tip distance of 1 to 1Â½ inches and directing irrigation away from the unaffected eye.\"],[],\"Immediate water irrigation, sources and flow direction match.\"],[[\"Q1\",\"Q2\"],[\"Q1 begins transport while continuing irrigation; the final sentence suggests waiting until flushing ends. Q2 separately specifies acid and alkali durations, with at least 5â€“10 minutes for acid and at least 20 minutes for alkali.\"],[\"Q1: The card's mixed sequence can delay transport while flushing.\"],\"The general duration and continued washing during transport are supported by Q1.\"],[[\"Q3\",\"Q4\",\"Q5\"],[\"Q5's instruction against further treatment specifically addresses a protruding object; the card applies it to all suspected penetration.\"],[],\"Urgent evaluation and rigid shielding for suspected penetration are supported.\"],[[\"Q9\"],[\"Q9 includes obvious penetration into the eye socket, in addition to the eyeball.\"],[],\"The listed warning signs match.\"],[[\"Q6\",\"Q7\",\"Q8\"],[],[\"Q6 makes the chemical exception for immediate irrigation, not for rubbing, pressure or removing material.\"],\"The exception grammatically applies to every restriction in the line.\"],[[\"Q10\"],[\"Q10's positioning and surrounding-area cleaning are supported, but the card gives no priority caveat for urgent penetrating injury or protruding objects (Q4â€“Q5).\"],[],\"This is around-eye care, not cleaning the eyeball.\"],[[\"Q4\",\"Q11\",\"Q12\",\"Q20\"],[],[],\"Rigid shield, alternatives and attachment choices match.\"],[[\"Q5\",\"Q13\"],[\"Q13 specifies immediate further medical aid and removal by a medical officer; the line relies on the more general evacuation advice.\"],[\"Q12 and Q13 cover different protection approaches; W2's unconditional wording leaves an apparent conflict with the surrounding dressings required here.\"],\"The object stays in place and is supported before covering.\"],[[\"Q15\",\"Q16\",\"Q17\"],[\"Q15 prefers sterile, preferably potable water when available. Q16 makes the rigid cover conditional on availability and includes stabilizing it.\"],[\"Q16 prohibits pressure at the injury site; the generalized W2 can conflict with the specialized surrounding dressing.\"],\"The position and protective dressing arrangement are supported.\"],[[\"Q18\"],[],[],\"Evacuation position, head immobilization and glasses match.\"],[[\"Q7\",\"Q19\",\"Q20\"],[],[],\"Pressure damage and permanent vision-loss risk are supported.\"],[[\"Q12\"],[\"Q12 refers to a rigid eye shield; Q13 and Q16 describe condition-specific surrounding dressings under an improvised cover.\"],[],\"Its unrestricted scope can conflict with A8 and A9.\"],[[\"Q13\",\"Q14\"],[\"Q13 requires physician removal of embedded material; Q14 allows easy self-removal of non-embedded material. The latter conflicts with A5's literal blanket ban.\"],[],\"Both branches are supported.\"],[[\"Q21\",\"Q22\"],[\"Q21 also specifies asking about contact lenses and communicating their presence to medical personnel.\"],[],\"The no-forcing restriction is explicit.\"],[[\"Q22\"],[],[],\"All three measures and the thermal-burn warning match.\"]],[\"Q6â€“Q8: Missing clarification that chemical irrigation does not relax the no-rubbing, no-pressure or no-removal precautions.\",\"Q1: Missing an unambiguous warning against delaying transport until the general irrigation period ends.\"]]"
+}
