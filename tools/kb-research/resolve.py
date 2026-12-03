@@ -122,7 +122,12 @@ def resolve(x, hop=0):
 
 def resolve_page(x):
     rec = {"id": x["id"], "page": x["url"], "title": x["ti"][:160], "pub": x.get("pub") or ""}
-    if urllib.parse.urlsplit(x["url"]).path.strip("/") == "":
+    parts = urllib.parse.urlsplit(x["url"])
+    eric = re.fullmatch(r"id=(ED\d+)", parts.query) if parts.netloc == "eric.ed.gov" else None
+    if eric:  # ERIC keeps every full-text document at files.eric.ed.gov/fulltext/<ED number>.pdf
+        return {**rec, "status": "accepted", "file": f"https://files.eric.ed.gov/fulltext/{eric.group(1)}.pdf",
+                "why": "ERIC's full-text address for the record", "score": 99}
+    if parts.path.strip("/") == "" and not parts.query:
         # A site's home page (e.g. F0836 at https://www.govinfo.gov/) is not the source's page: any PDF on it is chance.
         return {**rec, "status": "no-source-page"}
     page, ctype, body, err = get(x["url"])
