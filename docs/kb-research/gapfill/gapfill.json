@@ -6085,7 +6085,16 @@
   "conditions": "The owner reports the Land SAR page is decommissioned. The owner's copy (fetched by hand 2026-12-03; SHA-256 54490638fa198f023bf0e4a8b6fbd61fdb62109933f2c5ea1cb694448e30a75e, 5,962,648 bytes) is byte-identical to the official file the Internet Archive captured at the download URL 2023-06-01 to 2025-05-22 (SHA-1 BDHO2UPEZRCXEXZBMVXWTHACJNJPZKWA); the 2026-01-18 capture is the same file cut off at 5 MiB. Keep the owner's copy.",
   "download": "https://www.dco.uscg.mil/Portals/9/CG-5R/nsarc/Land_SAR_Addendum/Published_Land%20SAR%20Addendum%20(1118111)%20-%20Bookmark.pdf",
   "archive": "https://web.archive.org/web/20250522060909id_/https://www.dco.uscg.mil/Portals/9/CG-5R/nsarc/Land_SAR_Addendum/Published_Land%20SAR%20Addendum%20(1118111)%20-%20Bookmark.pdf",
-  "files": [],
+  "files": [
+   {
+    "name": "Land_SAR_Addendum_v1.0_2011.pdf",
+    "original": "https://www.dco.uscg.mil/Portals/9/CG-5R/nsarc/Land_SAR_Addendum/Published_Land%20SAR%20Addendum%20(1118111)%20-%20Bookmark.pdf",
+    "captured": "20250522",
+    "archive": "https://web.archive.org/web/20250522060909id_/https://www.dco.uscg.mil/Portals/9/CG-5R/nsarc/Land_SAR_Addendum/Published_Land%20SAR%20Addendum%20(1118111)%20-%20Bookmark.pdf",
+    "bytes": 5962648,
+    "sha256": "54490638fa198f023bf0e4a8b6fbd61fdb62109933f2c5ea1cb694448e30a75e"
+   }
+  ],
   "sourceIds": [],
   "format": "PDF",
   "sizeMB": 6.0,
