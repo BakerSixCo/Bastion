@@ -1,0 +1,134 @@
+{
+  "settings": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "family": "gpt",
+    "session": "Lane B sub-agent b01",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "26f3a0895e6349b3ca1f8cce5e1d6517cb515f38661f7cd1daf821932ddad31c",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent local signs."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Local signs and systemic signs are reference facts."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Recognition and normal-healing comparison have no procedural order."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Dressing inspection can occur independently of the healing comparison."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Known infection warrants medical evaluation without awaiting the next change."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q2"
+        ],
+        "missing_conditions": [
+          "Q2 supports increasing pain and redness, but supplies no support for swelling, heat or limited movement in this list."
+        ],
+        "missing_warnings": [],
+        "reason": "The attached evidence only supports part of the sign list."
+      },
+      "A2": {
+        "quotes": [
+          "Q2",
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A3": {
+        "quotes": [],
+        "missing_conditions": [
+          "Q2 supports fever generally, but not the oral 100 F threshold, the injury severity and 1–2-day timing, or enlarged lymph nodes."
+        ],
+        "missing_warnings": [],
+        "reason": "The diagnostic threshold and qualifiers are unsupported."
+      },
+      "A4": {
+        "quotes": [],
+        "missing_conditions": [
+          "Q2 and Q4 do not support the second- or third-day trend or these four normal-healing changes."
+        ],
+        "missing_warnings": [],
+        "reason": "No supplied quote describes the asserted healing course."
+      },
+      "A5": {
+        "quotes": [
+          "Q3",
+          "Q4"
+        ],
+        "missing_conditions": [
+          "Q4 specifies additional dressing changes as needed."
+        ],
+        "missing_warnings": [],
+        "reason": "The minimum interval alone omits the as-needed qualifier."
+      },
+      "A6": {
+        "quotes": [
+          "Q2",
+          "Q5"
+        ],
+        "missing_conditions": [
+          "Q2 specifies systemic antibiotics."
+        ],
+        "missing_warnings": [],
+        "reason": "The treatment description loses the source route distinction."
+      },
+      "W1": {
+        "quotes": [
+          "Q2",
+          "Q6",
+          "Q7"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [
+          "Q2 also lists hypotension among systemic signs."
+        ],
+        "reason": "An important systemic sign is omitted."
+      },
+      "W2": {
+        "quotes": [
+          "Q8"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [
+          "Q8 also excludes closure of internally bleeding wounds, particularly deep ones."
+        ],
+        "reason": "Only the first closure contraindication is retained."
+      }
+    },
+    "unmapped_warnings": []
+  },
+  "findings": [
+    "A1: Q2 supports increasing pain and redness, but supplies no support for swelling, heat or limited movement in this list.",
+    "A3: Q2 supports fever generally, but not the oral 100 F threshold, the injury severity and 1–2-day timing, or enlarged lymph nodes.",
+    "A4: Q2 and Q4 do not support the second- or third-day trend or these four normal-healing changes.",
+    "A5: Q4 specifies additional dressing changes as needed.",
+    "A6: Q2 specifies systemic antibiotics.",
+    "W1: Q2 also lists hypotension among systemic signs.",
+    "W2: Q8 also excludes closure of internally bleeding wounds, particularly deep ones."
+  ],
+  "error": null,
+  "raw_response": "[\r\n  [\r\n    [\r\n      false,\r\n      false,\r\n      \"Independent local signs.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Local signs and systemic signs are reference facts.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Recognition and normal-healing comparison have no procedural order.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Dressing inspection can occur independently of the healing comparison.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Known infection warrants medical evaluation without awaiting the next change.\"\r\n    ]\r\n  ],\r\n  [\r\n    [\r\n      [\r\n        \"Q2\"\r\n      ],\r\n      [\r\n        \"Q2 supports increasing pain and redness, but supplies no support for swelling, heat or limited movement in this list.\"\r\n      ],\r\n      [],\r\n      \"The attached evidence only supports part of the sign list.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q2\",\r\n        \"Q3\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [],\r\n      [\r\n        \"Q2 supports fever generally, but not the oral 100 F threshold, the injury severity and 1–2-day timing, or enlarged lymph nodes.\"\r\n      ],\r\n      [],\r\n      \"The diagnostic threshold and qualifiers are unsupported.\"\r\n    ],\r\n    [\r\n      [],\r\n      [\r\n        \"Q2 and Q4 do not support the second- or third-day trend or these four normal-healing changes.\"\r\n      ],\r\n      [],\r\n      \"No supplied quote describes the asserted healing course.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q3\",\r\n        \"Q4\"\r\n      ],\r\n      [\r\n        \"Q4 specifies additional dressing changes as needed.\"\r\n      ],\r\n      [],\r\n      \"The minimum interval alone omits the as-needed qualifier.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q2\",\r\n        \"Q5\"\r\n      ],\r\n      [\r\n        \"Q2 specifies systemic antibiotics.\"\r\n      ],\r\n      [],\r\n      \"The treatment description loses the source route distinction.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q2\",\r\n        \"Q6\",\r\n        \"Q7\"\r\n      ],\r\n      [],\r\n      [\r\n        \"Q2 also lists hypotension among systemic signs.\"\r\n      ],\r\n      \"An important systemic sign is omitted.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q8\"\r\n      ],\r\n      [],\r\n      [\r\n        \"Q8 also excludes closure of internally bleeding wounds, particularly deep ones.\"\r\n      ],\r\n      \"Only the first closure contraindication is retained.\"\r\n    ]\r\n  ],\r\n  []\r\n]\r\n"
+}

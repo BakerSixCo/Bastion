@@ -1,0 +1,233 @@
+{
+  "settings": {
+    "model": "GPT-6",
+    "family": "gpt",
+    "session": "Lane B",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "10048d90c5f794109a6a8e0451ca40dd9b683dc324b3e5b7f3f4214bd613e464",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "These adjacent statements add selection criteria, context, or separate branches."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "These adjacent statements add selection criteria, context, or separate branches."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "These adjacent statements add selection criteria, context, or separate branches."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "These adjacent statements add selection criteria, context, or separate branches."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "These adjacent statements add selection criteria, context, or separate branches."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "These adjacent statements add selection criteria, context, or separate branches."
+      },
+      "A7>A8": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Select pole before planting."
+      },
+      "A8>A9": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Plant and brace before stepping."
+      },
+      "A9>A10": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "These adjacent statements add selection criteria, context, or separate branches."
+      },
+      "A10>A11": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "These adjacent statements add selection criteria, context, or separate branches."
+      },
+      "A11>A12": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "These adjacent statements add selection criteria, context, or separate branches."
+      },
+      "A12>A13": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "These adjacent statements add selection criteria, context, or separate branches."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Cited evidence supports the remaining statement."
+      },
+      "A2": {
+        "quotes": [
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Cited evidence supports the remaining statement."
+      },
+      "A3": {
+        "quotes": [
+          "Q4"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Cited evidence supports the remaining statement."
+      },
+      "A4": {
+        "quotes": [
+          "Q5",
+          "Q6",
+          "Q7"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Cited evidence supports the remaining statement."
+      },
+      "A5": {
+        "quotes": [
+          "Q7",
+          "Q8"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Cited evidence supports the remaining statement."
+      },
+      "A6": {
+        "quotes": [
+          "Q9",
+          "Q10",
+          "Q11",
+          "Q12"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Cited evidence supports the remaining statement."
+      },
+      "A7": {
+        "quotes": [
+          "Q13",
+          "Q14"
+        ],
+        "missing_conditions": [
+          "Q13–Q14: this is a specialized Army ford procedure; make clear it is outside the floodwater avoidance case in Q1–Q2."
+        ],
+        "missing_warnings": [],
+        "reason": "Cited evidence supports the remaining statement."
+      },
+      "A8": {
+        "quotes": [
+          "Q15"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Cited evidence supports the remaining statement."
+      },
+      "A9": {
+        "quotes": [
+          "Q16"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Cited evidence supports the remaining statement."
+      },
+      "A10": {
+        "quotes": [
+          "Q17",
+          "Q18"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Cited evidence supports the remaining statement."
+      },
+      "A11": {
+        "quotes": [
+          "Q19"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Cited evidence supports the remaining statement."
+      },
+      "A12": {
+        "quotes": [
+          "Q19"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Cited evidence supports the remaining statement."
+      },
+      "A13": {
+        "quotes": [
+          "Q20"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Cited evidence supports the remaining statement."
+      },
+      "W1": {
+        "quotes": [
+          "Q2"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Cited evidence supports the remaining statement."
+      },
+      "W2": {
+        "quotes": [
+          "Q21"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Cited evidence supports the remaining statement."
+      },
+      "W3": {
+        "quotes": [
+          "Q21",
+          "Q22"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Cited evidence supports the remaining statement."
+      },
+      "W4": {
+        "quotes": [
+          "Q23"
+        ],
+        "missing_conditions": [
+          "Q23 refers specifically to improvised flotation, not an emergency requirement to test all devices."
+        ],
+        "missing_warnings": [],
+        "reason": "Cited evidence supports the remaining statement."
+      }
+    },
+    "unmapped_warnings": []
+  },
+  "findings": [
+    "A7: Q13–Q14: this is a specialized Army ford procedure; make clear it is outside the floodwater avoidance case in Q1–Q2.",
+    "W4: Q23 refers specifically to improvised flotation, not an emergency requirement to test all devices."
+  ],
+  "error": null,
+  "raw_response": "[[[false, false, \"These adjacent statements add selection criteria, context, or separate branches.\"], [false, false, \"These adjacent statements add selection criteria, context, or separate branches.\"], [false, false, \"These adjacent statements add selection criteria, context, or separate branches.\"], [false, false, \"These adjacent statements add selection criteria, context, or separate branches.\"], [false, false, \"These adjacent statements add selection criteria, context, or separate branches.\"], [false, false, \"These adjacent statements add selection criteria, context, or separate branches.\"], [true, false, \"Select pole before planting.\"], [true, false, \"Plant and brace before stepping.\"], [false, false, \"These adjacent statements add selection criteria, context, or separate branches.\"], [false, false, \"These adjacent statements add selection criteria, context, or separate branches.\"], [false, false, \"These adjacent statements add selection criteria, context, or separate branches.\"], [false, false, \"These adjacent statements add selection criteria, context, or separate branches.\"]], [[[\"Q1\"], [], [], \"Cited evidence supports the remaining statement.\"], [[\"Q3\"], [], [], \"Cited evidence supports the remaining statement.\"], [[\"Q4\"], [], [], \"Cited evidence supports the remaining statement.\"], [[\"Q5\", \"Q6\", \"Q7\"], [], [], \"Cited evidence supports the remaining statement.\"], [[\"Q7\", \"Q8\"], [], [], \"Cited evidence supports the remaining statement.\"], [[\"Q9\", \"Q10\", \"Q11\", \"Q12\"], [], [], \"Cited evidence supports the remaining statement.\"], [[\"Q13\", \"Q14\"], [\"Q13–Q14: this is a specialized Army ford procedure; make clear it is outside the floodwater avoidance case in Q1–Q2.\"], [], \"Cited evidence supports the remaining statement.\"], [[\"Q15\"], [], [], \"Cited evidence supports the remaining statement.\"], [[\"Q16\"], [], [], \"Cited evidence supports the remaining statement.\"], [[\"Q17\", \"Q18\"], [], [], \"Cited evidence supports the remaining statement.\"], [[\"Q19\"], [], [], \"Cited evidence supports the remaining statement.\"], [[\"Q19\"], [], [], \"Cited evidence supports the remaining statement.\"], [[\"Q20\"], [], [], \"Cited evidence supports the remaining statement.\"], [[\"Q2\"], [], [], \"Cited evidence supports the remaining statement.\"], [[\"Q21\"], [], [], \"Cited evidence supports the remaining statement.\"], [[\"Q21\", \"Q22\"], [], [], \"Cited evidence supports the remaining statement.\"], [[\"Q23\"], [\"Q23 refers specifically to improvised flotation, not an emergency requirement to test all devices.\"], [], \"Cited evidence supports the remaining statement.\"]], []]"
+}

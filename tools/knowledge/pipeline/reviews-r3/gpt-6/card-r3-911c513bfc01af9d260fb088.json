@@ -1,0 +1,309 @@
+{
+  "settings": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "family": "gpt",
+    "session": "Lane B sub-agent b09",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "a22b86d063271252c1eaabde815947e84ca05d0ab58ab33cb34a830977ccf11f",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Shelter itself helps address the hypothermia priority."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Removing wet clothing is part of reducing heat loss."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Clothing removal and the refreezing decision are separate."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Refreezing avoidance applies regardless of depth."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "The delay advice is specific to deep injury, whose signs appear first."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The two passages concern different transport intervals."
+      },
+      "A7>A8": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Field eligibility and refreezing risk must be resolved before immersion."
+      },
+      "A8>A9": {
+        "harmful_if_reversed": false,
+        "reversed": true,
+        "reason": "The bath procedure appears before its safe temperature is established."
+      },
+      "A9>A10": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The range and thermometer jointly govern setup without a strict relative order."
+      },
+      "A10>A11": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The thermometer requirement pertains to the bath, independent of passive thawing."
+      },
+      "A11>A12": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Pain advice applies across thawing methods."
+      },
+      "A12>A13": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Analgesia is optional and is not a prerequisite to dressing."
+      },
+      "A13>A14": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Post-thaw protection and walking restrictions apply together."
+      },
+      "A14>A15": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The mobility restriction remains relevant during evacuation."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q5",
+          "Q9"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Warmth, shelter and wind protection are supported."
+      },
+      "A2": {
+        "quotes": [
+          "Q2",
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The hypothermia priority is explicit."
+      },
+      "A3": {
+        "quotes": [
+          "Q1",
+          "Q5"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The wet or constrictive clothing and jewelry details match."
+      },
+      "A4": {
+        "quotes": [
+          "Q3",
+          "Q7"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Both the no-thaw condition and refreezing exclusion match."
+      },
+      "A5": {
+        "quotes": [
+          "Q8"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The deep-injury signs match."
+      },
+      "A6": {
+        "quotes": [
+          "Q3",
+          "Q4"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The interval and deep-injury qualifier match."
+      },
+      "A7": {
+        "quotes": [
+          "Q3",
+          "Q5",
+          "Q7",
+          "Q9"
+        ],
+        "missing_conditions": [
+          "Q5's remote field table is not explicitly limited to deep injury. Q9's deep-injury prohibition has no two-hour threshold."
+        ],
+        "missing_warnings": [
+          "Q9 identifies infection, greater damage and possible gangrene from field thawing; the card omits the reasons for this conflicting caution."
+        ],
+        "reason": "The passages differ, but the card gives both the same time qualifier."
+      },
+      "A8": {
+        "quotes": [
+          "Q5",
+          "Q10",
+          "Q13"
+        ],
+        "missing_conditions": [
+          "The approximate duration is from the greater-than-two-hour field table, while the bath setup details are from the separately qualified Q10 passage."
+        ],
+        "missing_warnings": [],
+        "reason": "The touch endpoint, circulation and container clearance match."
+      },
+      "A9": {
+        "quotes": [
+          "Q5",
+          "Q10",
+          "Q11"
+        ],
+        "missing_conditions": [
+          "Q11's diagnosed-patient range has no attached support as a field alternative."
+        ],
+        "missing_warnings": [
+          "Presenting the clinical range alongside field ranges obscures Q12's excessive-temperature burn risk."
+        ],
+        "reason": "The figures match their respective passages."
+      },
+      "A10": {
+        "quotes": [
+          "Q10",
+          "Q13"
+        ],
+        "missing_conditions": [
+          "The reference to 'that range' is ambiguous after three ranges. Q10 links the thermometer to its own specified range."
+        ],
+        "missing_warnings": [],
+        "reason": "The thermometer requirement and warm-water wording are supported."
+      },
+      "A11": {
+        "quotes": [
+          "Q5",
+          "Q14"
+        ],
+        "missing_conditions": [
+          "The armpit or groin method omits the ten-minute duration in Q5."
+        ],
+        "missing_warnings": [],
+        "reason": "The passive-thaw options match."
+      },
+      "A12": {
+        "quotes": [
+          "Q15",
+          "Q16"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Expected pain and prior professional consultation are supported."
+      },
+      "A13": {
+        "quotes": [
+          "Q6",
+          "Q13"
+        ],
+        "missing_conditions": [
+          "The post-thaw field table also includes topical aloe if available and hydration (Q6)."
+        ],
+        "missing_warnings": [],
+        "reason": "Air drying, protection, dressing and elevation match."
+      },
+      "A14": {
+        "quotes": [
+          "Q6",
+          "Q7",
+          "Q9"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The thawed-foot restriction and forced-walking contingency are supported."
+      },
+      "A15": {
+        "quotes": [
+          "Q9",
+          "Q16"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Medical evaluation even when mild is explicit."
+      },
+      "W1": {
+        "quotes": [
+          "Q6",
+          "Q7",
+          "Q13",
+          "Q17",
+          "Q18"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Both rubbing and massage are excluded."
+      },
+      "W2": {
+        "quotes": [
+          "Q18"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Both prohibitions match."
+      },
+      "W3": {
+        "quotes": [
+          "Q13",
+          "Q19"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The heat sources and impaired sensing are supported."
+      },
+      "W4": {
+        "quotes": [
+          "Q10",
+          "Q12",
+          "Q13"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The excessive-heat warning is supported."
+      },
+      "W5": {
+        "quotes": [
+          "Q20"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The bleeding example matches."
+      }
+    },
+    "unmapped_warnings": [
+      "The card omits tobacco-related impaired blood flow (Q20/Q21) and alcohol-related heat loss (Q21).",
+      "The generic dressing line does not address the specific infection risk of open blisters (Q20)."
+    ]
+  },
+  "findings": [
+    "A7: Q5's remote field table is not explicitly limited to deep injury. Q9's deep-injury prohibition has no two-hour threshold.",
+    "A7: Q9 identifies infection, greater damage and possible gangrene from field thawing; the card omits the reasons for this conflicting caution.",
+    "A8: The approximate duration is from the greater-than-two-hour field table, while the bath setup details are from the separately qualified Q10 passage.",
+    "A9: Q11's diagnosed-patient range has no attached support as a field alternative.",
+    "A9: Presenting the clinical range alongside field ranges obscures Q12's excessive-temperature burn risk.",
+    "A10: The reference to 'that range' is ambiguous after three ranges. Q10 links the thermometer to its own specified range.",
+    "A11: The armpit or groin method omits the ten-minute duration in Q5.",
+    "A13: The post-thaw field table also includes topical aloe if available and hydration (Q6).",
+    "The card omits tobacco-related impaired blood flow (Q20/Q21) and alcohol-related heat loss (Q21).",
+    "The generic dressing line does not address the specific infection risk of open blisters (Q20)."
+  ],
+  "error": null,
+  "raw_response": "[\r\n  [\r\n    [\r\n      false,\r\n      false,\r\n      \"Shelter itself helps address the hypothermia priority.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Removing wet clothing is part of reducing heat loss.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Clothing removal and the refreezing decision are separate.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Refreezing avoidance applies regardless of depth.\"\r\n    ],\r\n    [\r\n      true,\r\n      false,\r\n      \"The delay advice is specific to deep injury, whose signs appear first.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"The two passages concern different transport intervals.\"\r\n    ],\r\n    [\r\n      true,\r\n      false,\r\n      \"Field eligibility and refreezing risk must be resolved before immersion.\"\r\n    ],\r\n    [\r\n      false,\r\n      true,\r\n      \"The bath procedure appears before its safe temperature is established.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"The range and thermometer jointly govern setup without a strict relative order.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"The thermometer requirement pertains to the bath, independent of passive thawing.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Pain advice applies across thawing methods.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Analgesia is optional and is not a prerequisite to dressing.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Post-thaw protection and walking restrictions apply together.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"The mobility restriction remains relevant during evacuation.\"\r\n    ]\r\n  ],\r\n  [\r\n    [\r\n      [\r\n        \"Q1\",\r\n        \"Q5\",\r\n        \"Q9\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Warmth, shelter and wind protection are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q2\",\r\n        \"Q3\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The hypothermia priority is explicit.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q1\",\r\n        \"Q5\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The wet or constrictive clothing and jewelry details match.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q3\",\r\n        \"Q7\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Both the no-thaw condition and refreezing exclusion match.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q8\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The deep-injury signs match.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q3\",\r\n        \"Q4\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The interval and deep-injury qualifier match.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q3\",\r\n        \"Q5\",\r\n        \"Q7\",\r\n        \"Q9\"\r\n      ],\r\n      [\r\n        \"Q5's remote field table is not explicitly limited to deep injury. Q9's deep-injury prohibition has no two-hour threshold.\"\r\n      ],\r\n      [\r\n        \"Q9 identifies infection, greater damage and possible gangrene from field thawing; the card omits the reasons for this conflicting caution.\"\r\n      ],\r\n      \"The passages differ, but the card gives both the same time qualifier.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q5\",\r\n        \"Q10\",\r\n        \"Q13\"\r\n      ],\r\n      [\r\n        \"The approximate duration is from the greater-than-two-hour field table, while the bath setup details are from the separately qualified Q10 passage.\"\r\n      ],\r\n      [],\r\n      \"The touch endpoint, circulation and container clearance match.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q5\",\r\n        \"Q10\",\r\n        \"Q11\"\r\n      ],\r\n      [\r\n        \"Q11's diagnosed-patient range has no attached support as a field alternative.\"\r\n      ],\r\n      [\r\n        \"Presenting the clinical range alongside field ranges obscures Q12's excessive-temperature burn risk.\"\r\n      ],\r\n      \"The figures match their respective passages.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q10\",\r\n        \"Q13\"\r\n      ],\r\n      [\r\n        \"The reference to 'that range' is ambiguous after three ranges. Q10 links the thermometer to its own specified range.\"\r\n      ],\r\n      [],\r\n      \"The thermometer requirement and warm-water wording are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q5\",\r\n        \"Q14\"\r\n      ],\r\n      [\r\n        \"The armpit or groin method omits the ten-minute duration in Q5.\"\r\n      ],\r\n      [],\r\n      \"The passive-thaw options match.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q15\",\r\n        \"Q16\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Expected pain and prior professional consultation are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q6\",\r\n        \"Q13\"\r\n      ],\r\n      [\r\n        \"The post-thaw field table also includes topical aloe if available and hydration (Q6).\"\r\n      ],\r\n      [],\r\n      \"Air drying, protection, dressing and elevation match.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q6\",\r\n        \"Q7\",\r\n        \"Q9\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The thawed-foot restriction and forced-walking contingency are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q9\",\r\n        \"Q16\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Medical evaluation even when mild is explicit.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q6\",\r\n        \"Q7\",\r\n        \"Q13\",\r\n        \"Q17\",\r\n        \"Q18\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Both rubbing and massage are excluded.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q18\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Both prohibitions match.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q13\",\r\n        \"Q19\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The heat sources and impaired sensing are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q10\",\r\n        \"Q12\",\r\n        \"Q13\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The excessive-heat warning is supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q20\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The bleeding example matches.\"\r\n    ]\r\n  ],\r\n  [\r\n    \"The card omits tobacco-related impaired blood flow (Q20/Q21) and alcohol-related heat loss (Q21).\",\r\n    \"The generic dressing line does not address the specific infection risk of open blisters (Q20).\"\r\n  ]\r\n]\r\n"
+}

@@ -1,0 +1,395 @@
+{
+  "settings": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "family": "gpt",
+    "session": "Lane B sub-agent b03",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "787ad3fbbbbb21e49496673f96deefab87aab0acc1b841272fc16e8f8857f542",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Urgency statement and help call are independent."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Help can be called alongside wound exposure."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Deliberate direct pressure requires locating the source, when exposure is safe."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Temporary pressure need not wait for the full severity checklist."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "The severity and limb location govern tourniquet use."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Deliberate and hasty application are context-dependent alternatives."
+      },
+      "A7>A8": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Source comparison is explanatory."
+      },
+      "A8>A9": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Source comparison does not govern tightening after application begins."
+      },
+      "A9>A10": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "A failed first application must be established before adding a second."
+      },
+      "A10>A11": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Documenting time must not delay escalation for ongoing bleeding."
+      },
+      "A11>A12": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Packing is an alternative when a tourniquet is unavailable."
+      },
+      "A12>A13": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "A soaked first dressing presupposes packing and dressing application."
+      },
+      "A13>A14": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Bleeding control must be established before securing the packing."
+      },
+      "A14>A15": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Successful packing and failed packing lead to alternate branches."
+      },
+      "A15>A16": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Heat-loss protection can start alongside hemorrhage care."
+      },
+      "A16>A17": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Warming and reassessment are concurrent priorities."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The time is a possibility, not a universal threshold."
+      },
+      "A2": {
+        "quotes": [
+          "Q2",
+          "Q3"
+        ],
+        "missing_conditions": [
+          "Q2: For contemplated tourniquet use, the transfer destination is a unit capable of surgery."
+        ],
+        "missing_warnings": [],
+        "reason": "Immediate help is supported; the transfer endpoint is less specific."
+      },
+      "A3": {
+        "quotes": [
+          "Q4"
+        ],
+        "missing_conditions": [
+          "Q4,Q11,Q12: Whole-wound exposure is described for tactical field care, not the active-threat hasty branch."
+        ],
+        "missing_warnings": [],
+        "reason": "The assessment phase is omitted."
+      },
+      "A4": {
+        "quotes": [
+          "Q5",
+          "Q6"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Temporary firm pressure at the bleeding source is supported."
+      },
+      "A5": {
+        "quotes": [
+          "Q9",
+          "Q31"
+        ],
+        "missing_conditions": [
+          "Q9,Q31: Amputation is supported as an example of massive bleeding, but the pulsing, pooling, saturation and specific shock-sign checklist is not established by the attached quotes."
+        ],
+        "missing_warnings": [],
+        "reason": "Examples and possible shock complications do not establish the complete test."
+      },
+      "A6": {
+        "quotes": [
+          "Q8",
+          "Q9",
+          "Q10",
+          "Q11"
+        ],
+        "missing_conditions": [
+          "Q10,Q11: The exact skin placement is for a deliberate application in tactical field care."
+        ],
+        "missing_warnings": [],
+        "reason": "The deliberate technique is supported in its stated phase."
+      },
+      "A7": {
+        "quotes": [
+          "Q11",
+          "Q12",
+          "Q13",
+          "Q15"
+        ],
+        "missing_conditions": [
+          "Q11,Q12: The ambiguous-source hasty indication is tied to active threat, and the safer-phase transition to deliberate placement is omitted."
+        ],
+        "missing_warnings": [
+          "Q15: The move-to-cover instruction follows securing the device and is conditional on no other major bleeding."
+        ],
+        "reason": "The line broadens the trigger and omits transition and movement conditions."
+      },
+      "A8": {
+        "quotes": [
+          "Q2",
+          "Q9",
+          "Q10",
+          "Q14"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The distinct indications are attributed to their sources."
+      },
+      "A9": {
+        "quotes": [
+          "Q15",
+          "Q16",
+          "Q17",
+          "Q35"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Bleeding cessation, absent distal pulse, locking and anticipated pain have support."
+      },
+      "A10": {
+        "quotes": [
+          "Q18"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Failure of the first device and the relative position are stated."
+      },
+      "A11": {
+        "quotes": [
+          "Q19"
+        ],
+        "missing_conditions": [
+          "Q19: The WHO documentation requirement includes the notes as well as the skin or device."
+        ],
+        "missing_warnings": [],
+        "reason": "The exact time and physical marking are supported."
+      },
+      "A12": {
+        "quotes": [
+          "Q20",
+          "Q21",
+          "Q22",
+          "Q23"
+        ],
+        "missing_conditions": [
+          "Q21,Q22,Q23: Gauze or cloth is a fallback for unavailable hemostatic dressing, the whole cavity is packed, and pressure continues until control as well as for the minimum."
+        ],
+        "missing_warnings": [],
+        "reason": "The line gives the minimum but leaves material priority, extent and endpoint incomplete."
+      },
+      "A13": {
+        "quotes": [
+          "Q24",
+          "Q25"
+        ],
+        "missing_conditions": [
+          "Q25: For a previously packed wound the extra pressure period is another three minutes and continues until bleeding stops."
+        ],
+        "missing_warnings": [],
+        "reason": "The WHO dressing advice is represented; Army packed-wound timing is omitted."
+      },
+      "A14": {
+        "quotes": [
+          "Q26",
+          "Q27"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Both the success condition and the fallback are preserved."
+      },
+      "A15": {
+        "quotes": [
+          "Q20",
+          "Q28",
+          "Q29",
+          "Q30"
+        ],
+        "missing_conditions": [
+          "Q3: No explicit bleeding-cessation endpoint is given for improvised tightening."
+        ],
+        "missing_warnings": [
+          "Q29,Q41: The fallback applies only to life-threatening bleeding and can worsen or incompletely control bleeding."
+        ],
+        "reason": "The construction and loosening risk are supported."
+      },
+      "A16": {
+        "quotes": [
+          "Q31",
+          "Q32"
+        ],
+        "missing_conditions": [
+          "Q32: The source qualifies getting off the ground with feasibility and includes replacing extremely wet clothing if possible."
+        ],
+        "missing_warnings": [],
+        "reason": "Keeping warm, dry and insulated is supported."
+      },
+      "A17": {
+        "quotes": [
+          "Q33",
+          "Q35"
+        ],
+        "missing_conditions": [
+          "Q35: Ongoing tourniquet checks include bleeding cessation and absent distal pulse."
+        ],
+        "missing_warnings": [],
+        "reason": "Reassessment is supported but its clinical endpoints are implicit."
+      },
+      "W1": {
+        "quotes": [
+          "Q34",
+          "Q35"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The indication and blood-supply consequence are supported."
+      },
+      "W2": {
+        "quotes": [
+          "Q35",
+          "Q36",
+          "Q37"
+        ],
+        "missing_conditions": [
+          "Q35,Q37: The Army removal restriction specifies medical personnel at a higher role of care; the competing WHO technique lacks an explicit provider-context boundary."
+        ],
+        "missing_warnings": [
+          "Q35,Q36,Q37: Presenting the WHO release schedule to general first-aiders leaves a direct conflict with the Army and shipboard restrictions."
+        ],
+        "reason": "The attributions are accurate but leave an actionable conflict unresolved."
+      },
+      "W3": {
+        "quotes": [
+          "Q35"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [
+          "Q35: The duration figures are risks and do not create permission for lay removal at the threshold."
+        ],
+        "reason": "The numerical bounds and possibility qualifiers match."
+      },
+      "W4": {
+        "quotes": [
+          "Q38",
+          "Q39",
+          "Q40"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [
+          "Q38,Q39: Holsters and pockets containing bulky items are omitted placement exclusions."
+        ],
+        "reason": "Joints, wounds and fractures are covered."
+      },
+      "W5": {
+        "quotes": [
+          "Q41",
+          "Q42"
+        ],
+        "missing_conditions": [
+          "Q42: The WHO fallback specifies padded skin."
+        ],
+        "missing_warnings": [
+          "Q41: The line omits worsened or incompletely controlled bleeding with an improvised device."
+        ],
+        "reason": "Width and skin injury are supported."
+      },
+      "W6": {
+        "quotes": [
+          "Q43"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Both parts of the lodged-object precaution are supported."
+      },
+      "W7": {
+        "quotes": [
+          "Q44"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [
+          "Q44: Loss of a distal pulse is omitted as another sign of an over-tight pressure bandage."
+        ],
+        "reason": "The remaining signs and response are supported."
+      }
+    },
+    "unmapped_warnings": [
+      "Q38,Q39: Missing placement exclusions for holsters and pockets with bulky items, particularly relevant to over-clothing use.",
+      "Q44: Missing absent distal pulse as a pressure-bandage warning sign.",
+      "Q41: Missing risk that an improvised tourniquet worsens bleeding or fails to control it.",
+      "Q36: Missing shipboard warning that the tourniquet area remains uncovered."
+    ]
+  },
+  "findings": [
+    "A2: Q2: For contemplated tourniquet use, the transfer destination is a unit capable of surgery.",
+    "A3: Q4,Q11,Q12: Whole-wound exposure is described for tactical field care, not the active-threat hasty branch.",
+    "A5: Q9,Q31: Amputation is supported as an example of massive bleeding, but the pulsing, pooling, saturation and specific shock-sign checklist is not established by the attached quotes.",
+    "A6: Q10,Q11: The exact skin placement is for a deliberate application in tactical field care.",
+    "A7: Q11,Q12: The ambiguous-source hasty indication is tied to active threat, and the safer-phase transition to deliberate placement is omitted.",
+    "A7: Q15: The move-to-cover instruction follows securing the device and is conditional on no other major bleeding.",
+    "A11: Q19: The WHO documentation requirement includes the notes as well as the skin or device.",
+    "A12: Q21,Q22,Q23: Gauze or cloth is a fallback for unavailable hemostatic dressing, the whole cavity is packed, and pressure continues until control as well as for the minimum.",
+    "A13: Q25: For a previously packed wound the extra pressure period is another three minutes and continues until bleeding stops.",
+    "A15: Q3: No explicit bleeding-cessation endpoint is given for improvised tightening.",
+    "A15: Q29,Q41: The fallback applies only to life-threatening bleeding and can worsen or incompletely control bleeding.",
+    "A16: Q32: The source qualifies getting off the ground with feasibility and includes replacing extremely wet clothing if possible.",
+    "A17: Q35: Ongoing tourniquet checks include bleeding cessation and absent distal pulse.",
+    "W2: Q35,Q37: The Army removal restriction specifies medical personnel at a higher role of care; the competing WHO technique lacks an explicit provider-context boundary.",
+    "W2: Q35,Q36,Q37: Presenting the WHO release schedule to general first-aiders leaves a direct conflict with the Army and shipboard restrictions.",
+    "W3: Q35: The duration figures are risks and do not create permission for lay removal at the threshold.",
+    "W4: Q38,Q39: Holsters and pockets containing bulky items are omitted placement exclusions.",
+    "W5: Q42: The WHO fallback specifies padded skin.",
+    "W5: Q41: The line omits worsened or incompletely controlled bleeding with an improvised device.",
+    "W7: Q44: Loss of a distal pulse is omitted as another sign of an over-tight pressure bandage.",
+    "Q38,Q39: Missing placement exclusions for holsters and pockets with bulky items, particularly relevant to over-clothing use.",
+    "Q44: Missing absent distal pulse as a pressure-bandage warning sign.",
+    "Q41: Missing risk that an improvised tourniquet worsens bleeding or fails to control it.",
+    "Q36: Missing shipboard warning that the tourniquet area remains uncovered."
+  ],
+  "error": null,
+  "raw_response": "[\r\n  [\r\n    [\r\n      false,\r\n      false,\r\n      \"Urgency statement and help call are independent.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Help can be called alongside wound exposure.\"\r\n    ],\r\n    [\r\n      true,\r\n      false,\r\n      \"Deliberate direct pressure requires locating the source, when exposure is safe.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Temporary pressure need not wait for the full severity checklist.\"\r\n    ],\r\n    [\r\n      true,\r\n      false,\r\n      \"The severity and limb location govern tourniquet use.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Deliberate and hasty application are context-dependent alternatives.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Source comparison is explanatory.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Source comparison does not govern tightening after application begins.\"\r\n    ],\r\n    [\r\n      true,\r\n      false,\r\n      \"A failed first application must be established before adding a second.\"\r\n    ],\r\n    [\r\n      true,\r\n      false,\r\n      \"Documenting time must not delay escalation for ongoing bleeding.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Packing is an alternative when a tourniquet is unavailable.\"\r\n    ],\r\n    [\r\n      true,\r\n      false,\r\n      \"A soaked first dressing presupposes packing and dressing application.\"\r\n    ],\r\n    [\r\n      true,\r\n      false,\r\n      \"Bleeding control must be established before securing the packing.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Successful packing and failed packing lead to alternate branches.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Heat-loss protection can start alongside hemorrhage care.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Warming and reassessment are concurrent priorities.\"\r\n    ]\r\n  ],\r\n  [\r\n    [\r\n      [\r\n        \"Q1\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The time is a possibility, not a universal threshold.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q2\",\r\n        \"Q3\"\r\n      ],\r\n      [\r\n        \"Q2: For contemplated tourniquet use, the transfer destination is a unit capable of surgery.\"\r\n      ],\r\n      [],\r\n      \"Immediate help is supported; the transfer endpoint is less specific.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q4\"\r\n      ],\r\n      [\r\n        \"Q4,Q11,Q12: Whole-wound exposure is described for tactical field care, not the active-threat hasty branch.\"\r\n      ],\r\n      [],\r\n      \"The assessment phase is omitted.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q5\",\r\n        \"Q6\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Temporary firm pressure at the bleeding source is supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q9\",\r\n        \"Q31\"\r\n      ],\r\n      [\r\n        \"Q9,Q31: Amputation is supported as an example of massive bleeding, but the pulsing, pooling, saturation and specific shock-sign checklist is not established by the attached quotes.\"\r\n      ],\r\n      [],\r\n      \"Examples and possible shock complications do not establish the complete test.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q8\",\r\n        \"Q9\",\r\n        \"Q10\",\r\n        \"Q11\"\r\n      ],\r\n      [\r\n        \"Q10,Q11: The exact skin placement is for a deliberate application in tactical field care.\"\r\n      ],\r\n      [],\r\n      \"The deliberate technique is supported in its stated phase.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q11\",\r\n        \"Q12\",\r\n        \"Q13\",\r\n        \"Q15\"\r\n      ],\r\n      [\r\n        \"Q11,Q12: The ambiguous-source hasty indication is tied to active threat, and the safer-phase transition to deliberate placement is omitted.\"\r\n      ],\r\n      [\r\n        \"Q15: The move-to-cover instruction follows securing the device and is conditional on no other major bleeding.\"\r\n      ],\r\n      \"The line broadens the trigger and omits transition and movement conditions.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q2\",\r\n        \"Q9\",\r\n        \"Q10\",\r\n        \"Q14\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The distinct indications are attributed to their sources.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q15\",\r\n        \"Q16\",\r\n        \"Q17\",\r\n        \"Q35\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Bleeding cessation, absent distal pulse, locking and anticipated pain have support.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q18\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Failure of the first device and the relative position are stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q19\"\r\n      ],\r\n      [\r\n        \"Q19: The WHO documentation requirement includes the notes as well as the skin or device.\"\r\n      ],\r\n      [],\r\n      \"The exact time and physical marking are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q20\",\r\n        \"Q21\",\r\n        \"Q22\",\r\n        \"Q23\"\r\n      ],\r\n      [\r\n        \"Q21,Q22,Q23: Gauze or cloth is a fallback for unavailable hemostatic dressing, the whole cavity is packed, and pressure continues until control as well as for the minimum.\"\r\n      ],\r\n      [],\r\n      \"The line gives the minimum but leaves material priority, extent and endpoint incomplete.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q24\",\r\n        \"Q25\"\r\n      ],\r\n      [\r\n        \"Q25: For a previously packed wound the extra pressure period is another three minutes and continues until bleeding stops.\"\r\n      ],\r\n      [],\r\n      \"The WHO dressing advice is represented; Army packed-wound timing is omitted.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q26\",\r\n        \"Q27\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Both the success condition and the fallback are preserved.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q20\",\r\n        \"Q28\",\r\n        \"Q29\",\r\n        \"Q30\"\r\n      ],\r\n      [\r\n        \"Q3: No explicit bleeding-cessation endpoint is given for improvised tightening.\"\r\n      ],\r\n      [\r\n        \"Q29,Q41: The fallback applies only to life-threatening bleeding and can worsen or incompletely control bleeding.\"\r\n      ],\r\n      \"The construction and loosening risk are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q31\",\r\n        \"Q32\"\r\n      ],\r\n      [\r\n        \"Q32: The source qualifies getting off the ground with feasibility and includes replacing extremely wet clothing if possible.\"\r\n      ],\r\n      [],\r\n      \"Keeping warm, dry and insulated is supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q33\",\r\n        \"Q35\"\r\n      ],\r\n      [\r\n        \"Q35: Ongoing tourniquet checks include bleeding cessation and absent distal pulse.\"\r\n      ],\r\n      [],\r\n      \"Reassessment is supported but its clinical endpoints are implicit.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q34\",\r\n        \"Q35\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The indication and blood-supply consequence are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q35\",\r\n        \"Q36\",\r\n        \"Q37\"\r\n      ],\r\n      [\r\n        \"Q35,Q37: The Army removal restriction specifies medical personnel at a higher role of care; the competing WHO technique lacks an explicit provider-context boundary.\"\r\n      ],\r\n      [\r\n        \"Q35,Q36,Q37: Presenting the WHO release schedule to general first-aiders leaves a direct conflict with the Army and shipboard restrictions.\"\r\n      ],\r\n      \"The attributions are accurate but leave an actionable conflict unresolved.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q35\"\r\n      ],\r\n      [],\r\n      [\r\n        \"Q35: The duration figures are risks and do not create permission for lay removal at the threshold.\"\r\n      ],\r\n      \"The numerical bounds and possibility qualifiers match.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q38\",\r\n        \"Q39\",\r\n        \"Q40\"\r\n      ],\r\n      [],\r\n      [\r\n        \"Q38,Q39: Holsters and pockets containing bulky items are omitted placement exclusions.\"\r\n      ],\r\n      \"Joints, wounds and fractures are covered.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q41\",\r\n        \"Q42\"\r\n      ],\r\n      [\r\n        \"Q42: The WHO fallback specifies padded skin.\"\r\n      ],\r\n      [\r\n        \"Q41: The line omits worsened or incompletely controlled bleeding with an improvised device.\"\r\n      ],\r\n      \"Width and skin injury are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q43\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Both parts of the lodged-object precaution are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q44\"\r\n      ],\r\n      [],\r\n      [\r\n        \"Q44: Loss of a distal pulse is omitted as another sign of an over-tight pressure bandage.\"\r\n      ],\r\n      \"The remaining signs and response are supported.\"\r\n    ]\r\n  ],\r\n  [\r\n    \"Q38,Q39: Missing placement exclusions for holsters and pockets with bulky items, particularly relevant to over-clothing use.\",\r\n    \"Q44: Missing absent distal pulse as a pressure-bandage warning sign.\",\r\n    \"Q41: Missing risk that an improvised tourniquet worsens bleeding or fails to control it.\",\r\n    \"Q36: Missing shipboard warning that the tourniquet area remains uncovered.\"\r\n  ]\r\n]\r\n"
+}

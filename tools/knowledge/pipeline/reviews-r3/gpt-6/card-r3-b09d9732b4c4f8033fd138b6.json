@@ -1,0 +1,187 @@
+{
+  "settings": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "family": "gpt",
+    "session": "Lane B sub-agent b02",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "cc93b9a113dd2cf9154dc373a1f9701e8b190bdb27d8f46bbd829e2b19797c2b",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "General signs and bedside findings are parallel recognition clues."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The thirst caveat applies independently of checking skin and refill."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Thirst and urine changes can be considered together."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Urine changes and other adult severity signs have no fixed order."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Pediatric and adult observations apply to different populations."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The water-availability condition does not require the pediatric signs checklist."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q2",
+          "Q5",
+          "Q6"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The combined sign list is supported across the supplied passages."
+      },
+      "A2": {
+        "quotes": [
+          "Q1",
+          "Q5",
+          "Q6",
+          "Q13"
+        ],
+        "missing_conditions": [
+          "Q13 provides the less-than-3-second value in its child-assessment passage; no attached adult passage specifies a numeric threshold."
+        ],
+        "missing_warnings": [],
+        "reason": "Slow skin return and delayed refill are supported."
+      },
+      "A3": {
+        "quotes": [
+          "Q1",
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Thirst's limits and timing are stated in both Army passages."
+      },
+      "A4": {
+        "quotes": [
+          "Q4",
+          "Q7"
+        ],
+        "missing_conditions": [
+          "Q4's dark yellow or brown cue is for urine spots in snow in a cold-weather manual. Q7 says low-volume darker urine may indicate dehydration, rather than color alone establishing it."
+        ],
+        "missing_warnings": [],
+        "reason": "The first sentence preserves Q7's qualification."
+      },
+      "A5": {
+        "quotes": [
+          "Q8"
+        ],
+        "missing_conditions": [
+          "Q8 is expressly for adults and also lists reduced skin turgor."
+        ],
+        "missing_warnings": [],
+        "reason": "Increased heart and respiratory rates and the other impairments match."
+      },
+      "A6": {
+        "quotes": [
+          "Q13"
+        ],
+        "missing_conditions": [
+          "Q13 includes asking about diaper count in infants."
+        ],
+        "missing_warnings": [
+          "Q13 lists delayed capillary refill as a pediatric sign; the pediatric list omits it."
+        ],
+        "reason": "The specified under-one-year fontanelle qualifier and remaining signs match."
+      },
+      "A7": {
+        "quotes": [
+          "Q15"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The water-availability condition and output goal match."
+      },
+      "W1": {
+        "quotes": [
+          "Q2"
+        ],
+        "missing_conditions": [
+          "Q2 is a cold-weather operations passage; the card gives red skin as a categorical condition without that context."
+        ],
+        "missing_warnings": [],
+        "reason": "The evacuation warning is present in the supplied cold-weather context."
+      },
+      "W2": {
+        "quotes": [
+          "Q2",
+          "Q8"
+        ],
+        "missing_conditions": [
+          "Q2 and Q8 support headache, weakness, cramps and reduced mental status as findings. No supplied quote substantiates the full untreated progression to fainting, convulsions, shock, coma and death; Q15's death warning concerns overhydration."
+        ],
+        "missing_warnings": [],
+        "reason": "The full progression is not grounded by the attached excerpts."
+      },
+      "W3": {
+        "quotes": [
+          "Q10",
+          "Q11",
+          "Q12"
+        ],
+        "missing_conditions": [
+          "Q12 also gives lack of response to therapy as a reason to seek advice. Q10â€“Q11 are shipboard medical guidance and do not establish IV replacement as a lay action."
+        ],
+        "missing_warnings": [],
+        "reason": "Medical advice and both clinical replacement routes are supported."
+      },
+      "W4": {
+        "quotes": [
+          "Q14"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Higher risk and both infant/young-child limitations match."
+      },
+      "W5": {
+        "quotes": [
+          "Q15"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Fatal low sodium is the stated possible consequence of overhydration."
+      }
+    },
+    "unmapped_warnings": [
+      "Q12: Missing lack of response to therapy as a trigger for medical consultation."
+    ]
+  },
+  "findings": [
+    "A2: Q13 provides the less-than-3-second value in its child-assessment passage; no attached adult passage specifies a numeric threshold.",
+    "A4: Q4's dark yellow or brown cue is for urine spots in snow in a cold-weather manual. Q7 says low-volume darker urine may indicate dehydration, rather than color alone establishing it.",
+    "A5: Q8 is expressly for adults and also lists reduced skin turgor.",
+    "A6: Q13 includes asking about diaper count in infants.",
+    "A6: Q13 lists delayed capillary refill as a pediatric sign; the pediatric list omits it.",
+    "W1: Q2 is a cold-weather operations passage; the card gives red skin as a categorical condition without that context.",
+    "W2: Q2 and Q8 support headache, weakness, cramps and reduced mental status as findings. No supplied quote substantiates the full untreated progression to fainting, convulsions, shock, coma and death; Q15's death warning concerns overhydration.",
+    "W3: Q12 also gives lack of response to therapy as a reason to seek advice. Q10â€“Q11 are shipboard medical guidance and do not establish IV replacement as a lay action.",
+    "Q12: Missing lack of response to therapy as a trigger for medical consultation."
+  ],
+  "error": null,
+  "raw_response": "[[[false,false,\"General signs and bedside findings are parallel recognition clues.\"],[false,false,\"The thirst caveat applies independently of checking skin and refill.\"],[false,false,\"Thirst and urine changes can be considered together.\"],[false,false,\"Urine changes and other adult severity signs have no fixed order.\"],[false,false,\"Pediatric and adult observations apply to different populations.\"],[false,false,\"The water-availability condition does not require the pediatric signs checklist.\"]],[[[\"Q1\",\"Q2\",\"Q5\",\"Q6\"],[],[],\"The combined sign list is supported across the supplied passages.\"],[[\"Q1\",\"Q5\",\"Q6\",\"Q13\"],[\"Q13 provides the less-than-3-second value in its child-assessment passage; no attached adult passage specifies a numeric threshold.\"],[],\"Slow skin return and delayed refill are supported.\"],[[\"Q1\",\"Q3\"],[],[],\"Thirst's limits and timing are stated in both Army passages.\"],[[\"Q4\",\"Q7\"],[\"Q4's dark yellow or brown cue is for urine spots in snow in a cold-weather manual. Q7 says low-volume darker urine may indicate dehydration, rather than color alone establishing it.\"],[],\"The first sentence preserves Q7's qualification.\"],[[\"Q8\"],[\"Q8 is expressly for adults and also lists reduced skin turgor.\"],[],\"Increased heart and respiratory rates and the other impairments match.\"],[[\"Q13\"],[\"Q13 includes asking about diaper count in infants.\"],[\"Q13 lists delayed capillary refill as a pediatric sign; the pediatric list omits it.\"],\"The specified under-one-year fontanelle qualifier and remaining signs match.\"],[[\"Q15\"],[],[],\"The water-availability condition and output goal match.\"],[[\"Q2\"],[\"Q2 is a cold-weather operations passage; the card gives red skin as a categorical condition without that context.\"],[],\"The evacuation warning is present in the supplied cold-weather context.\"],[[\"Q2\",\"Q8\"],[\"Q2 and Q8 support headache, weakness, cramps and reduced mental status as findings. No supplied quote substantiates the full untreated progression to fainting, convulsions, shock, coma and death; Q15's death warning concerns overhydration.\"],[],\"The full progression is not grounded by the attached excerpts.\"],[[\"Q10\",\"Q11\",\"Q12\"],[\"Q12 also gives lack of response to therapy as a reason to seek advice. Q10â€“Q11 are shipboard medical guidance and do not establish IV replacement as a lay action.\"],[],\"Medical advice and both clinical replacement routes are supported.\"],[[\"Q14\"],[],[],\"Higher risk and both infant/young-child limitations match.\"],[[\"Q15\"],[],[],\"Fatal low sodium is the stated possible consequence of overhydration.\"]],[\"Q12: Missing lack of response to therapy as a trigger for medical consultation.\"]]"
+}

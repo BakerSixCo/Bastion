@@ -1,0 +1,223 @@
+{
+  "settings": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "family": "gpt",
+    "session": "Lane B sub-agent b01",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "61022a64914e266be5084b3355446689fbdbccf1530db3990a0a244f2642425f",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "General prognosis is background for immediate recognition."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Recognizing allergy establishes the emergency response branch."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Emergency response must not be postponed for routine wound care."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Observation can run concurrently with routine care."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Scorpion observation and widow findings apply to separate injuries."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Spider-specific descriptions are independent."
+      },
+      "A7>A8": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Brown recluse and scorpion descriptions are independent."
+      },
+      "A8>A9": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Scorpion findings and funnel-web response are distinct branches."
+      },
+      "A9>A10": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Urgent evacuation applies immediately regardless of species-specific measures."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A2": {
+        "quotes": [
+          "Q2",
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A3": {
+        "quotes": [
+          "Q4",
+          "Q5"
+        ],
+        "missing_conditions": [
+          "Q4 specifies immediate help and the casualty’s auto-injector."
+        ],
+        "missing_warnings": [],
+        "reason": "The line could imply that calling for help depends on device availability."
+      },
+      "A4": {
+        "quotes": [
+          "Q10",
+          "Q15",
+          "Q21"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A5": {
+        "quotes": [
+          "Q21"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A6": {
+        "quotes": [
+          "Q8",
+          "Q9",
+          "Q11"
+        ],
+        "missing_conditions": [
+          "Q9 applies the 15–60-minute onset to patients who develop systemic toxicity."
+        ],
+        "missing_warnings": [],
+        "reason": "The timing lacks the source population qualifier."
+      },
+      "A7": {
+        "quotes": [
+          "Q12",
+          "Q14",
+          "Q15"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A8": {
+        "quotes": [
+          "Q18",
+          "Q19",
+          "Q20"
+        ],
+        "missing_conditions": [
+          "Q19 also lists high blood pressure and fast heart rate."
+        ],
+        "missing_warnings": [],
+        "reason": "Two manifestations are omitted."
+      },
+      "A9": {
+        "quotes": [
+          "Q23",
+          "Q24"
+        ],
+        "missing_conditions": [
+          "Q24 describes pressure immobilization, while the draft only describes wrapping."
+        ],
+        "missing_warnings": [],
+        "reason": "The immobilization component is absent."
+      },
+      "A10": {
+        "quotes": [
+          "Q25",
+          "Q26"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "W1": {
+        "quotes": [
+          "Q21"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "W2": {
+        "quotes": [
+          "Q15",
+          "Q16",
+          "Q17"
+        ],
+        "missing_conditions": [
+          "Q16 also lists petechiae among outward systemic findings."
+        ],
+        "missing_warnings": [
+          "Q15 also says intralesional corticosteroids and dapsone are not indicated."
+        ],
+        "reason": "The systemic signs and treatment exclusions are incomplete."
+      },
+      "W3": {
+        "quotes": [
+          "Q22"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "W4": {
+        "quotes": [
+          "Q6",
+          "Q10",
+          "Q15",
+          "Q21"
+        ],
+        "missing_conditions": [
+          "Q6 includes professional assessment for vaccine or immunoglobulin when indicated."
+        ],
+        "missing_warnings": [],
+        "reason": "Status assessment omits its clinical follow-through."
+      }
+    },
+    "unmapped_warnings": [
+      "Q21 tourniquet application is contraindicated for scorpion stings.",
+      "Q21 prophylactic antibiotics for scorpion stings are not indicated."
+    ]
+  },
+  "findings": [
+    "A3: Q4 specifies immediate help and the casualty’s auto-injector.",
+    "A6: Q9 applies the 15–60-minute onset to patients who develop systemic toxicity.",
+    "A8: Q19 also lists high blood pressure and fast heart rate.",
+    "A9: Q24 describes pressure immobilization, while the draft only describes wrapping.",
+    "W2: Q16 also lists petechiae among outward systemic findings.",
+    "W2: Q15 also says intralesional corticosteroids and dapsone are not indicated.",
+    "W4: Q6 includes professional assessment for vaccine or immunoglobulin when indicated.",
+    "Q21 tourniquet application is contraindicated for scorpion stings.",
+    "Q21 prophylactic antibiotics for scorpion stings are not indicated."
+  ],
+  "error": null,
+  "raw_response": "[\r\n  [\r\n    [\r\n      false,\r\n      false,\r\n      \"General prognosis is background for immediate recognition.\"\r\n    ],\r\n    [\r\n      true,\r\n      false,\r\n      \"Recognizing allergy establishes the emergency response branch.\"\r\n    ],\r\n    [\r\n      true,\r\n      false,\r\n      \"Emergency response must not be postponed for routine wound care.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Observation can run concurrently with routine care.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Scorpion observation and widow findings apply to separate injuries.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Spider-specific descriptions are independent.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Brown recluse and scorpion descriptions are independent.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Scorpion findings and funnel-web response are distinct branches.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Urgent evacuation applies immediately regardless of species-specific measures.\"\r\n    ]\r\n  ],\r\n  [\r\n    [\r\n      [\r\n        \"Q1\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q2\",\r\n        \"Q3\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q4\",\r\n        \"Q5\"\r\n      ],\r\n      [\r\n        \"Q4 specifies immediate help and the casualty’s auto-injector.\"\r\n      ],\r\n      [],\r\n      \"The line could imply that calling for help depends on device availability.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q10\",\r\n        \"Q15\",\r\n        \"Q21\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q21\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q8\",\r\n        \"Q9\",\r\n        \"Q11\"\r\n      ],\r\n      [\r\n        \"Q9 applies the 15–60-minute onset to patients who develop systemic toxicity.\"\r\n      ],\r\n      [],\r\n      \"The timing lacks the source population qualifier.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q12\",\r\n        \"Q14\",\r\n        \"Q15\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q18\",\r\n        \"Q19\",\r\n        \"Q20\"\r\n      ],\r\n      [\r\n        \"Q19 also lists high blood pressure and fast heart rate.\"\r\n      ],\r\n      [],\r\n      \"Two manifestations are omitted.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q23\",\r\n        \"Q24\"\r\n      ],\r\n      [\r\n        \"Q24 describes pressure immobilization, while the draft only describes wrapping.\"\r\n      ],\r\n      [],\r\n      \"The immobilization component is absent.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q25\",\r\n        \"Q26\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q21\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q15\",\r\n        \"Q16\",\r\n        \"Q17\"\r\n      ],\r\n      [\r\n        \"Q16 also lists petechiae among outward systemic findings.\"\r\n      ],\r\n      [\r\n        \"Q15 also says intralesional corticosteroids and dapsone are not indicated.\"\r\n      ],\r\n      \"The systemic signs and treatment exclusions are incomplete.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q22\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q6\",\r\n        \"Q10\",\r\n        \"Q15\",\r\n        \"Q21\"\r\n      ],\r\n      [\r\n        \"Q6 includes professional assessment for vaccine or immunoglobulin when indicated.\"\r\n      ],\r\n      [],\r\n      \"Status assessment omits its clinical follow-through.\"\r\n    ]\r\n  ],\r\n  [\r\n    \"Q21 tourniquet application is contraindicated for scorpion stings.\",\r\n    \"Q21 prophylactic antibiotics for scorpion stings are not indicated.\"\r\n  ]\r\n]\r\n"
+}

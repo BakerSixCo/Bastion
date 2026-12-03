@@ -1,0 +1,149 @@
+{
+  "settings": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "family": "gpt",
+    "session": "Lane B sub-agent b01",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "1e0ae602341443846fb5db1c75fc15dd0f1ba13f9394c68d35da72ec54826457",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Recognition and onset are reference facts."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Onset and HACE features are independent facts."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Distinct syndromes need no fixed order."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "HAPE features and timing are reference facts."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Timing and differential clues are independent."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q2",
+          "Q3",
+          "Q9"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A2": {
+        "quotes": [
+          "Q2"
+        ],
+        "missing_conditions": [
+          "Q2 gives a 1–6-hour typical onset, not days."
+        ],
+        "missing_warnings": [],
+        "reason": "The substituted unit materially delays recognition."
+      },
+      "A3": {
+        "quotes": [
+          "Q5",
+          "Q6",
+          "Q7"
+        ],
+        "missing_conditions": [
+          "Q5 also reports isolated HACE."
+        ],
+        "missing_warnings": [],
+        "reason": "The usual progression is supported; isolated presentation is omitted."
+      },
+      "A4": {
+        "quotes": [
+          "Q8",
+          "Q9",
+          "Q10"
+        ],
+        "missing_conditions": [
+          "Q8 specifies two signs and two symptoms for the cited diagnostic criteria",
+          "Q10 supports blue fingertips as distress, while Q8 specifies central cyanosis as a criterion."
+        ],
+        "missing_warnings": [],
+        "reason": "Recognition and formal criteria are conflated."
+      },
+      "A5": {
+        "quotes": [
+          "Q11"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A6": {
+        "quotes": [
+          "Q3",
+          "Q4"
+        ],
+        "missing_conditions": [
+          "Q3 also lists caffeine withdrawal and emotional stress."
+        ],
+        "missing_warnings": [],
+        "reason": "The examples are supported but omit two cited mimics."
+      },
+      "W1": {
+        "quotes": [
+          "Q12",
+          "Q13",
+          "Q14",
+          "Q15"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "W2": {
+        "quotes": [
+          "Q14",
+          "Q16"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "W3": {
+        "quotes": [
+          "Q17"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      }
+    },
+    "unmapped_warnings": [
+      "Q16 ongoing reassessment at altitude is absent."
+    ]
+  },
+  "findings": [
+    "A2: Q2 gives a 1–6-hour typical onset, not days.",
+    "A3: Q5 also reports isolated HACE.",
+    "A4: Q8 specifies two signs and two symptoms for the cited diagnostic criteria",
+    "A4: Q10 supports blue fingertips as distress, while Q8 specifies central cyanosis as a criterion.",
+    "A6: Q3 also lists caffeine withdrawal and emotional stress.",
+    "Q16 ongoing reassessment at altitude is absent."
+  ],
+  "error": null,
+  "raw_response": "[\r\n  [\r\n    [\r\n      false,\r\n      false,\r\n      \"Recognition and onset are reference facts.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Onset and HACE features are independent facts.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Distinct syndromes need no fixed order.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"HAPE features and timing are reference facts.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Timing and differential clues are independent.\"\r\n    ]\r\n  ],\r\n  [\r\n    [\r\n      [\r\n        \"Q1\",\r\n        \"Q2\",\r\n        \"Q3\",\r\n        \"Q9\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q2\"\r\n      ],\r\n      [\r\n        \"Q2 gives a 1–6-hour typical onset, not days.\"\r\n      ],\r\n      [],\r\n      \"The substituted unit materially delays recognition.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q5\",\r\n        \"Q6\",\r\n        \"Q7\"\r\n      ],\r\n      [\r\n        \"Q5 also reports isolated HACE.\"\r\n      ],\r\n      [],\r\n      \"The usual progression is supported; isolated presentation is omitted.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q8\",\r\n        \"Q9\",\r\n        \"Q10\"\r\n      ],\r\n      [\r\n        \"Q8 specifies two signs and two symptoms for the cited diagnostic criteria\",\r\n        \"Q10 supports blue fingertips as distress, while Q8 specifies central cyanosis as a criterion.\"\r\n      ],\r\n      [],\r\n      \"Recognition and formal criteria are conflated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q11\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q3\",\r\n        \"Q4\"\r\n      ],\r\n      [\r\n        \"Q3 also lists caffeine withdrawal and emotional stress.\"\r\n      ],\r\n      [],\r\n      \"The examples are supported but omit two cited mimics.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q12\",\r\n        \"Q13\",\r\n        \"Q14\",\r\n        \"Q15\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q14\",\r\n        \"Q16\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q17\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ]\r\n  ],\r\n  [\r\n    \"Q16 ongoing reassessment at altitude is absent.\"\r\n  ]\r\n]\r\n"
+}

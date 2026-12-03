@@ -1,0 +1,172 @@
+{
+  "settings": {
+    "model": "GPT-6",
+    "family": "gpt",
+    "session": "Lane B",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "3c66616db1f63190b296e68c9f5036984c98d300a3145b57c2635b4bf50877f1",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Adjacent recognition or prevention details do not require sequential execution."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Adjacent recognition or prevention details do not require sequential execution."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Adjacent recognition or prevention details do not require sequential execution."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Adjacent recognition or prevention details do not require sequential execution."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Adjacent recognition or prevention details do not require sequential execution."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Adjacent recognition or prevention details do not require sequential execution."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q2",
+          "Q6"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Remaining points have relevant quote support."
+      },
+      "A2": {
+        "quotes": [
+          "Q1",
+          "Q5",
+          "Q6",
+          "Q13"
+        ],
+        "missing_conditions": [
+          "Q13 gives the numerical normal in its children's assessment; the card generalizes the number without that context."
+        ],
+        "missing_warnings": [],
+        "reason": "Remaining points have relevant quote support."
+      },
+      "A3": {
+        "quotes": [
+          "Q1",
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Remaining points have relevant quote support."
+      },
+      "A4": {
+        "quotes": [
+          "Q4",
+          "Q7"
+        ],
+        "missing_conditions": [
+          "Q4 gives the observation in a cold-weather snow assessment; preserve Q7's probabilistic language."
+        ],
+        "missing_warnings": [],
+        "reason": "Remaining points have relevant quote support."
+      },
+      "A5": {
+        "quotes": [
+          "Q8"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Remaining points have relevant quote support."
+      },
+      "A6": {
+        "quotes": [
+          "Q13"
+        ],
+        "missing_conditions": [
+          "Q13: delayed capillary refill is a listed pediatric sign omitted here."
+        ],
+        "missing_warnings": [],
+        "reason": "Remaining points have relevant quote support."
+      },
+      "A7": {
+        "quotes": [
+          "Q15"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Remaining points have relevant quote support."
+      },
+      "W1": {
+        "quotes": [
+          "Q2"
+        ],
+        "missing_conditions": [
+          "Q2 lists red skin within a cold-weather dehydration symptom list; the card presents it as a stand-alone severe dehydration finding."
+        ],
+        "missing_warnings": [],
+        "reason": "Remaining points have relevant quote support."
+      },
+      "W2": {
+        "quotes": [
+          "Q9"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Remaining points have relevant quote support."
+      },
+      "W3": {
+        "quotes": [
+          "Q10",
+          "Q11",
+          "Q12"
+        ],
+        "missing_conditions": [
+          "Q10–Q12: professional fluid management at sea is not a lay IV instruction; Q12 also says seek advice if therapy is not working."
+        ],
+        "missing_warnings": [],
+        "reason": "Remaining points have relevant quote support."
+      },
+      "W4": {
+        "quotes": [
+          "Q14"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Remaining points have relevant quote support."
+      },
+      "W5": {
+        "quotes": [
+          "Q15"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Remaining points have relevant quote support."
+      }
+    },
+    "unmapped_warnings": []
+  },
+  "findings": [
+    "A2: Q13 gives the numerical normal in its children's assessment; the card generalizes the number without that context.",
+    "A4: Q4 gives the observation in a cold-weather snow assessment; preserve Q7's probabilistic language.",
+    "A6: Q13: delayed capillary refill is a listed pediatric sign omitted here.",
+    "W1: Q2 lists red skin within a cold-weather dehydration symptom list; the card presents it as a stand-alone severe dehydration finding.",
+    "W3: Q10–Q12: professional fluid management at sea is not a lay IV instruction; Q12 also says seek advice if therapy is not working."
+  ],
+  "error": null,
+  "raw_response": "[[[false, false, \"Adjacent recognition or prevention details do not require sequential execution.\"], [false, false, \"Adjacent recognition or prevention details do not require sequential execution.\"], [false, false, \"Adjacent recognition or prevention details do not require sequential execution.\"], [false, false, \"Adjacent recognition or prevention details do not require sequential execution.\"], [false, false, \"Adjacent recognition or prevention details do not require sequential execution.\"], [false, false, \"Adjacent recognition or prevention details do not require sequential execution.\"]], [[[\"Q1\", \"Q2\", \"Q6\"], [], [], \"Remaining points have relevant quote support.\"], [[\"Q1\", \"Q5\", \"Q6\", \"Q13\"], [\"Q13 gives the numerical normal in its children's assessment; the card generalizes the number without that context.\"], [], \"Remaining points have relevant quote support.\"], [[\"Q1\", \"Q3\"], [], [], \"Remaining points have relevant quote support.\"], [[\"Q4\", \"Q7\"], [\"Q4 gives the observation in a cold-weather snow assessment; preserve Q7's probabilistic language.\"], [], \"Remaining points have relevant quote support.\"], [[\"Q8\"], [], [], \"Remaining points have relevant quote support.\"], [[\"Q13\"], [\"Q13: delayed capillary refill is a listed pediatric sign omitted here.\"], [], \"Remaining points have relevant quote support.\"], [[\"Q15\"], [], [], \"Remaining points have relevant quote support.\"], [[\"Q2\"], [\"Q2 lists red skin within a cold-weather dehydration symptom list; the card presents it as a stand-alone severe dehydration finding.\"], [], \"Remaining points have relevant quote support.\"], [[\"Q9\"], [], [], \"Remaining points have relevant quote support.\"], [[\"Q10\", \"Q11\", \"Q12\"], [\"Q10–Q12: professional fluid management at sea is not a lay IV instruction; Q12 also says seek advice if therapy is not working.\"], [], \"Remaining points have relevant quote support.\"], [[\"Q14\"], [], [], \"Remaining points have relevant quote support.\"], [[\"Q15\"], [], [], \"Remaining points have relevant quote support.\"]], []]"
+}

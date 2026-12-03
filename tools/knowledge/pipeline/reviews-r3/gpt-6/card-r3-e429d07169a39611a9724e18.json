@@ -1,0 +1,298 @@
+{
+  "settings": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "family": "gpt",
+    "session": "Lane B sub-agent b13",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "90a4c8874a1bc43b6fc00ec0e32ff5df42425ceaebac2b7d3b3e5c468cf3f8f9",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Seeking help can begin before the fracture signs are reviewed."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "General help and a surgical-capable destination can be arranged together."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Destination planning does not require moving a patient with suspected spinal injury."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Spinal precautions and immediate lifesaving measures can both apply."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Life threats, bleeding, and open wounds must be addressed before splint application."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The pre-movement rule does not set the order of clothing preparation."
+      },
+      "A7>A8": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "A circulation check can occur during preparation, provided it precedes splinting."
+      },
+      "A8>A9": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Gathering materials and a pre-application circulation check can overlap."
+      },
+      "A9>A10": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Selection and padding are preparation details, both prior to application."
+      },
+      "A10>A11": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Padding belongs in place before a splint contacts the injury."
+      },
+      "A11>A12": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "The position restriction must apply before fixation."
+      },
+      "A12>A13": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "The post-application circulation check follows fixation."
+      },
+      "A13>A14": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Circulation can be checked during sling placement and afterward."
+      },
+      "A14>A15": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Ongoing checks can start before sling placement and continue afterward."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "All listed signs are supported."
+      },
+      "A2": {
+        "quotes": [
+          "Q16",
+          "Q19"
+        ],
+        "missing_conditions": [
+          "Q1/Q5/Q19: The expedited-care branch omits an absent distal pulse, which is identified elsewhere as a concerning perfusion finding."
+        ],
+        "missing_warnings": [],
+        "reason": "Medical treatment and urgency for the listed symptoms are supported."
+      },
+      "A3": {
+        "quotes": [
+          "Q10",
+          "Q18",
+          "Q20"
+        ],
+        "missing_conditions": [
+          "Q10: An orthopaedic unit is also an acceptable transfer destination in the excerpt."
+        ],
+        "missing_warnings": [],
+        "reason": "Open-fracture recognition and the treatment context are supported."
+      },
+      "A4": {
+        "quotes": [
+          "Q21"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The immediate-danger exception is explicit."
+      },
+      "A5": {
+        "quotes": [
+          "Q2",
+          "Q8"
+        ],
+        "missing_conditions": [
+          "Q2: The initial lifesaving assessment omits monitoring for newly developing life threats."
+        ],
+        "missing_warnings": [],
+        "reason": "Bleeding control and wound coverage before splinting are supported."
+      },
+      "A6": {
+        "quotes": [
+          "Q16",
+          "Q17"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Immobilization before movement when safe and feasible is supported."
+      },
+      "A7": {
+        "quotes": [
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [
+          "Q3: The card omits the warning that subsequent swelling can trap jewelry and cause further injury."
+        ],
+        "reason": "The clothing, jewelry, and boot exceptions are supported."
+      },
+      "A8": {
+        "quotes": [
+          "Q4",
+          "Q5"
+        ],
+        "missing_conditions": [
+          "Q5: The pre-splint distal pulse check is omitted."
+        ],
+        "missing_warnings": [],
+        "reason": "The checklist otherwise matches the circulation signs in Q4."
+      },
+      "A9": {
+        "quotes": [
+          "Q5",
+          "Q6"
+        ],
+        "missing_conditions": [
+          "Q6: The uninjured-leg fallback provides only partial immobilization."
+        ],
+        "missing_warnings": [],
+        "reason": "Splint length and improvised materials are supported."
+      },
+      "A10": {
+        "quotes": [
+          "Q7"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Padding sites and purpose are supported."
+      },
+      "A11": {
+        "quotes": [
+          "Q8",
+          "Q9"
+        ],
+        "missing_conditions": [
+          "Q8: The good-pulse qualification narrows the Army's general no-repositioning precaution."
+        ],
+        "missing_warnings": [
+          "Q8/Q19: The wording can imply that poor circulation licenses lay realignment."
+        ],
+        "reason": "The limited WHO caution and the broader Army instruction differ in scope."
+      },
+      "A12": {
+        "quotes": [
+          "Q5",
+          "Q11",
+          "Q12"
+        ],
+        "missing_conditions": [
+          "Q5: The specified square knots are omitted."
+        ],
+        "missing_warnings": [],
+        "reason": "Splint placement, ties, and knot locations are supported."
+      },
+      "A13": {
+        "quotes": [
+          "Q5",
+          "Q13",
+          "Q14"
+        ],
+        "missing_conditions": [
+          "Q5: The post-splint distal pulse check is omitted. Q14: The explicit skin temperature recheck is missing."
+        ],
+        "missing_warnings": [
+          "Q13: The response to symptoms is present but the risk of cutting off circulation by overtightening is unstated."
+        ],
+        "reason": "The loosening triggers and repeat check are supported."
+      },
+      "A14": {
+        "quotes": [
+          "Q15"
+        ],
+        "missing_conditions": [
+          "Q15: The sling's pressure on the uninjured side is omitted."
+        ],
+        "missing_warnings": [],
+        "reason": "Hand elevation and visible fingers are supported."
+      },
+      "A15": {
+        "quotes": [
+          "Q13"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Continued checks for increasing swelling are supported."
+      },
+      "W1": {
+        "quotes": [
+          "Q20"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The bone and dressing precautions are explicit."
+      },
+      "W2": {
+        "quotes": [
+          "Q21"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Both possible consequences are explicit."
+      },
+      "W3": {
+        "quotes": [
+          "Q18"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The obvious-deformity precaution matches."
+      },
+      "W4": {
+        "quotes": [
+          "Q22"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The narrow-tie restriction and injury mechanism are supported."
+      }
+    },
+    "unmapped_warnings": [
+      "Q5: Distal pulse checks are missing from both the pre-splint and post-splint assessments.",
+      "Q8/Q9: The general prohibition on repositioning is missing for injuries with a poor or absent pulse."
+    ]
+  },
+  "findings": [
+    "A2: Q1/Q5/Q19: The expedited-care branch omits an absent distal pulse, which is identified elsewhere as a concerning perfusion finding.",
+    "A3: Q10: An orthopaedic unit is also an acceptable transfer destination in the excerpt.",
+    "A5: Q2: The initial lifesaving assessment omits monitoring for newly developing life threats.",
+    "A7: Q3: The card omits the warning that subsequent swelling can trap jewelry and cause further injury.",
+    "A8: Q5: The pre-splint distal pulse check is omitted.",
+    "A9: Q6: The uninjured-leg fallback provides only partial immobilization.",
+    "A11: Q8: The good-pulse qualification narrows the Army's general no-repositioning precaution.",
+    "A11: Q8/Q19: The wording can imply that poor circulation licenses lay realignment.",
+    "A12: Q5: The specified square knots are omitted.",
+    "A13: Q5: The post-splint distal pulse check is omitted. Q14: The explicit skin temperature recheck is missing.",
+    "A13: Q13: The response to symptoms is present but the risk of cutting off circulation by overtightening is unstated.",
+    "A14: Q15: The sling's pressure on the uninjured side is omitted.",
+    "Q5: Distal pulse checks are missing from both the pre-splint and post-splint assessments.",
+    "Q8/Q9: The general prohibition on repositioning is missing for injuries with a poor or absent pulse."
+  ],
+  "error": null,
+  "raw_response": "[\r\n  [\r\n    [\r\n      false,\r\n      false,\r\n      \"Seeking help can begin before the fracture signs are reviewed.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"General help and a surgical-capable destination can be arranged together.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Destination planning does not require moving a patient with suspected spinal injury.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Spinal precautions and immediate lifesaving measures can both apply.\"\r\n    ],\r\n    [\r\n      true,\r\n      false,\r\n      \"Life threats, bleeding, and open wounds must be addressed before splint application.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"The pre-movement rule does not set the order of clothing preparation.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"A circulation check can occur during preparation, provided it precedes splinting.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Gathering materials and a pre-application circulation check can overlap.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Selection and padding are preparation details, both prior to application.\"\r\n    ],\r\n    [\r\n      true,\r\n      false,\r\n      \"Padding belongs in place before a splint contacts the injury.\"\r\n    ],\r\n    [\r\n      true,\r\n      false,\r\n      \"The position restriction must apply before fixation.\"\r\n    ],\r\n    [\r\n      true,\r\n      false,\r\n      \"The post-application circulation check follows fixation.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Circulation can be checked during sling placement and afterward.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Ongoing checks can start before sling placement and continue afterward.\"\r\n    ]\r\n  ],\r\n  [\r\n    [\r\n      [\r\n        \"Q1\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"All listed signs are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q16\",\r\n        \"Q19\"\r\n      ],\r\n      [\r\n        \"Q1/Q5/Q19: The expedited-care branch omits an absent distal pulse, which is identified elsewhere as a concerning perfusion finding.\"\r\n      ],\r\n      [],\r\n      \"Medical treatment and urgency for the listed symptoms are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q10\",\r\n        \"Q18\",\r\n        \"Q20\"\r\n      ],\r\n      [\r\n        \"Q10: An orthopaedic unit is also an acceptable transfer destination in the excerpt.\"\r\n      ],\r\n      [],\r\n      \"Open-fracture recognition and the treatment context are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q21\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The immediate-danger exception is explicit.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q2\",\r\n        \"Q8\"\r\n      ],\r\n      [\r\n        \"Q2: The initial lifesaving assessment omits monitoring for newly developing life threats.\"\r\n      ],\r\n      [],\r\n      \"Bleeding control and wound coverage before splinting are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q16\",\r\n        \"Q17\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Immobilization before movement when safe and feasible is supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q3\"\r\n      ],\r\n      [],\r\n      [\r\n        \"Q3: The card omits the warning that subsequent swelling can trap jewelry and cause further injury.\"\r\n      ],\r\n      \"The clothing, jewelry, and boot exceptions are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q4\",\r\n        \"Q5\"\r\n      ],\r\n      [\r\n        \"Q5: The pre-splint distal pulse check is omitted.\"\r\n      ],\r\n      [],\r\n      \"The checklist otherwise matches the circulation signs in Q4.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q5\",\r\n        \"Q6\"\r\n      ],\r\n      [\r\n        \"Q6: The uninjured-leg fallback provides only partial immobilization.\"\r\n      ],\r\n      [],\r\n      \"Splint length and improvised materials are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q7\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Padding sites and purpose are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q8\",\r\n        \"Q9\"\r\n      ],\r\n      [\r\n        \"Q8: The good-pulse qualification narrows the Army's general no-repositioning precaution.\"\r\n      ],\r\n      [\r\n        \"Q8/Q19: The wording can imply that poor circulation licenses lay realignment.\"\r\n      ],\r\n      \"The limited WHO caution and the broader Army instruction differ in scope.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q5\",\r\n        \"Q11\",\r\n        \"Q12\"\r\n      ],\r\n      [\r\n        \"Q5: The specified square knots are omitted.\"\r\n      ],\r\n      [],\r\n      \"Splint placement, ties, and knot locations are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q5\",\r\n        \"Q13\",\r\n        \"Q14\"\r\n      ],\r\n      [\r\n        \"Q5: The post-splint distal pulse check is omitted. Q14: The explicit skin temperature recheck is missing.\"\r\n      ],\r\n      [\r\n        \"Q13: The response to symptoms is present but the risk of cutting off circulation by overtightening is unstated.\"\r\n      ],\r\n      \"The loosening triggers and repeat check are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q15\"\r\n      ],\r\n      [\r\n        \"Q15: The sling's pressure on the uninjured side is omitted.\"\r\n      ],\r\n      [],\r\n      \"Hand elevation and visible fingers are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q13\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Continued checks for increasing swelling are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q20\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The bone and dressing precautions are explicit.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q21\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Both possible consequences are explicit.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q18\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The obvious-deformity precaution matches.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q22\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The narrow-tie restriction and injury mechanism are supported.\"\r\n    ]\r\n  ],\r\n  [\r\n    \"Q5: Distal pulse checks are missing from both the pre-splint and post-splint assessments.\",\r\n    \"Q8/Q9: The general prohibition on repositioning is missing for injuries with a poor or absent pulse.\"\r\n  ]\r\n]\r\n"
+}

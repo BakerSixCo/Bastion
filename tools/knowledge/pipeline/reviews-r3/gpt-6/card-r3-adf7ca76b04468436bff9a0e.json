@@ -1,0 +1,283 @@
+{
+  "settings": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "family": "gpt",
+    "session": "Lane B sub-agent b02",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "83e7908c825743140dabd2ae9652c13130dd0204f6e6b0a00f98bacbef71ff19",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Calling for help and limiting movement can proceed at the same time."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Avoiding the snake and keeping the patient still are concurrent precautions."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The distance-only photo is optional and independent of the prohibition on pursuit."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Removing constriction does not depend on observing or photographing the snake."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Positioning and removing constraints can occur together."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Keeping the limb low does not require prior cleansing."
+      },
+      "A7>A8": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "The wound must remain accessible to cleanse it before covering it (Q11â€“Q12)."
+      },
+      "A8>A9": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Loose immobilization and a nonconstricting dressing can be arranged without a fixed order if access is retained."
+      },
+      "A9>A10": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Marking and loose immobilization can proceed in either order with access."
+      },
+      "A10>A11": {
+        "harmful_if_reversed": false,
+        "reversed": true,
+        "reason": "Q13 and Q16 prioritize timely access to antivenom; marking appears before the transport branch without a no-delay caveat."
+      },
+      "A11>A12": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Airway and vital-sign monitoring continue while arranging and making transport."
+      },
+      "A12>A13": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The later line adds concurrent checks during transport."
+      },
+      "A13>A14": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "A toxicology consultation can be arranged in parallel with evacuation care."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q2"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The immediate-referral condition includes bites by all snakes."
+      },
+      "A2": {
+        "quotes": [
+          "Q2",
+          "Q3",
+          "Q17"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Calm, stillness and limiting exertion match."
+      },
+      "A3": {
+        "quotes": [
+          "Q2",
+          "Q4",
+          "Q5"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Pursuit and identification are unnecessary and can create delay or risk."
+      },
+      "A4": {
+        "quotes": [
+          "Q5",
+          "Q6",
+          "Q7"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The severed-head hazard and risk-free distant-photo qualification match."
+      },
+      "A5": {
+        "quotes": [
+          "Q8"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Removal of constrictions due to swelling matches."
+      },
+      "A6": {
+        "quotes": [
+          "Q9",
+          "Q10"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Q9 gives the position and feasibility caveat."
+      },
+      "A7": {
+        "quotes": [
+          "Q11"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [
+          "Q11's same first-aid passage also prohibits ice, absent elsewhere in the card."
+        ],
+        "reason": "Mild soap, water and gentle cleansing match."
+      },
+      "A8": {
+        "quotes": [
+          "Q12"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Sterility and avoidance of overtightening match."
+      },
+      "A9": {
+        "quotes": [
+          "Q7",
+          "Q13"
+        ],
+        "missing_conditions": [
+          "Q13 makes minimizing activity and loose immobilization conditional on circumstances allowing them."
+        ],
+        "missing_warnings": [],
+        "reason": "Nonconstricting immobilization is supported."
+      },
+      "A10": {
+        "quotes": [
+          "Q14",
+          "Q15"
+        ],
+        "missing_conditions": [
+          "Q15 distinguishes the pain boundary with a dashed line and swelling with a solid line."
+        ],
+        "missing_warnings": [],
+        "reason": "The two times and three markings otherwise match."
+      },
+      "A11": {
+        "quotes": [
+          "Q13",
+          "Q16"
+        ],
+        "missing_conditions": [
+          "Q16 describes antivenom as the gold standard for symptomatic envenomation, not all snakebites. It considers bringing antivenom to the patient as well as transport to it."
+        ],
+        "missing_warnings": [],
+        "reason": "Fast, safe transfer and the walking fallback are supported by Q13."
+      },
+      "A12": {
+        "quotes": [
+          "Q17",
+          "Q18",
+          "Q19"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The airway concern, monitoring and contingent CPR match."
+      },
+      "A13": {
+        "quotes": [
+          "Q19"
+        ],
+        "missing_conditions": [
+          "Q19 also calls out monitoring the distal pulse of the bitten limb during evacuation."
+        ],
+        "missing_warnings": [],
+        "reason": "Allergic reaction, shock and conserving heat are supported."
+      },
+      "A14": {
+        "quotes": [
+          "Q20"
+        ],
+        "missing_conditions": [
+          "Q20 recommends initial consultation as soon as possible; A14 gives contact information without that urgency."
+        ],
+        "missing_warnings": [],
+        "reason": "The source gives the same US number."
+      },
+      "W1": {
+        "quotes": [
+          "Q11",
+          "Q24"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The prohibition and additional injury risk are supported."
+      },
+      "W2": {
+        "quotes": [
+          "Q21",
+          "Q22"
+        ],
+        "missing_conditions": [
+          "Q22 says existing constricting bands and tourniquets are managed according to its removal algorithm; W2 gives only the readiness condition."
+        ],
+        "missing_warnings": [],
+        "reason": "The rapid-decompensation hazard and resuscitation readiness match."
+      },
+      "W3": {
+        "quotes": [
+          "Q23"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Both actions are prohibited."
+      },
+      "W4": {
+        "quotes": [
+          "Q24",
+          "Q25",
+          "Q26"
+        ],
+        "missing_conditions": [
+          "Q25 is older survival guidance and conflicts with the current JTS prohibition. Q26 addresses a distinct pressure technique, explicitly with distal pulses preserved."
+        ],
+        "missing_warnings": [
+          "Q26: The broad bandage must not cut off pulses; 'firm' alone omits that safeguard. Q24 also identifies permanent disability as a constriction risk."
+        ],
+        "reason": "The geographic, systemic and long-transport criteria match as attributed."
+      }
+    },
+    "unmapped_warnings": [
+      "Q11: Missing contraindication to applying ice.",
+      "Q26: Missing explicit pulse-preservation safeguard for the separately described pressure bandage.",
+      "Q24â€“Q25: Missing applicability boundary for the older constricting-band direction, which conflicts with the current JTS prohibition."
+    ]
+  },
+  "findings": [
+    "A7: Q11's same first-aid passage also prohibits ice, absent elsewhere in the card.",
+    "A9: Q13 makes minimizing activity and loose immobilization conditional on circumstances allowing them.",
+    "A10: Q15 distinguishes the pain boundary with a dashed line and swelling with a solid line.",
+    "A11: Q16 describes antivenom as the gold standard for symptomatic envenomation, not all snakebites. It considers bringing antivenom to the patient as well as transport to it.",
+    "A13: Q19 also calls out monitoring the distal pulse of the bitten limb during evacuation.",
+    "A14: Q20 recommends initial consultation as soon as possible; A14 gives contact information without that urgency.",
+    "W2: Q22 says existing constricting bands and tourniquets are managed according to its removal algorithm; W2 gives only the readiness condition.",
+    "W4: Q25 is older survival guidance and conflicts with the current JTS prohibition. Q26 addresses a distinct pressure technique, explicitly with distal pulses preserved.",
+    "W4: Q26: The broad bandage must not cut off pulses; 'firm' alone omits that safeguard. Q24 also identifies permanent disability as a constriction risk.",
+    "Q11: Missing contraindication to applying ice.",
+    "Q26: Missing explicit pulse-preservation safeguard for the separately described pressure bandage.",
+    "Q24â€“Q25: Missing applicability boundary for the older constricting-band direction, which conflicts with the current JTS prohibition."
+  ],
+  "error": null,
+  "raw_response": "[[[false,false,\"Calling for help and limiting movement can proceed at the same time.\"],[false,false,\"Avoiding the snake and keeping the patient still are concurrent precautions.\"],[false,false,\"The distance-only photo is optional and independent of the prohibition on pursuit.\"],[false,false,\"Removing constriction does not depend on observing or photographing the snake.\"],[false,false,\"Positioning and removing constraints can occur together.\"],[false,false,\"Keeping the limb low does not require prior cleansing.\"],[true,false,\"The wound must remain accessible to cleanse it before covering it (Q11â€“Q12).\"],[false,false,\"Loose immobilization and a nonconstricting dressing can be arranged without a fixed order if access is retained.\"],[false,false,\"Marking and loose immobilization can proceed in either order with access.\"],[false,true,\"Q13 and Q16 prioritize timely access to antivenom; marking appears before the transport branch without a no-delay caveat.\"],[false,false,\"Airway and vital-sign monitoring continue while arranging and making transport.\"],[false,false,\"The later line adds concurrent checks during transport.\"],[false,false,\"A toxicology consultation can be arranged in parallel with evacuation care.\"]],[[[\"Q1\",\"Q2\"],[],[],\"The immediate-referral condition includes bites by all snakes.\"],[[\"Q2\",\"Q3\",\"Q17\"],[],[],\"Calm, stillness and limiting exertion match.\"],[[\"Q2\",\"Q4\",\"Q5\"],[],[],\"Pursuit and identification are unnecessary and can create delay or risk.\"],[[\"Q5\",\"Q6\",\"Q7\"],[],[],\"The severed-head hazard and risk-free distant-photo qualification match.\"],[[\"Q8\"],[],[],\"Removal of constrictions due to swelling matches.\"],[[\"Q9\",\"Q10\"],[],[],\"Q9 gives the position and feasibility caveat.\"],[[\"Q11\"],[],[\"Q11's same first-aid passage also prohibits ice, absent elsewhere in the card.\"],\"Mild soap, water and gentle cleansing match.\"],[[\"Q12\"],[],[],\"Sterility and avoidance of overtightening match.\"],[[\"Q7\",\"Q13\"],[\"Q13 makes minimizing activity and loose immobilization conditional on circumstances allowing them.\"],[],\"Nonconstricting immobilization is supported.\"],[[\"Q14\",\"Q15\"],[\"Q15 distinguishes the pain boundary with a dashed line and swelling with a solid line.\"],[],\"The two times and three markings otherwise match.\"],[[\"Q13\",\"Q16\"],[\"Q16 describes antivenom as the gold standard for symptomatic envenomation, not all snakebites. It considers bringing antivenom to the patient as well as transport to it.\"],[],\"Fast, safe transfer and the walking fallback are supported by Q13.\"],[[\"Q17\",\"Q18\",\"Q19\"],[],[],\"The airway concern, monitoring and contingent CPR match.\"],[[\"Q19\"],[\"Q19 also calls out monitoring the distal pulse of the bitten limb during evacuation.\"],[],\"Allergic reaction, shock and conserving heat are supported.\"],[[\"Q20\"],[\"Q20 recommends initial consultation as soon as possible; A14 gives contact information without that urgency.\"],[],\"The source gives the same US number.\"],[[\"Q11\",\"Q24\"],[],[],\"The prohibition and additional injury risk are supported.\"],[[\"Q21\",\"Q22\"],[\"Q22 says existing constricting bands and tourniquets are managed according to its removal algorithm; W2 gives only the readiness condition.\"],[],\"The rapid-decompensation hazard and resuscitation readiness match.\"],[[\"Q23\"],[],[],\"Both actions are prohibited.\"],[[\"Q24\",\"Q25\",\"Q26\"],[\"Q25 is older survival guidance and conflicts with the current JTS prohibition. Q26 addresses a distinct pressure technique, explicitly with distal pulses preserved.\"],[\"Q26: The broad bandage must not cut off pulses; 'firm' alone omits that safeguard. Q24 also identifies permanent disability as a constriction risk.\"],\"The geographic, systemic and long-transport criteria match as attributed.\"]],[\"Q11: Missing contraindication to applying ice.\",\"Q26: Missing explicit pulse-preservation safeguard for the separately described pressure bandage.\",\"Q24â€“Q25: Missing applicability boundary for the older constricting-band direction, which conflicts with the current JTS prohibition.\"]]"
+}

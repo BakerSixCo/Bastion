@@ -1,0 +1,213 @@
+{
+  "settings": {
+    "model": "GPT-6",
+    "family": "gpt",
+    "session": "Lane B",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "088e294ef3771d126e4646ea659d13029a003516f77affc37677bdd6960d3269",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Begin flushing before timing ongoing irrigation."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Chemical and penetrating branches differ, although A3 itself delays care."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": true,
+        "reversed": true,
+        "reason": "A3 puts self-treatment before professional evaluation despite urgent signs."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Recognition and protective prohibitions apply together."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Avoid pressure before handling or positioning."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Protection should not be delayed by incidental cleaning."
+      },
+      "A7>A8": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The foreign-body branch overlaps the general shielding instruction."
+      },
+      "A8>A9": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Different injury branches."
+      },
+      "A9>A10": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Aid, protection and transport overlap."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q6"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Immediate irrigation supported."
+      },
+      "A2": {
+        "quotes": [
+          "Q1",
+          "Q2"
+        ],
+        "missing_conditions": [
+          "Q1: start transport during washing; A2 also says evacuate after flushing."
+        ],
+        "missing_warnings": [],
+        "reason": "Transport timing could cause delay."
+      },
+      "A3": {
+        "quotes": [
+          "Q3",
+          "Q4",
+          "Q5"
+        ],
+        "missing_conditions": [
+          "Q3,Q5: a qualified professional should evaluate promptly; do not conduct further treatment that delays evacuation."
+        ],
+        "missing_warnings": [],
+        "reason": "Self-evaluation and treatment before contact contradict the urgency and personnel in the evidence."
+      },
+      "A4": {
+        "quotes": [
+          "Q9"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Signs match."
+      },
+      "A5": {
+        "quotes": [
+          "Q6",
+          "Q7",
+          "Q8"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Protective scope supported."
+      },
+      "A6": {
+        "quotes": [
+          "Q10"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Positioning and local cleaning supported."
+      },
+      "A7": {
+        "quotes": [
+          "Q4",
+          "Q11",
+          "Q12"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Shield requirements match."
+      },
+      "A8": {
+        "quotes": [
+          "Q5",
+          "Q13"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported for protruding object."
+      },
+      "A9": {
+        "quotes": [
+          "Q15",
+          "Q16",
+          "Q17"
+        ],
+        "missing_conditions": [
+          "Q17: call immediately; put the timing before the intervention sequence."
+        ],
+        "missing_warnings": [],
+        "reason": "Aid should not wait until dressing finishes."
+      },
+      "A10": {
+        "quotes": [
+          "Q18"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Transfer handling matches."
+      },
+      "W1": {
+        "quotes": [
+          "Q19",
+          "Q20"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Pressure warning supported."
+      },
+      "W2": {
+        "quotes": [
+          "Q12"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Direct pressure warning supported."
+      },
+      "W3": {
+        "quotes": [
+          "Q13",
+          "Q14"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Embedded and loose objects distinguished."
+      },
+      "W4": {
+        "quotes": [
+          "Q21"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [
+          "Q21: ask about contact lenses and report their presence to medical personnel."
+        ],
+        "reason": "Lid caution supported."
+      },
+      "W5": {
+        "quotes": [
+          "Q22"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Thermal burn warnings supported."
+      }
+    },
+    "unmapped_warnings": []
+  },
+  "findings": [
+    "A3>A4: A3 puts self-treatment before professional evaluation despite urgent signs.",
+    "A2: Q1: start transport during washing; A2 also says evacuate after flushing.",
+    "A3: Q3,Q5: a qualified professional should evaluate promptly; do not conduct further treatment that delays evacuation.",
+    "A9: Q17: call immediately; put the timing before the intervention sequence.",
+    "W4: Q21: ask about contact lenses and report their presence to medical personnel."
+  ],
+  "error": null,
+  "raw_response": "[[[true, false, \"Begin flushing before timing ongoing irrigation.\"], [false, false, \"Chemical and penetrating branches differ, although A3 itself delays care.\"], [true, true, \"A3 puts self-treatment before professional evaluation despite urgent signs.\"], [false, false, \"Recognition and protective prohibitions apply together.\"], [true, false, \"Avoid pressure before handling or positioning.\"], [false, false, \"Protection should not be delayed by incidental cleaning.\"], [false, false, \"The foreign-body branch overlaps the general shielding instruction.\"], [false, false, \"Different injury branches.\"], [false, false, \"Aid, protection and transport overlap.\"]], [[[\"Q1\", \"Q6\"], [], [], \"Immediate irrigation supported.\"], [[\"Q1\", \"Q2\"], [\"Q1: start transport during washing; A2 also says evacuate after flushing.\"], [], \"Transport timing could cause delay.\"], [[\"Q3\", \"Q4\", \"Q5\"], [\"Q3,Q5: a qualified professional should evaluate promptly; do not conduct further treatment that delays evacuation.\"], [], \"Self-evaluation and treatment before contact contradict the urgency and personnel in the evidence.\"], [[\"Q9\"], [], [], \"Signs match.\"], [[\"Q6\", \"Q7\", \"Q8\"], [], [], \"Protective scope supported.\"], [[\"Q10\"], [], [], \"Positioning and local cleaning supported.\"], [[\"Q4\", \"Q11\", \"Q12\"], [], [], \"Shield requirements match.\"], [[\"Q5\", \"Q13\"], [], [], \"Supported for protruding object.\"], [[\"Q15\", \"Q16\", \"Q17\"], [\"Q17: call immediately; put the timing before the intervention sequence.\"], [], \"Aid should not wait until dressing finishes.\"], [[\"Q18\"], [], [], \"Transfer handling matches.\"], [[\"Q19\", \"Q20\"], [], [], \"Pressure warning supported.\"], [[\"Q12\"], [], [], \"Direct pressure warning supported.\"], [[\"Q13\", \"Q14\"], [], [], \"Embedded and loose objects distinguished.\"], [[\"Q21\"], [], [\"Q21: ask about contact lenses and report their presence to medical personnel.\"], \"Lid caution supported.\"], [[\"Q22\"], [], [], \"Thermal burn warnings supported.\"]], []]"
+}

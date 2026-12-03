@@ -1,0 +1,180 @@
+{
+  "settings": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "family": "gpt",
+    "session": "Lane B sub-agent b03",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "a6dcbe362c561c2db99981aaf94987f1d56f34cfe5338d8dd18dcd6ea70bcbea",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The skin and perfusion findings complement the symptom list."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The limitation of thirst is independent of the skin findings."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Thirst and urine output are independent indicators."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Urine findings and broader worsening signs may be assessed together."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Adult and pediatric descriptions are different scopes."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Recognition and the routine intake advice are distinct."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q2",
+          "Q5",
+          "Q6"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The signs have support across the passages."
+      },
+      "A2": {
+        "quotes": [
+          "Q1",
+          "Q5",
+          "Q6",
+          "Q13"
+        ],
+        "missing_conditions": [
+          "Q13: The numerical normal refill time is cited in the pediatric passage; the other attached passages only support delayed refill generally."
+        ],
+        "missing_warnings": [],
+        "reason": "Slow skin recoil and delayed refill are supported."
+      },
+      "A3": {
+        "quotes": [
+          "Q1",
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Both passages support the thirst limitation."
+      },
+      "A4": {
+        "quotes": [
+          "Q4",
+          "Q7"
+        ],
+        "missing_conditions": [
+          "Q4,Q7: The brown or dark-yellow observation is specifically framed as a snow check in Q4; the general WHO observation is qualified by low volume and is suggestive."
+        ],
+        "missing_warnings": [],
+        "reason": "The first sentence preserves the WHO qualifier; the second generalizes the other source."
+      },
+      "A5": {
+        "quotes": [
+          "Q8"
+        ],
+        "missing_conditions": [
+          "Q8: The described pattern is explicitly an adult assessment."
+        ],
+        "missing_warnings": [],
+        "reason": "The listed progression fits the adult passage."
+      },
+      "A6": {
+        "quotes": [
+          "Q13"
+        ],
+        "missing_conditions": [
+          "Q13: The sunken-fontanelle age is infants under one year, not adolescents. The pediatric passage also includes delayed capillary refill and infant nappy count for judging urine output."
+        ],
+        "missing_warnings": [],
+        "reason": "The fontanelle age is contradicted, while the other listed signs are supported."
+      },
+      "A7": {
+        "quotes": [
+          "Q15"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The availability condition and steady-output goal are supported."
+      },
+      "W1": {
+        "quotes": [
+          "Q2"
+        ],
+        "missing_conditions": [
+          "Q2: The red-skin claim comes from cold-weather operations; the attached evidence does not establish it as a context-free severe-dehydration criterion."
+        ],
+        "missing_warnings": [],
+        "reason": "The evacuation language matches that source's context."
+      },
+      "W2": {
+        "quotes": [
+          "Q9"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The severe outcomes match the passage."
+      },
+      "W3": {
+        "quotes": [
+          "Q10",
+          "Q11",
+          "Q12"
+        ],
+        "missing_conditions": [
+          "Q12: Lack of response to treatment is also a reason to seek advice."
+        ],
+        "missing_warnings": [],
+        "reason": "Both routes are named in the medical manual and the line does not instruct lay intravenous treatment."
+      },
+      "W4": {
+        "quotes": [
+          "Q14"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Both the faster onset and the age-specific vulnerability are supported."
+      },
+      "W5": {
+        "quotes": [
+          "Q15"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The potentially fatal low-sodium risk is supported."
+      }
+    },
+    "unmapped_warnings": [
+      "Q12: Missing lack of response to therapy as a trigger for medical advice."
+    ]
+  },
+  "findings": [
+    "A2: Q13: The numerical normal refill time is cited in the pediatric passage; the other attached passages only support delayed refill generally.",
+    "A4: Q4,Q7: The brown or dark-yellow observation is specifically framed as a snow check in Q4; the general WHO observation is qualified by low volume and is suggestive.",
+    "A5: Q8: The described pattern is explicitly an adult assessment.",
+    "A6: Q13: The sunken-fontanelle age is infants under one year, not adolescents. The pediatric passage also includes delayed capillary refill and infant nappy count for judging urine output.",
+    "W1: Q2: The red-skin claim comes from cold-weather operations; the attached evidence does not establish it as a context-free severe-dehydration criterion.",
+    "W3: Q12: Lack of response to treatment is also a reason to seek advice.",
+    "Q12: Missing lack of response to therapy as a trigger for medical advice."
+  ],
+  "error": null,
+  "raw_response": "[\r\n  [\r\n    [\r\n      false,\r\n      false,\r\n      \"The skin and perfusion findings complement the symptom list.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"The limitation of thirst is independent of the skin findings.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Thirst and urine output are independent indicators.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Urine findings and broader worsening signs may be assessed together.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Adult and pediatric descriptions are different scopes.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Recognition and the routine intake advice are distinct.\"\r\n    ]\r\n  ],\r\n  [\r\n    [\r\n      [\r\n        \"Q1\",\r\n        \"Q2\",\r\n        \"Q5\",\r\n        \"Q6\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The signs have support across the passages.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q1\",\r\n        \"Q5\",\r\n        \"Q6\",\r\n        \"Q13\"\r\n      ],\r\n      [\r\n        \"Q13: The numerical normal refill time is cited in the pediatric passage; the other attached passages only support delayed refill generally.\"\r\n      ],\r\n      [],\r\n      \"Slow skin recoil and delayed refill are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q1\",\r\n        \"Q3\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Both passages support the thirst limitation.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q4\",\r\n        \"Q7\"\r\n      ],\r\n      [\r\n        \"Q4,Q7: The brown or dark-yellow observation is specifically framed as a snow check in Q4; the general WHO observation is qualified by low volume and is suggestive.\"\r\n      ],\r\n      [],\r\n      \"The first sentence preserves the WHO qualifier; the second generalizes the other source.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q8\"\r\n      ],\r\n      [\r\n        \"Q8: The described pattern is explicitly an adult assessment.\"\r\n      ],\r\n      [],\r\n      \"The listed progression fits the adult passage.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q13\"\r\n      ],\r\n      [\r\n        \"Q13: The sunken-fontanelle age is infants under one year, not adolescents. The pediatric passage also includes delayed capillary refill and infant nappy count for judging urine output.\"\r\n      ],\r\n      [],\r\n      \"The fontanelle age is contradicted, while the other listed signs are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q15\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The availability condition and steady-output goal are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q2\"\r\n      ],\r\n      [\r\n        \"Q2: The red-skin claim comes from cold-weather operations; the attached evidence does not establish it as a context-free severe-dehydration criterion.\"\r\n      ],\r\n      [],\r\n      \"The evacuation language matches that source's context.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q9\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The severe outcomes match the passage.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q10\",\r\n        \"Q11\",\r\n        \"Q12\"\r\n      ],\r\n      [\r\n        \"Q12: Lack of response to treatment is also a reason to seek advice.\"\r\n      ],\r\n      [],\r\n      \"Both routes are named in the medical manual and the line does not instruct lay intravenous treatment.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q14\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Both the faster onset and the age-specific vulnerability are supported.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q15\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"The potentially fatal low-sodium risk is supported.\"\r\n    ]\r\n  ],\r\n  [\r\n    \"Q12: Missing lack of response to therapy as a trigger for medical advice.\"\r\n  ]\r\n]\r\n"
+}

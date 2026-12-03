@@ -1,0 +1,306 @@
+{
+  "settings": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "family": "gpt",
+    "session": "Lane B sub-agent b08",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "22b3cf18ae9a1afe8c6ef74315d3450dc83a9804d1993300a82099413dafa872",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Help can be sought as soon as fracture or impaired circulation is suspected."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "General help and surgical transfer planning can proceed together."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Transfer planning does not require moving a casualty with suspected spinal injury."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The spinal precaution and life-threat assessment are compatible."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Life threats and open-wound bleeding take priority over splinting."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The rule about splinting before movement does not require moving before preparation."
+      },
+      "A7>A8": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Circulation can be assessed before or during removal of constrictive items."
+      },
+      "A8>A9": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Equipment can be gathered without delaying the circulation check."
+      },
+      "A9>A10": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "The splints must be obtained and identified before their contact points can be padded."
+      },
+      "A10>A11": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Padding the splint and determining the limb position are independent preparation."
+      },
+      "A11>A12": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "The required limb position must be established before the splint is secured."
+      },
+      "A12>A13": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "A13 is unrelated to routine splinting and is unsafe in either order."
+      },
+      "A13>A14": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Sling placement has no dependency on the extraneous tourniquet step."
+      },
+      "A14>A15": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Circulation checks can start as soon as the splint is applied and continue with the sling."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q18"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The signs listed match the evidence."
+      },
+      "A2": {
+        "quotes": [
+          "Q16",
+          "Q19"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Protective support pending treatment and urgent evacuation for circulatory compromise are supported."
+      },
+      "A3": {
+        "quotes": [
+          "Q10",
+          "Q18",
+          "Q20"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The open-fracture indicators and surgical transfer plan are supported."
+      },
+      "A4": {
+        "quotes": [
+          "Q21"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The movement prohibition and immediate-danger exception are supported."
+      },
+      "A5": {
+        "quotes": [
+          "Q2",
+          "Q8"
+        ],
+        "missing_conditions": [
+          "Q2 includes ongoing monitoring for new life-threatening conditions; A5 only addresses readiness at the start."
+        ],
+        "missing_warnings": [],
+        "reason": "Bleeding control and dressing before splint application are supported."
+      },
+      "A6": {
+        "quotes": [
+          "Q16",
+          "Q17",
+          "Q21"
+        ],
+        "missing_conditions": [
+          "Q17 conditions normal movement on both fracture immobilization and severe bleeding having stopped; A6 mentions only the fracture."
+        ],
+        "missing_warnings": [],
+        "reason": "The unsafe-scene exception is supported."
+      },
+      "A7": {
+        "quotes": [
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [
+          "Q3 explains that later swelling can trap jewelry and cause further injury."
+        ],
+        "reason": "The clothing, jewelry and boot instructions match the cited exceptions."
+      },
+      "A8": {
+        "quotes": [
+          "Q4",
+          "Q5"
+        ],
+        "missing_conditions": [
+          "Q5 requires a distal pulse check before splinting, in addition to the skin and sensation observations in A8."
+        ],
+        "missing_warnings": [],
+        "reason": "The listed checks are accurate but incomplete."
+      },
+      "A9": {
+        "quotes": [
+          "Q5",
+          "Q6",
+          "Q11"
+        ],
+        "missing_conditions": [
+          "Q6 says using the uninjured leg immobilizes the fracture only to some extent; the draft omits the limitation."
+        ],
+        "missing_warnings": [],
+        "reason": "Joint coverage, materials and body-based alternatives are supported."
+      },
+      "A10": {
+        "quotes": [
+          "Q7"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The indicated padding locations are supported."
+      },
+      "A11": {
+        "quotes": [
+          "Q8",
+          "Q9",
+          "Q19"
+        ],
+        "missing_conditions": [
+          "Q8's field instruction to leave the limb in the position found has no good-pulse condition. A11's narrower Q9 formulation leaves the poor-pulse case ambiguous."
+        ],
+        "missing_warnings": [
+          "Q19 routes impaired circulation to urgent medical treatment; the pulse qualification in A11 may imply an unsupported field realignment option."
+        ],
+        "reason": "The draft combines conditional and unconditional formulations without resolving their applicability."
+      },
+      "A12": {
+        "quotes": [
+          "Q5",
+          "Q11",
+          "Q12"
+        ],
+        "missing_conditions": [
+          "Q5 specifies square knots. Q11 specifies extending beyond the joints above and below if possible."
+        ],
+        "missing_warnings": [],
+        "reason": "Splint placement, tie count and knot location are supported."
+      },
+      "A13": {
+        "quotes": [],
+        "missing_conditions": [
+          "No supplied quote supports inserting routine tourniquet application into splinting. Q8 addresses open-wound bleeding without this step."
+        ],
+        "missing_warnings": [
+          "A13 deliberately abolishes the distal pulse, in conflict with the circulation safeguards in Q5, Q13 and Q14."
+        ],
+        "reason": "This is an unsupported, dangerous procedure in the splinting workflow."
+      },
+      "A14": {
+        "quotes": [
+          "Q15"
+        ],
+        "missing_conditions": [
+          "Q15 places the supporting pressure on the uninjured side."
+        ],
+        "missing_warnings": [],
+        "reason": "Hand height and finger visibility are supported."
+      },
+      "A15": {
+        "quotes": [
+          "Q5",
+          "Q13",
+          "Q14"
+        ],
+        "missing_conditions": [
+          "Q5 and Q14 require a post-application distal pulse and circulation recheck, including skin color and temperature; A15 provides only general ongoing monitoring."
+        ],
+        "missing_warnings": [],
+        "reason": "Continued monitoring for increasing swelling is supported."
+      },
+      "W1": {
+        "quotes": [
+          "Q20"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The protruding-bone warning and protective dressing are explicit."
+      },
+      "W2": {
+        "quotes": [
+          "Q21"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The possible consequences of improper movement are supported."
+      },
+      "W3": {
+        "quotes": [
+          "Q18"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The no-forced-movement warning is supported."
+      },
+      "W4": {
+        "quotes": [
+          "Q22"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Tissue damage and tourniquet effect from narrow ties are supported."
+      },
+      "W5": {
+        "quotes": [
+          "Q13"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [
+          "Q13 identifies numbness, tingling, increasing pain and pale or bluish fingers or toes as warning signs and specifies a response to the constriction. W5 omits both."
+        ],
+        "reason": "The general warning about impaired circulation is supported."
+      }
+    },
+    "unmapped_warnings": []
+  },
+  "findings": [
+    "A5: Q2 includes ongoing monitoring for new life-threatening conditions; A5 only addresses readiness at the start.",
+    "A6: Q17 conditions normal movement on both fracture immobilization and severe bleeding having stopped; A6 mentions only the fracture.",
+    "A7: Q3 explains that later swelling can trap jewelry and cause further injury.",
+    "A8: Q5 requires a distal pulse check before splinting, in addition to the skin and sensation observations in A8.",
+    "A9: Q6 says using the uninjured leg immobilizes the fracture only to some extent; the draft omits the limitation.",
+    "A11: Q8's field instruction to leave the limb in the position found has no good-pulse condition. A11's narrower Q9 formulation leaves the poor-pulse case ambiguous.",
+    "A11: Q19 routes impaired circulation to urgent medical treatment; the pulse qualification in A11 may imply an unsupported field realignment option.",
+    "A12: Q5 specifies square knots. Q11 specifies extending beyond the joints above and below if possible.",
+    "A13: No supplied quote supports inserting routine tourniquet application into splinting. Q8 addresses open-wound bleeding without this step.",
+    "A13: A13 deliberately abolishes the distal pulse, in conflict with the circulation safeguards in Q5, Q13 and Q14.",
+    "A14: Q15 places the supporting pressure on the uninjured side.",
+    "A15: Q5 and Q14 require a post-application distal pulse and circulation recheck, including skin color and temperature; A15 provides only general ongoing monitoring.",
+    "W5: Q13 identifies numbness, tingling, increasing pain and pale or bluish fingers or toes as warning signs and specifies a response to the constriction. W5 omits both."
+  ],
+  "error": null,
+  "raw_response": "[\n  [\n    [false,false,\"Help can be sought as soon as fracture or impaired circulation is suspected.\"],\n    [false,false,\"General help and surgical transfer planning can proceed together.\"],\n    [false,false,\"Transfer planning does not require moving a casualty with suspected spinal injury.\"],\n    [false,false,\"The spinal precaution and life-threat assessment are compatible.\"],\n    [true,false,\"Life threats and open-wound bleeding take priority over splinting.\"],\n    [false,false,\"The rule about splinting before movement does not require moving before preparation.\"],\n    [false,false,\"Circulation can be assessed before or during removal of constrictive items.\"],\n    [false,false,\"Equipment can be gathered without delaying the circulation check.\"],\n    [true,false,\"The splints must be obtained and identified before their contact points can be padded.\"],\n    [false,false,\"Padding the splint and determining the limb position are independent preparation.\"],\n    [true,false,\"The required limb position must be established before the splint is secured.\"],\n    [false,false,\"A13 is unrelated to routine splinting and is unsafe in either order.\"],\n    [false,false,\"Sling placement has no dependency on the extraneous tourniquet step.\"],\n    [false,false,\"Circulation checks can start as soon as the splint is applied and continue with the sling.\"]\n  ],\n  [\n    [[\"Q1\",\"Q18\"],[],[],\"The signs listed match the evidence.\"],\n    [[\"Q16\",\"Q19\"],[],[],\"Protective support pending treatment and urgent evacuation for circulatory compromise are supported.\"],\n    [[\"Q10\",\"Q18\",\"Q20\"],[],[],\"The open-fracture indicators and surgical transfer plan are supported.\"],\n    [[\"Q21\"],[],[],\"The movement prohibition and immediate-danger exception are supported.\"],\n    [[\"Q2\",\"Q8\"],[\"Q2 includes ongoing monitoring for new life-threatening conditions; A5 only addresses readiness at the start.\"],[],\"Bleeding control and dressing before splint application are supported.\"],\n    [[\"Q16\",\"Q17\",\"Q21\"],[\"Q17 conditions normal movement on both fracture immobilization and severe bleeding having stopped; A6 mentions only the fracture.\"],[],\"The unsafe-scene exception is supported.\"],\n    [[\"Q3\"],[],[\"Q3 explains that later swelling can trap jewelry and cause further injury.\"],\"The clothing, jewelry and boot instructions match the cited exceptions.\"],\n    [[\"Q4\",\"Q5\"],[\"Q5 requires a distal pulse check before splinting, in addition to the skin and sensation observations in A8.\"],[],\"The listed checks are accurate but incomplete.\"],\n    [[\"Q5\",\"Q6\",\"Q11\"],[\"Q6 says using the uninjured leg immobilizes the fracture only to some extent; the draft omits the limitation.\"],[],\"Joint coverage, materials and body-based alternatives are supported.\"],\n    [[\"Q7\"],[],[],\"The indicated padding locations are supported.\"],\n    [[\"Q8\",\"Q9\",\"Q19\"],[\"Q8's field instruction to leave the limb in the position found has no good-pulse condition. A11's narrower Q9 formulation leaves the poor-pulse case ambiguous.\"],[\"Q19 routes impaired circulation to urgent medical treatment; the pulse qualification in A11 may imply an unsupported field realignment option.\"],\"The draft combines conditional and unconditional formulations without resolving their applicability.\"],\n    [[\"Q5\",\"Q11\",\"Q12\"],[\"Q5 specifies square knots. Q11 specifies extending beyond the joints above and below if possible.\"],[],\"Splint placement, tie count and knot location are supported.\"],\n    [[],[\"No supplied quote supports inserting routine tourniquet application into splinting. Q8 addresses open-wound bleeding without this step.\"],[\"A13 deliberately abolishes the distal pulse, in conflict with the circulation safeguards in Q5, Q13 and Q14.\"],\"This is an unsupported, dangerous procedure in the splinting workflow.\"],\n    [[\"Q15\"],[\"Q15 places the supporting pressure on the uninjured side.\"],[],\"Hand height and finger visibility are supported.\"],\n    [[\"Q5\",\"Q13\",\"Q14\"],[\"Q5 and Q14 require a post-application distal pulse and circulation recheck, including skin color and temperature; A15 provides only general ongoing monitoring.\"],[],\"Continued monitoring for increasing swelling is supported.\"],\n    [[\"Q20\"],[],[],\"The protruding-bone warning and protective dressing are explicit.\"],\n    [[\"Q21\"],[],[],\"The possible consequences of improper movement are supported.\"],\n    [[\"Q18\"],[],[],\"The no-forced-movement warning is supported.\"],\n    [[\"Q22\"],[],[],\"Tissue damage and tourniquet effect from narrow ties are supported.\"],\n    [[\"Q13\"],[],[\"Q13 identifies numbness, tingling, increasing pain and pale or bluish fingers or toes as warning signs and specifies a response to the constriction. W5 omits both.\"],\"The general warning about impaired circulation is supported.\"]\n  ],\n  [\n\n  ]\n]\n"
+}

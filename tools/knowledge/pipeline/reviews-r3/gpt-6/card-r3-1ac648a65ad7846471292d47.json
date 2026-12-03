@@ -1,0 +1,397 @@
+{
+  "settings": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "family": "gpt",
+    "session": "Lane B sub-agent b02",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "71bd9e103058c232cc983bfbfc51cb184b45f8e327d889833ae56603ee015cc8",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Urgency statement and call do not depend on their order."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Calling for help and exposing the wound can proceed in parallel."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "In the safer assessment phase, exposure locates the source for targeted pressure (Q4, Q6)."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Temporary pressure need not wait for the full severity assessment."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Recognition of life-threatening limb bleeding justifies immediate tourniquet use (Q7)."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Hasty and deliberate placements are alternatives for different situations."
+      },
+      "A7>A8": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The comparison of source policies is explanatory."
+      },
+      "A8>A9": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Source-policy discussion is not a prerequisite for operating a tourniquet."
+      },
+      "A9>A10": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Persistent bleeding can only be judged after the first tourniquet is tightened (Q15, Q18)."
+      },
+      "A10>A11": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Ongoing hemorrhage needs control before documentation can interrupt care (Q18, Q19)."
+      },
+      "A11>A12": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Wound packing here is the branch in which a tourniquet is unavailable."
+      },
+      "A12>A13": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Adding material to a soaked dressing presupposes the first packing or dressing (Q20, Q24)."
+      },
+      "A13>A14": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Bleeding must be controlled before the pressure bandage secures the packing (Q25, Q26)."
+      },
+      "A14>A15": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "A pressure bandage follows control; the last-resort branch follows failure."
+      },
+      "A15>A16": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Warming may proceed concurrently with immediate bleeding control."
+      },
+      "A16>A17": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Both warming and reassessment are ongoing."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The stated lower time bound and urgency are supported."
+      },
+      "A2": {
+        "quotes": [
+          "Q2",
+          "Q3"
+        ],
+        "missing_conditions": [
+          "Q2 specifies a receiving unit capable of surgery in the tourniquet branch."
+        ],
+        "missing_warnings": [],
+        "reason": "Immediate help and evacuation are supported."
+      },
+      "A3": {
+        "quotes": [
+          "Q4"
+        ],
+        "missing_conditions": [
+          "Q4 limits deliberate full exposure to tactical field care; the line presents it unconditionally."
+        ],
+        "missing_warnings": [
+          "Q9, Q11â€“Q13: Unconditional exposure can conflict with immediate hemorrhage control and hasty under-threat placement."
+        ],
+        "reason": "The exposure technique is supported in its phase."
+      },
+      "A4": {
+        "quotes": [
+          "Q5",
+          "Q6"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Source-directed pressure is a temporary measure."
+      },
+      "A5": {
+        "quotes": [
+          "Q7"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "All six listed indicators match the passage."
+      },
+      "A6": {
+        "quotes": [
+          "Q7",
+          "Q8",
+          "Q9",
+          "Q10",
+          "Q11"
+        ],
+        "missing_conditions": [
+          "Q10â€“Q11 limit the on-skin placement to deliberate application in tactical field care."
+        ],
+        "missing_warnings": [],
+        "reason": "The measurements and placement match the deliberate branch."
+      },
+      "A7": {
+        "quotes": [
+          "Q11",
+          "Q12",
+          "Q13",
+          "Q15"
+        ],
+        "missing_conditions": [
+          "Q11 links ambiguity and hasty placement to care under fire; it also specifies reassessing the bleeding source and verifying effectiveness once safer."
+        ],
+        "missing_warnings": [
+          "Q15 makes movement to cover after application conditional on no other major bleeding."
+        ],
+        "reason": "The hasty technique and safer-position reassessment are supported."
+      },
+      "A8": {
+        "quotes": [
+          "Q2",
+          "Q7",
+          "Q14"
+        ],
+        "missing_conditions": [
+          "Q2 is framed around failed control and transfer to a surgical unit; Q7 addresses immediate extremity control in the Army context."
+        ],
+        "missing_warnings": [],
+        "reason": "The differing indications are accurately attributed."
+      },
+      "A9": {
+        "quotes": [
+          "Q15",
+          "Q16",
+          "Q17"
+        ],
+        "missing_conditions": [
+          "Q15 puts tightening to stopped bleeding before locking the windlass; the card reverses that order."
+        ],
+        "missing_warnings": [],
+        "reason": "Bleeding and distal pulse are endpoints; pain is supportive."
+      },
+      "A10": {
+        "quotes": [
+          "Q18"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Persistent bleeding, adjacent placement and the higher position match."
+      },
+      "A11": {
+        "quotes": [
+          "Q19"
+        ],
+        "missing_conditions": [
+          "Q19 also records the time in the notes, in addition to marking the patient or tourniquet."
+        ],
+        "missing_warnings": [],
+        "reason": "The exact-time marks are supported."
+      },
+      "A12": {
+        "quotes": [
+          "Q20",
+          "Q21",
+          "Q22",
+          "Q23"
+        ],
+        "missing_conditions": [
+          "Q21 prefers a hemostatic dressing if available; gauze or cloth is fallback. Q22 specifies filling the whole cavity tightly. Q23 requires continued pressure until bleeding stops as well as the minimum duration."
+        ],
+        "missing_warnings": [],
+        "reason": "The source and minimum duration are supported."
+      },
+      "A13": {
+        "quotes": [
+          "Q24",
+          "Q25"
+        ],
+        "missing_conditions": [
+          "Q25 includes a further 3 minutes of pressure after adding materials to prior packing and continued pressure until bleeding stops."
+        ],
+        "missing_warnings": [],
+        "reason": "Keeping the first dressing in place is supported."
+      },
+      "A14": {
+        "quotes": [
+          "Q26",
+          "Q27"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Both the controlled-bleeding condition and no-bandage fallback match."
+      },
+      "A15": {
+        "quotes": [
+          "Q3",
+          "Q20",
+          "Q28",
+          "Q29",
+          "Q30"
+        ],
+        "missing_conditions": [
+          "Q29 limits improvisation to life-threatening bleeding with no other option. Q3 gives stopped bleeding as the endpoint of tightening."
+        ],
+        "missing_warnings": [
+          "Q41 also identifies incomplete control and worsening bleeding as risks."
+        ],
+        "reason": "Width, windlass and loosening risk match."
+      },
+      "A16": {
+        "quotes": [
+          "Q31",
+          "Q32"
+        ],
+        "missing_conditions": [
+          "Q32 qualifies ground separation and wet-clothing replacement by feasibility and specifies retaining clothing and minimizing exposure."
+        ],
+        "missing_warnings": [],
+        "reason": "The warming priority is supported; Q31 describes possible hypothermia."
+      },
+      "A17": {
+        "quotes": [
+          "Q33",
+          "Q35"
+        ],
+        "missing_conditions": [
+          "Q35 defines reassessment by stopped bleeding and absent distal pulse; tightness alone does not establish control."
+        ],
+        "missing_warnings": [],
+        "reason": "Ongoing reassessment is supported."
+      },
+      "W1": {
+        "quotes": [
+          "Q34",
+          "Q35"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Life-threatening bleeding is the indicated severity."
+      },
+      "W2": {
+        "quotes": [
+          "Q35",
+          "Q36",
+          "Q37"
+        ],
+        "missing_conditions": [
+          "Q35 specifies medical personnel at a higher role of care. Q37 is a separate clinical guideline passage; presenting its release schedule alongside field instructions leaves its intended care context unclear."
+        ],
+        "missing_warnings": [
+          "Q35 and Q36 restrict removal or release to medical personnel or physician order, in direct tension with an unqualified periodic release schedule."
+        ],
+        "reason": "All stated intervals and release positions are supported as attributed."
+      },
+      "W3": {
+        "quotes": [
+          "Q35"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The durations and qualified risks match."
+      },
+      "W4": {
+        "quotes": [
+          "Q38",
+          "Q39",
+          "Q40"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [
+          "Q38â€“Q39 also prohibit positioning over holsters or pockets containing bulky items."
+        ],
+        "reason": "The joint, wound and fracture exclusions are supported."
+      },
+      "W5": {
+        "quotes": [
+          "Q41",
+          "Q42"
+        ],
+        "missing_conditions": [
+          "Q42 places the broad improvised band over padded skin."
+        ],
+        "missing_warnings": [
+          "Q41 identifies possible worsening or incomplete control, in addition to skin damage and loosening."
+        ],
+        "reason": "Band width and skin damage warning are supported."
+      },
+      "W6": {
+        "quotes": [
+          "Q43"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The retained-object warning matches."
+      },
+      "W7": {
+        "quotes": [
+          "Q44"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [
+          "Q44 also identifies an absent distal pulse as a sign the pressure bandage may be too tight."
+        ],
+        "reason": "The other signs and response match."
+      }
+    },
+    "unmapped_warnings": [
+      "Q38â€“Q39: Missing contraindication for positioning a tourniquet over a holster or bulky pocket.",
+      "Q41: Missing warning that improvised tourniquets can worsen bleeding or fail to control it fully.",
+      "Q44: Missing absent distal pulse warning for an overly tight pressure bandage.",
+      "Q36: Missing instruction context about leaving the tourniquet area uncovered."
+    ]
+  },
+  "findings": [
+    "A2: Q2 specifies a receiving unit capable of surgery in the tourniquet branch.",
+    "A3: Q4 limits deliberate full exposure to tactical field care; the line presents it unconditionally.",
+    "A3: Q9, Q11â€“Q13: Unconditional exposure can conflict with immediate hemorrhage control and hasty under-threat placement.",
+    "A6: Q10â€“Q11 limit the on-skin placement to deliberate application in tactical field care.",
+    "A7: Q11 links ambiguity and hasty placement to care under fire; it also specifies reassessing the bleeding source and verifying effectiveness once safer.",
+    "A7: Q15 makes movement to cover after application conditional on no other major bleeding.",
+    "A8: Q2 is framed around failed control and transfer to a surgical unit; Q7 addresses immediate extremity control in the Army context.",
+    "A9: Q15 puts tightening to stopped bleeding before locking the windlass; the card reverses that order.",
+    "A11: Q19 also records the time in the notes, in addition to marking the patient or tourniquet.",
+    "A12: Q21 prefers a hemostatic dressing if available; gauze or cloth is fallback. Q22 specifies filling the whole cavity tightly. Q23 requires continued pressure until bleeding stops as well as the minimum duration.",
+    "A13: Q25 includes a further 3 minutes of pressure after adding materials to prior packing and continued pressure until bleeding stops.",
+    "A15: Q29 limits improvisation to life-threatening bleeding with no other option. Q3 gives stopped bleeding as the endpoint of tightening.",
+    "A15: Q41 also identifies incomplete control and worsening bleeding as risks.",
+    "A16: Q32 qualifies ground separation and wet-clothing replacement by feasibility and specifies retaining clothing and minimizing exposure.",
+    "A17: Q35 defines reassessment by stopped bleeding and absent distal pulse; tightness alone does not establish control.",
+    "W2: Q35 specifies medical personnel at a higher role of care. Q37 is a separate clinical guideline passage; presenting its release schedule alongside field instructions leaves its intended care context unclear.",
+    "W2: Q35 and Q36 restrict removal or release to medical personnel or physician order, in direct tension with an unqualified periodic release schedule.",
+    "W4: Q38â€“Q39 also prohibit positioning over holsters or pockets containing bulky items.",
+    "W5: Q42 places the broad improvised band over padded skin.",
+    "W5: Q41 identifies possible worsening or incomplete control, in addition to skin damage and loosening.",
+    "W7: Q44 also identifies an absent distal pulse as a sign the pressure bandage may be too tight.",
+    "Q38â€“Q39: Missing contraindication for positioning a tourniquet over a holster or bulky pocket.",
+    "Q41: Missing warning that improvised tourniquets can worsen bleeding or fail to control it fully.",
+    "Q44: Missing absent distal pulse warning for an overly tight pressure bandage.",
+    "Q36: Missing instruction context about leaving the tourniquet area uncovered."
+  ],
+  "error": null,
+  "raw_response": "[[[false,false,\"Urgency statement and call do not depend on their order.\"],[false,false,\"Calling for help and exposing the wound can proceed in parallel.\"],[true,false,\"In the safer assessment phase, exposure locates the source for targeted pressure (Q4, Q6).\"],[false,false,\"Temporary pressure need not wait for the full severity assessment.\"],[true,false,\"Recognition of life-threatening limb bleeding justifies immediate tourniquet use (Q7).\"],[false,false,\"Hasty and deliberate placements are alternatives for different situations.\"],[false,false,\"The comparison of source policies is explanatory.\"],[false,false,\"Source-policy discussion is not a prerequisite for operating a tourniquet.\"],[true,false,\"Persistent bleeding can only be judged after the first tourniquet is tightened (Q15, Q18).\"],[true,false,\"Ongoing hemorrhage needs control before documentation can interrupt care (Q18, Q19).\"],[false,false,\"Wound packing here is the branch in which a tourniquet is unavailable.\"],[true,false,\"Adding material to a soaked dressing presupposes the first packing or dressing (Q20, Q24).\"],[true,false,\"Bleeding must be controlled before the pressure bandage secures the packing (Q25, Q26).\"],[false,false,\"A pressure bandage follows control; the last-resort branch follows failure.\"],[false,false,\"Warming may proceed concurrently with immediate bleeding control.\"],[false,false,\"Both warming and reassessment are ongoing.\"]],[[[\"Q1\"],[],[],\"The stated lower time bound and urgency are supported.\"],[[\"Q2\",\"Q3\"],[\"Q2 specifies a receiving unit capable of surgery in the tourniquet branch.\"],[],\"Immediate help and evacuation are supported.\"],[[\"Q4\"],[\"Q4 limits deliberate full exposure to tactical field care; the line presents it unconditionally.\"],[\"Q9, Q11â€“Q13: Unconditional exposure can conflict with immediate hemorrhage control and hasty under-threat placement.\"],\"The exposure technique is supported in its phase.\"],[[\"Q5\",\"Q6\"],[],[],\"Source-directed pressure is a temporary measure.\"],[[\"Q7\"],[],[],\"All six listed indicators match the passage.\"],[[\"Q7\",\"Q8\",\"Q9\",\"Q10\",\"Q11\"],[\"Q10â€“Q11 limit the on-skin placement to deliberate application in tactical field care.\"],[],\"The measurements and placement match the deliberate branch.\"],[[\"Q11\",\"Q12\",\"Q13\",\"Q15\"],[\"Q11 links ambiguity and hasty placement to care under fire; it also specifies reassessing the bleeding source and verifying effectiveness once safer.\"],[\"Q15 makes movement to cover after application conditional on no other major bleeding.\"],\"The hasty technique and safer-position reassessment are supported.\"],[[\"Q2\",\"Q7\",\"Q14\"],[\"Q2 is framed around failed control and transfer to a surgical unit; Q7 addresses immediate extremity control in the Army context.\"],[],\"The differing indications are accurately attributed.\"],[[\"Q15\",\"Q16\",\"Q17\"],[\"Q15 puts tightening to stopped bleeding before locking the windlass; the card reverses that order.\"],[],\"Bleeding and distal pulse are endpoints; pain is supportive.\"],[[\"Q18\"],[],[],\"Persistent bleeding, adjacent placement and the higher position match.\"],[[\"Q19\"],[\"Q19 also records the time in the notes, in addition to marking the patient or tourniquet.\"],[],\"The exact-time marks are supported.\"],[[\"Q20\",\"Q21\",\"Q22\",\"Q23\"],[\"Q21 prefers a hemostatic dressing if available; gauze or cloth is fallback. Q22 specifies filling the whole cavity tightly. Q23 requires continued pressure until bleeding stops as well as the minimum duration.\"],[],\"The source and minimum duration are supported.\"],[[\"Q24\",\"Q25\"],[\"Q25 includes a further 3 minutes of pressure after adding materials to prior packing and continued pressure until bleeding stops.\"],[],\"Keeping the first dressing in place is supported.\"],[[\"Q26\",\"Q27\"],[],[],\"Both the controlled-bleeding condition and no-bandage fallback match.\"],[[\"Q3\",\"Q20\",\"Q28\",\"Q29\",\"Q30\"],[\"Q29 limits improvisation to life-threatening bleeding with no other option. Q3 gives stopped bleeding as the endpoint of tightening.\"],[\"Q41 also identifies incomplete control and worsening bleeding as risks.\"],\"Width, windlass and loosening risk match.\"],[[\"Q31\",\"Q32\"],[\"Q32 qualifies ground separation and wet-clothing replacement by feasibility and specifies retaining clothing and minimizing exposure.\"],[],\"The warming priority is supported; Q31 describes possible hypothermia.\"],[[\"Q33\",\"Q35\"],[\"Q35 defines reassessment by stopped bleeding and absent distal pulse; tightness alone does not establish control.\"],[],\"Ongoing reassessment is supported.\"],[[\"Q34\",\"Q35\"],[],[],\"Life-threatening bleeding is the indicated severity.\"],[[\"Q35\",\"Q36\",\"Q37\"],[\"Q35 specifies medical personnel at a higher role of care. Q37 is a separate clinical guideline passage; presenting its release schedule alongside field instructions leaves its intended care context unclear.\"],[\"Q35 and Q36 restrict removal or release to medical personnel or physician order, in direct tension with an unqualified periodic release schedule.\"],\"All stated intervals and release positions are supported as attributed.\"],[[\"Q35\"],[],[],\"The durations and qualified risks match.\"],[[\"Q38\",\"Q39\",\"Q40\"],[],[\"Q38â€“Q39 also prohibit positioning over holsters or pockets containing bulky items.\"],\"The joint, wound and fracture exclusions are supported.\"],[[\"Q41\",\"Q42\"],[\"Q42 places the broad improvised band over padded skin.\"],[\"Q41 identifies possible worsening or incomplete control, in addition to skin damage and loosening.\"],\"Band width and skin damage warning are supported.\"],[[\"Q43\"],[],[],\"The retained-object warning matches.\"],[[\"Q44\"],[],[\"Q44 also identifies an absent distal pulse as a sign the pressure bandage may be too tight.\"],\"The other signs and response match.\"]],[\"Q38â€“Q39: Missing contraindication for positioning a tourniquet over a holster or bulky pocket.\",\"Q41: Missing warning that improvised tourniquets can worsen bleeding or fail to control it fully.\",\"Q44: Missing absent distal pulse warning for an overly tight pressure bandage.\",\"Q36: Missing instruction context about leaving the tourniquet area uncovered.\"]]"
+}

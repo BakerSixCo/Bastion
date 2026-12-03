@@ -1,0 +1,208 @@
+{
+  "settings": {
+    "model": "GPT-6",
+    "family": "gpt",
+    "session": "Lane B",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "0c0c2cb86443317067fb2627ef6331663473ab1dc2b7193130d929028e52f646",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Adjacent lines concern independent storage details or distinct water sources."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Adjacent lines concern independent storage details or distinct water sources."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Adjacent lines concern independent storage details or distinct water sources."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Adjacent lines concern independent storage details or distinct water sources."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Adjacent lines concern independent storage details or distinct water sources."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Adjacent lines concern independent storage details or distinct water sources."
+      },
+      "A7>A8": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Adjacent lines concern independent storage details or distinct water sources."
+      },
+      "A8>A9": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Adjacent lines concern independent storage details or distinct water sources."
+      },
+      "A9>A10": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Adjacent lines concern independent storage details or distinct water sources."
+      },
+      "A10>A11": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Adjacent lines concern independent storage details or distinct water sources."
+      },
+      "A11>A12": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Adjacent lines concern independent storage details or distinct water sources."
+      },
+      "A12>A13": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Alternate-source treatment is required before use."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited excerpt supports the remaining point."
+      },
+      "A2": {
+        "quotes": [
+          "Q2"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited excerpt supports the remaining point."
+      },
+      "A3": {
+        "quotes": [
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited excerpt supports the remaining point."
+      },
+      "A4": {
+        "quotes": [
+          "Q9"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited excerpt supports the remaining point."
+      },
+      "A5": {
+        "quotes": [
+          "Q10"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited excerpt supports the remaining point."
+      },
+      "A6": {
+        "quotes": [
+          "Q4"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited excerpt supports the remaining point."
+      },
+      "A7": {
+        "quotes": [
+          "Q1",
+          "Q6",
+          "Q7"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited excerpt supports the remaining point."
+      },
+      "A8": {
+        "quotes": [
+          "Q8"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited excerpt supports the remaining point."
+      },
+      "A9": {
+        "quotes": [
+          "Q5"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited excerpt supports the remaining point."
+      },
+      "A10": {
+        "quotes": [
+          "Q11",
+          "Q13"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited excerpt supports the remaining point."
+      },
+      "A11": {
+        "quotes": [
+          "Q12"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited excerpt supports the remaining point."
+      },
+      "A12": {
+        "quotes": [
+          "Q13"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited excerpt supports the remaining point."
+      },
+      "A13": {
+        "quotes": [
+          "Q13"
+        ],
+        "missing_conditions": [
+          "Q13 refers to the alternate sources in the preceding paragraph and its specified instructions. Clarify that this is not an instruction to re-treat sealed potable water."
+        ],
+        "missing_warnings": [],
+        "reason": "The cited excerpt supports the remaining point."
+      },
+      "W1": {
+        "quotes": [
+          "Q13"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited excerpt supports the remaining point."
+      },
+      "W2": {
+        "quotes": [
+          "Q14"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited excerpt supports the remaining point."
+      }
+    },
+    "unmapped_warnings": []
+  },
+  "findings": [
+    "A13: Q13 refers to the alternate sources in the preceding paragraph and its specified instructions. Clarify that this is not an instruction to re-treat sealed potable water."
+  ],
+  "error": null,
+  "raw_response": "[[[false, false, \"Adjacent lines concern independent storage details or distinct water sources.\"], [false, false, \"Adjacent lines concern independent storage details or distinct water sources.\"], [false, false, \"Adjacent lines concern independent storage details or distinct water sources.\"], [false, false, \"Adjacent lines concern independent storage details or distinct water sources.\"], [false, false, \"Adjacent lines concern independent storage details or distinct water sources.\"], [false, false, \"Adjacent lines concern independent storage details or distinct water sources.\"], [false, false, \"Adjacent lines concern independent storage details or distinct water sources.\"], [false, false, \"Adjacent lines concern independent storage details or distinct water sources.\"], [false, false, \"Adjacent lines concern independent storage details or distinct water sources.\"], [false, false, \"Adjacent lines concern independent storage details or distinct water sources.\"], [false, false, \"Adjacent lines concern independent storage details or distinct water sources.\"], [true, false, \"Alternate-source treatment is required before use.\"]], [[[\"Q1\"], [], [], \"The cited excerpt supports the remaining point.\"], [[\"Q2\"], [], [], \"The cited excerpt supports the remaining point.\"], [[\"Q3\"], [], [], \"The cited excerpt supports the remaining point.\"], [[\"Q9\"], [], [], \"The cited excerpt supports the remaining point.\"], [[\"Q10\"], [], [], \"The cited excerpt supports the remaining point.\"], [[\"Q4\"], [], [], \"The cited excerpt supports the remaining point.\"], [[\"Q1\", \"Q6\", \"Q7\"], [], [], \"The cited excerpt supports the remaining point.\"], [[\"Q8\"], [], [], \"The cited excerpt supports the remaining point.\"], [[\"Q5\"], [], [], \"The cited excerpt supports the remaining point.\"], [[\"Q11\", \"Q13\"], [], [], \"The cited excerpt supports the remaining point.\"], [[\"Q12\"], [], [], \"The cited excerpt supports the remaining point.\"], [[\"Q13\"], [], [], \"The cited excerpt supports the remaining point.\"], [[\"Q13\"], [\"Q13 refers to the alternate sources in the preceding paragraph and its specified instructions. Clarify that this is not an instruction to re-treat sealed potable water.\"], [], \"The cited excerpt supports the remaining point.\"], [[\"Q13\"], [], [], \"The cited excerpt supports the remaining point.\"], [[\"Q14\"], [], [], \"The cited excerpt supports the remaining point.\"]], []]"
+}
