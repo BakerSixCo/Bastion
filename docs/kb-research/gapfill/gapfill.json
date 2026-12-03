@@ -19,6 +19,9 @@
   "share": "no",
   "conditions": "Book's own notice: free to copy, reproduce or adapt for non-commercial purposes with credit, but 'Contact permissions@hesperian.org to use any part of this book for commercial purposes; in quantities more than 100 print copies; in any digital format; or with an organizational budget more than US$1 million.' Free PDFs are offered per chapter for reading.",
   "download": "https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2025/en_wtnd_2025_fm.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF, one file per chapter (en_wtnd_2025_fm.pdf, en_wtnd_2025_01.pdf, ...)",
   "sizeMB": null,
   "lcc": null,
@@ -45,6 +48,9 @@
   "share": "no",
   "conditions": "Same notice as the other Hesperian books: permission needed for commercial use, more than 100 print copies, any digital format, or an organizational budget over US$1 million.",
   "download": "https://hesperian.org/wp-content/uploads/pdf/en_dent_2025/en_dent_2025_fm.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF, one file per chapter",
   "sizeMB": null,
   "lcc": null,
@@ -71,6 +77,9 @@
   "share": "no",
   "conditions": "Same Hesperian notice (digital format needs permission). The HealthWiki 'Download PDFs' link still points to the older 2021 printing (en_midw_2021_fm.pdf, 'First edition: December 2004, 5th printing 2021'); the 2026 printing is the newest file set on hesperian.org.",
   "download": "https://hesperian.org/wp-content/uploads/pdf/en_midw_2026/en_midw_2026_fm.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF, one file per chapter",
   "sizeMB": null,
   "lcc": null,
@@ -97,6 +106,9 @@
   "share": "no",
   "conditions": "Same Hesperian notice (digital format needs permission).",
   "download": "https://hesperian.org/wp-content/uploads/pdf/en_dvc_2025/en_dvc_2025_fm.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF, one file per chapter",
   "sizeMB": null,
   "lcc": null,
@@ -123,6 +135,9 @@
   "share": "no",
   "conditions": "Same Hesperian notice (digital format needs permission).",
   "download": "https://hesperian.org/wp-content/uploads/pdf/en_hhwl_2026/en_hhwl_2026_fm.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF, one file per chapter",
   "sizeMB": null,
   "lcc": null,
@@ -149,6 +164,9 @@
   "share": "no",
   "conditions": "Free PDF and app; reproduction needs MSF's prior permission. MSF's disclaimer page says it 'encourages the widespread use and diffusion of its medical guidelines' but grants no licence.",
   "download": "https://medicalguidelines.msf.org/sites/default/files/2026-05/guideline-170-en.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 6.8,
   "lcc": null,
@@ -176,6 +194,9 @@
   "share": "no",
   "conditions": "Free PDF and app; reproduction needs MSF's prior permission.",
   "download": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-339-en.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 2.8,
   "lcc": null,
@@ -203,6 +224,9 @@
   "share": "yes",
   "conditions": "Non-commercial; no changes to articles; credit author and source. Licence read from an article file (article-20545.nxml, 'Copyright © 2025, StatPearls Publishing LLC') inside NCBI's archive; NCBI Bookshelf pages showed a reCAPTCHA and statpearls.com returned 403, so the web pages were not read. Some figures are credited to third parties inside articles; check before reuse outside the article.",
   "download": "https://ftp.ncbi.nlm.nih.gov/pub/litarch/3d/12/statpearls_NBK430685.tar.gz",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "tar.gz of JATS XML (.nxml) articles plus images",
   "sizeMB": 2069,
   "lcc": null,
@@ -212,7 +236,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.3
+   "seconds": 0.4
   }
  },
  {
@@ -234,6 +258,9 @@
   "share": "yes",
   "conditions": "Non-commercial; no changes; attribution; 'except where otherwise noted' (some figures are reproduced 'with kind permission' from other publishers). Notice read from the book's imprint page (first 4.8 MB of the full PDF).",
   "download": "https://cdn.global-help.org/publications/books/_Primary_Surgery_Volume_One_Non_Trauma_2nd_Edition_Full_Book.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF (full book; also one PDF per chapter)",
   "sizeMB": 60,
   "lcc": null,
@@ -265,6 +292,9 @@
   "share": "yes",
   "conditions": "Non-profit only. The volume's own imprint page lies beyond the 5 MB partial read of a 128 MB file, so it was not read; Volume One of the same series carries CC BY-NC-ND 4.0. Confirm the imprint when the file is fetched for the kit.",
   "download": "https://cdn.global-help.org/publications/books/_Primary_Surgery_Volume_Two_Trauma_2nd_Edition.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF (full book)",
   "sizeMB": 128,
   "lcc": null,
@@ -274,7 +304,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.2
+   "seconds": 0.3
   }
  },
  {
@@ -296,6 +326,9 @@
   "share": "yes",
   "conditions": "Section 'Personal and non-commercial use (e.g. academic use)': non-commercial only; whole document; no modifications; keep copyright and source notices. Commercial use needs ICRC authorization; photos, logos and graphics used on their own need prior authorization. The site terms do not say expressly whether giving copies to others is covered. The PDF's own imprint was not readable from a partial download.",
   "download": "https://www.icrc.org/sites/default/files/external/doc/en/assets/files/other/icrc-002-0973.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 7.1,
   "lcc": null,
@@ -327,6 +360,9 @@
   "share": "yes",
   "conditions": "Same as Volume 1. The English PDF sits under ICRC's /fr/ path (the /en/ path returns 404). No newer ICRC surgical or first-aid manual found; ICRC's 2025 news is online courses on SURGhub, not a manual.",
   "download": "https://www.icrc.org/sites/default/files/external/doc/fr/assets/files/publications/icrc-002-4105.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 11.1,
   "lcc": null,
@@ -336,7 +372,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 1.2
+   "seconds": 0.5
   }
  },
  {
@@ -358,6 +394,9 @@
   "share": "no",
   "conditions": "ERC says the guidelines 'can be downloaded freely from the ERC Guidelines download centre' but states no licence. Crossref lists only Elsevier's user/TDM licence for every 2025 chapter (no Creative Commons). Journal pages (resuscitationjournal.com, sciencedirect.com) returned 403.",
   "download": null,
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "Journal articles (HTML/PDF), ERC app",
   "sizeMB": null,
   "lcc": null,
@@ -384,6 +423,9 @@
   "share": "no",
   "conditions": "Free PDFs on ilcor.org carry only the copyright line above; Crossref shows no licence for the Circulation article; ahajournals.org returned 403.",
   "download": "https://www.ilcor.org/uploads/Executive-Summary-2025-COSTR.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF (executive summary and per-task-force chapters)",
   "sizeMB": 0.5,
   "lcc": null,
@@ -410,6 +452,9 @@
   "share": "unclear",
   "conditions": "professional.heart.org, cpr.heart.org (including the Highlights PDF) and ahajournals.org all returned HTTP 403, so AHA's terms could not be read today. Crossref lists no licence for the article. Expected not redistributable, but not confirmed.",
   "download": null,
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "Journal articles",
   "sizeMB": null,
   "lcc": null,
@@ -436,12 +481,20 @@
   "share": "yes",
   "conditions": "Non-commercial only (build-sheet licensing watchlist); acknowledge IFRC. IFRC asks for details of use (secretariat@ifrc.org): a courtesy, not a condition. Audience is first-aid programme designers and trainers, not the public: a source for cards, not a lay manual. ifrc.org refuses scripts (HTTP 403) but opens in a browser.",
   "download": "https://www.ifrc.org/sites/default/files/2026-03/IFRC%20International%20First%20Aid%2C%20Resuscitation%20and%20Education%20Guidelines%202025.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 6.0,
   "lcc": null,
   "verdict": "include",
   "why": "The current international evidence review for first aid and CPR (Red Cross Red Crescent); no government publishes a shareable CPR guideline.",
-  "checked": "2026-12-03"
+  "checked": "2026-12-03",
+  "link": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.2
+  }
  },
  {
   "id": "nasemso-model-ems-clinical-guidelines",
@@ -462,6 +515,9 @@
   "share": "no",
   "conditions": "Developed with NHTSA funding (Cooperative Agreement 693JJ92050001-0002) and HRSA/EMSC, but it is NASEMSO's work, not a federal one. The PDF contains third-party scales with their own terms (e.g. 'Reproduction of the Wong-Baker FACES material requires licensing'). Terms of Use popup could not be loaded (session error).",
   "download": "https://nasemso.org/docs.ashx?id=1444322",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 5.0,
   "lcc": null,
@@ -488,6 +544,9 @@
   "share": "no",
   "conditions": "None of about 40 WMS guideline articles (2014-2026) carries a Creative Commons licence in Crossref; none of the 2024-2025 ones checked has a PMC copy. journals.sagepub.com returned 403, so the article pages were not read.",
   "download": null,
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "Journal articles",
   "sizeMB": null,
   "lcc": null,
@@ -514,6 +573,9 @@
   "share": "no",
   "conditions": "Materials page: 'The ACS Stop the Bleed Course is copyrighted and you do not have permission to post or host the course' and no edits allowed. STOP THE BLEED is a DoD trademark run under licence; dodstopthebleed.org lists no booklets.",
   "download": null,
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF/PPTX course files",
   "sizeMB": null,
   "lcc": null,
@@ -540,6 +602,9 @@
   "share": "no",
   "conditions": "Other reproduction 'will only be permitted with the written permission of DermNet'; the terms forbid using a robot to 'automatically harvest written content'. Only watermarked images are CC BY-NC-ND 3.0 (attribution with link, non-commercial, no derivatives). No DermNet ZIM in the Kiwix catalogue.",
   "download": null,
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "Website",
   "sizeMB": null,
   "lcc": null,
@@ -567,6 +632,9 @@
   "share": "unclear",
   "conditions": "Continues: 'For copying in other circumstances, posting online, reuse in other publications or for translation or adaptation, prior written permission must be obtained by emailing info@spherestandards.org.' Read from the handbook's own copyright page in a copy hosted by UNICEF, because spherestandards.org returned 403 to every request; the revision timetable comes from search listings of Sphere's site.",
   "download": "https://www.unicef.org/media/61556/file",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 6.3,
   "lcc": null,
@@ -593,6 +661,9 @@
   "share": "unclear",
   "conditions": "Eawag is a Swiss federal research institute, so it counts as foreign-government. The 9.5 MB PDF's imprint page uses fonts that could not be decoded from a partial (under 5 MB) read; Eawag's legal-notice URL tried returned 404.",
   "download": "https://www.eawag.ch/fileadmin/Domain1/Abteilungen/sandec/schwerpunkte/sesp/CLUES/Compendium_2nd_pdfs/Compendium_2nd_Ed_Lowres_1p.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 9.5,
   "lcc": null,
@@ -619,6 +690,9 @@
   "share": "yes",
   "conditions": "Attribution to CAWST with www.cawst.org. CAWST adds a request (not a licence term): it updates the document periodically and does 'not recommend hosting this document to download from your website'. Licence read from the PDF's own front matter (partial read).",
   "download": "https://cdn.sanity.io/files/r8bm187e/production/e84806e136a6ddf9a5eb0cae095c5f10b28350dc.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF (also DOCX)",
   "sizeMB": 6.0,
   "lcc": null,
@@ -628,7 +702,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.4
+   "seconds": 0.2
   }
  },
  {
@@ -650,6 +724,9 @@
   "share": "yes",
   "conditions": "Distributed free or at cost; acknowledge source; excludes items WEDC took from other publications; WEDC asks for copies of materials that reuse it. Loughborough's repository reportedly lists these guides as CC BY-NC-ND 4.0 (search listing only; repository page returned 403). Check each guide's own notice.",
   "download": "https://wedc-knowledge.lboro.ac.uk/resources/booklets/G028-Latrine-superstructures-online.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF (one booklet per guide)",
   "sizeMB": 2.4,
   "lcc": null,
@@ -659,7 +736,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.5
+   "seconds": 0.7
   }
  },
  {
@@ -681,6 +758,9 @@
   "share": "yes",
   "conditions": "Acknowledgment appreciated. The manual itself has no copyright notice; some photos are credited to third parties.",
   "download": "https://www.twdb.texas.gov/publications/brochures/conservation/doc/RainwaterHarvestingManual_3rdedition.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 2.6,
   "lcc": null,
@@ -690,7 +770,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.4
+   "seconds": 0.5
   }
  },
  {
@@ -712,6 +792,9 @@
   "share": "unclear",
   "conditions": "Meant for fire-department outreach and distribution at local events; the guide carries no copyright or licence statement (only FEMA/AFG grant and USDA notices); site footer '© 2026 International Fire Chiefs Association'. IAFC's terms of use could not be found. wildlandfirersg.org failed with a self-signed TLS certificate.",
   "download": "https://www.iafc.org/wp-content/uploads/2026/09/rsg-eag-v9.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 2.5,
   "lcc": null,
@@ -738,6 +821,9 @@
   "share": "no",
   "conditions": "2022 edition is sold in print (CSTI online store) and offered as a free mobile app; no free PDF. The US Fire Administration hosts an older June 2016 ICS 420-1 PDF (https://www.usfa.fema.gov/downloads/pdf/publications/field_operations_guide.pdf, 2.7 MB) used with FIRESCOPE's thanks; its reuse terms were not checked.",
   "download": null,
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "Print booklet; mobile app",
   "sizeMB": null,
   "lcc": null,
@@ -764,6 +850,9 @@
   "share": "no",
   "conditions": "No licence, terms of use or offline download found on the page; only a 'Purpose & Liability Statement'.",
   "download": null,
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "Website",
   "sizeMB": null,
   "lcc": null,
@@ -791,6 +880,9 @@
   "share": "yes",
   "conditions": "Attribution and share-alike. Licence read through mdwiki.org's API (the wiki page itself returned 403). MDWiki hosts 577 local files; 3 are tagged non-free ('Category:All non-free media': Factor VIII concentrate packaging photo, My abscessus.jpg, Trachoma-prevalence-decline-africa-1.jpg). Whether the ZIM includes them was not checked. A second ZIM, mdwiki_en_all_2025-11, is listed at about 10.75 GB.",
   "download": "https://download.kiwix.org/zim/other/mdwiki_en_all_maxi_2025-11.zim",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "ZIM",
   "sizeMB": 2303,
   "lcc": null,
@@ -800,7 +892,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 1.4,
+   "seconds": 1.5,
    "final": "https://wi.mirror.driftle.ss/kiwix/zim/other/mdwiki_en_all_maxi_2025-11.zim"
   }
  },
@@ -823,6 +915,9 @@
   "share": "no",
   "conditions": "WHO's copyright page: 'The use of WHO materials that are not available under the CC BY-NC-SA 3.0 IGO licence is subject to permission being granted by WHO.' The IRIS record carries no rights metadata.",
   "download": "https://iris.who.int/server/api/core/bitstreams/e7e129fb-b306-496d-84a5-67bb70abc130/content",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 1.5,
   "lcc": null,
@@ -855,6 +950,9 @@
   "share": "no",
   "conditions": "Briefs are free 'Open Access' PDF downloads, but the 2012 Metalworking brief carries no licence or permission text (only an address block). Some third-party items in the same series carry their own terms (e.g. a 2024 solar-oven book by S. Carlsen: 'can be distributed and copied free of charge, as long as it is in pdf-format'), so a per-item check could clear individual titles. infohub.practicalaction.org (the file host) refused automated requests (HTTP 403).",
   "download": "https://practicalactionpublishing.com/book/3103/download?type=download",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 0.4,
   "lcc": null,
@@ -883,6 +981,9 @@
   "share": "yes",
   "conditions": "Attribution and share-alike; pages or files marked otherwise are excluded ('unless otherwise noted'). The archive.org item page labels the 2019 ZIM 'Attribution 4.0 International' (differs from the wiki's own BY-SA/GFDL; follow the wiki's terms). The only public ZIM is from August 2019 and stale; a current copy would have to be built on the PC from the live wiki. Much of the wiki is working design notes, not reviewed reference text.",
   "download": "https://archive.org/download/osewiki_en_all_2019-08/osewiki_en_all_2019-08.zim",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "ZIM",
   "sizeMB": 2800,
   "lcc": null,
@@ -892,7 +993,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 2.9,
+   "seconds": 7.0,
    "final": "https://dn721205.ca.archive.org/0/items/osewiki_en_all_2019-08/osewiki_en_all_2019-08.zim"
   }
  },
@@ -915,6 +1016,9 @@
   "share": "unclear",
   "conditions": "Every request to solarcooking.fandom.com (pages, ?action=raw, api.php siteinfo) returned HTTP 402, so the wiki's footer licence could not be read today; SCI's own wiki landing page shows no licence text. No ZIM in the Kiwix catalog (searches 'solar' and 'cooking') and no dump found.",
   "download": null,
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "web wiki",
   "sizeMB": null,
   "lcc": null,
@@ -950,6 +1054,9 @@
   "share": "unclear",
   "conditions": "The collection republishes third-party documents (FAO, GTZ, VITA, Peace Corps, ILO, WHO, Hesperian, SKAT, IIRR and others), each under its original terms; FAO's are 'All rights reserved'. The copyright status of the content is not stated anywhere seen. Only per-document vetting could clear parts (e.g. Peace Corps items are US government works).",
   "download": "https://lb.download.kiwix.org/zim/zimit/cd3wdproject.org_en_all_2026-11.zim.meta4",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "ZIM (zimit crawl)",
   "sizeMB": 573,
   "lcc": null,
@@ -976,6 +1083,9 @@
   "share": "yes",
   "conditions": "Non-commercial use only; no derivatives (pass the PDF on whole and unchanged); credit the Coalition. The landing page still shows an older 'Copyright® 2021' line; the licence above is on the 9th-edition PDF's copyright page (read from the first 2 MB of the 7.4 MB file).",
   "download": "https://honeybeehealthcoalition.org/wp-content/uploads/2026/08/Tools-for-Varroa-Management-Guide-9th-Edition.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 7.4,
   "lcc": null,
@@ -1007,6 +1117,9 @@
   "share": "no",
   "conditions": "Guides are free PDF downloads with no price shown, but no licence or permission to redistribute is given; written permission from Tillers would be needed.",
   "download": "https://tillersinternational.org/wp-content/uploads/2025/01/ImprovingOxYokesTechGuide.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 2.4,
   "lcc": null,
@@ -1033,6 +1146,9 @@
   "share": "unclear",
   "conditions": "A 1934 US book is public domain only if its copyright was not renewed; that rests on the uploader's statement. Our own check of Stanford's renewal database hit a CAPTCHA and was not done. Editions published 1930 or earlier are public domain in the US outright, but no free copy of one was found: not on Project Gutenberg (GUTINDEX.ALL of 13 Nov 2026), and archive.org's other copies (1941, 1958, 1966) are lending-only. Files: PDF 257 MB, 'PDF with text' 12.1 MB.",
   "download": "https://archive.org/details/how_to_run_a_lathe_1934",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF (scan)",
   "sizeMB": 12.1,
   "lcc": null,
@@ -1059,6 +1175,9 @@
   "share": "yes",
   "conditions": "Public domain in the USA; check local law elsewhere. Held in Kiwix ZIM gutenberg_en_lcc-t.",
   "download": "https://gutenberg.pglaf.org/cache/epub/76925/",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "HTML/EPUB/text (Project Gutenberg)",
   "sizeMB": null,
   "lcc": "TT",
@@ -1090,6 +1209,9 @@
   "share": "yes",
   "conditions": "Public domain in the USA; check local law elsewhere. Held in Kiwix ZIM gutenberg_en_lcc-t.",
   "download": "https://gutenberg.pglaf.org/cache/epub/48179/",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "HTML/EPUB/text (Project Gutenberg)",
   "sizeMB": null,
   "lcc": "TT",
@@ -1099,7 +1221,7 @@
   "link": {
    "status": "ok",
    "code": 200,
-   "seconds": 0.3
+   "seconds": 0.4
   }
  },
  {
@@ -1121,6 +1243,9 @@
   "share": "yes",
   "conditions": "No official Navy host found: Navy nonresident training courses moved to Navy e-Learning (login), and the navy.mil notice and netc.navy.mil refuse automated requests. Mirror only. The 2011 Module 1 also says 'NETPDTC is no longer responsible for the content accuracy of the NRTCs.' The distribution statement was read on Module 1 only; confirm on each module's cover at import. Most complete mirror: archive.org neetsmodules_202003, 24 of 24 modules, about 132 MB of PDFs.",
   "download": "https://archive.org/download/neetsmodules_202003",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF (24 files)",
   "sizeMB": 132,
   "lcc": null,
@@ -1130,7 +1255,7 @@
   "link": {
    "status": "ok",
    "code": 200,
-   "seconds": 0.8
+   "seconds": 6.6
   }
  },
  {
@@ -1152,6 +1277,9 @@
   "share": "yes",
   "conditions": "APD's technical-manual list shows 'There are 0 records.' without login (APD says it does not host TM files), so the Army has no public host. Public copies: everyspec (16.4 MB, W/ Change 1) and archive.org (17.2 MB scan; also a GPO depository microfiche scan, SuDoc D 101.11:9-8000/985, 146 MB), which shows the manual was released to the public. No restrictive marking was seen, but there is also no 'Distribution Statement A'; flag this for the owner.",
   "download": "https://archive.org/download/tm-9-8000-principles-of-automotive-vehicles-1985/TM9-8000_Principles_of_automotive_vehicles_1985.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF (scan)",
   "sizeMB": 18,
   "lcc": null,
@@ -1161,7 +1289,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 3.5,
+   "seconds": 1.1,
    "final": "https://dn720703.ca.archive.org/0/items/tm-9-8000-principles-of-automotive-vehicles-1985/TM9-8000_Principles_of_automotive_vehicles_1985.pdf"
   }
  },
@@ -1184,6 +1312,9 @@
   "share": "unclear",
   "conditions": "No official public host (nonresident courses moved to Navy e-Learning, login). archive.org holds only older editions: NAVEDTRA 14050 Construction Mechanic Advanced (1992), CM 3 & 2 (1978) and CM 1 & C (1975, 1982) via ERIC. The 'A' editions were not found on any public host.",
   "download": null,
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": null,
   "lcc": null,
@@ -1210,6 +1341,9 @@
   "share": "unclear",
   "conditions": "No official public host; the Navy Advancement Center's current Engineman bibliography was not reached. The 1957 and 1979 editions predate modern diesel practice.",
   "download": null,
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF (scan)",
   "sizeMB": null,
   "lcc": null,
@@ -1236,6 +1370,9 @@
   "share": "yes",
   "conditions": "The README says the repo \"holds the written documentation for the firmware, the clients, and the hardware\"; no separate content licence exists, and meshtastic.org's legal page only says \"Meshtastic software components are released under various licenses, see GitHub for details.\" Pass copies on with the GPL text and a pointer to the source. Use of the Meshtastic name is governed by the trademark section of the same legal page.",
   "download": "https://github.com/meshtastic/meshtastic",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "Website source repository (Markdown pages)",
   "sizeMB": null,
   "lcc": null,
@@ -1245,7 +1382,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.6
+   "seconds": 0.7
   }
  },
  {
@@ -1267,6 +1404,9 @@
   "share": "no",
   "conditions": "Extracts only with prior contact and credit; the copyright page gives both 2003-2021 and 2003-2017 dates.",
   "download": null,
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "web",
   "sizeMB": null,
   "lcc": null,
@@ -1294,6 +1434,9 @@
   "share": "no",
   "conditions": "nfpa.org pages render by script and WebFetch returned only headings; the terms above come from NFPA's own FAQ text in the search index. Even purchased PDFs are a licence to view electronically only.",
   "download": null,
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "online viewer",
   "sizeMB": null,
   "lcc": null,
@@ -1320,6 +1463,9 @@
   "share": "no",
   "conditions": "Reuse needs a case-by-case permission request.",
   "download": null,
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "web",
   "sizeMB": null,
   "lcc": null,
@@ -1347,6 +1493,9 @@
   "share": "yes",
   "conditions": "Copies must be \"distributed free or at cost - not for profit\"; commercial reproduction needs CVM's permission (vetbooks@cvm.org); credit CVM and the authors. Print $30 and Kindle $15 on Amazon per cvm.org; free PDF in English and Spanish on cvm.org. Copyright page read from the first 1.5 MB of the 10.3 MB PDF. Claude confirmed the permission text on p. 3 of the full PDF (10.3 MB, 426 pages) on 2026-12-03.",
   "download": "https://cvm.org/Files/Books/WTINAD%20English%20A4%20Oct%2023%202024.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 10.3,
   "lcc": null,
@@ -1356,7 +1505,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.3
+   "seconds": 0.2
   }
  },
  {
@@ -1380,6 +1529,9 @@
   "share": "no",
   "conditions": "cvm.org/books lists them as 'available for Free download' and suggests users \"Email free PDFs of animal husbandry books to overseas contacts\", but no licence was read: the files are 49-54 MB (over this check's 5 MB limit), the first 2 MB of 'Raising Healthy Rabbits' held no readable copyright text, and several '_2021' links on the page return 404. Same publisher's WTINAD grants free non-profit copying, so these are a strong lead. Claude read the copyright page of the full Rabbits PDF (49 MB, 110 pages) on 2026-12-03: all rights reserved, unlike WTINAD.",
   "download": "https://cvm.org/Files/Documents/Books/Book%20PDF's/download_Raising%20Healthy%20Rabbits.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 49,
   "lcc": null,
@@ -1406,6 +1558,9 @@
   "share": "no",
   "conditions": "Permission must be requested from FAO's Publications Division.",
   "download": null,
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "HTML",
   "sizeMB": null,
   "lcc": null,
@@ -1433,6 +1588,9 @@
   "share": "yes",
   "conditions": "Public domain in the USA; check local law elsewhere. LCC 'T' puts it in Kiwix ZIM gutenberg_en_lcc-t. Old formulas include hazardous chemistry; treat as historical reference, not instructions.",
   "download": "https://gutenberg.pglaf.org/cache/epub/53143/",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "HTML/EPUB/text (Project Gutenberg)",
   "sizeMB": null,
   "lcc": "T",
@@ -1442,7 +1600,7 @@
   "link": {
    "status": "ok",
    "code": 200,
-   "seconds": 0.3
+   "seconds": 0.4
   }
  },
  {
@@ -1464,6 +1622,9 @@
   "share": "unclear",
   "conditions": "Absent from Project Gutenberg's official index GUTINDEX.ALL (updated 13 Nov 2026): no title containing 'Farm Blacksmith' and no author Drew with this book. A Cornell Core Historical Literature of Agriculture scan (1901) appeared in search results but was not checked.",
   "download": null,
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": null,
   "sizeMB": null,
   "lcc": null,
@@ -1490,6 +1651,9 @@
   "share": "unclear",
   "conditions": "Absent from GUTINDEX.ALL (13 Nov 2026); the similar 'Rational Horse-Shoeing' (#22603) is a different book by John E. Russell. Search results point to a 1900 scan on archive.org (modernblacksmith03holm), not checked.",
   "download": null,
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": null,
   "sizeMB": null,
   "lcc": null,
@@ -1516,6 +1680,9 @@
   "share": "unclear",
   "conditions": "Absent from GUTINDEX.ALL (13 Nov 2026). Gutenberg does hold other forging texts: Googerty 'Practical forging and art smithing' (#69488, 1915, LCC TT) and Ilgen 'Forge Work' (#53854, LCC not checked). Search results point to a 1908 scan on archive.org (forgepracticeele00baco), not checked.",
   "download": null,
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": null,
   "sizeMB": null,
   "lcc": null,
@@ -1542,6 +1709,9 @@
   "share": "yes",
   "conditions": "Public domain in the USA; check local law elsewhere. In Kiwix ZIM gutenberg_en_lcc-t.",
   "download": "https://gutenberg.pglaf.org/cache/epub/40411/",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "HTML/EPUB/text (Project Gutenberg)",
   "sizeMB": null,
   "lcc": "TP",
@@ -1551,7 +1721,7 @@
   "link": {
    "status": "ok",
    "code": 200,
-   "seconds": 0.3
+   "seconds": 0.4
   }
  },
  {
@@ -1573,6 +1743,9 @@
   "share": "yes",
   "conditions": "Public domain in the USA; check local law elsewhere. LCC 'Z' puts it in Kiwix ZIM gutenberg_en_lcc-z, not lcc-t.",
   "download": "https://gutenberg.pglaf.org/cache/epub/26672/",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "HTML/EPUB/text (Project Gutenberg)",
   "sizeMB": null,
   "lcc": "Z",
@@ -1582,7 +1755,7 @@
   "link": {
    "status": "ok",
    "code": 200,
-   "seconds": 0.3
+   "seconds": 0.4
   }
  },
  {
@@ -1604,6 +1777,9 @@
   "share": "unclear",
   "conditions": "Absent from GUTINDEX.ALL (13 Nov 2026), including its volume titles (Plain Printing Types, Correct Composition, Modern Methods of Book Composition). Gutenberg holds De Vinne's 'The Invention of Printing' (#51034, history) and other printing manuals, e.g. MacKellar 'The American Printer' (#56817) and Gress 'The Art & Practice of Typography' (#54476), not checked further.",
   "download": null,
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": null,
   "sizeMB": null,
   "lcc": null,
@@ -1630,6 +1806,9 @@
   "share": "yes",
   "conditions": "Public domain in the USA; check local law elsewhere. In Kiwix ZIM gutenberg_en_lcc-t.",
   "download": "https://gutenberg.pglaf.org/cache/epub/21531/",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "HTML/EPUB/text (Project Gutenberg)",
   "sizeMB": null,
   "lcc": "TT",
@@ -1639,7 +1818,7 @@
   "link": {
    "status": "ok",
    "code": 200,
-   "seconds": 0.3
+   "seconds": 0.4
   }
  },
  {
@@ -1661,6 +1840,9 @@
   "share": "yes",
   "conditions": "Public domain in the USA; check local law elsewhere. In Kiwix ZIM gutenberg_en_lcc-t.",
   "download": "https://gutenberg.pglaf.org/cache/epub/71855/",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "HTML/EPUB/text (Project Gutenberg)",
   "sizeMB": null,
   "lcc": "TT",
@@ -1670,7 +1852,7 @@
   "link": {
    "status": "ok",
    "code": 200,
-   "seconds": 0.3
+   "seconds": 0.4
   }
  },
  {
@@ -1692,6 +1874,9 @@
   "share": "yes",
   "conditions": "Public domain in the USA; check local law elsewhere. In Kiwix ZIM gutenberg_en_lcc-t.",
   "download": "https://gutenberg.pglaf.org/cache/epub/20846/",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "HTML/EPUB/text (Project Gutenberg)",
   "sizeMB": null,
   "lcc": "TT",
@@ -1701,7 +1886,7 @@
   "link": {
    "status": "ok",
    "code": 200,
-   "seconds": 0.3
+   "seconds": 0.4
   }
  },
  {
@@ -1723,6 +1908,9 @@
   "share": "yes",
   "conditions": "Public domain in the USA; check local law elsewhere. LCC 'JF' puts it in Kiwix ZIM gutenberg_en_lcc-j. Do not confuse with #9097 'Robert's Rules of Order; Pocket Manual' (the earlier edition, first published 1876; also LCC JF).",
   "download": "https://gutenberg.pglaf.org/cache/epub/75990/",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "HTML/EPUB/text (Project Gutenberg)",
   "sizeMB": null,
   "lcc": "JF",
@@ -1754,6 +1942,9 @@
   "share": "yes",
   "conditions": "Public domain in the USA; check local law elsewhere. In Kiwix ZIM gutenberg_en_lcc-t. No hand-spinning manual was found on Gutenberg (index search for spinning, distaff, wool).",
   "download": "https://gutenberg.pglaf.org/cache/epub/31630/",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "HTML/EPUB/text (Project Gutenberg)",
   "sizeMB": null,
   "lcc": "TT",
@@ -1763,7 +1954,7 @@
   "link": {
    "status": "ok",
    "code": 200,
-   "seconds": 0.3
+   "seconds": 0.4
   }
  },
  {
@@ -1785,6 +1976,9 @@
   "share": "yes",
   "conditions": "Public domain in the USA; check local law elsewhere. In Kiwix ZIM gutenberg_en_lcc-t. Historic mordant recipes may use toxic metal salts.",
   "download": "https://gutenberg.pglaf.org/cache/epub/24076/",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "HTML/EPUB/text (Project Gutenberg)",
   "sizeMB": null,
   "lcc": "TP",
@@ -1794,7 +1988,7 @@
   "link": {
    "status": "ok",
    "code": 200,
-   "seconds": 0.3
+   "seconds": 0.4
   }
  },
  {
@@ -1816,6 +2010,9 @@
   "share": "yes",
   "conditions": "Public domain in the USA; check local law elsewhere. In Kiwix ZIM gutenberg_en_lcc-t. Factory-scale; also on Gutenberg: Simmons and Appleton 'The Handbook of Soap Manufacture' (#21724, LCC not checked).",
   "download": "https://gutenberg.pglaf.org/cache/epub/34114/",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "HTML/EPUB/text (Project Gutenberg)",
   "sizeMB": null,
   "lcc": "TP",
@@ -1825,7 +2022,7 @@
   "link": {
    "status": "ok",
    "code": 200,
-   "seconds": 0.3
+   "seconds": 0.4
   }
  },
  {
@@ -1847,6 +2044,9 @@
   "share": "yes",
   "conditions": "Public domain in the USA; check local law elsewhere. In Kiwix ZIM gutenberg_en_lcc-t. Also on Gutenberg: Maple 'A Method of Tanning without Bark' (#57576, LCC not checked).",
   "download": "https://gutenberg.pglaf.org/cache/epub/56601/",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "HTML/EPUB/text (Project Gutenberg)",
   "sizeMB": null,
   "lcc": "TS",
@@ -1856,7 +2056,7 @@
   "link": {
    "status": "ok",
    "code": 200,
-   "seconds": 0.3
+   "seconds": 0.4
   }
  },
  {
@@ -1878,6 +2078,9 @@
   "share": "yes",
   "conditions": "Public domain in the USA; check local law elsewhere (Woodhouse died 1933). In Kiwix ZIM gutenberg_en_lcc-t. Also on Gutenberg: Hasluck 'Knotting and splicing ropes and cordage' (#70874) and 'The story of rope' (#71807), LCC not checked.",
   "download": "https://gutenberg.pglaf.org/cache/epub/77619/",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "HTML/EPUB/text (Project Gutenberg)",
   "sizeMB": null,
   "lcc": "TS",
@@ -1887,7 +2090,7 @@
   "link": {
    "status": "ok",
    "code": 200,
-   "seconds": 0.3
+   "seconds": 0.4
   }
  },
  {
@@ -1909,6 +2112,9 @@
   "share": "yes",
   "conditions": "Public domain in the USA; check local law elsewhere. In Kiwix ZIM gutenberg_en_lcc-t. Safety-focused; Gutenberg has no general foundry/moulding manual (index search for foundry, moulding, pattern-making, casting found only this and 'Die Casting' #53064).",
   "download": "https://gutenberg.pglaf.org/cache/epub/77246/",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "HTML/EPUB/text (Project Gutenberg)",
   "sizeMB": null,
   "lcc": "TS",
@@ -1918,7 +2124,7 @@
   "link": {
    "status": "ok",
    "code": 200,
-   "seconds": 0.3
+   "seconds": 0.4
   }
  },
  {
@@ -1940,6 +2146,9 @@
   "share": "yes",
   "conditions": "Public domain in the USA; check local law elsewhere. In Kiwix ZIM gutenberg_en_lcc-t.",
   "download": "https://gutenberg.pglaf.org/cache/epub/64281/",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "HTML/EPUB/text (Project Gutenberg)",
   "sizeMB": null,
   "lcc": "TP",
@@ -1949,7 +2158,7 @@
   "link": {
    "status": "ok",
    "code": 200,
-   "seconds": 0.3
+   "seconds": 0.4
   }
  },
  {
@@ -1971,6 +2180,9 @@
   "share": "yes",
   "conditions": "Public domain in the USA; check local law elsewhere. In Kiwix ZIM gutenberg_en_lcc-t. Lamp-working of glass, not glass making from sand; Gutenberg also has Frary 'Laboratory Manual of Glass-Blowing' (#30066) and Bolas (#32962), LCC not checked.",
   "download": "https://gutenberg.pglaf.org/cache/epub/55266/",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "HTML/EPUB/text (Project Gutenberg)",
   "sizeMB": null,
   "lcc": "TP",
@@ -1980,7 +2192,7 @@
   "link": {
    "status": "ok",
    "code": 200,
-   "seconds": 0.3
+   "seconds": 0.4
   }
  },
  {
@@ -2002,6 +2214,9 @@
   "share": "yes",
   "conditions": "Public domain in the USA; check local law elsewhere. In Kiwix ZIM gutenberg_en_lcc-t. Early-1900s stationary engines; principles only.",
   "download": "https://gutenberg.pglaf.org/cache/epub/27286/",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "HTML/EPUB/text (Project Gutenberg)",
   "sizeMB": null,
   "lcc": "TJ",
@@ -2011,7 +2226,7 @@
   "link": {
    "status": "ok",
    "code": 200,
-   "seconds": 0.3
+   "seconds": 0.4
   }
  },
  {
@@ -2033,6 +2248,9 @@
   "share": "yes",
   "conditions": "Public domain in the USA; check local law elsewhere. LCC 'TL' is still class T, so Kiwix ZIM gutenberg_en_lcc-t. Early-automobile technology; also on Gutenberg: Scholl 'The automobile owner's guide' (#69375), Whitman 'Tractor Principles' (#67569), LCC not checked.",
   "download": "https://gutenberg.pglaf.org/cache/epub/70194/",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "HTML/EPUB/text (Project Gutenberg)",
   "sizeMB": null,
   "lcc": "TL",
@@ -2042,7 +2260,7 @@
   "link": {
    "status": "ok",
    "code": 200,
-   "seconds": 0.3
+   "seconds": 0.4
   }
  },
  {
@@ -2064,6 +2282,9 @@
   "share": "yes",
   "conditions": "",
   "download": "https://jts.health.mil/assets/docs/cpgs/K9_Wound_Management_CPG_c14_18_Dec_2025.pdf (one PDF per CPG, all linked from the CPG page)",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 0.5,
   "lcc": null,
@@ -2095,6 +2316,9 @@
   "share": "yes",
   "conditions": "",
   "download": "https://ask.ifas.ufl.edu/publication/PS044/pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 0.6,
   "lcc": null,
@@ -2104,7 +2328,7 @@
   "link": {
    "status": "ok",
    "code": 200,
-   "seconds": 0.8
+   "seconds": 0.9
   }
  },
  {
@@ -2126,6 +2350,9 @@
   "share": "yes",
   "conditions": "",
   "download": "https://ask.ifas.ufl.edu/publication/VM275/pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 1.6,
   "lcc": null,
@@ -2135,7 +2362,7 @@
   "link": {
    "status": "ok",
    "code": 200,
-   "seconds": 0.7
+   "seconds": 0.9
   }
  },
  {
@@ -2157,6 +2384,9 @@
   "share": "unclear",
   "conditions": "",
   "download": "https://www.extension.purdue.edu/extmedia/AS/AS-595-commonDiseases.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 0.6,
   "lcc": null,
@@ -2188,6 +2418,9 @@
   "share": "unclear",
   "conditions": "",
   "download": "https://pods.okstate.edu/fact-sheets/E-1006pod2018.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 1.6,
   "lcc": null,
@@ -2197,7 +2430,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.3
+   "seconds": 0.4
   }
  },
  {
@@ -2219,6 +2452,9 @@
   "share": "yes",
   "conditions": "",
   "download": "https://assets.publishing.service.gov.uk/media/67add50fa1d2c59f9ba29aa9/disease-smallholder-pet-pig.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 0.15,
   "lcc": null,
@@ -2251,6 +2487,9 @@
   "share": "no",
   "conditions": "",
   "download": null,
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "Print book",
   "sizeMB": null,
   "lcc": null,
@@ -2277,6 +2516,9 @@
   "share": "unclear",
   "conditions": "",
   "download": null,
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": null,
   "sizeMB": null,
   "lcc": null,
@@ -2304,6 +2546,9 @@
   "share": "yes",
   "conditions": "",
   "download": "https://publications.mgcafe.uky.edu/sites/publications.ca.uky.edu/files/ID108.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 4.3,
   "lcc": null,
@@ -2313,7 +2558,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.3
+   "seconds": 0.4
   }
  },
  {
@@ -2336,6 +2581,9 @@
   "share": "yes",
   "conditions": "",
   "download": "https://ask.ifas.ufl.edu/publication/VM272/pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 0.6,
   "lcc": null,
@@ -2345,7 +2593,7 @@
   "link": {
    "status": "ok",
    "code": 200,
-   "seconds": 0.7
+   "seconds": 0.8
   }
  },
  {
@@ -2367,6 +2615,9 @@
   "share": "yes",
   "conditions": "",
   "download": "https://bookstore.ksre.ksu.edu/download/processing-farm-raised-poultry_EP71",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 0.07,
   "lcc": null,
@@ -2376,7 +2627,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.6
+   "seconds": 0.5
   }
  },
  {
@@ -2398,6 +2649,9 @@
   "share": "yes",
   "conditions": "",
   "download": "https://pubs.ext.vt.edu/content/dam/pubs_ext_vt_edu/APSC/apsc-202/APSC-202.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF / web page",
   "sizeMB": null,
   "lcc": null,
@@ -2407,7 +2661,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.8,
+   "seconds": 0.9,
    "final": "https://www.pubs.ext.vt.edu/content/dam/pubs_ext_vt_edu/APSC/apsc-202/APSC-202.pdf"
   }
  },
@@ -2430,6 +2684,9 @@
   "share": "unclear",
   "conditions": "",
   "download": "https://wpcdn.web.wsu.edu/extension/uploads/sites/39/2020/07/HomeProcessingSheepandGoatMeat07.30.2020.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 9.0,
   "lcc": null,
@@ -2462,6 +2719,9 @@
   "share": "unclear",
   "conditions": "",
   "download": "https://extension.oregonstate.edu/sites/extd8/files/catalog/auto/EM9011.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 0.84,
   "lcc": null,
@@ -2471,7 +2731,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.3
+   "seconds": 0.4
   }
  },
  {
@@ -2493,6 +2753,9 @@
   "share": "unclear",
   "conditions": "",
   "download": null,
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "Web page (PDF download offered)",
   "sizeMB": null,
   "lcc": null,
@@ -2502,7 +2765,7 @@
   "link": {
    "status": "ok",
    "code": 200,
-   "seconds": 0.3
+   "seconds": 0.4
   }
  },
  {
@@ -2524,6 +2787,9 @@
   "share": "yes",
   "conditions": "",
   "download": "https://www.gutenberg.org/ebooks/62859 (pork; non-issuer copy)",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "HTML/EPUB (Project Gutenberg)",
   "sizeMB": null,
   "lcc": null,
@@ -2550,6 +2816,9 @@
   "share": "yes",
   "conditions": "",
   "download": "https://extension.msstate.edu/sites/default/files/document/2026-02/P4173_web.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 0.11,
   "lcc": null,
@@ -2559,7 +2828,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.3
+   "seconds": 0.4
   }
  },
  {
@@ -2581,6 +2850,9 @@
   "share": "unclear",
   "conditions": "",
   "download": "https://www.uaf.edu/ces/publications/database/food/files/pdfs/FNH-00105-Wild-Strawberries.ADA.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 0.47,
   "lcc": null,
@@ -2612,6 +2884,9 @@
   "share": "no",
   "conditions": "",
   "download": null,
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "Print book",
   "sizeMB": null,
   "lcc": null,
@@ -2638,6 +2913,9 @@
   "share": "yes",
   "conditions": "",
   "download": "https://research.fs.usda.gov/download/treesearch/36175.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 3.05,
   "lcc": null,
@@ -2647,7 +2925,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.8
+   "seconds": 0.6
   }
  },
  {
@@ -2669,6 +2947,9 @@
   "share": "yes",
   "conditions": "",
   "download": "https://research.fs.usda.gov/download/treesearch/3075.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 19.13,
   "lcc": null,
@@ -2678,7 +2959,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.6
+   "seconds": 0.5
   }
  },
  {
@@ -2700,6 +2981,9 @@
   "share": "unclear",
   "conditions": "",
   "download": null,
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": null,
   "sizeMB": null,
   "lcc": null,
@@ -2727,6 +3011,9 @@
   "share": "yes",
   "conditions": "",
   "download": "https://www.ars.usda.gov/ARSUserFiles/oc/np/PoisonousPlants/PoisonousPlants.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 4.33,
   "lcc": null,
@@ -2736,7 +3023,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.4
+   "seconds": 0.5
   }
  },
  {
@@ -2759,6 +3046,9 @@
   "share": "unclear",
   "conditions": "",
   "download": "https://publications.mgcafe.uky.edu/sites/publications.ca.uky.edu/files/ID2-Guide-to-Plants-of-Kentucky-Potentially-Poisonous-to-Livestock-Remediated.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 23.2,
   "lcc": null,
@@ -2791,6 +3081,9 @@
   "share": "yes",
   "conditions": "",
   "download": "https://ask.ifas.ufl.edu/publication/EP648/pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 7.5,
   "lcc": null,
@@ -2800,7 +3093,7 @@
   "link": {
    "status": "ok",
    "code": 200,
-   "seconds": 0.7
+   "seconds": 0.9
   }
  },
  {
@@ -2823,6 +3116,9 @@
   "share": "yes",
   "conditions": "",
   "download": null,
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "Web page",
   "sizeMB": null,
   "lcc": null,
@@ -2832,7 +3128,7 @@
   "link": {
    "status": "blocked",
    "code": 403,
-   "seconds": 16.0
+   "seconds": 0.2
   }
  },
  {
@@ -2855,6 +3151,9 @@
   "share": "yes",
   "conditions": "",
   "download": "https://www.fda.gov/media/83271/download",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 5.25,
   "lcc": null,
@@ -2886,6 +3185,9 @@
   "share": "yes",
   "conditions": "",
   "download": "https://ask.ifas.ufl.edu/publication/PP324/pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 2.38,
   "lcc": null,
@@ -2895,7 +3197,7 @@
   "link": {
    "status": "ok",
    "code": 200,
-   "seconds": 0.7
+   "seconds": 0.6
   }
  },
  {
@@ -2917,6 +3219,9 @@
   "share": "unclear",
   "conditions": "",
   "download": "https://plantpathology.mgcafe.uky.edu/files/ppfs-gen-14.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 1.48,
   "lcc": null,
@@ -2948,6 +3253,9 @@
   "share": "unclear",
   "conditions": "",
   "download": null,
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "Web page",
   "sizeMB": null,
   "lcc": null,
@@ -2957,7 +3265,7 @@
   "link": {
    "status": "ok",
    "code": 200,
-   "seconds": 1.3
+   "seconds": 0.4
   }
  },
  {
@@ -2979,6 +3287,9 @@
   "share": "unclear",
   "conditions": "",
   "download": "https://sanweb.lib.msu.edu/DMC/extension_publications/e2777/E2777-2002.PDF",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 10.0,
   "lcc": null,
@@ -3005,6 +3316,9 @@
   "share": "unclear",
   "conditions": "",
   "download": "https://www1.agric.gov.ab.ca/$department/deptdocs.nsf/all/agdex15198/$file/farm-fuel-storage.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 1.7,
   "lcc": null,
@@ -3036,6 +3350,9 @@
   "share": "unclear",
   "conditions": "",
   "download": null,
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "Web page",
   "sizeMB": null,
   "lcc": null,
@@ -3045,7 +3362,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.2
+   "seconds": 0.7
   }
  },
  {
@@ -3067,6 +3384,9 @@
   "share": "unclear",
   "conditions": "",
   "download": "https://extension.umaine.edu/publications/wp-content/uploads/sites/52/2020/03/2290_updated2020.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 0.19,
   "lcc": null,
@@ -3076,7 +3396,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.4
+   "seconds": 0.5
   }
  },
  {
@@ -3098,6 +3418,9 @@
   "share": "unclear",
   "conditions": "",
   "download": null,
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": null,
   "sizeMB": null,
   "lcc": null,
@@ -3124,6 +3447,9 @@
   "share": "unclear",
   "conditions": "",
   "download": "https://extension.oregonstate.edu/sites/extd8/files/catalog/auto/PNW517.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 1.31,
   "lcc": null,
@@ -3133,7 +3459,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.3
+   "seconds": 0.4
   }
  },
  {
@@ -3155,6 +3481,9 @@
   "share": "yes",
   "conditions": "",
   "download": "https://bookstore.ksre.ksu.edu/pubs/MF2176.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 0.49,
   "lcc": null,
@@ -3187,6 +3516,9 @@
   "share": "unclear",
   "conditions": "",
   "download": "https://www.ndsu.edu/agriculture/sites/default/files/2022-09/fn125_0.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 0.7,
   "lcc": null,
@@ -3196,7 +3528,7 @@
   "link": {
    "status": "ok",
    "code": 200,
-   "seconds": 0.4
+   "seconds": 0.5
   }
  },
  {
@@ -3218,6 +3550,9 @@
   "share": "unclear",
   "conditions": "",
   "download": null,
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": null,
   "sizeMB": null,
   "lcc": null,
@@ -3244,6 +3579,9 @@
   "share": "yes",
   "conditions": "",
   "download": "https://nchfp.uga.edu/papers/guide/INTRO_HomeCanrev0715.pdf plus GUIDE01_HomeCan_rev0715.pdf ... GUIDE07_HomeCan_rev0715.pdf in the same folder",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF (8 files)",
   "sizeMB": null,
   "lcc": null,
@@ -3275,6 +3613,9 @@
   "share": "no",
   "conditions": "",
   "download": null,
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "Web site",
   "sizeMB": null,
   "lcc": null,
@@ -3301,6 +3642,9 @@
   "share": "no",
   "conditions": "",
   "download": null,
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "Print book",
   "sizeMB": null,
   "lcc": null,
@@ -3331,6 +3675,9 @@
   "share": "yes",
   "conditions": "Images and other files carry their own licences (Terms of Use: \"Non-text media on the Projects are available under a variety of different licenses\"). Attribution + share-alike. Terms in effect since 2023-06-07; project rights info re-read from each wiki's API today. English Wikipedia also uses some non-free (fair-use) files: \"Non-free content can be used on Wikipedia in certain cases\" and it tells re-users not to rely on its assurances (Wikipedia:Non-free_content). The nopic/mini ZIMs avoid the image question. Sizes/dates are the Kiwix catalog values in gaps.json (read 2026-12-03), not re-checked here.",
   "download": "https://library.kiwix.org/",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "ZIM",
   "sizeMB": 52691,
   "lcc": null,
@@ -3340,7 +3687,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 1.0,
+   "seconds": 1.1,
    "final": "https://browse.library.kiwix.org/"
   }
  },
@@ -3364,6 +3711,9 @@
   "share": "yes",
   "conditions": "Images and other files carry their own licences (Terms of Use: \"Non-text media on the Projects are available under a variety of different licenses\"). Attribution + share-alike. Terms in effect since 2023-06-07; project rights info re-read from each wiki's API today. Sizes/dates are the Kiwix catalog values in gaps.json (read 2026-12-03), not re-checked here.",
   "download": "https://library.kiwix.org/",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "ZIM",
   "sizeMB": 14848,
   "lcc": null,
@@ -3373,7 +3723,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 1.0,
+   "seconds": 1.1,
    "final": "https://browse.library.kiwix.org/"
   }
  },
@@ -3397,6 +3747,9 @@
   "share": "yes",
   "conditions": "Images and other files carry their own licences (Terms of Use: \"Non-text media on the Projects are available under a variety of different licenses\"). Attribution + share-alike. Terms in effect since 2023-06-07; project rights info re-read from each wiki's API today. Sizes/dates are the Kiwix catalog values in gaps.json (read 2026-12-03), not re-checked here.",
   "download": "https://library.kiwix.org/",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "ZIM",
   "sizeMB": 3545,
   "lcc": null,
@@ -3406,7 +3759,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 1.0,
+   "seconds": 1.1,
    "final": "https://browse.library.kiwix.org/"
   }
  },
@@ -3431,6 +3784,9 @@
   "share": "yes",
   "conditions": "Wikisource says the copyright laws that apply are primarily those of the United States. User contributions CC BY-SA 4.0 (+GFDL). Sizes/dates are the Kiwix catalog values in gaps.json (read 2026-12-03), not re-checked here.",
   "download": "https://library.kiwix.org/",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "ZIM",
   "sizeMB": 3906,
   "lcc": null,
@@ -3440,7 +3796,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 1.0,
+   "seconds": 1.1,
    "final": "https://browse.library.kiwix.org/"
   }
  },
@@ -3463,6 +3819,9 @@
   "share": "yes",
   "conditions": "Images and other files carry their own licences (Terms of Use: \"Non-text media on the Projects are available under a variety of different licenses\"). Attribution + share-alike. Terms in effect since 2023-06-07; project rights info re-read from each wiki's API today. Sizes/dates are the Kiwix catalog values in gaps.json (read 2026-12-03), not re-checked here.",
   "download": "https://library.kiwix.org/",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "ZIM",
   "sizeMB": 1615,
   "lcc": null,
@@ -3472,7 +3831,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 1.0,
+   "seconds": 1.1,
    "final": "https://browse.library.kiwix.org/"
   }
  },
@@ -3495,6 +3854,9 @@
   "share": "yes",
   "conditions": "Images and other files carry their own licences (Terms of Use: \"Non-text media on the Projects are available under a variety of different licenses\"). Attribution + share-alike. Terms in effect since 2023-06-07; project rights info re-read from each wiki's API today. Sizes/dates are the Kiwix catalog values in gaps.json (read 2026-12-03), not re-checked here.",
   "download": "https://library.kiwix.org/",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "ZIM",
   "sizeMB": 272,
   "lcc": null,
@@ -3504,7 +3866,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 1.0,
+   "seconds": 1.1,
    "final": "https://browse.library.kiwix.org/"
   }
  },
@@ -3528,6 +3890,9 @@
   "share": "yes",
   "conditions": "Attribution + share-alike. Vikidia's wiki pages (Main_Page, Vikidia:Copyrights) refused automated reads (HTTP 403); the licence comes from the site API. Image licences not checked. Sizes/dates are the Kiwix catalog values in gaps.json (read 2026-12-03), not re-checked here.",
   "download": "https://library.kiwix.org/",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "ZIM",
   "sizeMB": 11,
   "lcc": null,
@@ -3537,7 +3902,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 1.0,
+   "seconds": 1.1,
    "final": "https://browse.library.kiwix.org/"
   }
  },
@@ -3561,6 +3926,9 @@
   "share": "no",
   "conditions": "LibreTexts labels these pages 'CK-12 License' and links that label to the CK-12 Curriculum Materials License (last updated 2021-02-16): educational purposes only, revocable, no AI training, no automated derivative content, no redistribution by aggregators in offline services. Introductory Chemistry (LibreTexts) in the Chemistry bookshelf is 79.1% (151 pages) CK-12 License; a sampled K12 page carries tag license:ck12. Some chemistry figures are marked used by permission ('may not be further reproduced, distributed...'). The ZIMs were not opened, so page counts inside them are not known.",
   "download": "https://library.kiwix.org/",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "ZIM",
   "sizeMB": null,
   "lcc": null,
@@ -3570,7 +3938,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 1.0,
+   "seconds": 1.1,
    "final": "https://browse.library.kiwix.org/"
   }
  },
@@ -3597,6 +3965,9 @@
   "share": "unclear",
   "conditions": "No site-wide LibreTexts licensing policy could be found: libretexts.org/terms-of-service and /legal return 404, and libretexts.org/terms is an online-shop sales template. Licences are set page by page (each book has a 'Detailed Licensing' page). LibreTexts says nothing found about redistributing the Kiwix ZIMs. The same CK-12 and used-by-permission problems seen in the K12 and Chemistry libraries may occur here; not audited.",
   "download": "https://library.kiwix.org/",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "ZIM",
   "sizeMB": null,
   "lcc": null,
@@ -3606,7 +3977,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 1.0,
+   "seconds": 1.1,
    "final": "https://browse.library.kiwix.org/"
   }
  },
@@ -3629,6 +4000,9 @@
   "share": "yes",
   "conditions": "NOT CC BY: OpenStax's CMS lists this book as \"Creative Commons Attribution-NonCommercial-ShareAlike License\" 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/); only retired editions are listed as CC BY 4.0. Still shareable: non-commercial use only, attribution (OpenStax, book title, link to the free version), and adaptations, including card text derived from it, must be CC BY-NC-SA. Do not put it on a kit that is sold.",
   "download": "https://assets.openstax.org/oscms-prodcms/media/documents/anatomy-and-physiology-2e_-_WEB.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 476.3,
   "lcc": null,
@@ -3638,7 +4012,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.3
+   "seconds": 0.1
   }
  },
  {
@@ -3660,6 +4034,9 @@
   "share": "yes",
   "conditions": "NOT CC BY: OpenStax's CMS lists this book as \"Creative Commons Attribution-NonCommercial-ShareAlike License\" 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/); only retired editions are listed as CC BY 4.0. Still shareable: non-commercial use only, attribution (OpenStax, book title, link to the free version), and adaptations, including card text derived from it, must be CC BY-NC-SA. Do not put it on a kit that is sold.",
   "download": "https://assets.openstax.org/oscms-prodcms/media/documents/microbiology_-_WEB.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 332.9,
   "lcc": null,
@@ -3691,6 +4068,9 @@
   "share": "yes",
   "conditions": "NOT CC BY: OpenStax's CMS lists this book as \"Creative Commons Attribution-NonCommercial-ShareAlike License\" 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/); only retired editions are listed as CC BY 4.0. Still shareable: non-commercial use only, attribution (OpenStax, book title, link to the free version), and adaptations, including card text derived from it, must be CC BY-NC-SA. Do not put it on a kit that is sold.",
   "download": "https://assets.openstax.org/oscms-prodcms/media/documents/Biology-2e_-_WEB.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 401.3,
   "lcc": null,
@@ -3722,6 +4102,9 @@
   "share": "yes",
   "conditions": "NOT CC BY: OpenStax's CMS lists this book as \"Creative Commons Attribution-NonCommercial-ShareAlike License\" 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/); only retired editions are listed as CC BY 4.0. Still shareable: non-commercial use only, attribution (OpenStax, book title, link to the free version), and adaptations, including card text derived from it, must be CC BY-NC-SA. Do not put it on a kit that is sold.",
   "download": "https://assets.openstax.org/oscms-prodcms/media/documents/chemistry-2e_-_WEB.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 217.8,
   "lcc": null,
@@ -3753,6 +4136,9 @@
   "share": "yes",
   "conditions": "NOT CC BY: OpenStax's CMS lists this book as \"Creative Commons Attribution-NonCommercial-ShareAlike License\" 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/); only retired editions are listed as CC BY 4.0. Still shareable: non-commercial use only, attribution (OpenStax, book title, link to the free version), and adaptations, including card text derived from it, must be CC BY-NC-SA. Do not put it on a kit that is sold.",
   "download": "https://assets.openstax.org/oscms-prodcms/media/documents/college-physics-2e_-_WEB.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 263.5,
   "lcc": null,
@@ -3762,7 +4148,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.2
+   "seconds": 0.1
   }
  },
  {
@@ -3784,6 +4170,9 @@
   "share": "yes",
   "conditions": "NOT CC BY: OpenStax's CMS lists this book as \"Creative Commons Attribution-NonCommercial-ShareAlike License\" 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/); only retired editions are listed as CC BY 4.0. Still shareable: non-commercial use only, attribution (OpenStax, book title, link to the free version), and adaptations, including card text derived from it, must be CC BY-NC-SA. Do not put it on a kit that is sold.",
   "download": "https://assets.openstax.org/oscms-prodcms/media/documents/university-physics-volume-1_-_WEB.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 81.5,
   "lcc": null,
@@ -3793,7 +4182,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.1
+   "seconds": 0.3
   }
  },
  {
@@ -3815,6 +4204,9 @@
   "share": "yes",
   "conditions": "NOT CC BY: OpenStax's CMS lists this book as \"Creative Commons Attribution-NonCommercial-ShareAlike License\" 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/); only retired editions are listed as CC BY 4.0. Still shareable: non-commercial use only, attribution (OpenStax, book title, link to the free version), and adaptations, including card text derived from it, must be CC BY-NC-SA. Do not put it on a kit that is sold.",
   "download": "https://assets.openstax.org/oscms-prodcms/media/documents/university-physics-volume-2_-_WEB.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 63.8,
   "lcc": null,
@@ -3824,7 +4216,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.1
+   "seconds": 0.3
   }
  },
  {
@@ -3846,6 +4238,9 @@
   "share": "yes",
   "conditions": "NOT CC BY: OpenStax's CMS lists this book as \"Creative Commons Attribution-NonCommercial-ShareAlike License\" 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/); only retired editions are listed as CC BY 4.0. Still shareable: non-commercial use only, attribution (OpenStax, book title, link to the free version), and adaptations, including card text derived from it, must be CC BY-NC-SA. Do not put it on a kit that is sold.",
   "download": "https://assets.openstax.org/oscms-prodcms/media/documents/university-physics-volume-3_-_WEB.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 53.5,
   "lcc": null,
@@ -3855,7 +4250,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.1
+   "seconds": 0.2
   }
  },
  {
@@ -3877,6 +4272,9 @@
   "share": "yes",
   "conditions": "NOT CC BY: OpenStax's CMS lists this book as \"Creative Commons Attribution-NonCommercial-ShareAlike License\" 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/); only retired editions are listed as CC BY 4.0. Still shareable: non-commercial use only, attribution (OpenStax, book title, link to the free version), and adaptations, including card text derived from it, must be CC BY-NC-SA. Do not put it on a kit that is sold.",
   "download": "https://assets.openstax.org/oscms-prodcms/media/documents/prealgebra-2e_-_WEB.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 63.2,
   "lcc": null,
@@ -3886,7 +4284,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.1
+   "seconds": 0.2
   }
  },
  {
@@ -3908,6 +4306,9 @@
   "share": "yes",
   "conditions": "NOT CC BY: OpenStax's CMS lists this book as \"Creative Commons Attribution-NonCommercial-ShareAlike License\" 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/); only retired editions are listed as CC BY 4.0. Still shareable: non-commercial use only, attribution (OpenStax, book title, link to the free version), and adaptations, including card text derived from it, must be CC BY-NC-SA. Do not put it on a kit that is sold.",
   "download": "https://assets.openstax.org/oscms-prodcms/media/documents/elementary-algebra-2e_-_WEB.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 56.7,
   "lcc": null,
@@ -3917,7 +4318,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.3
+   "seconds": 0.1
   }
  },
  {
@@ -3939,6 +4340,9 @@
   "share": "yes",
   "conditions": "NOT CC BY: OpenStax's CMS lists this book as \"Creative Commons Attribution-NonCommercial-ShareAlike License\" 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/); only retired editions are listed as CC BY 4.0. Still shareable: non-commercial use only, attribution (OpenStax, book title, link to the free version), and adaptations, including card text derived from it, must be CC BY-NC-SA. Do not put it on a kit that is sold.",
   "download": "https://assets.openstax.org/oscms-prodcms/media/documents/intermediate-algebra-2e_-_WEB.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 81.0,
   "lcc": null,
@@ -3948,7 +4352,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.1
+   "seconds": 0.2
   }
  },
  {
@@ -3970,6 +4374,9 @@
   "share": "yes",
   "conditions": "NOT CC BY: OpenStax's CMS lists this book as \"Creative Commons Attribution-NonCommercial-ShareAlike License\" 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/); only retired editions are listed as CC BY 4.0. Still shareable: non-commercial use only, attribution (OpenStax, book title, link to the free version), and adaptations, including card text derived from it, must be CC BY-NC-SA. Do not put it on a kit that is sold.",
   "download": "https://assets.openstax.org/oscms-prodcms/media/documents/college-algebra-2e_-_WEB.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 84.2,
   "lcc": null,
@@ -3979,7 +4386,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.2
+   "seconds": 0.1
   }
  },
  {
@@ -4001,6 +4408,9 @@
   "share": "yes",
   "conditions": "NOT CC BY: OpenStax's CMS lists this book as \"Creative Commons Attribution-NonCommercial-ShareAlike License\" 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/); only retired editions are listed as CC BY 4.0. Still shareable: non-commercial use only, attribution (OpenStax, book title, link to the free version), and adaptations, including card text derived from it, must be CC BY-NC-SA. Do not put it on a kit that is sold.",
   "download": "https://assets.openstax.org/oscms-prodcms/media/documents/precalculus-2e_-_WEB.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 114.4,
   "lcc": null,
@@ -4010,7 +4420,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.3
+   "seconds": 0.1
   }
  },
  {
@@ -4032,6 +4442,9 @@
   "share": "yes",
   "conditions": "NOT CC BY: OpenStax's CMS lists this book as \"Creative Commons Attribution-NonCommercial-ShareAlike License\" 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/); only retired editions are listed as CC BY 4.0. Still shareable: non-commercial use only, attribution (OpenStax, book title, link to the free version), and adaptations, including card text derived from it, must be CC BY-NC-SA. Do not put it on a kit that is sold.",
   "download": "https://assets.openstax.org/oscms-prodcms/media/documents/calculus-volume-1_-_WEB.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 52.1,
   "lcc": null,
@@ -4063,6 +4476,9 @@
   "share": "yes",
   "conditions": "NOT CC BY: OpenStax's CMS lists this book as \"Creative Commons Attribution-NonCommercial-ShareAlike License\" 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/); only retired editions are listed as CC BY 4.0. Still shareable: non-commercial use only, attribution (OpenStax, book title, link to the free version), and adaptations, including card text derived from it, must be CC BY-NC-SA. Do not put it on a kit that is sold.",
   "download": "https://assets.openstax.org/oscms-prodcms/media/documents/calculus-volume-2_-_WEB.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 47.4,
   "lcc": null,
@@ -4072,7 +4488,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.1
+   "seconds": 0.3
   }
  },
  {
@@ -4094,6 +4510,9 @@
   "share": "yes",
   "conditions": "NOT CC BY: OpenStax's CMS lists this book as \"Creative Commons Attribution-NonCommercial-ShareAlike License\" 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/); only retired editions are listed as CC BY 4.0. Still shareable: non-commercial use only, attribution (OpenStax, book title, link to the free version), and adaptations, including card text derived from it, must be CC BY-NC-SA. Do not put it on a kit that is sold.",
   "download": "https://assets.openstax.org/oscms-prodcms/media/documents/calculus-volume-3_-_WEB.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 79.2,
   "lcc": null,
@@ -4103,7 +4522,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.1
+   "seconds": 0.2
   }
  },
  {
@@ -4125,6 +4544,9 @@
   "share": "yes",
   "conditions": "NOT CC BY: OpenStax's CMS lists this book as \"Creative Commons Attribution-NonCommercial-ShareAlike License\" 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/); only retired editions are listed as CC BY 4.0. Still shareable: non-commercial use only, attribution (OpenStax, book title, link to the free version), and adaptations, including card text derived from it, must be CC BY-NC-SA. Do not put it on a kit that is sold.",
   "download": "https://assets.openstax.org/oscms-prodcms/media/documents/introductory-statistics-2e_-_WEB.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 23.5,
   "lcc": null,
@@ -4134,7 +4556,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.3
+   "seconds": 0.1
   }
  },
  {
@@ -4156,6 +4578,9 @@
   "share": "yes",
   "conditions": "NOT CC BY: OpenStax's CMS lists this book as \"Creative Commons Attribution-NonCommercial-ShareAlike License\" 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/); only retired editions are listed as CC BY 4.0. Still shareable: non-commercial use only, attribution (OpenStax, book title, link to the free version), and adaptations, including card text derived from it, must be CC BY-NC-SA. Do not put it on a kit that is sold.",
   "download": "https://assets.openstax.org/oscms-prodcms/media/documents/US_History_-_WEB.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 136.4,
   "lcc": null,
@@ -4165,7 +4590,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.1
+   "seconds": 0.3
   }
  },
  {
@@ -4187,6 +4612,9 @@
   "share": "yes",
   "conditions": "NOT CC BY: OpenStax's CMS lists this book as \"Creative Commons Attribution-NonCommercial-ShareAlike License\" 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/); only retired editions are listed as CC BY 4.0. Still shareable: non-commercial use only, attribution (OpenStax, book title, link to the free version), and adaptations, including card text derived from it, must be CC BY-NC-SA. Do not put it on a kit that is sold.",
   "download": "https://assets.openstax.org/oscms-prodcms/media/documents/World_History_Volume_1-WEB.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 201.0,
   "lcc": null,
@@ -4196,7 +4624,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.1
+   "seconds": 0.3
   }
  },
  {
@@ -4218,6 +4646,9 @@
   "share": "yes",
   "conditions": "NOT CC BY: OpenStax's CMS lists this book as \"Creative Commons Attribution-NonCommercial-ShareAlike License\" 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/); only retired editions are listed as CC BY 4.0. Still shareable: non-commercial use only, attribution (OpenStax, book title, link to the free version), and adaptations, including card text derived from it, must be CC BY-NC-SA. Do not put it on a kit that is sold.",
   "download": "https://assets.openstax.org/oscms-prodcms/media/documents/World_History_Volume_2-WEB.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 132.7,
   "lcc": null,
@@ -4227,7 +4658,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.1
+   "seconds": 0.2
   }
  },
  {
@@ -4251,6 +4682,9 @@
   "share": "yes",
   "conditions": "NOT CC BY: OpenStax's CMS lists this book as \"Creative Commons Attribution-NonCommercial-ShareAlike License\" 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/); only retired editions are listed as CC BY 4.0. Still shareable: non-commercial use only, attribution (OpenStax, book title, link to the free version), and adaptations, including card text derived from it, must be CC BY-NC-SA. Do not put it on a kit that is sold. American Government 3e (the edition named in the request) is retired in OpenStax's CMS (listed CC BY 4.0, PDF still hosted, 156.3 MB); 4e (2025-07-23) is the current edition.",
   "download": "https://assets.openstax.org/oscms-prodcms/media/documents/American_Government_4e_-_WEB_eM2Tuqh.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 155.0,
   "lcc": null,
@@ -4260,7 +4694,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.2
+   "seconds": 0.1
   }
  },
  {
@@ -4282,6 +4716,9 @@
   "share": "yes",
   "conditions": "NOT CC BY: OpenStax's CMS lists this book as \"Creative Commons Attribution-NonCommercial-ShareAlike License\" 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/); only retired editions are listed as CC BY 4.0. Still shareable: non-commercial use only, attribution (OpenStax, book title, link to the free version), and adaptations, including card text derived from it, must be CC BY-NC-SA. Do not put it on a kit that is sold.",
   "download": "https://assets.openstax.org/oscms-prodcms/media/documents/principles-economics-3e_-_WEB.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 49.4,
   "lcc": null,
@@ -4291,7 +4728,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.2
+   "seconds": 0.1
   }
  },
  {
@@ -4311,6 +4748,9 @@
   "share": "yes",
   "conditions": "NOT CC BY: OpenStax's CMS lists this book as \"Creative Commons Attribution-NonCommercial-ShareAlike License\" 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/); only retired editions are listed as CC BY 4.0. Still shareable: non-commercial use only, attribution (OpenStax, book title, link to the free version), and adaptations, including card text derived from it, must be CC BY-NC-SA. Do not put it on a kit that is sold.",
   "download": "https://assets.openstax.org/oscms-prodcms/media/documents/Pharmacology-WEB.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 47.2,
   "lcc": null,
@@ -4320,7 +4760,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.3
+   "seconds": 0.1
   }
  },
  {
@@ -4340,6 +4780,9 @@
   "share": "yes",
   "conditions": "NOT CC BY: OpenStax's CMS lists this book as \"Creative Commons Attribution-NonCommercial-ShareAlike License\" 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/); only retired editions are listed as CC BY 4.0. Still shareable: non-commercial use only, attribution (OpenStax, book title, link to the free version), and adaptations, including card text derived from it, must be CC BY-NC-SA. Do not put it on a kit that is sold.",
   "download": "https://assets.openstax.org/oscms-prodcms/media/documents/Clinical-Nursing-Skills-WEB.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 95.7,
   "lcc": null,
@@ -4349,7 +4792,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.1
+   "seconds": 0.2
   }
  },
  {
@@ -4369,6 +4812,9 @@
   "share": "yes",
   "conditions": "NOT CC BY: OpenStax's CMS lists this book as \"Creative Commons Attribution-NonCommercial-ShareAlike License\" 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/); only retired editions are listed as CC BY 4.0. Still shareable: non-commercial use only, attribution (OpenStax, book title, link to the free version), and adaptations, including card text derived from it, must be CC BY-NC-SA. Do not put it on a kit that is sold.",
   "download": "https://assets.openstax.org/oscms-prodcms/media/documents/Fundamentals_of_Nursing_-_WEB.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 96.6,
   "lcc": null,
@@ -4378,7 +4824,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.2
+   "seconds": 0.1
   }
  },
  {
@@ -4398,6 +4844,9 @@
   "share": "yes",
   "conditions": "NOT CC BY: OpenStax's CMS lists this book as \"Creative Commons Attribution-NonCommercial-ShareAlike License\" 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/); only retired editions are listed as CC BY 4.0. Still shareable: non-commercial use only, attribution (OpenStax, book title, link to the free version), and adaptations, including card text derived from it, must be CC BY-NC-SA. Do not put it on a kit that is sold.",
   "download": "https://assets.openstax.org/oscms-prodcms/media/documents/Medical-Surgical_Nursing-WEB.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 72.8,
   "lcc": null,
@@ -4407,7 +4856,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.1
+   "seconds": 0.3
   }
  },
  {
@@ -4427,6 +4876,9 @@
   "share": "yes",
   "conditions": "NOT CC BY: OpenStax's CMS lists this book as \"Creative Commons Attribution-NonCommercial-ShareAlike License\" 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/); only retired editions are listed as CC BY 4.0. Still shareable: non-commercial use only, attribution (OpenStax, book title, link to the free version), and adaptations, including card text derived from it, must be CC BY-NC-SA. Do not put it on a kit that is sold.",
   "download": "https://assets.openstax.org/oscms-prodcms/media/documents/Maternal-Newborn_Nursing-WEB.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 60.8,
   "lcc": null,
@@ -4436,7 +4888,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.1
+   "seconds": 0.2
   }
  },
  {
@@ -4456,6 +4908,9 @@
   "share": "yes",
   "conditions": "NOT CC BY: OpenStax's CMS lists this book as \"Creative Commons Attribution-NonCommercial-ShareAlike License\" 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/); only retired editions are listed as CC BY 4.0. Still shareable: non-commercial use only, attribution (OpenStax, book title, link to the free version), and adaptations, including card text derived from it, must be CC BY-NC-SA. Do not put it on a kit that is sold.",
   "download": "https://assets.openstax.org/oscms-prodcms/media/documents/Psychiatric-Mental_Health_Nursing-WEB.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 28.7,
   "lcc": null,
@@ -4465,7 +4920,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.1
+   "seconds": 0.2
   }
  },
  {
@@ -4485,6 +4940,9 @@
   "share": "yes",
   "conditions": "NOT CC BY: OpenStax's CMS lists this book as \"Creative Commons Attribution-NonCommercial-ShareAlike License\" 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/); only retired editions are listed as CC BY 4.0. Still shareable: non-commercial use only, attribution (OpenStax, book title, link to the free version), and adaptations, including card text derived from it, must be CC BY-NC-SA. Do not put it on a kit that is sold.",
   "download": "https://assets.openstax.org/oscms-prodcms/media/documents/Nutrition_for_Nurses-WEB.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 31.6,
   "lcc": null,
@@ -4494,7 +4952,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.1
+   "seconds": 0.2
   }
  },
  {
@@ -4516,6 +4974,9 @@
   "share": "yes",
   "conditions": "NOT CC BY: OpenStax's CMS lists this book as \"Creative Commons Attribution-NonCommercial-ShareAlike License\" 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/); only retired editions are listed as CC BY 4.0. Still shareable: non-commercial use only, attribution (OpenStax, book title, link to the free version), and adaptations, including card text derived from it, must be CC BY-NC-SA. Do not put it on a kit that is sold.",
   "download": "https://assets.openstax.org/oscms-prodcms/media/documents/Psychology2e_WEB.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 57.7,
   "lcc": null,
@@ -4545,6 +5006,9 @@
   "share": "yes",
   "conditions": "NOT CC BY: OpenStax's CMS lists this book as \"Creative Commons Attribution-NonCommercial-ShareAlike License\" 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/); only retired editions are listed as CC BY 4.0. Still shareable: non-commercial use only, attribution (OpenStax, book title, link to the free version), and adaptations, including card text derived from it, must be CC BY-NC-SA. Do not put it on a kit that is sold.",
   "download": "https://assets.openstax.org/oscms-prodcms/media/documents/introduction-sociology-3e_-_WEB.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 48.3,
   "lcc": null,
@@ -4554,7 +5018,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.2
+   "seconds": 0.1
   }
  },
  {
@@ -4576,6 +5040,9 @@
   "share": "yes",
   "conditions": "NOT CC BY: OpenStax's CMS lists this book as \"Creative Commons Attribution-NonCommercial-ShareAlike License\" 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/); only retired editions are listed as CC BY 4.0. Still shareable: non-commercial use only, attribution (OpenStax, book title, link to the free version), and adaptations, including card text derived from it, must be CC BY-NC-SA. Do not put it on a kit that is sold.",
   "download": "https://assets.openstax.org/oscms-prodcms/media/documents/WritingGuide-WEB.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 63.5,
   "lcc": null,
@@ -4585,7 +5052,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.3
+   "seconds": 0.1
   }
  },
  {
@@ -4607,6 +5074,9 @@
   "share": "yes",
   "conditions": "Not in the request; listed because it is one of the few live OpenStax books still CC BY 4.0 (also: Introduction to Intellectual Property). Attribution required. OpenStax's general help page now says its textbooks are CC BY-NC-SA, so re-check the book's own licence notice before shipping.",
   "download": "https://assets.openstax.org/oscms-prodcms/media/documents/high-school-statistics_-_WEB.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 31.5,
   "lcc": null,
@@ -4616,7 +5086,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.3
+   "seconds": 0.1
   }
  },
  {
@@ -4638,6 +5108,9 @@
   "share": "yes",
   "conditions": "Not in the request; listed because it is one of the few live OpenStax books still CC BY 4.0 (also: Introduction to Intellectual Property). Attribution required. OpenStax's general help page now says its textbooks are CC BY-NC-SA, so re-check the book's own licence notice before shipping.",
   "download": "https://assets.openstax.org/oscms-prodcms/media/documents/Physics_-_WEB.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 57.5,
   "lcc": null,
@@ -4672,6 +5145,9 @@
   "share": "yes",
   "conditions": "Attribution 'Simulation by PhET Interactive Simulations, University of Colorado Boulder, licensed under CC BY-NC 4.0 (https://phet.colorado.edu)' near the point of use; the PhET logo must stay visible and unaltered. PhET counts 'Government or institutional distribution programs' as commercial use, so a kit handed out by an agency or institution would need PhET's commercial licence. PhET-iO and legacy Java/Flash sims are excluded. The licensing page is script-rendered; its text was read from the site's own script bundle. Historical-version page: https://phet.colorado.edu/en/licensing/html",
   "download": "https://library.kiwix.org/",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "ZIM (HTML5 simulations)",
   "sizeMB": 115,
   "lcc": null,
@@ -4681,7 +5157,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 1.0,
+   "seconds": 1.1,
    "final": "https://browse.library.kiwix.org/"
   }
  },
@@ -4709,6 +5185,9 @@
   "share": "yes",
   "conditions": "Keep the full Project Gutenberg License with each work, or remove every reference to Project Gutenberg; no fee for copies without paying the 20% trademark royalty (1.E.7/1.E.8); works posted with a copyright holder's permission carry extra terms (1.E.3). Public-domain status is for the United States only. gutenberg.org was down for maintenance (HTTP 503) today; terms were read from the licence text inside ebooks on PGLAF's gutenberg.pglaf.org.",
   "download": "https://library.kiwix.org/",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "ZIM",
   "sizeMB": null,
   "lcc": null,
@@ -4718,7 +5197,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 1.0,
+   "seconds": 1.1,
    "final": "https://browse.library.kiwix.org/"
   }
  },
@@ -4741,6 +5220,9 @@
   "share": "yes",
   "conditions": "Keep the full Project Gutenberg License with each work, or remove every reference to Project Gutenberg; no fee for copies without paying the 20% trademark royalty (1.E.7/1.E.8); works posted with a copyright holder's permission carry extra terms (1.E.3). Public-domain status is for the United States only. gutenberg.org was down for maintenance (HTTP 503) today; terms were read from the licence text inside ebooks on PGLAF's gutenberg.pglaf.org. Titles from PG's own GUTINDEX; only the Primer's text header was opened. Content is of its era (PG transcriber: 'Welcome to the schoolroom of 1900'); McGUFFEY'S is marked as a registered trademark on the title page.",
   "download": "https://gutenberg.pglaf.org/cache/epub/14642/",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "EPUB / HTML / TXT",
   "sizeMB": null,
   "lcc": null,
@@ -4750,7 +5232,7 @@
   "link": {
    "status": "ok",
    "code": 200,
-   "seconds": 0.3
+   "seconds": 0.4
   }
  },
  {
@@ -4772,6 +5254,9 @@
   "share": "yes",
   "conditions": "The PSF licence grants a licence to 'reproduce ... distribute, and otherwise use' provided the PSF licence and copyright notice are kept. No pre-built PDF any more; HTML, text, Texinfo and EPUB archives offered.",
   "download": "https://docs.python.org/3/archives/python-3.15-docs-html.zip",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "HTML (zip)",
   "sizeMB": 14.4,
   "lcc": null,
@@ -4781,7 +5266,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.1
+   "seconds": 0.2
   }
  },
  {
@@ -4803,6 +5288,9 @@
   "share": "unclear",
   "conditions": "The legal notice links CC BY-NC-ND 4.0 but then lists 'share alike' and names 'Creative Commons BY-NC-SA'. Articles carry third-party figures marked e.g. '© 1969 Regents of the University of California. Used by Permission' and '© La Chaîne Météo, DR' (rights reserved), which the CC licence does not cover. No licence statement on the English pages.",
   "download": "https://library.kiwix.org/",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "ZIM",
   "sizeMB": 4306,
   "lcc": null,
@@ -4812,7 +5300,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 1.0,
+   "seconds": 1.1,
    "final": "https://browse.library.kiwix.org/"
   }
  },
@@ -4835,6 +5323,9 @@
   "share": "yes",
   "conditions": "cia.gov now redirects every Factbook URL to the farewell story ('One of CIA’s oldest and most recognizable intelligence publications, The World Factbook, has sunset.', 2026-02-04), so the public-domain statement was read from the Wayback snapshot of 2025-06-22. That page also says: 'The official seal of the CIA, however, may NOT be copied without permission'. Data frozen at 2020; label it as dated.",
   "download": "https://library.kiwix.org/",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "ZIM",
   "sizeMB": 407,
   "lcc": null,
@@ -4844,7 +5335,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 1.0,
+   "seconds": 1.1,
    "final": "https://browse.library.kiwix.org/"
   }
  },
@@ -4867,6 +5358,9 @@
   "share": "unclear",
   "conditions": "Title page reads 'Library of Congress' and www.loc.gov/nls; NLS says it contracts NFB to run the certification course. Written by a contractor, so federal public-domain status is not established. Manual cites the UEB rules 2nd edition 2013; the rulebook is now the 3rd edition (2024). Per-lesson PDFs and BRFs, no single file.",
   "download": "https://nfb.org/images/nfb/documents/pdf/frontmatter.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF and BRF (per lesson)",
   "sizeMB": null,
   "lcc": null,
@@ -4893,6 +5387,9 @@
   "share": "yes",
   "conditions": "Attribution: 'This document or excerpt is from The ABCs of UEB authored by Constance Risjord.' The work 'is not to be changed, edited, or altered without the consent of the author and the Braille Authority of North America.' The permission says 'used', not 'copied' or 'distributed' in so many words. Bridges EBAE to UEB; not a beginner course; based on the 2013 rules (current rulebook: 3rd edition 2024). Also offered as BRF and HTML (per NFB's UEB page).",
   "download": "https://www.brailleauthority.org/ueb/abcs/abcs-ueb.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF / BRF / HTML",
   "sizeMB": 0.7,
   "lcc": null,
@@ -4902,7 +5399,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.4
+   "seconds": 0.3
   }
  },
  {
@@ -4924,6 +5421,9 @@
   "share": "no",
   "conditions": "No permission to redistribute found; ask ICEB. Each user may download it for personal use. BRF in 7 volumes also offered.",
   "download": "https://iceb.org/wp-content/uploads/2025/10/Rules-of-Unified-English-Braille-2024.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF / BRF",
   "sizeMB": 3.9,
   "lcc": null,
@@ -4950,6 +5450,9 @@
   "share": "yes",
   "conditions": "Non-commercial; no modified versions may be shared; attribution. Free EPUBs (macro 45.4 MB, micro 28.1 MB) and a free Android app; no PDF. Micro EPUB: https://d18y50suo8qxjg.cloudfront.net/the-economy/downloads/the-economy-2-0-microeconomics-epub.epub",
   "download": "https://d18y50suo8qxjg.cloudfront.net/the-economy/downloads/the-economy-2-0-macroeconomics-epub.epub",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "EPUB",
   "sizeMB": 73.5,
   "lcc": null,
@@ -4959,7 +5462,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.8,
+   "seconds": 0.5,
    "final": "https://core-media.electricbook.works/the-economy/downloads/the-economy-2-0-macroeconomics-epub.epub"
   }
  },
@@ -4982,6 +5485,9 @@
   "share": "no",
   "conditions": "Linking and short quotation allowed; materials may not be sold for profit; no Creative Commons licence.",
   "download": "",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "HTML (online)",
   "sizeMB": null,
   "lcc": null,
@@ -5008,6 +5514,9 @@
   "share": "yes",
   "conditions": "Contains full texts of Geneva Conventions I-IV (1949; GC III checked through Art. 143), Additional Protocols I, II and III, Hague Convention IV, UN Charter, Universal Declaration of Human Rights, ICCPR, Convention against Torture, Rome Statute, DoD Directives 2311.01E and 2310.01E and an AR 190-8 extract. Earlier editions 2012-2022 in the same archive.",
   "download": "https://permanent.fdlp.gov/gpo69405/2024supp-LOAC%20Documentary%20Supplement%20(2024).pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 3.7,
   "lcc": null,
@@ -5017,7 +5526,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.4
+   "seconds": 0.5
   }
  },
  {
@@ -5039,6 +5548,9 @@
   "share": "unclear",
   "conditions": "That permission sits under 'Personal and non-commercial use'; the same page says 'Commercial use or publication of all or part of documents ... is strictly prohibited without prior express authorization from the ICRC.' Photos, logos and graphics may not be copied without authorisation.",
   "download": "",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "HTML / PDF",
   "sizeMB": null,
   "lcc": null,
@@ -5065,6 +5577,9 @@
   "share": "yes",
   "conditions": "Written by contractors (University of Illinois, RMC Research) under PR/Award R305R70004 for the federal partnership. Findings drawn from the 2000 National Reading Panel report, so the science is dated. The NICHD copy (nichd.nih.gov/publications/pubs/Documents/PRFbooklet.pdf) returned HTTP 403 today; GovInfo copy is reachable.",
   "download": "https://www.govinfo.gov/content/pkg/GOVPUB-Y3_L71-PURL-LPS117983/pdf/GOVPUB-Y3_L71-PURL-LPS117983.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 0.7,
   "lcc": null,
@@ -5074,7 +5589,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.3
+   "seconds": 0.2
   }
  },
  {
@@ -5096,6 +5611,9 @@
   "share": "yes",
   "conditions": "Cite as the guide asks.",
   "download": "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/WWC-practice-guide-reading-intervention-full-text.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF",
   "sizeMB": 2.9,
   "lcc": null,
@@ -5105,7 +5623,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.8
+   "seconds": 0.6
   }
  },
  {
@@ -5127,6 +5645,9 @@
   "share": "yes",
   "conditions": "PDF is 6.5 MB, over this check's 5 MB download limit, so its own notice was not read; confirm before shipping. EPUB also offered.",
   "download": "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/wwc_foundationalreading_040717.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "PDF / EPUB",
   "sizeMB": 6.5,
   "lcc": null,
@@ -5136,7 +5657,7 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 0.8
+   "seconds": 0.5
   }
  },
  {
@@ -5158,6 +5679,9 @@
   "share": "unclear",
   "conditions": "khanacademy.org/about/tos served a bot challenge and support.khanacademy.org returned 403, so the exact licence and its version were not confirmed. Quote is from Khan Academy's blog (2014-12-24, updated 2020-07-23). The ZIM is from 2023.",
   "download": "https://library.kiwix.org/",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
   "format": "ZIM (video)",
   "sizeMB": 180007,
   "lcc": null,
@@ -5167,9 +5691,1240 @@
   "link": {
    "status": "ok",
    "code": 206,
-   "seconds": 1.0,
+   "seconds": 1.1,
    "final": "https://browse.library.kiwix.org/"
   }
+ },
+ {
+  "id": "nist-cswp-50",
+  "area": "recheck",
+  "gaps": [
+   "G083"
+  ],
+  "domain": "Electronics, radio & computing",
+  "topic": "Cybersecurity & information security basics / Small-organisation guide",
+  "title": "Small Business Cybersecurity: Non-Employer Firms (NIST CSWP 50)",
+  "publisher": "National Institute of Standards and Technology",
+  "publisherType": "us-federal",
+  "pubNumber": "NIST CSWP 50",
+  "edition": "Final, November 2, 2026 (title page); supersedes NIST IR 7621 Rev. 1 (2016). 33 pages",
+  "editionSource": "https://csrc.nist.gov/pubs/cswp/50/small-business-cybersecurity-non-employer-firms/final",
+  "licence": "US federal government work (public domain)",
+  "licenceQuote": "This publication is available free of charge from: https://doi.org/10.6028/NIST.CSWP.50",
+  "share": "yes",
+  "conditions": "",
+  "download": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.50.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
+  "format": "PDF",
+  "sizeMB": 1.8,
+  "lcc": null,
+  "verdict": "include",
+  "why": "NIST's current plain-language cybersecurity basics for a one-person business, built on CSF 2.0; replaces IR 7621.",
+  "checked": "2026-12-03",
+  "link": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  }
+ },
+ {
+  "id": "za-phc-stg-eml-2024",
+  "area": "recheck",
+  "gaps": [
+   "G013",
+   "G019"
+  ],
+  "domain": "Medicine without doctors",
+  "topic": "Pharmacy: drugs, dosing, antibiotics, shelf life, essential medicines",
+  "title": "Standard Treatment Guidelines and Essential Medicines List for South Africa: Primary Healthcare Level",
+  "publisher": "National Department of Health, South Africa (Essential Drugs Programme)",
+  "publisherType": "foreign-government",
+  "pubNumber": null,
+  "edition": "2024 edition (eighth; published July 2025), last updated September 2026 (title page). 763 pages; palliative care medicines pp. 694-707",
+  "editionSource": "https://www.health.gov.za/nhi-edp-stgs-eml/",
+  "licence": "Free reproduction and adaptation if copies are given away free of charge",
+  "licenceQuote": "Any part of this material may be reproduced, copied or adapted to meet local needs, without permission from the Committee or the Department of Health, provided that the parts reproduced are distributed free of charge or at no cost – not for profit.",
+  "share": "yes",
+  "conditions": "Free of charge only (licensing watchlist). South African practice: medicine availability, brands and some regimens differ from the US; label it as a foreign government source. Chapters are updated one by one (health.gov.za lists 2025-9 review chapters), so re-check the full book's date at download.",
+  "download": "https://www.health.gov.za/wp-content/uploads/2026/09/Primary-Healthcare-Standard-Treatment-Guidelines-and-Essential-Medicines-List-2024-Edition-Updated-3-September-2026.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
+  "format": "PDF",
+  "sizeMB": 19.7,
+  "lcc": null,
+  "verdict": "include",
+  "why": "A current government formulary with protocols and adult and child doses for primary care, including palliative care medicines: what Fable found missing (WHO's formulary stopped in 2008).",
+  "checked": "2026-12-03",
+  "link": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 1.6
+  }
+ },
+ {
+  "id": "who-icope-handbook-2",
+  "area": "recheck",
+  "gaps": [
+   "G019"
+  ],
+  "domain": "Medicine without doctors",
+  "topic": "Elder care, disability, palliative care",
+  "title": "Integrated care for older people (ICOPE): guidance for person-centred assessment and pathways in primary care, second edition",
+  "publisher": "World Health Organization",
+  "publisherType": "intergovernmental",
+  "pubNumber": "ISBN 978-92-4-010372-6",
+  "edition": "Second edition, © World Health Organization 2024 (imprint page); WHO page dated 22 September 2025. 168 pages",
+  "editionSource": "https://www.who.int/publications/i/item/9789240103726",
+  "licence": "CC BY-NC-SA 3.0 IGO",
+  "licenceQuote": "Under the terms of this licence, you may copy, redistribute and adapt the work for non-commercial purposes, provided the work is appropriately cited",
+  "share": "yes",
+  "conditions": "Non-commercial, share-alike (licensing watchlist). Intergovernmental: subject to the owner's pending decision on non-federal government sources.",
+  "download": "https://iris.who.int/server/api/core/bitstreams/7516b015-e205-43d1-883f-01f2c31af261/content",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
+  "format": "PDF",
+  "sizeMB": 2.9,
+  "lcc": null,
+  "verdict": "include",
+  "why": "WHO's current primary-care handbook for older people: cognition, mobility, nutrition, continence, carer support and a care plan.",
+  "checked": "2026-12-03",
+  "link": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  }
+ },
+ {
+  "id": "alaska-frostbite-guidelines-2025",
+  "area": "recheck",
+  "gaps": [
+   "G006"
+  ],
+  "domain": "Emergency & trauma care",
+  "topic": "Heat, cold, altitude, drowning, lightning / Lightning first aid, drowning rescue technique, cold-water survival",
+  "title": "Alaska Acute Frostbite Management Guidelines (Frostbite Care in Alaska 2025)",
+  "publisher": "State of Alaska, Trauma Systems Review Committee",
+  "publisherType": "us-state",
+  "pubNumber": null,
+  "edition": "Approved by Alaska Trauma Systems Review Committee on 11/12/2025 (every page header). 19 pages",
+  "editionSource": "https://health.alaska.gov/media/1enhyqld/alaska-acute-frostbite-management-guidelines.pdf",
+  "licence": "None stated",
+  "licenceQuote": "none stated",
+  "share": "unclear",
+  "conditions": "State work with no stated terms: keep, do not share phone-to-phone until terms are known. Written for clinicians (includes thrombolytics); field first aid comes from its early sections. The State's general Cold Injuries Guidelines (June 2014) now returns 404 at its old address.",
+  "download": "https://health.alaska.gov/media/1enhyqld/alaska-acute-frostbite-management-guidelines.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
+  "format": "PDF",
+  "sizeMB": 0.5,
+  "lcc": null,
+  "verdict": "include",
+  "why": "Current US state frostbite guidance (2025), from the state with the longest record of cold-injury guidelines.",
+  "checked": "2026-12-03",
+  "link": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  }
+ },
+ {
+  "id": "alaska-cold-injuries-2014",
+  "area": "recheck",
+  "gaps": [
+   "G006"
+  ],
+  "domain": "Emergency & trauma care",
+  "topic": "Heat, cold, altitude, drowning, lightning / Lightning first aid, drowning rescue technique, cold-water survival",
+  "title": "State of Alaska Cold Injuries Guidelines (hypothermia, cold water drowning, avalanche rescue, frostbite)",
+  "publisher": "State of Alaska, Department of Health, EMS",
+  "publisherType": "us-state",
+  "pubNumber": null,
+  "edition": "June 2014 (file name); not readable",
+  "editionSource": "https://health.alaska.gov/dph/Emergency/Documents/ems/documents/Alaska%20DHSS%20EMS%20Cold%20Injuries%20Guidelines%20June%202014.pdf",
+  "licence": "",
+  "licenceQuote": "",
+  "share": "unclear",
+  "conditions": "Old address returns 404 (2026-12-03); the state site moved to health.alaska.gov/media/. Look for its new address or a successor.",
+  "download": null,
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
+  "format": "PDF",
+  "sizeMB": null,
+  "lcc": null,
+  "verdict": "not-found",
+  "why": "The hypothermia and cold-water parts are still the gap; the 2025 frostbite guideline covers frostbite only.",
+  "checked": "2026-12-03"
+ },
+ {
+  "id": "fema-477-food-water",
+  "area": "recheck",
+  "gaps": [
+   "G052"
+  ],
+  "domain": "Food & agriculture",
+  "topic": "Emergency food supplies & rationing",
+  "title": "Food and Water in an Emergency (FEMA 477)",
+  "publisher": "Federal Emergency Management Agency and American Red Cross",
+  "publisherType": "us-federal",
+  "pubNumber": "FEMA 477",
+  "edition": "Undated booklet, 16 pages (library catalogues give 2004); still served by fema.gov on 2026-12-03",
+  "editionSource": "https://www.fema.gov/pdf/library/f&web.pdf",
+  "licence": "US federal government work (public domain); co-published with the American Red Cross",
+  "licenceQuote": "none stated",
+  "share": "yes",
+  "conditions": "Old (about 2004) and no longer linked from Ready.gov; keep, labelled with its age, until FEMA publishes a replacement. Covers storage, rationing and water treatment, not calorie planning.",
+  "download": "https://www.fema.gov/pdf/library/f&web.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
+  "format": "PDF",
+  "sizeMB": 0.6,
+  "lcc": null,
+  "verdict": "include",
+  "why": "The only federal booklet on stocking, rationing and treating food and water in an emergency.",
+  "checked": "2026-12-03",
+  "link": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.3
+  }
+ },
+ {
+  "id": "usgs-water-science-school",
+  "area": "recheck",
+  "gaps": [
+   "G026"
+  ],
+  "domain": "Public health, water & sanitation",
+  "topic": "Water science (hydrology, water quality testing)",
+  "title": "USGS Water Science School",
+  "publisher": "U.S. Geological Survey",
+  "publisherType": "us-federal",
+  "pubNumber": null,
+  "edition": "Live website, opened 2026-12-03 (www.usgs.gov was down for the research on 12-02)",
+  "editionSource": "https://www.usgs.gov/water-science-school",
+  "licence": "US federal government work (public domain)",
+  "licenceQuote": "none stated",
+  "share": "yes",
+  "conditions": "No ZIM or PDF: the site must be captured at download (as a set of pages).",
+  "download": null,
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
+  "format": "Website (capture)",
+  "sizeMB": null,
+  "lcc": null,
+  "verdict": "include",
+  "why": "Plain-language water science: the water cycle, groundwater, water quality and measurements.",
+  "checked": "2026-12-03",
+  "link": {
+   "status": "error",
+   "detail": "TimeoutError: The read operation timed out",
+   "seconds": 25.1
+  }
+ },
+ {
+  "id": "usgs-earthquake-volcano-pages",
+  "area": "recheck",
+  "gaps": [
+   "G032"
+  ],
+  "domain": "Hazards & disasters",
+  "topic": "Earthquakes and Volcanoes / USGS web pages",
+  "title": "USGS earthquake FAQs (what to do during an earthquake, preparedness) and Volcano Hazards Program pages",
+  "publisher": "U.S. Geological Survey",
+  "publisherType": "us-federal",
+  "pubNumber": null,
+  "edition": "Live pages, opened 2026-12-03; e.g. 'What should I do DURING an earthquake?' Updated Date: September 6, 2024",
+  "editionSource": "https://www.usgs.gov/programs/earthquake-hazards/faqs-category",
+  "licence": "US federal government work (public domain)",
+  "licenceQuote": "none stated",
+  "share": "yes",
+  "conditions": "Capture at download. The landslide preparedness page answered 403 to the page fetch; re-check it then.",
+  "download": null,
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
+  "format": "Website (capture)",
+  "sizeMB": null,
+  "lcc": null,
+  "verdict": "include",
+  "why": "USGS's current public guidance on earthquakes and volcanoes, unverified during the research because the site was down.",
+  "checked": "2026-12-03",
+  "link": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 13.5
+  }
+ },
+ {
+  "id": "cdc-bioterrorism-agent-pages",
+  "area": "recheck",
+  "gaps": [
+   "G035"
+  ],
+  "domain": "CBRN & hazardous materials",
+  "topic": "Biological threats & pandemics / CDC bioterrorism agent pages",
+  "title": "CDC disease pages for bioterrorism agents: anthrax, plague, tularemia, botulism, viral hemorrhagic fevers (smallpox page moved)",
+  "publisher": "Centers for Disease Control and Prevention",
+  "publisherType": "us-federal",
+  "pubNumber": null,
+  "edition": "Live pages, each answered 200 in a browser on 2026-12-03; /smallpox/index.html now 404 (find its new address at capture)",
+  "editionSource": "https://www.cdc.gov/anthrax/index.html",
+  "licence": "US federal government work (public domain)",
+  "licenceQuote": "none stated",
+  "share": "yes",
+  "conditions": "cdc.gov refuses scripts (403): capture through a real browser at download.",
+  "download": null,
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
+  "format": "Website (capture)",
+  "sizeMB": null,
+  "lcc": null,
+  "verdict": "include",
+  "why": "CDC's agent A-Z is gone; the same information now sits on each disease's own site, which is the current public-level source.",
+  "checked": "2026-12-03",
+  "link": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.3
+  }
+ },
+ {
+  "id": "niosh-public-respirator-use",
+  "area": "recheck",
+  "gaps": [
+   "G036"
+  ],
+  "domain": "CBRN & hazardous materials",
+  "topic": "Decontamination & personal protection (masks, respirators) / Improvised respiratory protection for the public",
+  "title": "Non-occupational Uses of Respiratory Protection: What Public Health Organizations and Users Need to Know (NIOSH Science Blog) and Respiratory Protection Resources (NIOSH Science Bulletin 2026)",
+  "publisher": "National Institute for Occupational Safety and Health (CDC)",
+  "publisherType": "us-federal",
+  "pubNumber": null,
+  "edition": "2018 blog post and 2026 bulletin page, both opened 2026-12-03",
+  "editionSource": "https://www.cdc.gov/niosh/bulletin/2018/respirators-public-use.html",
+  "licence": "US federal government work (public domain)",
+  "licenceQuote": "none stated",
+  "share": "yes",
+  "conditions": "Capture through a real browser. NIOSH says improvised devices (bandanas, t-shirts) do not give the protection of a certified respirator; no government source gives improvised-respirator instructions, so the gap is answered by that statement, not by a recipe.",
+  "download": null,
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
+  "format": "Website (capture)",
+  "sizeMB": null,
+  "lcc": null,
+  "verdict": "include",
+  "why": "NIOSH's current guidance to the public on choosing and wearing a respirator in an emergency.",
+  "checked": "2026-12-03",
+  "link": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  }
+ },
+ {
+  "id": "niosh-cbrn-respiratory-handbook-2025",
+  "area": "recheck",
+  "gaps": [
+   "G036"
+  ],
+  "domain": "CBRN & hazardous materials",
+  "topic": "Decontamination & personal protection (masks, respirators) / Improvised respiratory protection for the public",
+  "title": "Chemical, Biological, Radiological, and Nuclear (CBRN) Respiratory Protection Handbook",
+  "publisher": "National Institute for Occupational Safety and Health (CDC)",
+  "publisherType": "us-federal",
+  "pubNumber": "DHHS (NIOSH) 2025-111",
+  "edition": "Revised September 2025 (cover); updates Publication No. 2018-166. 239 pages",
+  "editionSource": "https://www.cdc.gov/niosh/docs/2025-111/pdfs/2025-111revised092025.pdf",
+  "licence": "US federal government work (public domain)",
+  "licenceQuote": "none stated",
+  "share": "yes",
+  "conditions": "Written for emergency responders.",
+  "download": "https://www.cdc.gov/niosh/docs/2025-111/pdfs/2025-111revised092025.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
+  "format": "PDF",
+  "sizeMB": 6.9,
+  "lcc": null,
+  "verdict": "include",
+  "why": "Current NIOSH reference on respirators and canisters against CBRN hazards.",
+  "checked": "2026-12-03",
+  "link": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  }
+ },
+ {
+  "id": "land-sar-addendum-2011",
+  "area": "recheck",
+  "gaps": [
+   "G045"
+  ],
+  "domain": "Survival & fieldcraft",
+  "topic": "Lost person, signalling & search and rescue",
+  "title": "Land Search and Rescue Addendum to the National Search and Rescue Supplement",
+  "publisher": "National Search and Rescue Committee (USCG Office of Search and Rescue)",
+  "publisherType": "us-federal",
+  "pubNumber": null,
+  "edition": "Version 1.0, November 2011 (title page, read 2026-12-03; 278 pages). No later edition found: still the only Land SAR Addendum NSARC lists",
+  "editionSource": "https://www.dco.uscg.mil/Our-Organization/Assistant-Commandant-for-Response-Policy-CG-5R/Office-of-Incident-Management-Preparedness-CG-5RI/US-Coast-Guard-Office-of-Search-and-Rescue-CG-SAR/CG-SAR-2/Land-SAR/",
+  "licence": "US federal government work (public domain)",
+  "licenceQuote": "none stated",
+  "share": "yes",
+  "conditions": "The owner reports the Land SAR page is decommissioned. The owner's copy (fetched by hand 2026-12-03; SHA-256 54490638fa198f023bf0e4a8b6fbd61fdb62109933f2c5ea1cb694448e30a75e, 5,962,648 bytes) is byte-identical to the official file the Internet Archive captured at the download URL 2023-06-01 to 2025-05-22 (SHA-1 BDHO2UPEZRCXEXZBMVXWTHACJNJPZKWA); the 2026-01-18 capture is the same file cut off at 5 MiB. Keep the owner's copy.",
+  "download": "https://www.dco.uscg.mil/Portals/9/CG-5R/nsarc/Land_SAR_Addendum/Published_Land%20SAR%20Addendum%20(1118111)%20-%20Bookmark.pdf",
+  "archive": "https://web.archive.org/web/20250522060909id_/https://www.dco.uscg.mil/Portals/9/CG-5R/nsarc/Land_SAR_Addendum/Published_Land%20SAR%20Addendum%20(1118111)%20-%20Bookmark.pdf",
+  "files": [],
+  "sourceIds": [],
+  "format": "PDF",
+  "sizeMB": 6.0,
+  "lcc": null,
+  "verdict": "include",
+  "why": "The federal standard for land searches (lost-person behaviour, search planning, search tactics); current edition, official file verified.",
+  "checked": "2026-12-03",
+  "link": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  }
+ },
+ {
+  "id": "paca-field-guide-m0127",
+  "area": "recheck",
+  "gaps": [
+   "G111"
+  ],
+  "domain": "Governance, law, security & community",
+  "topic": "Conflict resolution, negotiation & mediation",
+  "title": "PACA Field Guide (Peace Corps M0127)",
+  "publisher": "Peace Corps",
+  "publisherType": "us-federal",
+  "pubNumber": "M0127",
+  "edition": "May 2018 per search listings; not readable",
+  "editionSource": "https://files.peacecorps.gov/documents/M0127_PACA-Field-Guide-Viewing.pdf",
+  "licence": "",
+  "licenceQuote": "",
+  "share": "unclear",
+  "conditions": "files.peacecorps.gov answers 'AccessDenied' even to a real browser (2026-12-03): the file has been withdrawn from that address. M0086 and T0087 likewise.",
+  "download": null,
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
+  "format": "PDF",
+  "sizeMB": null,
+  "lcc": null,
+  "verdict": "not-found",
+  "why": "Participatory community analysis and facilitation; ATP 3-07.31 (Nov 2026) remains the verified fallback for G111.",
+  "checked": "2026-12-03"
+ },
+ {
+  "id": "atsdr-mmg-archived",
+  "area": "recheck",
+  "gaps": [
+   "G007"
+  ],
+  "domain": "Emergency & trauma care",
+  "topic": "Bites, stings, envenomation, poisoning / Poison first aid and marine envenomation",
+  "title": "ATSDR Medical Management Guidelines for Acute Chemical Exposures",
+  "publisher": "Agency for Toxic Substances and Disease Registry",
+  "publisherType": "us-federal",
+  "pubNumber": null,
+  "edition": "CDC Web Archive: 'archived for historical purposes and is no longer being updated'; page last reviewed June 24, 2014",
+  "editionSource": "https://wwwn.cdc.gov/TSP/MMG/MMGLanding.aspx",
+  "licence": "US federal government work (public domain)",
+  "licenceQuote": "none stated",
+  "share": "yes",
+  "conditions": "",
+  "download": null,
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
+  "format": "Website",
+  "sizeMB": null,
+  "lcc": null,
+  "verdict": "exclude-outdated",
+  "why": "Archived and no longer updated; not a current source.",
+  "checked": "2026-12-03"
+ },
+ {
+  "id": "nwcg-pms-210",
+  "area": "recheck",
+  "gaps": [
+   "G031"
+  ],
+  "domain": "Hazards & disasters",
+  "topic": "Wildfire (evacuation, home defense, smoke) / Homeowner evacuation checklist",
+  "title": "Wildland Fire Incident Management Field Guide (NWCG PMS 210)",
+  "publisher": "National Wildfire Coordinating Group",
+  "publisherType": "us-federal",
+  "pubNumber": "PMS 210",
+  "edition": "Last known edition January 2014; NWCG says 'all publications and products are currently under revision' (nwcg.gov, 2026-12-03)",
+  "editionSource": "https://www.nwcg.gov/nwcg-publication-catalog",
+  "licence": "",
+  "licenceQuote": "",
+  "share": "unclear",
+  "conditions": "nwcg.gov/publications/210 is 404 and the 2014 copy on ftp.wildfire.gov is 404. Wait for the revised edition.",
+  "download": null,
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
+  "format": "PDF",
+  "sizeMB": null,
+  "lcc": null,
+  "verdict": "not-found",
+  "why": "Incident field guide for wildland fire; under revision.",
+  "checked": "2026-12-03"
+ },
+ {
+  "id": "calfire-go-evacuation-guide",
+  "area": "recheck",
+  "gaps": [
+   "G031"
+  ],
+  "domain": "Hazards & disasters",
+  "topic": "Wildfire (evacuation, home defense, smoke) / Homeowner evacuation checklist",
+  "title": "Ready for Wildfire: Go! Evacuation Guide",
+  "publisher": "CAL FIRE (State of California)",
+  "publisherType": "us-state",
+  "pubNumber": null,
+  "edition": "Live page, opened 2026-12-03",
+  "editionSource": "https://www.readyforwildfire.org/prepare-for-wildfire/go-evacuation-guide/",
+  "licence": "State copyright; Conditions of Use not read",
+  "licenceQuote": "Copyright © 2026 State of California",
+  "share": "unclear",
+  "conditions": "Read the site's Conditions of Use before including. The site refuses scripts (403).",
+  "download": null,
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
+  "format": "Website",
+  "sizeMB": null,
+  "lcc": null,
+  "verdict": "exclude-unclear",
+  "why": "A government homeowner evacuation checklist for wildfire, the item G031 lacks.",
+  "checked": "2026-12-03"
+ },
+ {
+  "id": "usda-stored-grain-insect-reference",
+  "area": "recheck",
+  "gaps": [
+   "G133"
+  ],
+  "domain": "Food & agriculture",
+  "topic": "Specialist references / Older USDA handbooks",
+  "title": "Stored-Grain Insect Reference",
+  "publisher": "USDA Agricultural Marketing Service, Federal Grain Inspection Service",
+  "publisherType": "us-federal",
+  "pubNumber": null,
+  "edition": "September 2016 (title page); revises Agriculture Handbook 500. 64 pages",
+  "editionSource": "https://www.ams.usda.gov/sites/default/files/media/StoredGrainInsectsReference2017.pdf",
+  "licence": "US federal government work (public domain)",
+  "licenceQuote": "none stated",
+  "share": "yes",
+  "conditions": "",
+  "download": "https://www.ams.usda.gov/sites/default/files/media/StoredGrainInsectsReference2017.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
+  "format": "PDF",
+  "sizeMB": 3.3,
+  "lcc": null,
+  "verdict": "include",
+  "why": "Identification and control of the insects that ruin stored grain; the current successor to AH 500.",
+  "checked": "2026-12-03",
+  "link": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  }
+ },
+ {
+  "id": "usda-container-tree-nursery-manual",
+  "area": "recheck",
+  "gaps": [
+   "G133"
+  ],
+  "domain": "Food & agriculture",
+  "topic": "Specialist references / Older USDA handbooks",
+  "title": "The Container Tree Nursery Manual (Agriculture Handbook 674), volumes 1-7",
+  "publisher": "USDA Forest Service",
+  "publisherType": "us-federal",
+  "pubNumber": "Agriculture Handbook 674",
+  "edition": "Seven volumes, 1989-2010; volume 7 dated March 2010 (title page, 208 pages). Volume list on its inside cover",
+  "editionSource": "https://research.fs.usda.gov/treesearch/35195",
+  "licence": "US federal government work (public domain)",
+  "licenceQuote": "none stated",
+  "share": "yes",
+  "conditions": "Volume 7 is on research.fs.usda.gov; volumes 1-6 are on rngr.net (Reforestation, Nurseries and Genetic Resources): fetch each at download.",
+  "download": "https://research.fs.usda.gov/download/treesearch/35195.pdf",
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
+  "format": "PDF",
+  "sizeMB": 14.3,
+  "lcc": null,
+  "verdict": "include",
+  "why": "The Forest Service's standard manual for raising tree and shrub seedlings in containers.",
+  "checked": "2026-12-03",
+  "link": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  }
+ },
+ {
+  "id": "itu-handbook-emergency-telecom-2005",
+  "area": "recheck",
+  "gaps": [
+   "G138"
+  ],
+  "domain": "Electronics, radio & computing",
+  "topic": "Specialist references / ITU handbooks and propagation",
+  "title": "Handbook on Emergency Telecommunications",
+  "publisher": "International Telecommunication Union",
+  "publisherType": "intergovernmental",
+  "pubNumber": "D-HDB-HET",
+  "edition": "2005 (ITU publication page); no newer edition listed",
+  "editionSource": "https://www.itu.int/pub/D-HDB-HET-2004/en",
+  "licence": "Not read (the PDF link answered 404 to a script)",
+  "licenceQuote": "",
+  "share": "unclear",
+  "conditions": "",
+  "download": null,
+  "archive": null,
+  "files": [],
+  "sourceIds": [],
+  "format": "PDF",
+  "sizeMB": 2.8,
+  "lcc": null,
+  "verdict": "exclude-outdated",
+  "why": "Twenty-one years old; ITU's current emergency-telecom work is national planning guidance, not a field handbook.",
+  "checked": "2026-12-03"
+ },
+ {
+  "id": "nga-pub102",
+  "area": "recheck",
+  "gaps": [],
+  "domain": "Electronics, radio & computing",
+  "topic": "Field/tactical radio procedure, phonetic alphabet, Morse, prowords, signals",
+  "title": "International Code of Signals for Visual, Sound, and Radio Communications, US Edition",
+  "publisher": "National Geospatial-Intelligence Agency",
+  "publisherType": "us-federal",
+  "pubNumber": "Pub. 102",
+  "edition": "1969 edition, revised 2020 (title page); NGA's file as served 2026-08-04; 159 pages",
+  "editionSource": "title page, read 2026-12-03",
+  "licence": "US federal government work (public domain)",
+  "licenceQuote": "© COPYRIGHT 2020 BY THE UNITED STATES GOVERNMENT NO COPYRIGHT CLAIMED UNDER TITLE 17 U.S.C.",
+  "share": "yes",
+  "conditions": "NGA's own file, recovered from the Internet Archive (msi.nga.mil does not resolve from here, 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used. The owner also found the same title (Pub102_2020.pdf) on dco.uscg.mil, an official Coast Guard copy.",
+  "download": "https://msi.nga.mil/api/publications/download?key=16694273/SFH00000/Pub102bk.pdf&type=view",
+  "archive": "https://web.archive.org/web/20260804220018id_/https://msi.nga.mil/api/publications/download?key=16694273/SFH00000/Pub102bk.pdf&type=view",
+  "files": [
+   {
+    "name": "Pub102bk.pdf",
+    "original": "https://msi.nga.mil/api/publications/download?key=16694273/SFH00000/Pub102bk.pdf&type=view",
+    "captured": "20260804",
+    "archive": "https://web.archive.org/web/20260804220018id_/https://msi.nga.mil/api/publications/download?key=16694273/SFH00000/Pub102bk.pdf&type=view",
+    "bytes": 2614568,
+    "sha256": "b2814807c53ba87239ccbe98db360703556048064eae97aa630d98bcc548d687"
+   }
+  ],
+  "sourceIds": [
+   "F0666",
+   "F0761"
+  ],
+  "format": "PDF",
+  "sizeMB": 2.6,
+  "lcc": null,
+  "verdict": "include",
+  "why": "The international signal flags, Morse, sound and radio signals and distress codes.",
+  "checked": "2026-12-03",
+  "link": {
+   "status": "error",
+   "detail": "URLError: [Errno 11001] getaddrinfo failed",
+   "seconds": 0.0
+  }
+ },
+ {
+  "id": "nga-bowditch-2024",
+  "area": "recheck",
+  "gaps": [],
+  "domain": "Transport & navigation",
+  "topic": "Celestial & marine navigation",
+  "title": "American Practical Navigator (Bowditch), Volumes I and II",
+  "publisher": "National Geospatial-Intelligence Agency",
+  "publisherType": "us-federal",
+  "pubNumber": "Pub. No. 9",
+  "edition": "2024 edition (title pages of both volumes); Vol. I 821 pages, Vol. II 544 pages; NGA's files as served 2025",
+  "editionSource": "title page, read 2026-12-03",
+  "licence": "US federal government work (public domain)",
+  "licenceQuote": "© COPYRIGHT 2024 BY THE NATIONAL GEOSPATIAL-INTELLIGENCE AGENCY NO DOMESTIC COPYRIGHT CLAIMED UNDER TITLE 17 U.S.C. ALL RIGHTS RESERVED. CERTAIN SECTIONS ARE SUBJECT TO THIRD PARTY PROTECTION.",
+  "share": "yes",
+  "conditions": "NGA's own file, recovered from the Internet Archive (msi.nga.mil does not resolve from here, 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used. Vol. I says certain sections are subject to third-party protection: pass on the whole NGA file unchanged, never extracts of those sections. The private mirror the owner found (thenauticalalmanac.com) has a Vol. I of the same size.",
+  "download": "https://msi.nga.mil/api/publications/download?key=16693975/SFH00000/Bowditch_Vol_1.pdf&type",
+  "archive": "https://web.archive.org/web/20251004070328id_/https://msi.nga.mil/api/publications/download?key=16693975/SFH00000/Bowditch_Vol_1.pdf&type",
+  "files": [
+   {
+    "name": "Bowditch_Vol_1.pdf",
+    "original": "https://msi.nga.mil/api/publications/download?key=16693975/SFH00000/Bowditch_Vol_1.pdf&type",
+    "captured": "20251004",
+    "archive": "https://web.archive.org/web/20251004070328id_/https://msi.nga.mil/api/publications/download?key=16693975/SFH00000/Bowditch_Vol_1.pdf&type",
+    "bytes": 174391582,
+    "sha256": "0e0df6b67908439286e90f94995d3fe18ca140e00808ea32d845617393b091db"
+   },
+   {
+    "name": "Bowditch_Vol_2.pdf",
+    "original": "https://msi.nga.mil/api/publications/download?key=16693975%2FSFH00000%2FBowditch_Vol_2.pdf&type=view",
+    "captured": "20250626",
+    "archive": "https://web.archive.org/web/20250626034226id_/https://msi.nga.mil/api/publications/download?key=16693975%2FSFH00000%2FBowditch_Vol_2.pdf&type=view",
+    "bytes": 32483448,
+    "sha256": "fde16cbde3baddae002ed5f52c295f4ff63e788cb414d9c3734512a36fd676da"
+   }
+  ],
+  "sourceIds": [
+   "F0760"
+  ],
+  "format": "PDF",
+  "sizeMB": 206.9,
+  "lcc": null,
+  "verdict": "include",
+  "why": "The standard navigation reference: dead reckoning, celestial, tides, weather, and the tables in Vol. II.",
+  "checked": "2026-12-03",
+  "link": {
+   "status": "error",
+   "detail": "URLError: [Errno 11002] getaddrinfo failed",
+   "seconds": 0.1
+  }
+ },
+ {
+  "id": "nga-pub229",
+  "area": "recheck",
+  "gaps": [],
+  "domain": "Transport & navigation",
+  "topic": "Celestial & marine navigation",
+  "title": "Sight Reduction Tables for Marine Navigation, Volumes 2-4 (latitudes 15°-60°)",
+  "publisher": "National Geospatial-Intelligence Agency",
+  "publisherType": "us-federal",
+  "pubNumber": "Pub. No. 229",
+  "edition": "Permanent tables (NIMA printing; no edition date on the title page); Vols. 2, 3, 4 of 6",
+  "editionSource": "title page, read 2026-12-03",
+  "licence": "US federal government work (public domain)",
+  "licenceQuote": "none on the title page",
+  "share": "yes",
+  "conditions": "NGA's own file, recovered from the Internet Archive (msi.nga.mil does not resolve from here, 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used. No official copy of Vols. 1 (0°-15°), 5 (60°-75°) or 6 (75°-90°) was found in the archive; only private mirrors have them. Vol. 5 is the one that matters (northern Alaska): fetch it when msi.nga.mil answers.",
+  "download": "https://msi.nga.mil/api/publications/download?key=16694509/SFH00000/V2/Pub229Vol2.pdf&type=view",
+  "archive": "https://web.archive.org/web/20250626024145id_/https://msi.nga.mil/api/publications/download?key=16694509/SFH00000/V2/Pub229Vol2.pdf&type=view",
+  "files": [
+   {
+    "name": "Pub229Vol2.pdf",
+    "original": "https://msi.nga.mil/api/publications/download?key=16694509/SFH00000/V2/Pub229Vol2.pdf&type=view",
+    "captured": "20250626",
+    "archive": "https://web.archive.org/web/20250626024145id_/https://msi.nga.mil/api/publications/download?key=16694509/SFH00000/V2/Pub229Vol2.pdf&type=view",
+    "bytes": 5466113,
+    "sha256": "e6012f5964d1f98db98d2571627948a65f4522f10a1cf8674521fe0f7154151c"
+   },
+   {
+    "name": "Pub229Vol3.pdf",
+    "original": "https://msi.nga.mil/api/publications/download?key=16694509%2FSFH00000%2FV3%2FPub229Vol3.pdf&type=download",
+    "captured": "20240807",
+    "archive": "https://web.archive.org/web/20240807191903id_/https://msi.nga.mil/api/publications/download?key=16694509%2FSFH00000%2FV3%2FPub229Vol3.pdf&type=download",
+    "bytes": 5515709,
+    "sha256": "4fd7820d329a91628dfef02cf25d2ed9d34f7c716ac1a2f44e0a55e7924354df"
+   },
+   {
+    "name": "Pub229Vol4.pdf",
+    "original": "https://msi.nga.mil/api/publications/download?key=16694509/SFH00000/V4/Pub229Vol4.pdf&type=download",
+    "captured": "20230716",
+    "archive": "https://web.archive.org/web/20230716200324id_/https://msi.nga.mil/api/publications/download?key=16694509/SFH00000/V4/Pub229Vol4.pdf&type=download",
+    "bytes": 5309486,
+    "sha256": "5579e085777242c5309274d29e347c2eeef356da86a1405dca008166bf419d9f"
+   }
+  ],
+  "sourceIds": [
+   "F0761"
+  ],
+  "format": "PDF",
+  "sizeMB": 16.3,
+  "lcc": null,
+  "verdict": "include",
+  "why": "Celestial sight reduction for latitudes 15°-60°: every US state except Alaska north of 60°.",
+  "checked": "2026-12-03",
+  "link": {
+   "status": "error",
+   "detail": "URLError: [Errno 11001] getaddrinfo failed",
+   "seconds": 0.0
+  }
+ },
+ {
+  "id": "nga-pub249-vol2-3",
+  "area": "recheck",
+  "gaps": [],
+  "domain": "Transport & navigation",
+  "topic": "Celestial & marine navigation",
+  "title": "Sight Reduction Tables for Air Navigation, Volumes 2 and 3",
+  "publisher": "National Geospatial-Intelligence Agency",
+  "publisherType": "us-federal",
+  "pubNumber": "Pub. No. 249",
+  "edition": "Permanent tables (the foreword says Vols. 2 and 3 are permanent); NIMA printing",
+  "editionSource": "title page, read 2026-12-03",
+  "licence": "US federal government work (public domain)",
+  "licenceQuote": "none on the title page",
+  "share": "yes",
+  "conditions": "NGA's own file, recovered from the Internet Archive (msi.nga.mil does not resolve from here, 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used.",
+  "download": "https://msi.nga.mil/api/publications/download?key=16694508/SFH00000/Pub249Vol2.pdf&type=view",
+  "archive": "https://web.archive.org/web/20241221191955id_/https://msi.nga.mil/api/publications/download?key=16694508/SFH00000/Pub249Vol2.pdf&type=view",
+  "files": [
+   {
+    "name": "Pub249Vol2.pdf",
+    "original": "https://msi.nga.mil/api/publications/download?key=16694508/SFH00000/Pub249Vol2.pdf&type=view",
+    "captured": "20241221",
+    "archive": "https://web.archive.org/web/20241221191955id_/https://msi.nga.mil/api/publications/download?key=16694508/SFH00000/Pub249Vol2.pdf&type=view",
+    "bytes": 4864950,
+    "sha256": "940fe173811880be51c4cf5d17edbe4243afacd659306f2dd4e65e1f4c6fca25"
+   },
+   {
+    "name": "Pub249Vol3.pdf",
+    "original": "https://msi.nga.mil/api/publications/download?key=16694508/SFH00000/Pub249Vol3.pdf&type=view",
+    "captured": "20241221",
+    "archive": "https://web.archive.org/web/20241221185145id_/https://msi.nga.mil/api/publications/download?key=16694508/SFH00000/Pub249Vol3.pdf&type=view",
+    "bytes": 4070625,
+    "sha256": "0c70e589b662d31be68834422dc53b0d0b105620598a43054b60e265334a4431"
+   }
+  ],
+  "sourceIds": [
+   "F0761"
+  ],
+  "format": "PDF",
+  "sizeMB": 8.9,
+  "lcc": null,
+  "verdict": "include",
+  "why": "Quick sun, moon and planet sight reduction for all latitudes, to the nearest minute.",
+  "checked": "2026-12-03",
+  "link": {
+   "status": "error",
+   "detail": "URLError: [Errno 11001] getaddrinfo failed",
+   "seconds": 0.0
+  }
+ },
+ {
+  "id": "nga-pub249-vol1-epoch2020",
+  "area": "recheck",
+  "gaps": [],
+  "domain": "Transport & navigation",
+  "topic": "Celestial & marine navigation",
+  "title": "Sight Reduction Tables for Air Navigation, Volume 1 (selected stars), Epoch 2020",
+  "publisher": "National Geospatial-Intelligence Agency",
+  "publisherType": "us-federal",
+  "pubNumber": "Pub. No. 249 Vol. 1",
+  "edition": "Epoch 2020.0 (star table heading); NGA's file as served 2024-12-21",
+  "editionSource": "title page, read 2026-12-03",
+  "licence": "US federal government work (public domain)",
+  "licenceQuote": "none on the title page",
+  "share": "yes",
+  "conditions": "NGA's own file, recovered from the Internet Archive (msi.nga.mil does not resolve from here, 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used. An Epoch 2025 volume is offered on a private mirror (thenauticalalmanac.com); no official copy found. Fetch NGA's Epoch 2025 file when msi.nga.mil answers.",
+  "download": "https://msi.nga.mil/api/publications/download?key=16694508/SFH00000/Pub249Vol1.pdf&type=view",
+  "archive": "https://web.archive.org/web/20241221190526id_/https://msi.nga.mil/api/publications/download?key=16694508/SFH00000/Pub249Vol1.pdf&type=view",
+  "files": [
+   {
+    "name": "Pub249Vol1.pdf",
+    "original": "https://msi.nga.mil/api/publications/download?key=16694508/SFH00000/Pub249Vol1.pdf&type=view",
+    "captured": "20241221",
+    "archive": "https://web.archive.org/web/20241221190526id_/https://msi.nga.mil/api/publications/download?key=16694508/SFH00000/Pub249Vol1.pdf&type=view",
+    "bytes": 10491428,
+    "sha256": "61a55cee229c978b603fe3f5a92eedc7e9c5aa7c94bf6986ac2e13fb959cf91f"
+   }
+  ],
+  "sourceIds": [
+   "F0761"
+  ],
+  "format": "PDF",
+  "sizeMB": 10.5,
+  "lcc": null,
+  "verdict": "exclude-outdated",
+  "why": "Vol. 1 is computed for one epoch and meant for about 5 years; Epoch 2020 is past that.",
+  "checked": "2026-12-03"
+ },
+ {
+  "id": "nga-pub1310",
+  "area": "recheck",
+  "gaps": [],
+  "domain": "Transport & navigation",
+  "topic": "Celestial & marine navigation",
+  "title": "Radar Navigation and Maneuvering Board Manual",
+  "publisher": "National Geospatial-Intelligence Agency",
+  "publisherType": "us-federal",
+  "pubNumber": "Pub. 1310",
+  "edition": "Seventh edition, 2001 (title page; still NGA's current edition, as served 2025-11-18); 413 pages",
+  "editionSource": "title page, read 2026-12-03",
+  "licence": "US federal government work (public domain)",
+  "licenceQuote": "© COPYRIGHT 2001 BY THE UNITED STATES GOVERNMENT NO COPYRIGHT CLAIMED UNDER TITLE 17 U.S.C.",
+  "share": "yes",
+  "conditions": "NGA's own file, recovered from the Internet Archive (msi.nga.mil does not resolve from here, 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used.",
+  "download": "https://msi.nga.mil/api/publications/download?key=16694476/SFH00000/Pub1310.pdf&type=v",
+  "archive": "https://web.archive.org/web/20251118021219id_/https://msi.nga.mil/api/publications/download?key=16694476/SFH00000/Pub1310.pdf&type=v",
+  "files": [
+   {
+    "name": "Pub1310.pdf",
+    "original": "https://msi.nga.mil/api/publications/download?key=16694476/SFH00000/Pub1310.pdf&type=v",
+    "captured": "20251118",
+    "archive": "https://web.archive.org/web/20251118021219id_/https://msi.nga.mil/api/publications/download?key=16694476/SFH00000/Pub1310.pdf&type=v",
+    "bytes": 51155058,
+    "sha256": "19e5a8d7ddb4717110520abba71f4b568b65a56fe2f2085fe40774f5f3330499"
+   }
+  ],
+  "sourceIds": [
+   "F0761"
+  ],
+  "format": "PDF",
+  "sizeMB": 51.2,
+  "lcc": null,
+  "verdict": "include",
+  "why": "Radar navigation and collision-avoidance plotting (maneuvering board).",
+  "checked": "2026-12-03",
+  "link": {
+   "status": "error",
+   "detail": "URLError: [Errno 11001] getaddrinfo failed",
+   "seconds": 0.0
+  }
+ },
+ {
+  "id": "nga-pub151",
+  "area": "recheck",
+  "gaps": [],
+  "domain": "Transport & navigation",
+  "topic": "Specialist references",
+  "title": "Distances Between Ports",
+  "publisher": "National Geospatial-Intelligence Agency",
+  "publisherType": "us-federal",
+  "pubNumber": "Pub. 151",
+  "edition": "Eleventh edition, 2001 (title page: supersedes all previous editions; still NGA's current file, as served 2025-09-19)",
+  "editionSource": "title page, read 2026-12-03",
+  "licence": "US federal government work (public domain)",
+  "licenceQuote": "© COPYRIGHT 2001 BY THE UNITED STATES GOVERNMENT NO COPYRIGHT CLAIMED UNDER TITLE 17 U.S.C.",
+  "share": "yes",
+  "conditions": "NGA's own file, recovered from the Internet Archive (msi.nga.mil does not resolve from here, 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used.",
+  "download": "https://msi.nga.mil/api/publications/download?key=16694076%2FSFH00000%2FPub151bk.pdf&type=view",
+  "archive": "https://web.archive.org/web/20250919210332id_/https://msi.nga.mil/api/publications/download?key=16694076%2FSFH00000%2FPub151bk.pdf&type=view",
+  "files": [
+   {
+    "name": "Pub151bk.pdf",
+    "original": "https://msi.nga.mil/api/publications/download?key=16694076%2FSFH00000%2FPub151bk.pdf&type=view",
+    "captured": "20250919",
+    "archive": "https://web.archive.org/web/20250919210332id_/https://msi.nga.mil/api/publications/download?key=16694076%2FSFH00000%2FPub151bk.pdf&type=view",
+    "bytes": 1701927,
+    "sha256": "a6186ec1f2eb15de47e33948556558cd8da32a4426093beee0f57795013cd08a"
+   }
+  ],
+  "sourceIds": [
+   "F0791",
+   "F0761"
+  ],
+  "format": "PDF",
+  "sizeMB": 1.7,
+  "lcc": null,
+  "verdict": "include",
+  "why": "Sailing distances in nautical miles between the world's ports.",
+  "checked": "2026-12-03",
+  "link": {
+   "status": "error",
+   "detail": "URLError: [Errno 11002] getaddrinfo failed",
+   "seconds": 0.0
+  }
+ },
+ {
+  "id": "nga-wpi-data-2026",
+  "area": "recheck",
+  "gaps": [],
+  "domain": "Transport & navigation",
+  "topic": "Specialist references",
+  "title": "World Port Index (Pub. 150), data file",
+  "publisher": "National Geospatial-Intelligence Agency",
+  "publisherType": "us-federal",
+  "pubNumber": "Pub. 150",
+  "edition": "UpdatedPub150.csv as served 2026-09-29: 3,807 ports, 100+ fields per port (the current form of Pub. 150)",
+  "editionSource": "title page, read 2026-12-03",
+  "licence": "US federal government work (public domain)",
+  "licenceQuote": "none in the file",
+  "share": "yes",
+  "conditions": "NGA's own file, recovered from the Internet Archive (msi.nga.mil does not resolve from here, 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used. The archive stores the file gzip-compressed; unpack it. The 2019 PDF (27th edition) is NGA's last PDF and is superseded by this data.",
+  "download": "https://msi.nga.mil/api/publications/download?type=view&key=16920959%2FSFH00000%2FUpdatedPub150.csv",
+  "archive": "https://web.archive.org/web/20260929232408id_/https://msi.nga.mil/api/publications/download?type=view&key=16920959%2FSFH00000%2FUpdatedPub150.csv",
+  "files": [
+   {
+    "name": "UpdatedPub150.csv",
+    "original": "https://msi.nga.mil/api/publications/download?type=view&key=16920959%2FSFH00000%2FUpdatedPub150.csv",
+    "captured": "20260929",
+    "archive": "https://web.archive.org/web/20260929232408id_/https://msi.nga.mil/api/publications/download?type=view&key=16920959%2FSFH00000%2FUpdatedPub150.csv",
+    "bytes": 372287,
+    "sha256": "b913769eea4be47ed99c880c7bcbe10ce7fae7ef6117e17393230b2cddc15db1"
+   }
+  ],
+  "sourceIds": [
+   "F0792"
+  ],
+  "format": "CSV",
+  "sizeMB": 0.4,
+  "lcc": null,
+  "verdict": "include",
+  "why": "Location, facilities and services of every major port; current data.",
+  "checked": "2026-12-03",
+  "link": {
+   "status": "error",
+   "detail": "URLError: [Errno 11001] getaddrinfo failed",
+   "seconds": 0.0
+  }
+ },
+ {
+  "id": "nga-pub117-2014",
+  "area": "recheck",
+  "gaps": [],
+  "domain": "Transport & navigation",
+  "topic": "Specialist references",
+  "title": "Radio Navigational Aids",
+  "publisher": "National Geospatial-Intelligence Agency",
+  "publisherType": "us-federal",
+  "pubNumber": "Pub. 117",
+  "edition": "2014 edition (title page: cancels all previous editions); NGA's file as served 2026-02-10; 710 pages",
+  "editionSource": "title page, read 2026-12-03",
+  "licence": "US federal government work (public domain)",
+  "licenceQuote": "© COPYRIGHT 2014 BY THE UNITED STATES GOVERNMENT NO COPYRIGHT CLAIMED UNDER TITLE 17 U.S.C.",
+  "share": "yes",
+  "conditions": "NGA's own file, recovered from the Internet Archive (msi.nga.mil does not resolve from here, 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used. NGA also posts updated single chapters (117chapterN.pdf, captured 2026); the book itself is still the 2014 edition.",
+  "download": "https://msi.nga.mil/api/publications/download?key=16694477/SFH00000/Pub117bk.pdf&type=view",
+  "archive": "https://web.archive.org/web/20260210033252id_/https://msi.nga.mil/api/publications/download?key=16694477/SFH00000/Pub117bk.pdf&type=view",
+  "files": [
+   {
+    "name": "Pub117bk.pdf",
+    "original": "https://msi.nga.mil/api/publications/download?key=16694477/SFH00000/Pub117bk.pdf&type=view",
+    "captured": "20260210",
+    "archive": "https://web.archive.org/web/20260210033252id_/https://msi.nga.mil/api/publications/download?key=16694477/SFH00000/Pub117bk.pdf&type=view",
+    "bytes": 5142057,
+    "sha256": "d6cde67fe0128d8c288b7d776899b1e4bd17b365b039241bee92e3bb068fc4b4"
+   }
+  ],
+  "sourceIds": [
+   "F0792"
+  ],
+  "format": "PDF",
+  "sizeMB": 5.1,
+  "lcc": null,
+  "verdict": "include",
+  "why": "Worldwide radio stations for mariners: time signals, navigational warnings, distress and safety (GMDSS).",
+  "checked": "2026-12-03",
+  "link": {
+   "status": "error",
+   "detail": "URLError: [Errno 11001] getaddrinfo failed",
+   "seconds": 0.0
+  }
+ },
+ {
+  "id": "nga-list-of-lights",
+  "area": "recheck",
+  "gaps": [],
+  "domain": "Transport & navigation",
+  "topic": "Specialist references",
+  "title": "List of Lights, Radio Aids and Fog Signals, Pubs. 110 and 112-116",
+  "publisher": "National Geospatial-Intelligence Agency",
+  "publisherType": "us-federal",
+  "pubNumber": "Pubs. 110, 112-116",
+  "edition": "Per volume (title pages): Pub. 110 2024, 112 2026, 113 2025, 114 2026, 115 2023, 116 2024; Pub. 111 not found",
+  "editionSource": "title page, read 2026-12-03",
+  "licence": "US federal government work (public domain)",
+  "licenceQuote": "© COPYRIGHT 2026 BY THE UNITED STATES GOVERNMENT. NO COPYRIGHT CLAIMED UNDER TITLE 17 U.S.C. (Pub. 112; the others alike)",
+  "share": "yes",
+  "conditions": "NGA's own file, recovered from the Internet Archive (msi.nga.mil does not resolve from here, 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used. Snapshots: NGA corrects these weekly, and each volume says to get the most recent version from NGA. Label them reference only, not for navigation. No official copy of Pub. 111 (West Coasts of North and South America, Hawaii, the Pacific) was found; old private copies are not used.",
+  "download": "https://msi.nga.mil/api/publications/download?key=16694312/SFH00000/NIMA_LOL/Pub110/Pub110bk.pdf&type=view",
+  "archive": "https://web.archive.org/web/20260407062913id_/https://msi.nga.mil/api/publications/download?key=16694312/SFH00000/NIMA_LOL/Pub110/Pub110bk.pdf&type=view",
+  "files": [
+   {
+    "name": "LoL_Pub110.pdf",
+    "original": "https://msi.nga.mil/api/publications/download?key=16694312/SFH00000/NIMA_LOL/Pub110/Pub110bk.pdf&type=view",
+    "captured": "20260407",
+    "archive": "https://web.archive.org/web/20260407062913id_/https://msi.nga.mil/api/publications/download?key=16694312/SFH00000/NIMA_LOL/Pub110/Pub110bk.pdf&type=view",
+    "bytes": 14046342,
+    "sha256": "7a8895e449341f119917f163378d5e9ededea4b243764610d97b90f65948af54"
+   },
+   {
+    "name": "LoL_Pub112.pdf",
+    "original": "https://msi.nga.mil/api/publications/download?key=16694312/SFH00000/NIMA/LoL/NGA_LoL_Pub112.pdf&type=view",
+    "captured": "20261011",
+    "archive": "https://web.archive.org/web/20261011020342id_/https://msi.nga.mil/api/publications/download?key=16694312/SFH00000/NIMA/LoL/NGA_LoL_Pub112.pdf&type=view",
+    "bytes": 21548481,
+    "sha256": "5e9fc7cc6893fa42265d835ee1707a7100b7f041c853fb0d06ceb310428356d3"
+   },
+   {
+    "name": "LoL_Pub113.pdf",
+    "original": "https://msi.nga.mil/api/publications/download?key=16694312/SFH00000/NIMA/LoL/NGA_LoL_Pub113.pdf&type=view",
+    "captured": "20251211",
+    "archive": "https://web.archive.org/web/20251211090419id_/https://msi.nga.mil/api/publications/download?key=16694312/SFH00000/NIMA/LoL/NGA_LoL_Pub113.pdf&type=view",
+    "bytes": 16135044,
+    "sha256": "90816c796bb586f973bca13367fdca62ed430e30583a15f0b269df264cffe217"
+   },
+   {
+    "name": "LoL_Pub114.pdf",
+    "original": "https://msi.nga.mil/api/publications/download?key=16694312%2FSFH00000%2FNIMA%2FLoL%2FNGA_LoL_Pub114.pdf&type=download",
+    "captured": "20260914",
+    "archive": "https://web.archive.org/web/20260914135714id_/https://msi.nga.mil/api/publications/download?key=16694312%2FSFH00000%2FNIMA%2FLoL%2FNGA_LoL_Pub114.pdf&type=download",
+    "bytes": 8853905,
+    "sha256": "c03bf453ada59f07bc5e1647640ef6a4a4bf26663b54036599f4a1735f2102a0"
+   },
+   {
+    "name": "LoL_Pub115.pdf",
+    "original": "https://msi.nga.mil/api/publications/download?key=16694312/SFH00000/NIMA_LOL/Pub115/Pub115bk.pdf",
+    "captured": "20241130",
+    "archive": "https://web.archive.org/web/20241130091926id_/https://msi.nga.mil/api/publications/download?key=16694312/SFH00000/NIMA_LOL/Pub115/Pub115bk.pdf",
+    "bytes": 4261237,
+    "sha256": "4099add0fad9ef6471bd7bef70761be4064f3076b9ee03563ad1efad794d644a"
+   },
+   {
+    "name": "LoL_Pub116.pdf",
+    "original": "https://msi.nga.mil/api/publications/download?key=16694312/SFH00000/NIMA_LOL/Pub116/Pub116bk.pdf",
+    "captured": "20241130",
+    "archive": "https://web.archive.org/web/20241130053352id_/https://msi.nga.mil/api/publications/download?key=16694312/SFH00000/NIMA_LOL/Pub116/Pub116bk.pdf",
+    "bytes": 10077268,
+    "sha256": "d9fe5124ab31593371a42590d39b028c3801ea00ee9bcb1588b2b6de4ae668a3"
+   }
+  ],
+  "sourceIds": [
+   "F0790"
+  ],
+  "format": "PDF",
+  "sizeMB": 74.9,
+  "lcc": null,
+  "verdict": "include",
+  "why": "Lights, fog signals and radio aids along the world's coasts outside the US.",
+  "checked": "2026-12-03",
+  "link": {
+   "status": "error",
+   "detail": "URLError: [Errno 11001] getaddrinfo failed",
+   "seconds": 0.0
+  }
+ },
+ {
+  "id": "nga-sig-0012-utmups",
+  "area": "recheck",
+  "gaps": [],
+  "domain": "Transport & navigation",
+  "topic": "Maps, coordinate systems, MGRS/UTM, map symbols",
+  "title": "The Universal Grids and the Transverse Mercator and Polar Stereographic Map Projections",
+  "publisher": "National Geospatial-Intelligence Agency",
+  "publisherType": "us-federal",
+  "pubNumber": "NGA.SIG.0012_2.0.0_UTMUPS",
+  "edition": "Version 2.0.0, 2014-03-25 (title page; revision of DMA TM 8358.2, 1989); 86 pages",
+  "editionSource": "title page, read 2026-12-03",
+  "licence": "US federal government work (public domain)",
+  "licenceQuote": "none on the title page",
+  "share": "yes",
+  "conditions": "NGA's own file, recovered from the Internet Archive (msi.nga.mil does not resolve from here, 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used. Captured 2020-10-30 from NGA's standards registry; version 2.0.0 is still the edition the registry lists.",
+  "download": "https://nsgreg.nga.mil/NSGDOC/files/doc/Document/NGA_SIG_0012_2.0.0_UTMUPS.pdf",
+  "archive": "https://web.archive.org/web/20201030065423id_/https://nsgreg.nga.mil/NSGDOC/files/doc/Document/NGA_SIG_0012_2.0.0_UTMUPS.pdf",
+  "files": [
+   {
+    "name": "NGA_SIG_0012_2.0.0_UTMUPS.pdf",
+    "original": "https://nsgreg.nga.mil/NSGDOC/files/doc/Document/NGA_SIG_0012_2.0.0_UTMUPS.pdf",
+    "captured": "20201030",
+    "archive": "https://web.archive.org/web/20201030065423id_/https://nsgreg.nga.mil/NSGDOC/files/doc/Document/NGA_SIG_0012_2.0.0_UTMUPS.pdf",
+    "bytes": 2455020,
+    "sha256": "cafeb8511d46e94c02fc217822e1ecfdd00cb7bf5d6855288f5bcdf7cc03d710"
+   }
+  ],
+  "sourceIds": [
+   "F0756"
+  ],
+  "format": "PDF",
+  "sizeMB": 2.5,
+  "lcc": null,
+  "verdict": "include",
+  "why": "The official UTM and UPS projection formulas behind MGRS and every UTM grid.",
+  "checked": "2026-12-03",
+  "link": {
+   "status": "error",
+   "detail": "URLError: [Errno 11002] getaddrinfo failed",
+   "seconds": 1.2
+  }
+ },
+ {
+  "id": "nga-stnd-0037-grids",
+  "area": "recheck",
+  "gaps": [],
+  "domain": "Transport & navigation",
+  "topic": "Maps, coordinate systems, MGRS/UTM, map symbols",
+  "title": "Universal Grids and Grid Reference Systems",
+  "publisher": "National Geospatial-Intelligence Agency",
+  "publisherType": "us-federal",
+  "pubNumber": "NGA.STND.0037_2.0.0_GRIDS",
+  "edition": "Version 2.0.0, 2014-02-28 (title page); 101 pages",
+  "editionSource": "title page, read 2026-12-03",
+  "licence": "US federal government work (public domain)",
+  "licenceQuote": "none on the title page",
+  "share": "yes",
+  "conditions": "NGA's own file, recovered from the Internet Archive (msi.nga.mil does not resolve from here, 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used. Companion to NGA.SIG.0012; captured 2020-11-01 from NGA's standards registry.",
+  "download": "https://nsgreg.nga.mil/NSGDOC/files/doc/Document/NGA_STND_0037_2.0.0_GRIDS.pdf",
+  "archive": "https://web.archive.org/web/20201101041503id_/https://nsgreg.nga.mil/NSGDOC/files/doc/Document/NGA_STND_0037_2.0.0_GRIDS.pdf",
+  "files": [
+   {
+    "name": "NGA_STND_0037_2.0.0_GRIDS.pdf",
+    "original": "https://nsgreg.nga.mil/NSGDOC/files/doc/Document/NGA_STND_0037_2.0.0_GRIDS.pdf",
+    "captured": "20201101",
+    "archive": "https://web.archive.org/web/20201101041503id_/https://nsgreg.nga.mil/NSGDOC/files/doc/Document/NGA_STND_0037_2.0.0_GRIDS.pdf",
+    "bytes": 9669471,
+    "sha256": "d0cf03f01a62829704259539f926643041973837f6073bd0b39a0a95c5dd6d5d"
+   }
+  ],
+  "sourceIds": [
+   "F0756"
+  ],
+  "format": "PDF",
+  "sizeMB": 9.7,
+  "lcc": null,
+  "verdict": "include",
+  "why": "The MGRS and other grid reference systems, defined by NGA.",
+  "checked": "2026-12-03",
+  "link": {
+   "status": "error",
+   "detail": "URLError: [Errno 11002] getaddrinfo failed",
+   "seconds": 1.2
+  }
+ },
+ {
+  "id": "nga-geonet-names",
+  "area": "recheck",
+  "gaps": [],
+  "domain": "Science, mathematics & education",
+  "topic": "General encyclopedia & dictionary; atlas & gazetteer (world facts)",
+  "title": "GEOnet Names Server (GNS) data files",
+  "publisher": "National Geospatial-Intelligence Agency",
+  "publisherType": "us-federal",
+  "pubNumber": null,
+  "edition": "not seen",
+  "editionSource": "https://geonames.nga.mil/geonames/GNSHome/index.html",
+  "licence": "US federal government work (public domain)",
+  "licenceQuote": "not read",
+  "share": "yes",
+  "conditions": "geonames.nga.mil does not resolve (2026-12-03); the bulk files are not in the archive. Retry when NGA answers.",
+  "download": null,
+  "archive": null,
+  "files": [],
+  "sourceIds": [
+   "F0896"
+  ],
+  "format": "Data files",
+  "sizeMB": null,
+  "lcc": null,
+  "verdict": "not-found",
+  "why": "World place names with coordinates.",
+  "checked": "2026-12-03"
  },
  {
   "id": "appropedia-zim",

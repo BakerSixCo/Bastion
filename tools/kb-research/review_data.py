@@ -62,24 +62,37 @@ def main():
     # Gap fills (owner 2026-12-03, "We should have them"): checked sources where no government source exists.
     gf_path = KB / "gapfill" / "gapfill.json"
     plan = json.loads((KB / "gapfill" / "plan.json").read_text(encoding="utf-8")) if gf_path.exists() else None
+    # A re-checked record (gapfill/recheck.json) that names the research rows it re-checks (sourceIds) replaces them:
+    # same domain, topic and priority, with the edition read from the file and its own link state.
+    by_id = {x["id"]: x for x in rows}
+    replaced = set()
     for r in json.loads(gf_path.read_text(encoding="utf-8")) if gf_path.exists() else []:
         if r["verdict"] != "include":
             continue
+        base = next((by_id[i] for i in r.get("sourceIds") or [] if i in by_id), None)
         dl = r.get("download") or ""
         url = dl if dl.startswith("https://") and " " not in dl else (r.get("editionSource") or "")
         res = r.get("link")
         ln = "unchecked" if not res or "InvalidURL" in str(res.get("detail", "")) else link_state(url, res)
+        if r.get("archive"):
+            ln = "archived"  # the publisher's own file, recovered from the Internet Archive
         zim = "zim" in str(r.get("format") or "").lower()
         rows.append({
-            "id": "GF-" + r["id"], "d": r["domain"], "t": short(r.get("topic") or "Gap fill", 90), "p": "gap fill",
-            "h": "", "role": "encyclopedia" if zim else "authoritative-guide", "iss": short(r.get("publisher"), 90),
+            "id": ("RC-" if base else "GF-") + r["id"], "d": r["domain"],
+            "t": short(r.get("topic") or "Gap fill", 90), "p": base["p"] if base else "gap fill",
+            "h": base["h"] if base else "", "role": base["role"] if base else ("encyclopedia" if zim else "authoritative-guide"),
+            "iss": short(r.get("publisher"), 90),
             "it": r.get("publisherType") or "non-government", "ti": short(r.get("title"), 180),
             "pub": short(r.get("pubNumber"), 40), "ed": short(r.get("edition"), 120), "url": url,
             "fmt": short(r.get("format"), 40), "mb": size(r.get("sizeMB")),
             "off": short(f"{r.get('format') or ''}; licence: {r.get('licence') or 'see publisher'}", 160),
-            "lic": short(r.get("licence"), 120), "why": short(r.get("why"), 220), "by": "gapfill", "v": True,
+            "lic": short(r.get("licence"), 120), "why": short(r.get("why"), 220),
+            "by": base["by"] if base else "gapfill", "v": True,
             "ln": ln, "dis": False, "sh": r.get("share"),
         })
+        if base:
+            replaced.update(i for i in r["sourceIds"] if i in by_id)
+    rows = [x for x in rows if x["id"] not in replaced]
     (OUT / "sources.json").write_text("[\n" + ",\n".join(json.dumps(x, ensure_ascii=False) for x in rows) + "\n]\n",
                                       encoding="utf-8", newline="\n")
     # Size: a ZIM or bulk file shared by many topics is counted once (same size and same first file name).
