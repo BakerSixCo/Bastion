@@ -72,6 +72,21 @@ Tested on named physical hardware (Galaxy S24+ SM-S926U1, Android 17):
   aside, role released, reinstall, files back, `provision.ps1`). **During the new first-start import, tested on the
   S24+:** Library and Settings showed live counts (145 → 238 → 270 documents, "Adding …"), never "No documents yet";
   0 connection waits. `phone-check.ps1`: only "Apply setup" and the location permission left (owner steps).
+- **Owner's setup steps found three more problems (owner "Now", fixed and tested on the S24+, release build):**
+  - *Stuck in ATAK with no Home button:* kiosk mode used Android's lock-task default (power menu only). Now
+    `DeviceManager.KIOSK_FEATURES` keeps Home, Recent, notifications, system info and the power menu (the standard set
+    for a kiosk of several apps); `KioskFeaturesTest`. Seen on the phone: in kiosk mode the Recent, Home and Back
+    buttons are back.
+  - *"Install kit apps" gave no feedback and was tapped twice:* it copied ~500 MB of APKs on the main thread. It and
+    "Apply setup" now run in the background with a progress line and greyed buttons; seen on the phone: "Installing kit
+    apps…" at once, four installs done in ~4 s. (The double tap had only reinstalled the same apps.)
+  - *TAK package import listed every file:* the picker now shows zip files only. On the phone the list was four items.
+  - Meshtastic's local TAK server had been switched off and the phone's USB forward to simulated radio A was lost
+    when the PC's adb restarted (restored with `adb reverse tcp:4403 tcp:4403`). With the owner's go-ahead ("do
+    everything") Claude switched the TAK server and "Mesh to CoT Converter" on, exported the package to Downloads and
+    imported it in BASTION: connected. The TAK channel is 0: LongFast because the simulated radios have no private
+    channel since the 2.8.3 upgrade (simulated radio, no RF); real radios must use a private channel.
+  - JVM tests 398/398, lint clean. Person checks added to `phone-check.ps1`.
 - Release key: not yet backed up (owner told; prerequisite for later updates).
 
 ### TAK picture in BASTION (2026-12-01)

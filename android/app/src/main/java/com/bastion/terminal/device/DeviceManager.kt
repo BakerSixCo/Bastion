@@ -128,7 +128,20 @@ val alias = ComponentName(c.packageName, c.packageName + ".HomeAlias")
         runCatching {
             dpm(c).setLockTaskPackages(admin(c), (listOf(c.packageName) + COMPANIONS.keys + EXTRA_KIOSK + phoneApps(c) + addedApps(c)).toTypedArray())
         }
+        runCatching { dpm(c).setLockTaskFeatures(admin(c), KIOSK_FEATURES) }
     }
+
+    /**
+     * What stays usable in kiosk mode. Android's default is the power menu only: no Home or Recent button, so a
+     * companion app (ATAK, full screen) could be left only with Back (S24+ 12-02: "stuck in TAK, no home button").
+     * A kiosk of several apps keeps Home (BASTION is the home screen and allowed) and Recent to switch between them,
+     * the status bar's system info, and notifications, so a team alert or mesh message is seen from inside a companion
+     * app (Quick Settings stays off in kiosk mode).
+     */
+    const val KIOSK_FEATURES =
+        DevicePolicyManager.LOCK_TASK_FEATURE_HOME or DevicePolicyManager.LOCK_TASK_FEATURE_OVERVIEW or
+            DevicePolicyManager.LOCK_TASK_FEATURE_NOTIFICATIONS or DevicePolicyManager.LOCK_TASK_FEATURE_SYSTEM_INFO or
+            DevicePolicyManager.LOCK_TASK_FEATURE_GLOBAL_ACTIONS
 
     /**
      * The phone's own call, text and contacts apps. A BASTION phone is still a phone: these are never hidden and kiosk
