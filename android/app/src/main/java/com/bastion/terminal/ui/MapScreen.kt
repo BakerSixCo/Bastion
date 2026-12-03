@@ -5,7 +5,6 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.runtime.DisposableEffect
 import android.graphics.Bitmap
 import android.graphics.BitmapFactory
-import android.util.LruCache
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
@@ -78,6 +77,7 @@ import com.bastion.terminal.link.Cot
 import com.bastion.terminal.link.LinkClient
 import com.bastion.terminal.link.TakContact
 import com.bastion.terminal.map.Dem
+import com.bastion.terminal.map.ElevationSource
 import com.bastion.terminal.map.Geo
 import com.bastion.terminal.map.PackLabel
 import com.bastion.terminal.map.MapPack
@@ -85,6 +85,7 @@ import com.bastion.terminal.map.Mgrs
 import com.bastion.terminal.map.MapPacks
 import com.bastion.terminal.map.TerrainRoute
 import com.bastion.terminal.map.RoadGraph
+import com.bastion.terminal.map.TileCache
 import com.bastion.terminal.nav.LocationSource
 import com.bastion.terminal.nav.Nav
 import kotlinx.coroutines.CoroutineScope
@@ -181,14 +182,21 @@ private val PLACE_MARKS = mapOf(
  */
 private class MapData(private val scope: CoroutineScope) {
     val version = mutableIntStateOf(0)
-    private val images = LruCache<String, ImageBitmap>(200)
-    private val cells = LruCache<String, List<MapPack.Feature>>(60)
+    // Sized in bytes (a quarter of the app's memory limit, about 500 tiles on the S24+), and each frame may ask for
+    // only as many tiles as fit, so a busy view settles instead of evicting its own tiles (TileCache explains).
+    private val images = TileCache<ImageBitmap>(
+        Runtime.getRuntime().maxMemory() / 4, Geo.TILE.toLong() * Geo.TILE * 4,
+    ) { it.width.toLong() * it.height * 4 }
+    private val cells = TileCache<List<MapPack.Feature>>(60, 1) { 1 } // counted, not sized: 60 cells as before
     private val loading = HashSet<String>()
     private val absent = HashSet<String>()
 
-    private fun <T : Any> fetch(key: String, cache: LruCache<String, T>, load: () -> T?): T? {
+    /** Call at the start of each draw: the per-frame tile budget starts again. */
+    fun beginFrame() { images.beginFrame(); cells.beginFrame() }
+
+    private fun <T : Any> fetch(key: String, cache: TileCache<T>, load: () -> T?): T? {
         cache.get(key)?.let { return it }
-        if (key in absent || !loading.add(key)) return null
+        if (key in absent || !cache.mayLoad(key) || !loading.add(key)) return null
         scope.launch {
             val v = withContext(Dispatchers.Default) { runCatching { load() }.getOrNull() }
             loading.remove(key)
@@ -200,6 +208,9 @@ private class MapData(private val scope: CoroutineScope) {
 
     fun image(pack: MapPack, kind: String, z: Int, x: Int, y: Int): ImageBitmap? =
         fetch("${pack.name}/$kind/$z/$x/$y", images) { render(pack, kind, z, x, y) }
+
+    /** True once a tile is known not to exist in that pack (for example, no elevation there). */
+    fun missing(pack: MapPack, kind: String, z: Int, x: Int, y: Int): Boolean = "${pack.name}/$kind/$z/$x/$y" in absent
 
     fun cell(pack: MapPack, id: String, x: Int, y: Int): List<MapPack.Feature>? =
         fetch("${pack.name}/$id/$x/$y", cells) { pack.cell(id, x, y) }
@@ -402,6 +413,7 @@ private fun MapView(store: MapPacks, packs: List<MapPack>, modifier: Modifier) {
                 },
         ) {
             data.version.intValue // redraw when a tile or layer cell arrives
+            data.beginFrame()
             val s = Geo.TILE * 2.0.pow(zoom) * density
             fun sx(x: Double) = ((x - cx) * s + size.width / 2).toFloat()
             fun sy(y: Double) = ((y - cy) * s + size.height / 2).toFloat()
@@ -412,24 +424,45 @@ private fun MapView(store: MapPacks, packs: List<MapPack>, modifier: Modifier) {
             // The tile level whose pixels are closest to the screen's.
             val want = floor(zoom + ln(density.toDouble()) / ln(2.0) + 0.3).toInt()
 
+            fun tile(img: ImageBitmap, n: Int, tx: Int, ty: Int, alpha: Float, smooth: Boolean) {
+                val tilePx = s / n
+                drawImage(
+                    img,
+                    dstOffset = IntOffset(floor(sx(tx.toDouble() / n)).toInt(), floor(sy(ty.toDouble() / n)).toInt()),
+                    dstSize = IntSize(ceil(tilePx).toInt() + 1, ceil(tilePx).toInt() + 1),
+                    alpha = alpha,
+                    filterQuality = if (smooth) FilterQuality.Low else FilterQuality.None,
+                )
+            }
+
             fun raster(pack: MapPack, kind: String, minZ: Int, maxZ: Int, alpha: Float, smooth: Boolean) {
                 if (want < minZ - 2) return // far too zoomed out for this pack: a coarser one covers it
                 val z = want.coerceIn(minZ, maxZ)
                 val n = Geo.tilesAcross(z)
-                val tilePx = s / n
                 // Only the tiles this pack has: inside its own bounds.
                 val x0 = maxOf(floor(vx0 * n).toInt(), Geo.tileX(pack.west, z)); val x1 = minOf(floor(vx1 * n).toInt(), Geo.tileX(pack.east, z))
                 val y0 = maxOf(floor(vy0 * n).toInt(), Geo.tileY(pack.north, z)); val y1 = minOf(floor(vy1 * n).toInt(), Geo.tileY(pack.south, z))
                 if (x0 > x1 || y0 > y1 || (x1 - x0 + 1).toLong() * (y1 - y0 + 1) > 300) return
+                for (ty in y0..y1) for (tx in x0..x1) data.image(pack, kind, z, tx, ty)?.let { tile(it, n, tx, ty, alpha, smooth) }
+            }
+
+            // A computed layer at elevation level ez: each tile takes its own pack (ElevationSource), so neighbouring
+            // packs join without a seam and an overlap is never shaded twice.
+            fun computed(kind: String, ez: Int, from: List<MapPack>, alpha: Float, smooth: Boolean) {
+                val n = Geo.tilesAcross(ez)
+                val x0 = floor(vx0 * n).toInt(); val x1 = floor(vx1 * n).toInt()
+                val y0 = floor(vy0 * n).toInt(); val y1 = floor(vy1 * n).toInt()
+                if ((x1 - x0 + 1).toLong() * (y1 - y0 + 1) > 300) return
                 for (ty in y0..y1) for (tx in x0..x1) {
-                    val img = data.image(pack, kind, z, tx, ty) ?: continue
-                    drawImage(
-                        img,
-                        dstOffset = IntOffset(floor(sx(tx.toDouble() / n)).toInt(), floor(sy(ty.toDouble() / n)).toInt()),
-                        dstSize = IntSize(ceil(tilePx).toInt() + 1, ceil(tilePx).toInt() + 1),
-                        alpha = alpha,
-                        filterQuality = if (smooth) FilterQuality.Low else FilterQuality.None,
+                    val order = ElevationSource.order(
+                        from, { doubleArrayOf(it.west, it.south, it.east, it.north) }, { it.areaKm2 },
+                        Geo.lon(tx.toDouble() / n), Geo.lat((ty + 1.0) / n), Geo.lon((tx + 1.0) / n), Geo.lat(ty.toDouble() / n),
                     )
+                    for (p in order) {
+                        if (data.missing(p, kind, ez, tx, ty)) continue // no elevation for this tile there: try the next
+                        data.image(p, kind, ez, tx, ty)?.let { tile(it, n, tx, ty, alpha, smooth) }
+                        break
+                    }
                 }
             }
 
@@ -438,15 +471,17 @@ private fun MapView(store: MapPacks, packs: List<MapPack>, modifier: Modifier) {
             visible.forEach { p -> p.topo?.let { raster(p, "topo", it.minZoom, it.maxZoom, 1f, true) } }
             // Satellite imagery replaces the drawn map where a pack has it; lines, places and the grid still go on top.
             if (SAT in on) visible.forEach { p -> p.sat?.let { raster(p, SAT, it.minZoom, it.maxZoom, 1f, true) } }
-            // Computed layers come from the most detailed elevation at the centre only (no double shading).
+            // Computed layers use the elevation level of the most detailed pack at the centre, from every pack at that
+            // level (one pack per tile, so no double shading).
             val withElev = visible.filter { it.elevZoom != null }
             val here = withElev.filter { it.contains(Geo.lat(cy), Geo.lon(cx)) }.maxByOrNull { it.elevZoom!! * 1000.0 - it.areaKm2 / 1e7 }
-            (if (here != null) listOf(here) else withElev).forEach { p ->
-                val ez = p.elevZoom!!
-                if (SHADE in on && want >= ez - 2) raster(p, SHADE, ez, ez, 1f, true)
-                if (SLOPE in on && want >= ez - 1) raster(p, SLOPE, ez, ez, 0.6f, false)
+            val levels = if (here != null) listOf(here.elevZoom!!) else withElev.map { it.elevZoom!! }.distinct()
+            for (ez in levels) {
+                val from = withElev.filter { it.elevZoom == ez }
+                if (SHADE in on && want >= ez - 2) computed(SHADE, ez, from, 1f, true)
+                if (SLOPE in on && want >= ez - 1) computed(SLOPE, ez, from, 0.6f, false)
                 if (SUN in on && want >= ez - 1 && sunAt.elevation > 0) {
-                    raster(p, "$SUN@${sunAt.azimuth.roundToInt()},${sunAt.elevation.roundToInt()}", ez, ez, 1f, true)
+                    computed("$SUN@${sunAt.azimuth.roundToInt()},${sunAt.elevation.roundToInt()}", ez, from, 1f, true)
                 }
             }
             if ("land" in on) visible.forEach { p -> p.land?.let { raster(p, "land", it.minZoom, it.maxZoom, 0.45f, true) } }

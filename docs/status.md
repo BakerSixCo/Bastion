@@ -41,6 +41,18 @@ Implemented (v0.1.0, `android/`):
 
 ## Test evidence
 
+### Map flicker and shading seam (2026-12-03, owner report)
+
+- **Flicker:** a zoomed-out view (50 km, several state packs, shaded relief on) asked for more tiles than the 200-image
+  cache held, so arriving tiles evicted tiles on screen and the map reloaded forever. Fixed with a byte-sized cache
+  (a quarter of the memory limit) and a per-frame tile budget (`map/TileCache`, `TileCacheTest` replays the loop).
+- **Seam:** shaded relief, steepness and sun came from the one pack whose box held the screen centre, so shading
+  stopped where Oregon's box ends near Meridian. Each tile now picks its own pack (`map/ElevationSource`,
+  `ElevationSourceTest`).
+- **Tested on the Galaxy S24+ (release build):** 5 screenshots in a row of a still map. Before: 187k–487k pixels
+  changed between frames. After: 0 at 50 km, 100 km, 12.5 km and 1 km; shading continuous across the view.
+  JVM: 416 tests pass (3 skipped), lint clean.
+
 ### Release build on the Galaxy S24+ (2026-12-02, owner "A" + "Go")
 
 Tested on named physical hardware (Galaxy S24+ SM-S926U1, Android 17):
