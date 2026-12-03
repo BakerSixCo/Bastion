@@ -102,9 +102,11 @@ The speech model (`tools/kit/speech/vosk-model-small-en-us-0.15/`, Apache-2.0) i
 `Android/media/com.bastion.terminal/speech/` by `provision.ps1`, never downloaded by the app. Push-to-talk is in Ask
 only (owner 12-01): one phrase per tap, shown for 2 s before it searches, never used for mesh messages (`SpeechTest`).
 
-Model files (`.litertlm`) are managed assets: the user imports them into
-app storage (`files/models/`) via the file picker; the app never downloads
-them (BASTION never connects to the internet) and they are never committed or bundled.
+Model files (`.litertlm`) are managed assets in app storage (`files/models/`): `provision.ps1` copies the one that
+suits the phone's memory to `Android/media/com.bastion.terminal/models/` and BASTION imports it by itself (at start,
+when Settings opens, on Rescan), then deletes that copy (`LocalAi.pick`/`toImport`, owner 12-02); the user may also
+import one with the file picker. The app never downloads them (BASTION never connects to the internet) and they are
+never committed or bundled.
 
 ZIM files (offline reference, e.g. Kiwix Wikipedia) live in BASTION's own
 app-specific folder `Android/media/com.bastion.terminal/zim/` and are opened

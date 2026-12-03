@@ -99,6 +99,9 @@ fun BastionApp() {
         ZimLibrary.get(ctx).restore()
         com.bastion.terminal.data.LibraryStore.get(ctx).importKit(ZimLibrary.get(ctx))
     }
+    // The AI model that suits this phone's memory, from BASTION's models folder (no file picker). Beside the
+    // documents, not after them: indexing a kit's documents takes minutes.
+    LaunchedEffect(Unit) { com.bastion.terminal.ai.LocalAi.get(ctx).checkKit() }
     // Always-on service (if enabled): keeps the mesh inbox and auto-answer alive in the background.
     LaunchedEffect(Unit) { com.bastion.terminal.BastionService.sync(ctx) }
     // Make sure the mesh inbox reader is actually connected (Android can leave it unbound).

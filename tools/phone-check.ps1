@@ -87,18 +87,21 @@ Check 'Location permission' ($perms -match 'ACCESS_FINE_LOCATION: granted=true')
 $locMode = A shell settings get secure location_mode
 Check 'Location on' ($locMode -ne '0') 'Android Location setting is on' "location_mode=$locMode"
 
-# Models (found 11-30: models pushed over adb were not in the media index, so the import picker showed nothing).
-# No --where clause: Windows PowerShell 5.1 mangles nested quotes in native arguments.
-$indexed = A shell content query --uri content://media/external/file --projection _display_name
-$inDownload = A shell 'ls /sdcard/Download/'
-$expected = @(Get-ChildItem $Kit -File -Filter '*.litertlm' -ErrorAction SilentlyContinue)
-foreach ($m in $expected) {
-    if ($inDownload -match [regex]::Escape($m.Name)) {
-        Check "Model indexed: $($m.Name)" ($indexed -match [regex]::Escape($m.Name)) 'visible to the import picker'
-    } else {
-        Info "Model $($m.Name)" 'not in Download (already imported or not copied)'
-    }
+# Model (12-02: importing by file picker was a chore; provision.ps1 now copies the model that suits the phone to
+# BASTION's models folder, and BASTION imports it on start and deletes that copy). The chosen model still there means
+# BASTION has not been opened since, or the import failed (Home > Local AI says why). Same rule as provision.ps1.
+$waiting = @(A shell "ls /sdcard/Android/media/$pkg/models/ 2>/dev/null" | ForEach-Object { "$_".Trim() } | Where-Object { $_ -match '\.litertlm$' })
+$kitModels = @(Get-ChildItem $Kit -File -Filter '*.litertlm' -ErrorAction SilentlyContinue | Sort-Object Length)
+$chosen = $null
+if ($kitModels) {
+    $memKb = [long](("$(A shell grep MemTotal /proc/meminfo)") -replace '\D', '')
+    $share = 0.35
+    $fit = @($kitModels | Where-Object { $_.Length -le $memKb * 1024 * $share })
+    $chosen = if ($fit) { $fit[-1].Name } else { $kitModels[0].Name }
+    Check 'AI model imported' ($waiting -notcontains $chosen) "$chosen (chosen for this phone's memory) is not waiting in the models folder; open BASTION once after provision.ps1" ($waiting -join ', ')
 }
+$others = @($waiting | Where-Object { $_ -ne $chosen })
+if ($others) { Info 'Models folder' "also holds $($others -join ', '): not used on this phone; delete to free space" }
 $imported = A shell run-as $pkg ls files/models
 if ($LASTEXITCODE -eq 0 -and $imported) { Info 'Imported models' ($imported -replace "`r?`n", ', ') }
 else { Info 'Imported models' 'none readable (none imported, or a release build)' }
@@ -156,7 +159,7 @@ Write-Host '  - Team alert vibration: Mesh > Units and TAK > "Feel the team aler
 Write-Host '  - ATAK: Mesh > Units and TAK > "Send to ATAK"; ATAK imports it and its TAK server dot turns green (emulator 12-01: Import > Choose App greys out .zip files).'
 Write-Host '  - Radio firmware: every radio on 2.8.1 or newer (Meshtastic > Connection shows it). Older radios carry TAK positions and chat only: alerts, markers, shapes and CASEVAC are dropped (measured 12-01).'
 Write-Host '  - Voice: in Ask, tap the microphone, allow it once, say "how do I treat a burn"; the words appear, then it searches after 2 s.'
-Write-Host '  - Ask: import a model, ask "How do I treat hypothermia?"; note load time, GPU or CPU, and what is shown.'
+Write-Host '  - Ask: Settings > Local AI names the model chosen for this phone (E4B on 12 GB, E2B on 8 GB); ask "How do I treat hypothermia?"; note load time, GPU or CPU, and what is shown.'
 Write-Host '  - Routing: a walking route and a driving route across two state packs.'
 Write-Host '  - Kiosk: with "Lock phone to BASTION" on, open ATAK: the Home, Recent and Back buttons are there and Home returns to BASTION (S24+ 12-02: no Home button, stuck in ATAK). "Install kit apps" shows "Installing kit apps..." at once.'
 Write-Host '  - Library on first start: while documents are being added, Library and Settings show progress, never "No documents yet" or "0 document(s)" (S24+ 12-02, release build: both shown while 214 were already indexed; the indexer held the database).'

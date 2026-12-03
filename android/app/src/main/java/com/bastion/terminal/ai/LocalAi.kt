@@ -3,13 +3,21 @@ package com.bastion.terminal.ai
 import android.content.Context
 import android.net.Uri
 import android.provider.OpenableColumns
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.currentCoroutineContext
+import kotlinx.coroutines.ensureActive
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
 import java.io.File
+import java.io.InputStream
 
 /** Honest, user-visible state of the local AI. */
 sealed class AiState {
@@ -25,14 +33,24 @@ sealed class AiState {
 
 /**
  * App-wide owner of the model file and the loaded runtime. Model files are
- * managed assets: imported by the user (Android file picker) into app-private
- * storage, never bundled in the APK, never committed to git, never downloaded
- * by the app (BASTION never connects to the internet).
+ * managed assets: imported into app-private storage, either from BASTION's
+ * models folder (where the PC setup tool puts the one that suits the phone,
+ * [importFromKit]) or by the user (Android file picker); never bundled in the
+ * APK, never committed to git, never downloaded by the app (BASTION never
+ * connects to the internet).
  */
 class LocalAi private constructor(private val app: Context) {
 
     private val _state = MutableStateFlow<AiState>(AiState.NoModel)
     val state: StateFlow<AiState> = _state
+
+    // Kit imports outlive the screen that asked for one: leaving Settings must not cancel a 3.7 GB copy halfway.
+    private val background = CoroutineScope(SupervisorJob() + Dispatchers.IO)
+    private var kitJob: Job? = null
+
+    private val _kitNote = MutableStateFlow<String?>(null)
+    /** What the last automatic import from the models folder did, in plain words; null if it had nothing to do. */
+    val kitNote: StateFlow<String?> = _kitNote
 
     private val lock = Mutex()
     private var model: LocalModel? = null
@@ -67,6 +85,10 @@ class LocalAi private constructor(private val app: Context) {
      */
     fun fitsMemory(f: File): Boolean = f.length() <= phoneMemory() * MEMORY_SHARE
 
+    /** BASTION's "models" folders (phone storage and SD card): model files copied here are imported on start. */
+    fun kitFolders(): List<File> =
+        app.externalMediaDirs.filterNotNull().map { File(it, KIT_DIR).apply { mkdirs() } }.filter { it.isDirectory }
+
     /** The model the owner picked by name, or null for "choose for me". */
     fun chosenName(): String? = prefs.getString("model", null)?.takeIf { n -> models().any { it.name == n } }
 
@@ -92,7 +114,7 @@ class LocalAi private constructor(private val app: Context) {
         val all = models()
         if (all.isEmpty()) return null
         chosenName()?.let { n -> return all.first { it.name == n } }
-        return all.lastOrNull(::fitsMemory) ?: all.first()
+        return pick(all, File::length, phoneMemory())
     }
 
     /** Re-derives state from disk (call at startup). Does not load weights. */
@@ -103,10 +125,7 @@ class LocalAi private constructor(private val app: Context) {
         _state.value = currentModelFile()?.let { AiState.Ready(it) } ?: AiState.NoModel
     }
 
-    /**
-     * Copies a picked .litertlm file into app storage, streaming (the file is
-     * GBs; it is never held in memory). Other models stay; see [currentModelFile].
-     */
+    /** Copies a picked .litertlm file into app storage. */
     suspend fun importModel(uri: Uri): String = withContext(Dispatchers.IO) {
         lock.withLock {
             val resolver = app.contentResolver
@@ -126,46 +145,115 @@ class LocalAi private constructor(private val app: Context) {
             if (!fileName.endsWith(MODEL_EXT)) {
                 return@withLock "Not a LiteRT-LM model: expected a $MODEL_EXT file, got \"$fileName\"."
             }
-            val free = modelDir().usableSpace
-            size?.let { if (it > free - SPACE_MARGIN) return@withLock "Not enough storage: model needs ${it / 1_000_000} MB, ${free / 1_000_000} MB free." }
+            copyInLocked(fileName, size) { resolver.openInputStream(uri) }.fold(
+                onSuccess = { target ->
+                    "Imported model “$fileName” (${target.length() / 1_000_000} MB)." +
+                        (if (currentModelFile()?.name == fileName) " It loads on first question."
+                        else " BASTION keeps using “${currentModelFile()?.nameWithoutExtension}”, which suits this phone's memory better; you can pick the other one above.")
+                },
+                onFailure = { "Model import failed: ${it.message ?: it.javaClass.simpleName}" },
+            )
+        }
+    }
 
-            unloadLocked()
-            val tmp = File(modelDir(), "$fileName.part")
-            val target = File(modelDir(), fileName)
-            try {
-                _state.value = AiState.Importing(0, size)
-                val input = resolver.openInputStream(uri) ?: return@withLock "Could not open the selected file."
-                input.use { inp ->
-                    tmp.outputStream().use { out ->
-                        val buf = ByteArray(1 shl 20)
-                        var copied = 0L
-                        var lastReport = 0L
-                        while (true) {
-                            val n = inp.read(buf)
-                            if (n < 0) break
-                            out.write(buf, 0, n)
-                            copied += n
-                            if (copied - lastReport >= 32L shl 20) {
-                                lastReport = copied
-                                _state.value = AiState.Importing(copied, size)
-                            }
+    /**
+     * Looks in the models folders, unless a look is already under way: at start, when Settings opens, and on Rescan.
+     * On a managed phone BASTION is the home screen and seldom restarts, so start alone would miss a model copied
+     * in later (S24+ 12-02).
+     */
+    @Synchronized
+    fun checkKit() {
+        if (kitJob?.isActive != true) kitJob = background.launch { importFromKit() }
+    }
+
+    /**
+     * Imports, with no file picker, the model this phone should use when it is waiting in the models folders: the
+     * pick among those and the models already imported, by [pick] (the same rule as [currentModelFile]). Others stay
+     * in the folder and are named in [kitNote]. A folder copy byte-for-byte the same as an imported model is deleted;
+     * a different file under the same name is a new version. After a complete copy the folder's copy is deleted, so
+     * the phone does not hold the model twice.
+     */
+    suspend fun importFromKit() = withContext(Dispatchers.IO) {
+        lock.withLock {
+            val offered = kitFolders().flatMap { d -> d.listFiles { f -> f.isFile && f.name.endsWith(MODEL_EXT) }.orEmpty().asList() }
+            val duplicates = offered.filter { f -> models().firstOrNull { it.name == f.name }?.let { sameBytes(it, f) } == true }
+            duplicates.forEach { it.delete() }
+            val waiting = offered - duplicates.toSet()
+            val best = toImport(waiting, models(), File::length, File::getName, phoneMemory())
+            fun leftOver(): String {
+                val left = waiting.filter { it != best && it.exists() }
+                return if (left.isEmpty()) "" else " In BASTION's models folder but not used on this phone: " +
+                    left.joinToString { it.name } + ". Delete it to free space, or use “Add another model”."
+            }
+            if (best == null) {
+                _kitNote.value = leftOver().trim().ifEmpty { null }
+                return@withLock
+            }
+            val size = best.length()
+            copyInLocked(best.name, size) { best.inputStream() }.fold(
+                onSuccess = { target ->
+                    if (target.length() == size) best.delete()
+                    _kitNote.value = "Imported ${best.nameWithoutExtension} from BASTION's models folder: the model that " +
+                        "suits this phone's memory." + (if (currentModelFile()?.name == best.name) "" else
+                            " BASTION keeps using your pick, ${currentModelFile()?.nameWithoutExtension}.") + leftOver()
+                },
+                onFailure = { _kitNote.value = "Could not import ${best.name} from the models folder: ${it.message ?: it.javaClass.simpleName}" },
+            )
+        }
+    }
+
+    private suspend fun sameBytes(a: File, b: File): Boolean =
+        a.length() == b.length() && a.inputStream().use { x -> b.inputStream().use { y -> sameContent(x, y) } }
+
+    /**
+     * Streams a model into app storage (the file is GBs; it is never held in memory), through a .part file that is
+     * renamed only once the copy is complete. Caller holds [lock]. Other models stay; see [currentModelFile].
+     */
+    private suspend fun copyInLocked(fileName: String, size: Long?, open: () -> InputStream?): Result<File> {
+        val free = modelDir().usableSpace
+        size?.let {
+            if (it > free - SPACE_MARGIN) {
+                return Result.failure(IllegalStateException("Not enough storage: model needs ${it / 1_000_000} MB, ${free / 1_000_000} MB free."))
+            }
+        }
+        unloadLocked()
+        // A copy cut off earlier (BASTION stopped mid-import) leaves a .part file: never used, only in the way.
+        modelDir().listFiles { f -> f.name.endsWith(PART_EXT) }?.forEach { it.delete() }
+        val tmp = File(modelDir(), "$fileName$PART_EXT")
+        val target = File(modelDir(), fileName)
+        return try {
+            _state.value = AiState.Importing(0, size)
+            val input = open() ?: throw IllegalStateException("Could not open the file.")
+            input.use { inp ->
+                tmp.outputStream().use { out ->
+                    val buf = ByteArray(1 shl 20)
+                    var copied = 0L
+                    var lastReport = 0L
+                    while (true) {
+                        currentCoroutineContext().ensureActive()
+                        val n = inp.read(buf)
+                        if (n < 0) break
+                        out.write(buf, 0, n)
+                        copied += n
+                        if (copied - lastReport >= 32L shl 20) {
+                            lastReport = copied
+                            _state.value = AiState.Importing(copied, size)
                         }
                     }
                 }
-
-                if (!tmp.renameTo(target)) {
-                    target.delete()
-                    check(tmp.renameTo(target)) { "rename failed" }
-                }
-                _state.value = AiState.Ready(currentModelFile() ?: target)
-                "Imported model “$fileName” (${target.length() / 1_000_000} MB)." +
-                    (if (currentModelFile()?.name == fileName) " It loads on first question."
-                    else " BASTION keeps using “${currentModelFile()?.nameWithoutExtension}”, which suits this phone's memory better; you can pick the other one above.")
-            } catch (t: Throwable) {
-                tmp.delete()
-                _state.value = currentModelFile()?.let { AiState.Ready(it) } ?: AiState.NoModel
-                "Model import failed: ${t.message ?: t.javaClass.simpleName}"
             }
+            if (size != null && tmp.length() != size) throw IllegalStateException("copy incomplete: ${tmp.length()} of $size bytes")
+            if (!tmp.renameTo(target)) {
+                target.delete()
+                check(tmp.renameTo(target)) { "rename failed" }
+            }
+            _state.value = AiState.Ready(currentModelFile() ?: target)
+            Result.success(target)
+        } catch (t: Throwable) {
+            tmp.delete()
+            _state.value = currentModelFile()?.let { AiState.Ready(it) } ?: AiState.NoModel
+            if (t is CancellationException) throw t
+            Result.failure(t)
         }
     }
 
@@ -215,8 +303,56 @@ class LocalAi private constructor(private val app: Context) {
 
     companion object {
         const val MODEL_EXT = ".litertlm"
+        private const val PART_EXT = ".part"
+        /** BASTION's models folder, beside zim/ and docs/; tools/provision.ps1 copies the model that suits the phone here. */
+        const val KIT_DIR = "models"
         private const val SPACE_MARGIN = 200L * 1_000_000
-        private const val MEMORY_SHARE = 0.35
+        /** tools/provision.ps1 uses the same share to choose which model to copy (ModelPickTest checks they match). */
+        internal const val MEMORY_SHARE = 0.35
+
+        /**
+         * The model for a phone with [memory] bytes: the largest no bigger than [MEMORY_SHARE] of it (a bigger model
+         * reads sources better), else the smallest. Gemma 4 E4B on 12 GB phones, E2B on 8 GB ones.
+         */
+        internal fun <T> pick(items: List<T>, size: (T) -> Long, memory: Long): T? {
+            val bySize = items.sortedBy(size)
+            return bySize.lastOrNull { size(it) <= memory * MEMORY_SHARE } ?: bySize.firstOrNull()
+        }
+
+        /**
+         * The model in [waiting] (the models folders) to import: the [pick] among it and [imported], when that is one
+         * of the waiting ones. An imported model with the same name as a waiting one is being replaced, so it does
+         * not count. Null when the phone already has the model it should use.
+         */
+        internal fun <T> toImport(waiting: List<T>, imported: List<T>, size: (T) -> Long, name: (T) -> String, memory: Long): T? {
+            val kept = imported.filter { i -> waiting.none { name(it) == name(i) } }
+            return pick(waiting + kept, size, memory)?.takeIf { it in waiting }
+        }
+
+        /** Whether two streams hold the same bytes, read 1 MB at a time (model files are GBs). */
+        internal suspend fun sameContent(x: InputStream, y: InputStream): Boolean {
+            val bx = ByteArray(1 shl 20)
+            val by = ByteArray(1 shl 20)
+            while (true) {
+                currentCoroutineContext().ensureActive()
+                val n = readFully(x, bx)
+                if (readFully(y, by) != n) return false
+                if (n == 0) return true
+                if (n == bx.size) { if (!bx.contentEquals(by)) return false }
+                else return bx.copyOf(n).contentEquals(by.copyOf(n))
+            }
+        }
+
+        /** Fills [buf] unless the stream ends first; returns how many bytes were read. */
+        private fun readFully(input: InputStream, buf: ByteArray): Int {
+            var n = 0
+            while (n < buf.size) {
+                val r = input.read(buf, n, buf.size - n)
+                if (r < 0) break
+                n += r
+            }
+            return n
+        }
 
         @Volatile
         private var inst: LocalAi? = null
