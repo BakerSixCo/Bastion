@@ -12,7 +12,22 @@
    "url": "https://afrri.usuhs.edu/sites/default/files/media/documents/affri_-_medical_management_of_rad_casualties_5th_edition_0.pdf",
    "licence": "US government work (public domain)",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "editionPrinted": {
+    "text": "Fifth Edition – February 2022",
+    "page": 1
+   },
+   "audience": "clinician",
+   "subjects": [
+    {
+     "area": "cbrn-medical",
+     "class": 1
+    },
+    {
+     "area": "radiation-protection",
+     "class": 2
+    }
+   ]
   },
   {
    "id": "doc-army-atp-4-02-11-casualty-response-tccc-first-aid-2026",
@@ -25,7 +40,61 @@
    "url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN46159-ATP_4-02.11-000-WEB-1.pdf",
    "licence": "US government work; Approved for public release, distribution unlimited",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "pubNumber": "ATP 4-02.11",
+   "editionPrinted": {
+    "text": "23 March 2026",
+    "page": 3
+   },
+   "supersedes": [
+    {
+     "quote": "This publication supersedes TC 4-02.1, dated 21 January 2016.",
+     "page": 1
+    }
+   ],
+   "audience": "trained",
+   "subjects": [
+    {
+     "area": "first-aid",
+     "class": 1
+    },
+    {
+     "area": "trauma-care",
+     "class": 2
+    },
+    {
+     "area": "burns",
+     "class": 2
+    },
+    {
+     "area": "eye-injury",
+     "class": 2
+    },
+    {
+     "area": "wound-care",
+     "class": 2
+    },
+    {
+     "area": "heat-illness",
+     "class": 2
+    },
+    {
+     "area": "cold-injury",
+     "class": 2
+    },
+    {
+     "area": "altitude-illness",
+     "class": 2
+    },
+    {
+     "area": "envenomation",
+     "class": 2
+    },
+    {
+     "area": "cbrn-medical",
+     "class": 2
+    }
+   ]
   },
   {
    "id": "doc-army-atp-4-02-83-nuclear-radiological-casualties-2014",
@@ -38,7 +107,25 @@
    "url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/atp4_02x83.pdf",
    "licence": "US government work; Approved for public release, distribution unlimited",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "pubNumber": "ATP 4-02.83",
+   "editionPrinted": {
+    "text": "5 May 2014",
+    "page": 3
+   },
+   "supersedes": [
+    {
+     "quote": "This publication supersedes FM 4-02.283/NTRP 4-02.21/AFMAN 44-161(I)/MCRP 4-11.1B, dated 20 December 2001.",
+     "page": 3
+    }
+   ],
+   "audience": "clinician",
+   "subjects": [
+    {
+     "area": "cbrn-medical",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "doc-army-atp-4-02-85-chemical-casualties-2016",
@@ -51,7 +138,27 @@
    "url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN16674-ATP_4-02.85-001-WEB-3.pdf",
    "licence": "US government work; Approved for public release, distribution unlimited",
    "tier": "own",
-   "flags": []
+   "flags": [
+    "edition-printed-differs"
+   ],
+   "pubNumber": "ATP 4-02.85",
+   "editionPrinted": {
+    "text": "16 April 2019",
+    "page": 3
+   },
+   "supersedes": [
+    {
+     "quote": "This publication supersedes ATP 4-02.85/NTRP 4-02.22/AFTTP(I) 3-2.69, dated 19 August 2015.",
+     "page": 1
+    }
+   ],
+   "audience": "clinician",
+   "subjects": [
+    {
+     "area": "cbrn-medical",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "doc-army-atp-4-25-12-unit-field-sanitation-teams-2014-c2-2025",
@@ -64,7 +171,41 @@
    "url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN44577-ATP_4-25.12-002-WEB-3.pdf",
    "licence": "US government work; Approved for public release, distribution unlimited",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "pubNumber": "ATP 4-25.12",
+   "editionPrinted": {
+    "text": "08 August 2025",
+    "page": 3
+   },
+   "supersedes": [
+    {
+     "quote": "This publication supersedes FM 4-25.12 (FM 21-10-1) dated 25 January 2002.",
+     "page": 5
+    }
+   ],
+   "audience": "trained",
+   "subjects": [
+    {
+     "area": "sanitation",
+     "class": 1
+    },
+    {
+     "area": "water-treatment",
+     "class": 2
+    },
+    {
+     "area": "food-safety",
+     "class": 2
+    },
+    {
+     "area": "heat-illness",
+     "class": 2
+    },
+    {
+     "area": "cold-injury",
+     "class": 2
+    }
+   ]
   },
   {
    "id": "army-fm-3-25-26-map-reading-and-land-navigation-2001",
@@ -80,6 +221,26 @@
    "flags": [
     "historic",
     "source-url-unrecorded"
+   ],
+   "pubNumber": "FM 3-25.26",
+   "editionPrinted": {
+    "text": "20 July 2001",
+    "page": 2
+   },
+   "supersedes": [
+    {
+     "quote": "This publication FM 3-25.26 supersedes FM 21-26, 7 May 1993.",
+     "page": 2
+    }
+   ],
+   "subjects": [
+    {
+     "area": "land-navigation",
+     "class": 1,
+     "outdated": {
+      "evidence": "Register flag 'historic'."
+     }
+    }
    ]
   },
   {
@@ -93,7 +254,31 @@
    "url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN44522-FM_7-22-002-WEB-7.pdf",
    "licence": "US government work; Approved for public release, distribution unlimited",
    "tier": "own",
-   "flags": []
+   "flags": [
+    "edition-printed-differs"
+   ],
+   "pubNumber": "FM 7-22",
+   "editionPrinted": {
+    "text": "01 August 2025",
+    "page": 3
+   },
+   "supersedes": [
+    {
+     "quote": "This publication supersedes chapters 1-6 and appendix D of FM 7-22, dated 26 October 2012.",
+     "page": 1
+    }
+   ],
+   "audience": "trained",
+   "subjects": [
+    {
+     "area": "health-fitness",
+     "class": 1
+    },
+    {
+     "area": "heat-illness",
+     "class": 2
+    }
+   ]
   },
   {
    "id": "doc-army-tb-med-507-heat-stress-control-2022",
@@ -106,7 +291,25 @@
    "url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN43608-TB_MED_507-001-WEB-2.pdf",
    "licence": "US government work; Approved for public release, distribution unlimited",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "pubNumber": "TB MED 507",
+   "editionPrinted": {
+    "text": "12 APRIL 2022",
+    "page": 1
+   },
+   "supersedes": [
+    {
+     "quote": "This bulletin supersedes TB MED 507/AFPAM 48–152(I), dated 07 March 2003.",
+     "page": 1
+    }
+   ],
+   "audience": "trained",
+   "subjects": [
+    {
+     "area": "heat-illness",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "doc-army-tb-med-508-cold-weather-injuries-2026",
@@ -119,7 +322,29 @@
    "url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN45918-TB_MED_508-000-WEB-1.pdf",
    "licence": "US government work; Approved for public release, distribution unlimited",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "pubNumber": "TB MED 508",
+   "editionPrinted": {
+    "text": "09 February 2026",
+    "page": 3
+   },
+   "supersedes": [
+    {
+     "quote": "This bulletin supersedes TB MED 508, dated 24 April 2005.",
+     "page": 1
+    }
+   ],
+   "audience": "trained",
+   "subjects": [
+    {
+     "area": "cold-injury",
+     "class": 1
+    },
+    {
+     "area": "altitude-illness",
+     "class": 2
+    }
+   ]
   },
   {
    "id": "doc-army-tb-med-577-field-water-supplies-2010",
@@ -132,7 +357,32 @@
    "url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/tbmed577.pdf",
    "licence": "US government work; Approved for public release, distribution unlimited",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "pubNumber": "TB MED 577",
+   "editionPrinted": {
+    "text": "1 MAY 2010",
+    "page": 1
+   },
+   "supersedes": [
+    {
+     "quote": "This bulletin supersedes TB MED 577, 15 December 2005.",
+     "page": 7
+    },
+    {
+     "quote": "This publication supersedes NAVMED P-5010-10, Section II, June 1991.",
+     "page": 7
+    },
+    {
+     "quote": "This publication supersedes AFMAN (I) 48-138, August 2003.",
+     "page": 7
+    }
+   ],
+   "subjects": [
+    {
+     "area": "water-treatment",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "doc-army-tb-med-593-field-waste-management-2006",
@@ -145,7 +395,18 @@
    "url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/tbmed593.pdf",
    "licence": "US government work; Approved for public release, distribution unlimited",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "pubNumber": "TB MED 593",
+   "editionPrinted": {
+    "text": "15 September 2006",
+    "page": 3
+   },
+   "subjects": [
+    {
+     "area": "sanitation",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "doc-army-tc-4-02-3-field-hygiene-and-sanitation-2015",
@@ -158,7 +419,28 @@
    "url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/tc4_02x3.pdf",
    "licence": "US government work; Approved for public release, distribution unlimited",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "pubNumber": "TC 4-02.3",
+   "editionPrinted": {
+    "text": "6 May 2015",
+    "page": 3
+   },
+   "supersedes": [
+    {
+     "quote": "This publication supersedes FM 21-10/MCRP 4-11.1D dated 21 June 2000.",
+     "page": 3
+    }
+   ],
+   "subjects": [
+    {
+     "area": "sanitation",
+     "class": 2
+    },
+    {
+     "area": "water-treatment",
+     "class": 2
+    }
+   ]
   },
   {
    "id": "atak-civ-user-guide-v5-5-2025",
@@ -175,6 +457,16 @@
     "owner-copy-rights-unconfirmed",
     "source-url-unrecorded",
     "licence-unconfirmed"
+   ],
+   "editionPrinted": {
+    "text": "17 July 2025",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "tak",
+     "class": 1
+    }
    ]
   },
   {
@@ -188,7 +480,13 @@
    "url": "https://www.cdc.gov/water-emergency/media/pdfs/make-water-safe-during-emergency-p.pdf",
    "licence": "US government work (public domain)",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "subjects": [
+    {
+     "area": "water-treatment",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "doc-cdc-use-safe-water-during-an-emergency-2024",
@@ -201,7 +499,13 @@
    "url": "https://www.cdc.gov/water-emergency/media/pdfs/334749-B_UseSafeWater-OnePager-508.pdf",
    "licence": "US government work (public domain)",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "subjects": [
+    {
+     "area": "water-treatment",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "cisa-auxfog",
@@ -268,7 +572,20 @@
       "printed": "L-1–L-4"
      }
     ]
-   }
+   },
+   "editionPrinted": {
+    "text": "June 2016",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "radio-operations",
+     "class": 1,
+     "outdated": {
+      "evidence": "Register flag 'historic'."
+     }
+    }
+   ]
   },
   {
    "id": "cisa-nifog",
@@ -304,7 +621,17 @@
       "printed": "181–183"
      }
     ]
-   }
+   },
+   "editionPrinted": {
+    "text": "JANUARY 2025",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "radio-operations",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "epa-emergency-disinfection-of-drinking-water-2026",
@@ -319,6 +646,16 @@
    "tier": "own",
    "flags": [
     "sha256-local-only"
+   ],
+   "editionPrinted": {
+    "text": "Last updated on February 24, 2026",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "water-treatment",
+     "class": 1
+    }
    ]
   },
   {
@@ -336,6 +673,17 @@
    "script": "tools/kit-build/ecfr2md.py",
    "inputs": [
     "https://www.ecfr.gov/api/versioner/v1/full/2026-11-24/title-47.xml?part=95"
+   ],
+   "pubNumber": "47 CFR Part 95",
+   "editionPrinted": {
+    "text": "current as of 2026-11-24",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "radio-regulations",
+     "class": 1
+    }
    ]
   },
   {
@@ -353,6 +701,17 @@
    "script": "tools/kit-build/ecfr2md.py",
    "inputs": [
     "https://www.ecfr.gov/api/versioner/v1/full/2026-11-24/title-47.xml?part=97"
+   ],
+   "pubNumber": "47 CFR Part 97",
+   "editionPrinted": {
+    "text": "current as of 2026-11-24",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "radio-regulations",
+     "class": 1
+    }
    ]
   },
   {
@@ -368,6 +727,12 @@
    "tier": "own",
    "flags": [
     "edition-unrecorded"
+   ],
+   "subjects": [
+    {
+     "area": "radio-regulations",
+     "class": 2
+    }
    ]
   },
   {
@@ -381,7 +746,13 @@
    "url": "https://www.fcc.gov/wireless/bureau-divisions/mobility-division/",
    "licence": "U.S. government work (public domain).",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "subjects": [
+    {
+     "area": "radio-regulations",
+     "class": 2
+    }
+   ]
   },
   {
    "id": "doc-fda-potassium-iodide-guidance-2001",
@@ -394,7 +765,22 @@
    "url": "https://www.fda.gov/media/72510/download",
    "licence": "US government work (public domain)",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "editionPrinted": {
+    "text": "December 2001",
+    "page": 1
+   },
+   "audience": "official",
+   "subjects": [
+    {
+     "area": "radiation-protection",
+     "class": 1
+    },
+    {
+     "area": "medicines",
+     "class": 2
+    }
+   ]
   },
   {
    "id": "doc-fda-potassium-iodide-qa-2002",
@@ -407,7 +793,22 @@
    "url": "https://www.fda.gov/media/72515/download",
    "licence": "US government work (public domain)",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "editionPrinted": {
+    "text": "December 2002",
+    "page": 1
+   },
+   "audience": "official",
+   "subjects": [
+    {
+     "area": "radiation-protection",
+     "class": 1
+    },
+    {
+     "area": "medicines",
+     "class": 2
+    }
+   ]
   },
   {
    "id": "doc-fema-are-you-ready-p-2064-2020",
@@ -420,7 +821,31 @@
    "url": "https://www.ready.gov/sites/default/files/2021-11/are-you-ready-guide.pdf",
    "licence": "US government work (public domain)",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "pubNumber": "P-2064",
+   "editionPrinted": {
+    "text": "September 2020",
+    "page": 1
+   },
+   "audience": "lay",
+   "subjects": [
+    {
+     "area": "emergency-preparedness",
+     "class": 1
+    },
+    {
+     "area": "first-aid",
+     "class": 2
+    },
+    {
+     "area": "radiation-protection",
+     "class": 2
+    },
+    {
+     "area": "weather",
+     "class": 2
+    }
+   ]
   },
   {
    "id": "doc-fema-nuclear-detonation-first-72-hours-2023",
@@ -433,7 +858,21 @@
    "url": "https://www.fema.gov/sites/default/files/documents/fema_oet-72-hour-nuclear-detonation-response-guidance.pdf",
    "licence": "US government work (public domain)",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "editionPrinted": {
+    "text": "March 2023",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "radiation-protection",
+     "class": 1
+    },
+    {
+     "area": "incident-management",
+     "class": 2
+    }
+   ]
   },
   {
    "id": "doc-fema-nuclear-detonation-planning-guidance-3rd-2022",
@@ -446,7 +885,21 @@
    "url": "https://www.fema.gov/sites/default/files/documents/fema_nuc-detonation-planning-guide.pdf",
    "licence": "US government work (public domain)",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "editionPrinted": {
+    "text": "Third Edition (2022)",
+    "page": 4
+   },
+   "subjects": [
+    {
+     "area": "radiation-protection",
+     "class": 1
+    },
+    {
+     "area": "incident-management",
+     "class": 2
+    }
+   ]
   },
   {
    "id": "doc-hhs-ships-medicine-chest-medical-aid-at-sea-2003",
@@ -474,7 +927,102 @@
       "printed": "blank, App. D-i–App. I-10"
      }
     ]
-   }
+   },
+   "pubNumber": "DHHS Publication No. (PHS) 03-2024",
+   "editionPrinted": {
+    "text": "Revised 2003",
+    "page": 4
+   },
+   "audience": "trained",
+   "subjects": [
+    {
+     "area": "first-aid",
+     "class": 2,
+     "outdated": {
+      "evidence": "Printed 'Revised 2003' (PDF page 4); over 5 years old with no later review printed. Its CPR standard (15 compressions to 2 breaths, 80 to 100 per minute) differs from ATP 4-02.11 (2026) (30 to 2, 100 to 120 per minute); its tourniquet rule ('as the last resort') differs from ATP 4-02.11 (2026).",
+      "cards": [
+       "cpr-adult",
+       "bleeding-severe-limb",
+       "choking-adult"
+      ]
+     }
+    },
+    {
+     "area": "wound-care",
+     "class": 2,
+     "outdated": {
+      "evidence": "Printed 'Revised 2003' (PDF page 4); over 5 years old with no later review printed. Says easily grasped protruding objects should be removed; ATP 4-02.11 (2026) says do not move an impaled object.",
+      "cards": [
+       "wound-cleaning",
+       "animal-bite-first-aid"
+      ]
+     }
+    },
+    {
+     "area": "burns",
+     "class": 2,
+     "outdated": {
+      "evidence": "Printed 'Revised 2003' (PDF page 4); over 5 years old with no later review printed. Says to apply petroleum gauze to burns; ATP 3-50.21 (2018) says no ointments or petroleum jelly, and the JTS guidelines say clean dry dressings.",
+      "cards": [
+       "burn-first-aid"
+      ]
+     }
+    },
+    {
+     "area": "cold-injury",
+     "class": 2,
+     "outdated": {
+      "evidence": "Printed 'Revised 2003' (PDF page 4); over 5 years old with no later review printed. Its field rewarming advice and temperature bands differ from TB MED 508 (2026).",
+      "cards": [
+       "hypothermia-treatment",
+       "hypothermia-signs"
+      ]
+     }
+    },
+    {
+     "area": "heat-illness",
+     "class": 2,
+     "outdated": {
+      "evidence": "Printed 'Revised 2003' (PDF page 4); over 5 years old with no later review printed. TB MED 507 (2022) and ATP 4-02.11 (2026) are the newer sources on the same points.",
+      "cards": [
+       "heat-stroke-signs-treatment",
+       "heat-exhaustion-treatment"
+      ]
+     }
+    },
+    {
+     "area": "drowning",
+     "class": 2,
+     "outdated": {
+      "evidence": "Printed 'Revised 2003' (PDF page 4); over 5 years old with no later review printed. JTS Drowning Management (2025) is the newer dedicated guideline.",
+      "cards": [
+       "drowning-rescue-care"
+      ]
+     }
+    },
+    {
+     "area": "infection",
+     "class": 2,
+     "outdated": {
+      "evidence": "Printed 'Revised 2003' (PDF page 4); over 5 years old with no later review printed."
+     }
+    },
+    {
+     "area": "medicines",
+     "class": 2,
+     "outdated": {
+      "evidence": "Printed 'Revised 2003' (PDF page 4); over 5 years old with no later review printed."
+     }
+    },
+    {
+     "area": "food-safety",
+     "class": 2
+    },
+    {
+     "area": "sanitation",
+     "class": 2
+    }
+   ]
   },
   {
    "id": "doc-jts-cpg-airway-management-in-trauma-28-jan-2026-id39",
@@ -487,7 +1035,25 @@
    "url": "https://jts.health.mil/assets/docs/cpgs/Airway_Management_in_Trauma_28_Jan_2026_ID39.pdf",
    "licence": "US government work (public domain)",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "pubNumber": "CPG ID: 39",
+   "editionPrinted": {
+    "text": "Publication Date: 28 Jan 2026",
+    "page": 1
+   },
+   "supersedes": [
+    {
+     "quote": "Supersedes: 17 Jun 2017",
+     "page": 1
+    }
+   ],
+   "audience": "clinician",
+   "subjects": [
+    {
+     "area": "trauma-care",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "doc-jts-cpg-altitude-emergencies-prehospital-environment-05-mar-2024-id95-v1-2",
@@ -500,7 +1066,19 @@
    "url": "https://jts.health.mil/assets/docs/cpgs/Altitude_Emergencies_Prehospital_Environment_05_Mar_2024_ID95_v1.2.pdf",
    "licence": "US government work (public domain)",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "pubNumber": "CPG ID: 95",
+   "editionPrinted": {
+    "text": "Publication Date: 05 Mar 2024",
+    "page": 1
+   },
+   "audience": "clinician",
+   "subjects": [
+    {
+     "area": "altitude-illness",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "doc-jts-cpg-analgesia-and-sedation-management-during-pfc-11-may-2017-id61",
@@ -513,7 +1091,23 @@
    "url": "https://jts.health.mil/assets/docs/cpgs/Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf",
    "licence": "US government work (public domain)",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "pubNumber": "CPG ID: 61",
+   "editionPrinted": {
+    "text": "Publication Date: 11 May 2017",
+    "page": 1
+   },
+   "audience": "clinician",
+   "subjects": [
+    {
+     "area": "trauma-care",
+     "class": 1
+    },
+    {
+     "area": "medicines",
+     "class": 2
+    }
+   ]
   },
   {
    "id": "doc-jts-cpg-burn-management-pfc-13-jan-2017-id57",
@@ -526,7 +1120,19 @@
    "url": "https://jts.health.mil/assets/docs/cpgs/Burn_Management_PFC_13_Jan_2017_ID57.pdf",
    "licence": "US government work (public domain)",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "pubNumber": "CPG ID: 57",
+   "editionPrinted": {
+    "text": "Publication Date 13 Jan 2017",
+    "page": 1
+   },
+   "audience": "clinician",
+   "subjects": [
+    {
+     "area": "burns",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "doc-jts-cpg-crush-syndrome-pfc-28-dec-2016-id58",
@@ -539,7 +1145,19 @@
    "url": "https://jts.health.mil/assets/docs/cpgs/Crush_Syndrome_PFC_28_Dec_2016_ID58.pdf",
    "licence": "US government work (public domain)",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "pubNumber": "CPG ID: 58",
+   "editionPrinted": {
+    "text": "Publication Date: 28 December 2016",
+    "page": 1
+   },
+   "audience": "clinician",
+   "subjects": [
+    {
+     "area": "trauma-care",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "doc-jts-cpg-drowning-management-17-mar-2025-id64-v1-1",
@@ -552,7 +1170,25 @@
    "url": "https://jts.health.mil/assets/docs/cpgs/Drowning_Management_17_Mar_2025_ID64_v1.1.pdf",
    "licence": "US government work (public domain)",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "pubNumber": "CPG ID: 64",
+   "editionPrinted": {
+    "text": "Publication Date: 17 Mar 2025",
+    "page": 1
+   },
+   "supersedes": [
+    {
+     "quote": "Supersedes:27 Oct 2017",
+     "page": 1
+    }
+   ],
+   "audience": "trained",
+   "subjects": [
+    {
+     "area": "drowning",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "doc-jts-cpg-eye-trauma-initial-care-01-jun-2021-id03",
@@ -565,7 +1201,25 @@
    "url": "https://jts.health.mil/assets/docs/cpgs/Eye_Trauma_Initial_Care_01_Jun_2021_ID03.pdf",
    "licence": "US government work (public domain)",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "pubNumber": "CPG ID:03",
+   "editionPrinted": {
+    "text": "Publication Date: 01 Jun 2021",
+    "page": 1
+   },
+   "supersedes": [
+    {
+     "quote": "Publication Supersedes: 10 Aug 2020",
+     "page": 1
+    }
+   ],
+   "audience": "clinician",
+   "subjects": [
+    {
+     "area": "eye-injury",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "doc-jts-cpg-frostbite-and-immersion-foot-care-26-jan-2017-id-59",
@@ -578,7 +1232,19 @@
    "url": "https://jts.health.mil/assets/docs/cpgs/Frostbite_and_Immersion_Foot_Care_26_Jan_2017_ID_59.pdf",
    "licence": "US government work (public domain)",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "pubNumber": "CPG ID: 59",
+   "editionPrinted": {
+    "text": "Publication Date: 26 Jan 2017",
+    "page": 1
+   },
+   "audience": "clinician",
+   "subjects": [
+    {
+     "area": "cold-injury",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "doc-jts-cpg-hypothermia-prevention-treatment-07-jun-2023-id23",
@@ -591,7 +1257,29 @@
    "url": "https://jts.health.mil/assets/docs/cpgs/Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf",
    "licence": "US government work (public domain)",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "pubNumber": "CPG ID: 23",
+   "editionPrinted": {
+    "text": "Publication Date: 07 Jun 2023",
+    "page": 1
+   },
+   "supersedes": [
+    {
+     "quote": "Supersedes: 18 Sep 2012",
+     "page": 1
+    }
+   ],
+   "audience": "clinician",
+   "subjects": [
+    {
+     "area": "cold-injury",
+     "class": 1
+    },
+    {
+     "area": "trauma-care",
+     "class": 2
+    }
+   ]
   },
   {
    "id": "doc-jts-cpg-infection-prevention-in-combat-injuries-03-nov-2026-id24",
@@ -604,7 +1292,29 @@
    "url": "https://jts.health.mil/assets/docs/cpgs/Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf",
    "licence": "US government work (public domain)",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "pubNumber": "CPG ID: 24",
+   "editionPrinted": {
+    "text": "Publication Date: 3 Nov 2026",
+    "page": 1
+   },
+   "supersedes": [
+    {
+     "quote": "Supersedes: 27 Jan 2021",
+     "page": 1
+    }
+   ],
+   "audience": "clinician",
+   "subjects": [
+    {
+     "area": "infection",
+     "class": 1
+    },
+    {
+     "area": "wound-care",
+     "class": 2
+    }
+   ]
   },
   {
    "id": "doc-jts-cpg-nursing-interventions-pcc-08-july-2025-id70-v1-1",
@@ -617,7 +1327,29 @@
    "url": "https://jts.health.mil/assets/docs/cpgs/Nursing_Interventions_PCC_08_July_2025_ID70_v1.1.pdf",
    "licence": "US government work (public domain)",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "pubNumber": "CPG ID: 70",
+   "editionPrinted": {
+    "text": "Publication Date: 08 July 2025",
+    "page": 1
+   },
+   "supersedes": [
+    {
+     "quote": "Supersedes: 22 Jul 2018",
+     "page": 1
+    }
+   ],
+   "audience": "trained",
+   "subjects": [
+    {
+     "area": "trauma-care",
+     "class": 1
+    },
+    {
+     "area": "wound-care",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "doc-jts-cpg-ocular-injuries-vision-threatening-conditions-pfc-01-dec-2017-id66",
@@ -630,7 +1362,19 @@
    "url": "https://jts.health.mil/assets/docs/cpgs/Ocular_Injuries_Vision-Threatening_Conditions_PFC_01_Dec_2017_ID66.pdf",
    "licence": "US government work (public domain)",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "pubNumber": "CPG ID: 66",
+   "editionPrinted": {
+    "text": "Publication Date: 01 Dec 2017",
+    "page": 1
+   },
+   "audience": "clinician",
+   "subjects": [
+    {
+     "area": "eye-injury",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "doc-jts-cpg-orthopaedic-trauma-extremity-fractures-id56-22-jun-2026",
@@ -643,7 +1387,25 @@
    "url": "https://jts.health.mil/assets/docs/cpgs/Orthopaedic_Trauma_Extremity_Fractures_ID56_22_Jun_2026.pdf",
    "licence": "US government work (public domain)",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "pubNumber": "CPG ID: 56",
+   "editionPrinted": {
+    "text": "Publication Date: 22 June 2026",
+    "page": 1
+   },
+   "supersedes": [
+    {
+     "quote": "Supersedes: 26 Feb 2020",
+     "page": 1
+    }
+   ],
+   "audience": "clinician",
+   "subjects": [
+    {
+     "area": "trauma-care",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "doc-jts-cpg-prolonged-casualty-care-guidelines-21-dec-2021-id91v1-1",
@@ -656,7 +1418,19 @@
    "url": "https://jts.health.mil/assets/docs/cpgs/Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf",
    "licence": "US government work (public domain)",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "pubNumber": "CPG ID:91",
+   "editionPrinted": {
+    "text": "Publication Date: 21 Dec 2021",
+    "page": 1
+   },
+   "audience": "trained",
+   "subjects": [
+    {
+     "area": "trauma-care",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "doc-jts-cpg-sepsis-management-pfc-28-oct-2020-id83",
@@ -669,7 +1443,19 @@
    "url": "https://jts.health.mil/assets/docs/cpgs/Sepsis_Management_PFC_28_Oct_2020_ID83.pdf",
    "licence": "US government work (public domain)",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "pubNumber": "CPG ID: 83",
+   "editionPrinted": {
+    "text": "Publication Date: 28 Oct 2020",
+    "page": 1
+   },
+   "audience": "clinician",
+   "subjects": [
+    {
+     "area": "infection",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "doc-jts-cpg-snakebite-envenomation-cpg-id81-26-apr-2026-v1-1",
@@ -682,7 +1468,25 @@
    "url": "https://jts.health.mil/assets/docs/cpgs/Snakebite_Envenomation_CPG_ID81_26_Apr_2026_v1.1.pdf",
    "licence": "US government work (public domain)",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "pubNumber": "CPG ID: 81",
+   "editionPrinted": {
+    "text": "Publication Date: 27 Apr 2026",
+    "page": 1
+   },
+   "supersedes": [
+    {
+     "quote": "Supersedes: 30 Jun 2020",
+     "page": 1
+    }
+   ],
+   "audience": "clinician",
+   "subjects": [
+    {
+     "area": "envenomation",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "doc-jts-cpg-spider-and-scorpion-envenomation-21-jul-2026-id84-v1",
@@ -695,7 +1499,25 @@
    "url": "https://jts.health.mil/assets/docs/cpgs/Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf",
    "licence": "US government work (public domain)",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "pubNumber": "CPG ID: 84",
+   "editionPrinted": {
+    "text": "Publication Date: 21 Jul 2026",
+    "page": 1
+   },
+   "supersedes": [
+    {
+     "quote": "Supersedes: 09 Feb 2021",
+     "page": 1
+    }
+   ],
+   "audience": "clinician",
+   "subjects": [
+    {
+     "area": "envenomation",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "doc-jts-cpg-traumatic-brain-injury-pfc-06-dec-2017-id63",
@@ -708,7 +1530,19 @@
    "url": "https://jts.health.mil/assets/docs/cpgs/Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf",
    "licence": "US government work (public domain)",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "pubNumber": "CPG ID: 63",
+   "editionPrinted": {
+    "text": "Publication Date: 06 Dec 2017",
+    "page": 1
+   },
+   "audience": "clinician",
+   "subjects": [
+    {
+     "area": "trauma-care",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "doc-jts-cpg-wound-management-pfc-24-jul-2017-id62",
@@ -721,7 +1555,19 @@
    "url": "https://jts.health.mil/assets/docs/cpgs/Wound_Management_PFC_24_Jul_2017_ID62.pdf",
    "licence": "US government work (public domain)",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "pubNumber": "CPG ID: 62",
+   "editionPrinted": {
+    "text": "Publication Date: 24 Jul 2017",
+    "page": 1
+   },
+   "audience": "clinician",
+   "subjects": [
+    {
+     "area": "wound-care",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "navy-neets-module-01-matter-energy-and-direct-current-navedtra-14173a",
@@ -737,6 +1583,17 @@
    "flags": [
     "source-url-unrecorded",
     "edition-unrecorded"
+   ],
+   "pubNumber": "NAVEDTRA 14173A",
+   "editionPrinted": {
+    "text": "June 2011",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "electronics",
+     "class": 2
+    }
    ]
   },
   {
@@ -753,6 +1610,17 @@
    "flags": [
     "source-url-unrecorded",
     "edition-unrecorded"
+   ],
+   "pubNumber": "NAVEDTRA 14174A",
+   "editionPrinted": {
+    "text": "March 2012",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "electronics",
+     "class": 2
+    }
    ]
   },
   {
@@ -769,6 +1637,17 @@
    "flags": [
     "source-url-unrecorded",
     "edition-unrecorded"
+   ],
+   "pubNumber": "NAVEDTRA 14175A",
+   "editionPrinted": {
+    "text": "February 2013",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "electronics",
+     "class": 2
+    }
    ]
   },
   {
@@ -785,6 +1664,17 @@
    "flags": [
     "source-url-unrecorded",
     "edition-unrecorded"
+   ],
+   "pubNumber": "NAVEDTRA 14176A",
+   "editionPrinted": {
+    "text": "May 2013",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "electronics",
+     "class": 2
+    }
    ]
   },
   {
@@ -801,6 +1691,17 @@
    "flags": [
     "source-url-unrecorded",
     "edition-unrecorded"
+   ],
+   "pubNumber": "NAVEDTRA 14179A",
+   "editionPrinted": {
+    "text": "August 2012",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "electronics",
+     "class": 2
+    }
    ]
   },
   {
@@ -817,6 +1718,21 @@
    "flags": [
     "source-url-unrecorded",
     "edition-unrecorded"
+   ],
+   "pubNumber": "NAVEDTRA 14182A",
+   "editionPrinted": {
+    "text": "July 2012",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "electronics",
+     "class": 2
+    },
+    {
+     "area": "radio-operations",
+     "class": 2
+    }
    ]
   },
   {
@@ -833,6 +1749,17 @@
    "flags": [
     "source-url-unrecorded",
     "edition-unrecorded"
+   ],
+   "pubNumber": "NAVEDTRA 14188A",
+   "editionPrinted": {
+    "text": "April 2013",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "electronics",
+     "class": 2
+    }
    ]
   },
   {
@@ -849,6 +1776,21 @@
    "flags": [
     "source-url-unrecorded",
     "edition-unrecorded"
+   ],
+   "pubNumber": "NAVEDTRA 14189A",
+   "editionPrinted": {
+    "text": "April 2013",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "electronics",
+     "class": 2
+    },
+    {
+     "area": "radio-operations",
+     "class": 2
+    }
    ]
   },
   {
@@ -866,6 +1808,20 @@
     "historic",
     "source-url-unrecorded",
     "edition-unrecorded"
+   ],
+   "pubNumber": "NAVEDTRA 14191",
+   "editionPrinted": {
+    "text": "Jan 2004: Administrative update released.",
+    "page": 2
+   },
+   "subjects": [
+    {
+     "area": "electronics",
+     "class": 2,
+     "outdated": {
+      "evidence": "Register flag 'historic'."
+     }
+    }
    ]
   },
   {
@@ -882,6 +1838,17 @@
    "flags": [
     "source-url-unrecorded",
     "edition-unrecorded"
+   ],
+   "pubNumber": "NAVEDTRA 14192",
+   "editionPrinted": {
+    "text": "Jan 2004: Administrative update released.",
+    "page": 2
+   },
+   "subjects": [
+    {
+     "area": "electronics",
+     "class": 2
+    }
    ]
   },
   {
@@ -898,6 +1865,17 @@
    "flags": [
     "source-url-unrecorded",
     "edition-unrecorded"
+   ],
+   "pubNumber": "NAVEDTRA 14193A",
+   "editionPrinted": {
+    "text": "May 2013",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "electronics",
+     "class": 2
+    }
    ]
   },
   {
@@ -916,6 +1894,16 @@
    "inputs": [
     "2026–2030 Technician Class (Element 2) Question Pool PDF, errata 2026-02-19; pdftotext output.",
     "https://ncvec.org/index.php/2026-2030-technician-question-pool"
+   ],
+   "editionPrinted": {
+    "text": "public release with errata of 2026-02-19",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "radio-regulations",
+     "class": 3
+    }
    ]
   },
   {
@@ -931,6 +1919,12 @@
    "tier": "own",
    "flags": [
     "source-url-unrecorded"
+   ],
+   "subjects": [
+    {
+     "area": "radio-regulations",
+     "class": 3
+    }
    ]
   },
   {
@@ -948,6 +1942,13 @@
    "script": "tools/kit-build/nccih.py",
    "inputs": [
     "https://www.nccih.nih.gov/health/herbsataglance"
+   ],
+   "audience": "lay",
+   "subjects": [
+    {
+     "area": "medicines",
+     "class": 2
+    }
    ]
   },
   {
@@ -963,6 +1964,17 @@
    "tier": "own",
    "flags": [
     "source-url-unrecorded"
+   ],
+   "pubNumber": "PMS 475",
+   "editionPrinted": {
+    "text": "MAY 2016",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "land-navigation",
+     "class": 1
+    }
    ]
   },
   {
@@ -979,6 +1991,26 @@
    "flags": [
     "source-url-unrecorded",
     "licence-unconfirmed"
+   ],
+   "pubNumber": "PMS 461",
+   "editionPrinted": {
+    "text": "JANUARY 2025",
+    "page": 1
+   },
+   "audience": "trained",
+   "subjects": [
+    {
+     "area": "incident-management",
+     "class": 2
+    },
+    {
+     "area": "hazards",
+     "class": 2
+    },
+    {
+     "area": "first-aid",
+     "class": 2
+    }
    ]
   },
   {
@@ -997,6 +2029,16 @@
     "https://www.weather.gov/nwr/usingsame",
     "https://www.weather.gov/nwr/eventcodes",
     "https://www.weather.gov/source/nwr/SameCode.txt"
+   ],
+   "subjects": [
+    {
+     "area": "weather",
+     "class": 1
+    },
+    {
+     "area": "radio-operations",
+     "class": 2
+    }
    ]
   },
   {
@@ -1012,6 +2054,27 @@
    "tier": "own",
    "flags": [
     "historic"
+   ],
+   "pubNumber": "ORNL-5037",
+   "editionPrinted": {
+    "text": "Date Published-September 1979",
+    "page": 7
+   },
+   "subjects": [
+    {
+     "area": "radiation-protection",
+     "class": 2,
+     "outdated": {
+      "evidence": "Register flag 'historic'."
+     }
+    },
+    {
+     "area": "survival",
+     "class": 2,
+     "outdated": {
+      "evidence": "Register flag 'historic'."
+     }
+    }
    ]
   },
   {
@@ -1027,6 +2090,23 @@
    "tier": "own",
    "flags": [
     "source-url-unrecorded"
+   ],
+   "pubNumber": "R0041",
+   "editionPrinted": {
+    "text": "November 2014",
+    "page": 3
+   },
+   "supersedes": [
+    {
+     "quote": "A Complete Handbook on Backyard and Commercial Rabbit Production replaces an earlier publication of the same name that was produced by the Peace Corps in 1982.",
+     "page": 4
+    }
+   ],
+   "subjects": [
+    {
+     "area": "livestock",
+     "class": 2
+    }
    ]
   },
   {
@@ -1042,6 +2122,17 @@
    "tier": "own",
    "flags": [
     "source-url-unrecorded"
+   ],
+   "pubNumber": "M0011",
+   "editionPrinted": {
+    "text": "MAY 2015",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "livestock",
+     "class": 2
+    }
    ]
   },
   {
@@ -1078,6 +2169,12 @@
     "source-url-unrecorded",
     "edition-unrecorded",
     "licence-unconfirmed"
+   ],
+   "subjects": [
+    {
+     "area": "radio-operations",
+     "class": 1
+    }
    ]
   },
   {
@@ -1095,6 +2192,16 @@
    "inputs": [
     "https://www.navcen.uscg.gov/us-vhf-channel-information",
     "https://www.navcen.uscg.gov/node/221"
+   ],
+   "subjects": [
+    {
+     "area": "radio-operations",
+     "class": 1
+    },
+    {
+     "area": "marine-navigation",
+     "class": 2
+    }
    ]
   },
   {
@@ -1111,6 +2218,26 @@
    "flags": [
     "historic",
     "source-url-unrecorded"
+   ],
+   "editionPrinted": {
+    "text": "Slightly revised April 1981",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "butchering",
+     "class": 2,
+     "outdated": {
+      "evidence": "Register flag 'historic'."
+     }
+    },
+    {
+     "area": "food-preservation",
+     "class": 2,
+     "outdated": {
+      "evidence": "Register flag 'historic'."
+     }
+    }
    ]
   },
   {
@@ -1124,7 +2251,13 @@
    "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/",
    "licence": "U.S. government work (public domain).",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "subjects": [
+    {
+     "area": "food-safety",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "usda-historic-fb1775-homemade-bread-cake-pastry-1942",
@@ -1141,6 +2274,25 @@
     "historic",
     "source-url-unrecorded",
     "licence-unconfirmed"
+   ],
+   "editionPrinted": {
+    "text": "Slightly revised 1942",
+    "page": 3
+   },
+   "supersedes": [
+    {
+     "quote": "This bulletin is a revision of and supersedes Farmers* Bulletin 1450, Home Baking.",
+     "page": 4
+    }
+   ],
+   "subjects": [
+    {
+     "area": "cooking",
+     "class": 2,
+     "outdated": {
+      "evidence": "Register flag 'historic'. Printed on page 1: 'Do not assume content reflects current scientific knowledge, policies, or practices.'"
+     }
+    }
    ]
   },
   {
@@ -1158,6 +2310,25 @@
     "historic",
     "source-url-unrecorded",
     "licence-unconfirmed"
+   ],
+   "editionPrinted": {
+    "text": "Slightly revised December 1967",
+    "page": 3
+   },
+   "supersedes": [
+    {
+     "quote": "This bulletin supersedes Farmers' Bulletin 1807, Lamb and Mutton on the Farm.",
+     "page": 3
+    }
+   ],
+   "subjects": [
+    {
+     "area": "butchering",
+     "class": 2,
+     "outdated": {
+      "evidence": "Register flag 'historic'. Printed on page 1: 'Do not assume content reflects current scientific knowledge, policies, or practices.'"
+     }
+    }
    ]
   },
   {
@@ -1175,6 +2346,19 @@
     "historic",
     "source-url-unrecorded",
     "licence-unconfirmed"
+   ],
+   "editionPrinted": {
+    "text": "revised June, 1924",
+    "page": 3
+   },
+   "subjects": [
+    {
+     "area": "food-preservation",
+     "class": 2,
+     "outdated": {
+      "evidence": "Register flag 'historic'. Printed on page 1: 'Do not assume content reflects current scientific knowledge, policies, or practices.'"
+     }
+    }
    ]
   },
   {
@@ -1192,6 +2376,15 @@
     "historic",
     "source-url-unrecorded",
     "licence-unconfirmed"
+   ],
+   "subjects": [
+    {
+     "area": "butchering",
+     "class": 2,
+     "outdated": {
+      "evidence": "Register flag 'historic'. Printed on page 1: 'Do not assume content reflects current scientific knowledge, policies, or practices.'"
+     }
+    }
    ]
   },
   {
@@ -1208,6 +2401,12 @@
    "flags": [
     "source-url-unrecorded",
     "edition-unrecorded"
+   ],
+   "subjects": [
+    {
+     "area": "land-navigation",
+     "class": 1
+    }
    ]
   },
   {
@@ -1224,6 +2423,12 @@
    "flags": [
     "source-url-unrecorded",
     "edition-unrecorded"
+   ],
+   "subjects": [
+    {
+     "area": "land-navigation",
+     "class": 1
+    }
    ]
   },
   {
@@ -1237,7 +2442,22 @@
    "url": "https://iris.who.int/server/api/core/bitstreams/63432b9f-8808-44c5-9692-cea717c0cbda/content",
    "licence": "CC BY-NC-SA 3.0 IGO (notice inside the file; keep it with the file)",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "editionPrinted": {
+    "text": "© World Health Organization (WHO) and the International Committee of the Red Cross (ICRC), 2018",
+    "page": 4
+   },
+   "audience": "trained",
+   "subjects": [
+    {
+     "area": "first-aid",
+     "class": 2
+    },
+    {
+     "area": "trauma-care",
+     "class": 2
+    }
+   ]
   },
   {
    "id": "doc-who-managing-complications-pregnancy-childbirth-2nd-2017",
@@ -1250,7 +2470,18 @@
    "url": "https://iris.who.int/server/api/core/bitstreams/3bda1306-da5d-487d-b2ad-aff995112a7a/content",
    "licence": "CC BY-NC-SA 3.0 IGO (notice inside the file; keep it with the file)",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "editionPrinted": {
+    "text": "© World Health Organization 2017",
+    "page": 4
+   },
+   "audience": "clinician",
+   "subjects": [
+    {
+     "area": "obstetrics",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "doc-who-model-list-essential-medicines-24th-2025",
@@ -1263,7 +2494,18 @@
    "url": "https://iris.who.int/server/api/core/bitstreams/17642505-ecd3-4940-a691-4f1dfa0d835a/content",
    "licence": "CC BY-NC-SA 3.0 IGO (notice inside the file; keep it with the file)",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "editionPrinted": {
+    "text": "WHO Model List of Essential Medicines – 24th List (2025)",
+    "page": 5
+   },
+   "audience": "clinician",
+   "subjects": [
+    {
+     "area": "medicines",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "doc-ornl-6404-simplified-wood-gas-generator-1989",
@@ -1276,7 +2518,22 @@
    "url": "https://www.osti.gov/servlets/purl/6054362",
    "licence": "US government work; approved for public release, distribution unlimited",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "pubNumber": "ORNL-6404",
+   "editionPrinted": {
+    "text": "Date Published: March 1989",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "power-energy",
+     "class": 2
+    },
+    {
+     "area": "vehicles",
+     "class": 2
+    }
+   ]
   },
   {
    "id": "army-tm-3-34-46-electrical-systems",
@@ -1289,7 +2546,24 @@
    "licence": "“Approved for public release; distribution is unlimited.”",
    "tier": "own",
    "flags": [],
-   "sha256": "f1e1d9991aa56e4de6377bd1fd331907558f03ab36007101f43ef2f901beda79"
+   "sha256": "f1e1d9991aa56e4de6377bd1fd331907558f03ab36007101f43ef2f901beda79",
+   "pubNumber": "TM 3-34.46",
+   "editionPrinted": {
+    "text": "3 May 2013",
+    "page": 3
+   },
+   "supersedes": [
+    {
+     "quote": "This publication supersedes FM 5-424, 25 June 1997.",
+     "page": 3
+    }
+   ],
+   "subjects": [
+    {
+     "area": "power-energy",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "cpsc-5123-portable-generator-hazards",
@@ -1302,7 +2576,22 @@
    "licence": "Federal CPSC public safety publication. No separate licence statement printed.",
    "tier": "own",
    "flags": [],
-   "sha256": "e0d63358b2c45b5b6250cb43173113e406b71d49a4bd557e60130dae8ec2ad36"
+   "sha256": "e0d63358b2c45b5b6250cb43173113e406b71d49a4bd557e60130dae8ec2ad36",
+   "pubNumber": "Publication 5123",
+   "editionPrinted": {
+    "text": "Publication 5123/102021",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "hazards",
+     "class": 1
+    },
+    {
+     "area": "power-energy",
+     "class": 2
+    }
+   ]
   },
   {
    "id": "doe-residential-renewable-energy",
@@ -1315,7 +2604,18 @@
    "edition": "2022-08",
    "licence": "No separate notice in PDF. DOE Web Policies: “Government information at DOE websites is in the public domain.”",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "pubNumber": "DOE/EE-2625",
+   "editionPrinted": {
+    "text": "August 2022",
+    "page": 2
+   },
+   "subjects": [
+    {
+     "area": "power-energy",
+     "class": 2
+    }
+   ]
   },
   {
    "id": "epa-burn-wise-practices",
@@ -1336,6 +2636,19 @@
     "https://www.epa.gov/burnwise/best-wood-burning-practices",
     "SHA-256 7d94daee36f4c46bffdbba715e6e7fc307f3c9c46ed2b0b967148a931d0b5bdc",
     "root id main"
+   ],
+   "editionPrinted": {
+    "text": "Last updated on October 13, 2026",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "power-energy",
+     "class": 2,
+     "outdated": {
+      "evidence": "Register flag 'historic'."
+     }
+    }
    ]
   },
   {
@@ -1351,7 +2664,17 @@
    "flags": [
     "historic"
    ],
-   "sha256": "f51809702ee45408088cf125acbe83a0dc8ff163175b23fe3bf878c1dec7f8c2"
+   "sha256": "f51809702ee45408088cf125acbe83a0dc8ff163175b23fe3bf878c1dec7f8c2",
+   "pubNumber": "EPA-456/F-09-004",
+   "subjects": [
+    {
+     "area": "power-energy",
+     "class": 2,
+     "outdated": {
+      "evidence": "Register flag 'historic'."
+     }
+    }
+   ]
   },
   {
    "id": "epa-household-wells-2002",
@@ -1364,7 +2687,18 @@
    "url": "https://www.epa.gov/sites/default/files/2015-10/documents/2003_06_03_privatewells_pdfs_household_wells.pdf",
    "licence": "EPA site terms: “These documents may be freely distributed and used for non-commercial, scientific and educational purposes.” Cover photo credit Charlene E. Shaw, U.S. Environmental Protection Agency.",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "pubNumber": "EPA 816-K-02-003",
+   "editionPrinted": {
+    "text": "January 2002",
+    "page": 2
+   },
+   "subjects": [
+    {
+     "area": "water-treatment",
+     "class": 2
+    }
+   ]
   },
   {
    "id": "fda-disaster-insulin",
@@ -1383,6 +2717,17 @@
     "https://www.fda.gov/drugs/emergency-preparedness-drugs/information-regarding-insulin-storage-and-switching-between-products-emergency",
     "SHA-256 621719f1d301be863c91ffd0c6bf0842a3bdfe17e277c7e6e2ce4637f35cf61a",
     "root id main-content"
+   ],
+   "editionPrinted": {
+    "text": "Edition: 2026-09-28",
+    "page": 1
+   },
+   "audience": "lay",
+   "subjects": [
+    {
+     "area": "medicines",
+     "class": 1
+    }
    ]
   },
   {
@@ -1402,6 +2747,17 @@
     "https://www.fda.gov/drugs/emergency-preparedness-drugs/safe-drug-use-after-natural-disaster",
     "SHA-256 075ccfbc97142ded319dffabf866df7cffc70b46690017300b930c4ba1fbc67c",
     "root id main-content"
+   ],
+   "editionPrinted": {
+    "text": "Edition: 2026-09-01",
+    "page": 1
+   },
+   "audience": "lay",
+   "subjects": [
+    {
+     "area": "medicines",
+     "class": 1
+    }
    ]
   },
   {
@@ -1421,6 +2777,13 @@
     "https://chemm.hhs.gov/incident-primer/triage/salt-triage",
     "SHA-256 3df151b42156f9da49eeb2b75346e8caa55f9df401818b80a7a582c02cec8997",
     "root id main"
+   ],
+   "audience": "trained",
+   "subjects": [
+    {
+     "area": "triage",
+     "class": 2
+    }
    ]
   },
   {
@@ -1440,6 +2803,13 @@
     "https://chemm.hhs.gov/incident-primer/triage/start-triage",
     "SHA-256 52cb7f610960067fa4ddd392b4f4fb2df0cd4e449a67239a03d14d54f68900bc",
     "root id main"
+   ],
+   "audience": "trained",
+   "subjects": [
+    {
+     "area": "triage",
+     "class": 2
+    }
    ]
   },
   {
@@ -1461,6 +2831,12 @@
     "https://nchfp.uga.edu/how/dry/",
     "SHA-256 7af840de65ddcd552a55b018cf2cd34e37748e0f330197e327c29f2b1c37a7b0",
     "root class section__content"
+   ],
+   "subjects": [
+    {
+     "area": "food-preservation",
+     "class": 1
+    }
    ]
   },
   {
@@ -1482,6 +2858,12 @@
     "https://nchfp.uga.edu/how/ferment/",
     "SHA-256 9bd5b28da6ddabb71cf26e09460e345978e0b2b09e4dffcb0176636cc02c75ff",
     "root class section__content"
+   ],
+   "subjects": [
+    {
+     "area": "food-preservation",
+     "class": 1
+    }
    ]
   },
   {
@@ -1497,6 +2879,23 @@
    "tier": "own",
    "flags": [
     "historical-si-definitions"
+   ],
+   "pubNumber": "Special Publication 811",
+   "editionPrinted": {
+    "text": "March 2008",
+    "page": 3
+   },
+   "supersedes": [
+    {
+     "quote": "9 (Supersedes NIST Special Publication 811, 1995 Edition, April 1995)",
+     "page": 3
+    }
+   ],
+   "subjects": [
+    {
+     "area": "units-measurement",
+     "class": 1
+    }
    ]
   },
   {
@@ -1510,7 +2909,18 @@
    "edition": "2022",
    "licence": "NOAA/NWS public-domain notice: “The information on National Weather Service (NWS) Web pages are in the public domain, unless specifically noted otherwise.”",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "pubNumber": "NOAA/PA 202201",
+   "editionPrinted": {
+    "text": "NOAA/PA 202201",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "weather",
+     "class": 2
+    }
+   ]
   },
   {
    "id": "peacecorps-r0025-2014",
@@ -1523,7 +2933,24 @@
    "url": "https://files.peacecorps.gov/documents/R0025-Intensive-Vegetable-Gardening.pdf",
    "licence": "Peace Corps publisher policy: “Unless otherwise indicated, information on the Peace Corps website is in the public domain and may be copied and distributed without permission.”",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "pubNumber": "R0025",
+   "editionPrinted": {
+    "text": "This revision was completed in 2014",
+    "page": 4
+   },
+   "supersedes": [
+    {
+     "quote": "Intensive Vegetable Gardening replaces an earlier publication of the same name that was produced by the Peace Corps in 1980.",
+     "page": 4
+    }
+   ],
+   "subjects": [
+    {
+     "area": "gardening",
+     "class": 2
+    }
+   ]
   },
   {
    "id": "peacecorps-t0020-1984",
@@ -1538,6 +2965,20 @@
    "tier": "own",
    "flags": [
     "historic"
+   ],
+   "pubNumber": "T0020",
+   "editionPrinted": {
+    "text": "September 1984",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "food-preservation",
+     "class": 2,
+     "outdated": {
+      "evidence": "Register flag 'historic'."
+     }
+    }
    ]
   },
   {
@@ -1557,6 +2998,16 @@
     "https://basc.pnnl.gov/information/pv-battery-storage-power-outages",
     "SHA-256 a82f24e24ad52327cc05719c4eba3b43db323c31481ed274a51cac1b6da13cbd",
     "root class information-guide"
+   ],
+   "editionPrinted": {
+    "text": "Edition: 2021-09-29",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "power-energy",
+     "class": 2
+    }
    ]
   },
   {
@@ -1570,7 +3021,18 @@
    "url": "https://ask.ifas.ufl.edu/publication/EP647.pdf",
    "licence": "“© 2024 UF/IFAS. This publication is licensed under CC BY-NC-ND 4.0” — Tere Davidson, Melissa DeSa, and Héctor E. Pérez. File preserved unchanged.",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "pubNumber": "ENH1383",
+   "editionPrinted": {
+    "text": "December 2024",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "gardening",
+     "class": 2
+    }
+   ]
   },
   {
    "id": "uscg-boaters-guide",
@@ -1583,7 +3045,17 @@
    "edition": "2023-11",
    "licence": "No separate notice in PDF. U.S. Coast Guard federal work; print cover identifies the Boating Safety Division.",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "editionPrinted": {
+    "text": "Revised November 2023",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "marine-navigation",
+     "class": 2
+    }
+   ]
   },
   {
    "id": "fema-nims-doctrine-2017",
@@ -1596,7 +3068,17 @@
    "edition": "2017-10",
    "tier": "own",
    "licence": "U.S. government work. Issued by FEMA with no separate rights or limited distribution notice.",
-   "flags": []
+   "flags": [],
+   "editionPrinted": {
+    "text": "Third Edition October 2017",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "incident-management",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "congress-constitution-annotated-2022",
@@ -1609,7 +3091,18 @@
    "flags": [],
    "sha256": "dfd74f8593e1b11fe8eba814333433801d72c91be2d7ca7b4fa651a2d1a9d913",
    "origin": "url",
-   "licence": "U.S. government work. Front matter identifies the U.S. Government Publishing Office."
+   "licence": "U.S. government work. Front matter identifies the U.S. Government Publishing Office.",
+   "pubNumber": "DOCUMENT NO. 117-12",
+   "editionPrinted": {
+    "text": "JUNE 30, 2022",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "law-civics",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "congress-constitution-annotated-2024-supplement",
@@ -1622,7 +3115,17 @@
    "flags": [],
    "sha256": "2a65274769583fc3b445d02c918bdde9f06a39b45ba2fe13686fae4cead8d34f",
    "origin": "url",
-   "licence": "U.S. government work. Front matter identifies the U.S. Government Publishing Office."
+   "licence": "U.S. government work. Front matter identifies the U.S. Government Publishing Office.",
+   "editionPrinted": {
+    "text": "JULY 1, 2024",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "law-civics",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "idaho-constitution",
@@ -1641,7 +3144,17 @@
     "script:tools/kit-build/webtext.py"
    ],
    "url": null,
-   "script": "tools/kit-build/legaltext.py"
+   "script": "tools/kit-build/legaltext.py",
+   "editionPrinted": {
+    "text": "Edition: 2026-11-26",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "law-civics",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "nara-articles-of-confederation",
@@ -1660,7 +3173,17 @@
     "selector:nara confederation"
    ],
    "url": null,
-   "script": "tools/kit-build/legaltext.py"
+   "script": "tools/kit-build/legaltext.py",
+   "editionPrinted": {
+    "text": "Edition: 1777-11-15",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "law-civics",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "nara-bill-of-rights",
@@ -1679,7 +3202,17 @@
     "selector:nara amendments-1-10"
    ],
    "url": null,
-   "script": "tools/kit-build/legaltext.py"
+   "script": "tools/kit-build/legaltext.py",
+   "editionPrinted": {
+    "text": "Edition: 1791-12-15",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "law-civics",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "nara-declaration",
@@ -1698,7 +3231,17 @@
     "selector:nara declaration"
    ],
    "url": null,
-   "script": "tools/kit-build/legaltext.py"
+   "script": "tools/kit-build/legaltext.py",
+   "editionPrinted": {
+    "text": "Edition: 1776-07-04",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "law-civics",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "nara-constitution",
@@ -1717,7 +3260,17 @@
     "selector:nara constitution"
    ],
    "url": null,
-   "script": "tools/kit-build/legaltext.py"
+   "script": "tools/kit-build/legaltext.py",
+   "editionPrinted": {
+    "text": "Edition: 1787-09-17",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "law-civics",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "nara-amendments-11-27",
@@ -1736,7 +3289,17 @@
     "selector:nara amendments-11-27"
    ],
    "url": null,
-   "script": "tools/kit-build/legaltext.py"
+   "script": "tools/kit-build/legaltext.py",
+   "editionPrinted": {
+    "text": "Edition: 1992-05-07",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "law-civics",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "un-universal-declaration-human-rights",
@@ -1749,7 +3312,13 @@
    "flags": [],
    "sha256": "366eebb50e4cf32e7db54cc1eaedaa001438c35114274a5e2de2e959ad6888cd",
    "origin": "url",
-   "licence": "Official text of United Nations General Assembly Resolution 217 A (III). Public domain under UN Publications Manual §5.35(c)."
+   "licence": "Official text of United Nations General Assembly Resolution 217 A (III). Public domain under UN Publications Manual §5.35(c).",
+   "subjects": [
+    {
+     "area": "law-civics",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "federal-rules-civil-procedure",
@@ -1762,7 +3331,17 @@
    "flags": [],
    "sha256": "bd8705fc038d87e4fe222a7ea2e4324222c9430e2373fce56826bd2dfa2f8baf",
    "origin": "url",
-   "licence": "U.S. government work. Front matter identifies the U.S. Government Publishing Office."
+   "licence": "U.S. government work. Front matter identifies the U.S. Government Publishing Office.",
+   "editionPrinted": {
+    "text": "DECEMBER 1, 2025",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "law-civics",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "federal-rules-criminal-procedure",
@@ -1775,7 +3354,17 @@
    "flags": [],
    "sha256": "f1f7f98b64160e9174bca974d2bef2b06aaf949b9bfe9dba475d9d03710c689c",
    "origin": "url",
-   "licence": "U.S. government work. Front matter identifies the U.S. Government Publishing Office."
+   "licence": "U.S. government work. Front matter identifies the U.S. Government Publishing Office.",
+   "editionPrinted": {
+    "text": "DECEMBER 1, 2025",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "law-civics",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "federal-rules-evidence",
@@ -1788,7 +3377,17 @@
    "flags": [],
    "sha256": "f6876184ae53b0e268cd5688e5bd7dba768ce15b12f5cfbb7ba6db0650de4ad1",
    "origin": "url",
-   "licence": "U.S. government work. Front matter identifies the U.S. Government Publishing Office."
+   "licence": "U.S. government work. Front matter identifies the U.S. Government Publishing Office.",
+   "editionPrinted": {
+    "text": "DECEMBER 1, 2025",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "law-civics",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "usfs-one-moving-part-use",
@@ -1801,7 +3400,13 @@
    "url": "https://www.fs.usda.gov/t-d/pubs/pdfpubs/pdf18232812P/Part11a_UsingAnAx.pdf",
    "sha256": "d8501cc921ecb5426e5e142c1a1386d55418c34d226d273cec43281a6c7e5678",
    "flags": [],
-   "licence": "U.S. government work. No separately credited private material identified in this part."
+   "licence": "U.S. government work. No separately credited private material identified in this part.",
+   "subjects": [
+    {
+     "area": "tools",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "usfs-one-moving-part-part0000",
@@ -1814,7 +3419,14 @@
    "url": "https://www.fs.usda.gov/t-d/pubs/pdfpubs/pdf18232812P/Part0000_RearCovers.pdf",
    "sha256": "45432bf7e7a9b4d24e69f9c9acee381afdf986af76ad4118402824d3ef5ad1ab",
    "flags": [],
-   "licence": "U.S. government work. No separately credited private material identified in this part."
+   "licence": "U.S. government work. No separately credited private material identified in this part.",
+   "pubNumber": "1823–2812P–NTDP",
+   "subjects": [
+    {
+     "area": "tools",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "usfs-one-moving-part-part01",
@@ -1827,7 +3439,13 @@
    "url": "https://www.fs.usda.gov/t-d/pubs/pdfpubs/pdf18232812P/Part01_Intro.pdf",
    "sha256": "110df40c1465ab963c1dde76dd4d76f553bbfce4bfb1d145403360413c2e4a52",
    "flags": [],
-   "licence": "U.S. government work. No separately credited private material identified in this part."
+   "licence": "U.S. government work. No separately credited private material identified in this part.",
+   "subjects": [
+    {
+     "area": "tools",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "usfs-one-moving-part-part02",
@@ -1840,7 +3458,13 @@
    "url": "https://www.fs.usda.gov/t-d/pubs/pdfpubs/pdf18232812P/Part02_FS%20Relevance+Safety.pdf",
    "sha256": "9d76c20b2c95d5d5f71cedd7fa41e4bfe9e4a3bae3c3079cd63e4ad824ce341e",
    "flags": [],
-   "licence": "U.S. government work. No separately credited private material identified in this part."
+   "licence": "U.S. government work. No separately credited private material identified in this part.",
+   "subjects": [
+    {
+     "area": "tools",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "usfs-one-moving-part-part04",
@@ -1853,7 +3477,13 @@
    "url": "https://www.fs.usda.gov/t-d/pubs/pdfpubs/pdf18232812P/Part04_Anatomy.pdf",
    "sha256": "59810d0d85f83ecf3fc28cb197d01d110c95670afdf9bc4da8d735e54cfd2382",
    "flags": [],
-   "licence": "U.S. government work. No separately credited private material identified in this part."
+   "licence": "U.S. government work. No separately credited private material identified in this part.",
+   "subjects": [
+    {
+     "area": "tools",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "usfs-one-moving-part-part05",
@@ -1866,7 +3496,13 @@
    "url": "https://www.fs.usda.gov/t-d/pubs/pdfpubs/pdf18232812P/Part05_Types.pdf",
    "sha256": "369985fe8219f2c8568818b46d84935a556a368b06a805df69bf20481c229f61",
    "flags": [],
-   "licence": "U.S. government work. Quotation dated 1923 is in the U.S. public domain."
+   "licence": "U.S. government work. Quotation dated 1923 is in the U.S. public domain.",
+   "subjects": [
+    {
+     "area": "tools",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "usfs-one-moving-part-part06",
@@ -1879,7 +3515,13 @@
    "url": "https://www.fs.usda.gov/t-d/pubs/pdfpubs/pdf18232812P/Part06_SelectingAnAx.pdf",
    "sha256": "c9c9d6e81c37b5ef683247e5a112b25d55861ad4da75f6aa4ba465647ce5a800",
    "flags": [],
-   "licence": "U.S. government work. No separately credited private material identified in this part."
+   "licence": "U.S. government work. No separately credited private material identified in this part.",
+   "subjects": [
+    {
+     "area": "tools",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "usfs-one-moving-part-part07",
@@ -1892,7 +3534,13 @@
    "url": "https://www.fs.usda.gov/t-d/pubs/pdfpubs/pdf18232812P/Part07_Files.pdf",
    "sha256": "6f03322222aa7c92b2105f8e652c4195f0c29d6601e915cea02a335a2c201ea2",
    "flags": [],
-   "licence": "U.S. government work. No separately credited private material identified in this part."
+   "licence": "U.S. government work. No separately credited private material identified in this part.",
+   "subjects": [
+    {
+     "area": "tools",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "usfs-one-moving-part-part08",
@@ -1905,7 +3553,13 @@
    "url": "https://www.fs.usda.gov/t-d/pubs/pdfpubs/pdf18232812P/Part08_Sharpening.pdf",
    "sha256": "2daa9aa13586a3feda2fe74c678503bf896ffd25ea44489fd54176d9b8269cd2",
    "flags": [],
-   "licence": "U.S. government work. No separately credited private material identified in this part."
+   "licence": "U.S. government work. No separately credited private material identified in this part.",
+   "subjects": [
+    {
+     "area": "tools",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "usfs-one-moving-part-part09",
@@ -1918,7 +3572,13 @@
    "url": "https://www.fs.usda.gov/t-d/pubs/pdfpubs/pdf18232812P/Part09_ReplacingHandles.pdf",
    "sha256": "ce136e9afead7cfed97775ef266973312228874cfe4190a9a4ec0cd6471364ba",
    "flags": [],
-   "licence": "U.S. government work. No separately credited private material identified in this part."
+   "licence": "U.S. government work. No separately credited private material identified in this part.",
+   "subjects": [
+    {
+     "area": "tools",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "usfs-one-moving-part-part10",
@@ -1931,7 +3591,13 @@
    "url": "https://www.fs.usda.gov/t-d/pubs/pdfpubs/pdf18232812P/Part10_HangingAnAx.pdf",
    "sha256": "6cad48b23e5f3e6c8d1a9208a150b4a236a413986e7a3e06dbcc24cb4eb57e8c",
    "flags": [],
-   "licence": "U.S. government work. No separately credited private material identified in this part."
+   "licence": "U.S. government work. No separately credited private material identified in this part.",
+   "subjects": [
+    {
+     "area": "tools",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "usfs-one-moving-part-part12",
@@ -1944,7 +3610,13 @@
    "url": "https://www.fs.usda.gov/t-d/pubs/pdfpubs/pdf18232812P/Part12_MaintainingAnAx.pdf",
    "sha256": "cb2a3ad19507d41922644f40851f1aa769b2ab0839bd4206b3144e7cdaa2e62d",
    "flags": [],
-   "licence": "U.S. government work. No separately credited private material identified in this part."
+   "licence": "U.S. government work. No separately credited private material identified in this part.",
+   "subjects": [
+    {
+     "area": "tools",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "usfs-one-moving-part-part14",
@@ -1957,7 +3629,13 @@
    "url": "https://www.fs.usda.gov/t-d/pubs/pdfpubs/pdf18232812P/Part14_Conclusion+Resources-new.pdf",
    "sha256": "37ad0d0a05a6560b8a8722efb2fd24269ad2b3678b8fe2f41a4cf397bae02d67",
    "flags": [],
-   "licence": "U.S. government work. No separately credited private material identified in this part."
+   "licence": "U.S. government work. No separately credited private material identified in this part.",
+   "subjects": [
+    {
+     "area": "tools",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "usfs-one-moving-part-part15",
@@ -1970,7 +3648,13 @@
    "url": "https://www.fs.usda.gov/t-d/pubs/pdfpubs/pdf18232812P/Part15_Appendixes.pdf",
    "sha256": "5a6502127d0a25095fd9d7891c2a8371526fa68b860ae3b172599ee96b0e1063",
    "flags": [],
-   "licence": "U.S. government work. Appendix A posters credit the USDA Forest Service."
+   "licence": "U.S. government work. Appendix A posters credit the USDA Forest Service.",
+   "subjects": [
+    {
+     "area": "tools",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "atak-civ-icon-glossary-2024",
@@ -1987,6 +3671,16 @@
     "owner-copy-rights-unconfirmed",
     "source-url-unrecorded",
     "licence-unconfirmed"
+   ],
+   "editionPrinted": {
+    "text": "18 November 2024",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "tak",
+     "class": 1
+    }
    ]
   },
   {
@@ -2004,6 +3698,20 @@
     "historic",
     "source-url-unrecorded",
     "licence-unconfirmed"
+   ],
+   "pubNumber": "RMRS-GTR-118",
+   "editionPrinted": {
+    "text": "June 2004",
+    "page": 2
+   },
+   "subjects": [
+    {
+     "area": "foraging",
+     "class": 2,
+     "outdated": {
+      "evidence": "Register flag 'historic'."
+     }
+    }
    ]
   },
   {
@@ -2020,6 +3728,20 @@
    "flags": [
     "source-url-unrecorded",
     "licence-unconfirmed"
+   ],
+   "editionPrinted": {
+    "text": "UPDATED: JULY 2026",
+    "page": 2
+   },
+   "subjects": [
+    {
+     "area": "hunting-fishing-rules",
+     "class": 1
+    },
+    {
+     "area": "trapping",
+     "class": 1
+    }
    ]
   },
   {
@@ -2036,6 +3758,16 @@
    "flags": [
     "source-url-unrecorded",
     "licence-unconfirmed"
+   ],
+   "editionPrinted": {
+    "text": "2nd Edition 2026",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "hunting-fishing-rules",
+     "class": 1
+    }
    ]
   },
   {
@@ -2052,6 +3784,16 @@
    "flags": [
     "source-url-unrecorded",
     "licence-unconfirmed"
+   ],
+   "editionPrinted": {
+    "text": "2026-2027 Seasons & Rules",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "hunting-fishing-rules",
+     "class": 1
+    }
    ]
   },
   {
@@ -2068,6 +3810,16 @@
    "flags": [
     "source-url-unrecorded",
     "licence-unconfirmed"
+   ],
+   "editionPrinted": {
+    "text": "UPDATED: MARCH 2026",
+    "page": 2
+   },
+   "subjects": [
+    {
+     "area": "hunting-fishing-rules",
+     "class": 1
+    }
    ]
   },
   {
@@ -2084,6 +3836,17 @@
    "flags": [
     "source-url-unrecorded",
     "licence-unconfirmed"
+   ],
+   "pubNumber": "PNW-GTR-513",
+   "editionPrinted": {
+    "text": "September 2001",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "foraging",
+     "class": 2
+    }
    ]
   },
   {
@@ -2100,6 +3863,23 @@
    "flags": [
     "source-url-unrecorded",
     "licence-unconfirmed"
+   ],
+   "pubNumber": "Agriculture Information Bulletin No. 539",
+   "editionPrinted": {
+    "text": "Revised 2015",
+    "page": 1
+   },
+   "supersedes": [
+    {
+     "quote": "This publication supersedes four USDA Home and Garden Bulletins: Number 8—”Home Canning of Fruits and Vegetables”; Number 56—”How to Make Jellies, Jams, and Preserves at Home”; Number 92—”Making Pickles and Relishes at Home”; and Number 106—”Home Canning of Meat and Poultry.",
+     "page": 4
+    }
+   ],
+   "subjects": [
+    {
+     "area": "food-preservation",
+     "class": 1
+    }
    ]
   },
   {
@@ -2116,6 +3896,17 @@
    "flags": [
     "source-url-unrecorded",
     "licence-unconfirmed"
+   ],
+   "pubNumber": "PNW-GTR-393",
+   "editionPrinted": {
+    "text": "January 1997",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "foraging",
+     "class": 2
+    }
    ]
   },
   {
@@ -2129,7 +3920,46 @@
    "url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/ARN12086_ATP%203-50x21%20FINAL%20WEB%202.pdf",
    "licence": "Approved for public release; distribution is unlimited.",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "pubNumber": "ATP 3-50.21",
+   "supersedes": [
+    {
+     "quote": "Army Personnel Recovery Proponent made a decision to divide the revision of FM 3-05.70, Survival from one large volume into separate ATPs for easier access and reading.",
+     "page": 11
+    }
+   ],
+   "audience": "trained",
+   "subjects": [
+    {
+     "area": "survival",
+     "class": 1
+    },
+    {
+     "area": "land-navigation",
+     "class": 2
+    },
+    {
+     "area": "water-treatment",
+     "class": 2
+    },
+    {
+     "area": "foraging",
+     "class": 2
+    },
+    {
+     "area": "first-aid",
+     "class": 2,
+     "outdated": {
+      "evidence": "Says for snakebite 'Use a constricting band between the wound and the heart'; JTS Snakebite CPG (2026) says 'DO NOT apply constricting bandages or tourniquets'. Says to induce vomiting for plant poisoning and to give a conscious shock victim a warm salt or sugar solution; ATP 4-02.11 (2026) says DO NOT give the casualty any food or drink.",
+      "cards": [
+       "snakebite-first-aid",
+       "snakebite-do-not",
+       "edibility-test",
+       "shock-recognition-treatment"
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "army-atp-6-02-53-tactical-radios-and-retransmission-2025",
@@ -2172,7 +4002,24 @@
       "printed": "115–146"
      }
     ]
-   }
+   },
+   "pubNumber": "ATP 6-02.53",
+   "editionPrinted": {
+    "text": "31 July 2025",
+    "page": 3
+   },
+   "supersedes": [
+    {
+     "quote": "This publication supersedes ATP 6-02.53, dated 13 February 2020.",
+     "page": 1
+    }
+   ],
+   "subjects": [
+    {
+     "area": "radio-operations",
+     "class": 2
+    }
+   ]
   },
   {
    "id": "army-tc-21-3-cold-weather-operations-survival-2025",
@@ -2187,6 +4034,32 @@
    "tier": "own",
    "flags": [
     "excluded-content-trim-proposed"
+   ],
+   "pubNumber": "TC 21-3",
+   "editionPrinted": {
+    "text": "30 September 2025",
+    "page": 3
+   },
+   "supersedes": [
+    {
+     "quote": "This publication supersedes TC 21-3, dated 17 March 1986.",
+     "page": 1
+    }
+   ],
+   "audience": "trained",
+   "subjects": [
+    {
+     "area": "cold-weather",
+     "class": 1
+    },
+    {
+     "area": "survival",
+     "class": 2
+    },
+    {
+     "area": "cold-injury",
+     "class": 2
+    }
    ]
   },
   {
@@ -2202,6 +4075,32 @@
    "tier": "own",
    "flags": [
     "excluded-content-trim-proposed"
+   ],
+   "pubNumber": "TC 3-21.76",
+   "editionPrinted": {
+    "text": "19 September 2025",
+    "page": 3
+   },
+   "supersedes": [
+    {
+     "quote": "This publication supersedes TC 3-21.76, dated 26 April 2017.",
+     "page": 1
+    }
+   ],
+   "audience": "trained",
+   "subjects": [
+    {
+     "area": "tactical",
+     "class": 1
+    },
+    {
+     "area": "survival",
+     "class": 2
+    },
+    {
+     "area": "first-aid",
+     "class": 2
+    }
    ]
   },
   {
@@ -2217,6 +4116,17 @@
    "tier": "own",
    "flags": [
     "rights-held"
+   ],
+   "editionPrinted": {
+    "text": "Tenth Edition November 2025",
+    "page": 1
+   },
+   "audience": "clinician",
+   "subjects": [
+    {
+     "area": "cbrn-medical",
+     "class": 1
+    }
    ]
   },
   {
@@ -2233,6 +4143,20 @@
    "flags": [
     "licence-unconfirmed",
     "third-party-figure"
+   ],
+   "editionPrinted": {
+    "text": "UPDATED: OCTOBER 2026",
+    "page": 2
+   },
+   "subjects": [
+    {
+     "area": "hunting-fishing-rules",
+     "class": 1
+    },
+    {
+     "area": "trapping",
+     "class": 1
+    }
    ]
   },
   {
@@ -2252,6 +4176,16 @@
    ],
    "inputs": [
     "National Weather Service NOAA Weather Radio station listing, downloaded 2026-11-22 (file header); exact source files and generator not recorded"
+   ],
+   "subjects": [
+    {
+     "area": "weather",
+     "class": 1
+    },
+    {
+     "area": "radio-operations",
+     "class": 2
+    }
    ]
   },
   {
@@ -2269,6 +4203,34 @@
     "historic",
     "source-url-unrecorded",
     "licence-unconfirmed"
+   ],
+   "editionPrinted": {
+    "text": "First Edition 1 June 2001",
+    "page": 7
+   },
+   "audience": "clinician",
+   "subjects": [
+    {
+     "area": "trauma-care",
+     "class": 2,
+     "outdated": {
+      "evidence": "Register flag 'historic'."
+     }
+    },
+    {
+     "area": "medicines",
+     "class": 2,
+     "outdated": {
+      "evidence": "Register flag 'historic'."
+     }
+    },
+    {
+     "area": "infection",
+     "class": 2,
+     "outdated": {
+      "evidence": "Register flag 'historic'."
+     }
+    }
    ]
   },
   {
@@ -2282,7 +4244,24 @@
    "url": "https://safety.army.mil/Portals/0/Documents/ON-DUTY/MILITARYOPERATIONSANDTRAINING/Standard/A_Leaders_Guide_to_Soldier_Health_and_Fitness.pdf",
    "licence": "Approved for public release; distribution is unlimited.",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "pubNumber": "ATP 6-22.5",
+   "editionPrinted": {
+    "text": "10 February 2016",
+    "page": 3
+   },
+   "supersedes": [
+    {
+     "quote": "This publication supersedes FM 6-22.5, Combat and Operational Stress Control Manual for Leaders and Soldiers, dated 18 March 2009.",
+     "page": 1
+    }
+   ],
+   "subjects": [
+    {
+     "area": "health-fitness",
+     "class": 2
+    }
+   ]
   },
   {
    "id": "nctsn-ncptsd-psychological-first-aid",
@@ -2321,7 +4300,24 @@
    "url": "https://jts.health.mil/assets/docs/cpgs/K9_Healthcare_Provider_Responsibilities_CPG_C1_22_Jun_2026.pdf",
    "licence": "U.S. government work under 17 U.S.C. §§101, 105. No separate work-level release notice identified.",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "pubNumber": "K9 CPG: 1",
+   "editionPrinted": {
+    "text": "Publication Date: 22 June 2026",
+    "page": 1
+   },
+   "supersedes": [
+    {
+     "quote": "Supersedes: 19 Nov 2018",
+     "page": 1
+    }
+   ],
+   "subjects": [
+    {
+     "area": "veterinary",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "defra-goat-welfare",
@@ -2335,7 +4331,18 @@
    "licence": "Open Government Licence v3.0, except where otherwise stated, per Defra's companion HTML edition.",
    "tier": "own",
    "flags": [
-    "england"
+    "england",
+    "edition-printed-differs"
+   ],
+   "editionPrinted": {
+    "text": "The Code came into operation on 1 September 1989",
+    "page": 2
+   },
+   "subjects": [
+    {
+     "area": "livestock",
+     "class": 2
+    }
    ]
   },
   {
@@ -2351,6 +4358,18 @@
    "tier": "own",
    "flags": [
     "england"
+   ],
+   "supersedes": [
+    {
+     "quote": "It replaces (also as regards England only) the existing Code, which was issued in 1990.",
+     "page": 8
+    }
+   ],
+   "subjects": [
+    {
+     "area": "livestock",
+     "class": 2
+    }
    ]
   },
   {
@@ -2364,7 +4383,24 @@
    "url": "https://jts.health.mil/assets/docs/cpgs/Normal_Clinical_Parameters_MWD_c2_05_May_2025_v1.2.pdf",
    "licence": "U.S. government work under 17 U.S.C. §§101, 105. No separate work-level release notice identified.",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "pubNumber": "K9 CPG: 02",
+   "editionPrinted": {
+    "text": "Publication Date: 05 May 2025",
+    "page": 1
+   },
+   "supersedes": [
+    {
+     "quote": "Supersedes: 19 Nov 2018",
+     "page": 1
+    }
+   ],
+   "subjects": [
+    {
+     "area": "veterinary",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "doj-safe-firearms-storage",
@@ -2379,6 +4415,12 @@
    "tier": "own",
    "flags": [
     "firearms"
+   ],
+   "subjects": [
+    {
+     "area": "firearms",
+     "class": 1
+    }
    ]
   },
   {
@@ -2395,6 +4437,17 @@
    "flags": [
     "firearms",
     "idaho"
+   ],
+   "pubNumber": "13.01.02",
+   "subjects": [
+    {
+     "area": "hunting-fishing-rules",
+     "class": 1
+    },
+    {
+     "area": "firearms",
+     "class": 2
+    }
    ]
   },
   {
@@ -2411,6 +4464,17 @@
    "flags": [
     "trapping",
     "washington"
+   ],
+   "pubNumber": "WAC 220-417-020",
+   "editionPrinted": {
+    "text": "Certified on 2/20/2023",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "trapping",
+     "class": 1
+    }
    ]
   },
   {
@@ -2427,6 +4491,17 @@
    "flags": [
     "trapping",
     "washington"
+   ],
+   "pubNumber": "RCW 77.65.460",
+   "editionPrinted": {
+    "text": "Certified on 7/12/2024",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "trapping",
+     "class": 1
+    }
    ]
   },
   {
@@ -2448,6 +4523,17 @@
    "inputs": [
     "https://legislature.idaho.gov/statutesrules/idstat/Title36/T36CH4/SECT36-411/ SHA-256 66891de88b801b9e680b124212e45131c2f13c416104b7147cab2748d1230eba",
     "HTML content selection: pgbrk"
+   ],
+   "pubNumber": "Idaho Code 36-411",
+   "editionPrinted": {
+    "text": "Edition: 2025, chapter 50",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "trapping",
+     "class": 1
+    }
    ]
   },
   {
@@ -2469,6 +4555,16 @@
    "inputs": [
     "https://www.oregonlegislature.gov/bills_laws/ors/ors497.html SHA-256 acc883bbd97c614ec76c2b422fab69e7ef3e8f9a6d2b793b7e36a379b78918f2",
     "HTML content selection: WordSection1, exact subsections 497.142 and 497.146, omit repealed placeholders"
+   ],
+   "editionPrinted": {
+    "text": "Edition: 2025",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "trapping",
+     "class": 1
+    }
    ]
   },
   {
@@ -2490,6 +4586,16 @@
    "inputs": [
     "https://www.nps.gov/rocr/learn/nature/coyotes.htm SHA-256 23b5ac08d5692fc602a08eb4c3ce417b327861bb603e872d6af82d4f20f721d6",
     "HTML content selection: ArticleTextGroup"
+   ],
+   "editionPrinted": {
+    "text": "Edition: 2019-05-10",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "wildlife",
+     "class": 2
+    }
    ]
   },
   {
@@ -2511,6 +4617,16 @@
    "inputs": [
     "https://www.nature.scot/doc/protecting-trees-beavers-using-wire-mesh SHA-256 bbd9e60da93a705fb22f2ab524a071a01f89aee073044aceeca92b2f2d004394",
     "HTML content selection: default main content region"
+   ],
+   "editionPrinted": {
+    "text": "Edition: 2020",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "wildlife",
+     "class": 2
+    }
    ]
   },
   {
@@ -2577,6 +4693,21 @@
    "inputs": [
     "https://www.gov.uk/government/publications/infection-prevention-and-control-ipc-in-adult-social-care-asc/managing-outbreaks-in-adult-social-care-settings SHA-256 56ebc06d3d421f936eabfe846151c794bc149433c1ccd7ebbfe2ea4e8c84be07",
     "HTML content selection: govspeak"
+   ],
+   "editionPrinted": {
+    "text": "Edition: 2026-10-28, England",
+    "page": 1
+   },
+   "audience": "trained",
+   "subjects": [
+    {
+     "area": "infection",
+     "class": 2
+    },
+    {
+     "area": "caregiving",
+     "class": 2
+    }
    ]
   },
   {
@@ -2603,7 +4734,22 @@
    "url": "https://www.aspr.gov/sites/default/files/basic_page_documents/MCH-Emergency-Plng-Toolkit-508.pdf",
    "licence": "U.S. government work. No separate document-level licence or third-party image credit found.",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "editionPrinted": {
+    "text": "May 2021",
+    "page": 1
+   },
+   "audience": "official",
+   "subjects": [
+    {
+     "area": "emergency-preparedness",
+     "class": 2
+    },
+    {
+     "area": "obstetrics",
+     "class": 2
+    }
+   ]
   },
   {
    "id": "nidcr-brushing-caregivers",
@@ -2616,7 +4762,18 @@
    "url": "https://www.nidcr.nih.gov/sites/default/files/2023-12/oral-health-aging-brushing.pdf",
    "licence": "This information is not copyrighted. Make as many photocopies as you need.",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "editionPrinted": {
+    "text": "August 2020",
+    "page": 4
+   },
+   "audience": "lay",
+   "subjects": [
+    {
+     "area": "caregiving",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "va-caregiver-safe-transfer",
@@ -2629,7 +4786,18 @@
    "url": "https://www.caregiver.va.gov/support/docs/docs2024/Caregiver-Resource_Home_Safety_Tip_Sheet-Final_v2.pdf",
    "licence": "U.S. government work. No separate document-level copyright statement found.",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "editionPrinted": {
+    "text": "Published January 2024",
+    "page": 1
+   },
+   "audience": "lay",
+   "subjects": [
+    {
+     "area": "caregiving",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "who-rainwater-storage",
@@ -2668,7 +4836,18 @@
    "url": "https://www.epa.gov/sites/default/files/2015-05/documents/epa816f05021.pdf",
    "licence": "U.S. government work. No separate document-level licence or third-party image credit found.",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "pubNumber": "EPA 816-F-05-021",
+   "editionPrinted": {
+    "text": "AUGUST 2005 (UPDATED OCTOBER 2024)",
+    "page": 3
+   },
+   "subjects": [
+    {
+     "area": "water-treatment",
+     "class": 2
+    }
+   ]
   },
   {
    "id": "usfs-wood-fastenings",
@@ -2681,7 +4860,13 @@
    "url": "https://research.fs.usda.gov/download/treesearch/62253.pdf",
    "licence": "U.S. government publication. No separate work-level licence notice found.",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "subjects": [
+    {
+     "area": "building-repair",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "epa-plumbing-leaks",
@@ -2694,7 +4879,18 @@
    "url": "https://www.epa.gov/system/files/documents/2023-11/ws-commercial-bmp-watersenseatwork_section2.2_leakdetectionandrepair.pdf",
    "licence": "U.S. government publication. No separate work-level licence notice found.",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "pubNumber": "EPA 832-F-23-003",
+   "editionPrinted": {
+    "text": "November 2023",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "building-repair",
+     "class": 2
+    }
+   ]
   },
   {
    "id": "govinfo-machinery-guarding",
@@ -2707,7 +4903,18 @@
    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-212.pdf",
    "licence": "Federal regulatory text in the U.S. public domain. No separate rights notice printed.",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "pubNumber": "§ 1910.212",
+   "editionPrinted": {
+    "text": "29 CFR Ch. XVII (7–1–25 Edition)",
+    "page": 2
+   },
+   "subjects": [
+    {
+     "area": "hazards",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "osha-welding-requirements",
@@ -2720,7 +4927,18 @@
    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-252.pdf",
    "licence": "Federal regulatory text in the U.S. public domain. No separate rights notice printed.",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "pubNumber": "§ 1910.252",
+   "editionPrinted": {
+    "text": "29 CFR Ch. XVII (7–1–25 Edition)",
+    "page": 2
+   },
+   "subjects": [
+    {
+     "area": "hazards",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "osha-concrete-masonry",
@@ -2733,7 +4951,18 @@
    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-part1926-subpartQ.pdf",
    "licence": "Federal regulatory text in the U.S. public domain. No separate rights notice printed.",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "pubNumber": "§ 1926.700",
+   "editionPrinted": {
+    "text": "29 CFR Ch. XVII (7–1–25 Edition)",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "hazards",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "cpsc-electrical-safety",
@@ -2746,7 +4975,20 @@
    "url": "https://www.cpsc.gov/s3fs-public/513.pdf",
    "licence": "U.S. government publication. No separate work-level licence notice found.",
    "tier": "own",
-   "flags": []
+   "flags": [
+    "edition-printed-differs"
+   ],
+   "pubNumber": "Pub 513",
+   "editionPrinted": {
+    "text": "July 2008",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "hazards",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "doe-car-maintenance",
@@ -2759,7 +5001,13 @@
    "url": "https://www.fueleconomy.gov/feg/toolkit/pdfs/fuel_tips/2026-G03039-FEG-Gas-Tips.pdf",
    "licence": "U.S. government publication. No separate work-level licence notice found.",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "subjects": [
+    {
+     "area": "vehicles",
+     "class": 2
+    }
+   ]
   },
   {
    "id": "msu-beginning-beekeeping",
@@ -2820,7 +5068,13 @@
    "url": "https://fna-bwbufwdzbabpezgc.z01.azurefd.us/sites/default/files/resource-files/Dry%20Goods.pdf",
    "licence": "U.S. government publication. No separate work-level copyright or licence statement found.",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "subjects": [
+    {
+     "area": "food-safety",
+     "class": 2
+    }
+   ]
   },
   {
    "id": "noaa-coast-pilot-general",
@@ -2833,7 +5087,17 @@
    "url": "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp7/CPB7_C01_WEB.pdf",
    "licence": "U.S. government publication. No separate work-level copyright or licence statement found.",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "editionPrinted": {
+    "text": "22 NOV 2026",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "marine-navigation",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "nws-winter-hazards",
@@ -2846,7 +5110,17 @@
    "url": "https://www.weather.gov/media/arx/winter/WinterSafety-OnePager.pdf",
    "licence": "U.S. government publication. No separate work-level copyright or licence statement found.",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "subjects": [
+    {
+     "area": "weather",
+     "class": 1
+    },
+    {
+     "area": "emergency-preparedness",
+     "class": 2
+    }
+   ]
   },
   {
    "id": "epa-private-well-testing",
@@ -3430,6 +5704,19 @@
    "tier": "own",
    "flags": [
     "historic"
+   ],
+   "editionPrinted": {
+    "text": "Slightly revised October 1946",
+    "page": 3
+   },
+   "subjects": [
+    {
+     "area": "textiles-leather",
+     "class": 2,
+     "outdated": {
+      "evidence": "Register flag 'historic'. Printed on page 1: 'Do not assume content reflects current scientific knowledge, policies, or practices.'"
+     }
+    }
    ]
   },
   {
@@ -3460,6 +5747,19 @@
    "tier": "own",
    "flags": [
     "historic"
+   ],
+   "editionPrinted": {
+    "text": "NPS Museum Handbook, Part I (1996)",
+    "page": 3
+   },
+   "subjects": [
+    {
+     "area": "textiles-leather",
+     "class": 2,
+     "outdated": {
+      "evidence": "Register flag 'historic'."
+     }
+    }
    ]
   },
   {
@@ -3745,7 +6045,24 @@
       "printed": "D-4–Index-1"
      }
     ]
-   }
+   },
+   "pubNumber": "TC 3-22.9",
+   "editionPrinted": {
+    "text": "20 November 2019",
+    "page": 3
+   },
+   "supersedes": [
+    {
+     "quote": "This publication supersedes FM 3-22.9, 12 August 2008.",
+     "page": 1
+    }
+   ],
+   "subjects": [
+    {
+     "area": "firearms",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "afwa-bmp-trapping-introduction-2022",
@@ -4113,6 +6430,20 @@
     "trapping",
     "third-party-figure",
     "licence-unconfirmed"
+   ],
+   "editionPrinted": {
+    "text": "March 2017",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "wildlife",
+     "class": 1
+    },
+    {
+     "area": "trapping",
+     "class": 2
+    }
    ]
   },
   {
@@ -4129,6 +6460,20 @@
    "flags": [
     "trapping",
     "third-party-figure"
+   ],
+   "editionPrinted": {
+    "text": "November 2020",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "wildlife",
+     "class": 1
+    },
+    {
+     "area": "trapping",
+     "class": 2
+    }
    ]
   },
   {
@@ -4144,6 +6489,16 @@
    "tier": "own",
    "flags": [
     "trapping"
+   ],
+   "editionPrinted": {
+    "text": "February 2019",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "trapping",
+     "class": 2
+    }
    ]
   },
   {
@@ -4159,6 +6514,16 @@
    "tier": "own",
    "flags": [
     "trapping"
+   ],
+   "editionPrinted": {
+    "text": "September 2019",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "trapping",
+     "class": 2
+    }
    ]
   },
   {
@@ -4209,7 +6574,29 @@
       "printed": "A-9–back cover"
      }
     ]
-   }
+   },
+   "pubNumber": "TC 3-21.75",
+   "editionPrinted": {
+    "text": "13 August 2013",
+    "page": 3
+   },
+   "supersedes": [
+    {
+     "quote": "This publication supersedes FM 3-21.75, 28 January 2008.",
+     "page": 3
+    }
+   ],
+   "audience": "trained",
+   "subjects": [
+    {
+     "area": "tactical",
+     "class": 1
+    },
+    {
+     "area": "first-aid",
+     "class": 2
+    }
+   ]
   },
   {
    "id": "army-atp-3-21-8-infantry-rifle-platoon-and-squad-2024-c1",
@@ -4244,7 +6631,24 @@
       "printed": "E-1–back cover"
      }
     ]
-   }
+   },
+   "pubNumber": "ATP 3-21.8",
+   "editionPrinted": {
+    "text": "23 June 2025",
+    "page": 3
+   },
+   "supersedes": [
+    {
+     "quote": "This publication supersedes ATP 3-21.8, dated 12 April 2016.",
+     "page": 1
+    }
+   ],
+   "subjects": [
+    {
+     "area": "tactical",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "fws-firearms-service-policy",
@@ -4758,7 +7162,24 @@
    "licence": "US government work (public domain)",
    "tier": "own",
    "flags": [
-    "later-correction-2024-08-08-not-checked"
+    "later-correction-2024-08-08-not-checked",
+    "edition-printed-differs"
+   ],
+   "editionPrinted": {
+    "text": "September 2020",
+    "page": 1
+   },
+   "supersedes": [
+    {
+     "quote": "This Handbook supersedes Commandant Instruction M16672.2D, Navigation Rules: International−Inland.",
+     "page": 7
+    }
+   ],
+   "subjects": [
+    {
+     "area": "marine-navigation",
+     "class": 1
+    }
    ]
   },
   {
@@ -4772,7 +7193,20 @@
    "url": "https://nauticalcharts.noaa.gov/publications/docs/us-chart-1/ChartNo1.pdf",
    "licence": "US government work (public domain)",
    "tier": "own",
-   "flags": []
+   "flags": [
+    "edition-printed-differs"
+   ],
+   "pubNumber": "U.S. Chart No. 1",
+   "editionPrinted": {
+    "text": "13th Edition April 15, 2019",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "marine-navigation",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "doc-army-atp-3-90-97-mountain-warfare-and-cold-weather-operations-2016",
@@ -4787,6 +7221,27 @@
    "tier": "own",
    "flags": [
     "tactical"
+   ],
+   "pubNumber": "ATP 3-90.97",
+   "editionPrinted": {
+    "text": "29 April 2016",
+    "page": 3
+   },
+   "supersedes": [
+    {
+     "quote": "This publication supersedes FM 3-97.6, dated 28 November 2000 and ATTP 3-97.11, dated 28 January 2011.",
+     "page": 1
+    }
+   ],
+   "subjects": [
+    {
+     "area": "tactical",
+     "class": 1
+    },
+    {
+     "area": "cold-weather",
+     "class": 2
+    }
    ]
   },
   {
@@ -4802,6 +7257,20 @@
    "tier": "own",
    "flags": [
     "historic"
+   ],
+   "pubNumber": "AGRICULTURE HANDBOOK 489",
+   "editionPrinted": {
+    "text": "July 1976",
+    "page": 3
+   },
+   "subjects": [
+    {
+     "area": "avalanche",
+     "class": 1,
+     "outdated": {
+      "evidence": "Register flag 'historic'."
+     }
+    }
    ]
   },
   {
@@ -4815,7 +7284,17 @@
    "url": "https://www.denix.osd.mil/uxo/denix-files/sites/72/2023/02/3Rs_Guide_Wildland_Firefighting-2022.11.10.pdf",
    "licence": "US government work (public domain)",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "editionPrinted": {
+    "text": "November 2022",
+    "page": 8
+   },
+   "subjects": [
+    {
+     "area": "hazards",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "doc-msha-safety-alert-stay-out-of-abandoned-mines-2026",
@@ -4828,7 +7307,13 @@
    "url": "https://www.msha.gov/sites/default/files/Alerts%20and%20Hazards/Safety%20Alert%20-%20Abandoned%20Mines.pdf",
    "licence": "US government work (public domain)",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "subjects": [
+    {
+     "area": "hazards",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "doc-msha-stay-out-stay-alive-2016",
@@ -4841,7 +7326,13 @@
    "url": "https://www.msha.gov/sites/default/files/Alerts%20and%20Hazards/stay-out-stay-alive-june-2016.pdf",
    "licence": "US government work (public domain)",
    "tier": "own",
-   "flags": []
+   "flags": [],
+   "subjects": [
+    {
+     "area": "hazards",
+     "class": 1
+    }
+   ]
   },
   {
    "id": "doc-nga-pub-9-bowditch-american-practical-navigator-vol-1-2024",
@@ -4857,6 +7348,17 @@
    "flags": [
     "archived-official-copy",
     "third-party-sections"
+   ],
+   "pubNumber": "Pub. No. 9",
+   "editionPrinted": {
+    "text": "2024 EDITION",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "marine-navigation",
+     "class": 1
+    }
    ]
   },
   {
@@ -4873,6 +7375,17 @@
    "flags": [
     "archived-official-copy",
     "third-party-sections"
+   ],
+   "pubNumber": "Pub. No. 9",
+   "editionPrinted": {
+    "text": "2024 EDITION",
+    "page": 1
+   },
+   "subjects": [
+    {
+     "area": "marine-navigation",
+     "class": 1
+    }
    ]
   }
  ]
