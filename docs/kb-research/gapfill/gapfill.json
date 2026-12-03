@@ -6327,7 +6327,7 @@
   "licence": "US federal government work (public domain)",
   "licenceQuote": "© COPYRIGHT 2020 BY THE UNITED STATES GOVERNMENT NO COPYRIGHT CLAIMED UNDER TITLE 17 U.S.C.",
   "share": "yes",
-  "conditions": "NGA's own file, recovered from the Internet Archive (msi.nga.mil does not resolve from here, 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used. The owner also found the same title (Pub102_2020.pdf) on dco.uscg.mil, an official Coast Guard copy.",
+  "conditions": "NGA's own file, recovered from the Internet Archive (NGA's site is decommissioned, owner 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used. The owner also found the same title (Pub102_2020.pdf) on dco.uscg.mil, an official Coast Guard copy.",
   "download": "https://msi.nga.mil/api/publications/download?key=16694273/SFH00000/Pub102bk.pdf&type=view",
   "archive": "https://web.archive.org/web/20260804220018id_/https://msi.nga.mil/api/publications/download?key=16694273/SFH00000/Pub102bk.pdf&type=view",
   "files": [
@@ -6371,7 +6371,7 @@
   "licence": "US federal government work (public domain)",
   "licenceQuote": "© COPYRIGHT 2024 BY THE NATIONAL GEOSPATIAL-INTELLIGENCE AGENCY NO DOMESTIC COPYRIGHT CLAIMED UNDER TITLE 17 U.S.C. ALL RIGHTS RESERVED. CERTAIN SECTIONS ARE SUBJECT TO THIRD PARTY PROTECTION.",
   "share": "yes",
-  "conditions": "NGA's own file, recovered from the Internet Archive (msi.nga.mil does not resolve from here, 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used. Vol. I says certain sections are subject to third-party protection: pass on the whole NGA file unchanged, never extracts of those sections. The private mirror the owner found (thenauticalalmanac.com) has a Vol. I of the same size.",
+  "conditions": "NGA's own file, recovered from the Internet Archive (NGA's site is decommissioned, owner 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used. Vol. I says certain sections are subject to third-party protection: pass on the whole NGA file unchanged, never extracts of those sections. The private mirror the owner found (thenauticalalmanac.com) has a Vol. I of the same size.",
   "download": "https://msi.nga.mil/api/publications/download?key=16693975/SFH00000/Bowditch_Vol_1.pdf&type",
   "archive": "https://web.archive.org/web/20251004070328id_/https://msi.nga.mil/api/publications/download?key=16693975/SFH00000/Bowditch_Vol_1.pdf&type",
   "files": [
@@ -6413,19 +6413,27 @@
   "gaps": [],
   "domain": "Transport & navigation",
   "topic": "Celestial & marine navigation",
-  "title": "Sight Reduction Tables for Marine Navigation, Volumes 2-4 (latitudes 15°-60°)",
+  "title": "Sight Reduction Tables for Marine Navigation, Volumes 1-6 (all latitudes)",
   "publisher": "National Geospatial-Intelligence Agency",
   "publisherType": "us-federal",
   "pubNumber": "Pub. No. 229",
-  "edition": "Permanent tables (NIMA printing; no edition date on the title page); Vols. 2, 3, 4 of 6",
+  "edition": "Permanent tables (NIMA printing; no edition date on the title page). Vols. 2-4 as NGA served them 2023-2025; Vols. 1, 5, 6 from NGA's earlier site (MSISiteContent), captured 2013-2017",
   "editionSource": "title page, read 2026-12-03",
   "licence": "US federal government work (public domain)",
   "licenceQuote": "none on the title page",
   "share": "yes",
-  "conditions": "NGA's own file, recovered from the Internet Archive (msi.nga.mil does not resolve from here, 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used. No official copy of Vols. 1 (0°-15°), 5 (60°-75°) or 6 (75°-90°) was found in the archive; only private mirrors have them. Vol. 5 is the one that matters (northern Alaska): fetch it when msi.nga.mil answers.",
-  "download": "https://msi.nga.mil/api/publications/download?key=16694509/SFH00000/V2/Pub229Vol2.pdf&type=view",
-  "archive": "https://web.archive.org/web/20250626024145id_/https://msi.nga.mil/api/publications/download?key=16694509/SFH00000/V2/Pub229Vol2.pdf&type=view",
+  "conditions": "NGA's own file, recovered from the Internet Archive (NGA's site is decommissioned, owner 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used.",
+  "download": "http://msi.nga.mil:80/MSISiteContent/StaticFiles/NAV_PUBS/SRTM/Pub229/Vol_1/Pub229Vol1.pdf",
+  "archive": "https://web.archive.org/web/20140211052155id_/http://msi.nga.mil:80/MSISiteContent/StaticFiles/NAV_PUBS/SRTM/Pub229/Vol_1/Pub229Vol1.pdf",
   "files": [
+   {
+    "name": "Pub229Vol1.pdf",
+    "original": "http://msi.nga.mil:80/MSISiteContent/StaticFiles/NAV_PUBS/SRTM/Pub229/Vol_1/Pub229Vol1.pdf",
+    "captured": "20140211",
+    "archive": "https://web.archive.org/web/20140211052155id_/http://msi.nga.mil:80/MSISiteContent/StaticFiles/NAV_PUBS/SRTM/Pub229/Vol_1/Pub229Vol1.pdf",
+    "bytes": 5041011,
+    "sha256": "fe70644789f4489ac2c46d583b4cbe3c65404838bcbc7f6bd6483d4a0cb76f79"
+   },
    {
     "name": "Pub229Vol2.pdf",
     "original": "https://msi.nga.mil/api/publications/download?key=16694509/SFH00000/V2/Pub229Vol2.pdf&type=view",
@@ -6449,16 +6457,32 @@
     "archive": "https://web.archive.org/web/20230716200324id_/https://msi.nga.mil/api/publications/download?key=16694509/SFH00000/V4/Pub229Vol4.pdf&type=download",
     "bytes": 5309486,
     "sha256": "5579e085777242c5309274d29e347c2eeef356da86a1405dca008166bf419d9f"
+   },
+   {
+    "name": "Pub229Vol5.pdf",
+    "original": "http://msi.nga.mil/MSISiteContent/StaticFiles/NAV_PUBS/SRTM/Pub229/Vol_5/Pub229Vol5.pdf",
+    "captured": "20170126",
+    "archive": "https://web.archive.org/web/20170126050601id_/http://msi.nga.mil/MSISiteContent/StaticFiles/NAV_PUBS/SRTM/Pub229/Vol_5/Pub229Vol5.pdf",
+    "bytes": 13095579,
+    "sha256": "244c1d186d7cc7027a410c72b68b8f7dd6ee67e886bda888a6b442f6a54ba02c"
+   },
+   {
+    "name": "Pub229Vol6.pdf",
+    "original": "http://msi.nga.mil:80/MSISiteContent/StaticFiles/NAV_PUBS/SRTM/Pub229/Vol_6/Pub229Vol6.pdf",
+    "captured": "20131101",
+    "archive": "https://web.archive.org/web/20131101135727id_/http://msi.nga.mil:80/MSISiteContent/StaticFiles/NAV_PUBS/SRTM/Pub229/Vol_6/Pub229Vol6.pdf",
+    "bytes": 6233475,
+    "sha256": "4627152abb80aee444625f4b798f6c14ec81c6f41741030d5811815c449387f5"
    }
   ],
   "sourceIds": [
    "F0761"
   ],
   "format": "PDF",
-  "sizeMB": 16.3,
+  "sizeMB": 40.7,
   "lcc": null,
   "verdict": "include",
-  "why": "Celestial sight reduction for latitudes 15°-60°: every US state except Alaska north of 60°.",
+  "why": "Celestial sight reduction for every latitude; with an almanac it reduces sun, moon, planet and star sights.",
   "checked": "2026-12-03",
   "link": {
    "status": "error",
@@ -6481,7 +6505,7 @@
   "licence": "US federal government work (public domain)",
   "licenceQuote": "none on the title page",
   "share": "yes",
-  "conditions": "NGA's own file, recovered from the Internet Archive (msi.nga.mil does not resolve from here, 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used.",
+  "conditions": "NGA's own file, recovered from the Internet Archive (NGA's site is decommissioned, owner 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used.",
   "download": "https://msi.nga.mil/api/publications/download?key=16694508/SFH00000/Pub249Vol2.pdf&type=view",
   "archive": "https://web.archive.org/web/20241221191955id_/https://msi.nga.mil/api/publications/download?key=16694508/SFH00000/Pub249Vol2.pdf&type=view",
   "files": [
@@ -6532,7 +6556,7 @@
   "licence": "US federal government work (public domain)",
   "licenceQuote": "none on the title page",
   "share": "yes",
-  "conditions": "NGA's own file, recovered from the Internet Archive (msi.nga.mil does not resolve from here, 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used. An Epoch 2025 volume is offered on a private mirror (thenauticalalmanac.com); no official copy found. Fetch NGA's Epoch 2025 file when msi.nga.mil answers.",
+  "conditions": "NGA's own file, recovered from the Internet Archive (NGA's site is decommissioned, owner 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used. Its precession table covers 2016-2024. No official or reputable free copy of Epoch 2025 exists: NGA's site is decommissioned, the archive never captured it, and the only free file is on a private mirror (thenauticalalmanac.com). A printed commercial edition is sold (ISBN 9781639445295). Not needed: Pub. 229 Vols. 1-6 with an almanac reduce star sights.",
   "download": "https://msi.nga.mil/api/publications/download?key=16694508/SFH00000/Pub249Vol1.pdf&type=view",
   "archive": "https://web.archive.org/web/20241221190526id_/https://msi.nga.mil/api/publications/download?key=16694508/SFH00000/Pub249Vol1.pdf&type=view",
   "files": [
@@ -6570,7 +6594,7 @@
   "licence": "US federal government work (public domain)",
   "licenceQuote": "© COPYRIGHT 2001 BY THE UNITED STATES GOVERNMENT NO COPYRIGHT CLAIMED UNDER TITLE 17 U.S.C.",
   "share": "yes",
-  "conditions": "NGA's own file, recovered from the Internet Archive (msi.nga.mil does not resolve from here, 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used.",
+  "conditions": "NGA's own file, recovered from the Internet Archive (NGA's site is decommissioned, owner 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used.",
   "download": "https://msi.nga.mil/api/publications/download?key=16694476/SFH00000/Pub1310.pdf&type=v",
   "archive": "https://web.archive.org/web/20251118021219id_/https://msi.nga.mil/api/publications/download?key=16694476/SFH00000/Pub1310.pdf&type=v",
   "files": [
@@ -6613,7 +6637,7 @@
   "licence": "US federal government work (public domain)",
   "licenceQuote": "© COPYRIGHT 2001 BY THE UNITED STATES GOVERNMENT NO COPYRIGHT CLAIMED UNDER TITLE 17 U.S.C.",
   "share": "yes",
-  "conditions": "NGA's own file, recovered from the Internet Archive (msi.nga.mil does not resolve from here, 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used.",
+  "conditions": "NGA's own file, recovered from the Internet Archive (NGA's site is decommissioned, owner 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used.",
   "download": "https://msi.nga.mil/api/publications/download?key=16694076%2FSFH00000%2FPub151bk.pdf&type=view",
   "archive": "https://web.archive.org/web/20250919210332id_/https://msi.nga.mil/api/publications/download?key=16694076%2FSFH00000%2FPub151bk.pdf&type=view",
   "files": [
@@ -6657,7 +6681,7 @@
   "licence": "US federal government work (public domain)",
   "licenceQuote": "none in the file",
   "share": "yes",
-  "conditions": "NGA's own file, recovered from the Internet Archive (msi.nga.mil does not resolve from here, 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used. The archive stores the file gzip-compressed; unpack it. The 2019 PDF (27th edition) is NGA's last PDF and is superseded by this data.",
+  "conditions": "NGA's own file, recovered from the Internet Archive (NGA's site is decommissioned, owner 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used. The archive stores the file gzip-compressed; unpack it. The 2019 PDF (27th edition) is NGA's last PDF and is superseded by this data.",
   "download": "https://msi.nga.mil/api/publications/download?type=view&key=16920959%2FSFH00000%2FUpdatedPub150.csv",
   "archive": "https://web.archive.org/web/20260929232408id_/https://msi.nga.mil/api/publications/download?type=view&key=16920959%2FSFH00000%2FUpdatedPub150.csv",
   "files": [
@@ -6688,9 +6712,11 @@
  {
   "id": "nga-pub117-2014",
   "area": "recheck",
-  "gaps": [],
-  "domain": "Transport & navigation",
-  "topic": "Specialist references",
+  "gaps": [
+   "G139"
+  ],
+  "domain": "Electronics, radio & computing",
+  "topic": "Specialist references / NGA radio navigational aids",
   "title": "Radio Navigational Aids",
   "publisher": "National Geospatial-Intelligence Agency",
   "publisherType": "us-federal",
@@ -6700,7 +6726,7 @@
   "licence": "US federal government work (public domain)",
   "licenceQuote": "© COPYRIGHT 2014 BY THE UNITED STATES GOVERNMENT NO COPYRIGHT CLAIMED UNDER TITLE 17 U.S.C.",
   "share": "yes",
-  "conditions": "NGA's own file, recovered from the Internet Archive (msi.nga.mil does not resolve from here, 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used. NGA also posts updated single chapters (117chapterN.pdf, captured 2026); the book itself is still the 2014 edition.",
+  "conditions": "NGA's own file, recovered from the Internet Archive (NGA's site is decommissioned, owner 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used. NGA also posts updated single chapters (117chapterN.pdf, captured 2026); the book itself is still the 2014 edition.",
   "download": "https://msi.nga.mil/api/publications/download?key=16694477/SFH00000/Pub117bk.pdf&type=view",
   "archive": "https://web.archive.org/web/20260210033252id_/https://msi.nga.mil/api/publications/download?key=16694477/SFH00000/Pub117bk.pdf&type=view",
   "files": [
@@ -6734,16 +6760,16 @@
   "gaps": [],
   "domain": "Transport & navigation",
   "topic": "Specialist references",
-  "title": "List of Lights, Radio Aids and Fog Signals, Pubs. 110 and 112-116",
+  "title": "List of Lights, Radio Aids and Fog Signals, Pubs. 110-116 (all seven volumes)",
   "publisher": "National Geospatial-Intelligence Agency",
   "publisherType": "us-federal",
-  "pubNumber": "Pubs. 110, 112-116",
-  "edition": "Per volume (title pages): Pub. 110 2024, 112 2026, 113 2025, 114 2026, 115 2023, 116 2024; Pub. 111 not found",
+  "pubNumber": "Pubs. 110-116",
+  "edition": "Per volume (title pages): Pub. 110 2024, 111 2024, 112 2026, 113 2025, 114 2026, 115 2023, 116 2024",
   "editionSource": "title page, read 2026-12-03",
   "licence": "US federal government work (public domain)",
   "licenceQuote": "© COPYRIGHT 2026 BY THE UNITED STATES GOVERNMENT. NO COPYRIGHT CLAIMED UNDER TITLE 17 U.S.C. (Pub. 112; the others alike)",
   "share": "yes",
-  "conditions": "NGA's own file, recovered from the Internet Archive (msi.nga.mil does not resolve from here, 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used. Snapshots: NGA corrects these weekly, and each volume says to get the most recent version from NGA. Label them reference only, not for navigation. No official copy of Pub. 111 (West Coasts of North and South America, Hawaii, the Pacific) was found; old private copies are not used.",
+  "conditions": "NGA's own file, recovered from the Internet Archive (NGA's site is decommissioned, owner 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used. Snapshots: NGA corrects these weekly, and each volume says to get the most recent version from NGA. Label them reference only, not for navigation. Pub. 111 is the 2024 edition (NIMA_LOL/Pub111 file captured 2025-02-23); a later capture of another Pub. 111 address served the older 2022 edition and is not used.",
   "download": "https://msi.nga.mil/api/publications/download?key=16694312/SFH00000/NIMA_LOL/Pub110/Pub110bk.pdf&type=view",
   "archive": "https://web.archive.org/web/20260407062913id_/https://msi.nga.mil/api/publications/download?key=16694312/SFH00000/NIMA_LOL/Pub110/Pub110bk.pdf&type=view",
   "files": [
@@ -6754,6 +6780,14 @@
     "archive": "https://web.archive.org/web/20260407062913id_/https://msi.nga.mil/api/publications/download?key=16694312/SFH00000/NIMA_LOL/Pub110/Pub110bk.pdf&type=view",
     "bytes": 14046342,
     "sha256": "7a8895e449341f119917f163378d5e9ededea4b243764610d97b90f65948af54"
+   },
+   {
+    "name": "LoL_Pub111_2025.pdf",
+    "original": "https://msi.nga.mil/api/publications/download?key=16694312/SFH00000/NIMA_LOL/Pub111/UpdatedPub111bk.pdf&type=view",
+    "captured": "20250223",
+    "archive": "https://web.archive.org/web/20250223183318id_/https://msi.nga.mil/api/publications/download?key=16694312/SFH00000/NIMA_LOL/Pub111/UpdatedPub111bk.pdf&type=view",
+    "bytes": 17213510,
+    "sha256": "c235e7247183d4b4eef580b0207cec8d4a94761e0705a86a7f111f548ecce422"
    },
    {
     "name": "LoL_Pub112.pdf",
@@ -6800,7 +6834,7 @@
    "F0790"
   ],
   "format": "PDF",
-  "sizeMB": 74.9,
+  "sizeMB": 92.1,
   "lcc": null,
   "verdict": "include",
   "why": "Lights, fog signals and radio aids along the world's coasts outside the US.",
@@ -6826,7 +6860,7 @@
   "licence": "US federal government work (public domain)",
   "licenceQuote": "none on the title page",
   "share": "yes",
-  "conditions": "NGA's own file, recovered from the Internet Archive (msi.nga.mil does not resolve from here, 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used. Captured 2020-10-30 from NGA's standards registry; version 2.0.0 is still the edition the registry lists.",
+  "conditions": "NGA's own file, recovered from the Internet Archive (NGA's site is decommissioned, owner 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used. Captured 2020-10-30 from NGA's standards registry; version 2.0.0 is still the edition the registry lists.",
   "download": "https://nsgreg.nga.mil/NSGDOC/files/doc/Document/NGA_SIG_0012_2.0.0_UTMUPS.pdf",
   "archive": "https://web.archive.org/web/20201030065423id_/https://nsgreg.nga.mil/NSGDOC/files/doc/Document/NGA_SIG_0012_2.0.0_UTMUPS.pdf",
   "files": [
@@ -6869,7 +6903,7 @@
   "licence": "US federal government work (public domain)",
   "licenceQuote": "none on the title page",
   "share": "yes",
-  "conditions": "NGA's own file, recovered from the Internet Archive (msi.nga.mil does not resolve from here, 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used. Companion to NGA.SIG.0012; captured 2020-11-01 from NGA's standards registry.",
+  "conditions": "NGA's own file, recovered from the Internet Archive (NGA's site is decommissioned, owner 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used. Companion to NGA.SIG.0012; captured 2020-11-01 from NGA's standards registry.",
   "download": "https://nsgreg.nga.mil/NSGDOC/files/doc/Document/NGA_STND_0037_2.0.0_GRIDS.pdf",
   "archive": "https://web.archive.org/web/20201101041503id_/https://nsgreg.nga.mil/NSGDOC/files/doc/Document/NGA_STND_0037_2.0.0_GRIDS.pdf",
   "files": [
@@ -6898,32 +6932,79 @@
   }
  },
  {
+  "id": "nga-stnd-0036-wgs84",
+  "area": "recheck",
+  "gaps": [
+   "G139"
+  ],
+  "domain": "Electronics, radio & computing",
+  "topic": "Specialist references / NGA radio navigational aids",
+  "title": "Department of Defense World Geodetic System 1984: Its Definition and Relationships with Local Geodetic Systems",
+  "publisher": "National Geospatial-Intelligence Agency",
+  "publisherType": "us-federal",
+  "pubNumber": "NGA.STND.0036_1.0.0_WGS84",
+  "edition": "Version 1.0.0, 2014-07-08 (title page); 208 pages",
+  "editionSource": "title page, read 2026-12-03",
+  "licence": "US federal government work (public domain)",
+  "licenceQuote": "none on the title page",
+  "share": "yes",
+  "conditions": "NGA's own file, recovered from the Internet Archive (NGA's site is decommissioned, owner 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used. Captured 2020-10-28 from NGA's standards registry.",
+  "download": "https://nsgreg.nga.mil/NSGDOC/files/doc/Document/NGA%20STND%200036_1%200%200_WGS84.pdf",
+  "archive": "https://web.archive.org/web/20201028045206id_/https://nsgreg.nga.mil/NSGDOC/files/doc/Document/NGA%20STND%200036_1%200%200_WGS84.pdf",
+  "files": [
+   {
+    "name": "NGA_STND_0036_1.0.0_WGS84.pdf",
+    "original": "https://nsgreg.nga.mil/NSGDOC/files/doc/Document/NGA%20STND%200036_1%200%200_WGS84.pdf",
+    "captured": "20201028",
+    "archive": "https://web.archive.org/web/20201028045206id_/https://nsgreg.nga.mil/NSGDOC/files/doc/Document/NGA%20STND%200036_1%200%200_WGS84.pdf",
+    "bytes": 3804267,
+    "sha256": "d39e97b79f47b231469b96accf84ec065e89a8e073a293c1367625693e7144c0"
+   }
+  ],
+  "sourceIds": [],
+  "format": "PDF",
+  "sizeMB": 3.8,
+  "lcc": null,
+  "verdict": "include",
+  "why": "The definition of WGS 84, the datum GPS and BASTION's coordinates use, and its relation to local datums.",
+  "checked": "2026-12-03"
+ },
+ {
   "id": "nga-geonet-names",
   "area": "recheck",
   "gaps": [],
   "domain": "Science, mathematics & education",
   "topic": "General encyclopedia & dictionary; atlas & gazetteer (world facts)",
-  "title": "GEOnet Names Server (GNS) data files",
+  "title": "GEOnet Names Server (GNS): world place names, whole-world file",
   "publisher": "National Geospatial-Intelligence Agency",
   "publisherType": "us-federal",
   "pubNumber": null,
-  "edition": "not seen",
-  "editionSource": "https://geonames.nga.mil/geonames/GNSHome/index.html",
+  "edition": "Whole_World.7z as served 2026-09-03; NGA's country list (data.json, captured 2026-09-17) shows all 281 countries updated September 2026",
+  "editionSource": "title page, read 2026-12-03",
   "licence": "US federal government work (public domain)",
-  "licenceQuote": "not read",
+  "licenceQuote": "none in the file",
   "share": "yes",
-  "conditions": "geonames.nga.mil does not resolve (2026-12-03); the bulk files are not in the archive. Retry when NGA answers.",
-  "download": null,
-  "archive": null,
-  "files": [],
+  "conditions": "NGA's own file, recovered from the Internet Archive (NGA's site is decommissioned, owner 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used. Checked complete: 7z signature, header CRC and length match its index; contents not yet extracted (no 7-Zip on the PC). Country-by-country files (581 in all, Sept 2026) are also in the archive if a smaller subset is wanted.",
+  "download": "https://geonames.nga.mil/geonames/GNSData/fc_files/Whole_World.7z",
+  "archive": "https://web.archive.org/web/20260903061628id_/https://geonames.nga.mil/geonames/GNSData/fc_files/Whole_World.7z",
+  "files": [
+   {
+    "name": "GNS_Whole_World.7z",
+    "original": "https://geonames.nga.mil/geonames/GNSData/fc_files/Whole_World.7z",
+    "captured": "20260903",
+    "archive": "https://web.archive.org/web/20260903061628id_/https://geonames.nga.mil/geonames/GNSData/fc_files/Whole_World.7z",
+    "bytes": 524861781,
+    "sha256": "80d3cac899bdb9446a17245378df36b2f4b32d993cd9874a7faa29ad3db25f7f"
+   }
+  ],
   "sourceIds": [
    "F0896"
   ],
-  "format": "Data files",
-  "sizeMB": null,
+  "format": "7z (tab-delimited text)",
+  "sizeMB": 524.9,
   "lcc": null,
-  "verdict": "not-found",
-  "why": "World place names with coordinates.",
+  "verdict": "include",
+  "why": "Official names and coordinates of places worldwide outside the US (US names are USGS GNIS).",
   "checked": "2026-12-03"
  },
  {

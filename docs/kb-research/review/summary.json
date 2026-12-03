@@ -1,19 +1,18 @@
 {
- "sources": 1220,
+ "sources": 1221,
  "fable": 1049,
- "gapfillRows": 135,
+ "gapfillRows": 136,
  "both": 32,
  "chatgptOnly": 36,
- "verified": 1122,
+ "verified": 1124,
  "links": {
   "ok": 977,
   "blocked": 214,
   "server error": 5,
   "error": 4,
   "gone": 2,
-  "unreachable": 1,
   "unchecked": 5,
-  "archived": 12
+  "archived": 14
  },
  "priority": {
   "life-critical": 331,
@@ -21,10 +20,10 @@
   "essential": 520,
   "enrichment": 80,
   "added by ChatGPT": 36,
-  "gap fill": 135
+  "gap fill": 136
  },
  "issuerType": {
-  "us-federal": 964,
+  "us-federal": 965,
   "foreign-government": 13,
   "intergovernmental": 114,
   "us-state": 11,
@@ -32,7 +31,7 @@
   "non-government": 61,
   "public-domain-mirror": 21
  },
- "sizeGB": 154.3,
+ "sizeGB": 154.9,
  "domains": {
   "Governance, law, security & community": {
    "essential": 113,
@@ -108,7 +107,7 @@
    "life-critical": 3,
    "essential": 29,
    "enrichment": 6,
-   "specialist": 13,
+   "specialist": 12,
    "added by ChatGPT": 3,
    "gap fill": 7
   },
@@ -119,17 +118,17 @@
    "added by ChatGPT": 2,
    "gap fill": 16
   },
+  "Electronics, radio & computing": {
+   "essential": 33,
+   "enrichment": 5,
+   "specialist": 5,
+   "added by ChatGPT": 3,
+   "gap fill": 4
+  },
   "Weather, climate & earth": {
    "essential": 15,
    "enrichment": 25,
    "specialist": 10
-  },
-  "Electronics, radio & computing": {
-   "essential": 33,
-   "enrichment": 5,
-   "specialist": 4,
-   "added by ChatGPT": 3,
-   "gap fill": 3
   },
   "Energy & power": {
    "essential": 26,
@@ -141,19 +140,19 @@
   }
  },
  "gapfill": {
-  "checked": 208,
+  "checked": 209,
   "verdicts": {
    "exclude-not-shareable": 28,
-   "include": 146,
+   "include": 148,
    "exclude-unclear": 16,
    "paid": 1,
-   "not-found": 12,
+   "not-found": 11,
    "exclude-outdated": 5
   },
-  "include": 146,
-  "shareYes": 131,
+  "include": 148,
+  "shareYes": 133,
   "zimGB": 95.5,
-  "filesGB": 6.9,
+  "filesGB": 7.5,
   "phone": {
    "total": 223,
    "free_measured": 165,
@@ -164,8 +163,8 @@
    "core_high": 60
   },
   "leftGB": [
-   28,
-   43
+   27,
+   42
   ],
   "zims": [
    {
@@ -327,10 +326,10 @@
    }
   ],
   "gaps": {
-   "filled": 71,
+   "filled": 72,
    "open": 39,
    "unreachable": 10,
-   "none needed": 15,
+   "none needed": 14,
    "collection": 8
   },
   "open": [
