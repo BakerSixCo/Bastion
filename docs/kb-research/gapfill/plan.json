@@ -1,17 +1,17 @@
 {
- "checked": 208,
+ "checked": 209,
  "verdicts": {
   "exclude-not-shareable": 28,
-  "include": 146,
+  "include": 148,
   "exclude-unclear": 16,
   "paid": 1,
-  "not-found": 12,
+  "not-found": 11,
   "exclude-outdated": 5
  },
- "include": 146,
- "shareYes": 131,
+ "include": 148,
+ "shareYes": 133,
  "zimGB": 95.5,
- "filesGB": 6.9,
+ "filesGB": 7.5,
  "phone": {
   "total": 223,
   "free_measured": 165,
@@ -22,8 +22,8 @@
   "core_high": 60
  },
  "leftGB": [
-  28,
-  43
+  27,
+  42
  ],
  "zims": [
   {
@@ -185,10 +185,10 @@
   }
  ],
  "gaps": {
-  "filled": 71,
+  "filled": 72,
   "open": 39,
   "unreachable": 10,
-  "none needed": 15,
+  "none needed": 14,
   "collection": 8
  },
  "open": [
