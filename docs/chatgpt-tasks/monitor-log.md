@@ -185,3 +185,8 @@ Newest first. Three lines per cycle: health, actions, needs owner.
 - Health: GPU on iFixit enrichment (1,150 articles in, 3.9 s each); NPU on Wikipedia-Medicine (1,350, ~20 s each); S24+ connected; PR 262 open, no maintainer review yet.
 - Actions: scored the local reviewer trials on released round-two (48 planted errors, 20 clean cards): Phi-4 found the planted line 21/48, flagged 17/20 clean cards, 2 invalid; Qwen3.5-9B 24/48, 14/20 clean flagged, 25 invalid. Neither qualifies. Merged lane B's blind GPT round-three review (115/115 receipts match manifest 3ad3e495…; 114 of 115 carry findings; key still sealed).
 - Next: second reviewer family still missing (local 9–14B models flag most clean cards); owner decision on how to fill G4 before round three is scored.
+
+## 12-02 21:30
+- Health: GPU runner restarted (bhjpttlex) on iFixit, resumed at 5,663 notes; NPU on Wikipedia-Medicine.
+- Actions: owner has no Gemini, so queued the Mistral Small 3.2 24B trial ahead of iFixit. The Arc 140V's Vulkan driver reports 'device lost' loading this model at any layer count (28, 20, 4, 0); Phi-4 loads fine right after. CPU only works at 11 tokens/s prompt, 3 tokens/s output: the trial would take about 1-1.5 days with iFixit paused. Trial dropped in the queue with that note.
+- Next: every reviewer, GPT included, flags many clean cards (round two G3 GPT 39/62, G4 Qwen2.5-14B 21/62; trials Phi-4 17/20, Qwen3.5-9B 14/20 valid); owner decision on running Mistral on the CPU vs. examining those clean-card flags first.
