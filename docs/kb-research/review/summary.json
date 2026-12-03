@@ -1,0 +1,158 @@
+{
+ "sources": 1081,
+ "fable": 1045,
+ "both": 32,
+ "chatgptOnly": 36,
+ "verified": 980,
+ "links": {
+  "ok": 854,
+  "blocked": 209,
+  "server error": 5,
+  "error": 3,
+  "gone": 2,
+  "unreachable": 8
+ },
+ "priority": {
+  "life-critical": 331,
+  "specialist": 117,
+  "essential": 517,
+  "enrichment": 80,
+  "added by ChatGPT": 36
+ },
+ "issuerType": {
+  "us-federal": 936,
+  "foreign-government": 10,
+  "intergovernmental": 113,
+  "us-state": 9,
+  "extension": 13
+ },
+ "sizeGB": 62.3,
+ "domains": {
+  "Governance, law, security & community": {
+   "essential": 113,
+   "enrichment": 9,
+   "specialist": 13,
+   "added by ChatGPT": 3
+  },
+  "Emergency & trauma care": {
+   "life-critical": 100,
+   "specialist": 4,
+   "added by ChatGPT": 1
+  },
+  "Medicine without doctors": {
+   "essential": 46,
+   "life-critical": 43,
+   "specialist": 4,
+   "added by ChatGPT": 2
+  },
+  "Public health, water & sanitation": {
+   "life-critical": 46,
+   "essential": 32,
+   "enrichment": 2,
+   "specialist": 3,
+   "added by ChatGPT": 6
+  },
+  "Food & agriculture": {
+   "essential": 53,
+   "enrichment": 5,
+   "life-critical": 9,
+   "specialist": 16,
+   "added by ChatGPT": 4
+  },
+  "Shelter, construction & civil works": {
+   "essential": 55,
+   "life-critical": 11,
+   "enrichment": 3,
+   "specialist": 8,
+   "added by ChatGPT": 2
+  },
+  "Hazards & disasters": {
+   "life-critical": 43,
+   "essential": 10,
+   "specialist": 15,
+   "added by ChatGPT": 5
+  },
+  "Science, mathematics & education": {
+   "essential": 51,
+   "enrichment": 9,
+   "specialist": 4,
+   "added by ChatGPT": 2
+  },
+  "CBRN & hazardous materials": {
+   "life-critical": 47,
+   "specialist": 11,
+   "added by ChatGPT": 1
+  },
+  "Materials & manufacturing": {
+   "essential": 43,
+   "enrichment": 11,
+   "specialist": 4,
+   "added by ChatGPT": 1
+  },
+  "Transport & navigation": {
+   "life-critical": 3,
+   "essential": 26,
+   "enrichment": 6,
+   "specialist": 12,
+   "added by ChatGPT": 3
+  },
+  "Weather, climate & earth": {
+   "essential": 15,
+   "enrichment": 25,
+   "specialist": 10
+  },
+  "Electronics, radio & computing": {
+   "essential": 33,
+   "enrichment": 5,
+   "specialist": 4,
+   "added by ChatGPT": 3
+  },
+  "Energy & power": {
+   "essential": 26,
+   "life-critical": 6,
+   "enrichment": 5,
+   "specialist": 6,
+   "added by ChatGPT": 1
+  },
+  "Survival & fieldcraft": {
+   "life-critical": 23,
+   "essential": 14,
+   "specialist": 3,
+   "added by ChatGPT": 2
+  }
+ },
+ "largest": [
+  {
+   "ti": "DailyMed — FDA drug labels (Structured Product Labeling), full releases",
+   "mb": 17000.0
+  },
+  {
+   "ti": "Kiwix ZIMs: MedlinePlus (en); Army Publishing Directorate; Ready.gov; Travelers' Health (CDC); Military Medicine (irp.fas.org)",
+   "mb": 8232.0
+  },
+  {
+   "ti": "Army Publishing Directorate (ZIM capture)",
+   "mb": 8232.0
+  },
+  {
+   "ti": "armypubs_en_all (Kiwix ZIM of armypubs.army.mil)",
+   "mb": 7851.0
+  },
+  {
+   "ti": "UC IPM: Home, Garden, Turf and Landscape Pests; Agriculture Pest Management Guidelines; Natural Enemies Gallery; Weed Gallery",
+   "mb": 2000.0
+  },
+  {
+   "ti": "Ready.gov (all hazard pages: 29 hazards, plans, kits, alerts)",
+   "mb": 1968.0
+  },
+  {
+   "ti": "MedlinePlus Health Topics: First Aid (and linked topic pages: CPR, Choking, Bleeding, Shock, Burns, Fractures, Poisoning...)",
+   "mb": 1945.0
+  },
+  {
+   "ti": "Kiwix medical ZIMs: wikipedia_en_medicine (WikiMed), mdwiki, zimgit-medicine, irp.fas.org military-medicine",
+   "mb": 1700.0
+  }
+ ]
+}
