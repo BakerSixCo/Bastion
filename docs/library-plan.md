@@ -360,7 +360,8 @@ The phones have 256 GB and no SD slot. The large ZIMs need an owner decision: wh
 and whether a second device (USB drive or a spare phone running Kiwix) holds the rest.
 
 **Not free (permission needed):** Hesperian (dentist, midwives), WHO *Psychological First Aid* (2011),
-*Where There Is No Animal Doctor*, FAO animal health (1994). Commercial classics (e.g. *The Knowledge*,
+*Where There Is No Animal Doctor*, FAO animal health (1994). (Owner 2026-12-03: free-to-share gap fills now come
+in; see that decision below.) Commercial classics (e.g. *The Knowledge*,
 *Foxfire*, NEC, IPC/UPC plumbing codes) are copyrighted and stay out.
 
 **Batch 3 keep or kill (2026-11-26).** The owner asked Claude to decide from its recommendations; the
@@ -410,6 +411,30 @@ Large ZIMs (Wikipedia, Wikibooks/Wikisource, Gutenberg, LibreTexts): **later**, 
 3. **ATAK-CIV EULA — ACCEPT.** Proceed past the EULA on the emulator and test ATAK<->mesh integration (markers, TAK data-package import, the plugin path). Claude emulator task.
 4. **NPU figure-descriptions — APPROVED.** Claude picks a free-licence OpenVINO vision-language model, verifies the licence, downloads it, builds tools/npu/tag_figures.py, then enables the queued figure-descriptions job.
 5. **"Not free" sources — DROPPED (for now).** Hesperian "Where There Is No Doctor", WHO Psychological First Aid, FAO, "Where There Is No Animal Doctor": not pursued; rely on the free government / public-health sources already in the kit.
+
+Items 2 and 5 are superseded by the 2026-12-03 decision below.
+
+## Owner decisions, 2026-12-03 (knowledge-base rebuild: gaps)
+
+Asked where the gap sources would come from (general encyclopedia, dictionary and school textbooks; lay medical,
+dental and midwifery handbooks; spinning, pottery, glass, smelting, small-engine and car repair; lay veterinary care;
+edible wild plants: no government publishes these), the owner answered **"We should have them."**
+
+- **Rule (applied by Claude from the kit's existing rule "only government works or material published free to
+  share"):** where no current government source covers a topic, the best free non-government source fills it,
+  labelled non-government (REFERENCE tier, so `SourcePolicy.preferTruth` uses it only when no OWN/OFFICIAL passage
+  covers the question). It qualifies only if its licence lets us keep an offline copy **and** pass copies on: an open
+  licence, public domain, or an explicit free-copy permission (Hesperian's). Free-to-read but all-rights-reserved
+  material (AHA guidelines, Merck Veterinary Manual, NFPA 211, Battery University) stays out and stays listed as a
+  gap. Gap fills never replace a government source.
+- **Supersedes 11-26 item 5:** Hesperian's books and the other free-copy sources come in once their terms are checked
+  on the publisher's site.
+- **Supersedes 11-26 item 2 for what fits on the phone:** the owner's 12-02 rule is phone-only, and the S24+
+  (SM-S926U1) measured 223 GB with 165 GB free on 12-03, with the current 27 GB of ZIMs (which the rebuild replaces)
+  still on it. The large collections are sized to fit (`docs/kb-research/gapfill/`); anything that does not fit is
+  listed, not dropped silently.
+- Checked per source (licence quoted, latest edition on the publisher's site) in `docs/kb-research/gapfill/*.json`;
+  gaps from Fable's map in `docs/kb-research/gaps.json` (`tools/kb-research/gaps.py`).
 
 **Hardware (owner 2026-11-26):** keep BOTH the NPU and the Arc 140V GPU always tasked, in parallel. NPU = per-page batch work (tagging, source packs, conflict scan, figure descriptions); GPU (llama.cpp Vulkan) = generation/eval work (checked-answer eval runs, answer-quality screening, draft/paraphrase generation — all drafting aids, never shipped unchecked).
 

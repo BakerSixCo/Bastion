@@ -59,6 +59,27 @@ def main():
             "ln": link_state(r.get("url"), links.get(r.get("url"))),
             "dis": bool(r.get("editionDisagreement")),
         })
+    # Gap fills (owner 2026-12-03, "We should have them"): checked sources where no government source exists.
+    gf_path = KB / "gapfill" / "gapfill.json"
+    plan = json.loads((KB / "gapfill" / "plan.json").read_text(encoding="utf-8")) if gf_path.exists() else None
+    for r in json.loads(gf_path.read_text(encoding="utf-8")) if gf_path.exists() else []:
+        if r["verdict"] != "include":
+            continue
+        dl = r.get("download") or ""
+        url = dl if dl.startswith("https://") and " " not in dl else (r.get("editionSource") or "")
+        res = r.get("link")
+        ln = "unchecked" if not res or "InvalidURL" in str(res.get("detail", "")) else link_state(url, res)
+        zim = "zim" in str(r.get("format") or "").lower()
+        rows.append({
+            "id": "GF-" + r["id"], "d": r["domain"], "t": short(r.get("topic") or "Gap fill", 90), "p": "gap fill",
+            "h": "", "role": "encyclopedia" if zim else "authoritative-guide", "iss": short(r.get("publisher"), 90),
+            "it": r.get("publisherType") or "non-government", "ti": short(r.get("title"), 180),
+            "pub": short(r.get("pubNumber"), 40), "ed": short(r.get("edition"), 120), "url": url,
+            "fmt": short(r.get("format"), 40), "mb": size(r.get("sizeMB")),
+            "off": short(f"{r.get('format') or ''}; licence: {r.get('licence') or 'see publisher'}", 160),
+            "lic": short(r.get("licence"), 120), "why": short(r.get("why"), 220), "by": "gapfill", "v": True,
+            "ln": ln, "dis": False, "sh": r.get("share"),
+        })
     (OUT / "sources.json").write_text("[\n" + ",\n".join(json.dumps(x, ensure_ascii=False) for x in rows) + "\n]\n",
                                       encoding="utf-8", newline="\n")
     # Size: a ZIM or bulk file shared by many topics is counted once (same size and same first file name).
@@ -74,12 +95,14 @@ def main():
     for x in rows:
         by_domain[x["d"]][x["p"] or "unrated"] += 1
     summary = {
-        "sources": len(rows), "fable": sum(x["by"] != "chatgpt" for x in rows),
+        "sources": len(rows), "fable": sum(x["by"] in ("fable", "both") for x in rows),
+        "gapfillRows": sum(x["by"] == "gapfill" for x in rows),
         "both": sum(x["by"] == "both" for x in rows), "chatgptOnly": sum(x["by"] == "chatgpt" for x in rows),
         "verified": sum(x["v"] for x in rows), "links": dict(Counter(x["ln"] for x in rows)),
         "priority": dict(Counter(x["p"] or "unrated" for x in rows)),
         "issuerType": dict(Counter(x["it"] for x in rows)), "sizeGB": round(total / 1024, 1),
         "domains": {d: dict(c) for d, c in sorted(by_domain.items(), key=lambda kv: -sum(kv[1].values()))},
+        "gapfill": plan,
         "largest": sorted(({"ti": x["ti"], "mb": x["mb"]} for x in rows if x["mb"] and x["mb"] >= 700),
                           key=lambda y: -y["mb"])[:8],
     }
