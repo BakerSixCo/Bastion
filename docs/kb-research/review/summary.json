@@ -1,10 +1,10 @@
 {
- "sources": 1202,
+ "sources": 1203,
  "fable": 1045,
- "gapfillRows": 121,
+ "gapfillRows": 122,
  "both": 32,
  "chatgptOnly": 36,
- "verified": 1101,
+ "verified": 1102,
  "links": {
   "ok": 969,
   "blocked": 210,
@@ -12,7 +12,7 @@
   "error": 3,
   "gone": 2,
   "unreachable": 8,
-  "unchecked": 5
+  "unchecked": 6
  },
  "priority": {
   "life-critical": 331,
@@ -20,7 +20,7 @@
   "essential": 517,
   "enrichment": 80,
   "added by ChatGPT": 36,
-  "gap fill": 121
+  "gap fill": 122
  },
  "issuerType": {
   "us-federal": 950,
@@ -28,7 +28,7 @@
   "intergovernmental": 113,
   "us-state": 10,
   "extension": 36,
-  "non-government": 60,
+  "non-government": 61,
   "public-domain-mirror": 21
  },
  "sizeGB": 154.0,
@@ -51,7 +51,7 @@
    "life-critical": 100,
    "specialist": 4,
    "added by ChatGPT": 1,
-   "gap fill": 1
+   "gap fill": 2
   },
   "Food & agriculture": {
    "essential": 53,
@@ -141,14 +141,14 @@
   "checked": 176,
   "verdicts": {
    "exclude-not-shareable": 28,
-   "include": 121,
-   "exclude-unclear": 16,
+   "include": 122,
+   "exclude-unclear": 15,
    "paid": 1,
    "not-found": 8,
    "exclude-outdated": 2
   },
-  "include": 121,
-  "shareYes": 107,
+  "include": 122,
+  "shareYes": 108,
   "zimGB": 95.5,
   "filesGB": 6.5,
   "phone": {
@@ -308,11 +308,6 @@
     "ed": "January 2026 (online version last updated November 2026)"
    },
    {
-    "ti": "IFRC International First Aid, Resuscitation and Education Guidelines",
-    "pub": "International Federation of Red Cross and Red Crescent Societies (IFRC)",
-    "ed": "2025 edition listed by IFRC (document page /media/78476, about 5.97 MB per search listing); previous edition 2020"
-   },
-   {
     "ti": "The Sphere Handbook: Humanitarian Charter and Minimum Standards in Humanitarian Response",
     "pub": "Sphere Association",
     "ed": "Fourth edition 2018 (current; Sphere's 2026-2028 revision is under way, new edition expected 2028)"
@@ -329,17 +324,13 @@
    }
   ],
   "gaps": {
-   "open": 40,
+   "filled": 60,
+   "open": 39,
    "unreachable": 21,
-   "filled": 59,
    "none needed": 15,
    "collection": 8
   },
   "open": [
-   {
-    "id": "G001",
-    "t": "Emergency & trauma care / First aid basics & CPR / CPR and AED"
-   },
    {
     "id": "G002",
     "t": "Emergency & trauma care / First aid basics & CPR / Lay first-aid manual"

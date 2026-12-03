@@ -2,8 +2,8 @@
 
 Owner, 2026-12-03, asked where the gap sources come from and answered **"We should have them."** Rule (`docs/library-plan.md`): a non-government source fills a gap only if its licence lets us keep an offline copy **and** pass copies on. Each source below was checked on its publisher's own site on 2026-12-03, licence quoted, in `medical.json`, `making.json`, `extension.json` and `education.json` (merged in `gapfill.json`; built by `tools/kb-research/gapfill.py`). Nothing is downloaded yet.
 
-- Checked: 176 sources. include 121, exclude-not-shareable 28, exclude-unclear 16, not-found 8, exclude-outdated 2, paid 1.
-- Coming in: 121 (107 free to pass on; 14 Extension publications whose sharing terms are not stated: kept, but not offered for phone-to-phone sharing).
+- Checked: 176 sources. include 122, exclude-not-shareable 28, exclude-unclear 15, not-found 8, exclude-outdated 2, paid 1.
+- Coming in: 122 (108 free to pass on; 14 Extension publications whose sharing terms are not stated: kept, but not offered for phone-to-phone sharing).
 - Non-commercial licences (OpenStax, iFixit, Hesperian-style "free or at cost", CC BY-NC-ND guides) are fine while BASTION is free; they would have to come out of a kit that is sold (`docs/build-sheet.md`, licensing watchlist).
 
 ## Storage on the S24+ (measured 2026-12-03)
@@ -52,6 +52,7 @@ Not chosen now (room permitting): Wikipedia with pictures (instead of text only)
 ### Emergency & trauma care
 
 - **MDWiki Medical Encyclopedia (Kiwix ZIM mdwiki_en_all_maxi)** (WikiProjectMed (mdwiki.org), packaged by Kiwix; mdwiki_en_all_maxi_2025-11 (Kiwix catalogue updated 2025-11-12); no newer mdwiki ZIM on download.kiwix.org). CC BY-SA 3.0 / 4.0 (text); 2303 MB. Openly licensed text with a ready-made offline ZIM; check or remove the 3 non-free files.
+- **IFRC International First Aid, Resuscitation and Education Guidelines** (International Federation of Red Cross and Red Crescent Societies (IFRC); Guidelines 2025 (594 pages; dated 18/03/2026 on IFRC's document page; previous edition 2020). Resuscitation pp. 151-230). Non-commercial copies allowed with the source acknowledged (2025 imprint, read in a browser 2026-12-03); 6 MB. The current international evidence review for first aid and CPR (Red Cross Red Crescent); no government publishes a shareable CPR guideline.
 
 ### Energy & power
 
@@ -209,7 +210,6 @@ These would come in if the publisher says yes. Asking means sending an email on 
 - **Helping Health Workers Learn** (Hesperian Health Guides; Second edition June 2026 (first edition January 1982)): "At this time, please contact Hesperian for written permission to use our materials in any digital format."
 - **Clinical guidelines - Diagnosis and treatment manual** (Médecins Sans Frontières; June 2025 edition (ISBN 978-2-37585-284-2); online version last updated November 2026; MSF says the PDF has not been updated): "All rights reserved for all countries. No reproduction, translation and adaptation may be done without the prior permission of the Copyright owner."
 - **Essential drugs - practical guidelines** (Médecins Sans Frontières; January 2026 (online version last updated November 2026)): "All rights reserved for all countries. No reproduction, translation and adaptation may be done without the prior permission of the Copyright owner."
-- **IFRC International First Aid, Resuscitation and Education Guidelines** (International Federation of Red Cross and Red Crescent Societies (IFRC); 2025 edition listed by IFRC (document page /media/78476, about 5.97 MB per search listing); previous edition 2020): "Copies of all or part of this study may be made for non-commercial use, providing the source is acknowledged."
 - **The Sphere Handbook: Humanitarian Charter and Minimum Standards in Humanitarian Response** (Sphere Association; Fourth edition 2018 (current; Sphere's 2026-2028 revision is under way, new edition expected 2028)): "This material is copyrighted but may be reproduced without fee for educational purposes, including for training, research and programme activities, provided that the copyright holder is acknowledged. It is not intended f"
 - **Compendium of Sanitation Systems and Technologies** (Eawag (Swiss Federal Institute of Aquatic Science and Technology); 2nd revised edition (2014 per the SuSanA library entry; Eawag's page gives no year)): "The Compendium can be downloaded for free."
 - **Instruction Manual for Braille Transcribing, Unified English Braille Edition (with Drills Reproduced in Braille)** (National Library Service for the Blind and Print Disabled, Library of Congress; prepared and hosted by the National Federation of the Blind under NLS contract; UEB Edition, 2015 (preface January 2015); lessons re-uploaded through 2024-12-18 (revision log)): "No copyright or permission notice in the title page or front matter. NFB page: "Necessary instructional materials may be downloaded for free from the NFB.""
@@ -277,9 +277,8 @@ These would come in if the publisher says yes. Asking means sending an email on 
 
 ## Fable's gaps, after this pass
 
-Of the 143 gaps in Fable's map: 59 are filled by a source above; 8 are covered by a chosen collection that Fable named for them; 15 need nothing more (Fable's own note); 21 are government sources whose site was down or refused during the research, to re-check at download; **40 are still open**:
+Of the 143 gaps in Fable's map: 60 are filled by a source above; 8 are covered by a chosen collection that Fable named for them; 15 need nothing more (Fable's own note); 21 are government sources whose site was down or refused during the research, to re-check at download; **39 are still open**:
 
-- G001 **Emergency & trauma care / First aid basics & CPR / CPR and AED**: No free, current government-authored CPR/AED guideline. US guidance is the American Heart Association's (2025 guidelines); MedlinePlus's CPR articles are A.D.A.M. copyright; the NHS 'First aid' page now redirects to St John Ambulance; CDC p
 - G002 **Emergency & trauma care / First aid basics & CPR / Lay first-aid manual**: FEMA 'You Are the Help Until Help Arrives' could not be found: community.fema.gov does not resolve and ready.gov/until-help-arrives is 404; DHS's Stop the Bleed page is archived (last updated 04/21/2025) and has no manual. CERT Basic Traini
 - G003 **Emergency & trauma care / Prolonged field care / Lay medical guide for days without a doctor**: The UK Ship Captain's Medical Guide is now the 24th edition (MIN 718, published 20 December 2024) and is sold by TSO, not free; only the withdrawn 22nd edition is free under OGL. US 'The Ship's Medicine Chest and Medical Aid at Sea' (USPHS)
 - G004 **Emergency & trauma care / Triage, casualty movement & evacuation / Civil EMS protocols and field triage**: National Model EMS Clinical Guidelines are NASEMSO's (an association) though federally funded; ems.gov and nasemso.org refused automated access so version/date/licence are unverified. The 2021 National Guideline for the Field Triage of Inju
