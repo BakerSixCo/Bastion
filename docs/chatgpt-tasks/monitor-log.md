@@ -180,3 +180,8 @@ Newest first. Three lines per cycle: health, actions, needs owner.
 - Health: NPU on context-rerank-1 scoring (moved ahead of Wikipedia-Medicine, which resumes after); GPU on the Phi-4 reviewer trial, then iFixit.
 - Actions: owner "A" (12-02): downloaded Phi-4 14B, Mistral Small 3.2 24B and Qwen3-30B-A3B (Q4, pinned revisions, SHA-256 verified) and built a 68-fixture trial packet from released round two (`claude/local-reviewer-3` c65c1f1, runner a903ef72…). Phi-4: valid on its smoke card (145 s, full GPU). Mistral: Vulkan "device lost" on load at any GPU layer count on the Arc 140V (CPU-only works, ~3 tok/s: ~14 h trial). Qwen3-30B-A3B: needs ~19 GB private memory and stalls with ~13 GB free. Bowditch 2024 (both volumes) added to the kit from archived NGA links (owner "A").
 - Next: Phi-4 trial results (~3 h); a second working local family (owner decision: Qwen3.5-9B suggested); round three stays sealed until two families qualify.
+
+## 12-02 21:00
+- Health: GPU on iFixit enrichment (1,150 articles in, 3.9 s each); NPU on Wikipedia-Medicine (1,350, ~20 s each); S24+ connected; PR 262 open, no maintainer review yet.
+- Actions: scored the local reviewer trials on released round-two (48 planted errors, 20 clean cards): Phi-4 found the planted line 21/48, flagged 17/20 clean cards, 2 invalid; Qwen3.5-9B 24/48, 14/20 clean flagged, 25 invalid. Neither qualifies. Merged lane B's blind GPT round-three review (115/115 receipts match manifest 3ad3e495…; 114 of 115 carry findings; key still sealed).
+- Next: second reviewer family still missing (local 9–14B models flag most clean cards); owner decision on how to fill G4 before round three is scored.
