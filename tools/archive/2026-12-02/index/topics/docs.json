@@ -1,0 +1,1757 @@
+{
+ "files/kit-docs/AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf": {
+  "pages": 64,
+  "method": "headings",
+  "count": 99
+ },
+ "files/kit-docs/Army-ATP-3-21.8-Infantry-Rifle-Platoon-and-Squad-2024-C1-2025.pdf": {
+  "pages": 598,
+  "method": "outline",
+  "count": 855
+ },
+ "files/kit-docs/Army-ATP-3-50.21-Survival-2018.pdf": {
+  "pages": 228,
+  "method": "outline",
+  "count": 16
+ },
+ "files/kit-docs/Army-ATP-3-90.97-Mountain-Warfare-and-Cold-Weather-Operations-2016.pdf": {
+  "pages": 156,
+  "method": "outline",
+  "count": 22
+ },
+ "files/kit-docs/Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf": {
+  "pages": 254,
+  "method": "outline",
+  "count": 112
+ },
+ "files/kit-docs/Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf": {
+  "pages": 142,
+  "method": "outline",
+  "count": 20
+ },
+ "files/kit-docs/Army-ATP-4-02.85-Chemical-Casualties-2016.pdf": {
+  "pages": 182,
+  "method": "outline",
+  "count": 333
+ },
+ "files/kit-docs/Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf": {
+  "pages": 174,
+  "method": "outline",
+  "count": 509
+ },
+ "files/kit-docs/Army-ATP-6-02.53-Tactical-Radios-and-Retransmission-2025.pdf": {
+  "pages": 206,
+  "method": "outline",
+  "count": 447
+ },
+ "files/kit-docs/Army-ATP-6-22.5-Soldier-Health-and-Fitness-2016.pdf": {
+  "pages": 116,
+  "method": "outline",
+  "count": 228
+ },
+ "files/kit-docs/Army-FM-3-25.26-Map-Reading-and-Land-Navigation-2001.pdf": {
+  "pages": 245,
+  "method": "outline",
+  "count": 123
+ },
+ "files/kit-docs/Army-FM-7-22-Holistic-Health-and-Fitness-2020.pdf": {
+  "pages": 240,
+  "method": "contents",
+  "count": 246
+ },
+ "files/kit-docs/Army-TB-MED-507-Heat-Stress-Control-2022.pdf": {
+  "pages": 81,
+  "method": "headings",
+  "count": 43
+ },
+ "files/kit-docs/Army-TB-MED-508-Cold-Weather-Injuries-2026.pdf": {
+  "pages": 144,
+  "method": "outline",
+  "count": 95
+ },
+ "files/kit-docs/Army-TB-MED-577-Field-Water-Supplies-2010.pdf": {
+  "pages": 202,
+  "method": "headings",
+  "count": 127
+ },
+ "files/kit-docs/Army-TB-MED-593-Field-Waste-Management-2006.pdf": {
+  "pages": 58,
+  "method": "outline",
+  "count": 4
+ },
+ "files/kit-docs/Army-TC-21-3-Cold-Weather-Operations-Survival-2025.pdf": {
+  "pages": 136,
+  "method": "outline",
+  "count": 177
+ },
+ "files/kit-docs/Army-TC-3-21.75-Warrior-Ethos-Soldier-Combat-Skills-2013.pdf": {
+  "pages": 308,
+  "method": "outline",
+  "count": 186
+ },
+ "files/kit-docs/Army-TC-3-21.76-Ranger-Handbook-2025.pdf": {
+  "pages": 380,
+  "method": "outline",
+  "count": 223
+ },
+ "files/kit-docs/Army-TC-3-22.9-Rifle-and-Carbine-2016-C3-2019.pdf": {
+  "pages": 252,
+  "method": "outline",
+  "count": 1827
+ },
+ "files/kit-docs/Army-TC-4-02.3-Field-Hygiene-and-Sanitation-2015.pdf": {
+  "pages": 48,
+  "method": "outline",
+  "count": 11
+ },
+ "files/kit-docs/army-tm-3-34-46-electrical-systems.pdf": {
+  "pages": 268,
+  "method": "outline",
+  "count": 227
+ },
+ "files/kit-docs/ATAK-CIV-Icon-Glossary-v5.5-2024.pdf": {
+  "pages": 14,
+  "method": "headings",
+  "count": 1
+ },
+ "files/kit-docs/ATAK-CIV-User-Guide-v5.5-2025.pdf": {
+  "pages": 92,
+  "method": "outline",
+  "count": 106
+ },
+ "files/kit-docs/CDC-Make-Water-Safe-During-an-Emergency-2024.pdf": {
+  "pages": 1,
+  "method": "headings",
+  "count": 3
+ },
+ "files/kit-docs/CDC-Use-Safe-Water-During-an-Emergency-2024.pdf": {
+  "pages": 1,
+  "method": "headings",
+  "count": 1
+ },
+ "files/kit-docs/CISA-AUXFOG-Auxiliary-Communications-Field-Operations-Guide-v1.1-2016.pdf": {
+  "pages": 156,
+  "method": "outline",
+  "count": 24
+ },
+ "files/kit-docs/CISA-NIFOG-National-Interoperability-Field-Operations-Guide-v2.02-2025.pdf": {
+  "pages": 192,
+  "method": "outline",
+  "count": 4374
+ },
+ "files/kit-docs/cpsc-5123-portable-generator-hazards.pdf": {
+  "pages": 1,
+  "method": "headings",
+  "count": 2
+ },
+ "files/kit-docs/CPSC-513-Home-Electrical-Safety-Checklist.pdf": {
+  "pages": 11,
+  "method": "headings",
+  "count": 12
+ },
+ "files/kit-docs/Defra-Code-of-Recommendations-Goat-Welfare-2023.pdf": {
+  "pages": 11,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-docs/Defra-Code-of-Recommendations-Sheep-Welfare-2023.pdf": {
+  "pages": 32,
+  "method": "headings",
+  "count": 2
+ },
+ "files/kit-docs/DoD-3Rs-Explosives-Safety-Guide-Wildland-Firefighting-2022.pdf": {
+  "pages": 8,
+  "method": "headings",
+  "count": 8
+ },
+ "files/kit-docs/DOE-Consumer-Guide-Residential-Renewable-Energy-2022.pdf": {
+  "pages": 2,
+  "method": "headings",
+  "count": 1
+ },
+ "files/kit-docs/DOE-EPA-Fuel-Saving-and-Vehicle-Maintenance-Tips-2026.pdf": {
+  "pages": 2,
+  "method": "headings",
+  "count": 2
+ },
+ "files/kit-docs/DOJ-Safe-Storage-of-Firearms-2024.pdf": {
+  "pages": 14,
+  "method": "headings",
+  "count": 3
+ },
+ "files/kit-docs/EPA-816-F-05-021-What-to-Do-After-the-Flood.pdf": {
+  "pages": 3,
+  "method": "headings",
+  "count": 3
+ },
+ "files/kit-docs/EPA-Burn-Wise-Best-Wood-Burning-Practices-Historic.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 6
+ },
+ "files/kit-docs/EPA-Burn-Wise-Tips-2010-Historic.pdf": {
+  "pages": 1,
+  "method": "headings",
+  "count": 1
+ },
+ "files/kit-docs/EPA-Drinking-Water-from-Household-Wells-EPA816-K-02-003-2002.pdf": {
+  "pages": 24,
+  "method": "contents",
+  "count": 12
+ },
+ "files/kit-docs/EPA-Emergency-Disinfection-of-Drinking-Water-2026.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 6
+ },
+ "files/kit-docs/EPA-WaterSense-Leak-Detection-and-Repair-2023.pdf": {
+  "pages": 10,
+  "method": "outline",
+  "count": 6
+ },
+ "files/kit-docs/FCC-47-CFR-Part-95-Personal-Radio-Services-2026.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 179
+ },
+ "files/kit-docs/FCC-47-CFR-Part-97-Amateur-Radio-Service-2026.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 70
+ },
+ "files/kit-docs/FCC-Consumer-Guide-Personal-Radio-Services.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 9
+ },
+ "files/kit-docs/FCC-Personal-Radio-Services-Channels-2026.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 21
+ },
+ "files/kit-docs/FDA-Insulin-Storage-Switching-Emergency.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 18
+ },
+ "files/kit-docs/FDA-Potassium-Iodide-Guidance-2001.pdf": {
+  "pages": 15,
+  "method": "contents",
+  "count": 12
+ },
+ "files/kit-docs/FDA-Potassium-Iodide-QA-2002.pdf": {
+  "pages": 9,
+  "method": "outline",
+  "count": 3
+ },
+ "files/kit-docs/FDA-Safe-Drug-Use-After-Natural-Disaster.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 8
+ },
+ "files/kit-docs/FEMA-Are-You-Ready-P-2064-2020.pdf": {
+  "pages": 36,
+  "method": "outline",
+  "count": 62
+ },
+ "files/kit-docs/FEMA-National-Incident-Management-System-Third-Edition-2017.pdf": {
+  "pages": 133,
+  "method": "outline",
+  "count": 50
+ },
+ "files/kit-docs/FEMA-Nuclear-Detonation-First-72-Hours-2023.pdf": {
+  "pages": 105,
+  "method": "outline",
+  "count": 45
+ },
+ "files/kit-docs/FEMA-Nuclear-Detonation-Planning-Guidance-3rd-2022.pdf": {
+  "pages": 258,
+  "method": "outline",
+  "count": 206
+ },
+ "files/kit-docs/FEMA-ORNL-6404-Simplified-Wood-Gas-Generator-1989.pdf": {
+  "pages": 91,
+  "method": "contents",
+  "count": 30
+ },
+ "files/kit-docs/Field-Guide-Forest-Plants-Northern-Idaho-RMRS-GTR-118.pdf": {
+  "pages": 255,
+  "method": "outline",
+  "count": 234
+ },
+ "files/kit-docs/GPO-Constitution-Annotated-2022.pdf": {
+  "pages": 2780,
+  "method": "outline",
+  "count": 4
+ },
+ "files/kit-docs/GPO-Constitution-Annotated-2024-Supplement.pdf": {
+  "pages": 482,
+  "method": "outline",
+  "count": 328
+ },
+ "files/kit-docs/HHS-ASPR-Maternal-Child-Health-Emergency-Planning-Toolkit.pdf": {
+  "pages": 80,
+  "method": "outline",
+  "count": 72
+ },
+ "files/kit-docs/HHS-CHEMM-SALT-Triage-2026.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 21
+ },
+ "files/kit-docs/HHS-CHEMM-START-Triage-2026.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 5
+ },
+ "files/kit-docs/HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf": {
+  "pages": 410,
+  "method": "outline",
+  "count": 447
+ },
+ "files/kit-docs/Idaho-Big-Game-Seasons-Rules-2026.pdf": {
+  "pages": 125,
+  "method": "headings",
+  "count": 113
+ },
+ "files/kit-docs/Idaho-Code-36-411.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 1
+ },
+ "files/kit-docs/Idaho-Fishing-Seasons-Rules-2025-2027.pdf": {
+  "pages": 80,
+  "method": "contents",
+  "count": 40
+ },
+ "files/kit-docs/Idaho-IDAPA-13.01.02-Hunter-Education-and-Mentoring.pdf": {
+  "pages": 4,
+  "method": "outline",
+  "count": 22
+ },
+ "files/kit-docs/Idaho-Legislature-Constitution.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 23
+ },
+ "files/kit-docs/Idaho-Migratory-Game-Bird-2026-2027.pdf": {
+  "pages": 36,
+  "method": "headings",
+  "count": 80
+ },
+ "files/kit-docs/Idaho-Moose-Sheep-Goat-2025-2026.pdf": {
+  "pages": 52,
+  "method": "contents",
+  "count": 60
+ },
+ "files/kit-docs/Idaho-Upland-Game-Turkey-Furbearer-2026-2027.pdf": {
+  "pages": 55,
+  "method": "contents",
+  "count": 41
+ },
+ "files/kit-docs/JTS-CPG-Airway_Management_in_Trauma_28_Jan_2026_ID39.pdf": {
+  "pages": 32,
+  "method": "headings",
+  "count": 64
+ },
+ "files/kit-docs/JTS-CPG-Altitude_Emergencies_Prehospital_Environment_05_Mar_2024_ID95_v1.2.pdf": {
+  "pages": 24,
+  "method": "outline",
+  "count": 17
+ },
+ "files/kit-docs/JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf": {
+  "pages": 19,
+  "method": "outline",
+  "count": 17
+ },
+ "files/kit-docs/JTS-CPG-Burn_Management_PFC_13_Jan_2017_ID57.pdf": {
+  "pages": 20,
+  "method": "outline",
+  "count": 24
+ },
+ "files/kit-docs/JTS-CPG-Crush_Syndrome_PFC_28_Dec_2016_ID58.pdf": {
+  "pages": 13,
+  "method": "outline",
+  "count": 16
+ },
+ "files/kit-docs/JTS-CPG-Drowning_Management_17_Mar_2025_ID64_v1.1.pdf": {
+  "pages": 29,
+  "method": "outline",
+  "count": 31
+ },
+ "files/kit-docs/JTS-CPG-Eye_Trauma_Initial_Care_01_Jun_2021_ID03.pdf": {
+  "pages": 41,
+  "method": "outline",
+  "count": 36
+ },
+ "files/kit-docs/JTS-CPG-Frostbite_and_Immersion_Foot_Care_26_Jan_2017_ID_59.pdf": {
+  "pages": 9,
+  "method": "headings",
+  "count": 24
+ },
+ "files/kit-docs/JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf": {
+  "pages": 20,
+  "method": "outline",
+  "count": 11
+ },
+ "files/kit-docs/JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf": {
+  "pages": 29,
+  "method": "headings",
+  "count": 50
+ },
+ "files/kit-docs/JTS-CPG-Nursing_Interventions_PCC_08_July_2025_ID70_v1.1.pdf": {
+  "pages": 33,
+  "method": "outline",
+  "count": 29
+ },
+ "files/kit-docs/JTS-CPG-Ocular_Injuries_Vision-Threatening_Conditions_PFC_01_Dec_2017_ID66.pdf": {
+  "pages": 29,
+  "method": "outline",
+  "count": 25
+ },
+ "files/kit-docs/JTS-CPG-Orthopaedic_Trauma_Extremity_Fractures_ID56_22_Jun_2026.pdf": {
+  "pages": 41,
+  "method": "headings",
+  "count": 56
+ },
+ "files/kit-docs/JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf": {
+  "pages": 75,
+  "method": "outline",
+  "count": 88
+ },
+ "files/kit-docs/JTS-CPG-Sepsis_Management_PFC_28_Oct_2020_ID83.pdf": {
+  "pages": 26,
+  "method": "outline",
+  "count": 29
+ },
+ "files/kit-docs/JTS-CPG-Snakebite_Envenomation_CPG_ID81_26_Apr_2026_v1.1.pdf": {
+  "pages": 136,
+  "method": "contents",
+  "count": 67
+ },
+ "files/kit-docs/JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf": {
+  "pages": 21,
+  "method": "outline",
+  "count": 42
+ },
+ "files/kit-docs/JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf": {
+  "pages": 23,
+  "method": "outline",
+  "count": 32
+ },
+ "files/kit-docs/JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf": {
+  "pages": 25,
+  "method": "outline",
+  "count": 18
+ },
+ "files/kit-docs/JTS-K9-Healthcare-Provider-Responsibilities-2026.pdf": {
+  "pages": 5,
+  "method": "outline",
+  "count": 6
+ },
+ "files/kit-docs/JTS-K9-Normal-Clinical-Parameters-2025.pdf": {
+  "pages": 12,
+  "method": "headings",
+  "count": 19
+ },
+ "files/kit-docs/MSHA-Safety-Alert-Stay-Out-of-Abandoned-Mines-2026.pdf": {
+  "pages": 1,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-docs/MSHA-Stay-Out-Stay-Alive-2016.pdf": {
+  "pages": 1,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-docs/NARA-Articles-of-Confederation-1777.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 2
+ },
+ "files/kit-docs/NARA-Bill-of-Rights-1791.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 12
+ },
+ "files/kit-docs/NARA-Declaration-of-Independence-1776.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 1
+ },
+ "files/kit-docs/NARA-US-Constitution-1787.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 41
+ },
+ "files/kit-docs/NARA-US-Constitution-Amendments-11-27.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 51
+ },
+ "files/kit-docs/NatureScot-Protecting-Trees-from-Beavers.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 13
+ },
+ "files/kit-docs/Navy-NEETS-Module-01-Matter-Energy-and-Direct-Current-NAVEDTRA-14173A.pdf": {
+  "pages": 338,
+  "method": "outline",
+  "count": 175
+ },
+ "files/kit-docs/Navy-NEETS-Module-02-Alternating-Current-and-Transformers-NAVEDTRA-14174A.pdf": {
+  "pages": 317,
+  "method": "outline",
+  "count": 149
+ },
+ "files/kit-docs/Navy-NEETS-Module-03-Circuit-Protection-Control-and-Measurement-NAVEDTRA-14175A.pdf": {
+  "pages": 252,
+  "method": "outline",
+  "count": 143
+ },
+ "files/kit-docs/Navy-NEETS-Module-04-Conductors-Wiring-Soldering-and-Schematics-NAVEDTRA-14176A.pdf": {
+  "pages": 188,
+  "method": "outline",
+  "count": 133
+ },
+ "files/kit-docs/Navy-NEETS-Module-07-Solid-State-Devices-and-Power-Supplies-NAVEDTRA-14179A.pdf": {
+  "pages": 364,
+  "method": "outline",
+  "count": 11
+ },
+ "files/kit-docs/Navy-NEETS-Module-10-Wave-Propagation-Transmission-Lines-and-Antennas-NAVEDTRA-14182A.pdf": {
+  "pages": 356,
+  "method": "outline",
+  "count": 257
+ },
+ "files/kit-docs/Navy-NEETS-Module-16-Test-Equipment-Multimeters-NAVEDTRA-14188A.pdf": {
+  "pages": 349,
+  "method": "outline",
+  "count": 253
+ },
+ "files/kit-docs/Navy-NEETS-Module-17-Radio-Frequency-Communications-Principles-NAVEDTRA-14189A.pdf": {
+  "pages": 259,
+  "method": "outline",
+  "count": 191
+ },
+ "files/kit-docs/Navy-NEETS-Module-19-Technicians-Handbook-Safety-and-Tools-NAVEDTRA-14191.pdf": {
+  "pages": 154,
+  "method": "headings",
+  "count": 127
+ },
+ "files/kit-docs/Navy-NEETS-Module-20-Master-Glossary-NAVEDTRA-14192.pdf": {
+  "pages": 92,
+  "method": "headings",
+  "count": 16
+ },
+ "files/kit-docs/Navy-NEETS-Module-21-Test-Methods-and-Practices-Troubleshooting-NAVEDTRA-14193A.pdf": {
+  "pages": 275,
+  "method": "outline",
+  "count": 204
+ },
+ "files/kit-docs/NCHFP-Drying.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 2
+ },
+ "files/kit-docs/NCHFP-Fermenting.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 2
+ },
+ "files/kit-docs/NCVEC-Technician-Question-Pool-2026-2030-Answers.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 36
+ },
+ "files/kit-docs/NCVEC-Technician-Question-Pool-2026-2030-Diagrams.pdf": {
+  "pages": 3,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-docs/NGA-Pub-9-Bowditch-American-Practical-Navigator-Vol-1-2024.pdf": {
+  "pages": 821,
+  "method": "outline",
+  "count": 1262
+ },
+ "files/kit-docs/NGA-Pub-9-Bowditch-American-Practical-Navigator-Vol-2-2024.pdf": {
+  "pages": 544,
+  "method": "outline",
+  "count": 290
+ },
+ "files/kit-docs/NIH-NCCIH-Chinese-Medicine-and-Herbs-at-a-Glance-2026.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 713
+ },
+ "files/kit-docs/NIH-NIDCR-Brushing-Information-for-Caregivers.pdf": {
+  "pages": 4,
+  "method": "outline",
+  "count": 9
+ },
+ "files/kit-docs/NIST-SP-811-Guide-to-SI-2008.pdf": {
+  "pages": 90,
+  "method": "outline",
+  "count": 203
+ },
+ "files/kit-docs/NOAA-NWS-Cloudwise-Cloud-Chart.pdf": {
+  "pages": 2,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-docs/NOAA-US-Chart-No-1-Symbols-Abbreviations-Terms-2025.pdf": {
+  "pages": 134,
+  "method": "headings",
+  "count": 118
+ },
+ "files/kit-docs/NOAA-US-Coast-Pilot-7-General-Information-2026.pdf": {
+  "pages": 36,
+  "method": "headings",
+  "count": 40
+ },
+ "files/kit-docs/NOAA-Weather-Radio-Stations-US.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 4273
+ },
+ "files/kit-docs/NPS-Coexisting-with-Coyotes-Rock-Creek.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 2
+ },
+ "files/kit-docs/NPS-Museum-Handbook-Leather-and-Skin-Care-Appendix-S.pdf": {
+  "pages": 25,
+  "method": "outline",
+  "count": 8
+ },
+ "files/kit-docs/NWCG-Basic-Land-Navigation-PMS-475-2016.pdf": {
+  "pages": 172,
+  "method": "outline",
+  "count": 139
+ },
+ "files/kit-docs/NWCG-IRPG-Incident-Response-Pocket-Guide-PMS-461-2025.pdf": {
+  "pages": 140,
+  "method": "outline",
+  "count": 99
+ },
+ "files/kit-docs/NWS-NOAA-Weather-Radio-SAME-Codes-2026.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 64
+ },
+ "files/kit-docs/NWS-Winter-Weather-Safety-for-You-and-Your-Family.pdf": {
+  "pages": 2,
+  "method": "headings",
+  "count": 10
+ },
+ "files/kit-docs/Oregon-ORS-497.142-and-497.146.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 1
+ },
+ "files/kit-docs/ORNL-5037-Nuclear-War-Survival-Skills-1979.pdf": {
+  "pages": 290,
+  "method": "contents",
+  "count": 31
+ },
+ "files/kit-docs/OSHA-29-CFR-1910.212-Machine-Guarding-2025.pdf": {
+  "pages": 2,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-docs/OSHA-29-CFR-1910.252-Welding-Cutting-and-Brazing.pdf": {
+  "pages": 9,
+  "method": "headings",
+  "count": 4
+ },
+ "files/kit-docs/OSHA-29-CFR-1926-Subpart-Q-Concrete-and-Masonry-2025.pdf": {
+  "pages": 7,
+  "method": "headings",
+  "count": 3
+ },
+ "files/kit-docs/Peace-Corps-R0025-Intensive-Vegetable-Gardening-2014.pdf": {
+  "pages": 106,
+  "method": "outline",
+  "count": 64
+ },
+ "files/kit-docs/Peace-Corps-T0020-Improved-Food-Drying-and-Storage-1984.pdf": {
+  "pages": 153,
+  "method": "headings",
+  "count": 21
+ },
+ "files/kit-docs/PeaceCorps-Backyard-Rabbit-Production-R0041-2014.pdf": {
+  "pages": 68,
+  "method": "outline",
+  "count": 40
+ },
+ "files/kit-docs/PeaceCorps-Practical-Poultry-Raising-M0011-2015.pdf": {
+  "pages": 173,
+  "method": "headings",
+  "count": 5
+ },
+ "files/kit-docs/PNNL-PV-Battery-Storage-for-Power-Outages-2021.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 11
+ },
+ "files/kit-docs/Special-Forest-Products-Pacific-Northwest-PNW-GTR-513.pdf": {
+  "pages": 177,
+  "method": "contents",
+  "count": 75
+ },
+ "files/kit-docs/Special-Operations-Forces-Medical-Handbook-2001.pdf": {
+  "pages": 723,
+  "method": "outline",
+  "count": 514
+ },
+ "files/kit-docs/UF-IFAS-ENH1383-Seed-Saving-2024.pdf": {
+  "pages": 10,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-docs/UKHSA-Managing-Outbreaks-in-Adult-Social-Care.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 19
+ },
+ "files/kit-docs/United-Nations-Universal-Declaration-of-Human-Rights.pdf": {
+  "pages": 8,
+  "method": "outline",
+  "count": 32
+ },
+ "files/kit-docs/USAMRIID-Medical-Management-Biological-Casualties-10th-2025.pdf": {
+  "pages": 268,
+  "method": "outline",
+  "count": 53
+ },
+ "files/kit-docs/USCG-Boaters-Guide-Federal-Requirements-2023.pdf": {
+  "pages": 49,
+  "method": "outline",
+  "count": 56
+ },
+ "files/kit-docs/USCG-Emergency-Radio-Procedures-Placard.pdf": {
+  "pages": 1,
+  "method": "headings",
+  "count": 2
+ },
+ "files/kit-docs/USCG-NAVCEN-Marine-VHF-Channels-2026.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 18
+ },
+ "files/kit-docs/USCG-Navigation-Rules-and-Regulations-Handbook-2022.pdf": {
+  "pages": 202,
+  "method": "outline",
+  "count": 94
+ },
+ "files/kit-docs/USCourts-Federal-Rules-of-Civil-Procedure-2025.pdf": {
+  "pages": 142,
+  "method": "contents",
+  "count": 111
+ },
+ "files/kit-docs/USCourts-Federal-Rules-of-Criminal-Procedure-2025.pdf": {
+  "pages": 95,
+  "method": "contents",
+  "count": 76
+ },
+ "files/kit-docs/USCourts-Federal-Rules-of-Evidence-2025.pdf": {
+  "pages": 44,
+  "method": "contents",
+  "count": 69
+ },
+ "files/kit-docs/USDA-AH-489-Avalanche-Handbook-1976.pdf": {
+  "pages": 248,
+  "method": "contents",
+  "count": 6
+ },
+ "files/kit-docs/USDA-APHIS-WDM-Technical-Series-Beavers-2017.pdf": {
+  "pages": 21,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-docs/USDA-APHIS-WDM-Technical-Series-Coyotes-2020.pdf": {
+  "pages": 42,
+  "method": "outline",
+  "count": 1658
+ },
+ "files/kit-docs/USDA-APHIS-WS-Risk-Assessment-Ch2-Cage-Traps-2019.pdf": {
+  "pages": 28,
+  "method": "headings",
+  "count": 8
+ },
+ "files/kit-docs/USDA-APHIS-WS-Risk-Assessment-Ch4-Foothold-Traps-2019.pdf": {
+  "pages": 18,
+  "method": "headings",
+  "count": 5
+ },
+ "files/kit-docs/USDA-Best-Practices-Dry-Goods-Storage.pdf": {
+  "pages": 1,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-docs/USDA-Complete-Guide-to-Home-Canning-2015.pdf": {
+  "pages": 193,
+  "method": "contents",
+  "count": 200
+ },
+ "files/kit-docs/USDA-Farmers-Bulletin-1925-ABCs-of-Mending-1946.pdf": {
+  "pages": 25,
+  "method": "contents",
+  "count": 21
+ },
+ "files/kit-docs/USDA-FB2265-Pork-Slaughtering-Cutting-Preserving-Cooking-on-the-Farm-1981.txt": {
+  "pages": null,
+  "method": "headings",
+  "count": 14
+ },
+ "files/kit-docs/USDA-FSIS-Meat-Food-Safety-2026.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 5
+ },
+ "files/kit-docs/USDA-Historic-FB1775-Homemade-Bread-Cake-Pastry-1942.pdf": {
+  "pages": 32,
+  "method": "contents",
+  "count": 4
+ },
+ "files/kit-docs/USDA-Historic-FB2152-Slaughtering-Cutting-Processing-Lamb-Mutton-1967.pdf": {
+  "pages": 17,
+  "method": "headings",
+  "count": 7
+ },
+ "files/kit-docs/USDA-Historic-FB876-Making-Butter-on-the-Farm-1924.pdf": {
+  "pages": 25,
+  "method": "headings",
+  "count": 2
+ },
+ "files/kit-docs/USDA-Historic-Slaughtering-Cutting-Processing-Beef-on-the-Farm-1973.pdf": {
+  "pages": 34,
+  "method": "headings",
+  "count": 21
+ },
+ "files/kit-docs/USFS-One-Moving-Part-2020-Chapter-11a.pdf": {
+  "pages": 28,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-docs/USFS-One-Moving-Part-2020-Part0000_RearCovers.pdf": {
+  "pages": 3,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-docs/USFS-One-Moving-Part-2020-Part01_Intro.pdf": {
+  "pages": 2,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-docs/USFS-One-Moving-Part-2020-Part02-FS-Relevance-Safety.pdf": {
+  "pages": 2,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-docs/USFS-One-Moving-Part-2020-Part04_Anatomy.pdf": {
+  "pages": 2,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-docs/USFS-One-Moving-Part-2020-Part05_Types.pdf": {
+  "pages": 24,
+  "method": "headings",
+  "count": 1
+ },
+ "files/kit-docs/USFS-One-Moving-Part-2020-Part06_SelectingAnAx.pdf": {
+  "pages": 18,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-docs/USFS-One-Moving-Part-2020-Part07_Files.pdf": {
+  "pages": 10,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-docs/USFS-One-Moving-Part-2020-Part08_Sharpening.pdf": {
+  "pages": 24,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-docs/USFS-One-Moving-Part-2020-Part09_ReplacingHandles.pdf": {
+  "pages": 12,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-docs/USFS-One-Moving-Part-2020-Part10_HangingAnAx.pdf": {
+  "pages": 14,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-docs/USFS-One-Moving-Part-2020-Part12_MaintainingAnAx.pdf": {
+  "pages": 6,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-docs/USFS-One-Moving-Part-2020-Part14_Conclusion+Resources-new.pdf": {
+  "pages": 14,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-docs/USFS-One-Moving-Part-2020-Part15_Appendixes.pdf": {
+  "pages": 22,
+  "method": "headings",
+  "count": 4
+ },
+ "files/kit-docs/USFS-Wood-Handbook-Chapter-8-Fastenings-2021.pdf": {
+  "pages": 30,
+  "method": "outline",
+  "count": 39
+ },
+ "files/kit-docs/USGS-Topographic-Map-Symbols.pdf": {
+  "pages": 4,
+  "method": "headings",
+  "count": 18
+ },
+ "files/kit-docs/USGS-US-Topo-Map-Symbols.pdf": {
+  "pages": 4,
+  "method": "headings",
+  "count": 9
+ },
+ "files/kit-docs/VA-Caregiver-Safe-Transfer-Tip-Sheet-2024.pdf": {
+  "pages": 1,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-docs/Washington-RCW-77.65.460-Trapper-Licensing.pdf": {
+  "pages": 1,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-docs/Washington-WAC-220-417-020-Trapper-Reporting.pdf": {
+  "pages": 1,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-docs/WHO-ICRC-Basic-Emergency-Care-2018.pdf": {
+  "pages": 240,
+  "method": "contents",
+  "count": 11
+ },
+ "files/kit-docs/WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf": {
+  "pages": 492,
+  "method": "outline",
+  "count": 68
+ },
+ "files/kit-docs/WHO-Model-List-Essential-Medicines-24th-2025.pdf": {
+  "pages": 74,
+  "method": "headings",
+  "count": 6
+ },
+ "files/kit-docs/Wild-Edible-Mushrooms-Blue-Mountains-PNW-GTR-393.pdf": {
+  "pages": 28,
+  "method": "headings",
+  "count": 2
+ },
+ "files/kit-docs-reference/AFWA-BMP-Trapping-American-Marten-2014.pdf": {
+  "pages": 9,
+  "method": "headings",
+  "count": 4
+ },
+ "files/kit-docs-reference/AFWA-BMP-Trapping-Arctic-Fox-2020.pdf": {
+  "pages": 6,
+  "method": "headings",
+  "count": 4
+ },
+ "files/kit-docs-reference/AFWA-BMP-Trapping-Badger-2019.pdf": {
+  "pages": 9,
+  "method": "headings",
+  "count": 1
+ },
+ "files/kit-docs-reference/AFWA-BMP-Trapping-Beaver-2016.pdf": {
+  "pages": 25,
+  "method": "headings",
+  "count": 3
+ },
+ "files/kit-docs-reference/AFWA-BMP-Trapping-Bobcat-2025.pdf": {
+  "pages": 16,
+  "method": "headings",
+  "count": 4
+ },
+ "files/kit-docs-reference/AFWA-BMP-Trapping-Canada-Lynx.pdf": {
+  "pages": 8,
+  "method": "headings",
+  "count": 1
+ },
+ "files/kit-docs-reference/AFWA-BMP-Trapping-Coyote-Eastern-US-2025.pdf": {
+  "pages": 21,
+  "method": "outline",
+  "count": 3
+ },
+ "files/kit-docs-reference/AFWA-BMP-Trapping-Coyote-Western-US-2025.pdf": {
+  "pages": 19,
+  "method": "headings",
+  "count": 10
+ },
+ "files/kit-docs-reference/AFWA-BMP-Trapping-Fisher-2014.pdf": {
+  "pages": 13,
+  "method": "headings",
+  "count": 3
+ },
+ "files/kit-docs-reference/AFWA-BMP-Trapping-Gray-Fox-2020.pdf": {
+  "pages": 11,
+  "method": "headings",
+  "count": 4
+ },
+ "files/kit-docs-reference/AFWA-BMP-Trapping-Introduction-2022.pdf": {
+  "pages": 13,
+  "method": "headings",
+  "count": 6
+ },
+ "files/kit-docs-reference/AFWA-BMP-Trapping-Mink.pdf": {
+  "pages": 7,
+  "method": "headings",
+  "count": 1
+ },
+ "files/kit-docs-reference/AFWA-BMP-Trapping-Muskrat-2022.pdf": {
+  "pages": 14,
+  "method": "headings",
+  "count": 5
+ },
+ "files/kit-docs-reference/AFWA-BMP-Trapping-Nutria-2020.pdf": {
+  "pages": 7,
+  "method": "headings",
+  "count": 3
+ },
+ "files/kit-docs-reference/AFWA-BMP-Trapping-Opossum-2025.pdf": {
+  "pages": 10,
+  "method": "headings",
+  "count": 5
+ },
+ "files/kit-docs-reference/AFWA-BMP-Trapping-Raccoon-2025.pdf": {
+  "pages": 28,
+  "method": "headings",
+  "count": 26
+ },
+ "files/kit-docs-reference/AFWA-BMP-Trapping-Red-Fox-2025.pdf": {
+  "pages": 15,
+  "method": "headings",
+  "count": 14
+ },
+ "files/kit-docs-reference/AFWA-BMP-Trapping-Ringtail.pdf": {
+  "pages": 6,
+  "method": "headings",
+  "count": 1
+ },
+ "files/kit-docs-reference/AFWA-BMP-Trapping-River-Otter-2023.pdf": {
+  "pages": 16,
+  "method": "outline",
+  "count": 14
+ },
+ "files/kit-docs-reference/AFWA-BMP-Trapping-Striped-Skunk.pdf": {
+  "pages": 7,
+  "method": "headings",
+  "count": 1
+ },
+ "files/kit-docs-reference/AFWA-BMP-Trapping-Swift-and-Kit-Foxes.pdf": {
+  "pages": 6,
+  "method": "headings",
+  "count": 1
+ },
+ "files/kit-docs-reference/AFWA-BMP-Trapping-Weasels.pdf": {
+  "pages": 5,
+  "method": "headings",
+  "count": 2
+ },
+ "files/kit-docs-reference/AFWA-BMP-Trapping-Wolves-2019.pdf": {
+  "pages": 13,
+  "method": "headings",
+  "count": 2
+ },
+ "files/kit-docs-reference/CDC-Epilepsy-Disaster-Preparedness-2023.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 4
+ },
+ "files/kit-docs-reference/CVM-Where-There-Is-No-Animal-Doctor-English.pdf": {
+  "pages": 426,
+  "method": "contents",
+  "count": 431
+ },
+ "files/kit-docs-reference/DLIFLC-Spanish-DLPT5-CA-FamGuide.pdf": {
+  "pages": 39,
+  "method": "headings",
+  "count": 5
+ },
+ "files/kit-docs-reference/DOE-Whole-House-Weatherization.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 2
+ },
+ "files/kit-docs-reference/EPA-Asthma-Action-Plan.pdf": {
+  "pages": 2,
+  "method": "headings",
+  "count": 9
+ },
+ "files/kit-docs-reference/EPA-Private-Well-Testing-2026.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 14
+ },
+ "files/kit-docs-reference/EPA-Recognition-Management-Pesticide-Poisonings-6e-Chapter-3.pdf": {
+  "pages": 8,
+  "method": "headings",
+  "count": 2
+ },
+ "files/kit-docs-reference/EPA-Water-Decontamination-FAQ-for-Customers-2026.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 10
+ },
+ "files/kit-docs-reference/EPA-Wildfire-Smoke-At-Risk-2026.pdf": {
+  "pages": 4,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-docs-reference/FDA-Frequently-Asked-Questions-on-Soap.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 3
+ },
+ "files/kit-docs-reference/FDA-Insulin-Pump-Backup-and-Preparedness.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 22
+ },
+ "files/kit-docs-reference/FDA-Seguridad-alimentaria-agua-apagones-inundaciones-2023.pdf": {
+  "pages": 4,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-docs-reference/FDA-Selecting-Serving-Seafood.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 21
+ },
+ "files/kit-docs-reference/FDA-Take-Care-of-Pets-Before-Disaster.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 10
+ },
+ "files/kit-docs-reference/Federalist-1-10.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 11
+ },
+ "files/kit-docs-reference/Federalist-11-20.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 12
+ },
+ "files/kit-docs-reference/Federalist-21-30.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 12
+ },
+ "files/kit-docs-reference/Federalist-31-40.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 12
+ },
+ "files/kit-docs-reference/Federalist-41-50.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 12
+ },
+ "files/kit-docs-reference/Federalist-51-60.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 12
+ },
+ "files/kit-docs-reference/Federalist-61-70.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 12
+ },
+ "files/kit-docs-reference/Federalist-71-80.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 12
+ },
+ "files/kit-docs-reference/Federalist-81-85.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 7
+ },
+ "files/kit-docs-reference/FEMA-P-2131-Plan-de-comunicacion-familiar-para-emergencias-2018.pdf": {
+  "pages": 8,
+  "method": "headings",
+  "count": 34
+ },
+ "files/kit-docs-reference/Frank-West-How-to-Repair-Shoes-1912.pdf": {
+  "pages": 82,
+  "method": "headings",
+  "count": 42
+ },
+ "files/kit-docs-reference/FWS-241-FW-2-Firearm-Safety-Inspection-and-Professional-Repair.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 1
+ },
+ "files/kit-docs-reference/Honey-Bee-Health-Coalition-Varroa-Management-Ninth-Edition-2026.pdf": {
+  "pages": 50,
+  "method": "outline",
+  "count": 6
+ },
+ "files/kit-docs-reference/HSE-MA1-Working-Diver-Medical-Examination-2023.pdf": {
+  "pages": 55,
+  "method": "outline",
+  "count": 62
+ },
+ "files/kit-docs-reference/ILRI-Pig-Feeding-Strategies-Manual-16.pdf": {
+  "pages": 54,
+  "method": "headings",
+  "count": 2
+ },
+ "files/kit-docs-reference/Iowa-State-Djimsa-Deep-Tissue-Beef-Carcass-Chilling.pdf": {
+  "pages": 16,
+  "method": "outline",
+  "count": 17
+ },
+ "files/kit-docs-reference/KState-Cooking-Basics-Meal-from-What-is-on-Hand-MF3534.pdf": {
+  "pages": 4,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-docs-reference/Maine-CDC-Health-Advisory-2026PHADV025-US-CDC-Rabies-PEP.pdf": {
+  "pages": 5,
+  "method": "headings",
+  "count": 1
+ },
+ "files/kit-docs-reference/MedlinePlus-Heridas-y-lesiones-es.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 1
+ },
+ "files/kit-docs-reference/MedlinePlus-Preparativos-y-recuperacion-ante-un-desastre-es.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 1
+ },
+ "files/kit-docs-reference/MedlinePlus-Primeros-auxilios-es.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 5
+ },
+ "files/kit-docs-reference/MedlinePlus-Servicios-de-emergencias-medicas-es.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 1
+ },
+ "files/kit-docs-reference/Meshtastic-User-Guide-2026-11.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 1155
+ },
+ "files/kit-docs-reference/Michigan-MDHHS-MI-MEDIC-Pediatric-Emergency-Reference-4.1.5.pdf": {
+  "pages": 30,
+  "method": "outline",
+  "count": 30
+ },
+ "files/kit-docs-reference/MSU-Composting-Mississippi-Gardener-P1782.pdf": {
+  "pages": 4,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-docs-reference/MSU-Extension-Beginning-Beekeeping-in-Mississippi-2024.pdf": {
+  "pages": 20,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-docs-reference/MSU-Extension-Food-Safety-Deer-Processors-2026.pdf": {
+  "pages": 4,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-docs-reference/MSU-Extension-P2443-Control-Household-Insect-Pests-2026.pdf": {
+  "pages": 40,
+  "method": "outline",
+  "count": 18
+ },
+ "files/kit-docs-reference/MSU-Meat-Goat-Management-P2781.pdf": {
+  "pages": 4,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-docs-reference/NCTSN-NCPTSD-Psychological-First-Aid-2006.pdf": {
+  "pages": 97,
+  "method": "outline",
+  "count": 19
+ },
+ "files/kit-docs-reference/NDSU-Drying-Fruits-FN1587.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 2
+ },
+ "files/kit-docs-reference/NDSU-Drying-Vegetables-FN1588.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 1
+ },
+ "files/kit-docs-reference/NDSU-Drylot-Beef-Cow-Calf-Production-AS974.pdf": {
+  "pages": 12,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-docs-reference/NDSU-Food-Storage-Guide-FN579.pdf": {
+  "pages": 16,
+  "method": "contents",
+  "count": 18
+ },
+ "files/kit-docs-reference/NHLBI-Living-with-High-Blood-Pressure.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 9
+ },
+ "files/kit-docs-reference/NHS-Cholera.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 10
+ },
+ "files/kit-docs-reference/NHS-Dehydration-2026.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 15
+ },
+ "files/kit-docs-reference/NHS-Knocked-Out-Tooth-2025.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 9
+ },
+ "files/kit-docs-reference/NIDDK-Concentracion-baja-glucosa-hipoglucemia-es.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 17
+ },
+ "files/kit-docs-reference/NOAA-Knows-Lightning-2014.pdf": {
+  "pages": 2,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-docs-reference/NWS-During-Extremely-Cold-Weather.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 5
+ },
+ "files/kit-docs-reference/NWS-Extreme-Heat-Alert-Names-and-Thresholds-Factsheet.pdf": {
+  "pages": 1,
+  "method": "headings",
+  "count": 3
+ },
+ "files/kit-docs-reference/NWS-Flood-Safety-for-You-and-Your-Family.pdf": {
+  "pages": 2,
+  "method": "headings",
+  "count": 13
+ },
+ "files/kit-docs-reference/NWS-Heat-Cramps-Exhaustion-Stroke.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 4
+ },
+ "files/kit-docs-reference/NWS-Hurricane-Safety-for-You-and-Your-Family-2018.pdf": {
+  "pages": 2,
+  "method": "headings",
+  "count": 13
+ },
+ "files/kit-docs-reference/NWS-Tornado-Safety-for-You-and-Your-Family-2018.pdf": {
+  "pages": 2,
+  "method": "headings",
+  "count": 12
+ },
+ "files/kit-docs-reference/NWS-Weather-Safety-Heat-English-Spanish.pdf": {
+  "pages": 1,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-docs-reference/Peace-Corps-Cameroon-French-Pre-Departure.pdf": {
+  "pages": 33,
+  "method": "headings",
+  "count": 53
+ },
+ "files/kit-docs-reference/Peace-Corps-Romania-Survival-Romanian-2006.pdf": {
+  "pages": 13,
+  "method": "contents",
+  "count": 6
+ },
+ "files/kit-docs-reference/Rays-Practical-Arithmetic-1885.pdf": {
+  "pages": 346,
+  "method": "headings",
+  "count": 39
+ },
+ "files/kit-docs-reference/Roberts-Rules-1915-Constitution-Society.pdf": {
+  "pages": 170,
+  "method": "outline",
+  "count": 21
+ },
+ "files/kit-docs-reference/UGA-Extension-Emergency-Long-Term-Food-Storage-2024.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 25
+ },
+ "files/kit-docs-reference/UKHSA-Communicable-Disease-Outbreak-Management-2026.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 58
+ },
+ "files/kit-docs-reference/UKHSA-Rabies-Post-Exposure-Risk-Assessment-2026.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 11
+ },
+ "files/kit-docs-reference/UKHSA-Shigella-Dysentery-2026.md": {
+  "pages": null,
+  "method": "markdown",
+  "count": 10
+ },
+ "files/kit-docs-reference/US-CFR-42-70-1-General-Definitions-2025.pdf": {
+  "pages": 4,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-docs-reference/USDA-7-CFR-58-334-Pasteurization.pdf": {
+  "pages": 1,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-docs-reference/USDA-9-CFR-Part-416-Establishment-Sanitation-2026.pdf": {
+  "pages": 5,
+  "method": "headings",
+  "count": 1
+ },
+ "files/kit-docs-reference/USDA-AMS-Commodity-Specification-Dry-Edible-Beans-Peas-Lentils-2023.pdf": {
+  "pages": 21,
+  "method": "outline",
+  "count": 37
+ },
+ "files/kit-docs-reference/USDA-AMS-IMPS-100-Fresh-Beef.pdf": {
+  "pages": 71,
+  "method": "outline",
+  "count": 28
+ },
+ "files/kit-docs-reference/USDA-AMS-IMPS-200-Fresh-Lamb-and-Mutton.pdf": {
+  "pages": 46,
+  "method": "headings",
+  "count": 5
+ },
+ "files/kit-docs-reference/USDA-AMS-IMPS-400-Fresh-Pork.pdf": {
+  "pages": 44,
+  "method": "headings",
+  "count": 5
+ },
+ "files/kit-docs-reference/USDA-FSIS-Guideline-STEC-Beef-Slaughter-2021.pdf": {
+  "pages": 64,
+  "method": "outline",
+  "count": 38
+ },
+ "files/kit-docs-reference/USDA-FSIS-RTE-Fermented-Salt-Cured-Dried-Guideline-2023.pdf": {
+  "pages": 105,
+  "method": "outline",
+  "count": 55
+ },
+ "files/kit-docs-reference/USDA-Historic-Root-Cellar-Storage-Bulletin-119-1966.pdf": {
+  "pages": 20,
+  "method": "headings",
+  "count": 13
+ },
+ "files/kit-docs-reference/USDA-NRCS-TN470-04-Urban-Soil-Health-2024.pdf": {
+  "pages": 24,
+  "method": "outline",
+  "count": 27
+ },
+ "files/kit-docs-reference/USFA-Hear-the-Beep-Where-You-Sleep.pdf": {
+  "pages": 1,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-docs-reference/USFA-High-Rise-Apartment-and-Condominium-Fire-Safety.pdf": {
+  "pages": 1,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-docs-reference/USFA-Holiday-Fire-Safety-at-Home-Handout.pdf": {
+  "pages": 2,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-docs-reference/USFA-Incendios-forestales-Protejase-y-proteja-su-comunidad.pdf": {
+  "pages": 2,
+  "method": "headings",
+  "count": 3
+ },
+ "files/kit-docs-reference/USFA-Los-generadores-portatiles-y-las-tormentas-de-invierno.pdf": {
+  "pages": 1,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-docs-reference/USFA-Our-Home-Fire-Escape-Plan.pdf": {
+  "pages": 1,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-docs-reference/USFA-Seguridad-contra-el-monoxido-de-carbono.pdf": {
+  "pages": 1,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-docs-reference/USFA-Seguridad-contra-incendios-en-el-hogar.pdf": {
+  "pages": 2,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-docs-reference/WHO-Doing-What-Matters-in-Times-of-Stress-2020.pdf": {
+  "pages": 132,
+  "method": "contents",
+  "count": 12
+ },
+ "files/kit-docs-reference/WHO-Guideline-Management-Pneumonia-and-Diarrhoea-in-Children-9789240103412.pdf": {
+  "pages": 80,
+  "method": "headings",
+  "count": 4
+ },
+ "files/kit-docs-reference/WHO-IPC-Tertiary-Facilities-Assessment-2023.pdf": {
+  "pages": 9,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-docs-reference/WHO-Sanitary-Inspection-Dug-Well-with-Handpump.pdf": {
+  "pages": 14,
+  "method": "outline",
+  "count": 3
+ },
+ "files/kit-docs-reference/WHO-Sanitary-Inspection-Rainwater-Collection-and-Storage.pdf": {
+  "pages": 17,
+  "method": "outline",
+  "count": 3
+ },
+ "files/kit-docs-reference/WHO-Standard-Precautions-Aide-Memoire-2022.pdf": {
+  "pages": 5,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-docs-reference/WHO-UNICEF-Community-Hand-Hygiene-Executive-Summary-2025.pdf": {
+  "pages": 4,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-docs-reference/WHO-WASH-IPC-Infectious-Diarrhoea-Summary.pdf": {
+  "pages": 1,
+  "method": "headings",
+  "count": 11
+ },
+ "files/kit-docs-reference/WI-DATCP-Buttermaker-License-Exam-Study-Guide.pdf": {
+  "pages": 9,
+  "method": "headings",
+  "count": 3
+ },
+ "files/kit-retired/Army-ATP-6-02.53-Tactical-Radios-and-Retransmission-2025.pdf": {
+  "pages": 206,
+  "method": "outline",
+  "count": 447
+ },
+ "files/kit-incoming/2026-11-28/kit-10-claude/ARN44065-ATP_3-21.8-001-WEB-3.pdf": {
+  "pages": 598,
+  "method": "outline",
+  "count": 855
+ },
+ "files/kit-incoming/2026-11-28/kit-10-claude/tc3_21x75.pdf": {
+  "pages": 308,
+  "method": "outline",
+  "count": 186
+ },
+ "files/kit-incoming/2026-11-28/kit-11b-claude/ARN19960_ATP 4-02x84 FINAL WEB.pdf": {
+  "pages": 154,
+  "method": "outline",
+  "count": 18
+ },
+ "files/kit-incoming/2026-11-28/kit-8-claude/ARN19927_TC_3-22x9_C3_FINAL_WEB.pdf": {
+  "pages": 252,
+  "method": "outline",
+  "count": 1827
+ },
+ "files/kit-incoming/2026-11-28/kit-8-claude/ARN20599_TC_3-23x35_Incl_C2_FINAL_WEB.pdf": {
+  "pages": 140,
+  "method": "outline",
+  "count": 22
+ },
+ "files/kit-incoming/2026-11-28/kit-9-claude/2-cage-trap-peer-reviewed.pdf": {
+  "pages": 28,
+  "method": "headings",
+  "count": 8
+ },
+ "files/kit-incoming/2026-11-28/kit-9-claude/4-foothold-trap-peer-reviewed.pdf": {
+  "pages": 18,
+  "method": "headings",
+  "count": 5
+ },
+ "files/kit-incoming/2026-11-28/kit-9-claude/ArcticFoxBMP_2020.pdf": {
+  "pages": 6,
+  "method": "headings",
+  "count": 4
+ },
+ "files/kit-incoming/2026-11-28/kit-9-claude/Badger_BMP_2019_Final.pdf": {
+  "pages": 9,
+  "method": "headings",
+  "count": 1
+ },
+ "files/kit-incoming/2026-11-28/kit-9-claude/Beaver-WDM-Technical-Series.pdf": {
+  "pages": 21,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-incoming/2026-11-28/kit-9-claude/Beaver_BMP_2016.pdf": {
+  "pages": 25,
+  "method": "headings",
+  "count": 3
+ },
+ "files/kit-incoming/2026-11-28/kit-9-claude/Bobcat_BMP_2025-EDITED.pdf": {
+  "pages": 16,
+  "method": "headings",
+  "count": 4
+ },
+ "files/kit-incoming/2026-11-28/kit-9-claude/coyotes-wdm-technical-series.pdf": {
+  "pages": 42,
+  "method": "outline",
+  "count": 1658
+ },
+ "files/kit-incoming/2026-11-28/kit-9-claude/EasternCoyote_BMP_2025_EDITED.pdf": {
+  "pages": 21,
+  "method": "outline",
+  "count": 3
+ },
+ "files/kit-incoming/2026-11-28/kit-9-claude/Fisher_BMP_2014_F.pdf": {
+  "pages": 13,
+  "method": "headings",
+  "count": 3
+ },
+ "files/kit-incoming/2026-11-28/kit-9-claude/GrayFox_BMP_2020_Final.pdf": {
+  "pages": 11,
+  "method": "headings",
+  "count": 4
+ },
+ "files/kit-incoming/2026-11-28/kit-9-claude/Introduction_2022.pdf": {
+  "pages": 13,
+  "method": "headings",
+  "count": 6
+ },
+ "files/kit-incoming/2026-11-28/kit-9-claude/Lynx_BMP_F.pdf": {
+  "pages": 8,
+  "method": "headings",
+  "count": 1
+ },
+ "files/kit-incoming/2026-11-28/kit-9-claude/Marten_BMP_2014_F.pdf": {
+  "pages": 9,
+  "method": "headings",
+  "count": 4
+ },
+ "files/kit-incoming/2026-11-28/kit-9-claude/MinkRV3.pdf": {
+  "pages": 7,
+  "method": "headings",
+  "count": 1
+ },
+ "files/kit-incoming/2026-11-28/kit-9-claude/Muskrat_BMP_2022.pdf": {
+  "pages": 14,
+  "method": "headings",
+  "count": 5
+ },
+ "files/kit-incoming/2026-11-28/kit-9-claude/Nutria_BMP_2020.pdf": {
+  "pages": 7,
+  "method": "headings",
+  "count": 3
+ },
+ "files/kit-incoming/2026-11-28/kit-9-claude/Opossum_BMP_2025_EDITED.pdf": {
+  "pages": 10,
+  "method": "headings",
+  "count": 5
+ },
+ "files/kit-incoming/2026-11-28/kit-9-claude/Otter_BMP_final_2023.pdf": {
+  "pages": 16,
+  "method": "outline",
+  "count": 14
+ },
+ "files/kit-incoming/2026-11-28/kit-9-claude/Raccoon_BMP_2025_EDITED.pdf": {
+  "pages": 28,
+  "method": "headings",
+  "count": 26
+ },
+ "files/kit-incoming/2026-11-28/kit-9-claude/Red_Fox_BMP_2025_EDITED.pdf": {
+  "pages": 15,
+  "method": "headings",
+  "count": 14
+ },
+ "files/kit-incoming/2026-11-28/kit-9-claude/Ringtail_BMP_Final.pdf": {
+  "pages": 6,
+  "method": "headings",
+  "count": 1
+ },
+ "files/kit-incoming/2026-11-28/kit-9-claude/SkunkRV3.pdf": {
+  "pages": 7,
+  "method": "headings",
+  "count": 1
+ },
+ "files/kit-incoming/2026-11-28/kit-9-claude/Swift_KitFoxes_Final.pdf": {
+  "pages": 6,
+  "method": "headings",
+  "count": 1
+ },
+ "files/kit-incoming/2026-11-28/kit-9-claude/WeaselBMP_final.pdf": {
+  "pages": 5,
+  "method": "headings",
+  "count": 2
+ },
+ "files/kit-incoming/2026-11-28/kit-9-claude/Western_Coyotes_BMP_2025_EDITED.pdf": {
+  "pages": 19,
+  "method": "headings",
+  "count": 10
+ },
+ "files/kit-incoming/2026-11-28/kit-9-claude/Wolf_BMP_2019_final.pdf": {
+  "pages": 13,
+  "method": "headings",
+  "count": 2
+ },
+ "files/kit-incoming/batch-1201/ah489.pdf": {
+  "pages": 248,
+  "method": "contents",
+  "count": 6
+ },
+ "files/kit-incoming/batch-1201/atp3-90.97.pdf": {
+  "pages": 156,
+  "method": "outline",
+  "count": 22
+ },
+ "files/kit-incoming/batch-1201/chart1.pdf": {
+  "pages": 134,
+  "method": "headings",
+  "count": 118
+ },
+ "files/kit-incoming/batch-1201/msha-alert.pdf": {
+  "pages": 1,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-incoming/batch-1201/msha-sosa-2016.pdf": {
+  "pages": 1,
+  "method": "title",
+  "count": 0
+ },
+ "files/kit-incoming/batch-1201/navrules-2022.pdf": {
+  "pages": 202,
+  "method": "outline",
+  "count": 94
+ },
+ "files/kit-incoming/batch-1201/uxo-wildland.pdf": {
+  "pages": 8,
+  "method": "headings",
+  "count": 8
+ },
+ "files/kit-incoming/manual/TC3-25x26-Part1.pdf": {
+  "pages": 126,
+  "method": "contents",
+  "count": 252
+ }
+}
