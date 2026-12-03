@@ -31,6 +31,9 @@ import java.util.Locale
  * Units and TAK chat, straight from the Meshtastic app's local TAK server on
  * this phone. Honest about every state: not set up, server off, refused.
  */
+/** What the TAK package picker shows: zip files only (a data package is a .zip; some file apps label it octet-stream). */
+internal val TAK_PACKAGE_TYPES = arrayOf("application/zip", "application/x-zip-compressed", "application/octet-stream")
+
 @Composable
 fun TakCard() {
     val ctx = LocalContext.current
@@ -75,7 +78,9 @@ fun TakCard() {
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 if (!state.connected) OutlinedButton(onClick = {
                     note = null
-                    try { picker.launch(arrayOf("*/*")) } catch (_: android.content.ActivityNotFoundException) {
+                    // Only .zip files: "*/*" listed every file on the phone and the package had to be found in a long
+                    // list (S24+ 12-02).
+                    try { picker.launch(TAK_PACKAGE_TYPES) } catch (_: android.content.ActivityNotFoundException) {
                         note = "This phone has no file picker app."
                     }
                 }) { Text(if (state.state == "not_set_up") "Import TAK data package" else "Re-import package") }

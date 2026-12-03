@@ -5,9 +5,11 @@ import android.content.Context
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Card
+import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Switch
@@ -18,12 +20,16 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import com.bastion.terminal.device.DeviceManager
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 
 /** Kiosk setting: lock the phone to BASTION and its companion apps. */
 object Kiosk {
@@ -48,6 +54,8 @@ fun DeviceCard() {
     var kiosk by remember(tick) { mutableStateOf(Kiosk.isOn(ctx)) }
     var lines by remember { mutableStateOf<List<String>>(emptyList()) }
     var confirmRelease by remember { mutableStateOf(false) }
+    var working by remember { mutableStateOf<String?>(null) }
+    val scope = rememberCoroutineScope()
 
     Card {
         Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
@@ -61,9 +69,25 @@ fun DeviceCard() {
                 style = MaterialTheme.typography.bodyMedium,
             )
             if (owner) {
+                // Both run off the main thread: copying the kit's apps (about 500 MB) on it froze the screen, so the
+                // button showed no press and was tapped twice (S24+ 12-02).
+                fun run(label: String, work: () -> List<String>, after: () -> Unit = {}) {
+                    working = label
+                    scope.launch {
+                        lines = withContext(Dispatchers.IO) { work() }
+                        working = null
+                        after()
+                    }
+                }
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    OutlinedButton(onClick = { lines = DeviceManager.apply(ctx); tick++ }) { Text("Apply setup") }
-                    OutlinedButton(onClick = { lines = DeviceManager.installKit(ctx) }) { Text("Install kit apps") }
+                    OutlinedButton(onClick = { run("Applying setup…", { DeviceManager.apply(ctx) }) { tick++ } },
+                        enabled = working == null) { Text("Apply setup") }
+                    OutlinedButton(onClick = { run("Installing kit apps…", { DeviceManager.installKit(ctx) }) },
+                        enabled = working == null) { Text("Install kit apps") }
+                }
+                working?.let { w ->
+                    LinearProgressIndicator(Modifier.fillMaxWidth())
+                    Text(w, style = MaterialTheme.typography.bodySmall)
                 }
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Column(Modifier.weight(1f)) {
