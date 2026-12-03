@@ -100,9 +100,10 @@ COLLECTION_KEYS = {"appropedia": "appropedia", "energypedia": "energypedia", "wi
 UNREACHABLE = ("could not be verified", "could not be opened", "could not be fetched", "was down", "timed out",
                "returned 403", "returned 404", "no response", "did not respond", "unreachable", "blocked")
 # Worth asking: high value, and the publisher grants copies on request (Hesperian says it grants without fees).
+# IFRC 2025 left this list on 2026-12-03: its own imprint allows non-commercial copies (read in a browser).
 ASK = {"hesperian-where-there-is-no-doctor", "hesperian-where-there-is-no-dentist", "hesperian-a-book-for-midwives",
        "hesperian-disabled-village-children", "hesperian-helping-health-workers-learn", "msf-clinical-guidelines",
-       "msf-essential-drugs", "sphere-handbook-2018", "ifrc-first-aid-guidelines", "eawag-compendium-sanitation",
+       "msf-essential-drugs", "sphere-handbook-2018", "eawag-compendium-sanitation",
        "nls-instruction-manual-braille-transcribing-ueb"}
 PHONE_GB = {"total": 223, "free_measured": 165, "bastion_now": 38, "other_apps": 20,
             "maps_models": 13, "core_low": 45, "core_high": 60}
