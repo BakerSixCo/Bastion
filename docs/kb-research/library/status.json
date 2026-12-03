@@ -3,14 +3,14 @@
  "summary": {
   "zim": 31,
   "web-capture": 194,
-  "downloaded": 440,
-  "browser": 277,
-  "find-file": 188,
+  "downloaded": 465,
+  "browser": 279,
+  "find-file": 155,
   "dropped": 7,
-  "downloaded-check": 72,
+  "downloaded-check": 78,
   "other-format": 12
  },
- "bytes": 11868298546,
+ "bytes": 12026101194,
  "states": {
   "web-capture": [
    {
@@ -1168,6 +1168,10 @@
     "title": "IMAI District Clinician Manual: Hospital Care for Adolescents and Adults - guidelines for the management of illnesses wi"
    },
    {
+    "id": "F0211",
+    "title": "Wells Construction: Hand Dug and Hand Drilled. Appropriate Technologies for Development. Manual M-9"
+   },
+   {
     "id": "F0214",
     "title": "Compendium of drinking-water systems and technologies from source to consumer"
    },
@@ -1452,6 +1456,22 @@
     "title": "National Engineering Handbook, Part 637 Environmental Engineering, Chapter 2: Composting"
    },
    {
+    "id": "F0454",
+    "title": "Soils, Crops and Fertilizer Use: A What, How and Why Guide"
+   },
+   {
+    "id": "F0455",
+    "title": "Soil Conservation Techniques for Hillside Farms: A Guide for Peace Corps Volunteers"
+   },
+   {
+    "id": "F0457",
+    "title": "Traditional Field Crops"
+   },
+   {
+    "id": "F0458",
+    "title": "Crop Production Handbook for Peace Corps Volunteers"
+   },
+   {
     "id": "F0463",
     "title": "Manage Insects on Your Farm: A Guide to Ecological Strategies"
    },
@@ -1460,12 +1480,60 @@
     "title": "Manage Weeds on Your Farm: A Guide to Ecological Strategies"
    },
    {
+    "id": "F0467",
+    "title": "Irrigation Principles and Practices"
+   },
+   {
+    "id": "F0470",
+    "title": "Orchard Management: Horticultural Practices for Peace Corps Volunteers"
+   },
+   {
+    "id": "F0471",
+    "title": "Reforestation in Arid Lands"
+   },
+   {
+    "id": "F0472",
+    "title": "Agricultural Development Workers Training Manual, Volume IV: Livestock"
+   },
+   {
+    "id": "F0476",
+    "title": "Practical Poultry Raising"
+   },
+   {
+    "id": "F0477",
+    "title": "A Complete Handbook on Backyard and Commercial Rabbit Production"
+   },
+   {
+    "id": "F0478",
+    "title": "Grazing and Rangeland Development for Livestock Production: A Handbook for Volunteers"
+   },
+   {
+    "id": "F0487",
+    "title": "Small Scale Beekeeping"
+   },
+   {
+    "id": "F0490",
+    "title": "Freshwater Fish Pond Culture and Management"
+   },
+   {
+    "id": "F0497",
+    "title": "Preserving Food by Drying: A Math/Science Teaching Manual"
+   },
+   {
     "id": "F0498",
     "title": "The Commercial Storage of Fruits, Vegetables, and Florist and Nursery Stocks"
    },
    {
+    "id": "F0500",
+    "title": "Small Farm Grain Storage"
+   },
+   {
     "id": "F0507",
     "title": "Rural structures in the tropics: design and development"
+   },
+   {
+    "id": "F0508",
+    "title": "Animal Traction"
    },
    {
     "id": "F0512",
@@ -1502,6 +1570,10 @@
    {
     "id": "F0533",
     "title": "Preservation Brief 26: The Preservation and Repair of Historic Log Buildings (also 19 Wooden Shingle Roofs, 1989; 20 His"
+   },
+   {
+    "id": "F0534",
+    "title": "Self-Help Construction of 1-Story Buildings"
    },
    {
     "id": "F0537",
@@ -1602,6 +1674,10 @@
    {
     "id": "F0591",
     "title": "General Engineering"
+   },
+   {
+    "id": "F0592",
+    "title": "Remote Areas Development Manual"
    },
    {
     "id": "F0596",
@@ -1908,6 +1984,10 @@
     "title": "Ground Water and Surface Water: A Single Resource"
    },
    {
+    "id": "F0832",
+    "title": "Environmental Education in the Community"
+   },
+   {
     "id": "F0835",
     "title": "Nuclear Winter: The Implications for Civil Defense"
    },
@@ -1928,8 +2008,24 @@
     "title": "Report of the National Reading Panel: Teaching Children to Read (Executive Summary, 35 pages; Reports of the Subgroups, "
    },
    {
+    "id": "F0848",
+    "title": "Put Reading First: The Research Building Blocks for Teaching Children to Read. Kindergarten Through Grade 3 (Armbruster,"
+   },
+   {
     "id": "F0852",
     "title": "WWC Practice Guide: Improving Adolescent Literacy: Effective Classroom and Intervention Practices"
+   },
+   {
+    "id": "F0855",
+    "title": "Teaching Adults to Read: A Summary of Scientifically Based Research Principles (Curtis & Kruidenier)"
+   },
+   {
+    "id": "F0856",
+    "title": "Applying Research in Reading Instruction for Adults: First Steps for Teachers (Susan McShane)"
+   },
+   {
+    "id": "F0861",
+    "title": "Nonformal Education Manual"
    },
    {
     "id": "F0873",
@@ -1966,6 +2062,10 @@
    {
     "id": "F0897",
     "title": "American Sign Language (fact sheet)"
+   },
+   {
+    "id": "F0899",
+    "title": "Teaching English as a Foreign Language to Large, Multilevel Classes"
    },
    {
     "id": "F0910",
@@ -3584,6 +3684,11 @@
     "why": "link check: gone"
    },
    {
+    "id": "F0696",
+    "title": "Basic Techniques of Blacksmithing: A Manual for Trainers",
+    "why": "fetch-error: HTTP 404"
+   },
+   {
     "id": "F0699",
     "title": "Steelworker Basic (NAVEDTRA 14250A); with Blueprint Reading and Sketching (NAVEDTRA 14040A) and other rate training manu",
     "why": "link check: blocked"
@@ -3732,6 +3837,11 @@
     "id": "F0874",
     "title": "Mathematics, Basic Math and Algebra (NAVEDTRA 14139) and companion courses 14140, 14141, 14142",
     "why": "link check: blocked"
+   },
+   {
+    "id": "F0876",
+    "title": "New UNESCO Source Book for Science Teaching",
+    "why": "fetch-error: HTTP 404"
    },
    {
     "id": "F0882",
@@ -4071,11 +4181,6 @@
     "why": "unclear"
    },
    {
-    "id": "F0211",
-    "title": "Wells Construction: Hand Dug and Hand Drilled. Appropriate Technologies for Development. Manual M-9",
-    "why": "no-source-page"
-   },
-   {
     "id": "F0212",
     "title": "Water-Well Drilling Operations",
     "why": "unclear"
@@ -4166,34 +4271,9 @@
     "why": "no-pdf-link"
    },
    {
-    "id": "F0454",
-    "title": "Soils, Crops and Fertilizer Use: A What, How and Why Guide",
-    "why": "no-source-page"
-   },
-   {
-    "id": "F0455",
-    "title": "Soil Conservation Techniques for Hillside Farms: A Guide for Peace Corps Volunteers",
-    "why": "no-source-page"
-   },
-   {
-    "id": "F0457",
-    "title": "Traditional Field Crops",
-    "why": "no-source-page"
-   },
-   {
-    "id": "F0458",
-    "title": "Crop Production Handbook for Peace Corps Volunteers",
-    "why": "no-source-page"
-   },
-   {
     "id": "F0461",
     "title": "Seeds Toolkit (Module 1 Small-scale seed enterprises; 2 Seed processing; 3 Seed quality assurance; 4 Regulatory framewor",
     "why": "no-pdf-link"
-   },
-   {
-    "id": "F0467",
-    "title": "Irrigation Principles and Practices",
-    "why": "no-source-page"
    },
    {
     "id": "F0468",
@@ -4206,39 +4286,9 @@
     "why": "no-pdf-link"
    },
    {
-    "id": "F0470",
-    "title": "Orchard Management: Horticultural Practices for Peace Corps Volunteers",
-    "why": "no-source-page"
-   },
-   {
-    "id": "F0471",
-    "title": "Reforestation in Arid Lands",
-    "why": "no-source-page"
-   },
-   {
-    "id": "F0472",
-    "title": "Agricultural Development Workers Training Manual, Volume IV: Livestock",
-    "why": "no-source-page"
-   },
-   {
     "id": "F0475",
     "title": "Small-scale poultry production: technical guide",
     "why": "no-pdf-link"
-   },
-   {
-    "id": "F0476",
-    "title": "Practical Poultry Raising",
-    "why": "no-source-page"
-   },
-   {
-    "id": "F0477",
-    "title": "A Complete Handbook on Backyard and Commercial Rabbit Production",
-    "why": "no-source-page"
-   },
-   {
-    "id": "F0478",
-    "title": "Grazing and Rangeland Development for Livestock Production: A Handbook for Volunteers",
-    "why": "no-source-page"
    },
    {
     "id": "F0481",
@@ -4256,28 +4306,8 @@
     "why": "unclear"
    },
    {
-    "id": "F0487",
-    "title": "Small Scale Beekeeping",
-    "why": "no-source-page"
-   },
-   {
     "id": "F0489",
     "title": "SRAC Publications (fact sheets on catfish, tilapia, pond management, water quality, fish health)",
-    "why": "no-source-page"
-   },
-   {
-    "id": "F0490",
-    "title": "Freshwater Fish Pond Culture and Management",
-    "why": "no-source-page"
-   },
-   {
-    "id": "F0497",
-    "title": "Preserving Food by Drying: A Math/Science Teaching Manual",
-    "why": "no-source-page"
-   },
-   {
-    "id": "F0500",
-    "title": "Small Farm Grain Storage",
     "why": "no-source-page"
    },
    {
@@ -4291,19 +4321,9 @@
     "why": "unclear"
    },
    {
-    "id": "F0508",
-    "title": "Animal Traction",
-    "why": "no-source-page"
-   },
-   {
     "id": "F0510",
     "title": "U.S. Climate Normals 1991-2020: Annual/Seasonal normals (freeze-date probabilities at 16, 20, 24, 28, 32 and 36 F; growi",
     "why": "no-pdf-link"
-   },
-   {
-    "id": "F0513",
-    "title": "Homemaking Handbook for Village Workers in Many Countries",
-    "why": "no-source-page"
    },
    {
     "id": "F0514",
@@ -4321,16 +4341,6 @@
     "why": "unclear"
    },
    {
-    "id": "F0534",
-    "title": "Self-Help Construction of 1-Story Buildings",
-    "why": "no-source-page"
-   },
-   {
-    "id": "F0535",
-    "title": "Bamboo as a Building Material",
-    "why": "no-source-page"
-   },
-   {
     "id": "F0536",
     "title": "The Rehab Guide, Volumes 1-9 (Foundations; Exterior Walls; Roofs; Windows and Doors; Partitions, Ceilings, Floors and St",
     "why": "no-pdf-link"
@@ -4339,11 +4349,6 @@
     "id": "F0540",
     "title": "Preservation Briefs 1-52",
     "why": "unclear"
-   },
-   {
-    "id": "F0545",
-    "title": "Handbook for Building Homes of Earth",
-    "why": "no-source-page"
    },
    {
     "id": "F0548",
@@ -4361,16 +4366,6 @@
     "why": "no-pdf-link"
    },
    {
-    "id": "F0553",
-    "title": "Water Purification, Distribution and Sewage Disposal",
-    "why": "no-source-page"
-   },
-   {
-    "id": "F0557",
-    "title": "Appropriate Community Technology: A Training Manual",
-    "why": "no-source-page"
-   },
-   {
     "id": "F0558",
     "title": "Design Principles for Wood Burning Cook Stoves",
     "why": "no-pdf-link"
@@ -4378,11 +4373,6 @@
    {
     "id": "F0559",
     "title": "Fireplaces and Chimneys (Farmers' Bulletin 1889); and Use of Logs and Poles in Farm Construction (Farmers' Bulletin 1660",
-    "why": "no-source-page"
-   },
-   {
-    "id": "F0592",
-    "title": "Remote Areas Development Manual",
     "why": "no-source-page"
    },
    {
@@ -4439,11 +4429,6 @@
     "id": "F0691",
     "title": "Radio Regulations, Edition of 2024",
     "why": "unclear"
-   },
-   {
-    "id": "F0696",
-    "title": "Basic Techniques of Blacksmithing: A Manual for Trainers",
-    "why": "no-source-page"
    },
    {
     "id": "F0703",
@@ -4576,11 +4561,6 @@
     "why": "no-source-page"
    },
    {
-    "id": "F0832",
-    "title": "Environmental Education in the Community",
-    "why": "no-source-page"
-   },
-   {
     "id": "F0838",
     "title": "Discharge Measurements at Gaging Stations",
     "why": "unclear"
@@ -4594,11 +4574,6 @@
     "id": "F0845",
     "title": "Weather Spotter's Field Guide",
     "why": "unclear"
-   },
-   {
-    "id": "F0848",
-    "title": "Put Reading First: The Research Building Blocks for Teaching Children to Read. Kindergarten Through Grade 3 (Armbruster,",
-    "why": "no-source-page"
    },
    {
     "id": "F0849",
@@ -4626,16 +4601,6 @@
     "why": "unclear"
    },
    {
-    "id": "F0855",
-    "title": "Teaching Adults to Read: A Summary of Scientifically Based Research Principles (Curtis & Kruidenier)",
-    "why": "no-source-page"
-   },
-   {
-    "id": "F0856",
-    "title": "Applying Research in Reading Instruction for Adults: First Steps for Teachers (Susan McShane)",
-    "why": "no-source-page"
-   },
-   {
     "id": "F0858",
     "title": "WWC Practice Guide: Organizing Instruction and Study to Improve Student Learning",
     "why": "unclear"
@@ -4649,16 +4614,6 @@
     "id": "F0860",
     "title": "WWC Practice Guide: Teacher-Delivered Behavioral Interventions in Grades K-5",
     "why": "unclear"
-   },
-   {
-    "id": "F0861",
-    "title": "Nonformal Education Manual",
-    "why": "no-source-page"
-   },
-   {
-    "id": "F0862",
-    "title": "Classroom Management Idea Book",
-    "why": "no-source-page"
    },
    {
     "id": "F0866",
@@ -4696,11 +4651,6 @@
     "why": "no-pdf-link"
    },
    {
-    "id": "F0876",
-    "title": "New UNESCO Source Book for Science Teaching",
-    "why": "no-source-page"
-   },
-   {
     "id": "F0881",
     "title": "Periodic Table of the Elements",
     "why": "unclear"
@@ -4719,11 +4669,6 @@
     "id": "F0898",
     "title": "WWC Practice Guide: Teaching Academic Content and Literacy to English Learners in Elementary and Middle School",
     "why": "unclear"
-   },
-   {
-    "id": "F0899",
-    "title": "Teaching English as a Foreign Language to Large, Multilevel Classes",
-    "why": "no-source-page"
    },
    {
     "id": "F0902",
@@ -5251,13 +5196,38 @@
     "why": "edition not found in the pages read"
    },
    {
+    "id": "F0513",
+    "title": "Homemaking Handbook for Village Workers in Many Countries",
+    "why": "edition not found in the pages read"
+   },
+   {
     "id": "F0523",
     "title": "Weights, Measures, and Conversion Factors for Agricultural Commodities and Their Products",
     "why": "0.8 MB against about 5.0 MB"
    },
    {
+    "id": "F0535",
+    "title": "Bamboo as a Building Material",
+    "why": "edition not found in the pages read"
+   },
+   {
     "id": "F0544",
     "title": "Structural, Heat-Transfer, and Water-Permeability Properties of Five Earth-Wall Constructions",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "F0545",
+    "title": "Handbook for Building Homes of Earth",
+    "why": "5.0 MB against about 0.8 MB"
+   },
+   {
+    "id": "F0553",
+    "title": "Water Purification, Distribution and Sewage Disposal",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "F0557",
+    "title": "Appropriate Community Technology: A Training Manual",
     "why": "edition not found in the pages read"
    },
    {
@@ -5358,6 +5328,11 @@
    {
     "id": "F0844",
     "title": "NWSM 10-1315: Cooperative Station Observations and Maintenance; Snow Measurement Guidelines (2014); COOP forms (WS Form ",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "F0862",
+    "title": "Classroom Management Idea Book",
     "why": "edition not found in the pages read"
    },
    {

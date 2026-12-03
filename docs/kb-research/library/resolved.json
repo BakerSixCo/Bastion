@@ -1,12 +1,12 @@
 {
  "updated": "2026-12-03",
  "summary": {
-  "accepted": 340,
+  "accepted": 373,
   "unclear": 74,
   "page-error": 24,
   "no-pdf-link": 55,
   "chapters": 15,
-  "no-source-page": 46
+  "no-source-page": 13
  },
  "sources": [
   {
@@ -5121,7 +5121,10 @@
    "page": "https://eric.ed.gov/?id=ED241770",
    "title": "Wells Construction: Hand Dug and Hand Drilled. Appropriate Technologies for Development. Manual M-9",
    "pub": "Peace Corps Manual M-9; ERIC ED241770",
-   "status": "no-source-page"
+   "status": "accepted",
+   "file": "https://files.eric.ed.gov/fulltext/ED241770.pdf",
+   "why": "ERIC's full-text address for the record",
+   "score": 99
   },
   {
    "id": "F0212",
@@ -8591,28 +8594,40 @@
    "page": "https://eric.ed.gov/?id=ED241778",
    "title": "Soils, Crops and Fertilizer Use: A What, How and Why Guide",
    "pub": "Reprint R-8 (ERIC ED241778)",
-   "status": "no-source-page"
+   "status": "accepted",
+   "file": "https://files.eric.ed.gov/fulltext/ED241778.pdf",
+   "why": "ERIC's full-text address for the record",
+   "score": 99
   },
   {
    "id": "F0455",
    "page": "https://eric.ed.gov/?id=ED288044",
    "title": "Soil Conservation Techniques for Hillside Farms: A Guide for Peace Corps Volunteers",
    "pub": "Reprint R-62 (ERIC ED288044)",
-   "status": "no-source-page"
+   "status": "accepted",
+   "file": "https://files.eric.ed.gov/fulltext/ED288044.pdf",
+   "why": "ERIC's full-text address for the record",
+   "score": 99
   },
   {
    "id": "F0457",
    "page": "https://eric.ed.gov/?id=ED241773",
    "title": "Traditional Field Crops",
    "pub": "Manual M-13 (number not on the ERIC rec…",
-   "status": "no-source-page"
+   "status": "accepted",
+   "file": "https://files.eric.ed.gov/fulltext/ED241773.pdf",
+   "why": "ERIC's full-text address for the record",
+   "score": 99
   },
   {
    "id": "F0458",
    "page": "https://eric.ed.gov/?id=ED241777",
    "title": "Crop Production Handbook for Peace Corps Volunteers",
    "pub": "Reprint R-6 (ERIC ED241777)",
-   "status": "no-source-page"
+   "status": "accepted",
+   "file": "https://files.eric.ed.gov/fulltext/ED241777.pdf",
+   "why": "ERIC's full-text address for the record",
+   "score": 99
   },
   {
    "id": "F0461",
@@ -8663,7 +8678,10 @@
    "page": "https://eric.ed.gov/?id=ED242880",
    "title": "Irrigation Principles and Practices",
    "pub": "Reprint R-5 (ERIC ED242880)",
-   "status": "no-source-page"
+   "status": "accepted",
+   "file": "https://files.eric.ed.gov/fulltext/ED242880.pdf",
+   "why": "ERIC's full-text address for the record",
+   "score": 99
   },
   {
    "id": "F0468",
@@ -8717,21 +8735,30 @@
    "page": "https://eric.ed.gov/?id=ED242882",
    "title": "Orchard Management: Horticultural Practices for Peace Corps Volunteers",
    "pub": "Reprint R-31 (ERIC ED242882)",
-   "status": "no-source-page"
+   "status": "accepted",
+   "file": "https://files.eric.ed.gov/fulltext/ED242882.pdf",
+   "why": "ERIC's full-text address for the record",
+   "score": 99
   },
   {
    "id": "F0471",
    "page": "https://eric.ed.gov/?id=ED242563",
    "title": "Reforestation in Arid Lands",
    "pub": "Manual M-5 (ERIC ED242563)",
-   "status": "no-source-page"
+   "status": "accepted",
+   "file": "https://files.eric.ed.gov/fulltext/ED242563.pdf",
+   "why": "ERIC's full-text address for the record",
+   "score": 99
   },
   {
    "id": "F0472",
    "page": "https://eric.ed.gov/?id=ED242886",
    "title": "Agricultural Development Workers Training Manual, Volume IV: Livestock",
    "pub": "ERIC ED242886",
-   "status": "no-source-page"
+   "status": "accepted",
+   "file": "https://files.eric.ed.gov/fulltext/ED242886.pdf",
+   "why": "ERIC's full-text address for the record",
+   "score": 99
   },
   {
    "id": "F0475",
@@ -8746,21 +8773,30 @@
    "page": "https://eric.ed.gov/?id=ED241771",
    "title": "Practical Poultry Raising",
    "pub": "Manual M-11 (ERIC ED241771)",
-   "status": "no-source-page"
+   "status": "accepted",
+   "file": "https://files.eric.ed.gov/fulltext/ED241771.pdf",
+   "why": "ERIC's full-text address for the record",
+   "score": 99
   },
   {
    "id": "F0477",
    "page": "https://eric.ed.gov/?id=ED241783",
    "title": "A Complete Handbook on Backyard and Commercial Rabbit Production",
    "pub": "Reprint R-41 (ERIC ED241783)",
-   "status": "no-source-page"
+   "status": "accepted",
+   "file": "https://files.eric.ed.gov/fulltext/ED241783.pdf",
+   "why": "ERIC's full-text address for the record",
+   "score": 99
   },
   {
    "id": "F0478",
    "page": "https://eric.ed.gov/?id=ED241785",
    "title": "Grazing and Rangeland Development for Livestock Production: A Handbook for Volunteers",
    "pub": "Reprint R-47 (ERIC ED241785)",
-   "status": "no-source-page"
+   "status": "accepted",
+   "file": "https://files.eric.ed.gov/fulltext/ED241785.pdf",
+   "why": "ERIC's full-text address for the record",
+   "score": 99
   },
   {
    "id": "F0481",
@@ -8841,7 +8877,10 @@
    "page": "https://eric.ed.gov/?id=ED241775",
    "title": "Small Scale Beekeeping",
    "pub": "Manual M-17 / M0017 (ERIC ED241775)",
-   "status": "no-source-page"
+   "status": "accepted",
+   "file": "https://files.eric.ed.gov/fulltext/ED241775.pdf",
+   "why": "ERIC's full-text address for the record",
+   "score": 99
   },
   {
    "id": "F0489",
@@ -8855,14 +8894,20 @@
    "page": "https://eric.ed.gov/?id=ED242565",
    "title": "Freshwater Fish Pond Culture and Management",
    "pub": "Manual M-1B (ERIC ED242565)",
-   "status": "no-source-page"
+   "status": "accepted",
+   "file": "https://files.eric.ed.gov/fulltext/ED242565.pdf",
+   "why": "ERIC's full-text address for the record",
+   "score": 99
   },
   {
    "id": "F0497",
    "page": "https://eric.ed.gov/?id=ED242558",
    "title": "Preserving Food by Drying: A Math/Science Teaching Manual",
    "pub": "Manual M-10 (ERIC ED242558)",
-   "status": "no-source-page"
+   "status": "accepted",
+   "file": "https://files.eric.ed.gov/fulltext/ED242558.pdf",
+   "why": "ERIC's full-text address for the record",
+   "score": 99
   },
   {
    "id": "F0498",
@@ -8893,7 +8938,10 @@
    "page": "https://eric.ed.gov/?id=ED241766",
    "title": "Small Farm Grain Storage",
    "pub": "Manual M-2 (ERIC ED241766)",
-   "status": "no-source-page"
+   "status": "accepted",
+   "file": "https://files.eric.ed.gov/fulltext/ED241766.pdf",
+   "why": "ERIC's full-text address for the record",
+   "score": 99
   },
   {
    "id": "F0501",
@@ -8999,7 +9047,10 @@
    "page": "https://eric.ed.gov/?id=ED241772",
    "title": "Animal Traction",
    "pub": "Manual M-12 / M0012 (ERIC ED241772)",
-   "status": "no-source-page"
+   "status": "accepted",
+   "file": "https://files.eric.ed.gov/fulltext/ED241772.pdf",
+   "why": "ERIC's full-text address for the record",
+   "score": 99
   },
   {
    "id": "F0509",
@@ -9064,7 +9115,10 @@
    "page": "https://eric.ed.gov/?id=ED307465",
    "title": "Homemaking Handbook for Village Workers in Many Countries",
    "pub": "Reprint R-39 (ERIC ED307465)",
-   "status": "no-source-page"
+   "status": "accepted",
+   "file": "https://files.eric.ed.gov/fulltext/ED307465.pdf",
+   "why": "ERIC's full-text address for the record",
+   "score": 99
   },
   {
    "id": "F0514",
@@ -9384,14 +9438,20 @@
    "page": "https://eric.ed.gov/?id=ED241769",
    "title": "Self-Help Construction of 1-Story Buildings",
    "pub": "Peace Corps Program & Training Journal …",
-   "status": "no-source-page"
+   "status": "accepted",
+   "file": "https://files.eric.ed.gov/fulltext/ED241769.pdf",
+   "why": "ERIC's full-text address for the record",
+   "score": 99
   },
   {
    "id": "F0535",
    "page": "https://eric.ed.gov/?id=ED242878",
    "title": "Bamboo as a Building Material",
    "pub": "Peace Corps ICE Reprint R-33; ERIC ED24…",
-   "status": "no-source-page"
+   "status": "accepted",
+   "file": "https://files.eric.ed.gov/fulltext/ED242878.pdf",
+   "why": "ERIC's full-text address for the record",
+   "score": 99
   },
   {
    "id": "F0536",
@@ -9523,7 +9583,10 @@
    "page": "https://eric.ed.gov/?id=ED242877",
    "title": "Handbook for Building Homes of Earth",
    "pub": "Peace Corps ICE Reprint R-34 (R0034); E…",
-   "status": "no-source-page"
+   "status": "accepted",
+   "file": "https://files.eric.ed.gov/fulltext/ED242877.pdf",
+   "why": "ERIC's full-text address for the record",
+   "score": 99
   },
   {
    "id": "F0546",
@@ -9694,14 +9757,20 @@
    "page": "https://eric.ed.gov/?id=ED243656",
    "title": "Water Purification, Distribution and Sewage Disposal",
    "pub": "Peace Corps ICE Reprint R-29; ERIC ED24…",
-   "status": "no-source-page"
+   "status": "accepted",
+   "file": "https://files.eric.ed.gov/fulltext/ED243656.pdf",
+   "why": "ERIC's full-text address for the record",
+   "score": 99
   },
   {
    "id": "F0557",
    "page": "https://eric.ed.gov/?id=ED307485",
    "title": "Appropriate Community Technology: A Training Manual",
    "pub": "Peace Corps ICE Training Manual T-28; E…",
-   "status": "no-source-page"
+   "status": "accepted",
+   "file": "https://files.eric.ed.gov/fulltext/ED307485.pdf",
+   "why": "ERIC's full-text address for the record",
+   "score": 99
   },
   {
    "id": "F0558",
@@ -10538,7 +10607,10 @@
    "page": "https://eric.ed.gov/?id=ED242881",
    "title": "Remote Areas Development Manual",
    "pub": "Peace Corps ICE Reprint R-36; ERIC ED24…",
-   "status": "no-source-page"
+   "status": "accepted",
+   "file": "https://files.eric.ed.gov/fulltext/ED242881.pdf",
+   "why": "ERIC's full-text address for the record",
+   "score": 99
   },
   {
    "id": "F0595",
@@ -11730,7 +11802,10 @@
    "page": "https://eric.ed.gov/?id=ED241755",
    "title": "Basic Techniques of Blacksmithing: A Manual for Trainers",
    "pub": "ERIC ED241755",
-   "status": "no-source-page"
+   "status": "accepted",
+   "file": "https://files.eric.ed.gov/fulltext/ED241755.pdf",
+   "why": "ERIC's full-text address for the record",
+   "score": 99
   },
   {
    "id": "F0698",
@@ -13733,7 +13808,10 @@
    "page": "https://eric.ed.gov/?id=ED496726",
    "title": "Environmental Education in the Community",
    "pub": "ICE No. M0075",
-   "status": "no-source-page"
+   "status": "accepted",
+   "file": "https://files.eric.ed.gov/fulltext/ED496726.pdf",
+   "why": "ERIC's full-text address for the record",
+   "score": 99
   },
   {
    "id": "F0835",
@@ -13961,7 +14039,10 @@
    "page": "https://eric.ed.gov/?id=ED458536",
    "title": "Put Reading First: The Research Building Blocks for Teaching Children to Read. Kindergarten Through Grade 3 (Armbruster, Lehr, Osborn)",
    "pub": "",
-   "status": "no-source-page"
+   "status": "accepted",
+   "file": "https://files.eric.ed.gov/fulltext/ED458536.pdf",
+   "why": "ERIC's full-text address for the record",
+   "score": 99
   },
   {
    "id": "F0849",
@@ -14133,14 +14214,54 @@
    "page": "https://eric.ed.gov/?q=%22Teaching+Adults+to+Read%22+Curtis+Kruidenier",
    "title": "Teaching Adults to Read: A Summary of Scientifically Based Research Principles (Curtis & Kruidenier)",
    "pub": "",
-   "status": "no-source-page"
+   "candidates": [
+    {
+     "url": "http://files.eric.ed.gov/fulltext/ED493064.pdf",
+     "anchor": "Download full text",
+     "name": "ED493064.pdf",
+     "score": 10.0
+    },
+    {
+     "url": "http://files.eric.ed.gov/fulltext/ED496344.pdf",
+     "anchor": "Download full text",
+     "name": "ED496344.pdf",
+     "score": 0.0
+    }
+   ],
+   "status": "accepted",
+   "file": "http://files.eric.ed.gov/fulltext/ED493064.pdf",
+   "why": "score 10.0 vs 0.0",
+   "score": 10.0
   },
   {
    "id": "F0856",
    "page": "https://eric.ed.gov/?q=%22Applying+Research+in+Reading+Instruction+for+Adults%22",
    "title": "Applying Research in Reading Instruction for Adults: First Steps for Teachers (Susan McShane)",
    "pub": "",
-   "status": "no-source-page"
+   "candidates": [
+    {
+     "url": "http://files.eric.ed.gov/fulltext/ED493063.pdf",
+     "anchor": "Download full text",
+     "name": "ED493063.pdf",
+     "score": 10.0
+    },
+    {
+     "url": "http://files.eric.ed.gov/fulltext/ED496838.pdf",
+     "anchor": "Download full text",
+     "name": "ED496838.pdf",
+     "score": 0.0
+    },
+    {
+     "url": "http://files.eric.ed.gov/fulltext/ED508354.pdf",
+     "anchor": "Download full text",
+     "name": "ED508354.pdf",
+     "score": 0.0
+    }
+   ],
+   "status": "accepted",
+   "file": "http://files.eric.ed.gov/fulltext/ED493063.pdf",
+   "why": "score 10.0 vs 0.0",
+   "score": 10.0
   },
   {
    "id": "F0858",
@@ -14228,14 +14349,20 @@
    "page": "https://eric.ed.gov/?id=ED521841",
    "title": "Nonformal Education Manual",
    "pub": "ICE Publication No. M0042",
-   "status": "no-source-page"
+   "status": "accepted",
+   "file": "https://files.eric.ed.gov/fulltext/ED521841.pdf",
+   "why": "ERIC's full-text address for the record",
+   "score": 99
   },
   {
    "id": "F0862",
    "page": "https://eric.ed.gov/?id=ED507898",
    "title": "Classroom Management Idea Book",
    "pub": "ICE No. M0088",
-   "status": "no-source-page"
+   "status": "accepted",
+   "file": "https://files.eric.ed.gov/fulltext/ED507898.pdf",
+   "why": "ERIC's full-text address for the record",
+   "score": 99
   },
   {
    "id": "F0864",
@@ -14418,7 +14545,10 @@
    "page": "https://eric.ed.gov/?id=ED095022",
    "title": "New UNESCO Source Book for Science Teaching",
    "pub": "",
-   "status": "no-source-page"
+   "status": "accepted",
+   "file": "https://files.eric.ed.gov/fulltext/ED095022.pdf",
+   "why": "ERIC's full-text address for the record",
+   "score": 99
   },
   {
    "id": "F0877",
@@ -14694,7 +14824,10 @@
    "page": "https://eric.ed.gov/?id=ED358702",
    "title": "Teaching English as a Foreign Language to Large, Multilevel Classes",
    "pub": "",
-   "status": "no-source-page"
+   "status": "accepted",
+   "file": "https://files.eric.ed.gov/fulltext/ED358702.pdf",
+   "why": "ERIC's full-text address for the record",
+   "score": 99
   },
   {
    "id": "F0902",
