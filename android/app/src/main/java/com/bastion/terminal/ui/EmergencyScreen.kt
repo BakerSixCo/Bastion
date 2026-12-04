@@ -80,15 +80,15 @@ fun EmergencyButton(onClick: () -> Unit) {
  * [FlowSession], so leaving and coming back returns to the same step.
  */
 @Composable
-fun EmergencyScreen(onClose: () -> Unit) {
+fun EmergencyScreen(approvedOnly: Boolean = false, onClose: () -> Unit) {
     val ctx = LocalContext.current
     val session = remember { FlowSession.get(ctx) }
     var loaded by remember { mutableStateOf<FlowStore.Loaded?>(null) }
     LaunchedEffect(Unit) { loaded = withContext(Dispatchers.IO) { FlowStore.load(ctx) } }
     var showLog by rememberSaveable { mutableStateOf(false) }
 
-    session.flow?.let { f ->
-        FlowPlayer(session, f, onExit = { session.close() })
+    session.flow?.takeUnless { approvedOnly && it.test }?.let { f ->
+        FlowPlayer(session, f, approvedOnly = approvedOnly, onExit = { session.close() })
         return
     }
     if (showLog) {
@@ -112,14 +112,14 @@ fun EmergencyScreen(onClose: () -> Unit) {
         val tests = l.flows.filter { it.entry && it.test }
         if (approved.isEmpty()) Text("No approved emergency guides yet.", style = MaterialTheme.typography.titleLarge)
         approved.forEach { f -> FlowButton(f) { session.open(f) } }
-        if (tests.isNotEmpty()) {
+        if (!approvedOnly && tests.isNotEmpty()) {
             Text("Debug build — test flows", style = MaterialTheme.typography.titleMedium, color = EmergencyRed)
             tests.forEach { f -> FlowButton(f) { session.open(f) } }
         }
-        OutlinedButton(onClick = { showLog = true }, modifier = Modifier.fillMaxWidth().heightIn(min = 64.dp)) {
+        if (!approvedOnly) OutlinedButton(onClick = { showLog = true }, modifier = Modifier.fillMaxWidth().heightIn(min = 64.dp)) {
             Text("Casualty log (${session.log.size})", fontSize = 20.sp)
         }
-        if (l.rejected.isNotEmpty()) {
+        if (!approvedOnly && l.rejected.isNotEmpty()) {
             Text("Refused (failed the checks, not shown):", color = MaterialTheme.colorScheme.error)
             l.rejected.forEach { Text(it, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.error) }
         }
@@ -154,7 +154,7 @@ private enum class View { STEP, WHOLE, LOG }
 
 /** One step at a time, huge text, big buttons; Back, whole guide, log, source per step. */
 @Composable
-fun FlowPlayer(session: FlowSession, flow: Flow, onExit: () -> Unit) {
+fun FlowPlayer(session: FlowSession, flow: Flow, approvedOnly: Boolean = false, onExit: () -> Unit) {
     var view by rememberSaveable { mutableStateOf(View.STEP) }
     var sourceOf by remember { mutableStateOf<Node?>(null) }
     // The screen stays on while a guide is open.
@@ -180,6 +180,7 @@ fun FlowPlayer(session: FlowSession, flow: Flow, onExit: () -> Unit) {
             Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState()).padding(horizontal = 16.dp),
             verticalArrangement = Arrangement.spacedBy(14.dp),
         ) {
+            if (approvedOnly) Text(androidx.compose.ui.res.stringResource(com.bastion.terminal.R.string.disclaimer_short))
             if (view == View.WHOLE) WholeGuide(session, flow) { view = View.STEP }
             else session.node?.let { StepView(session, flow, it, onSource = { n -> sourceOf = n }) }
         }
@@ -190,7 +191,7 @@ fun FlowPlayer(session: FlowSession, flow: Flow, onExit: () -> Unit) {
             OutlinedButton(onClick = { view = if (view == View.WHOLE) View.STEP else View.WHOLE }, modifier = mod) {
                 Text(if (view == View.WHOLE) "Step" else "Whole guide", fontSize = 16.sp)
             }
-            OutlinedButton(onClick = { view = View.LOG }, modifier = mod) { Text("Log", fontSize = 18.sp) }
+            if (!approvedOnly) OutlinedButton(onClick = { view = View.LOG }, modifier = mod) { Text("Log", fontSize = 18.sp) }
         }
     }
     sourceOf?.let { n -> SourceDialog(flow, n) { sourceOf = null } }
