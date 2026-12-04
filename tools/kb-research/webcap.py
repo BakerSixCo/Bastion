@@ -11,17 +11,22 @@ large ZIMs answer faster than hundreds of small ones. Each source keeps its own 
          depth of 3
 plus any PDF on the same site that those pages link, by http:// or https://. Limits per site: 400 pages per source
 (at most 4000), 4 GB, 6 hours. Two crawl workers per site, three sites at a time, each site with its own
-browser identifying itself as "+Zimit". Captures go to tools/kit/library/web/ (never committed); results to
-docs/kb-research/library/webcap.json.
+browser identifying itself as "+Zimit". Results go to docs/kb-research/library/webcap.json.
 
-`verify` (libzim) then opens each ZIM and checks every source's own address is in it with real text, not an error or
-a block page.
+zimit writes its crawl and ZIM in a Docker volume (bastion-webcap, on Docker's own Linux disk), never straight into a
+Windows folder: crawls written through the Windows folder mount came out corrupt (12-03: 9 of 65 sites, gzip errors
+inside the WARC files on disk). Each finished ZIM is copied out with `docker cp` to tools/kit/library/web/ (never
+committed) and its sha256 checked on both sides. A failed site's crawl stays in the volume (`kept`) until it is
+captured again.
+
+`verify` (libzim) then checks each ZIM's own checksum, opens it and checks every source's own address is in it with
+real text, not an error or a block page.
 
     python tools/kb-research/webcap.py plan                 # webcap.json: sites and their sources
     python tools/kb-research/webcap.py run [--only HOST,...]   # capture what is not captured yet
     tools\\.venv-npu\\Scripts\\python -I tools/kb-research/webcap.py verify
 """
-import hashlib, json, os, re, shutil, subprocess, sys, threading, time
+import hashlib, json, os, re, shlex, shutil, subprocess, sys, threading, time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime
 from pathlib import Path
@@ -34,6 +39,8 @@ PLAN = LIB / "webcap.json"
 OUT = ROOT / "tools" / "kit" / "library" / "web"
 IMAGE = "ghcr.io/openzim/zimit:3.2.0"
 DOCKER_BIN = Path(r"C:\Program Files\Docker\Docker\resources\bin")
+DOCKER_ENV = dict(os.environ, PATH=str(DOCKER_BIN) + os.pathsep + os.environ.get("PATH", ""))  # its credential helper
+VOLUME = "bastion-webcap"  # zimit's /output: crawls and ZIMs, on Docker's Linux disk (see the module notes)
 SITE_FMT = re.compile(r"site|pages|booklet|book\b|website|section|service|tool|database|application|app\b|map files"
                       r"|repository|pdf", re.I)
 LOCK = threading.Lock()
@@ -120,19 +127,59 @@ def plan():
           f"{sum(1 for v in d['sites'].values() for s in v['seeds'] if s['scope'] == 'site')} are sites or sections")
 
 
+def docker(*args):
+    return subprocess.run([str(DOCKER_BIN / "docker.exe"), *args], capture_output=True, text=True, encoding="utf-8",
+                          errors="replace", env=DOCKER_ENV)
+
+
+def in_volume(line):
+    """A shell line run in the work volume, mounted at /output."""
+    return docker("run", "--rm", "-v", f"{VOLUME}:/output", "--entrypoint", "sh", IMAGE, "-c", line)
+
+
 def bad_titles(tmp):
     """Pages in a kept crawl whose title stops libzim (webcap_titles.py, run in the zimit image, which has warcio)."""
-    shutil.copy(Path(__file__).with_name("webcap_titles.py"), OUT / "webcap_titles.py")
-    out = subprocess.run([str(DOCKER_BIN / "docker.exe"), "run", "--rm", "-v", f"{OUT.as_posix()}:/output",
-                          "--entrypoint", "/app/zimit/bin/python3", IMAGE, "/output/webcap_titles.py", "/output/" + tmp],
-                         capture_output=True, text=True, encoding="utf-8")
+    out = docker("run", "--rm", "-v", f"{VOLUME}:/output", "-v", f"{Path(__file__).parent.as_posix()}:/tools:ro",
+                 "--entrypoint", "/app/zimit/bin/python3", IMAGE, "/tools/webcap_titles.py", "/output/" + tmp)
     return json.loads(out.stdout) if out.returncode == 0 else []
+
+
+def sha256(path):
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for b in iter(lambda: f.read(1 << 20), b""):
+            h.update(b)
+    return h.hexdigest()
+
+
+def copy_out(name, host):
+    """Copy a finished ZIM from the volume to OUT with docker cp; its sha256 must match on both sides. Returns the
+    sha256, or None when there is no ZIM or the copy differs (the copy is then deleted; the volume keeps the ZIM)."""
+    r = in_volume("sha256sum /output/" + shlex.quote(name))
+    if r.returncode != 0:
+        return None
+    want = r.stdout.split()[0]
+    box = "webcap-copy-" + re.sub(r"[^a-z0-9-]", "-", host)
+    docker("rm", "-f", box)
+    docker("create", "--name", box, "-v", f"{VOLUME}:/output", IMAGE)
+    try:
+        docker("cp", f"{box}:/output/{name}", str(OUT / name))
+    finally:
+        docker("rm", "-f", box)
+    if not (OUT / name).exists() or sha256(OUT / name) != want:
+        (OUT / name).unlink(missing_ok=True)
+        return None
+    in_volume("rm -f /output/" + shlex.quote(name))
+    return want
 
 
 def capture(host, retry=True):
     with LOCK:
         site = load()["sites"][host]
     seeds = site["seeds"]
+    if site.get("kept"):  # an earlier failed attempt's crawl: this attempt crawls afresh
+        in_volume("rm -rf /output/" + shlex.quote(site["kept"]))
+        shutil.rmtree(OUT / site["kept"], ignore_errors=True)  # from before the volume (12-03)
     limit = min(4000, 400 * len(seeds))
     (OUT / "logs").mkdir(parents=True, exist_ok=True)
     log = OUT / "logs" / f"{host}.log"
@@ -140,7 +187,7 @@ def capture(host, retry=True):
     zim = OUT / f"{site['name']}_{month}.zim"
     ids = ", ".join(s["id"] for s in seeds)
     cmd = [str(DOCKER_BIN / "docker.exe"), "run", "--rm", "--name", "webcap-" + re.sub(r"[^a-z0-9-]", "-", host),
-           "-v", f"{OUT.as_posix()}:/output", IMAGE, "zimit",
+           "-v", f"{VOLUME}:/output", IMAGE, "zimit",
            "--seeds", ",".join(s["url"] for s in seeds), "--scopeType", "custom",
            "--scopeIncludeRx", include_rx(host, seeds), "--depth", "3",
            "--name", site["name"], "--title", host[:30],
@@ -150,10 +197,9 @@ def capture(host, retry=True):
            "--userAgentSuffix", "+Zimit", "--keep"]  # --keep: the crawl stays for a failed ZIM step; removed on success
     if site.get("exclude"):  # pages whose title stops libzim (bad_titles)
         cmd += ["--scopeExcludeRx", "|".join("^" + re.escape(x["url"]) + "$" for x in site["exclude"])]
-    env = dict(os.environ, PATH=str(DOCKER_BIN) + os.pathsep + os.environ.get("PATH", ""))
     t0 = time.time()
     with open(log, "w", encoding="utf-8") as fh:
-        p = subprocess.Popen(cmd, stdout=fh, stderr=subprocess.STDOUT, env=env)
+        p = subprocess.Popen(cmd, stdout=fh, stderr=subprocess.STDOUT, env=DOCKER_ENV)
         died = None
         while p.poll() is None:  # zimit 3.2 hangs after warc2zim fails (seen 12-03): stop the container 2 min on
             time.sleep(15)
@@ -161,17 +207,16 @@ def capture(host, retry=True):
             if "Traceback (most recent call last)" in tail or time.time() - t0 > 8 * 3600:
                 died = died or time.time()
                 if time.time() - died > 120:
-                    subprocess.run([str(DOCKER_BIN / "docker.exe"), "kill", cmd[4]], capture_output=True, env=env)
+                    docker("kill", cmd[4])
         rc = p.wait()
     text = log.read_text(encoding="utf-8", errors="replace")
     m = re.search(r"Output to tempdir: /output/(\.tmp\w+)", text)
     tmp = m.group(1) if m else None
-    for part in OUT.glob(zim.name + "*.tmp"):  # libzim's unfinished files (the full-text index is a folder)
-        shutil.rmtree(part, ignore_errors=True) if part.is_dir() else part.unlink(missing_ok=True)
+    in_volume(f"rm -rf /output/{shlex.quote(zim.name)}*.tmp")  # libzim's unfinished files (the index is a folder)
     if rc != 0 and tmp and retry and "Too much loss of data during title indexing" in text:
         bad = bad_titles(tmp)  # openzim/warc2zim#460: leave those pages out and crawl again, once
         if bad:
-            shutil.rmtree(OUT / tmp, ignore_errors=True)
+            in_volume("rm -rf /output/" + tmp)
             with LOCK:
                 d = load()
                 d["sites"][host]["exclude"] = bad
@@ -189,18 +234,16 @@ def capture(host, retry=True):
                 pass
     res = {"exit": rc, "minutes": round((time.time() - t0) / 60, 1), "captured": date.today().isoformat(), **stats,
            "pageLimit": limit}
-    if zim.exists():
-        h = hashlib.sha256()
-        with open(zim, "rb") as f:
-            for b in iter(lambda: f.read(1 << 20), b""):
-                h.update(b)
-        res.update(zim=zim.name, bytes=zim.stat().st_size, sha256=h.hexdigest())
-    if tmp and rc == 0 and zim.exists():
-        shutil.rmtree(OUT / tmp, ignore_errors=True)
+    digest = copy_out(zim.name, host)
+    if digest:
+        res.update(zim=zim.name, bytes=zim.stat().st_size, sha256=digest)
+    if tmp and rc == 0 and digest:
+        in_volume("rm -rf /output/" + tmp)
     elif tmp:
-        res["kept"] = tmp  # the crawl, for a person to look at or convert again
+        res["kept"] = tmp  # the crawl, in the volume, for a person to look at or convert again
     with LOCK:
         d = load()
+        d["sites"][host].pop("kept", None)
         d["sites"][host].update(res)
         save(d)
     print(f"{host:40} exit {rc}  {stats.get('crawled')} pages, {stats.get('failed')} failed  "
@@ -228,6 +271,10 @@ def verify():
         if not site.get("zim"):
             continue
         a = Archive(str(OUT / site["zim"]))
+        site["zimCheck"] = "ok" if a.has_checksum and a.check() else "checksum failed"  # libzim's MD5 of the file
+        if site["zimCheck"] != "ok":
+            print(f"{host:40} ZIM checksum failed")
+            continue
         for s in site["seeds"]:
             u = urlsplit(s["url"])
             path = u.netloc + (u.path or "/") + (("?" + u.query) if u.query else "")
