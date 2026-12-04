@@ -1,0 +1,438 @@
+"""Audit and build a source overlap map from the accepted library sections."""
+from __future__ import annotations
+
+import argparse
+from collections import Counter, defaultdict
+from datetime import date
+import hashlib
+import json
+import math
+from pathlib import Path
+import re
+import sqlite3
+import sys
+import tempfile
+import unicodedata
+
+
+MEDICAL = frozenset({
+    "first-aid", "trauma-care", "burns", "wound-care", "eye-injury", "cold-injury", "heat-illness",
+    "altitude-illness", "envenomation", "drowning", "infection", "medicines", "obstetrics",
+    "cbrn-medical", "triage", "caregiving",
+})
+STOP = frozenset("""
+a an and are as at be by can could did do does for from had has have how if in into is it its may
+more most no not of on one or other our should some such than that the their them then there these
+they this those to under use was were what when where which who will with would you your
+figure table section chapter page document publication appendix manual part used using
+""".split())
+MODEL_ID = "bge-small-en-v1.5/5c38ec7/openvino-cls-l2/512/v1"
+CASES = Path(__file__).with_name("overlap-conflicts.json")
+SIMILARITY = 0.83  # Initial floor; conflict locators are evaluation only.
+MIN_TERMS = 2
+LEXICAL_CANDIDATES = 64
+
+
+def json_digest(value):
+    data = json.dumps(value, sort_keys=True, separators=(",", ":"), ensure_ascii=True)
+    return hashlib.sha256(data.encode("ascii")).hexdigest()
+
+
+def read_json(path):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def word_list(value):
+    return re.findall(r"[^\W_]+", unicodedata.normalize("NFKC", value).casefold())
+
+
+def terms(value):
+    return {w for w in word_list(value) if len(w) >= 3 and w not in STOP and w.isalpha()}
+
+
+def contains(text, phrase):
+    phrase = " ".join(word_list(phrase))
+    if not phrase:
+        raise ValueError("an empty conflict anchor is ambiguous")
+    return f" {phrase} " in f" {' '.join(word_list(text))} "
+
+
+def load_sections(path):
+    indexed = {}
+    with path.open(encoding="utf-8") as source:
+        for line in source:
+            if not line.strip():
+                continue
+            section = json.loads(line)
+            if (not section["doc"].startswith("docs/") or
+                    not re.fullmatch(r"[a-f0-9]{64}", section["sha256"]) or
+                    not section["pages"] or any(type(page) is not int or page < 1 for page in section["pages"]) or
+                    not section["text"].strip()):
+                raise ValueError("invalid PDF section provenance or text")
+            # Include the input to the embedder and the original page locator.
+            key = json_digest({name: section[name] for name in
+                              ("doc", "sha256", "pages", "path", "kind", "text", "boxes")})
+            indexed.setdefault(key, section)
+    if not indexed:
+        raise ValueError("section input is empty")
+    return indexed
+
+
+def model_text(section):
+    return "\n".join((Path(section["doc"]).stem, " / ".join(section["path"]), section["text"]))
+
+
+def database(path):
+    connection = sqlite3.connect(path)
+    with connection:
+        connection.execute("CREATE TABLE IF NOT EXISTS vectors (model TEXT, id TEXT, data BLOB NOT NULL,"
+                           " PRIMARY KEY (model, id))")
+    return connection
+
+
+def bge_scorer(model):
+    mirror = Path(__file__).resolve().parents[1] / "retrieval-mirror"
+    sys.path.insert(0, str(mirror))
+    try:
+        from context_models import OnnxScorer
+        return OnnxScorer(model, "bge", device="NPU")
+    finally:
+        sys.path.pop(0)
+
+
+def embed(args):
+    import numpy as np
+
+    records = load_sections(args.sections)
+    connection = database(args.vectors)
+    completed = {row[0] for row in connection.execute("SELECT id FROM vectors WHERE model=?", (MODEL_ID,))}
+    pending = [(key, records[key]) for key in sorted(records.keys() - completed)]
+    print(f"{len(records) - len(pending)} already embedded, {len(pending)} pending.", flush=True)
+    if not pending:
+        return
+    scorer = bge_scorer(args.model)
+    for start in range(0, len(pending), 8):
+        batch = pending[start:start + 8]
+        values = scorer.encode([model_text(section) for _, section in batch])[:, 0]
+        scales = np.linalg.norm(values, axis=1, keepdims=True)
+        if not np.isfinite(values).all() or not np.isfinite(scales).all() or (scales <= 0).any():
+            raise ValueError("BGE returned an invalid embedding")
+        values = (values / scales).astype("<f4", copy=False)
+        with connection:
+            connection.executemany("INSERT OR IGNORE INTO vectors VALUES (?,?,?)",
+                                   [(MODEL_ID, pair[0], vector.tobytes()) for pair, vector in zip(batch, values)])
+        if start % 512 == 0 or start + len(batch) == len(pending):
+            print(f"Embedded {start + len(batch)}/{len(pending)} new sections.", flush=True)
+
+
+def read_vectors(path, keys):
+    import numpy as np
+
+    with sqlite3.connect(path.resolve().as_uri() + "?mode=ro", uri=True) as connection:
+        rows = connection.execute("SELECT id,data FROM vectors WHERE model=?", (MODEL_ID,))
+        vectors = {key: np.frombuffer(value, dtype="<f4") for key, value in rows if key in keys}
+    absent = keys - vectors.keys()
+    if absent:
+        raise ValueError(f"{len(absent)} input sections have no validated {MODEL_ID} embedding")
+    if any(value.shape != (384,) or not np.isfinite(value).all() or
+           not .98 <= float(value @ value) <= 1.02 for value in vectors.values()):
+        raise ValueError("vector store contains invalid BGE small embeddings")
+    return vectors
+
+
+def lexical_edges(records, vectors, cosine_floor):
+    vocabulary = defaultdict(set)
+    by_key = {}
+    for key, section in records.items():
+        own = terms(" ".join(section["path"]) + " " + section["text"])
+        by_key[key] = own
+        for term in own:
+            vocabulary[term].add(key)
+    n = len(records)
+    posting_cap = max(64, min(768, math.ceil(.025 * n)))
+    weights = {term: math.log1p(n / len(postings)) for term, postings in vocabulary.items()
+               if len(postings) <= posting_cap}
+    visited = set()
+    for key in sorted(records):
+        counts = Counter()
+        support = defaultdict(set)
+        anchors = sorted(by_key[key] & weights.keys(), key=lambda term: (-weights[term], term))[:16]
+        for term in anchors:
+            for other in vocabulary[term]:
+                if not (other == key or records[key]["doc"] == records[other]["doc"] or
+                        records[key]["sha256"] == records[other]["sha256"]):
+                    counts[other] += weights[term]
+                    support[other].add(term)
+        ranked = sorted((other for other in counts if len(support[other]) >= MIN_TERMS),
+                        key=lambda other: (-counts[other], other))
+        for other in ranked[:LEXICAL_CANDIDATES]:
+            pair = tuple(sorted((key, other)))
+            if pair in visited:
+                continue
+            visited.add(pair)
+            cosine = float(vectors[key] @ vectors[other])
+            if cosine >= cosine_floor:
+                yield (*pair, round(cosine, 7), sorted(support[other]))
+
+
+def complete_groups(keys, edges):
+    """Prevent a shared general passage from bridging two different questions."""
+    links = {tuple(sorted((a,b))) for a,b,_,_ in edges}
+    parents = {key:key for key in keys}
+    members = {key:{key} for key in keys}
+    for left,right,similarity,shared in sorted(edges, key=lambda e: (-e[2],e[0],e[1])):
+        a,b = parents[left], parents[right]
+        if a == b or not all(tuple(sorted((i,j))) in links for i in members[a] for j in members[b]):
+            continue
+        if len(members[a]) < len(members[b]):
+            a,b = b,a
+        for marker in members[b]:
+            parents[marker] = a
+        members[a].update(members.pop(b))
+    return [sorted(group) for group in members.values() if len(group) > 1]
+
+
+def issuer_index(path):
+    if path is None:
+        return {}
+    payload = read_json(path)
+    collection = payload if isinstance(payload, list) else payload.get("entries", payload.get("documents", []))
+    index = {}
+    for observation in collection:
+        digest = observation.get("sha256")
+        name = observation.get("doc") or observation.get("file") or observation.get("phone")
+        if name and digest:
+            index[Path(name).name, digest] = observation
+    return index
+
+
+def edition_interval(entry):
+    raw = entry.get("edition", "")
+    if not raw:
+        return None
+    if re.fullmatch(r"\d{4}", raw):
+        return date(int(raw),1,1), date(int(raw),12,31)
+    if re.fullmatch(r"\d{4}-\d{2}-\d{2}", raw):
+        value = date.fromisoformat(raw)
+        return value,value
+    return None
+
+
+def is_review_due(interval, today):
+    if interval is None:
+        return True
+    limit = date(today.year - 5, today.month, min(today.day,28) if today.month == 2 else today.day)
+    return interval[1] < limit
+
+
+def classify_group(keys, records, by_source, observations, today):
+    def values(key):
+        section = records[key]
+        src_key = Path(section["doc"]).name, section["sha256"]
+        entry = by_source.get(src_key, {})
+        issuer = observations.get(src_key, {})
+        return section, entry, issuer
+
+    info = {key: values(key) for key in keys}
+    results = {key: ("historic" if "historic" in info[key][1].get("flags", []) else "see-also")
+               for key in keys}
+    live = [key for key in keys if results[key] != "historic"]
+    if len(live) < 2:
+        return results, None
+    contexts = {(info[key][1].get("audience"), info[key][0].get("setting"), info[key][0].get("subject"))
+                for key in live}
+    if len(contexts) != 1 or not all(next(iter(contexts))):
+        return results, {"reason": "audience_setting_or_subject_unresolved", "sections": live}
+    audience, setting, subject = next(iter(contexts))
+
+    configured = {}
+    outdated = set()
+    for key in live:
+        section, entry, issuer = info[key]
+        authority = next((item for item in entry.get("subjects", []) if item["area"] == subject), {})
+        if not authority:
+            return results, {"reason": "authority_missing", "sections": live, "subject": subject}
+        old = authority.get("outdated", {})
+        if ((old.get("evidence") and not old.get("cards")) or
+                (issuer.get("status") in {"superseded", "rescinded"} and
+                 issuer.get("evidence") and (issuer.get("index_url") or issuer.get("url")) and
+                 (issuer.get("checked") or issuer.get("date")))):
+            outdated.add(key)
+        configured[key] = authority["class"], edition_interval(entry)
+    eligible = [key for key in live if key not in outdated and
+                (subject not in MEDICAL or not is_review_due(configured[key][1], today))]
+    dedicated = [key for key in eligible if configured[key][0] == 1]
+    if not eligible or len(dedicated) > 1:
+        return results, {"reason": "authority_unresolved", "sections": live, "subject": subject}
+    best_class = min(configured[key][0] for key in eligible)
+    best = [key for key in eligible if configured[key][0] == best_class]
+    if len(best) > 1:
+        intervals = [configured[key][1] for key in best]
+        if all(interval is not None for interval in intervals):
+            best = [key for key in best if all(other == key or
+                    configured[key][1][0] > configured[other][1][1] for other in best)]
+    if len(best) != 1:
+        return results, {"reason": "edition_order_unresolved", "sections": live, "subject": subject}
+    winner, = best
+    results[winner] = "current"
+    if subject in MEDICAL:
+        other = sorted(set(live) - {winner})
+        return results, {"reason": "medical_currency_review", "sections": other,
+                         "proposed_current": winner, "explicitly_outdated": sorted(outdated), "subject": subject}
+    for key in outdated:
+        results[key] = "older-guidance"
+    return results, None
+
+
+def assert_notes(cases, cards):
+    actual = {}
+    for path in sorted(cards.glob("*.json")):
+        card = read_json(path)
+        if note := card.get("conflict"):
+            actual[card["id"]] = hashlib.sha256(note.encode("utf-8")).hexdigest()
+    if actual != cases["notice_hashes"]:
+        changed = sorted(key for key in actual.keys() | cases["notice_hashes"].keys()
+                         if actual.get(key) != cases["notice_hashes"].get(key))
+        raise ValueError(f"card conflict registry needs re-review: {', '.join(changed)}")
+    labelled = {row["card"] for row in cases["cases"]}
+    if actual.keys() != labelled | set(cases["controls"]) or labelled & set(cases["controls"]):
+        raise ValueError("every conflict note must have a case or an explicit control")
+
+
+def audit(cases, records, groups):
+    by_doc = defaultdict(dict)
+    for key, row in records.items():
+        by_doc[row["doc"],row["sha256"]][key] = row
+    group_ids = {key: i for i, group in enumerate(groups) for key in group}
+    diagnostics = []
+    for case in cases["cases"]:
+        first, second = case["sides"]
+        identities = [(side["phone"],side["sha256"]) for side in (first,second)]
+        located = [sorted(key for key, row in by_doc[identity].items() if contains(row["text"], side["anchor"]))
+                   for identity,side in zip(identities, (first,second))]
+        absent = [side["phone"] for identity,side in zip(identities,(first,second)) if not by_doc[identity]]
+        sets = [{group_ids[key] for key in side if key in group_ids} for side in located]
+        if identities[0] == identities[1]:
+            result = "within_document"
+        elif absent:
+            result = "source_missing"
+        elif not all(located):
+            result = "passage_missing"
+        elif not (sets[0] & sets[1]):
+            result = "different_groups"
+        else:
+            result = "grouped"
+        diagnostics.append({"card": case["card"], "issue": case["issue"], "result": result,
+                            "sources": [side["phone"] for side in (first,second)],
+                            "missing_sources": absent, "matched_sections": located})
+    return diagnostics
+
+
+def check_corpus(path, records, preview):
+    plan = read_json(path)
+    wanted = {(item["phone"],item["sha256"]) for item in plan["items"]
+              if item["phone"].startswith("docs/") and item["phone"].endswith(".pdf")}
+    actual = {(row["doc"],row["sha256"]) for row in records.values()}
+    if not actual <= wanted:
+        raise ValueError("sections contain PDFs or digests absent from the phone plan")
+    if actual != wanted and not preview:
+        raise ValueError(f"section corpus is missing {len(wanted - actual)} phone-plan PDFs")
+    return len(wanted), len(actual)
+
+
+def write_json(path, payload):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.NamedTemporaryFile(mode="w", dir=path.parent, encoding="utf-8", suffix=".part",
+                                     newline="\n", delete=False) as stream:
+        temp = Path(stream.name)
+        json.dump(payload, stream, indent=2, ensure_ascii=True, allow_nan=False)
+        stream.write("\n")
+    try:
+        temp.replace(path)
+    finally:
+        temp.unlink(missing_ok=True)
+
+
+def execute(args):
+    cases = read_json(args.cases)
+    assert_notes(cases, args.cards)
+    records = load_sections(args.sections)
+    expected, present = check_corpus(args.plan, records, args.preview)
+    groups, links, reviews = [], [], []
+    labels = {}
+    if args.operation == "map":
+        vectors = read_vectors(args.vectors, records.keys())
+        links = list(lexical_edges(records, vectors, args.cosine))
+        groups = complete_groups(records, links)
+        sources = {(Path(row["file"]).name, row["sha256"]): row for row in read_json(args.register)["entries"]}
+        issuers = issuer_index(args.issuer)
+
+        def info(key):
+            row = records[key]
+            return sources.get((Path(row["doc"]).name, row["sha256"]), {})
+        missing_register = {records[key]["doc"] for key in records if not info(key)}
+        if missing_register and not args.preview:
+            raise ValueError(f"source register is missing {len(missing_register)} accepted PDFs")
+        neighbors = {key for left,right,_,_ in links for key in (left,right)}
+        labels = {key: ("historic" if "historic" in info(key).get("flags", []) else
+                        "see-also" if key in neighbors else "unclassified" if args.preview
+                        else "only-source") for key in records}
+        for group in groups:
+            unit, pending = classify_group(group, records, sources, issuers, args.as_of)
+            if not args.preview:
+                labels.update(unit)
+            if pending:
+                reviews.append({"group": json_digest(group), **pending})
+    diagnostics = audit(cases,records,groups)
+    payload = {"format":1, "mode":args.operation, "preview":args.preview, "model":MODEL_ID,
+               "threshold":args.cosine, "as_of":args.as_of.isoformat(), "expected_documents":expected,
+               "present_documents":present, "input_sections":len(records), "case_counts":dict(Counter(
+                   row["result"] for row in diagnostics)), "conflicts":diagnostics, "review_queue":reviews,
+               "groups":[{"id":json_digest(group),"sections":group} for group in groups],
+               "links":[{"a":a,"b":b,"cosine":value,"shared":shared} for a,b,value,shared in links],
+               "sections":{key:{**{k:row[k] for k in ("doc","sha256","pages","path","kind","boxes")},
+                          "label":labels[key],
+                          "edition":info(key).get("edition"),"audience":info(key).get("audience")}
+                           for key,row in records.items() if key in labels}}
+    write_json(args.output,payload)
+    print(json.dumps({key:payload[key] for key in ("preview","present_documents","expected_documents","case_counts")}))
+    return int(not args.preview and any(row["result"] != "grouped" for row in diagnostics))
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    sub = parser.add_subparsers(dest="operation",required=True)
+    worker = sub.add_parser("embed", help="resume the NPU BGE embeddings")
+    worker.add_argument("--sections",type=Path,required=True)
+    worker.add_argument("--vectors",type=Path,required=True)
+    worker.add_argument("--model",type=Path,required=True)
+    for command in ("map","audit"):
+        run = sub.add_parser(command, help="build the map" if command == "map" else "audit available passages")
+        run.add_argument("--sections",type=Path,required=True)
+        run.add_argument("--cases",type=Path,default=CASES)
+        run.add_argument("--cards",type=Path,required=True)
+        run.add_argument("--plan",type=Path,required=True)
+        run.add_argument("--output",type=Path,required=True)
+        run.add_argument("--preview",action="store_true")
+        run.add_argument("--as-of",type=date.fromisoformat,required=True)
+        run.add_argument("--cosine",type=float,default=SIMILARITY)
+        if command == "map":
+            run.add_argument("--vectors",type=Path,required=True)
+            run.add_argument("--register",type=Path,required=True)
+            run.add_argument("--issuer",type=Path)
+    args = parser.parse_args()
+    try:
+        if args.operation == "embed":
+            args.vectors.parent.mkdir(parents=True,exist_ok=True)
+            embed(args)
+            return 0
+        if not 0 < args.cosine <= 1:
+            parser.error("--cosine must be in (0, 1]")
+        return execute(args)
+    except (OSError,ValueError,KeyError,sqlite3.Error) as error:
+        print(f"Overlap: {error}",file=sys.stderr)
+        return 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
