@@ -825,7 +825,14 @@
     "sha256": "da16cf22282856c052d51a85c9a485c31b3c298f2c29431afc7278f2c62c8b3c",
     "sha1": "3f87204b620e05dc17ede9f18fe9bd9c7d9ea3d8"
    },
-   "archive": null
+   "archive": null,
+   "captures": [
+    [
+     "20260525015021",
+     "V6U45YNZXRCMAOBPM6J65B3MSCJL2UH2",
+     "44838567"
+    ]
+   ]
   },
   {
    "id": "F0284",
@@ -6258,7 +6265,32 @@
     "sha256": "93650da2e2cbd53667e009251caa9c4b4e1b81cc91e0c76e379fe5bd5fff4902",
     "sha1": "4e3f8507cd51b9b32b36c01d67600d8d30524de2"
    },
-   "archive": null
+   "archive": {
+    "ts": "20250716162756",
+    "url": "https://web.archive.org/web/20250716162756id_/https://ncc.navfac.navy.mil/Portals/73/Documents/NCC/Main/P307/P-307%20JANUARY%202025.pdf?ver=MbCAnJBDVM0Dr5lFhm89Fw%3d%3d"
+   },
+   "captures": [
+    [
+     "20250504143747",
+     "JY7YKB6NKG43GKZWYAOWOYANRUYFETPC",
+     "7761396"
+    ],
+    [
+     "20250530180949",
+     "JY7YKB6NKG43GKZWYAOWOYANRUYFETPC",
+     "7876943"
+    ],
+    [
+     "20250716162756",
+     "JY7YKB6NKG43GKZWYAOWOYANRUYFETPC",
+     "7761377"
+    ],
+    [
+     "20250720194817",
+     "CCLY2CXUZTHUGTFRKWQVFVL42X7TFB4B",
+     "4726836"
+    ]
+   ]
   },
   {
    "id": "F0581",
@@ -7874,7 +7906,24 @@
     "sha256": "caa8628af4fc67dd391c49b25d82137952693154a803adde7c4802e0e1c6d4e8",
     "sha1": "bbc7691b88ff25a2f91a2d83e9d5d6af4cd7f277"
    },
-   "archive": null
+   "archive": null,
+   "captures": [
+    [
+     "20250416223615",
+     "57QZZXOHIZVBLNXTGPYGTKLRBPAZIVC5",
+     "4489768"
+    ],
+    [
+     "20260730155252",
+     "57QZZXOHIZVBLNXTGPYGTKLRBPAZIVC5",
+     "4505763"
+    ],
+    [
+     "20260904174133",
+     "GQY2ALBVZOMETK57XVIJTXWHPWBA72HQ",
+     "4510609"
+    ]
+   ]
   },
   {
    "id": "F0883",
@@ -8164,7 +8213,17 @@
     "sha256": "6157b73b607dcf3be8a67c218b9a02fc6e3bb4ba0fbf571efbdb7d1b61f45604",
     "sha1": "7f20ce29d7034b52f327edcb759566780332afab"
    },
-   "archive": null
+   "archive": {
+    "ts": "20260416192145",
+    "url": "https://web.archive.org/web/20260416192145id_/https://www.fletc.gov/sites/default/files/2026-Legal-Training-Handbook.pdf"
+   },
+   "captures": [
+    [
+     "20260416192145",
+     "P4QM4KOXANFVF4ZH5XFXLFLGPABTFL5L",
+     "7384112"
+    ]
+   ]
   },
   {
    "id": "F0983",
@@ -8179,7 +8238,17 @@
     "sha256": "e6285aed358f18bbd0b0c2e78f921b15c084b7da42cf732d80f2ef1428fb4147",
     "sha1": "1e76013f517c7175b61fc436aed45b45b12ead49"
    },
-   "archive": null
+   "archive": {
+    "ts": "20260416180803",
+    "url": "https://web.archive.org/web/20260416180803id_/https://www.fletc.gov/sites/default/files/2026-Legal-Training-Reference-Book.pdf"
+   },
+   "captures": [
+    [
+     "20260416180803",
+     "DZ3ACP2RPRYXLNQ7YQ3K5VC3IWYS5LKJ",
+     "17115500"
+    ]
+   ]
   },
   {
    "id": "F0986",

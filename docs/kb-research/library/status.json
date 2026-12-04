@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "summary": {
   "zim": 31,
-  "web-capture": 175,
-  "downloaded": 516,
-  "browser": 196,
-  "find-file": 154,
-  "dropped": 7,
-  "downloaded-check": 130,
+  "web-capture": 191,
+  "downloaded": 607,
+  "browser": 170,
+  "downloaded-check": 171,
+  "dropped": 31,
+  "find-file": 8,
   "other-format": 12
  },
- "bytes": 12591046348,
+ "bytes": 15647240682,
  "states": {
   "web-capture": [
    {
@@ -54,6 +54,10 @@
     "title": "Outdoor Emergency Plan"
    },
    {
+    "id": "C0038",
+    "title": "Silviculture"
+   },
+   {
     "id": "C0039",
     "title": "Emergency Situations (Medical Devices)"
    },
@@ -64,6 +68,10 @@
    {
     "id": "C0058",
     "title": "Woodworking: Hazards and Solutions"
+   },
+   {
+    "id": "C0059",
+    "title": "Learning Resources"
    },
    {
     "id": "C0062",
@@ -102,6 +110,10 @@
     "title": "Drowning (WHO fact sheet); CDC Preventing Drowning; MedlinePlus Drowning"
    },
    {
+    "id": "F0085",
+    "title": "Triage Guidelines: START Adult Triage Algorithm; JumpSTART (children); SALT; Scarce Resources Triage Tool"
+   },
+   {
     "id": "F0100",
     "title": "JumpSTART Pediatric Triage Algorithm"
    },
@@ -134,6 +146,14 @@
     "title": "Medicinal Botany (Celebrating Wildflowers, Ethnobotany)"
    },
    {
+    "id": "F0153",
+    "title": "NIDCR Health Info (27 oral health topics) and publications"
+   },
+   {
+    "id": "F0155",
+    "title": "NIMH Health Topics and free brochures and fact sheets"
+   },
+   {
     "id": "F0176",
     "title": "Eye Conditions and Diseases (A-Z)"
    },
@@ -146,6 +166,10 @@
     "title": "NIAMS Health Topics (skin diseases; also arthritis, muscle and bone)"
    },
    {
+    "id": "F0188",
+    "title": "NIA Health Topics A-Z (caregiving, dementia, falls, end of life, advance care planning)"
+   },
+   {
     "id": "F0189",
     "title": "PDQ Cancer Information Summaries (incl. supportive and palliative care: pain, nausea, last days of life)"
    },
@@ -156,6 +180,10 @@
    {
     "id": "F0196",
     "title": "Drugs and Lactation Database (LactMed)"
+   },
+   {
+    "id": "F0199",
+    "title": "Household Water Treatment; Safe Water Storage (Global WASH)"
    },
    {
     "id": "F0206",
@@ -298,6 +326,10 @@
     "title": "CAMEO Chemicals"
    },
    {
+    "id": "F0417",
+    "title": "Medical Management Guidelines for Acute Chemical Exposures (MMGs) and ToxFAQs"
+   },
+   {
     "id": "F0440",
     "title": "CHEMM (Chemical Hazards Emergency Medical Management) - installable offline copy"
    },
@@ -320,6 +352,10 @@
    {
     "id": "F0465",
     "title": "Irrigation Water Management: Training Manual No. 1 - Introduction to Irrigation (first of the Irrigation Water Managemen"
+   },
+   {
+    "id": "F0469",
+    "title": "Silvics of North America"
    },
    {
     "id": "F0474",
@@ -356,6 +392,10 @@
    {
     "id": "F0493",
     "title": "Harvesting and storing home garden vegetables"
+   },
+   {
+    "id": "F0494",
+    "title": "Jerky and Food Safety"
    },
    {
     "id": "F0496",
@@ -442,6 +482,10 @@
     "title": "Federal Standard 1037C, Telecommunications: Glossary of Telecommunication Terms"
    },
    {
+    "id": "F0677",
+    "title": "Manual of Regulations and Procedures for Federal Radio Frequency Management (Redbook)"
+   },
+   {
     "id": "F0681",
     "title": "Dictionary of Algorithms and Data Structures (DADS)"
    },
@@ -484,6 +528,10 @@
    {
     "id": "F0725",
     "title": "Rocks and Minerals (web section, with 'Methods Used to Identify Minerals' and mineral tables sorted by name and by group"
+   },
+   {
+    "id": "F0730",
+    "title": "Prospecting for Gold in the United States; and Collecting Rocks"
    },
    {
     "id": "F0741",
@@ -606,6 +654,10 @@
     "title": "NIST Digital Library of Mathematical Functions (DLMF)"
    },
    {
+    "id": "F0875",
+    "title": "NIST/SEMATECH e-Handbook of Statistical Methods"
+   },
+   {
     "id": "F0879",
     "title": "PubChem Periodic Table of Elements"
    },
@@ -658,6 +710,10 @@
     "title": "Electronic Code of Federal Regulations (eCFR)"
    },
    {
+    "id": "F0935",
+    "title": "ICS Resource Center (forms, position checklists, ICS review document, job aids, glossary)"
+   },
+   {
     "id": "F0955",
     "title": "Universal Declaration of Human Rights"
    },
@@ -690,8 +746,16 @@
     "title": "Emergency Management: What to do when collections get wet; response and recovery"
    },
    {
+    "id": "F1015",
+    "title": "Conserve O Gram technical leaflet series"
+   },
+   {
     "id": "F1016",
     "title": "Milestones in the History of U.S. Foreign Relations"
+   },
+   {
+    "id": "F1018",
+    "title": "NASA History Series (over 200 books and monographs)"
    },
    {
     "id": "F1045",
@@ -856,6 +920,10 @@
     "title": "Drowning Management"
    },
    {
+    "id": "F0058",
+    "title": "Clinical Practice Guideline for the Prevention, Diagnosis, and Management of Exertional Heat Illness"
+   },
+   {
     "id": "F0061",
     "title": "Mountain Warfare and Cold Weather Operations"
    },
@@ -870,6 +938,10 @@
    {
     "id": "F0072",
     "title": "Guidelines for the management of snakebites, 2nd edition"
+   },
+   {
+    "id": "F0075",
+    "title": "Recognition and Management of Pesticide Poisonings: 6th Edition"
    },
    {
     "id": "F0076",
@@ -898,6 +970,10 @@
    {
     "id": "F0084",
     "title": "En Route Care Patient Packaging"
+   },
+   {
+    "id": "F0087",
+    "title": "National Model EMS Clinical Guidelines"
    },
    {
     "id": "F0090",
@@ -936,8 +1012,20 @@
     "title": "NWCG Standards for Wildland Fire First Aid (PMS 560) and Clinical Treatment Guidelines for Wildland Fire Medical Units ("
    },
    {
+    "id": "F0102",
+    "title": "JTS forms: Burn Resuscitation Worksheet and Flow Chart, Lund-Browder burn diagrams (adult, pediatric, infant), MASCAL/Au"
+   },
+   {
     "id": "F0103",
     "title": "Alaska Acute Frostbite Management Guidelines: Frostbite Care in Alaska 2025"
+   },
+   {
+    "id": "F0109",
+    "title": "The Ship's Medicine Chest and Medical Aid at Sea"
+   },
+   {
+    "id": "F0126",
+    "title": "VA/DoD Clinical Practice Guideline: Management of Type 2 Diabetes Mellitus"
    },
    {
     "id": "F0127",
@@ -950,6 +1038,10 @@
    {
     "id": "F0129",
     "title": "VA/DoD Clinical Practice Guideline: Management of Chronic Obstructive Pulmonary Disease"
+   },
+   {
+    "id": "F0130",
+    "title": "VA/DoD Clinical Practice Guidelines (index: 28 guidelines incl. chronic kidney disease, lipids, obesity, stroke rehabili"
    },
    {
     "id": "F0131",
@@ -986,6 +1078,10 @@
    {
     "id": "F0146",
     "title": "WHO recommendations on maternal and newborn care for a positive postnatal experience"
+   },
+   {
+    "id": "F0147",
+    "title": "VA/DoD Clinical Practice Guideline: Management of Pregnancy (with the Pregnancy 'Purple Book' for patients)"
    },
    {
     "id": "F0148",
@@ -1072,6 +1168,10 @@
     "title": "Primary ear and hearing care: training manual"
    },
    {
+    "id": "F0181",
+    "title": "Dietary Guidelines for Americans"
+   },
+   {
     "id": "F0182",
     "title": "Vitamin and mineral requirements in human nutrition"
    },
@@ -1082,6 +1182,10 @@
    {
     "id": "F0184",
     "title": "Sexually Transmitted Infections Treatment Guidelines, 2021"
+   },
+   {
+    "id": "F0185",
+    "title": "U.S. Medical Eligibility Criteria for Contraceptive Use, 2024 (with U.S. Selected Practice Recommendations for Contracep"
    },
    {
     "id": "F0186",
@@ -1192,6 +1296,10 @@
     "title": "Outbreak surveillance and response in humanitarian emergencies: WHO guidelines for EWARN implementation"
    },
    {
+    "id": "F0250",
+    "title": "Community Mitigation Guidelines to Prevent Pandemic Influenza — United States, 2017"
+   },
+   {
     "id": "F0253",
     "title": "Immunization in practice: a practical guide for health staff (2025 update)"
    },
@@ -1204,12 +1312,24 @@
     "title": "Preparation of Medical Temperature-Sensitive Products Requiring Cold Chain Management for Shipment"
    },
    {
+    "id": "F0258",
+    "title": "FDA Food Code 2026"
+   },
+   {
     "id": "F0259",
     "title": "Tri-Service Food Code"
    },
    {
+    "id": "F0264",
+    "title": "USDA Complete Guide to Home Canning"
+   },
+   {
     "id": "F0266",
     "title": "Guidelines for drinking-water quality: fourth edition incorporating the first, second and third addenda"
+   },
+   {
+    "id": "F0269",
+    "title": "Lead (including the pamphlet 'Protect Your Family from Lead in Your Home')"
    },
    {
     "id": "F0271",
@@ -1280,6 +1400,10 @@
     "title": "Are You Ready? An In-Depth Guide to Citizen Preparedness"
    },
    {
+    "id": "F0332",
+    "title": "Putting Down Roots in Earthquake Country: Your Handbook for the San Francisco Bay Region"
+   },
+   {
     "id": "F0334",
     "title": "Earthquake Safety at Home"
    },
@@ -1328,6 +1452,10 @@
     "title": "NWCG Fire Behavior Field Reference Guide"
    },
    {
+    "id": "F0375",
+    "title": "Fire Weather (PMS 425-1); NWCG Guide to Fire Weather Forecasts (PMS 425); Fire Weather Cloud Chart (PMS 438)"
+   },
+   {
     "id": "F0376",
     "title": "NWCG Wildland Urban Interface Mitigation Field Guide"
    },
@@ -1354,6 +1482,10 @@
    {
     "id": "F0384",
     "title": "Sandbagging Techniques (pamphlet) and Flood Fight Handbook"
+   },
+   {
+    "id": "F0385",
+    "title": "NWS Weather Spotter's Field Guide; Cloud Chart; Lightning Safety for Backpackers and Campers"
    },
    {
     "id": "F0387",
@@ -1400,6 +1532,10 @@
     "title": "PAG Manual: Protective Action Guides and Planning Guidance for Radiological Incidents"
    },
    {
+    "id": "F0404",
+    "title": "Guidance: Potassium Iodide as a Thyroid Blocking Agent in Radiation Emergencies"
+   },
+   {
     "id": "F0406",
     "title": "Iodine thyroid blocking: Guidelines for use in planning and responding to radiological and nuclear emergencies"
    },
@@ -1420,12 +1556,20 @@
     "title": "Expedient Shelter Construction and Occupancy Experiments"
    },
    {
+    "id": "F0413",
+    "title": "NIOSH Pocket Guide to Chemical Hazards"
+   },
+   {
     "id": "F0416",
     "title": "Medical Aspects of Chemical Warfare (Textbooks of Military Medicine); Field Management of Chemical and Biological Casual"
    },
    {
     "id": "F0418",
     "title": "Multi-Service Tactics, Techniques, and Procedures for Treatment of Chemical Warfare Agent Casualties and Conventional Mi"
+   },
+   {
+    "id": "F0419",
+    "title": "CBRN Injury Part I: Initial Response to CBRN Agents (ID 69); Part 2: Medical Management of Chemical Agent Exposure; Inha"
    },
    {
     "id": "F0420",
@@ -1504,6 +1648,10 @@
     "title": "Crop Production Handbook for Peace Corps Volunteers"
    },
    {
+    "id": "F0461",
+    "title": "Seeds Toolkit (Module 1 Small-scale seed enterprises; 2 Seed processing; 3 Seed quality assurance; 4 Regulatory framewor"
+   },
+   {
     "id": "F0463",
     "title": "Manage Insects on Your Farm: A Guide to Ecological Strategies"
    },
@@ -1520,6 +1668,10 @@
     "title": "Irrigation Principles and Practices"
    },
    {
+    "id": "F0468",
+    "title": "National Agroforestry Center publications: Agroforestry Notes, Working Trees information sheets and brochures, Inside Ag"
+   },
+   {
     "id": "F0470",
     "title": "Orchard Management: Horticultural Practices for Peace Corps Volunteers"
    },
@@ -1532,6 +1684,10 @@
     "title": "Agricultural Development Workers Training Manual, Volume IV: Livestock"
    },
    {
+    "id": "F0475",
+    "title": "Small-scale poultry production: technical guide"
+   },
+   {
     "id": "F0476",
     "title": "Practical Poultry Raising"
    },
@@ -1542,6 +1698,10 @@
    {
     "id": "F0478",
     "title": "Grazing and Rangeland Development for Livestock Production: A Handbook for Volunteers"
+   },
+   {
+    "id": "F0481",
+    "title": "Grade 'A' Pasteurized Milk Ordinance"
    },
    {
     "id": "F0487",
@@ -1564,6 +1724,14 @@
     "title": "Small Farm Grain Storage"
    },
    {
+    "id": "F0503",
+    "title": "Dietary Guidelines for Americans, 2025-2030"
+   },
+   {
+    "id": "F0505",
+    "title": "FoodData Central downloadable data: Foundation Foods and SR Legacy"
+   },
+   {
     "id": "F0507",
     "title": "Rural structures in the tropics: design and development"
    },
@@ -1572,8 +1740,24 @@
     "title": "Animal Traction"
    },
    {
+    "id": "F0510",
+    "title": "U.S. Climate Normals 1991-2020: Annual/Seasonal normals (freeze-date probabilities at 16, 20, 24, 28, 32 and 36 F; growi"
+   },
+   {
     "id": "F0512",
     "title": "Army Field Feeding and Class I Operations"
+   },
+   {
+    "id": "F0514",
+    "title": "Fish and Fishery Products Hazards and Controls Guidance"
+   },
+   {
+    "id": "F0516",
+    "title": "FSIS Cooking Guideline for Meat and Poultry Products (Revised Appendix A); FSIS Stabilization Guideline (Revised Appendi"
+   },
+   {
+    "id": "F0518",
+    "title": "Food Buying Guide for Child Nutrition Programs"
    },
    {
     "id": "F0519",
@@ -1582,6 +1766,10 @@
    {
     "id": "F0520",
     "title": "Nursery Manual for Native Plants: A Guide for Tribal Nurseries, Volume 1: Nursery Management"
+   },
+   {
+    "id": "F0522",
+    "title": "FAO/INFOODS food composition databases: uPulses 1.0, PulsesDM 1.0, uFiSh 1.0, PhyFoodComp 1.0 and others"
    },
    {
     "id": "F0524",
@@ -1624,6 +1812,10 @@
     "title": "Dry Kiln Operator's Manual"
    },
    {
+    "id": "F0540",
+    "title": "Preservation Briefs 1-52"
+   },
+   {
     "id": "F0541",
     "title": "Concrete and Masonry"
    },
@@ -1650,6 +1842,10 @@
    {
     "id": "F0551",
     "title": "Plumbing, Pipe Fitting, and Sewerage"
+   },
+   {
+    "id": "F0552",
+    "title": "UFC 3-420-01 Plumbing Systems"
    },
    {
     "id": "F0556",
@@ -1718,6 +1914,22 @@
    {
     "id": "F0579",
     "title": "DOE Fundamentals Handbook: Engineering Symbology, Prints, and Drawings, Volumes 1 and 2"
+   },
+   {
+    "id": "F0581",
+    "title": "Taking Shelter from the Storm: Building or Installing a Safe Room for Your Home"
+   },
+   {
+    "id": "F0583",
+    "title": "Homebuilders' Guide to Earthquake-Resistant Design and Construction"
+   },
+   {
+    "id": "F0584",
+    "title": "Home Builder's Guide to Coastal Construction (technical fact sheet series)"
+   },
+   {
+    "id": "F0587",
+    "title": "Builder's Guide to Construction in Wildfire Zones"
    },
    {
     "id": "F0588",
@@ -1844,6 +2056,10 @@
     "title": "Grounding Techniques for Tactical Equipment and Systems"
    },
    {
+    "id": "F0637",
+    "title": "Grounding, Bonding, and Shielding for Electronic Equipments and Facilities (Volume 1 Basic Theory, Volume 2 Applications"
+   },
+   {
     "id": "F0639",
     "title": "United States Electricity Industry Primer"
    },
@@ -1920,8 +2136,20 @@
     "title": "47 CFR Part 15: Radio Frequency Devices (section 15.247, operation in 902 to 928 MHz)"
    },
    {
+    "id": "F0672",
+    "title": "NIST Time and Frequency Services"
+   },
+   {
+    "id": "F0673",
+    "title": "NIST Time and Frequency Radio Stations: WWV, WWVH, and WWVB"
+   },
+   {
     "id": "F0679",
     "title": "Cable and Wire Systems Handbook"
+   },
+   {
+    "id": "F0684",
+    "title": "Care and Handling of CDs and DVDs: A Guide for Librarians and Archivists"
    },
    {
     "id": "F0685",
@@ -1956,8 +2184,16 @@
     "title": "Fastener Design Manual"
    },
    {
+    "id": "F0704",
+    "title": "Handtools for Trail Work: 2005 Edition"
+   },
+   {
     "id": "F0705",
     "title": "An Ax to Grind: A Practical Ax Manual"
+   },
+   {
+    "id": "F0706",
+    "title": "Crosscut Saw Manual; and Saws That Sing: A Guide to Using Crosscut Saws"
    },
    {
     "id": "F0712",
@@ -1974,6 +2210,10 @@
    {
     "id": "F0720",
     "title": "GPO Style Manual: An Official Guide to the Form and Style of Federal Government Publishing"
+   },
+   {
+    "id": "F0724",
+    "title": "Mineral Commodity Summaries 2026"
    },
    {
     "id": "F0727",
@@ -1996,8 +2236,20 @@
     "title": "A Collector's Guide to Rock, Mineral, and Fossil Localities of Utah"
    },
    {
+    "id": "F0734",
+    "title": "The International System of Units (SI) - Conversion Factors for General Use (with SP 365 Metric Conversion Card, 2024)"
+   },
+   {
+    "id": "F0736",
+    "title": "The International System of Units (SI), 2019 Edition"
+   },
+   {
     "id": "F0737",
     "title": "Guide for the Use of the International System of Units (SI)"
+   },
+   {
+    "id": "F0738",
+    "title": "NIST Handbook 44: Specifications, Tolerances, and Other Technical Requirements for Weighing and Measuring Devices"
    },
    {
     "id": "F0739",
@@ -2020,6 +2272,10 @@
     "title": "The Warrior Ethos and Soldier Combat Skills"
    },
    {
+    "id": "F0757",
+    "title": "World Magnetic Model 2025 (coefficients, declination maps, report)"
+   },
+   {
     "id": "F0759",
     "title": "Global Positioning System Standard Positioning Service Performance Standard"
    },
@@ -2038,6 +2294,10 @@
    {
     "id": "F0775",
     "title": "Petroleum Supply Operations"
+   },
+   {
+    "id": "F0779",
+    "title": "Aviation Weather Handbook"
    },
    {
     "id": "F0782",
@@ -2060,6 +2320,10 @@
     "title": "The Air Almanac"
    },
    {
+    "id": "F0787",
+    "title": "Light List (seven volumes) with Color Aids to Navigation insert, and 'U.S. Aids to Navigation System' booklet"
+   },
+   {
     "id": "F0793",
     "title": "Worldwide Marine Radiofacsimile Broadcast Schedules"
    },
@@ -2068,8 +2332,20 @@
     "title": "Federal Meteorological Handbook No. 1: Surface Weather Observations and Reports"
    },
    {
+    "id": "F0804",
+    "title": "NWS Observing Handbook No. 1: Marine Surface Weather Observations"
+   },
+   {
+    "id": "F0807",
+    "title": "Comparative Climatic Data (CCD)"
+   },
+   {
     "id": "F0819",
     "title": "Ground Water and Surface Water: A Single Resource"
+   },
+   {
+    "id": "F0820",
+    "title": "Understanding Tides (Steacy Dopp Hicks)"
    },
    {
     "id": "F0832",
@@ -2088,8 +2364,16 @@
     "title": "Divisions of Geologic Time: Major Chronostratigraphic and Geochronologic Units"
    },
    {
+    "id": "F0838",
+    "title": "Discharge Measurements at Gaging Stations"
+   },
+   {
     "id": "F0842",
     "title": "U.S. Standard Atmosphere, 1976"
+   },
+   {
+    "id": "F0845",
+    "title": "Weather Spotter's Field Guide"
    },
    {
     "id": "F0846",
@@ -2104,8 +2388,28 @@
     "title": "Put Reading First: The Research Building Blocks for Teaching Children to Read. Kindergarten Through Grade 3 (Armbruster,"
    },
    {
+    "id": "F0849",
+    "title": "WWC Practice Guide: Foundational Skills to Support Reading for Understanding in Kindergarten Through 3rd Grade"
+   },
+   {
+    "id": "F0850",
+    "title": "WWC Practice Guide: Improving Reading Comprehension in Kindergarten Through 3rd Grade"
+   },
+   {
+    "id": "F0851",
+    "title": "WWC Practice Guide: Providing Reading Interventions for Students in Grades 4-9"
+   },
+   {
     "id": "F0852",
     "title": "WWC Practice Guide: Improving Adolescent Literacy: Effective Classroom and Intervention Practices"
+   },
+   {
+    "id": "F0853",
+    "title": "WWC Practice Guide: Teaching Elementary School Students to Be Effective Writers"
+   },
+   {
+    "id": "F0854",
+    "title": "WWC Practice Guide: Teaching Secondary Students to Write Effectively"
    },
    {
     "id": "F0855",
@@ -2116,8 +2420,40 @@
     "title": "Applying Research in Reading Instruction for Adults: First Steps for Teachers (Susan McShane)"
    },
    {
+    "id": "F0859",
+    "title": "WWC Practice Guide: Preparing Young Children for School"
+   },
+   {
+    "id": "F0860",
+    "title": "WWC Practice Guide: Teacher-Delivered Behavioral Interventions in Grades K-5"
+   },
+   {
     "id": "F0861",
     "title": "Nonformal Education Manual"
+   },
+   {
+    "id": "F0866",
+    "title": "Facts for Life"
+   },
+   {
+    "id": "F0868",
+    "title": "WWC Practice Guide: Teaching Math to Young Children"
+   },
+   {
+    "id": "F0869",
+    "title": "WWC Practice Guide: Assisting Students Struggling with Mathematics: Intervention in the Elementary Grades"
+   },
+   {
+    "id": "F0870",
+    "title": "WWC Practice Guide: Developing Effective Fractions Instruction for Kindergarten Through 8th Grade"
+   },
+   {
+    "id": "F0871",
+    "title": "WWC Practice Guide: Improving Mathematical Problem Solving in Grades 4 Through 8"
+   },
+   {
+    "id": "F0872",
+    "title": "WWC Practice Guide: Teaching Strategies for Improving Algebra Knowledge in Middle and High School Students"
    },
    {
     "id": "F0873",
@@ -2136,6 +2472,10 @@
     "title": "DOE Fundamentals Handbook: Chemistry (2 volumes)"
    },
    {
+    "id": "F0881",
+    "title": "Periodic Table of the Elements"
+   },
+   {
     "id": "F0886",
     "title": "Climate Literacy: The Essential Principles of Climate Science"
    },
@@ -2148,6 +2488,10 @@
     "title": "The International System of Units (SI)"
    },
    {
+    "id": "F0889",
+    "title": "The International System of Units (SI Brochure)"
+   },
+   {
     "id": "F0890",
     "title": "Guidelines for Evaluating and Expressing the Uncertainty of NIST Measurement Results"
    },
@@ -2156,12 +2500,24 @@
     "title": "American Sign Language (fact sheet)"
    },
    {
+    "id": "F0898",
+    "title": "WWC Practice Guide: Teaching Academic Content and Literacy to English Learners in Elementary and Middle School"
+   },
+   {
     "id": "F0899",
     "title": "Teaching English as a Foreign Language to Large, Multilevel Classes"
    },
    {
+    "id": "F0906",
+    "title": "GPO Style Manual"
+   },
+   {
     "id": "F0910",
     "title": "The Air Almanac (annual; whole edition free to download)"
+   },
+   {
+    "id": "F0912",
+    "title": "The Constitution of the United States of America: Analysis and Interpretation (Constitution Annotated), with 2024 Supple"
    },
    {
     "id": "F0914",
@@ -2170,6 +2526,10 @@
    {
     "id": "F0917",
     "title": "The Constitution of the United States with Index and the Declaration of Independence, Pocket Edition"
+   },
+   {
+    "id": "F0918",
+    "title": "How Our Laws Are Made"
    },
    {
     "id": "F0919",
@@ -2188,6 +2548,10 @@
     "title": "Federal Rules of Civil Procedure"
    },
    {
+    "id": "F0927",
+    "title": "Benchbook for U.S. District Court Judges"
+   },
+   {
     "id": "F0928",
     "title": "Manual for Courts-Martial, United States (2024 Edition)"
    },
@@ -2198,6 +2562,10 @@
    {
     "id": "F0933",
     "title": "Constitution, Jefferson's Manual, and Rules of the House of Representatives, One Hundred Nineteenth Congress"
+   },
+   {
+    "id": "F0934",
+    "title": "Riddick's Senate Procedure: Precedents and Practices"
    },
    {
     "id": "F0936",
@@ -2238,6 +2606,10 @@
    {
     "id": "F0948",
     "title": "Command and Control"
+   },
+   {
+    "id": "F0949",
+    "title": "The Army: A Primer to Our Profession of Arms"
    },
    {
     "id": "F0950",
@@ -2332,6 +2704,10 @@
     "title": "Law Enforcement Investigations, Volume I (published with Change 1)"
    },
    {
+    "id": "F0983",
+    "title": "Legal Training Handbook 2026 and Legal Training Reference Book 2026"
+   },
+   {
     "id": "F0985",
     "title": "National Standards for Law Enforcement De-escalation Training"
    },
@@ -2364,6 +2740,10 @@
     "title": "The Fed Explained: What the Central Bank Does"
    },
    {
+    "id": "F0999",
+    "title": "Starting a Business and Keeping Records"
+   },
+   {
     "id": "F1001",
     "title": "NIST Handbook 44: Specifications, Tolerances and Other Technical Requirements for Weighing and Measuring Devices"
    },
@@ -2380,6 +2760,10 @@
     "title": "Specifications for Descriptions of Land"
    },
    {
+    "id": "F1014",
+    "title": "NPS Museum Handbook, Part I Museum Collections; Part II Museum Records; Part III Museum Collections Use"
+   },
+   {
     "id": "F1019",
     "title": "Drill and Ceremonies"
    },
@@ -2392,6 +2776,10 @@
     "title": "Religious Affairs"
    },
    {
+    "id": "F1023",
+    "title": "Camp Management Toolkit"
+   },
+   {
     "id": "F1024",
     "title": "Civil Affairs Support to Populace and Resources Control (published with Change 1)"
    },
@@ -2402,6 +2790,10 @@
    {
     "id": "F1026",
     "title": "Civil Affairs Operations"
+   },
+   {
+    "id": "F1028",
+    "title": "O*NET Database"
    },
    {
     "id": "F1031",
@@ -2426,6 +2818,10 @@
    {
     "id": "F1037",
     "title": "Field Manual for Mental Health and Human Service Workers in Major Disasters"
+   },
+   {
+    "id": "F1040",
+    "title": "Government Auditing Standards: 2024 Revision (the Yellow Book)"
    },
    {
     "id": "F1044",
@@ -2456,6 +2852,10 @@
     "title": "Common disease conditions diagnosed in smallholder and pet pigs"
    },
    {
+    "id": "GF-fda-bad-bug-book-2e",
+    "title": "Bad Bug Book: Handbook of Foodborne Pathogenic Microorganisms and Natural Toxins, Second Edition"
+   },
+   {
     "id": "GF-fema-477-food-water",
     "title": "Food and Water in an Emergency (FEMA 477)"
    },
@@ -2470,6 +2870,10 @@
    {
     "id": "GF-ifrc-first-aid-guidelines",
     "title": "IFRC International First Aid, Resuscitation and Education Guidelines"
+   },
+   {
+    "id": "GF-kstate-ep71-processing-farm-raised-poultry",
+    "title": "Processing Farm-Raised Poultry"
    },
    {
     "id": "GF-kstate-mf2176-deer-field-to-table",
@@ -2680,6 +3084,26 @@
     "title": "Alaska wild berry fact sheets (14 species, e.g., Wild Strawberries)"
    },
    {
+    "id": "GF-uf-edis-ep648-poisonous-landscape-plants",
+    "title": "Common Poisonous Landscape Plant Species in Florida"
+   },
+   {
+    "id": "GF-uf-edis-pp324-green-spore-poison-parasol",
+    "title": "The Green-Spore Poison Parasol Mushroom, Chlorophyllum molybdites"
+   },
+   {
+    "id": "GF-uf-edis-ps044-common-poultry-diseases",
+    "title": "Common Poultry Diseases"
+   },
+   {
+    "id": "GF-uf-edis-vm272-small-ruminant-husbandry",
+    "title": "Foundational Small Ruminant Management and Husbandry"
+   },
+   {
+    "id": "GF-uf-edis-vm275-first-aid-horse-owners",
+    "title": "First Aid for Horse Owners"
+   },
+   {
     "id": "GF-uky-id108-kentucky-beef-book",
     "title": "The Kentucky Beef Book"
    },
@@ -2726,6 +3150,10 @@
    {
     "id": "GF-where-there-is-no-animal-doctor",
     "title": "Where There Is No Animal Doctor (M. Birmingham and P. Quesenberry)"
+   },
+   {
+    "id": "GF-who-icope-handbook-2",
+    "title": "Integrated care for older people (ICOPE): guidance for person-centred assessment and pathways in primary care, second ed"
    },
    {
     "id": "GF-wwc-foundational-reading-k3",
@@ -2792,18 +3220,8 @@
     "why": "page-error: HTTP 504"
    },
    {
-    "id": "C0028",
-    "title": "National Wildlife Refuge System: 2026–2027 Station-Specific Hunting and Sport Fishing Regulations",
-    "why": "link check: blocked"
-   },
-   {
     "id": "C0030",
     "title": "Animal Emergencies – Resources & Guidance",
-    "why": "link check: blocked"
-   },
-   {
-    "id": "C0031",
-    "title": "Protecting Livestock During a Disaster",
     "why": "link check: blocked"
    },
    {
@@ -2922,11 +3340,6 @@
     "why": "link check: blocked"
    },
    {
-    "id": "F0087",
-    "title": "National Model EMS Clinical Guidelines",
-    "why": "link check: blocked"
-   },
-   {
     "id": "F0088",
     "title": "National Guideline for the Field Triage of Injured Patients",
     "why": "link check: blocked"
@@ -2944,7 +3357,7 @@
    {
     "id": "F0113",
     "title": "Primary Clinical Care Manual (PCCM)",
-    "why": "link check: blocked"
+    "why": "fetch-error: HTTP 403"
    },
    {
     "id": "F0115",
@@ -2997,6 +3410,11 @@
     "why": "fetch-error: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] ce"
    },
    {
+    "id": "F0163",
+    "title": "Treatment Improvement Protocols (TIPs), e.g. TIP 45 Detoxification and Substance Abuse Treatment; TIP 63 Medications for",
+    "why": "fetch-error: HTTP 403"
+   },
+   {
     "id": "F0165",
     "title": "WHO Surgical Safety Checklist (and implementation manual)",
     "why": "bad-file: Failed to load document (PDFium: Data format error)."
@@ -3007,23 +3425,8 @@
     "why": "fetch-error: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] ce"
    },
    {
-    "id": "F0185",
-    "title": "U.S. Medical Eligibility Criteria for Contraceptive Use, 2024 (with U.S. Selected Practice Recommendations for Contracep",
-    "why": "link check: blocked"
-   },
-   {
-    "id": "F0188",
-    "title": "NIA Health Topics A-Z (caregiving, dementia, falls, end of life, advance care planning)",
-    "why": "page-error: HTTP 405"
-   },
-   {
     "id": "F0198",
     "title": "Water (Ready.gov) and 'Food and Water in an Emergency'",
-    "why": "link check: blocked"
-   },
-   {
-    "id": "F0199",
-    "title": "Household Water Treatment; Safe Water Storage (Global WASH)",
     "why": "link check: blocked"
    },
    {
@@ -3094,11 +3497,6 @@
    {
     "id": "F0247",
     "title": "The CDC Field Epidemiology Manual (online chapters)",
-    "why": "link check: blocked"
-   },
-   {
-    "id": "F0250",
-    "title": "Community Mitigation Guidelines to Prevent Pandemic Influenza — United States, 2017",
     "why": "link check: blocked"
    },
    {
@@ -3262,11 +3660,6 @@
     "why": "link check: blocked"
    },
    {
-    "id": "F0413",
-    "title": "NIOSH Pocket Guide to Chemical Hazards",
-    "why": "link check: blocked"
-   },
-   {
     "id": "F0415",
     "title": "Chemical Emergencies (How to Respond; Shelter in Place; Chemical Fact Sheets)",
     "why": "link check: blocked"
@@ -3285,16 +3678,6 @@
     "id": "F0431",
     "title": "Multi-Service Tactics, Techniques, and Procedures for CBRN Contamination Mitigation",
     "why": "fetch-error: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] ce"
-   },
-   {
-    "id": "F0434",
-    "title": "Respiratory Protection (overview; Small Entity Compliance Guide for the Respiratory Protection Standard, OSHA 3384; Seve",
-    "why": "page-error: HTTP 403"
-   },
-   {
-    "id": "F0436",
-    "title": "OSHA QuickCards (one-page hazard cards, e.g. amputations, animal rescuer, farm vehicles; full list on the page)",
-    "why": "page-error: HTTP 403"
    },
    {
     "id": "F0444",
@@ -3322,16 +3705,6 @@
     "why": "link check: blocked"
    },
    {
-    "id": "F0480",
-    "title": "Defend the Flock Resource Center (biosecurity checklists, Biosecurity Workbook, avian influenza factsheet, toolkit)",
-    "why": "link check: blocked"
-   },
-   {
-    "id": "F0494",
-    "title": "Jerky and Food Safety",
-    "why": "link check: blocked"
-   },
-   {
     "id": "F0495",
     "title": "Smoking Meat and Poultry",
     "why": "link check: blocked"
@@ -3339,11 +3712,6 @@
    {
     "id": "F0502",
     "title": "Ready.gov: Food",
-    "why": "link check: blocked"
-   },
-   {
-    "id": "F0503",
-    "title": "Dietary Guidelines for Americans, 2025-2030",
     "why": "link check: blocked"
    },
    {
@@ -3362,21 +3730,6 @@
     "why": "link check: blocked"
    },
    {
-    "id": "F0516",
-    "title": "FSIS Cooking Guideline for Meat and Poultry Products (Revised Appendix A); FSIS Stabilization Guideline (Revised Appendi",
-    "why": "link check: blocked"
-   },
-   {
-    "id": "F0517",
-    "title": "Soil Quality Test Kit Guide",
-    "why": "link check: server error"
-   },
-   {
-    "id": "F0518",
-    "title": "Food Buying Guide for Child Nutrition Programs",
-    "why": "page-error: HTTP 403"
-   },
-   {
     "id": "F0526",
     "title": "Grades and Standards (US grade standards for fruits, vegetables, grain, meat, poultry, eggs, dairy, cotton, wool and mor",
     "why": "page-error: HTTP 403"
@@ -3385,6 +3738,11 @@
     "id": "F0529",
     "title": "Yearbook of Agriculture series, 1894-1992 (rebuild-relevant volumes per hint: Soils and Men 1938; Climate and Man 1941; ",
     "why": "link check: error"
+   },
+   {
+    "id": "F0536",
+    "title": "The Rehab Guide, Volumes 1-9 (Foundations; Exterior Walls; Roofs; Windows and Doors; Partitions, Ceilings, Floors and St",
+    "why": "bad-file: empty response"
    },
    {
     "id": "F0539",
@@ -3397,14 +3755,14 @@
     "why": "link check: gone"
    },
    {
+    "id": "F0559",
+    "title": "Fireplaces and Chimneys (Farmers' Bulletin 1889); and Use of Logs and Poles in Farm Construction (Farmers' Bulletin 1660",
+    "why": "fetch-error: HTTP 502"
+   },
+   {
     "id": "F0571",
     "title": "Timber Bridges: Design, Construction, Inspection, and Maintenance",
     "why": "link check: server error"
-   },
-   {
-    "id": "F0574",
-    "title": "Weight Handling Program Management (NAVFAC P-307)",
-    "why": "link check: blocked"
    },
    {
     "id": "F0575",
@@ -3417,29 +3775,9 @@
     "why": "fetch-error: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] ce"
    },
    {
-    "id": "F0581",
-    "title": "Taking Shelter from the Storm: Building or Installing a Safe Room for Your Home",
-    "why": "link check: blocked"
-   },
-   {
-    "id": "F0582",
-    "title": "Safe Rooms for Tornadoes and Hurricanes: Guidance for Community and Residential Safe Rooms",
-    "why": "link check: blocked"
-   },
-   {
-    "id": "F0583",
-    "title": "Homebuilders' Guide to Earthquake-Resistant Design and Construction",
-    "why": "link check: blocked"
-   },
-   {
-    "id": "F0584",
-    "title": "Home Builder's Guide to Coastal Construction (technical fact sheet series)",
-    "why": "link check: blocked"
-   },
-   {
     "id": "F0585",
     "title": "Coastal Construction Manual: Principles and Practices of Planning, Siting, Designing, Constructing, and Maintaining Resi",
-    "why": "link check: blocked"
+    "why": "fetch-error: HTTP 403"
    },
    {
     "id": "F0586",
@@ -3447,9 +3785,9 @@
     "why": "link check: blocked"
    },
    {
-    "id": "F0587",
-    "title": "Builder's Guide to Construction in Wildfire Zones",
-    "why": "link check: blocked"
+    "id": "F0595",
+    "title": "Residential Rehabilitation Inspection Guide",
+    "why": "bad-file: empty response"
    },
    {
     "id": "F0608",
@@ -3497,6 +3835,11 @@
     "why": "fetch-error: HTTP 404"
    },
    {
+    "id": "F0703",
+    "title": "Use and Care of Hand Tools and Measuring Tools",
+    "why": "fetch-error: HTTP 403"
+   },
+   {
     "id": "F0713",
     "title": "Clothing and Clothing Construction guides (C-series): Sewing Machine Maintenance (C-102), Sewing Shortcuts (C-104), Chec",
     "why": "link check: error"
@@ -3517,14 +3860,14 @@
     "why": "link check: blocked"
    },
    {
-    "id": "F0742",
-    "title": "Trenching and Excavation (topic page; 29 CFR 1926.650-.652; QuickCard OSHA 3243; Alert OSHA 3971)",
-    "why": "page-error: HTTP 403"
-   },
-   {
     "id": "F0745",
     "title": "Simple Solutions: Ergonomics for Construction Workers",
     "why": "link check: blocked"
+   },
+   {
+    "id": "F0748",
+    "title": "Department of Defense Design Criteria Standard: Human Engineering",
+    "why": "bad-file: an HTML page, not the file"
    },
    {
     "id": "F0751",
@@ -3552,11 +3895,6 @@
     "why": "page-error: HTTP 403"
    },
    {
-    "id": "F0779",
-    "title": "Aviation Weather Handbook",
-    "why": "page-error: HTTP 403"
-   },
-   {
     "id": "F0780",
     "title": "Acceptable Methods, Techniques, and Practices — Aircraft Inspection and Repair",
     "why": "page-error: HTTP 403"
@@ -3565,11 +3903,6 @@
     "id": "F0781",
     "title": "Special Forces Use of Pack Animals",
     "why": "fetch-error: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] ce"
-   },
-   {
-    "id": "F0787",
-    "title": "Light List (seven volumes) with Color Aids to Navigation insert, and 'U.S. Aids to Navigation System' booklet",
-    "why": "page-error: HTTP 403"
    },
    {
     "id": "F0789",
@@ -3599,11 +3932,6 @@
    {
     "id": "F0857",
     "title": "Resources for Educational Programs (adult citizenship education)",
-    "why": "link check: blocked"
-   },
-   {
-    "id": "F0863",
-    "title": "Learn the Signs. Act Early. Milestone Checklists (2 months to 5 years) and Milestone Moments booklet",
     "why": "link check: blocked"
    },
    {
@@ -3637,11 +3965,6 @@
     "why": "link check: blocked"
    },
    {
-    "id": "F0930",
-    "title": "Local Government Handbook",
-    "why": "link check: blocked"
-   },
-   {
     "id": "F0959",
     "title": "Protocols Additional to the Geneva Conventions of 12 August 1949 (Protocol I and Protocol II), 1977",
     "why": "link check: blocked"
@@ -3667,11 +3990,6 @@
     "why": "fetch-error: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] ce"
    },
    {
-    "id": "F0983",
-    "title": "Legal Training Handbook 2026 and Legal Training Reference Book 2026",
-    "why": "link check: blocked"
-   },
-   {
     "id": "F0986",
     "title": "Guiding Principles for Stabilization and Reconstruction",
     "why": "bad-file: Failed to load document (PDFium: Data format error)."
@@ -3680,11 +3998,6 @@
     "id": "F0990",
     "title": "Children and School Preparedness: Helping Children Cope with a Disaster",
     "why": "link check: blocked"
-   },
-   {
-    "id": "F0997",
-    "title": "Economic Education (Page One Economics; FederalReserveEducation.org lessons)",
-    "why": "link check: error"
    },
    {
     "id": "F1000",
@@ -3722,21 +4035,6 @@
     "why": "link check: blocked"
    },
    {
-    "id": "F1039",
-    "title": "NCHS Instruction Manuals for vital statistics (Part 2a Classifying the Underlying Cause-of-Death, ICD-10; Part 2b Multip",
-    "why": "link check: blocked"
-   },
-   {
-    "id": "F1040",
-    "title": "Government Auditing Standards: 2024 Revision (the Yellow Book)",
-    "why": "link check: blocked"
-   },
-   {
-    "id": "F1041",
-    "title": "CALL handbooks, public-release titles (e.g. 15-06 MDMP Lessons and Best Practices; 15-02 Leader's Guide to Team Building",
-    "why": "link check: blocked"
-   },
-   {
     "id": "GF-cdc-bioterrorism-agent-pages",
     "title": "CDC disease pages for bioterrorism agents: anthrax, plague, tularemia, botulism, viral hemorrhagic fevers (smallpox page",
     "why": "link check: blocked"
@@ -3762,776 +4060,1018 @@
     "why": "link check: error"
    }
   ],
-  "find-file": [
+  "downloaded-check": [
    {
     "id": "C0022",
     "title": "United States Coast Pilot",
-    "why": "unclear"
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "C0038",
-    "title": "Silviculture",
-    "why": "no-pdf-link"
+    "id": "C0031",
+    "title": "Protecting Livestock During a Disaster",
+    "why": "edition not found in the pages read; 0.1 MB against about 0.8 MB"
    },
    {
     "id": "C0041",
     "title": "Clinical Practice Guidelines (CPGs)",
-    "why": "unclear"
-   },
-   {
-    "id": "C0059",
-    "title": "Learning Resources",
-    "why": "unclear"
+    "why": "edition not found in the pages read"
    },
    {
     "id": "C0065",
     "title": "Drinking Water and Wastewater Resilience",
-    "why": "no-pdf-link"
+    "why": "edition not found in the pages read"
    },
    {
     "id": "F0010",
     "title": "Tactical Combat Casualty Care (TCCC) Guidelines",
-    "why": "unclear"
+    "why": "0.3 MB against about 2.0 MB"
    },
    {
-    "id": "F0058",
-    "title": "Clinical Practice Guideline for the Prevention, Diagnosis, and Management of Exertional Heat Illness",
-    "why": "no-pdf-link"
+    "id": "F0014",
+    "title": "Emergency War Surgery, 5th Edition (Fifth United States Revision)",
+    "why": "27.3 MB against about 4.2 MB"
    },
    {
-    "id": "F0075",
-    "title": "Recognition and Management of Pesticide Poisonings: 6th Edition",
-    "why": "unclear"
+    "id": "F0015",
+    "title": "Combat Medic Specialist Fieldcraft: Fieldcraft II (Part 3 of a 3 Part Series)",
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0085",
-    "title": "Triage Guidelines: START Adult Triage Algorithm; JumpSTART (children); SALT; Scarce Resources Triage Tool",
-    "why": "unclear"
+    "id": "F0016",
+    "title": "Combat Casualty Care: Lessons Learned from OEF and OIF",
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0102",
-    "title": "JTS forms: Burn Resuscitation Worksheet and Flow Chart, Lund-Browder burn diagrams (adult, pediatric, infant), MASCAL/Au",
-    "why": "unclear"
+    "id": "F0023",
+    "title": "Guidelines for essential trauma care",
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0109",
-    "title": "The Ship's Medicine Chest and Medical Aid at Sea",
-    "why": "unclear"
+    "id": "F0025",
+    "title": "Prolonged Care",
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0110",
-    "title": "International Medical Guide for Ships, including the ship's medicine chest",
-    "why": "unclear"
+    "id": "F0059",
+    "title": "Medical Aspects of Harsh Environments, Volume 1 (hot and cold environments)",
+    "why": "edition not found in the pages read; 8.0 MB against about 60.0 MB"
+   },
+   {
+    "id": "F0060",
+    "title": "Medical Aspects of Harsh Environments, Volume 2 (mountain and special environments incl. diving medicine)",
+    "why": "edition not found in the pages read; 8.8 MB against about 60.0 MB"
+   },
+   {
+    "id": "F0081",
+    "title": "Military Dermatology",
+    "why": "edition not found in the pages read; 279.2 MB against about 40.0 MB"
+   },
+   {
+    "id": "F0086",
+    "title": "Emergency War Surgery, 5th Edition - Chapter 3 Mass Casualty and Triage; Chapter 4 Aeromedical Evacuation",
+    "why": "27.3 MB against about 1.0 MB"
+   },
+   {
+    "id": "F0111",
+    "title": "Fundamentals of Military Medicine",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "F0112",
+    "title": "US Army Physician Assistant Handbook",
+    "why": "edition not found in the pages read"
    },
    {
     "id": "F0118",
     "title": "Immunisation against infectious disease (The Green Book)",
-    "why": "no-pdf-link"
+    "why": "edition not found in the pages read; 8.1 MB against about 40.0 MB"
    },
    {
-    "id": "F0126",
-    "title": "VA/DoD Clinical Practice Guideline: Management of Type 2 Diabetes Mellitus",
-    "why": "unclear"
-   },
-   {
-    "id": "F0130",
-    "title": "VA/DoD Clinical Practice Guidelines (index: 28 guidelines incl. chronic kidney disease, lipids, obesity, stroke rehabili",
-    "why": "no-source-page"
-   },
-   {
-    "id": "F0132",
-    "title": "DailyMed — FDA drug labels (Structured Product Labeling), full releases",
-    "why": "not looked at"
+    "id": "F0120",
+    "title": "WHO guidelines for malaria",
+    "why": "edition not found in the pages read"
    },
    {
     "id": "F0137",
     "title": "Expiration Dating Extension (Shelf-Life Extension Program, doxycycline, potassium iodide, Tamiflu, auto-injectors, nalox",
-    "why": "unclear"
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0147",
-    "title": "VA/DoD Clinical Practice Guideline: Management of Pregnancy (with the Pregnancy 'Purple Book' for patients)",
-    "why": "unclear"
+    "id": "F0139",
+    "title": "Dietary Supplement Fact Sheets (Health Professional and Consumer versions; vitamins, minerals, botanicals)",
+    "why": "edition not found in the pages read; 0.2 MB against about 40.0 MB"
    },
    {
-    "id": "F0153",
-    "title": "NIDCR Health Info (27 oral health topics) and publications",
-    "why": "no-pdf-link"
-   },
-   {
-    "id": "F0155",
-    "title": "NIMH Health Topics and free brochures and fact sheets",
-    "why": "no-pdf-link"
-   },
-   {
-    "id": "F0163",
-    "title": "Treatment Improvement Protocols (TIPs), e.g. TIP 45 Detoxification and Substance Abuse Treatment; TIP 63 Medications for",
-    "why": "no-source-page"
-   },
-   {
-    "id": "F0181",
-    "title": "Dietary Guidelines for Americans",
-    "why": "no-source-page"
-   },
-   {
-    "id": "F0192",
-    "title": "Management of Dead Bodies after Disasters: A Field Manual for First Responders",
-    "why": "no-pdf-link"
+    "id": "F0168",
+    "title": "Hospital Corpsman (Rate Training Manual)",
+    "why": "edition not found in the pages read"
    },
    {
     "id": "F0195",
     "title": "Approved Drug Products with Therapeutic Equivalence Evaluations (Orange Book)",
-    "why": "no-pdf-link"
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "F0197",
+    "title": "WHO Child Growth Standards: arm circumference-for-age, weight-for-length/height, weight-for-age, length/height-for-age (",
+    "why": "edition not found in the pages read"
    },
    {
     "id": "F0200",
     "title": "Emergency Disinfection of Drinking Water",
-    "why": "unclear"
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0204",
-    "title": "Technical Notes on Drinking-water, Sanitation and Hygiene in Emergencies (15 notes)",
-    "why": "unclear"
+    "id": "F0202",
+    "title": "Water Treatment While Hiking, Camping, and Traveling (handout)",
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0212",
-    "title": "Water-Well Drilling Operations",
-    "why": "unclear"
+    "id": "F0210",
+    "title": "Ponds — Planning, Design, Construction",
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0223",
-    "title": "A guide to the development of on-site sanitation (R. Franceys, J. Pickford, R. Reed)",
-    "why": "unclear"
+    "id": "F0219",
+    "title": "Sanitary Control and Surveillance of Water Supplies at Fixed Installations",
+    "why": "0.6 MB against about 3.0 MB"
    },
    {
-    "id": "F0258",
-    "title": "FDA Food Code 2026",
-    "why": "no-pdf-link"
+    "id": "F0229",
+    "title": "Field Hygiene and Sanitation",
+    "why": "0.4 MB against about 3.0 MB"
    },
    {
-    "id": "F0264",
-    "title": "USDA Complete Guide to Home Canning",
-    "why": "no-pdf-link"
+    "id": "F0234",
+    "title": "Ticks (prevention, after a tick bite) and 'Tickborne Diseases of the United States: A Reference Manual for Healthcare Pr",
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0269",
-    "title": "Lead (including the pamphlet 'Protect Your Family from Lead in Your Home')",
-    "why": "no-pdf-link"
+    "id": "F0241",
+    "title": "Technical Guide No. 26: Tick-Borne Diseases: Vector Surveillance and Control",
+    "why": "0.3 MB against about 4.0 MB"
    },
    {
-    "id": "F0288",
-    "title": "Alaska Trapping Information, including the Alaska Trappers Manual",
-    "why": "no-pdf-link"
+    "id": "F0252",
+    "title": "Waterborne Disease Outbreak Investigation Toolkit; Drinking Water Advisory Communication Toolkit",
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0289",
-    "title": "Field-to-Freezer Meat Care in Alaska; Field Dressing Big Game (gutless method)",
-    "why": "no-pdf-link"
+    "id": "F0256",
+    "title": "Kitchen Companion: Your Safe Food Handbook",
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0294",
-    "title": "Living With Bears (Safety in Bear Country; What You Should Know About Bear Spray)",
-    "why": "no-pdf-link"
+    "id": "F0257",
+    "title": "Five keys to safer food manual",
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0332",
-    "title": "Putting Down Roots in Earthquake Country: Your Handbook for the San Francisco Bay Region",
-    "why": "unclear"
+    "id": "F0275",
+    "title": "UNHCR Emergency Handbook — WASH in Emergencies",
+    "why": "edition not found in the pages read; 0.1 MB against about 1.0 MB"
+   },
+   {
+    "id": "F0276",
+    "title": "UNHCR WASH Manual: Practical Guidance for Refugee Settings",
+    "why": "1.6 MB against about 15.0 MB"
+   },
+   {
+    "id": "F0277",
+    "title": "Technical Note 9: How much water is needed in emergencies",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "F0279",
+    "title": "Disease Vector Ecology Profiles (DVEPs) - by country or region",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "F0297",
+    "title": "General Technical Report NRS-79 (believed to be the field guide to common macrofungi in eastern forests — title NOT conf",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "F0302",
+    "title": "Jungle Operations",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "F0310",
+    "title": "U.S. Coast Guard Addendum to the United States National Search and Rescue Supplement",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "F0325",
+    "title": "Hazard Information Sheets (full suite; 17 English sheets incl. earthquake, flood, hurricane, tornado, tsunami, volcano, ",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "F0335",
+    "title": "Earthquake Safety Checklist",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "F0337",
+    "title": "NTHMP Tsunami Information Guide (full guide, one-pager, postcard, small card)",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "F0342",
+    "title": "Builder's Guide to Construction in Wildfire Zones",
+    "why": "2.7 MB against about 15.0 MB"
+   },
+   {
+    "id": "F0354",
+    "title": "Safe Rooms for Tornadoes and Hurricanes: Guidance for Community and Residential Safe Rooms",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "F0362",
+    "title": "Shelter-in-Place Pictogram Guidance (March 15, 2022) and hazard sheets: Chemical, Winter storm, Hurricane, Flooding, Tor",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "F0363",
+    "title": "National Response Framework, Emergency Support Function #6 - Mass Care, Emergency Assistance, Temporary Housing, and Hum",
+    "why": "edition not found in the pages read"
    },
    {
     "id": "F0366",
     "title": "ICS Resource Center (ICS forms 201-225, ICS review document, glossary, position checklists)",
-    "why": "unclear"
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0375",
-    "title": "Fire Weather (PMS 425-1); NWCG Guide to Fire Weather Forecasts (PMS 425); Fire Weather Cloud Chart (PMS 438)",
-    "why": "unclear"
+    "id": "F0368",
+    "title": "Community Lifelines Implementation Toolkit 2.0; CPG 101 Developing and Maintaining Emergency Operations Plans; Local Ele",
+    "why": "2.8 MB against about 15.0 MB"
    },
    {
-    "id": "F0385",
-    "title": "NWS Weather Spotter's Field Guide; Cloud Chart; Lightning Safety for Backpackers and Campers",
-    "why": "unclear"
+    "id": "F0369",
+    "title": "NOAA Space Weather Scales (G, S, R) and SWPC phenomena pages (geomagnetic storms, solar flares, radiation storms)",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "F0381",
+    "title": "Field Guide for Building Stabilization and Shoring Techniques",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "F0383",
+    "title": "INSARAG Guidelines - Volume III: Operational Field Guide",
+    "why": "edition not found in the pages read"
    },
    {
     "id": "F0386",
     "title": "NWS Wind Chill Chart (with formula), Heat Index Chart, WBGT Informational Guide and Beaufort Wind Scale",
-    "why": "no-pdf-link"
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0404",
-    "title": "Guidance: Potassium Iodide as a Thyroid Blocking Agent in Radiation Emergencies",
-    "why": "no-pdf-link"
+    "id": "F0393",
+    "title": "Ready.gov Radiation Emergencies ('Get inside, stay inside, stay tuned') and Nuclear Detonation Safety flyer",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "F0397",
+    "title": "Medical Consequences of Radiological and Nuclear Weapons (Textbooks of Military Medicine)",
+    "why": "edition not found in the pages read; 4.9 MB against about 30.0 MB"
+   },
+   {
+    "id": "F0401",
+    "title": "CBRN Injury Response Part 3 (clinical practice guideline, ID 93)",
+    "why": "edition not found in the pages read"
    },
    {
     "id": "F0405",
     "title": "Potassium Iodide (KI) page: FAQs and instructions to make liquid KI from 65 mg and 130 mg tablets for children",
-    "why": "unclear"
+    "why": "edition not found in the pages read; 0.1 MB against about 1.0 MB"
    },
    {
-    "id": "F0417",
-    "title": "Medical Management Guidelines for Acute Chemical Exposures (MMGs) and ToxFAQs",
-    "why": "unclear"
+    "id": "F0411",
+    "title": "Maintaining Nutritional Adequacy During a Prolonged Food Crisis",
+    "why": "2.3 MB against about 10.0 MB"
    },
    {
-    "id": "F0419",
-    "title": "CBRN Injury Part I: Initial Response to CBRN Agents (ID 69); Part 2: Medical Management of Chemical Agent Exposure; Inha",
-    "why": "unclear"
+    "id": "F0422",
+    "title": "Planning Considerations: Hazardous Materials Incidents",
+    "why": "edition not found in the pages read; 0.5 MB against about 3.0 MB"
    },
    {
     "id": "F0433",
     "title": "PRISM: Primary Response Incident Scene Management (evidence-based guidance for disrobe and decontamination of chemical c",
-    "why": "no-pdf-link"
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0461",
-    "title": "Seeds Toolkit (Module 1 Small-scale seed enterprises; 2 Seed processing; 3 Seed quality assurance; 4 Regulatory framewor",
-    "why": "no-pdf-link"
+    "id": "F0434",
+    "title": "Respiratory Protection (overview; Small Entity Compliance Guide for the Respiratory Protection Standard, OSHA 3384; Seve",
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0468",
-    "title": "National Agroforestry Center publications: Agroforestry Notes, Working Trees information sheets and brochures, Inside Ag",
-    "why": "unclear"
+    "id": "F0436",
+    "title": "OSHA QuickCards (one-page hazard cards, e.g. amputations, animal rescuer, farm vehicles; full list on the page)",
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0469",
-    "title": "Silvics of North America",
-    "why": "no-pdf-link"
+    "id": "F0442",
+    "title": "Federal Guidance Reports No. 11, 12, 13 and 15 (dose and risk coefficients for radionuclides)",
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0475",
-    "title": "Small-scale poultry production: technical guide",
-    "why": "no-pdf-link"
+    "id": "F0451",
+    "title": "National Engineering Handbook, Part 651: Agricultural Waste Management Field Handbook",
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0481",
-    "title": "Grade 'A' Pasteurized Milk Ordinance",
-    "why": "unclear"
+    "id": "F0452",
+    "title": "Field Book for Describing and Sampling Soils",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "F0480",
+    "title": "Defend the Flock Resource Center (biosecurity checklists, Biosecurity Workbook, avian influenza factsheet, toolkit)",
+    "why": "edition not found in the pages read; 4.4 MB against about 30.0 MB"
    },
    {
     "id": "F0485",
     "title": "9 CFR Chapter III (Parts 300-599): Food Safety and Inspection Service, mandatory meat and poultry inspection, including ",
-    "why": "no-pdf-link"
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0486",
-    "title": "Beekeeping in the United States",
-    "why": "unclear"
+    "id": "F0501",
+    "title": "A Guide to Food Storage for Emergencies (booklet) and Food Storage & Packaging pages (wheat, white rice, dry beans, drie",
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0489",
-    "title": "SRAC Publications (fact sheets on catfish, tilapia, pond management, water quality, fish health)",
-    "why": "no-source-page"
+    "id": "F0513",
+    "title": "Homemaking Handbook for Village Workers in Many Countries",
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0505",
-    "title": "FoodData Central downloadable data: Foundation Foods and SR Legacy",
-    "why": "not looked at"
+    "id": "F0517",
+    "title": "Soil Quality Test Kit Guide",
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0506",
-    "title": "Human Vitamin and Mineral Requirements: Report of a joint FAO/WHO expert consultation, Bangkok, Thailand",
-    "why": "unclear"
-   },
-   {
-    "id": "F0510",
-    "title": "U.S. Climate Normals 1991-2020: Annual/Seasonal normals (freeze-date probabilities at 16, 20, 24, 28, 32 and 36 F; growi",
-    "why": "no-pdf-link"
-   },
-   {
-    "id": "F0514",
-    "title": "Fish and Fishery Products Hazards and Controls Guidance",
-    "why": "unclear"
-   },
-   {
-    "id": "F0522",
-    "title": "FAO/INFOODS food composition databases: uPulses 1.0, PulsesDM 1.0, uFiSh 1.0, PhyFoodComp 1.0 and others",
-    "why": "unclear"
+    "id": "F0523",
+    "title": "Weights, Measures, and Conversion Factors for Agricultural Commodities and Their Products",
+    "why": "0.8 MB against about 5.0 MB"
    },
    {
     "id": "F0525",
     "title": "Agricultural Statistics (annual)",
-    "why": "unclear"
+    "why": "edition not found in the pages read; 2.1 MB against about 15.0 MB"
    },
    {
-    "id": "F0536",
-    "title": "The Rehab Guide, Volumes 1-9 (Foundations; Exterior Walls; Roofs; Windows and Doors; Partitions, Ceilings, Floors and St",
-    "why": "no-pdf-link"
+    "id": "F0535",
+    "title": "Bamboo as a Building Material",
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0540",
-    "title": "Preservation Briefs 1-52",
-    "why": "unclear"
+    "id": "F0544",
+    "title": "Structural, Heat-Transfer, and Water-Permeability Properties of Five Earth-Wall Constructions",
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0548",
-    "title": "Small-scale brickmaking (Technology Series, Technical Memorandum No. 6); and Small-scale manufacture of stabilised soil ",
-    "why": "unclear"
+    "id": "F0545",
+    "title": "Handbook for Building Homes of Earth",
+    "why": "5.0 MB against about 0.8 MB"
    },
    {
     "id": "F0549",
     "title": "Preservation Tech Notes (series)",
-    "why": "unclear"
+    "why": "edition not found in the pages read; 379.4 MB against about 40.0 MB"
    },
    {
-    "id": "F0552",
-    "title": "UFC 3-420-01 Plumbing Systems",
-    "why": "no-pdf-link"
+    "id": "F0553",
+    "title": "Water Purification, Distribution and Sewage Disposal",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "F0557",
+    "title": "Appropriate Community Technology: A Training Manual",
+    "why": "edition not found in the pages read"
    },
    {
     "id": "F0558",
     "title": "Design Principles for Wood Burning Cook Stoves",
-    "why": "no-pdf-link"
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0559",
-    "title": "Fireplaces and Chimneys (Farmers' Bulletin 1889); and Use of Logs and Poles in Farm Construction (Farmers' Bulletin 1660",
-    "why": "no-source-page"
+    "id": "F0569",
+    "title": "Low-Volume Roads Engineering: Best Management Practices Field Guide",
+    "why": "187.1 MB against about 25.0 MB"
    },
    {
-    "id": "F0595",
-    "title": "Residential Rehabilitation Inspection Guide",
-    "why": "no-pdf-link"
+    "id": "F0574",
+    "title": "Weight Handling Program Management (NAVFAC P-307)",
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0609",
-    "title": "Stand-Alone Photovoltaic Systems: A Handbook of Recommended Design Practices",
-    "why": "no-pdf-link"
+    "id": "F0582",
+    "title": "Safe Rooms for Tornadoes and Hurricanes: Guidance for Community and Residential Safe Rooms",
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0637",
-    "title": "Grounding, Bonding, and Shielding for Electronic Equipments and Facilities (Volume 1 Basic Theory, Volume 2 Applications",
-    "why": "no-pdf-link"
+    "id": "F0589",
+    "title": "Earthquake Safety at Home",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "F0594",
+    "title": "Transitional Settlement and Reconstruction after Natural Disasters (field edition)",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "F0597",
+    "title": "Fences",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "F0625",
+    "title": "Lithium-ion Battery Safety",
+    "why": "edition not found in the pages read"
    },
    {
     "id": "F0638",
     "title": "UFC 3-575-01 Lightning and Static Electricity Protection Systems; UFC 3-520-01 Interior Electrical Systems; UFC 3-540-01",
-    "why": "no-pdf-link"
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0654",
-    "title": "NASA Workmanship Standards Pictorial Reference",
-    "why": "unclear"
+    "id": "F0647",
+    "title": "Energy units and calculators explained (with Monthly Energy Review heat-content tables)",
+    "why": "edition not found in the pages read; 21.0 MB against about 2.0 MB"
    },
    {
-    "id": "F0672",
-    "title": "NIST Time and Frequency Services",
-    "why": "no-pdf-link"
+    "id": "F0649",
+    "title": "Design Manual for High Voltage Transmission Lines",
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0673",
-    "title": "NIST Time and Frequency Radio Stations: WWV, WWVH, and WWVB",
-    "why": "no-pdf-link"
+    "id": "F0663",
+    "title": "Radio Operator's Handbook",
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0677",
-    "title": "Manual of Regulations and Procedures for Federal Radio Frequency Management (Redbook)",
-    "why": "no-pdf-link"
+    "id": "F0665",
+    "title": "Visual Signals",
+    "why": "1.8 MB against about 8.0 MB"
    },
    {
-    "id": "F0684",
-    "title": "Care and Handling of CDs and DVDs: A Guide for Librarians and Archivists",
-    "why": "no-pdf-link"
+    "id": "F0674",
+    "title": "United States Frequency Allocation Chart",
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0688",
-    "title": "Recommendation ITU-R M.1677-1: International Morse code",
-    "why": "unclear"
+    "id": "F0680",
+    "title": "Communication-Electronics Fundamentals: Digital Computers",
+    "why": "1.4 MB against about 6.0 MB"
    },
    {
-    "id": "F0691",
-    "title": "Radio Regulations, Edition of 2024",
-    "why": "unclear"
+    "id": "F0699",
+    "title": "Steelworker Basic (NAVEDTRA 14250A); with Blueprint Reading and Sketching (NAVEDTRA 14040A) and other rate training manu",
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0703",
-    "title": "Use and Care of Hand Tools and Measuring Tools",
-    "why": "unclear"
-   },
-   {
-    "id": "F0704",
-    "title": "Handtools for Trail Work: 2005 Edition",
-    "why": "unclear"
-   },
-   {
-    "id": "F0706",
-    "title": "Crosscut Saw Manual; and Saws That Sing: A Guide to Using Crosscut Saws",
-    "why": "unclear"
+    "id": "F0707",
+    "title": "How to Make Tools",
+    "why": "edition not found in the pages read"
    },
    {
     "id": "F0708",
     "title": "Woodworking (HSE guidance section and Woodworking Information Sheets)",
-    "why": "no-pdf-link"
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0714",
-    "title": "Cotton Ginners Handbook",
-    "why": "unclear"
+    "id": "F0711",
+    "title": "Lime: Its Properties and Uses",
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0715",
-    "title": "Technology Series technical memoranda: Tanning of hides and skins (TM 1); Small-scale manufacture of footwear (TM 2); Sm",
-    "why": "unclear"
+    "id": "F0721",
+    "title": "Inks",
+    "why": "edition not found in the pages read"
    },
    {
     "id": "F0722",
     "title": "Conserve O Gram technical leaflets (e.g. 19/23 A Phase Box for the Protection of Books; 13/2 How to Flatten Folded or Ro",
-    "why": "unclear"
+    "why": "edition not found in the pages read; 3.6 MB against about 30.0 MB"
    },
    {
-    "id": "F0724",
-    "title": "Mineral Commodity Summaries 2026",
-    "why": "unclear"
+    "id": "F0742",
+    "title": "Trenching and Excavation (topic page; 29 CFR 1926.650-.652; QuickCard OSHA 3243; Alert OSHA 3971)",
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0730",
-    "title": "Prospecting for Gold in the United States; and Collecting Rocks",
-    "why": "no-pdf-link"
-   },
-   {
-    "id": "F0734",
-    "title": "The International System of Units (SI) - Conversion Factors for General Use (with SP 365 Metric Conversion Card, 2024)",
-    "why": "no-pdf-link"
-   },
-   {
-    "id": "F0735",
-    "title": "Shop Mathematics",
-    "why": "unclear"
-   },
-   {
-    "id": "F0736",
-    "title": "The International System of Units (SI), 2019 Edition",
-    "why": "no-pdf-link"
-   },
-   {
-    "id": "F0738",
-    "title": "NIST Handbook 44: Specifications, Tolerances, and Other Technical Requirements for Weighing and Measuring Devices",
-    "why": "no-pdf-link"
-   },
-   {
-    "id": "F0748",
-    "title": "Department of Defense Design Criteria Standard: Human Engineering",
-    "why": "unclear"
+    "id": "F0743",
+    "title": "Safeguarding Equipment and Protecting Employees from Amputations",
+    "why": "0.6 MB against about 3.0 MB"
    },
    {
     "id": "F0749",
     "title": "DOE Standard: Hoisting and Rigging",
-    "why": "no-pdf-link"
+    "why": "0.6 MB against about 10.0 MB"
    },
    {
-    "id": "F0757",
-    "title": "World Magnetic Model 2025 (coefficients, declination maps, report)",
-    "why": "unclear"
+    "id": "F0750",
+    "title": "Finding Your Way with Map and Compass",
+    "why": "0.2 MB against about 1.0 MB"
+   },
+   {
+    "id": "F0754",
+    "title": "Topographic Map Symbols",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "F0755",
+    "title": "Standard for a U.S. National Grid (with USNG instruction handouts and training map)",
+    "why": "1.0 MB against about 5.0 MB"
    },
    {
     "id": "F0763",
     "title": "United States Coast Pilot (ten volumes) and Amalgamated Navigation Rules",
-    "why": "unclear"
+    "why": "edition not found in the pages read; 10.2 MB against about 50.0 MB"
    },
    {
-    "id": "F0773",
-    "title": "Principles of Automotive Vehicles",
-    "why": "unclear"
+    "id": "F0765",
+    "title": "U.S. Chart No. 1: Symbols, Abbreviations and Terms used on Paper and Electronic Navigational Charts",
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0800",
-    "title": "Guide to Instruments and Methods of Observation",
-    "why": "no-pdf-link"
+    "id": "F0796",
+    "title": "Fuel Properties Comparison (chart)",
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0804",
-    "title": "NWS Observing Handbook No. 1: Marine Surface Weather Observations",
-    "why": "no-source-page"
+    "id": "F0798",
+    "title": "JetStream Downloads: Cloud Chart (Cloudwise poster front / Weatherwise poster back), Tide Wheel, lightning and space-wea",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "F0801",
+    "title": "Cooperative Station Observations and Maintenance",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "F0802",
+    "title": "Snow Measurement Guidelines for National Weather Service Surface Observing Programs",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "F0805",
+    "title": "Marine Safety (mariner's hurricane risk analysis guidance) with one-page PDF",
+    "why": "edition not found in the pages read"
    },
    {
     "id": "F0806",
     "title": "U.S. Climate Normals 1991-2020",
-    "why": "not looked at"
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0807",
-    "title": "Comparative Climatic Data (CCD)",
-    "why": "no-pdf-link"
-   },
-   {
-    "id": "F0820",
-    "title": "Understanding Tides (Steacy Dopp Hicks)",
-    "why": "no-pdf-link"
+    "id": "F0818",
+    "title": "Ocean Literacy: The Essential Principles and Fundamental Concepts of Ocean Sciences for Learners of All Ages",
+    "why": "edition not found in the pages read"
    },
    {
     "id": "F0824",
     "title": "NASA Eclipse Web Site; Five Millennium Canon of Solar Eclipses: -1999 to +3000 (Espenak & Meeus)",
-    "why": "no-pdf-link"
+    "why": "269.7 MB against about 40.0 MB"
    },
    {
     "id": "F0828",
     "title": "Silvics of North America",
-    "why": "no-source-page"
-   },
-   {
-    "id": "F0830",
-    "title": "Important Forest Trees of the United States",
-    "why": "no-source-page"
-   },
-   {
-    "id": "F0838",
-    "title": "Discharge Measurements at Gaging Stations",
-    "why": "unclear"
+    "why": "edition not found in the pages read"
    },
    {
     "id": "F0843",
     "title": "Wind Chill chart (Understanding Wind Chill); Beaufort Wind Scale; NWS/NASA cloud chart",
-    "why": "no-pdf-link"
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0845",
-    "title": "Weather Spotter's Field Guide",
-    "why": "unclear"
-   },
-   {
-    "id": "F0849",
-    "title": "WWC Practice Guide: Foundational Skills to Support Reading for Understanding in Kindergarten Through 3rd Grade",
-    "why": "unclear"
-   },
-   {
-    "id": "F0850",
-    "title": "WWC Practice Guide: Improving Reading Comprehension in Kindergarten Through 3rd Grade",
-    "why": "unclear"
-   },
-   {
-    "id": "F0851",
-    "title": "WWC Practice Guide: Providing Reading Interventions for Students in Grades 4-9",
-    "why": "unclear"
-   },
-   {
-    "id": "F0853",
-    "title": "WWC Practice Guide: Teaching Elementary School Students to Be Effective Writers",
-    "why": "unclear"
-   },
-   {
-    "id": "F0854",
-    "title": "WWC Practice Guide: Teaching Secondary Students to Write Effectively",
-    "why": "unclear"
+    "id": "F0844",
+    "title": "NWSM 10-1315: Cooperative Station Observations and Maintenance; Snow Measurement Guidelines (2014); COOP forms (WS Form ",
+    "why": "edition not found in the pages read"
    },
    {
     "id": "F0858",
     "title": "WWC Practice Guide: Organizing Instruction and Study to Improve Student Learning",
-    "why": "unclear"
+    "why": "1.0 MB against about 5.0 MB"
    },
    {
-    "id": "F0859",
-    "title": "WWC Practice Guide: Preparing Young Children for School",
-    "why": "unclear"
+    "id": "F0862",
+    "title": "Classroom Management Idea Book",
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0860",
-    "title": "WWC Practice Guide: Teacher-Delivered Behavioral Interventions in Grades K-5",
-    "why": "unclear"
+    "id": "F0863",
+    "title": "Learn the Signs. Act Early. Milestone Checklists (2 months to 5 years) and Milestone Moments booklet",
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0866",
-    "title": "Facts for Life",
-    "why": "no-source-page"
+    "id": "F0883",
+    "title": "Laboratory Safety Guidance",
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0868",
-    "title": "WWC Practice Guide: Teaching Math to Young Children",
-    "why": "unclear"
+    "id": "F0892",
+    "title": "NASA Learning Resources and JPL Education K-12 resources",
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0869",
-    "title": "WWC Practice Guide: Assisting Students Struggling with Mathematics: Intervention in the Elementary Grades",
-    "why": "unclear"
+    "id": "F0904",
+    "title": "Library of Congress Classification Outline",
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0870",
-    "title": "WWC Practice Guide: Developing Effective Fractions Instruction for Kindergarten Through 8th Grade",
-    "why": "unclear"
+    "id": "F0908",
+    "title": "Fundamental Physical Constants: 2022 CODATA recommended values (wall chart and wallet card)",
+    "why": "0.1 MB against about 1.0 MB"
    },
    {
-    "id": "F0871",
-    "title": "WWC Practice Guide: Improving Mathematical Problem Solving in Grades 4 Through 8",
-    "why": "unclear"
-   },
-   {
-    "id": "F0872",
-    "title": "WWC Practice Guide: Teaching Strategies for Improving Algebra Knowledge in Middle and High School Students",
-    "why": "unclear"
-   },
-   {
-    "id": "F0875",
-    "title": "NIST/SEMATECH e-Handbook of Statistical Methods",
-    "why": "no-pdf-link"
-   },
-   {
-    "id": "F0881",
-    "title": "Periodic Table of the Elements",
-    "why": "unclear"
-   },
-   {
-    "id": "F0885",
-    "title": "Inside the Cell; The New Genetics; The Structures of Life (science education booklets)",
-    "why": "no-source-page"
-   },
-   {
-    "id": "F0889",
-    "title": "The International System of Units (SI Brochure)",
-    "why": "no-pdf-link"
-   },
-   {
-    "id": "F0898",
-    "title": "WWC Practice Guide: Teaching Academic Content and Literacy to English Learners in Elementary and Middle School",
-    "why": "unclear"
-   },
-   {
-    "id": "F0902",
-    "title": "FSI language courses",
-    "why": "no-source-page"
-   },
-   {
-    "id": "F0906",
-    "title": "GPO Style Manual",
-    "why": "no-pdf-link"
-   },
-   {
-    "id": "F0912",
-    "title": "The Constitution of the United States of America: Analysis and Interpretation (Constitution Annotated), with 2024 Supple",
-    "why": "no-pdf-link"
-   },
-   {
-    "id": "F0915",
-    "title": "United States Code (online, with release points)",
-    "why": "no-source-page"
-   },
-   {
-    "id": "F0918",
-    "title": "How Our Laws Are Made",
-    "why": "no-pdf-link"
-   },
-   {
-    "id": "F0926",
-    "title": "Reference Manual on Scientific Evidence, Fourth Edition",
-    "why": "unclear"
-   },
-   {
-    "id": "F0927",
-    "title": "Benchbook for U.S. District Court Judges",
-    "why": "no-pdf-link"
+    "id": "F0925",
+    "title": "Handbook for Trial Jurors Serving in the United States District Courts",
+    "why": "edition not found in the pages read"
    },
    {
     "id": "F0932",
     "title": "Quick Start Guides (26-part series)",
-    "why": "unclear"
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0934",
-    "title": "Riddick's Senate Procedure: Precedents and Practices",
-    "why": "no-pdf-link"
+    "id": "F0939",
+    "title": "NIMS Emergency Operations Center How-To Quick Reference Guide",
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0935",
-    "title": "ICS Resource Center (forms, position checklists, ICS review document, job aids, glossary)",
-    "why": "unclear"
+    "id": "F0940",
+    "title": "NIMS Guideline for Mutual Aid",
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F0949",
-    "title": "The Army: A Primer to Our Profession of Arms",
-    "why": "unclear"
+    "id": "F0943",
+    "title": "Commander and Staff Organization and Operations",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "F0957",
+    "title": "Department of Defense Law of War Manual",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "F0964",
+    "title": "Guiding Principles on Internal Displacement",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "F0979",
+    "title": "Law Enforcement Best Practices: Lessons Learned from the Field",
+    "why": "edition not found in the pages read"
    },
    {
     "id": "F0991",
     "title": "Coping With Traumatic Events; fact sheet Helping Children and Adolescents Cope With Traumatic Events",
-    "why": "no-pdf-link"
+    "why": "edition not found in the pages read; 0.1 MB against about 1.0 MB"
    },
    {
-    "id": "F0999",
-    "title": "Starting a Business and Keeping Records",
-    "why": "no-pdf-link"
+    "id": "F0997",
+    "title": "Economic Education (Page One Economics; FederalReserveEducation.org lessons)",
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F1014",
-    "title": "NPS Museum Handbook, Part I Museum Collections; Part II Museum Records; Part III Museum Collections Use",
-    "why": "no-pdf-link"
+    "id": "F1004",
+    "title": "Measuring America: The Decennial Censuses From 1790 to 2000",
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "F1015",
-    "title": "Conserve O Gram technical leaflet series",
-    "why": "no-pdf-link"
-   },
-   {
-    "id": "F1018",
-    "title": "NASA History Series (over 200 books and monographs)",
-    "why": "unclear"
-   },
-   {
-    "id": "F1022",
-    "title": "UNHCR Emergency Handbook (online; entries incl. 'Principles & Standards for Settlement Planning')",
-    "why": "unclear"
-   },
-   {
-    "id": "F1023",
-    "title": "Camp Management Toolkit",
-    "why": "unclear"
-   },
-   {
-    "id": "F1028",
-    "title": "O*NET Database",
-    "why": "not looked at"
+    "id": "F1029",
+    "title": "National Qualification System (NQS) Supplemental Documents (guideline, position task books, job titles)",
+    "why": "edition not found in the pages read"
    },
    {
     "id": "F1030",
     "title": "IS-244.b Developing and Managing Volunteers; IS-100.c, IS-200.c, IS-700.b, IS-800.d (Independent Study course materials)",
-    "why": "unclear"
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "GF-fda-bad-bug-book-2e",
-    "title": "Bad Bug Book: Handbook of Foodborne Pathogenic Microorganisms and Natural Toxins, Second Edition",
-    "why": "not looked at"
+    "id": "F1033",
+    "title": "NIST Handbook 133: Checking the Net Contents of Packaged Goods",
+    "why": "31.5 MB against about 5.0 MB"
    },
    {
-    "id": "GF-kstate-ep71-processing-farm-raised-poultry",
-    "title": "Processing Farm-Raised Poultry",
-    "why": "not looked at"
+    "id": "F1038",
+    "title": "Handbook for Federal Grand Jurors",
+    "why": "edition not found in the pages read"
    },
    {
-    "id": "GF-navy-neets-modules-1-24",
-    "title": "Navy Electricity and Electronics Training Series (NEETS), Modules 1-24 (NAVEDTRA 14173A-14196A)",
-    "why": "not looked at"
+    "id": "F1039",
+    "title": "NCHS Instruction Manuals for vital statistics (Part 2a Classifying the Underlying Cause-of-Death, ICD-10; Part 2b Multip",
+    "why": "2.6 MB against about 25.0 MB"
+   },
+   {
+    "id": "F1041",
+    "title": "CALL handbooks, public-release titles (e.g. 15-06 MDMP Lessons and Best Practices; 15-02 Leader's Guide to Team Building",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "F1042",
+    "title": "Eyewitness Evidence: A Guide for Law Enforcement",
+    "why": "0.2 MB against about 1.0 MB"
+   },
+   {
+    "id": "F1043",
+    "title": "Electronic Crime Scene Investigation: A Guide for First Responders, Second Edition",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "GF-alberta-farm-fuel-storage-handling",
+    "title": "Farm Fuel Storage and Handling",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "GF-core-econ-the-economy-2",
+    "title": "The Economy 2.0 (Microeconomics and Macroeconomics)",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "GF-gutenberg-mcguffey-readers",
+    "title": "McGuffey's Eclectic Primer (Revised), First to Sixth Eclectic Readers, and Eclectic Spelling Book",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "GF-icrc-war-surgery-vol1",
+    "title": "War Surgery: Working with limited resources in armed conflict and other situations of violence, Volume 1",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "GF-pg-20846-noyes-handwork-in-wood",
+    "title": "Handwork in Wood (William Noyes)",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "GF-pg-21531-fairham-woodwork-joints",
+    "title": "Woodwork Joints: How They Are Set Out, How Made and Where Used (William Fairham)",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "GF-pg-24076-mairet-vegetable-dyes",
+    "title": "Vegetable Dyes: Being a Book of Recipes and Other Information Useful to the Dyer (Ethel M. Mairet)",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "GF-pg-26672-cockerell-bookbinding",
+    "title": "Bookbinding, and the Care of Books (Douglas Cockerell)",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "GF-pg-27286-runciman-gas-and-oil-engines",
+    "title": "Gas and Oil Engines, Simply Explained: An Elementary Instruction Book for Amateurs and Engine Attendants (Walter C. Runc",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "GF-pg-31630-todd-hand-loom-weaving",
+    "title": "Hand-Loom Weaving: A Manual for School and Home (Mattie Phipps Todd)",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "GF-pg-34114-thomssen-soap-making-manual",
+    "title": "Soap-Making Manual: A Practical Handbook on the Raw Materials, Their Manipulation, Analysis and Control in the Modern So",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "GF-pg-40411-binns-potters-craft",
+    "title": "The Potter's Craft: A Practical Guide for the Studio and Workshop (Charles F. Binns)",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "GF-pg-48179-manual-of-the-hand-lathe",
+    "title": "A Manual of the Hand Lathe (Egbert P. Watson)",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "GF-pg-53143-henleys-formulas",
+    "title": "Henley's Twentieth Century Formulas, Recipes and Processes (ed. Gardner D. Hiscox)",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "GF-pg-55266-danger-art-of-glass-blowing",
+    "title": "The Art of Glass-Blowing, or Plain Instructions for Making the Chemical and Philosophical Instruments Which Are Formed o",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "GF-pg-56601-procter-text-book-of-tanning",
+    "title": "A Text-book of Tanning: A Treatise on the Conversion of Skins into Leather, Both Practical and Theoretical (H. R. Procte",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "GF-pg-64281-white-how-to-make-pottery",
+    "title": "How to Make Pottery (Mary White)",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "GF-pg-70194-whitman-motor-car-principles",
+    "title": "Motor-Car Principles: The Gasoline Automobile (Roger B. Whitman)",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "GF-pg-71855-griffith-essentials-of-woodworking",
+    "title": "Essentials of Woodworking: A Textbook for Schools (Ira Samuel Griffith)",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "GF-pg-75990-roberts-rules-revised",
+    "title": "Robert's Rules of Order Revised, for Deliberative Assemblies (Henry M. Robert)",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "GF-pg-76925-elementary-lathe-practice",
+    "title": "Elementary lathe practice (T. J. Palmateer)",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "GF-pg-77246-safe-foundry-practice",
+    "title": "Safe Foundry Practice (Travelers Insurance Companies)",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "GF-pg-77619-cordage-and-cordage-hemp",
+    "title": "Cordage and Cordage Hemp and Fibres (T. Woodhouse and P. Kilgour)",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "GF-vce-apsc-202np-small-ruminant-slaughter",
+    "title": "Steps of Small Ruminant Slaughter",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "GF-wsu-home-processing-sheep-goats",
+    "title": "Home Processing of Sheep and Goats for Meat",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "RC-nga-pub229",
+    "title": "Sight Reduction Tables for Marine Navigation, Volumes 1-6 (all latitudes)",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "RC-nga-pub249-vol2-3",
+    "title": "Sight Reduction Tables for Air Navigation, Volumes 2 and 3",
+    "why": "edition not found in the pages read"
+   }
+  ],
+  "dropped": [
+   {
+    "id": "C0028",
+    "title": "National Wildlife Refuge System: 2026–2027 Station-Specific Hunting and Sport Fishing Regulations",
+    "why": "File finder 2026-12-04 (batch 4): Not a usable stand-alone reference: read alone it misleads (a refuge it does not mention is not closed; the rest of part 32 still applies), and every yearly rule supersedes parts of it. Replace with a new source '50 CFR part 32 - Refuge-specific hunting and fishing regulations' from GovInfo's annual CFR once the 2026 edition (which includes this rule) is posted; until then, if a hunting pack needs it, the 2025 edition plus this rule's GovInfo PDF together are the current law. Either way, refuge rules apply together with state regulations and the refuge's own hunt brochure, which the library must say."
+   },
+   {
+    "id": "F0011",
+    "title": "Soldier's Manual and Trainer's Guide MOS 68W, Health Care Specialist, Skill Levels 1, 2, and 3",
+    "why": "The Army replaced the file with a placeholder (read 2026-12-03): STP 8-68W13-SM-TG of 6 March 2025 is 'currently unavailable' because its tasks are out of date, until a revised STP is posted. Re-check later."
+   },
+   {
+    "id": "F0033",
+    "title": "The Ship Captain's Medical Guide, 22nd edition (WITHDRAWN - superseded)",
+    "why": "not the latest edition (kept in the review for the owner)"
+   },
+   {
+    "id": "F0110",
+    "title": "International Medical Guide for Ships, including the ship's medicine chest",
+    "why": "All rights reserved (pre-2016 WHO, not CC); free to read but passing copies on needs WHO Press permission. Replacement: F0109 The Ship's Medicine Chest and Medical Aid at Sea (US PHS, public domain). If WHO permission is obtained, the file is https://iris.who.int/bitstreams/d834ff4a-6e90-4812-b2b1-b89785c30c35/download"
+   },
+   {
+    "id": "F0133",
+    "title": "WHO Model Formulary 2008",
+    "why": "WHO's page for the 2008 Model Formulary (9789241547659) links the 2010 children's formulary file (read 2026-12-03). To find: the 2008 file in WHO's IRIS repository."
+   },
+   {
+    "id": "F0192",
+    "title": "Management of Dead Bodies after Disasters: A Field Manual for First Responders",
+    "why": "Free to read but all rights reserved; passing copies on needs PAHO permission (www.paho.org/permissions). No openly licensed replacement found; WHO TN 08 (F0204) is likewise all rights reserved. If permission is granted, the PAHO IRIS file is https://iris.paho.org/bitstream/handle/10665.2/31295/9789275319246-eng.pdf"
+   },
+   {
+    "id": "F0204",
+    "title": "Technical Notes on Drinking-water, Sanitation and Hygiene in Emergencies (15 notes)",
+    "why": "All rights reserved (pre-2016 WHO, no CC licence): free to read, passing copies on needs WHO permission. Replacements for the core topics: EPA Emergency Disinfection of Drinking Water (F0200) and other US federal WASH guidance. If WHO permission is obtained, the 15 PDFs are cdn.who.int/media/docs/default-source/wash-documents/who-tn-01-cleaning-and-disinfecting-wells.pdf ... who-tn-15-cleaning-wel"
+   },
+   {
+    "id": "F0212",
+    "title": "Water-Well Drilling Operations",
+    "why": "Current edition is only on the registration-only Navy Doctrine Library. Fallback, clearly labelled superseded: FM 5-484 Multiservice Procedures for Well-Drilling Operations (1994), seen in search at UNT's web archive of armypubs (webarchive.library.unt.edu/web/20130213212857/http://armypubs.army.mil/doctrine/DR_pubs/dr_a/pdf/fm5_484.pdf) - not verified to be a PDF (HEAD returned an HTML wrapper)."
+   },
+   {
+    "id": "F0223",
+    "title": "A guide to the development of on-site sanitation (R. Franceys, J. Pickford, R. Reed)",
+    "why": "All rights reserved (1992 WHO, pre-CC): free to read, passing copies on needs WHO permission. No openly licensed later edition. If permission is obtained: https://iris.who.int/bitstreams/3f23ccf4-2ee8-44c5-a313-663a88697ea1/download"
+   },
+   {
+    "id": "F0288",
+    "title": "Alaska Trapping Information, including the Alaska Trappers Manual",
+    "why": "Manual is sold (no free copy) and ADF&G web content is all rights reserved with republication prohibited without permission. No federal replacement identified; ask ADF&G/ATA for permission if wanted."
+   },
+   {
+    "id": "F0289",
+    "title": "Field-to-Freezer Meat Care in Alaska; Field Dressing Big Game (gutless method)",
+    "why": "State copyright, republication prohibited without ADF&G permission. Request permission for the field-to-freezer page and field_dressing_big_game_gutless_method.pdf, or replace with US federal meat-handling guidance (USDA FSIS)."
+   },
+   {
+    "id": "F0294",
+    "title": "Living With Bears (Safety in Bear Country; What You Should Know About Bear Spray)",
+    "why": "ADF&G material is state copyright, republication prohibited without permission. The two USFWS leaflets hosted there are federal works and may be kept: https://www.adfg.alaska.gov/static/species/speciesinfo/polarbear/pdfs/polar_bear_safety_along_northeast_alaska_coast_usfws.pdf and https://www.adfg.alaska.gov/static/viewing/pdfs/polar_bear_viewing_best_practices_usfws.pdf ; otherwise replace with N"
+   },
+   {
+    "id": "F0443",
+    "title": "The Medical Aspects of Radiation Incidents (pocket guide), with Radiological Medical Considerations Just-in-Time pocket ",
+    "why": "The 5th edition PDF is marked 'COPYRIGHTED MATERIAL NO REPRODUCTION ALLOWED - PROPERTY OF QUICKSERIES PUBLISHING': it may not be kept or passed on (licence rule)."
+   },
+   {
+    "id": "F0489",
+    "title": "SRAC Publications (fact sheets on catfish, tilapia, pond management, water quality, fish health)",
+    "why": "No licence stated; copyright stays with the authors/universities, so free to read but not cleared for redistribution. Ask SRAC (Mississippi State University) for permission to keep and share offline copies; if granted, the 242 PDFs are linked from https://srac.msstate.edu/FactSheets.html."
+   },
+   {
+    "id": "F0506",
+    "title": "Human Vitamin and Mineral Requirements: Report of a joint FAO/WHO expert consultation, Bangkok, Thailand",
+    "why": "The current edition (2nd ed., 2004) is all-rights-reserved WHO/FAO material (WHO's 2004 terms require permission for non-commercial distribution; copyright page seen only via search, IRIS file returned 403). The 2002 FAO edition may be passed on non-commercially but is superseded. Options: ask WHO for permission for the 2004 edition (file https://iris.who.int/server/api/core/bitstreams/d2d18d86-d4"
+   },
+   {
+    "id": "F0548",
+    "title": "Small-scale brickmaking (Technology Series, Technical Memorandum No. 6); and Small-scale manufacture of stabilised soil ",
+    "why": "All-rights-reserved ILO work (pre-2023): free copies exist (UNIDO scan for TM 6) but passing copies on needs ILO permission (rights@ilo.org). No ILO-hosted full text of TM 6 or TM 12 found (the ILO bookstore PDF is an 8 KB catalogue sheet). Keep out unless the owner asks ILO and it agrees."
+   },
+   {
+    "id": "F0606",
+    "title": "Timber Bridges: Design, Construction, Inspection, and Maintenance",
+    "why": "The row's link is the 2022 Trail Bridge Inspection Quick Reference Guide, not Timber Bridges (1990, 944 p.). To find: the Forest Products Laboratory's chapter files."
+   },
+   {
+    "id": "F0688",
+    "title": "Recommendation ITU-R M.1677-1: International Morse code",
+    "why": "Free to read but all rights reserved; passing copies on needs ITU's written permission. Ask ITU, or source the Morse code table from a government work instead."
+   },
+   {
+    "id": "F0691",
+    "title": "Radio Regulations, Edition of 2024",
+    "why": "Free PDF is personal-use only and gated by a form; other formats are sold. No right to pass copies on. Nothing replaces it; for US use the NTIA Redbook allocation table (F0677) covers the US frequency allocations."
+   },
+   {
+    "id": "F0714",
+    "title": "Cotton Ginners Handbook",
+    "why": "Current edition is free to read but all rights reserved by the National Cotton Council (chapters are largely by USDA-ARS authors, so permission may be easy to get). The 1994 edition has no official digital copy found; the 1977 edition on govinfo is twice superseded. Low priority for this library."
+   },
+   {
+    "id": "F0715",
+    "title": "Technology Series technical memoranda: Tanning of hides and skins (TM 1); Small-scale manufacture of footwear (TM 2); Sm",
+    "why": "All-rights-reserved ILO works (pre-2023); passing copies on needs ILO permission (rights@ilo.org). UNIDO's 50th-anniversary digitizations (downloads.unido.org) may hold scans of the series but carry only a quote-and-reference permission. Keep out unless ILO agrees."
+   },
+   {
+    "id": "F0735",
+    "title": "Shop Mathematics",
+    "why": "Not approved for public release (distribution B, NOFORN), so no lawful public copy; the input's 'distribution unlimited' note is wrong. Replace with a public-release shop-math text if needed (e.g. Navy NAVEDTRA mathematics courses - not checked here)."
+   },
+   {
+    "id": "F0773",
+    "title": "Principles of Automotive Vehicles",
+    "why": "Official copy is login/CAC-only. Third-party mirrors exist but are not the publisher's; owner decision needed to accept one (its distribution statement would have to be checked on the copy)."
+   },
+   {
+    "id": "F0797",
+    "title": "International Cloud Atlas: Manual on the Observation of Clouds and Other Meteors",
+    "why": "The current edition (2017) is the web atlas; the site's PDFs are the 1987 and earlier print volumes. Goes to the web-capture list instead."
+   },
+   {
+    "id": "F0800",
+    "title": "Guide to Instruments and Methods of Observation",
+    "why": "WMO reserves all publication rights; only short extracts may be reproduced without permission (ask publications@wmo.int). For observing practice, the public-domain NWS Observing Handbook No. 1 (F0804) and NWS cooperative-observer manuals can stand in."
+   },
+   {
+    "id": "F0836",
+    "title": "The Effects of Nuclear War",
+    "why": "No official host confirmed by the research (its link is GovInfo's home page). To find: OTA's 1979 report in an official archive."
+   },
+   {
+    "id": "F0885",
+    "title": "Inside the Cell; The New Genetics; The Structures of Life (science education booklets)",
+    "why": "Withdrawn: NIGMS no longer publishes or hosts the booklets. Replacement: NIGMS Featured Topics and Pathways pages (nigms.nih.gov/education) as a web capture; the archived public-domain PDFs could be kept as historical copies if the owner wants them."
+   },
+   {
+    "id": "F0926",
+    "title": "Reference Manual on Scientific Evidence, Fourth Edition",
+    "why": "Free to read but all rights reserved (National Academy of Sciences); no right to keep and pass on offline copies. No replacement."
+   },
+   {
+    "id": "F0930",
+    "title": "Local Government Handbook",
+    "why": "File finder 2026-12-04 (batch 4): No licence to keep an offline copy and pass it on = default copyright, all rights reserved. Drop unless NY Department of State (Division of Local Government Services) grants written permission. Field relevance is also low."
+   },
+   {
+    "id": "F1022",
+    "title": "UNHCR Emergency Handbook (online; entries incl. 'Principles & Standards for Settlement Planning')",
+    "why": "Free to read, but keeping and passing on a full offline copy needs UNHCR's written permission (not granted). Ask UNHCR if wanted; the settlement-planning entry is also flagged outdated and under revision. No licensed replacement identified here."
    },
    {
     "id": "GF-ohio-state-hyg5817-milk-pasteurization",
     "title": "Food Preservation: Pasteurization of Raw Milk for Home Consumption",
-    "why": "not looked at"
-   },
-   {
-    "id": "GF-uf-edis-ep648-poisonous-landscape-plants",
-    "title": "Common Poisonous Landscape Plant Species in Florida",
-    "why": "not looked at"
-   },
-   {
-    "id": "GF-uf-edis-pp324-green-spore-poison-parasol",
-    "title": "The Green-Spore Poison Parasol Mushroom, Chlorophyllum molybdites",
-    "why": "not looked at"
-   },
-   {
-    "id": "GF-uf-edis-ps044-common-poultry-diseases",
-    "title": "Common Poultry Diseases",
-    "why": "not looked at"
-   },
-   {
-    "id": "GF-uf-edis-vm272-small-ruminant-husbandry",
-    "title": "Foundational Small Ruminant Management and Husbandry",
-    "why": "not looked at"
-   },
-   {
-    "id": "GF-uf-edis-vm275-first-aid-horse-owners",
-    "title": "First Aid for Horse Owners",
-    "why": "not looked at"
-   },
-   {
-    "id": "GF-who-icope-handbook-2",
-    "title": "Integrated care for older people (ICOPE): guidance for person-centred assessment and pathways in primary care, second ed",
-    "why": "not looked at"
+    "why": "No current licence lets us keep and pass on a copy (all rights reserved by default). Ask CFAES/Ohioline for permission, then capture the page above as web. Oregon State Extension SP 50-932 'Home pasteurization of raw milk', cited by the fact sheet, is a possible replacement if its licence fits."
    }
   ],
   "other-format": [
@@ -4710,693 +5250,46 @@
     "title": "Wiktionary (English; also Simple English Wiktionary)"
    }
   ],
-  "dropped": [
+  "find-file": [
    {
-    "id": "F0011",
-    "title": "Soldier's Manual and Trainer's Guide MOS 68W, Health Care Specialist, Skill Levels 1, 2, and 3",
-    "why": "The Army replaced the file with a placeholder (read 2026-12-03): STP 8-68W13-SM-TG of 6 March 2025 is 'currently unavailable' because its tasks are out of date, until a revised STP is posted. Re-check later."
+    "id": "F0132",
+    "title": "DailyMed — FDA drug labels (Structured Product Labeling), full releases",
+    "why": "not looked at"
    },
    {
-    "id": "F0033",
-    "title": "The Ship Captain's Medical Guide, 22nd edition (WITHDRAWN - superseded)",
-    "why": "not the latest edition (kept in the review for the owner)"
+    "id": "F0486",
+    "title": "Beekeeping in the United States",
+    "why": "unclear"
    },
    {
-    "id": "F0133",
-    "title": "WHO Model Formulary 2008",
-    "why": "WHO's page for the 2008 Model Formulary (9789241547659) links the 2010 children's formulary file (read 2026-12-03). To find: the 2008 file in WHO's IRIS repository."
+    "id": "F0609",
+    "title": "Stand-Alone Photovoltaic Systems: A Handbook of Recommended Design Practices",
+    "why": "no-pdf-link"
    },
    {
-    "id": "F0443",
-    "title": "The Medical Aspects of Radiation Incidents (pocket guide), with Radiological Medical Considerations Just-in-Time pocket ",
-    "why": "The 5th edition PDF is marked 'COPYRIGHTED MATERIAL NO REPRODUCTION ALLOWED - PROPERTY OF QUICKSERIES PUBLISHING': it may not be kept or passed on (licence rule)."
+    "id": "F0654",
+    "title": "NASA Workmanship Standards Pictorial Reference",
+    "why": "unclear"
    },
    {
-    "id": "F0606",
-    "title": "Timber Bridges: Design, Construction, Inspection, and Maintenance",
-    "why": "The row's link is the 2022 Trail Bridge Inspection Quick Reference Guide, not Timber Bridges (1990, 944 p.). To find: the Forest Products Laboratory's chapter files."
+    "id": "F0830",
+    "title": "Important Forest Trees of the United States",
+    "why": "no-source-page"
    },
    {
-    "id": "F0797",
-    "title": "International Cloud Atlas: Manual on the Observation of Clouds and Other Meteors",
-    "why": "The current edition (2017) is the web atlas; the site's PDFs are the 1987 and earlier print volumes. Goes to the web-capture list instead."
+    "id": "F0902",
+    "title": "FSI language courses",
+    "why": "no-source-page"
    },
    {
-    "id": "F0836",
-    "title": "The Effects of Nuclear War",
-    "why": "No official host confirmed by the research (its link is GovInfo's home page). To find: OTA's 1979 report in an official archive."
-   }
-  ],
-  "downloaded-check": [
-   {
-    "id": "F0014",
-    "title": "Emergency War Surgery, 5th Edition (Fifth United States Revision)",
-    "why": "27.3 MB against about 4.2 MB"
-   },
-   {
-    "id": "F0015",
-    "title": "Combat Medic Specialist Fieldcraft: Fieldcraft II (Part 3 of a 3 Part Series)",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0016",
-    "title": "Combat Casualty Care: Lessons Learned from OEF and OIF",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0023",
-    "title": "Guidelines for essential trauma care",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0025",
-    "title": "Prolonged Care",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0059",
-    "title": "Medical Aspects of Harsh Environments, Volume 1 (hot and cold environments)",
-    "why": "edition not found in the pages read; 8.0 MB against about 60.0 MB"
-   },
-   {
-    "id": "F0060",
-    "title": "Medical Aspects of Harsh Environments, Volume 2 (mountain and special environments incl. diving medicine)",
-    "why": "edition not found in the pages read; 8.8 MB against about 60.0 MB"
-   },
-   {
-    "id": "F0081",
-    "title": "Military Dermatology",
-    "why": "edition not found in the pages read; 279.2 MB against about 40.0 MB"
-   },
-   {
-    "id": "F0086",
-    "title": "Emergency War Surgery, 5th Edition - Chapter 3 Mass Casualty and Triage; Chapter 4 Aeromedical Evacuation",
-    "why": "27.3 MB against about 1.0 MB"
-   },
-   {
-    "id": "F0111",
-    "title": "Fundamentals of Military Medicine",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0112",
-    "title": "US Army Physician Assistant Handbook",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0120",
-    "title": "WHO guidelines for malaria",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0139",
-    "title": "Dietary Supplement Fact Sheets (Health Professional and Consumer versions; vitamins, minerals, botanicals)",
-    "why": "edition not found in the pages read; 0.2 MB against about 40.0 MB"
-   },
-   {
-    "id": "F0168",
-    "title": "Hospital Corpsman (Rate Training Manual)",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0197",
-    "title": "WHO Child Growth Standards: arm circumference-for-age, weight-for-length/height, weight-for-age, length/height-for-age (",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0202",
-    "title": "Water Treatment While Hiking, Camping, and Traveling (handout)",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0210",
-    "title": "Ponds — Planning, Design, Construction",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0219",
-    "title": "Sanitary Control and Surveillance of Water Supplies at Fixed Installations",
-    "why": "0.6 MB against about 3.0 MB"
-   },
-   {
-    "id": "F0229",
-    "title": "Field Hygiene and Sanitation",
-    "why": "0.4 MB against about 3.0 MB"
-   },
-   {
-    "id": "F0234",
-    "title": "Ticks (prevention, after a tick bite) and 'Tickborne Diseases of the United States: A Reference Manual for Healthcare Pr",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0241",
-    "title": "Technical Guide No. 26: Tick-Borne Diseases: Vector Surveillance and Control",
-    "why": "0.3 MB against about 4.0 MB"
-   },
-   {
-    "id": "F0252",
-    "title": "Waterborne Disease Outbreak Investigation Toolkit; Drinking Water Advisory Communication Toolkit",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0256",
-    "title": "Kitchen Companion: Your Safe Food Handbook",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0257",
-    "title": "Five keys to safer food manual",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0275",
-    "title": "UNHCR Emergency Handbook — WASH in Emergencies",
-    "why": "edition not found in the pages read; 0.1 MB against about 1.0 MB"
-   },
-   {
-    "id": "F0276",
-    "title": "UNHCR WASH Manual: Practical Guidance for Refugee Settings",
-    "why": "1.6 MB against about 15.0 MB"
-   },
-   {
-    "id": "F0277",
-    "title": "Technical Note 9: How much water is needed in emergencies",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0279",
-    "title": "Disease Vector Ecology Profiles (DVEPs) - by country or region",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0297",
-    "title": "General Technical Report NRS-79 (believed to be the field guide to common macrofungi in eastern forests — title NOT conf",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0302",
-    "title": "Jungle Operations",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0310",
-    "title": "U.S. Coast Guard Addendum to the United States National Search and Rescue Supplement",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0325",
-    "title": "Hazard Information Sheets (full suite; 17 English sheets incl. earthquake, flood, hurricane, tornado, tsunami, volcano, ",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0335",
-    "title": "Earthquake Safety Checklist",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0337",
-    "title": "NTHMP Tsunami Information Guide (full guide, one-pager, postcard, small card)",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0342",
-    "title": "Builder's Guide to Construction in Wildfire Zones",
-    "why": "2.7 MB against about 15.0 MB"
-   },
-   {
-    "id": "F0354",
-    "title": "Safe Rooms for Tornadoes and Hurricanes: Guidance for Community and Residential Safe Rooms",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0362",
-    "title": "Shelter-in-Place Pictogram Guidance (March 15, 2022) and hazard sheets: Chemical, Winter storm, Hurricane, Flooding, Tor",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0363",
-    "title": "National Response Framework, Emergency Support Function #6 - Mass Care, Emergency Assistance, Temporary Housing, and Hum",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0368",
-    "title": "Community Lifelines Implementation Toolkit 2.0; CPG 101 Developing and Maintaining Emergency Operations Plans; Local Ele",
-    "why": "2.8 MB against about 15.0 MB"
-   },
-   {
-    "id": "F0369",
-    "title": "NOAA Space Weather Scales (G, S, R) and SWPC phenomena pages (geomagnetic storms, solar flares, radiation storms)",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0381",
-    "title": "Field Guide for Building Stabilization and Shoring Techniques",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0383",
-    "title": "INSARAG Guidelines - Volume III: Operational Field Guide",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0393",
-    "title": "Ready.gov Radiation Emergencies ('Get inside, stay inside, stay tuned') and Nuclear Detonation Safety flyer",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0397",
-    "title": "Medical Consequences of Radiological and Nuclear Weapons (Textbooks of Military Medicine)",
-    "why": "edition not found in the pages read; 4.9 MB against about 30.0 MB"
-   },
-   {
-    "id": "F0401",
-    "title": "CBRN Injury Response Part 3 (clinical practice guideline, ID 93)",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0411",
-    "title": "Maintaining Nutritional Adequacy During a Prolonged Food Crisis",
-    "why": "2.3 MB against about 10.0 MB"
-   },
-   {
-    "id": "F0422",
-    "title": "Planning Considerations: Hazardous Materials Incidents",
-    "why": "edition not found in the pages read; 0.5 MB against about 3.0 MB"
-   },
-   {
-    "id": "F0442",
-    "title": "Federal Guidance Reports No. 11, 12, 13 and 15 (dose and risk coefficients for radionuclides)",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0451",
-    "title": "National Engineering Handbook, Part 651: Agricultural Waste Management Field Handbook",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0452",
-    "title": "Field Book for Describing and Sampling Soils",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0501",
-    "title": "A Guide to Food Storage for Emergencies (booklet) and Food Storage & Packaging pages (wheat, white rice, dry beans, drie",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0513",
-    "title": "Homemaking Handbook for Village Workers in Many Countries",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0523",
-    "title": "Weights, Measures, and Conversion Factors for Agricultural Commodities and Their Products",
-    "why": "0.8 MB against about 5.0 MB"
-   },
-   {
-    "id": "F0535",
-    "title": "Bamboo as a Building Material",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0544",
-    "title": "Structural, Heat-Transfer, and Water-Permeability Properties of Five Earth-Wall Constructions",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0545",
-    "title": "Handbook for Building Homes of Earth",
-    "why": "5.0 MB against about 0.8 MB"
-   },
-   {
-    "id": "F0553",
-    "title": "Water Purification, Distribution and Sewage Disposal",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0557",
-    "title": "Appropriate Community Technology: A Training Manual",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0569",
-    "title": "Low-Volume Roads Engineering: Best Management Practices Field Guide",
-    "why": "187.1 MB against about 25.0 MB"
-   },
-   {
-    "id": "F0589",
-    "title": "Earthquake Safety at Home",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0594",
-    "title": "Transitional Settlement and Reconstruction after Natural Disasters (field edition)",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0597",
-    "title": "Fences",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0625",
-    "title": "Lithium-ion Battery Safety",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0647",
-    "title": "Energy units and calculators explained (with Monthly Energy Review heat-content tables)",
-    "why": "edition not found in the pages read; 21.0 MB against about 2.0 MB"
-   },
-   {
-    "id": "F0649",
-    "title": "Design Manual for High Voltage Transmission Lines",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0663",
-    "title": "Radio Operator's Handbook",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0665",
-    "title": "Visual Signals",
-    "why": "1.8 MB against about 8.0 MB"
-   },
-   {
-    "id": "F0674",
-    "title": "United States Frequency Allocation Chart",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0680",
-    "title": "Communication-Electronics Fundamentals: Digital Computers",
-    "why": "1.4 MB against about 6.0 MB"
-   },
-   {
-    "id": "F0699",
-    "title": "Steelworker Basic (NAVEDTRA 14250A); with Blueprint Reading and Sketching (NAVEDTRA 14040A) and other rate training manu",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0707",
-    "title": "How to Make Tools",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0711",
-    "title": "Lime: Its Properties and Uses",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0721",
-    "title": "Inks",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0743",
-    "title": "Safeguarding Equipment and Protecting Employees from Amputations",
-    "why": "0.6 MB against about 3.0 MB"
-   },
-   {
-    "id": "F0750",
-    "title": "Finding Your Way with Map and Compass",
-    "why": "0.2 MB against about 1.0 MB"
-   },
-   {
-    "id": "F0754",
-    "title": "Topographic Map Symbols",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0755",
-    "title": "Standard for a U.S. National Grid (with USNG instruction handouts and training map)",
-    "why": "1.0 MB against about 5.0 MB"
-   },
-   {
-    "id": "F0765",
-    "title": "U.S. Chart No. 1: Symbols, Abbreviations and Terms used on Paper and Electronic Navigational Charts",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0796",
-    "title": "Fuel Properties Comparison (chart)",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0798",
-    "title": "JetStream Downloads: Cloud Chart (Cloudwise poster front / Weatherwise poster back), Tide Wheel, lightning and space-wea",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0801",
-    "title": "Cooperative Station Observations and Maintenance",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0802",
-    "title": "Snow Measurement Guidelines for National Weather Service Surface Observing Programs",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0805",
-    "title": "Marine Safety (mariner's hurricane risk analysis guidance) with one-page PDF",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0818",
-    "title": "Ocean Literacy: The Essential Principles and Fundamental Concepts of Ocean Sciences for Learners of All Ages",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0844",
-    "title": "NWSM 10-1315: Cooperative Station Observations and Maintenance; Snow Measurement Guidelines (2014); COOP forms (WS Form ",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0862",
-    "title": "Classroom Management Idea Book",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0883",
-    "title": "Laboratory Safety Guidance",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0892",
-    "title": "NASA Learning Resources and JPL Education K-12 resources",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0904",
-    "title": "Library of Congress Classification Outline",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0908",
-    "title": "Fundamental Physical Constants: 2022 CODATA recommended values (wall chart and wallet card)",
-    "why": "0.1 MB against about 1.0 MB"
-   },
-   {
-    "id": "F0925",
-    "title": "Handbook for Trial Jurors Serving in the United States District Courts",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0939",
-    "title": "NIMS Emergency Operations Center How-To Quick Reference Guide",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0940",
-    "title": "NIMS Guideline for Mutual Aid",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0943",
-    "title": "Commander and Staff Organization and Operations",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0957",
-    "title": "Department of Defense Law of War Manual",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0964",
-    "title": "Guiding Principles on Internal Displacement",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F0979",
-    "title": "Law Enforcement Best Practices: Lessons Learned from the Field",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F1004",
-    "title": "Measuring America: The Decennial Censuses From 1790 to 2000",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F1029",
-    "title": "National Qualification System (NQS) Supplemental Documents (guideline, position task books, job titles)",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F1033",
-    "title": "NIST Handbook 133: Checking the Net Contents of Packaged Goods",
-    "why": "31.5 MB against about 5.0 MB"
-   },
-   {
-    "id": "F1038",
-    "title": "Handbook for Federal Grand Jurors",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "F1042",
-    "title": "Eyewitness Evidence: A Guide for Law Enforcement",
-    "why": "0.2 MB against about 1.0 MB"
-   },
-   {
-    "id": "F1043",
-    "title": "Electronic Crime Scene Investigation: A Guide for First Responders, Second Edition",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "GF-alberta-farm-fuel-storage-handling",
-    "title": "Farm Fuel Storage and Handling",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "GF-core-econ-the-economy-2",
-    "title": "The Economy 2.0 (Microeconomics and Macroeconomics)",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "GF-gutenberg-mcguffey-readers",
-    "title": "McGuffey's Eclectic Primer (Revised), First to Sixth Eclectic Readers, and Eclectic Spelling Book",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "GF-icrc-war-surgery-vol1",
-    "title": "War Surgery: Working with limited resources in armed conflict and other situations of violence, Volume 1",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "GF-pg-20846-noyes-handwork-in-wood",
-    "title": "Handwork in Wood (William Noyes)",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "GF-pg-21531-fairham-woodwork-joints",
-    "title": "Woodwork Joints: How They Are Set Out, How Made and Where Used (William Fairham)",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "GF-pg-24076-mairet-vegetable-dyes",
-    "title": "Vegetable Dyes: Being a Book of Recipes and Other Information Useful to the Dyer (Ethel M. Mairet)",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "GF-pg-26672-cockerell-bookbinding",
-    "title": "Bookbinding, and the Care of Books (Douglas Cockerell)",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "GF-pg-27286-runciman-gas-and-oil-engines",
-    "title": "Gas and Oil Engines, Simply Explained: An Elementary Instruction Book for Amateurs and Engine Attendants (Walter C. Runc",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "GF-pg-31630-todd-hand-loom-weaving",
-    "title": "Hand-Loom Weaving: A Manual for School and Home (Mattie Phipps Todd)",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "GF-pg-34114-thomssen-soap-making-manual",
-    "title": "Soap-Making Manual: A Practical Handbook on the Raw Materials, Their Manipulation, Analysis and Control in the Modern So",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "GF-pg-40411-binns-potters-craft",
-    "title": "The Potter's Craft: A Practical Guide for the Studio and Workshop (Charles F. Binns)",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "GF-pg-48179-manual-of-the-hand-lathe",
-    "title": "A Manual of the Hand Lathe (Egbert P. Watson)",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "GF-pg-53143-henleys-formulas",
-    "title": "Henley's Twentieth Century Formulas, Recipes and Processes (ed. Gardner D. Hiscox)",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "GF-pg-55266-danger-art-of-glass-blowing",
-    "title": "The Art of Glass-Blowing, or Plain Instructions for Making the Chemical and Philosophical Instruments Which Are Formed o",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "GF-pg-56601-procter-text-book-of-tanning",
-    "title": "A Text-book of Tanning: A Treatise on the Conversion of Skins into Leather, Both Practical and Theoretical (H. R. Procte",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "GF-pg-64281-white-how-to-make-pottery",
-    "title": "How to Make Pottery (Mary White)",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "GF-pg-70194-whitman-motor-car-principles",
-    "title": "Motor-Car Principles: The Gasoline Automobile (Roger B. Whitman)",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "GF-pg-71855-griffith-essentials-of-woodworking",
-    "title": "Essentials of Woodworking: A Textbook for Schools (Ira Samuel Griffith)",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "GF-pg-75990-roberts-rules-revised",
-    "title": "Robert's Rules of Order Revised, for Deliberative Assemblies (Henry M. Robert)",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "GF-pg-76925-elementary-lathe-practice",
-    "title": "Elementary lathe practice (T. J. Palmateer)",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "GF-pg-77246-safe-foundry-practice",
-    "title": "Safe Foundry Practice (Travelers Insurance Companies)",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "GF-pg-77619-cordage-and-cordage-hemp",
-    "title": "Cordage and Cordage Hemp and Fibres (T. Woodhouse and P. Kilgour)",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "GF-vce-apsc-202np-small-ruminant-slaughter",
-    "title": "Steps of Small Ruminant Slaughter",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "GF-wsu-home-processing-sheep-goats",
-    "title": "Home Processing of Sheep and Goats for Meat",
-    "why": "edition not found in the pages read"
-   },
-   {
-    "id": "RC-nga-pub229",
-    "title": "Sight Reduction Tables for Marine Navigation, Volumes 1-6 (all latitudes)",
-    "why": "edition not found in the pages read"
+    "id": "F0915",
+    "title": "United States Code (online, with release points)",
+    "why": "no-source-page"
    },
    {
-    "id": "RC-nga-pub249-vol2-3",
-    "title": "Sight Reduction Tables for Air Navigation, Volumes 2 and 3",
-    "why": "edition not found in the pages read"
+    "id": "GF-navy-neets-modules-1-24",
+    "title": "Navy Electricity and Electronics Training Series (NEETS), Modules 1-24 (NAVEDTRA 14173A-14196A)",
+    "why": "not looked at"
    }
   ]
  }

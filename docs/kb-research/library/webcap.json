@@ -7,24 +7,21 @@
      "url": "https://aa.usno.navy.mil/data/index",
      "scope": "site",
      "fmt": "HTML web service (API documented at /da…",
-     "title": "Celestial Navigation Data for Assumed Position and Time; Navigational Star Chart",
-     "check": "ok (3066 characters)"
+     "title": "Celestial Navigation Data for Assumed Position and Time; Navigational Star Chart"
     },
     {
      "id": "F0769",
      "url": "https://aa.usno.navy.mil/data/index",
      "scope": "site",
      "fmt": "HTML web service (API at /data/api)",
-     "title": "Data Services: Sun and Moon rise/set tables for a year, moon phases, Earth's seasons, Julian date converter, eclipses",
-     "check": "ok (3066 characters)"
+     "title": "Data Services: Sun and Moon rise/set tables for a year, moon phases, Earth's seasons, Julian date converter, eclipses"
     },
     {
      "id": "F0826",
      "url": "https://aa.usno.navy.mil/publications/index",
      "scope": "site",
      "fmt": "Web tools; annual almanacs",
-     "title": "USNO Data Services and Publications (Astronomical Almanac, Nautical Almanac, Air Almanac, Astronomical Phenomena)",
-     "check": "ok (1696 characters)"
+     "title": "USNO Data Services and Publications (Astronomical Almanac, Nautical Almanac, Air Almanac, Astronomical Phenomena)"
     }
    ],
    "name": "bastion-web_aa.usno.navy.mil",
@@ -49,8 +46,7 @@
      "url": "https://afdc.energy.gov/fuels",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Alternative Fuels Data Center: Fuels (biodiesel, ethanol, propane, natural gas, renewable diesel, hydrogen, electricity)",
-     "check": "ok (2403 characters)"
+     "title": "Alternative Fuels Data Center: Fuels (biodiesel, ethanol, propane, natural gas, renewable diesel, hydrogen, electricity)"
     }
    ],
    "name": "bastion-web_afdc.energy.gov",
@@ -82,8 +78,7 @@
      "url": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/index.html",
      "scope": "page",
      "fmt": "PDF",
-     "title": "Principles of Epidemiology in Public Health Practice, Third Edition: An Introduction to Applied Epidemiology and Biostat",
-     "check": "ok (13106 characters)"
+     "title": "Principles of Epidemiology in Public Health Practice, Third Edition: An Introduction to Applied Epidemiology and Biostat"
     }
    ],
    "name": "bastion-web_archive.cdc.gov",
@@ -108,8 +103,7 @@
      "url": "https://archive.epa.gov/water/archive/web/html/stream_index.html",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Volunteer Stream Monitoring: A Methods Manual",
-     "check": "ok (4072 characters)"
+     "title": "Volunteer Stream Monitoring: A Methods Manual"
     }
    ],
    "name": "bastion-web_archive.epa.gov",
@@ -134,48 +128,42 @@
      "url": "https://armypubs.army.mil/ProductMaps/PubForm/TC.aspx",
      "scope": "page",
      "fmt": "PDF",
-     "title": "Dental Specialist",
-     "check": "ok (19852 characters)"
+     "title": "Dental Specialist"
     },
     {
      "id": "F0174",
      "url": "https://armypubs.army.mil/ProductMaps/PubForm/TC.aspx",
      "scope": "page",
      "fmt": "PDF",
-     "title": "Sterile Processing Department",
-     "check": "ok (19852 characters)"
+     "title": "Sterile Processing Department"
     },
     {
      "id": "F0631",
      "url": "https://armypubs.army.mil/ProductMaps/PubForm/TC.aspx",
      "scope": "page",
      "fmt": "PDF",
-     "title": "Marine Electricity",
-     "check": "ok (19852 characters)"
+     "title": "Marine Electricity"
     },
     {
      "id": "F0961",
      "url": "https://armypubs.army.mil/ProductMaps/PubForm/FM.aspx",
      "scope": "page",
      "fmt": "PDF",
-     "title": "Detainee Operations",
-     "check": "ok (5242 characters)"
+     "title": "Detainee Operations"
     },
     {
      "id": "F0970",
      "url": "https://armypubs.army.mil/ProductMaps/PubForm/ATP.aspx",
      "scope": "page",
      "fmt": "PDF",
-     "title": "Physical Security (published with Change 1)",
-     "check": "ok (30919 characters)"
+     "title": "Physical Security (published with Change 1)"
     },
     {
      "id": "F0971",
      "url": "https://armypubs.army.mil/ProductMaps/PubForm/ATP.aspx",
      "scope": "page",
      "fmt": "PDF",
-     "title": "Survivability Operations (MCTP 3-34C)",
-     "check": "ok (30919 characters)"
+     "title": "Survivability Operations (MCTP 3-34C)"
     }
    ],
    "name": "bastion-web_armypubs.army.mil",
@@ -200,8 +188,7 @@
      "url": "https://bensguide.gpo.gov/",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Ben's Guide to the U.S. Government",
-     "check": "thin: 86 characters"
+     "title": "Ben's Guide to the U.S. Government"
     }
    ],
    "name": "bastion-web_bensguide.gpo.gov",
@@ -226,8 +213,7 @@
      "url": "https://cameochemicals.noaa.gov/",
      "scope": "site",
      "fmt": "HTML site / app",
-     "title": "CAMEO Chemicals",
-     "check": "ok (1087 characters)"
+     "title": "CAMEO Chemicals"
     }
    ],
    "name": "bastion-web_cameochemicals.noaa.gov",
@@ -252,8 +238,7 @@
      "url": "https://cfaes.osu.edu/fact-sheet/wild-mushrooms",
      "scope": "page",
      "fmt": "Web page",
-     "title": "Wild Mushrooms",
-     "check": "ok (10263 characters)"
+     "title": "Wild Mushrooms"
     }
    ],
    "name": "bastion-web_cfaes.osu.edu",
@@ -278,16 +263,14 @@
      "url": "https://chemm.hhs.gov/",
      "scope": "site",
      "fmt": "HTML site (installable offline web app)",
-     "title": "Chemical Hazards Emergency Medical Management (CHEMM)",
-     "check": "ok (6199 characters)"
+     "title": "Chemical Hazards Emergency Medical Management (CHEMM)"
     },
     {
      "id": "F0440",
      "url": "https://chemm.hhs.gov/",
      "scope": "site",
      "fmt": "HTML site (installable)",
-     "title": "CHEMM (Chemical Hazards Emergency Medical Management) - installable offline copy",
-     "check": "ok (6199 characters)"
+     "title": "CHEMM (Chemical Hazards Emergency Medical Management) - installable offline copy"
     }
    ],
    "name": "bastion-web_chemm.hhs.gov",
@@ -312,8 +295,7 @@
      "url": "https://clinicalinfo.hiv.gov/en/guidelines",
      "scope": "page",
      "fmt": "PDF",
-     "title": "HHS HIV/AIDS Clinical Guidelines (adult/adolescent ARV, opportunistic infections, perinatal, pediatric)",
-     "check": "ok (3661 characters)"
+     "title": "HHS HIV/AIDS Clinical Guidelines (adult/adolescent ARV, opportunistic infections, perinatal, pediatric)"
     }
    ],
    "name": "bastion-web_clinicalinfo.hiv.gov",
@@ -338,8 +320,7 @@
      "url": "https://constitution.congress.gov/",
      "scope": "page",
      "fmt": "HTML",
-     "title": "Constitution Annotated",
-     "check": "ok (2884 characters)"
+     "title": "Constitution Annotated"
     }
    ],
    "name": "bastion-web_constitution.congress.gov",
@@ -364,8 +345,7 @@
      "url": "https://content.ces.ncsu.edu/extension-gardener-handbook",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "North Carolina Extension Gardener Handbook",
-     "check": "ok (7763 characters)"
+     "title": "North Carolina Extension Gardener Handbook"
     }
    ],
    "name": "bastion-web_content.ces.ncsu.edu",
@@ -390,8 +370,7 @@
      "url": "https://dlmf.nist.gov/",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "NIST Digital Library of Mathematical Functions (DLMF)",
-     "check": "ok (2071 characters)"
+     "title": "NIST Digital Library of Mathematical Functions (DLMF)"
     }
    ],
    "name": "bastion-web_dlmf.nist.gov",
@@ -416,8 +395,7 @@
      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SEcatalog.html",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Five Millennium Catalog of Solar Eclipses: -1999 to +3000",
-     "check": "ok (12442 characters)"
+     "title": "Five Millennium Catalog of Solar Eclipses: -1999 to +3000"
     }
    ],
    "name": "bastion-web_eclipse.gsfc.nasa.gov",
@@ -442,8 +420,7 @@
      "url": "https://emergency.unhcr.org/emergency-assistance/shelter-camp-and-settlement/shelter-and-housing/emergency-shelter-solutions-and-standards",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "UNHCR Emergency Handbook: Emergency Shelter Solutions and Standards; with the UNHCR Shelter Design Catalogue",
-     "check": "ok (12919 characters)"
+     "title": "UNHCR Emergency Handbook: Emergency Shelter Solutions and Standards; with the UNHCR Shelter Design Catalogue"
     }
    ],
    "name": "bastion-web_emergency.unhcr.org",
@@ -468,16 +445,14 @@
      "url": "https://extension.missouri.edu/publications/g2208",
      "scope": "page",
      "fmt": "HTML page",
-     "title": "Home Slaughtering and Processing of Beef",
-     "check": "ok (14041 characters)"
+     "title": "Home Slaughtering and Processing of Beef"
     },
     {
      "id": "GF-mu-eq678-petroleum-storage-groundwater",
      "url": "https://extension.missouri.edu/publications/eq678",
      "scope": "page",
      "fmt": "Web page",
-     "title": "Reducing the Risk of Groundwater Contamination by Improving Petroleum Product Storage",
-     "check": "ok (12624 characters)"
+     "title": "Reducing the Risk of Groundwater Contamination by Improving Petroleum Product Storage"
     }
    ],
    "name": "bastion-web_extension.missouri.edu",
@@ -502,16 +477,14 @@
      "url": "https://extension.psu.edu/proper-field-dressing-and-handling-of-wild-game-and-fish",
      "scope": "page",
      "fmt": "HTML article (printed copy sold)",
-     "title": "Proper Field Dressing and Handling of Wild Game and Fish",
-     "check": "ok (37080 characters)"
+     "title": "Proper Field Dressing and Handling of Wild Game and Fish"
     },
     {
      "id": "F0474",
      "url": "https://extension.psu.edu/agricultural-alternatives",
      "scope": "site",
      "fmt": "HTML pages",
-     "title": "Agricultural Alternatives series (beef cow-calf, feeding beef cattle, spring lamb, meat goat, dairy goat, small-scale eg",
-     "check": "ok (8307 characters)"
+     "title": "Agricultural Alternatives series (beef cow-calf, feeding beef cattle, spring lamb, meat goat, dairy goat, small-scale eg"
     }
    ],
    "name": "bastion-web_extension.psu.edu",
@@ -536,16 +509,14 @@
      "url": "https://extension.umn.edu/planting-and-growing-guides/saving-vegetable-seeds",
      "scope": "page",
      "fmt": "HTML page",
-     "title": "Saving vegetable seeds",
-     "check": "ok (10699 characters)"
+     "title": "Saving vegetable seeds"
     },
     {
      "id": "F0493",
      "url": "https://extension.umn.edu/planting-and-growing-guides/harvesting-and-storing-home-garden-vegetables",
      "scope": "page",
      "fmt": "HTML page",
-     "title": "Harvesting and storing home garden vegetables",
-     "check": "ok (9719 characters)"
+     "title": "Harvesting and storing home garden vegetables"
     }
    ],
    "name": "bastion-web_extension.umn.edu",
@@ -563,28 +534,6 @@
    "sha256": "9c71ae5d676556fbefd9f8254a7082a8931bb626a7abd2548e9c1f962240244d",
    "zimCheck": "ok"
   },
-  "fsis-prod.fsis.usda.gov": {
-   "seeds": [
-    {
-     "id": "F0494",
-     "url": "https://fsis-prod.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/meat/jerky",
-     "scope": "page",
-     "fmt": "HTML page",
-     "title": "Jerky and Food Safety"
-    }
-   ],
-   "name": "bastion-web_fsis-prod.fsis.usda.gov",
-   "exit": 9,
-   "minutes": 0.3,
-   "captured": "2026-12-03",
-   "crawled": 0,
-   "total": 1,
-   "failed": 1,
-   "excluded": 0,
-   "limitHit": false,
-   "pageLimit": 400,
-   "kept": ".tmp9n6h9u24"
-  },
   "geodesy.noaa.gov": {
    "seeds": [
     {
@@ -592,8 +541,7 @@
      "url": "https://geodesy.noaa.gov/datums/index.shtml",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Datums and Reference Frames",
-     "check": "ok (2240 characters)"
+     "title": "Datums and Reference Frames"
     }
    ],
    "name": "bastion-web_geodesy.noaa.gov",
@@ -618,8 +566,7 @@
      "url": "https://gml.noaa.gov/grad/solcalc/",
      "scope": "site",
      "fmt": "HTML tool + spreadsheets",
-     "title": "NOAA Solar Calculator (and solar calculation details / spreadsheets)",
-     "check": "ok (12730 characters)"
+     "title": "NOAA Solar Calculator (and solar calculation details / spreadsheets)"
     }
    ],
    "name": "bastion-web_gml.noaa.gov",
@@ -644,8 +591,7 @@
      "url": "https://guides.loc.gov/federalist-papers/",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Federalist Papers: Primary Documents in American History (full text of Nos. 1-85)",
-     "check": "ok (2907 characters)"
+     "title": "Federalist Papers: Primary Documents in American History (full text of Nos. 1-85)"
     }
    ],
    "name": "bastion-web_guides.loc.gov",
@@ -670,8 +616,7 @@
      "url": "https://heat.gov/",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Heat.gov (planning and preparing, heat action planning, tools)",
-     "check": "thin: 159 characters"
+     "title": "Heat.gov (planning and preparing, heat action planning, tools)"
     }
    ],
    "name": "bastion-web_heat.gov",
@@ -696,8 +641,7 @@
      "url": "https://history.state.gov/milestones",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Milestones in the History of U.S. Foreign Relations",
-     "check": "ok (3199 characters)"
+     "title": "Milestones in the History of U.S. Foreign Relations"
     }
    ],
    "name": "bastion-web_history.state.gov",
@@ -722,8 +666,7 @@
      "url": "https://home.nps.gov/articles/gtgemergencyplan.htm",
      "scope": "page",
      "fmt": "HTML",
-     "title": "Outdoor Emergency Plan",
-     "check": "ok (9798 characters)"
+     "title": "Outdoor Emergency Plan"
     }
    ],
    "name": "bastion-web_home.nps.gov",
@@ -748,8 +691,7 @@
      "url": "https://ipm.ucanr.edu/",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "UC IPM: Home, Garden, Turf and Landscape Pests; Agriculture Pest Management Guidelines; Natural Enemies Gallery; Weed Ga",
-     "check": "ok (2804 characters)"
+     "title": "UC IPM: Home, Garden, Turf and Landscape Pests; Agriculture Pest Management Guidelines; Natural Enemies Gallery; Weed Ga"
     }
    ],
    "name": "bastion-web_ipm.ucanr.edu",
@@ -774,8 +716,7 @@
      "url": "https://its.ntia.gov/about/resources/federal-standard-1037c/",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Federal Standard 1037C, Telecommunications: Glossary of Telecommunication Terms",
-     "check": "ok (1696 characters)"
+     "title": "Federal Standard 1037C, Telecommunications: Glossary of Telecommunication Terms"
     }
    ],
    "name": "bastion-web_its.ntia.gov",
@@ -800,8 +741,7 @@
      "url": "https://medlineplus.gov/ency/article/000010.htm",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "CPR: MedlinePlus Medical Encyclopedia",
-     "check": "ok (3142 characters)"
+     "title": "CPR: MedlinePlus Medical Encyclopedia"
     }
    ],
    "name": "bastion-web_medlineplus.gov",
@@ -848,8 +788,7 @@
      "url": "https://nchfp.uga.edu/",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "National Center for Home Food Preservation website: Canning, Jams & Jellies, Pickling, Fermenting, Freezing, Drying, Cur",
-     "check": "ok (1674 characters)"
+     "title": "National Center for Home Food Preservation website: Canning, Jams & Jellies, Pickling, Fermenting, Freezing, Drying, Cur"
     }
    ],
    "name": "bastion-web_nchfp.uga.edu",
@@ -874,8 +813,7 @@
      "url": "https://nssdc.gsfc.nasa.gov/planetary/planetfact.html",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Planetary Fact Sheets",
-     "check": "ok (744 characters)"
+     "title": "Planetary Fact Sheets"
     }
    ],
    "name": "bastion-web_nssdc.gsfc.nasa.gov",
@@ -900,8 +838,7 @@
      "url": "https://oceanservice.noaa.gov/education/tutorial_tides/welcome.html",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "NOS Education: Tides and Water Levels tutorial (sibling tutorials cover other ocean topics)",
-     "check": "ok (1618 characters)"
+     "title": "NOS Education: Tides and Water Levels tutorial (sibling tutorials cover other ocean topics)"
     }
    ],
    "name": "bastion-web_oceanservice.noaa.gov",
@@ -926,8 +863,7 @@
      "url": "https://ods.od.nih.gov/factsheets/list-all/",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Dietary Supplement Fact Sheets (Health Professional and Consumer versions for each vitamin and mineral) and Nutrient Rec",
-     "check": "ok (41499 characters)"
+     "title": "Dietary Supplement Fact Sheets (Health Professional and Consumer versions for each vitamin and mineral) and Nutrient Rec"
     }
    ],
    "name": "bastion-web_ods.od.nih.gov",
@@ -952,8 +888,7 @@
      "url": "https://planthardiness.ars.usda.gov/pages/map-downloads",
      "scope": "page",
      "fmt": "PNG / PDF map images",
-     "title": "USDA Plant Hardiness Zone Map",
-     "check": "ok (4123 characters)"
+     "title": "USDA Plant Hardiness Zone Map"
     }
    ],
    "name": "bastion-web_planthardiness.ars.usda.gov",
@@ -978,8 +913,7 @@
      "url": "https://poisonhelp.hrsa.gov/",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Poison Help (poisonhelp.hrsa.gov)",
-     "check": "ok (765 characters)"
+     "title": "Poison Help (poisonhelp.hrsa.gov)"
     }
    ],
    "name": "bastion-web_poisonhelp.hrsa.gov",
@@ -1004,8 +938,7 @@
      "url": "https://poultry.extension.org/",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Poultry Extension (small and backyard flocks)",
-     "check": "ok (1658 characters)"
+     "title": "Poultry Extension (small and backyard flocks)"
     }
    ],
    "name": "bastion-web_poultry.extension.org",
@@ -1030,8 +963,7 @@
      "url": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
      "scope": "site",
      "fmt": "Web tool",
-     "title": "PubChem Periodic Table of Elements",
-     "check": "thin: 122 characters"
+     "title": "PubChem Periodic Table of Elements"
     }
    ],
    "name": "bastion-web_pubchem.ncbi.nlm.nih.gov",
@@ -1056,16 +988,14 @@
      "url": "https://pubs.nmsu.edu/_l/L101/index.html",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "How to Prepare Pelts",
-     "check": "ok (27151 characters)"
+     "title": "How to Prepare Pelts"
     },
     {
      "id": "F0713",
      "url": "https://pubs.nmsu.edu/_c/",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Clothing and Clothing Construction guides (C-series): Sewing Machine Maintenance (C-102), Sewing Shortcuts (C-104), Chec",
-     "check": "ok (2236 characters)"
+     "title": "Clothing and Clothing Construction guides (C-series): Sewing Machine Maintenance (C-102), Sewing Shortcuts (C-104), Chec"
     }
    ],
    "name": "bastion-web_pubs.nmsu.edu",
@@ -1086,36 +1016,46 @@
   "pubs.usgs.gov": {
    "seeds": [
     {
+     "id": "F0730",
+     "url": "https://pubs.usgs.gov/gip/prospect2/prospectgip.html",
+     "scope": "page",
+     "fmt": "PDF",
+     "title": "Prospecting for Gold in the United States; and Collecting Rocks"
+    },
+    {
+     "id": "F0730",
+     "url": "https://pubs.usgs.gov/gip/collect1/collectgip.html",
+     "scope": "page",
+     "fmt": "PDF",
+     "title": "Prospecting for Gold in the United States; and Collecting Rocks"
+    },
+    {
      "id": "F0808",
      "url": "https://pubs.usgs.gov/gip/dynamic/dynamic.html",
      "scope": "site",
      "fmt": "HTML book",
-     "title": "This Dynamic Earth: The Story of Plate Tectonics (Kious & Tilling)",
-     "check": "ok (2125 characters)"
+     "title": "This Dynamic Earth: The Story of Plate Tectonics (Kious & Tilling)"
     },
     {
      "id": "F0809",
      "url": "https://pubs.usgs.gov/gip/earthq1/",
      "scope": "site",
      "fmt": "HTML booklet",
-     "title": "Earthquakes (Kaye M. Shedlock and co-author) - General Interest Publication",
-     "check": "ok (727 characters)"
+     "title": "Earthquakes (Kaye M. Shedlock and co-author) - General Interest Publication"
     },
     {
      "id": "F0811",
      "url": "https://pubs.usgs.gov/gip/volc/",
      "scope": "site",
      "fmt": "HTML booklet",
-     "title": "Volcanoes (Robert I. Tilling) - General Interest Publication",
-     "check": "thin: 227 characters"
+     "title": "Volcanoes (Robert I. Tilling) - General Interest Publication"
     },
     {
      "id": "F0813",
      "url": "https://pubs.usgs.gov/gip/geotime/",
      "scope": "site",
      "fmt": "HTML booklet",
-     "title": "Geologic Time - General Interest Publication",
-     "check": "thin: 205 characters"
+     "title": "Geologic Time - General Interest Publication"
     }
    ],
    "name": "bastion-web_pubs.usgs.gov",
@@ -1136,20 +1076,25 @@
   "remm.hhs.gov": {
    "seeds": [
     {
+     "id": "F0085",
+     "url": "https://remm.hhs.gov/radtriage.htm",
+     "scope": "page",
+     "fmt": "HTML pages + small PDFs",
+     "title": "Triage Guidelines: START Adult Triage Algorithm; JumpSTART (children); SALT; Scarce Resources Triage Tool"
+    },
+    {
      "id": "F0100",
      "url": "https://remm.hhs.gov/radtriage.htm",
      "scope": "page",
      "fmt": "HTML page",
-     "title": "JumpSTART Pediatric Triage Algorithm",
-     "check": "ok (17219 characters)"
+     "title": "JumpSTART Pediatric Triage Algorithm"
     },
     {
      "id": "F0396",
      "url": "https://remm.hhs.gov/download.htm",
      "scope": "site",
      "fmt": "HTML site (downloadable)",
-     "title": "Radiation Emergency Medical Management (REMM)",
-     "check": "ok (4040 characters)"
+     "title": "Radiation Emergency Medical Management (REMM)"
     }
    ],
    "name": "bastion-web_remm.hhs.gov",
@@ -1174,8 +1119,7 @@
      "url": "https://rtlt.preptoolkit.fema.gov/Public",
      "scope": "site",
      "fmt": "Web application",
-     "title": "Resource Typing Library Tool (RTLT): national resource typing definitions, position qualifications, Position Task Books",
-     "check": "ok (459 characters)"
+     "title": "Resource Typing Library Tool (RTLT): national resource typing definitions, position qualifications, Position Task Books"
     }
    ],
    "name": "bastion-web_rtlt.preptoolkit.fema.gov",
@@ -1196,28 +1140,32 @@
   "science.nasa.gov": {
    "seeds": [
     {
+     "id": "C0059",
+     "url": "https://science.nasa.gov/learn/resources/",
+     "scope": "site",
+     "fmt": "HTML/PDF",
+     "title": "Learning Resources"
+    },
+    {
      "id": "F0656",
      "url": "https://science.nasa.gov/learn/basics-of-space-flight/",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Basics of Space Flight, Chapter 10: Telecom",
-     "check": "ok (6638 characters)"
+     "title": "Basics of Space Flight, Chapter 10: Telecom"
     },
     {
      "id": "F0822",
      "url": "https://science.nasa.gov/",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "NASA Science (science.nasa.gov)",
-     "check": "ok (15224 characters)"
+     "title": "NASA Science (science.nasa.gov)"
     },
     {
      "id": "F0823",
      "url": "https://science.nasa.gov/learn/basics-of-space-flight/",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Basics of Space Flight",
-     "check": "ok (6638 characters)"
+     "title": "Basics of Space Flight"
     }
    ],
    "name": "bastion-web_science.nasa.gov",
@@ -1242,24 +1190,21 @@
      "url": "https://tidesandcurrents.noaa.gov/tide_predictions.html",
      "scope": "site",
      "fmt": "HTML web service",
-     "title": "Tide Predictions (per-station) and Historic Tide and Tidal Current Tables",
-     "check": "ok (1397 characters)"
+     "title": "Tide Predictions (per-station) and Historic Tide and Tidal Current Tables"
     },
     {
      "id": "F0816",
      "url": "https://tidesandcurrents.noaa.gov/education.html",
      "scope": "site",
      "fmt": "HTML pages",
-     "title": "Our Restless Tides",
-     "check": "ok (8004 characters)"
+     "title": "Our Restless Tides"
     },
     {
      "id": "F0821",
      "url": "https://tidesandcurrents.noaa.gov/tide_predictions.html",
      "scope": "site",
      "fmt": "Web tool; per-station annual files",
-     "title": "NOAA Tide Predictions (station annual predictions)",
-     "check": "ok (1397 characters)"
+     "title": "NOAA Tide Predictions (station annual predictions)"
     }
    ],
    "name": "bastion-web_tidesandcurrents.noaa.gov",
@@ -1280,12 +1225,18 @@
   "training.fema.gov": {
    "seeds": [
     {
+     "id": "F0935",
+     "url": "https://training.fema.gov/emiweb/is/icsresource/",
+     "scope": "site",
+     "fmt": "HTML site + PDFs",
+     "title": "ICS Resource Center (forms, position checklists, ICS review document, job aids, glossary)"
+    },
+    {
      "id": "C0054",
      "url": "https://training.fema.gov/programs/nims-ics-position-specific/",
      "scope": "page",
      "fmt": "PDF",
-     "title": "National Incident Management System",
-     "check": "ok (7050 characters)"
+     "title": "National Incident Management System"
     }
    ],
    "name": "bastion-web_training.fema.gov",
@@ -1310,8 +1261,7 @@
      "url": "https://training.seer.cancer.gov/anatomy/",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "SEER Training Modules: Anatomy & Physiology",
-     "check": "ok (1247 characters)"
+     "title": "SEER Training Modules: Anatomy & Physiology"
     }
    ],
    "name": "bastion-web_training.seer.cancer.gov",
@@ -1336,8 +1286,7 @@
      "url": "https://volcanoes.usgs.gov/volcanic_ash/",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Volcanic Ash Impacts & Mitigation (web encyclopedia: health, buildings, water, power, agriculture, equipment, cleanup an",
-     "check": "ok (3044 characters)"
+     "title": "Volcanic Ash Impacts & Mitigation (web encyclopedia: health, buildings, water, power, agriculture, equipment, cleanup an"
     }
    ],
    "name": "bastion-web_volcanoes.usgs.gov",
@@ -1362,8 +1311,7 @@
      "url": "https://webbook.nist.gov/chemistry/",
      "scope": "site",
      "fmt": "Web database",
-     "title": "NIST Chemistry WebBook",
-     "check": "ok (7394 characters)"
+     "title": "NIST Chemistry WebBook"
     }
    ],
    "name": "bastion-web_webbook.nist.gov",
@@ -1388,8 +1336,7 @@
      "url": "https://www.ams.usda.gov/grades-standards",
      "scope": "page",
      "fmt": "HTML site + PDFs",
-     "title": "Grades and Standards (US grade standards for fruits, vegetables, grain, meat, poultry, eggs, dairy, cotton, wool and mor",
-     "check": "ok (1318 characters)"
+     "title": "Grades and Standards (US grade standards for fruits, vegetables, grain, meat, poultry, eggs, dairy, cotton, wool and mor"
     }
    ],
    "name": "bastion-web_www.ams.usda.gov",
@@ -1414,8 +1361,14 @@
      "url": "https://www.aphis.usda.gov/animal-emergencies",
      "scope": "page",
      "fmt": "HTML/PDF",
-     "title": "Animal Emergencies – Resources & Guidance",
-     "check": "ok (5032 characters)"
+     "title": "Animal Emergencies – Resources & Guidance"
+    },
+    {
+     "id": "F0480",
+     "url": "https://www.aphis.usda.gov/livestock-poultry-disease/avian/defend-the-flock",
+     "scope": "page",
+     "fmt": "HTML site / PDF",
+     "title": "Defend the Flock Resource Center (biosecurity checklists, Biosecurity Workbook, avian influenza factsheet, toolkit)"
     }
    ],
    "name": "bastion-web_www.aphis.usda.gov",
@@ -1440,24 +1393,21 @@
      "url": "https://www.archives.gov/records-mgmt/essential-records/essential-records-guide",
      "scope": "page",
      "fmt": "HTML",
-     "title": "Essential Records Guide",
-     "check": "ok (1417 characters)"
+     "title": "Essential Records Guide"
     },
     {
      "id": "F0911",
      "url": "https://www.archives.gov/founding-docs",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "America's Founding Documents (Declaration of Independence, Constitution, Bill of Rights: transcripts)",
-     "check": "ok (2716 characters)"
+     "title": "America's Founding Documents (Declaration of Independence, Constitution, Bill of Rights: transcripts)"
     },
     {
      "id": "F1011",
      "url": "https://www.archives.gov/preservation/family-archives",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "How to Preserve Family Archives (papers and photographs)",
-     "check": "ok (855 characters)"
+     "title": "How to Preserve Family Archives (papers and photographs)"
     }
    ],
    "name": "bastion-web_www.archives.gov",
@@ -1482,8 +1432,7 @@
      "url": "https://www.bls.gov/ooh/",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Occupational Outlook Handbook",
-     "check": "ok (69401 characters)"
+     "title": "Occupational Outlook Handbook"
     }
    ],
    "name": "bastion-web_www.bls.gov",
@@ -1508,8 +1457,7 @@
      "url": "https://www.cancer.gov/publications/pdq",
      "scope": "page",
      "fmt": "HTML",
-     "title": "PDQ Cancer Information Summaries (incl. supportive and palliative care: pain, nausea, last days of life)",
-     "check": "ok (1034 characters)"
+     "title": "PDQ Cancer Information Summaries (incl. supportive and palliative care: pain, nausea, last days of life)"
     }
    ],
    "name": "bastion-web_www.cancer.gov",
@@ -1534,8 +1482,7 @@
      "url": "https://www.ccohs.ca/oshanswers/safety_haz/",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "OSH Answers Fact Sheets: Safety Hazards (hand tools, powered hand tools, welding, woodworking machines, metalworking mac",
-     "check": "ok (2420 characters)"
+     "title": "OSH Answers Fact Sheets: Safety Hazards (hand tools, powered hand tools, welding, woodworking machines, metalworking mac"
     }
    ],
    "name": "bastion-web_www.ccohs.ca",
@@ -1556,564 +1503,522 @@
   "www.cdc.gov": {
    "seeds": [
     {
+     "id": "F0199",
+     "url": "https://www.cdc.gov/global-water-sanitation-hygiene/about/about-safe-water-storage.html",
+     "scope": "page",
+     "fmt": "HTML pages + PDFs on CDC Stacks",
+     "title": "Household Water Treatment; Safe Water Storage (Global WASH)"
+    },
+    {
      "id": "C0015",
      "url": "https://www.cdc.gov/radiation-emergencies/",
      "scope": "site",
      "fmt": "HTML",
-     "title": "Radiation Emergencies",
-     "check": "ok (2640 characters)"
+     "title": "Radiation Emergencies"
     },
     {
      "id": "C0040",
      "url": "https://www.cdc.gov/prepare-your-health/take-action/power-sources.html",
      "scope": "page",
      "fmt": "HTML",
-     "title": "Power Sources: Prepare Your Health",
-     "check": "ok (1972 characters)"
+     "title": "Power Sources: Prepare Your Health"
     },
     {
      "id": "C0047",
      "url": "https://www.cdc.gov/project-firstline/",
      "scope": "page",
      "fmt": "HTML/PDF",
-     "title": "Project Firstline",
-     "check": "ok (1454 characters)"
+     "title": "Project Firstline"
     },
     {
      "id": "C0067",
      "url": "https://www.cdc.gov/water-emergency/index.html",
      "scope": "page",
      "fmt": "HTML",
-     "title": "Water, Sanitation, and Hygiene-related Emergencies and Outbreaks",
-     "check": "ok (2012 characters)"
+     "title": "Water, Sanitation, and Hygiene-related Emergencies and Outbreaks"
     },
     {
      "id": "F0044",
      "url": "https://www.cdc.gov/heat-health/about/index.html",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "About Heat and Your Health (CDC Heat Health site)",
-     "check": "ok (4167 characters)"
+     "title": "About Heat and Your Health (CDC Heat Health site)"
     },
     {
      "id": "F0045",
      "url": "https://www.cdc.gov/winter-weather/prevention/index.html",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Preventing Hypothermia (CDC Winter Weather site; includes frostbite first aid)",
-     "check": "ok (7069 characters)"
+     "title": "Preventing Hypothermia (CDC Winter Weather site; includes frostbite first aid)"
     },
     {
      "id": "F0046",
      "url": "https://www.cdc.gov/niosh/heat-stress/about/index.html",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Heat Stress and Workers",
-     "check": "ok (3203 characters)"
+     "title": "Heat Stress and Workers"
     },
     {
      "id": "F0047",
      "url": "https://www.cdc.gov/niosh/cold-stress/about/index.html",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Cold Stress and Workers",
-     "check": "ok (4816 characters)"
+     "title": "Cold Stress and Workers"
     },
     {
      "id": "F0048",
      "url": "https://www.cdc.gov/lightning/about/index.html",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Lightning and Your Safety (CDC Lightning site)",
-     "check": "ok (2932 characters)"
+     "title": "Lightning and Your Safety (CDC Lightning site)"
     },
     {
      "id": "F0062",
      "url": "https://www.cdc.gov/yellow-book/hcp/contents/index.html",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "CDC Yellow Book 2026: Environmental Hazards & Risks (High-Altitude Travel and Altitude Illness; Heat and Cold Illness in",
-     "check": "ok (4937 characters)"
+     "title": "CDC Yellow Book 2026: Environmental Hazards & Risks (High-Altitude Travel and Altitude Illness; Heat and Cold Illness in"
     },
     {
      "id": "F0064",
      "url": "https://www.cdc.gov/niosh/outdoor-workers/about/venomous-snakes.html",
      "scope": "page",
      "fmt": "HTML page",
-     "title": "Venomous Snakes at Work",
-     "check": "ok (8294 characters)"
+     "title": "Venomous Snakes at Work"
     },
     {
      "id": "F0065",
      "url": "https://www.cdc.gov/niosh/outdoor-workers/about/venomous-spiders.html",
      "scope": "page",
      "fmt": "HTML page",
-     "title": "Venomous Spiders at Work",
-     "check": "ok (5033 characters)"
+     "title": "Venomous Spiders at Work"
     },
     {
      "id": "F0066",
      "url": "https://www.cdc.gov/niosh/outdoor-workers/about/insects-and-scorpions.html",
      "scope": "page",
      "fmt": "HTML page",
-     "title": "Insects and Scorpions at Work",
-     "check": "ok (6388 characters)"
+     "title": "Insects and Scorpions at Work"
     },
     {
      "id": "F0068",
      "url": "https://www.cdc.gov/carbon-monoxide/about/index.html",
      "scope": "page",
      "fmt": "HTML page",
-     "title": "Carbon Monoxide (CO) Poisoning Basics",
-     "check": "ok (6050 characters)"
+     "title": "Carbon Monoxide (CO) Poisoning Basics"
     },
     {
      "id": "F0073",
      "url": "https://www.cdc.gov/rabies/hcp/clinical-care/post-exposure-prophylaxis.html",
      "scope": "page",
      "fmt": "HTML page",
-     "title": "Rabies Post-exposure Prophylaxis Guidance",
-     "check": "ok (14703 characters)"
+     "title": "Rabies Post-exposure Prophylaxis Guidance"
     },
     {
      "id": "F0074",
      "url": "https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/poisonings-envenomations-and-toxic-exposures-during-travel.html",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "CDC Yellow Book 2026: Poisonings, Envenomations, and Toxic Exposures During Travel; Zoonotic Exposures: Bites, Scratches",
-     "check": "ok (39192 characters)"
+     "title": "CDC Yellow Book 2026: Poisonings, Envenomations, and Toxic Exposures During Travel; Zoonotic Exposures: Bites, Scratches"
     },
     {
      "id": "F0080",
      "url": "https://www.cdc.gov/tetanus/hcp/clinical-guidance/index.html",
      "scope": "page",
      "fmt": "HTML page + PDF flow chart",
-     "title": "Clinical Guidance for Wound Management to Prevent Tetanus",
-     "check": "ok (5519 characters)"
+     "title": "Clinical Guidance for Wound Management to Prevent Tetanus"
     },
     {
      "id": "F0094",
      "url": "https://www.cdc.gov/heat-health/risk-factors/index.html",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "CDC Heat Health: Risk Factors (Infants and Children; Older Adults 65+; Toolkit for Pregnant Women; Heart Disease; Asthma",
-     "check": "ok (3169 characters)"
+     "title": "CDC Heat Health: Risk Factors (Infants and Children; Older Adults 65+; Toolkit for Pregnant Women; Heart Disease; Asthma"
     },
     {
      "id": "F0106",
      "url": "https://www.cdc.gov/health-topics.html",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "CDC Health Topics A-Z Index",
-     "check": "ok (1337 characters)"
+     "title": "CDC Health Topics A-Z Index"
     },
     {
      "id": "F0115",
      "url": "https://www.cdc.gov/yellow-book/hcp/about/index.html",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "CDC Yellow Book: Health Information for International Travel",
-     "check": "ok (20009 characters)"
+     "title": "CDC Yellow Book: Health Information for International Travel"
     },
     {
      "id": "F0116",
      "url": "https://www.cdc.gov/dpdx/index.html",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "DPDx — Laboratory Identification of Parasites of Public Health Concern",
-     "check": "ok (3726 characters)"
+     "title": "DPDx — Laboratory Identification of Parasites of Public Health Concern"
     },
     {
      "id": "F0117",
      "url": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/index.html",
      "scope": "page",
      "fmt": "HTML site (chapter PDFs)",
-     "title": "Epidemiology and Prevention of Vaccine-Preventable Diseases (The Pink Book)",
-     "check": "ok (5760 characters)"
+     "title": "Epidemiology and Prevention of Vaccine-Preventable Diseases (The Pink Book)"
     },
     {
      "id": "F0119",
      "url": "https://www.cdc.gov/malaria/hcp/clinical-guidance/index.html",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Malaria: Clinical Guidance (Treatment of Malaria, with Appendix A: Treatment Tables)",
-     "check": "ok (3611 characters)"
+     "title": "Malaria: Clinical Guidance (Treatment of Malaria, with Appendix A: Treatment Tables)"
     },
     {
      "id": "F0121",
      "url": "https://www.cdc.gov/tb/hcp/clinical-guidance/index.html",
      "scope": "page",
      "fmt": "HTML site / PDF",
-     "title": "Tuberculosis: Clinical Guidance (index of CDC and ATS/CDC/ERS/IDSA guidelines)",
-     "check": "ok (6715 characters)"
+     "title": "Tuberculosis: Clinical Guidance (index of CDC and ATS/CDC/ERS/IDSA guidelines)"
     },
     {
      "id": "F0136",
      "url": "https://www.cdc.gov/antibiotic-use/hcp/clinical-care/adult-outpatient.html",
      "scope": "page",
      "fmt": "HTML",
-     "title": "Antibiotic Prescribing and Use: Outpatient Clinical Care for Adults",
-     "check": "ok (9014 characters)"
+     "title": "Antibiotic Prescribing and Use: Outpatient Clinical Care for Adults"
     },
     {
      "id": "F0151",
      "url": "https://www.cdc.gov/growthcharts/index.htm",
      "scope": "page",
      "fmt": "PDF charts + data tables",
-     "title": "Growth Charts (WHO standards 0-2 years; CDC charts 2 years and older; CDC extended BMI-for-age charts)",
-     "check": "ok (1716 characters)"
+     "title": "Growth Charts (WHO standards 0-2 years; CDC charts 2 years and older; CDC extended BMI-for-age charts)"
     },
     {
      "id": "F0152",
      "url": "https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-age.html",
      "scope": "page",
      "fmt": "PDF",
-     "title": "Child and Adolescent Immunization Schedule by Age; Adult Immunization Schedule by Age",
-     "check": "ok (7357 characters)"
+     "title": "Child and Adolescent Immunization Schedule by Age; Adult Immunization Schedule by Age"
     },
     {
      "id": "F0201",
      "url": "https://www.cdc.gov/water-emergency/about/index.html",
      "scope": "page",
      "fmt": "HTML page + PDF fact sheets",
-     "title": "How to Make Water Safe in an Emergency (with fact sheets 'Make Water Safe During an Emergency' and 'Use Safe Water Durin",
-     "check": "ok (9583 characters)"
+     "title": "How to Make Water Safe in an Emergency (with fact sheets 'Make Water Safe During an Emergency' and 'Use Safe Water Durin"
     },
     {
      "id": "F0203",
      "url": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/water-disinfection-for-travelers.html",
      "scope": "page",
      "fmt": "HTML page",
-     "title": "CDC Yellow Book 2026 — Water Disinfection for Travelers",
-     "check": "ok (23857 characters)"
+     "title": "CDC Yellow Book 2026 — Water Disinfection for Travelers"
     },
     {
      "id": "F0205",
      "url": "https://www.cdc.gov/drinking-water/safety/index.html",
      "scope": "site",
      "fmt": "HTML site section",
-     "title": "Well Water Safety (Guidelines for Testing Well Water; Guidelines for Treating Well Water)",
-     "check": "ok (6538 characters)"
+     "title": "Well Water Safety (Guidelines for Testing Well Water; Guidelines for Treating Well Water)"
     },
     {
      "id": "F0207",
      "url": "https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html",
      "scope": "site",
      "fmt": "HTML pages",
-     "title": "How to Create and Store an Emergency Water Supply; How to Find Clean Water in an Emergency",
-     "check": "ok (5408 characters)"
+     "title": "How to Create and Store an Emergency Water Supply; How to Find Clean Water in an Emergency"
     },
     {
      "id": "F0208",
      "url": "https://www.cdc.gov/water-emergency/about/how-to-disinfect-wells-after-an-emergency.html",
      "scope": "page",
      "fmt": "HTML page",
-     "title": "How to Disinfect Wells After an Emergency",
-     "check": "ok (15248 characters)"
+     "title": "How to Disinfect Wells After an Emergency"
     },
     {
      "id": "F0213",
      "url": "https://www.cdc.gov/water-emergency/hcp/toolkit/index.html",
      "scope": "page",
      "fmt": "PDF",
-     "title": "Emergency Water Supply Planning Guide for Hospitals and Healthcare Facilities",
-     "check": "ok (3505 characters)"
+     "title": "Emergency Water Supply Planning Guide for Hospitals and Healthcare Facilities"
     },
     {
      "id": "F0225",
      "url": "https://www.cdc.gov/clean-hands/about/index.html",
      "scope": "site",
      "fmt": "HTML site section",
-     "title": "Clean Hands — About Handwashing",
-     "check": "ok (4105 characters)"
+     "title": "Clean Hands — About Handwashing"
     },
     {
      "id": "F0226",
      "url": "https://www.cdc.gov/water-emergency/safety/guidelines-for-personal-hygiene-during-an-emergency.html",
      "scope": "page",
      "fmt": "HTML page",
-     "title": "Guidelines for Personal Hygiene During an Emergency",
-     "check": "ok (5369 characters)"
+     "title": "Guidelines for Personal Hygiene During an Emergency"
     },
     {
      "id": "F0233",
      "url": "https://www.cdc.gov/healthy-pets/rodent-control/index.html",
      "scope": "site",
      "fmt": "HTML pages",
-     "title": "Controlling Wild Rodent Infestations (Seal Up, Trap Up, Clean Up)",
-     "check": "ok (6172 characters)"
+     "title": "Controlling Wild Rodent Infestations (Seal Up, Trap Up, Clean Up)"
     },
     {
      "id": "F0235",
      "url": "https://www.cdc.gov/mosquitoes/index.html",
      "scope": "site",
      "fmt": "HTML site section",
-     "title": "Mosquitoes (Mosquito Control at Home; Preventing Mosquito Bites; What Mosquito Control Programs Do)",
-     "check": "ok (2222 characters)"
+     "title": "Mosquitoes (Mosquito Control at Home; Preventing Mosquito Bites; What Mosquito Control Programs Do)"
     },
     {
      "id": "F0237",
      "url": "https://www.cdc.gov/lice/index.html",
      "scope": "site",
      "fmt": "HTML site section",
-     "title": "Lice",
-     "check": "ok (2036 characters)"
+     "title": "Lice"
     },
     {
      "id": "F0247",
      "url": "https://www.cdc.gov/field-epi-manual/php/chapters/index.html",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "The CDC Field Epidemiology Manual (online chapters)",
-     "check": "ok (2279 characters)"
+     "title": "The CDC Field Epidemiology Manual (online chapters)"
     },
     {
      "id": "F0251",
      "url": "https://www.cdc.gov/cholera/treatment/index.html",
      "scope": "page",
      "fmt": "HTML page + PDFs",
-     "title": "Treating Cholera; 'How to make oral rehydration solution (ORS)'; Community Health Worker Training Materials for Cholera ",
-     "check": "ok (3262 characters)"
+     "title": "Treating Cholera; 'How to make oral rehydration solution (ORS)'; Community Health Worker Training Materials for Cholera "
     },
     {
      "id": "F0261",
      "url": "https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html",
      "scope": "page",
      "fmt": "HTML page",
-     "title": "Keep Food Safe After a Disaster or Emergency",
-     "check": "ok (6179 characters)"
+     "title": "Keep Food Safe After a Disaster or Emergency"
     },
     {
      "id": "F0263",
      "url": "https://www.cdc.gov/botulism/prevention/home-canned-foods.html",
      "scope": "site",
      "fmt": "HTML pages",
-     "title": "Botulism Prevention; Home-Canned Foods",
-     "check": "ok (6111 characters)"
+     "title": "Botulism Prevention; Home-Canned Foods"
     },
     {
      "id": "F0268",
      "url": "https://www.cdc.gov/floods/safety/index.html",
      "scope": "site",
      "fmt": "HTML site section",
-     "title": "Floods (Preparing for Floods; Floodwater After a Disaster or Emergency)",
-     "check": "ok (8244 characters)"
+     "title": "Floods (Preparing for Floods; Floodwater After a Disaster or Emergency)"
     },
     {
      "id": "F0272",
      "url": "https://www.cdc.gov/mold-health/communication-resources/guide-to-mold-cleanup.html",
      "scope": "page",
      "fmt": "PDF",
-     "title": "Homeowner's and Renter's Guide to Mold Cleanup After Disasters",
-     "check": "ok (1594 characters)"
+     "title": "Homeowner's and Renter's Guide to Mold Cleanup After Disasters"
     },
     {
      "id": "F0273",
      "url": "https://www.cdc.gov/carbon-monoxide/about/index.html",
      "scope": "page",
      "fmt": "HTML page",
-     "title": "Carbon Monoxide Poisoning Basics",
-     "check": "ok (6050 characters)"
+     "title": "Carbon Monoxide Poisoning Basics"
     },
     {
      "id": "F0291",
      "url": "https://www.cdc.gov/rabies/index.html",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Rabies",
-     "check": "ok (2028 characters)"
+     "title": "Rabies"
     },
     {
      "id": "F0292",
      "url": "https://www.cdc.gov/hantavirus/about/index.html",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "About Hantavirus",
-     "check": "ok (6094 characters)"
+     "title": "About Hantavirus"
     },
     {
      "id": "F0295",
      "url": "https://www.cdc.gov/niosh/outdoor-workers/about/venomous-snakes.html",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Venomous Snakes at Work (Outdoor Workers)",
-     "check": "ok (8294 characters)"
+     "title": "Venomous Snakes at Work (Outdoor Workers)"
     },
     {
      "id": "F0322",
      "url": "https://www.cdc.gov/natural-disasters/index.html",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Natural Disasters and Severe Weather (CDC site: wildfires, hurricanes, floods, tornadoes, earthquakes, landslides, heat,",
-     "check": "ok (2699 characters)"
+     "title": "Natural Disasters and Severe Weather (CDC site: wildfires, hurricanes, floods, tornadoes, earthquakes, landslides, heat,"
     },
     {
      "id": "F0346",
      "url": "https://www.cdc.gov/winter-weather/about/index.html",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Winter Weather: Before, During, and After (hypothermia, frostbite, heating safety, CO)",
-     "check": "ok (3096 characters)"
+     "title": "Winter Weather: Before, During, and After (hypothermia, frostbite, heating safety, CO)"
     },
     {
      "id": "F0350",
      "url": "https://www.cdc.gov/heat-health/about/index.html",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Heat and Your Health (heat illness signs, who is at risk, HeatRisk)",
-     "check": "ok (4167 characters)"
+     "title": "Heat and Your Health (heat illness signs, who is at risk, HeatRisk)"
     },
     {
      "id": "F0356",
      "url": "https://www.cdc.gov/landslides-and-mudslides/about/index.html",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Landslides and Mudslides and Your Safety",
-     "check": "ok (6576 characters)"
+     "title": "Landslides and Mudslides and Your Safety"
     },
     {
      "id": "F0358",
      "url": "https://www.cdc.gov/carbon-monoxide/about/index.html",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Carbon Monoxide Poisoning Basics (symptoms, detectors, generators at least 20 feet from windows, doors and vents)",
-     "check": "ok (6050 characters)"
+     "title": "Carbon Monoxide Poisoning Basics (symptoms, detectors, generators at least 20 feet from windows, doors and vents)"
     },
     {
      "id": "F0372",
      "url": "https://www.cdc.gov/natural-disasters/safety/index.html",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Cleaning Safely After a Disaster; What to Do to Prevent Getting Hurt or Sick After a Disaster",
-     "check": "ok (11308 characters)"
+     "title": "Cleaning Safely After a Disaster; What to Do to Prevent Getting Hurt or Sick After a Disaster"
     },
     {
      "id": "F0398",
      "url": "https://www.cdc.gov/radiation-emergencies/index.html",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Radiation Emergencies (public: contamination vs exposure, what to do, treatment; clinicians: clinical guidance, isotopes",
-     "check": "ok (2640 characters)"
+     "title": "Radiation Emergencies (public: contamination vs exposure, what to do, treatment; clinicians: clinical guidance, isotopes"
     },
     {
      "id": "F0415",
      "url": "https://www.cdc.gov/chemical-emergencies/index.html",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Chemical Emergencies (How to Respond; Shelter in Place; Chemical Fact Sheets)",
-     "check": "ok (1856 characters)"
+     "title": "Chemical Emergencies (How to Respond; Shelter in Place; Chemical Fact Sheets)"
     },
     {
      "id": "F0430",
      "url": "https://www.cdc.gov/niosh/npptl/respirators.html",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "NIOSH respirator pages (types of respirators, N95 and elastomeric, approved-respirator lists, CBRN respirator standards)",
-     "check": "not in the ZIM"
+     "title": "NIOSH respirator pages (types of respirators, N95 and elastomeric, approved-respirator lists, CBRN respirator standards)"
     },
     {
      "id": "F0445",
      "url": "https://www.cdc.gov/niosh/ershdb/default.html",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Emergency Response Safety and Health Database (ERSH-DB)",
-     "check": "ok (1510 characters)"
+     "title": "Emergency Response Safety and Health Database (ERSH-DB)"
     },
     {
      "id": "F0723",
      "url": "https://www.cdc.gov/niosh/mining/",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "NIOSH Mining (topics, tools and data)",
-     "check": "ok (1774 characters)"
+     "title": "NIOSH Mining (topics, tools and data)"
     },
     {
      "id": "F0726",
      "url": "https://www.cdc.gov/niosh/mining/",
      "scope": "site",
      "fmt": "CD-ROM / HTML",
-     "title": "Dictionary of Mining, Mineral, and Related Terms",
-     "check": "ok (1774 characters)"
+     "title": "Dictionary of Mining, Mineral, and Related Terms"
     },
     {
      "id": "F0745",
      "url": "https://www.cdc.gov/niosh/docs/2007-122/",
      "scope": "page",
      "fmt": "PDF",
-     "title": "Simple Solutions: Ergonomics for Construction Workers",
-     "check": "ok (2725 characters)"
+     "title": "Simple Solutions: Ergonomics for Construction Workers"
     },
     {
      "id": "F0882",
      "url": "https://www.cdc.gov/niosh/docs/2007-107/default.html",
      "scope": "page",
      "fmt": "PDF",
-     "title": "School Chemistry Laboratory Safety Guide",
-     "check": "ok (2084 characters)"
+     "title": "School Chemistry Laboratory Safety Guide"
     },
     {
      "id": "F0990",
      "url": "https://www.cdc.gov/children-and-school-preparedness/before-during-after/helping-children-cope.html",
      "scope": "page",
      "fmt": "HTML",
-     "title": "Children and School Preparedness: Helping Children Cope with a Disaster",
-     "check": "ok (8881 characters)"
+     "title": "Children and School Preparedness: Helping Children Cope with a Disaster"
     },
     {
      "id": "F1005",
      "url": "https://www.cdc.gov/nchs/nvss/handbooks-and-guides.htm",
      "scope": "page",
      "fmt": "PDF",
-     "title": "Physician's Handbook on Medical Certification of Death",
-     "check": "ok (5781 characters)"
+     "title": "Physician's Handbook on Medical Certification of Death"
     },
     {
      "id": "F1006",
      "url": "https://www.cdc.gov/nchs/nvss/handbooks-and-guides.htm",
      "scope": "page",
      "fmt": "PDF",
-     "title": "Medical Examiners' and Coroners' Handbook on Death Registration and Fetal Death Reporting",
-     "check": "ok (5781 characters)"
+     "title": "Medical Examiners' and Coroners' Handbook on Death Registration and Fetal Death Reporting"
     },
     {
      "id": "F1007",
      "url": "https://www.cdc.gov/nchs/nvss/handbooks-and-guides.htm",
      "scope": "page",
      "fmt": "PDF",
-     "title": "Funeral Director's Handbook: Death Registration and Fetal Death Reporting",
-     "check": "ok (5781 characters)"
+     "title": "Funeral Director's Handbook: Death Registration and Fetal Death Reporting"
     },
     {
      "id": "F1008",
      "url": "https://www.cdc.gov/nchs/nvss/handbooks-and-guides.htm",
      "scope": "page",
      "fmt": "PDF",
-     "title": "Hospitals' and Physicians' Handbook on Birth Registration and Fetal Death Reporting",
-     "check": "ok (5781 characters)"
+     "title": "Hospitals' and Physicians' Handbook on Birth Registration and Fetal Death Reporting"
     },
     {
      "id": "GF-cdc-bioterrorism-agent-pages",
      "url": "https://www.cdc.gov/anthrax/index.html",
      "scope": "site",
      "fmt": "Website (capture)",
-     "title": "CDC disease pages for bioterrorism agents: anthrax, plague, tularemia, botulism, viral hemorrhagic fevers (smallpox page",
-     "check": "ok (6985 characters)"
+     "title": "CDC disease pages for bioterrorism agents: anthrax, plague, tularemia, botulism, viral hemorrhagic fevers (smallpox page"
     },
     {
      "id": "GF-niosh-poisonous-plants-outdoor-workers",
      "url": "https://www.cdc.gov/niosh/outdoor-workers/about/poisonous-plants.html",
      "scope": "page",
      "fmt": "Web page",
-     "title": "Poisonous Plants and Work (NIOSH Outdoor Workers)",
-     "check": "ok (8352 characters)"
+     "title": "Poisonous Plants and Work (NIOSH Outdoor Workers)"
     },
     {
      "id": "GF-niosh-public-respirator-use",
      "url": "https://www.cdc.gov/niosh/bulletin/2018/respirators-public-use.html",
      "scope": "site",
      "fmt": "Website (capture)",
-     "title": "Non-occupational Uses of Respiratory Protection: What Public Health Organizations and Users Need to Know (NIOSH Science ",
-     "check": "ok (19253 characters)"
+     "title": "Non-occupational Uses of Respiratory Protection: What Public Health Organizations and Users Need to Know (NIOSH Science "
+    },
+    {
+     "id": "F1039",
+     "url": "https://www.cdc.gov/nchs/nvss/manuals/2026/2a-2026.html",
+     "scope": "page",
+     "fmt": "HTML pages + PDF",
+     "title": "NCHS Instruction Manuals for vital statistics (Part 2a Classifying the Underlying Cause-of-Death, ICD-10; Part 2b Multip"
+    },
+    {
+     "id": "F1039",
+     "url": "https://www.cdc.gov/nchs/nvss/manuals/2026/2b-2026.html",
+     "scope": "page",
+     "fmt": "HTML pages + PDF",
+     "title": "NCHS Instruction Manuals for vital statistics (Part 2a Classifying the Underlying Cause-of-Death, ICD-10; Part 2b Multip"
+    },
+    {
+     "id": "F1039",
+     "url": "https://www.cdc.gov/nchs/nvss/manuals/2024/2c-2024-raw.html",
+     "scope": "page",
+     "fmt": "HTML pages + PDF",
+     "title": "NCHS Instruction Manuals for vital statistics (Part 2a Classifying the Underlying Cause-of-Death, ICD-10; Part 2b Multip"
     }
    ],
    "name": "bastion-web_www.cdc.gov",
@@ -2138,32 +2043,28 @@
      "url": "https://www.cisa.gov/topics/risk-management/electromagnetic-pulse-and-geomagnetic-disturbance",
      "scope": "page",
      "fmt": "PDF",
-     "title": "Electromagnetic Pulse (EMP) Protection and Resilience Guidelines for Critical Infrastructure and Equipment",
-     "check": "ok (4427 characters)"
+     "title": "Electromagnetic Pulse (EMP) Protection and Resilience Guidelines for Critical Infrastructure and Equipment"
     },
     {
      "id": "F0676",
      "url": "https://www.cisa.gov/safecom/field-operations-guides",
      "scope": "page",
      "fmt": "PDF",
-     "title": "National Interoperability Field Operations Guide (NIFOG)",
-     "check": "ok (2464 characters)"
+     "title": "National Interoperability Field Operations Guide (NIFOG)"
     },
     {
      "id": "F0678",
      "url": "https://www.cisa.gov/safecom/field-operations-guides",
      "scope": "page",
      "fmt": "PDF",
-     "title": "Auxiliary Communications Field Operations Guide (AUXFOG)",
-     "check": "ok (2464 characters)"
+     "title": "Auxiliary Communications Field Operations Guide (AUXFOG)"
     },
     {
      "id": "F0686",
      "url": "https://www.cisa.gov/resources-tools/resources/cyber-essentials",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Cyber Essentials (Starter Kit and Toolkits)",
-     "check": "ok (7601 characters)"
+     "title": "Cyber Essentials (Starter Kit and Toolkits)"
     }
    ],
    "name": "bastion-web_www.cisa.gov",
@@ -2188,8 +2089,7 @@
      "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center",
      "scope": "page",
      "fmt": "HTML / PDF",
-     "title": "Carbon Monoxide Information Center (Carbon Monoxide Fact Sheet Q&A; 'What to Know: Generators and CO'; 'Survival After t",
-     "check": "ok (5449 characters)"
+     "title": "Carbon Monoxide Information Center (Carbon Monoxide Fact Sheet Q&A; 'What to Know: Generators and CO'; 'Survival After t"
     }
    ],
    "name": "bastion-web_www.cpsc.gov",
@@ -2214,8 +2114,7 @@
      "url": "https://www.dhs.gov/stopthebleed",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Stop the Bleed (DHS campaign page)",
-     "check": "ok (2934 characters)"
+     "title": "Stop the Bleed (DHS campaign page)"
     }
    ],
    "name": "bastion-web_www.dhs.gov",
@@ -2240,8 +2139,7 @@
      "url": "https://www.digitalpreservation.gov/personalarchiving/",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Personal Digital Archiving",
-     "check": "ok (3588 characters)"
+     "title": "Personal Digital Archiving"
     }
    ],
    "name": "bastion-web_www.digitalpreservation.gov",
@@ -2266,8 +2164,7 @@
      "url": "https://www.dnr.state.mn.us/safety/ice/thickness.html",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "General ice thickness guidelines",
-     "check": "ok (3512 characters)"
+     "title": "General ice thickness guidelines"
     }
    ],
    "name": "bastion-web_www.dnr.state.mn.us",
@@ -2292,8 +2189,7 @@
      "url": "https://www.drought.gov/what-is-drought/drought-basics",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Drought.gov: What Is Drought (drought basics, flash drought, snow drought, soil moisture, monitoring) and Hazard Plannin",
-     "check": "ok (5579 characters)"
+     "title": "Drought.gov: What Is Drought (drought basics, flash drought, snow drought, soil moisture, monitoring) and Hazard Plannin"
     }
    ],
    "name": "bastion-web_www.drought.gov",
@@ -2318,16 +2214,14 @@
      "url": "https://www.ecfr.gov/current/title-47/chapter-I/subchapter-D/part-97",
      "scope": "page",
      "fmt": "HTML",
-     "title": "47 CFR Part 97: Amateur Radio Service",
-     "check": "ok (147024 characters)"
+     "title": "47 CFR Part 97: Amateur Radio Service"
     },
     {
      "id": "F0921",
      "url": "https://www.ecfr.gov/",
      "scope": "site",
      "fmt": "HTML site / XML",
-     "title": "Electronic Code of Federal Regulations (eCFR)",
-     "check": "ok (6395 characters)"
+     "title": "Electronic Code of Federal Regulations (eCFR)"
     }
    ],
    "name": "bastion-web_www.ecfr.gov",
@@ -2352,8 +2246,7 @@
      "url": "https://www.eia.gov/energyexplained/electricity/",
      "scope": "site",
      "fmt": "HTML",
-     "title": "Electricity Explained",
-     "check": "ok (11665 characters)"
+     "title": "Electricity Explained"
     }
    ],
    "name": "bastion-web_www.eia.gov",
@@ -2378,16 +2271,14 @@
      "url": "https://www.energy.gov/cmei/systems/windexchange/small-wind-guidebook",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Small Wind Guidebook",
-     "check": "ok (87815 characters)"
+     "title": "Small Wind Guidebook"
     },
     {
      "id": "F0555",
      "url": "https://www.energy.gov/energysaver/insulation",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Energy Saver: Insulation (and Types of Insulation, Where to Insulate, Air Sealing pages)",
-     "check": "not in the ZIM"
+     "title": "Energy Saver: Insulation (and Types of Insulation, Where to Insulate, Air Sealing pages)"
     }
    ],
    "name": "bastion-web_www.energy.gov",
@@ -2412,88 +2303,91 @@
      "url": "https://www.epa.gov/air-quality/wildland-fires-and-smoke",
      "scope": "page",
      "fmt": "HTML",
-     "title": "Wildland Fires and Smoke",
-     "check": "ok (12456 characters)"
+     "title": "Wildland Fires and Smoke"
     },
     {
      "id": "C0063",
      "url": "https://www.epa.gov/septic/frequent-questions-septic-systems",
      "scope": "page",
      "fmt": "HTML",
-     "title": "Frequent Questions on Septic Systems",
-     "check": "ok (32124 characters)"
+     "title": "Frequent Questions on Septic Systems"
     },
     {
      "id": "F0206",
      "url": "https://www.epa.gov/privatewells",
      "scope": "site",
      "fmt": "HTML site section",
-     "title": "Private Drinking Water Wells",
-     "check": "ok (2720 characters)"
+     "title": "Private Drinking Water Wells"
     },
     {
      "id": "F0220",
      "url": "https://www.epa.gov/septic",
      "scope": "site",
      "fmt": "HTML site section",
-     "title": "Septic Systems (Decentralized/Onsite Systems), including SepticSmart",
-     "check": "ok (4829 characters)"
+     "title": "Septic Systems (Decentralized/Onsite Systems), including SepticSmart"
     },
     {
      "id": "F0236",
      "url": "https://www.epa.gov/insect-repellents",
      "scope": "site",
      "fmt": "HTML site section",
-     "title": "Repellents: Protection against Mosquitoes, Ticks and Other Arthropods",
-     "check": "ok (1177 characters)"
+     "title": "Repellents: Protection against Mosquitoes, Ticks and Other Arthropods"
     },
     {
      "id": "F0270",
      "url": "https://www.epa.gov/asbestos",
      "scope": "site",
      "fmt": "HTML site section",
-     "title": "Asbestos (Protect Your Family from Exposures to Asbestos)",
-     "check": "ok (1656 characters)"
+     "title": "Asbestos (Protect Your Family from Exposures to Asbestos)"
     },
     {
      "id": "F0331",
      "url": "https://www.epa.gov/natural-disasters/flooding",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "EPA Natural Disasters: Flooding (flood cleanup, mold, drinking water, septic) and Mold pages",
-     "check": "ok (8493 characters)"
+     "title": "EPA Natural Disasters: Flooding (flood cleanup, mold, drinking water, septic) and Mold pages"
     },
     {
      "id": "F0554",
      "url": "https://www.epa.gov/burnwise",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Burn Wise (best burn practices; choosing appliances; installation and maintenance; firewood storage)",
-     "check": "ok (2547 characters)"
+     "title": "Burn Wise (best burn practices; choosing appliances; installation and maintenance; firewood storage)"
     },
     {
      "id": "F0607",
      "url": "https://www.epa.gov/burnwise/best-wood-burning-practices",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Burn Wise (Best Wood-Burning Practices; Tips for a Better Burn)",
-     "check": "ok (4209 characters)"
+     "title": "Burn Wise (Best Wood-Burning Practices; Tips for a Better Burn)"
     },
     {
      "id": "F0831",
      "url": "https://www.epa.gov/eco-research/ecoregions",
      "scope": "site",
      "fmt": "HTML + map files",
-     "title": "Ecoregions (maps and descriptions)",
-     "check": "ok (4452 characters)"
+     "title": "Ecoregions (maps and descriptions)"
     },
     {
      "id": "F0267",
      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
      "scope": "page",
      "fmt": "PDF + HTML",
-     "title": "A Brief Guide to Mold, Moisture and Your Home",
-     "check": "ok (16092 characters)"
+     "title": "A Brief Guide to Mold, Moisture and Your Home"
+    },
+    {
+     "id": "F0200",
+     "url": "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water",
+     "scope": "page",
+     "fmt": "HTML page + print PDF",
+     "title": "Emergency Disinfection of Drinking Water"
+    },
+    {
+     "id": "F0269",
+     "url": "https://www.epa.gov/lead",
+     "scope": "page",
+     "fmt": "HTML site section + PDF pamphlet",
+     "title": "Lead (including the pamphlet 'Protect Your Family from Lead in Your Home')"
     }
    ],
    "name": "bastion-web_www.epa.gov",
@@ -2518,64 +2412,56 @@
      "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/index.html",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Aeronautical Information Manual (AIM)",
-     "check": "ok (331 characters)"
+     "title": "Aeronautical Information Manual (AIM)"
     },
     {
      "id": "F0311",
      "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/",
      "scope": "page",
      "fmt": "HTML site (PDF also offered on faa.gov/…",
-     "title": "Aeronautical Information Manual (AIM)",
-     "check": "ok (331 characters)"
+     "title": "Aeronautical Information Manual (AIM)"
     },
     {
      "id": "F0776",
      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation",
      "scope": "page",
      "fmt": "PDF",
-     "title": "Pilot's Handbook of Aeronautical Knowledge",
-     "check": "ok (2656 characters)"
+     "title": "Pilot's Handbook of Aeronautical Knowledge"
     },
     {
      "id": "F0777",
      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/airplane_handbook",
      "scope": "page",
      "fmt": "PDF",
-     "title": "Airplane Flying Handbook",
-     "check": "ok (1946 characters)"
+     "title": "Airplane Flying Handbook"
     },
     {
      "id": "F0778",
      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation",
      "scope": "page",
      "fmt": "PDF",
-     "title": "Aviation Maintenance Technician Handbook — General; Airframe (Vol 1 & 2); Powerplant (Vol 1 & 2)",
-     "check": "ok (2656 characters)"
+     "title": "Aviation Maintenance Technician Handbook — General; Airframe (Vol 1 & 2); Powerplant (Vol 1 & 2)"
     },
     {
      "id": "F0780",
      "url": "https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentID/99861",
      "scope": "page",
      "fmt": "PDF",
-     "title": "Acceptable Methods, Techniques, and Practices — Aircraft Inspection and Repair",
-     "check": "ok (2101 characters)"
+     "title": "Acceptable Methods, Techniques, and Practices — Aircraft Inspection and Repair"
     },
     {
      "id": "F0789",
      "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/",
      "scope": "page",
      "fmt": "PDF",
-     "title": "Aeronautical Chart Users' Guide",
-     "check": "ok (4892 characters)"
+     "title": "Aeronautical Chart Users' Guide"
     },
     {
      "id": "F0803",
      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation",
      "scope": "page",
      "fmt": "PDF",
-     "title": "Aviation Weather Handbook",
-     "check": "ok (2656 characters)"
+     "title": "Aviation Weather Handbook"
     }
    ],
    "name": "bastion-web_www.faa.gov",
@@ -2600,152 +2486,133 @@
      "url": "https://www.fao.org/4/x3996e/x3996e00.htm",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Improving Nutrition Through Home Gardening: A Training Package for Preparing Field Workers in Africa",
-     "check": "ok (4389 characters)"
+     "title": "Improving Nutrition Through Home Gardening: A Training Package for Preparing Field Workers in Africa"
     },
     {
      "id": "F0465",
      "url": "https://www.fao.org/4/r4082e/r4082e00.htm",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Irrigation Water Management: Training Manual No. 1 - Introduction to Irrigation (first of the Irrigation Water Managemen",
-     "check": "ok (4344 characters)"
+     "title": "Irrigation Water Management: Training Manual No. 1 - Introduction to Irrigation (first of the Irrigation Water Managemen"
     },
     {
      "id": "F0479",
      "url": "https://www.fao.org/4/t0690e/t0690e00.htm",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "A manual for the primary animal health care worker (working guide; guidelines for training; guidelines for adaptation)",
-     "check": "ok (6025 characters)"
+     "title": "A manual for the primary animal health care worker (working guide; guidelines for training; guidelines for adaptation)"
     },
     {
      "id": "F0482",
      "url": "https://www.fao.org/4/t0279e/t0279e00.htm",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Guidelines for slaughtering, meat cutting and further processing",
-     "check": "ok (4780 characters)"
+     "title": "Guidelines for slaughtering, meat cutting and further processing"
     },
     {
      "id": "F0484",
      "url": "https://www.fao.org/4/t0756e/t0756e00.htm",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Manual on meat inspection for developing countries",
-     "check": "ok (12831 characters)"
+     "title": "Manual on meat inspection for developing countries"
     },
     {
      "id": "F0488",
      "url": "https://www.fao.org/fishery/static/FAO_Training/FAO_Training/General/intro_e.htm",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Simple methods for aquaculture: FAO Training Series (Vol. 4 Water; 6 Soil; 16 Topography parts 1-2; 20 Pond construction",
-     "check": "ok (3098 characters)"
+     "title": "Simple methods for aquaculture: FAO Training Series (Vol. 4 Water; 6 Soil; 16 Topography parts 1-2; 20 Pond construction"
     },
     {
      "id": "F0492",
      "url": "https://www.fao.org/4/x0560e/x0560e00.htm",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Fermented Fruits and Vegetables: A Global Perspective",
-     "check": "ok (5711 characters)"
+     "title": "Fermented Fruits and Vegetables: A Global Perspective"
     },
     {
      "id": "F0496",
      "url": "https://www.fao.org/4/x6932e/x6932e00.htm",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Manual on simple methods of meat preservation",
-     "check": "ok (7807 characters)"
+     "title": "Manual on simple methods of meat preservation"
     },
     {
      "id": "F0499",
      "url": "https://www.fao.org/4/t1838e/t1838e00.htm",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Grain storage techniques: Evolution and trends in developing countries",
-     "check": "ok (3619 characters)"
+     "title": "Grain storage techniques: Evolution and trends in developing countries"
     },
     {
      "id": "F0515",
      "url": "https://www.fao.org/4/x0490e/x0490e00.htm",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Crop evapotranspiration: Guidelines for computing crop water requirements",
-     "check": "ok (7564 characters)"
+     "title": "Crop evapotranspiration: Guidelines for computing crop water requirements"
     },
     {
      "id": "F0521",
      "url": "https://www.fao.org/4/y5686e/y5686e00.htm",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Human energy requirements: Report of a Joint FAO/WHO/UNU Expert Consultation, Rome, 17-24 October 2001",
-     "check": "ok (3645 characters)"
+     "title": "Human energy requirements: Report of a Joint FAO/WHO/UNU Expert Consultation, Rome, 17-24 October 2001"
     },
     {
      "id": "F0614",
      "url": "https://www.fao.org/4/w7241e/w7241e00.htm",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Renewable biological systems for alternative sustainable energy production",
-     "check": "ok (5353 characters)"
+     "title": "Renewable biological systems for alternative sustainable energy production"
     },
     {
      "id": "F0618",
      "url": "https://www.fao.org/4/t0541e/T0541E00.htm",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Biogas processes for sustainable development",
-     "check": "ok (6633 characters)"
+     "title": "Biogas processes for sustainable development"
     },
     {
      "id": "F0622",
      "url": "https://www.fao.org/4/t0512e/T0512e00.htm",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Wood gas as engine fuel",
-     "check": "ok (6565 characters)"
+     "title": "Wood gas as engine fuel"
     },
     {
      "id": "F0693",
      "url": "https://www.fao.org/4/ah637e/ah637e00.htm",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Agricultural engineering in development - Basic blacksmithing: a training manual",
-     "check": "ok (2561 characters)"
+     "title": "Agricultural engineering in development - Basic blacksmithing: a training manual"
     },
     {
      "id": "F0694",
      "url": "https://www.fao.org/4/ah635e/ah635e00.htm",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Agricultural engineering in development - Intermediate blacksmithing: a training manual",
-     "check": "ok (2070 characters)"
+     "title": "Agricultural engineering in development - Intermediate blacksmithing: a training manual"
     },
     {
      "id": "F0709",
      "url": "https://www.fao.org/4/x5328e/x5328e00.htm",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Simple technologies for charcoal making",
-     "check": "ok (6771 characters)"
+     "title": "Simple technologies for charcoal making"
     },
     {
      "id": "F0710",
      "url": "https://www.fao.org/4/x5555e/x5555e00.htm",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Industrial charcoal making",
-     "check": "ok (5777 characters)"
+     "title": "Industrial charcoal making"
     },
     {
      "id": "F0695",
      "url": "https://www.fao.org/sustainable-agricultural-mechanization/resources/publications/details/en/c/450704/",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Agricultural engineering in development - Advanced blacksmithing: a training manual",
-     "check": "not in the ZIM"
+     "title": "Agricultural engineering in development - Advanced blacksmithing: a training manual"
     }
    ],
    "name": "bastion-web_www.fao.org",
@@ -2770,8 +2637,14 @@
      "url": "https://www.fda.gov/emergency-situations-medical-devices",
      "scope": "page",
      "fmt": "HTML",
-     "title": "Emergency Situations (Medical Devices)",
-     "check": "ok (3493 characters)"
+     "title": "Emergency Situations (Medical Devices)"
+    },
+    {
+     "id": "F0137",
+     "url": "https://www.fda.gov/emergency-preparedness-and-response/mcm-legal-regulatory-and-policy-framework/expiration-dating-extension",
+     "scope": "page",
+     "fmt": "HTML (+ linked PDFs)",
+     "title": "Expiration Dating Extension (Shelf-Life Extension Program, doxycycline, potassium iodide, Tamiflu, auto-injectors, nalox"
     }
    ],
    "name": "bastion-web_www.fda.gov",
@@ -2789,28 +2662,6 @@
    "sha256": "1d4cfadb672b82812927087e0af45ef13328bfbc16a90841bf363e870df4f847",
    "zimCheck": "ok"
   },
-  "www.fletc.gov": {
-   "seeds": [
-    {
-     "id": "F0983",
-     "url": "https://www.fletc.gov/legal-resources",
-     "scope": "page",
-     "fmt": "PDF",
-     "title": "Legal Training Handbook 2026 and Legal Training Reference Book 2026"
-    }
-   ],
-   "name": "bastion-web_www.fletc.gov",
-   "exit": 9,
-   "minutes": 0.5,
-   "captured": "2026-12-03",
-   "crawled": 0,
-   "total": 1,
-   "failed": 1,
-   "excluded": 0,
-   "limitHit": false,
-   "pageLimit": 400,
-   "kept": ".tmp3_b9wsaz"
-  },
   "www.fmcs.gov": {
    "seeds": [
     {
@@ -2818,8 +2669,7 @@
      "url": "https://www.fmcs.gov/resources/",
      "scope": "site",
      "fmt": "HTML",
-     "title": "FMCS Resources",
-     "check": "ok (1707 characters)"
+     "title": "FMCS Resources"
     }
    ],
    "name": "bastion-web_www.fmcs.gov",
@@ -2866,8 +2716,7 @@
      "url": "https://www.foodsafety.gov/food-safety-charts/food-safety-during-power-outage",
      "scope": "page",
      "fmt": "HTML",
-     "title": "Food Safety During Power Outage",
-     "check": "ok (6479 characters)"
+     "title": "Food Safety During Power Outage"
     }
    ],
    "name": "bastion-web_www.foodsafety.gov",
@@ -2892,48 +2741,42 @@
      "url": "https://www.fs.usda.gov/wildflowers/ethnobotany/medicinal/index.shtml",
      "scope": "page",
      "fmt": "HTML",
-     "title": "Medicinal Botany (Celebrating Wildflowers, Ethnobotany)",
-     "check": "ok (9104 characters)"
+     "title": "Medicinal Botany (Celebrating Wildflowers, Ethnobotany)"
     },
     {
      "id": "F0286",
      "url": "https://www.fs.usda.gov/wildflowers/ethnobotany/food/index.shtml",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Ethnobotany: Food (Celebrating Wildflowers)",
-     "check": "ok (4738 characters)"
+     "title": "Ethnobotany: Food (Celebrating Wildflowers)"
     },
     {
      "id": "F0308",
      "url": "https://www.fs.usda.gov/visit/know-before-you-go/if-you-get-lost",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "If You Get Lost",
-     "check": "ok (4166 characters)"
+     "title": "If You Get Lost"
     },
     {
      "id": "F0315",
      "url": "https://www.fs.usda.gov/visit/know-before-you-go",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Know Before You Go (camping, hiking, hunting, water safety, hypothermia, heat, lightning, avalanches, bears, mountain li",
-     "check": "ok (1812 characters)"
+     "title": "Know Before You Go (camping, hiking, hunting, water safety, hypothermia, heat, lightning, avalanches, bears, mountain li"
     },
     {
      "id": "F0827",
      "url": "https://www.fs.usda.gov/database/feis/",
      "scope": "site",
      "fmt": "HTML database",
-     "title": "Fire Effects Information System (FEIS): reviews of knowledge about fire and ecology for more than 1,000 species in North",
-     "check": "forwards to feis-crs.org/beta/, which is not in the ZIM"
+     "title": "Fire Effects Information System (FEIS): reviews of knowledge about fire and ecology for more than 1,000 species in North"
     },
     {
      "id": "F0307",
      "url": "https://www.fs.usda.gov/t-d/pubs/htmlpubs/htm07232806/",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Trail Construction and Maintenance Notebook",
-     "check": "not in the ZIM"
+     "title": "Trail Construction and Maintenance Notebook"
     }
    ],
    "name": "bastion-web_www.fs.usda.gov",
@@ -2954,28 +2797,32 @@
   "www.fsis.usda.gov": {
    "seeds": [
     {
+     "id": "F0494",
+     "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/meat-fish/jerky",
+     "scope": "page",
+     "fmt": "HTML page",
+     "title": "Jerky and Food Safety"
+    },
+    {
      "id": "F0260",
      "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
      "scope": "page",
      "fmt": "HTML page",
-     "title": "Safe Minimum Internal Temperature Chart",
-     "check": "ok (7389 characters)"
+     "title": "Safe Minimum Internal Temperature Chart"
     },
     {
      "id": "F0262",
      "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/steps-keep-food-safe",
      "scope": "page",
      "fmt": "HTML page",
-     "title": "Keeping Food Safe During an Emergency",
-     "check": "ok (13328 characters)"
+     "title": "Keeping Food Safe During an Emergency"
     },
     {
      "id": "F0495",
      "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/smoking-meat-and-poultry",
      "scope": "page",
      "fmt": "HTML page",
-     "title": "Smoking Meat and Poultry",
-     "check": "ok (12583 characters)"
+     "title": "Smoking Meat and Poultry"
     }
    ],
    "name": "bastion-web_www.fsis.usda.gov",
@@ -3000,8 +2847,7 @@
      "url": "https://www.gao.gov/greenbook",
      "scope": "page",
      "fmt": "PDF",
-     "title": "Standards for Internal Control in the Federal Government (Green Book)",
-     "check": "ok (5454 characters)"
+     "title": "Standards for Internal Control in the Federal Government (Green Book)"
     }
    ],
    "name": "bastion-web_www.gao.gov",
@@ -3026,8 +2872,7 @@
      "url": "https://www.genome.gov/genetics-glossary",
      "scope": "site",
      "fmt": "HTML site (with audio)",
-     "title": "Talking Glossary of Genomic and Genetic Terms",
-     "check": "ok (94988 characters)"
+     "title": "Talking Glossary of Genomic and Genetic Terms"
     }
    ],
    "name": "bastion-web_www.genome.gov",
@@ -3052,8 +2897,7 @@
      "url": "https://www.gps.gov/",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "GPS.gov",
-     "check": "ok (2103 characters)"
+     "title": "GPS.gov"
     }
    ],
    "name": "bastion-web_www.gps.gov",
@@ -3078,8 +2922,7 @@
      "url": "https://www.healthdirect.gov.au/first-aid",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "First aid basics (and linked pages: bites and stings, snake bites, burns and scalds, CPR)",
-     "check": "ok (13432 characters)"
+     "title": "First aid basics (and linked pages: bites and stings, snake bites, burns and scalds, CPR)"
     }
    ],
    "name": "bastion-web_www.healthdirect.gov.au",
@@ -3104,16 +2947,14 @@
      "url": "https://www.justice.gov/jm/justice-manual",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Justice Manual",
-     "check": "ok (8941 characters)"
+     "title": "Justice Manual"
     },
     {
      "id": "F0984",
      "url": "https://www.justice.gov/jm/1-16000-department-justice-policy-use-force",
      "scope": "page",
      "fmt": "HTML",
-     "title": "Department of Justice Policy on Use of Force (Justice Manual 1-16.000)",
-     "check": "ok (15287 characters)"
+     "title": "Department of Justice Policy on Use of Force (Justice Manual 1-16.000)"
     }
    ],
    "name": "bastion-web_www.justice.gov",
@@ -3138,48 +2979,42 @@
      "url": "https://www.loc.gov/free-to-use/",
      "scope": "site",
      "fmt": "HTML/images",
-     "title": "Free to Use and Reuse",
-     "check": "ok (32642 characters)"
+     "title": "Free to Use and Reuse"
     },
     {
      "id": "F0682",
      "url": "https://www.loc.gov/preservation/digital/formats/",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Sustainability of Digital Formats: Planning for Library of Congress Collections",
-     "check": "ok (1911 characters)"
+     "title": "Sustainability of Digital Formats: Planning for Library of Congress Collections"
     },
     {
      "id": "F0900",
      "url": "https://www.loc.gov/nls/services-and-resources/informational-publications/braille-resources-for-transcribers-and-teachers-of-braille/",
      "scope": "site",
      "fmt": "HTML page",
-     "title": "Braille Resources for Transcribers and Teachers of Braille (resource list)",
-     "check": "ok (13428 characters)"
+     "title": "Braille Resources for Transcribers and Teachers of Braille (resource list)"
     },
     {
      "id": "F0905",
      "url": "https://www.loc.gov/preservation/care/",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Collections Care",
-     "check": "ok (3089 characters)"
+     "title": "Collections Care"
     },
     {
      "id": "F1012",
      "url": "https://www.loc.gov/preservation/care/",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Collections Care (care, handling and storage of books, paper, photographs, scrapbooks, audio, film, newspapers)",
-     "check": "ok (3089 characters)"
+     "title": "Collections Care (care, handling and storage of books, paper, photographs, scrapbooks, audio, film, newspapers)"
     },
     {
      "id": "F1013",
      "url": "https://www.loc.gov/preservation/emergprep/",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Emergency Management: What to do when collections get wet; response and recovery",
-     "check": "ok (2935 characters)"
+     "title": "Emergency Management: What to do when collections get wet; response and recovery"
     }
    ],
    "name": "bastion-web_www.loc.gov",
@@ -3204,16 +3039,14 @@
      "url": "https://www.navcen.uscg.gov/maritime-telecommunications",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Maritime Telecommunications pages: U.S. VHF Channel Information; HF Distress Frequencies; MF and HF Channel Information;",
-     "check": "ok (3478 characters)"
+     "title": "Maritime Telecommunications pages: U.S. VHF Channel Information; HF Distress Frequencies; MF and HF Channel Information;"
     },
     {
      "id": "F0764",
      "url": "https://www.navcen.uscg.gov/navigation-rules-amalgamated",
      "scope": "page",
      "fmt": "PDF",
-     "title": "Navigation Rules and Regulations Handbook (International and Inland)",
-     "check": "ok (139134 characters)"
+     "title": "Navigation Rules and Regulations Handbook (International and Inland)"
     }
    ],
    "name": "bastion-web_www.navcen.uscg.gov",
@@ -3238,8 +3071,7 @@
      "url": "https://www.navsea.navy.mil/Home/SUPSALV/00C3-Diving/Diving-Publications/",
      "scope": "page",
      "fmt": "PDF",
-     "title": "U.S. Navy Diving Manual",
-     "check": "ok (2344 characters)"
+     "title": "U.S. Navy Diving Manual"
     }
    ],
    "name": "bastion-web_www.navsea.navy.mil",
@@ -3264,16 +3096,14 @@
      "url": "https://www.ncbi.nlm.nih.gov/books/NBK620891/",
      "scope": "site",
      "fmt": "HTML",
-     "title": "Adventure Travel",
-     "check": "blocked or error page: 'CAPTCHA'"
+     "title": "Adventure Travel"
     },
     {
      "id": "F0196",
      "url": "https://www.ncbi.nlm.nih.gov/books/NBK501922/",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Drugs and Lactation Database (LactMed)",
-     "check": "blocked or error page: 'CAPTCHA'"
+     "title": "Drugs and Lactation Database (LactMed)"
     }
    ],
    "name": "bastion-web_www.ncbi.nlm.nih.gov",
@@ -3298,8 +3128,7 @@
      "url": "https://www.nccih.nih.gov/health/herbsataglance",
      "scope": "page",
      "fmt": "HTML",
-     "title": "Herbs at a Glance (56 herb fact sheets; also the HerbList app)",
-     "check": "ok (1648 characters)"
+     "title": "Herbs at a Glance (56 herb fact sheets; also the HerbList app)"
     }
    ],
    "name": "bastion-web_www.nccih.nih.gov",
@@ -3324,8 +3153,7 @@
      "url": "https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Eye Conditions and Diseases (A-Z)",
-     "check": "ok (1621 characters)"
+     "title": "Eye Conditions and Diseases (A-Z)"
     }
    ],
    "name": "bastion-web_www.nei.nih.gov",
@@ -3350,16 +3178,14 @@
      "url": "https://www.netc.navy.mil/Resources/NETC-Directives/NETC-NAVEDTRA-Manuals/",
      "scope": "page",
      "fmt": "PDF",
-     "title": "Basic Machines; Engineman; Machinist's Mate; Boiler Technician; Electrician's Mate; Construction Electrician Basic/Advan",
-     "check": "ok (1819 characters)"
+     "title": "Basic Machines; Engineman; Machinist's Mate; Boiler Technician; Electrician's Mate; Construction Electrician Basic/Advan"
     },
     {
      "id": "F0651",
      "url": "https://www.netc.navy.mil/Resources/NETC-Directives/NETC-NAVEDTRA-Manuals/",
      "scope": "page",
      "fmt": "PDF",
-     "title": "Navy Electricity and Electronics Training Series (NEETS), Modules 1 to 24",
-     "check": "ok (1819 characters)"
+     "title": "Navy Electricity and Electronics Training Series (NEETS), Modules 1 to 24"
     }
    ],
    "name": "bastion-web_www.netc.navy.mil",
@@ -3384,8 +3210,7 @@
      "url": "https://www.nhc.noaa.gov/prepare/",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "NHC Hurricane Preparedness and storm-surge pages",
-     "check": "ok (1956 characters)"
+     "title": "NHC Hurricane Preparedness and storm-surge pages"
     }
    ],
    "name": "bastion-web_www.nhc.noaa.gov",
@@ -3410,8 +3235,7 @@
      "url": "https://www.nhlbi.nih.gov/health",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "NHLBI Health Topics (A-Z, 104 topics)",
-     "check": "ok (2300 characters)"
+     "title": "NHLBI Health Topics (A-Z, 104 topics)"
     }
    ],
    "name": "bastion-web_www.nhlbi.nih.gov",
@@ -3436,8 +3260,7 @@
      "url": "https://www.nhs.uk/conditions/burns-and-scalds/",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "NHS website condition pages (Burns and scalds; Snake bites; other injury pages)",
-     "check": "ok (2704 characters)"
+     "title": "NHS website condition pages (Burns and scalds; Snake bites; other injury pages)"
     }
    ],
    "name": "bastion-web_www.nhs.uk",
@@ -3462,8 +3285,7 @@
      "url": "https://www.niams.nih.gov/health-topics",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "NIAMS Health Topics (skin diseases; also arthritis, muscle and bone)",
-     "check": "ok (1991 characters)"
+     "title": "NIAMS Health Topics (skin diseases; also arthritis, muscle and bone)"
     }
    ],
    "name": "bastion-web_www.niams.nih.gov",
@@ -3488,8 +3310,7 @@
      "url": "https://www.nidcd.nih.gov/health",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "NIDCD Health Information (hearing, ear infections, balance)",
-     "check": "ok (1924 characters)"
+     "title": "NIDCD Health Information (hearing, ear infections, balance)"
     }
    ],
    "name": "bastion-web_www.nidcd.nih.gov",
@@ -3514,8 +3335,7 @@
      "url": "https://www.niddk.nih.gov/health-information",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "NIDDK Health Information",
-     "check": "ok (1941 characters)"
+     "title": "NIDDK Health Information"
     }
    ],
    "name": "bastion-web_www.niddk.nih.gov",
@@ -3540,8 +3360,7 @@
      "url": "https://www.ninds.nih.gov/health-information/disorders",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "NINDS Health Information: Disorders A-Z (epilepsy and seizures, stroke, headache)",
-     "check": "ok (3835 characters)"
+     "title": "NINDS Health Information: Disorders A-Z (epilepsy and seizures, stroke, headache)"
     }
    ],
    "name": "bastion-web_www.ninds.nih.gov",
@@ -3566,24 +3385,21 @@
      "url": "https://www.nist.gov/pml/time-and-frequency-division/time-distribution/radio-station-wwv",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Radio Station WWV (with WWVH, broadcast format and digital time code pages)",
-     "check": "ok (3818 characters)"
+     "title": "Radio Station WWV (with WWVH, broadcast format and digital time code pages)"
     },
     {
      "id": "F0671",
      "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/time-frequency-z",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Time and Frequency from A to Z",
-     "check": "ok (5291 characters)"
+     "title": "Time and Frequency from A to Z"
     },
     {
      "id": "F0770",
      "url": "https://www.nist.gov/pml/time-and-frequency-division/time-distribution/radio-station-wwv",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Radio Station WWV (and WWV/WWVH Digital Time Code and Broadcast Format)",
-     "check": "ok (3818 characters)"
+     "title": "Radio Station WWV (and WWV/WWVH Digital Time Code and Broadcast Format)"
     }
    ],
    "name": "bastion-web_www.nist.gov",
@@ -3608,8 +3424,7 @@
      "url": "https://www.noaa.gov/jetstream",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "JetStream - An Online School for Weather (atmosphere, thunderstorms, lightning, derechos, tropical weather, tsunamis, ra",
-     "check": "ok (3830 characters)"
+     "title": "JetStream - An Online School for Weather (atmosphere, thunderstorms, lightning, derechos, tropical weather, tsunamis, ra"
     }
    ],
    "name": "bastion-web_www.noaa.gov",
@@ -3634,48 +3449,56 @@
      "url": "https://www.nps.gov/dena/planyourvisit/part2medicalissues.htm",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Denali Mountaineering: Part 2 - Mountaineering Medical Issues (acute altitude sickness, HACE, HAPE, frostbite)",
-     "check": "ok (6476 characters)"
+     "title": "Denali Mountaineering: Part 2 - Mountaineering Medical Issues (acute altitude sickness, HACE, HAPE, frostbite)"
     },
     {
      "id": "F0293",
      "url": "https://www.nps.gov/subjects/bears/safety.htm",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Staying Safe Around Bears",
-     "check": "ok (7596 characters)"
+     "title": "Staying Safe Around Bears"
     },
     {
      "id": "F0312",
      "url": "https://www.nps.gov/articles/hiking-safety.htm",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Hike Smart",
-     "check": "ok (11223 characters)"
+     "title": "Hike Smart"
     },
     {
      "id": "F0313",
      "url": "https://www.nps.gov/articles/10essentials.htm",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Ten Essentials",
-     "check": "ok (5829 characters)"
+     "title": "Ten Essentials"
     },
     {
      "id": "F0314",
      "url": "https://www.nps.gov/articles/leave-no-trace-seven-principles.htm",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Leave No Trace Seven Principles",
-     "check": "ok (4963 characters)"
+     "title": "Leave No Trace Seven Principles"
     },
     {
      "id": "F0814",
      "url": "https://www.nps.gov/subjects/geology/index.htm",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "NPS Geology (subject site)",
-     "check": "ok (1672 characters)"
+     "title": "NPS Geology (subject site)"
+    },
+    {
+     "id": "F1015",
+     "url": "https://www.nps.gov/subjects/museums/conserve-o-grams.htm",
+     "scope": "page",
+     "fmt": "PDF (leaflets)",
+     "title": "Conserve O Gram technical leaflet series"
+    },
+    {
+     "id": "F0722",
+     "url": "https://www.nps.gov/subjects/museums/conserve-o-grams.htm",
+     "scope": "page",
+     "fmt": "PDF",
+     "title": "Conserve O Gram technical leaflets (e.g. 19/23 A Phase Box for the Protection of Books; 13/2 How to Flatten Folded or Ro"
     }
    ],
    "name": "bastion-web_www.nps.gov",
@@ -3700,8 +3523,7 @@
      "url": "https://www.nrc.gov/about-nrc/emerg-preparedness.html",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Emergency Preparedness and Response pages (emergency planning zones, protective actions, KI, emergency classification)",
-     "check": "ok (2157 characters)"
+     "title": "Emergency Preparedness and Response pages (emergency planning zones, protective actions, KI, emergency classification)"
     }
    ],
    "name": "bastion-web_www.nrc.gov",
@@ -3726,16 +3548,14 @@
      "url": "https://www.nrcs.usda.gov/resources/guides-and-instructions/technical-references-for-soils",
      "scope": "page",
      "fmt": "PDF",
-     "title": "Soil Survey Manual",
-     "check": "ok (4142 characters)"
+     "title": "Soil Survey Manual"
     },
     {
      "id": "F0453",
      "url": "https://www.nrcs.usda.gov/resources/guides-and-instructions/keys-to-soil-taxonomy",
      "scope": "page",
      "fmt": "PDF",
-     "title": "Keys to Soil Taxonomy",
-     "check": "ok (4039 characters)"
+     "title": "Keys to Soil Taxonomy"
     }
    ],
    "name": "bastion-web_www.nrcs.usda.gov",
@@ -3760,16 +3580,14 @@
      "url": "https://www.ohchr.org/en/instruments-mechanisms/instruments/protocol-additional-geneva-conventions-12-august-1949-and",
      "scope": "page",
      "fmt": "HTML / PDF",
-     "title": "Protocols Additional to the Geneva Conventions of 12 August 1949 (Protocol I and Protocol II), 1977",
-     "check": "ok (139970 characters)"
+     "title": "Protocols Additional to the Geneva Conventions of 12 August 1949 (Protocol I and Protocol II), 1977"
     },
     {
      "id": "F0960",
      "url": "https://www.ohchr.org/en/instruments-mechanisms/instruments/protocol-additional-geneva-conventions-12-august-1949-and-0",
      "scope": "page",
      "fmt": "HTML / PDF",
-     "title": "Geneva Conventions I-IV of 12 August 1949 (full texts)",
-     "check": "ok (22458 characters)"
+     "title": "Geneva Conventions I-IV of 12 August 1949 (full texts)"
     }
    ],
    "name": "bastion-web_www.ohchr.org",
@@ -3794,32 +3612,28 @@
      "url": "https://www.osha.gov/woodworking/hazards-solutions",
      "scope": "page",
      "fmt": "HTML",
-     "title": "Woodworking: Hazards and Solutions",
-     "check": "ok (3429 characters)"
+     "title": "Woodworking: Hazards and Solutions"
     },
     {
      "id": "C0062",
      "url": "https://www.osha.gov/hurricane/checklist",
      "scope": "page",
      "fmt": "HTML",
-     "title": "Safety and Health Checklist for Disaster Recovery Demolition and Construction Activities",
-     "check": "ok (21137 characters)"
+     "title": "Safety and Health Checklist for Disaster Recovery Demolition and Construction Activities"
     },
     {
      "id": "F0005",
      "url": "https://www.osha.gov/medical-first-aid",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Medical and First Aid - Overview (OSHA safety and health topic)",
-     "check": "ok (3660 characters)"
+     "title": "Medical and First Aid - Overview (OSHA safety and health topic)"
     },
     {
      "id": "F0747",
      "url": "https://www.osha.gov/otm",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "OSHA Technical Manual (OTM)",
-     "check": "ok (3994 characters)"
+     "title": "OSHA Technical Manual (OTM)"
     }
    ],
    "name": "bastion-web_www.osha.gov",
@@ -3844,8 +3658,7 @@
      "url": "https://www.phmsa.dot.gov/training/hazmat/dot-chart-17-markings-labeling-and-placarding-guide",
      "scope": "page",
      "fmt": "PDF",
-     "title": "DOT Chart 17: Hazardous Materials Markings, Labeling and Placarding Guide (Spanish: Tabla 17)",
-     "check": "ok (1289 characters)"
+     "title": "DOT Chart 17: Hazardous Materials Markings, Labeling and Placarding Guide (Spanish: Tabla 17)"
     }
    ],
    "name": "bastion-web_www.phmsa.dot.gov",
@@ -3870,64 +3683,56 @@
      "url": "https://www.ready.gov/water",
      "scope": "page",
      "fmt": "HTML page + PDF",
-     "title": "Water (Ready.gov) and 'Food and Water in an Emergency'",
-     "check": "ok (5752 characters)"
+     "title": "Water (Ready.gov) and 'Food and Water in an Emergency'"
     },
     {
      "id": "F0326",
      "url": "https://www.ready.gov/publications",
      "scope": "page",
      "fmt": "PDF",
-     "title": "Ready.gov free publications: Emergency Supply List; Family Communication Plan fillable card (2025-06); Disaster Prepared",
-     "check": "ok (6959 characters)"
+     "title": "Ready.gov free publications: Emergency Supply List; Family Communication Plan fillable card (2025-06); Disaster Prepared"
     },
     {
      "id": "F0357",
      "url": "https://www.ready.gov/avalanche",
      "scope": "page",
      "fmt": "HTML / PDF",
-     "title": "Ready.gov Avalanche page and Avalanche Hazard Information Sheet",
-     "check": "ok (4165 characters)"
+     "title": "Ready.gov Avalanche page and Avalanche Hazard Information Sheet"
     },
     {
      "id": "F0360",
      "url": "https://www.ready.gov/power-outages",
      "scope": "page",
      "fmt": "HTML / PDF",
-     "title": "Ready.gov Power Outages page and Power Outage Hazard Information Sheet",
-     "check": "ok (5235 characters)"
+     "title": "Ready.gov Power Outages page and Power Outage Hazard Information Sheet"
     },
     {
      "id": "F0373",
      "url": "https://www.ready.gov/recovering-disaster",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Ready.gov Recovering from Disaster",
-     "check": "ok (4549 characters)"
+     "title": "Ready.gov Recovering from Disaster"
     },
     {
      "id": "F0423",
      "url": "https://www.ready.gov/hazmat",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Ready.gov: Chemicals and Hazardous Materials Incidents; Household Chemical Emergencies",
-     "check": "ok (5678 characters)"
+     "title": "Ready.gov: Chemicals and Hazardous Materials Incidents; Household Chemical Emergencies"
     },
     {
      "id": "F0502",
      "url": "https://www.ready.gov/food",
      "scope": "page",
      "fmt": "HTML page",
-     "title": "Ready.gov: Food",
-     "check": "ok (4404 characters)"
+     "title": "Ready.gov: Food"
     },
     {
      "id": "F0511",
      "url": "https://www.ready.gov/food",
      "scope": "page",
      "fmt": "HTML page",
-     "title": "Ready.gov: Food (sections on cooking when the power is out and food safety without refrigeration)",
-     "check": "ok (4404 characters)"
+     "title": "Ready.gov: Food (sections on cooking when the power is out and food safety without refrigeration)"
     }
    ],
    "name": "bastion-web_www.ready.gov",
@@ -3952,8 +3757,7 @@
      "url": "https://www.sarsat.noaa.gov/emergency-406-beacons/",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "406 MHz Emergency Distress Beacons: how they work, registration, testing",
-     "check": "ok (11013 characters)"
+     "title": "406 MHz Emergency Distress Beacons: how they work, registration, testing"
     }
    ],
    "name": "bastion-web_www.sarsat.noaa.gov",
@@ -3978,8 +3782,7 @@
      "url": "https://www.sba.gov/business-guide",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Business Guide (Plan, Launch, Manage, Grow)",
-     "check": "ok (5950 characters)"
+     "title": "Business Guide (Plan, Launch, Manage, Grow)"
     }
    ],
    "name": "bastion-web_www.sba.gov",
@@ -4004,8 +3807,7 @@
      "url": "https://www.spaceweather.gov/communities/radio-communications",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Radio Communications (with HF Radio Communications, Ionosphere, Solar Flares (Radio Blackouts), NOAA Space Weather Scale",
-     "check": "ok (980 characters)"
+     "title": "Radio Communications (with HF Radio Communications, Ionosphere, Solar Flares (Radio Blackouts), NOAA Space Weather Scale"
     }
    ],
    "name": "bastion-web_www.spaceweather.gov",
@@ -4030,8 +3832,7 @@
      "url": "https://www.uky.edu/KGS/rocksmineral/",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Rocks and Minerals (web section, with 'Methods Used to Identify Minerals' and mineral tables sorted by name and by group",
-     "check": "ok (980 characters)"
+     "title": "Rocks and Minerals (web section, with 'Methods Used to Identify Minerals' and mineral tables sorted by name and by group"
     }
    ],
    "name": "bastion-web_www.uky.edu",
@@ -4056,16 +3857,14 @@
      "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights",
      "scope": "page",
      "fmt": "HTML",
-     "title": "Universal Declaration of Human Rights",
-     "check": "ok (15778 characters)"
+     "title": "Universal Declaration of Human Rights"
     },
     {
      "id": "F0956",
      "url": "https://www.un.org/en/about-us/un-charter/full-text",
      "scope": "page",
      "fmt": "HTML",
-     "title": "Charter of the United Nations (full text)",
-     "check": "ok (59606 characters)"
+     "title": "Charter of the United Nations (full text)"
     }
    ],
    "name": "bastion-web_www.un.org",
@@ -4090,8 +3889,7 @@
      "url": "https://www.usbr.gov/tsc/techreferences/mands/wmm/index.htm",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Water Measurement Manual",
-     "check": "thin: 85 characters"
+     "title": "Water Measurement Manual"
     }
    ],
    "name": "bastion-web_www.usbr.gov",
@@ -4116,16 +3914,14 @@
      "url": "https://www.uscis.gov/citizenship/resources-for-educational-programs",
      "scope": "page",
      "fmt": "HTML + PDF",
-     "title": "Resources for Educational Programs (adult citizenship education)",
-     "check": "ok (1483 characters)"
+     "title": "Resources for Educational Programs (adult citizenship education)"
     },
     {
      "id": "F0929",
      "url": "https://www.uscis.gov/citizenship/find-study-materials-and-resources/study-for-the-test",
      "scope": "page",
      "fmt": "PDF",
-     "title": "One Nation, One People: The USCIS 2025 Civics Test Study Guide; and 128 Civics Questions and Answers (2025 version)",
-     "check": "ok (6808 characters)"
+     "title": "One Nation, One People: The USCIS 2025 Civics Test Study Guide; and 128 Civics Questions and Answers (2025 version)"
     }
    ],
    "name": "bastion-web_www.uscis.gov",
@@ -4150,24 +3946,21 @@
      "url": "https://www.usfa.fema.gov/prevention/life-safety-hazards/carbon-monoxide/index.html",
      "scope": "page",
      "fmt": "HTML",
-     "title": "Carbon Monoxide Poisoning Prevention",
-     "check": "ok (2078 characters)"
+     "title": "Carbon Monoxide Poisoning Prevention"
     },
     {
      "id": "F0340",
      "url": "https://www.usfa.fema.gov/wui/",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Wildfire and the wildland urban interface (WUI) pages",
-     "check": "ok (3526 characters)"
+     "title": "Wildfire and the wildland urban interface (WUI) pages"
     },
     {
      "id": "F0623",
      "url": "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/batteries/",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Battery Fire Safety",
-     "check": "ok (1901 characters)"
+     "title": "Battery Fire Safety"
     }
    ],
    "name": "bastion-web_www.usfa.fema.gov",
@@ -4192,104 +3985,91 @@
      "url": "https://www.usgs.gov/educational-resources/natural-hazards-education",
      "scope": "page",
      "fmt": "HTML",
-     "title": "Natural Hazards Education",
-     "check": "ok (11039 characters)"
+     "title": "Natural Hazards Education"
     },
     {
      "id": "C0024",
      "url": "https://www.usgs.gov/ngp-standards-and-specifications/us-topo-cartographic-specifications-map-symbol-guide",
      "scope": "page",
      "fmt": "HTML",
-     "title": "US Topo Cartographic Specifications – Map Symbol Guide",
-     "check": "ok (6597 characters)"
+     "title": "US Topo Cartographic Specifications – Map Symbol Guide"
     },
     {
      "id": "F0265",
      "url": "https://www.usgs.gov/special-topics/water-science-school",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "USGS Water Science School",
-     "check": "ok (1531 characters)"
+     "title": "USGS Water Science School"
     },
     {
      "id": "F0333",
      "url": "https://www.usgs.gov/programs/earthquake-hazards/prepare",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Earthquake Hazards Program: Prepare pages and Earthquake FAQs",
-     "check": "ok (7831 characters)"
+     "title": "Earthquake Hazards Program: Prepare pages and Earthquake FAQs"
     },
     {
      "id": "F0339",
      "url": "https://www.usgs.gov/programs/VHP",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Volcano Hazards Program site (hazard types: lahars, pyroclastic flows, gases, vog; volcano observatories)",
-     "check": "ok (8155 characters)"
+     "title": "Volcano Hazards Program site (hazard types: lahars, pyroclastic flows, gases, vog; volcano observatories)"
     },
     {
      "id": "F0810",
      "url": "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "The Science of Earthquakes (and Earthquake Hazards Program education pages)",
-     "check": "ok (9102 characters)"
+     "title": "The Science of Earthquakes (and Earthquake Hazards Program education pages)"
     },
     {
      "id": "F0812",
      "url": "https://www.usgs.gov/programs/VHP/about-volcanoes",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "About Volcanoes",
-     "check": "ok (9555 characters)"
+     "title": "About Volcanoes"
     },
     {
      "id": "F0815",
      "url": "https://www.usgs.gov/special-topic/water-science-school",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Water Science School",
-     "check": "ok (1531 characters)"
+     "title": "Water Science School"
     },
     {
      "id": "F0833",
      "url": "https://www.usgs.gov/programs/VHP/volcanoes-can-affect-climate",
      "scope": "page",
      "fmt": "HTML page",
-     "title": "Volcanoes Can Affect Climate",
-     "check": "ok (6723 characters)"
+     "title": "Volcanoes Can Affect Climate"
     },
     {
      "id": "GF-usgs-earthquake-volcano-pages",
      "url": "https://www.usgs.gov/programs/earthquake-hazards/faqs-category",
      "scope": "site",
      "fmt": "Website (capture)",
-     "title": "USGS earthquake FAQs (what to do during an earthquake, preparedness) and Volcano Hazards Program pages",
-     "check": "ok (10577 characters)"
+     "title": "USGS earthquake FAQs (what to do during an earthquake, preparedness) and Volcano Hazards Program pages"
     },
     {
      "id": "C0025",
      "url": "https://www.usgs.gov/the-national-map-data-delivery/topographic-map-access-points",
      "scope": "page",
      "fmt": "GeoPDF",
-     "title": "Topographic Map Access Points",
-     "check": "ok (9498 characters)"
+     "title": "Topographic Map Access Points"
     },
     {
      "id": "F0840",
      "url": "https://www.usgs.gov/mission-areas/water-resources/science/national-field-manual-collection-water-quality-data-nfm",
      "scope": "page",
      "fmt": "PDF",
-     "title": "National Field Manual for the Collection of Water-Quality Data (NFM)",
-     "check": "ok (28072 characters)"
+     "title": "National Field Manual for the Collection of Water-Quality Data (NFM)"
     },
     {
      "id": "GF-usgs-water-science-school",
      "url": "https://www.usgs.gov/water-science-school",
      "scope": "site",
      "fmt": "Website (capture)",
-     "title": "USGS Water Science School",
-     "check": "ok (1531 characters)"
+     "title": "USGS Water Science School"
     }
    ],
    "name": "bastion-web_www.usgs.gov",
@@ -4314,8 +4094,7 @@
      "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation-topics/uspstf-a-and-b-recommendations",
      "scope": "page",
      "fmt": "HTML",
-     "title": "USPSTF A and B Recommendations",
-     "check": "ok (19158 characters)"
+     "title": "USPSTF A and B Recommendations"
     }
    ],
    "name": "bastion-web_www.uspreventiveservicestaskforce.org",
@@ -4340,96 +4119,105 @@
      "url": "https://www.weather.gov/safety/",
      "scope": "site",
      "fmt": "HTML",
-     "title": "Weather Safety",
-     "check": "ok (3078 characters)"
+     "title": "Weather Safety"
     },
     {
      "id": "F0049",
      "url": "https://www.weather.gov/safety/lightning-struck",
      "scope": "page",
      "fmt": "HTML page",
-     "title": "Lightning Science: Five Ways Lightning Strikes People",
-     "check": "ok (5340 characters)"
+     "title": "Lightning Science: Five Ways Lightning Strikes People"
     },
     {
      "id": "F0298",
      "url": "https://www.weather.gov/safety/coldwater",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Cold Water Hazards and Safety",
-     "check": "ok (9404 characters)"
+     "title": "Cold Water Hazards and Safety"
     },
     {
      "id": "F0327",
      "url": "https://www.weather.gov/safety/hurricane",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "NWS Safety: Hurricane Safety Tips and Resources (plan before the season, actions when a storm approaches, after)",
-     "check": "ok (4338 characters)"
+     "title": "NWS Safety: Hurricane Safety Tips and Resources (plan before the season, actions when a storm approaches, after)"
     },
     {
      "id": "F0329",
      "url": "https://www.weather.gov/safety/flood",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "NWS Safety: Flood Safety Tips and Resources (Turn Around Don't Drown; before/during/after)",
-     "check": "ok (2553 characters)"
+     "title": "NWS Safety: Flood Safety Tips and Resources (Turn Around Don't Drown; before/during/after)"
     },
     {
      "id": "F0336",
      "url": "https://www.weather.gov/safety/tsunami",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "NWS Safety: Tsunami Safety (before/during/after; alerts; TsunamiReady)",
-     "check": "ok (1854 characters)"
+     "title": "NWS Safety: Tsunami Safety (before/during/after; alerts; TsunamiReady)"
     },
     {
      "id": "F0345",
      "url": "https://www.weather.gov/safety/winter",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "NWS Safety: Winter and Cold safety pages (wind chill, frostbite, hypothermia, travel)",
-     "check": "ok (2567 characters)"
+     "title": "NWS Safety: Winter and Cold safety pages (wind chill, frostbite, hypothermia, travel)"
     },
     {
      "id": "F0347",
      "url": "https://www.weather.gov/safety/heat",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "NWS Safety: Heat and Drought safety pages (heat index, heat illness)",
-     "check": "ok (3117 characters)"
+     "title": "NWS Safety: Heat and Drought safety pages (heat index, heat illness)"
     },
     {
      "id": "F0352",
      "url": "https://www.weather.gov/safety/tornado",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "NWS Safety: Tornado, Thunderstorm, Lightning and Wind safety pages",
-     "check": "ok (2286 characters)"
+     "title": "NWS Safety: Tornado, Thunderstorm, Lightning and Wind safety pages"
     },
     {
      "id": "F0635",
      "url": "https://www.weather.gov/safety/lightning",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Lightning Safety Tips and Resources (with Lightning Science)",
-     "check": "ok (2606 characters)"
+     "title": "Lightning Safety Tips and Resources (with Lightning Science)"
     },
     {
      "id": "F0669",
      "url": "https://www.weather.gov/nwr/",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "NOAA Weather Radio All Hazards (NWR)",
-     "check": "ok (4300 characters)"
+     "title": "NOAA Weather Radio All Hazards (NWR)"
     },
     {
      "id": "F0689",
      "url": "https://www.weather.gov/nwr/station_listing",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "NOAA Weather Radio Station Listing",
-     "check": "ok (3091 characters)"
+     "title": "NOAA Weather Radio Station Listing"
+    },
+    {
+     "id": "F0386",
+     "url": "https://www.weather.gov/safety/cold-wind-chill-chart",
+     "scope": "page",
+     "fmt": "HTML site (chart images); PDF",
+     "title": "NWS Wind Chill Chart (with formula), Heat Index Chart, WBGT Informational Guide and Beaufort Wind Scale"
+    },
+    {
+     "id": "F0843",
+     "url": "https://www.weather.gov/safety/cold-wind-chill-chart",
+     "scope": "page",
+     "fmt": "HTML pages + PDF",
+     "title": "Wind Chill chart (Understanding Wind Chill); Beaufort Wind Scale; NWS/NASA cloud chart"
+    },
+    {
+     "id": "F0843",
+     "url": "https://www.weather.gov/mfl/beaufort",
+     "scope": "page",
+     "fmt": "HTML pages + PDF",
+     "title": "Wind Chill chart (Understanding Wind Chill); Beaufort Wind Scale; NWS/NASA cloud chart"
     }
    ],
    "name": "bastion-web_www.weather.gov",
@@ -4454,16 +4242,14 @@
      "url": "https://www.who.int/news-room/fact-sheets/detail/burns",
      "scope": "page",
      "fmt": "HTML page",
-     "title": "Burns (WHO fact sheet, with first-aid 'what to do / what not to do')",
-     "check": "ok (9296 characters)"
+     "title": "Burns (WHO fact sheet, with first-aid 'what to do / what not to do')"
     },
     {
      "id": "F0050",
      "url": "https://www.who.int/news-room/fact-sheets/detail/drowning",
      "scope": "site",
      "fmt": "HTML pages",
-     "title": "Drowning (WHO fact sheet); CDC Preventing Drowning; MedlinePlus Drowning",
-     "check": "ok (8981 characters)"
+     "title": "Drowning (WHO fact sheet); CDC Preventing Drowning; MedlinePlus Drowning"
     }
    ],
    "name": "bastion-web_www.who.int",
@@ -4488,8 +4274,7 @@
      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Beginner's Guide to Aeronautics",
-     "check": "ok (3995 characters)"
+     "title": "Beginner's Guide to Aeronautics"
     }
    ],
    "name": "bastion-web_www1.grc.nasa.gov",
@@ -4514,8 +4299,7 @@
      "url": "https://xlinux.nist.gov/dads/",
      "scope": "site",
      "fmt": "HTML site",
-     "title": "Dictionary of Algorithms and Data Structures (DADS)",
-     "check": "ok (31528 characters)"
+     "title": "Dictionary of Algorithms and Data Structures (DADS)"
     }
    ],
    "name": "bastion-web_xlinux.nist.gov",
@@ -4540,8 +4324,7 @@
      "url": "https://meshtastic.org/docs/",
      "scope": "site",
      "fmt": "Website source repository (Markdown pag…",
-     "title": "Meshtastic documentation (meshtastic.org/docs; source repository meshtastic/meshtastic)",
-     "check": "ok (3095 characters)"
+     "title": "Meshtastic documentation (meshtastic.org/docs; source repository meshtastic/meshtastic)"
     }
    ],
    "name": "bastion-web_meshtastic.org",
@@ -4564,18 +4347,16 @@
     {
      "id": "F0287",
      "url": "https://plants.sc.egov.usda.gov/",
-     "scope": "site",
+     "scope": "page",
      "fmt": "HTML site (web application)",
-     "title": "PLANTS Database",
-     "check": "thin: 22 characters"
+     "title": "PLANTS Database"
     },
     {
      "id": "F0829",
      "url": "https://plants.sc.egov.usda.gov/home/downloads",
-     "scope": "site",
+     "scope": "page",
      "fmt": "Web database; downloadable files",
-     "title": "USDA PLANTS Database",
-     "check": "thin: 22 characters"
+     "title": "USDA PLANTS Database"
     }
    ],
    "name": "bastion-web_plants.sc.egov.usda.gov",
@@ -4592,6 +4373,140 @@
    "bytes": 44984156,
    "sha256": "ebdb0f94174d9d1ed8ae36af3dc9ff85b8ee7d38b5c712f09e1a5784515d8a95",
    "zimCheck": "ok"
+  },
+  "redbook.ntia.gov": {
+   "seeds": [
+    {
+     "id": "F0677",
+     "url": "https://redbook.ntia.gov/",
+     "scope": "page",
+     "fmt": "PDF",
+     "title": "Manual of Regulations and Procedures for Federal Radio Frequency Management (Redbook)"
+    }
+   ],
+   "name": "bastion-web_redbook.ntia.gov"
+  },
+  "research.fs.usda.gov": {
+   "seeds": [
+    {
+     "id": "C0038",
+     "url": "https://research.fs.usda.gov/managingland/forestmanagement/silviculture",
+     "scope": "page",
+     "fmt": "HTML/PDF",
+     "title": "Silviculture"
+    },
+    {
+     "id": "F0469",
+     "url": "https://research.fs.usda.gov/silvics",
+     "scope": "page",
+     "fmt": "HTML site / PDF",
+     "title": "Silvics of North America"
+    }
+   ],
+   "name": "bastion-web_research.fs.usda.gov"
+  },
+  "www.hse.gov.uk": {
+   "seeds": [
+    {
+     "id": "F0708",
+     "url": "https://www.hse.gov.uk/woodworking/",
+     "scope": "site",
+     "fmt": "HTML site + PDF",
+     "title": "Woodworking (HSE guidance section and Woodworking Information Sheets)"
+    }
+   ],
+   "name": "bastion-web_www.hse.gov.uk"
+  },
+  "www.itl.nist.gov": {
+   "seeds": [
+    {
+     "id": "F0875",
+     "url": "https://www.itl.nist.gov/div898/handbook/",
+     "scope": "site",
+     "fmt": "HTML + per-chapter PDF",
+     "title": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    }
+   ],
+   "name": "bastion-web_www.itl.nist.gov"
+  },
+  "www.nasa.gov": {
+   "seeds": [
+    {
+     "id": "F1018",
+     "url": "https://www.nasa.gov/history/history-publications-and-resources/nasa-history-series/",
+     "scope": "site",
+     "fmt": "PDF",
+     "title": "NASA History Series (over 200 books and monographs)"
+    }
+   ],
+   "name": "bastion-web_www.nasa.gov"
+  },
+  "www.nia.nih.gov": {
+   "seeds": [
+    {
+     "id": "F0188",
+     "url": "https://www.nia.nih.gov/health/",
+     "scope": "site",
+     "fmt": "HTML site / PDF booklets",
+     "title": "NIA Health Topics A-Z (caregiving, dementia, falls, end of life, advance care planning)"
+    }
+   ],
+   "name": "bastion-web_www.nia.nih.gov"
+  },
+  "www.nidcr.nih.gov": {
+   "seeds": [
+    {
+     "id": "F0153",
+     "url": "https://www.nidcr.nih.gov/health-info",
+     "scope": "page",
+     "fmt": "HTML site / PDF publications",
+     "title": "NIDCR Health Info (27 oral health topics) and publications"
+    }
+   ],
+   "name": "bastion-web_www.nidcr.nih.gov"
+  },
+  "www.nimh.nih.gov": {
+   "seeds": [
+    {
+     "id": "F0155",
+     "url": "https://www.nimh.nih.gov/health/topics",
+     "scope": "page",
+     "fmt": "HTML site / PDF brochures",
+     "title": "NIMH Health Topics and free brochures and fact sheets"
+    },
+    {
+     "id": "F0991",
+     "url": "https://www.nimh.nih.gov/health/topics/coping-with-traumatic-events",
+     "scope": "page",
+     "fmt": "HTML / PDF",
+     "title": "Coping With Traumatic Events; fact sheet Helping Children and Adolescents Cope With Traumatic Events"
+    }
+   ],
+   "name": "bastion-web_www.nimh.nih.gov"
+  },
+  "www.nwcg.gov": {
+   "seeds": [
+    {
+     "id": "F0375",
+     "url": "https://www.nwcg.gov/publications/pms425-1",
+     "scope": "page",
+     "fmt": "HTML site; PDF",
+     "title": "Fire Weather (PMS 425-1); NWCG Guide to Fire Weather Forecasts (PMS 425); Fire Weather Cloud Chart (PMS 438)"
+    }
+   ],
+   "name": "bastion-web_www.nwcg.gov"
+  },
+  "wwwn.cdc.gov": {
+   "seeds": [
+    {
+     "id": "F0417",
+     "url": "https://wwwn.cdc.gov/TSP/MMG/MMGLanding.aspx",
+     "scope": "page",
+     "fmt": "HTML / PDF",
+     "title": "Medical Management Guidelines for Acute Chemical Exposures (MMGs) and ToxFAQs"
+    }
+   ],
+   "name": "bastion-web_wwwn.cdc.gov"
   }
  },
  "updated": "2026-12-04"
