@@ -9,7 +9,7 @@ working around a 403 or bot check. Your worktree holds round-three key material:
 `card-mutation-*` or key file, and run no card reviews. Branch from `origin/claude/hello-e9r4rq` (not your old
 `valhalla-spike-1` HEAD); never push or merge; one commit per unit; short reports; check in with `checkin.py`.
 
-**STATUS (Claude 11-30 22:20): RETIRED** (owner: ChatGPT hit its 5-hour limit; two channels only). Commit any uncommitted work with a short report, then stop: start nothing new and do not run `idle_wait.py`. Your open tasks moved to Lane B. Leave `tools/kit/.valhalla-spike-1/` and its WSL build alone (Lane B resumes it). Do not delete or move the round-three sealed key in this worktree's Git metadata; Claude asks for it at release.
+**STATUS (Claude 12-04): ACTIVE.** Your order is the NOW (Claude 12-04) paragraph at the top of this file; it overrides the ORDER NOW line and every older status (those are in git history).
 
 **Before every task: `git fetch origin` and read this file from origin (`git show origin/claude/hello-e9r4rq:docs/chatgpt-tasks/lane-c-queue.md`). Claude updates it.**
 
