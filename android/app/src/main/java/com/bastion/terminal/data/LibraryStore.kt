@@ -390,7 +390,28 @@ class LibraryStore private constructor(
                     record(pdf.memoKey, pdf.name, result)
                 }
             }
+            // Superseded editions the kit retires (KitRetired): removed after the imports above, so a retired file
+            // that is still in a docs folder is gone by the end of this pass too. Kit documents only.
+            val retired = docFolders().flatMapTo(HashSet()) { d ->
+                val list = File(d, KitRetired.FILE)
+                if (!list.isFile) emptySet()
+                else runCatching { KitRetired.parse(list.readText()) }.getOrElse {
+                    problems += "Could not read ${KitRetired.FILE}; no superseded edition was removed"
+                    emptySet()
+                }
+            }
+            val superseded = if (retired.isEmpty()) emptyList() else helper.readableDatabase.rawQuery(
+                "SELECT id, sha256, provenance FROM docs", null,
+            ).use { c ->
+                buildList { while (c.moveToNext()) if (c.getString(1) in retired && KitRetired.fromKit(c.getString(2))) add(c.getLong(0)) }
+            }
+            for (id in superseded) {
+                ensureActive()
+                deleteDocLocked(id)
+            }
+            if (superseded.isNotEmpty()) changeCounter.value += 1
             bulkStatus.value = buildList {
+                if (superseded.isNotEmpty()) add("Removed ${superseded.size} superseded edition(s) the kit retired.")
                 if (added > 0 || problems.isNotEmpty()) add("Added $added document(s) from the docs folder and document collections.")
                 if (excludedDocuments.isNotEmpty()) add("Left out ${excludedDocuments.size} document(s) on the exclude list.")
                 if (problems.isNotEmpty()) add("Not added: " + problems.take(6).joinToString("; ") +
@@ -703,7 +724,7 @@ class LibraryStore private constructor(
         private val GENERIC_NAME = Regex(".*\\(\\d+\\)$")
         private const val EXCLUDED_TITLE = "excluded-title:"
         const val NOTE_PROVENANCE = "Written in BASTION"
-        private const val DOCS_PROVENANCE = "From BASTION's docs folder"
+        internal const val DOCS_PROVENANCE = "From BASTION's docs folder"
         /** Subfolder of each docs folder for reference-tier (community or volunteer-written) documents. */
         const val REFERENCE_DIR = "reference"
         private const val MAX_CANDIDATES = 20000

@@ -29,6 +29,28 @@ class SourceTierTest {
             "mechanics.stackexchange.com_en_all_2026-10.zim" to FORUM,
             "gardening.stackexchange.com_en_all_2026-10.zim" to FORUM,
             "somebodys-prepper-blog_en_2025.zim" to UNRATED,
+            // Library rebuild (2026-12): Kiwix's and BASTION's own captures (webcap.py), by the publisher's domain.
+            "ready.gov_en_all_2026-10.zim" to OFFICIAL,
+            "beready.campaign.gov.uk_en_all_2026-11a.zim" to OFFICIAL,
+            "theworldfactbook_en_all_2026-02.zim" to OFFICIAL,
+            "bastion-web_aa.usno.navy.mil_2026-12.zim" to OFFICIAL,
+            "bastion-web_www.weather.gov_2026-12.zim" to OFFICIAL,
+            "bastion-web_www.healthdirect.gov.au_2026-12.zim" to OFFICIAL,
+            "bastion-web_www.fao.org_2026-12.zim" to OFFICIAL,
+            "bastion-web_emergency.unhcr.org_2026-12.zim" to OFFICIAL,
+            "bastion-web_www.uky.edu_2026-12.zim" to OFFICIAL,
+            "bastion-web_www.dnr.state.mn.us_2026-12.zim" to OFFICIAL,
+            "bastion-web_extension.umn.edu_2026-12.zim" to REFERENCE,
+            "bastion-web_poultry.extension.org_2026-12.zim" to REFERENCE,
+            "bastion-web_meshtastic.org_2026-12.zim" to REFERENCE,
+            "mdwiki_en_all_maxi_2025-11.zim" to REFERENCE,
+            "wikisource_en_all_nopic_2026-09.zim" to REFERENCE,
+            "phet_en_all_2026-11.zim" to REFERENCE,
+            "osewiki_en_all_2019-08.zim" to REFERENCE,
+            // A domain that only looks official, or a capture nobody reviewed, stays unrated.
+            "bastion-web_www.gov-forms.com_2026-12.zim" to UNRATED,
+            "bastion-web_www.example.org_2026-12.zim" to UNRATED,
+            "notgov.government.example_en_all.zim" to UNRATED,
         )
         for ((file, tier) in expected) {
             assertEquals(file, tier, SourceTier.forZim("/storage/emulated/0/Android/media/com.bastion.terminal/zim/$file"))
