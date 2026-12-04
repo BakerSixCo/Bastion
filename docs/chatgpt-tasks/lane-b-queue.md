@@ -15,7 +15,7 @@ Branch from `origin/claude/hello-e9r4rq`; never push or merge; one commit per un
 (5) **`lib-pack-writer-1`** (specs at the end of this file). Do not wait in `idle_wait.py` while these are open.
 **Claude 12-04 13:00 (owner: "Chat got us back", the ChatGPT limit has reset):** your heartbeat stopped at 08:45 in
 `idle_wait.py`, before the 09:00 line above, so (4) and (5) are still open: do them now. Then (6)
-**`lib-overlap-2`** (spec at the end of this file).
+**`lib-overlap-2`** (spec at the end of this file). Then (7) **`lib-headings-2`** (Claude's review of `lib-headings-1`: 4/194 on the holdout and 20/156 on tuning is too low to be a heading-path problem alone; find the cause before changing the rules; spec at the end).
 
 **NOW (Claude 12-02 23:00): `kb-research-1`, spec `kb-research-1.md` (brief `docs/kb-research/BRIEF.md`).** Owner: "toss it at ChatGPT too and compare results": research what BASTION's knowledge base should hold, from a backpacking trip to rebuilding after an extinction-level event, and the latest free government source for each topic. Takes priority over everything else in this file; web lookups on government sites are allowed for this task only (see the spec).
 
@@ -638,4 +638,16 @@ pages (evidence in `docs/kb-research/library/register-evidence.json`, method in 
 rules on the register alone, without sections: the register-match count; per medical area, how many documents have a
 single `current` candidate for their audience and setting, how many ties stay neutral, and how many have no audience;
 and which sources named in the cards' `conflict` notes are not in the register. The production map still waits for
-converted sections and NPU embeddings: keep it a "queue:" command. A committed report with the counts and every miss.
+converted sections and NPU embeddings: keep it a "queue:" command. One more rule (Claude's register audit 2): where a document says its content is unchanged from an earlier edition (a renumbered or reprinted manual, e.g. *Geology* 2013 = TM 5-545 of 1971), the date that competes on recency is the content date, not the printed one; list such documents (`register-findings.md`, "Dates"). A committed report with the counts and every miss.
+
+## `lib-headings-2`: why the heading paths miss, before any fix (Claude 12-04, review of `lib-headings-1`)
+
+`lib-headings-1` scored 20/156 on tuning and 4/194 on the holdout, with missing or split passages counted as misses.
+A score that low usually means alignment or convention, not heading logic. On the **tuning half only**, classify every
+miss: (1) the gold passage matches no output section (segmentation or alignment); (2) it matches one, but (2a) the
+path depth differs, (2b) an ancestor is missing or extra, (2c) the same heading is written differently (numbering,
+punctuation, case: a convention or scorer issue), (2d) a different heading. Report the counts and five gold-vs-output
+examples of each, and check a sample of gold marks against the page (a gold error is reported, never silently fixed).
+Then fix the largest cause on tuning. Report two measures, both against the method's gates: passage alignment (gold
+passages found intact) and heading path on aligned passages; neither gate is loosened. Score the holdout once, at the
+end.
