@@ -89,10 +89,78 @@ def jobs():
             continue
         first.setdefault(j[1], j[0])
         keep.append(j)
-    return keep
+    return place(keep, rows)
 
 
 DUPLICATES = {}  # source id -> the source id whose download it shares
+
+
+def readable(s, n):
+    """A file or folder name a person can read: no characters Windows or Android refuse, cut at a word."""
+    s = re.sub(r"\s*:\s+", " - ", s or "")  # "Technical Guide No. 44: Bed Bugs" -> "... No. 44 - Bed Bugs"
+    s = re.sub(r"\s+", " ", re.sub(r'[<>:"/\\|?*\x00-\x1f]', " ", s)).strip(" .")
+    if len(s) > n:
+        s = s[:n].rsplit(" ", 1)[0].rstrip(" ,;:-–(")
+    return s or "Untitled"
+
+
+def title_name(t, n):
+    """A title as a name: when too long, first drop the asides in brackets, and never end inside one."""
+    if len(t or "") > n:
+        t = re.sub(r"\s*\([^()]*\)", "", t)
+    t = readable(t, n)
+    if t.count("(") > t.count(")"):
+        t = t[: t.rfind("(")].rstrip(" ,;:-–") or t
+    return t
+
+
+def edition_year(edition):
+    ed = re.sub(r"(?i)\b(captured|served|posted|updated|dated|read|accessed|checked|download\w*|page)\b[^;,.)]{0,40}",
+                " ", edition or "")
+    m = re.search(r"\b(19[5-9]\d|20[0-3]\d)\b", ed)
+    return m.group(1) if m else ""
+
+
+def place(jobs_, rows):
+    """Where each file lives, named for people (owner 12-03: "renamed to a better name instead of weird names used
+    for downloads"): <subject>/<title> (<year>).pdf, and a book in several files gets a folder of numbered parts.
+    The download address stays in the manifest. Paths stay under Windows' 260 characters (long paths are off)."""
+    gf = {("RC-" if r.get("sourceIds") else "GF-") + r["id"]: r
+          for r in json.loads((KB / "gapfill" / "gapfill.json").read_text(encoding="utf-8"))}
+    parts = defaultdict(list)
+    for j in jobs_:
+        parts[j[0]].append(j)
+    used, out = {}, []
+    for sid, js in parts.items():
+        x, g = rows.get(sid, {}), gf.get(sid, {})
+        subject = readable(x.get("d") or g.get("domain") or "Other", 40)  # the longest subject is 37
+        title = title_name(js[0][5] or sid, 60 if len(js) > 1 else 70)
+        year = edition_year(js[0][4])
+        base = title + (f" ({year})" if year and year not in title else "")
+        key = f"{subject}/{base}".lower()
+        if used.setdefault(key, sid) != sid:  # two sources with the same title: keep both, told apart by id
+            base += f" [{sid}]"
+        for i, j in enumerate(js, 1):
+            raw = j[2] or urllib.parse.unquote(j[1].split("?")[0].split("#")[0].rstrip("/").split("/")[-1])
+            ext = next((e for e in (".tar.gz",) + EXT if raw.lower().endswith(e)), "")
+            if len(js) == 1:
+                rel = f"{subject}/{base}{ext}"
+            else:
+                stem = readable(raw[: len(raw) - len(ext)].replace("_", " "), 45)
+                if stem.lower() in ("content", "download", "file", "view", "pdf") or stem.isdigit():
+                    stem = f"Part {i}"
+                rel = f"{subject}/{base}/{i:02d} {stem}{ext}"
+            out.append(j + (rel,))
+    return out
+
+
+def on_disk(rel):
+    """The file for a job, with the extension added on download when the address had none (WHO, OSTI)."""
+    p = STORE / rel
+    for c in (p,) + tuple(p.with_name(p.name + "." + k) for k in ("pdf", "epub", "zip")):
+        if c.exists():
+            return c
+    return None
 
 
 def fetch(url):
@@ -182,13 +250,10 @@ def spell(s):
 
 
 def run(job, max_mb):
-    sid, url, name, want, edition, title = job
-    name = name or re.sub(r"[^\w.\-]+", "_", url.split("?")[0].rstrip("/").split("/")[-1])[:120] or "file"
-    dest = STORE / sid / name
-    if "." not in name and (STORE / sid / (name + ".pdf")).exists():  # renamed on an earlier run (see below)
-        dest = STORE / sid / (name + ".pdf")
-    rec = {"id": sid, "title": title[:160], "url": url, "file": f"{sid}/{name}", "edition": edition[:200],
-           "fetched": date.today().isoformat()}
+    sid, url, name, want, edition, title, rel = job
+    dest = on_disk(rel) or STORE / rel
+    rec = {"id": sid, "title": title[:160], "url": url, "file": dest.relative_to(STORE).as_posix(),
+           "edition": edition[:200], "fetched": date.today().isoformat()}
     fresh = not dest.exists()
     if not fresh:
         data = dest.read_bytes()
@@ -217,7 +282,7 @@ def run(job, max_mb):
         new = dest.with_name(dest.name + "." + kind)
         dest.replace(new)
         dest = new
-        rec["file"] = f"{sid}/{dest.name}"
+        rec["file"] = dest.relative_to(STORE).as_posix()
     # Data files (archives, tables) carry no edition statement: their edition is the capture date in the record.
     rec.update(kind=kind, parts=parts, first=text[:400],
                edCheck=ed_check(edition, text) if kind in ("pdf", "epub") or (kind == "text" and "," not in text[:200])
@@ -241,14 +306,35 @@ def main():
     done = {}
     if MANIFEST.exists():
         done = {(m["id"], m["url"]): m for m in json.loads(MANIFEST.read_text(encoding="utf-8"))["files"]}
+    # Files already downloaded move to their place (a name change, or the first run after plain names, 12-03).
+    moved = 0
+    for j in todo:
+        m = done.get((j[0], j[1]))
+        old = on_disk(m["file"]) if m and m.get("file") else None  # (".../content" may be on disk as content.pdf)
+        if not old or on_disk(j[6]):
+            continue
+        new = STORE / j[6]
+        if old.suffix.lower() in (".pdf", ".epub", ".zip") and not new.name.lower().endswith(old.suffix.lower()):
+            new = new.with_name(new.name + old.suffix.lower())
+        new.parent.mkdir(parents=True, exist_ok=True)
+        old.replace(new)
+        m["file"] = new.relative_to(STORE).as_posix()
+        moved += 1
+    if moved:
+        print(f"moved {moved} files to their plain names", flush=True)
     if "--prune" in args and not only:
         # Files and records no current job asks for (the finder or a reviewed override chose another file, or the
         # source was dropped) are removed: they are public downloads, fetched again if ever needed.
         want = {(j[0], j[1]) for j in todo}
         names = set()
         for j in todo:
-            n = j[2] or re.sub(r"[^\w.\-]+", "_", j[1].split("?")[0].rstrip("/").split("/")[-1])[:120] or "file"
-            names |= {f"{j[0]}/{n}"} | {f"{j[0]}/{n}.{k}" for k in ("pdf", "epub", "zip")}
+            names |= {j[6]} | {f"{j[6]}.{k}" for k in ("pdf", "epub", "zip")}
+        # Never remove a file a kept record points to, even if the job's name and the record disagree: stop instead.
+        kept = {on_disk(m["file"]).relative_to(STORE).as_posix() for k, m in done.items()
+                if k in want and m.get("file") and on_disk(m["file"])}
+        if kept - names:
+            sys.exit(f"prune stopped: {len(kept - names)} kept records point to files outside the plan, e.g. "
+                     f"{sorted(kept - names)[0]}")
         gone = [k for k in done if k not in want]
         for k in gone:
             del done[k]
@@ -257,8 +343,9 @@ def main():
             if p.is_file() and p.relative_to(STORE).as_posix() not in names:
                 p.unlink()
                 removed += 1
-        for d in sorted((d for d in STORE.iterdir() if d.is_dir() and not any(d.iterdir())), reverse=True):
-            d.rmdir()
+        for d in sorted((d for d in STORE.rglob("*") if d.is_dir()), key=lambda d: -len(d.parts)):
+            if not any(d.iterdir()):
+                d.rmdir()
         print(f"pruned {len(gone)} records and {removed} files no source asks for", flush=True)
     if "--verify-all" not in args:  # --verify-all re-checks files already on disk (no new download)
         todo = [j for j in todo if done.get((j[0], j[1]), {}).get("status") != "ok"]

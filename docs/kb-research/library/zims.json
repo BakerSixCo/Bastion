@@ -1,0 +1,29 @@
+{
+ "updated": "2026-12-03",
+ "zims": [
+  {
+   "file": "phet_en_all_2026-11.zim",
+   "url": "https://download.kiwix.org/zim/phet/phet_en_all_2026-11.zim",
+   "sources": [
+    "GF-phet-simulations"
+   ],
+   "fetched": "2026-12-03",
+   "bytes": 114909149,
+   "sha256": "25ce14ab54c0ad3169f6962f8d01b377754fee4ce7b3b655dd4dd5a1a96061b2",
+   "status": "ok",
+   "checked": "sha256 matches the publisher's"
+  },
+  {
+   "file": "vikidia_en_all_nopic_2026-09a.zim",
+   "url": "https://download.kiwix.org/zim/vikidia/vikidia_en_all_nopic_2026-09a.zim",
+   "sources": [
+    "GF-vikidia-en"
+   ],
+   "fetched": "2026-12-03",
+   "bytes": 10555427,
+   "sha256": "38858407a11076aa8c9651e14e08536cf7a755d735f38639a4e85039c56afcd6",
+   "status": "ok",
+   "checked": "sha256 matches the publisher's"
+  }
+ ]
+}
