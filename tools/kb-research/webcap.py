@@ -67,10 +67,10 @@ def sources():
     out = []
     for s in st.get("web-capture", []) + st.get("browser", []):
         i = s["id"]
-        r, g = rows.get(i, {}), gf.get(i, {})
+        r, g, o = rows.get(i, {}), gf.get(i, {}), over.get(i, {})
         fmt = r.get("fmt") or g.get("format") or ""
-        url = r.get("url") or g.get("url") or g.get("download") or ""
-        if i in over or not url.startswith("http"):
+        url = o.get("web") or r.get("url") or g.get("url") or g.get("download") or ""  # 'web': the address to capture
+        if (i in over and not o.get("web")) or not url.startswith("http"):
             continue
         p = pages.get(i)
         is_web = re.search(r"html|web|page|site", fmt, re.I)

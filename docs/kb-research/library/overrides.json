@@ -1,5 +1,5 @@
 {
- "about": "Reviewed corrections to the file finder (resolve.py), read by fetch.py before anything else. 'files': the source's own files, in order. 'drop': not downloaded, with the reason. Every entry was checked by reading the file or the publisher's page on 2026-12-03.",
+ "about": "Reviewed corrections to the file finder (resolve.py), read by fetch.py before anything else. 'files': the source's own files, in order. 'drop': not downloaded, with the reason. 'web': the address webcap.py captures instead of the source's own. Every entry was checked by reading the file or the publisher's page on 2026-12-03.",
  "sources": {
   "C0005": {
    "files": [
@@ -203,6 +203,10 @@
     "McGuffey's Fifth Eclectic Reader.epub",
     "McGuffey's Sixth Eclectic Reader.epub"
    ]
+  },
+  "GF-meshtastic-documentation": {
+   "web": "https://meshtastic.org/docs/",
+   "why": "Captured as the published documentation site, not the GitHub repository page: the repository's docusaurus.config.js builds https://meshtastic.org, whose /docs/ serves it (checked 2026-12-04). Crawling github.com's own interface failed twice in warc2zim (a multipart POST body it cannot parse) and would hold GitHub's pages rather than the documentation."
   }
  }
 }
