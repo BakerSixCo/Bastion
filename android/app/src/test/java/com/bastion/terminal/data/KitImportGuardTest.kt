@@ -12,6 +12,7 @@ import java.io.File
 class KitImportGuardTest {
     private val src = sequenceOf(File("src/main"), File("app/src/main")).first { it.isDirectory }
         .resolve("java/com/bastion/terminal/data/LibraryStore.kt").readText()
+        .replace("\r\n", "\n") // a Windows checkout has CRLF line endings; the checks below match "\n"
 
     @Test
     fun eachKitFileIsMarkedBeforeItIsRead() {
