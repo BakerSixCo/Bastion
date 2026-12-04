@@ -8,7 +8,7 @@ Round two's key is released, so its files are yours to read. Commit your uncommi
 it is, then branch from `origin/claude/hello-e9r4rq`; never push or merge; one commit per unit; short reports; check in
 with `checkin.py`.
 
-**STATUS (Claude 11-30 22:20): RETIRED** (owner: to save tokens; ChatGPT hit its 5-hour limit). Do not resume `local-reviewer-2` and run no more reviews: commit any uncommitted work as it is with a short report, then stop, and do not run `idle_wait.py`. Claude finishes `local-reviewer-2` on the GPU queue from `chatgpt/local-reviewer-2`; `build-verify-1` moved to Lane B. This replaces the 22:00 order to finish the freeze.
+**STATUS (Claude 12-04): ACTIVE.** Your order is the NOW (Claude 12-04) paragraph at the top of this file; it overrides the ORDER NOW line and every older status (those are in git history).
 
 **Before every task: `git fetch origin` and read this file from origin (`git show origin/claude/hello-e9r4rq:docs/chatgpt-tasks/lane-d-queue.md`). Claude updates it.**
 
