@@ -19,12 +19,32 @@ inside the WARC files on disk). Each finished ZIM is copied out with `docker cp`
 committed) and its sha256 checked on both sides. A failed site's crawl stays in the volume (`kept`) until it is
 captured again.
 
+Video and audio files are not recorded (`--blockRules`, MEDIA_BLOCK, and no autoplay behaviour), like Kiwix's own
+"nopic/novid" ZIMs: on 12-04 they were 14.6 GB of the 36.3 GB captured (53 videos, 2.9 GB of science.nasa.gov's 4 GB;
+NPS, CDC and EPA alike), the phone searches text, and a site's size limit should go to its pages. `again HOST,...`
+sets a captured site up to be captured again (its old ZIM is replaced when the new one is copied out).
+
+A source whose address forwards off its site would put another publisher's pages in this site's ZIM, which the phone
+rates by the ZIM's name (heat.gov's news items forward to grist.org). A reviewed `skipRx` list on a site in
+webcap.json keeps such addresses out of the crawl, and `verify` lists any off-site pages with text it finds.
+
+A site left with no sources (every one now a file, through the reviewed overrides) is retired by `plan`: its ZIM moves
+to tools/kit/library/web/retired/, which the phone kit does not carry.
+
+A site whose crawl hits its page or size limit can miss sources; re-crawling it would miss them again. `parts` (run
+after `verify`) gives the sources a site's ZIM lacks their own second capture, `<host>#2` in webcap.json, written as
+`bastion-web_<host>_part2_<month>.zim` (the host stays followed by "_" so SourceTier still rates it). `verify` counts
+a source as captured when its site's ZIM or its part has it with real text.
+
 `verify` (libzim) then checks each ZIM's own checksum, opens it and checks every source's own address is in it with
-real text, not an error or a block page.
+real text, not an error or a block page. A site source whose own page is thin (a frameset, a short contents page)
+counts when at least 3 pages under its folder carry text; a script-only page does not.
 
     python tools/kb-research/webcap.py plan                 # webcap.json: sites and their sources
     python tools/kb-research/webcap.py run [--only HOST,...]   # capture what is not captured yet
     tools\\.venv-npu\\Scripts\\python -I tools/kb-research/webcap.py verify
+    python tools/kb-research/webcap.py parts                # a second capture for sources a site's ZIM missed
+    python tools/kb-research/webcap.py again HOST,...       # capture these sites again (e.g. after a rule change)
 """
 import hashlib, json, os, re, shlex, shutil, subprocess, sys, threading, time
 from concurrent.futures import ThreadPoolExecutor
@@ -44,6 +64,8 @@ VOLUME = "bastion-webcap"  # zimit's /output: crawls and ZIMs, on Docker's Linux
 SITE_FMT = re.compile(r"site|pages|booklet|book\b|website|section|service|tool|database|application|app\b|map files"
                       r"|repository|pdf", re.I)
 LOCK = threading.Lock()
+MEDIA_BLOCK = (r"\.(mp4|m4v|webm|mov|avi|mkv|mpe?g|m3u8|ts|mp3|m4a|wav|ogg|oga|flac)([?#].*)?$"  # see the notes
+               r"|^https?://[^/]+\.googlevideo\.com/videoplayback")  # YouTube's streams: most of the video (12-04)
 
 
 def load():
@@ -130,8 +152,19 @@ def plan():
         site = d["sites"].setdefault(host, {})
         site["seeds"] = seeds
         site["name"] = "bastion-web_" + re.sub(r"[^a-z0-9.-]", "-", host)
-    for host in [h for h in d["sites"] if h not in by and not d["sites"][h].get("zim")]:
+    for host in [h for h in d["sites"] if h not in by and not d["sites"][h].get("zim") and not d["sites"][h].get("of")]:
         del d["sites"][host]
+    for key in [h for h, v in d["sites"].items() if (v.get("of") or h) not in by and v.get("zim")]:
+        site = d["sites"][key]  # every source on it is now a file or dropped (reviewed overrides): retire its ZIM
+        (OUT / "retired").mkdir(exist_ok=True)
+        if (OUT / site["zim"]).exists():
+            shutil.move(str(OUT / site["zim"]), str(OUT / "retired" / site["zim"]))
+        site["retired"] = {"zim": site.pop("zim"), "sha256": site.pop("sha256", None), "on": date.today().isoformat(),
+                           "why": "no source left on this site (reviewed overrides)"}
+        print(f"{key:40} retired: {site['retired']['zim']} moved to {OUT.name}/retired/")
+    for key in [h for h, v in d["sites"].items() if (v.get("of") or h) not in by and not v.get("zim")
+                and not v.get("retired")]:
+        del d["sites"][key]
     save(d)
     n = sum(len(v["seeds"]) for v in d["sites"].values())
     print(f"{n} sources on {len(d['sites'])} sites; "
@@ -198,20 +231,22 @@ def crawl_seeds(seeds):
     return out
 
 
-def capture(host, retry=True):
+def capture(key, retry=True):
     with LOCK:
-        site = load()["sites"][host]
+        site = load()["sites"][key]
+    host = site.get("of", key)  # a part capture (`<host>#2`) crawls its parent's host
+    tag = re.sub(r"[^a-z0-9-]", "-", key)
     seeds = site["seeds"]
     if site.get("kept"):  # an earlier failed attempt's crawl: this attempt crawls afresh
         in_volume("rm -rf /output/" + shlex.quote(site["kept"]))
         shutil.rmtree(OUT / site["kept"], ignore_errors=True)  # from before the volume (12-03)
     limit = min(4000, 400 * len(seeds))
     (OUT / "logs").mkdir(parents=True, exist_ok=True)
-    log = OUT / "logs" / f"{host}.log"
+    log = OUT / "logs" / f"{key.replace('#', '-')}.log"
     month = datetime.now().strftime("%Y-%m")
     zim = OUT / f"{site['name']}_{month}.zim"
     ids = ", ".join(s["id"] for s in seeds)
-    cmd = [str(DOCKER_BIN / "docker.exe"), "run", "--rm", "--name", "webcap-" + re.sub(r"[^a-z0-9-]", "-", host),
+    cmd = [str(DOCKER_BIN / "docker.exe"), "run", "--rm", "--name", "webcap-" + tag,
            "-v", f"{VOLUME}:/output", IMAGE, "zimit",
            "--seeds", ",".join(crawl_seeds(seeds)), "--scopeType", "custom",
            "--scopeIncludeRx", include_rx(host, seeds), "--depth", "3",
@@ -219,9 +254,12 @@ def capture(host, retry=True):
            "--description", f"{len(seeds)} BASTION library sources from {host}, captured {month}"[:80],
            "--long-description", f"Captured with zimit for BASTION's offline library. Sources: {ids}"[:4000],
            "-w", "2", "--pageLimit", str(limit), "--sizeSoftLimit", str(4 * 10**9), "--timeSoftLimit", str(6 * 3600),
+           "--blockRules", MEDIA_BLOCK, "--behaviors", "autofetch,autoscroll,siteSpecific",  # no autoplay: no video
            "--userAgentSuffix", "+Zimit", "--keep"]  # --keep: the crawl stays for a failed ZIM step; removed on success
-    if site.get("exclude"):  # pages whose title stops libzim (bad_titles)
-        cmd += ["--scopeExcludeRx", "|".join("^" + re.escape(x["url"]) + "$" for x in site["exclude"])]
+    skip = ["^" + re.escape(x["url"]) + "$" for x in site.get("exclude", [])]  # pages whose title stops libzim
+    skip += site.get("skipRx", [])  # reviewed: addresses that forward off the site (heat.gov's news items, 12-04)
+    if skip:
+        cmd += ["--scopeExcludeRx", "|".join(skip)]
     t0 = time.time()
     with open(log, "w", encoding="utf-8") as fh:
         p = subprocess.Popen(cmd, stdout=fh, stderr=subprocess.STDOUT, env=DOCKER_ENV)
@@ -244,10 +282,10 @@ def capture(host, retry=True):
             in_volume("rm -rf /output/" + tmp)
             with LOCK:
                 d = load()
-                d["sites"][host]["exclude"] = bad
+                d["sites"][key]["exclude"] = bad
                 save(d)
-            print(f"{host:40} leaving out {len(bad)} page(s) whose title stops libzim; crawling again", flush=True)
-            return capture(host, retry=False)
+            print(f"{key:40} leaving out {len(bad)} page(s) whose title stops libzim; crawling again", flush=True)
+            return capture(key, retry=False)
     stats = {}
     for line in text.splitlines():
         if '"Crawl statistics"' in line:
@@ -259,7 +297,7 @@ def capture(host, retry=True):
                 pass
     res = {"exit": rc, "minutes": round((time.time() - t0) / 60, 1), "captured": date.today().isoformat(), **stats,
            "pageLimit": limit}
-    digest = copy_out(zim.name, host)
+    digest = copy_out(zim.name, tag)
     if digest:
         res.update(zim=zim.name, bytes=zim.stat().st_size, sha256=digest)
     if tmp and rc == 0 and digest:
@@ -268,17 +306,30 @@ def capture(host, retry=True):
         res["kept"] = tmp  # the crawl, in the volume, for a person to look at or convert again
     with LOCK:
         d = load()
-        d["sites"][host].pop("kept", None)
-        d["sites"][host].pop("zimCheck", None)  # a new ZIM: verify checks it again
-        d["sites"][host].update(res)
+        d["sites"][key].pop("kept", None)
+        d["sites"][key].pop("zimCheck", None)  # a new ZIM: verify checks it again
+        d["sites"][key].pop("offsite", None)
+        d["sites"][key].update(res)
         save(d)
-    print(f"{host:40} exit {rc}  {stats.get('crawled')} pages, {stats.get('failed')} failed  "
+    print(f"{key:40} exit {rc}  {stats.get('crawled')} pages, {stats.get('failed')} failed  "
           f"{(res.get('bytes') or 0) / 1e6:.0f} MB  {res['minutes']} min", flush=True)
+
+
+def again(hosts):
+    """Capture these sites again: the record of their ZIM moves to `previous` (the file stays, and is replaced when
+    the new capture is copied out under the same name)."""
+    d = load()
+    for h in hosts:
+        site = d["sites"][h]
+        if site.get("zim"):
+            site["previous"] = {k: site.pop(k) for k in ("zim", "bytes", "sha256", "zimCheck", "offsite") if k in site}
+            print(f"{h:40} will be captured again")
+    save(d)
 
 
 def run(only=None):
     d = load()
-    todo = [h for h, v in d["sites"].items() if not v.get("zim") and (not only or h in only)]
+    todo = [h for h, v in d["sites"].items() if not v.get("zim") and not v.get("retired") and (not only or h in only)]
     todo.sort(key=lambda h: len(d["sites"][h]["seeds"]))  # small sites first: early results show problems early
     print(f"{len(todo)} sites to capture", flush=True)
     with ThreadPoolExecutor(3) as ex:
@@ -290,6 +341,51 @@ BLOCKED = re.compile(r"access denied|request blocked|are you a robot|captcha|for
 
 
 REFRESH = re.compile(r"""(?is)<meta[^>]+http-equiv=["']?refresh["']?[^>]+content=["']?\s*\d+\s*;\s*url=([^"'>\s]+)""")
+
+
+def text_of(raw, htmlmod):
+    """A page's reading text: no scripts, styles, menus, headers or footers."""
+    return re.sub(r"\s+", " ", htmlmod.unescape(re.sub(r"<[^>]+>", " ", re.sub(
+        r"(?is)<(script|style|nav|header|footer)\b.*?</\1>", " ", raw))))
+
+
+def under(a, url, htmlmod, need=3):
+    """Pages under a site source's folder that carry text (300 characters or more), counted up to `need`. A frameset
+    or a short contents page is judged by the pages it leads to (USBR's Water Measurement Manual and NIST's e-Handbook
+    are framesets; USGS's booklets open on a contents page, 12-04). A script-only site has none: its pages are as thin
+    as its front page, since the ZIM keeps the page as served and the phone reads that text."""
+    u = urlsplit(prefix(url))
+    want = (u.netloc + u.path, "-/" + u.netloc + u.path)
+    n = 0
+    for i in range(a.all_entry_count):
+        e = a.get_entry_by_id(i)
+        if e.is_redirect or not e.path.startswith(want):
+            continue
+        item = e.get_item()
+        if "html" in item.mimetype and len(text_of(bytes(item.content).decode("utf-8", "replace"), htmlmod)) >= 300:
+            n += 1
+            if n >= need:
+                break
+    return n
+
+
+GOV = re.compile(r"\.(gov|mil)(\.[a-z]{2})?$")
+
+
+def offsite(a, host, htmlmod):
+    """Pages with text from other, non-government sites. The phone gives a ZIM one tier, from its name, so another
+    publisher's pages in it would take this site's tier (heat.gov's news items forward to grist.org articles, 12-04).
+    Embeds (videos, maps, CAPTCHA frames) carry no text and are not counted."""
+    out = {}
+    for i in range(a.all_entry_count):
+        e = a.get_entry_by_id(i)
+        h = e.path.removeprefix("-/").split("/", 1)[0].lower()
+        if e.is_redirect or h == host or "." not in h or GOV.search(h):
+            continue
+        item = e.get_item()
+        if "html" in item.mimetype and len(text_of(bytes(item.content).decode("utf-8", "replace"), htmlmod)) >= 300:
+            out[h] = out.get(h, 0) + 1
+    return out
 
 
 def page_check(a, entry, htmlmod, hops=3):
@@ -306,8 +402,7 @@ def page_check(a, entry, htmlmod, hops=3):
         if not a.has_entry_by_path(target):
             return f"forwards to {target.removeprefix('-/')}, which is not in the ZIM"
         return page_check(a, a.get_entry_by_path(target), htmlmod, hops - 1)
-    text = re.sub(r"\s+", " ", htmlmod.unescape(re.sub(r"<[^>]+>", " ", re.sub(
-        r"(?is)<(script|style|nav|header|footer)\b.*?</\1>", " ", raw))))
+    text = text_of(raw, htmlmod)
     b = BLOCKED.search(text[:3000]) if len(text) < 3000 else None
     return (f"blocked or error page: '{b.group(0)}'" if b else
             f"thin: {len(text)} characters" if len(text) < 300 else f"ok ({len(text)} characters)")
@@ -326,6 +421,10 @@ def verify():
         if site["zimCheck"] != "ok":
             print(f"{host:40} ZIM checksum failed")
             continue
+        if "offsite" not in site:
+            site["offsite"] = offsite(a, site.get("of", host), htmlmod)
+        if site["offsite"]:
+            print(f"{host:40} OFF-SITE pages with text (the ZIM's tier would cover them): {site['offsite']}")
         for s in site["seeds"]:
             u = urlsplit(s["url"])
             path = u.netloc + (u.path or "/") + (("?" + u.query) if u.query else "")
@@ -339,8 +438,43 @@ def verify():
                 s["check"] = "not in the ZIM"
                 continue
             s["check"] = page_check(a, entry, htmlmod)
+            if s["check"].startswith("thin") and s["scope"] == "site" and under(a, s["url"], htmlmod) >= 3:
+                s["check"] = f"ok (its own page is {s['check']}; pages under it carry the text)"
         bad = [s["id"] for s in site["seeds"] if not s.get("check", "").startswith("ok")]
         print(f"{host:40} {len(site['seeds']) - len(bad)}/{len(site['seeds'])} ok" + (f"  check: {bad}" if bad else ""))
+    for key, part in d["sites"].items():  # a source its part captured counts for its parent too
+        parent = d["sites"].get(part.get("of") or "")
+        if not parent or not part.get("zim"):
+            continue
+        got = {(s["id"], s["url"]): s.get("check", "") for s in part["seeds"]}
+        for s in parent["seeds"]:
+            c = got.get((s["id"], s["url"]), "")
+            if not s.get("check", "").startswith("ok") and c.startswith("ok"):
+                s["check"] = f"ok in {part['zim']}: {c}"
+                print(f"{part['of']:40} {s['id']} captured by {key}")
+    save(d)
+
+
+def parts():
+    """After verify: each site's sources that its ZIM lacks ("not in the ZIM") get a part capture of their own. A part
+    whose sources change is captured again; one no longer needed (its parent now has them all) is removed."""
+    d = load()
+    for host in [h for h, v in d["sites"].items() if v.get("zim") and not v.get("of")]:
+        site, key = d["sites"][host], host + "#2"
+        part = d["sites"].get(key)
+        held = ({(s["id"], s["url"]) for s in part["seeds"] if s.get("check", "").startswith("ok")}
+                if part and part.get("zim") else set())  # sources the part already holds stay with it
+        missing = [{k: v for k, v in s.items() if k != "check"} for s in site["seeds"]
+                   if s.get("check") == "not in the ZIM" or (s["id"], s["url"]) in held
+                   or (s.get("check", "").startswith("ok in ") and (s["id"], s["url"]) in held)]
+        if not missing:
+            if part and not part.get("zim"):
+                del d["sites"][key]
+            continue
+        if part and [(s["id"], s["url"]) for s in part["seeds"]] == [(s["id"], s["url"]) for s in missing]:
+            continue
+        d["sites"][key] = {"of": host, "name": site["name"] + "_part2", "seeds": missing}
+        print(f"{key:40} {len(missing)} source(s): {', '.join(s['id'] for s in missing)}")
     save(d)
 
 
@@ -354,5 +488,9 @@ if __name__ == "__main__":
         run(only)
     elif cmd == "verify":
         verify()
+    elif cmd == "parts":
+        parts()
+    elif cmd == "again" and len(sys.argv) > 2:
+        again(sys.argv[2].split(","))
     else:
         sys.exit(__doc__)

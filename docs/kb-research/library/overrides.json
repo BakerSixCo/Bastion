@@ -394,8 +394,11 @@
    "edition": "Lead section last updated November 12, 2026; 'Protect Your Family From Lead in Your Home' 2026 version (dust-lead levels effective Jan. 12, 2026; page updated November 5, 2026)"
   },
   "F0287": {
-   "web": "https://plants.sc.egov.usda.gov/",
-   "why": "plants.usda.gov now answers 301 to plants.sc.egov.usda.gov (checked 2026-12-04), which the crawl's scope left out, so warc2zim found no main page. A web application: what a crawl keeps of it is checked by verify."
+   "drop": "Claude 2026-12-04: same database as F0829. The site (plants.usda.gov, now plants.sc.egov.usda.gov) is a script-only app: its captured pages have 22 characters of text. The database's downloadable checklist is kept as F0829's file.",
+   "was": {
+    "web": "https://plants.sc.egov.usda.gov/",
+    "why": "plants.usda.gov now answers 301 to plants.sc.egov.usda.gov (checked 2026-12-04), which the crawl's scope left out, so warc2zim found no main page. A web application: what a crawl keeps of it is checked by verify."
+   }
   },
   "F0288": {
    "drop": "Manual is sold (no free copy) and ADF&G web content is all rights reserved with republication prohibited without permission. No federal replacement identified; ask ADF&G/ATA for permission if wanted."
@@ -1020,9 +1023,9 @@
   },
   "F0677": {
    "files": [],
-   "web": "https://redbook.ntia.gov/",
-   "why": "File finder 2026-12-04 (read publisher page): ntia.gov/publications/redbook-manual 301-redirects to redbook.ntia.gov, a script application. Its own page code sets the default edition to 'June 2025 Edition' (with an 'S.1 June 2025 Edition' summary of changes) served as web content, while its PDF section lists as 'current' only 'Redbook January 2023 Revision of the January 2021 Edition' (pdf/full_complete_manual_2023_revision_of_the_2021_edition.pdf, chapters pdf/1_..._rev_2023.pdf to 12_, annexes a-o). The eCFR (47 CFR 300.1) still incorpora",
-   "edition": "June 2025 Edition (web version, the site's default edition); latest PDFs are the January 2023 Revision of the January 2021 Edition"
+   "edition": "June 2025 Edition (web version, the site's default edition); latest PDFs are the January 2023 Revision of the January 2021 Edition",
+   "pending": "Claude 2026-12-04: the current edition (June 2025) is served only as data inside the app's own code (redbook.ntia.gov/assets/index-*.js, 76 MB, 1,499 sections with their heading paths). It is to be turned into one Markdown file with its heading tree and tables (a lane task). The newest PDF, the January 2023 Revision of the 2021 Edition, is a superseded edition and is not kept. The ZIM of the app has no text (92 characters) and is retired.",
+   "why": "File finder 2026-12-04 (read publisher page): ntia.gov/publications/redbook-manual 301-redirects to redbook.ntia.gov, a script application. Its own page code sets the default edition to 'June 2025 Edition' (with an 'S.1 June 2025 Edition' summary of changes) served as web content, while its PDF section lists as 'current' only 'Redbook January 2023 Revision of the January 2021 Edition' (pdf/full_complete_manual_2023_revision_of_the_2021_edition.pdf, chapters pdf/1_..._rev_2023.pdf to 12_, annexes a-o). The eCFR (47 CFR 300.1) still incorpora"
   },
   "F0684": {
    "files": [
@@ -1265,8 +1268,17 @@
    "edition": "Agriculture Handbook 654, 1990 (Vol. 1 Conifers, Vol. 2 Hardwoods); a full revision (USNAP) is in progress, none published yet"
   },
   "F0829": {
-   "web": "https://plants.sc.egov.usda.gov/home/downloads",
-   "why": "The same move as F0287: plants.usda.gov/home/downloads answers 301 to this address (checked 2026-12-04)."
+   "files": [
+    "https://plants.sc.egov.usda.gov/DocumentLibrary/Txt/plantlst.txt"
+   ],
+   "names": [
+    "plantlst.txt"
+   ],
+   "why": "Claude 2026-12-04: the downloads page is a script-only app (22 characters captured). Its 'Complete PLANTS Checklist' link (found in the app's own code) is this text file, read 12-04: 7.0 MB, last modified 2025-05-29, one line per name: symbol, synonym symbol, scientific name with author, common name, family.",
+   "was": {
+    "web": "https://plants.sc.egov.usda.gov/home/downloads",
+    "why": "The same move as F0287: plants.usda.gov/home/downloads answers 301 to this address (checked 2026-12-04)."
+   }
   },
   "F0836": {
    "drop": "No official host confirmed by the research (its link is GovInfo's home page). To find: OTA's 1979 report in an official archive."
@@ -1939,6 +1951,84 @@
    ],
    "why": "File finder 2026-12-04 (read publisher page): WHO publication page who.int/publications/i/item/9789240103726 (2nd edition, 155 pages) has a single 'Download (2.8 MB)' link to this IRIS bitstream and links the 1st edition only as the earlier version. Licence CC BY-NC-SA 3.0 IGO per the earlier review (non-commercial: watchlist).",
    "edition": "2nd edition, ISBN 978-92-4-010372-6; WHO page dated 22 September 2025 (imprint (c) WHO 2024)"
+  },
+  "F0827": {
+   "files": [],
+   "web": [
+    "https://research.fs.usda.gov/feis/species-reviews?page=0",
+    "https://research.fs.usda.gov/feis/species-reviews?page=1",
+    "https://research.fs.usda.gov/feis/species-reviews?page=2",
+    "https://research.fs.usda.gov/feis/species-reviews?page=3",
+    "https://research.fs.usda.gov/feis/species-reviews?page=4",
+    "https://research.fs.usda.gov/feis/species-reviews?page=5",
+    "https://research.fs.usda.gov/feis/species-reviews?page=6",
+    "https://research.fs.usda.gov/feis/species-reviews?page=7",
+    "https://research.fs.usda.gov/feis/species-reviews?page=8",
+    "https://research.fs.usda.gov/feis/species-reviews?page=9",
+    "https://research.fs.usda.gov/feis/species-reviews?page=10",
+    "https://research.fs.usda.gov/feis/species-reviews?page=11",
+    "https://research.fs.usda.gov/feis/species-reviews?page=12",
+    "https://research.fs.usda.gov/feis/species-reviews?page=13",
+    "https://research.fs.usda.gov/feis/species-reviews?page=14",
+    "https://research.fs.usda.gov/feis/species-reviews?page=15",
+    "https://research.fs.usda.gov/feis/species-reviews?page=16",
+    "https://research.fs.usda.gov/feis/species-reviews?page=17",
+    "https://research.fs.usda.gov/feis/species-reviews?page=18",
+    "https://research.fs.usda.gov/feis/species-reviews?page=19",
+    "https://research.fs.usda.gov/feis/species-reviews?page=20",
+    "https://research.fs.usda.gov/feis/species-reviews?page=21"
+   ],
+   "why": "Claude 2026-12-04 (read the publisher's pages): FEIS moved. www.fs.usda.gov/database/feis/ forwards to feis-crs.org/beta/ (404); www.feis-crs.org/feis forwards to research.fs.usda.gov/feis, where each species review is a full HTML page (red maple, acerub: 43,000 characters). The 22 listing pages of 50 reviews (?page=0 to 21) are the seeds, so every review is one link from a seed and link depth does not cut the capture."
+  },
+  "F0879": {
+   "files": [
+    "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV"
+   ],
+   "names": [
+    "periodic-table.txt"
+   ],
+   "why": "Claude 2026-12-04: the periodic-table page is a script-only app (its captured page has 122 characters and no page under it carries text). PubChem's own table data instead, read as text/csv: one row per element with atomic weight, electron configuration, electronegativity, radius, ionization energy, oxidation states, standard state, melting and boiling points, density, group. Named .txt so the phone imports it as plain text."
+  },
+  "F0529": {
+   "files": [
+    "https://archive.org/download/yoa1938/yoa1938.pdf",
+    "https://archive.org/download/yoa1941/yoa1941.pdf",
+    "https://archive.org/download/yoa1942/yoa1942.pdf",
+    "https://archive.org/download/yoa1948/yoa1948.pdf",
+    "https://archive.org/download/yoa1949/yoa1949.pdf",
+    "https://archive.org/download/yoa1952/yoa1952.pdf",
+    "https://archive.org/download/yoa1953/yoa1953.pdf",
+    "https://archive.org/download/yoa1955/yoa1955.pdf",
+    "https://archive.org/download/yoa1956/yoa1956.pdf",
+    "https://archive.org/download/yoa1957/yoa1957.pdf",
+    "https://archive.org/download/yoa1958/yoa1958.pdf",
+    "https://archive.org/download/yoa1959/yoa1959.pdf",
+    "https://archive.org/download/yoa1960/yoa1960.pdf",
+    "https://archive.org/download/yoa1961/yoa1961.pdf"
+   ],
+   "names": [
+    "1938 Soils and Men.pdf",
+    "1941 Climate and Man.pdf",
+    "1942 Keeping Livestock Healthy.pdf",
+    "1948 Grass.pdf",
+    "1949 Trees.pdf",
+    "1952 Insects.pdf",
+    "1953 Plant Diseases.pdf",
+    "1955 Water.pdf",
+    "1956 Animal Diseases.pdf",
+    "1957 Soil.pdf",
+    "1958 Land.pdf",
+    "1959 Food.pdf",
+    "1960 Power to Produce.pdf",
+    "1961 Seeds.pdf"
+   ],
+   "why": "Claude 2026-12-04: naldc-legacy.nal.usda.gov no longer resolves (DNS). The National Agricultural Library put the yearbooks on the Internet Archive itself (collection usda-yearbookofagriculture, contributor 'U.S. Department of Agriculture, National Agricultural Library'; item metadata read 12-04): yoa<year>, one original PDF each, 42-151 MB, 1.2 GB for the 14 volumes the source names. Historical works, kept for farming without modern inputs; they are not current guidance and the library labels them by date.",
+   "edition": "Yearbooks 1938-1961 (14 volumes)"
+  },
+  "F0795": {
+   "files": [],
+   "web": "https://www.fmcsa.dot.gov/regulations/cargo-securement/cargo-securement-rules",
+   "why": "Claude 2026-12-04 (read in the browser pane): FMCSA has taken the Driver's Handbook on Cargo Securement down: its address and its chapter addresses answer 404 (as in the Internet Archive's 2023-2026 captures), and FMCSA's Regulations page now links only 'Cargo Securement Rules', FMCSA's current summary; the rules themselves are 49 CFR 393.100-136 (eCFR). The site refuses scripts (403) but its pages load in a browser, as zimit is (its 12-04 attempt got the 404 page, not a block)."
   }
  }
 }

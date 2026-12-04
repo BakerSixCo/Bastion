@@ -2,12 +2,12 @@
  "updated": "2026-12-04",
  "summary": {
   "zim": 31,
-  "web-capture": 191,
+  "web-capture": 190,
   "downloaded": 607,
-  "browser": 170,
+  "browser": 169,
   "downloaded-check": 171,
-  "dropped": 31,
-  "find-file": 8,
+  "dropped": 32,
+  "find-file": 9,
   "other-format": 12
  },
  "bytes": 15647240682,
@@ -208,10 +208,6 @@
    {
     "id": "F0286",
     "title": "Ethnobotany: Food (Celebrating Wildflowers)"
-   },
-   {
-    "id": "F0287",
-    "title": "PLANTS Database"
    },
    {
     "id": "F0290",
@@ -482,10 +478,6 @@
     "title": "Federal Standard 1037C, Telecommunications: Glossary of Telecommunication Terms"
    },
    {
-    "id": "F0677",
-    "title": "Manual of Regulations and Procedures for Federal Radio Frequency Management (Redbook)"
-   },
-   {
     "id": "F0681",
     "title": "Dictionary of Algorithms and Data Structures (DADS)"
    },
@@ -572,6 +564,10 @@
    {
     "id": "F0774",
     "title": "Alternative Fuels Data Center: Fuels (biodiesel, ethanol, propane, natural gas, renewable diesel, hydrogen, electricity)"
+   },
+   {
+    "id": "F0795",
+    "title": "Driver's Handbook on Cargo Securement"
    },
    {
     "id": "F0808",
@@ -3910,11 +3906,6 @@
     "why": "page-error: HTTP 403"
    },
    {
-    "id": "F0795",
-    "title": "Driver's Handbook on Cargo Securement",
-    "why": "link check: blocked"
-   },
-   {
     "id": "F0803",
     "title": "Aviation Weather Handbook",
     "why": "page-error: HTTP 403"
@@ -4964,6 +4955,11 @@
     "why": "All rights reserved (1992 WHO, pre-CC): free to read, passing copies on needs WHO permission. No openly licensed later edition. If permission is obtained: https://iris.who.int/bitstreams/3f23ccf4-2ee8-44c5-a313-663a88697ea1/download"
    },
    {
+    "id": "F0287",
+    "title": "PLANTS Database",
+    "why": "Claude 2026-12-04: same database as F0829. The site (plants.usda.gov, now plants.sc.egov.usda.gov) is a script-only app: its captured pages have 22 characters of text. The database's downloadable checklist is kept as F0829's file."
+   },
+   {
     "id": "F0288",
     "title": "Alaska Trapping Information, including the Alaska Trappers Manual",
     "why": "Manual is sold (no free copy) and ADF&G web content is all rights reserved with republication prohibited without permission. No federal replacement identified; ask ADF&G/ATA for permission if wanted."
@@ -5270,6 +5266,11 @@
     "id": "F0654",
     "title": "NASA Workmanship Standards Pictorial Reference",
     "why": "unclear"
+   },
+   {
+    "id": "F0677",
+    "title": "Manual of Regulations and Procedures for Federal Radio Frequency Management (Redbook)",
+    "why": "no-pdf-link"
    },
    {
     "id": "F0830",

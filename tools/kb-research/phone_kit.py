@@ -14,6 +14,8 @@ the new library (tools/kit/library: zim/ and web/ ZIMs; files/<subject>/[<source
 - Superseded editions (coverage.json status 'replaced', reviewed in supersedes.json) are not pushed. They are listed
   by SHA-256 in docs/retired.json, which BASTION reads to drop them from its library (kit documents only, never notes
   or the user's own imports), and their old files leave the phone's docs folder when the hash matches.
+- Web captures that webcap.py retired (their sources are files now) leave the phone's zim/ folder when the hash
+  matches ("retiredZims" in the plan).
 - Left on the PC and listed: what the phone cannot import (over LibraryStore's 200 MB bulk limit; archives and data
   files) and every manifest entry that is not 'ok'.
 
@@ -128,6 +130,11 @@ def plan():
         if f"zim/{z.name}".lower() in names:
             continue
         add(z, f"zim/{z.name}", known.get(z.name) or sha(z), part="library")
+    # Web captures retired by webcap.py (every source on the site became a file, 12-04): they leave the phone's zim
+    # folder when the hash matches (BASTION opens whatever .zim is there, so no list is needed).
+    retired_zims = [{"file": f"zim/{s['retired']['zim']}", "sha256": s["retired"]["sha256"], "why": s["retired"]["why"]}
+                    for s in load(LIB / "webcap.json")["sites"].values()
+                    if s.get("retired") and s["retired"].get("sha256")]
     # New library documents (manifest.json).
     seen = set(old_sha)
     for e in load(LIB / "manifest.json")["files"]:
@@ -161,7 +168,8 @@ def plan():
     clash = [r["file"] for r in retired if r["sha256"] in pushed]
     if clash:
         raise SystemExit(f"retired and pushed with the same bytes (fix supersedes.json): {clash}")
-    out = {"updated": time.strftime("%Y-%m-%d"), "items": items, "retired": retired, "left": left}
+    out = {"updated": time.strftime("%Y-%m-%d"), "items": items, "retired": retired, "retiredZims": retired_zims,
+           "left": left}
     PLAN.write_text(json.dumps(out, indent=1, ensure_ascii=False), encoding="utf-8")
     by = Counter((i["part"], i["phone"].rsplit("/", 1)[0]) for i in items)
     size = Counter()
@@ -256,6 +264,12 @@ def push(only, sd, serial):
         os.unlink(f.name)
         for r in p["retired"]:
             dest = f"{MEDIA}/{r['file']}"
+            if dest in have and phone.sha(dest) == r["sha256"]:
+                phone.sh(f"rm -f {shlex.quote(dest)}")
+                print(f"retired {r['file']}")
+    if not only or only == "zim":
+        for r in p.get("retiredZims", []):
+            dest = phone.path(r["file"])
             if dest in have and phone.sha(dest) == r["sha256"]:
                 phone.sh(f"rm -f {shlex.quote(dest)}")
                 print(f"retired {r['file']}")
