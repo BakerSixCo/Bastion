@@ -30,7 +30,7 @@ import hashlib, json, os, re, shlex, shutil, subprocess, sys, threading, time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import urljoin, urlsplit
 
 ROOT = Path(__file__).resolve().parents[2]
 KB = ROOT / "docs" / "kb-research"
@@ -173,6 +173,20 @@ def copy_out(name, host):
     return want
 
 
+def crawl_seeds(seeds):
+    """The seed addresses, each page once: two sources often name the same page (".../aim_html/" and
+    ".../aim_html/index.html"), and the crawler then records the second as a duplicate ("revisit"), which warc2zim
+    refuses as the main page (www.faa.gov, 12-04). The first seed is the ZIM's main page."""
+    out, seen = [], set()
+    for s in seeds:
+        u = urlsplit(s["url"])
+        key = (u.netloc.lower(), re.sub(r"/index\.html?$", "/", u.path or "/").rstrip("/"), u.query)
+        if key not in seen:
+            seen.add(key)
+            out.append(s["url"])
+    return out
+
+
 def capture(host, retry=True):
     with LOCK:
         site = load()["sites"][host]
@@ -188,7 +202,7 @@ def capture(host, retry=True):
     ids = ", ".join(s["id"] for s in seeds)
     cmd = [str(DOCKER_BIN / "docker.exe"), "run", "--rm", "--name", "webcap-" + re.sub(r"[^a-z0-9-]", "-", host),
            "-v", f"{VOLUME}:/output", IMAGE, "zimit",
-           "--seeds", ",".join(s["url"] for s in seeds), "--scopeType", "custom",
+           "--seeds", ",".join(crawl_seeds(seeds)), "--scopeType", "custom",
            "--scopeIncludeRx", include_rx(host, seeds), "--depth", "3",
            "--name", site["name"], "--title", host[:30],
            "--description", f"{len(seeds)} BASTION library sources from {host}, captured {month}"[:80],
@@ -244,6 +258,7 @@ def capture(host, retry=True):
     with LOCK:
         d = load()
         d["sites"][host].pop("kept", None)
+        d["sites"][host].pop("zimCheck", None)  # a new ZIM: verify checks it again
         d["sites"][host].update(res)
         save(d)
     print(f"{host:40} exit {rc}  {stats.get('crawled')} pages, {stats.get('failed')} failed  "
@@ -263,6 +278,30 @@ BLOCKED = re.compile(r"access denied|request blocked|are you a robot|captcha|for
                      r"|attention required|unusual traffic|page not found|404 not found", re.I)
 
 
+REFRESH = re.compile(r"""(?is)<meta[^>]+http-equiv=["']?refresh["']?[^>]+content=["']?\s*\d+\s*;\s*url=([^"'>\s]+)""")
+
+
+def page_check(a, entry, htmlmod, hops=3):
+    """A source's page in the ZIM: ok with its text length, thin, or a block or error page. A page that only forwards
+    (the site's own <meta http-equiv="refresh">, e.g. CDC's anthrax/index.html to about/index.html) is judged by the
+    page it forwards to, which must be in the ZIM too."""
+    item = (entry.get_redirect_entry() if entry.is_redirect else entry).get_item()
+    if "html" not in item.mimetype:
+        return f"ok ({item.mimetype})"
+    raw = bytes(item.content).decode("utf-8", "replace")
+    m = REFRESH.search(re.sub(r"(?is)<script\b.*?</script>", " ", raw))
+    if m and hops:
+        target = urljoin("http://zim/" + entry.path, htmlmod.unescape(m.group(1)))[len("http://zim/"):].split("#")[0]
+        if not a.has_entry_by_path(target):
+            return f"forwards to {target.removeprefix('-/')}, which is not in the ZIM"
+        return page_check(a, a.get_entry_by_path(target), htmlmod, hops - 1)
+    text = re.sub(r"\s+", " ", htmlmod.unescape(re.sub(r"<[^>]+>", " ", re.sub(
+        r"(?is)<(script|style|nav|header|footer)\b.*?</\1>", " ", raw))))
+    b = BLOCKED.search(text[:3000]) if len(text) < 3000 else None
+    return (f"blocked or error page: '{b.group(0)}'" if b else
+            f"thin: {len(text)} characters" if len(text) < 300 else f"ok ({len(text)} characters)")
+
+
 def verify():
     from libzim.reader import Archive
     import html as htmlmod
@@ -271,7 +310,8 @@ def verify():
         if not site.get("zim"):
             continue
         a = Archive(str(OUT / site["zim"]))
-        site["zimCheck"] = "ok" if a.has_checksum and a.check() else "checksum failed"  # libzim's MD5 of the file
+        if site.get("zimCheck") != "ok":  # libzim's MD5 of the whole file; a new capture clears it
+            site["zimCheck"] = "ok" if a.has_checksum and a.check() else "checksum failed"
         if site["zimCheck"] != "ok":
             print(f"{host:40} ZIM checksum failed")
             continue
@@ -287,16 +327,7 @@ def verify():
             if entry is None:
                 s["check"] = "not in the ZIM"
                 continue
-            item = (entry.get_redirect_entry() if entry.is_redirect else entry).get_item()
-            if "html" not in item.mimetype:
-                s["check"] = f"ok ({item.mimetype})"
-                continue
-            text = bytes(item.content).decode("utf-8", "replace")
-            text = re.sub(r"\s+", " ", htmlmod.unescape(re.sub(r"<[^>]+>", " ", re.sub(
-                r"(?is)<(script|style|nav|header|footer)\b.*?</\1>", " ", text))))
-            m = BLOCKED.search(text[:3000]) if len(text) < 3000 else None
-            s["check"] = (f"blocked or error page: '{m.group(0)}'" if m else
-                          f"thin: {len(text)} characters" if len(text) < 300 else f"ok ({len(text)} characters)")
+            s["check"] = page_check(a, entry, htmlmod)
         bad = [s["id"] for s in site["seeds"] if not s.get("check", "").startswith("ok")]
         print(f"{host:40} {len(site['seeds']) - len(bad)}/{len(site['seeds'])} ok" + (f"  check: {bad}" if bad else ""))
     save(d)

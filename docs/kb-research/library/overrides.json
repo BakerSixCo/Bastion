@@ -204,6 +204,14 @@
     "McGuffey's Sixth Eclectic Reader.epub"
    ]
   },
+  "F0287": {
+   "web": "https://plants.sc.egov.usda.gov/",
+   "why": "plants.usda.gov now answers 301 to plants.sc.egov.usda.gov (checked 2026-12-04), which the crawl's scope left out, so warc2zim found no main page. A web application: what a crawl keeps of it is checked by verify."
+  },
+  "F0829": {
+   "web": "https://plants.sc.egov.usda.gov/home/downloads",
+   "why": "The same move as F0287: plants.usda.gov/home/downloads answers 301 to this address (checked 2026-12-04)."
+  },
   "GF-meshtastic-documentation": {
    "web": "https://meshtastic.org/docs/",
    "why": "Captured as the published documentation site, not the GitHub repository page: the repository's docusaurus.config.js builds https://meshtastic.org, whose /docs/ serves it (checked 2026-12-04). Crawling github.com's own interface failed twice in warc2zim (a multipart POST body it cannot parse) and would hold GitHub's pages rather than the documentation."
