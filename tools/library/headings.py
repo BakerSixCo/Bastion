@@ -1,0 +1,315 @@
+"""Build publisher heading paths for independently extracted PDF sections."""
+from __future__ import annotations
+
+import argparse
+from collections import Counter, defaultdict
+from dataclasses import dataclass
+import hashlib
+import json
+import math
+from pathlib import Path
+import re
+import runpy
+import sys
+
+
+NUMBERED = (
+    (r"^(?:chapter|appendix|module|part)\s+(?:[a-z]|\d+|[ivxlcdm]+)\b", 1),
+    (r"^[IVXLCDM]+\.\s+\S", 1),
+    (r"^section\s+(?:[ivxlcdm]+|\d+)\b", 2),
+    (r"^\d+[-–—]\d+\.\s+\S", 3),
+    (r"^[a-z]\.\s+\S", 4),
+)
+BARE = re.compile(r"^(?:chapter|appendix|module|part)\s+(?:[a-z]|\d+|[ivxlcdm]+)\.?$", re.I)
+EXCLUDE = re.compile(r"^(?:figure|table|note|warning|notice|caution)\b|^[\d./ ]+$", re.I)
+BOLD = re.compile(r"bold|heavy|black|demi|semibold", re.I)
+ITALIC = re.compile(r"italic|oblique", re.I)
+
+
+@dataclass
+class Mark:
+    page: int
+    y: float
+    x: float
+    text: str
+    level: int | None
+    style: tuple[float, bool, bool] | None
+    outline: tuple[str, ...] | None = None
+
+
+def compact(text):
+    return " ".join(re.sub(r"\s+([,)\]])", r"\1", re.sub(r"([(\[])\s+", r"\1", text)).split())
+
+
+def key(text):
+    return " ".join(re.findall(r"\w+", text.casefold()))
+
+
+def numbering(text, styled):
+    for pattern, level in NUMBERED:
+        if re.match(pattern, text, 0 if pattern.startswith("^[IVX") else re.I):
+            words = len(text.split())
+            if level <= 2 or (styled and level == 3 and words <= 20) or (
+                    styled and level == 4 and words <= 8 and text.endswith(".")):
+                return level
+    if styled:
+        match = re.match(r"^(\d+(?:\.\d+){1,4})\s+\S", text)
+        if match and len(text.split()) <= 20:
+            return min(4, match[1].count(".") + 1)
+    return None
+
+
+def transformed(cm, tm):
+    a,b,c,d,e,f = tm
+    A,B,C,D,E,F = cm
+    return e*A+f*C+E, e*B+f*D+F, math.hypot(a*A+b*C, a*B+b*D)
+
+
+def source_marks(pdf_page, number):
+    fragments = []
+    lower, upper = float(pdf_page.mediabox.bottom), float(pdf_page.mediabox.top)
+    height = upper - lower
+
+    def visit(body, cm, tm, font, size):
+        if not body.strip():
+            return
+        x,y,scale = transformed(cm,tm)
+        if not lower+.085*height < y < upper-.075*height:
+            return
+        face = str(font.get("/BaseFont", "")) if font else ""
+        size = round(float(size)*scale*2)/2
+        for i, line in enumerate(body.strip("\r\n").splitlines()):
+            if line.strip():
+                fragments.append((y-i*max(size, 8), x, line, size, bool(BOLD.search(face)),
+                                  bool(ITALIC.search(face))))
+    pdf_page.extract_text(visitor_text=visit)
+    rows = []
+    # Keep streams in x order inside one visual line, including projected coordinates.
+    for fragment in sorted(fragments, key=lambda f:(-f[0],f[1])):
+        if rows and abs(fragment[0]-rows[-1][0][0]) <= 1.4:
+            rows[-1].append(fragment)
+        else:
+            rows.append([fragment])
+
+    marks = []
+    style_counts = Counter()
+    for row in rows:
+        pieces = sorted(row,key=lambda f:f[1])
+        parts = [[]]
+        for current in pieces:
+            if parts[-1]:
+                prior = parts[-1][-1]
+                if current[1]-prior[1]-len(prior[2])*max(prior[3],8)*0.46 > 32:
+                    parts.append([])
+            parts[-1].append(current)
+        for part in parts:
+            text = compact("".join(f[2] for f in part))
+            if not text:
+                continue
+            measures = Counter()
+            for f in part:
+                measures[f[3:]] += len(f[2].strip())
+            style = measures.most_common(1)[0][0]
+            style_counts[style] += len(text)
+            level = numbering(text, style[1] or style[2])
+            if EXCLUDE.match(text) or len(text) < 4:
+                continue
+            if level is not None or ((style[1] or style[2]) and 1 <= len(text.split()) <= 24):
+                if level is None and (text.endswith((",", ";")) or "..." in text
+                                      or re.search(r"\b(?:table|figure)\s+\d", text, re.I)):
+                    continue
+                marks.append(Mark(number, part[0][0], part[0][1], text, level, style))
+    marks.sort(key=lambda m:(-m.y,m.x))
+    if not marks:
+        return marks, style_counts
+    # Printed chapter labels and titles can occupy several consecutive center lines.
+    merged = []
+    for mark in marks:
+        if merged and BARE.fullmatch(merged[-1].text) and mark.level is None and merged[-1].y-mark.y < 45:
+            merged[-1].text += " " + mark.text
+        elif (merged and merged[-1].level in {1,2} and mark.level is None and mark.text.isupper()
+              and mark.y < merged[-1].y and merged[-1].y-mark.y < 45
+              and len(mark.text.split()) <= 5 and merged[-1].text.isupper()):
+            merged[-1].text += " " + mark.text
+        else:
+            merged.append(mark)
+    return merged, style_counts
+
+
+def bookmark_paths(reader):
+    entries = defaultdict(list)
+
+    def visit(nodes, parents):
+        previous = parents
+        for item in nodes:
+            if isinstance(item, list):
+                visit(item, previous)
+                continue
+            title = compact(re.sub(r"^\d{2,4}[a-z](?=[A-Z]{2})", "", item.title or ""))
+            if key(title) in {"bookmarks", "table of contents", "contents"}:
+                title = ""
+            previous = (*parents, title) if title else parents
+            destination = reader.get_destination_page_number(item)
+            if title and destination is not None and destination >= 0:
+                top = getattr(item,"top", None)
+                entries[destination+1].append((previous,float(top) if top is not None else None))
+    visit(reader.outline, ())
+    return entries
+
+
+def docling_marks(folder, limit, sha256):
+    pages = defaultdict(list)
+    if folder is None or not folder.is_dir():
+        return pages
+    for path in sorted(folder.glob("p*.json")):
+        first = re.match(r"p(\d+)-\d+\.json$",path.name)
+        if not first or int(first[1]) > limit:
+            continue
+        data = json.loads(path.read_text(encoding="utf-8"))
+        if data.get("origin",{}).get("binary_hash") != int(sha256[-16:],16):
+            continue
+        for item in data["texts"]:
+            if item["label"] not in ("section_header","title") or not item["text"].strip():
+                continue
+            for prov in item["prov"]:
+                page = prov["page_no"]
+                if page > limit:
+                    continue
+                bbox = prov["bbox"]
+                height = data["pages"][str(page)]["size"]["height"]
+                y = bbox["t"] if bbox["coord_origin"] == "BOTTOMLEFT" else height-bbox["t"]
+                value = compact(item["text"])
+                if .07*height < y < .94*height and not EXCLUDE.match(value):
+                    pages[page].append(Mark(page,y,bbox["l"],value,numbering(value,True),None))
+    return pages
+
+
+def enough_match(left,right):
+    a,b = key(left),key(right)
+    if not a or not b:
+        return False
+    return a == b or (min(len(a),len(b)) >= 13 and (a.startswith(b+" ") or b.startswith(a+" ")))
+
+
+def combine(printed, outlines, model, page, height):
+    marks = list(printed)
+    for path, y in outlines:
+        near = [mark for mark in marks if enough_match(mark.text,path[-1])]
+        if near:
+            nearest = min(near,key=lambda m: abs(m.y-y)) if y is not None else near[0]
+            if len(path) == 1 or not BARE.fullmatch(path[-2]) or not key(nearest.text).startswith(key(path[-2])):
+                nearest.outline = path
+        elif y is not None and .06*height < y < .96*height:
+            marks.append(Mark(page,y,0,path[-1],None,None,path))
+    # Model-supplied position may confirm source text. Its inferred level is unused.
+    if model:
+        for mark in marks:
+            if any(enough_match(mark.text,item.text) and abs(mark.y-item.y) <= 24 for item in model):
+                continue
+            if mark.outline is None and mark.level is None and mark.style is not None:
+                if not mark.text.isupper() and not mark.style[2] and len(mark.text.split()) > 14:
+                    mark.level = -1
+        for item in model:
+            if not any(enough_match(item.text,mark.text) and abs(mark.y-item.y) <= 24 for mark in marks):
+                if item.level is not None or len(item.text.split()) <= 12:
+                    marks.append(item)
+    return sorted((mark for mark in marks if mark.level != -1),key=lambda mark:(-mark.y,mark.x))
+
+
+def advance(stack, mark, base_size, styles):
+    if mark.outline is not None:
+        printed = {key(text):text for _,text,_ in stack}
+        stack[:] = [(level+1,printed.get(key(text),text),None)
+                    for level,text in enumerate(mark.outline[:-1])]
+        stack.append((len(mark.outline),mark.text,mark.style))
+        return
+    level = mark.level
+    if level is not None:
+        if level == 3 and not any(slot[0] == 2 for slot in stack):
+            level = 2 if any(slot[0] == 1 for slot in stack) else 1
+        elif level == 4:
+            previous = next((slot[0] for slot in reversed(stack)
+                             if not re.match(NUMBERED[-1][0],slot[1])),0)
+            level = previous+1
+    elif mark.style and mark.style[0] >= base_size:
+        larger = sum(size > mark.style[0] for size in styles)
+        level = larger + 1
+        if stack and stack[-1][2] and stack[-1][2][0]-mark.style[0] >= 1:
+            level = max(level,stack[-1][0]+1)
+    else:
+        level = next((slot[0] for slot in reversed(stack) if slot[2] is None),1)
+    while stack and stack[-1][0] >= level:
+        stack.pop()
+    if not stack or key(stack[-1][1]) != key(mark.text):
+        stack.append((level,mark.text,mark.style))
+
+
+def assign(reader, sections, docling):
+    by_page = defaultdict(list)
+    for row in sections:
+        by_page[min(row["pages"])].append(row)
+    limit = max(by_page)
+    outline = bookmark_paths(reader)
+    styles = Counter()
+    page_marks = {}
+    for i in range(1,limit+1):
+        page = reader.pages[i-1]
+        seen, count = source_marks(page,i)
+        styles.update(count)
+        page_marks[i] = combine(seen,outline[i],docling[i],i,float(page.mediabox.height))
+    body_size = styles.most_common(1)[0][0][0] if styles else 0
+    scales = sorted({style[0] for style in styles if style[1] and style[0]>=body_size},reverse=True)
+    stack = []
+    carried = []
+    for number, marks in page_marks.items():
+        state = []
+        for mark in marks:
+            advance(stack,mark,body_size,scales)
+            state.append((mark.y,list(stack)))
+        start = carried if number > 1 else []
+        for row in by_page[number]:
+            at = max((box[2] for box in row["boxes"] if box[0] == number), default=math.inf)
+            path = next((path for y,path in reversed(state) if y+3 >= at),start)
+            row["path"] = [title for _,title,_ in path]
+        carried = list(stack)
+
+
+def read_json(path):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--sections",type=Path,required=True)
+    parser.add_argument("--kit",type=Path,required=True)
+    parser.add_argument("--plan",type=Path,help="alternate frozen phone plan for a benchmark")
+    parser.add_argument("--docling",type=Path)
+    parser.add_argument("--out",type=Path,required=True)
+    args = parser.parse_args()
+    loader = Path(__file__).resolve().parents[1]/"kit"/"kit.py"
+    reader_type = runpy.run_path(str(loader))["pypdf_module"]().PdfReader
+    plan = read_json(args.plan or args.kit/"phone-plan.json")
+    items = {row["phone"]:row for row in plan["items"]}
+    groups = defaultdict(list)
+    with args.sections.open(encoding="utf-8") as stream:
+        for line in stream:
+            row=json.loads(line)
+            groups[row["doc"],row["sha256"]].append(row)
+    with args.out.open("w",encoding="utf-8",newline="\n") as out:
+        for (name,sha256), sections in groups.items():
+            item = items[name]
+            path = args.kit/item["pc"]
+            with path.open("rb") as pdf:
+                if item["sha256"] != sha256 or hashlib.file_digest(pdf,"sha256").hexdigest() != sha256:
+                    raise ValueError(f"PDF identity verification failed for {name}")
+            reader = reader_type(str(path))
+            last = max(page for row in sections for page in row["pages"])
+            folder = args.docling/Path(name).stem if args.docling else None
+            assign(reader,sections,docling_marks(folder,last,sha256))
+            for row in sections:
+                out.write(json.dumps(row,ensure_ascii=True)+"\n")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

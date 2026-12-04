@@ -1,0 +1,202 @@
+{
+  "seed": 202612041304,
+  "algorithm": "minimum squared per-family imbalance with seeded order for ties",
+  "gold_commit": "c04240c5a0312b70e94bbd95a75d71752e4d4259",
+  "gold_sha256": "886a0a4adfa0f5deb4d7bdea96230097d60b764bc9e12d1653f47bdff58e5463",
+  "tuning": [
+    {
+      "doc": "docs/Army-FM-3-25.26-Map-Reading-and-Land-Navigation-2001.pdf",
+      "pages": [
+        23,
+        31
+      ],
+      "family": "army"
+    },
+    {
+      "doc": "docs/Army-TB-MED-508-Cold-Weather-Injuries-2026.pdf",
+      "pages": [
+        19,
+        20,
+        46,
+        50
+      ],
+      "family": "army"
+    },
+    {
+      "doc": "docs/HHS-ASPR-Maternal-Child-Health-Emergency-Planning-Toolkit.pdf",
+      "pages": [
+        5,
+        13,
+        17
+      ],
+      "family": "cdc-hhs"
+    },
+    {
+      "doc": "docs/Planning Considerations - Evacuation and Shelter-in-Place (2019).pdf",
+      "pages": [
+        8,
+        30,
+        39
+      ],
+      "family": "fema"
+    },
+    {
+      "doc": "docs/USDA-Farmers-Bulletin-1925-ABCs-of-Mending-1946.pdf",
+      "pages": [
+        8,
+        14
+      ],
+      "family": "historic-ocr"
+    },
+    {
+      "doc": "docs/USDA-Historic-FB876-Making-Butter-on-the-Farm-1924.pdf",
+      "pages": [
+        11,
+        16
+      ],
+      "family": "historic-ocr"
+    },
+    {
+      "doc": "docs/JTS-CPG-Airway_Management_in_Trauma_28_Jan_2026_ID39.pdf",
+      "pages": [
+        6,
+        8
+      ],
+      "family": "jts"
+    },
+    {
+      "doc": "docs/JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf",
+      "pages": [
+        9,
+        10
+      ],
+      "family": "jts"
+    },
+    {
+      "doc": "docs/Finding Your Way with Map and Compass (2000).pdf",
+      "pages": [
+        1,
+        2
+      ],
+      "family": "navigation"
+    },
+    {
+      "doc": "docs/USCG-Boaters-Guide-Federal-Requirements-2023.pdf",
+      "pages": [
+        14,
+        39
+      ],
+      "family": "navigation"
+    },
+    {
+      "doc": "docs/Complete Guide to Home Canning (2009).pdf",
+      "pages": [
+        3,
+        6
+      ],
+      "family": "usda-extension"
+    },
+    {
+      "doc": "docs/WHO-ICRC-Basic-Emergency-Care-2018.pdf",
+      "pages": [
+        20,
+        26,
+        35
+      ],
+      "family": "who"
+    },
+    {
+      "doc": "docs/reference/WHO-Sanitary-Inspection-Dug-Well-with-Handpump.pdf",
+      "pages": [
+        3
+      ],
+      "family": "who"
+    }
+  ],
+  "holdout": [
+    {
+      "doc": "docs/Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf",
+      "pages": [
+        15,
+        20,
+        22,
+        23,
+        39,
+        41
+      ],
+      "family": "army"
+    },
+    {
+      "doc": "docs/CDC-Make-Water-Safe-During-an-Emergency-2024.pdf",
+      "pages": [
+        1
+      ],
+      "family": "cdc-hhs"
+    },
+    {
+      "doc": "docs/CDC-Use-Safe-Water-During-an-Emergency-2024.pdf",
+      "pages": [
+        1
+      ],
+      "family": "cdc-hhs"
+    },
+    {
+      "doc": "docs/FEMA-National-Incident-Management-System-Third-Edition-2017.pdf",
+      "pages": [
+        14,
+        20,
+        37
+      ],
+      "family": "fema"
+    },
+    {
+      "doc": "docs/USDA-Historic-FB1775-Homemade-Bread-Cake-Pastry-1942.pdf",
+      "pages": [
+        6,
+        17,
+        25
+      ],
+      "family": "historic-ocr"
+    },
+    {
+      "doc": "docs/JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf",
+      "pages": [
+        8,
+        9,
+        10,
+        19
+      ],
+      "family": "jts"
+    },
+    {
+      "doc": "docs/NOAA-US-Coast-Pilot-7-General-Information-2026.pdf",
+      "pages": [
+        7,
+        16,
+        17
+      ],
+      "family": "navigation"
+    },
+    {
+      "doc": "docs/The Commercial Storage of Fruits, Vegetables, and Florist and Nursery (2016).pdf",
+      "pages": [
+        12,
+        13,
+        22,
+        29,
+        34
+      ],
+      "family": "usda-extension"
+    },
+    {
+      "doc": "docs/reference/WHO-Guideline-Management-Pneumonia-and-Diarrhoea-in-Children-9789240103412.pdf",
+      "pages": [
+        12,
+        13,
+        19,
+        30
+      ],
+      "family": "who"
+    }
+  ]
+}

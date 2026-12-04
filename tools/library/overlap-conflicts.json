@@ -1,0 +1,925 @@
+{
+  "format": 1,
+  "notice_hashes": {
+    "altitude-illness-treatment": "aae2b574bce517ce00c34b09b29b1c687f42964ca28c83ebe5b2f91a1517441b",
+    "altitude-sickness-recognition": "106788bc284417626e79795551e0d5bb32d76a1190bdef3822bc376cc99bd208",
+    "anaphylaxis-recognition-treatment": "bfa5aaf717d6cf210d57b3bd855679c0e654cbc2bf4465b4f969d5c917a8dbf1",
+    "animal-bite-first-aid": "75f24e2a2fcc1e009ea5b3c9f84bf4897e0a5814737424ade21d599c1092e4f5",
+    "bleeding-severe-limb": "9e63acce670c1fafb1fe93dd19957c8fb5c2a789a906e40bfb4e8ca1f42b26b6",
+    "burn-first-aid": "a9db5659600bdc576f1460e44064491f2016208ae798920cad05cff7a5941a77",
+    "choking-adult": "4d081525fc7af8ab18ad92d562cfe2bbba7f91d2aecd2df379878b58bd43b082",
+    "cpr-adult": "928f0f7e0813c240ec8cce9478b7a0b805183f103a237e444751ca524c83f95a",
+    "dangerous-animals-encounter": "b299efea8d40820e9adf04fac3d35cab6850261503f9c224431c6d3d377f09ee",
+    "dehydration-signs": "986f64632380f5fdcee5453a329f761a8a5436261551bd99bd0171f05cb88968",
+    "diarrhea-field-care": "5cd644f6bdaf9b2f12e199f0db91eaed04306d1f3ea9832db6429ae17bcc8feb",
+    "drowning-rescue-care": "515ada1869130f4f0b0fcce964a4d297a0caf7509c74594d7baf1c34efe6354b",
+    "edibility-test": "1272a6d418d2d691656f49d0df9e95fd595abd4ec0780b3884fccf5e809a8a8f",
+    "emergency-food-supply": "47876ad72febdb5d949c71aaafb1c87f9d58ead05d8299c8c1be00e37ed75079",
+    "eye-injury-first-aid": "8d1120c02b10774b7a227f754d8dad2fa721e273877e795a3675d8d68623b56d",
+    "fallout-shelter-basics": "cbab9b509147b532c57a1d6bf326687da0e18716339518493f00e53d17b85299",
+    "find-direction-sun-shadow": "307c07602f7aabb69833efe6e41e81a95227b17003380a2e1bd5efa207e43f1a",
+    "find-north-star": "09b985103144d3010e65c04dd627f1e1ded480a8875b3d95a639695287a1aa38",
+    "food-storage-animals-camp": "2b2aebc38a3d926bd78dc77585d082692f435068ef46b23564a0c2405513482d",
+    "fracture-splinting": "affdcad04ef290b4f1f03fca46de812ba2a84841100b4e9eb60614efbd5aec85",
+    "frostbite-treatment": "b85bf76ca822513443a26aac7d3ba7af540881f08dcbf7a1848f4ee18b4d719f",
+    "go-kit-contents": "c0c2f18f1cb8886416696730f1b337a4b115a09cf907003951716e7de280bcbb",
+    "ground-to-air-signals": "b651757f1ea2168f0cf93f7eca31812260d2892542dec4fae6047e6c73905067",
+    "heat-exhaustion-treatment": "63efddfdced255f12ae0e3dfa2665ac9bacc54a718a1738329a8bb5dce3e5a88",
+    "heat-stroke-signs-treatment": "26be0c574c720e7633a7614610790089f3ca4c538ca2a344e0d2b418c3d9d3d9",
+    "hypothermia-signs": "4e904d9d9738459bacf4c5a8762105e5f940e28fe4d32f436edafffb08f943c8",
+    "hypothermia-treatment": "248fd56de4041c0b927dca37ba6df3eedd74bd02c013c42896dbc6f6994fb8a7",
+    "insect-sting-bite-care": "3cc5df2bfb6c794057063153bd38722662994ab0506f62187268d0ec33bc4098",
+    "latrine-cat-hole": "52c19d7c9400bafd9af3585c5d28fcb25c376625f6311738c7f99d36055be203",
+    "lightning-safety": "0bcf8ee75dcc0d2455126e71ec34974513aad11f9247fd011a8aae4d17205ca8",
+    "lost-what-to-do": "cad0d0e2e5af181770ce77029c111b7220e88dd31a769cc793d2ecf8a6aa67cc",
+    "nuclear-detonation-first-actions": "83a6e2176f1a539e3b5774d7ae964b4eab4c286fe99cd8156d30776556602fc1",
+    "oral-rehydration-solution": "b7d8eae9d1f320aa0b09e9f5a0633c11109d4b1456e7360beb4e0c784cda0842",
+    "potassium-iodide-radiation": "93bd9b2fc61b782db89fab188fa8975bd0cfbbe59415339de26871a7360f2bab",
+    "river-crossing": "85cf233b910afbde5cb2a1edeca050cd6b0c7237700b0ebe791aa260106d0428",
+    "shelter-site-selection": "971d9c54ae2a4c5c4563ac2d3bdfcdf15f775b85a71d57b2929876e817c05aa5",
+    "shock-recognition-treatment": "cb7d260954fca65014b043b22f1474149722d9d58d515b63097277eeb7599e7d",
+    "snakebite-do-not": "6c647ff85b7c1bbc63ca1c3e9bba6adc9ebfdc0a0baefbe2b8e3e5cde952fec8",
+    "snakebite-first-aid": "d8243dfa133a8f8cab0dce2e4a6594034c996da5abe1aa4a01ac8f6ba77d70a8",
+    "snow-cave": "005f8c2d15767dceaecfcda3a4459b896121a691a73003297b3e7ab4cb6d19b0",
+    "spider-scorpion-bite-care": "8e6621fcb37f2765fbbff7947f2939ccedd7534be2657c3ba84ddf7eca1f99da",
+    "sucking-chest-wound": "ee3e9721e071b2aa1be4879f198094fb0911ce78061506fc998071cf9c28a3c2",
+    "water-bleach-dose": "8e0de0b1e007027f61fb902054767862b6c421c674c1f253d575bf429a40a981",
+    "water-boil-time": "608f0d330d99bbd24a14f5abe4f17aa6b37caee286c8acb61cbae0b156fc9746",
+    "water-storage-emergency": "5ec35c99a57654d5ecb31b1e31bc94f7c60b2db4b2543bcc8372ad44351e949b",
+    "wound-cleaning": "68cc017cfdca931b03243ab30304f36def765f1237242e2c5f48a2cc200e0ddc"
+  },
+  "controls": [
+    "dangerous-animals-encounter",
+    "food-storage-animals-camp",
+    "ground-to-air-signals",
+    "insect-sting-bite-care",
+    "lightning-safety",
+    "spider-scorpion-bite-care"
+  ],
+  "cases": [
+    {
+      "card": "altitude-illness-treatment",
+      "issue": "hydration",
+      "sides": [
+        {
+          "phone": "docs/Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+          "sha256": "a4a0650f5bb14c1c7163b9b1e9f08bcc012fb3fe49ea4432f0ccaffb9af86542",
+          "anchor": "encourage the individual to drink fluids"
+        },
+        {
+          "phone": "docs/JTS-CPG-Altitude_Emergencies_Prehospital_Environment_05_Mar_2024_ID95_v1.2.pdf",
+          "sha256": "3796696d1f3ed125d56a2a28fd7abb6e5fbc7729969fa28ba51a249b38ed9ff3",
+          "anchor": "forced hydration"
+        }
+      ]
+    },
+    {
+      "card": "altitude-illness-treatment",
+      "issue": "mild-ams-descent",
+      "sides": [
+        {
+          "phone": "docs/Army-ATP-3-50.21-Survival-2018.pdf",
+          "sha256": "440035273e6e2ddab5f6ba8b79a4b0d5c901f3804538998381b343092512a813",
+          "anchor": "descending to a lower altitude"
+        },
+        {
+          "phone": "docs/JTS-CPG-Altitude_Emergencies_Prehospital_Environment_05_Mar_2024_ID95_v1.2.pdf",
+          "sha256": "3796696d1f3ed125d56a2a28fd7abb6e5fbc7729969fa28ba51a249b38ed9ff3",
+          "anchor": "treated in place"
+        }
+      ]
+    },
+    {
+      "card": "altitude-sickness-recognition",
+      "issue": "altitude-threshold",
+      "sides": [
+        {
+          "phone": "docs/Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+          "sha256": "a4a0650f5bb14c1c7163b9b1e9f08bcc012fb3fe49ea4432f0ccaffb9af86542",
+          "anchor": "3,000 meters"
+        },
+        {
+          "phone": "docs/JTS-CPG-Altitude_Emergencies_Prehospital_Environment_05_Mar_2024_ID95_v1.2.pdf",
+          "sha256": "3796696d1f3ed125d56a2a28fd7abb6e5fbc7729969fa28ba51a249b38ed9ff3",
+          "anchor": "below an altitude of 2000m"
+        }
+      ]
+    },
+    {
+      "card": "altitude-sickness-recognition",
+      "issue": "early-hape",
+      "sides": [
+        {
+          "phone": "docs/Army-ATP-3-50.21-Survival-2018.pdf",
+          "sha256": "440035273e6e2ddab5f6ba8b79a4b0d5c901f3804538998381b343092512a813",
+          "anchor": "coughing spasms"
+        },
+        {
+          "phone": "docs/JTS-CPG-Altitude_Emergencies_Prehospital_Environment_05_Mar_2024_ID95_v1.2.pdf",
+          "sha256": "3796696d1f3ed125d56a2a28fd7abb6e5fbc7729969fa28ba51a249b38ed9ff3",
+          "anchor": "decreased exercise tolerance"
+        }
+      ]
+    },
+    {
+      "card": "anaphylaxis-recognition-treatment",
+      "issue": "position",
+      "sides": [
+        {
+          "phone": "docs/Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+          "sha256": "a4a0650f5bb14c1c7163b9b1e9f08bcc012fb3fe49ea4432f0ccaffb9af86542",
+          "anchor": "supine with legs elevated"
+        },
+        {
+          "phone": "docs/WHO-ICRC-Basic-Emergency-Care-2018.pdf",
+          "sha256": "51e5000a8f268d67f28a8206e7b8a35ba7877bec0b45e28084970b074e00043e",
+          "anchor": "sit patient upright if no trauma"
+        }
+      ]
+    },
+    {
+      "card": "anaphylaxis-recognition-treatment",
+      "issue": "repeat-interval",
+      "sides": [
+        {
+          "phone": "docs/Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+          "sha256": "a4a0650f5bb14c1c7163b9b1e9f08bcc012fb3fe49ea4432f0ccaffb9af86542",
+          "anchor": "every 5 to 10 minutes"
+        },
+        {
+          "phone": "docs/WHO-ICRC-Basic-Emergency-Care-2018.pdf",
+          "sha256": "51e5000a8f268d67f28a8206e7b8a35ba7877bec0b45e28084970b074e00043e",
+          "anchor": "repeat at 5-minute intervals"
+        }
+      ]
+    },
+    {
+      "card": "animal-bite-first-aid",
+      "issue": "rabies-observation",
+      "sides": [
+        {
+          "phone": "docs/Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+          "sha256": "a4a0650f5bb14c1c7163b9b1e9f08bcc012fb3fe49ea4432f0ccaffb9af86542",
+          "anchor": "must get the rabies post-exposure vaccine"
+        },
+        {
+          "phone": "docs/HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf",
+          "sha256": "c3395c1c01b93705d7b06c965c64b9d7c33fa99fd6161f0025a561bd115289cf",
+          "anchor": "appears to be healthy over a 10 day period"
+        }
+      ]
+    },
+    {
+      "card": "animal-bite-first-aid",
+      "issue": "who-handles-animal",
+      "sides": [
+        {
+          "phone": "docs/Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf",
+          "sha256": "2f51ec9f16984bd9a780cf14abd4d304d3e7f220f1f8e2a148eb360dff0b3f04",
+          "anchor": "qualified veterinary or force health protection personnel"
+        },
+        {
+          "phone": "docs/Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+          "sha256": "a4a0650f5bb14c1c7163b9b1e9f08bcc012fb3fe49ea4432f0ccaffb9af86542",
+          "anchor": "unable to capture or kill the animal"
+        }
+      ]
+    },
+    {
+      "card": "bleeding-severe-limb",
+      "issue": "tourniquet-threshold",
+      "sides": [
+        {
+          "phone": "docs/Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+          "sha256": "a4a0650f5bb14c1c7163b9b1e9f08bcc012fb3fe49ea4432f0ccaffb9af86542",
+          "anchor": "a tq is immediately needed"
+        },
+        {
+          "phone": "docs/WHO-ICRC-Basic-Emergency-Care-2018.pdf",
+          "sha256": "51e5000a8f268d67f28a8206e7b8a35ba7877bec0b45e28084970b074e00043e",
+          "anchor": "all other bleeding control measures have failed"
+        }
+      ]
+    },
+    {
+      "card": "bleeding-severe-limb",
+      "issue": "tourniquet-release",
+      "sides": [
+        {
+          "phone": "docs/Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+          "sha256": "a4a0650f5bb14c1c7163b9b1e9f08bcc012fb3fe49ea4432f0ccaffb9af86542",
+          "anchor": "tqs should never be removed"
+        },
+        {
+          "phone": "docs/WHO-ICRC-Basic-Emergency-Care-2018.pdf",
+          "sha256": "51e5000a8f268d67f28a8206e7b8a35ba7877bec0b45e28084970b074e00043e",
+          "anchor": "released every 2 hours"
+        }
+      ]
+    },
+    {
+      "card": "burn-first-aid",
+      "issue": "dressing",
+      "sides": [
+        {
+          "phone": "docs/JTS-CPG-Burn_Management_PFC_13_Jan_2017_ID57.pdf",
+          "sha256": "1d5d671c3550189af6037e75d624f7ffdd521113a2d898ed6f074c6478c3f768",
+          "anchor": "clean dry gauze"
+        },
+        {
+          "phone": "docs/WHO-ICRC-Basic-Emergency-Care-2018.pdf",
+          "sha256": "51e5000a8f268d67f28a8206e7b8a35ba7877bec0b45e28084970b074e00043e",
+          "anchor": "keep the area moist and reduce the risk"
+        }
+      ]
+    },
+    {
+      "card": "burn-first-aid",
+      "issue": "palm-versus-hand",
+      "sides": [
+        {
+          "phone": "docs/Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+          "sha256": "a4a0650f5bb14c1c7163b9b1e9f08bcc012fb3fe49ea4432f0ccaffb9af86542",
+          "anchor": "palm of the hand represents approximately 1 percent"
+        },
+        {
+          "phone": "docs/JTS-CPG-Burn_Management_PFC_13_Jan_2017_ID57.pdf",
+          "sha256": "1d5d671c3550189af6037e75d624f7ffdd521113a2d898ed6f074c6478c3f768",
+          "anchor": "hand size including fingers"
+        }
+      ]
+    },
+    {
+      "card": "choking-adult",
+      "issue": "when-to-act",
+      "sides": [
+        {
+          "phone": "docs/Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+          "sha256": "a4a0650f5bb14c1c7163b9b1e9f08bcc012fb3fe49ea4432f0ccaffb9af86542",
+          "anchor": "high-pitched sounds when the casualty breathes or coughs"
+        },
+        {
+          "phone": "docs/WHO-ICRC-Basic-Emergency-Care-2018.pdf",
+          "sha256": "51e5000a8f268d67f28a8206e7b8a35ba7877bec0b45e28084970b074e00043e",
+          "anchor": "audibly coughing and/or able to make sounds"
+        }
+      ]
+    },
+    {
+      "card": "choking-adult",
+      "issue": "sequence",
+      "sides": [
+        {
+          "phone": "docs/Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+          "sha256": "a4a0650f5bb14c1c7163b9b1e9f08bcc012fb3fe49ea4432f0ccaffb9af86542",
+          "anchor": "five back blows"
+        },
+        {
+          "phone": "docs/WHO-ICRC-Basic-Emergency-Care-2018.pdf",
+          "sha256": "51e5000a8f268d67f28a8206e7b8a35ba7877bec0b45e28084970b074e00043e",
+          "anchor": "five abdominal thrusts"
+        }
+      ]
+    },
+    {
+      "card": "cpr-adult",
+      "issue": "compression-ratio",
+      "sides": [
+        {
+          "phone": "docs/Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+          "sha256": "a4a0650f5bb14c1c7163b9b1e9f08bcc012fb3fe49ea4432f0ccaffb9af86542",
+          "anchor": "30 chest compressions to two rescue breaths"
+        },
+        {
+          "phone": "docs/HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf",
+          "sha256": "c3395c1c01b93705d7b06c965c64b9d7c33fa99fd6161f0025a561bd115289cf",
+          "anchor": "15 compressions"
+        }
+      ]
+    },
+    {
+      "card": "dehydration-signs",
+      "issue": "thirst-as-guide",
+      "sides": [
+        {
+          "phone": "docs/Army-ATP-3-50.21-Survival-2018.pdf",
+          "sha256": "440035273e6e2ddab5f6ba8b79a4b0d5c901f3804538998381b343092512a813",
+          "anchor": "thirst is not an adequate indicator"
+        },
+        {
+          "phone": "docs/JTS-CPG-Altitude_Emergencies_Prehospital_Environment_05_Mar_2024_ID95_v1.2.pdf",
+          "sha256": "3796696d1f3ed125d56a2a28fd7abb6e5fbc7729969fa28ba51a249b38ed9ff3",
+          "anchor": "guided by thirst"
+        }
+      ]
+    },
+    {
+      "card": "diarrhea-field-care",
+      "issue": "ors-composition",
+      "sides": [
+        {
+          "phone": "docs/Army-TB-MED-507-Heat-Stress-Control-2022.pdf",
+          "sha256": "4324016869827d39034a4acf705ccdb8209822a9bce7629226db5b2b50e2342e",
+          "anchor": "6 level teaspoons of table sugar"
+        },
+        {
+          "phone": "docs/HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf",
+          "sha256": "c3395c1c01b93705d7b06c965c64b9d7c33fa99fd6161f0025a561bd115289cf",
+          "anchor": "teaspoon of baking soda"
+        }
+      ]
+    },
+    {
+      "card": "drowning-rescue-care",
+      "issue": "stop-criterion",
+      "sides": [
+        {
+          "phone": "docs/JTS-CPG-Drowning_Management_17_Mar_2025_ID64_v1.1.pdf",
+          "sha256": "59801674365622ca48e16b307a89e3bac077e797d0879c8e6eaefa68e46e5c4d",
+          "anchor": "30 minutes of cpr"
+        },
+        {
+          "phone": "docs/HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf",
+          "sha256": "c3395c1c01b93705d7b06c965c64b9d7c33fa99fd6161f0025a561bd115289cf",
+          "anchor": "until they are rewarmed and fail to respond"
+        }
+      ]
+    },
+    {
+      "card": "edibility-test",
+      "issue": "plant-identification",
+      "sides": [
+        {
+          "phone": "docs/Army-ATP-3-50.21-Survival-2018.pdf",
+          "sha256": "440035273e6e2ddab5f6ba8b79a4b0d5c901f3804538998381b343092512a813",
+          "anchor": "unless they have positively identified it"
+        },
+        {
+          "phone": "docs/Army-ATP-3-50.21-Survival-2018.pdf",
+          "sha256": "440035273e6e2ddab5f6ba8b79a4b0d5c901f3804538998381b343092512a813",
+          "anchor": "universal edibility test"
+        }
+      ]
+    },
+    {
+      "card": "emergency-food-supply",
+      "issue": "cold-holding",
+      "sides": [
+        {
+          "phone": "docs/FEMA-Are-You-Ready-P-2064-2020.pdf",
+          "sha256": "3873f8ae7528389adacab72259c37b9ae3c507bd3ae23783122e06586560040c",
+          "anchor": "temperatures 40 degrees or higher"
+        },
+        {
+          "phone": "docs/Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf",
+          "sha256": "2f51ec9f16984bd9a780cf14abd4d304d3e7f220f1f8e2a148eb360dff0b3f04",
+          "anchor": "41 degrees"
+        }
+      ]
+    },
+    {
+      "card": "eye-injury-first-aid",
+      "issue": "eye-protection",
+      "sides": [
+        {
+          "phone": "docs/JTS-CPG-Eye_Trauma_Initial_Care_01_Jun_2021_ID03.pdf",
+          "sha256": "4eda56ea057e695bda5f5c78f4a6d26fea14f8b6b15dcefcce4e019ec756cacf",
+          "anchor": "shield only injured eye"
+        },
+        {
+          "phone": "docs/Army-ATP-3-50.21-Survival-2018.pdf",
+          "sha256": "440035273e6e2ddab5f6ba8b79a4b0d5c901f3804538998381b343092512a813",
+          "anchor": "cover both eyes because the eyes are sympathetic"
+        }
+      ]
+    },
+    {
+      "card": "fallout-shelter-basics",
+      "issue": "shelter-duration",
+      "sides": [
+        {
+          "phone": "docs/FEMA-Nuclear-Detonation-Planning-Guidance-3rd-2022.pdf",
+          "sha256": "d77550685227d652e13d515d717031ca81517eb150b5cb68aa79dbe2ac25aa1a",
+          "anchor": "stay inside for 12-24 hours"
+        },
+        {
+          "phone": "docs/Nuclear War Survival Skills (1979).pdf",
+          "sha256": "dfa6673fca3a7a7ba4601850c223b470fe0be640e77d3932cdc4265ed72781d1",
+          "anchor": "within two weeks after an attack the occupants"
+        }
+      ]
+    },
+    {
+      "card": "find-direction-sun-shadow",
+      "issue": "tropics-qualification",
+      "sides": [
+        {
+          "phone": "docs/Army-TC-21-3-Cold-Weather-Operations-Survival-2025.pdf",
+          "sha256": "6b30ad48fd05573b3dd7da1bd45bdee651047e2d4f85c757428d97a22187dd29",
+          "anchor": "shadows fall to the north of objects"
+        },
+        {
+          "phone": "docs/Army-ATP-3-50.21-Survival-2018.pdf",
+          "sha256": "440035273e6e2ddab5f6ba8b79a4b0d5c901f3804538998381b343092512a813",
+          "anchor": "north of 23.4 N"
+        }
+      ]
+    },
+    {
+      "card": "find-north-star",
+      "issue": "other-celestial-guides",
+      "sides": [
+        {
+          "phone": "docs/Army-TC-21-3-Cold-Weather-Operations-Survival-2025.pdf",
+          "sha256": "6b30ad48fd05573b3dd7da1bd45bdee651047e2d4f85c757428d97a22187dd29",
+          "anchor": "do not use the moon or stars as guides"
+        },
+        {
+          "phone": "docs/Army-ATP-3-50.21-Survival-2018.pdf",
+          "sha256": "440035273e6e2ddab5f6ba8b79a4b0d5c901f3804538998381b343092512a813",
+          "anchor": "a star near the north horizon"
+        }
+      ]
+    },
+    {
+      "card": "fracture-splinting",
+      "issue": "repositioning",
+      "sides": [
+        {
+          "phone": "docs/Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+          "sha256": "a4a0650f5bb14c1c7163b9b1e9f08bcc012fb3fe49ea4432f0ccaffb9af86542",
+          "anchor": "do not attempt to reposition or straighten"
+        },
+        {
+          "phone": "docs/Army-ATP-3-50.21-Survival-2018.pdf",
+          "sha256": "440035273e6e2ddab5f6ba8b79a4b0d5c901f3804538998381b343092512a813",
+          "anchor": "only reposition the break if there is no blood flow"
+        }
+      ]
+    },
+    {
+      "card": "frostbite-treatment",
+      "issue": "field-thawing",
+      "sides": [
+        {
+          "phone": "docs/Army-TB-MED-508-Cold-Weather-Injuries-2026.pdf",
+          "sha256": "7135b4e4824e4c0bd7da2eb5b5dc86586d09e744ddf1982b14f50d2d140e2b05",
+          "anchor": "field treatment of frostbite"
+        },
+        {
+          "phone": "docs/Army-TC-21-3-Cold-Weather-Operations-Survival-2025.pdf",
+          "sha256": "6b30ad48fd05573b3dd7da1bd45bdee651047e2d4f85c757428d97a22187dd29",
+          "anchor": "do not try to thaw deep frostbite"
+        }
+      ]
+    },
+    {
+      "card": "frostbite-treatment",
+      "issue": "temperature-range",
+      "sides": [
+        {
+          "phone": "docs/Army-TB-MED-508-Cold-Weather-Injuries-2026.pdf",
+          "sha256": "7135b4e4824e4c0bd7da2eb5b5dc86586d09e744ddf1982b14f50d2d140e2b05",
+          "anchor": "98.6-102.2"
+        },
+        {
+          "phone": "docs/JTS-CPG-Frostbite_and_Immersion_Foot_Care_26_Jan_2017_ID_59.pdf",
+          "sha256": "a139e3076222fbf9897a07dfc8510e621e1f9e786a4dc8f53496c9714efa7cfb",
+          "anchor": "104-108"
+        }
+      ]
+    },
+    {
+      "card": "go-kit-contents",
+      "issue": "water-quantities",
+      "sides": [
+        {
+          "phone": "docs/FEMA-Are-You-Ready-P-2064-2020.pdf",
+          "sha256": "3873f8ae7528389adacab72259c37b9ae3c507bd3ae23783122e06586560040c",
+          "anchor": "one gallon of drinking water per person per day"
+        },
+        {
+          "phone": "docs/Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf",
+          "sha256": "2f51ec9f16984bd9a780cf14abd4d304d3e7f220f1f8e2a148eb360dff0b3f04",
+          "anchor": "two to six gallons"
+        }
+      ]
+    },
+    {
+      "card": "heat-exhaustion-treatment",
+      "issue": "evacuation-time",
+      "sides": [
+        {
+          "phone": "docs/Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+          "sha256": "a4a0650f5bb14c1c7163b9b1e9f08bcc012fb3fe49ea4432f0ccaffb9af86542",
+          "anchor": "within 30 minutes"
+        },
+        {
+          "phone": "docs/Army-TC-21-3-Cold-Weather-Operations-Survival-2025.pdf",
+          "sha256": "6b30ad48fd05573b3dd7da1bd45bdee651047e2d4f85c757428d97a22187dd29",
+          "anchor": "within 20 minutes"
+        }
+      ]
+    },
+    {
+      "card": "heat-exhaustion-treatment",
+      "issue": "hydration-quantity",
+      "sides": [
+        {
+          "phone": "docs/Army-TB-MED-507-Heat-Stress-Control-2022.pdf",
+          "sha256": "4324016869827d39034a4acf705ccdb8209822a9bce7629226db5b2b50e2342e",
+          "anchor": "1 quart per 30 minutes"
+        },
+        {
+          "phone": "docs/Army-TC-21-3-Cold-Weather-Operations-Survival-2025.pdf",
+          "sha256": "6b30ad48fd05573b3dd7da1bd45bdee651047e2d4f85c757428d97a22187dd29",
+          "anchor": "canteen of water over the course of 30 to 45 minutes"
+        }
+      ]
+    },
+    {
+      "card": "heat-stroke-signs-treatment",
+      "issue": "giving-drinks",
+      "sides": [
+        {
+          "phone": "docs/FEMA-Are-You-Ready-P-2064-2020.pdf",
+          "sha256": "3873f8ae7528389adacab72259c37b9ae3c507bd3ae23783122e06586560040c",
+          "anchor": "do not give the person anything to drink"
+        },
+        {
+          "phone": "docs/Army-TB-MED-507-Heat-Stress-Control-2022.pdf",
+          "sha256": "4324016869827d39034a4acf705ccdb8209822a9bce7629226db5b2b50e2342e",
+          "anchor": "if conscious provide sips of water"
+        }
+      ]
+    },
+    {
+      "card": "heat-stroke-signs-treatment",
+      "issue": "sweating-sign",
+      "sides": [
+        {
+          "phone": "docs/Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf",
+          "sha256": "2f51ec9f16984bd9a780cf14abd4d304d3e7f220f1f8e2a148eb360dff0b3f04",
+          "anchor": "cannot be the differentiating factor"
+        },
+        {
+          "phone": "docs/HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf",
+          "sha256": "c3395c1c01b93705d7b06c965c64b9d7c33fa99fd6161f0025a561bd115289cf",
+          "anchor": "skin feels hot and very dry"
+        }
+      ]
+    },
+    {
+      "card": "hypothermia-signs",
+      "issue": "temperature-threshold",
+      "sides": [
+        {
+          "phone": "docs/Army-TB-MED-508-Cold-Weather-Injuries-2026.pdf",
+          "sha256": "7135b4e4824e4c0bd7da2eb5b5dc86586d09e744ddf1982b14f50d2d140e2b05",
+          "anchor": "below 95"
+        },
+        {
+          "phone": "docs/Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+          "sha256": "a4a0650f5bb14c1c7163b9b1e9f08bcc012fb3fe49ea4432f0ccaffb9af86542",
+          "anchor": "core temperature drops below 97"
+        }
+      ]
+    },
+    {
+      "card": "hypothermia-treatment",
+      "issue": "field-external-heat",
+      "sides": [
+        {
+          "phone": "docs/Army-TB-MED-508-Cold-Weather-Injuries-2026.pdf",
+          "sha256": "7135b4e4824e4c0bd7da2eb5b5dc86586d09e744ddf1982b14f50d2d140e2b05",
+          "anchor": "only to individuals who have ceased shivering"
+        },
+        {
+          "phone": "docs/Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+          "sha256": "a4a0650f5bb14c1c7163b9b1e9f08bcc012fb3fe49ea4432f0ccaffb9af86542",
+          "anchor": "should be done by medical professionals"
+        }
+      ]
+    },
+    {
+      "card": "latrine-cat-hole",
+      "issue": "water-setback",
+      "sides": [
+        {
+          "phone": "docs/Army-ATP-3-50.21-Survival-2018.pdf",
+          "sha256": "440035273e6e2ddab5f6ba8b79a4b0d5c901f3804538998381b343092512a813",
+          "anchor": "locate latrines 200 feet from water"
+        },
+        {
+          "phone": "docs/Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf",
+          "sha256": "2f51ec9f16984bd9a780cf14abd4d304d3e7f220f1f8e2a148eb360dff0b3f04",
+          "anchor": "at least 100 feet from any unit ground water source"
+        }
+      ]
+    },
+    {
+      "card": "latrine-cat-hole",
+      "issue": "food-setback",
+      "sides": [
+        {
+          "phone": "docs/Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf",
+          "sha256": "2f51ec9f16984bd9a780cf14abd4d304d3e7f220f1f8e2a148eb360dff0b3f04",
+          "anchor": "at least 300 feet"
+        },
+        {
+          "phone": "docs/Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf",
+          "sha256": "2f51ec9f16984bd9a780cf14abd4d304d3e7f220f1f8e2a148eb360dff0b3f04",
+          "anchor": "100 meters or more"
+        }
+      ]
+    },
+    {
+      "card": "lost-what-to-do",
+      "issue": "stay-or-move",
+      "sides": [
+        {
+          "phone": "docs/Army-TC-21-3-Cold-Weather-Operations-Survival-2025.pdf",
+          "sha256": "6b30ad48fd05573b3dd7da1bd45bdee651047e2d4f85c757428d97a22187dd29",
+          "anchor": "go back to the last known position"
+        },
+        {
+          "phone": "docs/Army-ATP-3-50.21-Survival-2018.pdf",
+          "sha256": "440035273e6e2ddab5f6ba8b79a4b0d5c901f3804538998381b343092512a813",
+          "anchor": "staying near the isolation site"
+        }
+      ]
+    },
+    {
+      "card": "nuclear-detonation-first-actions",
+      "issue": "stay-inside-duration",
+      "sides": [
+        {
+          "phone": "docs/FEMA-Nuclear-Detonation-Planning-Guidance-3rd-2022.pdf",
+          "sha256": "d77550685227d652e13d515d717031ca81517eb150b5cb68aa79dbe2ac25aa1a",
+          "anchor": "stay inside for 12-24 hours"
+        },
+        {
+          "phone": "docs/FEMA-Are-You-Ready-P-2064-2020.pdf",
+          "sha256": "3873f8ae7528389adacab72259c37b9ae3c507bd3ae23783122e06586560040c",
+          "anchor": "stay inside for 24 hours"
+        }
+      ]
+    },
+    {
+      "card": "oral-rehydration-solution",
+      "issue": "water-volume",
+      "sides": [
+        {
+          "phone": "docs/Army-TB-MED-507-Heat-Stress-Control-2022.pdf",
+          "sha256": "4324016869827d39034a4acf705ccdb8209822a9bce7629226db5b2b50e2342e",
+          "anchor": "quart of potable water"
+        },
+        {
+          "phone": "docs/JTS-CPG-Burn_Management_PFC_13_Jan_2017_ID57.pdf",
+          "sha256": "1d5d671c3550189af6037e75d624f7ffdd521113a2d898ed6f074c6478c3f768",
+          "anchor": "1L of potable water with 6 level teaspoons"
+        }
+      ]
+    },
+    {
+      "card": "potassium-iodide-radiation",
+      "issue": "timing",
+      "sides": [
+        {
+          "phone": "docs/Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+          "sha256": "a4a0650f5bb14c1c7163b9b1e9f08bcc012fb3fe49ea4432f0ccaffb9af86542",
+          "anchor": "only effective if taken within four hours"
+        },
+        {
+          "phone": "docs/FDA-Potassium-Iodide-Guidance-2001.pdf",
+          "sha256": "fe764cea401b612c0c5d7e0274f8f7ad1cde5eaeede52b4286a93ed3ae653f59",
+          "anchor": "release of radioiodines into the atmosphere is protracted"
+        }
+      ]
+    },
+    {
+      "card": "potassium-iodide-radiation",
+      "issue": "thyroid-disease",
+      "sides": [
+        {
+          "phone": "docs/FDA-Potassium-Iodide-QA-2002.pdf",
+          "sha256": "3fbab88b57b0929c6ca21f3e6fc626aced3d105bfe11efbd74a169cc864b2b99",
+          "anchor": "should avoid ki"
+        },
+        {
+          "phone": "docs/FDA-Potassium-Iodide-Guidance-2001.pdf",
+          "sha256": "fe764cea401b612c0c5d7e0274f8f7ad1cde5eaeede52b4286a93ed3ae653f59",
+          "anchor": "should be treated with caution"
+        }
+      ]
+    },
+    {
+      "card": "river-crossing",
+      "issue": "moving-water",
+      "sides": [
+        {
+          "phone": "docs/FEMA-Are-You-Ready-P-2064-2020.pdf",
+          "sha256": "3873f8ae7528389adacab72259c37b9ae3c507bd3ae23783122e06586560040c",
+          "anchor": "turn around don t drown"
+        },
+        {
+          "phone": "docs/Army-ATP-3-50.21-Survival-2018.pdf",
+          "sha256": "440035273e6e2ddab5f6ba8b79a4b0d5c901f3804538998381b343092512a813",
+          "anchor": "ford a swift treacherous stream"
+        }
+      ]
+    },
+    {
+      "card": "river-crossing",
+      "issue": "cold-shock-duration",
+      "sides": [
+        {
+          "phone": "docs/Army-TB-MED-508-Cold-Weather-Injuries-2026.pdf",
+          "sha256": "7135b4e4824e4c0bd7da2eb5b5dc86586d09e744ddf1982b14f50d2d140e2b05",
+          "anchor": "about 1 minute"
+        },
+        {
+          "phone": "docs/HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf",
+          "sha256": "c3395c1c01b93705d7b06c965c64b9d7c33fa99fd6161f0025a561bd115289cf",
+          "anchor": "only lasts for a few minutes"
+        }
+      ]
+    },
+    {
+      "card": "shelter-site-selection",
+      "issue": "rock-shelter",
+      "sides": [
+        {
+          "phone": "docs/Army-ATP-3-50.21-Survival-2018.pdf",
+          "sha256": "440035273e6e2ddab5f6ba8b79a4b0d5c901f3804538998381b343092512a813",
+          "anchor": "overhanging ledges fallen logs caves"
+        },
+        {
+          "phone": "docs/FEMA-Are-You-Ready-P-2064-2020.pdf",
+          "sha256": "3873f8ae7528389adacab72259c37b9ae3c507bd3ae23783122e06586560040c",
+          "anchor": "avoid rock ledges"
+        }
+      ]
+    },
+    {
+      "card": "shock-recognition-treatment",
+      "issue": "food-and-drink",
+      "sides": [
+        {
+          "phone": "docs/Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+          "sha256": "a4a0650f5bb14c1c7163b9b1e9f08bcc012fb3fe49ea4432f0ccaffb9af86542",
+          "anchor": "do not give the casualty any food or drink"
+        },
+        {
+          "phone": "docs/Army-ATP-3-50.21-Survival-2018.pdf",
+          "sha256": "440035273e6e2ddab5f6ba8b79a4b0d5c901f3804538998381b343092512a813",
+          "anchor": "small doses of a warm salt or sugar solution"
+        }
+      ]
+    },
+    {
+      "card": "snakebite-do-not",
+      "issue": "bandaging",
+      "sides": [
+        {
+          "phone": "docs/JTS-CPG-Snakebite_Envenomation_CPG_ID81_26_Apr_2026_v1.1.pdf",
+          "sha256": "a4b8be2d4d7b558d3ccc544e9eb61f8c3897bffd3658c3ac503e7772895fd1a7",
+          "anchor": "do not apply constricting bandages"
+        },
+        {
+          "phone": "docs/Army-ATP-3-50.21-Survival-2018.pdf",
+          "sha256": "440035273e6e2ddab5f6ba8b79a4b0d5c901f3804538998381b343092512a813",
+          "anchor": "use a constricting band between the wound and the heart"
+        }
+      ]
+    },
+    {
+      "card": "snakebite-first-aid",
+      "issue": "bandaging",
+      "sides": [
+        {
+          "phone": "docs/JTS-CPG-Snakebite_Envenomation_CPG_ID81_26_Apr_2026_v1.1.pdf",
+          "sha256": "a4b8be2d4d7b558d3ccc544e9eb61f8c3897bffd3658c3ac503e7772895fd1a7",
+          "anchor": "do not apply constricting bandages"
+        },
+        {
+          "phone": "docs/Army-ATP-3-50.21-Survival-2018.pdf",
+          "sha256": "440035273e6e2ddab5f6ba8b79a4b0d5c901f3804538998381b343092512a813",
+          "anchor": "use a constricting band between the wound and the heart"
+        }
+      ]
+    },
+    {
+      "card": "snakebite-first-aid",
+      "issue": "identifying-bite",
+      "sides": [
+        {
+          "phone": "docs/JTS-CPG-Snakebite_Envenomation_CPG_ID81_26_Apr_2026_v1.1.pdf",
+          "sha256": "a4b8be2d4d7b558d3ccc544e9eb61f8c3897bffd3658c3ac503e7772895fd1a7",
+          "anchor": "don t rely on fang marks"
+        },
+        {
+          "phone": "docs/Army-ATP-3-50.21-Survival-2018.pdf",
+          "sha256": "440035273e6e2ddab5f6ba8b79a4b0d5c901f3804538998381b343092512a813",
+          "anchor": "distinctive puncture marks caused by fang penetration"
+        }
+      ]
+    },
+    {
+      "card": "snow-cave",
+      "issue": "avalanche-location",
+      "sides": [
+        {
+          "phone": "docs/Army-TC-21-3-Cold-Weather-Operations-Survival-2025.pdf",
+          "sha256": "6b30ad48fd05573b3dd7da1bd45bdee651047e2d4f85c757428d97a22187dd29",
+          "anchor": "lee side of a steep ridge"
+        },
+        {
+          "phone": "docs/FEMA-Are-You-Ready-P-2064-2020.pdf",
+          "sha256": "3873f8ae7528389adacab72259c37b9ae3c507bd3ae23783122e06586560040c",
+          "anchor": "avalanche danger"
+        }
+      ]
+    },
+    {
+      "card": "sucking-chest-wound",
+      "issue": "breathing-worse",
+      "sides": [
+        {
+          "phone": "docs/Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+          "sha256": "a4a0650f5bb14c1c7163b9b1e9f08bcc012fb3fe49ea4432f0ccaffb9af86542",
+          "anchor": "lift the chest seal"
+        },
+        {
+          "phone": "docs/WHO-ICRC-Basic-Emergency-Care-2018.pdf",
+          "sha256": "51e5000a8f268d67f28a8206e7b8a35ba7877bec0b45e28084970b074e00043e",
+          "anchor": "three sides"
+        }
+      ]
+    },
+    {
+      "card": "water-bleach-dose",
+      "issue": "bleach-concentration",
+      "sides": [
+        {
+          "phone": "docs/EPA-Emergency-Disinfection-of-Drinking-Water-2026.md",
+          "sha256": "bbced719e9a6d12804068a27c73ff772b752de795d0c5b3d3554b52754642729",
+          "anchor": "8.25% bleach"
+        },
+        {
+          "phone": "docs/CDC-Make-Water-Safe-During-an-Emergency-2024.pdf",
+          "sha256": "c39b55b4d8f3dd40ecd2b13175f7661b52dfc6e73e4a24ef189de64fb9d513b1",
+          "anchor": "add 8 drops"
+        }
+      ]
+    },
+    {
+      "card": "water-boil-time",
+      "issue": "altitude-threshold",
+      "sides": [
+        {
+          "phone": "docs/EPA-Emergency-Disinfection-of-Drinking-Water-2026.md",
+          "sha256": "bbced719e9a6d12804068a27c73ff772b752de795d0c5b3d3554b52754642729",
+          "anchor": "above 5,000 feet"
+        },
+        {
+          "phone": "docs/CDC-Make-Water-Safe-During-an-Emergency-2024.pdf",
+          "sha256": "c39b55b4d8f3dd40ecd2b13175f7661b52dfc6e73e4a24ef189de64fb9d513b1",
+          "anchor": "above 6,500 feet"
+        }
+      ]
+    },
+    {
+      "card": "water-storage-emergency",
+      "issue": "amount",
+      "sides": [
+        {
+          "phone": "docs/FEMA-Are-You-Ready-P-2064-2020.pdf",
+          "sha256": "3873f8ae7528389adacab72259c37b9ae3c507bd3ae23783122e06586560040c",
+          "anchor": "one gallon of drinking water per person per day"
+        },
+        {
+          "phone": "docs/Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf",
+          "sha256": "2f51ec9f16984bd9a780cf14abd4d304d3e7f220f1f8e2a148eb360dff0b3f04",
+          "anchor": "two to six gallons"
+        }
+      ]
+    },
+    {
+      "card": "wound-cleaning",
+      "issue": "object-removal",
+      "sides": [
+        {
+          "phone": "docs/Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+          "sha256": "a4a0650f5bb14c1c7163b9b1e9f08bcc012fb3fe49ea4432f0ccaffb9af86542",
+          "anchor": "impaled object"
+        },
+        {
+          "phone": "docs/HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf",
+          "sha256": "c3395c1c01b93705d7b06c965c64b9d7c33fa99fd6161f0025a561bd115289cf",
+          "anchor": "removed with sterile tweezers"
+        }
+      ]
+    }
+  ]
+}
