@@ -2,15 +2,15 @@
  "updated": "2026-12-03",
  "summary": {
   "zim": 31,
-  "web-capture": 194,
+  "web-capture": 175,
   "downloaded": 516,
   "browser": 196,
-  "find-file": 155,
+  "find-file": 154,
   "dropped": 7,
-  "downloaded-check": 110,
+  "downloaded-check": 130,
   "other-format": 12
  },
- "bytes": 12501966269,
+ "bytes": 12591046348,
  "states": {
   "web-capture": [
    {
@@ -708,82 +708,6 @@
    {
     "id": "GF-osu-plpath-gen-11-wild-mushrooms",
     "title": "Wild Mushrooms"
-   },
-   {
-    "id": "GF-pg-20846-noyes-handwork-in-wood",
-    "title": "Handwork in Wood (William Noyes)"
-   },
-   {
-    "id": "GF-pg-21531-fairham-woodwork-joints",
-    "title": "Woodwork Joints: How They Are Set Out, How Made and Where Used (William Fairham)"
-   },
-   {
-    "id": "GF-pg-24076-mairet-vegetable-dyes",
-    "title": "Vegetable Dyes: Being a Book of Recipes and Other Information Useful to the Dyer (Ethel M. Mairet)"
-   },
-   {
-    "id": "GF-pg-26672-cockerell-bookbinding",
-    "title": "Bookbinding, and the Care of Books (Douglas Cockerell)"
-   },
-   {
-    "id": "GF-pg-27286-runciman-gas-and-oil-engines",
-    "title": "Gas and Oil Engines, Simply Explained: An Elementary Instruction Book for Amateurs and Engine Attendants (Walter C. Runc"
-   },
-   {
-    "id": "GF-pg-31630-todd-hand-loom-weaving",
-    "title": "Hand-Loom Weaving: A Manual for School and Home (Mattie Phipps Todd)"
-   },
-   {
-    "id": "GF-pg-34114-thomssen-soap-making-manual",
-    "title": "Soap-Making Manual: A Practical Handbook on the Raw Materials, Their Manipulation, Analysis and Control in the Modern So"
-   },
-   {
-    "id": "GF-pg-40411-binns-potters-craft",
-    "title": "The Potter's Craft: A Practical Guide for the Studio and Workshop (Charles F. Binns)"
-   },
-   {
-    "id": "GF-pg-48179-manual-of-the-hand-lathe",
-    "title": "A Manual of the Hand Lathe (Egbert P. Watson)"
-   },
-   {
-    "id": "GF-pg-53143-henleys-formulas",
-    "title": "Henley's Twentieth Century Formulas, Recipes and Processes (ed. Gardner D. Hiscox)"
-   },
-   {
-    "id": "GF-pg-55266-danger-art-of-glass-blowing",
-    "title": "The Art of Glass-Blowing, or Plain Instructions for Making the Chemical and Philosophical Instruments Which Are Formed o"
-   },
-   {
-    "id": "GF-pg-56601-procter-text-book-of-tanning",
-    "title": "A Text-book of Tanning: A Treatise on the Conversion of Skins into Leather, Both Practical and Theoretical (H. R. Procte"
-   },
-   {
-    "id": "GF-pg-64281-white-how-to-make-pottery",
-    "title": "How to Make Pottery (Mary White)"
-   },
-   {
-    "id": "GF-pg-70194-whitman-motor-car-principles",
-    "title": "Motor-Car Principles: The Gasoline Automobile (Roger B. Whitman)"
-   },
-   {
-    "id": "GF-pg-71855-griffith-essentials-of-woodworking",
-    "title": "Essentials of Woodworking: A Textbook for Schools (Ira Samuel Griffith)"
-   },
-   {
-    "id": "GF-pg-75990-roberts-rules-revised",
-    "title": "Robert's Rules of Order Revised, for Deliberative Assemblies (Henry M. Robert)"
-   },
-   {
-    "id": "GF-pg-76925-elementary-lathe-practice",
-    "title": "Elementary lathe practice (T. J. Palmateer)"
-   },
-   {
-    "id": "GF-pg-77246-safe-foundry-practice",
-    "title": "Safe Foundry Practice (Travelers Insurance Companies)"
-   },
-   {
-    "id": "GF-pg-77619-cordage-and-cordage-hemp",
-    "title": "Cordage and Cordage Hemp and Fibres (T. Woodhouse and P. Kilgour)"
    },
    {
     "id": "GF-usgs-earthquake-volcano-pages",
@@ -4565,11 +4489,6 @@
     "why": "not looked at"
    },
    {
-    "id": "GF-gutenberg-mcguffey-readers",
-    "title": "McGuffey's Eclectic Primer (Revised), First to Sixth Eclectic Readers, and Eclectic Spelling Book",
-    "why": "not looked at"
-   },
-   {
     "id": "GF-kstate-ep71-processing-farm-raised-poultry",
     "title": "Processing Farm-Raised Poultry",
     "why": "not looked at"
@@ -5355,8 +5274,108 @@
     "why": "edition not found in the pages read"
    },
    {
+    "id": "GF-gutenberg-mcguffey-readers",
+    "title": "McGuffey's Eclectic Primer (Revised), First to Sixth Eclectic Readers, and Eclectic Spelling Book",
+    "why": "edition not found in the pages read"
+   },
+   {
     "id": "GF-icrc-war-surgery-vol1",
     "title": "War Surgery: Working with limited resources in armed conflict and other situations of violence, Volume 1",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "GF-pg-20846-noyes-handwork-in-wood",
+    "title": "Handwork in Wood (William Noyes)",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "GF-pg-21531-fairham-woodwork-joints",
+    "title": "Woodwork Joints: How They Are Set Out, How Made and Where Used (William Fairham)",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "GF-pg-24076-mairet-vegetable-dyes",
+    "title": "Vegetable Dyes: Being a Book of Recipes and Other Information Useful to the Dyer (Ethel M. Mairet)",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "GF-pg-26672-cockerell-bookbinding",
+    "title": "Bookbinding, and the Care of Books (Douglas Cockerell)",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "GF-pg-27286-runciman-gas-and-oil-engines",
+    "title": "Gas and Oil Engines, Simply Explained: An Elementary Instruction Book for Amateurs and Engine Attendants (Walter C. Runc",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "GF-pg-31630-todd-hand-loom-weaving",
+    "title": "Hand-Loom Weaving: A Manual for School and Home (Mattie Phipps Todd)",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "GF-pg-34114-thomssen-soap-making-manual",
+    "title": "Soap-Making Manual: A Practical Handbook on the Raw Materials, Their Manipulation, Analysis and Control in the Modern So",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "GF-pg-40411-binns-potters-craft",
+    "title": "The Potter's Craft: A Practical Guide for the Studio and Workshop (Charles F. Binns)",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "GF-pg-48179-manual-of-the-hand-lathe",
+    "title": "A Manual of the Hand Lathe (Egbert P. Watson)",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "GF-pg-53143-henleys-formulas",
+    "title": "Henley's Twentieth Century Formulas, Recipes and Processes (ed. Gardner D. Hiscox)",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "GF-pg-55266-danger-art-of-glass-blowing",
+    "title": "The Art of Glass-Blowing, or Plain Instructions for Making the Chemical and Philosophical Instruments Which Are Formed o",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "GF-pg-56601-procter-text-book-of-tanning",
+    "title": "A Text-book of Tanning: A Treatise on the Conversion of Skins into Leather, Both Practical and Theoretical (H. R. Procte",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "GF-pg-64281-white-how-to-make-pottery",
+    "title": "How to Make Pottery (Mary White)",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "GF-pg-70194-whitman-motor-car-principles",
+    "title": "Motor-Car Principles: The Gasoline Automobile (Roger B. Whitman)",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "GF-pg-71855-griffith-essentials-of-woodworking",
+    "title": "Essentials of Woodworking: A Textbook for Schools (Ira Samuel Griffith)",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "GF-pg-75990-roberts-rules-revised",
+    "title": "Robert's Rules of Order Revised, for Deliberative Assemblies (Henry M. Robert)",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "GF-pg-76925-elementary-lathe-practice",
+    "title": "Elementary lathe practice (T. J. Palmateer)",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "GF-pg-77246-safe-foundry-practice",
+    "title": "Safe Foundry Practice (Travelers Insurance Companies)",
+    "why": "edition not found in the pages read"
+   },
+   {
+    "id": "GF-pg-77619-cordage-and-cordage-hemp",
+    "title": "Cordage and Cordage Hemp and Fibres (T. Woodhouse and P. Kilgour)",
     "why": "edition not found in the pages read"
    },
    {
