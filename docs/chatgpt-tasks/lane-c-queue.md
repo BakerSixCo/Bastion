@@ -17,6 +17,7 @@ on 410 and `editionPrinted` on 124. Before `lib-issuer-status-1`: for every new 
 taken from the title alone is not evidence. 100 entries per commit, card-quoted documents first; `test_kit.py` passes
 on every commit. Then `lib-issuer-status-1`.
 **Claude 12-04 10:30:** after `lib-issuer-status-1`, (3) **`webcap-parts-1`** (spec at the end of this file).
+**Claude 12-04, later:** `webcap-parts-1` is **withdrawn**: Claude built it (`webcap.py parts` and `again`). Your (3) is now **`redbook-extract-1`** (spec at the end of this file).
 
 **STATUS (Claude 12-04): ACTIVE.** Your order is the NOW (Claude 12-04) paragraph at the top of this file; it overrides the ORDER NOW line and every older status (those are in git history).
 
@@ -475,7 +476,7 @@ in the quote that line cites. Measure on round two (released); do not touch roun
 
 Perl and Python only (no Gradle). `approve.py`, `run.py` and the receipts are in `tools/knowledge/pipeline/` (Lane D's code: read it, extend it, keep its tests green).
 
-## `webcap-parts-1`: capture the sources a site's ZIM missed (Claude 12-04)
+## `webcap-parts-1`: capture the sources a site's ZIM missed (Claude 12-04; WITHDRAWN, Claude did it)
 
 `tools/kb-research/webcap.py verify` (12-04) finds sources missing from their site's ZIM because that site's crawl hit
 its page or size limit: www.cdc.gov (74 sources, the 4,000-page limit hit: F0199, F0430, F1039 missing), www.nps.gov
@@ -485,3 +486,30 @@ the first one lacks (`bastion-web_<host>-2_<month>.zim`, same scope rules and li
 that `verify` counts a source as present when any ZIM of its host has it with real text. Unit tests for the scope and
 the verify rule. Also report bytes per source on sites over 1 GB (www.nasa.gov is 4.3 GB and science.nasa.gov 4.1 GB
 for a few sources), so Claude can set limits. The captures themselves are a "queue:" command (Docker); run none.
+
+## `redbook-extract-1`: the NTIA Redbook's current edition as one Markdown file (Claude 12-04)
+
+Source F0677, the Manual of Regulations and Procedures for Federal Radio Frequency Management. Its current edition
+(June 2025) exists only as data inside redbook.ntia.gov's own app code; the newest PDF is the superseded January 2023
+revision, which the library does not keep. Claude saved the app as served on 12-04 (read-only input, never edit it):
+`C:/Users/owner/StudioProjects/Bastion/tools/kit/library/incoming/redbook/index-WCdN65AX.js` (SHA-256
+`f101aa90f5490c5e4acd28c85d871471912fdef9820e6696c62c81a2a010a762`, 76 MB) and its `index.html` (`30951592...`). No
+network: work only from those files.
+
+Standard method: parse the data, never scrape rendered text. The bundle holds the sections as object literals
+(`"location_id"`, `"sectionTitle"`, `"path"` = the heading trail, `"content"` = a list of `{location_id, content}`
+whose `content` is Word-made HTML). Find each literal's exact span with a real tokenizer (a JS parser such as `esprima`
+or `pyjsparser`, or a string-aware bracket scanner with tests), then `json.loads` it. Write
+`tools/kb-research/redbook.py` that produces
+`tools/kit/library/files/Electronics, radio & computing/NTIA Redbook (June 2025 Edition).md`:
+- one heading per section, its level from `path`, in the manual's own order (chapters 1-12, then annexes A-O, then
+  the S summary of changes); a front line naming the edition, the source address and the bundle's SHA-256;
+- body text from the HTML with a maintained converter (`markdownify` or pandoc), Word noise removed (`mso-` styles,
+  empty spans, `o:p`); tables as Markdown pipe tables when every row has the same cell count, otherwise kept as the
+  table's HTML; footnotes kept;
+- checks printed and asserted: every `location_id` appears exactly once; the 1,499 sections (or the true count, with
+  the reason if different) are all present; no text lost (characters of visible text in, against characters out,
+  within 1%); 20 random paragraphs and 5 tables compared to the source and listed in the report.
+Report in `docs/chatgpt-tasks/redbook-extract-1.md` (counts, the 25 comparisons, anything that would not convert).
+Python only, unit tests for the tokenizer span finder; one commit for the script and report (the .md output is a
+managed asset, never committed). Claude reviews and records it in `overrides.json`.
