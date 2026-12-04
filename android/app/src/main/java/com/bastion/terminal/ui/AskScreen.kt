@@ -107,7 +107,7 @@ fun AskScreen(
         item {
             Card {
                 Text(
-                    aiIntro(aiState) + "\n" + zimIntro(zimState),
+                    listOfNotNull(aiIntro(aiState), zimIntro(zimState)).joinToString("\n"),
                     Modifier.padding(12.dp),
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
@@ -224,25 +224,21 @@ fun AskScreen(
     }
 }
 
-private fun zimIntro(z: ZimState): String = when (z) {
-    is ZimState.Ready -> {
-        // Sources of truth (docs/library-plan.md): say plainly which references the AI may use.
-        val (used, unused) = z.zims.partition { SourceTier.forZim(it.file.ifEmpty { it.fileName }).usedForAnswers }
-        "Offline reference searched too: " +
-            used.joinToString { "“${it.title}” (${SourceTier.forZim(it.file.ifEmpty { it.fileName }).label})" } + "." +
-            (if (unused.isEmpty()) "" else " Not used for answers: " +
-                unused.joinToString { "“${it.title}” (${SourceTier.forZim(it.file.ifEmpty { it.fileName }).label.substringBefore(" —")})" } + ".")
-    }
+/**
+ * The offline reference's state, only when it needs saying (owner 12-03: the list of every reference and which ones
+ * answers may use took half the screen). A working reference says nothing; a missing or failed one is still shown.
+ */
+private fun zimIntro(z: ZimState): String? = when (z) {
+    is ZimState.Ready -> null
     is ZimState.Opening -> "Opening the offline reference…"
     is ZimState.Copying -> "Copying the offline reference into BASTION (see Settings)…"
     is ZimState.Failed -> "Offline reference unavailable: ${z.reason}"
-    is ZimState.NoZim -> "No offline reference (ZIM) added — add one in Settings to search Wikipedia-style content."
+    is ZimState.NoZim -> "No offline reference (ZIM) added: add one in Settings."
 }
 
-/** Ask's intro in release builds, which write no answers of their own (card-first; AiAnswerPolicy). */
+/** Ask's only note in release builds (owner 12-03: one line, a warning, nothing about how Ask works). */
 internal const val RELEASE_ASK_INTRO =
-    "Ask shows a verified answer when one matches your question, and always the matching passages from your library " +
-        "and references, which you can open. It never writes answers of its own. Nothing leaves this phone."
+    "Confirm with a doctor or specialist if one is available. If not, check the original source."
 
 private fun aiIntro(s: AiState): String = if (!com.bastion.terminal.ai.AiAnswerPolicy.generationAllowed) RELEASE_ASK_INTRO else when (s) {
     is AiState.NoModel ->

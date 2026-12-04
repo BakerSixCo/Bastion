@@ -35,7 +35,19 @@ class ScreenTourFixesTest {
         val ask = ui.resolve("AskScreen.kt").readText()
         assertTrue("intro", "if (!com.bastion.terminal.ai.AiAnswerPolicy.generationAllowed) RELEASE_ASK_INTRO" in ask)
         assertTrue("sources header", "if (com.bastion.terminal.ai.AiAnswerPolicy.generationAllowed) \"Sources" in ask)
-        assertTrue("no promise in release text", "AI" !in RELEASE_ASK_INTRO.replace("answers of its own", ""))
+        assertTrue("no promise in release text", "AI" !in RELEASE_ASK_INTRO)
+    }
+
+    @Test
+    fun askOpensWithOneShortWarning() {
+        // Owner 12-03: the intro and the reference list took half the screen. One line: confirm with a doctor or
+        // specialist, otherwise the original source. A working reference adds nothing; a broken one is still shown.
+        assertTrue("doctor" in RELEASE_ASK_INTRO && "original source" in RELEASE_ASK_INTRO)
+        assertTrue("one short line", RELEASE_ASK_INTRO.length <= 100 && "\n" !in RELEASE_ASK_INTRO)
+        val ask = ui.resolve("AskScreen.kt").readText()
+        assertTrue("a ready reference says nothing", "is ZimState.Ready -> null" in ask)
+        assertTrue("no reference list", "Not used for answers" !in ask && "searched too" !in ask)
+        assertTrue("a missing reference is still said", "is ZimState.NoZim ->" in ask && "is ZimState.Failed ->" in ask)
     }
 
     @Test
