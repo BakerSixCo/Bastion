@@ -7,11 +7,351 @@
    ],
    "why": "The English guide. The finder picked the French translation (NIST.SP.1300.fre.pdf), which scores the same."
   },
+  "C0022": {
+   "files": [
+    "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp1/CPB1_WEB.pdf",
+    "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp2/CPB2_WEB.pdf",
+    "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp3/CPB3_WEB.pdf",
+    "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp4/CPB4_WEB.pdf",
+    "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp5/CPB5_WEB.pdf",
+    "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp6/CPB6_WEB.pdf",
+    "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp7/CPB7_WEB.pdf",
+    "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp8/CPB8_WEB.pdf",
+    "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp9/CPB9_WEB.pdf",
+    "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp10/CPB10_WEB.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read file first page): Title page of CPB1_WEB.pdf reads 'Atlantic Coast: Eastport, Maine to Cape Cod ... 2026 (56th) Edition'. HEAD on cp1..cp10/CPBn_WEB.pdf all 200 application/pdf, 5-10 MB each; the landing page's volume map is script-driven so links are not in its HTML. Pick regional volumes per the offline note; edition varies per volume.",
+   "edition": "Volume 1: '2026 (56th) Edition ... includes all previously published corrections' (title page); editions differ by volume; all ten full-book files last modified 30 Nov 2026 (weekly-corrected web books"
+  },
+  "C0028": {
+   "drop": "File finder 2026-12-04 (batch 4): Not a usable stand-alone reference: read alone it misleads (a refuge it does not mention is not closed; the rest of part 32 still applies), and every yearly rule supersedes parts of it. Replace with a new source '50 CFR part 32 - Refuge-specific hunting and fishing regulations' from GovInfo's annual CFR once the 2026 edition (which includes this rule) is posted; until then, if a hunting pack needs it, the 2025 edition plus this rule's GovInfo PDF together are the current law. Either way, refuge rules apply together with state regulations and the refuge's own hunt brochure, which the library must say."
+  },
+  "C0031": {
+   "files": [
+    "https://www.aphis.usda.gov/sites/default/files/usda-livestock-preparedness-fact-sheet.pdf"
+   ],
+   "names": [
+    "USDA Preparedness Fact Sheet: Do YOU Have a Plan for Your Livestock Should Disaster Strike? (October 2016)"
+   ],
+   "why": "File finder 2026-12-04 (batch 4): ",
+   "edition": "Fact sheet dated October 2016 on its face (PDF created 2016-10-06); it is the USDA livestock fact sheet linked from the APHIS page, which was last modified July 30, 2025."
+  },
+  "C0038": {
+   "files": [],
+   "web": "https://research.fs.usda.gov/managingland/forestmanagement/silviculture",
+   "why": "File finder 2026-12-04 (read publisher page): Forest Service R&D HTML topic page (Managing the Land > Forest Management > Silviculture) describing silviculture research and featured projects; no PDFs on the page.",
+   "edition": "Last updated July 29, 2022"
+  },
+  "C0041": {
+   "files": [
+    "https://jts.health.mil/assets/docs/cpgs/CPG_Index.pdf",
+    "https://jts.health.mil/assets/docs/cpgs/Zip_of_Current_JTS_CPGs_A-H.zip",
+    "https://jts.health.mil/assets/docs/cpgs/Zip_of_Current_JTS_CPGs_I-Z.zip"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): JTS CPG page offers 'Complete Zip of Current JTS CPGs (A-H)' and '(I-Z)' plus the CPG Index PDF; individual CPG PDFs are under /assets/docs/cpgs/ (e.g. Dental_CPG_V1_16-11-26.pdf). Subset selection (professional-only) should be made from the zips.",
+   "edition": "Live index; 'Complete Zip of Current JTS CPGs' A-H (74 MB) and I-Z (88 MB) and CPG_Index.pdf last modified 3 Dec 2026"
+  },
+  "C0059": {
+   "files": [],
+   "web": "https://science.nasa.gov/learn/resources/",
+   "why": "File finder 2026-12-04 (read publisher page): NASA Science Activation 'Learning Resources' page: HTML link lists (Collections, Connections, Project Resources, Other NASA Resources); one PDF (citizen-science resources list). Content is web pages; third-party media need item-level clearance per the licence note.",
+   "edition": "Page Last Updated: Feb 13, 2026"
+  },
+  "C0065": {
+   "files": [
+    "https://www.epa.gov/system/files/documents/2025-10/250916-iac-sw_508c.pdf",
+    "https://www.epa.gov/system/files/documents/2025-10/250916-iac-distsys_508c.pdf",
+    "https://www.epa.gov/system/files/documents/2024-09/240909_cybersecurityiac_fillable_508c.pdf",
+    "https://www.epa.gov/system/files/documents/2022-03/220218-incident-action-checklist-wildfires.pdf",
+    "https://www.epa.gov/sites/default/files/2019-11/documents/191126-incidentactionchecklist-po-form_508c.pdf",
+    "https://www.epa.gov/sites/default/files/2020-03/documents/pandemic_iac_final_032620_508_fillable_0.pdf",
+    "https://www.epa.gov/sites/default/files/2017-11/documents/171030-incidentactionchecklist-hab-form_508c.pdf",
+    "https://www.epa.gov/system/files/documents/2021-10/incident-action-checklist-extremecold_508c-final.pdf",
+    "https://www.epa.gov/system/files/documents/2021-10/incident-action-checklist-earthquakes_508c-final.pdf",
+    "https://www.epa.gov/system/files/documents/2021-10/incident-action-checklist-drought_508c-final.pdf",
+    "https://www.epa.gov/system/files/documents/2021-10/incident-action-checklist-extremeheat_508c-final.pdf",
+    "https://www.epa.gov/system/files/documents/2021-10/incident-action-checklist-flooding_508c-final.pdf",
+    "https://www.epa.gov/system/files/documents/2021-10/incident-action-checklist-hurricanes_508c-final.pdf",
+    "https://www.epa.gov/system/files/documents/2021-10/incident-action-checklist-tornado_508c-final.pdf",
+    "https://www.epa.gov/system/files/documents/2021-10/incident-action-checklist-tsunami_508c-final.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): /waterresilience is an HTML hub with no PDFs; the operator checklists the offline note asks for are the 15 'Incident Action Checklists for Water Utilities' listed with dates and EPA numbers on /waterutilityresponse/incident-action-checklists-water-utilities. Landing hub can be captured as web in addition.",
+   "edition": "Landing page last updated November 2, 2026; checklists dated 01/2015 to 11/2025 (e.g. Source Water Contamination 817-F-25-005, 11/2025)"
+  },
+  "F0010": {
+   "files": [
+    "https://learning-media.allogy.com/api/v1/pdf/99629399-ee04-4359-97a1-67ef557f1520/contents"
+   ],
+   "why": "File finder 2026-12-04 (read file first page): PDF (302 KB) first page: 'Tactical Combat Casualty Care (TCCC) Guidelines 01 May 2026', red text marks 2026 changes; it is the 'READ FULL PDF' link on the JTS/CoTCCC Allogy book page. No JTS-hosted copy found. No restriction notice on page 1; the PDF carries permission encryption (AESV2) but opens without a password.",
+   "edition": "Tactical Combat Casualty Care (TCCC) Guidelines, 01 May 2026"
+  },
+  "F0011": {
+   "drop": "The Army replaced the file with a placeholder (read 2026-12-03): STP 8-68W13-SM-TG of 6 March 2025 is 'currently unavailable' because its tasks are out of date, until a revised STP is posted. Re-check later."
+  },
+  "F0058": {
+   "files": [
+    "https://champ.usuhs.edu/sites/default/files/media/documents/champ_whec_ehi_cpg.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read file first page): Cover: 'JUNE 2024 Clinical Practice Guideline for the Prevention, Diagnosis, and Management of Exertional Heat Illness ... Army Heat Center and CHAMP WHEC'; 10.3 MB on USU's own CHAMP host (federal university). HPRC page has no PDF link.",
+   "edition": "JUNE 2024 (cover); file revised 19 Aug 2025 (matches HPRC 'published August 19, 2025')"
+  },
+  "F0075": {
+   "files": [
+    "https://www.epa.gov/sites/default/files/2015-01/documents/rmpp_6thed_final_lowresopt.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): EPA 'Pesticide Poisoning Handbook - Complete Document' page links this single PDF (13.93 MB) as the full 6th edition; too large to read its first page here.",
+   "edition": "6th edition (complete document; EPA page last updated August 31, 2026)"
+  },
+  "F0085": {
+   "files": [],
+   "web": "https://remm.hhs.gov/radtriage.htm",
+   "why": "File finder 2026-12-04 (read publisher page): REMM 'Triage Guidelines Including Radiation Triage Guidelines' index; links startadult.htm, startpediatric.htm (JumpSTART), salttriage.htm, triagetool_intro.htm and triagetool5.htm (Scarce Resources Triage Tool). Capture these pages one level deep with their small PDFs.",
+   "edition": "No date shown on the page"
+  },
+  "F0087": {
+   "files": [
+    "https://hhs.iowa.gov/media/198/download"
+   ],
+   "names": [
+    "National Model EMS Clinical Guidelines, Version 3.0 (March 2022)"
+   ],
+   "why": "Version 3.0 (March 2022) is the current edition (ems.gov links it; no newer one found 2026-12-04). NASEMSO's own address (nasemso.org/wp-content/...2022.pdf) now answers 403 and its site moved; Iowa HHS hosts the same edition. The cover invites system medical directors to 'harvest content'. Appendix IX is the 2022 ACS National Guideline for the Field Triage of Injured Patients, included with ACS's permission."
+  },
+  "F0102": {
+   "files": [
+    "https://jts.health.mil/assets/docs/forms/Complete_zip_of_Forms.zip"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): JTS forms page links 'Comple[te] Zip of Current JTS Forms' at this URL plus single forms (JTS_Burn_Resuscitation_Worksheet.pdf, ADULT/PEDIATRIC_LUND_BROWDER..., PCC_Nursing_Care_Tracker.pdf, Form_151 Whole Blood checklist, DD_3019_Resuscitation_Record.pdf, T-MACE_9.5_JTS_29_OCT_2026.pdf).",
+   "edition": "Zip last modified 30 Oct 2026 (15.8 MB); T-MACE 9.5 29 OCT 2026; MASCAL V16 01MAR25"
+  },
+  "F0109": {
+   "files": [
+    "https://www.govinfo.gov/content/pkg/GOVPUB-HE20-PURL-gpo20582/pdf/GOVPUB-HE20-PURL-gpo20582.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read file first page): Title page: 'The Ship's Medicine Chest and Medical Aid at Sea ... Office of the Surgeon General 2003 Edition ... DHHS Publication No. (PHS) 03-2024'; single 2.9 MB PDF (about 410 pages) on govinfo.",
+   "edition": "2003 Edition, DHHS Publication No. (PHS) 03-2024, Revised 2003"
+  },
+  "F0110": {
+   "drop": "All rights reserved (pre-2016 WHO, not CC); free to read but passing copies on needs WHO Press permission. Replacement: F0109 The Ship's Medicine Chest and Medical Aid at Sea (US PHS, public domain). If WHO permission is obtained, the file is https://iris.who.int/bitstreams/d834ff4a-6e90-4812-b2b1-b89785c30c35/download"
+  },
+  "F0113": {
+   "files": [
+    "https://www.health.qld.gov.au/__data/assets/pdf_file/0022/1447051/PCCM_full.pdf"
+   ],
+   "names": [
+    "Primary Clinical Care Manual, 12th edition 2025, v1.03 (includes updates as of July 2026), Queensland Health and RFDS (Queensland Section)"
+   ],
+   "why": "File finder 2026-12-04 (batch 4): Offline copy and passing it on are allowed for non-commercial use with attribution (BASTION is GPL, not for sale); put it on the licensing watchlist (NC). Australian clinical practice (drug names, scheduling, retrieval services) - label the jurisdiction.",
+   "edition": "12th edition 2025, v1.03 'includes updates as of July 2026' (page 'Last updated: 21 July 2026'; update notice 21/07/2026). Supersedes the 11th edition (2022) named in the hint."
+  },
+  "F0118": {
+   "files": [
+    "https://assets.publishing.service.gov.uk/media/6196386dd3bf7f054f43e02d/Greenbook-cover-Nov21.pdf",
+    "https://assets.publishing.service.gov.uk/media/5ff49153d3bf7f65de80157d/Greenbook_chapter_1_Jan21.pdf",
+    "https://assets.publishing.service.gov.uk/media/6908d79fef26c341988b25f0/Green_Book_on_immunisation_Ch2_Consent_27_10_25.pdf",
+    "https://assets.publishing.service.gov.uk/media/5a7f08e3e5274a2e8ab49c03/Green_Book_Chapter_3_v3_0W.pdf",
+    "https://assets.publishing.service.gov.uk/media/5a7afc62e5274a34770e88e5/Green-Book-Chapter-4.pdf",
+    "https://assets.publishing.service.gov.uk/media/5a7b4b7de5274a34770eaba9/Green-Book-Chapter-5.pdf",
+    "https://assets.publishing.service.gov.uk/media/5a82ce28e5274a2e8ab5970f/Greenbook_chapter_6.pdf",
+    "https://assets.publishing.service.gov.uk/media/5e18a52940f0b65dc1918763/Greenbook_chapter_7_Immunsing_immunosupressed.pdf",
+    "https://assets.publishing.service.gov.uk/media/686d5f2cfe1a249e937cbe53/Green_Book_chapter_8_28May25.pdf",
+    "https://assets.publishing.service.gov.uk/media/5a7b44fae5274a34770ea907/Green-Book-Chapter-9.pdf",
+    "https://assets.publishing.service.gov.uk/media/5a80805ee5274a2e87dba2b7/Green_Book_Chapter_10.pdf",
+    "https://assets.publishing.service.gov.uk/media/69cbb5ef8017673ffec0f313/Green-book-chapter-11-immunisation-schedules_30_03_26.pdf",
+    "https://assets.publishing.service.gov.uk/media/5a7abc09e5274a319e77a5b9/Green-Book-Chapter-12.pdf",
+    "https://assets.publishing.service.gov.uk/media/5a7ffd4b40f0b62305b88819/Green_Book_Chapter_13.pdf",
+    "https://assets.publishing.service.gov.uk/media/6aaa9e19086ce7c57b818597/Green_Book_of_Immunisation_COVID-19__14a_10_9_26.pdf",
+    "https://assets.publishing.service.gov.uk/media/683d87d481deb72cce2680a4/Diphtheria-green_book-chapter-15-30-05-2025.pdf",
+    "https://assets.publishing.service.gov.uk/media/684ff21577c424182b0c4e66/Green_book_chapter_gonorrhoea_16June2025.pdf",
+    "https://assets.publishing.service.gov.uk/media/69b8291de2719934bb53a2e2/Green-book-chapter-Haemophilus_influenzae_type_b__Hib__4_3_26.pdf",
+    "https://assets.publishing.service.gov.uk/media/6ad9e6f59223b6191dab32cd/GB-hepatitis-A-24-08-26.pdf",
+    "https://assets.publishing.service.gov.uk/media/699c8d35e1c6bad1576fbc01/Green-book-on-immunisation-hepatitis-B-chapter_-_05022026.pdf",
+    "https://assets.publishing.service.gov.uk/media/649032b6b32b9e000ca969a7/HPV-green-book-chapter-18a-June-2023.pdf",
+    "https://assets.publishing.service.gov.uk/media/6a8f08eddf4246cf45e46591/Green_Book_Influenza_25_08_2026.pdf",
+    "https://assets.publishing.service.gov.uk/media/69dcf3806b695d635c34dccc/UKHSA_Green_Book_on_Measles_2_4_26.pdf",
+    "https://assets.publishing.service.gov.uk/media/6ae0c369e4367e5c8b0467ae/Meningococcal-green_book_chapter-22-10-26.pdf",
+    "https://assets.publishing.service.gov.uk/media/69dcf5cbd3e08b8871b6663b/UKHSA_Green_Book_on_Mumps_2_4_26__002_.pdf",
+    "https://assets.publishing.service.gov.uk/media/69457d4a033693d5d50eb84f/Green-book-chapter-Pertussis-19_12_25.pdf",
+    "https://assets.publishing.service.gov.uk/media/6ae847aeec36e258a19984ea/Green_Book_chapter_Pneumococcal_16-10-26.pdf",
+    "https://assets.publishing.service.gov.uk/media/683da0a5a9b2749a8095e04f/Green-Book-Chapter-26-Polio-updated-02-June-2025.pdf",
+    "https://assets.publishing.service.gov.uk/media/647073aac38c550012342bea/Rabies-green-book-chapter-27-May-2023.pdf",
+    "https://assets.publishing.service.gov.uk/media/6a2015a4730aece621f09866/Green_Book_RSV_20260603.pdf",
+    "https://assets.publishing.service.gov.uk/media/5a80848aed915d74e622eea8/Green_Book_Chapter_27b_v3_0.pdf",
+    "https://assets.publishing.service.gov.uk/media/5a7484e4e5274a7f99028d58/Green_Book_Chapter_27b_PATCH_v2_1.pdf",
+    "https://assets.publishing.service.gov.uk/media/69dceebddaa863aa5db66628/UKHSA_Green_Book_chapter_Rubella_7_4_26__002_.pdf",
+    "https://assets.publishing.service.gov.uk/media/689cba1b1c63de6de5bb12a9/Green-book-chapter-Shingles_12_8_24.pdf",
+    "https://assets.publishing.service.gov.uk/media/68483ced944a600f13bcb899/Green-Book-chapter-29_Smallpox-and-mpox_6June2025.pdf",
+    "https://assets.publishing.service.gov.uk/media/683dceaa81deb72cce2680fc/Tetanus-green_book-chapter-30-02-06-25.pdf",
+    "https://assets.publishing.service.gov.uk/media/5b645a2140f0b66875559e93/_Greenbook_chapter_32_Tuberculosis_.pdf",
+    "https://assets.publishing.service.gov.uk/media/6200fd088fa8f538921d1edf/Greenbook-chapter-33-4Feb22.pdf",
+    "https://assets.publishing.service.gov.uk/media/69dcf8bc07ec95cc3e9894b2/UKHSA_Green_Book_on_Varicella_7_4_26__002_.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): GOV.UK collection page and each chapter's publication record (GOV.UK content API) give one PDF per chapter on assets.publishing.service.gov.uk, in collection order (cover, Part 1 ch 1-12, Part 2 diseases A-Z; rotavirus has a 2015 update patch). Six travel chapters (chikungunya, cholera, dengue, Japanese encephalitis, tick-borne encephalitis, yellow fever) now link to UKHSA's travel-chapter PDFs on TravelHealthPro (NaTHNaC, '© Crown Copyright'); OGL v3 is stated for the GOV.UK chapters. Six travel chapters now on TravelHealthPro (Crown copyright, OGL not stated) are left out.",
+   "edition": "Living collection, last updated 1 December 2026; chapter dates from 2013 (ch 3-5, 9, 12) to 1 Dec 2026 (chikungunya)"
+  },
+  "F0126": {
+   "files": [
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/diabetes/VADOD-Diabetes-CPG_Final_508.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/diabetes/VADOD-Diabetes-CPG-Provider-Summary_final_508.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/diabetes/VADOD-Diabetes-CPG-Quick-Reference-Guide_final_508.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/diabetes/VADOD-Diabetes-CPG-Patient-Summary_final_508.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): Guideline page lists 'DM Full Guideline (2023)', 'DM Provider Summary (2023)', 'DM Quick Reference Guide (2023)' (tooltip 'DM Pocket Card') and 'DM Patient Summary (2023)'; all four return 200 PDF on www.healthquality.va.gov (the www.va.gov/HEALTHQUALITY path 404s). Webinar slides and the 2024 journal manuscript were left out.",
+   "edition": "Management of Type 2 Diabetes Mellitus (2023); page last updated September 10, 2026"
+  },
+  "F0130": {
+   "files": [
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/asthma/Asthma-CPG_2025-Guideline_final_20250528.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/asthma/Asthma-CPG_2025-Pocket-Card_final_20250324.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/ckd/CKD-CPG_2025-Guideline_final_20250509.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/ckd/CKD-CPG_2025-Pocket-Card_final_20250515.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/copd/COPD-CPG_2026-CPG_final_20261007.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/copd/COPD-CPG_2026-Pocket-Card_final_20261007.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/htn/HTN-CPG_2026-Guideline_final_20261027.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/htn/HTN-CPG_2026-Pocket-Card_final_20260903.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/insomnia/I-OSA-CPG_2025-Guideline_final_20250915.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/insomnia/I-OSA-2025-Pocket-Card_final_20250205.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/lipids/Lipids-CPG_2025-Guideline_final_20260106.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/lipids/Lipids-CPG_2025-Pocket-Card_final_20251217.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/OA/Osteoarthritis-CPG_2026-Guideline_final_20260618.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/obesity/OBE-CPG_2025-Guideline_final_20251105.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/obesity/OBE-CPG_2025-Pocket-Card_final_20251105.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/tinnitus/VADOD-CPG-Tinnitus-Full-CPG-2024_Final_508.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/tobacco/Tobacco-Cessation-CPG_2026-Guideline_final_20260109.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/tobacco/Tobacco-Cessation-CPG_2026-Pocket-Card_final_20260109.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/MH/bd/VA-DOD-CPG-BD-Full-CPGFinal508.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/MH/bd/Bipolar-pocket-card-508.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/MH/mdd/VADODMDDCPGFinal508.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/MH/mdd/VADODMDDCPG_PocketCard_Final_508_updated.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/MH/ptsd/VA-DoD-CPG-PTSD-Full-CPG-Edited-111624-V5-81825.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/MH/ptsd/PTSD-pocket-card-508.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/MH/scz/VA-DOD-CPG-Schizophrenia-CPG_Finalv231924.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/MH/scz/Schizophrenia-pocket-card-508.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/MH/srb/VADOD-CPG-Suicide-Risk-Full-CPG-2024_Final_508.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/MH/srb/VADOD-CPG-Suicide-Risk-Pocket-Card-2024_Final_508.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/MH/sud/VA-DoD-SUD-CPG_Final_for-508_v3.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/MH/sud/VADODSUDCPGPocketCard.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/MR/cmi/VADODCMICPG508.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/MR/cmi/VADODCMICPGPocketCardFinal508.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/Pain/cot/VADODOpioidsCPG.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/Pain/cot/VADODOpioidsCPGPocketCard.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/pain/headache/VA-DOD-CPG-Headache-Full-CPG.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/pain/headache/VA-DOD-CPG-Headache-Pocket-Card.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/Pain/lbp/VADODLBPCPGFinal508.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/Pain/lbp/VADODLBPCPGPocketCardFinal508.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/Rehab/amp/LLA-CPG_2024-Guideline_final_20250110.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/Rehab/amp/LLA-CPG_2024-Pocket-Card_final_20250110.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/Rehab/mtbi/VADODmTBICPGFinal508.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/Rehab/mtbi/VADODmTBICPGPocketCardFinal508.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/Rehab/stroke/VADOD-2024-Stroke-Rehab-CPG-Full-CPG_final_508.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/Rehab/stroke/VADOD-2024-CPG-Stroke-Rehab-Pocket-Card_508_updated-062124.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/Rehab/ULA/VADODULACPG_Final_508.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/Rehab/ULA/VADODULACPG_pocketcard_mgmtula_final_508.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/WH/menopause/Menopause-CPG_2026-Guideline_v1_20260930.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/WH/menopause/Menopause-CPG_2026-Pocket-Card_20260910.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/WRC/PIP/PIP-CPG_2026-Guideline_Final_20261020.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/WRC/PIP/PIP-CPG_2026-Pocket-Card_Final_20261020.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): Read the index and each of the 28 guideline pages; listed the 'Full Guideline' and the 'Pocket Card' (or 'Quick Reference Guide' where no pocket card) for 26 guidelines, in index order by area; OA and Tinnitus have no pocket card. All 50 URLs HEAD 200. Diabetes (F0126) and Pregnancy (F0147) are left to their own entries.",
+   "edition": "Live index; per guideline: e.g. COPD 2026, HTN 2026, OA 2026, Tobacco 2026, Menopause 2026, PIP 2026, Asthma 2025, CKD 2025, Lipids 2025, Obesity 2025, Insomnia/OSA 2025, LLA 2025, Stroke 2024, Suicid"
+  },
+  "F0133": {
+   "drop": "WHO's page for the 2008 Model Formulary (9789241547659) links the 2010 children's formulary file (read 2026-12-03). To find: the 2008 file in WHO's IRIS repository."
+  },
+  "F0137": {
+   "files": [
+    "https://www.fda.gov/media/123805/download",
+    "https://www.fda.gov/media/72521/download",
+    "https://www.fda.gov/media/165311/download",
+    "https://www.fda.gov/media/141039/download",
+    "https://www.fda.gov/media/119947/download",
+    "https://www.fda.gov/media/93622/download",
+    "https://www.fda.gov/media/133025/download",
+    "https://www.fda.gov/media/135460/download"
+   ],
+   "web": "https://www.fda.gov/emergency-preparedness-and-response/mcm-legal-regulatory-and-policy-framework/expiration-dating-extension",
+   "why": "File finder 2026-12-04 (read publisher page): The page itself is HTML (SLEP described in text only); linked FDA files: doxycycline stockpile guidance (Apr 2019, media/123805, 14947612_Doxy.pdf), KI Tablets Shelf Life Extension guidance (Mar 2004, media/72521), doxycycline extension memos 2023/2020/2018/2015, civilian nerve-agent auto-injector expiry memo (Nov 2019, media/133025), HHS Tamiflu/Relenza stockpile update (Feb 2020, media/135460). 'Expiration Dates - Questions and Answers' is an HTML page (/drugs/pharmaceutical-quality-resources/",
+   "edition": "Content current as of 09/24/2026"
+  },
+  "F0147": {
+   "files": [
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/WH/up/VA-DOD-CPG-Pregnancy-Full-CPG_508.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/WH/up/VA-DOD-CPG-Pregnancy-Provider-Summary_final_508.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/WH/up/VA-DOD-CPG-Pregnancy-Quick-Reference-Guide_final_508.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/WH/up/VA-DOD-CPG-Pregnancy-Patient-Summary_final_508.pdf",
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/WH/up/2023-Pregnancy-Purplebook_19Jan2024.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): Guideline page lists Full Guideline, Clinician Summary, Quick Reference Guide, Patient Summary (2023) and 'Pregnancy Purple Book (2024)'; all HEAD 200 on www.healthquality.va.gov (Purple Book 8.2 MB).",
+   "edition": "Management of Pregnancy (2023); Purple Book (2024, file dated 19 Jan 2024); page last updated August 28, 2025"
+  },
+  "F0153": {
+   "files": [],
+   "web": "https://www.nidcr.nih.gov/health-info",
+   "why": "File finder 2026-12-04 (read publisher page): HTML index of 26 oral-health topics (Bruxism to Trigeminal Neuralgia); 'Publications' links to /health-info/publications ('Download online oral health publications'). Capture /health-info and /health-info/publications with their PDFs.",
+   "edition": "Live; no date shown"
+  },
+  "F0155": {
+   "files": [],
+   "web": "https://www.nimh.nih.gov/health/topics",
+   "why": "File finder 2026-12-04 (read publisher page): HTML index of mental-health topics linking per-topic pages; 'Brochures and Fact Sheets' at /health/publications ('Download, read, and order free NIMH brochures'). Capture both sections; no reprint statement shown on the index page.",
+   "edition": "Live; no date shown"
+  },
   "F0161": {
    "files": [
     "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/MH/mdd/VADODMDDCPGFinal508.pdf"
    ],
    "why": "'MDD Full Text (2022)' on the VA page. The finder picked a one-page webinar notice."
+  },
+  "F0163": {
+   "files": [
+    "https://library.samhsa.gov/sites/default/files/pep21-02-01-002.pdf",
+    "https://library.samhsa.gov/sites/default/files/sma15-4131.pdf"
+   ],
+   "why": "File finder 2026-12-04 (archive copy of page): library.samhsa.gov refuses scripts (403). Wayback copy of the TIP 63 product page (18 Nov 2026) shows 'Publication Date July 2021, Download TIP 63 ... Full Document (PDF 3.3 MB)' -> /sites/default/files/pep21-02-01-002.pdf; the TIP 45 product page's last good Wayback copy (9 Jul 2025) shows 'SMA15-4131, October 2015, Download TIP 45 (PDF 1.5 MB)' -> /sites/default/files/sma15-4131.pdf. The 2026 TIP 45 captures are 403, so TIP 45's current listing is not confirmed. NCBI Bookshelf mirrors both (NB",
+   "edition": "TIP 63: Publication ID PEP21-02-01-002, July 2021 (3.3 MB); TIP 45: SMA15-4131, October 2015 (1.5 MB; printed 2006, revised 2008-2015)"
+  },
+  "F0181": {
+   "files": [
+    "https://www.realfood.gov/documents/DGA.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read file first page): dietaryguidelines.gov links its 'new edition' to realfood.gov/documents/DGA.pdf; first pages read 'Dietary Guidelines for Americans 2025-2030' with the message from the HHS and USDA Secretaries. 3.4 MB. The cdn.realfood.gov address in the input gave no response. Contains Shutterstock photos (third-party notice).",
+   "edition": "Dietary Guidelines for Americans, 2025-2030 (file last modified 26 Oct 2026)"
+  },
+  "F0188": {
+   "web": "https://www.nia.nih.gov/health/",
+   "why": "NIA's health information is web pages (topics A-Z at /health/topics, articles under /health/); nia.nih.gov answers scripts 405, so the capture may need a person if zimit is refused too."
+  },
+  "F0192": {
+   "drop": "Free to read but all rights reserved; passing copies on needs PAHO permission (www.paho.org/permissions). No openly licensed replacement found; WHO TN 08 (F0204) is likewise all rights reserved. If permission is granted, the PAHO IRIS file is https://iris.paho.org/bitstream/handle/10665.2/31295/9789275319246-eng.pdf"
+  },
+  "F0195": {
+   "files": [
+    "https://www.fda.gov/media/71474/download",
+    "https://www.fda.gov/media/72973/download",
+    "https://www.fda.gov/media/76860/download"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): Orange Book page links 'Orange Book Annual Edition' (media/71474), 'Current Cumulative Supplement' (media/72973) and 'Orange Book Data Files compressed' (media/76860); HEAD Content-Disposition gives the edition/month in the filenames.",
+   "edition": "46th Annual Edition (file 'Orange Book 46th Annual.pdf', 13.6 MB); Cumulative Supplement obcs_2026_10.pdf; data files EOBZIP_2026_10.zip; page content current as of 11/13/2026"
+  },
+  "F0199": {
+   "files": [],
+   "web": "https://www.cdc.gov/global-water-sanitation-hygiene/about/about-safe-water-storage.html",
+   "why": "File finder 2026-12-04 (batch 4): Web pages only. Start zimit at the safe-water-storage page with a tight scope: depth 1, include only ^https://www\\.cdc\\.gov/global-water-sanitation-hygiene/about/about-(safe-water-storage|household-water-treatment)\\.html$ (or two --url seeds with --scopeType page). Do not crawl the rest of the Global WASH site.",
+   "edition": "CDC Global WASH web pages: 'Household Water Treatment' (page date Apr. 22, 2024; meta updated Mar 7, 2024, reviewed Apr 22, 2024) and 'Safe Water Storage' (updated Apr 17, 2024, reviewed Apr 22, 2024)"
+  },
+  "F0200": {
+   "files": [
+    "https://www.epa.gov/sites/default/files/2017-09/documents/emergency_disinfection_of_drinking_water_sept2017.pdf"
+   ],
+   "web": "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water",
+   "why": "File finder 2026-12-04 (read publisher page): The current guidance (bleach dose table for 6% and 8.25% bleach, 1 quart to 8 gallons) is on the HTML page itself, updated Feb 2026; its 'Print' link goes to /your-drinking-water/emergency-disinfection-drinking-water-june-2015, which links the Sept 2017 PDF (737 KB). Capture the page as the current text; keep the PDF only as the print version.",
+   "edition": "Web page last updated February 24, 2026; print version EPA 816-F-15-003, September 2017"
+  },
+  "F0204": {
+   "drop": "All rights reserved (pre-2016 WHO, no CC licence): free to read, passing copies on needs WHO permission. Replacements for the core topics: EPA Emergency Disinfection of Drinking Water (F0200) and other US federal WASH guidance. If WHO permission is obtained, the 15 PDFs are cdn.who.int/media/docs/default-source/wash-documents/who-tn-01-cleaning-and-disinfecting-wells.pdf ... who-tn-15-cleaning-wel"
+  },
+  "F0212": {
+   "drop": "Current edition is only on the registration-only Navy Doctrine Library. Fallback, clearly labelled superseded: FM 5-484 Multiservice Procedures for Well-Drilling Operations (1994), seen in search at UNT's web archive of armypubs (webarchive.library.unt.edu/web/20130213212857/http://armypubs.army.mil/doctrine/DR_pubs/dr_a/pdf/fm5_484.pdf) - not verified to be a PDF (HEAD returned an HTML wrapper)."
   },
   "F0216": {
    "files": [
@@ -19,6 +359,1088 @@
     "https://iris.who.int/server/api/core/bitstreams/fdf57590-d72f-4cad-8d57-f1448f964bca/content"
    ],
    "why": "Both publications the research names: the guidelines (9789240088740) and the sanitary inspection packages (9789240089006), each from its WHO page's Download button."
+  },
+  "F0223": {
+   "drop": "All rights reserved (1992 WHO, pre-CC): free to read, passing copies on needs WHO permission. No openly licensed later edition. If permission is obtained: https://iris.who.int/bitstreams/3f23ccf4-2ee8-44c5-a313-663a88697ea1/download"
+  },
+  "F0258": {
+   "files": [
+    "https://www.fda.gov/media/194741/download"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): Food Code 2026 page links 'FDA Food Code 2026' (PDF, 4.97 MB, 732 pages incl. annexes and summary of changes) at media/194741; HEAD filename fda-food-code-2026.pdf.",
+   "edition": "FDA Food Code 2026 (page content current as of 09/30/2026)"
+  },
+  "F0264": {
+   "files": [
+    "https://nchfp.uga.edu/papers/guide/INTRO_HomeCanrev0715.pdf",
+    "https://nchfp.uga.edu/papers/guide/GUIDE01_HomeCan_rev0715.pdf",
+    "https://nchfp.uga.edu/papers/guide/GUIDE02_HomeCan_rev0715.pdf",
+    "https://nchfp.uga.edu/papers/guide/GUIDE03_HomeCan_rev0715.pdf",
+    "https://nchfp.uga.edu/papers/guide/GUIDE04_HomeCan_rev0715.pdf",
+    "https://nchfp.uga.edu/papers/guide/GUIDE05_HomeCan_rev0715.pdf",
+    "https://nchfp.uga.edu/papers/guide/GUIDE06_HomeCan_rev0715.pdf",
+    "https://nchfp.uga.edu/papers/guide/GUIDE07_HomeCan_rev0715.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): NCHFP 'USDA Guide' category lists 'About the USDA Guide to Home Canning, 2015 revision' and entry pages for the Introduction and Guide Parts 1-7; each entry page links one PDF under /papers/guide/ (all HEAD 200, e.g. Part 1 3.8 MB). Reading order: Introduction, Parts 1-7.",
+   "edition": "2015 revision (files *_rev0715 = July 2015)"
+  },
+  "F0269": {
+   "files": [
+    "https://www.epa.gov/system/files/documents/2026-02/protectyourfamily_pamphlet_2026_3.pdf",
+    "https://www.epa.gov/system/files/documents/2026-02/protectyourfamily_pamphletsupplement_2026_0.pdf"
+   ],
+   "web": "https://www.epa.gov/lead",
+   "why": "File finder 2026-12-04 (read publisher page): /lead is an HTML section (Learn About Lead, Lead in Drinking Water, Lead in Soil, Lead in Air, RRP, abatement); the disclosure page links the 2026 pamphlet in portrait layout (1.4 MB), booklet layout (same content) and a supplement. Capture /lead/learn-about-lead, /lead/lead-drinking-water, /lead/lead-soil plus the two PDFs.",
+   "edition": "Lead section last updated November 12, 2026; 'Protect Your Family From Lead in Your Home' 2026 version (dust-lead levels effective Jan. 12, 2026; page updated November 5, 2026)"
+  },
+  "F0287": {
+   "web": "https://plants.sc.egov.usda.gov/",
+   "why": "plants.usda.gov now answers 301 to plants.sc.egov.usda.gov (checked 2026-12-04), which the crawl's scope left out, so warc2zim found no main page. A web application: what a crawl keeps of it is checked by verify."
+  },
+  "F0288": {
+   "drop": "Manual is sold (no free copy) and ADF&G web content is all rights reserved with republication prohibited without permission. No federal replacement identified; ask ADF&G/ATA for permission if wanted."
+  },
+  "F0289": {
+   "drop": "State copyright, republication prohibited without ADF&G permission. Request permission for the field-to-freezer page and field_dressing_big_game_gutless_method.pdf, or replace with US federal meat-handling guidance (USDA FSIS)."
+  },
+  "F0294": {
+   "drop": "ADF&G material is state copyright, republication prohibited without permission. The two USFWS leaflets hosted there are federal works and may be kept: https://www.adfg.alaska.gov/static/species/speciesinfo/polarbear/pdfs/polar_bear_safety_along_northeast_alaska_coast_usfws.pdf and https://www.adfg.alaska.gov/static/viewing/pdfs/polar_bear_viewing_best_practices_usfws.pdf ; otherwise replace with N"
+  },
+  "F0332": {
+   "files": [
+    "https://pubs.usgs.gov/gip/2005/15/gip-15.pdf"
+   ],
+   "why": "File finder 2026-12-04 (archive copy of page): pubs.usgs.gov refuses scripts (403); the Wayback copy of the record (13 Jun 2026) shows 'Series number 15 ... Year Published 2005 ... 31 p.' and links /gip/2005/15/gip-15.pdf (HEAD 200, 5.7 MB). No newer USGS Bay Area edition noted on the record.",
+   "edition": "General Information Product 15, 2005, 31 p. (ISBN 1411305418, DOI 10.3133/gip15)"
+  },
+  "F0366": {
+   "files": [
+    "https://training.fema.gov/emiweb/is/icsresource/assets/ics%20forms/nims%20ics%20forms%20booklet%20(v3).pdf",
+    "https://training.fema.gov/emiweb/is/icsresource/assets/ics%20review%20document.pdf",
+    "https://training.fema.gov/emiweb/is/icsresource/assets/glossary%20of%20related%20terms.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): ICS Resource Center main page links the ICS Review Document and Glossary; its ICS Forms section links 'NIMS ICS Forms Booklet (v3)' (all forms 201-225 in one file) plus single forms. The server redirects mixed-case paths to lower case; the lower-case URLs return 200 application/pdf. Job aids (e.g. 'Position Titles') are under /assets/ if wanted.",
+   "edition": "NIMS ICS Forms Booklet (v3), file 21 Jun 2019 (2.9 MB); ICS Review Document and Glossary files 28 Feb 2019; no dates on the pages"
+  },
+  "F0375": {
+   "files": [
+    "https://fs-prod-nwcg.s3.us-gov-west-1.amazonaws.com/s3fs-public/publication/pms438.pdf"
+   ],
+   "web": "https://www.nwcg.gov/publications/pms425-1",
+   "why": "File finder 2026-12-04 (archive copy of page): nwcg.gov refuses scripts (403). Wayback copies: PMS 425 page 'Date Jun 2021 ... Associated ... Fire Weather, PMS 425-1', content at /publications/pms425/nwcg-guide-to-fire-weather-forecasts-pms-425 (web); PMS 425-1 is a web publication with 12 chapter pages (/publications/pms425-1/1-basic-principles ... /12-fire-climate-regions); PMS 438 page 'Publication Type PDF ... Current Publication Date Aug 2016, NFES # 001976, 001977' linking the S3 PDF (HEAD 200, 766 KB). Capture both /publications/pms42",
+   "edition": "PMS 425-1 Fire Weather (web publication, June 2021); PMS 425 NWCG Guide to Fire Weather Forecasts, Jun 2021; PMS 438 Fire Weather Cloud Chart, Aug 2016 (NFES 001976, 001977)"
+  },
+  "F0385": {
+   "files": [
+    "https://www.weather.gov/media/owlie/SGJune6-11(1).pdf",
+    "https://www.weather.gov/media/owlie/cloud_chart.pdf",
+    "https://www.weather.gov/media/owlie/backcountry_lightning.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): NWS Owlie 'Publications/Brochures' page lists 'NWS Weather Field Spotter's Guide', 'Cloud Chart' and 'Lightning Safety for Backpackers and Campers' at these media URLs (Spanish versions also listed); HEAD 200 for all three.",
+   "edition": "Spotter's Field Guide (file name SGJune6-11; file 19 May 2017, 27.9 MB); Cloud Chart (file 16 Dec 2022, 9.1 MB); Lightning Safety for Backpackers and Campers (file 19 May 2017, 5.2 MB); no dates on th"
+  },
+  "F0386": {
+   "files": [
+    "https://www.weather.gov/media/safety/windchillchart3.pdf",
+    "https://www.weather.gov/media/safety/heat/2020-WBGT-Handout.pdf"
+   ],
+   "web": "https://www.weather.gov/safety/cold-wind-chill-chart",
+   "why": "File finder 2026-12-04 (read publisher page): Wind chill page gives the formula 'Wind chill (ºF) = 35.74 + 0.6215T - 35.75(V^0.16) + 0.4275T(V^0.16)' but no longer embeds the chart; the NWS chart PDF (/media/safety/windchillchart3.pdf, read: 'Wind Chill Chart ... Frostbite Times ... Effective 11/01/01') is still served. /safety/heat-index links heatindexchart-650.jpg and the WBGT handout; https://www.weather.gov/mfl/beaufort is a text table page. Capture all three pages plus the three files.",
+   "edition": "Pages undated; Wind Chill Chart 'Effective 11/01/01'; WBGT handout 2020"
+  },
+  "F0404": {
+   "files": [
+    "https://www.fda.gov/media/72510/download"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): Guidance page links /media/72510/download; HEAD: application/pdf, 40,894 bytes, filename Potassium-Iodide-as-a-Thyroid-Blocking-Agent-in-Radiation-Emergencies.pdf.",
+   "edition": "December 2001, Final Level 1 Guidance (Docket FDA-2000-D-1403)"
+  },
+  "F0405": {
+   "files": [
+    "https://www.fda.gov/media/84012/download",
+    "https://www.fda.gov/media/84019/download"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): Page is HTML (study abstracts, KI-in-drinks stability table); the dosing instructions are the two PDFs 'KI Solution (Liquid Form) using two 65 mg KI Tablets' (media/84012) and '... one 130 mg KI Tablet' (media/84019). Capture the page too.",
+   "edition": "Page content current as of 03/01/2022"
+  },
+  "F0417": {
+   "files": [],
+   "web": "https://wwwn.cdc.gov/TSP/MMG/MMGLanding.aspx",
+   "why": "File finder 2026-12-04 (archive copy of page): cdc.gov refuses scripts; Wayback copies (19 Nov and 3 Dec 2026) show the MMG landing with the CDC Web Archive banner and per-agent pages at MMGDetails.aspx?mmgid=...&toxid=... (HTML, no PDFs), and the ToxFAQs A-Z landing without an archive banner. Capture both trees; label the MMGs as archived/not updated (CHEMM is the maintained HHS alternative for acute chemical management).",
+   "edition": "MMGs: archived, 'Page last reviewed: June 24, 2014', banner 'archived for historical purposes and is no longer being updated'; ToxFAQs landing (https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsLanding.aspx) la"
+  },
+  "F0419": {
+   "files": [
+    "https://jts.health.mil/assets/docs/cpgs/CBRN_Injury_Part1_Initial_Response_08_Apr_2026_ID69_v1.2.pdf",
+    "https://jts.health.mil/assets/docs/cpgs/CBRN_Injury_Response_Part_2_Medical_Management_25_Mar_2022_ID69.pdf",
+    "https://jts.health.mil/assets/docs/cpgs/Inhalation_Injury_Toxic_and_Industrial_Chemical_Exposure_26_Jul_2016_ID25.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): JTS CPG index lists these three with the dates shown; all HEAD 200. The same series also has Part 3 Radiation/Nuclear (CBRN_3_20_Aug_2024_ID93_v1.3.pdf) and Part 4 Biological Casualties (CBRN_Part_4_..._27_Feb_2025_ID101.pdf) if wanted; all are also inside the C0041 zips.",
+   "edition": "Part 1 Initial Response, 31 Mar 2026 (file v1.2, 08 Apr 2026); Part 2 Medical Management of Chemical Agent Exposure, 23 Mar 2022; Inhalation Injury and TIC Exposure, 25 Jul 2016 (file 26 Jul 2016)"
+  },
+  "F0433": {
+   "files": [
+    "https://chemm.hhs.gov/media/mrigqkxy/prism-volume-1_strategic-guidance-second-edition.pdf",
+    "https://chemm.hhs.gov/media/1wbdrgyj/prism-volume-2_tactical-guidance-second-edition.pdf",
+    "https://chemm.hhs.gov/media/krthicoc/prism-volume-3__operational-guidance-second-edition.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read file first page): CHEMM PRISM page lists Vol 1 Strategic, Vol 2 Tactical, Vol 3 Operational Guidance, Second Edition (all HEAD 200). Vol 3 front matter: prepared by the University of Hertfordshire under BARDA contract HHSO100201500016C; 'distributed in accordance with the terms of the Creative Commons Attribution-Non-Commercial-ShareAlike 4.0 license' - not a US government work, so note CC BY-NC-SA 4.0 (non-commercial) on the licensing watchlist.",
+   "edition": "PRISM Guidance, Second Edition, Volumes 1-3 (2019 per ASPR TRACIE citation; CHEMM page updated 02 Sep 2026)"
+  },
+  "F0443": {
+   "drop": "The 5th edition PDF is marked 'COPYRIGHTED MATERIAL NO REPRODUCTION ALLOWED - PROPERTY OF QUICKSERIES PUBLISHING': it may not be kept or passed on (licence rule)."
+  },
+  "F0461": {
+   "files": [
+    "https://openknowledge.fao.org/bitstreams/8891202c-3914-460a-9a36-cdd5b9fc733a/download",
+    "https://openknowledge.fao.org/bitstreams/2019283b-6271-4b2e-82c0-19ac6256c591/download",
+    "https://openknowledge.fao.org/bitstreams/b601435e-9c03-4ca5-8927-9f712418ec38/download",
+    "https://openknowledge.fao.org/bitstreams/f7185dd1-d821-4b6e-bb34-48550d5a8941/download",
+    "https://openknowledge.fao.org/bitstreams/baa2daa1-6c63-4e55-92c5-9b243cf05ce4/download",
+    "https://openknowledge.fao.org/bitstreams/cecaae8f-e7fd-4204-82cf-b79c2cdb39f8/download"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): FAO Knowledge Repository records (read through its API) for 20.500.14283/CA1490EN ... CA1495EN: 'Seeds Toolkit - Module 1' ... 'Module 6' (Seed storage), issued 2018, edition 1, one English PDF each (ca1490en.pdf 10.9 MB, ca1491en 9.6, ca1492en 11.6, ca1493en 3.3, ca1494en 8.0, ca1495en 13.6 MB); the PDFs themselves refuse scripts (403). Rights field says only 'FAO'; a search snippet of Module 3's front matter: '©FAO, 2018', use permitted for non-commercial purposes with acknowledgement of FAO (",
+   "edition": "2018, first edition (FAO job numbers CA1490EN-CA1495EN; Module 6 ISBN 978-92-5-130954-4, 118 p.)"
+  },
+  "F0468": {
+   "files": [
+    "https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an50s10.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an25w01.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an49rfb01.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an35g09.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an12ac01.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an48ff09.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an46si09.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an47ff08.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an45ff07.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an01g01.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an44g14.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an43g13.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an41w04.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an42w05.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an37ff06.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/af38g10.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an40g12.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an39g11.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an36w03.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an34g08.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an32g06.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an31s08.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an33g07.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an30g05.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an29s07.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an28s06.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an26s05.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an24sa07.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an23sa06.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an19sa04.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an17sa03.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an18s03.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an21sa05.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an20g03.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an22s04.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an13ff02.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an16ff05-1.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an15ff04.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an14ff03.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an10sa01.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an11sa02.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an05rfb04.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an03rfb02.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an09s02.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an04rfb03.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an02w02.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/workingtrees/infosheets/WTInfoSheet-WindbreaksIncreaseCropYields.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/workingtrees/infosheets/WTInfoSheet-WindbreaksProtectLivestock.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/workingtrees/infosheets/WTInfoSheet-AgroforestryPlantSelection.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/workingtrees/infosheets/WTInfoSheet-LongTermAccess-Apr2020.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/workingtrees/infosheets/LeasingMgmtOptionsApr2020-508.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/workingtrees/infosheets/WTInfoSheet-WBSoilHealth.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/workingtrees/infosheets/WTInfoSheet-AlleyCroppingOptions.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/workingtrees/infosheets/WTInfoSheet-ACSoilHealth.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/workingtrees/infosheets/WTInfoSheet-AdaptRainIntensity.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/workingtrees/infosheets/WTInfoSheet_HelpPollinators.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/workingtrees/infosheets/WTInfoSheet-GreenInfrastructure.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/workingtrees/infosheets/WTInfoSheetCropPollinationJune2016.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/workingtrees/infosheets/WTInfoSheet-MultiFunctionalBuffer.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/workingtrees/infosheets/WTInfoSheet_WindbreaksDoMore.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/workingtrees/infosheets/WindbreaksOrganicFarmingMarch2014.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/workingtrees/infosheets/WTInfoSheet_EdiblesNFTP.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/workingtrees/infosheets/ConvertCRPSilvopastureMarch2014.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/workingtrees/infosheets/HeatStressCattleInfoSheetMay2013.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/workingtrees/infosheets/wb_info_050712v8.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/workingtrees/infosheets/WhatIsSilvopastureInfoSheetMay2013.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/workingtrees/infosheets/AgroforestryIncomeOpps08212012.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/workingtrees/infosheets/rb_info_050712v3.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/workingtrees/infosheets/WT_Info_forest_farming.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/workingtrees/infosheets/WT_Info_alley_cropping.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/workingtrees/infosheets/WhatIsAgroforestry07252014.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/workingtrees/brochures/WTPollinators.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/workingtrees/brochures/Working_Trees_Islands.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/workingtrees/brochures/wtw.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/workingtrees/brochures/wt4energy.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/workingtrees/brochures/wtc.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/workingtrees/brochures/wta.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/workingtrees/brochures/wtwq.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/workingtrees/brochures/wtl.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/workingtrees/brochures/livingsnowfenceforweb.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/workingtrees/brochures/wtlse.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/workingtrees/brochures/wts.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/vol28issue2.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/vol28issue1.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/IA-Vol27Issue2-508.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/IA-Vol27Issue1-508.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/IA-Vol26Issue1.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/IA-Vol25Issue2.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/IA-Vol25Issue3.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/IA-Vol24Issue2.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/IA-Vol25Issue1-WhyAF-Pt2.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/IA_vol23issue2_pollinators.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/IA_Vol23Issue3.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/IA-Vol24Issue1.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/IA_vol22issue2_interactive.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/IA_vol23issue1.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/volume22issue1_20130115.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/vol21issue1.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/vol20issue2.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/vol20issue1.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/vol19issue2.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/vol19issue1.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/vol18issue1.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/vol17issue1.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/vol17issue2.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/vol16issue2.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/vol16issue1.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/vol16issue3.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/vol15issue1.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/vol15issue2.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/vol15issue3.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/2005summer.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/2005winter.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/2004winterspring.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/2004summer.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/2003spring.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/2003summerfall.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/2003winter.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/2002fall.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/2002spring.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/2001spring.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/2001fallwinter.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/2001summer.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/2000fallwinter.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/2000summer.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/2000spring.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/1999summer.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/1999spring.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/1999fallwinter.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/1998summer.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/1998spring.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/1998fallwinter.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/1997spring.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/1997fall.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/1997summer.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/1997winter.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/1996fall.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/1996summer.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/1996winter.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/1996winterspring.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/1995summer.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/1995spring.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/1995fall.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/1994fall.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/1994spring.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/1994winter.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/1994summer.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/1993fall.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/1993summer.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/1993winter.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/1993winterspring.pdf",
+    "https://www.fs.usda.gov/nac/assets/documents/insideagroforestry/1992fall.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): NAC publications page lists sections Information Sheets (28 PDFs), Brochures (15), Inside Agroforestry (71), Agroforestry Notes (50), Research, More Publications. Listed here in page order: Agroforestry Notes, Working Trees information sheets and brochures (/workingtrees/), Inside Agroforestry; Spanish editions (-e.pdf, 'verano', _Spanish) left out. Spot HEAD checks returned 200 until the server rate-limited (429) - pace the downloads.",
+   "edition": "Living library; no page date; items 1992 to Inside Agroforestry Vol. 28 Issue 2"
+  },
+  "F0469": {
+   "files": [],
+   "web": "https://research.fs.usda.gov/silvics",
+   "why": "File finder 2026-12-04 (read publisher page): The Silvics site is HTML: per-species chapter pages (e.g. /silvics/balsam-fir, /silvics/douglas-fir, /silvics/amur-corktree) with an index at /silvics/species-chapters and /silvics/search?conifer_or_hardwood=conifer|hardwood; no PDF links on the home page. The site is the current edition being revised chapter by chapter, so capture it (all /silvics/ chapter pages) rather than the 1990 two-volume PDFs.",
+   "edition": "Living 2026 revision of Agriculture Handbook 654: '195 Online, 7 New, 39 Under Review, 50 In Progress' (counts on the page, Dec 2026); no page date"
+  },
+  "F0475": {
+   "files": [
+    "https://openknowledge.fao.org/bitstreams/73edfce9-c9a1-4814-b907-d86917967ed3/download"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): FAO Knowledge Repository record 20.500.14283/y5169e (read through its API): 'Small-scale poultry production - Technical guide', 2004, series FAO Animal Production and Health Manual, file y5169e.pdf (851 KB) plus the HTML edition at fao.org/4/y5169e. Licence per earlier review: (c) FAO 2004, reproduction for educational/non-commercial purposes authorised with acknowledgement.",
+   "edition": "2004, FAO Animal Production and Health Manual (edition 1; 120 p.)"
+  },
+  "F0480": {
+   "files": [
+    "https://www.aphis.usda.gov/sites/default/files/avian-influenza-factsheet.pdf",
+    "https://www.aphis.usda.gov/sites/default/files/hpai-know-the-signs-poster.pdf",
+    "https://www.aphis.usda.gov/sites/default/files/biosecurity-workbook.pdf"
+   ],
+   "names": [
+    "Factsheet: Avian influenza is here. Act now to help stop the spread (APHIS-26-015, March 2026)",
+    "Poster: Know the Signs of Illness (HPAI), 2026",
+    "Defend the Flock Biosecurity Workbook (posted July 2023)"
+   ],
+   "web": "https://www.aphis.usda.gov/livestock-poultry-disease/avian/defend-the-flock",
+   "why": "File finder 2026-12-04 (batch 4): Files are the factsheet, the signs poster and the workbook (the workbook is unlisted but not withdrawn; flag it 'older, not linked by APHIS now'). The current guidance text (biosecurity steps, signs of sickness) is web-only: capture the 'web' start page with prefix scope https://www.aphis.usda.gov/livestock-poultry-disease/avian/defend-the-flock/ only (about 8 pages). Skipped: Act Now poster (duplicates factsheet), educator kit, newsletter, toolkit ZIP, producer assessment summary.",
+   "edition": "Defend the Flock was rebuilt in autumn 2026: Resource Center last modified Oct 7, 2026; Biosecurity Basics Sep 29, 2026; How To Spot Sickness Sep 21, 2026. Factsheet APHIS-26-015 March 2026 (file Last-Modified 2026-05-04); poster file 2026-05-06; workbook file 2023-07-21 (no date printed in it)."
+  },
+  "F0481": {
+   "files": [
+    "https://www.fda.gov/media/193438/download"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): NCIMS model documents page's top entry '508ed_2025_pmo.pdf' (PDF 13 MB) links media/193438; HEAD 14,314,151 bytes, filename 508ed_2025_pmo.pdf.",
+   "edition": "2025 Revision (listed June 2026; page content current as of 07/13/2026)"
+  },
+  "F0485": {
+   "files": [
+    "https://www.govinfo.gov/content/pkg/CFR-2026-title9-vol2/pdf/CFR-2026-title9-vol2-chapIII.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read file first page): govinfo record CFR-2026-title9-vol2 (whole volume 4.5 MB); the Chapter III granule PDF (HEAD 200, 4.0 MB) contains 9 CFR Chapter III including 'PART 309--ANTE-MORTEM INSPECTION' and Part 310 (its first page starts with the tail of Chapter II, Part 206). eCFR is the continuously updated unofficial version if newer amendments matter.",
+   "edition": "Annual edition, Title 9 Volume 2, revised as of January 1, 2026 (govinfo date January 1, 2026)"
+  },
+  "F0489": {
+   "drop": "No licence stated; copyright stays with the authors/universities, so free to read but not cleared for redistribution. Ask SRAC (Mississippi State University) for permission to keep and share offline copies; if granted, the 242 PDFs are linked from https://srac.msstate.edu/FactSheets.html."
+  },
+  "F0494": {
+   "web": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/meat-fish/jerky",
+   "why": "A web page, no file (FSIS moved it from /meat/jerky to /meat-fish/jerky; read in the browser pane 2026-12-04)."
+  },
+  "F0503": {
+   "files": [
+    "https://www.realfood.gov/documents/DGA.pdf",
+    "https://www.realfood.gov/documents/Daily%20Serving%20Sizes.pdf"
+   ],
+   "names": [
+    "Dietary Guidelines for Americans, 2025-2030",
+    "Dietary Guidelines for Americans, 2025-2030 - Daily Serving Sizes"
+   ],
+   "why": "The guidelines themselves, from realfood.gov (cited by USDA). The finder's usda.gov page is an FNS child-nutrition memo about them (SP 02-2026)."
+  },
+  "F0505": {
+   "files": [
+    "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2026-10-29.zip",
+    "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): FoodData Central download page lists Foundation Foods CSV 10/2026 (4.1M zipped, href /fdc-datasets/FoodData_Central_foundation_food_csv_2026-10-29.zip) and SR Legacy CSV 04/2018 (6.7M zipped). JSON versions sit alongside (..._json_2026-10-29.zip, ..._json_2018-04.zip).",
+   "edition": "Foundation Foods 10/2026 (CSV corrected 11/19/2026); SR Legacy 04/2018"
+  },
+  "F0506": {
+   "drop": "The current edition (2nd ed., 2004) is all-rights-reserved WHO/FAO material (WHO's 2004 terms require permission for non-commercial distribution; copyright page seen only via search, IRIS file returned 403). The 2002 FAO edition may be passed on non-commercially but is superseded. Options: ask WHO for permission for the 2004 edition (file https://iris.who.int/server/api/core/bitstreams/d2d18d86-d4"
+  },
+  "F0510": {
+   "files": [
+    "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/archive/us-climate-normals_1991-2020_v1.0.1_annualseasonal_multivariate_by-station_c20230404.tar.gz",
+    "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/doc/Normals_ANN_Documentation_1991-2020.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): NCEI directory listing /data/normals-annualseasonal/1991-2020/archive/ holds one file, the v1.0.1 annual/seasonal by-station tar.gz (54,176,270 bytes, 2023-06-27); /doc/ holds Normals_ANN_Documentation_1991-2020.pdf (167,246 bytes). The data-search landing page is a script app and showed no links.",
+   "edition": "1991-2020 normals v1.0.1 (archive c20230404, modified 2023-06-27)"
+  },
+  "F0514": {
+   "files": [
+    "https://www.fda.gov/media/80637/download"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): FDA guidance page links the full guidance document at /media/80637/download (5.36 MB), labelled June 2022; chapters are also offered separately. No newer edition announced.",
+   "edition": "Fourth Edition, June 2022 (page 'content current as of 08/01/2024')"
+  },
+  "F0517": {
+   "files": [
+    "https://web.archive.org/web/20260928215456id_/https://www.nrcs.usda.gov/sites/default/files/2022-10/Soil%20Quality%20Test%20Bucket.pdf",
+    "https://web.archive.org/web/20250919020418id_/https://efotg.sc.egov.usda.gov/references/public/WI/Soil_Quality_Test_Kit_Guide.pdf"
+   ],
+   "names": [
+    "NRCS Soil Quality Test Bucket (2022)",
+    "Soil Quality Test Kit Guide (1999)"
+   ],
+   "sha256": [
+    "e65a8e51d0f89732899dd2e8031e7dbf918118557195310fa2c12aa579e97951",
+    ""
+   ],
+   "why": "NRCS's current field test is the Soil Quality Test Bucket (nrcs.usda.gov, Oct 2022): read in the browser pane 2026-12-04, the archive capture is the same file. The 1999 Test Kit Guide left efotg (404 since 2025-10) with no new edition, so it stays as older guidance from its last archive capture (same bytes since 2025-06)."
+  },
+  "F0518": {
+   "files": [
+    "https://foodbuyingguide.fns.usda.gov/Content/TablesFBG/USDA_FBG_Introduction.pdf",
+    "https://foodbuyingguide.fns.usda.gov/Content/TablesFBG/USDA_FBG_Section1_MeatsAndMeatAlternates.pdf",
+    "https://foodbuyingguide.fns.usda.gov/Content/TablesFBG/USDA_FBG_Section2_Vegetables.pdf",
+    "https://foodbuyingguide.fns.usda.gov/Content/TablesFBG/USDA_FBG_Section3_Fruits.pdf",
+    "https://foodbuyingguide.fns.usda.gov/Content/TablesFBG/USDA_FBG_Section4_Grains.pdf",
+    "https://foodbuyingguide.fns.usda.gov/Content/TablesFBG/USDA_FBG_Section5_Milk.pdf",
+    "https://foodbuyingguide.fns.usda.gov/Content/TablesFBG/USDA_FBG_Section6_OtherFoods.pdf",
+    "https://foodbuyingguide.fns.usda.gov/Content/TablesFBG/USDA_FBG_Appendix_A.pdf",
+    "https://foodbuyingguide.fns.usda.gov/Content/TablesFBG/USDA_FBG_Appendix_B.pdf",
+    "https://foodbuyingguide.fns.usda.gov/Content/TablesFBG/USDA_FBG_Appendix_C.pdf",
+    "https://foodbuyingguide.fns.usda.gov/Content/TablesFBG/USDA_FBG_Appendix_D.pdf",
+    "https://foodbuyingguide.fns.usda.gov/Content/TablesFBG/USDA_FBG_Appendix_E.pdf",
+    "https://foodbuyingguide.fns.usda.gov/Content/TablesFBG/USDA_FBG_Appendix_F.pdf"
+   ],
+   "names": [
+    "Food Buying Guide - Introduction",
+    "Food Buying Guide - Section 1 - Meats and Meat Alternates",
+    "Food Buying Guide - Section 2 - Vegetables",
+    "Food Buying Guide - Section 3 - Fruits",
+    "Food Buying Guide - Section 4 - Grains",
+    "Food Buying Guide - Section 5 - Milk",
+    "Food Buying Guide - Section 6 - Other Foods",
+    "Food Buying Guide - Appendix A",
+    "Food Buying Guide - Appendix B",
+    "Food Buying Guide - Appendix C",
+    "Food Buying Guide - Appendix D",
+    "Food Buying Guide - Appendix E",
+    "Food Buying Guide - Appendix F"
+   ],
+   "why": "The downloadable guide, linked from fns.usda.gov/tn/fbg ('Food Buying Guide for Child Nutrition Programs' -> foodbuyingguide.fns.usda.gov/Appendix/DownLoadFBG): introduction, six food sections and appendices A-F (July 2025). The per-section yield-table reports are generated on request and left out."
+  },
+  "F0522": {
+   "files": [
+    "https://www.fao.org/fileadmin/templates/food_composition/documents/uPulses1.0.xlsx",
+    "https://www.fao.org/3/a-i6832e.pdf",
+    "https://www.fao.org/fileadmin/templates/food_composition/documents/PulsesDM1.0.xlsx",
+    "https://www.fao.org/3/a-i7065e.pdf",
+    "https://www.fao.org/fileadmin/templates/food_composition/documents/uFiSh1.0.xlsx",
+    "https://www.fao.org/3/a-i6655e.pdf",
+    "https://www.fao.org/fileadmin/templates/food_composition/documents/PhyFoodComp_1.0.xlsx",
+    "https://www.fao.org/3/i8542en/I8542EN.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): FAO/INFOODS databases page lists each database's xlsx and its PDF guide (fao.org/3/... PDFs now redirect to openknowledge.fao.org). The same page also offers WAFCT 2019, BioFoodComp 4.0, AnFooD 2.0 and Density DB v2 if 'and others' is wanted.",
+   "edition": "uPulses 1.0 (2017); PulsesDM 1.0 (2017); uFiSh 1.0 (2016); PhyFoodComp 1.0 (2018)"
+  },
+  "F0525": {
+   "files": [
+    "https://esmis.nal.usda.gov/sites/default/release-files/j3860694x/q811n776k/37722092n/2022_Agricultural_Statistics_Book.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): ESMIS 'Agricultural Statistics' record lists releases back to 2013; the newest is dated Mar 06 2024 with file 2022_Agricultural_Statistics_Book.pdf. No 2023+ book found on ESMIS or by search of usda.gov (nass.usda.gov/Publications/Ag_Statistics/ returned 404).",
+   "edition": "Agricultural Statistics 2022 (released on ESMIS Mar 06 2024)"
+  },
+  "F0536": {
+   "files": [
+    "https://www.huduser.gov/portal/Publications/PDF/found.pdf",
+    "https://www.huduser.gov/portal/Publications/pdf/walls.pdf",
+    "https://www.huduser.gov/portal/Publications/pdf/roofs.pdf",
+    "https://www.huduser.gov/portal/Publications/PDF/doors.pdf",
+    "https://www.huduser.gov/portal/Publications/PDF/part.pdf",
+    "https://www.huduser.gov/portal/Publications/PDF/kitchen.pdf",
+    "https://www.huduser.gov/portal/Publications/PDF/vol7.pdf",
+    "https://www.huduser.gov/portal/Publications/PDF/hvac.pdf",
+    "https://www.huduser.gov/portal/Publications/pdf/sitework.pdf"
+   ],
+   "why": "File finder 2026-12-04 (archive copy of page): huduser.gov is behind an AWS WAF challenge (HTTP 202, empty), so the index and the nine volume pages (rehabgui, walls, roofs, doors, partition, kitchen, electrical, hvac, sitework .html) were read from Internet Archive captures of 2026. Each page links one full-volume PDF (Vol 4 also offers 12 chapter parts; the full doors.pdf is listed). Vol 5's page link is malformed (/portal//portal/sites/default/files/publications/pdf/part.pdf); the archive holds 200 captures of /portal//Publications/PDF/par",
+   "edition": "Vol 1 June 1997; Vol 3 March 1999; Vol 5 November 1999; Vol 6 September 1999; Vol 7 April 2000 (report acceptance dates); others not shown; index posted March 31, 2005"
+  },
+  "F0540": {
+   "files": [
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-01-cleaning-masonry.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-02-repointing.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-03-energy-efficiency.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-04-roofing.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-05-adobe.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-06-abrasive-cleaning.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-07-terra-cotta.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-09-wood-windows.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-10-paint-problems-exterior-woodwork.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-11-storefronts.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-12-structural-glass.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-13-steel-windows.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-14-exterior-additions.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-15-concrete.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-16-substitute-materials-2023.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-17-architectural-character.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-18-interiors.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-19-wood-shingle-roofs.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-20-barns.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-21-flat-plaster.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-22-stucco.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-23-ornamental-plaster.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-24-heating-cooling.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-25-signs.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-26-log-buildings.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-27-cast-iron.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-28-painting-interiors.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-29-slate-roofs.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-30-clay-tile-roofs.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-31-mothballing-buildings.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-32-accessibility.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-33-stained-leaded-glass.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-34-composition-ornament.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-35-architectural-investigation.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-36-cultural-landscapes.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-38-graffiti.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-39-controlling-moisture.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-40-ceramic-tile-floors.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-41-seismic-rehabilitation.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-42-cast-stone.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-43-historic-structure-reports.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-44-awnings.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-45-wood-porches.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-46-gas-stations.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-47-exteriors-small-medium-buildings.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-48-grave-markers.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-49-metal-ceilings-walls.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-50-lightning-protection.pdf",
+    "https://www.nps.gov/orgs/1739/upload/preservation-brief-51-building-codes.pdf",
+    "https://www.nps.gov/orgs/1739/upload/NPS-TPS-WildfireAdaptation-PB-52-508.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): NPS Preservation Briefs index links one PDF per brief under /orgs/1739/upload/ (50 files). Brief 8 'Rescinded October 2023; ... no longer represent best historic preservation practices' and Brief 37 'Under revision' have no file, so they are omitted (nothing replaces them yet).",
+   "edition": "52 briefs 1978-2026; No. 16 'Revised 2023'; No. 51 2024 and No. 52 2026 marked NEW; No. 8 rescinded October 2023; No. 37 under revision"
+  },
+  "F0548": {
+   "drop": "All-rights-reserved ILO work (pre-2023): free copies exist (UNIDO scan for TM 6) but passing copies on needs ILO permission (rights@ilo.org). No ILO-hosted full text of TM 6 or TM 12 found (the ILO bookstore PDF is an 8 KB catalogue sheet). Keep out unless the owner asks ILO and it agrees."
+  },
+  "F0549": {
+   "files": [
+    "https://www.nps.gov/orgs/1739/upload/tech-note-doors-01-garage-carriage-doors.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-exterior-woodwork-01-painting-surface-preparation.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-exterior-woodwork-02-paint-removal.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-exterior-woodwork-03-log-crown-repair.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-exterior-woodwork-04-borate-preservatives.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-finishes-01-substitute-ceiling-medallion.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-glass-01-prismatic-glass-transoms.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-glass-02-sidewalk-vault-lights.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-interiors-01-corridors.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-interiors-02-corridors.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-interiors-03-corridor-doors-glazing.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-masonry-01-replacing-serpentine-stone.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-masonry-02-terra-cotta-cornice.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-masonry-03-cleaning-limestone.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-masonry-04-non-destructive-evaluation.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-mechanical-systems-01-elevator-enclosures.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-metals-01-bronze-sculpture.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-metals-02-cornices.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-metals-03-stamped-metal-siding.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-metals-04-iron-bridge.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-metals-05-truss-bridge.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-metals-06-canopies-marquees.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-museum-collections-01-prefabricated-storage-structures.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-museum-collections-02-reducing-visible-light.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-site-01-vine-coverage.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-temporary-protection-01-stairways.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-temporary-protection-02-interiors.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-temporary-protection-03-during-construction.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-windows-01-planning-preservation.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-windows-02-insulated-glass-steel-windows.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-windows-03-exterior-storm-windows.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-windows-04-protecting-against-decay.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-windows-05-interior-metal-storm-windows.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-windows-06-replacement-wood-sash.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-windows-07-awnings.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-windows-08-interior-piggyback-storm-windows.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-windows-09-storm-windows-magnetic-seal.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-windows-10-temporary-vents.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-windows-11-insulated-glass-wood-sash.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-windows-12-aluminum-replacement-windows.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-windows-13-aluminum-replacement-windows.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-windows-14-reinforcing-deteriorated-windows.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-windows-15-interior-storms-steel-casements.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-windows-16-repair-wood-mill-windows.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-windows-17-repair-steel-windows.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-windows-18-aluminum-replacement-windows.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-windows-19-repairing-steel-windows.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-windows-20-aluminum-replacement-windows.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-windows-21-replacement-wood-sash.pdf",
+    "https://www.nps.gov/orgs/1739/upload/tech-note-windows-22-historic-aluminum-windows.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): NPS Preservation Tech Notes index lists 50 notes with PDFs under /orgs/1739/upload/tech-note-*.pdf. Windows 11 (1985) is marked 'the technology described in this publication is no longer the industry standard' - kept in the list but should be labelled as outdated guidance.",
+   "edition": "50 Tech Notes, 1984-2008; index last updated June 8, 2026"
+  },
+  "F0552": {
+   "files": [
+    "https://www.wbdg.org/FFC/DOD/UFC/ufc_3_420_01_2021.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): The new wbdg.org page is a script app, so WBDG's own legacy HTML (https://legacy.wbdg.org/dod/ufc/ufc-3-420-01) was read: Status Active, Publish Date 04/01/2021, 72 pages, download ufc_3_420_01_2021.pdf; superseded versions are the 2004 edition with Changes 1-11 (last 11-01-2019). The www.wbdg.org/FFC/... file path 301-redirects to WBDG's S3 bucket (nibs-s3-wbdg3-production). Legacy shows 2026 change dates on other UFCs, so it is maintained.",
+   "edition": "UFC 3-420-01 Plumbing Systems, Publish Date 04/01/2021, 72 pages, Status Active (no change shown)"
+  },
+  "F0558": {
+   "files": [
+    "https://permanent.fdlp.gov/LPS118215/LPS118215/www.bioenergylists.org/stovesdoc/Pcia/Design%20Principles%20for%20Wood%20Burning%20Cookstoves.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read file first page): The FDLP PURL https://purl.fdlp.gov/GPO/LPS118215 (cited by library catalogues for EPA-402-K-05-004) redirects to GPO's permanent archive copy; its first page reads 'Design Principles for Wood Burning Cook Stoves - Aprovecho Research Center, Shell Foundation, Partnership for Clean Indoor Air' and the text carries 'EPA-402-K-05-004'. No copyright notice anywhere in the text. EPA NEPIS (Dockey 300066Y0, 40 pages) shows the same document, but its PDF button is empty and ZyPDF.cgi returns 403 to scr",
+   "edition": "EPA-402-K-05-004 (2005, from the catalogue; no date printed), 38-40 pages"
+  },
+  "F0559": {
+   "files": [
+    "https://archive.org/download/CAT72342385/farmbul1889rev1971.pdf",
+    "https://archive.org/download/CAT31301822/farmbul1660rev1948.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): No USDA web host found; NAL's own digitizations are on the Internet Archive in NAL's 'usda-farmersbulletin' collection (uploader ars.usda.gov, contributor 'U.S. Department of Agriculture, National Agricultural Library'). Item metadata lists FB 1889 editions 1941, 1963, 1966, 1967, 1968, 1971 (latest CAT72342385) and FB 1660 editions 1931, 1935, 1940, 1948 (latest CAT31301822).",
+   "edition": "FB 1889 Fireplaces and Chimneys: revised Sept. 1963, slightly revised Dec. 1971 (23 p.); FB 1660 Use of Logs and Poles in Farm Construction: issued March 1931, slightly revised February 1948 (26 p.)"
+  },
+  "F0585": {
+   "files": [
+    "https://www.fema.gov/sites/default/files/documents/fema55_combined.zip"
+   ],
+   "names": [
+    "FEMA P-55 Coastal Construction Manual, 4th Edition, Volumes I and II (ZIP: fema55_voli_combined.pdf + fema55_volii_combined_rev.pdf)"
+   ],
+   "why": "File finder 2026-12-04 (batch 4): Extract the two PDFs and discard the __MACOSX/._* entries.",
+   "edition": "4th Edition (2011, Vol I dated August 2011); Building Science library record dated May 4, 2015; ZIP repacked 2021-03-24 with Volume II 'rev'. No 5th edition found on FEMA's library or in a web search."
+  },
+  "F0595": {
+   "files": [
+    "https://www.huduser.gov/portal/Publications/PDF/rehabinspect.pdf"
+   ],
+   "why": "File finder 2026-12-04 (archive copy of page): Internet Archive capture (2026-04-20) of the HUD USER page shows the full-document download rehabinspect.pdf plus Ch.1 / Ch.2-4 / Ch.5-7 / Appendix parts and EPUB/MOBI (https://www.huduser.gov/portal/publications/rehabinspect.epub). The live site returns an AWS WAF challenge to scripts.",
+   "edition": "Report Acceptance Date: February 2000 (162 pages); posted April 25, 2006"
+  },
+  "F0606": {
+   "drop": "The row's link is the 2022 Trail Bridge Inspection Quick Reference Guide, not Timber Bridges (1990, 944 p.). To find: the Forest Products Laboratory's chapter files."
+  },
+  "F0637": {
+   "files": [
+    "https://legacy.wbdg.org/NAVFAC/DMMHNAV/hdbk419a_vol1.pdf",
+    "https://legacy.wbdg.org/NAVFAC/DMMHNAV/hdbk419a_vol2.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): WBDG's legacy record pages (legacy.wbdg.org/navy/criteria-manuals/mil-hdbk-419a-v1 and -v2) show Publish Date 12/29/1987 and link /NAVFAC/DMMHNAV/hdbk419a_vol1.pdf and _vol2.pdf (HTTP 200, application/pdf, about 5.2 MB each). The same paths on www.wbdg.org now return the new site's script shell, not the PDF. Current ASSIST status not checked.",
+   "edition": "MIL-HDBK-419A, 12/29/1987; Vol 1 404 pages, Vol 2 394 pages"
+  },
+  "F0638": {
+   "files": [
+    "https://www.wbdg.org/FFC/DOD/UFC/ufc_3_575_01_2012_c1.pdf",
+    "https://www.wbdg.org/FFC/DOD/UFC/ufc_3_520_01_2025_c1.pdf",
+    "https://www.wbdg.org/FFC/DOD/UFC/ufc_3_540_01_2014_c4.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): WBDG legacy record pages (legacy.wbdg.org/dod/ufc/ufc-3-575-01, -3-520-01, -3-540-01) show Status Active, dates and these file names; www.wbdg.org/FFC/DOD/UFC/<file> 301-redirects to WBDG's S3 bucket. The new www.wbdg.org pages are a script app and show nothing to a script.",
+   "edition": "UFC 3-575-01 with Change 1 (publish 07/01/2012, change 10/01/2021, 45 p.); UFC 3-520-01 with Change 1 (publish 01/16/2025, change 01/21/2026, 65 p.); UFC 3-540-01 with Change 4 (publish 08/01/2014, ch"
+  },
+  "F0672": {
+   "files": [
+    "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=105432"
+   ],
+   "why": "File finder 2026-12-04 (read file first page): NIST publication record links 'Download publication' to tsapps pub_id=105432; the file's front matter reads NIST Special Publication 432, January 2002, superseding June 1991. A second NIST copy (https://www.nist.gov/system/files/documents/calibrations/sp432-02.pdf, 1.9 MB) also answers 200.",
+   "edition": "NIST SP 432, January 2002 (supersedes the June 1991 edition), 76 pages"
+  },
+  "F0673": {
+   "files": [
+    "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication250-67.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): NIST record shows SP 250-67 published January 1, 2005, no newer edition. Its 'Download publication' link (tsapps pub_id=50031) now returns 404; the DOI 10.6028/NIST.SP.250-67 resolves to this nvlpubs PDF (application/pdf, 9.2 MB).",
+   "edition": "NIST SP 250-67, January 2005 (160 pages)"
+  },
+  "F0677": {
+   "files": [],
+   "web": "https://redbook.ntia.gov/",
+   "why": "File finder 2026-12-04 (read publisher page): ntia.gov/publications/redbook-manual 301-redirects to redbook.ntia.gov, a script application. Its own page code sets the default edition to 'June 2025 Edition' (with an 'S.1 June 2025 Edition' summary of changes) served as web content, while its PDF section lists as 'current' only 'Redbook January 2023 Revision of the January 2021 Edition' (pdf/full_complete_manual_2023_revision_of_the_2021_edition.pdf, chapters pdf/1_..._rev_2023.pdf to 12_, annexes a-o). The eCFR (47 CFR 300.1) still incorpora",
+   "edition": "June 2025 Edition (web version, the site's default edition); latest PDFs are the January 2023 Revision of the January 2021 Edition"
+  },
+  "F0684": {
+   "files": [
+    "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=151571"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): NIST record links 'Download publication' to tsapps pub_id=151571 (application/pdf, 1.56 MB, filename NISTspecialpublication500-252.pdf); DOI 10.6028/nist.sp.500-252. No newer edition mentioned.",
+   "edition": "NIST SP 500-252, October 14, 2003"
+  },
+  "F0688": {
+   "drop": "Free to read but all rights reserved; passing copies on needs ITU's written permission. Ask ITU, or source the Morse code table from a government work instead."
+  },
+  "F0691": {
+   "drop": "Free PDF is personal-use only and gated by a form; other formats are sold. No right to pass copies on. Nothing replaces it; for US use the NTIA Redbook allocation table (F0677) covers the US frequency allocations."
+  },
+  "F0703": {
+   "files": [
+    "https://www.robins.af.mil/Portals/59/6%20June_TO%2032-1-101.pdf"
+   ],
+   "why": "File finder 2026-12-04 (archive copy of page): The Army APD record (2004 edition) links only to the AESIP login portal, but the joint manual's managing service (Air Force, Robins AFB) publishes it: the Robins 'Technical Orders' page (Internet Archive capture 2026-05-20; robins.af.mil returns 403 to scripts) lists '32-1-101 USE AND CARE OF HAND TOOLS AND MEASURING TOOLS 19-Aug-23, 2, 21-April-24' linking this file. The archived file's title page reads 19 AUGUST 2023, CHANGE 2 - 21 APRIL 2024, 'DISTRIBUTION STATEMENT A - Approved for public re",
+   "edition": "TO 32-1-101 / TM 9-243 / M6290-AJ-MAN-1010 / TM 10209-10/1, 19 August 2023, Change 2 - 21 April 2024; Distribution Statement A"
+  },
+  "F0704": {
+   "files": [
+    "https://www.fs.usda.gov/t-d/pubs/pdfpubs/pdf05232810/pdf05232810dpi300.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read file first page): The FHWA index links an older copy (fs_publications/05232810/05232810.pdf, 2,505 kB). The Forest Service's own copy reads '2300 Recreation February 2005 0523-2810P-MTDC, 2005 Edition ... Original edition February 1988 (8823-2601-MTDC) Revised February 1997 Updated February 2005 Updated November 2012' (14.4 MB). No later edition found by search.",
+   "edition": "2005 Edition, 0523-2810P-MTDC, February 2005 (original 1988; revised 1997; updated 2005; updated November 2012)"
+  },
+  "F0706": {
+   "files": [
+    "https://www.fs.usda.gov/t-d/pubs/pdfpubs/pdf77712508/pdf77712508dpi300.pdf",
+    "https://www.fs.usda.gov/t-d/pubs/pdfpubs/pdf04232822/pdf04232822dpi300.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read file first page): Forest Service T&D library card for 7771 2508 shows Crosscut Saw Manual, Warren Miller, 1977, with dpi300 PDF (1,115 kb). Saws That Sing on fs.usda.gov reads 'Original edition December 2004 Reprinted June 2007 Revised June 2012' (35 MB), while the FHWA index copy (fs_publications/04232822/04232822.pdf) is the December 2004 original, so the FS copy is used.",
+   "edition": "Crosscut Saw Manual, 7771-2508-MTDC, 1977 (Warren Miller; a Forest Service list cites 'rev. 2003'); Saws That Sing, 0423-2822P-MTDC, December 2004, reprinted June 2007, revised June 2012"
+  },
+  "F0708": {
+   "files": [
+    "https://www.hse.gov.uk/pubns/wis2.pdf",
+    "https://www.hse.gov.uk/pubns/wis4.pdf",
+    "https://www.hse.gov.uk/pubns/wis13.pdf",
+    "https://www.hse.gov.uk/pubns/wis16.pdf",
+    "https://www.hse.gov.uk/pubns/wis17.pdf",
+    "https://www.hse.gov.uk/pubns/wis18.pdf",
+    "https://www.hse.gov.uk/pubns/wis20.pdf",
+    "https://www.hse.gov.uk/pubns/wis27.pdf",
+    "https://www.hse.gov.uk/pubns/wis28.pdf",
+    "https://www.hse.gov.uk/pubns/wis31.pdf",
+    "https://www.hse.gov.uk/pubns/wis32.pdf",
+    "https://www.hse.gov.uk/pubns/wis35.pdf",
+    "https://www.hse.gov.uk/pubns/wis36.pdf",
+    "https://www.hse.gov.uk/pubns/wis37.pdf",
+    "https://www.hse.gov.uk/pubns/wis38.pdf",
+    "https://www.hse.gov.uk/pubns/wis39.pdf"
+   ],
+   "web": "https://www.hse.gov.uk/woodworking/",
+   "why": "File finder 2026-12-04 (read publisher page): HSE woodworking section has subpages (getting-started, industry, managingsafety, safetytopics, healthrisks, faqs, publications) and an information-sheet list at /woodworking/wis.htm with 19 WIS: 16 PDFs under /pubns/ (listed in files, since they sit outside /woodworking/) and 3 HTML pages (https://www.hse.gov.uk/pubns/wis22.htm, wis23.htm, wis40.htm) that the capture should include. None marked withdrawn.",
+   "edition": "Section page updated 2023-03-16; information-sheet list (woodworking/wis.htm) updated 2024-10-18"
+  },
+  "F0714": {
+   "drop": "Current edition is free to read but all rights reserved by the National Cotton Council (chapters are largely by USDA-ARS authors, so permission may be easy to get). The 1994 edition has no official digital copy found; the 1977 edition on govinfo is twice superseded. Low priority for this library."
+  },
+  "F0715": {
+   "drop": "All-rights-reserved ILO works (pre-2023); passing copies on needs ILO permission (rights@ilo.org). UNIDO's 50th-anniversary digitizations (downloads.unido.org) may hold scans of the series but carry only a quote-and-reference permission. Keep out unless ILO agrees."
+  },
+  "F0722": {
+   "files": [
+    "https://www.nps.gov/subjects/museums/upload/19-23_508.pdf",
+    "https://www.nps.gov/subjects/museums/upload/19-15_508.pdf",
+    "https://www.nps.gov/subjects/museums/upload/16-01_508.pdf",
+    "https://www.nps.gov/subjects/museums/upload/07-03_508.pdf"
+   ],
+   "web": "https://www.nps.gov/subjects/museums/conserve-o-grams.htm",
+   "why": "File finder 2026-12-04 (read publisher page): The NPS index lists every leaflet with number, title and year, linking either a PDF under /subjects/museums/upload/ or an HTML article (e.g. 13/2 https://www.nps.gov/articles/000/conserve-o-gram-13-2-flatten-folded-rolled-paper.htm, 9/1 https://www.nps.gov/articles/conserve-o-gram-9-1-leather-dressings.htm). files lists the PDFs of the named examples; a capture of the index with its linked PDFs and articles gets the whole series. 2/20 (nitrate film shipping) is flagged 'Review is Pending'.",
+   "edition": "Live series: 188 listings in 22 sections; e.g. 19/23 (2001), 19/15 (1996), 16/1 (1993), 7/3 (1993), 13/2 (2024, HTML), 9/1 (2025, HTML 'Fatty Acid Spew on Leather Objects')"
+  },
+  "F0724": {
+   "files": [
+    "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   ],
+   "why": "File finder 2026-12-04 (archive copy of page): pubs.usgs.gov refuses WebFetch (403); the Internet Archive capture (2026-11-24) of the record shows DOI 10.3133/mcs2026, 'Edition Version 1.0: February 2026; Version 1.1: March 2026; Version 1.2: April 2026; Version 1.3: May 2026' and the document link periodicals/mcs2026/mcs2026.pdf (answers 206/application/pdf).",
+   "edition": "Mineral Commodity Summaries 2026, Version 1.3: May 2026 (1.0 February 2026)"
+  },
+  "F0730": {
+   "files": [],
+   "web": [
+    "https://pubs.usgs.gov/gip/prospect2/prospectgip.html",
+    "https://pubs.usgs.gov/gip/collect1/collectgip.html"
+   ],
+   "why": "File finder 2026-12-04 (archive copy of page): Both are single HTML pages, no PDF. The archived record for 7000043 (2026-02-07) links only 'Publisher Index Page (via DOI)' = pubs.usgs.gov/gip/prospect2/prospectgip.html. The record 7000041 is 404 in the archive; search shows the same DOI and the HTML page pubs.usgs.gov/gip/collect1/collectgip.html ('by Rachel M. Barker'), which answers 200. files holds the second page to capture.",
+   "edition": "Prospecting for Gold in the United States: 1991 (record 'Year Published 1991'); Collecting Rocks: Rachel M. Barker, 1990 (DOI 10.3133/7000041)"
+  },
+  "F0734": {
+   "files": [
+    "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication1038.pdf",
+    "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.365-2024.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): NIST record for SP 1038 (published January 1, 2006) links 'Read publication' to DOI 10.6028/NIST.SP.1038, which resolves to the nvlpubs PDF (771 KB). DOI 10.6028/NIST.SP.365-2024 resolves to the SP 365-2024 card PDF on nvlpubs (answers 206/application/pdf; record page not read).",
+   "edition": "NIST SP 1038, 2006; NIST SP 365 Metric Conversion Card, 2024"
+  },
+  "F0735": {
+   "drop": "Not approved for public release (distribution B, NOFORN), so no lawful public copy; the input's 'distribution unlimited' note is wrong. Replace with a public-release shop-math text if needed (e.g. Navy NAVEDTRA mathematics courses - not checked here)."
+  },
+  "F0736": {
+   "files": [
+    "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.330-2019.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): NIST record: SP 330, August 20, 2019, DOI 10.6028/NIST.SP.330-2019 (resolves to this nvlpubs PDF, 1.1 MB); 'Download publication' also offers tsapps pub_id=927835. No newer US edition mentioned.",
+   "edition": "NIST SP 330, 2019 Edition (published August 20, 2019; replaces the 2008 edition)"
+  },
+  "F0738": {
+   "files": [
+    "https://nvlpubs.nist.gov/nistpubs/hb/2026/NIST.HB.44-2026.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): NIST record shows HB 44 2026 Ed., January 5, 2026, DOI 10.6028/NIST.HB.44-2026 (resolves to this nvlpubs PDF); 'Download publication' also offers tsapps pub_id=961198.",
+   "edition": "NIST Handbook 44, 2026 Edition (January 5, 2026)"
+  },
+  "F0748": {
+   "files": [
+    "https://quicksearch.dla.mil/ImageRedirector.aspx?token=5768114.36903",
+    "https://quicksearch.dla.mil/ImageRedirector.aspx?token=5799869.36903"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): ASSIST QuickSearch record ident_number=36903 lists Revision H (token 5768114) and Notice 1 - Validation (token 5799869), both distribution statement A; links are ./ImageRedirector.aspx?token=... on quicksearch.dla.mil. The validation notice only reconfirms Rev H.",
+   "edition": "MIL-STD-1472H, Revision H 15-SEP-2020 (456 p., 14,051.4 KB) + Revision H Notice 1 - Validation 10-APR-2026 (1 p.); status Active; Distribution A"
+  },
+  "F0749": {
+   "files": [
+    "https://www.energy.gov/sites/default/files/2026-04/doe-std-1090-2020.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): energy.gov record (node 4857504) 'DOE-STD-1090-2020, Hoisting and Rigging', July 1, 2020, Current, PDF /sites/default/files/2026-04/doe-std-1090-2020.pdf (answers 206/application/pdf). The file's first page reads 'DOE-STD-1090-2020 ... DISTRIBUTION STATEMENT A. Approved for public release; distribution is unlimited.' An October 2025 DOE EA review document still cites the 2020 edition.",
+   "edition": "DOE-STD-1090-2020, approved July 1, 2020; status Current"
+  },
+  "F0757": {
+   "files": [
+    "https://www.ncei.noaa.gov/sites/default/files/2024-12/WMM2025COF.zip",
+    "https://library.oarcloud.noaa.gov/noaa_documents.lib/NESDIS/NCEI/WWM_Report_2025.pdf",
+    "https://www.ncei.noaa.gov/sites/default/files/2024-12/WMM2025_maps_wBoZ.zip"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): NCEI WMM page links the report PDF on the NOAA library, the map zips (WMM2025_maps_wBoZ.zip with blackout zones; ..._woBoZ.zip without) and the coefficients through a voluntary survey page (magnetic-model-survey-page?redirect=wmm-coefficients). The coefficient zip sits beside the maps at /sites/default/files/2024-12/WMM2025COF.zip (answers 206/application/zip; path found by its sibling naming, not shown on the page). No out-of-cycle update announced.",
+   "edition": "WMM2025, released December 17, 2024; valid 2025.0-2030.0 (page: expires December 31, 2029); technical report August 2025 (DOI 10.25923/prbc-s316)"
+  },
+  "F0763": {
+   "files": [
+    "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp1/CPB1_WEB.pdf",
+    "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp2/CPB2_WEB.pdf",
+    "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp3/CPB3_WEB.pdf",
+    "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp4/CPB4_WEB.pdf",
+    "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp5/CPB5_WEB.pdf",
+    "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp6/CPB6_WEB.pdf",
+    "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp7/CPB7_WEB.pdf",
+    "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp8/CPB8_WEB.pdf",
+    "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp9/CPB9_WEB.pdf",
+    "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp10/CPB10_WEB.pdf",
+    "https://navcen.uscg.gov/sites/default/files/pdf/navRules/Nav%20Rules%20Handbook_27OCT2022_85%20FR%2058268.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): The Coast Pilot page's own script (coastpilot.js) holds each volume's edition, year and coverage, and xml2html.js builds the full-book link as files/cp<N>/CPB<N>_WEB.pdf (all ten answer 206/application/pdf; a ZIP of each is at the same path with .zip). The page's 'Amalgamated International & U.S. Inland Rules' link (docs/NavigationRulesStandardSize.pdf) is a copy amended only through 84 FR 30870 (June 2019), so the issuer's newer Handbook on navcen.uscg.gov is listed instead (answers 206; navcen",
+   "edition": "Coast Pilot 1: 56th ed. 2026; 2: 56th ed. 2027; 3: 59th ed. 2026; 4: 58th ed. 2026; 5: 54th ed. 2026; 6: 56th ed. 2026; 7: 58th ed. 2026; 8: 48th ed. 2026; 9: 44th ed. 2026; 10: 7th ed. 2026 (updated "
+  },
+  "F0773": {
+   "drop": "Official copy is login/CAC-only. Third-party mirrors exist but are not the publisher's; owner decision needed to accept one (its distribution statement would have to be checked on the copy)."
+  },
+  "F0797": {
+   "drop": "The current edition (2017) is the web atlas; the site's PDFs are the 1987 and earlier print volumes. Goes to the web-capture list instead."
+  },
+  "F0800": {
+   "drop": "WMO reserves all publication rights; only short extracts may be reproduced without permission (ask publications@wmo.int). For observing practice, the public-domain NWS Observing Handbook No. 1 (F0804) and NWS cooperative-observer manuals can stand in."
+  },
+  "F0804": {
+   "files": [
+    "https://www.vos.noaa.gov/ObsHB-508/ObservingHandbook1_2010_508_compliant.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read file first page): Title page reads 'National Weather Service Observing Handbook No. 1 Marine Surface Weather Observations May 2010', NOAA NWS National Data Buoy Center (15,458,879 bytes). No newer edition found; NWSI 10-2301 (April 2024) still cites it. The same file is also at https://www.weather.gov/media/marine/ObservingHandbook1_2010_508_compliant.pdf. No VOS page links it (the /ObsHB-508/ folder index is 403).",
+   "edition": "National Weather Service Observing Handbook No. 1, Marine Surface Weather Observations, May 2010"
+  },
+  "F0806": {
+   "files": [
+    "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/archive/us-climate-normals_1991-2020_v1.0.1_monthly_multivariate_by-station_c20230404.tar.gz",
+    "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/doc/Normals_MLY_Documentation_1991-2020.pdf",
+    "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/doc/Normals_Calculation_Methodology_2020.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): NCEI directory /data/normals-monthly/1991-2020/archive/ holds the v1.0.1 monthly multivariate by-station tar.gz (plus by-variable precipitation and temperature sets); /doc/ holds Normals_MLY_Documentation_1991-2020.pdf and Normals_Calculation_Methodology_2020.pdf. Daily sets are in /data/normals-daily/1991-2020/ (same naming); annual/seasonal is F0510.",
+   "edition": "1991-2020 normals v1.0.1 (archives c20230403/c20230404)"
+  },
+  "F0807": {
+   "files": [
+    "https://www.ncei.noaa.gov/sites/default/files/2024-11/hghtmp23.txt",
+    "https://www.ncei.noaa.gov/sites/default/files/2024-11/lowtmp23.txt",
+    "https://www.ncei.noaa.gov/sites/default/files/2024-11/mxge9023.txt",
+    "https://www.ncei.noaa.gov/sites/default/files/2024-11/mnls3223.txt",
+    "https://www.ncei.noaa.gov/sites/default/files/2024-11/prge0123.txt",
+    "https://www.ncei.noaa.gov/sites/default/files/2024-11/avgsnf23.txt",
+    "https://www.ncei.noaa.gov/sites/default/files/2024-11/wndspd23.txt",
+    "https://www.ncei.noaa.gov/sites/default/files/2024-11/maxwnd23.txt",
+    "https://www.ncei.noaa.gov/sites/default/files/2024-11/pctpos23.txt",
+    "https://www.ncei.noaa.gov/sites/default/files/2024-11/clpcdy23.txt",
+    "https://www.ncei.noaa.gov/sites/default/files/2024-11/relhum23.txt",
+    "https://www.ncei.noaa.gov/sites/default/files/2025-02/nrmmax.txt",
+    "https://www.ncei.noaa.gov/sites/default/files/2025-02/nrmmin.txt",
+    "https://www.ncei.noaa.gov/sites/default/files/2025-02/nrmavg.txt",
+    "https://www.ncei.noaa.gov/sites/default/files/2025-02/nrmhdd_0.txt",
+    "https://www.ncei.noaa.gov/sites/default/files/2025-02/nrmcdd.txt",
+    "https://www.ncei.noaa.gov/sites/default/files/2025-02/nrmpcp.txt",
+    "https://www.ncei.noaa.gov/sites/default/files/2025-02/nrmsnw.txt"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): NCEI CCD product page offers plain-text tables only: 11 observed-data tables (record high/low, days >=90F, days <=32F, days with precip, snowfall, wind, max wind, sunshine, cloudiness, humidity) under /sites/default/files/2024-11/ and 7 normals tables (1981-2010) under /2025-02/. No PDF, no newer edition named.",
+   "edition": "CCD-2018 per the page; observed-data tables posted 2024-11 with file names ending '23'; normals tables are 1981-2010"
+  },
+  "F0820": {
+   "files": [
+    "https://tidesandcurrents.noaa.gov/publications/Understanding_Tides_by_Steacy_finalFINAL11_30.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read file first page): Title page: 'Understanding Tides by Steacy Dopp Hicks, Physical Oceanographer, Center for Operational Oceanographic Products and Services ... December 2006, U.S. Department of Commerce, NOAA, National Ocean Service' (1.9 MB, answers 206/application/pdf).",
+   "edition": "December 2006"
+  },
+  "F0824": {
+   "files": [
+    "https://eclipse.gsfc.nasa.gov/5MCSE/5MCSE-Text11.pdf",
+    "https://eclipse.gsfc.nasa.gov/5MCSE/5MCSE-Maps-01.pdf",
+    "https://eclipse.gsfc.nasa.gov/5MCSE/5MCSE-Maps-02.pdf",
+    "https://eclipse.gsfc.nasa.gov/5MCSE/5MCSE-Maps-03.pdf",
+    "https://eclipse.gsfc.nasa.gov/5MCSE/5MCSE-Maps-04.pdf",
+    "https://eclipse.gsfc.nasa.gov/5MCSE/5MCSE-Maps-05.pdf",
+    "https://eclipse.gsfc.nasa.gov/5MCSE/5MCSE-Maps-06.pdf",
+    "https://eclipse.gsfc.nasa.gov/5MCSE/5MCSE-Maps-07.pdf",
+    "https://eclipse.gsfc.nasa.gov/5MCSE/5MCSE-Maps-08.pdf",
+    "https://eclipse.gsfc.nasa.gov/5MCSE/5MCSE-Maps-09.pdf",
+    "https://eclipse.gsfc.nasa.gov/5MCSE/5MCSE-Maps-10.pdf",
+    "https://eclipse.gsfc.nasa.gov/5MCSE/5MCSE-Maps-11.pdf",
+    "https://eclipse.gsfc.nasa.gov/5MCSE/5MCSE-Maps-12.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): NASA page eclipse.gsfc.nasa.gov/SEpubs/5MCSE.html describes NASA Technical Publication TP-2006-214141 by Fred Espenak and Jean Meeus and links ../5MCSE/5MCSE-Text11.pdf and 5MCSE-Maps-01..12.pdf (text answers 206/application/pdf). The page states 'Permission is freely granted to reproduce any portion of this' with credit. The web field is the site home for the decade/century catalog pages (capture only those; the full site is very large).",
+   "edition": "NASA/TP-2006-214141 (2006); text file version '11'"
+  },
+  "F0828": {
+   "files": [
+    "https://research.fs.usda.gov/download/treesearch/1547.pdf",
+    "https://research.fs.usda.gov/download/treesearch/1548.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): Forest Service Treesearch 1547 'Silvics of North America: Volume 1. Conifers' (1990, AH 654, PDF 37.04 MB) and 1548 'Volume 2. Hardwoods' (1990, AH 654, PDF 51.04 MB). research.fs.usda.gov/silvics/ also serves per-species HTML chapters; the USNAP page says the revision is under way with no revised chapters listed.",
+   "edition": "Agriculture Handbook 654, 1990 (Vol. 1 Conifers, Vol. 2 Hardwoods); a full revision (USNAP) is in progress, none published yet"
+  },
+  "F0829": {
+   "web": "https://plants.sc.egov.usda.gov/home/downloads",
+   "why": "The same move as F0287: plants.usda.gov/home/downloads answers 301 to this address (checked 2026-12-04)."
+  },
+  "F0836": {
+   "drop": "No official host confirmed by the research (its link is GovInfo's home page). To find: OTA's 1979 report in an official archive."
+  },
+  "F0838": {
+   "files": [
+    "https://pubs.usgs.gov/tm/tm3-a8/tm3a8.pdf"
+   ],
+   "why": "File finder 2026-12-04 (archive copy of page): Internet Archive capture (2026-11-16) of pubs.usgs.gov/publication/tm3A8 shows Series Number 3-A8, DOI 10.3133/tm3A8, Year Published 2010, document link tm/tm3-a8/tm3a8.pdf (answers 206/application/pdf). pubs.usgs.gov refuses WebFetch (403).",
+   "edition": "Techniques and Methods 3-A8, 2010"
+  },
+  "F0843": {
+   "files": [
+    "https://www.weather.gov/media/safety/windchillchart3.pdf",
+    "https://www.weather.gov/media/owlie/cloud_chart.pdf"
+   ],
+   "web": [
+    "https://www.weather.gov/safety/cold-wind-chill-chart",
+    "https://www.weather.gov/mfl/beaufort"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): weather.gov pages answer 200 (wind chill page and Miami office Beaufort page). The wind chill page itself links no printable chart; NWS's chart PDF is at /media/safety/windchillchart3.pdf (NWS, created 10/29/01). The cloud chart at /media/owlie/cloud_chart.pdf is the NOAA 'Cloudwise' ten-cloud-type chart (8.6 MB), not a joint NWS/NASA chart. files holds the two PDFs and the Beaufort page (a single HTML page to capture).",
+   "edition": "Living pages; wind chill chart PDF created 10/29/2001 (the 2001 NWS wind chill formula)"
+  },
+  "F0845": {
+   "files": [
+    "https://www.weather.gov/media/owlie/SGJune6-11(1).pdf"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): The NWS SKYWARN page (weather.gov/skywarn) links 'NWS Weather Field Spotter's Guide' to this file (Spanish version is a separate link, not chosen). NOAA Institutional Repository record noaa/26824 lists the same guide as 2011, no newer edition found; IR copy https://repository.library.noaa.gov/view/noaa/26824/noaa_26824_DS1.pdf (17.7 MB) is an alternative.",
+   "edition": "2011 (Weather Spotter's Field Guide: A Guide to Being a SKYWARN Spotter)"
+  },
+  "F0849": {
+   "files": [
+    "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/wwc_foundationalreading_040717.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): Guide page ies.ed.gov/ncee/WWC/PracticeGuide/21 links 'Full Guide (6.2 MB)' to this file; released July 2016, revised December 2019.",
+   "edition": "July 2016 (revised December 2019)"
+  },
+  "F0850": {
+   "files": [
+    "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/readingcomp_pg_092810.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): Guide page ies.ed.gov/ncee/WWC/PracticeGuide/14 links 'Full Guide (5.1 MB)' to this file; released September 2010.",
+   "edition": "September 2010"
+  },
+  "F0851": {
+   "files": [
+    "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/WWC-practice-guide-reading-intervention-full-text.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): Guide page ies.ed.gov/ncee/WWC/PracticeGuide/29 links 'Full Guide (2.8 MB)' to this file; released March 2022.",
+   "edition": "March 2022"
+  },
+  "F0852": {
+   "files": [
+    "https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/adlit_pg_082608.pdf"
+   ],
+   "why": "The guide itself. The finder picked a one-page infographic from the practice-guide list."
+  },
+  "F0853": {
+   "files": [
+    "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/WWC_Elem_Writing_PG_Dec182018.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): Guide page ies.ed.gov/ncee/WWC/PracticeGuide/17 links 'Full Guide (5.2 MB)' to this file; released June 2012, revised October 2018.",
+   "edition": "June 2012 (revised October 2018)"
+  },
+  "F0854": {
+   "files": [
+    "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/508_WWCPG_SecondaryWriting_122719.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): Guide page ies.ed.gov/ncee/WWC/PracticeGuide/22 links 'Full Guide (9.3 MB)' to this file; released November 2016, revised December 2019.",
+   "edition": "November 2016 (revised December 2019)"
+  },
+  "F0858": {
+   "files": [
+    "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/20072004.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): Guide page ies.ed.gov/ncee/WWC/PracticeGuide/1 links 'Full Guide (995 KB)' to this file; released September 2007.",
+   "edition": "September 2007"
+  },
+  "F0859": {
+   "files": [
+    "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/TO4_PRACTICE_GUIDE_Preparing-for-School_07222022_v6.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): Guide page ies.ed.gov/ncee/WWC/PracticeGuide/30 links 'Full Guide (3.0 MB)' to this file; released August 2022.",
+   "edition": "August 2022"
+  },
+  "F0860": {
+   "files": [
+    "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/behavioral-interventions-practice-guide_v3a_508a.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): Guide page ies.ed.gov/ncee/WWC/PracticeGuide/31 links 'Full Guide (5.7 MB)' to this file (separate introduction and summary files not chosen); released December 2024.",
+   "edition": "December 2024"
+  },
+  "F0863": {
+   "files": [
+    "https://www.cdc.gov/act-early/media/pdfs/2025/10/cdc-milestone-checklists-ltsae-english-508.pdf"
+   ],
+   "names": [
+    "CDC Learn the Signs. Act Early. Milestone Checklists with Tips (English, all ages 2 months-5 years, accessible 508 version, 2025)"
+   ],
+   "why": "File finder 2026-12-04 (batch 4): The old 'Milestone Moments' booklet named in the title is superseded by these 2021-revised checklists (the single-age files even carry the 'Milestone Moments Checklist 2021' name); no separate current booklet is offered.",
+   "edition": "2025 'Milestone Checklists with Tips' (PDF created 2025-07-08, modified 2025-08-27; 'Milestone Checklists with Tips in All Available Languages' page dated June 11, 2025). Content is the 2021-revised CDC/AAP milestones."
+  },
+  "F0866": {
+   "files": [
+    "https://www.unicef.org/madagascar/media/1206/file/Facts%20for%20life%20(EN).pdf"
+   ],
+   "why": "File finder 2026-12-04 (read file first page): UNICEF Madagascar report page (unicef.org/madagascar/en/reports/facts-life) offers the English PDF (4 MB); its imprint page reads Fourth Edition 2010, produced by UNICEF, WHO, UNESCO, UNFPA, UNDP, UNAIDS, WFP and the World Bank. Imprint: may be reproduced for educational or non-profit purposes without permission with acknowledgement; commercial use needs written permission (non-commercial terms: watchlist). The unicef.org/media/85711 copy cited elsewhere is 404.",
+   "edition": "Fourth Edition, (c) UNICEF New York 2010, ISBN 978-92-806-4466-1"
+  },
+  "F0868": {
+   "files": [
+    "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/early_math_pg_111313.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): Guide page ies.ed.gov/ncee/WWC/PracticeGuide/18 links 'Full Guide (3.7 MB)' to this file; released November 2013.",
+   "edition": "November 2013"
+  },
+  "F0869": {
+   "files": [
+    "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/WWC2021006-Math-PG.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): Guide page ies.ed.gov/ncee/WWC/PracticeGuide/26 links 'Full Guide (1.9 MB)' to this file; released March 2021.",
+   "edition": "March 2021"
+  },
+  "F0870": {
+   "files": [
+    "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/fractions_pg_093010.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): Guide page ies.ed.gov/ncee/WWC/PracticeGuide/15 links 'Full Guide (4.7 MB)' to this file; released September 2010.",
+   "edition": "September 2010"
+  },
+  "F0871": {
+   "files": [
+    "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/MPS_PG_043012.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): Guide page ies.ed.gov/ncee/WWC/PracticeGuide/16 links 'Full Guide (5.8 MB)' to this file; released May 2012, revised October 2018 (file name carries the original 2012 date; it is the file the page offers as the full guide).",
+   "edition": "May 2012 (revised October 2018)"
+  },
+  "F0872": {
+   "files": [
+    "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/WWC_Algebra_PG_Revised_02022018.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): Guide page ies.ed.gov/ncee/WWC/PracticeGuide/20 links 'Full Guide (10.8 MB)' to this file; released April 2015, revised January 2019.",
+   "edition": "April 2015 (revised January 2019)"
+  },
+  "F0875": {
+   "files": [],
+   "web": "https://www.itl.nist.gov/div898/handbook/",
+   "why": "File finder 2026-12-04 (read publisher page): index2.htm shows 'Last updated: 04/27/2022'; the printer-friendly page toolaids/pff/index.htm says its PDFs (8 chapters, or all-in-one https://www.itl.nist.gov/div898/handbook/toolaids/pff/E-Handbook.pdf, 12.8 MB) were last updated June 28, 2012 and lag the HTML. Capture the HTML site (frameset: navi.htm + index2.htm) as the current version; the 2012 PDF is an older fallback.",
+   "edition": "Date created 06/01/2003; last updated 04/27/2022 (HTML); PDF chapters last updated June 28, 2012"
+  },
+  "F0881": {
+   "files": [
+    "https://www.nist.gov/document/periodic-table-2024"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): NIST page pml/periodic-table-elements links 'PDF without crop marks' (title 'Periodic Table 2024') to /document/periodic-table-2024; the crop-marks print version is the same table for printers.",
+   "edition": "NIST SP 966, 2024 table (last update June 2024; page updated February 12, 2025)"
+  },
+  "F0885": {
+   "drop": "Withdrawn: NIGMS no longer publishes or hosts the booklets. Replacement: NIGMS Featured Topics and Pathways pages (nigms.nih.gov/education) as a web capture; the archived public-domain PDFs could be kept as historical copies if the owner wants them."
+  },
+  "F0889": {
+   "files": [
+    "https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf/2d2b50bf-f2b4-9661-f402-5f9d66e4b507?version=7.0&t=1780410776583&download=true",
+    "https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-App3-EN.pdf/5a878f51-e7c6-9814-c6b8-b94d725b5907?version=2.0&t=1765464739567&download=true"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): BIPM SI Brochure page offers '9th edition (2019), Text in English (updated in 2026)' and Appendix 3 (EN) as separate PDFs (Appendices 1 and 4 are inside the text; Appendix 2 is a web page). The 'complete brochure' file is the bilingual FR/EN version and the concise summary is a summary, so neither chosen. Page states CC BY 4.0.",
+   "edition": "9th edition (2019), text in English updated in 2026"
+  },
+  "F0898": {
+   "files": [
+    "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/english_learners_pg_040114.pdf"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): Guide page ies.ed.gov/ncee/WWC/PracticeGuide/19 links 'Full Guide (6.6 MB)' to this file; released April 2014.",
+   "edition": "April 2014"
   },
   "F0904": {
    "files": [
@@ -45,143 +1467,287 @@
    ],
    "why": "The outline is one PDF per class letter (E and F share one); the finder took only Z."
   },
-  "F0852": {
+  "F0906": {
    "files": [
-    "https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/adlit_pg_082608.pdf"
+    "https://www.govinfo.gov/content/pkg/GPO-STYLEMANUAL-2016/pdf/GPO-STYLEMANUAL-2016.pdf"
    ],
-   "why": "The guide itself. The finder picked a one-page infographic from the practice-guide list."
+   "why": "File finder 2026-12-04 (read publisher page): govinfo MODS record for package GPO-STYLEMANUAL-2016 gives this whole-package PDF (HEAD: 4,409,389 bytes, application/pdf); searches found no newer edition.",
+   "edition": "2016 edition (31st), issued 2017-01-12"
   },
-  "F0011": {
-   "drop": "The Army replaced the file with a placeholder (read 2026-12-03): STP 8-68W13-SM-TG of 6 March 2025 is 'currently unavailable' because its tasks are out of date, until a revised STP is posted. Re-check later."
-  },
-  "F0443": {
-   "drop": "The 5th edition PDF is marked 'COPYRIGHTED MATERIAL NO REPRODUCTION ALLOWED - PROPERTY OF QUICKSERIES PUBLISHING': it may not be kept or passed on (licence rule)."
-  },
-  "F0797": {
-   "drop": "The current edition (2017) is the web atlas; the site's PDFs are the 1987 and earlier print volumes. Goes to the web-capture list instead."
-  },
-  "F0836": {
-   "drop": "No official host confirmed by the research (its link is GovInfo's home page). To find: OTA's 1979 report in an official archive."
-  },
-  "F0606": {
-   "drop": "The row's link is the 2022 Trail Bridge Inspection Quick Reference Guide, not Timber Bridges (1990, 944 p.). To find: the Forest Products Laboratory's chapter files."
-  },
-  "F0133": {
-   "drop": "WHO's page for the 2008 Model Formulary (9789241547659) links the 2010 children's formulary file (read 2026-12-03). To find: the 2008 file in WHO's IRIS repository."
-  },
-  "GF-pg-76925-elementary-lathe-practice": {
+  "F0912": {
    "files": [
-    "https://gutenberg.pglaf.org/cache/epub/76925/pg76925-images-3.epub"
+    "https://www.govinfo.gov/content/pkg/GPO-CONAN-2022/pdf/GPO-CONAN-2022.pdf",
+    "https://www.govinfo.gov/content/pkg/GPO-CONAN-2024-SUPP/pdf/GPO-CONAN-2024-SUPP.pdf"
    ],
-   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg76925.rdf) 2026-12-03."
+   "why": "File finder 2026-12-04 (read publisher page): govinfo MODS records for GPO-CONAN-2022 and GPO-CONAN-2024-SUPP give these whole-package PDFs; no 2025/2026 supplement found. constitution.congress.gov is the live (more current) version but is a website.",
+   "edition": "2022 Edition (cases through 6-30-2022, S. Doc. 117-12) plus 2024 Supplement (S. Doc. 118-15, 2024-07-01)"
   },
-  "GF-pg-48179-manual-of-the-hand-lathe": {
+  "F0918": {
    "files": [
-    "https://gutenberg.pglaf.org/cache/epub/48179/pg48179-images-3.epub"
+    "https://www.govinfo.gov/content/pkg/CDOC-110hdoc49/pdf/CDOC-110hdoc49.pdf"
    ],
-   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg48179.rdf) 2026-12-03."
+   "why": "File finder 2026-12-04 (read publisher page): govinfo MODS record for CDOC-110hdoc49 gives this PDF (HEAD 363,168 bytes); searches found no edition after 2007.",
+   "edition": "Revised and updated by John V. Sullivan, Parliamentarian; H. Doc. 110-49, 2007-07-24"
   },
-  "GF-pg-53143-henleys-formulas": {
-   "files": [
-    "https://gutenberg.pglaf.org/cache/epub/53143/pg53143-images-3.epub"
-   ],
-   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg53143.rdf) 2026-12-03."
+  "F0926": {
+   "drop": "Free to read but all rights reserved (National Academy of Sciences); no right to keep and pass on offline copies. No replacement."
   },
-  "GF-pg-40411-binns-potters-craft": {
+  "F0927": {
    "files": [
-    "https://gutenberg.pglaf.org/cache/epub/40411/pg40411-images-3.epub"
+    "https://www.fjc.gov/sites/default/files/materials/04/Benchbook-US-District-Courts-2026.pdf"
    ],
-   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg40411.rdf) 2026-12-03."
+   "why": "File finder 2026-12-04 (read publisher page): FJC record fjc.gov/node/13762112 'Benchbook for U.S. District Courts, Seventh Edition', February 18, 2026, links this 372-page PDF (scripts also offered in Word). FJC is a federal judicial agency; no copyright notice on the page.",
+   "edition": "Seventh Edition, February 18, 2026 (retitled 'Benchbook for U.S. District Courts')"
   },
-  "GF-pg-26672-cockerell-bookbinding": {
-   "files": [
-    "https://gutenberg.pglaf.org/cache/epub/26672/pg26672-images-3.epub"
-   ],
-   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg26672.rdf) 2026-12-03."
+  "F0930": {
+   "drop": "File finder 2026-12-04 (batch 4): No licence to keep an offline copy and pass it on = default copyright, all rights reserved. Drop unless NY Department of State (Division of Local Government Services) grants written permission. Field relevance is also low."
   },
-  "GF-pg-21531-fairham-woodwork-joints": {
+  "F0932": {
    "files": [
-    "https://gutenberg.pglaf.org/cache/epub/21531/pg21531-images-3.epub"
+    "https://www.eac.gov/sites/default/files/electionofficials/QuickStartGuides/SOPs_EAC_Quick_Start_Guide_508.pdf",
+    "https://www.eac.gov/sites/default/files/electionofficials/QuickStartGuides/Contingency_Planning_EAC_Quick_Start_Guide_508.pdf",
+    "https://www.eac.gov/sites/default/files/electionofficials/QuickStartGuides/Building_Community_Partnerships_EAC_Quick_Start_Guide_508.pdf",
+    "https://www.eac.gov/sites/default/files/electionofficials/QuickStartGuides/Media_PR_EAC_Quick_Start_Guide_508.pdf",
+    "https://www.eac.gov/sites/default/files/electionofficials/QuickStartGuides/Voter_Education_EAC_Quick_Start_Guide_508.pdf",
+    "https://www.eac.gov/sites/default/files/electionofficials/QuickStartGuides/Poll_Watchers_EAC_Quick_Start_Guide_508.pdf",
+    "https://www.eac.gov/sites/default/files/electionofficials/QuickStartGuides/Election_Calendar_EAC_Quick_Start_Guide_508.pdf",
+    "https://www.eac.gov/sites/default/files/electionofficials/QuickStartGuides/GIS_Elections_EAC_Quick_Start_Guide_508.pdf",
+    "https://www.eac.gov/sites/default/files/electionofficials/QuickStartGuides/Ballot_Building_EAC_Quick_Start_Guide_508.pdf",
+    "https://www.eac.gov/sites/default/files/electionofficials/QuickStartGuides/Logic_and_Accuracy_Testing_EAC_Quick_Start_Guide_508.pdf",
+    "https://www.eac.gov/sites/default/files/electionofficials/QuickStartGuides/Making_Voting_Accessible_EAC_Quick_Start_Guide_508.pdf",
+    "https://www.eac.gov/sites/default/files/electionofficials/QuickStartGuides/Developing_an_Audit_Trail_EAC_Quick_Start_Guide_508.pdf",
+    "https://www.eac.gov/sites/default/files/electionofficials/QuickStartGuides/Curbside_Voting_EAC_Quick_Start_Guide_508.pdf",
+    "https://www.eac.gov/sites/default/files/electionofficials/QuickStartGuides/Ballot_Drop_Boxes_EAC_Quick_Start_Guide_508.pdf",
+    "https://www.eac.gov/sites/default/files/electionofficials/QuickStartGuides/Voting_by_Mail_EAC_Quick_Start_Guide_508.pdf",
+    "https://www.eac.gov/sites/default/files/electionofficials/QuickStartGuides/UOCAVA_EAC_Quick_Start_Guide_508.pdf",
+    "https://www.eac.gov/sites/default/files/electionofficials/QuickStartGuides/Ballot_Reconciliation_Early_Voting_EAC_Quick_Start_Guide_508.pdf",
+    "https://www.eac.gov/sites/default/files/electionofficials/QuickStartGuides/Ballot_Reconciliation_Mailed_Ballots_EAC_Quick_Start_Guide_508.pdf",
+    "https://www.eac.gov/sites/default/files/electionofficials/QuickStartGuides/Developing_an_Audit_Trail_Election_Day_EAC_Quick_Start_Guide_508.pdf",
+    "https://www.eac.gov/sites/default/files/electionofficials/QuickStartGuides/Ballot_Reconciliation_Election%20Day_EAC_Quick_Start_Guide_508.pdf",
+    "https://www.eac.gov/sites/default/files/electionofficials/QuickStartGuides/Central_Count_System_EAC_Quick_Start_Guide_508.pdf",
+    "https://www.eac.gov/sites/default/files/electionofficials/QuickStartGuides/Election_Results_Reporting_EAC_Quick_Start_Guide_508.pdf",
+    "https://www.eac.gov/sites/default/files/electionofficials/QuickStartGuides/Provisional_Ballots_EAC_Quick_Start_Guide_508.pdf",
+    "https://www.eac.gov/sites/default/files/electionofficials/QuickStartGuides/Canvass_and_Certification_EAC_Quick_Start_Guide_508.pdf",
+    "https://www.eac.gov/sites/default/files/electionofficials/QuickStartGuides/Conducting_a_Recount_EAC_Quick_Start_Guide_508.pdf",
+    "https://www.eac.gov/sites/default/files/electionofficials/QuickStartGuides/Post-Election_Audits_EAC_Quick_Start_Guide_508.pdf"
    ],
-   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg21531.rdf) 2026-12-03."
+   "why": "File finder 2026-12-04 (read publisher page): EAC page eac.gov/election-officials/quick-start-guides says the guides cover '26 election administration topics' organized by stage of the election cycle and links exactly 26 *_EAC_Quick_Start_Guide_508.pdf files (listed in page order). The 2007-2008 'Quick Start Management Guides' under /eac_assets/ are the older series and are not chosen.",
+   "edition": "Series of 26 guides; series page dated Friday, November 20, 2026 (individual guides undated)"
   },
-  "GF-pg-71855-griffith-essentials-of-woodworking": {
+  "F0934": {
    "files": [
-    "https://gutenberg.pglaf.org/cache/epub/71855/pg71855-images-3.epub"
+    "https://www.govinfo.gov/content/pkg/GPO-RIDDICK-1992.zip"
    ],
-   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg71855.rdf) 2026-12-03."
+   "why": "File finder 2026-12-04 (read publisher page): govinfo MODS record for GPO-RIDDICK-1992 lists 145 section PDFs (GPO-RIDDICK-1992-1.pdf to -145.pdf, in that order) and no whole-book PDF (GPO-RIDDICK-1992.pdf returns govinfo's error page). The package ZIP (HEAD: 86,576,683 bytes, application/zip) holds all of them; 1992 is the latest edition.",
+   "edition": "1992 edition, S. Doc. 101-28"
   },
-  "GF-pg-20846-noyes-handwork-in-wood": {
-   "files": [
-    "https://gutenberg.pglaf.org/cache/epub/20846/pg20846-images-3.epub"
-   ],
-   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg20846.rdf) 2026-12-03."
+  "F0935": {
+   "files": [],
+   "web": "https://training.fema.gov/emiweb/is/icsresource/",
+   "why": "File finder 2026-12-04 (read publisher page): The server answers again (HTTP 200 on 2026-12-04). The page links the ICS Review Document and Glossary PDFs (assets/ICS%20Review%20Document.pdf, assets/Glossary%20of%20Related%20Terms.pdf) and subpages icsforms/, jobaids/, referencedocuments/, trainingmaterials/; capture the site with its PDFs.",
+   "edition": "Web collection (no date shown)"
   },
-  "GF-pg-75990-roberts-rules-revised": {
+  "F0949": {
    "files": [
-    "https://gutenberg.pglaf.org/cache/epub/75990/pg75990-images-3.epub"
+    "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN43687-FM_1-000-WEB-2.pdf"
    ],
-   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg75990.rdf) 2026-12-03."
+   "why": "File finder 2026-12-04 (read file first page): APD record Details.aspx?PUB_ID=1031029 (FM 1, 05/01/2025, ACTIVE) links this PDF (3.4 MB); the file reads 'FM 1, Headquarters Department of the Army, Washington, DC, 01 May 2025, THE ARMY: A PRIMER TO OUR PROFESSION OF ARMS' and 'DISTRIBUTION RESTRICTION: Approved for public release; distribution is unlimited.'",
+   "edition": "FM 1, 01 May 2025"
   },
-  "GF-pg-31630-todd-hand-loom-weaving": {
+  "F0991": {
    "files": [
-    "https://gutenberg.pglaf.org/cache/epub/31630/pg31630-images-3.epub"
+    "https://www.nimh.nih.gov/sites/default/files/documents/health/publications/helping-children-and-adolescents-cope-with-disasters-and-other-traumatic-events/helping-children-and-adolescents-cope-with-traumatic-events.pdf"
    ],
-   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg31630.rdf) 2026-12-03."
+   "web": "https://www.nimh.nih.gov/health/topics/coping-with-traumatic-events",
+   "why": "File finder 2026-12-04 (read publisher page): The topic page (Last Reviewed: May 2024) is HTML with no PDF; it links the fact sheet page, whose English PDF (listed in files; 139 KB, prints 'NIH Publication No. 22-MH-8066') should be kept with the capture.",
+   "edition": "Topic page last reviewed May 2024; fact sheet NIH Publication No. 22-MH-8066"
   },
-  "GF-pg-24076-mairet-vegetable-dyes": {
+  "F0997": {
    "files": [
-    "https://gutenberg.pglaf.org/cache/epub/24076/pg24076-images-3.epub"
+    "https://fraser.stlouisfed.org/files/docs/publications/pageone/frbsl-pageone-202509-when-unexpected-happens.pdf",
+    "https://www.federalreserveeducation.org/resources/readings/article--the-power-of-compounding-reading.pdf",
+    "https://www.federalreserveeducation.org/resources/readings/article--buy-now-pay-later-a-credit-alternative-reading.pdf"
    ],
-   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg24076.rdf) 2026-12-03."
+   "names": [
+    "Page One Economics: When the Unexpected Happens, Be Ready with an Emergency Fund (Sep 2025)",
+    "Page One Economics: The Power of Compounding: How Time Helps Money Grow (Nov 2026)",
+    "Page One Economics: Buy Now, Pay Later: A Credit Alternative (Jan 2026)"
+   ],
+   "why": "File finder 2026-12-04 (batch 4): Picked the three personal-finance issues most useful for household resilience (emergency savings, how savings grow, the cost of short-term credit); the rest of the series is macroeconomics/Fed-policy teaching with little field value. Licence is conditional (whole, unmodified, credited, educational use): keep each PDF whole with its notice, put the source on the licensing watchlist, and do not write cards that quote it without the Bank's permission.",
+   "edition": "Page One Economics is a monthly series (newest issue Nov 2026 per the RePEc series index fip:fedlpo); each chosen issue is the current text of its topic."
   },
-  "GF-pg-34114-thomssen-soap-making-manual": {
+  "F0999": {
    "files": [
-    "https://gutenberg.pglaf.org/cache/epub/34114/pg34114-images-3.epub"
+    "https://www.irs.gov/pub/irs-pdf/p583.pdf"
    ],
-   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg34114.rdf) 2026-12-03."
+   "why": "File finder 2026-12-04 (read publisher page): IRS 'About Publication 583' page links /pub/irs-pdf/p583.pdf (HEAD 1,365,106 bytes, last modified 30 Jan 2025) and an EPUB; the HTML version at irs.gov/publications/p583 is titled 'Publication 583 (12/2024)', 'Revised: December 2024'.",
+   "edition": "Rev. December 2024 (Publication 583 (12/2024))"
   },
-  "GF-pg-56601-procter-text-book-of-tanning": {
+  "F1014": {
    "files": [
-    "https://gutenberg.pglaf.org/cache/epub/56601/pg56601-images-3.epub"
+    "https://www.nps.gov/subjects/museums/upload/Table-20of-20Contents.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHI_Ch2_ScopeofCollections.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHI_Ch3_Preservation_GettingStarted.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHI_Ch4_Environment.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHI_Ch5_BiologicalInfestations.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHI_Ch6_HandlingPackingShipping.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHI_Ch7_Storage.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHI_Ch8_ConservationTreatment.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHI_Ch9_FireProtection.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHI_Ch10_EmergencyPlanning.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHI_Ch11_CuratorialHealthandSafety.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHI_Ch12_ProgrammingFundingStaffing.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHI_Ch13_Housekeeping.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHI_Ch14_Museum_Security.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHI_AppA_Mandates_Standards_NPS_Collections.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHI_AppB_Accreditation.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHI_AppC_ProfessionalOrganizations.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHI_AppD_CodeofEthics.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHI_AppE_ScopeofCollectionsStatement.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHI_AppF_CollMgmt_Checklists.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHI_AppF_NPSChecklistPreservationProtection.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHI_AppG_FirearmsAmmoMunitionsArtillery.pdf",
+    "https://www.nps.gov/subjects/museums/upload/AppenddixH_CuratorialHealth.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHI_AppI_ArcheologyObjects.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHI_AppJ_PaperObjects.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHI_AppK_TextilesObjects.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHI_AppL_Paintings.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHI_AppM_CelluloseNitrate.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHI_AppN_WoodObjects.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHI_AppO_MetalObjects.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHI_AppP_CeramicGlassStoneObjects.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHI_AppQ_NaturalHistory.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHI_AppR_PhotographicColl.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHI_AppS_LeatherSkin.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHI_AppT_2005-508-2.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHI_AppU_PaleontologyColl.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHII_Table_of_Contents.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHII_Ch1_Documentation.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHII_Ch2_Accessioning.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHII_Ch2_Accessioning_FormsFigures.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHII_Ch3_Cataloging.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHII_Ch4_Inventory.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHII_Ch5_OutgoingLoans.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHII_Ch6_Deaccessioning.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHII_AppA_MandatesStandards.pdf",
+    "https://www.nps.gov/subjects/museums/upload/mh2appb_rev-2026-04-14_Heather-Young.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHII_AppC_Cataloging.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHII_AppE_Archeology.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHII_AppF_Ethnology.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHII_AppG_History.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHII_AppH_NaturalHistory.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHII_AppI_LotCataloging.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHII_AppJ_Marking.pdf",
+    "https://www.nps.gov/subjects/museums/upload/Appendix-K-Photography.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MH2_AppendL_Documenting_Loss_Objects.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MH2_AppM_Memorial_Items_508.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHII_AppN_ReproductionsPropsOutdoor.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHII_AppO_Appraisals.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHIII_Ch1_EvaluatingDocumentingUse.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHIII_Ch2_LegalIssues.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHIII_Ch3_Publications.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHIII_Ch4_2DReproductions.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHIII_Ch5_3DReproductions.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHIII_Ch6_OtherCollectionUses.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHIII_Ch7_UsingObjectsinExhibits.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHIII_Ch8_UsingCollinHistoricStructures.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHIII_AppA_PublicationsGlossary.pdf",
+    "https://www.nps.gov/subjects/museums/upload/MHIII_AppD_PlanningResearchSpace.pdf"
    ],
-   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg56601.rdf) 2026-12-03."
+   "why": "File finder 2026-12-04 (read publisher page): Chapter PDFs listed in page order from nps.gov/subjects/museums/mh1.htm (Part I, 36 files), mh2.htm (Part II, 22) and mh3.htm (Part III, 10); four links on those pages are broken (HEAD 2026-12-04: Part I Title Page and List of Figures, Part II trace-fossil policy, Part III table of contents) and are left out. Part I Ch. 1 is 'requested by email' (no file), Part II App. D is 'Update In Progress' (no file), and Part I Introduction / Part III Introduction are HTML pages. Each part also has a consol",
+   "edition": "Chapters individually dated (e.g. Part I Ch. 2 2003, Ch. 9-10 2019, App. A 2024; Part II App. B 2026); pages last updated Nov 18 / Nov 25 / Nov 30, 2026"
   },
-  "GF-pg-77619-cordage-and-cordage-hemp": {
-   "files": [
-    "https://gutenberg.pglaf.org/cache/epub/77619/pg77619-images-3.epub"
-   ],
-   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg77619.rdf) 2026-12-03."
+  "F1015": {
+   "files": [],
+   "web": "https://www.nps.gov/subjects/museums/conserve-o-grams.htm",
+   "why": "File finder 2026-12-04 (read publisher page): The old cons_toc.html now redirects to the Museums home page; the current series page conserve-o-grams.htm links 162 leaflet PDFs (nps.gov/subjects/museums/upload/NN-NN_508.pdf) plus about 30 revised leaflets published as HTML articles. Capture the page with depth 1 (PDFs and article pages).",
+   "edition": "Series; page last updated November 16, 2026"
   },
-  "GF-pg-77246-safe-foundry-practice": {
-   "files": [
-    "https://gutenberg.pglaf.org/cache/epub/77246/pg77246-images-3.epub"
-   ],
-   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg77246.rdf) 2026-12-03."
+  "F1018": {
+   "files": [],
+   "web": "https://www.nasa.gov/history/history-publications-and-resources/nasa-history-series/",
+   "why": "File finder 2026-12-04 (read publisher page): The series page links 162 book PDFs directly (nasa.gov/wp-content/uploads/...) and about 37 per-book sub-pages for multi-volume or web editions (e.g. Rockets and People, Exploring the Unknown). A collection of several GB, so capture the index and its linked PDFs, or have the owner choose titles.",
+   "edition": "Series; titles individually dated"
   },
-  "GF-pg-64281-white-how-to-make-pottery": {
-   "files": [
-    "https://gutenberg.pglaf.org/cache/epub/64281/pg64281-images-3.epub"
-   ],
-   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg64281.rdf) 2026-12-03."
+  "F1022": {
+   "drop": "Free to read, but keeping and passing on a full offline copy needs UNHCR's written permission (not granted). Ask UNHCR if wanted; the settlement-planning entry is also flagged outdated and under revision. No licensed replacement identified here."
   },
-  "GF-pg-55266-danger-art-of-glass-blowing": {
+  "F1023": {
    "files": [
-    "https://gutenberg.pglaf.org/cache/epub/55266/pg55266-images-3.epub"
+    "https://data.unhcr.org/en/documents/download/51887"
    ],
-   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg55266.rdf) 2026-12-03."
+   "why": "File finder 2026-12-04 (read file first page): The file's preface: IOM, NRC and UNHCR, 'Edition June, 2015 ... All rights are reserved. Reproduction is authorised, except for commercial purposes, provided that the source is acknowledged' (non-commercial: watchlist). The CCCM Cluster resource page lists 2015 as the current English edition (its own copy: s3.eu-west-1.amazonaws.com/cccmcluster.org/public/2018-10/CMT_2015_Portfolio_compressed.pdf).",
+   "edition": "Camp Management Toolkit 2015, Edition June 2015"
   },
-  "GF-pg-27286-runciman-gas-and-oil-engines": {
+  "F1028": {
    "files": [
-    "https://gutenberg.pglaf.org/cache/epub/27286/pg27286-images-3.epub"
+    "https://www.onetcenter.org/dl_files/database/db_31_0_csv.zip"
    ],
-   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg27286.rdf) 2026-12-03."
+   "why": "File finder 2026-12-04 (read publisher page): onetcenter.org/database.html offers the O*NET 31.0 Database as CSV (db_31_0_csv.zip, HEAD 16.2 MB), Excel (db_31_0_excel.zip, 47.9 MB), JSON and SQL/RDF; licence page: CC BY 4.0 for the downloadable database files, credit 'O*NET 31.0 Database' and USDOL/ETA (Career Exploration Tools are excepted).",
+   "edition": "O*NET 31.0 Database (files dated 25 Aug 2026)"
   },
-  "GF-pg-70194-whitman-motor-car-principles": {
+  "F1030": {
    "files": [
-    "https://gutenberg.pglaf.org/cache/epub/70194/pg70194-images-3.epub"
+    "https://training.fema.gov/programs/independent-study/_course-files/is-100.c/English/IS-0100c_complete-course.zip",
+    "https://training.fema.gov/programs/independent-study/_course-files/is-200.c/English/IS-200c-complete-course.zip",
+    "https://training.fema.gov/programs/independent-study/_course-files/is-700.b/Student%20Manual/SMIS0700b.pdf"
    ],
-   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg70194.rdf) 2026-12-03."
+   "why": "File finder 2026-12-04 (read publisher page): FEMA IS course list confirms these are the current versions. Course-materials pages offer complete-course ZIPs for IS-100.c (42 MB) and IS-200.c (22.6 MB) and a Student Manual PDF for IS-700.b (3.1 MB; a complete ZIP is also offered). IS-800.d offers only the exam (its content is the National Response Framework) and IS-244.b only the interactive web course at emilms.fema.gov/is_0244b.",
+   "edition": "IS-100.c (course date 6/25/2018), IS-200.c (3/11/2019), IS-700.b (6/25/2018); IS-800.d (5/6/2020) and IS-244.b (3/29/2013) have no downloadable materials"
+  },
+  "F1039": {
+   "files": [
+    "https://www.cdc.gov/nchs/data/dvs/Part9InstructionManual2020-508.pdf",
+    "https://www.cdc.gov/nchs/data/dvs/Instruction_Manual_revise20_2013.pdf",
+    "https://www.cdc.gov/nchs/data/dvs/pt19manB1.pdf"
+   ],
+   "names": [
+    "NCHS Instruction Manual Part 9: ICD-10 Underlying Cause-of-Death Lists for Tabulating Mortality Statistics, 2020 (updated Oct 2020)",
+    "NCHS Instruction Manual Part 20: ICD-10 Cause-of-Death Querying, 2013",
+    "NCHS Instruction Manual Part 19: Industry and Occupation Coding for Death Certificates, 2003"
+   ],
+   "web": [
+    "https://www.cdc.gov/nchs/nvss/manuals/2026/2a-2026.html",
+    "https://www.cdc.gov/nchs/nvss/manuals/2026/2b-2026.html",
+    "https://www.cdc.gov/nchs/nvss/manuals/2024/2c-2024-raw.html"
+   ],
+   "why": "File finder 2026-12-04 (batch 4): Mixed source: decision 'files' covers the three PDFs; the three entries in web_pages are single-page HTML documents to capture one page each (zimit --scopeType page per URL, which also keeps their 1-2 figure images). Note: these are mortality-coding manuals for nosologists; their field value for BASTION is low, consider whether the source belongs in the library at all.",
+   "edition": "Per the Instruction Manuals page (updated/reviewed March 23, 2026, 'Current Manuals'): Part 2a 2026, Part 2b 2026, Part 2c 2024, Part 9 2020, Part 19 2003, Part 20 2013."
+  },
+  "F1040": {
+   "files": [
+    "https://www.gao.gov/assets/900/890656.pdf"
+   ],
+   "names": [
+    "GAO Government Auditing Standards: 2024 Revision (Yellow Book), GAO-24-106786, accessible PDF (260 pp.)"
+   ],
+   "why": "File finder 2026-12-04 (batch 4): Took the accessible (tagged) PDF for a better text layer; the 'Full Report' file is the same edition if preferred. Field relevance for BASTION is low (audit standards).",
+   "edition": "2024 Revision, published Feb 1, 2024; effective for audits/periods beginning on or after Dec 15, 2025; it supersedes the 2018 Revision Technical Update April 2021 (GAO-21-368G). Still the 'Current Yellow Book' on gao.gov/yellowbook."
+  },
+  "F1041": {
+   "files": [
+    "https://api.army.mil/e2/c/downloads/2023/01/31/557d66e2/20-14.pdf",
+    "https://api.army.mil/e2/c/downloads/2026/08/28/f11c2e11/no-26-1221-powering-the-digitized-battlefield-aug-26.pdf",
+    "https://api.army.mil/e2/c/downloads/2026/02/23/280c7229/no-25-1017-an-approach-to-rapid-company-and-platoon-planning-in-a-time-constrained-environment-sept-25.pdf",
+    "https://api.army.mil/e2/c/downloads/2023/01/19/013fc62d/15-02-leaders-guide-to-team-building-handbook-jan-15-public.pdf",
+    "https://api.army.mil/e2/c/downloads/2023/01/19/48e6a637/19-18-commander-and-staff-guide-to-rehearsals-a-no-fail-approach-handbook-jul-19-public.pdf"
+   ],
+   "names": [
+    "CALL 20-14 Mountain Warfare and Cold Weather Operations Leader's Book (Public)",
+    "TLLM-Army 26-1221 Powering the Digitized Battlefield: Energy Sustainment at the Tactical Edge (Aug 2026)",
+    "CALL 25-1017 An Approach to Rapid Company and Platoon Planning in a Time Constrained Environment (Sep 2025)",
+    "CALL 15-02 Leader's Guide to Team Building Handbook (Jan 2015)",
+    "CALL 19-18 Commander and Staff Guide to Rehearsals: A No-Fail Approach (Jul 2019)"
+   ],
+   "why": "File finder 2026-12-04 (batch 4): Small set chosen for an off-grid small team: cold-weather/mountain operations (backcountry), powering radios and end-user devices at the edge, fast small-unit planning, team building, and rehearsals. Left out: MDMP (staff process for battalion and up; 25-1017 covers small-unit planning), platoon-leader onboarding (25-11), the 2017 TCCC handbook (outdated medical content: use current TCCC guidelines instead), deployment, shower/laundry and Ebola case-study handbooks (25-08, 23-693, 16-22; low field value), and drone/air-defence/LSCO reports.",
+   "edition": "Each title is the newest edition listed on the publications page (CALL is now 'Transformation and Lessons Learned Manager-Army', TLLM-Army; army.mil/call redirects to https://www.army.mil/tllm-army, which keeps all historical CALL documents)."
+  },
+  "GF-fda-bad-bug-book-2e": {
+   "files": [
+    "https://www.fda.gov/media/83271/download"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): FDA page food/foodborne-pathogens/bad-bug-book-second-edition links /media/83271/download, which serves 'Bad-Bug-Book-2nd-Edition-(PDF).pdf' (HEAD 5,252,559 bytes); no newer edition listed. US federal work.",
+   "edition": "Second Edition (2012); FDA page 'Content current as of: 02/07/2022'"
   },
   "GF-gutenberg-mcguffey-readers": {
    "files": [
@@ -204,17 +1770,175 @@
     "McGuffey's Sixth Eclectic Reader.epub"
    ]
   },
-  "F0287": {
-   "web": "https://plants.sc.egov.usda.gov/",
-   "why": "plants.usda.gov now answers 301 to plants.sc.egov.usda.gov (checked 2026-12-04), which the crawl's scope left out, so warc2zim found no main page. A web application: what a crawl keeps of it is checked by verify."
-  },
-  "F0829": {
-   "web": "https://plants.sc.egov.usda.gov/home/downloads",
-   "why": "The same move as F0287: plants.usda.gov/home/downloads answers 301 to this address (checked 2026-12-04)."
+  "GF-kstate-ep71-processing-farm-raised-poultry": {
+   "files": [
+    "https://bookstore.ksre.ksu.edu/download/processing-farm-raised-poultry_EP71"
+   ],
+   "why": "File finder 2026-12-04 (read file first page): KSRE bookstore item page (EP71, R. Scott Beyer, 'Published Date: Mar 2000') links this download (68 KB PDF). The file prints EP-71, March 2000 and 'Contents of this publication may be freely reproduced for educational purposes. All other rights reserved.' with a required credit line.",
+   "edition": "EP-71, March 2000 (bookstore item page also says 'Updated September 2023'; the file itself is the March 2000 text)"
   },
   "GF-meshtastic-documentation": {
    "web": "https://meshtastic.org/docs/",
    "why": "Captured as the published documentation site, not the GitHub repository page: the repository's docusaurus.config.js builds https://meshtastic.org, whose /docs/ serves it (checked 2026-12-04). Crawling github.com's own interface failed twice in warc2zim (a multipart POST body it cannot parse) and would hold GitHub's pages rather than the documentation."
+  },
+  "GF-ohio-state-hyg5817-milk-pasteurization": {
+   "drop": "No current licence lets us keep and pass on a copy (all rights reserved by default). Ask CFAES/Ohioline for permission, then capture the page above as web. Oregon State Extension SP 50-932 'Home pasteurization of raw milk', cited by the fact sheet, is a possible replacement if its licence fits."
+  },
+  "GF-pg-20846-noyes-handwork-in-wood": {
+   "files": [
+    "https://gutenberg.pglaf.org/cache/epub/20846/pg20846-images-3.epub"
+   ],
+   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg20846.rdf) 2026-12-03."
+  },
+  "GF-pg-21531-fairham-woodwork-joints": {
+   "files": [
+    "https://gutenberg.pglaf.org/cache/epub/21531/pg21531-images-3.epub"
+   ],
+   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg21531.rdf) 2026-12-03."
+  },
+  "GF-pg-24076-mairet-vegetable-dyes": {
+   "files": [
+    "https://gutenberg.pglaf.org/cache/epub/24076/pg24076-images-3.epub"
+   ],
+   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg24076.rdf) 2026-12-03."
+  },
+  "GF-pg-26672-cockerell-bookbinding": {
+   "files": [
+    "https://gutenberg.pglaf.org/cache/epub/26672/pg26672-images-3.epub"
+   ],
+   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg26672.rdf) 2026-12-03."
+  },
+  "GF-pg-27286-runciman-gas-and-oil-engines": {
+   "files": [
+    "https://gutenberg.pglaf.org/cache/epub/27286/pg27286-images-3.epub"
+   ],
+   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg27286.rdf) 2026-12-03."
+  },
+  "GF-pg-31630-todd-hand-loom-weaving": {
+   "files": [
+    "https://gutenberg.pglaf.org/cache/epub/31630/pg31630-images-3.epub"
+   ],
+   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg31630.rdf) 2026-12-03."
+  },
+  "GF-pg-34114-thomssen-soap-making-manual": {
+   "files": [
+    "https://gutenberg.pglaf.org/cache/epub/34114/pg34114-images-3.epub"
+   ],
+   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg34114.rdf) 2026-12-03."
+  },
+  "GF-pg-40411-binns-potters-craft": {
+   "files": [
+    "https://gutenberg.pglaf.org/cache/epub/40411/pg40411-images-3.epub"
+   ],
+   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg40411.rdf) 2026-12-03."
+  },
+  "GF-pg-48179-manual-of-the-hand-lathe": {
+   "files": [
+    "https://gutenberg.pglaf.org/cache/epub/48179/pg48179-images-3.epub"
+   ],
+   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg48179.rdf) 2026-12-03."
+  },
+  "GF-pg-53143-henleys-formulas": {
+   "files": [
+    "https://gutenberg.pglaf.org/cache/epub/53143/pg53143-images-3.epub"
+   ],
+   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg53143.rdf) 2026-12-03."
+  },
+  "GF-pg-55266-danger-art-of-glass-blowing": {
+   "files": [
+    "https://gutenberg.pglaf.org/cache/epub/55266/pg55266-images-3.epub"
+   ],
+   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg55266.rdf) 2026-12-03."
+  },
+  "GF-pg-56601-procter-text-book-of-tanning": {
+   "files": [
+    "https://gutenberg.pglaf.org/cache/epub/56601/pg56601-images-3.epub"
+   ],
+   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg56601.rdf) 2026-12-03."
+  },
+  "GF-pg-64281-white-how-to-make-pottery": {
+   "files": [
+    "https://gutenberg.pglaf.org/cache/epub/64281/pg64281-images-3.epub"
+   ],
+   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg64281.rdf) 2026-12-03."
+  },
+  "GF-pg-70194-whitman-motor-car-principles": {
+   "files": [
+    "https://gutenberg.pglaf.org/cache/epub/70194/pg70194-images-3.epub"
+   ],
+   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg70194.rdf) 2026-12-03."
+  },
+  "GF-pg-71855-griffith-essentials-of-woodworking": {
+   "files": [
+    "https://gutenberg.pglaf.org/cache/epub/71855/pg71855-images-3.epub"
+   ],
+   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg71855.rdf) 2026-12-03."
+  },
+  "GF-pg-75990-roberts-rules-revised": {
+   "files": [
+    "https://gutenberg.pglaf.org/cache/epub/75990/pg75990-images-3.epub"
+   ],
+   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg75990.rdf) 2026-12-03."
+  },
+  "GF-pg-76925-elementary-lathe-practice": {
+   "files": [
+    "https://gutenberg.pglaf.org/cache/epub/76925/pg76925-images-3.epub"
+   ],
+   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg76925.rdf) 2026-12-03."
+  },
+  "GF-pg-77246-safe-foundry-practice": {
+   "files": [
+    "https://gutenberg.pglaf.org/cache/epub/77246/pg77246-images-3.epub"
+   ],
+   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg77246.rdf) 2026-12-03."
+  },
+  "GF-pg-77619-cordage-and-cordage-hemp": {
+   "files": [
+    "https://gutenberg.pglaf.org/cache/epub/77619/pg77619-images-3.epub"
+   ],
+   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg77619.rdf) 2026-12-03."
+  },
+  "GF-uf-edis-ep648-poisonous-landscape-plants": {
+   "files": [
+    "https://ask.ifas.ufl.edu/publication/EP648/pdf"
+   ],
+   "why": "File finder 2026-12-04 (read file first page): File reads 'ENH1384 https://doi.org/10.32473/edis-ep648-2025, Common Poisonous Landscape Plant Species in Florida ... Original publication date February 2025' (7.9 MB). Ask IFAS copyright page: documents are under CC BY-NC-ND 4.0 (non-commercial; individual images excluded).",
+   "edition": "ENH1384 (EP648), original publication date February 2025"
+  },
+  "GF-uf-edis-pp324-green-spore-poison-parasol": {
+   "files": [
+    "https://ask.ifas.ufl.edu/publication/PP324/pdf"
+   ],
+   "why": "File finder 2026-12-04 (read file first page): File reads 'PP324 The Green-Spore Poison Parasol Mushroom, Chlorophyllum molybdites ... Original publication date January 2016. Reviewed February 2019' and 'Reviewed: 04/2025' (2.4 MB). Ask IFAS copyright page: CC BY-NC-ND 4.0 (individual images excluded).",
+   "edition": "PP324, original publication January 2016; reviewed February 2019; 'Reviewed: 04/2025'"
+  },
+  "GF-uf-edis-ps044-common-poultry-diseases": {
+   "files": [
+    "https://ask.ifas.ufl.edu/publication/PS044/pdf"
+   ],
+   "why": "File finder 2026-12-04 (read file first page): File reads 'PS47 Common Poultry Diseases ... Original publication date May 1999. Reviewed December 2018' and 'Reviewed: 02/2025' (600 KB). Ask IFAS copyright page: CC BY-NC-ND 4.0 (individual images excluded). Content is old (1999 text, reviewed not revised).",
+   "edition": "PS47 (EDIS PS044), original publication May 1999; reviewed December 2018; 'Reviewed: 02/2025'"
+  },
+  "GF-uf-edis-vm272-small-ruminant-husbandry": {
+   "files": [
+    "https://ask.ifas.ufl.edu/publication/VM272/pdf"
+   ],
+   "why": "File finder 2026-12-04 (read file first page): File reads 'VM272 https://doi.org/10.32473/edis-VM272-2025 Foundational Small Ruminant Management and Husbandry ... Original publication date June 2025. (c) 2025 UF/IFAS. This publication is licensed under CC BY-NC-ND 4.0.'",
+   "edition": "VM272, original publication date June 2025"
+  },
+  "GF-uf-edis-vm275-first-aid-horse-owners": {
+   "files": [
+    "https://ask.ifas.ufl.edu/publication/VM275/pdf"
+   ],
+   "why": "File finder 2026-12-04 (read file first page): File reads 'First Aid for Horse Owners ... VM275 https://doi.org/10.32473/edis-VM275-2025 ... Original publication date July 2025. (c) 2025 UF/IFAS. This publication is licensed under CC BY-NC-ND 4.0.' (1.7 MB).",
+   "edition": "VM275, original publication date July 2025"
+  },
+  "GF-who-icope-handbook-2": {
+   "files": [
+    "https://iris.who.int/server/api/core/bitstreams/7516b015-e205-43d1-883f-01f2c31af261/content"
+   ],
+   "why": "File finder 2026-12-04 (read publisher page): WHO publication page who.int/publications/i/item/9789240103726 (2nd edition, 155 pages) has a single 'Download (2.8 MB)' link to this IRIS bitstream and links the 1st edition only as the earlier version. Licence CC BY-NC-SA 3.0 IGO per the earlier review (non-commercial: watchlist).",
+   "edition": "2nd edition, ISBN 978-92-4-010372-6; WHO page dated 22 September 2025 (imprint (c) WHO 2024)"
   }
  }
 }
