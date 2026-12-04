@@ -6,11 +6,11 @@ any other. Pinned image ghcr.io/openzim/zimit:3.2.0 (sha256:7d2d7f6a20d9...), ru
 
 One ZIM per website, holding every source on that site: the phone searches every ZIM for each question, so a few
 large ZIMs answer faster than hundreds of small ones. Each source keeps its own scope inside that ZIM:
-  page   the address itself (a single page, or a page whose text is the source)
+  page   the address and the pages under it (a single page, or an index and what it lists); a home page only itself
   site   everything under the address's folder (a site or section, or any address that names a folder), to a link
          depth of 3
-plus any PDF on the same site that those pages link. Limits per site: 30 pages per page source and 400 per site
-source (at most 4000), 4 GB, 6 hours. Two crawl workers per site, three sites at a time, each site with its own
+plus any PDF on the same site that those pages link, by http:// or https://. Limits per site: 400 pages per source
+(at most 4000), 4 GB, 6 hours. Two crawl workers per site, three sites at a time, each site with its own
 browser identifying itself as "+Zimit". Captures go to tools/kit/library/web/ (never committed); results to
 docs/kb-research/library/webcap.json.
 
@@ -21,7 +21,7 @@ a block page.
     python tools/kb-research/webcap.py run [--only HOST,...]   # capture what is not captured yet
     tools\\.venv-npu\\Scripts\\python -I tools/kb-research/webcap.py verify
 """
-import hashlib, json, os, re, subprocess, sys, threading, time
+import hashlib, json, os, re, shutil, subprocess, sys, threading, time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime
 from pathlib import Path
@@ -87,12 +87,18 @@ def prefix(url):
 
 
 def include_rx(host, seeds):
+    """The crawl's scope. Either scheme: sites link their own pages by http:// as well as https:// (NC State's
+    handbook links its chapters by http://). A page source takes in the pages under it too (a guidelines index and its
+    guidelines); a site's home page as a page source is only itself, never the whole site."""
     parts = []
     for s in seeds:
-        if s["scope"] == "page":
-            parts.append("^" + re.escape(s["url"].split("#")[0]) + r"([?#].*)?$")
+        u = urlsplit(s["url"])
+        if s["scope"] == "page" and (u.path or "/") == "/":
+            parts.append("^https?://" + re.escape(u.netloc) + r"/?([?#].*)?$")
+        elif s["scope"] == "page":
+            parts.append("^https?://" + re.escape(u.netloc + u.path.rstrip("/")) + r"([/?#].*)?$")
         else:
-            parts.append("^" + re.escape(prefix(s["url"])))
+            parts.append("^https?://" + re.escape(prefix(s["url"]).split("://", 1)[1]))
     parts.append("^https?://" + re.escape(host) + r"/.*\.pdf([?#].*)?$")  # PDFs those pages link, on the same site
     return "|".join(parts)
 
@@ -114,11 +120,20 @@ def plan():
           f"{sum(1 for v in d['sites'].values() for s in v['seeds'] if s['scope'] == 'site')} are sites or sections")
 
 
-def capture(host):
+def bad_titles(tmp):
+    """Pages in a kept crawl whose title stops libzim (webcap_titles.py, run in the zimit image, which has warcio)."""
+    shutil.copy(Path(__file__).with_name("webcap_titles.py"), OUT / "webcap_titles.py")
+    out = subprocess.run([str(DOCKER_BIN / "docker.exe"), "run", "--rm", "-v", f"{OUT.as_posix()}:/output",
+                          "--entrypoint", "/app/zimit/bin/python3", IMAGE, "/output/webcap_titles.py", "/output/" + tmp],
+                         capture_output=True, text=True, encoding="utf-8")
+    return json.loads(out.stdout) if out.returncode == 0 else []
+
+
+def capture(host, retry=True):
     with LOCK:
         site = load()["sites"][host]
     seeds = site["seeds"]
-    limit = min(4000, sum(30 if s["scope"] == "page" else 400 for s in seeds))
+    limit = min(4000, 400 * len(seeds))
     (OUT / "logs").mkdir(parents=True, exist_ok=True)
     log = OUT / "logs" / f"{host}.log"
     month = datetime.now().strftime("%Y-%m")
@@ -132,13 +147,39 @@ def capture(host):
            "--description", f"{len(seeds)} BASTION library sources from {host}, captured {month}"[:80],
            "--long-description", f"Captured with zimit for BASTION's offline library. Sources: {ids}"[:4000],
            "-w", "2", "--pageLimit", str(limit), "--sizeSoftLimit", str(4 * 10**9), "--timeSoftLimit", str(6 * 3600),
-           "--userAgentSuffix", "+Zimit"]
+           "--userAgentSuffix", "+Zimit", "--keep"]  # --keep: the crawl stays for a failed ZIM step; removed on success
+    if site.get("exclude"):  # pages whose title stops libzim (bad_titles)
+        cmd += ["--scopeExcludeRx", "|".join("^" + re.escape(x["url"]) + "$" for x in site["exclude"])]
     env = dict(os.environ, PATH=str(DOCKER_BIN) + os.pathsep + os.environ.get("PATH", ""))
     t0 = time.time()
     with open(log, "w", encoding="utf-8") as fh:
-        rc = subprocess.run(cmd, stdout=fh, stderr=subprocess.STDOUT, env=env).returncode
+        p = subprocess.Popen(cmd, stdout=fh, stderr=subprocess.STDOUT, env=env)
+        died = None
+        while p.poll() is None:  # zimit 3.2 hangs after warc2zim fails (seen 12-03): stop the container 2 min on
+            time.sleep(15)
+            tail = log.read_text(encoding="utf-8", errors="replace")[-5000:]
+            if "Traceback (most recent call last)" in tail or time.time() - t0 > 8 * 3600:
+                died = died or time.time()
+                if time.time() - died > 120:
+                    subprocess.run([str(DOCKER_BIN / "docker.exe"), "kill", cmd[4]], capture_output=True, env=env)
+        rc = p.wait()
+    text = log.read_text(encoding="utf-8", errors="replace")
+    m = re.search(r"Output to tempdir: /output/(\.tmp\w+)", text)
+    tmp = m.group(1) if m else None
+    for part in OUT.glob(zim.name + "*.tmp"):  # libzim's unfinished files (the full-text index is a folder)
+        shutil.rmtree(part, ignore_errors=True) if part.is_dir() else part.unlink(missing_ok=True)
+    if rc != 0 and tmp and retry and "Too much loss of data during title indexing" in text:
+        bad = bad_titles(tmp)  # openzim/warc2zim#460: leave those pages out and crawl again, once
+        if bad:
+            shutil.rmtree(OUT / tmp, ignore_errors=True)
+            with LOCK:
+                d = load()
+                d["sites"][host]["exclude"] = bad
+                save(d)
+            print(f"{host:40} leaving out {len(bad)} page(s) whose title stops libzim; crawling again", flush=True)
+            return capture(host, retry=False)
     stats = {}
-    for line in log.read_text(encoding="utf-8", errors="replace").splitlines():
+    for line in text.splitlines():
         if '"Crawl statistics"' in line:
             try:
                 det = json.loads(line)["details"]
@@ -154,6 +195,10 @@ def capture(host):
             for b in iter(lambda: f.read(1 << 20), b""):
                 h.update(b)
         res.update(zim=zim.name, bytes=zim.stat().st_size, sha256=h.hexdigest())
+    if tmp and rc == 0 and zim.exists():
+        shutil.rmtree(OUT / tmp, ignore_errors=True)
+    elif tmp:
+        res["kept"] = tmp  # the crawl, for a person to look at or convert again
     with LOCK:
         d = load()
         d["sites"][host].update(res)
@@ -188,6 +233,7 @@ def verify():
             path = u.netloc + (u.path or "/") + (("?" + u.query) if u.query else "")
             entry = None
             for p in (path, path.rstrip("/"), path + "index.html" if path.endswith("/") else path + "/"):
+                p = "-/" + p if a.has_entry_by_path("-/" + p) else p  # zimit 3.2 stores pages as -/<host>/<path>
                 if a.has_entry_by_path(p):
                     entry = a.get_entry_by_path(p)
                     break
