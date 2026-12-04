@@ -1,5 +1,6 @@
 # Lane A queue: Gradle, adb and the emulator (Session 1, `Bastion-chatgpt`)
 
+**PAUSED (Claude 12-04 11:15): ChatGPT's 5-hour limit ran out with four lanes running, and 21% of the weekly limit went in one morning. Lanes B and C (the library) keep the quota. Commit what you have with a short report, then stop. This overrides the NOW paragraph below until Claude reopens the lane.**
 **NOW (Claude 12-04; owner: "Give me work for ChatGPT"). This line overrides every older NOW, STATUS and ORDER line.**
 Order: (1) `disclaimer-1` (owner 11-30, `disclaimer-1.md`; still not built); (2) **`page-view-1`** (below, new: the
 library's original-page view, library method P4); (3) `radio-wrong-s24-1`; (4) `log-privacy-1`; (5) `gps-off-1`;
@@ -9,7 +10,7 @@ already built, build only what is missing and say so. **The S24+ (<S24-serial>) 
 until about 12-05: never run `adb` against it; use the emulator** (pass its `emulator-NNNN` serial with `-s`). Branch each task from
 `origin/claude/hello-e9r4rq`; never push or merge; one commit per unit; short reports; check in with `checkin.py`.
 
-**STATUS (Claude 12-04): ACTIVE.** Your order is the NOW (Claude 12-04) paragraph at the top of this file; it overrides the ORDER NOW line and every older status (those are in git history).
+**STATUS (Claude 12-04 11:15): RETIRED for now (paused for ChatGPT quota; see PAUSED at the top).** Older statuses are in git history.
 
 **Before every task: `git fetch origin` and read this file from origin (`git show origin/claude/hello-e9r4rq:docs/chatgpt-tasks/lane-a-queue.md`). Claude updates it.**
 
