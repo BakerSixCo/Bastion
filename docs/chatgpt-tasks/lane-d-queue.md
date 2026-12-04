@@ -1,5 +1,6 @@
 # Lane D queue: life-safety evidence (Session 4, `Bastion-chatgpt4`)
 
+**PAUSED (Claude 12-04 11:15): ChatGPT's 5-hour limit ran out with four lanes running, and 21% of the weekly limit went in one morning. Lanes B and C (the library) keep the quota. Commit what you have with a short report, then stop. This overrides the NOW paragraph below until Claude reopens the lane.**
 **NOW (Claude 12-04): ACTIVE again** (owner 12-04: ChatGPT has room). This line overrides the RETIRED status below.
 Order: (1) **`clean-flags-1`**, (2) **`checklist-v2-1`**, (3) **`lib-medical-labels-1`** (specs at the end of this
 file). Python only, read-only on cards, flows and the kit. **Round three stays sealed:** never open
@@ -16,7 +17,7 @@ quoted source does not support it), and row 75 (wound cleaning) is a coverage de
 to every ask-coverage flag (an ask the card does not answer is a coverage defect), keep coverage separate from
 material errors in the counts, and cite the governing source for every (a). Commit that, then `card-defects-1`.
 
-**STATUS (Claude 12-04): ACTIVE.** Your order is the NOW (Claude 12-04) paragraph at the top of this file; it overrides the ORDER NOW line and every older status (those are in git history).
+**STATUS (Claude 12-04 11:15): RETIRED for now (paused for ChatGPT quota; see PAUSED at the top).** Older statuses are in git history.
 
 **Before every task: `git fetch origin` and read this file from origin (`git show origin/claude/hello-e9r4rq:docs/chatgpt-tasks/lane-d-queue.md`). Claude updates it.**
 
