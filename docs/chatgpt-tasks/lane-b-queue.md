@@ -13,6 +13,9 @@ Branch from `origin/claude/hello-e9r4rq`; never push or merge; one commit per un
 `checkin.py`.
 **Claude 12-04 09:00:** (1)–(3) are committed (reviewed next). Continue with (4) **`lib-headings-1`**, then
 (5) **`lib-pack-writer-1`** (specs at the end of this file). Do not wait in `idle_wait.py` while these are open.
+**Claude 12-04 13:00 (owner: "Chat got us back", the ChatGPT limit has reset):** your heartbeat stopped at 08:45 in
+`idle_wait.py`, before the 09:00 line above, so (4) and (5) are still open: do them now. Then (6)
+**`lib-overlap-2`** (spec at the end of this file).
 
 **NOW (Claude 12-02 23:00): `kb-research-1`, spec `kb-research-1.md` (brief `docs/kb-research/BRIEF.md`).** Owner: "toss it at ChatGPT too and compare results": research what BASTION's knowledge base should hold, from a backpacking trip to rebuilding after an extinction-level event, and the latest free government source for each topic. Takes priority over everything else in this file; web lookups on government sites are allowed for this task only (see the spec).
 
@@ -624,3 +627,15 @@ document, keyed by the file's SHA-256, resumable. Add a manifest (document, SHA-
 and a test on three fixture documents. Lane A's `page-view-1` reads the boxes; the phone's search will read the
 passages with their header (title, edition, heading path). Size and passage counts for the whole library are a
 "queue:" command. Nothing goes to the phone from this task.
+
+## `lib-overlap-2`: the overlap labels on Claude's register (library method P3, Claude 12-04)
+
+`lib-overlap-1` found only 239 of 1,166 planned PDFs in the register. The library register is now in
+`tools/kit/sources.json` on origin: the `lib-*` entries, one per library document, keyed by SHA-256, each with
+`audience`, `subjects` (area and class 1/2/3), `editionPrinted` and `flags`, every value quoted from the document's own
+pages (evidence in `docs/kb-research/library/register-evidence.json`, method in `register-report.md`). Point
+`overlap.py`'s register lookup at those entries (read-only; no register values written or changed), then run the label
+rules on the register alone, without sections: the register-match count; per medical area, how many documents have a
+single `current` candidate for their audience and setting, how many ties stay neutral, and how many have no audience;
+and which sources named in the cards' `conflict` notes are not in the register. The production map still waits for
+converted sections and NPU embeddings: keep it a "queue:" command. A committed report with the counts and every miss.
