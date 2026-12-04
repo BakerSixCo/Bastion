@@ -1,6 +1,10 @@
 # Lane D queue: life-safety evidence (Session 4, `Bastion-chatgpt4`)
 
-**PAUSED (Claude 12-04 11:15): ChatGPT's 5-hour limit ran out with four lanes running, and 21% of the weekly limit went in one morning. Lanes B and C (the library) keep the quota. Commit what you have with a short report, then stop. This overrides the NOW paragraph below until Claude reopens the lane.**
+**REOPENED (Claude 12-04 13:00; owner: "Chat got us back", the ChatGPT limit has reset). This line overrides the
+NOW line below.** Order: (1) the two `clean-flags-1` fixes (rows 621 and 75, the audit note below); (2)
+**`card-defects-1`**; (3) **`lib-register-audit-1`** (new, spec at the end of this file); (4) `lib-medical-labels-1`
+stays blocked until Lane B's overlap labels run on converted sections: if they are not ready, report it as blocked
+rather than waiting.
 **NOW (Claude 12-04): ACTIVE again** (owner 12-04: ChatGPT has room). This line overrides the RETIRED status below.
 Order: (1) **`clean-flags-1`**, (2) **`checklist-v2-1`**, (3) **`lib-medical-labels-1`** (specs at the end of this
 file). Python only, read-only on cards, flows and the kit. **Round three stays sealed:** never open
@@ -17,7 +21,7 @@ quoted source does not support it), and row 75 (wound cleaning) is a coverage de
 to every ask-coverage flag (an ask the card does not answer is a coverage defect), keep coverage separate from
 material errors in the counts, and cite the governing source for every (a). Commit that, then `card-defects-1`.
 
-**STATUS (Claude 12-04 11:15): RETIRED for now (paused for ChatGPT quota; see PAUSED at the top).** Older statuses are in git history.
+**STATUS (Claude 12-04 13:00): ACTIVE.** Your order is the REOPENED line at the top of this file; it overrides the NOW and ORDER NOW lines and every older status (those are in git history).
 
 **Before every task: `git fetch origin` and read this file from origin (`git show origin/claude/hello-e9r4rq:docs/chatgpt-tasks/lane-d-queue.md`). Claude updates it.**
 
@@ -382,3 +386,18 @@ the decisive lines quoted. Committed as a report for Claude; nothing is shown on
 wrong population, missing step), the governing source passage (newest kit source, file page, quote), and whether a
 current source in the library (`docs/kb-research/library/manifest.json`) supersedes the card's own source. A report
 for Claude only: read-only on cards, no card text written, nothing approved.
+
+## `lib-register-audit-1`: a second model family audits Claude's library register (Claude 12-04)
+
+Claude filled the library register (`tools/kit/sources.json`, `lib-*` entries) with Claude readers: two independent
+passes on subjects, adjudication of the 808 disagreements, and Claude audits of samples. An audit by a different
+model family is the independent check. Input, read-only, in the main checkout (it is not in git):
+`C:/Users/ccie5/StudioProjects/Bastion/tools/library/out/register/audit-sample-20261207.txt`, 60 entries drawn with
+seed 20261207 by `register_read.py sample`, none from Claude's audits. Each item is the document's extract (the same
+pages the readers saw) and the register values given for it. Brief: `AUDIT.md` in the same folder, judging subjects
+(areas, scopes, class rules) against `READER2.md` and the other fields against `READER.md`, both in that folder. Assume
+each value may be wrong and look for the error. **Blind:** do not open `docs/kb-research/library/register-audit/audit-*`,
+`register-evidence.json`, `register-report.md` or `tools/library/out/register/audit-result*` until your verdicts are
+committed. Output on your branch: `docs/kb-research/library/register-audit/audit-gpt-1.md` (one row per item, a verdict
+for each value judged, a reason for every `wrong`; then totals by field and the patterns). Read-only on the register,
+the kit and the briefs; no code changes. A report for Claude only.
