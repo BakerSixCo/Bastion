@@ -16,6 +16,7 @@ on 410 and `editionPrinted` on 124. Before `lib-issuer-status-1`: for every new 
 `docs/chatgpt-tasks/lib-register-2-evidence.json`. Remove any value you cannot point to in the document; a subject
 taken from the title alone is not evidence. 100 entries per commit, card-quoted documents first; `test_kit.py` passes
 on every commit. Then `lib-issuer-status-1`.
+**Claude 12-04 10:30:** after `lib-issuer-status-1`, (3) **`webcap-parts-1`** (spec at the end of this file).
 
 **STATUS (Claude 12-04): ACTIVE.** Your order is the NOW (Claude 12-04) paragraph at the top of this file; it overrides the ORDER NOW line and every older status (those are in git history).
 
@@ -473,3 +474,14 @@ changed after approval is refused; a properly approved fixture card passes. Also
 in the quote that line cites. Measure on round two (released); do not touch round three.
 
 Perl and Python only (no Gradle). `approve.py`, `run.py` and the receipts are in `tools/knowledge/pipeline/` (Lane D's code: read it, extend it, keep its tests green).
+
+## `webcap-parts-1`: capture the sources a site's ZIM missed (Claude 12-04)
+
+`tools/kb-research/webcap.py verify` (12-04) finds sources missing from their site's ZIM because that site's crawl hit
+its page or size limit: www.cdc.gov (74 sources, the 4,000-page limit hit: F0199, F0430, F1039 missing), www.nps.gov
+(F1015, F0722), www.epa.gov (F0200, F0269), www.aphis.usda.gov (F0480), science.nasa.gov (C0059). Re-crawling the
+whole site would hit the same limit. Add a **part** capture: a second ZIM for the same host holding only the sources
+the first one lacks (`bastion-web_<host>-2_<month>.zim`, same scope rules and limits), recorded in `webcap.json` so
+that `verify` counts a source as present when any ZIM of its host has it with real text. Unit tests for the scope and
+the verify rule. Also report bytes per source on sites over 1 GB (www.nasa.gov is 4.3 GB and science.nasa.gov 4.1 GB
+for a few sources), so Claude can set limits. The captures themselves are a "queue:" command (Docker); run none.
