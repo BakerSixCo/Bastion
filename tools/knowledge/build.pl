@@ -2,7 +2,8 @@
 #   perl tools/knowledge/build.pl [-v]        (run from the repository root)
 # Checks per card (any failure = the card is not built, and the run exits non-zero):
 #   - required fields present, id matches the file name, kind is fact or protocol;
-#   - every quote's document exists in tools/kit/docs and contains the quote word for word
+#   - every quote's document exists in tools/kit/docs, or in the library under its phone name (tools/kit/phone-plan.json,
+#     library rebuild 12-04), is not an edition the kit retired, and contains the quote word for word
 #     (case, spacing, quote marks and hyphenation at line ends aside);
 #   - every number in answer/warnings appears in the card's quotes (no number from nowhere).
 #   - radio, if supplied, references this card's lines and fits one whole 200-byte message (no truncation, no split).
@@ -16,7 +17,17 @@ my $j = JSON::PP->new->utf8->canonical->pretty;
 my %text;   # document file -> normalised text
 sub norm { my $t = lc shift; $t =~ s/-\s*\n\s*//g; $t =~ s/[\x{2018}\x{2019}\x{201C}\x{201D}"'`\x{00B4}]//g; $t =~ s/[\x{2013}\x{2014}\x{2212}]/-/g;
     $t =~ s/\x{00A0}/ /g; $t =~ s/[^a-z0-9%.,;:()\/-]+/ /g; $t =~ s/\s+/ /g; $t =~ s/^ | $//g; $t }
+# Library rebuild (12-04): a card cites a document by the name it has on the phone (docs/ or docs/reference/), as
+# tools/kb-research/phone_kit.py plans it; superseded editions the kit retired are not sources any more.
+my $plan = $ENV{PHONE_PLAN} // 'tools/kit/phone-plan.json';
+my (%onphone, %retired);
+if (-f $plan) { my $p = do { open my $h, '<:raw', $plan or die "$plan: $!"; local $/; JSON::PP->new->utf8->decode(<$h>) };
+    my $kit = dirname($plan);
+    for my $i (@{ $p->{items} || [] }) { $onphone{$1} //= "$kit/$i->{pc}" if $i->{phone} =~ m{^docs/(?:reference/)?([^/]+)$} }
+    for my $r (@{ $p->{retired} || [] }) { $retired{$1} = $r->{by} if ($r->{file} // '') =~ m{([^/]+)$} } }
 sub doctext { my $f = shift; return $text{$f} if exists $text{$f}; my $p = "$docs/$f";
+    return $text{$f} = undef if $retired{$f};
+    $p = $onphone{$f} if !-f $p && $onphone{$f};
     return $text{$f} = undef unless -f $p;
     my $raw = $p =~ /\.pdf$/i ? do { open my $h, '-|', 'pdftotext', '-enc', 'UTF-8', $p, '-' or die "pdftotext: $!"; local $/; my $s = <$h>; utf8::decode($s); $s }
                               : do { open my $h, '<:utf8', $p or die; local $/; <$h> };
@@ -102,7 +113,8 @@ for my $file (sort glob "$root/cards/*.json") {
     my $quoted = '';
     for my $q (@{ $c->{quotes} || [] }) {
         my $t = doctext($q->{doc} // '');
-        if (!defined $t) { push @err, "document not in the kit: " . ($q->{doc} // '(none)'); next }
+        if (!defined $t) { push @err, ($retired{$q->{doc} // ''} ? "retired edition (replaced by $retired{$q->{doc}}): "
+                                                                  : "document not in the kit: ") . ($q->{doc} // '(none)'); next }
         my $nq = norm($q->{text} // '');
         if (length($nq) < 20) { push @err, "quote too short: '$q->{text}'"; next }
         if (index($t, $nq) < 0) { push @err, "quote not found word for word in $q->{doc}: '" . substr($q->{text}, 0, 80) . "'"; next }

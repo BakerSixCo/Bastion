@@ -59,6 +59,8 @@ def main():
                 st, why = "downloaded-check", "edition not found in the pages read"
             if not 0.25 <= ratio <= 6:
                 st, why = "downloaded-check", (why + "; " if why else "") + f"{got:.1f} MB against about {x['mb']} MB"
+        elif over.get(i, {}).get("web"):  # a reviewed web address to capture (webcap.py reads overrides too)
+            st = "web-capture"
         elif fs:
             st, why = "browser", "; ".join(sorted({f["status"] + ": " + (f.get("detail") or "")[:60] for f in fs}))
         elif x.get("ln") in ("blocked", "server error", "error", "gone", "unchecked"):
