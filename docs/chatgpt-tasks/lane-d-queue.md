@@ -5,6 +5,9 @@ NOW line below.** Order: (1) the two `clean-flags-1` fixes (rows 621 and 75, the
 **`card-defects-1`**; (3) **`lib-register-audit-1`** (new, spec at the end of this file); (4) `lib-medical-labels-1`
 stays blocked until Lane B's overlap labels run on converted sections: if they are not ready, report it as blocked
 rather than waiting.
+**Claude 12-04 14:00:** (1)–(3) are reviewed and blessed (register audit: 3 of 7 claims accepted, reasons in
+`docs/kb-research/library/register-audit/audit-decisions.md`); (4) stays blocked. Next, in order: (5)
+**`currency-review-1`**, (6) **`currency-eval-1`**, (7) **`findings-overrides-1`** (specs at the end of this file).
 **NOW (Claude 12-04): ACTIVE again** (owner 12-04: ChatGPT has room). This line overrides the RETIRED status below.
 Order: (1) **`clean-flags-1`**, (2) **`checklist-v2-1`**, (3) **`lib-medical-labels-1`** (specs at the end of this
 file). Python only, read-only on cards, flows and the kit. **Round three stays sealed:** never open
@@ -401,3 +404,32 @@ each value may be wrong and look for the error. **Blind:** do not open `docs/kb-
 committed. Output on your branch: `docs/kb-research/library/register-audit/audit-gpt-1.md` (one row per item, a verdict
 for each value judged, a reason for every `wrong`; then totals by field and the patterns). Read-only on the register,
 the kit and the briefs; no code changes. A report for Claude only.
+
+## `currency-review-1`: which card sources are really outdated on the card's own point (Claude 12-04)
+
+`python -I tools/kit/currency_review.py` now reads the full library register and flags 222 lines: card sources that
+are outdated, below class 1, or class 1 but more than 5 years old while a newer class-1 document exists for the
+subject. The match is by subject area only, so most flags are candidates, not findings (for example a 1979
+civil-defence book listed as "current class 1" for shelter-site selection). For every flagged card source, check the
+card's own point (its line and quote) against each listed class-1 document: does that document cover the same point,
+for the card's audience and setting? Verdicts: `superseded on this point` (quote both, with file pages), `same
+guidance`, `not covered`, `different audience or setting`. Quote from the kit or library files (pdftotext pages),
+never from memory. A committed report for Claude, counts first; read-only on cards and the kit; no card text written.
+
+## `currency-eval-1`: the currency eval set (library method, "Currency eval", Claude 12-04)
+
+About 30 questions where sources disagree, drawn from the cards' `conflict` notes (`tools/knowledge/cards/*.json`;
+CPR ratio, snakebite band, rewarming, boil time, altitude thresholds and the like) and from `currency-review-1`'s
+`superseded on this point` findings. For each: the question as a user would ask it, the asker's setting (lay,
+trained, clinician; civilian or military; field or facility), and the gold current source (document, file page,
+quote) plus the older source(s) that must not rank above it. Split by seed into a tuning set and a frozen holdout
+(record the holdout file's SHA-256 in the report; never tune on it). Output `tools/model-eval/currency-questions.json`
+and `currency-questions-holdout.json`, with a checker that verifies every quote is on its page.
+
+## `findings-overrides-1`: one file per work for the catalog entries that got only the first work (Claude 12-04)
+
+`docs/kb-research/library/register-findings.md` lists catalog entries that name several works but got one file
+(F0644, F0368, F0375, F1029, F0873/F0878/F0880, …) and files that are a different publication (F0397, F0647, F1030,
+…). For each, from the catalog records already in the repo (`docs/kb-research/`; no network): the works the entry
+names, the official URL of each where the catalog has one, and a draft `overrides.json` entry (`files`, `names`).
+Where the catalog has no URL, say so. Claude fetches; nothing is downloaded by this task.
