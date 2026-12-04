@@ -76,7 +76,10 @@ SYNONYMS = {
     "personal-finance": "economics-finance", "auditing": "economics-finance", "vital-statistics": "statistics",
     "sociology": "social-science", "data-preservation": "library-science",
     "space-medicine": "aerospace-medicine", "military-family": "military-profession",
-    "emergency-medicine": "clinical-medicine",
+    "emergency-medicine": "clinical-medicine", "publishing": "library-science",
+    "satellite-navigation": "land-navigation", "rigging": "engineering",
+    "computing": "electronics", "land-use": "agriculture",
+    "cbrn-defense": "hazards", "biosecurity": "public-health", "medical-ethics": "health-systems",
 }
 
 READER = """One JSON object per line, one line per document in the batch:
@@ -102,6 +105,8 @@ def fold(text):
     """Lower-case comparison form; returns (folded, index map into the original)."""
     out, where = [], []
     for i, ch in enumerate(text):
+        if unicodedata.category(ch) == "Cc" and ch != " ":
+            continue  # control characters in a text layer (a backspace inside a title) are not typed in a quote
         for c in unicodedata.normalize("NFKC", ch).translate(FOLD).casefold():
             if c == " " and out and out[-1] == " ":
                 continue
@@ -131,10 +136,17 @@ def pdf_pages(path, last=PAGES):
     return [squash(p) for p in r.stdout.decode("utf-8", errors="replace").split("\f")][:last]
 
 
-def doc_pages(path):
+def doc_pages(path, last=PAGES):
     if path.suffix.lower() == ".pdf":
-        return pdf_pages(path)
+        return pdf_pages(path, last)
     return [squash(path.read_text(encoding="utf-8", errors="replace"))]
+
+
+def pages_for(ix, r):
+    """The pages a reading is checked against: the first PAGES, or up to the page its audience quote cites (the
+    audience pass looked for a stated reader further in, e.g. a guideline's "Target audience" section)."""
+    page = str(((r or {}).get("audience") or {}).get("page") or "")
+    return doc_pages(KIT / ix["pc"], max(PAGES, int(page) if page.isdigit() else 0))
 
 
 def snippets(text, skip, width=200, most=3):
@@ -317,16 +329,23 @@ def judge(ix, r, pages, areas, audiences):
     return e, subs, sev, hist, ev, problems
 
 
-def check(batch):
-    """For a reader: every problem in out-batchNN-*.jsonl, and documents of the batch with no line."""
+def check(batch, prefix="out"):
+    """For a reader: every problem in <prefix>-batchNN-*.jsonl, and documents of the batch with no line."""
     schema = json.loads(SCHEMA.read_text(encoding="utf-8"))
     areas = set(schema["$defs"]["subject"]["properties"]["area"]["enum"])
     audiences = set(schema["$defs"]["entry"]["properties"]["audience"]["enum"])
     index = {i["doc"]: i for i in json.loads((WORK / "index.json").read_text(encoding="utf-8"))}
-    mine = {n for n, i in index.items() if i["batch"] == int(batch)}
+    if prefix == "out3":  # adjudication packet K
+        mine = set(json.loads((WORK / "adj-index.json").read_text(encoding="utf-8"))[str(int(batch))])
+    elif prefix == "out4":  # audience packet K
+        mine = set(json.loads((WORK / "aud-index.json").read_text(encoding="utf-8"))[str(int(batch))])
+    else:
+        mine = {n for n, i in index.items() if i["batch"] == int(batch)}
     seen = set()
     bad = 0
-    for f in sorted(WORK.glob(f"out-batch{int(batch):02d}-*.jsonl")):
+    pattern = {"out3": f"out3-adj{int(batch):02d}.jsonl", "out4": f"out4-aud{int(batch):02d}.jsonl"}.get(
+        prefix, f"{prefix}-batch{int(batch):02d}-*.jsonl")
+    for f in sorted(WORK.glob(pattern)):
         for k, line in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
             if not line.strip():
                 continue
@@ -339,17 +358,130 @@ def check(batch):
                 bad += 1
                 continue
             seen.add(ix["doc"])
-            _, subs, _, _, _, problems = judge(ix, r, doc_pages(KIT / ix["pc"]), areas, audiences)
+            _, subs, _, _, _, problems = judge(ix, r, pages_for(ix, r), areas, audiences)
+            if prefix == "out4":  # audience only
+                problems = [x for x in problems if x[0] == "audience"]
+                if not r.get("audience"):
+                    print(f"DOC {ix['doc']}: no audience given" + (f" (note: {r['note']})" if r.get("note") else ""))
             for kind, what in problems:
                 print(f"DOC {ix['doc']}: {kind}: {what}")
                 bad += 1
-            if not subs and not ix["noText"]:
+            if not subs and not ix["noText"] and prefix != "out4":
                 print(f"DOC {ix['doc']}: no subject kept")
                 bad += 1
     missing = sorted(mine - seen)
     if missing:
         print(f"no line yet for DOC {', '.join(map(str, missing))}")
     print(f"batch {int(batch):02d}: {len(seen)} of {len(mine)} documents read, {bad} problems")
+
+
+def read_lines(prefix, index):
+    out = {}
+    for f in sorted(WORK.glob(f"{prefix}-*.jsonl")):
+        for line in f.read_text(encoding="utf-8").splitlines():
+            try:
+                r = json.loads(line)
+                if index[int(r["doc"])]["sha256"].startswith(r["sha"]):
+                    out[int(r["doc"])] = r
+            except Exception:
+                continue
+    return out
+
+
+def subject_set(r):
+    return frozenset((SYNONYMS.get(x.get("area"), x.get("area")), x.get("class")) for x in (r or {}).get("subjects") or [])
+
+
+def blocks_of():
+    blocks = {}
+    for f in sorted(WORK.glob("batch*-part*.txt")):
+        for b in f.read_text(encoding="utf-8").split("\n\n=== DOC "):
+            b = b if b.startswith("=== DOC") else "=== DOC " + b
+            m = re.match(r"=== DOC (\d+) ", b)
+            if m:
+                blocks[int(m.group(1))] = b.strip()
+    return blocks
+
+
+def audience():
+    """Documents whose final subjects are medical but that have no audience: one packet for an audience reader."""
+    todo = json.loads((WORK / "aud-todo.json").read_text(encoding="utf-8"))
+    blocks = blocks_of()
+    text = "\n".join(f"##### DOC {n}\n{blocks[int(n)]}\n--- subjects ---\n{json.dumps(subs, ensure_ascii=False)}\n"
+                     for n, subs in todo.items())
+    (WORK / "aud01.txt").write_text(text, encoding="utf-8")
+    (WORK / "aud-index.json").write_text(json.dumps({"1": [int(n) for n in todo]}), encoding="utf-8")
+    print(f"{len(todo)} documents -> aud01.txt ({len(text):,} chars)")
+
+
+def sample(seed, n="40", exclude=""):
+    """An audit sample: n registered library entries drawn with seed, minus the DOCs in the exclude files."""
+    import random
+    index = {i["sha256"]: i for i in json.loads((WORK / "index.json").read_text(encoding="utf-8"))}
+    skip = {int(x) for f in filter(None, exclude.split(","))  # earlier samples, comma-separated
+            for x in re.findall(r"=== DOC (\d+) ", (WORK / f).read_text(encoding="utf-8"))}
+    keep = ("audience", "pubNumber", "editionPrinted", "supersedes", "subjects", "flags")
+    pool = [e for e in json.loads(SOURCES.read_text(encoding="utf-8"))["entries"]
+            if e["id"].startswith("lib-") and e["sha256"] in index and index[e["sha256"]]["doc"] not in skip]
+    picked = random.Random(int(seed)).sample(sorted(pool, key=lambda e: e["id"]), int(n))
+    blocks = blocks_of()
+    out = []
+    for k, e in enumerate(picked, 1):
+        values = {f: e[f] for f in keep if f in e}
+        values["subjects"] = [{"area": x["area"], "class": x["class"]} for x in values.get("subjects", [])]
+        out.append(f"##### ITEM {k}\n{blocks[index[e['sha256']]['doc']]}\n--- register values ---\n"
+                   f"{json.dumps(values, ensure_ascii=False)}\n")
+    (WORK / f"audit-sample-{seed}.txt").write_text("\n".join(out), encoding="utf-8")
+    print(f"{len(out)} items from {len(pool)} entries -> audit-sample-{seed}.txt")
+
+
+def compare():
+    """Double coding: pass 1 (out-) against pass 2 (out2-); disagreements go to adjudication packets."""
+    import random
+    index = {i["doc"]: i for i in json.loads((WORK / "index.json").read_text(encoding="utf-8"))}
+    one, two = read_lines("out", index), read_lines("out2", index)
+    blocks = {}
+    for f in sorted(WORK.glob("batch*-part*.txt")):
+        for b in f.read_text(encoding="utf-8").split("\n\n=== DOC "):
+            b = b if b.startswith("=== DOC") else "=== DOC " + b
+            m = re.match(r"=== DOC (\d+) ", b)
+            if m:
+                blocks[int(m.group(1))] = b.strip()
+    stats = Counter()
+    todo = []
+    for n in sorted(index):
+        if n not in one or n not in two:
+            stats["missing a pass"] += 1
+            continue
+        a, b = subject_set(one[n]), subject_set(two[n])
+        if a == b:
+            stats["same areas and classes"] += 1
+        elif {x for x, _ in a} == {x for x, _ in b}:
+            stats["same areas, class differs"] += 1
+            todo.append(n)
+        else:
+            stats["areas differ"] += 1
+            todo.append(n)
+    rng = random.Random(20261204)
+    packets, cur, size = [], [], 0
+    for n in todo:
+        pair = [one[n].get("subjects") or [], two[n].get("subjects") or []]
+        rng.shuffle(pair)  # the adjudicator does not know which pass is which
+        text = (f"##### DOC {n}\n{blocks[n]}\n--- reading A ---\n{json.dumps(pair[0], ensure_ascii=False)}\n"
+                f"--- reading B ---\n{json.dumps(pair[1], ensure_ascii=False)}\n")
+        if cur and size + len(text) > PART_CHARS * 3:
+            packets.append(cur)
+            cur, size = [], 0
+        cur.append((n, text))
+        size += len(text)
+    if cur:
+        packets.append(cur)
+    adj = {}
+    for k, packet in enumerate(packets, 1):
+        (WORK / f"adj{k:02d}.txt").write_text("\n".join(t for _, t in packet), encoding="utf-8")
+        adj[str(k)] = [n for n, _ in packet]
+    (WORK / "adj-index.json").write_text(json.dumps(adj), encoding="utf-8")
+    print(dict(stats), f"-> {len(todo)} to adjudicate in {len(packets)} packets")
 
 
 def merge():
@@ -377,6 +509,19 @@ def merge():
                 bad_lines += 1
                 continue
             reads[ix["doc"]] = r
+    two, three, four = read_lines("out2", index), read_lines("out3", index), read_lines("out4", index)
+    source_of_subjects = Counter()
+    for n, r in reads.items():  # subjects: adjudicated > both passes agree > pass 1 alone
+        if n in three:
+            r["subjects"] = three[n].get("subjects") or []
+            source_of_subjects["adjudicated"] += 1
+        elif n in two and subject_set(two[n]) == subject_set(r):
+            source_of_subjects["both passes agree"] += 1
+        else:
+            source_of_subjects["pass 1 only (not yet adjudicated)"] += 1
+        if not r.get("audience") and (four.get(n) or {}).get("audience"):  # the audience pass
+            r["audience"] = four[n]["audience"]
+            source_of_subjects["audience from the audience pass"] += 1
     data = json.loads(SOURCES.read_text(encoding="utf-8"))
     old = [e for e in data["entries"] if not e["id"].startswith("lib-")]
     old_sha = {e.get("sha256") for e in old}
@@ -386,6 +531,7 @@ def merge():
     medical = MEDICAL_AREAS | set(NEW_MEDICAL)
     siblings = Counter(i["id"] for i in index.values())
     judged = {}
+    aud_todo = {}
     for n, ix in sorted(index.items()):
         r = reads.get(n)
         if ix["sha256"] in old_sha:
@@ -393,7 +539,7 @@ def merge():
         if r is None:
             unregistered.append((ix, "not read"))
             continue
-        pages = pages_cache.setdefault(n, doc_pages(KIT / ix["pc"]))
+        pages = pages_cache.setdefault(n, pages_for(ix, r))
         judged[n] = judge(ix, r, pages, areas, audiences)
         for kind, _ in judged[n][5]:
             dropped[kind] += 1
@@ -422,6 +568,7 @@ def merge():
                 ev["audience"] = {"file": src, **q}
             else:
                 unregistered.append((ix, "medical subject, but no audience is stated in its pages or its series"))
+                aud_todo[str(n)] = [{"area": x["area"], "class": x["class"]} for x in subs]
                 continue
         ev["subjects"] = sev
         base = lane_c.get(ix["sha256"])
@@ -470,6 +617,7 @@ def merge():
         if ids[e["id"]] > 1:
             e["id"] = f"{e['id']}-{e['sha256'][12:16]}"
     data["entries"] = old + entries
+    (WORK / "aud-todo.json").write_text(json.dumps(aud_todo), encoding="utf-8")
     SOURCES.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     historic = sorted({name.rsplit("/", 1)[-1] for x in data["entries"] if "historic" in x["flags"]
                        for name in [x["file"], (x.get("trim") or {}).get("output")] if name})  # test_kit's rule
@@ -488,6 +636,7 @@ def merge():
            f"supersedes {sum('supersedes' in e for e in entries)}, historic {sum('historic' in e['flags'] for e in entries)}, "
            f"edition-printed-differs {sum('edition-printed-differs' in e['flags'] for e in entries)}",
            f"- Values dropped because the quote was not on its page: {dict(dropped)}",
+           f"- Subjects from: {dict(source_of_subjects)}",
            f"- Against Lane C's unevidenced entries: {dict(agree)}",
            f"- Areas the readers asked for that the schema lacks: {dict(new_areas.most_common())}", "",
            "## Not registered", ""]
@@ -497,4 +646,5 @@ def merge():
 
 
 if __name__ == "__main__":
-    {"extract": extract, "merge": merge, "check": check}[sys.argv[1]](*sys.argv[2:])
+    {"extract": extract, "merge": merge, "check": check, "compare": compare,
+     "audience": audience, "sample": sample}[sys.argv[1]](*sys.argv[2:])

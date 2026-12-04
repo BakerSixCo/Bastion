@@ -136,7 +136,7 @@ review (2026-12-02: docling 2.150.1, pinned in `tools/library/requirements-docli
 | | Work | Needs |
 |---|---|---|
 | P1 | Source register: fields, schema, tests, filled for the 190 own-tier documents | done 2026-12-02 |
-| P1 (new library) | 1,615 of 1,660 library documents registered from their own pages; every quote checked by code (`register_read.py`, `register-report.md`); subject list widened to 107 areas. Audit of 40: printed fields right, 10 of 40 subject sets wrong, so subjects get a second independent pass and adjudication | pass 1 done 2026-12-04 |
+| P1 (new library) | 1,609 of 1,660 library documents registered from their own pages; every quote checked by code (`register_read.py`, `register-report.md`); subject list widened to 107 areas. Audit 1 of 40: printed fields right, 10 of 40 subject sets wrong, so subjects were double-coded: a second independent pass agreed on 852 documents, the other 808 were adjudicated blind from the pages, and an audience pass filled 26 medical documents. Not registered: 26 files with no subject (figures, indexes, dividers), 23 scans awaiting OCR, 2 with no stated audience. Audit 2 (40 fresh) and a GPT audit (Lane D, 60) next | adjudicated 2026-12-04 |
 | P1b | Issuer status of each document, checked on the PC; reference-tier documents classified | PC network access to the issuers' indexes |
 | P2 | Parse sample; baseline tree (outline, numbering, `pdftotext` boxes) and Docling scored against it | Docling installed (owner OK 2026-12-02); full conversion running (243 PDFs, 22,438 pages, about 10 h) |
 | P3 | Overlap map and labels; review report for medical labels | P2 |

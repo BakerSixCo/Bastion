@@ -7412,7 +7412,7 @@
     },
     {
      "area": "radiation-protection",
-     "class": 2
+     "class": 1
     }
    ]
   },
@@ -7459,11 +7459,11 @@
    "audience": "official",
    "subjects": [
     {
-     "area": "incident-management",
+     "area": "radiation-protection",
      "class": 1
     },
     {
-     "area": "radiation-protection",
+     "area": "emergency-preparedness",
      "class": 1
     }
    ]
@@ -7551,11 +7551,15 @@
    "audience": "clinician",
    "subjects": [
     {
-     "area": "hazards",
+     "area": "cbrn-medical",
      "class": 3
     },
     {
-     "area": "cbrn-medical",
+     "area": "physics",
+     "class": 3
+    },
+    {
+     "area": "hazards",
      "class": 3
     }
    ]
@@ -7574,7 +7578,7 @@
    "flags": [],
    "subjects": [
     {
-     "area": "hazards",
+     "area": "physics",
      "class": 3
     }
    ]
@@ -7593,7 +7597,7 @@
    "flags": [],
    "subjects": [
     {
-     "area": "hazards",
+     "area": "physics",
      "class": 3
     }
    ]
@@ -7778,26 +7782,6 @@
    ]
   },
   {
-   "id": "lib-f0397-0f45b7448e63",
-   "file": "Medical Consequences of Radiological and Nuclear Weapons (2012) - 15 chap2figure2-4.pdf",
-   "title": "Medical Consequences of Radiological and Nuclear Weapons (Textbooks of Military Medicine)",
-   "publisher": "Borden Institute, U.S. Army Medical Center of Excellence (Office of The Surgeon General)",
-   "edition": null,
-   "sha256": "0f45b7448e63306013bad1a23e53a63b9cb2650e0b3a9914b3ed432f3d821470",
-   "origin": "url",
-   "url": "https://medcoe.army.mil/pfw-images/borden/nuclearwarfare/chap2figure2-4.pdf",
-   "licence": "US federal government work, public domain (17 USC 105); an offline copy may be passed on",
-   "tier": "own",
-   "flags": [],
-   "audience": "clinician",
-   "subjects": [
-    {
-     "area": "cbrn-medical",
-     "class": 3
-    }
-   ]
-  },
-  {
    "id": "lib-f0397-ef0eab1b0a2b",
    "file": "Medical Consequences of Radiological and Nuclear Weapons (2012) - 16 chap2figure2-5.pdf",
    "title": "Medical Consequences of Radiological and Nuclear Weapons (Textbooks of Military Medicine)",
@@ -7838,26 +7822,6 @@
    ]
   },
   {
-   "id": "lib-f0397-63de88761f87",
-   "file": "Medical Consequences of Radiological and Nuclear Weapons (2012) - 18 chap2figure2-7.pdf",
-   "title": "Medical Consequences of Radiological and Nuclear Weapons (Textbooks of Military Medicine)",
-   "publisher": "Borden Institute, U.S. Army Medical Center of Excellence (Office of The Surgeon General)",
-   "edition": null,
-   "sha256": "63de88761f875613e73e2eaa8e408dc55cb2adde33c5a66b13ce04e4766fd3ba",
-   "origin": "url",
-   "url": "https://medcoe.army.mil/pfw-images/borden/nuclearwarfare/chap2figure2-7.pdf",
-   "licence": "US federal government work, public domain (17 USC 105); an offline copy may be passed on",
-   "tier": "own",
-   "flags": [],
-   "audience": "clinician",
-   "subjects": [
-    {
-     "area": "cbrn-medical",
-     "class": 3
-    }
-   ]
-  },
-  {
    "id": "lib-f0397-8780b2944496",
    "file": "Medical Consequences of Radiological and Nuclear Weapons (2012) - 19 chap2figure2-8.pdf",
    "title": "Medical Consequences of Radiological and Nuclear Weapons (Textbooks of Military Medicine)",
@@ -7869,10 +7833,9 @@
    "licence": "US federal government work, public domain (17 USC 105); an offline copy may be passed on",
    "tier": "own",
    "flags": [],
-   "audience": "clinician",
    "subjects": [
     {
-     "area": "cbrn-medical",
+     "area": "radiation-protection",
      "class": 3
     }
    ]
@@ -7976,7 +7939,7 @@
    "audience": "clinician",
    "subjects": [
     {
-     "area": "cbrn-medical",
+     "area": "clinical-medicine",
      "class": 3
     }
    ]
@@ -8013,10 +7976,9 @@
    "licence": "US federal government work, public domain (17 USC 105); an offline copy may be passed on",
    "tier": "own",
    "flags": [],
-   "audience": "clinician",
    "subjects": [
     {
-     "area": "cbrn-medical",
+     "area": "language-literacy",
      "class": 3
     }
    ]
@@ -8127,10 +8089,6 @@
     {
      "area": "cbrn-medical",
      "class": 1
-    },
-    {
-     "area": "triage",
-     "class": 2
     }
    ]
   },
@@ -8184,11 +8142,11 @@
    "audience": "lay",
    "subjects": [
     {
-     "area": "medicines",
+     "area": "cbrn-medical",
      "class": 1
     },
     {
-     "area": "radiation-protection",
+     "area": "medicines",
      "class": 1
     }
    ]
@@ -8208,11 +8166,11 @@
    "audience": "lay",
    "subjects": [
     {
-     "area": "medicines",
+     "area": "cbrn-medical",
      "class": 1
     },
     {
-     "area": "radiation-protection",
+     "area": "medicines",
      "class": 1
     }
    ]
@@ -8241,6 +8199,10 @@
      "class": 1
     },
     {
+     "area": "cbrn-medical",
+     "class": 1
+    },
+    {
      "area": "medicines",
      "class": 1
     }
@@ -8261,6 +8223,10 @@
    "pubNumber": "ORNL-5037",
    "audience": "lay",
    "subjects": [
+    {
+     "area": "survival",
+     "class": 1
+    },
     {
      "area": "radiation-protection",
      "class": 1
@@ -8307,6 +8273,10 @@
    "audience": "official",
    "subjects": [
     {
+     "area": "radiation-protection",
+     "class": 1
+    },
+    {
      "area": "emergency-preparedness",
      "class": 1
     }
@@ -8331,12 +8301,12 @@
    },
    "subjects": [
     {
-     "area": "emergency-preparedness",
-     "class": 1
+     "area": "radiation-protection",
+     "class": 3
     },
     {
-     "area": "radiation-protection",
-     "class": 1
+     "area": "emergency-preparedness",
+     "class": 3
     }
    ]
   },
@@ -8387,7 +8357,7 @@
    },
    "subjects": [
     {
-     "area": "hazards",
+     "area": "occupational-safety",
      "class": 1
     }
    ]
@@ -8407,11 +8377,15 @@
    "audience": "clinician",
    "subjects": [
     {
-     "area": "cbrn-medical",
+     "area": "history",
      "class": 3
     },
     {
      "area": "hazards",
+     "class": 3
+    },
+    {
+     "area": "cbrn-medical",
      "class": 3
     }
    ]
@@ -8430,7 +8404,7 @@
    "flags": [],
    "subjects": [
     {
-     "area": "hazards",
+     "area": "history",
      "class": 3
     }
    ]
@@ -8450,6 +8424,10 @@
    "audience": "clinician",
    "subjects": [
     {
+     "area": "history",
+     "class": 3
+    },
+    {
      "area": "cbrn-medical",
      "class": 3
     }
@@ -8468,6 +8446,10 @@
    "tier": "own",
    "flags": [],
    "subjects": [
+    {
+     "area": "history",
+     "class": 3
+    },
     {
      "area": "hazards",
      "class": 3
@@ -8551,10 +8533,6 @@
     {
      "area": "cbrn-medical",
      "class": 3
-    },
-    {
-     "area": "burns",
-     "class": 3
     }
    ]
   },
@@ -8597,7 +8575,7 @@
      "class": 3
     },
     {
-     "area": "hazards",
+     "area": "poisoning",
      "class": 3
     }
    ]
@@ -8616,6 +8594,10 @@
    "flags": [],
    "audience": "clinician",
    "subjects": [
+    {
+     "area": "poisoning",
+     "class": 3
+    },
     {
      "area": "cbrn-medical",
      "class": 3
@@ -8679,6 +8661,10 @@
     {
      "area": "cbrn-medical",
      "class": 3
+    },
+    {
+     "area": "military-medicine",
+     "class": 3
     }
    ]
   },
@@ -8741,7 +8727,7 @@
    "audience": "clinician",
    "subjects": [
     {
-     "area": "cbrn-medical",
+     "area": "hazards",
      "class": 3
     }
    ]
@@ -8761,7 +8747,7 @@
    "audience": "clinician",
    "subjects": [
     {
-     "area": "cbrn-medical",
+     "area": "occupational-safety",
      "class": 3
     }
    ]
@@ -8783,6 +8769,10 @@
     {
      "area": "cbrn-medical",
      "class": 3
+    },
+    {
+     "area": "poisoning",
+     "class": 3
     }
    ]
   },
@@ -8801,7 +8791,7 @@
    "audience": "clinician",
    "subjects": [
     {
-     "area": "cbrn-medical",
+     "area": "military-medicine",
      "class": 3
     }
    ]
@@ -8820,6 +8810,10 @@
    "flags": [],
    "audience": "clinician",
    "subjects": [
+    {
+     "area": "pediatrics",
+     "class": 3
+    },
     {
      "area": "cbrn-medical",
      "class": 3
@@ -8897,10 +8891,6 @@
     {
      "area": "cbrn-medical",
      "class": 1
-    },
-    {
-     "area": "triage",
-     "class": 2
     }
    ]
   },
@@ -8958,7 +8948,7 @@
      "class": 1
     },
     {
-     "area": "incident-management",
+     "area": "hazards",
      "class": 1
     }
    ]
@@ -8983,10 +8973,6 @@
    "subjects": [
     {
      "area": "hazards",
-     "class": 1
-    },
-    {
-     "area": "incident-management",
      "class": 1
     }
    ]
@@ -9038,10 +9024,6 @@
     {
      "area": "cbrn-medical",
      "class": 3
-    },
-    {
-     "area": "infection",
-     "class": 3
     }
    ]
   },
@@ -9059,7 +9041,7 @@
    "flags": [],
    "subjects": [
     {
-     "area": "hazards",
+     "area": "history",
      "class": 3
     }
    ]
@@ -9079,11 +9061,11 @@
    "audience": "clinician",
    "subjects": [
     {
-     "area": "cbrn-medical",
+     "area": "public-health",
      "class": 3
     },
     {
-     "area": "infection",
+     "area": "cbrn-medical",
      "class": 3
     }
    ]
@@ -9147,10 +9129,6 @@
    "subjects": [
     {
      "area": "cbrn-medical",
-     "class": 3
-    },
-    {
-     "area": "infection",
      "class": 3
     }
    ]
@@ -9358,6 +9336,10 @@
    "audience": "clinician",
    "subjects": [
     {
+     "area": "poisoning",
+     "class": 3
+    },
+    {
      "area": "cbrn-medical",
      "class": 3
     }
@@ -9377,6 +9359,10 @@
    "flags": [],
    "audience": "clinician",
    "subjects": [
+    {
+     "area": "poisoning",
+     "class": 3
+    },
     {
      "area": "cbrn-medical",
      "class": 3
@@ -9400,6 +9386,10 @@
     {
      "area": "cbrn-medical",
      "class": 3
+    },
+    {
+     "area": "poisoning",
+     "class": 3
     }
    ]
   },
@@ -9417,6 +9407,10 @@
    "flags": [],
    "audience": "clinician",
    "subjects": [
+    {
+     "area": "poisoning",
+     "class": 3
+    },
     {
      "area": "cbrn-medical",
      "class": 3
@@ -9442,6 +9436,10 @@
      "class": 3
     },
     {
+     "area": "poisoning",
+     "class": 3
+    },
+    {
      "area": "cbrn-medical",
      "class": 3
     }
@@ -9463,6 +9461,10 @@
    "subjects": [
     {
      "area": "cbrn-medical",
+     "class": 3
+    },
+    {
+     "area": "poisoning",
      "class": 3
     },
     {
@@ -9628,6 +9630,10 @@
     {
      "area": "cbrn-medical",
      "class": 3
+    },
+    {
+     "area": "clinical-medicine",
+     "class": 3
     }
    ]
   },
@@ -9648,6 +9654,10 @@
     {
      "area": "cbrn-medical",
      "class": 3
+    },
+    {
+     "area": "infection",
+     "class": 3
     }
    ]
   },
@@ -9665,6 +9675,10 @@
    "flags": [],
    "audience": "clinician",
    "subjects": [
+    {
+     "area": "infection",
+     "class": 3
+    },
     {
      "area": "cbrn-medical",
      "class": 3
@@ -9686,7 +9700,11 @@
    "audience": "clinician",
    "subjects": [
     {
-     "area": "infection",
+     "area": "history",
+     "class": 3
+    },
+    {
+     "area": "cbrn-medical",
      "class": 3
     }
    ]
@@ -9703,9 +9721,14 @@
    "licence": "US federal government work, public domain (17 USC 105); an offline copy may be passed on",
    "tier": "own",
    "flags": [],
+   "audience": "clinician",
    "subjects": [
     {
-     "area": "hazards",
+     "area": "occupational-safety",
+     "class": 3
+    },
+    {
+     "area": "infection",
      "class": 3
     }
    ]
@@ -9722,9 +9745,14 @@
    "licence": "US federal government work, public domain (17 USC 105); an offline copy may be passed on",
    "tier": "own",
    "flags": [],
+   "audience": "clinician",
    "subjects": [
     {
-     "area": "hazards",
+     "area": "public-health",
+     "class": 3
+    },
+    {
+     "area": "occupational-safety",
      "class": 3
     }
    ]
@@ -9741,10 +9769,13 @@
    "licence": "US federal government work, public domain (17 USC 105); an offline copy may be passed on",
    "tier": "own",
    "flags": [],
-   "audience": "clinician",
    "subjects": [
     {
-     "area": "cbrn-medical",
+     "area": "health-systems",
+     "class": 3
+    },
+    {
+     "area": "history",
      "class": 3
     }
    ]
@@ -9853,7 +9884,7 @@
     },
     {
      "area": "infection",
-     "class": 2
+     "class": 1
     }
    ]
   },
@@ -9880,8 +9911,8 @@
      "class": 1
     },
     {
-     "area": "infection",
-     "class": 2
+     "area": "public-health",
+     "class": 1
     }
    ]
   },
@@ -9921,6 +9952,54 @@
    ]
   },
   {
+   "id": "lib-f0433-800d818aa619",
+   "file": "PRISM - Primary Response Incident Scene Management - 01 prism-volume-1.pdf",
+   "title": "PRISM: Primary Response Incident Scene Management (evidence-based guidance for disrobe and decontamination of chemical casualties)",
+   "publisher": "HHS BARDA (hosted on CHEMM)",
+   "edition": null,
+   "sha256": "800d818aa619dac7704b17e0b73aa3193f32a64abcb9e9fb307c8712c622d7a3",
+   "origin": "url",
+   "url": "https://chemm.hhs.gov/media/mrigqkxy/prism-volume-1_strategic-guidance-second-edition.pdf",
+   "licence": "US federal government work, public domain (17 USC 105); an offline copy may be passed on",
+   "tier": "own",
+   "flags": [],
+   "editionPrinted": {
+    "text": "Second Edition",
+    "page": 3
+   },
+   "audience": "official",
+   "subjects": [
+    {
+     "area": "cbrn-medical",
+     "class": 1
+    }
+   ]
+  },
+  {
+   "id": "lib-f0433-f356b7ea0628",
+   "file": "PRISM - Primary Response Incident Scene Management - 02 prism-volume-2.pdf",
+   "title": "PRISM: Primary Response Incident Scene Management (evidence-based guidance for disrobe and decontamination of chemical casualties)",
+   "publisher": "HHS BARDA (hosted on CHEMM)",
+   "edition": null,
+   "sha256": "f356b7ea06281c056dba903b1243faa3f1a56512fb0d10c99ff44d063d269e5d",
+   "origin": "url",
+   "url": "https://chemm.hhs.gov/media/1wbdrgyj/prism-volume-2_tactical-guidance-second-edition.pdf",
+   "licence": "US federal government work, public domain (17 USC 105); an offline copy may be passed on",
+   "tier": "own",
+   "flags": [],
+   "editionPrinted": {
+    "text": "Second Edition",
+    "page": 3
+   },
+   "audience": "trained",
+   "subjects": [
+    {
+     "area": "cbrn-medical",
+     "class": 1
+    }
+   ]
+  },
+  {
    "id": "lib-f0433-7f6346a38c90",
    "file": "PRISM - Primary Response Incident Scene Management - 03 prism-volume-3.pdf",
    "title": "PRISM: Primary Response Incident Scene Management (evidence-based guidance for disrobe and decontamination of chemical casualties)",
@@ -9936,9 +10015,10 @@
     "text": "Second Edition",
     "page": 2
    },
+   "audience": "trained",
    "subjects": [
     {
-     "area": "incident-management",
+     "area": "cbrn-medical",
      "class": 1
     }
    ]
@@ -9963,7 +10043,7 @@
    "audience": "official",
    "subjects": [
     {
-     "area": "hazards",
+     "area": "occupational-safety",
      "class": 1
     }
    ]
@@ -9982,7 +10062,7 @@
    "flags": [],
    "subjects": [
     {
-     "area": "hazards",
+     "area": "occupational-safety",
      "class": 1
     }
    ]
@@ -10004,6 +10084,10 @@
     {
      "area": "infection",
      "class": 1
+    },
+    {
+     "area": "occupational-safety",
+     "class": 1
     }
    ]
   },
@@ -10021,7 +10105,7 @@
    "flags": [],
    "subjects": [
     {
-     "area": "hazards",
+     "area": "occupational-safety",
      "class": 1
     }
    ]
@@ -10040,6 +10124,10 @@
    "flags": [],
    "audience": "trained",
    "subjects": [
+    {
+     "area": "occupational-safety",
+     "class": 1
+    },
     {
      "area": "infection",
      "class": 1
@@ -10060,7 +10148,7 @@
    "flags": [],
    "subjects": [
     {
-     "area": "hazards",
+     "area": "occupational-safety",
      "class": 1
     }
    ]
@@ -10078,6 +10166,10 @@
    "tier": "own",
    "flags": [],
    "subjects": [
+    {
+     "area": "occupational-safety",
+     "class": 1
+    },
     {
      "area": "incident-management",
      "class": 1
@@ -10101,6 +10193,10 @@
     {
      "area": "heat-illness",
      "class": 1
+    },
+    {
+     "area": "occupational-safety",
+     "class": 1
     }
    ]
   },
@@ -10118,7 +10214,7 @@
    "flags": [],
    "subjects": [
     {
-     "area": "hazards",
+     "area": "occupational-safety",
      "class": 1
     }
    ]
@@ -10138,7 +10234,7 @@
    "audience": "official",
    "subjects": [
     {
-     "area": "hazards",
+     "area": "occupational-safety",
      "class": 1
     }
    ]
@@ -10157,7 +10253,7 @@
    "flags": [],
    "subjects": [
     {
-     "area": "hazards",
+     "area": "occupational-safety",
      "class": 1
     }
    ]
@@ -10176,7 +10272,7 @@
    "flags": [],
    "subjects": [
     {
-     "area": "hazards",
+     "area": "occupational-safety",
      "class": 1
     }
    ]
@@ -10195,7 +10291,7 @@
    "flags": [],
    "subjects": [
     {
-     "area": "hazards",
+     "area": "occupational-safety",
      "class": 1
     }
    ]
@@ -10214,7 +10310,7 @@
    "flags": [],
    "subjects": [
     {
-     "area": "hazards",
+     "area": "occupational-safety",
      "class": 1
     }
    ]
@@ -10233,7 +10329,7 @@
    "flags": [],
    "subjects": [
     {
-     "area": "hazards",
+     "area": "occupational-safety",
      "class": 1
     }
    ]
@@ -10253,11 +10349,11 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "drowning",
+     "area": "occupational-safety",
      "class": 1
     },
     {
-     "area": "hazards",
+     "area": "drowning",
      "class": 1
     }
    ]
@@ -10276,7 +10372,7 @@
    "flags": [],
    "subjects": [
     {
-     "area": "hazards",
+     "area": "occupational-safety",
      "class": 1
     }
    ]
@@ -10295,7 +10391,7 @@
    "flags": [],
    "subjects": [
     {
-     "area": "hazards",
+     "area": "occupational-safety",
      "class": 1
     }
    ]
@@ -10312,9 +10408,14 @@
    "licence": "US federal government work, public domain; an offline copy may be passed on",
    "tier": "own",
    "flags": [],
+   "audience": "lay",
    "subjects": [
     {
-     "area": "hazards",
+     "area": "occupational-safety",
+     "class": 1
+    },
+    {
+     "area": "poisoning",
      "class": 1
     }
    ]
@@ -10334,7 +10435,7 @@
    "audience": "lay",
    "subjects": [
     {
-     "area": "hazards",
+     "area": "occupational-safety",
      "class": 1
     }
    ]
@@ -10353,6 +10454,10 @@
    "flags": [],
    "audience": "lay",
    "subjects": [
+    {
+     "area": "occupational-safety",
+     "class": 1
+    },
     {
      "area": "infection",
      "class": 1
@@ -10374,7 +10479,7 @@
    "audience": "official",
    "subjects": [
     {
-     "area": "hazards",
+     "area": "occupational-safety",
      "class": 1
     }
    ]
@@ -10394,7 +10499,7 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "hazards",
+     "area": "occupational-safety",
      "class": 1
     }
    ]
@@ -10414,7 +10519,11 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "hazards",
+     "area": "occupational-safety",
+     "class": 1
+    },
+    {
+     "area": "vehicles",
      "class": 1
     }
    ]
@@ -10433,7 +10542,7 @@
    "flags": [],
    "subjects": [
     {
-     "area": "hazards",
+     "area": "occupational-safety",
      "class": 1
     }
    ]
@@ -10453,8 +10562,12 @@
    "audience": "lay",
    "subjects": [
     {
-     "area": "hazards",
+     "area": "occupational-safety",
      "class": 1
+    },
+    {
+     "area": "clinical-medicine",
+     "class": 2
     }
    ]
   },
@@ -10473,7 +10586,7 @@
    "audience": "lay",
    "subjects": [
     {
-     "area": "hazards",
+     "area": "occupational-safety",
      "class": 1
     }
    ]
@@ -10493,7 +10606,7 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "hazards",
+     "area": "occupational-safety",
      "class": 1
     }
    ]
@@ -10513,7 +10626,7 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "hazards",
+     "area": "occupational-safety",
      "class": 1
     }
    ]
@@ -10533,7 +10646,11 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "hazards",
+     "area": "occupational-safety",
+     "class": 1
+    },
+    {
+     "area": "vehicles",
      "class": 1
     }
    ]
@@ -10552,7 +10669,7 @@
    "flags": [],
    "subjects": [
     {
-     "area": "hazards",
+     "area": "occupational-safety",
      "class": 1
     }
    ]
@@ -10572,7 +10689,7 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "hazards",
+     "area": "occupational-safety",
      "class": 1
     }
    ]
@@ -10591,7 +10708,7 @@
    "flags": [],
    "subjects": [
     {
-     "area": "hazards",
+     "area": "occupational-safety",
      "class": 1
     }
    ]
@@ -10610,12 +10727,8 @@
    "flags": [],
    "subjects": [
     {
-     "area": "hazards",
+     "area": "occupational-safety",
      "class": 1
-    },
-    {
-     "area": "emergency-preparedness",
-     "class": 2
     }
    ]
   },
@@ -10633,7 +10746,7 @@
    "flags": [],
    "subjects": [
     {
-     "area": "hazards",
+     "area": "occupational-safety",
      "class": 1
     }
    ]
@@ -10653,12 +10766,12 @@
    "audience": "lay",
    "subjects": [
     {
-     "area": "infection",
+     "area": "occupational-safety",
      "class": 1
     },
     {
-     "area": "livestock",
-     "class": 2
+     "area": "infection",
+     "class": 1
     }
    ]
   },
@@ -10676,7 +10789,31 @@
    "flags": [],
    "subjects": [
     {
-     "area": "hazards",
+     "area": "occupational-safety",
+     "class": 1
+    }
+   ]
+  },
+  {
+   "id": "lib-f0436-61a53843d0e7",
+   "file": "OSHA QuickCards - 66 PROTECT-YOURSELF-PANDEMIC-RESPIRATORY.pdf",
+   "title": "OSHA QuickCards (one-page hazard cards, e.g. amputations, animal rescuer, farm vehicles; full list on the page)",
+   "publisher": "Occupational Safety and Health Administration",
+   "edition": null,
+   "sha256": "61a53843d0e7df18da3dbea4023087e924003e0e2df252c60bb3b06d90fa4214",
+   "origin": "url",
+   "url": "https://web.archive.org/web/20260415230033id_/https://www.osha.gov/sites/default/files/publications/PROTECT-YOURSELF-PANDEMIC-RESPIRATORY.pdf",
+   "licence": "US federal government work, public domain; an offline copy may be passed on",
+   "tier": "own",
+   "flags": [],
+   "audience": "lay",
+   "subjects": [
+    {
+     "area": "occupational-safety",
+     "class": 1
+    },
+    {
+     "area": "infection",
      "class": 1
     }
    ]
@@ -10695,6 +10832,10 @@
    "flags": [],
    "audience": "lay",
    "subjects": [
+    {
+     "area": "occupational-safety",
+     "class": 1
+    },
     {
      "area": "infection",
      "class": 1
@@ -10716,7 +10857,7 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "hazards",
+     "area": "occupational-safety",
      "class": 1
     }
    ]
@@ -10735,7 +10876,7 @@
    "flags": [],
    "subjects": [
     {
-     "area": "hazards",
+     "area": "occupational-safety",
      "class": 1
     }
    ]
@@ -10754,6 +10895,10 @@
    "flags": [],
    "audience": "lay",
    "subjects": [
+    {
+     "area": "occupational-safety",
+     "class": 1
+    },
     {
      "area": "envenomation",
      "class": 1
@@ -10775,6 +10920,10 @@
    "audience": "lay",
    "subjects": [
     {
+     "area": "occupational-safety",
+     "class": 1
+    },
+    {
      "area": "vehicles",
      "class": 1
     }
@@ -10794,7 +10943,27 @@
    "flags": [],
    "subjects": [
     {
-     "area": "hazards",
+     "area": "occupational-safety",
+     "class": 1
+    }
+   ]
+  },
+  {
+   "id": "lib-f0436-295d926d6558",
+   "file": "OSHA QuickCards - 73 WEST NILE QUICK CARD.pdf",
+   "title": "OSHA QuickCards (one-page hazard cards, e.g. amputations, animal rescuer, farm vehicles; full list on the page)",
+   "publisher": "Occupational Safety and Health Administration",
+   "edition": null,
+   "sha256": "295d926d6558370e45ecbf9c0d6991997c93feb8c448c5c85bf1518bc0ede6aa",
+   "origin": "url",
+   "url": "https://web.archive.org/web/20260726132502id_/https://www.osha.gov/sites/default/files/publications/WEST_NILE_QUICK_CARD.pdf",
+   "licence": "US federal government work, public domain; an offline copy may be passed on",
+   "tier": "own",
+   "flags": [],
+   "audience": "lay",
+   "subjects": [
+    {
+     "area": "infection",
      "class": 1
     }
    ]
@@ -10813,30 +10982,7 @@
    "flags": [],
    "subjects": [
     {
-     "area": "hazards",
-     "class": 1
-    }
-   ]
-  },
-  {
-   "id": "lib-f0441-a4ba44d38aba",
-   "file": "Compiled Acute Exposure Guideline Levels (AEGLs) (2018).pdf",
-   "title": "Compiled Acute Exposure Guideline Levels (AEGLs)",
-   "publisher": "US EPA (National Advisory Committee for AEGLs)",
-   "edition": "2018",
-   "sha256": "a4ba44d38aba3814f05ee09a794c50f6b1ceab6254c302a451543cba28289db7",
-   "origin": "url",
-   "url": "https://www.epa.gov/sites/default/files/2018-08/documents/compiled_aegls_update_27jul2018.pdf",
-   "licence": "US federal government work, public domain; an offline copy may be passed on",
-   "tier": "own",
-   "flags": [],
-   "editionPrinted": {
-    "text": "July 27, 2018",
-    "page": 1
-   },
-   "subjects": [
-    {
-     "area": "hazards",
+     "area": "occupational-safety",
      "class": 1
     }
    ]
@@ -10913,7 +11059,7 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "hazards",
+     "area": "occupational-safety",
      "class": 1
     }
    ]
@@ -10998,6 +11144,10 @@
    "audience": "trained",
    "subjects": [
     {
+     "area": "engineering",
+     "class": 3
+    },
+    {
      "area": "electronics",
      "class": 3
     }
@@ -11079,7 +11229,11 @@
    "subjects": [
     {
      "area": "radio-operations",
-     "class": 1
+     "class": 3
+    },
+    {
+     "area": "physics",
+     "class": 3
     }
    ]
   },
@@ -11401,7 +11555,7 @@
    "subjects": [
     {
      "area": "cybersecurity",
-     "class": 1
+     "class": 3
     }
    ]
   },
@@ -11430,12 +11584,12 @@
    "audience": "official",
    "subjects": [
     {
-     "area": "emergency-preparedness",
+     "area": "hazards",
      "class": 1
     },
     {
      "area": "electronics",
-     "class": 2
+     "class": 1
     }
    ]
   },
@@ -11458,7 +11612,11 @@
    },
    "subjects": [
     {
-     "area": "land-navigation",
+     "area": "surveying",
+     "class": 1
+    },
+    {
+     "area": "earth-science",
      "class": 1
     }
    ]
@@ -11518,7 +11676,7 @@
     },
     {
      "area": "marine-navigation",
-     "class": 2
+     "class": 1
     }
    ]
   },
@@ -11550,6 +11708,30 @@
     {
      "area": "marine-navigation",
      "class": 1
+    },
+    {
+     "area": "radio-operations",
+     "class": 1
+    }
+   ]
+  },
+  {
+   "id": "lib-c0041-be8e3f1057e2",
+   "file": "Clinical Practice Guidelines (CPGs) - 01 CPG Index.pdf",
+   "title": "Clinical Practice Guidelines (CPGs)",
+   "publisher": "Joint Trauma System",
+   "edition": null,
+   "sha256": "be8e3f1057e2222e9747769b40cef57cf2810841b5ad4bde9de6b28ea37056e4",
+   "origin": "url",
+   "url": "https://jts.health.mil/assets/docs/cpgs/CPG_Index.pdf",
+   "licence": "US federal government-authored material is public domain under 17 USC §105; carry attribution and honor third-party not…",
+   "tier": "own",
+   "flags": [],
+   "audience": "clinician",
+   "subjects": [
+    {
+     "area": "trauma-care",
+     "class": 2
     }
    ]
   },
@@ -11574,10 +11756,6 @@
     {
      "area": "trauma-care",
      "class": 1
-    },
-    {
-     "area": "triage",
-     "class": 2
     }
    ]
   },
@@ -11607,7 +11785,7 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "education",
+     "area": "military-medicine",
      "class": 1
     }
    ]
@@ -11638,8 +11816,8 @@
    "audience": "official",
    "subjects": [
     {
-     "area": "trauma-care",
-     "class": 2
+     "area": "military-medicine",
+     "class": 1
     }
    ]
   },
@@ -11678,7 +11856,7 @@
    "audience": "clinician",
    "subjects": [
     {
-     "area": "trauma-care",
+     "area": "military-medicine",
      "class": 1
     }
    ]
@@ -11718,7 +11896,7 @@
    "audience": "clinician",
    "subjects": [
     {
-     "area": "trauma-care",
+     "area": "casualty-evacuation",
      "class": 1
     }
    ]
@@ -11797,6 +11975,10 @@
    "flags": [],
    "audience": "clinician",
    "subjects": [
+    {
+     "area": "surgery",
+     "class": 1
+    },
     {
      "area": "trauma-care",
      "class": 1
@@ -11881,6 +12063,10 @@
    "flags": [],
    "audience": "clinician",
    "subjects": [
+    {
+     "area": "surgery",
+     "class": 1
+    },
     {
      "area": "trauma-care",
      "class": 1
@@ -12270,7 +12456,7 @@
    "audience": "clinician",
    "subjects": [
     {
-     "area": "trauma-care",
+     "area": "pediatrics",
      "class": 1
     }
    ]
@@ -12289,6 +12475,10 @@
    "flags": [],
    "audience": "clinician",
    "subjects": [
+    {
+     "area": "military-medicine",
+     "class": 1
+    },
     {
      "area": "law-civics",
      "class": 2
@@ -12350,7 +12540,11 @@
    "audience": "clinician",
    "subjects": [
     {
-     "area": "trauma-care",
+     "area": "military-medicine",
+     "class": 1
+    },
+    {
+     "area": "health-systems",
      "class": 1
     }
    ]
@@ -12396,26 +12590,6 @@
    ]
   },
   {
-   "id": "lib-f0014-9e047a84e023",
-   "file": "Emergency War Surgery, 5th Edition (2018) - 38 Index.pdf",
-   "title": "Emergency War Surgery, 5th Edition (Fifth United States Revision)",
-   "publisher": "Borden Institute, US Army Medical Center of Excellence",
-   "edition": null,
-   "sha256": "9e047a84e02321bcad341996fece180f7cd3b30882bf97d07173d1e941a83b26",
-   "origin": "url",
-   "url": "https://medcoe.army.mil/pfw-images/dbimages/Index.pdf",
-   "licence": "US federal work, public domain; offline copy may be passed on (Borden Institute, US Army)",
-   "tier": "own",
-   "flags": [],
-   "audience": "clinician",
-   "subjects": [
-    {
-     "area": "trauma-care",
-     "class": 1
-    }
-   ]
-  },
-  {
    "id": "lib-f0015-92e4349ced8a",
    "file": "Combat Medic Specialist Fieldcraft - Fieldcraft II (2024).pdf",
    "title": "Combat Medic Specialist Fieldcraft: Fieldcraft II (Part 3 of a 3 Part Series)",
@@ -12434,15 +12608,7 @@
      "class": 3
     },
     {
-     "area": "eye-injury",
-     "class": 3
-    },
-    {
-     "area": "burns",
-     "class": 3
-    },
-    {
-     "area": "triage",
+     "area": "military-medicine",
      "class": 3
     }
    ]
@@ -12590,6 +12756,53 @@
    ]
   },
   {
+   "id": "lib-f0023-4bc6dc2f89ff",
+   "file": "Guidelines for essential trauma care.pdf",
+   "title": "Guidelines for essential trauma care",
+   "publisher": "World Health Organization",
+   "edition": "2012",
+   "sha256": "4bc6dc2f89ff4bdfc09ec4582e055679d91c59b38446c2ea05430cf800a5de34",
+   "origin": "url",
+   "url": "https://iris.who.int/server/api/core/bitstreams/bb6ec0b5-0990-4150-bada-ce187d17a8ad/content",
+   "licence": "WHO copyright; no CC licence named on the page (pre-2016 WHO publication: permission needed to redistribute) - personal offline copy only",
+   "tier": "own",
+   "flags": [],
+   "pubNumber": "ISBN 92 4 154640 9",
+   "audience": "official",
+   "subjects": [
+    {
+     "area": "trauma-care",
+     "class": 1
+    }
+   ]
+  },
+  {
+   "id": "lib-f0025-008000152c5f",
+   "file": "Prolonged Care (2025).pdf",
+   "title": "Prolonged Care",
+   "publisher": "Borden Institute, US Army Medical Center of Excellence",
+   "edition": "2025",
+   "sha256": "008000152c5fa27a211ec964107bb084d9926e3748c3ae92fb2e0e72d68fa37d",
+   "origin": "url",
+   "url": "https://medcoe.army.mil/pfw-images/dbimages/prolongedcare.pdf",
+   "licence": "US federal work, public domain; offline copy may be passed on (Borden Institute, US Army)",
+   "tier": "own",
+   "flags": [
+    "edition-printed-differs"
+   ],
+   "editionPrinted": {
+    "text": "United States Army, 2024",
+    "page": 6
+   },
+   "audience": "clinician",
+   "subjects": [
+    {
+     "area": "trauma-care",
+     "class": 3
+    }
+   ]
+  },
+  {
    "id": "lib-f0027-532166320281",
    "file": "Damage Control Resuscitation (DCR) in Prolonged Field Care (2018).pdf",
    "title": "Damage Control Resuscitation (DCR) in Prolonged Field Care",
@@ -12654,11 +12867,11 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "wound-care",
+     "area": "clinical-medicine",
      "class": 3
     },
     {
-     "area": "clinical-medicine",
+     "area": "military-medicine",
      "class": 3
     }
    ]
@@ -12690,6 +12903,10 @@
    "subjects": [
     {
      "area": "trauma-care",
+     "class": 1
+    },
+    {
+     "area": "casualty-evacuation",
      "class": 1
     }
    ]
@@ -12816,6 +13033,10 @@
     {
      "area": "cbrn-medical",
      "class": 1
+    },
+    {
+     "area": "poisoning",
+     "class": 1
     }
    ]
   },
@@ -12871,26 +13092,6 @@
     {
      "area": "heat-illness",
      "class": 1
-    }
-   ]
-  },
-  {
-   "id": "lib-f0059-db17cf6b160d",
-   "file": "Medical Aspects of Harsh Environments, Volume 1 - 01 frontise1.pdf",
-   "title": "Medical Aspects of Harsh Environments, Volume 1 (hot and cold environments)",
-   "publisher": "Borden Institute, US Army Medical Center of Excellence",
-   "edition": null,
-   "sha256": "db17cf6b160da3c1547aabb72f65359ca19dac0208341c54be6e3b39c6f6437e",
-   "origin": "url",
-   "url": "https://medcoe.army.mil/pfw-images/borden/harshenv1/frontise1.pdf",
-   "licence": "US federal work, public domain; offline copy may be passed on (Borden Institute, US Army)",
-   "tier": "own",
-   "flags": [],
-   "audience": "clinician",
-   "subjects": [
-    {
-     "area": "heat-illness",
-     "class": 3
     }
    ]
   },
@@ -12951,6 +13152,10 @@
     {
      "area": "heat-illness",
      "class": 3
+    },
+    {
+     "area": "health-fitness",
+     "class": 3
     }
    ]
   },
@@ -12968,6 +13173,10 @@
    "flags": [],
    "audience": "clinician",
    "subjects": [
+    {
+     "area": "mental-health",
+     "class": 3
+    },
     {
      "area": "heat-illness",
      "class": 3
@@ -13071,25 +13280,9 @@
     {
      "area": "heat-illness",
      "class": 3
-    }
-   ]
-  },
-  {
-   "id": "lib-f0059-7525f81cbf9f",
-   "file": "Medical Aspects of Harsh Environments, Volume 1 - 11 frontise2.pdf",
-   "title": "Medical Aspects of Harsh Environments, Volume 1 (hot and cold environments)",
-   "publisher": "Borden Institute, US Army Medical Center of Excellence",
-   "edition": null,
-   "sha256": "7525f81cbf9f90e982a1a855da8684c0616815c22f3ab42f1d7d66d3f64fdc16",
-   "origin": "url",
-   "url": "https://medcoe.army.mil/pfw-images/borden/harshenv1/frontise2.pdf",
-   "licence": "US federal work, public domain; offline copy may be passed on (Borden Institute, US Army)",
-   "tier": "own",
-   "flags": [],
-   "audience": "clinician",
-   "subjects": [
+    },
     {
-     "area": "cold-injury",
+     "area": "military-medicine",
      "class": 3
     }
    ]
@@ -13108,6 +13301,10 @@
    "flags": [],
    "audience": "clinician",
    "subjects": [
+    {
+     "area": "history",
+     "class": 3
+    },
     {
      "area": "cold-injury",
      "class": 3
@@ -13146,9 +13343,14 @@
    "licence": "US federal work, public domain; offline copy may be passed on (Borden Institute, US Army)",
    "tier": "own",
    "flags": [],
+   "audience": "clinician",
    "subjects": [
     {
-     "area": "cold-weather",
+     "area": "mental-health",
+     "class": 3
+    },
+    {
+     "area": "cold-injury",
      "class": 3
     }
    ]
@@ -13254,6 +13456,10 @@
     {
      "area": "cold-injury",
      "class": 3
+    },
+    {
+     "area": "drowning",
+     "class": 3
     }
    ]
   },
@@ -13272,7 +13478,7 @@
    "audience": "clinician",
    "subjects": [
     {
-     "area": "cold-injury",
+     "area": "military-medicine",
      "class": 3
     },
     {
@@ -13296,6 +13502,10 @@
    "audience": "clinician",
    "subjects": [
     {
+     "area": "military-medicine",
+     "class": 3
+    },
+    {
      "area": "altitude-illness",
      "class": 3
     }
@@ -13315,6 +13525,10 @@
    "flags": [],
    "audience": "clinician",
    "subjects": [
+    {
+     "area": "history",
+     "class": 3
+    },
     {
      "area": "altitude-illness",
      "class": 3
@@ -13358,6 +13572,10 @@
     {
      "area": "altitude-illness",
      "class": 3
+    },
+    {
+     "area": "health-fitness",
+     "class": 3
     }
    ]
   },
@@ -13375,6 +13593,10 @@
    "flags": [],
    "audience": "clinician",
    "subjects": [
+    {
+     "area": "mental-health",
+     "class": 3
+    },
     {
      "area": "altitude-illness",
      "class": 3
@@ -13438,6 +13660,10 @@
     {
      "area": "altitude-illness",
      "class": 3
+    },
+    {
+     "area": "eye-care",
+     "class": 3
     }
    ]
   },
@@ -13455,6 +13681,10 @@
    "flags": [],
    "audience": "clinician",
    "subjects": [
+    {
+     "area": "military-medicine",
+     "class": 3
+    },
     {
      "area": "altitude-illness",
      "class": 3
@@ -13505,6 +13735,10 @@
    "subjects": [
     {
      "area": "maritime-medicine",
+     "class": 3
+    },
+    {
+     "area": "military-medicine",
      "class": 3
     }
    ]
@@ -13650,6 +13884,10 @@
     {
      "area": "cbrn-medical",
      "class": 3
+    },
+    {
+     "area": "heat-illness",
+     "class": 3
     }
    ]
   },
@@ -13667,6 +13905,10 @@
    "flags": [],
    "audience": "clinician",
    "subjects": [
+    {
+     "area": "military-medicine",
+     "class": 3
+    },
     {
      "area": "trauma-care",
      "class": 3
@@ -13688,39 +13930,11 @@
    "audience": "clinician",
    "subjects": [
     {
-     "area": "tactical",
+     "area": "military-profession",
      "class": 3
     },
     {
      "area": "mental-health",
-     "class": 3
-    }
-   ]
-  },
-  {
-   "id": "lib-f0060-ec7bfa5de8ea",
-   "file": "Medical Aspects of Harsh Environments, Volume 2 - 21 HE2index.pdf",
-   "title": "Medical Aspects of Harsh Environments, Volume 2 (mountain and special environments incl. diving medicine)",
-   "publisher": "Borden Institute, US Army Medical Center of Excellence",
-   "edition": null,
-   "sha256": "ec7bfa5de8eae4def804a707bc3a80ff825c4495fb94807f284f1764b25ebb12",
-   "origin": "url",
-   "url": "https://medcoe.army.mil/pfw-images/borden/harshenv2/HE2index.pdf",
-   "licence": "US federal work, public domain; offline copy may be passed on (Borden Institute, US Army)",
-   "tier": "own",
-   "flags": [],
-   "audience": "clinician",
-   "subjects": [
-    {
-     "area": "heat-illness",
-     "class": 3
-    },
-    {
-     "area": "cold-injury",
-     "class": 3
-    },
-    {
-     "area": "altitude-illness",
      "class": 3
     }
    ]
@@ -13803,6 +14017,10 @@
     {
      "area": "wound-care",
      "class": 1
+    },
+    {
+     "area": "surgery",
+     "class": 1
     }
    ]
   },
@@ -13878,6 +14096,10 @@
     {
      "area": "cold-injury",
      "class": 3
+    },
+    {
+     "area": "dermatology",
+     "class": 3
     }
    ]
   },
@@ -13922,6 +14144,10 @@
     {
      "area": "cold-injury",
      "class": 3
+    },
+    {
+     "area": "dermatology",
+     "class": 3
     }
    ]
   },
@@ -13941,6 +14167,10 @@
    "subjects": [
     {
      "area": "cbrn-medical",
+     "class": 3
+    },
+    {
+     "area": "dermatology",
      "class": 3
     }
    ]
@@ -13982,6 +14212,10 @@
     {
      "area": "wound-care",
      "class": 3
+    },
+    {
+     "area": "dermatology",
+     "class": 3
     }
    ]
   },
@@ -14021,6 +14255,10 @@
    "subjects": [
     {
      "area": "infection",
+     "class": 3
+    },
+    {
+     "area": "dermatology",
      "class": 3
     }
    ]
@@ -14100,6 +14338,10 @@
    "audience": "clinician",
    "subjects": [
     {
+     "area": "dermatology",
+     "class": 3
+    },
+    {
      "area": "infection",
      "class": 3
     }
@@ -14139,6 +14381,10 @@
    "flags": [],
    "audience": "clinician",
    "subjects": [
+    {
+     "area": "dermatology",
+     "class": 3
+    },
     {
      "area": "infection",
      "class": 3
@@ -14180,6 +14426,10 @@
    "audience": "clinician",
    "subjects": [
     {
+     "area": "dermatology",
+     "class": 3
+    },
+    {
      "area": "infection",
      "class": 3
     }
@@ -14199,6 +14449,10 @@
    "flags": [],
    "audience": "clinician",
    "subjects": [
+    {
+     "area": "dermatology",
+     "class": 3
+    },
     {
      "area": "infection",
      "class": 3
@@ -14222,6 +14476,10 @@
     {
      "area": "infection",
      "class": 3
+    },
+    {
+     "area": "reproductive-health",
+     "class": 3
     }
    ]
   },
@@ -14241,30 +14499,6 @@
    "subjects": [
     {
      "area": "dermatology",
-     "class": 3
-    }
-   ]
-  },
-  {
-   "id": "lib-f0081-26d3df658e23",
-   "file": "Military Dermatology - 21 index.pdf",
-   "title": "Military Dermatology",
-   "publisher": "Borden Institute, US Army Medical Center of Excellence",
-   "edition": null,
-   "sha256": "26d3df658e23dbdf8a448cc95b607083f2f58e2190743ab9bf9583130e15c3ad",
-   "origin": "url",
-   "url": "https://medcoe.army.mil/pfw-images/borden/dermatology/index.pdf",
-   "licence": "US federal work, public domain; offline copy may be passed on (Borden Institute, US Army)",
-   "tier": "own",
-   "flags": [],
-   "audience": "clinician",
-   "subjects": [
-    {
-     "area": "dermatology",
-     "class": 3
-    },
-    {
-     "area": "infection",
      "class": 3
     }
    ]
@@ -14297,14 +14531,6 @@
     {
      "area": "casualty-evacuation",
      "class": 1
-    },
-    {
-     "area": "trauma-care",
-     "class": 2
-    },
-    {
-     "area": "tactical",
-     "class": 2
     }
    ]
   },
@@ -14336,14 +14562,6 @@
     {
      "area": "casualty-evacuation",
      "class": 1
-    },
-    {
-     "area": "trauma-care",
-     "class": 2
-    },
-    {
-     "area": "tactical",
-     "class": 2
     }
    ]
   },
@@ -14372,7 +14590,7 @@
     },
     {
      "area": "trauma-care",
-     "class": 2
+     "class": 1
     }
    ]
   },
@@ -14396,10 +14614,6 @@
    "subjects": [
     {
      "area": "prehospital-care",
-     "class": 1
-    },
-    {
-     "area": "trauma-care",
      "class": 1
     }
    ]
@@ -14467,6 +14681,10 @@
     {
      "area": "trauma-care",
      "class": 1
+    },
+    {
+     "area": "surgery",
+     "class": 1
     }
    ]
   },
@@ -14494,9 +14712,34 @@
     {
      "area": "pediatrics",
      "class": 1
-    },
+    }
+   ]
+  },
+  {
+   "id": "lib-f0098-6bc6db479c65",
+   "file": "Paediatric emergency triage, assessment and treatment - care of (2016).pdf",
+   "title": "Paediatric emergency triage, assessment and treatment: care of critically-ill children (updated guideline)",
+   "publisher": "World Health Organization",
+   "edition": "2016",
+   "sha256": "6bc6db479c65bc415238775d6228940b2a7e4ac377367a0cabd6113ae65ddc50",
+   "origin": "url",
+   "url": "https://iris.who.int/server/api/core/bitstreams/da37621b-f9ac-4392-9631-718b3d6b253d/content",
+   "licence": "'World Health Organization - All rights reserved' on the page: redistribution needs permission",
+   "tier": "own",
+   "flags": [],
+   "pubNumber": "ISBN 978 92 4 151021 9",
+   "editionPrinted": {
+    "text": "© World Health Organization 2016",
+    "page": 4
+   },
+   "audience": "clinician",
+   "subjects": [
     {
      "area": "triage",
+     "class": 1
+    },
+    {
+     "area": "pediatrics",
      "class": 1
     }
    ]
@@ -14523,10 +14766,6 @@
     {
      "area": "first-aid",
      "class": 1
-    },
-    {
-     "area": "incident-management",
-     "class": 2
     }
    ]
   },
@@ -14662,10 +14901,6 @@
     {
      "area": "power-energy",
      "class": 1
-    },
-    {
-     "area": "vehicles",
-     "class": 2
     }
    ]
   },
@@ -14690,11 +14925,11 @@
    "subjects": [
     {
      "area": "power-energy",
-     "class": 1
+     "class": 3
     },
     {
      "area": "livestock",
-     "class": 2
+     "class": 3
     }
    ]
   },
@@ -14791,7 +15026,11 @@
    "subjects": [
     {
      "area": "power-energy",
-     "class": 1
+     "class": 3
+    },
+    {
+     "area": "occupational-safety",
+     "class": 3
     }
    ]
   },
@@ -14809,7 +15048,7 @@
    "flags": [],
    "subjects": [
     {
-     "area": "hazards",
+     "area": "occupational-safety",
      "class": 1
     },
     {
@@ -14929,7 +15168,7 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "hazards",
+     "area": "occupational-safety",
      "class": 3
     }
    ]
@@ -14960,7 +15199,7 @@
    "audience": "official",
    "subjects": [
     {
-     "area": "hazards",
+     "area": "occupational-safety",
      "class": 1
     },
     {
@@ -14990,12 +15229,12 @@
    "audience": "official",
    "subjects": [
     {
-     "area": "hazards",
+     "area": "occupational-safety",
      "class": 1
     },
     {
      "area": "power-energy",
-     "class": 1
+     "class": 2
     }
    ]
   },
@@ -15121,6 +15360,10 @@
    "audience": "official",
    "subjects": [
     {
+     "area": "power-energy",
+     "class": 1
+    },
+    {
      "area": "building-repair",
      "class": 1
     }
@@ -15204,7 +15447,7 @@
    "subjects": [
     {
      "area": "power-energy",
-     "class": 1
+     "class": 3
     }
    ]
   },
@@ -15251,6 +15494,10 @@
    },
    "audience": "trained",
    "subjects": [
+    {
+     "area": "physics",
+     "class": 3
+    },
     {
      "area": "engineering",
      "class": 3
@@ -15370,10 +15617,6 @@
     {
      "area": "power-energy",
      "class": 1
-    },
-    {
-     "area": "units-measurement",
-     "class": 2
     }
    ]
   },
@@ -15483,7 +15726,7 @@
    "audience": "lay",
    "subjects": [
     {
-     "area": "gardening",
+     "area": "agriculture",
      "class": 3
     }
    ]
@@ -15508,7 +15751,7 @@
    "audience": "lay",
    "subjects": [
     {
-     "area": "gardening",
+     "area": "agriculture",
      "class": 3
     }
    ]
@@ -15532,6 +15775,10 @@
    },
    "subjects": [
     {
+     "area": "agriculture",
+     "class": 1
+    },
+    {
      "area": "sanitation",
      "class": 1
     }
@@ -15554,6 +15801,10 @@
     "page": 1
    },
    "subjects": [
+    {
+     "area": "agriculture",
+     "class": 1
+    },
     {
      "area": "sanitation",
      "class": 1
@@ -15611,7 +15862,7 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "gardening",
+     "area": "agriculture",
      "class": 3
     }
    ]
@@ -15636,7 +15887,7 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "gardening",
+     "area": "agriculture",
      "class": 3
     }
    ]
@@ -15661,7 +15912,7 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "gardening",
+     "area": "agriculture",
      "class": 3
     }
    ]
@@ -15682,7 +15933,7 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "gardening",
+     "area": "agriculture",
      "class": 3
     }
    ]
@@ -15705,7 +15956,11 @@
    },
    "subjects": [
     {
-     "area": "gardening",
+     "area": "agriculture",
+     "class": 3
+    },
+    {
+     "area": "economics-finance",
      "class": 3
     }
    ]
@@ -15725,7 +15980,7 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "gardening",
+     "area": "agriculture",
      "class": 3
     }
    ]
@@ -15744,7 +15999,7 @@
    "flags": [],
    "subjects": [
     {
-     "area": "gardening",
+     "area": "agriculture",
      "class": 3
     }
    ]
@@ -15763,11 +16018,11 @@
    "flags": [],
    "subjects": [
     {
-     "area": "law-civics",
+     "area": "agriculture",
      "class": 3
     },
     {
-     "area": "gardening",
+     "area": "law-civics",
      "class": 3
     }
    ]
@@ -15785,6 +16040,10 @@
    "tier": "own",
    "flags": [],
    "subjects": [
+    {
+     "area": "agriculture",
+     "class": 3
+    },
     {
      "area": "economics-finance",
      "class": 3
@@ -15805,7 +16064,7 @@
    "flags": [],
    "subjects": [
     {
-     "area": "gardening",
+     "area": "agriculture",
      "class": 3
     }
    ]
@@ -15826,7 +16085,7 @@
    "audience": "lay",
    "subjects": [
     {
-     "area": "gardening",
+     "area": "pest-management",
      "class": 3
     }
    ]
@@ -15847,7 +16106,7 @@
    "audience": "lay",
    "subjects": [
     {
-     "area": "gardening",
+     "area": "pest-management",
      "class": 3
     }
    ]
@@ -15872,7 +16131,7 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "gardening",
+     "area": "agriculture",
      "class": 1
     }
    ]
@@ -15899,7 +16158,7 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "gardening",
+     "area": "agriculture",
      "class": 3
     }
    ]
@@ -15922,6 +16181,10 @@
     "page": 1
    },
    "subjects": [
+    {
+     "area": "forestry",
+     "class": 1
+    },
     {
      "area": "livestock",
      "class": 1
@@ -15995,7 +16258,11 @@
    },
    "subjects": [
     {
-     "area": "gardening",
+     "area": "forestry",
+     "class": 1
+    },
+    {
+     "area": "pest-management",
      "class": 1
     }
    ]
@@ -16019,7 +16286,7 @@
    },
    "subjects": [
     {
-     "area": "gardening",
+     "area": "forestry",
      "class": 1
     }
    ]
@@ -16068,6 +16335,10 @@
    },
    "subjects": [
     {
+     "area": "forestry",
+     "class": 1
+    },
+    {
      "area": "livestock",
      "class": 1
     }
@@ -16092,7 +16363,7 @@
    },
    "subjects": [
     {
-     "area": "gardening",
+     "area": "forestry",
      "class": 1
     },
     {
@@ -16123,6 +16394,10 @@
     {
      "area": "economics-finance",
      "class": 1
+    },
+    {
+     "area": "forestry",
+     "class": 1
     }
    ]
   },
@@ -16142,7 +16417,7 @@
    "subjects": [
     {
      "area": "forestry",
-     "class": 1
+     "class": 3
     }
    ]
   },
@@ -16187,7 +16462,7 @@
    },
    "subjects": [
     {
-     "area": "gardening",
+     "area": "forestry",
      "class": 3
     }
    ]
@@ -16302,6 +16577,10 @@
    },
    "subjects": [
     {
+     "area": "forestry",
+     "class": 3
+    },
+    {
      "area": "foraging",
      "class": 3
     }
@@ -16347,6 +16626,10 @@
     "page": 1
    },
    "subjects": [
+    {
+     "area": "forestry",
+     "class": 3
+    },
     {
      "area": "livestock",
      "class": 3
@@ -16396,7 +16679,7 @@
    "subjects": [
     {
      "area": "forestry",
-     "class": 1
+     "class": 3
     }
    ]
   },
@@ -16440,6 +16723,10 @@
     "page": 1
    },
    "subjects": [
+    {
+     "area": "forestry",
+     "class": 3
+    },
     {
      "area": "power-energy",
      "class": 3
@@ -16509,6 +16796,10 @@
     "page": 1
    },
    "subjects": [
+    {
+     "area": "forestry",
+     "class": 3
+    },
     {
      "area": "wildlife",
      "class": 3
@@ -16625,6 +16916,10 @@
    },
    "subjects": [
     {
+     "area": "forestry",
+     "class": 3
+    },
+    {
      "area": "livestock",
      "class": 3
     }
@@ -16651,6 +16946,10 @@
     {
      "area": "forestry",
      "class": 1
+    },
+    {
+     "area": "social-science",
+     "class": 2
     }
    ]
   },
@@ -16718,7 +17017,7 @@
    },
    "subjects": [
     {
-     "area": "gardening",
+     "area": "forestry",
      "class": 3
     }
    ]
@@ -16766,6 +17065,10 @@
     {
      "area": "forestry",
      "class": 3
+    },
+    {
+     "area": "earth-science",
+     "class": 3
     }
    ]
   },
@@ -16787,7 +17090,7 @@
    },
    "subjects": [
     {
-     "area": "gardening",
+     "area": "forestry",
      "class": 3
     }
    ]
@@ -16857,6 +17160,10 @@
    },
    "subjects": [
     {
+     "area": "forestry",
+     "class": 3
+    },
+    {
      "area": "wildlife",
      "class": 3
     }
@@ -16904,6 +17211,10 @@
    },
    "subjects": [
     {
+     "area": "forestry",
+     "class": 1
+    },
+    {
      "area": "livestock",
      "class": 1
     }
@@ -16926,6 +17237,10 @@
     "page": 1
    },
    "subjects": [
+    {
+     "area": "forestry",
+     "class": 3
+    },
     {
      "area": "livestock",
      "class": 3
@@ -17183,12 +17498,12 @@
    },
    "subjects": [
     {
-     "area": "wildlife",
+     "area": "forestry",
      "class": 1
     },
     {
-     "area": "gardening",
-     "class": 2
+     "area": "wildlife",
+     "class": 1
     }
    ]
   },
@@ -17211,12 +17526,12 @@
    },
    "subjects": [
     {
-     "area": "wildlife",
+     "area": "forestry",
      "class": 1
     },
     {
-     "area": "gardening",
-     "class": 2
+     "area": "wildlife",
+     "class": 1
     }
    ]
   },
@@ -17263,12 +17578,12 @@
    },
    "subjects": [
     {
-     "area": "wildlife",
+     "area": "forestry",
      "class": 1
     },
     {
-     "area": "gardening",
-     "class": 2
+     "area": "wildlife",
+     "class": 1
     }
    ]
   },
@@ -17315,6 +17630,10 @@
    },
    "subjects": [
     {
+     "area": "forestry",
+     "class": 1
+    },
+    {
      "area": "livestock",
      "class": 1
     }
@@ -17339,6 +17658,10 @@
    },
    "subjects": [
     {
+     "area": "forestry",
+     "class": 1
+    },
+    {
      "area": "wildlife",
      "class": 1
     }
@@ -17362,6 +17685,10 @@
     "page": 1
    },
    "subjects": [
+    {
+     "area": "forestry",
+     "class": 1
+    },
     {
      "area": "livestock",
      "class": 1
@@ -17388,6 +17715,10 @@
    "audience": "trained",
    "subjects": [
     {
+     "area": "civil-engineering",
+     "class": 1
+    },
+    {
      "area": "forestry",
      "class": 1
     }
@@ -17407,6 +17738,10 @@
    "flags": [],
    "pubNumber": "AF Note — 23",
    "subjects": [
+    {
+     "area": "civil-engineering",
+     "class": 1
+    },
     {
      "area": "forestry",
      "class": 1
@@ -17451,6 +17786,10 @@
    },
    "subjects": [
     {
+     "area": "forestry",
+     "class": 1
+    },
+    {
      "area": "sanitation",
      "class": 1
     }
@@ -17474,6 +17813,10 @@
     "page": 1
    },
    "subjects": [
+    {
+     "area": "forestry",
+     "class": 1
+    },
     {
      "area": "livestock",
      "class": 1
@@ -17547,6 +17890,10 @@
    },
    "subjects": [
     {
+     "area": "forestry",
+     "class": 1
+    },
+    {
      "area": "livestock",
      "class": 1
     }
@@ -17571,7 +17918,7 @@
    },
    "subjects": [
     {
-     "area": "gardening",
+     "area": "forestry",
      "class": 1
     }
    ]
@@ -17595,8 +17942,12 @@
    },
    "subjects": [
     {
-     "area": "gardening",
+     "area": "forestry",
      "class": 1
+    },
+    {
+     "area": "foraging",
+     "class": 2
     }
    ]
   },
@@ -17619,7 +17970,11 @@
    },
    "subjects": [
     {
-     "area": "gardening",
+     "area": "economics-finance",
+     "class": 1
+    },
+    {
+     "area": "forestry",
      "class": 1
     }
    ]
@@ -17643,8 +17998,12 @@
    },
    "subjects": [
     {
-     "area": "gardening",
+     "area": "forestry",
      "class": 1
+    },
+    {
+     "area": "foraging",
+     "class": 2
     }
    ]
   },
@@ -17763,6 +18122,10 @@
    },
    "subjects": [
     {
+     "area": "forestry",
+     "class": 1
+    },
+    {
      "area": "livestock",
      "class": 1
     }
@@ -17811,6 +18174,10 @@
    },
    "subjects": [
     {
+     "area": "forestry",
+     "class": 1
+    },
+    {
      "area": "livestock",
      "class": 1
     }
@@ -17834,8 +18201,12 @@
    },
    "subjects": [
     {
-     "area": "gardening",
-     "class": 1
+     "area": "forestry",
+     "class": 3
+    },
+    {
+     "area": "agriculture",
+     "class": 3
     }
    ]
   },
@@ -17857,8 +18228,12 @@
    },
    "subjects": [
     {
+     "area": "forestry",
+     "class": 3
+    },
+    {
      "area": "livestock",
-     "class": 1
+     "class": 3
     }
    ]
   },
@@ -17876,8 +18251,8 @@
    "flags": [],
    "subjects": [
     {
-     "area": "gardening",
-     "class": 1
+     "area": "forestry",
+     "class": 3
     }
    ]
   },
@@ -17895,8 +18270,12 @@
    "flags": [],
    "subjects": [
     {
+     "area": "forestry",
+     "class": 3
+    },
+    {
      "area": "law-civics",
-     "class": 1
+     "class": 3
     }
    ]
   },
@@ -17914,8 +18293,12 @@
    "flags": [],
    "subjects": [
     {
+     "area": "forestry",
+     "class": 3
+    },
+    {
      "area": "law-civics",
-     "class": 1
+     "class": 3
     }
    ]
   },
@@ -17933,8 +18316,12 @@
    "flags": [],
    "subjects": [
     {
-     "area": "gardening",
-     "class": 1
+     "area": "forestry",
+     "class": 3
+    },
+    {
+     "area": "agriculture",
+     "class": 3
     }
    ]
   },
@@ -17952,8 +18339,8 @@
    "flags": [],
    "subjects": [
     {
-     "area": "gardening",
-     "class": 1
+     "area": "forestry",
+     "class": 3
     }
    ]
   },
@@ -17971,8 +18358,12 @@
    "flags": [],
    "subjects": [
     {
-     "area": "gardening",
-     "class": 1
+     "area": "forestry",
+     "class": 3
+    },
+    {
+     "area": "agriculture",
+     "class": 3
     }
    ]
   },
@@ -17991,7 +18382,7 @@
    "subjects": [
     {
      "area": "forestry",
-     "class": 1
+     "class": 3
     }
    ]
   },
@@ -18009,12 +18400,12 @@
    "flags": [],
    "subjects": [
     {
-     "area": "wildlife",
-     "class": 1
+     "area": "forestry",
+     "class": 3
     },
     {
-     "area": "gardening",
-     "class": 2
+     "area": "wildlife",
+     "class": 3
     }
    ]
   },
@@ -18033,7 +18424,7 @@
    "subjects": [
     {
      "area": "forestry",
-     "class": 1
+     "class": 3
     }
    ]
   },
@@ -18053,11 +18444,11 @@
    "subjects": [
     {
      "area": "forestry",
-     "class": 1
+     "class": 3
     },
     {
-     "area": "gardening",
-     "class": 2
+     "area": "agriculture",
+     "class": 3
     }
    ]
   },
@@ -18076,11 +18467,7 @@
    "subjects": [
     {
      "area": "forestry",
-     "class": 1
-    },
-    {
-     "area": "gardening",
-     "class": 2
+     "class": 3
     }
    ]
   },
@@ -18099,7 +18486,7 @@
    "subjects": [
     {
      "area": "forestry",
-     "class": 1
+     "class": 3
     }
    ]
   },
@@ -18120,6 +18507,10 @@
     {
      "area": "forestry",
      "class": 1
+    },
+    {
+     "area": "agriculture",
+     "class": 1
     }
    ]
   },
@@ -18139,7 +18530,11 @@
    "subjects": [
     {
      "area": "forestry",
-     "class": 1
+     "class": 3
+    },
+    {
+     "area": "economics-finance",
+     "class": 3
     }
    ]
   },
@@ -18163,7 +18558,7 @@
     },
     {
      "area": "livestock",
-     "class": 2
+     "class": 1
     }
    ]
   },
@@ -18183,10 +18578,6 @@
     {
      "area": "livestock",
      "class": 1
-    },
-    {
-     "area": "forestry",
-     "class": 2
     }
    ]
   },
@@ -18205,7 +18596,7 @@
    "subjects": [
     {
      "area": "forestry",
-     "class": 1
+     "class": 3
     }
    ]
   },
@@ -18224,11 +18615,11 @@
    "subjects": [
     {
      "area": "forestry",
-     "class": 1
+     "class": 3
     },
     {
      "area": "livestock",
-     "class": 2
+     "class": 3
     }
    ]
   },
@@ -18248,7 +18639,7 @@
    "subjects": [
     {
      "area": "forestry",
-     "class": 1
+     "class": 3
     }
    ]
   },
@@ -18267,7 +18658,7 @@
    "subjects": [
     {
      "area": "forestry",
-     "class": 1
+     "class": 3
     }
    ]
   },
@@ -18286,11 +18677,7 @@
    "subjects": [
     {
      "area": "forestry",
-     "class": 1
-    },
-    {
-     "area": "gardening",
-     "class": 2
+     "class": 3
     }
    ]
   },
@@ -18309,11 +18696,7 @@
    "subjects": [
     {
      "area": "forestry",
-     "class": 1
-    },
-    {
-     "area": "gardening",
-     "class": 2
+     "class": 3
     }
    ]
   },
@@ -18332,7 +18715,7 @@
    "subjects": [
     {
      "area": "forestry",
-     "class": 1
+     "class": 3
     }
    ]
   },
@@ -18351,11 +18734,11 @@
    "subjects": [
     {
      "area": "forestry",
-     "class": 1
+     "class": 3
     },
     {
-     "area": "gardening",
-     "class": 2
+     "area": "agriculture",
+     "class": 3
     }
    ]
   },
@@ -18374,11 +18757,7 @@
    "subjects": [
     {
      "area": "forestry",
-     "class": 1
-    },
-    {
-     "area": "gardening",
-     "class": 2
+     "class": 3
     }
    ]
   },
@@ -18397,11 +18776,11 @@
    "subjects": [
     {
      "area": "forestry",
-     "class": 1
+     "class": 3
     },
     {
      "area": "wildlife",
-     "class": 2
+     "class": 3
     }
    ]
   },
@@ -18420,11 +18799,11 @@
    "subjects": [
     {
      "area": "forestry",
-     "class": 1
+     "class": 3
     },
     {
      "area": "power-energy",
-     "class": 2
+     "class": 3
     }
    ]
   },
@@ -18443,7 +18822,7 @@
    "subjects": [
     {
      "area": "forestry",
-     "class": 1
+     "class": 3
     }
    ]
   },
@@ -18462,7 +18841,11 @@
    "subjects": [
     {
      "area": "forestry",
-     "class": 1
+     "class": 3
+    },
+    {
+     "area": "agriculture",
+     "class": 3
     }
    ]
   },
@@ -18481,7 +18864,7 @@
    "subjects": [
     {
      "area": "forestry",
-     "class": 1
+     "class": 3
     }
    ]
   },
@@ -18501,11 +18884,11 @@
    "subjects": [
     {
      "area": "forestry",
-     "class": 1
+     "class": 3
     },
     {
      "area": "livestock",
-     "class": 1
+     "class": 3
     }
    ]
   },
@@ -18524,7 +18907,7 @@
    "subjects": [
     {
      "area": "forestry",
-     "class": 1
+     "class": 3
     }
    ]
   },
@@ -18543,11 +18926,11 @@
    "subjects": [
     {
      "area": "forestry",
-     "class": 1
+     "class": 3
     },
     {
      "area": "livestock",
-     "class": 2
+     "class": 3
     }
    ]
   },
@@ -18570,10 +18953,6 @@
    "subjects": [
     {
      "area": "forestry",
-     "class": 3
-    },
-    {
-     "area": "gardening",
      "class": 3
     }
    ]
@@ -18643,6 +19022,10 @@
    "subjects": [
     {
      "area": "forestry",
+     "class": 3
+    },
+    {
+     "area": "agriculture",
      "class": 3
     }
    ]
@@ -18782,6 +19165,10 @@
     {
      "area": "forestry",
      "class": 3
+    },
+    {
+     "area": "agriculture",
+     "class": 3
     }
    ]
   },
@@ -18900,6 +19287,10 @@
    "subjects": [
     {
      "area": "forestry",
+     "class": 3
+    },
+    {
+     "area": "hazards",
      "class": 3
     }
    ]
@@ -19185,11 +19576,11 @@
    "subjects": [
     {
      "area": "livestock",
-     "class": 1
+     "class": 3
     },
     {
      "area": "veterinary",
-     "class": 1
+     "class": 3
     }
    ]
   },
@@ -19242,7 +19633,7 @@
     },
     {
      "area": "butchering",
-     "class": 2
+     "class": 1
     }
    ]
   },
@@ -19351,6 +19742,10 @@
      "class": 1
     },
     {
+     "area": "agriculture",
+     "class": 1
+    },
+    {
      "area": "food-safety",
      "class": 2
     }
@@ -19377,6 +19772,14 @@
    "subjects": [
     {
      "area": "food-preservation",
+     "class": 3
+    },
+    {
+     "area": "agriculture",
+     "class": 3
+    },
+    {
+     "area": "pest-management",
      "class": 3
     }
    ]
@@ -19422,10 +19825,6 @@
    },
    "subjects": [
     {
-     "area": "health-fitness",
-     "class": 1
-    },
-    {
      "area": "nutrition",
      "class": 1
     }
@@ -19450,6 +19849,14 @@
    "subjects": [
     {
      "area": "building-repair",
+     "class": 3
+    },
+    {
+     "area": "engineering",
+     "class": 3
+    },
+    {
+     "area": "agriculture",
      "class": 3
     }
    ]
@@ -19476,6 +19883,10 @@
     {
      "area": "livestock",
      "class": 3
+    },
+    {
+     "area": "agriculture",
+     "class": 3
     }
    ]
   },
@@ -19496,6 +19907,10 @@
     "page": 1
    },
    "subjects": [
+    {
+     "area": "earth-science",
+     "class": 1
+    },
     {
      "area": "weather",
      "class": 1
@@ -19528,8 +19943,12 @@
    "audience": "trained",
    "subjects": [
     {
+     "area": "logistics",
+     "class": 1
+    },
+    {
      "area": "cooking",
-     "class": 2
+     "class": 1
     }
    ]
   },
@@ -19585,10 +20004,6 @@
     {
      "area": "food-safety",
      "class": 1
-    },
-    {
-     "area": "cooking",
-     "class": 2
     }
    ]
   },
@@ -19610,8 +20025,12 @@
    },
    "subjects": [
     {
-     "area": "gardening",
-     "class": 2
+     "area": "agriculture",
+     "class": 1
+    },
+    {
+     "area": "earth-science",
+     "class": 1
     }
    ]
   },
@@ -19633,8 +20052,12 @@
    },
    "subjects": [
     {
-     "area": "gardening",
-     "class": 2
+     "area": "agriculture",
+     "class": 1
+    },
+    {
+     "area": "earth-science",
+     "class": 1
     }
    ]
   },
@@ -19658,11 +20081,7 @@
    "subjects": [
     {
      "area": "nutrition",
-     "class": 2
-    },
-    {
-     "area": "cooking",
-     "class": 2
+     "class": 1
     }
    ]
   },
@@ -19681,11 +20100,7 @@
    "subjects": [
     {
      "area": "nutrition",
-     "class": 2
-    },
-    {
-     "area": "cooking",
-     "class": 2
+     "class": 1
     }
    ]
   },
@@ -19704,7 +20119,7 @@
    "subjects": [
     {
      "area": "nutrition",
-     "class": 2
+     "class": 1
     }
    ]
   },
@@ -19723,7 +20138,7 @@
    "subjects": [
     {
      "area": "nutrition",
-     "class": 2
+     "class": 1
     }
    ]
   },
@@ -19742,7 +20157,7 @@
    "subjects": [
     {
      "area": "nutrition",
-     "class": 2
+     "class": 1
     }
    ]
   },
@@ -19761,7 +20176,7 @@
    "subjects": [
     {
      "area": "nutrition",
-     "class": 2
+     "class": 1
     }
    ]
   },
@@ -19780,7 +20195,7 @@
    "subjects": [
     {
      "area": "nutrition",
-     "class": 2
+     "class": 1
     }
    ]
   },
@@ -19799,7 +20214,7 @@
    "subjects": [
     {
      "area": "nutrition",
-     "class": 2
+     "class": 1
     }
    ]
   },
@@ -19818,7 +20233,7 @@
    "subjects": [
     {
      "area": "nutrition",
-     "class": 2
+     "class": 1
     }
    ]
   },
@@ -19837,7 +20252,7 @@
    "subjects": [
     {
      "area": "nutrition",
-     "class": 2
+     "class": 1
     }
    ]
   },
@@ -19857,7 +20272,11 @@
    "subjects": [
     {
      "area": "nutrition",
-     "class": 2
+     "class": 1
+    },
+    {
+     "area": "logistics",
+     "class": 1
     }
    ]
   },
@@ -19876,7 +20295,7 @@
    "subjects": [
     {
      "area": "nutrition",
-     "class": 2
+     "class": 1
     }
    ]
   },
@@ -19921,10 +20340,6 @@
     {
      "area": "forestry",
      "class": 1
-    },
-    {
-     "area": "gardening",
-     "class": 2
     }
    ]
   },
@@ -19948,8 +20363,12 @@
    "audience": "lay",
    "subjects": [
     {
+     "area": "forestry",
+     "class": 1
+    },
+    {
      "area": "gardening",
-     "class": 2
+     "class": 1
     }
    ]
   },
@@ -20007,6 +20426,10 @@
     {
      "area": "units-measurement",
      "class": 1
+    },
+    {
+     "area": "agriculture",
+     "class": 1
     }
    ]
   },
@@ -20029,8 +20452,8 @@
    },
    "subjects": [
     {
-     "area": "gardening",
-     "class": 2
+     "area": "agriculture",
+     "class": 1
     }
    ]
   },
@@ -20054,10 +20477,6 @@
     {
      "area": "agriculture",
      "class": 1
-    },
-    {
-     "area": "units-measurement",
-     "class": 2
     }
    ]
   },
@@ -20130,8 +20549,15 @@
    },
    "subjects": [
     {
-     "area": "gardening",
-     "class": 2,
+     "area": "agriculture",
+     "class": 3,
+     "outdated": {
+      "evidence": "The issuer marks the document historic: \"Historic, archived document Do not assume content reflects current scientific knowledge, policies, or practices.\" (file page 1)"
+     }
+    },
+    {
+     "area": "earth-science",
+     "class": 3,
      "outdated": {
       "evidence": "The issuer marks the document historic: \"Historic, archived document Do not assume content reflects current scientific knowledge, policies, or practices.\" (file page 1)"
      }
@@ -20158,8 +20584,15 @@
    },
    "subjects": [
     {
+     "area": "earth-science",
+     "class": 3,
+     "outdated": {
+      "evidence": "The issuer marks the document historic: \"Historic, archived document Do not assume content reflects current scientific knowledge, policies, or practices.\" (file page 1)"
+     }
+    },
+    {
      "area": "weather",
-     "class": 2,
+     "class": 3,
      "outdated": {
       "evidence": "The issuer marks the document historic: \"Historic, archived document Do not assume content reflects current scientific knowledge, policies, or practices.\" (file page 1)"
      }
@@ -20187,7 +20620,7 @@
    "subjects": [
     {
      "area": "veterinary",
-     "class": 1,
+     "class": 3,
      "outdated": {
       "evidence": "The issuer marks the document historic: \"Historic, archived document Do not assume content reflects current scientific knowledge, policies, or practices.\" (file page 1)"
      }
@@ -20210,8 +20643,8 @@
    ],
    "subjects": [
     {
-     "area": "gardening",
-     "class": 2,
+     "area": "agriculture",
+     "class": 3,
      "outdated": {
       "evidence": "The issuer marks the document historic: \"Historic, archived document Do not assume content reflects current scientific knowledge, policies, or practices.\" (file page 1)"
      }
@@ -20240,7 +20673,7 @@
    "subjects": [
     {
      "area": "forestry",
-     "class": 1,
+     "class": 3,
      "outdated": {
       "evidence": "The issuer marks the document historic: \"Historic, archived document Do not assume content reflects current scientific knowledge, policies, or practices.\" (file page 1)"
      }
@@ -20264,8 +20697,15 @@
    "audience": "lay",
    "subjects": [
     {
-     "area": "gardening",
-     "class": 2,
+     "area": "pest-management",
+     "class": 3,
+     "outdated": {
+      "evidence": "The issuer marks the document historic: \"Historic, archived document Do not assume content reflects current scientific knowledge, policies, or practices.\" (file page 1)"
+     }
+    },
+    {
+     "area": "biology",
+     "class": 3,
      "outdated": {
       "evidence": "The issuer marks the document historic: \"Historic, archived document Do not assume content reflects current scientific knowledge, policies, or practices.\" (file page 1)"
      }
@@ -20292,8 +20732,8 @@
    },
    "subjects": [
     {
-     "area": "gardening",
-     "class": 2,
+     "area": "pest-management",
+     "class": 3,
      "outdated": {
       "evidence": "The issuer marks the document historic: \"Historic, archived document Do not assume content reflects current scientific knowledge, policies, or practices.\" (file page 1)"
      }
@@ -20320,8 +20760,15 @@
    },
    "subjects": [
     {
-     "area": "gardening",
-     "class": 2,
+     "area": "agriculture",
+     "class": 3,
+     "outdated": {
+      "evidence": "The issuer marks the document historic: \"Historic, archived document Do not assume content reflects current scientific knowledge, policies, or practices.\" (file page 1)"
+     }
+    },
+    {
+     "area": "earth-science",
+     "class": 3,
      "outdated": {
       "evidence": "The issuer marks the document historic: \"Historic, archived document Do not assume content reflects current scientific knowledge, policies, or practices.\" (file page 1)"
      }
@@ -20350,7 +20797,7 @@
    "subjects": [
     {
      "area": "veterinary",
-     "class": 1,
+     "class": 3,
      "outdated": {
       "evidence": "The issuer marks the document historic: \"Historic, archived document Do not assume content reflects current scientific knowledge, policies, or practices.\" (file page 1)"
      }
@@ -20377,8 +20824,15 @@
    },
    "subjects": [
     {
-     "area": "gardening",
-     "class": 2,
+     "area": "agriculture",
+     "class": 3,
+     "outdated": {
+      "evidence": "The issuer marks the document historic: \"Historic, archived document Do not assume content reflects current scientific knowledge, policies, or practices.\" (file page 1)"
+     }
+    },
+    {
+     "area": "earth-science",
+     "class": 3,
      "outdated": {
       "evidence": "The issuer marks the document historic: \"Historic, archived document Do not assume content reflects current scientific knowledge, policies, or practices.\" (file page 1)"
      }
@@ -20406,7 +20860,7 @@
    "subjects": [
     {
      "area": "agriculture",
-     "class": 1,
+     "class": 3,
      "outdated": {
       "evidence": "The issuer marks the document historic: \"Historic, archived document Do not assume content reflects current scientific knowledge, policies, or practices.\" (file page 1)"
      }
@@ -20434,7 +20888,7 @@
    "subjects": [
     {
      "area": "nutrition",
-     "class": 1,
+     "class": 3,
      "outdated": {
       "evidence": "The issuer marks the document historic: \"Historic, archived document Do not assume content reflects current scientific knowledge, policies, or practices.\" (file page 1)"
      }
@@ -20461,8 +20915,8 @@
    },
    "subjects": [
     {
-     "area": "tools",
-     "class": 2,
+     "area": "agriculture",
+     "class": 3,
      "outdated": {
       "evidence": "The issuer marks the document historic: \"Historic, archived document Do not assume content reflects current scientific knowledge, policies, or practices.\" (file page 1)"
      }
@@ -20489,8 +20943,15 @@
    },
    "subjects": [
     {
-     "area": "gardening",
-     "class": 2,
+     "area": "agriculture",
+     "class": 3,
+     "outdated": {
+      "evidence": "The issuer marks the document historic: \"Historic, archived document Do not assume content reflects current scientific knowledge, policies, or practices.\" (file page 1)"
+     }
+    },
+    {
+     "area": "biology",
+     "class": 3,
      "outdated": {
       "evidence": "The issuer marks the document historic: \"Historic, archived document Do not assume content reflects current scientific knowledge, policies, or practices.\" (file page 1)"
      }
@@ -20534,6 +20995,14 @@
     {
      "area": "emergency-preparedness",
      "class": 1
+    },
+    {
+     "area": "food-preservation",
+     "class": 1
+    },
+    {
+     "area": "water-supply",
+     "class": 1
     }
    ]
   },
@@ -20555,10 +21024,6 @@
     {
      "area": "butchering",
      "class": 1
-    },
-    {
-     "area": "food-safety",
-     "class": 2
     }
    ]
   },
@@ -20588,7 +21053,7 @@
     },
     {
      "area": "veterinary",
-     "class": 2
+     "class": 1
     }
    ]
   },
@@ -20729,7 +21194,7 @@
    "subjects": [
     {
      "area": "livestock",
-     "class": 3
+     "class": 1
     }
    ]
   },
@@ -20756,10 +21221,6 @@
     {
      "area": "forestry",
      "class": 1
-    },
-    {
-     "area": "gardening",
-     "class": 2
     }
    ]
   },
@@ -20781,7 +21242,7 @@
    },
    "subjects": [
     {
-     "area": "food-preservation",
+     "area": "pest-management",
      "class": 1
     }
    ]
@@ -20848,7 +21309,7 @@
    "subjects": [
     {
      "area": "law-civics",
-     "class": 1
+     "class": 3
     }
    ]
   },
@@ -20899,7 +21360,7 @@
    "subjects": [
     {
      "area": "law-civics",
-     "class": 1
+     "class": 3
     }
    ]
   },
@@ -20929,7 +21390,7 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "tactical",
+     "area": "military-profession",
      "class": 1
     }
    ]
@@ -20974,7 +21435,7 @@
    "subjects": [
     {
      "area": "law-civics",
-     "class": 3
+     "class": 1
     }
    ]
   },
@@ -21065,7 +21526,7 @@
     },
     {
      "area": "emergency-preparedness",
-     "class": 2
+     "class": 1
     }
    ]
   },
@@ -21600,7 +22061,7 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "tactical",
+     "area": "military-profession",
      "class": 1
     }
    ]
@@ -21712,7 +22173,7 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "tactical",
+     "area": "military-profession",
      "class": 1
     }
    ]
@@ -21739,7 +22200,7 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "tactical",
+     "area": "military-profession",
      "class": 1
     }
    ]
@@ -21772,6 +22233,10 @@
     {
      "area": "military-profession",
      "class": 1
+    },
+    {
+     "area": "occupational-safety",
+     "class": 2
     }
    ]
   },
@@ -21836,7 +22301,7 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "tactical",
+     "area": "military-profession",
      "class": 1
     },
     {
@@ -21902,7 +22367,7 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "tactical",
+     "area": "military-profession",
      "class": 1
     }
    ]
@@ -21923,7 +22388,7 @@
    "subjects": [
     {
      "area": "military-profession",
-     "class": 1
+     "class": 3
     }
    ]
   },
@@ -22189,7 +22654,7 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "tactical",
+     "area": "military-profession",
      "class": 1
     }
    ]
@@ -22251,7 +22716,7 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "tactical",
+     "area": "military-profession",
      "class": 1
     }
    ]
@@ -22355,7 +22820,7 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "tactical",
+     "area": "military-profession",
      "class": 1
     }
    ]
@@ -22527,6 +22992,10 @@
    "audience": "trained",
    "subjects": [
     {
+     "area": "law-enforcement",
+     "class": 3
+    },
+    {
      "area": "law-civics",
      "class": 3
     }
@@ -22553,6 +23022,10 @@
     {
      "area": "law-enforcement",
      "class": 1
+    },
+    {
+     "area": "mental-health",
+     "class": 2
     }
    ]
   },
@@ -22582,7 +23055,7 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "tactical",
+     "area": "military-profession",
      "class": 1
     }
    ]
@@ -22613,7 +23086,7 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "tactical",
+     "area": "military-profession",
      "class": 1
     }
    ]
@@ -22736,7 +23209,7 @@
    "subjects": [
     {
      "area": "economics-finance",
-     "class": 1
+     "class": 3
     }
    ]
   },
@@ -22757,10 +23230,6 @@
     "page": 1
    },
    "subjects": [
-    {
-     "area": "emergency-preparedness",
-     "class": 3
-    },
     {
      "area": "economics-finance",
      "class": 3
@@ -22833,7 +23302,7 @@
    "audience": "lay",
    "subjects": [
     {
-     "area": "law-civics",
+     "area": "economics-finance",
      "class": 1
     }
    ]
@@ -23871,6 +24340,10 @@
     {
      "area": "statistics",
      "class": 1
+    },
+    {
+     "area": "law-civics",
+     "class": 1
     }
    ]
   },
@@ -23893,8 +24366,12 @@
    },
    "subjects": [
     {
+     "area": "history",
+     "class": 3
+    },
+    {
      "area": "statistics",
-     "class": 1
+     "class": 3
     }
    ]
   },
@@ -23952,6 +24429,10 @@
    ],
    "audience": "official",
    "subjects": [
+    {
+     "area": "surveying",
+     "class": 1
+    },
     {
      "area": "law-civics",
      "class": 1
@@ -24051,6 +24532,10 @@
     {
      "area": "museum-collections",
      "class": 1
+    },
+    {
+     "area": "pest-management",
+     "class": 1
     }
    ]
   },
@@ -24149,7 +24634,7 @@
     },
     {
      "area": "emergency-preparedness",
-     "class": 2
+     "class": 1
     }
    ]
   },
@@ -24167,12 +24652,12 @@
    "flags": [],
    "subjects": [
     {
-     "area": "museum-collections",
+     "area": "occupational-safety",
      "class": 1
     },
     {
-     "area": "hazards",
-     "class": 2
+     "area": "museum-collections",
+     "class": 1
     }
    ]
   },
@@ -24418,6 +24903,10 @@
    "tier": "own",
    "flags": [],
    "subjects": [
+    {
+     "area": "occupational-safety",
+     "class": 1
+    },
     {
      "area": "museum-collections",
      "class": 1
@@ -25304,25 +25793,10 @@
     {
      "area": "museum-collections",
      "class": 1
-    }
-   ]
-  },
-  {
-   "id": "lib-f1014-241c6609027e",
-   "file": "NPS Museum Handbook, Part I Museum Collections; Part II (2022) - 67 MHIII AppA PublicationsGlossary.pdf",
-   "title": "NPS Museum Handbook, Part I Museum Collections; Part II Museum Records; Part III Museum Collections Use",
-   "publisher": "National Park Service, Museum Management Program",
-   "edition": null,
-   "sha256": "241c6609027e86518ade15c6409de819eb9bcb936ac22ed24707aea493d253cb",
-   "origin": "url",
-   "url": "https://www.nps.gov/subjects/museums/upload/MHIII_AppA_PublicationsGlossary.pdf",
-   "licence": "US federal government work, public domain; offline copy may be passed on",
-   "tier": "own",
-   "flags": [],
-   "subjects": [
+    },
     {
-     "area": "museum-collections",
-     "class": 1
+     "area": "historic-preservation",
+     "class": 2
     }
    ]
   },
@@ -25840,8 +26314,8 @@
    },
    "subjects": [
     {
-     "area": "units-measurement",
-     "class": 1
+     "area": "statistics",
+     "class": 2
     }
    ]
   },
@@ -25888,7 +26362,7 @@
    },
    "subjects": [
     {
-     "area": "units-measurement",
+     "area": "agriculture",
      "class": 1
     }
    ]
@@ -25926,54 +26400,6 @@
    "sha256": "5bb29f8a77e58b0e9701d861ebf1d3ec2b0655753a3a6f056c02fc3161d0212a",
    "origin": "url",
    "url": "https://www.nist.gov/document/2026-hb-133-appendix-f",
-   "licence": "US federal government work, public domain; offline copy may be passed on",
-   "tier": "own",
-   "flags": [],
-   "pubNumber": "Handbook 133",
-   "editionPrinted": {
-    "text": "Handbook 133 – 2026",
-    "page": 1
-   },
-   "subjects": [
-    {
-     "area": "units-measurement",
-     "class": 1
-    }
-   ]
-  },
-  {
-   "id": "lib-f1033-77c9975b7cb5",
-   "file": "NIST Handbook 133 - Checking the Net Contents of Packaged (2026) - 15 2026-hb-133-appendix-g.pdf",
-   "title": "NIST Handbook 133: Checking the Net Contents of Packaged Goods",
-   "publisher": "National Institute of Standards and Technology",
-   "edition": "2026",
-   "sha256": "77c9975b7cb5c51a6d94884ec8579ec74eaac0abb877eecfb2215a23f84fd101",
-   "origin": "url",
-   "url": "https://www.nist.gov/document/2026-hb-133-appendix-g",
-   "licence": "US federal government work, public domain; offline copy may be passed on",
-   "tier": "own",
-   "flags": [],
-   "pubNumber": "Handbook 133",
-   "editionPrinted": {
-    "text": "Handbook 133 – 2026",
-    "page": 1
-   },
-   "subjects": [
-    {
-     "area": "units-measurement",
-     "class": 1
-    }
-   ]
-  },
-  {
-   "id": "lib-f1033-20a11fbcf2b4",
-   "file": "NIST Handbook 133 - Checking the Net Contents of Packaged (2026) - 16 2026-hb-133-index.pdf",
-   "title": "NIST Handbook 133: Checking the Net Contents of Packaged Goods",
-   "publisher": "National Institute of Standards and Technology",
-   "edition": "2026",
-   "sha256": "20a11fbcf2b456fad7fbf42cb6cee039cc58335ae072d0a4e20102630a8e964e",
-   "origin": "url",
-   "url": "https://www.nist.gov/document/2026-hb-133-index",
    "licence": "US federal government work, public domain; offline copy may be passed on",
    "tier": "own",
    "flags": [],
@@ -26056,8 +26482,12 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "tactical",
+     "area": "military-profession",
      "class": 1
+    },
+    {
+     "area": "tactical",
+     "class": 2
     }
    ]
   },
@@ -26123,7 +26553,12 @@
     "text": "Updated October 2020",
     "page": 1
    },
+   "audience": "official",
    "subjects": [
+    {
+     "area": "public-health",
+     "class": 1
+    },
     {
      "area": "statistics",
      "class": 1
@@ -26147,7 +26582,12 @@
     "text": "Querying, 2013",
     "page": 1
    },
+   "audience": "official",
    "subjects": [
+    {
+     "area": "public-health",
+     "class": 1
+    },
     {
      "area": "statistics",
      "class": 1
@@ -26173,7 +26613,15 @@
     "text": "effective 2003",
     "page": 1
    },
+   "audience": "official",
    "subjects": [
+    {
+     "area": "public-health",
+     "class": 1,
+     "outdated": {
+      "evidence": "The issuer marks the document historic: \"The guidance provided by this document is no longer applicable.\" (file page 1)"
+     }
+    },
     {
      "area": "statistics",
      "class": 1,
@@ -26258,6 +26706,10 @@
     {
      "area": "power-energy",
      "class": 3
+    },
+    {
+     "area": "logistics",
+     "class": 3
     }
    ]
   },
@@ -26275,7 +26727,7 @@
    "flags": [],
    "subjects": [
     {
-     "area": "tactical",
+     "area": "military-profession",
      "class": 3
     }
    ]
@@ -26319,7 +26771,7 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "tactical",
+     "area": "military-profession",
      "class": 3
     }
    ]
@@ -26446,6 +26898,32 @@
    "subjects": [
     {
      "area": "economics-finance",
+     "class": 3
+    }
+   ]
+  },
+  {
+   "id": "lib-gf-openstax-psychology-2e-2f08113c7812",
+   "file": "reference/Psychology 2e (2020).pdf",
+   "title": "Psychology 2e",
+   "publisher": "OpenStax (Rice University)",
+   "edition": "2020",
+   "sha256": "2f08113c78127bc684922ad6a819db22bd4705ce9fcf28a07f36a2041b1474e2",
+   "origin": "url",
+   "url": "https://assets.openstax.org/oscms-prodcms/media/documents/Psychology2e_WEB.pdf",
+   "licence": null,
+   "tier": "reference",
+   "flags": [
+    "edition-printed-differs"
+   ],
+   "editionPrinted": {
+    "text": "Psychology 2e",
+    "page": 3
+   },
+   "audience": "lay",
+   "subjects": [
+    {
+     "area": "mental-health",
      "class": 3
     }
    ]
@@ -26643,10 +27121,6 @@
     {
      "area": "hazards",
      "class": 1
-    },
-    {
-     "area": "building-repair",
-     "class": 2
     }
    ]
   },
@@ -26700,10 +27174,6 @@
     {
      "area": "hazards",
      "class": 1
-    },
-    {
-     "area": "emergency-preparedness",
-     "class": 1
     }
    ]
   },
@@ -26726,6 +27196,10 @@
     "page": 1
    },
    "subjects": [
+    {
+     "area": "wildland-fire",
+     "class": 1
+    },
     {
      "area": "emergency-preparedness",
      "class": 1
@@ -26755,7 +27229,7 @@
      "class": 1
     },
     {
-     "area": "hazards",
+     "area": "wildland-fire",
      "class": 1
     }
    ]
@@ -26780,7 +27254,7 @@
    "audience": "official",
    "subjects": [
     {
-     "area": "hazards",
+     "area": "public-health",
      "class": 1
     }
    ]
@@ -26968,6 +27442,10 @@
      "class": 3
     },
     {
+     "area": "search-and-rescue",
+     "class": 3
+    },
+    {
      "area": "first-aid",
      "class": 3
     }
@@ -27123,12 +27601,12 @@
    "flags": [],
    "subjects": [
     {
-     "area": "weather",
+     "area": "hazards",
      "class": 1
     },
     {
-     "area": "hazards",
-     "class": 1
+     "area": "radio-operations",
+     "class": 2
     }
    ]
   },
@@ -27188,7 +27666,7 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "hazards",
+     "area": "wildland-fire",
      "class": 1
     },
     {
@@ -27213,6 +27691,10 @@
     {
      "area": "weather",
      "class": 1
+    },
+    {
+     "area": "wildland-fire",
+     "class": 1
     }
    ]
   },
@@ -27236,7 +27718,7 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "hazards",
+     "area": "wildland-fire",
      "class": 1
     }
    ]
@@ -27262,10 +27744,6 @@
    "subjects": [
     {
      "area": "wildland-fire",
-     "class": 1
-    },
-    {
-     "area": "tools",
      "class": 1
     }
    ]
@@ -27351,10 +27829,6 @@
    "subjects": [
     {
      "area": "search-and-rescue",
-     "class": 1
-    },
-    {
-     "area": "incident-management",
      "class": 1
     }
    ]
@@ -27454,11 +27928,11 @@
    "audience": "lay",
    "subjects": [
     {
-     "area": "emergency-preparedness",
+     "area": "hazards",
      "class": 1
     },
     {
-     "area": "hazards",
+     "area": "civil-engineering",
      "class": 1
     }
    ]
@@ -27483,10 +27957,6 @@
    "subjects": [
     {
      "area": "weather",
-     "class": 1
-    },
-    {
-     "area": "hazards",
      "class": 1
     }
    ]
@@ -27526,7 +27996,7 @@
    "audience": "lay",
    "subjects": [
     {
-     "area": "cold-weather",
+     "area": "weather",
      "class": 1
     },
     {
@@ -27608,11 +28078,11 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "vehicles",
+     "area": "logistics",
      "class": 1
     },
     {
-     "area": "hazards",
+     "area": "occupational-safety",
      "class": 1
     }
    ]
@@ -27669,7 +28139,7 @@
    "subjects": [
     {
      "area": "metalworking",
-     "class": 1
+     "class": 3
     }
    ]
   },
@@ -27777,6 +28247,10 @@
     {
      "area": "tools",
      "class": 1
+    },
+    {
+     "area": "engineering",
+     "class": 1
     }
    ]
   },
@@ -27799,6 +28273,10 @@
    },
    "audience": "trained",
    "subjects": [
+    {
+     "area": "engineering",
+     "class": 1
+    },
     {
      "area": "tools",
      "class": 1
@@ -27943,6 +28421,10 @@
    "audience": "official",
    "subjects": [
     {
+     "area": "occupational-safety",
+     "class": 1
+    },
+    {
      "area": "woodworking",
      "class": 1
     }
@@ -27967,6 +28449,10 @@
    },
    "audience": "official",
    "subjects": [
+    {
+     "area": "occupational-safety",
+     "class": 1
+    },
     {
      "area": "woodworking",
      "class": 1
@@ -27993,6 +28479,10 @@
    "audience": "official",
    "subjects": [
     {
+     "area": "occupational-safety",
+     "class": 1
+    },
+    {
      "area": "woodworking",
      "class": 1
     }
@@ -28013,11 +28503,11 @@
    "pubNumber": "Information Sheet No 16",
    "subjects": [
     {
-     "area": "woodworking",
+     "area": "occupational-safety",
      "class": 1
     },
     {
-     "area": "tools",
+     "area": "woodworking",
      "class": 1
     }
    ]
@@ -28038,11 +28528,11 @@
    "audience": "official",
    "subjects": [
     {
-     "area": "woodworking",
+     "area": "occupational-safety",
      "class": 1
     },
     {
-     "area": "tools",
+     "area": "woodworking",
      "class": 1
     }
    ]
@@ -28063,11 +28553,11 @@
    "audience": "official",
    "subjects": [
     {
-     "area": "woodworking",
+     "area": "occupational-safety",
      "class": 1
     },
     {
-     "area": "tools",
+     "area": "woodworking",
      "class": 1
     }
    ]
@@ -28092,11 +28582,11 @@
    "audience": "official",
    "subjects": [
     {
-     "area": "woodworking",
+     "area": "occupational-safety",
      "class": 1
     },
     {
-     "area": "tools",
+     "area": "woodworking",
      "class": 1
     }
    ]
@@ -28121,11 +28611,11 @@
    "audience": "official",
    "subjects": [
     {
-     "area": "woodworking",
+     "area": "occupational-safety",
      "class": 1
     },
     {
-     "area": "tools",
+     "area": "woodworking",
      "class": 1
     }
    ]
@@ -28150,11 +28640,11 @@
    "audience": "official",
    "subjects": [
     {
-     "area": "woodworking",
+     "area": "occupational-safety",
      "class": 1
     },
     {
-     "area": "tools",
+     "area": "woodworking",
      "class": 1
     }
    ]
@@ -28179,11 +28669,11 @@
    "audience": "official",
    "subjects": [
     {
-     "area": "woodworking",
+     "area": "occupational-safety",
      "class": 1
     },
     {
-     "area": "tools",
+     "area": "woodworking",
      "class": 1
     }
    ]
@@ -28204,7 +28694,7 @@
    "audience": "official",
    "subjects": [
     {
-     "area": "hazards",
+     "area": "occupational-safety",
      "class": 1
     },
     {
@@ -28232,11 +28722,11 @@
    },
    "subjects": [
     {
-     "area": "woodworking",
+     "area": "occupational-safety",
      "class": 1
     },
     {
-     "area": "tools",
+     "area": "woodworking",
      "class": 1
     }
    ]
@@ -28260,11 +28750,11 @@
    },
    "subjects": [
     {
-     "area": "woodworking",
+     "area": "occupational-safety",
      "class": 1
     },
     {
-     "area": "tools",
+     "area": "woodworking",
      "class": 1
     }
    ]
@@ -28289,11 +28779,11 @@
    "audience": "official",
    "subjects": [
     {
-     "area": "woodworking",
+     "area": "occupational-safety",
      "class": 1
     },
     {
-     "area": "tools",
+     "area": "woodworking",
      "class": 1
     }
    ]
@@ -28318,11 +28808,11 @@
    "audience": "official",
    "subjects": [
     {
-     "area": "woodworking",
+     "area": "occupational-safety",
      "class": 1
     },
     {
-     "area": "tools",
+     "area": "woodworking",
      "class": 1
     }
    ]
@@ -28347,11 +28837,11 @@
    "audience": "official",
    "subjects": [
     {
-     "area": "woodworking",
+     "area": "occupational-safety",
      "class": 1
     },
     {
-     "area": "tools",
+     "area": "woodworking",
      "class": 1
     }
    ]
@@ -28429,7 +28919,11 @@
    "subjects": [
     {
      "area": "textiles-leather",
-     "class": 1
+     "class": 3
+    },
+    {
+     "area": "economics-finance",
+     "class": 3
     }
    ]
   },
@@ -28585,7 +29079,7 @@
     },
     {
      "area": "textiles-leather",
-     "class": 1
+     "class": 2
     }
    ]
   },
@@ -28614,7 +29108,7 @@
     },
     {
      "area": "woodworking",
-     "class": 1
+     "class": 2
     }
    ]
   },
@@ -28638,6 +29132,10 @@
    "subjects": [
     {
      "area": "earth-science",
+     "class": 1
+    },
+    {
+     "area": "economics-finance",
      "class": 1
     }
    ]
@@ -28670,6 +29168,10 @@
     {
      "area": "earth-science",
      "class": 1
+    },
+    {
+     "area": "civil-engineering",
+     "class": 2
     }
    ]
   },
@@ -28700,10 +29202,6 @@
    "subjects": [
     {
      "area": "civil-engineering",
-     "class": 1
-    },
-    {
-     "area": "earth-science",
      "class": 1
     }
    ]
@@ -28801,7 +29299,7 @@
    "subjects": [
     {
      "area": "earth-science",
-     "class": 1
+     "class": 3
     }
    ]
   },
@@ -28930,10 +29428,6 @@
     {
      "area": "occupational-safety",
      "class": 1
-    },
-    {
-     "area": "tools",
-     "class": 1
     }
    ]
   },
@@ -29016,10 +29510,6 @@
     {
      "area": "occupational-safety",
      "class": 1
-    },
-    {
-     "area": "tools",
-     "class": 1
     }
    ]
   },
@@ -29070,7 +29560,7 @@
    },
    "subjects": [
     {
-     "area": "civil-engineering",
+     "area": "engineering",
      "class": 1
     }
    ]
@@ -29156,6 +29646,10 @@
     {
      "area": "military-profession",
      "class": 3
+    },
+    {
+     "area": "military-medicine",
+     "class": 3
     }
    ]
   },
@@ -29195,6 +29689,10 @@
    "subjects": [
     {
      "area": "law-civics",
+     "class": 3
+    },
+    {
+     "area": "military-medicine",
      "class": 3
     }
    ]
@@ -29237,6 +29735,10 @@
    "flags": [],
    "audience": "clinician",
    "subjects": [
+    {
+     "area": "military-profession",
+     "class": 3
+    },
     {
      "area": "military-medicine",
      "class": 3
@@ -29391,6 +29893,10 @@
     {
      "area": "health-systems",
      "class": 3
+    },
+    {
+     "area": "military-medicine",
+     "class": 3
     }
    ]
   },
@@ -29459,6 +29965,10 @@
     {
      "area": "military-medicine",
      "class": 3
+    },
+    {
+     "area": "military-profession",
+     "class": 3
     }
    ]
   },
@@ -29516,10 +30026,6 @@
    "subjects": [
     {
      "area": "nutrition",
-     "class": 3
-    },
-    {
-     "area": "health-fitness",
      "class": 3
     }
    ]
@@ -29613,10 +30119,6 @@
     {
      "area": "mental-health",
      "class": 3
-    },
-    {
-     "area": "health-fitness",
-     "class": 3
     }
    ]
   },
@@ -29652,7 +30154,12 @@
    "licence": "US federal work, public domain (third-party figures may be credited).",
    "tier": "own",
    "flags": [],
+   "audience": "clinician",
    "subjects": [
+    {
+     "area": "public-health",
+     "class": 3
+    },
     {
      "area": "health-fitness",
      "class": 3
@@ -29759,10 +30266,6 @@
     {
      "area": "clinical-medicine",
      "class": 3
-    },
-    {
-     "area": "triage",
-     "class": 3
     }
    ]
   },
@@ -29783,10 +30286,6 @@
     {
      "area": "trauma-care",
      "class": 3
-    },
-    {
-     "area": "prehospital-care",
-     "class": 3
     }
    ]
   },
@@ -29806,6 +30305,10 @@
    "subjects": [
     {
      "area": "emergency-preparedness",
+     "class": 3
+    },
+    {
+     "area": "military-medicine",
      "class": 3
     },
     {
@@ -29848,6 +30351,10 @@
    "flags": [],
    "audience": "clinician",
    "subjects": [
+    {
+     "area": "trauma-care",
+     "class": 3
+    },
     {
      "area": "medicines",
      "class": 3
@@ -29909,7 +30416,11 @@
    "audience": "clinician",
    "subjects": [
     {
-     "area": "trauma-care",
+     "area": "casualty-evacuation",
+     "class": 3
+    },
+    {
+     "area": "history",
      "class": 3
     }
    ]
@@ -29929,39 +30440,11 @@
    "audience": "clinician",
    "subjects": [
     {
+     "area": "public-health",
+     "class": 3
+    },
+    {
      "area": "infection",
-     "class": 3
-    },
-    {
-     "area": "water-treatment",
-     "class": 3
-    },
-    {
-     "area": "food-safety",
-     "class": 3
-    },
-    {
-     "area": "sanitation",
-     "class": 3
-    }
-   ]
-  },
-  {
-   "id": "lib-f0111-7493069c70c2",
-   "file": "Fundamentals of Military Medicine - 41 Fund index.pdf",
-   "title": "Fundamentals of Military Medicine",
-   "publisher": "US Army Medical Center of Excellence, Borden Institute",
-   "edition": null,
-   "sha256": "7493069c70c2d3be6b492eec0fb8f94bc229b9e9200bef5f1c8a710538fdccd3",
-   "origin": "url",
-   "url": "https://medcoe.army.mil/pfw-images/dbimages/Fund%20index.pdf",
-   "licence": "US federal work, public domain (third-party figures may be credited).",
-   "tier": "own",
-   "flags": [],
-   "audience": "clinician",
-   "subjects": [
-    {
-     "area": "military-medicine",
      "class": 3
     }
    ]
@@ -29980,6 +30463,10 @@
    "flags": [],
    "audience": "clinician",
    "subjects": [
+    {
+     "area": "history",
+     "class": 3
+    },
     {
      "area": "military-medicine",
      "class": 3
@@ -30140,6 +30627,10 @@
    "audience": "clinician",
    "subjects": [
     {
+     "area": "health-systems",
+     "class": 3
+    },
+    {
      "area": "military-medicine",
      "class": 3
     }
@@ -30159,6 +30650,10 @@
    "flags": [],
    "audience": "clinician",
    "subjects": [
+    {
+     "area": "health-systems",
+     "class": 3
+    },
     {
      "area": "military-medicine",
      "class": 3
@@ -30281,6 +30776,10 @@
     {
      "area": "aerospace-medicine",
      "class": 3
+    },
+    {
+     "area": "military-medicine",
+     "class": 3
     }
    ]
   },
@@ -30338,6 +30837,10 @@
    "flags": [],
    "audience": "clinician",
    "subjects": [
+    {
+     "area": "health-systems",
+     "class": 3
+    },
     {
      "area": "military-medicine",
      "class": 3
@@ -30476,10 +30979,9 @@
    "licence": "US federal work, public domain.",
    "tier": "own",
    "flags": [],
-   "audience": "clinician",
    "subjects": [
     {
-     "area": "military-medicine",
+     "area": "law-civics",
      "class": 3
     }
    ]
@@ -30498,6 +31000,10 @@
    "flags": [],
    "audience": "clinician",
    "subjects": [
+    {
+     "area": "military-profession",
+     "class": 3
+    },
     {
      "area": "military-medicine",
      "class": 3
@@ -30520,6 +31026,14 @@
    "subjects": [
     {
      "area": "military-medicine",
+     "class": 3
+    },
+    {
+     "area": "substance-use",
+     "class": 3
+    },
+    {
+     "area": "mental-health",
      "class": 3
     }
    ]
@@ -30580,6 +31094,10 @@
    "subjects": [
     {
      "area": "military-medicine",
+     "class": 3
+    },
+    {
+     "area": "health-systems",
      "class": 3
     }
    ]
@@ -31139,6 +31657,10 @@
     {
      "area": "military-medicine",
      "class": 3
+    },
+    {
+     "area": "cbrn-medical",
+     "class": 3
     }
    ]
   },
@@ -31177,6 +31699,10 @@
    "audience": "clinician",
    "subjects": [
     {
+     "area": "logistics",
+     "class": 3
+    },
+    {
      "area": "military-medicine",
      "class": 3
     }
@@ -31194,9 +31720,14 @@
    "licence": "US federal work, public domain.",
    "tier": "own",
    "flags": [],
+   "audience": "clinician",
    "subjects": [
     {
      "area": "occupational-safety",
+     "class": 3
+    },
+    {
+     "area": "military-medicine",
      "class": 3
     }
    ]
@@ -31213,10 +31744,9 @@
    "licence": "US federal work, public domain.",
    "tier": "own",
    "flags": [],
-   "audience": "clinician",
    "subjects": [
     {
-     "area": "military-medicine",
+     "area": "military-profession",
      "class": 3
     }
    ]
@@ -31335,25 +31865,9 @@
    "audience": "clinician",
    "subjects": [
     {
-     "area": "military-medicine",
+     "area": "military-profession",
      "class": 3
-    }
-   ]
-  },
-  {
-   "id": "lib-f0112-d5b2dca3f7aa",
-   "file": "US Army Physician Assistant Handbook - 70 PA 2 index.pdf",
-   "title": "US Army Physician Assistant Handbook",
-   "publisher": "US Army Medical Center of Excellence, Borden Institute",
-   "edition": null,
-   "sha256": "d5b2dca3f7aacd2fb856ecf25623d15fc392fa79863923b58e2544880fbcc360",
-   "origin": "url",
-   "url": "https://medcoe.army.mil/pfw-images/dbimages/PA%202%20index.pdf",
-   "licence": "US federal work, public domain.",
-   "tier": "own",
-   "flags": [],
-   "audience": "clinician",
-   "subjects": [
+    },
     {
      "area": "military-medicine",
      "class": 3
@@ -31376,10 +31890,6 @@
    "subjects": [
     {
      "area": "infection",
-     "class": 1
-    },
-    {
-     "area": "medicines",
      "class": 1
     }
    ]
@@ -31455,6 +31965,10 @@
    "audience": "clinician",
    "subjects": [
     {
+     "area": "infection",
+     "class": 1
+    },
+    {
      "area": "medicines",
      "class": 1
     }
@@ -31481,10 +31995,6 @@
     {
      "area": "infection",
      "class": 1
-    },
-    {
-     "area": "medicines",
-     "class": 1
     }
    ]
   },
@@ -31502,6 +32012,10 @@
    "flags": [],
    "audience": "clinician",
    "subjects": [
+    {
+     "area": "infection",
+     "class": 1
+    },
     {
      "area": "medicines",
      "class": 1
@@ -31526,10 +32040,6 @@
    },
    "audience": "clinician",
    "subjects": [
-    {
-     "area": "medicines",
-     "class": 1
-    },
     {
      "area": "infection",
      "class": 1
@@ -31579,7 +32089,7 @@
    "audience": "clinician",
    "subjects": [
     {
-     "area": "medicines",
+     "area": "infection",
      "class": 1
     }
    ]
@@ -31598,6 +32108,10 @@
    "flags": [],
    "audience": "clinician",
    "subjects": [
+    {
+     "area": "infection",
+     "class": 1
+    },
     {
      "area": "medicines",
      "class": 1
@@ -31667,6 +32181,10 @@
    "subjects": [
     {
      "area": "infection",
+     "class": 1
+    },
+    {
+     "area": "occupational-safety",
      "class": 1
     }
    ]
@@ -31763,6 +32281,10 @@
    "subjects": [
     {
      "area": "infection",
+     "class": 1
+    },
+    {
+     "area": "reproductive-health",
      "class": 1
     }
    ]
@@ -32344,6 +32866,30 @@
    ]
   },
   {
+   "id": "lib-f0126-f10e4025f368",
+   "file": "VA DoD Clinical Practice Guideline - Management of Type 2 (2023) - 03 VADOD-Diabetes-CPG-Quick-Reference-Guide.pdf",
+   "title": "VA/DoD Clinical Practice Guideline: Management of Type 2 Diabetes Mellitus",
+   "publisher": "Department of Veterans Affairs / Department of Defense",
+   "edition": "2023",
+   "sha256": "f10e4025f3682ed0d4a6971699fd8213cb3aea474da08bb0f0d625455c23315d",
+   "origin": "url",
+   "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/diabetes/VADOD-Diabetes-CPG-Quick-Reference-Guide_final_508.pdf",
+   "licence": "US federal work, public domain.",
+   "tier": "own",
+   "flags": [],
+   "editionPrinted": {
+    "text": "Version 6.0 | 2023",
+    "page": 1
+   },
+   "audience": "clinician",
+   "subjects": [
+    {
+     "area": "chronic-disease",
+     "class": 1
+    }
+   ]
+  },
+  {
    "id": "lib-f0126-d81bc580c61f",
    "file": "VA DoD Clinical Practice Guideline - Management of Type 2 (2023) - 04 VADOD-Diabetes-CPG-Patient-Summary final 508.pdf",
    "title": "VA/DoD Clinical Practice Guideline: Management of Type 2 Diabetes Mellitus",
@@ -32556,7 +33102,7 @@
    "audience": "clinician",
    "subjects": [
     {
-     "area": "chronic-disease",
+     "area": "clinical-medicine",
      "class": 1
     }
    ]
@@ -32576,7 +33122,7 @@
    "audience": "clinician",
    "subjects": [
     {
-     "area": "chronic-disease",
+     "area": "clinical-medicine",
      "class": 1
     }
    ]
@@ -32696,7 +33242,7 @@
    "audience": "clinician",
    "subjects": [
     {
-     "area": "chronic-disease",
+     "area": "clinical-medicine",
      "class": 1
     }
    ]
@@ -33222,6 +33768,10 @@
     {
      "area": "rehabilitation",
      "class": 1
+    },
+    {
+     "area": "clinical-medicine",
+     "class": 1
     }
    ]
   },
@@ -33241,6 +33791,10 @@
    "subjects": [
     {
      "area": "rehabilitation",
+     "class": 1
+    },
+    {
+     "area": "clinical-medicine",
      "class": 1
     }
    ]
@@ -33433,7 +33987,7 @@
    "audience": "clinician",
    "subjects": [
     {
-     "area": "clinical-medicine",
+     "area": "chronic-disease",
      "class": 1
     }
    ]
@@ -33459,6 +34013,10 @@
    "subjects": [
     {
      "area": "medicines",
+     "class": 1
+    },
+    {
+     "area": "pediatrics",
      "class": 1
     }
    ]
@@ -33516,7 +34074,7 @@
     },
     {
      "area": "emergency-preparedness",
-     "class": 2
+     "class": 1
     }
    ]
   },
@@ -33726,6 +34284,10 @@
     {
      "area": "medicines",
      "class": 1
+    },
+    {
+     "area": "military-medicine",
+     "class": 1
     }
    ]
   },
@@ -33745,7 +34307,11 @@
    "subjects": [
     {
      "area": "medicines",
-     "class": 2
+     "class": 1
+    },
+    {
+     "area": "nutrition",
+     "class": 1
     }
    ]
   },
@@ -33770,6 +34336,10 @@
    "subjects": [
     {
      "area": "obstetrics",
+     "class": 1
+    },
+    {
+     "area": "pediatrics",
      "class": 1
     }
    ]
@@ -33847,6 +34417,10 @@
    "subjects": [
     {
      "area": "obstetrics",
+     "class": 1
+    },
+    {
+     "area": "pediatrics",
      "class": 1
     }
    ]
@@ -33968,6 +34542,34 @@
    ]
   },
   {
+   "id": "lib-f0148-d10fd1d040bd",
+   "file": "Integrated Management of Childhood Illness - Chart booklet (2014).pdf",
+   "title": "Integrated Management of Childhood Illness: Chart booklet (sick child 2 months to 5 years)",
+   "publisher": "World Health Organization / UNICEF",
+   "edition": "2014",
+   "sha256": "d10fd1d040bdbdb6db4254b8095e1d1722d0a3d2f80c3651b3003301a8a6959f",
+   "origin": "url",
+   "url": "https://cdn.who.int/media/docs/default-source/mca-documents/9789241506823_chartbook_eng.pdf?sfvrsn=cccea3a6_1&download=true",
+   "licence": "'World Health Organization 2014 - All rights reserved'.",
+   "tier": "own",
+   "flags": [],
+   "editionPrinted": {
+    "text": "March 2014",
+    "page": 1
+   },
+   "audience": "clinician",
+   "subjects": [
+    {
+     "area": "pediatrics",
+     "class": 1
+    },
+    {
+     "area": "infection",
+     "class": 1
+    }
+   ]
+  },
+  {
    "id": "lib-f0149-9006d2df0a18",
    "file": "Management of the sick young infant aged up to 2 months - IMCI chart (2019).pdf",
    "title": "Management of the sick young infant aged up to 2 months: IMCI chart booklet",
@@ -33987,11 +34589,11 @@
    "audience": "clinician",
    "subjects": [
     {
-     "area": "infection",
+     "area": "pediatrics",
      "class": 1
     },
     {
-     "area": "pediatrics",
+     "area": "infection",
      "class": 1
     }
    ]
@@ -34062,6 +34664,34 @@
    "subjects": [
     {
      "area": "mental-health",
+     "class": 1
+    },
+    {
+     "area": "substance-use",
+     "class": 1
+    }
+   ]
+  },
+  {
+   "id": "lib-f0159-90f1220536d6",
+   "file": "Mental Health Gap Action Programme guideline for mental, neurological (2023).pdf",
+   "title": "Mental Health Gap Action Programme (mhGAP) guideline for mental, neurological and substance use disorders",
+   "publisher": "World Health Organization",
+   "edition": "2023",
+   "sha256": "90f1220536d6323b8d8493090a567be137ef042bc76bffc7fd391ba47cbd005b",
+   "origin": "url",
+   "url": "https://iris.who.int/server/api/core/bitstreams/93e56376-0e64-4a08-bdd0-703313be5354/content",
+   "licence": "CC BY-NC-SA 3.0 IGO.",
+   "tier": "own",
+   "flags": [],
+   "audience": "clinician",
+   "subjects": [
+    {
+     "area": "mental-health",
+     "class": 1
+    },
+    {
+     "area": "substance-use",
      "class": 1
     }
    ]
@@ -34141,11 +34771,15 @@
    "audience": "clinician",
    "subjects": [
     {
-     "area": "trauma-care",
+     "area": "pediatrics",
      "class": 3
     },
     {
-     "area": "pediatrics",
+     "area": "surgery",
+     "class": 3
+    },
+    {
+     "area": "trauma-care",
      "class": 3
     }
    ]
@@ -34176,8 +34810,8 @@
    "audience": "clinician",
    "subjects": [
     {
-     "area": "clinical-medicine",
-     "class": 3
+     "area": "military-medicine",
+     "class": 1
     }
    ]
   },
@@ -34227,11 +34861,11 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "infection",
-     "class": 2
+     "area": "clinical-medicine",
+     "class": 1
     },
     {
-     "area": "clinical-medicine",
+     "area": "infection",
      "class": 1
     }
    ]
@@ -34256,11 +34890,11 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "infection",
-     "class": 2
+     "area": "clinical-medicine",
+     "class": 1
     },
     {
-     "area": "clinical-medicine",
+     "area": "infection",
      "class": 1
     }
    ]
@@ -34282,6 +34916,31 @@
    "editionPrinted": {
     "text": "Update: June 2024",
     "page": 1
+   },
+   "audience": "clinician",
+   "subjects": [
+    {
+     "area": "infection",
+     "class": 1
+    }
+   ]
+  },
+  {
+   "id": "lib-f0173-8497b186bbb6",
+   "file": "Decontamination and reprocessing of medical devices for health-care (2016).pdf",
+   "title": "Decontamination and reprocessing of medical devices for health-care facilities",
+   "publisher": "World Health Organization / PAHO",
+   "edition": "2016",
+   "sha256": "8497b186bbb6f91d6ac4d26a5977276a569b672577b5a12a0273821d2e1853bf",
+   "origin": "url",
+   "url": "https://iris.who.int/server/api/core/bitstreams/d128e952-f919-4462-bdb0-392312908782/content",
+   "licence": "Copyright 'World Health Organization'; no licence type stated on the page.",
+   "tier": "own",
+   "flags": [],
+   "pubNumber": "ISBN 978 92 4 154985 1",
+   "editionPrinted": {
+    "text": "© World Health Organization and Pan American Health Organization, 2016",
+    "page": 3
    },
    "audience": "clinician",
    "subjects": [
@@ -34431,9 +35090,14 @@
     "text": "© World Health Organization 2023",
     "page": 4
    },
+   "audience": "official",
    "subjects": [
     {
      "area": "nutrition",
+     "class": 1
+    },
+    {
+     "area": "pediatrics",
      "class": 1
     }
    ]
@@ -34459,6 +35123,10 @@
    "subjects": [
     {
      "area": "infection",
+     "class": 1
+    },
+    {
+     "area": "reproductive-health",
      "class": 1
     }
    ]
@@ -34538,6 +35206,10 @@
    "audience": "clinician",
    "subjects": [
     {
+     "area": "reproductive-health",
+     "class": 1
+    },
+    {
      "area": "obstetrics",
      "class": 1
     }
@@ -34563,7 +35235,36 @@
    "audience": "official",
    "subjects": [
     {
+     "area": "health-systems",
+     "class": 1
+    },
+    {
      "area": "clinical-medicine",
+     "class": 2
+    }
+   ]
+  },
+  {
+   "id": "lib-f0191-4317f4f1a28e",
+   "file": "Community-based rehabilitation - CBR guidelines (2010).pdf",
+   "title": "Community-based rehabilitation: CBR guidelines",
+   "publisher": "World Health Organization (with UNESCO, ILO, IDDC)",
+   "edition": "2010",
+   "sha256": "4317f4f1a28eddcef9b7e9a7dcdc1a31aed1cecbedad5d55032c83457b8b66f9",
+   "origin": "url",
+   "url": "https://iris.who.int/server/api/core/bitstreams/e199b193-6c64-443d-97a7-d8c85b7abee6/content",
+   "licence": "Page shows CC BY-NC-SA 3.0 IGO (check imprint).",
+   "tier": "own",
+   "flags": [],
+   "pubNumber": "IsBn 978 92 4 154805 2",
+   "editionPrinted": {
+    "text": "© World Health Organization 2010",
+    "page": 2
+   },
+   "audience": "official",
+   "subjects": [
+    {
+     "area": "rehabilitation",
      "class": 1
     }
    ]
@@ -34589,10 +35290,6 @@
    },
    "audience": "clinician",
    "subjects": [
-    {
-     "area": "triage",
-     "class": 2
-    },
     {
      "area": "clinical-medicine",
      "class": 1
@@ -34692,8 +35389,12 @@
    "audience": "clinician",
    "subjects": [
     {
+     "area": "surgery",
+     "class": 3
+    },
+    {
      "area": "trauma-care",
-     "class": 1
+     "class": 3
     }
    ]
   },
@@ -34716,8 +35417,36 @@
    "audience": "clinician",
    "subjects": [
     {
+     "area": "surgery",
+     "class": 3
+    },
+    {
      "area": "trauma-care",
-     "class": 1
+     "class": 3
+    }
+   ]
+  },
+  {
+   "id": "lib-gf-primary-surgery-vol1-7297a4a6b39a",
+   "file": "reference/Primary Surgery, Volume One - Non-Trauma (2024).pdf",
+   "title": "Primary Surgery, Volume One: Non-Trauma",
+   "publisher": "Third World Network, Deutsche Gesellschaft für Globale und Tropenchirurgie, and Global HE…",
+   "edition": "2024",
+   "sha256": "7297a4a6b39a4696e330600c92563b29b6d083c724a4de79def09a4956606c0c",
+   "origin": "url",
+   "url": "https://cdn.global-help.org/publications/books/_Primary_Surgery_Volume_One_Non_Trauma_2nd_Edition_Full_Book.pdf",
+   "licence": null,
+   "tier": "reference",
+   "flags": [],
+   "editionPrinted": {
+    "text": "Second Edition: 2024",
+    "page": 3
+   },
+   "audience": "clinician",
+   "subjects": [
+    {
+     "area": "surgery",
+     "class": 3
     }
    ]
   },
@@ -34739,6 +35468,10 @@
    },
    "audience": "clinician",
    "subjects": [
+    {
+     "area": "surgery",
+     "class": 3
+    },
     {
      "area": "trauma-care",
      "class": 3
@@ -34789,6 +35522,10 @@
    "audience": "clinician",
    "subjects": [
     {
+     "area": "clinical-medicine",
+     "class": 1
+    },
+    {
      "area": "medicines",
      "class": 1
     }
@@ -34816,6 +35553,10 @@
     {
      "area": "public-health",
      "class": 1
+    },
+    {
+     "area": "health-systems",
+     "class": 1
     }
    ]
   },
@@ -34834,7 +35575,7 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "water-treatment",
+     "area": "water-supply",
      "class": 1
     },
     {
@@ -34858,12 +35599,12 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "emergency-preparedness",
+     "area": "water-supply",
      "class": 1
     },
     {
-     "area": "water-treatment",
-     "class": 2
+     "area": "emergency-preparedness",
+     "class": 1
     }
    ]
   },
@@ -34906,6 +35647,10 @@
    "audience": "trained",
    "subjects": [
     {
+     "area": "water-supply",
+     "class": 1
+    },
+    {
      "area": "emergency-preparedness",
      "class": 1
     }
@@ -34926,12 +35671,16 @@
    "audience": "trained",
    "subjects": [
     {
+     "area": "water-supply",
+     "class": 1
+    },
+    {
      "area": "emergency-preparedness",
      "class": 1
     },
     {
      "area": "power-energy",
-     "class": 2
+     "class": 1
     }
    ]
   },
@@ -34949,6 +35698,10 @@
    "flags": [],
    "audience": "trained",
    "subjects": [
+    {
+     "area": "water-supply",
+     "class": 1
+    },
     {
      "area": "emergency-preparedness",
      "class": 1
@@ -34970,12 +35723,16 @@
    "audience": "trained",
    "subjects": [
     {
+     "area": "water-supply",
+     "class": 1
+    },
+    {
      "area": "emergency-preparedness",
      "class": 1
     },
     {
      "area": "water-treatment",
-     "class": 2
+     "class": 1
     }
    ]
   },
@@ -34993,6 +35750,10 @@
    "flags": [],
    "audience": "trained",
    "subjects": [
+    {
+     "area": "water-supply",
+     "class": 1
+    },
     {
      "area": "emergency-preparedness",
      "class": 1
@@ -35014,6 +35775,10 @@
    "audience": "trained",
    "subjects": [
     {
+     "area": "water-supply",
+     "class": 1
+    },
+    {
      "area": "emergency-preparedness",
      "class": 1
     }
@@ -35033,6 +35798,10 @@
    "flags": [],
    "audience": "trained",
    "subjects": [
+    {
+     "area": "water-supply",
+     "class": 1
+    },
     {
      "area": "emergency-preparedness",
      "class": 1
@@ -35054,6 +35823,10 @@
    "audience": "trained",
    "subjects": [
     {
+     "area": "water-supply",
+     "class": 1
+    },
+    {
      "area": "emergency-preparedness",
      "class": 1
     }
@@ -35073,6 +35846,10 @@
    "flags": [],
    "audience": "trained",
    "subjects": [
+    {
+     "area": "water-supply",
+     "class": 1
+    },
     {
      "area": "emergency-preparedness",
      "class": 1
@@ -35094,6 +35871,10 @@
    "audience": "trained",
    "subjects": [
     {
+     "area": "water-supply",
+     "class": 1
+    },
+    {
      "area": "emergency-preparedness",
      "class": 1
     }
@@ -35114,6 +35895,10 @@
    "audience": "trained",
    "subjects": [
     {
+     "area": "water-supply",
+     "class": 1
+    },
+    {
      "area": "emergency-preparedness",
      "class": 1
     }
@@ -35133,6 +35918,10 @@
    "flags": [],
    "audience": "trained",
    "subjects": [
+    {
+     "area": "water-supply",
+     "class": 1
+    },
     {
      "area": "emergency-preparedness",
      "class": 1
@@ -35201,12 +35990,12 @@
    "audience": "lay",
    "subjects": [
     {
-     "area": "water-supply",
+     "area": "civil-engineering",
      "class": 1
     },
     {
-     "area": "livestock",
-     "class": 2
+     "area": "water-supply",
+     "class": 1
     }
    ]
   },
@@ -35232,10 +36021,6 @@
     {
      "area": "water-supply",
      "class": 3
-    },
-    {
-     "area": "water-treatment",
-     "class": 3
     }
    ]
   },
@@ -35257,6 +36042,10 @@
     "page": 4
    },
    "subjects": [
+    {
+     "area": "water-supply",
+     "class": 1
+    },
     {
      "area": "water-treatment",
      "class": 1
@@ -35282,7 +36071,7 @@
    },
    "subjects": [
     {
-     "area": "water-treatment",
+     "area": "water-supply",
      "class": 1
     }
    ]
@@ -35306,6 +36095,10 @@
    },
    "audience": "trained",
    "subjects": [
+    {
+     "area": "water-supply",
+     "class": 1
+    },
     {
      "area": "water-treatment",
      "class": 1
@@ -35338,6 +36131,14 @@
    "audience": "trained",
    "subjects": [
     {
+     "area": "logistics",
+     "class": 1
+    },
+    {
+     "area": "water-supply",
+     "class": 1
+    },
+    {
      "area": "water-treatment",
      "class": 1
     }
@@ -35368,6 +36169,10 @@
    ],
    "audience": "official",
    "subjects": [
+    {
+     "area": "water-supply",
+     "class": 1
+    },
     {
      "area": "water-treatment",
      "class": 1
@@ -35450,12 +36255,16 @@
    "audience": "trained",
    "subjects": [
     {
+     "area": "military-medicine",
+     "class": 1
+    },
+    {
      "area": "public-health",
      "class": 1
     },
     {
-     "area": "health-fitness",
-     "class": 2
+     "area": "mental-health",
+     "class": 1
     }
    ]
   },
@@ -35485,12 +36294,12 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "camp-management",
+     "area": "logistics",
      "class": 1
     },
     {
-     "area": "tactical",
-     "class": 2
+     "area": "civil-engineering",
+     "class": 1
     }
    ]
   },
@@ -35571,8 +36380,12 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "infection",
+     "area": "pest-management",
      "class": 1
+    },
+    {
+     "area": "infection",
+     "class": 2
     }
    ]
   },
@@ -35597,6 +36410,10 @@
    "subjects": [
     {
      "area": "infection",
+     "class": 1
+    },
+    {
+     "area": "pest-management",
      "class": 1
     }
    ]
@@ -35626,10 +36443,6 @@
    ],
    "subjects": [
     {
-     "area": "sanitation",
-     "class": 1
-    },
-    {
      "area": "pest-management",
      "class": 1
     }
@@ -35654,6 +36467,10 @@
    },
    "audience": "trained",
    "subjects": [
+    {
+     "area": "pest-management",
+     "class": 1
+    },
     {
      "area": "infection",
      "class": 1
@@ -35682,10 +36499,6 @@
     {
      "area": "pest-management",
      "class": 1
-    },
-    {
-     "area": "sanitation",
-     "class": 2
     }
    ]
   },
@@ -35711,10 +36524,35 @@
     {
      "area": "pest-management",
      "class": 1
-    },
+    }
+   ]
+  },
+  {
+   "id": "lib-f0244-6946cb63309c",
+   "file": "Malaria control in emergencies - field manual (2025).pdf",
+   "title": "Malaria control in emergencies: field manual",
+   "publisher": "World Health Organization",
+   "edition": "2025",
+   "sha256": "6946cb63309c917e95d9b06964d64be69444c97a24986b6f63eb91f439a8ca98",
+   "origin": "url",
+   "url": "https://iris.who.int/server/api/core/bitstreams/7dd83a85-7fa9-4812-ba21-c068ceed875a/content",
+   "licence": "CC BY-NC-SA 3.0 IGO — may be shared non-commercially",
+   "tier": "own",
+   "flags": [],
+   "pubNumber": "ISBN 978-92-4-011283-4",
+   "editionPrinted": {
+    "text": "© World Health Organization 2025",
+    "page": 4
+   },
+   "audience": "trained",
+   "subjects": [
     {
      "area": "infection",
-     "class": 2
+     "class": 1
+    },
+    {
+     "area": "pest-management",
+     "class": 1
     }
    ]
   },
@@ -35737,12 +36575,16 @@
    "audience": "official",
    "subjects": [
     {
-     "area": "emergency-preparedness",
+     "area": "infection",
      "class": 1
     },
     {
-     "area": "infection",
-     "class": 2
+     "area": "public-health",
+     "class": 1
+    },
+    {
+     "area": "emergency-preparedness",
+     "class": 1
     }
    ]
   },
@@ -35768,6 +36610,10 @@
     {
      "area": "infection",
      "class": 1
+    },
+    {
+     "area": "public-health",
+     "class": 1
     }
    ]
   },
@@ -35789,6 +36635,10 @@
    },
    "audience": "official",
    "subjects": [
+    {
+     "area": "public-health",
+     "class": 1
+    },
     {
      "area": "infection",
      "class": 1
@@ -35819,8 +36669,8 @@
      "class": 1
     },
     {
-     "area": "emergency-preparedness",
-     "class": 2
+     "area": "public-health",
+     "class": 1
     }
    ]
   },
@@ -35838,6 +36688,10 @@
    "flags": [],
    "audience": "official",
    "subjects": [
+    {
+     "area": "public-health",
+     "class": 1
+    },
     {
      "area": "infection",
      "class": 1
@@ -35884,6 +36738,10 @@
    "audience": "clinician",
    "subjects": [
     {
+     "area": "infection",
+     "class": 1
+    },
+    {
      "area": "medicines",
      "class": 1
     }
@@ -35908,6 +36766,10 @@
    },
    "audience": "official",
    "subjects": [
+    {
+     "area": "logistics",
+     "class": 1
+    },
     {
      "area": "medicines",
      "class": 1
@@ -36215,7 +37077,7 @@
    "audience": "lay",
    "subjects": [
     {
-     "area": "hazards",
+     "area": "poisoning",
      "class": 1
     },
     {
@@ -36239,8 +37101,12 @@
    "audience": "official",
    "subjects": [
     {
-     "area": "hazards",
+     "area": "poisoning",
      "class": 1
+    },
+    {
+     "area": "building-repair",
+     "class": 2
     }
    ]
   },
@@ -36261,7 +37127,12 @@
     "text": "© World Health Organization 2002",
     "page": 2
    },
+   "audience": "official",
    "subjects": [
+    {
+     "area": "public-health",
+     "class": 1
+    },
     {
      "area": "emergency-preparedness",
      "class": 1
@@ -36288,6 +37159,10 @@
    "audience": "official",
    "subjects": [
     {
+     "area": "public-health",
+     "class": 1
+    },
+    {
      "area": "hazards",
      "class": 1
     }
@@ -36311,12 +37186,12 @@
    },
    "subjects": [
     {
-     "area": "sanitation",
+     "area": "water-supply",
      "class": 1
     },
     {
-     "area": "water-treatment",
-     "class": 2
+     "area": "sanitation",
+     "class": 1
     }
    ]
   },
@@ -36339,11 +37214,11 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "sanitation",
+     "area": "water-supply",
      "class": 1
     },
     {
-     "area": "water-treatment",
+     "area": "sanitation",
      "class": 1
     }
    ]
@@ -36368,10 +37243,6 @@
     {
      "area": "water-supply",
      "class": 1
-    },
-    {
-     "area": "emergency-preparedness",
-     "class": 2
     }
    ]
   },
@@ -36394,11 +37265,11 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "wildlife",
+     "area": "pest-management",
      "class": 3
     },
     {
-     "area": "infection",
+     "area": "biology",
      "class": 3
     }
    ]
@@ -36422,8 +37293,8 @@
      "class": 1
     },
     {
-     "area": "envenomation",
-     "class": 2
+     "area": "pest-management",
+     "class": 1
     }
    ]
   },
@@ -36470,11 +37341,7 @@
    "subjects": [
     {
      "area": "water-supply",
-     "class": 1
-    },
-    {
-     "area": "water-treatment",
-     "class": 2
+     "class": 3
     }
    ]
   },
@@ -36516,6 +37383,10 @@
    "flags": [],
    "subjects": [
     {
+     "area": "language-literacy",
+     "class": 1
+    },
+    {
      "area": "education",
      "class": 1
     }
@@ -36536,8 +37407,12 @@
    "audience": "trained",
    "subjects": [
     {
+     "area": "language-literacy",
+     "class": 3
+    },
+    {
      "area": "education",
-     "class": 1
+     "class": 3
     }
    ]
   },
@@ -36560,6 +37435,10 @@
    },
    "audience": "trained",
    "subjects": [
+    {
+     "area": "language-literacy",
+     "class": 1
+    },
     {
      "area": "education",
      "class": 1
@@ -36586,6 +37465,10 @@
    "audience": "trained",
    "subjects": [
     {
+     "area": "language-literacy",
+     "class": 1
+    },
+    {
      "area": "education",
      "class": 1
     }
@@ -36610,6 +37493,10 @@
    },
    "audience": "trained",
    "subjects": [
+    {
+     "area": "language-literacy",
+     "class": 1
+    },
     {
      "area": "education",
      "class": 1
@@ -36636,6 +37523,10 @@
    "audience": "trained",
    "subjects": [
     {
+     "area": "language-literacy",
+     "class": 1
+    },
+    {
      "area": "education",
      "class": 1
     }
@@ -36660,6 +37551,10 @@
    },
    "audience": "trained",
    "subjects": [
+    {
+     "area": "language-literacy",
+     "class": 1
+    },
     {
      "area": "education",
      "class": 1
@@ -36686,6 +37581,10 @@
    "audience": "trained",
    "subjects": [
     {
+     "area": "language-literacy",
+     "class": 1
+    },
+    {
      "area": "education",
      "class": 1
     }
@@ -36710,8 +37609,12 @@
    "audience": "trained",
    "subjects": [
     {
+     "area": "language-literacy",
+     "class": 3
+    },
+    {
      "area": "education",
-     "class": 1
+     "class": 3
     }
    ]
   },
@@ -36733,6 +37636,10 @@
    },
    "audience": "trained",
    "subjects": [
+    {
+     "area": "language-literacy",
+     "class": 3
+    },
     {
      "area": "education",
      "class": 3
@@ -36840,6 +37747,27 @@
    ]
   },
   {
+   "id": "lib-f0862-02c6f57da818",
+   "file": "Classroom Management Idea Book (2008).pdf",
+   "title": "Classroom Management Idea Book",
+   "publisher": "Peace Corps",
+   "edition": "2008",
+   "sha256": "02c6f57da818762295f395bc8ba2f975c5a98c645cfff99cb989c24c7ba9b9fa",
+   "origin": "url",
+   "url": "https://files.eric.ed.gov/fulltext/ED507898.pdf",
+   "licence": "US federal work, public domain",
+   "tier": "own",
+   "flags": [],
+   "pubNumber": "Publication No. M0088",
+   "audience": "trained",
+   "subjects": [
+    {
+     "area": "education",
+     "class": 3
+    }
+   ]
+  },
+  {
    "id": "lib-f0863-40b10b8a0fc0",
    "file": "Learn the Signs. Act Early. Milestone Checklists and Milestone (2025).pdf",
    "title": "Learn the Signs. Act Early. Milestone Checklists (2 months to 5 years) and Milestone Moments booklet",
@@ -36853,6 +37781,10 @@
    "flags": [],
    "audience": "lay",
    "subjects": [
+    {
+     "area": "pediatrics",
+     "class": 1
+    },
     {
      "area": "education",
      "class": 1
@@ -36878,20 +37810,20 @@
    "audience": "lay",
    "subjects": [
     {
+     "area": "pediatrics",
+     "class": 1
+    },
+    {
      "area": "obstetrics",
-     "class": 2
-    },
-    {
-     "area": "infection",
-     "class": 2
-    },
-    {
-     "area": "education",
-     "class": 2
+     "class": 1
     },
     {
      "area": "nutrition",
-     "class": 2
+     "class": 1
+    },
+    {
+     "area": "public-health",
+     "class": 1
     }
    ]
   },
@@ -37092,6 +38024,10 @@
     {
      "area": "physics",
      "class": 3
+    },
+    {
+     "area": "power-energy",
+     "class": 3
     }
    ]
   },
@@ -37155,6 +38091,10 @@
    "subjects": [
     {
      "area": "chemistry",
+     "class": 1
+    },
+    {
+     "area": "physics",
      "class": 1
     }
    ]
@@ -37231,7 +38171,7 @@
    },
    "subjects": [
     {
-     "area": "units-measurement",
+     "area": "physics",
      "class": 1
     }
    ]
@@ -37310,6 +38250,10 @@
     {
      "area": "units-measurement",
      "class": 1
+    },
+    {
+     "area": "statistics",
+     "class": 1
     }
    ]
   },
@@ -37353,7 +38297,7 @@
    "subjects": [
     {
      "area": "language-literacy",
-     "class": 1
+     "class": 3
     }
    ]
   },
@@ -37379,6 +38323,10 @@
     {
      "area": "education",
      "class": 1
+    },
+    {
+     "area": "language-literacy",
+     "class": 1
     }
    ]
   },
@@ -37403,6 +38351,10 @@
    "subjects": [
     {
      "area": "education",
+     "class": 3
+    },
+    {
+     "area": "language-literacy",
      "class": 3
     }
    ]
@@ -37895,7 +38847,7 @@
    "audience": "clinician",
    "subjects": [
     {
-     "area": "caregiving",
+     "area": "clinical-medicine",
      "class": 3
     }
    ]
@@ -37965,7 +38917,7 @@
    "audience": "clinician",
    "subjects": [
     {
-     "area": "caregiving",
+     "area": "clinical-medicine",
      "class": 3
     }
    ]
@@ -38040,7 +38992,7 @@
    },
    "subjects": [
     {
-     "area": "mathematics",
+     "area": "statistics",
      "class": 3
     }
    ]
@@ -38080,7 +39032,7 @@
    "audience": "clinician",
    "subjects": [
     {
-     "area": "caregiving",
+     "area": "clinical-medicine",
      "class": 3
     }
    ]
@@ -38236,7 +39188,7 @@
    },
    "subjects": [
     {
-     "area": "mathematics",
+     "area": "statistics",
      "class": 3
     }
    ]
@@ -38339,7 +39291,11 @@
    "subjects": [
     {
      "area": "education",
-     "class": 1
+     "class": 3
+    },
+    {
+     "area": "language-literacy",
+     "class": 3
     }
    ]
   },
@@ -38400,6 +39356,10 @@
    "audience": "trained",
    "subjects": [
     {
+     "area": "woodworking",
+     "class": 1
+    },
+    {
      "area": "building-repair",
      "class": 1
     }
@@ -38453,6 +39413,10 @@
     {
      "area": "building-repair",
      "class": 1
+    },
+    {
+     "area": "engineering",
+     "class": 1
     }
    ]
   },
@@ -38469,6 +39433,10 @@
    "tier": "own",
    "flags": [],
    "subjects": [
+    {
+     "area": "historic-preservation",
+     "class": 1
+    },
     {
      "area": "building-repair",
      "class": 1
@@ -38540,11 +39508,7 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "forestry",
-     "class": 1
-    },
-    {
-     "area": "building-repair",
+     "area": "woodworking",
      "class": 1
     }
    ]
@@ -38569,7 +39533,7 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "forestry",
+     "area": "woodworking",
      "class": 1
     }
    ]
@@ -38588,6 +39552,10 @@
    "flags": [],
    "audience": "lay",
    "subjects": [
+    {
+     "area": "historic-preservation",
+     "class": 1
+    },
     {
      "area": "building-repair",
      "class": 1
@@ -38609,6 +39577,10 @@
    "audience": "lay",
    "subjects": [
     {
+     "area": "historic-preservation",
+     "class": 1
+    },
+    {
      "area": "building-repair",
      "class": 1
     }
@@ -38629,6 +39601,10 @@
    "audience": "lay",
    "subjects": [
     {
+     "area": "historic-preservation",
+     "class": 1
+    },
+    {
      "area": "building-repair",
      "class": 1
     }
@@ -38647,6 +39623,10 @@
    "tier": "own",
    "flags": [],
    "subjects": [
+    {
+     "area": "historic-preservation",
+     "class": 1
+    },
     {
      "area": "building-repair",
      "class": 1
@@ -38667,6 +39647,10 @@
    "flags": [],
    "subjects": [
     {
+     "area": "historic-preservation",
+     "class": 1
+    },
+    {
      "area": "building-repair",
      "class": 1
     }
@@ -38686,6 +39670,10 @@
    "flags": [],
    "subjects": [
     {
+     "area": "historic-preservation",
+     "class": 1
+    },
+    {
      "area": "building-repair",
      "class": 1
     }
@@ -38704,6 +39692,10 @@
    "tier": "own",
    "flags": [],
    "subjects": [
+    {
+     "area": "historic-preservation",
+     "class": 1
+    },
     {
      "area": "building-repair",
      "class": 1
@@ -38726,6 +39718,10 @@
    "audience": "trained",
    "subjects": [
     {
+     "area": "historic-preservation",
+     "class": 1
+    },
+    {
      "area": "building-repair",
      "class": 1
     }
@@ -38746,6 +39742,10 @@
    "audience": "lay",
    "subjects": [
     {
+     "area": "historic-preservation",
+     "class": 1
+    },
+    {
      "area": "building-repair",
      "class": 1
     }
@@ -38764,6 +39764,10 @@
    "tier": "own",
    "flags": [],
    "subjects": [
+    {
+     "area": "historic-preservation",
+     "class": 1
+    },
     {
      "area": "building-repair",
      "class": 1
@@ -38784,6 +39788,10 @@
    "flags": [],
    "subjects": [
     {
+     "area": "historic-preservation",
+     "class": 1
+    },
+    {
      "area": "building-repair",
      "class": 1
     }
@@ -38802,6 +39810,10 @@
    "tier": "own",
    "flags": [],
    "subjects": [
+    {
+     "area": "historic-preservation",
+     "class": 1
+    },
     {
      "area": "building-repair",
      "class": 1
@@ -38822,7 +39834,7 @@
    "flags": [],
    "subjects": [
     {
-     "area": "building-repair",
+     "area": "historic-preservation",
      "class": 1
     }
    ]
@@ -38840,6 +39852,10 @@
    "tier": "own",
    "flags": [],
    "subjects": [
+    {
+     "area": "historic-preservation",
+     "class": 1
+    },
     {
      "area": "building-repair",
      "class": 1
@@ -38860,6 +39876,10 @@
    "flags": [],
    "subjects": [
     {
+     "area": "historic-preservation",
+     "class": 1
+    },
+    {
      "area": "building-repair",
      "class": 1
     }
@@ -38879,7 +39899,7 @@
    "flags": [],
    "subjects": [
     {
-     "area": "building-repair",
+     "area": "historic-preservation",
      "class": 1
     }
    ]
@@ -38898,7 +39918,7 @@
    "flags": [],
    "subjects": [
     {
-     "area": "building-repair",
+     "area": "historic-preservation",
      "class": 1
     }
    ]
@@ -38916,6 +39936,10 @@
    "tier": "own",
    "flags": [],
    "subjects": [
+    {
+     "area": "historic-preservation",
+     "class": 1
+    },
     {
      "area": "building-repair",
      "class": 1
@@ -38936,6 +39960,10 @@
    "flags": [],
    "subjects": [
     {
+     "area": "historic-preservation",
+     "class": 1
+    },
+    {
      "area": "building-repair",
      "class": 1
     }
@@ -38954,6 +39982,10 @@
    "tier": "own",
    "flags": [],
    "subjects": [
+    {
+     "area": "historic-preservation",
+     "class": 1
+    },
     {
      "area": "building-repair",
      "class": 1
@@ -38974,6 +40006,10 @@
    "flags": [],
    "subjects": [
     {
+     "area": "historic-preservation",
+     "class": 1
+    },
+    {
      "area": "building-repair",
      "class": 1
     }
@@ -38992,6 +40028,10 @@
    "tier": "own",
    "flags": [],
    "subjects": [
+    {
+     "area": "historic-preservation",
+     "class": 1
+    },
     {
      "area": "building-repair",
      "class": 1
@@ -39012,6 +40052,10 @@
    "flags": [],
    "subjects": [
     {
+     "area": "historic-preservation",
+     "class": 1
+    },
+    {
      "area": "building-repair",
      "class": 1
     }
@@ -39031,7 +40075,7 @@
    "flags": [],
    "subjects": [
     {
-     "area": "building-repair",
+     "area": "historic-preservation",
      "class": 1
     }
    ]
@@ -39049,6 +40093,10 @@
    "tier": "own",
    "flags": [],
    "subjects": [
+    {
+     "area": "historic-preservation",
+     "class": 1
+    },
     {
      "area": "building-repair",
      "class": 1
@@ -39068,6 +40116,10 @@
    "tier": "own",
    "flags": [],
    "subjects": [
+    {
+     "area": "historic-preservation",
+     "class": 1
+    },
     {
      "area": "building-repair",
      "class": 1
@@ -39089,6 +40141,10 @@
    "audience": "lay",
    "subjects": [
     {
+     "area": "historic-preservation",
+     "class": 1
+    },
+    {
      "area": "building-repair",
      "class": 1
     }
@@ -39107,6 +40163,10 @@
    "tier": "own",
    "flags": [],
    "subjects": [
+    {
+     "area": "historic-preservation",
+     "class": 1
+    },
     {
      "area": "building-repair",
      "class": 1
@@ -39127,6 +40187,10 @@
    "flags": [],
    "subjects": [
     {
+     "area": "historic-preservation",
+     "class": 1
+    },
+    {
      "area": "building-repair",
      "class": 1
     }
@@ -39145,6 +40209,10 @@
    "tier": "own",
    "flags": [],
    "subjects": [
+    {
+     "area": "historic-preservation",
+     "class": 1
+    },
     {
      "area": "building-repair",
      "class": 1
@@ -39165,6 +40233,10 @@
    "flags": [],
    "subjects": [
     {
+     "area": "historic-preservation",
+     "class": 1
+    },
+    {
      "area": "building-repair",
      "class": 1
     }
@@ -39183,6 +40255,10 @@
    "tier": "own",
    "flags": [],
    "subjects": [
+    {
+     "area": "historic-preservation",
+     "class": 1
+    },
     {
      "area": "building-repair",
      "class": 1
@@ -39203,7 +40279,7 @@
    "flags": [],
    "subjects": [
     {
-     "area": "building-repair",
+     "area": "historic-preservation",
      "class": 1
     }
    ]
@@ -39242,6 +40318,10 @@
    "audience": "lay",
    "subjects": [
     {
+     "area": "historic-preservation",
+     "class": 1
+    },
+    {
      "area": "building-repair",
      "class": 1
     }
@@ -39260,6 +40340,10 @@
    "tier": "own",
    "flags": [],
    "subjects": [
+    {
+     "area": "historic-preservation",
+     "class": 1
+    },
     {
      "area": "building-repair",
      "class": 1
@@ -39280,6 +40364,10 @@
    "flags": [],
    "subjects": [
     {
+     "area": "historic-preservation",
+     "class": 1
+    },
+    {
      "area": "building-repair",
      "class": 1
     }
@@ -39298,6 +40386,10 @@
    "tier": "own",
    "flags": [],
    "subjects": [
+    {
+     "area": "historic-preservation",
+     "class": 1
+    },
     {
      "area": "building-repair",
      "class": 1
@@ -39322,6 +40414,10 @@
    "flags": [],
    "subjects": [
     {
+     "area": "historic-preservation",
+     "class": 1
+    },
+    {
      "area": "building-repair",
      "class": 1
     }
@@ -39342,7 +40438,7 @@
    "audience": "lay",
    "subjects": [
     {
-     "area": "building-repair",
+     "area": "historic-preservation",
      "class": 1
     }
    ]
@@ -39360,6 +40456,10 @@
    "tier": "own",
    "flags": [],
    "subjects": [
+    {
+     "area": "historic-preservation",
+     "class": 1
+    },
     {
      "area": "building-repair",
      "class": 1
@@ -39380,6 +40480,10 @@
    "flags": [],
    "subjects": [
     {
+     "area": "historic-preservation",
+     "class": 1
+    },
+    {
      "area": "building-repair",
      "class": 1
     }
@@ -39399,6 +40503,10 @@
    "flags": [],
    "subjects": [
     {
+     "area": "historic-preservation",
+     "class": 1
+    },
+    {
      "area": "building-repair",
      "class": 1
     }
@@ -39417,6 +40525,10 @@
    "tier": "own",
    "flags": [],
    "subjects": [
+    {
+     "area": "historic-preservation",
+     "class": 1
+    },
     {
      "area": "building-repair",
      "class": 1
@@ -39456,6 +40568,10 @@
    "flags": [],
    "subjects": [
     {
+     "area": "historic-preservation",
+     "class": 1
+    },
+    {
      "area": "building-repair",
      "class": 1
     }
@@ -39474,6 +40590,10 @@
    "tier": "own",
    "flags": [],
    "subjects": [
+    {
+     "area": "historic-preservation",
+     "class": 1
+    },
     {
      "area": "building-repair",
      "class": 1
@@ -39498,12 +40618,12 @@
    "flags": [],
    "subjects": [
     {
-     "area": "building-repair",
+     "area": "historic-preservation",
      "class": 1
     },
     {
-     "area": "law-civics",
-     "class": 2
+     "area": "building-repair",
+     "class": 1
     }
    ]
   },
@@ -39521,12 +40641,12 @@
    "flags": [],
    "subjects": [
     {
-     "area": "building-repair",
+     "area": "historic-preservation",
      "class": 1
     },
     {
-     "area": "hazards",
-     "class": 2
+     "area": "wildland-fire",
+     "class": 1
     }
    ]
   },
@@ -39629,7 +40749,7 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "building-repair",
+     "area": "civil-engineering",
      "class": 1
     }
    ]
@@ -39677,7 +40797,7 @@
    },
    "subjects": [
     {
-     "area": "building-repair",
+     "area": "historic-preservation",
      "class": 1
     }
    ]
@@ -39695,6 +40815,10 @@
    "tier": "own",
    "flags": [],
    "subjects": [
+    {
+     "area": "historic-preservation",
+     "class": 1
+    },
     {
      "area": "building-repair",
      "class": 1
@@ -39715,6 +40839,10 @@
    "flags": [],
    "subjects": [
     {
+     "area": "historic-preservation",
+     "class": 1
+    },
+    {
      "area": "building-repair",
      "class": 1
     }
@@ -39733,6 +40861,10 @@
    "tier": "own",
    "flags": [],
    "subjects": [
+    {
+     "area": "historic-preservation",
+     "class": 1
+    },
     {
      "area": "building-repair",
      "class": 1
@@ -39753,7 +40885,7 @@
    "flags": [],
    "subjects": [
     {
-     "area": "building-repair",
+     "area": "historic-preservation",
      "class": 1
     }
    ]
@@ -39771,6 +40903,10 @@
    "tier": "own",
    "flags": [],
    "subjects": [
+    {
+     "area": "historic-preservation",
+     "class": 1
+    },
     {
      "area": "building-repair",
      "class": 1
@@ -39791,6 +40927,10 @@
    "flags": [],
    "subjects": [
     {
+     "area": "historic-preservation",
+     "class": 1
+    },
+    {
      "area": "building-repair",
      "class": 1
     }
@@ -39810,7 +40950,7 @@
    "flags": [],
    "subjects": [
     {
-     "area": "building-repair",
+     "area": "historic-preservation",
      "class": 1
     }
    ]
@@ -39829,7 +40969,7 @@
    "flags": [],
    "subjects": [
     {
-     "area": "building-repair",
+     "area": "historic-preservation",
      "class": 1
     }
    ]
@@ -39847,6 +40987,10 @@
    "tier": "own",
    "flags": [],
    "subjects": [
+    {
+     "area": "historic-preservation",
+     "class": 1
+    },
     {
      "area": "building-repair",
      "class": 1
@@ -39867,6 +41011,10 @@
    "flags": [],
    "subjects": [
     {
+     "area": "historic-preservation",
+     "class": 1
+    },
+    {
      "area": "building-repair",
      "class": 1
     }
@@ -39886,6 +41034,10 @@
    "flags": [],
    "subjects": [
     {
+     "area": "historic-preservation",
+     "class": 1
+    },
+    {
      "area": "building-repair",
      "class": 1
     }
@@ -39904,6 +41056,10 @@
    "tier": "own",
    "flags": [],
    "subjects": [
+    {
+     "area": "historic-preservation",
+     "class": 1
+    },
     {
      "area": "building-repair",
      "class": 1
@@ -39925,6 +41081,10 @@
    "audience": "trained",
    "subjects": [
     {
+     "area": "historic-preservation",
+     "class": 1
+    },
+    {
      "area": "building-repair",
      "class": 1
     }
@@ -39944,7 +41104,7 @@
    "flags": [],
    "subjects": [
     {
-     "area": "building-repair",
+     "area": "historic-preservation",
      "class": 1
     }
    ]
@@ -39982,6 +41142,10 @@
    "flags": [],
    "subjects": [
     {
+     "area": "historic-preservation",
+     "class": 1
+    },
+    {
      "area": "building-repair",
      "class": 1
     }
@@ -40000,6 +41164,10 @@
    "tier": "own",
    "flags": [],
    "subjects": [
+    {
+     "area": "historic-preservation",
+     "class": 1
+    },
     {
      "area": "building-repair",
      "class": 1
@@ -40020,7 +41188,11 @@
    "flags": [],
    "subjects": [
     {
-     "area": "building-repair",
+     "area": "historic-preservation",
+     "class": 1
+    },
+    {
+     "area": "civil-engineering",
      "class": 1
     }
    ]
@@ -40039,7 +41211,11 @@
    "flags": [],
    "subjects": [
     {
-     "area": "building-repair",
+     "area": "historic-preservation",
+     "class": 1
+    },
+    {
+     "area": "civil-engineering",
      "class": 1
     }
    ]
@@ -40057,6 +41233,10 @@
    "tier": "own",
    "flags": [],
    "subjects": [
+    {
+     "area": "historic-preservation",
+     "class": 1
+    },
     {
      "area": "building-repair",
      "class": 1
@@ -40077,6 +41257,10 @@
    "flags": [],
    "subjects": [
     {
+     "area": "museum-collections",
+     "class": 1
+    },
+    {
      "area": "historic-preservation",
      "class": 1
     }
@@ -40096,7 +41280,11 @@
    "flags": [],
    "subjects": [
     {
-     "area": "building-repair",
+     "area": "museum-collections",
+     "class": 1
+    },
+    {
+     "area": "historic-preservation",
      "class": 1
     }
    ]
@@ -40115,7 +41303,7 @@
    "flags": [],
    "subjects": [
     {
-     "area": "building-repair",
+     "area": "historic-preservation",
      "class": 1
     },
     {
@@ -40138,6 +41326,10 @@
    "flags": [],
    "subjects": [
     {
+     "area": "historic-preservation",
+     "class": 1
+    },
+    {
      "area": "building-repair",
      "class": 1
     }
@@ -40156,6 +41348,10 @@
    "tier": "own",
    "flags": [],
    "subjects": [
+    {
+     "area": "historic-preservation",
+     "class": 1
+    },
     {
      "area": "building-repair",
      "class": 1
@@ -40176,6 +41372,10 @@
    "flags": [],
    "subjects": [
     {
+     "area": "historic-preservation",
+     "class": 1
+    },
+    {
      "area": "building-repair",
      "class": 1
     }
@@ -40194,6 +41394,10 @@
    "tier": "own",
    "flags": [],
    "subjects": [
+    {
+     "area": "historic-preservation",
+     "class": 1
+    },
     {
      "area": "building-repair",
      "class": 1
@@ -40214,6 +41418,10 @@
    "flags": [],
    "subjects": [
     {
+     "area": "historic-preservation",
+     "class": 1
+    },
+    {
      "area": "building-repair",
      "class": 1
     }
@@ -40232,6 +41440,10 @@
    "tier": "own",
    "flags": [],
    "subjects": [
+    {
+     "area": "historic-preservation",
+     "class": 1
+    },
     {
      "area": "building-repair",
      "class": 1
@@ -40252,6 +41464,10 @@
    "flags": [],
    "subjects": [
     {
+     "area": "historic-preservation",
+     "class": 1
+    },
+    {
      "area": "building-repair",
      "class": 1
     }
@@ -40270,6 +41486,10 @@
    "tier": "own",
    "flags": [],
    "subjects": [
+    {
+     "area": "historic-preservation",
+     "class": 1
+    },
     {
      "area": "building-repair",
      "class": 1
@@ -40290,6 +41510,10 @@
    "flags": [],
    "subjects": [
     {
+     "area": "historic-preservation",
+     "class": 1
+    },
+    {
      "area": "building-repair",
      "class": 1
     }
@@ -40308,6 +41532,10 @@
    "tier": "own",
    "flags": [],
    "subjects": [
+    {
+     "area": "historic-preservation",
+     "class": 1
+    },
     {
      "area": "building-repair",
      "class": 1
@@ -40328,6 +41556,10 @@
    "flags": [],
    "subjects": [
     {
+     "area": "historic-preservation",
+     "class": 1
+    },
+    {
      "area": "building-repair",
      "class": 1
     }
@@ -40346,6 +41578,10 @@
    "tier": "own",
    "flags": [],
    "subjects": [
+    {
+     "area": "historic-preservation",
+     "class": 1
+    },
     {
      "area": "building-repair",
      "class": 1
@@ -40366,6 +41602,10 @@
    "flags": [],
    "subjects": [
     {
+     "area": "historic-preservation",
+     "class": 1
+    },
+    {
      "area": "building-repair",
      "class": 1
     }
@@ -40384,6 +41624,10 @@
    "tier": "own",
    "flags": [],
    "subjects": [
+    {
+     "area": "historic-preservation",
+     "class": 1
+    },
     {
      "area": "building-repair",
      "class": 1
@@ -40405,6 +41649,10 @@
    "pubNumber": "WINDOWS NUMBER 12",
    "subjects": [
     {
+     "area": "historic-preservation",
+     "class": 1
+    },
+    {
      "area": "building-repair",
      "class": 1
     }
@@ -40423,6 +41671,10 @@
    "tier": "own",
    "flags": [],
    "subjects": [
+    {
+     "area": "historic-preservation",
+     "class": 1
+    },
     {
      "area": "building-repair",
      "class": 1
@@ -40444,6 +41696,10 @@
    "pubNumber": "WINDOWS NUMBER 14",
    "subjects": [
     {
+     "area": "historic-preservation",
+     "class": 1
+    },
+    {
      "area": "building-repair",
      "class": 1
     }
@@ -40463,6 +41719,10 @@
    "flags": [],
    "pubNumber": "WINDOWS NUMBER 15",
    "subjects": [
+    {
+     "area": "historic-preservation",
+     "class": 1
+    },
     {
      "area": "building-repair",
      "class": 1
@@ -40484,6 +41744,10 @@
    "pubNumber": "WINDOWS NUMBER 16",
    "subjects": [
     {
+     "area": "historic-preservation",
+     "class": 1
+    },
+    {
      "area": "building-repair",
      "class": 1
     }
@@ -40503,6 +41767,10 @@
    "flags": [],
    "pubNumber": "WINDOWS NUMBER 17",
    "subjects": [
+    {
+     "area": "historic-preservation",
+     "class": 1
+    },
     {
      "area": "building-repair",
      "class": 1
@@ -40524,6 +41792,10 @@
    "pubNumber": "WINDOWS NUMBER 18",
    "subjects": [
     {
+     "area": "historic-preservation",
+     "class": 1
+    },
+    {
      "area": "building-repair",
      "class": 1
     }
@@ -40542,6 +41814,10 @@
    "tier": "own",
    "flags": [],
    "subjects": [
+    {
+     "area": "historic-preservation",
+     "class": 1
+    },
     {
      "area": "building-repair",
      "class": 1
@@ -40563,6 +41839,10 @@
    "pubNumber": "WINDOWS Number 20",
    "subjects": [
     {
+     "area": "historic-preservation",
+     "class": 1
+    },
+    {
      "area": "building-repair",
      "class": 1
     }
@@ -40583,6 +41863,10 @@
    "pubNumber": "WINDOWS NUMBER21",
    "subjects": [
     {
+     "area": "historic-preservation",
+     "class": 1
+    },
+    {
      "area": "building-repair",
      "class": 1
     }
@@ -40602,6 +41886,10 @@
    "flags": [],
    "pubNumber": "WINDOWS NUMBER22",
    "subjects": [
+    {
+     "area": "historic-preservation",
+     "class": 1
+    },
     {
      "area": "building-repair",
      "class": 1
@@ -40624,10 +41912,19 @@
     "text": "2006",
     "page": 2
    },
+   "audience": "trained",
    "subjects": [
+    {
+     "area": "public-health",
+     "class": 1
+    },
     {
      "area": "building-repair",
      "class": 1
+    },
+    {
+     "area": "pest-management",
+     "class": 2
     }
    ]
   },
@@ -40661,8 +41958,12 @@
      "class": 1
     },
     {
+     "area": "water-supply",
+     "class": 1
+    },
+    {
      "area": "sanitation",
-     "class": 2
+     "class": 1
     }
    ]
   },
@@ -40717,6 +42018,10 @@
      "class": 3
     },
     {
+     "area": "water-supply",
+     "class": 3
+    },
+    {
      "area": "sanitation",
      "class": 3
     }
@@ -40759,6 +42064,10 @@
    "tier": "own",
    "flags": [],
    "subjects": [
+    {
+     "area": "power-energy",
+     "class": 3
+    },
     {
      "area": "cooking",
      "class": 3
@@ -40914,6 +42223,10 @@
     {
      "area": "civil-engineering",
      "class": 1
+    },
+    {
+     "area": "earth-science",
+     "class": 2
     }
    ]
   },
@@ -40961,6 +42274,10 @@
     {
      "area": "civil-engineering",
      "class": 1
+    },
+    {
+     "area": "earth-science",
+     "class": 2
     }
    ]
   },
@@ -41143,6 +42460,10 @@
     {
      "area": "civil-engineering",
      "class": 1
+    },
+    {
+     "area": "earth-science",
+     "class": 2
     }
    ]
   },
@@ -41367,7 +42688,7 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "tools",
+     "area": "engineering",
      "class": 1
     }
    ]
@@ -41388,7 +42709,11 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "tools",
+     "area": "engineering",
+     "class": 1
+    },
+    {
+     "area": "occupational-safety",
      "class": 1
     }
    ]
@@ -41408,7 +42733,7 @@
    "pubNumber": "NAVFAC P-307",
    "subjects": [
     {
-     "area": "tools",
+     "area": "engineering",
      "class": 1
     }
    ]
@@ -41439,7 +42764,7 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "civil-engineering",
+     "area": "surveying",
      "class": 1
     }
    ]
@@ -41469,7 +42794,7 @@
    ],
    "subjects": [
     {
-     "area": "civil-engineering",
+     "area": "engineering",
      "class": 1
     }
    ]
@@ -41500,6 +42825,10 @@
    "subjects": [
     {
      "area": "civil-engineering",
+     "class": 1
+    },
+    {
+     "area": "building-repair",
      "class": 1
     }
    ]
@@ -41636,6 +42965,10 @@
    },
    "subjects": [
     {
+     "area": "hazards",
+     "class": 2
+    },
+    {
      "area": "building-repair",
      "class": 2
     }
@@ -41688,7 +43021,7 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "gardening",
+     "area": "agriculture",
      "class": 3
     },
     {
@@ -41719,12 +43052,8 @@
    },
    "subjects": [
     {
-     "area": "emergency-preparedness",
+     "area": "camp-management",
      "class": 1
-    },
-    {
-     "area": "incident-management",
-     "class": 2
     }
    ]
   },
@@ -41795,8 +43124,12 @@
    },
    "subjects": [
     {
-     "area": "building-repair",
+     "area": "civil-engineering",
      "class": 1
+    },
+    {
+     "area": "building-repair",
+     "class": 2
     }
    ]
   },
@@ -41821,6 +43154,10 @@
     {
      "area": "water-supply",
      "class": 1
+    },
+    {
+     "area": "earth-science",
+     "class": 1
     }
    ]
   },
@@ -41841,6 +43178,10 @@
     "page": 2
    },
    "subjects": [
+    {
+     "area": "agriculture",
+     "class": 1
+    },
     {
      "area": "civil-engineering",
      "class": 1
@@ -41897,7 +43238,7 @@
    "audience": "official",
    "subjects": [
     {
-     "area": "hazards",
+     "area": "occupational-safety",
      "class": 1
     }
    ]
@@ -41949,6 +43290,10 @@
    },
    "subjects": [
     {
+     "area": "biology",
+     "class": 1
+    },
+    {
      "area": "forestry",
      "class": 1
     },
@@ -41985,10 +43330,6 @@
     {
      "area": "cold-weather",
      "class": 1
-    },
-    {
-     "area": "tactical",
-     "class": 1
     }
    ]
   },
@@ -42023,7 +43364,7 @@
     },
     {
      "area": "cold-weather",
-     "class": 2
+     "class": 1
     }
    ]
   },
@@ -42086,8 +43427,8 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "marine-navigation",
-     "class": 2
+     "area": "vehicles",
+     "class": 1
     }
    ]
   },
@@ -42139,7 +43480,7 @@
    },
    "subjects": [
     {
-     "area": "incident-management",
+     "area": "search-and-rescue",
      "class": 1
     }
    ]
@@ -42170,7 +43511,7 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "incident-management",
+     "area": "search-and-rescue",
      "class": 1
     }
    ]
@@ -42233,10 +43574,6 @@
     {
      "area": "survival",
      "class": 1
-    },
-    {
-     "area": "emergency-preparedness",
-     "class": 2
     }
    ]
   },
@@ -42266,7 +43603,7 @@
    "audience": "official",
    "subjects": [
     {
-     "area": "hazards",
+     "area": "occupational-safety",
      "class": 1
     }
    ]
@@ -42320,6 +43657,10 @@
     {
      "area": "butchering",
      "class": 1
+    },
+    {
+     "area": "food-safety",
+     "class": 1
     }
    ]
   },
@@ -42344,7 +43685,7 @@
    "subjects": [
     {
      "area": "foraging",
-     "class": 1
+     "class": 3
     }
    ]
   },
@@ -42400,7 +43741,7 @@
     },
     {
      "area": "food-safety",
-     "class": 2
+     "class": 1
     }
    ]
   },
@@ -42449,14 +43790,15 @@
     "text": "February 2025",
     "page": 1
    },
+   "audience": "lay",
    "subjects": [
     {
-     "area": "gardening",
+     "area": "poisoning",
      "class": 1
     },
     {
-     "area": "hazards",
-     "class": 2
+     "area": "gardening",
+     "class": 1
     }
    ]
   },
@@ -42477,10 +43819,15 @@
     "text": "Original publication date January 2016. Reviewed February 2019",
     "page": 1
    },
+   "audience": "lay",
    "subjects": [
     {
-     "area": "foraging",
+     "area": "poisoning",
      "class": 1
+    },
+    {
+     "area": "foraging",
+     "class": 2
     }
    ]
   },
@@ -42499,6 +43846,10 @@
    "pubNumber": "ID-2",
    "audience": "lay",
    "subjects": [
+    {
+     "area": "veterinary",
+     "class": 1
+    },
     {
      "area": "livestock",
      "class": 1
@@ -42523,6 +43874,10 @@
     {
      "area": "foraging",
      "class": 1
+    },
+    {
+     "area": "poisoning",
+     "class": 2
     }
    ]
   },
@@ -42542,7 +43897,11 @@
    "subjects": [
     {
      "area": "foraging",
-     "class": 1
+     "class": 3
+    },
+    {
+     "area": "forestry",
+     "class": 3
     }
    ]
   },
@@ -42872,7 +44231,7 @@
    "subjects": [
     {
      "area": "land-navigation",
-     "class": 1
+     "class": 3
     }
    ]
   },
@@ -42922,8 +44281,12 @@
    "audience": "trained",
    "subjects": [
     {
-     "area": "land-navigation",
+     "area": "earth-science",
      "class": 1
+    },
+    {
+     "area": "land-navigation",
+     "class": 2
     }
    ]
   },
@@ -42984,6 +44347,10 @@
     {
      "area": "logistics",
      "class": 1
+    },
+    {
+     "area": "vehicles",
+     "class": 2
     }
    ]
   },
@@ -43073,6 +44440,10 @@
    "subjects": [
     {
      "area": "weather",
+     "class": 1
+    },
+    {
+     "area": "aviation",
      "class": 1
     }
    ]
@@ -43188,8 +44559,8 @@
    "flags": [],
    "subjects": [
     {
-     "area": "marine-navigation",
-     "class": 2
+     "area": "astronomy",
+     "class": 1
     }
    ]
   },
@@ -43419,6 +44790,10 @@
     {
      "area": "power-energy",
      "class": 1
+    },
+    {
+     "area": "occupational-safety",
+     "class": 2
     }
    ]
   },
@@ -43442,7 +44817,7 @@
    "subjects": [
     {
      "area": "vehicles",
-     "class": 1
+     "class": 3
     }
    ]
   },
@@ -43466,12 +44841,12 @@
    "audience": "lay",
    "subjects": [
     {
-     "area": "power-energy",
+     "area": "occupational-safety",
      "class": 1
     },
     {
-     "area": "hazards",
-     "class": 1
+     "area": "power-energy",
+     "class": 2
     }
    ]
   },
@@ -43502,6 +44877,10 @@
     {
      "area": "marine-navigation",
      "class": 1
+    },
+    {
+     "area": "weather",
+     "class": 2
     }
    ]
   },
@@ -43749,6 +45128,10 @@
     {
      "area": "marine-navigation",
      "class": 1
+    },
+    {
+     "area": "electronics",
+     "class": 2
     }
    ]
   },
@@ -43917,8 +45300,8 @@
    "pubNumber": "Pub. No. 249",
    "subjects": [
     {
-     "area": "marine-navigation",
-     "class": 2
+     "area": "aviation",
+     "class": 1
     }
    ]
   },
@@ -43937,8 +45320,8 @@
    "pubNumber": "Pub. No. 249",
    "subjects": [
     {
-     "area": "marine-navigation",
-     "class": 2
+     "area": "aviation",
+     "class": 1
     }
    ]
   },
@@ -43967,6 +45350,10 @@
    ],
    "audience": "trained",
    "subjects": [
+    {
+     "area": "surveying",
+     "class": 1
+    },
     {
      "area": "land-navigation",
      "class": 1
@@ -44018,7 +45405,11 @@
    "flags": [],
    "subjects": [
     {
-     "area": "weather",
+     "area": "hazards",
+     "class": 3
+    },
+    {
+     "area": "astronomy",
      "class": 3
     }
    ]
@@ -44155,7 +45546,7 @@
    },
    "subjects": [
     {
-     "area": "weather",
+     "area": "earth-science",
      "class": 1
     }
    ]
@@ -44174,257 +45565,12 @@
    "flags": [],
    "subjects": [
     {
-     "area": "weather",
+     "area": "earth-science",
      "class": 1
-    }
-   ]
-  },
-  {
-   "id": "lib-f0807-37f22dbd7a0c",
-   "file": "Comparative Climatic Data (CCD) (2018) - 01 hghtmp23.txt",
-   "title": "Comparative Climatic Data (CCD)",
-   "publisher": "NOAA National Centers for Environmental Information",
-   "edition": "2023",
-   "sha256": "37f22dbd7a0cd9d031fe00a84ee129dadbb134055f80d63b7dba53ea1f2c9e85",
-   "origin": "url",
-   "url": "https://www.ncei.noaa.gov/sites/default/files/2024-11/hghtmp23.txt",
-   "licence": "US federal work, public domain",
-   "tier": "own",
-   "flags": [],
-   "editionPrinted": {
-    "text": "DATA THROUGH 2023",
-    "page": 1
-   },
-   "subjects": [
+    },
     {
-     "area": "weather",
-     "class": 1
-    }
-   ]
-  },
-  {
-   "id": "lib-f0807-2a6ec589c0a4",
-   "file": "Comparative Climatic Data (CCD) (2018) - 02 lowtmp23.txt",
-   "title": "Comparative Climatic Data (CCD)",
-   "publisher": "NOAA National Centers for Environmental Information",
-   "edition": "2023",
-   "sha256": "2a6ec589c0a41b003c304ccea357ebe7266d970e67c4079af062e4927e509b5b",
-   "origin": "url",
-   "url": "https://www.ncei.noaa.gov/sites/default/files/2024-11/lowtmp23.txt",
-   "licence": "US federal work, public domain",
-   "tier": "own",
-   "flags": [],
-   "editionPrinted": {
-    "text": "DATA THROUGH 2023",
-    "page": 1
-   },
-   "subjects": [
-    {
-     "area": "weather",
-     "class": 1
-    }
-   ]
-  },
-  {
-   "id": "lib-f0807-e12a902b0114",
-   "file": "Comparative Climatic Data (CCD) (2018) - 03 mxge9023.txt",
-   "title": "Comparative Climatic Data (CCD)",
-   "publisher": "NOAA National Centers for Environmental Information",
-   "edition": "2023",
-   "sha256": "e12a902b011493b3f825b1f1dcbc88d4bb3f3885fc37ab5e6dbc8c9795efbac1",
-   "origin": "url",
-   "url": "https://www.ncei.noaa.gov/sites/default/files/2024-11/mxge9023.txt",
-   "licence": "US federal work, public domain",
-   "tier": "own",
-   "flags": [],
-   "editionPrinted": {
-    "text": "DATA THROUGH 2023",
-    "page": 1
-   },
-   "subjects": [
-    {
-     "area": "weather",
-     "class": 1
-    }
-   ]
-  },
-  {
-   "id": "lib-f0807-c8dfbe019fb4",
-   "file": "Comparative Climatic Data (CCD) (2018) - 04 mnls3223.txt",
-   "title": "Comparative Climatic Data (CCD)",
-   "publisher": "NOAA National Centers for Environmental Information",
-   "edition": "2023",
-   "sha256": "c8dfbe019fb4dbd7dbde312dcd114f2ab2d39773343e53974806272c08928669",
-   "origin": "url",
-   "url": "https://www.ncei.noaa.gov/sites/default/files/2024-11/mnls3223.txt",
-   "licence": "US federal work, public domain",
-   "tier": "own",
-   "flags": [],
-   "editionPrinted": {
-    "text": "DATA THROUGH 2023",
-    "page": 1
-   },
-   "subjects": [
-    {
-     "area": "weather",
-     "class": 1
-    }
-   ]
-  },
-  {
-   "id": "lib-f0807-52d4b6d81f10",
-   "file": "Comparative Climatic Data (CCD) (2018) - 05 prge0123.txt",
-   "title": "Comparative Climatic Data (CCD)",
-   "publisher": "NOAA National Centers for Environmental Information",
-   "edition": "2023",
-   "sha256": "52d4b6d81f10aa766c893ecc28d1281ff4c80e3f2e7a79ed205e5dfbe9a41b02",
-   "origin": "url",
-   "url": "https://www.ncei.noaa.gov/sites/default/files/2024-11/prge0123.txt",
-   "licence": "US federal work, public domain",
-   "tier": "own",
-   "flags": [],
-   "editionPrinted": {
-    "text": "DATA THROUGH 2023",
-    "page": 1
-   },
-   "subjects": [
-    {
-     "area": "weather",
-     "class": 1
-    }
-   ]
-  },
-  {
-   "id": "lib-f0807-0846cc441289",
-   "file": "Comparative Climatic Data (CCD) (2018) - 06 avgsnf23.txt",
-   "title": "Comparative Climatic Data (CCD)",
-   "publisher": "NOAA National Centers for Environmental Information",
-   "edition": "2023",
-   "sha256": "0846cc44128905f7bd1e21dab3787c90a764c8a46bdb958183406591f6c76e55",
-   "origin": "url",
-   "url": "https://www.ncei.noaa.gov/sites/default/files/2024-11/avgsnf23.txt",
-   "licence": "US federal work, public domain",
-   "tier": "own",
-   "flags": [],
-   "editionPrinted": {
-    "text": "DATA THROUGH 2023",
-    "page": 1
-   },
-   "subjects": [
-    {
-     "area": "weather",
-     "class": 1
-    }
-   ]
-  },
-  {
-   "id": "lib-f0807-9f392c8253f8",
-   "file": "Comparative Climatic Data (CCD) (2018) - 07 wndspd23.txt",
-   "title": "Comparative Climatic Data (CCD)",
-   "publisher": "NOAA National Centers for Environmental Information",
-   "edition": "2023",
-   "sha256": "9f392c8253f8744fdd4fa410767b058554bb9fc885be0fdf89dc3f95f96d62e3",
-   "origin": "url",
-   "url": "https://www.ncei.noaa.gov/sites/default/files/2024-11/wndspd23.txt",
-   "licence": "US federal work, public domain",
-   "tier": "own",
-   "flags": [],
-   "editionPrinted": {
-    "text": "DATA THROUGH 2023",
-    "page": 1
-   },
-   "subjects": [
-    {
-     "area": "weather",
-     "class": 1
-    }
-   ]
-  },
-  {
-   "id": "lib-f0807-ff8c0ec22315",
-   "file": "Comparative Climatic Data (CCD) (2018) - 08 maxwnd23.txt",
-   "title": "Comparative Climatic Data (CCD)",
-   "publisher": "NOAA National Centers for Environmental Information",
-   "edition": "2023",
-   "sha256": "ff8c0ec22315be8018b0a1449c52ef00fa545aeb36813309e4e683f0d69ad1c1",
-   "origin": "url",
-   "url": "https://www.ncei.noaa.gov/sites/default/files/2024-11/maxwnd23.txt",
-   "licence": "US federal work, public domain",
-   "tier": "own",
-   "flags": [],
-   "editionPrinted": {
-    "text": "DATA THROUGH 2023",
-    "page": 1
-   },
-   "subjects": [
-    {
-     "area": "weather",
-     "class": 1
-    }
-   ]
-  },
-  {
-   "id": "lib-f0807-97454e8e974f",
-   "file": "Comparative Climatic Data (CCD) (2018) - 09 pctpos23.txt",
-   "title": "Comparative Climatic Data (CCD)",
-   "publisher": "NOAA National Centers for Environmental Information",
-   "edition": "2023",
-   "sha256": "97454e8e974fa5d8cf0af83cd56ae4f29c825e84d2beef2654dd204bc12146bb",
-   "origin": "url",
-   "url": "https://www.ncei.noaa.gov/sites/default/files/2024-11/pctpos23.txt",
-   "licence": "US federal work, public domain",
-   "tier": "own",
-   "flags": [],
-   "editionPrinted": {
-    "text": "DATA THROUGH 2023",
-    "page": 1
-   },
-   "subjects": [
-    {
-     "area": "weather",
-     "class": 1
-    }
-   ]
-  },
-  {
-   "id": "lib-f0807-4240048521c0",
-   "file": "Comparative Climatic Data (CCD) (2018) - 10 clpcdy23.txt",
-   "title": "Comparative Climatic Data (CCD)",
-   "publisher": "NOAA National Centers for Environmental Information",
-   "edition": null,
-   "sha256": "4240048521c0360b2a004d2d54fe41a47edd12a936ead8003dc6b2f6af76e35d",
-   "origin": "url",
-   "url": "https://www.ncei.noaa.gov/sites/default/files/2024-11/clpcdy23.txt",
-   "licence": "US federal work, public domain",
-   "tier": "own",
-   "flags": [],
-   "subjects": [
-    {
-     "area": "weather",
-     "class": 1
-    }
-   ]
-  },
-  {
-   "id": "lib-f0807-1a255edd3eb9",
-   "file": "Comparative Climatic Data (CCD) (2018) - 11 relhum23.txt",
-   "title": "Comparative Climatic Data (CCD)",
-   "publisher": "NOAA National Centers for Environmental Information",
-   "edition": "2023",
-   "sha256": "1a255edd3eb96c3e9cd5404f7ef1f8ca3fa0f7495958261e551799bd0c9a90bf",
-   "origin": "url",
-   "url": "https://www.ncei.noaa.gov/sites/default/files/2024-11/relhum23.txt",
-   "licence": "US federal work, public domain",
-   "tier": "own",
-   "flags": [],
-   "editionPrinted": {
-    "text": "DATA THROUGH 2023",
-    "page": 1
-   },
-   "subjects": [
-    {
-     "area": "weather",
-     "class": 1
+     "area": "statistics",
+     "class": 2
     }
    ]
   },
@@ -44446,7 +45592,7 @@
    },
    "subjects": [
     {
-     "area": "weather",
+     "area": "earth-science",
      "class": 1
     }
    ]
@@ -44469,7 +45615,7 @@
    },
    "subjects": [
     {
-     "area": "weather",
+     "area": "earth-science",
      "class": 1
     }
    ]
@@ -44492,7 +45638,7 @@
    },
    "subjects": [
     {
-     "area": "weather",
+     "area": "earth-science",
      "class": 1
     }
    ]
@@ -44515,7 +45661,7 @@
    },
    "subjects": [
     {
-     "area": "weather",
+     "area": "earth-science",
      "class": 1
     }
    ]
@@ -44538,7 +45684,7 @@
    },
    "subjects": [
     {
-     "area": "weather",
+     "area": "earth-science",
      "class": 1
     }
    ]
@@ -44561,7 +45707,7 @@
    },
    "subjects": [
     {
-     "area": "weather",
+     "area": "earth-science",
      "class": 1
     }
    ]
@@ -44584,7 +45730,7 @@
    },
    "subjects": [
     {
-     "area": "weather",
+     "area": "earth-science",
      "class": 1
     }
    ]
@@ -44608,6 +45754,10 @@
    "subjects": [
     {
      "area": "earth-science",
+     "class": 3
+    },
+    {
+     "area": "education",
      "class": 3
     }
    ]
@@ -44658,7 +45808,7 @@
    "audience": "lay",
    "subjects": [
     {
-     "area": "marine-navigation",
+     "area": "earth-science",
      "class": 3
     }
    ]
@@ -44680,6 +45830,25 @@
     "text": "Revision 1.0 (2007 May 11) October 2006",
     "page": 1
    },
+   "subjects": [
+    {
+     "area": "astronomy",
+     "class": 1
+    }
+   ]
+  },
+  {
+   "id": "lib-f0824-9957cc7b3de5",
+   "file": "NASA Eclipse Web Site; Five Millennium Canon of Solar (2006) - 02 5MCSE-Maps-01.pdf",
+   "title": "NASA Eclipse Web Site; Five Millennium Canon of Solar Eclipses: -1999 to +3000 (Espenak & Meeus)",
+   "publisher": "NASA Goddard Space Flight Center",
+   "edition": null,
+   "sha256": "9957cc7b3de5042d52456fb2b8da4581d069fa03b5685dddf3b4820b7bfa322a",
+   "origin": "url",
+   "url": "https://eclipse.gsfc.nasa.gov/5MCSE/5MCSE-Maps-01.pdf",
+   "licence": "NASA page: reproduction freely permitted with the acknowledgment 'Eclipse Predictions by Fred Espenak, NASA/GSFC'",
+   "tier": "own",
+   "flags": [],
    "subjects": [
     {
      "area": "astronomy",
@@ -45022,7 +46191,11 @@
    "subjects": [
     {
      "area": "hazards",
-     "class": 2
+     "class": 3
+    },
+    {
+     "area": "earth-science",
+     "class": 3
     }
    ]
   },
@@ -45042,11 +46215,11 @@
    "subjects": [
     {
      "area": "emergency-preparedness",
-     "class": 2
+     "class": 3
     },
     {
      "area": "hazards",
-     "class": 2
+     "class": 3
     }
    ]
   },
