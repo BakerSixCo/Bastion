@@ -294,6 +294,57 @@
    }
   },
   {
+   "id": "F0185",
+   "url": "https://www.cdc.gov/mmwr/volumes/73/rr/pdfs/rr7304a1-H.pdf",
+   "via": "https://www.cdc.gov/mmwr/volumes/73/rr/rr7304a1.htm",
+   "picked": "read in the browser pane 2026-12-04: the report's own PDF link",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 1514137,
+    "lastModified": "Thu, 08 Aug 2024 20:51:32 GMT",
+    "checked": "2026-12-04",
+    "sha256": "8f55403871403042754a7e3825f24f75604812f348d9f8e6562eb1eaa47162cc",
+    "sha1": "d45a7ec9538ccb908268df871cc5acc922450e07"
+   },
+   "captures": [
+    [
+     "20251219194220",
+     "2RNH5SKTRTFZBATI36DRZRNMZEREKDQH",
+     "1290671"
+    ],
+    [
+     "20260319064520",
+     "2RNH5SKTRTFZBATI36DRZRNMZEREKDQH",
+     "1288100"
+    ],
+    [
+     "20260406074728",
+     "2RNH5SKTRTFZBATI36DRZRNMZEREKDQH",
+     "1289201"
+    ],
+    [
+     "20260511144250",
+     "2RNH5SKTRTFZBATI36DRZRNMZEREKDQH",
+     "1288103"
+    ],
+    [
+     "20260726025332",
+     "2RNH5SKTRTFZBATI36DRZRNMZEREKDQH",
+     "1288150"
+    ],
+    [
+     "20261119220136",
+     "2RNH5SKTRTFZBATI36DRZRNMZEREKDQH",
+     "1288148"
+    ]
+   ],
+   "archive": {
+    "ts": "20261119220136",
+    "url": "https://web.archive.org/web/20261119220136id_/https://www.cdc.gov/mmwr/volumes/73/rr/pdfs/rr7304a1-H.pdf"
+   }
+  },
+  {
    "id": "F0202",
    "url": "https://www.cdc.gov/drinking-water/media/pdfs/Backcountry_Water_Treatment-508.pdf",
    "via": "https://www.cdc.gov/drinking-water/communication-resources/water-treatment-traveling.html",
@@ -485,6 +536,67 @@
    "archive": {
     "ts": "20261119094035",
     "url": "https://web.archive.org/web/20261119094035id_/https://www.cdc.gov/pandemic-flu/media/pan-flu-report-2017v2.pdf"
+   }
+  },
+  {
+   "id": "F0250",
+   "url": "https://www.cdc.gov/mmwr/volumes/66/rr/pdfs/rr6601.pdf",
+   "via": "https://www.cdc.gov/mmwr/volumes/66/rr/rr6601a1.htm",
+   "picked": "read in the browser pane 2026-12-04: the report's own PDF link",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 920822,
+    "lastModified": "Sun, 21 Apr 2024 23:17:36 GMT",
+    "checked": "2026-12-04",
+    "sha256": "b0a64286ce6f5e976119bfa9b3341263b90178da8b7d6591b7492dba044b06ed",
+    "sha1": "fca076807eacf7640107dfa2495e9cbe52c6e1c3"
+   },
+   "captures": [
+    [
+     "20260319045128",
+     "7SQHNAD6VT3WIAIH36RESXU4XZJMNYOD",
+     "597460"
+    ],
+    [
+     "20260502154535",
+     "7SQHNAD6VT3WIAIH36RESXU4XZJMNYOD",
+     "598769"
+    ],
+    [
+     "20260511151732",
+     "7SQHNAD6VT3WIAIH36RESXU4XZJMNYOD",
+     "597476"
+    ],
+    [
+     "20260708125604",
+     "7SQHNAD6VT3WIAIH36RESXU4XZJMNYOD",
+     "611338"
+    ],
+    [
+     "20260726024637",
+     "7SQHNAD6VT3WIAIH36RESXU4XZJMNYOD",
+     "597518"
+    ],
+    [
+     "20260803151546",
+     "7SQHNAD6VT3WIAIH36RESXU4XZJMNYOD",
+     "597531"
+    ],
+    [
+     "20261119190657",
+     "7SQHNAD6VT3WIAIH36RESXU4XZJMNYOD",
+     "597529"
+    ],
+    [
+     "20261119231235",
+     "7SQHNAD6VT3WIAIH36RESXU4XZJMNYOD",
+     "597542"
+    ]
+   ],
+   "archive": {
+    "ts": "20261119231235",
+    "url": "https://web.archive.org/web/20261119231235id_/https://www.cdc.gov/mmwr/volumes/66/rr/pdfs/rr6601.pdf"
    }
   },
   {
@@ -2418,6 +2530,195 @@
    "archive": null
   },
   {
+   "id": "F0581",
+   "url": "https://www.fema.gov/sites/default/files/documents/fema_rsl_fema-p-320-taking-shelter-from-the-storm_042025.pdf",
+   "via": "https://www.fema.gov/emergency-managers/risk-management/building-science/publications?name=320",
+   "picked": "read in the browser pane 2026-12-04: the page's 'Download File' link for this publication",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 8137075,
+    "lastModified": "Fri, 18 Apr 2025 13:54:46 GMT",
+    "checked": "2026-12-04",
+    "sha256": "28becda755ca26869ea00e13fd972194a7b0edea65c1ab775362f5279cd54680",
+    "sha1": "bb8af6b0415c83670a058227cac4d90f51da433c"
+   },
+   "captures": [
+    [
+     "20250830220024",
+     "XOFPNMCBLSBWOCQFQIT4VRGZB5I5UQZ4",
+     "7871883"
+    ],
+    [
+     "20250929213317",
+     "XOFPNMCBLSBWOCQFQIT4VRGZB5I5UQZ4",
+     "7871893"
+    ],
+    [
+     "20260406063449",
+     "XOFPNMCBLSBWOCQFQIT4VRGZB5I5UQZ4",
+     "7871891"
+    ],
+    [
+     "20260727184941",
+     "XOFPNMCBLSBWOCQFQIT4VRGZB5I5UQZ4",
+     "7871888"
+    ]
+   ],
+   "archive": {
+    "ts": "20260727184941",
+    "url": "https://web.archive.org/web/20260727184941id_/https://www.fema.gov/sites/default/files/documents/fema_rsl_fema-p-320-taking-shelter-from-the-storm_042025.pdf"
+   }
+  },
+  {
+   "id": "F0582",
+   "url": "https://www.fema.gov/sites/default/files/documents/fema_rsl_fema-p-361-safe-rooms-for-tornadoes-and-hurricanes_042025.pdf",
+   "via": "https://www.fema.gov/emergency-managers/risk-management/building-science/publications?name=361",
+   "picked": "read in the browser pane 2026-12-04: the page's 'Download File' link for this publication",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 30978196,
+    "lastModified": "Fri, 06 Jun 2025 13:08:22 GMT",
+    "checked": "2026-12-04",
+    "sha256": "438132132ca36ab751c564af53c63e7490003f4280900a460955756af9ddbca2",
+    "sha1": "a1c51459cdfeb2eb02f3c7cfd29998acedb22420"
+   },
+   "captures": [
+    [
+     "20250729053641",
+     "UHCRIWON72ZOWAXTY7H5FGMYVTW3EJBA",
+     "30745486"
+    ],
+    [
+     "20250730053156",
+     "UHCRIWON72ZOWAXTY7H5FGMYVTW3EJBA",
+     "30745486"
+    ],
+    [
+     "20250730070012",
+     "UHCRIWON72ZOWAXTY7H5FGMYVTW3EJBA",
+     "30761207"
+    ],
+    [
+     "20250826145803",
+     "UHCRIWON72ZOWAXTY7H5FGMYVTW3EJBA",
+     "30253766"
+    ],
+    [
+     "20260404214632",
+     "UHCRIWON72ZOWAXTY7H5FGMYVTW3EJBA",
+     "30253827"
+    ]
+   ],
+   "archive": {
+    "ts": "20260404214632",
+    "url": "https://web.archive.org/web/20260404214632id_/https://www.fema.gov/sites/default/files/documents/fema_rsl_fema-p-361-safe-rooms-for-tornadoes-and-hurricanes_042025.pdf"
+   }
+  },
+  {
+   "id": "F0583",
+   "url": "https://www.fema.gov/sites/default/files/documents/fema_p-232_september2024.pdf",
+   "via": "https://www.fema.gov/emergency-managers/risk-management/building-science/publications?name=232",
+   "picked": "read in the browser pane 2026-12-04: the page's 'Download File' link for this publication",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 43170843,
+    "lastModified": "Thu, 03 Oct 2024 13:59:26 GMT",
+    "checked": "2026-12-04",
+    "sha256": "093e586bd3926c02ec9eeac92f48ba59098297098f02e54102ff18a4ae929cd6",
+    "sha1": "5dd78a427910a165bb2c81ea259255ea7735e94c"
+   },
+   "captures": [
+    [
+     "20261006014146",
+     "LXLYUQTZCCQWLOZMQHVCLESV5J3TL2KM",
+     "41235375"
+    ],
+    [
+     "20261008013141",
+     "LXLYUQTZCCQWLOZMQHVCLESV5J3TL2KM",
+     "41235382"
+    ],
+    [
+     "20261010012945",
+     "LXLYUQTZCCQWLOZMQHVCLESV5J3TL2KM",
+     "41235398"
+    ],
+    [
+     "20261013015559",
+     "LXLYUQTZCCQWLOZMQHVCLESV5J3TL2KM",
+     "41235412"
+    ],
+    [
+     "20261015012025",
+     "LXLYUQTZCCQWLOZMQHVCLESV5J3TL2KM",
+     "41235413"
+    ],
+    [
+     "20261017013211",
+     "LXLYUQTZCCQWLOZMQHVCLESV5J3TL2KM",
+     "41235409"
+    ],
+    [
+     "20261020012637",
+     "LXLYUQTZCCQWLOZMQHVCLESV5J3TL2KM",
+     "41235394"
+    ],
+    [
+     "20261022013132",
+     "LXLYUQTZCCQWLOZMQHVCLESV5J3TL2KM",
+     "41235395"
+    ]
+   ],
+   "archive": {
+    "ts": "20261022013132",
+    "url": "https://web.archive.org/web/20261022013132id_/https://www.fema.gov/sites/default/files/documents/fema_p-232_september2024.pdf"
+   }
+  },
+  {
+   "id": "F0584",
+   "url": "https://www.fema.gov/sites/default/files/2020-08/fema499_2010_edition.pdf",
+   "via": "https://www.fema.gov/emergency-managers/risk-management/building-science/publications?name=499",
+   "picked": "read in the browser pane 2026-12-04: the page's 'Download File' link for this publication",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 24456397,
+    "lastModified": "Tue, 11 Aug 2020 16:36:47 GMT",
+    "checked": "2026-12-04",
+    "sha256": "65e53dabd359efbdd27dbb4c353375c2e1c587fd5e3eabc097f43cd02ba4a939",
+    "sha1": "1c2445774c42578c3fa36bbe12b597d8401bed73"
+   },
+   "captures": [
+    [
+     "20250627065428",
+     "DQSEK52MIJLYYP5DNO7BFNMX3BABX3LT",
+     "19113132"
+    ],
+    [
+     "20250818221500",
+     "DQSEK52MIJLYYP5DNO7BFNMX3BABX3LT",
+     "19790765"
+    ],
+    [
+     "20250831002137",
+     "DQSEK52MIJLYYP5DNO7BFNMX3BABX3LT",
+     "19098698"
+    ],
+    [
+     "20250903010352",
+     "DQSEK52MIJLYYP5DNO7BFNMX3BABX3LT",
+     "19099027"
+    ]
+   ],
+   "archive": {
+    "ts": "20250903010352",
+    "url": "https://web.archive.org/web/20250903010352id_/https://www.fema.gov/sites/default/files/2020-08/fema499_2010_edition.pdf"
+   }
+  },
+  {
    "id": "F0586",
    "url": "https://www.fema.gov/sites/default/files/2026-07/fema_building-science_p-259_072026.pdf",
    "captures": [
@@ -2435,6 +2736,32 @@
     "checked": "2026-12-03"
    },
    "archive": null
+  },
+  {
+   "id": "F0587",
+   "url": "https://www.fema.gov/sites/default/files/documents/fema_building-science_builders-guide-construction-wildfire-zones_p-737.pdf",
+   "via": "https://www.fema.gov/emergency-managers/risk-management/building-science/publications?name=wildfire",
+   "picked": "read in the browser pane 2026-12-04: the page's 'Download File' link for this publication",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 2718575,
+    "lastModified": "Thu, 11 Dec 2025 16:02:30 GMT",
+    "checked": "2026-12-04",
+    "sha256": "c92ae96b878e8045492c4f4b9ff3f4ceb5c89116ef47619593e46b421bbcf528",
+    "sha1": "38398fd1d87d143951d81431e53aedd173574359"
+   },
+   "captures": [
+    [
+     "20251213175413",
+     "HA4Y7UOYPUKDSUOYCQY6KOXN2FZVOQ2Z",
+     "2621825"
+    ]
+   ],
+   "archive": {
+    "ts": "20251213175413",
+    "url": "https://web.archive.org/web/20251213175413id_/https://www.fema.gov/sites/default/files/documents/fema_building-science_builders-guide-construction-wildfire-zones_p-737.pdf"
+   }
   },
   {
    "id": "F0588",
@@ -3965,5 +4292,5 @@
    }
   }
  ],
- "updated": "2026-12-03"
+ "updated": "2026-12-04"
 }
