@@ -1,0 +1,133 @@
+{
+ "about": "Reviewed by hand (2026-12-03, library rebuild step 4): old kit documents that are the same publication as a source in the review list. Owner's library method: only superseded editions of the same publication are dropped; every other old document is carried into the new library. coverage.py reads this file: the old file is 'replaced' once the source is downloaded, 'pending' (carried until then) before that.",
+ "sources": {
+  "FCC-47-CFR-Part-95-Personal-Radio-Services-2026.md": {
+   "by": "F0660",
+   "why": "Same regulation; the new copy is the current eCFR text."
+  },
+  "FCC-47-CFR-Part-97-Amateur-Radio-Service-2026.md": {
+   "by": "F0659",
+   "why": "Same regulation; the new copy is the current eCFR text."
+  },
+  "NGA-Pub-9-Bowditch-American-Practical-Navigator-Vol-1-2024.pdf": {
+   "by": "RC-nga-bowditch-2024",
+   "why": "Same 2024 edition."
+  },
+  "NGA-Pub-9-Bowditch-American-Practical-Navigator-Vol-2-2024.pdf": {
+   "by": "RC-nga-bowditch-2024",
+   "why": "Same 2024 edition."
+  },
+  "ORNL-5037-Nuclear-War-Survival-Skills-1979.pdf": {
+   "by": "F0407",
+   "why": "Same report, ORNL-5037 (September 1979)."
+  },
+  "USDA-Complete-Guide-to-Home-Canning-2015.pdf": {
+   "by": "GF-usda-complete-guide-home-canning-2015",
+   "why": "Same guide (2015 printing)."
+  },
+  "Army-ATP-6-02.53-Tactical-Radios-and-Retransmission-2025.pdf": {
+   "by": "F0662",
+   "why": "Same ATP 6-02.53, 31 July 2025 (ACTIVE)."
+  },
+  "Army-FM-3-25.26-Map-Reading-and-Land-Navigation-2001.pdf": {
+   "by": "F0751",
+   "why": "FM 3-25.26 (2001) was replaced by TC 3-25.26 (15 November 2013)."
+  },
+  "CISA-AUXFOG-Auxiliary-Communications-Field-Operations-Guide-v1.1-2016.pdf": {
+   "by": "F0678",
+   "why": "Same guide (AUXFOG)."
+  },
+  "CISA-NIFOG-National-Interoperability-Field-Operations-Guide-v2.02-2025.pdf": {
+   "by": "F0676",
+   "why": "Same guide, same version 2.02."
+  },
+  "EPA-Burn-Wise-Best-Wood-Burning-Practices-Historic.md": {
+   "by": "F0607",
+   "why": "Same Burn Wise pages (historic record)."
+  },
+  "EPA-Emergency-Disinfection-of-Drinking-Water-2026.md": {
+   "by": "F0200",
+   "why": "Same EPA page."
+  },
+  "GPO-Constitution-Annotated-2022.pdf": {
+   "by": "C0053",
+   "why": "The Constitution Annotated; the current text is the rolling online edition."
+  },
+  "GPO-Constitution-Annotated-2024-Supplement.pdf": {
+   "by": "C0053",
+   "why": "The Constitution Annotated; the current text is the rolling online edition."
+  },
+  "HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf": {
+   "by": "F0109",
+   "why": "Same 2003 edition."
+  },
+  "NOAA-Weather-Radio-Stations-US.md": {
+   "by": "F0689",
+   "why": "The station list, from NOAA's live station listing."
+  },
+  "United-Nations-Universal-Declaration-of-Human-Rights.pdf": {
+   "by": "F0955",
+   "why": "Same declaration (10 December 1948)."
+  },
+  "USCG-Navigation-Rules-and-Regulations-Handbook-2022.pdf": {
+   "by": "F0764",
+   "why": "Same handbook; corrected 8 August 2024."
+  },
+  "EPA-Recognition-Management-Pesticide-Poisonings-6e-Chapter-3.pdf": {
+   "by": "F0075",
+   "why": "Chapter 3 of the 6th edition; the source is the whole book."
+  },
+  "Navy-NEETS-Module-01-Matter-Energy-and-Direct-Current-NAVEDTRA-14173A.pdf": {
+   "by": "GF-navy-neets-modules-1-24",
+   "why": "One module of NEETS; the source is modules 1 to 24."
+  },
+  "Navy-NEETS-Module-02-Alternating-Current-and-Transformers-NAVEDTRA-14174A.pdf": {
+   "by": "GF-navy-neets-modules-1-24",
+   "why": "One module of NEETS; the source is modules 1 to 24."
+  },
+  "Navy-NEETS-Module-03-Circuit-Protection-Control-and-Measurement-NAVEDTRA-14175A.pdf": {
+   "by": "GF-navy-neets-modules-1-24",
+   "why": "One module of NEETS; the source is modules 1 to 24."
+  },
+  "Navy-NEETS-Module-04-Conductors-Wiring-Soldering-and-Schematics-NAVEDTRA-14176A.pdf": {
+   "by": "GF-navy-neets-modules-1-24",
+   "why": "One module of NEETS; the source is modules 1 to 24."
+  },
+  "Navy-NEETS-Module-07-Solid-State-Devices-and-Power-Supplies-NAVEDTRA-14179A.pdf": {
+   "by": "GF-navy-neets-modules-1-24",
+   "why": "One module of NEETS; the source is modules 1 to 24."
+  },
+  "Navy-NEETS-Module-10-Wave-Propagation-Transmission-Lines-and-Antennas-NAVEDTRA-14182A.pdf": {
+   "by": "GF-navy-neets-modules-1-24",
+   "why": "One module of NEETS; the source is modules 1 to 24."
+  },
+  "Navy-NEETS-Module-16-Test-Equipment-Multimeters-NAVEDTRA-14188A.pdf": {
+   "by": "GF-navy-neets-modules-1-24",
+   "why": "One module of NEETS; the source is modules 1 to 24."
+  },
+  "Navy-NEETS-Module-17-Radio-Frequency-Communications-Principles-NAVEDTRA-14189A.pdf": {
+   "by": "GF-navy-neets-modules-1-24",
+   "why": "One module of NEETS; the source is modules 1 to 24."
+  },
+  "Navy-NEETS-Module-19-Technicians-Handbook-Safety-and-Tools-NAVEDTRA-14191.pdf": {
+   "by": "GF-navy-neets-modules-1-24",
+   "why": "One module of NEETS; the source is modules 1 to 24."
+  },
+  "Navy-NEETS-Module-20-Master-Glossary-NAVEDTRA-14192.pdf": {
+   "by": "GF-navy-neets-modules-1-24",
+   "why": "One module of NEETS; the source is modules 1 to 24."
+  },
+  "Navy-NEETS-Module-21-Test-Methods-and-Practices-Troubleshooting-NAVEDTRA-14193A.pdf": {
+   "by": "GF-navy-neets-modules-1-24",
+   "why": "One module of NEETS; the source is modules 1 to 24."
+  },
+  "ARN19960_ATP 4-02x84 FINAL WEB.pdf": {
+   "by": "F0427",
+   "why": "Same ATP 4-02.84 (21 November 2019, ACTIVE); this copy waited in incoming."
+  },
+  "TC3-25x26-Part1.pdf": {
+   "by": "F0751",
+   "why": "Part 1 of TC 3-25.26 (2013), saved by hand; the source is the whole manual."
+  }
+ }
+}
