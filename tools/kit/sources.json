@@ -11000,6 +11000,12 @@
    "tier": "own",
    "flags": [],
    "pubNumber": "Federal Guidance Report No. 11",
+   "supersedes": [
+    {
+     "quote": "This Federal Guidance Report No. 11, which supercedes Report No. 10, presents values for derived guides",
+     "page": 7
+    }
+   ],
    "audience": "official",
    "subjects": [
     {
@@ -19513,6 +19519,10 @@
     {
      "area": "livestock",
      "class": 3
+    },
+    {
+     "area": "agriculture",
+     "class": 3
     }
    ]
   },
@@ -25670,7 +25680,7 @@
    "subjects": [
     {
      "area": "law-civics",
-     "class": 2
+     "class": 1
     },
     {
      "area": "museum-collections",
@@ -31938,11 +31948,11 @@
    "subjects": [
     {
      "area": "law-civics",
-     "class": 2
+     "class": 1
     },
     {
      "area": "infection",
-     "class": 1
+     "class": 2
     }
    ]
   },
@@ -33844,13 +33854,17 @@
    "file": "VA DoD Clinical Practice Guidelines (2026) - 45 VADODULACPG Final 508.pdf",
    "title": "VA/DoD Clinical Practice Guidelines (index: 28 guidelines incl. chronic kidney disease, lipids, obesity, stroke rehabilitation, headache, low back pain, opioids, tobacco, pressure…",
    "publisher": "Department of Veterans Affairs / Department of Defense",
-   "edition": null,
+   "edition": "2022",
    "sha256": "a8ec447ef5d85ec7df4f0eacfdf3aad7d1b8406c50657f4c20aa1d0c8c9f10ca",
    "origin": "url",
    "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/Rehab/ULA/VADODULACPG_Final_508.pdf",
    "licence": "US federal work, public domain.",
    "tier": "own",
    "flags": [],
+   "editionPrinted": {
+    "text": "Version 2.0 – 2022",
+    "page": 1
+   },
    "audience": "clinician",
    "subjects": [
     {
@@ -34917,6 +34931,12 @@
     "text": "Update: June 2024",
     "page": 1
    },
+   "supersedes": [
+    {
+     "quote": "This document supercedes the relevant sections contained in the 1985 Centers for Disease Control (CDC) Guideline for Handwashing and Environmental Control.",
+     "page": 8
+    }
+   ],
    "audience": "clinician",
    "subjects": [
     {
@@ -37098,6 +37118,20 @@
    "licence": "US federal work, public domain",
    "tier": "own",
    "flags": [],
+   "supersedes": [
+    {
+     "quote": "The following information replaces the information on Page 6",
+     "page": 1
+    },
+    {
+     "quote": "The following information replaces the information on Page 10:",
+     "page": 2
+    },
+    {
+     "quote": "The following information replaces the information on Page 11:",
+     "page": 2
+    }
+   ],
    "audience": "official",
    "subjects": [
     {
@@ -41462,6 +41496,7 @@
    "licence": "US federal government work: public domain; an offline copy may be passed on.",
    "tier": "own",
    "flags": [],
+   "pubNumber": "WINDOWS NUMBER4",
    "subjects": [
     {
      "area": "historic-preservation",
@@ -41623,6 +41658,7 @@
    "licence": "US federal government work: public domain; an offline copy may be passed on.",
    "tier": "own",
    "flags": [],
+   "pubNumber": "WINDOWS NUMBER 11",
    "subjects": [
     {
      "area": "historic-preservation",
@@ -43054,6 +43090,10 @@
     {
      "area": "camp-management",
      "class": 1
+    },
+    {
+     "area": "building-repair",
+     "class": 1
     }
    ]
   },
@@ -43730,7 +43770,7 @@
    "flags": [],
    "pubNumber": "PNW 517",
    "editionPrinted": {
-    "text": "Revised August 2022, Reviewed 2023",
+    "text": "Revised August 2022",
     "page": 1
    },
    "audience": "lay",
@@ -45009,6 +45049,12 @@
     "text": "2025 November Edition",
     "page": 1
    },
+   "supersedes": [
+    {
+     "quote": "cancels the previous edition of Pub. 113",
+     "page": 4
+    }
+   ],
    "subjects": [
     {
      "area": "marine-navigation",

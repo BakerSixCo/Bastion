@@ -339,12 +339,19 @@ def check(batch, prefix="out"):
         mine = set(json.loads((WORK / "adj-index.json").read_text(encoding="utf-8"))[str(int(batch))])
     elif prefix == "out4":  # audience packet K
         mine = set(json.loads((WORK / "aud-index.json").read_text(encoding="utf-8"))[str(int(batch))])
+    elif prefix == "out5":  # patches: out5-<name>.jsonl, for the documents its sweep index lists (any, for an audit)
+        sweep = WORK / "sweep-index.json"
+        listed = json.loads(sweep.read_text(encoding="utf-8")).get(batch) if sweep.is_file() else None
+        mine = set(listed) if listed else set(index)
     else:
         mine = {n for n, i in index.items() if i["batch"] == int(batch)}
     seen = set()
     bad = 0
-    pattern = {"out3": f"out3-adj{int(batch):02d}.jsonl", "out4": f"out4-aud{int(batch):02d}.jsonl"}.get(
-        prefix, f"{prefix}-batch{int(batch):02d}-*.jsonl")
+    if prefix == "out5":
+        pattern = f"out5-{batch}.jsonl"
+    else:
+        pattern = {"out3": f"out3-adj{int(batch):02d}.jsonl", "out4": f"out4-aud{int(batch):02d}.jsonl"}.get(
+            prefix, f"{prefix}-batch{int(batch):02d}-*.jsonl")
     for f in sorted(WORK.glob(pattern)):
         for k, line in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
             if not line.strip():
@@ -359,6 +366,8 @@ def check(batch, prefix="out"):
                 continue
             seen.add(ix["doc"])
             _, subs, _, _, _, problems = judge(ix, r, pages_for(ix, r), areas, audiences)
+            if prefix == "out5":  # a patch is checked only on the fields it sets
+                problems = [x for x in problems if x[0] in r]
             if prefix == "out4":  # audience only
                 problems = [x for x in problems if x[0] == "audience"]
                 if not r.get("audience"):
@@ -366,13 +375,14 @@ def check(batch, prefix="out"):
             for kind, what in problems:
                 print(f"DOC {ix['doc']}: {kind}: {what}")
                 bad += 1
-            if not subs and not ix["noText"] and prefix != "out4":
+            if not subs and not ix["noText"] and prefix not in ("out4", "out5"):
                 print(f"DOC {ix['doc']}: no subject kept")
                 bad += 1
-    missing = sorted(mine - seen)
+    missing = sorted(mine - seen) if prefix != "out5" or mine != set(index) else []
     if missing:
         print(f"no line yet for DOC {', '.join(map(str, missing))}")
-    print(f"batch {int(batch):02d}: {len(seen)} of {len(mine)} documents read, {bad} problems")
+    print(f"batch {batch}: {len(seen)} of {len(mine) if missing or prefix != 'out5' else len(seen)} documents read, "
+          f"{bad} problems")
 
 
 def read_lines(prefix, index):
@@ -412,6 +422,36 @@ def audience():
     (WORK / "aud01.txt").write_text(text, encoding="utf-8")
     (WORK / "aud-index.json").write_text(json.dumps({"1": [int(n) for n in todo]}), encoding="utf-8")
     print(f"{len(todo)} documents -> aud01.txt ({len(text):,} chars)")
+
+
+SUPERSESSION = re.compile(r"(?i)\b(supersed\w*|superced\w*|cancel(?:s|led|ing)?\b|rescind\w*|replaces|obsolete[sd]?)\b")
+
+
+def sweep(per_packet="55"):
+    """Audit 2 found a supersession stated in a preface and missed. List every registered library document whose
+    extract has supersession wording but no supersedes value, with the passages that hold it, for a reader."""
+    index = {i["sha256"]: i for i in json.loads((WORK / "index.json").read_text(encoding="utf-8"))}
+    patched = {int(json.loads(x)["doc"]) for f in WORK.glob("out5-audit*.jsonl")
+               for x in f.read_text(encoding="utf-8").splitlines() if x.strip()}
+    blocks = blocks_of()
+    todo = []
+    for e in json.loads(SOURCES.read_text(encoding="utf-8"))["entries"]:
+        if not e["id"].startswith("lib-") or e.get("supersedes") or e["sha256"] not in index:
+            continue
+        n = index[e["sha256"]]["doc"]
+        head, *rest = re.split(r"\n(?=\[p\d+)", blocks.get(n, ""))
+        segs = [x for x in rest if SUPERSESSION.search(x)]
+        if segs and n not in patched:
+            todo.append((n, "\n".join([head, rest[0]] + [x for x in segs if x is not rest[0]])))
+    k = int(per_packet)
+    packets = [todo[i:i + k] for i in range(0, len(todo), k)]
+    names = {}
+    for j, packet in enumerate(packets, 1):
+        name = f"sup{j:02d}"
+        (WORK / f"{name}.txt").write_text("\n\n".join(f"##### DOC {n}\n{t}" for n, t in packet), encoding="utf-8")
+        names[name] = [n for n, _ in packet]
+    (WORK / "sweep-index.json").write_text(json.dumps(names), encoding="utf-8")
+    print(f"{len(todo)} documents -> {', '.join(f'{a} ({len(b)})' for a, b in names.items())}")
 
 
 def sample(seed, n="40", exclude=""):
@@ -510,6 +550,13 @@ def merge():
                 continue
             reads[ix["doc"]] = r
     two, three, four = read_lines("out2", index), read_lines("out3", index), read_lines("out4", index)
+    patches = defaultdict(list)  # out5: audit fixes and sweeps, applied in file order, still checked by judge()
+    for f in sorted(WORK.glob("out5-*.jsonl")):
+        for line in f.read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                x = json.loads(line)
+                if index[int(x["doc"])]["sha256"].startswith(x["sha"]):
+                    patches[int(x["doc"])].append(x)
     source_of_subjects = Counter()
     for n, r in reads.items():  # subjects: adjudicated > both passes agree > pass 1 alone
         if n in three:
@@ -522,6 +569,14 @@ def merge():
         if not r.get("audience") and (four.get(n) or {}).get("audience"):  # the audience pass
             r["audience"] = four[n]["audience"]
             source_of_subjects["audience from the audience pass"] += 1
+        for x in patches.get(n, []):
+            for k in ("subjects", "pubNumber", "editionPrinted", "audience", "historic"):
+                if k in x:
+                    r[k] = x[k]
+            if x.get("supersedes"):
+                r["supersedes"] = (r.get("supersedes") or []) + x["supersedes"]
+                source_of_subjects["supersedes added by the sweep or an audit"] += 1
+            source_of_subjects["patched (audit fix or sweep)"] += 1
     data = json.loads(SOURCES.read_text(encoding="utf-8"))
     old = [e for e in data["entries"] if not e["id"].startswith("lib-")]
     old_sha = {e.get("sha256") for e in old}
@@ -647,4 +702,4 @@ def merge():
 
 if __name__ == "__main__":
     {"extract": extract, "merge": merge, "check": check, "compare": compare,
-     "audience": audience, "sample": sample}[sys.argv[1]](*sys.argv[2:])
+     "audience": audience, "sample": sample, "sweep": sweep}[sys.argv[1]](*sys.argv[2:])

@@ -8514,6 +8514,11 @@
      "area": "livestock",
      "page": 4,
      "quote": "GRAZING AND RANGELAND DEVELOPMENT FOR,LIVESTOCK PRODUCTION"
+    },
+    {
+     "area": "agriculture",
+     "page": 4,
+     "quote": "GRAZING AND RANGELAND DEVELOPMENT FOR,LIVESTOCK PRODUCTION"
     }
    ]
   },
@@ -23354,6 +23359,9 @@
   {
    "doc": "Preservation Tech Notes (series) - 32 tech-note-windows-04-protecting-against-decay.pdf",
    "sha256": "09193609cdf73b631e17e3ce6c0f538534cafb840aa7f4e318f1c9b4812c80ea",
+   "pubNumber": {
+    "page": 1
+   },
    "subjects": [
     {
      "area": "historic-preservation",
@@ -23466,6 +23474,9 @@
   {
    "doc": "Preservation Tech Notes (series) - 39 tech-note-windows-11-insulated-glass-wood-sas.pdf",
    "sha256": "91895949405d1c75eb9c2726c8ac5bb99b1c57a1088fdf92202c1548043bf187",
+   "pubNumber": {
+    "page": 1
+   },
    "subjects": [
     {
      "area": "historic-preservation",
@@ -24416,6 +24427,11 @@
    "subjects": [
     {
      "area": "camp-management",
+     "page": 3,
+     "quote": "Transitional settlement and reconstruction after natural disasters Field Edition United Nations"
+    },
+    {
+     "area": "building-repair",
      "page": 3,
      "quote": "Transitional settlement and reconstruction after natural disasters Field Edition United Nations"
     }

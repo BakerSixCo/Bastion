@@ -73,3 +73,9 @@ These are flagged `edition-printed-differs` where the register has an edition (6
 - The National Agroforestry Center collection is dated 1996-2023, not 1992.
 - Coast Pilot 2 is the 2027 (56th) Edition.
 - FM 4-0 cites two different dates for the edition it supersedes.
+
+Content older than its printed date (audit 2): *Geology* (2013) says on page 1 that its content is TM 5-545 of 1971
+with no changes since, and *Facility Sanitation Controls and Inspections* (1 March 2019) carries a 2025 administrative
+language update. The register records the printed edition, which is right, but a currency label must not let such a
+date win on recency. Next: the P3 labels use the content date where a document says its content is unchanged from an
+earlier edition (Lane B, `lib-overlap-2`).

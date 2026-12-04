@@ -2,10 +2,10 @@
 
 - Documents on the phone plan (pdf, txt, md): 1660; already in the old kit: 0
 - Registered with quoted evidence: 1609; not registered: 51; unreadable reader lines: 0
-- With audience 958, printed edition 803, publication number 552, supersedes 166, historic 15, edition-printed-differs 69
+- With audience 958, printed edition 804, publication number 554, supersedes 170, historic 15, edition-printed-differs 69
 - Values dropped because the quote was not on its page: {}
-- Subjects from: {'adjudicated': 808, 'both passes agree': 852, 'audience from the audience pass': 26}
-- Against Lane C's unevidenced entries: {'lane C subjects same': 70, 'lane C entries compared': 881, 'lane C audience same': 278}
+- Subjects from: {'adjudicated': 808, 'both passes agree': 852, 'patched (audit fix or sweep)': 62, 'audience from the audience pass': 26, 'supersedes added by the sweep or an audit': 4}
+- Against Lane C's unevidenced entries: {'lane C subjects same': 69, 'lane C entries compared': 881, 'lane C audience same': 278}
 - Areas the readers asked for that the schema lacks: {}
 
 ## Not registered
