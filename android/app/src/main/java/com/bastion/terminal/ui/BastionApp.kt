@@ -116,6 +116,12 @@ fun BastionApp() {
         return
     }
 
+    var needsDisclaimer by androidx.compose.runtime.remember { mutableStateOf(Disclaimer.required(ctx)) }
+    if (needsDisclaimer) {
+        DisclaimerGate(onAccepted = { needsDisclaimer = false })
+        return
+    }
+
     // Opening Mesh counts its messages as seen (Home shows how many came in since).
     val meshChanges by androidx.compose.runtime.remember { com.bastion.terminal.mesh.MeshInbox.get(ctx) }.changes.collectAsState()
     LaunchedEffect(tab, meshChanges) { if (tab == Tab.MESH) com.bastion.terminal.mesh.MeshInbox.get(ctx).markSeen() }
