@@ -8,9 +8,10 @@ CSV, 7z) into tools/kit/library/files/<id>/ (never committed), then verifies it:
   - the edition: a year named in the record's edition appears in the first pages (edCheck: match / mismatch / no-year)
 Writes docs/kb-research/library/manifest.json (committed). Resumable: a file already verified is not fetched again.
 
-Not handled here (later phases): landing pages that link to the file (most federal sources), sites that refuse
-scripts (fetched in the browser), and Kiwix ZIMs (sized separately). The client name is generic; no browser is
-imitated. One request at a time per host.
+Sites that refuse scripts: the file comes from the Internet Archive's capture that browser_check.py proved byte for byte
+identical to the publisher's live file (read in the app's browser pane; owner approved 2026-12-03); its record keeps the
+publisher's address (publisherUrl) and that check (liveCheck). Kiwix ZIMs: zims.py. The client name is generic; no
+browser is imitated. One request at a time per host.
 
 Reviewed corrections in docs/kb-research/library/overrides.json come before the finder's choice (resolve.py).
 
@@ -51,6 +52,22 @@ def jobs():
         for u in o.get("files", []):
             out.append((sid, u, None, None, x.get("ed") or "", x.get("ti") or ""))
     seen = set(over)
+    # Files from sites that refuse scripts: the Internet Archive's capture that is byte for byte the file the publisher
+    # serves now, as read in the browser pane (browser_check.py). The live SHA-256 is the checksum the copy must match.
+    gfr = {("RC-" if r.get("sourceIds") else "GF-") + r["id"]: r
+           for r in json.loads((KB / "gapfill" / "gapfill.json").read_text(encoding="utf-8"))}
+    bc = KB / "library" / "browser-checked.json"
+    for f in json.loads(bc.read_text(encoding="utf-8"))["files"] if bc.exists() else []:
+        live = f.get("live") or {}
+        if f["id"] in over or not f.get("archive") or not live.get("sha256"):
+            continue
+        x, g = rows.get(f["id"], {}), gfr.get(f["id"], {})
+        out.append((f["id"], f["archive"]["url"], None, live["sha256"], x.get("ed") or g.get("edition") or "",
+                    x.get("ti") or g.get("title") or ""))
+        VIA[f["archive"]["url"]] = {"publisherUrl": live.get("final") or f["url"],
+                                    "liveCheck": f"identical to the publisher's file read {live['checked']} "
+                                                 f"(last modified {live.get('lastModified') or 'not given'})"}
+        seen.add(f["id"])
     for r in json.loads((KB / "gapfill" / "gapfill.json").read_text(encoding="utf-8")):
         if r.get("verdict") != "include" or "zim" in str(r.get("format") or "").lower():
             continue
@@ -93,6 +110,7 @@ def jobs():
 
 
 DUPLICATES = {}  # source id -> the source id whose download it shares
+VIA = {}  # Internet Archive address -> the publisher's address and the live check it was matched against
 
 
 def readable(s, n):
@@ -253,7 +271,7 @@ def run(job, max_mb):
     sid, url, name, want, edition, title, rel = job
     dest = on_disk(rel) or STORE / rel
     rec = {"id": sid, "title": title[:160], "url": url, "file": dest.relative_to(STORE).as_posix(),
-           "edition": edition[:200], "fetched": date.today().isoformat()}
+           "edition": edition[:200], "fetched": date.today().isoformat(), **VIA.get(url, {})}
     fresh = not dest.exists()
     if not fresh:
         data = dest.read_bytes()

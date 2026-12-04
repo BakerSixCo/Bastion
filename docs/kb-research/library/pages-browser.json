@@ -1,0 +1,2426 @@
+{
+ "C0025": {
+  "page": "https://www.usgs.gov/the-national-map-data-delivery/topographic-map-access-points",
+  "capture": "20261118063841",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "C0028": {
+  "page": "https://www.fws.gov/federal-register-publication/national-wildlife-refuge-system-2026-2027-station-specific-hunting-0",
+  "status": "no-capture"
+ },
+ "C0030": {
+  "page": "https://www.aphis.usda.gov/animal-emergencies",
+  "capture": "20261102213115",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "C0031": {
+  "page": "https://www.aphis.usda.gov/animal-emergencies/protecting-livestock-during-disaster",
+  "capture": "20261122030122",
+  "status": "unclear",
+  "linkset": "cf058cea9c09",
+  "links": 2,
+  "candidates": [
+   {
+    "url": "https://www.usda.gov/sites/default/files/documents/usda-livestock-preparedness-fact-sheet.pdf",
+    "anchor": "Do YOU Have a Plan for Your Livestock Should Disaster Strike",
+    "name": "usda-livestock-preparedness-fact-sheet.pdf",
+    "score": 2.0
+   },
+   {
+    "url": "https://www.aphis.usda.gov/sites/default/files/feed11-is-emergmgmt.pdf",
+    "anchor": "Emergency Preparedness and Management on U.S. Feedlots",
+    "name": "feed11-is-emergmgmt.pdf",
+    "score": 0.0
+   }
+  ]
+ },
+ "C0047": {
+  "page": "https://www.cdc.gov/project-firstline/",
+  "capture": "20261122200409",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "C0054": {
+  "page": "https://training.fema.gov/programs/nims-ics-position-specific/",
+  "capture": "20261102092435",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0008": {
+  "page": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1032188",
+  "status": "no-capture"
+ },
+ "F0063": {
+  "page": "https://www.navsea.navy.mil/Home/SUPSALV/00C3-Diving/Diving-Publications/",
+  "capture": "20261123083432",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0080": {
+  "page": "https://www.cdc.gov/tetanus/hcp/clinical-guidance/index.html",
+  "capture": "20261203071609",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0087": {
+  "page": "https://www.ems.gov/",
+  "capture": "20261128193530",
+  "status": "no-source-page",
+  "linkset": "da39a3ee5e6b",
+  "links": 0
+ },
+ "F0088": {
+  "page": "https://www.cdc.gov/field-triage/index.html",
+  "status": "no-capture"
+ },
+ "F0113": {
+  "page": "https://www.health.qld.gov.au/rrcsu/clinical-manuals/primary-clinical-care-manual-pccm",
+  "status": "no-capture"
+ },
+ "F0117": {
+  "page": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/index.html",
+  "capture": "20261122171035",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0121": {
+  "page": "https://www.cdc.gov/tb/hcp/clinical-guidance/index.html",
+  "capture": "20261125032242",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0122": {
+  "page": "https://clinicalinfo.hiv.gov/en/guidelines",
+  "capture": "20261125032347",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0139": {
+  "page": "https://ods.od.nih.gov/factsheets/list-VitaminsMinerals/",
+  "capture": "20261128210310",
+  "status": "accepted",
+  "linkset": "522b92883653",
+  "links": 1,
+  "file": "https://ods.od.nih.gov/pubs/DietarySupplementandMedicineRecord.pdf",
+  "why": "score 2.0 vs 0",
+  "candidates": [
+   {
+    "url": "https://ods.od.nih.gov/pubs/DietarySupplementandMedicineRecord.pdf",
+    "anchor": "My Dietary Supplement and Medicine Record",
+    "name": "DietarySupplementandMedicineRecord.pdf",
+    "score": 2.0
+   }
+  ],
+  "live": {
+   "linkset": "522b92883653",
+   "links": 1,
+   "checked": "2026-12-03"
+  },
+  "same": true
+ },
+ "F0151": {
+  "page": "https://www.cdc.gov/growthcharts/index.htm",
+  "capture": "20261129222048",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0152": {
+  "page": "https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-age.html",
+  "capture": "20261203054726",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0154": {
+  "page": "https://armypubs.army.mil/ProductMaps/PubForm/TC.aspx",
+  "capture": "20260407094459",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0165": {
+  "page": "https://www.who.int/teams/integrated-health-services/patient-safety/research/safe-surgery/tool-and-resources",
+  "capture": "20261123123808",
+  "status": "accepted",
+  "linkset": "aea73eb7de21",
+  "links": 20,
+  "file": "https://iris.who.int/bitstream/handle/10665/44186/9789241598590_eng_Checklist.pdf?sequence=2&isAllowed=y",
+  "why": "score 14.0 vs 4.0",
+  "candidates": [
+   {
+    "url": "https://iris.who.int/bitstream/handle/10665/44186/9789241598590_eng_Checklist.pdf?sequence=2&isAllowed=y",
+    "anchor": "English [pdf 920kb]",
+    "name": "9789241598590_eng_Checklist.pdf",
+    "score": 14.0
+   },
+   {
+    "url": "https://apps.who.int/iris/bitstream/handle/10665/44186/9789241598590_por_Checklist.pdf?sequence=70&isAllowed=y",
+    "anchor": "Portuguese (‎130.1Kb)‎",
+    "name": "9789241598590_por_Checklist.pdf",
+    "score": 4.0
+   },
+   {
+    "url": "https://iris.who.int/bitstream/handle/10665/44186/9789246598595_ara_Checklist.pdf?sequence=4&isAllowed=y",
+    "anchor": "Arabic [pdf 524kb]",
+    "name": "9789246598595_ara_Checklist.pdf",
+    "score": 1.0
+   },
+   {
+    "url": "https://iris.who.int/bitstream/handle/10665/44186/9789245598596_chi_Checklist.pdf?sequence=6&isAllowed=y",
+    "anchor": "Chinese [pdf 161kb]",
+    "name": "9789245598596_chi_Checklist.pdf",
+    "score": 1.0
+   },
+   {
+    "url": "https://iris.who.int/bitstream/handle/10665/90794/9789244598597_rus_Checklist.pdf?sequence=2&isAllowed=y",
+    "anchor": "Russian [pdf 112kb]",
+    "name": "9789244598597_rus_Checklist.pdf",
+    "score": 1.0
+   }
+  ],
+  "live": {
+   "linkset": "aea73eb7de21",
+   "links": 20,
+   "checked": "2026-12-03"
+  },
+  "same": true
+ },
+ "F0172": {
+  "page": "https://www.cdc.gov/infection-control/hcp/disinfection-and-sterilization/index.html",
+  "capture": "20261118011050",
+  "status": "accepted",
+  "linkset": "e9ccf72d563c",
+  "links": 1,
+  "file": "https://www.cdc.gov/infection-control/media/pdfs/Guideline-Disinfection-H.pdf",
+  "why": "score 16.0 vs 0",
+  "candidates": [
+   {
+    "url": "https://www.cdc.gov/infection-control/media/pdfs/Guideline-Disinfection-H.pdf",
+    "anchor": "Guideline for Disinfection and Sterilization in Healthcare Facilities (2008)",
+    "name": "Guideline-Disinfection-H.pdf",
+    "score": 16.0
+   }
+  ],
+  "live": {
+   "linkset": "e9ccf72d563c",
+   "links": 1,
+   "checked": "2026-12-03"
+  },
+  "same": true
+ },
+ "F0174": {
+  "page": "https://armypubs.army.mil/ProductMaps/PubForm/TC.aspx",
+  "capture": "20260407094459",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0184": {
+  "page": "https://www.cdc.gov/std/treatment-guidelines/default.htm",
+  "capture": "20261125032245",
+  "status": "accepted",
+  "linkset": "f0707247555d",
+  "links": 1,
+  "file": "https://www.cdc.gov/std/treatment-guidelines/STI-Guidelines-2021.pdf",
+  "why": "score 13.0 vs 0",
+  "candidates": [
+   {
+    "url": "https://www.cdc.gov/std/treatment-guidelines/STI-Guidelines-2021.pdf",
+    "anchor": "Print Version: Full STI Treatment Guidelines, 2021 [PDF - 4 MB]",
+    "name": "STI-Guidelines-2021.pdf",
+    "score": 13.0
+   }
+  ],
+  "live": {
+   "linkset": "f0707247555d",
+   "links": 1,
+   "checked": "2026-12-03"
+  },
+  "same": true
+ },
+ "F0185": {
+  "page": "https://www.cdc.gov/mmwr/volumes/73/rr/rr7304a1.htm",
+  "capture": "20261118040134",
+  "status": "unclear",
+  "linkset": "df337e451553",
+  "links": 4,
+  "candidates": [
+   {
+    "url": "https://www.cdc.gov/mmwr/volumes/73/rr/pdfs/rr7304a1-H.pdf",
+    "anchor": "Article PDF",
+    "name": "rr7304a1-H.pdf",
+    "score": 0.0
+   },
+   {
+    "url": "https://www.cdc.gov/hiv/pdf/risk/prep/cdc-hiv-prep-guidelines-2021.pdf",
+    "anchor": "https://www.cdc.gov/hiv/pdf/risk/prep/cdc-hiv-prep-guidelines-2021.pdf",
+    "name": "cdc-hiv-prep-guidelines-2021.pdf",
+    "score": 0.0
+   },
+   {
+    "url": "https://unfpa.org/sites/default/files/pub-pdf/programme_of_action_Web%20ENGLISH.pdf",
+    "anchor": "https://unfpa.org/sites/default/files/pub-pdf/programme_of_action_Web%20ENGLISH.pdf",
+    "name": "programme_of_action_Web ENGLISH.pdf",
+    "score": 0.0
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/FR-2021-08-31/pdf/2021-18769.pdf",
+    "anchor": "https://www.govinfo.gov/content/pkg/FR-2021-08-31/pdf/2021-18769.pdf",
+    "name": "2021-18769.pdf",
+    "score": 0.0
+   }
+  ]
+ },
+ "F0188": {
+  "page": "https://www.nia.nih.gov/health/topics",
+  "status": "no-capture"
+ },
+ "F0198": {
+  "page": "https://www.ready.gov/water",
+  "capture": "20261124085700",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0199": {
+  "page": "https://www.cdc.gov/global-water-sanitation-hygiene/about/about-household-water-treatment.html",
+  "capture": "20261122184445",
+  "status": "unclear",
+  "linkset": "dbfc7f6aab37",
+  "links": 1,
+  "candidates": [
+   {
+    "url": "https://cdn.who.int/media/docs/default-source/wash-documents/regnet/products/whoscheme_r1_productreport_pgpurifierofwater.pdf?sfvrsn=a8ae1bfb_5",
+    "anchor": "PUR sachets",
+    "name": "whoscheme_r1_productreport_pgpurifierofwater.pdf",
+    "score": 0.0
+   }
+  ]
+ },
+ "F0201": {
+  "page": "https://www.cdc.gov/water-emergency/about/index.html",
+  "capture": "20261202020705",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0202": {
+  "page": "https://www.cdc.gov/drinking-water/communication-resources/water-treatment-traveling.html",
+  "capture": "20261118025448",
+  "status": "accepted",
+  "linkset": "9bf10fc018d0",
+  "links": 2,
+  "file": "https://www.cdc.gov/drinking-water/media/pdfs/Backcountry_Water_Treatment-508.pdf",
+  "why": "score 12.0 vs 2.0",
+  "candidates": [
+   {
+    "url": "https://www.cdc.gov/drinking-water/media/pdfs/Backcountry_Water_Treatment-508.pdf",
+    "anchor": "View",
+    "name": "Backcountry_Water_Treatment-508.pdf",
+    "score": 12.0
+   },
+   {
+    "url": "https://www.cdc.gov/drinking-water/media/pdfs/2025/08/361890-A_ES_Water-Treatment_08042025_508.pdf",
+    "anchor": "",
+    "name": "361890-A_ES_Water-Treatment_08042025_508.pdf",
+    "score": 2.0
+   }
+  ],
+  "live": {
+   "linkset": "9bf10fc018d0",
+   "links": 2,
+   "checked": "2026-12-03"
+  },
+  "same": true
+ },
+ "F0209": {
+  "page": "https://policy.nrcs.usda.gov/landingpage/e462f84b-db53-4927-83a1-042ec494a476",
+  "status": "no-capture"
+ },
+ "F0213": {
+  "page": "https://www.cdc.gov/water-emergency/hcp/toolkit/index.html",
+  "capture": "20261127033656",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0234": {
+  "page": "https://www.cdc.gov/ticks/hcp/data-research/tickborne-disease-reference-guide/index.html",
+  "capture": "20261119091729",
+  "status": "accepted",
+  "linkset": "574ad1c581d1",
+  "links": 1,
+  "file": "https://www.cdc.gov/ticks/media/pdfs/2025/03/tickborne-diseases-manual-508.pdf",
+  "why": "score 16.0 vs 0",
+  "candidates": [
+   {
+    "url": "https://www.cdc.gov/ticks/media/pdfs/2025/03/tickborne-diseases-manual-508.pdf",
+    "anchor": "Download Full File (5 MB)",
+    "name": "tickborne-diseases-manual-508.pdf",
+    "score": 16.0
+   }
+  ],
+  "live": {
+   "linkset": "574ad1c581d1",
+   "links": 1,
+   "checked": "2026-12-03"
+  },
+  "same": true
+ },
+ "F0245": {
+  "page": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/index.html",
+  "capture": "20260919160750",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0246": {
+  "page": "https://www.cdc.gov/pandemic-flu/php/national-strategy/index.html",
+  "capture": "20261117230145",
+  "status": "accepted",
+  "linkset": "e81df6e3af42",
+  "links": 13,
+  "file": "https://www.cdc.gov/pandemic-flu/media/pan-flu-report-2017v2.pdf",
+  "why": "score 14.0 vs 13.0",
+  "candidates": [
+   {
+    "url": "https://www.cdc.gov/pandemic-flu/media/pan-flu-report-2017v2.pdf",
+    "anchor": "HHS Pandemic Influenza Plan 2017 UPDATE",
+    "name": "pan-flu-report-2017v2.pdf",
+    "score": 14.0
+   },
+   {
+    "url": "https://www.cdc.gov/pandemic-flu/media/pdfs/2024/08/pan-flu-report-2017v2.pdf",
+    "anchor": "Pandemic Influenza Plan",
+    "name": "pan-flu-report-2017v2.pdf",
+    "score": 13.0
+   },
+   {
+    "url": "https://www.cdc.gov/pandemic-flu/media/pdfs/2024/08/pandemic-influenza-implementation.pdf",
+    "anchor": "National Strategy for Pandemic Influenza Implementation Plan",
+    "name": "pandemic-influenza-implementation.pdf",
+    "score": 3.0
+   },
+   {
+    "url": "https://www.cdc.gov/pandemic-flu/media/pandemic-influenza-implementation.pdf",
+    "anchor": "National Strategy Implementation Plan",
+    "name": "pandemic-influenza-implementation.pdf",
+    "score": 3.0
+   },
+   {
+    "url": "https://www.cdc.gov/pandemic-flu/media/hhspandemicinfluenzaplan.pdf",
+    "anchor": "HHS Pandemic Influenza Plan Update I",
+    "name": "hhspandemicinfluenzaplan.pdf",
+    "score": 3.0
+   }
+  ],
+  "live": {
+   "linkset": "e81df6e3af42",
+   "links": 13,
+   "checked": "2026-12-03"
+  },
+  "same": true
+ },
+ "F0250": {
+  "page": "https://www.cdc.gov/mmwr/volumes/66/rr/rr6601a1.htm",
+  "capture": "20261118040541",
+  "status": "unclear",
+  "linkset": "d866c0739293",
+  "links": 9,
+  "candidates": [
+   {
+    "url": "https://www.cdc.gov/hicpac/pdf/guidelines/eic_in_HCF_03.pdf",
+    "anchor": "https://www.cdc.gov/hicpac/pdf/guidelines/eic_in_HCF_03.pdf",
+    "name": "eic_in_HCF_03.pdf",
+    "score": 1.0
+   },
+   {
+    "url": "https://archive.epa.gov/pesticides/oppad001/web/pdf/influenza-a-product-list.pdf",
+    "anchor": "https://archive.epa.gov/pesticides/oppad001/web/pdf/influenza-a-product-list.pdf",
+    "name": "influenza-a-product-list.pdf",
+    "score": 1.0
+   },
+   {
+    "url": "https://www.cdc.gov/mmwr/volumes/66/rr/pdfs/rr6601.pdf",
+    "anchor": "PDF  [899K]",
+    "name": "rr6601.pdf",
+    "score": 0.0
+   },
+   {
+    "url": "https://www.cdc.gov/phpr/capabilities/DSLR_capabilities_July.pdf",
+    "anchor": "https://www.cdc.gov/phpr/capabilities/DSLR_capabilities_July.pdf",
+    "name": "DSLR_capabilities_July.pdf",
+    "score": 0.0
+   },
+   {
+    "url": "https://www.cdc.gov/h1n1flu/childcare/toolkit/pdf/childcare_toolkit.pdf",
+    "anchor": "https://www.cdc.gov/h1n1flu/childcare/toolkit/pdf/childcare_toolkit.pdf",
+    "name": "childcare_toolkit.pdf",
+    "score": 0.0
+   }
+  ]
+ },
+ "F0251": {
+  "page": "https://www.cdc.gov/cholera/treatment/index.html",
+  "capture": "20261202033138",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0252": {
+  "page": "https://www.cdc.gov/water-emergency/php/toolkit/index.html",
+  "capture": "20261117223102",
+  "status": "accepted",
+  "linkset": "7572668573de",
+  "links": 1,
+  "file": "https://www.cdc.gov/water-emergency/media/pdfs/waterborne-disease-outbreak-toolkit-h.pdf",
+  "why": "score 5.0 vs 0",
+  "candidates": [
+   {
+    "url": "https://www.cdc.gov/water-emergency/media/pdfs/waterborne-disease-outbreak-toolkit-h.pdf",
+    "anchor": "Waterborne Disease Outbreak Investigation Toolkit",
+    "name": "waterborne-disease-outbreak-toolkit-h.pdf",
+    "score": 5.0
+   }
+  ],
+  "live": {
+   "linkset": "7572668573de",
+   "links": 1,
+   "checked": "2026-12-03"
+  },
+  "same": true
+ },
+ "F0254": {
+  "page": "https://www.cdc.gov/vaccines/hcp/storage-handling/index.html",
+  "capture": "20261117230313",
+  "status": "accepted",
+  "linkset": "12d4d07a49b2",
+  "links": 4,
+  "file": "https://www.cdc.gov/vaccines/hcp/downloads/storage-handling-toolkit.pdf",
+  "why": "score 14.0 vs 14.0",
+  "candidates": [
+   {
+    "url": "https://www.cdc.gov/vaccines/hcp/downloads/storage-handling-toolkit.pdf",
+    "anchor": "Vaccine Storage and Handling Toolkit",
+    "name": "storage-handling-toolkit.pdf",
+    "score": 14.0
+   },
+   {
+    "url": "https://www.cdc.gov/vaccines/hcp/downloads/storage-handling-toolkit-resources.pdf",
+    "anchor": "Vaccine Storage and Handling Toolkit Resources",
+    "name": "storage-handling-toolkit-resources.pdf",
+    "score": 14.0
+   },
+   {
+    "url": "https://www.cdc.gov/vaccines/hcp/downloads/vaccine-storage-troubleshooting-worksheet.pdf",
+    "anchor": "Vaccine Storage Troubleshooting Worksheet",
+    "name": "vaccine-storage-troubleshooting-worksheet.pdf",
+    "score": 2.0
+   },
+   {
+    "url": "https://www.cdc.gov/vaccines/hcp/storage-handling/index.html",
+    "anchor": "View, download, or print the toolkit PDFs",
+    "name": "index.html",
+    "score": 1.0
+   }
+  ],
+  "live": {
+   "linkset": "12d4d07a49b2",
+   "links": 4,
+   "checked": "2026-12-03"
+  },
+  "same": true
+ },
+ "F0267": {
+  "page": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+  "capture": "20261201113610",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0272": {
+  "page": "https://www.cdc.gov/mold-health/communication-resources/guide-to-mold-cleanup.html",
+  "capture": "20261123011840",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0278": {
+  "page": "https://stacks.cdc.gov/view/cdc/13428",
+  "capture": "20250523000142",
+  "status": "accepted",
+  "linkset": "27c0ea2bc2d8",
+  "links": 2,
+  "file": "https://stacks.cdc.gov/view/cdc/13428/cdc_13428_DS1.pdf",
+  "why": "score 10.0 vs 0.0",
+  "candidates": [
+   {
+    "url": "https://stacks.cdc.gov/view/cdc/13428/cdc_13428_DS1.pdf ",
+    "anchor": "https://stacks.cdc.gov/view/cdc/13428/cdc_13428_DS1.pdf",
+    "name": "cdc_13428_DS1.pdf ",
+    "score": 10.0
+   },
+   {
+    "url": "https://www.whitehouse.gov/sites/whitehouse.gov/files/omb/memoranda/2017/m-17-06.pdf",
+    "anchor": "Website Disclaimers",
+    "name": "m-17-06.pdf",
+    "score": 0.0
+   }
+  ],
+  "live": {
+   "linkset": "11791f64c0db",
+   "links": 2,
+   "checked": "2026-12-03"
+  },
+  "same": true,
+  "sameNote": "reviewed 2026-12-03: the archived and live pages differ only in a site-footer link; the record links one document (DS1), unchanged"
+ },
+ "F0283": {
+  "page": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1027265",
+  "capture": "20241103122849",
+  "status": "accepted",
+  "linkset": "675edfa70830",
+  "links": 5,
+  "file": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/ARN38714-ATP_3-50.3-000-WEB-1.pdf",
+  "why": "score 14.0 vs 0.0",
+  "candidates": [
+   {
+    "url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/ARN38714-ATP_3-50.3-000-WEB-1.pdf",
+    "anchor": "PDF",
+    "name": "ARN38714-ATP_3-50.3-000-WEB-1.pdf",
+    "score": 14.0
+   },
+   {
+    "url": "https://oaacustomer.army.mil/cac/docs/PG/HQDAFORM43.pdf",
+    "anchor": "HQDA Form 43 (Only Works If Downloaded)",
+    "name": "HQDAFORM43.pdf",
+    "score": 0.0
+   },
+   {
+    "url": "https://armypubs.army.mil/epubs/Misc/MISC_CAC/admin_pubStatus.pdf",
+    "anchor": "FY Publication Status Report (CAC required)",
+    "name": "admin_pubStatus.pdf",
+    "score": 0.0
+   },
+   {
+    "url": "https://armypubs.army.mil/epubs/Misc/MISC_PUBLIC/apd_webviews.pdf",
+    "anchor": "Top 50 Web Views",
+    "name": "apd_webviews.pdf",
+    "score": 0.0
+   },
+   {
+    "url": "https://armypubs.army.mil/ProductMaps/epubs/Misc/MISC_CAC/MISC_PCO_FMO_LIST.pdf",
+    "anchor": "PC/PCO/FMO/EPCO Directory (CAC required)",
+    "name": "MISC_PCO_FMO_LIST.pdf",
+    "score": 0.0
+   }
+  ],
+  "live": {
+   "linkset": "f93e59819351",
+   "links": 7,
+   "checked": "2026-12-03"
+  },
+  "same": false
+ },
+ "F0311": {
+  "page": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/",
+  "capture": "20261116050825",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0320": {
+  "page": "https://www.usda.gov/guidance-documents/zero-code/fs/forest-service-handbook-670911-670911-health-and-safety-code-handbook",
+  "capture": "20261201132924",
+  "status": "accepted",
+  "linkset": "08ea11e63b77",
+  "links": 1,
+  "file": "https://www.usda.gov/sites/default/files/guidance-documents/ForestService.Handbook%206709.11%20Zero%20Code.pdf",
+  "why": "score 5.0 vs 0",
+  "candidates": [
+   {
+    "url": "https://www.usda.gov/sites/default/files/guidance-documents/ForestService.Handbook%206709.11%20Zero%20Code.pdf",
+    "anchor": "Download",
+    "name": "ForestService.Handbook 6709.11 Zero Code.pdf",
+    "score": 5.0
+   }
+  ],
+  "live": {
+   "linkset": "08ea11e63b77",
+   "links": 1,
+   "checked": "2026-12-03"
+  },
+  "same": true
+ },
+ "F0326": {
+  "page": "https://www.ready.gov/publications",
+  "capture": "20261128092752",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0330": {
+  "page": "https://fema.gov/building-science-publications/homeowners-guide-retrofitting",
+  "status": "no-capture"
+ },
+ "F0353": {
+  "page": "https://www.fema.gov/emergency-managers/risk-management/building-science/safe-rooms/resources",
+  "capture": "20260720062802",
+  "status": "accepted",
+  "linkset": "ae491f8a4345",
+  "links": 16,
+  "file": "https://www.fema.gov/sites/default/files/documents/fema_rsl_fema-p-320-taking-shelter-from-the-storm_042025.pdf",
+  "why": "score 18.0 vs 9.0",
+  "candidates": [
+   {
+    "url": "https://www.fema.gov/sites/default/files/documents/fema_rsl_fema-p-320-taking-shelter-from-the-storm_042025.pdf",
+    "anchor": "F",
+    "name": "fema_rsl_fema-p-320-taking-shelter-from-the-storm_042025.pdf",
+    "score": 18.0
+   },
+   {
+    "url": "https://www.fema.gov/sites/default/files/documents/fema_taking-shelter-from-the-storm_p-320_2021.pdf",
+    "anchor": "FEMA P-320: Safe Rooms for Tornadoes and Hurricanes: Guidance for Community and Residential Safe Rooms (Fifth Edition) 2",
+    "name": "fema_taking-shelter-from-the-storm_p-320_2021.pdf",
+    "score": 9.0
+   },
+   {
+    "url": "https://www.fema.gov/sites/default/files/documents/fema_taking-shelter-from-the-storm_p-320.pdf",
+    "anchor": "EMA P-320",
+    "name": "fema_taking-shelter-from-the-storm_p-320.pdf",
+    "score": 6.0
+   },
+   {
+    "url": "https://www.fema.gov/sites/default/files/documents/fema_community-tornado-safe-room-doors-installation-and-maintenance_12-24.pdf",
+    "anchor": "Community Tornado Safe Room Doors Installation and Maintenance Fact Sheet",
+    "name": "fema_community-tornado-safe-room-doors-installation-and-maintenance_12-24.pdf",
+    "score": 2.0
+   },
+   {
+    "url": "https://www.fema.gov/sites/default/files/documents/fema_residential_tornado-safe-room-doors_12-24.pdf",
+    "anchor": "Residential Tornado Safe Room Doors Fact Sheet",
+    "name": "fema_residential_tornado-safe-room-doors_12-24.pdf",
+    "score": 2.0
+   }
+  ],
+  "live": {
+   "linkset": "ae491f8a4345",
+   "links": 16,
+   "checked": "2026-12-03"
+  },
+  "same": true
+ },
+ "F0357": {
+  "page": "https://www.ready.gov/avalanche",
+  "capture": "20261203110948",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0359": {
+  "page": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center",
+  "capture": "20261128065746",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0360": {
+  "page": "https://www.ready.gov/power-outages",
+  "capture": "20261202142649",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0361": {
+  "page": "https://www.fema.gov/emergency-managers/national-preparedness/plan/evacuation-shelter-in-place",
+  "capture": "20261203020929",
+  "status": "accepted",
+  "linkset": "8b21c177bfd1",
+  "links": 11,
+  "file": "https://www.fema.gov/sites/default/files/2020-07/planning-considerations-evacuation-and-shelter-in-place.pdf",
+  "why": "score 15.0 vs 3.0",
+  "candidates": [
+   {
+    "url": "https://www.fema.gov/sites/default/files/2020-07/planning-considerations-evacuation-and-shelter-in-place.pdf",
+    "anchor": "Download Document",
+    "name": "planning-considerations-evacuation-and-shelter-in-place.pdf",
+    "score": 15.0
+   },
+   {
+    "url": "https://www.fema.gov/sites/default/files/documents/fema_improving-public-messaging-for-evacuation-and-shelter-in-place_literature-review-report.pdf",
+    "anchor": "Download Document",
+    "name": "fema_improving-public-messaging-for-evacuation-and-shelter-in-place_literature-review-report.pdf",
+    "score": 3.0
+   },
+   {
+    "url": "https://www.fema.gov/sites/default/files/documents/fema_improving-public-messaging-for-evacuation-and-shelter-in-place-companion-slide-library_slide-deck.pdf",
+    "anchor": "Download Document",
+    "name": "fema_improving-public-messaging-for-evacuation-and-shelter-in-place-companion-slide-library_slide-deck.pdf",
+    "score": 3.0
+   },
+   {
+    "url": "https://www.fema.gov/sites/default/files/documents/fema_shelter-in-place_guidance.pdf",
+    "anchor": "Download Document",
+    "name": "fema_shelter-in-place_guidance.pdf",
+    "score": 3.0
+   },
+   {
+    "url": "https://www.fema.gov/sites/default/files/documents/fema_shelter-in-place_guidance-chemical.pdf",
+    "anchor": "Download Document",
+    "name": "fema_shelter-in-place_guidance-chemical.pdf",
+    "score": 3.0
+   }
+  ],
+  "live": {
+   "linkset": "8b21c177bfd1",
+   "links": 11,
+   "checked": "2026-12-03"
+  },
+  "same": true
+ },
+ "F0365": {
+  "page": "https://www.fema.gov/emergency-managers/nims",
+  "capture": "20261203020827",
+  "status": "accepted",
+  "linkset": "60a459294ab7",
+  "links": 2,
+  "file": "https://www.fema.gov/sites/default/files/2020-07/fema_nims_doctrine-2017.pdf",
+  "why": "score 15.0 vs 1.0",
+  "candidates": [
+   {
+    "url": "https://www.fema.gov/sites/default/files/2020-07/fema_nims_doctrine-2017.pdf",
+    "anchor": "National Incident Management System (NIMS)",
+    "name": "fema_nims_doctrine-2017.pdf",
+    "score": 15.0
+   },
+   {
+    "url": "https://www.fema.gov/sites/default/files/documents/fema_npd-20-years-of-nims.pdf",
+    "anchor": "Download the Report",
+    "name": "fema_npd-20-years-of-nims.pdf",
+    "score": 1.0
+   }
+  ],
+  "live": {
+   "linkset": "60a459294ab7",
+   "links": 2,
+   "checked": "2026-12-03"
+  },
+  "same": true
+ },
+ "F0367": {
+  "page": "https://www.fema.gov/emergency-managers/national-preparedness/frameworks/response",
+  "capture": "20261128071256",
+  "status": "accepted",
+  "linkset": "7d60e44a48dc",
+  "links": 23,
+  "file": "https://www.fema.gov/sites/default/files/documents/NRF_FINALApproved_2011028.pdf",
+  "why": "score 12.0 vs 2.0",
+  "candidates": [
+   {
+    "url": "https://www.fema.gov/sites/default/files/documents/NRF_FINALApproved_2011028.pdf",
+    "anchor": "National Response Framework",
+    "name": "NRF_FINALApproved_2011028.pdf",
+    "score": 12.0
+   },
+   {
+    "url": "https://www.fema.gov/sites/default/files/2020-07/fema_national-response-framework-training-guide_2019.pdf",
+    "anchor": "Training Guide",
+    "name": "fema_national-response-framework-training-guide_2019.pdf",
+    "score": 2.0
+   },
+   {
+    "url": "https://www.fema.gov/sites/default/files/2020-07/fema_ESF_10_Oil-Hazardous-Materials.pdf",
+    "anchor": "Oil and Hazardous Materials Response",
+    "name": "fema_ESF_10_Oil-Hazardous-Materials.pdf",
+    "score": 1.0
+   },
+   {
+    "url": "https://www.fema.gov/sites/default/files/2020-07/fema_ESF_1_Transportation.pdf",
+    "anchor": "Transportation",
+    "name": "fema_ESF_1_Transportation.pdf",
+    "score": 0.0
+   },
+   {
+    "url": "https://www.fema.gov/sites/default/files/documents/fema_NRF-ESF-2-annex_102021.pdf",
+    "anchor": "Communications",
+    "name": "fema_NRF-ESF-2-annex_102021.pdf",
+    "score": 0.0
+   }
+  ],
+  "live": {
+   "linkset": "7d60e44a48dc",
+   "links": 23,
+   "checked": "2026-12-03"
+  },
+  "same": true
+ },
+ "F0368": {
+  "page": "https://www.fema.gov/emergency-managers/national-preparedness/plan",
+  "capture": "20261203020927",
+  "status": "accepted",
+  "linkset": "4835ec57bbbc",
+  "links": 33,
+  "file": "https://www.fema.gov/sites/default/files/documents/fema_npd_developing-and-maintaining-emergency_052125.pdf",
+  "why": "score 12.0 vs 5.0",
+  "candidates": [
+   {
+    "url": "https://www.fema.gov/sites/default/files/documents/fema_npd_developing-and-maintaining-emergency_052125.pdf",
+    "anchor": "CPG 101: Developing and Maintaining Emergency Operations Plans",
+    "name": "fema_npd_developing-and-maintaining-emergency_052125.pdf",
+    "score": 12.0
+   },
+   {
+    "url": "https://www.fema.gov/sites/default/files/documents/fema_npd_local-elected-officials-guide_2025.pdf",
+    "anchor": "Local Elected and Appointed Officials Guide",
+    "name": "fema_npd_local-elected-officials-guide_2025.pdf",
+    "score": 5.0
+   },
+   {
+    "url": "https://www.fema.gov/sites/default/files/documents/fema_npd_local-elected-officials-quick-reference-guide_2025.pdf",
+    "anchor": "Quick Reference Guide",
+    "name": "fema_npd_local-elected-officials-quick-reference-guide_2025.pdf",
+    "score": 4.0
+   },
+   {
+    "url": "https://www.fema.gov/sites/default/files/documents/fema_npd_local-elected-officials-checklists_2025.pdf",
+    "anchor": "Checklist",
+    "name": "fema_npd_local-elected-officials-checklists_2025.pdf",
+    "score": 4.0
+   },
+   {
+    "url": "https://www.fema.gov/sites/default/files/2020-07/guide-developing-school-emergency-operations-plans.pdf",
+    "anchor": "K-12 Schools",
+    "name": "guide-developing-school-emergency-operations-plans.pdf",
+    "score": 4.0
+   }
+  ],
+  "live": {
+   "linkset": "4835ec57bbbc",
+   "links": 33,
+   "checked": "2026-12-03"
+  },
+  "same": true
+ },
+ "F0371": {
+  "page": "https://www.cisa.gov/topics/risk-management/electromagnetic-pulse-and-geomagnetic-disturbance",
+  "capture": "20240718062205",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0393": {
+  "page": "https://www.ready.gov/radiation",
+  "capture": "20261127011816",
+  "status": "accepted",
+  "linkset": "72d341153059",
+  "links": 2,
+  "file": "https://www.ready.gov/sites/default/files/2023-01/ready-gov_nuclear-detonation-safety_flyer1.pdf",
+  "why": "score 15.0 vs 0.0",
+  "candidates": [
+   {
+    "url": "https://www.ready.gov/sites/default/files/2023-01/ready-gov_nuclear-detonation-safety_flyer1.pdf",
+    "anchor": "Nuclear Detonation Safety: Food, Drinking Water and Medicine",
+    "name": "ready-gov_nuclear-detonation-safety_flyer1.pdf",
+    "score": 15.0
+   },
+   {
+    "url": "https://www.cdc.gov/radiation-emergencies/media/pdfs/infographics/Infographic_Decontamination.pdf",
+    "anchor": "Decontamination for Yourself and Others",
+    "name": "Infographic_Decontamination.pdf",
+    "score": 0.0
+   }
+  ],
+  "live": {
+   "linkset": "72d341153059",
+   "links": 2,
+   "checked": "2026-12-03"
+  },
+  "same": true
+ },
+ "F0413": {
+  "page": "https://www.cdc.gov/niosh/npg/default.html",
+  "capture": "20261117230752",
+  "status": "unclear",
+  "linkset": "5fc3745093d7",
+  "links": 1,
+  "candidates": [
+   {
+    "url": "https://www.cdc.gov/niosh/docs/2005-149/default.html",
+    "anchor": "PDF Version The PDF version of the NPG is 6,192KB",
+    "name": "default.html",
+    "score": 0.0
+   }
+  ]
+ },
+ "F0421": {
+  "page": "https://www.phmsa.dot.gov/training/hazmat/erg/emergency-response-guidebook-erg",
+  "capture": "20261129062538",
+  "status": "accepted",
+  "linkset": "0395408995cd",
+  "links": 3,
+  "file": "https://www.phmsa.dot.gov/training/hazmat/erg/erg2024-pdf-accessible-english",
+  "why": "score 5.0 vs 3.0",
+  "candidates": [
+   {
+    "url": "https://www.phmsa.dot.gov/training/hazmat/erg/erg2024-pdf-accessible-english",
+    "anchor": "ERG2024 PDF – Accessible (English)",
+    "name": "erg2024-pdf-accessible-english",
+    "score": 5.0
+   },
+   {
+    "url": "https://www.phmsa.dot.gov/training/hazmat/erg/gmu2024-pdf-accessible-francais",
+    "anchor": "GMU2024 PDF – Accessible (Français)",
+    "name": "gmu2024-pdf-accessible-francais",
+    "score": 3.0
+   },
+   {
+    "url": "https://www.phmsa.dot.gov/training/hazmat/erg/gre2024-pdf-accesible-espanol",
+    "anchor": "GRE2024 PDF – Accesible (Español)",
+    "name": "gre2024-pdf-accesible-espanol",
+    "score": 3.0
+   }
+  ],
+  "live": {
+   "linkset": "0395408995cd",
+   "links": 3,
+   "checked": "2026-12-03"
+  },
+  "same": true
+ },
+ "F0431": {
+  "page": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1028287",
+  "capture": "20241105033510",
+  "status": "accepted",
+  "linkset": "f0299b697165",
+  "links": 5,
+  "file": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/ARN40114-ATP_3-11.33-000-WEB-1.pdf",
+  "why": "score 4.0 vs 0.0",
+  "candidates": [
+   {
+    "url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/ARN40114-ATP_3-11.33-000-WEB-1.pdf",
+    "anchor": "PDF",
+    "name": "ARN40114-ATP_3-11.33-000-WEB-1.pdf",
+    "score": 4.0
+   },
+   {
+    "url": "https://oaacustomer.army.mil/cac/docs/PG/HQDAFORM43.pdf",
+    "anchor": "HQDA Form 43 (Only Works If Downloaded)",
+    "name": "HQDAFORM43.pdf",
+    "score": 0.0
+   },
+   {
+    "url": "https://armypubs.army.mil/epubs/Misc/MISC_CAC/admin_pubStatus.pdf",
+    "anchor": "FY Publication Status Report (CAC required)",
+    "name": "admin_pubStatus.pdf",
+    "score": 0.0
+   },
+   {
+    "url": "https://armypubs.army.mil/epubs/Misc/MISC_PUBLIC/apd_webviews.pdf",
+    "anchor": "Top 50 Web Views",
+    "name": "apd_webviews.pdf",
+    "score": 0.0
+   },
+   {
+    "url": "https://armypubs.army.mil/ProductMaps/epubs/Misc/MISC_CAC/MISC_PCO_FMO_LIST.pdf",
+    "anchor": "PC/PCO/FMO/EPCO Directory (CAC required)",
+    "name": "MISC_PCO_FMO_LIST.pdf",
+    "score": 0.0
+   }
+  ]
+ },
+ "F0434": {
+  "page": "https://www.osha.gov/respiratory-protection",
+  "capture": "20260921005040",
+  "status": "accepted",
+  "linkset": "fdac4dd79b3c",
+  "links": 6,
+  "file": "https://www.osha.gov/sites/default/files/publications/3384small-entity-for-respiratory-protection-standard-rev.pdf",
+  "why": "score 16.0 vs 15.0",
+  "candidates": [
+   {
+    "url": "https://www.osha.gov/sites/default/files/publications/3384small-entity-for-respiratory-protection-standard-rev.pdf",
+    "anchor": "Small Entity Compliance Guide for the Respiratory Protection Standard",
+    "name": "3384small-entity-for-respiratory-protection-standard-rev.pdf",
+    "score": 16.0
+   },
+   {
+    "url": "https://www.osha.gov/sites/default/files/publications/OSHA4015.pdf",
+    "anchor": "Seven Steps to Correctly Wear a Respirator at Work.",
+    "name": "OSHA4015.pdf",
+    "score": 15.0
+   },
+   {
+    "url": "https://www.osha.gov/sites/default/files/respiratory-protection-covid19-compliance.pdf",
+    "anchor": "Understanding Compliance with OSHA's Respiratory Protection Standard During the Coronavirus Disease 2019 (COVID-19) Pand",
+    "name": "respiratory-protection-covid19-compliance.pdf",
+    "score": 5.0
+   },
+   {
+    "url": "https://www.osha.gov/sites/default/files/publications/OSHA3767.pdf",
+    "anchor": "Hospital Respiratory Protection Program Toolkit: Resources for Respirator Program Administrators",
+    "name": "OSHA3767.pdf",
+    "score": 3.0
+   },
+   {
+    "url": "https://www.osha.gov/sites/default/files/publications/osha2254.pdf",
+    "anchor": "Training Requirements by Standard",
+    "name": "osha2254.pdf",
+    "score": 1.0
+   }
+  ],
+  "live": {
+   "linkset": "a09e1f6f4881",
+   "links": 5,
+   "checked": "2026-12-03"
+  },
+  "same": false
+ },
+ "F0436": {
+  "page": "https://www.osha.gov/publications/bytype/quickcards",
+  "capture": "20260825055018",
+  "status": "unclear",
+  "linkset": "9416c3803cf9",
+  "links": 153,
+  "candidates": [
+   {
+    "url": "https://www.osha.gov/sites/default/files/publications/OSHA-AMPUTATIONS.pdf",
+    "anchor": "PDF",
+    "name": "OSHA-AMPUTATIONS.pdf",
+    "score": 6.0
+   },
+   {
+    "url": "https://www.osha.gov/sites/default/files/publications/OSHA-AMPUTATIONS-SP.pdf",
+    "anchor": "PDF",
+    "name": "OSHA-AMPUTATIONS-SP.pdf",
+    "score": 6.0
+   },
+   {
+    "url": "https://www.osha.gov/sites/default/files/publications/AVIAN_FLU_ANIMAL_HANDLERS.pdf",
+    "anchor": "PDF",
+    "name": "AVIAN_FLU_ANIMAL_HANDLERS.pdf",
+    "score": 5.0
+   },
+   {
+    "url": "https://www.osha.gov/sites/default/files/publications/AVIAN_FLU_ANIMAL_HANDLERS_SP.pdf",
+    "anchor": "PDF",
+    "name": "AVIAN_FLU_ANIMAL_HANDLERS_SP.pdf",
+    "score": 5.0
+   },
+   {
+    "url": "https://www.osha.gov/sites/default/files/publications/OSHA_3674.pdf",
+    "anchor": "PDF",
+    "name": "OSHA_3674.pdf",
+    "score": 5.0
+   }
+  ]
+ },
+ "F0437": {
+  "page": "https://www.phmsa.dot.gov/training/hazmat/erg/emergency-response-guidebook-erg",
+  "capture": "20261129062538",
+  "status": "accepted",
+  "linkset": "0395408995cd",
+  "links": 3,
+  "file": "https://www.phmsa.dot.gov/training/hazmat/erg/erg2024-pdf-accessible-english",
+  "why": "score 5.0 vs 3.0",
+  "candidates": [
+   {
+    "url": "https://www.phmsa.dot.gov/training/hazmat/erg/erg2024-pdf-accessible-english",
+    "anchor": "ERG2024 PDF – Accessible (English)",
+    "name": "erg2024-pdf-accessible-english",
+    "score": 5.0
+   },
+   {
+    "url": "https://www.phmsa.dot.gov/training/hazmat/erg/gmu2024-pdf-accessible-francais",
+    "anchor": "GMU2024 PDF – Accessible (Français)",
+    "name": "gmu2024-pdf-accessible-francais",
+    "score": 3.0
+   },
+   {
+    "url": "https://www.phmsa.dot.gov/training/hazmat/erg/gre2024-pdf-accesible-espanol",
+    "anchor": "GRE2024 PDF – Accesible (Español)",
+    "name": "gre2024-pdf-accesible-espanol",
+    "score": 3.0
+   }
+  ],
+  "live": {
+   "linkset": "0395408995cd",
+   "links": 3,
+   "checked": "2026-12-03"
+  },
+  "same": true
+ },
+ "F0444": {
+  "page": "https://www.phmsa.dot.gov/training/hazmat/dot-chart-17-markings-labeling-and-placarding-guide",
+  "capture": "20261021234916",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0448": {
+  "page": "https://www.nrcs.usda.gov/resources/guides-and-instructions/technical-references-for-soils",
+  "capture": "20260907225348",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0453": {
+  "page": "https://www.nrcs.usda.gov/resources/guides-and-instructions/keys-to-soil-taxonomy",
+  "capture": "20261202190115",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0480": {
+  "page": "https://www.aphis.usda.gov/livestock-poultry-disease/avian/defend-the-flock/resources",
+  "capture": "20261129171105",
+  "status": "accepted",
+  "linkset": "65e9ae5bc777",
+  "links": 5,
+  "file": "https://www.aphis.usda.gov/sites/default/files/avian-influenza-factsheet.pdf",
+  "why": "score 3.0 vs 1.0",
+  "candidates": [
+   {
+    "url": "https://www.aphis.usda.gov/sites/default/files/avian-influenza-factsheet.pdf",
+    "anchor": "Factsheet: Avian Influenza\n                             \n         \n                     \n                               ",
+    "name": "avian-influenza-factsheet.pdf",
+    "score": 3.0
+   },
+   {
+    "url": "https://www.aphis.usda.gov/sites/default/files/dtf-newsletter-spring-2026.pdf",
+    "anchor": "Biosecurity Bulletin\n                             \n         \n                     \n                                     ",
+    "name": "dtf-newsletter-spring-2026.pdf",
+    "score": 1.0
+   },
+   {
+    "url": "https://www.aphis.usda.gov/sites/default/files/biosecurity-education-kit_5.pdf",
+    "anchor": "Educator Kit\n                             \n         \n                     \n                                     (PDF, 1.",
+    "name": "biosecurity-education-kit_5.pdf",
+    "score": 1.0
+   },
+   {
+    "url": "https://www.aphis.usda.gov/sites/default/files/hpai-know-the-signs-poster.pdf",
+    "anchor": "Poster: Know the Signs of Illness\n                             \n         \n                     \n                        ",
+    "name": "hpai-know-the-signs-poster.pdf",
+    "score": 0.0
+   },
+   {
+    "url": "https://www.aphis.usda.gov/sites/default/files/hpai-act-now-stop-spread-poster.pdf",
+    "anchor": "Poster: Actions To Stop the Spread\n                             \n         \n                     \n                       ",
+    "name": "hpai-act-now-stop-spread-poster.pdf",
+    "score": 0.0
+   }
+  ],
+  "live": {
+   "linkset": "65e9ae5bc777",
+   "links": 5,
+   "checked": "2026-12-03"
+  },
+  "same": true
+ },
+ "F0503": {
+  "page": "https://www.usda.gov/guidance-documents/child-nutrition/fns/dietary-guidelines-americans-2025-2030-eat-real-food",
+  "status": "no-capture"
+ },
+ "F0509": {
+  "page": "https://planthardiness.ars.usda.gov/pages/map-downloads",
+  "capture": "20261121203200",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0518": {
+  "page": "https://www.fna.usda.gov/tn/fbg",
+  "capture": "20261121030228",
+  "status": "accepted",
+  "linkset": "8ead90433062",
+  "links": 1,
+  "file": "https://www.fna.usda.gov/node/14392",
+  "why": "score 2.0 vs 0",
+  "candidates": [
+   {
+    "url": "https://www.fna.usda.gov/node/14392",
+    "anchor": "Food Buying Guide PDF",
+    "name": "14392",
+    "score": 2.0
+   }
+  ],
+  "live": {
+   "linkset": "8ead90433062",
+   "links": 1,
+   "checked": "2026-12-03"
+  },
+  "same": true
+ },
+ "F0526": {
+  "page": "https://www.ams.usda.gov/grades-standards",
+  "capture": "20261121122723",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0529": {
+  "page": "https://naldc-legacy.nal.usda.gov/naldc/search.xhtml?seriesFacet=Yearbook+of+agriculture&start=0",
+  "capture": "20210511083344",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0550": {
+  "page": "https://stacks.cdc.gov/view/cdc/21748",
+  "capture": "20261119041828",
+  "status": "accepted",
+  "linkset": "9b7b7d810c84",
+  "links": 2,
+  "file": "https://stacks.cdc.gov/view/cdc/21748/cdc_21748_DS1.pdf",
+  "why": "score 10.0 vs 0.0",
+  "candidates": [
+   {
+    "url": "https://stacks.cdc.gov/view/cdc/21748/cdc_21748_DS1.pdf",
+    "anchor": "https://stacks.cdc.gov/view/cdc/21748/cdc_21748_DS1.pdf",
+    "name": "cdc_21748_DS1.pdf",
+    "score": 10.0
+   },
+   {
+    "url": "https://www.whitehouse.gov/wp-content/uploads/legacy_drupal_files/omb/memoranda/2017/m-17-06.pdf",
+    "anchor": "Website Disclaimers",
+    "name": "m-17-06.pdf",
+    "score": 0.0
+   }
+  ],
+  "live": {
+   "linkset": "9b7b7d810c84",
+   "links": 2,
+   "checked": "2026-12-03"
+  },
+  "same": true
+ },
+ "F0574": {
+  "page": "https://ncc.navfac.navy.mil/",
+  "capture": "20260807214421",
+  "status": "no-source-page",
+  "linkset": "62eb368dd652",
+  "links": 7
+ },
+ "F0575": {
+  "page": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=100671",
+  "capture": "20241104111823",
+  "status": "accepted",
+  "linkset": "84dbe67cdc0c",
+  "links": 5,
+  "file": "https://armypubs.army.mil/epubs/DR_pubs/DR_b/NOCASE-TM_3-34.85-000-WEB-0.pdf",
+  "why": "score 9.0 vs 0.0",
+  "candidates": [
+   {
+    "url": "https://armypubs.army.mil/epubs/DR_pubs/DR_b/NOCASE-TM_3-34.85-000-WEB-0.pdf",
+    "anchor": "PDF",
+    "name": "NOCASE-TM_3-34.85-000-WEB-0.pdf",
+    "score": 9.0
+   },
+   {
+    "url": "https://oaacustomer.army.mil/cac/docs/PG/HQDAFORM43.pdf",
+    "anchor": "HQDA Form 43 (Only Works If Downloaded)",
+    "name": "HQDAFORM43.pdf",
+    "score": 0.0
+   },
+   {
+    "url": "https://armypubs.army.mil/epubs/Misc/MISC_CAC/admin_pubStatus.pdf",
+    "anchor": "FY Publication Status Report (CAC required)",
+    "name": "admin_pubStatus.pdf",
+    "score": 0.0
+   },
+   {
+    "url": "https://armypubs.army.mil/epubs/Misc/MISC_PUBLIC/apd_webviews.pdf",
+    "anchor": "Top 50 Web Views",
+    "name": "apd_webviews.pdf",
+    "score": 0.0
+   },
+   {
+    "url": "https://armypubs.army.mil/ProductMaps/epubs/Misc/MISC_CAC/MISC_PCO_FMO_LIST.pdf",
+    "anchor": "PC/PCO/FMO/EPCO Directory (CAC required)",
+    "name": "MISC_PCO_FMO_LIST.pdf",
+    "score": 0.0
+   }
+  ]
+ },
+ "F0580": {
+  "page": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1004480",
+  "capture": "20241103153901",
+  "status": "accepted",
+  "linkset": "59ee30a8b8b0",
+  "links": 5,
+  "file": "https://armypubs.army.mil/epubs/DR_pubs/DR_d/ARN8225-ATP_3-37.34-000-WEB-2.pdf",
+  "why": "score 4.0 vs 0.0",
+  "candidates": [
+   {
+    "url": "https://armypubs.army.mil/epubs/DR_pubs/DR_d/ARN8225-ATP_3-37.34-000-WEB-2.pdf",
+    "anchor": "PDF",
+    "name": "ARN8225-ATP_3-37.34-000-WEB-2.pdf",
+    "score": 4.0
+   },
+   {
+    "url": "https://oaacustomer.army.mil/cac/docs/PG/HQDAFORM43.pdf",
+    "anchor": "HQDA Form 43 (Only Works If Downloaded)",
+    "name": "HQDAFORM43.pdf",
+    "score": 0.0
+   },
+   {
+    "url": "https://armypubs.army.mil/epubs/Misc/MISC_CAC/admin_pubStatus.pdf",
+    "anchor": "FY Publication Status Report (CAC required)",
+    "name": "admin_pubStatus.pdf",
+    "score": 0.0
+   },
+   {
+    "url": "https://armypubs.army.mil/epubs/Misc/MISC_PUBLIC/apd_webviews.pdf",
+    "anchor": "Top 50 Web Views",
+    "name": "apd_webviews.pdf",
+    "score": 0.0
+   },
+   {
+    "url": "https://armypubs.army.mil/ProductMaps/epubs/Misc/MISC_CAC/MISC_PCO_FMO_LIST.pdf",
+    "anchor": "PC/PCO/FMO/EPCO Directory (CAC required)",
+    "name": "MISC_PCO_FMO_LIST.pdf",
+    "score": 0.0
+   }
+  ]
+ },
+ "F0581": {
+  "page": "https://www.fema.gov/emergency-managers/risk-management/building-science/publications?name=320",
+  "status": "no-capture"
+ },
+ "F0582": {
+  "page": "https://www.fema.gov/emergency-managers/risk-management/building-science/publications?name=361",
+  "status": "no-capture"
+ },
+ "F0583": {
+  "page": "https://www.fema.gov/emergency-managers/risk-management/building-science/publications?name=232",
+  "status": "no-capture"
+ },
+ "F0584": {
+  "page": "https://www.fema.gov/emergency-managers/risk-management/building-science/publications?name=499",
+  "capture": "20240509003335",
+  "status": "unclear",
+  "linkset": "c6b3ee43b461",
+  "links": 4,
+  "candidates": [
+   {
+    "url": "https://www.fema.gov/sites/default/files/2020-07/fema499_flyer_052219.pdf",
+    "anchor": "Download File",
+    "name": "fema499_flyer_052219.pdf",
+    "score": 3.0
+   },
+   {
+    "url": "https://www.fema.gov/sites/default/files/documents/fema_499_flyer_052219.pdf",
+    "anchor": "Download File",
+    "name": "fema_499_flyer_052219.pdf",
+    "score": 3.0
+   },
+   {
+    "url": "https://www.fema.gov/sites/default/files/documents/fema499_2010_edition_spanish.pdf",
+    "anchor": "Download File",
+    "name": "fema499_2010_edition_spanish.pdf",
+    "score": 3.0
+   },
+   {
+    "url": "https://www.fema.gov/sites/default/files/2020-08/fema499_2010_edition.pdf",
+    "anchor": "Download File",
+    "name": "fema499_2010_edition.pdf",
+    "score": 3.0
+   }
+  ]
+ },
+ "F0585": {
+  "page": "https://www.fema.gov/emergency-managers/risk-management/building-science/publications?name=P-55",
+  "status": "no-capture"
+ },
+ "F0587": {
+  "page": "https://www.fema.gov/emergency-managers/risk-management/building-science/publications?name=wildfire",
+  "status": "no-capture"
+ },
+ "F0631": {
+  "page": "https://armypubs.army.mil/ProductMaps/PubForm/TC.aspx",
+  "capture": "20260407094459",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0643": {
+  "page": "https://www.netc.navy.mil/Resources/NETC-Directives/NETC-NAVEDTRA-Manuals/",
+  "capture": "20260821115222",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0651": {
+  "page": "https://www.netc.navy.mil/Resources/NETC-Directives/NETC-NAVEDTRA-Manuals/",
+  "capture": "20260821115222",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0676": {
+  "page": "https://www.cisa.gov/safecom/field-operations-guides",
+  "capture": "20260816041538",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0678": {
+  "page": "https://www.cisa.gov/safecom/field-operations-guides",
+  "capture": "20260816041538",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0696": {
+  "page": "https://eric.ed.gov/?id=ED241755",
+  "capture": "20260120130201",
+  "status": "accepted",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "file": "https://files.eric.ed.gov/fulltext/ED241755.pdf",
+  "why": "ERIC's full-text address for the record"
+ },
+ "F0719": {
+  "page": "https://oaktrust.library.tamu.edu/server/api/core/bitstreams/4411bff0-f7c4-4b65-8fb0-977beb7fcafa/content",
+  "status": "no-capture"
+ },
+ "F0742": {
+  "page": "https://www.osha.gov/trenching-excavation",
+  "capture": "20261203015240",
+  "status": "unclear",
+  "linkset": "f64368fad2a8",
+  "links": 11,
+  "candidates": [
+   {
+    "url": "https://www.osha.gov/sites/default/files/publications/OSHA3974.pdf",
+    "anchor": "Trenching Safety – 5 Things You Should Know to Stay Safe",
+    "name": "OSHA3974.pdf",
+    "score": 1.0
+   },
+   {
+    "url": "https://www.osha.gov/sites/default/files/TrenchingSafetyResources.pdf",
+    "anchor": "Trenching Safety Resources",
+    "name": "TrenchingSafetyResources.pdf",
+    "score": 1.0
+   },
+   {
+    "url": "https://www.osha.gov/sites/default/files/publications/osha2254.pdf",
+    "anchor": "Training Requirements by Standard",
+    "name": "osha2254.pdf",
+    "score": 0.0
+   },
+   {
+    "url": "https://www.osha.gov/sites/default/files/publications/OSHA3971.pdf",
+    "anchor": "Trench Collapses Can Be Deadly",
+    "name": "OSHA3971.pdf",
+    "score": 0.0
+   },
+   {
+    "url": "https://www.osha.gov/sites/default/files/publications/3215_trench_poster_eng.pdf",
+    "anchor": "Protect Workers in Trenches",
+    "name": "3215_trench_poster_eng.pdf",
+    "score": 0.0
+   }
+  ]
+ },
+ "F0745": {
+  "page": "https://www.cdc.gov/niosh/docs/2007-122/",
+  "capture": "20261118182507",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0751": {
+  "page": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=103749",
+  "capture": "20241105104404",
+  "status": "accepted",
+  "linkset": "facb98bc1a20",
+  "links": 5,
+  "file": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/NOCASE-TC_3-25.26-000-WEB-0.pdf",
+  "why": "score 9.0 vs 0.0",
+  "candidates": [
+   {
+    "url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/NOCASE-TC_3-25.26-000-WEB-0.pdf",
+    "anchor": "PDF",
+    "name": "NOCASE-TC_3-25.26-000-WEB-0.pdf",
+    "score": 9.0
+   },
+   {
+    "url": "https://oaacustomer.army.mil/cac/docs/PG/HQDAFORM43.pdf",
+    "anchor": "HQDA Form 43 (Only Works If Downloaded)",
+    "name": "HQDAFORM43.pdf",
+    "score": 0.0
+   },
+   {
+    "url": "https://armypubs.army.mil/epubs/Misc/MISC_CAC/admin_pubStatus.pdf",
+    "anchor": "FY Publication Status Report (CAC required)",
+    "name": "admin_pubStatus.pdf",
+    "score": 0.0
+   },
+   {
+    "url": "https://armypubs.army.mil/epubs/Misc/MISC_PUBLIC/apd_webviews.pdf",
+    "anchor": "Top 50 Web Views",
+    "name": "apd_webviews.pdf",
+    "score": 0.0
+   },
+   {
+    "url": "https://armypubs.army.mil/ProductMaps/epubs/Misc/MISC_CAC/MISC_PCO_FMO_LIST.pdf",
+    "anchor": "PC/PCO/FMO/EPCO Directory (CAC required)",
+    "name": "MISC_PCO_FMO_LIST.pdf",
+    "score": 0.0
+   }
+  ]
+ },
+ "F0764": {
+  "page": "https://www.navcen.uscg.gov/navigation-rules-amalgamated",
+  "capture": "20261019183007",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0776": {
+  "page": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation",
+  "capture": "20261201145010",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0777": {
+  "page": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/airplane_handbook",
+  "capture": "20261201145028",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0778": {
+  "page": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation",
+  "capture": "20261201145010",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0779": {
+  "page": "https://www.faa.gov/regulationspolicies/handbooksmanuals/aviation/faa-h-8083-28-aviation-weather-handbook",
+  "status": "no-capture"
+ },
+ "F0780": {
+  "page": "https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentID/99861",
+  "capture": "20261117051250",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0781": {
+  "page": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1028563",
+  "capture": "20241105012853",
+  "status": "accepted",
+  "linkset": "e918244ce1ba",
+  "links": 5,
+  "file": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/ARN40446-ATP_3-18.13-000-WEB-1.pdf",
+  "why": "score 19.0 vs 0.0",
+  "candidates": [
+   {
+    "url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/ARN40446-ATP_3-18.13-000-WEB-1.pdf",
+    "anchor": "PDF",
+    "name": "ARN40446-ATP_3-18.13-000-WEB-1.pdf",
+    "score": 19.0
+   },
+   {
+    "url": "https://oaacustomer.army.mil/cac/docs/PG/HQDAFORM43.pdf",
+    "anchor": "HQDA Form 43 (Only Works If Downloaded)",
+    "name": "HQDAFORM43.pdf",
+    "score": 0.0
+   },
+   {
+    "url": "https://armypubs.army.mil/epubs/Misc/MISC_CAC/admin_pubStatus.pdf",
+    "anchor": "FY Publication Status Report (CAC required)",
+    "name": "admin_pubStatus.pdf",
+    "score": 0.0
+   },
+   {
+    "url": "https://armypubs.army.mil/epubs/Misc/MISC_PUBLIC/apd_webviews.pdf",
+    "anchor": "Top 50 Web Views",
+    "name": "apd_webviews.pdf",
+    "score": 0.0
+   },
+   {
+    "url": "https://armypubs.army.mil/ProductMaps/epubs/Misc/MISC_CAC/MISC_PCO_FMO_LIST.pdf",
+    "anchor": "PC/PCO/FMO/EPCO Directory (CAC required)",
+    "name": "MISC_PCO_FMO_LIST.pdf",
+    "score": 0.0
+   }
+  ]
+ },
+ "F0787": {
+  "page": "https://www.navcen.uscg.gov/light-list-annual-publication",
+  "capture": "20261004191006",
+  "status": "accepted",
+  "linkset": "226451844258",
+  "links": 9,
+  "file": "https://www.navcen.uscg.gov/sites/default/files/pdf/lightLists/LightList_V1_2025.pdf",
+  "why": "score 10.0 vs 4.0",
+  "candidates": [
+   {
+    "url": "https://www.navcen.uscg.gov/sites/default/files/pdf/lightLists/LightList_V1_2025.pdf",
+    "anchor": "Northeast District - Volume I",
+    "name": "LightList_V1_2025.pdf",
+    "score": 10.0
+   },
+   {
+    "url": "https://www.navcen.uscg.gov/sites/default/files/pdf/lightLists/ATON%20Plates.pdf",
+    "anchor": "Color Aids to Navigation Insert",
+    "name": "ATON Plates.pdf",
+    "score": 4.0
+   },
+   {
+    "url": "https://www.uscgboating.org/images/486.PDF",
+    "anchor": "U.S. Aids to Navigation System - What You Need to Know About the Markers on the Water",
+    "name": "486.PDF",
+    "score": 3.0
+   },
+   {
+    "url": "https://www.navcen.uscg.gov/sites/default/files/pdf/lightLists/LightList_V2_2025.pdf",
+    "anchor": "East District - Volume II",
+    "name": "LightList_V2_2025.pdf",
+    "score": 0.0
+   },
+   {
+    "url": "https://www.navcen.uscg.gov/sites/default/files/pdf/lightLists/LightList_V3_2025.pdf",
+    "anchor": "Southeast District - Volume III",
+    "name": "LightList_V3_2025.pdf",
+    "score": 0.0
+   }
+  ],
+  "live": {
+   "linkset": "660ee834d39a",
+   "links": 9,
+   "checked": "2026-12-03"
+  },
+  "same": false
+ },
+ "F0789": {
+  "page": "https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/",
+  "capture": "20261123191819",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0798": {
+  "page": "https://www.noaa.gov/jetstream/appendix/downloads",
+  "capture": "20261026142542",
+  "status": "accepted",
+  "linkset": "dc56f5ed619e",
+  "links": 17,
+  "file": "https://www.noaa.gov/sites/default/files/2023-06/space_weather_poster.pdf",
+  "why": "score 3.0 vs 1.0",
+  "candidates": [
+   {
+    "url": "https://www.noaa.gov/sites/default/files/2023-06/space_weather_poster.pdf",
+    "anchor": "Space Weather (11x17\")",
+    "name": "space_weather_poster.pdf",
+    "score": 3.0
+   },
+   {
+    "url": "https://www.noaa.gov/sites/default/files/2022-10/katrina_poster.pdf",
+    "anchor": "27\"x40\" Hurricane Katrina Poster",
+    "name": "katrina_poster.pdf",
+    "score": 1.0
+   },
+   {
+    "url": "https://www.noaa.gov/sites/default/files/2022-10/rita_poster.pdf",
+    "anchor": "27\"x40\" Hurricane Rita Poster",
+    "name": "rita_poster.pdf",
+    "score": 1.0
+   },
+   {
+    "url": "https://www.noaa.gov/sites/default/files/2022-10/harvey_poster.pdf",
+    "anchor": "27\"x40\" Hurricane Harvey Poster",
+    "name": "harvey_poster.pdf",
+    "score": 1.0
+   },
+   {
+    "url": "https://www.noaa.gov/sites/default/files/2022-10/irma_poster.pdf",
+    "anchor": "27\"x40\" Hurricane Irma Poster",
+    "name": "irma_poster.pdf",
+    "score": 1.0
+   }
+  ],
+  "live": {
+   "linkset": "dc56f5ed619e",
+   "links": 17,
+   "checked": "2026-12-03"
+  },
+  "same": true
+ },
+ "F0803": {
+  "page": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation",
+  "capture": "20261201145010",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0834": {
+  "page": "https://www.gao.gov/products/nsiad-86-62",
+  "capture": "20250829062612",
+  "status": "accepted",
+  "linkset": "83d50d503b65",
+  "links": 1,
+  "file": "https://www.gao.gov/assets/nsiad-86-62.pdf",
+  "why": "score 15.0 vs 0",
+  "candidates": [
+   {
+    "url": "https://www.gao.gov/assets/nsiad-86-62.pdf",
+    "anchor": "Full Report (60 pages)",
+    "name": "nsiad-86-62.pdf",
+    "score": 15.0
+   }
+  ],
+  "live": {
+   "linkset": "83d50d503b65",
+   "links": 1,
+   "checked": "2026-12-03"
+  },
+  "same": true
+ },
+ "F0839": {
+  "page": "https://www.usgs.gov/centers/national-minerals-information-center/mineral-commodity-summaries",
+  "capture": "20261201212034",
+  "status": "unclear",
+  "linkset": "1cc68d9154b1",
+  "links": 55,
+  "candidates": [
+   {
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf",
+    "anchor": "2026",
+    "name": "mcs2026.pdf",
+    "score": 1.0
+   },
+   {
+    "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/atoms/files/mcs-1996ocr.pdf",
+    "anchor": "1996",
+    "name": "mcs-1996ocr.pdf",
+    "score": 0.0
+   },
+   {
+    "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/atoms/files/mcs-1997ocr.pdf",
+    "anchor": "1997",
+    "name": "mcs-1997ocr.pdf",
+    "score": 0.0
+   },
+   {
+    "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/atoms/files/mcs-1998ocr.pdf",
+    "anchor": "1998",
+    "name": "mcs-1998ocr.pdf",
+    "score": 0.0
+   },
+   {
+    "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/atoms/files/mcs-1999ocr.pdf",
+    "anchor": "1999",
+    "name": "mcs-1999ocr.pdf",
+    "score": 0.0
+   }
+  ]
+ },
+ "F0840": {
+  "page": "https://www.usgs.gov/mission-areas/water-resources/science/national-field-manual-collection-water-quality-data-nfm",
+  "capture": "20261129094314",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0857": {
+  "page": "https://www.uscis.gov/citizenship/resources-for-educational-programs",
+  "capture": "20261124200712",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0863": {
+  "page": "https://www.cdc.gov/act-early/resources/milestones-checklist-by-age.html",
+  "capture": "20261118015848",
+  "status": "unclear",
+  "linkset": "fd58ead71e2e",
+  "links": 24,
+  "candidates": [
+   {
+    "url": "https://www.cdc.gov/act-early/media/pdfs/2025/05/Eng.-2-months-Milestone-Moments-Checklist-2021-P.pdf",
+    "anchor": "2 Month Checklist",
+    "name": "Eng.-2-months-Milestone-Moments-Checklist-2021-P.pdf",
+    "score": 3.0
+   },
+   {
+    "url": "https://www.cdc.gov/act-early/media/pdfs/2025/05/Eng.-4-months-Milestone-Moments-Checklist-2021-P.pdf",
+    "anchor": "4 Month Checklist",
+    "name": "Eng.-4-months-Milestone-Moments-Checklist-2021-P.pdf",
+    "score": 3.0
+   },
+   {
+    "url": "https://www.cdc.gov/act-early/media/pdfs/2025/05/Eng.-6-months-Milestone-Moments-Checklist-2021-P_1.pdf",
+    "anchor": "6 Month Checklist",
+    "name": "Eng.-6-months-Milestone-Moments-Checklist-2021-P_1.pdf",
+    "score": 3.0
+   },
+   {
+    "url": "https://www.cdc.gov/act-early/media/pdfs/2025/05/Eng.-9-months-Milestone-Moments-Checklist-2021-P.pdf",
+    "anchor": "9 Month Checklist",
+    "name": "Eng.-9-months-Milestone-Moments-Checklist-2021-P.pdf",
+    "score": 3.0
+   },
+   {
+    "url": "https://www.cdc.gov/act-early/media/pdfs/2025/05/Eng.-12-months-Milestone-Moments-Checklist-2021-P.pdf",
+    "anchor": "12 Month Checklist",
+    "name": "Eng.-12-months-Milestone-Moments-Checklist-2021-P.pdf",
+    "score": 3.0
+   }
+  ]
+ },
+ "F0864": {
+  "page": "https://headstart.gov/school-readiness/article/head-start-early-learning-outcomes-framework",
+  "capture": "20260718002515",
+  "status": "accepted",
+  "linkset": "7f9b4b32229c",
+  "links": 2,
+  "file": "https://headstart.gov/sites/default/files/pdf/elof-getting-started.pdf",
+  "why": "score 17.0 vs 17.0",
+  "candidates": [
+   {
+    "url": "https://headstart.gov/sites/default/files/pdf/elof-getting-started.pdf",
+    "anchor": "Getting Started with the Head Start Early Learning Outcomes Framework",
+    "name": "elof-getting-started.pdf",
+    "score": 17.0
+   },
+   {
+    "url": "https://headstart.gov/sites/default/files/pdf/elof-ohs-framework.pdf",
+    "anchor": "Head Start Early Learning Outcomes Framework",
+    "name": "elof-ohs-framework.pdf",
+    "score": 17.0
+   }
+  ],
+  "live": {
+   "linkset": "7f9b4b32229c",
+   "links": 2,
+   "checked": "2026-12-03"
+  },
+  "same": true
+ },
+ "F0865": {
+  "page": "https://www2.ed.gov/parents/academic/help/hyc.html",
+  "status": "no-capture"
+ },
+ "F0874": {
+  "page": "https://www.courses.netc.navy.mil/index.htm",
+  "status": "no-capture"
+ },
+ "F0876": {
+  "page": "https://eric.ed.gov/?id=ED095022",
+  "status": "no-capture"
+ },
+ "F0882": {
+  "page": "https://www.cdc.gov/niosh/docs/2007-107/default.html",
+  "capture": "20261118011535",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0883": {
+  "page": "https://www.osha.gov/laboratories",
+  "capture": "20260807221229",
+  "status": "accepted",
+  "linkset": "6fb621d4b559",
+  "links": 15,
+  "file": "https://www.osha.gov/sites/default/files/publications/OSHA3404laboratory-safety-guidance.pdf",
+  "why": "score 18.0 vs 2.0",
+  "candidates": [
+   {
+    "url": "https://www.osha.gov/sites/default/files/publications/OSHA3404laboratory-safety-guidance.pdf",
+    "anchor": "Laboratory Safety Guidance",
+    "name": "OSHA3404laboratory-safety-guidance.pdf",
+    "score": 18.0
+   },
+   {
+    "url": "https://www.osha.gov/sites/default/files/publications/OSHAfactsheet-laboratory-safety-osha-lab-standard.pdf",
+    "anchor": "Laboratory Safety – OSHA Laboratory Standard",
+    "name": "OSHAfactsheet-laboratory-safety-osha-lab-standard.pdf",
+    "score": 2.0
+   },
+   {
+    "url": "https://www.osha.gov/sites/default/files/publications/OSHAfactsheet-laboratory-safety-chemical-hygiene-plan.pdf",
+    "anchor": "Laboratory Safety – Chemical Hygiene Plan",
+    "name": "OSHAfactsheet-laboratory-safety-chemical-hygiene-plan.pdf",
+    "score": 2.0
+   },
+   {
+    "url": "https://www.osha.gov/sites/default/files/publications/OSHAquickfacts-lab-safety-labeling-chemical-transfer.pdf",
+    "anchor": "Laboratory Safety – Labeling and Transfer of Chemicals",
+    "name": "OSHAquickfacts-lab-safety-labeling-chemical-transfer.pdf",
+    "score": 2.0
+   },
+   {
+    "url": "https://www.osha.gov/sites/default/files/publications/OSHAquickfacts-lab-safety-chemical-fume-hoods.pdf",
+    "anchor": "Laboratory Safety – Chemical Fume Hoods",
+    "name": "OSHAquickfacts-lab-safety-chemical-fume-hoods.pdf",
+    "score": 2.0
+   }
+  ],
+  "live": {
+   "linkset": "6fb621d4b559",
+   "links": 15,
+   "checked": "2026-12-03"
+  },
+  "same": true
+ },
+ "F0929": {
+  "page": "https://www.uscis.gov/citizenship/find-study-materials-and-resources/study-for-the-test",
+  "capture": "20261130064331",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0930": {
+  "page": "https://dos.ny.gov/local-government-handbook-0",
+  "status": "no-capture"
+ },
+ "F0939": {
+  "page": "https://www.fema.gov/emergency-managers/nims/components",
+  "capture": "20261127020752",
+  "status": "accepted",
+  "linkset": "a228dfe97b3f",
+  "links": 6,
+  "file": "https://www.fema.gov/sites/default/files/documents/fema_eoc-quick-reference_guide.pdf",
+  "why": "score 12.0 vs 1.0",
+  "candidates": [
+   {
+    "url": "https://www.fema.gov/sites/default/files/documents/fema_eoc-quick-reference_guide.pdf",
+    "anchor": "Download the EOC Quick Reference Guide",
+    "name": "fema_eoc-quick-reference_guide.pdf",
+    "score": 12.0
+   },
+   {
+    "url": "https://www.fema.gov/sites/default/files/2020-07/fema_nims_doctrine-2017.pdf",
+    "anchor": "National Incident Management System Doctrine",
+    "name": "fema_nims_doctrine-2017.pdf",
+    "score": 1.0
+   },
+   {
+    "url": "https://www.fema.gov/sites/default/files/documents/fema_nims-guideline-for-mutual-aid.pdf",
+    "anchor": "NIMS Guideline for Mutual Aid",
+    "name": "fema_nims-guideline-for-mutual-aid.pdf",
+    "score": 1.0
+   },
+   {
+    "url": "https://www.fema.gov/sites/default/files/documents/fema_eoc-references-resources-tool_factsheet.pdf",
+    "anchor": "Reference and Resources",
+    "name": "fema_eoc-references-resources-tool_factsheet.pdf",
+    "score": 1.0
+   },
+   {
+    "url": "https://www.fema.gov/sites/default/files/documents/fema_ict-functional-guidance.pdf",
+    "anchor": "Information and Communications Technology (ICT) Functional Guidance",
+    "name": "fema_ict-functional-guidance.pdf",
+    "score": 0.0
+   }
+  ],
+  "live": {
+   "linkset": "a228dfe97b3f",
+   "links": 6,
+   "checked": "2026-12-03"
+  },
+  "same": true
+ },
+ "F0940": {
+  "page": "https://www.fema.gov/emergency-managers/nims/components",
+  "capture": "20261127020752",
+  "status": "accepted",
+  "linkset": "a228dfe97b3f",
+  "links": 6,
+  "file": "https://www.fema.gov/sites/default/files/documents/fema_nims-guideline-for-mutual-aid.pdf",
+  "why": "score 14.0 vs 1.0",
+  "candidates": [
+   {
+    "url": "https://www.fema.gov/sites/default/files/documents/fema_nims-guideline-for-mutual-aid.pdf",
+    "anchor": "NIMS Guideline for Mutual Aid",
+    "name": "fema_nims-guideline-for-mutual-aid.pdf",
+    "score": 14.0
+   },
+   {
+    "url": "https://www.fema.gov/sites/default/files/2020-07/fema_nims_doctrine-2017.pdf",
+    "anchor": "National Incident Management System Doctrine",
+    "name": "fema_nims_doctrine-2017.pdf",
+    "score": 1.0
+   },
+   {
+    "url": "https://www.fema.gov/sites/default/files/documents/fema_ict-functional-guidance.pdf",
+    "anchor": "Information and Communications Technology (ICT) Functional Guidance",
+    "name": "fema_ict-functional-guidance.pdf",
+    "score": 0.0
+   },
+   {
+    "url": "https://www.fema.gov/sites/default/files/documents/fema_eoc-references-resources-tool_factsheet.pdf",
+    "anchor": "Reference and Resources",
+    "name": "fema_eoc-references-resources-tool_factsheet.pdf",
+    "score": 0.0
+   },
+   {
+    "url": "https://www.fema.gov/sites/default/files/documents/fema_incident-action-planning-process.pdf",
+    "anchor": "Download the Incident Action Planning Process",
+    "name": "fema_incident-action-planning-process.pdf",
+    "score": 0.0
+   }
+  ],
+  "live": {
+   "linkset": "a228dfe97b3f",
+   "links": 6,
+   "checked": "2026-12-03"
+  },
+  "same": true
+ },
+ "F0957": {
+  "page": "https://ogc.osd.mil/Law-of-War/Practice-Documents/",
+  "capture": "20260722193759",
+  "status": "accepted",
+  "linkset": "e4696beac797",
+  "links": 38,
+  "file": "https://ogc.osd.mil/Portals/99/Law%20of%20War%202023/DOD-LAW-OF-WAR-MANUAL-JUNE-2015-UPDATED-JULY%202023.pdf?ver=Qbxamfouw4znu1I7DVMcsw%3d%3d",
+  "why": "score 3.0 vs 2.0",
+  "candidates": [
+   {
+    "url": "https://ogc.osd.mil/Portals/99/Law%20of%20War%202023/DOD-LAW-OF-WAR-MANUAL-JUNE-2015-UPDATED-JULY%202023.pdf?ver=Qbxamfouw4znu1I7DVMcsw%3d%3d",
+    "anchor": "Department of Defense Law of War Manual (June 2015, updated July 2023)",
+    "name": "DOD-LAW-OF-WAR-MANUAL-JUNE-2015-UPDATED-JULY 2023.pdf",
+    "score": 3.0
+   },
+   {
+    "url": "https://ogc.osd.mil/Portals/99/Law of War 2023/DOD-LAW-OF-WAR-MANUAL-JUNE-2015-UPDATED-JULY 2023.pdf?ver=Qbxamfouw4znu1I7DVMcsw%3d%3d",
+    "anchor": "Law of War",
+    "name": "DOD-LAW-OF-WAR-MANUAL-JUNE-2015-UPDATED-JULY 2023.pdf",
+    "score": 2.0
+   },
+   {
+    "url": "https://ogc.osd.mil/Portals/99/Law of War/Practice Documents/DoD GC Ney Aug 6 2020 memo - brief overview of the law of war.pdf?ver=Yz2LvulUoSfw6bdcFHOVkA%3d%3d",
+    "anchor": "Brief Overview of the Law of War, July 2, 2020",
+    "name": "DoD GC Ney Aug 6 2020 memo - brief overview of the law of war.pdf",
+    "score": 2.0
+   },
+   {
+    "url": "https://ogc.osd.mil/Portals/99/Law of War/Practice Documents/GC Ney - Charney lecture 2019.pdf?ver=qUbX8dwrwCwRwaQsKLdfsA%3d%3d",
+    "anchor": "Charney Lecture:  The Rule of Law in International Security Affairs: A U.S. Defense Department Perspective , Sept. 3, 20",
+    "name": "GC Ney - Charney lecture 2019.pdf",
+    "score": 2.0
+   },
+   {
+    "url": "https://ogc.osd.mil/Portals/99/Law of War/Practice Documents/GC Ney - Keynote Address to Israel Defense Forces' Third International Conference on the Law of Armed Conflict - May 28 2019.pdf?ver=-xctef4R4jHTomMKofyNBQ%3d%3d",
+    "anchor": "Keynote Address to Israel Defense Forces’ Third International Conference on the Law of Armed Conflict , May 28, 2019",
+    "name": "GC Ney - Keynote Address to Israel Defense Forces' Third International Conference on the Law of Armed Conflict - May 28 2019.pdf",
+    "score": 2.0
+   }
+  ],
+  "live": {
+   "linkset": "e4696beac797",
+   "links": 38,
+   "checked": "2026-12-03"
+  },
+  "same": true
+ },
+ "F0959": {
+  "page": "https://www.ohchr.org/en/instruments-mechanisms/instruments/protocol-additional-geneva-conventions-12-august-1949-and",
+  "capture": "20261201173837",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0960": {
+  "page": "https://www.ohchr.org/en/instruments-mechanisms/instruments/protocol-additional-geneva-conventions-12-august-1949-and-0",
+  "capture": "20261119000828",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0961": {
+  "page": "https://armypubs.army.mil/ProductMaps/PubForm/FM.aspx",
+  "capture": "20261031012923",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0970": {
+  "page": "https://armypubs.army.mil/ProductMaps/PubForm/ATP.aspx",
+  "capture": "20261012073501",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0971": {
+  "page": "https://armypubs.army.mil/ProductMaps/PubForm/ATP.aspx",
+  "capture": "20261012073501",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0983": {
+  "page": "https://www.fletc.gov/legal-resources",
+  "capture": "20250410170955",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F0997": {
+  "page": "https://www.stlouisfed.org/education",
+  "capture": "20261130125855",
+  "status": "unclear",
+  "linkset": "9dd8f75615f8",
+  "links": 1,
+  "candidates": [
+   {
+    "url": "https://www.stlouisfed.org/-/media/project/frbstl/stlouisfed/files/pdfs/banking/district-highlights/8dstatememberbankrpt.pdf",
+    "anchor": "Current State Member Banks (PDF)",
+    "name": "8dstatememberbankrpt.pdf",
+    "score": 0.0
+   }
+  ]
+ },
+ "F1000": {
+  "page": "https://www.gao.gov/greenbook",
+  "capture": "20261126151228",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F1002": {
+  "page": "https://www.nist.gov/pml/owm/publications/nist-handbooks/handbook-130-current-edition",
+  "status": "no-capture"
+ },
+ "F1005": {
+  "page": "https://www.cdc.gov/nchs/nvss/handbooks-and-guides.htm",
+  "capture": "20261119161748",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F1006": {
+  "page": "https://www.cdc.gov/nchs/nvss/handbooks-and-guides.htm",
+  "capture": "20261119161748",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F1007": {
+  "page": "https://www.cdc.gov/nchs/nvss/handbooks-and-guides.htm",
+  "capture": "20261119161748",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F1008": {
+  "page": "https://www.cdc.gov/nchs/nvss/handbooks-and-guides.htm",
+  "capture": "20261119161748",
+  "status": "no-pdf-link",
+  "linkset": "da39a3ee5e6b",
+  "links": 0,
+  "candidates": []
+ },
+ "F1029": {
+  "page": "https://www.fema.gov/emergency-managers/nims/components/nqs-supplemental-documents",
+  "capture": "20261125223306",
+  "status": "accepted",
+  "linkset": "28cc6576b623",
+  "links": 6,
+  "file": "https://www.fema.gov/sites/default/files/2020-05/fema_nims_nqs_supplemental_qualification-review_0.pdf",
+  "why": "score 3.0 vs 2.0",
+  "candidates": [
+   {
+    "url": "https://www.fema.gov/sites/default/files/2020-05/fema_nims_nqs_supplemental_qualification-review_0.pdf",
+    "anchor": "Download Document",
+    "name": "fema_nims_nqs_supplemental_qualification-review_0.pdf",
+    "score": 3.0
+   },
+   {
+    "url": "https://www.fema.gov/sites/default/files/2020-05/fema_nims_nqs_guideline_0.pdf",
+    "anchor": "Download Document",
+    "name": "fema_nims_nqs_guideline_0.pdf",
+    "score": 2.0
+   },
+   {
+    "url": "https://www.fema.gov/sites/default/files/2020-05/fema_nims_nqs_supplemental_coaches-evaluators_0.pdf",
+    "anchor": "Download Document",
+    "name": "fema_nims_nqs_supplemental_coaches-evaluators_0.pdf",
+    "score": 2.0
+   },
+   {
+    "url": "https://www.fema.gov/sites/default/files/documents/fema_nims-guideline-for-mutual-aid.pdf",
+    "anchor": "Download Document",
+    "name": "fema_nims-guideline-for-mutual-aid.pdf",
+    "score": 1.0
+   },
+   {
+    "url": "https://www.fema.gov/sites/default/files/documents/fema_nqs-implementation-objectives_faq.pdf",
+    "anchor": "Download Document",
+    "name": "fema_nqs-implementation-objectives_faq.pdf",
+    "score": 1.0
+   }
+  ],
+  "live": {
+   "linkset": "28cc6576b623",
+   "links": 6,
+   "checked": "2026-12-03"
+  },
+  "same": true
+ },
+ "F1037": {
+  "page": "https://library.samhsa.gov/product/field-manual-mental-health-and-human-service-workers-major-disasters/adm90-0537",
+  "capture": "20251208134719",
+  "status": "accepted",
+  "linkset": "c9892e21b798",
+  "links": 1,
+  "file": "https://library.samhsa.gov/sites/default/files/adm90-0537.pdf",
+  "why": "score 10.0 vs 0",
+  "candidates": [
+   {
+    "url": "https://library.samhsa.gov/sites/default/files/adm90-0537.pdf",
+    "anchor": "Manual for Mental Health and Human Service Workers",
+    "name": "adm90-0537.pdf",
+    "score": 10.0
+   }
+  ],
+  "live": {
+   "linkset": "c9892e21b798",
+   "links": 1,
+   "checked": "2026-12-03"
+  },
+  "same": true
+ },
+ "F1039": {
+  "page": "https://www.cdc.gov/nchs/nvss/instruction-manuals.htm",
+  "capture": "20261118020509",
+  "status": "unclear",
+  "linkset": "722e161b33c9",
+  "links": 149,
+  "candidates": [
+   {
+    "url": "https://www.cdc.gov/nchs/data/dvs/2c_2016.pdf",
+    "anchor": "ICD-10 ACME Decision Tables for Classifying Underlying Causes of Death, 2016. 4,424 pp.  [PDF – 5.9 MB]",
+    "name": "2c_2016.pdf",
+    "score": 8.0
+   },
+   {
+    "url": "https://www.cdc.gov/nchs/data/dvs/2c_2014.pdf",
+    "anchor": "ICD-10 ACME Decision Tables for Classifying Underlying Causes of Death, 2014. 4,361 pp.  [PDF – 15.2 MB]",
+    "name": "2c_2014.pdf",
+    "score": 8.0
+   },
+   {
+    "url": "https://www.cdc.gov/nchs/data/dvs/2c_2013.pdf",
+    "anchor": "ICD-10 ACME Decision Tables for Classifying Underlying Causes of Death, 2013. 5,377 pp.  [PDF – 11.9 MB]",
+    "name": "2c_2013.pdf",
+    "score": 8.0
+   },
+   {
+    "url": "https://www.cdc.gov/nchs/data/dvs/2011_2C_Full.pdf",
+    "anchor": "ICD-10 ACME Decision Tables for Classifying Underlying Causes of Death, 2011. 1,243 pp.  [PDF – 5.2 MB]",
+    "name": "2011_2C_Full.pdf",
+    "score": 8.0
+   },
+   {
+    "url": "https://www.cdc.gov/nchs/data/dvs/2C_2010acc.pdf",
+    "anchor": "ICD-10 ACME Decision Tables for Classifying Underlying Causes of Death, 2010. 1,234 pp.  [PDF – 4.3 MB]",
+    "name": "2C_2010acc.pdf",
+    "score": 8.0
+   }
+  ]
+ },
+ "F1040": {
+  "page": "https://www.gao.gov/yellowbook",
+  "capture": "20261201003302",
+  "status": "unclear",
+  "linkset": "23ec566b091d",
+  "links": 1,
+  "candidates": [
+   {
+    "url": "https://www.gao.gov/assets/2021-04/Performance-Audit-Discussion.pdf",
+    "anchor": "View paper",
+    "name": "Performance-Audit-Discussion.pdf",
+    "score": 0.0
+   }
+  ]
+ },
+ "F1041": {
+  "page": "https://www.army.mil/call",
+  "status": "no-capture"
+ },
+ "F0516": {
+  "page": "https://www.fsis.usda.gov/guidelines/2021-0014",
+  "capture": "20250902104438",
+  "status": "archive-error",
+  "checked": "2026-12-03"
+ }
+}

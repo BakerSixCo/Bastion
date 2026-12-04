@@ -120,7 +120,9 @@ def resolve(x, hop=0):
     return r
 
 
-def resolve_page(x):
+def resolve_page(x, got=None):
+    """got: (page url, content type, body, error) already read elsewhere (browser_check.py reads a page that refuses
+    scripts from its Internet Archive capture, then checks in the browser pane that the live page links the same files)."""
     rec = {"id": x["id"], "page": x["url"], "title": x["ti"][:160], "pub": x.get("pub") or ""}
     parts = urllib.parse.urlsplit(x["url"])
     eric = re.fullmatch(r"id=(ED\d+)", parts.query) if parts.netloc == "eric.ed.gov" else None
@@ -130,7 +132,7 @@ def resolve_page(x):
     if parts.path.strip("/") == "" and not parts.query:
         # A site's home page (e.g. F0836 at https://www.govinfo.gov/) is not the source's page: any PDF on it is chance.
         return {**rec, "status": "no-source-page"}
-    page, ctype, body, err = get(x["url"])
+    page, ctype, body, err = got or get(x["url"])
     if err:
         return {**rec, "status": "page-error", "detail": err}
     if "pdf" in ctype.lower() or body[:4] == b"%PDF":

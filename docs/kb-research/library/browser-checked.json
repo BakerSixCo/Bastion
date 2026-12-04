@@ -1,0 +1,3969 @@
+{
+ "files": [
+  {
+   "id": "C0011",
+   "url": "https://www.fema.gov/sites/default/files/2020-07/fema_DRRA-1209-planning-considerations-evacuation-shelter-in-place_guide.pdf",
+   "captures": [
+    [
+     "20210410135816",
+     "VRWH6KD7EGI74B5LEEXDA2UGA343UR6S",
+     "865090"
+    ],
+    [
+     "20210420141557",
+     "VRWH6KD7EGI74B5LEEXDA2UGA343UR6S",
+     "864933"
+    ],
+    [
+     "20240417210806",
+     "VRWH6KD7EGI74B5LEEXDA2UGA343UR6S",
+     "865078"
+    ],
+    [
+     "20241031103032",
+     "VRWH6KD7EGI74B5LEEXDA2UGA343UR6S",
+     "864911"
+    ],
+    [
+     "20250127175003",
+     "VRWH6KD7EGI74B5LEEXDA2UGA343UR6S",
+     "865319"
+    ],
+    [
+     "20250202221136",
+     "VRWH6KD7EGI74B5LEEXDA2UGA343UR6S",
+     "867814"
+    ],
+    [
+     "20250222132911",
+     "VRWH6KD7EGI74B5LEEXDA2UGA343UR6S",
+     "867820"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 914942,
+    "lastModified": "Thu, 23 Jul 2020 12:15:19 GMT",
+    "checked": "2026-12-03",
+    "sha256": "564004f782e2cdb074bbf5d293e89df377aed7fc3342f641cf432cf3c584b5b5",
+    "sha1": "ac6c7f287f2191fe07ab212e306a8606f9ba47d2"
+   },
+   "archive": {
+    "ts": "20250222132911",
+    "url": "https://web.archive.org/web/20250222132911id_/https://www.fema.gov/sites/default/files/2020-07/fema_DRRA-1209-planning-considerations-evacuation-shelter-in-place_guide.pdf"
+   }
+  },
+  {
+   "id": "F0139",
+   "url": "https://ods.od.nih.gov/pubs/DietarySupplementandMedicineRecord.pdf",
+   "via": "https://ods.od.nih.gov/factsheets/list-VitaminsMinerals/",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 156039,
+    "lastModified": "Wed, 11 Dec 2019 22:10:15 GMT",
+    "checked": "2026-12-03",
+    "sha256": "c2a85c45a393a9c8d9c1e7ddff3f54bbdb1dd2c3ed2173ee4cb5f888141bf262",
+    "sha1": "0b041608a22ff0a9601997a3e672431c2651b79c"
+   },
+   "captures": [
+    [
+     "20260906072351",
+     "BMCBMCFCF7YKSYAZS6R6M4SDDQTFDN44",
+     "148627"
+    ],
+    [
+     "20260926071330",
+     "BMCBMCFCF7YKSYAZS6R6M4SDDQTFDN44",
+     "148290"
+    ],
+    [
+     "20261027212525",
+     "BMCBMCFCF7YKSYAZS6R6M4SDDQTFDN44",
+     "148486"
+    ],
+    [
+     "20261106001653",
+     "BMCBMCFCF7YKSYAZS6R6M4SDDQTFDN44",
+     "148315"
+    ]
+   ],
+   "archive": {
+    "ts": "20261106001653",
+    "url": "https://web.archive.org/web/20261106001653id_/https://ods.od.nih.gov/pubs/DietarySupplementandMedicineRecord.pdf"
+   }
+  },
+  {
+   "id": "F0165",
+   "url": "https://iris.who.int/bitstream/handle/10665/44186/9789241598590_eng_Checklist.pdf?sequence=2&isAllowed=y",
+   "via": "https://www.who.int/teams/integrated-health-services/patient-safety/research/safe-surgery/tool-and-resources",
+   "captures": [
+    [
+     "20240805213719",
+     "EMWJVUP6O2Z66S6OIIGJDW4SZDST5CXZ",
+     "48680"
+    ],
+    [
+     "20251103093819",
+     "TJNECZS2ZFMKGRVFZPK5SI7A5BN2X7LU",
+     "1325"
+    ],
+    [
+     "20251123181253",
+     "TJNECZS2ZFMKGRVFZPK5SI7A5BN2X7LU",
+     "1321"
+    ],
+    [
+     "20260908095333",
+     "AEA5Q75RMH3EY5JPACNHH2NN656HU436",
+     "1320"
+    ],
+    [
+     "20261031070240",
+     "AEA5Q75RMH3EY5JPACNHH2NN656HU436",
+     "1322"
+    ],
+    [
+     "20261109013804",
+     "AEA5Q75RMH3EY5JPACNHH2NN656HU436",
+     "1323"
+    ]
+   ],
+   "archive": null,
+   "live": {
+    "status": 200,
+    "type": "text/html",
+    "bytes": 755,
+    "lastModified": "Thu, 02 Apr 2026 08:47:48 GMT",
+    "checked": "2026-12-03"
+   }
+  },
+  {
+   "id": "F0168",
+   "url": "https://www.med.navy.mil/Portals/62/Documents/NMFSC/NMLPDC/Hospital%20Corpsman%20Basic%20Skills%20Program/Hospital%20Corpsman%20Personal%20Qualification%20Standards/HMPQS%20Instructions/NAVEDTRA%2043699-2A%20Hospital%20Corpsman%20PQS.pdf?ver=QnH5DD39CaLRzxPbSTW-DA%3D%3D",
+   "captures": [
+    [
+     "20240412235007",
+     "NHIH67BLTLBVTXMFPVNMSJAUGYJNHWVM",
+     "807312"
+    ],
+    [
+     "20240517214912",
+     "NHIH67BLTLBVTXMFPVNMSJAUGYJNHWVM",
+     "807066"
+    ],
+    [
+     "20240518122803",
+     "NHIH67BLTLBVTXMFPVNMSJAUGYJNHWVM",
+     "807144"
+    ],
+    [
+     "20240928204407",
+     "NHIH67BLTLBVTXMFPVNMSJAUGYJNHWVM",
+     "807170"
+    ],
+    [
+     "20241205164128",
+     "NHIH67BLTLBVTXMFPVNMSJAUGYJNHWVM",
+     "807171"
+    ],
+    [
+     "20250310041347",
+     "NHIH67BLTLBVTXMFPVNMSJAUGYJNHWVM",
+     "809817"
+    ],
+    [
+     "20260122133229",
+     "NHIH67BLTLBVTXMFPVNMSJAUGYJNHWVM",
+     "807355"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 850556,
+    "lastModified": "Fri, 19 Nov 2021 21:08:47 GMT",
+    "checked": "2026-12-03",
+    "sha256": "ac4df6f8b7ffced57e4f496f102074637b2316eaa9c4a0572f50f40501576584",
+    "sha1": "69d07f7c2b9ac359dd857d5ac924143612d3daac"
+   },
+   "archive": {
+    "ts": "20260122133229",
+    "url": "https://web.archive.org/web/20260122133229id_/https://www.med.navy.mil/Portals/62/Documents/NMFSC/NMLPDC/Hospital%20Corpsman%20Basic%20Skills%20Program/Hospital%20Corpsman%20Personal%20Qualification%20Standards/HMPQS%20Instructions/NAVEDTRA%2043699-2A%20Hospital%20Corpsman%20PQS.pdf?ver=QnH5DD39CaLRzxPbSTW-DA%3D%3D"
+   }
+  },
+  {
+   "id": "F0172",
+   "url": "https://www.cdc.gov/infection-control/media/pdfs/Guideline-Disinfection-H.pdf",
+   "via": "https://www.cdc.gov/infection-control/hcp/disinfection-and-sterilization/index.html",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 2016603,
+    "lastModified": "Fri, 27 Nov 2026 13:19:49 GMT",
+    "checked": "2026-12-03",
+    "sha256": "e31bb65ee0100f2dfc0811e2b72bd1cae4844a8fb736a944b843036ddfcd03b3",
+    "sha1": "7dfb39431155c894ca2e347dc1ff0412fb5fab20"
+   },
+   "captures": [
+    [
+     "20261011041619",
+     "PX5TSQYRKXEJJSROGR64D7YECL5V7KZA",
+     "1873370"
+    ],
+    [
+     "20261118162840",
+     "PX5TSQYRKXEJJSROGR64D7YECL5V7KZA",
+     "1828603"
+    ],
+    [
+     "20261118162848",
+     "PX5TSQYRKXEJJSROGR64D7YECL5V7KZA",
+     "1828590"
+    ],
+    [
+     "20261120054052",
+     "PX5TSQYRKXEJJSROGR64D7YECL5V7KZA",
+     "1828621"
+    ],
+    [
+     "20261122172449",
+     "PX5TSQYRKXEJJSROGR64D7YECL5V7KZA",
+     "1828610"
+    ],
+    [
+     "20261122173116",
+     "PX5TSQYRKXEJJSROGR64D7YECL5V7KZA",
+     "1828596"
+    ]
+   ],
+   "archive": {
+    "ts": "20261122173116",
+    "url": "https://web.archive.org/web/20261122173116id_/https://www.cdc.gov/infection-control/media/pdfs/Guideline-Disinfection-H.pdf"
+   }
+  },
+  {
+   "id": "F0184",
+   "url": "https://www.cdc.gov/std/treatment-guidelines/STI-Guidelines-2021.pdf",
+   "via": "https://www.cdc.gov/std/treatment-guidelines/default.htm",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 4448203,
+    "lastModified": "Tue, 10 Feb 2026 17:34:15 GMT",
+    "checked": "2026-12-03",
+    "sha256": "b14db411ae8bf90e0704095a3aa7216a0e43c8ad01194bb9897e3de0d1872e39",
+    "sha1": "053830a4ef25748c52f23c376640c897b1020638"
+   },
+   "captures": [
+    [
+     "20261101152500",
+     "AU4DBJHPEV2IYUXSHQ3WMQGIS6YQEBRY",
+     "2613290"
+    ],
+    [
+     "20261102054850",
+     "AU4DBJHPEV2IYUXSHQ3WMQGIS6YQEBRY",
+     "2613290"
+    ],
+    [
+     "20261110032826",
+     "AU4DBJHPEV2IYUXSHQ3WMQGIS6YQEBRY",
+     "2611625"
+    ],
+    [
+     "20261116122733",
+     "AU4DBJHPEV2IYUXSHQ3WMQGIS6YQEBRY",
+     "2611625"
+    ],
+    [
+     "20261118004044",
+     "AU4DBJHPEV2IYUXSHQ3WMQGIS6YQEBRY",
+     "2509978"
+    ],
+    [
+     "20261120191057",
+     "AU4DBJHPEV2IYUXSHQ3WMQGIS6YQEBRY",
+     "2509958"
+    ]
+   ],
+   "archive": {
+    "ts": "20261120191057",
+    "url": "https://web.archive.org/web/20261120191057id_/https://www.cdc.gov/std/treatment-guidelines/STI-Guidelines-2021.pdf"
+   }
+  },
+  {
+   "id": "F0202",
+   "url": "https://www.cdc.gov/drinking-water/media/pdfs/Backcountry_Water_Treatment-508.pdf",
+   "via": "https://www.cdc.gov/drinking-water/communication-resources/water-treatment-traveling.html",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 773187,
+    "lastModified": "Tue, 17 Nov 2026 21:20:02 GMT",
+    "checked": "2026-12-03",
+    "sha256": "72020779b8e14b0d7cf2bb498e3912d0d2c212bcc894f294326e84896c0ee096",
+    "sha1": "8985574e6386eb34ba31fbf25f5b176a2cb0bba9"
+   },
+   "captures": [
+    [
+     "20260806235236",
+     "RGCVOTTDQ3VTJORR7PZF6WYXNIWLBO5J",
+     "361417"
+    ],
+    [
+     "20260920054952",
+     "RGCVOTTDQ3VTJORR7PZF6WYXNIWLBO5J",
+     "351675"
+    ],
+    [
+     "20261118160151",
+     "RGCVOTTDQ3VTJORR7PZF6WYXNIWLBO5J",
+     "351666"
+    ],
+    [
+     "20261122191516",
+     "RGCVOTTDQ3VTJORR7PZF6WYXNIWLBO5J",
+     "351662"
+    ],
+    [
+     "20261122195448",
+     "RGCVOTTDQ3VTJORR7PZF6WYXNIWLBO5J",
+     "351666"
+    ],
+    [
+     "20261129023259",
+     "RGCVOTTDQ3VTJORR7PZF6WYXNIWLBO5J",
+     "351672"
+    ]
+   ],
+   "archive": {
+    "ts": "20261129023259",
+    "url": "https://web.archive.org/web/20261129023259id_/https://www.cdc.gov/drinking-water/media/pdfs/Backcountry_Water_Treatment-508.pdf"
+   }
+  },
+  {
+   "id": "F0210",
+   "url": "https://www.nrcs.usda.gov/sites/default/files/2023-05/NRCS%20Agricultural%20Handbook%20590.pdf",
+   "captures": [
+    [
+     "20240907113855",
+     "5X7NLCVNW3ZKDYO3D4FLGWE2NNNHOL7K",
+     "1018301"
+    ],
+    [
+     "20241027135414",
+     "NMZDDNTS3UAACQNQSHQ7XHSO32OSFCYF",
+     "1739978"
+    ],
+    [
+     "20250204110356",
+     "NMZDDNTS3UAACQNQSHQ7XHSO32OSFCYF",
+     "1739851"
+    ],
+    [
+     "20250214012515",
+     "NMZDDNTS3UAACQNQSHQ7XHSO32OSFCYF",
+     "1748124"
+    ],
+    [
+     "20250403171234",
+     "NMZDDNTS3UAACQNQSHQ7XHSO32OSFCYF",
+     "1739983"
+    ],
+    [
+     "20250521123338",
+     "NMZDDNTS3UAACQNQSHQ7XHSO32OSFCYF",
+     "1712411"
+    ],
+    [
+     "20250805102715",
+     "NMZDDNTS3UAACQNQSHQ7XHSO32OSFCYF",
+     "1712372"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 1823167,
+    "lastModified": "Wed, 10 May 2023 13:59:48 GMT",
+    "checked": "2026-12-03",
+    "sha256": "810cee573f721b14a0c9fac686f5a08d578dcc9723307a3c48ab8ed9dd8c6a3f",
+    "sha1": "6b3231b672dd000141b091e1fb9e4ede9d228b05"
+   },
+   "archive": {
+    "ts": "20250805102715",
+    "url": "https://web.archive.org/web/20250805102715id_/https://www.nrcs.usda.gov/sites/default/files/2023-05/NRCS%20Agricultural%20Handbook%20590.pdf"
+   }
+  },
+  {
+   "id": "F0234",
+   "url": "https://www.cdc.gov/ticks/media/pdfs/2025/03/tickborne-diseases-manual-508.pdf",
+   "via": "https://www.cdc.gov/ticks/hcp/data-research/tickborne-disease-reference-guide/index.html",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 5096306,
+    "lastModified": "Mon, 09 Feb 2026 18:08:34 GMT",
+    "checked": "2026-12-03",
+    "sha256": "7c7d6323eea1144bc722755ffab489b69c850b0301351a120da46c2a1bedb472",
+    "sha1": "d35ffb3d5e4435d11e61a828465c320b05cf62ab"
+   },
+   "captures": [
+    [
+     "20261108050558",
+     "2NP7WPK6IQ25CHTBVAUEMXBSBMC46YVL",
+     "4324557"
+    ],
+    [
+     "20261118065326",
+     "2NP7WPK6IQ25CHTBVAUEMXBSBMC46YVL",
+     "4324555"
+    ],
+    [
+     "20261119182527",
+     "2NP7WPK6IQ25CHTBVAUEMXBSBMC46YVL",
+     "4324549"
+    ],
+    [
+     "20261122185148",
+     "2NP7WPK6IQ25CHTBVAUEMXBSBMC46YVL",
+     "4324548"
+    ],
+    [
+     "20261122192958",
+     "2NP7WPK6IQ25CHTBVAUEMXBSBMC46YVL",
+     "4324561"
+    ]
+   ],
+   "archive": {
+    "ts": "20261122192958",
+    "url": "https://web.archive.org/web/20261122192958id_/https://www.cdc.gov/ticks/media/pdfs/2025/03/tickborne-diseases-manual-508.pdf"
+   }
+  },
+  {
+   "id": "F0246",
+   "url": "https://www.cdc.gov/pandemic-flu/media/pan-flu-report-2017v2.pdf",
+   "via": "https://www.cdc.gov/pandemic-flu/php/national-strategy/index.html",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 1070324,
+    "lastModified": "Wed, 27 May 2026 16:50:11 GMT",
+    "checked": "2026-12-03",
+    "sha256": "ed9ff88d66c7fc0f9bcd95a772ac377a0b970829df8136d0122837c6dc99ceff",
+    "sha1": "d289cca915a74a58990f299470118f24e7340f52"
+   },
+   "captures": [
+    [
+     "20260511112136",
+     "2KE4ZKIVU5FFRGIPFGKHAEMPETTTID2S",
+     "977557"
+    ],
+    [
+     "20260704182049",
+     "2KE4ZKIVU5FFRGIPFGKHAEMPETTTID2S",
+     "1009911"
+    ],
+    [
+     "20260726001126",
+     "2KE4ZKIVU5FFRGIPFGKHAEMPETTTID2S",
+     "977603"
+    ],
+    [
+     "20261118052142",
+     "2KE4ZKIVU5FFRGIPFGKHAEMPETTTID2S",
+     "977603"
+    ],
+    [
+     "20261119094035",
+     "2KE4ZKIVU5FFRGIPFGKHAEMPETTTID2S",
+     "977604"
+    ]
+   ],
+   "archive": {
+    "ts": "20261119094035",
+    "url": "https://web.archive.org/web/20261119094035id_/https://www.cdc.gov/pandemic-flu/media/pan-flu-report-2017v2.pdf"
+   }
+  },
+  {
+   "id": "F0252",
+   "url": "https://www.cdc.gov/water-emergency/media/pdfs/waterborne-disease-outbreak-toolkit-h.pdf",
+   "via": "https://www.cdc.gov/water-emergency/php/toolkit/index.html",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 9558889,
+    "lastModified": "Fri, 24 Apr 2026 20:53:05 GMT",
+    "checked": "2026-12-03",
+    "sha256": "eacc473cfeccc8d3c984238b0caa5039a6ce9667e704ae43f3f747d0ab4e6468",
+    "sha1": "f5371dc358d48a79fa7fcea78ecc040ef45cf1ce"
+   },
+   "captures": [
+    [
+     "20260420101630",
+     "6U3R3Q2Y2SFHT6T7Z2TY5TAEB32FZ4OO",
+     "8926739"
+    ],
+    [
+     "20260511080301",
+     "6U3R3Q2Y2SFHT6T7Z2TY5TAEB32FZ4OO",
+     "8924900"
+    ],
+    [
+     "20260526143451",
+     "6U3R3Q2Y2SFHT6T7Z2TY5TAEB32FZ4OO",
+     "8924836"
+    ],
+    [
+     "20260725184145",
+     "6U3R3Q2Y2SFHT6T7Z2TY5TAEB32FZ4OO",
+     "8924962"
+    ],
+    [
+     "20260918213145",
+     "6U3R3Q2Y2SFHT6T7Z2TY5TAEB32FZ4OO",
+     "9045792"
+    ],
+    [
+     "20261117232834",
+     "6U3R3Q2Y2SFHT6T7Z2TY5TAEB32FZ4OO",
+     "8924967"
+    ],
+    [
+     "20261120160426",
+     "6U3R3Q2Y2SFHT6T7Z2TY5TAEB32FZ4OO",
+     "9046780"
+    ]
+   ],
+   "archive": {
+    "ts": "20261120160426",
+    "url": "https://web.archive.org/web/20261120160426id_/https://www.cdc.gov/water-emergency/media/pdfs/waterborne-disease-outbreak-toolkit-h.pdf"
+   }
+  },
+  {
+   "id": "F0254",
+   "url": "https://www.cdc.gov/vaccines/hcp/downloads/storage-handling-toolkit.pdf",
+   "via": "https://www.cdc.gov/vaccines/hcp/storage-handling/index.html",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 1593615,
+    "lastModified": "Thu, 24 Sep 2026 17:16:13 GMT",
+    "checked": "2026-12-03",
+    "sha256": "f540ead5f32c8711a1a8b4b0c7dfca4273fc3b869b3dd6045d613b668c899c9c",
+    "sha1": "997a27a95a99f4d4b955cb3a74c5d52d2927bb01"
+   },
+   "captures": [
+    [
+     "20260726004536",
+     "6MVCWJUV4GQPH2PGFXCYMMSIEPONNLFM",
+     "1451379"
+    ],
+    [
+     "20261004020804",
+     "TF5CPKK2TH2NJOKVZM5HJROVFUUSPOYB",
+     "1533395"
+    ],
+    [
+     "20261004060026",
+     "TF5CPKK2TH2NJOKVZM5HJROVFUUSPOYB",
+     "1482430"
+    ],
+    [
+     "20261118053355",
+     "TF5CPKK2TH2NJOKVZM5HJROVFUUSPOYB",
+     "1482520"
+    ],
+    [
+     "20261119104408",
+     "TF5CPKK2TH2NJOKVZM5HJROVFUUSPOYB",
+     "1482513"
+    ],
+    [
+     "20261124181032",
+     "TF5CPKK2TH2NJOKVZM5HJROVFUUSPOYB",
+     "1533395"
+    ]
+   ],
+   "archive": {
+    "ts": "20261124181032",
+    "url": "https://web.archive.org/web/20261124181032id_/https://www.cdc.gov/vaccines/hcp/downloads/storage-handling-toolkit.pdf"
+   }
+  },
+  {
+   "id": "F0256",
+   "url": "https://www.fsis.usda.gov/sites/default/files/media_file/2020-12/Kitchen-Companion.pdf",
+   "captures": [
+    [
+     "20250830233408",
+     "I5IXKUZ34NTSAZ5UDQ7OWORFYPG75NMU",
+     "1703726"
+    ],
+    [
+     "20251002222122",
+     "I5IXKUZ34NTSAZ5UDQ7OWORFYPG75NMU",
+     "1763813"
+    ],
+    [
+     "20261104063000",
+     "I5IXKUZ34NTSAZ5UDQ7OWORFYPG75NMU",
+     "1703688"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 1918740,
+    "lastModified": "Mon, 07 Dec 2020 01:34:40 GMT",
+    "checked": "2026-12-03",
+    "sha256": "a08c774e87f41864853d3917cf061452db8956e3fe2f600e3f85ae0419ec1d74",
+    "sha1": "475175533be3672067b41c3eeb3a25c3cdfeb594"
+   },
+   "archive": {
+    "ts": "20261104063000",
+    "url": "https://web.archive.org/web/20261104063000id_/https://www.fsis.usda.gov/sites/default/files/media_file/2020-12/Kitchen-Companion.pdf"
+   }
+  },
+  {
+   "id": "F0276",
+   "url": "https://www.unhcr.org/sites/default/files/2026-03/unhcr-wash-manual-8th-edition-march-2026.pdf",
+   "captures": [
+    [
+     "20260330160753",
+     "7APYA5WAH75BVGE3NAWKKKTYP6SQDV77",
+     "1578397"
+    ],
+    [
+     "20260402210106",
+     "7APYA5WAH75BVGE3NAWKKKTYP6SQDV77",
+     "1578429"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 1633345,
+    "lastModified": "Mon, 09 Mar 2026 09:00:23 GMT",
+    "checked": "2026-12-03",
+    "sha256": "a47fe5e22e94f61b23a9730b0b52d9939415bde3f7bfb26697a74be6127777f6",
+    "sha1": "f81f8076c03ffa1a989b682ca52a787fa501d7ff"
+   },
+   "archive": {
+    "ts": "20260402210106",
+    "url": "https://web.archive.org/web/20260402210106id_/https://www.unhcr.org/sites/default/files/2026-03/unhcr-wash-manual-8th-edition-march-2026.pdf"
+   }
+  },
+  {
+   "id": "F0278",
+   "url": "https://stacks.cdc.gov/view/cdc/13428/cdc_13428_DS1.pdf",
+   "via": "https://stacks.cdc.gov/view/cdc/13428",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 8243859,
+    "lastModified": "",
+    "checked": "2026-12-03",
+    "sha256": "392a6428739461de19f4543b63a0500631e37fcf9c9774b1ceafef4a404a1e9b",
+    "sha1": "8446d198dcf57b8ba002028517dfe5cd1a41206b"
+   },
+   "captures": [
+    [
+     "20170224072211",
+     "QRDNDGG46V5YXIACAKCRPX7FZUNECIDL",
+     "8102788"
+    ],
+    [
+     "20221126165030",
+     "QRDNDGG46V5YXIACAKCRPX7FZUNECIDL",
+     "8102964"
+    ],
+    [
+     "20240418160528",
+     "QRDNDGG46V5YXIACAKCRPX7FZUNECIDL",
+     "8126131"
+    ],
+    [
+     "20240814010153",
+     "U6YWK4HVE5SSHXDOKBTR7SA4G5VWJHO2",
+     "998611"
+    ],
+    [
+     "20241124202316",
+     "QRDNDGG46V5YXIACAKCRPX7FZUNECIDL",
+     "8108810"
+    ]
+   ],
+   "archive": {
+    "ts": "20241124202316",
+    "url": "https://web.archive.org/web/20241124202316id_/https://stacks.cdc.gov/view/cdc/13428/cdc_13428_DS1.pdf"
+   }
+  },
+  {
+   "id": "F0284",
+   "url": "https://static.e-publishing.af.mil/production/1/af_a3/publication/cfetp1t0x1/cfetp1t0x1.pdf",
+   "captures": [
+    [
+     "20240521110242",
+     "BCMOBFKO3PXOMZKFRTF2J6L4EXICH32Z",
+     "1395729"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 2034106,
+    "lastModified": "Tue, 18 Nov 2025 20:25:45 GMT",
+    "checked": "2026-12-03",
+    "sha256": "08aa5c15aa3d48fa7d24f778fbca6c29e4f0802755da1586328caedf0ef00e0d",
+    "sha1": "e11c973270b4b6469101773c8cb77057550b330d"
+   },
+   "archive": null
+  },
+  {
+   "id": "F0304",
+   "url": "https://media.defense.gov/2025/Aug/06/2003774249/-1/-1/0/CI_16114_32H.PDF",
+   "captures": [
+    [
+     "20260902191737",
+     "6LVBCOXJORIWQH5YSBHT5A4HMKWVQD6E",
+     "2248753"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 2450700,
+    "lastModified": "Wed, 01 Apr 2026 12:32:40 GMT",
+    "checked": "2026-12-03",
+    "sha256": "a3c51a696b25f3f374debd407d937899988b0f84ba85e65f614ae74c940b03f7",
+    "sha1": "f2ea113ae97451681fb8904f3e838762ad580fc4"
+   },
+   "archive": {
+    "ts": "20260902191737",
+    "url": "https://web.archive.org/web/20260902191737id_/https://media.defense.gov/2025/Aug/06/2003774249/-1/-1/0/CI_16114_32H.PDF"
+   }
+  },
+  {
+   "id": "F0309",
+   "url": "https://www.dco.uscg.mil/Portals/9/CG-5R/nsarc/Land_SAR_Addendum/Published_Land%20SAR%20Addendum%20(1118111)%20-%20Bookmark.pdf",
+   "captures": [
+    [
+     "20211206030816",
+     "EF5GHJ3IJXMFJ3OJU4XOKPCL4DKFHQ4J",
+     "1015788"
+    ],
+    [
+     "20230601064856",
+     "BDHO2UPEZRCXEXZBMVXWTHACJNJPZKWA",
+     "5255104"
+    ],
+    [
+     "20240929100110",
+     "BDHO2UPEZRCXEXZBMVXWTHACJNJPZKWA",
+     "5280378"
+    ],
+    [
+     "20241207231420",
+     "BDHO2UPEZRCXEXZBMVXWTHACJNJPZKWA",
+     "5280378"
+    ],
+    [
+     "20250215060631",
+     "BDHO2UPEZRCXEXZBMVXWTHACJNJPZKWA",
+     "5297573"
+    ],
+    [
+     "20250321143110",
+     "BDHO2UPEZRCXEXZBMVXWTHACJNJPZKWA",
+     "5280380"
+    ],
+    [
+     "20250522060909",
+     "BDHO2UPEZRCXEXZBMVXWTHACJNJPZKWA",
+     "5278713"
+    ],
+    [
+     "20260118112123",
+     "RPLAM43XFOHHKE3FKP2DM7JNXFGAXDLP",
+     "5055785"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 5962648,
+    "lastModified": "Thu, 08 Jun 2017 13:06:14 GMT",
+    "checked": "2026-12-03",
+    "sha256": "54490638fa198f023bf0e4a8b6fbd61fdb62109933f2c5ea1cb694448e30a75e",
+    "sha1": "08ceed51e4cc45725f21656f699c024b52fcaac0"
+   },
+   "archive": {
+    "ts": "20250522060909",
+    "url": "https://web.archive.org/web/20250522060909id_/https://www.dco.uscg.mil/Portals/9/CG-5R/nsarc/Land_SAR_Addendum/Published_Land%20SAR%20Addendum%20(1118111)%20-%20Bookmark.pdf"
+   }
+  },
+  {
+   "id": "F0310",
+   "url": "https://www.dco.uscg.mil/Portals/9/CG-5R/MassRescueOps/CGADD%20COMDINST%2016130_2H.pdf",
+   "captures": [
+    [
+     "20260511042101",
+     "EOFAQ3U7SSPTLNW5QQPJHQH5MX2ZC6IM",
+     "16018408"
+    ],
+    [
+     "20260511054826",
+     "EOFAQ3U7SSPTLNW5QQPJHQH5MX2ZC6IM",
+     "16018477"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 17175229,
+    "lastModified": "Wed, 20 Aug 2025 11:43:51 GMT",
+    "checked": "2026-12-03",
+    "sha256": "cb91538c86c4451619926ded3e4b42c403b02ff782a763e63cecf9d87693a172",
+    "sha1": "238a086e9f949f35b6dd841e93c0fd65f591790c"
+   },
+   "archive": {
+    "ts": "20260511054826",
+    "url": "https://web.archive.org/web/20260511054826id_/https://www.dco.uscg.mil/Portals/9/CG-5R/MassRescueOps/CGADD%20COMDINST%2016130_2H.pdf"
+   }
+  },
+  {
+   "id": "F0319",
+   "url": "https://media.defense.gov/2026/Feb/03/2003870365/-1/-1/0/CI_16130_2I.PDF",
+   "captures": [],
+   "live": {
+    "status": 404,
+    "type": "text/html",
+    "bytes": 4,
+    "lastModified": "Mon, 02 May 2022 16:03:08 GMT",
+    "checked": "2026-12-03"
+   },
+   "archive": null
+  },
+  {
+   "id": "F0320",
+   "url": "https://www.usda.gov/sites/default/files/guidance-documents/ForestService.Handbook%206709.11%20Zero%20Code.pdf",
+   "via": "https://www.usda.gov/guidance-documents/zero-code/fs/forest-service-handbook-670911-670911-health-and-safety-code-handbook",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 1106763,
+    "lastModified": "Thu, 15 Jan 2026 18:57:23 GMT",
+    "checked": "2026-12-03",
+    "sha256": "0c405de01ecb62c5b8faa313579cf96339e20fcc3a30026fa1ea6ef95757db87",
+    "sha1": "7514f4bdfd8f2f2e4a0c892a611297ea8febbaae"
+   },
+   "captures": [
+    [
+     "20261201132922",
+     "OUKPJPP5R4XS4SQMREVGCEUX5KH6XOVO",
+     "969940"
+    ]
+   ],
+   "archive": {
+    "ts": "20261201132922",
+    "url": "https://web.archive.org/web/20261201132922id_/https://www.usda.gov/sites/default/files/guidance-documents/ForestService.Handbook%206709.11%20Zero%20Code.pdf"
+   }
+  },
+  {
+   "id": "F0324",
+   "url": "https://www.ready.gov/sites/default/files/2021-11/are-you-ready-guide.pdf",
+   "captures": [
+    [
+     "20260811090550",
+     "LSHVGGNSLTFMBEXHGB6VUPVZ63RY7663",
+     "4190704"
+    ],
+    [
+     "20260812033008",
+     "LSHVGGNSLTFMBEXHGB6VUPVZ63RY7663",
+     "4189628"
+    ],
+    [
+     "20260929195829",
+     "LSHVGGNSLTFMBEXHGB6VUPVZ63RY7663",
+     "4190704"
+    ],
+    [
+     "20261029064326",
+     "LSHVGGNSLTFMBEXHGB6VUPVZ63RY7663",
+     "4146351"
+    ],
+    [
+     "20261104212409",
+     "LSHVGGNSLTFMBEXHGB6VUPVZ63RY7663",
+     "4190704"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 4233522,
+    "lastModified": "Thu, 04 Nov 2021 18:24:30 GMT",
+    "checked": "2026-12-03",
+    "sha256": "3873f8ae7528389adacab72259c37b9ae3c507bd3ae23783122e06586560040c",
+    "sha1": "5c8f5319b25ccac092e7307d5a3eb9f6e38ffbdb"
+   },
+   "archive": {
+    "ts": "20261104212409",
+    "url": "https://web.archive.org/web/20261104212409id_/https://www.ready.gov/sites/default/files/2021-11/are-you-ready-guide.pdf"
+   }
+  },
+  {
+   "id": "F0325",
+   "url": "https://www.ready.gov/sites/default/files/2025-02/fema_full-suite-hazard-info-sheets.pdf",
+   "captures": [
+    [
+     "20260805125114",
+     "MFYJWDLYVZBHXCDYSASXS76LKXTXJWMH",
+     "2162324"
+    ],
+    [
+     "20260812135525",
+     "MFYJWDLYVZBHXCDYSASXS76LKXTXJWMH",
+     "2162820"
+    ],
+    [
+     "20260915042453",
+     "MFYJWDLYVZBHXCDYSASXS76LKXTXJWMH",
+     "2162820"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 4376542,
+    "lastModified": "Tue, 25 Feb 2025 14:12:55 GMT",
+    "checked": "2026-12-03",
+    "sha256": "079108e88643fcc37bbcb4e46ce4aa1336b0f59acb4847c271c0ce930f0c79c2",
+    "sha1": "61709b0d78ae427b88789025797fcb55e774d987"
+   },
+   "archive": {
+    "ts": "20260915042453",
+    "url": "https://web.archive.org/web/20260915042453id_/https://www.ready.gov/sites/default/files/2025-02/fema_full-suite-hazard-info-sheets.pdf"
+   }
+  },
+  {
+   "id": "F0334",
+   "url": "https://www.fema.gov/sites/default/files/2020-08/fema_earthquakes_fema-p-530-earthquake-safety-at-home-march-2020.pdf",
+   "captures": [
+    [
+     "20261008013141",
+     "LB6UOFSBIYSTKKWZYHRN3BPT5ZUKAYYG",
+     "11521549"
+    ],
+    [
+     "20261010012945",
+     "LB6UOFSBIYSTKKWZYHRN3BPT5ZUKAYYG",
+     "11521573"
+    ],
+    [
+     "20261013015558",
+     "LB6UOFSBIYSTKKWZYHRN3BPT5ZUKAYYG",
+     "11521534"
+    ],
+    [
+     "20261015012025",
+     "LB6UOFSBIYSTKKWZYHRN3BPT5ZUKAYYG",
+     "11521564"
+    ],
+    [
+     "20261017013211",
+     "LB6UOFSBIYSTKKWZYHRN3BPT5ZUKAYYG",
+     "11521565"
+    ],
+    [
+     "20261020012636",
+     "LB6UOFSBIYSTKKWZYHRN3BPT5ZUKAYYG",
+     "11521572"
+    ],
+    [
+     "20261022013132",
+     "LB6UOFSBIYSTKKWZYHRN3BPT5ZUKAYYG",
+     "11521572"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 12996126,
+    "lastModified": "Mon, 03 Aug 2020 18:12:49 GMT",
+    "checked": "2026-12-03",
+    "sha256": "01eac2c8fbecd809ac5b9299160edb3ae7cb693a58fb1d7ab7614a30e04771e3",
+    "sha1": "587d4716414625352ad9c1e2dd85f3ee68a06306"
+   },
+   "archive": {
+    "ts": "20261022013132",
+    "url": "https://web.archive.org/web/20261022013132id_/https://www.fema.gov/sites/default/files/2020-08/fema_earthquakes_fema-p-530-earthquake-safety-at-home-march-2020.pdf"
+   }
+  },
+  {
+   "id": "F0335",
+   "url": "https://www.fema.gov/sites/default/files/documents/fema_b-526-eq-safety-checklist.pdf",
+   "captures": [
+    [
+     "20250828000658",
+     "XPVD55RJFYBFJLQGGSG7CYKRMAJ2PMJ5",
+     "1128993"
+    ],
+    [
+     "20251121075141",
+     "XPVD55RJFYBFJLQGGSG7CYKRMAJ2PMJ5",
+     "1128964"
+    ],
+    [
+     "20251218060135",
+     "XPVD55RJFYBFJLQGGSG7CYKRMAJ2PMJ5",
+     "1128983"
+    ],
+    [
+     "20260318034134",
+     "XPVD55RJFYBFJLQGGSG7CYKRMAJ2PMJ5",
+     "1128975"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 4644679,
+    "lastModified": "Fri, 06 Oct 2023 15:12:02 GMT",
+    "checked": "2026-12-03",
+    "sha256": "63f51735d834c90f2be3522da28bf7bf2a601a25b36577f74a4e0d25b464e805",
+    "sha1": "bbea3ef6292e0254ae06348df161516013a7b13d"
+   },
+   "archive": {
+    "ts": "20260318034134",
+    "url": "https://web.archive.org/web/20260318034134id_/https://www.fema.gov/sites/default/files/documents/fema_b-526-eq-safety-checklist.pdf"
+   }
+  },
+  {
+   "id": "F0342",
+   "url": "https://www.fema.gov/sites/default/files/documents/fema_building-science_builders-guide-construction-wildfire-zones_p-737.pdf",
+   "captures": [
+    [
+     "20251213175413",
+     "HA4Y7UOYPUKDSUOYCQY6KOXN2FZVOQ2Z",
+     "2621825"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 2718575,
+    "lastModified": "Thu, 11 Dec 2025 16:02:30 GMT",
+    "checked": "2026-12-03",
+    "sha256": "c92ae96b878e8045492c4f4b9ff3f4ceb5c89116ef47619593e46b421bbcf528",
+    "sha1": "38398fd1d87d143951d81431e53aedd173574359"
+   },
+   "archive": {
+    "ts": "20251213175413",
+    "url": "https://web.archive.org/web/20251213175413id_/https://www.fema.gov/sites/default/files/documents/fema_building-science_builders-guide-construction-wildfire-zones_p-737.pdf"
+   }
+  },
+  {
+   "id": "F0353",
+   "url": "https://www.fema.gov/sites/default/files/documents/fema_rsl_fema-p-320-taking-shelter-from-the-storm_042025.pdf",
+   "via": "https://www.fema.gov/emergency-managers/risk-management/building-science/safe-rooms/resources",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 8137075,
+    "lastModified": "Fri, 18 Apr 2025 13:54:46 GMT",
+    "checked": "2026-12-03",
+    "sha256": "28becda755ca26869ea00e13fd972194a7b0edea65c1ab775362f5279cd54680",
+    "sha1": "bb8af6b0415c83670a058227cac4d90f51da433c"
+   },
+   "captures": [
+    [
+     "20250830220024",
+     "XOFPNMCBLSBWOCQFQIT4VRGZB5I5UQZ4",
+     "7871883"
+    ],
+    [
+     "20250929213317",
+     "XOFPNMCBLSBWOCQFQIT4VRGZB5I5UQZ4",
+     "7871893"
+    ],
+    [
+     "20260406063449",
+     "XOFPNMCBLSBWOCQFQIT4VRGZB5I5UQZ4",
+     "7871891"
+    ],
+    [
+     "20260727184941",
+     "XOFPNMCBLSBWOCQFQIT4VRGZB5I5UQZ4",
+     "7871888"
+    ]
+   ],
+   "archive": {
+    "ts": "20260727184941",
+    "url": "https://web.archive.org/web/20260727184941id_/https://www.fema.gov/sites/default/files/documents/fema_rsl_fema-p-320-taking-shelter-from-the-storm_042025.pdf"
+   }
+  },
+  {
+   "id": "F0354",
+   "url": "https://www.fema.gov/sites/default/files/documents/fema_rsl_fema-p-361-safe-rooms-for-tornadoes-and-hurricanes_042025.pdf",
+   "captures": [
+    [
+     "20250729053641",
+     "UHCRIWON72ZOWAXTY7H5FGMYVTW3EJBA",
+     "30745486"
+    ],
+    [
+     "20250730053156",
+     "UHCRIWON72ZOWAXTY7H5FGMYVTW3EJBA",
+     "30745486"
+    ],
+    [
+     "20250730070012",
+     "UHCRIWON72ZOWAXTY7H5FGMYVTW3EJBA",
+     "30761207"
+    ],
+    [
+     "20250826145803",
+     "UHCRIWON72ZOWAXTY7H5FGMYVTW3EJBA",
+     "30253766"
+    ],
+    [
+     "20260404214632",
+     "UHCRIWON72ZOWAXTY7H5FGMYVTW3EJBA",
+     "30253827"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 30978196,
+    "lastModified": "Fri, 06 Jun 2025 13:08:22 GMT",
+    "checked": "2026-12-03",
+    "sha256": "438132132ca36ab751c564af53c63e7490003f4280900a460955756af9ddbca2",
+    "sha1": "a1c51459cdfeb2eb02f3c7cfd29998acedb22420"
+   },
+   "archive": {
+    "ts": "20260404214632",
+    "url": "https://web.archive.org/web/20260404214632id_/https://www.fema.gov/sites/default/files/documents/fema_rsl_fema-p-361-safe-rooms-for-tornadoes-and-hurricanes_042025.pdf"
+   }
+  },
+  {
+   "id": "F0361",
+   "url": "https://www.fema.gov/sites/default/files/2020-07/planning-considerations-evacuation-and-shelter-in-place.pdf",
+   "via": "https://www.fema.gov/emergency-managers/national-preparedness/plan/evacuation-shelter-in-place",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 915105,
+    "lastModified": "Wed, 01 Jul 2020 19:41:50 GMT",
+    "checked": "2026-12-03",
+    "sha256": "86b6e14eaa9c374460b8822e304f70f74b397e55c60b3c6027cfae32f2b1f3b1",
+    "sha1": "46e25de62860327cfab9c5ea1b8bafd6dce80263"
+   },
+   "captures": [
+    [
+     "20251031052418",
+     "I3RF3ZRIMAZHZ6VZYXVBXC5P23OOQATD",
+     "864962"
+    ],
+    [
+     "20251108033519",
+     "I3RF3ZRIMAZHZ6VZYXVBXC5P23OOQATD",
+     "864970"
+    ],
+    [
+     "20251122094419",
+     "I3RF3ZRIMAZHZ6VZYXVBXC5P23OOQATD",
+     "864966"
+    ],
+    [
+     "20260319134351",
+     "I3RF3ZRIMAZHZ6VZYXVBXC5P23OOQATD",
+     "864966"
+    ],
+    [
+     "20260731210723",
+     "I3RF3ZRIMAZHZ6VZYXVBXC5P23OOQATD",
+     "864960"
+    ]
+   ],
+   "archive": {
+    "ts": "20260731210723",
+    "url": "https://web.archive.org/web/20260731210723id_/https://www.fema.gov/sites/default/files/2020-07/planning-considerations-evacuation-and-shelter-in-place.pdf"
+   }
+  },
+  {
+   "id": "F0362",
+   "url": "https://www.fema.gov/sites/default/files/documents/fema_shelter-in-place_guidance.pdf",
+   "captures": [
+    [
+     "20250726045719",
+     "K7HKVHFEGICNEBT4APJNZDGOJJAN6SHC",
+     "4896029"
+    ],
+    [
+     "20250824195802",
+     "K7HKVHFEGICNEBT4APJNZDGOJJAN6SHC",
+     "4761870"
+    ],
+    [
+     "20250828224421",
+     "K7HKVHFEGICNEBT4APJNZDGOJJAN6SHC",
+     "4765476"
+    ],
+    [
+     "20250830215924",
+     "K7HKVHFEGICNEBT4APJNZDGOJJAN6SHC",
+     "4761860"
+    ],
+    [
+     "20260423012307",
+     "K7HKVHFEGICNEBT4APJNZDGOJJAN6SHC",
+     "4761884"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 5833412,
+    "lastModified": "Fri, 15 Apr 2022 19:30:35 GMT",
+    "checked": "2026-12-03",
+    "sha256": "302458b7b066c9c114f6bde993f5ce00b11f3d7f18a52f1ed67568ee8bd85320",
+    "sha1": "57ceaa9ca43204d2067c03d2dc8cce4a40df48e2"
+   },
+   "archive": {
+    "ts": "20260423012307",
+    "url": "https://web.archive.org/web/20260423012307id_/https://www.fema.gov/sites/default/files/documents/fema_shelter-in-place_guidance.pdf"
+   }
+  },
+  {
+   "id": "F0363",
+   "url": "https://www.fema.gov/sites/default/files/2020-07/fema_ESF_6_Mass-Care.pdf",
+   "captures": [
+    [
+     "20261117015644",
+     "CMS7AFQ4WS57UF7XD44RVL6SMTFGS55D",
+     "390991"
+    ],
+    [
+     "20261119020239",
+     "CMS7AFQ4WS57UF7XD44RVL6SMTFGS55D",
+     "390999"
+    ],
+    [
+     "20261121015256",
+     "CMS7AFQ4WS57UF7XD44RVL6SMTFGS55D",
+     "390993"
+    ],
+    [
+     "20261124015435",
+     "CMS7AFQ4WS57UF7XD44RVL6SMTFGS55D",
+     "390989"
+    ],
+    [
+     "20261126015856",
+     "CMS7AFQ4WS57UF7XD44RVL6SMTFGS55D",
+     "390995"
+    ],
+    [
+     "20261128020137",
+     "CMS7AFQ4WS57UF7XD44RVL6SMTFGS55D",
+     "391000"
+    ],
+    [
+     "20261201020906",
+     "CMS7AFQ4WS57UF7XD44RVL6SMTFGS55D",
+     "390991"
+    ],
+    [
+     "20261203021705",
+     "CMS7AFQ4WS57UF7XD44RVL6SMTFGS55D",
+     "390993"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 435376,
+    "lastModified": "Tue, 21 Jul 2020 01:47:30 GMT",
+    "checked": "2026-12-03",
+    "sha256": "b5c6723dd0a37b8b9233aae140318135e0ad8739bc1f5893d932fb5794add514",
+    "sha1": "1325f0161cb4bbfa17f71f391aafd264ca6977a3"
+   },
+   "archive": {
+    "ts": "20261203021705",
+    "url": "https://web.archive.org/web/20261203021705id_/https://www.fema.gov/sites/default/files/2020-07/fema_ESF_6_Mass-Care.pdf"
+   }
+  },
+  {
+   "id": "F0364",
+   "url": "https://www.ready.gov/sites/default/files/2019.CERT_.Basic_.PM_FINAL_508c.pdf",
+   "captures": [
+    [
+     "20250529132930",
+     "OAXRI3UMLRIR5ZPCTOAOFFT7QEFO72LS",
+     "4505866"
+    ],
+    [
+     "20250609095701",
+     "OAXRI3UMLRIR5ZPCTOAOFFT7QEFO72LS",
+     "4387312"
+    ],
+    [
+     "20250712235342",
+     "OAXRI3UMLRIR5ZPCTOAOFFT7QEFO72LS",
+     "4505866"
+    ],
+    [
+     "20250807065334",
+     "OAXRI3UMLRIR5ZPCTOAOFFT7QEFO72LS",
+     "4385900"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 5509166,
+    "lastModified": "Thu, 26 Dec 2019 16:18:24 GMT",
+    "checked": "2026-12-03",
+    "sha256": "ca297bbc329c322ccbcb252fae7a1c89fd95f93dbf72b78b165b53cafa664026",
+    "sha1": "702f146e8c5c511ee5e29b80e2967f810aefe972"
+   },
+   "archive": {
+    "ts": "20250807065334",
+    "url": "https://web.archive.org/web/20250807065334id_/https://www.ready.gov/sites/default/files/2019.CERT_.Basic_.PM_FINAL_508c.pdf"
+   }
+  },
+  {
+   "id": "F0365",
+   "url": "https://www.fema.gov/sites/default/files/2020-07/fema_nims_doctrine-2017.pdf",
+   "via": "https://www.fema.gov/emergency-managers/nims",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 3476202,
+    "lastModified": "Fri, 10 Jul 2020 14:48:20 GMT",
+    "checked": "2026-12-03",
+    "sha256": "5496c912f312ffac5547ede249e9aec590ec2d176c260d243cdb6391ed702930",
+    "sha1": "28357049d2851f0df315467f7e0373293ae5bf20"
+   },
+   "captures": [
+    [
+     "20260929200122",
+     "FA2XASOSQUPQ34YVIZ7X4A3TFE5OLPZA",
+     "3277573"
+    ],
+    [
+     "20261026052747",
+     "FA2XASOSQUPQ34YVIZ7X4A3TFE5OLPZA",
+     "3277557"
+    ],
+    [
+     "20261026215423",
+     "FA2XASOSQUPQ34YVIZ7X4A3TFE5OLPZA",
+     "3277555"
+    ],
+    [
+     "20261127020752",
+     "FA2XASOSQUPQ34YVIZ7X4A3TFE5OLPZA",
+     "3277552"
+    ]
+   ],
+   "archive": {
+    "ts": "20261127020752",
+    "url": "https://web.archive.org/web/20261127020752id_/https://www.fema.gov/sites/default/files/2020-07/fema_nims_doctrine-2017.pdf"
+   }
+  },
+  {
+   "id": "F0367",
+   "url": "https://www.fema.gov/sites/default/files/documents/NRF_FINALApproved_2011028.pdf",
+   "via": "https://www.fema.gov/emergency-managers/national-preparedness/frameworks/response",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 1458614,
+    "lastModified": "Fri, 18 Apr 2025 00:17:29 GMT",
+    "checked": "2026-12-03",
+    "sha256": "47d529accb5a397a4bba47fc4d29d7ae0f7ef5dcbd57cd36a1771ddcf2add209",
+    "sha1": "c1ebac8b60e783d7049aa71c624d54777635362c"
+   },
+   "captures": [
+    [
+     "20250514060430",
+     "YHV2ZC3A46B5OBE2U4OGETKUO53DKNRM",
+     "1374282"
+    ],
+    [
+     "20250904022022",
+     "YHV2ZC3A46B5OBE2U4OGETKUO53DKNRM",
+     "1374141"
+    ],
+    [
+     "20261109023520",
+     "YHV2ZC3A46B5OBE2U4OGETKUO53DKNRM",
+     "1374036"
+    ]
+   ],
+   "archive": {
+    "ts": "20261109023520",
+    "url": "https://web.archive.org/web/20261109023520id_/https://www.fema.gov/sites/default/files/documents/NRF_FINALApproved_2011028.pdf"
+   }
+  },
+  {
+   "id": "F0368",
+   "url": "https://www.fema.gov/sites/default/files/documents/fema_npd_developing-and-maintaining-emergency_052125.pdf",
+   "via": "https://www.fema.gov/emergency-managers/national-preparedness/plan",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 2799823,
+    "lastModified": "Wed, 21 May 2025 17:08:48 GMT",
+    "checked": "2026-12-03",
+    "sha256": "0e78a4de0d0f4095bb78d887123d761e5f7232b3c20dad2b854db574690ddd48",
+    "sha1": "9de24b80934215284cf5700b26cf921f7c08655c"
+   },
+   "captures": [
+    [
+     "20260224085325",
+     "TXREXAETIIKSQTHVOAFSNT4SD56AQZK4",
+     "2712514"
+    ],
+    [
+     "20260325104118",
+     "TXREXAETIIKSQTHVOAFSNT4SD56AQZK4",
+     "2712500"
+    ],
+    [
+     "20260608040912",
+     "TXREXAETIIKSQTHVOAFSNT4SD56AQZK4",
+     "2712531"
+    ],
+    [
+     "20260623143648",
+     "TXREXAETIIKSQTHVOAFSNT4SD56AQZK4",
+     "2712527"
+    ],
+    [
+     "20260813065210",
+     "TXREXAETIIKSQTHVOAFSNT4SD56AQZK4",
+     "2712537"
+    ],
+    [
+     "20261122030955",
+     "TXREXAETIIKSQTHVOAFSNT4SD56AQZK4",
+     "2712521"
+    ],
+    [
+     "20261127110801",
+     "TXREXAETIIKSQTHVOAFSNT4SD56AQZK4",
+     "2712517"
+    ]
+   ],
+   "archive": {
+    "ts": "20261127110801",
+    "url": "https://web.archive.org/web/20261127110801id_/https://www.fema.gov/sites/default/files/documents/fema_npd_developing-and-maintaining-emergency_052125.pdf"
+   }
+  },
+  {
+   "id": "F0379",
+   "url": "https://www.uscg.mil/Portals/0/documents/resources/CP_3120_17C.pdf",
+   "captures": [
+    [
+     "20250731210240",
+     "NRST35FDNPN7XGWWAYCNP5TH6LWTNVHB",
+     "6213387"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 7176682,
+    "lastModified": "Thu, 24 Jul 2025 14:49:11 GMT",
+    "checked": "2026-12-03",
+    "sha256": "93a148c7f99733d0823aab56926128de7e7046112e6f68da8767de515760ee55",
+    "sha1": "6c653df4a36bdbfb9ad60604d7f667f2ed36d4e1"
+   },
+   "archive": {
+    "ts": "20250731210240",
+    "url": "https://web.archive.org/web/20250731210240id_/https://www.uscg.mil/Portals/0/documents/resources/CP_3120_17C.pdf"
+   }
+  },
+  {
+   "id": "F0380",
+   "url": "https://www.fema.gov/pdf/emergency/usr/usr_fog_sept_25_2003_color_final.pdf",
+   "captures": [
+    [
+     "20220901072609",
+     "CIFYI4KUFH7QOM5LFEHSJ4BLZIGFZOOS",
+     "1062601"
+    ],
+    [
+     "20221026185047",
+     "CIFYI4KUFH7QOM5LFEHSJ4BLZIGFZOOS",
+     "1193694"
+    ],
+    [
+     "20230518122658",
+     "CIFYI4KUFH7QOM5LFEHSJ4BLZIGFZOOS",
+     "1186692"
+    ],
+    [
+     "20240213213917",
+     "CIFYI4KUFH7QOM5LFEHSJ4BLZIGFZOOS",
+     "1177875"
+    ],
+    [
+     "20240520135006",
+     "CIFYI4KUFH7QOM5LFEHSJ4BLZIGFZOOS",
+     "1125424"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 2648459,
+    "lastModified": "Thu, 19 Jul 2012 12:45:57 GMT",
+    "checked": "2026-12-03",
+    "sha256": "5203ccc5773c75a040bdd9009f59c95ca3a8c717c0418def8773da94b6f3cb5e",
+    "sha1": "120b84715429ff0733ab290f24f02bca0c5cb9d2"
+   },
+   "archive": {
+    "ts": "20240520135006",
+    "url": "https://web.archive.org/web/20240520135006id_/https://www.fema.gov/pdf/emergency/usr/usr_fog_sept_25_2003_color_final.pdf"
+   }
+  },
+  {
+   "id": "F0381",
+   "url": "https://www.dhs.gov/xlibrary/assets/st/st-120108-final-shoring-guidebook.pdf",
+   "captures": [
+    [
+     "20260325103504",
+     "ZH75GGYSBLPRJ3FP73VYKKZTWQTBJTVK",
+     "2900117"
+    ],
+    [
+     "20260623143358",
+     "ZH75GGYSBLPRJ3FP73VYKKZTWQTBJTVK",
+     "2900110"
+    ],
+    [
+     "20261021184430",
+     "ZH75GGYSBLPRJ3FP73VYKKZTWQTBJTVK",
+     "3001780"
+    ],
+    [
+     "20261127110205",
+     "ZH75GGYSBLPRJ3FP73VYKKZTWQTBJTVK",
+     "2900114"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 3058570,
+    "lastModified": "Tue, 14 Feb 2012 16:41:46 GMT",
+    "checked": "2026-12-03",
+    "sha256": "a643f9c3e7d8d7167f5c1b8e16af17cc0d6f72043045021c342d91ecb04e8aeb",
+    "sha1": "c9ffd31b120adf14ecaffeeb852b33b42614ceaa"
+   },
+   "archive": {
+    "ts": "20261127110205",
+    "url": "https://web.archive.org/web/20261127110205id_/https://www.dhs.gov/xlibrary/assets/st/st-120108-final-shoring-guidebook.pdf"
+   }
+  },
+  {
+   "id": "F0384",
+   "url": "https://www.mvp.usace.army.mil/Portals/57/MVP%20Flood%20Fight%20Handbook%202022.pdf",
+   "captures": [
+    [
+     "20251210184511",
+     "HMNBL5GJWMDAXPQNHCNF6FUM6VVLNK4X",
+     "1817513"
+    ],
+    [
+     "20260408181640",
+     "HMNBL5GJWMDAXPQNHCNF6FUM6VVLNK4X",
+     "1815251"
+    ],
+    [
+     "20261127053731",
+     "HMNBL5GJWMDAXPQNHCNF6FUM6VVLNK4X",
+     "1865501"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 1895197,
+    "lastModified": "Wed, 11 Jan 2023 21:19:40 GMT",
+    "checked": "2026-12-03",
+    "sha256": "802ee309d0e145c4224f7dd17e9559715bec9e3129d8ea63bb0fc2467eaa32ad",
+    "sha1": "3b1a15f4c9b3060bbe0d389a5f168cf56ab6ab97"
+   },
+   "archive": {
+    "ts": "20261127053731",
+    "url": "https://web.archive.org/web/20261127053731id_/https://www.mvp.usace.army.mil/Portals/57/MVP%20Flood%20Fight%20Handbook%202022.pdf"
+   }
+  },
+  {
+   "id": "F0390",
+   "url": "https://www.fema.gov/sites/default/files/documents/fema_nuc-detonation-planning-guide.pdf",
+   "captures": [
+    [
+     "20260319125221",
+     "BPCSSEU6TFUNRUMIFZBSAEZU2BQVG6OY",
+     "15867616"
+    ],
+    [
+     "20260323220150",
+     "BPCSSEU6TFUNRUMIFZBSAEZU2BQVG6OY",
+     "15867631"
+    ],
+    [
+     "20260410021148",
+     "BPCSSEU6TFUNRUMIFZBSAEZU2BQVG6OY",
+     "15867636"
+    ],
+    [
+     "20260621225230",
+     "BPCSSEU6TFUNRUMIFZBSAEZU2BQVG6OY",
+     "15867624"
+    ],
+    [
+     "20261125193923",
+     "BPCSSEU6TFUNRUMIFZBSAEZU2BQVG6OY",
+     "15867634"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 16470095,
+    "lastModified": "Wed, 02 Aug 2023 17:54:02 GMT",
+    "checked": "2026-12-03",
+    "sha256": "d77550685227d652e13d515d717031ca81517eb150b5cb68aa79dbe2ac25aa1a",
+    "sha1": "0bc529129e9968d8d1882e43201334d0615379d8"
+   },
+   "archive": {
+    "ts": "20261125193923",
+    "url": "https://web.archive.org/web/20261125193923id_/https://www.fema.gov/sites/default/files/documents/fema_nuc-detonation-planning-guide.pdf"
+   }
+  },
+  {
+   "id": "F0391",
+   "url": "https://www.fema.gov/sites/default/files/documents/fema_oet-72-hour-nuclear-detonation-response-guidance.pdf",
+   "captures": [
+    [
+     "20260108135807",
+     "WAUI7UZDURKMNLDMSCPNQSZHMM7VHRGY",
+     "5710550"
+    ],
+    [
+     "20260125075255",
+     "WAUI7UZDURKMNLDMSCPNQSZHMM7VHRGY",
+     "5710530"
+    ],
+    [
+     "20260224062912",
+     "WAUI7UZDURKMNLDMSCPNQSZHMM7VHRGY",
+     "5710543"
+    ],
+    [
+     "20260319125219",
+     "WAUI7UZDURKMNLDMSCPNQSZHMM7VHRGY",
+     "5710538"
+    ],
+    [
+     "20260323220152",
+     "WAUI7UZDURKMNLDMSCPNQSZHMM7VHRGY",
+     "5710540"
+    ],
+    [
+     "20260621225237",
+     "WAUI7UZDURKMNLDMSCPNQSZHMM7VHRGY",
+     "5710554"
+    ],
+    [
+     "20261125193923",
+     "WAUI7UZDURKMNLDMSCPNQSZHMM7VHRGY",
+     "5710545"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 5894390,
+    "lastModified": "Wed, 02 Aug 2023 17:52:03 GMT",
+    "checked": "2026-12-03",
+    "sha256": "e312a9e0c64b8e4cda0c12677695744abd254cfbdc45c10b14d290a7e7c1ee1f",
+    "sha1": "b0288fd323a454c6ac6c909ed84b27633f53c4d8"
+   },
+   "archive": {
+    "ts": "20261125193923",
+    "url": "https://web.archive.org/web/20261125193923id_/https://www.fema.gov/sites/default/files/documents/fema_oet-72-hour-nuclear-detonation-response-guidance.pdf"
+   }
+  },
+  {
+   "id": "F0392",
+   "url": "https://www.fema.gov/sites/default/files/documents/fema_nuclear-detonation-preparedness_communicating-in-the-immediate-aftermath_v3_2024.pdf",
+   "captures": [
+    [
+     "20251212200701",
+     "FEYBODHDRVM6NJPFEXYTCKRHY36GORHL",
+     "2297158"
+    ],
+    [
+     "20251221090855",
+     "FEYBODHDRVM6NJPFEXYTCKRHY36GORHL",
+     "2297141"
+    ],
+    [
+     "20260109222700",
+     "FEYBODHDRVM6NJPFEXYTCKRHY36GORHL",
+     "2297147"
+    ],
+    [
+     "20260126055107",
+     "FEYBODHDRVM6NJPFEXYTCKRHY36GORHL",
+     "2297135"
+    ],
+    [
+     "20260225051509",
+     "FEYBODHDRVM6NJPFEXYTCKRHY36GORHL",
+     "2297146"
+    ],
+    [
+     "20260324142550",
+     "FEYBODHDRVM6NJPFEXYTCKRHY36GORHL",
+     "2297137"
+    ],
+    [
+     "20260622211747",
+     "FEYBODHDRVM6NJPFEXYTCKRHY36GORHL",
+     "2297149"
+    ],
+    [
+     "20261126145806",
+     "FEYBODHDRVM6NJPFEXYTCKRHY36GORHL",
+     "2297144"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 2429532,
+    "lastModified": "Tue, 02 Jul 2024 13:54:03 GMT",
+    "checked": "2026-12-03",
+    "sha256": "304ee9226fc8905f1a8c354d5ce4f114884c2d00e5180d8fe2885f47833c2258",
+    "sha1": "2930170ce38d59e6a5e525f1312a27c6fc6744eb"
+   },
+   "archive": {
+    "ts": "20261126145806",
+    "url": "https://web.archive.org/web/20261126145806id_/https://www.fema.gov/sites/default/files/documents/fema_nuclear-detonation-preparedness_communicating-in-the-immediate-aftermath_v3_2024.pdf"
+   }
+  },
+  {
+   "id": "F0393",
+   "url": "https://www.ready.gov/sites/default/files/2023-01/ready-gov_nuclear-detonation-safety_flyer1.pdf",
+   "via": "https://www.ready.gov/radiation",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 590695,
+    "lastModified": "Fri, 13 Jan 2023 21:52:01 GMT",
+    "checked": "2026-12-03",
+    "sha256": "28ad917aa30055f2449773c532bba0f3bb1f988a7aeadc8f43023b527a8f0392",
+    "sha1": "13ddf3ff44c50bef39ad6afe6681c4e08aaeb28c"
+   },
+   "captures": [
+    [
+     "20260805070258",
+     "CPO7H72EYUF66ONNNL7GNAOE4CFK5MUM",
+     "536558"
+    ],
+    [
+     "20260808215310",
+     "CPO7H72EYUF66ONNNL7GNAOE4CFK5MUM",
+     "536556"
+    ],
+    [
+     "20261026221829",
+     "CPO7H72EYUF66ONNNL7GNAOE4CFK5MUM",
+     "536558"
+    ]
+   ],
+   "archive": {
+    "ts": "20261026221829",
+    "url": "https://web.archive.org/web/20261026221829id_/https://www.ready.gov/sites/default/files/2023-01/ready-gov_nuclear-detonation-safety_flyer1.pdf"
+   }
+  },
+  {
+   "id": "F0395",
+   "url": "https://www.dhs.gov/sites/default/files/2025-08/25_0827_st_second_edition_2025_RDD_Immediate_Response_Guidance.pdf",
+   "captures": [
+    [
+     "20251012163531",
+     "PFEGTMXHFPFNCE3PFVE7GEM4HVXQR6Y2",
+     "4926418"
+    ],
+    [
+     "20260106221129",
+     "PFEGTMXHFPFNCE3PFVE7GEM4HVXQR6Y2",
+     "4821572"
+    ],
+    [
+     "20260108204514",
+     "PFEGTMXHFPFNCE3PFVE7GEM4HVXQR6Y2",
+     "4926425"
+    ],
+    [
+     "20260125111212",
+     "PFEGTMXHFPFNCE3PFVE7GEM4HVXQR6Y2",
+     "4926430"
+    ],
+    [
+     "20260224081938",
+     "PFEGTMXHFPFNCE3PFVE7GEM4HVXQR6Y2",
+     "4926415"
+    ],
+    [
+     "20260324013401",
+     "PFEGTMXHFPFNCE3PFVE7GEM4HVXQR6Y2",
+     "4926420"
+    ],
+    [
+     "20260622063711",
+     "PFEGTMXHFPFNCE3PFVE7GEM4HVXQR6Y2",
+     "4926417"
+    ],
+    [
+     "20261126034600",
+     "PFEGTMXHFPFNCE3PFVE7GEM4HVXQR6Y2",
+     "4926407"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 5208645,
+    "lastModified": "Wed, 27 Aug 2025 20:51:41 GMT",
+    "checked": "2026-12-03",
+    "sha256": "044976f941ec76c558100bb24ff8118690c1b5512aa6fa29d458c31ee938cb87",
+    "sha1": "794869b2e72bcad1136f2d49f3119c3d6f08fb1a"
+   },
+   "archive": {
+    "ts": "20261126034600",
+    "url": "https://web.archive.org/web/20261126034600id_/https://www.dhs.gov/sites/default/files/2025-08/25_0827_st_second_edition_2025_RDD_Immediate_Response_Guidance.pdf"
+   }
+  },
+  {
+   "id": "F0420",
+   "url": "https://www.fema.gov/sites/default/files/documents/fema_chemical-incident-kpf-2022.pdf",
+   "captures": [
+    [
+     "20241016224600",
+     "6AQGTI4KKKAYLKA3OMGKSKF2GVABCHCK",
+     "13817785"
+    ],
+    [
+     "20250126043148",
+     "6AQGTI4KKKAYLKA3OMGKSKF2GVABCHCK",
+     "13825195"
+    ],
+    [
+     "20250202103153",
+     "6AQGTI4KKKAYLKA3OMGKSKF2GVABCHCK",
+     "13919016"
+    ],
+    [
+     "20250202201452",
+     "6AQGTI4KKKAYLKA3OMGKSKF2GVABCHCK",
+     "13917182"
+    ],
+    [
+     "20250731004232",
+     "6AQGTI4KKKAYLKA3OMGKSKF2GVABCHCK",
+     "13825213"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 14194079,
+    "lastModified": "Mon, 24 Jul 2023 16:04:33 GMT",
+    "checked": "2026-12-03",
+    "sha256": "ed1ac7e6be9547a41c46e15ff087a9b0023dc493a7a62d8f5cb130cfc46f8127",
+    "sha1": "f02069a38a528185a81b730ca928ba3540111c4a"
+   },
+   "archive": {
+    "ts": "20250731004232",
+    "url": "https://web.archive.org/web/20250731004232id_/https://www.fema.gov/sites/default/files/documents/fema_chemical-incident-kpf-2022.pdf"
+   }
+  },
+  {
+   "id": "F0421",
+   "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-04/ERG2024-Eng-Web-a.pdf",
+   "via": "https://www.phmsa.dot.gov/training/hazmat/erg/erg2024-pdf-accessible-english",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 11571788,
+    "lastModified": "Tue, 02 Apr 2024 20:41:21 GMT",
+    "checked": "2026-12-03",
+    "sha256": "180eb92e649d1ada7d2f39855da70d5742ff211d6863a8804ed2abb835c96e30",
+    "sha1": "1257fe5678ba466a2343a25469da1c9f14478e71"
+   },
+   "captures": [
+    [
+     "20261111211022",
+     "CJL74VTYXJDGUI2DUJKGTWQ4T4KEPDTR",
+     "10211936"
+    ],
+    [
+     "20261114072925",
+     "CJL74VTYXJDGUI2DUJKGTWQ4T4KEPDTR",
+     "10211936"
+    ]
+   ],
+   "archive": {
+    "ts": "20261114072925",
+    "url": "https://web.archive.org/web/20261114072925id_/https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-04/ERG2024-Eng-Web-a.pdf"
+   }
+  },
+  {
+   "id": "F0422",
+   "url": "https://www.fema.gov/sites/default/files/2020-07/hazardous-materials-incidents.pdf",
+   "captures": [
+    [
+     "20250629153358",
+     "75M23RQENENB7JX45CE35ENEUFERAO2J",
+     "508640"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 533897,
+    "lastModified": "Wed, 01 Jul 2020 19:50:25 GMT",
+    "checked": "2026-12-03",
+    "sha256": "1adb5d71bbc61e6665927d6080843d1a6e5d5f698833d2bcb5078a7dc8b1a51b",
+    "sha1": "ff59adc604691a1fa6fce889be91a4a149103b49"
+   },
+   "archive": {
+    "ts": "20250629153358",
+    "url": "https://web.archive.org/web/20250629153358id_/https://www.fema.gov/sites/default/files/2020-07/hazardous-materials-incidents.pdf"
+   }
+  },
+  {
+   "id": "F0429",
+   "url": "https://www.fema.gov/sites/default/files/documents/fema_biological-incident-kpf-2022.pdf",
+   "captures": [
+    [
+     "20250123222127",
+     "O2F4U2JHBHRABJNBZWM3IWMC66DZSPEA",
+     "5382437"
+    ],
+    [
+     "20250126043158",
+     "O2F4U2JHBHRABJNBZWM3IWMC66DZSPEA",
+     "5382436"
+    ],
+    [
+     "20250202093518",
+     "O2F4U2JHBHRABJNBZWM3IWMC66DZSPEA",
+     "5425208"
+    ],
+    [
+     "20250202191114",
+     "O2F4U2JHBHRABJNBZWM3IWMC66DZSPEA",
+     "5425217"
+    ],
+    [
+     "20250225005217",
+     "O2F4U2JHBHRABJNBZWM3IWMC66DZSPEA",
+     "5379258"
+    ],
+    [
+     "20250402231123",
+     "O2F4U2JHBHRABJNBZWM3IWMC66DZSPEA",
+     "5379554"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 5477519,
+    "lastModified": "Wed, 02 Aug 2023 14:03:28 GMT",
+    "checked": "2026-12-03",
+    "sha256": "0275b53380460dfb8e23b69ebb0368e5fa933281f22246e71aa74406ba8efb20",
+    "sha1": "768bca692709e200a5a1cd99b45982f787993c80"
+   },
+   "archive": {
+    "ts": "20250402231123",
+    "url": "https://web.archive.org/web/20250402231123id_/https://www.fema.gov/sites/default/files/documents/fema_biological-incident-kpf-2022.pdf"
+   }
+  },
+  {
+   "id": "F0437",
+   "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-04/ERG2024-Eng-Web-a.pdf",
+   "via": "https://www.phmsa.dot.gov/training/hazmat/erg/erg2024-pdf-accessible-english",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 11571788,
+    "lastModified": "Tue, 02 Apr 2024 20:41:21 GMT",
+    "checked": "2026-12-03",
+    "sha256": "180eb92e649d1ada7d2f39855da70d5742ff211d6863a8804ed2abb835c96e30",
+    "sha1": "1257fe5678ba466a2343a25469da1c9f14478e71"
+   },
+   "captures": [
+    [
+     "20261111211022",
+     "CJL74VTYXJDGUI2DUJKGTWQ4T4KEPDTR",
+     "10211936"
+    ],
+    [
+     "20261114072925",
+     "CJL74VTYXJDGUI2DUJKGTWQ4T4KEPDTR",
+     "10211936"
+    ]
+   ],
+   "archive": {
+    "ts": "20261114072925",
+    "url": "https://web.archive.org/web/20261114072925id_/https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-04/ERG2024-Eng-Web-a.pdf"
+   }
+  },
+  {
+   "id": "F0452",
+   "url": "https://www.nrcs.usda.gov/sites/default/files/2025-01/Field-Book-for-Describing-and-Sampling-Soils-v4.pdf",
+   "captures": [
+    [
+     "20250130060442",
+     "3ZEA2QIOJ5X2MLYANMA4JXQZ4WZ5SZWH",
+     "5075662"
+    ],
+    [
+     "20250204104012",
+     "3ZEA2QIOJ5X2MLYANMA4JXQZ4WZ5SZWH",
+     "5115712"
+    ],
+    [
+     "20250204173149",
+     "3ZEA2QIOJ5X2MLYANMA4JXQZ4WZ5SZWH",
+     "5132536"
+    ],
+    [
+     "20250315061230",
+     "3ZEA2QIOJ5X2MLYANMA4JXQZ4WZ5SZWH",
+     "5117160"
+    ],
+    [
+     "20250327070445",
+     "6BGT4KQJFL7LNG6V4GJ52X3VYFN57I4Z",
+     "4934117"
+    ],
+    [
+     "20250611045409",
+     "3ZEA2QIOJ5X2MLYANMA4JXQZ4WZ5SZWH",
+     "5075724"
+    ],
+    [
+     "20260901045207",
+     "3ZEA2QIOJ5X2MLYANMA4JXQZ4WZ5SZWH",
+     "5242156"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 5497270,
+    "lastModified": "Tue, 07 Jan 2025 14:44:31 GMT",
+    "checked": "2026-12-03",
+    "sha256": "c792f1594d4374775b11cad10fb91298f193f47203e1ef41ccf88c520de51225",
+    "sha1": "de480d410e4f6fa62f006b01c4de19e5b3d966c7"
+   },
+   "archive": {
+    "ts": "20260901045207",
+    "url": "https://web.archive.org/web/20260901045207id_/https://www.nrcs.usda.gov/sites/default/files/2025-01/Field-Book-for-Describing-and-Sampling-Soils-v4.pdf"
+   }
+  },
+  {
+   "id": "F0466",
+   "url": "https://www.nrcs.usda.gov/sites/default/files/2023-01/7385.pdf",
+   "captures": [
+    [
+     "20240802173510",
+     "2YLKLVVTIV5WBEBZWKDJKTXXICFU5CWG",
+     "2969776"
+    ],
+    [
+     "20240905014345",
+     "2YLKLVVTIV5WBEBZWKDJKTXXICFU5CWG",
+     "2969473"
+    ],
+    [
+     "20250204083146",
+     "2YLKLVVTIV5WBEBZWKDJKTXXICFU5CWG",
+     "3020438"
+    ],
+    [
+     "20250623023745",
+     "2YLKLVVTIV5WBEBZWKDJKTXXICFU5CWG",
+     "3026153"
+    ],
+    [
+     "20261012161925",
+     "2YLKLVVTIV5WBEBZWKDJKTXXICFU5CWG",
+     "3072391"
+    ],
+    [
+     "20261119042126",
+     "2YLKLVVTIV5WBEBZWKDJKTXXICFU5CWG",
+     "3075487"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 3725905,
+    "lastModified": "Fri, 13 Jan 2023 17:26:23 GMT",
+    "checked": "2026-12-03",
+    "sha256": "6018b113d3b6196ffb5c21af3ab6b5ef971a42f5e02dabc9ff86646152351751",
+    "sha1": "d616a5d6b3457b609039b286954ef7408b4e8ac6"
+   },
+   "archive": {
+    "ts": "20261119042126",
+    "url": "https://web.archive.org/web/20261119042126id_/https://www.nrcs.usda.gov/sites/default/files/2023-01/7385.pdf"
+   }
+  },
+  {
+   "id": "F0480",
+   "url": "https://www.aphis.usda.gov/sites/default/files/avian-influenza-factsheet.pdf",
+   "via": "https://www.aphis.usda.gov/livestock-poultry-disease/avian/defend-the-flock/resources",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 248161,
+    "lastModified": "Mon, 04 May 2026 12:21:26 GMT",
+    "checked": "2026-12-03",
+    "sha256": "73f084363c1298945f8ac9d37796fd09886c2e3c26c3902077b282a6c62d1d7d",
+    "sha1": "6cacbb4d5038600a7a11a7ae79b10e67e9d46bbb"
+   },
+   "captures": [],
+   "archive": null
+  },
+  {
+   "id": "F0517",
+   "url": "https://efotg.sc.egov.usda.gov/references/public/WI/Soil_Quality_Test_Kit_Guide.pdf",
+   "captures": [
+    [
+     "20250206035822",
+     "QTDK5SZCMGDQYTNPSN4JEI3DO2ZVV6V3",
+     "1200386"
+    ],
+    [
+     "20250522102404",
+     "QTDK5SZCMGDQYTNPSN4JEI3DO2ZVV6V3",
+     "1183555"
+    ],
+    [
+     "20250527104316",
+     "QTDK5SZCMGDQYTNPSN4JEI3DO2ZVV6V3",
+     "1183346"
+    ],
+    [
+     "20250610230938",
+     "QTDK5SZCMGDQYTNPSN4JEI3DO2ZVV6V3",
+     "1183347"
+    ],
+    [
+     "20250919020418",
+     "QTDK5SZCMGDQYTNPSN4JEI3DO2ZVV6V3",
+     "1182907"
+    ]
+   ],
+   "live": {
+    "status": 500,
+    "type": "text/html",
+    "bytes": 1208,
+    "lastModified": "",
+    "checked": "2026-12-03"
+   },
+   "archive": null
+  },
+  {
+   "id": "F0518",
+   "url": "https://www.fna.usda.gov/node/14392",
+   "via": "https://www.fna.usda.gov/tn/fbg",
+   "live": {
+    "status": 200,
+    "type": "text/html",
+    "bytes": 42996,
+    "lastModified": "Fri, 04 Dec 2026 00:55:22 GMT",
+    "checked": "2026-12-03",
+    "final": "https://www.fna.usda.gov/tn/fbg/food-buying-guide"
+   },
+   "captures": [
+    [
+     "20260808043349",
+     "GEO4F732IODXXPSTAGTPD2URWVAFS2LV",
+     "10562"
+    ],
+    [
+     "20261114230558",
+     "TZHSBNJBVA3XMPSWJ2OSNEZE2HUK7TEQ",
+     "10257"
+    ],
+    [
+     "20261115005439",
+     "7AV7UMI5RY5FQEOFM6DL4L7OGSJVJCME",
+     "10924"
+    ]
+   ],
+   "archive": null
+  },
+  {
+   "id": "F0532",
+   "url": "https://www.huduser.gov/publications/pdf/residential.pdf",
+   "captures": [
+    [
+     "20250202223747",
+     "MHFS66J4PLEZPQUKGI2HXSXAKM4MDE7M",
+     "24670759"
+    ],
+    [
+     "20250208022726",
+     "MHFS66J4PLEZPQUKGI2HXSXAKM4MDE7M",
+     "24670718"
+    ],
+    [
+     "20250922170603",
+     "MHFS66J4PLEZPQUKGI2HXSXAKM4MDE7M",
+     "24622341"
+    ],
+    [
+     "20260128220407",
+     "MHFS66J4PLEZPQUKGI2HXSXAKM4MDE7M",
+     "24622346"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 25487244,
+    "lastModified": "Tue, 10 Oct 2017 15:49:22 GMT",
+    "checked": "2026-12-03",
+    "sha256": "9e8e5c62a965afd2c8f98fb4faacdb07ac7f9735435d43d10082cac82cf083ba",
+    "sha1": "61cb2f793c7ac997c28a32347bcae05338c193ec"
+   },
+   "archive": {
+    "ts": "20260128220407",
+    "url": "https://web.archive.org/web/20260128220407id_/https://www.huduser.gov/publications/pdf/residential.pdf"
+   }
+  },
+  {
+   "id": "F0539",
+   "url": "https://www.fpl.fs.usda.gov/documnts/fplgtr/fplgtr117.pdf",
+   "captures": [
+    [
+     "20230622013957",
+     "2S36OQSQHQ533FIAMRT74A2LNX7RV34W",
+     "4142222"
+    ],
+    [
+     "20240708113142",
+     "2S36OQSQHQ533FIAMRT74A2LNX7RV34W",
+     "4141061"
+    ],
+    [
+     "20240920205816",
+     "ULAFPJODBFMWWJQTYGQILPG7D5OJZPKL",
+     "1024697"
+    ],
+    [
+     "20250206084801",
+     "2S36OQSQHQ533FIAMRT74A2LNX7RV34W",
+     "4238912"
+    ],
+    [
+     "20250628154800",
+     "2S36OQSQHQ533FIAMRT74A2LNX7RV34W",
+     "4142249"
+    ],
+    [
+     "20260407020622",
+     "2S36OQSQHQ533FIAMRT74A2LNX7RV34W",
+     "4140644"
+    ],
+    [
+     "20260814155854",
+     "2S36OQSQHQ533FIAMRT74A2LNX7RV34W",
+     "4142347"
+    ]
+   ],
+   "archive": null
+  },
+  {
+   "id": "F0550",
+   "url": "https://stacks.cdc.gov/view/cdc/21748/cdc_21748_DS1.pdf",
+   "via": "https://stacks.cdc.gov/view/cdc/21748",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 6973517,
+    "lastModified": "",
+    "checked": "2026-12-03",
+    "sha256": "17cef71a57649c6126007d58a61e9eaff11e079c3734e532b673679b416771b3",
+    "sha1": "c982b383a788b513d8b9b53f2921e58d378c779d"
+   },
+   "captures": [
+    [
+     "20240613174742",
+     "ZGBLHA5HRC2RHWFZWU7SSIPFRU3YY545",
+     "6612491"
+    ],
+    [
+     "20240910100120",
+     "ZGBLHA5HRC2RHWFZWU7SSIPFRU3YY545",
+     "6845047"
+    ],
+    [
+     "20241212235549",
+     "ZGBLHA5HRC2RHWFZWU7SSIPFRU3YY545",
+     "6652212"
+    ],
+    [
+     "20250401062714",
+     "ZGBLHA5HRC2RHWFZWU7SSIPFRU3YY545",
+     "6649091"
+    ],
+    [
+     "20250904021026",
+     "ZGBLHA5HRC2RHWFZWU7SSIPFRU3YY545",
+     "6650411"
+    ]
+   ],
+   "archive": {
+    "ts": "20250904021026",
+    "url": "https://web.archive.org/web/20250904021026id_/https://stacks.cdc.gov/view/cdc/21748/cdc_21748_DS1.pdf"
+   }
+  },
+  {
+   "id": "F0556",
+   "url": "https://www.huduser.gov/portal/sites/default/files/pdf/Guide-Durability-by-Design.pdf",
+   "captures": [
+    [
+     "20250220162609",
+     "ESPFALK7YQVLKRFIV4Y6NTBPQGJ35MNA",
+     "8865976"
+    ],
+    [
+     "20250220173302",
+     "ESPFALK7YQVLKRFIV4Y6NTBPQGJ35MNA",
+     "8866085"
+    ],
+    [
+     "20250220182315",
+     "ESPFALK7YQVLKRFIV4Y6NTBPQGJ35MNA",
+     "8866093"
+    ],
+    [
+     "20250316130928",
+     "ESPFALK7YQVLKRFIV4Y6NTBPQGJ35MNA",
+     "8859913"
+    ],
+    [
+     "20260306033252",
+     "ESPFALK7YQVLKRFIV4Y6NTBPQGJ35MNA",
+     "8925659"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 9778591,
+    "lastModified": "Tue, 10 Nov 2015 16:53:12 GMT",
+    "checked": "2026-12-03",
+    "sha256": "f03d627f33b1c667e385598ce65dd9fc5c34e265efc75713239e31a0804c9e73",
+    "sha1": "249e502d5fc42ab544a8af31e6cc2f8193beb1a0"
+   },
+   "archive": {
+    "ts": "20260306033252",
+    "url": "https://web.archive.org/web/20260306033252id_/https://www.huduser.gov/portal/sites/default/files/pdf/Guide-Durability-by-Design.pdf"
+   }
+  },
+  {
+   "id": "F0571",
+   "url": "https://www.fpl.fs.usda.gov/documnts/misc/em7700_8--entire-publication.pdf",
+   "captures": [
+    [
+     "20240414180426",
+     "Y465ESN5IKGIHF7RTLAVRDB5X7DCJADH",
+     "913042"
+    ],
+    [
+     "20240521024657",
+     "AW4WPRJWDLRQYT3RJEKURNWXTLCNPASJ",
+     "13861902"
+    ],
+    [
+     "20250325021500",
+     "IIW5VO7CISTLQIPSRETDZIBREDKFRJZI",
+     "4360362"
+    ]
+   ],
+   "archive": null
+  },
+  {
+   "id": "F0586",
+   "url": "https://www.fema.gov/sites/default/files/2026-07/fema_building-science_p-259_072026.pdf",
+   "captures": [
+    [
+     "20260820122247",
+     "RWHRPUMFSTP6FJ5FGYBVNSFAZ7FI5JPH",
+     "25583336"
+    ]
+   ],
+   "live": {
+    "status": 404,
+    "type": "text/html",
+    "bytes": 660233,
+    "lastModified": "Tue, 25 Mar 2025 15:37:04 GMT",
+    "checked": "2026-12-03"
+   },
+   "archive": null
+  },
+  {
+   "id": "F0588",
+   "url": "https://www.fema.gov/sites/default/files/documents/fema_p-804-technical-advisory_072023.pdf",
+   "captures": [
+    [
+     "20230803122329",
+     "DQ7WV25AGAVXTQAQHSE75NL3N6H43BEL",
+     "410548"
+    ],
+    [
+     "20230810154619",
+     "DQ7WV25AGAVXTQAQHSE75NL3N6H43BEL",
+     "410549"
+    ],
+    [
+     "20240721080208",
+     "DQ7WV25AGAVXTQAQHSE75NL3N6H43BEL",
+     "414365"
+    ],
+    [
+     "20241116214132",
+     "DQ7WV25AGAVXTQAQHSE75NL3N6H43BEL",
+     "414367"
+    ],
+    [
+     "20250208103649",
+     "DQ7WV25AGAVXTQAQHSE75NL3N6H43BEL",
+     "416537"
+    ],
+    [
+     "20250429223342",
+     "DQ7WV25AGAVXTQAQHSE75NL3N6H43BEL",
+     "410554"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 434769,
+    "lastModified": "Mon, 31 Jul 2023 15:27:34 GMT",
+    "checked": "2026-12-03",
+    "sha256": "ad38698f7ed0b784a6a6557d01392ab1c635a4d61574a5b2a896245e8c4cbbfb",
+    "sha1": "1c3f6aeba0302b79c0103c89feb57b6f8fcd848b"
+   },
+   "archive": {
+    "ts": "20250429223342",
+    "url": "https://web.archive.org/web/20250429223342id_/https://www.fema.gov/sites/default/files/documents/fema_p-804-technical-advisory_072023.pdf"
+   }
+  },
+  {
+   "id": "F0589",
+   "url": "https://www.fema.gov/sites/default/files/documents/fema_building-science-catalog_12-29-21.pdf",
+   "captures": [
+    [
+     "20230811052644",
+     "SR2KE234I2XWIUWRAFGFJF63LWEPLXQR",
+     "6894606"
+    ],
+    [
+     "20241117205001",
+     "SR2KE234I2XWIUWRAFGFJF63LWEPLXQR",
+     "6485914"
+    ],
+    [
+     "20241210085402",
+     "SR2KE234I2XWIUWRAFGFJF63LWEPLXQR",
+     "6492661"
+    ],
+    [
+     "20250129094018",
+     "SR2KE234I2XWIUWRAFGFJF63LWEPLXQR",
+     "6496199"
+    ],
+    [
+     "20250209043954",
+     "SR2KE234I2XWIUWRAFGFJF63LWEPLXQR",
+     "6518842"
+    ],
+    [
+     "20260928101351",
+     "SR2KE234I2XWIUWRAFGFJF63LWEPLXQR",
+     "6518703"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 8243404,
+    "lastModified": "Wed, 26 Jan 2022 18:22:57 GMT",
+    "checked": "2026-12-03",
+    "sha256": "723d84fefb4cdec4d86f32702de093feab8e9955a6eb583c468eb0d4aecb54ea",
+    "sha1": "9474a26b7c46af6452d1014c5497db5d88f5de11"
+   },
+   "archive": {
+    "ts": "20260928101351",
+    "url": "https://web.archive.org/web/20260928101351id_/https://www.fema.gov/sites/default/files/documents/fema_building-science-catalog_12-29-21.pdf"
+   }
+  },
+  {
+   "id": "F0590",
+   "url": "https://www.mvp.usace.army.mil/Portals/57/MVP%20Flood%20Fight%20Handbook%202022.pdf",
+   "captures": [
+    [
+     "20251210184511",
+     "HMNBL5GJWMDAXPQNHCNF6FUM6VVLNK4X",
+     "1817513"
+    ],
+    [
+     "20260408181640",
+     "HMNBL5GJWMDAXPQNHCNF6FUM6VVLNK4X",
+     "1815251"
+    ],
+    [
+     "20261127053731",
+     "HMNBL5GJWMDAXPQNHCNF6FUM6VVLNK4X",
+     "1865501"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 1895197,
+    "lastModified": "Wed, 11 Jan 2023 21:19:40 GMT",
+    "checked": "2026-12-03",
+    "sha256": "802ee309d0e145c4224f7dd17e9559715bec9e3129d8ea63bb0fc2467eaa32ad",
+    "sha1": "3b1a15f4c9b3060bbe0d389a5f168cf56ab6ab97"
+   },
+   "archive": {
+    "ts": "20261127053731",
+    "url": "https://web.archive.org/web/20261127053731id_/https://www.mvp.usace.army.mil/Portals/57/MVP%20Flood%20Fight%20Handbook%202022.pdf"
+   }
+  },
+  {
+   "id": "F0605",
+   "url": "https://www.publications.usace.army.mil/Portals/76/EM%20385-1-1%20_EFFECTIVE%2015%20March%202024.pdf",
+   "captures": [
+    [
+     "20240223112259",
+     "HMYAIKL7HP3DRNC7QTXUDWYGF7GG5YPZ",
+     "991311"
+    ],
+    [
+     "20240608134434",
+     "OZBGYTFYMLLPIJYMB7CWL2UWMAL3VCL2",
+     "4923088"
+    ],
+    [
+     "20250203170111",
+     "OZBGYTFYMLLPIJYMB7CWL2UWMAL3VCL2",
+     "4922091"
+    ],
+    [
+     "20251008225909",
+     "OZBGYTFYMLLPIJYMB7CWL2UWMAL3VCL2",
+     "4921142"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 5161643,
+    "lastModified": "Thu, 09 Nov 2023 05:24:15 GMT",
+    "checked": "2026-12-03",
+    "sha256": "f0361ae0a2601a4fb3490687a3915f08c7e2be86b7e6186e7739bcd231913bb8",
+    "sha1": "76426c4cb862d6f4270c0fc565ea966017ba897a"
+   },
+   "archive": {
+    "ts": "20251008225909",
+    "url": "https://web.archive.org/web/20251008225909id_/https://www.publications.usace.army.mil/Portals/76/EM%20385-1-1%20_EFFECTIVE%2015%20March%202024.pdf"
+   }
+  },
+  {
+   "id": "F0608",
+   "url": "https://www.fpl.fs.usda.gov/documnts/techline/fuel-value-calculator.pdf",
+   "captures": [
+    [
+     "20240310002548",
+     "AVX4APC77BYEHFD6TKN5QG7LM7ZWODC5",
+     "384009"
+    ]
+   ],
+   "archive": null
+  },
+  {
+   "id": "F0625",
+   "url": "https://www.osha.gov/sites/default/files/publications/OSHA4480.pdf",
+   "captures": [
+    [
+     "20251014092409",
+     "V6KE62UOTRD4EJ6OVQQOS7D5H45SF2QN",
+     "218355"
+    ],
+    [
+     "20251219201743",
+     "V6KE62UOTRD4EJ6OVQQOS7D5H45SF2QN",
+     "223353"
+    ],
+    [
+     "20260331091648",
+     "V6KE62UOTRD4EJ6OVQQOS7D5H45SF2QN",
+     "236883"
+    ],
+    [
+     "20260412093052",
+     "V6KE62UOTRD4EJ6OVQQOS7D5H45SF2QN",
+     "223545"
+    ],
+    [
+     "20260726173020",
+     "V6KE62UOTRD4EJ6OVQQOS7D5H45SF2QN",
+     "223334"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 293248,
+    "lastModified": "Mon, 13 Jan 2025 16:00:11 GMT",
+    "checked": "2026-12-03",
+    "sha256": "645ef82044869a98133b114fcdf93fa323f92b69443b0c4e1eb61536d43b0f0f",
+    "sha1": "af944f6a8e9c47c227ceac20e97c7d3f3b22ea0d"
+   },
+   "archive": {
+    "ts": "20260726173020",
+    "url": "https://web.archive.org/web/20260726173020id_/https://www.osha.gov/sites/default/files/publications/OSHA4480.pdf"
+   }
+  },
+  {
+   "id": "F0632",
+   "url": "https://www.cdc.gov/niosh/docs/2009-113/pdfs/2009-113.pdf",
+   "captures": [
+    [
+     "20251017020515",
+     "GO33P7E42CIBF4BNAPS6XNP2F37CM7RZ",
+     "1282730"
+    ],
+    [
+     "20251123014230",
+     "GO33P7E42CIBF4BNAPS6XNP2F37CM7RZ",
+     "1282184"
+    ],
+    [
+     "20260429205559",
+     "GO33P7E42CIBF4BNAPS6XNP2F37CM7RZ",
+     "1346130"
+    ],
+    [
+     "20260430225450",
+     "GO33P7E42CIBF4BNAPS6XNP2F37CM7RZ",
+     "1282654"
+    ],
+    [
+     "20260511220037",
+     "GO33P7E42CIBF4BNAPS6XNP2F37CM7RZ",
+     "1282181"
+    ],
+    [
+     "20260726080109",
+     "GO33P7E42CIBF4BNAPS6XNP2F37CM7RZ",
+     "1282210"
+    ],
+    [
+     "20261118184902",
+     "GO33P7E42CIBF4BNAPS6XNP2F37CM7RZ",
+     "1282204"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 1542632,
+    "lastModified": "Thu, 18 Jun 2026 16:51:39 GMT",
+    "checked": "2026-12-03",
+    "sha256": "c5d468367a37d3659aa7ca42689e0559621d9f559fe5a6df5a4c4f73f13ef4de",
+    "sha1": "33b7b7fc9cd09012f02d03e5ebb5fa2efe267e39"
+   },
+   "archive": {
+    "ts": "20261118184902",
+    "url": "https://web.archive.org/web/20261118184902id_/https://www.cdc.gov/niosh/docs/2009-113/pdfs/2009-113.pdf"
+   }
+  },
+  {
+   "id": "F0648",
+   "url": "https://www.rd.usda.gov/sites/default/files/UEP_Bulletin_1728F-804.pdf",
+   "captures": [
+    [
+     "20220122170258",
+     "3TRJ5YGWCYCDNXTU2TQ3XSFBLCHUYERA",
+     "12327946"
+    ],
+    [
+     "20230308015146",
+     "3TRJ5YGWCYCDNXTU2TQ3XSFBLCHUYERA",
+     "12514087"
+    ],
+    [
+     "20230923111738",
+     "X44JOFLHPXCEV255DKUTXMQWRC5VA3GT",
+     "992913"
+    ],
+    [
+     "20231024105425",
+     "3TRJ5YGWCYCDNXTU2TQ3XSFBLCHUYERA",
+     "12362073"
+    ],
+    [
+     "20240926195737",
+     "3TRJ5YGWCYCDNXTU2TQ3XSFBLCHUYERA",
+     "12368051"
+    ],
+    [
+     "20250310205359",
+     "IHB477OTR2ZXH6QCYGG2FNH2P7GIACQB",
+     "12370753"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 12533058,
+    "lastModified": "Wed, 13 Nov 2024 18:49:25 GMT",
+    "checked": "2026-12-03",
+    "sha256": "f36faa0c677b5b168021b6777736b0d95f810f367dc7b132a8dd80916580437f",
+    "sha1": "41c3cffdd38eb373fa02c18da2b4fa7fcc800a01"
+   },
+   "archive": {
+    "ts": "20250310205359",
+    "url": "https://web.archive.org/web/20250310205359id_/https://www.rd.usda.gov/sites/default/files/UEP_Bulletin_1728F-804.pdf"
+   }
+  },
+  {
+   "id": "F0649",
+   "url": "https://www.rd.usda.gov/files/UEP_Bulletin_1724E-200.pdf",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 12204346,
+    "lastModified": "Thu, 09 Jul 2020 14:07:57 GMT",
+    "checked": "2026-12-03",
+    "sha256": "c67e3d7a6e16b61764d8efe5847ae23bb9938c35b8c1243d410fed3c716be933",
+    "sha1": "f33a0ac3eae30b901274ad299aad9bc20900878a",
+    "final": "https://www.rd.usda.gov/sites/default/files/UEP_Bulletin_1724E-200.pdf"
+   },
+   "captures": [
+    [
+     "20240926180724",
+     "6M5AVQ7K4MFZAETUVUUZVLM3YIEQBB4K",
+     "11786867"
+    ],
+    [
+     "20241128103631",
+     "6M5AVQ7K4MFZAETUVUUZVLM3YIEQBB4K",
+     "11786854"
+    ],
+    [
+     "20250106060136",
+     "6M5AVQ7K4MFZAETUVUUZVLM3YIEQBB4K",
+     "11786848"
+    ],
+    [
+     "20250208180318",
+     "6M5AVQ7K4MFZAETUVUUZVLM3YIEQBB4K",
+     "11818831"
+    ],
+    [
+     "20250313021929",
+     "6M5AVQ7K4MFZAETUVUUZVLM3YIEQBB4K",
+     "11786871"
+    ],
+    [
+     "20250930192826",
+     "6M5AVQ7K4MFZAETUVUUZVLM3YIEQBB4K",
+     "11785228"
+    ]
+   ],
+   "archive": {
+    "ts": "20250930192826",
+    "url": "https://web.archive.org/web/20250930192826id_/https://www.rd.usda.gov/sites/default/files/UEP_Bulletin_1724E-200.pdf"
+   }
+  },
+  {
+   "id": "F0657",
+   "url": "https://www.marines.mil/Portals/1/MCRP%203-40.3C%20With%20Erratum%20z.pdf",
+   "captures": [
+    [
+     "20231201172538",
+     "AXFHC2AXUBUL6PMBQFS7YQYJP2NOI755",
+     "1018045"
+    ],
+    [
+     "20240305095533",
+     "35A7DGNTQJZIBMGH33NLUY7CICGXU4XV",
+     "2394929"
+    ],
+    [
+     "20261008005048",
+     "35A7DGNTQJZIBMGH33NLUY7CICGXU4XV",
+     "2394428"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 2403297,
+    "lastModified": "Thu, 10 Dec 2015 16:26:48 GMT",
+    "checked": "2026-12-03",
+    "sha256": "efe13abc2cb3a9e712af71a95ef4ee06fb2bda5d84bbd6436ba36266ccd1098c",
+    "sha1": "df41f199b3827280b0c7dedaba63e2408d7a72f5"
+   },
+   "archive": {
+    "ts": "20261008005048",
+    "url": "https://web.archive.org/web/20261008005048id_/https://www.marines.mil/Portals/1/MCRP%203-40.3C%20With%20Erratum%20z.pdf"
+   }
+  },
+  {
+   "id": "F0661",
+   "url": "https://www.cisa.gov/sites/default/files/publications/CGTTP_6-01_1B_Radiotelephone_Handbook.pdf",
+   "captures": [
+    [
+     "20240930160223",
+     "J2JMPUADZO5K3DT44SAPIXTQPW5OREIP",
+     "644175"
+    ],
+    [
+     "20241130134740",
+     "J2JMPUADZO5K3DT44SAPIXTQPW5OREIP",
+     "619299"
+    ],
+    [
+     "20250201191737",
+     "J2JMPUADZO5K3DT44SAPIXTQPW5OREIP",
+     "619294"
+    ],
+    [
+     "20250202091905",
+     "J2JMPUADZO5K3DT44SAPIXTQPW5OREIP",
+     "621759"
+    ],
+    [
+     "20250203222537",
+     "J2JMPUADZO5K3DT44SAPIXTQPW5OREIP",
+     "619253"
+    ],
+    [
+     "20250218175431",
+     "J2JMPUADZO5K3DT44SAPIXTQPW5OREIP",
+     "621772"
+    ],
+    [
+     "20250222111901",
+     "J2JMPUADZO5K3DT44SAPIXTQPW5OREIP",
+     "619303"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 724742,
+    "lastModified": "Mon, 10 Oct 2022 15:28:37 GMT",
+    "checked": "2026-12-03",
+    "sha256": "652c18957c3dc7805ea99c8048a6cff55584f717229ff4c5ef717c70952e2550",
+    "sha1": "4e92c7d003cbbaad8e7ce480f45e707dbae8910f"
+   },
+   "archive": {
+    "ts": "20250222111901",
+    "url": "https://web.archive.org/web/20250222111901id_/https://www.cisa.gov/sites/default/files/publications/CGTTP_6-01_1B_Radiotelephone_Handbook.pdf"
+   }
+  },
+  {
+   "id": "F0663",
+   "url": "https://www.trngcmd.marines.mil/Portals/207/Docs/TBS/MCRP%203-40.3B%20Radio%20Operators%20Handbook.pdf",
+   "captures": [
+    [
+     "20240617223152",
+     "QUA6TAX7GC5POFUEFTNH5LUZLFUQWWGI",
+     "2090900"
+    ],
+    [
+     "20240915125206",
+     "QUA6TAX7GC5POFUEFTNH5LUZLFUQWWGI",
+     "2147591"
+    ],
+    [
+     "20241013093827",
+     "XQRSCNRVRYJYQYERVYEIX7VX5JLBZWH2",
+     "1003272"
+    ],
+    [
+     "20250418205549",
+     "QUA6TAX7GC5POFUEFTNH5LUZLFUQWWGI",
+     "2147747"
+    ],
+    [
+     "20251210011937",
+     "QUA6TAX7GC5POFUEFTNH5LUZLFUQWWGI",
+     "2091192"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 2154049,
+    "lastModified": "Mon, 25 Mar 2024 19:50:27 GMT",
+    "checked": "2026-12-03",
+    "sha256": "c353ad680539cb6ce20b11d65ca8858b27fda3a08213421c4b0ba256ce329b8a",
+    "sha1": "8501e982ff30baf716842cda7eae9959690b58c8"
+   },
+   "archive": {
+    "ts": "20251210011937",
+    "url": "https://web.archive.org/web/20251210011937id_/https://www.trngcmd.marines.mil/Portals/207/Docs/TBS/MCRP%203-40.3B%20Radio%20Operators%20Handbook.pdf"
+   }
+  },
+  {
+   "id": "F0664",
+   "url": "https://www.cisa.gov/sites/default/files/publications/CGTTP_6-01_1B_Radiotelephone_Handbook.pdf",
+   "captures": [
+    [
+     "20240930160223",
+     "J2JMPUADZO5K3DT44SAPIXTQPW5OREIP",
+     "644175"
+    ],
+    [
+     "20241130134740",
+     "J2JMPUADZO5K3DT44SAPIXTQPW5OREIP",
+     "619299"
+    ],
+    [
+     "20250201191737",
+     "J2JMPUADZO5K3DT44SAPIXTQPW5OREIP",
+     "619294"
+    ],
+    [
+     "20250202091905",
+     "J2JMPUADZO5K3DT44SAPIXTQPW5OREIP",
+     "621759"
+    ],
+    [
+     "20250203222537",
+     "J2JMPUADZO5K3DT44SAPIXTQPW5OREIP",
+     "619253"
+    ],
+    [
+     "20250218175431",
+     "J2JMPUADZO5K3DT44SAPIXTQPW5OREIP",
+     "621772"
+    ],
+    [
+     "20250222111901",
+     "J2JMPUADZO5K3DT44SAPIXTQPW5OREIP",
+     "619303"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 724742,
+    "lastModified": "Mon, 10 Oct 2022 15:28:37 GMT",
+    "checked": "2026-12-03",
+    "sha256": "652c18957c3dc7805ea99c8048a6cff55584f717229ff4c5ef717c70952e2550",
+    "sha1": "4e92c7d003cbbaad8e7ce480f45e707dbae8910f"
+   },
+   "archive": {
+    "ts": "20250222111901",
+    "url": "https://web.archive.org/web/20250222111901id_/https://www.cisa.gov/sites/default/files/publications/CGTTP_6-01_1B_Radiotelephone_Handbook.pdf"
+   }
+  },
+  {
+   "id": "F0687",
+   "url": "https://www.cisa.gov/sites/default/files/publications/19_0307_CISA_EMP-Protection-Resilience-Guidelines.pdf",
+   "captures": [
+    [
+     "20251229173233",
+     "CWPMVONUVYUWAEGX5T2OXZRZRROVFBXG",
+     "6831431"
+    ],
+    [
+     "20260208014039",
+     "CWPMVONUVYUWAEGX5T2OXZRZRROVFBXG",
+     "6831450"
+    ],
+    [
+     "20260711050050",
+     "CWPMVONUVYUWAEGX5T2OXZRZRROVFBXG",
+     "6831432"
+    ],
+    [
+     "20261004202437",
+     "CWPMVONUVYUWAEGX5T2OXZRZRROVFBXG",
+     "6983671"
+    ],
+    [
+     "20261109095417",
+     "CWPMVONUVYUWAEGX5T2OXZRZRROVFBXG",
+     "6983671"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 7010467,
+    "lastModified": "Mon, 10 Oct 2022 15:28:38 GMT",
+    "checked": "2026-12-03",
+    "sha256": "6cc16f4ca6751f44e96037492de6c107650501f626b76bf5e088057c8f5288ba",
+    "sha1": "159ecab9b4ae296010d7ecf4ebe6398c5d5286e6"
+   },
+   "archive": {
+    "ts": "20261109095417",
+    "url": "https://web.archive.org/web/20261109095417id_/https://www.cisa.gov/sites/default/files/publications/19_0307_CISA_EMP-Protection-Resilience-Guidelines.pdf"
+   }
+  },
+  {
+   "id": "F0699",
+   "url": "https://media.defense.gov/2014/Jun/20/2002655935/-1/-1/1/140620-N-ZZ182-6575.pdf",
+   "captures": [
+    [
+     "20211022033102",
+     "HCV3BVKUBXZSXY7GPELNXD5G6MYOTLY3",
+     "981229"
+    ],
+    [
+     "20260115071750",
+     "67PBEFQAAKN6O3NML3NWNTK5K3S2ID35",
+     "3709406"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 4113050,
+    "lastModified": "Mon, 24 May 2021 17:52:52 GMT",
+    "checked": "2026-12-03",
+    "sha256": "a2682e59e5b779d5683114d21705ad21181f32cf15f9cb71ac9d6478ccabfc2c",
+    "sha1": "f7de121600029be76dac5edb66cd5d56e5a40f7d"
+   },
+   "archive": {
+    "ts": "20260115071750",
+    "url": "https://web.archive.org/web/20260115071750id_/https://media.defense.gov/2014/Jun/20/2002655935/-1/-1/1/140620-N-ZZ182-6575.pdf"
+   }
+  },
+  {
+   "id": "F0743",
+   "url": "https://www.osha.gov/sites/default/files/publications/OSHA3170.pdf",
+   "captures": [
+    [
+     "20260113193935",
+     "NBXXW5NXZVBZZ5IBRSGQXZSEPMMDTIXP",
+     "544911"
+    ],
+    [
+     "20260126234802",
+     "NBXXW5NXZVBZZ5IBRSGQXZSEPMMDTIXP",
+     "539482"
+    ],
+    [
+     "20260518143917",
+     "NBXXW5NXZVBZZ5IBRSGQXZSEPMMDTIXP",
+     "545227"
+    ],
+    [
+     "20260822203129",
+     "NBXXW5NXZVBZZ5IBRSGQXZSEPMMDTIXP",
+     "570944"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 591876,
+    "lastModified": "Fri, 27 Feb 2026 19:31:12 GMT",
+    "checked": "2026-12-03",
+    "sha256": "fab230fb8ab519771715af0cac111dc8f446c350b80800da20483823d431dcb7",
+    "sha1": "686f7b75b7cd439cf5018c8d0be6447b1839a2ef"
+   },
+   "archive": {
+    "ts": "20260822203129",
+    "url": "https://web.archive.org/web/20260822203129id_/https://www.osha.gov/sites/default/files/publications/OSHA3170.pdf"
+   }
+  },
+  {
+   "id": "F0744",
+   "url": "https://www.osha.gov/sites/default/files/publications/osha3080.pdf",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 1649574,
+    "lastModified": "Sat, 28 Feb 2026 01:04:12 GMT",
+    "checked": "2026-12-03",
+    "sha256": "f1cfa8f10e7603d0ffebf6548dd9d65ca9067c380f3643bdb9b0b964be0c1ae0",
+    "sha1": "623bb7648a8e98b6b469476f296574f997e2ab3e",
+    "final": "https://www.osha.gov/sites/default/files/publications/OSHA3080.pdf"
+   },
+   "captures": [
+    [
+     "20260430082948",
+     "MI53OZEKR2MLNNDJI5XSSZLU7GL6FKZ6",
+     "1418906"
+    ],
+    [
+     "20260519104557",
+     "MI53OZEKR2MLNNDJI5XSSZLU7GL6FKZ6",
+     "1419859"
+    ],
+    [
+     "20260719121441",
+     "MI53OZEKR2MLNNDJI5XSSZLU7GL6FKZ6",
+     "1419813"
+    ]
+   ],
+   "archive": {
+    "ts": "20260719121441",
+    "url": "https://web.archive.org/web/20260719121441id_/https://www.osha.gov/sites/default/files/publications/OSHA3080.pdf"
+   }
+  },
+  {
+   "id": "F0798",
+   "url": "https://www.noaa.gov/sites/default/files/2023-06/space_weather_poster.pdf",
+   "via": "https://www.noaa.gov/jetstream/appendix/downloads",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 62998557,
+    "lastModified": "Fri, 30 Jun 2023 13:40:28 GMT",
+    "checked": "2026-12-03",
+    "sha256": "b2e996fcf62774db78e9b4be4a6fb844243a1025f2f93670107a5e4a288b0636",
+    "sha1": "798a0b1b9d48fcf8b85f032d0e1838f9f17b7cca"
+   },
+   "captures": [
+    [
+     "20240928074228",
+     "PGFAWG45JD6PROC7AMWQ4GBY7HYXW7GK",
+     "62257897"
+    ],
+    [
+     "20250204033723",
+     "PGFAWG45JD6PROC7AMWQ4GBY7HYXW7GK",
+     "62446080"
+    ],
+    [
+     "20250207190015",
+     "PGFAWG45JD6PROC7AMWQ4GBY7HYXW7GK",
+     "62254029"
+    ],
+    [
+     "20250424075951",
+     "PGFAWG45JD6PROC7AMWQ4GBY7HYXW7GK",
+     "62427488"
+    ],
+    [
+     "20251129154655",
+     "PGFAWG45JD6PROC7AMWQ4GBY7HYXW7GK",
+     "62257937"
+    ]
+   ],
+   "archive": {
+    "ts": "20251129154655",
+    "url": "https://web.archive.org/web/20251129154655id_/https://www.noaa.gov/sites/default/files/2023-06/space_weather_poster.pdf"
+   }
+  },
+  {
+   "id": "F0834",
+   "url": "https://www.gao.gov/assets/nsiad-86-62.pdf",
+   "via": "https://www.gao.gov/products/nsiad-86-62",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 5301915,
+    "lastModified": "Tue, 08 Sep 2020 09:10:43 GMT",
+    "checked": "2026-12-03",
+    "sha256": "1db9d5a48a4edab50d210d4fa0ec7c77a91ef8b3fc5f49c32c78858f126e5e59",
+    "sha1": "bc78f51f32fabf0fa6f590fb269ac6f5a90c59cd"
+   },
+   "captures": [
+    [
+     "20230105181531",
+     "XR4PKHZS7K7Q7JXVSD5SNGWG6WUQYWON",
+     "3858671"
+    ],
+    [
+     "20230508073129",
+     "XR4PKHZS7K7Q7JXVSD5SNGWG6WUQYWON",
+     "3858645"
+    ],
+    [
+     "20250207004159",
+     "XR4PKHZS7K7Q7JXVSD5SNGWG6WUQYWON",
+     "3953091"
+    ],
+    [
+     "20261117154452",
+     "XR4PKHZS7K7Q7JXVSD5SNGWG6WUQYWON",
+     "4051292"
+    ]
+   ],
+   "archive": {
+    "ts": "20261117154452",
+    "url": "https://web.archive.org/web/20261117154452id_/https://www.gao.gov/assets/nsiad-86-62.pdf"
+   }
+  },
+  {
+   "id": "F0864",
+   "url": "https://headstart.gov/sites/default/files/pdf/elof-getting-started.pdf",
+   "via": "https://headstart.gov/school-readiness/article/head-start-early-learning-outcomes-framework",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 289678,
+    "lastModified": "Wed, 11 Sep 2024 20:58:38 GMT",
+    "checked": "2026-12-03",
+    "sha256": "00b03047c8db2f636fef1faacf5c3aa236b8e55787c12b02e007daeefb222fdd",
+    "sha1": "07716c15fe1c6cf333bb1ed32fa0d990fe89d5ab"
+   },
+   "captures": [
+    [
+     "20250114172505",
+     "PQ6GLF3V6HTFGWY5KVAWVKROPKR5AZG5",
+     "231243"
+    ],
+    [
+     "20250203010110",
+     "A5YWYFP6DRWPGM53D3JS7IGZSD7ITVNL",
+     "228208"
+    ],
+    [
+     "20250215053918",
+     "A5YWYFP6DRWPGM53D3JS7IGZSD7ITVNL",
+     "227736"
+    ],
+    [
+     "20250220001313",
+     "A5YWYFP6DRWPGM53D3JS7IGZSD7ITVNL",
+     "223540"
+    ],
+    [
+     "20250917103116",
+     "A5YWYFP6DRWPGM53D3JS7IGZSD7ITVNL",
+     "-3229931660"
+    ]
+   ],
+   "archive": {
+    "ts": "20250917103116",
+    "url": "https://web.archive.org/web/20250917103116id_/https://headstart.gov/sites/default/files/pdf/elof-getting-started.pdf"
+   }
+  },
+  {
+   "id": "F0883",
+   "url": "https://www.osha.gov/sites/default/files/publications/OSHA3404laboratory-safety-guidance.pdf",
+   "via": "https://www.osha.gov/laboratories",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 1997395,
+    "lastModified": "Mon, 02 Mar 2026 17:54:28 GMT",
+    "checked": "2026-12-03",
+    "sha256": "7837ead9450bd20678ff0ba6dac7d0209a4c5e4a69776b688294667bc72cd0fe",
+    "sha1": "974a4a397b4e604899089fa0d8486fcf9159cae0",
+    "final": "https://www.osha.gov/sites/default/files/publications/OSHA3404LABORATORY-SAFETY-GUIDANCE.pdf"
+   },
+   "captures": [
+    [
+     "20260608162610",
+     "S5FEUOL3JZQERGIIT6QNQSDPZ6IVTSXA",
+     "1387427"
+    ],
+    [
+     "20260608164804",
+     "S5FEUOL3JZQERGIIT6QNQSDPZ6IVTSXA",
+     "1388828"
+    ],
+    [
+     "20260610011512",
+     "S5FEUOL3JZQERGIIT6QNQSDPZ6IVTSXA",
+     "1360562"
+    ]
+   ],
+   "archive": {
+    "ts": "20260610011512",
+    "url": "https://web.archive.org/web/20260610011512id_/https://www.osha.gov/sites/default/files/publications/OSHA3404LABORATORY-SAFETY-GUIDANCE.pdf"
+   }
+  },
+  {
+   "id": "F0928",
+   "url": "https://jsc.defense.gov/Portals/99/2024%20MCM%20files/MCM%20(2024%20ed)%20-%20TOC%20no%20index.pdf",
+   "captures": [
+    [
+     "20260201064931",
+     "I5TNM4UGSCBBSY4KWLUBIWPJPEYFPIIZ",
+     "8502401"
+    ],
+    [
+     "20260410190532",
+     "QREVU5R3MSCC54D7ZCHV5XV67FVUXM2T",
+     "5030267"
+    ],
+    [
+     "20260516114847",
+     "QREVU5R3MSCC54D7ZCHV5XV67FVUXM2T",
+     "5030281"
+    ],
+    [
+     "20260806024334",
+     "I5TNM4UGSCBBSY4KWLUBIWPJPEYFPIIZ",
+     "8502264"
+    ],
+    [
+     "20260929133647",
+     "I5TNM4UGSCBBSY4KWLUBIWPJPEYFPIIZ",
+     "8805242"
+    ],
+    [
+     "20261027122130",
+     "I5TNM4UGSCBBSY4KWLUBIWPJPEYFPIIZ",
+     "8506810"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 9135536,
+    "lastModified": "Fri, 22 Dec 2023 13:32:05 GMT",
+    "checked": "2026-12-03",
+    "sha256": "937e6f949fa5c573c95496cf9b55bd373c4fce242c08263226a44b549d46bed6",
+    "sha1": "4766d67286908219638ab2e81459e9793057a119"
+   },
+   "archive": {
+    "ts": "20261027122130",
+    "url": "https://web.archive.org/web/20261027122130id_/https://jsc.defense.gov/Portals/99/2024%20MCM%20files/MCM%20(2024%20ed)%20-%20TOC%20no%20index.pdf"
+   }
+  },
+  {
+   "id": "F0939",
+   "url": "https://www.fema.gov/sites/default/files/documents/fema_eoc-quick-reference_guide.pdf",
+   "via": "https://www.fema.gov/emergency-managers/nims/components",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 1585327,
+    "lastModified": "Wed, 08 Jan 2025 19:28:04 GMT",
+    "checked": "2026-12-03",
+    "sha256": "f94997f09e1b0bf11cac211609a841f5672b225f96106c8b66050e068e05ec4f",
+    "sha1": "e78651ff4e2877fbc479db1712e67da7e25ea1b1",
+    "final": "https://www.fema.gov/sites/default/files/documents/fema_eoc-quick-reference-guide.pdf"
+   },
+   "captures": [
+    [
+     "20250824185748",
+     "46DFD72OFB37XRDZ3MLRFZT5U7RF5INR",
+     "1488912"
+    ],
+    [
+     "20250830094735",
+     "46DFD72OFB37XRDZ3MLRFZT5U7RF5INR",
+     "1488912"
+    ],
+    [
+     "20250906200058",
+     "46DFD72OFB37XRDZ3MLRFZT5U7RF5INR",
+     "1489292"
+    ],
+    [
+     "20251101115018",
+     "46DFD72OFB37XRDZ3MLRFZT5U7RF5INR",
+     "1488917"
+    ],
+    [
+     "20260205223351",
+     "46DFD72OFB37XRDZ3MLRFZT5U7RF5INR",
+     "1488922"
+    ]
+   ],
+   "archive": {
+    "ts": "20260205223351",
+    "url": "https://web.archive.org/web/20260205223351id_/https://www.fema.gov/sites/default/files/documents/fema_eoc-quick-reference-guide.pdf"
+   }
+  },
+  {
+   "id": "F0940",
+   "url": "https://www.fema.gov/sites/default/files/documents/fema_nims-guideline-for-mutual-aid.pdf",
+   "via": "https://www.fema.gov/emergency-managers/nims/components",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 498144,
+    "lastModified": "Tue, 26 Mar 2024 16:42:29 GMT",
+    "checked": "2026-12-03",
+    "sha256": "15f3103c1f3521b72b4349ea794a708231bfe747561085b23c28ed4791ce7e73",
+    "sha1": "838dc099c22f87a75401cd005121224d56569018"
+   },
+   "captures": [
+    [
+     "20241214085040",
+     "QOG4BGOCF6D2OVABZUAFCIJCJVLFNEAY",
+     "481057"
+    ],
+    [
+     "20250126003524",
+     "QOG4BGOCF6D2OVABZUAFCIJCJVLFNEAY",
+     "481133"
+    ],
+    [
+     "20250201112053",
+     "QOG4BGOCF6D2OVABZUAFCIJCJVLFNEAY",
+     "482749"
+    ],
+    [
+     "20250209002940",
+     "QOG4BGOCF6D2OVABZUAFCIJCJVLFNEAY",
+     "482738"
+    ]
+   ],
+   "archive": {
+    "ts": "20250209002940",
+    "url": "https://web.archive.org/web/20250209002940id_/https://www.fema.gov/sites/default/files/documents/fema_nims-guideline-for-mutual-aid.pdf"
+   }
+  },
+  {
+   "id": "F0941",
+   "url": "https://www.fema.gov/sites/default/files/documents/fema_npd_developing-and-maintaining-emergency_052125.pdf",
+   "captures": [
+    [
+     "20260224085325",
+     "TXREXAETIIKSQTHVOAFSNT4SD56AQZK4",
+     "2712514"
+    ],
+    [
+     "20260325104118",
+     "TXREXAETIIKSQTHVOAFSNT4SD56AQZK4",
+     "2712500"
+    ],
+    [
+     "20260608040912",
+     "TXREXAETIIKSQTHVOAFSNT4SD56AQZK4",
+     "2712531"
+    ],
+    [
+     "20260623143648",
+     "TXREXAETIIKSQTHVOAFSNT4SD56AQZK4",
+     "2712527"
+    ],
+    [
+     "20260813065210",
+     "TXREXAETIIKSQTHVOAFSNT4SD56AQZK4",
+     "2712537"
+    ],
+    [
+     "20261122030955",
+     "TXREXAETIIKSQTHVOAFSNT4SD56AQZK4",
+     "2712521"
+    ],
+    [
+     "20261127110801",
+     "TXREXAETIIKSQTHVOAFSNT4SD56AQZK4",
+     "2712517"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 2799823,
+    "lastModified": "Wed, 21 May 2025 17:08:48 GMT",
+    "checked": "2026-12-03",
+    "sha256": "0e78a4de0d0f4095bb78d887123d761e5f7232b3c20dad2b854db574690ddd48",
+    "sha1": "9de24b80934215284cf5700b26cf921f7c08655c"
+   },
+   "archive": {
+    "ts": "20261127110801",
+    "url": "https://web.archive.org/web/20261127110801id_/https://www.fema.gov/sites/default/files/documents/fema_npd_developing-and-maintaining-emergency_052125.pdf"
+   }
+  },
+  {
+   "id": "F0957",
+   "url": "https://ogc.osd.mil/Portals/99/Law%20of%20War%202023/DOD-LAW-OF-WAR-MANUAL-JUNE-2015-UPDATED-JULY%202023.pdf?ver=Qbxamfouw4znu1I7DVMcsw%3d%3d",
+   "via": "https://ogc.osd.mil/Law-of-War/Practice-Documents/",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 11117644,
+    "lastModified": "Mon, 31 Jul 2023 19:14:20 GMT",
+    "checked": "2026-12-03",
+    "sha256": "aa773a31e7ed7c0b9722f3a5c128a08a17c87a44b6e12dcb7458ca75424709ec",
+    "sha1": "d319f34032234d989b79885fa7556d5dacb022d6"
+   },
+   "captures": [
+    [
+     "20260507181844",
+     "2MM7GQBSENGZRG3ZRBP2OVLNLWWLAIWW",
+     "10096845"
+    ],
+    [
+     "20260521075634",
+     "2MM7GQBSENGZRG3ZRBP2OVLNLWWLAIWW",
+     "10174043"
+    ],
+    [
+     "20260712194254",
+     "2MM7GQBSENGZRG3ZRBP2OVLNLWWLAIWW",
+     "10174029"
+    ],
+    [
+     "20260917014216",
+     "2MM7GQBSENGZRG3ZRBP2OVLNLWWLAIWW",
+     "10646630"
+    ],
+    [
+     "20261103154712",
+     "2MM7GQBSENGZRG3ZRBP2OVLNLWWLAIWW",
+     "10646635"
+    ],
+    [
+     "20261105111317",
+     "2MM7GQBSENGZRG3ZRBP2OVLNLWWLAIWW",
+     "10646636"
+    ]
+   ],
+   "archive": {
+    "ts": "20261105111317",
+    "url": "https://web.archive.org/web/20261105111317id_/https://ogc.osd.mil/Portals/99/Law%20of%20War%202023/DOD-LAW-OF-WAR-MANUAL-JUNE-2015-UPDATED-JULY%202023.pdf?ver=Qbxamfouw4znu1I7DVMcsw%3d%3d"
+   }
+  },
+  {
+   "id": "F0986",
+   "url": "https://www.usip.org/sites/default/files/guiding_principles_full.pdf",
+   "live": {
+    "status": 200,
+    "type": "text/html",
+    "bytes": 130462,
+    "lastModified": "Fri, 04 Dec 2026 00:11:15 GMT",
+    "checked": "2026-12-03",
+    "final": "https://www.usip.org/"
+   },
+   "captures": [
+    [
+     "20261201230249",
+     "R7COO5T2E6EOSS5HWRPJYJJLVPVJ3GM2",
+     "22847"
+    ],
+    [
+     "20261201231341",
+     "R7COO5T2E6EOSS5HWRPJYJJLVPVJ3GM2",
+     "22494"
+    ],
+    [
+     "20261202043735",
+     "M2MZGFG5E4Y5YKQODPOY6JA4BREWFI4P",
+     "22264"
+    ],
+    [
+     "20261202081408",
+     "M2MZGFG5E4Y5YKQODPOY6JA4BREWFI4P",
+     "22272"
+    ],
+    [
+     "20261202143007",
+     "23XRVQ52O2BOYNDRGC2WSUTMAZWRKBCU",
+     "22172"
+    ],
+    [
+     "20261203014045",
+     "HFDBZKNEBHDGHTUH24WGN7P7Z4CDNYSJ",
+     "23772"
+    ],
+    [
+     "20261203082727",
+     "HFDBZKNEBHDGHTUH24WGN7P7Z4CDNYSJ",
+     "23759"
+    ]
+   ],
+   "archive": null
+  },
+  {
+   "id": "F1029",
+   "url": "https://www.fema.gov/sites/default/files/2020-05/fema_nims_nqs_supplemental_qualification-review_0.pdf",
+   "via": "https://www.fema.gov/emergency-managers/nims/components/nqs-supplemental-documents",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 641371,
+    "lastModified": "Fri, 29 May 2020 13:09:01 GMT",
+    "checked": "2026-12-03",
+    "sha256": "ce664ffa3734cbc07cc695a5a4f152b2f4444bf8f57d57ae9141a80322f67a07",
+    "sha1": "655dc5327305276d1506e1412a914f04c3a36d90"
+   },
+   "captures": [
+    [
+     "20241109110405",
+     "MVO4KMTTAUTW2FIG4FASVEKPATB2G3MQ",
+     "515239"
+    ],
+    [
+     "20241202235253",
+     "MVO4KMTTAUTW2FIG4FASVEKPATB2G3MQ",
+     "502939"
+    ],
+    [
+     "20241223093236",
+     "MVO4KMTTAUTW2FIG4FASVEKPATB2G3MQ",
+     "515155"
+    ],
+    [
+     "20250101042231",
+     "MVO4KMTTAUTW2FIG4FASVEKPATB2G3MQ",
+     "515159"
+    ],
+    [
+     "20250127125556",
+     "MVO4KMTTAUTW2FIG4FASVEKPATB2G3MQ",
+     "516022"
+    ],
+    [
+     "20250201161144",
+     "MVO4KMTTAUTW2FIG4FASVEKPATB2G3MQ",
+     "509574"
+    ],
+    [
+     "20260511230601",
+     "MVO4KMTTAUTW2FIG4FASVEKPATB2G3MQ",
+     "515161"
+    ]
+   ],
+   "archive": {
+    "ts": "20260511230601",
+    "url": "https://web.archive.org/web/20260511230601id_/https://www.fema.gov/sites/default/files/2020-05/fema_nims_nqs_supplemental_qualification-review_0.pdf"
+   }
+  },
+  {
+   "id": "F1037",
+   "url": "https://library.samhsa.gov/sites/default/files/adm90-0537.pdf",
+   "via": "https://library.samhsa.gov/product/field-manual-mental-health-and-human-service-workers-major-disasters/adm90-0537",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 137950,
+    "lastModified": "Tue, 08 Feb 2022 02:03:56 GMT",
+    "checked": "2026-12-03",
+    "sha256": "e5ffa91c86642c1fbea1746ebf692b18b83993630ac9cb78ce8ab6791b68e62c",
+    "sha1": "41c74ac8e228505714651d0a4d880f32f1244526"
+   },
+   "captures": [
+    [
+     "20250204054137",
+     "IHDUVSHCFBIFOFDFDUFE3CAPGLYSIRJG",
+     "114822"
+    ],
+    [
+     "20250204081726",
+     "IHDUVSHCFBIFOFDFDUFE3CAPGLYSIRJG",
+     "115313"
+    ],
+    [
+     "20250215090109",
+     "IHDUVSHCFBIFOFDFDUFE3CAPGLYSIRJG",
+     "115322"
+    ],
+    [
+     "20250222162246",
+     "IHDUVSHCFBIFOFDFDUFE3CAPGLYSIRJG",
+     "115190"
+    ],
+    [
+     "20250327042733",
+     "IHDUVSHCFBIFOFDFDUFE3CAPGLYSIRJG",
+     "115414"
+    ],
+    [
+     "20250507134335",
+     "IHDUVSHCFBIFOFDFDUFE3CAPGLYSIRJG",
+     "113746"
+    ],
+    [
+     "20250810003855",
+     "IHDUVSHCFBIFOFDFDUFE3CAPGLYSIRJG",
+     "113760"
+    ]
+   ],
+   "archive": {
+    "ts": "20250810003855",
+    "url": "https://web.archive.org/web/20250810003855id_/https://library.samhsa.gov/sites/default/files/adm90-0537.pdf"
+   }
+  },
+  {
+   "id": "GF-fema-477-food-water",
+   "url": "https://www.fema.gov/pdf/library/f&web.pdf",
+   "captures": [
+    [
+     "20260306075104",
+     "XNMRC3HYUGUBIQ5LEY6X6WRE4QF3RXIA",
+     "469124"
+    ],
+    [
+     "20260417213845",
+     "XNMRC3HYUGUBIQ5LEY6X6WRE4QF3RXIA",
+     "469387"
+    ],
+    [
+     "20261029064325",
+     "XNMRC3HYUGUBIQ5LEY6X6WRE4QF3RXIA",
+     "469118"
+    ],
+    [
+     "20261118031320",
+     "XNMRC3HYUGUBIQ5LEY6X6WRE4QF3RXIA",
+     "469126"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 602820,
+    "lastModified": "Tue, 08 Jan 2013 20:27:20 GMT",
+    "checked": "2026-12-03",
+    "sha256": "d28c8b2b20ee83081cc9a83c6c0763b27e8115574ad74c7234bdec7a55531ada",
+    "sha1": "bb59116cf8a1a81443ab263d7f5a24e40bb8dd00"
+   },
+   "archive": {
+    "ts": "20261118031320",
+    "url": "https://web.archive.org/web/20261118031320id_/https://www.fema.gov/pdf/library/f&web.pdf"
+   }
+  },
+  {
+   "id": "GF-jts-k9-cpgs",
+   "url": "https://jts.health.mil/assets/docs/cpgs/CPG_Index.pdf",
+   "captures": [
+    [
+     "20260207030433",
+     "SP22WBM3OTJO35JXX4CYSBUSUBE7JMK6",
+     "990589"
+    ],
+    [
+     "20260210073600",
+     "SP22WBM3OTJO35JXX4CYSBUSUBE7JMK6",
+     "990584"
+    ],
+    [
+     "20260808163433",
+     "RC4ZAJ6BTRINQA5PNPBM5KAKOAMHIX6G",
+     "1268914"
+    ],
+    [
+     "20260828002426",
+     "RC4ZAJ6BTRINQA5PNPBM5KAKOAMHIX6G",
+     "1293853"
+    ],
+    [
+     "20261008074432",
+     "6S6FJXRNYNATR27TCUUYQKBEBUGKYAR5",
+     "1297781"
+    ],
+    [
+     "20261108060131",
+     "6S6FJXRNYNATR27TCUUYQKBEBUGKYAR5",
+     "1297781"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 1393016,
+    "lastModified": "Thu, 03 Dec 2026 14:20:18 GMT",
+    "checked": "2026-12-03",
+    "sha256": "be8e3f1057e2222e9747769b40cef57cf2810841b5ad4bde9de6b28ea37056e4",
+    "sha1": "80649de25cf03ef8841a76d462f196bc34e072bc"
+   },
+   "archive": null
+  },
+  {
+   "id": "GF-uky-id108-kentucky-beef-book",
+   "url": "https://publications.mgcafe.uky.edu/sites/publications.ca.uky.edu/files/ID108.pdf",
+   "captures": [
+    [
+     "20251108181119",
+     "ZL5KLQMEDWSIQQXTRDL3QWQEJEJT34FU",
+     "4356369"
+    ],
+    [
+     "20260327164548",
+     "ZL5KLQMEDWSIQQXTRDL3QWQEJEJT34FU",
+     "4325808"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 4522236,
+    "lastModified": "Fri, 07 Feb 2025 04:16:28 GMT",
+    "checked": "2026-12-03",
+    "sha256": "537ebcd7cbbe89888b782d3108632880d43c1f10ec639b740a88fa72969b6e68",
+    "sha1": "cafaa5c1841da48842f388d7b85a0449133df0b4"
+   },
+   "archive": {
+    "ts": "20260327164548",
+    "url": "https://web.archive.org/web/20260327164548id_/https://publications.mgcafe.uky.edu/sites/publications.ca.uky.edu/files/ID108.pdf"
+   }
+  },
+  {
+   "id": "GF-uky-id2-plants-poisonous-livestock-kentucky",
+   "url": "https://publications.mgcafe.uky.edu/sites/publications.ca.uky.edu/files/ID2-Guide-to-Plants-of-Kentucky-Potentially-Poisonous-to-Livestock-Remediated.pdf",
+   "captures": [
+    [
+     "20260504182911",
+     "XUDXM2FXCM42PQM2TBEUD5Z5P6L37SHL",
+     "22476266"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 23236149,
+    "lastModified": "Mon, 06 Apr 2026 17:07:53 GMT",
+    "checked": "2026-12-03",
+    "sha256": "6cde93d22ca3f62fbeed3d96565c325d6d413984aff22a0793d8a0c194da22fa",
+    "sha1": "bd077668b71339a7c19a984941f73d7f97bfc8eb"
+   },
+   "archive": {
+    "ts": "20260504182911",
+    "url": "https://web.archive.org/web/20260504182911id_/https://publications.mgcafe.uky.edu/sites/publications.ca.uky.edu/files/ID2-Guide-to-Plants-of-Kentucky-Potentially-Poisonous-to-Livestock-Remediated.pdf"
+   }
+  },
+  {
+   "id": "GF-uky-ppfs-gen-14-dont-eat-wild-mushrooms",
+   "url": "https://plantpathology.mgcafe.uky.edu/files/ppfs-gen-14.pdf",
+   "captures": [
+    [
+     "20251108074313",
+     "RUSPFRVFYE2PT4XFX4NIO52HV3UGSDQT",
+     "1171444"
+    ],
+    [
+     "20260309061232",
+     "RUSPFRVFYE2PT4XFX4NIO52HV3UGSDQT",
+     "1213744"
+    ],
+    [
+     "20260501000845",
+     "57BG573CLQTLYRQKDQR5KCJJXHMBY2MM",
+     "1223557"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 1479008,
+    "lastModified": "Wed, 25 Mar 2026 15:33:53 GMT",
+    "checked": "2026-12-03",
+    "sha256": "9c17d95044080e01feb17b46991b52bb24b6e76e9854d616f5d1d84e9cea6f8c",
+    "sha1": "efc26eff625c26bc460a1c23d50929b9d81c698c"
+   },
+   "archive": {
+    "ts": "20260501000845",
+    "url": "https://web.archive.org/web/20260501000845id_/https://plantpathology.mgcafe.uky.edu/files/ppfs-gen-14.pdf"
+   }
+  },
+  {
+   "id": "GF-usda-complete-guide-home-canning-2015",
+   "url": "https://nchfp.uga.edu/papers/guide/INTRO_HomeCanrev0715.pdf",
+   "captures": [
+    [
+     "20250403190130",
+     "6MBWIAPH4O2UGS7VPHDGRJXPOI3OJS57",
+     "431095"
+    ],
+    [
+     "20260513192059",
+     "6MBWIAPH4O2UGS7VPHDGRJXPOI3OJS57",
+     "431095"
+    ],
+    [
+     "20261104170047",
+     "6MBWIAPH4O2UGS7VPHDGRJXPOI3OJS57",
+     "431097"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 467339,
+    "lastModified": "Mon, 11 Mar 2024 16:15:16 GMT",
+    "checked": "2026-12-03",
+    "sha256": "c1683833cb4546858445c787f02bb4027710760bbff08c7e1b54889bf5521568",
+    "sha1": "f3036401e7e3b5434bf579c668a6ef7236e4cbbf"
+   },
+   "archive": {
+    "ts": "20261104170047",
+    "url": "https://web.archive.org/web/20261104170047id_/https://nchfp.uga.edu/papers/guide/INTRO_HomeCanrev0715.pdf"
+   }
+  },
+  {
+   "id": "GF-usda-stored-grain-insect-reference",
+   "url": "https://www.ams.usda.gov/sites/default/files/media/StoredGrainInsectsReference2017.pdf",
+   "captures": [
+    [
+     "20250620025525",
+     "T2FJLCZSUHUZFDKAQJ4Q5TLMLBMCER52",
+     "3002957"
+    ],
+    [
+     "20250620094520",
+     "T2FJLCZSUHUZFDKAQJ4Q5TLMLBMCER52",
+     "3002943"
+    ],
+    [
+     "20260412142312",
+     "T2FJLCZSUHUZFDKAQJ4Q5TLMLBMCER52",
+     "3003184"
+    ],
+    [
+     "20260903065000",
+     "T2FJLCZSUHUZFDKAQJ4Q5TLMLBMCER52",
+     "3127375"
+    ],
+    [
+     "20261030071928",
+     "T2FJLCZSUHUZFDKAQJ4Q5TLMLBMCER52",
+     "3127402"
+    ]
+   ],
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 3256326,
+    "lastModified": "Mon, 15 Sep 2025 04:49:20 GMT",
+    "checked": "2026-12-03",
+    "sha256": "6a77aedf6a701eee3a0c219b5cbfe045ff9a6bf59510e154faf2a8b5fc1a7e73",
+    "sha1": "9e8a958b32a1e9928d4082790ecd6c58582247ba"
+   },
+   "archive": {
+    "ts": "20261030071928",
+    "url": "https://web.archive.org/web/20261030071928id_/https://www.ams.usda.gov/sites/default/files/media/StoredGrainInsectsReference2017.pdf"
+   }
+  }
+ ],
+ "updated": "2026-12-03"
+}
