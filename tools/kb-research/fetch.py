@@ -49,8 +49,9 @@ def jobs():
     rows = {x["id"]: x for x in json.loads((KB / "review" / "sources.json").read_text(encoding="utf-8"))}
     for sid, o in over.items():
         x = rows.get(sid, {})
-        for u in o.get("files", []):
-            out.append((sid, u, None, None, x.get("ed") or "", x.get("ti") or ""))
+        names = o.get("names") or []  # optional: a readable name for each file, when the address has none
+        for k, u in enumerate(o.get("files", [])):
+            out.append((sid, u, names[k] if k < len(names) else None, None, x.get("ed") or "", x.get("ti") or ""))
     seen = set(over)
     # Files from sites that refuse scripts: the Internet Archive's capture that is byte for byte the file the publisher
     # serves now, as read in the browser pane (browser_check.py). The live SHA-256 is the checksum the copy must match.
@@ -133,9 +134,10 @@ def title_name(t, n):
 
 
 def edition_year(edition):
-    ed = re.sub(r"(?i)\b(captured|served|posted|updated|dated|read|accessed|checked|download\w*|page)\b[^;,.)]{0,40}",
-                " ", edition or "")
-    m = re.search(r"\b(19[5-9]\d|20[0-3]\d)\b", ed)
+    # dates of a copy, not of the text: captured, posted, a Project Gutenberg release (a 1917 book released in 2025)
+    ed = re.sub(r"(?i)\b(captured|served|posted|updated|dated|read|accessed|checked|download\w*|page|PG release)\b"
+                r"[^;,.)]{0,40}", " ", edition or "")
+    m = re.search(r"\b(1[89]\d\d|20[0-3]\d)\b", ed)
     return m.group(1) if m else ""
 
 

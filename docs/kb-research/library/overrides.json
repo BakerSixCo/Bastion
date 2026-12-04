@@ -1,41 +1,208 @@
 {
  "about": "Reviewed corrections to the file finder (resolve.py), read by fetch.py before anything else. 'files': the source's own files, in order. 'drop': not downloaded, with the reason. Every entry was checked by reading the file or the publisher's page on 2026-12-03.",
  "sources": {
-  "C0005": {"files": ["https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1300.pdf"],
-            "why": "The English guide. The finder picked the French translation (NIST.SP.1300.fre.pdf), which scores the same."},
-  "F0161": {"files": ["https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/MH/mdd/VADODMDDCPGFinal508.pdf"],
-            "why": "'MDD Full Text (2022)' on the VA page. The finder picked a one-page webinar notice."},
-  "F0216": {"files": ["https://iris.who.int/server/api/core/bitstreams/4a3dc8a4-9f08-4d62-b7ec-96d70be6b177/content",
-                      "https://iris.who.int/server/api/core/bitstreams/fdf57590-d72f-4cad-8d57-f1448f964bca/content"],
-            "why": "Both publications the research names: the guidelines (9789240088740) and the sanitary inspection packages (9789240089006), each from its WHO page's Download button."},
-  "F0904": {"files": ["https://www.loc.gov/aba/cataloging/classification/lcco/lcco_a.pdf",
-                      "https://www.loc.gov/aba/cataloging/classification/lcco/lcco_b.pdf",
-                      "https://www.loc.gov/aba/cataloging/classification/lcco/lcco_c.pdf",
-                      "https://www.loc.gov/aba/cataloging/classification/lcco/lcco_d.pdf",
-                      "https://www.loc.gov/aba/cataloging/classification/lcco/lcco_ef.pdf",
-                      "https://www.loc.gov/aba/cataloging/classification/lcco/lcco_g.pdf",
-                      "https://www.loc.gov/aba/cataloging/classification/lcco/lcco_h.pdf",
-                      "https://www.loc.gov/aba/cataloging/classification/lcco/lcco_j.pdf",
-                      "https://www.loc.gov/aba/cataloging/classification/lcco/lcco_k.pdf",
-                      "https://www.loc.gov/aba/cataloging/classification/lcco/lcco_l.pdf",
-                      "https://www.loc.gov/aba/cataloging/classification/lcco/lcco_m.pdf",
-                      "https://www.loc.gov/aba/cataloging/classification/lcco/lcco_n.pdf",
-                      "https://www.loc.gov/aba/cataloging/classification/lcco/lcco_p.pdf",
-                      "https://www.loc.gov/aba/cataloging/classification/lcco/lcco_q.pdf",
-                      "https://www.loc.gov/aba/cataloging/classification/lcco/lcco_r.pdf",
-                      "https://www.loc.gov/aba/cataloging/classification/lcco/lcco_s.pdf",
-                      "https://www.loc.gov/aba/cataloging/classification/lcco/lcco_t.pdf",
-                      "https://www.loc.gov/aba/cataloging/classification/lcco/lcco_u.pdf",
-                      "https://www.loc.gov/aba/cataloging/classification/lcco/lcco_v.pdf",
-                      "https://www.loc.gov/aba/cataloging/classification/lcco/lcco_z.pdf"],
-            "why": "The outline is one PDF per class letter (E and F share one); the finder took only Z."},
-  "F0852": {"files": ["https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/adlit_pg_082608.pdf"],
-            "why": "The guide itself. The finder picked a one-page infographic from the practice-guide list."},
-  "F0011": {"drop": "The Army replaced the file with a placeholder (read 2026-12-03): STP 8-68W13-SM-TG of 6 March 2025 is 'currently unavailable' because its tasks are out of date, until a revised STP is posted. Re-check later."},
-  "F0443": {"drop": "The 5th edition PDF is marked 'COPYRIGHTED MATERIAL NO REPRODUCTION ALLOWED - PROPERTY OF QUICKSERIES PUBLISHING': it may not be kept or passed on (licence rule)."},
-  "F0797": {"drop": "The current edition (2017) is the web atlas; the site's PDFs are the 1987 and earlier print volumes. Goes to the web-capture list instead."},
-  "F0836": {"drop": "No official host confirmed by the research (its link is GovInfo's home page). To find: OTA's 1979 report in an official archive."},
-  "F0606": {"drop": "The row's link is the 2022 Trail Bridge Inspection Quick Reference Guide, not Timber Bridges (1990, 944 p.). To find: the Forest Products Laboratory's chapter files."},
-  "F0133": {"drop": "WHO's page for the 2008 Model Formulary (9789241547659) links the 2010 children's formulary file (read 2026-12-03). To find: the 2008 file in WHO's IRIS repository."}
+  "C0005": {
+   "files": [
+    "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1300.pdf"
+   ],
+   "why": "The English guide. The finder picked the French translation (NIST.SP.1300.fre.pdf), which scores the same."
+  },
+  "F0161": {
+   "files": [
+    "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/MH/mdd/VADODMDDCPGFinal508.pdf"
+   ],
+   "why": "'MDD Full Text (2022)' on the VA page. The finder picked a one-page webinar notice."
+  },
+  "F0216": {
+   "files": [
+    "https://iris.who.int/server/api/core/bitstreams/4a3dc8a4-9f08-4d62-b7ec-96d70be6b177/content",
+    "https://iris.who.int/server/api/core/bitstreams/fdf57590-d72f-4cad-8d57-f1448f964bca/content"
+   ],
+   "why": "Both publications the research names: the guidelines (9789240088740) and the sanitary inspection packages (9789240089006), each from its WHO page's Download button."
+  },
+  "F0904": {
+   "files": [
+    "https://www.loc.gov/aba/cataloging/classification/lcco/lcco_a.pdf",
+    "https://www.loc.gov/aba/cataloging/classification/lcco/lcco_b.pdf",
+    "https://www.loc.gov/aba/cataloging/classification/lcco/lcco_c.pdf",
+    "https://www.loc.gov/aba/cataloging/classification/lcco/lcco_d.pdf",
+    "https://www.loc.gov/aba/cataloging/classification/lcco/lcco_ef.pdf",
+    "https://www.loc.gov/aba/cataloging/classification/lcco/lcco_g.pdf",
+    "https://www.loc.gov/aba/cataloging/classification/lcco/lcco_h.pdf",
+    "https://www.loc.gov/aba/cataloging/classification/lcco/lcco_j.pdf",
+    "https://www.loc.gov/aba/cataloging/classification/lcco/lcco_k.pdf",
+    "https://www.loc.gov/aba/cataloging/classification/lcco/lcco_l.pdf",
+    "https://www.loc.gov/aba/cataloging/classification/lcco/lcco_m.pdf",
+    "https://www.loc.gov/aba/cataloging/classification/lcco/lcco_n.pdf",
+    "https://www.loc.gov/aba/cataloging/classification/lcco/lcco_p.pdf",
+    "https://www.loc.gov/aba/cataloging/classification/lcco/lcco_q.pdf",
+    "https://www.loc.gov/aba/cataloging/classification/lcco/lcco_r.pdf",
+    "https://www.loc.gov/aba/cataloging/classification/lcco/lcco_s.pdf",
+    "https://www.loc.gov/aba/cataloging/classification/lcco/lcco_t.pdf",
+    "https://www.loc.gov/aba/cataloging/classification/lcco/lcco_u.pdf",
+    "https://www.loc.gov/aba/cataloging/classification/lcco/lcco_v.pdf",
+    "https://www.loc.gov/aba/cataloging/classification/lcco/lcco_z.pdf"
+   ],
+   "why": "The outline is one PDF per class letter (E and F share one); the finder took only Z."
+  },
+  "F0852": {
+   "files": [
+    "https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/adlit_pg_082608.pdf"
+   ],
+   "why": "The guide itself. The finder picked a one-page infographic from the practice-guide list."
+  },
+  "F0011": {
+   "drop": "The Army replaced the file with a placeholder (read 2026-12-03): STP 8-68W13-SM-TG of 6 March 2025 is 'currently unavailable' because its tasks are out of date, until a revised STP is posted. Re-check later."
+  },
+  "F0443": {
+   "drop": "The 5th edition PDF is marked 'COPYRIGHTED MATERIAL NO REPRODUCTION ALLOWED - PROPERTY OF QUICKSERIES PUBLISHING': it may not be kept or passed on (licence rule)."
+  },
+  "F0797": {
+   "drop": "The current edition (2017) is the web atlas; the site's PDFs are the 1987 and earlier print volumes. Goes to the web-capture list instead."
+  },
+  "F0836": {
+   "drop": "No official host confirmed by the research (its link is GovInfo's home page). To find: OTA's 1979 report in an official archive."
+  },
+  "F0606": {
+   "drop": "The row's link is the 2022 Trail Bridge Inspection Quick Reference Guide, not Timber Bridges (1990, 944 p.). To find: the Forest Products Laboratory's chapter files."
+  },
+  "F0133": {
+   "drop": "WHO's page for the 2008 Model Formulary (9789241547659) links the 2010 children's formulary file (read 2026-12-03). To find: the 2008 file in WHO's IRIS repository."
+  },
+  "GF-pg-76925-elementary-lathe-practice": {
+   "files": [
+    "https://gutenberg.pglaf.org/cache/epub/76925/pg76925-images-3.epub"
+   ],
+   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg76925.rdf) 2026-12-03."
+  },
+  "GF-pg-48179-manual-of-the-hand-lathe": {
+   "files": [
+    "https://gutenberg.pglaf.org/cache/epub/48179/pg48179-images-3.epub"
+   ],
+   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg48179.rdf) 2026-12-03."
+  },
+  "GF-pg-53143-henleys-formulas": {
+   "files": [
+    "https://gutenberg.pglaf.org/cache/epub/53143/pg53143-images-3.epub"
+   ],
+   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg53143.rdf) 2026-12-03."
+  },
+  "GF-pg-40411-binns-potters-craft": {
+   "files": [
+    "https://gutenberg.pglaf.org/cache/epub/40411/pg40411-images-3.epub"
+   ],
+   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg40411.rdf) 2026-12-03."
+  },
+  "GF-pg-26672-cockerell-bookbinding": {
+   "files": [
+    "https://gutenberg.pglaf.org/cache/epub/26672/pg26672-images-3.epub"
+   ],
+   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg26672.rdf) 2026-12-03."
+  },
+  "GF-pg-21531-fairham-woodwork-joints": {
+   "files": [
+    "https://gutenberg.pglaf.org/cache/epub/21531/pg21531-images-3.epub"
+   ],
+   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg21531.rdf) 2026-12-03."
+  },
+  "GF-pg-71855-griffith-essentials-of-woodworking": {
+   "files": [
+    "https://gutenberg.pglaf.org/cache/epub/71855/pg71855-images-3.epub"
+   ],
+   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg71855.rdf) 2026-12-03."
+  },
+  "GF-pg-20846-noyes-handwork-in-wood": {
+   "files": [
+    "https://gutenberg.pglaf.org/cache/epub/20846/pg20846-images-3.epub"
+   ],
+   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg20846.rdf) 2026-12-03."
+  },
+  "GF-pg-75990-roberts-rules-revised": {
+   "files": [
+    "https://gutenberg.pglaf.org/cache/epub/75990/pg75990-images-3.epub"
+   ],
+   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg75990.rdf) 2026-12-03."
+  },
+  "GF-pg-31630-todd-hand-loom-weaving": {
+   "files": [
+    "https://gutenberg.pglaf.org/cache/epub/31630/pg31630-images-3.epub"
+   ],
+   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg31630.rdf) 2026-12-03."
+  },
+  "GF-pg-24076-mairet-vegetable-dyes": {
+   "files": [
+    "https://gutenberg.pglaf.org/cache/epub/24076/pg24076-images-3.epub"
+   ],
+   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg24076.rdf) 2026-12-03."
+  },
+  "GF-pg-34114-thomssen-soap-making-manual": {
+   "files": [
+    "https://gutenberg.pglaf.org/cache/epub/34114/pg34114-images-3.epub"
+   ],
+   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg34114.rdf) 2026-12-03."
+  },
+  "GF-pg-56601-procter-text-book-of-tanning": {
+   "files": [
+    "https://gutenberg.pglaf.org/cache/epub/56601/pg56601-images-3.epub"
+   ],
+   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg56601.rdf) 2026-12-03."
+  },
+  "GF-pg-77619-cordage-and-cordage-hemp": {
+   "files": [
+    "https://gutenberg.pglaf.org/cache/epub/77619/pg77619-images-3.epub"
+   ],
+   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg77619.rdf) 2026-12-03."
+  },
+  "GF-pg-77246-safe-foundry-practice": {
+   "files": [
+    "https://gutenberg.pglaf.org/cache/epub/77246/pg77246-images-3.epub"
+   ],
+   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg77246.rdf) 2026-12-03."
+  },
+  "GF-pg-64281-white-how-to-make-pottery": {
+   "files": [
+    "https://gutenberg.pglaf.org/cache/epub/64281/pg64281-images-3.epub"
+   ],
+   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg64281.rdf) 2026-12-03."
+  },
+  "GF-pg-55266-danger-art-of-glass-blowing": {
+   "files": [
+    "https://gutenberg.pglaf.org/cache/epub/55266/pg55266-images-3.epub"
+   ],
+   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg55266.rdf) 2026-12-03."
+  },
+  "GF-pg-27286-runciman-gas-and-oil-engines": {
+   "files": [
+    "https://gutenberg.pglaf.org/cache/epub/27286/pg27286-images-3.epub"
+   ],
+   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg27286.rdf) 2026-12-03."
+  },
+  "GF-pg-70194-whitman-motor-car-principles": {
+   "files": [
+    "https://gutenberg.pglaf.org/cache/epub/70194/pg70194-images-3.epub"
+   ],
+   "why": "The book's EPUB 3 with images from Project Gutenberg's mirror for scripts (gutenberg.pglaf.org); the row links the book's folder. Title checked against the mirror's catalogue record (pg70194.rdf) 2026-12-03."
+  },
+  "GF-gutenberg-mcguffey-readers": {
+   "files": [
+    "https://gutenberg.pglaf.org/cache/epub/14642/pg14642-images-3.epub",
+    "https://gutenberg.pglaf.org/cache/epub/14640/pg14640-images-3.epub",
+    "https://gutenberg.pglaf.org/cache/epub/14668/pg14668-images-3.epub",
+    "https://gutenberg.pglaf.org/cache/epub/14766/pg14766-images-3.epub",
+    "https://gutenberg.pglaf.org/cache/epub/14880/pg14880-images-3.epub",
+    "https://gutenberg.pglaf.org/cache/epub/15040/pg15040-images-3.epub",
+    "https://gutenberg.pglaf.org/cache/epub/16751/pg16751-images-3.epub"
+   ],
+   "why": "The Eclectic Primer and the First to Sixth Eclectic Readers (Gutenberg 14642, 14640, 14668, 14766, 14880, 15040, 16751), each title checked against the mirror's catalogue record 2026-12-03; the row links only the Primer.",
+   "names": [
+    "McGuffey's Eclectic Primer, Revised Edition.epub",
+    "McGuffey's First Eclectic Reader, Revised Edition.epub",
+    "McGuffey's Second Eclectic Reader.epub",
+    "McGuffey's Third Eclectic Reader.epub",
+    "McGuffey's Fourth Eclectic Reader.epub",
+    "McGuffey's Fifth Eclectic Reader.epub",
+    "McGuffey's Sixth Eclectic Reader.epub"
+   ]
+  }
  }
 }
