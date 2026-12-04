@@ -28,6 +28,7 @@ class DisclaimerTest {
                 .replace(92.toChar().toString() + "'", "'")
         }
         val fixture = checkNotNull(javaClass.getResource("/disclaimer-v1.txt")).readText()
+            .replace("\r\n", "\n") // a Windows checkout has CRLF line endings; the owner's text uses "\n"
         assertEquals(fixture, text.getValue("disclaimer_short") + "\n\n" + text.getValue("disclaimer_terms"))
         assertEquals("0869b572f735902a3f080b308b3bb40ad1615d91566f994ce5d624f00688b874", Disclaimer.hash(fixture))
     }
