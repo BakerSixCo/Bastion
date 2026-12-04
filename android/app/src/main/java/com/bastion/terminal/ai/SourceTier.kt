@@ -29,8 +29,17 @@ enum class SourceTier(val label: String, val usedForAnswers: Boolean) {
             Regex("stackexchange|stackoverflow|reddit|forum", RegexOption.IGNORE_CASE) to FORUM,
             // Government / military / public health.
             Regex("(^|[._-])(cdc\\.gov|medlineplus\\.gov|nhs\\.uk|irp\\.fas\\.org|fema\\.gov|epa\\.gov|who\\.int|usda\\.gov|nih\\.gov|noaa\\.gov|ready\\.gov)", RegexOption.IGNORE_CASE) to OFFICIAL,
+            // A ZIM named after its site ("ready.gov_en_all", BASTION's own captures "bastion-web_<host>_<yyyy-mm>",
+            // tools/kb-research/webcap.py) whose host is under a government-only domain: .gov, .mil, .gov.<country>.
+            Regex("^(bastion-web_)?[a-z0-9.-]+\\.(gov|mil)(\\.[a-z]{2})?_", RegexOption.IGNORE_CASE) to OFFICIAL,
+            // Captured sites whose source review (docs/kb-research/merged-sources.json, issuerType) found an
+            // intergovernmental, foreign-government or US state publisher on another domain.
+            Regex("^bastion-web_(www\\.|emergency\\.)?(fao\\.org|un\\.org|ohchr\\.org|unhcr\\.org|ccohs\\.ca|dnr\\.state\\.mn\\.us|uky\\.edu|uspreventiveservicestaskforce\\.org)_", RegexOption.IGNORE_CASE) to OFFICIAL,
+            Regex("^theworldfactbook_", RegexOption.IGNORE_CASE) to OFFICIAL, // CIA's final edition (2026-02)
             // Reputable but volunteer-edited, or mixed document collections.
-            Regex("^(wikipedia|wikimed|ifixit|appropedia|energypedia|zimgit-post-disaster)", RegexOption.IGNORE_CASE) to REFERENCE,
+            Regex("^(wikipedia|wikimed|mdwiki|wikibooks|wikisource|wikiversity|vikidia|osewiki|phet|ifixit|appropedia|energypedia|zimgit-post-disaster)", RegexOption.IGNORE_CASE) to REFERENCE,
+            // Captured extension-service and community documentation sites (reviewed; issuerType extension or none).
+            Regex("^bastion-web_([a-z0-9.-]+\\.edu|poultry\\.extension\\.org|meshtastic\\.org)_", RegexOption.IGNORE_CASE) to REFERENCE,
         )
 
         /** Tier of a ZIM reference, from its file name (path or bare name). */

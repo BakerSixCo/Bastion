@@ -71,11 +71,8 @@ if (Test-Path $Kit) {
         Write-Host "Reference files go to the SD card ($card)."
     }
     A shell mkdir -p "$media/kit" "$zimDir" | Out-Null
-    foreach ($f in Get-ChildItem $Kit -File) {
-        switch -Regex ($f.Extension) {
-            '\.apk$'      { Write-Host "Kit app: $($f.Name)";   A push $f.FullName "$media/kit/$($f.Name)" | Select-Object -Last 1 }
-            '\.zim$'      { Write-Host "Reference: $($f.Name)"; A push $f.FullName "$zimDir/$($f.Name)" | Select-Object -Last 1 }
-        }
+    foreach ($f in Get-ChildItem $Kit -File -Filter '*.apk') {
+        Write-Host "Kit app: $($f.Name)"; A push $f.FullName "$media/kit/$($f.Name)" | Select-Object -Last 1
     }
     # AI model: only the one that suits this phone's memory, by LocalAi.pick's rule (the largest no bigger than
     # MEMORY_SHARE of the memory, else the smallest; ModelPickTest checks the share matches). BASTION imports it
@@ -90,23 +87,19 @@ if (Test-Path $Kit) {
         A shell mkdir -p "$media/models" | Out-Null
         A push $m.FullName "$media/models/$($m.Name)" | Select-Object -Last 1
     }
-    # Documents (PDF, text, Markdown, EPUB) in kit\docs: BASTION adds them to its library when it starts.
-    $docs = Join-Path $Kit 'docs'
-    if (Test-Path $docs) {
-        $docDir = $zimDir -replace '/zim$', '/docs'
-        A shell mkdir -p "$docDir" | Out-Null
-        foreach ($f in Get-ChildItem $docs -File) {
-            Write-Host "Document: $($f.Name)"; A push $f.FullName "$docDir/$($f.Name)" | Select-Object -Last 1
-        }
-        # Subfolders keep their names: docs\reference\ is the REFERENCE tier (SourceTier.REFERENCE_DOCS_PROVENANCE).
-        foreach ($d in Get-ChildItem $docs -Directory) {
-            Write-Host "Document folder: $($d.Name)"
-            A shell mkdir -p "$docDir/$($d.Name)" | Out-Null
-            foreach ($f in Get-ChildItem $d.FullName -File) {
-                A push $f.FullName "$docDir/$($d.Name)/$($f.Name)" | Select-Object -Last 1
-            }
-        }
-    }
+    # Library (owner 2026-12-04, library rebuild step 5): the ZIMs and documents of the old kit (tools\kit) and the
+    # new library (tools\kit\library), by one plan: tools\kb-research\phone_kit.py puts government documents in
+    # docs\, the others in docs\reference\ (REFERENCE tier), lists superseded editions in docs\retired.json, and
+    # renames each file into place only after its SHA-256 matches on the phone, so a stopped copy resumes.
+    # BASTION adds the documents to its library when it starts.
+    $phoneKit = Join-Path $PSScriptRoot 'kb-research\phone_kit.py'
+    python -I $phoneKit plan
+    if ($LASTEXITCODE) { throw 'phone_kit.py could not plan the library.' }
+    $pushArgs = @('push')
+    if ($Sd) { $pushArgs += '--sd' }
+    if ($Serial) { $pushArgs += @('--serial', $Serial) }
+    python -I -u $phoneKit @pushArgs
+    if ($LASTEXITCODE) { throw 'Some library files did not copy (listed above). Run provision again: it resumes.' }
 } else {
     Write-Host "No kit folder at $Kit - skipping companion apps."
 }
