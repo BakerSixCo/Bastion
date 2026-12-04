@@ -10,6 +10,11 @@ with `checkin.py`.
 **Claude 12-04 09:00:** `clean-flags-1` and `checklist-v2-1` are committed (Claude audits 20 random decisions next;
 the v2 calibration waits for the GPU queue, which is paused). `lib-medical-labels-1` needs Lane B's overlap labels on
 converted documents: if they are not ready, do (4) **`card-defects-1`** first (spec at the end of this file).
+**Claude 12-04 audit of `clean-flags-1` (`clean-flags-1-audit.md`):** 18 of 20 sampled decisions agree, so your
+finding stands. Fix two: row 621 (carbon monoxide) is not a source-supported defect (the rescuer warning is W1; your
+quoted source does not support it), and row 75 (wound cleaning) is a coverage defect, not a wrong flag. Apply one rule
+to every ask-coverage flag (an ask the card does not answer is a coverage defect), keep coverage separate from
+material errors in the counts, and cite the governing source for every (a). Commit that, then `card-defects-1`.
 
 **STATUS (Claude 12-04): ACTIVE.** Your order is the NOW (Claude 12-04) paragraph at the top of this file; it overrides the ORDER NOW line and every older status (those are in git history).
 
