@@ -814,6 +814,21 @@
   },
   {
    "id": "F0284",
+   "url": "https://static.e-publishing.af.mil/production/1/af_a3/publication/afh10-644/afh10-644.pdf",
+   "via": "e-publishing.af.mil (AFH 10-644, read in the pane 2026-12-04)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 52272902,
+    "lastModified": "Mon, 30 Nov 2026 16:36:22 GMT",
+    "checked": "2026-12-04",
+    "sha256": "da16cf22282856c052d51a85c9a485c31b3c298f2c29431afc7278f2c62c8b3c",
+    "sha1": "3f87204b620e05dc17ede9f18fe9bd9c7d9ea3d8"
+   },
+   "archive": null
+  },
+  {
+   "id": "F0284",
    "url": "https://static.e-publishing.af.mil/production/1/af_a3/publication/cfetp1t0x1/cfetp1t0x1.pdf",
    "captures": [
     [
@@ -827,10 +842,9 @@
     "type": "application/pdf",
     "bytes": 2034106,
     "lastModified": "Tue, 18 Nov 2025 20:25:45 GMT",
-    "checked": "2026-12-03",
-    "sha256": "08aa5c15aa3d48fa7d24f778fbca6c29e4f0802755da1586328caedf0ef00e0d",
-    "sha1": "e11c973270b4b6469101773c8cb77057550b330d"
+    "checked": "2026-12-03"
    },
+   "note": "Not the publication: CFETP 1T0X1 is the SERE career-field training plan. AFH 10-644 is afh10-644.pdf.",
    "archive": null
   },
   {
@@ -1972,6 +1986,57 @@
    }
   },
   {
+   "id": "F0413",
+   "url": "https://www.cdc.gov/niosh/docs/2005-149/pdfs/2005-149.pdf",
+   "via": "https://www.cdc.gov/niosh/npg/default.html",
+   "picked": "read in the browser pane 2026-12-04: the Pocket Guide page's 'PDF Version' (6,192 KB)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 6339883,
+    "lastModified": "Thu, 18 Jun 2026 17:14:53 GMT",
+    "checked": "2026-12-04",
+    "sha256": "c008054cef5aae66addaeab70549d4d549de409f3db75df73c5e7c631a674ad9",
+    "sha1": "6d3911caa8d3dbfde95390632011a8c1b3461a23"
+   },
+   "captures": [
+    [
+     "20260829102855",
+     "NU4RDSVI2PN732KTSBRSAENIYGZUMGRD",
+     "4328724"
+    ],
+    [
+     "20261004012334",
+     "NU4RDSVI2PN732KTSBRSAENIYGZUMGRD",
+     "4167942"
+    ],
+    [
+     "20261005232802",
+     "NU4RDSVI2PN732KTSBRSAENIYGZUMGRD",
+     "4328722"
+    ],
+    [
+     "20261109231629",
+     "NU4RDSVI2PN732KTSBRSAENIYGZUMGRD",
+     "4328724"
+    ],
+    [
+     "20261111081438",
+     "NU4RDSVI2PN732KTSBRSAENIYGZUMGRD",
+     "4328725"
+    ],
+    [
+     "20261118185049",
+     "NU4RDSVI2PN732KTSBRSAENIYGZUMGRD",
+     "4167925"
+    ]
+   ],
+   "archive": {
+    "ts": "20261118185049",
+    "url": "https://web.archive.org/web/20261118185049id_/https://www.cdc.gov/niosh/docs/2005-149/pdfs/2005-149.pdf"
+   }
+  },
+  {
    "id": "F0420",
    "url": "https://www.fema.gov/sites/default/files/documents/fema_chemical-incident-kpf-2022.pdf",
    "captures": [
@@ -2116,6 +2181,3586 @@
    "archive": {
     "ts": "20250402231123",
     "url": "https://web.archive.org/web/20250402231123id_/https://www.fema.gov/sites/default/files/documents/fema_biological-incident-kpf-2022.pdf"
+   }
+  },
+  {
+   "id": "F0434",
+   "url": "https://www.osha.gov/sites/default/files/publications/3384small-entity-for-respiratory-protection-standard-rev.pdf",
+   "via": "https://www.osha.gov/respiratory-protection",
+   "picked": "read in the browser pane 2026-12-04: linked on the topic page (English editions)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 15645743,
+    "lastModified": "Mon, 02 Mar 2026 17:52:26 GMT",
+    "checked": "2026-12-04",
+    "sha256": "d29128c93eb9942d11f6cc6f2ac23e46e1f57b8b3b6d17b8b76f53f6908ae71c",
+    "sha1": "82a67614815e35704fa9929ad4b19edaab280cd8",
+    "final": "https://www.osha.gov/sites/default/files/publications/3384SMALL-ENTITY-FOR-RESPIRATORY-PROTECTION-STANDARD-REV.pdf"
+   },
+   "captures": [
+    [
+     "20260415184751",
+     "QKTHMFEBLY2XAT5JSKNNJMM63KVSQDGY",
+     "14059520"
+    ],
+    [
+     "20260420224009",
+     "ZWQLXM5N7PVMV3ZPNJ6YMVJGVSYY4ZWX",
+     "4710064"
+    ],
+    [
+     "20260516091930",
+     "QKTHMFEBLY2XAT5JSKNNJMM63KVSQDGY",
+     "11502831"
+    ],
+    [
+     "20260727100445",
+     "QKTHMFEBLY2XAT5JSKNNJMM63KVSQDGY",
+     "14072964"
+    ]
+   ],
+   "archive": {
+    "ts": "20260727100445",
+    "url": "https://web.archive.org/web/20260727100445id_/https://www.osha.gov/sites/default/files/publications/3384SMALL-ENTITY-FOR-RESPIRATORY-PROTECTION-STANDARD-REV.pdf"
+   }
+  },
+  {
+   "id": "F0434",
+   "url": "https://www.osha.gov/sites/default/files/publications/OSHA3790.pdf",
+   "via": "https://www.osha.gov/respiratory-protection",
+   "picked": "read in the browser pane 2026-12-04: linked on the topic page (English editions)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 241333,
+    "lastModified": "Thu, 07 Oct 2021 14:41:11 GMT",
+    "checked": "2026-12-04",
+    "sha256": "6681525f7931e756e4dd71c8fbd433d73aee42667fed013436648a87f1377bda",
+    "sha1": "8a4667a11b0530635ecb35fb511bb068b81e041f"
+   },
+   "captures": [],
+   "archive": null
+  },
+  {
+   "id": "F0434",
+   "url": "https://www.osha.gov/sites/default/files/publications/OSHA4015.pdf",
+   "via": "https://www.osha.gov/respiratory-protection",
+   "picked": "read in the browser pane 2026-12-04: linked on the topic page (English editions)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 1310808,
+    "lastModified": "Tue, 06 Jul 2021 17:15:16 GMT",
+    "checked": "2026-12-04",
+    "sha256": "13c2f51a6d313a688e75153a07eb0e219ca88971b51c4cab4aa38f68fa35f536",
+    "sha1": "0a0bce98e1371ce19f03092615450e0b4cc0a0f1"
+   },
+   "captures": [
+    [
+     "20260114012756",
+     "BIF45GHBG4OODHYDBETBKRIOBNGMBIHR",
+     "1203908"
+    ],
+    [
+     "20260128180812",
+     "BIF45GHBG4OODHYDBETBKRIOBNGMBIHR",
+     "1231795"
+    ],
+    [
+     "20260416010055",
+     "BIF45GHBG4OODHYDBETBKRIOBNGMBIHR",
+     "1231371"
+    ],
+    [
+     "20260612104949",
+     "BIF45GHBG4OODHYDBETBKRIOBNGMBIHR",
+     "1204161"
+    ],
+    [
+     "20260726152052",
+     "BIF45GHBG4OODHYDBETBKRIOBNGMBIHR",
+     "1203877"
+    ]
+   ],
+   "archive": {
+    "ts": "20260726152052",
+    "url": "https://web.archive.org/web/20260726152052id_/https://www.osha.gov/sites/default/files/publications/OSHA4015.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/0078STICKER.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 243866,
+    "lastModified": "Fri, 27 Feb 2026 23:42:17 GMT",
+    "checked": "2026-12-04",
+    "sha256": "ca32031e637ba9a8a38e067c0d7e9b400d41233ffb38f376529ef9b5e28c17a8",
+    "sha1": "0ea5b7a475e3afbcb11134a7754861d31d52820f"
+   },
+   "captures": [
+    [
+     "20241216154620",
+     "B2S3PJDV4OX3ZMIRGSTXKSDB2MOVFAQP",
+     "199380"
+    ],
+    [
+     "20250201205050",
+     "B2S3PJDV4OX3ZMIRGSTXKSDB2MOVFAQP",
+     "199434"
+    ],
+    [
+     "20250202191407",
+     "B2S3PJDV4OX3ZMIRGSTXKSDB2MOVFAQP",
+     "200820"
+    ],
+    [
+     "20250830081056",
+     "B2S3PJDV4OX3ZMIRGSTXKSDB2MOVFAQP",
+     "201683"
+    ],
+    [
+     "20260520015309",
+     "B2S3PJDV4OX3ZMIRGSTXKSDB2MOVFAQP",
+     "199752"
+    ],
+    [
+     "20260710205104",
+     "B2S3PJDV4OX3ZMIRGSTXKSDB2MOVFAQP",
+     "199703"
+    ]
+   ],
+   "archive": {
+    "ts": "20260710205104",
+    "url": "https://web.archive.org/web/20260710205104id_/https://www.osha.gov/sites/default/files/publications/0078STICKER.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/3374SWINE-WORKERS.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 2146316,
+    "lastModified": "Sat, 28 Feb 2026 00:32:11 GMT",
+    "checked": "2026-12-04",
+    "sha256": "1e976dc409537b1838c705802a18075cc0633f068488a3be766091f81f949776",
+    "sha1": "b073849de2e28b2857b4fc61f1148f15e087b4ba"
+   },
+   "captures": [
+    [
+     "20241211221020",
+     "WBZYJHPC4KFSQV5U7RQ7CFEPCXQIPNF2",
+     "306442"
+    ],
+    [
+     "20250101114915",
+     "WBZYJHPC4KFSQV5U7RQ7CFEPCXQIPNF2",
+     "306439"
+    ],
+    [
+     "20250201213156",
+     "WBZYJHPC4KFSQV5U7RQ7CFEPCXQIPNF2",
+     "292971"
+    ],
+    [
+     "20250208091014",
+     "WBZYJHPC4KFSQV5U7RQ7CFEPCXQIPNF2",
+     "310961"
+    ],
+    [
+     "20250208101356",
+     "WBZYJHPC4KFSQV5U7RQ7CFEPCXQIPNF2",
+     "310950"
+    ],
+    [
+     "20250814215706",
+     "WBZYJHPC4KFSQV5U7RQ7CFEPCXQIPNF2",
+     "329660"
+    ],
+    [
+     "20260116084142",
+     "WBZYJHPC4KFSQV5U7RQ7CFEPCXQIPNF2",
+     "293025"
+    ],
+    [
+     "20260214030426",
+     "WBZYJHPC4KFSQV5U7RQ7CFEPCXQIPNF2",
+     "329810"
+    ]
+   ],
+   "archive": {
+    "ts": "20260214030426",
+    "url": "https://web.archive.org/web/20260214030426id_/https://www.osha.gov/sites/default/files/publications/3374SWINE-WORKERS.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/AVIAN_FLU_ANIMAL_HANDLERS.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 173496,
+    "lastModified": "Fri, 27 Feb 2026 19:39:20 GMT",
+    "checked": "2026-12-04",
+    "sha256": "627ed35cb03118dd12d97d562fd04d829cf4c750f680444f5332750cdc9e7a6c",
+    "sha1": "2c524bc7f68fc0cedb0d535be8ba931d9615ecab"
+   },
+   "captures": [
+    [
+     "20250330210913",
+     "FRJEXR7WR7AM5WYNKNN6ROUTDWLBL3FL",
+     "89834"
+    ],
+    [
+     "20250826024025",
+     "FRJEXR7WR7AM5WYNKNN6ROUTDWLBL3FL",
+     "96365"
+    ],
+    [
+     "20260122140804",
+     "FRJEXR7WR7AM5WYNKNN6ROUTDWLBL3FL",
+     "89989"
+    ],
+    [
+     "20260513185125",
+     "FRJEXR7WR7AM5WYNKNN6ROUTDWLBL3FL",
+     "90241"
+    ],
+    [
+     "20260726122552",
+     "FRJEXR7WR7AM5WYNKNN6ROUTDWLBL3FL",
+     "89954"
+    ]
+   ],
+   "archive": {
+    "ts": "20260726122552",
+    "url": "https://web.archive.org/web/20260726122552id_/https://www.osha.gov/sites/default/files/publications/AVIAN_FLU_ANIMAL_HANDLERS.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/AVIAN_FLU_FOOD_HANDLERS.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 161840,
+    "lastModified": "Fri, 27 Feb 2026 19:45:20 GMT",
+    "checked": "2026-12-04",
+    "sha256": "ad63b7c5cfd637177a64733869885a485cdb6c070ef4930b060c139e61922111",
+    "sha1": "6d0f3d68a965cdc38d9db3742697e7514e6cef59"
+   },
+   "captures": [
+    [
+     "20250430024238",
+     "NUHT22FJMXG4HDM5WN2CNF7HKFHGZ32Z",
+     "88045"
+    ],
+    [
+     "20250827060907",
+     "NUHT22FJMXG4HDM5WN2CNF7HKFHGZ32Z",
+     "92114"
+    ],
+    [
+     "20260122140806",
+     "NUHT22FJMXG4HDM5WN2CNF7HKFHGZ32Z",
+     "88206"
+    ],
+    [
+     "20260207232028",
+     "NUHT22FJMXG4HDM5WN2CNF7HKFHGZ32Z",
+     "95392"
+    ],
+    [
+     "20260726120327",
+     "NUHT22FJMXG4HDM5WN2CNF7HKFHGZ32Z",
+     "88175"
+    ]
+   ],
+   "archive": {
+    "ts": "20260726120327",
+    "url": "https://web.archive.org/web/20260726120327id_/https://www.osha.gov/sites/default/files/publications/AVIAN_FLU_FOOD_HANDLERS.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/AVIAN_FLU_GENERAL_PRECAUTIONS.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 153632,
+    "lastModified": "Fri, 27 Feb 2026 19:47:25 GMT",
+    "checked": "2026-12-04",
+    "sha256": "422f6e1fec69392415c2e553047b1a59e612aa0e15c18ebbab6e881e44f45eba",
+    "sha1": "6276df58decf9c130db453e972c2023e2165aac7"
+   },
+   "captures": [
+    [
+     "20250402171849",
+     "MJ3N6WG6Z6OBGDNUKPUXFQQCHYQWLKWH",
+     "88637"
+    ],
+    [
+     "20250412173153",
+     "MJ3N6WG6Z6OBGDNUKPUXFQQCHYQWLKWH",
+     "88636"
+    ],
+    [
+     "20250830203843",
+     "MJ3N6WG6Z6OBGDNUKPUXFQQCHYQWLKWH",
+     "91289"
+    ],
+    [
+     "20260122140805",
+     "MJ3N6WG6Z6OBGDNUKPUXFQQCHYQWLKWH",
+     "88859"
+    ],
+    [
+     "20260511124348",
+     "MJ3N6WG6Z6OBGDNUKPUXFQQCHYQWLKWH",
+     "89064"
+    ],
+    [
+     "20260513184349",
+     "MJ3N6WG6Z6OBGDNUKPUXFQQCHYQWLKWH",
+     "89070"
+    ]
+   ],
+   "archive": {
+    "ts": "20260513184349",
+    "url": "https://web.archive.org/web/20260513184349id_/https://www.osha.gov/sites/default/files/publications/AVIAN_FLU_GENERAL_PRECAUTIONS.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/AVIAN_FLU_HEALTHCARE.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 249599,
+    "lastModified": "Tue, 09 Jun 2026 15:46:00 GMT",
+    "checked": "2026-12-04",
+    "sha256": "9f7a4490ec9b8bfd612fdd68f5eadbd3dbefacaf55879c272a35e9a74842921e",
+    "sha1": "6d9b6a1a96d6a9bc0ac906308f72c0a781f2cab6"
+   },
+   "captures": [
+    [
+     "20250206022940",
+     "NWNWUGUW22U3YCWJAYYI64WAU6A7FSVW",
+     "156458"
+    ],
+    [
+     "20250208235136",
+     "NWNWUGUW22U3YCWJAYYI64WAU6A7FSVW",
+     "156522"
+    ],
+    [
+     "20250223101221",
+     "NWNWUGUW22U3YCWJAYYI64WAU6A7FSVW",
+     "157572"
+    ],
+    [
+     "20250825201139",
+     "NWNWUGUW22U3YCWJAYYI64WAU6A7FSVW",
+     "166515"
+    ],
+    [
+     "20260122140807",
+     "NWNWUGUW22U3YCWJAYYI64WAU6A7FSVW",
+     "157705"
+    ],
+    [
+     "20260726112618",
+     "NWNWUGUW22U3YCWJAYYI64WAU6A7FSVW",
+     "157669"
+    ]
+   ],
+   "archive": {
+    "ts": "20260726112618",
+    "url": "https://web.archive.org/web/20260726112618id_/https://www.osha.gov/sites/default/files/publications/AVIAN_FLU_HEALTHCARE.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/CARBON_MONOXIDE.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 423044,
+    "lastModified": "Fri, 27 Feb 2026 20:47:02 GMT",
+    "checked": "2026-12-04",
+    "sha256": "b914712c1f00a4a6a2a9a4eaa9c4f9b96bf7c7a1c348e1de79b88e77ab8b39ec",
+    "sha1": "691915827f7dbdd8c10c9a7582cf987b63134325"
+   },
+   "captures": [
+    [
+     "20260404191909",
+     "NEMRLAT7PW65RQIMTJ2YFT4YPNRRGQZF",
+     "414898"
+    ],
+    [
+     "20260501015725",
+     "NEMRLAT7PW65RQIMTJ2YFT4YPNRRGQZF",
+     "418824"
+    ],
+    [
+     "20260726130244",
+     "NEMRLAT7PW65RQIMTJ2YFT4YPNRRGQZF",
+     "414869"
+    ],
+    [
+     "20260810224637",
+     "NEMRLAT7PW65RQIMTJ2YFT4YPNRRGQZF",
+     "414882"
+    ]
+   ],
+   "archive": {
+    "ts": "20260810224637",
+    "url": "https://web.archive.org/web/20260810224637id_/https://www.osha.gov/sites/default/files/publications/CARBON_MONOXIDE.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/CHAIN_SAW_SAFETY.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 86376,
+    "lastModified": "Fri, 27 Feb 2026 20:53:06 GMT",
+    "checked": "2026-12-04",
+    "sha256": "dc8b0bce323b285128af597cdf776d43f9dda25868bd47059f6a263c478a0be1",
+    "sha1": "ca097475ff06eb0a0a866ed5ccb3316b602e3ff6"
+   },
+   "captures": [
+    [
+     "20260117045025",
+     "ZIEXI5P7A3VQUCUGN3K4ZMZRNNQC4P7W",
+     "58605"
+    ],
+    [
+     "20260415222102",
+     "ZIEXI5P7A3VQUCUGN3K4ZMZRNNQC4P7W",
+     "58688"
+    ],
+    [
+     "20260726130139",
+     "ZIEXI5P7A3VQUCUGN3K4ZMZRNNQC4P7W",
+     "58595"
+    ],
+    [
+     "20260726165737",
+     "ZIEXI5P7A3VQUCUGN3K4ZMZRNNQC4P7W",
+     "58580"
+    ]
+   ],
+   "archive": {
+    "ts": "20260726165737",
+    "url": "https://web.archive.org/web/20260726165737id_/https://www.osha.gov/sites/default/files/publications/CHAIN_SAW_SAFETY.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/CHIPPER_MACHINE.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 36427,
+    "lastModified": "Fri, 27 Feb 2026 21:03:34 GMT",
+    "checked": "2026-12-04",
+    "sha256": "d59be5bab3eda4ea002c305685d0b2fce14f395e72001772523e99eb00d4f723",
+    "sha1": "cb67f73cd859bf7b1acccbf48eb48387f0a57c6b"
+   },
+   "captures": [
+    [
+     "20260113161846",
+     "ZNT7OPGYLG7XWGWMZP2I5NEDQ7YKK7DL",
+     "30161"
+    ],
+    [
+     "20260404191945",
+     "ZNT7OPGYLG7XWGWMZP2I5NEDQ7YKK7DL",
+     "30145"
+    ],
+    [
+     "20260727003728",
+     "ZNT7OPGYLG7XWGWMZP2I5NEDQ7YKK7DL",
+     "30098"
+    ],
+    [
+     "20260810235651",
+     "ZNT7OPGYLG7XWGWMZP2I5NEDQ7YKK7DL",
+     "30110"
+    ]
+   ],
+   "archive": {
+    "ts": "20260810235651",
+    "url": "https://web.archive.org/web/20260810235651id_/https://www.osha.gov/sites/default/files/publications/CHIPPER_MACHINE.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/CONFINED_SPACE_PERMIT.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 576674,
+    "lastModified": "Fri, 27 Feb 2026 21:41:28 GMT",
+    "checked": "2026-12-04",
+    "sha256": "1b2cfb5edeb1931833d757e6b5dadad0a63c4dcef974672e80ef6e2b2e597b3c",
+    "sha1": "5823b42fce2350b5100b396856afa77c293b7409"
+   },
+   "captures": [
+    [
+     "20260113182917",
+     "LAR3IL6OENILKEALHFUFNL5HPQUTW5AJ",
+     "417153"
+    ],
+    [
+     "20260113193346",
+     "LAR3IL6OENILKEALHFUFNL5HPQUTW5AJ",
+     "417152"
+    ],
+    [
+     "20260117045019",
+     "LAR3IL6OENILKEALHFUFNL5HPQUTW5AJ",
+     "417155"
+    ],
+    [
+     "20260210022216",
+     "LAR3IL6OENILKEALHFUFNL5HPQUTW5AJ",
+     "408945"
+    ],
+    [
+     "20260404191927",
+     "LAR3IL6OENILKEALHFUFNL5HPQUTW5AJ",
+     "417139"
+    ],
+    [
+     "20260727020106",
+     "LAR3IL6OENILKEALHFUFNL5HPQUTW5AJ",
+     "417115"
+    ]
+   ],
+   "archive": {
+    "ts": "20260727020106",
+    "url": "https://web.archive.org/web/20260727020106id_/https://www.osha.gov/sites/default/files/publications/CONFINED_SPACE_PERMIT.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/CONSTRUCTION_HAZARDS_QC.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 70707,
+    "lastModified": "Fri, 27 Feb 2026 21:45:50 GMT",
+    "checked": "2026-12-04",
+    "sha256": "58ad456a8bb18a062496500c07cba78414bfecaa4774630f4410b0b915b3685c",
+    "sha1": "f23188952ff9de334862b87773973c50aa2620f6"
+   },
+   "captures": [
+    [
+     "20260726013907",
+     "6IYYRFJP7HPDGSDCXB3XHFZ4KCVCMIHW",
+     "61908"
+    ],
+    [
+     "20260809115104",
+     "6IYYRFJP7HPDGSDCXB3XHFZ4KCVCMIHW",
+     "62379"
+    ]
+   ],
+   "archive": {
+    "ts": "20260809115104",
+    "url": "https://web.archive.org/web/20260809115104id_/https://www.osha.gov/sites/default/files/publications/CONSTRUCTION_HAZARDS_QC.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/CONSTRUCTION_PPE.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 138072,
+    "lastModified": "Fri, 27 Feb 2026 21:54:49 GMT",
+    "checked": "2026-12-04",
+    "sha256": "61588e1fe0599717d08bf6cffa930970ef045e1fc8fd7f90e711ebe2cf797a8c",
+    "sha1": "0d03fa3ebfa2041c26ff78276475874093005d92"
+   },
+   "captures": [
+    [
+     "20260404191954",
+     "BUB7UPV7UICBYJX7PATWI5MHICJQAXMS",
+     "100079"
+    ],
+    [
+     "20260404205133",
+     "BUB7UPV7UICBYJX7PATWI5MHICJQAXMS",
+     "100081"
+    ],
+    [
+     "20260413080824",
+     "BUB7UPV7UICBYJX7PATWI5MHICJQAXMS",
+     "100096"
+    ],
+    [
+     "20260509024127",
+     "BUB7UPV7UICBYJX7PATWI5MHICJQAXMS",
+     "96643"
+    ],
+    [
+     "20260810235036",
+     "BUB7UPV7UICBYJX7PATWI5MHICJQAXMS",
+     "100128"
+    ]
+   ],
+   "archive": {
+    "ts": "20260810235036",
+    "url": "https://web.archive.org/web/20260810235036id_/https://www.osha.gov/sites/default/files/publications/CONSTRUCTION_PPE.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/DEMOLITION_SAFETY_TIPS.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 31166,
+    "lastModified": "Fri, 27 Feb 2026 22:27:09 GMT",
+    "checked": "2026-12-04",
+    "sha256": "e82cd5e9ee1656fa5845e0f009147744bfba441c19bb1be24c78efbda0cbdd78",
+    "sha1": "075b03cba1afba72fd943c964d7fd82e0ea24502"
+   },
+   "captures": [
+    [
+     "20260404183342",
+     "A5NQHS5BV65HF7MUHSLE276YFYHKERIC",
+     "25663"
+    ],
+    [
+     "20260404191937",
+     "A5NQHS5BV65HF7MUHSLE276YFYHKERIC",
+     "25662"
+    ],
+    [
+     "20260404205129",
+     "A5NQHS5BV65HF7MUHSLE276YFYHKERIC",
+     "25662"
+    ],
+    [
+     "20260726134638",
+     "A5NQHS5BV65HF7MUHSLE276YFYHKERIC",
+     "25632"
+    ]
+   ],
+   "archive": {
+    "ts": "20260726134638",
+    "url": "https://web.archive.org/web/20260726134638id_/https://www.osha.gov/sites/default/files/publications/DEMOLITION_SAFETY_TIPS.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/FIREWORKS-POSTER2.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 550045,
+    "lastModified": "Sat, 28 Feb 2026 00:28:54 GMT",
+    "checked": "2026-12-04",
+    "sha256": "18aa1f7261e6a32568a08ddc2d5df004e45a625a30bb9ced8ce6b66074d7cefa",
+    "sha1": "faadf1e2a88fe90484121b61f1d96670a39f2986"
+   },
+   "captures": [
+    [
+     "20250201204617",
+     "7KW7DYVIR7UQJBASDNQ7DWLGOCRZ6KMG",
+     "195628"
+    ],
+    [
+     "20250204073735",
+     "7KW7DYVIR7UQJBASDNQ7DWLGOCRZ6KMG",
+     "195620"
+    ],
+    [
+     "20250206063951",
+     "7KW7DYVIR7UQJBASDNQ7DWLGOCRZ6KMG",
+     "189820"
+    ],
+    [
+     "20250226150110",
+     "7KW7DYVIR7UQJBASDNQ7DWLGOCRZ6KMG",
+     "189942"
+    ],
+    [
+     "20251226230537",
+     "7KW7DYVIR7UQJBASDNQ7DWLGOCRZ6KMG",
+     "202833"
+    ],
+    [
+     "20260116192515",
+     "7KW7DYVIR7UQJBASDNQ7DWLGOCRZ6KMG",
+     "195765"
+    ],
+    [
+     "20260213035945",
+     "7KW7DYVIR7UQJBASDNQ7DWLGOCRZ6KMG",
+     "204371"
+    ]
+   ],
+   "archive": {
+    "ts": "20260213035945",
+    "url": "https://web.archive.org/web/20260213035945id_/https://www.osha.gov/sites/default/files/publications/FIREWORKS-POSTER2.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/FIREWORKS_CARD.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 2865544,
+    "lastModified": "Sat, 28 Feb 2026 00:27:40 GMT",
+    "checked": "2026-12-04",
+    "sha256": "0ab4a66e61005a2dddc4038e61a26e4db58adc2d530e23ff4ec7b4977e4f4dff",
+    "sha1": "63375aa249a514c948b88b3bec68399b0467e7a4"
+   },
+   "captures": [
+    [
+     "20250101065836",
+     "MM3VVISJUUKMSSFYRM56Y2BZTMCGPZ5E",
+     "1814492"
+    ],
+    [
+     "20250201212130",
+     "MM3VVISJUUKMSSFYRM56Y2BZTMCGPZ5E",
+     "1808274"
+    ],
+    [
+     "20250204073733",
+     "MM3VVISJUUKMSSFYRM56Y2BZTMCGPZ5E",
+     "1808270"
+    ],
+    [
+     "20250204080008",
+     "MM3VVISJUUKMSSFYRM56Y2BZTMCGPZ5E",
+     "1870875"
+    ],
+    [
+     "20250206152018",
+     "MM3VVISJUUKMSSFYRM56Y2BZTMCGPZ5E",
+     "1870878"
+    ],
+    [
+     "20250908231636",
+     "MM3VVISJUUKMSSFYRM56Y2BZTMCGPZ5E",
+     "1905920"
+    ],
+    [
+     "20260116192512",
+     "MM3VVISJUUKMSSFYRM56Y2BZTMCGPZ5E",
+     "1808526"
+    ]
+   ],
+   "archive": {
+    "ts": "20260116192512",
+    "url": "https://web.archive.org/web/20260116192512id_/https://www.osha.gov/sites/default/files/publications/FIREWORKS_CARD.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/FIRST-AID-MARINE-CARGO-HANDLING.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 53135,
+    "lastModified": "Mon, 02 Mar 2026 20:38:33 GMT",
+    "checked": "2026-12-04",
+    "sha256": "878ed098c57bfe1d3da545f19c25e1b33fe3a7a230d7c4b6a25b70f884ee45bc",
+    "sha1": "d8c833500ddda2289a09cabc895b4fb005afb03f"
+   },
+   "captures": [
+    [
+     "20250101121726",
+     "3DEDGUAN3WRCRGQJZK6ISW2PWAC27MB7",
+     "44088"
+    ],
+    [
+     "20250201213019",
+     "3DEDGUAN3WRCRGQJZK6ISW2PWAC27MB7",
+     "44267"
+    ],
+    [
+     "20250205021949",
+     "3DEDGUAN3WRCRGQJZK6ISW2PWAC27MB7",
+     "44297"
+    ],
+    [
+     "20250208090512",
+     "3DEDGUAN3WRCRGQJZK6ISW2PWAC27MB7",
+     "44290"
+    ],
+    [
+     "20250301071752",
+     "3DEDGUAN3WRCRGQJZK6ISW2PWAC27MB7",
+     "44109"
+    ],
+    [
+     "20260119083450",
+     "3DEDGUAN3WRCRGQJZK6ISW2PWAC27MB7",
+     "44446"
+    ],
+    [
+     "20260715034953",
+     "3DEDGUAN3WRCRGQJZK6ISW2PWAC27MB7",
+     "44451"
+    ]
+   ],
+   "archive": {
+    "ts": "20260715034953",
+    "url": "https://web.archive.org/web/20260715034953id_/https://www.osha.gov/sites/default/files/publications/FIRST-AID-MARINE-CARGO-HANDLING.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/GANGWAY-SAFETY-CARGO-HANDLING.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 126688,
+    "lastModified": "Mon, 02 Mar 2026 20:39:09 GMT",
+    "checked": "2026-12-04",
+    "sha256": "ebf61f1d802ecc3d23e4495dbd45d3284fee1dfc33a6a7c6b6e5f930cbe84b30",
+    "sha1": "1294f988b8d57488e18bf78e38dd10dfcb48c3ab"
+   },
+   "captures": [
+    [
+     "20250204202838",
+     "CKKPTCFY2V2IRYML66HDRXIQ37FURQ5L",
+     "115945"
+    ],
+    [
+     "20250208092209",
+     "CKKPTCFY2V2IRYML66HDRXIQ37FURQ5L",
+     "115941"
+    ],
+    [
+     "20250302134927",
+     "CKKPTCFY2V2IRYML66HDRXIQ37FURQ5L",
+     "115072"
+    ],
+    [
+     "20250825235617",
+     "CKKPTCFY2V2IRYML66HDRXIQ37FURQ5L",
+     "121411"
+    ],
+    [
+     "20251123042335",
+     "CKKPTCFY2V2IRYML66HDRXIQ37FURQ5L",
+     "113761"
+    ],
+    [
+     "20251123042426",
+     "CKKPTCFY2V2IRYML66HDRXIQ37FURQ5L",
+     "113780"
+    ],
+    [
+     "20260119083453",
+     "CKKPTCFY2V2IRYML66HDRXIQ37FURQ5L",
+     "115408"
+    ],
+    [
+     "20260715041843",
+     "CKKPTCFY2V2IRYML66HDRXIQ37FURQ5L",
+     "115401"
+    ]
+   ],
+   "archive": {
+    "ts": "20260715041843",
+    "url": "https://web.archive.org/web/20260715041843id_/https://www.osha.gov/sites/default/files/publications/GANGWAY-SAFETY-CARGO-HANDLING.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/GENERAL_DECONTAMINATION.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 19723,
+    "lastModified": "Fri, 27 Feb 2026 22:22:35 GMT",
+    "checked": "2026-12-04",
+    "sha256": "beee610d7d0e9c63dcad8d98c35a458cbf82a106c8bf4f37b6a17a2739c98b3b",
+    "sha1": "9c639b24f0d541127464e1476194225204348b16"
+   },
+   "captures": [
+    [
+     "20260404191932",
+     "TRRZWJHQ2VARE5DE4FDWDFBCKICDJCYW",
+     "15009"
+    ],
+    [
+     "20260404205131",
+     "TRRZWJHQ2VARE5DE4FDWDFBCKICDJCYW",
+     "15023"
+    ],
+    [
+     "20260512225414",
+     "TRRZWJHQ2VARE5DE4FDWDFBCKICDJCYW",
+     "15051"
+    ],
+    [
+     "20260726130823",
+     "TRRZWJHQ2VARE5DE4FDWDFBCKICDJCYW",
+     "14993"
+    ],
+    [
+     "20260810233219",
+     "TRRZWJHQ2VARE5DE4FDWDFBCKICDJCYW",
+     "15002"
+    ]
+   ],
+   "archive": {
+    "ts": "20260810233219",
+    "url": "https://web.archive.org/web/20260810233219id_/https://www.osha.gov/sites/default/files/publications/GENERAL_DECONTAMINATION.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/HAND_HYGIENE.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 19419,
+    "lastModified": "Mon, 02 Mar 2026 18:25:10 GMT",
+    "checked": "2026-12-04",
+    "sha256": "605c10d014f96d4e63ce2ce9b284b52a8eae7188944903ed7a809cdbafa4248e",
+    "sha1": "9e928f673e430e4a53712572a7380ff38ce95bae"
+   },
+   "captures": [
+    [
+     "20260116084141",
+     "T2JI6ZZ6IMHEUU3REVZKOOAP6OGOSW5O",
+     "14823"
+    ],
+    [
+     "20260404191958",
+     "T2JI6ZZ6IMHEUU3REVZKOOAP6OGOSW5O",
+     "14817"
+    ],
+    [
+     "20260413080913",
+     "T2JI6ZZ6IMHEUU3REVZKOOAP6OGOSW5O",
+     "14822"
+    ],
+    [
+     "20260726131151",
+     "T2JI6ZZ6IMHEUU3REVZKOOAP6OGOSW5O",
+     "14798"
+    ],
+    [
+     "20260810234825",
+     "T2JI6ZZ6IMHEUU3REVZKOOAP6OGOSW5O",
+     "14838"
+    ]
+   ],
+   "archive": {
+    "ts": "20260810234825",
+    "url": "https://web.archive.org/web/20260810234825id_/https://www.osha.gov/sites/default/files/publications/HAND_HYGIENE.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/HYDROGEN_SULFIDE.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 20437,
+    "lastModified": "Mon, 02 Mar 2026 19:21:21 GMT",
+    "checked": "2026-12-04",
+    "sha256": "7b25ee3a3fa7b74bb11c4a3d22fdb35e0591e5a4bbed6fa41a99d833b11c6fc9",
+    "sha1": "ea4e7b68b689183a12e0d115be95e6072dc2cd00"
+   },
+   "captures": [
+    [
+     "20250625044109",
+     "5JHHW2FWREMDUEXA2EK35FPGA4W4FTIA",
+     "15583"
+    ],
+    [
+     "20260115215929",
+     "5JHHW2FWREMDUEXA2EK35FPGA4W4FTIA",
+     "15563"
+    ],
+    [
+     "20260404191921",
+     "5JHHW2FWREMDUEXA2EK35FPGA4W4FTIA",
+     "15559"
+    ],
+    [
+     "20260726132227",
+     "5JHHW2FWREMDUEXA2EK35FPGA4W4FTIA",
+     "15538"
+    ],
+    [
+     "20260810224204",
+     "5JHHW2FWREMDUEXA2EK35FPGA4W4FTIA",
+     "15546"
+    ]
+   ],
+   "archive": {
+    "ts": "20260810224204",
+    "url": "https://web.archive.org/web/20260810224204id_/https://www.osha.gov/sites/default/files/publications/HYDROGEN_SULFIDE.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/LAB_EMPLOYEES.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 144013,
+    "lastModified": "Fri, 27 Feb 2026 19:50:38 GMT",
+    "checked": "2026-12-04",
+    "sha256": "db53458bf76728f388e29053dfe8e1159b833ba49ba30271a7c60db6f96f91a2",
+    "sha1": "4137f0554de2b52566413e9ba9296a87aa32ff54"
+   },
+   "captures": [
+    [
+     "20250313131916",
+     "IE37AVKN4K2SKZSBH2N2SKLKQ6VDF72U",
+     "58473"
+    ],
+    [
+     "20250828153818",
+     "IE37AVKN4K2SKZSBH2N2SKLKQ6VDF72U",
+     "59574"
+    ],
+    [
+     "20260122140804",
+     "IE37AVKN4K2SKZSBH2N2SKLKQ6VDF72U",
+     "58627"
+    ],
+    [
+     "20260511121949",
+     "IE37AVKN4K2SKZSBH2N2SKLKQ6VDF72U",
+     "58879"
+    ],
+    [
+     "20260726115856",
+     "IE37AVKN4K2SKZSBH2N2SKLKQ6VDF72U",
+     "58593"
+    ]
+   ],
+   "archive": {
+    "ts": "20260726115856",
+    "url": "https://web.archive.org/web/20260726115856id_/https://www.osha.gov/sites/default/files/publications/LAB_EMPLOYEES.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/LEAD_IN_CONSTRUCTION.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 25787,
+    "lastModified": "Mon, 02 Mar 2026 20:27:45 GMT",
+    "checked": "2026-12-04",
+    "sha256": "912cd233ffb303f485969edab10fa38a71e51204a34b1d8d5c1b9267d97a8839",
+    "sha1": "b8e0f65b2455820cb011f1bc724798bf9e818e8c"
+   },
+   "captures": [
+    [
+     "20250814104027",
+     "XDQPMWZEKWBAZMAR6G6HER4YX6PIDDUM",
+     "19151"
+    ],
+    [
+     "20260115102209",
+     "XDQPMWZEKWBAZMAR6G6HER4YX6PIDDUM",
+     "19334"
+    ],
+    [
+     "20260404192000",
+     "XDQPMWZEKWBAZMAR6G6HER4YX6PIDDUM",
+     "19328"
+    ],
+    [
+     "20260726134452",
+     "XDQPMWZEKWBAZMAR6G6HER4YX6PIDDUM",
+     "19304"
+    ],
+    [
+     "20260810233904",
+     "XDQPMWZEKWBAZMAR6G6HER4YX6PIDDUM",
+     "19311"
+    ]
+   ],
+   "archive": {
+    "ts": "20260810233904",
+    "url": "https://web.archive.org/web/20260810233904id_/https://www.osha.gov/sites/default/files/publications/LEAD_IN_CONSTRUCTION.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/LIFE-SAVING-FACILITIES-CARGO-HANDLING.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 72306,
+    "lastModified": "Mon, 02 Mar 2026 20:39:46 GMT",
+    "checked": "2026-12-04",
+    "sha256": "be9a9b11c8db62cf5797593a36f707457509b5f63df6ffa4a746fb5ef7bfc880",
+    "sha1": "013df75b92aaed5c3b759fa5982804186fe71984"
+   },
+   "captures": [
+    [
+     "20250201213018",
+     "AE67OW4SVLWVYO3VT6SZQKAEDBX6OGME",
+     "64812"
+    ],
+    [
+     "20250208024050",
+     "AE67OW4SVLWVYO3VT6SZQKAEDBX6OGME",
+     "64958"
+    ],
+    [
+     "20250301110104",
+     "AE67OW4SVLWVYO3VT6SZQKAEDBX6OGME",
+     "64634"
+    ],
+    [
+     "20250906225259",
+     "AE67OW4SVLWVYO3VT6SZQKAEDBX6OGME",
+     "65805"
+    ],
+    [
+     "20260119083450",
+     "AE67OW4SVLWVYO3VT6SZQKAEDBX6OGME",
+     "64991"
+    ],
+    [
+     "20260715050000",
+     "AE67OW4SVLWVYO3VT6SZQKAEDBX6OGME",
+     "64961"
+    ]
+   ],
+   "archive": {
+    "ts": "20260715050000",
+    "url": "https://web.archive.org/web/20260715050000id_/https://www.osha.gov/sites/default/files/publications/LIFE-SAVING-FACILITIES-CARGO-HANDLING.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/OSHA-AMPUTATIONS.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 74669,
+    "lastModified": "Fri, 27 Feb 2026 19:30:08 GMT",
+    "checked": "2026-12-04",
+    "sha256": "13316e17f8dc397457793e6b998d48f0c1a01a4c58a5d2e8b9c7c71d917257cf",
+    "sha1": "5cadda71b484b0953c6992a43d2143df18d54b7f"
+   },
+   "captures": [
+    [
+     "20250120124409",
+     "LSW5U4NUQSYJKPDJSKSD2IKD34MNKS37",
+     "52474"
+    ],
+    [
+     "20250201212536",
+     "LSW5U4NUQSYJKPDJSKSD2IKD34MNKS37",
+     "52441"
+    ],
+    [
+     "20250202174639",
+     "LSW5U4NUQSYJKPDJSKSD2IKD34MNKS37",
+     "52522"
+    ],
+    [
+     "20250813134247",
+     "LSW5U4NUQSYJKPDJSKSD2IKD34MNKS37",
+     "52994"
+    ],
+    [
+     "20260117130041",
+     "LSW5U4NUQSYJKPDJSKSD2IKD34MNKS37",
+     "52601"
+    ],
+    [
+     "20260814030314",
+     "LSW5U4NUQSYJKPDJSKSD2IKD34MNKS37",
+     "52626"
+    ]
+   ],
+   "archive": {
+    "ts": "20260814030314",
+    "url": "https://web.archive.org/web/20260814030314id_/https://www.osha.gov/sites/default/files/publications/OSHA-AMPUTATIONS.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/OSHA-WORKING-SAFELY-NRF-6_0.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 41038,
+    "lastModified": "Fri, 27 Feb 2026 23:19:47 GMT",
+    "checked": "2026-12-04",
+    "sha256": "b44d1bf0be7040d42e140b2b2562a22e598411f60f0d2ff8209caff5c4e953d6",
+    "sha1": "8853de3f90514dec5baf621e4a002ce1a9a83d5d"
+   },
+   "captures": [
+    [
+     "20250104161857",
+     "RBJ54P4QKFG6YW5PMIPEUABM4GU2QPK5",
+     "29356"
+    ],
+    [
+     "20250201213158",
+     "RBJ54P4QKFG6YW5PMIPEUABM4GU2QPK5",
+     "29539"
+    ],
+    [
+     "20250203170246",
+     "RBJ54P4QKFG6YW5PMIPEUABM4GU2QPK5",
+     "29353"
+    ],
+    [
+     "20250204200622",
+     "RBJ54P4QKFG6YW5PMIPEUABM4GU2QPK5",
+     "29341"
+    ],
+    [
+     "20250813002820",
+     "RBJ54P4QKFG6YW5PMIPEUABM4GU2QPK5",
+     "30426"
+    ],
+    [
+     "20260119160124",
+     "RBJ54P4QKFG6YW5PMIPEUABM4GU2QPK5",
+     "29715"
+    ],
+    [
+     "20260810230722",
+     "RBJ54P4QKFG6YW5PMIPEUABM4GU2QPK5",
+     "29712"
+    ]
+   ],
+   "archive": {
+    "ts": "20260810230722",
+    "url": "https://web.archive.org/web/20260810230722id_/https://www.osha.gov/sites/default/files/publications/OSHA-WORKING-SAFELY-NRF-6_0.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/OSHA3154.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 193041,
+    "lastModified": "Tue, 14 Jul 2026 18:28:39 GMT",
+    "checked": "2026-12-04",
+    "sha256": "73bc4888365eee4d2988fc7aeb5254a20d88f7177a53e4dca8afb439c527f2ef",
+    "sha1": "bcc528283bcab31a76614e4ff9cdc58828868341"
+   },
+   "captures": [
+    [
+     "20260726121838",
+     "XTCSQKB3ZKZRU5TBJZH7TTOFRAUINA2B",
+     "127223"
+    ],
+    [
+     "20260727100503",
+     "XTCSQKB3ZKZRU5TBJZH7TTOFRAUINA2B",
+     "139202"
+    ],
+    [
+     "20260809223707",
+     "XTCSQKB3ZKZRU5TBJZH7TTOFRAUINA2B",
+     "127354"
+    ],
+    [
+     "20260810235409",
+     "XTCSQKB3ZKZRU5TBJZH7TTOFRAUINA2B",
+     "127352"
+    ]
+   ],
+   "archive": {
+    "ts": "20260810235409",
+    "url": "https://web.archive.org/web/20260810235409id_/https://www.osha.gov/sites/default/files/publications/OSHA3154.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/OSHA3156.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 381529,
+    "lastModified": "Tue, 15 Sep 2020 18:24:06 GMT",
+    "checked": "2026-12-04",
+    "sha256": "a07c0536ded7227ee4ba1984f89d9049376d07d804b3f0edb0fe7e9083356c63",
+    "sha1": "8f709a9cc895004530c0cb09d800db026cd377be"
+   },
+   "captures": [
+    [
+     "20260726195415",
+     "R5YJVHGISUAEKMGAZME5QAG3AJWNG556",
+     "120511"
+    ],
+    [
+     "20260825034929",
+     "R5YJVHGISUAEKMGAZME5QAG3AJWNG556",
+     "124683"
+    ]
+   ],
+   "archive": {
+    "ts": "20260825034929",
+    "url": "https://web.archive.org/web/20260825034929id_/https://www.osha.gov/sites/default/files/publications/OSHA3156.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/OSHA3294.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 39474,
+    "lastModified": "Wed, 07 Feb 2024 16:03:42 GMT",
+    "checked": "2026-12-04",
+    "sha256": "1da08f61807b1c85b4f6da7a1b427f4bcc29b0493014aa21e85132b3d2a0299f",
+    "sha1": "e65bb6bbea5b1440cd30c067923d687f42c43e18"
+   },
+   "captures": [
+    [
+     "20250826220403",
+     "4ZN3NO7KLMKEBTJQYBTZEPLIP5BMIPQY",
+     "33665"
+    ],
+    [
+     "20260117045014",
+     "4ZN3NO7KLMKEBTJQYBTZEPLIP5BMIPQY",
+     "33586"
+    ],
+    [
+     "20260404183302",
+     "4ZN3NO7KLMKEBTJQYBTZEPLIP5BMIPQY",
+     "33587"
+    ],
+    [
+     "20260404191950",
+     "4ZN3NO7KLMKEBTJQYBTZEPLIP5BMIPQY",
+     "33595"
+    ],
+    [
+     "20260404205130",
+     "4ZN3NO7KLMKEBTJQYBTZEPLIP5BMIPQY",
+     "33600"
+    ],
+    [
+     "20260413080841",
+     "4ZN3NO7KLMKEBTJQYBTZEPLIP5BMIPQY",
+     "33586"
+    ],
+    [
+     "20260726113402",
+     "4ZN3NO7KLMKEBTJQYBTZEPLIP5BMIPQY",
+     "33558"
+    ]
+   ],
+   "archive": {
+    "ts": "20260726113402",
+    "url": "https://web.archive.org/web/20260726113402id_/https://www.osha.gov/sites/default/files/publications/OSHA3294.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/OSHA3452.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 900879,
+    "lastModified": "Fri, 27 Feb 2026 19:19:49 GMT",
+    "checked": "2026-12-04",
+    "sha256": "43e731bcd93fa4869048dd0a3166ad8df576d1483e62c6e3cc965f14fb9f15df",
+    "sha1": "5fbc0d1d832071256c34d25d096233e68e4f72e7"
+   },
+   "captures": [
+    [
+     "20250312211324",
+     "L66A2HMDEBYSK3BU2JOQSYRT42HE64XH",
+     "869654"
+    ],
+    [
+     "20250313014408",
+     "L66A2HMDEBYSK3BU2JOQSYRT42HE64XH",
+     "842384"
+    ],
+    [
+     "20250415004119",
+     "L66A2HMDEBYSK3BU2JOQSYRT42HE64XH",
+     "842388"
+    ],
+    [
+     "20250826202125",
+     "L66A2HMDEBYSK3BU2JOQSYRT42HE64XH",
+     "869753"
+    ],
+    [
+     "20260611110045",
+     "L66A2HMDEBYSK3BU2JOQSYRT42HE64XH",
+     "842795"
+    ],
+    [
+     "20260727005007",
+     "L66A2HMDEBYSK3BU2JOQSYRT42HE64XH",
+     "842488"
+    ]
+   ],
+   "archive": {
+    "ts": "20260727005007",
+    "url": "https://web.archive.org/web/20260727005007id_/https://www.osha.gov/sites/default/files/publications/OSHA3452.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/OSHA3491QUICKCARDPICTOGRAM.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 280932,
+    "lastModified": "Mon, 02 Mar 2026 17:53:38 GMT",
+    "checked": "2026-12-04",
+    "sha256": "9841b6a851befb60fd7bf3532813afc521fafaf9b0b5cc37c7dabe7b7cf55a83",
+    "sha1": "8a38b585da70e346202dd7648972a8489ef14c58"
+   },
+   "captures": [
+    [
+     "20260729223502",
+     "RI4LLBO2ODRUMIBN25SIS4VIJCPPCTCY",
+     "246420"
+    ],
+    [
+     "20260820225852",
+     "RI4LLBO2ODRUMIBN25SIS4VIJCPPCTCY",
+     "247541"
+    ]
+   ],
+   "archive": {
+    "ts": "20260820225852",
+    "url": "https://web.archive.org/web/20260820225852id_/https://www.osha.gov/sites/default/files/publications/OSHA3491QUICKCARDPICTOGRAM.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/OSHA3492QUICKCARDLABEL.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 264397,
+    "lastModified": "Mon, 02 Mar 2026 17:53:08 GMT",
+    "checked": "2026-12-04",
+    "sha256": "8e52a5438b3233d8208d1245a0f0202aec98ac4cd60772997399a713087ddd9a",
+    "sha1": "7d3e7688dad8f09adf836df7ce386e3471a91334"
+   },
+   "captures": [
+    [
+     "20260620055124",
+     "PU7HNCG23DYJVX4DNX344ODOGRY2SEZU",
+     "144072"
+    ],
+    [
+     "20260729223502",
+     "PU7HNCG23DYJVX4DNX344ODOGRY2SEZU",
+     "141239"
+    ]
+   ],
+   "archive": {
+    "ts": "20260729223502",
+    "url": "https://web.archive.org/web/20260729223502id_/https://www.osha.gov/sites/default/files/publications/OSHA3492QUICKCARDLABEL.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/OSHA3493QUICKCARDSAFETYDATASHEET.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 174294,
+    "lastModified": "Mon, 02 Mar 2026 18:23:39 GMT",
+    "checked": "2026-12-04",
+    "sha256": "f8e06f185015431f36d99ec3655a41aa94f2a031bea93e626f8c6753bf880116",
+    "sha1": "60eee7b5789be16bde0b2e14f2379d4f873e532b"
+   },
+   "captures": [
+    [
+     "20260714192124",
+     "MDXOPNLYTPQWXXQLFYKPEN45J6DT4UZL",
+     "117971"
+    ],
+    [
+     "20260726180436",
+     "MDXOPNLYTPQWXXQLFYKPEN45J6DT4UZL",
+     "117817"
+    ]
+   ],
+   "archive": {
+    "ts": "20260726180436",
+    "url": "https://web.archive.org/web/20260726180436id_/https://www.osha.gov/sites/default/files/publications/OSHA3493QUICKCARDSAFETYDATASHEET.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/OSHA3536.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 214605,
+    "lastModified": "Mon, 02 Mar 2026 20:50:04 GMT",
+    "checked": "2026-12-04",
+    "sha256": "68266544776b56a027f543e2ea6e2a4ce7543bf92914707fb7078aa126f7da8f",
+    "sha1": "e18d728e2ae37ce323d8379557a68ae5aacb44bd"
+   },
+   "captures": [
+    [
+     "20250204204446",
+     "4GGXFDRK4N6OGI6YG6KVPJUK4WVMWRF5",
+     "107968"
+    ],
+    [
+     "20250303220958",
+     "4GGXFDRK4N6OGI6YG6KVPJUK4WVMWRF5",
+     "108042"
+    ],
+    [
+     "20250402192051",
+     "4GGXFDRK4N6OGI6YG6KVPJUK4WVMWRF5",
+     "108051"
+    ],
+    [
+     "20250806043004",
+     "4GGXFDRK4N6OGI6YG6KVPJUK4WVMWRF5",
+     "98456"
+    ],
+    [
+     "20260115102202",
+     "4GGXFDRK4N6OGI6YG6KVPJUK4WVMWRF5",
+     "108159"
+    ],
+    [
+     "20260715043751",
+     "4GGXFDRK4N6OGI6YG6KVPJUK4WVMWRF5",
+     "108425"
+    ]
+   ],
+   "archive": {
+    "ts": "20260715043751",
+    "url": "https://web.archive.org/web/20260715043751id_/https://www.osha.gov/sites/default/files/publications/OSHA3536.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/OSHA3539.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 747839,
+    "lastModified": "Thu, 01 Oct 2020 17:13:19 GMT",
+    "checked": "2026-12-04",
+    "sha256": "7cfc8249c669f8833a48a0c1960ae9ab8ed332d46866232caea01266730489b9",
+    "sha1": "f77e484144173530a8123ac84bc64244874e33ea"
+   },
+   "captures": [
+    [
+     "20250201213001",
+     "657EQQKEC42TBKASHLEEXRSCISDU4M7K",
+     "585223"
+    ],
+    [
+     "20250204203054",
+     "657EQQKEC42TBKASHLEEXRSCISDU4M7K",
+     "594959"
+    ],
+    [
+     "20250208092251",
+     "657EQQKEC42TBKASHLEEXRSCISDU4M7K",
+     "594950"
+    ],
+    [
+     "20250820224521",
+     "657EQQKEC42TBKASHLEEXRSCISDU4M7K",
+     "599936"
+    ],
+    [
+     "20251123042124",
+     "657EQQKEC42TBKASHLEEXRSCISDU4M7K",
+     "571192"
+    ],
+    [
+     "20251123042141",
+     "657EQQKEC42TBKASHLEEXRSCISDU4M7K",
+     "571195"
+    ],
+    [
+     "20260122040911",
+     "657EQQKEC42TBKASHLEEXRSCISDU4M7K",
+     "585385"
+    ]
+   ],
+   "archive": {
+    "ts": "20260122040911",
+    "url": "https://web.archive.org/web/20260122040911id_/https://www.osha.gov/sites/default/files/publications/OSHA3539.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/OSHA3561.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 292567,
+    "lastModified": "Tue, 06 Jul 2021 20:37:44 GMT",
+    "checked": "2026-12-04",
+    "sha256": "f8aa0b9898c8814bcb42402cf637173c75b6fd2dcfba2177351c8ad5787baa59",
+    "sha1": "cd9444ac23346746b1d99bf2a13518a2b3c741a1"
+   },
+   "captures": [
+    [
+     "20250301104511",
+     "ZWKEJLBDGRTUNMOZTPZKCNIYUKZ4OQNB",
+     "210017"
+    ],
+    [
+     "20250423031432",
+     "ZWKEJLBDGRTUNMOZTPZKCNIYUKZ4OQNB",
+     "196540"
+    ],
+    [
+     "20250804213703",
+     "ZWKEJLBDGRTUNMOZTPZKCNIYUKZ4OQNB",
+     "196534"
+    ],
+    [
+     "20260715050020",
+     "ZWKEJLBDGRTUNMOZTPZKCNIYUKZ4OQNB",
+     "210416"
+    ]
+   ],
+   "archive": {
+    "ts": "20260715050020",
+    "url": "https://web.archive.org/web/20260715050020id_/https://www.osha.gov/sites/default/files/publications/OSHA3561.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/OSHA3562.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 210329,
+    "lastModified": "Mon, 02 Mar 2026 20:47:00 GMT",
+    "checked": "2026-12-04",
+    "sha256": "e2643b5028d904da4909d12b6afd2e1006ca57d5219b5dc7289d20ec3efe1bd9",
+    "sha1": "433662a38a81e627f087b304b78880caa057d506"
+   },
+   "captures": [
+    [
+     "20250201213009",
+     "IM3GFI4KQHTCP4EHWMCLPCEAZKQFPVIG",
+     "94957"
+    ],
+    [
+     "20250204202109",
+     "IM3GFI4KQHTCP4EHWMCLPCEAZKQFPVIG",
+     "82720"
+    ],
+    [
+     "20250208024212",
+     "IM3GFI4KQHTCP4EHWMCLPCEAZKQFPVIG",
+     "82718"
+    ],
+    [
+     "20250409075055",
+     "IM3GFI4KQHTCP4EHWMCLPCEAZKQFPVIG",
+     "95039"
+    ],
+    [
+     "20250415133725",
+     "IM3GFI4KQHTCP4EHWMCLPCEAZKQFPVIG",
+     "95044"
+    ],
+    [
+     "20260122015041",
+     "IM3GFI4KQHTCP4EHWMCLPCEAZKQFPVIG",
+     "95071"
+    ],
+    [
+     "20260715042622",
+     "IM3GFI4KQHTCP4EHWMCLPCEAZKQFPVIG",
+     "95280"
+    ]
+   ],
+   "archive": {
+    "ts": "20260715042622",
+    "url": "https://web.archive.org/web/20260715042622id_/https://www.osha.gov/sites/default/files/publications/OSHA3562.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/OSHA3621.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 499048,
+    "lastModified": "Mon, 02 Mar 2026 23:23:53 GMT",
+    "checked": "2026-12-04",
+    "sha256": "9e628444713f39e33f9883cee3e6b552d1ffdd463ba0bf1258fc7d5f567f7454",
+    "sha1": "af2d010f2641fc5b09932f8f33b1e50a41f329c7"
+   },
+   "captures": [
+    [
+     "20250201213005",
+     "V4WQCDZGIH6FWCMTF6HTHMPFBJA7GKOH",
+     "258086"
+    ],
+    [
+     "20250204203204",
+     "V4WQCDZGIH6FWCMTF6HTHMPFBJA7GKOH",
+     "250592"
+    ],
+    [
+     "20250208090901",
+     "V4WQCDZGIH6FWCMTF6HTHMPFBJA7GKOH",
+     "250589"
+    ],
+    [
+     "20250405114338",
+     "V4WQCDZGIH6FWCMTF6HTHMPFBJA7GKOH",
+     "200478"
+    ],
+    [
+     "20250412230329",
+     "V4WQCDZGIH6FWCMTF6HTHMPFBJA7GKOH",
+     "258189"
+    ],
+    [
+     "20260114072202",
+     "V4WQCDZGIH6FWCMTF6HTHMPFBJA7GKOH",
+     "258226"
+    ]
+   ],
+   "archive": {
+    "ts": "20260114072202",
+    "url": "https://web.archive.org/web/20260114072202id_/https://www.osha.gov/sites/default/files/publications/OSHA3621.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/OSHA3640.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 387765,
+    "lastModified": "Fri, 25 Sep 2020 16:26:40 GMT",
+    "checked": "2026-12-04",
+    "sha256": "a8b863015e32c0afc43b44bedbb12dc06b16b1c085f080c8508cdcf6533e87dc",
+    "sha1": "99f5e4aa594558df42fe60b638f082d504cf462b"
+   },
+   "captures": [
+    [
+     "20250101121713",
+     "TH26JKSZIVMN6QX6MC3DR4EC2UCM6RRL",
+     "192185"
+    ],
+    [
+     "20250201213009",
+     "TH26JKSZIVMN6QX6MC3DR4EC2UCM6RRL",
+     "192020"
+    ],
+    [
+     "20250204201445",
+     "TH26JKSZIVMN6QX6MC3DR4EC2UCM6RRL",
+     "166086"
+    ],
+    [
+     "20250208092619",
+     "TH26JKSZIVMN6QX6MC3DR4EC2UCM6RRL",
+     "166082"
+    ],
+    [
+     "20250406015751",
+     "TH26JKSZIVMN6QX6MC3DR4EC2UCM6RRL",
+     "160411"
+    ],
+    [
+     "20250412173207",
+     "TH26JKSZIVMN6QX6MC3DR4EC2UCM6RRL",
+     "192196"
+    ]
+   ],
+   "archive": {
+    "ts": "20250412173207",
+    "url": "https://web.archive.org/web/20250412173207id_/https://www.osha.gov/sites/default/files/publications/OSHA3640.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/OSHA3651.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 407388,
+    "lastModified": "Fri, 25 Sep 2020 17:08:29 GMT",
+    "checked": "2026-12-04",
+    "sha256": "bfb197b3cafe197f7a2c94e53f88e83aba068494f077c3148efceb3f172fe5fc",
+    "sha1": "578eea2e33617f22f0751ace582c65a0285a07f6"
+   },
+   "captures": [
+    [
+     "20250208213642",
+     "K6HOULRTMF7SF4DVDLHFQLDFUAUFUB7W",
+     "137619"
+    ],
+    [
+     "20250301085955",
+     "K6HOULRTMF7SF4DVDLHFQLDFUAUFUB7W",
+     "161509"
+    ],
+    [
+     "20250404173521",
+     "K6HOULRTMF7SF4DVDLHFQLDFUAUFUB7W",
+     "125140"
+    ],
+    [
+     "20250905132721",
+     "K6HOULRTMF7SF4DVDLHFQLDFUAUFUB7W",
+     "161683"
+    ],
+    [
+     "20260727100556",
+     "K6HOULRTMF7SF4DVDLHFQLDFUAUFUB7W",
+     "166551"
+    ]
+   ],
+   "archive": {
+    "ts": "20260727100556",
+    "url": "https://web.archive.org/web/20260727100556id_/https://www.osha.gov/sites/default/files/publications/OSHA3651.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/OSHA3652.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 250208,
+    "lastModified": "Wed, 30 Sep 2020 21:01:30 GMT",
+    "checked": "2026-12-04",
+    "sha256": "adbc00114f8a6de3815fced488fd608e6cf3fdc6f5fd3a32c9d24f684625e061",
+    "sha1": "e10fa783ba8e0d2f2422dc782916a32f1a4c679f"
+   },
+   "captures": [
+    [
+     "20241219022555",
+     "4EH2PA52RYGS6JBC3R4CSFVDF4NEYZ47",
+     "117788"
+    ],
+    [
+     "20250101121707",
+     "4EH2PA52RYGS6JBC3R4CSFVDF4NEYZ47",
+     "117767"
+    ],
+    [
+     "20250201213200",
+     "4EH2PA52RYGS6JBC3R4CSFVDF4NEYZ47",
+     "117743"
+    ],
+    [
+     "20250208024924",
+     "4EH2PA52RYGS6JBC3R4CSFVDF4NEYZ47",
+     "119226"
+    ],
+    [
+     "20250208102407",
+     "4EH2PA52RYGS6JBC3R4CSFVDF4NEYZ47",
+     "119229"
+    ],
+    [
+     "20250413152446",
+     "4EH2PA52RYGS6JBC3R4CSFVDF4NEYZ47",
+     "117789"
+    ],
+    [
+     "20260115102204",
+     "4EH2PA52RYGS6JBC3R4CSFVDF4NEYZ47",
+     "117863"
+    ]
+   ],
+   "archive": {
+    "ts": "20260115102204",
+    "url": "https://web.archive.org/web/20260115102204id_/https://www.osha.gov/sites/default/files/publications/OSHA3652.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/OSHA3653.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 255852,
+    "lastModified": "Fri, 25 Sep 2020 16:22:56 GMT",
+    "checked": "2026-12-04",
+    "sha256": "2863c2a67c78ef8327758d8d444f2338ec5212fdf0c6615cb333ab1eef08a945",
+    "sha1": "12f00400865fd0d820de0df05fb51415471e2d51"
+   },
+   "captures": [
+    [
+     "20250201213157",
+     "CLYAIAEGL7INQIG6BXYF7NIUCVDR4LKR",
+     "118611"
+    ],
+    [
+     "20250208090125",
+     "CLYAIAEGL7INQIG6BXYF7NIUCVDR4LKR",
+     "115039"
+    ],
+    [
+     "20250209015621",
+     "CLYAIAEGL7INQIG6BXYF7NIUCVDR4LKR",
+     "115039"
+    ],
+    [
+     "20250301110207",
+     "CLYAIAEGL7INQIG6BXYF7NIUCVDR4LKR",
+     "118634"
+    ],
+    [
+     "20250415170225",
+     "CLYAIAEGL7INQIG6BXYF7NIUCVDR4LKR",
+     "102688"
+    ],
+    [
+     "20260115102205",
+     "CLYAIAEGL7INQIG6BXYF7NIUCVDR4LKR",
+     "118763"
+    ]
+   ],
+   "archive": {
+    "ts": "20260115102205",
+    "url": "https://web.archive.org/web/20260115102205id_/https://www.osha.gov/sites/default/files/publications/OSHA3653.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/OSHA3678.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 1181236,
+    "lastModified": "Wed, 23 Sep 2020 15:46:57 GMT",
+    "checked": "2026-12-04",
+    "sha256": "eaf4038ffea0d4dc5f35cdea451cb6092a890f189cfc25c4dd440f74e9f254f0",
+    "sha1": "6b7b480a2b510a5fe4be0d1d57b031966f185fda"
+   },
+   "captures": [
+    [
+     "20260222023213",
+     "NN5UQCRLKEFF7ZF6BUOVPMBRSZXRQX62",
+     "728756"
+    ],
+    [
+     "20260430083338",
+     "NN5UQCRLKEFF7ZF6BUOVPMBRSZXRQX62",
+     "728760"
+    ],
+    [
+     "20260611223323",
+     "NN5UQCRLKEFF7ZF6BUOVPMBRSZXRQX62",
+     "729375"
+    ],
+    [
+     "20260616105356",
+     "NN5UQCRLKEFF7ZF6BUOVPMBRSZXRQX62",
+     "728751"
+    ],
+    [
+     "20260729223501",
+     "NN5UQCRLKEFF7ZF6BUOVPMBRSZXRQX62",
+     "740831"
+    ]
+   ],
+   "archive": {
+    "ts": "20260729223501",
+    "url": "https://web.archive.org/web/20260729223501id_/https://www.osha.gov/sites/default/files/publications/OSHA3678.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/OSHA3680.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 318187,
+    "lastModified": "Tue, 29 Sep 2020 20:55:47 GMT",
+    "checked": "2026-12-04",
+    "sha256": "1f2d932a8e91debf19edede9d2e8f6b241888cf6145bc152a2140e7f442246a3",
+    "sha1": "6206d59dcfc10a1f72b332c4b736fa5a20353ec3"
+   },
+   "captures": [
+    [
+     "20250901225407",
+     "MIDNLHOPYEFB64VTGLCLONX2LIQDKPWD",
+     "186047"
+    ],
+    [
+     "20250902074132",
+     "MIDNLHOPYEFB64VTGLCLONX2LIQDKPWD",
+     "186044"
+    ],
+    [
+     "20251007100806",
+     "MIDNLHOPYEFB64VTGLCLONX2LIQDKPWD",
+     "186097"
+    ],
+    [
+     "20251101100822",
+     "MIDNLHOPYEFB64VTGLCLONX2LIQDKPWD",
+     "186058"
+    ],
+    [
+     "20251102003524",
+     "MIDNLHOPYEFB64VTGLCLONX2LIQDKPWD",
+     "186059"
+    ],
+    [
+     "20251116145650",
+     "MIDNLHOPYEFB64VTGLCLONX2LIQDKPWD",
+     "186072"
+    ],
+    [
+     "20260117192422",
+     "MIDNLHOPYEFB64VTGLCLONX2LIQDKPWD",
+     "186212"
+    ],
+    [
+     "20260318151724",
+     "MIDNLHOPYEFB64VTGLCLONX2LIQDKPWD",
+     "186205"
+    ]
+   ],
+   "archive": {
+    "ts": "20260318151724",
+    "url": "https://web.archive.org/web/20260318151724id_/https://www.osha.gov/sites/default/files/publications/OSHA3680.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/OSHA3691.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 114056,
+    "lastModified": "Fri, 25 Sep 2020 18:08:15 GMT",
+    "checked": "2026-12-04",
+    "sha256": "3669bae3b0b78b69b03e4ed9eeddd599cdc9c7ca33c8b328c24ab6a46d38f8ee",
+    "sha1": "cd80917abd0edb809cb407b17b63f62e9326cb94"
+   },
+   "captures": [
+    [
+     "20250412230450",
+     "ZWAJC6V5B3NYBHFUA6YXWY7WF2JSNS4U",
+     "70876"
+    ],
+    [
+     "20260115102155",
+     "ZWAJC6V5B3NYBHFUA6YXWY7WF2JSNS4U",
+     "71109"
+    ],
+    [
+     "20260404185045",
+     "ZWAJC6V5B3NYBHFUA6YXWY7WF2JSNS4U",
+     "71109"
+    ],
+    [
+     "20260404191906",
+     "ZWAJC6V5B3NYBHFUA6YXWY7WF2JSNS4U",
+     "71131"
+    ],
+    [
+     "20260404205132",
+     "ZWAJC6V5B3NYBHFUA6YXWY7WF2JSNS4U",
+     "71126"
+    ],
+    [
+     "20260807220628",
+     "ZWAJC6V5B3NYBHFUA6YXWY7WF2JSNS4U",
+     "71182"
+    ]
+   ],
+   "archive": {
+    "ts": "20260807220628",
+    "url": "https://web.archive.org/web/20260807220628id_/https://www.osha.gov/sites/default/files/publications/OSHA3691.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/OSHA3705.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 466700,
+    "lastModified": "Tue, 22 Sep 2020 18:39:45 GMT",
+    "checked": "2026-12-04",
+    "sha256": "17463ec9e52018f7eb40310ccd98083c82e94e9361fe7bdeac31b47ae23c3973",
+    "sha1": "7222b2bffaba1d7d10d1e54742b49a3ac5cf28b6"
+   },
+   "captures": [
+    [
+     "20250219093337",
+     "OIRLFP72XIOX2EGR4VDUFNE2HLC46KFW",
+     "195845"
+    ],
+    [
+     "20250406150918",
+     "OIRLFP72XIOX2EGR4VDUFNE2HLC46KFW",
+     "190696"
+    ],
+    [
+     "20250414135624",
+     "OIRLFP72XIOX2EGR4VDUFNE2HLC46KFW",
+     "190808"
+    ],
+    [
+     "20250827145155",
+     "OIRLFP72XIOX2EGR4VDUFNE2HLC46KFW",
+     "195917"
+    ],
+    [
+     "20250828144719",
+     "OIRLFP72XIOX2EGR4VDUFNE2HLC46KFW",
+     "196094"
+    ],
+    [
+     "20250910125544",
+     "OIRLFP72XIOX2EGR4VDUFNE2HLC46KFW",
+     "190687"
+    ],
+    [
+     "20260117130042",
+     "OIRLFP72XIOX2EGR4VDUFNE2HLC46KFW",
+     "190832"
+    ],
+    [
+     "20260726184602",
+     "OIRLFP72XIOX2EGR4VDUFNE2HLC46KFW",
+     "190807"
+    ]
+   ],
+   "archive": {
+    "ts": "20260726184602",
+    "url": "https://web.archive.org/web/20260726184602id_/https://www.osha.gov/sites/default/files/publications/OSHA3705.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/OSHA3706.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 208449,
+    "lastModified": "Wed, 07 Feb 2024 15:49:12 GMT",
+    "checked": "2026-12-04",
+    "sha256": "e2296c591858dd57813da64c2d5536514a595031fb3b245fe2c55319f8ec6efb",
+    "sha1": "f6a09e5f7d8ef20f4b651cffcf174809ce7fabfb"
+   },
+   "captures": [
+    [
+     "20250222221007",
+     "62QJ4X35R3ZA6S3FDT746F2IBHHH7K73",
+     "108505"
+    ],
+    [
+     "20250406150910",
+     "62QJ4X35R3ZA6S3FDT746F2IBHHH7K73",
+     "108559"
+    ],
+    [
+     "20250411134808",
+     "62QJ4X35R3ZA6S3FDT746F2IBHHH7K73",
+     "108504"
+    ],
+    [
+     "20250901235259",
+     "62QJ4X35R3ZA6S3FDT746F2IBHHH7K73",
+     "110966"
+    ],
+    [
+     "20250910125749",
+     "62QJ4X35R3ZA6S3FDT746F2IBHHH7K73",
+     "108554"
+    ],
+    [
+     "20260117130042",
+     "62QJ4X35R3ZA6S3FDT746F2IBHHH7K73",
+     "108684"
+    ],
+    [
+     "20260726184917",
+     "62QJ4X35R3ZA6S3FDT746F2IBHHH7K73",
+     "108662"
+    ]
+   ],
+   "archive": {
+    "ts": "20260726184917",
+    "url": "https://web.archive.org/web/20260726184917id_/https://www.osha.gov/sites/default/files/publications/OSHA3706.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/OSHA3733.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 213099,
+    "lastModified": "Wed, 07 Feb 2024 15:52:01 GMT",
+    "checked": "2026-12-04",
+    "sha256": "8ff9e2aee3cbadd13e6eddc0a9b9443178bb8c6d4c20ff793337c6386c268491",
+    "sha1": "468ce9716445dcbabd56dfa6564251c5cc39332b"
+   },
+   "captures": [
+    [
+     "20250301193414",
+     "I2GOS4LEIXOLVPKW36TFMQSRYXGDSMZL",
+     "118617"
+    ],
+    [
+     "20250405163209",
+     "I2GOS4LEIXOLVPKW36TFMQSRYXGDSMZL",
+     "119493"
+    ],
+    [
+     "20250406150919",
+     "I2GOS4LEIXOLVPKW36TFMQSRYXGDSMZL",
+     "118679"
+    ],
+    [
+     "20250904064104",
+     "I2GOS4LEIXOLVPKW36TFMQSRYXGDSMZL",
+     "122509"
+    ],
+    [
+     "20250910125631",
+     "I2GOS4LEIXOLVPKW36TFMQSRYXGDSMZL",
+     "118674"
+    ],
+    [
+     "20260117130043",
+     "I2GOS4LEIXOLVPKW36TFMQSRYXGDSMZL",
+     "118823"
+    ],
+    [
+     "20260726191718",
+     "I2GOS4LEIXOLVPKW36TFMQSRYXGDSMZL",
+     "118801"
+    ]
+   ],
+   "archive": {
+    "ts": "20260726191718",
+    "url": "https://web.archive.org/web/20260726191718id_/https://www.osha.gov/sites/default/files/publications/OSHA3733.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/OSHA3771.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 671092,
+    "lastModified": "Mon, 28 Sep 2020 22:03:18 GMT",
+    "checked": "2026-12-04",
+    "sha256": "32f697bad20313c3034c95b418a266172b9b747db3b8e5bb1c52c7992620fcbf",
+    "sha1": "736e8ade575404a719bf343b112f46f09e65b0a4"
+   },
+   "captures": [
+    [
+     "20250202042340",
+     "ONXIVXSXKQCKOGN7GQ5RCL2G6CPGLMFE",
+     "570850"
+    ],
+    [
+     "20250203093102",
+     "ONXIVXSXKQCKOGN7GQ5RCL2G6CPGLMFE",
+     "570842"
+    ],
+    [
+     "20250204060741",
+     "ONXIVXSXKQCKOGN7GQ5RCL2G6CPGLMFE",
+     "570791"
+    ],
+    [
+     "20250204201826",
+     "ONXIVXSXKQCKOGN7GQ5RCL2G6CPGLMFE",
+     "570799"
+    ],
+    [
+     "20250302134911",
+     "ONXIVXSXKQCKOGN7GQ5RCL2G6CPGLMFE",
+     "570805"
+    ],
+    [
+     "20260114012630",
+     "ONXIVXSXKQCKOGN7GQ5RCL2G6CPGLMFE",
+     "571017"
+    ],
+    [
+     "20260717120951",
+     "ONXIVXSXKQCKOGN7GQ5RCL2G6CPGLMFE",
+     "571180"
+    ]
+   ],
+   "archive": {
+    "ts": "20260717120951",
+    "url": "https://web.archive.org/web/20260717120951id_/https://www.osha.gov/sites/default/files/publications/OSHA3771.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/OSHA3880.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 544522,
+    "lastModified": "Thu, 24 Sep 2020 18:27:42 GMT",
+    "checked": "2026-12-04",
+    "sha256": "1e9c2f0ee499d3b89526b98ebfa0674abd63fd838dfbb7088a3a7b7ab0d841a6",
+    "sha1": "911ef32738e8a86a3aa8d1c35676fb77c6e4bb68"
+   },
+   "captures": [
+    [
+     "20250406153018",
+     "SEPPGJZY5CUGUOVI2HBVM5X3O7DOJO3I",
+     "493320"
+    ],
+    [
+     "20250610174024",
+     "SEPPGJZY5CUGUOVI2HBVM5X3O7DOJO3I",
+     "498449"
+    ],
+    [
+     "20251129070350",
+     "SEPPGJZY5CUGUOVI2HBVM5X3O7DOJO3I",
+     "498644"
+    ],
+    [
+     "20260122165714",
+     "SEPPGJZY5CUGUOVI2HBVM5X3O7DOJO3I",
+     "498821"
+    ],
+    [
+     "20260123032753",
+     "SEPPGJZY5CUGUOVI2HBVM5X3O7DOJO3I",
+     "498652"
+    ],
+    [
+     "20260309052427",
+     "SEPPGJZY5CUGUOVI2HBVM5X3O7DOJO3I",
+     "498668"
+    ],
+    [
+     "20260318131236",
+     "SEPPGJZY5CUGUOVI2HBVM5X3O7DOJO3I",
+     "498640"
+    ]
+   ],
+   "archive": {
+    "ts": "20260318131236",
+    "url": "https://web.archive.org/web/20260318131236id_/https://www.osha.gov/sites/default/files/publications/OSHA3880.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/OSHA3903.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 208251,
+    "lastModified": "Mon, 21 Sep 2020 16:18:09 GMT",
+    "checked": "2026-12-04",
+    "sha256": "74a8a2913314249057ced53313e502dd56e9897c3f5a0175e6a2e3adf291b749",
+    "sha1": "2e93c6e3f6438e23ecad39c8697b22543fc47402"
+   },
+   "captures": [
+    [
+     "20250530021756",
+     "F2J4NY7WIOHCH3FNHHEGS6ZCKQ74I5AC",
+     "140703"
+    ],
+    [
+     "20250720194926",
+     "F2J4NY7WIOHCH3FNHHEGS6ZCKQ74I5AC",
+     "140643"
+    ],
+    [
+     "20251014182225",
+     "F2J4NY7WIOHCH3FNHHEGS6ZCKQ74I5AC",
+     "140646"
+    ],
+    [
+     "20260113193824",
+     "F2J4NY7WIOHCH3FNHHEGS6ZCKQ74I5AC",
+     "140842"
+    ],
+    [
+     "20260114012854",
+     "F2J4NY7WIOHCH3FNHHEGS6ZCKQ74I5AC",
+     "140845"
+    ],
+    [
+     "20260404191950",
+     "F2J4NY7WIOHCH3FNHHEGS6ZCKQ74I5AC",
+     "140865"
+    ],
+    [
+     "20260413080916",
+     "F2J4NY7WIOHCH3FNHHEGS6ZCKQ74I5AC",
+     "140871"
+    ]
+   ],
+   "archive": {
+    "ts": "20260413080916",
+    "url": "https://web.archive.org/web/20260413080916id_/https://www.osha.gov/sites/default/files/publications/OSHA3903.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/OSHA3907.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 159387,
+    "lastModified": "Wed, 16 Sep 2020 19:21:05 GMT",
+    "checked": "2026-12-04",
+    "sha256": "171d4ee74d3dd70f3a307fb8090ca19c7d6989adfe1048069172ddd70f0910fb",
+    "sha1": "737566b5f901f7566e7a180609e11b82856c670c"
+   },
+   "captures": [
+    [
+     "20250406143531",
+     "ON2WNNPZAH3VM3T2DADATYI3QKCWYZYM",
+     "92447"
+    ],
+    [
+     "20250806094435",
+     "ON2WNNPZAH3VM3T2DADATYI3QKCWYZYM",
+     "86076"
+    ],
+    [
+     "20251023213859",
+     "ON2WNNPZAH3VM3T2DADATYI3QKCWYZYM",
+     "90137"
+    ],
+    [
+     "20260112202926",
+     "ON2WNNPZAH3VM3T2DADATYI3QKCWYZYM",
+     "90306"
+    ],
+    [
+     "20260122211024",
+     "ON2WNNPZAH3VM3T2DADATYI3QKCWYZYM",
+     "90309"
+    ],
+    [
+     "20260429212300",
+     "ON2WNNPZAH3VM3T2DADATYI3QKCWYZYM",
+     "93351"
+    ],
+    [
+     "20260608041730",
+     "ON2WNNPZAH3VM3T2DADATYI3QKCWYZYM",
+     "90285"
+    ]
+   ],
+   "archive": {
+    "ts": "20260608041730",
+    "url": "https://web.archive.org/web/20260608041730id_/https://www.osha.gov/sites/default/files/publications/OSHA3907.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/OSHA3949.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 467803,
+    "lastModified": "Tue, 22 Sep 2020 16:31:01 GMT",
+    "checked": "2026-12-04",
+    "sha256": "f4de687c0fd3432aa1bab37e62b2d33fe23fe2fa432a38c01e399e78bcf3eb4e",
+    "sha1": "84e9423d4ede7fe4541ba8e30b8642d366e911b9"
+   },
+   "captures": [
+    [
+     "20260104061252",
+     "QTUUEPKO3Z76IVA3VDRQXBSC2NTOSENZ",
+     "442140"
+    ],
+    [
+     "20260104063615",
+     "QTUUEPKO3Z76IVA3VDRQXBSC2NTOSENZ",
+     "442149"
+    ],
+    [
+     "20260113101436",
+     "QTUUEPKO3Z76IVA3VDRQXBSC2NTOSENZ",
+     "442149"
+    ],
+    [
+     "20260113182834",
+     "QTUUEPKO3Z76IVA3VDRQXBSC2NTOSENZ",
+     "442146"
+    ],
+    [
+     "20260413080904",
+     "QTUUEPKO3Z76IVA3VDRQXBSC2NTOSENZ",
+     "442171"
+    ],
+    [
+     "20260704152805",
+     "QTUUEPKO3Z76IVA3VDRQXBSC2NTOSENZ",
+     "450555"
+    ]
+   ],
+   "archive": {
+    "ts": "20260704152805",
+    "url": "https://web.archive.org/web/20260704152805id_/https://www.osha.gov/sites/default/files/publications/OSHA3949.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/OSHA3959.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 134604,
+    "lastModified": "Mon, 28 Sep 2020 18:13:19 GMT",
+    "checked": "2026-12-04",
+    "sha256": "60fe3e731615794412faebf0ec8d01424449aaf0604f24f9de7ed7b901a517c5",
+    "sha1": "ce2aadb5017823cd59ff1bb405054b1cdfd4ef46"
+   },
+   "captures": [
+    [
+     "20250201210929",
+     "ZYVK3NIBPAR42WP7DO2AKBKLDTP5J32G",
+     "80175"
+    ],
+    [
+     "20250208235111",
+     "ZYVK3NIBPAR42WP7DO2AKBKLDTP5J32G",
+     "80463"
+    ],
+    [
+     "20250328171307",
+     "ZYVK3NIBPAR42WP7DO2AKBKLDTP5J32G",
+     "77763"
+    ],
+    [
+     "20250818033724",
+     "ZYVK3NIBPAR42WP7DO2AKBKLDTP5J32G",
+     "82252"
+    ],
+    [
+     "20260114072209",
+     "ZYVK3NIBPAR42WP7DO2AKBKLDTP5J32G",
+     "80349"
+    ]
+   ],
+   "archive": {
+    "ts": "20260114072209",
+    "url": "https://web.archive.org/web/20260114072209id_/https://www.osha.gov/sites/default/files/publications/OSHA3959.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/OSHA4114.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 156004,
+    "lastModified": "Tue, 15 Jun 2021 15:43:46 GMT",
+    "checked": "2026-12-04",
+    "sha256": "71b9991da66683ae8d874d19653dbfd0f00385a0bdf67dc129c0002c349b0a0f",
+    "sha1": "e176e2449e035f448c4ce2dd43d8051d51c1a29e"
+   },
+   "captures": [
+    [
+     "20250413103750",
+     "4F3OERE6ANPUJDCM4LOUHWAFDVI4DIU6",
+     "87840"
+    ],
+    [
+     "20250415121101",
+     "4F3OERE6ANPUJDCM4LOUHWAFDVI4DIU6",
+     "95826"
+    ],
+    [
+     "20250903104647",
+     "4F3OERE6ANPUJDCM4LOUHWAFDVI4DIU6",
+     "97703"
+    ],
+    [
+     "20260114033233",
+     "4F3OERE6ANPUJDCM4LOUHWAFDVI4DIU6",
+     "96011"
+    ],
+    [
+     "20260726030436",
+     "4F3OERE6ANPUJDCM4LOUHWAFDVI4DIU6",
+     "95992"
+    ]
+   ],
+   "archive": {
+    "ts": "20260726030436",
+    "url": "https://web.archive.org/web/20260726030436id_/https://www.osha.gov/sites/default/files/publications/OSHA4114.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/OSHA4115.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 95782,
+    "lastModified": "Fri, 30 Apr 2021 17:26:38 GMT",
+    "checked": "2026-12-04",
+    "sha256": "6e41c11864451daeffa9aed111edb831ab29b1c739cb7da1d519465ba618bc73",
+    "sha1": "9c9b2b55da3dbe6aa0a9f6316fc66e0a4cfa2b0c"
+   },
+   "captures": [
+    [
+     "20250201212527",
+     "TSNSWVO2HW7GVIFJ6YYW7RTOBJGPUKYM",
+     "63725"
+    ],
+    [
+     "20250204221015",
+     "TSNSWVO2HW7GVIFJ6YYW7RTOBJGPUKYM",
+     "64473"
+    ],
+    [
+     "20250301105922",
+     "TSNSWVO2HW7GVIFJ6YYW7RTOBJGPUKYM",
+     "63608"
+    ],
+    [
+     "20250413090356",
+     "TSNSWVO2HW7GVIFJ6YYW7RTOBJGPUKYM",
+     "61162"
+    ],
+    [
+     "20260116192548",
+     "TSNSWVO2HW7GVIFJ6YYW7RTOBJGPUKYM",
+     "63893"
+    ],
+    [
+     "20260726025747",
+     "TSNSWVO2HW7GVIFJ6YYW7RTOBJGPUKYM",
+     "63865"
+    ]
+   ],
+   "archive": {
+    "ts": "20260726025747",
+    "url": "https://web.archive.org/web/20260726025747id_/https://www.osha.gov/sites/default/files/publications/OSHA4115.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/OSHA4138.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 187505,
+    "lastModified": "Wed, 28 Jul 2021 23:13:07 GMT",
+    "checked": "2026-12-04",
+    "sha256": "d668acc6e363a2d5b2269d8045090b7d612a20f884bd446d339aded759de9160",
+    "sha1": "66dc0e5164d5aa38a835819fcc94c4807c539cd8"
+   },
+   "captures": [
+    [
+     "20250205014624",
+     "M3OA4ULE2WVDRKBVQGP4ZFGEQB6FHHGY",
+     "125574"
+    ],
+    [
+     "20250208204330",
+     "M3OA4ULE2WVDRKBVQGP4ZFGEQB6FHHGY",
+     "125576"
+    ],
+    [
+     "20250328093155",
+     "M3OA4ULE2WVDRKBVQGP4ZFGEQB6FHHGY",
+     "134251"
+    ],
+    [
+     "20250404171227",
+     "M3OA4ULE2WVDRKBVQGP4ZFGEQB6FHHGY",
+     "117515"
+    ],
+    [
+     "20260116084149",
+     "M3OA4ULE2WVDRKBVQGP4ZFGEQB6FHHGY",
+     "125143"
+    ],
+    [
+     "20260726030611",
+     "M3OA4ULE2WVDRKBVQGP4ZFGEQB6FHHGY",
+     "125104"
+    ]
+   ],
+   "archive": {
+    "ts": "20260726030611",
+    "url": "https://web.archive.org/web/20260726030611id_/https://www.osha.gov/sites/default/files/publications/OSHA4138.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/OSHA_3494.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 843113,
+    "lastModified": "Mon, 21 Sep 2020 20:19:44 GMT",
+    "checked": "2026-12-04",
+    "sha256": "e6c960b17c8c6ac0f25f00ba5c035a81f15deac15050860009ed4babf0de5eed",
+    "sha1": "686f43daa8e349adccbfcabaed00da6f8e366fad"
+   },
+   "captures": [
+    [
+     "20250201213013",
+     "NBXUHWVI4NE23TF7ZK5O2AG2N6HDM35N",
+     "764239"
+    ],
+    [
+     "20250202030840",
+     "NBXUHWVI4NE23TF7ZK5O2AG2N6HDM35N",
+     "766585"
+    ],
+    [
+     "20250208092118",
+     "NBXUHWVI4NE23TF7ZK5O2AG2N6HDM35N",
+     "766584"
+    ],
+    [
+     "20250328085852",
+     "NBXUHWVI4NE23TF7ZK5O2AG2N6HDM35N",
+     "801246"
+    ],
+    [
+     "20260119083504",
+     "NBXUHWVI4NE23TF7ZK5O2AG2N6HDM35N",
+     "764445"
+    ]
+   ],
+   "archive": {
+    "ts": "20260119083504",
+    "url": "https://web.archive.org/web/20260119083504id_/https://www.osha.gov/sites/default/files/publications/OSHA_3494.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/OSHA_3584.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 280080,
+    "lastModified": "Wed, 30 Sep 2020 21:39:04 GMT",
+    "checked": "2026-12-04",
+    "sha256": "e74f65bd99053d2cbfd14f385d34fdc07eac1b20cacf023d8fb3577f02d31672",
+    "sha1": "0da23626a07c480ded11193b20ec3879e8ab1b8e"
+   },
+   "captures": [
+    [
+     "20250101121715",
+     "BWRDMJVAPREA33IRDE5SB3BYPHUKWG4O",
+     "160443"
+    ],
+    [
+     "20250201213016",
+     "BWRDMJVAPREA33IRDE5SB3BYPHUKWG4O",
+     "160527"
+    ],
+    [
+     "20250208170527",
+     "BWRDMJVAPREA33IRDE5SB3BYPHUKWG4O",
+     "163305"
+    ],
+    [
+     "20250214155847",
+     "BWRDMJVAPREA33IRDE5SB3BYPHUKWG4O",
+     "165443"
+    ],
+    [
+     "20250413152449",
+     "BWRDMJVAPREA33IRDE5SB3BYPHUKWG4O",
+     "160477"
+    ],
+    [
+     "20260115102207",
+     "BWRDMJVAPREA33IRDE5SB3BYPHUKWG4O",
+     "160743"
+    ]
+   ],
+   "archive": {
+    "ts": "20260115102207",
+    "url": "https://web.archive.org/web/20260115102207id_/https://www.osha.gov/sites/default/files/publications/OSHA_3584.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/OSHA_3585.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 286387,
+    "lastModified": "Tue, 29 Sep 2020 17:41:32 GMT",
+    "checked": "2026-12-04",
+    "sha256": "48baca3af924f44e535301c347e3e73a700173e9d5a9e829c90c311047740dc9",
+    "sha1": "f3f9a1b9ee36505f8350230319d1694f87fdb7d3"
+   },
+   "captures": [
+    [
+     "20250201213015",
+     "6P42DOPOGZIF7A2QEMBRTULJJ6D73N6T",
+     "120556"
+    ],
+    [
+     "20250204203359",
+     "6P42DOPOGZIF7A2QEMBRTULJJ6D73N6T",
+     "92372"
+    ],
+    [
+     "20250208085302",
+     "6P42DOPOGZIF7A2QEMBRTULJJ6D73N6T",
+     "92375"
+    ],
+    [
+     "20250412230326",
+     "6P42DOPOGZIF7A2QEMBRTULJJ6D73N6T",
+     "120626"
+    ],
+    [
+     "20250417195937",
+     "6P42DOPOGZIF7A2QEMBRTULJJ6D73N6T",
+     "86774"
+    ],
+    [
+     "20250820115005",
+     "6P42DOPOGZIF7A2QEMBRTULJJ6D73N6T",
+     "124919"
+    ],
+    [
+     "20260114072206",
+     "6P42DOPOGZIF7A2QEMBRTULJJ6D73N6T",
+     "120923"
+    ]
+   ],
+   "archive": {
+    "ts": "20260114072206",
+    "url": "https://web.archive.org/web/20260114072206id_/https://www.osha.gov/sites/default/files/publications/OSHA_3585.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/OSHA_3674.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 485582,
+    "lastModified": "Tue, 15 Sep 2020 18:43:58 GMT",
+    "checked": "2026-12-04",
+    "sha256": "5842f3d6115b0511b1d43a9147b34a6db4a3f5833aa86ee5743de3604bc5845e",
+    "sha1": "9fa83e65c9212e998c2d8f055751efb4f89da7b1"
+   },
+   "captures": [
+    [
+     "20250208104116",
+     "T6UD4ZOJEEXJTDBNR4CVOUPPWT4J3J5R",
+     "209009"
+    ],
+    [
+     "20250415102136",
+     "T6UD4ZOJEEXJTDBNR4CVOUPPWT4J3J5R",
+     "180102"
+    ],
+    [
+     "20250531063430",
+     "T6UD4ZOJEEXJTDBNR4CVOUPPWT4J3J5R",
+     "218454"
+    ],
+    [
+     "20260117045020",
+     "T6UD4ZOJEEXJTDBNR4CVOUPPWT4J3J5R",
+     "218558"
+    ],
+    [
+     "20260604024426",
+     "T6UD4ZOJEEXJTDBNR4CVOUPPWT4J3J5R",
+     "218554"
+    ]
+   ],
+   "archive": {
+    "ts": "20260604024426",
+    "url": "https://web.archive.org/web/20260604024426id_/https://www.osha.gov/sites/default/files/publications/OSHA_3674.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/OSHA_PEST_CONTROL_PYRO.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 23970,
+    "lastModified": "Mon, 02 Mar 2026 21:36:46 GMT",
+    "checked": "2026-12-04",
+    "sha256": "1270da14a3f332b6f3dabe624fd4bc87319c62c500bdeabdc111ac9ffae1a7e9",
+    "sha1": "24eaaeefa054ea1bfbc596b7049666dbce720621"
+   },
+   "captures": [
+    [
+     "20250201213158",
+     "ETVK535AKTVBX66FS23QJFTG3PHHEBRB",
+     "18169"
+    ],
+    [
+     "20250206024830",
+     "ETVK535AKTVBX66FS23QJFTG3PHHEBRB",
+     "18405"
+    ],
+    [
+     "20250207022316",
+     "ETVK535AKTVBX66FS23QJFTG3PHHEBRB",
+     "18407"
+    ],
+    [
+     "20250303182142",
+     "ETVK535AKTVBX66FS23QJFTG3PHHEBRB",
+     "18001"
+    ],
+    [
+     "20250903225431",
+     "ETVK535AKTVBX66FS23QJFTG3PHHEBRB",
+     "18440"
+    ],
+    [
+     "20260114204855",
+     "ETVK535AKTVBX66FS23QJFTG3PHHEBRB",
+     "18354"
+    ],
+    [
+     "20260726020042",
+     "ETVK535AKTVBX66FS23QJFTG3PHHEBRB",
+     "18327"
+    ]
+   ],
+   "archive": {
+    "ts": "20260726020042",
+    "url": "https://web.archive.org/web/20260726020042id_/https://www.osha.gov/sites/default/files/publications/OSHA_PEST_CONTROL_PYRO.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/OSHA_SANDBAGGING_0.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 41192,
+    "lastModified": "Mon, 02 Mar 2026 22:39:01 GMT",
+    "checked": "2026-12-04",
+    "sha256": "ae05aa2cecd8ac0f06822810e31f69313e3e0df768750df59752efa68c07e2f3",
+    "sha1": "6f698eeda522798f78bd8c19a3e0812a352327e5"
+   },
+   "captures": [
+    [
+     "20250402065637",
+     "N5UY53NFEJ4Y66F5RQM2HYEBFI2SGJ7F",
+     "34992"
+    ],
+    [
+     "20250913010853",
+     "N5UY53NFEJ4Y66F5RQM2HYEBFI2SGJ7F",
+     "35564"
+    ],
+    [
+     "20260404191944",
+     "N5UY53NFEJ4Y66F5RQM2HYEBFI2SGJ7F",
+     "35348"
+    ],
+    [
+     "20260810233805",
+     "N5UY53NFEJ4Y66F5RQM2HYEBFI2SGJ7F",
+     "35311"
+    ]
+   ],
+   "archive": {
+    "ts": "20260810233805",
+    "url": "https://web.archive.org/web/20260810233805id_/https://www.osha.gov/sites/default/files/publications/OSHA_SANDBAGGING_0.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/PORTABLE_LADDER_QC.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 80342,
+    "lastModified": "Mon, 02 Mar 2026 20:24:45 GMT",
+    "checked": "2026-12-04",
+    "sha256": "896c8b39dca17fd35eca8bf9f094203db25b6eb0909ae8cc0bc7ffbb6426ab1d",
+    "sha1": "06a71fa76c880b95e4de49f21d009e602c73b8f5"
+   },
+   "captures": [
+    [
+     "20260717153526",
+     "A2TR7J3MRAFZLZG6JHZB2AE6MAWHHOHV",
+     "65744"
+    ]
+   ],
+   "archive": {
+    "ts": "20260717153526",
+    "url": "https://web.archive.org/web/20260717153526id_/https://www.osha.gov/sites/default/files/publications/PORTABLE_LADDER_QC.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/POULTRY_EMPLOYEES.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 110303,
+    "lastModified": "Fri, 27 Feb 2026 19:52:20 GMT",
+    "checked": "2026-12-04",
+    "sha256": "3ea9fc2c258610afa8792c8e6ed0d59ed1964956ed8d32555570fc6417ccf5a9",
+    "sha1": "c54c502eeed0f07e9d97d004498d3cfae4cf3d29"
+   },
+   "captures": [
+    [
+     "20260122140804",
+     "YVGFALXO2DYH5HMX2ACETDJ47LSM6PJJ",
+     "55951"
+    ],
+    [
+     "20260227061956",
+     "YVGFALXO2DYH5HMX2ACETDJ47LSM6PJJ",
+     "57252"
+    ],
+    [
+     "20260318095121",
+     "YVGFALXO2DYH5HMX2ACETDJ47LSM6PJJ",
+     "55949"
+    ],
+    [
+     "20260522105617",
+     "YVGFALXO2DYH5HMX2ACETDJ47LSM6PJJ",
+     "55951"
+    ]
+   ],
+   "archive": {
+    "ts": "20260522105617",
+    "url": "https://web.archive.org/web/20260522105617id_/https://www.osha.gov/sites/default/files/publications/POULTRY_EMPLOYEES.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/PROCESS-SAFETY-CARD.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 104938,
+    "lastModified": "Mon, 02 Mar 2026 22:12:41 GMT",
+    "checked": "2026-12-04",
+    "sha256": "6bccaaa8e807f1e43c7e32db551e308cc5479a1c4cf33d5b17ed840d7abe8dd6",
+    "sha1": "53309d9424a82b800f31bd76676dcf37350a9695"
+   },
+   "captures": [
+    [
+     "20250202220355",
+     "KMYJ3FBEVAVYADZRXV3GO3OPG42QVFUV",
+     "91291"
+    ],
+    [
+     "20250208101545",
+     "KMYJ3FBEVAVYADZRXV3GO3OPG42QVFUV",
+     "91289"
+    ],
+    [
+     "20250215182022",
+     "KMYJ3FBEVAVYADZRXV3GO3OPG42QVFUV",
+     "94861"
+    ],
+    [
+     "20250916161520",
+     "KMYJ3FBEVAVYADZRXV3GO3OPG42QVFUV",
+     "90704"
+    ],
+    [
+     "20260114204852",
+     "KMYJ3FBEVAVYADZRXV3GO3OPG42QVFUV",
+     "90811"
+    ],
+    [
+     "20260313020140",
+     "KMYJ3FBEVAVYADZRXV3GO3OPG42QVFUV",
+     "90897"
+    ]
+   ],
+   "archive": {
+    "ts": "20260313020140",
+    "url": "https://web.archive.org/web/20260313020140id_/https://www.osha.gov/sites/default/files/publications/PROCESS-SAFETY-CARD.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/PROTECT-YOURSELF-PANDEMIC-RESPIRATORY.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 26743,
+    "lastModified": "Mon, 02 Mar 2026 21:26:46 GMT",
+    "checked": "2026-12-04",
+    "sha256": "61a53843d0e7df18da3dbea4023087e924003e0e2df252c60bb3b06d90fa4214",
+    "sha1": "5681622d6cce7fb32dc5bda093e49b45bf04f2cf"
+   },
+   "captures": [
+    [
+     "20250201210450",
+     "K2AWELLMZZ73GLOFXWQJHZE3IW7QJ4WP",
+     "24124"
+    ],
+    [
+     "20250207072830",
+     "K2AWELLMZZ73GLOFXWQJHZE3IW7QJ4WP",
+     "24028"
+    ],
+    [
+     "20250209001256",
+     "K2AWELLMZZ73GLOFXWQJHZE3IW7QJ4WP",
+     "24024"
+    ],
+    [
+     "20250302152257",
+     "K2AWELLMZZ73GLOFXWQJHZE3IW7QJ4WP",
+     "23921"
+    ],
+    [
+     "20260114204900",
+     "K2AWELLMZZ73GLOFXWQJHZE3IW7QJ4WP",
+     "24299"
+    ],
+    [
+     "20260415230033",
+     "K2AWELLMZZ73GLOFXWQJHZE3IW7QJ4WP",
+     "24323"
+    ]
+   ],
+   "archive": {
+    "ts": "20260415230033",
+    "url": "https://web.archive.org/web/20260415230033id_/https://www.osha.gov/sites/default/files/publications/PROTECT-YOURSELF-PANDEMIC-RESPIRATORY.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/PROTECT-YOURSELF-PANDEMIC.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 726901,
+    "lastModified": "Mon, 02 Mar 2026 21:25:31 GMT",
+    "checked": "2026-12-04",
+    "sha256": "195f98a1a73ab691dd39b5789facbab6c1afc1ddf7808aadd88787c97f3c8e2d",
+    "sha1": "66a31b892556246b6416fdcb1d90008b51639011"
+   },
+   "captures": [
+    [
+     "20250206184534",
+     "M2RRXCJFKYSGWZAW7XFR3EAARNIWHEAR",
+     "659015"
+    ],
+    [
+     "20250302152253",
+     "M2RRXCJFKYSGWZAW7XFR3EAARNIWHEAR",
+     "660494"
+    ],
+    [
+     "20250320053003",
+     "M2RRXCJFKYSGWZAW7XFR3EAARNIWHEAR",
+     "660558"
+    ],
+    [
+     "20250513174339",
+     "M2RRXCJFKYSGWZAW7XFR3EAARNIWHEAR",
+     "660690"
+    ],
+    [
+     "20260114204901",
+     "M2RRXCJFKYSGWZAW7XFR3EAARNIWHEAR",
+     "660770"
+    ],
+    [
+     "20260413080857",
+     "M2RRXCJFKYSGWZAW7XFR3EAARNIWHEAR",
+     "660764"
+    ]
+   ],
+   "archive": {
+    "ts": "20260413080857",
+    "url": "https://web.archive.org/web/20260413080857id_/https://www.osha.gov/sites/default/files/publications/PROTECT-YOURSELF-PANDEMIC.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/RESCUERS_OF_ANIMALS.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 36971,
+    "lastModified": "Fri, 27 Feb 2026 19:32:53 GMT",
+    "checked": "2026-12-04",
+    "sha256": "5655207fbf08dd554a3afe538f7deb9efb17e51ea5a140ab4fb7c8d71774ff01",
+    "sha1": "110a02922b84c65822adc408c7632e1e356c41fb"
+   },
+   "captures": [
+    [
+     "20250911162713",
+     "CEFAFERLQTDFQIVNYQEMOYZODY2WYQP3",
+     "27203"
+    ],
+    [
+     "20260117130040",
+     "CEFAFERLQTDFQIVNYQEMOYZODY2WYQP3",
+     "26925"
+    ],
+    [
+     "20260404192001",
+     "CEFAFERLQTDFQIVNYQEMOYZODY2WYQP3",
+     "26912"
+    ],
+    [
+     "20260726015946",
+     "CEFAFERLQTDFQIVNYQEMOYZODY2WYQP3",
+     "26884"
+    ],
+    [
+     "20260810223423",
+     "CEFAFERLQTDFQIVNYQEMOYZODY2WYQP3",
+     "26911"
+    ]
+   ],
+   "archive": {
+    "ts": "20260810223423",
+    "url": "https://web.archive.org/web/20260810223423id_/https://www.osha.gov/sites/default/files/publications/RESCUERS_OF_ANIMALS.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/RESPIRATORS.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 30090,
+    "lastModified": "Mon, 02 Mar 2026 22:20:49 GMT",
+    "checked": "2026-12-04",
+    "sha256": "d5ee4e503ceaf58faf071c08956a4a6c50534e78ccff30f19f72d6b71ec3af8b",
+    "sha1": "03eb49651dd11503e2f135fed463bf0882066c68"
+   },
+   "captures": [
+    [
+     "20260114072219",
+     "APVUSZI52EKQHYXRGX7NIY57BCBAM3DI",
+     "23613"
+    ],
+    [
+     "20260404191951",
+     "APVUSZI52EKQHYXRGX7NIY57BCBAM3DI",
+     "23634"
+    ],
+    [
+     "20260411210304",
+     "APVUSZI52EKQHYXRGX7NIY57BCBAM3DI",
+     "23652"
+    ],
+    [
+     "20260509023055",
+     "APVUSZI52EKQHYXRGX7NIY57BCBAM3DI",
+     "22863"
+    ],
+    [
+     "20260726130113",
+     "APVUSZI52EKQHYXRGX7NIY57BCBAM3DI",
+     "23590"
+    ]
+   ],
+   "archive": {
+    "ts": "20260726130113",
+    "url": "https://web.archive.org/web/20260726130113id_/https://www.osha.gov/sites/default/files/publications/RESPIRATORS.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/RODENTS_SNAKES_INSECTS.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 32908,
+    "lastModified": "Mon, 02 Mar 2026 22:27:09 GMT",
+    "checked": "2026-12-04",
+    "sha256": "af1ff7930fdb8b91e304c9f58e6259f57128de98218b82b2e7541bc9c595b5c9",
+    "sha1": "ed0b550cea4100fd37a369c275d2be36c15832a1"
+   },
+   "captures": [
+    [
+     "20260404205130",
+     "5UFVKDHKIEAP2N5DNHBHLUV6G3AVQMVB",
+     "27391"
+    ],
+    [
+     "20260411203644",
+     "5UFVKDHKIEAP2N5DNHBHLUV6G3AVQMVB",
+     "27406"
+    ],
+    [
+     "20260413080930",
+     "5UFVKDHKIEAP2N5DNHBHLUV6G3AVQMVB",
+     "27376"
+    ],
+    [
+     "20260727012339",
+     "5UFVKDHKIEAP2N5DNHBHLUV6G3AVQMVB",
+     "27340"
+    ]
+   ],
+   "archive": {
+    "ts": "20260727012339",
+    "url": "https://web.archive.org/web/20260727012339id_/https://www.osha.gov/sites/default/files/publications/RODENTS_SNAKES_INSECTS.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/SAFE_DRIVING_PRACTICES.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 92474,
+    "lastModified": "Mon, 02 Mar 2026 20:58:32 GMT",
+    "checked": "2026-12-04",
+    "sha256": "9ec01e8c449f312d894f3b19b9e09d9d976c092865e9f0726cbf9cd6e88997f3",
+    "sha1": "7dea45741d722e8df00c67f26b34c9f0138b42c7"
+   },
+   "captures": [
+    [
+     "20260627001315",
+     "PXVEK5A5OIXI34AMM7ZGWNGJ6AJYWQWH",
+     "74966"
+    ],
+    [
+     "20260715050011",
+     "PXVEK5A5OIXI34AMM7ZGWNGJ6AJYWQWH",
+     "75006"
+    ],
+    [
+     "20260726114719",
+     "PXVEK5A5OIXI34AMM7ZGWNGJ6AJYWQWH",
+     "74968"
+    ]
+   ],
+   "archive": {
+    "ts": "20260726114719",
+    "url": "https://web.archive.org/web/20260726114719id_/https://www.osha.gov/sites/default/files/publications/SAFE_DRIVING_PRACTICES.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/TRENCH_SAFETY_TIPS_CARD.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 530656,
+    "lastModified": "Mon, 02 Mar 2026 23:32:09 GMT",
+    "checked": "2026-12-04",
+    "sha256": "787ee8edb09cebcb9f1463f23eb08e47b908270e8801be6593c12aa5ba52b15d",
+    "sha1": "8f11ab121b2a64ec1ee86bc3356682786a6df1b5"
+   },
+   "captures": [
+    [
+     "20260404190418",
+     "R4I2WEQ3FJSOYHXINPBTKZUCPBVG34NV",
+     "457329"
+    ],
+    [
+     "20260616160937",
+     "R4I2WEQ3FJSOYHXINPBTKZUCPBVG34NV",
+     "467377"
+    ]
+   ],
+   "archive": {
+    "ts": "20260616160937",
+    "url": "https://web.archive.org/web/20260616160937id_/https://www.osha.gov/sites/default/files/publications/TRENCH_SAFETY_TIPS_CARD.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/WEST_NILE_QUICK_CARD.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 35580,
+    "lastModified": "Mon, 02 Mar 2026 23:46:12 GMT",
+    "checked": "2026-12-04",
+    "sha256": "295d926d6558370e45ecbf9c0d6991997c93feb8c448c5c85bf1518bc0ede6aa",
+    "sha1": "b8c0288bb21d356630f931ea043fc3d84d0e6824"
+   },
+   "captures": [
+    [
+     "20250903154929",
+     "XDACRC5SDU2WMMHZGHVAIP6D3BGQ42BE",
+     "30755"
+    ],
+    [
+     "20260114072156",
+     "XDACRC5SDU2WMMHZGHVAIP6D3BGQ42BE",
+     "30694"
+    ],
+    [
+     "20260404191952",
+     "XDACRC5SDU2WMMHZGHVAIP6D3BGQ42BE",
+     "30673"
+    ],
+    [
+     "20260411202804",
+     "XDACRC5SDU2WMMHZGHVAIP6D3BGQ42BE",
+     "30707"
+    ],
+    [
+     "20260421133131",
+     "XDACRC5SDU2WMMHZGHVAIP6D3BGQ42BE",
+     "29682"
+    ],
+    [
+     "20260726132502",
+     "XDACRC5SDU2WMMHZGHVAIP6D3BGQ42BE",
+     "30648"
+    ]
+   ],
+   "archive": {
+    "ts": "20260726132502",
+    "url": "https://web.archive.org/web/20260726132502id_/https://www.osha.gov/sites/default/files/publications/WEST_NILE_QUICK_CARD.pdf"
+   }
+  },
+  {
+   "id": "F0436",
+   "url": "https://www.osha.gov/sites/default/files/publications/WORK_ZONE_SAFETY.pdf",
+   "via": "osha.gov/publications/bytype/quickcards (English cards)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 89963,
+    "lastModified": "Tue, 03 Mar 2026 00:08:37 GMT",
+    "checked": "2026-12-04",
+    "sha256": "0d49b838025ec886c1bbc3036fbe61055f9e4b2d303888fb64a135d9f5f135f8",
+    "sha1": "839a5702302dfb91a0a3c0d424e6fb5a74ff0214"
+   },
+   "captures": [
+    [
+     "20260404191932",
+     "QONFOARQFX5ZDIFDYDKCJZX3LJ2P6AQU",
+     "60800"
+    ],
+    [
+     "20260413080920",
+     "QONFOARQFX5ZDIFDYDKCJZX3LJ2P6AQU",
+     "60818"
+    ],
+    [
+     "20260810232954",
+     "QONFOARQFX5ZDIFDYDKCJZX3LJ2P6AQU",
+     "60861"
+    ]
+   ],
+   "archive": {
+    "ts": "20260810232954",
+    "url": "https://web.archive.org/web/20260810232954id_/https://www.osha.gov/sites/default/files/publications/WORK_ZONE_SAFETY.pdf"
    }
   },
   {
@@ -2266,6 +5911,77 @@
    },
    "captures": [],
    "archive": null
+  },
+  {
+   "id": "F0503",
+   "url": "https://www.usda.gov/sites/default/files/guidance-documents/fns-DGA2025-2030childNutrition.pdf",
+   "via": "usda.gov guidance-document page",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 271292,
+    "lastModified": "Thu, 12 Feb 2026 13:00:46 GMT",
+    "checked": "2026-12-04",
+    "sha256": "c69966d8c00007c95dccdbb56805955c06f44094d58fb5fd64695ce9c666506a",
+    "sha1": "4209d907a58603dd3a107878776abc16dcb6ec7e"
+   },
+   "captures": [
+    [
+     "20260303185216",
+     "IIE5SB5FQYB52OQQPB4HO2V4C3OLN3D6",
+     "223488"
+    ],
+    [
+     "20260708082715",
+     "IIE5SB5FQYB52OQQPB4HO2V4C3OLN3D6",
+     "222402"
+    ],
+    [
+     "20261115020321",
+     "IIE5SB5FQYB52OQQPB4HO2V4C3OLN3D6",
+     "222388"
+    ],
+    [
+     "20261124023005",
+     "IIE5SB5FQYB52OQQPB4HO2V4C3OLN3D6",
+     "222421"
+    ]
+   ],
+   "archive": {
+    "ts": "20261124023005",
+    "url": "https://web.archive.org/web/20261124023005id_/https://www.usda.gov/sites/default/files/guidance-documents/fns-DGA2025-2030childNutrition.pdf"
+   },
+   "note": "An FNS memo about the guidelines, not the guidelines; overrides.json takes the guidelines from realfood.gov."
+  },
+  {
+   "id": "F0516",
+   "url": "https://www.usda.gov/sites/default/files/guidance-documents/FSIS.%20FSIS%20Cooking%20Guideline%20for%20Meat%20and%20Poultry%20Products%20%28Revised%20Appendix%20A%29.pdf",
+   "via": "usda.gov guidance-document page",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 2045719,
+    "lastModified": "Fri, 19 Dec 2025 19:54:30 GMT",
+    "checked": "2026-12-04",
+    "sha256": "abc172fdf0c4545d3ce68b7f19650963ca4c10a9ef79163276e708f613bc29d4",
+    "sha1": "e2e2383085e5c2030d934f3270c1d786e49a9cef"
+   },
+   "captures": [
+    [
+     "20260513011240",
+     "4LRDQMEF4XBAGDMTJ4ZHBQOXQ3SJVHHP",
+     "1736162"
+    ],
+    [
+     "20261123092437",
+     "4LRDQMEF4XBAGDMTJ4ZHBQOXQ3SJVHHP",
+     "1744235"
+    ]
+   ],
+   "archive": {
+    "ts": "20261123092437",
+    "url": "https://web.archive.org/web/20261123092437id_/https://www.usda.gov/sites/default/files/guidance-documents/FSIS.%20FSIS%20Cooking%20Guideline%20for%20Meat%20and%20Poultry%20Products%20%28Revised%20Appendix%20A%29.pdf"
+   }
   },
   {
    "id": "F0517",
@@ -2527,6 +6243,21 @@
      "4360362"
     ]
    ],
+   "archive": null
+  },
+  {
+   "id": "F0574",
+   "url": "https://ncc.navfac.navy.mil/Portals/73/Documents/NCC/Main/P307/P-307%20JANUARY%202025.pdf?ver=MbCAnJBDVM0Dr5lFhm89Fw%3d%3d",
+   "via": "ncc.navfac.navy.mil home page (NAVFAC P-307 JANUARY 2025)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 8530486,
+    "lastModified": "Thu, 27 Feb 2025 18:35:03 GMT",
+    "checked": "2026-12-04",
+    "sha256": "93650da2e2cbd53667e009251caa9c4b4e1b81cc91e0c76e379fe5bd5fff4902",
+    "sha1": "4e3f8507cd51b9b32b36c01d67600d8d30524de2"
+   },
    "archive": null
   },
   {
@@ -3403,6 +7134,154 @@
    }
   },
   {
+   "id": "F0742",
+   "url": "https://www.osha.gov/sites/default/files/publications/OSHA3243.pdf",
+   "via": "https://www.osha.gov/trenching-excavation",
+   "picked": "read in the browser pane 2026-12-04: linked on the topic page (English editions)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 148279,
+    "lastModified": "Thu, 01 Oct 2020 14:59:27 GMT",
+    "checked": "2026-12-04",
+    "sha256": "3ff5dec8abfd9ed63b51ad853738ba37781aaff00c09d51787357b2b1cbfbeb6",
+    "sha1": "bbc23a818b95e355c5e3a4cf1cc268a8abb44c8a"
+   },
+   "captures": [
+    [
+     "20250514222023",
+     "XPBDVAMLSXRVLRPDUTHRZQTIVCV3ITEK",
+     "72491"
+    ],
+    [
+     "20251025140426",
+     "XPBDVAMLSXRVLRPDUTHRZQTIVCV3ITEK",
+     "74770"
+    ],
+    [
+     "20260117200116",
+     "XPBDVAMLSXRVLRPDUTHRZQTIVCV3ITEK",
+     "72981"
+    ],
+    [
+     "20260123072056",
+     "XPBDVAMLSXRVLRPDUTHRZQTIVCV3ITEK",
+     "72979"
+    ]
+   ],
+   "archive": {
+    "ts": "20260123072056",
+    "url": "https://web.archive.org/web/20260123072056id_/https://www.osha.gov/sites/default/files/publications/OSHA3243.pdf"
+   }
+  },
+  {
+   "id": "F0742",
+   "url": "https://www.osha.gov/sites/default/files/publications/OSHA3971.pdf",
+   "via": "https://www.osha.gov/trenching-excavation",
+   "picked": "read in the browser pane 2026-12-04: linked on the topic page (English editions)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 239578,
+    "lastModified": "Tue, 14 Jun 2022 16:32:18 GMT",
+    "checked": "2026-12-04",
+    "sha256": "a9b2d7d3303ae5ff92837b3a0062069d3c5e52ff05907019bebe90f617499627",
+    "sha1": "740f26720348330843176065f7f5da520b864839"
+   },
+   "captures": [
+    [
+     "20260110095408",
+     "OQHSM4QDJAZQQQYXMBS7P5O2KIFYMSBZ",
+     "236807"
+    ],
+    [
+     "20260112204551",
+     "OQHSM4QDJAZQQQYXMBS7P5O2KIFYMSBZ",
+     "228375"
+    ],
+    [
+     "20260113101718",
+     "OQHSM4QDJAZQQQYXMBS7P5O2KIFYMSBZ",
+     "228371"
+    ],
+    [
+     "20260120213146",
+     "OQHSM4QDJAZQQQYXMBS7P5O2KIFYMSBZ",
+     "228371"
+    ],
+    [
+     "20260726045002",
+     "OQHSM4QDJAZQQQYXMBS7P5O2KIFYMSBZ",
+     "228347"
+    ],
+    [
+     "20260726215818",
+     "OQHSM4QDJAZQQQYXMBS7P5O2KIFYMSBZ",
+     "228349"
+    ]
+   ],
+   "archive": {
+    "ts": "20260726215818",
+    "url": "https://web.archive.org/web/20260726215818id_/https://www.osha.gov/sites/default/files/publications/OSHA3971.pdf"
+   }
+  },
+  {
+   "id": "F0742",
+   "url": "https://www.osha.gov/sites/default/files/publications/OSHA3974.pdf",
+   "via": "https://www.osha.gov/trenching-excavation",
+   "picked": "read in the browser pane 2026-12-04: linked on the topic page (English editions)",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 637787,
+    "lastModified": "Thu, 01 Oct 2020 15:26:04 GMT",
+    "checked": "2026-12-04",
+    "sha256": "4b047b5163e4bc56b5bd1ba104045147e50bacde1141854b2360fd01cfeeb8fa",
+    "sha1": "59b73e442418cebc0007e0ed761a4d7dbac45316"
+   },
+   "captures": [
+    [
+     "20250201203856",
+     "LG3T4RBEDDHLYAAH4DWXMGSNPW5MIUYW",
+     "530744"
+    ],
+    [
+     "20250202095936",
+     "LG3T4RBEDDHLYAAH4DWXMGSNPW5MIUYW",
+     "535205"
+    ],
+    [
+     "20250208024349",
+     "LG3T4RBEDDHLYAAH4DWXMGSNPW5MIUYW",
+     "532686"
+    ],
+    [
+     "20250218113703",
+     "LG3T4RBEDDHLYAAH4DWXMGSNPW5MIUYW",
+     "531007"
+    ],
+    [
+     "20250311190326",
+     "LG3T4RBEDDHLYAAH4DWXMGSNPW5MIUYW",
+     "530843"
+    ],
+    [
+     "20250330213259",
+     "LG3T4RBEDDHLYAAH4DWXMGSNPW5MIUYW",
+     "530836"
+    ],
+    [
+     "20260114072214",
+     "LG3T4RBEDDHLYAAH4DWXMGSNPW5MIUYW",
+     "530939"
+    ]
+   ],
+   "archive": {
+    "ts": "20260114072214",
+    "url": "https://web.archive.org/web/20260114072214id_/https://www.osha.gov/sites/default/files/publications/OSHA3974.pdf"
+   }
+  },
+  {
    "id": "F0743",
    "url": "https://www.osha.gov/sites/default/files/publications/OSHA3170.pdf",
    "captures": [
@@ -3474,6 +7353,382 @@
    "archive": {
     "ts": "20260719121441",
     "url": "https://web.archive.org/web/20260719121441id_/https://www.osha.gov/sites/default/files/publications/OSHA3080.pdf"
+   }
+  },
+  {
+   "id": "F0779",
+   "url": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf",
+   "via": "faa.gov handbook page",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 18515580,
+    "lastModified": "Mon, 13 Apr 2026 18:36:24 GMT",
+    "checked": "2026-12-04",
+    "sha256": "2a87e4a5613e2a8e060aaf83a95dfc55b61b0e576f5b783df9fdcebe62da62c3",
+    "sha1": "a6b53cbd51c7194d9fba1d2fe119aa7a5d76d5e2"
+   },
+   "captures": [
+    [
+     "20260422125743",
+     "U22TZPKRY4MU3H52DUX6CGNKPJOXNVPC",
+     "17575335"
+    ],
+    [
+     "20260616010133",
+     "U22TZPKRY4MU3H52DUX6CGNKPJOXNVPC",
+     "17751743"
+    ]
+   ],
+   "archive": {
+    "ts": "20260616010133",
+    "url": "https://web.archive.org/web/20260616010133id_/https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf"
+   }
+  },
+  {
+   "id": "F0787",
+   "url": "https://navcen.uscg.gov/sites/default/files/pdf/lightLists/ATON%20Plates.pdf",
+   "via": "navcen.uscg.gov light-list-annual-publication",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 323742,
+    "lastModified": "Wed, 14 Oct 2026 10:43:01 GMT",
+    "checked": "2026-12-04",
+    "sha256": "08579178ac8a4632afc853bfd566a1b5615a2e344dbf2940920f4a029dacf2ed",
+    "sha1": "da41e34e78253917dd47743bd58f1a7031cdc663"
+   },
+   "captures": [
+    [
+     "20250428195826",
+     "3JA6GTTYEU4RPXKHOQ55LDY2OAY43RTD",
+     "311993"
+    ],
+    [
+     "20250820111449",
+     "3JA6GTTYEU4RPXKHOQ55LDY2OAY43RTD",
+     "312588"
+    ],
+    [
+     "20260122140251",
+     "3JA6GTTYEU4RPXKHOQ55LDY2OAY43RTD",
+     "311991"
+    ],
+    [
+     "20260720074445",
+     "3JA6GTTYEU4RPXKHOQ55LDY2OAY43RTD",
+     "311970"
+    ],
+    [
+     "20260815072047",
+     "3JA6GTTYEU4RPXKHOQ55LDY2OAY43RTD",
+     "311978"
+    ]
+   ],
+   "archive": {
+    "ts": "20260815072047",
+    "url": "https://web.archive.org/web/20260815072047id_/https://navcen.uscg.gov/sites/default/files/pdf/lightLists/ATON%20Plates.pdf"
+   }
+  },
+  {
+   "id": "F0787",
+   "url": "https://navcen.uscg.gov/sites/default/files/pdf/lightLists/LightList_V1_2025.pdf",
+   "via": "navcen.uscg.gov light-list-annual-publication",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 4555458,
+    "lastModified": "Wed, 14 Oct 2026 10:43:04 GMT",
+    "checked": "2026-12-04",
+    "sha256": "21d0368b43d6acfa7df47728bc327e11aebc5c64fc52eecaf4ce62827525c7fe",
+    "sha1": "442abd87cc3401ea4a3a40c65b91b4a12096c135"
+   },
+   "captures": [],
+   "archive": null
+  },
+  {
+   "id": "F0787",
+   "url": "https://navcen.uscg.gov/sites/default/files/pdf/lightLists/LightList_V2_2025.pdf",
+   "via": "navcen.uscg.gov light-list-annual-publication",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 5327897,
+    "lastModified": "Wed, 14 Oct 2026 10:43:08 GMT",
+    "checked": "2026-12-04",
+    "sha256": "425814ff799571e7ff7f0bfc529ff3c301d274935e78e89610fc0d00b2d566f7",
+    "sha1": "72ab16d6cba23bd8360f5b4eac03e032f0810974"
+   },
+   "captures": [
+    [
+     "20250428192155",
+     "5GGO7LQ2A7AKWNKSQCUV2CEDUQDK45T3",
+     "4814835"
+    ],
+    [
+     "20250825000111",
+     "OKVRNVWLUI55QNQPLNHKYA7AGLYICCLU",
+     "4949446"
+    ],
+    [
+     "20260118015641",
+     "OKVRNVWLUI55QNQPLNHKYA7AGLYICCLU",
+     "4756220"
+    ],
+    [
+     "20260122132314",
+     "5GGO7LQ2A7AKWNKSQCUV2CEDUQDK45T3",
+     "4814837"
+    ],
+    [
+     "20260817204932",
+     "OKVRNVWLUI55QNQPLNHKYA7AGLYICCLU",
+     "4886158"
+    ],
+    [
+     "20261004152041",
+     "OKVRNVWLUI55QNQPLNHKYA7AGLYICCLU",
+     "5071253"
+    ]
+   ],
+   "archive": {
+    "ts": "20261004152041",
+    "url": "https://web.archive.org/web/20261004152041id_/https://navcen.uscg.gov/sites/default/files/pdf/lightLists/LightList_V2_2025.pdf"
+   }
+  },
+  {
+   "id": "F0787",
+   "url": "https://navcen.uscg.gov/sites/default/files/pdf/lightLists/LightList_V3_2025.pdf",
+   "via": "navcen.uscg.gov light-list-annual-publication",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 7336483,
+    "lastModified": "Wed, 14 Oct 2026 10:43:10 GMT",
+    "checked": "2026-12-04",
+    "sha256": "8df9c87dc3d419d4c958fe461650d34d21199427b52b1a3d0f1af0f54f0e0fcd",
+    "sha1": "d8203791593546270ae2943406b9dcb5c440d7a7"
+   },
+   "captures": [
+    [
+     "20250428190458",
+     "3NJUHL2UJDTUKOC5IRXTJUZIOK7L3N4P",
+     "4715174"
+    ],
+    [
+     "20250908031333",
+     "3AQDPEKZGVDCOCXCSQ2ANOO4WXCEBV5H",
+     "6700217"
+    ],
+    [
+     "20260118005227",
+     "3AQDPEKZGVDCOCXCSQ2ANOO4WXCEBV5H",
+     "6310724"
+    ],
+    [
+     "20260122133716",
+     "3NJUHL2UJDTUKOC5IRXTJUZIOK7L3N4P",
+     "4715158"
+    ],
+    [
+     "20260819234451",
+     "3AQDPEKZGVDCOCXCSQ2ANOO4WXCEBV5H",
+     "6856344"
+    ]
+   ],
+   "archive": {
+    "ts": "20260819234451",
+    "url": "https://web.archive.org/web/20260819234451id_/https://navcen.uscg.gov/sites/default/files/pdf/lightLists/LightList_V3_2025.pdf"
+   }
+  },
+  {
+   "id": "F0787",
+   "url": "https://navcen.uscg.gov/sites/default/files/pdf/lightLists/LightList_V4_2025.pdf",
+   "via": "navcen.uscg.gov light-list-annual-publication",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 5061158,
+    "lastModified": "Wed, 14 Oct 2026 10:43:13 GMT",
+    "checked": "2026-12-04",
+    "sha256": "73b75861b6fe516d428dd76279eee4e048d3568dac25e672a15936649ac52a43",
+    "sha1": "d23b393d624a4b9c029aef258aa9347e53eb2762"
+   },
+   "captures": [
+    [
+     "20250418064839",
+     "2I5TSPLCJJFZYAU254SYVKJUPZJ6WJ3C",
+     "4652473"
+    ],
+    [
+     "20250428185220",
+     "2I5TSPLCJJFZYAU254SYVKJUPZJ6WJ3C",
+     "4652465"
+    ],
+    [
+     "20250927015351",
+     "2I5TSPLCJJFZYAU254SYVKJUPZJ6WJ3C",
+     "-5097293880"
+    ],
+    [
+     "20260117225217",
+     "2I5TSPLCJJFZYAU254SYVKJUPZJ6WJ3C",
+     "4558960"
+    ],
+    [
+     "20260122134845",
+     "2I5TSPLCJJFZYAU254SYVKJUPZJ6WJ3C",
+     "4652472"
+    ],
+    [
+     "20261004152041",
+     "2I5TSPLCJJFZYAU254SYVKJUPZJ6WJ3C",
+     "4859372"
+    ]
+   ],
+   "archive": {
+    "ts": "20261004152041",
+    "url": "https://web.archive.org/web/20261004152041id_/https://navcen.uscg.gov/sites/default/files/pdf/lightLists/LightList_V4_2025.pdf"
+   }
+  },
+  {
+   "id": "F0787",
+   "url": "https://navcen.uscg.gov/sites/default/files/pdf/lightLists/LightList_V5_2025.pdf",
+   "via": "navcen.uscg.gov light-list-annual-publication",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 1885329,
+    "lastModified": "Wed, 14 Oct 2026 10:43:15 GMT",
+    "checked": "2026-12-04",
+    "sha256": "2492d73c06ef74f7c74f89244ee521aae0f6d2bb80008aa2aaac78e3483b3877",
+    "sha1": "ee7aacb7c40c9de8e97806a65d812178d025dff5"
+   },
+   "captures": [
+    [
+     "20250428183155",
+     "5Z5KZN6EBSO6R2LYA2TF3AJBPDICLX7V",
+     "1724239"
+    ],
+    [
+     "20251025065752",
+     "5Z5KZN6EBSO6R2LYA2TF3AJBPDICLX7V",
+     "1743927"
+    ],
+    [
+     "20260109144049",
+     "5Z5KZN6EBSO6R2LYA2TF3AJBPDICLX7V",
+     "1713783"
+    ],
+    [
+     "20260122135649",
+     "5Z5KZN6EBSO6R2LYA2TF3AJBPDICLX7V",
+     "1724239"
+    ],
+    [
+     "20261004152041",
+     "5Z5KZN6EBSO6R2LYA2TF3AJBPDICLX7V",
+     "1791497"
+    ]
+   ],
+   "archive": {
+    "ts": "20261004152041",
+    "url": "https://web.archive.org/web/20261004152041id_/https://navcen.uscg.gov/sites/default/files/pdf/lightLists/LightList_V5_2025.pdf"
+   }
+  },
+  {
+   "id": "F0787",
+   "url": "https://navcen.uscg.gov/sites/default/files/pdf/lightLists/LightList_V6_2025.pdf",
+   "via": "navcen.uscg.gov light-list-annual-publication",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 3996754,
+    "lastModified": "Wed, 14 Oct 2026 10:43:17 GMT",
+    "checked": "2026-12-04",
+    "sha256": "7c80d816ad1ca81a1c4b686361f88098120bc84cd40fff6a5cc8d3220948eec5",
+    "sha1": "b4e3f2683d30156ca360c079aef33d4bbca3e4cf"
+   },
+   "captures": [
+    [
+     "20250813150327",
+     "WTR7E2B5GAKWZI3AYB4254Z5JO6KHZGP",
+     "3687865"
+    ],
+    [
+     "20250823060857",
+     "WTR7E2B5GAKWZI3AYB4254Z5JO6KHZGP",
+     "3730750"
+    ],
+    [
+     "20251022202448",
+     "WTR7E2B5GAKWZI3AYB4254Z5JO6KHZGP",
+     "3687835"
+    ],
+    [
+     "20251201203206",
+     "WTR7E2B5GAKWZI3AYB4254Z5JO6KHZGP",
+     "3687867"
+    ],
+    [
+     "20260122140634",
+     "WTR7E2B5GAKWZI3AYB4254Z5JO6KHZGP",
+     "3688088"
+    ],
+    [
+     "20261004152041",
+     "WTR7E2B5GAKWZI3AYB4254Z5JO6KHZGP",
+     "3826034"
+    ]
+   ],
+   "archive": {
+    "ts": "20261004152041",
+    "url": "https://web.archive.org/web/20261004152041id_/https://navcen.uscg.gov/sites/default/files/pdf/lightLists/LightList_V6_2025.pdf"
+   }
+  },
+  {
+   "id": "F0787",
+   "url": "https://navcen.uscg.gov/sites/default/files/pdf/lightLists/LightList_V7_2025.pdf",
+   "via": "navcen.uscg.gov light-list-annual-publication",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 2659717,
+    "lastModified": "Wed, 14 Oct 2026 10:43:19 GMT",
+    "checked": "2026-12-04",
+    "sha256": "e4dba422cbef7043ce78de9f536b1dca3ddd188ba0d75c6ed73af7631940a2d1",
+    "sha1": "113ec8b95905afca94fa3f91a71ab96ae1943bd8"
+   },
+   "captures": [
+    [
+     "20251022202411",
+     "CE7MROKZAWX4VFH2H6I2OGVZNLQZIO6Y",
+     "2462116"
+    ],
+    [
+     "20251201202944",
+     "CE7MROKZAWX4VFH2H6I2OGVZNLQZIO6Y",
+     "2462138"
+    ],
+    [
+     "20260104114949",
+     "CE7MROKZAWX4VFH2H6I2OGVZNLQZIO6Y",
+     "2416079"
+    ],
+    [
+     "20260122141837",
+     "CE7MROKZAWX4VFH2H6I2OGVZNLQZIO6Y",
+     "2462375"
+    ],
+    [
+     "20261004152041",
+     "CE7MROKZAWX4VFH2H6I2OGVZNLQZIO6Y",
+     "2542830"
+    ]
+   ],
+   "archive": {
+    "ts": "20261004152041",
+    "url": "https://web.archive.org/web/20261004152041id_/https://navcen.uscg.gov/sites/default/files/pdf/lightLists/LightList_V7_2025.pdf"
    }
   },
   {
@@ -3605,6 +7860,21 @@
     "ts": "20250917103116",
     "url": "https://web.archive.org/web/20250917103116id_/https://headstart.gov/sites/default/files/pdf/elof-getting-started.pdf"
    }
+  },
+  {
+   "id": "F0864",
+   "url": "https://headstart.gov/sites/default/files/pdf/elof-ohs-framework.pdf",
+   "via": "headstart.gov ELOF article page",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 4784212,
+    "lastModified": "Fri, 04 Sep 2026 18:00:25 GMT",
+    "checked": "2026-12-04",
+    "sha256": "caa8628af4fc67dd391c49b25d82137952693154a803adde7c4802e0e1c6d4e8",
+    "sha1": "bbc7691b88ff25a2f91a2d83e9d5d6af4cd7f277"
+   },
+   "archive": null
   },
   {
    "id": "F0883",
@@ -3880,6 +8150,36 @@
     "ts": "20261105111317",
     "url": "https://web.archive.org/web/20261105111317id_/https://ogc.osd.mil/Portals/99/Law%20of%20War%202023/DOD-LAW-OF-WAR-MANUAL-JUNE-2015-UPDATED-JULY%202023.pdf?ver=Qbxamfouw4znu1I7DVMcsw%3d%3d"
    }
+  },
+  {
+   "id": "F0983",
+   "url": "https://www.fletc.gov/sites/default/files/2026-Legal-Training-Handbook.pdf",
+   "via": "fletc.gov/legal-learning",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 10596479,
+    "lastModified": "Fri, 27 Mar 2026 03:06:29 GMT",
+    "checked": "2026-12-04",
+    "sha256": "6157b73b607dcf3be8a67c218b9a02fc6e3bb4ba0fbf571efbdb7d1b61f45604",
+    "sha1": "7f20ce29d7034b52f327edcb759566780332afab"
+   },
+   "archive": null
+  },
+  {
+   "id": "F0983",
+   "url": "https://www.fletc.gov/sites/default/files/2026-Legal-Training-Reference-Book.pdf",
+   "via": "fletc.gov/legal-learning",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 17699924,
+    "lastModified": "Fri, 27 Mar 2026 03:06:58 GMT",
+    "checked": "2026-12-04",
+    "sha256": "e6285aed358f18bbd0b0c2e78f921b15c084b7da42cf732d80f2ef1428fb4147",
+    "sha1": "1e76013f517c7175b61fc436aed45b45b12ead49"
+   },
+   "archive": null
   },
   {
    "id": "F0986",
