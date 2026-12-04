@@ -4,8 +4,9 @@
 The library rebuild (`docs/library-method.md`) comes first. The phone now holds 1,166 PDFs and 133 ZIMs, and Claude's
 Docling run converts every one of those PDFs on the PC (`tools/library/convert.py`, output
 `tools/library/out/docling/<phone name without .pdf>/pNNNN-NNNN.json`, card-quoted documents first, about 3 days on
-the CPU). Order: (1) **`lib-parse-sample-1`**; (2) **`lib-baseline-tree-1`**; (3) **`lib-register-2`**;
-(4) **`lib-issuer-status-1`**; (5) **`lib-overlap-1`** (specs below). Python only; never Gradle, `adb` or the
+the CPU). Order: (1) **`lib-parse-sample-1`**; (2) **`lib-baseline-tree-1`**; (3) **`lib-overlap-1`** (specs
+below). `lib-register-2` and `lib-issuer-status-1` moved to Lane C (12-04), which runs them alongside you: read its
+register when you build the overlap labels. Python only; never Gradle, `adb` or the
 emulator. While Docling runs, run nothing CPU-heavy in your shell: commit a resumable command and write
 "queue: <command>" in your report. The blind rule stands (never open round-three keys or `chatgpt/*key*` branches).
 Branch from `origin/claude/hello-e9r4rq`; never push or merge; one commit per unit; short reports; check in with
