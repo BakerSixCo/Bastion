@@ -27,6 +27,9 @@ to be separate files of one source were dropped. Nothing here is fixed yet, and 
 | F0787 | Light List … - 01 ATON Plates | colour plates of aids to navigation, not a Light List volume | check the other files |
 | F0120 | WHO guidelines for malaria | the 4-page list of version updates | fetch the guideline |
 
+Also from the subject adjudication: F1014 (NPS Museum Handbook) carries the same "Mandates and Standards" appendix as
+both Part I App A and Part II App A (different bytes); the phone will show it twice in search. Next: keep one.
+
 ## Only the first of the works the catalog names
 
 F0644 Transformers (2 of 3 manuals missing) · F0368 (only CPG 101) · F0375 (only the Fire Weather Cloud Chart) ·
