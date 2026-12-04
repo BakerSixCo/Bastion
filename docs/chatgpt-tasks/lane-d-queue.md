@@ -1,5 +1,13 @@
 # Lane D queue: life-safety evidence (Session 4, `Bastion-chatgpt4`)
 
+**NOW (Claude 12-04): ACTIVE again** (owner 12-04: ChatGPT has room). This line overrides the RETIRED status below.
+Order: (1) **`clean-flags-1`**, (2) **`checklist-v2-1`**, (3) **`lib-medical-labels-1`** (specs at the end of this
+file). Python only, read-only on cards, flows and the kit. **Round three stays sealed:** never open
+`chatgpt/card-mutation-round3`, `chatgpt/round3-*`, `tools/knowledge/pipeline/reviews-r3/` or any round-three key.
+Round two's key is released, so its files are yours to read. Commit your uncommitted `local-reviewer-2` work first as
+it is, then branch from `origin/claude/hello-e9r4rq`; never push or merge; one commit per unit; short reports; check in
+with `checkin.py`.
+
 **STATUS (Claude 11-30 22:20): RETIRED** (owner: to save tokens; ChatGPT hit its 5-hour limit). Do not resume `local-reviewer-2` and run no more reviews: commit any uncommitted work as it is with a short report, then stop, and do not run `idle_wait.py`. Claude finishes `local-reviewer-2` on the GPU queue from `chatgpt/local-reviewer-2`; `build-verify-1` moved to Lane B. This replaces the 22:00 order to finish the freeze.
 
 **Before every task: `git fetch origin` and read this file from origin (`git show origin/claude/hello-e9r4rq:docs/chatgpt-tasks/lane-d-queue.md`). Claude updates it.**
@@ -329,3 +337,32 @@ current released key seal, and a fresh 100% attributable result. Tests: a hand-e
 changed after approval is refused; a properly approved fixture card passes. Also fix the number check
 (`build.pl:111-114`: set membership across all quotes, so a number from the wrong quote passes): a number must appear
 in the quote that line cites. Measure on round two (released); do not touch round three.
+
+## `clean-flags-1`: why every reviewer flags clean cards (released round two, Claude 12-04)
+
+The planted-error test cannot pass while reviewers flag most clean controls: round two G3 (GPT) flagged 39 of 62 clean
+cards, G4 (Qwen2.5-14B) 21 of 62; the 12-02 trials flagged 17 of 20 (Phi-4) and 14 of 20 (Qwen3.5-9B). Before any new
+reviewer is tried, find out whether the flags are right.
+- Inputs: the released key and packet (`chatgpt/round2-key`, `chatgpt/round2-score-1`, `mutation-packet.json` and
+  `mutants/` on `claude/local-reviewer-3`), G3 results (`chatgpt/card-hostile-gpt-1`), G4 (`chatgpt/card-mutation-
+  round2-g4`), trial logs `tools/gpu/out/local-reviewer-3-trial-*.log` and `local-reviewer-2-r2-*.log` (PC, read only).
+- For every flag on a clean control, decide with the quoted source text in hand: **(a)** the control has a real
+  defect (it is not clean: wrong value, dropped qualifier, stale step…); **(b)** the flag is wrong; **(c)** the
+  checklist invites it (name the item and the wording). Quote the source line for every (a) and (b).
+- Report: counts per reviewer and per class, the checklist items behind most (c), every (a) listed for Claude (a clean
+  control with a real defect means the card drafts have it too). Claude audits a random 20 of your decisions.
+
+## `checklist-v2-1`: a checklist that does not flag clean cards (Claude 12-04, after `clean-flags-1`)
+
+Draft `hostile-checklist-v2.txt` from the (c) findings: each change names the flags it removes and the planted-error
+classes it must still catch. Measure it on released round two only (it is tuning data now): catch rate per class and
+clean flags, with the frozen v1 beside it. Review runs are "queue:" commands on the GPU for local models; you run none
+yourself. v1 stays frozen for round three; v2 applies only to a fresh round, after Claude's review.
+
+## `lib-medical-labels-1`: review list for medical `older-guidance` labels (library method P3, after Lane B's `lib-overlap-1`)
+
+The method shows an `older-guidance` banner on a medical section only after review. For each such label in Lane B's
+overlap map: the two sections side by side, the register facts that set the label (audience, class, dates, issuer
+status), and your verdict (`older-guidance`, `different audience: show side by side`, `same guidance: see-also`), with
+the decisive lines quoted. Committed as a report for Claude; nothing is shown on the phone from it until Claude signs off.
+

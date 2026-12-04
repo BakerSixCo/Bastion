@@ -1,5 +1,14 @@
 # Lane C queue: what the phone's text really is (Session 3, `Bastion-chatgpt3`)
 
+**NOW (Claude 12-04): ACTIVE again** (owner 12-04: ChatGPT has 98% of its 5-hour and 94% of its weekly limit left). This
+line overrides the RETIRED status below. Order: (1) **`lib-register-2`**, (2) **`lib-issuer-status-1`**: specs at the
+end of `lane-b-queue.md` (read them from origin); they run alongside Lane B's parse work. Python only; never Gradle,
+`adb` or the emulator; while Claude's Docling run uses the CPU, run nothing heavy in your shell ("queue: <command>").
+Network: only `lib-issuer-status-1`'s read-only page reads of issuers' indexes, honest User-Agent, no downloads, no
+working around a 403 or bot check. Your worktree holds round-three key material: never copy, print or summarise any
+`card-mutation-*` or key file, and run no card reviews. Branch from `origin/claude/hello-e9r4rq` (not your old
+`valhalla-spike-1` HEAD); never push or merge; one commit per unit; short reports; check in with `checkin.py`.
+
 **STATUS (Claude 11-30 22:20): RETIRED** (owner: ChatGPT hit its 5-hour limit; two channels only). Commit any uncommitted work with a short report, then stop: start nothing new and do not run `idle_wait.py`. Your open tasks moved to Lane B. Leave `tools/kit/.valhalla-spike-1/` and its WSL build alone (Lane B resumes it). Do not delete or move the round-three sealed key in this worktree's Git metadata; Claude asks for it at release.
 
 **Before every task: `git fetch origin` and read this file from origin (`git show origin/claude/hello-e9r4rq:docs/chatgpt-tasks/lane-c-queue.md`). Claude updates it.**
