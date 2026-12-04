@@ -56,29 +56,40 @@ def save(d):
 
 
 def sources():
-    """The sources to capture: state web-capture, and browser-state sources that are web pages (library_report's
-    reasons), less any the reviewed overrides turned into files (Project Gutenberg books)."""
+    """The sources to capture: state web-capture, browser-state sources that are web pages (library_report's
+    reasons), and every reviewed override with a 'web' address (one address or a list: the pages a person or the file
+    finder chose, 12-04); less any the reviewed overrides turned into files only (Project Gutenberg books)."""
     st = json.loads((LIB / "status.json").read_text(encoding="utf-8"))["states"]
     rows = {r["id"]: r for r in json.loads((KB / "review" / "sources.json").read_text(encoding="utf-8"))}
     gf = {("RC-" if g.get("sourceIds") else "GF-") + g["id"]: g
           for g in json.loads((KB / "gapfill" / "gapfill.json").read_text(encoding="utf-8"))}
     pages = json.loads((LIB / "pages-browser.json").read_text(encoding="utf-8"))
     over = json.loads((LIB / "overrides.json").read_text(encoding="utf-8"))["sources"]
+    browser = {s["id"] for s in st.get("browser", [])}
+    ids = [s["id"] for s in st.get("web-capture", []) + st.get("browser", [])]
+    ids += sorted(i for i, o in over.items() if o.get("web") and i not in ids)
     out = []
-    for s in st.get("web-capture", []) + st.get("browser", []):
-        i = s["id"]
+    for i in dict.fromkeys(ids):
         r, g, o = rows.get(i, {}), gf.get(i, {}), over.get(i, {})
         fmt = r.get("fmt") or g.get("format") or ""
-        url = o.get("web") or r.get("url") or g.get("url") or g.get("download") or ""  # 'web': the address to capture
-        if (i in over and not o.get("web")) or not url.startswith("http"):
+        title = (r.get("ti") or g.get("title") or "")[:120]
+        webs = o.get("web") or []
+        webs = [webs] if isinstance(webs, str) else list(webs)
+        if webs:  # chosen by a person or the finder: each address as given, a folder address as a section
+            for url in webs:
+                folder = urlsplit(url).path.endswith("/") and urlsplit(url).path != "/"
+                out.append({"id": i, "url": url, "scope": "site" if folder else "page", "fmt": fmt[:40], "title": title})
+            continue
+        url = r.get("url") or g.get("url") or g.get("download") or ""
+        if i in over or not url.startswith("http"):
             continue
         p = pages.get(i)
         is_web = re.search(r"html|web|page|site", fmt, re.I)
-        if s in st.get("browser", []) and not ((p and p["status"] == "no-pdf-link") or (not p and is_web)):
+        if i in browser and not ((p and p["status"] == "no-pdf-link") or (not p and is_web)):
             continue
         folder = urlsplit(url).path.endswith("/") and urlsplit(url).path != "/"  # an address that names a section
         scope = "site" if (SITE_FMT.search(fmt) or folder) and not (p and p["status"] == "no-pdf-link") else "page"
-        out.append({"id": i, "url": url, "scope": scope, "fmt": fmt[:40], "title": (r.get("ti") or g.get("title"))[:120]})
+        out.append({"id": i, "url": url, "scope": scope, "fmt": fmt[:40], "title": title})
     return out
 
 

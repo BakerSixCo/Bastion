@@ -159,11 +159,13 @@ def main():
         print(f"{added} files added for the live check")
     elif cmd == "live":
         by = {f["id"]: f for f in d["files"]}
+        by_url = {(f["id"], f["url"]): f for f in d["files"]}
         for line in Path(sys.argv[2]).read_text(encoding="utf-8").splitlines():
             c = line.split("\t")
-            if len(c) < 9 or c[0] not in by:
+            # An optional 10th column names the file, for a source with several files (2026-12-04).
+            f = by_url.get((c[0], c[9])) if len(c) >= 10 else by.get(c[0]) if c else None
+            if len(c) < 9 or f is None:
                 continue
-            f = by[c[0]]
             ok = c[1] == "200" and c[6].startswith("%PDF") and len(c[7]) == 64 and len(c[8]) == 40
             f["live"] = {"status": int(c[1]) if c[1].isdigit() else c[1], "type": c[2], "bytes": int(c[5] or 0),
                          "lastModified": c[4], "checked": date.today().isoformat(),

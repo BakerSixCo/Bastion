@@ -65,8 +65,10 @@ def jobs():
     for sid, o in over.items():
         x = rows.get(sid, {})
         names = o.get("names") or []  # optional: a readable name for each file, when the address has none
+        shas = o.get("sha256") or []  # optional: the live file's SHA-256 read in the browser pane (an archive copy)
         for k, u in enumerate(o.get("files", [])):
-            out.append((sid, u, names[k] if k < len(names) else None, None, x.get("ed") or "", x.get("ti") or ""))
+            out.append((sid, u, names[k] if k < len(names) else None, (shas[k] if k < len(shas) else None) or None,
+                        x.get("ed") or "", x.get("ti") or ""))
     seen = set(over)
     # Files from sites that refuse scripts: the Internet Archive's capture that is byte for byte the file the publisher
     # serves now, as read in the browser pane (browser_check.py). The live SHA-256 is the checksum the copy must match.
