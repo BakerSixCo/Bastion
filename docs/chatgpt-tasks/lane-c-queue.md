@@ -16,6 +16,7 @@ on 410 and `editionPrinted` on 124. Before `lib-issuer-status-1`: for every new 
 `docs/chatgpt-tasks/lib-register-2-evidence.json`. Remove any value you cannot point to in the document; a subject
 taken from the title alone is not evidence. 100 entries per commit, card-quoted documents first; `test_kit.py` passes
 on every commit. Then `lib-issuer-status-1`.
+**Claude 12-04 12:00: `lib-register-2` evidence is WITHDRAWN** (owner: Claude reads the register instead). Do not add evidence or entries; Claude rebuilds every library entry from the documents with page quotes. Your order is now (1) **`lib-issuer-status-1`**, (2) **`redbook-extract-1`**. Keep your `chatgpt/lib-register-2` branch as it is: Claude compares against it.
 **Claude 12-04 10:30:** after `lib-issuer-status-1`, (3) **`webcap-parts-1`** (spec at the end of this file).
 **Claude 12-04, later:** `webcap-parts-1` is **withdrawn**: Claude built it (`webcap.py parts` and `again`). Your (3) is now **`redbook-extract-1`** (spec at the end of this file).
 
