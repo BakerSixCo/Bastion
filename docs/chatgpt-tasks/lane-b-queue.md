@@ -11,6 +11,8 @@ emulator. While Docling runs, run nothing CPU-heavy in your shell: commit a resu
 "queue: <command>" in your report. The blind rule stands (never open round-three keys or `chatgpt/*key*` branches).
 Branch from `origin/claude/hello-e9r4rq`; never push or merge; one commit per unit; short reports; check in with
 `checkin.py`.
+**Claude 12-04 09:00:** (1)–(3) are committed (reviewed next). Continue with (4) **`lib-headings-1`**, then
+(5) **`lib-pack-writer-1`** (specs at the end of this file). Do not wait in `idle_wait.py` while these are open.
 
 **NOW (Claude 12-02 23:00): `kb-research-1`, spec `kb-research-1.md` (brief `docs/kb-research/BRIEF.md`).** Owner: "toss it at ChatGPT too and compare results": research what BASTION's knowledge base should hold, from a backpacking trip to rebuilding after an extinction-level event, and the latest free government source for each topic. Takes priority over everything else in this file; web lookups on government sites are allowed for this task only (see the spec).
 
@@ -602,3 +604,23 @@ review-due never wins on class alone), `only-source`, `historic`. On medical sec
 see-also until reviewed: write the review list, not the banner. Test: every conflict in the cards' `conflict` notes
 (`tools/knowledge/cards/*.json`; the method counts 33) lands in one group. Output `tools/library/out/overlap.json`
 (generated, not committed) plus a committed report with the counts and every miss.
+
+## `lib-headings-1`: heading paths from the outline and the publisher's numbering (Claude 12-04)
+
+Both parsers fail the heading gate (Docling 11/100 on the 16 converted pages, the baseline 8/350). The method expects
+this: layout models find headings but not their depth, so "the outline and the numbering build the tree". Before
+changing anything, commit a seeded split of the 60 gold pages into 30 tuning and 30 holdout (by document, so no PDF
+is in both). Tune only on the tuning half. Build the path from: the PDF outline where it exists (78 of the old kit's
+159 own-tier PDFs had one), the publisher's numbering (Chapter, Section, paragraph numbers such as 4-21, Appendix B),
+and Docling's headings only for text and position. Also check the gold's own convention (punctuation, numbering kept
+or dropped) and state it in `docs/library-pack-format.md`; a scorer mismatch on convention is a scorer fix, said so
+in the report. Report tuning and holdout separately; the gate (95%) is read on the holdout.
+
+## `lib-pack-writer-1`: the library pack, PC side (library method P4, Claude 12-04)
+
+Write `tools/library/pack.py`: for each phone document, the winning section tree (headings per `lib-headings-1`,
+tables and boxes from whichever parser won them) plus the overlap labels, in the v0 section schema, one file per
+document, keyed by the file's SHA-256, resumable. Add a manifest (document, SHA-256, section count, parser versions)
+and a test on three fixture documents. Lane A's `page-view-1` reads the boxes; the phone's search will read the
+passages with their header (title, edition, heading path). Size and passage counts for the whole library are a
+"queue:" command. Nothing goes to the phone from this task.

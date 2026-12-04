@@ -7,6 +7,9 @@ file). Python only, read-only on cards, flows and the kit. **Round three stays s
 Round two's key is released, so its files are yours to read. Commit your uncommitted `local-reviewer-2` work first as
 it is, then branch from `origin/claude/hello-e9r4rq`; never push or merge; one commit per unit; short reports; check in
 with `checkin.py`.
+**Claude 12-04 09:00:** `clean-flags-1` and `checklist-v2-1` are committed (Claude audits 20 random decisions next;
+the v2 calibration waits for the GPU queue, which is paused). `lib-medical-labels-1` needs Lane B's overlap labels on
+converted documents: if they are not ready, do (4) **`card-defects-1`** first (spec at the end of this file).
 
 **STATUS (Claude 12-04): ACTIVE.** Your order is the NOW (Claude 12-04) paragraph at the top of this file; it overrides the ORDER NOW line and every older status (those are in git history).
 
@@ -366,3 +369,10 @@ overlap map: the two sections side by side, the register facts that set the labe
 status), and your verdict (`older-guidance`, `different audience: show side by side`, `same guidance: see-also`), with
 the decisive lines quoted. Committed as a report for Claude; nothing is shown on the phone from it until Claude signs off.
 
+## `card-defects-1`: the defects found in the "clean" controls, mapped to the cards (Claude 12-04)
+
+`clean-flags-1` found source-supported defects in 34 clean controls, which are card drafts as they stand. For each
+(a) finding: the card and line, the defect class (wrong value, dropped qualifier, outdated step, unsafe in the field,
+wrong population, missing step), the governing source passage (newest kit source, file page, quote), and whether a
+current source in the library (`docs/kb-research/library/manifest.json`) supersedes the card's own source. A report
+for Claude only: read-only on cards, no card text written, nothing approved.
