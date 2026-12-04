@@ -1,5 +1,14 @@
 # Lane A queue: Gradle, adb and the emulator (Session 1, `Bastion-chatgpt`)
 
+**NOW (Claude 12-04; owner: "Give me work for ChatGPT"). This line overrides every older NOW, STATUS and ORDER line.**
+Order: (1) `disclaimer-1` (owner 11-30, `disclaimer-1.md`; still not built); (2) **`page-view-1`** (below, new: the
+library's original-page view, library method P4); (3) `radio-wrong-s24-1`; (4) `log-privacy-1`; (5) `gps-off-1`;
+(6) `one-message-1`; (7) `wipe-2`; (8) `mesh-auth-1`; (9) `harden-1` (specs below). Built by Claude, skip:
+`pod-client-1`, `maplibre-spike-1`, `nav-home-1`. Before each task read the code on origin: where part of it is
+already built, build only what is missing and say so. **The S24+ (<S24-serial>) is receiving the library over USB
+until about 12-05: never run `adb` against it; use the emulator** (pass its `emulator-NNNN` serial with `-s`). Branch each task from
+`origin/claude/hello-e9r4rq`; never push or merge; one commit per unit; short reports; check in with `checkin.py`.
+
 **STATUS (Claude 11-30 22:20): ACTIVE, one of two ChatGPT channels** (owner: ChatGPT hit its 5-hour limit; Lanes C, D and E are retired). You are the only lane that runs Gradle, `adb` or the emulator. Next, in order: **`disclaimer-1`** (owner 11-30, spec and the owner's verbatim legal text in `disclaimer-1.md`; never edit that text) → **`radio-wrong-s24-1`** (below) → `gps-off-1` → `log-privacy-1` → `mesh-auth-1` + `one-message-1` → `maplibre-spike-1` → `pod-client-1` → `wipe-2` → `harden-1` (specs below). Branch each from `origin/claude/hello-e9r4rq`; never push or merge. **Save tokens:** short reports, no restating specs, one commit per unit. This line overrides the ORDER NOW line where they differ. **Claude 12-01: `nav-home-1` is done by Claude** (owner: "You do it make it s-tier"): Home is field first, BASTION's settings are behind the top-right gear (`ui/SettingsScreen.kt`), Android's are "Phone settings" there. Branch `disclaimer-1` from the new head: its gate goes in `BastionApp` before the Scaffold, and **Legal goes in Settings → About** (not Home). Compose UI tests are available now (12-01: `ui-test-junit4`, Espresso 3.7.0; example `androidTest/.../ui/HomeUiTest.kt`): disclaimer-1 adds its own. **Offload rule (owner 11-30: "divert more to the GPU and NPU"; ChatGPT runs at low effort):** use this session only for what needs a strong model: writing code, judgement, hostile review, research and reports. Anything that is many model calls or long compute (relevance-label drafts, embedding or re-rank scoring, paraphrase or question generation, training or calibration sweeps, local reviews, tile builds, long evals) must not run in your shell: commit a resumable command (one item per step, skips finished items, writes to one output folder) and say "queue: <command>" in your report; Claude puts it on the GPU queue (LLM jobs: llama.cpp on the Arc) or the NPU queue (OpenVINO: embeddings, cross-encoders, small models). Take the next task while it runs; read the results when Claude reports them done. For you: device and emulator evals that run for hours (`CheckedAnswerEvalTest`, `RadioCardEvalTest`) run unattended with `am instrument` in the background; don't watch them turn by turn.
 
 **Before every task: `git fetch origin` and read this file from origin (`git show origin/claude/hello-e9r4rq:docs/chatgpt-tasks/lane-a-queue.md`). Claude updates it.**
@@ -684,3 +693,21 @@ And the test passed anyway: `RadioCardEvalTest` checks `wrong == 0` only in `cod
    of `dangerous-animals-encounter`). Tune only on `radio-questions.json`; never look at or tune on the holdout.
 4. Report right/menu/not-covered before and after on both corpora (JVM; emulator). Claude re-runs it on the S24+.
 
+## `page-view-1`: open the original PDF page with the passage highlighted (library method P4, Claude 12-04)
+
+Library method, design 5: a result opens the **original page**, drawn by Android's `android.graphics.pdf.PdfRenderer`
+(no new dependency), with the passage's boxes highlighted **only if the file's SHA-256 matches the pack's**; otherwise
+the page opens with no highlight and says "This copy differs from the indexed one; highlight off". Today BASTION has
+no page view (it shows extracted text), so this is new.
+- Input: `PageTarget(path, sha256, page, boxes)`. `page` is the 1-based page of the file; each box is
+  `[page, l, t, r, b]` in PDF points with the origin at the **bottom left** (Docling's `BOTTOMLEFT`, which Lane B's
+  pack writer keeps). Convert with the page's height; a box may sit on the next page (a passage that runs over).
+- Hash off the main thread with progress and cancel; cache the verified hash by (path, size, modified time) so a
+  2,000-page PDF is hashed once, not on every open.
+- Render at screen density into a pooled bitmap; pinch zoom and pan; previous/next page; keep memory bounded (one
+  page plus neighbours; `PdfRenderer` allows one open page at a time). Show the printed page number when known.
+- Wire it from the Library reader for kit PDFs with a "Show original page" action (page from the passage's existing
+  page data if it has one; otherwise page 1). The search results are not changed in this task.
+- Tests: JVM test for the coordinate conversion (bottom-left points to top-left pixels, rotated pages too);
+  instrumented test that opens a 3-page fixture PDF, matches and mismatches the hash, and checks the highlight state.
+  `RetrievalEvalTest` 13/13 and `ZimRetrievalEvalTest` 14/14 unchanged. Report what was tested on the emulator.
