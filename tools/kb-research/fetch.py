@@ -17,7 +17,7 @@ Reviewed corrections in docs/kb-research/library/overrides.json come before the 
 
     python tools/kb-research/fetch.py [--limit N] [--only ID,ID] [--max-mb 2000] [--verify-all] [--prune]
 """
-import hashlib, json, re, sys, threading, time, urllib.error, urllib.parse, urllib.request, zipfile
+import hashlib, json, re, ssl, sys, threading, time, urllib.error, urllib.parse, urllib.request, zipfile
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date
@@ -30,6 +30,21 @@ MANIFEST = KB / "library" / "manifest.json"
 UA = "BASTION-library-fetch/1.0 (offline reference kit; one request at a time per host)"
 EXT = (".pdf", ".epub", ".zip", ".csv", ".7z", ".txt", ".tar.gz", ".gz")
 HOST_GAP = 2.0  # seconds between requests to the same host
+
+# Hosts whose chain Python cannot build from the Windows store (2026-12-04): armypubs.army.mil's edge at
+# 214.48.244.62 sends no intermediate (browsers fetch it from the certificate's AIA address; Python does not), and
+# Windows holds DigiCert Global Root G2 only after something asks for it. Such a host is verified against its CA's own
+# certificates alone, full verification and host name check kept: the intermediate from DigiCert's AIA address
+# (SHA-256 95:88:EF:74…F6:14, the same bytes the publisher's other edges send) and the root from Mozilla's bundle
+# (SHA-256 CB3CCBB7…AB1CB5F, DigiCert's published fingerprint). Mixing them into the Windows store fails: OpenSSL
+# then builds the chain through another certificate in that store with the same name.
+CERTS = Path(__file__).resolve().parent / "certs"
+HOST_CAS = {"armypubs.army.mil": ["DigiCertGlobalRootG2.pem", "DigiCertEVRSACAG2.pem"]}
+TLS = {}
+for _host, _pems in HOST_CAS.items():
+    TLS[_host] = ssl.create_default_context(cafile=str(CERTS / _pems[0]))
+    for _pem in _pems[1:]:
+        TLS[_host].load_verify_locations(cafile=str(CERTS / _pem))
 
 PDF_LOCK = threading.Lock()
 host_lock = defaultdict(threading.Lock)
@@ -192,7 +207,7 @@ def fetch(url):
         # Some publishers put spaces in file names (Army: "ARN17834_ATP 4-02x2 FINAL WEB.pdf"): escape them.
         req = urllib.request.Request(urllib.parse.quote(url, safe=":/?&=%#+,;@!$'()*~"), headers={"User-Agent": UA})
         try:
-            with urllib.request.urlopen(req, timeout=600) as r:
+            with urllib.request.urlopen(req, timeout=600, context=TLS.get(host)) as r:
                 return r.read(), r.headers.get("Content-Type", ""), None
         except urllib.error.HTTPError as e:
             return None, "", f"HTTP {e.code}"
