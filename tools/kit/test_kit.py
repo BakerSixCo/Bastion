@@ -111,6 +111,10 @@ MEDICAL = {
     "first-aid", "trauma-care", "burns", "wound-care", "eye-injury", "cold-injury", "heat-illness",
     "altitude-illness", "envenomation", "drowning", "infection", "medicines", "obstetrics",
     "cbrn-medical", "triage", "caregiving",
+    # added 12-04 with the new library's register (tools/kb-research/register_read.py NEW_MEDICAL)
+    "clinical-medicine", "military-medicine", "mental-health", "chronic-disease", "pediatrics", "reproductive-health",
+    "rehabilitation", "surgery", "dermatology", "eye-care", "substance-use", "poisoning", "prehospital-care",
+    "public-health", "aerospace-medicine", "diving-medicine", "maritime-medicine", "casualty-evacuation",
 }
 
 
@@ -163,11 +167,18 @@ class RegisterTest(unittest.TestCase):
         docs = HERE / "docs"
         pdftotext = shutil.which("pdftotext")
         checked = 0
+        # New library documents live in library/files/ on the PC; the phone plan maps their phone names there.
+        plan = HERE / "phone-plan.json"
+        library = {item["phone"][len("docs/"):]: HERE / item["pc"]
+                   for item in json.loads(plan.read_text(encoding="utf-8"))["items"]
+                   if item["phone"].startswith("docs/")} if plan.is_file() else {}
         for entry in self.entries:
             printed = entry.get("editionPrinted")
             supersedes = entry.get("supersedes", [])
             number = entry.get("pubNumber")
             source = docs / entry["file"]
+            if not source.is_file() and entry["file"] in library:
+                source = library[entry["file"]]
             if not (printed or supersedes or number) or not source.is_file():
                 continue
             needed = max([10] + [item["page"] for item in supersedes] + ([printed["page"]] if printed else []))

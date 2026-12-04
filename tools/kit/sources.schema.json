@@ -100,7 +100,7 @@
       "additionalProperties": false,
       "required": ["quote", "page"],
       "properties": {
-        "quote": { "type": "string", "pattern": "[Ss]upersed|[Rr]eplaces|revision of" },
+        "quote": { "type": "string", "pattern": "[Ss]upersed|SUPERSED|[Ss]uperced|[Rr]eplac|REPLAC|[Cc]ancel|CANCEL|[Rr]escind|RESCIND|[Oo]bsolete|OBSOLETE|revision of" },
         "page": { "type": "integer", "minimum": 1 }
       }
     },
@@ -121,7 +121,17 @@
           "weather", "radio-regulations", "radio-operations", "electronics", "power-energy",
           "emergency-preparedness", "incident-management", "hazards", "hunting-fishing-rules",
           "trapping", "wildlife", "tools", "building-repair", "vehicles", "textiles-leather",
-          "law-civics", "firearms", "tactical", "tak", "units-measurement"
+          "law-civics", "firearms", "tactical", "tak", "units-measurement",
+          "clinical-medicine", "military-medicine", "mental-health", "chronic-disease", "pediatrics",
+          "reproductive-health", "rehabilitation", "surgery", "dermatology", "eye-care", "substance-use", "poisoning",
+          "prehospital-care", "public-health", "aerospace-medicine", "diving-medicine", "maritime-medicine",
+          "casualty-evacuation", "nutrition", "health-systems", "occupational-safety", "forestry", "woodworking",
+          "metalworking", "museum-collections", "historic-preservation", "history", "civil-engineering", "surveying",
+          "engineering", "education", "library-science", "language-literacy", "mathematics", "physics", "chemistry",
+          "astronomy", "earth-science", "biology", "agriculture", "pest-management", "wildland-fire",
+          "search-and-rescue", "law-enforcement", "military-profession", "logistics", "economics-finance",
+          "statistics", "social-science", "cybersecurity", "camp-management", "water-supply", "aviation",
+          "mountaineering"
           ]
         },
         "class": { "enum": [1, 2, 3] },

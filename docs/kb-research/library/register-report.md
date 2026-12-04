@@ -1,0 +1,56 @@
+# Library register: read from the documents (Claude 12-04)
+
+- Documents on the phone plan (pdf, txt, md): 1660; already in the old kit: 0
+- Registered with quoted evidence: 1615; not registered: 45; unreadable reader lines: 0
+- With audience 940, printed edition 805, publication number 548, supersedes 166, historic 15, edition-printed-differs 67
+- Values dropped because the quote was not on its page: {'subject: quote not on page': 1}
+- Against Lane C's unevidenced entries: {'lane C subjects same': 96, 'lane C entries compared': 882, 'lane C audience same': 284}
+- Areas the readers asked for that the schema lacks: {}
+
+## Not registered
+
+- `PRISM - Primary Response Incident Scene Management - 01 prism-volume-1.pdf`: medical subject, but no audience is stated in its pages or its series
+- `PRISM - Primary Response Incident Scene Management - 02 prism-volume-2.pdf`: medical subject, but no audience is stated in its pages or its series
+- `OSHA QuickCards - 66 PROTECT-YOURSELF-PANDEMIC-RESPIRATORY.pdf`: medical subject, but no audience is stated in its pages or its series
+- `OSHA QuickCards - 73 WEST NILE QUICK CARD.pdf`: medical subject, but no audience is stated in its pages or its series
+- `United States Frequency Allocation Chart (2025).pdf`: no subject with a quote on its page
+- `Clinical Practice Guidelines (CPGs) - 01 CPG Index.pdf`: medical subject, but no audience is stated in its pages or its series
+- `Guidelines for essential trauma care.pdf`: medical subject, but no audience is stated in its pages or its series
+- `Prolonged Care (2025).pdf`: medical subject, but no audience is stated in its pages or its series
+- `Paediatric emergency triage, assessment and treatment - care of (2016).pdf`: medical subject, but no audience is stated in its pages or its series
+- `National Agroforestry Center publications - Agroforestry (1992) - 132 1998fallwinter.pdf`: no subject with a quote on its page (no text layer)
+- `National Agroforestry Center publications - Agroforestry (1992) - 137 1996fall.pdf`: no subject with a quote on its page (no text layer)
+- `National Agroforestry Center publications - Agroforestry (1992) - 138 1996summer.pdf`: no subject with a quote on its page (no text layer)
+- `National Agroforestry Center publications - Agroforestry (1992) - 139 1996winter.pdf`: no subject with a quote on its page (no text layer)
+- `National Agroforestry Center publications - Agroforestry (1992) - 140 1996winterspring.pdf`: no subject with a quote on its page (no text layer)
+- `National Agroforestry Center publications - Agroforestry (1992) - 141 1995summer.pdf`: no subject with a quote on its page (no text layer)
+- `National Agroforestry Center publications - Agroforestry (1992) - 142 1995spring.pdf`: no subject with a quote on its page (no text layer)
+- `National Agroforestry Center publications - Agroforestry (1992) - 143 1995fall.pdf`: no subject with a quote on its page (no text layer)
+- `National Agroforestry Center publications - Agroforestry (1992) - 144 1994fall.pdf`: no subject with a quote on its page (no text layer)
+- `National Agroforestry Center publications - Agroforestry (1992) - 145 1994spring.pdf`: no subject with a quote on its page (no text layer)
+- `National Agroforestry Center publications - Agroforestry (1992) - 146 1994winter.pdf`: no subject with a quote on its page (no text layer)
+- `National Agroforestry Center publications - Agroforestry (1992) - 147 1994summer.pdf`: no subject with a quote on its page (no text layer)
+- `National Agroforestry Center publications - Agroforestry (1992) - 148 1993fall.pdf`: no subject with a quote on its page (no text layer)
+- `National Agroforestry Center publications - Agroforestry (1992) - 149 1993summer.pdf`: no subject with a quote on its page (no text layer)
+- `National Agroforestry Center publications - Agroforestry (1992) - 150 1993winter.pdf`: no subject with a quote on its page (no text layer)
+- `National Agroforestry Center publications - Agroforestry (1992) - 151 1993winterspring.pdf`: no subject with a quote on its page (no text layer)
+- `National Agroforestry Center publications - Agroforestry (1992) - 152 1992fall.pdf`: no subject with a quote on its page (no text layer)
+- `National Agroforestry Center publications - Agroforestry (1992) - 81 wtlse.pdf`: no subject with a quote on its page (no text layer)
+- `Homemaking Handbook for Village Workers in Many Countries (1981).pdf`: no subject with a quote on its page (no text layer)
+- `Guiding Principles on Internal Displacement (1998).pdf`: no subject with a quote on its page (no text layer)
+- `reference/Psychology 2e (2020).pdf`: medical subject, but no audience is stated in its pages or its series
+- `WHO guidelines for malaria.pdf`: medical subject, but no audience is stated in its pages or its series
+- `VA DoD Clinical Practice Guideline - Management of Type 2 (2023) - 03 VADOD-Diabetes-CPG-Quick-Reference-Guide.pdf`: medical subject, but no audience is stated in its pages or its series
+- `Integrated Management of Childhood Illness - Chart booklet (2014).pdf`: medical subject, but no audience is stated in its pages or its series
+- `Mental Health Gap Action Programme guideline for mental, neurological (2023).pdf`: medical subject, but no audience is stated in its pages or its series
+- `Decontamination and reprocessing of medical devices for health-care (2016).pdf`: medical subject, but no audience is stated in its pages or its series
+- `Community-based rehabilitation - CBR guidelines (2010).pdf`: medical subject, but no audience is stated in its pages or its series
+- `reference/Primary Surgery, Volume One - Non-Trauma (2024).pdf`: medical subject, but no audience is stated in its pages or its series
+- `Malaria control in emergencies - field manual (2025).pdf`: medical subject, but no audience is stated in its pages or its series
+- `Classroom Management Idea Book (2008).pdf`: no subject with a quote on its page
+- `Appropriate Community Technology - A Training Manual (1982).pdf`: no subject with a quote on its page (no text layer)
+- `Fences (1988).pdf`: no subject with a quote on its page (no text layer)
+- `Jungle Operations (2020).pdf`: no subject with a quote on its page
+- `Marine Safety with one-page PDF (2012).pdf`: no subject with a quote on its page (no text layer)
+- `NASA Eclipse Web Site; Five Millennium Canon of Solar (2006) - 02 5MCSE-Maps-01.pdf`: no subject with a quote on its page
+- `U.S. Standard Atmosphere, 1976.pdf`: no subject with a quote on its page
