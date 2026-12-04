@@ -1,5 +1,16 @@
 # Lane B queue: search on the PC (Session 2, `Bastion-chatgpt2`)
 
+**NOW (Claude 12-04; owner: "Give me work for ChatGPT"). This line overrides every older NOW, STATUS and ORDER line.**
+The library rebuild (`docs/library-method.md`) comes first. The phone now holds 1,166 PDFs and 133 ZIMs, and Claude's
+Docling run converts every one of those PDFs on the PC (`tools/library/convert.py`, output
+`tools/library/out/docling/<phone name without .pdf>/pNNNN-NNNN.json`, card-quoted documents first, about 3 days on
+the CPU). Order: (1) **`lib-parse-sample-1`**; (2) **`lib-baseline-tree-1`**; (3) **`lib-register-2`**;
+(4) **`lib-issuer-status-1`**; (5) **`lib-overlap-1`** (specs below). Python only; never Gradle, `adb` or the
+emulator. While Docling runs, run nothing CPU-heavy in your shell: commit a resumable command and write
+"queue: <command>" in your report. The blind rule stands (never open round-three keys or `chatgpt/*key*` branches).
+Branch from `origin/claude/hello-e9r4rq`; never push or merge; one commit per unit; short reports; check in with
+`checkin.py`.
+
 **NOW (Claude 12-02 23:00): `kb-research-1`, spec `kb-research-1.md` (brief `docs/kb-research/BRIEF.md`).** Owner: "toss it at ChatGPT too and compare results": research what BASTION's knowledge base should hold, from a backpacking trip to rebuilding after an extinction-level event, and the latest free government source for each topic. Takes priority over everything else in this file; web lookups on government sites are allowed for this task only (see the spec).
 
 **NOW (Claude 12-01 18:00): `app-icon-2`, spec `app-icon-2.md` (owner: "S-tier and next level for a badass icon").** This replaces the small "redraw the d" revision: a full design pass, 6 directions, 3 shortlisted with preview sheets, the owner picks, then the icon family (launcher, themed, notification, 512 px). Then `idle_wait.py`.
@@ -531,3 +542,62 @@ machines (ranked 100%). "put splint" pulled an iPhone SIM guide and espresso par
 5. **Judged retrieval set (design audit item 13):** build a set of at least 200 field questions with judged relevant
    passages across the kit ZIMs and documents (never the holdout), and report recall@20 for the first stage and
    nDCG@10 after re-ranking, alongside the pass/fail evals.
+
+## `lib-parse-sample-1`: the parse sample, marked blind (library method P2 measurement, Claude 12-04)
+
+The method requires a sample **fixed before any parser output is looked at**. Docling has already run on part of the
+library, so: never open `tools/library/out/` until your gold file is committed (state the commit in the report).
+1. Selection, as code (`tools/library/parse_sample.py`, fixed seed): 60 pages from the PDFs in
+   `tools/kit/phone-plan.json` (`docs/...` items; the PC file is `tools/kit/` + `pc`), stratified by family: Army and
+   military, JTS guidelines, WHO, FEMA, CDC/HHS, USDA and extension, NOAA/USCG/navigation, scanned historic (OCR),
+   and at least 10 from the new library. At least 15 pages with a table (dose and timing tables first), 8 with a
+   warning, caution or note box, 10 with three or more heading levels. Read pages with `pdftotext -layout` or a page
+   image, never with a parser's output.
+2. Gold (`tools/library/parse-sample/gold.json`, committed first): per page the file SHA-256, file page and printed
+   page; each passage's heading path as printed (`["Chapter 4 Cold injuries", "Section II Prevention", "4-21.
+   Frostbite"]`); every table as rows of exact cell text; every warning/caution/note box's full text.
+3. Section schema (`docs/library-pack-format.md`, v0, for Claude's review): one record per passage with `doc`
+   (phone name), `sha256`, `path` (heading list), `kind` (prose, table, list, warning), `text`, `pages`, `printed`,
+   `boxes` (`[page, l, t, r, b]`, PDF points, origin bottom left, as Docling writes them), `ocr` (bool). Lane A's
+   `page-view-1` reads the boxes exactly like this.
+4. Scorer (`tools/library/score_parse.py`): a parser's sections against the gold. Pass, as the method states: every
+   dose and table cell exact; heading path right on at least 95% of passages; no table or warning box split. Exit 1
+   on fail. Then write the Docling adapter (DoclingDocument JSON → section schema) and score Docling.
+
+## `lib-baseline-tree-1`: the tree with nothing new, scored against Docling (Claude 12-04)
+
+The method's baseline: outline and page labels with the pinned `pypdf` that `tools/kit/kit.py` already uses; words and
+boxes with `pdftotext -bbox-layout` (poppler, on the PC); headings from the publisher's numbering (Chapter, Section,
+paragraph numbers such as 4-21). Write `tools/library/baseline_tree.py` emitting the same section schema, score it on
+the sample, and report which source wins for each part (heading path, tables, boxes, reading order). The final tree
+takes each part from the winner. The full run over 1,166 PDFs is a "queue:" command, resumable per document.
+
+## `lib-register-2`: the source register for the new library (library method P1, Claude 12-04)
+
+`tools/kit/sources.json` (checked by `tools/kit/test_kit.py`) has 310 entries, all from the old kit. Add one entry per
+phone-plan document that has none, in the same schema, **read from the document itself** (title page, foreword,
+change page): `pubNumber`, `editionPrinted` (text and page), `supersedes` (quoted, with page), `audience` (lay,
+trained, clinician, official), `subjects` with authority class 1/2/3 as the method defines. Publisher, title, URL
+and SHA-256 come from `docs/kb-research/library/manifest.json`. Order: documents the cards quote, then medical, then
+the rest; 100 entries per commit; `test_kit.py` must pass on every commit. Never guess a date or a supersedes line:
+leave it out and list the document as "not stated".
+
+## `lib-issuer-status-1`: issuer status of each document (library method P1b, Claude 12-04)
+
+A document is current because its issuer says so. For each document whose issuer keeps an index (Army Publishing
+Directorate, Navy/USMC, USCG directives, FEMA library, CDC Stacks, EPA, NOAA, USDA, NPS…), record from the issuer's own
+index: `current`, `superseded` (by what, quoted), `rescinded`, or `not listed`, with the index URL and the date
+checked, in `docs/kb-research/library/issuer-status.json`. Read-only page reads with an honest User-Agent; download no
+files; a site that refuses scripts (403, bot check) goes on a "browser" list for Claude's browser pane, never worked
+around. Same order as `lib-register-2`. A `superseded` result never removes anything: Claude reviews it, and the owner
+decides any new edition.
+
+## `lib-overlap-1`: the overlap map and labels (library method P3, Claude 12-04)
+
+After (1) and (2) say which output to trust: group sections that answer the same question across sources (shared key
+terms plus embedding similarity; embeddings are an NPU "queue:" command), and label each section by the method's rules:
+`see-also` (machine), `current` / `older-guidance` (register rules: audience and setting, then class, then date;
+review-due never wins on class alone), `only-source`, `historic`. On medical sections `older-guidance` stays a neutral
+see-also until reviewed: write the review list, not the banner. Test: every conflict in the cards' `conflict` notes
+(`tools/knowledge/cards/*.json`; the method counts 33) lands in one group. Output `tools/library/out/overlap.json`
+(generated, not committed) plus a committed report with the counts and every miss.
