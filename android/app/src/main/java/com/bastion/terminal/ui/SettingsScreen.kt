@@ -172,6 +172,7 @@ fun SettingsScreen(onClose: () -> Unit) {
 
             Section("About")
             AboutCard()
+            DisclaimerLegal()
         }
     }
 }
