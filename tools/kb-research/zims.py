@@ -36,6 +36,11 @@ WANT = [
     ("ready.gov_en_all_2026-10.zim", "zimit", ["F0321"]),
     ("beready.campaign.gov.uk_en_all_2026-11a.zim", "zimit", ["F0323"]),
 ]
+# The plan's ZIMs already current in tools/kit/ (not downloaded again; coverage.py counts them as the new library's)
+KEPT_IN_KIT = ["appropedia_en_all_maxi_2026-02.zim", "energypedia_en_all_nopic_2026-06.zim", "ifixit_en_all_2025-12.zim",
+               "medlineplus.gov_en_all_2025-01.zim", "nhs.uk_en_medicines_2026-09b.zim", "wwwnc.cdc.gov_en_all_2024-11.zim",
+               "wikipedia_en_medicine_nopic_2026-10.zim", "wiktionary_en_all_nopic_2026-11.zim",
+               "wikivoyage_en_all_maxi_2026-09.zim"]
 OSE = ("osewiki_en_all_2019-08.zim", "https://archive.org/download/osewiki_en_all_2019-08/",
        ["GF-open-source-ecology-wiki"])
 ZIM_MAGIC = (72173914).to_bytes(4, "little")  # 0x044D495A, the first four bytes of every ZIM file
