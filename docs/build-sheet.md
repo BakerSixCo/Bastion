@@ -137,6 +137,13 @@ CC BY-NC-ND, and PhET became CC BY-NC on 2026-03-29 (PhET counts institutional d
 commercial). Fine while BASTION is free and not sold (GPL-3.0, owner 11-22); they would have to come out of any kit
 that is sold. Card text adapted from a ShareAlike source carries that source's licence.
 
+**Non-commercial library sources (2026-12-04, `findings-overrides-1`):** WHO's current guidelines and charts are
+CC BY-NC-SA 3.0 IGO (F0120 malaria guidelines, F0197 growth-standard charts), FAO's INFOODS databases and guides are
+non-commercial (F0522), and the WEDC latrine guides carry WEDC's free-copy permission (non-commercial, credited).
+Borden Institute books (F0015, F0016, F0025, F0032, F0397) keep their copyrighted figures all rights reserved: check
+them before a pack is shared between phones. Pre-2016 WHO books whose imprint reserves all rights are left out even
+where WHO's repository page shows a CC licence (F0191, as F0110, F0204, F0223), until WHO confirms.
+
 ## Owner decisions, 2026-11-22 (asked one by one)
 
 | # | Decision | Answer |

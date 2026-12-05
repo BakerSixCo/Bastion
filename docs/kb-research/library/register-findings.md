@@ -79,3 +79,31 @@ with no changes since, and *Facility Sanitation Controls and Inspections* (1 Mar
 language update. The register records the printed edition, which is right, but a currency label must not let such a
 date win on recency. Next: the P3 labels use the content date where a document says its content is unchanged from an
 earlier edition (Lane B, `lib-overlap-2`).
+
+## What was done (Claude 12-04, `findings-overrides-1`)
+
+Three Claude readers found each publication's official file and opened it to confirm the title and edition; Claude
+reviewed every draft and wrote the result to `overrides.json` (each entry's `why` cites the publisher's page). Sites
+that refuse scripts were not worked around.
+
+- **Every work now listed:** F0644, F0368 (Lifelines Toolkit v2.1 of July 2023 replaces 2.0), F0375 (PMS 425 and
+  425-1 as web pages), F1029, F0873, F0878, F0880 (DOE marks both volumes "Archive", no replacement), F0279 (all 18
+  AFPMB profiles), WEDC latrine guides 22-29, F0234 (CDC pages plus the 6th-edition manual), F0380, the Container
+  Tree Nursery Manual (all seven volumes), FSH 6709.11 (zero code and chapters 10-70), F0566, F0568, F0598 (the 2007
+  Wetland Trail edition replaces 2001), F0604, F0101, F0442 (FGR 15 as EPA's corrected July 2025 issue), F0546 (with
+  the 2015 Guide to Concrete Repair, which replaces Part 1's chapter 7), F0798 (PDFs only; the cloud chart is two
+  images with no text, and PMS 438 in F0375 covers it).
+- **The right publication:** F0397 (the 2012 Borden volume, 15 files), F0647 (EIA's units page and its conversion
+  factors table), F1030 (IS-244.b is a web course: captured), F0707 (R-35), F0197 (20 WHO charts; the Acta
+  Paediatrica supplement is all rights reserved), F0589 (P-530, 2020), F0522 (FAO's guide links had moved), F0517
+  (the earlier override's "2022 bucket" was a 2019 checklist: only the 1999 guide stays), F0787 (all nine Light List
+  files), F0120 (the September 2026 WHO malaria guidelines).
+- **Kept, named for what they are:** F0370 (the whole Effects of Nuclear Weapons), F0721 (C426, 1940), F0384 (Flood
+  Fight Handbook 2022), F0531 (the 1955 edition, labelled superseded; the 1989 edition has no official online copy),
+  F0304 (the BOAT Manual Vol. I, 2025), F0432 (FM 3-11 alone: TM 3-11.32 is behind an Army login).
+- **Left out:** F0342 and F0422 (pre-decisional drafts, no final exists), F0684 and F0191 and the UAF berry sheets
+  (all rights reserved), F0168's qualification standard and F0139's blank form (wrong publications), F1014's second
+  copy of Appendix A.
+- **Still open:** F0699 Blueprint Reading part 2 and F0139, F0168, F0384's pamphlet, F0304's handbook (browser pane
+  or no public copy); the 1989 F0531 edition (NAL or HathiTrust); permission requests (WHO for F0191, UAF for the
+  berry sheets) if wanted.
