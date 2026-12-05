@@ -7,7 +7,9 @@ from pathlib import Path
 import random
 from itertools import combinations
 
-SEED = 2026120503
+SEED = 2026120504
+HOLDOUT_SIZE = 20
+HOLDOUT_TOPICS = 4
 
 
 def leakage_keys(row):
@@ -42,14 +44,22 @@ def partition(rows, seed):
     components.sort(key=lambda pair: min(row["id"] for row in pair[1]))
     random.Random(seed).shuffle(components)
 
-    # Pick the attainable size closest to one quarter, with the seeded order breaking ties.
-    candidates = {0: ()}
-    for index, (_, members) in enumerate(components):
-        for count, selected in list(candidates.items()):
-            candidates.setdefault(count + len(members), (*selected, index))
-    target = len(rows) / 4
-    count = min((n for n in candidates if 0 < n < len(rows)), key=lambda n: (abs(n-target), n))
-    held = set(candidates[count])
+    # Keep a component in tuning if any of its cases lacks an older comparator.
+    eligible = [(i, members) for i, (_, members) in enumerate(components)
+                if all(row["must_not_rank_above"] for row in members)]
+    target = min(HOLDOUT_SIZE, sum(len(members) for _, members in eligible))
+    required_topics = min(HOLDOUT_TOPICS, len({row["group"] for _, members in eligible for row in members}))
+    candidates = {(0, 0): ()}
+    for index, members in eligible:
+        topics = len({row["group"] for row in members})
+        for (count, topic_count), selected in list(candidates.items()):
+            key = count + len(members), topic_count + topics
+            candidates.setdefault(key, (*selected, index))
+    choices = [(count, n) for count, n in candidates
+               if target <= count < len(rows) and n >= required_topics]
+    if not choices:
+        raise ValueError("No eligible, isolated holdout meets the frozen size and topic target")
+    held = set(candidates[min(choices, key=lambda item: (item[0], -item[1]))])
     batches = [
         [row for index, (_, members) in enumerate(components) if (index in held) == holdout
          for row in members]
