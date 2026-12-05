@@ -200,3 +200,8 @@ Newest first. Three lines per cycle: health, actions, needs owner.
 - Health: lanes idle since 13:15 (ChatGPT 5-hour limit); window full again, weekly 63% left to Thu 12-10 00:38 (94% this morning, so ~2 days at today's pace).
 - Actions: BUDGET line in A, B, D (PRIORITY list only, then idle); Lane C off, its redbook.py committed as eb40198f (chatgpt/redbook-extract-1-wip); findings-overrides-1 moved to Claude.
 - Next: Claude drafts and fetches findings-overrides-1; review A/B/D commits as they land; if weekly falls below 40% before Tue, move currency-review-1 to Claude.
+
+## 12-04 22:30
+- Owner: "Prioritize please" (100% of the 5-hour window left). The window is used, on priority work only.
+- A: wrong radio card, mesh auth, log privacy, then page view and hardening. B: lib-overlap-2. C (back on): lib-headings-2, moved from B to run in parallel. D: currency-review-1, then currency-eval-1. Claude: findings-overrides-1.
+- Next: review each lane commit as it lands; watch the weekly (63% at 22:00).
