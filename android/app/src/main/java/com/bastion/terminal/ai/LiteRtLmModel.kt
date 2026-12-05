@@ -82,7 +82,7 @@ class LiteRtLmModel(
                 runCatching { e?.close() }
                 lastError = t
                 if (b == ModelBackend.GPU) fallbackReason = t.message?.lineSequence()?.firstOrNull()?.take(160) ?: t.javaClass.simpleName
-                android.util.Log.w("BastionAI", "backend $b failed: ${t.message}")
+                SearchDiagnostics.detail(SearchEvent.ASK) { "backend $b failed: ${t.message}" }
                 continue
             }
             engine = e
