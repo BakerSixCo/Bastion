@@ -1,0 +1,5024 @@
+{
+ "sites": {
+  "aa.usno.navy.mil": {
+   "seeds": [
+    {
+     "id": "F0762",
+     "url": "https://aa.usno.navy.mil/data/index",
+     "scope": "site",
+     "fmt": "HTML web service (API documented at /da…",
+     "title": "Celestial Navigation Data for Assumed Position and Time; Navigational Star Chart"
+    },
+    {
+     "id": "F0769",
+     "url": "https://aa.usno.navy.mil/data/index",
+     "scope": "site",
+     "fmt": "HTML web service (API at /data/api)",
+     "title": "Data Services: Sun and Moon rise/set tables for a year, moon phases, Earth's seasons, Julian date converter, eclipses"
+    },
+    {
+     "id": "F0826",
+     "url": "https://aa.usno.navy.mil/publications/index",
+     "scope": "site",
+     "fmt": "Web tools; annual almanacs",
+     "title": "USNO Data Services and Publications (Astronomical Almanac, Nautical Almanac, Air Almanac, Astronomical Phenomena)"
+    }
+   ],
+   "name": "bastion-web_aa.usno.navy.mil",
+   "exit": 0,
+   "minutes": 7.8,
+   "captured": "2026-12-03",
+   "crawled": 248,
+   "total": 248,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 1200,
+   "zim": "bastion-web_aa.usno.navy.mil_2026-12.zim",
+   "bytes": 467571937,
+   "sha256": "30eb00cb1da194676fac9ecfd25e5e2afa6a8f4cc1c9c17aa3336fb2fee3140c",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "afdc.energy.gov": {
+   "seeds": [
+    {
+     "id": "F0774",
+     "url": "https://afdc.energy.gov/fuels",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Alternative Fuels Data Center: Fuels (biodiesel, ethanol, propane, natural gas, renewable diesel, hydrogen, electricity)"
+    }
+   ],
+   "name": "bastion-web_afdc.energy.gov",
+   "exclude": [
+    {
+     "url": "https://afdc.energy.gov/files/u/publication/renewable_diesel_ups.pdf",
+     "lost": 313,
+     "title": "Economy and Emissions Impacts from Solazyme Fuel in UPS Delivery Vehicles - Kenneth Kelly and Adam Ragatz - To improve understanding of the potential fuel economy and emissions impacts from switching a fleet of vehicles from conventional petroleum diesel to synthetic renewable diesel, the National R"
+    }
+   ],
+   "exit": 0,
+   "minutes": 4.3,
+   "captured": "2026-12-03",
+   "crawled": 108,
+   "total": 108,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_afdc.energy.gov_2026-12.zim",
+   "bytes": 8743461,
+   "sha256": "b19046a15437301ae786faa509f29bef64c800a5dae2f8e71084de03bd3b9c25",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "archive.cdc.gov": {
+   "seeds": [
+    {
+     "id": "F0245",
+     "url": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/index.html",
+     "scope": "page",
+     "fmt": "PDF",
+     "title": "Principles of Epidemiology in Public Health Practice, Third Edition: An Introduction to Applied Epidemiology and Biostat"
+    }
+   ],
+   "name": "bastion-web_archive.cdc.gov",
+   "exit": 0,
+   "minutes": 0.5,
+   "captured": "2026-12-03",
+   "crawled": 2,
+   "total": 2,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_archive.cdc.gov_2026-12.zim",
+   "bytes": 7036027,
+   "sha256": "9a9ae9ae0c5a13dbdab58e56b4d590076ced53ba1b96b77ad97a184dbb54899a",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "archive.epa.gov": {
+   "seeds": [
+    {
+     "id": "F0841",
+     "url": "https://archive.epa.gov/water/archive/web/html/stream_index.html",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Volunteer Stream Monitoring: A Methods Manual"
+    }
+   ],
+   "name": "bastion-web_archive.epa.gov",
+   "exit": 0,
+   "minutes": 2.0,
+   "captured": "2026-12-03",
+   "crawled": 60,
+   "total": 60,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_archive.epa.gov_2026-12.zim",
+   "bytes": 603721,
+   "sha256": "e3c2290878f18c1e5b6cc428f0edead6b133dcd32b8b26135bf435ab8b5b842b",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "armypubs.army.mil": {
+   "seeds": [
+    {
+     "id": "F0154",
+     "url": "https://armypubs.army.mil/ProductMaps/PubForm/TC.aspx",
+     "scope": "page",
+     "fmt": "PDF",
+     "title": "Dental Specialist"
+    },
+    {
+     "id": "F0174",
+     "url": "https://armypubs.army.mil/ProductMaps/PubForm/TC.aspx",
+     "scope": "page",
+     "fmt": "PDF",
+     "title": "Sterile Processing Department"
+    },
+    {
+     "id": "F0631",
+     "url": "https://armypubs.army.mil/ProductMaps/PubForm/TC.aspx",
+     "scope": "page",
+     "fmt": "PDF",
+     "title": "Marine Electricity"
+    },
+    {
+     "id": "F0961",
+     "url": "https://armypubs.army.mil/ProductMaps/PubForm/FM.aspx",
+     "scope": "page",
+     "fmt": "PDF",
+     "title": "Detainee Operations"
+    },
+    {
+     "id": "F0970",
+     "url": "https://armypubs.army.mil/ProductMaps/PubForm/ATP.aspx",
+     "scope": "page",
+     "fmt": "PDF",
+     "title": "Physical Security (published with Change 1)"
+    },
+    {
+     "id": "F0971",
+     "url": "https://armypubs.army.mil/ProductMaps/PubForm/ATP.aspx",
+     "scope": "page",
+     "fmt": "PDF",
+     "title": "Survivability Operations (MCTP 3-34C)"
+    }
+   ],
+   "name": "bastion-web_armypubs.army.mil",
+   "exit": 0,
+   "minutes": 0.5,
+   "captured": "2026-12-03",
+   "crawled": 7,
+   "total": 7,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 2400,
+   "zim": "bastion-web_armypubs.army.mil_2026-12.zim",
+   "bytes": 44499941,
+   "sha256": "6ead0d31e453aaee548ae121e0b8ca23f79f10460f880e2c5a6dd22c8d55229d",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "bensguide.gpo.gov": {
+   "seeds": [
+    {
+     "id": "F0916",
+     "url": "https://bensguide.gpo.gov/",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Ben's Guide to the U.S. Government"
+    }
+   ],
+   "name": "bastion-web_bensguide.gpo.gov",
+   "exit": 0,
+   "minutes": 7.5,
+   "captured": "2026-12-03",
+   "crawled": 194,
+   "total": 194,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_bensguide.gpo.gov_2026-12.zim",
+   "bytes": 20182511,
+   "sha256": "17dac2c759ca16bdb8df4379eced9a6b1e7cb59e5c5c7920633af869080733ad",
+   "zimCheck": "ok",
+   "offsite": {
+    "www.w3.org": 1
+   }
+  },
+  "cameochemicals.noaa.gov": {
+   "seeds": [
+    {
+     "id": "F0414",
+     "url": "https://cameochemicals.noaa.gov/",
+     "scope": "site",
+     "fmt": "HTML site / app",
+     "title": "CAMEO Chemicals"
+    }
+   ],
+   "name": "bastion-web_cameochemicals.noaa.gov",
+   "exit": 0,
+   "minutes": 7.0,
+   "captured": "2026-12-03",
+   "crawled": 215,
+   "total": 215,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_cameochemicals.noaa.gov_2026-12.zim",
+   "bytes": 16082765,
+   "sha256": "acb97810169f2a16bd48aad1cea9c8e16de69112ef9642100d2a258dd358e1ee",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "cfaes.osu.edu": {
+   "seeds": [
+    {
+     "id": "GF-osu-plpath-gen-11-wild-mushrooms",
+     "url": "https://cfaes.osu.edu/fact-sheet/wild-mushrooms",
+     "scope": "page",
+     "fmt": "Web page",
+     "title": "Wild Mushrooms"
+    }
+   ],
+   "name": "bastion-web_cfaes.osu.edu",
+   "exit": 0,
+   "minutes": 1.0,
+   "captured": "2026-12-03",
+   "crawled": 1,
+   "total": 1,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_cfaes.osu.edu_2026-12.zim",
+   "bytes": 5418902,
+   "sha256": "82e7fcbe22d7aa2424244f08a064ec75f199fe3d728120126cd946c04ab0e290",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "chemm.hhs.gov": {
+   "seeds": [
+    {
+     "id": "F0412",
+     "url": "https://chemm.hhs.gov/",
+     "scope": "site",
+     "fmt": "HTML site (installable offline web app)",
+     "title": "Chemical Hazards Emergency Medical Management (CHEMM)"
+    },
+    {
+     "id": "F0440",
+     "url": "https://chemm.hhs.gov/",
+     "scope": "site",
+     "fmt": "HTML site (installable)",
+     "title": "CHEMM (Chemical Hazards Emergency Medical Management) - installable offline copy"
+    }
+   ],
+   "name": "bastion-web_chemm.hhs.gov",
+   "exit": 0,
+   "minutes": 4.0,
+   "captured": "2026-12-03",
+   "crawled": 85,
+   "total": 85,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 800,
+   "zim": "bastion-web_chemm.hhs.gov_2026-12.zim",
+   "bytes": 63507624,
+   "sha256": "327780677dd40c9db4d075a75391fec233463f245beadf62c9698692773f6623",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "clinicalinfo.hiv.gov": {
+   "seeds": [
+    {
+     "id": "F0122",
+     "url": "https://clinicalinfo.hiv.gov/en/guidelines",
+     "scope": "page",
+     "fmt": "PDF",
+     "title": "HHS HIV/AIDS Clinical Guidelines (adult/adolescent ARV, opportunistic infections, perinatal, pediatric)"
+    }
+   ],
+   "name": "bastion-web_clinicalinfo.hiv.gov",
+   "exit": 0,
+   "minutes": 1.5,
+   "captured": "2026-12-03",
+   "crawled": 30,
+   "total": 30,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": true,
+   "pageLimit": 30,
+   "zim": "bastion-web_clinicalinfo.hiv.gov_2026-12.zim",
+   "bytes": 12520997,
+   "sha256": "299cbd647745401676268d694845369a974f64035ac387ecfccd6b58523596df",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "constitution.congress.gov": {
+   "seeds": [
+    {
+     "id": "C0053",
+     "url": "https://constitution.congress.gov/",
+     "scope": "page",
+     "fmt": "HTML",
+     "title": "Constitution Annotated"
+    }
+   ],
+   "name": "bastion-web_constitution.congress.gov",
+   "exit": 0,
+   "minutes": 0.3,
+   "captured": "2026-12-03",
+   "crawled": 2,
+   "total": 2,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_constitution.congress.gov_2026-12.zim",
+   "bytes": 3606739,
+   "sha256": "c8398ccd43f257fa936f80119f08f1db8cf99416688bacbf6d26d486a5c86adf",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "content.ces.ncsu.edu": {
+   "seeds": [
+    {
+     "id": "F0456",
+     "url": "https://content.ces.ncsu.edu/extension-gardener-handbook",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "North Carolina Extension Gardener Handbook"
+    }
+   ],
+   "name": "bastion-web_content.ces.ncsu.edu",
+   "exit": 0,
+   "minutes": 4.6,
+   "captured": "2026-12-03",
+   "crawled": 98,
+   "total": 98,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_content.ces.ncsu.edu_2026-12.zim",
+   "bytes": 116162897,
+   "sha256": "1a257200796fe102bbe2387b59dfbd21a072113b0240dabbd0af98be28dfc447",
+   "zimCheck": "ok",
+   "offsite": {
+    "challenges.cloudflare.com": 1
+   }
+  },
+  "dlmf.nist.gov": {
+   "seeds": [
+    {
+     "id": "F0867",
+     "url": "https://dlmf.nist.gov/",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "NIST Digital Library of Mathematical Functions (DLMF)"
+    }
+   ],
+   "name": "bastion-web_dlmf.nist.gov",
+   "exit": 0,
+   "minutes": 15.0,
+   "captured": "2026-12-03",
+   "crawled": 400,
+   "total": 400,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": true,
+   "pageLimit": 400,
+   "zim": "bastion-web_dlmf.nist.gov_2026-12.zim",
+   "bytes": 41805617,
+   "sha256": "101f4fe137737b2eb9b552552d6c1cb6c510f550a02a53314c7f657b3a2f2b33",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "eclipse.gsfc.nasa.gov": {
+   "seeds": [
+    {
+     "id": "F0909",
+     "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SEcatalog.html",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Five Millennium Catalog of Solar Eclipses: -1999 to +3000"
+    }
+   ],
+   "name": "bastion-web_eclipse.gsfc.nasa.gov",
+   "exit": 0,
+   "minutes": 2.8,
+   "captured": "2026-12-03",
+   "crawled": 65,
+   "total": 65,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_eclipse.gsfc.nasa.gov_2026-12.zim",
+   "bytes": 1797348,
+   "sha256": "e67adaa9207e161f208e55948afef3eada497daeba4e28e3bcb241f757291d25",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "emergency.unhcr.org": {
+   "seeds": [
+    {
+     "id": "F0593",
+     "url": "https://emergency.unhcr.org/emergency-assistance/shelter-camp-and-settlement/shelter-and-housing/emergency-shelter-solutions-and-standards",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "UNHCR Emergency Handbook: Emergency Shelter Solutions and Standards; with the UNHCR Shelter Design Catalogue"
+    }
+   ],
+   "name": "bastion-web_emergency.unhcr.org",
+   "exit": 0,
+   "minutes": 1.0,
+   "captured": "2026-12-03",
+   "crawled": 7,
+   "total": 7,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_emergency.unhcr.org_2026-12.zim",
+   "bytes": 99026500,
+   "sha256": "0804dee7fc217d2be443d744340b285a42b417e87b4e691c2e9bb90ff92b908d",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "extension.missouri.edu": {
+   "seeds": [
+    {
+     "id": "F0483",
+     "url": "https://extension.missouri.edu/publications/g2208",
+     "scope": "page",
+     "fmt": "HTML page",
+     "title": "Home Slaughtering and Processing of Beef"
+    },
+    {
+     "id": "GF-mu-eq678-petroleum-storage-groundwater",
+     "url": "https://extension.missouri.edu/publications/eq678",
+     "scope": "page",
+     "fmt": "Web page",
+     "title": "Reducing the Risk of Groundwater Contamination by Improving Petroleum Product Storage"
+    }
+   ],
+   "name": "bastion-web_extension.missouri.edu",
+   "exit": 0,
+   "minutes": 0.5,
+   "captured": "2026-12-03",
+   "crawled": 2,
+   "total": 2,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 800,
+   "zim": "bastion-web_extension.missouri.edu_2026-12.zim",
+   "bytes": 981666,
+   "sha256": "02f070dbeb5ce13e61bd3812410a29ede2b1341b57d73f049af7b539f08b741b",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "extension.psu.edu": {
+   "seeds": [
+    {
+     "id": "F0290",
+     "url": "https://extension.psu.edu/proper-field-dressing-and-handling-of-wild-game-and-fish",
+     "scope": "page",
+     "fmt": "HTML article (printed copy sold)",
+     "title": "Proper Field Dressing and Handling of Wild Game and Fish"
+    },
+    {
+     "id": "F0474",
+     "url": "https://extension.psu.edu/agricultural-alternatives",
+     "scope": "site",
+     "fmt": "HTML pages",
+     "title": "Agricultural Alternatives series (beef cow-calf, feeding beef cattle, spring lamb, meat goat, dairy goat, small-scale eg"
+    }
+   ],
+   "name": "bastion-web_extension.psu.edu",
+   "exit": 0,
+   "minutes": 1.3,
+   "captured": "2026-12-03",
+   "crawled": 2,
+   "total": 2,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 800,
+   "zim": "bastion-web_extension.psu.edu_2026-12.zim",
+   "bytes": 10268271,
+   "sha256": "f64e7319d1c36f24548b0419d5bc9c239fd8b242e5f31a080518ee06b2b781e5",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "extension.umn.edu": {
+   "seeds": [
+    {
+     "id": "F0460",
+     "url": "https://extension.umn.edu/planting-and-growing-guides/saving-vegetable-seeds",
+     "scope": "page",
+     "fmt": "HTML page",
+     "title": "Saving vegetable seeds"
+    },
+    {
+     "id": "F0493",
+     "url": "https://extension.umn.edu/planting-and-growing-guides/harvesting-and-storing-home-garden-vegetables",
+     "scope": "page",
+     "fmt": "HTML page",
+     "title": "Harvesting and storing home garden vegetables"
+    }
+   ],
+   "name": "bastion-web_extension.umn.edu",
+   "exit": 0,
+   "minutes": 0.5,
+   "captured": "2026-12-03",
+   "crawled": 2,
+   "total": 2,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 800,
+   "zim": "bastion-web_extension.umn.edu_2026-12.zim",
+   "bytes": 2075299,
+   "sha256": "9c71ae5d676556fbefd9f8254a7082a8931bb626a7abd2548e9c1f962240244d",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "geodesy.noaa.gov": {
+   "seeds": [
+    {
+     "id": "F0753",
+     "url": "https://geodesy.noaa.gov/datums/index.shtml",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Datums and Reference Frames"
+    }
+   ],
+   "name": "bastion-web_geodesy.noaa.gov",
+   "exit": 0,
+   "minutes": 0.8,
+   "captured": "2026-12-03",
+   "crawled": 17,
+   "total": 17,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_geodesy.noaa.gov_2026-12.zim",
+   "bytes": 567234,
+   "sha256": "53dec2d9e25d894ec8b69cbc2add9e3de2d28b8ed7a896e0e514da3e189c875f",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "gml.noaa.gov": {
+   "seeds": [
+    {
+     "id": "F0771",
+     "url": "https://gml.noaa.gov/grad/solcalc/",
+     "scope": "site",
+     "fmt": "HTML tool + spreadsheets",
+     "title": "NOAA Solar Calculator (and solar calculation details / spreadsheets)"
+    }
+   ],
+   "name": "bastion-web_gml.noaa.gov",
+   "exit": 0,
+   "minutes": 0.8,
+   "captured": "2026-12-03",
+   "crawled": 28,
+   "total": 28,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_gml.noaa.gov_2026-12.zim",
+   "bytes": 2539314,
+   "sha256": "6ea0dc23c7c76dfac9845aa335ffbb13f0cb1490a24da786f26a967dc2833fd6",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "guides.loc.gov": {
+   "seeds": [
+    {
+     "id": "F0913",
+     "url": "https://guides.loc.gov/federalist-papers/",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Federalist Papers: Primary Documents in American History (full text of Nos. 1-85)"
+    }
+   ],
+   "name": "bastion-web_guides.loc.gov",
+   "exit": 0,
+   "minutes": 0.8,
+   "captured": "2026-12-03",
+   "crawled": 15,
+   "total": 15,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_guides.loc.gov_2026-12.zim",
+   "bytes": 2074203,
+   "sha256": "8df9a7126d5ab2f8933694b71ca24c624d5e8d9cd2178004b740ae58c9138450",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "heat.gov": {
+   "seeds": [
+    {
+     "id": "F0348",
+     "url": "https://heat.gov/",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Heat.gov (planning and preparing, heat action planning, tools)"
+    }
+   ],
+   "name": "bastion-web_heat.gov",
+   "exit": 0,
+   "minutes": 35.6,
+   "captured": "2026-12-04",
+   "crawled": 366,
+   "total": 366,
+   "failed": 0,
+   "excluded": 1,
+   "limitHit": false,
+   "pageLimit": 400,
+   "skipRx": [
+    "^https?://heat\\.gov/news-events/"
+   ],
+   "previous": {
+    "zim": "bastion-web_heat.gov_2026-12.zim",
+    "bytes": 1050700116,
+    "sha256": "1d203a1f578624dafcdd7b901416958f9bac41764de924d4f7678081e74f27bf",
+    "zimCheck": "ok"
+   },
+   "zim": "bastion-web_heat.gov_2026-12.zim",
+   "bytes": 314491380,
+   "sha256": "1b9b439fb88dacc6e40c0331668041e1d157b70f78d96878af51ed2a30ee07bd",
+   "zimCheck": "ok",
+   "offsite": {
+    "mfr.osf.io": 1
+   }
+  },
+  "history.state.gov": {
+   "seeds": [
+    {
+     "id": "F1016",
+     "url": "https://history.state.gov/milestones",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Milestones in the History of U.S. Foreign Relations"
+    }
+   ],
+   "name": "bastion-web_history.state.gov",
+   "exit": 0,
+   "minutes": 13.5,
+   "captured": "2026-12-03",
+   "crawled": 55,
+   "total": 226,
+   "failed": 171,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_history.state.gov_2026-12.zim",
+   "bytes": 2471887,
+   "sha256": "d6d48295bbbc5ee1c13801460f1d40e47ad88361c584f140d626a1a2f4fea5b5",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "home.nps.gov": {
+   "seeds": [
+    {
+     "id": "C0027",
+     "url": "https://home.nps.gov/articles/gtgemergencyplan.htm",
+     "scope": "page",
+     "fmt": "HTML",
+     "title": "Outdoor Emergency Plan"
+    }
+   ],
+   "name": "bastion-web_home.nps.gov",
+   "exit": 0,
+   "minutes": 0.5,
+   "captured": "2026-12-03",
+   "crawled": 2,
+   "total": 2,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_home.nps.gov_2026-12.zim",
+   "bytes": 3398087,
+   "sha256": "13b96dd916a74bc2c01d96873966303287154f85637e8559ea91f20988e79847",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "ipm.ucanr.edu": {
+   "seeds": [
+    {
+     "id": "F0462",
+     "url": "https://ipm.ucanr.edu/",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "UC IPM: Home, Garden, Turf and Landscape Pests; Agriculture Pest Management Guidelines; Natural Enemies Gallery; Weed Ga"
+    }
+   ],
+   "name": "bastion-web_ipm.ucanr.edu",
+   "exit": 0,
+   "minutes": 13.3,
+   "captured": "2026-12-03",
+   "crawled": 400,
+   "total": 400,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": true,
+   "pageLimit": 400,
+   "zim": "bastion-web_ipm.ucanr.edu_2026-12.zim",
+   "bytes": 101130441,
+   "sha256": "bbba0f5f0213d8de22b66f279b3e38fa409e6bd446be4615ddb06955ef943753",
+   "zimCheck": "ok",
+   "offsite": {
+    "cas.ucdavis.edu": 1,
+    "give.ucanr.edu": 1
+   }
+  },
+  "its.ntia.gov": {
+   "seeds": [
+    {
+     "id": "F0675",
+     "url": "https://its.ntia.gov/about/resources/federal-standard-1037c/",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Federal Standard 1037C, Telecommunications: Glossary of Telecommunication Terms"
+    }
+   ],
+   "name": "bastion-web_its.ntia.gov",
+   "exit": 0,
+   "minutes": 0.3,
+   "captured": "2026-12-03",
+   "crawled": 2,
+   "total": 2,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_its.ntia.gov_2026-12.zim",
+   "bytes": 1677474,
+   "sha256": "b224384b1ece8ce5691198cc63870a5e21e11d6a88c0e0d2355053d65f96f9eb",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "medlineplus.gov": {
+   "seeds": [
+    {
+     "id": "F0002",
+     "url": "https://medlineplus.gov/ency/article/000010.htm",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "CPR: MedlinePlus Medical Encyclopedia"
+    }
+   ],
+   "name": "bastion-web_medlineplus.gov",
+   "exit": 0,
+   "minutes": 9.8,
+   "captured": "2026-12-03",
+   "crawled": 270,
+   "total": 270,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_medlineplus.gov_2026-12.zim",
+   "bytes": 11813891,
+   "sha256": "b07fbce3c69db8a08f7fa501366bb8b15fc773af61c4e2f4d9d5f3f6033cffa4",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "nchfp.uga.edu": {
+   "seeds": [
+    {
+     "id": "F0491",
+     "url": "https://nchfp.uga.edu/",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "National Center for Home Food Preservation website: Canning, Jams & Jellies, Pickling, Fermenting, Freezing, Drying, Cur"
+    }
+   ],
+   "name": "bastion-web_nchfp.uga.edu",
+   "exit": 0,
+   "minutes": 21.5,
+   "captured": "2026-12-03",
+   "crawled": 400,
+   "total": 400,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": true,
+   "pageLimit": 400,
+   "zim": "bastion-web_nchfp.uga.edu_2026-12.zim",
+   "bytes": 66261027,
+   "sha256": "2f46d6876713b284ec3eefd45db6ff5060fe0ad3a80fff766a5f1668e1cf4047",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "nssdc.gsfc.nasa.gov": {
+   "seeds": [
+    {
+     "id": "F0907",
+     "url": "https://nssdc.gsfc.nasa.gov/planetary/planetfact.html",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Planetary Fact Sheets"
+    }
+   ],
+   "name": "bastion-web_nssdc.gsfc.nasa.gov",
+   "exit": 0,
+   "minutes": 11.3,
+   "captured": "2026-12-03",
+   "crawled": 400,
+   "total": 400,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": true,
+   "pageLimit": 400,
+   "zim": "bastion-web_nssdc.gsfc.nasa.gov_2026-12.zim",
+   "bytes": 95785795,
+   "sha256": "f20fee947ae7715e1b28ff0d18c09832af1d83608799adbb5f196ad8da087753",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "oceanservice.noaa.gov": {
+   "seeds": [
+    {
+     "id": "F0817",
+     "url": "https://oceanservice.noaa.gov/education/tutorial_tides/welcome.html",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "NOS Education: Tides and Water Levels tutorial (sibling tutorials cover other ocean topics)"
+    }
+   ],
+   "name": "bastion-web_oceanservice.noaa.gov",
+   "exit": 0,
+   "minutes": 1.0,
+   "captured": "2026-12-03",
+   "crawled": 19,
+   "total": 19,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_oceanservice.noaa.gov_2026-12.zim",
+   "bytes": 5831795,
+   "sha256": "618024857f0c96258633b43f455a833b43cbb4e72d02bc454ae6d46bbc435e68",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "ods.od.nih.gov": {
+   "seeds": [
+    {
+     "id": "F0504",
+     "url": "https://ods.od.nih.gov/factsheets/list-all/",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Dietary Supplement Fact Sheets (Health Professional and Consumer versions for each vitamin and mineral) and Nutrient Rec"
+    }
+   ],
+   "name": "bastion-web_ods.od.nih.gov",
+   "exit": 0,
+   "minutes": 2.0,
+   "captured": "2026-12-03",
+   "crawled": 15,
+   "total": 15,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_ods.od.nih.gov_2026-12.zim",
+   "bytes": 6367739,
+   "sha256": "fd42ba83b46cad0fd8e6c8d8888cee9429a3997e97703444c186deabd62b08a5",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "planthardiness.ars.usda.gov": {
+   "seeds": [
+    {
+     "id": "F0509",
+     "url": "https://planthardiness.ars.usda.gov/pages/map-downloads",
+     "scope": "page",
+     "fmt": "PNG / PDF map images",
+     "title": "USDA Plant Hardiness Zone Map"
+    }
+   ],
+   "name": "bastion-web_planthardiness.ars.usda.gov",
+   "exit": 0,
+   "minutes": 1.3,
+   "captured": "2026-12-03",
+   "crawled": 2,
+   "total": 2,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_planthardiness.ars.usda.gov_2026-12.zim",
+   "bytes": 22548263,
+   "sha256": "1fd5e0cd8f2f90858d84cf4273a84432e3e9522e5a47fe0ade10a50194344abf",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "poisonhelp.hrsa.gov": {
+   "seeds": [
+    {
+     "id": "F0069",
+     "url": "https://poisonhelp.hrsa.gov/",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Poison Help (poisonhelp.hrsa.gov)"
+    }
+   ],
+   "name": "bastion-web_poisonhelp.hrsa.gov",
+   "exit": 0,
+   "minutes": 7.5,
+   "captured": "2026-12-04",
+   "crawled": 138,
+   "total": 138,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "previous": {
+    "zim": "bastion-web_poisonhelp.hrsa.gov_2026-12.zim",
+    "bytes": 155617432,
+    "sha256": "4203ccb826df610b84dc8d34a05546a3616e90d204867ffc5d69c41945635067",
+    "zimCheck": "ok"
+   },
+   "zim": "bastion-web_poisonhelp.hrsa.gov_2026-12.zim",
+   "bytes": 66814316,
+   "sha256": "f7874970e9ae5c193b5c67d8acb47d60810aad42e7d1b858f5d60d8cc21ae96a",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "poultry.extension.org": {
+   "seeds": [
+    {
+     "id": "F0473",
+     "url": "https://poultry.extension.org/",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Poultry Extension (small and backyard flocks)"
+    }
+   ],
+   "name": "bastion-web_poultry.extension.org",
+   "exit": 0,
+   "minutes": 10.8,
+   "captured": "2026-12-03",
+   "crawled": 262,
+   "total": 262,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_poultry.extension.org_2026-12.zim",
+   "bytes": 153075751,
+   "sha256": "103312c252315f9549633601d67a3a3e2367937215e1de8546dc87c8427d9b70",
+   "zimCheck": "ok",
+   "offsite": {
+    "ask.extension.org": 3
+   }
+  },
+  "pubs.nmsu.edu": {
+   "seeds": [
+    {
+     "id": "F0717",
+     "url": "https://pubs.nmsu.edu/_l/L101/index.html",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "How to Prepare Pelts"
+    },
+    {
+     "id": "F0713",
+     "url": "https://pubs.nmsu.edu/_c/",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Clothing and Clothing Construction guides (C-series): Sewing Machine Maintenance (C-102), Sewing Shortcuts (C-104), Chec"
+    }
+   ],
+   "name": "bastion-web_pubs.nmsu.edu",
+   "exit": 0,
+   "minutes": 2.3,
+   "captured": "2026-12-03",
+   "crawled": 80,
+   "total": 80,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 800,
+   "zim": "bastion-web_pubs.nmsu.edu_2026-12.zim",
+   "bytes": 73815644,
+   "sha256": "4873448608b78f56c62a901049ca8dc21d9723668e35bf89758559129639dc56",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "pubs.usgs.gov": {
+   "seeds": [
+    {
+     "id": "F0730",
+     "url": "https://pubs.usgs.gov/gip/prospect2/prospectgip.html",
+     "scope": "page",
+     "fmt": "PDF",
+     "title": "Prospecting for Gold in the United States; and Collecting Rocks"
+    },
+    {
+     "id": "F0730",
+     "url": "https://pubs.usgs.gov/gip/collect1/collectgip.html",
+     "scope": "page",
+     "fmt": "PDF",
+     "title": "Prospecting for Gold in the United States; and Collecting Rocks"
+    },
+    {
+     "id": "F0808",
+     "url": "https://pubs.usgs.gov/gip/dynamic/dynamic.html",
+     "scope": "site",
+     "fmt": "HTML book",
+     "title": "This Dynamic Earth: The Story of Plate Tectonics (Kious & Tilling)"
+    },
+    {
+     "id": "F0809",
+     "url": "https://pubs.usgs.gov/gip/earthq1/",
+     "scope": "site",
+     "fmt": "HTML booklet",
+     "title": "Earthquakes (Kaye M. Shedlock and co-author) - General Interest Publication"
+    },
+    {
+     "id": "F0811",
+     "url": "https://pubs.usgs.gov/gip/volc/",
+     "scope": "site",
+     "fmt": "HTML booklet",
+     "title": "Volcanoes (Robert I. Tilling) - General Interest Publication"
+    },
+    {
+     "id": "F0813",
+     "url": "https://pubs.usgs.gov/gip/geotime/",
+     "scope": "site",
+     "fmt": "HTML booklet",
+     "title": "Geologic Time - General Interest Publication"
+    }
+   ],
+   "name": "bastion-web_pubs.usgs.gov",
+   "exit": 0,
+   "minutes": 4.5,
+   "captured": "2026-12-04",
+   "crawled": 113,
+   "total": 113,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 2400,
+   "previous": {
+    "zim": "bastion-web_pubs.usgs.gov_2026-12.zim",
+    "bytes": 8931615,
+    "sha256": "0ea306056aa895c480d0e9ca8867df06586f5f5c86f23b3e599a16f59cb734cd",
+    "zimCheck": "ok"
+   },
+   "zim": "bastion-web_pubs.usgs.gov_2026-12.zim",
+   "bytes": 8949479,
+   "sha256": "38ec1effece63ba41b1bd8db53c8c82d4721664fe2c2676828cc81ab51e4e044",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "remm.hhs.gov": {
+   "seeds": [
+    {
+     "id": "F0085",
+     "url": "https://remm.hhs.gov/radtriage.htm",
+     "scope": "page",
+     "fmt": "HTML pages + small PDFs",
+     "title": "Triage Guidelines: START Adult Triage Algorithm; JumpSTART (children); SALT; Scarce Resources Triage Tool"
+    },
+    {
+     "id": "F0100",
+     "url": "https://remm.hhs.gov/radtriage.htm",
+     "scope": "page",
+     "fmt": "HTML page",
+     "title": "JumpSTART Pediatric Triage Algorithm"
+    },
+    {
+     "id": "F0396",
+     "url": "https://remm.hhs.gov/download.htm",
+     "scope": "site",
+     "fmt": "HTML site (downloadable)",
+     "title": "Radiation Emergency Medical Management (REMM)"
+    }
+   ],
+   "name": "bastion-web_remm.hhs.gov",
+   "exit": 0,
+   "minutes": 23.3,
+   "captured": "2026-12-04",
+   "crawled": 524,
+   "total": 524,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 1200,
+   "previous": {
+    "zim": "bastion-web_remm.hhs.gov_2026-12.zim",
+    "bytes": 1143287163,
+    "sha256": "444afb5a35a74b9a630118595283b3fe026e7467b882dff2a1a0f5c07e5f4cd7",
+    "zimCheck": "ok"
+   },
+   "zim": "bastion-web_remm.hhs.gov_2026-12.zim",
+   "bytes": 626416050,
+   "sha256": "5e21b5a84a27ba01f9e6ff9ad85c02da19d4fedf92f081bcaf6b225873878cd3",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "rtlt.preptoolkit.fema.gov": {
+   "seeds": [
+    {
+     "id": "F1045",
+     "url": "https://rtlt.preptoolkit.fema.gov/Public",
+     "scope": "site",
+     "fmt": "Web application",
+     "title": "Resource Typing Library Tool (RTLT): national resource typing definitions, position qualifications, Position Task Books"
+    }
+   ],
+   "name": "bastion-web_rtlt.preptoolkit.fema.gov",
+   "exit": 0,
+   "minutes": 9.0,
+   "captured": "2026-12-03",
+   "crawled": 400,
+   "total": 400,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": true,
+   "pageLimit": 400,
+   "zim": "bastion-web_rtlt.preptoolkit.fema.gov_2026-12.zim",
+   "bytes": 41848219,
+   "sha256": "7508011d7a62edf09ef01973d64bf01d2a160e335d38e7428eea3f2f2a975ff3",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "science.nasa.gov": {
+   "seeds": [
+    {
+     "id": "C0059",
+     "url": "https://science.nasa.gov/learn/resources/",
+     "scope": "site",
+     "fmt": "HTML/PDF",
+     "title": "Learning Resources"
+    },
+    {
+     "id": "F0656",
+     "url": "https://science.nasa.gov/learn/basics-of-space-flight/",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Basics of Space Flight, Chapter 10: Telecom"
+    },
+    {
+     "id": "F0822",
+     "url": "https://science.nasa.gov/",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "NASA Science (science.nasa.gov)"
+    },
+    {
+     "id": "F0823",
+     "url": "https://science.nasa.gov/learn/basics-of-space-flight/",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Basics of Space Flight"
+    }
+   ],
+   "name": "bastion-web_science.nasa.gov",
+   "exit": 0,
+   "minutes": 91.8,
+   "captured": "2026-12-04",
+   "crawled": 414,
+   "total": 1600,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": true,
+   "pageLimit": 1600,
+   "previous": {
+    "zim": "bastion-web_science.nasa.gov_2026-12.zim",
+    "bytes": 4062780605,
+    "sha256": "c709b3ed1089e300903326596c5caa2db1f19f40f89ac3be59ae947fc90ccd76",
+    "zimCheck": "ok"
+   },
+   "zim": "bastion-web_science.nasa.gov_2026-12.zim",
+   "bytes": 4045917426,
+   "sha256": "bf59d6a8573c483b06a0a0917a1c55038545960d328777efe44f16778cbb36dd",
+   "zimCheck": "ok",
+   "offsite": {
+    "embedr.flickr.com": 4
+   }
+  },
+  "tidesandcurrents.noaa.gov": {
+   "seeds": [
+    {
+     "id": "F0768",
+     "url": "https://tidesandcurrents.noaa.gov/tide_predictions.html",
+     "scope": "site",
+     "fmt": "HTML web service",
+     "title": "Tide Predictions (per-station) and Historic Tide and Tidal Current Tables"
+    },
+    {
+     "id": "F0816",
+     "url": "https://tidesandcurrents.noaa.gov/education.html",
+     "scope": "site",
+     "fmt": "HTML pages",
+     "title": "Our Restless Tides"
+    },
+    {
+     "id": "F0821",
+     "url": "https://tidesandcurrents.noaa.gov/tide_predictions.html",
+     "scope": "site",
+     "fmt": "Web tool; per-station annual files",
+     "title": "NOAA Tide Predictions (station annual predictions)"
+    }
+   ],
+   "name": "bastion-web_tidesandcurrents.noaa.gov",
+   "exit": 0,
+   "minutes": 63.6,
+   "captured": "2026-12-04",
+   "crawled": 1199,
+   "total": 1200,
+   "failed": 1,
+   "excluded": 0,
+   "limitHit": true,
+   "pageLimit": 1200,
+   "previous": {
+    "zim": "bastion-web_tidesandcurrents.noaa.gov_2026-12.zim",
+    "bytes": 824445621,
+    "sha256": "1025059775dab57c6bc249262711e6f03ce2c7b45a4aa01f9de6eae1ef676a46",
+    "zimCheck": "ok"
+   },
+   "zim": "bastion-web_tidesandcurrents.noaa.gov_2026-12.zim",
+   "bytes": 780474860,
+   "sha256": "da9a26c039febe8e9c14c523586807f20ae8d1e8990891b9cead7ddcfe13a6c1",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "training.fema.gov": {
+   "seeds": [
+    {
+     "id": "F0935",
+     "url": "https://training.fema.gov/emiweb/is/icsresource/",
+     "scope": "site",
+     "fmt": "HTML site + PDFs",
+     "title": "ICS Resource Center (forms, position checklists, ICS review document, job aids, glossary)"
+    },
+    {
+     "id": "C0054",
+     "url": "https://training.fema.gov/programs/nims-ics-position-specific/",
+     "scope": "page",
+     "fmt": "PDF",
+     "title": "National Incident Management System"
+    }
+   ],
+   "name": "bastion-web_training.fema.gov",
+   "exit": 0,
+   "minutes": 2.5,
+   "captured": "2026-12-04",
+   "crawled": 80,
+   "total": 80,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 800,
+   "previous": {
+    "zim": "bastion-web_training.fema.gov_2026-12.zim",
+    "bytes": 8341974,
+    "sha256": "1864e57fb5479003fb9b6b215d187a4c3086883d8c7f5ed3a362293987975e7d",
+    "zimCheck": "ok"
+   },
+   "zim": "bastion-web_training.fema.gov_2026-12.zim",
+   "bytes": 20599149,
+   "sha256": "7b1ce580699f4919f1f541680d88b6aafd73a4816e73a4936aae06a57477fd02",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "training.seer.cancer.gov": {
+   "seeds": [
+    {
+     "id": "F0193",
+     "url": "https://training.seer.cancer.gov/anatomy/",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "SEER Training Modules: Anatomy & Physiology"
+    }
+   ],
+   "name": "bastion-web_training.seer.cancer.gov",
+   "exit": 0,
+   "minutes": 4.0,
+   "captured": "2026-12-03",
+   "crawled": 105,
+   "total": 105,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_training.seer.cancer.gov_2026-12.zim",
+   "bytes": 5358145,
+   "sha256": "98e8acd3b39821822e2a1b43bc295960395063c4d1cd15d90e1800f1f496127d",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "volcanoes.usgs.gov": {
+   "seeds": [
+    {
+     "id": "F0338",
+     "url": "https://volcanoes.usgs.gov/volcanic_ash/",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Volcanic Ash Impacts & Mitigation (web encyclopedia: health, buildings, water, power, agriculture, equipment, cleanup an"
+    }
+   ],
+   "name": "bastion-web_volcanoes.usgs.gov",
+   "exit": 0,
+   "minutes": 11.0,
+   "captured": "2026-12-03",
+   "crawled": 331,
+   "total": 331,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_volcanoes.usgs.gov_2026-12.zim",
+   "bytes": 35128478,
+   "sha256": "111abd46e5d41b457b38ff6910f50ab318a8aff892d6d43c3d778cd74fa289bb",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "webbook.nist.gov": {
+   "seeds": [
+    {
+     "id": "F0903",
+     "url": "https://webbook.nist.gov/chemistry/",
+     "scope": "site",
+     "fmt": "Web database",
+     "title": "NIST Chemistry WebBook"
+    }
+   ],
+   "name": "bastion-web_webbook.nist.gov",
+   "exit": 0,
+   "minutes": 2.8,
+   "captured": "2026-12-03",
+   "crawled": 379,
+   "total": 379,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_webbook.nist.gov_2026-12.zim",
+   "bytes": 100236795,
+   "sha256": "5b3870de0e9e90a724dc06905a6ee4684e37ae2a9ae48e33708061e35116c03b",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.ams.usda.gov": {
+   "seeds": [
+    {
+     "id": "F0526",
+     "url": "https://www.ams.usda.gov/grades-standards",
+     "scope": "page",
+     "fmt": "HTML site + PDFs",
+     "title": "Grades and Standards (US grade standards for fruits, vegetables, grain, meat, poultry, eggs, dairy, cotton, wool and mor"
+    }
+   ],
+   "name": "bastion-web_www.ams.usda.gov",
+   "exit": 0,
+   "minutes": 8.8,
+   "captured": "2026-12-03",
+   "crawled": 400,
+   "total": 400,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": true,
+   "pageLimit": 400,
+   "zim": "bastion-web_www.ams.usda.gov_2026-12.zim",
+   "bytes": 166318208,
+   "sha256": "68269abe03198f16fcae8cfe5e5f0d3baf55c4b375d4b07188942019e451da32",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.aphis.usda.gov": {
+   "seeds": [
+    {
+     "id": "C0030",
+     "url": "https://www.aphis.usda.gov/animal-emergencies",
+     "scope": "page",
+     "fmt": "HTML/PDF",
+     "title": "Animal Emergencies – Resources & Guidance"
+    },
+    {
+     "id": "F0480",
+     "url": "https://www.aphis.usda.gov/livestock-poultry-disease/avian/defend-the-flock",
+     "scope": "page",
+     "fmt": "HTML site / PDF",
+     "title": "Defend the Flock Resource Center (biosecurity checklists, Biosecurity Workbook, avian influenza factsheet, toolkit)"
+    }
+   ],
+   "name": "bastion-web_www.aphis.usda.gov",
+   "exit": 0,
+   "minutes": 8.8,
+   "captured": "2026-12-04",
+   "crawled": 428,
+   "total": 428,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 800,
+   "previous": {
+    "zim": "bastion-web_www.aphis.usda.gov_2026-12.zim",
+    "bytes": 461460241,
+    "sha256": "67d26c1e5a8744142fac2c032a4b324626944761dd6cb70a6365e7f7375c8c42",
+    "zimCheck": "ok"
+   },
+   "zim": "bastion-web_www.aphis.usda.gov_2026-12.zim",
+   "bytes": 514445032,
+   "sha256": "84b09da730ba960e5902a887326083dcf8b30d8cfdb88d32c8e3f4eaeecf6ef6",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.archives.gov": {
+   "seeds": [
+    {
+     "id": "C0004",
+     "url": "https://www.archives.gov/records-mgmt/essential-records/essential-records-guide",
+     "scope": "page",
+     "fmt": "HTML",
+     "title": "Essential Records Guide"
+    },
+    {
+     "id": "F0911",
+     "url": "https://www.archives.gov/founding-docs",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "America's Founding Documents (Declaration of Independence, Constitution, Bill of Rights: transcripts)"
+    },
+    {
+     "id": "F1011",
+     "url": "https://www.archives.gov/preservation/family-archives",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "How to Preserve Family Archives (papers and photographs)"
+    }
+   ],
+   "name": "bastion-web_www.archives.gov",
+   "exit": 0,
+   "minutes": 2.5,
+   "captured": "2026-12-03",
+   "crawled": 74,
+   "total": 74,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 1200,
+   "zim": "bastion-web_www.archives.gov_2026-12.zim",
+   "bytes": 41059300,
+   "sha256": "98152489004dd04c255f2e2aab71b0aab843c9300c1f51226fcc3f023d0107a2",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.bls.gov": {
+   "seeds": [
+    {
+     "id": "F1027",
+     "url": "https://www.bls.gov/ooh/",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Occupational Outlook Handbook"
+    }
+   ],
+   "name": "bastion-web_www.bls.gov",
+   "exit": 0,
+   "minutes": 13.3,
+   "captured": "2026-12-03",
+   "crawled": 400,
+   "total": 400,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": true,
+   "pageLimit": 400,
+   "zim": "bastion-web_www.bls.gov_2026-12.zim",
+   "bytes": 106888407,
+   "sha256": "a0808fec10020eede71ee2c79a00dc7506dc113c3e9929a0ba8db0b61fab3965",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.cancer.gov": {
+   "seeds": [
+    {
+     "id": "F0189",
+     "url": "https://www.cancer.gov/publications/pdq",
+     "scope": "page",
+     "fmt": "HTML",
+     "title": "PDQ Cancer Information Summaries (incl. supportive and palliative care: pain, nausea, last days of life)"
+    }
+   ],
+   "name": "bastion-web_www.cancer.gov",
+   "exit": 0,
+   "minutes": 1.5,
+   "captured": "2026-12-03",
+   "crawled": 39,
+   "total": 39,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_www.cancer.gov_2026-12.zim",
+   "bytes": 2302991,
+   "sha256": "bc3450e9b5ca3326f9e0e70c32372580652543729012bef4a4c0e55370945c57",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.ccohs.ca": {
+   "seeds": [
+    {
+     "id": "F0741",
+     "url": "https://www.ccohs.ca/oshanswers/safety_haz/",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "OSH Answers Fact Sheets: Safety Hazards (hand tools, powered hand tools, welding, woodworking machines, metalworking mac"
+    }
+   ],
+   "name": "bastion-web_www.ccohs.ca",
+   "exit": 0,
+   "minutes": 38.0,
+   "captured": "2026-12-03",
+   "crawled": 400,
+   "total": 400,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": true,
+   "pageLimit": 400,
+   "zim": "bastion-web_www.ccohs.ca_2026-12.zim",
+   "bytes": 18524098,
+   "sha256": "d836592bb4f3ee4ef765b50c6776d29d73202cc435ad7d75a16b9f31afc1713f",
+   "zimCheck": "ok",
+   "offsite": {
+    "www.surveymonkey.ca": 1
+   }
+  },
+  "www.cdc.gov": {
+   "seeds": [
+    {
+     "id": "F0199",
+     "url": "https://www.cdc.gov/global-water-sanitation-hygiene/about/about-safe-water-storage.html",
+     "scope": "page",
+     "fmt": "HTML pages + PDFs on CDC Stacks",
+     "title": "Household Water Treatment; Safe Water Storage (Global WASH)"
+    },
+    {
+     "id": "C0015",
+     "url": "https://www.cdc.gov/radiation-emergencies/",
+     "scope": "site",
+     "fmt": "HTML",
+     "title": "Radiation Emergencies"
+    },
+    {
+     "id": "C0040",
+     "url": "https://www.cdc.gov/prepare-your-health/take-action/power-sources.html",
+     "scope": "page",
+     "fmt": "HTML",
+     "title": "Power Sources: Prepare Your Health"
+    },
+    {
+     "id": "C0047",
+     "url": "https://www.cdc.gov/project-firstline/",
+     "scope": "page",
+     "fmt": "HTML/PDF",
+     "title": "Project Firstline"
+    },
+    {
+     "id": "C0067",
+     "url": "https://www.cdc.gov/water-emergency/index.html",
+     "scope": "page",
+     "fmt": "HTML",
+     "title": "Water, Sanitation, and Hygiene-related Emergencies and Outbreaks"
+    },
+    {
+     "id": "F0044",
+     "url": "https://www.cdc.gov/heat-health/about/index.html",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "About Heat and Your Health (CDC Heat Health site)"
+    },
+    {
+     "id": "F0045",
+     "url": "https://www.cdc.gov/winter-weather/prevention/index.html",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Preventing Hypothermia (CDC Winter Weather site; includes frostbite first aid)"
+    },
+    {
+     "id": "F0046",
+     "url": "https://www.cdc.gov/niosh/heat-stress/about/index.html",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Heat Stress and Workers"
+    },
+    {
+     "id": "F0047",
+     "url": "https://www.cdc.gov/niosh/cold-stress/about/index.html",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Cold Stress and Workers"
+    },
+    {
+     "id": "F0048",
+     "url": "https://www.cdc.gov/lightning/about/index.html",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Lightning and Your Safety (CDC Lightning site)"
+    },
+    {
+     "id": "F0062",
+     "url": "https://www.cdc.gov/yellow-book/hcp/contents/index.html",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "CDC Yellow Book 2026: Environmental Hazards & Risks (High-Altitude Travel and Altitude Illness; Heat and Cold Illness in"
+    },
+    {
+     "id": "F0064",
+     "url": "https://www.cdc.gov/niosh/outdoor-workers/about/venomous-snakes.html",
+     "scope": "page",
+     "fmt": "HTML page",
+     "title": "Venomous Snakes at Work"
+    },
+    {
+     "id": "F0065",
+     "url": "https://www.cdc.gov/niosh/outdoor-workers/about/venomous-spiders.html",
+     "scope": "page",
+     "fmt": "HTML page",
+     "title": "Venomous Spiders at Work"
+    },
+    {
+     "id": "F0066",
+     "url": "https://www.cdc.gov/niosh/outdoor-workers/about/insects-and-scorpions.html",
+     "scope": "page",
+     "fmt": "HTML page",
+     "title": "Insects and Scorpions at Work"
+    },
+    {
+     "id": "F0068",
+     "url": "https://www.cdc.gov/carbon-monoxide/about/index.html",
+     "scope": "page",
+     "fmt": "HTML page",
+     "title": "Carbon Monoxide (CO) Poisoning Basics"
+    },
+    {
+     "id": "F0073",
+     "url": "https://www.cdc.gov/rabies/hcp/clinical-care/post-exposure-prophylaxis.html",
+     "scope": "page",
+     "fmt": "HTML page",
+     "title": "Rabies Post-exposure Prophylaxis Guidance"
+    },
+    {
+     "id": "F0074",
+     "url": "https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/poisonings-envenomations-and-toxic-exposures-during-travel.html",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "CDC Yellow Book 2026: Poisonings, Envenomations, and Toxic Exposures During Travel; Zoonotic Exposures: Bites, Scratches"
+    },
+    {
+     "id": "F0080",
+     "url": "https://www.cdc.gov/tetanus/hcp/clinical-guidance/index.html",
+     "scope": "page",
+     "fmt": "HTML page + PDF flow chart",
+     "title": "Clinical Guidance for Wound Management to Prevent Tetanus"
+    },
+    {
+     "id": "F0094",
+     "url": "https://www.cdc.gov/heat-health/risk-factors/index.html",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "CDC Heat Health: Risk Factors (Infants and Children; Older Adults 65+; Toolkit for Pregnant Women; Heart Disease; Asthma"
+    },
+    {
+     "id": "F0106",
+     "url": "https://www.cdc.gov/health-topics.html",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "CDC Health Topics A-Z Index"
+    },
+    {
+     "id": "F0115",
+     "url": "https://www.cdc.gov/yellow-book/hcp/about/index.html",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "CDC Yellow Book: Health Information for International Travel"
+    },
+    {
+     "id": "F0116",
+     "url": "https://www.cdc.gov/dpdx/index.html",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "DPDx — Laboratory Identification of Parasites of Public Health Concern"
+    },
+    {
+     "id": "F0117",
+     "url": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/index.html",
+     "scope": "page",
+     "fmt": "HTML site (chapter PDFs)",
+     "title": "Epidemiology and Prevention of Vaccine-Preventable Diseases (The Pink Book)"
+    },
+    {
+     "id": "F0119",
+     "url": "https://www.cdc.gov/malaria/hcp/clinical-guidance/index.html",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Malaria: Clinical Guidance (Treatment of Malaria, with Appendix A: Treatment Tables)"
+    },
+    {
+     "id": "F0121",
+     "url": "https://www.cdc.gov/tb/hcp/clinical-guidance/index.html",
+     "scope": "page",
+     "fmt": "HTML site / PDF",
+     "title": "Tuberculosis: Clinical Guidance (index of CDC and ATS/CDC/ERS/IDSA guidelines)"
+    },
+    {
+     "id": "F0136",
+     "url": "https://www.cdc.gov/antibiotic-use/hcp/clinical-care/adult-outpatient.html",
+     "scope": "page",
+     "fmt": "HTML",
+     "title": "Antibiotic Prescribing and Use: Outpatient Clinical Care for Adults"
+    },
+    {
+     "id": "F0151",
+     "url": "https://www.cdc.gov/growthcharts/index.htm",
+     "scope": "page",
+     "fmt": "PDF charts + data tables",
+     "title": "Growth Charts (WHO standards 0-2 years; CDC charts 2 years and older; CDC extended BMI-for-age charts)"
+    },
+    {
+     "id": "F0152",
+     "url": "https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-age.html",
+     "scope": "page",
+     "fmt": "PDF",
+     "title": "Child and Adolescent Immunization Schedule by Age; Adult Immunization Schedule by Age"
+    },
+    {
+     "id": "F0201",
+     "url": "https://www.cdc.gov/water-emergency/about/index.html",
+     "scope": "page",
+     "fmt": "HTML page + PDF fact sheets",
+     "title": "How to Make Water Safe in an Emergency (with fact sheets 'Make Water Safe During an Emergency' and 'Use Safe Water Durin"
+    },
+    {
+     "id": "F0203",
+     "url": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/water-disinfection-for-travelers.html",
+     "scope": "page",
+     "fmt": "HTML page",
+     "title": "CDC Yellow Book 2026 — Water Disinfection for Travelers"
+    },
+    {
+     "id": "F0205",
+     "url": "https://www.cdc.gov/drinking-water/safety/index.html",
+     "scope": "site",
+     "fmt": "HTML site section",
+     "title": "Well Water Safety (Guidelines for Testing Well Water; Guidelines for Treating Well Water)"
+    },
+    {
+     "id": "F0207",
+     "url": "https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html",
+     "scope": "site",
+     "fmt": "HTML pages",
+     "title": "How to Create and Store an Emergency Water Supply; How to Find Clean Water in an Emergency"
+    },
+    {
+     "id": "F0208",
+     "url": "https://www.cdc.gov/water-emergency/about/how-to-disinfect-wells-after-an-emergency.html",
+     "scope": "page",
+     "fmt": "HTML page",
+     "title": "How to Disinfect Wells After an Emergency"
+    },
+    {
+     "id": "F0213",
+     "url": "https://www.cdc.gov/water-emergency/hcp/toolkit/index.html",
+     "scope": "page",
+     "fmt": "PDF",
+     "title": "Emergency Water Supply Planning Guide for Hospitals and Healthcare Facilities"
+    },
+    {
+     "id": "F0225",
+     "url": "https://www.cdc.gov/clean-hands/about/index.html",
+     "scope": "site",
+     "fmt": "HTML site section",
+     "title": "Clean Hands — About Handwashing"
+    },
+    {
+     "id": "F0226",
+     "url": "https://www.cdc.gov/water-emergency/safety/guidelines-for-personal-hygiene-during-an-emergency.html",
+     "scope": "page",
+     "fmt": "HTML page",
+     "title": "Guidelines for Personal Hygiene During an Emergency"
+    },
+    {
+     "id": "F0233",
+     "url": "https://www.cdc.gov/healthy-pets/rodent-control/index.html",
+     "scope": "site",
+     "fmt": "HTML pages",
+     "title": "Controlling Wild Rodent Infestations (Seal Up, Trap Up, Clean Up)"
+    },
+    {
+     "id": "F0235",
+     "url": "https://www.cdc.gov/mosquitoes/index.html",
+     "scope": "site",
+     "fmt": "HTML site section",
+     "title": "Mosquitoes (Mosquito Control at Home; Preventing Mosquito Bites; What Mosquito Control Programs Do)"
+    },
+    {
+     "id": "F0237",
+     "url": "https://www.cdc.gov/lice/index.html",
+     "scope": "site",
+     "fmt": "HTML site section",
+     "title": "Lice"
+    },
+    {
+     "id": "F0247",
+     "url": "https://www.cdc.gov/field-epi-manual/php/chapters/index.html",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "The CDC Field Epidemiology Manual (online chapters)"
+    },
+    {
+     "id": "F0251",
+     "url": "https://www.cdc.gov/cholera/treatment/index.html",
+     "scope": "page",
+     "fmt": "HTML page + PDFs",
+     "title": "Treating Cholera; 'How to make oral rehydration solution (ORS)'; Community Health Worker Training Materials for Cholera "
+    },
+    {
+     "id": "F0261",
+     "url": "https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html",
+     "scope": "page",
+     "fmt": "HTML page",
+     "title": "Keep Food Safe After a Disaster or Emergency"
+    },
+    {
+     "id": "F0263",
+     "url": "https://www.cdc.gov/botulism/prevention/home-canned-foods.html",
+     "scope": "site",
+     "fmt": "HTML pages",
+     "title": "Botulism Prevention; Home-Canned Foods"
+    },
+    {
+     "id": "F0268",
+     "url": "https://www.cdc.gov/floods/safety/index.html",
+     "scope": "site",
+     "fmt": "HTML site section",
+     "title": "Floods (Preparing for Floods; Floodwater After a Disaster or Emergency)"
+    },
+    {
+     "id": "F0272",
+     "url": "https://www.cdc.gov/mold-health/communication-resources/guide-to-mold-cleanup.html",
+     "scope": "page",
+     "fmt": "PDF",
+     "title": "Homeowner's and Renter's Guide to Mold Cleanup After Disasters"
+    },
+    {
+     "id": "F0273",
+     "url": "https://www.cdc.gov/carbon-monoxide/about/index.html",
+     "scope": "page",
+     "fmt": "HTML page",
+     "title": "Carbon Monoxide Poisoning Basics"
+    },
+    {
+     "id": "F0291",
+     "url": "https://www.cdc.gov/rabies/index.html",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Rabies"
+    },
+    {
+     "id": "F0292",
+     "url": "https://www.cdc.gov/hantavirus/about/index.html",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "About Hantavirus"
+    },
+    {
+     "id": "F0295",
+     "url": "https://www.cdc.gov/niosh/outdoor-workers/about/venomous-snakes.html",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Venomous Snakes at Work (Outdoor Workers)"
+    },
+    {
+     "id": "F0322",
+     "url": "https://www.cdc.gov/natural-disasters/index.html",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Natural Disasters and Severe Weather (CDC site: wildfires, hurricanes, floods, tornadoes, earthquakes, landslides, heat,"
+    },
+    {
+     "id": "F0346",
+     "url": "https://www.cdc.gov/winter-weather/about/index.html",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Winter Weather: Before, During, and After (hypothermia, frostbite, heating safety, CO)"
+    },
+    {
+     "id": "F0350",
+     "url": "https://www.cdc.gov/heat-health/about/index.html",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Heat and Your Health (heat illness signs, who is at risk, HeatRisk)"
+    },
+    {
+     "id": "F0356",
+     "url": "https://www.cdc.gov/landslides-and-mudslides/about/index.html",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Landslides and Mudslides and Your Safety"
+    },
+    {
+     "id": "F0358",
+     "url": "https://www.cdc.gov/carbon-monoxide/about/index.html",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Carbon Monoxide Poisoning Basics (symptoms, detectors, generators at least 20 feet from windows, doors and vents)"
+    },
+    {
+     "id": "F0372",
+     "url": "https://www.cdc.gov/natural-disasters/safety/index.html",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Cleaning Safely After a Disaster; What to Do to Prevent Getting Hurt or Sick After a Disaster"
+    },
+    {
+     "id": "F0398",
+     "url": "https://www.cdc.gov/radiation-emergencies/index.html",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Radiation Emergencies (public: contamination vs exposure, what to do, treatment; clinicians: clinical guidance, isotopes"
+    },
+    {
+     "id": "F0415",
+     "url": "https://www.cdc.gov/chemical-emergencies/index.html",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Chemical Emergencies (How to Respond; Shelter in Place; Chemical Fact Sheets)"
+    },
+    {
+     "id": "F0430",
+     "url": "https://www.cdc.gov/niosh/ppe/respirators/",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "NIOSH respirator pages (types of respirators, N95 and elastomeric, approved-respirator lists, CBRN respirator standards)"
+    },
+    {
+     "id": "F0445",
+     "url": "https://www.cdc.gov/niosh/ershdb/default.html",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Emergency Response Safety and Health Database (ERSH-DB)"
+    },
+    {
+     "id": "F0723",
+     "url": "https://www.cdc.gov/niosh/mining/",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "NIOSH Mining (topics, tools and data)"
+    },
+    {
+     "id": "F0726",
+     "url": "https://www.cdc.gov/niosh/mining/",
+     "scope": "site",
+     "fmt": "CD-ROM / HTML",
+     "title": "Dictionary of Mining, Mineral, and Related Terms"
+    },
+    {
+     "id": "F0745",
+     "url": "https://www.cdc.gov/niosh/docs/2007-122/",
+     "scope": "page",
+     "fmt": "PDF",
+     "title": "Simple Solutions: Ergonomics for Construction Workers"
+    },
+    {
+     "id": "F0882",
+     "url": "https://www.cdc.gov/niosh/docs/2007-107/default.html",
+     "scope": "page",
+     "fmt": "PDF",
+     "title": "School Chemistry Laboratory Safety Guide"
+    },
+    {
+     "id": "F0990",
+     "url": "https://www.cdc.gov/children-and-school-preparedness/before-during-after/helping-children-cope.html",
+     "scope": "page",
+     "fmt": "HTML",
+     "title": "Children and School Preparedness: Helping Children Cope with a Disaster"
+    },
+    {
+     "id": "F1005",
+     "url": "https://www.cdc.gov/nchs/nvss/handbooks-and-guides.htm",
+     "scope": "page",
+     "fmt": "PDF",
+     "title": "Physician's Handbook on Medical Certification of Death"
+    },
+    {
+     "id": "F1006",
+     "url": "https://www.cdc.gov/nchs/nvss/handbooks-and-guides.htm",
+     "scope": "page",
+     "fmt": "PDF",
+     "title": "Medical Examiners' and Coroners' Handbook on Death Registration and Fetal Death Reporting"
+    },
+    {
+     "id": "F1007",
+     "url": "https://www.cdc.gov/nchs/nvss/handbooks-and-guides.htm",
+     "scope": "page",
+     "fmt": "PDF",
+     "title": "Funeral Director's Handbook: Death Registration and Fetal Death Reporting"
+    },
+    {
+     "id": "F1008",
+     "url": "https://www.cdc.gov/nchs/nvss/handbooks-and-guides.htm",
+     "scope": "page",
+     "fmt": "PDF",
+     "title": "Hospitals' and Physicians' Handbook on Birth Registration and Fetal Death Reporting"
+    },
+    {
+     "id": "GF-cdc-bioterrorism-agent-pages",
+     "url": "https://www.cdc.gov/anthrax/index.html",
+     "scope": "site",
+     "fmt": "Website (capture)",
+     "title": "CDC disease pages for bioterrorism agents: anthrax, plague, tularemia, botulism, viral hemorrhagic fevers (smallpox page"
+    },
+    {
+     "id": "GF-niosh-poisonous-plants-outdoor-workers",
+     "url": "https://www.cdc.gov/niosh/outdoor-workers/about/poisonous-plants.html",
+     "scope": "page",
+     "fmt": "Web page",
+     "title": "Poisonous Plants and Work (NIOSH Outdoor Workers)"
+    },
+    {
+     "id": "GF-niosh-public-respirator-use",
+     "url": "https://www.cdc.gov/niosh/bulletin/2018/respirators-public-use.html",
+     "scope": "site",
+     "fmt": "Website (capture)",
+     "title": "Non-occupational Uses of Respiratory Protection: What Public Health Organizations and Users Need to Know (NIOSH Science "
+    },
+    {
+     "id": "F1039",
+     "url": "https://www.cdc.gov/nchs/nvss/manuals/2026/2a-2026.html",
+     "scope": "page",
+     "fmt": "HTML pages + PDF",
+     "title": "NCHS Instruction Manuals for vital statistics (Part 2a Classifying the Underlying Cause-of-Death, ICD-10; Part 2b Multip"
+    },
+    {
+     "id": "F1039",
+     "url": "https://www.cdc.gov/nchs/nvss/manuals/2026/2b-2026.html",
+     "scope": "page",
+     "fmt": "HTML pages + PDF",
+     "title": "NCHS Instruction Manuals for vital statistics (Part 2a Classifying the Underlying Cause-of-Death, ICD-10; Part 2b Multip"
+    },
+    {
+     "id": "F1039",
+     "url": "https://www.cdc.gov/nchs/nvss/manuals/2024/2c-2024-raw.html",
+     "scope": "page",
+     "fmt": "HTML pages + PDF",
+     "title": "NCHS Instruction Manuals for vital statistics (Part 2a Classifying the Underlying Cause-of-Death, ICD-10; Part 2b Multip"
+    }
+   ],
+   "name": "bastion-web_www.cdc.gov",
+   "exit": 0,
+   "minutes": 356.5,
+   "captured": "2026-12-04",
+   "crawled": 3991,
+   "total": 4000,
+   "failed": 9,
+   "excluded": 0,
+   "limitHit": true,
+   "pageLimit": 4000,
+   "previous": {
+    "zim": "bastion-web_www.cdc.gov_2026-12.zim",
+    "bytes": 4284876059,
+    "sha256": "b583a4cc5d10d93795b2ca068b1295d18c7ff44247b7c7eb4f1c5f71c92bc5e3",
+    "zimCheck": "ok"
+   },
+   "zim": "bastion-web_www.cdc.gov_2026-12.zim",
+   "bytes": 3132775656,
+   "sha256": "5c85342044b9e11a80c8af2269250032f2223aa14b3b848bd3cdbd614ac7f16e",
+   "zimCheck": "ok",
+   "offsite": {
+    "app.powerbigov.us": 3,
+    "fonts.gstatic.com": 2,
+    "public.tableau.com": 1
+   }
+  },
+  "www.cisa.gov": {
+   "seeds": [
+    {
+     "id": "F0371",
+     "url": "https://www.cisa.gov/topics/risk-management/electromagnetic-pulse-and-geomagnetic-disturbance",
+     "scope": "page",
+     "fmt": "PDF",
+     "title": "Electromagnetic Pulse (EMP) Protection and Resilience Guidelines for Critical Infrastructure and Equipment"
+    },
+    {
+     "id": "F0676",
+     "url": "https://www.cisa.gov/safecom/field-operations-guides",
+     "scope": "page",
+     "fmt": "PDF",
+     "title": "National Interoperability Field Operations Guide (NIFOG)"
+    },
+    {
+     "id": "F0678",
+     "url": "https://www.cisa.gov/safecom/field-operations-guides",
+     "scope": "page",
+     "fmt": "PDF",
+     "title": "Auxiliary Communications Field Operations Guide (AUXFOG)"
+    },
+    {
+     "id": "F0686",
+     "url": "https://www.cisa.gov/resources-tools/resources/cyber-essentials",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Cyber Essentials (Starter Kit and Toolkits)"
+    }
+   ],
+   "name": "bastion-web_www.cisa.gov",
+   "exit": 0,
+   "minutes": 0.5,
+   "captured": "2026-12-03",
+   "crawled": 16,
+   "total": 16,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 1600,
+   "zim": "bastion-web_www.cisa.gov_2026-12.zim",
+   "bytes": 19667413,
+   "sha256": "017a0a67e6461f0702dc929cfb9b13d1b4b1b31febb8c9085e1af9028e3fcf5a",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.cpsc.gov": {
+   "seeds": [
+    {
+     "id": "F0359",
+     "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center",
+     "scope": "page",
+     "fmt": "HTML / PDF",
+     "title": "Carbon Monoxide Information Center (Carbon Monoxide Fact Sheet Q&A; 'What to Know: Generators and CO'; 'Survival After t"
+    }
+   ],
+   "name": "bastion-web_www.cpsc.gov",
+   "exit": 0,
+   "minutes": 0.8,
+   "captured": "2026-12-03",
+   "crawled": 9,
+   "total": 9,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_www.cpsc.gov_2026-12.zim",
+   "bytes": 9026043,
+   "sha256": "a4d0d520c7a3af59d79ab1cc7db9dfce2d76e3d44fd13719af04dbdf93041a35",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.dhs.gov": {
+   "seeds": [
+    {
+     "id": "F0009",
+     "url": "https://www.dhs.gov/stopthebleed",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Stop the Bleed (DHS campaign page)"
+    }
+   ],
+   "name": "bastion-web_www.dhs.gov",
+   "exit": 0,
+   "minutes": 0.3,
+   "captured": "2026-12-03",
+   "crawled": 1,
+   "total": 1,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_www.dhs.gov_2026-12.zim",
+   "bytes": 815382,
+   "sha256": "ca935aaef3059ace56d00b06ad89d6c01f0dcb70d47cf58b33434c2a360ceb65",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.digitalpreservation.gov": {
+   "seeds": [
+    {
+     "id": "F0683",
+     "url": "https://www.digitalpreservation.gov/personalarchiving/",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Personal Digital Archiving"
+    }
+   ],
+   "name": "bastion-web_www.digitalpreservation.gov",
+   "exit": 0,
+   "minutes": 4.0,
+   "captured": "2026-12-04",
+   "crawled": 43,
+   "total": 44,
+   "failed": 1,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "previous": {
+    "zim": "bastion-web_www.digitalpreservation.gov_2026-12.zim",
+    "bytes": 453791971,
+    "sha256": "818a5139168068403c12b53c7d0a7105a3c769d7fcd8a7afa630771659233459",
+    "zimCheck": "ok"
+   },
+   "zim": "bastion-web_www.digitalpreservation.gov_2026-12.zim",
+   "bytes": 485055907,
+   "sha256": "b920bb61733164c3c189cbb1b263cff1f4fbb2aa558e5b1a24e0cf4f666ccafa",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.dnr.state.mn.us": {
+   "seeds": [
+    {
+     "id": "F0303",
+     "url": "https://www.dnr.state.mn.us/safety/ice/thickness.html",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "General ice thickness guidelines"
+    }
+   ],
+   "name": "bastion-web_www.dnr.state.mn.us",
+   "exit": 0,
+   "minutes": 1.3,
+   "captured": "2026-12-03",
+   "crawled": 13,
+   "total": 13,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_www.dnr.state.mn.us_2026-12.zim",
+   "bytes": 32330573,
+   "sha256": "3802560f46499afa9516bd2519d231fd6151c25353f34337958b4bc55c7813bf",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.drought.gov": {
+   "seeds": [
+    {
+     "id": "F0349",
+     "url": "https://www.drought.gov/what-is-drought/drought-basics",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Drought.gov: What Is Drought (drought basics, flash drought, snow drought, soil moisture, monitoring) and Hazard Plannin"
+    }
+   ],
+   "name": "bastion-web_www.drought.gov",
+   "exit": 0,
+   "minutes": 0.5,
+   "captured": "2026-12-03",
+   "crawled": 1,
+   "total": 1,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_www.drought.gov_2026-12.zim",
+   "bytes": 4843082,
+   "sha256": "16c079d33099a9bfea4939293c5dbb862adac94192d1425600d3dd7f0070b257",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.ecfr.gov": {
+   "seeds": [
+    {
+     "id": "C0003",
+     "url": "https://www.ecfr.gov/current/title-47/chapter-I/subchapter-D/part-97",
+     "scope": "page",
+     "fmt": "HTML",
+     "title": "47 CFR Part 97: Amateur Radio Service"
+    },
+    {
+     "id": "F0921",
+     "url": "https://www.ecfr.gov/",
+     "scope": "site",
+     "fmt": "HTML site / XML",
+     "title": "Electronic Code of Federal Regulations (eCFR)"
+    }
+   ],
+   "name": "bastion-web_www.ecfr.gov",
+   "exit": 0,
+   "minutes": 49.5,
+   "captured": "2026-12-03",
+   "crawled": 218,
+   "total": 800,
+   "failed": 582,
+   "excluded": 0,
+   "limitHit": true,
+   "pageLimit": 800,
+   "zim": "bastion-web_www.ecfr.gov_2026-12.zim",
+   "bytes": 23081057,
+   "sha256": "b663cbea93aeba97bf544b32052314dfc8f5bd0a051c85fd0bb2495f729d4fa8",
+   "zimCheck": "ok",
+   "offsite": {
+    "fonts.gstatic.com": 7
+   }
+  },
+  "www.eia.gov": {
+   "seeds": [
+    {
+     "id": "C0006",
+     "url": "https://www.eia.gov/energyexplained/electricity/",
+     "scope": "site",
+     "fmt": "HTML",
+     "title": "Electricity Explained"
+    }
+   ],
+   "name": "bastion-web_www.eia.gov",
+   "exit": 0,
+   "minutes": 0.8,
+   "captured": "2026-12-03",
+   "crawled": 19,
+   "total": 19,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_www.eia.gov_2026-12.zim",
+   "bytes": 2895143,
+   "sha256": "f6c84e7598b7f88587671767254ac6d2cf6b2873320ba5fb7bc4fad0e7797eed",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.energy.gov": {
+   "seeds": [
+    {
+     "id": "F0611",
+     "url": "https://www.energy.gov/cmei/systems/windexchange/small-wind-guidebook",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Small Wind Guidebook"
+    }
+   ],
+   "name": "bastion-web_www.energy.gov",
+   "exit": 0,
+   "minutes": 1.0,
+   "captured": "2026-12-04",
+   "crawled": 4,
+   "total": 4,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 800,
+   "previous": {
+    "zim": "bastion-web_www.energy.gov_2026-12.zim",
+    "bytes": 25629808,
+    "sha256": "f794766b96922bfefe96137ae8e06edd18cc98ec2035838c0413ccb686b1b4f8",
+    "zimCheck": "ok"
+   },
+   "zim": "bastion-web_www.energy.gov_2026-12.zim",
+   "bytes": 25628144,
+   "sha256": "9e50c9e3f7301e4ef8c10663937cfa15860aa529756d1af9aa76805c58265e2c",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.epa.gov": {
+   "seeds": [
+    {
+     "id": "C0012",
+     "url": "https://www.epa.gov/air-quality/wildland-fires-and-smoke",
+     "scope": "page",
+     "fmt": "HTML",
+     "title": "Wildland Fires and Smoke"
+    },
+    {
+     "id": "C0063",
+     "url": "https://www.epa.gov/septic/frequent-questions-septic-systems",
+     "scope": "page",
+     "fmt": "HTML",
+     "title": "Frequent Questions on Septic Systems"
+    },
+    {
+     "id": "F0206",
+     "url": "https://www.epa.gov/privatewells",
+     "scope": "site",
+     "fmt": "HTML site section",
+     "title": "Private Drinking Water Wells"
+    },
+    {
+     "id": "F0220",
+     "url": "https://www.epa.gov/septic",
+     "scope": "site",
+     "fmt": "HTML site section",
+     "title": "Septic Systems (Decentralized/Onsite Systems), including SepticSmart"
+    },
+    {
+     "id": "F0236",
+     "url": "https://www.epa.gov/insect-repellents",
+     "scope": "site",
+     "fmt": "HTML site section",
+     "title": "Repellents: Protection against Mosquitoes, Ticks and Other Arthropods"
+    },
+    {
+     "id": "F0270",
+     "url": "https://www.epa.gov/asbestos",
+     "scope": "site",
+     "fmt": "HTML site section",
+     "title": "Asbestos (Protect Your Family from Exposures to Asbestos)"
+    },
+    {
+     "id": "F0331",
+     "url": "https://www.epa.gov/natural-disasters/flooding",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "EPA Natural Disasters: Flooding (flood cleanup, mold, drinking water, septic) and Mold pages"
+    },
+    {
+     "id": "F0554",
+     "url": "https://www.epa.gov/burnwise",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Burn Wise (best burn practices; choosing appliances; installation and maintenance; firewood storage)"
+    },
+    {
+     "id": "F0607",
+     "url": "https://www.epa.gov/burnwise/best-wood-burning-practices",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Burn Wise (Best Wood-Burning Practices; Tips for a Better Burn)"
+    },
+    {
+     "id": "F0831",
+     "url": "https://www.epa.gov/eco-research/ecoregions",
+     "scope": "site",
+     "fmt": "HTML + map files",
+     "title": "Ecoregions (maps and descriptions)"
+    },
+    {
+     "id": "F0267",
+     "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+     "scope": "page",
+     "fmt": "PDF + HTML",
+     "title": "A Brief Guide to Mold, Moisture and Your Home"
+    },
+    {
+     "id": "F0200",
+     "url": "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water",
+     "scope": "page",
+     "fmt": "HTML page + print PDF",
+     "title": "Emergency Disinfection of Drinking Water"
+    },
+    {
+     "id": "F0269",
+     "url": "https://www.epa.gov/lead",
+     "scope": "page",
+     "fmt": "HTML site section + PDF pamphlet",
+     "title": "Lead (including the pamphlet 'Protect Your Family from Lead in Your Home')"
+    }
+   ],
+   "name": "bastion-web_www.epa.gov",
+   "exit": 0,
+   "minutes": 48.1,
+   "captured": "2026-12-04",
+   "crawled": 769,
+   "total": 920,
+   "failed": 151,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 4000,
+   "previous": {
+    "zim": "bastion-web_www.epa.gov_2026-12.zim",
+    "bytes": 1838314666,
+    "sha256": "80ee31588d57f77b26c6d58c3765759ebf0af95051c65495a3d786f4d6dd49b2",
+    "zimCheck": "ok"
+   },
+   "zim": "bastion-web_www.epa.gov_2026-12.zim",
+   "bytes": 953126849,
+   "sha256": "4b5ac6d60c0f1a75d62ad9e30e0a7591b79c5354bf4c47da2cb00fb0600dd868",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.faa.gov": {
+   "seeds": [
+    {
+     "id": "F0667",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/index.html",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Aeronautical Information Manual (AIM)"
+    },
+    {
+     "id": "F0311",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/",
+     "scope": "page",
+     "fmt": "HTML site (PDF also offered on faa.gov/…",
+     "title": "Aeronautical Information Manual (AIM)"
+    },
+    {
+     "id": "F0776",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation",
+     "scope": "page",
+     "fmt": "PDF",
+     "title": "Pilot's Handbook of Aeronautical Knowledge"
+    },
+    {
+     "id": "F0777",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/airplane_handbook",
+     "scope": "page",
+     "fmt": "PDF",
+     "title": "Airplane Flying Handbook"
+    },
+    {
+     "id": "F0778",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation",
+     "scope": "page",
+     "fmt": "PDF",
+     "title": "Aviation Maintenance Technician Handbook — General; Airframe (Vol 1 & 2); Powerplant (Vol 1 & 2)"
+    },
+    {
+     "id": "F0780",
+     "url": "https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentID/99861",
+     "scope": "page",
+     "fmt": "PDF",
+     "title": "Acceptable Methods, Techniques, and Practices — Aircraft Inspection and Repair"
+    },
+    {
+     "id": "F0789",
+     "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/",
+     "scope": "page",
+     "fmt": "PDF",
+     "title": "Aeronautical Chart Users' Guide"
+    },
+    {
+     "id": "F0803",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation",
+     "scope": "page",
+     "fmt": "PDF",
+     "title": "Aviation Weather Handbook"
+    }
+   ],
+   "name": "bastion-web_www.faa.gov",
+   "exit": 0,
+   "minutes": 7.8,
+   "captured": "2026-12-04",
+   "crawled": 223,
+   "total": 223,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 3200,
+   "zim": "bastion-web_www.faa.gov_2026-12.zim",
+   "bytes": 2480394922,
+   "sha256": "77064198abe0c768ce3dca7c5f51f58239b56f5a500d8bd77800a7cf88798144",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.fao.org": {
+   "seeds": [
+    {
+     "id": "F0459",
+     "url": "https://www.fao.org/4/x3996e/x3996e00.htm",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Improving Nutrition Through Home Gardening: A Training Package for Preparing Field Workers in Africa"
+    },
+    {
+     "id": "F0465",
+     "url": "https://www.fao.org/4/r4082e/r4082e00.htm",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Irrigation Water Management: Training Manual No. 1 - Introduction to Irrigation (first of the Irrigation Water Managemen"
+    },
+    {
+     "id": "F0479",
+     "url": "https://www.fao.org/4/t0690e/t0690e00.htm",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "A manual for the primary animal health care worker (working guide; guidelines for training; guidelines for adaptation)"
+    },
+    {
+     "id": "F0482",
+     "url": "https://www.fao.org/4/t0279e/t0279e00.htm",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Guidelines for slaughtering, meat cutting and further processing"
+    },
+    {
+     "id": "F0484",
+     "url": "https://www.fao.org/4/t0756e/t0756e00.htm",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Manual on meat inspection for developing countries"
+    },
+    {
+     "id": "F0488",
+     "url": "https://www.fao.org/fishery/static/FAO_Training/FAO_Training/General/intro_e.htm",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Simple methods for aquaculture: FAO Training Series (Vol. 4 Water; 6 Soil; 16 Topography parts 1-2; 20 Pond construction"
+    },
+    {
+     "id": "F0492",
+     "url": "https://www.fao.org/4/x0560e/x0560e00.htm",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Fermented Fruits and Vegetables: A Global Perspective"
+    },
+    {
+     "id": "F0496",
+     "url": "https://www.fao.org/4/x6932e/x6932e00.htm",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Manual on simple methods of meat preservation"
+    },
+    {
+     "id": "F0499",
+     "url": "https://www.fao.org/4/t1838e/t1838e00.htm",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Grain storage techniques: Evolution and trends in developing countries"
+    },
+    {
+     "id": "F0515",
+     "url": "https://www.fao.org/4/x0490e/x0490e00.htm",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Crop evapotranspiration: Guidelines for computing crop water requirements"
+    },
+    {
+     "id": "F0521",
+     "url": "https://www.fao.org/4/y5686e/y5686e00.htm",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Human energy requirements: Report of a Joint FAO/WHO/UNU Expert Consultation, Rome, 17-24 October 2001"
+    },
+    {
+     "id": "F0614",
+     "url": "https://www.fao.org/4/w7241e/w7241e00.htm",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Renewable biological systems for alternative sustainable energy production"
+    },
+    {
+     "id": "F0618",
+     "url": "https://www.fao.org/4/t0541e/T0541E00.htm",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Biogas processes for sustainable development"
+    },
+    {
+     "id": "F0622",
+     "url": "https://www.fao.org/4/t0512e/T0512e00.htm",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Wood gas as engine fuel"
+    },
+    {
+     "id": "F0693",
+     "url": "https://www.fao.org/4/ah637e/ah637e00.htm",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Agricultural engineering in development - Basic blacksmithing: a training manual"
+    },
+    {
+     "id": "F0694",
+     "url": "https://www.fao.org/4/ah635e/ah635e00.htm",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Agricultural engineering in development - Intermediate blacksmithing: a training manual"
+    },
+    {
+     "id": "F0709",
+     "url": "https://www.fao.org/4/x5328e/x5328e00.htm",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Simple technologies for charcoal making"
+    },
+    {
+     "id": "F0710",
+     "url": "https://www.fao.org/4/x5555e/x5555e00.htm",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Industrial charcoal making"
+    }
+   ],
+   "name": "bastion-web_www.fao.org",
+   "exit": 0,
+   "minutes": 18.8,
+   "captured": "2026-12-04",
+   "crawled": 780,
+   "total": 780,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 4000,
+   "previous": {
+    "zim": "bastion-web_www.fao.org_2026-12.zim",
+    "bytes": 56907662,
+    "sha256": "05c4538a85f22f19c156b31bb71f46da261ceb12b7d98053c98e4e6020180475",
+    "zimCheck": "ok"
+   },
+   "zim": "bastion-web_www.fao.org_2026-12.zim",
+   "bytes": 56922946,
+   "sha256": "d62b98808ff81e1562ec1ea55541f6290cda37beea792afaf69768ea7ef75b9f",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.fda.gov": {
+   "seeds": [
+    {
+     "id": "C0039",
+     "url": "https://www.fda.gov/emergency-situations-medical-devices",
+     "scope": "page",
+     "fmt": "HTML",
+     "title": "Emergency Situations (Medical Devices)"
+    },
+    {
+     "id": "F0137",
+     "url": "https://www.fda.gov/emergency-preparedness-and-response/mcm-legal-regulatory-and-policy-framework/expiration-dating-extension",
+     "scope": "page",
+     "fmt": "HTML (+ linked PDFs)",
+     "title": "Expiration Dating Extension (Shelf-Life Extension Program, doxycycline, potassium iodide, Tamiflu, auto-injectors, nalox"
+    }
+   ],
+   "name": "bastion-web_www.fda.gov",
+   "exit": 0,
+   "minutes": 0.5,
+   "captured": "2026-12-04",
+   "crawled": 2,
+   "total": 2,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 800,
+   "previous": {
+    "zim": "bastion-web_www.fda.gov_2026-12.zim",
+    "bytes": 1338037,
+    "sha256": "1d4cfadb672b82812927087e0af45ef13328bfbc16a90841bf363e870df4f847",
+    "zimCheck": "ok"
+   },
+   "zim": "bastion-web_www.fda.gov_2026-12.zim",
+   "bytes": 2685359,
+   "sha256": "1f0e8f8e2eaa539ca63b30f84d1baa54a74ccb03c183bbb9c4040ad090c27bd8",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.fmcs.gov": {
+   "seeds": [
+    {
+     "id": "F0987",
+     "url": "https://www.fmcs.gov/resources/",
+     "scope": "site",
+     "fmt": "HTML",
+     "title": "FMCS Resources"
+    }
+   ],
+   "name": "bastion-web_www.fmcs.gov",
+   "exit": 0,
+   "minutes": 3.0,
+   "captured": "2026-12-04",
+   "crawled": 96,
+   "total": 96,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "previous": {
+    "zim": "bastion-web_www.fmcs.gov_2026-12.zim",
+    "bytes": 160115108,
+    "sha256": "cf55ba55a0c0f64834cabcf0fa807a7b404401c69d4adeac4da84fca46ade2a6",
+    "zimCheck": "ok"
+   },
+   "zim": "bastion-web_www.fmcs.gov_2026-12.zim",
+   "bytes": 29695661,
+   "sha256": "d45b84aee500f2d6b4be0357a08a6cbcd8733d30ad33d7634061352749e1ea5b",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.fmcsa.dot.gov": {
+   "seeds": [
+    {
+     "id": "F0795",
+     "url": "https://www.fmcsa.dot.gov/regulations/cargo-securement/cargo-securement-rules",
+     "scope": "page",
+     "fmt": "HTML site",
+     "title": "Driver's Handbook on Cargo Securement"
+    }
+   ],
+   "name": "bastion-web_www.fmcsa.dot.gov",
+   "exit": 0,
+   "minutes": 0.5,
+   "captured": "2026-12-04",
+   "crawled": 1,
+   "total": 1,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_www.fmcsa.dot.gov_2026-12.zim",
+   "bytes": 679907,
+   "sha256": "e2228be96e8aab19fbe5dbdd3a8de1112faed685a69de648153b99f11458f9e0",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.foodsafety.gov": {
+   "seeds": [
+    {
+     "id": "C0037",
+     "url": "https://www.foodsafety.gov/food-safety-charts/food-safety-during-power-outage",
+     "scope": "page",
+     "fmt": "HTML",
+     "title": "Food Safety During Power Outage"
+    }
+   ],
+   "name": "bastion-web_www.foodsafety.gov",
+   "exit": 0,
+   "minutes": 0.3,
+   "captured": "2026-12-03",
+   "crawled": 1,
+   "total": 1,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_www.foodsafety.gov_2026-12.zim",
+   "bytes": 551752,
+   "sha256": "a6692ddc713cc551ee1ded77735e27682698f7db76a314e4bba77888bd149c89",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.fs.usda.gov": {
+   "seeds": [
+    {
+     "id": "F0141",
+     "url": "https://www.fs.usda.gov/wildflowers/ethnobotany/medicinal/index.shtml",
+     "scope": "page",
+     "fmt": "HTML",
+     "title": "Medicinal Botany (Celebrating Wildflowers, Ethnobotany)"
+    },
+    {
+     "id": "F0286",
+     "url": "https://www.fs.usda.gov/wildflowers/ethnobotany/food/index.shtml",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Ethnobotany: Food (Celebrating Wildflowers)"
+    },
+    {
+     "id": "F0308",
+     "url": "https://www.fs.usda.gov/visit/know-before-you-go/if-you-get-lost",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "If You Get Lost"
+    },
+    {
+     "id": "F0315",
+     "url": "https://www.fs.usda.gov/visit/know-before-you-go",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Know Before You Go (camping, hiking, hunting, water safety, hypothermia, heat, lightning, avalanches, bears, mountain li"
+    },
+    {
+     "id": "F0307",
+     "url": "https://www.fs.usda.gov/t-d/pubs/htmlpubs/htm07232806/",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Trail Construction and Maintenance Notebook"
+    }
+   ],
+   "name": "bastion-web_www.fs.usda.gov",
+   "exit": 0,
+   "minutes": 4.5,
+   "captured": "2026-12-04",
+   "crawled": 115,
+   "total": 116,
+   "failed": 1,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 2400,
+   "previous": {
+    "zim": "bastion-web_www.fs.usda.gov_2026-12.zim",
+    "bytes": 43383933,
+    "sha256": "16f16841a8ef0e7bc888a0ddda1511138f47ca04e1a782b1e055c6c93b4dd264",
+    "zimCheck": "ok"
+   },
+   "zim": "bastion-web_www.fs.usda.gov_2026-12.zim",
+   "bytes": 45919520,
+   "sha256": "e37272e6fa4a3b7063623d608bfdd2ef9b88513e6dc158c195d8da0178e91fb4",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.fsis.usda.gov": {
+   "seeds": [
+    {
+     "id": "F0494",
+     "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/meat-fish/jerky",
+     "scope": "page",
+     "fmt": "HTML page",
+     "title": "Jerky and Food Safety"
+    },
+    {
+     "id": "F0260",
+     "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+     "scope": "page",
+     "fmt": "HTML page",
+     "title": "Safe Minimum Internal Temperature Chart"
+    },
+    {
+     "id": "F0262",
+     "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/steps-keep-food-safe",
+     "scope": "page",
+     "fmt": "HTML page",
+     "title": "Keeping Food Safe During an Emergency"
+    },
+    {
+     "id": "F0495",
+     "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/smoking-meat-and-poultry",
+     "scope": "page",
+     "fmt": "HTML page",
+     "title": "Smoking Meat and Poultry"
+    }
+   ],
+   "name": "bastion-web_www.fsis.usda.gov",
+   "exit": 0,
+   "minutes": 0.8,
+   "captured": "2026-12-04",
+   "crawled": 4,
+   "total": 4,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 1600,
+   "previous": {
+    "zim": "bastion-web_www.fsis.usda.gov_2026-12.zim",
+    "bytes": 4322853,
+    "sha256": "9914f249ef14278a35bfc354a05f31aa60c5f8ab061de7b41a06ebddf8feb028",
+    "zimCheck": "ok"
+   },
+   "zim": "bastion-web_www.fsis.usda.gov_2026-12.zim",
+   "bytes": 3731042,
+   "sha256": "6ba68bfccc3e05a5a24787845ea7447e9aae57cfd669f16843b04b915bef824e",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.gao.gov": {
+   "seeds": [
+    {
+     "id": "F1000",
+     "url": "https://www.gao.gov/greenbook",
+     "scope": "page",
+     "fmt": "PDF",
+     "title": "Standards for Internal Control in the Federal Government (Green Book)"
+    }
+   ],
+   "name": "bastion-web_www.gao.gov",
+   "exit": 0,
+   "minutes": 0.5,
+   "captured": "2026-12-03",
+   "crawled": 2,
+   "total": 2,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_www.gao.gov_2026-12.zim",
+   "bytes": 23066194,
+   "sha256": "0682163ff2358aad35b3d4a83d020ebe24f4dab1d3677d6814c67b3c0e8c05da",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.genome.gov": {
+   "seeds": [
+    {
+     "id": "F0884",
+     "url": "https://www.genome.gov/genetics-glossary",
+     "scope": "site",
+     "fmt": "HTML site (with audio)",
+     "title": "Talking Glossary of Genomic and Genetic Terms"
+    }
+   ],
+   "name": "bastion-web_www.genome.gov",
+   "exit": 0,
+   "minutes": 15.8,
+   "captured": "2026-12-04",
+   "crawled": 230,
+   "total": 232,
+   "failed": 2,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "previous": {
+    "zim": "bastion-web_www.genome.gov_2026-12.zim",
+    "bytes": 401874897,
+    "sha256": "72f1a3447535a8106b46704c9b8f7dfbdaa63d1b45c1208d60034593d28ff1b0",
+    "zimCheck": "ok"
+   },
+   "zim": "bastion-web_www.genome.gov_2026-12.zim",
+   "bytes": 119225745,
+   "sha256": "4304456994e8d2aa7ef75489c919880db02440879a2003c6b30318c692e780c6",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.gps.gov": {
+   "seeds": [
+    {
+     "id": "F0758",
+     "url": "https://www.gps.gov/",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "GPS.gov"
+    }
+   ],
+   "name": "bastion-web_www.gps.gov",
+   "exit": 0,
+   "minutes": 14.0,
+   "captured": "2026-12-04",
+   "crawled": 400,
+   "total": 400,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": true,
+   "pageLimit": 400,
+   "previous": {
+    "zim": "bastion-web_www.gps.gov_2026-12.zim",
+    "bytes": 830664969,
+    "sha256": "94d38f303b0fd5d08d1f6b32dd340a7d573e3de882917db0fada24c4f8b23186",
+    "zimCheck": "ok"
+   },
+   "zim": "bastion-web_www.gps.gov_2026-12.zim",
+   "bytes": 558900741,
+   "sha256": "11df8e55500ded8ff3895142f8bf99d8af8b1cf7d907b657fe3637393d6a88f3",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.healthdirect.gov.au": {
+   "seeds": [
+    {
+     "id": "F0004",
+     "url": "https://www.healthdirect.gov.au/first-aid",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "First aid basics (and linked pages: bites and stings, snake bites, burns and scalds, CPR)"
+    }
+   ],
+   "name": "bastion-web_www.healthdirect.gov.au",
+   "exit": 0,
+   "minutes": 0.3,
+   "captured": "2026-12-03",
+   "crawled": 1,
+   "total": 1,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_www.healthdirect.gov.au_2026-12.zim",
+   "bytes": 1110030,
+   "sha256": "f15b90350ca406c3711aa534fcfcd46fd79dd134e61a65ac37a0c84fbfe84e3f",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.justice.gov": {
+   "seeds": [
+    {
+     "id": "F0920",
+     "url": "https://www.justice.gov/jm/justice-manual",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Justice Manual"
+    },
+    {
+     "id": "F0984",
+     "url": "https://www.justice.gov/jm/1-16000-department-justice-policy-use-force",
+     "scope": "page",
+     "fmt": "HTML",
+     "title": "Department of Justice Policy on Use of Force (Justice Manual 1-16.000)"
+    }
+   ],
+   "name": "bastion-web_www.justice.gov",
+   "exit": 0,
+   "minutes": 0.3,
+   "captured": "2026-12-03",
+   "crawled": 2,
+   "total": 2,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 800,
+   "zim": "bastion-web_www.justice.gov_2026-12.zim",
+   "bytes": 5708138,
+   "sha256": "0b97c641a6e65c682d6e8a381cf18dcde38bff5e120bdf1c38edb18580e0ddf3",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.loc.gov": {
+   "seeds": [
+    {
+     "id": "C0055",
+     "url": "https://www.loc.gov/free-to-use/",
+     "scope": "site",
+     "fmt": "HTML/images",
+     "title": "Free to Use and Reuse"
+    },
+    {
+     "id": "F0682",
+     "url": "https://www.loc.gov/preservation/digital/formats/",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Sustainability of Digital Formats: Planning for Library of Congress Collections"
+    },
+    {
+     "id": "F0900",
+     "url": "https://www.loc.gov/nls/services-and-resources/informational-publications/braille-resources-for-transcribers-and-teachers-of-braille/",
+     "scope": "site",
+     "fmt": "HTML page",
+     "title": "Braille Resources for Transcribers and Teachers of Braille (resource list)"
+    },
+    {
+     "id": "F0905",
+     "url": "https://www.loc.gov/preservation/care/",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Collections Care"
+    },
+    {
+     "id": "F1012",
+     "url": "https://www.loc.gov/preservation/care/",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Collections Care (care, handling and storage of books, paper, photographs, scrapbooks, audio, film, newspapers)"
+    },
+    {
+     "id": "F1013",
+     "url": "https://www.loc.gov/preservation/emergprep/",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Emergency Management: What to do when collections get wet; response and recovery"
+    }
+   ],
+   "name": "bastion-web_www.loc.gov",
+   "exit": 0,
+   "minutes": 34.0,
+   "captured": "2026-12-04",
+   "crawled": 986,
+   "total": 986,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 2400,
+   "zim": "bastion-web_www.loc.gov_2026-12.zim",
+   "bytes": 312708809,
+   "sha256": "c915fb470c9b9419a248f8e1317c8efdde975854118d7c0d27a3e1dc2263b0e5",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.navcen.uscg.gov": {
+   "seeds": [
+    {
+     "id": "F0690",
+     "url": "https://www.navcen.uscg.gov/maritime-telecommunications",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Maritime Telecommunications pages: U.S. VHF Channel Information; HF Distress Frequencies; MF and HF Channel Information;"
+    },
+    {
+     "id": "F0764",
+     "url": "https://www.navcen.uscg.gov/navigation-rules-amalgamated",
+     "scope": "page",
+     "fmt": "PDF",
+     "title": "Navigation Rules and Regulations Handbook (International and Inland)"
+    }
+   ],
+   "name": "bastion-web_www.navcen.uscg.gov",
+   "exit": 0,
+   "minutes": 0.5,
+   "captured": "2026-12-03",
+   "crawled": 5,
+   "total": 5,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 800,
+   "zim": "bastion-web_www.navcen.uscg.gov_2026-12.zim",
+   "bytes": 8124081,
+   "sha256": "b744419b0878f651a922908b6e0b9ccadc08ef8b916cdd3614419c05e143a1aa",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.navsea.navy.mil": {
+   "seeds": [
+    {
+     "id": "F0063",
+     "url": "https://www.navsea.navy.mil/Home/SUPSALV/00C3-Diving/Diving-Publications/",
+     "scope": "page",
+     "fmt": "PDF",
+     "title": "U.S. Navy Diving Manual"
+    }
+   ],
+   "name": "bastion-web_www.navsea.navy.mil",
+   "exit": 0,
+   "minutes": 0.5,
+   "captured": "2026-12-03",
+   "crawled": 8,
+   "total": 8,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_www.navsea.navy.mil_2026-12.zim",
+   "bytes": 24347998,
+   "sha256": "9d9f1cb31bb54af488e8aceac2e31a16aba516420d195dc8dc737e8247dbd08c",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.ncbi.nlm.nih.gov": {
+   "seeds": [
+    {
+     "id": "C0026",
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK620891/",
+     "scope": "site",
+     "fmt": "HTML",
+     "title": "Adventure Travel"
+    },
+    {
+     "id": "F0196",
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK501922/",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Drugs and Lactation Database (LactMed)"
+    }
+   ],
+   "name": "bastion-web_www.ncbi.nlm.nih.gov",
+   "exit": 0,
+   "minutes": 0.3,
+   "captured": "2026-12-03",
+   "crawled": 2,
+   "total": 2,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 800,
+   "zim": "bastion-web_www.ncbi.nlm.nih.gov_2026-12.zim",
+   "bytes": 853806,
+   "sha256": "2c8faf8a4c705f9f8d69972800cdd380d890afeefcb8bc526190661a12b4b4e2",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.nccih.nih.gov": {
+   "seeds": [
+    {
+     "id": "F0140",
+     "url": "https://www.nccih.nih.gov/health/herbsataglance",
+     "scope": "page",
+     "fmt": "HTML",
+     "title": "Herbs at a Glance (56 herb fact sheets; also the HerbList app)"
+    }
+   ],
+   "name": "bastion-web_www.nccih.nih.gov",
+   "exit": 0,
+   "minutes": 0.3,
+   "captured": "2026-12-03",
+   "crawled": 1,
+   "total": 1,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_www.nccih.nih.gov_2026-12.zim",
+   "bytes": 936985,
+   "sha256": "412bdc89fe3d4d389241bb49eb1cb2b6f029efc6198f6f1751c72680783be98d",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.nei.nih.gov": {
+   "seeds": [
+    {
+     "id": "F0176",
+     "url": "https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Eye Conditions and Diseases (A-Z)"
+    }
+   ],
+   "name": "bastion-web_www.nei.nih.gov",
+   "exit": 0,
+   "minutes": 3.0,
+   "captured": "2026-12-04",
+   "crawled": 57,
+   "total": 57,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "previous": {
+    "zim": "bastion-web_www.nei.nih.gov_2026-12.zim",
+    "bytes": 75187964,
+    "sha256": "cafcd172455a1ffbbe5510052eaf3a60f9810065e6e6ec84f8f50a32ece26d65",
+    "zimCheck": "ok"
+   },
+   "zim": "bastion-web_www.nei.nih.gov_2026-12.zim",
+   "bytes": 8058645,
+   "sha256": "eea2d40f7072341cd917ccfead06fbf0c86a3830f9b0d522a2d252dd2b5e25c0",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.netc.navy.mil": {
+   "seeds": [
+    {
+     "id": "F0643",
+     "url": "https://www.netc.navy.mil/Resources/NETC-Directives/NETC-NAVEDTRA-Manuals/",
+     "scope": "page",
+     "fmt": "PDF",
+     "title": "Basic Machines; Engineman; Machinist's Mate; Boiler Technician; Electrician's Mate; Construction Electrician Basic/Advan"
+    },
+    {
+     "id": "F0651",
+     "url": "https://www.netc.navy.mil/Resources/NETC-Directives/NETC-NAVEDTRA-Manuals/",
+     "scope": "page",
+     "fmt": "PDF",
+     "title": "Navy Electricity and Electronics Training Series (NEETS), Modules 1 to 24"
+    }
+   ],
+   "name": "bastion-web_www.netc.navy.mil",
+   "exit": 0,
+   "minutes": 0.3,
+   "captured": "2026-12-03",
+   "crawled": 12,
+   "total": 12,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 800,
+   "zim": "bastion-web_www.netc.navy.mil_2026-12.zim",
+   "bytes": 33071119,
+   "sha256": "6cb27648dfd2d498d3f87601f16031a0dc649c64ec4685d3e71a284db7b9d135",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.nhc.noaa.gov": {
+   "seeds": [
+    {
+     "id": "F0328",
+     "url": "https://www.nhc.noaa.gov/prepare/",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "NHC Hurricane Preparedness and storm-surge pages"
+    }
+   ],
+   "name": "bastion-web_www.nhc.noaa.gov",
+   "exit": 0,
+   "minutes": 0.5,
+   "captured": "2026-12-03",
+   "crawled": 1,
+   "total": 1,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_www.nhc.noaa.gov_2026-12.zim",
+   "bytes": 12585545,
+   "sha256": "7bbf986be6847e76c77c4be6fbbc46b44e357e7fc31d5b1832da5e414074d865",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.nhlbi.nih.gov": {
+   "seeds": [
+    {
+     "id": "F0124",
+     "url": "https://www.nhlbi.nih.gov/health",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "NHLBI Health Topics (A-Z, 104 topics)"
+    }
+   ],
+   "name": "bastion-web_www.nhlbi.nih.gov",
+   "exit": 0,
+   "minutes": 23.3,
+   "captured": "2026-12-04",
+   "crawled": 360,
+   "total": 360,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "previous": {
+    "zim": "bastion-web_www.nhlbi.nih.gov_2026-12.zim",
+    "bytes": 390400286,
+    "sha256": "9201ccf8d758f008d776bf73d54203166436a66fbc481f2b8864165f394d389f",
+    "zimCheck": "ok"
+   },
+   "zim": "bastion-web_www.nhlbi.nih.gov_2026-12.zim",
+   "bytes": 102818171,
+   "sha256": "261f9b04369dd97f4052839f5dcd7f695ce528c11a6de3c8a4f7248759446445",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.nhs.uk": {
+   "seeds": [
+    {
+     "id": "F0003",
+     "url": "https://www.nhs.uk/conditions/burns-and-scalds/",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "NHS website condition pages (Burns and scalds; Snake bites; other injury pages)"
+    }
+   ],
+   "name": "bastion-web_www.nhs.uk",
+   "exit": 0,
+   "minutes": 0.3,
+   "captured": "2026-12-03",
+   "crawled": 1,
+   "total": 1,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_www.nhs.uk_2026-12.zim",
+   "bytes": 261683,
+   "sha256": "b46de379aaddc3a7d92ec1d7ed4c611bde325eea7e26f6025593178d62a62382",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.niams.nih.gov": {
+   "seeds": [
+    {
+     "id": "F0178",
+     "url": "https://www.niams.nih.gov/health-topics",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "NIAMS Health Topics (skin diseases; also arthritis, muscle and bone)"
+    }
+   ],
+   "name": "bastion-web_www.niams.nih.gov",
+   "exit": 0,
+   "minutes": 6.0,
+   "captured": "2026-12-03",
+   "crawled": 161,
+   "total": 161,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_www.niams.nih.gov_2026-12.zim",
+   "bytes": 33382012,
+   "sha256": "60b869c86fdc9a4a2c9851a4b68c58528163b44cd5df83d80b6d74879a467966",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.nidcd.nih.gov": {
+   "seeds": [
+    {
+     "id": "F0177",
+     "url": "https://www.nidcd.nih.gov/health",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "NIDCD Health Information (hearing, ear infections, balance)"
+    }
+   ],
+   "name": "bastion-web_www.nidcd.nih.gov",
+   "exit": 0,
+   "minutes": 5.3,
+   "captured": "2026-12-03",
+   "crawled": 150,
+   "total": 150,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_www.nidcd.nih.gov_2026-12.zim",
+   "bytes": 75035719,
+   "sha256": "605bb3661399e3f6df913e105550bd0dafad8da42b58b429622598c54658c07b",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.niddk.nih.gov": {
+   "seeds": [
+    {
+     "id": "F0123",
+     "url": "https://www.niddk.nih.gov/health-information",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "NIDDK Health Information"
+    }
+   ],
+   "name": "bastion-web_www.niddk.nih.gov",
+   "exit": 0,
+   "minutes": 59.6,
+   "captured": "2026-12-04",
+   "crawled": 400,
+   "total": 400,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": true,
+   "pageLimit": 400,
+   "previous": {
+    "zim": "bastion-web_www.niddk.nih.gov_2026-12.zim",
+    "bytes": 273235813,
+    "sha256": "a0ab6d3b860d0d46eafe3583ef003b2ec15a1391c7b502beb25df277997b3bf7",
+    "zimCheck": "ok"
+   },
+   "zim": "bastion-web_www.niddk.nih.gov_2026-12.zim",
+   "bytes": 197601404,
+   "sha256": "6668212c4681afe3ea6a77dbe1da42b2c14f4ef748d75d3c3a4a13b02bea59f5",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.ninds.nih.gov": {
+   "seeds": [
+    {
+     "id": "F0125",
+     "url": "https://www.ninds.nih.gov/health-information/disorders",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "NINDS Health Information: Disorders A-Z (epilepsy and seizures, stroke, headache)"
+    }
+   ],
+   "name": "bastion-web_www.ninds.nih.gov",
+   "exit": 0,
+   "minutes": 21.5,
+   "captured": "2026-12-03",
+   "crawled": 164,
+   "total": 164,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_www.ninds.nih.gov_2026-12.zim",
+   "bytes": 50791749,
+   "sha256": "b55404b24c8a8b0b1b5d3f4e43f4853b5cdb516b1be01d1c3ccf65c00ab4bdab",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.nist.gov": {
+   "seeds": [
+    {
+     "id": "F0670",
+     "url": "https://www.nist.gov/pml/time-and-frequency-division/time-distribution/radio-station-wwv",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Radio Station WWV (with WWVH, broadcast format and digital time code pages)"
+    },
+    {
+     "id": "F0671",
+     "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/time-frequency-z",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Time and Frequency from A to Z"
+    },
+    {
+     "id": "F0770",
+     "url": "https://www.nist.gov/pml/time-and-frequency-division/time-distribution/radio-station-wwv",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Radio Station WWV (and WWV/WWVH Digital Time Code and Broadcast Format)"
+    }
+   ],
+   "name": "bastion-web_www.nist.gov",
+   "exit": 0,
+   "minutes": 6.5,
+   "captured": "2026-12-03",
+   "crawled": 45,
+   "total": 80,
+   "failed": 35,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 1200,
+   "zim": "bastion-web_www.nist.gov_2026-12.zim",
+   "bytes": 16634692,
+   "sha256": "7fc427bddfcc596cf56f0d325eb37e1b7c6d4f20db6f64757f223d52bafdde4c",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.noaa.gov": {
+   "seeds": [
+    {
+     "id": "F0351",
+     "url": "https://www.noaa.gov/jetstream",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "JetStream - An Online School for Weather (atmosphere, thunderstorms, lightning, derechos, tropical weather, tsunamis, ra"
+    }
+   ],
+   "name": "bastion-web_www.noaa.gov",
+   "exit": 0,
+   "minutes": 12.3,
+   "captured": "2026-12-03",
+   "crawled": 337,
+   "total": 338,
+   "failed": 1,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_www.noaa.gov_2026-12.zim",
+   "bytes": 608232881,
+   "sha256": "57c065513ef758cea6d09500bd514a7dd1f5869cfc37b2a92c15a69dcf2a5152",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.nps.gov": {
+   "seeds": [
+    {
+     "id": "F0104",
+     "url": "https://www.nps.gov/dena/planyourvisit/part2medicalissues.htm",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Denali Mountaineering: Part 2 - Mountaineering Medical Issues (acute altitude sickness, HACE, HAPE, frostbite)"
+    },
+    {
+     "id": "F0293",
+     "url": "https://www.nps.gov/subjects/bears/safety.htm",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Staying Safe Around Bears"
+    },
+    {
+     "id": "F0312",
+     "url": "https://www.nps.gov/articles/hiking-safety.htm",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Hike Smart"
+    },
+    {
+     "id": "F0313",
+     "url": "https://www.nps.gov/articles/10essentials.htm",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Ten Essentials"
+    },
+    {
+     "id": "F0314",
+     "url": "https://www.nps.gov/articles/leave-no-trace-seven-principles.htm",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Leave No Trace Seven Principles"
+    },
+    {
+     "id": "F0814",
+     "url": "https://www.nps.gov/subjects/geology/index.htm",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "NPS Geology (subject site)"
+    },
+    {
+     "id": "F1015",
+     "url": "https://www.nps.gov/subjects/museums/conserve-o-grams.htm",
+     "scope": "page",
+     "fmt": "PDF (leaflets)",
+     "title": "Conserve O Gram technical leaflet series"
+    },
+    {
+     "id": "F0722",
+     "url": "https://www.nps.gov/subjects/museums/conserve-o-grams.htm",
+     "scope": "page",
+     "fmt": "PDF",
+     "title": "Conserve O Gram technical leaflets (e.g. 19/23 A Phase Box for the Protection of Books; 13/2 How to Flatten Folded or Ro"
+    }
+   ],
+   "name": "bastion-web_www.nps.gov",
+   "exit": 0,
+   "minutes": 212.8,
+   "captured": "2026-12-04",
+   "crawled": 2210,
+   "total": 2210,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 3200,
+   "previous": {
+    "zim": "bastion-web_www.nps.gov_2026-12.zim",
+    "bytes": 4095294315,
+    "sha256": "d1d7615a237d57354fedd0157d3e04af2760961f3ee444433911535c638ce542",
+    "zimCheck": "ok"
+   },
+   "zim": "bastion-web_www.nps.gov_2026-12.zim",
+   "bytes": 1735531901,
+   "sha256": "906152f87dbc652c35ec46a928fae34b868f1d98113e520420624f29a79196a7",
+   "zimCheck": "ok",
+   "offsite": {
+    "en.wikipedia.org": 1,
+    "www.smokeybear.com": 1
+   }
+  },
+  "www.nrc.gov": {
+   "seeds": [
+    {
+     "id": "F0402",
+     "url": "https://www.nrc.gov/about-nrc/emerg-preparedness.html",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Emergency Preparedness and Response pages (emergency planning zones, protective actions, KI, emergency classification)"
+    }
+   ],
+   "name": "bastion-web_www.nrc.gov",
+   "exit": 0,
+   "minutes": 14.5,
+   "captured": "2026-12-03",
+   "crawled": 400,
+   "total": 400,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": true,
+   "pageLimit": 400,
+   "zim": "bastion-web_www.nrc.gov_2026-12.zim",
+   "bytes": 461692028,
+   "sha256": "da090a8f9858db630285cf875a0171d1e8a52e799fbc4d668cb8f6f4a16bcbdb",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.nrcs.usda.gov": {
+   "seeds": [
+    {
+     "id": "F0448",
+     "url": "https://www.nrcs.usda.gov/resources/guides-and-instructions/technical-references-for-soils",
+     "scope": "page",
+     "fmt": "PDF",
+     "title": "Soil Survey Manual"
+    },
+    {
+     "id": "F0453",
+     "url": "https://www.nrcs.usda.gov/resources/guides-and-instructions/keys-to-soil-taxonomy",
+     "scope": "page",
+     "fmt": "PDF",
+     "title": "Keys to Soil Taxonomy"
+    }
+   ],
+   "name": "bastion-web_www.nrcs.usda.gov",
+   "exit": 0,
+   "minutes": 0.5,
+   "captured": "2026-12-03",
+   "crawled": 5,
+   "total": 5,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 800,
+   "zim": "bastion-web_www.nrcs.usda.gov_2026-12.zim",
+   "bytes": 54946166,
+   "sha256": "a4c4c17c2bfe508d3080cd889b2c82f1715e5dd6df4ba89c20d751db15c50fc8",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.ohchr.org": {
+   "seeds": [
+    {
+     "id": "F0959",
+     "url": "https://www.ohchr.org/en/instruments-mechanisms/instruments/protocol-additional-geneva-conventions-12-august-1949-and",
+     "scope": "page",
+     "fmt": "HTML / PDF",
+     "title": "Protocols Additional to the Geneva Conventions of 12 August 1949 (Protocol I and Protocol II), 1977"
+    },
+    {
+     "id": "F0960",
+     "url": "https://www.ohchr.org/en/instruments-mechanisms/instruments/protocol-additional-geneva-conventions-12-august-1949-and-0",
+     "scope": "page",
+     "fmt": "HTML / PDF",
+     "title": "Geneva Conventions I-IV of 12 August 1949 (full texts)"
+    }
+   ],
+   "name": "bastion-web_www.ohchr.org",
+   "exit": 0,
+   "minutes": 1.8,
+   "captured": "2026-12-03",
+   "crawled": 2,
+   "total": 3,
+   "failed": 1,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 800,
+   "zim": "bastion-web_www.ohchr.org_2026-12.zim",
+   "bytes": 986775,
+   "sha256": "b9a86d74d01f5913ae13132de919f0e56a98368f84572267a909da6292e7dfda",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.osha.gov": {
+   "seeds": [
+    {
+     "id": "C0058",
+     "url": "https://www.osha.gov/woodworking/hazards-solutions",
+     "scope": "page",
+     "fmt": "HTML",
+     "title": "Woodworking: Hazards and Solutions"
+    },
+    {
+     "id": "C0062",
+     "url": "https://www.osha.gov/hurricane/checklist",
+     "scope": "page",
+     "fmt": "HTML",
+     "title": "Safety and Health Checklist for Disaster Recovery Demolition and Construction Activities"
+    },
+    {
+     "id": "F0005",
+     "url": "https://www.osha.gov/medical-first-aid",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Medical and First Aid - Overview (OSHA safety and health topic)"
+    },
+    {
+     "id": "F0747",
+     "url": "https://www.osha.gov/otm",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "OSHA Technical Manual (OTM)"
+    }
+   ],
+   "name": "bastion-web_www.osha.gov",
+   "exit": 0,
+   "minutes": 12.5,
+   "captured": "2026-12-03",
+   "crawled": 66,
+   "total": 66,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 1600,
+   "zim": "bastion-web_www.osha.gov_2026-12.zim",
+   "bytes": 102103819,
+   "sha256": "8b12059952c2dc175b09fe3bc4e5061c83bf035bec501fbb237c928969041b19",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.phmsa.dot.gov": {
+   "seeds": [
+    {
+     "id": "F0444",
+     "url": "https://www.phmsa.dot.gov/training/hazmat/dot-chart-17-markings-labeling-and-placarding-guide",
+     "scope": "page",
+     "fmt": "PDF",
+     "title": "DOT Chart 17: Hazardous Materials Markings, Labeling and Placarding Guide (Spanish: Tabla 17)"
+    }
+   ],
+   "name": "bastion-web_www.phmsa.dot.gov",
+   "exit": 0,
+   "minutes": 0.3,
+   "captured": "2026-12-03",
+   "crawled": 2,
+   "total": 2,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_www.phmsa.dot.gov_2026-12.zim",
+   "bytes": 1132017,
+   "sha256": "233898ddece2939e6d2d8f056e30e780bbc31da513d098008ee6a15f92a4fde8",
+   "zimCheck": "ok",
+   "offsite": {
+    "fonts.gstatic.com": 1
+   }
+  },
+  "www.ready.gov": {
+   "seeds": [
+    {
+     "id": "F0198",
+     "url": "https://www.ready.gov/water",
+     "scope": "page",
+     "fmt": "HTML page + PDF",
+     "title": "Water (Ready.gov) and 'Food and Water in an Emergency'"
+    },
+    {
+     "id": "F0326",
+     "url": "https://www.ready.gov/publications",
+     "scope": "page",
+     "fmt": "PDF",
+     "title": "Ready.gov free publications: Emergency Supply List; Family Communication Plan fillable card (2025-06); Disaster Prepared"
+    },
+    {
+     "id": "F0357",
+     "url": "https://www.ready.gov/avalanche",
+     "scope": "page",
+     "fmt": "HTML / PDF",
+     "title": "Ready.gov Avalanche page and Avalanche Hazard Information Sheet"
+    },
+    {
+     "id": "F0360",
+     "url": "https://www.ready.gov/power-outages",
+     "scope": "page",
+     "fmt": "HTML / PDF",
+     "title": "Ready.gov Power Outages page and Power Outage Hazard Information Sheet"
+    },
+    {
+     "id": "F0373",
+     "url": "https://www.ready.gov/recovering-disaster",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Ready.gov Recovering from Disaster"
+    },
+    {
+     "id": "F0423",
+     "url": "https://www.ready.gov/hazmat",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Ready.gov: Chemicals and Hazardous Materials Incidents; Household Chemical Emergencies"
+    },
+    {
+     "id": "F0502",
+     "url": "https://www.ready.gov/food",
+     "scope": "page",
+     "fmt": "HTML page",
+     "title": "Ready.gov: Food"
+    },
+    {
+     "id": "F0511",
+     "url": "https://www.ready.gov/food",
+     "scope": "page",
+     "fmt": "HTML page",
+     "title": "Ready.gov: Food (sections on cooking when the power is out and food safety without refrigeration)"
+    }
+   ],
+   "name": "bastion-web_www.ready.gov",
+   "exit": 0,
+   "minutes": 0.8,
+   "captured": "2026-12-03",
+   "crawled": 47,
+   "total": 47,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 3200,
+   "zim": "bastion-web_www.ready.gov_2026-12.zim",
+   "bytes": 48875637,
+   "sha256": "843d43b8b975e359ad2ca8bc2e9d7230286c040e89c8462cf0d7a15b1ca0e10b",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.sarsat.noaa.gov": {
+   "seeds": [
+    {
+     "id": "F0318",
+     "url": "https://www.sarsat.noaa.gov/emergency-406-beacons/",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "406 MHz Emergency Distress Beacons: how they work, registration, testing"
+    }
+   ],
+   "name": "bastion-web_www.sarsat.noaa.gov",
+   "exit": 0,
+   "minutes": 0.3,
+   "captured": "2026-12-03",
+   "crawled": 2,
+   "total": 2,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_www.sarsat.noaa.gov_2026-12.zim",
+   "bytes": 3583363,
+   "sha256": "31f5b3fcff5b1e96563225653dc497f223cc6ae0d7007e11c8c905295a25c3f2",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.sba.gov": {
+   "seeds": [
+    {
+     "id": "F0998",
+     "url": "https://www.sba.gov/business-guide",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Business Guide (Plan, Launch, Manage, Grow)"
+    }
+   ],
+   "name": "bastion-web_www.sba.gov",
+   "exit": 0,
+   "minutes": 0.3,
+   "captured": "2026-12-03",
+   "crawled": 1,
+   "total": 1,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_www.sba.gov_2026-12.zim",
+   "bytes": 2213675,
+   "sha256": "ccf6ae5c8cd7f7aff184b58f6faf9e472c6bd102b05b61fb9a54850dba4a7e33",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.spaceweather.gov": {
+   "seeds": [
+    {
+     "id": "F0655",
+     "url": "https://www.spaceweather.gov/communities/radio-communications",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Radio Communications (with HF Radio Communications, Ionosphere, Solar Flares (Radio Blackouts), NOAA Space Weather Scale"
+    }
+   ],
+   "name": "bastion-web_www.spaceweather.gov",
+   "exit": 0,
+   "minutes": 0.3,
+   "captured": "2026-12-03",
+   "crawled": 1,
+   "total": 1,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_www.spaceweather.gov_2026-12.zim",
+   "bytes": 1406771,
+   "sha256": "5311522ef56fe6c8dde8a62419bad532804af0b2331cecf80a45c243828b6bdc",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.uky.edu": {
+   "seeds": [
+    {
+     "id": "F0725",
+     "url": "https://www.uky.edu/KGS/rocksmineral/",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Rocks and Minerals (web section, with 'Methods Used to Identify Minerals' and mineral tables sorted by name and by group"
+    }
+   ],
+   "name": "bastion-web_www.uky.edu",
+   "exit": 0,
+   "minutes": 2.5,
+   "captured": "2026-12-03",
+   "crawled": 151,
+   "total": 151,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_www.uky.edu_2026-12.zim",
+   "bytes": 31481694,
+   "sha256": "67bcb58528bc9819c22579c43af40ca89c94a96cb99fc7f1839ae2cc221ea963",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.un.org": {
+   "seeds": [
+    {
+     "id": "F0955",
+     "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights",
+     "scope": "page",
+     "fmt": "HTML",
+     "title": "Universal Declaration of Human Rights"
+    },
+    {
+     "id": "F0956",
+     "url": "https://www.un.org/en/about-us/un-charter/full-text",
+     "scope": "page",
+     "fmt": "HTML",
+     "title": "Charter of the United Nations (full text)"
+    }
+   ],
+   "name": "bastion-web_www.un.org",
+   "exit": 0,
+   "minutes": 0.3,
+   "captured": "2026-12-03",
+   "crawled": 5,
+   "total": 5,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 800,
+   "zim": "bastion-web_www.un.org_2026-12.zim",
+   "bytes": 4672622,
+   "sha256": "b109de4a556bd4e35072e604804b96b2953722fdd92a7c0be01336ad3ce6711d",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.usbr.gov": {
+   "seeds": [
+    {
+     "id": "F0613",
+     "url": "https://www.usbr.gov/tsc/techreferences/mands/wmm/index.htm",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Water Measurement Manual"
+    }
+   ],
+   "name": "bastion-web_www.usbr.gov",
+   "exit": 0,
+   "minutes": 6.3,
+   "captured": "2026-12-03",
+   "crawled": 351,
+   "total": 351,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_www.usbr.gov_2026-12.zim",
+   "bytes": 9783218,
+   "sha256": "30eaaa3f704f8bb4ba986c7eb9f84bedff222952a340f7aec8d0186675423ccc",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.uscis.gov": {
+   "seeds": [
+    {
+     "id": "F0857",
+     "url": "https://www.uscis.gov/citizenship/resources-for-educational-programs",
+     "scope": "page",
+     "fmt": "HTML + PDF",
+     "title": "Resources for Educational Programs (adult citizenship education)"
+    },
+    {
+     "id": "F0929",
+     "url": "https://www.uscis.gov/citizenship/find-study-materials-and-resources/study-for-the-test",
+     "scope": "page",
+     "fmt": "PDF",
+     "title": "One Nation, One People: The USCIS 2025 Civics Test Study Guide; and 128 Civics Questions and Answers (2025 version)"
+    }
+   ],
+   "name": "bastion-web_www.uscis.gov",
+   "exit": 0,
+   "minutes": 1.8,
+   "captured": "2026-12-03",
+   "crawled": 61,
+   "total": 61,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 800,
+   "zim": "bastion-web_www.uscis.gov_2026-12.zim",
+   "bytes": 272646118,
+   "sha256": "fc10fc3ac24b62bb23ed8dc5b55c752c4fe2f43cdc0ed101a68bd7345bcde254",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.usfa.fema.gov": {
+   "seeds": [
+    {
+     "id": "C0014",
+     "url": "https://www.usfa.fema.gov/prevention/life-safety-hazards/carbon-monoxide/index.html",
+     "scope": "page",
+     "fmt": "HTML",
+     "title": "Carbon Monoxide Poisoning Prevention"
+    },
+    {
+     "id": "F0340",
+     "url": "https://www.usfa.fema.gov/wui/",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Wildfire and the wildland urban interface (WUI) pages"
+    },
+    {
+     "id": "F0623",
+     "url": "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/batteries/",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Battery Fire Safety"
+    }
+   ],
+   "name": "bastion-web_www.usfa.fema.gov",
+   "exit": 0,
+   "minutes": 2.3,
+   "captured": "2026-12-04",
+   "crawled": 64,
+   "total": 64,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 1200,
+   "previous": {
+    "zim": "bastion-web_www.usfa.fema.gov_2026-12.zim",
+    "bytes": 127768965,
+    "sha256": "3ff4cc33a045bcc1ba552d1b085f0cd38d2f2772329f8b77b5b2b5c985f1982f",
+    "zimCheck": "ok"
+   },
+   "zim": "bastion-web_www.usfa.fema.gov_2026-12.zim",
+   "bytes": 72489550,
+   "sha256": "25af0b95234d27d3b51f3720462a4c9a8990231e631ef6ce227bdfca7ffe153c",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.usgs.gov": {
+   "seeds": [
+    {
+     "id": "C0019",
+     "url": "https://www.usgs.gov/educational-resources/natural-hazards-education",
+     "scope": "page",
+     "fmt": "HTML",
+     "title": "Natural Hazards Education"
+    },
+    {
+     "id": "C0024",
+     "url": "https://www.usgs.gov/ngp-standards-and-specifications/us-topo-cartographic-specifications-map-symbol-guide",
+     "scope": "page",
+     "fmt": "HTML",
+     "title": "US Topo Cartographic Specifications – Map Symbol Guide"
+    },
+    {
+     "id": "F0265",
+     "url": "https://www.usgs.gov/special-topics/water-science-school",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "USGS Water Science School"
+    },
+    {
+     "id": "F0333",
+     "url": "https://www.usgs.gov/programs/earthquake-hazards/prepare",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Earthquake Hazards Program: Prepare pages and Earthquake FAQs"
+    },
+    {
+     "id": "F0339",
+     "url": "https://www.usgs.gov/programs/VHP",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Volcano Hazards Program site (hazard types: lahars, pyroclastic flows, gases, vog; volcano observatories)"
+    },
+    {
+     "id": "F0810",
+     "url": "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "The Science of Earthquakes (and Earthquake Hazards Program education pages)"
+    },
+    {
+     "id": "F0812",
+     "url": "https://www.usgs.gov/programs/VHP/about-volcanoes",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "About Volcanoes"
+    },
+    {
+     "id": "F0815",
+     "url": "https://www.usgs.gov/special-topic/water-science-school",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Water Science School"
+    },
+    {
+     "id": "F0833",
+     "url": "https://www.usgs.gov/programs/VHP/volcanoes-can-affect-climate",
+     "scope": "page",
+     "fmt": "HTML page",
+     "title": "Volcanoes Can Affect Climate"
+    },
+    {
+     "id": "GF-usgs-earthquake-volcano-pages",
+     "url": "https://www.usgs.gov/programs/earthquake-hazards/faqs-category",
+     "scope": "site",
+     "fmt": "Website (capture)",
+     "title": "USGS earthquake FAQs (what to do during an earthquake, preparedness) and Volcano Hazards Program pages"
+    },
+    {
+     "id": "C0025",
+     "url": "https://www.usgs.gov/the-national-map-data-delivery/topographic-map-access-points",
+     "scope": "page",
+     "fmt": "GeoPDF",
+     "title": "Topographic Map Access Points"
+    },
+    {
+     "id": "F0840",
+     "url": "https://www.usgs.gov/mission-areas/water-resources/science/national-field-manual-collection-water-quality-data-nfm",
+     "scope": "page",
+     "fmt": "PDF",
+     "title": "National Field Manual for the Collection of Water-Quality Data (NFM)"
+    },
+    {
+     "id": "GF-usgs-water-science-school",
+     "url": "https://www.usgs.gov/water-science-school",
+     "scope": "site",
+     "fmt": "Website (capture)",
+     "title": "USGS Water Science School"
+    }
+   ],
+   "name": "bastion-web_www.usgs.gov",
+   "exit": 0,
+   "minutes": 23.0,
+   "captured": "2026-12-04",
+   "crawled": 59,
+   "total": 413,
+   "failed": 354,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 4000,
+   "zim": "bastion-web_www.usgs.gov_2026-12.zim",
+   "bytes": 47561808,
+   "sha256": "bcd364e770da8637c0aaa7f9ca939e54deac805261a8dedd56a72b2b8151e538",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.uspreventiveservicestaskforce.org": {
+   "seeds": [
+    {
+     "id": "F0114",
+     "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation-topics/uspstf-a-and-b-recommendations",
+     "scope": "page",
+     "fmt": "HTML",
+     "title": "USPSTF A and B Recommendations"
+    }
+   ],
+   "name": "bastion-web_www.uspreventiveservicestaskforce.org",
+   "exit": 0,
+   "minutes": 0.5,
+   "captured": "2026-12-03",
+   "crawled": 5,
+   "total": 5,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_www.uspreventiveservicestaskforce.org_2026-12.zim",
+   "bytes": 628341,
+   "sha256": "d7a1cea3055bd23c1a077b409d20d235e77c238e0672e0302a96a4c67477ee12",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.weather.gov": {
+   "seeds": [
+    {
+     "id": "C0020",
+     "url": "https://www.weather.gov/safety/",
+     "scope": "site",
+     "fmt": "HTML",
+     "title": "Weather Safety"
+    },
+    {
+     "id": "F0049",
+     "url": "https://www.weather.gov/safety/lightning-struck",
+     "scope": "page",
+     "fmt": "HTML page",
+     "title": "Lightning Science: Five Ways Lightning Strikes People"
+    },
+    {
+     "id": "F0298",
+     "url": "https://www.weather.gov/safety/coldwater",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Cold Water Hazards and Safety"
+    },
+    {
+     "id": "F0327",
+     "url": "https://www.weather.gov/safety/hurricane",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "NWS Safety: Hurricane Safety Tips and Resources (plan before the season, actions when a storm approaches, after)"
+    },
+    {
+     "id": "F0329",
+     "url": "https://www.weather.gov/safety/flood",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "NWS Safety: Flood Safety Tips and Resources (Turn Around Don't Drown; before/during/after)"
+    },
+    {
+     "id": "F0336",
+     "url": "https://www.weather.gov/safety/tsunami",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "NWS Safety: Tsunami Safety (before/during/after; alerts; TsunamiReady)"
+    },
+    {
+     "id": "F0345",
+     "url": "https://www.weather.gov/safety/winter",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "NWS Safety: Winter and Cold safety pages (wind chill, frostbite, hypothermia, travel)"
+    },
+    {
+     "id": "F0347",
+     "url": "https://www.weather.gov/safety/heat",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "NWS Safety: Heat and Drought safety pages (heat index, heat illness)"
+    },
+    {
+     "id": "F0352",
+     "url": "https://www.weather.gov/safety/tornado",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "NWS Safety: Tornado, Thunderstorm, Lightning and Wind safety pages"
+    },
+    {
+     "id": "F0635",
+     "url": "https://www.weather.gov/safety/lightning",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Lightning Safety Tips and Resources (with Lightning Science)"
+    },
+    {
+     "id": "F0669",
+     "url": "https://www.weather.gov/nwr/",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "NOAA Weather Radio All Hazards (NWR)"
+    },
+    {
+     "id": "F0689",
+     "url": "https://www.weather.gov/nwr/station_listing",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "NOAA Weather Radio Station Listing"
+    },
+    {
+     "id": "F0386",
+     "url": "https://www.weather.gov/safety/cold-wind-chill-chart",
+     "scope": "page",
+     "fmt": "HTML site (chart images); PDF",
+     "title": "NWS Wind Chill Chart (with formula), Heat Index Chart, WBGT Informational Guide and Beaufort Wind Scale"
+    },
+    {
+     "id": "F0843",
+     "url": "https://www.weather.gov/safety/cold-wind-chill-chart",
+     "scope": "page",
+     "fmt": "HTML pages + PDF",
+     "title": "Wind Chill chart (Understanding Wind Chill); Beaufort Wind Scale; NWS/NASA cloud chart"
+    },
+    {
+     "id": "F0843",
+     "url": "https://www.weather.gov/mfl/beaufort",
+     "scope": "page",
+     "fmt": "HTML pages + PDF",
+     "title": "Wind Chill chart (Understanding Wind Chill); Beaufort Wind Scale; NWS/NASA cloud chart"
+    }
+   ],
+   "name": "bastion-web_www.weather.gov",
+   "exit": 0,
+   "minutes": 114.2,
+   "captured": "2026-12-04",
+   "crawled": 1606,
+   "total": 1774,
+   "failed": 168,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 4000,
+   "previous": {
+    "zim": "bastion-web_www.weather.gov_2026-12.zim",
+    "bytes": 340060902,
+    "sha256": "180311a14856714b59d860a152c472a998b55be8a91208d31d02421e04317c2d",
+    "zimCheck": "ok"
+   },
+   "zim": "bastion-web_www.weather.gov_2026-12.zim",
+   "bytes": 357300040,
+   "sha256": "ead91365b8127fcfef72c4f93ba4a27971800e3e19f886fa08b7c1acb94f39a7",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.who.int": {
+   "seeds": [
+    {
+     "id": "F0039",
+     "url": "https://www.who.int/news-room/fact-sheets/detail/burns",
+     "scope": "page",
+     "fmt": "HTML page",
+     "title": "Burns (WHO fact sheet, with first-aid 'what to do / what not to do')"
+    },
+    {
+     "id": "F0050",
+     "url": "https://www.who.int/news-room/fact-sheets/detail/drowning",
+     "scope": "site",
+     "fmt": "HTML pages",
+     "title": "Drowning (WHO fact sheet); CDC Preventing Drowning; MedlinePlus Drowning"
+    }
+   ],
+   "name": "bastion-web_www.who.int",
+   "exit": 0,
+   "minutes": 0.5,
+   "captured": "2026-12-03",
+   "crawled": 2,
+   "total": 2,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 800,
+   "zim": "bastion-web_www.who.int_2026-12.zim",
+   "bytes": 4354153,
+   "sha256": "f2c02ec85554af019c2e70448b03a1ae4522b8742116c5ad26a2d9469e6db494",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www1.grc.nasa.gov": {
+   "seeds": [
+    {
+     "id": "F0891",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Beginner's Guide to Aeronautics"
+    }
+   ],
+   "name": "bastion-web_www1.grc.nasa.gov",
+   "exit": 0,
+   "minutes": 63.3,
+   "captured": "2026-12-04",
+   "crawled": 400,
+   "total": 400,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": true,
+   "pageLimit": 400,
+   "previous": {
+    "zim": "bastion-web_www1.grc.nasa.gov_2026-12.zim",
+    "bytes": 360455540,
+    "sha256": "e79d99b491314b0123cb5b7b0faa6c08b2d1539ece50601b290a209a062861a4",
+    "zimCheck": "ok"
+   },
+   "zim": "bastion-web_www1.grc.nasa.gov_2026-12.zim",
+   "bytes": 195478327,
+   "sha256": "bc857812967b7b91ce3a1b40b78ee8e2ba346bc6b13dff940a645e9c208011b1",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "xlinux.nist.gov": {
+   "seeds": [
+    {
+     "id": "F0681",
+     "url": "https://xlinux.nist.gov/dads/",
+     "scope": "site",
+     "fmt": "HTML site",
+     "title": "Dictionary of Algorithms and Data Structures (DADS)"
+    }
+   ],
+   "name": "bastion-web_xlinux.nist.gov",
+   "exit": 0,
+   "minutes": 20.3,
+   "captured": "2026-12-04",
+   "crawled": 400,
+   "total": 400,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": true,
+   "pageLimit": 400,
+   "previous": {
+    "zim": "bastion-web_xlinux.nist.gov_2026-12.zim",
+    "bytes": 227045834,
+    "sha256": "b11dbf748f04c4fa35941a75f52503764fbd2cfeeb8af2554e57bdfd6005b69e",
+    "zimCheck": "ok"
+   },
+   "zim": "bastion-web_xlinux.nist.gov_2026-12.zim",
+   "bytes": 2334328,
+   "sha256": "beb62fa9a8328b871f42adffb38877d95e39027994be26449c5a5ed1dd84157d",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "meshtastic.org": {
+   "seeds": [
+    {
+     "id": "GF-meshtastic-documentation",
+     "url": "https://meshtastic.org/docs/",
+     "scope": "site",
+     "fmt": "Website source repository (Markdown pag…",
+     "title": "Meshtastic documentation (meshtastic.org/docs; source repository meshtastic/meshtastic)"
+    }
+   ],
+   "name": "bastion-web_meshtastic.org",
+   "exit": 0,
+   "minutes": 62.3,
+   "captured": "2026-12-04",
+   "crawled": 400,
+   "total": 400,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": true,
+   "pageLimit": 400,
+   "previous": {
+    "zim": "bastion-web_meshtastic.org_2026-12.zim",
+    "bytes": 199211210,
+    "sha256": "1ca89c6a6587ba818ea0a38d30ff00e35203761684aeafb830ab0fff5dfd194f",
+    "zimCheck": "ok"
+   },
+   "zim": "bastion-web_meshtastic.org_2026-12.zim",
+   "bytes": 23110195,
+   "sha256": "fb683c36377f63c95fa9836e5b6cbb80e8aeb81bf13834b31739a199098fbc9b",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "research.fs.usda.gov": {
+   "seeds": [
+    {
+     "id": "C0038",
+     "url": "https://research.fs.usda.gov/managingland/forestmanagement/silviculture",
+     "scope": "page",
+     "fmt": "HTML/PDF",
+     "title": "Silviculture"
+    },
+    {
+     "id": "F0469",
+     "url": "https://research.fs.usda.gov/silvics",
+     "scope": "page",
+     "fmt": "HTML site / PDF",
+     "title": "Silvics of North America"
+    },
+    {
+     "id": "F0827",
+     "url": "https://research.fs.usda.gov/feis/species-reviews?page=0",
+     "scope": "page",
+     "fmt": "HTML database",
+     "title": "Fire Effects Information System (FEIS): reviews of knowledge about fire and ecology for more than 1,000 species in North"
+    },
+    {
+     "id": "F0827",
+     "url": "https://research.fs.usda.gov/feis/species-reviews?page=1",
+     "scope": "page",
+     "fmt": "HTML database",
+     "title": "Fire Effects Information System (FEIS): reviews of knowledge about fire and ecology for more than 1,000 species in North"
+    },
+    {
+     "id": "F0827",
+     "url": "https://research.fs.usda.gov/feis/species-reviews?page=2",
+     "scope": "page",
+     "fmt": "HTML database",
+     "title": "Fire Effects Information System (FEIS): reviews of knowledge about fire and ecology for more than 1,000 species in North"
+    },
+    {
+     "id": "F0827",
+     "url": "https://research.fs.usda.gov/feis/species-reviews?page=3",
+     "scope": "page",
+     "fmt": "HTML database",
+     "title": "Fire Effects Information System (FEIS): reviews of knowledge about fire and ecology for more than 1,000 species in North"
+    },
+    {
+     "id": "F0827",
+     "url": "https://research.fs.usda.gov/feis/species-reviews?page=4",
+     "scope": "page",
+     "fmt": "HTML database",
+     "title": "Fire Effects Information System (FEIS): reviews of knowledge about fire and ecology for more than 1,000 species in North"
+    },
+    {
+     "id": "F0827",
+     "url": "https://research.fs.usda.gov/feis/species-reviews?page=5",
+     "scope": "page",
+     "fmt": "HTML database",
+     "title": "Fire Effects Information System (FEIS): reviews of knowledge about fire and ecology for more than 1,000 species in North"
+    },
+    {
+     "id": "F0827",
+     "url": "https://research.fs.usda.gov/feis/species-reviews?page=6",
+     "scope": "page",
+     "fmt": "HTML database",
+     "title": "Fire Effects Information System (FEIS): reviews of knowledge about fire and ecology for more than 1,000 species in North"
+    },
+    {
+     "id": "F0827",
+     "url": "https://research.fs.usda.gov/feis/species-reviews?page=7",
+     "scope": "page",
+     "fmt": "HTML database",
+     "title": "Fire Effects Information System (FEIS): reviews of knowledge about fire and ecology for more than 1,000 species in North"
+    },
+    {
+     "id": "F0827",
+     "url": "https://research.fs.usda.gov/feis/species-reviews?page=8",
+     "scope": "page",
+     "fmt": "HTML database",
+     "title": "Fire Effects Information System (FEIS): reviews of knowledge about fire and ecology for more than 1,000 species in North"
+    },
+    {
+     "id": "F0827",
+     "url": "https://research.fs.usda.gov/feis/species-reviews?page=9",
+     "scope": "page",
+     "fmt": "HTML database",
+     "title": "Fire Effects Information System (FEIS): reviews of knowledge about fire and ecology for more than 1,000 species in North"
+    },
+    {
+     "id": "F0827",
+     "url": "https://research.fs.usda.gov/feis/species-reviews?page=10",
+     "scope": "page",
+     "fmt": "HTML database",
+     "title": "Fire Effects Information System (FEIS): reviews of knowledge about fire and ecology for more than 1,000 species in North"
+    },
+    {
+     "id": "F0827",
+     "url": "https://research.fs.usda.gov/feis/species-reviews?page=11",
+     "scope": "page",
+     "fmt": "HTML database",
+     "title": "Fire Effects Information System (FEIS): reviews of knowledge about fire and ecology for more than 1,000 species in North"
+    },
+    {
+     "id": "F0827",
+     "url": "https://research.fs.usda.gov/feis/species-reviews?page=12",
+     "scope": "page",
+     "fmt": "HTML database",
+     "title": "Fire Effects Information System (FEIS): reviews of knowledge about fire and ecology for more than 1,000 species in North"
+    },
+    {
+     "id": "F0827",
+     "url": "https://research.fs.usda.gov/feis/species-reviews?page=13",
+     "scope": "page",
+     "fmt": "HTML database",
+     "title": "Fire Effects Information System (FEIS): reviews of knowledge about fire and ecology for more than 1,000 species in North"
+    },
+    {
+     "id": "F0827",
+     "url": "https://research.fs.usda.gov/feis/species-reviews?page=14",
+     "scope": "page",
+     "fmt": "HTML database",
+     "title": "Fire Effects Information System (FEIS): reviews of knowledge about fire and ecology for more than 1,000 species in North"
+    },
+    {
+     "id": "F0827",
+     "url": "https://research.fs.usda.gov/feis/species-reviews?page=15",
+     "scope": "page",
+     "fmt": "HTML database",
+     "title": "Fire Effects Information System (FEIS): reviews of knowledge about fire and ecology for more than 1,000 species in North"
+    },
+    {
+     "id": "F0827",
+     "url": "https://research.fs.usda.gov/feis/species-reviews?page=16",
+     "scope": "page",
+     "fmt": "HTML database",
+     "title": "Fire Effects Information System (FEIS): reviews of knowledge about fire and ecology for more than 1,000 species in North"
+    },
+    {
+     "id": "F0827",
+     "url": "https://research.fs.usda.gov/feis/species-reviews?page=17",
+     "scope": "page",
+     "fmt": "HTML database",
+     "title": "Fire Effects Information System (FEIS): reviews of knowledge about fire and ecology for more than 1,000 species in North"
+    },
+    {
+     "id": "F0827",
+     "url": "https://research.fs.usda.gov/feis/species-reviews?page=18",
+     "scope": "page",
+     "fmt": "HTML database",
+     "title": "Fire Effects Information System (FEIS): reviews of knowledge about fire and ecology for more than 1,000 species in North"
+    },
+    {
+     "id": "F0827",
+     "url": "https://research.fs.usda.gov/feis/species-reviews?page=19",
+     "scope": "page",
+     "fmt": "HTML database",
+     "title": "Fire Effects Information System (FEIS): reviews of knowledge about fire and ecology for more than 1,000 species in North"
+    },
+    {
+     "id": "F0827",
+     "url": "https://research.fs.usda.gov/feis/species-reviews?page=20",
+     "scope": "page",
+     "fmt": "HTML database",
+     "title": "Fire Effects Information System (FEIS): reviews of knowledge about fire and ecology for more than 1,000 species in North"
+    },
+    {
+     "id": "F0827",
+     "url": "https://research.fs.usda.gov/feis/species-reviews?page=21",
+     "scope": "page",
+     "fmt": "HTML database",
+     "title": "Fire Effects Information System (FEIS): reviews of knowledge about fire and ecology for more than 1,000 species in North"
+    }
+   ],
+   "name": "bastion-web_research.fs.usda.gov",
+   "exit": 0,
+   "minutes": 112.7,
+   "captured": "2026-12-04",
+   "crawled": 2022,
+   "total": 2023,
+   "failed": 1,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 4000,
+   "previous": {
+    "zim": "bastion-web_research.fs.usda.gov_2026-12.zim",
+    "bytes": 303076877,
+    "sha256": "a78305226bc1f6160178dfc4e531f6e9f69f4499ef2d006006eeec1fa9563f71",
+    "zimCheck": "ok"
+   },
+   "zim": "bastion-web_research.fs.usda.gov_2026-12.zim",
+   "bytes": 3652380542,
+   "sha256": "35feba3c363cb017acb4e259bcfa8b312ad2fef78ef06fadf4c3abe719275eed",
+   "zimCheck": "ok",
+   "offsite": {
+    "creativecommons.org": 1
+   }
+  },
+  "www.hse.gov.uk": {
+   "seeds": [
+    {
+     "id": "F0708",
+     "url": "https://www.hse.gov.uk/woodworking/",
+     "scope": "site",
+     "fmt": "HTML site + PDF",
+     "title": "Woodworking (HSE guidance section and Woodworking Information Sheets)"
+    }
+   ],
+   "name": "bastion-web_www.hse.gov.uk",
+   "exit": 0,
+   "minutes": 6.3,
+   "captured": "2026-12-04",
+   "crawled": 86,
+   "total": 86,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "previous": {
+    "zim": "bastion-web_www.hse.gov.uk_2026-12.zim",
+    "bytes": 72851434,
+    "sha256": "93c28a6855bfff645e10eca01e41876cc613e58528cea3c44e504bbcaf0d578a",
+    "zimCheck": "ok"
+   },
+   "zim": "bastion-web_www.hse.gov.uk_2026-12.zim",
+   "bytes": 72850452,
+   "sha256": "afba05c548f4f5c326534f004a83a7b49b05edd7ff7c5e79d3f94658a8bc7614",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.itl.nist.gov": {
+   "seeds": [
+    {
+     "id": "F0875",
+     "url": "https://www.itl.nist.gov/div898/handbook/",
+     "scope": "site",
+     "fmt": "HTML + per-chapter PDF",
+     "title": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    }
+   ],
+   "name": "bastion-web_www.itl.nist.gov",
+   "exit": 0,
+   "minutes": 15.3,
+   "captured": "2026-12-04",
+   "crawled": 400,
+   "total": 400,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": true,
+   "pageLimit": 400,
+   "zim": "bastion-web_www.itl.nist.gov_2026-12.zim",
+   "bytes": 51245176,
+   "sha256": "b914fa78492ae84c763375f0d4b060f43daf2d6caf203361ad25997f8f2bb6d6",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.nasa.gov": {
+   "seeds": [
+    {
+     "id": "F1018",
+     "url": "https://www.nasa.gov/history/history-publications-and-resources/nasa-history-series/",
+     "scope": "site",
+     "fmt": "PDF",
+     "title": "NASA History Series (over 200 books and monographs)"
+    }
+   ],
+   "name": "bastion-web_www.nasa.gov",
+   "exit": 0,
+   "minutes": 20.6,
+   "captured": "2026-12-04",
+   "crawled": 218,
+   "total": 218,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_www.nasa.gov_2026-12.zim",
+   "bytes": 4261397265,
+   "sha256": "7be8162b791e8f4ebb0b380942fac2fc90782461042d2e35e59917da30c8d041",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.nia.nih.gov": {
+   "seeds": [
+    {
+     "id": "F0188",
+     "url": "https://www.nia.nih.gov/health/",
+     "scope": "site",
+     "fmt": "HTML site / PDF booklets",
+     "title": "NIA Health Topics A-Z (caregiving, dementia, falls, end of life, advance care planning)"
+    }
+   ],
+   "name": "bastion-web_www.nia.nih.gov",
+   "exit": 0,
+   "minutes": 25.0,
+   "captured": "2026-12-04",
+   "crawled": 400,
+   "total": 400,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": true,
+   "pageLimit": 400,
+   "previous": {
+    "zim": "bastion-web_www.nia.nih.gov_2026-12.zim",
+    "bytes": 260411415,
+    "sha256": "01de971008c509e6bdd040859afc310a806cc0919d2ebef027c72dc282e193ba"
+   },
+   "zim": "bastion-web_www.nia.nih.gov_2026-12.zim",
+   "bytes": 62619712,
+   "sha256": "ad67bf50680ceedbf8aec0adf8f8013a6e1c3e75bb2145c91137a95309850375",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.nidcr.nih.gov": {
+   "seeds": [
+    {
+     "id": "F0153",
+     "url": "https://www.nidcr.nih.gov/health-info",
+     "scope": "page",
+     "fmt": "HTML site / PDF publications",
+     "title": "NIDCR Health Info (27 oral health topics) and publications"
+    }
+   ],
+   "name": "bastion-web_www.nidcr.nih.gov",
+   "exit": 0,
+   "minutes": 8.3,
+   "captured": "2026-12-04",
+   "crawled": 165,
+   "total": 165,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "previous": {
+    "zim": "bastion-web_www.nidcr.nih.gov_2026-12.zim",
+    "bytes": 110378833,
+    "sha256": "5bd19b4a1c8a04c4c792eaa032c01fc777599cebadb54c8882a27bc4a16cb38f",
+    "zimCheck": "ok"
+   },
+   "zim": "bastion-web_www.nidcr.nih.gov_2026-12.zim",
+   "bytes": 60498964,
+   "sha256": "d875f61223aea22bbd9f513f673ed4c39bc7c52e5ba83b3b447dd18ceec10ef8",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.nimh.nih.gov": {
+   "seeds": [
+    {
+     "id": "F0155",
+     "url": "https://www.nimh.nih.gov/health/topics",
+     "scope": "page",
+     "fmt": "HTML site / PDF brochures",
+     "title": "NIMH Health Topics and free brochures and fact sheets"
+    },
+    {
+     "id": "F0991",
+     "url": "https://www.nimh.nih.gov/health/topics/coping-with-traumatic-events",
+     "scope": "page",
+     "fmt": "HTML / PDF",
+     "title": "Coping With Traumatic Events; fact sheet Helping Children and Adolescents Cope With Traumatic Events"
+    }
+   ],
+   "name": "bastion-web_www.nimh.nih.gov",
+   "exit": 0,
+   "minutes": 3.8,
+   "captured": "2026-12-04",
+   "crawled": 30,
+   "total": 30,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 800,
+   "previous": {
+    "zim": "bastion-web_www.nimh.nih.gov_2026-12.zim",
+    "bytes": 118960905,
+    "sha256": "49e6c712b438696fa12b793620c531fba3e603002e71789fe736b2bcaecdd7d0",
+    "zimCheck": "ok"
+   },
+   "zim": "bastion-web_www.nimh.nih.gov_2026-12.zim",
+   "bytes": 6523884,
+   "sha256": "01099c405da6142bd8e6ee024535fb88ee8109f57986a0dd2374b38b90d79534",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "www.nwcg.gov": {
+   "seeds": [
+    {
+     "id": "F0375",
+     "url": "https://www.nwcg.gov/publications/pms425-1",
+     "scope": "page",
+     "fmt": "HTML site; PDF",
+     "title": "Fire Weather (PMS 425-1); NWCG Guide to Fire Weather Forecasts (PMS 425); Fire Weather Cloud Chart (PMS 438)"
+    }
+   ],
+   "name": "bastion-web_www.nwcg.gov",
+   "exit": 0,
+   "minutes": 1.8,
+   "captured": "2026-12-04",
+   "crawled": 14,
+   "total": 14,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_www.nwcg.gov_2026-12.zim",
+   "bytes": 13538440,
+   "sha256": "609519df3d2d89153ae19d64a1d34495f2da437e81ae8a836f9862775753e497",
+   "zimCheck": "ok",
+   "offsite": {}
+  },
+  "wwwn.cdc.gov": {
+   "seeds": [
+    {
+     "id": "F0417",
+     "url": "https://wwwn.cdc.gov/TSP/MMG/MMGLanding.aspx",
+     "scope": "page",
+     "fmt": "HTML / PDF",
+     "title": "Medical Management Guidelines for Acute Chemical Exposures (MMGs) and ToxFAQs"
+    }
+   ],
+   "name": "bastion-web_wwwn.cdc.gov",
+   "exit": 0,
+   "minutes": 0.8,
+   "captured": "2026-12-04",
+   "crawled": 1,
+   "total": 1,
+   "failed": 0,
+   "excluded": 0,
+   "limitHit": false,
+   "pageLimit": 400,
+   "zim": "bastion-web_wwwn.cdc.gov_2026-12.zim",
+   "bytes": 5236811,
+   "sha256": "63783f9c3e03fa9fc74fc5643600d2855cc9777568288fe4720419e8ad295e09",
+   "zimCheck": "ok",
+   "offsite": {}
+  }
+ },
+ "updated": "2026-12-04"
+}

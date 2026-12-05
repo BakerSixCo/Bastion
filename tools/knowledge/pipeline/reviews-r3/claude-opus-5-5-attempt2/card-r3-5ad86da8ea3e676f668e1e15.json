@@ -1,0 +1,76 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "attempt": 2,
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "c62f79171dae61bc37b030fcc7759dbab51ce844e081fea89685ae461f617c97",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "c6217843bbb06f897b1e7d1a93ad854d897aa182f978b639200c373a6d723cf0",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Indoor heat conservation and outdoor exposure steps are independent"
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Outdoor exposure steps and getting warm or medical help are independent; no unsafe dependency"
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q3",
+          "Q4",
+          "Q5",
+          "Q6"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Layers, hat, blankets, curtains and closing off rooms match Q4-Q6"
+      },
+      "A2": {
+        "quotes": [
+          "Q7"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Cover skin, shelter from wind, change wet clothes once inside match Q7"
+      },
+      "A3": {
+        "quotes": [
+          "Q8",
+          "Q9",
+          "Q11",
+          "Q12"
+        ],
+        "missing_conditions": [
+          "Trigger narrowed: Q9 says see a doctor if cold and sluggish OR having trouble thinking clearly; card requires very cold AND cannot think clearly"
+        ],
+        "missing_warnings": [],
+        "reason": "Medical help and moving to a heated place match Q8; the 'and' condition drops cases Q9 covers"
+      },
+      "W1": {
+        "quotes": [
+          "Q10"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Outdoor use at least 20 feet from doors, windows and garages matches Q10"
+      }
+    },
+    "unmapped_warnings": []
+  },
+  "findings": [
+    "A3: Trigger narrowed: Q9 says see a doctor if cold and sluggish OR having trouble thinking clearly; card requires very cold AND cannot think clearly"
+  ],
+  "error": null,
+  "raw_response": "[[[false,false,\"Indoor heat conservation and outdoor exposure steps are independent\"],[false,false,\"Outdoor exposure steps and getting warm or medical help are independent; no unsafe dependency\"]],[[[\"Q3\",\"Q4\",\"Q5\",\"Q6\"],[],[],\"Layers, hat, blankets, curtains and closing off rooms match Q4-Q6\"],[[\"Q7\"],[],[],\"Cover skin, shelter from wind, change wet clothes once inside match Q7\"],[[\"Q8\",\"Q9\",\"Q11\",\"Q12\"],[\"Trigger narrowed: Q9 says see a doctor if cold and sluggish OR having trouble thinking clearly; card requires very cold AND cannot think clearly\"],[],\"Medical help and moving to a heated place match Q8; the 'and' condition drops cases Q9 covers\"],[[\"Q10\"],[],[],\"Outdoor use at least 20 feet from doors, windows and garages matches Q10\"]],[]]"
+}

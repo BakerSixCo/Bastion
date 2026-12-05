@@ -1,0 +1,58 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "ec26dfb06a37ea213f2410d4d13405409ded60e99c1b955a74017c920378bbe5",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "acd5e975ab6e335e370371690fee993711eb3be5f3495d93c99800510e56179d",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Snow handling and seawater or radiator water are separate sources; order does not matter."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Q1 supports melting snow before use; treating melted snow as untreated water is a cautious framing, not a contradiction."
+      },
+      "A2": {
+        "quotes": [
+          "Q2"
+        ],
+        "missing_conditions": [
+          "Drops the qualifier 'without desalting' from the seawater rule (Q2)",
+          "No quote mentions vehicle radiator water or automotive chemicals (Q3)"
+        ],
+        "missing_warnings": [],
+        "reason": "Q2 supports not drinking seawater unless desalted; the radiator claim is unsourced."
+      },
+      "W1": {
+        "quotes": [
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Q3 supports that boiling or disinfection will not destroy salts, heavy metals and most other chemicals."
+      }
+    },
+    "unmapped_warnings": []
+  },
+  "findings": [
+    "A2: Drops the qualifier 'without desalting' from the seawater rule (Q2)",
+    "A2: No quote mentions vehicle radiator water or automotive chemicals (Q3)"
+  ],
+  "error": null,
+  "raw_response": "[[[false,false,\"Snow handling and seawater or radiator water are separate sources; order does not matter.\"]],[[[\"Q1\"],[],[],\"Q1 supports melting snow before use; treating melted snow as untreated water is a cautious framing, not a contradiction.\"],[[\"Q2\"],[\"Drops the qualifier 'without desalting' from the seawater rule (Q2)\",\"No quote mentions vehicle radiator water or automotive chemicals (Q3)\"],[],\"Q2 supports not drinking seawater unless desalted; the radiator claim is unsourced.\"],[[\"Q3\"],[],[],\"Q3 supports that boiling or disinfection will not destroy salts, heavy metals and most other chemicals.\"]],[]]\n"
+}

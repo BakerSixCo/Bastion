@@ -1,0 +1,3754 @@
+[
+ {
+  "doc": "AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf",
+  "page": 47,
+  "topic": "cbrn",
+  "question": "What is the LD50 for pressure effects?",
+  "score": 1.0,
+  "sentences": [
+   "The LD50 for pressure effects is approximately 50 psi.",
+   "Thermal and pressure effects may be significant.",
+   "THRESHOLDS FOR WEAPONS EFFECTS"
+  ],
+  "id": "kc001",
+  "round": 1
+ },
+ {
+  "doc": "ATAK-CIV-Icon-Glossary-v5.5-2024.pdf",
+  "page": 9,
+  "topic": "navigation",
+  "question": "What icon activates Route Mode when the Bloodhound Tool is active?",
+  "score": 1.0,
+  "sentences": [
+   "Select the Route Mode icon in the bottom left corner of the screen when the Bloodhound Tool is active to activate Route Mode.",
+   "Launches navigation along the established route, includes voice commands and user defined iconography.",
+   "Opens a slide tool to alter the opacity of the rubber sheet overlay."
+  ],
+  "id": "kc002",
+  "round": 1
+ },
+ {
+  "doc": "ATAK-CIV-User-Guide-v5.5-2025.pdf",
+  "page": 75,
+  "topic": "navigation",
+  "question": "What does a red part of the viewshed circle represent?",
+  "score": 0.6,
+  "sentences": [
+   "Green parts of the circle represent areas visible from that location and red parts represent areas that are obstructed from view.",
+   "A circle with the specified radius will display with the viewshed marker as the center.",
+   "The Viewshed tool determines the visibility from a selected map location."
+  ],
+  "id": "kc003",
+  "round": 1
+ },
+ {
+  "doc": "ATAK-CIV-User-Guide-v5.5-2025.pdf",
+  "page": 9,
+  "topic": "navigation",
+  "question": "How do you retain a viewing angle while panning the map?",
+  "score": 1.0,
+  "sentences": [
+   "Once the appropriate viewing angle is set, select the 3D Lock icon to retain this view while panning the map.",
+   "While viewing the map from an angle, some map items will appear raised above the map surface if they have defined elevations.",
+   "3D View ATAK features 3D viewing of terrain and map items (Elevation Data such as DTED, Shuttle Radar Topography Mission (SRTM), or Quantized Mesh are required to be installed)."
+  ],
+  "id": "kc004",
+  "round": 1
+ },
+ {
+  "doc": "Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+  "page": 18,
+  "topic": "trauma-care",
+  "question": "What is the primary duty of a CLS?",
+  "score": 0.67,
+  "sentences": [
+   "The primary duty of this individual does not change.",
+   "The additional duty of a CLS is to provide enhanced first aid for injuries based on their training before the combat medic or corpsman arrives.",
+   "The CLS also taught the skills to prevent complications and treat others associated but not life-threatening injuries."
+  ],
+  "id": "kc005",
+  "round": 1
+ },
+ {
+  "doc": "Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+  "page": 50,
+  "topic": "trauma-care",
+  "question": "What is the primary goal of fire superiority in tactical combat casualty care?",
+  "score": 0.62,
+  "sentences": [
+   "47BFIRE SUPERIORITY IN TACTICAL COMBAT CASUALTY CARE",
+   "K46B EY FACTORS INFLUENCING TACTICAL COMBAT CASUALTY CARE",
+   "Combat environments are characterized by the presence of hostile fire, posing an immediate threat to both casualties and responders."
+  ],
+  "id": "kc006",
+  "round": 1
+ },
+ {
+  "doc": "Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+  "page": 136,
+  "topic": "trauma-care",
+  "question": "What is the length of the semi-rigid splint endorsed by the CoTCCC?",
+  "score": 0.83,
+  "sentences": [
+   "The CoTCCC endorses the use of the semi-rigid splint, a 36-inch-long malleable device comprised of moldable aluminum, encased in foam padding.",
+   "• An audible or perceived “snap.” • Different length or shape of limb.",
+   "This type of splint is designed for versatility in the field and is most commonly employed for stabilizing fractures."
+  ],
+  "id": "kc007",
+  "round": 1
+ },
+ {
+  "doc": "Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+  "page": 190,
+  "topic": "trauma-care",
+  "question": "What are some common signs and symptoms of hyponatremia?",
+  "score": 0.75,
+  "sentences": [
+   "The signs and symptoms of hyponatremia can vary depending on the severity of the condition.",
+   "Understanding the signs and symptoms of heat stroke and promptly seeking medical help can save lives.",
+   "Check for any signs of severe symptoms such as seizures, loss of consciousness, or difficulty breathing."
+  ],
+  "id": "kc008",
+  "round": 1
+ },
+ {
+  "doc": "Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf",
+  "page": 67,
+  "topic": "cbrn",
+  "question": "What is the basic principle in the fluid requirement formula for burn patients?",
+  "score": 0.71,
+  "sentences": [
+   "Standard formulae for determining the fluid requirements of burn patients have been developed and can be used in combat.",
+   "The basic principle in these formulae is that the amount of fluid required is proportional to the percent of body surface burned and body weight.",
+   "The shock that is associated with an extensive burn will be severe, and survival of these patients depends upon adequate, balanced fluid replacement therapy."
+  ],
+  "id": "kc009",
+  "round": 1
+ },
+ {
+  "doc": "Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf",
+  "page": 68,
+  "topic": "cbrn",
+  "question": "What type of vaccines should be avoided after irradiation injury?",
+  "score": 1.0,
+  "sentences": [
+   "As a precaution, live-agent vaccines should be avoided because the use of live-agent vaccines after irradiation injury could conceivably result in disseminated infection from the inoculated strain.",
+   "develops more rapidly than in the pure radiologically injured patient.",
+   "Fibroblasts that promote wound healing are damaged by irradiation and do not replicate at a normal rate."
+  ],
+  "id": "kc010",
+  "round": 1
+ },
+ {
+  "doc": "Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf",
+  "page": 31,
+  "topic": "cbrn",
+  "question": "Where can contamination typically be found after scavenging, even in an airburst?",
+  "score": 0.67,
+  "sentences": [
+   "Even in the case of an airburst, which does not usually produce early fallout, rainout or washout can cause significant contamination on the ground as a result of scavenging of radioactive debris.",
+   "This contamination is typically found in concentrated hotspots created between ridges in the earth’s surface or wherever rainwater collects.",
+   "Precipitation scavenging is the process in which rain or snow falls through the fallout cloud and carries contaminated particles down with it."
+  ],
+  "id": "kc011",
+  "round": 1
+ },
+ {
+  "doc": "Army-ATP-4-02.85-Chemical-Casualties-2016.pdf",
+  "page": 153,
+  "topic": "cbrn",
+  "question": "What type of forces use presumptive identification?",
+  "score": 1.0,
+  "sentences": [
+   "Presumptive identification is the employment of technologies with limited specificity and sensitivity by general-purpose forces in a field environment to determine the presence of a chemical, biological, radiological, and/or nuclear hazard with a low level of confidence and the degree of certainty necessary to support immediate tactical decisions (ATP 3-11.37/MCWP 3-37.4/NTTP 3-11.29/AFTTP 3-2.44).",
+   "Presumptive identification is obtained using commonly fielded devices/materials/technologies available to general purpose forces to indicate/warn of the possible presence of a CW agent/target hazard.",
+   "The four levels of CBRN hazard identification are—presumptive;"
+  ],
+  "id": "kc012",
+  "round": 1
+ },
+ {
+  "doc": "Army-ATP-4-02.85-Chemical-Casualties-2016.pdf",
+  "page": 49,
+  "topic": "cbrn",
+  "question": "What is the total number of ATNAA injections that can be administered before repeat doses of atropine alone may be given?",
+  "score": 0.8,
+  "sentences": [
+   "After the administration of three injections of ATNAA autoinjectors, repeat doses may be given (as needed) of atropine alone (every 3 to 10 minutes).",
+   "If the symptoms do recur, additional ATNAAs, up to two more injections for a total of three, can be administered to these casualties.",
+   "More than three injections of ATNAA will be administered only by the combat lifesaver or medical personnel."
+  ],
+  "id": "kc013",
+  "round": 1
+ },
+ {
+  "doc": "Army-ATP-4-02.85-Chemical-Casualties-2016.pdf",
+  "page": 81,
+  "topic": "cbrn",
+  "question": "What is the recommended action for the eyes if drops or particles have entered the eye?",
+  "score": 0.62,
+  "sentences": [
+   "If drops or particles have entered the eye, try to forcibly open it and flush it with copious amounts of water.",
+   "Particle impaction in the eyes is also a hazard when individuals are in close proximity to disseminating devices.",
+   "are dispersed as fine particulate smoke and as vapor from burning munitions, such as lacrimator candles and grenades."
+  ],
+  "id": "kc014",
+  "round": 1
+ },
+ {
+  "doc": "Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf",
+  "page": 36,
+  "topic": "water-sanitation",
+  "question": "How many hours of good quality sleep do soldiers require every 24-hour period?",
+  "score": 1.0,
+  "sentences": [
+   "Soldiers require 7 to 8 hours of good quality sleep every 24-hour period to sustain operational readiness.",
+   "Soldiers who lose sleep will accumulate a sleep debt over time that will seriously impair their performance.",
+   "The demanding nature of military operations often creates situations where obtaining sleep may be difficult or even impossible for more than short periods."
+  ],
+  "id": "kc015",
+  "round": 1
+ },
+ {
+  "doc": "Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf",
+  "page": 147,
+  "topic": "water-sanitation",
+  "question": "What is a common property of practically all organic solvents?",
+  "score": 1.0,
+  "sentences": [
+   "There is one property, however, which is common to practically all organic solvents.",
+   "Because of their widespread use and their harmful properties, organic compounds present significant military occupational hazards.",
+   "It is difficult to summarize the toxic effects of organic solvents, since they vary greatly in their effects on human tissue."
+  ],
+  "id": "kc016",
+  "round": 1
+ },
+ {
+  "doc": "Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf",
+  "page": 17,
+  "topic": "water-sanitation",
+  "question": "What is the number of questions on the examination at the end of the training program?",
+  "score": 0.83,
+  "sentences": [
+   "At the end of the training program, Soldiers are administered an examination which consists of 50 questions.",
+   "After the successful completion of the training program and the examination Soldiers are awarded field sanitation team certification.",
+   "Soldiers appointed to field sanitation teams should have at least six months of service remaining with the unit after completion of certification training."
+  ],
+  "id": "kc017",
+  "round": 1
+ },
+ {
+  "doc": "Army-FM-7-22-Holistic-Health-and-Fitness-2020.pdf",
+  "page": 23,
+  "topic": "general-medicine",
+  "question": "What is the duration of the basic combat training block?",
+  "score": 0.8,
+  "sentences": [
+   "In the 10-week block of basic combat training, the ability to complete several different periods of training is limited and maximal performance potential will have to be realized in the sustaining phase.",
+   "Basic combat training templates incorporate progressive resistance and strength training for the Army Combat Fitness Test (ACFT).",
+   "Seven-day schedules include active recovery, strength, endurance and speed training sessions conducted in the Army physical fitness uniform (known as APFU) and Army combat uniform (ACU)."
+  ],
+  "id": "kc018",
+  "round": 1
+ },
+ {
+  "doc": "Army-FM-7-22-Holistic-Health-and-Fitness-2020.pdf",
+  "page": 206,
+  "topic": "general-medicine",
+  "question": "What is the required action for schools needing a record ACFT after deployment?",
+  "score": 0.71,
+  "sentences": [
+   "Schools that require a record ACFT to attend or graduate will accept the most-recent record ACFT prior to the deployment.",
+   "Fitness testing while deployed is not required nor recommended.",
+   "Testing for schools that are scheduled close to a Soldier’s re-deployment should occur once the Soldier has had time to recover after deployment."
+  ],
+  "id": "kc019",
+  "round": 1
+ },
+ {
+  "doc": "Army-FM-7-22-Holistic-Health-and-Fitness-2020.pdf",
+  "page": 64,
+  "topic": "general-medicine",
+  "question": "What is the order of exercises when the main activity is strength training?",
+  "score": 1.0,
+  "sentences": [
+   "When the main activity of the session focuses on strength training, the order of the exercises are— ⚫ Power exercises before multi-joint exercises.",
+   "Using RPE expediently gauges the intensity of effort in strength and endurance training programs.",
+   "It allows exercise leaders to properly dose intensity across the training session and period."
+  ],
+  "id": "kc020",
+  "round": 1
+ },
+ {
+  "doc": "Army-FM-7-22-Holistic-Health-and-Fitness-2020.pdf",
+  "page": 187,
+  "topic": "general-medicine",
+  "question": "What are the activities listed for OSUT Week 13, Session 3?",
+  "score": 0.6,
+  "sentences": [
+   "Session OSUT Week 13 Preparation:",
+   "OSUT Week 14 Preparation:",
+   "OSUT Week 15 15-1 ACFT practice Preparation:"
+  ],
+  "id": "kc021",
+  "round": 1
+ },
+ {
+  "doc": "Army-TB-MED-507-Heat-Stress-Control-2022.pdf",
+  "page": 69,
+  "topic": "environmental-injury",
+  "question": "When is the use of urine color recommended for assessing hydration status?",
+  "score": 1.0,
+  "sentences": [
+   "the use of urine color to assess hydration status is only recommended for the first morning void.",
+   "Checking the hydration status at the start of each training day.",
+   "A comprehensive hot weather injury prevention and management program should follow the principles of risk management by identifying hazards, assessing the hazards in terms of severity and probability, developing controls and making risk decisions, implementing appropriate controls to abate the hazards, and continuing to supervise and evaluate the controls to prevent heat casualties."
+  ],
+  "id": "kc022",
+  "round": 1
+ },
+ {
+  "doc": "Army-TB-MED-507-Heat-Stress-Control-2022.pdf",
+  "page": 33,
+  "topic": "environmental-injury",
+  "question": "What is the sweat loss rate for moderate activities in very hot environments?",
+  "score": 0.75,
+  "sentences": [
+   "For moderate activities that can be sustained for prolonged periods in very hot environments, sweat losses of 1 quart per hour are common.",
+   "A deficit of 3¼ quarts (-4% of body weight) would have more dramatic effects – especially in hot environments (Figure 2–4).",
+   "consequence, sweat losses and body water needs increase."
+  ],
+  "id": "kc023",
+  "round": 1
+ },
+ {
+  "doc": "Army-TB-MED-508-Cold-Weather-Injuries-2026.pdf",
+  "page": 48,
+  "topic": "environmental-injury",
+  "question": "When should increased safety surveillance be warranted based on the WCT index?",
+  "score": 0.86,
+  "sentences": [
+   "The risk of frostbite on bare skin is less than 5% when the ambient temperature is above 5 °F, but increased safety surveillance is warranted when the WCT index falls below -17 °F, when frostbite can occur in 30 minutes or less.",
+   "Wind chill temperature index",
+   "WCTs are grouped into frostbite risk zones based upon the period of time in which an individual’s exposed cheek skin will freeze in more susceptible persons in the population, assuming they are using precautions (gloves, proper clothing)."
+  ],
+  "id": "kc024",
+  "round": 1
+ },
+ {
+  "doc": "Army-TB-MED-508-Cold-Weather-Injuries-2026.pdf",
+  "page": 37,
+  "topic": "environmental-injury",
+  "question": "What skin temperature causes instantaneous frostbite in air?",
+  "score": 0.67,
+  "sentences": [
+   "Instantaneous frostbite can occur when the skin contacts super-cooled liquids, such as fuel, oils, antifreeze, and alcohol, all of which remain liquid at temperatures as low as -40 °F.",
+   "This occurs at skin temperatures of ~31 °F in saltwater and 26.6 °F in air.",
+   "A freezing peripheral injury (that is, frostbite) is caused by the freezing of tissue fluids in"
+  ],
+  "id": "kc025",
+  "round": 1
+ },
+ {
+  "doc": "Army-TB-MED-508-Cold-Weather-Injuries-2026.pdf",
+  "page": 81,
+  "topic": "environmental-injury",
+  "question": "What altitude is considered high altitude for the purpose of AMS?",
+  "score": 0.6,
+  "sentences": [
+   "These conditions include acute mountain sickness (AMS), high-altitude pulmonary edema (HAPE), and highaltitude cerebral edema (HACE).",
+   "(1) AMS occurs in Soldiers from low altitude (< 3,937 feet (< 1,200 m)) who ascend rapidly to high altitude (> 8,202 feet (> 2,500 m)) or from high to higher altitude and remain there for several hours or more.",
+   "AMS is caused by the decreased amount of oxygen available to the body in the low-pressure atmosphere at high altitude."
+  ],
+  "id": "kc026",
+  "round": 1
+ },
+ {
+  "doc": "Army-TB-MED-577-Field-Water-Supplies-2010.pdf",
+  "page": 79,
+  "topic": "water-sanitation",
+  "question": "What are some symptoms of dehydration?",
+  "score": 1.0,
+  "sentences": [
+   "b Symptoms of dehydration may include weariness, apathy, impaired coordination, delirium, and heat stroke.",
+   "military population (MP) = 1.1 + 0.575(C) + 1.15(T) + 0.115(S), where MP = percent of military population that might refuse to drink field water and thereby become susceptible to the performance-degrading effects of dehydration;"
+  ],
+  "id": "kc027",
+  "round": 1
+ },
+ {
+  "doc": "Army-TB-MED-577-Field-Water-Supplies-2010.pdf",
+  "page": 84,
+  "topic": "water-sanitation",
+  "question": "What is the likely range for the incubation period of Cryptosporidiosis?",
+  "score": 0.8,
+  "sentences": [
+   "The incubation period is not precisely known, but 1 to 12 days is the likely range with an average of about 7 days.",
+   "The incubation period ranges from 2 to 8 days.",
+   "The incubation period can be from a few hours to 5 days, but is usually 2 to 3 days."
+  ],
+  "id": "kc028",
+  "round": 1
+ },
+ {
+  "doc": "Army-TB-MED-577-Field-Water-Supplies-2010.pdf",
+  "page": 54,
+  "topic": "water-sanitation",
+  "question": "What must PM personnel do when field water standards or MEGs are exceeded?",
+  "score": 1.0,
+  "sentences": [
+   "When field water standards or MEGs are exceeded, PM personnel evaluate the potential risk of the excessive contaminant(s) to personnel and make recommendations to the appropriate medical or command authority to mitigate possible adverse health effects.",
+   "Comparing results to standards and guidelines PM personnel must compare the results of tests performed on field water supplies to the appropriate standards and guidelines to evaluate whether the water quality is acceptable.",
+   "PM personnel identify the presence of these contaminants in field water through the Continued Water Quality Surveillance (CWQS) Program for treated water."
+  ],
+  "id": "kc029",
+  "round": 1
+ },
+ {
+  "doc": "Army-TB-MED-577-Field-Water-Supplies-2010.pdf",
+  "page": 152,
+  "topic": "water-sanitation",
+  "question": "What information should the team leader present at the briefing?",
+  "score": 1.0,
+  "sentences": [
+   "The team leader should present the following information at the briefing:",
+   "Pictures of specific vulnerabilities or weaknesses in security can convey definitive information to the commander and other personnel during the post-assessment briefing.",
+   "The team leader must get permission to take pictures prior to conducting the FWSVA."
+  ],
+  "id": "kc030",
+  "round": 1
+ },
+ {
+  "doc": "Army-TB-MED-593-Field-Waste-Management-2006.pdf",
+  "page": 27,
+  "topic": "water-sanitation",
+  "question": "What are the specific types of waste that are classified as Regulated Medical Waste (RMW)?",
+  "score": 0.67,
+  "sentences": [
+   "Regulated medical waste (RMW) is a term that describes wastes generated by medical,",
+   "These types of wastes are defined in United States Army Medical Command (MEDCOM) Regulation 40-35 and include:",
+   "The theater surgeon should designate whether or not nonbloody wastes from these diseases require segregation and management as RMW."
+  ],
+  "id": "kc031",
+  "round": 1
+ },
+ {
+  "doc": "Army-TC-4-02.3-Field-Hygiene-and-Sanitation-2015.pdf",
+  "page": 37,
+  "topic": "water-sanitation",
+  "question": "How many tablets or powder sachets should be added to a 70- or 72-ounce reservoir?",
+  "score": 0.67,
+  "sentences": [
+   "When using 70- and 72-ounce (two liter) reservoirs double the number of tablets described in the instructions, and when using 100- and 102-ounce (three liter) reservoirs triple the number of tablets/sachets.",
+   "Using the guide provided in the instructions and shown in the legend below, add one or two tablets/powder sachets to the water in the bag.",
+   "If the water is still cloudy, add an additional half tablet or one-half powder sachet and repeat beginning with Step 4."
+  ],
+  "id": "kc032",
+  "round": 1
+ },
+ {
+  "doc": "CDC-Make-Water-Safe-During-an-Emergency-2024.pdf",
+  "page": 1,
+  "topic": "water-sanitation",
+  "question": "How many drops of 5%-9% unscented household bleach should be added to 1 gallon of clear water?",
+  "score": 0.75,
+  "sentences": [
+   "Add 8 drops or a little less than 1/8 of a teaspoon of 5%-9% unscented household bleach to 1 gallon water.",
+   "For cloudy tap water, use 16 drops or ¼ teaspoon.",
+   "If you don't have household bleach, chlorine dioxide tablets or iodine can be used according to label instructions."
+  ],
+  "id": "kc033",
+  "round": 1
+ },
+ {
+  "doc": "CDC-Use-Safe-Water-During-an-Emergency-2024.pdf",
+  "page": 1,
+  "topic": "water-sanitation",
+  "question": "What types of water should you use to prepare powdered infant formula?",
+  "score": 1.0,
+  "sentences": [
+   "• When powdered infant formula is the only option, use bottled water or boiled tap water to prepare formula until officials say your tap water is safe to drink.",
+   "For infants who are not breastfeeding or being fed breast milk, ready-to-feed infant formula is the next safest option.",
+   "• Always clean infant feeding items with bottled, boiled, or treated water and soap before each use"
+  ],
+  "id": "kc034",
+  "round": 1
+ },
+ {
+  "doc": "CISA-NIFOG-National-Interoperability-Field-Operations-Guide-v2.02-2025.pdf",
+  "page": 67,
+  "topic": "radio-comms",
+  "question": "What is the default Talkgroup ID (TGID) for systems with no other talkgroups defined?",
+  "score": 1.0,
+  "sentences": [
+   "Default TGID, should be used in systems where no other talkgroups are defined",
+   "No-one or a talkgroup with no users – used for individual call",
+   "$FFFF (6553510) Reserved as a talkgroup which includes everyone"
+  ],
+  "id": "kc035",
+  "round": 1
+ },
+ {
+  "doc": "CISA-NIFOG-National-Interoperability-Field-Operations-Guide-v2.02-2025.pdf",
+  "page": 97,
+  "topic": "radio-comms",
+  "question": "What is the frequency for U.S. Coast Guard Liaison and Maritime Safety Information Broadcast?",
+  "score": 0.88,
+  "sentences": [
+   "22A 157.100 157.100 Coast Guard Liaison and Maritime Safety Information Broadcasts.",
+   "16 156.800 156.800 International Distress, Safety and Calling.",
+   "Ships required to carry radio, USCG, and most coast"
+  ],
+  "id": "kc036",
+  "round": 1
+ },
+ {
+  "doc": "CISA-NIFOG-National-Interoperability-Field-Operations-Guide-v2.02-2025.pdf",
+  "page": 83,
+  "topic": "radio-comms",
+  "question": "What is the talkgroup number for J-SMART?",
+  "score": 0.67,
+  "sentences": [
+   "J-SMART - Talkgroup #15 Ligado Satellite Interoperability Talkgroup MSAT Satellite Radio PTT/one-to-many"
+  ],
+  "id": "kc037",
+  "round": 1
+ },
+ {
+  "doc": "EPA-Emergency-Disinfection-of-Drinking-Water-2026.md",
+  "page": 1,
+  "topic": "water-sanitation",
+  "question": "How many drops of 8.25% bleach should be added to one quart of water?",
+  "score": 0.6,
+  "sentences": [
+   "Do not use scented, color safe, or bleaches with added cleaners.If water is cloudy, let it settle and filter it through a clean cloth, paper towel, or coffee filter.",
+   "Use the table below as a guide to decide the amount of bleach you should add to the water, for example, 8 drops of 6% bleach, or 6 drops of 8.25% bleach, to each gallon of water.",
+   "- To improve the flat taste of boiled water, add one pinch of salt to each quart or liter of water, or pour the water from one clean container to another several times."
+  ],
+  "id": "kc038",
+  "round": 1
+ },
+ {
+  "doc": "FCC-47-CFR-Part-95-Personal-Radio-Services-2026.md",
+  "page": 21,
+  "topic": "radio-comms",
+  "question": "What is the minimum term for an individual GMRS license?",
+  "score": 0.8,
+  "sentences": [
+   "Each individual license in the GMRS will normally have a term of ten years from the date of grant or renewal, and may be renewed pursuant to the procedures in part 1 of this chapter.",
+   "(e) Individual license term.",
+   "(1) The GMRS station to be shared must be individually owned by the licensee, jointly owned by the participants and the licensee, leased individually by the licensee, or leased jointly by the participants and the licensee."
+  ],
+  "id": "kc039",
+  "round": 1
+ },
+ {
+  "doc": "FCC-47-CFR-Part-97-Amateur-Radio-Service-2026.md",
+  "page": 9,
+  "topic": "radio-comms",
+  "question": "How long is a call sign shown on an expired license grant unavailable to the vanity call sign system?",
+  "score": 0.8,
+  "sentences": [
+   "(1) A call sign shown on an expired license grant is not available to the vanity call sign system for 2 years following the expiration of the license.",
+   "(3) A call sign shown on a license canceled pursuant to § 97.31 of this part is not available to the vanity call sign system for 2 years following the person's death, or for 2 years following the expiration of the license grant, whichever is sooner.",
+   "(2) A call sign shown on a surrendered or canceled license grant (except for a license grant that is canceled pursuant to § 97.31) is not available to the vanity call sign system for 2 years following the date such action is taken."
+  ],
+  "id": "kc040",
+  "round": 1
+ },
+ {
+  "doc": "FCC-Consumer-Guide-Personal-Radio-Services.md",
+  "page": 2,
+  "topic": "radio-comms",
+  "question": "What is the maximum duration for which a GMRS license is granted?",
+  "score": 0.6,
+  "sentences": [
+   "- New GMRS licenses are granted only to individuals, but GMRS licenses granted to non-individuals (such as businesses) before July 31, 1987, can be renewed if certain conditions are met.",
+   "- A GMRS system may legally be operated only with an FCC license.",
+   "The individual licensee is responsible for the proper operation of the GMRS system."
+  ],
+  "id": "kc041",
+  "round": 1
+ },
+ {
+  "doc": "FCC-Personal-Radio-Services-Channels-2026.md",
+  "page": 5,
+  "topic": "radio-comms",
+  "question": "What must an amateur operator have in areas regulated by the FCC?",
+  "score": 1.0,
+  "sentences": [
+   "In areas where the FCC regulates the services, an amateur operator must have an FCC or Canadian license.",
+   "You may operate a CB transmitter at any location where the FCC regulates radio communications, subject to certain restrictions.",
+   "Millions of amateur operators in all areas of the world communicate with each other directly or through ad hoc relay systems and amateur-satellites."
+  ],
+  "id": "kc042",
+  "round": 1
+ },
+ {
+  "doc": "FDA-Potassium-Iodide-Guidance-2001.pdf",
+  "page": 7,
+  "topic": "cbrn",
+  "question": "What is the best dose-response information from Chernobyl regarding the risk of thyroid cancer in children?",
+  "score": 0.9,
+  "sentences": [
+   "We have concluded that the best dose-response information from Chernobyl shows a marked increase in risk of thyroid cancer in children with exposures of 5 cGy or greater (Astakhova et.",
+   "Thus, the increase in thyroid cancer seen after Chernobyl is attributable to ingested or inhaled radioiodines.",
+   "Thyroid Cancers in the Aftermath of Chernobyl"
+  ],
+  "id": "kc043",
+  "round": 1
+ },
+ {
+  "doc": "FDA-Potassium-Iodide-QA-2002.pdf",
+  "page": 9,
+  "topic": "cbrn",
+  "question": "What is the recommended approach to KI use during radiation emergencies?",
+  "score": 1.0,
+  "sentences": [
+   "In short, the recommended stepped intervention approach to KI use during radiation emergencies is based on differences in overall benefit versus risk in different population groups.",
+   "If emergency planners reach this conclusion, FDA recommends that KI be administered to both children and adults at the lowest intervention threshold (i.e., > 5 cGy projected internal thyroid exposure in children).",
+   "Therefore, KI is only recommended if a very large internal radioactive dose to the thyroid is projected."
+  ],
+  "id": "kc044",
+  "round": 1
+ },
+ {
+  "doc": "FEMA-Are-You-Ready-P-2064-2020.pdf",
+  "page": 12,
+  "topic": "incident-response",
+  "question": "How deep of moving water can knock a person off their feet?",
+  "score": 0.71,
+  "sentences": [
+   "Six inches of moving water may be enough to knock you off your feet.",
+   "As little as 12 inches of moving water may lift a small vehicle.",
+   "Your coverage may need to include additional policies for floods, earthquakes, water damage, tornadoes, or high winds in hurricane-prone areas."
+  ],
+  "id": "kc045",
+  "round": 1
+ },
+ {
+  "doc": "FEMA-Nuclear-Detonation-First-72-Hours-2023.pdf",
+  "page": 77,
+  "topic": "cbrn",
+  "question": "What dose range is allowed for protecting critical infrastructure necessary for public welfare?",
+  "score": 0.67,
+  "sentences": [
+   "Protecting critical infrastructure necessary for public welfare (e.g., a power plant)",
+   "a Medical monitoring should be considered for potential doses in excess of 5 rem (50 mSv) b In the case of very large incidents (e.g., nuclear detonation) the incident commander should consider raising the dose guidelines to prevent large-scale loss of life and widespread destruction c (US Environmental Protection Agency (EPA), 2017) d (National Council on Radiation Protection and Measurements (NCRP), 1993) e (International Commission on Radiological Protection (ICRP), 2005) f (Conference of Radiation Control Program Directors, Inc., 2006) g (International Atomic Energy Agency (IAEA), 2006) h (Department of Homeland Security (DHS), 2008) i (National Council on Radiation Protection and Measurements (NCRP), 2010)",
+   "Total dose to the worker (rem, Sv)"
+  ],
+  "id": "kc046",
+  "round": 1
+ },
+ {
+  "doc": "FEMA-Nuclear-Detonation-First-72-Hours-2023.pdf",
+  "page": 28,
+  "topic": "cbrn",
+  "question": "What should Supporting Jurisdictions prioritize in the first hours or day?",
+  "score": 0.67,
+  "sentences": [
+   "Emergency operations centers (EOC) in the Supporting Jurisdictions should prioritize establishing communication or connectivity with first response facilities and other assets in the Impacted Jurisdiction and identify the best methods of receiving and sending information.",
+   "Using locally characterized reports on impacts – “pixels” – EOCs build a common operating picture across all jurisdictions and establish a shared understanding of impacts, priorities, and operational first steps.",
+   " In the first hours or day, it is likely there will be blank “pixels,” or areas on the situational awareness map for which there is no information on impacts."
+  ],
+  "id": "kc047",
+  "round": 1
+ },
+ {
+  "doc": "FEMA-Nuclear-Detonation-Planning-Guidance-3rd-2022.pdf",
+  "page": 94,
+  "topic": "cbrn",
+  "question": "What are the three usual groups specified in the nomenclature for standards of care?",
+  "score": 1.0,
+  "sentences": [
+   "Nomenclature for standards of care varies across jurisdictions, but usually specifies three groups:",
+   "Nomenclature for resource adequacy also varies but usually specifies normal, good, fair, and poor.",
+   "Prevailing medical standards of care and triage systems will depend on resource availability, which will change over time."
+  ],
+  "id": "kc048",
+  "round": 1
+ },
+ {
+  "doc": "FEMA-Nuclear-Detonation-Planning-Guidance-3rd-2022.pdf",
+  "page": 180,
+  "topic": "cbrn",
+  "question": "What are the two types of resiliency measures recommended for power outages?",
+  "score": 0.8,
+  "sentences": [
+   "Resiliency measures for this issue would be backup power (e.g., a generator) for systems that can tolerate a few minutes of power outage;",
+   "RESILIENCY FACTORS The most important resiliency element is backup power.",
+   "There will likely be regional power outages after a nuclear detonation."
+  ],
+  "id": "kc049",
+  "round": 1
+ },
+ {
+  "doc": "FEMA-Nuclear-Detonation-Planning-Guidance-3rd-2022.pdf",
+  "page": 126,
+  "topic": "cbrn",
+  "question": "What is the role of radiation communications experts in emergency preparedness?",
+  "score": 0.83,
+  "sentences": [
+   "Radiation communications experts across the country can share best practices and case studies to help fill gaps in nuclear and radiological emergency preparedness and response communications.",
+   "COMMUNITY PREPAREDNESS AND AWARENESS Radiation is often feared and not well understood.",
+   "Communications and Public Preparedness"
+  ],
+  "id": "kc050",
+  "round": 1
+ },
+ {
+  "doc": "FEMA-Nuclear-Detonation-Planning-Guidance-3rd-2022.pdf",
+  "page": 46,
+  "topic": "cbrn",
+  "question": "What radiation level is expected in the SDZ?",
+  "score": 1.0,
+  "sentences": [
+   "The SDZ is expected to have HZ radiation levels or higher, even for low air bursts.",
+   "Illustrations of Response Zones for a Variety of Yields The HZ, like the DRZ, should be established by measured radiation levels.",
+   "LONG-RANGE FALLOUT IMPACTS Near-surface detonations can generate elevated but low radiation levels that are easily detected by common responder radiation detection instruments very far from ground zero."
+  ],
+  "id": "kc051",
+  "round": 1
+ },
+ {
+  "doc": "HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf",
+  "page": 265,
+  "topic": "general-medicine",
+  "question": "How many chest compressions should be administered if no pulse is found?",
+  "score": 0.8,
+  "sentences": [
+   "if no pulse, properly locating hand positions for chest compressions and administering 15 chest compressions followed by 2 ventilations;",
+   "after performing 1 minute CPR, reassess breathing and pulse;",
+   "if no pulse or breathing, continue CPR;"
+  ],
+  "id": "kc052",
+  "round": 1
+ },
+ {
+  "doc": "HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf",
+  "page": 208,
+  "topic": "general-medicine",
+  "question": "What is the duty of the Master if a competent physician is consulted for an injured passenger?",
+  "score": 0.71,
+  "sentences": [
+   "If a competent physician happens to be available and is consulted by the Master, following such advice will exonerate the Master.25 Again, with seriously infirm passengers or crew members, it may be necessary to decide whether or not to deviate to a nonscheduled port to obtain medical attention.",
+   "Visitors are not passengers but have in fact boarded the vessel with the consent of the owner or operator of the vessel and are thereby entitled to the same standard of care.24 If a passenger or visitor is injured, it is the duty of the Master to give such care as is reasonably practical given the facilities available on board.",
+   "If an incorrect decision is made, the most likely result will be a civil suit against the vessel owner by the injured or ill crew member, a suit which will not involve the vessel’s Master."
+  ],
+  "id": "kc053",
+  "round": 1
+ },
+ {
+  "doc": "HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf",
+  "page": 89,
+  "topic": "general-medicine",
+  "question": "What is the minimum height dry goods must be stored above the floor?",
+  "score": 0.71,
+  "sentences": [
+   "Non-refrigerated dry and canned goods should be stored in a location that is clean and dry, free of exposure to splash, dust, or other contamination, at least 15 cm (6 inches) above the floor, and secured for sea.",
+   "food containers are in good condition (no dents in cans, no holes in plastic or boxes) dry goods are inspected for indications of insect infestation frozen food is completely frozen and has no indications of being thawed and refrozen fresh seafood is properly labeled.",
+   "Once non-refrigerated foods are removed from the dry stores area and original protective packaging is removed, they must be protected by storage in easily-cleaned vermin-proof containers or bins."
+  ],
+  "id": "kc054",
+  "round": 1
+ },
+ {
+  "doc": "HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf",
+  "page": 177,
+  "topic": "general-medicine",
+  "question": "What is the incubation period for glanders and melioidosis after inhalation?",
+  "score": 0.6,
+  "sentences": [
+   "Incubation period ranges from 10-14 days after inhalation.",
+   "GLANDERS AND MELIOIDOSIS Signs and Symptoms:",
+   "Pneumonic plague begins after an incubation period of 1-6 days, with high fever, chills, headache, malaise, followed by cough (often with blood),"
+  ],
+  "id": "kc055",
+  "round": 1
+ },
+ {
+  "doc": "Idaho-Big-Game-Seasons-Rules-2026.pdf",
+  "page": 110,
+  "topic": "hunting-fishing-regs",
+  "question": "What is the maximum percentage of tags that may be issued to nonresidents in controlled hunts with more than 19 tags?",
+  "score": 0.86,
+  "sentences": [
+   "In controlled hunts with more than 19 tags, except unlimited controlled hunts, no more than 10 percent of the tags may be issued to nonresidents.",
+   "Nonresident Tag Limitations In controlled hunts with 19 or fewer tags, no more than one nonresident tag may be issued.",
+   "The Idaho Fish and Game Commission limited nonresident tag numbers in some unlimited controlled hunts."
+  ],
+  "id": "kc056",
+  "round": 1
+ },
+ {
+  "doc": "Idaho-Big-Game-Seasons-Rules-2026.pdf",
+  "page": 90,
+  "topic": "hunting-fishing-regs",
+  "question": "What is the boundary description for Unit 21A?",
+  "score": 0.75,
+  "sentences": [
+   "UNIT BOUNDARY DESCRIPTIONS",
+   "Unit 21A—That portion of LEMHI COUNTY within the drainage",
+   "Unit 22—Those portions of IDAHO, ADAMS, and"
+  ],
+  "id": "kc057",
+  "round": 1
+ },
+ {
+  "doc": "Idaho-Fishing-Seasons-Rules-2025-2027.pdf",
+  "page": 25,
+  "topic": "hunting-fishing-regs",
+  "question": "What is the daily bag limit for Bass (Largemouth and Smallmouth)?",
+  "score": 0.67,
+  "sentences": [
+   "Bass (Largemouth and Smallmouth) • Bass limit is 6, both species combined",
+   "The following daily bag limits apply to all waters of the Southwest Region except as modified in the Special Rule Waters on Pages 27-29.",
+   "The possession limit is 3-times the daily bag limit."
+  ],
+  "id": "kc058",
+  "round": 1
+ },
+ {
+  "doc": "Idaho-Migratory-Game-Bird-2026-2027.pdf",
+  "page": 12,
+  "topic": "hunting-fishing-regs",
+  "question": "What is the required number of shells a shotgun can carry?",
+  "score": 0.6,
+  "sentences": [
+   "• S\u0007 hotgun capable of carrying no more than 3 shells – REQUIRED",
+   "If the group application exceeds the number of tags available in a hunt, the application will not be eligible, and nobody on the application is eligible to draw.",
+   "• Swan Controlled Hunt Tag – REQUIRED"
+  ],
+  "id": "kc059",
+  "round": 1
+ },
+ {
+  "doc": "Idaho-Moose-Sheep-Goat-2025-2026.pdf",
+  "page": 24,
+  "topic": "hunting-fishing-regs",
+  "question": "What is the boundary for Hunt Area 19?",
+  "score": 1.0,
+  "sentences": [
+   "Hunt Area 21 and 21L — That portion of Unit 21 south and east of the Lower Salmon River Trail (Forest Service Trail 162) to its junction with the Square Top-West Horse Trail (Forest Service Trail 158), east of the Square TopWest Horse Trail to the junction with the Horse Creek Trail (Forest Service Trail 159), east of the Horse Creek Trail to the junction with Reynolds Creek Trail (Forest Service Trail 167), east of the Reynolds Creek Trail to the junction with Square Top-West Horse Trail, then north and east of the Square Top-West Horse Trail to the unit boundary.",
+   "ROCKY MOUNTAIN & CALIFORNIA BIGHORN SHEEP HUNT AREA DESCRIPTIONS",
+   "Hunt Area 11 — That portion of Unit 11 that drains into the Snake River downstream from the mouth of the Salmon River to, but excluding, the Tenmile Creek Canyon drainage."
+  ],
+  "id": "kc060",
+  "round": 1
+ },
+ {
+  "doc": "JTS-CPG-Airway_Management_in_Trauma_28_Jan_2026_ID39.pdf",
+  "page": 27,
+  "topic": "trauma-care",
+  "question": "What is recommended for children needing advanced airway intervention younger than 12 years of age?",
+  "score": 1.0,
+  "sentences": [
+   "For children needing advanced airway intervention younger than 12 years of age, a combination of bag-valve-mask ventilation or placement of a supraglottic airway is recommended.1,9",
+   "Surgical airways should NOT be attempted on children younger than 12 years of age given the maturity of the thyroid cartilage and the cricothyroid membrane.",
+   "Surgical airways should NOT be attempted on children younger than 12 years of age given the maturity of the thyroid cartilage and the cricothyroid membrane."
+  ],
+  "id": "kc061",
+  "round": 1
+ },
+ {
+  "doc": "JTS-CPG-Altitude_Emergencies_Prehospital_Environment_05_Mar_2024_ID95_v1.2.pdf",
+  "page": 19,
+  "topic": "environmental-injury",
+  "question": "What reference is cited for the recommendations before altitude expositions?",
+  "score": 0.6,
+  "sentences": [
+   "Comorbidities and recommendations before altitude expositions",
+   "Altitude Emergencies in the Prehospital Environment",
+   "what should a sports doctor check before authorizing patients to go at high altitudes?"
+  ],
+  "id": "kc062",
+  "round": 1
+ },
+ {
+  "doc": "JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf",
+  "page": 7,
+  "topic": "trauma-care",
+  "question": "What is the role of MAJ Powell in the Prolonged Field Care Working Group?",
+  "score": 0.62,
+  "sentences": [
+   "He serves on the Prolonged Field Care Working Group as chair of the research subcommittee and a member of the telemedicine subcommittee.",
+   "He is the coordinator for the SOMA Prolonged Field Care Working Group.",
+   "Analgesia and Sedation Management During Prolonged Field Care 13."
+  ],
+  "id": "kc063",
+  "round": 1
+ },
+ {
+  "doc": "JTS-CPG-Burn_Management_PFC_13_Jan_2017_ID57.pdf",
+  "page": 3,
+  "topic": "trauma-care",
+  "question": "What is the minimum intervention for severe facial burns with a secured airway?",
+  "score": 0.71,
+  "sentences": [
+   "Severe facial burns with airway secured.",
+   " Supraglottic airway (e.g., laryngeal mask airway [LMA], King LT [Ambu, http://www.ambuusa.com/], or Combitube [Medtronic Minimally Invasive Therapies, http://www.medtronic.com/covidien]) is not appropriate because edema will continue to increase over 48 hours and these tubes do not overcome vocal-cord edema.",
+   "Rapid-sequence intubation by skilled provider, followed by continuous sedation and airway maintenance, supplemental oxygen, portable ventilator."
+  ],
+  "id": "kc064",
+  "round": 1
+ },
+ {
+  "doc": "JTS-CPG-Crush_Syndrome_PFC_28_Dec_2016_ID58.pdf",
+  "page": 12,
+  "topic": "trauma-care",
+  "question": "What is the CPG ID for Teleconsultation/Telemedicine?",
+  "score": 0.67,
+  "sentences": [
+   "TELECONSULTATION / TELEMEDICINE"
+  ],
+  "id": "kc065",
+  "round": 1
+ },
+ {
+  "doc": "JTS-CPG-Drowning_Management_17_Mar_2025_ID64_v1.1.pdf",
+  "page": 26,
+  "topic": "environmental-injury",
+  "question": "What types of ventilation and oxygenation supplies are available?",
+  "score": 0.75,
+  "sentences": [
+   "Ventilation and Oxygenation Supplies ▪ Portable oxygen tank with regulator – ideally 15 L/min capacity ▪ High-flow oxygen capability:",
+   "Airway Management Supplies ▪ Oropharyngeal and nasopharyngeal airways – assorted sizes ▪ Bag-valve-mask (BVM) – adult and pediatric sizes ▪ Advanced airway kits (e.g., endotracheal tubes, stylets, laryngoscopes with blades, and video laryngoscope if available) ▪ Supraglottic airways (e.g., laryngeal mask airway - LMA) ▪ Suction equipment – portable suction units and tubing (nasal, oral, and ET tube) ▪ End-tidal CO₂ monitors (capnography equipment)",
+   "masks and nasal cannulas ▪ Non-invasive positive pressure ventilation (NIPPV) equipment if available (e.g., CPAP, BiPAP) ▪ Ventilator – preferably transport or field-appropriate model if available for prolonged transport"
+  ],
+  "id": "kc066",
+  "round": 1
+ },
+ {
+  "doc": "JTS-CPG-Eye_Trauma_Initial_Care_01_Jun_2021_ID03.pdf",
+  "page": 30,
+  "topic": "trauma-care",
+  "question": "What is the best solution choice for irrigating the eye?",
+  "score": 0.8,
+  "sentences": [
+   "Irrigating solution – best solution choice is normal saline or lactated Ringer’s 3.",
+   "Irrigating solution – best solution choice is normal saline or lactated Ringer’s.",
+   "Eye Trauma – Initial Care"
+  ],
+  "id": "kc067",
+  "round": 1
+ },
+ {
+  "doc": "JTS-CPG-Frostbite_and_Immersion_Foot_Care_26_Jan_2017_ID_59.pdf",
+  "page": 4,
+  "topic": "environmental-injury",
+  "question": "How long should anticoagulation with Coumadin be continued?",
+  "score": 0.75,
+  "sentences": [
+   "Anticoagulation with Coumadin should be continued for 4 weeks.13",
+   "After completion of tPA, heparin is started with a goal of two times normal control and is continued until conversion to Coumadin.",
+   "Photo documentation at point of injury when feasible can assist in continuum of care."
+  ],
+  "id": "kc068",
+  "round": 1
+ },
+ {
+  "doc": "JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf",
+  "page": 6,
+  "topic": "environmental-injury",
+  "question": "What are the three areas where an active heat source should be applied to the torso?",
+  "score": 0.71,
+  "sentences": [
+   "Active heat source applied to the torso in the following order of precedence:",
+   "Systems that include more insulation and active heating sources perform better for treating/preventing hypothermia but may present limitations when considering portability for field applications.5,24 One of the more widely used systems due to portability, cost, and effectiveness is the HPMK which contains the Ready-Heat Blanket (RHB) - an active warming source and the HRS - essentially an impermeable vapor layer (previous version was the Blizzard blanket).",
+   "Rewarming hypothermic patients can be achieved passively (utilizing the patient’s heat generation via shivering/metabolism) and actively (applying an external heat source)."
+  ],
+  "id": "kc069",
+  "round": 1
+ },
+ {
+  "doc": "JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf",
+  "page": 16,
+  "topic": "trauma-care",
+  "question": "When should a single dose point of injury antimicrobial be provided?",
+  "score": 1.0,
+  "sentences": [
+   "Post-injury  Provide single dose point of injury antimicrobials (Appendix B).",
+   "Post-injury  Provide PO/oral or intravenous antimicrobials (Appendix B) within 3 hours of injury, as indicated by",
+   "to be delayed, provide 24 hours of appropriate antimicrobial coverage."
+  ],
+  "id": "kc070",
+  "round": 1
+ },
+ {
+  "doc": "JTS-CPG-Nursing_Interventions_PCC_08_July_2025_ID70_v1.1.pdf",
+  "page": 27,
+  "topic": "trauma-care",
+  "question": "How many Eldon cards are in an Eldon military kit?",
+  "score": 1.0,
+  "sentences": [
+   "• Eldon military kit – 2 x Eldon bags, 50 Eldon cards – 200 x Eldon sticks – 50 x Standard lancets – 50 x Skin cleansing swabs – 50 x Cotton balls – 2 x Plastic droppers – 2 x Set of instructions",
+   " Oropharyngeal airway (OPA)  Nasopharyngeal airway (NPA)  Endotracheal tubes 5.0-8.0 cuﬀed  Cricothyroidotomy kit:",
+   "a standardized kit should"
+  ],
+  "id": "kc071",
+  "round": 1
+ },
+ {
+  "doc": "JTS-CPG-Ocular_Injuries_Vision-Threatening_Conditions_PFC_01_Dec_2017_ID66.pdf",
+  "page": 6,
+  "topic": "trauma-care",
+  "question": "What is the dosage for moxifloxacin for endophthalmitis prophylaxis?",
+  "score": 0.75,
+  "sentences": [
+   "damage, per TCCC guidelines.4  Initiate endophthalmitis prophylaxis with moxifloxacin 400mg PO daily or levofloxacin 750mg PO daily;",
+   "Prevent further damage to the eye, prevent infection in the eye (endophthalmitis), and evacuate to an eye surgeon as soon as possible."
+  ],
+  "id": "kc072",
+  "round": 1
+ },
+ {
+  "doc": "JTS-CPG-Orthopaedic_Trauma_Extremity_Fractures_ID56_22_Jun_2026.pdf",
+  "page": 12,
+  "topic": "trauma-care",
+  "question": "How many turns should a pin be advanced past the second cortex resistance change?",
+  "score": 1.0,
+  "sentences": [
+   "Advance the pin approximately 6-8 turns past this resistance change to ensure you penetrate the second cortex.",
+   "You should feel resistance change once you engage the second cortex.",
+   "It is very easy and common to wrap up soft tissue around the pin when trying to advance on hand, especially in the thigh where there is considerable muscle and soft tissue."
+  ],
+  "id": "kc073",
+  "round": 1
+ },
+ {
+  "doc": "JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf",
+  "page": 37,
+  "topic": "trauma-care",
+  "question": "What is the best monitoring setup for a patient receiving analgesia and sedation?",
+  "score": 0.71,
+  "sentences": [
+   "Patients receiving analgesia and sedation require close monitoring for life-threatening side-effects of medications.",
+   "Patient Monitoring During Sedation",
+   "In these circumstances, the use of opioid analgesics and sedative medications is therapeutic and indicated, even if these medications worsen a patient’s vital signs (i.e., cause respiratory depression and/or hypotension)."
+  ],
+  "id": "kc074",
+  "round": 1
+ },
+ {
+  "doc": "JTS-CPG-Sepsis_Management_PFC_28_Oct_2020_ID83.pdf",
+  "page": 12,
+  "topic": "trauma-care",
+  "question": "When is nutritional support most needed for a septic patient?",
+  "score": 0.6,
+  "sentences": [
+   "However, given that some patients may require continued treatment in an austere environment, may have pre-existing malnutrition, or may present for treatment after being septic for a period of time, attention must be paid to the patient’s nutrition as a part of a treatment plan.",
+   "Most patients do not require nutritional support when evacuation is anticipated within 72 hours.",
+   "Patients identified as being septic should be assigned the highest priority of evacuation to higher levels of medical care."
+  ],
+  "id": "kc075",
+  "round": 1
+ },
+ {
+  "doc": "JTS-CPG-Snakebite_Envenomation_CPG_ID81_26_Apr_2026_v1.1.pdf",
+  "page": 117,
+  "topic": "environmental-injury",
+  "question": "When will SMTs be considered for inclusion in the Clinical Practice Guidelines?",
+  "score": 1.0,
+  "sentences": [
+   "While some SMTs have shown early promise, their safety, tolerability, and eﬃcacy must be demonstrated in rigorous, peer-reviewed clinical trials before any consideration for inclusion in the Clinical Practice Guidelines can be made.",
+   "The JTS Snakebite Envenomation Working Group will continue to monitor advances in snakebite therapies and will incorporate new treatments into the guidelines when it is appropriate to do so based on rigorous scientiﬁc evidence and clinical best practices.",
+   "Guideline Only/Not a Substitute for Clinical Judgment"
+  ],
+  "id": "kc076",
+  "round": 1
+ },
+ {
+  "doc": "JTS-CPG-Snakebite_Envenomation_CPG_ID81_26_Apr_2026_v1.1.pdf",
+  "page": 32,
+  "topic": "environmental-injury",
+  "question": "What are the acceptable types of isotonic fluids for antivenom infusion?",
+  "score": 0.6,
+  "sentences": [
+   "Lactated Ringers is acceptable) with 10-minute IV/IO infusion or b) direct IV push is recommended in order to get a full dose of antivenom onboard as quickly as possible and neutralize venom before further damage has occurred.",
+   "Antivenom Infusion versus Direct Push:",
+   "For most ﬁrst line antivenoms in this CPG, administration using either a) 100, 250, or 500 mL IV bag of isotonic ﬂuids (0.9% NS ideal;"
+  ],
+  "id": "kc077",
+  "round": 1
+ },
+ {
+  "doc": "JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf",
+  "page": 10,
+  "topic": "environmental-injury",
+  "question": "What is the specific procedure for Funnel Web Spider (Atrax) envenomation during evacuation?",
+  "score": 0.75,
+  "sentences": [
+   "For envenomation from Funnel Web Spiders (Atrax), initial treatment with elastic crepe bandage to inhibit lymphatic spread (but not vascular ﬂow) will be applied during evacuation to facility capable of antivenom administration and will not be removed until antivenom administered.",
+   "For Funnel Web Spider (Atrax) envenomation, elastic crepe bandage applied during evacuation and antivenom administered prior to bandage removal.",
+   "First-line treatment with supportive care, including but not limited to local wound care, analgesia, antipruritic medications, antihistamines and benzodiazepines, will be maximized before consideration of antivenom administration, except for envenomation from Funnel Web Spiders (Atrax)."
+  ],
+  "id": "kc078",
+  "round": 1
+ },
+ {
+  "doc": "JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf",
+  "page": 11,
+  "topic": "trauma-care",
+  "question": "What is the target blood glucose level for a TBI patient?",
+  "score": 0.67,
+  "sentences": [
+   "Target a blood glucose level of 180mg/dL via handheld glucometer.",
+   "Check blood glucose level every 6 hours.",
+   "Safely prepare TBI patients for ground and/or air transportation to higher levels of care."
+  ],
+  "id": "kc079",
+  "round": 1
+ },
+ {
+  "doc": "JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf",
+  "page": 4,
+  "topic": "trauma-care",
+  "question": "How many liters of irrigation fluid are needed for a large or very dirty wound?",
+  "score": 0.62,
+  "sentences": [
+   " Dakin’s solution (0.025%) may be used for irrigation of large, very dirty, or infected wounds to help treat wound infection and prevent fungal infection.",
+   "1–3L for small or clean wounds, 4–8L for intermediate or dirty wounds, and ≥9L for large or very dirty wounds.",
+   " Bacterial loads drop significantly with increases in wound irrigation fluid volumes.2"
+  ],
+  "id": "kc080",
+  "round": 1
+ },
+ {
+  "doc": "NCVEC-Technician-Question-Pool-2026-2030-Answers.md",
+  "page": 8,
+  "topic": "radio-comms",
+  "question": "What is the appropriate power supply rating for a typical 50-watt output mobile FM transceiver?",
+  "score": 1.0,
+  "sentences": [
+   "**T4A01** Which of the following is an appropriate power supply rating for a typical 50-watt output mobile FM transceiver?",
+   "**T4A11** Where should the negative power return of a mobile transceiver be connected in a vehicle?",
+   "**T4A03** Why are short, heavy-gauge wires used for a transceiver's DC power connection?"
+  ],
+  "id": "kc081",
+  "round": 1
+ },
+ {
+  "doc": "NIH-NCCIH-Chinese-Medicine-and-Herbs-at-a-Glance-2026.md",
+  "page": 39,
+  "topic": "general-medicine",
+  "question": "What organization has banned synephrine (bitter orange) as a stimulant?",
+  "score": 0.86,
+  "sentences": [
+   "- The National Collegiate Athletic Association (NCAA) has placed “synephrine (bitter orange)” on its current list of banned drugs, listing it as a stimulant.",
+   "- The fruit of bitter orange contains p-synephrine and other naturally occurring chemicals.",
+   "https://www.nccih.nih.gov/health/bitter-orange"
+  ],
+  "id": "kc082",
+  "round": 1
+ },
+ {
+  "doc": "NIH-NCCIH-Chinese-Medicine-and-Herbs-at-a-Glance-2026.md",
+  "page": 124,
+  "topic": "general-medicine",
+  "question": "What is the long-term safety status of consuming large amounts of peppermint leaf?",
+  "score": 0.89,
+  "sentences": [
+   "However, the long-term safety of consuming large amounts of peppermint leaf is unknown.",
+   "- Use of oral peppermint in amounts commonly found in food is likely safe during pregnancy or while breastfeeding, but little is known about whether it’s safe to use oral peppermint in medicinal amounts during pregnancy or while breastfeeding.",
+   "- Peppermint tea, which is made from peppermint leaves, appears to be safe."
+  ],
+  "id": "kc083",
+  "round": 1
+ },
+ {
+  "doc": "NIH-NCCIH-Chinese-Medicine-and-Herbs-at-a-Glance-2026.md",
+  "page": 12,
+  "topic": "general-medicine",
+  "question": "What is the name of the database that contains information on federally funded scientific and medical research projects?",
+  "score": 0.89,
+  "sentences": [
+   "RePORTER is a database of information on federally funded scientific and medical research projects being conducted at research institutions.",
+   "https://www.nih.gov/health-information/nih-clinical-research-trials-you",
+   "The National Institutes of Health (NIH) has created a website, NIH Clinical Research Trials and You, to help people learn about clinical trials, why they matter, and how to participate."
+  ],
+  "id": "kc084",
+  "round": 1
+ },
+ {
+  "doc": "NWCG-Basic-Land-Navigation-PMS-475-2016.pdf",
+  "page": 127,
+  "topic": "navigation",
+  "question": "What must match between the grid reader and the map scale?",
+  "score": 1.0,
+  "sentences": [
+   "When using a grid reader to plot points on a map, the scale on the grid reader must match the scale of the map.",
+   "This is a UTM grid reader for 1:24,000 map scale (not to scale).",
+   "When working with UTM coordinates it is essential to have a UTM grid reader."
+  ],
+  "id": "kc085",
+  "round": 1
+ },
+ {
+  "doc": "NWCG-Basic-Land-Navigation-PMS-475-2016.pdf",
+  "page": 74,
+  "topic": "navigation",
+  "question": "How are township lines north of the base line numbered?",
+  "score": 0.83,
+  "sentences": [
+   "The township lines south of the base line are numbered the same (Township 1 South, etc.).",
+   "Township lines, which run east/west and are parallel to the base line, are 6 miles apart (Figure 3-7).",
+   "Each township is 6 miles square and are numbered based on their location from the principal meridian and base line."
+  ],
+  "id": "kc086",
+  "round": 1
+ },
+ {
+  "doc": "NWCG-Basic-Land-Navigation-PMS-475-2016.pdf",
+  "page": 75,
+  "topic": "navigation",
+  "question": "What is the number of sections within a township?",
+  "score": 0.75,
+  "sentences": [
+   "Within each township are 36 sections, each one mile square.",
+   "The sections are numbered starting in the northeast corner of the township with section 1 and ending in the southeast corner with section 36 (Figure 3-7).",
+   "If you remember that the northeast corner is always number 1, and that the numbers go sequentially back and forth to the bottom, you will be able to locate section numbers as necessary."
+  ],
+  "id": "kc087",
+  "round": 1
+ },
+ {
+  "doc": "NWCG-IRPG-Incident-Response-Pocket-Guide-PMS-461-2025.pdf",
+  "page": 11,
+  "topic": "incident-response",
+  "question": "What are three ways to seek improvement?",
+  "score": 0.67,
+  "sentences": [
+   "Know yourself and seek improvement.",
+   "Seek responsibility and accept responsibility for your actions."
+  ],
+  "id": "kc088",
+  "round": 1
+ },
+ {
+  "doc": "NWCG-IRPG-Incident-Response-Pocket-Guide-PMS-461-2025.pdf",
+  "page": 93,
+  "topic": "incident-response",
+  "question": "What is the recommended coverage level for sagebrush with grass?",
+  "score": 0.6,
+  "sentences": [
+   "Recommended Retardant Coverage Levels",
+   "Sagebrush with grass Sawgrass and tall grass Intermediate brush (green) Light slash",
+   "Short/medium grasses and tundra"
+  ],
+  "id": "kc089",
+  "round": 1
+ },
+ {
+  "doc": "NWCG-IRPG-Incident-Response-Pocket-Guide-PMS-461-2025.pdf",
+  "page": 29,
+  "topic": "incident-response",
+  "question": "What is the determining factor for Defensible – Prep and Hold?",
+  "score": 0.6,
+  "sentences": [
+   "Defensible – Prep and Hold"
+  ],
+  "id": "kc090",
+  "round": 1
+ },
+ {
+  "doc": "NWS-NOAA-Weather-Radio-SAME-Codes-2026.md",
+  "page": 1,
+  "topic": "radio-comms",
+  "question": "How many ways can a user obtain their 6-digit SAME number?",
+  "score": 0.6,
+  "sentences": [
+   "To program NWR SAME receivers with the proper county(s) and marine area(s) of choice, you need to know the 6-digit SAME code number.",
+   "- When an NWS office broadcasts a warning, watch or non-weather emergency, it also broadcasts a digital SAME code that may be heard as a very brief static burst, depending on the characteristics of the receiver.",
+   "You can get your SAME number three ways:"
+  ],
+  "id": "kc091",
+  "round": 1
+ },
+ {
+  "doc": "Navy-NEETS-Module-01-Matter-Energy-and-Direct-Current-NAVEDTRA-14173A.pdf",
+  "page": 12,
+  "topic": "electronics",
+  "question": "What are the three states matter can be found in?",
+  "score": 1.0,
+  "sentences": [
+   "Thus, we can say that matter may be found in any one of three states:",
+   "One Greek school of thought believed that if a piece of matter, such as copper, were subdivided, it could be done indefinitely and still only that material would be found.",
+   "NEETS Module1-Matter, Energy, and Direct Current UNCLASSIFIED"
+  ],
+  "id": "kc092",
+  "round": 1
+ },
+ {
+  "doc": "Navy-NEETS-Module-01-Matter-Energy-and-Direct-Current-NAVEDTRA-14173A.pdf",
+  "page": 73,
+  "topic": "electronics",
+  "question": "What are some common wattage ratings for carbon resistors?",
+  "score": 1.0,
+  "sentences": [
+   "Some of the more common wattage ratings of carbon resistors are:",
+   "1.6.12.3 Wattage Rating When a current is passed through a resistor, heat is developed within the resistor.",
+   "The higher the wattage rating of the resistor the larger is the physical size."
+  ],
+  "id": "kc093",
+  "round": 1
+ },
+ {
+  "doc": "Navy-NEETS-Module-01-Matter-Energy-and-Direct-Current-NAVEDTRA-14173A.pdf",
+  "page": 337,
+  "topic": "electronics",
+  "question": "What is the minimum wattage rating required for R5?",
+  "score": 1.0,
+  "sentences": [
+   "What is the minimum wattage rating required for R5?",
+   "It costs less by using three resistors of lower wattage rating than a single,",
+   "By adding the voltage requirements of load 1 and load 2 2."
+  ],
+  "id": "kc094",
+  "round": 1
+ },
+ {
+  "doc": "Navy-NEETS-Module-01-Matter-Energy-and-Direct-Current-NAVEDTRA-14173A.pdf",
+  "page": 103,
+  "topic": "electronics",
+  "question": "How many series groups are connected in parallel to provide 1/2 ampere of current?",
+  "score": 1.0,
+  "sentences": [
+   "To provide the required 1/2 ampere of current, four series groups are connected in parallel, each supplying 1/8 ampere of current.",
+   "2.4.1.3 Series-Parallel-Connected Cells Figure 2-8 depicts a battery network supplying power to a load requiring both a voltage and a current greater than one cell can provide.",
+   "To provide the required 4.5 volts, groups of three 1.5-volt cells are connected in series."
+  ],
+  "id": "kc095",
+  "round": 1
+ },
+ {
+  "doc": "Navy-NEETS-Module-02-Alternating-Current-and-Transformers-NAVEDTRA-14174A.pdf",
+  "page": 43,
+  "topic": "electronics",
+  "question": "What is the assumed value of alternating voltage?",
+  "score": 1.0,
+  "sentences": [
+   "The alternating voltage is assumed to be an effective value (since it is not specified to be otherwise).",
+   "NEETS MODULE 2-Alternating Current and Transformers UNCLASSIFIED"
+  ],
+  "id": "kc096",
+  "round": 1
+ },
+ {
+  "doc": "Navy-NEETS-Module-02-Alternating-Current-and-Transformers-NAVEDTRA-14174A.pdf",
+  "page": 274,
+  "topic": "electronics",
+  "question": "What is the resultant voltage if the voltage represented by waveform A is summed to the voltage represented by waveform D?",
+  "score": 1.0,
+  "sentences": [
+   "If the voltage represented by waveform A is summed to the voltage represented by waveform D, what is the resultant voltage?",
+   "What is Ein at 90º that results from adding waveform B to waveform D?",
+   "What is the phase difference, if any, between waveform A and D?"
+  ],
+  "id": "kc097",
+  "round": 1
+ },
+ {
+  "doc": "Navy-NEETS-Module-02-Alternating-Current-and-Transformers-NAVEDTRA-14174A.pdf",
+  "page": 289,
+  "topic": "electronics",
+  "question": "In what field does a capacitor store energy?",
+  "score": 0.75,
+  "sentences": [
+   "A capacitor is a device that stores energy in a/an",
+   "Chapter 3, “Capacitance,” pages 3-1 through 3-41.",
+   "Capacitance and inductance in a circuit are similar in which of the following ways?"
+  ],
+  "id": "kc098",
+  "round": 1
+ },
+ {
+  "doc": "Navy-NEETS-Module-02-Alternating-Current-and-Transformers-NAVEDTRA-14174A.pdf",
+  "page": 253,
+  "topic": "electronics",
+  "question": "What is the length of side A if the hypotenuse is 10 inches and the angle is 33º?",
+  "score": 0.8,
+  "sentences": [
+   "If the hypotenuse of the triangle (side C) in figure 3 is 10 inches long, and angle θ is 33º, how long are sides B and A?",
+   "If side C is 10 inches long, then side B must be 10 × 0.8387, or 8.387 inches in length.",
+   "Thus, side A must be 10 × 0.5446, or 5.446 inches in length."
+  ],
+  "id": "kc099",
+  "round": 1
+ },
+ {
+  "doc": "Navy-NEETS-Module-03-Circuit-Protection-Control-and-Measurement-NAVEDTRA-14175A.pdf",
+  "page": 179,
+  "topic": "electronics",
+  "question": "What is the name given to each of the five different combinations of relay contacts?",
+  "score": 1.0,
+  "sentences": [
+   "Figure 3-20 shows five different combinations of relay contacts and the names given to each.",
+   "A single relay can have several different types of contact combinations.",
+   "Figure 3-20 Contact combinations"
+  ],
+  "id": "kc100",
+  "round": 1
+ },
+ {
+  "doc": "Navy-NEETS-Module-03-Circuit-Protection-Control-and-Measurement-NAVEDTRA-14175A.pdf",
+  "page": 219,
+  "topic": "electronics",
+  "question": "When can a dc ammeter be used to measure ac values?",
+  "score": 1.0,
+  "sentences": [
+   "When, if ever, can you use a dc ammeter to measure ac values?",
+   "What range of an ammeter should you use for an initial measurement?",
+   "What portion of the ammeter scale should be used to take a final reading?"
+  ],
+  "id": "kc101",
+  "round": 1
+ },
+ {
+  "doc": "Navy-NEETS-Module-03-Circuit-Protection-Control-and-Measurement-NAVEDTRA-14175A.pdf",
+  "page": 14,
+  "topic": "electronics",
+  "question": "What is the relationship between the amount of current and the strength of the magnetic field around a conductor?",
+  "score": 0.88,
+  "sentences": [
+   "The strength of the magnetic field created around the conductor is dependent upon the amount of current.",
+   "You know that an electrical conductor in which current flows has a magnetic field generated around it.",
+   "When the battery is connected, current flows through the circuit and the compass needle aligns itself with the magnetic field of the conductor, as indicated by the solid compass needle."
+  ],
+  "id": "kc102",
+  "round": 1
+ },
+ {
+  "doc": "Navy-NEETS-Module-03-Circuit-Protection-Control-and-Measurement-NAVEDTRA-14175A.pdf",
+  "page": 247,
+  "topic": "electronics",
+  "question": "On which current value is the switch current rating based?",
+  "score": 1.0,
+  "sentences": [
+   "Designation of switch current rating is based on which of the following current values?",
+   "Designation of switch voltage rating is based on which of the following voltage values?",
+   "To guard against the accidental actuation of a circuit, which of the following types of switches are used?"
+  ],
+  "id": "kc103",
+  "round": 1
+ },
+ {
+  "doc": "Navy-NEETS-Module-04-Conductors-Wiring-Soldering-and-Schematics-NAVEDTRA-14176A.pdf",
+  "page": 41,
+  "topic": "electronics",
+  "question": "What are the three areas into which the category of nonmetallic protective coverings is divided?",
+  "score": 1.0,
+  "sentences": [
+   "The category of nonmetallic protective coverings is divided into three areas.",
+   "These three areas reflect three different methods of protecting the wire or cable.",
+   "Generally, except for overhead transmission lines, wires or cables are protected by some form of covering."
+  ],
+  "id": "kc104",
+  "round": 1
+ },
+ {
+  "doc": "Navy-NEETS-Module-04-Conductors-Wiring-Soldering-and-Schematics-NAVEDTRA-14176A.pdf",
+  "page": 108,
+  "topic": "electronics",
+  "question": "How many turns must be used to bind conductors when forming two or more branches?",
+  "score": 0.8,
+  "sentences": [
+   "Bind the conductors with at least six turns between two marling hitches, and continue the lacing along one of the branches, as shown in view A.",
+   "When dividing conductors to form two or more branches, follow the procedure illustrated in figure 2-42.",
+   "Module 4-Electrical Conductors, Wiring Techniques, and Schematic Reading"
+  ],
+  "id": "kc105",
+  "round": 1
+ },
+ {
+  "doc": "Navy-NEETS-Module-04-Conductors-Wiring-Soldering-and-Schematics-NAVEDTRA-14176A.pdf",
+  "page": 115,
+  "topic": "electronics",
+  "question": "What is the required overlap for each turn when installing the tape?",
+  "score": 0.6,
+  "sentences": [
+   "Wrap the tape around the wire bundle three times, with a two-thirds overlap for each turn.",
+   "Install the tape as follows (figure 2-52):",
+   "2.3.10.5 High-Temperature Pressure-Sensitive Tape Lacing High-temperature, pressure-sensitive tape must be used to tie wire bundles in areas where the temperature may exceed 250º F."
+  ],
+  "id": "kc106",
+  "round": 1
+ },
+ {
+  "doc": "Navy-NEETS-Module-04-Conductors-Wiring-Soldering-and-Schematics-NAVEDTRA-14176A.pdf",
+  "page": 146,
+  "topic": "electronics",
+  "question": "How many power sources might electrical or electronic circuits have?",
+  "score": 1.0,
+  "sentences": [
+   "• Remember that electrical and electronic circuits often have more than one source of power.",
+   "3.5.3 Electrical or Electronic Circuits and Portable Power Tools When working on electrical or electronic circuits, you must observe certain general precautions.",
+   "Take time to study the schematics or wiring diagrams of the entire system to ensure that all power sources are deactivated."
+  ],
+  "id": "kc107",
+  "round": 1
+ },
+ {
+  "doc": "Navy-NEETS-Module-07-Solid-State-Devices-and-Power-Supplies-NAVEDTRA-14179A.pdf",
+  "page": 250,
+  "topic": "electronics",
+  "question": "What is the relationship between the average output voltage and the peak amplitude for a halfwave rectifier?",
+  "score": 0.75,
+  "sentences": [
+   "Note that the average value of output voltage (Eavg), indicated by the dashed lines, for the halfwave rectifier is less than half the amplitude of the voltage peaks.",
+   "The average value of output voltage (Eavg) for the full-wave rectifier is greater than half, but is still much less than the peak amplitude of the rectifier-output waveform.",
+   "With no filter connected across the output of the rectifier circuit (which results in unfiltered output voltage), the waveform has a large value of pulsating component (ripple) as compared to the average (or dc) component."
+  ],
+  "id": "kc108",
+  "round": 1
+ },
+ {
+  "doc": "Navy-NEETS-Module-07-Solid-State-Devices-and-Power-Supplies-NAVEDTRA-14179A.pdf",
+  "page": 171,
+  "topic": "electronics",
+  "question": "How is the current capacity of a solar cell determined?",
+  "score": 0.6,
+  "sentences": [
+   "The device itself acts much like a battery when exposed to light and produces about .45 volt across its terminals, with current capacity determined by its size.",
+   "The photovoltaic cell, or solar cell, is a device which converts light energy into electrical energy.",
+   "An example of a solar cell and its schematic symbol are shown in figure 3-35."
+  ],
+  "id": "kc109",
+  "round": 1
+ },
+ {
+  "doc": "Navy-NEETS-Module-10-Wave-Propagation-Transmission-Lines-and-Antennas-NAVEDTRA-14182A.pdf",
+  "page": 164,
+  "topic": "radio-comms",
+  "question": "What is the resulting curve of instantaneous voltages like when plotted along the length of the line at T7?",
+  "score": 0.89,
+  "sentences": [
+   "If these voltages are plotted along the length of the line, the resulting curve is like the one shown in figure 3-22, view A.",
+   "As soon as a small voltage change is produced, it starts its journey down the line while the generator continues to produce new voltages along a sine curve.",
+   "The voltages still move along the line until, at T3, the first small change arrives at point W, and the voltage at that point starts increasing."
+  ],
+  "id": "kc110",
+  "round": 1
+ },
+ {
+  "doc": "Navy-NEETS-Module-10-Wave-Propagation-Transmission-Lines-and-Antennas-NAVEDTRA-14182A.pdf",
+  "page": 19,
+  "topic": "radio-comms",
+  "question": "What is the portion above the reference line called?",
+  "score": 1.0,
+  "sentences": [
+   "The portion above the reference line (between points A and C) is called a POSITIVE ALTERNATION and the portion below the reference line (between points C and E) is known as a NEGATIVE ALTERNATION.",
+   "Points ABCDE comprise one complete cycle having a maximum value above and a maximum value below the reference line.",
+   "The peak of the positive alternation (maximum value above the line) is sometimes referred to as the TOP or CREST, and the peak of the negative alternation (maximum value below the line) is sometimes called the BOTTOM or TROUGH, as depicted in the figure."
+  ],
+  "id": "kc111",
+  "round": 1
+ },
+ {
+  "doc": "Navy-NEETS-Module-10-Wave-Propagation-Transmission-Lines-and-Antennas-NAVEDTRA-14182A.pdf",
+  "page": 311,
+  "topic": "radio-comms",
+  "question": "What is the relationship between E and H fields after radiation leaves an antenna regarding phase and displacement?",
+  "score": 0.88,
+  "sentences": [
+   "After the radiation field leaves an antenna, what is the relationship between the E and H fields with respect to (a) phase and (b) physical displacement in space?",
+   "NEETS MODULE 10-Wave Propagation, Transmission Lines, and Antennas",
+   "The induction field is made up of which of the following fields?"
+  ],
+  "id": "kc112",
+  "round": 1
+ },
+ {
+  "doc": "Navy-NEETS-Module-10-Wave-Propagation-Transmission-Lines-and-Antennas-NAVEDTRA-14182A.pdf",
+  "page": 161,
+  "topic": "radio-comms",
+  "question": "At what speed is the generator voltage propagated down the line?",
+  "score": 1.0,
+  "sentences": [
+   "3-19), each successive instantaneous value of the generator voltage is propagated down the line at the speed of light.",
+   "3.9.3 Ac Applied to a Transmission Line When the battery of figure 3-18 is replaced by an ac generator (fig.",
+   "Assume that the switch is closed at the moment the generator voltage is passing through zero and that the next half cycle makes point A positive."
+  ],
+  "id": "kc113",
+  "round": 1
+ },
+ {
+  "doc": "Navy-NEETS-Module-17-Radio-Frequency-Communications-Principles-NAVEDTRA-14189A.pdf",
+  "page": 51,
+  "topic": "radio-comms",
+  "question": "What is the main application of ship-to-ship ssb teletypewriter circuits?",
+  "score": 0.67,
+  "sentences": [
+   "Ship-to-Ship.—Ship-to-ship ssb teletypewriter circuits are in wide use today.",
+   "Their main application is with task force or task group networks or with several ships in company.",
+   "You can see this procedure saves manpower and circuit time, prevents individual ships from overcrowding ship-to-shore circuits, and conserves the frequency spectrum."
+  ],
+  "id": "kc114",
+  "round": 1
+ },
+ {
+  "doc": "Navy-NEETS-Module-17-Radio-Frequency-Communications-Principles-NAVEDTRA-14189A.pdf",
+  "page": 231,
+  "topic": "radio-comms",
+  "question": "What is the phase relationship between the input signals fed to the diodes?",
+  "score": 1.0,
+  "sentences": [
+   "What is the phase relationship between the input signals fed to the diodes?",
+   "A change in oscillator frequency will change which of the following input relationships between the sawtooth reference voltage and the incoming signal?",
+   "90 degrees out of phase 3."
+  ],
+  "id": "kc115",
+  "round": 1
+ },
+ {
+  "doc": "Navy-NEETS-Module-17-Radio-Frequency-Communications-Principles-NAVEDTRA-14189A.pdf",
+  "page": 50,
+  "topic": "radio-comms",
+  "question": "What is generally used when special voice communications circuits are necessary between shore activities or between ships and shore activities?",
+  "score": 1.0,
+  "sentences": [
+   "Ssb is generally used whenever special voice communications circuits are necessary between shore activities or between ships and shore activities because it is less susceptible to atmospheric interference than amplitude modulation.",
+   "SSB VOICE CIRCUITS.—The high command (HICOM) network uses ssb as a means of communications between fleet commanders;",
+   "Ship-to-Shore.—Many ships handle enough message traffic to justify ship-to-shore teletypewriter circuits."
+  ],
+  "id": "kc116",
+  "round": 1
+ },
+ {
+  "doc": "Navy-NEETS-Module-17-Radio-Frequency-Communications-Principles-NAVEDTRA-14189A.pdf",
+  "page": 31,
+  "topic": "radio-comms",
+  "question": "What is the simplex mode of operation?",
+  "score": 0.67,
+  "sentences": [
+   "SIMPLEX.—The simplex (splx) mode uses a single channel or frequency to exchange information between two or more terminals.",
+   "A clarifying example is a ship in a simplex mode terminated full duplex with a shore station.",
+   "FULL DUPLEX.—The full-duplex (fdx) mode is a method of operation in which telecommunications between stations takes place simultaneously in both directions using two separate frequencies."
+  ],
+  "id": "kc117",
+  "round": 1
+ },
+ {
+  "doc": "PeaceCorps-Backyard-Rabbit-Production-R0041-2014.pdf",
+  "page": 62,
+  "topic": "food-production",
+  "question": "What is the recommended shearing interval for Commercial Angora woofers?",
+  "score": 0.67,
+  "sentences": [
+   "Commercial Angora woofers require little, if any, grooming between shearing, provided they are properly cared for and sheared every 10 to 12 weeks.",
+   "The following equipment is required for grooming and shearing:",
+   "Following are steps for shearing:"
+  ],
+  "id": "kc118",
+  "round": 1
+ },
+ {
+  "doc": "PeaceCorps-Practical-Poultry-Raising-M0011-2015.pdf",
+  "page": 65,
+  "topic": "food-production",
+  "question": "What temperature in the chicken house is considered extreme stress?",
+  "score": 0.83,
+  "sentences": [
+   "When the temperature in the chicken house exceeds 32.2°C (90°F), it is an extreme stress.",
+   "Chickens subjected to stress will not produce at maximum potential.",
+   "In short, a stressful situation occurs with each deviation from good management practices and whenever chickens are subjected to something other than the daily routine."
+  ],
+  "id": "kc119",
+  "round": 1
+ },
+ {
+  "doc": "PeaceCorps-Practical-Poultry-Raising-M0011-2015.pdf",
+  "page": 84,
+  "topic": "food-production",
+  "question": "How many centimeters from the open end of a tin can should a hole be punched for a simple waterer?",
+  "score": 0.75,
+  "sentences": [
+   "Punch a hole about 2 centimeters (3/4 inch) from the open end of the tin can.",
+   "The position of the punched hole and the vacuum in the tin can will regulate the water level in the plate.",
+   "The simplest waterer is a tin can inverted into a soup or pie plate or the bottom of a larger tin can."
+  ],
+  "id": "kc120",
+  "round": 1
+ },
+ {
+  "doc": "PeaceCorps-Practical-Poultry-Raising-M0011-2015.pdf",
+  "page": 38,
+  "topic": "food-production",
+  "question": "How many weeks old should meat breeds be kept?",
+  "score": 0.6,
+  "sentences": [
+   "They should be kept only until they are about 8 to 12 weeks old, when females weigh about 1.8 kilograms (4 pounds) and males weigh about 2.3 kilograms (5 pounds).",
+   "A popular improved meat breed is a cross of a White Rock (a heavy breed) with a mediumweight breed, such as a Cornish, or sometimes another White Rock.",
+   "Present-day meat strains are known as “synthetic breeds” and are the result of crosses involving White Rocks, Cornish, Barred Rocks, and other breeds."
+  ],
+  "id": "kc121",
+  "round": 1
+ },
+ {
+  "doc": "Special-Forest-Products-Pacific-Northwest-PNW-GTR-513.pdf",
+  "page": 170,
+  "topic": "foraging",
+  "question": "What is the scientific name for Matsutake Meadow rue?",
+  "score": 0.75,
+  "sentences": [
+   "Matsutake Meadow rue Mendocino gentian Morel Moss Mountain arnica (European) Mountain balm Mountain heather Mountain hemlock Mountain maple Mountain snowberry Mt."
+  ],
+  "id": "kc122",
+  "round": 1
+ },
+ {
+  "doc": "Special-Forest-Products-Pacific-Northwest-PNW-GTR-513.pdf",
+  "page": 167,
+  "topic": "foraging",
+  "question": "What is the scientific name for the common hawthorn?",
+  "score": 0.67,
+  "sentences": [
+   "Columbia hawthorn Common dandelion Common hawthorn Common horsetail Common juniper Common mullein Common snowberry Common teasel Common yarrow Cow-parsnip Creeping snowberry Curly dock Currant Cut-leaved goldthread Deerfoot vanillaleaf Desert parsley"
+  ],
+  "id": "kc123",
+  "round": 1
+ },
+ {
+  "doc": "Special-Forest-Products-Pacific-Northwest-PNW-GTR-513.pdf",
+  "page": 101,
+  "topic": "foraging",
+  "question": "What is the preferred soil pH range for spore germination?",
+  "score": 0.8,
+  "sentences": [
+   "Spores germinate best at 1 to 2 ºC and in soil at pH range of 5.5 to 7.5.",
+   "Few plants have been found in the wild that start from spores, but germination in culture is common.",
+   "East of Cascade Range, Douglas-fir, ponderosa pine;"
+  ],
+  "id": "kc124",
+  "round": 1
+ },
+ {
+  "doc": "USCG-Emergency-Radio-Procedures-Placard.pdf",
+  "page": 1,
+  "topic": "radio-comms",
+  "question": "Which VHF channels can be selected for emergency communication?",
+  "score": 0.8,
+  "sentences": [
+   "Select VHF Channel 16, 2182 KHz, or other emergency frequency used where you operate.",
+   "Say, “I will be listening on VHF Channel 16/2182 (or other channel being monitored).” 13.",
+   "EMERGENCY RADIO PROCEDURES"
+  ],
+  "id": "kc125",
+  "round": 1
+ },
+ {
+  "doc": "USCG-NAVCEN-Marine-VHF-Channels-2026.md",
+  "page": 5,
+  "topic": "radio-comms",
+  "question": "What VHF channel is authorized exclusively for distress, safety and calling purposes using digital selective calling (DSC) techniques?",
+  "score": 1.0,
+  "sentences": [
+   "VHF maritime channel 70 (156.525 MHz) is authorized exclusively for distress, safety and calling purposes using digital selective calling (DSC) techniques.",
+   "The purpose of the FCC regulation was to relieve congestion on VHF channel 16, the distress, safety and calling frequency.",
+   "## Boater Calling Channel (VHF Channel 9)"
+  ],
+  "id": "kc126",
+  "round": 1
+ },
+ {
+  "doc": "USDA-Complete-Guide-to-Home-Canning-2015.pdf",
+  "page": 163,
+  "topic": "food-production",
+  "question": "What is the recommended process time for Chayote and Jicama Slaw at 0–1,000 ft?",
+  "score": 0.86,
+  "sentences": [
+   "Recommended�process�time�for�Chayote�and�Jicama�Slaw�in�a�boiling-water�canner",
+   "Recommended�process�time�for�Bread-and-Butter�Pickled�Jicama�in�a boiling-water�canner",
+   "Process�Time�at�Altitudes�of"
+  ],
+  "id": "kc127",
+  "round": 1
+ },
+ {
+  "doc": "USDA-Complete-Guide-to-Home-Canning-2015.pdf",
+  "page": 61,
+  "topic": "food-production",
+  "question": "What is the recommended process time for whole berries at 3,001–6,000 ft in a boiling-water canner?",
+  "score": 0.8,
+  "sentences": [
+   "Recommended process time for Berries, whole in a boiling-water canner",
+   "BERRY SYRReUcPommended process time for Berry Syrup in a boiling-water canner",
+   "Heat berries in boiling water for 30 seconds and drain."
+  ],
+  "id": "kc128",
+  "round": 1
+ },
+ {
+  "doc": "USDA-Complete-Guide-to-Home-Canning-2015.pdf",
+  "page": 74,
+  "topic": "food-production",
+  "question": "What is the recommended process time for Zucchini-Pineapple in a boiling-water canner at an altitude of 1,001–6,000 ft?",
+  "score": 0.73,
+  "sentences": [
+   "2 Recommended process time for Zucchini-Pineapple in a boiling-water canner",
+   "Recommended process time for Zucchini-Pineapple in a boiling-water canner",
+   "Recommended process time for Spicy Cranberry Salsa in a boiling-water canner"
+  ],
+  "id": "kc129",
+  "round": 1
+ },
+ {
+  "doc": "USDA-FSIS-Meat-Food-Safety-2026.md",
+  "page": 7,
+  "topic": "food-production",
+  "question": "What is the minimum internal temperature for raw poultry?",
+  "score": 0.8,
+  "sentences": [
+   "Cook all raw beef, pork, lamb and veal steaks, chops, and roasts to a minimum internal temperature of 145 °F as measured with a food thermometer before removing meat from the heat source.",
+   "Cook all poultry to a safe minimum internal temperature of 165 °F as measured with a food thermometer.",
+   "Smoke food to a safe minimal internal temperature."
+  ],
+  "id": "kc130",
+  "round": 1
+ },
+ {
+  "doc": "USGS-Topographic-Map-Symbols.pdf",
+  "page": 2,
+  "topic": "navigation",
+  "question": "What is the designation for a \"Third-order or better elevation, with tablet\" boundary monument?",
+  "score": 0.88,
+  "sentences": [
+   "Boundary monument Third-order or better elevation, with tablet Third-order or better elevation, recoverable mark, no tablet With number and elevation",
+   "With third-order or better elevation",
+   "Horizontal control Third-order or better, permanent mark"
+  ],
+  "id": "kc131",
+  "round": 1
+ },
+ {
+  "doc": "USGS-US-Topo-Map-Symbols.pdf",
+  "page": 2,
+  "topic": "navigation",
+  "question": "What is the scale of a US Topo map?",
+  "score": 1.0,
+  "sentences": [
+   "A US Topo map is a digital topographic map that covers 7.5-minutes of longitude by 7.5-minutes of latitude and is produced at a scale of 1:24,000.",
+   "Versions 9.x and later of Adobe® Reader® and Acrobat® software provide access to the geospatial functionality of the US Topo map.",
+   "The base data layer of a US Topo map is a recent orthographic aerial photograph."
+  ],
+  "id": "kc132",
+  "round": 1
+ },
+ {
+  "doc": "WHO-ICRC-Basic-Emergency-Care-2018.pdf",
+  "page": 227,
+  "topic": "trauma-care",
+  "question": "What signs indicate a possible airway injury?",
+  "score": 0.8,
+  "sentences": [
+   "Signs of possible airway injury (neck haematoma or wound, crepitus, stridor)",
+   "Signs of possible airway burns (soot around the mouth or nose, burned facial hair, facial burns)",
+   "Signs of brain injury (AMS with wound, deformity or bruising of head/face)"
+  ],
+  "id": "kc133",
+  "round": 1
+ },
+ {
+  "doc": "WHO-ICRC-Basic-Emergency-Care-2018.pdf",
+  "page": 32,
+  "topic": "trauma-care",
+  "question": "What is the initial treatment for shock?",
+  "score": 1.0,
+  "sentences": [
+   "• Initial treatment for shock includes laying the patient flat (if tolerated).",
+   "When poor perfusion continues until organ function is affected, this is called shock and can lead rapidly to death.",
+   "External bleeding that is not controlled can lead quickly to shock."
+  ],
+  "id": "kc134",
+  "round": 1
+ },
+ {
+  "doc": "WHO-ICRC-Basic-Emergency-Care-2018.pdf",
+  "page": 98,
+  "topic": "trauma-care",
+  "question": "What are the danger signs of airway obstruction in children?",
+  "score": 0.6,
+  "sentences": [
+   "SPECIAL CONSIDERATIONS IN CHILDREN The following are danger signs in children:",
+   "• Signs of airway obstruction (unable to swallow saliva/drooling or stridor).",
+   "• Stridor in children can be caused by an object stuck in the upper airway OR airway"
+  ],
+  "id": "kc135",
+  "round": 1
+ },
+ {
+  "doc": "WHO-ICRC-Basic-Emergency-Care-2018.pdf",
+  "page": 23,
+  "topic": "trauma-care",
+  "question": "What is the goal of the SAMPLE approach?",
+  "score": 1.0,
+  "sentences": [
+   "The goal of the SAMPLE approach is to rapidly gather history critical to the management of the acutely ill patient.",
+   "The ABCDE should be followed by a rapid history using the SAMPLE approach (Signs and Symptoms, Allergies, Medications, Past medical history, Last oral intake and Events).",
+   "Using the standard SAMPLE and ABCDE approach together ensures that different providers can easily communicate about acutely ill patients."
+  ],
+  "id": "kc136",
+  "round": 1
+ },
+ {
+  "doc": "WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf",
+  "page": 337,
+  "topic": "general-medicine",
+  "question": "What must be done if blood is returned in the syringe during aspiration?",
+  "score": 0.8,
+  "sentences": [
+   "If blood is returned in the syringe with aspiration, remove the needle.",
+   "Never inject if blood is aspirated.",
+   "• Advance a 15-cm, 22-gauge needle with attached syringe through the guide."
+  ],
+  "id": "kc137",
+  "round": 1
+ },
+ {
+  "doc": "WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf",
+  "page": 459,
+  "topic": "general-medicine",
+  "question": "How often should the abdominal drain be removed if there are no signs of infection?",
+  "score": 0.83,
+  "sentences": [
+   "• If there are no signs of infection, remove the abdominal drain after 48"
+  ],
+  "id": "kc138",
+  "round": 1
+ },
+ {
+  "doc": "WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf",
+  "page": 417,
+  "topic": "general-medicine",
+  "question": "What is the procedure if blood is returned during aspiration?",
+  "score": 0.75,
+  "sentences": [
+   "If blood is returned in the syringe with aspiration, remove the needle.",
+   "Never inject if blood is aspirated.",
+   "Aspirate (pull back on the plunger) to be sure that no vessel has been penetrated."
+  ],
+  "id": "kc139",
+  "round": 1
+ },
+ {
+  "doc": "WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf",
+  "page": 380,
+  "topic": "general-medicine",
+  "question": "How do you perform the Mauriceau-Smellie-Veit manoeuvre to deliver the head?",
+  "score": 0.86,
+  "sentences": [
+   "BIRTH OF THE HEAD Deliver the head by the Mauriceau-Smellie-Veit manoeuvre (Fig.",
+   "BABY’S BODY CANNOT BE TURNED If the baby’s body cannot be turned to deliver the arm that is anterior first, deliver the shoulder that is posterior (Fig.",
+   "that is posterior should deliver."
+  ],
+  "id": "kc140",
+  "round": 1
+ },
+ {
+  "doc": "WHO-Model-List-Essential-Medicines-24th-2025.pdf",
+  "page": 5,
+  "topic": "general-medicine",
+  "question": "What does the a symbol indicate regarding the use of a medicine?",
+  "score": 0.75,
+  "sentences": [
+   "Where the [c] symbol is placed next to an individual medicine or strength of medicine on the core list it signifies that there is a specific indication for restricting its use to children.",
+   "The square box symbol () is intended to indicate therapeutic alternatives to the listed medicine that may be considered for selection in national essential medicines lists.",
+   "The a symbol indicates that there is an age or weight restriction on use of the medicine."
+  ],
+  "id": "kc141",
+  "round": 1
+ },
+ {
+  "doc": "Wild-Edible-Mushrooms-Blue-Mountains-PNW-GTR-393.pdf",
+  "page": 22,
+  "topic": "foraging",
+  "question": "What is the common name for *Boletus edulis*?",
+  "score": 0.67,
+  "sentences": [
+   "King Bolete, Boletus edulis.",
+   "the unique pored undersurface, boletes are easily identified, but other nonedible boletes also occur in this area.",
+   "Boletes with red-pored hymenium or that bruise to blue are"
+  ],
+  "id": "kc142",
+  "round": 1
+ },
+ {
+  "doc": "AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf",
+  "page": 14,
+  "topic": "cbrn",
+  "question": "What is the mean lethal dose of radiation required to kill 50% of humans at 60 days?",
+  "score": 1.0,
+  "sentences": [
+   "The mean lethal dose of radiation required to kill 50% of humans at 60 days (LD50/60) is approximately 3.5–4 Gy but the LD50/60 can be increased to 5–6 Gy when antibiotics and transfusion support are provided.",
+   "The clinical syndromes that result from radiation exposure occur within a predictable range of doses after whole-body or significant partial-body exposure.",
+   "Because of their rapid cell turnover, hematopoietic cells in the bone marrow are among the most radiation-sensitive cells in mammals."
+  ],
+  "id": "kc143",
+  "round": 2
+ },
+ {
+  "doc": "ATAK-CIV-User-Guide-v5.5-2025.pdf",
+  "page": 61,
+  "topic": "navigation",
+  "question": "How can you access the radial menu option for a shape?",
+  "score": 1.0,
+  "sentences": [
+   "Create a shape to access the radial menu option associated with each shape type.",
+   "The Delete, Fine Adjust, R&B Line and Details radial options behave in the same manner as other map objects.",
+   "The Labels option toggles on/off a label associated with the shape displaying the shape’s dimensions or name."
+  ],
+  "id": "kc144",
+  "round": 2
+ },
+ {
+  "doc": "ATAK-CIV-User-Guide-v5.5-2025.pdf",
+  "page": 23,
+  "topic": "navigation",
+  "question": "What formats can a route be exported to?",
+  "score": 1.0,
+  "sentences": [
+   "The route can be exported to a file in KML, GPX, KMZ or a Shapefile format.",
+   "The bottom of the route details screen provides the option to Send, Export, Edit, view the Elevation Profile, and view/modify Route Preferences.",
+   "When the Send option is selected, the route may be sent to selected recipients on the network or broadcast to all available recipients."
+  ],
+  "id": "kc145",
+  "round": 2
+ },
+ {
+  "doc": "Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+  "page": 175,
+  "topic": "trauma-care",
+  "question": "What are the four main categories used to classify snakes?",
+  "score": 1.0,
+  "sentences": [
+   "One common classification system categorizes snakes into four main categories of colubrid snakes, constrictor snakes, nonvenomous snakes, and venomous snakes.",
+   "Snakes are categorized between nonvenomous and venomous snakes.",
+   "Snakes can be categorized into various groups based on different characteristics."
+  ],
+  "id": "kc146",
+  "round": 2
+ },
+ {
+  "doc": "Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+  "page": 129,
+  "topic": "trauma-care",
+  "question": "What is the MARCH-PAWS sequence used for in treating a burned trauma casualty?",
+  "score": 1.0,
+  "sentences": [
+   "A burned trauma casualty should be treated for all other life-threatening injuries first, following the MARCH-PAWS sequence, before addressing burns.",
+   "Even if the skin is burned, trauma treatments can still be performed on or through it."
+  ],
+  "id": "kc147",
+  "round": 2
+ },
+ {
+  "doc": "Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+  "page": 45,
+  "topic": "trauma-care",
+  "question": "What are the three critical phases of the TCCC framework?",
+  "score": 1.0,
+  "sentences": [
+   "The TCCC framework encompasses three critical phases of care tailored to the dynamic challenges of battlefield medicine.",
+   "It is also recommended that members familiarize themselves with any relevant Servicespecific TCCC guidelines.",
+   "The information provided in this publication is invaluable for general understanding and can be applied to the TCCC procedures, use of the expedient techniques detailed in each section, and for the administration of first aid for injuries not specifically covered under the TCCC protocols."
+  ],
+  "id": "kc148",
+  "round": 2
+ },
+ {
+  "doc": "Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+  "page": 91,
+  "topic": "trauma-care",
+  "question": "When should a wound be uncovered?",
+  "score": 1.0,
+  "sentences": [
+   "The wound should be uncovered unless clothing is stuck to the wound or in a CBRN environment.",
+   "the plastic is sucked against the wound, preventing the entry of air.",
+   "When the casualty exhales, trapped air can escape from the wound and out the valve."
+  ],
+  "id": "kc149",
+  "round": 2
+ },
+ {
+  "doc": "Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf",
+  "page": 22,
+  "topic": "cbrn",
+  "question": "How many joules of energy are in one kilogram of medium for one Gy?",
+  "score": 1.0,
+  "sentences": [
+   "The SI unit of measure for absorbed dose is the Gy, defined as one joule of energy deposited per one kilogram of medium.",
+   "conventional units of absorbed dose is the radiation absorbed dose (rad), and is defined as 100 ergs of energy deposited per gram of medium.",
+   "Gy 1 Gy = 1 joule/kilogram = 100 rads"
+  ],
+  "id": "kc150",
+  "round": 2
+ },
+ {
+  "doc": "Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf",
+  "page": 73,
+  "topic": "cbrn",
+  "question": "What percentage of particles greater than 5 microns never reach the alveoli?",
+  "score": 1.0,
+  "sentences": [
+   "Ninety percent of the particles greater than 5 microns never reach the alveoli.",
+   "For example, particles smaller than 5 microns will reach the alveolar area.",
+   "Most of the particles smaller than 1 micron will be naturally respired as the individual breathes out (although it is also possible that it will be absorbed through mucosa of the mouth, nose, and eyes) and some will be retained in the alveoli."
+  ],
+  "id": "kc151",
+  "round": 2
+ },
+ {
+  "doc": "Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf",
+  "page": 59,
+  "topic": "cbrn",
+  "question": "What is the best alternative for enteric feeding in patients with radiological enteric mucosal damage?",
+  "score": 1.0,
+  "sentences": [
+   "At the present time, it is believed that enteric feeding may be the best alternative even for those patients with radiological enteric mucosal damage.",
+   "There is very limited research into this treatment regimen in the irradiated casualty, however, in nonirradiated trauma patients, total parenteral nutrition is inferior to direct enteric feedings.",
+   "This regeneration of the damaged mucosal barriers inhibits bacterial movement from the lumen into the interstitial spaces."
+  ],
+  "id": "kc152",
+  "round": 2
+ },
+ {
+  "doc": "Army-ATP-4-02.85-Chemical-Casualties-2016.pdf",
+  "page": 110,
+  "topic": "cbrn",
+  "question": "What is the toxicity level for nitrogen oxide?",
+  "score": 1.0,
+  "sentences": [
+   "The toxicity level for nitrogen oxide is Level 2.",
+   "Nitrogen oxide exposure can occur when breathing air that contains it especially in industrial countries that burn coal, oil, diesel fuel, and natural gas.",
+   "Nitrogen dioxide is used to produce rocket fuels, explosives, and other chemicals."
+  ],
+  "id": "kc153",
+  "round": 2
+ },
+ {
+  "doc": "Army-ATP-4-02.85-Chemical-Casualties-2016.pdf",
+  "page": 95,
+  "topic": "cbrn",
+  "question": "What are some of the most widely encountered TICs?",
+  "score": 1.0,
+  "sentences": [
+   "Some of the most widely encountered TICs are ammonia, CO, chlorine gas, hydrogen sulfide, oxides of nitrogen, and hydrazine.",
+   "Many TICs’ gases and vapors are released as thermal decomposition products (pyrolysis products) of chemical elements present in a wide variety of materials.",
+   "Most TICs do not have a specific antidote or treatment."
+  ],
+  "id": "kc154",
+  "round": 2
+ },
+ {
+  "doc": "Army-ATP-4-02.85-Chemical-Casualties-2016.pdf",
+  "page": 103,
+  "topic": "cbrn",
+  "question": "What is the military designation for cyanogen chloride?",
+  "score": 1.0,
+  "sentences": [
+   "Cyanogen chloride is a CW agent (military designation CK).",
+   "Cyanogen chloride’s vapors are extremely irritating and corrosive.",
+   "Cyanogen chloride’s boiling point is 57°F (13.8°C) and its melting point is 21°F (-6.1°C)."
+  ],
+  "id": "kc155",
+  "round": 2
+ },
+ {
+  "doc": "Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf",
+  "page": 128,
+  "topic": "water-sanitation",
+  "question": "How many minutes should the tripod sit undisturbed to allow the thermometers to stabilize?",
+  "score": 1.0,
+  "sentences": [
+   " Let the tripod sit undisturbed for at least ten minutes to allow the thermometers to stabilize.",
+   "After the thermometers have stabilized, observe and record the readings from each of the three thermometers.",
+   "The dry bulb thermometer is a standard laboratory thermometer."
+  ],
+  "id": "kc156",
+  "round": 2
+ },
+ {
+  "doc": "Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf",
+  "page": 90,
+  "topic": "water-sanitation",
+  "question": "What does the unit consist of when used?",
+  "score": 1.0,
+  "sentences": [
+   "Additionally the unit consists of an anatomical opening and a durable vinyl catch bag with which contains an absorbent material."
+  ],
+  "id": "kc157",
+  "round": 2
+ },
+ {
+  "doc": "Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf",
+  "page": 54,
+  "topic": "water-sanitation",
+  "question": "How many drops are in one milliliter?",
+  "score": 1.0,
+  "sentences": [
+   "For example, looking at the ounce row, we can see that one ounce equals 444 drops, 30 milliliters, six teaspoons, two tablespoons, one ounce, 0.125 cups, 0.063 pints, 0.031 quarts, 0.030 liters, and 0.008 gallons.",
+   "For example, if Soldiers need to add seven milliliters of bleach to a container of water, but they only have an eyedropper, they can see that each milliliter contains fifteen drops, so seven milliliters would be equivalent to 7 x 15, or 105 drops.",
+   "For example, proceeding down the column with drop at the top, there are 15 drops in a milliliter, 74 drops in a teaspoon, 3,550 drops in a cup, and 56,775 drops in a gallon."
+  ],
+  "id": "kc158",
+  "round": 2
+ },
+ {
+  "doc": "Army-FM-7-22-Holistic-Health-and-Fitness-2020.pdf",
+  "page": 47,
+  "topic": "general-medicine",
+  "question": "What fiber type is mainly assigned to muscle contractions during low-intensity endurance efforts?",
+  "score": 1.0,
+  "sentences": [
+   "Muscle contractions during low-intensity endurance efforts are mainly assigned to Type I or slow oxidative (known as SO) fibers.",
+   "Training to build muscle size (hypertrophy) and strength or using moderate to moderate hard intensity (RPE 8/10) when performing endurance training recruits more Type IIa fibers.",
+   "During moderate-intensity effort such as one mile runs, Type IIa or fast oxidative-glycolytic (known as FOG) fibers are the main determinants of performance."
+  ],
+  "id": "kc159",
+  "round": 2
+ },
+ {
+  "doc": "Army-FM-7-22-Holistic-Health-and-Fitness-2020.pdf",
+  "page": 132,
+  "topic": "general-medicine",
+  "question": "What is the short form used to communicate a Soldier’s diagnosis of minimally-limiting injuries and illnesses?",
+  "score": 1.0,
+  "sentences": [
+   "DD Form 689 is the short form used to communicate to the commander a Soldier’s diagnosis of minimally-limiting injuries and illnesses, less than or equal to 7 days in duration.",
+   "If an injury is minor and only requires a few days of limitations, the Soldier receives treatment at the medical treatment facility or from healthcare providers in the unit and continues training with profile restrictions.",
+   "After that period has ended, healthcare providers document the Soldier’s restrictions in the Medical Readiness Portal (an electronic profile system) using DA Form 3349."
+  ],
+  "id": "kc160",
+  "round": 2
+ },
+ {
+  "doc": "Army-FM-7-22-Holistic-Health-and-Fitness-2020.pdf",
+  "page": 151,
+  "topic": "general-medicine",
+  "question": "What percentage of volunteers over a 12-month period reported feeling healthier?",
+  "score": 1.0,
+  "sentences": [
+   "Of those who volunteered over a 12-month period, a study by United Health Group published in 2013 found that 76 percent reported feeling healthier, 94 percent reported improved mood, 78 percent reported lower stress levels, 96 percent reported enriched sense of purpose in life, and 80 percent reported feeling control over health.",
+   "Meaningful activities for personal development are nearly infinite, but the impact of volunteering on holistic health is worth particular attention.",
+   "Holistic Health and Fitness Coaching"
+  ],
+  "id": "kc161",
+  "round": 2
+ },
+ {
+  "doc": "Army-FM-7-22-Holistic-Health-and-Fitness-2020.pdf",
+  "page": 118,
+  "topic": "general-medicine",
+  "question": "What activities should be avoided during the pre-sleep wind-down period?",
+  "score": 1.0,
+  "sentences": [
+   "These activities reduce the amount of sleep obtained and should be avoided during the pre-sleep wind-down period.",
+   "Pre-sleep routines that promote winding down—such as listening to soothing music, reading, or taking a warm shower or bath—30–60 minutes prior to bedtime tend to facilitate the transition to sleep.",
+   "People smoke before sleep to wind down."
+  ],
+  "id": "kc162",
+  "round": 2
+ },
+ {
+  "doc": "Army-TB-MED-507-Heat-Stress-Control-2022.pdf",
+  "page": 79,
+  "topic": "environmental-injury",
+  "question": "What is the ratio of urine density to water density?",
+  "score": 1.0,
+  "sentences": [
+   "Urine-specific gravity Ratio of urine density to water density of 1.0."
+  ],
+  "id": "kc163",
+  "round": 2
+ },
+ {
+  "doc": "Army-TB-MED-507-Heat-Stress-Control-2022.pdf",
+  "page": 30,
+  "topic": "environmental-injury",
+  "question": "What is the single best way to decrease the rate of heat storage and reduce exertional heat illness risk?",
+  "score": 1.0,
+  "sentences": [
+   "The single best way to decrease the rate of heat storage and reduce exertional heat illness risk is to stop activity, or rest.",
+   "The single greatest contributing factor to body heat storage and exertional heat illness risk is",
+   "It is very important to recognize that any “body cooling” is beneficial for recovery from heat stress and prevention of exertional heat illness even when the rate of body core temperature drop is slow."
+  ],
+  "id": "kc164",
+  "round": 2
+ },
+ {
+  "doc": "Army-TB-MED-508-Cold-Weather-Injuries-2026.pdf",
+  "page": 58,
+  "topic": "environmental-injury",
+  "question": "What is the classification of an injury if there is a continued lack of feeling beyond 6 weeks?",
+  "score": 1.0,
+  "sentences": [
+   "However, continued lack of feeling beyond 6 weeks suggests neuronal degeneration which may take longer to resolve, with the injury classified as Grade C or D.",
+   "If there is an improved sensitivity to light touch and pin pricks within 4-5 weeks, then there is a lesser chance of persistent symptoms, suggesting a Grade B injury.",
+   "In Grade D injuries, deep tissue loss will occur in the third stage of recovery."
+  ],
+  "id": "kc165",
+  "round": 2
+ },
+ {
+  "doc": "Army-TB-MED-508-Cold-Weather-Injuries-2026.pdf",
+  "page": 67,
+  "topic": "environmental-injury",
+  "question": "Why are body core heating methods preferred over peripheral heating in severe hypothermia?",
+  "score": 1.0,
+  "sentences": [
+   "For this reason, body core heating methods are preferable to peripheral heating in cases of severe hypothermia.",
+   "Depending on body core temperature, the duration of hypothermia and the type of cold exposure (water vs.",
+   "Afterdrops also occur in hypothermic patients who experience frostbite and have their extremities thawed before the body core temperature is stabilized."
+  ],
+  "id": "kc166",
+  "round": 2
+ },
+ {
+  "doc": "Army-TB-MED-508-Cold-Weather-Injuries-2026.pdf",
+  "page": 77,
+  "topic": "environmental-injury",
+  "question": "What temperature should the IV fluids be?",
+  "score": 1.0,
+  "sentences": [
+   "Managing the hypothermic patient in the hospital includes obtaining a reliable body core temperature measurement, cardiac monitoring, inserting intravenous (IV) catheters as needed, obtaining blood laboratories, maintaining fluid volume levels, using active internal rewarming techniques for the most serious hypothermia cases, and drug administration to manage arrhythmias.",
+   "The temperature of the fluids should be between 104-108 °F.",
+   "Active internal rewarming techniques include inhalation rewarming, heated intravenous fluid infusions, lavage (gastric, colonic, mediastinal, thoracic, peritoneal), diathermy, hemodialysis, venovenous and arteriovenous extracorporeal blood rewarming, and cardiopulmonary bypass."
+  ],
+  "id": "kc167",
+  "round": 2
+ },
+ {
+  "doc": "Army-TB-MED-577-Field-Water-Supplies-2010.pdf",
+  "page": 28,
+  "topic": "water-sanitation",
+  "question": "What is the typical pH of ROWPU-treated water?",
+  "score": 1.0,
+  "sentences": [
+   "The typical pH of ROWPU-treated water is usually in the range of 5.5, which is the most effective pH for chlorine disinfection.",
+   "(d) The effectiveness of chlorine disinfection can also be influenced by variables that are affected little, if at all, by the ROWPU treatment.",
+   "produced drinking water may result from inadequate disinfection procedures, subsequent contamination, or both."
+  ],
+  "id": "kc168",
+  "round": 2
+ },
+ {
+  "doc": "Army-TB-MED-577-Field-Water-Supplies-2010.pdf",
+  "page": 67,
+  "topic": "water-sanitation",
+  "question": "What is the total capacity of a PWS/DS dependent on?",
+  "score": 1.0,
+  "sentences": [
+   "The total capacity of each PWS/DS is dependent on the number and size of fabric tanks assigned and used.",
+   "Potable water storage and distribution system (PWS/DS).",
+   "The PWS/DS is the primary"
+  ],
+  "id": "kc169",
+  "round": 2
+ },
+ {
+  "doc": "Army-TB-MED-577-Field-Water-Supplies-2010.pdf",
+  "page": 111,
+  "topic": "water-sanitation",
+  "question": "Who provides technical consultations regarding safe drinking water quality?",
+  "score": 1.0,
+  "sentences": [
+   "Provides technical consultations regarding safe drinking water quality, provides analytical services to BEE in garrison and deployed, and provides a contracting mechanism to execute projects related to drinking water monitoring and health risk surveillance.",
+   "Provides specialized field surveys and studies to assist installations with drinking water quality issues.",
+   "Provides guidance to installations on collection and preservation of drinking water samples, sampling equipment, instruments, methods, calibration, and interpretation of results concerning drinking water."
+  ],
+  "id": "kc170",
+  "round": 2
+ },
+ {
+  "doc": "Army-TB-MED-577-Field-Water-Supplies-2010.pdf",
+  "page": 99,
+  "topic": "water-sanitation",
+  "question": "What are some potential performance-degrading health effects of trichothecene mycotoxin, T–2?",
+  "score": 1.0,
+  "sentences": [
+   "a Potentially performance-degrading health effects may include nausea, vomiting, diarrhea, generalized burning erythema, and mental confusion according to studies where patients were treated with a chemotherapeutic agent considered analogous to trichothecene mycotoxin, T-2.",
+   "Health-effects summary for trichothecene mycotoxin, T–2",
+   "Most severe health effects were reported in cancer patients administered a daily dose of the agent by rapid intravenous infusion for 5 d that was about 30 times greater than the one used to calculate the standards."
+  ],
+  "id": "kc171",
+  "round": 2
+ },
+ {
+  "doc": "Army-TB-MED-593-Field-Waste-Management-2006.pdf",
+  "page": 47,
+  "topic": "water-sanitation",
+  "question": "Where can handbooks from the Center for Army Lessons Learned be downloaded?",
+  "score": 1.0,
+  "sentences": [
+   "Handbooks from the Center for Army Lessons Learned can be downloaded from https://call2.army.mil/callproducts.asp.",
+   "Department of the Army Pamphlets can be found at http://www.army.mil/usapa/epubs/index.html."
+  ],
+  "id": "kc172",
+  "round": 2
+ },
+ {
+  "doc": "Army-TC-4-02.3-Field-Hygiene-and-Sanitation-2015.pdf",
+  "page": 8,
+  "topic": "water-sanitation",
+  "question": "What factors can make a Soldier more susceptible to becoming a DNBI casualty?",
+  "score": 1.0,
+  "sentences": [
+   "Predisposing factors are things which make a Soldier more susceptible to becoming a DNBI casualty.",
+   "When Soldiers are placed in high-stress situations for extended periods of time coupled with significant climatic changes, interrupted sleep periods or sleep deprivation, and irregular meals they become more susceptible to illness and injury.",
+   "Soldiers may become apathetic and begin neglecting their personal hygiene and fail to properly dispose of potentially hazardous solid and human waste products."
+  ],
+  "id": "kc173",
+  "round": 2
+ },
+ {
+  "doc": "CISA-NIFOG-National-Interoperability-Field-Operations-Guide-v2.02-2025.pdf",
+  "page": 22,
+  "topic": "radio-comms",
+  "question": "What standard does the NIFOG use for channel names?",
+  "score": 1.0,
+  "sentences": [
+   "The NIFOG uses the ANSI “Standard Channel Nomenclature for the Public Safety Interoperability Channels,” APCO/NPSTC 1.104.2-2017, for channel names see “NPSTC” on page 1.",
+   "Does the NIFOG specify exactly how to program channels?",
+   "For some channels, the standard nomenclature specifies a “direct” (“talkaround”) channel for repeaters which takes an additional memory slot."
+  ],
+  "id": "kc174",
+  "round": 2
+ },
+ {
+  "doc": "CISA-NIFOG-National-Interoperability-Field-Operations-Guide-v2.02-2025.pdf",
+  "page": 18,
+  "topic": "radio-comms",
+  "question": "How can an agency submit a request to the FCC?",
+  "score": 1.0,
+  "sentences": [
+   "Agencies may submit a request to the FCC 24/7 Operations Center by completing a web-based Public Safety Interference Complaint Form at the Public Safety PSIX link.",
+   "When federal or non-federal public safety entities experience interference, operators may request assistance from the FCC, which may include an on-scene investigation of the interference.",
+   "Emergency communications on non-federal frequencies are regulated by the Federal Communications Commission (FCC)."
+  ],
+  "id": "kc175",
+  "round": 2
+ },
+ {
+  "doc": "CISA-NIFOG-National-Interoperability-Field-Operations-Guide-v2.02-2025.pdf",
+  "page": 16,
+  "topic": "radio-comms",
+  "question": "What frequency may be used for communications between ship stations and aircraft stations during coordinated search and rescue operations?",
+  "score": 1.0,
+  "sentences": [
+   "(3) The frequency 156.3 MHz [VHF Marine channel 6] may be used for communications between ship stations and aircraft stations, using G3E emission, engaged in coordinated search and rescue (SAR) operations.",
+   "(2) The frequency 123.1 MHz, using class A3E emission, may be used by stations of the aeronautical mobile service and by other mobile and land stations engaged in coordinated search and rescue operations.",
+   "7.5.4 Frequencies for Coordinating Search and Rescue Operations"
+  ],
+  "id": "kc176",
+  "round": 2
+ },
+ {
+  "doc": "FCC-47-CFR-Part-95-Personal-Radio-Services-2026.md",
+  "page": 30,
+  "topic": "radio-comms",
+  "question": "What is the U.S. Government Agency that is the Program Manager for the 406 MHz COSPAS/SARSAT satellite system?",
+  "score": 1.0,
+  "sentences": [
+   "Government Agency that is the United States Program Manager for the 406 MHz COSPAS/SARSAT satellite system.",
+   "(a) The frequency band 406.0-406.1 MHz is an emergency and distress frequency band available for use by Personal Locator Beacons (PLBs).",
+   "PLB transmitter types must be designed to use emission type G1D on the frequency band 406.0-406.1 MHz."
+  ],
+  "id": "kc177",
+  "round": 2
+ },
+ {
+  "doc": "FCC-47-CFR-Part-97-Amateur-Radio-Service-2026.md",
+  "page": 8,
+  "topic": "radio-comms",
+  "question": "Which organizations are authorized to serve as a Club Station Call Sign Administrator?",
+  "score": 1.0,
+  "sentences": [
+   "The FCC will issue public announcements listing the qualified organizations that have completed a pilot autogrant batch filing project and are authorized to serve as a Club Station Call Sign Administrator.",
+   "(2) For a new club or military recreation station license grant, each applicant must present all information required by the rules to an amateur radio organization having tax-exempt status under section 501(c)(3) of the Internal Revenue Code of 1986 that provides voluntary, uncompensated and unreimbursed services in providing club and military recreation station call signs (“Club Station Call Sign Administrator”) who must submit the information to the FCC in an electronic batch file.",
+   "The Club Station Call Sign Administrator may collect the information required by these rules in any manner of their choosing, including creating their own forms."
+  ],
+  "id": "kc178",
+  "round": 2
+ },
+ {
+  "doc": "FDA-Potassium-Iodide-Guidance-2001.pdf",
+  "page": 5,
+  "topic": "cbrn",
+  "question": "What is the radiation-weighting factor for radiation emitted by 131 I?",
+  "score": 1.0,
+  "sentences": [
+   "1 For the radiation emitted by 131 I (electrons and photons), the radiation-weighting factor is equal to one, so that the absorbed dose to the thyroid gland expressed in centigrays (cGy) is numerically equal to the thyroid equivalent dose expressed in rem (1 cGy = 1 rem).",
+   "Under 44 CFR 351.23(f), HHS is directed to provide guidance to state and local governments on the use of radioprotective substances and the prophylactic use of drugs (e.g., KI) to reduce the radiation dose to specific organs.",
+   "This guidance includes information about dosage and projected radiation exposures at which such drugs should be used."
+  ],
+  "id": "kc179",
+  "round": 2
+ },
+ {
+  "doc": "FEMA-Are-You-Ready-P-2064-2020.pdf",
+  "page": 6,
+  "topic": "incident-response",
+  "question": "What should you do to protect your property?",
+  "score": 1.0,
+  "sentences": [
+   "Moreover, you should make a list of your personal property and its condition and protect your property by considering how to minimize damage.",
+   "Taking simple actions to protect against disaster helps you, your family, your community, and your country in important ways."
+  ],
+  "id": "kc180",
+  "round": 2
+ },
+ {
+  "doc": "FEMA-Nuclear-Detonation-First-72-Hours-2023.pdf",
+  "page": 43,
+  "topic": "cbrn",
+  "question": "What are some examples of temporary/mobile radio and cellular communication equipment?",
+  "score": 1.0,
+  "sentences": [
+   "23 Examples of temporary/mobile radio and cellular communication equipment include P25 or other radio frequency (RF) portable and mobile command centers, base stations, and repeaters, and cellular on wheels and cellular on light trucks.",
+   "Supporting and Impacted Jurisdictions should strengthen and re-establish communications by focusing on radio and cellular towers.22 Employ temporary communication capability with onboard power wherever possible.23 Supporting Jurisdictions should start collecting portable power and repeaters to deploy to the Impacted Jurisdiction.",
+   "availability of spare relay and control equipment, and access impacts due to fallout and blocked roadways."
+  ],
+  "id": "kc181",
+  "round": 2
+ },
+ {
+  "doc": "FEMA-Nuclear-Detonation-First-72-Hours-2023.pdf",
+  "page": 67,
+  "topic": "cbrn",
+  "question": "What are the three general categories of fatalities that will make up the bulk of deaths in the first hours, days, and weeks?",
+  "score": 1.0,
+  "sentences": [
+   " There are three general categories of fatalities that will make up the bulk of deaths in the first hours, days, and weeks.",
+   "Management of fatalities that occur outside of the damage zones will primarily be a Supporting Jurisdiction function that grows in severity beyond the first 72 hours.",
+   "Actions taken during the first few days can improve the ability to manage these fatalities as they occur later."
+  ],
+  "id": "kc182",
+  "round": 2
+ },
+ {
+  "doc": "FEMA-Nuclear-Detonation-Planning-Guidance-3rd-2022.pdf",
+  "page": 44,
+  "topic": "cbrn",
+  "question": "What is the DRZ called in the previous version of this guidance?",
+  "score": 1.0,
+  "sentences": [
+   "The DRZ was called the Dangerous Fallout Zone (DFZ) in the previous version of this guidance.",
+   "Planning Guidance for Response to a Nuclear Detonation, Third Edition",
+   "DANGEROUS RADIATION ZONE (DRZ) The DRZ is characterized by:"
+  ],
+  "id": "kc183",
+  "round": 2
+ },
+ {
+  "doc": "FEMA-Nuclear-Detonation-Planning-Guidance-3rd-2022.pdf",
+  "page": 109,
+  "topic": "cbrn",
+  "question": "Where can contamination screening be accomplished near the incident scene?",
+  "score": 1.0,
+  "sentences": [
+   "Near the incident scene, contamination screening can be accomplished as part of medical triage described in Chapter 4 or at ad hoc settings.",
+   "External Contamination Screening X",
+   "There are several primary considerations when screening for contamination."
+  ],
+  "id": "kc184",
+  "round": 2
+ },
+ {
+  "doc": "FEMA-Nuclear-Detonation-Planning-Guidance-3rd-2022.pdf",
+  "page": 238,
+  "topic": "cbrn",
+  "question": "How many disintegrations per second does one Becquerel correspond to?",
+  "score": 1.0,
+  "sentences": [
+   "Becquerel -- the SI unit of radioactivity, corresponding to one disintegration per second.",
+   "Curie -- a unit of radioactivity, corresponding to 3.7 × 1010 disintegrations per second.",
+   "Activity – Measure of the frequency of radioactive decay in a substance, corresponding to the amount of radiation emitted."
+  ],
+  "id": "kc185",
+  "round": 2
+ },
+ {
+  "doc": "FEMA-Nuclear-Detonation-Planning-Guidance-3rd-2022.pdf",
+  "page": 144,
+  "topic": "cbrn",
+  "question": "What can be used to reestablish connectivity in affected areas?",
+  "score": 1.0,
+  "sentences": [
+   "In many emergencies, jurisdictions rely on mobile cell towers to reestablish connectivity in affected areas.",
+   "Pre-coordinate portable connectivity technology through FEMA and state-level resources to re-establish connectivity in the affected area.",
+   "During emergencies, carriers will reallocate branches to support 911 and emergency calling, sometimes completely cutting off data utility to give emergency calls and text messages a better chance of connecting."
+  ],
+  "id": "kc186",
+  "round": 2
+ },
+ {
+  "doc": "HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf",
+  "page": 37,
+  "topic": "general-medicine",
+  "question": "What is the normal percussion tone for peripheral lung tissue?",
+  "score": 1.0,
+  "sentences": [
+   "Normal peripheral lung tissue resonates on percussion, the normal tone is loud in intensity, low in pitch, long in duration, and hollow-like in quality.",
+   "The normal breath sounds heard over the lung tissue are called vesicular breath sounds with the inspiratory phase more audible than the expiratory.",
+   "Percussion is performed over the chest to assess the intensity, pitch, duration, and quality of the underlying tissue."
+  ],
+  "id": "kc187",
+  "round": 2
+ },
+ {
+  "doc": "HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf",
+  "page": 358,
+  "topic": "general-medicine",
+  "question": "What is the Tahitian word for \"to make a mark\"?",
+  "score": 1.0,
+  "sentences": [
+   "TATTOOING The word tattoo comes from the Tahitian word tatu which means \"to make a mark\".",
+   "They can render emergency medical and psychological treatment and intervention, collect evidence, make appropriate follow-up referrals, and provide the court system with an expert witness if necessary.",
+   "Historically, tattoos were used to indicate social status, religious beliefs and mark criminals."
+  ],
+  "id": "kc188",
+  "round": 2
+ },
+ {
+  "doc": "HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf",
+  "page": 116,
+  "topic": "general-medicine",
+  "question": "What are two ways inhalants can be abused?",
+  "score": 1.0,
+  "sentences": [
+   "Inhalants can be abused by “sniffing” (inhaling through the nose directly over an open container), or “huffing” (pouring or spraying material on a cloth that is held over the mouth and inhaling through the mouth.) These methods usually use a bag or other container to concentrate and retain the propellant thereby producing a quick “high” for the abuser.",
+   "Persons who regularly abuse inhalants risk permanent and severe brain damage and even sudden death.",
+   "The acute signs and symptoms of inhalant abuse resemble a combination of alcohol and marijuana intoxication."
+  ],
+  "id": "kc189",
+  "round": 2
+ },
+ {
+  "doc": "HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf",
+  "page": 302,
+  "topic": "general-medicine",
+  "question": "What organizations can a seafarer name to report harassment or unsafe conditions?",
+  "score": 1.0,
+  "sentences": [
+   "When asked to name organizations the seafarer has the right to report situations concerning harassment, unfair practices, or unsafe conditions,",
+   "the candidate will name in writing organizations the seafarer has the right to report situations concerning harassment, unfair practices, or unsafe conditions.",
+   "The candidate will name at least one of the following organizations the seafarer has the right to report situations concerning harassment, unfair practices, or unsafe conditions:"
+  ],
+  "id": "kc190",
+  "round": 2
+ },
+ {
+  "doc": "Idaho-Big-Game-Seasons-Rules-2026.pdf",
+  "page": 8,
+  "topic": "hunting-fishing-regs",
+  "question": "What is the last day to exchange general season deer and elk tags?",
+  "score": 1.0,
+  "sentences": [
+   "Last day to exchange general season deer and elk tags, see pages 110 and 116.",
+   "Nonresident General Season Deer and Elk Tags",
+   "Beginning with the 2026 season, nonresident general season deer and elk tags were issued through a random draw process."
+  ],
+  "id": "kc191",
+  "round": 2
+ },
+ {
+  "doc": "Idaho-Big-Game-Seasons-Rules-2026.pdf",
+  "page": 10,
+  "topic": "hunting-fishing-regs",
+  "question": "What is the toll-free number to speak with a live operator?",
+  "score": 1.0,
+  "sentences": [
+   "If you prefer to speak to a live operator, dial our toll-free number at 1-877-268-9365.",
+   "Operators are available seven days a week, between the hours of 7:00 a.m.",
+   "Have your license or tag number available."
+  ],
+  "id": "kc192",
+  "round": 2
+ },
+ {
+  "doc": "Idaho-Fishing-Seasons-Rules-2025-2027.pdf",
+  "page": 80,
+  "topic": "hunting-fishing-regs",
+  "question": "How should you use the edges of the ramp when launching kayaks or canoes?",
+  "score": 1.0,
+  "sentences": [
+   "w If launching kayaks, canoes, and other boats that don’t require a trailer, use the edges of the ramp so trailered boats can be launched and retrieved at the same time.",
+   "Boat ramps can be crowded and hectic during peak times when boaters are launching and retrieving their craft.",
+   "w Load all your gear, or as much as possible, before you approach the ramp, and leave the ramp as quickly as possible."
+  ],
+  "id": "kc193",
+  "round": 2
+ },
+ {
+  "doc": "Idaho-Migratory-Game-Bird-2026-2027.pdf",
+  "page": 25,
+  "topic": "hunting-fishing-regs",
+  "question": "What is the required diameter of nontoxic shot for waterfowl hunting in Idaho?",
+  "score": 0.86,
+  "sentences": [
+   "Nontoxic shot is required for all waterfowl hunting in Idaho.",
+   "Fish and Wildlife Service for the most current list of nontoxic shot approved for waterfowl.",
+   "Hunters may have in their possession only nontoxic shot approved by the U.S."
+  ],
+  "id": "kc194",
+  "round": 2
+ },
+ {
+  "doc": "Idaho-Moose-Sheep-Goat-2025-2026.pdf",
+  "page": 33,
+  "topic": "hunting-fishing-regs",
+  "question": "What is the lifetime harvest limit for Rocky Mountain and California bighorn sheep in Idaho?",
+  "score": 0.89,
+  "sentences": [
+   "No person may harvest more than one Rocky Mountain and one California bighorn sheep in Idaho during their lifetime.",
+   "No person may harvest more than one antlered and one antlerless moose in Idaho during their lifetime, except Super Hunt tag winners and left-over tag holders may harvest moose regardless of any previous harvest of moose in Idaho.",
+   "No person who has harvested a mountain goat in Idaho since 1977 may apply for a mountain goat tag in Idaho."
+  ],
+  "id": "kc195",
+  "round": 2
+ },
+ {
+  "doc": "JTS-CPG-Airway_Management_in_Trauma_28_Jan_2026_ID39.pdf",
+  "page": 21,
+  "topic": "trauma-care",
+  "question": "What is the measurement for an OPA?",
+  "score": 1.0,
+  "sentences": [
+   "Open airway manually, measure and insert simple airway adjunct (Nasopharyngeal Airway [NPA] or Oropharyngeal Airway [OPA]).",
+   "OPA should be measured from the corner of the mouth to the angle of the mandible.",
+   "NPA should be measured from the Nares to the Tragus."
+  ],
+  "id": "kc196",
+  "round": 2
+ },
+ {
+  "doc": "JTS-CPG-Altitude_Emergencies_Prehospital_Environment_05_Mar_2024_ID95_v1.2.pdf",
+  "page": 7,
+  "topic": "environmental-injury",
+  "question": "How many days should acetazolamide be continued at stable altitude if the rate of ascent was less than 500m per day?",
+  "score": 1.0,
+  "sentences": [
+   "Individuals should begin taking acetazolamide 24 hours prior to high altitude exposure and continue for 2 days at stable altitude if the rate of ascent was < 500m per day.",
+   "If the rate of ascent was > 500m per day, then continue acetazolamide for 4 days once at stable maximum altitude.",
+   "For those at moderate to high risk of AMS, the recommended dose of dexamethasone is 4 mg orally every 12 hours starting the day of ascent and continuing until at a stable altitude for 2 days."
+  ],
+  "id": "kc197",
+  "round": 2
+ },
+ {
+  "doc": "JTS-CPG-Burn_Management_PFC_13_Jan_2017_ID57.pdf",
+  "page": 14,
+  "topic": "trauma-care",
+  "question": "How should the %TBSA be adjusted if the wound has scattered areas of unburned skin or first-degree burns?",
+  "score": 0.91,
+  "sentences": [
+   "If this wound had scattered areas of unburned skin and/or first degree burns, adjust the %TBSA downward.",
+   "Use this image to calculate the percent of total body surface area (%TBSA) involved by second and third degree burn wounds (do NOT include first degree wounds in this assessment).",
+   "Second and third degree wounds involving the entire anterior torso and right upper extremity, front and back, would be cover 27% TBSA."
+  ],
+  "id": "kc198",
+  "round": 2
+ },
+ {
+  "doc": "JTS-CPG-Drowning_Management_17_Mar_2025_ID64_v1.1.pdf",
+  "page": 6,
+  "topic": "environmental-injury",
+  "question": "What position can be used to reduce the risk of aspiration in drowning victims?",
+  "score": 1.0,
+  "sentences": [
+   "▪ Rescue breaths and CPR represent significant risk of emesis in drowning victims (65% of those requiring rescue and 88% of those receiving chest compressions).10 Placing patients in the recovery position as able can reduce the risk of subsequent aspiration.",
+   "Of issues that led to the nine drowning deaths, failure to apply appropriate operational safety protocols contributed, highlighting the importance of prevention.8 With this risk, all personnel assigned to these platforms are required to complete both intermediate level swim qualifications and submersible vehicle egress training.",
+   "▪ Implementation of risk management measures during dive and other high-risk water operational and training evolutions is critical in prevention of drowning."
+  ],
+  "id": "kc199",
+  "round": 2
+ },
+ {
+  "doc": "JTS-CPG-Eye_Trauma_Initial_Care_01_Jun_2021_ID03.pdf",
+  "page": 25,
+  "topic": "trauma-care",
+  "question": "What is the required logo on all MCEP packaging for APEL eyewear?",
+  "score": 1.0,
+  "sentences": [
+   "APEL eyewear is identifiable by a neon green “APEL” logo required to be on all MCEP packaging and the “APEL” name permanently marked on the frame (located on left temple or strap).",
+   "Approved eyewear found on the APEL, available at http://www.peosoldier.army.mil/equipment/eyewear/ c.",
+   "Encourage wearing only approved eye protection – eyepro or eye-armor.51-53  MCEP  BPE b."
+  ],
+  "id": "kc200",
+  "round": 2
+ },
+ {
+  "doc": "JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf",
+  "page": 9,
+  "topic": "environmental-injury",
+  "question": "What temperature measurement is preferred for best accuracy if non-core temperature is outside the expected range?",
+  "score": 0.9,
+  "sentences": [
+   " If non-core temperature (oral, axillary, or tympanic) is outside of an expected range (<97F or >100F), use core temperature (rectal or esophageal) measurement for best accuracy.",
+   " Continuous temperature monitoring is preferred, and temperatures should be documented on arrival to and discharge from the facility.",
+   "Control of ambient air temperature should be utilized to maintain a warm environment."
+  ],
+  "id": "kc201",
+  "round": 2
+ },
+ {
+  "doc": "JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf",
+  "page": 15,
+  "topic": "trauma-care",
+  "question": "What antibiotics are mandated for narrow-spectrum protocols?",
+  "score": 1.0,
+  "sentences": [
+   "Update TCCC guidelines, JTS CPGs, and unit standard operating procedures (SOPs) to explicitly mandate early wound washout (3-6L water), use of CHG/Dakin's, and adherence to narrow-spectrum antibiotic protocols (Cefadroxil PO, Ceftriaxone IV).",
+   "Train all echelons on austere hand hygiene, strict PPE protocols (changing gloves/gowns between patients), incorporating infection prevention and control best practices, and the dangers of early broad-spectrum antibiotics.",
+   "Publish service-level policies mandating the updated TCCC antibiotic guidelines and standardizing infection control practices."
+  ],
+  "id": "kc202",
+  "round": 2
+ },
+ {
+  "doc": "JTS-CPG-Nursing_Interventions_PCC_08_July_2025_ID70_v1.1.pdf",
+  "page": 20,
+  "topic": "trauma-care",
+  "question": "How often should blood glucose be checked for casualties that are NPO?",
+  "score": 0.83,
+  "sentences": [
+   "If available, check blood glucose level (BGL) every 8 hours or more frequently as dictated by casualty status for casualties that are NPO.",
+   "CHECK BLOOD GLUCOSE LEVEL",
+   "Nursing Interventions, Wound Care, and Splint Management in Prolonged Casualty Care"
+  ],
+  "id": "kc203",
+  "round": 2
+ },
+ {
+  "doc": "JTS-CPG-Ocular_Injuries_Vision-Threatening_Conditions_PFC_01_Dec_2017_ID66.pdf",
+  "page": 4,
+  "topic": "trauma-care",
+  "question": "What are the field-expedient methods for estimating visual acuity?",
+  "score": 1.0,
+  "sentences": [
+   "Visual acuity can be effectively estimated with several field-expedient methods, starting with ability to read any printed letters such as labels on medical supplies.",
+   "Visual acuity is the vital sign of the eye.",
+   "Whenever possible, visual acuity should be assessed and documented."
+  ],
+  "id": "kc204",
+  "round": 2
+ },
+ {
+  "doc": "JTS-CPG-Orthopaedic_Trauma_Extremity_Fractures_ID56_22_Jun_2026.pdf",
+  "page": 18,
+  "topic": "trauma-care",
+  "question": "Where should an outrigger be placed if used to help localize the second pin?",
+  "score": 1.0,
+  "sentences": [
+   "5) If using an outrigger, you can place the outrigger over the first pin to help localize placement of the second pin.",
+   "Pin Placement in 1st Metatarsal",
+   "4) Once the pin is engaged, slowly raise your hand so the pin is headed along the appropriate anterior-to-posterior trajectory."
+  ],
+  "id": "kc205",
+  "round": 2
+ },
+ {
+  "doc": "JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf",
+  "page": 32,
+  "topic": "trauma-care",
+  "question": "What is the dilution of naloxone that should be considered for administration?",
+  "score": 1.0,
+  "sentences": [
+   "If the patient receives too much medication, consider dilution of 0.4mg of naloxone in 9ml saline (40mcg/mL) and administer 40mcg IV/IO PRN to increase respiratory rate, but still maintaining pain control.",
+   "Other medications that should be available when providing narcotic pain control is Naloxone.",
+   "Medications in the table are presented as either give or consider:"
+  ],
+  "id": "kc206",
+  "round": 2
+ },
+ {
+  "doc": "JTS-CPG-Sepsis_Management_PFC_28_Oct_2020_ID83.pdf",
+  "page": 23,
+  "topic": "trauma-care",
+  "question": "At what frequency should lactic acid levels be trended?",
+  "score": 1.0,
+  "sentences": [
+   " Trend lactic acid levels at a frequency of every 4 – 6 hours.",
+   "If lactic acid levels are available, they should be integrated into patient monitoring as follows:",
+   "He or she could be doing well clinically with an adequate blood pressure and capillary refill, good urine output, and down-titrating vasopressors, but continues to have a persistently elevated lactate level."
+  ],
+  "id": "kc207",
+  "round": 2
+ },
+ {
+  "doc": "JTS-CPG-Snakebite_Envenomation_CPG_ID81_26_Apr_2026_v1.1.pdf",
+  "page": 116,
+  "topic": "environmental-injury",
+  "question": "Who led the JTS Snakebite Envenomation Working Group?",
+  "score": 1.0,
+  "sentences": [
+   "The ﬁrst author (JM) led the JTS Snakebite Envenomation Working Group, deﬁned the scope, provided revisions, and ensured compliance with JTS development standards.",
+   "This Clinical Practice Guideline (CPG) was developed to provide pragmatic clinical guidance for military medical providers managing snakebite envenomations in far-forward, expeditionary settings.",
+   "The development and revision of this CPG were managed through a structured process involving a working group leader, section authors, and a senior author group."
+  ],
+  "id": "kc208",
+  "round": 2
+ },
+ {
+  "doc": "JTS-CPG-Snakebite_Envenomation_CPG_ID81_26_Apr_2026_v1.1.pdf",
+  "page": 114,
+  "topic": "environmental-injury",
+  "question": "What are the scores for a partial, semisolid clot and completely incoagulable liquid blood?",
+  "score": 1.0,
+  "sentences": [
+   "Abnormal results are scored “Grade 1” for a partial, semisolid clot that breaks apart and detaches from the glass tube shortly after it is turned or “Grade 2” for completely incoagulable liquid blood that pours out of the tube immediately.",
+   "a stable solid clot retained within the tube is scored “Grade 0” and indicates normal coagulation.",
+   "WHOLE BLOOD CLOTTING TEST"
+  ],
+  "id": "kc209",
+  "round": 2
+ },
+ {
+  "doc": "JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf",
+  "page": 6,
+  "topic": "environmental-injury",
+  "question": "What is the lethal component of funnel web spider venom?",
+  "score": 1.0,
+  "sentences": [
+   "The lethal component of funnel web spider venom is robustoxin.",
+   "FUNNEL WEB SPIDERS (ATRAX)",
+   "Australian funnel web spiders are capable of inducing a severe and potentially fatal neurotoxic envenomation syndrome."
+  ],
+  "id": "kc210",
+  "round": 2
+ },
+ {
+  "doc": "JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf",
+  "page": 10,
+  "topic": "trauma-care",
+  "question": "What is the target core temperature range for TBI patients?",
+  "score": 1.0,
+  "sentences": [
+   "In TBI patients, however, warming measures should be avoided when the core body temperature is above the target range.",
+   " Although targeted temperature management (previously referred to as therapeutic hypothermia) is used to reduce ICP in a critical care setting, hypothermia is part of the “lethal triad” in trauma patients, along with coagulopathy and acidosis.",
+   "The target serum sodium level in patients with severe TBI is slightly above normal, between 145mmol/L and 160mmol/L."
+  ],
+  "id": "kc211",
+  "round": 2
+ },
+ {
+  "doc": "JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf",
+  "page": 15,
+  "topic": "trauma-care",
+  "question": "How many days can a bulky absorbent dressing stay in place?",
+  "score": 1.0,
+  "sentences": [
+   "The wound is then managed with a bulky absorbent dressing that can stay in place for 4–7 days with a low likelihood of infection.",
+   "Continue antibiotics for 5 days or until delayed primary closure."
+  ],
+  "id": "kc212",
+  "round": 2
+ },
+ {
+  "doc": "NCVEC-Technician-Question-Pool-2026-2030-Answers.md",
+  "page": 16,
+  "topic": "radio-comms",
+  "question": "What is the definition of NTSC?",
+  "score": 1.0,
+  "sentences": [
+   "image signals and definition of NTSC, CW, packet radio, PSK, APRS, error detection and correction, amateur radio networking, DMR, WSJT modes, Broadband-Hamnet",
+   "**T8D04** What is meant by the term \"NTSC?\"",
+   "vertical and horizontal polarization, concept of antenna gain, definition and types of beam antennas, antenna loading, common portable and mobile antennas, relationships between resonant length and frequency, dipole pattern"
+  ],
+  "id": "kc213",
+  "round": 2
+ },
+ {
+  "doc": "NIH-NCCIH-Chinese-Medicine-and-Herbs-at-a-Glance-2026.md",
+  "page": 53,
+  "topic": "general-medicine",
+  "question": "What conditions is chamomile promoted for?",
+  "score": 1.0,
+  "sentences": [
+   "- Today, chamomile is promoted for the common cold, indigestion, anxiety, insomnia, excessive crying in infants (colic), respiratory disorders such as cough and bronchitis, and many other conditions.",
+   "- Studies of the effectiveness of chamomile for a variety of specific conditions have not produced sufficient reliable evidence to rate clinical usefulness.",
+   "But chamomile alone has not been shown to be helpful for these conditions."
+  ],
+  "id": "kc214",
+  "round": 2
+ },
+ {
+  "doc": "NIH-NCCIH-Chinese-Medicine-and-Herbs-at-a-Glance-2026.md",
+  "page": 65,
+  "topic": "general-medicine",
+  "question": "What is the primary use of echinacea products today?",
+  "score": 1.0,
+  "sentences": [
+   "- Today, echinacea products are primarily promoted as a dietary supplement for the common cold and other respiratory tract infections, based on the idea that certain species of echinacea may stimulate the immune system.",
+   "Though widely cultivated today, echinacea species are native to areas east of the Rocky Mountains in the United States.",
+   "- Some echinacea products may be promoted for topical use (application to the skin) for various skin problems, like eczema."
+  ],
+  "id": "kc215",
+  "round": 2
+ },
+ {
+  "doc": "NIH-NCCIH-Chinese-Medicine-and-Herbs-at-a-Glance-2026.md",
+  "page": 58,
+  "topic": "general-medicine",
+  "question": "What is the common name for cinnamon?",
+  "score": 1.0,
+  "sentences": [
+   "Cassia cinnamon (Cinnamomum aromaticum), grown in areas of southeastern Asia, is the most common type sold in North America.",
+   "https://www.nccih.nih.gov/health/cinnamon",
+   "cinnamon, cinnamon bark, Ceylon cinnamon, cassia cinnamon"
+  ],
+  "id": "kc216",
+  "round": 2
+ },
+ {
+  "doc": "NWCG-Basic-Land-Navigation-PMS-475-2016.pdf",
+  "page": 120,
+  "topic": "navigation",
+  "question": "What is the graduation of an engineer's ruler used in the illustrations?",
+  "score": 1.0,
+  "sentences": [
+   "An engineer’s ruler (each graduation equals one second) is used in the illustrations.",
+   "Tables 6-6 and 6-7 illustrate the steps for plotting the coordinate 43°-23'-45\" latitude and 71º-08'36\" longitude."
+  ],
+  "id": "kc217",
+  "round": 2
+ },
+ {
+  "doc": "NWCG-Basic-Land-Navigation-PMS-475-2016.pdf",
+  "page": 11,
+  "topic": "navigation",
+  "question": "What are some general types of maps?",
+  "score": 1.0,
+  "sentences": [
+   " Key points when working with maps  General types of maps  Incident specific maps  Map legend and symbols  Map sources",
+   "Chapter 1 – OVERVIEW OF MAPS",
+   "Maps are critical communication tools for incident planning and operations, and are used for a variety of purposes, for example:"
+  ],
+  "id": "kc218",
+  "round": 2
+ },
+ {
+  "doc": "NWCG-Basic-Land-Navigation-PMS-475-2016.pdf",
+  "page": 19,
+  "topic": "navigation",
+  "question": "What type of map is a Progression map?",
+  "score": 1.0,
+  "sentences": [
+   "The Progression map shows how the incident has grown over the landscape according to a time scale and is used to track the incident’s progression (Figure 1-9).",
+   "It is a topographic or shaded-relief map that illustrates the changing perimeter, which is distinguishable by color or text.The size of the Progression map varies."
+  ],
+  "id": "kc219",
+  "round": 2
+ },
+ {
+  "doc": "NWCG-IRPG-Incident-Response-Pocket-Guide-PMS-461-2025.pdf",
+  "page": 101,
+  "topic": "incident-response",
+  "question": "What is the first consideration when locating a fireline?",
+  "score": 1.0,
+  "sentences": [
+   "Fireline Location • Firefighter safety is the first consideration of line location.",
+   "• If indirect attack is required, locate line an adequate distance from the main fire so it can be completed, fired, and held, considering the predicted rate of spread of the main fire.",
+   "• Use the Downhill Fireline Construction Checklist (page 7) when considering building downhill line in steep terrain."
+  ],
+  "id": "kc220",
+  "round": 2
+ },
+ {
+  "doc": "NWCG-IRPG-Incident-Response-Pocket-Guide-PMS-461-2025.pdf",
+  "page": 3,
+  "topic": "incident-response",
+  "question": "What does the NWCG provide to enable interoperable wildland fire operations?",
+  "score": 1.0,
+  "sentences": [
+   "The National Wildfire Coordinating Group (NWCG) provides national leadership to enable interoperable wildland fire operations among federal, state, Tribal, territorial, and local partners.",
+   "The NWCG Incident Response Pocket Guide (IRPG) establishes standards for wildland fire incident response.",
+   "The guide provides critical information on operational engagement, risk management, fire environment, all hazard response, and aviation management."
+  ],
+  "id": "kc221",
+  "round": 2
+ },
+ {
+  "doc": "NWCG-IRPG-Incident-Response-Pocket-Guide-PMS-461-2025.pdf",
+  "page": 73,
+  "topic": "incident-response",
+  "question": "What should be reported to dispatch or IC?",
+  "score": 1.0,
+  "sentences": [
+   "• Report by radio to dispatch or IC if established.",
+   "• Monitor phone and radio for dispatch information.",
+   "- Use negative reporting."
+  ],
+  "id": "kc222",
+  "round": 2
+ },
+ {
+  "doc": "Navy-NEETS-Module-01-Matter-Energy-and-Direct-Current-NAVEDTRA-14173A.pdf",
+  "page": 99,
+  "topic": "electronics",
+  "question": "What is the anode of the silver-cadmium cell?",
+  "score": 1.0,
+  "sentences": [
+   "The anode is silver oxide as in the silver-zinc cell and the cathode is cadmium hydroxide as in the nicad cell.",
+   "2.3.2.4 Silver-Cadmium Cell The silver-cadmium cell is a fairly recent development for use in storage batteries.",
+   "The silver-cadmium cell combines some of the better features of the nickel-cadmium and silver-zinc cells."
+  ],
+  "id": "kc223",
+  "round": 2
+ },
+ {
+  "doc": "Navy-NEETS-Module-01-Matter-Energy-and-Direct-Current-NAVEDTRA-14173A.pdf",
+  "page": 229,
+  "topic": "electronics",
+  "question": "What is the voltage dropped across Req2?",
+  "score": 1.0,
+  "sentences": [
+   "Solve for the voltage dropped across Req2.",
+   "This represents the voltage dropped across the network R1, R2, and R3 in the original circuit.",
+   "(Req1 represents the network R1 and R2 in the original circuit.) Since the voltage across each branch of a parallel circuit is equal to the voltage across the equivalent resistor representing the circuit:"
+  ],
+  "id": "kc224",
+  "round": 2
+ },
+ {
+  "doc": "Navy-NEETS-Module-01-Matter-Energy-and-Direct-Current-NAVEDTRA-14173A.pdf",
+  "page": 96,
+  "topic": "electronics",
+  "question": "What is the voltage of a manganese dioxide-alkaline-zinc cell?",
+  "score": 1.0,
+  "sentences": [
+   "The manganese dioxide-alkaline-zinc cell has a voltage of 1.5 volts and is available in a wide range of sizes.",
+   "The Manganese Dioxide-Alkaline-Zinc Cell is similar to the zinc-carbon cell except for the electrolyte used.",
+   "This type of cell offers better voltage stability and longer life than the zinc-carbon type."
+  ],
+  "id": "kc225",
+  "round": 2
+ },
+ {
+  "doc": "Navy-NEETS-Module-01-Matter-Energy-and-Direct-Current-NAVEDTRA-14173A.pdf",
+  "page": 237,
+  "topic": "electronics",
+  "question": "What is the total current (IT) when an open occurs in the parallel branch of R3?",
+  "score": 1.0,
+  "sentences": [
+   "As you can see, when an open occurs in a parallel branch, total circuit resistance increases and total circuit current decreases.",
+   "In figure 3-61(C) an open is shown in the parallel branch of R3.",
+   "NEETS Module1-Matter, Energy, and Direct Current UNCLASSIFIED"
+  ],
+  "id": "kc226",
+  "round": 2
+ },
+ {
+  "doc": "Navy-NEETS-Module-02-Alternating-Current-and-Transformers-NAVEDTRA-14174A.pdf",
+  "page": 12,
+  "topic": "electronics",
+  "question": "What must a DC generator deliver to properly light a 240-volt lamp?",
+  "score": 1.0,
+  "sentences": [
+   "To properly light a 240- volt lamp, for example, the dc generator must deliver 240 volts.",
+   "If a 120-volt lamp is to be supplied power from the 240volt generator, a resistor or another 120-volt lamp must be placed in series with the 120volt lamp to drop the extra 120 volts.",
+   "If a commercial direct-current system is used, the voltage must be generated at the level (amplitude or value) required by the load."
+  ],
+  "id": "kc227",
+  "round": 2
+ },
+ {
+  "doc": "Navy-NEETS-Module-02-Alternating-Current-and-Transformers-NAVEDTRA-14174A.pdf",
+  "page": 17,
+  "topic": "electronics",
+  "question": "What is the direction of the magnetic field around a vertical conductor when current flows upward?",
+  "score": 1.0,
+  "sentences": [
+   "What is the direction of the magnetic field around a vertical conductor when (a) the current flows upward and (b) the current flows downward.",
+   "When two adjacent parallel wires carry current in the same direction, the magnetic field about one wire has what effect on the magnetic field about the other conductor?",
+   "Q11.When two adjacent parallel conductors carry current in opposite directions, the magnetic field about one conductor has what effect on the magnetic field about the other conductor?"
+  ],
+  "id": "kc228",
+  "round": 2
+ },
+ {
+  "doc": "Navy-NEETS-Module-02-Alternating-Current-and-Transformers-NAVEDTRA-14174A.pdf",
+  "page": 33,
+  "topic": "electronics",
+  "question": "What percentage of the heat produced by 1 ampere of direct current is produced by 1 ampere of alternating current?",
+  "score": 1.0,
+  "sentences": [
+   "Examine views A and B of figure 1-15 and notice that the heat (70.7º C) produced by 1 ampere of alternating current (that is, an ac with a maximum value of 1 ampere) is only 70.7 percent of the heat (100º C) produced by 1 ampere of direct current.",
+   "However, since an alternating current having a maximum value of 1 ampere does not maintain a constant value, the alternating current will not produce as much heat in the resistance as will a direct current of 1 ampere.",
+   "This is the value of alternating voltage or current that will have the same effect on a resistance as a comparable value of direct voltage or current will have on the same resistance."
+  ],
+  "id": "kc229",
+  "round": 2
+ },
+ {
+  "doc": "Navy-NEETS-Module-02-Alternating-Current-and-Transformers-NAVEDTRA-14174A.pdf",
+  "page": 127,
+  "topic": "electronics",
+  "question": "What does the dot at the bottom right represent?",
+  "score": 1.0,
+  "sentences": [
+   "The dot at the bottom right represents the multiplier to be used.",
+   "The first dot at the base of the arrow sequence (the left-most dot) represents the capacitor TYPE.",
+   "Mica is represented by a black or white dot and paper by a silver dot or dot having the same color as the body of the capacitor."
+  ],
+  "id": "kc230",
+  "round": 2
+ },
+ {
+  "doc": "Navy-NEETS-Module-03-Circuit-Protection-Control-and-Measurement-NAVEDTRA-14175A.pdf",
+  "page": 135,
+  "topic": "electronics",
+  "question": "How can the delay times of circuit breakers be used?",
+  "score": 1.0,
+  "sentences": [
+   "The delay times of circuit breakers can be used to provide for SELECTIVE TRIPPING.",
+   "2.3.2.5 Time Delay Ratings Circuit breakers, like fuses, are rated by the amount of time delay.",
+   "In circuit breakers the ratings are instantaneous, short time delay, and longtime delay."
+  ],
+  "id": "kc231",
+  "round": 2
+ },
+ {
+  "doc": "Navy-NEETS-Module-03-Circuit-Protection-Control-and-Measurement-NAVEDTRA-14175A.pdf",
+  "page": 117,
+  "topic": "electronics",
+  "question": "What type of fuseholder is used for cartridge fuses?",
+  "score": 1.0,
+  "sentences": [
+   "2.3.1.4.1 Clip-Type Fuseholder The clip-type fuseholder is used for cartridge fuses.",
+   "Some fuses are \"wired in\" or soldered to the wiring of circuits, but most circuits make use of FUSEHOLDERS.",
+   "Clip-type fuseholders are made in several sizes to hold the many styles of fuses."
+  ],
+  "id": "kc232",
+  "round": 2
+ },
+ {
+  "doc": "Navy-NEETS-Module-03-Circuit-Protection-Control-and-Measurement-NAVEDTRA-14175A.pdf",
+  "page": 170,
+  "topic": "electronics",
+  "question": "How can the number of breaks on a switch be determined?",
+  "score": 1.0,
+  "sentences": [
+   "The number of breaks can be determined from the schematic marked on the switch or by counting the terminals after you have determined the number of poles and throws.",
+   "For example, a toggle switch could be used to replace a rocker switch if it were acceptable in all other ways.) The number of poles and throws of a switch can be determined from markings on the switch itself.",
+   "The type of actuator, number of positions, the momentary and locked positions of the switch can all be determined by looking at the switch and switching it to all the positions."
+  ],
+  "id": "kc233",
+  "round": 2
+ },
+ {
+  "doc": "Navy-NEETS-Module-03-Circuit-Protection-Control-and-Measurement-NAVEDTRA-14175A.pdf",
+  "page": 159,
+  "topic": "electronics",
+  "question": "What is the name of the arrangement where a switch makes a contact before breaking the old contact?",
+  "score": 1.0,
+  "sentences": [
+   "This arrangement is known as MAKE BEFORE BREAK because the switch makes a contact before breaking the old contact.",
+   "Figure 3-9(A) shows one wafer of a wafer switch and its schematic symbol.",
+   "Contact 1 is the point at which current enters the wafer."
+  ],
+  "id": "kc234",
+  "round": 2
+ },
+ {
+  "doc": "Navy-NEETS-Module-04-Conductors-Wiring-Soldering-and-Schematics-NAVEDTRA-14176A.pdf",
+  "page": 29,
+  "topic": "electronics",
+  "question": "What are two fundamental properties of insulating materials?",
+  "score": 1.0,
+  "sentences": [
+   "State two fundamental properties of insulating materials.",
+   "Compare the resistance of a conductor to that of an insulator.",
+   "Define insulation resistance."
+  ],
+  "id": "kc235",
+  "round": 2
+ },
+ {
+  "doc": "Navy-NEETS-Module-04-Conductors-Wiring-Soldering-and-Schematics-NAVEDTRA-14176A.pdf",
+  "page": 113,
+  "topic": "electronics",
+  "question": "What are the two types of self-clinching cable straps?",
+  "score": 1.0,
+  "sentences": [
+   "2.3.10.4 Self-Clinching Cable Straps Self-clinching cable straps are adjustable, lightweight, flat nylon straps.",
+   "Installing self-clinching cable straps is done with a Military Standard hand tool, as shown in figure 2-50.",
+   "Figure 2-50 Installing self-clinching cable straps"
+  ],
+  "id": "kc236",
+  "round": 2
+ },
+ {
+  "doc": "Navy-NEETS-Module-04-Conductors-Wiring-Soldering-and-Schematics-NAVEDTRA-14176A.pdf",
+  "page": 13,
+  "topic": "electronics",
+  "question": "How is the area in circular mils of a round conductor obtained?",
+  "score": 1.0,
+  "sentences": [
+   "The area in circular mils of a round conductor is obtained by squaring the diameter, measured in mils.",
+   "1.2.2 CIRCULAR MIL The circular mil is the standard unit of measurement of a round wire cross-sectional area (view C of figure 1-1).",
+   "Thus, a wire having a diameter of 25 mils has an area of 252, or 625 circular mils."
+  ],
+  "id": "kc237",
+  "round": 2
+ },
+ {
+  "doc": "Navy-NEETS-Module-04-Conductors-Wiring-Soldering-and-Schematics-NAVEDTRA-14176A.pdf",
+  "page": 75,
+  "topic": "electronics",
+  "question": "What must be used for insulation on aluminum terminal lugs and splices?",
+  "score": 1.0,
+  "sentences": [
+   "Aluminum terminal lugs and splices are not insulated, so you must use spaghetti or heat-shrinkable tubing for insulation as discussed earlier.",
+   "What are the two types of insulation most commonly used for noninsulated splices and terminal lugs?",
+   "The aluminum wire is softer than the terminal lugs and splice connectors and contracts faster than the connector when the temperature drops."
+  ],
+  "id": "kc238",
+  "round": 2
+ },
+ {
+  "doc": "Navy-NEETS-Module-07-Solid-State-Devices-and-Power-Supplies-NAVEDTRA-14179A.pdf",
+  "page": 25,
+  "topic": "electronics",
+  "question": "What is the name for a solid whose atoms or molecules are arranged in a three-dimensional geometrical pattern?",
+  "score": 1.0,
+  "sentences": [
+   "A crystal is just another name for a solid whose atoms or molecules are arranged in a three-dimensional geometrical pattern commonly referred to as a lattice.",
+   "When the valence shell is complete, the atom is stable and shows little tendency to combine with other atoms to form solids.",
+   "Module 7-Solid-State Devices and Power Supplies UNCLASSIFIED"
+  ],
+  "id": "kc239",
+  "round": 2
+ },
+ {
+  "doc": "Navy-NEETS-Module-07-Solid-State-Devices-and-Power-Supplies-NAVEDTRA-14179A.pdf",
+  "page": 274,
+  "topic": "electronics",
+  "question": "What is the base-to-emitter voltage on Q2 when the load current is below 600 milliamperes?",
+  "score": 1.0,
+  "sentences": [
+   "When load current is below 600 milliamperes, the base-to-emitter voltage on Q2 is not high enough to allow Q2 to conduct.",
+   "When the load current increases above 600 milliamperes, the voltage drop across R4 increases to more than 0.6 volt.",
+   "Therefore, the current cannot increase above 600 to 700 milliamperes."
+  ],
+  "id": "kc240",
+  "round": 2
+ },
+ {
+  "doc": "Navy-NEETS-Module-10-Wave-Propagation-Transmission-Lines-and-Antennas-NAVEDTRA-14182A.pdf",
+  "page": 95,
+  "topic": "radio-comms",
+  "question": "What polarization is vastly superior for surface wave propagation?",
+  "score": 1.0,
+  "sentences": [
+   "For this reason, vertical polarization is vastly superior to horizontal polarization for surface wave propagation.",
+   "Figure 2-12 Surface wave propagation",
+   "When a surface wave is horizontally polarized, the electric field of the wave is parallel with the surface of the Earth and, therefore, is constantly in contact with it."
+  ],
+  "id": "kc241",
+  "round": 2
+ },
+ {
+  "doc": "Navy-NEETS-Module-10-Wave-Propagation-Transmission-Lines-and-Antennas-NAVEDTRA-14182A.pdf",
+  "page": 186,
+  "topic": "radio-comms",
+  "question": "At all even numbered quarter-wavelength points from the short circuit, what is the impedance?",
+  "score": 1.0,
+  "sentences": [
+   "At all even numbered quarter-wavelength points from the short circuit, the impedance is extremely low.",
+   "Since the impedance a generator sees at the quarter-wave point in a shorted line is that of a parallel resonant circuit, a shorted quarter-wave- length of line may be used as a parallel-resonant circuit (figure 3-31, view C).",
+   "When the frequency of the voltage applied to the line is varied, the impedance at these points increases just as the impedance of a series-resonant circuit varies when the frequency applied to it is changed."
+  ],
+  "id": "kc242",
+  "round": 2
+ },
+ {
+  "doc": "Navy-NEETS-Module-10-Wave-Propagation-Transmission-Lines-and-Antennas-NAVEDTRA-14182A.pdf",
+  "page": 225,
+  "topic": "radio-comms",
+  "question": "What is the name of the area enclosed by the radiation pattern?",
+  "score": 1.0,
+  "sentences": [
+   "The polar-coordinate graph now shows a definite area enclosed by the radiation pattern.",
+   "This pattern indicates the general direction of radiation from the source.",
+   "The enclosed area is called a LOBE."
+  ],
+  "id": "kc243",
+  "round": 2
+ },
+ {
+  "doc": "Navy-NEETS-Module-10-Wave-Propagation-Transmission-Lines-and-Antennas-NAVEDTRA-14182A.pdf",
+  "page": 70,
+  "topic": "radio-comms",
+  "question": "What is the smallest unit of radiant energy that makes up light waves and radio waves?",
+  "score": 1.0,
+  "sentences": [
+   "A PHOTON is the smallest unit of radiant energy that makes up light waves and radio waves.",
+   "REVERBERATION is the multiple reflections of sound waves.",
+   "INTERFERENCE occurs when two waves move simultaneously through a medium."
+  ],
+  "id": "kc244",
+  "round": 2
+ },
+ {
+  "doc": "Navy-NEETS-Module-17-Radio-Frequency-Communications-Principles-NAVEDTRA-14189A.pdf",
+  "page": 104,
+  "topic": "radio-comms",
+  "question": "How many plug-in type filter assemblies are furnished with the equipment?",
+  "score": 1.0,
+  "sentences": [
+   "A set of nine plug-in type filter assemblies is furnished with the equipment and covers the entire vlf, lf, mf, and hf bands.",
+   "3.1.6.1 Receive Multicoupler Figure 3-14 is a filter assembly multicoupler that provides seven radio frequency channels in the 14-kilohertz to 32-megahertz range.",
+   "Figure 3-14 Electrical filter assembly"
+  ],
+  "id": "kc245",
+  "round": 2
+ },
+ {
+  "doc": "Navy-NEETS-Module-17-Radio-Frequency-Communications-Principles-NAVEDTRA-14189A.pdf",
+  "page": 70,
+  "topic": "radio-comms",
+  "question": "What is the disadvantage of automatic gain control that delayed automatic gain control overcomes?",
+  "score": 1.0,
+  "sentences": [
+   "2.3.5.4 Delayed Automatic Gain Control The disadvantage of automatic gain control, attenuating even the weak signal, is overcome by the use of delayed automatic gain control (dagc).",
+   "What does manual gain control do to strong and weak signals, respectively?",
+   "For sufficiently strong signals, the delayed agc circuit operates essentially the same as ordinary agc."
+  ],
+  "id": "kc246",
+  "round": 2
+ },
+ {
+  "doc": "Navy-NEETS-Module-17-Radio-Frequency-Communications-Principles-NAVEDTRA-14189A.pdf",
+  "page": 185,
+  "topic": "radio-comms",
+  "question": "What signal types can this receiver receive?",
+  "score": 1.0,
+  "sentences": [
+   "It is a highly sensitive, special purpose receiver because it is capable of splitting-out multiplex signals for detection and reproduction.",
+   "It will receive most types of signals, including AM, cw, ssb, fm, and fsk.",
+   "5.2.1.2 Receive Equipment The receiver you will study here is fundamentally the same as those we covered in chapter 2."
+  ],
+  "id": "kc247",
+  "round": 2
+ },
+ {
+  "doc": "Navy-NEETS-Module-17-Radio-Frequency-Communications-Principles-NAVEDTRA-14189A.pdf",
+  "page": 25,
+  "topic": "radio-comms",
+  "question": "What type of transmission does the fleet multichannel broadcast system use today?",
+  "score": 1.0,
+  "sentences": [
+   "Today If communications is used to provide eight channels of frequency division multiplex rtty traffic on each transmission of the fleet multichannel broadcast system.",
+   "In the past, the fleet broadcast system provided ships at sea with low-frequency communications via cw telegraph transmissions.",
+   "A vlf broadcast of standard time and frequency signals has more than adequate precision for the operation of synchronous cryptographic devices, decoding devices, and singlesideband transmissions."
+  ],
+  "id": "kc248",
+  "round": 2
+ },
+ {
+  "doc": "PeaceCorps-Backyard-Rabbit-Production-R0041-2014.pdf",
+  "page": 39,
+  "topic": "food-production",
+  "question": "When is the nest box removed after birth?",
+  "score": 1.0,
+  "sentences": [
+   "Remove the nest box 14 days after birth.",
+   "In the example of palpation, that next task is to place a nest box inside the hutch 14 days later (Day 28).",
+   "Wean the kits from the doe 28 days after birth."
+  ],
+  "id": "kc249",
+  "round": 2
+ },
+ {
+  "doc": "PeaceCorps-Practical-Poultry-Raising-M0011-2015.pdf",
+  "page": 69,
+  "topic": "food-production",
+  "question": "How much can the cost of feeding chickens be reduced with a well-managed range?",
+  "score": 1.0,
+  "sentences": [
+   "• The cost of feeding the chickens can be reduced by as much as 20 percent if the range is well-managed with a good growth of grass.",
+   "Local climate, building methods, management systems, space availability, and size of the flock all will influence the construction of a chicken house and other equipment.",
+   "The many variations of this type of system all seek to protect the chickens from disease and predators, while allowing them to find some food for themselves in a fenced area or range."
+  ],
+  "id": "kc250",
+  "round": 2
+ },
+ {
+  "doc": "PeaceCorps-Practical-Poultry-Raising-M0011-2015.pdf",
+  "page": 37,
+  "topic": "food-production",
+  "question": "What are the distinguishing features of the White Leghorn?",
+  "score": 1.0,
+  "sentences": [
+   "Distinguishing features of the White Leghorn include white feathers and earlobes.",
+   "Distinguishing features of Rhode Island Reds and New Hampshires include red earlobes and feathers that vary from almost white to red, brown, black, or a combination of these colors.",
+   "The most popular white-egg breed is the White Leghorn ."
+  ],
+  "id": "kc251",
+  "round": 2
+ },
+ {
+  "doc": "PeaceCorps-Practical-Poultry-Raising-M0011-2015.pdf",
+  "page": 67,
+  "topic": "food-production",
+  "question": "What is one way to divert chickens from pecking at each other?",
+  "score": 1.0,
+  "sentences": [
+   "The chickens will be diverted to pecking at these rather than each other.",
+   "To prevent chickens from pecking each other and to reduce feed wastage, many farmers make it a standard practice to cut off a portion of the upper beak and the tip of the lower beak.",
+   "An approach for controlling feather pecking and cannibalism in chickens should combine breed selection, housing design, and management practices that provide a more promising option and prevent the need for beak trimming."
+  ],
+  "id": "kc252",
+  "round": 2
+ },
+ {
+  "doc": "Special-Forest-Products-Pacific-Northwest-PNW-GTR-513.pdf",
+  "page": 85,
+  "topic": "foraging",
+  "question": "What are the types of markets for holiday greenery?",
+  "score": 1.0,
+  "sentences": [
+   "Domestic and international markets for holiday greenery, health food, herbal, specialty food, and specialty lumber.",
+   "Specialty lumber, finish wood, decorative fruits and greens, Christmas wreaths, table decorations, grave blankets, door arches, medicinal herbal products, and transplants.",
+   "Domestic markets for home decoration materials and native landscaping products."
+  ],
+  "id": "kc253",
+  "round": 2
+ },
+ {
+  "doc": "Special-Forest-Products-Pacific-Northwest-PNW-GTR-513.pdf",
+  "page": 140,
+  "topic": "foraging",
+  "question": "What is a possible spread of root rot fungi on?",
+  "score": 1.0,
+  "sentences": [
+   "Possible spread of root rot fungi on rake tines."
+  ],
+  "id": "kc254",
+  "round": 2
+ },
+ {
+  "doc": "Special-Forest-Products-Pacific-Northwest-PNW-GTR-513.pdf",
+  "page": 40,
+  "topic": "foraging",
+  "question": "What is the primary use of Arnica?",
+  "score": 1.0,
+  "sentences": [
+   "Comments and Areas of Concern Arnica’s primary use is external, not recommended for internal use, some use sparingly (see Moore 1993).",
+   "A European species, mountain arnica (Arnica montana), used in wound healing, is listed as a species of concern by the World Wide Fund for Nature.",
+   "Arnica is on United Plant Savers North American medicinal plants “To Watch” list."
+  ],
+  "id": "kc255",
+  "round": 2
+ },
+ {
+  "doc": "USCG-NAVCEN-Marine-VHF-Channels-2026.md",
+  "page": 3,
+  "topic": "radio-comms",
+  "question": "What channel should be used to contact a ship when there is danger of collision?",
+  "score": 1.0,
+  "sentences": [
+   "Channel 13 should be used to contact a ship when there is danger of collision.",
+   "For Channel 1022 required in all US waters, see 33 CFR 26.03(d).",
+   "For Channels 1001, 1005 and 1065 in certain VTS areas, see 33 CFR 161.12"
+  ],
+  "id": "kc256",
+  "round": 2
+ },
+ {
+  "doc": "USDA-Complete-Guide-to-Home-Canning-2015.pdf",
+  "page": 120,
+  "topic": "food-production",
+  "question": "How many pounds of sweet corn are needed per canner load of 7 quarts?",
+  "score": 1.0,
+  "sentences": [
+   "An average of 31-1/2 pounds (in husks) of sweet corn is needed per canner load of 7 quarts;",
+   "an average of 20 pounds is needed per canner load of 9 pints.",
+   "Hot pack—To each quart of corn and scrapings, in a saucepan, add two cups of boiling water."
+  ],
+  "id": "kc257",
+  "round": 2
+ },
+ {
+  "doc": "USDA-Complete-Guide-to-Home-Canning-2015.pdf",
+  "page": 16,
+  "topic": "food-production",
+  "question": "How much of the cost of buying commercially canned food can canning save?",
+  "score": 1.0,
+  "sentences": [
+   "Disregarding the value of your labor, canning homegrown food may save you half the cost of buying commercially canned food.",
+   "Canning can be a safe and economical way to preserve quality food at home.",
+   "The amounts of other vitamins, however, are only slightly lower in canned compared with fresh food."
+  ],
+  "id": "kc258",
+  "round": 2
+ },
+ {
+  "doc": "USDA-Complete-Guide-to-Home-Canning-2015.pdf",
+  "page": 39,
+  "topic": "food-production",
+  "question": "What is the recommended acidity for white distilled and cider vinegars?",
+  "score": 1.0,
+  "sentences": [
+   "White distilled and cider vinegars of 5 percent acidity (50 grain) are recommended.",
+   "• Do not alter vinegar, food, or water proportions in a recipe or use a vinegar with unknown acidity.",
+   "White vinegar is usually preferred when light color is desirable, as is the case with fruits and cauliflower."
+  ],
+  "id": "kc259",
+  "round": 2
+ },
+ {
+  "doc": "USDA-FSIS-Meat-Food-Safety-2026.md",
+  "page": 6,
+  "topic": "food-production",
+  "question": "What is the best way to safely thaw meat and poultry?",
+  "score": 1.0,
+  "sentences": [
+   "The best way to safely thaw meat and poultry is in the refrigerator.",
+   "Keeping meat and poultry cold while it is thawing is essential to prevent the growth of harmful bacteria.",
+   "Some recipes advise marinating meat and poultry for several hours or days, either to tenderize or add flavor."
+  ],
+  "id": "kc260",
+  "round": 2
+ },
+ {
+  "doc": "WHO-ICRC-Basic-Emergency-Care-2018.pdf",
+  "page": 85,
+  "topic": "trauma-care",
+  "question": "What is the term used to describe a range of conditions from a feeling of shortness of breath to abnormal breathing movements?",
+  "score": 1.0,
+  "sentences": [
+   "Difficulty in breathing (DIB) is a term used to describe a range of conditions from a feeling of shortness of breath to abnormal breathing movements, or any increased effort required to breathe.",
+   "or from conditions that may cause faster breathing (such as anaemia or chemical imbalance).",
+   "The goal of INITIAL ASSESSMENT is to identify reversible causes of difficulty in breathing, and to recognize conditions that require urgent intervention or rapid transfer."
+  ],
+  "id": "kc261",
+  "round": 2
+ },
+ {
+  "doc": "WHO-ICRC-Basic-Emergency-Care-2018.pdf",
+  "page": 91,
+  "topic": "trauma-care",
+  "question": "What does a pale inner surface of lower eyelids suggest?",
+  "score": 1.0,
+  "sentences": [
+   " Pale inner surface of lower eyelids suggests severe anaemia.",
+   " Swelling to the both lower legs suggests heart failure as a cause of difficulty in breathing.",
+   " Cyanosis around the lips or nose suggests low oxygen levels in the blood."
+  ],
+  "id": "kc262",
+  "round": 2
+ },
+ {
+  "doc": "WHO-ICRC-Basic-Emergency-Care-2018.pdf",
+  "page": 15,
+  "topic": "trauma-care",
+  "question": "What are the five multiple choice questions used to test knowledge at the end of each module?",
+  "score": 1.0,
+  "sentences": [
+   "There are five multiple choice questions to test your knowledge at the end of each module in preparation for the final written exam.",
+   "Multiple choice questions (MCQ):",
+   "Before receiving the Basic Emergency Care course workbook, participants should have completed this brief confidential test, which helps facilitators understand their current knowledge level."
+  ],
+  "id": "kc263",
+  "round": 2
+ },
+ {
+  "doc": "WHO-ICRC-Basic-Emergency-Care-2018.pdf",
+  "page": 56,
+  "topic": "trauma-care",
+  "question": "What voice changes suggest the airway may be swelling?",
+  "score": 1.0,
+  "sentences": [
+   "Changes in voice in the setting of injury to the head, neck or with burns may suggest that the airway is swelling and that it may obstruct.",
+   " Is there a history of hoarse or raspy voice, or other voice changes?",
+   "Difficulty in breathing may suggest that the person has an injury to the lungs, ribs, muscles, chest wall or spine."
+  ],
+  "id": "kc264",
+  "round": 2
+ },
+ {
+  "doc": "WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf",
+  "page": 407,
+  "topic": "general-medicine",
+  "question": "How many syringes should be ready for use if the uterine contents are likely to be copious during a molar pregnancy?",
+  "score": 1.0,
+  "sentences": [
+   "For molar pregnancy, when the uterine contents are likely to be copious, have three syringes ready for use.",
+   "• Review for indications for manual vacuum aspiration (inevitable abortion before 16 weeks, incomplete abortion, molar pregnancy or delayed postpartum haemorrhage due to retained placental fragments).",
+   "• Prepare the manual vacuum aspiration syringe:"
+  ],
+  "id": "kc265",
+  "round": 2
+ },
+ {
+  "doc": "WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf",
+  "page": 173,
+  "topic": "general-medicine",
+  "question": "What is the definition of postpartum haemorrhage?",
+  "score": 1.0,
+  "sentences": [
+   "Postpartum haemorrhage (PPH) is commonly defined as blood loss in excess of 500 mL within 24 hours after birth, while severe PPH is defined as blood loss of 1000 mL or more within the same timeframe.",
+   "Close monitoring of postpartum uterine tone, vaginal bleeding, pulse and blood pressure is recommended for all postpartum women to ensure prompt identification of and rapid response to uterine atony, excessive bleeding and haemodynamic changes.",
+   "There are, however, some problems with these definitions:"
+  ],
+  "id": "kc266",
+  "round": 2
+ },
+ {
+  "doc": "WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf",
+  "page": 349,
+  "topic": "general-medicine",
+  "question": "What is the difference between induction and augmentation of labour?",
+  "score": 1.0,
+  "sentences": [
+   "Induction and augmentation of labour are performed for different indications, but some of the methods used are the same regardless of the indication.",
+   "INDUCTION AND AUGMENTATION OF LABOUR",
+   "Wherever possible, induction and augmentation of labour should be carried out in facilities where caesarean can be performed."
+  ],
+  "id": "kc267",
+  "round": 2
+ },
+ {
+  "doc": "WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf",
+  "page": 370,
+  "topic": "general-medicine",
+  "question": "When should the vacuum be released and the cup removed?",
+  "score": 1.0,
+  "sentences": [
+   "As soon as the head is crowned or after delivery of the head, release the vacuum, remove the cup, and complete delivery of the baby.",
+   "- fetal heart rate - application of the cup.",
+   "TIPS • Never use the cup to actively rotate the baby’s head."
+  ],
+  "id": "kc268",
+  "round": 2
+ },
+ {
+  "doc": "WHO-Model-List-Essential-Medicines-24th-2025.pdf",
+  "page": 15,
+  "topic": "general-medicine",
+  "question": "Which group of antibiotics should be reserved for treatment of confirmed or suspected infections due to multi-drug-resistant organisms?",
+  "score": 1.0,
+  "sentences": [
+   "This group includes antibiotics and antibiotic classes that should be reserved for treatment of confirmed or suspected infections due to multi-drug-resistant organisms.",
+   "To assist in the development of tools for antibiotic stewardship at local, national and global levels and to reduce antimicrobial resistance, the Access, Watch, Reserve (AWaRe) classification of antibiotics has been developed by WHO – where antibiotics are classified into different groups to emphasize the importance of their appropriate use.",
+   "Selected Access group antibiotics are recommended as essential first or second choice empiric treatment options for infectious syndromes reviewed by the EML Expert Committee and are listed as individual medicines on the Model Lists to improve access and promote appropriate use."
+  ],
+  "id": "kc269",
+  "round": 2
+ },
+ {
+  "doc": "Wild-Edible-Mushrooms-Blue-Mountains-PNW-GTR-393.pdf",
+  "page": 7,
+  "topic": "foraging",
+  "question": "What percentage of personal-use permits issued by the La Grande Ranger District in 1994 had Anglo-American surnames?",
+  "score": 1.0,
+  "sentences": [
+   "In a 5.8-percent sample of personal-use permits issued by the La Grande Ranger District, Wallowa-Whitman National Forest, in 1994, all (100 percent) had Anglo-American surnames and 90 percent designated local addresses.^",
+   "At the La Grande Ranger District, in 1994, commercial permits were purchased by individuals with Asian (51 .3 percent), Anglo-American (44.2 percent), and Hispanic (4.5 percent) surnames.",
+   "American) (49 percent), Asian (37 percent)."
+  ],
+  "id": "kc270",
+  "round": 2
+ }
+]

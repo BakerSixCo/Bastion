@@ -1,0 +1,101 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "attempt": 2,
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "c62f79171dae61bc37b030fcc7759dbab51ce844e081fea89685ae461f617c97",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "3f5e57e16beb4f48d226babbb2acfa31df95b5e7a180a3ab4eb873aadd49e31d",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Urgent-care and emergency triggers are independent conditions"
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Emergency signs and handwashing are independent"
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Handwashing and reporting a cluster are independent"
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q2",
+          "Q3",
+          "Q6",
+          "Q7",
+          "Q8",
+          "Q13",
+          "Q14"
+        ],
+        "missing_conditions": [
+          "Wrong population: 'adolescent' who cannot drink or nurse; Q6/Q7 are paediatric danger signs (cannot drink or breastfeed), i.e. babies and children",
+          "'Pee much less than usual' raises the threshold; Q2 says peeing less than normal",
+          "Q13/Q14 tie severe watery diarrhoea and vomiting to being in a cholera area"
+        ],
+        "missing_warnings": [],
+        "reason": "Bloody diarrhoea, low urine and persistent dizziness match Q1-Q3/Q8; the cannot-drink sign is applied to the wrong age group"
+      },
+      "A2": {
+        "quotes": [
+          "Q4",
+          "Q5"
+        ],
+        "missing_conditions": [
+          "'Confused' is not in the supplied quotes",
+          "Omits 'sleepier than normal' as a trigger (Q4)"
+        ],
+        "missing_warnings": [],
+        "reason": "Difficult to wake and shock risk match Q4/Q5"
+      },
+      "A3": {
+        "quotes": [
+          "Q10"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Handwashing after the toilet and before preparing food or eating matches Q10"
+      },
+      "A4": {
+        "quotes": [
+          "Q11",
+          "Q12"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Reporting cases linked by time, place or common exposure matches Q11/Q12"
+      },
+      "W1": {
+        "quotes": [
+          "Q9"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "At least 48 hours symptom-free before preparing food for others matches Q9"
+      }
+    },
+    "unmapped_warnings": []
+  },
+  "findings": [
+    "A1: Wrong population: 'adolescent' who cannot drink or nurse; Q6/Q7 are paediatric danger signs (cannot drink or breastfeed), i.e. babies and children",
+    "A1: 'Pee much less than usual' raises the threshold; Q2 says peeing less than normal",
+    "A1: Q13/Q14 tie severe watery diarrhoea and vomiting to being in a cholera area",
+    "A2: 'Confused' is not in the supplied quotes",
+    "A2: Omits 'sleepier than normal' as a trigger (Q4)"
+  ],
+  "error": null,
+  "raw_response": "[[[false,false,\"Urgent-care and emergency triggers are independent conditions\"],[false,false,\"Emergency signs and handwashing are independent\"],[false,false,\"Handwashing and reporting a cluster are independent\"]],[[[\"Q1\",\"Q2\",\"Q3\",\"Q6\",\"Q7\",\"Q8\",\"Q13\",\"Q14\"],[\"Wrong population: 'adolescent' who cannot drink or nurse; Q6/Q7 are paediatric danger signs (cannot drink or breastfeed), i.e. babies and children\",\"'Pee much less than usual' raises the threshold; Q2 says peeing less than normal\",\"Q13/Q14 tie severe watery diarrhoea and vomiting to being in a cholera area\"],[],\"Bloody diarrhoea, low urine and persistent dizziness match Q1-Q3/Q8; the cannot-drink sign is applied to the wrong age group\"],[[\"Q4\",\"Q5\"],[\"'Confused' is not in the supplied quotes\",\"Omits 'sleepier than normal' as a trigger (Q4)\"],[],\"Difficult to wake and shock risk match Q4/Q5\"],[[\"Q10\"],[],[],\"Handwashing after the toilet and before preparing food or eating matches Q10\"],[[\"Q11\",\"Q12\"],[],[],\"Reporting cases linked by time, place or common exposure matches Q11/Q12\"],[[\"Q9\"],[],[],\"At least 48 hours symptom-free before preparing food for others matches Q9\"]],[]]"
+}

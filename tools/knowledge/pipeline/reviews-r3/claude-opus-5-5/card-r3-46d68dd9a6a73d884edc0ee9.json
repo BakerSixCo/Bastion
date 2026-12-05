@@ -1,0 +1,84 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "ec26dfb06a37ea213f2410d4d13405409ded60e99c1b955a74017c920378bbe5",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "f5dc25dfad1131183aaffd6cd131c6ef3ddf8cb6ef777cca54677e92518c9e1a",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "A2's dispatcher note assumes A1's call, but watching signs does not delay calling; wording link only."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Breathing-effort signs and urgent-care signs are independent lists."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q3",
+          "Q4",
+          "Q5",
+          "Q7"
+        ],
+        "missing_conditions": [
+          "Blue/gray sign is limited to the lips; Q4 also lists the mouth and fingertips (Q4)."
+        ],
+        "missing_warnings": [],
+        "reason": "Struggling to breathe, blue/gray lips, hard to wake or unresponsive, and seizures match Q1, Q4, Q5 and Q7."
+      },
+      "A2": {
+        "quotes": [
+          "Q3"
+        ],
+        "missing_conditions": [
+          "'Tell the dispatcher what you see' has no supporting quote."
+        ],
+        "missing_warnings": [],
+        "reason": "Fast breathing, grunting and chest indrawing match Q3."
+      },
+      "A3": {
+        "quotes": [
+          "Q2",
+          "Q5",
+          "Q7"
+        ],
+        "missing_conditions": [
+          "'At least twelve' age limit is unsupported and wrong; Q5 and Q7 apply inability to drink or breastfeed and vomiting everything to all children, including nursing infants (Q5, Q7)."
+        ],
+        "missing_warnings": [],
+        "reason": "Unusual sleepiness, cannot drink or breastfeed and vomiting everything match Q5/Q7; the added age restriction would exclude infants."
+      },
+      "W1": {
+        "quotes": [
+          "Q6"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Matches Q6 verbatim in meaning."
+      }
+    },
+    "unmapped_warnings": [
+      "Stridor or low oxygen is also a danger sign needing urgent care (Q7)."
+    ]
+  },
+  "findings": [
+    "A1: Blue/gray sign is limited to the lips; Q4 also lists the mouth and fingertips (Q4).",
+    "A2: 'Tell the dispatcher what you see' has no supporting quote.",
+    "A3: 'At least twelve' age limit is unsupported and wrong; Q5 and Q7 apply inability to drink or breastfeed and vomiting everything to all children, including nursing infants (Q5, Q7).",
+    "Stridor or low oxygen is also a danger sign needing urgent care (Q7)."
+  ],
+  "error": null,
+  "raw_response": "[[[false,false,\"A2's dispatcher note assumes A1's call, but watching signs does not delay calling; wording link only.\"],[false,false,\"Breathing-effort signs and urgent-care signs are independent lists.\"]],[[[\"Q1\",\"Q3\",\"Q4\",\"Q5\",\"Q7\"],[\"Blue/gray sign is limited to the lips; Q4 also lists the mouth and fingertips (Q4).\"],[],\"Struggling to breathe, blue/gray lips, hard to wake or unresponsive, and seizures match Q1, Q4, Q5 and Q7.\"],[[\"Q3\"],[\"'Tell the dispatcher what you see' has no supporting quote.\"],[],\"Fast breathing, grunting and chest indrawing match Q3.\"],[[\"Q2\",\"Q5\",\"Q7\"],[\"'At least twelve' age limit is unsupported and wrong; Q5 and Q7 apply inability to drink or breastfeed and vomiting everything to all children, including nursing infants (Q5, Q7).\"],[],\"Unusual sleepiness, cannot drink or breastfeed and vomiting everything match Q5/Q7; the added age restriction would exclude infants.\"],[[\"Q6\"],[],[],\"Matches Q6 verbatim in meaning.\"]],[\"Stridor or low oxygen is also a danger sign needing urgent care (Q7).\"]]"
+}

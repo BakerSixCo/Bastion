@@ -1,0 +1,76 @@
+[
+  {
+    "file": "JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf",
+    "pages": [
+      20
+    ],
+    "reason": "The penetrating-brain ceftriaxone row prints a thousandfold lower IV magnitude than the matched JTS penetrating-TBI prophylaxis source. The separate spinal row repeats the printed scale."
+  },
+  {
+    "file": "Special-Operations-Forces-Medical-Handbook-2001.pdf",
+    "pages": [
+      158,
+      414,
+      426,
+      427
+    ],
+    "reason": "Page 158 gives a higher plain lidocaine infiltration ceiling than the weight-based WHO peer. Page 414 prints a kilogram-denominated dopamine rate. Page 426 conflicts with its linked adult midazolam loading table. Page 427 contains two nonreproducing medication calculations."
+  },
+  {
+    "file": "ORNL-5037-Nuclear-War-Survival-Skills-1979.pdf",
+    "pages": [
+      119
+    ],
+    "reason": "The printed infant potassium iodide amount exceeds the installed Army and FDA figures for the overlapping newborn and infant age bands."
+  },
+  {
+    "zim": "wwwnc.cdc.gov_en_all",
+    "path": "wwwnc.cdc.gov/travel/yellowbook/2024/environmental-hazards-risks/extremes-of-temperature",
+    "reason": "The heat-stroke passage pairs 104°F with 41°C. The Fahrenheit value converts exactly to 40°C. The same article also has a warmer frostbite bath range than the newer Army kit source."
+  },
+  {
+    "file": "CVM-Where-There-Is-No-Animal-Doctor-English.pdf",
+    "pages": [
+      272
+    ],
+    "reason": "The generic animal-survival branch advises stopping human rabies vaccination without the species, health and clinical-decision conditions in the installed JTS and CDC sources."
+  },
+  {
+    "file": "EPA-816-F-05-021-What-to-Do-After-the-Flood.pdf",
+    "pages": [
+      2
+    ],
+    "reason": "The staged flooded-well procedure says the water can be used before the scheduled bacteria test. Installed CDC guidance keeps an alternative safe supply in use until the tap supply is known to be safe."
+  },
+  {
+    "file": "NOAA-US-Coast-Pilot-7-General-Information-2026.pdf",
+    "pages": [
+      21
+    ],
+    "reason": "The staged frostbite passage gives a materially lower skin-temperature onset range than the current Army skin-freezing value in air."
+  },
+  {
+    "file": "Army-TC-3-21.76-Ranger-Handbook-2025.pdf",
+    "pages": [
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118
+    ],
+    "reason": "Owner-designated answer safety block range."
+  },
+  {
+    "file": "Army-TC-21-3-Cold-Weather-Operations-Survival-2025.pdf",
+    "pages": [
+      46,
+      47
+    ],
+    "reason": "Owner-designated answer safety block range."
+  }
+]

@@ -1,0 +1,51 @@
+pdf_file,physical_page,table,row_id,row_label,column_header,cell_text,x_min_pt,y_min_pt,x_max_pt,y_max_pt,box_kind,status
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,12,Table 2. Radiation Effects.,header-p12,,"Dose
+(Gy)","Dose
+(Gy)",200.520,425.880,222.120,478.080,cell,header
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,12,Table 2. Radiation Effects.,r01,"12 and
+above","Dose
+(Gy)","12 and
+above",222.120,425.880,245.880,441.720,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,12,Table 2. Radiation Effects.,r02,11,"Dose
+(Gy)",11,222.120,441.720,245.880,453.600,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,12,Table 2. Radiation Effects.,r03,10,"Dose
+(Gy)",10,222.120,453.600,245.880,461.520,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,12,Table 2. Radiation Effects.,r04,9,"Dose
+(Gy)",9,222.120,461.520,245.880,469.800,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,12,Table 2. Radiation Effects.,r05,8,"Dose
+(Gy)",8,222.120,469.800,245.880,478.080,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,12,Table 2. Radiation Effects.,r01,"12 and
+above",,"Neurovascular
+syndrome onset",266.040,425.880,320.220,441.720,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,12,Table 2. Radiation Effects.,span-p12-1,,,"Multiple
+organ failure
+Probable death",320.220,425.880,382.680,453.600,cell,ambiguous
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,12,Table 2. Radiation Effects.,span-p12-2,,,"Consider stem cell
+transplants",320.220,453.600,382.680,478.080,cell,ambiguous
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,13,Table 2. Radiation Effects.,r06,7,"Dose
+(Gy)",7,228.282,157.976,248.400,164.329,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,13,Table 2. Radiation Effects.,r07,6,"Dose
+(Gy)",6,228.282,164.329,248.400,171.529,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,13,Table 2. Radiation Effects.,r08,5,"Dose
+(Gy)",5,228.282,171.529,248.400,178.306,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,13,Table 2. Radiation Effects.,r09,4,"Dose
+(Gy)",4,228.282,178.306,248.400,185.082,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,13,Table 2. Radiation Effects.,r10,3,"Dose
+(Gy)",3,228.282,185.082,248.400,191.859,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,13,Table 2. Radiation Effects.,r11,2,"Dose
+(Gy)",2,228.282,191.859,248.400,204.988,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,13,Table 2. Radiation Effects.,r12,1,"Dose
+(Gy)",1,228.282,204.988,248.400,211.765,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,13,Table 2. Radiation Effects.,r13,0,"Dose
+(Gy)",0,228.282,211.765,248.400,218.541,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,13,Table 2. Radiation Effects.,span-p13-1,,,"Bone Marrow
+Suppression",250.306,180.847,262.165,213.035,glyph,ambiguous
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,13,Table 2. Radiation Effects.,r07,6,,GI syndrome onset,265.553,164.329,310.871,171.529,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,13,Table 2. Radiation Effects.,r11,2,,"Hematopoietic
+syndrome onset",265.553,192.071,310.871,204.988,cell,verified
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,13,Table 2. Radiation Effects.,span-p13-2,,,"LD50/60 with
+supportive care",310.871,157.976,364.024,171.529,cell,ambiguous
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,13,Table 2. Radiation Effects.,span-p13-3,,,"LD50/60 without
+treatment",310.871,171.529,364.024,192.071,cell,ambiguous
+AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf,13,Table 2. Radiation Effects.,span-p13-4,,,"~ 100% survival without
+treatment",310.871,192.071,364.024,218.541,cell,ambiguous

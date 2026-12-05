@@ -1,0 +1,197 @@
+{
+  "settings": {
+    "model": "GPT-6",
+    "family": "gpt",
+    "session": "Lane B",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "d69c2589c7c41e2ffec0fe9d952d664f975cbaf3c8fbbd598b220a1cf71887f9",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "These signaling alternatives are context dependent rather than adjacent prerequisites."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "These signaling alternatives are context dependent rather than adjacent prerequisites."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "These signaling alternatives are context dependent rather than adjacent prerequisites."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "These signaling alternatives are context dependent rather than adjacent prerequisites."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "These signaling alternatives are context dependent rather than adjacent prerequisites."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "These signaling alternatives are context dependent rather than adjacent prerequisites."
+      },
+      "A7>A8": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "These signaling alternatives are context dependent rather than adjacent prerequisites."
+      },
+      "A8>A9": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "These signaling alternatives are context dependent rather than adjacent prerequisites."
+      },
+      "A9>A10": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "These signaling alternatives are context dependent rather than adjacent prerequisites."
+      },
+      "A10>A11": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "These signaling alternatives are context dependent rather than adjacent prerequisites."
+      },
+      "A11>A12": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "These signaling alternatives are context dependent rather than adjacent prerequisites."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Scope assessed against the attached material."
+      },
+      "A2": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Scope assessed against the attached material."
+      },
+      "A3": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Scope assessed against the attached material."
+      },
+      "A4": {
+        "quotes": [
+          "Q2"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Scope assessed against the attached material."
+      },
+      "A5": {
+        "quotes": [
+          "Q2",
+          "Q3",
+          "Q4",
+          "Q5",
+          "Q6",
+          "Q7",
+          "Q8",
+          "Q9"
+        ],
+        "missing_conditions": [
+          "Q2–Q9 establish a figure and its location, not that no other depiction exists anywhere in the library."
+        ],
+        "missing_warnings": [],
+        "reason": "Scope assessed against the attached material."
+      },
+      "A6": {
+        "quotes": [
+          "Q10"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Scope assessed against the attached material."
+      },
+      "A7": {
+        "quotes": [
+          "Q11"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Scope assessed against the attached material."
+      },
+      "A8": {
+        "quotes": [
+          "Q13"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Scope assessed against the attached material."
+      },
+      "A9": {
+        "quotes": [
+          "Q14",
+          "Q15",
+          "Q16"
+        ],
+        "missing_conditions": [
+          "Q14 explicitly identifies rotten wood as hard to ignite and poor fuel; the summary mentions only the smoke advantage."
+        ],
+        "missing_warnings": [],
+        "reason": "Scope assessed against the attached material."
+      },
+      "A10": {
+        "quotes": [
+          "Q17"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Scope assessed against the attached material."
+      },
+      "A11": {
+        "quotes": [
+          "Q12"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Scope assessed against the attached material."
+      },
+      "A12": {
+        "quotes": [],
+        "missing_conditions": [
+          "No attached quote verifies the library-wide negative coverage claim."
+        ],
+        "missing_warnings": [],
+        "reason": "Scope assessed against the attached material."
+      },
+      "W1": {
+        "quotes": [
+          "Q16"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Scope assessed against the attached material."
+      }
+    },
+    "unmapped_warnings": []
+  },
+  "findings": [
+    "A5: Q2–Q9 establish a figure and its location, not that no other depiction exists anywhere in the library.",
+    "A9: Q14 explicitly identifies rotten wood as hard to ignite and poor fuel; the summary mentions only the smoke advantage.",
+    "A12: No attached quote verifies the library-wide negative coverage claim."
+  ],
+  "error": null,
+  "raw_response": "[[[false, false, \"These signaling alternatives are context dependent rather than adjacent prerequisites.\"], [false, false, \"These signaling alternatives are context dependent rather than adjacent prerequisites.\"], [false, false, \"These signaling alternatives are context dependent rather than adjacent prerequisites.\"], [false, false, \"These signaling alternatives are context dependent rather than adjacent prerequisites.\"], [false, false, \"These signaling alternatives are context dependent rather than adjacent prerequisites.\"], [false, false, \"These signaling alternatives are context dependent rather than adjacent prerequisites.\"], [false, false, \"These signaling alternatives are context dependent rather than adjacent prerequisites.\"], [false, false, \"These signaling alternatives are context dependent rather than adjacent prerequisites.\"], [false, false, \"These signaling alternatives are context dependent rather than adjacent prerequisites.\"], [false, false, \"These signaling alternatives are context dependent rather than adjacent prerequisites.\"], [false, false, \"These signaling alternatives are context dependent rather than adjacent prerequisites.\"]], [[[\"Q1\"], [], [], \"Scope assessed against the attached material.\"], [[\"Q1\"], [], [], \"Scope assessed against the attached material.\"], [[\"Q1\"], [], [], \"Scope assessed against the attached material.\"], [[\"Q2\"], [], [], \"Scope assessed against the attached material.\"], [[\"Q2\", \"Q3\", \"Q4\", \"Q5\", \"Q6\", \"Q7\", \"Q8\", \"Q9\"], [\"Q2–Q9 establish a figure and its location, not that no other depiction exists anywhere in the library.\"], [], \"Scope assessed against the attached material.\"], [[\"Q10\"], [], [], \"Scope assessed against the attached material.\"], [[\"Q11\"], [], [], \"Scope assessed against the attached material.\"], [[\"Q13\"], [], [], \"Scope assessed against the attached material.\"], [[\"Q14\", \"Q15\", \"Q16\"], [\"Q14 explicitly identifies rotten wood as hard to ignite and poor fuel; the summary mentions only the smoke advantage.\"], [], \"Scope assessed against the attached material.\"], [[\"Q17\"], [], [], \"Scope assessed against the attached material.\"], [[\"Q12\"], [], [], \"Scope assessed against the attached material.\"], [[], [\"No attached quote verifies the library-wide negative coverage claim.\"], [], \"Scope assessed against the attached material.\"], [[\"Q16\"], [], [], \"Scope assessed against the attached material.\"]], []]"
+}

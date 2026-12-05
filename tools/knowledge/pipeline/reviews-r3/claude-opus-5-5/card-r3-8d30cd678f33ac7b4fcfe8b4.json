@@ -1,0 +1,111 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "ec26dfb06a37ea213f2410d4d13405409ded60e99c1b955a74017c920378bbe5",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "c3e2f37700264cadaccfbd9d6e33e0b1a4582e681b8bd0539fb80a561bcbb476",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent: recognizing signs and measuring are complementary; Q6 says measure when symptoms appear"
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent: A3 is a distinct 'now' condition (passed out/unable to self-treat) not gated on a reading"
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent: A4 is explicitly limited to an alert person who can swallow"
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent alternatives: with a reading (A4) versus without a reading (A5)"
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q2",
+          "Q3",
+          "Q4"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Shaking, dizziness, confusion and rapid onset match Q2-Q4"
+      },
+      "A2": {
+        "quotes": [
+          "Q5",
+          "Q6"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Meter is the common way to check; measure when symptoms start"
+      },
+      "A3": {
+        "quotes": [
+          "Q1",
+          "Q7",
+          "Q8"
+        ],
+        "missing_conditions": [
+          "'Seizure' is not in the attached quotes; Q1 lists fainting, not breathing or unresponsive"
+        ],
+        "missing_warnings": [
+          "Missing: call emergency services right after giving glucagon or if no glucagon kit is available (Q9)"
+        ],
+        "reason": "Emergency call for fainting/unable to self-treat is supported; glucagon context omitted"
+      },
+      "A4": {
+        "quotes": [
+          "Q10",
+          "Q11",
+          "Q12"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Treat per plan when alert and able to swallow, recheck until in range (Q10, Q11)"
+      },
+      "A5": {
+        "quotes": [
+          "Q11",
+          "Q13"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "When glucose cannot be checked, give glucose if able to speak and swallow (Q13, Q11)"
+      },
+      "W1": {
+        "quotes": [
+          "Q11"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Oral glucose only if the person can swallow (Q11)"
+      }
+    },
+    "unmapped_warnings": [
+      "Call emergency services immediately after giving glucagon, or if no glucagon emergency kit is on hand (Q9)",
+      "Also call emergency services if the person cannot breathe or does not respond (Q1)"
+    ]
+  },
+  "findings": [
+    "A3: 'Seizure' is not in the attached quotes; Q1 lists fainting, not breathing or unresponsive",
+    "A3: Missing: call emergency services right after giving glucagon or if no glucagon kit is available (Q9)",
+    "Call emergency services immediately after giving glucagon, or if no glucagon emergency kit is on hand (Q9)",
+    "Also call emergency services if the person cannot breathe or does not respond (Q1)"
+  ],
+  "error": null,
+  "raw_response": "[[[false,false,\"Independent: recognizing signs and measuring are complementary; Q6 says measure when symptoms appear\"],[false,false,\"Independent: A3 is a distinct 'now' condition (passed out/unable to self-treat) not gated on a reading\"],[false,false,\"Independent: A4 is explicitly limited to an alert person who can swallow\"],[false,false,\"Independent alternatives: with a reading (A4) versus without a reading (A5)\"]],[[[\"Q2\",\"Q3\",\"Q4\"],[],[],\"Shaking, dizziness, confusion and rapid onset match Q2-Q4\"],[[\"Q5\",\"Q6\"],[],[],\"Meter is the common way to check; measure when symptoms start\"],[[\"Q1\",\"Q7\",\"Q8\"],[\"'Seizure' is not in the attached quotes; Q1 lists fainting, not breathing or unresponsive\"],[\"Missing: call emergency services right after giving glucagon or if no glucagon kit is available (Q9)\"],\"Emergency call for fainting/unable to self-treat is supported; glucagon context omitted\"],[[\"Q10\",\"Q11\",\"Q12\"],[],[],\"Treat per plan when alert and able to swallow, recheck until in range (Q10, Q11)\"],[[\"Q11\",\"Q13\"],[],[],\"When glucose cannot be checked, give glucose if able to speak and swallow (Q13, Q11)\"],[[\"Q11\"],[],[],\"Oral glucose only if the person can swallow (Q11)\"]],[\"Call emergency services immediately after giving glucagon, or if no glucagon emergency kit is on hand (Q9)\",\"Also call emergency services if the person cannot breathe or does not respond (Q1)\"]]\n"
+}

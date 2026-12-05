@@ -1,0 +1,883 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<issues format="6" by="lint 8.13.2" type="baseline" client="gradle" dependencies="false" name="AGP (8.13.2)" variant="all" version="8.13.2">
+
+    <issue
+        id="ApplySharedPref"
+        message="Consider using `apply()` instead; `commit` writes its data to persistent storage immediately, whereas `apply` will handle it in the background"
+        errorLine1="                app.getSharedPreferences(name, Context.MODE_PRIVATE).edit().clear().commit()"
+        errorLine2="                                                                                    ~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/security/AppLock.kt"
+            line="135"
+            column="85"/>
+    </issue>
+
+    <issue
+        id="ApplySharedPref"
+        message="Consider using `apply()` instead; `commit` writes its data to persistent storage immediately, whereas `apply` will handle it in the background"
+        errorLine1="        prefs(c).edit().putLong(&quot;wiped_at&quot;, System.currentTimeMillis()).commit()"
+        errorLine2="                                                                        ~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/security/AppLock.kt"
+            line="142"
+            column="73"/>
+    </issue>
+
+    <issue
+        id="ApplySharedPref"
+        message="Consider using `apply()` instead; `commit` writes its data to persistent storage immediately, whereas `apply` will handle it in the background"
+        errorLine1="        prefs(c).edit().putBoolean(&quot;open_once&quot;, true).commit()"
+        errorLine2="                                                      ~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/security/AppLock.kt"
+            line="151"
+            column="55"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 31 (current min is 29): `android.Manifest.permission#BLUETOOTH_CONNECT`"
+        errorLine1="            Manifest.permission.BLUETOOTH_CONNECT, Manifest.permission.BLUETOOTH_SCAN,"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/device/DeviceManager.kt"
+            line="42"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 31 (current min is 29): `android.Manifest.permission#BLUETOOTH_SCAN`"
+        errorLine1="            Manifest.permission.BLUETOOTH_CONNECT, Manifest.permission.BLUETOOTH_SCAN,"
+        errorLine2="                                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/device/DeviceManager.kt"
+            line="42"
+            column="52"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 33 (current min is 29): `android.Manifest.permission#POST_NOTIFICATIONS`"
+        errorLine1="            Manifest.permission.POST_NOTIFICATIONS, &quot;android.permission.ACCESS_LOCAL_NETWORK&quot;,"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/device/DeviceManager.kt"
+            line="44"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 33 (current min is 29): `android.Manifest.permission#POST_NOTIFICATIONS`"
+        errorLine1="            Manifest.permission.POST_NOTIFICATIONS, Manifest.permission.READ_EXTERNAL_STORAGE,"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/device/DeviceManager.kt"
+            line="49"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 33 (current min is 29): `android.Manifest.permission#POST_NOTIFICATIONS`"
+        errorLine1="        &quot;org.kiwix.kiwixmobile&quot; to listOf(Manifest.permission.POST_NOTIFICATIONS),"
+        errorLine2="                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/device/DeviceManager.kt"
+            line="53"
+            column="43"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 33 (current min is 29): `android.Manifest.permission#POST_NOTIFICATIONS`"
+        errorLine1="        &quot;org.kiwix.kiwixmobile.standalone&quot; to listOf(Manifest.permission.POST_NOTIFICATIONS),"
+        errorLine2="                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/device/DeviceManager.kt"
+            line="55"
+            column="54"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 33 (current min is 29): `android.Manifest.permission#POST_NOTIFICATIONS`"
+        errorLine1="        FDROID to listOf(Manifest.permission.POST_NOTIFICATIONS),"
+        errorLine2="                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/device/DeviceManager.kt"
+            line="57"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 33 (current min is 29): `android.Manifest.permission#POST_NOTIFICATIONS`"
+        errorLine1="        Manifest.permission.POST_NOTIFICATIONS, &quot;android.permission.ACCESS_LOCAL_NETWORK&quot;,"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/device/DeviceManager.kt"
+            line="62"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="OldTargetApi"
+        message="Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the `android.os.Build.VERSION_CODES` javadoc for details."
+        errorLine1="        targetSdk = 35"
+        errorLine2="        ~~~~~~~~~~~~~~">
+        <location
+            file="build.gradle.kts"
+            line="41"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="TrustAllX509TrustManager"
+        message="`checkClientTrusted` is empty, which could cause insecure network traffic due to trusting arbitrary TLS/SSL certificates presented by peers">
+        <location
+            file="$GRADLE_USER_HOME/caches/modules-2/files-2.1/org.bouncycastle/bcpkix-jdk15to18/1.72/32faf4d74dbc333fb3a7a6c80c30417cf888fc7a/bcpkix-jdk15to18-1.72.jar"/>
+    </issue>
+
+    <issue
+        id="TrustAllX509TrustManager"
+        message="`checkClientTrusted` is empty, which could cause insecure network traffic due to trusting arbitrary TLS/SSL certificates presented by peers">
+        <location
+            file="$GRADLE_USER_HOME/caches/modules-2/files-2.1/org.bouncycastle/bcpkix-jdk15to18/1.72/32faf4d74dbc333fb3a7a6c80c30417cf888fc7a/bcpkix-jdk15to18-1.72.jar"/>
+    </issue>
+
+    <issue
+        id="TrustAllX509TrustManager"
+        message="`checkServerTrusted` is empty, which could cause insecure network traffic due to trusting arbitrary TLS/SSL certificates presented by peers">
+        <location
+            file="$GRADLE_USER_HOME/caches/modules-2/files-2.1/org.bouncycastle/bcpkix-jdk15to18/1.72/32faf4d74dbc333fb3a7a6c80c30417cf888fc7a/bcpkix-jdk15to18-1.72.jar"/>
+    </issue>
+
+    <issue
+        id="Recycle"
+        message="This `Cursor` should be freed up after use with `#close()`"
+        errorLine1="            resolver.query(uri, null, null, null, null)?.use { c ->"
+        errorLine2="                     ~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/data/LibraryStore.kt"
+            line="180"
+            column="22"/>
+    </issue>
+
+    <issue
+        id="Recycle"
+        message="This `Cursor` should be freed up after use with `#close()`"
+        errorLine1="    private fun indexedBundles(): List&lt;IndexedBundle> = helper.readableDatabase.rawQuery("
+        errorLine2="                                                                                ~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/data/LibraryStore.kt"
+            line="233"
+            column="81"/>
+    </issue>
+
+    <issue
+        id="Recycle"
+        message="This `Cursor` should be freed up after use with `#close()`"
+        errorLine1="        helper.readableDatabase.rawQuery("
+        errorLine2="                                ~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/data/LibraryStore.kt"
+            line="435"
+            column="33"/>
+    </issue>
+
+    <issue
+        id="Recycle"
+        message="This `Cursor` should be freed up after use with `#close()`"
+        errorLine1="                db.rawQuery("
+        errorLine2="                   ~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/data/LibraryStore.kt"
+            line="486"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="Recycle"
+        message="This `Cursor` should be freed up after use with `#close()`"
+        errorLine1="        helper.readableDatabase.rawQuery("
+        errorLine2="                                ~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/data/LibraryStore.kt"
+            line="508"
+            column="33"/>
+    </issue>
+
+    <issue
+        id="Recycle"
+        message="This `Cursor` should be freed up after use with `#close()`"
+        errorLine1="            helper.readableDatabase.rawQuery(sql, arrayOf(match)).use { c ->"
+        errorLine2="                                    ~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/data/LibraryStore.kt"
+            line="525"
+            column="37"/>
+    </issue>
+
+    <issue
+        id="Recycle"
+        message="This `Cursor` should be freed up after use with `#close()`"
+        errorLine1="            helper.readableDatabase.rawQuery("
+        errorLine2="                                    ~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/data/LibraryStore.kt"
+            line="547"
+            column="37"/>
+    </issue>
+
+    <issue
+        id="Recycle"
+        message="This `Cursor` should be freed up after use with `#close()`"
+        errorLine1="        helper.readableDatabase.rawQuery("
+        errorLine2="                                ~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/data/LibraryStore.kt"
+            line="554"
+            column="33"/>
+    </issue>
+
+    <issue
+        id="Recycle"
+        message="This `Cursor` should be freed up after use with `#close()`"
+        errorLine1="        return db.rawQuery(sql, null).use { c -> buildSet { while (c.moveToNext()) add(c.getLong(0)) } }"
+        errorLine2="                  ~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/data/LibraryStore.kt"
+            line="589"
+            column="19"/>
+    </issue>
+
+    <issue
+        id="Recycle"
+        message="This `Cursor` should be freed up after use with `#close()`"
+        errorLine1="        helper.readableDatabase.rawQuery("
+        errorLine2="                                ~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/data/LibraryStore.kt"
+            line="593"
+            column="33"/>
+    </issue>
+
+    <issue
+        id="Recycle"
+        message="This `Cursor` should be freed up after use with `#close()`"
+        errorLine1="        helper.readableDatabase.rawQuery("
+        errorLine2="                                ~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/data/LibraryStore.kt"
+            line="662"
+            column="33"/>
+    </issue>
+
+    <issue
+        id="Recycle"
+        message="This `OutputStream` should be freed up after use with `#close()`"
+        errorLine1="            app.contentResolver.openOutputStream(uri)!!.use { out -> src.inputStream().use { AtakPackage.repack(it, out) } }"
+        errorLine2="                                ~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/link/LinkClient.kt"
+            line="87"
+            column="33"/>
+    </issue>
+
+    <issue
+        id="Recycle"
+        message="This `Cursor` should be freed up after use with `#close()`"
+        errorLine1="                resolver.query(uri, null, null, null, null)?.use { c ->"
+        errorLine2="                         ~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/ai/LocalAi.kt"
+            line="116"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="Recycle"
+        message="This `InputStream` should be freed up after use with `#close()`"
+        errorLine1="                val input = resolver.openInputStream(uri) ?: return@withLock &quot;Could not open the selected file.&quot;"
+        errorLine2="                                     ~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/ai/LocalAi.kt"
+            line="137"
+            column="38"/>
+    </issue>
+
+    <issue
+        id="Recycle"
+        message="This `Cursor` should be freed up after use with `#close()`"
+        errorLine1="        helper.readableDatabase.rawQuery("
+        errorLine2="                                ~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/mesh/MeshInbox.kt"
+            line="61"
+            column="33"/>
+    </issue>
+
+    <issue
+        id="Recycle"
+        message="This `Cursor` should be freed up after use with `#close()`"
+        errorLine1="                resolver.query(uri, null, null, null, null)?.use { c ->"
+        errorLine2="                         ~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/kiwix/ZimLibrary.kt"
+            line="123"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="Recycle"
+        message="This `InputStream` should be freed up after use with `#close()`"
+        errorLine1="                val input = resolver.openInputStream(uri) ?: return@withLock &quot;Could not open the selected file.&quot;"
+        errorLine2="                                     ~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/kiwix/ZimLibrary.kt"
+            line="153"
+            column="38"/>
+    </issue>
+
+    <issue
+        id="StaticFieldLeak"
+        message="Do not place Android context classes in static fields (static reference to `AskSession` which has field `app` pointing to `Context`); this is a memory leak"
+        errorLine1="        @Volatile private var inst: AskSession? = null"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/ai/AskSession.kt"
+            line="173"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="StaticFieldLeak"
+        message="Do not place Android context classes in static fields (static reference to `LibraryStore` which has field `app` pointing to `Context`); this is a memory leak"
+        errorLine1="        @Volatile"
+        errorLine2="        ^">
+        <location
+            file="src/main/java/com/bastion/terminal/data/LibraryStore.kt"
+            line="679"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="StaticFieldLeak"
+        message="Do not place Android context classes in static fields (static reference to `LinkClient` which has field `app` pointing to `Context`); this is a memory leak"
+        errorLine1="        @Volatile private var inst: LinkClient? = null"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/link/LinkClient.kt"
+            line="135"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="StaticFieldLeak"
+        message="Do not place Android context classes in static fields (static reference to `LocalAi` which has field `app` pointing to `Context`); this is a memory leak"
+        errorLine1="        @Volatile"
+        errorLine2="        ^">
+        <location
+            file="src/main/java/com/bastion/terminal/ai/LocalAi.kt"
+            line="221"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="StaticFieldLeak"
+        message="Do not place Android context classes in static fields (static reference to `LocationSource` which has field `app` pointing to `Context`); this is a memory leak"
+        errorLine1="        @Volatile private var inst: LocationSource? = null"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/nav/LocationSource.kt"
+            line="62"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="StaticFieldLeak"
+        message="Do not place Android context classes in static fields (static reference to `MapPacks` which has field `app` pointing to `Context`); this is a memory leak"
+        errorLine1="        @Volatile private var inst: MapPacks? = null"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/map/MapPack.kt"
+            line="465"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="StaticFieldLeak"
+        message="Do not place Android context classes in static fields (static reference to `RouteSession` which has field `app` pointing to `Context`); this is a memory leak"
+        errorLine1="        @Volatile private var inst: RouteSession? = null"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/ui/RouteSession.kt"
+            line="228"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="StaticFieldLeak"
+        message="Do not place Android context classes in static fields (static reference to `ZimLibrary` which has field `app` pointing to `Context`); this is a memory leak"
+        errorLine1="        @Volatile private var inst: ZimLibrary? = null"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/kiwix/ZimLibrary.kt"
+            line="460"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="AutoboxingStateCreation"
+        message="Prefer `mutableIntStateOf` instead of `mutableStateOf`"
+        errorLine1="    var depth by mutableStateOf(0); private set   // history size, observable"
+        errorLine2="                 ~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/guide/FlowSession.kt"
+            line="69"
+            column="18"/>
+    </issue>
+
+    <issue
+        id="AutoboxingStateCreation"
+        message="Prefer `mutableDoubleStateOf` instead of `mutableStateOf`"
+        errorLine1="    var cx by rememberSaveable { mutableStateOf(home.first) }"
+        errorLine2="                                 ~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/ui/MapScreen.kt"
+            line="268"
+            column="34"/>
+    </issue>
+
+    <issue
+        id="AutoboxingStateCreation"
+        message="Prefer `mutableDoubleStateOf` instead of `mutableStateOf`"
+        errorLine1="    var cy by rememberSaveable { mutableStateOf(home.second) }"
+        errorLine2="                                 ~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/ui/MapScreen.kt"
+            line="269"
+            column="34"/>
+    </issue>
+
+    <issue
+        id="AutoboxingStateCreation"
+        message="Prefer `mutableIntStateOf` instead of `mutableStateOf`"
+        errorLine1="    var chosen by mutableStateOf(0)"
+        errorLine2="                  ~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/ui/RouteSession.kt"
+            line="43"
+            column="19"/>
+    </issue>
+
+    <issue
+        id="AutoboxingStateCreation"
+        message="Prefer `mutableIntStateOf` instead of `mutableStateOf`"
+        errorLine1="    var planned by mutableStateOf(0); private set"
+        errorLine2="                   ~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/ui/RouteSession.kt"
+            line="53"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="UsableSpace"
+        message="Consider also using `StorageManager#getAllocatableBytes` and `allocateBytes` which will consider clearable cached data"
+        errorLine1="            val free = modelDir().usableSpace"
+        errorLine2="                                  ~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/ai/LocalAi.kt"
+            line="129"
+            column="35"/>
+    </issue>
+
+    <issue
+        id="UsableSpace"
+        message="Consider also using `StorageManager#getAllocatableBytes` and `allocateBytes` which will consider clearable cached data"
+        errorLine1="                if (it > dir.usableSpace - SPACE_MARGIN) {"
+        errorLine2="                             ~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/kiwix/ZimLibrary.kt"
+            line="139"
+            column="30"/>
+    </issue>
+
+    <issue
+        id="UsableSpace"
+        message="Consider also using `StorageManager#getAllocatableBytes` and `allocateBytes` which will consider clearable cached data"
+        errorLine1="                        &quot;${dir.usableSpace / 1_000_000} MB free. $hint&quot;"
+        errorLine2="                               ~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/kiwix/ZimLibrary.kt"
+            line="143"
+            column="32"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        p.edit().putString(&quot;salt&quot;, Base64.encodeToString(s, Base64.NO_WRAP)).apply()"
+        errorLine2="        ~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/security/AppLock.kt"
+            line="53"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        prefs(c).edit().putString(&quot;app&quot;, hash(pin, salt(c))).apply()"
+        errorLine2="        ~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/security/AppLock.kt"
+            line="60"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        prefs(c).edit().putString(&quot;wipe&quot;, h).apply()"
+        errorLine2="        ~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/security/AppLock.kt"
+            line="68"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        prefs(c).edit().clear().apply()"
+        errorLine2="        ~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/security/AppLock.kt"
+            line="73"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="    fun clearWipePin(c: Context) = prefs(c).edit().remove(&quot;wipe&quot;).apply()"
+        errorLine2="                                   ~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/security/AppLock.kt"
+            line="82"
+            column="36"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="                app.getSharedPreferences(name, Context.MODE_PRIVATE).edit().clear().commit()"
+        errorLine2="                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/security/AppLock.kt"
+            line="135"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        prefs(c).edit().putLong(&quot;wiped_at&quot;, System.currentTimeMillis()).commit()"
+        errorLine2="        ~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/security/AppLock.kt"
+            line="142"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        prefs(c).edit().putBoolean(&quot;open_once&quot;, true).commit()"
+        errorLine2="        ~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/security/AppLock.kt"
+            line="151"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="            p.edit().remove(&quot;open_once&quot;).apply()"
+        errorLine2="            ~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/security/AppLock.kt"
+            line="163"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        prefs.edit().putStringSet(KEY, sorted.toSet()).apply()"
+        errorLine2="        ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/mesh/ApprovedRadios.kt"
+            line="47"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="            context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().putBoolean(&quot;always_on&quot;, on).apply()"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/BastionService.kt"
+            line="92"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="    fun set(c: Context, on: Boolean) = prefs(c).edit().putBoolean(&quot;kiosk&quot;, on).apply()"
+        errorLine2="                                       ~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/ui/DeviceCard.kt"
+            line="32"
+            column="40"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `String.toUri` instead?"
+        errorLine1="            Intent(Intent.ACTION_SENDTO, Uri.parse(&quot;smsto:&quot;)),"
+        errorLine2="                                         ~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/device/DeviceManager.kt"
+            line="144"
+            column="42"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="            hiddenPrefs(c).edit().putStringSet(&quot;hidden&quot;, hidden).apply()"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/device/DeviceManager.kt"
+            line="166"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        hiddenPrefs(c).edit().putStringSet(&quot;hidden&quot;, hidden).apply()"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/device/DeviceManager.kt"
+            line="245"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        hiddenPrefs(c).edit().putStringSet(&quot;hidden&quot;, HashSet(hiddenApps(c)).apply { remove(pkg) }).apply()"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/device/DeviceManager.kt"
+            line="291"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        addedPrefs(c).edit().putStringSet(&quot;added&quot;, HashSet(addedApps(c)).apply { remove(pkg) }).apply()"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/device/DeviceManager.kt"
+            line="298"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        hiddenPrefs(c).edit().remove(&quot;hidden&quot;).apply()"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/device/DeviceManager.kt"
+            line="310"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SQLiteDatabase.transaction` instead?"
+        errorLine1="        db.beginTransaction()"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/data/LibraryStore.kt"
+            line="405"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SQLiteDatabase.transaction` instead?"
+        errorLine1="        db.beginTransaction()"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/data/LibraryStore.kt"
+            line="632"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="            .also { p.edit().putString(&quot;uid&quot;, it).apply() }"
+        errorLine2="                    ~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/link/LinkClient.kt"
+            line="127"
+            column="21"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        prefs.edit().putString(&quot;backend&quot;, b.name).apply()"
+        errorLine2="        ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/ai/LocalAi.kt"
+            line="48"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        prefs.edit().apply { if (name == null) remove(&quot;model&quot;) else putString(&quot;model&quot;, name) }.apply()"
+        errorLine2="        ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/ai/LocalAi.kt"
+            line="75"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        if (prefs.getString(&quot;model&quot;, null) == name) prefs.edit().remove(&quot;model&quot;).apply()"
+        errorLine2="                                                    ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/ai/LocalAi.kt"
+            line="83"
+            column="53"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        prefs.edit().putBoolean(ASKED, true).apply()"
+        errorLine2="        ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/ui/LocationAsk.kt"
+            line="71"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="                            prefs.edit().putBoolean(&quot;layer_$id&quot;, v).apply()"
+        errorLine2="                            ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/ui/MapScreen.kt"
+            line="816"
+            column="29"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().putBoolean(KEY_PUBLIC, on).apply()"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/mesh/MeshAutoResponder.kt"
+            line="111"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().putBoolean(KEY_ENABLED, on).apply()"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/mesh/MeshAutoResponder.kt"
+            line="129"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="            seen.edit().putLong(&quot;id&quot;, max).apply()"
+        errorLine2="            ~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/mesh/MeshInbox.kt"
+            line="83"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        prefs.edit().putString(&quot;pins&quot;, a.toString()).apply()"
+        errorLine2="        ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/map/Pins.kt"
+            line="37"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        prefs(activity).edit().putString(&quot;screen&quot;, mode.name).apply()"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/ui/ScreenTurn.kt"
+            line="44"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `String.toUri` instead?"
+        errorLine1="        Intent(Intent.ACTION_VIEW, Uri.parse(&quot;market://details?id=$pkg&quot;)),"
+        errorLine2="                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/ui/SetupGuide.kt"
+            line="140"
+            column="36"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        prefs(c).edit().putString(&quot;theme&quot;, m.name).apply()"
+        errorLine2="        ~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/bastion/terminal/ui/Theme.kt"
+            line="125"
+            column="9"/>
+    </issue>
+
+</issues>

@@ -1,0 +1,301 @@
+{
+  "settings": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "family": "gpt",
+    "session": "Lane B sub-agent b01",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "553c67926e02e3584f7dff4e8dd12de1bc71456af9aced999f9e28cabcaf9b92",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Recognition and escalation can overlap."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "General and open-fracture transfer plans can overlap."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Movement restriction and transfer planning can coexist."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Movement restriction does not delay lifesaving support."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Bleeding and wound protection precede splint application."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": false,
+        "reversed": true,
+        "reason": "Clothing and jewelry preparation must precede splint application."
+      },
+      "A7>A8": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Clothing adjustment and circulation assessment are compatible."
+      },
+      "A8>A9": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Circulation check and material collection can overlap."
+      },
+      "A9>A10": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Splint selection precedes padding."
+      },
+      "A10>A11": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Alignment precaution and padding can occur in either order."
+      },
+      "A11>A12": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Position is established before fixation."
+      },
+      "A12>A13": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "This recheck tests the applied splint."
+      },
+      "A13>A14": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "An immediate splint recheck can occur before sling placement."
+      },
+      "A14>A15": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Ongoing checks follow stabilization."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A2": {
+        "quotes": [
+          "Q16",
+          "Q19"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A3": {
+        "quotes": [
+          "Q10",
+          "Q20"
+        ],
+        "missing_conditions": [
+          "Q10 also allows an orthopaedic unit."
+        ],
+        "missing_warnings": [],
+        "reason": "Transfer destination is narrower than the source."
+      },
+      "A4": {
+        "quotes": [
+          "Q21"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A5": {
+        "quotes": [
+          "Q2",
+          "Q8"
+        ],
+        "missing_conditions": [
+          "Q2 calls for assessment and continued monitoring for lifesaving needs."
+        ],
+        "missing_warnings": [],
+        "reason": "Readiness alone omits ongoing assessment."
+      },
+      "A6": {
+        "quotes": [
+          "Q16",
+          "Q17"
+        ],
+        "missing_conditions": [
+          "Q16 qualifies application by circumstances permitting."
+        ],
+        "missing_warnings": [
+          "Q17 makes unsafe-scene movement a separate reason",
+          "the unconditional line does not reconcile that urgency."
+        ],
+        "reason": "The pre-movement rule is categorical."
+      },
+      "A7": {
+        "quotes": [
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A8": {
+        "quotes": [
+          "Q4",
+          "Q5"
+        ],
+        "missing_conditions": [
+          "Q5 distal pulse check before splinting is missing."
+        ],
+        "missing_warnings": [],
+        "reason": "The listed checks do not cover pulse."
+      },
+      "A9": {
+        "quotes": [
+          "Q5",
+          "Q6"
+        ],
+        "missing_conditions": [
+          "Q6 qualifies immobilization by the uninjured leg as partial."
+        ],
+        "missing_warnings": [],
+        "reason": "Improvised fallback is slightly overstated."
+      },
+      "A10": {
+        "quotes": [
+          "Q7"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A11": {
+        "quotes": [
+          "Q8",
+          "Q9"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [
+          "Q8 gives a general no-straightening precaution",
+          "the pulse condition only supports Q9."
+        ],
+        "reason": "The wording can imply permission when the pulse is poor."
+      },
+      "A12": {
+        "quotes": [
+          "Q5",
+          "Q11",
+          "Q12"
+        ],
+        "missing_conditions": [
+          "Q5 specifies square knots",
+          "Q11 calls for extension beyond the adjacent joints if possible."
+        ],
+        "missing_warnings": [],
+        "reason": "Two application details are absent."
+      },
+      "A13": {
+        "quotes": [
+          "Q5",
+          "Q13",
+          "Q14"
+        ],
+        "missing_conditions": [
+          "Q5 and Q14 specify distal pulse, skin color and temperature on reassessment."
+        ],
+        "missing_warnings": [],
+        "reason": "Generic circulation recheck omits explicit checks."
+      },
+      "A14": {
+        "quotes": [
+          "Q15"
+        ],
+        "missing_conditions": [
+          "Q15 places sling support pressure on the uninjured side."
+        ],
+        "missing_warnings": [],
+        "reason": "Sling positioning is incomplete."
+      },
+      "A15": {
+        "quotes": [
+          "Q2",
+          "Q13"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "W1": {
+        "quotes": [
+          "Q20"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "W2": {
+        "quotes": [
+          "Q21"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "W3": {
+        "quotes": [
+          "Q18"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "W4": {
+        "quotes": [
+          "Q22"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "W5": {
+        "quotes": [
+          "Q13"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      }
+    },
+    "unmapped_warnings": []
+  },
+  "findings": [
+    "A3: Q10 also allows an orthopaedic unit.",
+    "A5: Q2 calls for assessment and continued monitoring for lifesaving needs.",
+    "A6: Q16 qualifies application by circumstances permitting.",
+    "A6: Q17 makes unsafe-scene movement a separate reason",
+    "A6: the unconditional line does not reconcile that urgency.",
+    "A8: Q5 distal pulse check before splinting is missing.",
+    "A9: Q6 qualifies immobilization by the uninjured leg as partial.",
+    "A11: Q8 gives a general no-straightening precaution",
+    "A11: the pulse condition only supports Q9.",
+    "A12: Q5 specifies square knots",
+    "A12: Q11 calls for extension beyond the adjacent joints if possible.",
+    "A13: Q5 and Q14 specify distal pulse, skin color and temperature on reassessment.",
+    "A14: Q15 places sling support pressure on the uninjured side."
+  ],
+  "error": null,
+  "raw_response": "[\r\n  [\r\n    [\r\n      false,\r\n      false,\r\n      \"Recognition and escalation can overlap.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"General and open-fracture transfer plans can overlap.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Movement restriction and transfer planning can coexist.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Movement restriction does not delay lifesaving support.\"\r\n    ],\r\n    [\r\n      true,\r\n      false,\r\n      \"Bleeding and wound protection precede splint application.\"\r\n    ],\r\n    [\r\n      false,\r\n      true,\r\n      \"Clothing and jewelry preparation must precede splint application.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Clothing adjustment and circulation assessment are compatible.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Circulation check and material collection can overlap.\"\r\n    ],\r\n    [\r\n      true,\r\n      false,\r\n      \"Splint selection precedes padding.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Alignment precaution and padding can occur in either order.\"\r\n    ],\r\n    [\r\n      true,\r\n      false,\r\n      \"Position is established before fixation.\"\r\n    ],\r\n    [\r\n      true,\r\n      false,\r\n      \"This recheck tests the applied splint.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"An immediate splint recheck can occur before sling placement.\"\r\n    ],\r\n    [\r\n      true,\r\n      false,\r\n      \"Ongoing checks follow stabilization.\"\r\n    ]\r\n  ],\r\n  [\r\n    [\r\n      [\r\n        \"Q1\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q16\",\r\n        \"Q19\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q10\",\r\n        \"Q20\"\r\n      ],\r\n      [\r\n        \"Q10 also allows an orthopaedic unit.\"\r\n      ],\r\n      [],\r\n      \"Transfer destination is narrower than the source.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q21\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q2\",\r\n        \"Q8\"\r\n      ],\r\n      [\r\n        \"Q2 calls for assessment and continued monitoring for lifesaving needs.\"\r\n      ],\r\n      [],\r\n      \"Readiness alone omits ongoing assessment.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q16\",\r\n        \"Q17\"\r\n      ],\r\n      [\r\n        \"Q16 qualifies application by circumstances permitting.\"\r\n      ],\r\n      [\r\n        \"Q17 makes unsafe-scene movement a separate reason\",\r\n        \"the unconditional line does not reconcile that urgency.\"\r\n      ],\r\n      \"The pre-movement rule is categorical.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q3\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q4\",\r\n        \"Q5\"\r\n      ],\r\n      [\r\n        \"Q5 distal pulse check before splinting is missing.\"\r\n      ],\r\n      [],\r\n      \"The listed checks do not cover pulse.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q5\",\r\n        \"Q6\"\r\n      ],\r\n      [\r\n        \"Q6 qualifies immobilization by the uninjured leg as partial.\"\r\n      ],\r\n      [],\r\n      \"Improvised fallback is slightly overstated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q7\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q8\",\r\n        \"Q9\"\r\n      ],\r\n      [],\r\n      [\r\n        \"Q8 gives a general no-straightening precaution\",\r\n        \"the pulse condition only supports Q9.\"\r\n      ],\r\n      \"The wording can imply permission when the pulse is poor.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q5\",\r\n        \"Q11\",\r\n        \"Q12\"\r\n      ],\r\n      [\r\n        \"Q5 specifies square knots\",\r\n        \"Q11 calls for extension beyond the adjacent joints if possible.\"\r\n      ],\r\n      [],\r\n      \"Two application details are absent.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q5\",\r\n        \"Q13\",\r\n        \"Q14\"\r\n      ],\r\n      [\r\n        \"Q5 and Q14 specify distal pulse, skin color and temperature on reassessment.\"\r\n      ],\r\n      [],\r\n      \"Generic circulation recheck omits explicit checks.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q15\"\r\n      ],\r\n      [\r\n        \"Q15 places sling support pressure on the uninjured side.\"\r\n      ],\r\n      [],\r\n      \"Sling positioning is incomplete.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q2\",\r\n        \"Q13\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q20\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q21\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q18\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q22\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q13\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ]\r\n  ],\r\n  []\r\n]\r\n"
+}

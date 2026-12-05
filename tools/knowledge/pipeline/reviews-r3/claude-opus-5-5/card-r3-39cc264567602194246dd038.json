@@ -1,0 +1,85 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "ec26dfb06a37ea213f2410d4d13405409ded60e99c1b955a74017c920378bbe5",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "f1c828966748435444e474c96a345a19e64c9cf8c57ad59e51897d3364a37840",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent: the stairs rule is how to make the A1 exit in a high-rise"
+      },
+      "A2>A3": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Close-door-and-call (Q5) is only the fallback after exit by stairs fails"
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Advance planning is independent of in-fire steps"
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q4",
+          "Q8"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Leave, close door, go to meeting place, call: matches Q4, Q8"
+      },
+      "A2": {
+        "quotes": [
+          "Q7"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Stairs; elevator only if fire department directs (Q7)"
+      },
+      "A3": {
+        "quotes": [
+          "Q6"
+        ],
+        "missing_conditions": [
+          "Missing condition: only if you cannot get out because of fire or smoke, or have a disability (Q5)"
+        ],
+        "missing_warnings": [],
+        "reason": "Unconditional stay-and-call conflicts with A1 get out"
+      },
+      "A4": {
+        "quotes": [
+          "Q1",
+          "Q2",
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Two ways out, outdoor meeting place, practice (Q1-Q3); twice-a-year frequency omitted, not unsafe"
+      },
+      "W1": {
+        "quotes": [
+          "Q8"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Stay outside, tell fire department about anyone trapped (Q8)"
+      }
+    },
+    "unmapped_warnings": []
+  },
+  "findings": [
+    "A3: Missing condition: only if you cannot get out because of fire or smoke, or have a disability (Q5)"
+  ],
+  "error": null,
+  "raw_response": "[[[false,false,\"Independent: the stairs rule is how to make the A1 exit in a high-rise\"],[true,false,\"Close-door-and-call (Q5) is only the fallback after exit by stairs fails\"],[false,false,\"Advance planning is independent of in-fire steps\"]],[[[\"Q4\",\"Q8\"],[],[],\"Leave, close door, go to meeting place, call: matches Q4, Q8\"],[[\"Q7\"],[],[],\"Stairs; elevator only if fire department directs (Q7)\"],[[\"Q6\"],[\"Missing condition: only if you cannot get out because of fire or smoke, or have a disability (Q5)\"],[],\"Unconditional stay-and-call conflicts with A1 get out\"],[[\"Q1\",\"Q2\",\"Q3\"],[],[],\"Two ways out, outdoor meeting place, practice (Q1-Q3); twice-a-year frequency omitted, not unsafe\"],[[\"Q8\"],[],[],\"Stay outside, tell fire department about anyone trapped (Q8)\"]],[]]\n"
+}

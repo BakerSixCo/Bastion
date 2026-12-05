@@ -1,0 +1,198 @@
+{
+  "settings": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "family": "gpt",
+    "session": "Lane B sub-agent b01",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "21f25f18dd25bd8f0be14794db0a42e7db3ff520af7e8f9d49996091855398c8",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Site hazards should be checked before committing to construction."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Material gathering precedes construction in Q5."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "The support must be established before securing the ridgepole."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "The ridgepole must be secured before loading it with ribs."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "The ribs support the lattice."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "The lattice retains outer insulation."
+      },
+      "A7>A8": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Inside and outside insulation can be installed independently once the structure is sound."
+      },
+      "A8>A9": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Interior bedding and entrance closure can be prepared in either order."
+      },
+      "A9>A10": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Entrance closure and outer debris retention are independent."
+      },
+      "A10>A11": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Closing commentary introduces no physical dependency."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q2",
+          "Q3"
+        ],
+        "missing_conditions": [
+          "Q2 includes checking high-water marks."
+        ],
+        "missing_warnings": [],
+        "reason": "A concrete warning sign of flood exposure is omitted."
+      },
+      "A2": {
+        "quotes": [
+          "Q5"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A3": {
+        "quotes": [
+          "Q12"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A4": {
+        "quotes": [
+          "Q13"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A5": {
+        "quotes": [
+          "Q14"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A6": {
+        "quotes": [
+          "Q15"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A7": {
+        "quotes": [
+          "Q16"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A8": {
+        "quotes": [
+          "Q17"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A9": {
+        "quotes": [
+          "Q18"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A10": {
+        "quotes": [
+          "Q19"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A11": {
+        "quotes": [
+          "Q11"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "W1": {
+        "quotes": [
+          "Q4",
+          "Q6"
+        ],
+        "missing_conditions": [
+          "Q4 includes selecting a site that minimizes construction effort."
+        ],
+        "missing_warnings": [],
+        "reason": "Early timing does not capture the site-effort criterion."
+      },
+      "W2": {
+        "quotes": [
+          "Q7",
+          "Q17"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "W3": {
+        "quotes": [
+          "Q10"
+        ],
+        "missing_conditions": [
+          "Q10 is an isolated-person signaling instruction that directs radio contact to the parent unit."
+        ],
+        "missing_warnings": [],
+        "reason": "The radio instruction is broadened beyond its stated setting."
+      }
+    },
+    "unmapped_warnings": []
+  },
+  "findings": [
+    "A1: Q2 includes checking high-water marks.",
+    "W1: Q4 includes selecting a site that minimizes construction effort.",
+    "W3: Q10 is an isolated-person signaling instruction that directs radio contact to the parent unit."
+  ],
+  "error": null,
+  "raw_response": "[\r\n  [\r\n    [\r\n      true,\r\n      false,\r\n      \"Site hazards should be checked before committing to construction.\"\r\n    ],\r\n    [\r\n      true,\r\n      false,\r\n      \"Material gathering precedes construction in Q5.\"\r\n    ],\r\n    [\r\n      true,\r\n      false,\r\n      \"The support must be established before securing the ridgepole.\"\r\n    ],\r\n    [\r\n      true,\r\n      false,\r\n      \"The ridgepole must be secured before loading it with ribs.\"\r\n    ],\r\n    [\r\n      true,\r\n      false,\r\n      \"The ribs support the lattice.\"\r\n    ],\r\n    [\r\n      true,\r\n      false,\r\n      \"The lattice retains outer insulation.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Inside and outside insulation can be installed independently once the structure is sound.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Interior bedding and entrance closure can be prepared in either order.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Entrance closure and outer debris retention are independent.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Closing commentary introduces no physical dependency.\"\r\n    ]\r\n  ],\r\n  [\r\n    [\r\n      [\r\n        \"Q1\",\r\n        \"Q2\",\r\n        \"Q3\"\r\n      ],\r\n      [\r\n        \"Q2 includes checking high-water marks.\"\r\n      ],\r\n      [],\r\n      \"A concrete warning sign of flood exposure is omitted.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q5\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q12\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q13\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q14\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q15\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q16\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q17\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q18\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q19\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q11\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q4\",\r\n        \"Q6\"\r\n      ],\r\n      [\r\n        \"Q4 includes selecting a site that minimizes construction effort.\"\r\n      ],\r\n      [],\r\n      \"Early timing does not capture the site-effort criterion.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q7\",\r\n        \"Q17\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q10\"\r\n      ],\r\n      [\r\n        \"Q10 is an isolated-person signaling instruction that directs radio contact to the parent unit.\"\r\n      ],\r\n      [],\r\n      \"The radio instruction is broadened beyond its stated setting.\"\r\n    ]\r\n  ],\r\n  []\r\n]\r\n"
+}

@@ -1,0 +1,86 @@
+pdf_file,physical_page,table,row_id,row_label,column_header,cell_text,x_min_pt,y_min_pt,x_max_pt,y_max_pt,box_kind,status
+JTS-CPG-Airway_Management_in_Trauma_28_Jan_2026_ID39.pdf,28,Trauma Airway Management,title,,Table title,Trauma Airway Management,239.286,130.010,372.383,139.344,glyph,header
+JTS-CPG-Airway_Management_in_Trauma_28_Jan_2026_ID39.pdf,28,Trauma Airway Management,assessment-header,Airway Assessment,Section heading,Airway Assessment,261.841,148.490,349.883,157.812,glyph,header
+JTS-CPG-Airway_Management_in_Trauma_28_Jan_2026_ID39.pdf,28,Trauma Airway Management,assessment,Airway Assessment,Merged guidance,"• All trauma airways are potentially high-risk. Anticipate a difficult airway.
+• Identify critical team members and verbalize role assignments.
+• Initiate pre-oxygenation (
+1,2).
+• Recall that the neutral position (“C-spine stabilization”) degrades the laryngoscopic view.",68.762,166.434,409.911,207.273,glyph,verified
+JTS-CPG-Airway_Management_in_Trauma_28_Jan_2026_ID39.pdf,28,Trauma Airway Management,rsi-header,Rapid Sequence Induction (RSI) and Intubation Pathway,Section heading,Rapid Sequence Induction (RSI) and Intubation Pathway,179.138,215.639,433.361,225.312,glyph,header
+JTS-CPG-Airway_Management_in_Trauma_28_Jan_2026_ID39.pdf,28,Trauma Airway Management,rsi-left,Rapid Sequence Induction (RSI) and Intubation Pathway,Left panel,"1. Confirm equipment availability and function
+Suction, oxygen source, self-inflating bag and
+mask, oral & nasal airways, ETT with stylet and/or
+bougie, supraglottic airway, surgical airway kit,
+drugs, monitors, ventilator, laryngoscope- direct
+and video (3,4), C02 detector.
+2. Pre-Oxygenate (Denitrogenate) the lungs (1,2,5)
+• Prolongs tolerance of apneic period
+• Goal is ≈ 3 minutes of tidal volume
+breathing at 90% FiO2
+• With standard reservoir facemask set flow
+rate of oxygen as high as possible
+• Recommend augmenting with nasal
+cannula at 15L/min oxygen in preparation
+for apneic oxygenation, leave in situ
+throughout procedure (
+2,6)
+• Elevate head of bed if not contraindicated
+3. Maintain cervical spine stabilization
+4. Remove front of cervical collar
+5. Consider cricoid pressure simultaneous w/
+medication administration (7,8)
+6. Administer medications : Initiate RSI
+ALWAYS SEDATE PRIOR TO PARALYZING
+Sedative/hypnotic
+• Ketamine (First Line): 2 mg/kg IV/IO
+• Etomidate (Second Line): 0.3 mg/kg IV/IO
+Unstable patients require reduced dosage of
+induction agent.",50.205,233.685,243.129,565.356,glyph,verified
+JTS-CPG-Airway_Management_in_Trauma_28_Jan_2026_ID39.pdf,28,Trauma Airway Management,rsi-right,Rapid Sequence Induction (RSI) and Intubation Pathway,Right panel,"Neuromuscular Blockade
+• Rocuronium: 1.2 mg/kg IV/IO or
+• Vecuronium: 0.1 mg/kg IV/IO or
+• Succinylcholine: 1.5 mg/kg IV/IO
+7. Perform laryngoscopic tracheal intubation
+• Following onset of neuromuscular blockade
+• Recommend gum elastic bougie as primary ETT stylet
+8. If laryngoscopic view is poor:
+• Apply external laryngeal manipulation technique(s)
+• Consider alternative visualization method or Supraglottic airway device
+9. Confirm tracheal intubation
+• Visualize tube passing between the vocal cords
+• Easy chest rise, equal axillary breath sounds/absence of gastric insufflation,
+CO2 Calorimeter, and “fog” in ETT
+• Wave form or digital capnography
+10. Provide continuing care IAW JTS Anesthesia for Trauma Patients CPG",253.548,233.730,566.481,418.473,glyph,verified
+JTS-CPG-Airway_Management_in_Trauma_28_Jan_2026_ID39.pdf,28,Trauma Airway Management,pediatric-header,Recommendations for Pediatric Patients,Section heading,Recommendations for Pediatric Patients,317.618,427.326,500.783,434.990,glyph,header
+JTS-CPG-Airway_Management_in_Trauma_28_Jan_2026_ID39.pdf,28,Trauma Airway Management,pediatric,Recommendations for Pediatric Patients,Right panel,"1. Train to expect pediatric patients. Have a dedicated pediatric airway cart,
+including Broselow tape or equivalent.
+2. Pre-dose with atropine IV/IO (0.02mg/kg, minimum dose 0.1mg, maximum dose
+0.5mg) in all <1 years old, those <5 who are receiving succinylcholine, and in all
+who receive a 2nd dose of succinylcholine
+3. Induction -
+• Ketamine (first line) 2mg/kg IV/IO
+• Etomidate (second line) 0.3mg/kg IV/IO
+4. Neuromuscular blockade -
+• Succinylcholine 1.5mg/kg IV/IO (2mg/kg <5 years old) or
+• Rocuronium 1mg/kg IV/IO
+5. Avoid surgical airway in <12 years old - use needle cricothyroidotomy (12-14
+gauge), tracheostomy preferred over surgical cricothyroidotomy",253.431,445.248,561.829,584.913,glyph,verified
+JTS-CPG-Airway_Management_in_Trauma_28_Jan_2026_ID39.pdf,28,Trauma Airway Management,mask-header,Unable to Intubate: Can You Mask Ventilate?,Section heading,Unable to Intubate: Can You Mask Ventilate?,203.727,593.684,408.505,601.370,glyph,header
+JTS-CPG-Airway_Management_in_Trauma_28_Jan_2026_ID39.pdf,28,Trauma Airway Management,mask-pearls,Mask Ventilation Pearls,Left panel,"Mask Ventilation Pearls
+• Skilled operator
+• Good seal
+• Jaw thrust
+• Oral airway
+• Nasal airway(s)
+• Two operator
+mask ventilation",45.501,614.610,133.398,701.112,glyph,verified
+JTS-CPG-Airway_Management_in_Trauma_28_Jan_2026_ID39.pdf,28,Trauma Airway Management,mask-yes,YES,Condition,YES,147.852,623.013,160.830,628.890,glyph,verified
+JTS-CPG-Airway_Management_in_Trauma_28_Jan_2026_ID39.pdf,28,Trauma Airway Management,mask-yes,YES,Guidance,"• Improve position, video laryngoscope, gum elastic bougie change blade/operator.
+• More than ≈ 3 attempts at intubation may abolish your ability to mask ventilate due to edema
+caused by laryngoscopy.
+• Surgical airway (Cricothyroidotomy or tracheostomy)",189.902,611.499,550.293,652.653,glyph,verified
+JTS-CPG-Airway_Management_in_Trauma_28_Jan_2026_ID39.pdf,28,Trauma Airway Management,mask-no,NO,Condition,NO,148.401,672.093,159.453,677.970,glyph,verified
+JTS-CPG-Airway_Management_in_Trauma_28_Jan_2026_ID39.pdf,28,Trauma Airway Management,mask-no,NO,Guidance,"• Emergency pathway. Seconds matter.
+• Supraglottic airway or
+• Surgical cricothyroidotomy",189.902,660.930,344.448,690.693,glyph,verified

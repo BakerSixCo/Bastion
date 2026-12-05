@@ -1,0 +1,872 @@
+[
+  {
+    "id": "nist-cswp-50", "gaps": ["G083"],
+    "title": "Small Business Cybersecurity: Non-Employer Firms (NIST CSWP 50)",
+    "publisher": "National Institute of Standards and Technology", "publisherType": "us-federal", "pubNumber": "NIST CSWP 50",
+    "edition": "Final, November 2, 2026 (title page); supersedes NIST IR 7621 Rev. 1 (2016). 33 pages",
+    "editionSource": "https://csrc.nist.gov/pubs/cswp/50/small-business-cybersecurity-non-employer-firms/final",
+    "licence": "US federal government work (public domain)", "licenceQuote": "This publication is available free of charge from: https://doi.org/10.6028/NIST.CSWP.50",
+    "licenceUrl": null, "offlineCopy": "yes", "shareCopies": "yes", "conditions": "",
+    "download": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.50.pdf", "format": "PDF", "sizeMB": 1.8,
+    "verdict": "include", "why": "NIST's current plain-language cybersecurity basics for a one-person business, built on CSF 2.0; replaces IR 7621.",
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "za-phc-stg-eml-2024", "gaps": ["G013", "G019"],
+    "title": "Standard Treatment Guidelines and Essential Medicines List for South Africa: Primary Healthcare Level",
+    "publisher": "National Department of Health, South Africa (Essential Drugs Programme)", "publisherType": "foreign-government", "pubNumber": null,
+    "edition": "2024 edition (eighth; published July 2025), last updated September 2026 (title page). 763 pages; palliative care medicines pp. 694-707",
+    "editionSource": "https://www.health.gov.za/nhi-edp-stgs-eml/",
+    "licence": "Free reproduction and adaptation if copies are given away free of charge", "licenceQuote": "Any part of this material may be reproduced, copied or adapted to meet local needs, without permission from the Committee or the Department of Health, provided that the parts reproduced are distributed free of charge or at no cost – not for profit.",
+    "licenceUrl": "https://www.health.gov.za/wp-content/uploads/2026/09/Primary-Healthcare-Standard-Treatment-Guidelines-and-Essential-Medicines-List-2024-Edition-Updated-3-September-2026.pdf",
+    "offlineCopy": "yes", "shareCopies": "yes",
+    "conditions": "Free of charge only (licensing watchlist). South African practice: medicine availability, brands and some regimens differ from the US; label it as a foreign government source. Chapters are updated one by one (health.gov.za lists 2025-9 review chapters), so re-check the full book's date at download.",
+    "download": "https://www.health.gov.za/wp-content/uploads/2026/09/Primary-Healthcare-Standard-Treatment-Guidelines-and-Essential-Medicines-List-2024-Edition-Updated-3-September-2026.pdf",
+    "format": "PDF", "sizeMB": 19.7,
+    "verdict": "include", "why": "A current government formulary with protocols and adult and child doses for primary care, including palliative care medicines: what Fable found missing (WHO's formulary stopped in 2008).",
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "who-icope-handbook-2", "gaps": ["G019"],
+    "title": "Integrated care for older people (ICOPE): guidance for person-centred assessment and pathways in primary care, second edition",
+    "publisher": "World Health Organization", "publisherType": "intergovernmental", "pubNumber": "ISBN 978-92-4-010372-6",
+    "edition": "Second edition, © World Health Organization 2024 (imprint page); WHO page dated 22 September 2025. 168 pages",
+    "editionSource": "https://www.who.int/publications/i/item/9789240103726",
+    "licence": "CC BY-NC-SA 3.0 IGO", "licenceQuote": "Under the terms of this licence, you may copy, redistribute and adapt the work for non-commercial purposes, provided the work is appropriately cited",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/igo", "offlineCopy": "yes", "shareCopies": "yes",
+    "conditions": "Non-commercial, share-alike (licensing watchlist). Intergovernmental: subject to the owner's pending decision on non-federal government sources.",
+    "download": "https://iris.who.int/server/api/core/bitstreams/7516b015-e205-43d1-883f-01f2c31af261/content", "format": "PDF", "sizeMB": 2.9,
+    "verdict": "include", "why": "WHO's current primary-care handbook for older people: cognition, mobility, nutrition, continence, carer support and a care plan.",
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "alaska-frostbite-guidelines-2025", "gaps": ["G006"],
+    "title": "Alaska Acute Frostbite Management Guidelines (Frostbite Care in Alaska 2025)",
+    "publisher": "State of Alaska, Trauma Systems Review Committee", "publisherType": "us-state", "pubNumber": null,
+    "edition": "Approved by Alaska Trauma Systems Review Committee on 11/12/2025 (every page header). 19 pages",
+    "editionSource": "https://health.alaska.gov/media/1enhyqld/alaska-acute-frostbite-management-guidelines.pdf",
+    "licence": "None stated", "licenceQuote": "none stated", "licenceUrl": null, "offlineCopy": "yes", "shareCopies": "unclear",
+    "conditions": "State work with no stated terms: keep, do not share phone-to-phone until terms are known. Written for clinicians (includes thrombolytics); field first aid comes from its early sections. The State's general Cold Injuries Guidelines (June 2014) now returns 404 at its old address.",
+    "download": "https://health.alaska.gov/media/1enhyqld/alaska-acute-frostbite-management-guidelines.pdf", "format": "PDF", "sizeMB": 0.5,
+    "verdict": "include", "why": "Current US state frostbite guidance (2025), from the state with the longest record of cold-injury guidelines.",
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "alaska-cold-injuries-2014", "gaps": ["G006"],
+    "title": "State of Alaska Cold Injuries Guidelines (hypothermia, cold water drowning, avalanche rescue, frostbite)",
+    "publisher": "State of Alaska, Department of Health, EMS", "publisherType": "us-state", "pubNumber": null,
+    "edition": "June 2014 (file name); not readable", "editionSource": "https://health.alaska.gov/dph/Emergency/Documents/ems/documents/Alaska%20DHSS%20EMS%20Cold%20Injuries%20Guidelines%20June%202014.pdf",
+    "licence": "", "licenceQuote": "", "licenceUrl": null, "offlineCopy": "unclear", "shareCopies": "unclear",
+    "conditions": "Old address returns 404 (2026-12-03); the state site moved to health.alaska.gov/media/. Look for its new address or a successor.",
+    "download": null, "format": "PDF", "sizeMB": null,
+    "verdict": "not-found", "why": "The hypothermia and cold-water parts are still the gap; the 2025 frostbite guideline covers frostbite only.",
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "fema-477-food-water", "gaps": ["G052"],
+    "title": "Food and Water in an Emergency (FEMA 477)",
+    "publisher": "Federal Emergency Management Agency and American Red Cross", "publisherType": "us-federal", "pubNumber": "FEMA 477",
+    "edition": "Undated booklet, 16 pages (library catalogues give 2004); still served by fema.gov on 2026-12-03",
+    "editionSource": "https://www.fema.gov/pdf/library/f&web.pdf",
+    "licence": "US federal government work (public domain); co-published with the American Red Cross", "licenceQuote": "none stated", "licenceUrl": null,
+    "offlineCopy": "yes", "shareCopies": "yes",
+    "conditions": "Old (about 2004) and no longer linked from Ready.gov; keep, labelled with its age, until FEMA publishes a replacement. Covers storage, rationing and water treatment, not calorie planning.",
+    "download": "https://www.fema.gov/pdf/library/f&web.pdf", "format": "PDF", "sizeMB": 0.6,
+    "verdict": "include", "why": "The only federal booklet on stocking, rationing and treating food and water in an emergency.",
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "usgs-water-science-school", "gaps": ["G026"],
+    "title": "USGS Water Science School",
+    "publisher": "U.S. Geological Survey", "publisherType": "us-federal", "pubNumber": null,
+    "edition": "Live website, opened 2026-12-03 (www.usgs.gov was down for the research on 12-02)",
+    "editionSource": "https://www.usgs.gov/water-science-school",
+    "licence": "US federal government work (public domain)", "licenceQuote": "none stated", "licenceUrl": null, "offlineCopy": "yes", "shareCopies": "yes",
+    "conditions": "No ZIM or PDF: the site must be captured at download (as a set of pages).",
+    "download": null, "format": "Website (capture)", "sizeMB": null,
+    "verdict": "include", "why": "Plain-language water science: the water cycle, groundwater, water quality and measurements.",
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "usgs-earthquake-volcano-pages", "gaps": ["G032"],
+    "title": "USGS earthquake FAQs (what to do during an earthquake, preparedness) and Volcano Hazards Program pages",
+    "publisher": "U.S. Geological Survey", "publisherType": "us-federal", "pubNumber": null,
+    "edition": "Live pages, opened 2026-12-03; e.g. 'What should I do DURING an earthquake?' Updated Date: September 6, 2024",
+    "editionSource": "https://www.usgs.gov/programs/earthquake-hazards/faqs-category",
+    "licence": "US federal government work (public domain)", "licenceQuote": "none stated", "licenceUrl": null, "offlineCopy": "yes", "shareCopies": "yes",
+    "conditions": "Capture at download. The landslide preparedness page answered 403 to the page fetch; re-check it then.",
+    "download": null, "format": "Website (capture)", "sizeMB": null,
+    "verdict": "include", "why": "USGS's current public guidance on earthquakes and volcanoes, unverified during the research because the site was down.",
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "cdc-bioterrorism-agent-pages", "gaps": ["G035"],
+    "title": "CDC disease pages for bioterrorism agents: anthrax, plague, tularemia, botulism, viral hemorrhagic fevers (smallpox page moved)",
+    "publisher": "Centers for Disease Control and Prevention", "publisherType": "us-federal", "pubNumber": null,
+    "edition": "Live pages, each answered 200 in a browser on 2026-12-03; /smallpox/index.html now 404 (find its new address at capture)",
+    "editionSource": "https://www.cdc.gov/anthrax/index.html",
+    "licence": "US federal government work (public domain)", "licenceQuote": "none stated", "licenceUrl": null, "offlineCopy": "yes", "shareCopies": "yes",
+    "conditions": "cdc.gov refuses scripts (403): capture through a real browser at download.",
+    "download": null, "format": "Website (capture)", "sizeMB": null,
+    "verdict": "include", "why": "CDC's agent A-Z is gone; the same information now sits on each disease's own site, which is the current public-level source.",
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "niosh-public-respirator-use", "gaps": ["G036"],
+    "title": "Non-occupational Uses of Respiratory Protection: What Public Health Organizations and Users Need to Know (NIOSH Science Blog) and Respiratory Protection Resources (NIOSH Science Bulletin 2026)",
+    "publisher": "National Institute for Occupational Safety and Health (CDC)", "publisherType": "us-federal", "pubNumber": null,
+    "edition": "2018 blog post and 2026 bulletin page, both opened 2026-12-03",
+    "editionSource": "https://www.cdc.gov/niosh/bulletin/2018/respirators-public-use.html",
+    "licence": "US federal government work (public domain)", "licenceQuote": "none stated", "licenceUrl": null, "offlineCopy": "yes", "shareCopies": "yes",
+    "conditions": "Capture through a real browser. NIOSH says improvised devices (bandanas, t-shirts) do not give the protection of a certified respirator; no government source gives improvised-respirator instructions, so the gap is answered by that statement, not by a recipe.",
+    "download": null, "format": "Website (capture)", "sizeMB": null,
+    "verdict": "include", "why": "NIOSH's current guidance to the public on choosing and wearing a respirator in an emergency.",
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "niosh-cbrn-respiratory-handbook-2025", "gaps": ["G036"],
+    "title": "Chemical, Biological, Radiological, and Nuclear (CBRN) Respiratory Protection Handbook",
+    "publisher": "National Institute for Occupational Safety and Health (CDC)", "publisherType": "us-federal", "pubNumber": "DHHS (NIOSH) 2025-111",
+    "edition": "Revised September 2025 (cover); updates Publication No. 2018-166. 239 pages",
+    "editionSource": "https://www.cdc.gov/niosh/docs/2025-111/pdfs/2025-111revised092025.pdf",
+    "licence": "US federal government work (public domain)", "licenceQuote": "none stated", "licenceUrl": null, "offlineCopy": "yes", "shareCopies": "yes",
+    "conditions": "Written for emergency responders.",
+    "download": "https://www.cdc.gov/niosh/docs/2025-111/pdfs/2025-111revised092025.pdf", "format": "PDF", "sizeMB": 6.9,
+    "verdict": "include", "why": "Current NIOSH reference on respirators and canisters against CBRN hazards.",
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "land-sar-addendum-2011", "gaps": ["G045"],
+    "title": "Land Search and Rescue Addendum to the National Search and Rescue Supplement",
+    "publisher": "National Search and Rescue Committee (USCG Office of Search and Rescue)", "publisherType": "us-federal", "pubNumber": null,
+    "edition": "Version 1.0, November 2011 (title page, read 2026-12-03; 278 pages). No later edition found: still the only Land SAR Addendum NSARC lists",
+    "editionSource": "https://www.dco.uscg.mil/Our-Organization/Assistant-Commandant-for-Response-Policy-CG-5R/Office-of-Incident-Management-Preparedness-CG-5RI/US-Coast-Guard-Office-of-Search-and-Rescue-CG-SAR/CG-SAR-2/Land-SAR/",
+    "licence": "US federal government work (public domain)", "licenceQuote": "none stated", "licenceUrl": null, "offlineCopy": "yes", "shareCopies": "yes",
+    "conditions": "The owner reports the Land SAR page is decommissioned. The owner's copy (fetched by hand 2026-12-03; SHA-256 54490638fa198f023bf0e4a8b6fbd61fdb62109933f2c5ea1cb694448e30a75e, 5,962,648 bytes) is byte-identical to the official file the Internet Archive captured at the download URL 2023-06-01 to 2025-05-22 (SHA-1 BDHO2UPEZRCXEXZBMVXWTHACJNJPZKWA); the 2026-01-18 capture is the same file cut off at 5 MiB. Keep the owner's copy.",
+    "download": "https://www.dco.uscg.mil/Portals/9/CG-5R/nsarc/Land_SAR_Addendum/Published_Land%20SAR%20Addendum%20(1118111)%20-%20Bookmark.pdf",
+    "archive": "https://web.archive.org/web/20250522060909id_/https://www.dco.uscg.mil/Portals/9/CG-5R/nsarc/Land_SAR_Addendum/Published_Land%20SAR%20Addendum%20(1118111)%20-%20Bookmark.pdf",
+    "files": [{"name": "Land_SAR_Addendum_v1.0_2011.pdf", "original": "https://www.dco.uscg.mil/Portals/9/CG-5R/nsarc/Land_SAR_Addendum/Published_Land%20SAR%20Addendum%20(1118111)%20-%20Bookmark.pdf", "captured": "20250522", "archive": "https://web.archive.org/web/20250522060909id_/https://www.dco.uscg.mil/Portals/9/CG-5R/nsarc/Land_SAR_Addendum/Published_Land%20SAR%20Addendum%20(1118111)%20-%20Bookmark.pdf", "bytes": 5962648, "sha256": "54490638fa198f023bf0e4a8b6fbd61fdb62109933f2c5ea1cb694448e30a75e"}],
+    "format": "PDF", "sizeMB": 6.0,
+    "verdict": "include", "why": "The federal standard for land searches (lost-person behaviour, search planning, search tactics); current edition, official file verified.",
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "paca-field-guide-m0127", "gaps": ["G111"],
+    "title": "PACA Field Guide (Peace Corps M0127)",
+    "publisher": "Peace Corps", "publisherType": "us-federal", "pubNumber": "M0127",
+    "edition": "May 2018 per search listings; not readable", "editionSource": "https://files.peacecorps.gov/documents/M0127_PACA-Field-Guide-Viewing.pdf",
+    "licence": "", "licenceQuote": "", "licenceUrl": null, "offlineCopy": "unclear", "shareCopies": "unclear",
+    "conditions": "files.peacecorps.gov answers 'AccessDenied' even to a real browser (2026-12-03): the file has been withdrawn from that address. M0086 and T0087 likewise.",
+    "download": null, "format": "PDF", "sizeMB": null,
+    "verdict": "not-found", "why": "Participatory community analysis and facilitation; ATP 3-07.31 (Nov 2026) remains the verified fallback for G111.",
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "atsdr-mmg-archived", "gaps": ["G007"],
+    "title": "ATSDR Medical Management Guidelines for Acute Chemical Exposures",
+    "publisher": "Agency for Toxic Substances and Disease Registry", "publisherType": "us-federal", "pubNumber": null,
+    "edition": "CDC Web Archive: 'archived for historical purposes and is no longer being updated'; page last reviewed June 24, 2014",
+    "editionSource": "https://wwwn.cdc.gov/TSP/MMG/MMGLanding.aspx",
+    "licence": "US federal government work (public domain)", "licenceQuote": "none stated", "licenceUrl": null, "offlineCopy": "yes", "shareCopies": "yes",
+    "conditions": "", "download": null, "format": "Website", "sizeMB": null,
+    "verdict": "exclude-outdated", "why": "Archived and no longer updated; not a current source.",
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "nwcg-pms-210", "gaps": ["G031"],
+    "title": "Wildland Fire Incident Management Field Guide (NWCG PMS 210)",
+    "publisher": "National Wildfire Coordinating Group", "publisherType": "us-federal", "pubNumber": "PMS 210",
+    "edition": "Last known edition January 2014; NWCG says 'all publications and products are currently under revision' (nwcg.gov, 2026-12-03)",
+    "editionSource": "https://www.nwcg.gov/nwcg-publication-catalog",
+    "licence": "", "licenceQuote": "", "licenceUrl": null, "offlineCopy": "unclear", "shareCopies": "unclear",
+    "conditions": "nwcg.gov/publications/210 is 404 and the 2014 copy on ftp.wildfire.gov is 404. Wait for the revised edition.",
+    "download": null, "format": "PDF", "sizeMB": null,
+    "verdict": "not-found", "why": "Incident field guide for wildland fire; under revision.",
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "calfire-go-evacuation-guide", "gaps": ["G031"],
+    "title": "Ready for Wildfire: Go! Evacuation Guide",
+    "publisher": "CAL FIRE (State of California)", "publisherType": "us-state", "pubNumber": null,
+    "edition": "Live page, opened 2026-12-03", "editionSource": "https://www.readyforwildfire.org/prepare-for-wildfire/go-evacuation-guide/",
+    "licence": "State copyright; Conditions of Use not read", "licenceQuote": "Copyright © 2026 State of California", "licenceUrl": null,
+    "offlineCopy": "unclear", "shareCopies": "unclear",
+    "conditions": "Read the site's Conditions of Use before including. The site refuses scripts (403).",
+    "download": null, "format": "Website", "sizeMB": null,
+    "verdict": "exclude-unclear", "why": "A government homeowner evacuation checklist for wildfire, the item G031 lacks.",
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "usda-stored-grain-insect-reference", "gaps": ["G133"],
+    "title": "Stored-Grain Insect Reference",
+    "publisher": "USDA Agricultural Marketing Service, Federal Grain Inspection Service", "publisherType": "us-federal", "pubNumber": null,
+    "edition": "September 2016 (title page); revises Agriculture Handbook 500. 64 pages",
+    "editionSource": "https://www.ams.usda.gov/sites/default/files/media/StoredGrainInsectsReference2017.pdf",
+    "licence": "US federal government work (public domain)", "licenceQuote": "none stated", "licenceUrl": null, "offlineCopy": "yes", "shareCopies": "yes",
+    "conditions": "", "download": "https://www.ams.usda.gov/sites/default/files/media/StoredGrainInsectsReference2017.pdf", "format": "PDF", "sizeMB": 3.3,
+    "verdict": "include", "why": "Identification and control of the insects that ruin stored grain; the current successor to AH 500.",
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "usda-container-tree-nursery-manual", "gaps": ["G133"],
+    "title": "The Container Tree Nursery Manual (Agriculture Handbook 674), volumes 1-7",
+    "publisher": "USDA Forest Service", "publisherType": "us-federal", "pubNumber": "Agriculture Handbook 674",
+    "edition": "Seven volumes, 1989-2010; volume 7 dated March 2010 (title page, 208 pages). Volume list on its inside cover",
+    "editionSource": "https://research.fs.usda.gov/treesearch/35195",
+    "licence": "US federal government work (public domain)", "licenceQuote": "none stated", "licenceUrl": null, "offlineCopy": "yes", "shareCopies": "yes",
+    "conditions": "Volume 7 is on research.fs.usda.gov; volumes 1-6 are on rngr.net (Reforestation, Nurseries and Genetic Resources): fetch each at download.",
+    "download": "https://research.fs.usda.gov/download/treesearch/35195.pdf", "format": "PDF", "sizeMB": 14.3,
+    "verdict": "include", "why": "The Forest Service's standard manual for raising tree and shrub seedlings in containers.",
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "itu-handbook-emergency-telecom-2005", "gaps": ["G138"],
+    "title": "Handbook on Emergency Telecommunications",
+    "publisher": "International Telecommunication Union", "publisherType": "intergovernmental", "pubNumber": "D-HDB-HET",
+    "edition": "2005 (ITU publication page); no newer edition listed", "editionSource": "https://www.itu.int/pub/D-HDB-HET-2004/en",
+    "licence": "Not read (the PDF link answered 404 to a script)", "licenceQuote": "", "licenceUrl": null, "offlineCopy": "unclear", "shareCopies": "unclear",
+    "conditions": "", "download": null, "format": "PDF", "sizeMB": 2.8,
+    "verdict": "exclude-outdated", "why": "Twenty-one years old; ITU's current emergency-telecom work is national planning guidance, not a field handbook.",
+    "checked": "2026-12-03"
+  },
+  {
+      "id": "nga-pub102",
+      "gaps": [],
+      "sourceIds": [
+          "F0666",
+          "F0761"
+      ],
+      "domain": "Electronics, radio & computing",
+      "topic": "Field/tactical radio procedure, phonetic alphabet, Morse, prowords, signals",
+      "title": "International Code of Signals for Visual, Sound, and Radio Communications, US Edition",
+      "publisher": "National Geospatial-Intelligence Agency",
+      "publisherType": "us-federal",
+      "pubNumber": "Pub. 102",
+      "edition": "1969 edition, revised 2020 (title page); NGA's file as served 2026-08-04; 159 pages",
+      "editionSource": "title page, read 2026-12-03",
+      "licence": "US federal government work (public domain)",
+      "licenceQuote": "© COPYRIGHT 2020 BY THE UNITED STATES GOVERNMENT NO COPYRIGHT CLAIMED UNDER TITLE 17 U.S.C.",
+      "licenceUrl": null,
+      "offlineCopy": "yes",
+      "shareCopies": "yes",
+      "conditions": "NGA's own file, recovered from the Internet Archive (NGA's site is decommissioned, owner 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used. The owner also found the same title (Pub102_2020.pdf) on dco.uscg.mil, an official Coast Guard copy.",
+      "download": "https://msi.nga.mil/api/publications/download?key=16694273/SFH00000/Pub102bk.pdf&type=view",
+      "archive": "https://web.archive.org/web/20260804220018id_/https://msi.nga.mil/api/publications/download?key=16694273/SFH00000/Pub102bk.pdf&type=view",
+      "files": [
+          {
+              "name": "Pub102bk.pdf",
+              "original": "https://msi.nga.mil/api/publications/download?key=16694273/SFH00000/Pub102bk.pdf&type=view",
+              "captured": "20260804",
+              "archive": "https://web.archive.org/web/20260804220018id_/https://msi.nga.mil/api/publications/download?key=16694273/SFH00000/Pub102bk.pdf&type=view",
+              "bytes": 2614568,
+              "sha256": "b2814807c53ba87239ccbe98db360703556048064eae97aa630d98bcc548d687"
+          }
+      ],
+      "format": "PDF",
+      "sizeMB": 2.6,
+      "verdict": "include",
+      "why": "The international signal flags, Morse, sound and radio signals and distress codes.",
+      "checked": "2026-12-03"
+  },
+  {
+      "id": "nga-bowditch-2024",
+      "gaps": [],
+      "sourceIds": [
+          "F0760"
+      ],
+      "domain": "Transport & navigation",
+      "topic": "Celestial & marine navigation",
+      "title": "American Practical Navigator (Bowditch), Volumes I and II",
+      "publisher": "National Geospatial-Intelligence Agency",
+      "publisherType": "us-federal",
+      "pubNumber": "Pub. No. 9",
+      "edition": "2024 edition (title pages of both volumes); Vol. I 821 pages, Vol. II 544 pages; NGA's files as served 2025",
+      "editionSource": "title page, read 2026-12-03",
+      "licence": "US federal government work (public domain)",
+      "licenceQuote": "© COPYRIGHT 2024 BY THE NATIONAL GEOSPATIAL-INTELLIGENCE AGENCY NO DOMESTIC COPYRIGHT CLAIMED UNDER TITLE 17 U.S.C. ALL RIGHTS RESERVED. CERTAIN SECTIONS ARE SUBJECT TO THIRD PARTY PROTECTION.",
+      "licenceUrl": null,
+      "offlineCopy": "yes",
+      "shareCopies": "yes",
+      "conditions": "NGA's own file, recovered from the Internet Archive (NGA's site is decommissioned, owner 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used. Vol. I says certain sections are subject to third-party protection: pass on the whole NGA file unchanged, never extracts of those sections. The private mirror the owner found (thenauticalalmanac.com) has a Vol. I of the same size.",
+      "download": "https://msi.nga.mil/api/publications/download?key=16693975/SFH00000/Bowditch_Vol_1.pdf&type",
+      "archive": "https://web.archive.org/web/20251004070328id_/https://msi.nga.mil/api/publications/download?key=16693975/SFH00000/Bowditch_Vol_1.pdf&type",
+      "files": [
+          {
+              "name": "Bowditch_Vol_1.pdf",
+              "original": "https://msi.nga.mil/api/publications/download?key=16693975/SFH00000/Bowditch_Vol_1.pdf&type",
+              "captured": "20251004",
+              "archive": "https://web.archive.org/web/20251004070328id_/https://msi.nga.mil/api/publications/download?key=16693975/SFH00000/Bowditch_Vol_1.pdf&type",
+              "bytes": 174391582,
+              "sha256": "0e0df6b67908439286e90f94995d3fe18ca140e00808ea32d845617393b091db"
+          },
+          {
+              "name": "Bowditch_Vol_2.pdf",
+              "original": "https://msi.nga.mil/api/publications/download?key=16693975%2FSFH00000%2FBowditch_Vol_2.pdf&type=view",
+              "captured": "20250626",
+              "archive": "https://web.archive.org/web/20250626034226id_/https://msi.nga.mil/api/publications/download?key=16693975%2FSFH00000%2FBowditch_Vol_2.pdf&type=view",
+              "bytes": 32483448,
+              "sha256": "fde16cbde3baddae002ed5f52c295f4ff63e788cb414d9c3734512a36fd676da"
+          }
+      ],
+      "format": "PDF",
+      "sizeMB": 206.9,
+      "verdict": "include",
+      "why": "The standard navigation reference: dead reckoning, celestial, tides, weather, and the tables in Vol. II.",
+      "checked": "2026-12-03"
+  },
+  {
+      "id": "nga-pub229",
+      "gaps": [],
+      "sourceIds": [
+          "F0761"
+      ],
+      "domain": "Transport & navigation",
+      "topic": "Celestial & marine navigation",
+      "title": "Sight Reduction Tables for Marine Navigation, Volumes 1-6 (all latitudes)",
+      "publisher": "National Geospatial-Intelligence Agency",
+      "publisherType": "us-federal",
+      "pubNumber": "Pub. No. 229",
+      "edition": "Permanent tables (NIMA printing; no edition date on the title page). Vols. 2-4 as NGA served them 2023-2025; Vols. 1, 5, 6 from NGA's earlier site (MSISiteContent), captured 2013-2017",
+      "editionSource": "title page, read 2026-12-03",
+      "licence": "US federal government work (public domain)",
+      "licenceQuote": "none on the title page",
+      "licenceUrl": null,
+      "offlineCopy": "yes",
+      "shareCopies": "yes",
+      "conditions": "NGA's own file, recovered from the Internet Archive (NGA's site is decommissioned, owner 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used.",
+      "download": "http://msi.nga.mil:80/MSISiteContent/StaticFiles/NAV_PUBS/SRTM/Pub229/Vol_1/Pub229Vol1.pdf",
+      "archive": "https://web.archive.org/web/20140211052155id_/http://msi.nga.mil:80/MSISiteContent/StaticFiles/NAV_PUBS/SRTM/Pub229/Vol_1/Pub229Vol1.pdf",
+      "files": [
+          {
+              "name": "Pub229Vol1.pdf",
+              "original": "http://msi.nga.mil:80/MSISiteContent/StaticFiles/NAV_PUBS/SRTM/Pub229/Vol_1/Pub229Vol1.pdf",
+              "captured": "20140211",
+              "archive": "https://web.archive.org/web/20140211052155id_/http://msi.nga.mil:80/MSISiteContent/StaticFiles/NAV_PUBS/SRTM/Pub229/Vol_1/Pub229Vol1.pdf",
+              "bytes": 5041011,
+              "sha256": "fe70644789f4489ac2c46d583b4cbe3c65404838bcbc7f6bd6483d4a0cb76f79"
+          },
+          {
+              "name": "Pub229Vol2.pdf",
+              "original": "https://msi.nga.mil/api/publications/download?key=16694509/SFH00000/V2/Pub229Vol2.pdf&type=view",
+              "captured": "20250626",
+              "archive": "https://web.archive.org/web/20250626024145id_/https://msi.nga.mil/api/publications/download?key=16694509/SFH00000/V2/Pub229Vol2.pdf&type=view",
+              "bytes": 5466113,
+              "sha256": "e6012f5964d1f98db98d2571627948a65f4522f10a1cf8674521fe0f7154151c"
+          },
+          {
+              "name": "Pub229Vol3.pdf",
+              "original": "https://msi.nga.mil/api/publications/download?key=16694509%2FSFH00000%2FV3%2FPub229Vol3.pdf&type=download",
+              "captured": "20240807",
+              "archive": "https://web.archive.org/web/20240807191903id_/https://msi.nga.mil/api/publications/download?key=16694509%2FSFH00000%2FV3%2FPub229Vol3.pdf&type=download",
+              "bytes": 5515709,
+              "sha256": "4fd7820d329a91628dfef02cf25d2ed9d34f7c716ac1a2f44e0a55e7924354df"
+          },
+          {
+              "name": "Pub229Vol4.pdf",
+              "original": "https://msi.nga.mil/api/publications/download?key=16694509/SFH00000/V4/Pub229Vol4.pdf&type=download",
+              "captured": "20230716",
+              "archive": "https://web.archive.org/web/20230716200324id_/https://msi.nga.mil/api/publications/download?key=16694509/SFH00000/V4/Pub229Vol4.pdf&type=download",
+              "bytes": 5309486,
+              "sha256": "5579e085777242c5309274d29e347c2eeef356da86a1405dca008166bf419d9f"
+          },
+          {
+              "name": "Pub229Vol5.pdf",
+              "original": "http://msi.nga.mil/MSISiteContent/StaticFiles/NAV_PUBS/SRTM/Pub229/Vol_5/Pub229Vol5.pdf",
+              "captured": "20170126",
+              "archive": "https://web.archive.org/web/20170126050601id_/http://msi.nga.mil/MSISiteContent/StaticFiles/NAV_PUBS/SRTM/Pub229/Vol_5/Pub229Vol5.pdf",
+              "bytes": 13095579,
+              "sha256": "244c1d186d7cc7027a410c72b68b8f7dd6ee67e886bda888a6b442f6a54ba02c"
+          },
+          {
+              "name": "Pub229Vol6.pdf",
+              "original": "http://msi.nga.mil:80/MSISiteContent/StaticFiles/NAV_PUBS/SRTM/Pub229/Vol_6/Pub229Vol6.pdf",
+              "captured": "20131101",
+              "archive": "https://web.archive.org/web/20131101135727id_/http://msi.nga.mil:80/MSISiteContent/StaticFiles/NAV_PUBS/SRTM/Pub229/Vol_6/Pub229Vol6.pdf",
+              "bytes": 6233475,
+              "sha256": "4627152abb80aee444625f4b798f6c14ec81c6f41741030d5811815c449387f5"
+          }
+      ],
+      "format": "PDF",
+      "sizeMB": 40.7,
+      "verdict": "include",
+      "why": "Celestial sight reduction for every latitude; with an almanac it reduces sun, moon, planet and star sights.",
+      "checked": "2026-12-03"
+  },
+  {
+      "id": "nga-pub249-vol2-3",
+      "gaps": [],
+      "sourceIds": [
+          "F0761"
+      ],
+      "domain": "Transport & navigation",
+      "topic": "Celestial & marine navigation",
+      "title": "Sight Reduction Tables for Air Navigation, Volumes 2 and 3",
+      "publisher": "National Geospatial-Intelligence Agency",
+      "publisherType": "us-federal",
+      "pubNumber": "Pub. No. 249",
+      "edition": "Permanent tables (the foreword says Vols. 2 and 3 are permanent); NIMA printing",
+      "editionSource": "title page, read 2026-12-03",
+      "licence": "US federal government work (public domain)",
+      "licenceQuote": "none on the title page",
+      "licenceUrl": null,
+      "offlineCopy": "yes",
+      "shareCopies": "yes",
+      "conditions": "NGA's own file, recovered from the Internet Archive (NGA's site is decommissioned, owner 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used.",
+      "download": "https://msi.nga.mil/api/publications/download?key=16694508/SFH00000/Pub249Vol2.pdf&type=view",
+      "archive": "https://web.archive.org/web/20241221191955id_/https://msi.nga.mil/api/publications/download?key=16694508/SFH00000/Pub249Vol2.pdf&type=view",
+      "files": [
+          {
+              "name": "Pub249Vol2.pdf",
+              "original": "https://msi.nga.mil/api/publications/download?key=16694508/SFH00000/Pub249Vol2.pdf&type=view",
+              "captured": "20241221",
+              "archive": "https://web.archive.org/web/20241221191955id_/https://msi.nga.mil/api/publications/download?key=16694508/SFH00000/Pub249Vol2.pdf&type=view",
+              "bytes": 4864950,
+              "sha256": "940fe173811880be51c4cf5d17edbe4243afacd659306f2dd4e65e1f4c6fca25"
+          },
+          {
+              "name": "Pub249Vol3.pdf",
+              "original": "https://msi.nga.mil/api/publications/download?key=16694508/SFH00000/Pub249Vol3.pdf&type=view",
+              "captured": "20241221",
+              "archive": "https://web.archive.org/web/20241221185145id_/https://msi.nga.mil/api/publications/download?key=16694508/SFH00000/Pub249Vol3.pdf&type=view",
+              "bytes": 4070625,
+              "sha256": "0c70e589b662d31be68834422dc53b0d0b105620598a43054b60e265334a4431"
+          }
+      ],
+      "format": "PDF",
+      "sizeMB": 8.9,
+      "verdict": "include",
+      "why": "Quick sun, moon and planet sight reduction for all latitudes, to the nearest minute.",
+      "checked": "2026-12-03"
+  },
+  {
+      "id": "nga-pub249-vol1-epoch2020",
+      "gaps": [],
+      "sourceIds": [
+          "F0761"
+      ],
+      "domain": "Transport & navigation",
+      "topic": "Celestial & marine navigation",
+      "title": "Sight Reduction Tables for Air Navigation, Volume 1 (selected stars), Epoch 2020",
+      "publisher": "National Geospatial-Intelligence Agency",
+      "publisherType": "us-federal",
+      "pubNumber": "Pub. No. 249 Vol. 1",
+      "edition": "Epoch 2020.0 (star table heading); NGA's file as served 2024-12-21",
+      "editionSource": "title page, read 2026-12-03",
+      "licence": "US federal government work (public domain)",
+      "licenceQuote": "none on the title page",
+      "licenceUrl": null,
+      "offlineCopy": "yes",
+      "shareCopies": "yes",
+      "conditions": "NGA's own file, recovered from the Internet Archive (NGA's site is decommissioned, owner 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used. Its precession table covers 2016-2024. No official or reputable free copy of Epoch 2025 exists: NGA's site is decommissioned, the archive never captured it, and the only free file is on a private mirror (thenauticalalmanac.com). A printed commercial edition is sold (ISBN 9781639445295). Not needed: Pub. 229 Vols. 1-6 with an almanac reduce star sights.",
+      "download": "https://msi.nga.mil/api/publications/download?key=16694508/SFH00000/Pub249Vol1.pdf&type=view",
+      "archive": "https://web.archive.org/web/20241221190526id_/https://msi.nga.mil/api/publications/download?key=16694508/SFH00000/Pub249Vol1.pdf&type=view",
+      "files": [
+          {
+              "name": "Pub249Vol1.pdf",
+              "original": "https://msi.nga.mil/api/publications/download?key=16694508/SFH00000/Pub249Vol1.pdf&type=view",
+              "captured": "20241221",
+              "archive": "https://web.archive.org/web/20241221190526id_/https://msi.nga.mil/api/publications/download?key=16694508/SFH00000/Pub249Vol1.pdf&type=view",
+              "bytes": 10491428,
+              "sha256": "61a55cee229c978b603fe3f5a92eedc7e9c5aa7c94bf6986ac2e13fb959cf91f"
+          }
+      ],
+      "format": "PDF",
+      "sizeMB": 10.5,
+      "verdict": "exclude-outdated",
+      "why": "Vol. 1 is computed for one epoch and meant for about 5 years; Epoch 2020 is past that.",
+      "checked": "2026-12-03"
+  },
+  {
+      "id": "nga-pub1310",
+      "gaps": [],
+      "sourceIds": [
+          "F0761"
+      ],
+      "domain": "Transport & navigation",
+      "topic": "Celestial & marine navigation",
+      "title": "Radar Navigation and Maneuvering Board Manual",
+      "publisher": "National Geospatial-Intelligence Agency",
+      "publisherType": "us-federal",
+      "pubNumber": "Pub. 1310",
+      "edition": "Seventh edition, 2001 (title page; still NGA's current edition, as served 2025-11-18); 413 pages",
+      "editionSource": "title page, read 2026-12-03",
+      "licence": "US federal government work (public domain)",
+      "licenceQuote": "© COPYRIGHT 2001 BY THE UNITED STATES GOVERNMENT NO COPYRIGHT CLAIMED UNDER TITLE 17 U.S.C.",
+      "licenceUrl": null,
+      "offlineCopy": "yes",
+      "shareCopies": "yes",
+      "conditions": "NGA's own file, recovered from the Internet Archive (NGA's site is decommissioned, owner 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used.",
+      "download": "https://msi.nga.mil/api/publications/download?key=16694476/SFH00000/Pub1310.pdf&type=v",
+      "archive": "https://web.archive.org/web/20251118021219id_/https://msi.nga.mil/api/publications/download?key=16694476/SFH00000/Pub1310.pdf&type=v",
+      "files": [
+          {
+              "name": "Pub1310.pdf",
+              "original": "https://msi.nga.mil/api/publications/download?key=16694476/SFH00000/Pub1310.pdf&type=v",
+              "captured": "20251118",
+              "archive": "https://web.archive.org/web/20251118021219id_/https://msi.nga.mil/api/publications/download?key=16694476/SFH00000/Pub1310.pdf&type=v",
+              "bytes": 51155058,
+              "sha256": "19e5a8d7ddb4717110520abba71f4b568b65a56fe2f2085fe40774f5f3330499"
+          }
+      ],
+      "format": "PDF",
+      "sizeMB": 51.2,
+      "verdict": "include",
+      "why": "Radar navigation and collision-avoidance plotting (maneuvering board).",
+      "checked": "2026-12-03"
+  },
+  {
+      "id": "nga-pub151",
+      "gaps": [],
+      "sourceIds": [
+          "F0791",
+          "F0761"
+      ],
+      "domain": "Transport & navigation",
+      "topic": "Specialist references",
+      "title": "Distances Between Ports",
+      "publisher": "National Geospatial-Intelligence Agency",
+      "publisherType": "us-federal",
+      "pubNumber": "Pub. 151",
+      "edition": "Eleventh edition, 2001 (title page: supersedes all previous editions; still NGA's current file, as served 2025-09-19)",
+      "editionSource": "title page, read 2026-12-03",
+      "licence": "US federal government work (public domain)",
+      "licenceQuote": "© COPYRIGHT 2001 BY THE UNITED STATES GOVERNMENT NO COPYRIGHT CLAIMED UNDER TITLE 17 U.S.C.",
+      "licenceUrl": null,
+      "offlineCopy": "yes",
+      "shareCopies": "yes",
+      "conditions": "NGA's own file, recovered from the Internet Archive (NGA's site is decommissioned, owner 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used.",
+      "download": "https://msi.nga.mil/api/publications/download?key=16694076%2FSFH00000%2FPub151bk.pdf&type=view",
+      "archive": "https://web.archive.org/web/20250919210332id_/https://msi.nga.mil/api/publications/download?key=16694076%2FSFH00000%2FPub151bk.pdf&type=view",
+      "files": [
+          {
+              "name": "Pub151bk.pdf",
+              "original": "https://msi.nga.mil/api/publications/download?key=16694076%2FSFH00000%2FPub151bk.pdf&type=view",
+              "captured": "20250919",
+              "archive": "https://web.archive.org/web/20250919210332id_/https://msi.nga.mil/api/publications/download?key=16694076%2FSFH00000%2FPub151bk.pdf&type=view",
+              "bytes": 1701927,
+              "sha256": "a6186ec1f2eb15de47e33948556558cd8da32a4426093beee0f57795013cd08a"
+          }
+      ],
+      "format": "PDF",
+      "sizeMB": 1.7,
+      "verdict": "include",
+      "why": "Sailing distances in nautical miles between the world's ports.",
+      "checked": "2026-12-03"
+  },
+  {
+      "id": "nga-wpi-data-2026",
+      "gaps": [],
+      "sourceIds": [
+          "F0792"
+      ],
+      "domain": "Transport & navigation",
+      "topic": "Specialist references",
+      "title": "World Port Index (Pub. 150), data file",
+      "publisher": "National Geospatial-Intelligence Agency",
+      "publisherType": "us-federal",
+      "pubNumber": "Pub. 150",
+      "edition": "UpdatedPub150.csv as served 2026-09-29: 3,807 ports, 100+ fields per port (the current form of Pub. 150)",
+      "editionSource": "title page, read 2026-12-03",
+      "licence": "US federal government work (public domain)",
+      "licenceQuote": "none in the file",
+      "licenceUrl": null,
+      "offlineCopy": "yes",
+      "shareCopies": "yes",
+      "conditions": "NGA's own file, recovered from the Internet Archive (NGA's site is decommissioned, owner 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used. The archive stores the file gzip-compressed; unpack it. The 2019 PDF (27th edition) is NGA's last PDF and is superseded by this data.",
+      "download": "https://msi.nga.mil/api/publications/download?type=view&key=16920959%2FSFH00000%2FUpdatedPub150.csv",
+      "archive": "https://web.archive.org/web/20260929232408id_/https://msi.nga.mil/api/publications/download?type=view&key=16920959%2FSFH00000%2FUpdatedPub150.csv",
+      "files": [
+          {
+              "name": "UpdatedPub150.csv",
+              "original": "https://msi.nga.mil/api/publications/download?type=view&key=16920959%2FSFH00000%2FUpdatedPub150.csv",
+              "captured": "20260929",
+              "archive": "https://web.archive.org/web/20260929232408id_/https://msi.nga.mil/api/publications/download?type=view&key=16920959%2FSFH00000%2FUpdatedPub150.csv",
+              "bytes": 372287,
+              "sha256": "b913769eea4be47ed99c880c7bcbe10ce7fae7ef6117e17393230b2cddc15db1"
+          }
+      ],
+      "format": "CSV",
+      "sizeMB": 0.4,
+      "verdict": "include",
+      "why": "Location, facilities and services of every major port; current data.",
+      "checked": "2026-12-03"
+  },
+  {
+      "id": "nga-pub117-2014",
+      "gaps": [
+          "G139"
+      ],
+      "sourceIds": [
+          "F0792"
+      ],
+      "domain": "Transport & navigation",
+      "topic": "Specialist references",
+      "title": "Radio Navigational Aids",
+      "publisher": "National Geospatial-Intelligence Agency",
+      "publisherType": "us-federal",
+      "pubNumber": "Pub. 117",
+      "edition": "2014 edition (title page: cancels all previous editions); NGA's file as served 2026-02-10; 710 pages",
+      "editionSource": "title page, read 2026-12-03",
+      "licence": "US federal government work (public domain)",
+      "licenceQuote": "© COPYRIGHT 2014 BY THE UNITED STATES GOVERNMENT NO COPYRIGHT CLAIMED UNDER TITLE 17 U.S.C.",
+      "licenceUrl": null,
+      "offlineCopy": "yes",
+      "shareCopies": "yes",
+      "conditions": "NGA's own file, recovered from the Internet Archive (NGA's site is decommissioned, owner 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used. NGA also posts updated single chapters (117chapterN.pdf, captured 2026); the book itself is still the 2014 edition.",
+      "download": "https://msi.nga.mil/api/publications/download?key=16694477/SFH00000/Pub117bk.pdf&type=view",
+      "archive": "https://web.archive.org/web/20260210033252id_/https://msi.nga.mil/api/publications/download?key=16694477/SFH00000/Pub117bk.pdf&type=view",
+      "files": [
+          {
+              "name": "Pub117bk.pdf",
+              "original": "https://msi.nga.mil/api/publications/download?key=16694477/SFH00000/Pub117bk.pdf&type=view",
+              "captured": "20260210",
+              "archive": "https://web.archive.org/web/20260210033252id_/https://msi.nga.mil/api/publications/download?key=16694477/SFH00000/Pub117bk.pdf&type=view",
+              "bytes": 5142057,
+              "sha256": "d6cde67fe0128d8c288b7d776899b1e4bd17b365b039241bee92e3bb068fc4b4"
+          }
+      ],
+      "format": "PDF",
+      "sizeMB": 5.1,
+      "verdict": "include",
+      "why": "Worldwide radio stations for mariners: time signals, navigational warnings, distress and safety (GMDSS).",
+      "checked": "2026-12-03"
+  },
+  {
+      "id": "nga-list-of-lights",
+      "gaps": [],
+      "sourceIds": [
+          "F0790"
+      ],
+      "domain": "Transport & navigation",
+      "topic": "Specialist references",
+      "title": "List of Lights, Radio Aids and Fog Signals, Pubs. 110-116 (all seven volumes)",
+      "publisher": "National Geospatial-Intelligence Agency",
+      "publisherType": "us-federal",
+      "pubNumber": "Pubs. 110-116",
+      "edition": "Per volume (title pages): Pub. 110 2024, 111 2024, 112 2026, 113 2025, 114 2026, 115 2023, 116 2024",
+      "editionSource": "title page, read 2026-12-03",
+      "licence": "US federal government work (public domain)",
+      "licenceQuote": "© COPYRIGHT 2026 BY THE UNITED STATES GOVERNMENT. NO COPYRIGHT CLAIMED UNDER TITLE 17 U.S.C. (Pub. 112; the others alike)",
+      "licenceUrl": null,
+      "offlineCopy": "yes",
+      "shareCopies": "yes",
+      "conditions": "NGA's own file, recovered from the Internet Archive (NGA's site is decommissioned, owner 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used. Snapshots: NGA corrects these weekly, and each volume says to get the most recent version from NGA. Label them reference only, not for navigation. Pub. 111 is the 2024 edition (NIMA_LOL/Pub111 file captured 2025-02-23); a later capture of another Pub. 111 address served the older 2022 edition and is not used.",
+      "download": "https://msi.nga.mil/api/publications/download?key=16694312/SFH00000/NIMA_LOL/Pub110/Pub110bk.pdf&type=view",
+      "archive": "https://web.archive.org/web/20260407062913id_/https://msi.nga.mil/api/publications/download?key=16694312/SFH00000/NIMA_LOL/Pub110/Pub110bk.pdf&type=view",
+      "files": [
+          {
+              "name": "LoL_Pub110.pdf",
+              "original": "https://msi.nga.mil/api/publications/download?key=16694312/SFH00000/NIMA_LOL/Pub110/Pub110bk.pdf&type=view",
+              "captured": "20260407",
+              "archive": "https://web.archive.org/web/20260407062913id_/https://msi.nga.mil/api/publications/download?key=16694312/SFH00000/NIMA_LOL/Pub110/Pub110bk.pdf&type=view",
+              "bytes": 14046342,
+              "sha256": "7a8895e449341f119917f163378d5e9ededea4b243764610d97b90f65948af54"
+          },
+          {
+              "name": "LoL_Pub111_2025.pdf",
+              "original": "https://msi.nga.mil/api/publications/download?key=16694312/SFH00000/NIMA_LOL/Pub111/UpdatedPub111bk.pdf&type=view",
+              "captured": "20250223",
+              "archive": "https://web.archive.org/web/20250223183318id_/https://msi.nga.mil/api/publications/download?key=16694312/SFH00000/NIMA_LOL/Pub111/UpdatedPub111bk.pdf&type=view",
+              "bytes": 17213510,
+              "sha256": "c235e7247183d4b4eef580b0207cec8d4a94761e0705a86a7f111f548ecce422"
+          },
+          {
+              "name": "LoL_Pub112.pdf",
+              "original": "https://msi.nga.mil/api/publications/download?key=16694312/SFH00000/NIMA/LoL/NGA_LoL_Pub112.pdf&type=view",
+              "captured": "20261011",
+              "archive": "https://web.archive.org/web/20261011020342id_/https://msi.nga.mil/api/publications/download?key=16694312/SFH00000/NIMA/LoL/NGA_LoL_Pub112.pdf&type=view",
+              "bytes": 21548481,
+              "sha256": "5e9fc7cc6893fa42265d835ee1707a7100b7f041c853fb0d06ceb310428356d3"
+          },
+          {
+              "name": "LoL_Pub113.pdf",
+              "original": "https://msi.nga.mil/api/publications/download?key=16694312/SFH00000/NIMA/LoL/NGA_LoL_Pub113.pdf&type=view",
+              "captured": "20251211",
+              "archive": "https://web.archive.org/web/20251211090419id_/https://msi.nga.mil/api/publications/download?key=16694312/SFH00000/NIMA/LoL/NGA_LoL_Pub113.pdf&type=view",
+              "bytes": 16135044,
+              "sha256": "90816c796bb586f973bca13367fdca62ed430e30583a15f0b269df264cffe217"
+          },
+          {
+              "name": "LoL_Pub114.pdf",
+              "original": "https://msi.nga.mil/api/publications/download?key=16694312%2FSFH00000%2FNIMA%2FLoL%2FNGA_LoL_Pub114.pdf&type=download",
+              "captured": "20260914",
+              "archive": "https://web.archive.org/web/20260914135714id_/https://msi.nga.mil/api/publications/download?key=16694312%2FSFH00000%2FNIMA%2FLoL%2FNGA_LoL_Pub114.pdf&type=download",
+              "bytes": 8853905,
+              "sha256": "c03bf453ada59f07bc5e1647640ef6a4a4bf26663b54036599f4a1735f2102a0"
+          },
+          {
+              "name": "LoL_Pub115.pdf",
+              "original": "https://msi.nga.mil/api/publications/download?key=16694312/SFH00000/NIMA_LOL/Pub115/Pub115bk.pdf",
+              "captured": "20241130",
+              "archive": "https://web.archive.org/web/20241130091926id_/https://msi.nga.mil/api/publications/download?key=16694312/SFH00000/NIMA_LOL/Pub115/Pub115bk.pdf",
+              "bytes": 4261237,
+              "sha256": "4099add0fad9ef6471bd7bef70761be4064f3076b9ee03563ad1efad794d644a"
+          },
+          {
+              "name": "LoL_Pub116.pdf",
+              "original": "https://msi.nga.mil/api/publications/download?key=16694312/SFH00000/NIMA_LOL/Pub116/Pub116bk.pdf",
+              "captured": "20241130",
+              "archive": "https://web.archive.org/web/20241130053352id_/https://msi.nga.mil/api/publications/download?key=16694312/SFH00000/NIMA_LOL/Pub116/Pub116bk.pdf",
+              "bytes": 10077268,
+              "sha256": "d9fe5124ab31593371a42590d39b028c3801ea00ee9bcb1588b2b6de4ae668a3"
+          }
+      ],
+      "format": "PDF",
+      "sizeMB": 92.1,
+      "verdict": "include",
+      "why": "Lights, fog signals and radio aids along the world's coasts outside the US.",
+      "checked": "2026-12-03"
+  },
+  {
+      "id": "nga-sig-0012-utmups",
+      "gaps": [],
+      "sourceIds": [
+          "F0756"
+      ],
+      "domain": "Transport & navigation",
+      "topic": "Maps, coordinate systems, MGRS/UTM, map symbols",
+      "title": "The Universal Grids and the Transverse Mercator and Polar Stereographic Map Projections",
+      "publisher": "National Geospatial-Intelligence Agency",
+      "publisherType": "us-federal",
+      "pubNumber": "NGA.SIG.0012_2.0.0_UTMUPS",
+      "edition": "Version 2.0.0, 2014-03-25 (title page; revision of DMA TM 8358.2, 1989); 86 pages",
+      "editionSource": "title page, read 2026-12-03",
+      "licence": "US federal government work (public domain)",
+      "licenceQuote": "none on the title page",
+      "licenceUrl": null,
+      "offlineCopy": "yes",
+      "shareCopies": "yes",
+      "conditions": "NGA's own file, recovered from the Internet Archive (NGA's site is decommissioned, owner 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used. Captured 2020-10-30 from NGA's standards registry; version 2.0.0 is still the edition the registry lists.",
+      "download": "https://nsgreg.nga.mil/NSGDOC/files/doc/Document/NGA_SIG_0012_2.0.0_UTMUPS.pdf",
+      "archive": "https://web.archive.org/web/20201030065423id_/https://nsgreg.nga.mil/NSGDOC/files/doc/Document/NGA_SIG_0012_2.0.0_UTMUPS.pdf",
+      "files": [
+          {
+              "name": "NGA_SIG_0012_2.0.0_UTMUPS.pdf",
+              "original": "https://nsgreg.nga.mil/NSGDOC/files/doc/Document/NGA_SIG_0012_2.0.0_UTMUPS.pdf",
+              "captured": "20201030",
+              "archive": "https://web.archive.org/web/20201030065423id_/https://nsgreg.nga.mil/NSGDOC/files/doc/Document/NGA_SIG_0012_2.0.0_UTMUPS.pdf",
+              "bytes": 2455020,
+              "sha256": "cafeb8511d46e94c02fc217822e1ecfdd00cb7bf5d6855288f5bcdf7cc03d710"
+          }
+      ],
+      "format": "PDF",
+      "sizeMB": 2.5,
+      "verdict": "include",
+      "why": "The official UTM and UPS projection formulas behind MGRS and every UTM grid.",
+      "checked": "2026-12-03"
+  },
+  {
+      "id": "nga-stnd-0037-grids",
+      "gaps": [],
+      "sourceIds": [
+          "F0756"
+      ],
+      "domain": "Transport & navigation",
+      "topic": "Maps, coordinate systems, MGRS/UTM, map symbols",
+      "title": "Universal Grids and Grid Reference Systems",
+      "publisher": "National Geospatial-Intelligence Agency",
+      "publisherType": "us-federal",
+      "pubNumber": "NGA.STND.0037_2.0.0_GRIDS",
+      "edition": "Version 2.0.0, 2014-02-28 (title page); 101 pages",
+      "editionSource": "title page, read 2026-12-03",
+      "licence": "US federal government work (public domain)",
+      "licenceQuote": "none on the title page",
+      "licenceUrl": null,
+      "offlineCopy": "yes",
+      "shareCopies": "yes",
+      "conditions": "NGA's own file, recovered from the Internet Archive (NGA's site is decommissioned, owner 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used. Companion to NGA.SIG.0012; captured 2020-11-01 from NGA's standards registry.",
+      "download": "https://nsgreg.nga.mil/NSGDOC/files/doc/Document/NGA_STND_0037_2.0.0_GRIDS.pdf",
+      "archive": "https://web.archive.org/web/20201101041503id_/https://nsgreg.nga.mil/NSGDOC/files/doc/Document/NGA_STND_0037_2.0.0_GRIDS.pdf",
+      "files": [
+          {
+              "name": "NGA_STND_0037_2.0.0_GRIDS.pdf",
+              "original": "https://nsgreg.nga.mil/NSGDOC/files/doc/Document/NGA_STND_0037_2.0.0_GRIDS.pdf",
+              "captured": "20201101",
+              "archive": "https://web.archive.org/web/20201101041503id_/https://nsgreg.nga.mil/NSGDOC/files/doc/Document/NGA_STND_0037_2.0.0_GRIDS.pdf",
+              "bytes": 9669471,
+              "sha256": "d0cf03f01a62829704259539f926643041973837f6073bd0b39a0a95c5dd6d5d"
+          }
+      ],
+      "format": "PDF",
+      "sizeMB": 9.7,
+      "verdict": "include",
+      "why": "The MGRS and other grid reference systems, defined by NGA.",
+      "checked": "2026-12-03"
+  },
+  {
+      "id": "nga-stnd-0036-wgs84",
+      "gaps": [
+          "G139"
+      ],
+      "sourceIds": [],
+      "domain": "Transport & navigation",
+      "topic": "Celestial & marine navigation",
+      "title": "Department of Defense World Geodetic System 1984: Its Definition and Relationships with Local Geodetic Systems",
+      "publisher": "National Geospatial-Intelligence Agency",
+      "publisherType": "us-federal",
+      "pubNumber": "NGA.STND.0036_1.0.0_WGS84",
+      "edition": "Version 1.0.0, 2014-07-08 (title page); 208 pages",
+      "editionSource": "title page, read 2026-12-03",
+      "licence": "US federal government work (public domain)",
+      "licenceQuote": "none on the title page",
+      "licenceUrl": null,
+      "offlineCopy": "yes",
+      "shareCopies": "yes",
+      "conditions": "NGA's own file, recovered from the Internet Archive (NGA's site is decommissioned, owner 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used. Captured 2020-10-28 from NGA's standards registry.",
+      "download": "https://nsgreg.nga.mil/NSGDOC/files/doc/Document/NGA%20STND%200036_1%200%200_WGS84.pdf",
+      "archive": "https://web.archive.org/web/20201028045206id_/https://nsgreg.nga.mil/NSGDOC/files/doc/Document/NGA%20STND%200036_1%200%200_WGS84.pdf",
+      "files": [
+          {
+              "name": "NGA_STND_0036_1.0.0_WGS84.pdf",
+              "original": "https://nsgreg.nga.mil/NSGDOC/files/doc/Document/NGA%20STND%200036_1%200%200_WGS84.pdf",
+              "captured": "20201028",
+              "archive": "https://web.archive.org/web/20201028045206id_/https://nsgreg.nga.mil/NSGDOC/files/doc/Document/NGA%20STND%200036_1%200%200_WGS84.pdf",
+              "bytes": 3804267,
+              "sha256": "d39e97b79f47b231469b96accf84ec065e89a8e073a293c1367625693e7144c0"
+          }
+      ],
+      "format": "PDF",
+      "sizeMB": 3.8,
+      "verdict": "include",
+      "why": "The definition of WGS 84, the datum GPS and BASTION's coordinates use, and its relation to local datums.",
+      "checked": "2026-12-03"
+  },
+  {
+      "id": "nga-geonet-names",
+      "gaps": [],
+      "sourceIds": [
+          "F0896"
+      ],
+      "domain": "Science, mathematics & education",
+      "topic": "General encyclopedia & dictionary; atlas & gazetteer (world facts)",
+      "title": "GEOnet Names Server (GNS): world place names, whole-world file",
+      "publisher": "National Geospatial-Intelligence Agency",
+      "publisherType": "us-federal",
+      "pubNumber": null,
+      "edition": "Whole_World.7z as served 2026-09-03; NGA's country list (data.json, captured 2026-09-17) shows all 281 countries updated September 2026",
+      "editionSource": "title page, read 2026-12-03",
+      "licence": "US federal government work (public domain)",
+      "licenceQuote": "none in the file",
+      "licenceUrl": null,
+      "offlineCopy": "yes",
+      "shareCopies": "yes",
+      "conditions": "NGA's own file, recovered from the Internet Archive (NGA's site is decommissioned, owner 2026-12-03); each file's original NGA URL, capture date and SHA-256 are listed under files. Private mirrors were not used. Checked complete: 7z signature, header CRC and length match its index; contents not yet extracted (no 7-Zip on the PC). Country-by-country files (581 in all, Sept 2026) are also in the archive if a smaller subset is wanted.",
+      "download": "https://geonames.nga.mil/geonames/GNSData/fc_files/Whole_World.7z",
+      "archive": "https://web.archive.org/web/20260903061628id_/https://geonames.nga.mil/geonames/GNSData/fc_files/Whole_World.7z",
+      "files": [
+          {
+              "name": "GNS_Whole_World.7z",
+              "original": "https://geonames.nga.mil/geonames/GNSData/fc_files/Whole_World.7z",
+              "captured": "20260903",
+              "archive": "https://web.archive.org/web/20260903061628id_/https://geonames.nga.mil/geonames/GNSData/fc_files/Whole_World.7z",
+              "bytes": 524861781,
+              "sha256": "80d3cac899bdb9446a17245378df36b2f4b32d993cd9874a7faa29ad3db25f7f"
+          }
+      ],
+      "format": "7z (tab-delimited text)",
+      "sizeMB": 524.9,
+      "verdict": "include",
+      "why": "Official names and coordinates of places worldwide outside the US (US names are USGS GNIS).",
+      "checked": "2026-12-03"
+  }
+]

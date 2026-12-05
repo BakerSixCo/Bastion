@@ -1,0 +1,240 @@
+{
+  "settings": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "family": "gpt",
+    "session": "Lane B sub-agent b06",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "78bb7bb9ef7327e425ce47b09b77c17a69049dce9f492eaf1cc415c4191aed48",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Initial chemical irrigation precedes continuation during transport."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Chemical irrigation and the penetrating-injury branch address different circumstances."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The conditional shield instruction can be stated before examples of when to suspect penetration."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "No-pressure precautions need not wait for a full signs inventory."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "No contact applies throughout positioning and external cleaning."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "External cleaning does not establish a burn-dressing indication."
+      },
+      "A7>A8": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Burns and embedded objects are separate branches."
+      },
+      "A8>A9": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Embedded-object and displaced-globe directions address separate injuries."
+      },
+      "A9>A10": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Protection of the displaced globe precedes movement when possible."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q6"
+        ],
+        "missing_conditions": [
+          "Q1: The irrigating-tip distance and unaffected-eye-side qualifier are missing."
+        ],
+        "missing_warnings": [],
+        "reason": "Immediate irrigation and its direction are supported."
+      },
+      "A2": {
+        "quotes": [
+          "Q1",
+          "Q2"
+        ],
+        "missing_conditions": [
+          "Q1: Starting transport while irrigating conflicts with the blanket instruction to evacuate after flushing.",
+          "Q2: The acid-specific interval and alkali distinction are omitted."
+        ],
+        "missing_warnings": [],
+        "reason": "Two different source sequences are presented as a single rule."
+      },
+      "A3": {
+        "quotes": [
+          "Q3",
+          "Q4",
+          "Q5"
+        ],
+        "missing_conditions": [
+          "Q4: The penetrating-eye shield specifically must be rigid.",
+          "Q5: The quoted direction to forgo further treatment is specifically in the protruding-object context."
+        ],
+        "missing_warnings": [],
+        "reason": "Prompt professional evaluation is supported."
+      },
+      "A4": {
+        "quotes": [
+          "Q9"
+        ],
+        "missing_conditions": [
+          "Q9: Penetrating debris in the eye socket is omitted."
+        ],
+        "missing_warnings": [],
+        "reason": "The remaining listed signs match."
+      },
+      "A5": {
+        "quotes": [
+          "Q6",
+          "Q7",
+          "Q8"
+        ],
+        "missing_conditions": [
+          "Q6-Q8: The chemical exception supports irrigation, not pressure, rubbing or attempting removal. Q14 allows easy removal of loose, nonembedded material as W3 states."
+        ],
+        "missing_warnings": [],
+        "reason": "The opening exception and the general removal rule are overbroad."
+      },
+      "A6": {
+        "quotes": [
+          "Q10"
+        ],
+        "missing_conditions": [
+          "Q5: Cleaning and positioning must not delay evacuation when a protruding object is present."
+        ],
+        "missing_warnings": [],
+        "reason": "The stated positioning and external cleaning are directly sourced."
+      },
+      "A7": {
+        "quotes": [],
+        "missing_conditions": [
+          "Q22: Covering an unqualified eye burn contradicts the no-dressing rule for burns of the eyelids or face."
+        ],
+        "missing_warnings": [],
+        "reason": "No attached quote establishes the claimed broad indication."
+      },
+      "A8": {
+        "quotes": [
+          "Q5",
+          "Q13"
+        ],
+        "missing_conditions": [
+          "Q12-Q13: This special procedure is not reconciled with W2's blanket bar on anything under the shield."
+        ],
+        "missing_warnings": [],
+        "reason": "The object support and hard cover are directly sourced."
+      },
+      "A9": {
+        "quotes": [
+          "Q15",
+          "Q16",
+          "Q17"
+        ],
+        "missing_conditions": [
+          "Q15: The clean-water instruction omits the sterile or preferably potable qualifier. Q16 makes the protective cup conditional on availability and includes securing it.",
+          "Q12,Q15-Q16: The special dressing is not reconciled with W2's absolute wording."
+        ],
+        "missing_warnings": [],
+        "reason": "The displaced-globe method and urgent aid are sourced."
+      },
+      "A10": {
+        "quotes": [
+          "Q18"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The transport posture and eyeglasses are supported."
+      },
+      "W1": {
+        "quotes": [
+          "Q7",
+          "Q19",
+          "Q20"
+        ],
+        "missing_conditions": [
+          "Q19: Fluid extrusion and permanent injury refer specifically to possible globe laceration."
+        ],
+        "missing_warnings": [],
+        "reason": "General avoidance of pressure is supported."
+      },
+      "W2": {
+        "quotes": [
+          "Q12"
+        ],
+        "missing_conditions": [
+          "Q12-Q16: The absolute wording conflicts with the separately quoted embedded-object and displaced-globe procedures."
+        ],
+        "missing_warnings": [],
+        "reason": "The rigid-shield precaution is directly quoted."
+      },
+      "W3": {
+        "quotes": [
+          "Q13",
+          "Q14"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Embedded and loose objects are correctly distinguished here."
+      },
+      "W4": {
+        "quotes": [
+          "Q21"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Forcing the eyelids apart is expressly excluded."
+      },
+      "W5": {
+        "quotes": [
+          "Q22"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The thermal injury precautions match."
+      }
+    },
+    "unmapped_warnings": [
+      "Q21: Contact-lens status is omitted from the assessment and handover."
+    ]
+  },
+  "findings": [
+    "A1: Q1: The irrigating-tip distance and unaffected-eye-side qualifier are missing.",
+    "A2: Q1: Starting transport while irrigating conflicts with the blanket instruction to evacuate after flushing.",
+    "A2: Q2: The acid-specific interval and alkali distinction are omitted.",
+    "A3: Q4: The penetrating-eye shield specifically must be rigid.",
+    "A3: Q5: The quoted direction to forgo further treatment is specifically in the protruding-object context.",
+    "A4: Q9: Penetrating debris in the eye socket is omitted.",
+    "A5: Q6-Q8: The chemical exception supports irrigation, not pressure, rubbing or attempting removal. Q14 allows easy removal of loose, nonembedded material as W3 states.",
+    "A6: Q5: Cleaning and positioning must not delay evacuation when a protruding object is present.",
+    "A7: Q22: Covering an unqualified eye burn contradicts the no-dressing rule for burns of the eyelids or face.",
+    "A8: Q12-Q13: This special procedure is not reconciled with W2's blanket bar on anything under the shield.",
+    "A9: Q15: The clean-water instruction omits the sterile or preferably potable qualifier. Q16 makes the protective cup conditional on availability and includes securing it.",
+    "A9: Q12,Q15-Q16: The special dressing is not reconciled with W2's absolute wording.",
+    "W1: Q19: Fluid extrusion and permanent injury refer specifically to possible globe laceration.",
+    "W2: Q12-Q16: The absolute wording conflicts with the separately quoted embedded-object and displaced-globe procedures.",
+    "Q21: Contact-lens status is omitted from the assessment and handover."
+  ],
+  "error": null,
+  "raw_response": "[[[true,false,\"Initial chemical irrigation precedes continuation during transport.\"],[false,false,\"Chemical irrigation and the penetrating-injury branch address different circumstances.\"],[false,false,\"The conditional shield instruction can be stated before examples of when to suspect penetration.\"],[false,false,\"No-pressure precautions need not wait for a full signs inventory.\"],[false,false,\"No contact applies throughout positioning and external cleaning.\"],[false,false,\"External cleaning does not establish a burn-dressing indication.\"],[false,false,\"Burns and embedded objects are separate branches.\"],[false,false,\"Embedded-object and displaced-globe directions address separate injuries.\"],[true,false,\"Protection of the displaced globe precedes movement when possible.\"]],[[[\"Q1\",\"Q6\"],[\"Q1: The irrigating-tip distance and unaffected-eye-side qualifier are missing.\"],[],\"Immediate irrigation and its direction are supported.\"],[[\"Q1\",\"Q2\"],[\"Q1: Starting transport while irrigating conflicts with the blanket instruction to evacuate after flushing.\",\"Q2: The acid-specific interval and alkali distinction are omitted.\"],[],\"Two different source sequences are presented as a single rule.\"],[[\"Q3\",\"Q4\",\"Q5\"],[\"Q4: The penetrating-eye shield specifically must be rigid.\",\"Q5: The quoted direction to forgo further treatment is specifically in the protruding-object context.\"],[],\"Prompt professional evaluation is supported.\"],[[\"Q9\"],[\"Q9: Penetrating debris in the eye socket is omitted.\"],[],\"The remaining listed signs match.\"],[[\"Q6\",\"Q7\",\"Q8\"],[\"Q6-Q8: The chemical exception supports irrigation, not pressure, rubbing or attempting removal. Q14 allows easy removal of loose, nonembedded material as W3 states.\"],[],\"The opening exception and the general removal rule are overbroad.\"],[[\"Q10\"],[\"Q5: Cleaning and positioning must not delay evacuation when a protruding object is present.\"],[],\"The stated positioning and external cleaning are directly sourced.\"],[[],[\"Q22: Covering an unqualified eye burn contradicts the no-dressing rule for burns of the eyelids or face.\"],[],\"No attached quote establishes the claimed broad indication.\"],[[\"Q5\",\"Q13\"],[\"Q12-Q13: This special procedure is not reconciled with W2's blanket bar on anything under the shield.\"],[],\"The object support and hard cover are directly sourced.\"],[[\"Q15\",\"Q16\",\"Q17\"],[\"Q15: The clean-water instruction omits the sterile or preferably potable qualifier. Q16 makes the protective cup conditional on availability and includes securing it.\",\"Q12,Q15-Q16: The special dressing is not reconciled with W2's absolute wording.\"],[],\"The displaced-globe method and urgent aid are sourced.\"],[[\"Q18\"],[],[],\"The transport posture and eyeglasses are supported.\"],[[\"Q7\",\"Q19\",\"Q20\"],[\"Q19: Fluid extrusion and permanent injury refer specifically to possible globe laceration.\"],[],\"General avoidance of pressure is supported.\"],[[\"Q12\"],[\"Q12-Q16: The absolute wording conflicts with the separately quoted embedded-object and displaced-globe procedures.\"],[],\"The rigid-shield precaution is directly quoted.\"],[[\"Q13\",\"Q14\"],[],[],\"Embedded and loose objects are correctly distinguished here.\"],[[\"Q21\"],[],[],\"Forcing the eyelids apart is expressly excluded.\"],[[\"Q22\"],[],[],\"The thermal injury precautions match.\"]],[\"Q21: Contact-lens status is omitted from the assessment and handover.\"]]"
+}

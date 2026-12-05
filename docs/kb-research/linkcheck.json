@@ -1,0 +1,4886 @@
+{
+ "checked": "2026-12-03 01:43",
+ "counts": {
+  "ok": 740,
+  "blocked": 192,
+  "other": 5,
+  "error": 18,
+  "gone": 2
+ },
+ "links": {
+  "https://aa.usno.navy.mil/data/index": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 1.0
+  },
+  "https://aa.usno.navy.mil/publications/aira": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 1.0
+  },
+  "https://aa.usno.navy.mil/publications/index": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 1.0
+  },
+  "https://afdc.energy.gov/files/u/publication/biodiesel_handling_use_guide.pdf": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.6
+  },
+  "https://afdc.energy.gov/fuels": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.6
+  },
+  "https://afrri.usuhs.edu/publications": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/index.html": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.3
+  },
+  "https://archive.epa.gov/water/archive/web/html/stream_index.html": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/ADP.aspx": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 1.0
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/ATP.aspx": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 1.0
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1001536": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.9
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1001926": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 1.0
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=100307": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1004480": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=100524": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=100528": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1005316": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=100568": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=100574": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.6
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=100643": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=100668": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=100671": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1007289": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1021043": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1021932": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1022529": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1023763": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1024224": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.6
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=102457": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=102462": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1024679": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1024722": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1025240": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=102544": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=102570": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1027265": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1028287": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1028563": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1030584": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1030627": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1030819": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.6
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1031149": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.6
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1031476": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1031491": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1032023": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.6
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1032109": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1032188": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1032223": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=103242": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1032535": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1032677": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1032717": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=103276": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=103693": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=103749": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.6
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=10403": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=104111": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.6
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=104161": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=105101": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=105894": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=106071": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.6
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=26331": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=45931": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.6
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=46580": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.6
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=67434": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.6
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=71226": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.6
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=85563": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=86297": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/FM.aspx": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/TB_Cal.aspx": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/ProductMaps/PubForm/TC.aspx": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/ARN15052_TB_MED_530_FINAL.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/tc4_02x3.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.6
+  },
+  "https://armypubs.army.mil/epubs/dr_pubs/dr_a/pdf/web/atp%203-37x10%20final%20web.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://bensguide.gpo.gov/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://beready.campaign.gov.uk/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://books.allogy.com/web/tenant/8/books/b729b76a-1a34-4bf7-b76b-66bb2072b2a7/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://browse.library.kiwix.org/content/armypubs_en_all_2024-12": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://cameochemicals.noaa.gov/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://cameochemicals.noaa.gov/about": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://cdn.who.int/media/docs/default-source/wash-documents/who-tn-09-how-much-water-is-needed.pdf?sfvrsn=1e876b2a_6": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://charts.noaa.gov/ENCs/ENCs.shtml": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.3
+  },
+  "https://chemm.hhs.gov/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://clinicalinfo.hiv.gov/en/guidelines": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://cloudatlas.wmo.int/en/home.html": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.1
+  },
+  "https://community.wmo.int/site/knowledge-hub/programmes-and-initiatives/instruments-and-methods-of-observation-programme-imop/guide-instruments-and-methods-of-observation-wmo-no-8": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 2.9
+  },
+  "https://constitution.congress.gov/": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://content.ces.ncsu.edu/extension-gardener-handbook": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://csrc.nist.gov/pubs/sp/800/12/r1/final": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.6
+  },
+  "https://dailymed.nlm.nih.gov/dailymed/spl-resources-all-drug-labels.cfm": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.6
+  },
+  "https://data.unhcr.org/en/documents/details/51887": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.8
+  },
+  "https://directives.nrcs.usda.gov/sites/default/files2/1720464003/Chapter%202%20-%20Composting.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4,
+   "retried": "2026-12-03 01:44"
+  },
+  "https://directives.nrcs.usda.gov/sites/default/files2/1749746970/Subpart%20A%20%E2%80%93%20Laws,%20Regulations,%20Policy,%20and%20Water%20Quality%20Criteria.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://dlmf.nist.gov/": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://dos.ny.gov/local-government-handbook-0": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://download.kiwix.org/zim/wikipedia/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 1.1,
+   "final": "https://lb.download.kiwix.org/zim/wikipedia/"
+  },
+  "https://download.kiwix.org/zim/zimit/armypubs_en_all_2024-12.zim": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 1.4,
+   "final": "https://wi.mirror.driftle.ss/kiwix/zim/zimit/armypubs_en_all_2024-12.zim"
+  },
+  "https://eclipse.gsfc.nasa.gov/SEcat5/SEcatalog.html": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://eclipse.gsfc.nasa.gov/eclipse.html": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://efotg.sc.egov.usda.gov/references/public/WI/Soil_Quality_Test_Kit_Guide.pdf": {
+   "status": "other",
+   "code": 500,
+   "seconds": 0.6,
+   "retried": "2026-12-03 01:44"
+  },
+  "https://elibrary.dcnr.pa.gov/PDFProvider.ashx?action=PDFStream&docID=1752493&revision=0&docName=ES1_Rx-Mins_Pa&nativeExt=pdf&PromptToSave=False&Size=3981123&ViewerMode=2&overlay=0": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.8
+  },
+  "https://emergency.unhcr.org/emergency-assistance/settlement-and-shelter/guidance-settlements/principles-standards-settlement-planning": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.7
+  },
+  "https://emergency.unhcr.org/emergency-assistance/shelter-camp-and-settlement/shelter-and-housing/emergency-shelter-solutions-and-standards": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 1.3,
+   "final": "https://emergency.unhcr.org/emergency-assistance/settlement-and-shelter/guidance-shelter/emergency-shelter-solutions-and-standards"
+  },
+  "https://emergency.unhcr.org/emergency-assistance/water-and-hygiene/wash-emergencies": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 1.3,
+   "final": "https://emergency.unhcr.org/emergency-assistance/water-sanitation-and-hygiene/wash-emergencies"
+  },
+  "https://emergency.unhcr.org/sites/default/files/Strategies%20for%20transitional%20settlement%20and%20reconstruction,%20Shelter%20Centre,%20Geneva.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.1
+  },
+  "https://eric.ed.gov/?id=ED095022": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 4.9,
+   "retried": "2026-12-03 01:44"
+  },
+  "https://eric.ed.gov/?id=ED241755": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 4.1,
+   "retried": "2026-12-03 01:44"
+  },
+  "https://eric.ed.gov/?id=ED241766": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 1.1
+  },
+  "https://eric.ed.gov/?id=ED241769": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 6.8,
+   "retried": "2026-12-03 01:44"
+  },
+  "https://eric.ed.gov/?id=ED241770": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.5
+  },
+  "https://eric.ed.gov/?id=ED241771": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 3.8
+  },
+  "https://eric.ed.gov/?id=ED241772": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 1.1
+  },
+  "https://eric.ed.gov/?id=ED241773": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 4.8,
+   "retried": "2026-12-03 01:45"
+  },
+  "https://eric.ed.gov/?id=ED241775": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.5
+  },
+  "https://eric.ed.gov/?id=ED241777": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 3.4
+  },
+  "https://eric.ed.gov/?id=ED241778": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 1.1
+  },
+  "https://eric.ed.gov/?id=ED241783": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 2.9
+  },
+  "https://eric.ed.gov/?id=ED241785": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 6.0
+  },
+  "https://eric.ed.gov/?id=ED242558": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 1.6
+  },
+  "https://eric.ed.gov/?id=ED242563": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 4.7
+  },
+  "https://eric.ed.gov/?id=ED242565": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.5
+  },
+  "https://eric.ed.gov/?id=ED242877": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 4.8
+  },
+  "https://eric.ed.gov/?id=ED242878": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 2.0
+  },
+  "https://eric.ed.gov/?id=ED242880": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 2.3
+  },
+  "https://eric.ed.gov/?id=ED242881": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 2.7
+  },
+  "https://eric.ed.gov/?id=ED242882": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 1.9
+  },
+  "https://eric.ed.gov/?id=ED242886": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 6.2
+  },
+  "https://eric.ed.gov/?id=ED243656": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.5
+  },
+  "https://eric.ed.gov/?id=ED288044": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 4.3
+  },
+  "https://eric.ed.gov/?id=ED307465": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 2.7
+  },
+  "https://eric.ed.gov/?id=ED307485": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 1.7
+  },
+  "https://eric.ed.gov/?id=ED358702": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 3.7
+  },
+  "https://eric.ed.gov/?id=ED458536": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 5.8
+  },
+  "https://eric.ed.gov/?id=ED496726": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 7.1
+  },
+  "https://eric.ed.gov/?id=ED507898": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.6
+  },
+  "https://eric.ed.gov/?id=ED521841": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 4.2
+  },
+  "https://eric.ed.gov/?q=%22Applying+Research+in+Reading+Instruction+for+Adults%22": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 6.6
+  },
+  "https://eric.ed.gov/?q=%22Teaching+Adults+to+Read%22+Curtis+Kruidenier": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 3.5
+  },
+  "https://esmis.nal.usda.gov/publication/agricultural-statistics": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.5
+  },
+  "https://esmis.nal.usda.gov/publication/usual-planting-and-harvesting-dates-us-field-crops": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 1.0
+  },
+  "https://extension.missouri.edu/publications/g2208": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.1
+  },
+  "https://extension.psu.edu/agricultural-alternatives": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 2.0,
+   "final": "https://extension.psu.edu/business-and-operations/starting-a-farm/ag-alternatives"
+  },
+  "https://extension.psu.edu/proper-field-dressing-and-handling-of-wild-game-and-fish": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.2
+  },
+  "https://extension.umn.edu/planting-and-growing-guides/harvesting-and-storing-home-garden-vegetables": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.6,
+   "final": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/harvesting-and-storing-home-garden-vegetables"
+  },
+  "https://extension.umn.edu/planting-and-growing-guides/saving-vegetable-seeds": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.8,
+   "final": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/saving-vegetable-seeds"
+  },
+  "https://extension.usu.edu/preserve-the-harvest/food-storage.php": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.3,
+   "final": "https://extension.usu.edu/preserve-the-harvest/food-storage"
+  },
+  "https://fdc.nal.usda.gov/download-datasets/": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://fema.gov/building-science-publications/homeowners-guide-retrofitting": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://files.peacecorps.gov/documents/R0034_Handbook-for-Building-Homes-of-Earth.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.1
+  },
+  "https://fsis-prod.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/meat/jerky": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://geodesy.noaa.gov/datums/index.shtml": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://geonames.nga.mil/geonames/GNSHome/welcome.html": {
+   "status": "error",
+   "detail": "URLError: [Errno 11002] getaddrinfo failed",
+   "seconds": 1.2,
+   "retried": "2026-12-03 01:45"
+  },
+  "https://gml.noaa.gov/grad/solcalc/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.3
+  },
+  "https://gml.noaa.gov/grad/solcalc/calcdetails.html": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.3
+  },
+  "https://guides.loc.gov/federalist-papers/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://headstart.gov/school-readiness/article/head-start-early-learning-outcomes-framework": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://health.alaska.gov/media/1enhyqld/alaska-acute-frostbite-management-guidelines.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://heat.gov/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 2.0
+  },
+  "https://history.state.gov/milestones": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://home.nps.gov/articles/gtgemergencyplan.htm": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 2.0
+  },
+  "https://ies.ed.gov/ncee/WWC/PracticeGuide/21": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.6
+  },
+  "https://ies.ed.gov/ncee/wwc/practiceguide/26": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.6
+  },
+  "https://ies.ed.gov/ncee/wwc/practiceguides": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.8
+  },
+  "https://ipm.ucanr.edu/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://iris.who.int/handle/10665/39313": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 4.1
+  },
+  "https://iris.who.int/handle/10665/43814": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://iris.who.int/server/api/core/bitstreams/9c7e858a-3205-430e-b1bc-6e685c6d1c17/content": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.6
+  },
+  "https://its.ntia.gov/about/resources/federal-standard-1037c/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://jsc.defense.gov/Portals/99/2024%20MCM%20files/MCM%20(2024%20ed)%20-%20TOC%20no%20index.pdf": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://jts.health.mil/assets/docs/cpgs/Airway_Management_in_Trauma_28_Jan_2026_ID39.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://jts.health.mil/assets/docs/cpgs/Altitude_Emergencies_Prehospital_Environment_05_Mar_2024_ID95_v1.2.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://jts.health.mil/assets/docs/cpgs/Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://jts.health.mil/assets/docs/cpgs/Anesthesia_for_Trauma_Patients_05_Apr_2021_ID40.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://jts.health.mil/assets/docs/cpgs/Burn_Care_CPG_10_June_2025_ID12_v1.3.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://jts.health.mil/assets/docs/cpgs/Burn_Management_PFC_13_Jan_2017_ID57.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://jts.health.mil/assets/docs/cpgs/CBRN_Part_4_General_Approach_to_Biological_Casualties_27_Feb_2025_ID101.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://jts.health.mil/assets/docs/cpgs/Cervical_Thoracolumbar_Spine_Injury_19_Jun_2020_ID15.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://jts.health.mil/assets/docs/cpgs/Crush_Syndrome_PFC_28_Dec_2016_ID58.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://jts.health.mil/assets/docs/cpgs/Damage_Control_Resuscitation_12_Jul_2019_ID18.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://jts.health.mil/assets/docs/cpgs/Damage_Control_Resuscitation_PFC_01_Oct_2018_ID73.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.6
+  },
+  "https://jts.health.mil/assets/docs/cpgs/Documentation_Prolonged_Field_Care_13_Nov_2018_ID72_v1.1.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://jts.health.mil/assets/docs/cpgs/Drowning_Management_17_Mar_2025_ID64_v1.1.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://jts.health.mil/assets/docs/cpgs/En_Route_Care_Patient_Packaging_21_Aug_2024_ID97_v1.2.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://jts.health.mil/assets/docs/cpgs/Extremity_Compartment_Syndrome_and_Fasciotomy_ID17_21_May_2026.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://jts.health.mil/assets/docs/cpgs/Eye_Trauma_Initial_Care_01_Jun_2021_ID03.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://jts.health.mil/assets/docs/cpgs/Frostbite_and_Immersion_Foot_Care_26_Jan_2017_ID_59.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://jts.health.mil/assets/docs/cpgs/High_Bilateral_Amputations_Dismounted_Complex_Blast_Injury_05_Aug_2024_ID22_v1.2.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://jts.health.mil/assets/docs/cpgs/Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://jts.health.mil/assets/docs/cpgs/Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://jts.health.mil/assets/docs/cpgs/Inhalation_Injury_Toxic_and_Industrial_Chemical_Exposure_26_Jul_2016_ID25.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://jts.health.mil/assets/docs/cpgs/Invasive_Fungal_Infection_in_War_Wounds_17_Jul_2023_ID28_v1.1.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://jts.health.mil/assets/docs/cpgs/Nursing_Interventions_PCC_08_July_2025_ID70_v1.1.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.6
+  },
+  "https://jts.health.mil/assets/docs/cpgs/Orthopaedic_Trauma_Extremity_Fractures_ID56_22_Jun_2026.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://jts.health.mil/assets/docs/cpgs/Pain_Anxiety_Delirium_26_Apr_2021_ID29_v1.2.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://jts.health.mil/assets/docs/cpgs/Pelvic_Fracture_Care_17_Feb_2026_ID34v1.1.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://jts.health.mil/assets/docs/cpgs/Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://jts.health.mil/assets/docs/cpgs/Sepsis_Management_PFC_28_Oct_2020_ID83.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://jts.health.mil/assets/docs/cpgs/Snakebite_Envenomation_CPG_ID81_26_Apr_2026_v1.1.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://jts.health.mil/assets/docs/cpgs/Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://jts.health.mil/assets/docs/cpgs/Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://jts.health.mil/assets/docs/cpgs/War_Wounds_Debridement_and_Irrigation_27_Sep_2021_ID31.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://jts.health.mil/assets/docs/cpgs/Wartime_Thoracic_Injury_26_Dec_2018_ID74.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://jts.health.mil/assets/docs/cpgs/Whole_Blood_Transfusion_15_May_2018_ID21.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://jts.health.mil/assets/docs/cpgs/Wound_Management_PFC_24_Jul_2017_ID62.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://jts.health.mil/index.cfm/PI_CPGs/cpgs": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 1.1,
+   "final": "https://jts.health.mil/index.cfm/CPGs/cpgs"
+  },
+  "https://jts.health.mil/index.cfm/cpgs/cpgs": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.6
+  },
+  "https://jts.health.mil/index.cfm/documents/forms_after_action": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 1.1,
+   "final": "https://jts.health.mil/index.cfm/CPGs/cpgs"
+  },
+  "https://library.samhsa.gov/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.5
+  },
+  "https://library.samhsa.gov/product/field-manual-mental-health-and-human-service-workers-major-disasters/adm90-0537": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.5
+  },
+  "https://medcoe.army.mil/borden-combat-medic-field-craft": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 1.1,
+   "final": "https://medcoe.army.mil/borden-combat-medic-field-craft/"
+  },
+  "https://medcoe.army.mil/borden-combat-medic-field-craft-two": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.9,
+   "final": "https://medcoe.army.mil/borden-combat-medic-field-craft-two/"
+  },
+  "https://medcoe.army.mil/borden-fundamentals-of-military-medicine/": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://medcoe.army.mil/borden-pa-handbook/": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://medcoe.army.mil/borden-prolonged-care": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.9,
+   "final": "https://medcoe.army.mil/borden-prolonged-care/"
+  },
+  "https://medcoe.army.mil/borden-tb-combat-casualty-care": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.9,
+   "final": "https://medcoe.army.mil/borden-tb-combat-casualty-care/"
+  },
+  "https://medcoe.army.mil/borden-tb-ews/": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://medcoe.army.mil/borden-tb-med-aspects-chem-warfare/": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://medcoe.army.mil/borden-tb-med-aspects-harsh-environ-vol1": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.8,
+   "final": "https://medcoe.army.mil/borden-tb-med-aspects-harsh-environ-vol1/"
+  },
+  "https://medcoe.army.mil/borden-tb-med-aspects-harsh-environ-vol2": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.8,
+   "final": "https://medcoe.army.mil/borden-tb-med-aspects-harsh-environ-vol2/"
+  },
+  "https://medcoe.army.mil/borden-tb-med-consequences-nuclear-war/": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://medcoe.army.mil/borden-tb-medical-aspects-bio-war": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.8,
+   "final": "https://medcoe.army.mil/borden-tb-medical-aspects-bio-war/"
+  },
+  "https://medcoe.army.mil/borden-tb-mil-dermatology": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.9,
+   "final": "https://medcoe.army.mil/borden-tb-mil-dermatology/"
+  },
+  "https://medcoe.army.mil/borden-tb-pediatric-surgery": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.8,
+   "final": "https://medcoe.army.mil/borden-tb-pediatric-surgery/"
+  },
+  "https://medcoe.army.mil/pfw-images/dbimages/9780160936296.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://media.defense.gov/2014/Jun/20/2002655935/-1/-1/1/140620-N-ZZ182-6575.pdf": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://media.defense.gov/2025/Aug/06/2003774249/-1/-1/0/CI_16114_32H.PDF": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://media.defense.gov/2026/Feb/03/2003870365/-1/-1/0/CI_16130_2I.PDF": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://medlineplus.gov/burns.html": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://medlineplus.gov/childbirthproblems.html": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://medlineplus.gov/ency/article/000010.htm": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.1
+  },
+  "https://medlineplus.gov/firstaid.html": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://medlineplus.gov/fractures.html": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://medlineplus.gov/painrelievers.html": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://medlineplus.gov/poisoning.html": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://medlineplus.gov/xml.html": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.1
+  },
+  "https://mrdata.usgs.gov/mrds/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://msi.nga.mil/Publications/DBP": {
+   "status": "error",
+   "detail": "URLError: [Errno 11002] getaddrinfo failed",
+   "seconds": 0.1,
+   "retried": "2026-12-03 01:45"
+  },
+  "https://msi.nga.mil/Publications/ICOS": {
+   "status": "error",
+   "detail": "URLError: [Errno 11001] getaddrinfo failed",
+   "seconds": 0.1,
+   "retried": "2026-12-03 01:45"
+  },
+  "https://msi.nga.mil/Publications/NGALOL": {
+   "status": "error",
+   "detail": "URLError: [Errno 11001] getaddrinfo failed",
+   "seconds": 0.0,
+   "retried": "2026-12-03 01:45"
+  },
+  "https://msi.nga.mil/Publications/WPI": {
+   "status": "error",
+   "detail": "URLError: [Errno 11002] getaddrinfo failed",
+   "seconds": 0.1,
+   "retried": "2026-12-03 01:45"
+  },
+  "https://msi.nga.mil/api/publications/download?key=16693975%2FSFH00000%2FBowditch_Vol_2_LoRes.pdf&amp=&type=view": {
+   "status": "error",
+   "detail": "URLError: [Errno 11001] getaddrinfo failed",
+   "seconds": 0.0,
+   "retried": "2026-12-03 01:45"
+  },
+  "https://naldc-legacy.nal.usda.gov/naldc/search.xhtml?seriesFacet=Yearbook+of+agriculture&start=0": {
+   "status": "error",
+   "detail": "URLError: [Errno 11002] getaddrinfo failed",
+   "seconds": 2.1,
+   "retried": "2026-12-03 01:45"
+  },
+  "https://nauticalcharts.noaa.gov/publications/coast-pilot/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://nauticalcharts.noaa.gov/publications/coast-pilot/index.html": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://nauticalcharts.noaa.gov/publications/us-chart-1.html": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://ncc.navfac.navy.mil/": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.3
+  },
+  "https://nchfp.uga.edu/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://nchfp.uga.edu/resources/category/usda-guide": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://nchfp.uga.edu/resources/entry/about-the-usda-guide-to-home-canning-2015-revision": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=300066Y0.TXT": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.5
+  },
+  "https://nij.ojp.gov/library/publications/crime-scene-investigation-guide-law-enforcement": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 2.0
+  },
+  "https://nij.ojp.gov/library/publications/death-investigation-guide-scene-investigator-2024": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.3
+  },
+  "https://nij.ojp.gov/library/publications/electronic-crime-scene-investigation-guide-first-responders-second-edition": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 1.7
+  },
+  "https://nij.ojp.gov/library/publications/eyewitness-evidence-guide-law-enforcement": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.3
+  },
+  "https://nij.ojp.gov/library/publications/fire-and-arson-scene-evidence-guide-public-safety-personnel": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 2.0
+  },
+  "https://nsgreg.nga.mil/JESC-approved.jsp": {
+   "status": "error",
+   "detail": "URLError: [Errno 11002] getaddrinfo failed",
+   "seconds": 2.1,
+   "retried": "2026-12-03 01:45"
+  },
+  "https://nssdc.gsfc.nasa.gov/planetary/planetfact.html": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.5
+  },
+  "https://ntrs.nasa.gov/citations/19770009539": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.7,
+   "retried": "2026-12-03 01:45"
+  },
+  "https://ntrs.nasa.gov/citations/19900009424": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.6,
+   "retried": "2026-12-03 01:45"
+  },
+  "https://nvlpubs.nist.gov/nistpubs/Legacy/BMS/nbsbuildingmaterialsstructures78.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.8
+  },
+  "https://nvlpubs.nist.gov/nistpubs/Legacy/MONO/nbsmonograph80.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.9
+  },
+  "https://nvlpubs.nist.gov/nistpubs/Legacy/MONO/nbsmonograph88.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.8
+  },
+  "https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular30e2.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.6
+  },
+  "https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular426.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular62e3.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://nvlpubs.nist.gov/nistpubs/Legacy/hb/nbshandbook28-1969p1.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.6
+  },
+  "https://oaktrust.library.tamu.edu/server/api/core/bitstreams/4411bff0-f7c4-4b65-8fb0-977beb7fcafa/content": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://oceanservice.noaa.gov/education/literacy.html": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.5
+  },
+  "https://oceanservice.noaa.gov/education/tutorial_tides/welcome.html": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://odphp.health.gov/our-work/nutrition-physical-activity/physical-activity-guidelines/current-guidelines": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.3
+  },
+  "https://ods.od.nih.gov/factsheets/list-VitaminsMinerals/": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.3
+  },
+  "https://ods.od.nih.gov/factsheets/list-all/": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.3
+  },
+  "https://ogc.osd.mil/Law-of-War/Practice-Documents/": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://opds.library.kiwix.org/catalog/v2/entries?category=other&lang=eng&count=200": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://openknowledge.fao.org/server/api/core/bitstreams/0f79d342-4b4c-4c5d-9b0a-0381824f9237/content": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.6
+  },
+  "https://orise.orau.gov/reacts/resources/references/index.html": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://osti.gov/biblio/5968023-maintaining-nutritional-adequacy-during-prolonged-food-crisis-basic-foods-post-nuclear-attack-use": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 1.3,
+   "final": "https://www.osti.gov/biblio/5968023"
+  },
+  "https://physics.nist.gov/cuu/Constants/": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://planthardiness.ars.usda.gov/pages/map-downloads": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 10.6
+  },
+  "https://plants.usda.gov/": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 1.0,
+   "final": "https://plants.sc.egov.usda.gov:443/"
+  },
+  "https://plants.usda.gov/home/downloads": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 1.0,
+   "final": "https://plants.sc.egov.usda.gov:443/home/downloads"
+  },
+  "https://poisonhelp.hrsa.gov/": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://policy.nrcs.usda.gov/landingpage/e462f84b-db53-4927-83a1-042ec494a476": {
+   "status": "other",
+   "code": 503,
+   "seconds": 0.7,
+   "retried": "2026-12-03 01:45"
+  },
+  "https://portal.cops.usdoj.gov/ResourceCenter/content.ashx/cops-w0875-pub.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://portal.cops.usdoj.gov/resourcecenter/content.ashx/cops-r1190-pub.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://poultry.extension.org/": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://pubchem.ncbi.nlm.nih.gov/periodic-table/": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.6
+  },
+  "https://pubs.nmsu.edu/_c/": {
+   "status": "error",
+   "detail": "RemoteDisconnected: Remote end closed connection without response",
+   "seconds": 0.2,
+   "retried": "2026-12-03 01:45"
+  },
+  "https://pubs.nmsu.edu/_l/L101/index.html": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://pubs.usgs.gov/circ/1325/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.6
+  },
+  "https://pubs.usgs.gov/fs/2001/0035/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.6
+  },
+  "https://pubs.usgs.gov/gip/TopographicMapSymbols/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.5
+  },
+  "https://pubs.usgs.gov/gip/dynamic/dynamic.html": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.6
+  },
+  "https://pubs.usgs.gov/gip/earthq1/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.6
+  },
+  "https://pubs.usgs.gov/gip/geotime/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://pubs.usgs.gov/gip/volc/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.7
+  },
+  "https://pubs.usgs.gov/publication/7000043": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.5
+  },
+  "https://pubs.usgs.gov/publication/cir1139": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 10.1
+  },
+  "https://pubs.usgs.gov/publication/cir1325": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.1
+  },
+  "https://pubs.usgs.gov/publication/fs20263023": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.6
+  },
+  "https://pubs.usgs.gov/publication/gip15": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.5
+  },
+  "https://pubs.usgs.gov/publication/mcs2026": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.3
+  },
+  "https://pubs.usgs.gov/publication/tm3A8": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 3.4
+  },
+  "https://quicksearch.dla.mil/qsdocdetails.aspx?ident_number=36903": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.8
+  },
+  "https://redbook.ntia.gov/about": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://remm.hhs.gov/download.htm": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://remm.hhs.gov/downloadmremm.htm": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://remm.hhs.gov/radtriage.htm": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://research-hub.nlr.gov/en/publications/fuel-from-farms-a-guide-to-small-scale-ethanol-production-second-/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://research.fs.usda.gov/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://research.fs.usda.gov/managingland/forestmanagement/silviculture": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.6
+  },
+  "https://research.fs.usda.gov/silvics": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.6
+  },
+  "https://research.fs.usda.gov/treesearch/32626": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.3
+  },
+  "https://research.fs.usda.gov/treesearch/33057": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.5
+  },
+  "https://research.fs.usda.gov/treesearch/62200": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.3
+  },
+  "https://research.fs.usda.gov/treesearch/7164": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.5
+  },
+  "https://responder.llnl.gov/sites/responder/files/2020-08/IND_ResponsePlanning_LLNL-TR-410067web.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://response.restoration.noaa.gov/cameochemicals": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.6
+  },
+  "https://rtlt.preptoolkit.fema.gov/Public": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.3
+  },
+  "https://science.nasa.gov/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 1.2
+  },
+  "https://science.nasa.gov/learn/basics-of-space-flight/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.1
+  },
+  "https://science.nasa.gov/learn/resources/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.9
+  },
+  "https://search.nal.usda.gov/": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.9,
+   "final": "https://search.nal.usda.gov/discovery/search?vid=01NAL_INST:MAIN"
+  },
+  "https://sma.nasa.gov/sma-disciplines/workmanship": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 5.6
+  },
+  "https://srac.msstate.edu/": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://stacks.cdc.gov/view/cdc/13428": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://stacks.cdc.gov/view/cdc/21748": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://standards.nasa.gov/standard/NASA/NASA-STD-87394": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.5
+  },
+  "https://static.e-publishing.af.mil/production/1/af_a3/publication/cfetp1t0x1/cfetp1t0x1.pdf": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://tdb.epa.gov/tdb/home": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.7
+  },
+  "https://tidesandcurrents.noaa.gov/education.html": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.5
+  },
+  "https://tidesandcurrents.noaa.gov/tide_predictions.html": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.5
+  },
+  "https://training.fema.gov/emiweb/is/icsresource/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.3
+  },
+  "https://training.fema.gov/emiweb/is/icsresource/assets/ics%20forms/nims%20ics%20forms%20booklet%20(v3).pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.8
+  },
+  "https://training.fema.gov/programs/nims-ics-position-specific/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://training.seer.cancer.gov/anatomy/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://ugspub.nr.utah.gov/publications/misc_pubs/MP-95-4.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.2
+  },
+  "https://unhabitat.org/interlocking-stabilised-soil-blocks-appropriate-earth-technologies-in-uganda": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 1.4,
+   "final": "https://unhabitat.org/knowledge/publications/interlocking-stabilised-soil-blocks-appropriate-earth-technologies-in-uganda"
+  },
+  "https://unstats.un.org/unsd/demographic-social/Standards-and-Methods/files/Principles_and_Recommendations/CRVS/M19Rev3-E.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.8
+  },
+  "https://usamriid.health.mil/assets/docs/training/QRG_SEP_2026.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.6
+  },
+  "https://usamriid.health.mil/index.cfm/training/resources": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.6
+  },
+  "https://uscode.house.gov/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.1
+  },
+  "https://volcanoes.usgs.gov/volcanic_ash/": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://webbook.nist.gov/chemistry/": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://www-pub.iaea.org/MTCD/Publications/PDF/EPR_FirstResponder_web.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.1
+  },
+  "https://www.acq.osd.mil/eie/afpmb/docs/techguides/tg26.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://www.acq.osd.mil/eie/afpmb/docs/techguides/tg30.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://www.acq.osd.mil/eie/afpmb/docs/techguides/tg36.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://www.acq.osd.mil/eie/afpmb/docs/techguides/tg41.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://www.acq.osd.mil/eie/afpmb/docs/techguides/tg44.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://www.acq.osd.mil/eie/afpmb/dveps.html": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://www.adfg.alaska.gov/index.cfm?adfg=hunting.meatcare": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://www.adfg.alaska.gov/index.cfm?adfg=livingwithbears.main": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 1.7
+  },
+  "https://www.adfg.alaska.gov/index.cfm?adfg=trapping.main": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.7
+  },
+  "https://www.afdc.energy.gov/fuels/properties": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.7,
+   "final": "https://afdc.energy.gov:443/fuels/properties"
+  },
+  "https://www.afro.who.int/publications/primary-eye-care-training-manual": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.7
+  },
+  "https://www.airnow.gov/publications/wildfire-smoke-guide/wildfire-smoke-a-guide-for-public-health-officials/": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://www.ams.usda.gov/grades-standards": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.1
+  },
+  "https://www.aphis.usda.gov/animal-emergencies": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.aphis.usda.gov/animal-emergencies/protecting-livestock-during-disaster": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.aphis.usda.gov/livestock-poultry-disease/avian/defend-the-flock/resources": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.archives.gov/founding-docs": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://www.archives.gov/preservation/family-archives": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://www.archives.gov/records-mgmt/essential-records/essential-records-guide": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://www.army.mil/call": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.ars.usda.gov/is/np/NutritiveValueofFoods/NutritiveValueofFoods.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://www.ars.usda.gov/is/np/honeybeediseases/honeybeediseases.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://www.ars.usda.gov/northeast-area/beltsville-md-barc/beltsville-agricultural-research-center/food-quality-laboratory/docs/ah66/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.5
+  },
+  "https://www.ars.usda.gov/ott/cotton-technology-transfer-and-education/publications/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.5
+  },
+  "https://www.bipm.org/en/publications/si-brochure": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.8
+  },
+  "https://www.bipm.org/en/publications/si-brochure/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.7
+  },
+  "https://www.blm.gov/programs/lands-and-realty/cadastral-survey/cadastral-tools": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.6
+  },
+  "https://www.bls.gov/ooh/": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.cancer.gov/publications/pdq": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://www.ccohs.ca/oshanswers/safety_haz/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.9,
+   "final": "https://www.ccohs.ca/oshanswers/safety_haz"
+  },
+  "https://www.cdc.gov/act-early/resources/milestones-checklist-by-age.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.cdc.gov/antibiotic-use/hcp/clinical-care/adult-outpatient.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/botulism/prevention/home-canned-foods.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/carbon-monoxide/about/index.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/chemical-emergencies/index.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/children-and-school-preparedness/before-during-after/helping-children-cope.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/cholera/treatment/index.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/clean-hands/about/index.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/dpdx/index.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/drinking-water/communication-resources/water-treatment-traveling.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/drinking-water/safety/index.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/field-epi-manual/php/about/field-epi-manual-preface.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/field-epi-manual/php/chapters/index.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/field-triage/index.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/floods/safety/index.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/global-water-sanitation-hygiene/about/about-household-water-treatment.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/growthcharts/index.htm": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/hantavirus/about/index.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/health-topics.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/healthy-pets/rodent-control/index.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/heat-health/about/index.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/heat-health/risk-factors/index.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/infection-control/hcp/disinfection-and-sterilization/index.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/landslides-and-mudslides/about/index.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/lice/index.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/lightning/about/index.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/malaria/hcp/clinical-guidance/index.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.cdc.gov/mmwr/volumes/66/rr/rr6601a1.htm": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/mmwr/volumes/73/rr/rr7304a1.htm": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.cdc.gov/mold-health/communication-resources/guide-to-mold-cleanup.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/mosquitoes/index.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.cdc.gov/natural-disasters/index.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/natural-disasters/safety/index.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/nchs/nvss/handbooks-and-guides.htm": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/nchs/nvss/instruction-manuals.htm": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/niosh/cold-stress/about/index.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.cdc.gov/niosh/docs/2007-107/default.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.cdc.gov/niosh/docs/2007-122/": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.cdc.gov/niosh/docs/2009-113/pdfs/2009-113.pdf": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/niosh/ershdb/default.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.cdc.gov/niosh/heat-stress/about/index.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/niosh/mining/": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/niosh/npg/default.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/niosh/npptl/respirators.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/niosh/outdoor-workers/about/insects-and-scorpions.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/niosh/outdoor-workers/about/venomous-snakes.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/niosh/outdoor-workers/about/venomous-spiders.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/pandemic-flu/php/national-strategy/index.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/pinkbook/hcp/table-of-contents/index.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/prepare-your-health/take-action/power-sources.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/project-firstline/": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/rabies/hcp/clinical-care/post-exposure-prophylaxis.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/rabies/index.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/radiation-emergencies/": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/radiation-emergencies/index.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/std/treatment-guidelines/default.htm": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/tb/hcp/clinical-guidance/index.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/tetanus/hcp/clinical-guidance/index.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/ticks/hcp/data-research/tickborne-disease-reference-guide/index.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-age.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/vaccines/hcp/storage-handling/index.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/water-emergency/about/how-to-disinfect-wells-after-an-emergency.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/water-emergency/about/index.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/water-emergency/hcp/toolkit/index.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/water-emergency/index.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.cdc.gov/water-emergency/php/toolkit/index.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/water-emergency/safety/guidelines-for-personal-hygiene-during-an-emergency.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.cdc.gov/winter-weather/about/index.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/winter-weather/prevention/index.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/yellow-book/hcp/about/index.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/yellow-book/hcp/contents/index.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/poisonings-envenomations-and-toxic-exposures-during-travel.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/water-disinfection-for-travelers.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.3
+  },
+  "https://www.census.gov/library/publications/2002/dec/pol_02-ma.html": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://www.cia.gov/stories/story/spotlighting-the-world-factbook-as-we-bid-a-fond-farewell/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://www.cia.gov/the-world-factbook/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4,
+   "final": "https://www.cia.gov/stories/story/spotlighting-the-world-factbook-as-we-bid-a-fond-farewell/"
+  },
+  "https://www.cisa.gov/publication/fog-documents": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.cisa.gov/resources-tools/resources/cyber-essentials": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.cisa.gov/safecom/field-operations-guides": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.cisa.gov/sites/default/files/publications/19_0307_CISA_EMP-Protection-Resilience-Guidelines.pdf": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cisa.gov/sites/default/files/publications/CGTTP_6-01_1B_Radiotelephone_Handbook.pdf": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.cisa.gov/topics/risk-management/electromagnetic-pulse-and-geomagnetic-disturbance": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.courses.netc.navy.mil/index.htm": {
+   "status": "error",
+   "detail": "URLError: [Errno 11001] getaddrinfo failed",
+   "seconds": 0.0,
+   "retried": "2026-12-03 01:45"
+  },
+  "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.cpsc.gov/s3fs-public/5123_SafetyAlert_PortableGenerators_102021.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.2
+  },
+  "https://www.dco.uscg.mil/Portals/9/CG-5R/MassRescueOps/CGADD%20COMDINST%2016130_2H.pdf": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.dco.uscg.mil/Portals/9/CG-5R/nsarc/Land_SAR_Addendum/Published_Land%20SAR%20Addendum%20(1118111)%20-%20Bookmark.pdf": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.dhs.gov/sites/default/files/2025-08/25_0827_st_second_edition_2025_RDD_Immediate_Response_Guidance.pdf": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.dhs.gov/stopthebleed": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.dhs.gov/xlibrary/assets/st/st-120108-final-shoring-guidebook.pdf": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.dietaryguidelines.gov/": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://www.digitalpreservation.gov/personalarchiving/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.6
+  },
+  "https://www.dliflc.edu/resources/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.9
+  },
+  "https://www.dnr.state.mn.us/safety/ice/thickness.html": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://www.drought.gov/what-is-drought/drought-basics": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://www.eac.gov/election-officials/clearinghouse-resources-results-canvassing-certification": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 1.4
+  },
+  "https://www.eac.gov/election-officials/election-management-guidelines": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.5
+  },
+  "https://www.ecfr.gov/": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://www.ecfr.gov/current/title-47/chapter-I/subchapter-D/part-97": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.6
+  },
+  "https://www.ecfr.gov/current/title-9/chapter-III": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://www.eia.gov/energyexplained/electricity/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://www.eia.gov/energyexplained/units-and-calculators/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://www.ems.gov/": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.energy.gov/cmei/systems/windexchange/small-wind-guidebook": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://www.energy.gov/documents/doe-hdbk-1011-92vol1": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://www.energy.gov/documents/doe-hdbk-1012-92vol1": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://www.energy.gov/documents/doe-hdbk-1013-92-vol1": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.6
+  },
+  "https://www.energy.gov/documents/doe-hdbk-1016-93vol1": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://www.energy.gov/documents/doe-hdbk-1018-93vol1": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://www.energy.gov/documents/doe-hdbk-1084-95": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://www.energy.gov/ehss/articles/doe-hdbk-1010-92": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.1
+  },
+  "https://www.energy.gov/ehss/articles/doe-hdbk-10141-92": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.1
+  },
+  "https://www.energy.gov/ehss/articles/doe-hdbk-10151-93": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.1
+  },
+  "https://www.energy.gov/ehss/articles/doe-hdbk-10161-93": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 1.3
+  },
+  "https://www.energy.gov/ehss/articles/doe-hdbk-10171-93": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 1.3
+  },
+  "https://www.energy.gov/ehss/articles/doe-hdbk-10181-93": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 1.1
+  },
+  "https://www.energy.gov/ehss/articles/doe-hdbk-10191-93": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.1
+  },
+  "https://www.energy.gov/ehss/articles/doe-std-1090-2020": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.1
+  },
+  "https://www.energy.gov/energysaver/insulation": {
+   "status": "gone",
+   "code": 404,
+   "seconds": 0.2,
+   "retried": "2026-12-03 01:45"
+  },
+  "https://www.energy.gov/sites/default/files/2022-08/energy-saver-guide-2022.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.1
+  },
+  "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1092-2013.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.2
+  },
+  "https://www.energy.gov/sites/prod/files/2014/05/f15/steamsourcebook.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.2
+  },
+  "https://www.energy.gov/sites/prod/files/2015/12/f28/united-states-electricity-industry-primer.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.2
+  },
+  "https://www.epa.gov/aegl/compiled-acute-exposure-guideline-values-aegls": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://www.epa.gov/agstar/agstar-project-development-handbook": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://www.epa.gov/air-quality/wildland-fires-and-smoke": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://www.epa.gov/asbestos": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.1
+  },
+  "https://www.epa.gov/burnwise": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://www.epa.gov/burnwise/best-wood-burning-practices": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.1
+  },
+  "https://www.epa.gov/eco-research/ecoregions": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.1
+  },
+  "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.1
+  },
+  "https://www.epa.gov/insect-repellents": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://www.epa.gov/lead": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.1
+  },
+  "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.2
+  },
+  "https://www.epa.gov/natural-disasters/flooding": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://www.epa.gov/pesticide-worker-safety/recognition-and-management-pesticide-poisonings": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.1
+  },
+  "https://www.epa.gov/privatewells": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.1
+  },
+  "https://www.epa.gov/radiation/federal-guidance-radiation-protection": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.1
+  },
+  "https://www.epa.gov/radiation/pag-manuals-and-resources": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://www.epa.gov/septic": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.1
+  },
+  "https://www.epa.gov/septic/frequent-questions-septic-systems": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://www.epa.gov/septic/onsite-wastewater-treatment-and-disposal-systems": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://www.epa.gov/sites/default/files/2020-11/documents/agstar-operator-guidebook.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://www.epa.gov/waterresilience": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://www.epa.gov/waterutilityresponse/water-utility-response-go-plus-mobile-application": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://www.epa.gov/wildfires/wildfire-smoke-guide-public-health-officials": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.2
+  },
+  "https://www.ers.usda.gov/publications/pub-details?pubid=41881": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.9,
+   "final": "https://www.ers.usda.gov/publications/41881"
+  },
+  "https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/index.html": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentID/99861": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/airplane_handbook": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://www.faa.gov/regulationspolicies/handbooksmanuals/aviation/faa-h-8083-28-aviation-weather-handbook": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4,
+   "final": "https://www.faa.gov/regulationspolicies/handbooksmanuals/aviation/faa-h-8083-28b-aviation-weather-handbook"
+  },
+  "https://www.fao.org/4/ah635e/ah635e00.htm": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://www.fao.org/4/ah637e/ah637e00.htm": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://www.fao.org/4/i0523e/i0523e00.htm": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://www.fao.org/4/i2433e/i2433e00.htm": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://www.fao.org/4/r4082e/r4082e00.htm": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://www.fao.org/4/t0279e/t0279e00.htm": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://www.fao.org/4/t0512e/T0512e00.htm": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://www.fao.org/4/t0541e/T0541E00.htm": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://www.fao.org/4/t0690e/t0690e00.htm": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://www.fao.org/4/t0756e/t0756e00.htm": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://www.fao.org/4/t1838e/t1838e00.htm": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://www.fao.org/4/w7241e/w7241e00.htm": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://www.fao.org/4/x0490e/x0490e00.htm": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://www.fao.org/4/x0560e/x0560e00.htm": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://www.fao.org/4/x3996e/x3996e00.htm": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://www.fao.org/4/x5328e/x5328e00.htm": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://www.fao.org/4/x5555e/x5555e00.htm": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://www.fao.org/4/x6932e/x6932e00.htm": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://www.fao.org/4/y2809e/y2809e00.htm": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://www.fao.org/4/y5169e/y5169e00.htm": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://www.fao.org/4/y5686e/y5686e00.htm": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://www.fao.org/fishery/static/FAO_Training/FAO_Training/General/intro_e.htm": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://www.fao.org/infoods/infoods/tables-and-databases/faoinfoods-databases/en/": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://www.fao.org/seeds/en": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.9
+  },
+  "https://www.fao.org/sustainable-agricultural-mechanization/resources/publications/details/en/c/450704/": {
+   "status": "gone",
+   "code": 404,
+   "seconds": 0.1,
+   "retried": "2026-12-03 01:45"
+  },
+  "https://www.fda.gov/drugs/bioterrorism-and-drug-preparedness/potassium-iodide-ki": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://www.fda.gov/drugs/drug-approvals-and-databases/approved-drug-products-therapeutic-equivalence-evaluations-orange-book": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://www.fda.gov/emergency-preparedness-and-response/mcm-legal-regulatory-and-policy-framework/expiration-dating-extension": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.5
+  },
+  "https://www.fda.gov/emergency-situations-medical-devices": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.5,
+   "final": "https://www.fda.gov/medical-devices/medical-device-safety/emergency-situations-medical-devices"
+  },
+  "https://www.fda.gov/food/fda-food-code/food-code-2026": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://www.fda.gov/food/foodborne-pathogens/bad-bug-book-second-edition": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://www.fda.gov/food/milk-guidance-documents-regulatory-information/national-conference-interstate-milk-shipments-ncims-model-documents": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.1
+  },
+  "https://www.fda.gov/food/seafood-guidance-documents-regulatory-information/fish-and-fishery-products-hazards-and-controls": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.3
+  },
+  "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/potassium-iodide-thyroid-blocking-agent-radiation-emergencies": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://www.federalreserve.gov/aboutthefed/the-fed-explained.htm": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.2
+  },
+  "https://www.fema.gov/emergency-managers/national-preparedness/frameworks/response": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.fema.gov/emergency-managers/national-preparedness/plan": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.fema.gov/emergency-managers/national-preparedness/plan/evacuation-shelter-in-place": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.fema.gov/emergency-managers/nims": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.fema.gov/emergency-managers/nims/components": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.fema.gov/emergency-managers/nims/components/nqs-supplemental-documents": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.fema.gov/emergency-managers/risk-management/building-science/publications?name=232": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.fema.gov/emergency-managers/risk-management/building-science/publications?name=320": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.fema.gov/emergency-managers/risk-management/building-science/publications?name=361": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.fema.gov/emergency-managers/risk-management/building-science/publications?name=499": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.fema.gov/emergency-managers/risk-management/building-science/publications?name=P-55": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.fema.gov/emergency-managers/risk-management/building-science/publications?name=wildfire": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.fema.gov/emergency-managers/risk-management/building-science/safe-rooms/resources": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.fema.gov/pdf/emergency/usr/usr_fog_sept_25_2003_color_final.pdf": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.fema.gov/sites/default/files/2020-07/fema_DRRA-1209-planning-considerations-evacuation-shelter-in-place_guide.pdf": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.fema.gov/sites/default/files/2020-07/fema_ESF_6_Mass-Care.pdf": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.fema.gov/sites/default/files/2020-07/hazardous-materials-incidents.pdf": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.fema.gov/sites/default/files/2020-08/fema_earthquakes_fema-p-530-earthquake-safety-at-home-march-2020.pdf": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.fema.gov/sites/default/files/2026-07/fema_building-science_p-259_072026.pdf": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.fema.gov/sites/default/files/documents/fema_b-526-eq-safety-checklist.pdf": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.fema.gov/sites/default/files/documents/fema_biological-incident-kpf-2022.pdf": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.fema.gov/sites/default/files/documents/fema_building-science-catalog_12-29-21.pdf": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.fema.gov/sites/default/files/documents/fema_building-science_builders-guide-construction-wildfire-zones_p-737.pdf": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.fema.gov/sites/default/files/documents/fema_chemical-incident-kpf-2022.pdf": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.fema.gov/sites/default/files/documents/fema_npd_developing-and-maintaining-emergency_052125.pdf": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.fema.gov/sites/default/files/documents/fema_nuc-detonation-planning-guide.pdf": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.fema.gov/sites/default/files/documents/fema_nuclear-detonation-preparedness_communicating-in-the-immediate-aftermath_v3_2024.pdf": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.fema.gov/sites/default/files/documents/fema_oet-72-hour-nuclear-detonation-response-guidance.pdf": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.fema.gov/sites/default/files/documents/fema_p-804-technical-advisory_072023.pdf": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.fema.gov/sites/default/files/documents/fema_rsl_fema-p-361-safe-rooms-for-tornadoes-and-hurricanes_042025.pdf": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.fema.gov/sites/default/files/documents/fema_shelter-in-place_guidance.pdf": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.fgdc.gov/usng": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.5
+  },
+  "https://www.fhwa.dot.gov/bridge/inspection/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.5
+  },
+  "https://www.fhwa.dot.gov/construction/pubs/ots15002.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://www.fhwa.dot.gov/engineering/hydraulics/library_arc.cfm?pub_number=7&id=13": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.5
+  },
+  "https://www.fhwa.dot.gov/environment/recreational_trails/publications/fs_publications/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.5
+  },
+  "https://www.fjc.gov/collection/reference-manuals": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 2.8
+  },
+  "https://www.fjc.gov/content/396456/reference-manual-scientific-evidence-fourth-edition": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 2.6
+  },
+  "https://www.fletc.gov/legal-resources": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.fmcs.gov/resources/": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://www.fmcsa.dot.gov/regulations/cargo-securement/drivers-handbook-cargo-securement": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.fna.usda.gov/tn/fbg": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.3
+  },
+  "https://www.foodsafety.gov/food-safety-charts": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.foodsafety.gov/food-safety-charts/food-safety-during-power-outage": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.fpl.fs.usda.gov/documnts/fplgtr/fplgtr117.pdf": {
+   "status": "other",
+   "code": 502,
+   "seconds": 0.8,
+   "retried": "2026-12-03 01:45"
+  },
+  "https://www.fpl.fs.usda.gov/documnts/misc/em7700_8--entire-publication.pdf": {
+   "status": "other",
+   "code": 502,
+   "seconds": 0.7,
+   "retried": "2026-12-03 01:45"
+  },
+  "https://www.fpl.fs.usda.gov/documnts/techline/fuel-value-calculator.pdf": {
+   "status": "other",
+   "code": 502,
+   "seconds": 0.7,
+   "retried": "2026-12-03 01:45"
+  },
+  "https://www.fs.usda.gov/database/feis/": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://www.fs.usda.gov/nac/resources/publications/index.php": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.8
+  },
+  "https://www.fs.usda.gov/sites/default/files/fs_media/fs_document/trail-maintenance-notebook.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://www.fs.usda.gov/t-d/php/library_card.php?p_num=8824+2803": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.6
+  },
+  "https://www.fs.usda.gov/t-d/programs/forest_mgmt/projects/lowvolroads/": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.6
+  },
+  "https://www.fs.usda.gov/t-d/pubs/htmlpubs/htm07232806/": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.5
+  },
+  "https://www.fs.usda.gov/t-d/pubs/pdfpubs/pdf21232805P/2123_2805P_Trail_Inspec_Guide_150_dpi_508_08_25_22_.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://www.fs.usda.gov/visit/know-before-you-go": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://www.fs.usda.gov/visit/know-before-you-go/if-you-get-lost": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://www.fs.usda.gov/wildflowers/ethnobotany/food/index.shtml": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.5
+  },
+  "https://www.fs.usda.gov/wildflowers/ethnobotany/medicinal/index.shtml": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.3
+  },
+  "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/smoking-meat-and-poultry": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/steps-keep-food-safe": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.fsis.usda.gov/guidelines/2021-0014": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.fsis.usda.gov/sites/default/files/media_file/2020-12/Kitchen-Companion.pdf": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.fws.gov/federal-register-publication/national-wildlife-refuge-system-2026-2027-station-specific-hunting-0": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.3
+  },
+  "https://www.gao.gov/greenbook": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.gao.gov/products/nsiad-86-62": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.gao.gov/yellowbook": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.genome.gov/genetics-glossary": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://www.gov.uk/government/collections/immunisation-against-infectious-disease-the-green-book": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://www.gov.uk/government/publications/the-ship-captains-medical-guide": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://www.govinfo.gov/": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.2
+  },
+  "https://www.govinfo.gov/app/details/CDOC-110hdoc49": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.3
+  },
+  "https://www.govinfo.gov/app/details/CDOC-117sdoc12": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://www.govinfo.gov/app/details/GOVPUB-A-PURL-gpo18687": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://www.govinfo.gov/app/details/GOVPUB-HE20-PURL-gpo20582": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://www.govinfo.gov/app/details/GPO-RIDDICK-1992": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.2
+  },
+  "https://www.govinfo.gov/app/details/GPO-STYLEMANUAL-2016": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.2
+  },
+  "https://www.govinfo.gov/app/details/HMAN-119": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://www.govinfo.gov/content/pkg/CDOC-108hdoc94/pdf/CDOC-108hdoc94.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.2
+  },
+  "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-part1910-subpartS.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.2
+  },
+  "https://www.govinfo.gov/content/pkg/CFR-2025-title47-vol1/pdf/CFR-2025-title47-vol1-part15.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.2
+  },
+  "https://www.govinfo.gov/content/pkg/CFR-2025-title47-vol5/pdf/CFR-2025-title47-vol5-part95.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.2
+  },
+  "https://www.govinfo.gov/content/pkg/CFR-2025-title47-vol5/pdf/CFR-2025-title47-vol5-part97.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.2
+  },
+  "https://www.govinfo.gov/content/pkg/GPO-STYLEMANUAL-2016/pdf/GPO-STYLEMANUAL-2016.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://www.govinfo.gov/features/pocket-constitution": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.2
+  },
+  "https://www.gps.gov/": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.6
+  },
+  "https://www.gps.gov/sites/default/files/2025-07/2020-SPS-performance-standard.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://www.health.qld.gov.au/rrcsu/clinical-manuals/primary-clinical-care-manual-pccm": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.4
+  },
+  "https://www.healthdirect.gov.au/first-aid": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 1.0,
+   "final": "https://www.healthdirect.gov.au/treatments-and-self-care/first-aid/first-aid"
+  },
+  "https://www.healthquality.va.gov/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 1.2
+  },
+  "https://www.healthquality.va.gov/guidelines/CD/asthma/index.asp": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.5
+  },
+  "https://www.healthquality.va.gov/guidelines/CD/copd/index.asp": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://www.healthquality.va.gov/guidelines/CD/diabetes/index.asp": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://www.healthquality.va.gov/guidelines/CD/htn/index.asp": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://www.healthquality.va.gov/guidelines/MH/mdd/index.asp": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://www.healthquality.va.gov/guidelines/MH/ptsd/index.asp": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://www.healthquality.va.gov/guidelines/WH/up/index.asp": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://www.hprc-online.org/resources-partners/whec/clinical-care/clinical-practice-guideline-prevention-diagnosis-and": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.6
+  },
+  "https://www.hse.gov.uk/pubns/books/hsg129.htm": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://www.hse.gov.uk/woodworking/": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://www.huduser.gov/portal/publications/destech/inspection.html": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 1.0
+  },
+  "https://www.huduser.gov/portal/publications/destech/rehabgds.html": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.6
+  },
+  "https://www.huduser.gov/portal/sites/default/files/pdf/Guide-Durability-by-Design.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://www.huduser.gov/publications/pdf/residential.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://www.icams-portal.gov/resources/ofcm/fmh/FMH1/fmh1_2019.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://www.ilo.org/global/publications/ilo-bookstore/order-online/books/WCMS_PUBL_9221035670_EN/lang--en/index.htm": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 2.1,
+   "final": "https://www.ilo.org/publications/small-scale-brickmaking-tm-6"
+  },
+  "https://www.insarag.org/methodology/insarag-guidelines/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.6,
+   "final": "https://insarag.org/methodology/insarag-guidelines/"
+  },
+  "https://www.irs.gov/publications/p583": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://www.itl.nist.gov/div898/handbook/": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.6
+  },
+  "https://www.itu.int/hub/publication/r-reg-rr-2024/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.7
+  },
+  "https://www.itu.int/rec/R-REC-M.1677-1-200910-I/en": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.7
+  },
+  "https://www.justice.gov/jm/1-16000-department-justice-policy-use-force": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://www.justice.gov/jm/justice-manual": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.1
+  },
+  "https://www.loc.gov/catdir/cpso/lcco/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.3
+  },
+  "https://www.loc.gov/free-to-use/": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.1
+  },
+  "https://www.loc.gov/nls/services-and-resources/informational-publications/braille-resources-for-transcribers-and-teachers-of-braille/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.1
+  },
+  "https://www.loc.gov/preservation/care/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.3
+  },
+  "https://www.loc.gov/preservation/digital/formats/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://www.loc.gov/preservation/emergprep/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://www.marines.mil/Portals/1/MCRP%203-40.3C%20With%20Erratum%20z.pdf": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.med.navy.mil/Portals/62/Documents/NMFSC/NMLPDC/Hospital%20Corpsman%20Basic%20Skills%20Program/Hospital%20Corpsman%20Personal%20Qualification%20Standards/HMPQS%20Instructions/NAVEDTRA%2043699-2A%20Hospital%20Corpsman%20PQS.pdf?ver=QnH5DD39CaLRzxPbSTW-DA%3D%3D": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.medicalcountermeasures.gov/barda/cbrn/prism": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://www.mvp.usace.army.mil/Portals/57/MVP%20Flood%20Fight%20Handbook%202022.pdf": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.8
+  },
+  "https://www.nal.usda.gov/animal-health-and-welfare/beekeeping": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://www.nasa.gov/history/history-publications-and-resources/nasa-history-series/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.1
+  },
+  "https://www.nasa.gov/learning-resources/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.1
+  },
+  "https://www.navcen.uscg.gov/light-list-annual-publication": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.5,
+   "final": "https://navcen.uscg.gov:443/light-list-annual-publication"
+  },
+  "https://www.navcen.uscg.gov/maritime-telecommunications": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.5,
+   "final": "https://navcen.uscg.gov:443/maritime-telecommunications"
+  },
+  "https://www.navcen.uscg.gov/navigation-rules-amalgamated": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4,
+   "final": "https://navcen.uscg.gov:443/navigation-rules-amalgamated"
+  },
+  "https://www.navcen.uscg.gov/sites/default/files/pdf/navRules/Handbook/Nav%20Rules%20Handbook_Corrected_08-12-2024.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3,
+   "final": "https://navcen.uscg.gov:443/sites/default/files/pdf/navRules/Handbook/Nav%20Rules%20Handbook_Corrected_08-12-2024.pdf"
+  },
+  "https://www.navsea.navy.mil/Home/SUPSALV/00C3-Diving/Diving-Publications/": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.ncbi.nlm.nih.gov/books/NBK501922/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://www.ncbi.nlm.nih.gov/books/NBK620891/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.1
+  },
+  "https://www.nccih.nih.gov/health/herbsataglance": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.6
+  },
+  "https://www.ncei.noaa.gov/access/search/data-search/normals-annualseasonal-1991-2020": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 1.0,
+   "final": "https://www.ncei.noaa.gov/access/search/data-search/normals-annualseasonal-1991-2020/"
+  },
+  "https://www.ncei.noaa.gov/products/crowdmag-magnetic-data": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.8,
+   "final": "https://geomag.colorado.edu/crowdmag"
+  },
+  "https://www.ncei.noaa.gov/products/land-based-station/comparative-climatic-data": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.3
+  },
+  "https://www.ncei.noaa.gov/products/world-magnetic-model": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 1.1,
+   "final": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases"
+  },
+  "https://www.netc.navy.mil/Resources/NETC-Directives/NETC-NAVEDTRA-Manuals/": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.nga.mil/resources/Maritime_Safety_Products_and_Services.html": {
+   "status": "error",
+   "detail": "URLError: [Errno 11002] getaddrinfo failed",
+   "seconds": 2.0,
+   "retried": "2026-12-03 01:45"
+  },
+  "https://www.nhc.noaa.gov/prepare/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.3
+  },
+  "https://www.nhc.noaa.gov/prepare/marine.php": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.3
+  },
+  "https://www.nhlbi.nih.gov/health": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://www.nhs.uk/conditions/burns-and-scalds/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.5
+  },
+  "https://www.nhs.uk/our-policies/terms-and-conditions/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.5
+  },
+  "https://www.nia.nih.gov/health/topics": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.8,
+   "final": "https://www.nia.nih.gov/health"
+  },
+  "https://www.niams.nih.gov/health-topics": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.1
+  },
+  "https://www.nichd.nih.gov/about/org/der/branches/cdbb/nationalreadingpanelpubs": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://www.nidcd.nih.gov/health": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.8
+  },
+  "https://www.nidcd.nih.gov/health/american-sign-language": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 1.2
+  },
+  "https://www.nidcr.nih.gov/health-info": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 2.0
+  },
+  "https://www.niddk.nih.gov/health-information": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7
+  },
+  "https://www.nigms.nih.gov/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.6
+  },
+  "https://www.nimh.nih.gov/health/topics": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://www.nimh.nih.gov/health/topics/coping-with-traumatic-events": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://www.ninds.nih.gov/health-information/disorders": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.7
+  },
+  "https://www.nist.gov/itl/smallbusinesscyber/nist-cybersecurity-framework-0": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.9
+  },
+  "https://www.nist.gov/pml/nist-technical-note-1297": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://www.nist.gov/pml/owm/nist-handbook-133-current-edition": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://www.nist.gov/pml/owm/publications/nist-handbooks/handbook-130-current-edition": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4,
+   "final": "https://www.nist.gov/pml/owm/nist-handbook-130-current-edition"
+  },
+  "https://www.nist.gov/pml/owm/publications/nist-handbooks/handbook-44-current-edition": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.6,
+   "final": "https://www.nist.gov/pml/owm/nist-handbook-44-current-edition"
+  },
+  "https://www.nist.gov/pml/periodic-table-elements": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://www.nist.gov/pml/special-publication-330": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.1
+  },
+  "https://www.nist.gov/pml/special-publication-811": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.3
+  },
+  "https://www.nist.gov/pml/time-and-frequency-division/popular-links/time-frequency-z": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.6
+  },
+  "https://www.nist.gov/pml/time-and-frequency-division/time-distribution/radio-station-wwv": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.6
+  },
+  "https://www.nist.gov/publications/care-and-handling-cds-and-dvds-guide-librarians-and-archivists": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.5
+  },
+  "https://www.nist.gov/publications/international-system-units-si-2019-edition": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.6
+  },
+  "https://www.nist.gov/publications/international-system-units-si-conversion-factors-general-use": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.5
+  },
+  "https://www.nist.gov/publications/nist-handbook-44-specifications-tolerances-and-other-technical-requirements-weighing-18": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.8
+  },
+  "https://www.nist.gov/publications/nist-time-and-frequency-radio-stations-wwv-wwvh-and-wwvb": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.6
+  },
+  "https://www.nist.gov/publications/nist-time-and-frequency-services": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.8
+  },
+  "https://www.noaa.gov/jetstream": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://www.noaa.gov/jetstream/appendix/downloads": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.2
+  },
+  "https://www.nps.gov/articles/10essentials.htm": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.1
+  },
+  "https://www.nps.gov/articles/hiking-safety.htm": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.1
+  },
+  "https://www.nps.gov/articles/leave-no-trace-seven-principles.htm": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.1
+  },
+  "https://www.nps.gov/dena/planyourvisit/part2medicalissues.htm": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.1
+  },
+  "https://www.nps.gov/museum/publications/conserveogram/cons_toc.html": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.2,
+   "final": "https://www.nps.gov/subjects/museums/index.htm"
+  },
+  "https://www.nps.gov/orgs/1739/preservation-briefs.htm": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.1
+  },
+  "https://www.nps.gov/orgs/1739/preservation-tech-notes.htm": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.1
+  },
+  "https://www.nps.gov/orgs/1739/upload/preservation-brief-02-repointing.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.1
+  },
+  "https://www.nps.gov/orgs/1739/upload/preservation-brief-05-adobe.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.1
+  },
+  "https://www.nps.gov/subjects/bears/safety.htm": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.1
+  },
+  "https://www.nps.gov/subjects/geology/index.htm": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.1
+  },
+  "https://www.nps.gov/subjects/healthandsafety/trip-planning-guide.htm": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.1
+  },
+  "https://www.nps.gov/subjects/museums/conserve-o-grams.htm": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.1
+  },
+  "https://www.nps.gov/subjects/museums/museumhandbook.htm": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.1
+  },
+  "https://www.nrc.gov/about-nrc/emerg-preparedness.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.nrcs.usda.gov/conservation-basics/water/hh-technical-information": {
+   "status": "error",
+   "detail": "TimeoutError: The read operation timed out",
+   "seconds": 25.1,
+   "retried": "2026-12-03 01:46"
+  },
+  "https://www.nrcs.usda.gov/resources/guides-and-instructions/keys-to-soil-taxonomy": {
+   "status": "error",
+   "detail": "TimeoutError: The read operation timed out",
+   "seconds": 25.1,
+   "retried": "2026-12-03 01:46"
+  },
+  "https://www.nrcs.usda.gov/resources/guides-and-instructions/technical-references-for-soils": {
+   "status": "error",
+   "detail": "TimeoutError: The read operation timed out",
+   "seconds": 25.2,
+   "retried": "2026-12-03 01:47"
+  },
+  "https://www.nrcs.usda.gov/sites/default/files/2023-01/7385.pdf": {
+   "status": "error",
+   "detail": "TimeoutError: The read operation timed out",
+   "seconds": 25.1,
+   "retried": "2026-12-03 01:47"
+  },
+  "https://www.nrcs.usda.gov/sites/default/files/2023-05/NRCS%20Agricultural%20Handbook%20590.pdf": {
+   "status": "error",
+   "detail": "RemoteDisconnected: Remote end closed connection without response",
+   "seconds": 19.3,
+   "retried": "2026-12-03 01:47"
+  },
+  "https://www.nrcs.usda.gov/sites/default/files/2025-01/Field-Book-for-Describing-and-Sampling-Soils-v4.pdf": {
+   "status": "error",
+   "detail": "TimeoutError: The read operation timed out",
+   "seconds": 25.1,
+   "retried": "2026-12-03 01:48"
+  },
+  "https://www.nrs.fs.usda.gov/pubs/gtr/gtr_nrs79.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.9
+  },
+  "https://www.ntia.gov/page/united-states-frequency-allocation-chart": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://www.nwcg.gov/publications/pms053": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://www.nwcg.gov/publications/pms212": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.1
+  },
+  "https://www.nwcg.gov/publications/pms425-1": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://www.nwcg.gov/publications/pms437": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://www.nwcg.gov/publications/pms442": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://www.nwcg.gov/publications/pms447-1": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://www.nwcg.gov/publications/pms461": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.1
+  },
+  "https://www.nwcg.gov/publications/pms475": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://www.nwcg.gov/publications/pms510": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://www.nwcg.gov/publications/pms560": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://www.ohchr.org/en/instruments-mechanisms/instruments/protocol-additional-geneva-conventions-12-august-1949-and": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.ohchr.org/en/instruments-mechanisms/instruments/protocol-additional-geneva-conventions-12-august-1949-and-0": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.onetcenter.org/database.html": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 2.7
+  },
+  "https://www.osha.gov/heat/heat-app": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3,
+   "final": "https://www.osha.gov/heat-exposure"
+  },
+  "https://www.osha.gov/hurricane/checklist": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.6
+  },
+  "https://www.osha.gov/laboratories": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://www.osha.gov/medical-first-aid": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://www.osha.gov/otm": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.1
+  },
+  "https://www.osha.gov/publications/bytype/quickcards": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.1
+  },
+  "https://www.osha.gov/respiratory-protection": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://www.osha.gov/sites/default/files/publications/OSHA3170.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.1
+  },
+  "https://www.osha.gov/sites/default/files/publications/OSHA4480.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.1
+  },
+  "https://www.osha.gov/sites/default/files/publications/osha3080.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.2,
+   "final": "https://www.osha.gov/sites/default/files/publications/OSHA3080.pdf"
+  },
+  "https://www.osha.gov/trenching-excavation": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://www.osha.gov/woodworking/hazards-solutions": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://www.osti.gov/biblio/10169141": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://www.osti.gov/biblio/1218156": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.5
+  },
+  "https://www.osti.gov/biblio/4026835": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://www.osti.gov/biblio/4270762": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://www.osti.gov/biblio/5206099": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://www.osti.gov/biblio/5866926": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.6,
+   "final": "https://www.osti.gov/errors/error429.html"
+  },
+  "https://www.osti.gov/biblio/6054362": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.6,
+   "final": "https://www.osti.gov/errors/error429.html"
+  },
+  "https://www.osti.gov/biblio/6852629": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.6,
+   "final": "https://www.osti.gov/errors/error429.html"
+  },
+  "https://www.osti.gov/biblio/6959528": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.6,
+   "final": "https://www.osti.gov/errors/error429.html"
+  },
+  "https://www.osti.gov/biblio/808812": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.6,
+   "final": "https://www.osti.gov/errors/error429.html"
+  },
+  "https://www.osti.gov/biblio/814086": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.7,
+   "final": "https://www.osti.gov/errors/error429.html"
+  },
+  "https://www.osti.gov/servlets/purl/6131096": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://www.paho.org/en/documents/management-dead-bodies-after-disasters-field-manual-first-responders-2nd-edition-revised": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 1.5
+  },
+  "https://www.phmsa.dot.gov/training/hazmat/dot-chart-17-markings-labeling-and-placarding-guide": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.phmsa.dot.gov/training/hazmat/erg/emergency-response-guidebook-erg": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.ptsd.va.gov/disaster_events/for_providers/psychological_first_aid.asp": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.5
+  },
+  "https://www.ptsd.va.gov/disaster_events/for_providers/skills_psych_recovery.asp": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.5
+  },
+  "https://www.publications.usace.army.mil/Portals/76/EM%20385-1-1%20_EFFECTIVE%2015%20March%202024.pdf": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.rd.usda.gov/files/UEP_Bulletin_1724E-200.pdf": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.rd.usda.gov/sites/default/files/UEP_Bulletin_1728F-804.pdf": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.ready.gov/avalanche": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.ready.gov/be-informed": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.ready.gov/food": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.ready.gov/hazmat": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.ready.gov/power-outages": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.ready.gov/publications": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.ready.gov/radiation": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.ready.gov/recovering-disaster": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.ready.gov/sites/default/files/2019.CERT_.Basic_.PM_FINAL_508c.pdf": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.ready.gov/sites/default/files/2021-11/are-you-ready-guide.pdf": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.ready.gov/sites/default/files/2025-02/fema_full-suite-hazard-info-sheets.pdf": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.ready.gov/water": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.sare.org/resources/building-soils-for-better-crops/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.5
+  },
+  "https://www.sare.org/resources/manage-insects-on-your-farm/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.7
+  },
+  "https://www.sare.org/resources/manage-weeds-on-your-farm/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 1.1
+  },
+  "https://www.sare.org/resources/managing-cover-crops-profitably-3rd-edition/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 1.0
+  },
+  "https://www.sarsat.noaa.gov/emergency-406-beacons/": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.2
+  },
+  "https://www.sba.gov/business-guide": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 1.6,
+   "final": "https://www.sba.gov/counseling/#business-guide"
+  },
+  "https://www.spaceweather.gov/communities/radio-communications": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.6
+  },
+  "https://www.spaceweather.gov/noaa-scales-explanation": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://www.standards.doe.gov/standards-documents/1000/1090-AStd-2020": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.2,
+   "final": "https://www.energy.gov/ehss/doe-technical-standards-program"
+  },
+  "https://www.state.gov/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.1
+  },
+  "https://www.stlouisfed.org/education": {
+   "status": "error",
+   "detail": "TimeoutError: The read operation timed out",
+   "seconds": 25.1,
+   "retried": "2026-12-03 01:48"
+  },
+  "https://www.trngcmd.marines.mil/Portals/207/Docs/TBS/MCRP%203-40.3B%20Radio%20Operators%20Handbook.pdf": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.uky.edu/KGS/rocksmineral/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.5
+  },
+  "https://www.un.org/en/about-us/un-charter/full-text": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://www.un.org/en/about-us/universal-declaration-of-human-rights": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://www.unhcr.org/sites/default/files/2026-03/unhcr-wash-manual-8th-edition-march-2026.pdf": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.unicef.org/": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.1
+  },
+  "https://www.unocha.org/publications/report/world/guiding-principles-internal-displacement-2004": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://www.unocha.org/publications/report/world/un-disaster-assessment-and-coordination-undac-field-handbook-7th-edition-2018": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://www.usbr.gov/power/data/fist_pub.html": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://www.usbr.gov/tsc/techreferences/mands/geologyfieldmanual.html": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://www.usbr.gov/tsc/techreferences/mands/manuals.html": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://www.usbr.gov/tsc/techreferences/mands/wmm/index.htm": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.3
+  },
+  "https://www.uscg.mil/Portals/0/documents/resources/CP_3120_17C.pdf": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.uscgboating.org/assets/1/AssetManager/Boaters-Guide-to-Federal-Requirements-for-Receational-Boats-20231108.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://www.uscis.gov/citizenship/find-study-materials-and-resources/study-for-the-test": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.3
+  },
+  "https://www.uscis.gov/citizenship/resources-for-educational-programs": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.uscourts.gov/court-programs/jury-service/types-juries": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://www.uscourts.gov/forms-rules/current-rules-practice-procedure": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://www.uscourts.gov/sites/default/files/trial-handbook.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.2
+  },
+  "https://www.usda.gov/guidance-documents/child-nutrition/fns/dietary-guidelines-americans-2025-2030-eat-real-food": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.2
+  },
+  "https://www.usda.gov/guidance-documents/zero-code/fs/forest-service-handbook-670911-670911-health-and-safety-code-handbook": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.1
+  },
+  "https://www.usfa.fema.gov/blog/national-wildfire-evacuation-planning-guide/": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.2
+  },
+  "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/batteries/": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.2
+  },
+  "https://www.usfa.fema.gov/prevention/life-safety-hazards/carbon-monoxide/index.html": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.1
+  },
+  "https://www.usfa.fema.gov/wui/": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.2
+  },
+  "https://www.usgs.gov/centers/national-minerals-information-center/mineral-commodity-summaries": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 1.8
+  },
+  "https://www.usgs.gov/educational-resources/natural-hazards-education": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 2.2
+  },
+  "https://www.usgs.gov/mission-areas/water-resources/science/national-field-manual-collection-water-quality-data-nfm": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 2.1
+  },
+  "https://www.usgs.gov/ngp-standards-and-specifications/us-topo-cartographic-specifications-map-symbol-guide": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 1.6
+  },
+  "https://www.usgs.gov/programs/VHP": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 2.0
+  },
+  "https://www.usgs.gov/programs/VHP/about-volcanoes": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 2.4
+  },
+  "https://www.usgs.gov/programs/VHP/volcanoes-can-affect-climate": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 1.6
+  },
+  "https://www.usgs.gov/programs/earthquake-hazards/prepare": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 1.5
+  },
+  "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 1.9
+  },
+  "https://www.usgs.gov/special-topic/water-science-school": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 2.0,
+   "final": "https://www.usgs.gov/water-science-school"
+  },
+  "https://www.usgs.gov/special-topics/water-science-school": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 3.1,
+   "final": "https://www.usgs.gov/water-science-school"
+  },
+  "https://www.usgs.gov/the-national-map-data-delivery/topographic-map-access-points": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 2.2
+  },
+  "https://www.usgs.gov/us-board-on-geographic-names/download-gnis-data": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 1.9
+  },
+  "https://www.usip.org/sites/default/files/guiding_principles_full.pdf": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.5,
+   "final": "https://www.usip.org/"
+  },
+  "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation-topics/uspstf-a-and-b-recommendations": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://www.vos.noaa.gov/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.6
+  },
+  "https://www.vos.noaa.gov/ObsHB-508/ObservingHandbook1_2010_508_compliant.pdf": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.6
+  },
+  "https://www.wbdg.org/dod/ufc/ufc-3-420-01": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://www.wbdg.org/dod/ufc/ufc-3-575-01": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://www.wbdg.org/ffc/navy-navfac/criteria-manuals/mil-hdbk-419a-v2": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.4
+  },
+  "https://www.weather.gov/coop/standards": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://www.weather.gov/dsb/nwr": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://www.weather.gov/marine/radiofax_charts": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://www.weather.gov/nthmp/Guide": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://www.weather.gov/nwr/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.3
+  },
+  "https://www.weather.gov/nwr/station_listing": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://www.weather.gov/owlie/publication_brochures": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://www.weather.gov/safety/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.1
+  },
+  "https://www.weather.gov/safety/cold-wind-chill-chart": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.3
+  },
+  "https://www.weather.gov/safety/coldwater": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.3
+  },
+  "https://www.weather.gov/safety/flood": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://www.weather.gov/safety/heat": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.1
+  },
+  "https://www.weather.gov/safety/hurricane": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.1
+  },
+  "https://www.weather.gov/safety/lightning": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.3
+  },
+  "https://www.weather.gov/safety/lightning-struck": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://www.weather.gov/safety/tornado": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.3
+  },
+  "https://www.weather.gov/safety/tsunami": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://www.weather.gov/safety/winter": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.3
+  },
+  "https://www.weather.gov/skywarn": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.3
+  },
+  "https://www.who.int/europe/publications/i/item/9789289057622": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://www.who.int/news-room/fact-sheets/detail/burns": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.1
+  },
+  "https://www.who.int/news-room/fact-sheets/detail/drowning": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.1
+  },
+  "https://www.who.int/publications/i/item/9241545305": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.1
+  },
+  "https://www.who.int/publications/i/item/9241545410": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://www.who.int/publications/i/item/9241545453": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.1
+  },
+  "https://www.who.int/publications/i/item/9241545755": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.1
+  },
+  "https://www.who.int/publications/i/item/9241546123": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.1
+  },
+  "https://www.who.int/publications/i/item/978-92-4-154837-3": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 1.8
+  },
+  "https://www.who.int/publications/i/item/9789240009226": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.1
+  },
+  "https://www.who.int/publications/i/item/9789240017566": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.5
+  },
+  "https://www.who.int/publications/i/item/9789240045989": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 1.5
+  },
+  "https://www.who.int/publications/i/item/9789240062382": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 1.2
+  },
+  "https://www.who.int/publications/i/item/9789240067691": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 2.3
+  },
+  "https://www.who.int/publications/i/item/9789240069152": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 1.0
+  },
+  "https://www.who.int/publications/i/item/9789240075207": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 1.2
+  },
+  "https://www.who.int/publications/i/item/9789240082830": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.5
+  },
+  "https://www.who.int/publications/i/item/9789240084278": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 1.0
+  },
+  "https://www.who.int/publications/i/item/9789240088306": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://www.who.int/publications/i/item/9789240088740": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 1.3
+  },
+  "https://www.who.int/publications/i/item/9789240112834": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 1.0
+  },
+  "https://www.who.int/publications/i/item/9789240113275": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.9
+  },
+  "https://www.who.int/publications/i/item/9789240113992": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 1.1
+  },
+  "https://www.who.int/publications/i/item/9789240121225": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.6
+  },
+  "https://www.who.int/publications/i/item/9789241510219": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.1
+  },
+  "https://www.who.int/publications/i/item/9789241513081": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 1.0
+  },
+  "https://www.who.int/publications/i/item/9789241514705": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 1.0
+  },
+  "https://www.who.int/publications/i/item/9789241515344": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.1
+  },
+  "https://www.who.int/publications/i/item/9789241516365": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.1
+  },
+  "https://www.who.int/publications/i/item/9789241547659": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.1
+  },
+  "https://www.who.int/publications/i/item/9789241548052": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://www.who.int/publications/i/item/9789241548205": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 1.8
+  },
+  "https://www.who.int/publications/i/item/9789241548922": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.5
+  },
+  "https://www.who.int/publications/i/item/9789241549356": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.2
+  },
+  "https://www.who.int/publications/i/item/9789241549790": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.7
+  },
+  "https://www.who.int/publications/i/item/9789241549851": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.1
+  },
+  "https://www.who.int/publications/i/item/9789241550185": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 1.5
+  },
+  "https://www.who.int/publications/i/item/9789241550215": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 1.1
+  },
+  "https://www.who.int/publications/i/item/9789241565493": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.1
+  },
+  "https://www.who.int/publications/i/item/9789241594639": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://www.who.int/publications/i/item/9789241597906": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.1
+  },
+  "https://www.who.int/publications/i/item/9789241599320": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.1
+  },
+  "https://www.who.int/publications/i/item/9789290225300": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.9
+  },
+  "https://www.who.int/publications/i/item/B09474": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 1.0
+  },
+  "https://www.who.int/publications/i/item/communicable-disease-control-in-emergencies-a-field-manual": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.9
+  },
+  "https://www.who.int/publications/i/item/guidelines-for-essential-trauma-care": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.1
+  },
+  "https://www.who.int/publications/i/item/imai-district-clinician-manual-hospital-care-adolescents-and-adults": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.1
+  },
+  "https://www.who.int/publications/i/item/integrating-palliative-care-and-symptom-relief-into-primary-health-care": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.1
+  },
+  "https://www.who.int/publications/m/item/family-planning--a-global-handbook-for-providers--4th-ed": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.7
+  },
+  "https://www.who.int/publications/m/item/integrated-management-of-childhood-illness---chart-booklet-(march-2014)": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.1
+  },
+  "https://www.who.int/teams/environment-climate-change-and-health/water-sanitation-and-health/environmental-health-in-emergencies/technical-notes-on-wash-in-emergencies": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://www.who.int/teams/global-malaria-programme/guidelines-for-malaria": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.4
+  },
+  "https://www.who.int/teams/integrated-health-services/patient-safety/research/safe-surgery/tool-and-resources": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.7
+  },
+  "https://www.who.int/tools/child-growth-standards/standards": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 0.1
+  },
+  "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/": {
+   "status": "ok",
+   "code": 200,
+   "seconds": 1.6
+  },
+  "https://www2.ed.gov/parents/academic/help/hyc.html": {
+   "status": "blocked",
+   "code": 403,
+   "seconds": 0.3
+  },
+  "https://wwwn.cdc.gov/TSP/MMG/MMGLanding.aspx": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.5
+  },
+  "https://xlinux.nist.gov/dads/": {
+   "status": "ok",
+   "code": 206,
+   "seconds": 0.6
+  }
+ }
+}

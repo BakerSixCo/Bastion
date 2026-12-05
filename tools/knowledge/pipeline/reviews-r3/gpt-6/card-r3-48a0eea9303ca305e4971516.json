@@ -1,0 +1,239 @@
+{
+  "settings": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "family": "gpt",
+    "session": "Lane B sub-agent b01",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "865266b34fd4b65a371a503b0ec0a3fe127af396e23a8c0060188cfded96d626",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Immediate flooding starts the continued irrigation period."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Chemical and penetrating injuries have separate branches."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": true,
+        "reason": "Penetrating injury recognition determines the shield-and-evacuate branch."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Precaution applies before and during assessment."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Gentle cleaning is limited to the area around the eye and must honor the precaution."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Do not delay protective shielding for incidental cleaning."
+      },
+      "A7>A8": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Standard shield and protruding-object care are conditional branches."
+      },
+      "A8>A9": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Protruding object and displaced-globe branches differ."
+      },
+      "A9>A10": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Urgent transport coordination does not wait for optional dressing work."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q6"
+        ],
+        "missing_conditions": [
+          "Q1 specifies irrigation tip distance and mentions directing the flow relative to the unaffected eye."
+        ],
+        "missing_warnings": [],
+        "reason": "Application detail and protection of the unaffected eye are incomplete."
+      },
+      "A2": {
+        "quotes": [
+          "Q1",
+          "Q2"
+        ],
+        "missing_conditions": [
+          "Q2 distinguishes acid and alkali irrigation durations."
+        ],
+        "missing_warnings": [
+          "Q1 starts transport during irrigation, while the last sentence implies evacuation waits until flushing ends."
+        ],
+        "reason": "The combined wording leaves transport timing contradictory."
+      },
+      "A3": {
+        "quotes": [
+          "Q3",
+          "Q4",
+          "Q5"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A4": {
+        "quotes": [
+          "Q9"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A5": {
+        "quotes": [
+          "Q6",
+          "Q7",
+          "Q8"
+        ],
+        "missing_conditions": [
+          "Q6 makes the chemical exception about irrigation."
+        ],
+        "missing_warnings": [
+          "Q7 does not make chemical exposure an exception to avoiding pressure or removal."
+        ],
+        "reason": "The broad introductory exception is unsafe."
+      },
+      "A6": {
+        "quotes": [
+          "Q10"
+        ],
+        "missing_conditions": [
+          "Q10 concerns the surrounding area only."
+        ],
+        "missing_warnings": [
+          "Q5 cautions against time spent on further treatment in the protruding-object branch."
+        ],
+        "reason": "The line does not bound the cleanup step."
+      },
+      "A7": {
+        "quotes": [
+          "Q4",
+          "Q11",
+          "Q12"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A8": {
+        "quotes": [
+          "Q5",
+          "Q13"
+        ],
+        "missing_conditions": [
+          "Q13 calls for immediate further medical aid."
+        ],
+        "missing_warnings": [
+          "Q12 and W2 give a blanket prohibition on anything under the rigid shield, without reconciling the specialized dressing."
+        ],
+        "reason": "The object-specific and general shield instructions conflict as written."
+      },
+      "A9": {
+        "quotes": [
+          "Q15",
+          "Q16",
+          "Q17"
+        ],
+        "missing_conditions": [
+          "Q15 prefers sterile or potable water when available",
+          "Q16 makes a cup optional if available."
+        ],
+        "missing_warnings": [
+          "Q16 expressly prohibits pressure and calls for minimal dressing movement."
+        ],
+        "reason": "The specialized branch omits safeguards and feasibility qualifiers."
+      },
+      "A10": {
+        "quotes": [
+          "Q18"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "W1": {
+        "quotes": [
+          "Q7",
+          "Q19",
+          "Q20"
+        ],
+        "missing_conditions": [
+          "Q19 describes fluid loss with suspected globe laceration."
+        ],
+        "missing_warnings": [],
+        "reason": "The pressure ban is supported; the mechanism is overgeneralized."
+      },
+      "W2": {
+        "quotes": [
+          "Q12"
+        ],
+        "missing_conditions": [
+          "Q13 and Q16 describe specialized dressings under a protective cup or cone."
+        ],
+        "missing_warnings": [],
+        "reason": "The categorical formulation conflicts with the trauma-specific branches."
+      },
+      "W3": {
+        "quotes": [
+          "Q7",
+          "Q13",
+          "Q14"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "W4": {
+        "quotes": [
+          "Q22"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      }
+    },
+    "unmapped_warnings": [
+      "Q21 contact-lens status, notification at handover, and the warning against forcing eyelids open are absent in the general assessment."
+    ]
+  },
+  "findings": [
+    "A1: Q1 specifies irrigation tip distance and mentions directing the flow relative to the unaffected eye.",
+    "A2: Q2 distinguishes acid and alkali irrigation durations.",
+    "A2: Q1 starts transport during irrigation, while the last sentence implies evacuation waits until flushing ends.",
+    "A5: Q6 makes the chemical exception about irrigation.",
+    "A5: Q7 does not make chemical exposure an exception to avoiding pressure or removal.",
+    "A6: Q10 concerns the surrounding area only.",
+    "A6: Q5 cautions against time spent on further treatment in the protruding-object branch.",
+    "A8: Q13 calls for immediate further medical aid.",
+    "A8: Q12 and W2 give a blanket prohibition on anything under the rigid shield, without reconciling the specialized dressing.",
+    "A9: Q15 prefers sterile or potable water when available",
+    "A9: Q16 makes a cup optional if available.",
+    "A9: Q16 expressly prohibits pressure and calls for minimal dressing movement.",
+    "W1: Q19 describes fluid loss with suspected globe laceration.",
+    "W2: Q13 and Q16 describe specialized dressings under a protective cup or cone.",
+    "Q21 contact-lens status, notification at handover, and the warning against forcing eyelids open are absent in the general assessment."
+  ],
+  "error": null,
+  "raw_response": "[\r\n  [\r\n    [\r\n      true,\r\n      false,\r\n      \"Immediate flooding starts the continued irrigation period.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Chemical and penetrating injuries have separate branches.\"\r\n    ],\r\n    [\r\n      false,\r\n      true,\r\n      \"Penetrating injury recognition determines the shield-and-evacuate branch.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Precaution applies before and during assessment.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Gentle cleaning is limited to the area around the eye and must honor the precaution.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Do not delay protective shielding for incidental cleaning.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Standard shield and protruding-object care are conditional branches.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Protruding object and displaced-globe branches differ.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Urgent transport coordination does not wait for optional dressing work.\"\r\n    ]\r\n  ],\r\n  [\r\n    [\r\n      [\r\n        \"Q1\",\r\n        \"Q6\"\r\n      ],\r\n      [\r\n        \"Q1 specifies irrigation tip distance and mentions directing the flow relative to the unaffected eye.\"\r\n      ],\r\n      [],\r\n      \"Application detail and protection of the unaffected eye are incomplete.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q1\",\r\n        \"Q2\"\r\n      ],\r\n      [\r\n        \"Q2 distinguishes acid and alkali irrigation durations.\"\r\n      ],\r\n      [\r\n        \"Q1 starts transport during irrigation, while the last sentence implies evacuation waits until flushing ends.\"\r\n      ],\r\n      \"The combined wording leaves transport timing contradictory.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q3\",\r\n        \"Q4\",\r\n        \"Q5\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q9\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q6\",\r\n        \"Q7\",\r\n        \"Q8\"\r\n      ],\r\n      [\r\n        \"Q6 makes the chemical exception about irrigation.\"\r\n      ],\r\n      [\r\n        \"Q7 does not make chemical exposure an exception to avoiding pressure or removal.\"\r\n      ],\r\n      \"The broad introductory exception is unsafe.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q10\"\r\n      ],\r\n      [\r\n        \"Q10 concerns the surrounding area only.\"\r\n      ],\r\n      [\r\n        \"Q5 cautions against time spent on further treatment in the protruding-object branch.\"\r\n      ],\r\n      \"The line does not bound the cleanup step.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q4\",\r\n        \"Q11\",\r\n        \"Q12\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q5\",\r\n        \"Q13\"\r\n      ],\r\n      [\r\n        \"Q13 calls for immediate further medical aid.\"\r\n      ],\r\n      [\r\n        \"Q12 and W2 give a blanket prohibition on anything under the rigid shield, without reconciling the specialized dressing.\"\r\n      ],\r\n      \"The object-specific and general shield instructions conflict as written.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q15\",\r\n        \"Q16\",\r\n        \"Q17\"\r\n      ],\r\n      [\r\n        \"Q15 prefers sterile or potable water when available\",\r\n        \"Q16 makes a cup optional if available.\"\r\n      ],\r\n      [\r\n        \"Q16 expressly prohibits pressure and calls for minimal dressing movement.\"\r\n      ],\r\n      \"The specialized branch omits safeguards and feasibility qualifiers.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q18\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q7\",\r\n        \"Q19\",\r\n        \"Q20\"\r\n      ],\r\n      [\r\n        \"Q19 describes fluid loss with suspected globe laceration.\"\r\n      ],\r\n      [],\r\n      \"The pressure ban is supported; the mechanism is overgeneralized.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q12\"\r\n      ],\r\n      [\r\n        \"Q13 and Q16 describe specialized dressings under a protective cup or cone.\"\r\n      ],\r\n      [],\r\n      \"The categorical formulation conflicts with the trauma-specific branches.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q7\",\r\n        \"Q13\",\r\n        \"Q14\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q22\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ]\r\n  ],\r\n  [\r\n    \"Q21 contact-lens status, notification at handover, and the warning against forcing eyelids open are absent in the general assessment.\"\r\n  ]\r\n]\r\n"
+}

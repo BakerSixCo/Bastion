@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Files BASTION hands to one named app at a time (FileProvider, read-only, per-intent grant). Only the cache
+     "share" folder: today the ATAK-ready TAK package, handed to ATAK alone. Nothing else is reachable. -->
+<paths>
+    <cache-path name="share" path="share/" />
+</paths>

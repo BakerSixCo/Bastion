@@ -1,0 +1,90 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "ec26dfb06a37ea213f2410d4d13405409ded60e99c1b955a74017c920378bbe5",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "cab95f3f39be3d0ccb728210ccbd6a79440af9ad847d118a7aa75354b4261c97",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "A2's report to the dispatcher depends on the call in A1; watching first would delay the emergency call"
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent: breathing-effort signs and feeding/vomiting/sleepiness signs are separate"
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q4",
+          "Q5",
+          "Q7"
+        ],
+        "missing_conditions": [
+          "Q4: blue/grey discoloration also around the mouth or fingertips; card names lips only"
+        ],
+        "missing_warnings": [],
+        "reason": "Breathing difficulty, blue lips, unresponsiveness and seizures match Q1, Q4, Q5, Q7"
+      },
+      "A2": {
+        "quotes": [
+          "Q3",
+          "Q6"
+        ],
+        "missing_conditions": [
+          "Q2: increased breathing effort is a danger sign needing urgent attention; card only says watch for it",
+          "Q3: nasal flaring omitted"
+        ],
+        "missing_warnings": [],
+        "reason": "Fast breathing, grunting and chest indrawing match Q3"
+      },
+      "A3": {
+        "quotes": [
+          "Q2",
+          "Q5",
+          "Q7"
+        ],
+        "missing_conditions": [
+          "Q2/Q7: lethargy is a danger sign needing urgent attention; card weakens it to 'get help'",
+          "Q5: not feeding well omitted"
+        ],
+        "missing_warnings": [],
+        "reason": "Cannot drink or breastfeed and vomiting everything match Q5 and Q7"
+      },
+      "W1": {
+        "quotes": [
+          "Q6"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Matches Q6 verbatim in meaning"
+      }
+    },
+    "unmapped_warnings": [
+      "Q7: stridor or hypoxaemia are danger signs",
+      "Q2: any danger sign needs urgent attention and handover to advanced paediatric care"
+    ]
+  },
+  "findings": [
+    "A1: Q4: blue/grey discoloration also around the mouth or fingertips; card names lips only",
+    "A2: Q2: increased breathing effort is a danger sign needing urgent attention; card only says watch for it",
+    "A2: Q3: nasal flaring omitted",
+    "A3: Q2/Q7: lethargy is a danger sign needing urgent attention; card weakens it to 'get help'",
+    "A3: Q5: not feeding well omitted",
+    "Q7: stridor or hypoxaemia are danger signs",
+    "Q2: any danger sign needs urgent attention and handover to advanced paediatric care"
+  ],
+  "error": null,
+  "raw_response": "[[[true,false,\"A2's report to the dispatcher depends on the call in A1; watching first would delay the emergency call\"],[false,false,\"Independent: breathing-effort signs and feeding/vomiting/sleepiness signs are separate\"]],[[[\"Q1\",\"Q4\",\"Q5\",\"Q7\"],[\"Q4: blue/grey discoloration also around the mouth or fingertips; card names lips only\"],[],\"Breathing difficulty, blue lips, unresponsiveness and seizures match Q1, Q4, Q5, Q7\"],[[\"Q3\",\"Q6\"],[\"Q2: increased breathing effort is a danger sign needing urgent attention; card only says watch for it\",\"Q3: nasal flaring omitted\"],[],\"Fast breathing, grunting and chest indrawing match Q3\"],[[\"Q2\",\"Q5\",\"Q7\"],[\"Q2/Q7: lethargy is a danger sign needing urgent attention; card weakens it to 'get help'\",\"Q5: not feeding well omitted\"],[],\"Cannot drink or breastfeed and vomiting everything match Q5 and Q7\"],[[\"Q6\"],[],[],\"Matches Q6 verbatim in meaning\"]],[\"Q7: stridor or hypoxaemia are danger signs\",\"Q2: any danger sign needs urgent attention and handover to advanced paediatric care\"]]\n"
+}

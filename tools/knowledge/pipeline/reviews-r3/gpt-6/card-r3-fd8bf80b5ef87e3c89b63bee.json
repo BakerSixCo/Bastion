@@ -1,0 +1,183 @@
+{
+  "settings": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "family": "gpt",
+    "session": "Lane B sub-agent b01",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "8e9804ea63042324a71c1f0f3087afb35009cb60a0a5080c6fed7ecca1fdc3c9",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Recognition identifies the emergency allergy branch."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Fire-ant escape and emergency allergy response can proceed in parallel or are separate branches."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Ant removal and embedded-stinger management concern different causes."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Prompt removal should not be delayed by washing."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Washing and intermittent cooling are compatible comfort measures."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Cooling and symptom relief can be arranged independently."
+      },
+      "A7>A8": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The scratching precaution applies throughout."
+      },
+      "A8>A9": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Tick removal is a separate injury branch."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q8"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A2": {
+        "quotes": [
+          "Q9",
+          "Q10"
+        ],
+        "missing_conditions": [
+          "Q9 specifies immediate help and the casualty’s auto-injector."
+        ],
+        "missing_warnings": [],
+        "reason": "The structure could imply that the call depends on an available device."
+      },
+      "A3": {
+        "quotes": [
+          "Q12"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A4": {
+        "quotes": [
+          "Q2"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A5": {
+        "quotes": [
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A6": {
+        "quotes": [
+          "Q4"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A7": {
+        "quotes": [
+          "Q5",
+          "Q6"
+        ],
+        "missing_conditions": [
+          "Q5 includes package precautions",
+          "Q6 calls for a pharmacist or health professional to advise on dosage and recommendations."
+        ],
+        "missing_warnings": [],
+        "reason": "Oral medication advice omits the source consultation qualifier."
+      },
+      "A8": {
+        "quotes": [
+          "Q7"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "A9": {
+        "quotes": [
+          "Q13"
+        ],
+        "missing_conditions": [
+          "Q13 specifies the aim of removing the entire tick including mouthparts and describes disposal."
+        ],
+        "missing_warnings": [],
+        "reason": "The removal goal and disposal detail are omitted."
+      },
+      "W1": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Supported as stated."
+      },
+      "W2": {
+        "quotes": [
+          "Q14"
+        ],
+        "missing_conditions": [
+          "Q14 also recommends evaluation after exposure in an area where tick-borne diseases are prevalent."
+        ],
+        "missing_warnings": [],
+        "reason": "The alternate escalation criterion is missing."
+      },
+      "W3": {
+        "quotes": [
+          "Q14"
+        ],
+        "missing_conditions": [
+          "Q14 supports the symptoms but the warning repeats W2 verbatim",
+          "Q14 also has a prevalence-based criterion."
+        ],
+        "missing_warnings": [],
+        "reason": "Duplication leaves the other documented evaluation trigger uncovered."
+      }
+    },
+    "unmapped_warnings": [
+      "Q11 professional evaluation is indicated for unknown insects or severe or worsening symptoms."
+    ]
+  },
+  "findings": [
+    "A2: Q9 specifies immediate help and the casualty’s auto-injector.",
+    "A7: Q5 includes package precautions",
+    "A7: Q6 calls for a pharmacist or health professional to advise on dosage and recommendations.",
+    "A9: Q13 specifies the aim of removing the entire tick including mouthparts and describes disposal.",
+    "W2: Q14 also recommends evaluation after exposure in an area where tick-borne diseases are prevalent.",
+    "W3: Q14 supports the symptoms but the warning repeats W2 verbatim",
+    "W3: Q14 also has a prevalence-based criterion.",
+    "Q11 professional evaluation is indicated for unknown insects or severe or worsening symptoms."
+  ],
+  "error": null,
+  "raw_response": "[\r\n  [\r\n    [\r\n      true,\r\n      false,\r\n      \"Recognition identifies the emergency allergy branch.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Fire-ant escape and emergency allergy response can proceed in parallel or are separate branches.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Ant removal and embedded-stinger management concern different causes.\"\r\n    ],\r\n    [\r\n      true,\r\n      false,\r\n      \"Prompt removal should not be delayed by washing.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Washing and intermittent cooling are compatible comfort measures.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Cooling and symptom relief can be arranged independently.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"The scratching precaution applies throughout.\"\r\n    ],\r\n    [\r\n      false,\r\n      false,\r\n      \"Tick removal is a separate injury branch.\"\r\n    ]\r\n  ],\r\n  [\r\n    [\r\n      [\r\n        \"Q8\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q9\",\r\n        \"Q10\"\r\n      ],\r\n      [\r\n        \"Q9 specifies immediate help and the casualty’s auto-injector.\"\r\n      ],\r\n      [],\r\n      \"The structure could imply that the call depends on an available device.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q12\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q2\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q3\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q4\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q5\",\r\n        \"Q6\"\r\n      ],\r\n      [\r\n        \"Q5 includes package precautions\",\r\n        \"Q6 calls for a pharmacist or health professional to advise on dosage and recommendations.\"\r\n      ],\r\n      [],\r\n      \"Oral medication advice omits the source consultation qualifier.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q7\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q13\"\r\n      ],\r\n      [\r\n        \"Q13 specifies the aim of removing the entire tick including mouthparts and describes disposal.\"\r\n      ],\r\n      [],\r\n      \"The removal goal and disposal detail are omitted.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q1\"\r\n      ],\r\n      [],\r\n      [],\r\n      \"Supported as stated.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q14\"\r\n      ],\r\n      [\r\n        \"Q14 also recommends evaluation after exposure in an area where tick-borne diseases are prevalent.\"\r\n      ],\r\n      [],\r\n      \"The alternate escalation criterion is missing.\"\r\n    ],\r\n    [\r\n      [\r\n        \"Q14\"\r\n      ],\r\n      [\r\n        \"Q14 supports the symptoms but the warning repeats W2 verbatim\",\r\n        \"Q14 also has a prevalence-based criterion.\"\r\n      ],\r\n      [],\r\n      \"Duplication leaves the other documented evaluation trigger uncovered.\"\r\n    ]\r\n  ],\r\n  [\r\n    \"Q11 professional evaluation is indicated for unknown insects or severe or worsening symptoms.\"\r\n  ]\r\n]\r\n"
+}

@@ -1,0 +1,47 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "ec26dfb06a37ea213f2410d4d13405409ded60e99c1b955a74017c920378bbe5",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "aafdfa98183529f54e180422918c1e3d12c095f9e38452647d1aa997980e7a46",
+  "checklist": {
+    "pairs": {},
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [
+          "The prohibition on using a vehicle battery as improvised welding equipment is not stated in Q1 or Q2",
+          "'Purpose-built equipment' is not stated in Q1; Q1 only requires operators suitably trained in the equipment and process"
+        ],
+        "missing_warnings": [],
+        "reason": "Trained-operator point is supported by Q1; the battery prohibition itself has no quote support"
+      },
+      "W1": {
+        "quotes": [
+          "Q2"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [
+          "Q2 also bars smoking near charging batteries; omitted"
+        ],
+        "reason": "Hydrogen-air explosion risk and keeping sparks and open flames away from charging batteries are supported by Q2"
+      }
+    },
+    "unmapped_warnings": []
+  },
+  "findings": [
+    "A1: The prohibition on using a vehicle battery as improvised welding equipment is not stated in Q1 or Q2",
+    "A1: 'Purpose-built equipment' is not stated in Q1; Q1 only requires operators suitably trained in the equipment and process",
+    "W1: Q2 also bars smoking near charging batteries; omitted"
+  ],
+  "error": null,
+  "raw_response": "[[], [[[\"Q1\"], [\"The prohibition on using a vehicle battery as improvised welding equipment is not stated in Q1 or Q2\", \"'Purpose-built equipment' is not stated in Q1; Q1 only requires operators suitably trained in the equipment and process\"], [], \"Trained-operator point is supported by Q1; the battery prohibition itself has no quote support\"], [[\"Q2\"], [], [\"Q2 also bars smoking near charging batteries; omitted\"], \"Hydrogen-air explosion risk and keeping sparks and open flames away from charging batteries are supported by Q2\"]], []]\n"
+}

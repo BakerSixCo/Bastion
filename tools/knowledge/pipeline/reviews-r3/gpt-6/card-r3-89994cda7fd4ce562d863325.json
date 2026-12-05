@@ -1,0 +1,173 @@
+{
+  "settings": {
+    "model": "GPT-6",
+    "family": "gpt",
+    "session": "Lane B",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "038a367d051c73dacb4b8cc9131dd67cfda2cacc76af98147597cc71b9d55832",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "These are recognition indicators, not ordered actions."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "These are recognition indicators, not ordered actions."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "These are recognition indicators, not ordered actions."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "These are recognition indicators, not ordered actions."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "These are recognition indicators, not ordered actions."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "These are recognition indicators, not ordered actions."
+      },
+      "A7>A8": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "These are recognition indicators, not ordered actions."
+      },
+      "A8>A9": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "These are recognition indicators, not ordered actions."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited excerpt supports the remaining content."
+      },
+      "A2": {
+        "quotes": [
+          "Q2",
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited excerpt supports the remaining content."
+      },
+      "A3": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited excerpt supports the remaining content."
+      },
+      "A4": {
+        "quotes": [
+          "Q1",
+          "Q5"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited excerpt supports the remaining content."
+      },
+      "A5": {
+        "quotes": [
+          "Q4",
+          "Q5"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited excerpt supports the remaining content."
+      },
+      "A6": {
+        "quotes": [
+          "Q6"
+        ],
+        "missing_conditions": [
+          "Q6 conditions this sign-based rule on the absence of a low-reading thermometer."
+        ],
+        "missing_warnings": [],
+        "reason": "The cited excerpt supports the remaining content."
+      },
+      "A7": {
+        "quotes": [
+          "Q7"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited excerpt supports the remaining content."
+      },
+      "A8": {
+        "quotes": [
+          "Q8",
+          "Q9"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited excerpt supports the remaining content."
+      },
+      "A9": {
+        "quotes": [
+          "Q10"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited excerpt supports the remaining content."
+      },
+      "W1": {
+        "quotes": [
+          "Q11"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited excerpt supports the remaining content."
+      },
+      "W2": {
+        "quotes": [
+          "Q12"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited excerpt supports the remaining content."
+      },
+      "W3": {
+        "quotes": [
+          "Q13"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited excerpt supports the remaining content."
+      },
+      "W4": {
+        "quotes": [
+          "Q14"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "The cited excerpt supports the remaining content."
+      }
+    },
+    "unmapped_warnings": []
+  },
+  "findings": [
+    "A6: Q6 conditions this sign-based rule on the absence of a low-reading thermometer."
+  ],
+  "error": null,
+  "raw_response": "[[[false, false, \"These are recognition indicators, not ordered actions.\"], [false, false, \"These are recognition indicators, not ordered actions.\"], [false, false, \"These are recognition indicators, not ordered actions.\"], [false, false, \"These are recognition indicators, not ordered actions.\"], [false, false, \"These are recognition indicators, not ordered actions.\"], [false, false, \"These are recognition indicators, not ordered actions.\"], [false, false, \"These are recognition indicators, not ordered actions.\"], [false, false, \"These are recognition indicators, not ordered actions.\"]], [[[\"Q1\"], [], [], \"The cited excerpt supports the remaining content.\"], [[\"Q2\", \"Q3\"], [], [], \"The cited excerpt supports the remaining content.\"], [[\"Q1\"], [], [], \"The cited excerpt supports the remaining content.\"], [[\"Q1\", \"Q5\"], [], [], \"The cited excerpt supports the remaining content.\"], [[\"Q4\", \"Q5\"], [], [], \"The cited excerpt supports the remaining content.\"], [[\"Q6\"], [\"Q6 conditions this sign-based rule on the absence of a low-reading thermometer.\"], [], \"The cited excerpt supports the remaining content.\"], [[\"Q7\"], [], [], \"The cited excerpt supports the remaining content.\"], [[\"Q8\", \"Q9\"], [], [], \"The cited excerpt supports the remaining content.\"], [[\"Q10\"], [], [], \"The cited excerpt supports the remaining content.\"], [[\"Q11\"], [], [], \"The cited excerpt supports the remaining content.\"], [[\"Q12\"], [], [], \"The cited excerpt supports the remaining content.\"], [[\"Q13\"], [], [], \"The cited excerpt supports the remaining content.\"], [[\"Q14\"], [], [], \"The cited excerpt supports the remaining content.\"]], []]"
+}

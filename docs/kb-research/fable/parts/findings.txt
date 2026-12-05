@@ -1,0 +1,217 @@
+===== A-t
+F: TC 4-02.1 First Aid (2016) is INACTIVE on APD: superseded by ATP 4-02.11 'Casualty Response, Tactical Combat Casualty Care, and First Aid', dated 23 March 2026 (12.7 MB PDF). Its text says TCCC skills replace legacy military first aid skills.
+F: ATP 4-25.13 Casualty Evacuation no longer exists under that number: current is ATP 4-02.13, 30 June 2021. ATP 4-02.13 still cross-references the dead TC 4-02.1.
+F: TB MED 508 Prevention and Management of Cold-Weather Injuries has a new edition dated 02/09/2026. TB MED 507 is 04/12/2022; TB MED 505 is still 09/30/2010.
+F: STP 8-68W13-SM-TG is now 03/06/2025 (was 2013); STP 21-1-SMCT is 11/20/2025; TC 8-800 is 12/15/2021; ATP 4-02.5 Casualty Care is still the 2013 edition w/ C1; ATP 4-02.2 is 07/12/2019.
+F: JTS index (fetched 2026-12-02): TCCC Guidelines 1 May 2026 (2026 update of the 2024 version); many 2026 revisions - Infection Prevention in Combat-Related Injuries ID24 (03 Nov 2026), Snakebite Envenomation ID81 (27 Jul 2026), new Spider and Scorpion
+F: JTS index has NO pediatric trauma or obstetric CPG and no separate 'Airway management in PFC' CPG; heat illness is not a JTS CPG - the index links to the USU/CHAMP guideline on hprc-online.org (JTS says June 2024; the HPRC page says published August 
+F: The old 'Nursing in PFC' CPG is now 'Nursing Interventions, Wound Care, and Splint Management in Prolonged Casualty Care' ID70, 08 Jul 2025. Several PFC CPGs are 2016-2018 and unrevised (Burn PFC ID57 2017, Crush ID58 2016, Wound PFC ID62 2017, Analg
+F: deployedmedicine.com: 'Starting 14DEC2023, users must be signed in'; it describes itself as sponsored by the Defense Health Agency with JTS and CoTCCC, but is run on a contractor platform (Allogy) with 'Copyright (c) 2017 - Deployed Medicine - All Ri
+F: Borden Institute moved to medcoe.army.mil (its TLS chain fails in some clients; curl on Windows works). Free downloads confirmed: Emergency War Surgery 5th ed. (6th edition in production, adding trauma at sea and prolonged casualty care), new 'Prolon
+F: UK Ship Captain's Medical Guide: hint said 23rd edition; current is the 24th (MIN 718; published 20 December 2024) and it is NOT free ('not freely available from www.gov.uk'; TSO permission needed). The free OGL 22nd edition was withdrawn 17 October 
+F: NHS 'First aid' page (nhs.uk/conditions/first-aid/) now 301-redirects to St John Ambulance (sja.org.uk), a charity. NHS website content is otherwise OGL v3.0 with a required attribution statement.
+F: MedlinePlus licence split: topic summaries are public domain; the A.D.A.M. Medical Encyclopedia and ASHP drug monographs are copyrighted and licensed to NLM only. The Kiwix MedlinePlus ZIM (2025-01, 1.94 GB) contains both.
+F: Kiwix: armypubs_en_all ZIM is 2024-12 (8.23 GB) and so lacks the 2025-2026 Army editions above; 'Military Medicine' ZIM is a scrape of irp.fas.org (third-party mirror, older editions); no ZIM for JTS, CDC main site, NHS conditions or WHO; 'Travelers'
+F: DHS Stop the Bleed page is in DHS's content archive (last updated 04/21/2025) and hosts no manual; the course content belongs to the American College of Surgeons.
+F: WHO licences vary by year: Basic Emergency Care (2018) is CC BY-NC-SA 3.0 IGO; Pocket Book of Hospital Care for Children (2013) and Paediatric ETAT (2016) say 'All rights reserved'; Guidelines for Essential Trauma Care and SEARO snakebite guideline s
+F: WebSearch budget ran out early in this session: most checks were direct fetches of issuer pages. Could not check (blocked or not found): ems.gov, nasemso.org, navsea.navy.mil (Navy Diving Manual), poisonhelp.hrsa.gov, ATSDR MMGs, USCG cold-water page
+===== B-m
+F: RESEARCH LIMIT: the session's shared web-search budget (200 searches) ran out about a third of the way through. Everything after that was checked by fetching issuer pages directly; several sites refuse automated fetches (HTTP 403/405: iris.who.int re
+F: MedlinePlus is NOT all public domain: the A.D.A.M. Medical Encyclopedia ('strictly prohibited' to duplicate or distribute), ASHP drug monographs and Natural Medicines herb monographs are licensed. Public domain: health topics, medical tests, genetics
+F: VA/DoD guidelines newer than the hints: Hypertension 2026 (file 2026-10-27), COPD 2026 (2026-10-07), Asthma 2025; also new in 2026: hip & knee osteoarthritis, tobacco use, menopause, pressure injuries. Diabetes 2023, Pregnancy 2023, PTSD 2023, MDD 20
+F: UK Ship Captain's Medical Guide: 24th edition published 20 December 2024 (MIN 718), replacing the 23rd (2019) — and it is no longer free: 'Due to intellectual property included in the latest edition, the SCMG is not freely available from www.gov.uk'.
+F: CDC Yellow Book: 2026 edition (page dated Apr. 23, 2025), free to read online, CDC material stated to be public domain; no PDF. The Kiwix wwwnc.cdc.gov ZIM (2024-11) holds the old 2024 edition.
+F: CDC immunization schedules: on 2026-12-02 the CDC page still shows the 2025 schedule ('Addendum updated July 2, 2025'), not a 2026 schedule as the hint assumed.
+F: CDC STI Treatment Guidelines 2021 and Pink Book 14th edition (2021) are both still the current editions. CDC U.S. MEC and SPR for contraception: 2024 (MMWR RR-4 and RR-3, August 8, 2024), replacing 2016.
+F: WHO Model List of Essential Medicines: 24th list, 5 September 2025 (10th list for children) — hint confirmed. WHO Model Formulary was never updated after 2008 (children 2010).
+F: WHO AWaRe antibiotic book (2022) is officially 'currently being updated'; WHO publishes interim difference summaries because 2024-2025 guidelines (child pneumonia/diarrhoea, infant sepsis, STI, meningitis) changed some regimens.
+F: WHO licences as printed on the WHO item pages: 'All rights reserved' for Pocket book of hospital care for children (2013), IMCI chart booklet (2014), Pregnancy/childbirth essential practice guide (2015), Surgical care at the district hospital (2003),
+F: IMCI: the March 2014 chart booklet is still WHO's current sick-child (2 months to 5 years) booklet; only the young-infant part was superseded (22 July 2019).
+F: mhGAP: Intervention Guide Version 2.0 (2016) is still the latest intervention guide on WHO's programme page; the underlying guideline is now the third edition (20 November 2023). No mhGAP-IG 3.0 was listed.
+F: WHO guideline on wasting and nutritional oedema (29 December 2023) supersedes the 2013 severe acute malnutrition updates; a separate implementation guidance for inpatient/outpatient settings exists (ISBN 9789240122840).
+F: Management of Dead Bodies after Disasters: second (revised) edition 2016 confirmed on PAHO, WHO and ICRC sites; PAHO page prints '© Pan American Health Organization. All rights reserved.'
+F: Psychological First Aid Field Operations Guide: 2nd edition (2006) is still current on ptsd.va.gov (page updated November 20, 2026); 1.6 MB without appendices, 60 MB with.
+F: Canada: Indigenous Services Canada's 'Clinical Practice Guidelines for Nurses in Primary Care' are no longer public — the canada.ca page says they 'have been moved to OneHealth National Web Portal' (access by request).
+F: Army index (armypubs.army.mil, fetched 2026-12-02): ATP 4-02.19 Dental Services is dated 07/31/2026 (new); ATP 4-02.11 Casualty Response, TCCC and First Aid 03/23/2026; TC 8-260 Pharmacy Specialist 04/07/2025; TC 8-38 Sterile Processing Department 02
+F: Ship's Medicine Chest and Medical Aid at Sea: 2003 edition (DHHS (PHS) 03-2024) is the latest; free PDF (2.9 MB) on govinfo.
+F: DailyMed full label set is huge (human Rx about 16.9 GB, OTC about 33 GB, refreshed Dec 2, 2026): only a curated subset can go on a phone.
+F: Kiwix ZIMs that exist (download.kiwix.org, 2026-12-02): medlineplus.gov_en_all_2025-01 (1.8 GB), medlineplus.gov_es_all_2024-12 (1.6 GB), wwwnc.cdc.gov_en_all_2024-11 (170 MB), nhs.uk_en_medicines_2026-09b (15 MB), wikipedia_en_medicine maxi/nopic/mi
+F: StatPearls (NCBI Bookshelf): CC BY-NC-ND 4.0, copyright StatPearls Publishing LLC — free to redistribute unaltered and non-commercially, but not a government work.
+F: Dietary Guidelines for Americans: dietaryguidelines.gov now points to 'the new edition' as a PDF on cdn.realfood.gov; the landing page does not print the edition years.
+===== C-w
+F: WHO Guidelines for drinking-water quality: a new consolidated edition 'incorporating the first, second and third addenda' was published 17 June 2026 (ISBN 978-92-4-012122-5, 647 pp, CC BY-NC-SA 3.0 IGO). The 2022 edition in the hint is superseded.
+F: FDA Food Code 2026 has been released (edition page content current 09/30/2026; 4.97 MB PDF). The hint (Food Code 2022 + 2024 supplement) is superseded.
+F: Army ATP 4-44 Water Support Operations has a new edition dated 07/08/2026 on the Army Publishing Directorate index.
+F: ATP 4-25.12 Unit Field Sanitation Teams (2014) now carries Change 2 dated 08/08/2025 (Change 1: 07/12/2022); TC 4-02.3 (2015), ATP 4-02.8 (2016, C1), TB MED 577 (2010), TB MED 530 (2019), TB MED 593 (2006) and TB MED 561 (1992) are all still the acti
+F: CDC Vaccine Storage and Handling Toolkit: current edition is July 2026 (page updated 7/14/2026). WHO 'Immunization in practice' has a 2025 update (8 December 2025) that replaces the 2015 edition in the hint.
+F: EPA 'Wildfire Smoke: A Guide for Public Health Officials' has a June 2026 edition (EPA-452/B-26-001) replacing the 2021 revision in the hint.
+F: The CDC backcountry table the hint remembered ('A Guide to Drinking Water Treatment and Sanitation for Backcountry and Travel Use', 2009) has been replaced by the handout 'Water Treatment While Hiking, Camping, and Traveling' (published August 29, 20
+F: Federal sources do not print the same bleach dose: EPA's current table (updated February 24, 2026) is by bleach strength (6% and 8.25%), while Ready.gov (last updated 02/22/2021) and FEMA 477 (August 2004) give older single figures for 5.25–6% bleach
+F: CDC 'How to Disinfect Wells After an Emergency' (May 29, 2025) has crossed table references (drilled-well steps cite Table 2, but the drilled-well table is labelled Table 1). Anything drafted from it needs the table checked by its heading, not its nu
+F: TM 3-34.49 is titled 'Water-Well Drilling Operations' (12/01/2008), not 'Multi-Service Well Drilling Operations', and the Army site gives no PDF — it points to the Navy doctrine site, which requires registration.
+F: AFPMB Technical Guides seen with dates: TG 13 (Mar 2019), TG 26 (Nov 2012), TG 30 (Feb 2025), TG 36 (Nov 2015), TG 41 (Dec 2020), TG 44 (Apr 2019). TG 24 (Aug 2021) is CAC-only.
+F: USAID's Development Experience Clearinghouse host (dec.usaid.gov) no longer resolves, so the 1982 'Water for the World' technical notes have no reachable government source.
+F: 'Environmental health in emergencies and disasters' (2002) is a WHO book (all rights reserved), not a CDC one. WHO works from before about 2016 (1992 on-site sanitation guide, 2005 communicable disease field manual, 2006 Five Keys manual, the 2013 te
+F: New WHO items worth adding that were not in the hints: 'Compendium of drinking-water systems and technologies from source to consumer' (15 October 2025), 'Guidelines for drinking-water quality: small water supplies' with 'Sanitary inspection packages
+F: UNHCR WASH Manual is now the 8th edition (March 2026); the UNHCR Emergency Handbook 'WASH in Emergencies' entry (updated 21 January 2026) is flagged on its own page as outdated and under revision.
+F: CDC 'Principles of Epidemiology in Public Health Practice' 3rd ed. (SS1978) now lives only on archive.cdc.gov and CDC Stacks; there is no newer edition.
+F: fsis.usda.gov and foodsafety.gov return HTTP 403 to automated fetches and unhcr.org PDFs likewise; these must be captured with a normal browser.
+F: Not checked because the shared web-search budget ran out part-way: PAHO publications, the WHO Health Cluster Guide, other Peace Corps water manuals, EPA small-system and slow-sand-filter documents, Unified Facilities Criteria for water and wastewater
+===== D-h
+F: Web search budget for the session ran out part-way (shared limit of 200); everything after that was verified by fetching issuer pages directly. Sources not reached are marked verified:false.
+F: Kiwix: ready.gov_en_all_2026-10.zim exists (1,968 MB; Spanish too) and replaces www.ready.gov_en_2024-12. No Kiwix ZIM for FEMA or for CDC emergency content (only wwwnc.cdc.gov travel/EID). Also found: beready.campaign.gov.uk (UK government, OGL v3.0
+F: Ready.gov free publications page: 'These publications are up to date as of Sept. 30, 2025' and (per a ready.gov snippet) will not be updated regularly after that date. ready.gov/cert now redirects to fema.gov/cert, which no longer links the CERT manu
+F: Are You Ready? current edition is FEMA P-2064, September 2020 (not the 2004 IS-22 text that most mirrors carry).
+F: NEW 2026: USFA 'National Wildfire Evacuation Planning Guidance', 1st edition, June 24, 2026. FEMA P-737 wildfire construction guide is listed with a December 11, 2025 date.
+F: FEMA safe rooms: P-320 and P-361 current files are dated April 2025; P-320 Fifth Edition (2021) and P-361 Fourth Edition (2021) are now under 'Legacy'.
+F: NWCG IRPG PMS 461: current edition January 2025 (previous January 2022, next January 2029). NWCG states publications are under revision during a committee realignment; PMS 210 page returned 404.
+F: FEMA nuclear: Planning Guidance 3rd edition May 2022 confirmed (record of change 06/12/2023). 'Communicating in the Immediate Aftermath' is now 'Nuclear Detonation Preparedness: ...', Second Edition 2024, superseding the 2013 IND document. FEMA also 
+F: DHS RDD guidance: 'RDD Immediate Response Guidance', Second Edition 2025 (posted 27 Aug 2025) supersedes the 2017 'First 100 Minutes'.
+F: AFRRI 'Medical Management of Radiological Casualties' is at Fifth Edition, February 2022 (hint said 4th, 2013). USAMRIID Blue Book is at Tenth Edition, November 2025 (hint said 9th), and USAMRIID issued a Select Agents quick reference guide 3rd editi
+F: Army CBRN doctrine changed: ATP 3-11.32 (2016, 'Passive Defense') was split on 01/24/2024 into ATP 3-11.32 'CBRN Protection' and ATP 3-11.33 'CBRN Contamination Mitigation'; FM 3-11 is now dated 04/10/2025 (hint: 2019); ATP 3-11.36 CBRN Planning 04/1
+F: JTS has a four-part CBRN clinical practice guideline series (Part I revised 31 Mar 2026; Part 4 biological, 27 Feb 2025) - newer than any of the handbooks.
+F: EPA PAG Manual (EPA-400/R-17/001, January 2017) and FDA KI guidance (December 2001, final) are still current; FDA KI page content current as of 03/01/2022.
+F: REMM offers an official offline package (REMM.zip, HTML) and CHEMM installs as an offline web app; CAMEO Chemicals is at version 3.1.0 rev 1. WISER status could not be checked (wiser.nlm.nih.gov did not respond).
+F: ATSDR Medical Management Guidelines page now carries a 'CDC Web Archive ... no longer being updated' banner.
+F: CDC's bioterrorism site is gone (404; emergency.cdc.gov redirects to a page with no bioterrorism section).
+F: swpc.noaa.gov now redirects to spaceweather.gov.
+F: Nuclear War Survival Skills: the 1979 ORNL-5037 report is on OSTI (public domain). The 1987 edition is a private, copyrighted publication; prefer the OSTI report. OSTI record 814213 (same report number) was not opened to see which text it holds.
+F: ERG 2024 confirmed by a phmsa.dot.gov search result (11.04 MB English PDF, effective April 4, 2024); PHMSA's site blocked direct fetches (403).
+F: One download exceeded the 5 MB limit by accident: fetching the FEMA 72-hour guidance URL returned the PDF itself (5.6 MB) into the session's tool-results folder; it was not opened further.
+F: Many pages show dates slightly after 2026-12-02 in generated footers (server clocks); recorded dates are the content dates.
+===== E-s
+F: Web search budget for the session ran out after about 13 searches; the rest was done by fetching issuer pages directly. Several topics (Extension fuel storage, edible plants, NAVEDTRA, Marine Corps, FAO/Peace Corps animal traction, NPS technical resc
+F: TC 3-25.26 Map Reading and Land Navigation is still the 11/15/2013 edition (no 2024 edition exists on APD), but the PDF APD now links (DR_c/ARN43276) redirects to Army login: the current official file is not publicly downloadable today.
+F: Also login-only on APD: ATP 3-50.3 Survival, Evasion, and Recovery (07/05/2023), ATP 3-18.13 Special Forces Use of Pack Animals (03/28/2024), ATP 3-18.12 Special Forces Waterborne Operations (12/16/2022). TM 9-8000 (1985, still ACTIVE) links only to 
+F: Hints out of date — newer editions on APD: TC 3-21.76 Ranger Handbook 09/19/2025 (hint 2017); TC 3-97.61 Military Mountaineering 11/26/2025 (hint 2012); TC 21-3 cold-weather handbook 09/30/2025; ATP 3-21.50 07/29/2025 (hint 2020); ATP 4-31 04/01/2025
+F: New since the hints: ATP 3-90.96 Arctic and Extreme Cold Weather Operations (02/24/2025, Change 2 03/17/2026) and ATP 3-90.99 Desert Operations (04/07/2021, Change 1).
+F: Not in APD's active lists (so superseded or rescinded): FM 3-05.70, FM 21-76, FM 90-3, FM 90-5, FM 3-05.213, FM 3-25.26, FM 31-70, FM 31-71, FM 55-30, TC 21-21 Water Survival Training. APD pages do not show what replaced them.
+F: FAA: Aviation Weather Handbook is now FAA-H-8083-28B (2026), newer than the hint's 28/28A. PHAK 25C (2023), Airplane Flying Handbook 3C (2021) and others gained 2025 'MOSAIC' addenda. AMT handbooks 30B/31B/32B are 2023. AIM is at Change 3 effective 7
+F: NGA Bowditch (Pub. 9) is the 2024 edition in two volumes (search snippet on msi.nga.mil). All NGA hosts (msi.nga.mil, earth-info.nga.mil, www.nga.mil) failed DNS from this PC, so NGA items need a recheck.
+F: USCG Navigation Rules handbook was corrected on August 8, 2024 (Rule 35(g) text and a graphic); the navcen page was last changed 11/16/2026. Use the corrected file, not the 2014 print or the October 2022 file.
+F: USNO: the Nautical Almanac is sale-only (GPO); no free PDF. USNO offers free online data services, including celestial navigation data and one-year sun/moon tables.
+F: NOAA's Solar Calculator page says it is no longer actively supported or maintained.
+F: GPS.gov was rebuilt (2025); old pages such as the plain-language accuracy page now 404 on gps.gov and live on archive.gps.gov.
+F: USGS 'Topographic Map Symbols' (2005) and 'Finding Your Way with Map and Compass' (FS 035-01) are both labelled Archived Publications ('no longer current and is not expected to be updated'); they are still the latest.
+F: Licence problems: NPS's Leave No Trace page carries the Leave No Trace Center's copyright; Penn State's game-handling guide is sold; Alaska ADF&G and Minnesota DNR pages are state copyright, not public domain.
+F: Kiwix has an 'Army Publishing Directorate' ZIM (armypubs_en_all_2024-12, 8.2 GB, dated 2024-12-06). It predates at least seven current editions in this slice; individual PDFs from APD are the better route. No Kiwix ZIMs were found for FAA, USGS, Coas
+F: Akamai-protected sites refused automated access (403): dco.uscg.mil, marines.mil, nhtsa.gov, fsis.usda.gov, parts of cdc.gov. Their entries are marked unverified or omitted.
+F: Coast Guard Addendum to the National SAR Supplement appears to be at COMDTINST M16130.2H (file name on dco.uscg.mil), not 2F as in the hint; date not seen.
+===== F-f
+F: Dietary Guidelines for Americans 2025-2030 were released on 7 January 2026 (USDA/HHS press releases); dietaryguidelines.gov now links the PDF at cdn.realfood.gov/DGA.pdf. It supersedes 2020-2025 and is far shorter, so the old appendices (calorie and 
+F: A ready-made Kiwix ZIM of the USDA Complete Guide to Home Canning (2015 revision) exists: usda-2015_en_2025-04.zim, 19.8 MB. No Kiwix ZIM exists for FAO, NCHFP, Practical Action, beekeeping or permaculture; Appropedia (2026-02, 582 MB) and CD3WD (202
+F: FDA's Grade 'A' Pasteurized Milk Ordinance is now the 2025 revision (posted June 2026), newer than the 2023 revision most lists cite.
+F: Old FAO manuals are NOT freely shareable as printed: the 1985-1994 titles (irrigation manual 1, primary animal health care worker, slaughtering guidelines APH 91, meat preservation APH 79, grain storage Bulletin 109, home gardening 2001) say 'All rig
+F: Peace Corps ICE manuals: 75 full-text scans are on ERIC (US Department of Education) under the series 'Appropriate Technologies for Development', including M-2, M-1B, M-5, M-10, M-11, M-12, M-17, R-5, R-6, R-8, R-10, R-31, R-36, R-39, R-41, R-47, R-6
+F: SARE books (Building Soils 4th ed. 2021; Managing Cover Crops 3rd ed. 2007; Manage Insects 2005; Manage Weeds 2021) are free PDFs but copyright SARE with no reuse licence on their pages: they are USDA-funded, not plain federal public-domain works.
+F: Hint corrections: University of Missouri G2209 is 'Recommendations for Aging Beef', not pork slaughter. TM 4-41.12 is garrison 'Food Program Operations' (2012); the field-feeding publication is ATP 4-41 (31 Dec 2015). Penn State 'Beekeeping Basics' i
+F: USDA Forest Service 'Silvics of North America' is being reissued: research.fs.usda.gov/silvics shows a '2026 Version' alongside the 1990 version; the old srs.fs.usda.gov address no longer resolves.
+F: NRCS Field Book for Describing and Sampling Soils is now Version 4.0 (file dated 2025-01), replacing Version 3.0. NEH Part 652 Irrigation Guide is still the September 1997 issue and NEH 637 Chapter 2 Composting still the November 2010 amendment.
+F: Could not check (sites blocked automated access or timed out, and the shared web-search budget ran out part-way): fsis.usda.gov pages (Kitchen Companion, emergency food safety, safe temperature chart, small-plant guides), foodsafety.gov charts, nrcs.
+===== G-c
+===== G2-
+F: From the first part of this slice (not re-checked): Army TM 3-34.47 Carpentry is dated 07/29/2022 and supersedes the 20 September 2013 edition; TM 3-34.62 Earthmoving Operations was reissued 05/30/2025; TM 3-34.41 Construction Estimating is 10/01/202
+F: From the first part: the Forest Service trail notebook has a 2025 edition with a changed title (FS-1262 'Trail Maintenance and Construction Notebook'), superseding the 2007 '0723-2806-MTDC' notebook that a colleague's list (EXISTING-TITLES line 447) 
+F: From the first part: EPA Burn Wise is frozen ('EPA is no longer updating program content as of October 30, 2025') - capture it soon. FEMA P-259 has a Fourth Edition dated July 2026 (third was 2012); FEMA P-320 is in its Sixth Edition; FEMA P-804 has 
+F: NBS ink circulars form a chain: C95 (1920) -> C400 (issued December 30, 1932, 'Supersedes C95') -> C413 (1936) -> C426 (1940). Take C426; I could not open it (10 MB) to confirm its supersession line.
+F: NBS Monograph 88 'Heat Treatment and Properties of Iron and Steel' (November 1, 1966) supersedes Circular 495 and Monograph 18; it is the last edition (4.4 MB on nvlpubs.nist.gov).
+F: NIST's legacy library (nvlpubs.nist.gov/nistpubs/Legacy/) serves NBS Circulars, Handbooks, Monographs and BMS reports as plain PDFs at predictable paths (circ/nbscircularNN.pdf, MONO/nbsmonographNN.pdf, BMS/nbsbuildingmaterialsstructuresNN.pdf); titl
+F: FAO blacksmithing: Bulletin 88/1 is at fao.org/4/ah637e and 88/2 at fao.org/4/ah635e (whose HTML page title is wrongly that of a Zimbabwe workshop report); 88/3 was not found. Both are HTML only and marked 'All rights reserved' - redistribution needs
+F: ERIC (eric.ed.gov, a US Department of Education host) is a working official host for Peace Corps manuals, and its API (api.ies.ed.gov/eric) lists them with a full-text flag. New for this slice: Handbook for Building Homes of Earth (R-34), Self-Help C
+F: USBR's manuals page (last updated 10/9/26) still serves the big design manuals free: Concrete Manual 8th ed. (106 MB), Earth Manual Part 1 1998 (5 MB), Design of Small Dams 1987 (60 MB), Design of Small Canal Structures 1978 (33 MB), Drainage Manual 
+F: DOE-STD-1090-2020 (Hoisting and Rigging) is current but only 0.55 MB: it replaced the detailed 2011 edition with references to ASME B30. NAVFAC P-307 was reissued January 2025 with a new title, 'Weight Handling Program Management' (was 'Management of
+F: UFC 3-420-01 Plumbing Systems: the 2004 edition ran to Change 11 (2019) and was replaced by a new edition (2021 seen; a 2026 date also appears in search summaries). wbdg.org pages are script-driven and could not be read - confirm by hand.
+F: CDC/HUD Healthy Housing Reference Manual (2006) has moved: the cdc.gov/nceh book pages return 404; the official copy is now CDC Stacks record 21748 (6.65 MB, marked Public Domain).
+F: USACE has no single national flood-fight manual: each district issues its own. Newest found is St. Paul District's 2022 edition.
+F: Navy rate training manuals: only a few are on an official public host (media.defense.gov: Steelworker Basic 14250A, Blueprint Reading and Sketching 14040A). The rest (Hull Maintenance Technician 14119, Machinery Repairman, Molder, Patternmaker) are b
+F: NMSU has withdrawn Guide L-103 'Tanning Deer Hides and Small Fur Skins' (404); L-101 'How to Prepare Pelts' remains. NMSU's reuse line: 'Contents of publications may be freely reproduced for educational purposes. All other rights reserved.'
+F: ILO Technology Series memoranda are not usable as found: the TM 6 brickmaking page offers only an 8 KB file, and TM 1 (tanning), TM 2 (footwear), TM 4 (weaving) have no ilo.org page. Labordoc was not searched.
+F: USDA legacy bulletins (Farmers' Bulletins 1334, 1660, 1889; Home and Garden Bulletins; Agriculture Handbook 503) could not be confirmed on a USDA host: the NAL catalogue is script-driven and pubs.nal.usda.gov did not resolve from this machine. They n
+F: The Forest Products Laboratory web server (www.fpl.fs.usda.gov) returned 502 Bad Gateway throughout the session, so Timber Bridges (EM 7700-8), FPL charcoal report 2213 and FPL papermaking reports were not verified. research.fs.usda.gov (Treesearch) 
+F: USGS MRDS stopped systematic updates in 2011; it is still downloadable. Mineral Commodity Summaries 2026 is out (pubs.usgs.gov/publication/mcs2026). USGS's beginner booklets are old but still served: Prospecting for Gold in the United States (1991), 
+F: The UNHCR Emergency Handbook entry 'Emergency Shelter Solutions and Standards' (last updated 21 January 2026) is flagged by UNHCR itself as 'outdated and under revision'; its Shelter Design Catalogue is still the January 2016 edition.
+F: UN-Habitat 'Earth construction technology' (1992) and FAO 'Rural tanning techniques' (Agricultural Development Paper 68) from the hints were not found on the issuers' sites.
+F: Kiwix check for the gap fillers: appropedia_en_all_maxi_2026-02.zim (about 555 MB) and gutenberg_en_lcc-t_2026-03.zim (Technology class, 12 GB) exist on download.kiwix.org. Neither is a government source.
+F: Not checked at all (time): UNIDO manuals; Bureau of Mines bulletins; NBS circulars on glass, glue and leather; GPO bookbinding/presswork apprentice texts; NASA technical standards; MIL-HDBK-727; MSHA handbooks; OSHA scaffold and small-entity guides; 
+===== H-e
+F: The shared web-search budget for the session ran out about one third of the way through; the rest was checked by fetching issuer pages directly and by HEAD requests. Extension sources, Peace Corps/USAID, Natural Resources Canada micro-hydro, solar co
+F: DOE Energy Saver web pages are gone: every topic address tried (wood and pellet heating, microhydropower, small wind, solar water heaters, off-grid systems, lighting) returns 404 on 2026-12-02. energy.gov/save is now the 'Energy Savings Hub'. The 202
+F: EPA Burn Wise ended: 'ran from 2009 to 2025', not updated after October 30, 2025; kept as a historic record. Capture it before it disappears.
+F: NREL has been renamed National Laboratory of the Rockies: nrel.gov addresses no longer resolve, documents are at docs.nlr.gov and research-hub.nlr.gov, PVWatts is at pvwatts.nlr.gov. Legacy SERI PDFs for the gasifier handbook (3022.pdf) and Fuel from
+F: standards.doe.gov now redirects to energy.gov/ehss; the DOE Fundamentals Handbooks (1992 to 1993) are still hosted at energy.gov/documents/doe-hdbk-... but are 'Archive' status (cancelled as active standards around 2015). I read the title pages of 10
+F: DOE-HDBK-1092 Electrical Safety: 2013 is still the current edition; the hinted 2021 edition does not exist on energy.gov.
+F: Army signal doctrine has moved on from the hints: ATP 6-02.53 is now 'Techniques for Tactical Radios and Retransmission', 31 July 2025 (was 2016/2020 'Tactical Radio Operations'); ATP 6-02.72 multi-service tactical radios is dated 10 July 2026; ATP 3
+F: Army TC 9-60 (2004), TC 9-62 (2005), TC 9-64 (2004) and TC 9-72 (2005) Communications-Electronics Fundamentals are all ACTIVE on armypubs: an official substitute for NEETS. Also active and useful: TC 6-02.6 Grounding Techniques (2017), TC 6-02.20 Cab
+F: NIFOG is at Version 2.02 (listed 2025), not 2.01. AUXFOG is no longer on CISA's Field Operations Guides page.
+F: NTIA's frequency allocation chart was reissued in September 2025 (the hint said 2016). The Redbook shows a June 2025 Edition on redbook.ntia.gov while ntia.gov archive pages still stop at the January 2023 revision.
+F: FAA AIM is at 'Effective 7/9/2026, Change 3'. faa.gov, fcc.gov, osha.gov, cdc.gov PDFs, marines.mil and netc.navy.mil return 403 to the fetch tool; faa.gov answered plain curl.
+F: FAO's older technical books (Wood gas as engine fuel 1986, Biogas processes 1992, Bulletin 128 1997) are marked 'All rights reserved' on fao.org: free to read, not clearly free to pass on.
+F: ACP 125(G) has no public official host; the US Coast Guard Radiotelephone Handbook CGTTP 6-01.1B (July 2018), hosted by CISA, is the practical government substitute.
+F: NASA no longer maintains its own soldering standard on the workmanship page (industry J-STD-001 with space addendum is adopted); NASA-STD-8739.4A Change 4 (2022) for crimping and cabling is active, and the Pictorial Reference survives as a 2019 captu
+F: NIST IR 7621 Rev. 1 (small business security) was withdrawn 2 November 2026 and replaced by CSWP 50.
+F: Kiwix catalogue (opds.library.kiwix.org) has no government ZIM for these two domains. Present: energypedia_en_all (2026-06), appropedia_en_all (2026-02), electronics.stackexchange.com (4.3 GB, forum, excluded), ham.stackexchange.com (77 MB, forum, ex
+===== I-s
+F: CIA World Factbook is discontinued: a cia.gov article dated 2026-02-04 says it 'has sunset'; https://www.cia.gov/the-world-factbook/ now shows that notice and no archive. Kiwix still carries theworldfactbook_en_all (407 MB, updated 2026-02-06, catalo
+F: standards.doe.gov now 301-redirects to energy.gov/ehss; the DOE Fundamentals Handbooks are at energy.gov/ehss/articles/doe-hdbk-... with status 'Archive' and PDFs re-posted April 2026. Mathematics, Classical Physics, Chemistry and Nuclear Physics all
+F: NIST DLMF is at Version 1.2.8 (2026-09-15) but is online-only with a '(c) 2010-2026 NIST' footer; the NIST Chemistry WebBook (SRD 69, data updated 2025) is online-only and explicitly 'covered by copyright'. Neither is a simple public-domain download.
+F: CODATA 2022 is the current constants set on physics.nist.gov (data updated May 2024); the page says the next adjustment is scheduled for 2026 with a 31 December 2026 cut-off for input data, so a newer set will follow.
+F: NIST SP 811 is still the 2008 edition and NIST says it has not been updated for the 2019 SI; SP 330 is the 2019 edition; the BIPM SI Brochure 9th edition was updated in 2026 and is CC BY 4.0.
+F: Hosts gone or unreachable on 2026-12-03: scijinks.gov (DNS), spacemath.gsfc.nasa.gov (DNS), publications.nigms.nih.gov (DNS), science.education.nih.gov (no response), globalchange.gov (no response), geonames.nga.mil (no response). climate.gov redirec
+F: Hosts that block automated fetch (a person with a browser must download): cdc.gov (403 to curl), lincs.ed.gov (403), www2.ed.gov (403), nichd.nih.gov PDF files (403; HTML pages work), unesdoc.unesco.org (403), ncbi.nlm.nih.gov/books (browser check), 
+F: ERIC (eric.ed.gov, US Department of Education) is a working government host with full-text PDFs for National Institute for Literacy and Peace Corps ICE manuals: Put Reading First (ED458536), Teaching Adults to Read (ED493064), Applying Research in Re
+F: IES What Works Clearinghouse lists 30 practice guides; the newest is 'Teacher-Delivered Behavioral Interventions in Grades K-5' (December 2024). Several core guides carry later revision dates (foundational reading December 2019, elementary writing Oc
+F: CDC milestone checklists: the page was updated 2025-08-18 and the PDF set sits under /media/pdfs/2025/, newer than the 2022 revision named in the hint.
+F: NOAA NCEI product pages warn of delayed archival and a cloud migration; the 1991-2020 normals (v1.0.1) monthly by-station archive is 29.7 MB and downloadable. Comparative Climatic Data is CCD-2018.
+F: USGS classic booklets are HTML-only on pubs.usgs.gov (This Dynamic Earth online Version 1.20; no PDF at the old path); the 'Earthquakes' booklet page itself says it was last reprinted in 1995.
+F: No official public host found for NAVEDTRA 14139-14142 (Navy lists name the course; the NRTC site says courses are moving to Navy e-Learning) or for FSI language courses; both stay unverified.
+F: Kiwix catalog (2026-12-03) has no ZIM for OpenStax, CK-12, NOAA or USGS; LibreTexts has 13 English ZIMs (dated 2025-01-16 to 2026-07-03); the Khan Academy ZIM is dated 2023-03-01 (180 GB); Project Gutenberg is offered per Library of Congress class (d
+F: Not checked (time or access): newest WMO-No. 8 edition, a newer Climate Literacy edition, DOE Energy Literacy, NIOSH 2007-107, OTA 1979, Agriculture Handbook 519, Facts for Life, the UNESCO source book's licence, download options of PubChem / PLANTS 
+===== J-g
+F: The session's WebSearch budget ran out after about 45 of my searches; everything after that was checked only by direct fetch of issuer pages, and many issuers refuse automated fetches (403: constitution.congress.gov, congress.gov, ohchr.org, some un.
+F: CIA World Factbook is discontinued: cia.gov carries a farewell story dated February 4, 2026 ('has sunset'). Kiwix holds a final snapshot, theworldfactbook_en_all_2026-02.zim, 388 MB.
+F: usip.org no longer serves the USIP publications library: the home page shows only 'Peace Agreements', 'Events' and two reports under a 'Donald J. Trump Institute of Peace' header; the Guiding Principles PDF URL redirects to HTML and its publication p
+F: Army editions newer than the hints (read on the APD active listings 2026-12-02): FM 3-63 Detainee Operations 10 Mar 2026 (hint 2020); ATP 3-39.10 Police Operations 24 Jul 2026 (hint 2021); ATP 3-07.31 Peace Operations 9 Nov 2026; ADP 6-0 now titled '
+F: Army renumbering / retitling: ATP 3-39.33 is now 'Crowd Control' (23 Jun 2022), not 'Civil Disturbances' (2014); ATP 3-39.32 Physical Security is 8 Mar 2022 with Change 1 (hint 2014); FM 1-05 Religious Support is gone from the FM listing and FM 3-83 
+F: Still active despite age (APD listing): TC 3-21.75 (2013), FM 3-24 (2014, C2), FM 3-07 (2014), ATP 3-07.5 (2012), ATP 3-57.10 (2013, C1), FM 2-22.3 (2006; listing note 'effective on 25 April 2025, see footnote' - read the footnote), TC 3-22.9 (2016, 
+F: FEMA CPG 101 is now Version 3.1, May 2025 (hint: v3.0 2021). NIMS doctrine is still the Third Edition, October 2017; the ICS Forms Booklet FEMA 502-2 found is still September 2010.
+F: Federal Judicial Center: Reference Manual on Scientific Evidence is now the Fourth Edition (published 31 Dec 2025; FJC files dated March 2026; 2 volumes), and the Benchbook is now the Seventh Edition (hints: 3rd and 6th).
+F: Federal Rules pamphlets on uscourts.gov are dated Dec. 1, 2025, while the page banner says amended rules became effective December 1, 2026 (yesterday): re-download when the 2026 pamphlets are posted.
+F: USCIS civics: the 2025 test (128 questions; N-400 filed on or after Oct. 20, 2025) has a new study guide 'One Nation, One People: The USCIS 2025 Civics Test Study Guide' (38.9 MB). 'Learn About the United States: Quick Civics Lessons' was not on the 
+F: FLETC legal texts are now 'Legal Training Handbook' and 'Legal Training Reference Book'; 2026 editions exist (files modified 27 Mar 2026; 10.6 MB and 17.7 MB).
+F: Constitution Annotated: decennial 2022 edition (S. Doc. 117-12) plus 2024 Supplement (S. Doc. 118-15, cases through July 1, 2024); no 2026 supplement found. Pocket Constitution on govinfo is still H. Doc. 112-129 (25th ed., 2012); 'Our American Gover
+F: State Department 'Milestones in the History of U.S. Foreign Relations' is retired (notice of May 9, 2017) but still online.
+F: NCHS handbooks: Physician's Handbook on Medical Certification of Death has a 2023 revision and the Funeral Director's Handbook a 2019 revision; the Medical Examiners' / Coroners' handbook is still 2003; the birth-registration handbook is listed only 
+F: NIST Handbooks 44 and 130 are at the 2026 edition; GAO Green Book was reissued May 15, 2025 (GAO-25-107721, effective FY2026); IRS Pub 583 is Rev. December 2024; The Fed Explained is still the 11th edition; O*NET is at version 31.0 under CC BY 4.0.
+F: Licence cautions: PFA / SPR guides are copyrighted by NCPTSD / NCTSN (SPR explicitly allows free unmodified redistribution with credit; PFA terms are not printed on its page); UNHCR Emergency Handbook is (c) UNHCR with terms not read; Camp Management
+F: Kiwix (download.kiwix.org, 2026-12-02): Project Gutenberg is also split by Library of Congress class (gutenberg_en_lcc-*, mostly March 2026), which fits the LoC-class framing of this domain; whole English Gutenberg is 206 GB. wikisource_en_all_nopic 
+===== S1-
+F: ERG re-check: ERG2024 is still current (PHMSA; English PDF 11.04 MB, Spanish and French PDFs; official iOS/Android app - the ERG2020 app updates itself; ERG for Windows discontinued). 'ERG2028' appears only as a line in a 2024 PHMSA slide deck. phmsa
+F: Offline status of the well-known databases: CAMEO Chemicals - official Android app runs offline (NOAA says so). REMM - Mobile REMM app v6.0 (2025). CHEMM - installable offline copy offered on chemm.hhs.gov (updated 19 Oct 2026). NIOSH Pocket Guide - 
+F: USCG SAR Addendum has a new edition: COMDTINST 16130.2I, posted 3 Feb 2026 on media.defense.gov, replacing M16130.2H which colleagues could not verify.
+F: USCG Incident Management Handbook was reissued as COMDTPUB 3120.17C (1 June 2025), replacing the 2014 P3120.17B.
+F: The Air Almanac (USNO) is a free whole-book PDF each year (2026 edition 26 MB) - the free official celestial almanac; the 2027 file was not yet at the expected address on 2026-12-03.
+F: FAA Aeronautical Chart Users' Guide carries a discontinuation notice ('on or after August 7, 2025') yet a 9 July 2026 edition is posted: download it now.
+F: INSARAG Guidelines: a revised five-volume set takes effect 1 January 2027 and is distributed through Google Drive folders; the 2020 set stays current until then.
+F: NWCG: Fire Behavior Field Reference Guide PMS 437 was reissued October 2026 and chainsaw standards PMS 212 January 2026; the site says all publications are under revision after a committee realignment. The Wildland Fire Incident Management Field Guid
+F: USCG Light List: the annual volumes posted are 2025 (files touched October 2026, with new district names); weekly corrected PDFs are the current data.
+F: AFH 10-644 SERE Operations: an Air Force training standard on static.e-publishing.af.mil cites it as dated 27 March 2017; the handbook PDF itself refuses automated requests (403), so its current status on the product index is still unconfirmed.
+F: AFRRI's publications page labels its handbook 'Fourth Edition' but links the 5th-edition PDF; no separate AFRRI pocket cards or biodosimetry worksheets were found on that page. REAC/TS (ORISE) has the radiation pocket guide, pocket card and algorithm
+F: Many government hosts refuse automated requests (phmsa.dot.gov, fema.gov, usace.army.mil, usda.gov, uscg.mil, media.defense.gov, e-publishing.af.mil, fmcsa.dot.gov, stacks.cdc.gov files): kit downloads from these must be done in a browser. msi.nga.mi
+F: Alaska: the state 'Cold Injuries Guidelines' were not found on alaska.gov; the current state document found is 'Alaska Acute Frostbite Management Guidelines 2025' (approved 11/12/2025), which credits the older guidelines.
+===== S2-
+F: USGS replaced the geologic time fact sheet: Fact Sheet 2026-3023 (28 August 2026) supersedes Fact Sheet 2018-3054.
+F: NIST Handbook 133 is at its 2026 edition; DLMF is at version 1.2.8 (2026-09-15) with no offline download and NIST copyright.
+F: USDA's Food and Nutrition Service web site now redirects to fna.usda.gov and is titled 'Food and Nutrition Administration'.
+F: USDA publication hosts have moved: the Cornell-hosted ESMIS record redirects to esmis.nal.usda.gov; nass.usda.gov/Publications/Ag_Statistics/ returns 404; several ARS Beltsville nutrient-data pages return 404.
+F: The DOE Technical Standards document URL for DOE-STD-1090-2020 now redirects to the programme page on energy.gov; the file must be found through the current-standards list.
+F: Reclamation's Manuals and Standards index is the richest single find: about 100 free design manuals (dams, canals, concrete, groundwater, drainage, coatings, transformers, transmission lines), plus the FIST maintenance series with 2024-2026 revisions
+F: MIL-STD-1472H (2020) was validated by Notice 1 on 10 April 2026 and is freely downloadable from ASSIST QuickSearch (14 MB).
+F: GAO Yellow Book: the 2024 revision (GAO-24-106786) takes effect for audits beginning on or after 15 December 2025.
+F: NIJ issued a 2024 edition of 'Death Investigation: A Guide for the Scene Investigator' (NCJ 308955), replacing the 2011 version.
+F: NCHS cause-of-death instruction manuals 2a, 2b and 2e are now 2026 editions published as web pages, not PDFs: they need a site capture.
+F: Army ATP 5-0.2-1 Staff Reference Guide Volume I is public; Volume II (ATP 5-0.2-2) is Distribution D. The APD ATP index page is readable by script and lists status and date for every ATP.
+F: CALL's public handbook list is on army.mil/call; the disaster-response and money-as-a-weapons-system handbooks named in the hints are not in the public list read.
+F: FAO Irrigation and Drainage Paper 56 carries '© FAO 1998, All rights reserved'; FAO's site terms allow non-commercial copying with acknowledgement. Treat FAO items as non-commercial-share only.
+F: Hosts that block scripted access (HTTP 403 or no answer) and need a browser: fsis.usda.gov, gao.gov, cdc.gov, rd.usda.gov, publications.usace.army.mil, usace.army.mil, fbi.gov, icams-portal.gov, repository.si.edu, nrcs.usda.gov, nrel.gov, msi.nga.mil
+F: USNO: the 2026 Air Almanac is a free 26 MB PDF; no 2027 edition was listed on 2026-12-03.
+F: Sizes marked 'est' are estimates; sizes without 'est' come from the issuer page or a HEAD request.

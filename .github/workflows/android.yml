@@ -1,0 +1,47 @@
+# BASTION CI (owner 2026-12-01, "Yes" to gap plan 5c): every push runs the JVM tests and lint.
+# No secrets, no release key, nothing published. A red run blocks Claude's merge into the integration branch.
+# Actions are pinned to commit SHAs (each tag noted) and were released at least two weeks before they were pinned.
+name: android
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+# One run per branch: the push run and the pull-request run of the same change share a slot (two at once on an empty
+# cache got HTTP 429 from Maven Central, 12-01); a newer change cancels the older run.
+concurrency:
+  group: android-${{ github.head_ref || github.ref_name }}
+  cancel-in-progress: true
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    defaults:
+      run:
+        working-directory: android
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c # v6.4.1
+        with:
+          # Work lands on the integration branch, not main, so that branch may write the cache too.
+          # Dependency checksums are enforced by gradle/verification-metadata.xml whatever the cache holds.
+          cache-read-only: false
+      - name: JVM tests (NetworkGuardTest, AiAnswerGateTest, PackScopeTest and the rest)
+        run: ./gradlew --console=plain :app:testDebugUnitTest
+      - name: Lint (baseline in app/lint-baseline.xml; anything new fails)
+        run: ./gradlew --console=plain :app:lintDebug
+      - name: Keep the reports
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: reports
+          path: |
+            android/app/build/reports/
+            android/app/build/test-results/
+          retention-days: 14

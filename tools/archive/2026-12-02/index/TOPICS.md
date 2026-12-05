@@ -1,0 +1,4689 @@
+# Knowledge base archive, 2026-12-02: topic index
+
+Owner 2026-12-02: wipe the knowledge base and start fresh from the latest free government sources; archive everything first, indexed by topic, so nothing is lost. This is that index. Files are under `tools/archive/2026-12-02/files/` on the PC (hard links, not in git); `index/manifest.json` has every file's SHA-256; `index/topics.tsv` has every document topic.
+
+- Archived at commit `1581b4fa30f5`: 432 files, 30.2 GB, 0 problems.
+- By category: kit-docs 190, kit-docs-reference 120, kit-retired 1, kit-incoming 40, zim 19, cards 55, flows 1, app-assets-knowledge 2, app-assets-library 2, register 2.
+- How document topics were found: contents 24, headings 111, markdown 66, outline 101, title 49 (outline and contents are the publisher's own; headings are guessed; title means nothing better).
+- Kit document topic lines: 34259. ZIM collections: 19, 779,280 article titles listed (Wiktionary counted, not listed), and 3,175 PDFs found inside them, each indexed below. Every topic line, PDFs included, is in `topics.tsv`.
+
+## Documents by subject
+
+Grouped by each document's first subject in the source register (own tier) or by publisher (reference tier). Top-level topics shown; all levels are in `topics.tsv`.
+
+### altitude-illness (1)
+
+- **JTS CPG Altitude_Emergencies_Prehospital_Environment_05_Mar_2024_ID95_v1.2** (Joint Trauma System; 2024-03-05) `JTS-CPG-Altitude_Emergencies_Prehospital_Environment_05_Mar_2024_ID95_v1.2.pdf` [outline, 17 topics, 24 pages]
+  - BACKGROUND; DEFINITIONS; PRE-MISSION PLANNING AND RISK MITIGATION; EFFECTS OF ALTITUDE ON PRE-EXISTING CONDITIONS; PRE-ACCLIMATIZATION; ACUTE MOUNTAIN SICKNESS (AMS); HIGH ALTITUDE CEREBRAL EDEMA (HACE); HIGH ALTITUDE PULMONARY EDEMA (HAPE); PORTABLE HYPERBARIC CHAMBER (PHC) USE; RAPID ASCENT PROTOCOL FOR UNACCLIMATIZED; PERFORMANCE IMPROVEMENT (PI) MONITORING; References; APPENDIX A: ALTITUDE EMERGENCIES INITIAL MANAGEMENT ALGORITHM; APPENDIX B: LAKE LOUISE AMS SCORE; Appendix C: Altitude Emergencies Documentation; Appendix D: Class VIII Medical Materiel; Appendix E: Telemedicine / Teleconsultation
+
+### avalanche (1)
+
+- **Avalanche Handbook (Agriculture Handbook 489)** (USDA Forest Service, Rocky Mountain Forest and Range Experiment Station; 1976-07) `USDA-AH-489-Avalanche-Handbook-1976.pdf` [contents, 6 topics, 248 pages]
+  - Temperature-gradient metamorphism; Planning the protection of highways; Decisionmaking and route selection; Precautions for back-country travel; Revival and evacuation of the victim; C. International avalanche classification
+
+### building-repair (2)
+
+- **WaterSense at Work, Section 2.2: Leak Detection and Repair** (U.S. Environmental Protection Agency; 2023-11) `EPA-WaterSense-Leak-Detection-and-Repair-2023.pdf` [outline, 6 topics, 10 pages]
+  - Overview; Best Practices; Additional Resources
+- **Wood Handbook, Chapter 8: Fastenings (FPL-GTR-282)** (USDA Forest Service, Forest Products Laboratory; 2021) `USFS-Wood-Handbook-Chapter-8-Fastenings-2021.pdf` [outline, 39 topics, 30 pages]
+  - Contents; Nails; Spikes; Staples; Drift Bolts; Wood Screws; Lag Screws; Bolts; Connector Joints; Metal Plate Connectors; Joist Hangers; Fastener Head Embedment; Literature Cited; Additional References
+
+### burns (1)
+
+- **JTS CPG Burn_Management_PFC_13_Jan_2017_ID57** (Joint Trauma System; 2017-01-13) `JTS-CPG-Burn_Management_PFC_13_Jan_2017_ID57.pdf` [outline, 24 topics, 20 pages]
+  - Bookmarks
+
+### butchering (3)
+
+- **Pork Slaughtering, Cutting, Preserving, and Cooking on the Farm (FB 2265)** (U.S. Department of Agriculture; 1981) `USDA-FB2265-Pork-Slaughtering-Cutting-Preserving-Cooking-on-the-Farm-1981.txt` [headings, 14 topics] — also: food-preservation
+  - Department Of Bulletin Science And; Agriculture Number 2265 Education; Administration; Contents; Selection And Care Of Animal Before Slaughter; Preparing For Slaughter; Slaughter; Chilling The Carcass; Cutting; Freezing And Frozen Storage; Further Processing; Meat Cookery; Precautions; Other Publications
+- **Slaughtering, Cutting, and Processing Lamb and Mutton (FB 2152)** (U.S. Department of Agriculture; 1967) `USDA-Historic-FB2152-Slaughtering-Cutting-Processing-Lamb-Mutton-1967.pdf` [headings, 7 topics, 17 pages]
+  - Contents; Animal Husbandry Research Division; Agricultural Research Service; Slaughtering; Cutting; Popularity Of Lamb; Processing
+- **Slaughtering, Cutting, and Processing Beef on the Farm** (U.S. Department of Agriculture; 1973) `USDA-Historic-Slaughtering-Cutting-Processing-Beef-on-the-Farm-1973.pdf` [headings, 21 topics, 34 pages]
+  - Procurement Section; Slaughtering,; Cutting, And; Contents; Precautions; Processing Beef On The Farm; Selecting Animal For Slaughter; Care And Handling Of Animal; Before Slaughter; Freezer Plants; Cutting; Brisket; Fore Shank; Prime Rib; Chuck; Yield; Processing; Shipping Farm Meat; Interstate; Handling The Hide; Slaughtering Calves
+
+### caregiving (2)
+
+- **Brushing: Information for Caregivers** (National Institute of Dental and Craniofacial Research, National Institutes of Health; 2020-08) `NIH-NIDCR-Brushing-Information-for-Caregivers.pdf` [outline, 9 topics, 4 pages]
+  - BRUSHING
+- **Safe Transfer Tip Sheet** (U.S. Department of Veterans Affairs, Caregiver Support Program; 2024-01) `VA-Caregiver-Safe-Transfer-Tip-Sheet-2024.pdf` [title, 0 topics, 1 pages]
+
+### cbrn-medical (4)
+
+- **AFRRI Medical Management Radiological Casualties 5th 2022** (Armed Forces Radiobiology Research Institute; 2022) `AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf` [headings, 99 topics, 64 pages] — also: radiation-protection
+  - Medical Management; Of Radiological Casualties; Emergency Response; Emergency Contact Information; Planning Considerations; Triage; Major Medical Issues; Required Initial Labs; Important Labs To Obtain (If; Feasible); Recommended Anti-Emetic; Dosages; Introduction; Radiation Threat Scenarios; Personnel Protection; Radiation Effects; Means Of Exposure; Types Of Radiation; Units; Gamma Ray Exposure Rate; Acute Radiation; Syndrome; Etiology; Phases And Syndromes; Ars And Dose; … 74 more
+- **Army ATP 4 02.83 Nuclear Radiological Casualties 2014** (U.S. Department of the Army; 2014) `Army-ATP-4-02.83-Nuclear-Radiological-Casualties-2014.pdf` [outline, 20 topics, 142 pages]
+  - COVER; FOREWORD; CONTENTS; PREFACE; INTRODUCTION; Chapter 1: Nuclear and Radiological Threat; Chapter 2: Hazards of Nuclear and Radiological Events; Chapter 3: Treatment of High-Dose Radiological and Combined InjuryCasualties; Chapter 4: Radioactive Contamination; Chapter 5: Low-Level Radiation; Chapter 6: Psychological Effects and Treatment of Combat andOperational Stress Reaction Casualties; Appendix A: Medications; Appendix B: Levels of Identification; Appendix C: Treatment Briefs (Clinical Guidelines); Appendix D: Radiation and Risk Communication; GLOSSARY; REFERENCES; INDEX; AUTHENTICATION; PIN: 104161-000
+- **Army ATP 4 02.85 Chemical Casualties 2016** (U.S. Department of the Army; 2016) `Army-ATP-4-02.85-Chemical-Casualties-2016.pdf` [outline, 333 topics, 182 pages]
+  - Cover; Multi-Service Tactics, Techniques, and Procedures for Treatment of Chemical Warfare Agent Casualties and Conventional Military Chemical Injuries; Contents; Tables; Preface; Introduction; Glossary; References; Index
+- **USAMRIID Medical Management of Biological Casualties Handbook, Tenth Edition** (U.S. Army Medical Research Institute of Infectious Diseases; 2025-11) `USAMRIID-Medical-Management-Biological-Casualties-10th-2025.pdf` [outline, 53 topics, 268 pages]
+  - USAMRIID MEDICAL MANAGEMENT OF BIOLOGICAL CASUALTIES HANDBOOK; SUPPORT NUMBERS & REPRINTING POLICY; ACKNOWLEDGMENTS; FOREWORD TO THE TENTH EDITION; DISCLAIMER; Table of Contents; INTRODUCTION TO THE TENTH EDITION; HISTORY OF BIOLOGICAL WARFARE & THE CURRENT THREAT; DISTINGUISHING BETWEEN NATURAL & INTENTIONAL DISEASE OUTBREAKS; BIOSURVEILLANCE; TEN STEPS IN THE MANAGEMENT OF POTENTIAL BIOLOGICAL CASUALTIES; EMERGING THREATS: NOVEL INFECTIOUS DISEASES & EMERGING DISRUPTIVE BIOTECHNOLOGY; EMERGING THREAT AGNOSTIC COUNTERMEASURES; PERSONAL PROTECTION; DECONTAMINATION; FIELD DETECTION; OPERATIONAL CARE OF THE MILITARY WORKING DOG BY HUMAN HEALTH CARE PROVIDERS; ARMY BIOCASUALTY OPERATIONAL CONSIDERATIONS; AIR FORCE BIOCASUALTY / HIGH CONSEQUENCE INFECTIOUS DISEASE – OPERATIONAL CONSIDERATIONS; ANTHRAX; BRUCELLOSIS; GLANDERS & MELIOIDOSIS; PLAGUE; Q-FEVER; TULAREMIA; … 28 more
+
+### cold-injury (3)
+
+- **Army TB MED 508 Cold Weather Injuries 2026** (U.S. Department of the Army; 2026) `Army-TB-MED-508-Cold-Weather-Injuries-2026.pdf` [outline, 95 topics, 144 pages] — also: altitude-illness
+  - Chapter 1 INTRODUCTION; Chapter 2 BACKGROUND INFORMATION ON MILITARY OPERATIONS AND RISK MANAGEMENT IN COLD ENVIRONMENTS; Chapter 3 PHYSIOLOGY OF COLD EXPOSURE: ACUTE RESPONSES AND CHRONIC ADAPTATIONS; Chapter 4 FROSTBITE; Chapter 5 NON-FREEZING COLD INJURY; Chapter 6 ACCIDENTAL HYPOTHERMIA; Chapter 7 COLD WEATHER-RELATED PROBLEMS; Chapter 8 CLOTHING, EQUIPMENT, CHEMICAL, BIOLOGICAL, RADIOLOGICAL, AND NUCLEAR OPERATIONS, FOOD & FLUID; Appendix A References; Appendix B Cold Weather Deployment Tips; Appendix C Army Cold Weather Uniform and Equipment Posture; Appendix D Iloprost Storage, Infusion, and Administration; GLOSSARY and TERMS; Blank Page
+- **JTS CPG Frostbite_and_Immersion_Foot_Care_26_Jan_2017_ID_59** (Joint Trauma System; 2017-01-26) `JTS-CPG-Frostbite_and_Immersion_Foot_Care_26_Jan_2017_ID_59.pdf` [headings, 24 topics, 9 pages]
+  - Joint Trauma System Clinical Practice Guideline (Jts Cpg); Table Of Contents; Background; Evaluation; Trauma Evaluation; Cold Injuries; Immersion Foot; Treatment; Cold Injury/Frostbite; Debridement; Supportive Care; Performance Improvement (Pi) Monitoring; Population Of Interest; Intent (Expected Outcomes); Performance/Adherence Metrics; Data Source; System Reporting & Frequency; Responsibilities; References; Appendix A: Clinical Identification Of Cold Injury; Appendix B: Additional Information Regarding Off-Label Uses In Cpgs; Purpose; Additional Information Regarding Off-Label Uses In Cpgs; Additional Procedures
+- **JTS CPG Hypothermia_Prevention_Treatment_07_Jun_2023_ID23** (Joint Trauma System; 2023-06-07) `JTS-CPG-Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf` [outline, 11 topics, 20 pages] — also: trauma-care
+  - BACKGROUND; TREATMENT; PERFORMANCE IMPROVEMENT (PI) MONITORING; REFERENCES; APPENDIX A – EQUIPMENT LIST; APPENDIX B: TELEMEDICINE /TELECONSULTATION
+
+### cold-weather (1)
+
+- **Soldier's Handbook for Individual Operations and Survival in Cold-Weather Areas (TC 21-3)** (U.S. Department of the Army; 2025-09-30) `Army-TC-21-3-Cold-Weather-Operations-Survival-2025.pdf` [outline, 177 topics, 136 pages] — also: survival, cold-injury
+  - Contents; Figures; Tables; Preface; Chapter 1; Chapter 2; Chapter 3; Chapter 4; Chapter 5; Chapter 6; Chapter 7; Appendix A; Appendix B; Appendix C
+
+### cooking (1)
+
+- **Homemade Bread, Cake, and Pastry (FB 1775)** (U.S. Department of Agriculture; 1942) `USDA-Historic-FB1775-Homemade-Bread-Cake-Pastry-1942.pdf` [contents, 4 topics, 32 pages]
+  - Soda and sour milk or molasses; Foundation cake and variations; Raised doughnuts; Plain sponge cake and variations
+
+### drowning (1)
+
+- **JTS CPG Drowning_Management_17_Mar_2025_ID64_v1.1** (Joint Trauma System; 2025-03-17) `JTS-CPG-Drowning_Management_17_Mar_2025_ID64_v1.1.pdf` [outline, 31 topics, 29 pages]
+  - INTRODUCTION; ADVANCED PREHOSPITAL CARE; ED / ICU CARE; ICU MANAGEMENT; SWIMMING INDUCED PULMONARY EDEMA (SIPE); PERFORMANCE IMPROVEMENT (PI) MONITORING; REFERENCES; APPENDIX A: DROWNING PREVENTION FOR MILITARY PROVIDERS; APPENDIX B: HYPERBARIC SUPPORT POINTS OF CONTACT; APPENDIX C: MEDICAL DEFINITIONS AND TERMINOLOGY; APPENDIX D: CLASS VIII MEDICAL MATERIELS; APPENDIX E: TELEMEDICINE / TELECONSULTATION
+
+### electronics (11)
+
+- **NEETS Module 1: Matter, Energy, and Direct Current (NAVEDTRA 14173A)** (U.S. Navy) `Navy-NEETS-Module-01-Matter-Energy-and-Direct-Current-NAVEDTRA-14173A.pdf` [outline, 175 topics, 338 pages]
+  - NEETS MOD 1 Front Matter; 1 MATTER, ENERGY, AND ELECTRICITY; 2 BATTERIES; 3 DIRECT CURRENT; APPENDIX A Glossary 14173A; APPENDIX B Law of Exponents 14173A; APPENDIX C Square and Square Roots 14173A; APPENDIX D Comparison of Units 14173A; APPENDIX E Useful formulas for DC Ckts 14173A; NEETS MOD 1 ASSIGNMENT 1; NEETS MOD 1 ASSIGNMENT 2; NEETS MOD 1 ASSIGNMENT 3
+- **NEETS Module 2: Introduction to Alternating Current and Transformers (NAVEDTRA 14174A)** (U.S. Navy) `Navy-NEETS-Module-02-Alternating-Current-and-Transformers-NAVEDTRA-14174A.pdf` [outline, 149 topics, 317 pages]
+  - 14174A Front; 14174A Ch 1; 14174A Ch 2; 14174A Ch 3; 14174A Ch 4; 14174A Ch 5; 14174A APP A Glossary; 14174A APP B Greek Alpha; 14174A APP C Square and Square Roots; 14174A APP D Useful AC Formulas; 14174A APP E Trigonometric Functions; 14174A APP F Trigonometric Tables; 14174A ASN 1; 14174A ASN 2; 14174A ASN 3; 14174A ASN 4
+- **NEETS Module 3: Introduction to Circuit Protection, Control, and Measurement (NAVEDTRA 14175A)** (U.S. Navy) `Navy-NEETS-Module-03-Circuit-Protection-Control-and-Measurement-NAVEDTRA-14175A.pdf` [outline, 143 topics, 252 pages]
+  - NEETS MOD 3 Front Matter; Chapter 1 Circuit Measurement; Chapter 2 Circuit Protection Devices; Chapter 3 Circuit Control Devices; APPENDIX A Glossary; APPENDIX B Laws of Exponents; APPENDIX C Schematic Symbols; APPENDIX D Cross Reference of Military and Commercial Fuse Designations; 14175A ASN 1; 14175A ASN 2; 14175A ASN 3
+- **NEETS Module 4: Introduction to Electrical Conductors, Wiring Techniques, and Schematic Reading (NAVEDTRA 14176A)** (U.S. Navy) `Navy-NEETS-Module-04-Conductors-Wiring-Soldering-and-Schematics-NAVEDTRA-14176A.pdf` [outline, 133 topics, 188 pages]
+  - 14176A NEETS MOD 4 FRONT MATTER; 14176A Chapter 1 Electrical Conductors; 14176A Chapter 2 Wiring Techniques; 14176A Chapter 3 Schematic Reading; 14176A APPENDIX A Glossary; 14176A APPENDIX B Electrical and Electronic Symbols; 14176A APPENDIX C References; 14176A ASN 1; 14176A ASN 2
+- **NEETS Module 7: Introduction to Solid-State Devices and Power Supplies (NAVEDTRA 14179A)** (U.S. Navy) `Navy-NEETS-Module-07-Solid-State-Devices-and-Power-Supplies-NAVEDTRA-14179A.pdf` [outline, 11 topics, 364 pages]
+  - 14179A FRONT MATTER; 14179A CH 1; 14179A CH 2; 14179A CH 3; 14179A CH 4; 14179A APPENDIX A; 14179A APPENDIX B; 14179A ASN 1; 14179A ASN 2; 14179A ASN 3; 14179A ASN 4
+- **NEETS Module 10: Introduction to Wave Propagation, Transmission Lines, and Antennas (NAVEDTRA 14182A)** (U.S. Navy) `Navy-NEETS-Module-10-Wave-Propagation-Transmission-Lines-and-Antennas-NAVEDTRA-14182A.pdf` [outline, 257 topics, 356 pages] — also: radio-operations
+  - 1418A Front; 14182A CH 1; 14182A CH 2; 14182A CH 3; 14182A CH 4; 14182A BAck; 14182A ASN 1; 14182A ASN 2; 14182A ASN 3; 14182A ASN 4
+- **NEETS Module 16: Introduction to Test Equipment (NAVEDTRA 14188A)** (U.S. Navy) `Navy-NEETS-Module-16-Test-Equipment-Multimeters-NAVEDTRA-14188A.pdf` [outline, 253 topics, 349 pages]
+  - NEETS MOD 16 Front Matter; Chapter 1 Test Equipment Administration and Use; Chapter 2 Miscellaneous Measurements; Chapter 3 Basic Meters; Chapter 4 Common Test Equipment; Chapter 5 Special Application Test Equipment; Chapter 6 The Oscilloscope and Spectrum Analyzer; APPENDIX A Glossary; APPENDIX B References; 14188A ASN 1; 14188A ASN 2; 14188A ASN 3
+- **NEETS Module 17: Radio-Frequency Communications Principles (NAVEDTRA 14189A)** (U.S. Navy) `Navy-NEETS-Module-17-Radio-Frequency-Communications-Principles-NAVEDTRA-14189A.pdf` [outline, 191 topics, 259 pages] — also: radio-operations
+  - 14189A _Front Matter; 14189A_Chapter 1; 14189A _Chapter 2; 14189A_Chapter 3; 14189A_Chapter 4; 14189A_Chapter 5; 14189A APPENDIX A Glossary; 14189A ASN 1; 14189A ASN 2; 14189A ASN 3
+- **NEETS Module 19: The Technician's Handbook (NAVEDTRA 14191)** (U.S. Navy) `Navy-NEETS-Module-19-Technicians-Handbook-Safety-and-Tools-NAVEDTRA-14191.pdf` [headings, 127 topics, 154 pages]
+  - Nonresident; Training; Course; Preface; Table Of Contents; Chapter Page; Appendix; Navy Electricity And Electronics Training; Series; Warning; Result In Injury Or Death If Not Carefully Observed Or; Caution; Result In Damage To Equipment If Not Carefully Observed Or; Note; Chapter 1; The Technician'S Handbook; Mishap Prevention And Aftercare; Safety Observations For The Electrical And Electronics Technician; First Aid; Anyone Who Receives A Significant Shock Should Be Taken To Sick; Keep An Injured Person Warm Enough For Comfort, But Do Not Let The; Helpful Information; Basic Electrical Formulas; Material Constant; Basic Electronics Formulas; … 102 more
+- **NEETS Module 20: Master Glossary (NAVEDTRA 14192)** (U.S. Navy) `Navy-NEETS-Module-20-Master-Glossary-NAVEDTRA-14192.pdf` [headings, 16 topics, 92 pages]
+  - Special Publication; Preface; Table Of Contents; Chapter Page; Navy Electricity And Electronics Training; Series; Warning; Result In Injury Or Death If Not Carefully Observed Or; Caution; Result In Damage To Equipment If Not Carefully Observed Or; Note; Chapter 1; Master Glossary Of Terms; Introduction; Copper Loss (I2; Measure (Metrology Automated System For Uniform Recall And
+- **NEETS Module 21: Test Methods and Practices (NAVEDTRA 14193A)** (U.S. Navy) `Navy-NEETS-Module-21-Test-Methods-and-Practices-Troubleshooting-NAVEDTRA-14193A.pdf` [outline, 204 topics, 275 pages]
+  - NEETS MOD 21 FRONT MATTER; Chapter 1 Basic Measurements; Chapter 2 Component Testing; Chapter 3 Quantitative Measurements; Chapter 4 Qualitative Measurements; Chapter 5 Waveform Interpretation; APPENDIX A Glossary; APPENDIX B References; 14193A ASN 1; 14193A ASN 2; 14193A ASN 3
+
+### emergency-preparedness (2)
+
+- **FEMA Are You Ready P 2064 2020** (Federal Emergency Management Agency; 2020-09) `FEMA-Are-You-Ready-P-2064-2020.pdf` [outline, 62 topics, 36 pages] — also: first-aid, radiation-protection, weather
+  - Table of Contents; Prepare for Disasters; Know Your Risks: Actions to Protect Yourself and Others; Make a Plan; Take Action: Protect Yourself, Your Property, and Manage Risk; Recovering from a Disaster
+- **HHS Maternal-Child Health Emergency Planning Toolkit** (U.S. Department of Health and Human Services, HHS/ASPR At-Risk Individuals Program; 2021-05) `HHS-ASPR-Maternal-Child-Health-Emergency-Planning-Toolkit.pdf` [outline, 72 topics, 80 pages] — also: obstetrics
+  - HHS MATERNAL-CHILD HEALTH EMERGENCY PLANNING TOOLKIT
+
+### envenomation (2)
+
+- **JTS CPG Snakebite_Envenomation_CPG_ID81_26_Apr_2026_v1.1** (Joint Trauma System; 2026) `JTS-CPG-Snakebite_Envenomation_CPG_ID81_26_Apr_2026_v1.1.pdf` [contents, 67 topics, 136 pages]
+  - APPENDIX A: STAT TREATMENT ALGORITHMS; APPENDIX B: AFRICOM TREATMENT GUIDELINES; APPENDIX C: CENTCOM TREATMENT GUIDELINES; APPENDIX D: EUCOM TREATMENT GUIDELINES; APPENDIX E: INDOPACOM TREATMENT GUIDELINES; APPENDIX F: NORTHCOM TREATMENT GUIDELINES; APPENDIX G: SOUTHCOM TREATMENT GUIDELINES; APPENDIX H: REGIONAL ANTIVENOM SELECTION FLOWCHARTS & ANTIVENOM DOSING BY PRODUCT; Appendix H – Regional Antivenom Selection Flowcharts; Appendix H, Table 1 –Antivenom Dosing By Product; APPENDIX I: CLASS VIII MEDICAL MATERIEL; APPENDIX J: WHOLE BLOOD CLOTTING TEST; APPENDIX K: METHODOLOGY FOR CLINICAL & OPERATIONAL UPDATES; APPENDIX L: SNAKEBITE CPG DEVELOPMENT PROCESS; APPENDIX M: FUTURE SNAKEBITE THERAPIES IN R&D PIPELINE; APPENDIX N: FDA FORM 1572; APPENDIX O: REFERENCES; APPENDIX P: TELEMEDICINE / TELECONSULTATION; APPENDIX Q: INFORMATION REGARDING OFF-LABEL USES IN CPGS
+- **JTS CPG Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1** (Joint Trauma System; 2026-07-21) `JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf` [outline, 42 topics, 21 pages]
+  - BACKGROUND; SPIDERS; SCORPIONS; ADVERSE REACTIONS TO ANTIVENOM; PERFORMANCE IMPROVEMENT (PI) MONITORING; DOTMLPF-P FRAMEWORK FOR IMPLEMENTATION OF THIS CPG; REFERENCES; APPENDIX A: LOCATION OF CLINICALLY SIGNIFICANT VENOMOUS SPIDER SPECIES; APPENDIX B: CLINICAL GRADE AND TREATMENT OF SCORPION STINGS; APPENDIX C: SCORPION ANTIVENOMS AVAILABLE IN EACH COUNTRY; APPENDIX D: CLASS VIII MEDICAL MATERIEL; APPENDIX E: TELEMEDICINE / TELECONSULTATION; APPENDIX F: INFORMATION REGARDING OFF-LABEL USES IN CPGs
+
+### eye-injury (2)
+
+- **JTS CPG Eye_Trauma_Initial_Care_01_Jun_2021_ID03** (Joint Trauma System; 2021-06-01) `JTS-CPG-Eye_Trauma_Initial_Care_01_Jun_2021_ID03.pdf` [outline, 36 topics, 41 pages]
+  - Bookmarks
+- **JTS CPG Ocular_Injuries_Vision Threatening_Conditions_PFC_01_Dec_2017_ID66** (Joint Trauma System; 2017-12-01) `JTS-CPG-Ocular_Injuries_Vision-Threatening_Conditions_PFC_01_Dec_2017_ID66.pdf` [outline, 25 topics, 29 pages]
+  - Bookmarks
+
+### firearms (2)
+
+- **Rifle and Carbine (TC 3-22.9), incorporating Changes 1-3** (Headquarters, Department of the Army; 2019-11-20) `Army-TC-3-22.9-Rifle-and-Carbine-2016-C3-2019.pdf` [outline, 1827 topics, 252 pages]
+  - Cover; Change 3; Rifle and Carbine; Chapter 1; Chapter 2; Chapter 3; Chapter 4; Chapter 5; Chapter 6; Chapter 7; Chapter 8; Chapter 9
+- **Safe Storage of Firearms** (U.S. Department of Justice; 2024-01) `DOJ-Safe-Storage-of-Firearms-2024.pdf` [headings, 3 topics, 14 pages]
+  - Safe Storage Of Firearms; For Firearms Owners; For Federal Firearms Licensees
+
+### first-aid (3)
+
+- **Army ATP 4 02.11 Casualty Response TCCC First Aid 2026** (U.S. Department of the Army; 2026-03-23) `Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf` [outline, 112 topics, 254 pages] — also: trauma-care, burns, eye-injury, wound-care, heat-illness, cold-injury, altitude-illness, envenomation, cbrn-medical
+  - New_Terms; Modified_Terms; table_Tiers; figure_CCP; Figure_CCPBldg; Figure_USMCTaxonomy; figure_carotidpulse; Figure_femoralpulse; figure_radialpulse; figure_posttibialpulse; Figure_CAT; Figure_junctionalanatomy; Figure_chestap; Figure_CASPOSA_C; Figure_airwaytongue; figure_airwayopen; Figure_headtilt; figure_jawthrust; figure_recoverpos; figure_BVM; figure_BVC_EC; figure_BVM_POS; FIgure_chockingsign; Figure_AnView_ABDTrust; Figure_ProView_AbdThrust; … 87 more
+- **HHS Ships Medicine Chest Medical Aid at Sea 2003** (U.S. Public Health Service; 2003) `HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf` [outline, 447 topics, 410 pages] — also: wound-care, burns, cold-injury, heat-illness, drowning, infection, medicines, food-safety, sanitation
+  - Cover; THE SHIP’S MEDICINE CHEST AND MEDICAL AID AT SEA; Dedicated to American Merchant Mariners and others who risk their lives at sea.; Disclaimer; Table of Contents; Historical Background; Editorial Board and Other Contributors; Foreword; Introduction and How to Use This Book; SMC-1 History, Physical Examination and Basic Supportive Care; SMC-2 Communicable Disease Prevention; SMC-3 Ship Sanitation; SMC-4 Substance Abuse; SMC-5 Dental Care and Emergencies; SMC-6 Personal Preventive Practices; SMC-7 Ship's Women Health; SMC-8 Responding to Potential Bioterrorism; SMC-9 Legal Issues of Shipboard Medicine; SMC-10 Immersion Hypothermia, Near-Drowning and Water Survival; App. A - STCW Code; App. B - Elementary First Aid; App. C - Medical First Aid; App. D - Medical Care on Board Ship; App. E - Personal Safety and Social Resp; App. F - Additional Health Care Provider Capabilities; … 3 more
+- **WHO ICRC Basic Emergency Care 2018** (World Health Organization and the International Committee of the Red Cross; 2018) `WHO-ICRC-Basic-Emergency-Care-2018.pdf` [contents, 11 topics, 240 pages] — also: trauma-care
+  - INTRODUCTION; The ABCDE and SAMPLE history approach; Module 1: The ABCDE and SAMPLE history approach; Module 2: Approach to trauma; Module 3: Approach to difficulty in breathing; Module 4: Approach to shock; Module 5: Approach to altered mental status; WHO BASIC EMERGENCY CARE [SKILLS]; GLOSSARY; WHO sources; Basic Emergency Care Quick Cards
+
+### food-preservation (5)
+
+- **Drying** (National Center for Home Food Preservation, University of Georgia) `NCHFP-Drying.md` [markdown, 2 topics]
+  - Drying
+- **Fermenting** (National Center for Home Food Preservation, University of Georgia) `NCHFP-Fermenting.md` [markdown, 2 topics]
+  - Fermenting
+- **Improved Food Drying and Storage: A Training Manual** (Peace Corps; 1984-09) `Peace-Corps-T0020-Improved-Food-Drying-and-Storage-1984.pdf` [headings, 21 topics, 153 pages]
+  - Information Collection & Exchange; Monday Tuesday Wednesday Thursday Friday Saturday; Objectives:; Materials:; Resources:; Procedures:; A B C D E; The Call For Social Reform: Illich And Freire; Some Assumptions In Non-Formal Education; Trainer'S Reminder; Talks:; Preparing A Talk; Tips; Introduction; Planning And Presenting People'S Theatre; Step By Step Demonstration Key Points; Information With Publications; Italy; Example:; The Psychrometric Chart; Problem Solving Worksheet
+- **Complete Guide to Home Canning, Agriculture Information Bulletin No. 539** (USDA National Institute of Food and Agriculture; 2015) `USDA-Complete-Guide-to-Home-Canning-2015.pdf` [contents, 200 topics, 193 pages]
+  - Preface; For Safety’s Sake; Do Your Canned Foods Pass This Test?; Determining Your Altitude Above Sea Level; Guide 1. Principles of Home Canning; Why can foods?; How canning preserves foods; Ensuring safe canned foods; Ensuring high-quality canned foods; Jars and lids; Recommended canners; Selecting the correct processing time; Cooling jars; Testing jar seals; Reprocessing unsealed jars; Storing canned food; Identifying and handling spoiled canned food; Preparing pickled and fermented foods; Preparing butters, jams, jellies, and marmalades; Canned foods for special diets; Canning fruit-based baby foods; How much should you can?; Glossary of Terms; Index of Foods; Guide 2. Selecting, Preparing, and Canning Fruit and Fruit Products; … 175 more
+- **Making Butter on the Farm (FB 876)** (U.S. Department of Agriculture; 1924) `USDA-Historic-FB876-Making-Butter-on-the-Farm-1924.pdf` [headings, 2 topics, 25 pages]
+  - Summary Of Steps In Making Butter On The; Organization Of The
+
+### food-safety (2)
+
+- **Dry Goods: Best Practices to Safely Handle and Store USDA Foods at Home** (U.S. Department of Agriculture, Food and Nutrition Service; 2021-04-12) `USDA-Best-Practices-Dry-Goods-Storage.pdf` [title, 0 topics, 1 pages]
+- **Meat and Food Safety Fact Sheets** (USDA Food Safety and Inspection Service; 2026) `USDA-FSIS-Meat-Food-Safety-2026.md` [markdown, 5 topics]
+  - USDA FSIS food safety: safe cooking temperatures, jerky, smoking meat, food in emergencies
+
+### foraging (3)
+
+- **Field Guide to Forest Plants of Northern Idaho** (USDA Forest Service, Rocky Mountain Research Station; 2004) `Field-Guide-Forest-Plants-Northern-Idaho-RMRS-GTR-118.pdf` [outline, 234 topics, 255 pages]
+  - CD Cover; Main Page; Authors; Acknowledgments; Introduction; Species Description Format; Trees; Shrubs; Ferns; Forbs; Graminoids; Descriptive Drawings; Collecting and Pressing Methods; Glossary; References; Keys, Characteristics and Conspectuses
+- **Special Forest Products: Species Information Guide for the Pacific Northwest** (USDA Forest Service, Pacific Northwest Research Station; 2001) `Special-Forest-Products-Pacific-Northwest-PNW-GTR-513.pdf` [contents, 75 topics, 177 pages]
+  - Appendix 1: List of Species Not Described inText; Appendix 2: Common and Scientific Names
+- **Wild Edible Mushrooms in the Blue Mountains: Resource and Issues** (USDA Forest Service, Pacific Northwest Research Station; 1997-01) `Wild-Edible-Mushrooms-Blue-Mountains-PNW-GTR-393.pdf` [headings, 2 topics, 28 pages]
+  - Public Ljbrary; Washington
+
+### gardening (2)
+
+- **Intensive Vegetable Gardening for Profit and Self-Sufficiency** (Peace Corps; 2014) `Peace-Corps-R0025-Intensive-Vegetable-Gardening-2014.pdf` [outline, 64 topics, 106 pages]
+  - Overview; Ch 1: Botany; Ch 2: Soil and Fertility; Ch 3: Soil Management and Improvement; Ch 4: Garden Planning; Ch. 5: Soil Preparation for Intensive Gardening; Ch 6: Water; Ch 7: Planting; Ch 8: Cultivation for Highly Productive Gardens; Appendix A: Useful Information for Planting Vegetables; Appendix B: Bibliography; Appendix C: Resources
+- **A Beginner’s Guide to Producing and Saving Open-Pollinated Seeds for North Florida Farmers and Gardeners** (UF/IFAS Extension; 2024-12) `UF-IFAS-ENH1383-Seed-Saving-2024.pdf` [title, 0 topics, 10 pages]
+
+### hazards (8)
+
+- **CPSC Safety Alert: Portable Generator Hazards (Publication 5123)** (U.S. Consumer Product Safety Commission; 2021-10) `cpsc-5123-portable-generator-hazards.pdf` [headings, 2 topics, 1 pages] — also: power-energy
+  - Uscpsc; Danger
+- **Home Electrical Safety Checklist (CPSC Publication 513)** (U.S. Consumer Product Safety Commission; 2015) `CPSC-513-Home-Electrical-Safety-Checklist.pdf` [headings, 12 topics, 11 pages]
+  - Home; Electrical; Safety; Contents; All Rooms; Kitchen; Bathrooms; Bedrooms; Others; Outdoors; Checklistall Rooms Kitchen Bathrooms Others Outdoors Bedrooms Contents; Publications
+- **3Rs Explosives Safety Guide: Wildland Firefighting (Recognize, Retreat, Report)** (U.S. Department of Defense, 3Rs Explosives Safety Education Program; 2022-11-10) `DoD-3Rs-Explosives-Safety-Guide-Wildland-Firefighting-2022.pdf` [headings, 8 topics, 8 pages]
+  - Most Munitions Are Designed To Have Lethal Effects; Firefighting Is Hazardous; Enough Without The; Complication Of Munitions; Munitions Common Size; And Shape Profiles; Explosives Safety; Measures
+- **Safety Alert: Stay Out of Abandoned Mines** (Mine Safety and Health Administration (U.S. Department of Labor); 2026-09-08) `MSHA-Safety-Alert-Stay-Out-of-Abandoned-Mines-2026.pdf` [title, 0 topics, 1 pages]
+- **Stay Out, Stay Alive (abandoned mine hazards)** (Mine Safety and Health Administration (U.S. Department of Labor); 2016-06) `MSHA-Stay-Out-Stay-Alive-2016.pdf` [title, 0 topics, 1 pages]
+- **29 CFR § 1910.212: General requirements for all machines** (U.S. Department of Labor, Occupational Safety and Health Administration; 2025-07-01) `OSHA-29-CFR-1910.212-Machine-Guarding-2025.pdf` [title, 0 topics, 2 pages]
+- **29 CFR § 1910.252: General requirements for welding, cutting and brazing** (U.S. Department of Labor, Occupational Safety and Health Administration; 2025-07-01) `OSHA-29-CFR-1910.252-Welding-Cutting-and-Brazing.pdf` [headings, 4 topics, 9 pages]
+  - Caution; Warning; Fumes May Be Formed On Heating; Contains Fluorides
+- **29 CFR Part 1926, Subpart Q: Concrete and Masonry Construction** (U.S. Department of Labor, Occupational Safety and Health Administration; 2025-07-01) `OSHA-29-CFR-1926-Subpart-Q-Concrete-and-Masonry-2025.pdf` [headings, 3 topics, 7 pages]
+  - General Requirements For Formwork; Operations; Appendix A To Subpart Q Of Part
+
+### health-fitness (2)
+
+- **A Leader’s Guide to Soldier Health and Fitness (ATP 6-22.5)** (Headquarters, Department of the Army; 2016-02) `Army-ATP-6-22.5-Soldier-Health-and-Fitness-2016.pdf` [outline, 228 topics, 116 pages]
+  - A Leader’s Guide to Soldier Health and Fitness; Chapter 1; Chapter 2; Chapter 3; Chapter 4; Chapter 5; Chapter 6; Chapter 7; Chapter 8; Chapter 9; Chapter 10; Chapter 11
+- **Army FM 7 22 Holistic Health and Fitness 2020** (U.S. Department of the Army; 2020) `Army-FM-7-22-Holistic-Health-and-Fitness-2020.pdf` [contents, 246 topics, 240 pages] — also: heat-illness
+  - Chapter 1 PRINCIPLES AND ELEMENTS; Chapter 2 PHASES; Chapter 3 DOMAINS; Chapter 4 PHYSIOLOGY; Chapter 5 PERIODIZATION; Chapter 6 PROGRAM DESIGN; Chapter 8 NUTRITIONAL READINESS; Chapter 9 MENTAL READINESS; Chapter 11 SLEEP READINESS; Chapter 12 SPECIAL CONDITIONING; Chapter 13 HOLISTIC HEALTH AND FITNESS COACHING; Chapter 14 HOLISTIC HEALTH AND FITNESS SCHEDULES
+
+### heat-illness (1)
+
+- **Army TB MED 507 Heat Stress Control 2022** (U.S. Department of the Army; 2022) `Army-TB-MED-507-Heat-Stress-Control-2022.pdf` [headings, 43 topics, 81 pages]
+  - Technical Bulletin, Medical; Heat Stress Control And; Heat Casualty Management; Headquarters, Department Of The Army; Headquarters; Department Of The Army; Heat Stress Control And Heat Casualty Management; Chapter 1; Introduction; Chapter 2; Physiological Responses And Adaptations To Heat; Chapter 3; Heat Stress Management; C H S U C H S; Wbgt; Chapter 4; Exertional Heat Illness And Heat-Related Conditions; Chapter 5; Management Of Heat Casualties; Appendix A; References; Appendix B; Wet Bulb Globe Temperature Index; Appendix C; For Prevention Of Heat Casualties; … 18 more
+
+### hunting-fishing-rules (6)
+
+- **Idaho Big Game, 2026 Seasons and Rules** (Idaho Department of Fish and Game; 2026-07) `Idaho-Big-Game-Seasons-Rules-2026.pdf` [headings, 113 topics, 125 pages] — also: trapping
+  - Page(S) Update; Hunt Planner; Research Available Hunts; View Draw Odds; Check Harvest Stats; Build Your Own Maps; S T A Te; Most Common Hunting Violations; Director Jim Fredericks' Letter To Big Game Hunters; General Information; Seasons; Big Game Rules; License, Tag And Permit Fees; Contents; Getting Started; Chronic Wasting Disease; Mandatory Hunter Reports; Required For All Big Game Tag Holders; Citizen Science At Its Finest; Funding Where It Matters; Submit Your Online; Mandatory Report; Download Our App; R E G U L A R; D E E R; … 88 more
+- **Idaho Fishing, 2025–2027 Seasons and Rules, second edition** (Idaho Department of Fish and Game; 2026) `Idaho-Fishing-Seasons-Rules-2025-2027.pdf` [contents, 40 topics, 80 pages]
+  - Regional Offices and Helpful Information; License and Permit Requirements; Seasons and Bag Limits; Bait; Trapping or Seining Minnows and Crayfish; Fishing in Boundary Waters; Salmon, Steelhead, and Sturgeon; Transportation, Sale or Shipment of Fish; Salvage of Fish; Idaho's Trespass Law; It Is Unlawful To; Navigability and Public Access; Trespass Permission and Transport Proxy Forms; Washington/Idaho Fishing in Boundary Waters Map; North Fork Clearwater River Map; Silver Creek Map; Hagerman Area Map; Henrys Fork Fishing Map; River Location Codes and Map; Permit Validation; Steelhead Seasons and Limits; Coho and Fall Chinook Seasons and Limits; Sturgeon Fishing Rules; Crayfish Seasons and Rules; Terms and Definitions; … 15 more
+- **IDAPA 13.01.02: Rules Governing Mandatory Education, Mentored Hunting, and Shooting Ranges** (Idaho Department of Fish and Game / Idaho Office of the Administrative Rules Coordinator; 2025-07-01) `Idaho-IDAPA-13.01.02-Hunter-Education-and-Mentoring.pdf` [outline, 22 topics, 4 pages] — also: firearms
+  - 13.01.02 – Rules Governing Mandatory Education, Mentored Hunting, and Shooting Ranges; 000. Legal Authority.; 001. Scope.; 002. – 009. (Reserved); 010. Definitions.; 011. – 100. (Reserved); 101. Hunting Passport.; 102. Hunting Mentor.; 103. – 199. (Reserved); 200. Hunter And Archery Education.; 201. Trapper Education.; 202. Wolf Trapper Education.; 203. – 209. (Reserved); 210. Parental Permission.; 211. – 219. (Reserved); 220. Mountain Goat Identification.; 221. Bear Identification.; 222. – 249. (Reserved); 250. Education Fees.; 251. –299. (Reserved); 300. Shooting Range Fees.; 301. –999. (Reserved)
+- **Idaho Migratory Game Bird, 2026–2027 Seasons and Rules** (Idaho Department of Fish and Game; 2026) `Idaho-Migratory-Game-Bird-2026-2027.pdf` [headings, 80 topics, 36 pages]
+  - Migratory Bird Hunters:; Leg Bands; Report; Duck; Area 1; Area 2; Area 3; Canada Goose; Area 4; White-Fronted Goose; Light Goose; Area 5; Swan; Required; Dove; American Crow; Not Required; Daily Bag & Possession Limit: No Limits; Sandhill Crane; Area 6; First Tag Only; Shooting Hours; Shooting Hours Shooting Hours Daylight Savings Ends; State And Federal Regulations For; Migratory Game Bird Baiting; … 55 more
+- **Idaho Moose, Bighorn Sheep and Mountain Goat, 2025 and 2026 Seasons and Rules** (Idaho Department of Fish and Game; 2026-03) `Idaho-Moose-Sheep-Goat-2025-2026.pdf` [contents, 60 topics, 52 pages]
+  - Moose; Bighorn Sheep; Bighorn Sheep Lottery Tag; Mountain Goat; Idaho Super Hunt Tag; Hunting Hours; Definition of Hunting; Age Limit; Bag and Possession Limits; Chronic Wasting Disease (CWD); Mandatory Harvest Reporting Requirements; Waste of Game; Wounding and Retrieving; Electronic Calls; It is Unlawful To; Areas Closed to Big Game Hunting; Trespass Law; Bag and Possession Limits; Possession and Sale of Wildlife Parts; Wildlife Salvaged From Vehicle Collision; Bighorn Sheep Horns; Big Game Other Than Bighorn Sheep; Furbearers; Predatory and Unprotected Wildlife; Closed Seasons; … 35 more
+- **Idaho Upland Game, Turkey and Furbearer, 2026 and 2027 Seasons and Rules** (Idaho Department of Fish and Game; 2026-10) `Idaho-Upland-Game-Turkey-Furbearer-2026-2027.pdf` [contents, 41 topics, 55 pages] — also: trapping
+  - What’s New?; Upland Game Bird Seasons; Forest grouse; California and Bobwhite quail; Chukar and Gray partridge; Sage-grouse; Sharp-tailed grouse; Pheasants; Upland Game Bird Permit Program; Rules for Upland Game Birds; Upland Game Bird Identification; Cottontail and Snowshoe Hare Seasons; Red Squirrel Seasons; Rules for Upland Game Animals; Wild Turkey Hunt Information; Wild Turkey General Information; Rules for Wild Turkeys; Wild Turkey Distribution; Wild Turkey General Seasons; Wild Turkey General Season Maps; Wild Turkey Controlled Hunt Seasons; Youth Hunt Information; Controlled Hunt Application Worksheet; Turkey Depredation Hunt Sign Up; Wild Turkey Identification and Safety; … 16 more
+
+### incident-management (2)
+
+- **National Incident Management System, third edition** (Federal Emergency Management Agency; 2017-10) `FEMA-National-Incident-Management-System-Third-Edition-2017.pdf` [outline, 50 topics, 133 pages]
+  - National Incident Management System
+- **Incident Response Pocket Guide (PMS 461)** (National Wildfire Coordinating Group; 2025-01) `NWCG-IRPG-Incident-Response-Pocket-Guide-PMS-461-2025.pdf` [outline, 99 topics, 140 pages] — also: hazards, first-aid
+  - Operational Leadership; DUTY; RESPECT; INTEGRITY; Communication Responsibilities; Leader’s Intent; Human Factor Barriers to Situation Awareness; Firefighter Stress Management; After Action Review (AAR); OPERATIONAL ENGAGEMENT (green pages); SPECIFIC HAZARDS (gray pages); FIRE ENVIRONMENT (orange pages); ALL HAZARD RESPONSE (yellow pages); AVIATION (blue pages); OTHER REFERENCES (white pages); EMERGENCY MEDICAL CARE (red pages)
+
+### infection (3)
+
+- **JTS CPG Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24** (Joint Trauma System; 2026-11-03) `JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf` [headings, 50 topics, 29 pages] — also: wound-care
+  - Joint Trauma System Clinical Practice Guideline; Contributors; Table Of Contents; Summary Of Changes; Background; Standard And Additional Precautions For Combat Trauma; Standard Precautions; Additional Precautions For High-Risk Exposure; Additional Precautions; Role 2 And 3 Facilities; Establishing Accountability; Transmission-Based Precautions; Key Elements; Environmental Cleaning And Disinfection; Antimicrobial Stewardship; Bloodborne Pathogens And Post -Exposure Management; Care Of Combat -Injured Personnel Based On Role Of Care; Performance Improvement Monitoring; Population Of Interest; Intent (Expected Outcomes); Performance/Adherence Measures; Data Sources; System Reporting And Frequency; Responsibilities; References; … 25 more
+- **JTS CPG Sepsis_Management_PFC_28_Oct_2020_ID83** (Joint Trauma System; 2020-10-28) `JTS-CPG-Sepsis_Management_PFC_28_Oct_2020_ID83.pdf` [outline, 29 topics, 26 pages]
+  - Bookmarks
+- **Managing outbreaks in adult social care settings** (UK Health Security Agency and Department of Health and Social Care; 2026-10-28) `UKHSA-Managing-Outbreaks-in-Adult-Social-Care.md` [markdown, 19 topics] — also: caregiving
+  - Managing outbreaks in adult social care settings
+
+### land-navigation (4)
+
+- **Map Reading and Land Navigation (FM 3-25.26)** (U.S. Department of the Army; 2001-07-20) `Army-FM-3-25.26-Map-Reading-and-Land-Navigation-2001.pdf` [outline, 123 topics, 245 pages]
+  - US ARMY FM 3-25-26 - Map Reading and Land Navigation; Cover; Contents; Preface; Chapter 1; Chapter 2; Chapter 3; Chapter 4; Chapter 5; Chapter 6; Chapter 7; Chapter 8; Chapter 9; Chapter 10; Chapter 13; Chapter 14; Appendix A; Appendix B; Appendix C; Appendix D; Appendix E; Appendix F; Appendix G; Appendix H; Appendix I; … 6 more
+- **Basic Land Navigation (PMS 475)** (National Wildfire Coordinating Group; 2016-05) `NWCG-Basic-Land-Navigation-PMS-475-2016.pdf` [outline, 139 topics, 172 pages]
+  - PREFACE; INTRODUCTION; Chapter 1 – Overview of Maps; Chapter 2 – Reading Topographic Maps and Making Calculations; Chapter 3 – Geographic Location Systems; Chapter 4 – Using a Compass and Clinometer; Chapter 5 – Global Positioning System; Chapter 6 – Navigation and Field Mapping; APPENDIX A – GLOSSARY; APPENDIX B – CHECKING YOUR UNDERSTANDING ANSWERS TO EXERCISES; APPENDIX C – TOOLS AND RESOURCES
+- **Topographic Map Symbols** (U.S. Geological Survey) `USGS-Topographic-Map-Symbols.pdf` [headings, 18 topics, 4 pages]
+  - Bathymetric Features; Boundaries; Buildings And Related Features; Coastal Features; Contours; Control Data And Monuments; Glaciers And Permanent Snowfields; Land Surveys; Marine Shorelines; Mines And Caves; Projection And Grids; Railroads And Related Features; Rivers, Lakes, And Canals; Roads And Related Features; Submerged Areas And Bogs; Surface Features; Transmission Lines And Pipelines; Vegetation
+- **US Topo Map Symbols** (U.S. Geological Survey) `USGS-US-Topo-Map-Symbols.pdf` [headings, 9 topics, 4 pages]
+  - Transportation; Hydrography; Structures; Terrain; Images; Boundaries; Land Cover; Plss; Oooo
+
+### law-civics (12)
+
+- **Constitution Annotated** (U.S. Government Publishing Office; 2022) `GPO-Constitution-Annotated-2022.pdf` [outline, 4 topics, 2780 pages]
+  - Blank Page; Blank Page; Blank Page; Blank Page
+- **Constitution Annotated, 2024 supplement** (U.S. Government Publishing Office; 2024) `GPO-Constitution-Annotated-2024-Supplement.pdf` [outline, 328 topics, 482 pages]
+  - INTRODUCTION TO THE 2024 CONSTITUTION ANNOTATED SUPPLEMENT 1; THE CONSTITUTION OF THE UNITED STATES OF AMERICA 5; NEW AND REVISED ESSAYS 27; INTRODUCTION 29; Intro.7—Basic Principles Underlying the Constitution 29; Intro7.6 Application of the Bill of Rights to the States Through the Fourteenth Amendment and Selective Incorporation 29; ARTICLE I—LEGISLATIVE BRANCH 35; ArtI.S1 Legislative Vesting Clause 35; ArtI.S1.5 Nondelegation Doctrine 35; ArtI.S1.5.4 Nature and Scope 35; ArtI.S1.5.4.1 Nature and Scope of the Intelligible Principle Standard 35; ArtI.S1.5.4.2 Permissible and Impermissible Delegations of Legislative Power 36; ArtI.S1.5.4.3 Gundy and the Intelligible Principle Doctrine 38; ArtI.S1.5.5 Agency Discretion, Chevron Deference, and Loper Bright Enterprises v. Raimondo 39; ArtI.S1.5.6 Major Questions Doctrine and Canons of Statutory Construction 41; ArtI.S3 Senate 43; ArtI.S3.C7 Impeachment Judgments 43; ArtI.S3.C7.2 Doctrine 43; ArtI.S3.C7.2.1 Doctrine on Impeachment Judgments 43; ArtI.S3.C7.2.2 Impeachment and Criminal Prosecutions 44; ArtI.S4 Congress 46; ArtI.S4.C1 Elections Clause 46; ArtI.S4.C1.2 States 46; ArtI.S4.C1.2.1 States and Elections Clauses 46; ArtI.S4.C1.2.2 State Authority over Congressional Elections and Role of Courts and Congress 47; … 303 more
+- **Constitution of the State of Idaho** (Idaho State Legislature; 2026-11-26) `Idaho-Legislature-Constitution.md` [markdown, 23 topics]
+  - Constitution of the State of Idaho
+- **Articles of Confederation (1777)** (U.S. National Archives and Records Administration; 1777-11-15) `NARA-Articles-of-Confederation-1777.md` [markdown, 2 topics]
+  - Articles of Confederation (1777)
+- **The Bill of Rights: A Transcription** (U.S. National Archives and Records Administration; 1791-12-15) `NARA-Bill-of-Rights-1791.md` [markdown, 12 topics]
+  - The Bill of Rights: A Transcription
+- **Declaration of Independence: A Transcription** (U.S. National Archives and Records Administration; 1776-07-04) `NARA-Declaration-of-Independence-1776.md` [markdown, 1 topics]
+  - Declaration of Independence: A Transcription
+- **The Constitution of the United States: A Transcription** (U.S. National Archives and Records Administration; 1787-09-17) `NARA-US-Constitution-1787.md` [markdown, 41 topics]
+  - The Constitution of the United States: A Transcription
+- **The Constitution: Amendments 11–27** (U.S. National Archives and Records Administration; 1992-05-07) `NARA-US-Constitution-Amendments-11-27.md` [markdown, 51 topics]
+  - The Constitution: Amendments 11–27
+- **Universal Declaration of Human Rights** (United Nations General Assembly; 1948-12-10) `United-Nations-Universal-Declaration-of-Human-Rights.pdf` [outline, 32 topics, 8 pages]
+  - Universal Declaration of Human Rights
+- **Federal Rules of Civil Procedure** (U.S. House Judiciary Committee; 2025-12-01) `USCourts-Federal-Rules-of-Civil-Procedure-2025.pdf` [contents, 111 topics, 142 pages]
+  - Foreword; Authority for promulgation of rules; Historical note; Rule 1. Scope and Purpose; Rule 2. One Form of Action; Rule 3. Commencing an Action; Rule 4. Summons; Rule 4.1. Serving Other Process; Rule 5. Serving and Filing Pleadings and Other Papers; Intervention; Rule 5.2. Privacy Protection For Filings Made with the Court; Rule 6. Computing and Extending Time; Time for Motion Papers; Rule 7. Pleadings Allowed; Form of Motions and Other Papers; Rule 7.1. Disclosure Statement; Rule 8. General Rules of Pleading; Rule 9. Pleading Special Matters; Rule 10. Form of Pleadings; the Court; Sanctions; Defenses; Pretrial Hearing; Rule 13. Counterclaim and Crossclaim; Rule 14. Third-Party Practice; Rule 15. Amended and Supplemental Pleadings; Rule 16. Pretrial Conferences; Scheduling; Management; Rule 16.1. Multidistrict Litigation; Rule 17. Plaintiff and Defendant; Capacity; Public Officers; … 86 more
+- **Federal Rules of Criminal Procedure** (U.S. House Judiciary Committee; 2025-12-01) `USCourts-Federal-Rules-of-Criminal-Procedure-2025.pdf` [contents, 76 topics, 95 pages]
+  - Foreword; Authority for promulgation of rules; Historical note; Rule 1. Scope; Definitions; Rule 2. Interpretation; Rule 3. The Complaint; Rule 4. Arrest Warrant or Summons on a Complaint; Electronic Means; Rule 5. Initial Appearance; Rule 5.1. Preliminary Hearing; Rule 6. The Grand Jury; Rule 7. The Indictment and the Information; Rule 8. Joinder of Offenses or Defendants; Rule 9. Arrest Warrant or Summons on an Indictment or Information; Rule 10. Arraignment; Rule 11. Pleas; Rule 12. Pleadings and Pretrial Motions; Rule 12.1. Notice of an Alibi Defense; Rule 12.2. Notice of an Insanity Defense; Mental Examination; Rule 12.3. Notice of a Public-Authority Defense; Rule 12.4. Disclosure Statement; Rule 13. Joint Trial of Separate Cases; Rule 14. Relief from Prejudicial Joinder; Rule 15. Depositions; Rule 16. Discovery and Inspection; … 51 more
+- **Federal Rules of Evidence** (U.S. House Judiciary Committee; 2025-12-01) `USCourts-Federal-Rules-of-Evidence-2025.pdf` [contents, 69 topics, 44 pages]
+  - Foreword; Authority for promulgation of rules; Historical note; Rule 101. Scope; definitions; Rule 102. Purpose; Rule 103. Rulings on evidence; Rule 104. Preliminary questions; for other purposes; Rule 106. Remainder of or related statements; Rule 107. Illustrative aids; Rule 201. Judicial notice of adjudicative facts; Rule 301. Presumptions in civil cases generally; Rule 302. Applying State law to presumptions in civil cases; Rule 401. Test for relevant evidence; Rule 402. General admissibility of relevant evidence; time, or other reasons; Rule 404. Character evidence; other crimes, wrongs, or acts; Rule 405. Methods of proving character; Rule 406. Habit; routine practice; Rule 407. Subsequent remedial measures; Rule 408. Compromise offers and negotiations; Rule 409. Offers to pay medical and similar expenses; Rule 410. Pleas, plea discussions, and related statements; Rule 411. Liability insurance; Rule 413. Similar crimes in sexual-assault cases; … 44 more
+
+### livestock (4)
+
+- **Code of recommendations for the welfare of livestock: goats** (UK Department for Environment, Food & Rural Affairs; 2023-08-15) `Defra-Code-of-Recommendations-Goat-Welfare-2023.pdf` [title, 0 topics, 11 pages]
+- **Code of recommendations for the welfare of livestock: sheep (PB5162)** (UK Department for Environment, Food & Rural Affairs; 2003-08) `Defra-Code-of-Recommendations-Sheep-Welfare-2023.pdf` [headings, 2 topics, 32 pages]
+  - This Welfare Code Was Issued On; Sw1A 2Xx
+- **Backyard Rabbit Production (R0041)** (U.S. Peace Corps; 2014) `PeaceCorps-Backyard-Rabbit-Production-R0041-2014.pdf` [outline, 40 topics, 68 pages]
+  - Introduction; Glossary; Ch 1: Selecting a Breed; Ch 2: Rabbitry and its Equipment; Ch 3: Feeds and Feeding; Ch 4: Managing the Herd; Ch 5: Various Uses of Rabbit Manure; Ch. 6: Rabbit Production and Marketing; Appendix 1: Resources
+- **Practical Poultry Raising (M0011)** (U.S. Peace Corps; 2015-05) `PeaceCorps-Practical-Poultry-Raising-M0011-2015.pdf` [headings, 5 topics, 173 pages]
+  - Practical Poultry Raising; T Totals; V Values For Ration; Av Adjusted Values; Ar Allowances Or
+
+### marine-navigation (6)
+
+- **The American Practical Navigator (Bowditch), Pub. No. 9, Volume I** (National Geospatial-Intelligence Agency; 2024) `NGA-Pub-9-Bowditch-American-Practical-Navigator-Vol-1-2024.pdf` [outline, 1262 topics, 821 pages]
+  - Front Matter; Table of Contents; Part 1 - Fundamentals; Part 2 - Piloting; Part 3 - Celestial Navigation; Part 4 - Inertial Navigation; Part 5 - Radio Frequency (RF) Navigation Techniques; Part 6 - Alternative Navigation Techniques; Part 7 - Navigational Safety; Part 8 - Ice and Polar Navigation; Part 9 - Oceanography; Part 10 - Marine Meteorology; Appendices; Index
+- **The American Practical Navigator (Bowditch), Pub. No. 9, Volume II** (National Geospatial-Intelligence Agency; 2024) `NGA-Pub-9-Bowditch-American-Practical-Navigator-Vol-2-2024.pdf` [outline, 290 topics, 544 pages]
+  - Front Matter; Explanation of Navigation Tables; Tables; Chapter 1 - Mathematics; Chapter 2 - Interpolation; Chapter 3 - Time Measurements and Conversions; Chapter 4 - Compass Error; Chapter 5 - Distance Calculations; Chapter 6 - Sextant Altitude Corrections; Chapter 7 - Calculations of Celestial Navigation; Chapter 8 - Sight Reduction; Chapter 9 - The Sailings; Chapter 10 - Predicted Visual Ranges of Lights; Chapter 11 - Tide and Current Predictions; Appendices; Glossary Of Marine Navigation; Glossary of Abbreviations And Acronyms; Index
+- **U.S. Chart No. 1: Symbols, Abbreviations and Terms used on Paper and Electronic Navigational Charts** (NOAA Office of Coast Survey and NGA; 2025-06-03) `NOAA-US-Chart-No-1-Symbols-Abbreviations-Terms-2025.pdf` [headings, 118 topics, 134 pages]
+  - General; Topography; Hydrography; Navigation Aids And Services; Symbols, Abbreviations And Terms; Introduction; Information On Selected Chart Features; Additional Resources; Corrections And Comments; Dusk; Night; National Oceanic And Atmospheric Administration; National Ocean Service; Coast Survey; Pa (Pa); Magnetic; Annual De Cr Eas E '; Local Magnetic; Disturbance; Anomaly; Local Magnetic Disturbance; Fixed Bridge; Hor Cl 25 Ft; Vert Cl 20 Ft; Hor Cl 8 M; … 93 more
+- **U.S. Coast Pilot 7, Chapter 1: General Information** (National Oceanic and Atmospheric Administration, Office of Coast Survey; 2026-11-22) `NOAA-US-Coast-Pilot-7-General-Information-2026.pdf` [headings, 40 topics, 36 pages]
+  - Nautical Charts; Zoc Categories; Zocdate Position; Accuracy; Depth; Accuracy Seafloor Coverage; Zoc C; Notices To Mariners; Aids To Navigation; Ais V-Ais V-Ais; Electronic Positioning Systems; Loran-C; Search And Rescue; Cospas-Sarsat; Navigational Warnings, Information And; Weather; Navtex; Cautionary Information; Survival Time Versus Water Temperature; Marine Pollution; Select Navigation Rules; Regulated Waters; Maritime Zones And Boundaries; Supplemental Information; Department Of Agriculture; … 15 more
+- **A Boater's Guide to the Federal Requirements for Recreational Boats** (U.S. Coast Guard Boating Safety Division; 2023-11) `USCG-Boaters-Guide-Federal-Requirements-2023.pdf` [outline, 56 topics, 49 pages]
+  - AHOY; Operator’s Responsibilities; Numbering and Incident Reporting; Equipment Requirements; Operating Procedures; Interacting with Law Enforcement; Vessel Safety Check (VSC); Safety and Survival Tips; Emergency Alert/Communications
+- **USCG Navigation Rules and Regulations Handbook (International and Inland)** (U.S. Coast Guard, Navigation Center; 2022-10-27) `USCG-Navigation-Rules-and-Regulations-Handbook-2022.pdf` [outline, 94 topics, 202 pages]
+  - § 161.2 Definitions.; § 161.3 Applicability.; § 161.4 Requirement to carry the rules.; § 161.5 Deviations from the rules.; § 161.6 Preemption.; § 161.10 Services.; § 161.11 VTS measures.; § 161.12 Vessel operating requirements.; § 161.13 VTS Special Area operating requirements.; § 161.15 Purpose and intent.; § 161.16 Applicability.; § 161.17 [Reserved]; § 161.18 Reporting requirements.; § 161.19 Sailing Plan (SP).; § 161.20 Position Report (PR).; § 161.21 Automated reporting.; § 161.22 Final Report (FR).; § 161.23 Reporting exemptions.; Subpart C—Vessel Traffic Service and Vessel Movement Reporting System Areas and Reporting Points; § 161.25 Vessel Traffic Service New York Area.; § 161.30 Vessel Traffic Service Louisville.; § 161.35 Vessel Traffic Service Houston/Galveston.; § 161.40 Vessel Traffic Service Berwick Bay.; § 161.45 Vessel Traffic Service St. Marys River.; § 161.50 Vessel Traffic Service San Francisco.; … 7 more
+
+### medicines (4)
+
+- **Information Regarding Insulin Storage and Switching Between Products in an Emergency** (U.S. Food and Drug Administration; 2026-09-28) `FDA-Insulin-Storage-Switching-Emergency.md` [markdown, 18 topics]
+  - Information Regarding Insulin Storage and Switching Between Products in an Emergency
+- **Safe Drug Use After a Natural Disaster** (U.S. Food and Drug Administration; 2026-09-01) `FDA-Safe-Drug-Use-After-Natural-Disaster.md` [markdown, 8 topics]
+  - Safe Drug Use After a Natural Disaster
+- **Chinese Medicine and Herbs at a Glance** (National Center for Complementary and Integrative Health; 2026) `NIH-NCCIH-Chinese-Medicine-and-Herbs-at-a-Glance-2026.md` [markdown, 713 topics]
+  - NIH NCCIH: Traditional Chinese Medicine, acupuncture, supplement safety and Herbs at a Glance
+- **WHO Model List Essential Medicines 24th 2025** (World Health Organization; 2025) `WHO-Model-List-Essential-Medicines-24th-2025.pdf` [headings, 6 topics, 74 pages]
+  - First Choice Second Choice; First Choice; Second Choice; Access Group Antibiotics; Watch Group Antibiotics; Reserve Group Antibiotics
+
+### obstetrics (1)
+
+- **WHO Managing Complications Pregnancy Childbirth 2nd 2017** (World Health Organization; 2017) `WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf` [outline, 68 topics, 492 pages]
+  - Cover; Table of contents; Preface; Introduction; How to use this manual; Abbreviations; List of diagnoses; SECTION 1: CLINICAL PRINCIPLES; SECTION 2: SYMPTOMS; SECTION 3: PROCEDURES; Appendix; Index
+
+### power-energy (6)
+
+- **Theater of Operations Electrical Systems (TM 3-34.46)** (Department of the Army and U.S. Marine Corps; 2013-05-03) `army-tm-3-34-46-electrical-systems.pdf` [outline, 227 topics, 268 pages]
+  - Cover; Contents; Preface; PART ONE - Basic Electrical Techniques; PART TWO - Wiring Procedures; PART THREE - Power Generation; PART FOUR - Other Electrical Procedures; PART FIVE - Safety and Maintenance Procedures; Appendix A - Common Electrical Parts and Equipment; Appendix B - Electric Data; Appendix C - Metric Conversion Chart; Glossary; References; Index; Authentication; PIN:100523-000
+- **Energy Saver Consumer Guide to Residential Renewable Energy** (U.S. Department of Energy; 2022-08) `DOE-Consumer-Guide-Residential-Renewable-Energy-2022.pdf` [headings, 1 topics, 2 pages]
+  - Further Reading
+- **Best Wood-Burning Practices** (U.S. Environmental Protection Agency; 2026-10-13) `EPA-Burn-Wise-Best-Wood-Burning-Practices-Historic.md` [markdown, 6 topics]
+  - Best Wood-Burning Practices
+- **Burn Wise Tips** (U.S. Environmental Protection Agency; 2010-12) `EPA-Burn-Wise-Tips-2010-Historic.pdf` [headings, 1 topics, 1 pages]
+  - Burn The Right Wood, The Right Way, In The Right Wood-Burning Appliance
+- **Construction of a Simplified Wood Gas Generator for Fueling Internal Combustion Engines in a Petroleum Emergency (ORNL-6404)** (Oak Ridge National Laboratory for the Federal Emergency Management Agency; 1989-03) `FEMA-ORNL-6404-Simplified-Wood-Gas-Generator-1989.pdf` [contents, 30 topics, 91 pages] — also: vehicles
+  - EXECUTIVE SUMMARY; 5.1. PRINCIPLES OF SOLID FUEL GASIFICATION; 5.2. THE STRATIFIED, DOWNDRAFT GASIFIER; CONVERSION FACTORS FOR SI UNITS; LIST OF FIGURES; LIST OF TABLES; ABSTRACT; 1. WHAT IS A WOOD GAS GENERATOR AND HOW DOES IT WORK?; 1.1. INTRODUCTION; 1.2. PRINCIPLES OF SOLID FUEL GASIFICATION; 1.3. BACKGROUND INFORMATION; 1.3.1. The World War II, Imbert Gasifier; 1.3.2. The Stratified, Downdraft Gasifier; 2. BUILDING YOUR OWN WOOD GAS GENERATOR; FUEL HOPPER; 2.2. BUILDING THE PRIMARY FILTER UNIT; THROTTLE CONTROLS; 3.1. USING WOOD AS A FUEL; 3.2. SPECIAL CONSIDERATIONS AND ENGINE MODIFICATIONS; 3.3. INITIAL START-UP PROCEDURE; 3.4. ROUTINE START-UP PROCEDURE; 3.5. DRIVING AND NORMAL OPERATION; 3.6. SHUTTING-DOWN THE GASIFIER UNIT; 3.7. ROUTINE MAINTENANCE; 3.7.2 Weekly Maintenance (or every 15 hours of operation); … 5 more
+- **PV Battery Storage for Power Outages** (Pacific Northwest National Laboratory and U.S. Department of Energy; 2021-09-29) `PNNL-PV-Battery-Storage-for-Power-Outages-2021.md` [markdown, 11 topics]
+  - PV Battery Storage for Power Outages
+
+### radiation-protection (5)
+
+- **FDA Potassium Iodide Guidance 2001** (U.S. Food and Drug Administration; 2001) `FDA-Potassium-Iodide-Guidance-2001.pdf` [contents, 12 topics, 15 pages] — also: medicines
+  - I. INTRODUCTION; II. BACKGROUND; III. DATA SOURCES; A. Reliance on Data from Chernobyl; B. Thyroid Cancers in the Aftermath of Chernobyl; IV. CONCLUSIONS AND RECOMMENDATIONS; A. Use of KI in Radiation Emergencies: Rationale, Effectiveness, Safety; B. KI Use in Radiation Emergencies: Treatment Recommendations; RADIOIODINE EXPOSURE; VI. SUMMARY; ACKNOWLEDGEMENTS; BIBLIOGRAPHY
+- **FDA Potassium Iodide QA 2002** (U.S. Food and Drug Administration; 2002) `FDA-Potassium-Iodide-QA-2002.pdf` [outline, 3 topics, 9 pages] — also: medicines
+  - I.INTRODUCTION; II.BACKGROUND; III.QUESTIONS AND ANSWERS
+- **FEMA Nuclear Detonation First 72 Hours 2023** (Federal Emergency Management Agency; 2023) `FEMA-Nuclear-Detonation-First-72-Hours-2023.pdf` [outline, 45 topics, 105 pages] — also: incident-management
+  - Introduction; Missions and Tactics Overview; Mission: Gather Information; Mission: Organize the Response; Mission: Provide Care to Survivors; Mission: Prepare for Intermediate Response; Annex 1: Emergency Response Dosimetry and Dose Management Techniques in a Nuclear Detonation Environment; Annex 2: Zone-Based Response Cards; Annex 3: Example Triage Protocol; References
+- **FEMA Nuclear Detonation Planning Guidance 3rd 2022** (Federal Emergency Management Agency; 2022-05) `FEMA-Nuclear-Detonation-Planning-Guidance-3rd-2022.pdf` [outline, 206 topics, 258 pages] — also: incident-management
+  - Foreword for Third Edition; Table of Contents; Acknowledgments; Introduction; Structure of This Document; Critical Considerations; Radiation Units; Narrative; 1. Nuclear Detonation Impacts; 2. A Zoned Approach; 3. Shelter & Evacuation; 4. Acute Medical Care; 5. Population Monitoring; 6. Communications and Public Preparedness; 7. Alerts, Warnings, Notifications, and FEMA’s Integrated Public Alert and Warning System (IPAWS); Appendix 1.1: Electromagnetic Pulse (EMP), High-Altitude EMP (HEMP), and Geometric Disturbance (GMD); Appendix 1.2: Residual Radiation Variability; Appendix 2.1: Alternative Techniques to Determine Dose54; Appendix 2.2: Decontamination of Critical Infrastructure; Appendix 2.3: Waste Management Operations; Appendix 4.2: Subsyndromes of ARS; Appendix 4.3: Burn Injuries; Appendix 4.4: Triage; Appendix 4.5: Guidance Resources for Healthcare Providers, Responders, and Planners; Appendix 4.7: Resources for Medical Examiners and Coroners (ME/Cs) and Fatality Management Planning; … 9 more
+- **ORNL 5037 Nuclear War Survival Skills 1979** (Oak Ridge National Laboratory; 1979) `ORNL-5037-Nuclear-War-Survival-Skills-1979.pdf` [contents, 31 topics, 290 pages] — also: survival
+  - CHAPTER l-The Dangers from Nuclear Weapons: Myths and Facts; CHAPTER 2-Psychological Preparations; CHAPTER 3-Warnings and Communications; CHAPTER 4-Evacuation; CHAPTER S-Shelter, the Greatest Need; CHAPTER 6-Ventilation and Cooling of Shelters; CHAPTER 7-Protection Against Fires and Carbon Monoxide; CHAPTER 8-Water; CHAPTER IO-Fallout Meters; CHAPTER I6-Minimum Pre-Crisis Preparations ............................................. -’
+
+### radio-operations (5)
+
+- **Techniques for Tactical Radios and Retransmission (ATP 6-02.53)** (U.S. Department of the Army; 2025-07-31) `Army-ATP-6-02.53-Tactical-Radios-and-Retransmission-2025.pdf` [outline, 447 topics, 206 pages]
+  - Contents; Figures; Tables; Preface; Introduction; Chapter 1; Chapter 2; Chapter 3; Appendix A; Appendix B; Appendix C; Appendix D; Appendix E; Appendix F; Appendix G; Appendix H; Appendix I; Glossary; References
+- **Auxiliary Communications Field Operations Guide, v1.1** (DHS Office of Emergency Communications; 2016-06) `CISA-AUXFOG-Auxiliary-Communications-Field-Operations-Guide-v1.1-2016.pdf` [outline, 24 topics, 156 pages]
+  - Auxiliary Communications Field Operations Guide for Homeland Security Cover Page; DEFINITION: “Interoperability:; Introduction; Record of Change; About this Guide; Table of Contents; Safety; Auxiliary Communications; Deployment, Mobilization, and Demobilization; Appendix A Auxiliary Communications (AuxComm) Point of Contact (POC) Information; Appendix B Telephone Network Communications; Appendix C US Amateur Radio Band Plan; Appendix D Field Expedient Antennas; Appendix E Connectors; Appendix F Cable Properties; Appendix G Coded Squelch Systems; Appendix H GMRS/FRS; Appendix I Incident Command System (ICS); Appendix J Standard Phonetic Alphabet and its Equivalents; Appendix K AUXFOG URL/Website Listing; Appendix L Glossary and Terms; NOTES:; Credits; Back page with rulers
+- **National Interoperability Field Operations Guide, v2.02** (Cybersecurity and Infrastructure Security Agency; 2025-01) `CISA-NIFOG-National-Interoperability-Field-Operations-Guide-v2.02-2025.pdf` [outline, 4374 topics, 192 pages]
+  - NIFOG_508_Master1_2_3_4_5_6_7_8; NIFOG Ver 2.01_FINAL_REVISION_03_31_2022-Signed_Part9_Fahad; NIFOG Ver 2.01_FINAL_REVISION_03_31_2022-Signed_Part10_Cindy
+- **Emergency Radio Procedures Placard** (U.S. Coast Guard) `USCG-Emergency-Radio-Procedures-Placard.pdf` [headings, 2 topics, 1 pages]
+  - Emergency Radio Procedures; Fill In Necessary Information Above And Post Next To Radio
+- **Marine VHF Channels** (U.S. Coast Guard Navigation Center; 2026) `USCG-NAVCEN-Marine-VHF-Channels-2026.md` [markdown, 18 topics] — also: marine-navigation
+  - U.S. VHF marine channels and how to send a distress call (U.S. Coast Guard)
+
+### radio-regulations (6)
+
+- **47 CFR Part 95: Personal Radio Services** (Office of the Federal Register and U.S. Government Publishing Office; 2026-11-24) `FCC-47-CFR-Part-95-Personal-Radio-Services-2026.md` [markdown, 179 topics]
+  - 47 CFR Part 95 — Personal Radio Services (selected subparts)
+- **47 CFR Part 97: Amateur Radio Service** (Office of the Federal Register and U.S. Government Publishing Office; 2026-11-24) `FCC-47-CFR-Part-97-Amateur-Radio-Service-2026.md` [markdown, 70 topics]
+  - 47 CFR Part 97 — Amateur Radio Service
+- **Personal Radio Services: Keeping in Touch** (Federal Communications Commission) `FCC-Consumer-Guide-Personal-Radio-Services.md` [markdown, 9 topics]
+  - FCC consumer guide: Personal Radio Services (CB, FRS, GMRS, LPRS, MURS)
+- **Personal Radio Services Channels** (Federal Communications Commission; 2026) `FCC-Personal-Radio-Services-Channels-2026.md` [markdown, 21 topics]
+  - FCC personal radio services: GMRS, FRS, MURS, CB and amateur radio (channels and basic rules)
+- **Technician Class (Element 2) Question Pool, Keyed Answers** (NCVEC Question Pool Committee; 2026-02-19) `NCVEC-Technician-Question-Pool-2026-2030-Answers.md` [markdown, 36 topics]
+  - FCC amateur radio Technician exam: questions with their correct answers (2026–2030 pool)
+- **Technician Class (Element 2) Question Pool, Diagrams** (NCVEC Question Pool Committee; 2026-02-19) `NCVEC-Technician-Question-Pool-2026-2030-Diagrams.pdf` [title, 0 topics, 3 pages]
+
+### sanitation (3)
+
+- **Army ATP 4 25.12 Unit Field Sanitation Teams 2014 C2 2025** (U.S. Department of the Army; 2025) `Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf` [outline, 509 topics, 174 pages] — also: water-treatment, food-safety, heat-illness, cold-injury
+  - Unit Field Sanitation Teams; Unit Field Sanitation Teams; Chapter 1; Chapter 2; Chapter 3; Chapter 4; Chapter 5; Chapter 6; Chapter 7; Chapter 8; Chapter 9; Chapter 10; Chapter 11
+- **Army TB MED 593 Field Waste Management 2006** (U.S. Department of the Army; 2006) `Army-TB-MED-593-Field-Waste-Management-2006.pdf` [outline, 4 topics, 58 pages]
+  - TB MED 593 finalforAPD 15Sep06jw.pdf; Morrowsig.pdf
+- **Army TC 4 02.3 Field Hygiene and Sanitation 2015** (U.S. Department of the Army; 2015) `Army-TC-4-02.3-Field-Hygiene-and-Sanitation-2015.pdf` [outline, 11 topics, 48 pages] — also: water-treatment
+  - COVER; CONTENTS; PREFACE; INTRODUCTION; CHAPTER 1: Health Threats in Military Operations; CHAPTER 2: Individual Preventive Medicine Measures; CHAPTER 3: Unit-Level Preventive Medicine Measures; APPENDIX A; GLOSSARY; REFERENCES; INDEX
+
+### survival (1)
+
+- **Survival (ATP 3-50.21)** (U.S. Department of the Army; 2018-09-18) `Army-ATP-3-50.21-Survival-2018.pdf` [outline, 16 topics, 228 pages] — also: land-navigation, water-treatment, foraging, first-aid
+  - Cover; Contents; Preface; Introduction; Chapter 1 - Overview; Chapter 2 - Survival Medicine; Chapter 3 - Water; Chapter 4 - Food; Chapter 5 - Fire; Chapter 6 - Shelter and Clothing; Chapter 7 - Movement and Navigation; Chapter 8 - Survival Equipment; Appendix A - Survival Knots and Rope; Glossary; References; Index
+
+### tactical (4)
+
+- **Infantry Rifle Platoon and Squad (ATP 3-21.8), incorporating Change 1** (Headquarters, Department of the Army; 2025-06-23) `Army-ATP-3-21.8-Infantry-Rifle-Platoon-and-Squad-2024-C1-2025.pdf` [outline, 855 topics, 598 pages]
+  - 2023; Contents; Figures; Tables; Preface; Introduction; Chapter 1; Chapter 2; Chapter 3; Chapter 4; Chapter 5; Chapter 6; Chapter 7; Chapter 8; Blank Page; Blank Page
+- **Army ATP 3-90.97 Mountain Warfare and Cold Weather Operations** (U.S. Department of the Army; 2016-04-29) `Army-ATP-3-90.97-Mountain-Warfare-and-Cold-Weather-Operations-2016.pdf` [outline, 22 topics, 156 pages] — also: cold-weather
+  - Cover; Contents; Preface; Introduction; Chapter 1 - The Environment; Chapter 2 - Intelligence; Chapter 3 - Operations; Chapter 4 - Maneuver and Movement; Chapter 5 - Engineering; Chapter 6 - Sustainment; Chapter 7 - Aviation; Chapter 8 - Fires; Chapter 9 - Communications; Chapter 10 - Training Considerations; Appendix A - Altitude and Environmental Hazards; Appendix B - Mountain Weather Data; Appendix C - Army Cold Weather Uniform and Equipment Posture; Appendix D - Army Compatible Heaters and Tents; Appendix E - Military Mountaineering Equipment; Glossary; References; Index
+- **The Warrior Ethos and Soldier Combat Skills (TC 3-21.75)** (Headquarters, Department of the Army; 2013-08-13) `Army-TC-3-21.75-Warrior-Ethos-Soldier-Combat-Skills-2013.pdf` [outline, 186 topics, 308 pages] — also: first-aid
+  - Cover; Foreword; Contents; Preface; Introduction; PART ONE - Warrior Ethos; PART TWO - Soldier Combat Skills
+- **Ranger Handbook (TC 3-21.76)** (U.S. Department of the Army; 2025-09-19) `Army-TC-3-21.76-Ranger-Handbook-2025.pdf` [outline, 223 topics, 380 pages] — also: survival, first-aid
+  - Contents; Figures; Tables; Preface; Introduction; Chapter 1; Chapter 2; Chapter 3; Chapter 4; Chapter 5; Chapter 6; Chapter 7; Chapter 8; Chapter 9; Chapter 10; Chapter 11; Chapter 12; Chapter 13; Chapter 14; Chapter 15
+
+### tak (2)
+
+- **ATAK Supplemental Icon Glossary** (TAK Product Center; 2024-11-18) `ATAK-CIV-Icon-Glossary-v5.5-2024.pdf` [headings, 1 topics, 14 pages]
+  - Atak
+- **ATAK-CIV User Guide, v5.5** (TAK Product Center; 2025-07-17) `ATAK-CIV-User-Guide-v5.5-2025.pdf` [outline, 106 topics, 92 pages]
+  - 1 Overview; 2 Placement; 3 Range Tools; 4 Route Planning and Navigation; 5 Red X Tool; 6 Bloodhound; 7 CASEVAC; 8 Maps and Favorites; 9 Overlay Manager; 10 Radio Controls; 11 Data Package; 12 Contacts; 13 Chat; 14 Encrypted Mesh; 15 Video Player; 16 Go To; 17 Drawing Tools; 18 Geofencing; 19 Lasso Select; 20 Quick Pic; 21 Track History; 22 Digital Pointer Tools; 23 Elevation Tools; 24 Resection Tool; 25 Import; … 6 more
+
+### textiles-leather (2)
+
+- **Museum Handbook, Part I, Appendix S: Curatorial Care of Objects Made From Leather and Skin Products** (National Park Service; 1996) `NPS-Museum-Handbook-Leather-and-Skin-Care-Appendix-S.pdf` [outline, 8 topics, 25 pages]
+  - Appendix S: Curatorial Care of Objects Made From Leather and Skin Products
+- **ABC’s of Mending (Farmers’ Bulletin 1925)** (U.S. Department of Agriculture; 1946-10) `USDA-Farmers-Bulletin-1925-ABCs-of-Mending-1946.pdf` [contents, 21 topics, 25 pages]
+  - Save mending; Keep a mending basket handy; Strengthen ready-mades; Patches; Darns; Dry-cleanable silks and rayons; Wool; Corduroys, velveteens, and other pile fabrics; Three-corner tears; All materials except wool; Wool; Snags and small holes; Woven materials; Knits; Underarm wear; Hosiery_________________________————; Blankets; Bedspreads_______________________-; Tablecloths; Shower curtains; Slip covers, upholstery
+
+### tools (14)
+
+- **One Moving Part: The Forest Service Ax Manual, Chapter 11a, Using an Ax** (USDA Forest Service; 2020-10) `USFS-One-Moving-Part-2020-Chapter-11a.pdf` [title, 0 topics, 28 pages]
+- **One Moving Part: The Forest Service Ax Manual, Rear covers** (USDA Forest Service; 2020-10) `USFS-One-Moving-Part-2020-Part0000_RearCovers.pdf` [title, 0 topics, 3 pages]
+- **One Moving Part: The Forest Service Ax Manual, Chapter 1, Introduction** (USDA Forest Service; 2020-10) `USFS-One-Moving-Part-2020-Part01_Intro.pdf` [title, 0 topics, 2 pages]
+- **One Moving Part: The Forest Service Ax Manual, Chapter 2, The Ax in the Forest Service** (USDA Forest Service; 2020-10) `USFS-One-Moving-Part-2020-Part02-FS-Relevance-Safety.pdf` [title, 0 topics, 2 pages]
+- **One Moving Part: The Forest Service Ax Manual, Chapter 4, Anatomy of an Ax** (USDA Forest Service; 2020-10) `USFS-One-Moving-Part-2020-Part04_Anatomy.pdf` [title, 0 topics, 2 pages]
+- **One Moving Part: The Forest Service Ax Manual, Chapter 5, Types of Axes and Related Tools** (USDA Forest Service; 2020-10) `USFS-One-Moving-Part-2020-Part05_Types.pdf` [headings, 1 topics, 24 pages]
+  - National
+- **One Moving Part: The Forest Service Ax Manual, Chapter 6, Selecting the Right Ax for You** (USDA Forest Service; 2020-10) `USFS-One-Moving-Part-2020-Part06_SelectingAnAx.pdf` [title, 0 topics, 18 pages]
+- **One Moving Part: The Forest Service Ax Manual, Chapter 7, Files and Filing Basics** (USDA Forest Service; 2020-10) `USFS-One-Moving-Part-2020-Part07_Files.pdf` [title, 0 topics, 10 pages]
+- **One Moving Part: The Forest Service Ax Manual, Chapter 8, Sharpening and Shaping an Ax Head** (USDA Forest Service; 2020-10) `USFS-One-Moving-Part-2020-Part08_Sharpening.pdf` [title, 0 topics, 24 pages]
+- **One Moving Part: The Forest Service Ax Manual, Chapter 9, Reshaping or Replacing an Ax Handle** (USDA Forest Service; 2020-10) `USFS-One-Moving-Part-2020-Part09_ReplacingHandles.pdf` [title, 0 topics, 12 pages]
+- **One Moving Part: The Forest Service Ax Manual, Chapter 10, Hanging an Ax** (USDA Forest Service; 2020-10) `USFS-One-Moving-Part-2020-Part10_HangingAnAx.pdf` [title, 0 topics, 14 pages]
+- **One Moving Part: The Forest Service Ax Manual, Chapter 12, Maintaining an Ax** (USDA Forest Service; 2020-10) `USFS-One-Moving-Part-2020-Part12_MaintainingAnAx.pdf` [title, 0 topics, 6 pages]
+- **One Moving Part: The Forest Service Ax Manual, Chapter 14, Conclusion and Resources** (USDA Forest Service; 2020-10) `USFS-One-Moving-Part-2020-Part14_Conclusion+Resources-new.pdf` [title, 0 topics, 14 pages]
+- **One Moving Part: The Forest Service Ax Manual, Chapter 15, Appendixes** (USDA Forest Service; 2020-10) `USFS-One-Moving-Part-2020-Part15_Appendixes.pdf` [headings, 4 topics, 22 pages]
+  - National; Single Bit; Curved-Octagonal; Double Bit
+
+### trapping (6)
+
+- **Idaho Code § 36-411, Certificate of completion** (Idaho State Legislature; 2025) `Idaho-Code-36-411.md` [markdown, 1 topics]
+  - Idaho Code 36-411 Certificate of completion
+- **Oregon Revised Statutes §§ 497.142 and 497.146** (Oregon State Legislature; 2025) `Oregon-ORS-497.142-and-497.146.md` [markdown, 1 topics]
+  - Oregon Revised Statutes 497.142 and 497.146
+- **Human Health and Ecological Risk Assessment for the Use of Wildlife Damage Management Methods by USDA-APHIS-Wildlife Services, Chapter II: The Use of Cage Traps in Wildlife Damage Management** (U.S. Department of Agriculture, Animal and Plant Health Inspection Service, Wildlife Services; 2019-09) `USDA-APHIS-WS-Risk-Assessment-Ch2-Cage-Traps-2019.pdf` [headings, 8 topics, 28 pages]
+  - Use Of Cage Traps In Wildlife Damage Management; Executive Summary; Mammal Species Captured With Cage Traps; Species Target Nontarget; Non-Passerine Bird Species Captured With Cage Traps; Passerine Bird Species Captured With Cage Traps; Reptiles, Amphibians, And Fish Captured With Cage Traps; Animals Captured With Drive/Herd Traps From Fy11 To Fy15
+- **Human Health and Ecological Risk Assessment for the Use of Wildlife Damage Management Methods by USDA-APHIS-Wildlife Services, Chapter IV: The Use of Foothold Traps in Wildlife Damage Management** (U.S. Department of Agriculture, Animal and Plant Health Inspection Service, Wildlife Services; 2019-02) `USDA-APHIS-WS-Risk-Assessment-Ch4-Foothold-Traps-2019.pdf` [headings, 5 topics, 18 pages]
+  - The Use Of Foothold Traps; In Wildlife Damage Management; The Use Of Foothold Traps In Wildlife Damage Management; Executive Summary; Target Nontarget
+- **RCW 77.65.460, Trapper's license and first-license training** (Washington State Code Reviser; 2024-07-12) `Washington-RCW-77.65.460-Trapper-Licensing.pdf` [title, 0 topics, 1 pages]
+- **WAC 220-417-020, Report required of licensed trappers** (Washington State Code Reviser; 2023-02-20) `Washington-WAC-220-417-020-Trapper-Reporting.pdf` [title, 0 topics, 1 pages]
+
+### trauma-care (8)
+
+- **JTS CPG Airway_Management_in_Trauma_28_Jan_2026_ID39** (Joint Trauma System; 2026-01-28) `JTS-CPG-Airway_Management_in_Trauma_28_Jan_2026_ID39.pdf` [headings, 64 topics, 32 pages]
+  - Joint Trauma System Clinical Practice Guideline; Contributors; Table Of Contents; Summary Of Changes; Purpose; Background; Indications For Airway Management; Disrupted Face Or Neck Anatomy; Insufficient Oxygenation Or Ventilation; Suction, Oxygen, Airway, Pharmacy, Monitors/Machine, End-Tidal; Carbon Dioxide (Etco2 ) & Other Equipment; Suction; Oxygen; Airway; No Yes; Pharmacy; Monitors/Machine; Performance Improvement (Pi) Monitoring; Population Of Interest; Intent (Expected Outcomes); Performance/Adherence Metrics; Data Sources; System Reporting & Frequency; Responsibilities; References; … 39 more
+- **JTS CPG Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61** (Joint Trauma System; 2017-05-11) `JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf` [outline, 17 topics, 19 pages] — also: medicines
+  - Bookmarks
+- **JTS CPG Crush_Syndrome_PFC_28_Dec_2016_ID58** (Joint Trauma System; 2016-12-28) `JTS-CPG-Crush_Syndrome_PFC_28_Dec_2016_ID58.pdf` [outline, 16 topics, 13 pages]
+  - INTRODUCTION; FLUID RESUSCITATION; MONITORING; HYPERKALEMIA AND CARDIAC ARRHYTHMIAS; TOURNIQUETS FOR MANAGEMENT OF CRUSH; FASCIOTOMY; INFECTION; REFERENCES; APPENDIX A: FLUID & EQUIPMENT PLANNING CONSIDERATIONS; APPENDIX B: CRUSH INJURY, MONITORING AND MANAGEMENT CONSIDERATIONS; APPENDIX C: TELECONSULTATION / TELEMEDICINE
+- **JTS CPG Nursing_Interventions_PCC_08_July_2025_ID70_v1.1** (Joint Trauma System; 2025-07-08) `JTS-CPG-Nursing_Interventions_PCC_08_July_2025_ID70_v1.1.pdf` [outline, 29 topics, 33 pages] — also: wound-care
+  - INTRODUCTION; ASSESSMENT AND DOCUMENTATION; NURSING INTERVENTIONS; WOUND CARE; SPLINT MANAGEMENT; CONSIDERATIONS FOR PROLONGED FIELD CARE; PERFORMANCE IMPROVEMENT (PI) MONITORING; REFERENCES; APPENDIX A: PROLONGED CASUALTY CARE FLOWSHEET; APPENDIX B: PCC NURSING CARE TRACKER; APPENDIX C: CLASS VIII MEDICAL MATERIEL LIST; APPENDIX D: NURSING SKILLS CHECKLIST FOR CLINICAL ROTATION; APPENDIX E: TELEMEDICINE / TELECONSULTATION
+- **JTS CPG Orthopaedic_Trauma_Extremity_Fractures_ID56_22_Jun_2026** (Joint Trauma System; 2026-06-22) `JTS-CPG-Orthopaedic_Trauma_Extremity_Fractures_ID56_22_Jun_2026.pdf` [headings, 56 topics, 41 pages]
+  - Joint Trauma System Clinical Practice Guideline; Contributors; Table Of Contents; Table Of Figures; Summary Of Changes; Goals; Background; Evaluation And Treatment; Early And Thorough Wound Debridement 8 -1 0 ,12; Technical Points; Fracture Stabilization; External Fixation; Lower Extremity; External Fixation Overview; Tibial Pin Placement; Technical Points On Lower Extremity Frame Constructs; Examples Of Ankle- Spanning Frames; Knee Spanning Frame Examples; Femoral Shaft External Fixator Examples; Upper Extremity; Pin Placement In The Forearm; Technical Points On Upper Extremity Frame Constructs; Host Nation Casualties; Performance Improvement (Pi) Monitoring; Population Of Interest; … 31 more
+- **JTS CPG Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1** (Joint Trauma System; 2021-12-21) `JTS-CPG-Prolonged_Casualty_Care_Guidelines_21_Dec_2021_ID91v1.1.pdf` [outline, 88 topics, 75 pages]
+  - Table of Contents; Legend of Tables and Figures; Prolonged Casualty Care Background; PCC Principles; MASCAL/Triage - PCC; Massive Hemorrhage - PCC; Airway Management - PCC; Respiration and Ventilation - PCC; Circulation and Resuscitation - PCC; * All use of pressors should be administered by role-based approved protocols or teleconsultation approval:; • norepinephrine continuous infusion 0.1–0.4 mcg/kg/min; • vasopressin continuous infusion 0.01-0.04 units; Communication and Documentation - PCC; Hypothermia - PCC; Hyperthermia - PCC; Head Injury/TBI - PCC; Pain Management (Analgesia and Sedation) for PCC; Antibiotics, Sepsis, and Other Drugs - PCC; Wound Care and Nursing - PCC; Splinting and Fracture Management - PCC; Burn Treatment - PCC; Logistics - PCC; References; Appendix A: TCCC Guidelines; Appendix B: Airway Resources; … 4 more
+- **JTS CPG Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63** (Joint Trauma System; 2017-12-06) `JTS-CPG-Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf` [outline, 32 topics, 23 pages]
+  - INTRODUCTION; NEUROLOGIC ASSESSMENT; MONITORING; MANAGEMENT; AIRWAY, OXYGENATION/VENTILATION MANAGEMENT; ICP MANAGEMENT; INFECTION CONTROL; SEIZURE PROPHYLAXIS AND MANAGEMENT; FEVER CONTROL; SODIUM MANAGEMENT; BLOOD GLUCOSE CONTROL; TRANSPORTATION CONSIDERATIONS; PERFORMANCE IMPROVEMENT (PI) MONITORING; REFERENCES; APPENDIX A: NEUROLOGICAL EXAMINATION; APPENDIX B: ULTRASONIC ASSESSMENT OF ONSD; APPENDIX C: SPONTANEOUS VENOUS PULSATIONS; APPENDIX D: RECOMMENDED PACKING LIST; APPENDIX E: MANAGEMENT OF TBI SUMMARY TABLE; APPENDIX F: TELECONSULTATION / TELEMEDICINE; APPENDIX G: INFORMATION REGARDING OFF-LABEL USES IN CPGS
+- **Special Operations Forces Medical Handbook, First Edition** (U.S. Special Operations Command; Teton New Media; 2001-06-01) `Special-Operations-Forces-Medical-Handbook-2001.pdf` [outline, 514 topics, 723 pages] — also: medicines, infection
+  - editorial staff, reviewers, authors and contributors; preface; acknowledgements; introduction; table of contents; part 1 - operational issues; part 2 - clinical process; part 3 - general symptoms; part 4 - organ systems; part 5 - specialty areas; part 6 - operational environments; part 7 - trauma; part 8 - procedures; appendicies; index
+
+### triage (2)
+
+- **SALT Mass Casualty Triage Algorithm** (U.S. Department of Health and Human Services / ASPR CHEMM) `HHS-CHEMM-SALT-Triage-2026.md` [markdown, 21 topics]
+  - SALT Mass Casualty Triage Algorithm
+- **START Adult Triage Algorithm** (U.S. Department of Health and Human Services / ASPR CHEMM) `HHS-CHEMM-START-Triage-2026.md` [markdown, 5 topics]
+  - START Adult Triage Algorithm
+
+### units-measurement (1)
+
+- **Guide for the Use of the International System of Units (SI)** (National Institute of Standards and Technology; 2008) `NIST-SP-811-Guide-to-SI-2008.pdf` [outline, 203 topics, 90 pages]
+  - Cover; Title Page; Preface; Check List for Reviewing Manuscripts; Table of Contents; 1 Introduction; 2 NIST Policy on the Use of the SI; 3 Other Sources of Information on the SI; 4 The Two Classes of SI Units and the SI Prefixes; 5 Units Outside the SI; 6 Rules and Style Conventions for Printing and Using Units; 7 Rules and Style Conventions for Expressing Values of Quantities; 8 Comments on Some Quantities and Their Units; 9 Rules and Style Conventions for Spelling Unit Names; 10 More on Printing and Using Symbols and Numbers in Scientific and Technical Documents; Appendix A. Definitions of the SI Base Units; Appendix B. Conversion Factors6; Appendix C. Comments on the References of Appendix D— Bibliography; Appendix D. Bibliography; SI COHERENT DERIVED UNITS WITH SPECIAL NAMES AND SYMBOLS (inside back cover); SI COHERENT DERIVED UNITS WITH SPECIAL NAMES AND SYMBOLS SI - Chart (back cover)
+
+### vehicles (1)
+
+- **Save Money with our Gas Mileage Tips! (2026-G03039)** (U.S. Department of Energy and U.S. Environmental Protection Agency; 2026) `DOE-EPA-Fuel-Saving-and-Vehicle-Maintenance-Tips-2026.pdf` [headings, 2 topics, 2 pages]
+  - Save; Money
+
+### veterinary (2)
+
+- **Healthcare Provider Responsibilities (K9 CPG: 1)** (Joint Trauma System, Defense Health Agency; 2026-06-22) `JTS-K9-Healthcare-Provider-Responsibilities-2026.pdf` [outline, 6 topics, 5 pages]
+  - BACKGROUND; GOALS; GENERAL HANDLING AND MANAGEMENT OF MWDS; KEY CONSIDERATIONS; RESPONSIBILITIES; PERFORMANCE IMPROVEMENT (PI) MONITORING
+- **Normal Clinical Parameters for MWDs (K9 CPG: 02), v1.2** (Joint Trauma System, Defense Health Agency; 2025-05-05) `JTS-K9-Normal-Clinical-Parameters-2025.pdf` [headings, 19 topics, 12 pages]
+  - Joint Trauma System K9 Clinical Practice Guideline; Contributors; Table Of Contents; Summary Of Changes; Background; Normal Clinical Parameters; Normal Vitals At Rest; Blood Cell Count Parameters; Blood Chemistry Parameters; Blood Gas Parameters; Unique Clinical Anatomy & Venous Access; Venous Blood Sampling & Iv Catheterization Sites; Routine Cardiovascular Monitoring; Electrocardiograms; Pulse Oximetry; Non-Invasive Blood Pressure Monitoring; Prevention Of Self -Trauma & Removal Of Devices; References; Appendix A: Class Viii Medical Materiel
+
+### water-treatment (6)
+
+- **Army TB MED 577 Field Water Supplies 2010** (U.S. Department of the Army; 2010) `Army-TB-MED-577-Field-Water-Supplies-2010.pdf` [headings, 127 topics, 202 pages]
+  - Technical Bulletin; Sanitary Control And Surveillance; Of Field Water Supplies; Headquarters, Departments Of The Army, Navy, And; Air Force; Departments Of The Army, Navy; And Air Force; Foreword; Sanitary Control And Surveillance Of Field Water Supplies; Part I; Part Ii; Part Iii; Part Iv; Part V; Appendix A; Appendix B; List Of Tables; List Of Figures; Introduction And Multiservice Consensus Guidance; Reference Material; Note; Warning; Fawpss: -; Rowpu; Air Force-Specific Guidance; … 102 more
+- **CDC Make Water Safe During an Emergency 2024** (Centers for Disease Control and Prevention; 2024) `CDC-Make-Water-Safe-During-an-Emergency-2024.pdf` [headings, 3 topics, 1 pages]
+  - Boil; Disinfect; Filter
+- **CDC Use Safe Water During an Emergency 2024** (Centers for Disease Control and Prevention; 2024) `CDC-Use-Safe-Water-During-an-Emergency-2024.pdf` [headings, 1 topics, 1 pages]
+  - Use Safe Water During An Emergency
+- **What to Do After the Flood (EPA 816-F-05-021)** (U.S. Environmental Protection Agency, Office of Water; 2024-10) `EPA-816-F-05-021-What-to-Do-After-the-Flood.pdf` [headings, 3 topics, 3 pages]
+  - Do Not Turn On The Pump; Do Not Wash With Well Water; Concerns And Advisories
+- **Drinking Water From Household Wells** (U.S. Environmental Protection Agency; 2002-01) `EPA-Drinking-Water-from-Household-Wells-EPA816-K-02-003-2002.pdf` [contents, 12 topics, 24 pages]
+  - Introduction; How Can It Be Polluted?; Pollutants Come From?; Occurring Sources of Pollution?; Pollute My Ground Water?; Should I Be Concerned?; How Much Risk Can I Expect?; What Should I Do?; Six Steps to Well Water Safety; Protecting Your Ground Water Supply; Information on Well Water; About Wells and Ground Water
+- **Emergency Disinfection of Drinking Water** (U.S. Environmental Protection Agency; 2026-02) `EPA-Emergency-Disinfection-of-Drinking-Water-2026.md` [markdown, 6 topics]
+  - Emergency Disinfection of Drinking Water; Emergency Disinfection of Drinking Water
+
+### weather (4)
+
+- **NOAA Cloudwise Cloud Chart** (National Oceanic and Atmospheric Administration / National Weather Service; 2022) `NOAA-NWS-Cloudwise-Cloud-Chart.pdf` [title, 0 topics, 2 pages]
+- **NOAA Weather Radio stations (United States)** (National Weather Service; 2026-11-22) `NOAA-Weather-Radio-Stations-US.md` [markdown, 4273 topics] — also: radio-operations
+  - NOAA Weather Radio stations (United States); NOAA Weather Radio by county
+- **NOAA Weather Radio SAME Codes** (National Weather Service; 2026) `NWS-NOAA-Weather-Radio-SAME-Codes-2026.md` [markdown, 64 topics] — also: radio-operations
+  - NOAA Weather Radio SAME: programming a receiver, event codes and county codes (National Weather Service)
+- **Winter Weather Safety for You and Your Family** (National Weather Service; 2019-02-27) `NWS-Winter-Weather-Safety-for-You-and-Your-Family.pdf` [headings, 10 topics, 2 pages] — also: emergency-preparedness
+  - Winter Weather Safety; For You And Your Family; Before A Winter Storm; During A Winter Storm; Outside; In Vehicles; Inside; After A Winter Storm; Winter Weather Alerts; Winter Weather Key Terms
+
+### wildlife (4)
+
+- **Protecting trees from beavers using wire mesh** (NatureScot; 2020) `NatureScot-Protecting-Trees-from-Beavers.md` [markdown, 13 topics]
+  - Protecting trees from beavers using wire mesh
+- **Coyotes, Rock Creek Park (article text)** (National Park Service, Rock Creek Park; 2019-05-10) `NPS-Coexisting-with-Coyotes-Rock-Creek.md` [markdown, 2 topics]
+  - Coyotes, Rock Creek Park (article text)
+- **Beavers (Wildlife Damage Management Technical Series)** (U.S. Department of Agriculture, Animal and Plant Health Inspection Service, Wildlife Services; 2017-03) `USDA-APHIS-WDM-Technical-Series-Beavers-2017.pdf` [title, 0 topics, 21 pages] — also: trapping
+- **Coyotes (Wildlife Damage Management Technical Series)** (U.S. Department of Agriculture, Animal and Plant Health Inspection Service, Wildlife Services; 2020-11) `USDA-APHIS-WDM-Technical-Series-Coyotes-2020.pdf` [outline, 1658 topics, 42 pages] — also: trapping
+  - Structure Bookmarks
+
+### wound-care (1)
+
+- **JTS CPG Wound_Management_PFC_24_Jul_2017_ID62** (Joint Trauma System; 2017-07-24) `JTS-CPG-Wound_Management_PFC_24_Jul_2017_ID62.pdf` [outline, 18 topics, 25 pages]
+  - Special Considerations in Austere Environment; Types of Wounds; Analgesia; Irrigation; Debridement; Dressings; Closure; Infection Prevention; Infection Treatment; Special Considerations; References; Appendix A: Suture Care; Appendix B: Instrument Sterilization; Appendix C: Suture Chart; Appendix D: Field-expedient Wound Vacuum-assisted Closure; Appendix E: Tetanus Immunization Chart; Appendix F: Packing and Planning Considerations; Appendix G: Wound Management Summary Table
+
+### kit, incoming (40)
+
+- **2-cage-trap-peer-reviewed.pdf** (no register entry) `2-cage-trap-peer-reviewed.pdf` [headings, 8 topics, 28 pages]
+  - Use Of Cage Traps In Wildlife Damage Management; Executive Summary; Mammal Species Captured With Cage Traps; Species Target Nontarget; Non-Passerine Bird Species Captured With Cage Traps; Passerine Bird Species Captured With Cage Traps; Reptiles, Amphibians, And Fish Captured With Cage Traps; Animals Captured With Drive/Herd Traps From Fy11 To Fy15
+- **4-foothold-trap-peer-reviewed.pdf** (no register entry) `4-foothold-trap-peer-reviewed.pdf` [headings, 5 topics, 18 pages]
+  - The Use Of Foothold Traps; In Wildlife Damage Management; The Use Of Foothold Traps In Wildlife Damage Management; Executive Summary; Target Nontarget
+- **ah489.pdf** (no register entry) `ah489.pdf` [contents, 6 topics, 248 pages]
+  - Temperature-gradient metamorphism; Planning the protection of highways; Decisionmaking and route selection; Precautions for back-country travel; Revival and evacuation of the victim; C. International avalanche classification
+- **ArcticFoxBMP_2020.pdf** (no register entry) `ArcticFoxBMP_2020.pdf` [headings, 4 topics, 6 pages]
+  - Arctic Fox; Arctic Fox 3; Arctic Fox 4; Arctic Fox 6
+- **ARN19927_TC_3-22x9_C3_FINAL_WEB.pdf** (no register entry) `ARN19927_TC_3-22x9_C3_FINAL_WEB.pdf` [outline, 1827 topics, 252 pages]
+  - Cover; Change 3; Rifle and Carbine; Chapter 1; Chapter 2; Chapter 3; Chapter 4; Chapter 5; Chapter 6; Chapter 7; Chapter 8; Chapter 9
+- **ARN19960_ATP 4-02x84 FINAL WEB.pdf** (no register entry) `ARN19960_ATP 4-02x84 FINAL WEB.pdf` [outline, 18 topics, 154 pages]
+  - COVER; Contents; Preface; Introduction; Chapter 1 Biological Warfare Agents; Chapter 2 Recognition; Chapter 3 Bacterial Agents; Chapter 4 Viral Agents; Chapter 5 Toxin Agents; Chapter 6 Identification Technologies; Appendix A Specimen Collection, Handling, and Transport; Appendix B Emerging Infectious Diseases; Appendix C Patient Decontamination; Appendix D Medical Management and Treatment in Biological Warfare Operations; Appendix E Biological Warfare Agents Clinical Diagnostic Algorithm; Glossary; References; Index
+- **ARN20599_TC_3-23x35_Incl_C2_FINAL_WEB.pdf** (no register entry) `ARN20599_TC_3-23x35_Incl_C2_FINAL_WEB.pdf` [outline, 22 topics, 140 pages]
+  - Cover; Change 2 - Title page; Change 1 - Title page; Contents; Preface; Introduction; Chap 1 - Overview; Chap 2 - Principles of Operation; Chap 3 - Aiming Devices; Chap 4 - Holsters and Accessories; Chap 5- Employment; Chap 6 - Stability; Chap 7 - Aim; Chap 8 - Control; Chap 9 - Movement; Appendix A - Ammunition; Appendix B - Ballistics; Appendix C - Complex Engagements; Appendix D - Drills; Glossary; References; Index
+- **ARN44065-ATP_3-21.8-001-WEB-3.pdf** (no register entry) `ARN44065-ATP_3-21.8-001-WEB-3.pdf` [outline, 855 topics, 598 pages]
+  - 2023; Contents; Figures; Tables; Preface; Introduction; Chapter 1; Chapter 2; Chapter 3; Chapter 4; Chapter 5; Chapter 6; Chapter 7; Chapter 8; Blank Page; Blank Page
+- **atp3-90.97.pdf** (no register entry) `atp3-90.97.pdf` [outline, 22 topics, 156 pages]
+  - Cover; Contents; Preface; Introduction; Chapter 1 - The Environment; Chapter 2 - Intelligence; Chapter 3 - Operations; Chapter 4 - Maneuver and Movement; Chapter 5 - Engineering; Chapter 6 - Sustainment; Chapter 7 - Aviation; Chapter 8 - Fires; Chapter 9 - Communications; Chapter 10 - Training Considerations; Appendix A - Altitude and Environmental Hazards; Appendix B - Mountain Weather Data; Appendix C - Army Cold Weather Uniform and Equipment Posture; Appendix D - Army Compatible Heaters and Tents; Appendix E - Military Mountaineering Equipment; Glossary; References; Index
+- **Badger_BMP_2019_Final.pdf** (no register entry) `Badger_BMP_2019_Final.pdf` [headings, 1 topics, 9 pages]
+  - Badger
+- **Beaver-WDM-Technical-Series.pdf** (no register entry) `Beaver-WDM-Technical-Series.pdf` [title, 0 topics, 21 pages]
+- **Beaver_BMP_2016.pdf** (no register entry) `Beaver_BMP_2016.pdf` [headings, 3 topics, 25 pages]
+  - Beaver 44; Beaver 66; Beaver 88
+- **Bobcat_BMP_2025-EDITED.pdf** (no register entry) `Bobcat_BMP_2025-EDITED.pdf` [headings, 4 topics, 16 pages]
+  - Bobcat 44; Bobcat 66; Bobcat 88; Bobcat 16
+- **chart1.pdf** (no register entry) `chart1.pdf` [headings, 118 topics, 134 pages]
+  - General; Topography; Hydrography; Navigation Aids And Services; Symbols, Abbreviations And Terms; Introduction; Information On Selected Chart Features; Additional Resources; Corrections And Comments; Dusk; Night; National Oceanic And Atmospheric Administration; National Ocean Service; Coast Survey; Pa (Pa); Magnetic; Annual De Cr Eas E '; Local Magnetic; Disturbance; Anomaly; Local Magnetic Disturbance; Fixed Bridge; Hor Cl 25 Ft; Vert Cl 20 Ft; Hor Cl 8 M; … 93 more
+- **coyotes-wdm-technical-series.pdf** (no register entry) `coyotes-wdm-technical-series.pdf` [outline, 1658 topics, 42 pages]
+  - Structure Bookmarks
+- **EasternCoyote_BMP_2025_EDITED.pdf** (no register entry) `EasternCoyote_BMP_2025_EDITED.pdf` [outline, 3 topics, 21 pages]
+  - Blank Page; EasternCoyote_BMP_2016.pdf
+- **Fisher_BMP_2014_F.pdf** (no register entry) `Fisher_BMP_2014_F.pdf` [headings, 3 topics, 13 pages]
+  - Fisher 44; Fisher 66; Fisher 88
+- **GrayFox_BMP_2020_Final.pdf** (no register entry) `GrayFox_BMP_2020_Final.pdf` [headings, 4 topics, 11 pages]
+  - Gray Fox 22; Gray Fox 44; Gray Fox 66; Gray Fox 88
+- **Introduction_2022.pdf** (no register entry) `Introduction_2022.pdf` [headings, 6 topics, 13 pages]
+  - Introduction; Introduction 4; Introduction 6; Introduction 8; Introduction 10; Introduction 12
+- **Lynx_BMP_F.pdf** (no register entry) `Lynx_BMP_F.pdf` [headings, 1 topics, 8 pages]
+  - Canada Lynx
+- **Marten_BMP_2014_F.pdf** (no register entry) `Marten_BMP_2014_F.pdf` [headings, 4 topics, 9 pages]
+  - Marten 22; Marten 44; Marten 66; Marten 88
+- **MinkRV3.pdf** (no register entry) `MinkRV3.pdf` [headings, 1 topics, 7 pages]
+  - M I N K
+- **msha-alert.pdf** (no register entry) `msha-alert.pdf` [title, 0 topics, 1 pages]
+- **msha-sosa-2016.pdf** (no register entry) `msha-sosa-2016.pdf` [title, 0 topics, 1 pages]
+- **Muskrat_BMP_2022.pdf** (no register entry) `Muskrat_BMP_2022.pdf` [headings, 5 topics, 14 pages]
+  - Muskrat 22; Muskrat 44; Muskrat 88; Muskrat; Muskrat 14
+- **navrules-2022.pdf** (no register entry) `navrules-2022.pdf` [outline, 94 topics, 202 pages]
+  - § 161.2 Definitions.; § 161.3 Applicability.; § 161.4 Requirement to carry the rules.; § 161.5 Deviations from the rules.; § 161.6 Preemption.; § 161.10 Services.; § 161.11 VTS measures.; § 161.12 Vessel operating requirements.; § 161.13 VTS Special Area operating requirements.; § 161.15 Purpose and intent.; § 161.16 Applicability.; § 161.17 [Reserved]; § 161.18 Reporting requirements.; § 161.19 Sailing Plan (SP).; § 161.20 Position Report (PR).; § 161.21 Automated reporting.; § 161.22 Final Report (FR).; § 161.23 Reporting exemptions.; Subpart C—Vessel Traffic Service and Vessel Movement Reporting System Areas and Reporting Points; § 161.25 Vessel Traffic Service New York Area.; § 161.30 Vessel Traffic Service Louisville.; § 161.35 Vessel Traffic Service Houston/Galveston.; § 161.40 Vessel Traffic Service Berwick Bay.; § 161.45 Vessel Traffic Service St. Marys River.; § 161.50 Vessel Traffic Service San Francisco.; … 7 more
+- **Nutria_BMP_2020.pdf** (no register entry) `Nutria_BMP_2020.pdf` [headings, 3 topics, 7 pages]
+  - Nutria 22; Nutria 44; Nutria 66
+- **Opossum_BMP_2025_EDITED.pdf** (no register entry) `Opossum_BMP_2025_EDITED.pdf` [headings, 5 topics, 10 pages]
+  - Opossum 22; Opossum 44; Opossum 66; Opossum 88; Opossum 10
+- **Otter_BMP_final_2023.pdf** (no register entry) `Otter_BMP_final_2023.pdf` [outline, 14 topics, 16 pages]
+  - The River Otter at a Glance; How to Avoid Capturing Otter When Trapping Beaver; General Overview of Traps Meeting BMP Criteria for River Otters in the United States; Safe Use of Bodygrip Traps; Specifications of Traps Meeting BMP Criteria for River Otters in the United States
+- **Raccoon_BMP_2025_EDITED.pdf** (no register entry) `Raccoon_BMP_2025_EDITED.pdf` [headings, 26 topics, 28 pages]
+  - Raccoon 2; Raccoon 3; Raccoon 5; Raccoon 6; Raccoon 7; Raccoon 8; Raccoon 9; Raccoon 10; Raccoon 11; Raccoon 12; Raccoon 13; Raccoon 14; Raccoon 15; Raccoon 16; Raccoon 17; Raccoon 18; Raccoon 19; Raccoon 20; Raccoon 21; Raccoon 22; Raccoon 23; Raccoon 24; Raccoon 25; Raccoon 26; Raccoon 28; … 1 more
+- **Red_Fox_BMP_2025_EDITED.pdf** (no register entry) `Red_Fox_BMP_2025_EDITED.pdf` [headings, 14 topics, 15 pages]
+  - Red Fox 2; Red Fox 3; Red Fox 4; Red Fox 5; Red Fox 6; Red Fox 7; Red Fox 8; Red Fox 9; Red Fox 10; Red Fox 11; Red Fox 12; Red Fox 13; Red Fox 14; Red Fox
+- **Ringtail_BMP_Final.pdf** (no register entry) `Ringtail_BMP_Final.pdf` [headings, 1 topics, 6 pages]
+  - Ringtail
+- **SkunkRV3.pdf** (no register entry) `SkunkRV3.pdf` [headings, 1 topics, 7 pages]
+  - S T R I P E D S K U N K
+- **Swift_KitFoxes_Final.pdf** (no register entry) `Swift_KitFoxes_Final.pdf` [headings, 1 topics, 6 pages]
+  - Swift And Kit Foxes
+- **TC3-25x26-Part1.pdf** (no register entry) `TC3-25x26-Part1.pdf` [contents, 252 topics, 126 pages]
+  - Chapter 1 TRAINING STRATEGY; Chapter 2 MAPS; Chapter 3 MARGINAL INFORMATION AND SYMBOLS; Chapter 4 GRIDS; Chapter 5 SCALE AND DISTANCE; Chapter 6 DIRECTIONS; Chapter 7 OVERLAYS; Chapter 8 NAVIGATION EQUIPMENT AND METHODS; Chapter 9 ELEVATION AND RELIEF; Chapter 10 TERRAIN ASSOCIATION; Chapter 11 MOUNTED LAND NAVIGATION; Chapter 12 NAVIGATION IN DIFFERENT TYPES OF TERRAIN; Chapter 13 UNIT TRAINING PROGRAM DEVELOPMENT; Appendix A MAP FOLDING TECHNIQUES; Appendix B JOINT OPERATIONS GRAPHICS; Appendix C FOREIGN MAPS; Appendix D SKETCHES; Appendix E UNITS OF MEASURE AND CONVERSION FACTORS; Appendix F M2 COMPASS; Appendix G GLOBAL POSITIONING SYSTEM; Appendix H PRECISION LIGHTWEIGHT GPS RECEIVER; Appendix I DEFENSE ADVANCED GPS RECEIVER; Appendix J ORIENTEERING; Appendix K ADDITIONAL AIDS
+- **tc3_21x75.pdf** (no register entry) `tc3_21x75.pdf` [outline, 186 topics, 308 pages]
+  - Cover; Foreword; Contents; Preface; Introduction; PART ONE - Warrior Ethos; PART TWO - Soldier Combat Skills
+- **uxo-wildland.pdf** (no register entry) `uxo-wildland.pdf` [headings, 8 topics, 8 pages]
+  - Most Munitions Are Designed To Have Lethal Effects; Firefighting Is Hazardous; Enough Without The; Complication Of Munitions; Munitions Common Size; And Shape Profiles; Explosives Safety; Measures
+- **WeaselBMP_final.pdf** (no register entry) `WeaselBMP_final.pdf` [headings, 2 topics, 5 pages]
+  - Weasel 22; Weasel 44
+- **Western_Coyotes_BMP_2025_EDITED.pdf** (no register entry) `Western_Coyotes_BMP_2025_EDITED.pdf` [headings, 10 topics, 19 pages]
+  - Western Coyote 2; Western Coyote 4; Western Coyote; Western Coyote 8; Western Coyote 10; Western Coyote 12; Western Coyote 14; Western Coyote 17; Western Coyote 18; Western Coyote 19
+- **Wolf_BMP_2019_final.pdf** (no register entry) `Wolf_BMP_2019_final.pdf` [headings, 2 topics, 13 pages]
+  - Wolf 22; Wolf
+
+### kit, retired (1)
+
+- **Army-ATP-6-02.53-Tactical-Radios-and-Retransmission-2025.pdf** (no register entry) `Army-ATP-6-02.53-Tactical-Radios-and-Retransmission-2025.pdf` [outline, 447 topics, 206 pages]
+  - Contents; Figures; Tables; Preface; Introduction; Chapter 1; Chapter 2; Chapter 3; Appendix A; Appendix B; Appendix C; Appendix D; Appendix E; Appendix F; Appendix G; Appendix H; Appendix I; Glossary; References
+
+### reference tier: Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group (23)
+
+- **Best Management Practices for Trapping American Marten in the United States** (Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group; 2014) `AFWA-BMP-Trapping-American-Marten-2014.pdf` [headings, 4 topics, 9 pages]
+  - Marten 22; Marten 44; Marten 66; Marten 88
+- **Best Management Practices Trapping Arctic Fox in the United States** (Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group; 2020) `AFWA-BMP-Trapping-Arctic-Fox-2020.pdf` [headings, 4 topics, 6 pages]
+  - Arctic Fox; Arctic Fox 3; Arctic Fox 4; Arctic Fox 6
+- **Best Management Practices for Trapping Badger in the United States** (Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group; 2019) `AFWA-BMP-Trapping-Badger-2019.pdf` [headings, 1 topics, 9 pages]
+  - Badger
+- **Best Management Practices for Trapping Beaver in the United States** (Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group; 2016) `AFWA-BMP-Trapping-Beaver-2016.pdf` [headings, 3 topics, 25 pages]
+  - Beaver 44; Beaver 66; Beaver 88
+- **Best Management Practices for Trapping Bobcats in the United States** (Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group; 2025) `AFWA-BMP-Trapping-Bobcat-2025.pdf` [headings, 4 topics, 16 pages]
+  - Bobcat 44; Bobcat 66; Bobcat 88; Bobcat 16
+- **Best Management Practices for Trapping Canada Lynx in the United States** (Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group) `AFWA-BMP-Trapping-Canada-Lynx.pdf` [headings, 1 topics, 8 pages]
+  - Canada Lynx
+- **Best Management Practices Trapping Coyotes in the Eastern United States** (Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group; 2025) `AFWA-BMP-Trapping-Coyote-Eastern-US-2025.pdf` [outline, 3 topics, 21 pages]
+  - Blank Page; EasternCoyote_BMP_2016.pdf
+- **Best Management Practices Trapping Coyotes in the Western United States** (Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group; 2025) `AFWA-BMP-Trapping-Coyote-Western-US-2025.pdf` [headings, 10 topics, 19 pages]
+  - Western Coyote 2; Western Coyote 4; Western Coyote; Western Coyote 8; Western Coyote 10; Western Coyote 12; Western Coyote 14; Western Coyote 17; Western Coyote 18; Western Coyote 19
+- **Best Management Practices for Trapping Fisher in the United States** (Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group; 2014) `AFWA-BMP-Trapping-Fisher-2014.pdf` [headings, 3 topics, 13 pages]
+  - Fisher 44; Fisher 66; Fisher 88
+- **Best Management Practices for Trapping Gray Foxes in the United States** (Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group; 2020) `AFWA-BMP-Trapping-Gray-Fox-2020.pdf` [headings, 4 topics, 11 pages]
+  - Gray Fox 22; Gray Fox 44; Gray Fox 66; Gray Fox 88
+- **Best Management Practices for Trapping in the United States: Introduction** (Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group; 2022) `AFWA-BMP-Trapping-Introduction-2022.pdf` [headings, 6 topics, 13 pages]
+  - Introduction; Introduction 4; Introduction 6; Introduction 8; Introduction 10; Introduction 12
+- **Best Management Practices for Trapping Mink in the United States** (Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group) `AFWA-BMP-Trapping-Mink.pdf` [headings, 1 topics, 7 pages]
+  - M I N K
+- **Best Management Practices for Trapping Muskrats in the United States** (Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group; 2022) `AFWA-BMP-Trapping-Muskrat-2022.pdf` [headings, 5 topics, 14 pages]
+  - Muskrat 22; Muskrat 44; Muskrat 88; Muskrat; Muskrat 14
+- **Best Management Practices for Trapping Nutria in the United States** (Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group; 2020) `AFWA-BMP-Trapping-Nutria-2020.pdf` [headings, 3 topics, 7 pages]
+  - Nutria 22; Nutria 44; Nutria 66
+- **Best Management Practices for Trapping Opossums in the United States** (Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group; 2025) `AFWA-BMP-Trapping-Opossum-2025.pdf` [headings, 5 topics, 10 pages]
+  - Opossum 22; Opossum 44; Opossum 66; Opossum 88; Opossum 10
+- **Best Management Practices Trapping Raccoons in the United States** (Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group; 2025) `AFWA-BMP-Trapping-Raccoon-2025.pdf` [headings, 26 topics, 28 pages]
+  - Raccoon 2; Raccoon 3; Raccoon 5; Raccoon 6; Raccoon 7; Raccoon 8; Raccoon 9; Raccoon 10; Raccoon 11; Raccoon 12; Raccoon 13; Raccoon 14; Raccoon 15; Raccoon 16; Raccoon 17; Raccoon 18; Raccoon 19; Raccoon 20; Raccoon 21; Raccoon 22; Raccoon 23; Raccoon 24; Raccoon 25; Raccoon 26; Raccoon 28; … 1 more
+- **Best Management Practices Trapping Red Foxes in the United States** (Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group; 2025) `AFWA-BMP-Trapping-Red-Fox-2025.pdf` [headings, 14 topics, 15 pages]
+  - Red Fox 2; Red Fox 3; Red Fox 4; Red Fox 5; Red Fox 6; Red Fox 7; Red Fox 8; Red Fox 9; Red Fox 10; Red Fox 11; Red Fox 12; Red Fox 13; Red Fox 14; Red Fox
+- **Best Management Practices for Trapping Ringtail in the United States** (Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group) `AFWA-BMP-Trapping-Ringtail.pdf` [headings, 1 topics, 6 pages]
+  - Ringtail
+- **Best Management Practices for Trapping River Otter in the United States** (Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group; 2023) `AFWA-BMP-Trapping-River-Otter-2023.pdf` [outline, 14 topics, 16 pages]
+  - The River Otter at a Glance; How to Avoid Capturing Otter When Trapping Beaver; General Overview of Traps Meeting BMP Criteria for River Otters in the United States; Safe Use of Bodygrip Traps; Specifications of Traps Meeting BMP Criteria for River Otters in the United States
+- **Best Management Practices for Trapping Striped Skunk in the United States** (Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group) `AFWA-BMP-Trapping-Striped-Skunk.pdf` [headings, 1 topics, 7 pages]
+  - S T R I P E D S K U N K
+- **Best Management Practices for Trapping Swift and Kit Foxes in the United States** (Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group) `AFWA-BMP-Trapping-Swift-and-Kit-Foxes.pdf` [headings, 1 topics, 6 pages]
+  - Swift And Kit Foxes
+- **Best Management Practices for Trapping Weasels in the United States** (Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group) `AFWA-BMP-Trapping-Weasels.pdf` [headings, 2 topics, 5 pages]
+  - Weasel 22; Weasel 44
+- **Best Management Practices for Trapping Wolves in the United States** (Association of Fish and Wildlife Agencies, Furbearer Conservation Technical Work Group; 2019) `AFWA-BMP-Trapping-Wolves-2019.pdf` [headings, 2 topics, 13 pages]
+  - Wolf 22; Wolf
+
+### reference tier: Christian Veterinary Mission (1)
+
+- **Where There Is No Animal Doctor (English, revised edition)** (Christian Veterinary Mission; 2021) `CVM-Where-There-Is-No-Animal-Doctor-English.pdf` [contents, 431 topics, 426 pages]
+  - Introduction; Why this book?; Who is an Animal Health Agent (AHA)?; What You Need to Use This Book; How to Use This Book; Healthy, Productive Animals - Whose Responsibility are They?; Existing Animal Health Services; 1.0 Health & Disease; 1.1 Health & Disease Defined; 1.2 Prevention Is Better Than Cure!; 1.3 Causes of Disease; 1.3.1 Distinguishing Diseases Based Upon Their Duration; 1.3.2 Distinguishing Diseases Based Upon Which Body System They Affect; 1.3.3 Distinguishing Diseases Based Upon Their Cause; 2.0 Restraint & Handling, Aging and Weight; 2.1 Restraint & Handling of Livestock; 2.2 Age Estimation; 2.3 Weight Estimation; 3.0 Clinical Examination and Diagnosis; 3. 1 History Taking; 3.2 Observation; 3.2.1 Condition; 3.2.2 Behavior; 3.2.3 Movement; 3.2.4 Discharges; … 406 more
+
+### reference tier: Defense Language Institute Foreign Language Center (1)
+
+- **Spanish DLPT5-CA Familiarization Guide** (Defense Language Institute Foreign Language Center; 2023-12-20) `DLIFLC-Spanish-DLPT5-CA-FamGuide.pdf` [headings, 5 topics, 39 pages]
+  - Defense Language Institute; Foreign Language Center; This Page; Intentionally Blank; Totalmente Gratis
+
+### reference tier: Federal Emergency Management Agency, Ready campaign, Government Publishing Office archive (1)
+
+- **Crear su plan de comunicación familiar para emergencias (FEMA P-2131)** (Federal Emergency Management Agency, Ready campaign, Government Publishing Office archive; 2018-07) `FEMA-P-2131-Plan-de-comunicacion-familiar-para-emergencias-2018.pdf` [headings, 34 topics, 8 pages]
+  - De Plan Su Crear; Emergencias; Es Texto; Recopilar; Trabajo De Lugar El Y ,Cuidadores Los; Ciudad La De Fuera De Contacto; Emergencias Para Encuentro De Lugares; Compartir; Que Asegure; La Tengan Todos; De Hora; Exit; Prepare To Ways 12; Del Datos; Hogar; Information Household; De Planes; Para Emergencia; Y ,Cuidadores Los; Trabajo De Lugar El; Workkplace And ,Caregiver; Plans Emergency; Fuera De Contacto; Ciudad La De; Contact Town-Of-Out; … 9 more
+
+### reference tier: HHS Public Health Service; U.S. Government Publishing Office (1)
+
+- **42 CFR § 70.1, General Definitions — Interstate Quarantine** (HHS Public Health Service; U.S. Government Publishing Office; 2025) `US-CFR-42-70-1-General-Definitions-2025.pdf` [title, 0 topics, 4 pages]
+
+### reference tier: Institute Press, Tuskegee Institute (Frank L. West) (1)
+
+- **How to Repair Shoes** (Institute Press, Tuskegee Institute (Frank L. West); 1912) `Frank-West-How-to-Repair-Shoes-1912.pdf` [headings, 42 topics, 82 pages]
+  - How To Repair; Shoes; Head Of Shoemaking Division; Preface; Contents; How To Repair Shoes; The Proper Way To Keep A Shoe; Shop; Making A Waxed End; To Put On The Bristle; Some Points To Bear In Mind; About Waxed Ends; To Make The Plain Stitch; The Study Of Different Awls; How To Sharpen Knives; The Square-Awl Like The Knife; And The Chisel; The Divisions Of A Last; Repairing A Heel; Made; Preparation Of Sole Leather; Moulding; Halfsoling A Shoe (Nailed); Cutting Off The Old Sole; Inspecting The Shoe; … 17 more
+
+### reference tier: International Livestock Research Institute (1)
+
+- **Pig Feeding Strategies, ILRI Manual 16** (International Livestock Research Institute; 2015-03) `ILRI-Pig-Feeding-Strategies-Manual-16.pdf` [headings, 2 topics, 54 pages]
+  - Ilri Manual; Notice:
+
+### reference tier: Julie Garden-Robinson, North Dakota State University Extension (2)
+
+- **Food Preservation: Drying Fruits — Testing for Dryness** (Julie Garden-Robinson, North Dakota State University Extension; 2022-08) `NDSU-Drying-Fruits-FN1587.md` [markdown, 2 topics]
+  - Food Preservation: Drying Fruits — Testing for Dryness
+- **Food Preservation: Drying Vegetables — Testing for Dryness** (Julie Garden-Robinson, North Dakota State University Extension; 2022-08) `NDSU-Drying-Vegetables-FN1588.md` [markdown, 1 topics]
+  - Food Preservation: Drying Vegetables — Testing for Dryness
+
+### reference tier: Keystone Policy Center on behalf of the Honey Bee Health Coalition (1)
+
+- **Tools for Varroa Management: A Guide to Effective Varroa Sampling & Control, Ninth Edition** (Keystone Policy Center on behalf of the Honey Bee Health Coalition; 2026-06-11) `Honey-Bee-Health-Coalition-Varroa-Management-Ninth-Edition-2026.pdf` [outline, 6 topics, 50 pages]
+  - Screen Bottom Board; Apistan; Screen Bottom Board; Drone Brood Removal; Drone Brood Removal; VarroaIntegratedPestManagement
+
+### reference tier: Library of Congress, from a transcription credited to Project Gutenberg (9)
+
+- **The Federalist Papers, Nos. 1–10 (essays of 1787–1788)** (Library of Congress, from a transcription credited to Project Gutenberg; 1788) `Federalist-1-10.md` [markdown, 11 topics]
+  - The Federalist Papers, Nos. 1–10
+- **The Federalist Papers, Nos. 11–20 (essays of 1787–1788)** (Library of Congress, from a transcription credited to Project Gutenberg; 1788) `Federalist-11-20.md` [markdown, 12 topics]
+  - The Federalist Papers, Nos. 11–20
+- **The Federalist Papers, Nos. 21–30 (essays of 1787–1788)** (Library of Congress, from a transcription credited to Project Gutenberg; 1788) `Federalist-21-30.md` [markdown, 12 topics]
+  - The Federalist Papers, Nos. 21–30
+- **The Federalist Papers, Nos. 31–40 (essays of 1787–1788)** (Library of Congress, from a transcription credited to Project Gutenberg; 1788) `Federalist-31-40.md` [markdown, 12 topics]
+  - The Federalist Papers, Nos. 31–40
+- **The Federalist Papers, Nos. 41–50 (essays of 1787–1788)** (Library of Congress, from a transcription credited to Project Gutenberg; 1788) `Federalist-41-50.md` [markdown, 12 topics]
+  - The Federalist Papers, Nos. 41–50
+- **The Federalist Papers, Nos. 51–60 (essays of 1787–1788)** (Library of Congress, from a transcription credited to Project Gutenberg; 1788) `Federalist-51-60.md` [markdown, 12 topics]
+  - The Federalist Papers, Nos. 51–60
+- **The Federalist Papers, Nos. 61–70 (essays of 1787–1788)** (Library of Congress, from a transcription credited to Project Gutenberg; 1788) `Federalist-61-70.md` [markdown, 12 topics]
+  - The Federalist Papers, Nos. 61–70
+- **The Federalist Papers, Nos. 71–80 (essays of 1787–1788)** (Library of Congress, from a transcription credited to Project Gutenberg; 1788) `Federalist-71-80.md` [markdown, 12 topics]
+  - The Federalist Papers, Nos. 71–80
+- **The Federalist Papers, Nos. 81–85 (essays of 1787–1788)** (Library of Congress, from a transcription credited to Project Gutenberg; 1788) `Federalist-81-85.md` [markdown, 7 topics]
+  - The Federalist Papers, Nos. 81–85
+
+### reference tier: Maine Center for Disease Control and Prevention, incorporating U.S. Centers for Disease Control and Prevention (1)
+
+- **U.S. CDC: Nationwide Increase in Reported Human Rabies Exposures: Rabies Post-exposure Prophylaxis Administration (Maine HAN 2026PHADV025)** (Maine Center for Disease Control and Prevention, incorporating U.S. Centers for Disease Control and Prevention; 2026-09-15) `Maine-CDC-Health-Advisory-2026PHADV025-US-CDC-Rabies-PEP.pdf` [headings, 1 topics, 5 pages]
+  - Public Health Advisory
+
+### reference tier: Meat and Muscle Biology, Iowa State University Digital Press, Djimsa et al. (1)
+
+- **The Impact of Carcass Size, Chilling Conditions, and Electrical Stimulation on Beef Postmortem Temperature and pH Decline** (Meat and Muscle Biology, Iowa State University Digital Press, Djimsa et al.; 2022) `Iowa-State-Djimsa-Deep-Tissue-Beef-Carcass-Chilling.pdf` [outline, 17 topics, 16 pages]
+  - The Impact of Carcass Size, Chilling Conditions, and Electrical Stimulation on Beef Postmortem Temperature and pH Decline
+
+### reference tier: MedlinePlus, National Library of Medicine, National Institutes of Health (4)
+
+- **Heridas y lesiones** (MedlinePlus, National Library of Medicine, National Institutes of Health; 2021-12-14) `MedlinePlus-Heridas-y-lesiones-es.md` [markdown, 1 topics]
+  - Heridas y lesiones
+- **Preparativos y recuperación ante un desastre** (MedlinePlus, National Library of Medicine, National Institutes of Health; 2025-05-12) `MedlinePlus-Preparativos-y-recuperacion-ante-un-desastre-es.md` [markdown, 1 topics]
+  - Preparativos y recuperación ante un desastre
+- **Primeros auxilios** (MedlinePlus, National Library of Medicine, National Institutes of Health; 2026-07-22) `MedlinePlus-Primeros-auxilios-es.md` [markdown, 5 topics]
+  - Primeros auxilios
+- **Servicios de emergencias médicas** (MedlinePlus, National Library of Medicine, National Institutes of Health; 2026-07-24) `MedlinePlus-Servicios-de-emergencias-medicas-es.md` [markdown, 1 topics]
+  - Servicios de emergencias médicas
+
+### reference tier: Meshtastic project (1)
+
+- **Meshtastic User Guide (kit selection)** (Meshtastic project; 2026-11) `Meshtastic-User-Guide-2026-11.md` [markdown, 1155 topics]
+  - Meshtastic documentation (user guide: overview, getting started, configuration, hardware, Android app)
+
+### reference tier: Michigan Department of Health and Human Services and Western Michigan University Homer Stryker M.D. School of Medicine (1)
+
+- **Michigan Medication Emergency Dosing and Intervention Cards (MI-MEDIC), digital v4.1.5** (Michigan Department of Health and Human Services and Western Michigan University Homer Stryker M.D. School of Medicine; 2024-04) `Michigan-MDHHS-MI-MEDIC-Pediatric-Emergency-Reference-4.1.5.pdf` [outline, 30 topics, 30 pages]
+  - Slide Number 1; Slide Number 2; Pediatric Assessment Tools; Pediatric Burn Considerations; Infectious Disease Precautions; Slide Number 6; Slide Number 7; Slide Number 8; Slide Number 9; Slide Number 10; Slide Number 11; Slide Number 12; Slide Number 13; Slide Number 14; Slide Number 15; Slide Number 16; Slide Number 17; Slide Number 18; Slide Number 19; Slide Number 20; Slide Number 21; Slide Number 22; Slide Number 23; Slide Number 24; Slide Number 25; … 5 more
+
+### reference tier: Mississippi State University Extension Service (5)
+
+- **Composting for the Mississippi Gardener, Publication 1782** (Mississippi State University Extension Service; 2021) `MSU-Composting-Mississippi-Gardener-P1782.pdf` [title, 0 topics, 4 pages]
+- **Beginning Beekeeping in Mississippi (Publication 3594)** (Mississippi State University Extension Service; 2024-06) `MSU-Extension-Beginning-Beekeeping-in-Mississippi-2024.pdf` [title, 0 topics, 20 pages]
+- **Food Safety and Risk Reduction for Deer Processors** (Mississippi State University Extension Service; 2026-05) `MSU-Extension-Food-Safety-Deer-Processors-2026.pdf` [title, 0 topics, 4 pages]
+- **Control Household Insect Pests, Publication 2443** (Mississippi State University Extension Service; 2026-07) `MSU-Extension-P2443-Control-Household-Insect-Pests-2026.pdf` [outline, 18 topics, 40 pages]
+  - Managing Household Insect Pests; Buying and Using Insecticides Inside the Home; Ants (small, home-invading species); Imported Fire Ants; Carpenter Ants; Carpenter Bees; Fabric Pests; Stored Food Pests; Spiders; Asian Lady Beetles; Occasional Invaders; Millipedes; Scorpions; Paper Wasps; Silverfish; Springtails; House Flies and Other Large Flies; Fruit Flies, Drain Flies, and Other Small Flies
+- **Meat Goat Management, Publication 2781** (Mississippi State University Extension Service; 2025-06) `MSU-Meat-Goat-Management-P2781.pdf` [title, 0 topics, 4 pages]
+
+### reference tier: NHS (3)
+
+- **Cholera** (NHS; 2024-06-12) `NHS-Cholera.md` [markdown, 10 topics]
+  - Cholera
+- **Dehydration** (NHS; 2026-05-01) `NHS-Dehydration-2026.md` [markdown, 15 topics]
+  - Dehydration
+- **Knocked-out tooth** (NHS; 2025-02-06) `NHS-Knocked-Out-Tooth-2025.md` [markdown, 9 topics]
+  - Knocked-out tooth
+
+### reference tier: NIH National Heart, Lung, and Blood Institute (1)
+
+- **Living With High Blood Pressure** (NIH National Heart, Lung, and Blood Institute; 2024-04-30) `NHLBI-Living-with-High-Blood-Pressure.md` [markdown, 9 topics]
+  - Living With High Blood Pressure
+
+### reference tier: NOAA National Weather Service (6)
+
+- **During Extremely Cold Weather** (NOAA National Weather Service) `NWS-During-Extremely-Cold-Weather.md` [markdown, 5 topics]
+  - During Extremely Cold Weather
+- **Hazard Simplification: How are NWS Heat Products Changing?** (NOAA National Weather Service; 2025-03) `NWS-Extreme-Heat-Alert-Names-and-Thresholds-Factsheet.pdf` [headings, 3 topics, 1 pages]
+  - Hazard; Simplification; Urgent - Weather Message
+- **Flood Safety for You and Your Family** (NOAA National Weather Service; 2024-10) `NWS-Flood-Safety-for-You-and-Your-Family.pdf` [headings, 13 topics, 2 pages]
+  - National; Weather; Service; Flood; Safety; For You And; Your Family; Turn Around; Learn More; About Flood Safety At:; Before A Flood; During A Flood; After A Flood
+- **Heat Cramps, Exhaustion, Stroke** (NOAA National Weather Service) `NWS-Heat-Cramps-Exhaustion-Stroke.md` [markdown, 4 topics]
+  - Heat Cramps, Exhaustion, Stroke
+- **Hurricane Safety for You and Your Family (NOAA PA 201856)** (NOAA National Weather Service; 2018-08) `NWS-Hurricane-Safety-for-You-and-Your-Family-2018.pdf` [headings, 13 topics, 2 pages]
+  - National; Weather Service; Watches:; Warnings:; Hurricane; Safety; For You And; Your Family; Before A Hurricane; During A Hurricane; If Not Ordered To Evacuate:; After A Hurricane; Stay Safe:
+- **Tornado Safety for You and Your Family (NOAA PA 201854)** (NOAA National Weather Service; 2018-08) `NWS-Tornado-Safety-for-You-and-Your-Family-2018.pdf` [headings, 12 topics, 2 pages]
+  - National; Weather; Service; Tornado; Safety; For You And; Your Family; Learn More; About Tornado Safety At:; Before A Tornado; During A Tornado; After A Tornado
+
+### reference tier: NOAA National Weather Service, Des Moines Weather Forecast Office (1)
+
+- **Weather Safety: Heat (English and Spanish)** (NOAA National Weather Service, Des Moines Weather Forecast Office) `NWS-Weather-Safety-Heat-English-Spanish.pdf` [title, 0 topics, 1 pages]
+
+### reference tier: National Child Traumatic Stress Network and National Center for PTSD (1)
+
+- **Psychological First Aid: Field Operations Guide, second edition** (National Child Traumatic Stress Network and National Center for PTSD; 2006) `NCTSN-NCPTSD-Psychological-First-Aid-2006.pdf` [outline, 19 topics, 97 pages]
+  - Acknowledgement; Introduction and Overview; Preparing to Deliver Psychological First Aid; Core Actions; 1. Contact and Engagement; 2. Safety and Comfort; 3. Stabilization (if needed); 4. Information Gathering: Needs and Current Concerns; 5. Practical Assistance; 6. Connection with Social Supports; 7. Information on Coping; 8. Linkage with Collaborative Services
+
+### reference tier: National Institute of Diabetes and Digestive and Kidney Diseases, National Institutes of Health (1)
+
+- **Concentración baja de glucosa en la sangre (hipoglucemia)** (National Institute of Diabetes and Digestive and Kidney Diseases, National Institutes of Health; 2021-07) `NIDDK-Concentracion-baja-glucosa-hipoglucemia-es.md` [markdown, 17 topics]
+  - Concentración baja de glucosa en la sangre (hipoglucemia)
+
+### reference tier: National Oceanic and Atmospheric Administration, U.S. Department of Commerce (1)
+
+- **NOAA Knows… Lightning** (National Oceanic and Atmospheric Administration, U.S. Department of Commerce; 2014-05) `NOAA-Knows-Lightning-2014.pdf` [title, 0 topics, 2 pages]
+
+### reference tier: North Dakota State University Extension (2)
+
+- **Drylot Beef Cow-Calf Production, AS974** (North Dakota State University Extension; 2023-03) `NDSU-Drylot-Beef-Cow-Calf-Production-AS974.pdf` [title, 0 topics, 12 pages]
+- **Food Storage Guide, FN579** (North Dakota State University Extension; 2020-05) `NDSU-Food-Storage-Guide-FN579.pdf` [contents, 18 topics, 16 pages]
+  - Cupboard Storage Chart; Staples; Refrigerator/Freezer Storage Chart; Breads, Pastries, Cakes; Dairy Products – Real and Substitutes; Fruits and Juices; Fresh Vegetables; Fresh Uncooked Meat, Fish, Poultry; Fish and Shellfish; Wild Game; Cooked Meat; Cured and Smoked Meats; Baby Food; Other Foods; Mixes and Packaged Foods; Canned and Dried Foods; Spices, Herbs, Condiments, Extracts; Miscellaneous Foods
+
+### reference tier: Peace Corps Cameroon (1)
+
+- **French Language Pre-Departure Online Training Program** (Peace Corps Cameroon; 2007-05-30) `Peace-Corps-Cameroon-French-Pre-Departure.pdf` [headings, 53 topics, 33 pages]
+  - Peace Corps Cameroon; Introduction; Welcome To Peace Corps Cameroon French Language Pre; Pdot French Program, Page 1 Of 33; Pdot French Program, Page 2 Of 33; Glossary; Pdot French Program, Page 3 Of 33; Lesson 1: Greetings; French English; Pdot French Program, Page 4 Of 33; Pdot French Program, Page 5 Of 33; Lesson 2: Introduction; Pdot French Program, Page 6 Of 33; Pdot French Program, Page 7 Of 33; Lesson 3 : Origin And Marital Status; Pdot French Program, Page 8 Of 33; Pdot French Program, Page 9 Of 33; Lesson 4: Professions; Pdot French Program, Page 10 Of 33; Lesson 5: Leave Taking; Pdot French Program, Page 11 Of 33; Lesson 6: Numbers; French English French English; Pdot French Program, Page 12 Of 33; Pdot French Program, Page 13 Of 33; … 28 more
+
+### reference tier: Peace Corps Romania (1)
+
+- **Survival Romanian Language Lessons — Pre-Departure On-Line Training** (Peace Corps Romania; 2006-12) `Peace-Corps-Romania-Survival-Romanian-2006.pdf` [contents, 6 topics, 13 pages]
+  - Introduction; Lesson 1: The Romanian Alphabet; Lesson 2: Greetings; Lesson 3: Introducing self; Lesson 8: At the restaurant………………………………………………………; Lesson 9: Orientation
+
+### reference tier: Scott, Foresman and Company; Constitution Society adaptation via Nevada DPBH (1)
+
+- **Robert's Rules of Order Revised (1915 version, 1996 Constitution Society adaptation)** (Scott, Foresman and Company; Constitution Society adaptation via Nevada DPBH; 1915) `Roberts-Rules-1915-Constitution-Society.pdf` [outline, 21 topics, 170 pages]
+  - constitution.org
+
+### reference tier: Tandy Rundus, Kansas State University Research and Extension (1)
+
+- **Cooking Basics — Making a Meal From What’s on Hand, MF3534** (Tandy Rundus, Kansas State University Research and Extension; 2020-06) `KState-Cooking-Basics-Meal-from-What-is-on-Hand-MF3534.pdf` [title, 0 topics, 4 pages]
+
+### reference tier: U.S. Centers for Disease Control and Prevention (1)
+
+- **Epilepsy & Disaster Preparedness — Archived CDC Guidance** (U.S. Centers for Disease Control and Prevention; 2023-03-29) `CDC-Epilepsy-Disaster-Preparedness-2023.md` [markdown, 4 topics]
+  - Epilepsy & Disaster Preparedness — Archived CDC Guidance
+
+### reference tier: U.S. Department of Agriculture Agricultural Marketing Service (1)
+
+- **Commodity Specification for Dry Edible Beans, Peas, and Lentils, July 2023** (U.S. Department of Agriculture Agricultural Marketing Service; 2023-07) `USDA-AMS-Commodity-Specification-Dry-Edible-Beans-Peas-Lentils-2023.pdf` [outline, 37 topics, 21 pages]
+  - General; Grade of Beans; Markings, Labels, and Packaging; Universal Product Codes (UPC); Palletization Requirements; Commodity Specifications; Inspection; Failure to Meet Specifications; Exhibits
+
+### reference tier: U.S. Department of Agriculture Food Safety and Inspection Service, Government Publishing Office (1)
+
+- **9 CFR Part 416 — Sanitation** (U.S. Department of Agriculture Food Safety and Inspection Service, Government Publishing Office; 2026-01-01) `USDA-9-CFR-Part-416-Establishment-Sanitation-2026.pdf` [headings, 1 topics, 5 pages]
+  - Critical Control Point
+
+### reference tier: U.S. Department of Energy (1)
+
+- **Whole-House Weatherization** (U.S. Department of Energy; 2025-03-31) `DOE-Whole-House-Weatherization.md` [markdown, 2 topics]
+  - Whole-House Weatherization
+
+### reference tier: U.S. Environmental Protection Agency (3)
+
+- **Protect Your Home’s Water** (U.S. Environmental Protection Agency; 2026-02-26) `EPA-Private-Well-Testing-2026.md` [markdown, 14 topics]
+  - Protect Your Home’s Water
+- **Water Decontamination Frequently Asked Questions for Customers** (U.S. Environmental Protection Agency; 2026-09-21) `EPA-Water-Decontamination-FAQ-for-Customers-2026.md` [markdown, 10 topics]
+  - Water Decontamination Frequently Asked Questions for Customers
+- **Wildfire Smoke — At-Risk Groups** (U.S. Environmental Protection Agency; 2026-06) `EPA-Wildfire-Smoke-At-Risk-2026.pdf` [title, 0 topics, 4 pages]
+
+### reference tier: U.S. Environmental Protection Agency and Medical University of South Carolina cooperative publication (1)
+
+- **Recognition and Management of Pesticide Poisonings, sixth edition, Chapter 3: General Principles** (U.S. Environmental Protection Agency and Medical University of South Carolina cooperative publication; 2013) `EPA-Recognition-Management-Pesticide-Poisonings-6e-Chapter-3.pdf` [headings, 2 topics, 8 pages]
+  - Chapter 3; Gastric Lavage Contraindications2
+
+### reference tier: U.S. Environmental Protection Agency; National Heart, Lung, and Blood Institute (1)
+
+- **Asthma Action Plan** (U.S. Environmental Protection Agency; National Heart, Lung, and Blood Institute; 2020-12) `EPA-Asthma-Action-Plan.pdf` [headings, 9 topics, 2 pages]
+  - Asthma Action Plan; Green Zone; Doing Well; Yellow Zone; Asthma Is Getting Worse; Red Zone; How To Control Things That Make Your Asthma Worse; Allergens; Irritants
+
+### reference tier: U.S. Fire Administration (1)
+
+- **Holiday Safety at Home, A Simple Checklist for Your Family** (U.S. Fire Administration; 2026-11-06) `USFA-Holiday-Fire-Safety-at-Home-Handout.pdf` [title, 0 topics, 2 pages]
+
+### reference tier: U.S. Fire Administration, Federal Emergency Management Agency (7)
+
+- **Hear the Beep Where You Sleep** (U.S. Fire Administration, Federal Emergency Management Agency; 2025-11) `USFA-Hear-the-Beep-Where-You-Sleep.pdf` [title, 0 topics, 1 pages]
+- **High-Rise Apartment and Condominium Fire Safety** (U.S. Fire Administration, Federal Emergency Management Agency; 2020-10) `USFA-High-Rise-Apartment-and-Condominium-Fire-Safety.pdf` [title, 0 topics, 1 pages]
+- **Incendios forestales: Protéjase a sí mismo y a la Comunidad (FA-337S)** (U.S. Fire Administration, Federal Emergency Management Agency; 2020-08) `USFA-Incendios-forestales-Protejase-y-proteja-su-comunidad.pdf` [headings, 3 topics, 2 pages]
+  - School Bus; One Dollar; The United States Of America
+- **Los generadores portátiles y las tormentas de invierno** (U.S. Fire Administration, Federal Emergency Management Agency; 2020-01) `USFA-Los-generadores-portatiles-y-las-tormentas-de-invierno.pdf` [title, 0 topics, 1 pages]
+- **Our Home Fire Escape Plan** (U.S. Fire Administration, Federal Emergency Management Agency; 2020-01) `USFA-Our-Home-Fire-Escape-Plan.pdf` [title, 0 topics, 1 pages]
+- **Seguridad contra el monóxido de carbono** (U.S. Fire Administration, Federal Emergency Management Agency; 2025-12) `USFA-Seguridad-contra-el-monoxido-de-carbono.pdf` [title, 0 topics, 1 pages]
+- **Seguridad contra incendios en el hogar (FA-354S)** (U.S. Fire Administration, Federal Emergency Management Agency; 2020-08) `USFA-Seguridad-contra-incendios-en-el-hogar.pdf` [title, 0 topics, 2 pages]
+
+### reference tier: U.S. Fish and Wildlife Service (1)
+
+- **U.S. Fish and Wildlife Service Manual 241 FW 2 — Firearm Safety Inspection and Professional Repair (§ 2.16)** (U.S. Fish and Wildlife Service; 2026-08-31) `FWS-241-FW-2-Firearm-Safety-Inspection-and-Professional-Repair.md` [markdown, 1 topics]
+  - Firearm safety inspection and professional repair
+
+### reference tier: U.S. Food and Drug Administration (5)
+
+- **Frequently Asked Questions on Soap** (U.S. Food and Drug Administration; 2024-08-20) `FDA-Frequently-Asked-Questions-on-Soap.md` [markdown, 3 topics]
+  - Frequently Asked Questions on Soap
+- **Insulin Pumps — Tips for Using Your Insulin Pump at Home** (U.S. Food and Drug Administration; 2024-10-15) `FDA-Insulin-Pump-Backup-and-Preparedness.md` [markdown, 22 topics]
+  - Insulin Pumps — Tips for Using Your Insulin Pump at Home
+- **Seguridad alimentaria y del agua en caso de apagones eléctricos e inundaciones** (U.S. Food and Drug Administration; 2023-01) `FDA-Seguridad-alimentaria-agua-apagones-inundaciones-2023.pdf` [title, 0 topics, 4 pages]
+- **Selecting and Serving Fresh and Frozen Seafood Safely** (U.S. Food and Drug Administration; 2024-03-05) `FDA-Selecting-Serving-Seafood.md` [markdown, 21 topics]
+  - Selecting and Serving Fresh and Frozen Seafood Safely
+- **Take Care of Your Pets Before Disaster Strikes** (U.S. Food and Drug Administration; 2024-05-22) `FDA-Take-Care-of-Pets-Before-Disaster.md` [markdown, 10 topics]
+  - Take Care of Your Pets Before Disaster Strikes
+
+### reference tier: UK Health Security Agency (3)
+
+- **Communicable Disease Outbreak Management Guidance** (UK Health Security Agency; 2026-07-29) `UKHSA-Communicable-Disease-Outbreak-Management-2026.md` [markdown, 58 topics]
+  - Communicable Disease Outbreak Management Guidance
+- **Rabies post-exposure risk assessment information** (UK Health Security Agency; 2026-11-20) `UKHSA-Rabies-Post-Exposure-Risk-Assessment-2026.md` [markdown, 11 topics]
+  - Rabies post-exposure risk assessment information
+- **What Is Shigella? How Do You Catch It and How Can It Be Avoided?** (UK Health Security Agency; 2026-03-26) `UKHSA-Shigella-Dysentery-2026.md` [markdown, 10 topics]
+  - What Is Shigella? How Do You Catch It and How Can It Be Avoided?
+
+### reference tier: UK Health and Safety Executive (1)
+
+- **Medical examination and assessment of working divers (MA1)** (UK Health and Safety Executive; 2023-06) `HSE-MA1-Working-Diver-Medical-Examination-2023.pdf` [outline, 62 topics, 55 pages]
+  - Introduction; Background; Role of the AMED; Medical assessment process; General medical considerations; Respiratory system; Cardiovascular system; Nervous system; Mental health; Musculoskeletal system; Ear, nose and throat; Vision; Dental health; Endocrine system; Gastrointestinal system; Genitourinary system; Skin; Haematology; Appendix 1 Medical questionnaire for diving at work; Appendix 2 Summary of routine investigations to perform at initial and annual medical examinations; Appendix 3 Diver’s Medical Record; Appendix 4 Cardiac screening tool; References
+
+### reference tier: USDA Agricultural Marketing Service (3)
+
+- **Institutional Meat Purchase Specifications — Fresh Beef, Series 100** (USDA Agricultural Marketing Service; 2014-11) `USDA-AMS-IMPS-100-Fresh-Beef.pdf` [outline, 28 topics, 71 pages]
+  - 3.0 Ordering Data to be Specified by the Purchaser; 5.0 Material Requirements
+- **Institutional Meat Purchase Specifications — Fresh Lamb, Series 200** (USDA Agricultural Marketing Service; 2014-11) `USDA-AMS-IMPS-200-Fresh-Lamb-and-Mutton.pdf` [headings, 5 topics, 46 pages]
+  - Institutional; Meat; Purchase; Specifications; Fresh Lamb
+- **Institutional Meat Purchase Specifications — Fresh Pork, Series 400** (USDA Agricultural Marketing Service; 2014-11) `USDA-AMS-IMPS-400-Fresh-Pork.pdf` [headings, 5 topics, 44 pages]
+  - Fresh Pork; Institutional; Meat; Purchase; Specifications
+
+### reference tier: USDA Agricultural Marketing Service; U.S. Government Publishing Office (1)
+
+- **7 CFR § 58.334, Pasteurization, official CFR page** (USDA Agricultural Marketing Service; U.S. Government Publishing Office; 2026) `USDA-7-CFR-58-334-Pasteurization.pdf` [title, 0 topics, 1 pages]
+
+### reference tier: USDA Agricultural Research Service (1)
+
+- **Storing Vegetables and Fruits in Basements, Cellars, Outbuildings, and Pits, Home and Garden Bulletin 119** (USDA Agricultural Research Service; 1966-12) `USDA-Historic-Root-Cellar-Storage-Bulletin-119-1966.pdf` [headings, 13 topics, 20 pages]
+  - Storing Vegetables; And Fruits; Nt Of Agriculture; Contents; Storing Vegetables And Fruits; Storage Facilities; Keeping The Storage Space Clean; Regulating The Temperature; Maintaining Proper Moisture; Handling Vegetables And Fruits; Caution; Storing Fruits; Follow The Labkl
+
+### reference tier: USDA Food Safety and Inspection Service (2)
+
+- **Industry Guideline for Minimizing the Risk of Shiga Toxin-Producing Escherichia coli (STEC) in Beef (including Veal) Slaughter Operations** (USDA Food Safety and Inspection Service; 2021-07) `USDA-FSIS-Guideline-STEC-Beef-Slaughter-2021.pdf` [outline, 38 topics, 64 pages]
+  - Preface; Why did FSIS develop this guideline?; What regulatory requirements are addressed by this guideline?; How should establishments use this guideline document to incorporate these recommendations into a comprehensive, robust food safety system?; What are the food safety hazards of concern during beef slaughter and where do they originate?; What is the importance of sanitary dressing and process control procedures?; What verification activities related to sanitary dressing should establishments develop?; What are pre-harvest considerations and best practices?; What are mud scores and how can establishments use them to improve their food safety system?; What are best practices during cattle transport, receiving, and holding?; What are the best practices during sticking?; What are best practices during hide removal?; What are best practices during bunging?; What are best practices during weasand rodding?; What are best practices during head removal?; What are best practices during brisket opening?; What are best practices during evisceration?; What are the best practices during head and cheek processing?; What are best practices during carcass splitting?; What are the best practices during chilling?; What are best practices during carcass fabrication?; What are best practices during packaging, product storage, and product transport?; How do antimicrobial intervention treatments fit into the HACCP regulatory framework?; What are critical operating parameters and how do they fit into the establishment’s HACCP system?; Why is it important for establishments to incorporate antimicrobial interventions into their HACCP systems?; … 12 more
+- **Ready-to-Eat Fermented, Salt-Cured, and Dried Products Guideline** (USDA Food Safety and Inspection Service; 2023-05) `USDA-FSIS-RTE-Fermented-Salt-Cured-Dried-Guideline-2023.pdf` [outline, 55 topics, 105 pages]
+  - Preface; How to Effectively Use this Guideline; Background; CASE STUDY: The importance of using critical operational parameters consistent with the scientific support; Overview of Fermented Products; Overview of Salt-Cured Products; Overview of Dried Products; Post-lethality Considerations; References; Appendix 1: Labeling Considerations for Not Ready-to-Eat (NRTE) fermented, salt-cured, and dried products.; Appendix 2: Biological Hazards of Public Health Concern for RTE Shelf-Stable Fermented, Salt-Cured, and Dried Products; Appendix 3: Lethality and Shelf-Stability Targets; Appendix 4: Considerations for Different Types of Scientific Support; Appendix 5: Scientific Support Available for Shelf-Stability; Appendix 6: Critical Operational Parameters for Fermentation; Appendix 7: Fermentation Deviations; Appendix 8: Critical Operational Parameters for a Low-Temperature Heat Step; Appendix 9: Critical Operational Parameters for Salt-Curing and Equalization; Appendix 10: Critical Operational Parameters for Seasoning/Marination of Dried Products; Appendix 11: Critical Operational Parameters for Drying; Appendix 12: Scientific Support Available for Lethality in Dry and Semi-Dry Fermented Sausages; Appendix 13. Scientific Support Available for Lethality in Salt-Cured Products; Appendix 14: Scientific Support Available for Lethality in Dried Products; Appendix 15: Designing Challenge Studies for Fermented, Salt-Cured, and Dried Products; Appendix 16: Glossary
+
+### reference tier: USDA Natural Resources Conservation Service (1)
+
+- **Conservation Practices for Soil Health in Urban and Small-Scale Agriculture, TN 470-04** (USDA Natural Resources Conservation Service; 2024-05) `USDA-NRCS-TN470-04-Urban-Soil-Health-2024.pdf` [outline, 27 topics, 24 pages]
+  - Acknowledgments; Table of Contents; Introduction; Conservation Practices for Improving Soil Health in Urban and; Small-Scale Agriculture; Applying soil health conservation practices to unique scenarios in urban and small-scale agriculture; Additional Resources; Urban Soil Management for Climate Resilience: A Guide for Adopting Best Practices from TreePeople and ARLAReferences
+
+### reference tier: University of Georgia Cooperative Extension (1)
+
+- **Emergency Preparedness: Long-Term Food Storage for Disasters (Circular 1310)** (University of Georgia Cooperative Extension; 2024-10-02) `UGA-Extension-Emergency-Long-Term-Food-Storage-2024.md` [markdown, 25 topics]
+  - Emergency Preparedness: Long-Term Food Storage for Disasters
+
+### reference tier: Van Antwerp, Bragg & Co.; University of California Libraries scan via Internet Archive (1)
+
+- **Ray's Arithmetic, Third Book: Practical Arithmetic, by Induction and Analysis** (Van Antwerp, Bragg & Co.; University of California Libraries scan via Internet Archive; 1885) `Rays-Practical-Arithmetic-1885.pdf` [headings, 39 topics, 346 pages]
+  - Uc-Nrlf; Library; Ray'S Arithmetic, Third Book; Practical; Arithmetic,; Cincinnati: New York:; Examples In Numeeation,; Notation And Numeration 17; Eule; Rule; Operation; Operation,; Federal Or United States Money,; Circular,; Separate Into; What Are The Several Divisors; What Is The Greatest Common Divisor; What Is The Greatest Common Divisor Op; Find The Greatest Common Divisor Op; Find The Least Common Multiple Op; Reduce To Their Lowest Terms,; Express Ix Its Simplest Form,; Reduce To Whole Or Mixed Numbers,; Reduce To Improper Fractions,; Reduce To Their Least Common Denominators,; … 14 more
+
+### reference tier: Wisconsin Department of Agriculture, Trade and Consumer Protection, Division of Food and Recreational Safety (1)
+
+- **Buttermaker Exam Study Guide, DRY-GUD-009 revision 1.0** (Wisconsin Department of Agriculture, Trade and Consumer Protection, Division of Food and Recreational Safety; 2021-11-27) `WI-DATCP-Buttermaker-License-Exam-Study-Guide.pdf` [headings, 3 topics, 9 pages]
+  - Qualifications; Examination; Exam Study Material
+
+### reference tier: World Health Organization (7)
+
+- **Doing What Matters in Times of Stress: An Illustrated Guide** (World Health Organization; 2020-04-29) `WHO-Doing-What-Matters-in-Times-of-Stress-2020.pdf` [contents, 12 topics, 132 pages]
+  - Preface; Acknowledgements; Section 1: GROUNDING; Section 2: UNHOOKING; Section 3: ACTING ON YOUR VALUES; Section 4: BEING KIND; Section 5: MAKING ROOM; Tool 1: GROUNDING; Tool 2: UNHOOKING; Tool 3: ACTING ON YOUR VALUES; Tool 4: BEING KIND; Tool 5: MAKING ROOM
+- **Guideline on management of pneumonia and diarrhoea in children up to 10 years of age** (World Health Organization; 2024-12-31) `WHO-Guideline-Management-Pneumonia-and-Diarrhoea-in-Children-9789240103412.pdf` [headings, 4 topics, 80 pages]
+  - Who Sg 3; Who Sg; Important; Critical
+- **Assessment tool on infection prevention and control minimum requirements for tertiary health care facilities** (World Health Organization; 2023) `WHO-IPC-Tertiary-Facilities-Assessment-2023.pdf` [title, 0 topics, 9 pages]
+- **Sanitary inspection package (drinking-water): dug well with a hand pump** (World Health Organization; 2024-02-15) `WHO-Sanitary-Inspection-Dug-Well-with-Handpump.pdf` [outline, 3 topics, 14 pages]
+  - Sanitary inspection form; Technical fact sheet; Management advice sheet
+- **Sanitary inspection package (drinking-water): rainwater collection and storage** (World Health Organization; 2024-02-15) `WHO-Sanitary-Inspection-Rainwater-Collection-and-Storage.pdf` [outline, 3 topics, 17 pages]
+  - Sanitary inspection form; Technical fact sheet; Management advice sheet
+- **Standard precautions for the prevention and control of infections: aide-memoire** (World Health Organization; 2022-06-20) `WHO-Standard-Precautions-Aide-Memoire-2022.pdf` [title, 0 topics, 5 pages]
+- **WASH and IPC for Infectious Diarrhoea in Health-Care Settings — A Summary** (World Health Organization; 2025-02-18) `WHO-WASH-IPC-Infectious-Diarrhoea-Summary.pdf` [headings, 11 topics, 1 pages]
+  - Before; Touching; A Patient 4 After; A Patient; Touching Patient; Surroundings; Clean/Aseptic; Procedure; Risk; Fluid Exposur; Ter Body
+
+### reference tier: World Health Organization and UNICEF (1)
+
+- **Guidelines on hand hygiene in community settings, executive summary** (World Health Organization and UNICEF; 2025) `WHO-UNICEF-Community-Hand-Hygiene-Executive-Summary-2025.pdf` [title, 0 topics, 4 pages]
+
+## ZIM collections
+
+Every article title is listed in `files/zim-titles/<zim>.txt` on the PC (not in git: large); counts and checksums here.
+
+| Collection | File | Articles listed | Description |
+|---|---|---|---|
+| Appropedia | `appropedia_en_all_maxi_2026-02.zim` | 22,321 | Shared knowledge to build rich, sustainable lives |
+| Cooking Q&A (Seasoned Advice) | `cooking.stackexchange.com_en_all_2026-10.zim` | 58,570 | Stack Exchange Q&A for professional and amateur cooking chefs |
+| Home Improvement Q&A | `diy.stackexchange.com_en_all_2026-10.zim` | 161,647 | Stack Exchange Q&A for contractors and serious DIYers |
+| energypedia | `energypedia_en_all_nopic_2026-06.zim` | 10,099 | Knowledge exchange on renewable energy and energy access |
+| Gardening & Landscaping Q&A | `gardening.stackexchange.com_en_all_2026-10.zim` | 33,751 | Stack Exchange Q&A for gardeners and landscapers |
+| Amateur Radio Q&A | `ham.stackexchange.com_en_all_2026-10.zim` | 10,022 | Stack Exchange Q&A for amateur radio enthusiasts |
+| iFixit in English | `ifixit_en_all_2025-12.zim` | 236,044 | iFixit is a global community of people helping each other repair things. Let's … |
+| Military Medicine | `irp.fas.org_en_military-medicine_2026-10.zim` | 26 | Doctrinal and Instructional manuals |
+| Motor Vehicle Mechanics | `mechanics.stackexchange.com_en_all_2026-10.zim` | 56,527 | Stack Exchange Q&A for mechanics and owners of cars, trucks, and motorcycles |
+| MedlinePlus | `medlineplus.gov_en_all_2025-01.zim` | 16,969 | Trusted Health Information for You |
+| NHS' Medicines A to Z | `nhs.uk_en_medicines_2026-09b.zim` | 1,347 | How medicines work, how and when to take them |
+| The Great Outdoors Q&A | `outdoors.stackexchange.com_en_all_2026-10.zim` | 13,641 | Stack Exchange Q&A for everything being outdoors enjoying nature and wilderness |
+| Sustainable Living Q&A | `sustainability.stackexchange.com_en_all_2026-10.zim` | 5,029 | Stack Exchange Q&A for folks dedicated to not depleting available resources |
+| WikiMed Medical Encyclopedia | `wikipedia_en_medicine_nopic_2026-10.zim` | 104,217 | The largest medical encyclopedia, from Wikipedia |
+| Wikivoyage | `wikivoyage_en_all_maxi_2026-09.zim` | 39,180 | The collaborative travel guide |
+| Wiktionary | `wiktionary_en_all_nopic_2026-11.zim` | 12,309,443 (dictionary, not listed) | The largest dictionary on the web. |
+| Woodworking Q&A | `woodworking.stackexchange.com_en_all_2026-10.zim` | 8,976 | Stack Exchange Q&A for professional and amateur woodworkers |
+| Travelers' Health | `wwwnc.cdc.gov_en_all_2024-11.zim` | 804 | Advice from the Center for Disease Control and Prevention |
+| Post Disaster Resource Library | `zimgit-post-disaster_en_2024-05.zim` | 110 | A collection of post-disaster resources. |
+
+Sample titles per collection (evenly spaced, for orientation):
+
+- `appropedia_en_all_maxi_2026-02.zim`: 1.8 Ford indirect injection with Bosch rotary pump; Athena Soldering; Cloth rags/fa; Durability classes of wood/ja; Figure eight knot; Herb garden/ko; Leaf Press for Leaf Protein Concentrate; NREMT Paramedic Skillset/Subdermal Medication Administration; PanStamp/fr; Rain gardens; SMD/Tissues/Bone; Tolocar/bs
+- `cooking.stackexchange.com_en_all_2026-10.zim`: "1 cup, drained" - does that mean measure before or after draining?; Cream based substitute for milk; How did replacing flour in muffins go so wrong?; Ideal temperature and stabilizer for chewy ice cream?; questions/tagged/bulk-cooking_page=2; Soaking liver in milk: in or out of the fridge?; User Caro; User Gregory; User Loren Pechtel; User Recep; User user22588; What is the best way to thicken the liquid in this recipe?
+- `diy.stackexchange.com_en_all_2026-10.zim`: "3-in-1" kits for maytag refrigerator; Catchment tank Grundfos jet pump won't shut off; Help deciphering rafter span table from International Residential Code; How should I wire this White-Rodgers fan and limit control? What about the thermostat?; Is there a way to use timer switchers and dimmers that were designed for incandescent bulbs with LED bulbs?; questions/tagged/drainage_page=37; Securing house numbers to stucco; User Brandon Clare; User HullBreaker; User Misto; User tgal; What does "8(3)A" mean on a relay spec sheet?
+- `energypedia_en_all_nopic_2026-06.zim`: "Lessons from the Field" in the Philippines; Chisomo (Cookstove DB) 3; Energy Access Specialist; Expression of Interest: Communications Services for Beyond the Grid Fund for Africa and Modern Cooking Facility for Africa; Hohenheim Milk Cooling System - Implementation in Kenya; Mavonde (FUNAE); Opportunity - Call for Papers: COVID-19 and Climate Change; Program Manager –Results Based Financing and Clean Cooking; PT-Projecto de reforço e extensão da rede nacional de transporte de energia eléctrica-Electricidade de Moçambique.pdf; Publication - Invention of Discrete Power Converter (DPC) as paradigm shift in the converting of mechanical energy powered by gravity.; Renewable Energy in Kenya (GIZ) - NDC + Climate Finance; SunChill: Solar Cooling for Horticultural Preservation
+- `gardening.stackexchange.com_en_all_2026-10.zim`: "Composting" Temperature(s); Cymbidium orchid - black spots on the leaves; How can I tell if my apples are ready to harvest?; Is it possible to calculate how much Oxygen plants release indoors; Pretty little flower but identity unknown, any ideas?; questions/tagged/weed-control_page=9; User AudioQuestionGuy; User Ginger; User Marty Seiler; User Some Free Mason; What are these bulbs and how do I get rid of them?; What plants are these dwarf coniferes? How can I improve my case?
+- `ham.stackexchange.com_en_all_2026-10.zim`: ";" in morse "-.-.-" or "-.-.-."?; Conductive boom vs non conductive boom: what's the difference on a Yagi?; Highest Voted 'germany' Questions; How To Join Packet Radio BBS; Motorola Microphones; questions/tagged/rtl-sdr_page=4; Understanding how quadrature heterodyning captures information from negative frequencies; User Dominick Pastore; User KB1CHU; User Pierre Polovodov; User user33316; What is homebrew?
+- `ifixit_en_all_2025-12.zim`: "Jump-Starting" a Dead MacBook Battery by Resetting the SMC; ASUS TUF Gaming F15 FX507; chuck11940; Donald Carroll; Georgi Ikonomov; Iain McIntyre; JP Lizaola; Logitech G502 Lightspeed; MOlson94; Philips Phone CD295; Samsung Galaxy Watch4 Battery Replacement; theParadox42
+- `irp.fas.org_en_military-medicine_2026-10.zim`: irp.fas.org/doddir/milmed/bandage.pdf; irp.fas.org/doddir/milmed/corpsman-pt1.pdf; irp.fas.org/doddir/milmed/corpsman-pt3.pdf; irp.fas.org/doddir/milmed/dosimetry.pdf; irp.fas.org/doddir/milmed/family.pdf; irp.fas.org/doddir/milmed/malaria.pdf; irp.fas.org/doddir/milmed/preventive.pdf; irp.fas.org/doddir/milmed/rhpm.pdf; irp.fas.org/doddir/milmed/sfhandbook-pt1.pdf; irp.fas.org/doddir/milmed/sfhandbook-pt3.pdf; irp.fas.org/doddir/milmed/ships.pdf; irp.fas.org/doddir/milmed/sterile.pdf
+- `mechanics.stackexchange.com_en_all_2026-10.zim`: "007 astra 1.6 vvt how does the inlet manifold vacuum flaps work and the point of them?; bearing noise soon after tire replacement?; Does the negative ground amperage rating matter?; How do I remove a destroyed lug nut?; Milky Motorcycle Engine Oil; questions/tagged/gears_page=4; SRS warning light; User Capri Brown; User I muje; User Michael Ball; User Simon Hayter; users_page=23
+- `medlineplus.gov_en_all_2025-01.zim`: 10 ways to cut 500 calories a day: MedlinePlus Medical Encyclopedia; Bernard-Soulier syndrome: MedlinePlus Genetics; Cod Liver Oil: MedlinePlus Supplements; EIF2B2 gene: MedlinePlus Genetics; GUCY2D gene: MedlinePlus Genetics; Joint aspiration: MedlinePlus Medical Encyclopedia Image; medlineplus.gov/download/genetics/condition/critical-congenital-heart-disease.pdf; medlineplus.gov/download/genetics/gene/ext1.pdf; MedlinePlus: Wild Rice with Salmon Stew; Partial thromboplastin time (PTT): MedlinePlus Medical Encyclopedia; RP2 gene: MedlinePlus Genetics; Tetanus: MedlinePlus
+- `nhs.uk_en_medicines_2026-09b.zim`: About acrivastine - NHS; About olanzapine - NHS; Clobetasone: steroid for skin conditions - NHS; Common questions about metoprolol - NHS; How and when to take amitriptyline for depression - NHS; How and when to take valproic acid - NHS; Orlistat: a medicine to treat obesity - NHS; Pregnancy, breastfeeding and fertility while taking pseudoephedrine - NHS; Side effects of co-dydramol - NHS; Sitagliptin: medicine to treat type 2 diabetes - NHS; Taking rapid-acting insulin with other medicines and herbal supplements - NHS; Who can and cannot take diphenhydramine - NHS
+- `outdoors.stackexchange.com_en_all_2026-10.zim`: "Don’t step on anything you can step over." - What does this mean?; Does Life Paint effect waterproofing?; How can my neighbor encourage chipmunks to move away from her front-yard flower garden?; If in a survival situation, how can one preserve a hide of an animal with a minimum amount of tools and skill?; questions/tagged/climbing_page=18; Tags; User Christopher Richardson; User Headcrab; User Matt Hanson; User Salman sadiq; User Vickijjune; What is the smallest owl in the world, and where can I see one?
+- `sustainability.stackexchange.com_en_all_2026-10.zim`: (Non-compost) uses for egg-shells?; Does adding essential oil to a wash waste detergent?; How can I cultivate mycelium for food and fertilizer in my apartment?; I've read that black locust is poisonous to sheep, so will installing black locust poles poison sheep also?; questions/tagged/agriculture_page=2; Shading percentage to cause hot spots; User Buttercup; User ginjaemocoes; User lyschoening; User Recycler; User user366; What is the average CO2 emission for a human while debating?
+- `wikipedia_en_medicine_nopic_2026-10.zim`: "Aquifex aeolicus"; Armored ambulance; Brettanomyces; COVID-19 pandemic in Luxembourg; Epidemiology of Bloom syndrome the United States of America; Halomonas nitroreducens; Junk sleep; Mental illness in the United States; Open book pelvic fractures; Prince Hamza Hospital; Shared oocyte programme; Thoracic spinal nerve 11
+- `wikivoyage_en_all_maxi_2026-09.zim`: 's-Hertogenbosch; Bellver de Cerdanya; Charlevoix (Michigan); Durmitor National Park; Gruyères; Kajen; Locust Grove; MRZ; Parc de la Serralada Litoral; RVY; Squamish; Uppsala
+- `woodworking.stackexchange.com_en_all_2026-10.zim`: "Annealing" wood?; Didn't let wood dry between coats of stain & poly. How to correct?; How can I apply finish/seal inside a narrow crack in walnut slab?; How to plane the end of a through tenon without damaging surrounding area?; Painting dark MDF Cabinet White; questions_page=88; User Amy Brown; User Doov; User Joshua; User P.S.; User Tina Loopu; What are these profiled wooden objects with brass end caps?
+- `wwwnc.cdc.gov_en_all_2024-11.zim`: A Strain of Multidrug-Resistant Salmonella Newport in Mexico - Level 1 - Level 1 - Practice Usual Precautions - Travel Health Notices | Travelers; Belize - Traveler view | Travelers; Cholera Information for Health Care Professionals | Travelers; Dominican Republic | CDC Yellow Book 2024; Greece - Traveler view | Travelers; Italy, including Holy See and Vatican City - Traveler view - Packing List; Malta - Traveler view | Travelers; Niue (New Zealand) - Traveler view - Packing List; Puerto Rico (U.S.) - Traveler view | Travelers; Senegal - Traveler view - Packing List; Tajikistan - Traveler view | Travelers; Tuvalu - Traveler view | Travelers
+- `zimgit-post-disaster_en_2024-05.zim`: files/Emergency Preparedness (1).pdf; files/Emergency Preparedness (2).pdf; files/First Aid and Medicine (10).pdf; files/First Aid and Medicine (8).pdf; files/Food Preparation (16).pdf; files/Food Preparation (25).pdf; files/Foraging (11).pdf; files/Hunting Trapping (1).pdf; files/Hunting Trapping (6).pdf; files/Knots (4).pdf; files/Nuclear Threats (4).pdf; files/Traditional Ways (6).pdf
+
+## PDFs inside ZIM collections
+
+Two collections are PDF libraries. Each PDF was extracted to `files/zim-pdfs/` and indexed like a kit document (title from its metadata or first page). Top-level topics shown.
+
+### appropedia_en_all_maxi_2026-02 (128 PDFs)
+
+- **2D TAMANO REAL** `_assets_/aaa15621175daed65f443f324d059833/2D_TAMANO_REAL.pdf` [title, 0 topics, 1 pages]
+- **2SKILLS LAB AIRWAY MANAGMENT- 12-16-2020** `_assets_/aaa15621175daed65f443f324d059833/AIRWAY_MANAGMENT-12-16-2020.pdf` [headings, 10 topics, 3 pages]
+  - Foothill College Ems Programs; Airway Management; Skills Lab; Airway Management Page: 1 Of 3; Performance Objective; Conditions; Equipment; Standards; Airway Management Page: 2 Of 3; Airway Management Page: 3 Of 3
+- **3DPrintingTorqueWrench** `_assets_/aaa15621175daed65f443f324d059833/Torquewrench_proposal_jorden.pdf` [title, 0 topics, 9 pages]
+- **Advanced Tourniquet Simulator - Step by Step.docx** `_assets_/aaa15621175daed65f443f324d059833/Building_manual_of_the_Advanced_Version_of_the_CrashSavers_DIY_Tourniquet_Simulator_-_English_version.pdf` [headings, 1 topics, 41 pages]
+  - Esp-Wroom-32
+- **ALL-SAFE Laparoscopic Box Trainer** `_assets_/aaa15621175daed65f443f324d059833/Laparoscopic_Box_Trainer_Instructions_11.6.pdf` [headings, 1 topics, 12 pages]
+  - All-Safe
+- **ALL-SAFE Meckel's Diverticulum Simulation** `_assets_/aaa15621175daed65f443f324d059833/Meckel's_build_instructions.pdf` [headings, 1 topics, 9 pages]
+  - All-Safe
+- **ALL-SAFE Penetrating Trauma Simulation** `_assets_/aaa15621175daed65f443f324d059833/Trauma_build_instructions.pdf` [headings, 1 topics, 11 pages]
+  - All-Safe
+- **ALL-SAFE Trocar Placement** `_assets_/aaa15621175daed65f443f324d059833/ALL-SAFE_Trocar_Placement_Simulation_Build_Instructions.pdf` [headings, 1 topics, 20 pages]
+  - All-Safe
+- **Appendicitis - Pre-Test 1. Which of the following is the most common cause of appendicitis?** `_assets_/aaa15621175daed65f443f324d059833/Appendicitis_Pre_Test.pdf` [title, 0 topics, 2 pages]
+- **ApproLogo20110406.ai** `_assets_/aaa15621175daed65f443f324d059833/Appropedia_Banner.pdf` [title, 0 topics, 1 pages]
+- **Appropedia_leaflet.pdf** `_assets_/aaa15621175daed65f443f324d059833/Appropedia_leaflet.pdf` [title, 0 topics, 2 pages]
+- **CCAT_Greywater_Marsh_Plan-1-.pdf** `_assets_/aaa15621175daed65f443f324d059833/CCAT_Greywater_Marsh_Plan-1-.pdf` [title, 0 topics, 1 pages]
+- **Cajones.pdf** `_assets_/aaa15621175daed65f443f324d059833/Cajones.pdf` [title, 0 topics, 1 pages]
+- **Caras_del_cubo.pdf** `_assets_/aaa15621175daed65f443f324d059833/Caras_del_cubo.pdf` [title, 0 topics, 1 pages]
+- **Conserv4.pdf** `_assets_/aaa15621175daed65f443f324d059833/Conserv4.pdf` [title, 0 topics, 2 pages]
+- **ContinuingNotes.pdf** `_assets_/aaa15621175daed65f443f324d059833/ContinuingNotes.pdf` [title, 0 topics, 2 pages]
+- **Cubito.pdf** `_assets_/aaa15621175daed65f443f324d059833/Cubito.pdf` [title, 0 topics, 1 pages]
+- **Diamond_2005_Ch9_Japan.pdf** `_assets_/aaa15621175daed65f443f324d059833/Diamond_2005_Ch9_Japan.pdf` [title, 0 topics, 9 pages]
+- **Mesa_final_2.pdf** `_assets_/aaa15621175daed65f443f324d059833/Mesa_final_2.pdf` [title, 0 topics, 1 pages]
+- **Patas_laterales.pdf** `_assets_/aaa15621175daed65f443f324d059833/Patas_laterales.pdf` [title, 0 topics, 1 pages]
+- **SquirrelWorks_SoE_Coasters_2025.pdf** `_assets_/aaa15621175daed65f443f324d059833/SquirrelWorks_SoE_Coasters_2025.pdf` [title, 0 topics, 1 pages]
+- **Superficie.pdf** `_assets_/aaa15621175daed65f443f324d059833/Superficie.pdf` [title, 0 topics, 1 pages]
+- **Visual_markers_ap.pdf** `_assets_/aaa15621175daed65f443f324d059833/Visual_markers_ap.pdf` [title, 0 topics, 1 pages]
+- **Budget on a per student basis for Jessica, Illac, Anita, and El** `_assets_/aaa15621175daed65f443f324d059833/02.03.06_WSCSD_Budget.pdf` [title, 0 topics, 1 pages]
+- **Build Instructions ALL-SAFE** `_assets_/aaa15621175daed65f443f324d059833/ALL-SAFE_Ectopic_Pregnancy_Simulation_11.6.pdf` [headings, 1 topics, 5 pages]
+  - All-Safe
+- **Build Instructions ALL-SAFE** `_assets_/aaa15621175daed65f443f324d059833/Appy_Sim_Instructions.pdf` [headings, 1 topics, 5 pages]
+  - All-Safe
+- **By Misty Lyster How to make a cold closet** `_assets_/aaa15621175daed65f443f324d059833/Conserv3.pdf` [title, 0 topics, 3 pages]
+- **Calculation of Emission Reduction with improved Stoves, Thermos-Technology and Solar Cookers 11/27/2015 (11.04.2015) Dr.-Ing. Dieter Seifert, Neuoetti** `_assets_/aaa15621175daed65f443f324d059833/Firewood_Consumption_and_CO2_Saving_-_Dieter_Seifert_2015.pdf` [headings, 1 topics, 1 pages]
+  - A1 B1 C1 C2
+- **Cassava Dough Recipe Ingredients** `_assets_/aaa15621175daed65f443f324d059833/Cassava_dough_recipe.pdf` [title, 0 topics, 1 pages]
+- **CCAT Roof Design and Construction Guide** `_assets_/aaa15621175daed65f443f324d059833/ENGR305_CCAT_room_construction_guide.pdf` [contents, 20 topics, 13 pages]
+  - PROJECT OVERVIEW; ABSTRACT; PROJECT; CURRENT SCENARIO; PROPOSED SOLUTION; ROOF DESIGN; BUDGET/MATERIALS; PROTOTYPES; PROTOTYPE 1; PROTOTYPE 2; SUGGESTED CONSTRUCTION; SITE NOTES AND PREPARATIONS; PREPPING/ DECONSTRUCTION OF SITE; CONSTRUCTION; HOW TO BUILD A ROOF BASED ON THE DESIGN; ADDITIONS; PHOTO EXAMPLES; CONCERNS AND POTENTIAL ISSUES; NEXT STEPS; BIBLIOGRAPHY
+- **Clay-based technologies** `_assets_/aaa15621175daed65f443f324d059833/ClayTech.pdf` [headings, 2 topics, 32 pages]
+  - Technologies; Clay Based
+- **Colby, Tori Engr 111** `_assets_/aaa15621175daed65f443f324d059833/Conserv2.pdf` [title, 0 topics, 2 pages]
+- **Composite Stand-Up Paddleboard** `_assets_/aaa15621175daed65f443f324d059833/BoardSport_Technologies_SUP_Final_Presensation.pdf` [title, 0 topics, 21 pages]
+- **Ectopic Pregnancy - Pre-Test 1. Which of the following patient criteria would require surgical management over medical** `_assets_/aaa15621175daed65f443f324d059833/Ectopic_Pregnancy_Pre_Test.pdf` [title, 0 topics, 2 pages]
+- **Engineering 308 Semester Project: CCAT Net Zero Energy (NZE) Planning Project** `_assets_/aaa15621175daed65f443f324d059833/CCAT_NZE_E308_F14.pdf` [headings, 2 topics, 21 pages]
+  - Low End Solutions; High End Solutions
+- **Environment, Development and Sustainability** `_assets_/372a65b15168a7b6f124cb32a44743c6.pdf` [outline, 8 topics, 9 pages]
+  - The case for open source appropriate technology
+- **Environment, Development and Sustainability** `_assets_/aaa15621175daed65f443f324d059833/2012_case_for_OSAT.pdf` [outline, 8 topics, 9 pages]
+  - The case for open source appropriate technology
+- **Ethanol-based hand sanitizer** `_assets_/aaa15621175daed65f443f324d059833/Mindmap_-_Ethanol-based_hand_sanitizer_-_2.pdf` [title, 0 topics, 1 pages]
+- **Ethanol-based hand sanitizer** `_assets_/aaa15621175daed65f443f324d059833/Mindmap_-_Ethanol-based_hand_sanitizer_-_3.pdf` [title, 0 topics, 1 pages]
+- **Ethanol-based hand sanitizer** `_assets_/aaa15621175daed65f443f324d059833/Mindmape_-_Ethanol-based_hand_sanitizer_-_1.pdf` [title, 0 topics, 1 pages]
+- **FUENTE NUEVA WASTE AUDIT** `_assets_/aaa15621175daed65f443f324d059833/Fuente_Nueve_Waste_Audit_FINAL.pdf` [headings, 4 topics, 28 pages]
+  - Fuente Nueva Waste Audit; Fuente Nueva; Waste Audit; Grade Eei Standards
+- **game_new** `_assets_/aaa15621175daed65f443f324d059833/(HMDK)_cards_individual_01.pdf` [headings, 48 topics, 46 pages]
+  - Hmdk; Hmdk Hmdk; Home-Made Disaster Kit; Brace Yourselves For; Emergencies And Disasters; Scenario: Flooding; Scenario: Fire; Scenario: Earthquake; How To Play; Broom; Towel; Hose; Bucket; Extinguisher; Rope; Burn Cream; Home-Made Disaster Kit Home-Made Disaster Kit; Adhesive Bandages; Jacket; Sand; Water Barrel; Pickaxe; Shovel; Megaphone; Cellphone; … 23 more
+- **Guatemala: Micro-Hydro Energy for Post War Rehabilitation** `_assets_/aaa15621175daed65f443f324d059833/USAIDGuatemala.pdf` [title, 0 topics, 2 pages]
+- **H13 Instruction PDF v 2** `_assets_/aaa15621175daed65f443f324d059833/H13_Instruction.pdf` [title, 0 topics, 1 pages]
+- **Hemostatic Foley Simulator - Step by step.docx** `_assets_/aaa15621175daed65f443f324d059833/Hemostatic_Foley_Simulator_-_Step_by_step.pdf` [title, 0 topics, 19 pages]
+- **Hexayurt One Pager.graffle** `_assets_/aaa15621175daed65f443f324d059833/Hexayurt_One_Pager.pdf` [title, 0 topics, 1 pages]
+- **Hexayurt Shelter System** `_assets_/aaa15621175daed65f443f324d059833/Hexayurt_pentagon_presentation.pdf` [headings, 1 topics, 21 pages]
+  - Strong Angel Iii
+- **Instructions for Device Construction** `_assets_/aaa15621175daed65f443f324d059833/CC_ConstructionInstructions.pdf` [title, 0 topics, 11 pages]
+- **Intertie.xls** `_assets_/aaa15621175daed65f443f324d059833/TiendaHernandezIntertieFeasibility.pdf` [title, 0 topics, 2 pages]
+- **JasonPatrickReidACAD.pdf** `_assets_/aaa15621175daed65f443f324d059833/JasonPatrickReidACAD_(3).pdf` [title, 0 topics, 1 pages]
+- **Kr2CHELGRUNDaFEN (CERANIC STOVES)** `_assets_/aaa15621175daed65f443f324d059833/Grundof.pdf` [headings, 3 topics, 17 pages]
+  - A Guide For The Practitioner; Index; Ippt)
+- **La Yuca Rainwater Catchment 2012 ENGR 498: Directed Design** `_assets_/aaa15621175daed65f443f324d059833/Dominicana2012N_(reduced_size).pdf` [outline, 38 topics, 58 pages]
+  - List of Figures; List of Tables; Introduction; Basis of Design; Regulatory Requirements; 2011 Design; Development of Preliminary Alternatives; Description of Selected Alternative; Service Learning Analysis; Detailed Analysis of Selected Alternative; Conclusions; Bibliography
+- **Laparoscopic Box Trainer Segmented full size template** `_assets_/aaa15621175daed65f443f324d059833/A4_template.pdf` [title, 0 topics, 21 pages]
+- **Laparoscopic Box Trainer Segmented full size template** `_assets_/aaa15621175daed65f443f324d059833/US_letter_template.pdf` [title, 0 topics, 21 pages]
+- **Laparoscopic Box Trainer Template for measurement reference** `_assets_/aaa15621175daed65f443f324d059833/Measurement_Templates.pdf` [title, 0 topics, 7 pages]
+- **Life Support Humboldt State University, ENGR 215, Fall 2013** `_assets_/aaa15621175daed65f443f324d059833/LifeSupportPoster.pdf` [title, 0 topics, 1 pages]
+- **Life Support Team Food On Deck LIFE SUPPORT** `_assets_/aaa15621175daed65f443f324d059833/LifeSupport.pdf` [outline, 132 topics, 79 pages]
+  - 1 Problem Formulation; 2 Problem Analysis and Literature Review; 3 Search for Alternative Solutions; 4 Decision Phase; 5 Specification of Solution; Appendix A: References; Appendix B: CFR Regulations; Appendix C: Plant Requirements; Appendix D: Brainstorming; Appendix E: Planting Schedule; Appendix F: Materials, Replication, and Maintenance
+- **MASTER_Open_Source_Strawbale_withVERSIONS_OCT_12_2007 Model (1)** `_assets_/aaa15621175daed65f443f324d059833/Open-Source_Straw-Bale_House_OAN_(1).pdf` [outline, 14 topics, 14 pages]
+  - 01.pdf; 02.pdf; 03.pdf; 04.pdf; 05.pdf; 06.pdf; 07.pdf; 08.pdf; 09.pdf; 10.pdf; 11.pdf; 12.pdf; 13.pdf; E1.pdf
+- **mcpTrampuz** `_assets_/aaa15621175daed65f443f324d059833/Hand_hygiene_-_A_frequently_missed_lifesaving_opportunity_during_patient_care.pdf` [headings, 9 topics, 8 pages]
+  - Microbial Skin Flora; Two Basic Concepts Of Hand Hygiene; Urgent Need For Improving Hand Hygiene In; The Health Care Setting; Indications For Hand Hygiene And Gloving; Replacing Hand Washing With The Alcohol; Hand-Rub Procedure; Conclusion; References
+- **Meckel’s Diverticulum - Pre-Test 1. What percent of lesions resulting in gastrointestinal bleeding can be identified by performing** `_assets_/aaa15621175daed65f443f324d059833/Meckel's_Diverticulum_Pre_Test.pdf` [title, 0 topics, 2 pages]
+- **Methanol_2001-04-01.DOC** `_assets_/aaa15621175daed65f443f324d059833/MethanolMSDS.pdf` [headings, 4 topics, 8 pages]
+  - Emergency Telephone Number; Emergency Overview; Potential Health Effects; Sara Title Iii:
+- **Microsoft PowerPoint - Open Appendectomy PowerPoint 8-1-21** `_assets_/aaa15621175daed65f443f324d059833/Case_Presentation.pdf` [headings, 1 topics, 15 pages]
+  - Heent
+- **Microsoft Word - Assistance Project for Morrito.doc** `_assets_/aaa15621175daed65f443f324d059833/Assistance_Project_for_Morrito.pdf` [title, 0 topics, 9 pages]
+- **Microsoft Word - Document3** `_assets_/aaa15621175daed65f443f324d059833/Part_5_Configure_Aurora_Monitor_Settings.pdf` [title, 0 topics, 7 pages]
+- **Microsoft Word - FallSeniorDesignReport.docx** `_assets_/aaa15621175daed65f443f324d059833/FallSeniorDesignReport.pdf` [headings, 10 topics, 24 pages]
+  - Acknowledgements; Introduction; Design Problem Analysis; Design Decisions; Work-Plan Status; References; Appendix A; Appendix B; Appendix C; Appendix D
+- **Microsoft Word - FCSManual.doc** `_assets_/aaa15621175daed65f443f324d059833/FCSManual.pdf` [title, 0 topics, 20 pages]
+- **Microsoft Word - Maintenance Schedule - Blank.doc** `_assets_/aaa15621175daed65f443f324d059833/CoopatronMaintenanceSchedule5000.pdf` [title, 0 topics, 1 pages]
+- **Microsoft Word - min_06_03_21.doc** `_assets_/aaa15621175daed65f443f324d059833/Min_06_03_21.pdf` [title, 0 topics, 1 pages]
+- **Microsoft Word - min_09_22_05.doc** `_assets_/aaa15621175daed65f443f324d059833/Min_09_22_05.pdf` [title, 0 topics, 1 pages]
+- **Microsoft Word - p062v1_2__2_** `_assets_/aaa15621175daed65f443f324d059833/PRELIMINARY_REVIEW_OF_GEOTHERMAL_SOLAR_ASSISTED_HEAT_PUMPS.pdf` [headings, 9 topics, 10 pages]
+  - Preliminary Review Of Geothermal Solar Assisted Heat Pumps; Abstract; Introduction; Heat Pump Technology; Ground-Source Heat Pumps; Solar Assisted Heat Pumps; Conclusion; Acknowledgements; References
+- **Microsoft Word - Process to make Nadi filter at any where for the a** `_assets_/aaa15621175daed65f443f324d059833/Process_for_making_a_Nadi_filter.pdf` [title, 0 topics, 5 pages]
+- **Microsoft Word - SfGS Meeting Minutes 3_9_06.doc** `_assets_/aaa15621175daed65f443f324d059833/Min_03_09_06.pdf` [title, 0 topics, 1 pages]
+- **MODELISATION ET SIMULATION D’UN CAPTEUR SOLAIRE HYBRIDE PHOTOVOLTAÏQUE THERMIQUE** `_assets_/aaa15621175daed65f443f324d059833/Rapport_final.pdf` [outline, 71 topics, 90 pages]
+  - Dédicaces; Remerciements; Table des matières; Liste des figures; Liste des tableaux; Liste des abréviations; Nomenclature; Symboles grecs; Indices; Introduction Générale; Chapitre 1 : Généralités sur les technologies de conversion de l’énergie solaire; Chapitre 2 : Etudes bibliographiques des capteurs 𝑃𝑉𝑇; Chapitre 3 : Modélisation et simulation du capteur PVT à eau; Chapitre 4 : Résultats de la simulation et Interprétation; Conclusion générale; Annexes; Références; Résumé
+- **Month 10, 2003** `_assets_/aaa15621175daed65f443f324d059833/02.03.06_WSCSD_-_PSC_Grant.pdf` [title, 0 topics, 2 pages]
+- **NALOXONE ADMIN-2SKILLS LAB-01-17-2021** `_assets_/aaa15621175daed65f443f324d059833/FCEMT_NALOXONE_ADMIN-2SKILLS_LAB-01-17-2021.pdf` [headings, 9 topics, 2 pages]
+  - Foothill College Ems Programs; Naloxone Administration; Skills Labs; Naloxone Administration Page: 1 Of 2; Performance Objective; Conditions; Equipment; Skills Practice Sheet; Naloxone Administration Page: 2 Of 2
+- **No Time for Handwashing!? Handwashing versus Alcoholic Rub: Can We Afford 100% Compliance?** `_assets_/aaa15621175daed65f443f324d059833/No_time_for_handwashing!_Handwashing_versus_alcoholic_rub--_can_we_afford_full_compliance.pdf` [outline, 33 topics, 5 pages]
+  - Article Contents; Issue Table of Contents
+- **Open Climate Campaign Open Climate Calls** `_assets_/aaa15621175daed65f443f324d059833/Open_Climate_Campaign_slides_for_Open_Climate_call_01.pdf` [headings, 10 topics, 6 pages]
+  - Open Sharing Of Research Outputs Is Not The Default; However, The Research Community Responded; Differently To Covid-19; Preprints; Problems, Then The Knowledge About Them Must Be Pen; Climate Change, And The Resulting Harm To Our Global; Biodiversity, Is One Of The World'S Most Pressing Challenges; Goal 9:; Questions And Discussion; Openclimatecamp
+- **Option 1 Liquid Latex (Recipe) Good Good stretch, simulates human skin well** `_assets_/aaa15621175daed65f443f324d059833/Skin_Layer.pdf` [title, 0 topics, 1 pages]
+- **Option 1 PVC pipe Good Easy to find, and cheap** `_assets_/aaa15621175daed65f443f324d059833/Bone_Layer_Table.pdf` [title, 0 topics, 2 pages]
+- **Option 2 Silicone insulant Good Easy to find in hardware stores** `_assets_/aaa15621175daed65f443f324d059833/Periosteal_Layer.pdf` [title, 0 topics, 1 pages]
+- **PARABOLOID TIME CAPSULES - A HELPFUL MESSAGE TO THE FUTURE A cast 1.5 m diameter borosilicate glass deep focus paraboloid (3D parabola) of the equatio** `_assets_/aaa15621175daed65f443f324d059833/PARABOLOID_TIME_CAPSULES_-_A_HELPFUL_MESSAGE_TO_THE_FUTURE_-_Copy_(2).pdf` [headings, 1 topics, 1 pages]
+  - Paraboloid Time Capsules - A Helpful Message To The Future
+- **Penetrating Trauma - Pre-Test 1. You assess a patient’s penetrating trauma wound and see that it is primarily in the** `_assets_/aaa15621175daed65f443f324d059833/Penetrating_Trauma_Pre_Test.pdf` [title, 0 topics, 2 pages]
+- **PII: S0140673694906874** `_assets_/aaa15621175daed65f443f324d059833/Handwashing_-_the_Sammelweis_lesson_forgotten.pdf` [title, 0 topics, 2 pages]
+- **Play-dough: 2 cups of flour** `_assets_/aaa15621175daed65f443f324d059833/Playdough_recipe.pdf` [title, 0 topics, 1 pages]
+- **Plunge detection layer You can detect if you plunged out the far cortex of the bone while you’re drilling by adding** `_assets_/aaa15621175daed65f443f324d059833/Plunge_detection_Layer.pdf` [title, 0 topics, 1 pages]
+- **Positioning stage for capacitance-voltage measurements** `_assets_/aaa15621175daed65f443f324d059833/Pos_stage_vonGastrow.pdf` [title, 0 topics, 8 pages]
+- **PowerPoint Presentation** `_assets_/aaa15621175daed65f443f324d059833/3_Intro_to_OpenSCAD_2017_science.pdf` [title, 0 topics, 31 pages]
+- **PowerPoint Presentation** `_assets_/aaa15621175daed65f443f324d059833/4_intro_to_reprap.pdf` [headings, 2 topics, 56 pages]
+  - Most; Delta
+- **PowerPoint Presentation** `_assets_/aaa15621175daed65f443f324d059833/OS_policy.pdf` [outline, 16 topics, 16 pages]
+  - Slide 1; Slide 2; Slide 3; Slide 4; Slide 5; Slide 6; Slide 7; Slide 8; Slide 9; Slide 10; Slide 11; Slide 12; Slide 13; Slide 14; Slide 15; Slide 16
+- **Preparation of Papers in Two-Column Format for the Proceedings of the 2004 Sarnoff Symposium** `_assets_/aaa15621175daed65f443f324d059833/UUV_version1.1.pdf` [headings, 2 topics, 13 pages]
+  - Outputs Of; References
+- **Project Name** `_assets_/aaa15621175daed65f443f324d059833/Food_On_Deck_Presentation1.pdf` [outline, 10 topics, 10 pages]
+  - Life Support; Objective: Design an edible railing.; Criteria:; Slide Number 4; Plants; Planting Schedule; Costs (Dollars); Costs (Hours); Life Support; Special Thanks To:
+- **Scanned Document From a Husky-BW Copier-1.pdf** `_assets_/aaa15621175daed65f443f324d059833/Starting_Notes.pdf` [title, 0 topics, 1 pages]
+- **SCENARIO FORM Airway #1** `_assets_/aaa15621175daed65f443f324d059833/FCEMT_Airway_Scenario.pdf` [headings, 11 topics, 3 pages]
+  - Scenario Form; Primary Survey; History Taking; Aeiou-Tips; Secondary Assessment; Vital Signs/Diagnostics; Field Impression &; Differential Diagnosis; Treatment Plan; Reassessment; Post Scenario Debrief:
+- **SCENARIO FORM Medical #1** `_assets_/aaa15621175daed65f443f324d059833/FCEMT_Practice_Medical_Scenario.pdf` [headings, 10 topics, 3 pages]
+  - Scenario Form; Primary Survey; History Taking; Secondary Assessment; Vital Signs/Diagnostics; Field Impression &; Differential Diagnosis; Treatment Plan; Reassessment; Post Scenario Debrief:
+- **SCENARIO FORM Trauma #1** `_assets_/aaa15621175daed65f443f324d059833/FCEMT_Practice_Trauma_Scenario.pdf` [headings, 10 topics, 3 pages]
+  - Scenario Form; Primary Survey; History Taking; Secondary Assessment; Vital Signs/Diagnostics; Field Impression &; Differential Diagnosis; Treatment Plan; Reassessment; Post Scenario Debrief:
+- **Scientific Principals and Analytical Model** `_assets_/aaa15621175daed65f443f324d059833/CC_Science_Model.pdf` [title, 0 topics, 11 pages]
+- **Single wafer box with support for wafer quarters** `_assets_/aaa15621175daed65f443f324d059833/Pasanen_Single_wafer_box_for_quarters.pdf` [title, 0 topics, 9 pages]
+- **SKIN RECIPES 1- Flexible initially but hardens after a few days** `_assets_/aaa15621175daed65f443f324d059833/Skin_Recipes_-_Gelatin%2C_Cassava_%26_Glycerin.pdf` [headings, 1 topics, 1 pages]
+  - Skin Recipes
+- **Small Scale Renewable Energy** `_assets_/aaa15621175daed65f443f324d059833/Layucavawt.pdf` [title, 0 topics, 15 pages]
+- **Solar DIY Air Filter** `_assets_/aaa15621175daed65f443f324d059833/Radiant_Ent_215Appropedia_S22_Doc.pdf` [contents, 113 topics, 76 pages]
+  - 1 Problem Formulation; 1.1 Introduction; 1.2 Background; 1.3 Objective; 2 Problem Analysis and Literature Review; 2.1 Introduction; 2.2 Problem Analysis; 2.2.1 Specifications; 2.2.2 Considerations; 2.2.3 Criteria and Constraints; 2.2.4 Usage; 2.2.5 Production Volume; 2.3 Literature Review; 2.3.1 Electricity; 2.3.2 Direct Current; 2.3.3 Alternating Current; 2.3.4 Air Quality; 2.3.5 Air Purification; 2.3.6 Materials; 2.3.7 Batteries; 2.3.8 Client Criteria; 2.3.9 Fans; 2.3.10 Photovoltaics; 2.3.11 Photovoltaic Sizing; 2.3.12 Instructional Design; … 88 more
+- **SPECIAL SECTION: HEALTH CARE EPIDEMIOLOGY A. Weinstein, Section Editor** `_assets_/aaa15621175daed65f443f324d059833/Replace_hand_washing_with_use_of_a_waterless_alcohol_hand_rub.pdf` [headings, 1 topics, 8 pages]
+  - Special Section: Health Care Epidemiology
+- **Step 1) Needed:** `_assets_/aaa15621175daed65f443f324d059833/Ram_Pump_Assembly.pdf` [title, 0 topics, 10 pages]
+- **STUDENTS FOR GLOBAL SUSTAINABILITY PRESENT** `_assets_/aaa15621175daed65f443f324d059833/EnvFilmSeries08_ad.pdf` [headings, 12 topics, 1 pages]
+  - Students For Global Sustainability; Present; The Future Of Food; Gandhi; Oil On Ice; King Corn; A Passion For Sustainability; Light Snacks And Refreshments Will Be Served; For More Information, Visit:; And Green Sap; With The Generous Financial Support Of The The Gsc; And Dusp Environmental Policy And Planning Program
+- **Studio!Sus A guide** `_assets_/aaa15621175daed65f443f324d059833/Studiosus.pdf` [title, 0 topics, 18 pages]
+- **Studio!Sus A guide** `_assets_/aaa15621175daed65f443f324d059833/Studiosus_fbA.pdf` [title, 0 topics, 18 pages]
+- **Sun Mon Tue Wed Thu Fri Sat Plant Peas** `_assets_/aaa15621175daed65f443f324d059833/Planting_Schedule.pdf` [title, 0 topics, 7 pages]
+- **Sustainabilityoffice.sign2.outline** `_assets_/aaa15621175daed65f443f324d059833/HSU_149000_single_use_cups.pdf` [title, 0 topics, 1 pages]
+- **TCTS prop_4** `_assets_/aaa15621175daed65f443f324d059833/40W_solar_step_by_step_manual.pdf` [headings, 3 topics, 12 pages]
+  - To Catch; The Sun; Parts & Tools
+- **The A Team The Abundant Free Food Kiosk** `_assets_/aaa15621175daed65f443f324d059833/The_A_Team_215Sanctuary_F16_pdf.pdf` [contents, 121 topics, 56 pages]
+  - Appendix A Brainstorming sessions; Appendix B Prototyping Photos; Appendix C References
+- **The Abundant Free Food Kiosk** `_assets_/aaa15621175daed65f443f324d059833/TheATeam_215Sanctuary_F16_pres.pdf` [outline, 13 topics, 13 pages]
+  - The Abundant Free Food Kiosk; Introduction; Criteria; Prototyping; Final Design Description; Our Final Design is Accessible to Public; Our Final Design Is Durable and Safe; Our Final Design Is Critter Proof; Slide Number 9; Operation and Maintenance Costs; Slide Number 11; Summary and Conclusion; Acknowledgements
+- **The IDDS 2008 Pearl Millet Thresher** `_assets_/aaa15621175daed65f443f324d059833/Idds1.pdf` [headings, 1 topics, 11 pages]
+  - Idds
+- **The Lifecycle of the Water Bottle** `_assets_/aaa15621175daed65f443f324d059833/The_Lifecycle_of_the_water_bottle.pdf` [title, 0 topics, 16 pages]
+- **Theoretical Study of a Thermal Photovoltaic Hybrid Solar Collector** `_assets_/aaa15621175daed65f443f324d059833/132133-330262-1-PB.pdf` [title, 0 topics, 9 pages]
+- **Thermal Curtains: Making Your Windows Warm** `_assets_/aaa15621175daed65f443f324d059833/Conserv5.pdf` [title, 0 topics, 3 pages]
+- **Thermo-Kinetic Drive 2-19-2014** `_assets_/aaa15621175daed65f443f324d059833/Thermo-Kinetic_Drive_3-4-2014.pdf` [headings, 1 topics, 2 pages]
+  - Radiometer Tao Symbol - Prime Mover
+- **This Is Only a Drill: In California, Testing Technology in a Disaster Response - New York Times** `_assets_/aaa15621175daed65f443f324d059833/Strong_angel_3_NYT_markoff.pdf` [headings, 7 topics, 4 pages]
+  - Most Popular; Sign In To E-Mail; This; Print; Reprints; Save; E-Mailed Blogged Searched
+- **TIDES Boards** `_assets_/aaa15621175daed65f443f324d059833/TIDES_BOARDS_FIRST_DRAFT_SMALL.pdf` [headings, 3 topics, 36 pages]
+  - Transportable Infrastructures; For Development & Emergency Support; Wapi
+- **Title:** `_assets_/aaa15621175daed65f443f324d059833/Village_Earth_and_Appropedia_Join_Forces_for_Sustainability.pdf` [title, 0 topics, 1 pages]
+- **To Simulate Muscle Option 1 Sponge** `_assets_/aaa15621175daed65f443f324d059833/Muscle_Layer.pdf` [title, 0 topics, 1 pages]
+- **Trocar Placement - Post-Test 1. Which is an absolute contraindication for performing diagnostic laparoscopy?** `_assets_/aaa15621175daed65f443f324d059833/ALLSAFE_Trocar_Placement_PrePost_Test.pdf` [title, 0 topics, 4 pages]
+- **untitled 2** `_assets_/aaa15621175daed65f443f324d059833/Hexayurt_mass_evacuation.pdf` [title, 0 topics, 4 pages]
+- **Using Appropedia** `_assets_/aaa15621175daed65f443f324d059833/20230208_GIG_community_call_-_Using_Appropedia.pdf` [title, 0 topics, 16 pages]
+- **version 2 CDHexayurt Instruction PDF** `_assets_/aaa15621175daed65f443f324d059833/2D_instructionsPDF.pdf` [title, 0 topics, 1 pages]
+- **Volos climate, by Greek National Weather Service (Public Domain). 1 / 18** `_assets_/aaa15621175daed65f443f324d059833/Openclimate-slides.pdf` [title, 0 topics, 18 pages]
+- **Wireless Networking in the Developing World** `_assets_/aaa15621175daed65f443f324d059833/Wndw2-ebook.pdf` [contents, 32 topics, 425 pages]
+  - Appendix A: Resources; Appendix B: Channel Allocations; Appendix C: Path Loss; Appendix D: Cable Sizes; Appendix E: Solar Dimensioning
+- **XO Laptop Solar Charger APSC -100 Project Final Proposal** `_assets_/aaa15621175daed65f443f324d059833/Final_proposal.pdf` [contents, 15 topics, 17 pages]
+  - Executive Summary; List of Figures and Tables; 1.0 Introduction; 2.0 Problem Formulation; 2.1 Project Objective; 2.2 Solar Power Background; 2.3 XO Laptop Specifications; 3.0 Design Considerations; 4.0 Discussion; 5.0 Economics/Budget; 6.0 Conclusion; 7.0 Works Cited; 8. 0 Personal Contributions; Figure 2.3: Bottom Open View…………………………………………………………………………………………………………; Figure 2.4: Inside Open View
+- **¿Qué es el MDS? ¿Para qué mapeamos?** `_assets_/aaa15621175daed65f443f324d059833/Mapeo_Digital_de_Suelos.pdf` [title, 0 topics, 3 pages]
+- **• Modular with quick assembly • Starting section assembly includes 2 posts, 2 trusses, 2 rails and hardware** `_assets_/aaa15621175daed65f443f324d059833/Patriot_Solar_Group's_Data_Sheets.pdf` [outline, 15 topics, 28 pages]
+  - 300 Series Ground Mount_Data Only; i Beam Ground Mount System; Ballasted Ground Mount; Fixed Pole Mount_234; Dual-Axis Tracker_234; 3000 Series Single-Axis Tracker; Natural Gas Wellhead Monitor; Water Treatment Station; PSG_Roof Mount; Carport-Shade_Structure; 2_4kW_Trailer; SunPad; Yellow Trailer; LED Light Tower; Blank Page
+
+### energypedia_en_all_nopic_2026-06 (60 PDFs)
+
+- **29 October 2020 Developing Sustainable** `_assets_/480bd3581ed26a415c5821a7fad8589c/Developing_Sustainable_Energy_Value_Chains_in_Displacement_Contexts_2020.pdf` [title, 0 topics, 14 pages]
+- **A. FLAMMINI, S. BRACCO, R. SIMS, J. COOKE, A. ELIA Costs and Benefits of** `_assets_/480bd3581ed26a415c5821a7fad8589c/Costs_and_Benefits_of_Clean_Energy_Technologies_in_the_Milk%2C_Vegetable_and_Rice_Value_Chains.pdf` [contents, 162 topics, 268 pages]
+  - ACKNOWLEDGEMENTS; ACRONYMS AND ABBREVIATIONS; EXECUTIVE SUMMARY; Key findings; Knowledge gaps; Recommendations; 1 INTRODUCTION; 2 AGRIFOOD VALUE CHAINS AND ENERGY INTERVENTIONS; 2.1 Value-chain approach; 2.2 Agents and stakeholders; 2.3 Adding value along agrifood chains; 2.4 Sustainability of value chains; 2.5 Pro-poor technologies; 2.6 Gender-sensitive approach; 3 METHODOLOGY; 3.1 Feasibility analysis; 3.2 Cost-benefit analysis; 3.2.1 Financial cost-benefit analysis; 3.2.2 Economic cost-benefit analysis; 3.3 Externalities and co-benefits; 3.3.1 Environmental impacts; 3.3.2 Socio-economic impacts; 3.4 Sensitivity analysis; 4 COSTS AND BENEFITS OF THE SELECTED VALUE CHAIN TECHNOLOGIES; 4.1 Milk value chain; … 137 more
+- **Costs%20and%20Benefits%20of%20clean-energy-technologies-in-tanzania-milk-value-chain_0.pdf** `_assets_/480bd3581ed26a415c5821a7fad8589c/Costs_and_Benefits_of_Clean_Energy_Technologies_in_Tanzania’s_Milk_Value_Chain.pdf` [title, 0 topics, 2 pages]
+- **costs-and-benefits-of-clean-energy-technologies-in-kenya-milk-value-chain_0.pdf** `_assets_/480bd3581ed26a415c5821a7fad8589c/Costs_and_Benefits_of_Clean_Energy_Technologies_in_Kenyas_Milk_Value_Chain.pdf` [title, 0 topics, 2 pages]
+- **costs-and-benefits-of-clean-energy-technologies-in-kenya-vegetable-value-chain.pdf** `_assets_/480bd3581ed26a415c5821a7fad8589c/Costs_and_Benefits_of_Clean_Energy_Technologies_in_Kenya’s_Vegetable_Value_Chain.pdf` [title, 0 topics, 2 pages]
+- **costs-and-benefits-of-clean-energy-technologies-in-the-philippines-rice-value-chain.pdf** `_assets_/480bd3581ed26a415c5821a7fad8589c/Costs_and_Benefits_of_Clean_Energy_Technologies_in_the_Philippines'_Rice_Value_Chain.pdf` [title, 0 topics, 2 pages]
+- **costs-and-benefits-of-clean-energy-technologies-in-tunisia%20milk-value-chain%20.pdf** `_assets_/480bd3581ed26a415c5821a7fad8589c/Costs_and_Benefits_of_Clean_Energy_Technologies_in_Tunisia’s_Milk_Value_Chain.pdf` [title, 0 topics, 2 pages]
+- **COUNTRY: CHILE SOLAR POWERED IRRIGATION SYSTEMS – COUNTRY CASE STUDY** `_assets_/480bd3581ed26a415c5821a7fad8589c/Case_Study_Chile_-_La_Tirana.pdf` [headings, 2 topics, 1 pages]
+  - Country:; La Tirana
+- **COUNTRY: INDIA SOLAR POWERED IRRIGATION SYSTEMS – COUNTRY CASE STUDY** `_assets_/480bd3581ed26a415c5821a7fad8589c/Case_Study_India-_Lalpura.pdf` [headings, 2 topics, 1 pages]
+  - Country:; Lalpura
+- **COUNTRY: KENYA SOLAR POWERED IRRIGATION SYSTEMS – COUNTRY CASE STUDY** `_assets_/480bd3581ed26a415c5821a7fad8589c/Case_Study_Kenya-_Ongata_Rongai.pdf` [headings, 2 topics, 1 pages]
+  - Country:; Ongata-Rongai
+- **COUNTRY: KENYA SOLAR POWERED IRRIGATION SYSTEMS – COUNTRY CASE STUDY** `_assets_/480bd3581ed26a415c5821a7fad8589c/Case_Study_Kenya_-_Holgajo_Farm.pdf` [headings, 2 topics, 1 pages]
+  - Country:; Holgojo Farm
+- **COUNTRY: MOROCCO SOLAR POWERED IRRIGATION SYSTEMS – COUNTRY CASE STUDY** `_assets_/480bd3581ed26a415c5821a7fad8589c/Case_Study_Morocco-_Alaoui.pdf` [headings, 2 topics, 1 pages]
+  - Country:; Alaoui
+- **Energising Development | Energy policy in development cooperation What difference can a PicoPV system** `_assets_/480bd3581ed26a415c5821a7fad8589c/Gtz_picopv_booklet.pdf` [headings, 7 topics, 28 pages]
+  - Bibliography 24; Step 1:; Step 2:; Step 3:; Step 4:; Step 5:; Bibliography
+- **Energy_Efficiency_and_Designing_for_Sustainability_in_Humanitarian_Response_2020.pdf** `_assets_/480bd3581ed26a415c5821a7fad8589c/Energy_Efficiency_and_Designing_for_Sustainability_in_Humanitarian_Response_2020.pdf` [headings, 55 topics, 57 pages]
+  - Past Webinars; Pavlos Tamvakis, Icrc; Towards A Sustainable Construction Practice; Physical Rehabilitation; Centre In Mopti, Mali; Optimising The Passive Cooling Of Spaces To Reduce; The Need For Air Conditioning; From The Climate And Environmental Data To The Architectural Concept; How To Reach Thermal Comfort With Limited Energy Inputs For Cooling:; Spatial Organisation; Section Concept Materials; Centre In Bangui, Car; Energy And Water Efficiency Through; Bioclimatic Architecture And; Sustainable Construction; Natural Air Circulation And Shading; Dephasing Of Temperatures Through Ssb; Rain Water Collection And Use; Small Autonomous Tanks For; Sanitary Blocks; Terrace; New Icrc Nairobi; Regional Delegation; An Holistic Approach To Sustainable Design To; An Integrated; … 30 more
+- **Landscaping_Capacity_Building_and_Knowledge_Sharing_Opportunities_2021.pdf** `_assets_/480bd3581ed26a415c5821a7fad8589c/Landscaping_Capacity_Building_and_Knowledge_Sharing_Opportunities_2021.pdf` [headings, 2 topics, 27 pages]
+  - Past Webinars; Red Cross (Icrc)
+- **Powering_Healthcare_Sustainable_Energy_for_Humanitarian_Health_Response_2020.pdf** `_assets_/480bd3581ed26a415c5821a7fad8589c/Powering_Healthcare_Sustainable_Energy_for_Humanitarian_Health_Response_2020.pdf` [headings, 14 topics, 32 pages]
+  - Past Webinars; Confidential And Proprietary; Data; Energy Demand; System Design; Financing; Sector Capacity; Sustainability; Coordination; Info Sharing; Developing Tools; Country Advisory; Photovoltaic Systems In Kusisa &; Kigulube (Sud Kivu, Drc)
+- **Powering_Humanitarian_Facilities_Dialogue_on_Implementation_Models_2020.pdf** `_assets_/480bd3581ed26a415c5821a7fad8589c/Powering_Humanitarian_Facilities_Dialogue_on_Implementation_Models_2020.pdf` [headings, 24 topics, 58 pages]
+  - Past Webinars; Contact Us; To Learn More; Total Cost/Month For (Diesel); Total Cost/Month For (Hybrid); Solar- Green Net Metering; Project; Icrc Islamabad Pakistan; Solar Panel; Mission; Vision; Ict Infrastructure; Climate Crisis; Security Risks; Large; Amount Of Data; Ict, Business; Intelligence & Ai; Energy & Mobility; Security; Big Data &; Internet Of Things; Be Part Of It; Un & Icrc
+- **Powering_Wash_Renewable_Energy_for_Water_Supply_in_Humanitarian_Settings_2020.pdf** `_assets_/480bd3581ed26a415c5821a7fad8589c/Powering_Wash_Renewable_Energy_for_Water_Supply_in_Humanitarian_Settings_2020.pdf` [headings, 20 topics, 64 pages]
+  - Past Webinars; Asenath Kiprono, Oxfam; Benefits Of Solar; Other Factors Supportive Of Spws; Silvia Gaya, Unicef; Fiona Ward, Unicef; Wcar; Menar; Esar; Mena; Eapr; Jean-Baptiste Sivery, Renewgies; Ayman Jabberi, Renewgies, Renewgies; Who We Are / What We Do; Previously Conducted Feasibility Studies With Unhcr; Feedback From Our Previous Missions; Genesis Of A Tool For Emergence Of Solar Pumping Within The Camps; On-Going Project: Rapid Assessment Solar Tool; A Quick Look At The Ui; Outputs: Report Format
+- **Webinar_Sustainable_Energy_for_Household_Cooking_Needs_2019.pdf** `_assets_/480bd3581ed26a415c5821a7fad8589c/Webinar_Sustainable_Energy_for_Household_Cooking_Needs_2019.pdf` [headings, 7 topics, 61 pages]
+  - Past Webinars; Firewood; Charcoal; Woodchips,; Wash; Background; Adaption
+- **GFA Standard** `_assets_/480bd3581ed26a415c5821a7fad8589c/Caja_de_Herramientas_de_SPIS_Modulos_Completo_ES.pdf` [headings, 74 topics, 304 pages]
+  - Abreviaturas; La Alternativa Solar; Solar; Principios Del Riego; Necesidades De Agua; Eficiencia Del Riego; Sistemas De Riego Solar; Lecturas Complementarias, Enlaces Y Herramientas; Promueve; Pasos Del Proceso; El Agua ); Agua),; Personas / Partes Interesadas; Resultado / Producto; Datos Requeridos; Asuntos Importantes; Salvaguarda El Agua; Mercado; Cobertura Del Terreno / Uso; Del Suelo; Disponibilidad Del Agua; Spis; Cultivos Y Ganado; Temperatura Ambiente; Intervenciones De; … 49 more
+- **GFA Standard** `_assets_/480bd3581ed26a415c5821a7fad8589c/Manuel_tous_les_modules.pdf` [headings, 91 topics, 330 pages]
+  - Abreviations; Objectif Et Orientation Du; Module; Breve Description Du Module; Solaire; Besoins En Eau; Lectures, Liens Et Outils Complementaires; Glossaire Technique; Promouvoir Et Initier; Etapes Du Processus; Personnes/Parties Prenantes; Resultat/Produit; Donnees Necessaires; Points Importants; A B R E V I A T I O N S; O B J E C T I F E T; O R I E N T A T I O N D U M O D U L E; P O T E N T I E L S; Lectures, Liens Et Outils; Usaid; Paegc; Opic; Rise; Personnes / Parties Prenantes; Occupation Et Utilisation Des; … 66 more
+- **GFA Standard** `_assets_/480bd3581ed26a415c5821a7fad8589c/SAFEGUARD_WATER_2020_AR.pdf` [outline, 29 topics, 27 pages]
+  - Abbreviations; حماية المياه; 1. فهم المياه الجوفية; 2. تحليل إدارة وتنظيم المياه; 3. تحليل استخراج المياه; 4. استكشاف الإدارة الجماعية (التعاونية) لشؤون المياه; 5. مراجعة المخاطر والتأثيرات المحتملة; 6. تعديل التخطيط والتشغيل; Technical glossary
+- **GLOSARIO TÉCNICO Acuífero Formación(es) geológica(s) subterránea(s) que contiene(n)** `_assets_/480bd3581ed26a415c5821a7fad8589c/GLOSARIO_TÉCNICO_Y_FINANCIERO_SPIS_Toolbox_Spanish.pdf` [headings, 1 topics, 7 pages]
+  - Glosario Financiero
+- **Humanitarin Webinar Presentation** `_assets_/480bd3581ed26a415c5821a7fad8589c/Sustainable_Energy_for_Essential_Humanitarian_Services_2019.pdf` [headings, 8 topics, 48 pages]
+  - We Believe Access To Energy; Is A Basic Human Right; Our Challenge:; We Are The Best; Partner Of Choice; Solution Center; Sustainable Resilient Connected; Thank You
+- **Integrating WASH and GBV Solar Powered Water** `_assets_/480bd3581ed26a415c5821a7fad8589c/Solar_Powered_Water_Supply_Systems_in_Emergencies_2021_Antonio_Torres.pdf` [headings, 2 topics, 15 pages]
+  - Iom Wash; Country Overview
+- **Intro copy** `_assets_/480bd3581ed26a415c5821a7fad8589c/SELCO_Foundation_-_Livelihood.pdf` [headings, 400 topics, 57 pages]
+  - Sustainable Energy; And Livelihoods Nexus; For Sdg 8; Innovation; Partners; Replication; Index; Services & Retail; Role Of Sustainable Energy; Innovations In Livelihoods; Ecosystem Needs; Iii Iv; Textile; Cotton Picking; Ginning; Spinning; Weaving; Sewing; Lack Of Labour; Time Consuming,; Drudgery Prone And; Unreliable; Power Source; Technical Solution; Cotton Picker With 2 Led Lights; … 375 more
+- **Investigation de l’impact des installations de pompage solaire sur la consommation d’eau et la situation socio￾économique d’un agriculteur dans 3 zone** `_assets_/480bd3581ed26a415c5821a7fad8589c/Pompage_Solaire.pdf` [headings, 13 topics, 64 pages]
+  - Pompage Solaire; Table Des Matieres; Liste Des Figures; Liste Des Tableaux; Liste Des Cartes; Liste Des Photos; Liste Des Acronymes; Resume Executif; Executive Summary; Preambule; Vis-A-Vis Des Systemes De Pompage; Gain; Annex
+- **Kutapalong Solar water networks Cox’s Bazar, Bangladesh** `_assets_/480bd3581ed26a415c5821a7fad8589c/Kutapalong_Solar_Water_Networks_Cox_Bazar%2C_Bangladesh_2021_Brian_McSorley.pdf` [headings, 5 topics, 20 pages]
+  - Camp/Net; Pop'N Demand Pumping System Pv; Storage; F F F F F F F F F F F F F F F F F F F F; Conclusion
+- **micro hydro power scout guide** `_assets_/480bd3581ed26a415c5821a7fad8589c/Hydro_scout_guide_ET_may10.pdf` [headings, 9 topics, 118 pages]
+  - Foreword 5; Foreword; J F M A M J J A S O N D; Qp Qp; Nreca, Usa; Itdg, Uk; Skat (Entec), Ch; Skat, Entec, Ch; Skat, Ch
+- **PowerPoint Presentation** `_assets_/480bd3581ed26a415c5821a7fad8589c/LCEDN_slides_Declan.pdf` [title, 0 topics, 19 pages]
+- **PowerPoint Presentation** `_assets_/480bd3581ed26a415c5821a7fad8589c/Market_Solutions_for_Solar_Powered_Water_Systems_from_LORENTZ_2020_Adrian_Honey.pdf` [headings, 1 topics, 17 pages]
+  - Connected
+- **PowerPoint Presentation** `_assets_/480bd3581ed26a415c5821a7fad8589c/Operation_and_Maintainance_in_Solar_Powered_Water_Schemes_2021.pdf` [title, 0 topics, 10 pages]
+- **PowerPoint Presentation** `_assets_/480bd3581ed26a415c5821a7fad8589c/Solar_Water_Pumping_Training_Opportunities_2021.pdf` [headings, 2 topics, 9 pages]
+  - Gloswi Timeline - Trainings; Gloswi
+- **PowerPoint-Präsentation** `_assets_/480bd3581ed26a415c5821a7fad8589c/Recommendations_on_Water_Supply_System_Design.pdf` [headings, 5 topics, 16 pages]
+  - Recommendations; On Water Supply System Design; O&M Cost Reduction; Water Mission; Sam Knobeloch, Tom Kisubi, Andre Mergenthaler
+- **RE4R: PRODUCTIVE** `_assets_/480bd3581ed26a415c5821a7fad8589c/RE4R_-_Productive_Uses_of_Energy_for_Livelihoods_2020.pdf` [headings, 5 topics, 13 pages]
+  - Productive; Uses Of; Energy For; Livelihoods; Gpa/Unitar
+- **Renewable Energy for Health System Resilience: Strategies for Planning & Implementation** `_assets_/480bd3581ed26a415c5821a7fad8589c/Renewable_Energy_for_Health_System_Resilience_Strategies_for_Planning_and_Implementation_2020.pdf` [headings, 3 topics, 36 pages]
+  - Primary Health Care (Phc); Phc Example; Hospital Example
+- **Retrofitting Existing Electromechanical Pump Installations to Solar Power** `_assets_/480bd3581ed26a415c5821a7fad8589c/Retrofitting_Existing_Electromechanical_Pump_Installations_to_Solar_Power_2021.pdf` [title, 0 topics, 20 pages]
+- **Sept 2020 Sustainable energy & Productive Use of Energy : A practitioner’s perspective** `_assets_/480bd3581ed26a415c5821a7fad8589c/Sustainable_energy_and_Productive_Use_of_Energy_-_A_Practitioners_Perspective_2020.pdf` [headings, 1 topics, 14 pages]
+  - Cattle Camp By Mann Deshi
+- **Sin título de diapositiva** `_assets_/480bd3581ed26a415c5821a7fad8589c/Increasing_Efficiency_of_Solar_Water_Pumping_Schemes_2021_Salvador_Segui-Chilet.pdf` [outline, 17 topics, 17 pages]
+  - Increasing efficiency of solar water pumping schemes; Our experience in PV systems:; Knowledge sharing and collaborations:; Index :; Calculation of the energy generated by a PVWPS system:; Losses in PV systems:; Losses related with the PV module:; Losses related with the PV module (in a PVWPS system):; Losses due to temperature (I):; Losses related to the balance of system (BOS) (I):; Losses related to the balance of system (BOS) (II):; Wiring losses:; PVWPS in the UPV:; Efficiencies in the PVWPS facility (I):; Efficiencies in the PVWPS facility (II):; Conclusions:; Increasing efficiency of solar water pumping schemes
+- **Solar Powered Water Systems in Humanitarian Context – Types and Configurations** `_assets_/480bd3581ed26a415c5821a7fad8589c/Solar_Pumping_Technology_in_Humanitarian_Setting_UNHCR_Uganda_2020.pdf` [headings, 1 topics, 15 pages]
+  - Scope
+- **Solar Powered Water Systems in Humanitarian Context – Types and Configurations: Webinar PPT Notes** `_assets_/480bd3581ed26a415c5821a7fad8589c/Webinar_Solar_pumping_systems_Notes_David_Githiri.pdf` [title, 0 topics, 4 pages]
+- **SPWS configurations and components** `_assets_/480bd3581ed26a415c5821a7fad8589c/Solar_Powered_Water_Systems_-_Configurations_and_Components_2020_Asenath_W._Kiprono.pdf` [headings, 8 topics, 25 pages]
+  - Typical Solar Pumping Scheme; Floating Installation; Stand; Alone; System; Hybrid System:; Hybrid; System:
+- **SPWS Webinar 4: Towards more sustainable and efficient Solar Powered Water Systems** `_assets_/480bd3581ed26a415c5821a7fad8589c/Securing_PV_Module_Quality_for_Relief_Humanitarian_Projects_2021_Paige_T_Campbell.pdf` [headings, 6 topics, 11 pages]
+  - Authenticity Hidden Damage &; Production Defects; Performance; Visual Inspection; El Testing; Iv Testing
+- **State of Play: Sustainable Energy in Humanitarian Settings Photo Credit: Edoardo Santangelo / Practical Action** `_assets_/480bd3581ed26a415c5821a7fad8589c/State_of_Play_Sustainable_Energy_in_Humanitarian_Settings_2019.pdf` [headings, 11 topics, 53 pages]
+  - Wash; Energy; Livelihood; Education; Protection; Health; Environment; Shelter; Nutrition; More Work And Enterprise Thanks To Clean, Affordable,; Icrc
+- **Techsheet_A3_040418_K10_mp.indd** `_assets_/480bd3581ed26a415c5821a7fad8589c/Techsheet_A3_solar_ice_maker_V3.0.pdf` [headings, 1 topics, 1 pages]
+  - Solar Ice Maker
+- **The case study of the Solar Powered Water System in Camp 12, Rohingya refugee crisis, Cox’s Bazar, Bangladesh** `_assets_/480bd3581ed26a415c5821a7fad8589c/Solar_Powered_Water_System_in_Cox_Bazar_Bangladesh_2021_Alessandro_Petrone_Baudoin_Luce.pdf` [title, 0 topics, 19 pages]
+- **TRANSVERSALIZACIÓN DEL ENFOQUE NEXO EN EL CONTEXTO DEL BOMBEO SOLAR PARA RIEGO** `_assets_/480bd3581ed26a415c5821a7fad8589c/Transversalización_del_Enfoque_Nexo_en_el_Contextro_del_Bombeo_Solar_para_Riego.pdf` [outline, 43 topics, 72 pages]
+  - TABLA DE CONTENIDO; ÍNDICE DE FIGURAS; ÍNDICE DE TABLAS; SIGLAS UTILIZADAS EN EL DOCUMENTO; EXECUTIVE SUMMARY; RESUMEN; 1 INTRODUCCIÓN Y ANTECEDENTES DE SPIS; 2 OBJETIVOS Y METODOLOGÍA; 3 EL ENFOQUE NEXO; 4 PRINCIPALES ACTORES EN LA PROMOCIÓN E IMPLEMENTACIÓN DE SPIS; 5 CHILE Y LA SITUACIÓN HÍDRICA; 6 LOS SPIS EN CHILE; 7 ANÁLISIS EN LA REGIÓN DE COQUIMBO; 8 EVALUACIÓN TÉCNICA-SOCIO ECONÓMICA DE SPIS; 9 RECOMENDACIONES Y CONCLUSIONES; 10 REFERENCIAS BIBLIOGRÁFICAS; 11 ANEXOS
+- **untitled** `_assets_/480bd3581ed26a415c5821a7fad8589c/Sle_bangladesh_final_report.pdf` [headings, 4 topics, 125 pages]
+  - Idcol; Gtz-Sed; Wb Kfw; Shs Sshs
+- **water Article** `_assets_/480bd3581ed26a415c5821a7fad8589c/A_Multi-Criteria_Assessment_ofWater_Supply_in_Ugandan_Refugee_Settlements.pdf` [outline, 22 topics, 19 pages]
+  - Introduction; Materials and Methods; Results; Conclusions; References
+- **Water Storage Tanks in Solar Pumping Schemes** `_assets_/480bd3581ed26a415c5821a7fad8589c/Water_Storage_Tanks_in_Solar_Pumping_Schemes_2021_Jared_Hostetler.pdf` [title, 0 topics, 19 pages]
+- **Webinar Presentation** `_assets_/480bd3581ed26a415c5821a7fad8589c/Solar_Pumping_Products_Grundfos_2020.pdf` [outline, 18 topics, 18 pages]
+  - Solar Pumping Products; The world’s largest manufacturer of pumps and pump systems; Leaders in off-grid technology; Grundfos Solar Water Solutions; SQFlex system; MGFlex solar surface motor; Water treatment and water kiosks; Grundfos Solar Inverter (RSI); RSI with PowerAdapt; System monitoring with GRM; Preparation for solar installation; Installation and maintenance; India, Pradikala, Nagpur; Ethiopia - Bui; Thailand, Lumpang Province; Puerto Rico; Nepal, Kathmandu; Thank you
+- **الوحدة األولى: كن على إطالع )كن مطلعاً** `_assets_/480bd3581ed26a415c5821a7fad8589c/GET_INFORMED_2020_AR.pdf` [outline, 24 topics, 33 pages]
+  - Abbreviations; كن على إطلاع (كن مطلعاً); الهدف من الوحدة - توجيه; وصف موجز للوحدة; 1. لمحة عامة عن الطاقة الشمسية والريّ; 2. المولد الشمسي; 2. المولد الشمسي; 2. المولد الشمسي; 3. تركيب الهيكل; 4. جهاز التحكم والعاكس الكهربائي; 5. مضخة المياه; 6. نظام المراقبة; 7. الخزان; 8. وحدة التحكم في الريّ; 9. نظام الريّ المسمّد (التسميد)); 10. نظام الريّ; FURTHER READING, LINKS AND TOOLS; Technical glossary
+- **الوحدة التاسعة: الر** `_assets_/480bd3581ed26a415c5821a7fad8589c/IRRIGATE_2020_AR.pdf` [headings, 4 topics, 33 pages]
+  - Abbreviations; Definitions; Further Reading, Links And; Tools
+- **الوحدة الثامنة: التجهيز** `_assets_/480bd3581ed26a415c5821a7fad8589c/SET_UP_2020_AR.pdf` [outline, 41 topics, 22 pages]
+  - Abbreviations; التجهيز; الهدف من الوحدة - توجيه; خطوات العملية; 1. تحديد عامل مناسب للتركيب; 2. خَطّط للتحضير والتركيب; 3. التركيب; 4. اختبار القبول ال PVP; 5. اختبار النظام; 6. عملية التوثيق; 7. عملية التسليم وتدريب المستخدم; Further READING, LINKS AND TOOLS; Technical glossary
+- **الوحدة الثانية: الترويج )التشجيع( والبدء )المبادرة(** `_assets_/480bd3581ed26a415c5821a7fad8589c/PROMOTE_and_INITIATE_2020_AR.pdf` [outline, 38 topics, 23 pages]
+  - Abbreviations; الترويج (التشجيع) والبدء (المبادرة); الهدف من الوحدة - توجيه; خطوات العملية; 1. حلّل الفرص والمخاطر; 2. حلّل إمكانية الوصول إلى التمويل; 3. تحديد المجموعة المستهدفة وأصحاب المصلحة; 3. تحديد المجموعة المستهدفة وأصحاب المصلحة; 3. تحديد المجموعة المستهدفة وأصحاب المصلحة; 4. تحديد استراتيجية الترويج; 5. تخطيط وتنفيذ أنشطة الترويج; 6. تدبير المتابعة; Technical glossary.; Further Reading, Links and Tools
+- **الوحدة الخامسة: االستثمار** `_assets_/480bd3581ed26a415c5821a7fad8589c/INVEST_2020_AR.pdf` [outline, 54 topics, 24 pages]
+  - Abbreviations; استثمار; الهدف من الوحدة - توجيه; خطوات العملية; 1. أدوات صنع القرار الأساسية; 1. أدوات صنع القرار الأساسية; 1. أدوات صنع القرار الأساسية; 2. سياسة الائتمان/الاقتراض: تحليل الإمكانات; 2. سياسة الائتمان/الاقتراض: تحليل الإمكانات; 2. سياسة الائتمان/الاقتراض: تحليل الإمكانات; 3. سياسة الائتمان/الاقتراض: تحليل المخاطر; 3. سياسة الائتمان/الاقتراض: تحليل المخاطر; 3. سياسة الائتمان/الاقتراض: تحليل المخاطر; 4. سياسة الائتمان/الاقتراض: اختيار/تطوير الأدوات المالية المناسبة; 4. سياسة الائتمان/الاقتراض: اختيار/تطوير الأدوات المالية المناسبة; 4. سياسة الائتمان/الاقتراض: اختيار/تطوير الأدوات المالية المناسبة; 5. تقيّيم القرض: تحديد حجم التمويل ومقدار الربحية; 6. تقيّيم القرض: تقيّيم مخاطر الائتمان والضّمانات الإضافية; 7. تقيّيم القرض: تعديل خطة السّداد بناء علي التدفق النقدي; Further reading, links and tools; Financial glossary; Annex – Collection of formulae (finances)
+- **الوحدة الرابعة : السوق** `_assets_/480bd3581ed26a415c5821a7fad8589c/Market_2020_AR.pdf` [outline, 109 topics, 28 pages]
+  - Abbreviations; الهدف من الوحدة - توجيه; 1. تحديد الأسواق المستهدفة; 1. تحديد الأسواق المستهدفة; 1. تحديد الأسواق المستهدفة; .2تقييم العوامل الفيزيائية; يعتبر الإشعاع الشمسي عاملاً رئيسيًا في قياس (معايرة) السوق المحتملة لنظام الـ SPIS ضمن منطقة ما. و هو يشير إلى كمية الطاقة الناتجة على وحدة مساحة من سطح الأرض بوحدات واط في الساعة لكل متر مربع. إن الأنظمة الكهروضوئية تستخدم الإشعاع الأفقي العالمي (GHI...; يتكون GHI من الإشعاع العادي المباشر (DNI) و الإشعاع الأفقي المنتشر (المتفرّق) (DHI). الإشعاع العادي المباشر (DNI) هو كمية الإشعاع الشمسي المتلقاة لكل وحدة مساحة بواسطة سطح يكون دائمًا متعامدًا (مثبت بشكل عامودي) مع الأشعة الواردة ؛ الإشعاع الأفقي ال...; يتطرق هذا العامل الى استكشاف يحقّق (يستكشف) في كمية و جودة المياه المتوفّرة (المتاحة) للريّ في منطقة محتملة للـ SPIS. تعتمد كميات مياه الريّ المطلوبة على التوازن بين المتطلب المائي للمحاصيل (crop water demand) مقابل توفر المياه.; الطلب المائي للمحاصيل يمكن تعريفه بشكل على عام أنه كمية المياه اللازمة للنبات ليعيش وينمو ويقاس بالملليمتر (ملم) في اليوم أو الشهر أو الموسم. يتأثر بعدة عوامل منها:; 1. الظروف المناخية و تشمل درجة الحرارة والرطوبة وسرعة الرياح. و بناء عليه ، ستختلف الاحتياجات المائية لمحصول واحد باختلاف الظروف المناخية ، حيث يكون الطلب على المياه أعلى في المناطق الساخنة والجافة والعاصفة والمشمسة؛; 2. نوع المحصول (الزرع) يؤثر على طلبه للمياه ، على المدى القصير (الطلب اليومي على المياه) وعلى المدى الطويل (الطلب الموسمي على المياه) ؛; 3. مرحلة النمو لمحصول معين تؤثر أيضا على طلبه للمياه. على سبيل المثال ، قد تتطلب نبتة الذرة الناضجة ماء أكثر من تلك التي في مرحلة البتيلة (نمو الساق و الأوراق). غالبًا ما تتوافر البيانات المحلية عن احتياجات المحاصيل للمياه من خلال مكاتب الإرشاد الزرا...; يعتمد توافر المياه لنمو المحاصيل على ثلاثة مصادر رئيسية: التساقطات والمياه الجوفية ومصادر (موارد) المياه السطحية.; التساقطات ، كمية مياه الأمطار المتلقاة في المنطقة ، له تأثير مباشر على احتيجات الريّ من المياه ضمن المنطقة. إذا كانت كمية التساقطات المتلقاة داخل المنطقة كافية لتلبية الطلب المائي للمحاصيل المزروعة ، فإن الريّ ليس ضروريًا ؛ عندما يكون حجم التساقطات غي...; يمكن تقييم كفاية التساقطات من خلال مقارنة هطول الأمطار الفعلية مع الطلب المائي المحاصيل باستخدام أداة احتياجات المياه - وحدة حماية المياه.; .3تقييم بيئة الأعمال; 5. اتخاذ القرار بخصوص امكانيات السوق; 5. اتخاذ القرار بخصوص امكانيات السوق; 5. اتخاذ القرار بخصوص امكانيات السوق; FurthEr readings, links and tools; 3. N.G. Dastane, FAO Irrigation and Drainage Paper No 25-Effective Rainfall -FAO,1978; 4. M. Masri, R. Badishah, Solar Radiation Potential as Energy Source of Photovoltaic Powered Uninterrupted Power Supply in Perlis, Northern Malaysia- IOSR-JEEE PP 31-36, 2014; 5. European Wind Energy Association, 2009, The Economics of Wind Energy, http://www.ewea.org/fileadmin/files/library/publications/reports/Economics_of_Wind_Energy.pdf; 6. SNV, 2014, Renewable Energy for small holder irrigation, https://www.practica.org/wp-content/uploads/2014/10/Renewable_Energy_for_Smallholder_Irrigation.pdf; … 1 more
+- **الوحدة السابعة: التصميم** `_assets_/480bd3581ed26a415c5821a7fad8589c/DESIGN_2020_AR.pdf` [outline, 57 topics, 26 pages]
+  - Abbreviations; التصميم; الهدف من الوحدة - توجيه; خطوات العملية; 1. جمع البيانات; 1. جمع البيانات; 1. جمع البيانات; 2. تحليل خيارات الإنتاج الزراعي; 2. تحليل خيارات الإنتاج الزراعي; 2. تحليل خيارات الإنتاج الزراعي; 3. تحديد احتياجات المياه وتوافرها; 3. تحديد احتياجات المياه وتوافرها; 3. تحديد احتياجات المياه وتوافرها; 4. اختيار التركيب لـSPIS; 5. تقدير حجم النظام والتكاليف; 6. تقييّم الجدوي المالية; 7. الاختيار المسبق للمورّدين المُحتملين; 8. تقيّيم عروض الأسعار وتقييم الجودة; 9. التعاقد مع المورّد; 9. التعاقد مع المورّد; 9. التعاقد مع المورّد; Further reading, links and tools; Glossary
+- **الوحدة السادسة: التمويل** `_assets_/480bd3581ed26a415c5821a7fad8589c/FINANCE_2020_AR.pdf` [outline, 49 topics, 19 pages]
+  - Abbreviations; التمويل; 1 القرض البنكي (المصرفي); 2 قرض البنك الرّيفي/بنك التنمية; 3 القرض من مؤسّسات تمويل المشاريع الصّغيرة جدا (MFIs); 4 قرض سلسلة القيمة; النتيجة (الحصيلة); 5 إتفاقية التأجير / إعادة الشّراء; 6 التعاونيات (الجمعيات التعاونية) / المسؤوليات المشتركة; 7 مجموعات الادّخار غير الرسمية; 8 نموذج العمل التجاري الدفع مقابل الاستخدام; النتيجة (الحصيلة); Further reading, links and tools; glossary
+- **ّانة الوحدة العاشرة: الصي** `_assets_/480bd3581ed26a415c5821a7fad8589c/MAINTAIN_2020_AR.pdf` [outline, 31 topics, 17 pages]
+  - Abreviations; الصيّانة; الهدف من الوحدة - توجيه; خطوات العملية; 1. إنشاء وتحسين خطة الصيانة; 1. إنشاء وتحسين خطة الصيانة; 1. إنشاء وتحسين خطة الصيانة; 1. اختيار مزوّد الخدمة المناسب; 2. تنفيذ الصيانة الدورّية; 2. تنفيذ الصيانة الدورّية; 2. تنفيذ الصيانة الدورّية; 3. التوثيق والمراقبة (الرصد); FurthEr reading, links and tools; Technical glossary
+
+### irp.fas.org_en_military-medicine_2026-10 (24 PDFs)
+
+- **Bandaging and Splinting** `irp.fas.org/doddir/milmed/bandage.pdf` [title, 0 topics, 85 pages]
+- **Disinfection and Sterilization of Dental Instruments and Materials** `irp.fas.org/doddir/milmed/dental.pdf` [title, 0 topics, 16 pages]
+- **Division and Brigade Surgeon's Handbook** `irp.fas.org/doddir/milmed/surghand.pdf` [outline, 31 topics, 145 pages]
+  - Division and Brigade Surgeon's Handbook (Digitized)
+- **Emergency Childbirth** `irp.fas.org/doddir/milmed/childbirth.pdf` [title, 0 topics, 13 pages]
+- **Family Guide Emergency Health Care** `irp.fas.org/doddir/milmed/family.pdf` [outline, 118 topics, 84 pages]
+  - Cover; Acknowledgment; Introduction; Contents; Section I; Section II; Section III; Emergency Medical Identification Symbol
+- **First Aid** `irp.fas.org/doddir/milmed/first.pdf` [outline, 21 topics, 224 pages]
+  - FM 4-25.11 (FM 21-11)
+- **First Aid for Soldier** `irp.fas.org/doddir/milmed/soldiers.pdf` [outline, 160 topics, 305 pages]
+  - TABLE OF CONTENTS; CHANGE NO. 1; CHANGE NO. 2; LIST OF ILLUSTRATIONS; PREFACE; CHAPTER 1 FUNDAMENTAL CRITERIA FOR FIRST AID; Section I. Evaluate Casualty; 1-1. Casualty Evaluation (081-831-1000); 1-2. Medical Assistance (081-831-1000); Section II. Understand Vital Body Functions; 1-3. Respiration and Blood Circulation; 1-4. Adverse Conditions; CHAPTER 2 BASIC MEASURES FOR FIRST AID; Section I. Open the Airway and Restore Breathing; 2-1. Breathing Process; 2-2. Assessment (Evaluation) Phase (081-831-1000 and 081-831-1042); 2-3. Opening the Airway-Unconscious and not Breathing Casualty (081-831-1042); 2-4. Rescue Breathing (Artificial Respiration); 2-5. Preliminary Steps-All Rescue Breathing Methods (081-831-1042); 2-6. Mouth-to-Mouth Method (081-831-1042); 2-7. Mouth-to-Nose Method; 2-8. Heartbeat; 2-12. Airway Obstructions; 2-13. Opening the Obstructed Airway-Conscious Casualty (081-831-1003); 2-14. Open an Obstructed Airway (081-831-1042)-Casualty Lying or Unconscious; … 135 more
+- **Handling Procedures for Equipment Contaminated with DU** `irp.fas.org/doddir/milmed/duequip.pdf` [headings, 37 topics, 48 pages]
+  - Unclassified; On Site Theater Nrc; Conditions Personnel Lrpo Rpo Licensee Acert Radcon Ramt; Acert/; Radcon/; Ramt; Acert/Ramt; Radcon; Item Nsn Notes; Airdc; Alara; Acert; Bdar; Conus; Ds/Gs; Fstc; Forscom; Lar/Lao; Llrw; Lrpo; Macom; Mett-T; Mopp; Ootw; Qasas; … 12 more
+- **Hospital Corpsman (part 1 of 3)** `irp.fas.org/doddir/milmed/corpsman-pt1.pdf` [outline, 1459 topics, 140 pages]
+  - Cover; Preface; Sailor's Creed; New Table of Contents; HM-1 - ANATOMY AND PHYSIOLOGY; HM-2 - FUNDAMENTALS OF PATIENT CARE; HM-3 - FIRST AID EQUIPMENT, SUPPLIES, RESCUE, AND TRANSPORTATION; HM-4 - EMERGENCY MEDICAL CARE PROCEDURES; HM-5 - POISONING, DRUG ABUSE, AND HAZARDOUS MATERIAL EXPOSURE; HM-6 - PHARMACY AND TOXICOLOGY; HM-7 - CLINICAL LABORATORY; HM-8 - MEDICAL ASPECTS OF CHEMICAL, BIOLOGICAL, AND RADIOLOGICAL WARFARE; HM-9 - DIET AND NUTRITION; HM-10 - EMERGENCY DENTAL CARE AND PREVENTIVE MEDICINE; HM-11 - PHYSICAL EXAMINATIONS; HM-12 - HEALTH RECORDS; HM-13 - SUPPLY; HM-14 - ADMINISTRATION; HM-15 - HEALTHCARE ADMINISTRATION; HM-16 - DECEDENT AFFAIRS PROGRAM; HM-A-I - HISTORY OF THE HOSPITAL CORPS UNITED STATES NAVY; HM-A-II - COMMONLY USED ABBREVIATIONS; HM-A-III - PREFIXES AND SUFFIXES USED IN MEDICAL TERMINOLOGY; HM-A-IV - COMMON PHARMACEUTICALS; HM-A-V - GLOSSARY; … 4 more
+- **Hospital Corpsman (Part 2 of 3)** `irp.fas.org/doddir/milmed/corpsman-pt2.pdf` [headings, 400 topics, 178 pages]
+  - Chapter 4; Emergency Medical Care Procedures; General First Aid Rules; Triage; Sorting For Treatment (Tactical); Sorting For Treatment; Sorting For Evacuation; Patient Assessment In The Field; Before Arrival At The Scene; Arrival At The Scene; Primary Survey; Secondary Survey; Pupil; Characteristics; Possible Cause Of; Abnormality; Basic Life Support; Upper Airway Obstruction; Heimlich Maneuver With Victim; Chest Thrusts With Victim; Chest Thrusts With Victim Lying; Manual Removal Of Fore Ign; Breathing; Note: The American Red Cross; Should Be Made To Force Air From; … 375 more
+- **Hospital Corpsman (Part 3 of 3)** `irp.fas.org/doddir/milmed/corpsman-pt3.pdf` [headings, 400 topics, 266 pages]
+  - Chapter 9; Diet And Nutrition; Food Classification; Proteins; Fats; Carbohydrates; Minerals; Vitamins; Vitamin And Mineral Supplements; Water; Guide To Good Eating; The Food Guide Pyramid; Dietary Guidelines; Fats, Oils, & Sweets; Use Sparingly; Milk, Yogurt,; Group; Vegetable; Servings; Fat (Naturally Occurring And Added); Sugars (Added); These Symbols Show Fats, Oils,; Meat, Poultry, Fish; Dry Beans, Eggs; Fruit; … 375 more
+- **Malaria Prevention and Control - Pocket Guide** `irp.fas.org/doddir/milmed/malaria.pdf` [contents, 18 topics, 122 pages]
+  - INTRODUCTION; 1. Malaria: Disease, Life Cycle, Distribution; 2. Prevention; Personal Protective Measures; Chemoprophylaxis; Unit Protective Measures; 3. Diagnosis; 4. Treatment; 5. Glucose-6-Phosphate Dehydrogenase Deficiency; 6. Military Malaria Control Responsibilities; 1. Information & Intelligence Sources; Consultants; 2. Mosquito Vectors and Identification; 3. Laboratory Diagnostic Techniques; 4. Antimalarial Medications; 5. Supplies and Training Aids; 6. Glossary; BIBLIOGRAPHY; INDEX
+- **Military Dermatology (Redacted)** `irp.fas.org/doddir/milmed/milderm.pdf` [outline, 191 topics, 624 pages]
+  - Cover; Title; Contents; Foreword; Preface; Patient Flow in a Theater of Operations; Chapter 1 - Historical Overview and Principles of Diagnosis; Chapter 2 - Cold-Induced Injury; Chapter 3 - Skin Diseases Associated with Excessive Heat, Humidity, and Sunlight; Chapter 4 - Immersion Foot Syndromes; Chapter 5 - Cutaneous Reactions to Nuclear, Biological, and Chemical Warfare; Chapter 6 - Allergic and Irritant Contact Dermatitis; Chapter 7 - Cutaneous Trama and its Treatment; Chapter 8 - Arthropod and Other Animal Bites; Chapter 9 - Arthropod Infestations and Vectors of Disease; Chapter 10 - Viral Hemorrhagic Fevers; Chapter 11 - Rickettsial Diseases; Chapter 12 - Tropical Parasitic Infections; Chapter 13 - Bacterial Skin Diseases; Chapter 14 - Leprosy; Chapter 15 - Cutaneous Tuberculosis; Chapter 16 - Atypical Mycobacterial Diseases; Chapter 17 - Superficial Fungal Skin Diseases; Chapter 18 - Deep Fungal Skin Diseases; Chapter 19 - Sexually Transmitted Diseases; … 3 more
+- **Personnel Dosimetry Guidance** `irp.fas.org/doddir/milmed/dosimetry.pdf` [headings, 20 topics, 30 pages]
+  - Airdc; Alara; Ansi; Arngus; Cede; Dlam; Dodi; Goco; Hqda; Icrp; Ncrp; Otsg; Tede; Usar; Usapa; Electronic Publishing System; Date: 03-19-99; Time: 09:26:52; Pages Set: 28; Doc Status: New Publication
+- **Preventive Medicine** `irp.fas.org/doddir/milmed/preventive.pdf` [headings, 113 topics, 139 pages]
+  - Unclassified; Afpmb Tg 14; Afpmb Tg 15; Afpmb Tg 17; Afpmb Tg 20; Afpmb Tg 24; Afpmb Tg 31; Afpmb Tg 36; Afpmb Tg 41; Afpmb Tg 42; Jcaho; Tb Med 2; Nfpa 10; Nfpa 13; Nfpa 30; Nfpa 70; Nfpa 72; Nfpa 80; Nfpa 82; Nfpa 90A; Nfpa 96; Nfpa 99; Acip; Acoem; Afmic; … 88 more
+- **Preventive Medicine Services** `irp.fas.org/doddir/milmed/prevserv.pdf` [contents, 151 topics, 126 pages]
+  - CHAPTER 1. MEDICAL THREAT; CHAPTER 2. ROLE OF THE SOLDIER AND UNIT LEADER; CHAPTER 5. PREVENTIVE MEDICINE DETACHMENT MOBILIZATION; CHAPTER 8. PREVENTIVE MEDICINE REPORTS; CHAPTER 9. MEDICAL SURVEILLANCE; APPENDIX C. CONDUCT AERIAL SPRAY OPERATIONS; APPENDIX D. COMMANDERS CHECKLIST FOR UNIT MOVEMENT; APPENDIX E. CONDUCT AN ENTOMOLOGICAL SURVEY; APPENDIX F. PREVENTIVE MEDICINE SITE SURVEY CHECKLIST; APPENDIX G. TRAINING PROCEDURES GUIDE
+- **Radiation Health Protection Manual** `irp.fas.org/doddir/milmed/rhpm.pdf` [outline, 81 topics, 58 pages]
+  - RADIATION HEALTH PROTECTION MANUAL
+- **Ship's Medicine Chest and Medical Aid at Sea** `irp.fas.org/doddir/milmed/ships.pdf` [outline, 447 topics, 410 pages]
+  - Cover; THE SHIP’S MEDICINE CHEST AND MEDICAL AID AT SEA; Dedicated to American Merchant Mariners and others who risk their lives at sea.; Disclaimer; Table of Contents; Historical Background; Editorial Board and Other Contributors; Foreword; Introduction and How to Use This Book; SMC-1 History, Physical Examination and Basic Supportive Care; SMC-2 Communicable Disease Prevention; SMC-3 Ship Sanitation; SMC-4 Substance Abuse; SMC-5 Dental Care and Emergencies; SMC-6 Personal Preventive Practices; SMC-7 Ship's Women Health; SMC-8 Responding to Potential Bioterrorism; SMC-9 Legal Issues of Shipboard Medicine; SMC-10 Immersion Hypothermia, Near-Drowning and Water Survival; App. A - STCW Code; App. B - Elementary First Aid; App. C - Medical First Aid; App. D - Medical Care on Board Ship; App. E - Personal Safety and Social Resp; App. F - Additional Health Care Provider Capabilities; … 3 more
+- **Sterilizing Medical, Surgical, Dental, and Veterinary Materiel** `irp.fas.org/doddir/milmed/sterile.pdf` [headings, 7 topics, 7 pages]
+  - Tbmed2; Department Of The Army Technical Bulletin; Sterilizing Medical, Surgical, Dental, And Veterinary Materiel; Tb Med 2; Jcah; Tbmed 2; Distribution:
+- **Unit Field Sanitation Team** `irp.fas.org/doddir/milmed/sanitation.pdf` [outline, 44 topics, 238 pages]
+  - Cover; Table of Contents; Preface; Chapter 1; Chapter 2; Appendix A - Field Sanitation Team Training Course; Appendix B - Checklist of Equipment and Materials for Field Sanitation Team Training; Appendix C - Field Sanitation Team Materials; Appendix D - Sample Unit Standing Operating Procedure for Field Sanitation; Glossary; References; Index; Authentication
+- **US Army Special Forces Medical Handbook (part 1 of 3)** `irp.fas.org/doddir/milmed/sfhandbook-pt1.pdf` [outline, 50 topics, 142 pages]
+  - Cover; Contents; Preface; Chapter 1 - Body Systems; Chapter 2 - Communicable Diseases; Chapter 3 - Clearing Airway & CPR; Chapter 4 - Mental Disorders; Chapter 5 - Nutritional Diseases and Deficiencies; Chapter 6 - Pediatrics; Chapter 7 - Gynecology; Chapter 8 - Obstetrics; Chapter 9 - Orthopedics; Chapter 10 - Burns and Blast Injuries; Chapter 11 - Heat and Cold Injuries; Chapter 12 - Bites (Snake, Insect and Animal); Chapter 13 - Overdose and Poisoning; Chapter 14 - Nuclear, Biological, Chemical (NBC); Chapter 15 - Shock; Chapter 16 - Emergency War Surgery; Chapter 17 - Anesthesia; Chapter 18 - IV Therapy; Chapter 19 - Dental Emergencies and Treatment; Chapter 20 - Preventive Medicine; Chapter 21 - Veterinary Medicine; Chapter 22 - Primitive Medicine; … 7 more
+- **US Army Special Forces Medical Handbook (Part 3 of 3)** `irp.fas.org/doddir/milmed/sfhandbook-pt3.pdf` [title, 0 topics, 123 pages]
+- **US Army Special Forces Military Handbook (Part 2 of 3)** `irp.fas.org/doddir/milmed/sfhandbook-pt2.pdf` [title, 0 topics, 142 pages]
+- **War Psychiatry** `irp.fas.org/doddir/milmed/warpsychiatry.pdf` [outline, 190 topics, 510 pages]
+  - Cover; Coat of Arms Medical Department of the Army; Title; Contents; Foreword; Plates; Preface; Patient Flow in a Theater of Operations; Chapter 1 - Psychiatric Lessons of War; Chapter 2 - Traditional Warfare Combat Stress Cassualties; Chapter 3 - Disorders of Frustration and Loneliness; Chapter 4 - Neuropsychiatric Casualties of Nuclear, Biological, and Chemical Warfare; Chapter 5 - Psychiatric Principles of Future Warfare; Chapter 6 - A Psychological Model of Combat Stress; Chapter 7 - U.S. Army Combat Psychiatry; Chapter 8 - U.S. Air Force Combat Psychiatry; Chapter 9 - U.S. Naval Combat Psychiatry; Chapter 10 - Combat Stress Control in Joint Operations; Chapter 11 - Debriefing Following Combat; Chapter 12 - Postcombat Reentry; Chapter 13 - Behavior Consequences of Traumatic Brain Injury; Chapter 14 - Disabling and Disfiguring Injuries; Chapter 15 - Conversion Disorders; Chapter 16 - Chronic Post-Traumatic Stress Disorder; Chapter 17 - The Prisoner of War; … 5 more
+
+### medlineplus.gov_en_all_2025-01 (2850 PDFs)
+
+- **10q26 deletion syndrome** `medlineplus.gov/download/genetics/condition/10q26-deletion-syndrome.pdf` [title, 0 topics, 3 pages]
+- **15q11-q13 duplication syndrome** `medlineplus.gov/download/genetics/condition/15q11-q13-duplication-syndrome.pdf` [title, 0 topics, 6 pages]
+- **15q13.3 microdeletion** `medlineplus.gov/download/genetics/condition/15q133-microdeletion.pdf` [title, 0 topics, 5 pages]
+- **15q24 microdeletion** `medlineplus.gov/download/genetics/condition/15q24-microdeletion.pdf` [title, 0 topics, 3 pages]
+- **16p11.2 deletion syndrome** `medlineplus.gov/download/genetics/condition/16p112-deletion-syndrome.pdf` [title, 0 topics, 4 pages]
+- **16p11.2 duplication** `medlineplus.gov/download/genetics/condition/16p112-duplication.pdf` [title, 0 topics, 5 pages]
+- **16p12.2 microdeletion** `medlineplus.gov/download/genetics/condition/16p122-microdeletion.pdf` [title, 0 topics, 4 pages]
+- **17 alpha-hydroxylase/17,20-lyase deficiency** `medlineplus.gov/download/genetics/condition/17-alpha-hydroxylase-17-20-lyase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **17-beta hydroxysteroid dehydrogenase 3 deficiency** `medlineplus.gov/download/genetics/condition/17-beta-hydroxysteroid-dehydrogenase-3-deficiency.pdf` [title, 0 topics, 4 pages]
+- **17q12 deletion syndrome** `medlineplus.gov/download/genetics/condition/17q12-deletion-syndrome.pdf` [title, 0 topics, 4 pages]
+- **17q12 duplication** `medlineplus.gov/download/genetics/condition/17q12-duplication.pdf` [title, 0 topics, 4 pages]
+- **19p13.13 deletion syndrome** `medlineplus.gov/download/genetics/condition/19p1313-deletion-syndrome.pdf` [title, 0 topics, 4 pages]
+- **1p36 deletion syndrome** `medlineplus.gov/download/genetics/condition/1p36-deletion-syndrome.pdf` [title, 0 topics, 4 pages]
+- **1q21.1 microdeletion** `medlineplus.gov/download/genetics/condition/1q211-microdeletion.pdf` [title, 0 topics, 5 pages]
+- **1q21.1 microduplication** `medlineplus.gov/download/genetics/condition/1q211-microduplication.pdf` [title, 0 topics, 4 pages]
+- **2-hydroxyglutaric aciduria** `medlineplus.gov/download/genetics/condition/2-hydroxyglutaric-aciduria.pdf` [title, 0 topics, 5 pages]
+- **21-hydroxylase deficiency** `medlineplus.gov/download/genetics/condition/21-hydroxylase-deficiency.pdf` [title, 0 topics, 5 pages]
+- **22q11.2 deletion syndrome** `medlineplus.gov/download/genetics/condition/22q112-deletion-syndrome.pdf` [title, 0 topics, 5 pages]
+- **22q11.2 duplication** `medlineplus.gov/download/genetics/condition/22q112-duplication.pdf` [title, 0 topics, 3 pages]
+- **22q13.3 deletion syndrome** `medlineplus.gov/download/genetics/condition/22q133-deletion-syndrome.pdf` [title, 0 topics, 4 pages]
+- **2q37 deletion syndrome** `medlineplus.gov/download/genetics/condition/2q37-deletion-syndrome.pdf` [title, 0 topics, 4 pages]
+- **3-beta-hydroxysteroid dehydrogenase deficiency** `medlineplus.gov/download/genetics/condition/3-beta-hydroxysteroid-dehydrogenase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **3-hydroxy-3-methylglutaryl-CoA lyase deficiency** `medlineplus.gov/download/genetics/condition/3-hydroxy-3-methylglutaryl-coa-lyase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **3-hydroxyacyl-CoA dehydrogenase deficiency** `medlineplus.gov/download/genetics/condition/3-hydroxyacyl-coa-dehydrogenase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **3-M syndrome** `medlineplus.gov/download/genetics/condition/3-m-syndrome.pdf` [title, 0 topics, 5 pages]
+- **3-methylcrotonyl-CoA carboxylase deficiency** `medlineplus.gov/download/genetics/condition/3-methylcrotonyl-coa-carboxylase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **3-methylglutaconyl-CoA hydratase deficiency** `medlineplus.gov/download/genetics/condition/3-methylglutaconyl-coa-hydratase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **3MC syndrome** `medlineplus.gov/download/genetics/condition/3mc-syndrome.pdf` [title, 0 topics, 5 pages]
+- **3p deletion syndrome** `medlineplus.gov/download/genetics/condition/3p-deletion-syndrome.pdf` [title, 0 topics, 4 pages]
+- **3q29 microdeletion syndrome** `medlineplus.gov/download/genetics/condition/3q29-microdeletion-syndrome.pdf` [title, 0 topics, 4 pages]
+- **3q29 microduplication syndrome** `medlineplus.gov/download/genetics/condition/3q29-microduplication-syndrome.pdf` [title, 0 topics, 3 pages]
+- **46,XX testicular difference of sex development** `medlineplus.gov/download/genetics/condition/46xx-testicular-difference-of-sex-development.pdf` [title, 0 topics, 5 pages]
+- **47,XYY syndrome** `medlineplus.gov/download/genetics/condition/47xyy-syndrome.pdf` [title, 0 topics, 4 pages]
+- **48,XXXY syndrome** `medlineplus.gov/download/genetics/condition/48xxxy-syndrome.pdf` [title, 0 topics, 4 pages]
+- **48,XXYY syndrome** `medlineplus.gov/download/genetics/condition/48xxyy-syndrome.pdf` [title, 0 topics, 4 pages]
+- **49,XXXXY syndrome** `medlineplus.gov/download/genetics/condition/49xxxxy-syndrome.pdf` [title, 0 topics, 4 pages]
+- **5-alpha reductase deficiency** `medlineplus.gov/download/genetics/condition/5-alpha-reductase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **5q minus syndrome** `medlineplus.gov/download/genetics/condition/5q-minus-syndrome.pdf` [title, 0 topics, 4 pages]
+- **5q31.3 microdeletion syndrome** `medlineplus.gov/download/genetics/condition/5q313-microdeletion-syndrome.pdf` [title, 0 topics, 3 pages]
+- **6q24-related transient neonatal diabetes mellitus** `medlineplus.gov/download/genetics/condition/6q24-related-transient-neonatal-diabetes-mellitus.pdf` [title, 0 topics, 5 pages]
+- **7q11.23 duplication syndrome** `medlineplus.gov/download/genetics/condition/7q1123-duplication-syndrome.pdf` [title, 0 topics, 5 pages]
+- **8p11 myeloproliferative syndrome** `medlineplus.gov/download/genetics/condition/8p11-myeloproliferative-syndrome.pdf` [title, 0 topics, 3 pages]
+- **9q22.3 microdeletion** `medlineplus.gov/download/genetics/condition/9q223-microdeletion.pdf` [title, 0 topics, 4 pages]
+- **AAAS gene** `medlineplus.gov/download/genetics/gene/aaas.pdf` [title, 0 topics, 3 pages]
+- **Aarskog-Scott syndrome** `medlineplus.gov/download/genetics/condition/aarskog-scott-syndrome.pdf` [title, 0 topics, 4 pages]
+- **AASS gene** `medlineplus.gov/download/genetics/gene/aass.pdf` [title, 0 topics, 3 pages]
+- **ABAT gene** `medlineplus.gov/download/genetics/gene/abat.pdf` [title, 0 topics, 3 pages]
+- **ABCA1 gene** `medlineplus.gov/download/genetics/gene/abca1.pdf` [title, 0 topics, 4 pages]
+- **ABCA12 gene** `medlineplus.gov/download/genetics/gene/abca12.pdf` [title, 0 topics, 4 pages]
+- **ABCA3 gene** `medlineplus.gov/download/genetics/gene/abca3.pdf` [title, 0 topics, 3 pages]
+- **ABCA4 gene** `medlineplus.gov/download/genetics/gene/abca4.pdf` [title, 0 topics, 3 pages]
+- **ABCB11 gene** `medlineplus.gov/download/genetics/gene/abcb11.pdf` [title, 0 topics, 4 pages]
+- **ABCB4 gene** `medlineplus.gov/download/genetics/gene/abcb4.pdf` [title, 0 topics, 5 pages]
+- **ABCB7 gene** `medlineplus.gov/download/genetics/gene/abcb7.pdf` [title, 0 topics, 3 pages]
+- **ABCC2 gene** `medlineplus.gov/download/genetics/gene/abcc2.pdf` [title, 0 topics, 3 pages]
+- **ABCC6 gene** `medlineplus.gov/download/genetics/gene/abcc6.pdf` [title, 0 topics, 5 pages]
+- **ABCC8 gene** `medlineplus.gov/download/genetics/gene/abcc8.pdf` [title, 0 topics, 4 pages]
+- **ABCC9 gene** `medlineplus.gov/download/genetics/gene/abcc9.pdf` [title, 0 topics, 4 pages]
+- **ABCD1 gene** `medlineplus.gov/download/genetics/gene/abcd1.pdf` [title, 0 topics, 3 pages]
+- **ABCD4 gene** `medlineplus.gov/download/genetics/gene/abcd4.pdf` [title, 0 topics, 3 pages]
+- **ABCG2 gene** `medlineplus.gov/download/genetics/gene/abcg2.pdf` [title, 0 topics, 4 pages]
+- **ABCG5 gene** `medlineplus.gov/download/genetics/gene/abcg5.pdf` [title, 0 topics, 4 pages]
+- **ABCG8 gene** `medlineplus.gov/download/genetics/gene/abcg8.pdf` [title, 0 topics, 4 pages]
+- **Abdominal wall defect** `medlineplus.gov/download/genetics/condition/abdominal-wall-defect.pdf` [title, 0 topics, 4 pages]
+- **Abetalipoproteinemia** `medlineplus.gov/download/genetics/condition/abetalipoproteinemia.pdf` [title, 0 topics, 4 pages]
+- **ABHD5 gene** `medlineplus.gov/download/genetics/gene/abhd5.pdf` [title, 0 topics, 3 pages]
+- **ABL1 gene** `medlineplus.gov/download/genetics/gene/abl1.pdf` [title, 0 topics, 4 pages]
+- **About MedlinePlus** `medlineplus.gov/about/aboutmedlineplus.pdf` [title, 0 topics, 2 pages]
+- **ACAD8 gene** `medlineplus.gov/download/genetics/gene/acad8.pdf` [title, 0 topics, 3 pages]
+- **ACAD9 deficiency** `medlineplus.gov/download/genetics/condition/acad9-deficiency.pdf` [title, 0 topics, 4 pages]
+- **ACAD9 gene** `medlineplus.gov/download/genetics/gene/acad9.pdf` [title, 0 topics, 3 pages]
+- **ACADM gene** `medlineplus.gov/download/genetics/gene/acadm.pdf` [title, 0 topics, 3 pages]
+- **ACADS gene** `medlineplus.gov/download/genetics/gene/acads.pdf` [title, 0 topics, 4 pages]
+- **ACADSB gene** `medlineplus.gov/download/genetics/gene/acadsb.pdf` [title, 0 topics, 3 pages]
+- **ACADVL gene** `medlineplus.gov/download/genetics/gene/acadvl.pdf` [title, 0 topics, 3 pages]
+- **ACAN gene** `medlineplus.gov/download/genetics/gene/acan.pdf` [title, 0 topics, 4 pages]
+- **ACAT1 gene** `medlineplus.gov/download/genetics/gene/acat1.pdf` [title, 0 topics, 3 pages]
+- **Acatalasemia** `medlineplus.gov/download/genetics/condition/acatalasemia.pdf` [title, 0 topics, 3 pages]
+- **ACE gene** `medlineplus.gov/download/genetics/gene/ace.pdf` [title, 0 topics, 5 pages]
+- **Aceruloplasminemia** `medlineplus.gov/download/genetics/condition/aceruloplasminemia.pdf` [title, 0 topics, 4 pages]
+- **Achondrogenesis** `medlineplus.gov/download/genetics/condition/achondrogenesis.pdf` [title, 0 topics, 5 pages]
+- **Achondroplasia** `medlineplus.gov/download/genetics/condition/achondroplasia.pdf` [title, 0 topics, 4 pages]
+- **Achromatopsia** `medlineplus.gov/download/genetics/condition/achromatopsia.pdf` [title, 0 topics, 5 pages]
+- **ACOX1 gene** `medlineplus.gov/download/genetics/gene/acox1.pdf` [title, 0 topics, 3 pages]
+- **ACP5 gene** `medlineplus.gov/download/genetics/gene/acp5.pdf` [title, 0 topics, 3 pages]
+- **Acrocallosal syndrome** `medlineplus.gov/download/genetics/condition/acrocallosal-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Acromicric dysplasia** `medlineplus.gov/download/genetics/condition/acromicric-dysplasia.pdf` [title, 0 topics, 3 pages]
+- **ACSF3 gene** `medlineplus.gov/download/genetics/gene/acsf3.pdf` [title, 0 topics, 3 pages]
+- **ACTA1 gene** `medlineplus.gov/download/genetics/gene/acta1.pdf` [title, 0 topics, 5 pages]
+- **ACTA2 gene** `medlineplus.gov/download/genetics/gene/acta2.pdf` [title, 0 topics, 4 pages]
+- **ACTB gene** `medlineplus.gov/download/genetics/gene/actb.pdf` [title, 0 topics, 3 pages]
+- **ACTG1 gene** `medlineplus.gov/download/genetics/gene/actg1.pdf` [title, 0 topics, 4 pages]
+- **ACTG2 gene** `medlineplus.gov/download/genetics/gene/actg2.pdf` [title, 0 topics, 4 pages]
+- **Actin-accumulation myopathy** `medlineplus.gov/download/genetics/condition/actin-accumulation-myopathy.pdf` [title, 0 topics, 4 pages]
+- **Action myoclonusŒrenal failure syndrome** `medlineplus.gov/download/genetics/condition/action-myoclonus-renal-failure-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Activated PI3K-delta syndrome** `medlineplus.gov/download/genetics/condition/activated-pi3k-delta-syndrome.pdf` [title, 0 topics, 5 pages]
+- **Acute necrotizing encephalopathy type 1** `medlineplus.gov/download/genetics/condition/acute-necrotizing-encephalopathy-type-1.pdf` [title, 0 topics, 5 pages]
+- **Acute promyelocytic leukemia** `medlineplus.gov/download/genetics/condition/acute-promyelocytic-leukemia.pdf` [title, 0 topics, 4 pages]
+- **ACVR1 gene** `medlineplus.gov/download/genetics/gene/acvr1.pdf` [title, 0 topics, 5 pages]
+- **ACVRL1 gene** `medlineplus.gov/download/genetics/gene/acvrl1.pdf` [title, 0 topics, 4 pages]
+- **ACY1 gene** `medlineplus.gov/download/genetics/gene/acy1.pdf` [title, 0 topics, 3 pages]
+- **ADA gene** `medlineplus.gov/download/genetics/gene/ada.pdf` [title, 0 topics, 3 pages]
+- **ADA2 gene** `medlineplus.gov/download/genetics/gene/ada2.pdf` [title, 0 topics, 3 pages]
+- **Adams-Oliver syndrome** `medlineplus.gov/download/genetics/condition/adams-oliver-syndrome.pdf` [title, 0 topics, 6 pages]
+- **ADAMTS10 gene** `medlineplus.gov/download/genetics/gene/adamts10.pdf` [title, 0 topics, 3 pages]
+- **ADAMTS13 gene** `medlineplus.gov/download/genetics/gene/adamts13.pdf` [title, 0 topics, 3 pages]
+- **ADAMTS2 gene** `medlineplus.gov/download/genetics/gene/adamts2.pdf` [title, 0 topics, 3 pages]
+- **ADAMTSL2 gene** `medlineplus.gov/download/genetics/gene/adamtsl2.pdf` [title, 0 topics, 3 pages]
+- **ADAMTSL4 gene** `medlineplus.gov/download/genetics/gene/adamtsl4.pdf` [title, 0 topics, 3 pages]
+- **ADAR gene** `medlineplus.gov/download/genetics/gene/adar.pdf` [title, 0 topics, 4 pages]
+- **ADCY5 gene** `medlineplus.gov/download/genetics/gene/adcy5.pdf` [title, 0 topics, 3 pages]
+- **ADCY5-related dyskinesia** `medlineplus.gov/download/genetics/condition/adcy5-related-dyskinesia.pdf` [title, 0 topics, 4 pages]
+- **Adenine phosphoribosyltransferase deficiency** `medlineplus.gov/download/genetics/condition/adenine-phosphoribosyltransferase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Adenosine deaminase 2 deficiency** `medlineplus.gov/download/genetics/condition/adenosine-deaminase-2-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Adenosine deaminase deficiency** `medlineplus.gov/download/genetics/condition/adenosine-deaminase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Adenosine monophosphate deaminase deficiency** `medlineplus.gov/download/genetics/condition/adenosine-monophosphate-deaminase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Adenylosuccinate lyase deficiency** `medlineplus.gov/download/genetics/condition/adenylosuccinate-lyase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Adermatoglyphia** `medlineplus.gov/download/genetics/condition/adermatoglyphia.pdf` [title, 0 topics, 3 pages]
+- **ADGRE2 gene** `medlineplus.gov/download/genetics/gene/adgre2.pdf` [title, 0 topics, 3 pages]
+- **ADGRG1 gene** `medlineplus.gov/download/genetics/gene/adgrg1.pdf` [title, 0 topics, 4 pages]
+- **Adiposis dolorosa** `medlineplus.gov/download/genetics/condition/adiposis-dolorosa.pdf` [title, 0 topics, 4 pages]
+- **ADNP gene** `medlineplus.gov/download/genetics/gene/adnp.pdf` [title, 0 topics, 3 pages]
+- **ADNP syndrome** `medlineplus.gov/download/genetics/condition/adnp-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Adolescent idiopathic scoliosis** `medlineplus.gov/download/genetics/condition/adolescent-idiopathic-scoliosis.pdf` [title, 0 topics, 3 pages]
+- **ADSL gene** `medlineplus.gov/download/genetics/gene/adsl.pdf` [title, 0 topics, 3 pages]
+- **Adult polyglucosan body disease** `medlineplus.gov/download/genetics/condition/adult-polyglucosan-body-disease.pdf` [title, 0 topics, 4 pages]
+- **Adult-onset leukoencephalopathy with axonal spheroids and pigmented glia** `medlineplus.gov/download/genetics/condition/adult-onset-leukoencephalopathy-with-axonal-spheroids-and-pigmented-glia.pdf` [title, 0 topics, 4 pages]
+- **AFF2 gene** `medlineplus.gov/download/genetics/gene/aff2.pdf` [title, 0 topics, 3 pages]
+- **AFF4 gene** `medlineplus.gov/download/genetics/gene/aff4.pdf` [title, 0 topics, 3 pages]
+- **African iron overload** `medlineplus.gov/download/genetics/condition/african-iron-overload.pdf` [title, 0 topics, 4 pages]
+- **AGA gene** `medlineplus.gov/download/genetics/gene/aga.pdf` [title, 0 topics, 3 pages]
+- **Age-related hearing loss** `medlineplus.gov/download/genetics/condition/age-related-hearing-loss.pdf` [title, 0 topics, 5 pages]
+- **Age-related macular degeneration** `medlineplus.gov/download/genetics/condition/age-related-macular-degeneration.pdf` [title, 0 topics, 8 pages]
+- **AGL gene** `medlineplus.gov/download/genetics/gene/agl.pdf` [title, 0 topics, 3 pages]
+- **AGPAT2 gene** `medlineplus.gov/download/genetics/gene/agpat2.pdf` [title, 0 topics, 3 pages]
+- **AGPS gene** `medlineplus.gov/download/genetics/gene/agps.pdf` [title, 0 topics, 3 pages]
+- **AGT gene** `medlineplus.gov/download/genetics/gene/agt.pdf` [title, 0 topics, 3 pages]
+- **AGTR1 gene** `medlineplus.gov/download/genetics/gene/agtr1.pdf` [title, 0 topics, 4 pages]
+- **AGXT gene** `medlineplus.gov/download/genetics/gene/agxt.pdf` [title, 0 topics, 3 pages]
+- **AHCY gene** `medlineplus.gov/download/genetics/gene/ahcy.pdf` [title, 0 topics, 3 pages]
+- **AHDC1 gene** `medlineplus.gov/download/genetics/gene/ahdc1.pdf` [title, 0 topics, 3 pages]
+- **Aicardi syndrome** `medlineplus.gov/download/genetics/condition/aicardi-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Aicardi-Goutières syndrome** `medlineplus.gov/download/genetics/condition/aicardi-goutieres-syndrome.pdf` [title, 0 topics, 8 pages]
+- **AIP gene** `medlineplus.gov/download/genetics/gene/aip.pdf` [title, 0 topics, 4 pages]
+- **AIRE gene** `medlineplus.gov/download/genetics/gene/aire.pdf` [title, 0 topics, 4 pages]
+- **AKR1D1 gene** `medlineplus.gov/download/genetics/gene/akr1d1.pdf` [title, 0 topics, 3 pages]
+- **AKT1 gene** `medlineplus.gov/download/genetics/gene/akt1.pdf` [title, 0 topics, 4 pages]
+- **AKT3 gene** `medlineplus.gov/download/genetics/gene/akt3.pdf` [title, 0 topics, 4 pages]
+- **ALAD gene** `medlineplus.gov/download/genetics/gene/alad.pdf` [title, 0 topics, 4 pages]
+- **Alagille syndrome** `medlineplus.gov/download/genetics/condition/alagille-syndrome.pdf` [title, 0 topics, 4 pages]
+- **ALAS2 gene** `medlineplus.gov/download/genetics/gene/alas2.pdf` [title, 0 topics, 4 pages]
+- **Alcohol use disorder** `medlineplus.gov/download/genetics/condition/alcohol-use-disorder.pdf` [title, 0 topics, 5 pages]
+- **ALDH18A1 gene** `medlineplus.gov/download/genetics/gene/aldh18a1.pdf` [title, 0 topics, 4 pages]
+- **ALDH3A2 gene** `medlineplus.gov/download/genetics/gene/aldh3a2.pdf` [title, 0 topics, 3 pages]
+- **ALDH4A1 gene** `medlineplus.gov/download/genetics/gene/aldh4a1.pdf` [title, 0 topics, 3 pages]
+- **ALDH5A1 gene** `medlineplus.gov/download/genetics/gene/aldh5a1.pdf` [title, 0 topics, 3 pages]
+- **ALDH7A1 gene** `medlineplus.gov/download/genetics/gene/aldh7a1.pdf` [title, 0 topics, 3 pages]
+- **ALDOB gene** `medlineplus.gov/download/genetics/gene/aldob.pdf` [title, 0 topics, 3 pages]
+- **Aldosterone-producing adenoma** `medlineplus.gov/download/genetics/condition/aldosterone-producing-adenoma.pdf` [title, 0 topics, 4 pages]
+- **Alexander disease** `medlineplus.gov/download/genetics/condition/alexander-disease.pdf` [title, 0 topics, 4 pages]
+- **ALG1 gene** `medlineplus.gov/download/genetics/gene/alg1.pdf` [title, 0 topics, 3 pages]
+- **ALG1-congenital disorder of glycosylation** `medlineplus.gov/download/genetics/condition/alg1-congenital-disorder-of-glycosylation.pdf` [title, 0 topics, 4 pages]
+- **ALG12 gene** `medlineplus.gov/download/genetics/gene/alg12.pdf` [title, 0 topics, 3 pages]
+- **ALG12-congenital disorder of glycosylation** `medlineplus.gov/download/genetics/condition/alg12-congenital-disorder-of-glycosylation.pdf` [title, 0 topics, 4 pages]
+- **ALG6 gene** `medlineplus.gov/download/genetics/gene/alg6.pdf` [title, 0 topics, 3 pages]
+- **ALG6-congenital disorder of glycosylation** `medlineplus.gov/download/genetics/condition/alg6-congenital-disorder-of-glycosylation.pdf` [title, 0 topics, 4 pages]
+- **ALK gene** `medlineplus.gov/download/genetics/gene/alk.pdf` [title, 0 topics, 4 pages]
+- **Alkaptonuria** `medlineplus.gov/download/genetics/condition/alkaptonuria.pdf` [title, 0 topics, 3 pages]
+- **Allan-Herndon-Dudley syndrome** `medlineplus.gov/download/genetics/condition/allan-herndon-dudley-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Allergic asthma** `medlineplus.gov/download/genetics/condition/allergic-asthma.pdf` [title, 0 topics, 4 pages]
+- **ALMS1 gene** `medlineplus.gov/download/genetics/gene/alms1.pdf` [title, 0 topics, 4 pages]
+- **Alopecia areata** `medlineplus.gov/download/genetics/condition/alopecia-areata.pdf` [title, 0 topics, 5 pages]
+- **ALOX12B gene** `medlineplus.gov/download/genetics/gene/alox12b.pdf` [title, 0 topics, 3 pages]
+- **ALOXE3 gene** `medlineplus.gov/download/genetics/gene/aloxe3.pdf` [title, 0 topics, 3 pages]
+- **Alpers-Huttenlocher syndrome** `medlineplus.gov/download/genetics/condition/alpers-huttenlocher-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Alpha thalassemia** `medlineplus.gov/download/genetics/condition/alpha-thalassemia.pdf` [title, 0 topics, 4 pages]
+- **Alpha thalassemia X-linked intellectual disability syndrome** `medlineplus.gov/download/genetics/condition/alpha-thalassemia-x-linked-intellectual-disability-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Alpha-1 antitrypsin deficiency** `medlineplus.gov/download/genetics/condition/alpha-1-antitrypsin-deficiency.pdf` [title, 0 topics, 5 pages]
+- **Alpha-mannosidosis** `medlineplus.gov/download/genetics/condition/alpha-mannosidosis.pdf` [title, 0 topics, 4 pages]
+- **Alpha-methylacyl-CoA racemase deficiency** `medlineplus.gov/download/genetics/condition/alpha-methylacyl-coa-racemase-deficiency.pdf` [title, 0 topics, 3 pages]
+- **ALPL gene** `medlineplus.gov/download/genetics/gene/alpl.pdf` [title, 0 topics, 4 pages]
+- **Alport syndrome** `medlineplus.gov/download/genetics/condition/alport-syndrome.pdf` [title, 0 topics, 5 pages]
+- **ALS2 gene** `medlineplus.gov/download/genetics/gene/als2.pdf` [title, 0 topics, 4 pages]
+- **Alström syndrome** `medlineplus.gov/download/genetics/condition/alstrom-syndrome.pdf` [title, 0 topics, 3 pages]
+- **Alternating hemiplegia of childhood** `medlineplus.gov/download/genetics/condition/alternating-hemiplegia-of-childhood.pdf` [title, 0 topics, 4 pages]
+- **Alveolar capillary dysplasia with misalignment of pulmonary veins** `medlineplus.gov/download/genetics/condition/alveolar-capillary-dysplasia-with-misalignment-of-pulmonary-veins.pdf` [title, 0 topics, 5 pages]
+- **ALX1 gene** `medlineplus.gov/download/genetics/gene/alx1.pdf` [title, 0 topics, 3 pages]
+- **ALX3 gene** `medlineplus.gov/download/genetics/gene/alx3.pdf` [title, 0 topics, 3 pages]
+- **ALX4 gene** `medlineplus.gov/download/genetics/gene/alx4.pdf` [title, 0 topics, 4 pages]
+- **Alzheimer&#x27;s disease** `medlineplus.gov/download/genetics/condition/alzheimers-disease.pdf` [title, 0 topics, 5 pages]
+- **AMACR gene** `medlineplus.gov/download/genetics/gene/amacr.pdf` [title, 0 topics, 3 pages]
+- **Amelogenesis imperfecta** `medlineplus.gov/download/genetics/condition/amelogenesis-imperfecta.pdf` [title, 0 topics, 5 pages]
+- **AMELX gene** `medlineplus.gov/download/genetics/gene/amelx.pdf` [title, 0 topics, 3 pages]
+- **AMER1 gene** `medlineplus.gov/download/genetics/gene/amer1.pdf` [title, 0 topics, 4 pages]
+- **AMH gene** `medlineplus.gov/download/genetics/gene/amh.pdf` [title, 0 topics, 3 pages]
+- **AMHR2 gene** `medlineplus.gov/download/genetics/gene/amhr2.pdf` [title, 0 topics, 3 pages]
+- **Aminoacylase 1 deficiency** `medlineplus.gov/download/genetics/condition/aminoacylase-1-deficiency.pdf` [title, 0 topics, 3 pages]
+- **Amish lethal microcephaly** `medlineplus.gov/download/genetics/condition/amish-lethal-microcephaly.pdf` [title, 0 topics, 3 pages]
+- **AMN gene** `medlineplus.gov/download/genetics/gene/amn.pdf` [title, 0 topics, 3 pages]
+- **AMPD1 gene** `medlineplus.gov/download/genetics/gene/ampd1.pdf` [title, 0 topics, 3 pages]
+- **AMT gene** `medlineplus.gov/download/genetics/gene/amt.pdf` [title, 0 topics, 3 pages]
+- **Amyotrophic lateral sclerosis** `medlineplus.gov/download/genetics/condition/amyotrophic-lateral-sclerosis.pdf` [title, 0 topics, 8 pages]
+- **Anauxetic dysplasia** `medlineplus.gov/download/genetics/condition/anauxetic-dysplasia.pdf` [title, 0 topics, 4 pages]
+- **Andermann syndrome** `medlineplus.gov/download/genetics/condition/andermann-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Andersen-Tawil syndrome** `medlineplus.gov/download/genetics/condition/andersen-tawil-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Androgen insensitivity syndrome** `medlineplus.gov/download/genetics/condition/androgen-insensitivity-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Androgenetic alopecia** `medlineplus.gov/download/genetics/condition/androgenetic-alopecia.pdf` [title, 0 topics, 4 pages]
+- **Anencephaly** `medlineplus.gov/download/genetics/condition/anencephaly.pdf` [title, 0 topics, 4 pages]
+- **Angelman syndrome** `medlineplus.gov/download/genetics/condition/angelman-syndrome.pdf` [title, 0 topics, 5 pages]
+- **Anhidrotic ectodermal dysplasia with immune deficiency** `medlineplus.gov/download/genetics/condition/anhidrotic-ectodermal-dysplasia-with-immune-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Aniridia** `medlineplus.gov/download/genetics/condition/aniridia.pdf` [title, 0 topics, 3 pages]
+- **ANK1 gene** `medlineplus.gov/download/genetics/gene/ank1.pdf` [title, 0 topics, 3 pages]
+- **ANK2 gene** `medlineplus.gov/download/genetics/gene/ank2.pdf` [title, 0 topics, 4 pages]
+- **ANKH gene** `medlineplus.gov/download/genetics/gene/ankh.pdf` [title, 0 topics, 5 pages]
+- **ANKRD11 gene** `medlineplus.gov/download/genetics/gene/ankrd11.pdf` [title, 0 topics, 4 pages]
+- **Ankyloblepharon-ectodermal defects-cleft lip/palate syndrome** `medlineplus.gov/download/genetics/condition/ankyloblepharon-ectodermal-defects-cleft-lip-palate-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Ankylosing spondylitis** `medlineplus.gov/download/genetics/condition/ankylosing-spondylitis.pdf` [title, 0 topics, 6 pages]
+- **Ankyrin-B syndrome** `medlineplus.gov/download/genetics/condition/ankyrin-b-syndrome.pdf` [title, 0 topics, 4 pages]
+- **ANO5 gene** `medlineplus.gov/download/genetics/gene/ano5.pdf` [title, 0 topics, 5 pages]
+- **Anonychia congenita** `medlineplus.gov/download/genetics/condition/anonychia-congenita.pdf` [title, 0 topics, 3 pages]
+- **ANOS1 gene** `medlineplus.gov/download/genetics/gene/anos1.pdf` [title, 0 topics, 4 pages]
+- **Antiphospholipid syndrome** `medlineplus.gov/download/genetics/condition/antiphospholipid-syndrome.pdf` [title, 0 topics, 5 pages]
+- **ANTXR2 gene** `medlineplus.gov/download/genetics/gene/antxr2.pdf` [title, 0 topics, 4 pages]
+- **APC gene** `medlineplus.gov/download/genetics/gene/apc.pdf` [title, 0 topics, 5 pages]
+- **Apert syndrome** `medlineplus.gov/download/genetics/condition/apert-syndrome.pdf` [title, 0 topics, 4 pages]
+- **APOA1 gene** `medlineplus.gov/download/genetics/gene/apoa1.pdf` [title, 0 topics, 4 pages]
+- **APOB gene** `medlineplus.gov/download/genetics/gene/apob.pdf` [title, 0 topics, 5 pages]
+- **APOE gene** `medlineplus.gov/download/genetics/gene/apoe.pdf` [title, 0 topics, 5 pages]
+- **APP gene** `medlineplus.gov/download/genetics/gene/app.pdf` [title, 0 topics, 5 pages]
+- **APRT gene** `medlineplus.gov/download/genetics/gene/aprt.pdf` [title, 0 topics, 3 pages]
+- **APTX gene** `medlineplus.gov/download/genetics/gene/aptx.pdf` [title, 0 topics, 3 pages]
+- **AQP2 gene** `medlineplus.gov/download/genetics/gene/aqp2.pdf` [title, 0 topics, 3 pages]
+- **AR gene** `medlineplus.gov/download/genetics/gene/ar.pdf` [title, 0 topics, 4 pages]
+- **ARFGEF2 gene** `medlineplus.gov/download/genetics/gene/arfgef2.pdf` [title, 0 topics, 3 pages]
+- **ARG1 gene** `medlineplus.gov/download/genetics/gene/arg1.pdf` [title, 0 topics, 3 pages]
+- **Arginase deficiency** `medlineplus.gov/download/genetics/condition/arginase-deficiency.pdf` [title, 0 topics, 3 pages]
+- **Arginine vasopressin deficiency** `medlineplus.gov/download/genetics/condition/arginine-vasopressin-deficiency.pdf` [title, 0 topics, 5 pages]
+- **Arginine vasopressin resistance** `medlineplus.gov/download/genetics/condition/arginine-vasopressin-resistance.pdf` [title, 0 topics, 5 pages]
+- **Arginine:glycine amidinotransferase deficiency** `medlineplus.gov/download/genetics/condition/arginineglycine-amidinotransferase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Argininosuccinic aciduria** `medlineplus.gov/download/genetics/condition/argininosuccinic-aciduria.pdf` [title, 0 topics, 4 pages]
+- **ARHGAP31 gene** `medlineplus.gov/download/genetics/gene/arhgap31.pdf` [title, 0 topics, 3 pages]
+- **ARID1A gene** `medlineplus.gov/download/genetics/gene/arid1a.pdf` [title, 0 topics, 4 pages]
+- **ARID1B gene** `medlineplus.gov/download/genetics/gene/arid1b.pdf` [title, 0 topics, 5 pages]
+- **ARMC5 gene** `medlineplus.gov/download/genetics/gene/armc5.pdf` [title, 0 topics, 3 pages]
+- **ARMS2 gene** `medlineplus.gov/download/genetics/gene/arms2.pdf` [title, 0 topics, 3 pages]
+- **Aromatase deficiency** `medlineplus.gov/download/genetics/condition/aromatase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Aromatase excess syndrome** `medlineplus.gov/download/genetics/condition/aromatase-excess-syndrome.pdf` [title, 0 topics, 3 pages]
+- **Aromatic l-amino acid decarboxylase deficiency** `medlineplus.gov/download/genetics/condition/aromatic-l-amino-acid-decarboxylase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Arrhythmogenic right ventricular cardiomyopathy** `medlineplus.gov/download/genetics/condition/arrhythmogenic-right-ventricular-cardiomyopathy.pdf` [headings, 1 topics, 6 pages]
+  - With Or Without Atrial Dysfunction And/Or Dilated
+- **ARSA gene** `medlineplus.gov/download/genetics/gene/arsa.pdf` [title, 0 topics, 3 pages]
+- **ARSB gene** `medlineplus.gov/download/genetics/gene/arsb.pdf` [title, 0 topics, 3 pages]
+- **ARSL gene** `medlineplus.gov/download/genetics/gene/arsl.pdf` [title, 0 topics, 3 pages]
+- **Arterial tortuosity syndrome** `medlineplus.gov/download/genetics/condition/arterial-tortuosity-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Arts syndrome** `medlineplus.gov/download/genetics/condition/arts-syndrome.pdf` [title, 0 topics, 4 pages]
+- **ARX gene** `medlineplus.gov/download/genetics/gene/arx.pdf` [title, 0 topics, 6 pages]
+- **ASAH1 gene** `medlineplus.gov/download/genetics/gene/asah1.pdf` [title, 0 topics, 4 pages]
+- **ASH1L gene** `medlineplus.gov/download/genetics/gene/ash1l.pdf` [title, 0 topics, 3 pages]
+- **ASL gene** `medlineplus.gov/download/genetics/gene/asl.pdf` [title, 0 topics, 4 pages]
+- **ASNS gene** `medlineplus.gov/download/genetics/gene/asns.pdf` [title, 0 topics, 3 pages]
+- **ASPA gene** `medlineplus.gov/download/genetics/gene/aspa.pdf` [title, 0 topics, 4 pages]
+- **Asparagine synthetase deficiency** `medlineplus.gov/download/genetics/condition/asparagine-synthetase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Aspartylglucosaminuria** `medlineplus.gov/download/genetics/condition/aspartylglucosaminuria.pdf` [title, 0 topics, 3 pages]
+- **Asphyxiating thoracic dystrophy** `medlineplus.gov/download/genetics/condition/asphyxiating-thoracic-dystrophy.pdf` [title, 0 topics, 5 pages]
+- **ASPM gene** `medlineplus.gov/download/genetics/gene/aspm.pdf` [title, 0 topics, 4 pages]
+- **ASS1 gene** `medlineplus.gov/download/genetics/gene/ass1.pdf` [title, 0 topics, 3 pages]
+- **ASXL1 gene** `medlineplus.gov/download/genetics/gene/asxl1.pdf` [title, 0 topics, 4 pages]
+- **Ataxia neuropathy spectrum** `medlineplus.gov/download/genetics/condition/ataxia-neuropathy-spectrum.pdf` [title, 0 topics, 4 pages]
+- **Ataxia with oculomotor apraxia** `medlineplus.gov/download/genetics/condition/ataxia-with-oculomotor-apraxia.pdf` [title, 0 topics, 6 pages]
+- **Ataxia with vitamin E deficiency** `medlineplus.gov/download/genetics/condition/ataxia-with-vitamin-e-deficiency.pdf` [title, 0 topics, 3 pages]
+- **Ataxia-pancytopenia syndrome** `medlineplus.gov/download/genetics/condition/ataxia-pancytopenia-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Ataxia-telangiectasia** `medlineplus.gov/download/genetics/condition/ataxia-telangiectasia.pdf` [title, 0 topics, 4 pages]
+- **Atelosteogenesis type 1** `medlineplus.gov/download/genetics/condition/atelosteogenesis-type-1.pdf` [title, 0 topics, 3 pages]
+- **Atelosteogenesis type 2** `medlineplus.gov/download/genetics/condition/atelosteogenesis-type-2.pdf` [title, 0 topics, 3 pages]
+- **Atelosteogenesis type 3** `medlineplus.gov/download/genetics/condition/atelosteogenesis-type-3.pdf` [title, 0 topics, 3 pages]
+- **ATG16L1 gene** `medlineplus.gov/download/genetics/gene/atg16l1.pdf` [title, 0 topics, 4 pages]
+- **ATL1 gene** `medlineplus.gov/download/genetics/gene/atl1.pdf` [title, 0 topics, 4 pages]
+- **ATM gene** `medlineplus.gov/download/genetics/gene/atm.pdf` [title, 0 topics, 4 pages]
+- **ATN1 gene** `medlineplus.gov/download/genetics/gene/atn1.pdf` [title, 0 topics, 3 pages]
+- **Atopic dermatitis** `medlineplus.gov/download/genetics/condition/atopic-dermatitis.pdf` [title, 0 topics, 5 pages]
+- **ATP1A1 gene** `medlineplus.gov/download/genetics/gene/atp1a1.pdf` [title, 0 topics, 3 pages]
+- **ATP1A2 gene** `medlineplus.gov/download/genetics/gene/atp1a2.pdf` [title, 0 topics, 4 pages]
+- **ATP1A3 gene** `medlineplus.gov/download/genetics/gene/atp1a3.pdf` [title, 0 topics, 5 pages]
+- **ATP2A1 gene** `medlineplus.gov/download/genetics/gene/atp2a1.pdf` [title, 0 topics, 3 pages]
+- **ATP2A2 gene** `medlineplus.gov/download/genetics/gene/atp2a2.pdf` [title, 0 topics, 3 pages]
+- **ATP2C1 gene** `medlineplus.gov/download/genetics/gene/atp2c1.pdf` [title, 0 topics, 4 pages]
+- **ATP6V0A2 gene** `medlineplus.gov/download/genetics/gene/atp6v0a2.pdf` [title, 0 topics, 4 pages]
+- **ATP6V0A4 gene** `medlineplus.gov/download/genetics/gene/atp6v0a4.pdf` [title, 0 topics, 4 pages]
+- **ATP6V1B1 gene** `medlineplus.gov/download/genetics/gene/atp6v1b1.pdf` [title, 0 topics, 4 pages]
+- **ATP7A gene** `medlineplus.gov/download/genetics/gene/atp7a.pdf` [title, 0 topics, 4 pages]
+- **ATP7B gene** `medlineplus.gov/download/genetics/gene/atp7b.pdf` [title, 0 topics, 3 pages]
+- **ATP8B1 gene** `medlineplus.gov/download/genetics/gene/atp8b1.pdf` [title, 0 topics, 3 pages]
+- **ATRX gene** `medlineplus.gov/download/genetics/gene/atrx.pdf` [title, 0 topics, 4 pages]
+- **Attention-deficit/hyperactivity disorder** `medlineplus.gov/download/genetics/condition/attention-deficit-hyperactivity-disorder.pdf` [title, 0 topics, 5 pages]
+- **ATXN1 gene** `medlineplus.gov/download/genetics/gene/atxn1.pdf` [title, 0 topics, 3 pages]
+- **ATXN2 gene** `medlineplus.gov/download/genetics/gene/atxn2.pdf` [title, 0 topics, 3 pages]
+- **ATXN3 gene** `medlineplus.gov/download/genetics/gene/atxn3.pdf` [title, 0 topics, 3 pages]
+- **Atypical hemolytic-uremic syndrome** `medlineplus.gov/download/genetics/condition/atypical-hemolytic-uremic-syndrome.pdf` [title, 0 topics, 6 pages]
+- **Au-Kline syndrome** `medlineplus.gov/download/genetics/condition/au-kline-syndrome.pdf` [title, 0 topics, 4 pages]
+- **AUH gene** `medlineplus.gov/download/genetics/gene/auh.pdf` [title, 0 topics, 3 pages]
+- **Auriculo-condylar syndrome** `medlineplus.gov/download/genetics/condition/auriculo-condylar-syndrome.pdf` [title, 0 topics, 4 pages]
+- **AURKC gene** `medlineplus.gov/download/genetics/gene/aurkc.pdf` [title, 0 topics, 3 pages]
+- **Autism spectrum disorder** `medlineplus.gov/download/genetics/condition/autism-spectrum-disorder.pdf` [title, 0 topics, 7 pages]
+- **Autoimmune Addison disease** `medlineplus.gov/download/genetics/condition/autoimmune-addison-disease.pdf` [title, 0 topics, 4 pages]
+- **Autoimmune lymphoproliferative syndrome** `medlineplus.gov/download/genetics/condition/autoimmune-lymphoproliferative-syndrome.pdf` [title, 0 topics, 5 pages]
+- **Autoimmune polyendocrinopathy-candidiasis-ectodermal dystrophy** `medlineplus.gov/download/genetics/condition/autoimmune-polyendocrinopathy-candidiasis-ectodermal-dystrophy.pdf` [title, 0 topics, 6 pages]
+- **Autosomal dominant cerebellar ataxia, deafness, and narcolepsy** `medlineplus.gov/download/genetics/condition/autosomal-dominant-cerebellar-ataxia-deafness-and-narcolepsy.pdf` [title, 0 topics, 4 pages]
+- **Autosomal dominant congenital stationary night blindness** `medlineplus.gov/download/genetics/condition/autosomal-dominant-congenital-stationary-night-blindness.pdf` [title, 0 topics, 3 pages]
+- **Autosomal dominant epilepsy with auditory features** `medlineplus.gov/download/genetics/condition/autosomal-dominant-epilepsy-with-auditory-features.pdf` [title, 0 topics, 5 pages]
+- **Autosomal dominant hyper-IgE syndrome** `medlineplus.gov/download/genetics/condition/autosomal-dominant-hyper-ige-syndrome.pdf` [title, 0 topics, 6 pages]
+- **Autosomal dominant hypocalcemia** `medlineplus.gov/download/genetics/condition/autosomal-dominant-hypocalcemia.pdf` [title, 0 topics, 4 pages]
+- **Autosomal dominant leukodystrophy with autonomic disease** `medlineplus.gov/download/genetics/condition/autosomal-dominant-leukodystrophy-with-autonomic-disease.pdf` [title, 0 topics, 4 pages]
+- **Autosomal dominant nocturnal frontal lobe epilepsy** `medlineplus.gov/download/genetics/condition/autosomal-dominant-nocturnal-frontal-lobe-epilepsy.pdf` [title, 0 topics, 5 pages]
+- **Autosomal dominant optic atrophy and cataract** `medlineplus.gov/download/genetics/condition/autosomal-dominant-optic-atrophy-and-cataract.pdf` [title, 0 topics, 4 pages]
+- **Autosomal dominant tubulointerstitial kidney disease-UMOD** `medlineplus.gov/download/genetics/condition/autosomal-dominant-tubulointerstitial-kidney-disease-umod.pdf` [title, 0 topics, 5 pages]
+- **Autosomal dominant vitreoretinochoroidopathy** `medlineplus.gov/download/genetics/condition/autosomal-dominant-vitreoretinochoroidopathy.pdf` [title, 0 topics, 3 pages]
+- **Autosomal recessive axonal neuropathy with neuromyotonia** `medlineplus.gov/download/genetics/condition/autosomal-recessive-axonal-neuropathy-with-neuromyotonia.pdf` [title, 0 topics, 4 pages]
+- **Autosomal recessive cerebellar ataxia type 1** `medlineplus.gov/download/genetics/condition/autosomal-recessive-cerebellar-ataxia-type-1.pdf` [title, 0 topics, 3 pages]
+- **Autosomal recessive congenital methemoglobinemia** `medlineplus.gov/download/genetics/condition/autosomal-recessive-congenital-methemoglobinemia.pdf` [title, 0 topics, 4 pages]
+- **Autosomal recessive congenital stationary night blindness** `medlineplus.gov/download/genetics/condition/autosomal-recessive-congenital-stationary-night-blindness.pdf` [title, 0 topics, 5 pages]
+- **Autosomal recessive hypotrichosis** `medlineplus.gov/download/genetics/condition/autosomal-recessive-hypotrichosis.pdf` [title, 0 topics, 4 pages]
+- **Autosomal recessive primary microcephaly** `medlineplus.gov/download/genetics/condition/autosomal-recessive-primary-microcephaly.pdf` [title, 0 topics, 5 pages]
+- **Autosomal recessive spastic ataxia of Charlevoix-Saguenay** `medlineplus.gov/download/genetics/condition/autosomal-recessive-spastic-ataxia-of-charlevoix-saguenay.pdf` [title, 0 topics, 4 pages]
+- **AVP gene** `medlineplus.gov/download/genetics/gene/avp.pdf` [title, 0 topics, 4 pages]
+- **AVPR2 gene** `medlineplus.gov/download/genetics/gene/avpr2.pdf` [title, 0 topics, 4 pages]
+- **Axenfeld-Rieger syndrome** `medlineplus.gov/download/genetics/condition/axenfeld-rieger-syndrome.pdf` [title, 0 topics, 4 pages]
+- **B3GLCT gene** `medlineplus.gov/download/genetics/gene/b3glct.pdf` [title, 0 topics, 3 pages]
+- **Baller-Gerold syndrome** `medlineplus.gov/download/genetics/condition/baller-gerold-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Bannayan-Riley-Ruvalcaba syndrome** `medlineplus.gov/download/genetics/condition/bannayan-riley-ruvalcaba-syndrome.pdf` [title, 0 topics, 5 pages]
+- **BAP1 gene** `medlineplus.gov/download/genetics/gene/bap1.pdf` [title, 0 topics, 5 pages]
+- **BAP1 tumor predisposition syndrome** `medlineplus.gov/download/genetics/condition/bap1-tumor-predisposition-syndrome.pdf` [title, 0 topics, 5 pages]
+- **Baraitser-Winter syndrome** `medlineplus.gov/download/genetics/condition/baraitser-winter-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Bardet-Biedl syndrome** `medlineplus.gov/download/genetics/condition/bardet-biedl-syndrome.pdf` [title, 0 topics, 5 pages]
+- **Bare lymphocyte syndrome type I** `medlineplus.gov/download/genetics/condition/bare-lymphocyte-syndrome-type-i.pdf` [title, 0 topics, 4 pages]
+- **Bare lymphocyte syndrome type II** `medlineplus.gov/download/genetics/condition/bare-lymphocyte-syndrome-type-ii.pdf` [title, 0 topics, 4 pages]
+- **Bart-Pumphrey syndrome** `medlineplus.gov/download/genetics/condition/bart-pumphrey-syndrome.pdf` [title, 0 topics, 3 pages]
+- **Barth syndrome** `medlineplus.gov/download/genetics/condition/barth-syndrome.pdf` [title, 0 topics, 5 pages]
+- **Bartter syndrome** `medlineplus.gov/download/genetics/condition/bartter-syndrome.pdf` [title, 0 topics, 4 pages]
+- **BBS1 gene** `medlineplus.gov/download/genetics/gene/bbs1.pdf` [title, 0 topics, 3 pages]
+- **BBS10 gene** `medlineplus.gov/download/genetics/gene/bbs10.pdf` [title, 0 topics, 3 pages]
+- **BCHE gene** `medlineplus.gov/download/genetics/gene/bche.pdf` [title, 0 topics, 3 pages]
+- **BCKDHA gene** `medlineplus.gov/download/genetics/gene/bckdha.pdf` [title, 0 topics, 3 pages]
+- **BCKDHB gene** `medlineplus.gov/download/genetics/gene/bckdhb.pdf` [title, 0 topics, 3 pages]
+- **BCOR gene** `medlineplus.gov/download/genetics/gene/bcor.pdf` [title, 0 topics, 3 pages]
+- **BCR gene** `medlineplus.gov/download/genetics/gene/bcr.pdf` [title, 0 topics, 3 pages]
+- **BCS1L gene** `medlineplus.gov/download/genetics/gene/bcs1l.pdf` [title, 0 topics, 4 pages]
+- **BDNF gene** `medlineplus.gov/download/genetics/gene/bdnf.pdf` [title, 0 topics, 3 pages]
+- **Beare-Stevenson cutis gyrata syndrome** `medlineplus.gov/download/genetics/condition/beare-stevenson-cutis-gyrata-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Beckwith-Wiedemann syndrome** `medlineplus.gov/download/genetics/condition/beckwith-wiedemann-syndrome.pdf` [title, 0 topics, 5 pages]
+- **Behçet disease** `medlineplus.gov/download/genetics/condition/behcet-disease.pdf` [title, 0 topics, 5 pages]
+- **Benign essential blepharospasm** `medlineplus.gov/download/genetics/condition/benign-essential-blepharospasm.pdf` [title, 0 topics, 4 pages]
+- **Benign familial neonatal seizures** `medlineplus.gov/download/genetics/condition/benign-familial-neonatal-seizures.pdf` [title, 0 topics, 5 pages]
+- **Benign recurrent intrahepatic cholestasis** `medlineplus.gov/download/genetics/condition/benign-recurrent-intrahepatic-cholestasis.pdf` [title, 0 topics, 4 pages]
+- **Bernard-Soulier syndrome** `medlineplus.gov/download/genetics/condition/bernard-soulier-syndrome.pdf` [title, 0 topics, 4 pages]
+- **BEST1 gene** `medlineplus.gov/download/genetics/gene/best1.pdf` [title, 0 topics, 6 pages]
+- **Beta thalassemia** `medlineplus.gov/download/genetics/condition/beta-thalassemia.pdf` [title, 0 topics, 4 pages]
+- **Beta-ketothiolase deficiency** `medlineplus.gov/download/genetics/condition/beta-ketothiolase-deficiency.pdf` [title, 0 topics, 3 pages]
+- **Beta-mannosidosis** `medlineplus.gov/download/genetics/condition/beta-mannosidosis.pdf` [title, 0 topics, 3 pages]
+- **Beta-propeller protein-associated neurodegeneration** `medlineplus.gov/download/genetics/condition/beta-propeller-protein-associated-neurodegeneration.pdf` [title, 0 topics, 5 pages]
+- **Beta-ureidopropionase deficiency** `medlineplus.gov/download/genetics/condition/beta-ureidopropionase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **BICD2 gene** `medlineplus.gov/download/genetics/gene/bicd2.pdf` [title, 0 topics, 3 pages]
+- **Bietti crystalline dystrophy** `medlineplus.gov/download/genetics/condition/bietti-crystalline-dystrophy.pdf` [title, 0 topics, 3 pages]
+- **BIN1 gene** `medlineplus.gov/download/genetics/gene/bin1.pdf` [title, 0 topics, 3 pages]
+- **Biotin-thiamine-responsive basal ganglia disease** `medlineplus.gov/download/genetics/condition/biotin-thiamine-responsive-basal-ganglia-disease.pdf` [title, 0 topics, 4 pages]
+- **Biotinidase deficiency** `medlineplus.gov/download/genetics/condition/biotinidase-deficiency.pdf` [title, 0 topics, 3 pages]
+- **Bipolar disorder** `medlineplus.gov/download/genetics/condition/bipolar-disorder.pdf` [title, 0 topics, 4 pages]
+- **Birt-Hogg-Dubé syndrome** `medlineplus.gov/download/genetics/condition/birt-hogg-dube-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Björnstad syndrome** `medlineplus.gov/download/genetics/condition/bjornstad-syndrome.pdf` [title, 0 topics, 3 pages]
+- **Bladder cancer** `medlineplus.gov/download/genetics/condition/bladder-cancer.pdf` [title, 0 topics, 6 pages]
+- **Blau syndrome** `medlineplus.gov/download/genetics/condition/blau-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Blepharocheilodontic syndrome** `medlineplus.gov/download/genetics/condition/blepharocheilodontic-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Blepharophimosis, ptosis, and epicanthus inversus syndrome** `medlineplus.gov/download/genetics/condition/blepharophimosis-ptosis-and-epicanthus-inversus-syndrome.pdf` [title, 0 topics, 4 pages]
+- **BLM gene** `medlineplus.gov/download/genetics/gene/blm.pdf` [title, 0 topics, 4 pages]
+- **Bloom syndrome** `medlineplus.gov/download/genetics/condition/bloom-syndrome.pdf` [title, 0 topics, 4 pages]
+- **BMPR1A gene** `medlineplus.gov/download/genetics/gene/bmpr1a.pdf` [title, 0 topics, 3 pages]
+- **BMPR2 gene** `medlineplus.gov/download/genetics/gene/bmpr2.pdf` [title, 0 topics, 4 pages]
+- **Bohring-Opitz syndrome** `medlineplus.gov/download/genetics/condition/bohring-opitz-syndrome.pdf` [title, 0 topics, 4 pages]
+- **BOLA3 gene** `medlineplus.gov/download/genetics/gene/bola3.pdf` [title, 0 topics, 3 pages]
+- **Boomerang dysplasia** `medlineplus.gov/download/genetics/condition/boomerang-dysplasia.pdf` [title, 0 topics, 3 pages]
+- **Bosma arhinia microphthalmia syndrome** `medlineplus.gov/download/genetics/condition/bosma-arhinia-microphthalmia-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Boucher-Neuhäuser syndrome** `medlineplus.gov/download/genetics/condition/boucher-neuhauser-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Bowen-Conradi syndrome** `medlineplus.gov/download/genetics/condition/bowen-conradi-syndrome.pdf` [title, 0 topics, 3 pages]
+- **Bradyopsia** `medlineplus.gov/download/genetics/condition/bradyopsia.pdf` [title, 0 topics, 3 pages]
+- **BRAF gene** `medlineplus.gov/download/genetics/gene/braf.pdf` [title, 0 topics, 7 pages]
+- **Brain-lung-thyroid syndrome** `medlineplus.gov/download/genetics/condition/brain-lung-thyroid-syndrome.pdf` [title, 0 topics, 5 pages]
+- **Branchio-oculo-facial syndrome** `medlineplus.gov/download/genetics/condition/branchio-oculo-facial-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Branchiootorenal/branchiootic syndrome** `medlineplus.gov/download/genetics/condition/branchiootorenal-branchiootic-syndrome.pdf` [title, 0 topics, 5 pages]
+- **BRCA1 gene** `medlineplus.gov/download/genetics/gene/brca1.pdf` [title, 0 topics, 5 pages]
+- **BRCA2 gene** `medlineplus.gov/download/genetics/gene/brca2.pdf` [title, 0 topics, 5 pages]
+- **Breast cancer** `medlineplus.gov/download/genetics/condition/breast-cancer.pdf` [title, 0 topics, 7 pages]
+- **Brody myopathy** `medlineplus.gov/download/genetics/condition/brody-myopathy.pdf` [title, 0 topics, 3 pages]
+- **Brugada syndrome** `medlineplus.gov/download/genetics/condition/brugada-syndrome.pdf` [title, 0 topics, 5 pages]
+- **BSCL2 gene** `medlineplus.gov/download/genetics/gene/bscl2.pdf` [title, 0 topics, 5 pages]
+- **BSND gene** `medlineplus.gov/download/genetics/gene/bsnd.pdf` [title, 0 topics, 4 pages]
+- **BTD gene** `medlineplus.gov/download/genetics/gene/btd.pdf` [title, 0 topics, 3 pages]
+- **BTK gene** `medlineplus.gov/download/genetics/gene/btk.pdf` [title, 0 topics, 4 pages]
+- **BUB1B gene** `medlineplus.gov/download/genetics/gene/bub1b.pdf` [title, 0 topics, 3 pages]
+- **Bunion** `medlineplus.gov/download/genetics/condition/bunion.pdf` [title, 0 topics, 3 pages]
+- **Burn-McKeown syndrome** `medlineplus.gov/download/genetics/condition/burn-mckeown-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Buschke-Ollendorff syndrome** `medlineplus.gov/download/genetics/condition/buschke-ollendorff-syndrome.pdf` [title, 0 topics, 4 pages]
+- **C19orf12 gene** `medlineplus.gov/download/genetics/gene/c19orf12.pdf` [title, 0 topics, 3 pages]
+- **C2 gene** `medlineplus.gov/download/genetics/gene/c2.pdf` [title, 0 topics, 3 pages]
+- **C3 gene** `medlineplus.gov/download/genetics/gene/c3.pdf` [title, 0 topics, 4 pages]
+- **C3 glomerulopathy** `medlineplus.gov/download/genetics/condition/c3-glomerulopathy.pdf` [title, 0 topics, 6 pages]
+- **C8A gene** `medlineplus.gov/download/genetics/gene/c8a.pdf` [title, 0 topics, 3 pages]
+- **C8B gene** `medlineplus.gov/download/genetics/gene/c8b.pdf` [title, 0 topics, 3 pages]
+- **C9orf72 gene** `medlineplus.gov/download/genetics/gene/c9orf72.pdf` [title, 0 topics, 4 pages]
+- **CA12 gene** `medlineplus.gov/download/genetics/gene/ca12.pdf` [title, 0 topics, 3 pages]
+- **CA5A gene** `medlineplus.gov/download/genetics/gene/ca5a.pdf` [title, 0 topics, 4 pages]
+- **CACNA1A gene** `medlineplus.gov/download/genetics/gene/cacna1a.pdf` [title, 0 topics, 7 pages]
+- **CACNA1C gene** `medlineplus.gov/download/genetics/gene/cacna1c.pdf` [title, 0 topics, 5 pages]
+- **CACNA1D gene** `medlineplus.gov/download/genetics/gene/cacna1d.pdf` [title, 0 topics, 4 pages]
+- **CACNA1F gene** `medlineplus.gov/download/genetics/gene/cacna1f.pdf` [title, 0 topics, 5 pages]
+- **CACNA1S gene** `medlineplus.gov/download/genetics/gene/cacna1s.pdf` [title, 0 topics, 4 pages]
+- **Caffey disease** `medlineplus.gov/download/genetics/condition/caffey-disease.pdf` [title, 0 topics, 4 pages]
+- **CALR gene** `medlineplus.gov/download/genetics/gene/calr.pdf` [title, 0 topics, 3 pages]
+- **Campomelic dysplasia** `medlineplus.gov/download/genetics/condition/campomelic-dysplasia.pdf` [title, 0 topics, 5 pages]
+- **Camurati-Engelmann disease** `medlineplus.gov/download/genetics/condition/camurati-engelmann-disease.pdf` [title, 0 topics, 4 pages]
+- **Canavan disease** `medlineplus.gov/download/genetics/condition/canavan-disease.pdf` [title, 0 topics, 4 pages]
+- **Cantú syndrome** `medlineplus.gov/download/genetics/condition/cantu-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Cap myopathy** `medlineplus.gov/download/genetics/condition/cap-myopathy.pdf` [title, 0 topics, 4 pages]
+- **Capillary malformation-arteriovenous malformation syndrome** `medlineplus.gov/download/genetics/condition/capillary-malformation-arteriovenous-malformation-syndrome.pdf` [title, 0 topics, 4 pages]
+- **CAPN3 gene** `medlineplus.gov/download/genetics/gene/capn3.pdf` [title, 0 topics, 3 pages]
+- **Carbamoyl phosphate synthetase I deficiency** `medlineplus.gov/download/genetics/condition/carbamoyl-phosphate-synthetase-i-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Carbonic anhydrase VA deficiency** `medlineplus.gov/download/genetics/condition/carbonic-anhydrase-va-deficiency.pdf` [title, 0 topics, 4 pages]
+- **CARD11 gene** `medlineplus.gov/download/genetics/gene/card11.pdf` [title, 0 topics, 5 pages]
+- **CARD14 gene** `medlineplus.gov/download/genetics/gene/card14.pdf` [title, 0 topics, 4 pages]
+- **CARD9 gene** `medlineplus.gov/download/genetics/gene/card9.pdf` [title, 0 topics, 4 pages]
+- **Cardiofaciocutaneous syndrome** `medlineplus.gov/download/genetics/condition/cardiofaciocutaneous-syndrome.pdf` [title, 0 topics, 5 pages]
+- **Carney complex** `medlineplus.gov/download/genetics/condition/carney-complex.pdf` [title, 0 topics, 4 pages]
+- **Carnitine palmitoyltransferase I deficiency** `medlineplus.gov/download/genetics/condition/carnitine-palmitoyltransferase-i-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Carnitine palmitoyltransferase II deficiency** `medlineplus.gov/download/genetics/condition/carnitine-palmitoyltransferase-ii-deficiency.pdf` [title, 0 topics, 5 pages]
+- **Carnitine-acylcarnitine translocase deficiency** `medlineplus.gov/download/genetics/condition/carnitine-acylcarnitine-translocase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Carpal tunnel syndrome** `medlineplus.gov/download/genetics/condition/carpal-tunnel-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Carpenter syndrome** `medlineplus.gov/download/genetics/condition/carpenter-syndrome.pdf` [title, 0 topics, 5 pages]
+- **Cartilage-hair hypoplasia** `medlineplus.gov/download/genetics/condition/cartilage-hair-hypoplasia.pdf` [title, 0 topics, 5 pages]
+- **CASK gene** `medlineplus.gov/download/genetics/gene/cask.pdf` [title, 0 topics, 4 pages]
+- **CASK-related intellectual disability** `medlineplus.gov/download/genetics/condition/cask-related-intellectual-disability.pdf` [title, 0 topics, 4 pages]
+- **CASQ2 gene** `medlineplus.gov/download/genetics/gene/casq2.pdf` [title, 0 topics, 4 pages]
+- **CASR gene** `medlineplus.gov/download/genetics/gene/casr.pdf` [title, 0 topics, 5 pages]
+- **CAT gene** `medlineplus.gov/download/genetics/gene/cat.pdf` [title, 0 topics, 3 pages]
+- **Catecholaminergic polymorphic ventricular tachycardia** `medlineplus.gov/download/genetics/condition/catecholaminergic-polymorphic-ventricular-tachycardia.pdf` [headings, 1 topics, 6 pages]
+  - With Or Without Atrial Dysfunction And/Or Dilated
+- **CATSPER1 gene** `medlineplus.gov/download/genetics/gene/catsper1.pdf` [title, 0 topics, 3 pages]
+- **CATSPER1-related nonsyndromic male infertility** `medlineplus.gov/download/genetics/condition/catsper1-related-nonsyndromic-male-infertility.pdf` [title, 0 topics, 3 pages]
+- **CATSPER2 gene** `medlineplus.gov/download/genetics/gene/catsper2.pdf` [title, 0 topics, 3 pages]
+- **Caudal regression syndrome** `medlineplus.gov/download/genetics/condition/caudal-regression-syndrome.pdf` [title, 0 topics, 5 pages]
+- **CAV1 gene** `medlineplus.gov/download/genetics/gene/cav1.pdf` [title, 0 topics, 4 pages]
+- **CAV3 gene** `medlineplus.gov/download/genetics/gene/cav3.pdf` [title, 0 topics, 5 pages]
+- **CAV3-related distal myopathy** `medlineplus.gov/download/genetics/condition/cav3-related-distal-myopathy.pdf` [title, 0 topics, 3 pages]
+- **CAVIN1 gene** `medlineplus.gov/download/genetics/gene/cavin1.pdf` [title, 0 topics, 3 pages]
+- **CBFB gene** `medlineplus.gov/download/genetics/gene/cbfb.pdf` [title, 0 topics, 3 pages]
+- **CBS gene** `medlineplus.gov/download/genetics/gene/cbs.pdf` [title, 0 topics, 3 pages]
+- **CCBE1 gene** `medlineplus.gov/download/genetics/gene/ccbe1.pdf` [title, 0 topics, 3 pages]
+- **CCM2 gene** `medlineplus.gov/download/genetics/gene/ccm2.pdf` [title, 0 topics, 4 pages]
+- **CCN6 gene** `medlineplus.gov/download/genetics/gene/ccn6.pdf` [title, 0 topics, 3 pages]
+- **CCND2 gene** `medlineplus.gov/download/genetics/gene/ccnd2.pdf` [title, 0 topics, 3 pages]
+- **CD40LG gene** `medlineplus.gov/download/genetics/gene/cd40lg.pdf` [title, 0 topics, 3 pages]
+- **CDAN1 gene** `medlineplus.gov/download/genetics/gene/cdan1.pdf` [title, 0 topics, 3 pages]
+- **CDC6 gene** `medlineplus.gov/download/genetics/gene/cdc6.pdf` [title, 0 topics, 3 pages]
+- **CDC73 gene** `medlineplus.gov/download/genetics/gene/cdc73.pdf` [title, 0 topics, 5 pages]
+- **CDH1 gene** `medlineplus.gov/download/genetics/gene/cdh1.pdf` [title, 0 topics, 6 pages]
+- **CDH23 gene** `medlineplus.gov/download/genetics/gene/cdh23.pdf` [title, 0 topics, 4 pages]
+- **CDKL5 deficiency disorder** `medlineplus.gov/download/genetics/condition/cdkl5-deficiency-disorder.pdf` [title, 0 topics, 6 pages]
+- **CDKL5 gene** `medlineplus.gov/download/genetics/gene/cdkl5.pdf` [title, 0 topics, 4 pages]
+- **CDKN1B gene** `medlineplus.gov/download/genetics/gene/cdkn1b.pdf` [title, 0 topics, 4 pages]
+- **CDKN1C gene** `medlineplus.gov/download/genetics/gene/cdkn1c.pdf` [title, 0 topics, 4 pages]
+- **CDKN2A gene** `medlineplus.gov/download/genetics/gene/cdkn2a.pdf` [title, 0 topics, 6 pages]
+- **CDT1 gene** `medlineplus.gov/download/genetics/gene/cdt1.pdf` [title, 0 topics, 3 pages]
+- **CEBPA gene** `medlineplus.gov/download/genetics/gene/cebpa.pdf` [title, 0 topics, 4 pages]
+- **Celiac disease** `medlineplus.gov/download/genetics/condition/celiac-disease.pdf` [title, 0 topics, 4 pages]
+- **Cells and DNA** `medlineplus.gov/download/genetics/understanding/basics.pdf` [headings, 1 topics, 18 pages]
+  - Contents
+- **Central core disease** `medlineplus.gov/download/genetics/condition/central-core-disease.pdf` [title, 0 topics, 4 pages]
+- **Central precocious puberty** `medlineplus.gov/download/genetics/condition/central-precocious-puberty.pdf` [title, 0 topics, 5 pages]
+- **Centronuclear myopathy** `medlineplus.gov/download/genetics/condition/centronuclear-myopathy.pdf` [title, 0 topics, 5 pages]
+- **CEP290 gene** `medlineplus.gov/download/genetics/gene/cep290.pdf` [title, 0 topics, 6 pages]
+- **CEP57 gene** `medlineplus.gov/download/genetics/gene/cep57.pdf` [title, 0 topics, 3 pages]
+- **Cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy** `medlineplus.gov/download/genetics/condition/cerebral-autosomal-dominant-arteriopathy-with-subcortical-infarcts-and-leukoencephalopathy.pdf` [title, 0 topics, 4 pages]
+- **Cerebral autosomal recessive arteriopathy with subcortical infarcts and leukoencephalopathy** `medlineplus.gov/download/genetics/condition/cerebral-autosomal-recessive-arteriopathy-with-subcortical-infarcts-and-leukoencephalopathy.pdf` [title, 0 topics, 4 pages]
+- **Cerebral cavernous malformation** `medlineplus.gov/download/genetics/condition/cerebral-cavernous-malformation.pdf` [title, 0 topics, 5 pages]
+- **Cerebral folate transport deficiency** `medlineplus.gov/download/genetics/condition/cerebral-folate-transport-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Cerebro-facio-thoracic dysplasia** `medlineplus.gov/download/genetics/condition/cerebro-facio-thoracic-dysplasia.pdf` [title, 0 topics, 4 pages]
+- **Cerebrotendinous xanthomatosis** `medlineplus.gov/download/genetics/condition/cerebrotendinous-xanthomatosis.pdf` [title, 0 topics, 4 pages]
+- **CFH gene** `medlineplus.gov/download/genetics/gene/cfh.pdf` [title, 0 topics, 5 pages]
+- **CFHR5 gene** `medlineplus.gov/download/genetics/gene/cfhr5.pdf` [title, 0 topics, 4 pages]
+- **CFI gene** `medlineplus.gov/download/genetics/gene/cfi.pdf` [title, 0 topics, 4 pages]
+- **CFTR gene** `medlineplus.gov/download/genetics/gene/cftr.pdf` [title, 0 topics, 5 pages]
+- **Chanarin-Dorfman syndrome** `medlineplus.gov/download/genetics/condition/chanarin-dorfman-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Channelopathy-associated congenital insensitivity to pain** `medlineplus.gov/download/genetics/condition/channelopathy-associated-congenital-insensitivity-to-pain.pdf` [title, 0 topics, 4 pages]
+- **Char syndrome** `medlineplus.gov/download/genetics/condition/char-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Charcot-Marie-Tooth disease** `medlineplus.gov/download/genetics/condition/charcot-marie-tooth-disease.pdf` [headings, 1 topics, 10 pages]
+  - Impaired Intellectual Development, And Absent Sensory Large
+- **CHARGE syndrome** `medlineplus.gov/download/genetics/condition/charge-syndrome.pdf` [title, 0 topics, 5 pages]
+- **CHAT gene** `medlineplus.gov/download/genetics/gene/chat.pdf` [title, 0 topics, 3 pages]
+- **CHD2 gene** `medlineplus.gov/download/genetics/gene/chd2.pdf` [title, 0 topics, 4 pages]
+- **CHD2 myoclonic encephalopathy** `medlineplus.gov/download/genetics/condition/chd2-myoclonic-encephalopathy.pdf` [title, 0 topics, 4 pages]
+- **CHD3 gene** `medlineplus.gov/download/genetics/gene/chd3.pdf` [title, 0 topics, 3 pages]
+- **CHD7 gene** `medlineplus.gov/download/genetics/gene/chd7.pdf` [title, 0 topics, 5 pages]
+- **CHD8 gene** `medlineplus.gov/download/genetics/gene/chd8.pdf` [title, 0 topics, 4 pages]
+- **Chediak-Higashi syndrome** `medlineplus.gov/download/genetics/condition/chediak-higashi-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Cherubism** `medlineplus.gov/download/genetics/condition/cherubism.pdf` [title, 0 topics, 4 pages]
+- **CHILD syndrome** `medlineplus.gov/download/genetics/condition/child-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Childhood absence epilepsy** `medlineplus.gov/download/genetics/condition/childhood-absence-epilepsy.pdf` [title, 0 topics, 4 pages]
+- **Childhood myocerebrohepatopathy spectrum** `medlineplus.gov/download/genetics/condition/childhood-myocerebrohepatopathy-spectrum.pdf` [title, 0 topics, 3 pages]
+- **CHM gene** `medlineplus.gov/download/genetics/gene/chm.pdf` [title, 0 topics, 3 pages]
+- **CHMP2B gene** `medlineplus.gov/download/genetics/gene/chmp2b.pdf` [title, 0 topics, 4 pages]
+- **CHMP2B-related frontotemporal dementia** `medlineplus.gov/download/genetics/condition/chmp2b-related-frontotemporal-dementia.pdf` [title, 0 topics, 4 pages]
+- **CHN1 gene** `medlineplus.gov/download/genetics/gene/chn1.pdf` [title, 0 topics, 3 pages]
+- **Cholangiocarcinoma** `medlineplus.gov/download/genetics/condition/cholangiocarcinoma.pdf` [title, 0 topics, 5 pages]
+- **CHOPS syndrome** `medlineplus.gov/download/genetics/condition/chops-syndrome.pdf` [title, 0 topics, 3 pages]
+- **Chordoma** `medlineplus.gov/download/genetics/condition/chordoma.pdf` [title, 0 topics, 4 pages]
+- **Chorea-acanthocytosis** `medlineplus.gov/download/genetics/condition/chorea-acanthocytosis.pdf` [title, 0 topics, 4 pages]
+- **Choroideremia** `medlineplus.gov/download/genetics/condition/choroideremia.pdf` [title, 0 topics, 4 pages]
+- **Christianson syndrome** `medlineplus.gov/download/genetics/condition/christianson-syndrome.pdf` [title, 0 topics, 3 pages]
+- **CHRNA2 gene** `medlineplus.gov/download/genetics/gene/chrna2.pdf` [title, 0 topics, 3 pages]
+- **CHRNA4 gene** `medlineplus.gov/download/genetics/gene/chrna4.pdf` [title, 0 topics, 5 pages]
+- **CHRNB2 gene** `medlineplus.gov/download/genetics/gene/chrnb2.pdf` [title, 0 topics, 4 pages]
+- **CHRNE gene** `medlineplus.gov/download/genetics/gene/chrne.pdf` [title, 0 topics, 3 pages]
+- **CHRNG gene** `medlineplus.gov/download/genetics/gene/chrng.pdf` [title, 0 topics, 3 pages]
+- **Chromosome 1** `medlineplus.gov/download/genetics/chromosome/1.pdf` [title, 0 topics, 8 pages]
+- **Chromosome 10** `medlineplus.gov/download/genetics/chromosome/10.pdf` [title, 0 topics, 4 pages]
+- **Chromosome 11** `medlineplus.gov/download/genetics/chromosome/11.pdf` [title, 0 topics, 8 pages]
+- **Chromosome 12** `medlineplus.gov/download/genetics/chromosome/12.pdf` [title, 0 topics, 5 pages]
+- **Chromosome 13** `medlineplus.gov/download/genetics/chromosome/13.pdf` [title, 0 topics, 5 pages]
+- **Chromosome 14** `medlineplus.gov/download/genetics/chromosome/14.pdf` [title, 0 topics, 5 pages]
+- **Chromosome 15** `medlineplus.gov/download/genetics/chromosome/15.pdf` [title, 0 topics, 8 pages]
+- **Chromosome 16** `medlineplus.gov/download/genetics/chromosome/16.pdf` [title, 0 topics, 7 pages]
+- **Chromosome 17** `medlineplus.gov/download/genetics/chromosome/17.pdf` [title, 0 topics, 10 pages]
+- **Chromosome 18** `medlineplus.gov/download/genetics/chromosome/18.pdf` [title, 0 topics, 5 pages]
+- **Chromosome 19** `medlineplus.gov/download/genetics/chromosome/19.pdf` [title, 0 topics, 4 pages]
+- **Chromosome 2** `medlineplus.gov/download/genetics/chromosome/2.pdf` [title, 0 topics, 7 pages]
+- **Chromosome 20** `medlineplus.gov/download/genetics/chromosome/20.pdf` [title, 0 topics, 4 pages]
+- **Chromosome 21** `medlineplus.gov/download/genetics/chromosome/21.pdf` [title, 0 topics, 4 pages]
+- **Chromosome 22** `medlineplus.gov/download/genetics/chromosome/22.pdf` [title, 0 topics, 8 pages]
+- **Chromosome 3** `medlineplus.gov/download/genetics/chromosome/3.pdf` [title, 0 topics, 5 pages]
+- **Chromosome 4** `medlineplus.gov/download/genetics/chromosome/4.pdf` [title, 0 topics, 6 pages]
+- **Chromosome 5** `medlineplus.gov/download/genetics/chromosome/5.pdf` [title, 0 topics, 6 pages]
+- **Chromosome 6** `medlineplus.gov/download/genetics/chromosome/6.pdf` [title, 0 topics, 5 pages]
+- **Chromosome 7** `medlineplus.gov/download/genetics/chromosome/7.pdf` [title, 0 topics, 7 pages]
+- **Chromosome 8** `medlineplus.gov/download/genetics/chromosome/8.pdf` [title, 0 topics, 5 pages]
+- **Chromosome 9** `medlineplus.gov/download/genetics/chromosome/9.pdf` [title, 0 topics, 6 pages]
+- **Chronic atrial and intestinal dysrhythmia** `medlineplus.gov/download/genetics/condition/chronic-atrial-and-intestinal-dysrhythmia.pdf` [title, 0 topics, 3 pages]
+- **Chronic granulomatous disease** `medlineplus.gov/download/genetics/condition/chronic-granulomatous-disease.pdf` [title, 0 topics, 5 pages]
+- **Chronic myeloid leukemia** `medlineplus.gov/download/genetics/condition/chronic-myeloid-leukemia.pdf` [title, 0 topics, 4 pages]
+- **CHST3 gene** `medlineplus.gov/download/genetics/gene/chst3.pdf` [title, 0 topics, 3 pages]
+- **CHST3-related skeletal dysplasia** `medlineplus.gov/download/genetics/condition/chst3-related-skeletal-dysplasia.pdf` [title, 0 topics, 4 pages]
+- **Chylomicron retention disease** `medlineplus.gov/download/genetics/condition/chylomicron-retention-disease.pdf` [title, 0 topics, 4 pages]
+- **CIITA gene** `medlineplus.gov/download/genetics/gene/ciita.pdf` [title, 0 topics, 3 pages]
+- **CISD2 gene** `medlineplus.gov/download/genetics/gene/cisd2.pdf` [title, 0 topics, 3 pages]
+- **Citrullinemia** `medlineplus.gov/download/genetics/condition/citrullinemia.pdf` [title, 0 topics, 5 pages]
+- **CLCF1 gene** `medlineplus.gov/download/genetics/gene/clcf1.pdf` [title, 0 topics, 4 pages]
+- **CLCN1 gene** `medlineplus.gov/download/genetics/gene/clcn1.pdf` [title, 0 topics, 4 pages]
+- **CLCN2 gene** `medlineplus.gov/download/genetics/gene/clcn2.pdf` [title, 0 topics, 3 pages]
+- **CLCN2-related leukoencephalopathy** `medlineplus.gov/download/genetics/condition/clcn2-related-leukoencephalopathy.pdf` [title, 0 topics, 4 pages]
+- **CLCN5 gene** `medlineplus.gov/download/genetics/gene/clcn5.pdf` [title, 0 topics, 4 pages]
+- **CLCN7 gene** `medlineplus.gov/download/genetics/gene/clcn7.pdf` [title, 0 topics, 4 pages]
+- **CLCNKA gene** `medlineplus.gov/download/genetics/gene/clcnka.pdf` [title, 0 topics, 3 pages]
+- **CLCNKB gene** `medlineplus.gov/download/genetics/gene/clcnkb.pdf` [title, 0 topics, 4 pages]
+- **Cleidocranial dysplasia** `medlineplus.gov/download/genetics/condition/cleidocranial-dysplasia.pdf` [title, 0 topics, 5 pages]
+- **CLIP2 gene** `medlineplus.gov/download/genetics/gene/clip2.pdf` [title, 0 topics, 3 pages]
+- **CLN1 disease** `medlineplus.gov/download/genetics/condition/cln1-disease.pdf` [title, 0 topics, 4 pages]
+- **CLN10 disease** `medlineplus.gov/download/genetics/condition/cln10-disease.pdf` [title, 0 topics, 4 pages]
+- **CLN11 disease** `medlineplus.gov/download/genetics/condition/cln11-disease.pdf` [title, 0 topics, 4 pages]
+- **CLN2 disease** `medlineplus.gov/download/genetics/condition/cln2-disease.pdf` [title, 0 topics, 4 pages]
+- **CLN3 disease** `medlineplus.gov/download/genetics/condition/cln3-disease.pdf` [title, 0 topics, 4 pages]
+- **CLN3 gene** `medlineplus.gov/download/genetics/gene/cln3.pdf` [title, 0 topics, 4 pages]
+- **CLN4 disease** `medlineplus.gov/download/genetics/condition/cln4-disease.pdf` [title, 0 topics, 4 pages]
+- **CLN5 disease** `medlineplus.gov/download/genetics/condition/cln5-disease.pdf` [title, 0 topics, 4 pages]
+- **CLN5 gene** `medlineplus.gov/download/genetics/gene/cln5.pdf` [title, 0 topics, 3 pages]
+- **CLN6 disease** `medlineplus.gov/download/genetics/condition/cln6-disease.pdf` [title, 0 topics, 4 pages]
+- **CLN6 gene** `medlineplus.gov/download/genetics/gene/cln6.pdf` [title, 0 topics, 3 pages]
+- **CLN7 disease** `medlineplus.gov/download/genetics/condition/cln7-disease.pdf` [title, 0 topics, 4 pages]
+- **CLN8 disease** `medlineplus.gov/download/genetics/condition/cln8-disease.pdf` [title, 0 topics, 4 pages]
+- **CLN8 gene** `medlineplus.gov/download/genetics/gene/cln8.pdf` [title, 0 topics, 3 pages]
+- **Clopidogrel resistance** `medlineplus.gov/download/genetics/condition/clopidogrel-resistance.pdf` [title, 0 topics, 4 pages]
+- **Clouston syndrome** `medlineplus.gov/download/genetics/condition/clouston-syndrome.pdf` [title, 0 topics, 4 pages]
+- **CLPB deficiency** `medlineplus.gov/download/genetics/condition/clpb-deficiency.pdf` [title, 0 topics, 4 pages]
+- **CLPB gene** `medlineplus.gov/download/genetics/gene/clpb.pdf` [title, 0 topics, 3 pages]
+- **CLPP gene** `medlineplus.gov/download/genetics/gene/clpp.pdf` [title, 0 topics, 3 pages]
+- **CLRN1 gene** `medlineplus.gov/download/genetics/gene/clrn1.pdf` [title, 0 topics, 4 pages]
+- **CNBP gene** `medlineplus.gov/download/genetics/gene/cnbp.pdf` [title, 0 topics, 4 pages]
+- **CNGA3 gene** `medlineplus.gov/download/genetics/gene/cnga3.pdf` [title, 0 topics, 4 pages]
+- **CNGB3 gene** `medlineplus.gov/download/genetics/gene/cngb3.pdf` [title, 0 topics, 4 pages]
+- **Coats plus syndrome** `medlineplus.gov/download/genetics/condition/coats-plus-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Cockayne syndrome** `medlineplus.gov/download/genetics/condition/cockayne-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Coffin-Lowry syndrome** `medlineplus.gov/download/genetics/condition/coffin-lowry-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Coffin-Siris syndrome** `medlineplus.gov/download/genetics/condition/coffin-siris-syndrome.pdf` [title, 0 topics, 6 pages]
+- **COG4 gene** `medlineplus.gov/download/genetics/gene/cog4.pdf` [title, 0 topics, 4 pages]
+- **COG5 gene** `medlineplus.gov/download/genetics/gene/cog5.pdf` [title, 0 topics, 3 pages]
+- **COG5-congenital disorder of glycosylation** `medlineplus.gov/download/genetics/condition/cog5-congenital-disorder-of-glycosylation.pdf` [title, 0 topics, 3 pages]
+- **Cohen syndrome** `medlineplus.gov/download/genetics/condition/cohen-syndrome.pdf` [title, 0 topics, 4 pages]
+- **COL11A1 gene** `medlineplus.gov/download/genetics/gene/col11a1.pdf` [title, 0 topics, 5 pages]
+- **COL11A2 gene** `medlineplus.gov/download/genetics/gene/col11a2.pdf` [title, 0 topics, 5 pages]
+- **COL17A1 gene** `medlineplus.gov/download/genetics/gene/col17a1.pdf` [title, 0 topics, 4 pages]
+- **COL18A1 gene** `medlineplus.gov/download/genetics/gene/col18a1.pdf` [title, 0 topics, 3 pages]
+- **COL1A1 gene** `medlineplus.gov/download/genetics/gene/col1a1.pdf` [title, 0 topics, 7 pages]
+- **COL1A2 gene** `medlineplus.gov/download/genetics/gene/col1a2.pdf` [title, 0 topics, 4 pages]
+- **COL2A1 gene** `medlineplus.gov/download/genetics/gene/col2a1.pdf` [title, 0 topics, 8 pages]
+- **COL3A1 gene** `medlineplus.gov/download/genetics/gene/col3a1.pdf` [title, 0 topics, 3 pages]
+- **COL4A1 gene** `medlineplus.gov/download/genetics/gene/col4a1.pdf` [title, 0 topics, 4 pages]
+- **COL4A1-related brain small-vessel disease** `medlineplus.gov/download/genetics/condition/col4a1-related-brain-small-vessel-disease.pdf` [title, 0 topics, 3 pages]
+- **COL4A3 gene** `medlineplus.gov/download/genetics/gene/col4a3.pdf` [title, 0 topics, 4 pages]
+- **COL4A4 gene** `medlineplus.gov/download/genetics/gene/col4a4.pdf` [title, 0 topics, 4 pages]
+- **COL4A5 gene** `medlineplus.gov/download/genetics/gene/col4a5.pdf` [title, 0 topics, 3 pages]
+- **COL5A1 gene** `medlineplus.gov/download/genetics/gene/col5a1.pdf` [title, 0 topics, 4 pages]
+- **COL5A2 gene** `medlineplus.gov/download/genetics/gene/col5a2.pdf` [title, 0 topics, 3 pages]
+- **COL6A1 gene** `medlineplus.gov/download/genetics/gene/col6a1.pdf` [title, 0 topics, 3 pages]
+- **COL6A2 gene** `medlineplus.gov/download/genetics/gene/col6a2.pdf` [title, 0 topics, 3 pages]
+- **COL6A3 gene** `medlineplus.gov/download/genetics/gene/col6a3.pdf` [title, 0 topics, 3 pages]
+- **COL7A1 gene** `medlineplus.gov/download/genetics/gene/col7a1.pdf` [title, 0 topics, 5 pages]
+- **COL8A2 gene** `medlineplus.gov/download/genetics/gene/col8a2.pdf` [title, 0 topics, 3 pages]
+- **COL9A1 gene** `medlineplus.gov/download/genetics/gene/col9a1.pdf` [title, 0 topics, 3 pages]
+- **COL9A2 gene** `medlineplus.gov/download/genetics/gene/col9a2.pdf` [title, 0 topics, 3 pages]
+- **COL9A3 gene** `medlineplus.gov/download/genetics/gene/col9a3.pdf` [title, 0 topics, 3 pages]
+- **Cold-induced sweating syndrome** `medlineplus.gov/download/genetics/condition/cold-induced-sweating-syndrome.pdf` [title, 0 topics, 5 pages]
+- **Cole disease** `medlineplus.gov/download/genetics/condition/cole-disease.pdf` [title, 0 topics, 3 pages]
+- **COLEC10 gene** `medlineplus.gov/download/genetics/gene/colec10.pdf` [title, 0 topics, 3 pages]
+- **COLEC11 gene** `medlineplus.gov/download/genetics/gene/colec11.pdf` [title, 0 topics, 3 pages]
+- **Collagen VI-related dystrophy** `medlineplus.gov/download/genetics/condition/collagen-vi-related-myopathy.pdf` [title, 0 topics, 4 pages]
+- **Coloboma** `medlineplus.gov/download/genetics/condition/coloboma.pdf` [title, 0 topics, 7 pages]
+- **Color vision deficiency** `medlineplus.gov/download/genetics/condition/color-vision-deficiency.pdf` [title, 0 topics, 4 pages]
+- **COLQ gene** `medlineplus.gov/download/genetics/gene/colq.pdf` [title, 0 topics, 3 pages]
+- **Combined malonic and methylmalonic aciduria** `medlineplus.gov/download/genetics/condition/combined-malonic-and-methylmalonic-aciduria.pdf` [title, 0 topics, 3 pages]
+- **Combined oxidative phosphorylation deficiency 1** `medlineplus.gov/download/genetics/condition/combined-oxidative-phosphorylation-deficiency-1.pdf` [title, 0 topics, 4 pages]
+- **Combined pituitary hormone deficiency** `medlineplus.gov/download/genetics/condition/combined-pituitary-hormone-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Common variable immune deficiency** `medlineplus.gov/download/genetics/condition/common-variable-immune-deficiency.pdf` [title, 0 topics, 6 pages]
+- **COMP gene** `medlineplus.gov/download/genetics/gene/comp.pdf` [title, 0 topics, 4 pages]
+- **Complement component 2 deficiency** `medlineplus.gov/download/genetics/condition/complement-component-2-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Complement component 8 deficiency** `medlineplus.gov/download/genetics/condition/complement-component-8-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Complement factor I deficiency** `medlineplus.gov/download/genetics/condition/complement-factor-i-deficiency.pdf` [title, 0 topics, 3 pages]
+- **Complete LCAT deficiency** `medlineplus.gov/download/genetics/condition/complete-lcat-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Complete plasminogen activator inhibitor 1 deficiency** `medlineplus.gov/download/genetics/condition/complete-plasminogen-activator-inhibitor-1-deficiency.pdf` [title, 0 topics, 4 pages]
+- **COMT gene** `medlineplus.gov/download/genetics/gene/comt.pdf` [title, 0 topics, 6 pages]
+- **Cone-rod dystrophy** `medlineplus.gov/download/genetics/condition/cone-rod-dystrophy.pdf` [title, 0 topics, 7 pages]
+- **Congenital adrenal hyperplasia due to 11-beta-hydroxylase deficiency** `medlineplus.gov/download/genetics/condition/congenital-adrenal-hyperplasia-due-to-11-beta-hydroxylase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Congenital afibrinogenemia** `medlineplus.gov/download/genetics/condition/congenital-afibrinogenemia.pdf` [title, 0 topics, 4 pages]
+- **Congenital anomalies of kidney and urinary tract** `medlineplus.gov/download/genetics/condition/congenital-anomalies-of-kidney-and-urinary-tract.pdf` [title, 0 topics, 5 pages]
+- **Congenital bilateral absence of the vas deferens** `medlineplus.gov/download/genetics/condition/congenital-bilateral-absence-of-the-vas-deferens.pdf` [title, 0 topics, 4 pages]
+- **Congenital bile acid synthesis defect type 1** `medlineplus.gov/download/genetics/condition/congenital-bile-acid-synthesis-defect-type-1.pdf` [title, 0 topics, 3 pages]
+- **Congenital bile acid synthesis defect type 2** `medlineplus.gov/download/genetics/condition/congenital-bile-acid-synthesis-defect-type-2.pdf` [title, 0 topics, 3 pages]
+- **Congenital cataracts, facial dysmorphism, and neuropathy** `medlineplus.gov/download/genetics/condition/congenital-cataracts-facial-dysmorphism-and-neuropathy.pdf` [title, 0 topics, 4 pages]
+- **Congenital central hypoventilation syndrome** `medlineplus.gov/download/genetics/condition/congenital-central-hypoventilation-syndrome.pdf` [title, 0 topics, 5 pages]
+- **Congenital contractural arachnodactyly** `medlineplus.gov/download/genetics/condition/congenital-contractural-arachnodactyly.pdf` [title, 0 topics, 4 pages]
+- **Congenital deafness with labyrinthine aplasia, microtia, and microdontia** `medlineplus.gov/download/genetics/condition/congenital-deafness-with-labyrinthine-aplasia-microtia-and-microdontia.pdf` [title, 0 topics, 3 pages]
+- **Congenital diaphragmatic hernia** `medlineplus.gov/download/genetics/condition/congenital-diaphragmatic-hernia.pdf` [title, 0 topics, 4 pages]
+- **Congenital dyserythropoietic anemia** `medlineplus.gov/download/genetics/condition/congenital-dyserythropoietic-anemia.pdf` [title, 0 topics, 5 pages]
+- **Congenital fiber-type disproportion** `medlineplus.gov/download/genetics/condition/congenital-fiber-type-disproportion.pdf` [title, 0 topics, 5 pages]
+- **Congenital fibrosis of the extraocular muscles** `medlineplus.gov/download/genetics/condition/congenital-fibrosis-of-the-extraocular-muscles.pdf` [title, 0 topics, 6 pages]
+- **Congenital generalized lipodystrophy** `medlineplus.gov/download/genetics/condition/congenital-generalized-lipodystrophy.pdf` [title, 0 topics, 5 pages]
+- **Congenital hepatic fibrosis** `medlineplus.gov/download/genetics/condition/congenital-hepatic-fibrosis.pdf` [title, 0 topics, 4 pages]
+- **Congenital hyperinsulinism** `medlineplus.gov/download/genetics/condition/congenital-hyperinsulinism.pdf` [title, 0 topics, 5 pages]
+- **Congenital hypothyroidism** `medlineplus.gov/download/genetics/condition/congenital-hypothyroidism.pdf` [title, 0 topics, 5 pages]
+- **Congenital insensitivity to pain with anhidrosis** `medlineplus.gov/download/genetics/condition/congenital-insensitivity-to-pain-with-anhidrosis.pdf` [title, 0 topics, 4 pages]
+- **Congenital leptin deficiency** `medlineplus.gov/download/genetics/condition/congenital-leptin-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Congenital mirror movement disorder** `medlineplus.gov/download/genetics/condition/congenital-mirror-movement-disorder.pdf` [title, 0 topics, 5 pages]
+- **Congenital myasthenic syndrome** `medlineplus.gov/download/genetics/condition/congenital-myasthenic-syndrome.pdf` [title, 0 topics, 5 pages]
+- **Congenital nephrotic syndrome** `medlineplus.gov/download/genetics/condition/congenital-nephrotic-syndrome.pdf` [title, 0 topics, 5 pages]
+- **Congenital plasminogen deficiency** `medlineplus.gov/download/genetics/condition/congenital-plasminogen-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Congenital stromal corneal dystrophy** `medlineplus.gov/download/genetics/condition/congenital-stromal-corneal-dystrophy.pdf` [title, 0 topics, 3 pages]
+- **Congenital sucrase-isomaltase deficiency** `medlineplus.gov/download/genetics/condition/congenital-sucrase-isomaltase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Constitutional mismatch repair deficiency syndrome** `medlineplus.gov/download/genetics/condition/constitutional-mismatch-repair-deficiency-syndrome.pdf` [title, 0 topics, 4 pages]
+- **COQ2 gene** `medlineplus.gov/download/genetics/gene/coq2.pdf` [title, 0 topics, 4 pages]
+- **COQ4 gene** `medlineplus.gov/download/genetics/gene/coq4.pdf` [title, 0 topics, 4 pages]
+- **COQ6 gene** `medlineplus.gov/download/genetics/gene/coq6.pdf` [title, 0 topics, 3 pages]
+- **COQ8A gene** `medlineplus.gov/download/genetics/gene/coq8a.pdf` [title, 0 topics, 4 pages]
+- **COQ8B gene** `medlineplus.gov/download/genetics/gene/coq8b.pdf` [title, 0 topics, 3 pages]
+- **Core binding factor acute myeloid leukemia** `medlineplus.gov/download/genetics/condition/core-binding-factor-acute-myeloid-leukemia.pdf` [title, 0 topics, 4 pages]
+- **Cornelia de Lange syndrome** `medlineplus.gov/download/genetics/condition/cornelia-de-lange-syndrome.pdf` [title, 0 topics, 6 pages]
+- **Corticosteroid-binding globulin deficiency** `medlineplus.gov/download/genetics/condition/corticosteroid-binding-globulin-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Corticosterone methyloxidase deficiency** `medlineplus.gov/download/genetics/condition/corticosterone-methyloxidase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Costeff syndrome** `medlineplus.gov/download/genetics/condition/costeff-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Costello syndrome** `medlineplus.gov/download/genetics/condition/costello-syndrome.pdf` [title, 0 topics, 5 pages]
+- **Cowden syndrome** `medlineplus.gov/download/genetics/condition/cowden-syndrome.pdf` [title, 0 topics, 6 pages]
+- **CP gene** `medlineplus.gov/download/genetics/gene/cp.pdf` [title, 0 topics, 3 pages]
+- **CPOX gene** `medlineplus.gov/download/genetics/gene/cpox.pdf` [title, 0 topics, 4 pages]
+- **CPS1 gene** `medlineplus.gov/download/genetics/gene/cps1.pdf` [title, 0 topics, 4 pages]
+- **CPT1A gene** `medlineplus.gov/download/genetics/gene/cpt1a.pdf` [title, 0 topics, 4 pages]
+- **CPT2 gene** `medlineplus.gov/download/genetics/gene/cpt2.pdf` [title, 0 topics, 3 pages]
+- **Cranioectodermal dysplasia** `medlineplus.gov/download/genetics/condition/cranioectodermal-dysplasia.pdf` [title, 0 topics, 4 pages]
+- **Craniofacial microsomia** `medlineplus.gov/download/genetics/condition/craniofacial-microsomia.pdf` [title, 0 topics, 5 pages]
+- **Craniofacial-deafness-hand syndrome** `medlineplus.gov/download/genetics/condition/craniofacial-deafness-hand-syndrome.pdf` [title, 0 topics, 3 pages]
+- **Craniofrontonasal syndrome** `medlineplus.gov/download/genetics/condition/craniofrontonasal-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Craniometaphyseal dysplasia** `medlineplus.gov/download/genetics/condition/craniometaphyseal-dysplasia.pdf` [title, 0 topics, 5 pages]
+- **CRB1 gene** `medlineplus.gov/download/genetics/gene/crb1.pdf` [title, 0 topics, 4 pages]
+- **CREBBP gene** `medlineplus.gov/download/genetics/gene/crebbp.pdf` [title, 0 topics, 6 pages]
+- **Cri-du-chat syndrome** `medlineplus.gov/download/genetics/condition/cri-du-chat-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Crigler-Najjar syndrome** `medlineplus.gov/download/genetics/condition/crigler-najjar-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Critical congenital heart disease** `medlineplus.gov/download/genetics/condition/critical-congenital-heart-disease.pdf` [title, 0 topics, 6 pages]
+- **CRLF1 gene** `medlineplus.gov/download/genetics/gene/crlf1.pdf` [title, 0 topics, 4 pages]
+- **Crohn&#x27;s disease** `medlineplus.gov/download/genetics/condition/crohns-disease.pdf` [title, 0 topics, 6 pages]
+- **Crouzon syndrome** `medlineplus.gov/download/genetics/condition/crouzon-syndrome.pdf` [title, 0 topics, 3 pages]
+- **Crouzon syndrome with acanthosis nigricans** `medlineplus.gov/download/genetics/condition/crouzon-syndrome-with-acanthosis-nigricans.pdf` [title, 0 topics, 4 pages]
+- **CRPPA gene** `medlineplus.gov/download/genetics/gene/crppa.pdf` [title, 0 topics, 4 pages]
+- **CRX gene** `medlineplus.gov/download/genetics/gene/crx.pdf` [title, 0 topics, 3 pages]
+- **Cryopyrin-associated periodic syndromes** `medlineplus.gov/download/genetics/condition/cryopyrin-associated-periodic-syndromes.pdf` [title, 0 topics, 4 pages]
+- **Cryptogenic cirrhosis** `medlineplus.gov/download/genetics/condition/cryptogenic-cirrhosis.pdf` [title, 0 topics, 4 pages]
+- **CSF1R gene** `medlineplus.gov/download/genetics/gene/csf1r.pdf` [title, 0 topics, 3 pages]
+- **CST3 gene** `medlineplus.gov/download/genetics/gene/cst3.pdf` [title, 0 topics, 3 pages]
+- **CSTB gene** `medlineplus.gov/download/genetics/gene/cstb.pdf` [title, 0 topics, 5 pages]
+- **CTC1 gene** `medlineplus.gov/download/genetics/gene/ctc1.pdf` [title, 0 topics, 3 pages]
+- **CTDP1 gene** `medlineplus.gov/download/genetics/gene/ctdp1.pdf` [title, 0 topics, 3 pages]
+- **CTNNB1 gene** `medlineplus.gov/download/genetics/gene/ctnnb1.pdf` [title, 0 topics, 5 pages]
+- **CTNND1 gene** `medlineplus.gov/download/genetics/gene/ctnnd1.pdf` [title, 0 topics, 3 pages]
+- **CTNND2 gene** `medlineplus.gov/download/genetics/gene/ctnnd2.pdf` [title, 0 topics, 3 pages]
+- **CTNS gene** `medlineplus.gov/download/genetics/gene/ctns.pdf` [title, 0 topics, 3 pages]
+- **CTSA gene** `medlineplus.gov/download/genetics/gene/ctsa.pdf` [title, 0 topics, 3 pages]
+- **CTSD gene** `medlineplus.gov/download/genetics/gene/ctsd.pdf` [title, 0 topics, 3 pages]
+- **CUBN gene** `medlineplus.gov/download/genetics/gene/cubn.pdf` [title, 0 topics, 3 pages]
+- **CUL3 gene** `medlineplus.gov/download/genetics/gene/cul3.pdf` [title, 0 topics, 4 pages]
+- **CUL3-related neurodevelopmental disorder** `medlineplus.gov/download/genetics/condition/cul3-related-neurodevelopmental-disorder.pdf` [title, 0 topics, 4 pages]
+- **CUL7 gene** `medlineplus.gov/download/genetics/gene/cul7.pdf` [title, 0 topics, 3 pages]
+- **Cushing disease** `medlineplus.gov/download/genetics/condition/cushing-disease.pdf` [title, 0 topics, 4 pages]
+- **Cutis laxa** `medlineplus.gov/download/genetics/condition/cutis-laxa.pdf` [title, 0 topics, 6 pages]
+- **CXCR4 gene** `medlineplus.gov/download/genetics/gene/cxcr4.pdf` [title, 0 topics, 4 pages]
+- **CYB5R3 gene** `medlineplus.gov/download/genetics/gene/cyb5r3.pdf` [title, 0 topics, 4 pages]
+- **CYBA gene** `medlineplus.gov/download/genetics/gene/cyba.pdf` [title, 0 topics, 3 pages]
+- **CYBB gene** `medlineplus.gov/download/genetics/gene/cybb.pdf` [title, 0 topics, 3 pages]
+- **Cyclic neutropenia** `medlineplus.gov/download/genetics/condition/cyclic-neutropenia.pdf` [title, 0 topics, 3 pages]
+- **Cyclic vomiting syndrome** `medlineplus.gov/download/genetics/condition/cyclic-vomiting-syndrome.pdf` [title, 0 topics, 5 pages]
+- **CYLD cutaneous syndrome** `medlineplus.gov/download/genetics/condition/cyld-cutaneous-syndrome.pdf` [title, 0 topics, 4 pages]
+- **CYLD gene** `medlineplus.gov/download/genetics/gene/cyld.pdf` [title, 0 topics, 4 pages]
+- **CYP11B1 gene** `medlineplus.gov/download/genetics/gene/cyp11b1.pdf` [title, 0 topics, 4 pages]
+- **CYP11B2 gene** `medlineplus.gov/download/genetics/gene/cyp11b2.pdf` [title, 0 topics, 4 pages]
+- **CYP17A1 gene** `medlineplus.gov/download/genetics/gene/cyp17a1.pdf` [title, 0 topics, 4 pages]
+- **CYP19A1 gene** `medlineplus.gov/download/genetics/gene/cyp19a1.pdf` [title, 0 topics, 4 pages]
+- **CYP1B1 gene** `medlineplus.gov/download/genetics/gene/cyp1b1.pdf` [title, 0 topics, 3 pages]
+- **CYP21A2 gene** `medlineplus.gov/download/genetics/gene/cyp21a2.pdf` [title, 0 topics, 4 pages]
+- **CYP24A1 gene** `medlineplus.gov/download/genetics/gene/cyp24a1.pdf` [title, 0 topics, 3 pages]
+- **CYP27A1 gene** `medlineplus.gov/download/genetics/gene/cyp27a1.pdf` [title, 0 topics, 3 pages]
+- **CYP27B1 gene** `medlineplus.gov/download/genetics/gene/cyp27b1.pdf` [title, 0 topics, 3 pages]
+- **CYP2C19 gene** `medlineplus.gov/download/genetics/gene/cyp2c19.pdf` [title, 0 topics, 4 pages]
+- **CYP2C9 gene** `medlineplus.gov/download/genetics/gene/cyp2c9.pdf` [title, 0 topics, 4 pages]
+- **CYP2R1 gene** `medlineplus.gov/download/genetics/gene/cyp2r1.pdf` [title, 0 topics, 3 pages]
+- **CYP4V2 gene** `medlineplus.gov/download/genetics/gene/cyp4v2.pdf` [title, 0 topics, 3 pages]
+- **CYP7B1 gene** `medlineplus.gov/download/genetics/gene/cyp7b1.pdf` [title, 0 topics, 3 pages]
+- **Cystic fibrosis** `medlineplus.gov/download/genetics/condition/cystic-fibrosis.pdf` [title, 0 topics, 4 pages]
+- **Cystinosis** `medlineplus.gov/download/genetics/condition/cystinosis.pdf` [title, 0 topics, 4 pages]
+- **Cystinuria** `medlineplus.gov/download/genetics/condition/cystinuria.pdf` [title, 0 topics, 3 pages]
+- **Cytochrome c oxidase deficiency** `medlineplus.gov/download/genetics/condition/cytochrome-c-oxidase-deficiency.pdf` [title, 0 topics, 6 pages]
+- **Cytochrome P450 oxidoreductase deficiency** `medlineplus.gov/download/genetics/condition/cytochrome-p450-oxidoreductase-deficiency.pdf` [title, 0 topics, 5 pages]
+- **Cytogenetically normal acute myeloid leukemia** `medlineplus.gov/download/genetics/condition/cytogenetically-normal-acute-myeloid-leukemia.pdf` [title, 0 topics, 4 pages]
+- **D-bifunctional protein deficiency** `medlineplus.gov/download/genetics/condition/d-bifunctional-protein-deficiency.pdf` [title, 0 topics, 4 pages]
+- **D2HGDH gene** `medlineplus.gov/download/genetics/gene/d2hgdh.pdf` [title, 0 topics, 3 pages]
+- **Dandy-Walker malformation** `medlineplus.gov/download/genetics/condition/dandy-walker-malformation.pdf` [title, 0 topics, 5 pages]
+- **Danon disease** `medlineplus.gov/download/genetics/condition/danon-disease.pdf` [title, 0 topics, 4 pages]
+- **Darier disease** `medlineplus.gov/download/genetics/condition/darier-disease.pdf` [title, 0 topics, 4 pages]
+- **DARS1 gene** `medlineplus.gov/download/genetics/gene/dars1.pdf` [title, 0 topics, 3 pages]
+- **DARS2 gene** `medlineplus.gov/download/genetics/gene/dars2.pdf` [title, 0 topics, 3 pages]
+- **DBH gene** `medlineplus.gov/download/genetics/gene/dbh.pdf` [title, 0 topics, 3 pages]
+- **DBT gene** `medlineplus.gov/download/genetics/gene/dbt.pdf` [title, 0 topics, 3 pages]
+- **DCAF17 gene** `medlineplus.gov/download/genetics/gene/dcaf17.pdf` [title, 0 topics, 3 pages]
+- **DCC gene** `medlineplus.gov/download/genetics/gene/dcc.pdf` [title, 0 topics, 4 pages]
+- **DCN gene** `medlineplus.gov/download/genetics/gene/dcn.pdf` [title, 0 topics, 3 pages]
+- **DCTN1 gene** `medlineplus.gov/download/genetics/gene/dctn1.pdf` [title, 0 topics, 4 pages]
+- **DCX gene** `medlineplus.gov/download/genetics/gene/dcx.pdf` [title, 0 topics, 3 pages]
+- **DCXR gene** `medlineplus.gov/download/genetics/gene/dcxr.pdf` [title, 0 topics, 4 pages]
+- **DDC gene** `medlineplus.gov/download/genetics/gene/ddc.pdf` [title, 0 topics, 3 pages]
+- **DDX11 gene** `medlineplus.gov/download/genetics/gene/ddx11.pdf` [title, 0 topics, 3 pages]
+- **Deafness and myopia syndrome** `medlineplus.gov/download/genetics/condition/deafness-and-myopia-syndrome.pdf` [title, 0 topics, 3 pages]
+- **Deafness-dystonia-optic neuronopathy syndrome** `medlineplus.gov/download/genetics/condition/deafness-dystonia-optic-neuronopathy-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Deafness-infertility syndrome** `medlineplus.gov/download/genetics/condition/deafness-infertility-syndrome.pdf` [title, 0 topics, 3 pages]
+- **Dementia with Lewy bodies** `medlineplus.gov/download/genetics/condition/dementia-with-lewy-bodies.pdf` [title, 0 topics, 5 pages]
+- **Dent disease** `medlineplus.gov/download/genetics/condition/dent-disease.pdf` [title, 0 topics, 4 pages]
+- **Dentatorubral-pallidoluysian atrophy** `medlineplus.gov/download/genetics/condition/dentatorubral-pallidoluysian-atrophy.pdf` [title, 0 topics, 4 pages]
+- **Dentinogenesis imperfecta** `medlineplus.gov/download/genetics/condition/dentinogenesis-imperfecta.pdf` [title, 0 topics, 4 pages]
+- **Denys-Drash syndrome** `medlineplus.gov/download/genetics/condition/denys-drash-syndrome.pdf` [title, 0 topics, 3 pages]
+- **Deoxyguanosine kinase deficiency** `medlineplus.gov/download/genetics/condition/deoxyguanosine-kinase-deficiency.pdf` [title, 0 topics, 5 pages]
+- **DEPDC5 gene** `medlineplus.gov/download/genetics/gene/depdc5.pdf` [title, 0 topics, 4 pages]
+- **Depression** `medlineplus.gov/download/genetics/condition/depression.pdf` [title, 0 topics, 4 pages]
+- **Dermatofibrosarcoma protuberans** `medlineplus.gov/download/genetics/condition/dermatofibrosarcoma-protuberans.pdf` [title, 0 topics, 5 pages]
+- **DES gene** `medlineplus.gov/download/genetics/gene/des.pdf` [title, 0 topics, 3 pages]
+- **Desmoid tumor** `medlineplus.gov/download/genetics/condition/desmoid-tumor.pdf` [title, 0 topics, 4 pages]
+- **Desmosterolosis** `medlineplus.gov/download/genetics/condition/desmosterolosis.pdf` [title, 0 topics, 3 pages]
+- **Developmental and epileptic encephalopathy 1** `medlineplus.gov/download/genetics/condition/developmental-and-epileptic-encephalopathy-1.pdf` [title, 0 topics, 4 pages]
+- **DGUOK gene** `medlineplus.gov/download/genetics/gene/dguok.pdf` [title, 0 topics, 3 pages]
+- **DHCR24 gene** `medlineplus.gov/download/genetics/gene/dhcr24.pdf` [title, 0 topics, 3 pages]
+- **DHCR7 gene** `medlineplus.gov/download/genetics/gene/dhcr7.pdf` [title, 0 topics, 4 pages]
+- **DHH gene** `medlineplus.gov/download/genetics/gene/dhh.pdf` [title, 0 topics, 3 pages]
+- **DHODH gene** `medlineplus.gov/download/genetics/gene/dhodh.pdf` [title, 0 topics, 3 pages]
+- **Diamond-Blackfan anemia** `medlineplus.gov/download/genetics/condition/diamond-blackfan-anemia.pdf` [title, 0 topics, 6 pages]
+- **Diastrophic dysplasia** `medlineplus.gov/download/genetics/condition/diastrophic-dysplasia.pdf` [title, 0 topics, 3 pages]
+- **DICER1 gene** `medlineplus.gov/download/genetics/gene/dicer1.pdf` [title, 0 topics, 3 pages]
+- **DICER1 syndrome** `medlineplus.gov/download/genetics/condition/dicer1-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Dihydrolipoamide dehydrogenase deficiency** `medlineplus.gov/download/genetics/condition/dihydrolipoamide-dehydrogenase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Dihydropyrimidinase deficiency** `medlineplus.gov/download/genetics/condition/dihydropyrimidinase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Dihydropyrimidine dehydrogenase deficiency** `medlineplus.gov/download/genetics/condition/dihydropyrimidine-dehydrogenase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Dilated cardiomyopathy with ataxia syndrome** `medlineplus.gov/download/genetics/condition/dilated-cardiomyopathy-with-ataxia-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Direct-to-Consumer Genetic Testing** `medlineplus.gov/download/genetics/understanding/dtcgenetictesting.pdf` [headings, 1 topics, 30 pages]
+  - Contents
+- **Distal 18q deletion syndrome** `medlineplus.gov/download/genetics/condition/distal-18q-deletion-syndrome.pdf` [title, 0 topics, 5 pages]
+- **Distal arthrogryposis type 1** `medlineplus.gov/download/genetics/condition/distal-arthrogryposis-type-1.pdf` [title, 0 topics, 3 pages]
+- **Distal hereditary motor neuropathy, type II** `medlineplus.gov/download/genetics/condition/distal-hereditary-motor-neuropathy-type-ii.pdf` [title, 0 topics, 4 pages]
+- **Distal hereditary motor neuropathy, type V** `medlineplus.gov/download/genetics/condition/distal-hereditary-motor-neuropathy-type-v.pdf` [title, 0 topics, 5 pages]
+- **Distal myopathy 2** `medlineplus.gov/download/genetics/condition/distal-myopathy-2.pdf` [title, 0 topics, 3 pages]
+- **DKC1 gene** `medlineplus.gov/download/genetics/gene/dkc1.pdf` [title, 0 topics, 4 pages]
+- **DLAT gene** `medlineplus.gov/download/genetics/gene/dlat.pdf` [title, 0 topics, 3 pages]
+- **DLD gene** `medlineplus.gov/download/genetics/gene/dld.pdf` [title, 0 topics, 4 pages]
+- **DLG4 gene** `medlineplus.gov/download/genetics/gene/dlg4.pdf` [title, 0 topics, 3 pages]
+- **DLG4-related synaptopathy** `medlineplus.gov/download/genetics/condition/dlg4-related-synaptopathy.pdf` [title, 0 topics, 4 pages]
+- **DLL3 gene** `medlineplus.gov/download/genetics/gene/dll3.pdf` [title, 0 topics, 4 pages]
+- **DLL4 gene** `medlineplus.gov/download/genetics/gene/dll4.pdf` [title, 0 topics, 3 pages]
+- **DMD gene** `medlineplus.gov/download/genetics/gene/dmd.pdf` [title, 0 topics, 4 pages]
+- **DMPK gene** `medlineplus.gov/download/genetics/gene/dmpk.pdf` [title, 0 topics, 4 pages]
+- **DNAH5 gene** `medlineplus.gov/download/genetics/gene/dnah5.pdf` [title, 0 topics, 3 pages]
+- **DNAI1 gene** `medlineplus.gov/download/genetics/gene/dnai1.pdf` [title, 0 topics, 3 pages]
+- **DNAJC19 gene** `medlineplus.gov/download/genetics/gene/dnajc19.pdf` [title, 0 topics, 3 pages]
+- **DNAJC5 gene** `medlineplus.gov/download/genetics/gene/dnajc5.pdf` [title, 0 topics, 3 pages]
+- **DNM2 gene** `medlineplus.gov/download/genetics/gene/dnm2.pdf` [title, 0 topics, 4 pages]
+- **DNMT1 gene** `medlineplus.gov/download/genetics/gene/dnmt1.pdf` [title, 0 topics, 5 pages]
+- **DNMT3A gene** `medlineplus.gov/download/genetics/gene/dnmt3a.pdf` [title, 0 topics, 4 pages]
+- **DNMT3A overgrowth syndrome** `medlineplus.gov/download/genetics/condition/dnmt3a-overgrowth-syndrome.pdf` [title, 0 topics, 3 pages]
+- **DOCK6 gene** `medlineplus.gov/download/genetics/gene/dock6.pdf` [title, 0 topics, 3 pages]
+- **DOCK8 gene** `medlineplus.gov/download/genetics/gene/dock8.pdf` [title, 0 topics, 5 pages]
+- **DOCK8 immunodeficiency syndrome** `medlineplus.gov/download/genetics/condition/dock8-immunodeficiency-syndrome.pdf` [title, 0 topics, 5 pages]
+- **DOK7 gene** `medlineplus.gov/download/genetics/gene/dok7.pdf` [title, 0 topics, 3 pages]
+- **DOLK gene** `medlineplus.gov/download/genetics/gene/dolk.pdf` [title, 0 topics, 3 pages]
+- **DOLK-congenital disorder of glycosylation** `medlineplus.gov/download/genetics/condition/dolk-congenital-disorder-of-glycosylation.pdf` [title, 0 topics, 4 pages]
+- **Donnai-Barrow syndrome** `medlineplus.gov/download/genetics/condition/donnai-barrow-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Donohue syndrome** `medlineplus.gov/download/genetics/condition/donohue-syndrome.pdf` [title, 0 topics, 4 pages]
+- **DOORS syndrome** `medlineplus.gov/download/genetics/condition/doors-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Dopa-responsive dystonia** `medlineplus.gov/download/genetics/condition/dopa-responsive-dystonia.pdf` [title, 0 topics, 5 pages]
+- **Dopamine beta-hydroxylase deficiency** `medlineplus.gov/download/genetics/condition/dopamine-beta-hydroxylase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Dopamine transporter deficiency syndrome** `medlineplus.gov/download/genetics/condition/dopamine-transporter-deficiency-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Dowling-Degos disease** `medlineplus.gov/download/genetics/condition/dowling-degos-disease.pdf` [title, 0 topics, 5 pages]
+- **Down syndrome** `medlineplus.gov/download/genetics/condition/down-syndrome.pdf` [title, 0 topics, 5 pages]
+- **DPY19L2 gene** `medlineplus.gov/download/genetics/gene/dpy19l2.pdf` [title, 0 topics, 4 pages]
+- **DPYD gene** `medlineplus.gov/download/genetics/gene/dpyd.pdf` [title, 0 topics, 4 pages]
+- **DPYS gene** `medlineplus.gov/download/genetics/gene/dpys.pdf` [title, 0 topics, 4 pages]
+- **DRD5 gene** `medlineplus.gov/download/genetics/gene/drd5.pdf` [title, 0 topics, 3 pages]
+- **DSC2 gene** `medlineplus.gov/download/genetics/gene/dsc2.pdf` [title, 0 topics, 4 pages]
+- **DSG4 gene** `medlineplus.gov/download/genetics/gene/dsg4.pdf` [title, 0 topics, 4 pages]
+- **DSP gene** `medlineplus.gov/download/genetics/gene/dsp.pdf` [title, 0 topics, 4 pages]
+- **DSPP gene** `medlineplus.gov/download/genetics/gene/dspp.pdf` [title, 0 topics, 4 pages]
+- **Duane-radial ray syndrome** `medlineplus.gov/download/genetics/condition/duane-radial-ray-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Dubin-Johnson syndrome** `medlineplus.gov/download/genetics/condition/dubin-johnson-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Duchenne and Becker muscular dystrophy** `medlineplus.gov/download/genetics/condition/duchenne-and-becker-muscular-dystrophy.pdf` [title, 0 topics, 4 pages]
+- **DUOX2 gene** `medlineplus.gov/download/genetics/gene/duox2.pdf` [title, 0 topics, 3 pages]
+- **Dupuytren contracture** `medlineplus.gov/download/genetics/condition/dupuytren-contracture.pdf` [title, 0 topics, 5 pages]
+- **DUX4 gene** `medlineplus.gov/download/genetics/gene/dux4.pdf` [title, 0 topics, 4 pages]
+- **DVL1 gene** `medlineplus.gov/download/genetics/gene/dvl1.pdf` [title, 0 topics, 3 pages]
+- **DVL3 gene** `medlineplus.gov/download/genetics/gene/dvl3.pdf` [title, 0 topics, 3 pages]
+- **DYNC1H1 gene** `medlineplus.gov/download/genetics/gene/dync1h1.pdf` [title, 0 topics, 4 pages]
+- **DYNC2H1 gene** `medlineplus.gov/download/genetics/gene/dync2h1.pdf` [title, 0 topics, 4 pages]
+- **DYRK1A gene** `medlineplus.gov/download/genetics/gene/dyrk1a.pdf` [title, 0 topics, 4 pages]
+- **Dyserythropoietic anemia and thrombocytopenia** `medlineplus.gov/download/genetics/condition/dyserythropoietic-anemia-and-thrombocytopenia.pdf` [title, 0 topics, 4 pages]
+- **DYSF gene** `medlineplus.gov/download/genetics/gene/dysf.pdf` [title, 0 topics, 4 pages]
+- **Dyskeratosis congenita** `medlineplus.gov/download/genetics/condition/dyskeratosis-congenita.pdf` [title, 0 topics, 6 pages]
+- **Dystonia 16** `medlineplus.gov/download/genetics/condition/dystonia-16.pdf` [title, 0 topics, 4 pages]
+- **Dystonia 6** `medlineplus.gov/download/genetics/condition/dystonia-6.pdf` [title, 0 topics, 4 pages]
+- **Dystrophic epidermolysis bullosa** `medlineplus.gov/download/genetics/condition/dystrophic-epidermolysis-bullosa.pdf` [title, 0 topics, 5 pages]
+- **Early-onset glaucoma** `medlineplus.gov/download/genetics/condition/early-onset-glaucoma.pdf` [title, 0 topics, 4 pages]
+- **Early-onset isolated dystonia** `medlineplus.gov/download/genetics/condition/early-onset-isolated-dystonia.pdf` [title, 0 topics, 4 pages]
+- **Early-onset myopathy with fatal cardiomyopathy** `medlineplus.gov/download/genetics/condition/early-onset-myopathy-with-fatal-cardiomyopathy.pdf` [title, 0 topics, 3 pages]
+- **EARS2 gene** `medlineplus.gov/download/genetics/gene/ears2.pdf` [title, 0 topics, 3 pages]
+- **EBP gene** `medlineplus.gov/download/genetics/gene/ebp.pdf` [title, 0 topics, 3 pages]
+- **ECM1 gene** `medlineplus.gov/download/genetics/gene/ecm1.pdf` [title, 0 topics, 3 pages]
+- **EDA gene** `medlineplus.gov/download/genetics/gene/eda.pdf` [title, 0 topics, 4 pages]
+- **EDAR gene** `medlineplus.gov/download/genetics/gene/edar.pdf` [title, 0 topics, 4 pages]
+- **EDARADD gene** `medlineplus.gov/download/genetics/gene/edaradd.pdf` [title, 0 topics, 3 pages]
+- **EDN3 gene** `medlineplus.gov/download/genetics/gene/edn3.pdf` [title, 0 topics, 4 pages]
+- **EDNRB gene** `medlineplus.gov/download/genetics/gene/ednrb.pdf` [title, 0 topics, 4 pages]
+- **EFEMP2 gene** `medlineplus.gov/download/genetics/gene/efemp2.pdf` [title, 0 topics, 3 pages]
+- **EFHC1 gene** `medlineplus.gov/download/genetics/gene/efhc1.pdf` [title, 0 topics, 3 pages]
+- **EFNB1 gene** `medlineplus.gov/download/genetics/gene/efnb1.pdf` [title, 0 topics, 3 pages]
+- **EFTUD2 gene** `medlineplus.gov/download/genetics/gene/eftud2.pdf` [title, 0 topics, 3 pages]
+- **EGFR gene** `medlineplus.gov/download/genetics/gene/egfr.pdf` [title, 0 topics, 3 pages]
+- **EGLN1 gene** `medlineplus.gov/download/genetics/gene/egln1.pdf` [title, 0 topics, 4 pages]
+- **Ehlers-Danlos syndrome** `medlineplus.gov/download/genetics/condition/ehlers-danlos-syndrome.pdf` [title, 0 topics, 9 pages]
+- **EHMT1 gene** `medlineplus.gov/download/genetics/gene/ehmt1.pdf` [title, 0 topics, 4 pages]
+- **EIF2AK4 gene** `medlineplus.gov/download/genetics/gene/eif2ak4.pdf` [title, 0 topics, 3 pages]
+- **EIF2B1 gene** `medlineplus.gov/download/genetics/gene/eif2b1.pdf` [title, 0 topics, 4 pages]
+- **EIF2B2 gene** `medlineplus.gov/download/genetics/gene/eif2b2.pdf` [title, 0 topics, 3 pages]
+- **EIF2B3 gene** `medlineplus.gov/download/genetics/gene/eif2b3.pdf` [title, 0 topics, 3 pages]
+- **EIF2B4 gene** `medlineplus.gov/download/genetics/gene/eif2b4.pdf` [title, 0 topics, 4 pages]
+- **EIF2B5 gene** `medlineplus.gov/download/genetics/gene/eif2b5.pdf` [title, 0 topics, 4 pages]
+- **ELANE gene** `medlineplus.gov/download/genetics/gene/elane.pdf` [title, 0 topics, 3 pages]
+- **Ellis-van Creveld syndrome** `medlineplus.gov/download/genetics/condition/ellis-van-creveld-syndrome.pdf` [title, 0 topics, 4 pages]
+- **ELN gene** `medlineplus.gov/download/genetics/gene/eln.pdf` [title, 0 topics, 5 pages]
+- **ELOVL4 gene** `medlineplus.gov/download/genetics/gene/elovl4.pdf` [title, 0 topics, 3 pages]
+- **ELP1 gene** `medlineplus.gov/download/genetics/gene/elp1.pdf` [title, 0 topics, 3 pages]
+- **Emanuel syndrome** `medlineplus.gov/download/genetics/condition/emanuel-syndrome.pdf` [title, 0 topics, 4 pages]
+- **EMD gene** `medlineplus.gov/download/genetics/gene/emd.pdf` [title, 0 topics, 3 pages]
+- **Emery-Dreifuss muscular dystrophy** `medlineplus.gov/download/genetics/condition/emery-dreifuss-muscular-dystrophy.pdf` [title, 0 topics, 5 pages]
+- **EMG1 gene** `medlineplus.gov/download/genetics/gene/emg1.pdf` [title, 0 topics, 3 pages]
+- **ENAM gene** `medlineplus.gov/download/genetics/gene/enam.pdf` [title, 0 topics, 3 pages]
+- **Encephalocraniocutaneous lipomatosis** `medlineplus.gov/download/genetics/condition/encephalocraniocutaneous-lipomatosis.pdf` [title, 0 topics, 3 pages]
+- **ENG gene** `medlineplus.gov/download/genetics/gene/eng.pdf` [title, 0 topics, 3 pages]
+- **Enlarged parietal foramina** `medlineplus.gov/download/genetics/condition/enlarged-parietal-foramina.pdf` [title, 0 topics, 4 pages]
+- **ENPP1 gene** `medlineplus.gov/download/genetics/gene/enpp1.pdf` [title, 0 topics, 4 pages]
+- **EOGT gene** `medlineplus.gov/download/genetics/gene/eogt.pdf` [title, 0 topics, 3 pages]
+- **Eosinophil peroxidase deficiency** `medlineplus.gov/download/genetics/condition/eosinophil-peroxidase-deficiency.pdf` [title, 0 topics, 3 pages]
+- **EP300 gene** `medlineplus.gov/download/genetics/gene/ep300.pdf` [title, 0 topics, 5 pages]
+- **EPAS1 gene** `medlineplus.gov/download/genetics/gene/epas1.pdf` [title, 0 topics, 4 pages]
+- **EPCAM gene** `medlineplus.gov/download/genetics/gene/epcam.pdf` [title, 0 topics, 4 pages]
+- **EPG5 gene** `medlineplus.gov/download/genetics/gene/epg5.pdf` [title, 0 topics, 3 pages]
+- **Epidermal nevus** `medlineplus.gov/download/genetics/condition/epidermal-nevus.pdf` [title, 0 topics, 5 pages]
+- **Epidermolysis bullosa simplex** `medlineplus.gov/download/genetics/condition/epidermolysis-bullosa-simplex.pdf` [title, 0 topics, 5 pages]
+- **Epidermolysis bullosa with pyloric atresia** `medlineplus.gov/download/genetics/condition/epidermolysis-bullosa-with-pyloric-atresia.pdf` [title, 0 topics, 4 pages]
+- **Epidermolytic hyperkeratosis** `medlineplus.gov/download/genetics/condition/epidermolytic-hyperkeratosis.pdf` [title, 0 topics, 4 pages]
+- **Epilepsy-aphasia spectrum** `medlineplus.gov/download/genetics/condition/epilepsy-aphasia-spectrum.pdf` [title, 0 topics, 5 pages]
+- **Episodic ataxia** `medlineplus.gov/download/genetics/condition/episodic-ataxia.pdf` [title, 0 topics, 5 pages]
+- **EPM2A gene** `medlineplus.gov/download/genetics/gene/epm2a.pdf` [title, 0 topics, 4 pages]
+- **EPOR gene** `medlineplus.gov/download/genetics/gene/epor.pdf` [title, 0 topics, 3 pages]
+- **EPX gene** `medlineplus.gov/download/genetics/gene/epx.pdf` [title, 0 topics, 3 pages]
+- **ERAP1 gene** `medlineplus.gov/download/genetics/gene/erap1.pdf` [title, 0 topics, 4 pages]
+- **ERCC2 gene** `medlineplus.gov/download/genetics/gene/ercc2.pdf` [title, 0 topics, 5 pages]
+- **ERCC3 gene** `medlineplus.gov/download/genetics/gene/ercc3.pdf` [title, 0 topics, 5 pages]
+- **ERCC6 gene** `medlineplus.gov/download/genetics/gene/ercc6.pdf` [title, 0 topics, 4 pages]
+- **ERCC8 gene** `medlineplus.gov/download/genetics/gene/ercc8.pdf` [title, 0 topics, 4 pages]
+- **Erdheim-Chester disease** `medlineplus.gov/download/genetics/condition/erdheim-chester-disease.pdf` [title, 0 topics, 4 pages]
+- **Erythrokeratodermia variabilis et progressiva** `medlineplus.gov/download/genetics/condition/erythrokeratodermia-variabilis-et-progressiva.pdf` [title, 0 topics, 5 pages]
+- **Erythromelalgia** `medlineplus.gov/download/genetics/condition/erythromelalgia.pdf` [title, 0 topics, 4 pages]
+- **ESCO2 gene** `medlineplus.gov/download/genetics/gene/esco2.pdf` [title, 0 topics, 4 pages]
+- **Esophageal atresia/tracheoesophageal fistula** `medlineplus.gov/download/genetics/condition/esophageal-atresia-tracheoesophageal-fistula.pdf` [title, 0 topics, 4 pages]
+- **Essential pentosuria** `medlineplus.gov/download/genetics/condition/essential-pentosuria.pdf` [title, 0 topics, 3 pages]
+- **Essential thrombocythemia** `medlineplus.gov/download/genetics/condition/essential-thrombocythemia.pdf` [title, 0 topics, 5 pages]
+- **Essential tremor** `medlineplus.gov/download/genetics/condition/essential-tremor.pdf` [title, 0 topics, 4 pages]
+- **ETFA gene** `medlineplus.gov/download/genetics/gene/etfa.pdf` [title, 0 topics, 3 pages]
+- **ETFB gene** `medlineplus.gov/download/genetics/gene/etfb.pdf` [title, 0 topics, 3 pages]
+- **ETFDH gene** `medlineplus.gov/download/genetics/gene/etfdh.pdf` [title, 0 topics, 3 pages]
+- **ETHE1 gene** `medlineplus.gov/download/genetics/gene/ethe1.pdf` [title, 0 topics, 3 pages]
+- **Ethylmalonic encephalopathy** `medlineplus.gov/download/genetics/condition/ethylmalonic-encephalopathy.pdf` [title, 0 topics, 3 pages]
+- **ETV6 gene** `medlineplus.gov/download/genetics/gene/etv6.pdf` [title, 0 topics, 3 pages]
+- **EVC gene** `medlineplus.gov/download/genetics/gene/evc.pdf` [title, 0 topics, 4 pages]
+- **EVC2 gene** `medlineplus.gov/download/genetics/gene/evc2.pdf` [title, 0 topics, 4 pages]
+- **Ewing sarcoma** `medlineplus.gov/download/genetics/condition/ewing-sarcoma.pdf` [title, 0 topics, 4 pages]
+- **EWSR1 gene** `medlineplus.gov/download/genetics/gene/ewsr1.pdf` [title, 0 topics, 4 pages]
+- **EXOSC3 gene** `medlineplus.gov/download/genetics/gene/exosc3.pdf` [title, 0 topics, 4 pages]
+- **EXT1 gene** `medlineplus.gov/download/genetics/gene/ext1.pdf` [title, 0 topics, 3 pages]
+- **EXT2 gene** `medlineplus.gov/download/genetics/gene/ext2.pdf` [title, 0 topics, 4 pages]
+- **EYA1 gene** `medlineplus.gov/download/genetics/gene/eya1.pdf` [title, 0 topics, 4 pages]
+- **EZH2 gene** `medlineplus.gov/download/genetics/gene/ezh2.pdf` [title, 0 topics, 4 pages]
+- **F10 gene** `medlineplus.gov/download/genetics/gene/f10.pdf` [title, 0 topics, 3 pages]
+- **F11 gene** `medlineplus.gov/download/genetics/gene/f11.pdf` [title, 0 topics, 3 pages]
+- **F12 gene** `medlineplus.gov/download/genetics/gene/f12.pdf` [title, 0 topics, 4 pages]
+- **F13A1 gene** `medlineplus.gov/download/genetics/gene/f13a1.pdf` [title, 0 topics, 3 pages]
+- **F13B gene** `medlineplus.gov/download/genetics/gene/f13b.pdf` [title, 0 topics, 3 pages]
+- **F2 gene** `medlineplus.gov/download/genetics/gene/f2.pdf` [title, 0 topics, 3 pages]
+- **F5 gene** `medlineplus.gov/download/genetics/gene/f5.pdf` [title, 0 topics, 5 pages]
+- **F7 gene** `medlineplus.gov/download/genetics/gene/f7.pdf` [title, 0 topics, 3 pages]
+- **F8 gene** `medlineplus.gov/download/genetics/gene/f8.pdf` [title, 0 topics, 3 pages]
+- **F9 gene** `medlineplus.gov/download/genetics/gene/f9.pdf` [title, 0 topics, 4 pages]
+- **FA2H gene** `medlineplus.gov/download/genetics/gene/fa2h.pdf` [title, 0 topics, 3 pages]
+- **Fabry disease** `medlineplus.gov/download/genetics/condition/fabry-disease.pdf` [title, 0 topics, 4 pages]
+- **Facioscapulohumeral muscular dystrophy** `medlineplus.gov/download/genetics/condition/facioscapulohumeral-muscular-dystrophy.pdf` [title, 0 topics, 6 pages]
+- **Factor V deficiency** `medlineplus.gov/download/genetics/condition/factor-v-deficiency.pdf` [title, 0 topics, 3 pages]
+- **Factor V Leiden thrombophilia** `medlineplus.gov/download/genetics/condition/factor-v-leiden-thrombophilia.pdf` [title, 0 topics, 4 pages]
+- **Factor VII deficiency** `medlineplus.gov/download/genetics/condition/factor-vii-deficiency.pdf` [title, 0 topics, 3 pages]
+- **Factor X deficiency** `medlineplus.gov/download/genetics/condition/factor-x-deficiency.pdf` [title, 0 topics, 3 pages]
+- **Factor XI deficiency** `medlineplus.gov/download/genetics/condition/factor-xi-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Factor XIII deficiency** `medlineplus.gov/download/genetics/condition/factor-xiii-deficiency.pdf` [title, 0 topics, 4 pages]
+- **FAH gene** `medlineplus.gov/download/genetics/gene/fah.pdf` [title, 0 topics, 3 pages]
+- **FAM111B gene** `medlineplus.gov/download/genetics/gene/fam111b.pdf` [title, 0 topics, 3 pages]
+- **FAM83H gene** `medlineplus.gov/download/genetics/gene/fam83h.pdf` [title, 0 topics, 3 pages]
+- **Familial acute myeloid leukemia with mutated CEBPA** `medlineplus.gov/download/genetics/condition/familial-acute-myeloid-leukemia-with-mutated-cebpa.pdf` [title, 0 topics, 4 pages]
+- **Familial adenomatous polyposis** `medlineplus.gov/download/genetics/condition/familial-adenomatous-polyposis.pdf` [title, 0 topics, 5 pages]
+- **Familial atrial fibrillation** `medlineplus.gov/download/genetics/condition/familial-atrial-fibrillation.pdf` [title, 0 topics, 5 pages]
+- **Familial candidiasis** `medlineplus.gov/download/genetics/condition/familial-candidiasis.pdf` [title, 0 topics, 5 pages]
+- **Familial cold autoinflammatory syndrome type 2** `medlineplus.gov/download/genetics/condition/familial-cold-autoinflammatory-syndrome-type-2.pdf` [title, 0 topics, 4 pages]
+- **Familial dilated cardiomyopathy** `medlineplus.gov/download/genetics/condition/familial-dilated-cardiomyopathy.pdf` [title, 0 topics, 7 pages]
+- **Familial dysautonomia** `medlineplus.gov/download/genetics/condition/familial-dysautonomia.pdf` [title, 0 topics, 4 pages]
+- **Familial encephalopathy with neuroserpin inclusion bodies** `medlineplus.gov/download/genetics/condition/familial-encephalopathy-with-neuroserpin-inclusion-bodies.pdf` [title, 0 topics, 4 pages]
+- **Familial erythrocytosis** `medlineplus.gov/download/genetics/condition/familial-erythrocytosis.pdf` [title, 0 topics, 4 pages]
+- **Familial exudative vitreoretinopathy** `medlineplus.gov/download/genetics/condition/familial-exudative-vitreoretinopathy.pdf` [title, 0 topics, 5 pages]
+- **Familial focal epilepsy with variable foci** `medlineplus.gov/download/genetics/condition/familial-focal-epilepsy-with-variable-foci.pdf` [title, 0 topics, 5 pages]
+- **Familial glucocorticoid deficiency** `medlineplus.gov/download/genetics/condition/familial-glucocorticoid-deficiency.pdf` [title, 0 topics, 5 pages]
+- **Familial HDL deficiency** `medlineplus.gov/download/genetics/condition/familial-hdl-deficiency.pdf` [title, 0 topics, 3 pages]
+- **Familial hemiplegic migraine** `medlineplus.gov/download/genetics/condition/familial-hemiplegic-migraine.pdf` [title, 0 topics, 4 pages]
+- **Familial hemophagocytic lymphohistiocytosis** `medlineplus.gov/download/genetics/condition/familial-hemophagocytic-lymphohistiocytosis.pdf` [title, 0 topics, 5 pages]
+- **Familial hyperaldosteronism** `medlineplus.gov/download/genetics/condition/familial-hyperaldosteronism.pdf` [title, 0 topics, 4 pages]
+- **Familial hypercholesterolemia** `medlineplus.gov/download/genetics/condition/familial-hypercholesterolemia.pdf` [title, 0 topics, 5 pages]
+- **Familial hypertrophic cardiomyopathy** `medlineplus.gov/download/genetics/condition/familial-hypertrophic-cardiomyopathy.pdf` [title, 0 topics, 6 pages]
+- **Familial hypobetalipoproteinemia** `medlineplus.gov/download/genetics/condition/familial-hypobetalipoproteinemia.pdf` [title, 0 topics, 4 pages]
+- **Familial isolated hyperparathyroidism** `medlineplus.gov/download/genetics/condition/familial-isolated-hyperparathyroidism.pdf` [title, 0 topics, 4 pages]
+- **Familial isolated pituitary adenoma** `medlineplus.gov/download/genetics/condition/familial-isolated-pituitary-adenoma.pdf` [title, 0 topics, 4 pages]
+- **Familial lipoprotein lipase deficiency** `medlineplus.gov/download/genetics/condition/familial-lipoprotein-lipase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Familial male-limited precocious puberty** `medlineplus.gov/download/genetics/condition/familial-male-limited-precocious-puberty.pdf` [title, 0 topics, 3 pages]
+- **Familial Mediterranean fever** `medlineplus.gov/download/genetics/condition/familial-mediterranean-fever.pdf` [title, 0 topics, 5 pages]
+- **Familial osteochondritis dissecans** `medlineplus.gov/download/genetics/condition/familial-osteochondritis-dissecans.pdf` [title, 0 topics, 3 pages]
+- **Familial paroxysmal kinesigenic dyskinesia** `medlineplus.gov/download/genetics/condition/familial-paroxysmal-kinesigenic-dyskinesia.pdf` [title, 0 topics, 5 pages]
+- **Familial paroxysmal nonkinesigenic dyskinesia** `medlineplus.gov/download/genetics/condition/familial-paroxysmal-nonkinesigenic-dyskinesia.pdf` [title, 0 topics, 4 pages]
+- **Familial partial lipodystrophy** `medlineplus.gov/download/genetics/condition/familial-partial-lipodystrophy.pdf` [title, 0 topics, 4 pages]
+- **Familial pityriasis rubra pilaris** `medlineplus.gov/download/genetics/condition/familial-pityriasis-rubra-pilaris.pdf` [title, 0 topics, 3 pages]
+- **Familial porencephaly** `medlineplus.gov/download/genetics/condition/familial-porencephaly.pdf` [title, 0 topics, 3 pages]
+- **Familial restrictive cardiomyopathy** `medlineplus.gov/download/genetics/condition/familial-restrictive-cardiomyopathy.pdf` [title, 0 topics, 4 pages]
+- **Familial thoracic aortic aneurysm and dissection** `medlineplus.gov/download/genetics/condition/familial-thoracic-aortic-aneurysm-and-dissection.pdf` [title, 0 topics, 6 pages]
+- **FANCA gene** `medlineplus.gov/download/genetics/gene/fanca.pdf` [title, 0 topics, 3 pages]
+- **FANCC gene** `medlineplus.gov/download/genetics/gene/fancc.pdf` [title, 0 topics, 3 pages]
+- **FANCG gene** `medlineplus.gov/download/genetics/gene/fancg.pdf` [title, 0 topics, 3 pages]
+- **Fanconi anemia** `medlineplus.gov/download/genetics/condition/fanconi-anemia.pdf` [title, 0 topics, 6 pages]
+- **Farber lipogranulomatosis** `medlineplus.gov/download/genetics/condition/farber-lipogranulomatosis.pdf` [title, 0 topics, 4 pages]
+- **Farsightedness** `medlineplus.gov/download/genetics/condition/farsightedness.pdf` [title, 0 topics, 4 pages]
+- **FAS gene** `medlineplus.gov/download/genetics/gene/fas.pdf` [title, 0 topics, 4 pages]
+- **FAT4 gene** `medlineplus.gov/download/genetics/gene/fat4.pdf` [title, 0 topics, 3 pages]
+- **Fatty acid hydroxylase-associated neurodegeneration** `medlineplus.gov/download/genetics/condition/fatty-acid-hydroxylase-associated-neurodegeneration.pdf` [title, 0 topics, 5 pages]
+- **FBLN5 gene** `medlineplus.gov/download/genetics/gene/fbln5.pdf` [title, 0 topics, 4 pages]
+- **FBN1 gene** `medlineplus.gov/download/genetics/gene/fbn1.pdf` [title, 0 topics, 6 pages]
+- **FBN2 gene** `medlineplus.gov/download/genetics/gene/fbn2.pdf` [title, 0 topics, 3 pages]
+- **FBXL4 gene** `medlineplus.gov/download/genetics/gene/fbxl4.pdf` [title, 0 topics, 3 pages]
+- **FBXL4-related encephalomyopathic mitochondrial DNA depletion syndrome** `medlineplus.gov/download/genetics/condition/fbxl4-related-encephalomyopathic-mitochondrial-dna-depletion-syndrome.pdf` [title, 0 topics, 4 pages]
+- **FECH gene** `medlineplus.gov/download/genetics/gene/fech.pdf` [title, 0 topics, 4 pages]
+- **Feingold syndrome** `medlineplus.gov/download/genetics/condition/feingold-syndrome.pdf` [title, 0 topics, 4 pages]
+- **FERMT1 gene** `medlineplus.gov/download/genetics/gene/fermt1.pdf` [title, 0 topics, 4 pages]
+- **FG syndrome** `medlineplus.gov/download/genetics/condition/fg-syndrome.pdf` [title, 0 topics, 5 pages]
+- **FGA gene** `medlineplus.gov/download/genetics/gene/fga.pdf` [title, 0 topics, 4 pages]
+- **FGB gene** `medlineplus.gov/download/genetics/gene/fgb.pdf` [title, 0 topics, 3 pages]
+- **FGD1 gene** `medlineplus.gov/download/genetics/gene/fgd1.pdf` [title, 0 topics, 3 pages]
+- **FGF10 gene** `medlineplus.gov/download/genetics/gene/fgf10.pdf` [title, 0 topics, 3 pages]
+- **FGF23 gene** `medlineplus.gov/download/genetics/gene/fgf23.pdf` [title, 0 topics, 4 pages]
+- **FGF3 gene** `medlineplus.gov/download/genetics/gene/fgf3.pdf` [title, 0 topics, 3 pages]
+- **FGF8 gene** `medlineplus.gov/download/genetics/gene/fgf8.pdf` [title, 0 topics, 4 pages]
+- **FGFR1 gene** `medlineplus.gov/download/genetics/gene/fgfr1.pdf` [title, 0 topics, 8 pages]
+- **FGFR2 gene** `medlineplus.gov/download/genetics/gene/fgfr2.pdf` [title, 0 topics, 7 pages]
+- **FGFR3 gene** `medlineplus.gov/download/genetics/gene/fgfr3.pdf` [headings, 1 topics, 9 pages]
+  - Saddan
+- **FGFR4 gene** `medlineplus.gov/download/genetics/gene/fgfr4.pdf` [title, 0 topics, 3 pages]
+- **FGG gene** `medlineplus.gov/download/genetics/gene/fgg.pdf` [title, 0 topics, 3 pages]
+- **FH gene** `medlineplus.gov/download/genetics/gene/fh.pdf` [title, 0 topics, 4 pages]
+- **FHL1 gene** `medlineplus.gov/download/genetics/gene/fhl1.pdf` [title, 0 topics, 5 pages]
+- **Fibrochondrogenesis** `medlineplus.gov/download/genetics/condition/fibrochondrogenesis.pdf` [title, 0 topics, 4 pages]
+- **Fibrodysplasia ossificans progressiva** `medlineplus.gov/download/genetics/condition/fibrodysplasia-ossificans-progressiva.pdf` [title, 0 topics, 4 pages]
+- **Fibromyalgia** `medlineplus.gov/download/genetics/condition/fibromyalgia.pdf` [title, 0 topics, 4 pages]
+- **Fibronectin glomerulopathy** `medlineplus.gov/download/genetics/condition/fibronectin-glomerulopathy.pdf` [title, 0 topics, 4 pages]
+- **FIP1L1 gene** `medlineplus.gov/download/genetics/gene/fip1l1.pdf` [title, 0 topics, 3 pages]
+- **Fish-eye disease** `medlineplus.gov/download/genetics/condition/fish-eye-disease.pdf` [title, 0 topics, 4 pages]
+- **FKBP10 gene** `medlineplus.gov/download/genetics/gene/fkbp10.pdf` [title, 0 topics, 4 pages]
+- **FKBP14 gene** `medlineplus.gov/download/genetics/gene/fkbp14.pdf` [title, 0 topics, 4 pages]
+- **FKRP gene** `medlineplus.gov/download/genetics/gene/fkrp.pdf` [title, 0 topics, 4 pages]
+- **FKTN gene** `medlineplus.gov/download/genetics/gene/fktn.pdf` [title, 0 topics, 5 pages]
+- **FLCN gene** `medlineplus.gov/download/genetics/gene/flcn.pdf` [title, 0 topics, 4 pages]
+- **FLG gene** `medlineplus.gov/download/genetics/gene/flg.pdf` [title, 0 topics, 4 pages]
+- **FLI1 gene** `medlineplus.gov/download/genetics/gene/fli1.pdf` [title, 0 topics, 3 pages]
+- **FLNA gene** `medlineplus.gov/download/genetics/gene/flna.pdf` [title, 0 topics, 8 pages]
+- **FLNB gene** `medlineplus.gov/download/genetics/gene/flnb.pdf` [title, 0 topics, 5 pages]
+- **Floating-Harbor syndrome** `medlineplus.gov/download/genetics/condition/floating-harbor-syndrome.pdf` [title, 0 topics, 4 pages]
+- **FLT3 gene** `medlineplus.gov/download/genetics/gene/flt3.pdf` [title, 0 topics, 3 pages]
+- **FLT4 gene** `medlineplus.gov/download/genetics/gene/flt4.pdf` [title, 0 topics, 3 pages]
+- **FMO3 gene** `medlineplus.gov/download/genetics/gene/fmo3.pdf` [title, 0 topics, 4 pages]
+- **FMR1 gene** `medlineplus.gov/download/genetics/gene/fmr1.pdf` [title, 0 topics, 6 pages]
+- **FN1 gene** `medlineplus.gov/download/genetics/gene/fn1.pdf` [title, 0 topics, 3 pages]
+- **Focal dermal hypoplasia** `medlineplus.gov/download/genetics/condition/focal-dermal-hypoplasia.pdf` [title, 0 topics, 5 pages]
+- **FOLR1 gene** `medlineplus.gov/download/genetics/gene/folr1.pdf` [title, 0 topics, 3 pages]
+- **FOXC1 gene** `medlineplus.gov/download/genetics/gene/foxc1.pdf` [title, 0 topics, 4 pages]
+- **FOXC2 gene** `medlineplus.gov/download/genetics/gene/foxc2.pdf` [title, 0 topics, 3 pages]
+- **FOXF1 gene** `medlineplus.gov/download/genetics/gene/foxf1.pdf` [title, 0 topics, 3 pages]
+- **FOXG1 gene** `medlineplus.gov/download/genetics/gene/foxg1.pdf` [title, 0 topics, 4 pages]
+- **FOXG1 syndrome** `medlineplus.gov/download/genetics/condition/foxg1-syndrome.pdf` [title, 0 topics, 4 pages]
+- **FOXL2 gene** `medlineplus.gov/download/genetics/gene/foxl2.pdf` [title, 0 topics, 5 pages]
+- **FOXN1 gene** `medlineplus.gov/download/genetics/gene/foxn1.pdf` [title, 0 topics, 3 pages]
+- **FOXP2 gene** `medlineplus.gov/download/genetics/gene/foxp2.pdf` [title, 0 topics, 3 pages]
+- **FOXP2-related speech and language disorder** `medlineplus.gov/download/genetics/condition/foxp2-related-speech-and-language-disorder.pdf` [title, 0 topics, 4 pages]
+- **FOXP3 gene** `medlineplus.gov/download/genetics/gene/foxp3.pdf` [title, 0 topics, 4 pages]
+- **Fragile X syndrome** `medlineplus.gov/download/genetics/condition/fragile-x-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Fragile X-associated primary ovarian insufficiency** `medlineplus.gov/download/genetics/condition/fragile-x-associated-primary-ovarian-insufficiency.pdf` [title, 0 topics, 4 pages]
+- **Fragile X-associated tremor/ataxia syndrome** `medlineplus.gov/download/genetics/condition/fragile-x-associated-tremor-ataxia-syndrome.pdf` [title, 0 topics, 5 pages]
+- **Fragile XE syndrome** `medlineplus.gov/download/genetics/condition/fragile-xe-syndrome.pdf` [title, 0 topics, 4 pages]
+- **FRAS1 gene** `medlineplus.gov/download/genetics/gene/fras1.pdf` [title, 0 topics, 3 pages]
+- **Fraser syndrome** `medlineplus.gov/download/genetics/condition/fraser-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Frasier syndrome** `medlineplus.gov/download/genetics/condition/frasier-syndrome.pdf` [title, 0 topics, 3 pages]
+- **Free sialic acid storage disorder** `medlineplus.gov/download/genetics/condition/free-sialic-acid-storage-disorder.pdf` [title, 0 topics, 4 pages]
+- **Freeman-Sheldon syndrome** `medlineplus.gov/download/genetics/condition/freeman-sheldon-syndrome.pdf` [title, 0 topics, 5 pages]
+- **FREM1 gene** `medlineplus.gov/download/genetics/gene/frem1.pdf` [title, 0 topics, 3 pages]
+- **FREM2 gene** `medlineplus.gov/download/genetics/gene/frem2.pdf` [title, 0 topics, 3 pages]
+- **Friedreich ataxia** `medlineplus.gov/download/genetics/condition/friedreich-ataxia.pdf` [title, 0 topics, 4 pages]
+- **FRMD7 gene** `medlineplus.gov/download/genetics/gene/frmd7.pdf` [title, 0 topics, 3 pages]
+- **Frontometaphyseal dysplasia** `medlineplus.gov/download/genetics/condition/frontometaphyseal-dysplasia.pdf` [title, 0 topics, 5 pages]
+- **Frontonasal dysplasia** `medlineplus.gov/download/genetics/condition/frontonasal-dysplasia.pdf` [title, 0 topics, 5 pages]
+- **Frontotemporal dementia with parkinsonism-17** `medlineplus.gov/download/genetics/condition/frontotemporal-dementia-with-parkinsonism-17.pdf` [title, 0 topics, 4 pages]
+- **Fryns syndrome** `medlineplus.gov/download/genetics/condition/fryns-syndrome.pdf` [title, 0 topics, 4 pages]
+- **FTCD gene** `medlineplus.gov/download/genetics/gene/ftcd.pdf` [title, 0 topics, 3 pages]
+- **FTL gene** `medlineplus.gov/download/genetics/gene/ftl.pdf` [title, 0 topics, 4 pages]
+- **FUCA1 gene** `medlineplus.gov/download/genetics/gene/fuca1.pdf` [title, 0 topics, 3 pages]
+- **Fuchs endothelial dystrophy** `medlineplus.gov/download/genetics/condition/fuchs-endothelial-dystrophy.pdf` [title, 0 topics, 5 pages]
+- **Fucosidosis** `medlineplus.gov/download/genetics/condition/fucosidosis.pdf` [title, 0 topics, 4 pages]
+- **Fukuyama congenital muscular dystrophy** `medlineplus.gov/download/genetics/condition/fukuyama-congenital-muscular-dystrophy.pdf` [title, 0 topics, 4 pages]
+- **Fumarase deficiency** `medlineplus.gov/download/genetics/condition/fumarase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Fundus albipunctatus** `medlineplus.gov/download/genetics/condition/fundus-albipunctatus.pdf` [title, 0 topics, 4 pages]
+- **FUS gene** `medlineplus.gov/download/genetics/gene/fus.pdf` [title, 0 topics, 4 pages]
+- **FXN gene** `medlineplus.gov/download/genetics/gene/fxn.pdf` [title, 0 topics, 4 pages]
+- **FZD2 gene** `medlineplus.gov/download/genetics/gene/fzd2.pdf` [title, 0 topics, 3 pages]
+- **FZD4 gene** `medlineplus.gov/download/genetics/gene/fzd4.pdf` [title, 0 topics, 4 pages]
+- **FZD6 gene** `medlineplus.gov/download/genetics/gene/fzd6.pdf` [title, 0 topics, 3 pages]
+- **G6PC1 gene** `medlineplus.gov/download/genetics/gene/g6pc1.pdf` [title, 0 topics, 3 pages]
+- **G6PD gene** `medlineplus.gov/download/genetics/gene/g6pd.pdf` [title, 0 topics, 3 pages]
+- **GAA gene** `medlineplus.gov/download/genetics/gene/gaa.pdf` [title, 0 topics, 3 pages]
+- **GABA-transaminase deficiency** `medlineplus.gov/download/genetics/condition/gaba-transaminase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **GABRA1 gene** `medlineplus.gov/download/genetics/gene/gabra1.pdf` [title, 0 topics, 4 pages]
+- **Galactosemia** `medlineplus.gov/download/genetics/condition/galactosemia.pdf` [title, 0 topics, 5 pages]
+- **Galactosialidosis** `medlineplus.gov/download/genetics/condition/galactosialidosis.pdf` [title, 0 topics, 4 pages]
+- **GALC gene** `medlineplus.gov/download/genetics/gene/galc.pdf` [title, 0 topics, 3 pages]
+- **GALE gene** `medlineplus.gov/download/genetics/gene/gale.pdf` [title, 0 topics, 3 pages]
+- **GALK1 gene** `medlineplus.gov/download/genetics/gene/galk1.pdf` [title, 0 topics, 3 pages]
+- **GALNS gene** `medlineplus.gov/download/genetics/gene/galns.pdf` [title, 0 topics, 3 pages]
+- **GALNT3 gene** `medlineplus.gov/download/genetics/gene/galnt3.pdf` [title, 0 topics, 3 pages]
+- **GALT gene** `medlineplus.gov/download/genetics/gene/galt.pdf` [title, 0 topics, 3 pages]
+- **GAMT gene** `medlineplus.gov/download/genetics/gene/gamt.pdf` [title, 0 topics, 3 pages]
+- **GAN gene** `medlineplus.gov/download/genetics/gene/gan.pdf` [title, 0 topics, 4 pages]
+- **GARS1 gene** `medlineplus.gov/download/genetics/gene/gars1.pdf` [title, 0 topics, 3 pages]
+- **Gastrointestinal stromal tumor** `medlineplus.gov/download/genetics/condition/gastrointestinal-stromal-tumor.pdf` [title, 0 topics, 5 pages]
+- **GATA1 gene** `medlineplus.gov/download/genetics/gene/gata1.pdf` [title, 0 topics, 4 pages]
+- **GATM gene** `medlineplus.gov/download/genetics/gene/gatm.pdf` [title, 0 topics, 3 pages]
+- **Gaucher disease** `medlineplus.gov/download/genetics/condition/gaucher-disease.pdf` [title, 0 topics, 5 pages]
+- **GBA1 gene** `medlineplus.gov/download/genetics/gene/gba1.pdf` [title, 0 topics, 5 pages]
+- **GBE1 gene** `medlineplus.gov/download/genetics/gene/gbe1.pdf` [title, 0 topics, 4 pages]
+- **GCDH gene** `medlineplus.gov/download/genetics/gene/gcdh.pdf` [title, 0 topics, 3 pages]
+- **GCH1 gene** `medlineplus.gov/download/genetics/gene/gch1.pdf` [title, 0 topics, 4 pages]
+- **GCK gene** `medlineplus.gov/download/genetics/gene/gck.pdf` [title, 0 topics, 3 pages]
+- **GDF3 gene** `medlineplus.gov/download/genetics/gene/gdf3.pdf` [title, 0 topics, 3 pages]
+- **GDF6 gene** `medlineplus.gov/download/genetics/gene/gdf6.pdf` [title, 0 topics, 3 pages]
+- **Geleophysic dysplasia** `medlineplus.gov/download/genetics/condition/geleophysic-dysplasia.pdf` [title, 0 topics, 4 pages]
+- **Gene Therapy and Other Medical Advances** `medlineplus.gov/download/genetics/understanding/therapy.pdf` [headings, 1 topics, 15 pages]
+  - Contents
+- **Generalized arterial calcification of infancy** `medlineplus.gov/download/genetics/condition/generalized-arterial-calcification-of-infancy.pdf` [title, 0 topics, 5 pages]
+- **Generalized pustular psoriasis** `medlineplus.gov/download/genetics/condition/generalized-pustular-psoriasis.pdf` [title, 0 topics, 5 pages]
+- **Genetic Consultation** `medlineplus.gov/download/genetics/understanding/consult.pdf` [headings, 1 topics, 12 pages]
+  - Contents
+- **Genetic epilepsy with febrile seizures plus** `medlineplus.gov/download/genetics/condition/genetic-epilepsy-with-febrile-seizures-plus.pdf` [title, 0 topics, 6 pages]
+- **Genetic Testing** `medlineplus.gov/download/genetics/understanding/testing.pdf` [headings, 1 topics, 37 pages]
+  - Contents
+- **Genetics and Human Traits** `medlineplus.gov/download/genetics/understanding/traits.pdf` [headings, 2 topics, 31 pages]
+  - Contents; Slc24A5, Tyrp1, Tyr, Ercc6, Gnas, Herc2, Irf4, Obscn, Slc24A4, Tpcn2,
+- **Genitopatellar syndrome** `medlineplus.gov/download/genetics/condition/genitopatellar-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Genomic Research** `medlineplus.gov/download/genetics/understanding/genomicresearch.pdf` [headings, 1 topics, 9 pages]
+  - Contents
+- **Gestational diabetes** `medlineplus.gov/download/genetics/condition/gestational-diabetes.pdf` [title, 0 topics, 5 pages]
+- **GFAP gene** `medlineplus.gov/download/genetics/gene/gfap.pdf` [title, 0 topics, 3 pages]
+- **GFM1 gene** `medlineplus.gov/download/genetics/gene/gfm1.pdf` [title, 0 topics, 3 pages]
+- **GH1 gene** `medlineplus.gov/download/genetics/gene/gh1.pdf` [title, 0 topics, 3 pages]
+- **Ghosal hematodiaphyseal dysplasia** `medlineplus.gov/download/genetics/condition/ghosal-hematodiaphyseal-dysplasia.pdf` [title, 0 topics, 3 pages]
+- **GHR gene** `medlineplus.gov/download/genetics/gene/ghr.pdf` [title, 0 topics, 5 pages]
+- **GHRHR gene** `medlineplus.gov/download/genetics/gene/ghrhr.pdf` [title, 0 topics, 3 pages]
+- **Giant axonal neuropathy** `medlineplus.gov/download/genetics/condition/giant-axonal-neuropathy.pdf` [title, 0 topics, 4 pages]
+- **Giant congenital melanocytic nevus** `medlineplus.gov/download/genetics/condition/giant-congenital-melanocytic-nevus.pdf` [title, 0 topics, 4 pages]
+- **Gilbert syndrome** `medlineplus.gov/download/genetics/condition/gilbert-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Gillespie syndrome** `medlineplus.gov/download/genetics/condition/gillespie-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Gitelman syndrome** `medlineplus.gov/download/genetics/condition/gitelman-syndrome.pdf` [title, 0 topics, 3 pages]
+- **GJA1 gene** `medlineplus.gov/download/genetics/gene/gja1.pdf` [title, 0 topics, 6 pages]
+- **GJB1 gene** `medlineplus.gov/download/genetics/gene/gjb1.pdf` [title, 0 topics, 4 pages]
+- **GJB2 gene** `medlineplus.gov/download/genetics/gene/gjb2.pdf` [title, 0 topics, 5 pages]
+- **GJB3 gene** `medlineplus.gov/download/genetics/gene/gjb3.pdf` [title, 0 topics, 4 pages]
+- **GJB4 gene** `medlineplus.gov/download/genetics/gene/gjb4.pdf` [title, 0 topics, 3 pages]
+- **GJB6 gene** `medlineplus.gov/download/genetics/gene/gjb6.pdf` [title, 0 topics, 4 pages]
+- **GJC2 gene** `medlineplus.gov/download/genetics/gene/gjc2.pdf` [title, 0 topics, 4 pages]
+- **GLA gene** `medlineplus.gov/download/genetics/gene/gla.pdf` [title, 0 topics, 3 pages]
+- **Glanzmann thrombasthenia** `medlineplus.gov/download/genetics/condition/glanzmann-thrombasthenia.pdf` [title, 0 topics, 4 pages]
+- **GLB1 gene** `medlineplus.gov/download/genetics/gene/glb1.pdf` [title, 0 topics, 4 pages]
+- **GLDC gene** `medlineplus.gov/download/genetics/gene/gldc.pdf` [title, 0 topics, 4 pages]
+- **GLI3 gene** `medlineplus.gov/download/genetics/gene/gli3.pdf` [title, 0 topics, 6 pages]
+- **Globozoospermia** `medlineplus.gov/download/genetics/condition/globozoospermia.pdf` [title, 0 topics, 4 pages]
+- **GLRA1 gene** `medlineplus.gov/download/genetics/gene/glra1.pdf` [title, 0 topics, 3 pages]
+- **Glucose phosphate isomerase deficiency** `medlineplus.gov/download/genetics/condition/glucose-phosphate-isomerase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Glucose-6-phosphate dehydrogenase deficiency** `medlineplus.gov/download/genetics/condition/glucose-6-phosphate-dehydrogenase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Glucose-galactose malabsorption** `medlineplus.gov/download/genetics/condition/glucose-galactose-malabsorption.pdf` [title, 0 topics, 4 pages]
+- **GLUT1 deficiency syndrome** `medlineplus.gov/download/genetics/condition/glut1-deficiency-syndrome.pdf` [title, 0 topics, 5 pages]
+- **Glutamate formiminotransferase deficiency** `medlineplus.gov/download/genetics/condition/glutamate-formiminotransferase-deficiency.pdf` [title, 0 topics, 3 pages]
+- **Glutaric acidemia type I** `medlineplus.gov/download/genetics/condition/glutaric-acidemia-type-i.pdf` [title, 0 topics, 5 pages]
+- **Glutaric acidemia type II** `medlineplus.gov/download/genetics/condition/glutaric-acidemia-type-ii.pdf` [title, 0 topics, 5 pages]
+- **Glutathione synthetase deficiency** `medlineplus.gov/download/genetics/condition/glutathione-synthetase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Glycogen storage disease type 0** `medlineplus.gov/download/genetics/condition/glycogen-storage-disease-type-0.pdf` [title, 0 topics, 5 pages]
+- **Glycogen storage disease type I** `medlineplus.gov/download/genetics/condition/glycogen-storage-disease-type-i.pdf` [title, 0 topics, 4 pages]
+- **Glycogen storage disease type III** `medlineplus.gov/download/genetics/condition/glycogen-storage-disease-type-iii.pdf` [title, 0 topics, 4 pages]
+- **Glycogen storage disease type IV** `medlineplus.gov/download/genetics/condition/glycogen-storage-disease-type-iv.pdf` [title, 0 topics, 5 pages]
+- **Glycogen storage disease type IX** `medlineplus.gov/download/genetics/condition/glycogen-storage-disease-type-ix.pdf` [title, 0 topics, 5 pages]
+- **Glycogen storage disease type V** `medlineplus.gov/download/genetics/condition/glycogen-storage-disease-type-v.pdf` [title, 0 topics, 4 pages]
+- **Glycogen storage disease type VI** `medlineplus.gov/download/genetics/condition/glycogen-storage-disease-type-vi.pdf` [title, 0 topics, 3 pages]
+- **Glycogen storage disease type VII** `medlineplus.gov/download/genetics/condition/glycogen-storage-disease-type-vii.pdf` [title, 0 topics, 4 pages]
+- **Glycoprotein VI deficiency** `medlineplus.gov/download/genetics/condition/glycoprotein-vi-deficiency.pdf` [title, 0 topics, 3 pages]
+- **GM1 gangliosidosis** `medlineplus.gov/download/genetics/condition/gm1-gangliosidosis.pdf` [title, 0 topics, 4 pages]
+- **GM2 activator deficiency** `medlineplus.gov/download/genetics/condition/gm2-activator-deficiency.pdf` [title, 0 topics, 4 pages]
+- **GM2A gene** `medlineplus.gov/download/genetics/gene/gm2a.pdf` [title, 0 topics, 3 pages]
+- **GM3 synthase deficiency** `medlineplus.gov/download/genetics/condition/gm3-synthase-deficiency.pdf` [title, 0 topics, 3 pages]
+- **GNA11 gene** `medlineplus.gov/download/genetics/gene/gna11.pdf` [title, 0 topics, 4 pages]
+- **GNAI3 gene** `medlineplus.gov/download/genetics/gene/gnai3.pdf` [title, 0 topics, 3 pages]
+- **GNAQ gene** `medlineplus.gov/download/genetics/gene/gnaq.pdf` [title, 0 topics, 3 pages]
+- **GNAS gene** `medlineplus.gov/download/genetics/gene/gnas.pdf` [title, 0 topics, 6 pages]
+- **GNAT1 gene** `medlineplus.gov/download/genetics/gene/gnat1.pdf` [title, 0 topics, 3 pages]
+- **GNAT2 gene** `medlineplus.gov/download/genetics/gene/gnat2.pdf` [title, 0 topics, 4 pages]
+- **Gnathodiaphyseal dysplasia** `medlineplus.gov/download/genetics/condition/gnathodiaphyseal-dysplasia.pdf` [title, 0 topics, 3 pages]
+- **GNE gene** `medlineplus.gov/download/genetics/gene/gne.pdf` [title, 0 topics, 5 pages]
+- **GNE myopathy** `medlineplus.gov/download/genetics/condition/gne-myopathy.pdf` [title, 0 topics, 5 pages]
+- **GNMT gene** `medlineplus.gov/download/genetics/gene/gnmt.pdf` [title, 0 topics, 4 pages]
+- **GNPAT gene** `medlineplus.gov/download/genetics/gene/gnpat.pdf` [title, 0 topics, 3 pages]
+- **GNPTAB gene** `medlineplus.gov/download/genetics/gene/gnptab.pdf` [title, 0 topics, 4 pages]
+- **GNPTG gene** `medlineplus.gov/download/genetics/gene/gnptg.pdf` [title, 0 topics, 3 pages]
+- **GNS gene** `medlineplus.gov/download/genetics/gene/gns.pdf` [title, 0 topics, 3 pages]
+- **Gordon Holmes syndrome** `medlineplus.gov/download/genetics/condition/gordon-holmes-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Gorlin syndrome** `medlineplus.gov/download/genetics/condition/gorlin-syndrome.pdf` [title, 0 topics, 5 pages]
+- **Gorlin-Chaudhry-Moss syndrome** `medlineplus.gov/download/genetics/condition/gorlin-chaudhry-moss-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Gout** `medlineplus.gov/download/genetics/condition/gout.pdf` [title, 0 topics, 6 pages]
+- **GP1BA gene** `medlineplus.gov/download/genetics/gene/gp1ba.pdf` [title, 0 topics, 4 pages]
+- **GP1BB gene** `medlineplus.gov/download/genetics/gene/gp1bb.pdf` [title, 0 topics, 3 pages]
+- **GP6 gene** `medlineplus.gov/download/genetics/gene/gp6.pdf` [title, 0 topics, 3 pages]
+- **GP9 gene** `medlineplus.gov/download/genetics/gene/gp9.pdf` [title, 0 topics, 3 pages]
+- **GPC3 gene** `medlineplus.gov/download/genetics/gene/gpc3.pdf` [title, 0 topics, 4 pages]
+- **GPHN gene** `medlineplus.gov/download/genetics/gene/gphn.pdf` [title, 0 topics, 3 pages]
+- **GPI gene** `medlineplus.gov/download/genetics/gene/gpi.pdf` [title, 0 topics, 4 pages]
+- **GPR101 gene** `medlineplus.gov/download/genetics/gene/gpr101.pdf` [title, 0 topics, 4 pages]
+- **GPR143 gene** `medlineplus.gov/download/genetics/gene/gpr143.pdf` [title, 0 topics, 3 pages]
+- **GRACILE syndrome** `medlineplus.gov/download/genetics/condition/gracile-syndrome.pdf` [title, 0 topics, 3 pages]
+- **Grange syndrome** `medlineplus.gov/download/genetics/condition/grange-syndrome.pdf` [title, 0 topics, 3 pages]
+- **Granulomatosis with polyangiitis** `medlineplus.gov/download/genetics/condition/granulomatosis-with-polyangiitis.pdf` [title, 0 topics, 4 pages]
+- **Graves&#x27; disease** `medlineplus.gov/download/genetics/condition/graves-disease.pdf` [title, 0 topics, 4 pages]
+- **Gray platelet syndrome** `medlineplus.gov/download/genetics/condition/gray-platelet-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Greenberg dysplasia** `medlineplus.gov/download/genetics/condition/greenberg-dysplasia.pdf` [title, 0 topics, 4 pages]
+- **Greig cephalopolysyndactyly syndrome** `medlineplus.gov/download/genetics/condition/greig-cephalopolysyndactyly-syndrome.pdf` [title, 0 topics, 4 pages]
+- **GRHPR gene** `medlineplus.gov/download/genetics/gene/grhpr.pdf` [title, 0 topics, 3 pages]
+- **GRIN2A gene** `medlineplus.gov/download/genetics/gene/grin2a.pdf` [title, 0 topics, 4 pages]
+- **GRIN2B gene** `medlineplus.gov/download/genetics/gene/grin2b.pdf` [title, 0 topics, 4 pages]
+- **GRIN2B-related neurodevelopmental disorder** `medlineplus.gov/download/genetics/condition/grin2b-related-neurodevelopmental-disorder.pdf` [title, 0 topics, 4 pages]
+- **GRIP1 gene** `medlineplus.gov/download/genetics/gene/grip1.pdf` [title, 0 topics, 3 pages]
+- **Griscelli syndrome** `medlineplus.gov/download/genetics/condition/griscelli-syndrome.pdf` [title, 0 topics, 4 pages]
+- **GRM6 gene** `medlineplus.gov/download/genetics/gene/grm6.pdf` [title, 0 topics, 3 pages]
+- **GRN gene** `medlineplus.gov/download/genetics/gene/grn.pdf` [title, 0 topics, 4 pages]
+- **GRN-related frontotemporal lobar degeneration** `medlineplus.gov/download/genetics/condition/grn-related-frontotemporal-lobar-degeneration.pdf` [title, 0 topics, 5 pages]
+- **GSN gene** `medlineplus.gov/download/genetics/gene/gsn.pdf` [title, 0 topics, 3 pages]
+- **GSS gene** `medlineplus.gov/download/genetics/gene/gss.pdf` [title, 0 topics, 3 pages]
+- **GTF2H5 gene** `medlineplus.gov/download/genetics/gene/gtf2h5.pdf` [title, 0 topics, 4 pages]
+- **GTF2I gene** `medlineplus.gov/download/genetics/gene/gtf2i.pdf` [title, 0 topics, 5 pages]
+- **GTF2IRD1 gene** `medlineplus.gov/download/genetics/gene/gtf2ird1.pdf` [title, 0 topics, 4 pages]
+- **Guanidinoacetate methyltransferase deficiency** `medlineplus.gov/download/genetics/condition/guanidinoacetate-methyltransferase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **GUCY2D gene** `medlineplus.gov/download/genetics/gene/gucy2d.pdf` [title, 0 topics, 4 pages]
+- **Guillain-Barré syndrome** `medlineplus.gov/download/genetics/condition/guillain-barre-syndrome.pdf` [title, 0 topics, 4 pages]
+- **GUSB gene** `medlineplus.gov/download/genetics/gene/gusb.pdf` [title, 0 topics, 3 pages]
+- **Gyrate atrophy of the choroid and retina** `medlineplus.gov/download/genetics/condition/gyrate-atrophy-of-the-choroid-and-retina.pdf` [title, 0 topics, 5 pages]
+- **GYS1 gene** `medlineplus.gov/download/genetics/gene/gys1.pdf` [title, 0 topics, 3 pages]
+- **GYS2 gene** `medlineplus.gov/download/genetics/gene/gys2.pdf` [title, 0 topics, 3 pages]
+- **H19 gene** `medlineplus.gov/download/genetics/gene/h19.pdf` [title, 0 topics, 5 pages]
+- **HADH gene** `medlineplus.gov/download/genetics/gene/hadh.pdf` [title, 0 topics, 4 pages]
+- **HADHA gene** `medlineplus.gov/download/genetics/gene/hadha.pdf` [title, 0 topics, 5 pages]
+- **HADHB gene** `medlineplus.gov/download/genetics/gene/hadhb.pdf` [title, 0 topics, 5 pages]
+- **Hailey-Hailey disease** `medlineplus.gov/download/genetics/condition/hailey-hailey-disease.pdf` [title, 0 topics, 4 pages]
+- **Hajdu-Cheney syndrome** `medlineplus.gov/download/genetics/condition/hajdu-cheney-syndrome.pdf` [title, 0 topics, 5 pages]
+- **HAL gene** `medlineplus.gov/download/genetics/gene/hal.pdf` [title, 0 topics, 3 pages]
+- **HAMP gene** `medlineplus.gov/download/genetics/gene/hamp.pdf` [title, 0 topics, 3 pages]
+- **Hand-foot-genital syndrome** `medlineplus.gov/download/genetics/condition/hand-foot-genital-syndrome.pdf` [title, 0 topics, 3 pages]
+- **Harlequin ichthyosis** `medlineplus.gov/download/genetics/condition/harlequin-ichthyosis.pdf` [title, 0 topics, 4 pages]
+- **HARS2 gene** `medlineplus.gov/download/genetics/gene/hars2.pdf` [title, 0 topics, 3 pages]
+- **Hartnup disease** `medlineplus.gov/download/genetics/condition/hartnup-disease.pdf` [title, 0 topics, 3 pages]
+- **Hartsfield syndrome** `medlineplus.gov/download/genetics/condition/hartsfield-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Hashimoto&#x27;s disease** `medlineplus.gov/download/genetics/condition/hashimotos-disease.pdf` [title, 0 topics, 5 pages]
+- **HAX1 gene** `medlineplus.gov/download/genetics/gene/hax1.pdf` [title, 0 topics, 3 pages]
+- **HBA1 gene** `medlineplus.gov/download/genetics/gene/hba1.pdf` [title, 0 topics, 4 pages]
+- **HBA2 gene** `medlineplus.gov/download/genetics/gene/hba2.pdf` [title, 0 topics, 4 pages]
+- **HBB gene** `medlineplus.gov/download/genetics/gene/hbb.pdf` [title, 0 topics, 6 pages]
+- **HCCS gene** `medlineplus.gov/download/genetics/gene/hccs.pdf` [title, 0 topics, 3 pages]
+- **HCFC1 gene** `medlineplus.gov/download/genetics/gene/hcfc1.pdf` [title, 0 topics, 4 pages]
+- **HCN4 gene** `medlineplus.gov/download/genetics/gene/hcn4.pdf` [title, 0 topics, 3 pages]
+- **HDAC4 gene** `medlineplus.gov/download/genetics/gene/hdac4.pdf` [title, 0 topics, 3 pages]
+- **HDAC8 gene** `medlineplus.gov/download/genetics/gene/hdac8.pdf` [title, 0 topics, 4 pages]
+- **Head and neck squamous cell carcinoma** `medlineplus.gov/download/genetics/condition/head-and-neck-squamous-cell-carcinoma.pdf` [title, 0 topics, 4 pages]
+- **Health Education Materials Assessment Tool** `medlineplus.gov/pdf/health-education-materials-assessment-tool.pdf` [outline, 9 topics, 6 pages]
+  - See page 5 for an annotated sample material that can be designated as “easy-to-read.”; 3. The material uses common, everyday language. Medical terms are used only to familiarize the audience with the terms. When used, medical terms are defined.; 4. The material uses the active voice.; 5. The material breaks or “chunks” information into short sections.; 6. The material uses visual cues (e.g., arrows, boxes, bullets, bold, larger font, highlighting) to draw attention to key points.; 7. The material’s visual aids support the main message or represent the intended audience. (score only if material includes visual aids); 8. Numbers appearing in the material are clear and easy to understand. (score only if material includes numbers); Annotated example; About the Health Education Materials Assessment Tool
+- **Health Education Materials Assessment Tool** `medlineplus.gov/pdf/HealthEducationMaterialsAssessmentTool.pdf` [outline, 9 topics, 6 pages]
+  - See page 5 for an annotated sample material that can be designated as “easy-to-read.”; 3. The material uses common, everyday language. Medical terms are used only to familiarize the audience with the terms. When used, medical terms are defined.; 4. The material uses the active voice.; 5. The material breaks or “chunks” information into short sections.; 6. The material uses visual cues (e.g., arrows, boxes, bullets, bold, larger font, highlighting) to draw attention to key points.; 7. The material’s visual aids support the main message or represent the intended audience. (score only if material includes visual aids); 8. Numbers appearing in the material are clear and easy to understand. (score only if material includes numbers); Annotated example; About the Health Education Materials Assessment Tool
+- **Help Me Understand Genetics** `medlineplus.gov/download/genetics/understanding/primer.pdf` [headings, 3 topics, 227 pages]
+  - Contents; Figur; Slc24A5, Tyrp1, Tyr, Ercc6, Gnas, Herc2, Irf4, Obscn, Slc24A4, Tpcn2,
+- **Hemophilia** `medlineplus.gov/download/genetics/condition/hemophilia.pdf` [title, 0 topics, 5 pages]
+- **Hennekam syndrome** `medlineplus.gov/download/genetics/condition/hennekam-syndrome.pdf` [title, 0 topics, 5 pages]
+- **HEPACAM gene** `medlineplus.gov/download/genetics/gene/hepacam.pdf` [title, 0 topics, 3 pages]
+- **Hepatic lipase deficiency** `medlineplus.gov/download/genetics/condition/hepatic-lipase-deficiency.pdf` [title, 0 topics, 3 pages]
+- **Hepatic veno-occlusive disease with immunodeficiency** `medlineplus.gov/download/genetics/condition/hepatic-veno-occlusive-disease-with-immunodeficiency.pdf` [title, 0 topics, 3 pages]
+- **Hereditary angioedema** `medlineplus.gov/download/genetics/condition/hereditary-angioedema.pdf` [title, 0 topics, 6 pages]
+- **Hereditary angiopathy with nephropathy, aneurysms, and muscle cramps syndrome** `medlineplus.gov/download/genetics/condition/hereditary-angiopathy-with-nephropathy-aneurysms-and-muscle-cramps-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Hereditary antithrombin deficiency** `medlineplus.gov/download/genetics/condition/hereditary-antithrombin-deficiency.pdf` [title, 0 topics, 3 pages]
+- **Hereditary cerebral amyloid angiopathy** `medlineplus.gov/download/genetics/condition/hereditary-cerebral-amyloid-angiopathy.pdf` [title, 0 topics, 5 pages]
+- **Hereditary diffuse gastric cancer** `medlineplus.gov/download/genetics/condition/hereditary-diffuse-gastric-cancer.pdf` [title, 0 topics, 5 pages]
+- **Hereditary fibrosing poikiloderma with tendon contractures, myopathy, and pulmonary fibrosis** `medlineplus.gov/download/genetics/condition/hereditary-fibrosing-poikiloderma-with-tendon-contractures-myopathy-and-pulmonary-fibrosis.pdf` [title, 0 topics, 4 pages]
+- **Hereditary folate malabsorption** `medlineplus.gov/download/genetics/condition/hereditary-folate-malabsorption.pdf` [title, 0 topics, 4 pages]
+- **Hereditary fructose intolerance** `medlineplus.gov/download/genetics/condition/hereditary-fructose-intolerance.pdf` [title, 0 topics, 3 pages]
+- **Hereditary hemochromatosis** `medlineplus.gov/download/genetics/condition/hereditary-hemochromatosis.pdf` [title, 0 topics, 5 pages]
+- **Hereditary hemorrhagic telangiectasia** `medlineplus.gov/download/genetics/condition/hereditary-hemorrhagic-telangiectasia.pdf` [title, 0 topics, 5 pages]
+- **Hereditary hyperekplexia** `medlineplus.gov/download/genetics/condition/hereditary-hyperekplexia.pdf` [title, 0 topics, 5 pages]
+- **Hereditary hypophosphatemic rickets** `medlineplus.gov/download/genetics/condition/hereditary-hypophosphatemic-rickets.pdf` [title, 0 topics, 5 pages]
+- **Hereditary leiomyomatosis and renal cell cancer** `medlineplus.gov/download/genetics/condition/hereditary-leiomyomatosis-and-renal-cell-cancer.pdf` [title, 0 topics, 5 pages]
+- **Hereditary multiple osteochondromas** `medlineplus.gov/download/genetics/condition/hereditary-multiple-osteochondromas.pdf` [title, 0 topics, 4 pages]
+- **Hereditary myopathy with early respiratory failure** `medlineplus.gov/download/genetics/condition/hereditary-myopathy-with-early-respiratory-failure.pdf` [title, 0 topics, 4 pages]
+- **Hereditary neuralgic amyotrophy** `medlineplus.gov/download/genetics/condition/hereditary-neuralgic-amyotrophy.pdf` [title, 0 topics, 5 pages]
+- **Hereditary neuropathy with liability to pressure palsies** `medlineplus.gov/download/genetics/condition/hereditary-neuropathy-with-liability-to-pressure-palsies.pdf` [title, 0 topics, 4 pages]
+- **Hereditary pancreatitis** `medlineplus.gov/download/genetics/condition/hereditary-pancreatitis.pdf` [title, 0 topics, 5 pages]
+- **Hereditary paraganglioma-pheochromocytoma** `medlineplus.gov/download/genetics/condition/hereditary-paraganglioma-pheochromocytoma.pdf` [title, 0 topics, 7 pages]
+- **Hereditary sensory and autonomic neuropathy type IE** `medlineplus.gov/download/genetics/condition/hereditary-sensory-and-autonomic-neuropathy-type-ie.pdf` [title, 0 topics, 4 pages]
+- **Hereditary sensory and autonomic neuropathy type II** `medlineplus.gov/download/genetics/condition/hereditary-sensory-and-autonomic-neuropathy-type-ii.pdf` [title, 0 topics, 5 pages]
+- **Hereditary sensory and autonomic neuropathy type V** `medlineplus.gov/download/genetics/condition/hereditary-sensory-and-autonomic-neuropathy-type-v.pdf` [title, 0 topics, 3 pages]
+- **Hereditary sensory neuropathy type IA** `medlineplus.gov/download/genetics/condition/hereditary-sensory-neuropathy-type-ia.pdf` [title, 0 topics, 4 pages]
+- **Hereditary spherocytosis** `medlineplus.gov/download/genetics/condition/hereditary-spherocytosis.pdf` [title, 0 topics, 4 pages]
+- **Hereditary xanthinuria** `medlineplus.gov/download/genetics/condition/hereditary-xanthinuria.pdf` [title, 0 topics, 4 pages]
+- **Hermansky-Pudlak syndrome** `medlineplus.gov/download/genetics/condition/hermansky-pudlak-syndrome.pdf` [title, 0 topics, 6 pages]
+- **HESX1 gene** `medlineplus.gov/download/genetics/gene/hesx1.pdf` [title, 0 topics, 4 pages]
+- **Heterotaxy syndrome** `medlineplus.gov/download/genetics/condition/heterotaxy-syndrome.pdf` [title, 0 topics, 7 pages]
+- **HEXA gene** `medlineplus.gov/download/genetics/gene/hexa.pdf` [title, 0 topics, 3 pages]
+- **HEXB gene** `medlineplus.gov/download/genetics/gene/hexb.pdf` [title, 0 topics, 3 pages]
+- **HFE gene** `medlineplus.gov/download/genetics/gene/hfe.pdf` [title, 0 topics, 5 pages]
+- **HGD gene** `medlineplus.gov/download/genetics/gene/hgd.pdf` [title, 0 topics, 3 pages]
+- **HGSNAT gene** `medlineplus.gov/download/genetics/gene/hgsnat.pdf` [title, 0 topics, 3 pages]
+- **Hidradenitis suppurativa** `medlineplus.gov/download/genetics/condition/hidradenitis-suppurativa.pdf` [title, 0 topics, 5 pages]
+- **HINT1 gene** `medlineplus.gov/download/genetics/gene/hint1.pdf` [title, 0 topics, 4 pages]
+- **Hirschsprung disease** `medlineplus.gov/download/genetics/condition/hirschsprung-disease.pdf` [title, 0 topics, 5 pages]
+- **Histidinemia** `medlineplus.gov/download/genetics/condition/histidinemia.pdf` [title, 0 topics, 3 pages]
+- **Histiocytosis-lymphadenopathy plus syndrome** `medlineplus.gov/download/genetics/condition/histiocytosis-lymphadenopathy-plus-syndrome.pdf` [title, 0 topics, 4 pages]
+- **HIVEP2 gene** `medlineplus.gov/download/genetics/gene/hivep2.pdf` [title, 0 topics, 3 pages]
+- **HIVEP2-related intellectual disability** `medlineplus.gov/download/genetics/condition/hivep2-related-intellectual-disability.pdf` [title, 0 topics, 4 pages]
+- **HJV gene** `medlineplus.gov/download/genetics/gene/hjv.pdf` [title, 0 topics, 3 pages]
+- **HLA-B gene** `medlineplus.gov/download/genetics/gene/hla-b.pdf` [title, 0 topics, 7 pages]
+- **HLA-DPB1 gene** `medlineplus.gov/download/genetics/gene/hla-dpb1.pdf` [title, 0 topics, 4 pages]
+- **HLA-DQA1 gene** `medlineplus.gov/download/genetics/gene/hla-dqa1.pdf` [title, 0 topics, 5 pages]
+- **HLA-DQB1 gene** `medlineplus.gov/download/genetics/gene/hla-dqb1.pdf` [title, 0 topics, 6 pages]
+- **HLA-DRB1 gene** `medlineplus.gov/download/genetics/gene/hla-drb1.pdf` [title, 0 topics, 7 pages]
+- **HLCS gene** `medlineplus.gov/download/genetics/gene/hlcs.pdf` [title, 0 topics, 4 pages]
+- **HMBS gene** `medlineplus.gov/download/genetics/gene/hmbs.pdf` [title, 0 topics, 3 pages]
+- **HMGCL gene** `medlineplus.gov/download/genetics/gene/hmgcl.pdf` [title, 0 topics, 3 pages]
+- **HNF1A gene** `medlineplus.gov/download/genetics/gene/hnf1a.pdf` [title, 0 topics, 4 pages]
+- **HNF1B gene** `medlineplus.gov/download/genetics/gene/hnf1b.pdf` [title, 0 topics, 5 pages]
+- **HNF4A gene** `medlineplus.gov/download/genetics/gene/hnf4a.pdf` [title, 0 topics, 3 pages]
+- **HNRNPK gene** `medlineplus.gov/download/genetics/gene/hnrnpk.pdf` [title, 0 topics, 4 pages]
+- **HOGA1 gene** `medlineplus.gov/download/genetics/gene/hoga1.pdf` [title, 0 topics, 3 pages]
+- **Holocarboxylase synthetase deficiency** `medlineplus.gov/download/genetics/condition/holocarboxylase-synthetase-deficiency.pdf` [title, 0 topics, 3 pages]
+- **Holt-Oram syndrome** `medlineplus.gov/download/genetics/condition/holt-oram-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Homocystinuria** `medlineplus.gov/download/genetics/condition/homocystinuria.pdf` [title, 0 topics, 5 pages]
+- **Horizontal gaze palsy with progressive scoliosis** `medlineplus.gov/download/genetics/condition/horizontal-gaze-palsy-with-progressive-scoliosis.pdf` [title, 0 topics, 4 pages]
+- **Horner syndrome** `medlineplus.gov/download/genetics/condition/horner-syndrome.pdf` [title, 0 topics, 4 pages]
+- **How Genes Work** `medlineplus.gov/download/genetics/understanding/howgeneswork.pdf` [headings, 2 topics, 20 pages]
+  - Contents; Figure
+- **HOXA13 gene** `medlineplus.gov/download/genetics/gene/hoxa13.pdf` [title, 0 topics, 4 pages]
+- **HOXB13 gene** `medlineplus.gov/download/genetics/gene/hoxb13.pdf` [title, 0 topics, 3 pages]
+- **HPD gene** `medlineplus.gov/download/genetics/gene/hpd.pdf` [title, 0 topics, 3 pages]
+- **HPRT1 gene** `medlineplus.gov/download/genetics/gene/hprt1.pdf` [title, 0 topics, 3 pages]
+- **HPS1 gene** `medlineplus.gov/download/genetics/gene/hps1.pdf` [title, 0 topics, 4 pages]
+- **HPS3 gene** `medlineplus.gov/download/genetics/gene/hps3.pdf` [title, 0 topics, 4 pages]
+- **HPSE2 gene** `medlineplus.gov/download/genetics/gene/hpse2.pdf` [title, 0 topics, 3 pages]
+- **HRAS gene** `medlineplus.gov/download/genetics/gene/hras.pdf` [title, 0 topics, 6 pages]
+- **HSD10 disease** `medlineplus.gov/download/genetics/condition/hsd10-disease.pdf` [title, 0 topics, 4 pages]
+- **HSD17B10 gene** `medlineplus.gov/download/genetics/gene/hsd17b10.pdf` [title, 0 topics, 5 pages]
+- **HSD17B3 gene** `medlineplus.gov/download/genetics/gene/hsd17b3.pdf` [title, 0 topics, 3 pages]
+- **HSD17B4 gene** `medlineplus.gov/download/genetics/gene/hsd17b4.pdf` [title, 0 topics, 4 pages]
+- **HSD3B2 gene** `medlineplus.gov/download/genetics/gene/hsd3b2.pdf` [title, 0 topics, 3 pages]
+- **HSD3B7 gene** `medlineplus.gov/download/genetics/gene/hsd3b7.pdf` [title, 0 topics, 3 pages]
+- **HSPB1 gene** `medlineplus.gov/download/genetics/gene/hspb1.pdf` [title, 0 topics, 4 pages]
+- **HSPB8 gene** `medlineplus.gov/download/genetics/gene/hspb8.pdf` [title, 0 topics, 4 pages]
+- **HSPG2 gene** `medlineplus.gov/download/genetics/gene/hspg2.pdf` [title, 0 topics, 4 pages]
+- **HTRA1 gene** `medlineplus.gov/download/genetics/gene/htra1.pdf` [title, 0 topics, 5 pages]
+- **HTT gene** `medlineplus.gov/download/genetics/gene/htt.pdf` [title, 0 topics, 4 pages]
+- **Huntington&#x27;s disease** `medlineplus.gov/download/genetics/condition/huntingtons-disease.pdf` [title, 0 topics, 4 pages]
+- **Hutchinson-Gilford progeria syndrome** `medlineplus.gov/download/genetics/condition/hutchinson-gilford-progeria-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Hyaline fibromatosis syndrome** `medlineplus.gov/download/genetics/condition/hyaline-fibromatosis-syndrome.pdf` [title, 0 topics, 4 pages]
+- **HYCC1 gene** `medlineplus.gov/download/genetics/gene/hycc1.pdf` [title, 0 topics, 3 pages]
+- **Hyperferritinemia-cataract syndrome** `medlineplus.gov/download/genetics/condition/hyperferritinemia-cataract-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Hyperkalemic periodic paralysis** `medlineplus.gov/download/genetics/condition/hyperkalemic-periodic-paralysis.pdf` [title, 0 topics, 4 pages]
+- **Hyperlysinemia** `medlineplus.gov/download/genetics/condition/hyperlysinemia.pdf` [title, 0 topics, 3 pages]
+- **Hypermanganesemia with dystonia** `medlineplus.gov/download/genetics/condition/hypermanganesemia-with-dystonia.pdf` [title, 0 topics, 5 pages]
+- **Hypermethioninemia** `medlineplus.gov/download/genetics/condition/hypermethioninemia.pdf` [title, 0 topics, 5 pages]
+- **Hyperparathyroidism-jaw tumor syndrome** `medlineplus.gov/download/genetics/condition/hyperparathyroidism-jaw-tumor-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Hyperphosphatemic familial tumoral calcinosis** `medlineplus.gov/download/genetics/condition/hyperphosphatemic-familial-tumoral-calcinosis.pdf` [title, 0 topics, 4 pages]
+- **Hyperprolinemia** `medlineplus.gov/download/genetics/condition/hyperprolinemia.pdf` [title, 0 topics, 4 pages]
+- **Hypertension** `medlineplus.gov/download/genetics/condition/hypertension.pdf` [title, 0 topics, 5 pages]
+- **Hypochondroplasia** `medlineplus.gov/download/genetics/condition/hypochondroplasia.pdf` [title, 0 topics, 3 pages]
+- **Hypochromic microcytic anemia with iron overload** `medlineplus.gov/download/genetics/condition/hypochromic-microcytic-anemia-with-iron-overload.pdf` [title, 0 topics, 3 pages]
+- **Hypohidrotic ectodermal dysplasia** `medlineplus.gov/download/genetics/condition/hypohidrotic-ectodermal-dysplasia.pdf` [title, 0 topics, 5 pages]
+- **Hypokalemic periodic paralysis** `medlineplus.gov/download/genetics/condition/hypokalemic-periodic-paralysis.pdf` [title, 0 topics, 4 pages]
+- **Hypomagnesemia with secondary hypocalcemia** `medlineplus.gov/download/genetics/condition/hypomagnesemia-with-secondary-hypocalcemia.pdf` [title, 0 topics, 4 pages]
+- **Hypomyelination and congenital cataract** `medlineplus.gov/download/genetics/condition/hypomyelination-and-congenital-cataract.pdf` [title, 0 topics, 3 pages]
+- **Hypomyelination with brainstem and spinal cord involvement and leg spasticity** `medlineplus.gov/download/genetics/condition/hypomyelination-with-brainstem-and-spinal-cord-involvement-and-leg-spasticity.pdf` [title, 0 topics, 3 pages]
+- **Hypophosphatasia** `medlineplus.gov/download/genetics/condition/hypophosphatasia.pdf` [title, 0 topics, 4 pages]
+- **Hystrix-like ichthyosis with deafness** `medlineplus.gov/download/genetics/condition/hystrix-like-ichthyosis-with-deafness.pdf` [title, 0 topics, 3 pages]
+- **Ichthyosis with confetti** `medlineplus.gov/download/genetics/condition/ichthyosis-with-confetti.pdf` [title, 0 topics, 3 pages]
+- **IDH1 gene** `medlineplus.gov/download/genetics/gene/idh1.pdf` [title, 0 topics, 5 pages]
+- **IDH2 gene** `medlineplus.gov/download/genetics/gene/idh2.pdf` [title, 0 topics, 6 pages]
+- **Idiopathic infantile hypercalcemia** `medlineplus.gov/download/genetics/condition/idiopathic-infantile-hypercalcemia.pdf` [title, 0 topics, 5 pages]
+- **Idiopathic inflammatory myopathy** `medlineplus.gov/download/genetics/condition/idiopathic-inflammatory-myopathy.pdf` [title, 0 topics, 4 pages]
+- **Idiopathic pulmonary fibrosis** `medlineplus.gov/download/genetics/condition/idiopathic-pulmonary-fibrosis.pdf` [title, 0 topics, 6 pages]
+- **IDS gene** `medlineplus.gov/download/genetics/gene/ids.pdf` [title, 0 topics, 3 pages]
+- **IDUA gene** `medlineplus.gov/download/genetics/gene/idua.pdf` [title, 0 topics, 3 pages]
+- **IFIH1 gene** `medlineplus.gov/download/genetics/gene/ifih1.pdf` [title, 0 topics, 5 pages]
+- **IFT122 gene** `medlineplus.gov/download/genetics/gene/ift122.pdf` [title, 0 topics, 3 pages]
+- **IFT140 gene** `medlineplus.gov/download/genetics/gene/ift140.pdf` [title, 0 topics, 3 pages]
+- **IFT43 gene** `medlineplus.gov/download/genetics/gene/ift43.pdf` [title, 0 topics, 3 pages]
+- **IFT80 gene** `medlineplus.gov/download/genetics/gene/ift80.pdf` [title, 0 topics, 3 pages]
+- **IGF2 gene** `medlineplus.gov/download/genetics/gene/igf2.pdf` [title, 0 topics, 5 pages]
+- **IGFBP7 gene** `medlineplus.gov/download/genetics/gene/igfbp7.pdf` [title, 0 topics, 3 pages]
+- **IGHMBP2 gene** `medlineplus.gov/download/genetics/gene/ighmbp2.pdf` [title, 0 topics, 3 pages]
+- **IKBKG gene** `medlineplus.gov/download/genetics/gene/ikbkg.pdf` [title, 0 topics, 6 pages]
+- **IL17RC gene** `medlineplus.gov/download/genetics/gene/il17rc.pdf` [title, 0 topics, 3 pages]
+- **IL1A gene** `medlineplus.gov/download/genetics/gene/il1a.pdf` [title, 0 topics, 4 pages]
+- **IL23R gene** `medlineplus.gov/download/genetics/gene/il23r.pdf` [title, 0 topics, 5 pages]
+- **IL2RG gene** `medlineplus.gov/download/genetics/gene/il2rg.pdf` [title, 0 topics, 3 pages]
+- **IL31RA gene** `medlineplus.gov/download/genetics/gene/il31ra.pdf` [title, 0 topics, 3 pages]
+- **IL36RN gene** `medlineplus.gov/download/genetics/gene/il36rn.pdf` [title, 0 topics, 4 pages]
+- **IL7R gene** `medlineplus.gov/download/genetics/gene/il7r.pdf` [title, 0 topics, 4 pages]
+- **Imerslund-Gräsbeck syndrome** `medlineplus.gov/download/genetics/condition/imerslund-grasbeck-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Immune dysregulation, polyendocrinopathy, enteropathy, X-linked syndrome** `medlineplus.gov/download/genetics/condition/immune-dysregulation-polyendocrinopathy-enteropathy-x-linked-syndrome.pdf` [title, 0 topics, 5 pages]
+- **Immune thrombocytopenia** `medlineplus.gov/download/genetics/condition/immune-thrombocytopenia.pdf` [title, 0 topics, 4 pages]
+- **Inclusion body myopathy with early-onset Paget disease and frontotemporal dementia** `medlineplus.gov/download/genetics/condition/inclusion-body-myopathy-with-early-onset-paget-disease-and-frontotemporal-dementia.pdf` [title, 0 topics, 5 pages]
+- **Incontinentia pigmenti** `medlineplus.gov/download/genetics/condition/incontinentia-pigmenti.pdf` [title, 0 topics, 4 pages]
+- **Infantile neuroaxonal dystrophy** `medlineplus.gov/download/genetics/condition/infantile-neuroaxonal-dystrophy.pdf` [title, 0 topics, 4 pages]
+- **Infantile-onset ascending hereditary spastic paralysis** `medlineplus.gov/download/genetics/condition/infantile-onset-ascending-hereditary-spastic-paralysis.pdf` [title, 0 topics, 4 pages]
+- **Infantile-onset spinocerebellar ataxia** `medlineplus.gov/download/genetics/condition/infantile-onset-spinocerebellar-ataxia.pdf` [title, 0 topics, 4 pages]
+- **Inherited thyroxine-binding globulin deficiency** `medlineplus.gov/download/genetics/condition/inherited-thyroxine-binding-globulin-deficiency.pdf` [title, 0 topics, 3 pages]
+- **Inheriting Genetic Conditions** `medlineplus.gov/download/genetics/understanding/inheritance.pdf` [headings, 1 topics, 26 pages]
+  - Contents
+- **INS gene** `medlineplus.gov/download/genetics/gene/ins.pdf` [title, 0 topics, 4 pages]
+- **INSR gene** `medlineplus.gov/download/genetics/gene/insr.pdf` [title, 0 topics, 4 pages]
+- **Intervertebral disc disease** `medlineplus.gov/download/genetics/condition/intervertebral-disc-disease.pdf` [title, 0 topics, 5 pages]
+- **Intestinal pseudo-obstruction** `medlineplus.gov/download/genetics/condition/intestinal-pseudo-obstruction.pdf` [title, 0 topics, 7 pages]
+- **Intrahepatic cholestasis of pregnancy** `medlineplus.gov/download/genetics/condition/intrahepatic-cholestasis-of-pregnancy.pdf` [title, 0 topics, 6 pages]
+- **Intranuclear rod myopathy** `medlineplus.gov/download/genetics/condition/intranuclear-rod-myopathy.pdf` [title, 0 topics, 3 pages]
+- **IRAK-4 deficiency** `medlineplus.gov/download/genetics/condition/irak-4-deficiency.pdf` [title, 0 topics, 4 pages]
+- **IRAK4 gene** `medlineplus.gov/download/genetics/gene/irak4.pdf` [title, 0 topics, 3 pages]
+- **IRF5 gene** `medlineplus.gov/download/genetics/gene/irf5.pdf` [title, 0 topics, 4 pages]
+- **IRF6 gene** `medlineplus.gov/download/genetics/gene/irf6.pdf` [title, 0 topics, 4 pages]
+- **IRGM gene** `medlineplus.gov/download/genetics/gene/irgm.pdf` [title, 0 topics, 3 pages]
+- **Iron-refractory iron deficiency anemia** `medlineplus.gov/download/genetics/condition/iron-refractory-iron-deficiency-anemia.pdf` [title, 0 topics, 3 pages]
+- **ISCU gene** `medlineplus.gov/download/genetics/gene/iscu.pdf` [title, 0 topics, 3 pages]
+- **Isobutyryl-CoA dehydrogenase deficiency** `medlineplus.gov/download/genetics/condition/isobutyryl-coa-dehydrogenase-deficiency.pdf` [title, 0 topics, 3 pages]
+- **Isolated congenital asplenia** `medlineplus.gov/download/genetics/condition/isolated-congenital-asplenia.pdf` [title, 0 topics, 4 pages]
+- **Isolated Duane retraction syndrome** `medlineplus.gov/download/genetics/condition/isolated-duane-retraction-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Isolated ectopia lentis** `medlineplus.gov/download/genetics/condition/isolated-ectopia-lentis.pdf` [title, 0 topics, 4 pages]
+- **Isolated growth hormone deficiency** `medlineplus.gov/download/genetics/condition/isolated-growth-hormone-deficiency.pdf` [title, 0 topics, 5 pages]
+- **Isolated hyperchlorhidrosis** `medlineplus.gov/download/genetics/condition/isolated-hyperchlorhidrosis.pdf` [title, 0 topics, 3 pages]
+- **Isolated hyperCKemia** `medlineplus.gov/download/genetics/condition/isolated-hyperckemia.pdf` [title, 0 topics, 3 pages]
+- **Isolated lissencephaly sequence** `medlineplus.gov/download/genetics/condition/isolated-lissencephaly-sequence.pdf` [title, 0 topics, 5 pages]
+- **Isolated Pierre Robin sequence** `medlineplus.gov/download/genetics/condition/isolated-pierre-robin-sequence.pdf` [title, 0 topics, 4 pages]
+- **Isolated sulfite oxidase deficiency** `medlineplus.gov/download/genetics/condition/isolated-sulfite-oxidase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Isovaleric acidemia** `medlineplus.gov/download/genetics/condition/isovaleric-acidemia.pdf` [title, 0 topics, 3 pages]
+- **ITGA2B gene** `medlineplus.gov/download/genetics/gene/itga2b.pdf` [title, 0 topics, 4 pages]
+- **ITGA6 gene** `medlineplus.gov/download/genetics/gene/itga6.pdf` [title, 0 topics, 4 pages]
+- **ITGB2 gene** `medlineplus.gov/download/genetics/gene/itgb2.pdf` [title, 0 topics, 3 pages]
+- **ITGB3 gene** `medlineplus.gov/download/genetics/gene/itgb3.pdf` [title, 0 topics, 4 pages]
+- **ITGB4 gene** `medlineplus.gov/download/genetics/gene/itgb4.pdf` [title, 0 topics, 4 pages]
+- **ITM2B gene** `medlineplus.gov/download/genetics/gene/itm2b.pdf` [title, 0 topics, 4 pages]
+- **ITPKC gene** `medlineplus.gov/download/genetics/gene/itpkc.pdf` [title, 0 topics, 3 pages]
+- **ITPR1 gene** `medlineplus.gov/download/genetics/gene/itpr1.pdf` [title, 0 topics, 3 pages]
+- **IVD gene** `medlineplus.gov/download/genetics/gene/ivd.pdf` [title, 0 topics, 3 pages]
+- **Jackson-Weiss syndrome** `medlineplus.gov/download/genetics/condition/jackson-weiss-syndrome.pdf` [title, 0 topics, 3 pages]
+- **Jacobsen syndrome** `medlineplus.gov/download/genetics/condition/jacobsen-syndrome.pdf` [title, 0 topics, 5 pages]
+- **JAG1 gene** `medlineplus.gov/download/genetics/gene/jag1.pdf` [title, 0 topics, 4 pages]
+- **JAK2 gene** `medlineplus.gov/download/genetics/gene/jak2.pdf` [title, 0 topics, 4 pages]
+- **JAK3 gene** `medlineplus.gov/download/genetics/gene/jak3.pdf` [title, 0 topics, 3 pages]
+- **JAK3-deficient severe combined immunodeficiency** `medlineplus.gov/download/genetics/condition/jak3-deficient-severe-combined-immunodeficiency.pdf` [title, 0 topics, 3 pages]
+- **Jervell and Lange-Nielsen syndrome** `medlineplus.gov/download/genetics/condition/jervell-and-lange-nielsen-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Joubert syndrome** `medlineplus.gov/download/genetics/condition/joubert-syndrome.pdf` [title, 0 topics, 6 pages]
+- **JPH3 gene** `medlineplus.gov/download/genetics/gene/jph3.pdf` [title, 0 topics, 4 pages]
+- **Junctional epidermolysis bullosa** `medlineplus.gov/download/genetics/condition/junctional-epidermolysis-bullosa.pdf` [title, 0 topics, 5 pages]
+- **JUP gene** `medlineplus.gov/download/genetics/gene/jup.pdf` [title, 0 topics, 4 pages]
+- **Juvenile idiopathic arthritis** `medlineplus.gov/download/genetics/condition/juvenile-idiopathic-arthritis.pdf` [title, 0 topics, 6 pages]
+- **Juvenile myoclonic epilepsy** `medlineplus.gov/download/genetics/condition/juvenile-myoclonic-epilepsy.pdf` [title, 0 topics, 4 pages]
+- **Juvenile Paget disease** `medlineplus.gov/download/genetics/condition/juvenile-paget-disease.pdf` [title, 0 topics, 4 pages]
+- **Juvenile polyposis syndrome** `medlineplus.gov/download/genetics/condition/juvenile-polyposis-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Juvenile primary lateral sclerosis** `medlineplus.gov/download/genetics/condition/juvenile-primary-lateral-sclerosis.pdf` [title, 0 topics, 3 pages]
+- **Juvenile primary osteoporosis** `medlineplus.gov/download/genetics/condition/juvenile-primary-osteoporosis.pdf` [title, 0 topics, 3 pages]
+- **Kabuki syndrome** `medlineplus.gov/download/genetics/condition/kabuki-syndrome.pdf` [title, 0 topics, 5 pages]
+- **Kallmann syndrome** `medlineplus.gov/download/genetics/condition/kallmann-syndrome.pdf` [title, 0 topics, 7 pages]
+- **KANK2 gene** `medlineplus.gov/download/genetics/gene/kank2.pdf` [title, 0 topics, 3 pages]
+- **KANSL1 gene** `medlineplus.gov/download/genetics/gene/kansl1.pdf` [title, 0 topics, 3 pages]
+- **KAT6B gene** `medlineplus.gov/download/genetics/gene/kat6b.pdf` [title, 0 topics, 5 pages]
+- **Kaufman oculocerebrofacial syndrome** `medlineplus.gov/download/genetics/condition/kaufman-oculocerebrofacial-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Kawasaki disease** `medlineplus.gov/download/genetics/condition/kawasaki-disease.pdf` [title, 0 topics, 4 pages]
+- **KBG syndrome** `medlineplus.gov/download/genetics/condition/kbg-syndrome.pdf` [title, 0 topics, 4 pages]
+- **KCNA1 gene** `medlineplus.gov/download/genetics/gene/kcna1.pdf` [title, 0 topics, 4 pages]
+- **KCNB1 encephalopathy** `medlineplus.gov/download/genetics/condition/kcnb1-encephalopathy.pdf` [title, 0 topics, 4 pages]
+- **KCNB1 gene** `medlineplus.gov/download/genetics/gene/kcnb1.pdf` [title, 0 topics, 3 pages]
+- **KCNE1 gene** `medlineplus.gov/download/genetics/gene/kcne1.pdf` [title, 0 topics, 4 pages]
+- **KCNH2 gene** `medlineplus.gov/download/genetics/gene/kcnh2.pdf` [title, 0 topics, 5 pages]
+- **KCNJ1 gene** `medlineplus.gov/download/genetics/gene/kcnj1.pdf` [title, 0 topics, 4 pages]
+- **KCNJ11 gene** `medlineplus.gov/download/genetics/gene/kcnj11.pdf` [title, 0 topics, 4 pages]
+- **KCNJ2 gene** `medlineplus.gov/download/genetics/gene/kcnj2.pdf` [title, 0 topics, 5 pages]
+- **KCNJ5 gene** `medlineplus.gov/download/genetics/gene/kcnj5.pdf` [title, 0 topics, 4 pages]
+- **KCNK9 gene** `medlineplus.gov/download/genetics/gene/kcnk9.pdf` [title, 0 topics, 3 pages]
+- **KCNK9 imprinting syndrome** `medlineplus.gov/download/genetics/condition/kcnk9-imprinting-syndrome.pdf` [title, 0 topics, 4 pages]
+- **KCNQ1 gene** `medlineplus.gov/download/genetics/gene/kcnq1.pdf` [title, 0 topics, 6 pages]
+- **KCNQ1OT1 gene** `medlineplus.gov/download/genetics/gene/kcnq1ot1.pdf` [title, 0 topics, 4 pages]
+- **KCNQ2 gene** `medlineplus.gov/download/genetics/gene/kcnq2.pdf` [title, 0 topics, 5 pages]
+- **KCNQ3 gene** `medlineplus.gov/download/genetics/gene/kcnq3.pdf` [title, 0 topics, 3 pages]
+- **KCNQ4 gene** `medlineplus.gov/download/genetics/gene/kcnq4.pdf` [title, 0 topics, 3 pages]
+- **KCNT1 gene** `medlineplus.gov/download/genetics/gene/kcnt1.pdf` [title, 0 topics, 4 pages]
+- **KCTD1 gene** `medlineplus.gov/download/genetics/gene/kctd1.pdf` [title, 0 topics, 3 pages]
+- **KDM6A gene** `medlineplus.gov/download/genetics/gene/kdm6a.pdf` [title, 0 topics, 4 pages]
+- **Kearns-Sayre syndrome** `medlineplus.gov/download/genetics/condition/kearns-sayre-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Keratitis-ichthyosis-deafness syndrome** `medlineplus.gov/download/genetics/condition/keratitis-ichthyosis-deafness-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Keratoconus** `medlineplus.gov/download/genetics/condition/keratoconus.pdf` [title, 0 topics, 5 pages]
+- **Keratoderma with woolly hair** `medlineplus.gov/download/genetics/condition/keratoderma-with-woolly-hair.pdf` [title, 0 topics, 4 pages]
+- **KHDC3L gene** `medlineplus.gov/download/genetics/gene/khdc3l.pdf` [title, 0 topics, 3 pages]
+- **Kidney stones** `medlineplus.gov/download/genetics/condition/kidney-stones.pdf` [title, 0 topics, 5 pages]
+- **KIF1B gene** `medlineplus.gov/download/genetics/gene/kif1b.pdf` [title, 0 topics, 4 pages]
+- **KIF21A gene** `medlineplus.gov/download/genetics/gene/kif21a.pdf` [title, 0 topics, 4 pages]
+- **KIF7 gene** `medlineplus.gov/download/genetics/gene/kif7.pdf` [title, 0 topics, 3 pages]
+- **Kindler epidermolysis bullosa** `medlineplus.gov/download/genetics/condition/kindler-epidermolysis-bullosa.pdf` [title, 0 topics, 4 pages]
+- **KIT gene** `medlineplus.gov/download/genetics/gene/kit.pdf` [title, 0 topics, 5 pages]
+- **KL gene** `medlineplus.gov/download/genetics/gene/kl.pdf` [title, 0 topics, 3 pages]
+- **Kleefstra syndrome** `medlineplus.gov/download/genetics/condition/kleefstra-syndrome.pdf` [title, 0 topics, 5 pages]
+- **KLHL3 gene** `medlineplus.gov/download/genetics/gene/klhl3.pdf` [title, 0 topics, 3 pages]
+- **Klinefelter syndrome** `medlineplus.gov/download/genetics/condition/klinefelter-syndrome.pdf` [title, 0 topics, 5 pages]
+- **Klippel-Feil syndrome** `medlineplus.gov/download/genetics/condition/klippel-feil-syndrome.pdf` [title, 0 topics, 5 pages]
+- **Klippel-Trenaunay syndrome** `medlineplus.gov/download/genetics/condition/klippel-trenaunay-syndrome.pdf` [title, 0 topics, 4 pages]
+- **KLKB1 gene** `medlineplus.gov/download/genetics/gene/klkb1.pdf` [title, 0 topics, 3 pages]
+- **KLLN gene** `medlineplus.gov/download/genetics/gene/klln.pdf` [title, 0 topics, 3 pages]
+- **KMT2D gene** `medlineplus.gov/download/genetics/gene/kmt2d.pdf` [title, 0 topics, 4 pages]
+- **Kniest dysplasia** `medlineplus.gov/download/genetics/condition/kniest-dysplasia.pdf` [title, 0 topics, 4 pages]
+- **Knobloch syndrome** `medlineplus.gov/download/genetics/condition/knobloch-syndrome.pdf` [title, 0 topics, 3 pages]
+- **Koolen-de Vries syndrome** `medlineplus.gov/download/genetics/condition/koolen-de-vries-syndrome.pdf` [title, 0 topics, 5 pages]
+- **Krabbe disease** `medlineplus.gov/download/genetics/condition/krabbe-disease.pdf` [title, 0 topics, 4 pages]
+- **KRAS gene** `medlineplus.gov/download/genetics/gene/kras.pdf` [title, 0 topics, 6 pages]
+- **KRIT1 gene** `medlineplus.gov/download/genetics/gene/krit1.pdf` [title, 0 topics, 4 pages]
+- **KRT1 gene** `medlineplus.gov/download/genetics/gene/krt1.pdf` [title, 0 topics, 4 pages]
+- **KRT10 gene** `medlineplus.gov/download/genetics/gene/krt10.pdf` [title, 0 topics, 4 pages]
+- **KRT12 gene** `medlineplus.gov/download/genetics/gene/krt12.pdf` [title, 0 topics, 3 pages]
+- **KRT13 gene** `medlineplus.gov/download/genetics/gene/krt13.pdf` [title, 0 topics, 3 pages]
+- **KRT14 gene** `medlineplus.gov/download/genetics/gene/krt14.pdf` [title, 0 topics, 4 pages]
+- **KRT16 gene** `medlineplus.gov/download/genetics/gene/krt16.pdf` [title, 0 topics, 4 pages]
+- **KRT17 gene** `medlineplus.gov/download/genetics/gene/krt17.pdf` [title, 0 topics, 4 pages]
+- **KRT3 gene** `medlineplus.gov/download/genetics/gene/krt3.pdf` [title, 0 topics, 3 pages]
+- **KRT4 gene** `medlineplus.gov/download/genetics/gene/krt4.pdf` [title, 0 topics, 3 pages]
+- **KRT5 gene** `medlineplus.gov/download/genetics/gene/krt5.pdf` [title, 0 topics, 4 pages]
+- **KRT6A gene** `medlineplus.gov/download/genetics/gene/krt6a.pdf` [title, 0 topics, 3 pages]
+- **KRT6B gene** `medlineplus.gov/download/genetics/gene/krt6b.pdf` [title, 0 topics, 3 pages]
+- **KRT6C gene** `medlineplus.gov/download/genetics/gene/krt6c.pdf` [title, 0 topics, 3 pages]
+- **KRT81 gene** `medlineplus.gov/download/genetics/gene/krt81.pdf` [title, 0 topics, 3 pages]
+- **KRT83 gene** `medlineplus.gov/download/genetics/gene/krt83.pdf` [title, 0 topics, 3 pages]
+- **KRT86 gene** `medlineplus.gov/download/genetics/gene/krt86.pdf` [title, 0 topics, 3 pages]
+- **Kuskokwim syndrome** `medlineplus.gov/download/genetics/condition/kuskokwim-syndrome.pdf` [title, 0 topics, 3 pages]
+- **L1 syndrome** `medlineplus.gov/download/genetics/condition/l1-syndrome.pdf` [title, 0 topics, 4 pages]
+- **L1CAM gene** `medlineplus.gov/download/genetics/gene/l1cam.pdf` [title, 0 topics, 3 pages]
+- **L2HGDH gene** `medlineplus.gov/download/genetics/gene/l2hgdh.pdf` [title, 0 topics, 3 pages]
+- **Lacrimo-auriculo-dento-digital syndrome** `medlineplus.gov/download/genetics/condition/lacrimo-auriculo-dento-digital-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Lactate dehydrogenase deficiency** `medlineplus.gov/download/genetics/condition/lactate-dehydrogenase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Lactose intolerance** `medlineplus.gov/download/genetics/condition/lactose-intolerance.pdf` [title, 0 topics, 4 pages]
+- **Lafora progressive myoclonus epilepsy** `medlineplus.gov/download/genetics/condition/lafora-progressive-myoclonus-epilepsy.pdf` [title, 0 topics, 4 pages]
+- **Laing distal myopathy** `medlineplus.gov/download/genetics/condition/laing-distal-myopathy.pdf` [title, 0 topics, 4 pages]
+- **LAMA2 gene** `medlineplus.gov/download/genetics/gene/lama2.pdf` [title, 0 topics, 3 pages]
+- **LAMA2-related muscular dystrophy** `medlineplus.gov/download/genetics/condition/lama2-related-muscular-dystrophy.pdf` [title, 0 topics, 5 pages]
+- **LAMA3 gene** `medlineplus.gov/download/genetics/gene/lama3.pdf` [title, 0 topics, 5 pages]
+- **LAMB3 gene** `medlineplus.gov/download/genetics/gene/lamb3.pdf` [title, 0 topics, 4 pages]
+- **LAMC2 gene** `medlineplus.gov/download/genetics/gene/lamc2.pdf` [title, 0 topics, 4 pages]
+- **Lamellar ichthyosis** `medlineplus.gov/download/genetics/condition/lamellar-ichthyosis.pdf` [title, 0 topics, 4 pages]
+- **LAMP2 gene** `medlineplus.gov/download/genetics/gene/lamp2.pdf` [title, 0 topics, 4 pages]
+- **Langer mesomelic dysplasia** `medlineplus.gov/download/genetics/condition/langer-mesomelic-dysplasia.pdf` [title, 0 topics, 3 pages]
+- **Langerhans cell histiocytosis** `medlineplus.gov/download/genetics/condition/langerhans-cell-histiocytosis.pdf` [title, 0 topics, 5 pages]
+- **LARGE1 gene** `medlineplus.gov/download/genetics/gene/large1.pdf` [title, 0 topics, 4 pages]
+- **Laron syndrome** `medlineplus.gov/download/genetics/condition/laron-syndrome.pdf` [title, 0 topics, 5 pages]
+- **LARS2 gene** `medlineplus.gov/download/genetics/gene/lars2.pdf` [title, 0 topics, 3 pages]
+- **Larsen syndrome** `medlineplus.gov/download/genetics/condition/larsen-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Laryngo-onycho-cutaneous syndrome** `medlineplus.gov/download/genetics/condition/laryngo-onycho-cutaneous-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Lateral meningocele syndrome** `medlineplus.gov/download/genetics/condition/lateral-meningocele-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Lattice corneal dystrophy type I** `medlineplus.gov/download/genetics/condition/lattice-corneal-dystrophy-type-i.pdf` [title, 0 topics, 3 pages]
+- **Lattice corneal dystrophy type II** `medlineplus.gov/download/genetics/condition/lattice-corneal-dystrophy-type-ii.pdf` [title, 0 topics, 4 pages]
+- **LBR gene** `medlineplus.gov/download/genetics/gene/lbr.pdf` [title, 0 topics, 4 pages]
+- **LCAT gene** `medlineplus.gov/download/genetics/gene/lcat.pdf` [title, 0 topics, 4 pages]
+- **LCT gene** `medlineplus.gov/download/genetics/gene/lct.pdf` [title, 0 topics, 3 pages]
+- **LDB3 gene** `medlineplus.gov/download/genetics/gene/ldb3.pdf` [title, 0 topics, 3 pages]
+- **LDHA gene** `medlineplus.gov/download/genetics/gene/ldha.pdf` [title, 0 topics, 3 pages]
+- **LDHB gene** `medlineplus.gov/download/genetics/gene/ldhb.pdf` [title, 0 topics, 3 pages]
+- **LDLR gene** `medlineplus.gov/download/genetics/gene/ldlr.pdf` [title, 0 topics, 3 pages]
+- **LDLRAP1 gene** `medlineplus.gov/download/genetics/gene/ldlrap1.pdf` [title, 0 topics, 3 pages]
+- **Leber congenital amaurosis** `medlineplus.gov/download/genetics/condition/leber-congenital-amaurosis.pdf` [title, 0 topics, 7 pages]
+- **Leber hereditary optic neuropathy** `medlineplus.gov/download/genetics/condition/leber-hereditary-optic-neuropathy.pdf` [title, 0 topics, 4 pages]
+- **Left ventricular noncompaction** `medlineplus.gov/download/genetics/condition/left-ventricular-noncompaction.pdf` [title, 0 topics, 5 pages]
+- **Legg-Calvé-Perthes disease** `medlineplus.gov/download/genetics/condition/legg-calve-perthes-disease.pdf` [title, 0 topics, 4 pages]
+- **Legius syndrome** `medlineplus.gov/download/genetics/condition/legius-syndrome.pdf` [title, 0 topics, 3 pages]
+- **Leigh syndrome** `medlineplus.gov/download/genetics/condition/leigh-syndrome.pdf` [title, 0 topics, 8 pages]
+- **LEMD3 gene** `medlineplus.gov/download/genetics/gene/lemd3.pdf` [title, 0 topics, 4 pages]
+- **Lennox-Gastaut syndrome** `medlineplus.gov/download/genetics/condition/lennox-gastaut-syndrome.pdf` [title, 0 topics, 6 pages]
+- **LEP gene** `medlineplus.gov/download/genetics/gene/lep.pdf` [title, 0 topics, 4 pages]
+- **LEPR gene** `medlineplus.gov/download/genetics/gene/lepr.pdf` [title, 0 topics, 3 pages]
+- **Leprosy** `medlineplus.gov/download/genetics/condition/leprosy.pdf` [title, 0 topics, 5 pages]
+- **Leptin receptor deficiency** `medlineplus.gov/download/genetics/condition/leptin-receptor-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Lesch-Nyhan syndrome** `medlineplus.gov/download/genetics/condition/lesch-nyhan-syndrome.pdf` [title, 0 topics, 5 pages]
+- **LETM1 gene** `medlineplus.gov/download/genetics/gene/letm1.pdf` [title, 0 topics, 3 pages]
+- **Leukocyte adhesion deficiency type 1** `medlineplus.gov/download/genetics/condition/leukocyte-adhesion-deficiency-type-1.pdf` [title, 0 topics, 4 pages]
+- **Leukoencephalopathy with brainstem and spinal cord involvement and lactate elevation** `medlineplus.gov/download/genetics/condition/leukoencephalopathy-with-brainstem-and-spinal-cord-involvement-and-lactate-elevation.pdf` [title, 0 topics, 4 pages]
+- **Leukoencephalopathy with thalamus and brainstem involvement and high lactate** `medlineplus.gov/download/genetics/condition/leukoencephalopathy-with-thalamus-and-brainstem-involvement-and-high-lactate.pdf` [title, 0 topics, 4 pages]
+- **Leukoencephalopathy with vanishing white matter** `medlineplus.gov/download/genetics/condition/leukoencephalopathy-with-vanishing-white-matter.pdf` [title, 0 topics, 5 pages]
+- **Leydig cell hypoplasia** `medlineplus.gov/download/genetics/condition/leydig-cell-hypoplasia.pdf` [title, 0 topics, 4 pages]
+- **LGI1 gene** `medlineplus.gov/download/genetics/gene/lgi1.pdf` [title, 0 topics, 4 pages]
+- **LHCGR gene** `medlineplus.gov/download/genetics/gene/lhcgr.pdf` [title, 0 topics, 4 pages]
+- **LHX1 gene** `medlineplus.gov/download/genetics/gene/lhx1.pdf` [title, 0 topics, 3 pages]
+- **Li-Fraumeni syndrome** `medlineplus.gov/download/genetics/condition/li-fraumeni-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Liddle syndrome** `medlineplus.gov/download/genetics/condition/liddle-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Liebenberg syndrome** `medlineplus.gov/download/genetics/condition/liebenberg-syndrome.pdf` [title, 0 topics, 3 pages]
+- **LIFR gene** `medlineplus.gov/download/genetics/gene/lifr.pdf` [title, 0 topics, 3 pages]
+- **Limb-girdle muscular dystrophy** `medlineplus.gov/download/genetics/condition/limb-girdle-muscular-dystrophy.pdf` [title, 0 topics, 7 pages]
+- **LIMK1 gene** `medlineplus.gov/download/genetics/gene/limk1.pdf` [title, 0 topics, 4 pages]
+- **LIPA gene** `medlineplus.gov/download/genetics/gene/lipa.pdf` [title, 0 topics, 3 pages]
+- **LIPC gene** `medlineplus.gov/download/genetics/gene/lipc.pdf` [title, 0 topics, 3 pages]
+- **LIPH gene** `medlineplus.gov/download/genetics/gene/liph.pdf` [title, 0 topics, 4 pages]
+- **Lipoid proteinosis** `medlineplus.gov/download/genetics/condition/lipoid-proteinosis.pdf` [title, 0 topics, 4 pages]
+- **Lissencephaly with cerebellar hypoplasia** `medlineplus.gov/download/genetics/condition/lissencephaly-with-cerebellar-hypoplasia.pdf` [title, 0 topics, 4 pages]
+- **LMBRD1 gene** `medlineplus.gov/download/genetics/gene/lmbrd1.pdf` [title, 0 topics, 4 pages]
+- **LMNA gene** `medlineplus.gov/download/genetics/gene/lmna.pdf` [title, 0 topics, 7 pages]
+- **LMNA-related congenital muscular dystrophy** `medlineplus.gov/download/genetics/condition/lmna-related-congenital-muscular-dystrophy.pdf` [title, 0 topics, 5 pages]
+- **LMNB1 gene** `medlineplus.gov/download/genetics/gene/lmnb1.pdf` [title, 0 topics, 4 pages]
+- **LMX1B gene** `medlineplus.gov/download/genetics/gene/lmx1b.pdf` [title, 0 topics, 3 pages]
+- **Loeys-Dietz syndrome** `medlineplus.gov/download/genetics/condition/loeys-dietz-syndrome.pdf` [title, 0 topics, 6 pages]
+- **Long-chain 3-hydroxyacyl-CoA dehydrogenase deficiency** `medlineplus.gov/download/genetics/condition/long-chain-3-hydroxyacyl-coa-dehydrogenase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **LORICRIN gene** `medlineplus.gov/download/genetics/gene/loricrin.pdf` [title, 0 topics, 3 pages]
+- **Lowe syndrome** `medlineplus.gov/download/genetics/condition/lowe-syndrome.pdf` [title, 0 topics, 4 pages]
+- **LPAR6 gene** `medlineplus.gov/download/genetics/gene/lpar6.pdf` [title, 0 topics, 4 pages]
+- **LPIN2 gene** `medlineplus.gov/download/genetics/gene/lpin2.pdf` [title, 0 topics, 4 pages]
+- **LPL gene** `medlineplus.gov/download/genetics/gene/lpl.pdf` [title, 0 topics, 4 pages]
+- **LRP2 gene** `medlineplus.gov/download/genetics/gene/lrp2.pdf` [title, 0 topics, 4 pages]
+- **LRP5 gene** `medlineplus.gov/download/genetics/gene/lrp5.pdf` [title, 0 topics, 6 pages]
+- **LRRK2 gene** `medlineplus.gov/download/genetics/gene/lrrk2.pdf` [title, 0 topics, 5 pages]
+- **LSM11 gene** `medlineplus.gov/download/genetics/gene/lsm11.pdf` [title, 0 topics, 3 pages]
+- **LTBP4 gene** `medlineplus.gov/download/genetics/gene/ltbp4.pdf` [title, 0 topics, 3 pages]
+- **Lujan syndrome** `medlineplus.gov/download/genetics/condition/lujan-syndrome.pdf` [title, 0 topics, 3 pages]
+- **Lung cancer** `medlineplus.gov/download/genetics/condition/lung-cancer.pdf` [title, 0 topics, 7 pages]
+- **Lyme disease** `medlineplus.gov/download/genetics/condition/lyme-disease.pdf` [title, 0 topics, 4 pages]
+- **Lymphangioleiomyomatosis** `medlineplus.gov/download/genetics/condition/lymphangioleiomyomatosis.pdf` [title, 0 topics, 4 pages]
+- **Lymphedema-distichiasis syndrome** `medlineplus.gov/download/genetics/condition/lymphedema-distichiasis-syndrome.pdf` [title, 0 topics, 3 pages]
+- **Lynch syndrome** `medlineplus.gov/download/genetics/condition/lynch-syndrome.pdf` [title, 0 topics, 6 pages]
+- **Lysinuric protein intolerance** `medlineplus.gov/download/genetics/condition/lysinuric-protein-intolerance.pdf` [title, 0 topics, 4 pages]
+- **Lysosomal acid lipase deficiency** `medlineplus.gov/download/genetics/condition/lysosomal-acid-lipase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **LYST gene** `medlineplus.gov/download/genetics/gene/lyst.pdf` [title, 0 topics, 3 pages]
+- **LZTR1 gene** `medlineplus.gov/download/genetics/gene/lztr1.pdf` [title, 0 topics, 3 pages]
+- **Léri-Weill dyschondrosteosis** `medlineplus.gov/download/genetics/condition/leri-weill-dyschondrosteosis.pdf` [title, 0 topics, 4 pages]
+- **Mabry syndrome** `medlineplus.gov/download/genetics/condition/mabry-syndrome.pdf` [title, 0 topics, 5 pages]
+- **Macrozoospermia** `medlineplus.gov/download/genetics/condition/macrozoospermia.pdf` [title, 0 topics, 3 pages]
+- **Maffucci syndrome** `medlineplus.gov/download/genetics/condition/maffucci-syndrome.pdf` [title, 0 topics, 4 pages]
+- **MAGT1 gene** `medlineplus.gov/download/genetics/gene/magt1.pdf` [title, 0 topics, 3 pages]
+- **Mainzer-Saldino syndrome** `medlineplus.gov/download/genetics/condition/mainzer-saldino-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Majeed syndrome** `medlineplus.gov/download/genetics/condition/majeed-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Mal de Meleda** `medlineplus.gov/download/genetics/condition/mal-de-meleda.pdf` [title, 0 topics, 3 pages]
+- **Malignant hyperthermia** `medlineplus.gov/download/genetics/condition/malignant-hyperthermia.pdf` [title, 0 topics, 5 pages]
+- **Malignant migrating partial seizures of infancy** `medlineplus.gov/download/genetics/condition/malignant-migrating-partial-seizures-of-infancy.pdf` [title, 0 topics, 4 pages]
+- **Malonyl-CoA decarboxylase deficiency** `medlineplus.gov/download/genetics/condition/malonyl-coa-decarboxylase-deficiency.pdf` [title, 0 topics, 3 pages]
+- **MAN2B1 gene** `medlineplus.gov/download/genetics/gene/man2b1.pdf` [title, 0 topics, 3 pages]
+- **MANBA gene** `medlineplus.gov/download/genetics/gene/manba.pdf` [title, 0 topics, 3 pages]
+- **Mandibuloacral dysplasia** `medlineplus.gov/download/genetics/condition/mandibuloacral-dysplasia.pdf` [title, 0 topics, 4 pages]
+- **Mandibulofacial dysostosis with microcephaly** `medlineplus.gov/download/genetics/condition/mandibulofacial-dysostosis-with-microcephaly.pdf` [title, 0 topics, 4 pages]
+- **Manitoba oculotrichoanal syndrome** `medlineplus.gov/download/genetics/condition/manitoba-oculotrichoanal-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Mannose-binding lectin deficiency** `medlineplus.gov/download/genetics/condition/mannose-binding-lectin-deficiency.pdf` [title, 0 topics, 4 pages]
+- **MAOA gene** `medlineplus.gov/download/genetics/gene/maoa.pdf` [title, 0 topics, 5 pages]
+- **MAP2K1 gene** `medlineplus.gov/download/genetics/gene/map2k1.pdf` [title, 0 topics, 5 pages]
+- **MAP2K2 gene** `medlineplus.gov/download/genetics/gene/map2k2.pdf` [title, 0 topics, 3 pages]
+- **MAP3K1 gene** `medlineplus.gov/download/genetics/gene/map3k1.pdf` [title, 0 topics, 4 pages]
+- **Maple syrup urine disease** `medlineplus.gov/download/genetics/condition/maple-syrup-urine-disease.pdf` [title, 0 topics, 4 pages]
+- **MAPT gene** `medlineplus.gov/download/genetics/gene/mapt.pdf` [title, 0 topics, 5 pages]
+- **Marfan syndrome** `medlineplus.gov/download/genetics/condition/marfan-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Marinesco-Sjögren syndrome** `medlineplus.gov/download/genetics/condition/marinesco-sjogren-syndrome.pdf` [title, 0 topics, 4 pages]
+- **MASP1 gene** `medlineplus.gov/download/genetics/gene/masp1.pdf` [title, 0 topics, 4 pages]
+- **MAT1A gene** `medlineplus.gov/download/genetics/gene/mat1a.pdf` [title, 0 topics, 3 pages]
+- **Maternally inherited diabetes and deafness** `medlineplus.gov/download/genetics/condition/maternally-inherited-diabetes-and-deafness.pdf` [title, 0 topics, 4 pages]
+- **MATN3 gene** `medlineplus.gov/download/genetics/gene/matn3.pdf` [title, 0 topics, 3 pages]
+- **MATR3 gene** `medlineplus.gov/download/genetics/gene/matr3.pdf` [title, 0 topics, 3 pages]
+- **Maturity-onset diabetes of the young** `medlineplus.gov/download/genetics/condition/maturity-onset-diabetes-of-the-young.pdf` [title, 0 topics, 6 pages]
+- **Mayer-Rokitansky-Küster-Hauser syndrome** `medlineplus.gov/download/genetics/condition/mayer-rokitansky-kuster-hauser-syndrome.pdf` [title, 0 topics, 5 pages]
+- **MBD5 gene** `medlineplus.gov/download/genetics/gene/mbd5.pdf` [title, 0 topics, 3 pages]
+- **MBD5-associated neurodevelopmental disorder** `medlineplus.gov/download/genetics/condition/mbd5-associated-neurodevelopmental-disorder.pdf` [title, 0 topics, 5 pages]
+- **MBL2 gene** `medlineplus.gov/download/genetics/gene/mbl2.pdf` [title, 0 topics, 3 pages]
+- **MC1R gene** `medlineplus.gov/download/genetics/gene/mc1r.pdf` [title, 0 topics, 4 pages]
+- **MC2R gene** `medlineplus.gov/download/genetics/gene/mc2r.pdf` [title, 0 topics, 3 pages]
+- **MCCC1 gene** `medlineplus.gov/download/genetics/gene/mccc1.pdf` [title, 0 topics, 4 pages]
+- **MCCC2 gene** `medlineplus.gov/download/genetics/gene/mccc2.pdf` [title, 0 topics, 3 pages]
+- **McCune-Albright syndrome** `medlineplus.gov/download/genetics/condition/mccune-albright-syndrome.pdf` [title, 0 topics, 5 pages]
+- **MCEE gene** `medlineplus.gov/download/genetics/gene/mcee.pdf` [title, 0 topics, 3 pages]
+- **McKusick-Kaufman syndrome** `medlineplus.gov/download/genetics/condition/mckusick-kaufman-syndrome.pdf` [title, 0 topics, 4 pages]
+- **McLeod neuroacanthocytosis syndrome** `medlineplus.gov/download/genetics/condition/mcleod-neuroacanthocytosis-syndrome.pdf` [title, 0 topics, 4 pages]
+- **MCM6 gene** `medlineplus.gov/download/genetics/gene/mcm6.pdf` [title, 0 topics, 3 pages]
+- **MCOLN1 gene** `medlineplus.gov/download/genetics/gene/mcoln1.pdf` [title, 0 topics, 4 pages]
+- **MDA5 deficiency** `medlineplus.gov/download/genetics/condition/mda5-deficiency.pdf` [title, 0 topics, 3 pages]
+- **Meckel syndrome** `medlineplus.gov/download/genetics/condition/meckel-syndrome.pdf` [title, 0 topics, 4 pages]
+- **MECP2 duplication syndrome** `medlineplus.gov/download/genetics/condition/mecp2-duplication-syndrome.pdf` [title, 0 topics, 4 pages]
+- **MECP2 gene** `medlineplus.gov/download/genetics/gene/mecp2.pdf` [title, 0 topics, 6 pages]
+- **MECP2-related severe neonatal encephalopathy** `medlineplus.gov/download/genetics/condition/mecp2-related-severe-neonatal-encephalopathy.pdf` [title, 0 topics, 4 pages]
+- **MED12 gene** `medlineplus.gov/download/genetics/gene/med12.pdf` [title, 0 topics, 6 pages]
+- **MED13L gene** `medlineplus.gov/download/genetics/gene/med13l.pdf` [title, 0 topics, 4 pages]
+- **MED13L syndrome** `medlineplus.gov/download/genetics/condition/med13l-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Medium-chain acyl-CoA dehydrogenase deficiency** `medlineplus.gov/download/genetics/condition/medium-chain-acyl-coa-dehydrogenase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **MedlinePlus Connect** `medlineplus.gov/connect/medlineplusconnecthandout.pdf` [outline, 7 topics, 2 pages]
+  - What is MedlinePlus Connect?
+- **MedlinePlus Evaluating Internet Health Information: A Checklist** `medlineplus.gov/webeval/EvaluatingInternetHealthInformationChecklist.pdf` [title, 0 topics, 1 pages]
+- **MedlinePlus Evaluating Internet Health Information: A Tutorial** `medlineplus.gov/webeval/EvaluatingInternetHealthInformationTutorial.pdf` [outline, 16 topics, 33 pages]
+  - Introduction; Provider and Purpose—Part 1 of 6; Provider and Purpose—Part 2 of 6; Provider and Purpose—Part 3 of 6; Provider and Purpose—Part 4 of 6; Provider and Purpose—Part 5 of 6; Provider and Purpose—Part 6 of 6; Information Quality—Part 1 of 4; Information Quality—Part 2 of 4; Information Quality—Part 3 of 4; Information Quality—Part 4 of 4; Privacy—Part 1 of 3; Privacy—Part 2 of 3; Privacy—Part 3 of 3; Conclusion—Part 1 of 2; Conclusion—Part 2 of 2
+- **Medullary cystic kidney disease type 1** `medlineplus.gov/download/genetics/condition/medullary-cystic-kidney-disease-type-1.pdf` [title, 0 topics, 3 pages]
+- **Meesmann corneal dystrophy** `medlineplus.gov/download/genetics/condition/meesmann-corneal-dystrophy.pdf` [title, 0 topics, 3 pages]
+- **MEFV gene** `medlineplus.gov/download/genetics/gene/mefv.pdf` [title, 0 topics, 5 pages]
+- **Megacystis-microcolon-intestinal hypoperistalsis syndrome** `medlineplus.gov/download/genetics/condition/megacystis-microcolon-intestinal-hypoperistalsis-syndrome.pdf` [title, 0 topics, 5 pages]
+- **Megalencephalic leukoencephalopathy with subcortical cysts** `medlineplus.gov/download/genetics/condition/megalencephalic-leukoencephalopathy-with-subcortical-cysts.pdf` [title, 0 topics, 5 pages]
+- **Megalencephaly-capillary malformation syndrome** `medlineplus.gov/download/genetics/condition/megalencephaly-capillary-malformation-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Megalencephaly-polymicrogyria-polydactyly-hydrocephalus syndrome** `medlineplus.gov/download/genetics/condition/megalencephaly-polymicrogyria-polydactyly-hydrocephalus-syndrome.pdf` [title, 0 topics, 4 pages]
+- **MEGDEL syndrome** `medlineplus.gov/download/genetics/condition/megdel-syndrome.pdf` [title, 0 topics, 4 pages]
+- **MEGF8 gene** `medlineplus.gov/download/genetics/gene/megf8.pdf` [title, 0 topics, 3 pages]
+- **Meier-Gorlin syndrome** `medlineplus.gov/download/genetics/condition/meier-gorlin-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Meige disease** `medlineplus.gov/download/genetics/condition/meige-disease.pdf` [title, 0 topics, 3 pages]
+- **Melanoma** `medlineplus.gov/download/genetics/condition/melanoma.pdf` [title, 0 topics, 6 pages]
+- **Melnick-Needles syndrome** `medlineplus.gov/download/genetics/condition/melnick-needles-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Melorheostosis** `medlineplus.gov/download/genetics/condition/melorheostosis.pdf` [title, 0 topics, 4 pages]
+- **MEN1 gene** `medlineplus.gov/download/genetics/gene/men1.pdf` [title, 0 topics, 5 pages]
+- **Menkes syndrome** `medlineplus.gov/download/genetics/condition/menkes-syndrome.pdf` [title, 0 topics, 4 pages]
+- **MEOX1 gene** `medlineplus.gov/download/genetics/gene/meox1.pdf` [title, 0 topics, 3 pages]
+- **MESP2 gene** `medlineplus.gov/download/genetics/gene/mesp2.pdf` [title, 0 topics, 4 pages]
+- **Metachromatic leukodystrophy** `medlineplus.gov/download/genetics/condition/metachromatic-leukodystrophy.pdf` [title, 0 topics, 5 pages]
+- **Metatropic dysplasia** `medlineplus.gov/download/genetics/condition/metatropic-dysplasia.pdf` [title, 0 topics, 4 pages]
+- **Methemoglobinemia, beta-globin type** `medlineplus.gov/download/genetics/condition/methemoglobinemia-beta-globin-type.pdf` [title, 0 topics, 3 pages]
+- **Methylmalonic acidemia** `medlineplus.gov/download/genetics/condition/methylmalonic-acidemia.pdf` [title, 0 topics, 5 pages]
+- **Methylmalonic acidemia with homocystinuria** `medlineplus.gov/download/genetics/condition/methylmalonic-acidemia-with-homocystinuria.pdf` [title, 0 topics, 6 pages]
+- **Mevalonate kinase deficiency** `medlineplus.gov/download/genetics/condition/mevalonate-kinase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **MFN2 gene** `medlineplus.gov/download/genetics/gene/mfn2.pdf` [title, 0 topics, 4 pages]
+- **MFSD8 gene** `medlineplus.gov/download/genetics/gene/mfsd8.pdf` [title, 0 topics, 3 pages]
+- **Microcephalic osteodysplastic primordial dwarfism type II** `medlineplus.gov/download/genetics/condition/microcephalic-osteodysplastic-primordial-dwarfism-type-ii.pdf` [title, 0 topics, 4 pages]
+- **Microcephaly, seizures, and developmental delay** `medlineplus.gov/download/genetics/condition/microcephaly-seizures-and-developmental-delay.pdf` [title, 0 topics, 3 pages]
+- **Microcephaly-capillary malformation syndrome** `medlineplus.gov/download/genetics/condition/microcephaly-capillary-malformation-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Microphthalmia** `medlineplus.gov/download/genetics/condition/microphthalmia.pdf` [title, 0 topics, 5 pages]
+- **Microphthalmia with linear skin defects syndrome** `medlineplus.gov/download/genetics/condition/microphthalmia-with-linear-skin-defects-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Microvillus inclusion disease** `medlineplus.gov/download/genetics/condition/microvillus-inclusion-disease.pdf` [title, 0 topics, 4 pages]
+- **MID1 gene** `medlineplus.gov/download/genetics/gene/mid1.pdf` [title, 0 topics, 4 pages]
+- **Migraine** `medlineplus.gov/download/genetics/condition/migraine.pdf` [title, 0 topics, 6 pages]
+- **Miller syndrome** `medlineplus.gov/download/genetics/condition/miller-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Miller-Dieker syndrome** `medlineplus.gov/download/genetics/condition/miller-dieker-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Milroy disease** `medlineplus.gov/download/genetics/condition/milroy-disease.pdf` [title, 0 topics, 4 pages]
+- **MIR145 gene** `medlineplus.gov/download/genetics/gene/mir145.pdf` [title, 0 topics, 3 pages]
+- **MIR146A gene** `medlineplus.gov/download/genetics/gene/mir146a.pdf` [title, 0 topics, 3 pages]
+- **MIR17HG gene** `medlineplus.gov/download/genetics/gene/mir17hg.pdf` [title, 0 topics, 4 pages]
+- **MITF gene** `medlineplus.gov/download/genetics/gene/mitf.pdf` [title, 0 topics, 5 pages]
+- **Mitochondrial complex I deficiency** `medlineplus.gov/download/genetics/condition/mitochondrial-complex-i-deficiency.pdf` [title, 0 topics, 6 pages]
+- **Mitochondrial complex III deficiency** `medlineplus.gov/download/genetics/condition/mitochondrial-complex-iii-deficiency.pdf` [title, 0 topics, 5 pages]
+- **Mitochondrial complex V deficiency** `medlineplus.gov/download/genetics/condition/mitochondrial-complex-v-deficiency.pdf` [title, 0 topics, 5 pages]
+- **Mitochondrial DNA** `medlineplus.gov/download/genetics/chromosome/mitochondrial-dna.pdf` [title, 0 topics, 11 pages]
+- **Mitochondrial encephalomyopathy, lactic acidosis, and stroke-like episodes** `medlineplus.gov/download/genetics/condition/mitochondrial-encephalomyopathy-lactic-acidosis-and-stroke-like-episodes.pdf` [title, 0 topics, 4 pages]
+- **Mitochondrial membrane protein-associated neurodegeneration** `medlineplus.gov/download/genetics/condition/mitochondrial-membrane-protein-associated-neurodegeneration.pdf` [title, 0 topics, 4 pages]
+- **Mitochondrial neurogastrointestinal encephalopathy disease** `medlineplus.gov/download/genetics/condition/mitochondrial-neurogastrointestinal-encephalopathy-disease.pdf` [title, 0 topics, 5 pages]
+- **Mitochondrial trifunctional protein deficiency** `medlineplus.gov/download/genetics/condition/mitochondrial-trifunctional-protein-deficiency.pdf` [title, 0 topics, 5 pages]
+- **Miyoshi myopathy** `medlineplus.gov/download/genetics/condition/miyoshi-myopathy.pdf` [title, 0 topics, 4 pages]
+- **MKKS gene** `medlineplus.gov/download/genetics/gene/mkks.pdf` [title, 0 topics, 4 pages]
+- **MKRN3 gene** `medlineplus.gov/download/genetics/gene/mkrn3.pdf` [title, 0 topics, 3 pages]
+- **MLC1 gene** `medlineplus.gov/download/genetics/gene/mlc1.pdf` [title, 0 topics, 3 pages]
+- **MLH1 gene** `medlineplus.gov/download/genetics/gene/mlh1.pdf` [title, 0 topics, 5 pages]
+- **MLPH gene** `medlineplus.gov/download/genetics/gene/mlph.pdf` [title, 0 topics, 3 pages]
+- **MLYCD gene** `medlineplus.gov/download/genetics/gene/mlycd.pdf` [title, 0 topics, 3 pages]
+- **MMAA gene** `medlineplus.gov/download/genetics/gene/mmaa.pdf` [title, 0 topics, 3 pages]
+- **MMAB gene** `medlineplus.gov/download/genetics/gene/mmab.pdf` [title, 0 topics, 3 pages]
+- **MMACHC gene** `medlineplus.gov/download/genetics/gene/mmachc.pdf` [title, 0 topics, 3 pages]
+- **MMADHC gene** `medlineplus.gov/download/genetics/gene/mmadhc.pdf` [title, 0 topics, 4 pages]
+- **MMP14 gene** `medlineplus.gov/download/genetics/gene/mmp14.pdf` [title, 0 topics, 3 pages]
+- **MMP2 gene** `medlineplus.gov/download/genetics/gene/mmp2.pdf` [title, 0 topics, 4 pages]
+- **MMP20 gene** `medlineplus.gov/download/genetics/gene/mmp20.pdf` [title, 0 topics, 3 pages]
+- **MMUT gene** `medlineplus.gov/download/genetics/gene/mmut.pdf` [title, 0 topics, 3 pages]
+- **MN1 C-terminal truncation syndrome** `medlineplus.gov/download/genetics/condition/mn1-c-terminal-truncation-syndrome.pdf` [title, 0 topics, 4 pages]
+- **MN1 gene** `medlineplus.gov/download/genetics/gene/mn1.pdf` [title, 0 topics, 3 pages]
+- **MOCOS gene** `medlineplus.gov/download/genetics/gene/mocos.pdf` [title, 0 topics, 3 pages]
+- **MOCS1 gene** `medlineplus.gov/download/genetics/gene/mocs1.pdf` [title, 0 topics, 3 pages]
+- **MOCS2 gene** `medlineplus.gov/download/genetics/gene/mocs2.pdf` [title, 0 topics, 3 pages]
+- **Moebius syndrome** `medlineplus.gov/download/genetics/condition/moebius-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Molybdenum cofactor deficiency** `medlineplus.gov/download/genetics/condition/molybdenum-cofactor-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Monilethrix** `medlineplus.gov/download/genetics/condition/monilethrix.pdf` [title, 0 topics, 4 pages]
+- **Monoamine oxidase A deficiency** `medlineplus.gov/download/genetics/condition/monoamine-oxidase-a-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Mosaic variegated aneuploidy syndrome** `medlineplus.gov/download/genetics/condition/mosaic-variegated-aneuploidy-syndrome.pdf` [title, 0 topics, 5 pages]
+- **Motion sickness** `medlineplus.gov/download/genetics/condition/motion-sickness.pdf` [title, 0 topics, 3 pages]
+- **Mowat-Wilson syndrome** `medlineplus.gov/download/genetics/condition/mowat-wilson-syndrome.pdf` [title, 0 topics, 5 pages]
+- **Moyamoya disease** `medlineplus.gov/download/genetics/condition/moyamoya-disease.pdf` [title, 0 topics, 4 pages]
+- **MPL gene** `medlineplus.gov/download/genetics/gene/mpl.pdf` [title, 0 topics, 4 pages]
+- **MPLKIP gene** `medlineplus.gov/download/genetics/gene/mplkip.pdf` [title, 0 topics, 3 pages]
+- **MPV17 gene** `medlineplus.gov/download/genetics/gene/mpv17.pdf` [title, 0 topics, 3 pages]
+- **MPV17-related hepatocerebral mitochondrial DNA depletion syndrome** `medlineplus.gov/download/genetics/condition/mpv17-related-hepatocerebral-mitochondrial-dna-depletion-syndrome.pdf` [title, 0 topics, 4 pages]
+- **MPZ gene** `medlineplus.gov/download/genetics/gene/mpz.pdf` [title, 0 topics, 4 pages]
+- **MRAP gene** `medlineplus.gov/download/genetics/gene/mrap.pdf` [title, 0 topics, 3 pages]
+- **MSH2 gene** `medlineplus.gov/download/genetics/gene/msh2.pdf` [title, 0 topics, 5 pages]
+- **MSH6 gene** `medlineplus.gov/download/genetics/gene/msh6.pdf` [title, 0 topics, 5 pages]
+- **MSTN gene** `medlineplus.gov/download/genetics/gene/mstn.pdf` [title, 0 topics, 3 pages]
+- **MSX1 gene** `medlineplus.gov/download/genetics/gene/msx1.pdf` [title, 0 topics, 4 pages]
+- **MSX2 gene** `medlineplus.gov/download/genetics/gene/msx2.pdf` [title, 0 topics, 3 pages]
+- **MT-ATP6 gene** `medlineplus.gov/download/genetics/gene/mt-atp6.pdf` [title, 0 topics, 5 pages]
+- **MT-CYB gene** `medlineplus.gov/download/genetics/gene/mt-cyb.pdf` [title, 0 topics, 3 pages]
+- **MT-ND1 gene** `medlineplus.gov/download/genetics/gene/mt-nd1.pdf` [title, 0 topics, 4 pages]
+- **MT-ND4 gene** `medlineplus.gov/download/genetics/gene/mt-nd4.pdf` [title, 0 topics, 4 pages]
+- **MT-ND4L gene** `medlineplus.gov/download/genetics/gene/mt-nd4l.pdf` [title, 0 topics, 3 pages]
+- **MT-ND5 gene** `medlineplus.gov/download/genetics/gene/mt-nd5.pdf` [title, 0 topics, 5 pages]
+- **MT-ND6 gene** `medlineplus.gov/download/genetics/gene/mt-nd6.pdf` [title, 0 topics, 4 pages]
+- **MT-TE gene** `medlineplus.gov/download/genetics/gene/mt-te.pdf` [title, 0 topics, 4 pages]
+- **MT-TH gene** `medlineplus.gov/download/genetics/gene/mt-th.pdf` [title, 0 topics, 4 pages]
+- **MT-TK gene** `medlineplus.gov/download/genetics/gene/mt-tk.pdf` [title, 0 topics, 5 pages]
+- **MT-TL1 gene** `medlineplus.gov/download/genetics/gene/mt-tl1.pdf` [title, 0 topics, 5 pages]
+- **MT-TS1 gene** `medlineplus.gov/download/genetics/gene/mt-ts1.pdf` [title, 0 topics, 5 pages]
+- **MT-TV gene** `medlineplus.gov/download/genetics/gene/mt-tv.pdf` [title, 0 topics, 4 pages]
+- **MTHFR gene** `medlineplus.gov/download/genetics/gene/mthfr.pdf` [title, 0 topics, 6 pages]
+- **MTM1 gene** `medlineplus.gov/download/genetics/gene/mtm1.pdf` [title, 0 topics, 3 pages]
+- **MTOR gene** `medlineplus.gov/download/genetics/gene/mtor.pdf` [title, 0 topics, 4 pages]
+- **MTR gene** `medlineplus.gov/download/genetics/gene/mtr.pdf` [title, 0 topics, 3 pages]
+- **MTRR gene** `medlineplus.gov/download/genetics/gene/mtrr.pdf` [title, 0 topics, 3 pages]
+- **MTTP gene** `medlineplus.gov/download/genetics/gene/mttp.pdf` [title, 0 topics, 3 pages]
+- **MUC1 gene** `medlineplus.gov/download/genetics/gene/muc1.pdf` [title, 0 topics, 4 pages]
+- **Mucolipidosis II alpha/beta** `medlineplus.gov/download/genetics/condition/mucolipidosis-ii-alpha-beta.pdf` [title, 0 topics, 5 pages]
+- **Mucolipidosis III alpha/beta** `medlineplus.gov/download/genetics/condition/mucolipidosis-iii-alpha-beta.pdf` [title, 0 topics, 4 pages]
+- **Mucolipidosis III gamma** `medlineplus.gov/download/genetics/condition/mucolipidosis-iii-gamma.pdf` [title, 0 topics, 4 pages]
+- **Mucolipidosis type IV** `medlineplus.gov/download/genetics/condition/mucolipidosis-type-iv.pdf` [title, 0 topics, 5 pages]
+- **Mucopolysaccharidosis type I** `medlineplus.gov/download/genetics/condition/mucopolysaccharidosis-type-i.pdf` [title, 0 topics, 4 pages]
+- **Mucopolysaccharidosis type II** `medlineplus.gov/download/genetics/condition/mucopolysaccharidosis-type-ii.pdf` [title, 0 topics, 4 pages]
+- **Mucopolysaccharidosis type III** `medlineplus.gov/download/genetics/condition/mucopolysaccharidosis-type-iii.pdf` [title, 0 topics, 5 pages]
+- **Mucopolysaccharidosis type IV** `medlineplus.gov/download/genetics/condition/mucopolysaccharidosis-type-iv.pdf` [title, 0 topics, 4 pages]
+- **Mucopolysaccharidosis type VI** `medlineplus.gov/download/genetics/condition/mucopolysaccharidosis-type-vi.pdf` [title, 0 topics, 5 pages]
+- **Mucopolysaccharidosis type VII** `medlineplus.gov/download/genetics/condition/mucopolysaccharidosis-type-vii.pdf` [title, 0 topics, 4 pages]
+- **Muenke syndrome** `medlineplus.gov/download/genetics/condition/muenke-syndrome.pdf` [title, 0 topics, 3 pages]
+- **Multicentric osteolysis, nodulosis, and arthropathy** `medlineplus.gov/download/genetics/condition/multicentric-osteolysis-nodulosis-and-arthropathy.pdf` [title, 0 topics, 4 pages]
+- **Multiminicore disease** `medlineplus.gov/download/genetics/condition/multiminicore-disease.pdf` [title, 0 topics, 5 pages]
+- **Multiple cutaneous and mucosal venous malformations** `medlineplus.gov/download/genetics/condition/multiple-cutaneous-and-mucosal-venous-malformations.pdf` [title, 0 topics, 3 pages]
+- **Multiple endocrine neoplasia** `medlineplus.gov/download/genetics/condition/multiple-endocrine-neoplasia.pdf` [title, 0 topics, 6 pages]
+- **Multiple epiphyseal dysplasia** `medlineplus.gov/download/genetics/condition/multiple-epiphyseal-dysplasia.pdf` [title, 0 topics, 6 pages]
+- **Multiple familial trichoepithelioma** `medlineplus.gov/download/genetics/condition/multiple-familial-trichoepithelioma.pdf` [title, 0 topics, 5 pages]
+- **Multiple mitochondrial dysfunctions syndrome** `medlineplus.gov/download/genetics/condition/multiple-mitochondrial-dysfunctions-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Multiple myeloma** `medlineplus.gov/download/genetics/condition/multiple-myeloma.pdf` [title, 0 topics, 4 pages]
+- **Multiple pterygium syndrome** `medlineplus.gov/download/genetics/condition/multiple-pterygium-syndrome.pdf` [title, 0 topics, 5 pages]
+- **Multiple sclerosis** `medlineplus.gov/download/genetics/condition/multiple-sclerosis.pdf` [title, 0 topics, 4 pages]
+- **Multiple sulfatase deficiency** `medlineplus.gov/download/genetics/condition/multiple-sulfatase-deficiency.pdf` [title, 0 topics, 5 pages]
+- **Multiple system atrophy** `medlineplus.gov/download/genetics/condition/multiple-system-atrophy.pdf` [title, 0 topics, 4 pages]
+- **MUTYH gene** `medlineplus.gov/download/genetics/gene/mutyh.pdf` [title, 0 topics, 4 pages]
+- **MVK gene** `medlineplus.gov/download/genetics/gene/mvk.pdf` [title, 0 topics, 3 pages]
+- **Myasthenia gravis** `medlineplus.gov/download/genetics/condition/myasthenia-gravis.pdf` [title, 0 topics, 4 pages]
+- **MYBPC1 gene** `medlineplus.gov/download/genetics/gene/mybpc1.pdf` [title, 0 topics, 3 pages]
+- **MYBPC3 gene** `medlineplus.gov/download/genetics/gene/mybpc3.pdf` [title, 0 topics, 4 pages]
+- **MYCN gene** `medlineplus.gov/download/genetics/gene/mycn.pdf` [title, 0 topics, 4 pages]
+- **Mycosis fungoides** `medlineplus.gov/download/genetics/condition/mycosis-fungoides.pdf` [title, 0 topics, 4 pages]
+- **MyD88 deficiency** `medlineplus.gov/download/genetics/condition/myd88-deficiency.pdf` [title, 0 topics, 4 pages]
+- **MYD88 gene** `medlineplus.gov/download/genetics/gene/myd88.pdf` [title, 0 topics, 5 pages]
+- **MYH11 gene** `medlineplus.gov/download/genetics/gene/myh11.pdf` [title, 0 topics, 4 pages]
+- **MYH3 gene** `medlineplus.gov/download/genetics/gene/myh3.pdf` [title, 0 topics, 4 pages]
+- **MYH6 gene** `medlineplus.gov/download/genetics/gene/myh6.pdf` [title, 0 topics, 4 pages]
+- **MYH7 gene** `medlineplus.gov/download/genetics/gene/myh7.pdf` [title, 0 topics, 6 pages]
+- **MYH9 gene** `medlineplus.gov/download/genetics/gene/myh9.pdf` [title, 0 topics, 3 pages]
+- **MYH9-related disorder** `medlineplus.gov/download/genetics/condition/myh9-related-disorder.pdf` [title, 0 topics, 4 pages]
+- **Myhre syndrome** `medlineplus.gov/download/genetics/condition/myhre-syndrome.pdf` [title, 0 topics, 6 pages]
+- **MYO5A gene** `medlineplus.gov/download/genetics/gene/myo5a.pdf` [title, 0 topics, 3 pages]
+- **MYO5B gene** `medlineplus.gov/download/genetics/gene/myo5b.pdf` [title, 0 topics, 3 pages]
+- **MYO7A gene** `medlineplus.gov/download/genetics/gene/myo7a.pdf` [title, 0 topics, 4 pages]
+- **MYOC gene** `medlineplus.gov/download/genetics/gene/myoc.pdf` [title, 0 topics, 3 pages]
+- **Myoclonic epilepsy myopathy sensory ataxia** `medlineplus.gov/download/genetics/condition/myoclonic-epilepsy-myopathy-sensory-ataxia.pdf` [title, 0 topics, 3 pages]
+- **Myoclonic epilepsy with ragged-red fibers** `medlineplus.gov/download/genetics/condition/myoclonic-epilepsy-with-ragged-red-fibers.pdf` [title, 0 topics, 5 pages]
+- **Myoclonus-dystonia** `medlineplus.gov/download/genetics/condition/myoclonus-dystonia.pdf` [title, 0 topics, 4 pages]
+- **Myofibrillar myopathy** `medlineplus.gov/download/genetics/condition/myofibrillar-myopathy.pdf` [title, 0 topics, 4 pages]
+- **Myopathy with deficiency of iron-sulfur cluster assembly enzyme** `medlineplus.gov/download/genetics/condition/myopathy-with-deficiency-of-iron-sulfur-cluster-assembly-enzyme.pdf` [title, 0 topics, 4 pages]
+- **Myosin storage myopathy** `medlineplus.gov/download/genetics/condition/myosin-storage-myopathy.pdf` [title, 0 topics, 3 pages]
+- **Myostatin-related muscle hypertrophy** `medlineplus.gov/download/genetics/condition/myostatin-related-muscle-hypertrophy.pdf` [title, 0 topics, 2 pages]
+- **MYOT gene** `medlineplus.gov/download/genetics/gene/myot.pdf` [title, 0 topics, 2 pages]
+- **Myotonia congenita** `medlineplus.gov/download/genetics/condition/myotonia-congenita.pdf` [title, 0 topics, 4 pages]
+- **Myotonic dystrophy** `medlineplus.gov/download/genetics/condition/myotonic-dystrophy.pdf` [title, 0 topics, 5 pages]
+- **Ménière disease** `medlineplus.gov/download/genetics/condition/meniere-disease.pdf` [title, 0 topics, 3 pages]
+- **Müllerian aplasia and hyperandrogenism** `medlineplus.gov/download/genetics/condition/mullerian-aplasia-and-hyperandrogenism.pdf` [title, 0 topics, 4 pages]
+- **N-acetylglutamate synthase deficiency** `medlineplus.gov/download/genetics/condition/n-acetylglutamate-synthase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Naegeli-Franceschetti-Jadassohn syndrome/dermatopathia pigmentosa reticularis** `medlineplus.gov/download/genetics/condition/naegeli-franceschetti-jadassohn-syndrome-dermatopathia-pigmentosa-reticularis.pdf` [title, 0 topics, 4 pages]
+- **NAGA gene** `medlineplus.gov/download/genetics/gene/naga.pdf` [title, 0 topics, 3 pages]
+- **Nager syndrome** `medlineplus.gov/download/genetics/condition/nager-syndrome.pdf` [title, 0 topics, 4 pages]
+- **NAGLU gene** `medlineplus.gov/download/genetics/gene/naglu.pdf` [title, 0 topics, 3 pages]
+- **NAGS gene** `medlineplus.gov/download/genetics/gene/nags.pdf` [title, 0 topics, 4 pages]
+- **Nail-patella syndrome** `medlineplus.gov/download/genetics/condition/nail-patella-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Nakajo-Nishimura syndrome** `medlineplus.gov/download/genetics/condition/nakajo-nishimura-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Narcolepsy** `medlineplus.gov/download/genetics/condition/narcolepsy.pdf` [title, 0 topics, 6 pages]
+- **NBEAL2 gene** `medlineplus.gov/download/genetics/gene/nbeal2.pdf` [title, 0 topics, 3 pages]
+- **NBN gene** `medlineplus.gov/download/genetics/gene/nbn.pdf` [title, 0 topics, 5 pages]
+- **NCF1 gene** `medlineplus.gov/download/genetics/gene/ncf1.pdf` [title, 0 topics, 4 pages]
+- **NCF2 gene** `medlineplus.gov/download/genetics/gene/ncf2.pdf` [title, 0 topics, 4 pages]
+- **NCF4 gene** `medlineplus.gov/download/genetics/gene/ncf4.pdf` [title, 0 topics, 3 pages]
+- **NCSTN gene** `medlineplus.gov/download/genetics/gene/ncstn.pdf` [title, 0 topics, 3 pages]
+- **NDP gene** `medlineplus.gov/download/genetics/gene/ndp.pdf` [title, 0 topics, 4 pages]
+- **Nearsightedness** `medlineplus.gov/download/genetics/condition/nearsightedness.pdf` [title, 0 topics, 7 pages]
+- **NEB gene** `medlineplus.gov/download/genetics/gene/neb.pdf` [title, 0 topics, 2 pages]
+- **Nemaline myopathy** `medlineplus.gov/download/genetics/condition/nemaline-myopathy.pdf` [title, 0 topics, 5 pages]
+- **Nephronophthisis** `medlineplus.gov/download/genetics/condition/nephronophthisis.pdf` [title, 0 topics, 5 pages]
+- **Netherton syndrome** `medlineplus.gov/download/genetics/condition/netherton-syndrome.pdf` [title, 0 topics, 4 pages]
+- **NEU1 gene** `medlineplus.gov/download/genetics/gene/neu1.pdf` [title, 0 topics, 3 pages]
+- **Neuroblastoma** `medlineplus.gov/download/genetics/condition/neuroblastoma.pdf` [title, 0 topics, 5 pages]
+- **Neurodevelopmental disorder with or without anomalies of the brain, eye, or heart** `medlineplus.gov/download/genetics/condition/neurodevelopmental-disorder-with-or-without-anomalies-of-the-brain-eye-or-heart.pdf` [title, 0 topics, 4 pages]
+- **Neuroferritinopathy** `medlineplus.gov/download/genetics/condition/neuroferritinopathy.pdf` [title, 0 topics, 4 pages]
+- **Neurofibromatosis type 1** `medlineplus.gov/download/genetics/condition/neurofibromatosis-type-1.pdf` [title, 0 topics, 4 pages]
+- **Neurofibromatosis type 2** `medlineplus.gov/download/genetics/condition/neurofibromatosis-type-2.pdf` [title, 0 topics, 4 pages]
+- **Neuromyelitis optica** `medlineplus.gov/download/genetics/condition/neuromyelitis-optica.pdf` [title, 0 topics, 4 pages]
+- **Neuropathy, ataxia, and retinitis pigmentosa** `medlineplus.gov/download/genetics/condition/neuropathy-ataxia-and-retinitis-pigmentosa.pdf` [title, 0 topics, 4 pages]
+- **Neutral lipid storage disease with myopathy** `medlineplus.gov/download/genetics/condition/neutral-lipid-storage-disease-with-myopathy.pdf` [title, 0 topics, 3 pages]
+- **NF1 gene** `medlineplus.gov/download/genetics/gene/nf1.pdf` [title, 0 topics, 4 pages]
+- **NF2 gene** `medlineplus.gov/download/genetics/gene/nf2.pdf` [title, 0 topics, 4 pages]
+- **NFKBIA gene** `medlineplus.gov/download/genetics/gene/nfkbia.pdf` [title, 0 topics, 3 pages]
+- **NFU1 gene** `medlineplus.gov/download/genetics/gene/nfu1.pdf` [title, 0 topics, 4 pages]
+- **NGF gene** `medlineplus.gov/download/genetics/gene/ngf.pdf` [title, 0 topics, 3 pages]
+- **NGLY1 gene** `medlineplus.gov/download/genetics/gene/ngly1.pdf` [title, 0 topics, 3 pages]
+- **NGLY1-congenital disorder of deglycosylation** `medlineplus.gov/download/genetics/condition/ngly1-congenital-disorder-of-deglycosylation.pdf` [title, 0 topics, 3 pages]
+- **NHLRC1 gene** `medlineplus.gov/download/genetics/gene/nhlrc1.pdf` [title, 0 topics, 4 pages]
+- **Nicolaides-Baraitser syndrome** `medlineplus.gov/download/genetics/condition/nicolaides-baraitser-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Niemann-Pick disease** `medlineplus.gov/download/genetics/condition/niemann-pick-disease.pdf` [title, 0 topics, 6 pages]
+- **Nijmegen breakage syndrome** `medlineplus.gov/download/genetics/condition/nijmegen-breakage-syndrome.pdf` [title, 0 topics, 4 pages]
+- **NIPBL gene** `medlineplus.gov/download/genetics/gene/nipbl.pdf` [title, 0 topics, 4 pages]
+- **NKX2-1 gene** `medlineplus.gov/download/genetics/gene/nkx2-1.pdf` [title, 0 topics, 4 pages]
+- **NLRP1 gene** `medlineplus.gov/download/genetics/gene/nlrp1.pdf` [title, 0 topics, 4 pages]
+- **NLRP12 gene** `medlineplus.gov/download/genetics/gene/nlrp12.pdf` [title, 0 topics, 3 pages]
+- **NLRP3 gene** `medlineplus.gov/download/genetics/gene/nlrp3.pdf` [title, 0 topics, 4 pages]
+- **NLRP7 gene** `medlineplus.gov/download/genetics/gene/nlrp7.pdf` [title, 0 topics, 4 pages]
+- **NNT gene** `medlineplus.gov/download/genetics/gene/nnt.pdf` [title, 0 topics, 3 pages]
+- **NOD2 gene** `medlineplus.gov/download/genetics/gene/nod2.pdf` [title, 0 topics, 5 pages]
+- **NOG gene** `medlineplus.gov/download/genetics/gene/nog.pdf` [title, 0 topics, 5 pages]
+- **Non-alcoholic fatty liver disease** `medlineplus.gov/download/genetics/condition/non-alcoholic-fatty-liver-disease.pdf` [title, 0 topics, 5 pages]
+- **Nonbullous congenital ichthyosiform erythroderma** `medlineplus.gov/download/genetics/condition/nonbullous-congenital-ichthyosiform-erythroderma.pdf` [title, 0 topics, 5 pages]
+- **Nonketotic hyperglycinemia** `medlineplus.gov/download/genetics/condition/nonketotic-hyperglycinemia.pdf` [title, 0 topics, 5 pages]
+- **Nonsyndromic aplasia cutis congenita** `medlineplus.gov/download/genetics/condition/nonsyndromic-aplasia-cutis-congenita.pdf` [title, 0 topics, 3 pages]
+- **Nonsyndromic congenital nail disorder 10** `medlineplus.gov/download/genetics/condition/nonsyndromic-congenital-nail-disorder-10.pdf` [title, 0 topics, 3 pages]
+- **Nonsyndromic hearing loss** `medlineplus.gov/download/genetics/condition/nonsyndromic-hearing-loss.pdf` [title, 0 topics, 10 pages]
+- **Nonsyndromic holoprosencephaly** `medlineplus.gov/download/genetics/condition/nonsyndromic-holoprosencephaly.pdf` [title, 0 topics, 5 pages]
+- **Nonsyndromic paraganglioma** `medlineplus.gov/download/genetics/condition/nonsyndromic-paraganglioma.pdf` [title, 0 topics, 5 pages]
+- **Noonan syndrome** `medlineplus.gov/download/genetics/condition/noonan-syndrome.pdf` [title, 0 topics, 7 pages]
+- **Noonan syndrome with multiple lentigines** `medlineplus.gov/download/genetics/condition/noonan-syndrome-with-multiple-lentigines.pdf` [title, 0 topics, 5 pages]
+- **NOP56 gene** `medlineplus.gov/download/genetics/gene/nop56.pdf` [title, 0 topics, 3 pages]
+- **Norrie disease** `medlineplus.gov/download/genetics/condition/norrie-disease.pdf` [title, 0 topics, 4 pages]
+- **North American Indian childhood cirrhosis** `medlineplus.gov/download/genetics/condition/north-american-indian-childhood-cirrhosis.pdf` [title, 0 topics, 3 pages]
+- **NOTCH1 gene** `medlineplus.gov/download/genetics/gene/notch1.pdf` [title, 0 topics, 5 pages]
+- **NOTCH2 gene** `medlineplus.gov/download/genetics/gene/notch2.pdf` [title, 0 topics, 4 pages]
+- **NOTCH3 gene** `medlineplus.gov/download/genetics/gene/notch3.pdf` [title, 0 topics, 4 pages]
+- **NPC1 gene** `medlineplus.gov/download/genetics/gene/npc1.pdf` [title, 0 topics, 3 pages]
+- **NPC2 gene** `medlineplus.gov/download/genetics/gene/npc2.pdf` [title, 0 topics, 3 pages]
+- **NPHP1 gene** `medlineplus.gov/download/genetics/gene/nphp1.pdf` [title, 0 topics, 4 pages]
+- **NPHS1 gene** `medlineplus.gov/download/genetics/gene/nphs1.pdf` [title, 0 topics, 3 pages]
+- **NPHS2 gene** `medlineplus.gov/download/genetics/gene/nphs2.pdf` [title, 0 topics, 3 pages]
+- **NPM1 gene** `medlineplus.gov/download/genetics/gene/npm1.pdf` [title, 0 topics, 4 pages]
+- **NPRL2 gene** `medlineplus.gov/download/genetics/gene/nprl2.pdf` [title, 0 topics, 3 pages]
+- **NPRL3 gene** `medlineplus.gov/download/genetics/gene/nprl3.pdf` [title, 0 topics, 3 pages]
+- **NR0B1 gene** `medlineplus.gov/download/genetics/gene/nr0b1.pdf` [title, 0 topics, 4 pages]
+- **NR3C2 gene** `medlineplus.gov/download/genetics/gene/nr3c2.pdf` [title, 0 topics, 4 pages]
+- **NR5A1 gene** `medlineplus.gov/download/genetics/gene/nr5a1.pdf` [title, 0 topics, 4 pages]
+- **NRAS gene** `medlineplus.gov/download/genetics/gene/nras.pdf` [title, 0 topics, 4 pages]
+- **NSD1 gene** `medlineplus.gov/download/genetics/gene/nsd1.pdf` [title, 0 topics, 4 pages]
+- **NSD2 gene** `medlineplus.gov/download/genetics/gene/nsd2.pdf` [title, 0 topics, 4 pages]
+- **NSDHL gene** `medlineplus.gov/download/genetics/gene/nsdhl.pdf` [title, 0 topics, 3 pages]
+- **NTRK1 gene** `medlineplus.gov/download/genetics/gene/ntrk1.pdf` [title, 0 topics, 3 pages]
+- **NYX gene** `medlineplus.gov/download/genetics/gene/nyx.pdf` [title, 0 topics, 4 pages]
+- **OAT gene** `medlineplus.gov/download/genetics/gene/oat.pdf` [title, 0 topics, 3 pages]
+- **Obsessive-compulsive disorder** `medlineplus.gov/download/genetics/condition/obsessive-compulsive-disorder.pdf` [title, 0 topics, 4 pages]
+- **OBSL1 gene** `medlineplus.gov/download/genetics/gene/obsl1.pdf` [title, 0 topics, 3 pages]
+- **Obstructive sleep apnea** `medlineplus.gov/download/genetics/condition/obstructive-sleep-apnea.pdf` [title, 0 topics, 4 pages]
+- **OCA2 gene** `medlineplus.gov/download/genetics/gene/oca2.pdf` [title, 0 topics, 5 pages]
+- **Ochoa syndrome** `medlineplus.gov/download/genetics/condition/ochoa-syndrome.pdf` [title, 0 topics, 4 pages]
+- **OCRL gene** `medlineplus.gov/download/genetics/gene/ocrl.pdf` [title, 0 topics, 5 pages]
+- **Ocular albinism** `medlineplus.gov/download/genetics/condition/ocular-albinism.pdf` [title, 0 topics, 4 pages]
+- **Oculocutaneous albinism** `medlineplus.gov/download/genetics/condition/oculocutaneous-albinism.pdf` [title, 0 topics, 5 pages]
+- **Oculodentodigital dysplasia** `medlineplus.gov/download/genetics/condition/oculodentodigital-dysplasia.pdf` [title, 0 topics, 4 pages]
+- **Oculofaciocardiodental syndrome** `medlineplus.gov/download/genetics/condition/oculofaciocardiodental-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Oculopharyngeal muscular dystrophy** `medlineplus.gov/download/genetics/condition/oculopharyngeal-muscular-dystrophy.pdf` [title, 0 topics, 4 pages]
+- **OFD1 gene** `medlineplus.gov/download/genetics/gene/ofd1.pdf` [title, 0 topics, 5 pages]
+- **Ohdo syndrome, Maat-Kievit-Brunner type** `medlineplus.gov/download/genetics/condition/ohdo-syndrome-maat-kievit-brunner-type.pdf` [title, 0 topics, 3 pages]
+- **Ohdo syndrome, Say-Barber-Biesecker-Young-Simpson variant** `medlineplus.gov/download/genetics/condition/ohdo-syndrome-say-barber-biesecker-young-simpson-variant.pdf` [title, 0 topics, 4 pages]
+- **Ollier disease** `medlineplus.gov/download/genetics/condition/ollier-disease.pdf` [title, 0 topics, 4 pages]
+- **Omenn syndrome** `medlineplus.gov/download/genetics/condition/omenn-syndrome.pdf` [title, 0 topics, 4 pages]
+- **OPA1 gene** `medlineplus.gov/download/genetics/gene/opa1.pdf` [title, 0 topics, 5 pages]
+- **OPA3 gene** `medlineplus.gov/download/genetics/gene/opa3.pdf` [title, 0 topics, 4 pages]
+- **Ophthalmo-acromelic syndrome** `medlineplus.gov/download/genetics/condition/ophthalmo-acromelic-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Opioid addiction** `medlineplus.gov/download/genetics/condition/opioid-addiction.pdf` [title, 0 topics, 5 pages]
+- **Opitz G/BBB syndrome** `medlineplus.gov/download/genetics/condition/opitz-g-bbb-syndrome.pdf` [title, 0 topics, 6 pages]
+- **OPN1LW gene** `medlineplus.gov/download/genetics/gene/opn1lw.pdf` [title, 0 topics, 4 pages]
+- **OPN1MW gene** `medlineplus.gov/download/genetics/gene/opn1mw.pdf` [title, 0 topics, 4 pages]
+- **OPN1SW gene** `medlineplus.gov/download/genetics/gene/opn1sw.pdf` [title, 0 topics, 3 pages]
+- **OPRM1 gene** `medlineplus.gov/download/genetics/gene/oprm1.pdf` [title, 0 topics, 5 pages]
+- **Optic atrophy type 1** `medlineplus.gov/download/genetics/condition/optic-atrophy-type-1.pdf` [title, 0 topics, 4 pages]
+- **Oral-facial-digital syndrome** `medlineplus.gov/download/genetics/condition/oral-facial-digital-syndrome.pdf` [title, 0 topics, 5 pages]
+- **ORC1 gene** `medlineplus.gov/download/genetics/gene/orc1.pdf` [title, 0 topics, 4 pages]
+- **ORC4 gene** `medlineplus.gov/download/genetics/gene/orc4.pdf` [title, 0 topics, 3 pages]
+- **ORC6 gene** `medlineplus.gov/download/genetics/gene/orc6.pdf` [title, 0 topics, 3 pages]
+- **Ornithine transcarbamylase deficiency** `medlineplus.gov/download/genetics/condition/ornithine-transcarbamylase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Ornithine translocase deficiency** `medlineplus.gov/download/genetics/condition/ornithine-translocase-deficiency.pdf` [title, 0 topics, 5 pages]
+- **Orthostatic hypotension** `medlineplus.gov/download/genetics/condition/orthostatic-hypotension.pdf` [title, 0 topics, 4 pages]
+- **OSMR gene** `medlineplus.gov/download/genetics/gene/osmr.pdf` [title, 0 topics, 3 pages]
+- **Osteoarthritis** `medlineplus.gov/download/genetics/condition/osteoarthritis.pdf` [title, 0 topics, 5 pages]
+- **Osteogenesis imperfecta** `medlineplus.gov/download/genetics/condition/osteogenesis-imperfecta.pdf` [title, 0 topics, 6 pages]
+- **Osteoglophonic dysplasia** `medlineplus.gov/download/genetics/condition/osteoglophonic-dysplasia.pdf` [title, 0 topics, 5 pages]
+- **Osteopetrosis** `medlineplus.gov/download/genetics/condition/osteopetrosis.pdf` [title, 0 topics, 6 pages]
+- **Osteoporosis-pseudoglioma syndrome** `medlineplus.gov/download/genetics/condition/osteoporosis-pseudoglioma-syndrome.pdf` [title, 0 topics, 4 pages]
+- **OTC gene** `medlineplus.gov/download/genetics/gene/otc.pdf` [title, 0 topics, 3 pages]
+- **Otopalatodigital syndrome type 1** `medlineplus.gov/download/genetics/condition/otopalatodigital-syndrome-type-1.pdf` [title, 0 topics, 4 pages]
+- **Otopalatodigital syndrome type 2** `medlineplus.gov/download/genetics/condition/otopalatodigital-syndrome-type-2.pdf` [title, 0 topics, 4 pages]
+- **Otospondylomegaepiphyseal dysplasia** `medlineplus.gov/download/genetics/condition/otospondylomegaepiphyseal-dysplasia.pdf` [title, 0 topics, 3 pages]
+- **OTULIN gene** `medlineplus.gov/download/genetics/gene/otulin.pdf` [title, 0 topics, 3 pages]
+- **Otulipenia** `medlineplus.gov/download/genetics/condition/otulipenia.pdf` [title, 0 topics, 3 pages]
+- **OTX2 gene** `medlineplus.gov/download/genetics/gene/otx2.pdf` [title, 0 topics, 3 pages]
+- **Ovarian cancer** `medlineplus.gov/download/genetics/condition/ovarian-cancer.pdf` [title, 0 topics, 6 pages]
+- **OXCT1 gene** `medlineplus.gov/download/genetics/gene/oxct1.pdf` [title, 0 topics, 3 pages]
+- **PABPN1 gene** `medlineplus.gov/download/genetics/gene/pabpn1.pdf` [title, 0 topics, 3 pages]
+- **Pachyonychia congenita** `medlineplus.gov/download/genetics/condition/pachyonychia-congenita.pdf` [title, 0 topics, 5 pages]
+- **PACS1 gene** `medlineplus.gov/download/genetics/gene/pacs1.pdf` [title, 0 topics, 3 pages]
+- **PACS1 syndrome** `medlineplus.gov/download/genetics/condition/pacs1-syndrome.pdf` [title, 0 topics, 5 pages]
+- **PADI3 gene** `medlineplus.gov/download/genetics/gene/padi3.pdf` [title, 0 topics, 3 pages]
+- **PAFAH1B1 gene** `medlineplus.gov/download/genetics/gene/pafah1b1.pdf` [title, 0 topics, 4 pages]
+- **Paget disease of bone** `medlineplus.gov/download/genetics/condition/paget-disease-of-bone.pdf` [title, 0 topics, 5 pages]
+- **PAH gene** `medlineplus.gov/download/genetics/gene/pah.pdf` [title, 0 topics, 3 pages]
+- **Pallister-Hall syndrome** `medlineplus.gov/download/genetics/condition/pallister-hall-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Pallister-Killian mosaic syndrome** `medlineplus.gov/download/genetics/condition/pallister-killian-mosaic-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Palmoplantar keratoderma with deafness** `medlineplus.gov/download/genetics/condition/palmoplantar-keratoderma-with-deafness.pdf` [title, 0 topics, 5 pages]
+- **PANK2 gene** `medlineplus.gov/download/genetics/gene/pank2.pdf` [title, 0 topics, 4 pages]
+- **Pantothenate kinase-associated neurodegeneration** `medlineplus.gov/download/genetics/condition/pantothenate-kinase-associated-neurodegeneration.pdf` [title, 0 topics, 4 pages]
+- **Paramyotonia congenita** `medlineplus.gov/download/genetics/condition/paramyotonia-congenita.pdf` [title, 0 topics, 3 pages]
+- **Parathyroid cancer** `medlineplus.gov/download/genetics/condition/parathyroid-cancer.pdf` [title, 0 topics, 5 pages]
+- **PARK7 gene** `medlineplus.gov/download/genetics/gene/park7.pdf` [title, 0 topics, 4 pages]
+- **Parkes Weber syndrome** `medlineplus.gov/download/genetics/condition/parkes-weber-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Parkinson&#x27;s disease** `medlineplus.gov/download/genetics/condition/parkinsons-disease.pdf` [title, 0 topics, 8 pages]
+- **Paroxysmal extreme pain disorder** `medlineplus.gov/download/genetics/condition/paroxysmal-extreme-pain-disorder.pdf` [title, 0 topics, 3 pages]
+- **Paroxysmal nocturnal hemoglobinuria** `medlineplus.gov/download/genetics/condition/paroxysmal-nocturnal-hemoglobinuria.pdf` [title, 0 topics, 6 pages]
+- **Partington syndrome** `medlineplus.gov/download/genetics/condition/partington-syndrome.pdf` [title, 0 topics, 4 pages]
+- **PAX2 gene** `medlineplus.gov/download/genetics/gene/pax2.pdf` [title, 0 topics, 4 pages]
+- **PAX3 gene** `medlineplus.gov/download/genetics/gene/pax3.pdf` [title, 0 topics, 4 pages]
+- **PAX6 gene** `medlineplus.gov/download/genetics/gene/pax6.pdf` [title, 0 topics, 5 pages]
+- **PAX8 gene** `medlineplus.gov/download/genetics/gene/pax8.pdf` [title, 0 topics, 4 pages]
+- **PC gene** `medlineplus.gov/download/genetics/gene/pc.pdf` [title, 0 topics, 3 pages]
+- **PCBD1 gene** `medlineplus.gov/download/genetics/gene/pcbd1.pdf` [title, 0 topics, 3 pages]
+- **PCCA gene** `medlineplus.gov/download/genetics/gene/pcca.pdf` [title, 0 topics, 3 pages]
+- **PCCB gene** `medlineplus.gov/download/genetics/gene/pccb.pdf` [title, 0 topics, 3 pages]
+- **PCNT gene** `medlineplus.gov/download/genetics/gene/pcnt.pdf` [title, 0 topics, 3 pages]
+- **PCSK9 gene** `medlineplus.gov/download/genetics/gene/pcsk9.pdf` [title, 0 topics, 5 pages]
+- **PDCD10 gene** `medlineplus.gov/download/genetics/gene/pdcd10.pdf` [title, 0 topics, 3 pages]
+- **PDE6B gene** `medlineplus.gov/download/genetics/gene/pde6b.pdf` [title, 0 topics, 3 pages]
+- **PDE6C gene** `medlineplus.gov/download/genetics/gene/pde6c.pdf` [title, 0 topics, 3 pages]
+- **PDE6H gene** `medlineplus.gov/download/genetics/gene/pde6h.pdf` [title, 0 topics, 3 pages]
+- **PDGFB gene** `medlineplus.gov/download/genetics/gene/pdgfb.pdf` [title, 0 topics, 4 pages]
+- **PDGFRA gene** `medlineplus.gov/download/genetics/gene/pdgfra.pdf` [title, 0 topics, 4 pages]
+- **PDGFRA-associated chronic eosinophilic leukemia** `medlineplus.gov/download/genetics/condition/pdgfra-associated-chronic-eosinophilic-leukemia.pdf` [title, 0 topics, 5 pages]
+- **PDGFRB gene** `medlineplus.gov/download/genetics/gene/pdgfrb.pdf` [title, 0 topics, 4 pages]
+- **PDGFRB-associated chronic eosinophilic leukemia** `medlineplus.gov/download/genetics/condition/pdgfrb-associated-chronic-eosinophilic-leukemia.pdf` [title, 0 topics, 4 pages]
+- **PDHA1 gene** `medlineplus.gov/download/genetics/gene/pdha1.pdf` [title, 0 topics, 4 pages]
+- **PDHB gene** `medlineplus.gov/download/genetics/gene/pdhb.pdf` [title, 0 topics, 3 pages]
+- **PDHX gene** `medlineplus.gov/download/genetics/gene/pdhx.pdf` [title, 0 topics, 3 pages]
+- **PDP1 gene** `medlineplus.gov/download/genetics/gene/pdp1.pdf` [title, 0 topics, 3 pages]
+- **Pearson syndrome** `medlineplus.gov/download/genetics/condition/pearson-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Peeling skin syndrome 2** `medlineplus.gov/download/genetics/condition/peeling-skin-syndrome-2.pdf` [title, 0 topics, 3 pages]
+- **Pelizaeus-Merzbacher disease** `medlineplus.gov/download/genetics/condition/pelizaeus-merzbacher-disease.pdf` [title, 0 topics, 4 pages]
+- **Pelizaeus-Merzbacher-like disease type 1** `medlineplus.gov/download/genetics/condition/pelizaeus-merzbacher-like-disease-type-1.pdf` [title, 0 topics, 4 pages]
+- **Pendred syndrome** `medlineplus.gov/download/genetics/condition/pendred-syndrome.pdf` [title, 0 topics, 4 pages]
+- **PEPD gene** `medlineplus.gov/download/genetics/gene/pepd.pdf` [title, 0 topics, 4 pages]
+- **Periventricular heterotopia** `medlineplus.gov/download/genetics/condition/periventricular-heterotopia.pdf` [title, 0 topics, 5 pages]
+- **Permanent neonatal diabetes mellitus** `medlineplus.gov/download/genetics/condition/permanent-neonatal-diabetes-mellitus.pdf` [title, 0 topics, 5 pages]
+- **Peroxisomal acyl-CoA oxidase deficiency** `medlineplus.gov/download/genetics/condition/peroxisomal-acyl-coa-oxidase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Perrault syndrome** `medlineplus.gov/download/genetics/condition/perrault-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Perry syndrome** `medlineplus.gov/download/genetics/condition/perry-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Persistent Müllerian duct syndrome** `medlineplus.gov/download/genetics/condition/persistent-mullerian-duct-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Peters anomaly** `medlineplus.gov/download/genetics/condition/peters-anomaly.pdf` [title, 0 topics, 4 pages]
+- **Peters plus syndrome** `medlineplus.gov/download/genetics/condition/peters-plus-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Peutz-Jeghers syndrome** `medlineplus.gov/download/genetics/condition/peutz-jeghers-syndrome.pdf` [title, 0 topics, 4 pages]
+- **PEX1 gene** `medlineplus.gov/download/genetics/gene/pex1.pdf` [title, 0 topics, 3 pages]
+- **PEX7 gene** `medlineplus.gov/download/genetics/gene/pex7.pdf` [title, 0 topics, 4 pages]
+- **Pfeiffer syndrome** `medlineplus.gov/download/genetics/condition/pfeiffer-syndrome.pdf` [title, 0 topics, 4 pages]
+- **PFKM gene** `medlineplus.gov/download/genetics/gene/pfkm.pdf` [title, 0 topics, 3 pages]
+- **PGAM2 gene** `medlineplus.gov/download/genetics/gene/pgam2.pdf` [title, 0 topics, 3 pages]
+- **PGAP2 gene** `medlineplus.gov/download/genetics/gene/pgap2.pdf` [title, 0 topics, 3 pages]
+- **PGK1 gene** `medlineplus.gov/download/genetics/gene/pgk1.pdf` [title, 0 topics, 3 pages]
+- **PGM3 gene** `medlineplus.gov/download/genetics/gene/pgm3.pdf` [title, 0 topics, 3 pages]
+- **PGM3-congenital disorder of glycosylation** `medlineplus.gov/download/genetics/condition/pgm3-congenital-disorder-of-glycosylation.pdf` [title, 0 topics, 4 pages]
+- **Phenylketonuria** `medlineplus.gov/download/genetics/condition/phenylketonuria.pdf` [title, 0 topics, 5 pages]
+- **PHEX gene** `medlineplus.gov/download/genetics/gene/phex.pdf` [title, 0 topics, 3 pages]
+- **PHF21A gene** `medlineplus.gov/download/genetics/gene/phf21a.pdf` [title, 0 topics, 3 pages]
+- **PHF8 gene** `medlineplus.gov/download/genetics/gene/phf8.pdf` [title, 0 topics, 3 pages]
+- **PHGDH gene** `medlineplus.gov/download/genetics/gene/phgdh.pdf` [title, 0 topics, 3 pages]
+- **PHKA1 gene** `medlineplus.gov/download/genetics/gene/phka1.pdf` [title, 0 topics, 3 pages]
+- **PHKA2 gene** `medlineplus.gov/download/genetics/gene/phka2.pdf` [title, 0 topics, 3 pages]
+- **PHKB gene** `medlineplus.gov/download/genetics/gene/phkb.pdf` [title, 0 topics, 3 pages]
+- **PHKG2 gene** `medlineplus.gov/download/genetics/gene/phkg2.pdf` [title, 0 topics, 3 pages]
+- **Phosphoglycerate dehydrogenase deficiency** `medlineplus.gov/download/genetics/condition/phosphoglycerate-dehydrogenase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Phosphoglycerate kinase deficiency** `medlineplus.gov/download/genetics/condition/phosphoglycerate-kinase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Phosphoglycerate mutase deficiency** `medlineplus.gov/download/genetics/condition/phosphoglycerate-mutase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Phosphoribosylpyrophosphate synthetase superactivity** `medlineplus.gov/download/genetics/condition/phosphoribosylpyrophosphate-synthetase-superactivity.pdf` [title, 0 topics, 4 pages]
+- **PHOX2A gene** `medlineplus.gov/download/genetics/gene/phox2a.pdf` [title, 0 topics, 3 pages]
+- **PHOX2B gene** `medlineplus.gov/download/genetics/gene/phox2b.pdf` [title, 0 topics, 4 pages]
+- **PHYH gene** `medlineplus.gov/download/genetics/gene/phyh.pdf` [title, 0 topics, 3 pages]
+- **Piebaldism** `medlineplus.gov/download/genetics/condition/piebaldism.pdf` [title, 0 topics, 4 pages]
+- **PIGA gene** `medlineplus.gov/download/genetics/gene/piga.pdf` [title, 0 topics, 4 pages]
+- **PIGO gene** `medlineplus.gov/download/genetics/gene/pigo.pdf` [title, 0 topics, 3 pages]
+- **PIGT gene** `medlineplus.gov/download/genetics/gene/pigt.pdf` [title, 0 topics, 3 pages]
+- **PIGV gene** `medlineplus.gov/download/genetics/gene/pigv.pdf` [title, 0 topics, 3 pages]
+- **PIK3CA gene** `medlineplus.gov/download/genetics/gene/pik3ca.pdf` [title, 0 topics, 7 pages]
+- **PIK3CD gene** `medlineplus.gov/download/genetics/gene/pik3cd.pdf` [title, 0 topics, 4 pages]
+- **PIK3R1 gene** `medlineplus.gov/download/genetics/gene/pik3r1.pdf` [title, 0 topics, 5 pages]
+- **PIK3R2 gene** `medlineplus.gov/download/genetics/gene/pik3r2.pdf` [title, 0 topics, 4 pages]
+- **Pilomatricoma** `medlineplus.gov/download/genetics/condition/pilomatricoma.pdf` [title, 0 topics, 4 pages]
+- **PINK1 gene** `medlineplus.gov/download/genetics/gene/pink1.pdf` [title, 0 topics, 4 pages]
+- **Pitt-Hopkins syndrome** `medlineplus.gov/download/genetics/condition/pitt-hopkins-syndrome.pdf` [title, 0 topics, 4 pages]
+- **PITX1 gene** `medlineplus.gov/download/genetics/gene/pitx1.pdf` [title, 0 topics, 4 pages]
+- **PITX2 gene** `medlineplus.gov/download/genetics/gene/pitx2.pdf` [title, 0 topics, 4 pages]
+- **PKD1 gene** `medlineplus.gov/download/genetics/gene/pkd1.pdf` [title, 0 topics, 4 pages]
+- **PKD2 gene** `medlineplus.gov/download/genetics/gene/pkd2.pdf` [title, 0 topics, 3 pages]
+- **PKHD1 gene** `medlineplus.gov/download/genetics/gene/pkhd1.pdf` [title, 0 topics, 4 pages]
+- **PKLR gene** `medlineplus.gov/download/genetics/gene/pklr.pdf` [title, 0 topics, 4 pages]
+- **PKP2 gene** `medlineplus.gov/download/genetics/gene/pkp2.pdf` [title, 0 topics, 3 pages]
+- **PLA2G6 gene** `medlineplus.gov/download/genetics/gene/pla2g6.pdf` [title, 0 topics, 4 pages]
+- **PLAGL1 gene** `medlineplus.gov/download/genetics/gene/plagl1.pdf` [title, 0 topics, 4 pages]
+- **Platyspondylic dysplasia, Torrance type** `medlineplus.gov/download/genetics/condition/platyspondylic-dysplasia-torrance-type.pdf` [title, 0 topics, 3 pages]
+- **PLCB4 gene** `medlineplus.gov/download/genetics/gene/plcb4.pdf` [title, 0 topics, 3 pages]
+- **PLCG2 gene** `medlineplus.gov/download/genetics/gene/plcg2.pdf` [title, 0 topics, 4 pages]
+- **PLCG2-associated antibody deficiency and immune dysregulation** `medlineplus.gov/download/genetics/condition/plcg2-associated-antibody-deficiency-and-immune-dysregulation.pdf` [title, 0 topics, 4 pages]
+- **PLEC gene** `medlineplus.gov/download/genetics/gene/plec.pdf` [title, 0 topics, 4 pages]
+- **PLG gene** `medlineplus.gov/download/genetics/gene/plg.pdf` [title, 0 topics, 3 pages]
+- **PLOD1 gene** `medlineplus.gov/download/genetics/gene/plod1.pdf` [title, 0 topics, 4 pages]
+- **PLP1 gene** `medlineplus.gov/download/genetics/gene/plp1.pdf` [title, 0 topics, 3 pages]
+- **PML gene** `medlineplus.gov/download/genetics/gene/pml.pdf` [title, 0 topics, 3 pages]
+- **PMM2 gene** `medlineplus.gov/download/genetics/gene/pmm2.pdf` [title, 0 topics, 3 pages]
+- **PMM2-congenital disorder of glycosylation** `medlineplus.gov/download/genetics/condition/pmm2-congenital-disorder-of-glycosylation.pdf` [title, 0 topics, 4 pages]
+- **PMP22 gene** `medlineplus.gov/download/genetics/gene/pmp22.pdf` [title, 0 topics, 5 pages]
+- **PMS2 gene** `medlineplus.gov/download/genetics/gene/pms2.pdf` [title, 0 topics, 5 pages]
+- **PNKD gene** `medlineplus.gov/download/genetics/gene/pnkd.pdf` [title, 0 topics, 4 pages]
+- **PNKP gene** `medlineplus.gov/download/genetics/gene/pnkp.pdf` [title, 0 topics, 4 pages]
+- **PNP gene** `medlineplus.gov/download/genetics/gene/pnp.pdf` [title, 0 topics, 3 pages]
+- **PNPLA2 gene** `medlineplus.gov/download/genetics/gene/pnpla2.pdf` [title, 0 topics, 3 pages]
+- **PNPLA3 gene** `medlineplus.gov/download/genetics/gene/pnpla3.pdf` [title, 0 topics, 4 pages]
+- **PNPLA6 gene** `medlineplus.gov/download/genetics/gene/pnpla6.pdf` [title, 0 topics, 4 pages]
+- **PNPO gene** `medlineplus.gov/download/genetics/gene/pnpo.pdf` [title, 0 topics, 3 pages]
+- **POFUT1 gene** `medlineplus.gov/download/genetics/gene/pofut1.pdf` [title, 0 topics, 3 pages]
+- **POGLUT1 gene** `medlineplus.gov/download/genetics/gene/poglut1.pdf` [title, 0 topics, 4 pages]
+- **POGZ gene** `medlineplus.gov/download/genetics/gene/pogz.pdf` [title, 0 topics, 4 pages]
+- **Poikiloderma with neutropenia** `medlineplus.gov/download/genetics/condition/poikiloderma-with-neutropenia.pdf` [title, 0 topics, 5 pages]
+- **Pol III-related leukodystrophy** `medlineplus.gov/download/genetics/condition/pol-iii-related-leukodystrophy.pdf` [title, 0 topics, 6 pages]
+- **Poland syndrome** `medlineplus.gov/download/genetics/condition/poland-syndrome.pdf` [title, 0 topics, 4 pages]
+- **POLG gene** `medlineplus.gov/download/genetics/gene/polg.pdf` [title, 0 topics, 6 pages]
+- **POLH gene** `medlineplus.gov/download/genetics/gene/polh.pdf` [title, 0 topics, 4 pages]
+- **POLR1C gene** `medlineplus.gov/download/genetics/gene/polr1c.pdf` [title, 0 topics, 3 pages]
+- **POLR1D gene** `medlineplus.gov/download/genetics/gene/polr1d.pdf` [title, 0 topics, 3 pages]
+- **POLR3A gene** `medlineplus.gov/download/genetics/gene/polr3a.pdf` [title, 0 topics, 5 pages]
+- **POLR3B gene** `medlineplus.gov/download/genetics/gene/polr3b.pdf` [title, 0 topics, 3 pages]
+- **Polycystic kidney disease** `medlineplus.gov/download/genetics/condition/polycystic-kidney-disease.pdf` [title, 0 topics, 5 pages]
+- **Polycystic lipomembranous osteodysplasia with sclerosing leukoencephalopathy** `medlineplus.gov/download/genetics/condition/polycystic-lipomembranous-osteodysplasia-with-sclerosing-leukoencephalopathy.pdf` [title, 0 topics, 4 pages]
+- **Polycystic ovary syndrome** `medlineplus.gov/download/genetics/condition/polycystic-ovary-syndrome.pdf` [headings, 7 topics, 5 pages]
+  - Associationof Clinical Endocrinologists, American College Of; Endocrinology, And Androgenexcess And Pcos Society Disease; State Clinical Review: Guide To The Bestpractices In The; Ofclinical Endocrinologists, American College Of; Endocrinology, And Androgen Excessand Pcos Society Disease; State Clinical Review: Guide To The Best Practices Inthe; Evaluation And Treatment Of Polycystic Ovary Syndrome - Part
+- **Polycythemia vera** `medlineplus.gov/download/genetics/condition/polycythemia-vera.pdf` [title, 0 topics, 4 pages]
+- **Polymicrogyria** `medlineplus.gov/download/genetics/condition/polymicrogyria.pdf` [title, 0 topics, 5 pages]
+- **POMC gene** `medlineplus.gov/download/genetics/gene/pomc.pdf` [title, 0 topics, 4 pages]
+- **Pompe disease** `medlineplus.gov/download/genetics/condition/pompe-disease.pdf` [title, 0 topics, 4 pages]
+- **POMT1 gene** `medlineplus.gov/download/genetics/gene/pomt1.pdf` [title, 0 topics, 4 pages]
+- **POMT2 gene** `medlineplus.gov/download/genetics/gene/pomt2.pdf` [title, 0 topics, 4 pages]
+- **Pontocerebellar hypoplasia** `medlineplus.gov/download/genetics/condition/pontocerebellar-hypoplasia.pdf` [title, 0 topics, 6 pages]
+- **Popliteal pterygium syndrome** `medlineplus.gov/download/genetics/condition/popliteal-pterygium-syndrome.pdf` [title, 0 topics, 3 pages]
+- **POR gene** `medlineplus.gov/download/genetics/gene/por.pdf` [title, 0 topics, 4 pages]
+- **PORCN gene** `medlineplus.gov/download/genetics/gene/porcn.pdf` [title, 0 topics, 3 pages]
+- **Porphyria** `medlineplus.gov/download/genetics/condition/porphyria.pdf` [title, 0 topics, 6 pages]
+- **Potassium-aggravated myotonia** `medlineplus.gov/download/genetics/condition/potassium-aggravated-myotonia.pdf` [title, 0 topics, 3 pages]
+- **Potocki-Lupski syndrome** `medlineplus.gov/download/genetics/condition/potocki-lupski-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Potocki-Shaffer syndrome** `medlineplus.gov/download/genetics/condition/potocki-shaffer-syndrome.pdf` [title, 0 topics, 4 pages]
+- **POU3F4 gene** `medlineplus.gov/download/genetics/gene/pou3f4.pdf` [title, 0 topics, 4 pages]
+- **PPM-X syndrome** `medlineplus.gov/download/genetics/condition/ppm-x-syndrome.pdf` [title, 0 topics, 3 pages]
+- **PPOX gene** `medlineplus.gov/download/genetics/gene/ppox.pdf` [title, 0 topics, 3 pages]
+- **PPP2R5D gene** `medlineplus.gov/download/genetics/gene/ppp2r5d.pdf` [title, 0 topics, 3 pages]
+- **PPP2R5D-related intellectual disability** `medlineplus.gov/download/genetics/condition/ppp2r5d-related-intellectual-disability.pdf` [title, 0 topics, 3 pages]
+- **PPT1 gene** `medlineplus.gov/download/genetics/gene/ppt1.pdf` [title, 0 topics, 4 pages]
+- **PQBP1 gene** `medlineplus.gov/download/genetics/gene/pqbp1.pdf` [title, 0 topics, 4 pages]
+- **Prader-Willi syndrome** `medlineplus.gov/download/genetics/condition/prader-willi-syndrome.pdf` [title, 0 topics, 5 pages]
+- **PRDX1 gene** `medlineplus.gov/download/genetics/gene/prdx1.pdf` [title, 0 topics, 3 pages]
+- **Precision Medicine** `medlineplus.gov/download/genetics/understanding/precisionmedicine.pdf` [headings, 1 topics, 8 pages]
+  - Contents
+- **Preeclampsia** `medlineplus.gov/download/genetics/condition/preeclampsia.pdf` [title, 0 topics, 5 pages]
+- **Prekallikrein deficiency** `medlineplus.gov/download/genetics/condition/prekallikrein-deficiency.pdf` [title, 0 topics, 3 pages]
+- **PRF1 gene** `medlineplus.gov/download/genetics/gene/prf1.pdf` [title, 0 topics, 4 pages]
+- **PRICKLE1 gene** `medlineplus.gov/download/genetics/gene/prickle1.pdf` [title, 0 topics, 3 pages]
+- **PRICKLE1-related progressive myoclonus epilepsy with ataxia** `medlineplus.gov/download/genetics/condition/prickle1-related-progressive-myoclonus-epilepsy-with-ataxia.pdf` [title, 0 topics, 3 pages]
+- **Primary carnitine deficiency** `medlineplus.gov/download/genetics/condition/primary-carnitine-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Primary ciliary dyskinesia** `medlineplus.gov/download/genetics/condition/primary-ciliary-dyskinesia.pdf` [title, 0 topics, 7 pages]
+- **Primary coenzyme Q10 deficiency** `medlineplus.gov/download/genetics/condition/primary-coenzyme-q10-deficiency.pdf` [title, 0 topics, 5 pages]
+- **Primary familial brain calcification** `medlineplus.gov/download/genetics/condition/primary-familial-brain-calcification.pdf` [title, 0 topics, 7 pages]
+- **Primary hyperoxaluria** `medlineplus.gov/download/genetics/condition/primary-hyperoxaluria.pdf` [title, 0 topics, 4 pages]
+- **Primary localized cutaneous amyloidosis** `medlineplus.gov/download/genetics/condition/primary-localized-cutaneous-amyloidosis.pdf` [title, 0 topics, 5 pages]
+- **Primary macronodular adrenal hyperplasia** `medlineplus.gov/download/genetics/condition/primary-macronodular-adrenal-hyperplasia.pdf` [title, 0 topics, 5 pages]
+- **Primary myelofibrosis** `medlineplus.gov/download/genetics/condition/primary-myelofibrosis.pdf` [title, 0 topics, 5 pages]
+- **Primary sclerosing cholangitis** `medlineplus.gov/download/genetics/condition/primary-sclerosing-cholangitis.pdf` [title, 0 topics, 4 pages]
+- **Primary spontaneous pneumothorax** `medlineplus.gov/download/genetics/condition/primary-spontaneous-pneumothorax.pdf` [title, 0 topics, 4 pages]
+- **Prion disease** `medlineplus.gov/download/genetics/condition/prion-disease.pdf` [title, 0 topics, 5 pages]
+- **PRKAG2 gene** `medlineplus.gov/download/genetics/gene/prkag2.pdf` [title, 0 topics, 5 pages]
+- **PRKAR1A gene** `medlineplus.gov/download/genetics/gene/prkar1a.pdf` [title, 0 topics, 3 pages]
+- **PRKN gene** `medlineplus.gov/download/genetics/gene/prkn.pdf` [title, 0 topics, 5 pages]
+- **PRKRA gene** `medlineplus.gov/download/genetics/gene/prkra.pdf` [title, 0 topics, 3 pages]
+- **PRNP gene** `medlineplus.gov/download/genetics/gene/prnp.pdf` [title, 0 topics, 4 pages]
+- **PROC gene** `medlineplus.gov/download/genetics/gene/proc.pdf` [title, 0 topics, 3 pages]
+- **PRODH gene** `medlineplus.gov/download/genetics/gene/prodh.pdf` [title, 0 topics, 4 pages]
+- **Progressive external ophthalmoplegia** `medlineplus.gov/download/genetics/condition/progressive-external-ophthalmoplegia.pdf` [title, 0 topics, 6 pages]
+- **Progressive familial heart block** `medlineplus.gov/download/genetics/condition/progressive-familial-heart-block.pdf` [title, 0 topics, 5 pages]
+- **Progressive familial intrahepatic cholestasis** `medlineplus.gov/download/genetics/condition/progressive-familial-intrahepatic-cholestasis.pdf` [title, 0 topics, 4 pages]
+- **Progressive myoclonic epilepsy type 1** `medlineplus.gov/download/genetics/condition/progressive-myoclonic-epilepsy-type-1.pdf` [title, 0 topics, 5 pages]
+- **Progressive osseous heteroplasia** `medlineplus.gov/download/genetics/condition/progressive-osseous-heteroplasia.pdf` [title, 0 topics, 4 pages]
+- **Progressive pseudorheumatoid dysplasia** `medlineplus.gov/download/genetics/condition/progressive-pseudorheumatoid-dysplasia.pdf` [title, 0 topics, 3 pages]
+- **Progressive supranuclear palsy** `medlineplus.gov/download/genetics/condition/progressive-supranuclear-palsy.pdf` [title, 0 topics, 5 pages]
+- **PROK2 gene** `medlineplus.gov/download/genetics/gene/prok2.pdf` [title, 0 topics, 4 pages]
+- **PROKR2 gene** `medlineplus.gov/download/genetics/gene/prokr2.pdf` [title, 0 topics, 4 pages]
+- **Prolidase deficiency** `medlineplus.gov/download/genetics/condition/prolidase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Proopiomelanocortin deficiency** `medlineplus.gov/download/genetics/condition/proopiomelanocortin-deficiency.pdf` [title, 0 topics, 4 pages]
+- **PROP1 gene** `medlineplus.gov/download/genetics/gene/prop1.pdf` [title, 0 topics, 3 pages]
+- **Propionic acidemia** `medlineplus.gov/download/genetics/condition/propionic-acidemia.pdf` [title, 0 topics, 4 pages]
+- **PROS1 gene** `medlineplus.gov/download/genetics/gene/pros1.pdf` [title, 0 topics, 3 pages]
+- **Prostate cancer** `medlineplus.gov/download/genetics/condition/prostate-cancer.pdf` [title, 0 topics, 8 pages]
+- **Protein C deficiency** `medlineplus.gov/download/genetics/condition/protein-c-deficiency.pdf` [title, 0 topics, 3 pages]
+- **Protein S deficiency** `medlineplus.gov/download/genetics/condition/protein-s-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Proteus syndrome** `medlineplus.gov/download/genetics/condition/proteus-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Prothrombin deficiency** `medlineplus.gov/download/genetics/condition/prothrombin-deficiency.pdf` [title, 0 topics, 3 pages]
+- **Prothrombin thrombophilia** `medlineplus.gov/download/genetics/condition/prothrombin-thrombophilia.pdf` [title, 0 topics, 3 pages]
+- **Proximal 18q deletion syndrome** `medlineplus.gov/download/genetics/condition/proximal-18q-deletion-syndrome.pdf` [title, 0 topics, 3 pages]
+- **PRPH2 gene** `medlineplus.gov/download/genetics/gene/prph2.pdf` [title, 0 topics, 4 pages]
+- **PRPS1 gene** `medlineplus.gov/download/genetics/gene/prps1.pdf` [title, 0 topics, 5 pages]
+- **PRRT2 gene** `medlineplus.gov/download/genetics/gene/prrt2.pdf` [title, 0 topics, 5 pages]
+- **PRSS1 gene** `medlineplus.gov/download/genetics/gene/prss1.pdf` [title, 0 topics, 3 pages]
+- **PSAP gene** `medlineplus.gov/download/genetics/gene/psap.pdf` [title, 0 topics, 4 pages]
+- **PSEN1 gene** `medlineplus.gov/download/genetics/gene/psen1.pdf` [title, 0 topics, 4 pages]
+- **PSEN2 gene** `medlineplus.gov/download/genetics/gene/psen2.pdf` [title, 0 topics, 3 pages]
+- **PSENEN gene** `medlineplus.gov/download/genetics/gene/psenen.pdf` [title, 0 topics, 3 pages]
+- **Pseudoachondroplasia** `medlineplus.gov/download/genetics/condition/pseudoachondroplasia.pdf` [title, 0 topics, 4 pages]
+- **Pseudocholinesterase deficiency** `medlineplus.gov/download/genetics/condition/pseudocholinesterase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Pseudohypoaldosteronism type 1** `medlineplus.gov/download/genetics/condition/pseudohypoaldosteronism-type-1.pdf` [title, 0 topics, 5 pages]
+- **Pseudohypoaldosteronism type 2** `medlineplus.gov/download/genetics/condition/pseudohypoaldosteronism-type-2.pdf` [title, 0 topics, 5 pages]
+- **Pseudoxanthoma elasticum** `medlineplus.gov/download/genetics/condition/pseudoxanthoma-elasticum.pdf` [title, 0 topics, 5 pages]
+- **PSMB8 gene** `medlineplus.gov/download/genetics/gene/psmb8.pdf` [title, 0 topics, 5 pages]
+- **Psoriatic arthritis** `medlineplus.gov/download/genetics/condition/psoriatic-arthritis.pdf` [title, 0 topics, 5 pages]
+- **PTCH1 gene** `medlineplus.gov/download/genetics/gene/ptch1.pdf` [title, 0 topics, 4 pages]
+- **PTEN gene** `medlineplus.gov/download/genetics/gene/pten.pdf` [title, 0 topics, 6 pages]
+- **PTPN11 gene** `medlineplus.gov/download/genetics/gene/ptpn11.pdf` [title, 0 topics, 5 pages]
+- **PTPN22 gene** `medlineplus.gov/download/genetics/gene/ptpn22.pdf` [title, 0 topics, 4 pages]
+- **PTS gene** `medlineplus.gov/download/genetics/gene/pts.pdf` [title, 0 topics, 4 pages]
+- **Pulmonary alveolar microlithiasis** `medlineplus.gov/download/genetics/condition/pulmonary-alveolar-microlithiasis.pdf` [title, 0 topics, 4 pages]
+- **Pulmonary arterial hypertension** `medlineplus.gov/download/genetics/condition/pulmonary-arterial-hypertension.pdf` [title, 0 topics, 5 pages]
+- **Pulmonary veno-occlusive disease** `medlineplus.gov/download/genetics/condition/pulmonary-veno-occlusive-disease.pdf` [title, 0 topics, 4 pages]
+- **PURA gene** `medlineplus.gov/download/genetics/gene/pura.pdf` [title, 0 topics, 4 pages]
+- **PURA syndrome** `medlineplus.gov/download/genetics/condition/pura-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Purine nucleoside phosphorylase deficiency** `medlineplus.gov/download/genetics/condition/purine-nucleoside-phosphorylase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **PYCR1 gene** `medlineplus.gov/download/genetics/gene/pycr1.pdf` [title, 0 topics, 3 pages]
+- **PYGL gene** `medlineplus.gov/download/genetics/gene/pygl.pdf` [title, 0 topics, 3 pages]
+- **PYGM gene** `medlineplus.gov/download/genetics/gene/pygm.pdf` [title, 0 topics, 3 pages]
+- **Pyle disease** `medlineplus.gov/download/genetics/condition/pyle-disease.pdf` [title, 0 topics, 3 pages]
+- **Pyridoxal phosphate-responsive seizures** `medlineplus.gov/download/genetics/condition/pyridoxal-phosphate-responsive-seizures.pdf` [title, 0 topics, 4 pages]
+- **Pyridoxine-dependent epilepsy** `medlineplus.gov/download/genetics/condition/pyridoxine-dependent-epilepsy.pdf` [title, 0 topics, 3 pages]
+- **Pyruvate carboxylase deficiency** `medlineplus.gov/download/genetics/condition/pyruvate-carboxylase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Pyruvate dehydrogenase deficiency** `medlineplus.gov/download/genetics/condition/pyruvate-dehydrogenase-deficiency.pdf` [title, 0 topics, 6 pages]
+- **Pyruvate kinase deficiency** `medlineplus.gov/download/genetics/condition/pyruvate-kinase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **QDPR gene** `medlineplus.gov/download/genetics/gene/qdpr.pdf` [title, 0 topics, 3 pages]
+- **RAB18 deficiency** `medlineplus.gov/download/genetics/condition/rab18-deficiency.pdf` [title, 0 topics, 5 pages]
+- **RAB18 gene** `medlineplus.gov/download/genetics/gene/rab18.pdf` [title, 0 topics, 3 pages]
+- **RAB23 gene** `medlineplus.gov/download/genetics/gene/rab23.pdf` [title, 0 topics, 3 pages]
+- **RAB27A gene** `medlineplus.gov/download/genetics/gene/rab27a.pdf` [title, 0 topics, 3 pages]
+- **RAB3GAP1 gene** `medlineplus.gov/download/genetics/gene/rab3gap1.pdf` [title, 0 topics, 4 pages]
+- **RAB3GAP2 gene** `medlineplus.gov/download/genetics/gene/rab3gap2.pdf` [title, 0 topics, 4 pages]
+- **Rabson-Mendenhall syndrome** `medlineplus.gov/download/genetics/condition/rabson-mendenhall-syndrome.pdf` [title, 0 topics, 4 pages]
+- **RAD21 gene** `medlineplus.gov/download/genetics/gene/rad21.pdf` [title, 0 topics, 4 pages]
+- **RAD51 gene** `medlineplus.gov/download/genetics/gene/rad51.pdf` [title, 0 topics, 4 pages]
+- **RAF1 gene** `medlineplus.gov/download/genetics/gene/raf1.pdf` [title, 0 topics, 4 pages]
+- **RAG1 gene** `medlineplus.gov/download/genetics/gene/rag1.pdf` [title, 0 topics, 4 pages]
+- **RAG2 gene** `medlineplus.gov/download/genetics/gene/rag2.pdf` [title, 0 topics, 4 pages]
+- **RAI1 gene** `medlineplus.gov/download/genetics/gene/rai1.pdf` [title, 0 topics, 5 pages]
+- **RANBP2 gene** `medlineplus.gov/download/genetics/gene/ranbp2.pdf` [title, 0 topics, 4 pages]
+- **RAPADILINO syndrome** `medlineplus.gov/download/genetics/condition/rapadilino-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Rapid-onset dystonia parkinsonism** `medlineplus.gov/download/genetics/condition/rapid-onset-dystonia-parkinsonism.pdf` [title, 0 topics, 5 pages]
+- **RAPSN gene** `medlineplus.gov/download/genetics/gene/rapsn.pdf` [title, 0 topics, 3 pages]
+- **RARA gene** `medlineplus.gov/download/genetics/gene/rara.pdf` [title, 0 topics, 3 pages]
+- **RARS2 gene** `medlineplus.gov/download/genetics/gene/rars2.pdf` [title, 0 topics, 3 pages]
+- **RASA1 gene** `medlineplus.gov/download/genetics/gene/rasa1.pdf` [title, 0 topics, 4 pages]
+- **Raynaud phenomenon** `medlineplus.gov/download/genetics/condition/raynaud-phenomenon.pdf` [title, 0 topics, 4 pages]
+- **RB1 gene** `medlineplus.gov/download/genetics/gene/rb1.pdf` [title, 0 topics, 5 pages]
+- **RBM8A gene** `medlineplus.gov/download/genetics/gene/rbm8a.pdf` [title, 0 topics, 3 pages]
+- **RBPJ gene** `medlineplus.gov/download/genetics/gene/rbpj.pdf` [title, 0 topics, 3 pages]
+- **RDH5 gene** `medlineplus.gov/download/genetics/gene/rdh5.pdf` [title, 0 topics, 3 pages]
+- **Recombinant 8 syndrome** `medlineplus.gov/download/genetics/condition/recombinant-8-syndrome.pdf` [title, 0 topics, 4 pages]
+- **RECQL4 gene** `medlineplus.gov/download/genetics/gene/recql4.pdf` [title, 0 topics, 4 pages]
+- **Recurrent hydatidiform mole** `medlineplus.gov/download/genetics/condition/recurrent-hydatidiform-mole.pdf` [title, 0 topics, 5 pages]
+- **REEP1 gene** `medlineplus.gov/download/genetics/gene/reep1.pdf` [title, 0 topics, 3 pages]
+- **Refsum disease** `medlineplus.gov/download/genetics/condition/refsum-disease.pdf` [title, 0 topics, 4 pages]
+- **RELN gene** `medlineplus.gov/download/genetics/gene/reln.pdf` [title, 0 topics, 4 pages]
+- **REN gene** `medlineplus.gov/download/genetics/gene/ren.pdf` [title, 0 topics, 4 pages]
+- **REN-related kidney disease** `medlineplus.gov/download/genetics/condition/ren-related-kidney-disease.pdf` [title, 0 topics, 3 pages]
+- **Renal coloboma syndrome** `medlineplus.gov/download/genetics/condition/renal-coloboma-syndrome.pdf` [title, 0 topics, 3 pages]
+- **Renal hypouricemia** `medlineplus.gov/download/genetics/condition/renal-hypouricemia.pdf` [title, 0 topics, 4 pages]
+- **Renal tubular acidosis with deafness** `medlineplus.gov/download/genetics/condition/renal-tubular-acidosis-with-deafness.pdf` [title, 0 topics, 4 pages]
+- **Renal tubular dysgenesis** `medlineplus.gov/download/genetics/condition/renal-tubular-dysgenesis.pdf` [title, 0 topics, 4 pages]
+- **Renpenning syndrome** `medlineplus.gov/download/genetics/condition/renpenning-syndrome.pdf` [title, 0 topics, 4 pages]
+- **RERE gene** `medlineplus.gov/download/genetics/gene/rere.pdf` [title, 0 topics, 4 pages]
+- **Restless legs syndrome** `medlineplus.gov/download/genetics/condition/restless-legs-syndrome.pdf` [title, 0 topics, 5 pages]
+- **RET gene** `medlineplus.gov/download/genetics/gene/ret.pdf` [title, 0 topics, 5 pages]
+- **Retinal arterial macroaneurysm with supravalvular pulmonic stenosis** `medlineplus.gov/download/genetics/condition/retinal-arterial-macroaneurysm-with-supravalvular-pulmonic-stenosis.pdf` [title, 0 topics, 3 pages]
+- **Retinitis pigmentosa** `medlineplus.gov/download/genetics/condition/retinitis-pigmentosa.pdf` [title, 0 topics, 6 pages]
+- **Retinoblastoma** `medlineplus.gov/download/genetics/condition/retinoblastoma.pdf` [title, 0 topics, 5 pages]
+- **RETREG1 gene** `medlineplus.gov/download/genetics/gene/retreg1.pdf` [title, 0 topics, 3 pages]
+- **Retroperitoneal fibrosis** `medlineplus.gov/download/genetics/condition/retroperitoneal-fibrosis.pdf` [title, 0 topics, 3 pages]
+- **Rett syndrome** `medlineplus.gov/download/genetics/condition/rett-syndrome.pdf` [title, 0 topics, 4 pages]
+- **RFX5 gene** `medlineplus.gov/download/genetics/gene/rfx5.pdf` [title, 0 topics, 3 pages]
+- **RFXANK gene** `medlineplus.gov/download/genetics/gene/rfxank.pdf` [title, 0 topics, 3 pages]
+- **RFXAP gene** `medlineplus.gov/download/genetics/gene/rfxap.pdf` [title, 0 topics, 4 pages]
+- **RGS9 gene** `medlineplus.gov/download/genetics/gene/rgs9.pdf` [title, 0 topics, 3 pages]
+- **RGS9BP gene** `medlineplus.gov/download/genetics/gene/rgs9bp.pdf` [title, 0 topics, 3 pages]
+- **Rhabdoid tumor predisposition syndrome** `medlineplus.gov/download/genetics/condition/rhabdoid-tumor-predisposition-syndrome.pdf` [title, 0 topics, 5 pages]
+- **Rheumatoid arthritis** `medlineplus.gov/download/genetics/condition/rheumatoid-arthritis.pdf` [title, 0 topics, 6 pages]
+- **Rhizomelic chondrodysplasia punctata** `medlineplus.gov/download/genetics/condition/rhizomelic-chondrodysplasia-punctata.pdf` [title, 0 topics, 4 pages]
+- **RHO gene** `medlineplus.gov/download/genetics/gene/rho.pdf` [title, 0 topics, 4 pages]
+- **Riboflavin transporter deficiency neuronopathy** `medlineplus.gov/download/genetics/condition/riboflavin-transporter-deficiency-neuronopathy.pdf` [title, 0 topics, 5 pages]
+- **Rigid spine muscular dystrophy** `medlineplus.gov/download/genetics/condition/rigid-spine-muscular-dystrophy.pdf` [title, 0 topics, 4 pages]
+- **Ring chromosome 14 syndrome** `medlineplus.gov/download/genetics/condition/ring-chromosome-14-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Ring chromosome 20 syndrome** `medlineplus.gov/download/genetics/condition/ring-chromosome-20-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Rippling muscle disease** `medlineplus.gov/download/genetics/condition/rippling-muscle-disease.pdf` [title, 0 topics, 4 pages]
+- **RIT1 gene** `medlineplus.gov/download/genetics/gene/rit1.pdf` [title, 0 topics, 4 pages]
+- **RMRP gene** `medlineplus.gov/download/genetics/gene/rmrp.pdf` [title, 0 topics, 4 pages]
+- **RNAse T2-deficient leukoencephalopathy** `medlineplus.gov/download/genetics/condition/rnase-t2-deficient-leukoencephalopathy.pdf` [title, 0 topics, 4 pages]
+- **RNASEH2A gene** `medlineplus.gov/download/genetics/gene/rnaseh2a.pdf` [title, 0 topics, 4 pages]
+- **RNASEH2B gene** `medlineplus.gov/download/genetics/gene/rnaseh2b.pdf` [title, 0 topics, 4 pages]
+- **RNASEH2C gene** `medlineplus.gov/download/genetics/gene/rnaseh2c.pdf` [title, 0 topics, 4 pages]
+- **RNASET2 gene** `medlineplus.gov/download/genetics/gene/rnaset2.pdf` [title, 0 topics, 3 pages]
+- **RNF213 gene** `medlineplus.gov/download/genetics/gene/rnf213.pdf` [title, 0 topics, 4 pages]
+- **RNF216 gene** `medlineplus.gov/download/genetics/gene/rnf216.pdf` [title, 0 topics, 3 pages]
+- **RNU7-1 gene** `medlineplus.gov/download/genetics/gene/rnu7-1.pdf` [title, 0 topics, 3 pages]
+- **Roberts syndrome** `medlineplus.gov/download/genetics/condition/roberts-syndrome.pdf` [title, 0 topics, 5 pages]
+- **Robinow syndrome** `medlineplus.gov/download/genetics/condition/robinow-syndrome.pdf` [title, 0 topics, 5 pages]
+- **ROBO3 gene** `medlineplus.gov/download/genetics/gene/robo3.pdf` [title, 0 topics, 3 pages]
+- **Romano-Ward syndrome** `medlineplus.gov/download/genetics/condition/romano-ward-syndrome.pdf` [title, 0 topics, 4 pages]
+- **ROR2 gene** `medlineplus.gov/download/genetics/gene/ror2.pdf` [title, 0 topics, 4 pages]
+- **Rosacea** `medlineplus.gov/download/genetics/condition/rosacea.pdf` [title, 0 topics, 5 pages]
+- **Rothmund-Thomson syndrome** `medlineplus.gov/download/genetics/condition/rothmund-thomson-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Rotor syndrome** `medlineplus.gov/download/genetics/condition/rotor-syndrome.pdf` [title, 0 topics, 3 pages]
+- **RP2 gene** `medlineplus.gov/download/genetics/gene/rp2.pdf` [title, 0 topics, 3 pages]
+- **RPE65 gene** `medlineplus.gov/download/genetics/gene/rpe65.pdf` [title, 0 topics, 4 pages]
+- **RPGR gene** `medlineplus.gov/download/genetics/gene/rpgr.pdf` [title, 0 topics, 5 pages]
+- **RPL11 gene** `medlineplus.gov/download/genetics/gene/rpl11.pdf` [title, 0 topics, 4 pages]
+- **RPL35A gene** `medlineplus.gov/download/genetics/gene/rpl35a.pdf` [title, 0 topics, 3 pages]
+- **RPL5 gene** `medlineplus.gov/download/genetics/gene/rpl5.pdf` [title, 0 topics, 4 pages]
+- **RPS10 gene** `medlineplus.gov/download/genetics/gene/rps10.pdf` [title, 0 topics, 3 pages]
+- **RPS14 gene** `medlineplus.gov/download/genetics/gene/rps14.pdf` [title, 0 topics, 3 pages]
+- **RPS17 gene** `medlineplus.gov/download/genetics/gene/rps17.pdf` [title, 0 topics, 3 pages]
+- **RPS19 gene** `medlineplus.gov/download/genetics/gene/rps19.pdf` [title, 0 topics, 4 pages]
+- **RPS24 gene** `medlineplus.gov/download/genetics/gene/rps24.pdf` [title, 0 topics, 3 pages]
+- **RPS26 gene** `medlineplus.gov/download/genetics/gene/rps26.pdf` [title, 0 topics, 3 pages]
+- **RPS6KA3 gene** `medlineplus.gov/download/genetics/gene/rps6ka3.pdf` [title, 0 topics, 4 pages]
+- **RPSA gene** `medlineplus.gov/download/genetics/gene/rpsa.pdf` [title, 0 topics, 3 pages]
+- **RRM2B gene** `medlineplus.gov/download/genetics/gene/rrm2b.pdf` [title, 0 topics, 4 pages]
+- **RRM2B-related mitochondrial DNA depletion syndrome, encephalomyopathic form with renal tubulopathy** `medlineplus.gov/download/genetics/condition/rrm2b-related-mitochondrial-dna-depletion-syndrome-encephalomyopathic-form-with-renal-tubulopathy.pdf` [title, 0 topics, 4 pages]
+- **RS1 gene** `medlineplus.gov/download/genetics/gene/rs1.pdf` [title, 0 topics, 3 pages]
+- **RSPO2 gene** `medlineplus.gov/download/genetics/gene/rspo2.pdf` [title, 0 topics, 3 pages]
+- **RSPO4 gene** `medlineplus.gov/download/genetics/gene/rspo4.pdf` [title, 0 topics, 3 pages]
+- **Rubinstein-Taybi syndrome** `medlineplus.gov/download/genetics/condition/rubinstein-taybi-syndrome.pdf` [title, 0 topics, 5 pages]
+- **RUNX1 gene** `medlineplus.gov/download/genetics/gene/runx1.pdf` [title, 0 topics, 4 pages]
+- **RUNX1T1 gene** `medlineplus.gov/download/genetics/gene/runx1t1.pdf` [title, 0 topics, 3 pages]
+- **RUNX2 gene** `medlineplus.gov/download/genetics/gene/runx2.pdf` [title, 0 topics, 4 pages]
+- **Russell-Silver syndrome** `medlineplus.gov/download/genetics/condition/russell-silver-syndrome.pdf` [title, 0 topics, 4 pages]
+- **RYR1 gene** `medlineplus.gov/download/genetics/gene/ryr1.pdf` [title, 0 topics, 6 pages]
+- **RYR2 gene** `medlineplus.gov/download/genetics/gene/ryr2.pdf` [headings, 1 topics, 4 pages]
+  - With Or Without Atrial Dysfunction And/Or Dilated
+- **SAA1 gene** `medlineplus.gov/download/genetics/gene/saa1.pdf` [title, 0 topics, 4 pages]
+- **SACS gene** `medlineplus.gov/download/genetics/gene/sacs.pdf` [title, 0 topics, 3 pages]
+- **SADDAN** `medlineplus.gov/download/genetics/condition/saddan.pdf` [headings, 1 topics, 3 pages]
+  - Saddan
+- **Saethre-Chotzen syndrome** `medlineplus.gov/download/genetics/condition/saethre-chotzen-syndrome.pdf` [title, 0 topics, 5 pages]
+- **SALL1 gene** `medlineplus.gov/download/genetics/gene/sall1.pdf` [title, 0 topics, 4 pages]
+- **SALL4 gene** `medlineplus.gov/download/genetics/gene/sall4.pdf` [title, 0 topics, 4 pages]
+- **SAMD9L gene** `medlineplus.gov/download/genetics/gene/samd9l.pdf` [title, 0 topics, 4 pages]
+- **SAMHD1 gene** `medlineplus.gov/download/genetics/gene/samhd1.pdf` [title, 0 topics, 4 pages]
+- **Sandhoff disease** `medlineplus.gov/download/genetics/condition/sandhoff-disease.pdf` [title, 0 topics, 4 pages]
+- **SAR1B gene** `medlineplus.gov/download/genetics/gene/sar1b.pdf` [title, 0 topics, 3 pages]
+- **SATB2 gene** `medlineplus.gov/download/genetics/gene/satb2.pdf` [title, 0 topics, 3 pages]
+- **SATB2-associated syndrome** `medlineplus.gov/download/genetics/condition/satb2-associated-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Saul-Wilson syndrome** `medlineplus.gov/download/genetics/condition/saul-wilson-syndrome.pdf` [title, 0 topics, 4 pages]
+- **SBDS gene** `medlineplus.gov/download/genetics/gene/sbds.pdf` [title, 0 topics, 5 pages]
+- **Scalp-ear-nipple syndrome** `medlineplus.gov/download/genetics/condition/scalp-ear-nipple-syndrome.pdf` [title, 0 topics, 3 pages]
+- **SCARB2 gene** `medlineplus.gov/download/genetics/gene/scarb2.pdf` [title, 0 topics, 4 pages]
+- **Schimke immuno-osseous dysplasia** `medlineplus.gov/download/genetics/condition/schimke-immuno-osseous-dysplasia.pdf` [title, 0 topics, 5 pages]
+- **Schindler disease** `medlineplus.gov/download/genetics/condition/schindler-disease.pdf` [title, 0 topics, 4 pages]
+- **Schinzel-Giedion syndrome** `medlineplus.gov/download/genetics/condition/schinzel-giedion-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Schizoaffective disorder** `medlineplus.gov/download/genetics/condition/schizoaffective-disorder.pdf` [title, 0 topics, 4 pages]
+- **Schizophrenia** `medlineplus.gov/download/genetics/condition/schizophrenia.pdf` [title, 0 topics, 5 pages]
+- **Schwannomatosis** `medlineplus.gov/download/genetics/condition/schwannomatosis.pdf` [title, 0 topics, 4 pages]
+- **Schwartz-Jampel syndrome** `medlineplus.gov/download/genetics/condition/schwartz-jampel-syndrome.pdf` [title, 0 topics, 4 pages]
+- **SCN10A gene** `medlineplus.gov/download/genetics/gene/scn10a.pdf` [title, 0 topics, 3 pages]
+- **SCN1A gene** `medlineplus.gov/download/genetics/gene/scn1a.pdf` [title, 0 topics, 5 pages]
+- **SCN4A gene** `medlineplus.gov/download/genetics/gene/scn4a.pdf` [title, 0 topics, 5 pages]
+- **SCN5A gene** `medlineplus.gov/download/genetics/gene/scn5a.pdf` [title, 0 topics, 6 pages]
+- **SCN8A gene** `medlineplus.gov/download/genetics/gene/scn8a.pdf` [title, 0 topics, 4 pages]
+- **SCN8A-related epilepsy with encephalopathy** `medlineplus.gov/download/genetics/condition/scn8a-related-epilepsy-with-encephalopathy.pdf` [title, 0 topics, 4 pages]
+- **SCN9A gene** `medlineplus.gov/download/genetics/gene/scn9a.pdf` [title, 0 topics, 6 pages]
+- **SCNN1A gene** `medlineplus.gov/download/genetics/gene/scnn1a.pdf` [title, 0 topics, 4 pages]
+- **SCNN1B gene** `medlineplus.gov/download/genetics/gene/scnn1b.pdf` [title, 0 topics, 5 pages]
+- **SCNN1G gene** `medlineplus.gov/download/genetics/gene/scnn1g.pdf` [title, 0 topics, 5 pages]
+- **SDHA gene** `medlineplus.gov/download/genetics/gene/sdha.pdf` [title, 0 topics, 5 pages]
+- **SDHAF2 gene** `medlineplus.gov/download/genetics/gene/sdhaf2.pdf` [title, 0 topics, 3 pages]
+- **SDHB gene** `medlineplus.gov/download/genetics/gene/sdhb.pdf` [title, 0 topics, 7 pages]
+- **SDHC gene** `medlineplus.gov/download/genetics/gene/sdhc.pdf` [title, 0 topics, 5 pages]
+- **SDHD gene** `medlineplus.gov/download/genetics/gene/sdhd.pdf` [title, 0 topics, 6 pages]
+- **Seasonal affective disorder** `medlineplus.gov/download/genetics/condition/seasonal-affective-disorder.pdf` [title, 0 topics, 5 pages]
+- **SEC23B gene** `medlineplus.gov/download/genetics/gene/sec23b.pdf` [title, 0 topics, 3 pages]
+- **SELENON gene** `medlineplus.gov/download/genetics/gene/selenon.pdf` [title, 0 topics, 5 pages]
+- **Senior-Løken syndrome** `medlineplus.gov/download/genetics/condition/senior-loken-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Sepiapterin reductase deficiency** `medlineplus.gov/download/genetics/condition/sepiapterin-reductase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **SEPSECS gene** `medlineplus.gov/download/genetics/gene/sepsecs.pdf` [title, 0 topics, 3 pages]
+- **SEPTIN9 gene** `medlineplus.gov/download/genetics/gene/septin9.pdf` [title, 0 topics, 4 pages]
+- **Septo-optic dysplasia** `medlineplus.gov/download/genetics/condition/septo-optic-dysplasia.pdf` [title, 0 topics, 4 pages]
+- **SERAC1 gene** `medlineplus.gov/download/genetics/gene/serac1.pdf` [title, 0 topics, 3 pages]
+- **SERPINA1 gene** `medlineplus.gov/download/genetics/gene/serpina1.pdf` [title, 0 topics, 4 pages]
+- **SERPINA6 gene** `medlineplus.gov/download/genetics/gene/serpina6.pdf` [title, 0 topics, 3 pages]
+- **SERPINA7 gene** `medlineplus.gov/download/genetics/gene/serpina7.pdf` [title, 0 topics, 3 pages]
+- **SERPINC1 gene** `medlineplus.gov/download/genetics/gene/serpinc1.pdf` [title, 0 topics, 3 pages]
+- **SERPINE1 gene** `medlineplus.gov/download/genetics/gene/serpine1.pdf` [title, 0 topics, 3 pages]
+- **SERPING1 gene** `medlineplus.gov/download/genetics/gene/serping1.pdf` [title, 0 topics, 4 pages]
+- **SERPINI1 gene** `medlineplus.gov/download/genetics/gene/serpini1.pdf` [title, 0 topics, 4 pages]
+- **SETBP1 gene** `medlineplus.gov/download/genetics/gene/setbp1.pdf` [title, 0 topics, 4 pages]
+- **SETBP1 haploinsufficiency disorder** `medlineplus.gov/download/genetics/condition/setbp1-haploinsufficiency-disorder.pdf` [title, 0 topics, 4 pages]
+- **SETX gene** `medlineplus.gov/download/genetics/gene/setx.pdf` [title, 0 topics, 4 pages]
+- **Severe congenital neutropenia** `medlineplus.gov/download/genetics/condition/severe-congenital-neutropenia.pdf` [title, 0 topics, 6 pages]
+- **SF3B4 gene** `medlineplus.gov/download/genetics/gene/sf3b4.pdf` [title, 0 topics, 4 pages]
+- **SFRP4 gene** `medlineplus.gov/download/genetics/gene/sfrp4.pdf` [title, 0 topics, 3 pages]
+- **SFTPB gene** `medlineplus.gov/download/genetics/gene/sftpb.pdf` [title, 0 topics, 3 pages]
+- **SFTPC gene** `medlineplus.gov/download/genetics/gene/sftpc.pdf` [title, 0 topics, 3 pages]
+- **SGCA gene** `medlineplus.gov/download/genetics/gene/sgca.pdf` [title, 0 topics, 4 pages]
+- **SGCB gene** `medlineplus.gov/download/genetics/gene/sgcb.pdf` [title, 0 topics, 4 pages]
+- **SGCD gene** `medlineplus.gov/download/genetics/gene/sgcd.pdf` [title, 0 topics, 4 pages]
+- **SGCE gene** `medlineplus.gov/download/genetics/gene/sgce.pdf` [title, 0 topics, 3 pages]
+- **SGCG gene** `medlineplus.gov/download/genetics/gene/sgcg.pdf` [title, 0 topics, 4 pages]
+- **SGO1 gene** `medlineplus.gov/download/genetics/gene/sgo1.pdf` [title, 0 topics, 3 pages]
+- **SGSH gene** `medlineplus.gov/download/genetics/gene/sgsh.pdf` [title, 0 topics, 3 pages]
+- **SH2D1A gene** `medlineplus.gov/download/genetics/gene/sh2d1a.pdf` [title, 0 topics, 3 pages]
+- **SH3BP2 gene** `medlineplus.gov/download/genetics/gene/sh3bp2.pdf` [title, 0 topics, 4 pages]
+- **SHANK3 gene** `medlineplus.gov/download/genetics/gene/shank3.pdf` [title, 0 topics, 4 pages]
+- **Sheldon-Hall syndrome** `medlineplus.gov/download/genetics/condition/sheldon-hall-syndrome.pdf` [title, 0 topics, 3 pages]
+- **SHH gene** `medlineplus.gov/download/genetics/gene/shh.pdf` [title, 0 topics, 4 pages]
+- **Shingles** `medlineplus.gov/download/genetics/condition/shingles.pdf` [title, 0 topics, 6 pages]
+- **Short QT syndrome** `medlineplus.gov/download/genetics/condition/short-qt-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Short stature, hyperextensibility, hernia, ocular depression, Rieger anomaly, and teething delay** `medlineplus.gov/download/genetics/condition/short-stature-hyperextensibility-hernia-ocular-depression-rieger-anomaly-and-teething-delay.pdf` [title, 0 topics, 4 pages]
+- **Short-chain acyl-CoA dehydrogenase deficiency** `medlineplus.gov/download/genetics/condition/short-chain-acyl-coa-dehydrogenase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Short/branched chain acyl-CoA dehydrogenase deficiency** `medlineplus.gov/download/genetics/condition/short-branched-chain-acyl-coa-dehydrogenase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **SHOX gene** `medlineplus.gov/download/genetics/gene/shox.pdf` [title, 0 topics, 4 pages]
+- **Shprintzen-Goldberg syndrome** `medlineplus.gov/download/genetics/condition/shprintzen-goldberg-syndrome.pdf` [title, 0 topics, 5 pages]
+- **Shwachman-Diamond syndrome** `medlineplus.gov/download/genetics/condition/shwachman-diamond-syndrome.pdf` [title, 0 topics, 6 pages]
+- **SI gene** `medlineplus.gov/download/genetics/gene/si.pdf` [title, 0 topics, 3 pages]
+- **Sialidosis** `medlineplus.gov/download/genetics/condition/sialidosis.pdf` [title, 0 topics, 4 pages]
+- **Sialuria** `medlineplus.gov/download/genetics/condition/sialuria.pdf` [title, 0 topics, 3 pages]
+- **Sick sinus syndrome** `medlineplus.gov/download/genetics/condition/sick-sinus-syndrome.pdf` [title, 0 topics, 5 pages]
+- **Sickle cell disease** `medlineplus.gov/download/genetics/condition/sickle-cell-disease.pdf` [title, 0 topics, 4 pages]
+- **SIL1 gene** `medlineplus.gov/download/genetics/gene/sil1.pdf` [title, 0 topics, 3 pages]
+- **Silver syndrome** `medlineplus.gov/download/genetics/condition/silver-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Simpson-Golabi-Behmel syndrome** `medlineplus.gov/download/genetics/condition/simpson-golabi-behmel-syndrome.pdf` [title, 0 topics, 5 pages]
+- **Sitosterolemia** `medlineplus.gov/download/genetics/condition/sitosterolemia.pdf` [title, 0 topics, 4 pages]
+- **SIX1 gene** `medlineplus.gov/download/genetics/gene/six1.pdf` [title, 0 topics, 3 pages]
+- **SIX3 gene** `medlineplus.gov/download/genetics/gene/six3.pdf` [title, 0 topics, 4 pages]
+- **SIX5 gene** `medlineplus.gov/download/genetics/gene/six5.pdf` [title, 0 topics, 3 pages]
+- **Sjögren syndrome** `medlineplus.gov/download/genetics/condition/sjogren-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Sjögren-Larsson syndrome** `medlineplus.gov/download/genetics/condition/sjogren-larsson-syndrome.pdf` [title, 0 topics, 4 pages]
+- **SKI gene** `medlineplus.gov/download/genetics/gene/ski.pdf` [title, 0 topics, 3 pages]
+- **SKIC2 gene** `medlineplus.gov/download/genetics/gene/skic2.pdf` [title, 0 topics, 3 pages]
+- **SKIC3 gene** `medlineplus.gov/download/genetics/gene/skic3.pdf` [title, 0 topics, 3 pages]
+- **SLC11A2 gene** `medlineplus.gov/download/genetics/gene/slc11a2.pdf` [title, 0 topics, 3 pages]
+- **SLC12A1 gene** `medlineplus.gov/download/genetics/gene/slc12a1.pdf` [title, 0 topics, 3 pages]
+- **SLC12A3 gene** `medlineplus.gov/download/genetics/gene/slc12a3.pdf` [title, 0 topics, 4 pages]
+- **SLC12A6 gene** `medlineplus.gov/download/genetics/gene/slc12a6.pdf` [title, 0 topics, 4 pages]
+- **SLC16A2 gene** `medlineplus.gov/download/genetics/gene/slc16a2.pdf` [title, 0 topics, 4 pages]
+- **SLC17A5 gene** `medlineplus.gov/download/genetics/gene/slc17a5.pdf` [title, 0 topics, 3 pages]
+- **SLC19A2 gene** `medlineplus.gov/download/genetics/gene/slc19a2.pdf` [title, 0 topics, 3 pages]
+- **SLC19A3 gene** `medlineplus.gov/download/genetics/gene/slc19a3.pdf` [title, 0 topics, 3 pages]
+- **SLC1A3 gene** `medlineplus.gov/download/genetics/gene/slc1a3.pdf` [title, 0 topics, 4 pages]
+- **SLC20A2 gene** `medlineplus.gov/download/genetics/gene/slc20a2.pdf` [title, 0 topics, 3 pages]
+- **SLC22A12 gene** `medlineplus.gov/download/genetics/gene/slc22a12.pdf` [title, 0 topics, 3 pages]
+- **SLC22A5 gene** `medlineplus.gov/download/genetics/gene/slc22a5.pdf` [title, 0 topics, 3 pages]
+- **SLC25A1 gene** `medlineplus.gov/download/genetics/gene/slc25a1.pdf` [title, 0 topics, 3 pages]
+- **SLC25A13 gene** `medlineplus.gov/download/genetics/gene/slc25a13.pdf` [title, 0 topics, 4 pages]
+- **SLC25A15 gene** `medlineplus.gov/download/genetics/gene/slc25a15.pdf` [title, 0 topics, 4 pages]
+- **SLC25A19 gene** `medlineplus.gov/download/genetics/gene/slc25a19.pdf` [title, 0 topics, 3 pages]
+- **SLC25A20 gene** `medlineplus.gov/download/genetics/gene/slc25a20.pdf` [title, 0 topics, 3 pages]
+- **SLC25A24 gene** `medlineplus.gov/download/genetics/gene/slc25a24.pdf` [title, 0 topics, 4 pages]
+- **SLC25A4 gene** `medlineplus.gov/download/genetics/gene/slc25a4.pdf` [title, 0 topics, 4 pages]
+- **SLC26A2 gene** `medlineplus.gov/download/genetics/gene/slc26a2.pdf` [title, 0 topics, 5 pages]
+- **SLC26A4 gene** `medlineplus.gov/download/genetics/gene/slc26a4.pdf` [title, 0 topics, 4 pages]
+- **SLC29A3 gene** `medlineplus.gov/download/genetics/gene/slc29a3.pdf` [title, 0 topics, 4 pages]
+- **SLC2A1 gene** `medlineplus.gov/download/genetics/gene/slc2a1.pdf` [title, 0 topics, 3 pages]
+- **SLC2A10 gene** `medlineplus.gov/download/genetics/gene/slc2a10.pdf` [title, 0 topics, 4 pages]
+- **SLC2A9 gene** `medlineplus.gov/download/genetics/gene/slc2a9.pdf` [title, 0 topics, 4 pages]
+- **SLC30A10 gene** `medlineplus.gov/download/genetics/gene/slc30a10.pdf` [title, 0 topics, 4 pages]
+- **SLC34A1 gene** `medlineplus.gov/download/genetics/gene/slc34a1.pdf` [title, 0 topics, 4 pages]
+- **SLC34A2 gene** `medlineplus.gov/download/genetics/gene/slc34a2.pdf` [title, 0 topics, 3 pages]
+- **SLC35A2 gene** `medlineplus.gov/download/genetics/gene/slc35a2.pdf` [title, 0 topics, 3 pages]
+- **SLC35A2-congenital disorder of glycosylation** `medlineplus.gov/download/genetics/condition/slc35a2-congenital-disorder-of-glycosylation.pdf` [title, 0 topics, 4 pages]
+- **SLC37A4 gene** `medlineplus.gov/download/genetics/gene/slc37a4.pdf` [title, 0 topics, 3 pages]
+- **SLC39A14 gene** `medlineplus.gov/download/genetics/gene/slc39a14.pdf` [title, 0 topics, 4 pages]
+- **SLC3A1 gene** `medlineplus.gov/download/genetics/gene/slc3a1.pdf` [title, 0 topics, 4 pages]
+- **SLC40A1 gene** `medlineplus.gov/download/genetics/gene/slc40a1.pdf` [title, 0 topics, 4 pages]
+- **SLC45A2 gene** `medlineplus.gov/download/genetics/gene/slc45a2.pdf` [title, 0 topics, 3 pages]
+- **SLC46A1 gene** `medlineplus.gov/download/genetics/gene/slc46a1.pdf` [title, 0 topics, 4 pages]
+- **SLC4A1 gene** `medlineplus.gov/download/genetics/gene/slc4a1.pdf` [title, 0 topics, 5 pages]
+- **SLC4A1-associated distal renal tubular acidosis** `medlineplus.gov/download/genetics/condition/slc4a1-associated-distal-renal-tubular-acidosis.pdf` [title, 0 topics, 5 pages]
+- **SLC52A2 gene** `medlineplus.gov/download/genetics/gene/slc52a2.pdf` [title, 0 topics, 3 pages]
+- **SLC52A3 gene** `medlineplus.gov/download/genetics/gene/slc52a3.pdf` [title, 0 topics, 4 pages]
+- **SLC5A1 gene** `medlineplus.gov/download/genetics/gene/slc5a1.pdf` [title, 0 topics, 4 pages]
+- **SLC5A5 gene** `medlineplus.gov/download/genetics/gene/slc5a5.pdf` [title, 0 topics, 3 pages]
+- **SLC6A19 gene** `medlineplus.gov/download/genetics/gene/slc6a19.pdf` [title, 0 topics, 3 pages]
+- **SLC6A3 gene** `medlineplus.gov/download/genetics/gene/slc6a3.pdf` [title, 0 topics, 4 pages]
+- **SLC6A8 gene** `medlineplus.gov/download/genetics/gene/slc6a8.pdf` [title, 0 topics, 3 pages]
+- **SLC7A7 gene** `medlineplus.gov/download/genetics/gene/slc7a7.pdf` [title, 0 topics, 3 pages]
+- **SLC7A9 gene** `medlineplus.gov/download/genetics/gene/slc7a9.pdf` [title, 0 topics, 3 pages]
+- **SLC9A6 gene** `medlineplus.gov/download/genetics/gene/slc9a6.pdf` [title, 0 topics, 3 pages]
+- **SLCO1B1 gene** `medlineplus.gov/download/genetics/gene/slco1b1.pdf` [title, 0 topics, 4 pages]
+- **SLCO1B3 gene** `medlineplus.gov/download/genetics/gene/slco1b3.pdf` [title, 0 topics, 3 pages]
+- **SLITRK1 gene** `medlineplus.gov/download/genetics/gene/slitrk1.pdf` [title, 0 topics, 3 pages]
+- **SLITRK6 gene** `medlineplus.gov/download/genetics/gene/slitrk6.pdf` [title, 0 topics, 3 pages]
+- **SLURP1 gene** `medlineplus.gov/download/genetics/gene/slurp1.pdf` [title, 0 topics, 3 pages]
+- **SMAD3 gene** `medlineplus.gov/download/genetics/gene/smad3.pdf` [title, 0 topics, 4 pages]
+- **SMAD4 gene** `medlineplus.gov/download/genetics/gene/smad4.pdf` [title, 0 topics, 6 pages]
+- **Small fiber neuropathy** `medlineplus.gov/download/genetics/condition/small-fiber-neuropathy.pdf` [title, 0 topics, 4 pages]
+- **SMARCA2 gene** `medlineplus.gov/download/genetics/gene/smarca2.pdf` [title, 0 topics, 4 pages]
+- **SMARCA4 gene** `medlineplus.gov/download/genetics/gene/smarca4.pdf` [title, 0 topics, 4 pages]
+- **SMARCAD1 gene** `medlineplus.gov/download/genetics/gene/smarcad1.pdf` [title, 0 topics, 3 pages]
+- **SMARCAL1 gene** `medlineplus.gov/download/genetics/gene/smarcal1.pdf` [title, 0 topics, 3 pages]
+- **SMARCB1 gene** `medlineplus.gov/download/genetics/gene/smarcb1.pdf` [title, 0 topics, 5 pages]
+- **SMARCE1 gene** `medlineplus.gov/download/genetics/gene/smarce1.pdf` [title, 0 topics, 3 pages]
+- **SMC1A gene** `medlineplus.gov/download/genetics/gene/smc1a.pdf` [title, 0 topics, 4 pages]
+- **SMC3 gene** `medlineplus.gov/download/genetics/gene/smc3.pdf` [title, 0 topics, 4 pages]
+- **SMCHD1 gene** `medlineplus.gov/download/genetics/gene/smchd1.pdf` [title, 0 topics, 5 pages]
+- **Smith-Kingsmore syndrome** `medlineplus.gov/download/genetics/condition/smith-kingsmore-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Smith-Lemli-Opitz syndrome** `medlineplus.gov/download/genetics/condition/smith-lemli-opitz-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Smith-Magenis syndrome** `medlineplus.gov/download/genetics/condition/smith-magenis-syndrome.pdf` [title, 0 topics, 5 pages]
+- **SMN1 gene** `medlineplus.gov/download/genetics/gene/smn1.pdf` [title, 0 topics, 4 pages]
+- **SMN2 gene** `medlineplus.gov/download/genetics/gene/smn2.pdf` [title, 0 topics, 4 pages]
+- **SMOC1 gene** `medlineplus.gov/download/genetics/gene/smoc1.pdf` [title, 0 topics, 3 pages]
+- **SMPD1 gene** `medlineplus.gov/download/genetics/gene/smpd1.pdf` [title, 0 topics, 3 pages]
+- **SMS gene** `medlineplus.gov/download/genetics/gene/sms.pdf` [title, 0 topics, 3 pages]
+- **SNAI2 gene** `medlineplus.gov/download/genetics/gene/snai2.pdf` [title, 0 topics, 3 pages]
+- **SNCA gene** `medlineplus.gov/download/genetics/gene/snca.pdf` [title, 0 topics, 5 pages]
+- **SNCB gene** `medlineplus.gov/download/genetics/gene/sncb.pdf` [title, 0 topics, 3 pages]
+- **Snijders Blok-Campeau syndrome** `medlineplus.gov/download/genetics/condition/snijders-blok-campeau-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Snyder-Robinson syndrome** `medlineplus.gov/download/genetics/condition/snyder-robinson-syndrome.pdf` [title, 0 topics, 4 pages]
+- **SOD1 gene** `medlineplus.gov/download/genetics/gene/sod1.pdf` [title, 0 topics, 3 pages]
+- **SOS1 gene** `medlineplus.gov/download/genetics/gene/sos1.pdf` [title, 0 topics, 4 pages]
+- **SOST gene** `medlineplus.gov/download/genetics/gene/sost.pdf` [title, 0 topics, 3 pages]
+- **SOST-related sclerosing bone dysplasia** `medlineplus.gov/download/genetics/condition/sost-related-sclerosing-bone-dysplasia.pdf` [title, 0 topics, 4 pages]
+- **Sotos syndrome** `medlineplus.gov/download/genetics/condition/sotos-syndrome.pdf` [title, 0 topics, 4 pages]
+- **SOX10 gene** `medlineplus.gov/download/genetics/gene/sox10.pdf` [title, 0 topics, 4 pages]
+- **SOX11 gene** `medlineplus.gov/download/genetics/gene/sox11.pdf` [title, 0 topics, 3 pages]
+- **SOX2 anophthalmia syndrome** `medlineplus.gov/download/genetics/condition/sox2-anophthalmia-syndrome.pdf` [title, 0 topics, 4 pages]
+- **SOX2 gene** `medlineplus.gov/download/genetics/gene/sox2.pdf` [title, 0 topics, 4 pages]
+- **SOX9 gene** `medlineplus.gov/download/genetics/gene/sox9.pdf` [title, 0 topics, 4 pages]
+- **SP110 gene** `medlineplus.gov/download/genetics/gene/sp110.pdf` [title, 0 topics, 3 pages]
+- **SPART gene** `medlineplus.gov/download/genetics/gene/spart.pdf` [title, 0 topics, 3 pages]
+- **SPAST gene** `medlineplus.gov/download/genetics/gene/spast.pdf` [title, 0 topics, 3 pages]
+- **Spastic paraplegia type 11** `medlineplus.gov/download/genetics/condition/spastic-paraplegia-type-11.pdf` [title, 0 topics, 4 pages]
+- **Spastic paraplegia type 15** `medlineplus.gov/download/genetics/condition/spastic-paraplegia-type-15.pdf` [title, 0 topics, 4 pages]
+- **Spastic paraplegia type 2** `medlineplus.gov/download/genetics/condition/spastic-paraplegia-type-2.pdf` [title, 0 topics, 4 pages]
+- **Spastic paraplegia type 31** `medlineplus.gov/download/genetics/condition/spastic-paraplegia-type-31.pdf` [title, 0 topics, 4 pages]
+- **Spastic paraplegia type 3A** `medlineplus.gov/download/genetics/condition/spastic-paraplegia-type-3a.pdf` [title, 0 topics, 4 pages]
+- **Spastic paraplegia type 4** `medlineplus.gov/download/genetics/condition/spastic-paraplegia-type-4.pdf` [title, 0 topics, 3 pages]
+- **Spastic paraplegia type 49** `medlineplus.gov/download/genetics/condition/spastic-paraplegia-type-49.pdf` [title, 0 topics, 4 pages]
+- **Spastic paraplegia type 5A** `medlineplus.gov/download/genetics/condition/spastic-paraplegia-type-5a.pdf` [title, 0 topics, 4 pages]
+- **Spastic paraplegia type 7** `medlineplus.gov/download/genetics/condition/spastic-paraplegia-type-7.pdf` [title, 0 topics, 4 pages]
+- **Spastic paraplegia type 8** `medlineplus.gov/download/genetics/condition/spastic-paraplegia-type-8.pdf` [title, 0 topics, 4 pages]
+- **SPECC1L gene** `medlineplus.gov/download/genetics/gene/specc1l.pdf` [title, 0 topics, 3 pages]
+- **SPG11 gene** `medlineplus.gov/download/genetics/gene/spg11.pdf` [title, 0 topics, 3 pages]
+- **SPG7 gene** `medlineplus.gov/download/genetics/gene/spg7.pdf` [title, 0 topics, 3 pages]
+- **Spina bifida** `medlineplus.gov/download/genetics/condition/spina-bifida.pdf` [title, 0 topics, 5 pages]
+- **Spinal and bulbar muscular atrophy** `medlineplus.gov/download/genetics/condition/spinal-and-bulbar-muscular-atrophy.pdf` [title, 0 topics, 4 pages]
+- **Spinal muscular atrophy** `medlineplus.gov/download/genetics/condition/spinal-muscular-atrophy.pdf` [title, 0 topics, 5 pages]
+- **Spinal muscular atrophy with lower extremity predominance** `medlineplus.gov/download/genetics/condition/spinal-muscular-atrophy-with-lower-extremity-predominance.pdf` [title, 0 topics, 4 pages]
+- **Spinal muscular atrophy with progressive myoclonic epilepsy** `medlineplus.gov/download/genetics/condition/spinal-muscular-atrophy-with-progressive-myoclonic-epilepsy.pdf` [title, 0 topics, 4 pages]
+- **Spinal muscular atrophy with respiratory distress type 1** `medlineplus.gov/download/genetics/condition/spinal-muscular-atrophy-with-respiratory-distress-type-1.pdf` [title, 0 topics, 4 pages]
+- **SPINK5 gene** `medlineplus.gov/download/genetics/gene/spink5.pdf` [title, 0 topics, 4 pages]
+- **Spinocerebellar ataxia type 1** `medlineplus.gov/download/genetics/condition/spinocerebellar-ataxia-type-1.pdf` [title, 0 topics, 4 pages]
+- **Spinocerebellar ataxia type 2** `medlineplus.gov/download/genetics/condition/spinocerebellar-ataxia-type-2.pdf` [title, 0 topics, 4 pages]
+- **Spinocerebellar ataxia type 3** `medlineplus.gov/download/genetics/condition/spinocerebellar-ataxia-type-3.pdf` [title, 0 topics, 4 pages]
+- **Spinocerebellar ataxia type 36** `medlineplus.gov/download/genetics/condition/spinocerebellar-ataxia-type-36.pdf` [title, 0 topics, 4 pages]
+- **Spinocerebellar ataxia type 6** `medlineplus.gov/download/genetics/condition/spinocerebellar-ataxia-type-6.pdf` [title, 0 topics, 4 pages]
+- **Spondylocarpotarsal synostosis syndrome** `medlineplus.gov/download/genetics/condition/spondylocarpotarsal-synostosis-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Spondylocostal dysostosis** `medlineplus.gov/download/genetics/condition/spondylocostal-dysostosis.pdf` [title, 0 topics, 5 pages]
+- **Spondyloenchondrodysplasia with immune dysregulation** `medlineplus.gov/download/genetics/condition/spondyloenchondrodysplasia-with-immune-dysregulation.pdf` [title, 0 topics, 4 pages]
+- **Spondyloepiphyseal dysplasia congenita** `medlineplus.gov/download/genetics/condition/spondyloepiphyseal-dysplasia-congenita.pdf` [title, 0 topics, 5 pages]
+- **Spondyloepiphyseal dysplasia with marked metaphyseal changes** `medlineplus.gov/download/genetics/condition/spondyloepiphyseal-dysplasia-with-marked-metaphyseal-changes.pdf` [title, 0 topics, 4 pages]
+- **Spondyloepiphyseal dysplasia with metatarsal shortening** `medlineplus.gov/download/genetics/condition/spondyloepiphyseal-dysplasia-with-metatarsal-shortening.pdf` [title, 0 topics, 3 pages]
+- **Spondyloperipheral dysplasia** `medlineplus.gov/download/genetics/condition/spondyloperipheral-dysplasia.pdf` [title, 0 topics, 3 pages]
+- **Spondylothoracic dysostosis** `medlineplus.gov/download/genetics/condition/spondylothoracic-dysostosis.pdf` [title, 0 topics, 3 pages]
+- **Sporadic hemiplegic migraine** `medlineplus.gov/download/genetics/condition/sporadic-hemiplegic-migraine.pdf` [title, 0 topics, 4 pages]
+- **SPR gene** `medlineplus.gov/download/genetics/gene/spr.pdf` [title, 0 topics, 4 pages]
+- **SPRED1 gene** `medlineplus.gov/download/genetics/gene/spred1.pdf` [title, 0 topics, 3 pages]
+- **SPTLC1 gene** `medlineplus.gov/download/genetics/gene/sptlc1.pdf` [title, 0 topics, 4 pages]
+- **SQSTM1 gene** `medlineplus.gov/download/genetics/gene/sqstm1.pdf` [title, 0 topics, 3 pages]
+- **SRCAP gene** `medlineplus.gov/download/genetics/gene/srcap.pdf` [title, 0 topics, 3 pages]
+- **SRD5A2 gene** `medlineplus.gov/download/genetics/gene/srd5a2.pdf` [title, 0 topics, 4 pages]
+- **SRD5A3 gene** `medlineplus.gov/download/genetics/gene/srd5a3.pdf` [title, 0 topics, 3 pages]
+- **SRD5A3-congenital disorder of glycosylation** `medlineplus.gov/download/genetics/condition/srd5a3-congenital-disorder-of-glycosylation.pdf` [title, 0 topics, 4 pages]
+- **SRY gene** `medlineplus.gov/download/genetics/gene/sry.pdf` [title, 0 topics, 4 pages]
+- **ST3GAL5 gene** `medlineplus.gov/download/genetics/gene/st3gal5.pdf` [title, 0 topics, 3 pages]
+- **STAC3 disorder** `medlineplus.gov/download/genetics/condition/stac3-disorder.pdf` [title, 0 topics, 5 pages]
+- **STAC3 gene** `medlineplus.gov/download/genetics/gene/stac3.pdf` [title, 0 topics, 4 pages]
+- **STAMBP gene** `medlineplus.gov/download/genetics/gene/stambp.pdf` [title, 0 topics, 3 pages]
+- **Stargardt macular degeneration** `medlineplus.gov/download/genetics/condition/stargardt-macular-degeneration.pdf` [title, 0 topics, 3 pages]
+- **STAT1 gene** `medlineplus.gov/download/genetics/gene/stat1.pdf` [title, 0 topics, 5 pages]
+- **STAT3 gene** `medlineplus.gov/download/genetics/gene/stat3.pdf` [title, 0 topics, 6 pages]
+- **STAT4 gene** `medlineplus.gov/download/genetics/gene/stat4.pdf` [title, 0 topics, 4 pages]
+- **Steatocystoma multiplex** `medlineplus.gov/download/genetics/condition/steatocystoma-multiplex.pdf` [title, 0 topics, 3 pages]
+- **Stevens-Johnson syndrome/toxic epidermal necrolysis** `medlineplus.gov/download/genetics/condition/stevens-johnson-syndrome-toxic-epidermal-necrolysis.pdf` [title, 0 topics, 5 pages]
+- **Stickler syndrome** `medlineplus.gov/download/genetics/condition/stickler-syndrome.pdf` [title, 0 topics, 6 pages]
+- **STIM1 gene** `medlineplus.gov/download/genetics/gene/stim1.pdf` [title, 0 topics, 5 pages]
+- **STING-associated vasculopathy with onset in infancy** `medlineplus.gov/download/genetics/condition/sting-associated-vasculopathy-with-onset-in-infancy.pdf` [title, 0 topics, 4 pages]
+- **STING1 gene** `medlineplus.gov/download/genetics/gene/sting1.pdf` [title, 0 topics, 4 pages]
+- **STK11 gene** `medlineplus.gov/download/genetics/gene/stk11.pdf` [title, 0 topics, 4 pages]
+- **Stormorken syndrome** `medlineplus.gov/download/genetics/condition/stormorken-syndrome.pdf` [title, 0 topics, 3 pages]
+- **STRC gene** `medlineplus.gov/download/genetics/gene/strc.pdf` [title, 0 topics, 4 pages]
+- **Sturge-Weber syndrome** `medlineplus.gov/download/genetics/condition/sturge-weber-syndrome.pdf` [title, 0 topics, 4 pages]
+- **STXBP1 encephalopathy** `medlineplus.gov/download/genetics/condition/stxbp1-encephalopathy.pdf` [title, 0 topics, 5 pages]
+- **STXBP1 gene** `medlineplus.gov/download/genetics/gene/stxbp1.pdf` [title, 0 topics, 4 pages]
+- **Stüve-Wiedemann syndrome** `medlineplus.gov/download/genetics/condition/stuve-wiedemann-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Subcortical band heterotopia** `medlineplus.gov/download/genetics/condition/subcortical-band-heterotopia.pdf` [title, 0 topics, 4 pages]
+- **Succinic semialdehyde dehydrogenase deficiency** `medlineplus.gov/download/genetics/condition/succinic-semialdehyde-dehydrogenase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Succinyl-CoA:3-ketoacid CoA transferase deficiency** `medlineplus.gov/download/genetics/condition/succinyl-coa3-ketoacid-coa-transferase-deficiency.pdf` [title, 0 topics, 3 pages]
+- **SUCLA2 gene** `medlineplus.gov/download/genetics/gene/sucla2.pdf` [title, 0 topics, 4 pages]
+- **SUCLA2-related mitochondrial DNA depletion syndrome** `medlineplus.gov/download/genetics/condition/sucla2-related-mitochondrial-dna-depletion-syndrome.pdf` [title, 0 topics, 4 pages]
+- **SUCLG1 gene** `medlineplus.gov/download/genetics/gene/suclg1.pdf` [title, 0 topics, 3 pages]
+- **SUCLG1-related mitochondrial DNA depletion syndrome** `medlineplus.gov/download/genetics/condition/suclg1-related-mitochondrial-dna-depletion-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Sudden infant death with dysgenesis of the testes syndrome** `medlineplus.gov/download/genetics/condition/sudden-infant-death-with-dysgenesis-of-the-testes-syndrome.pdf` [title, 0 topics, 3 pages]
+- **SUMF1 gene** `medlineplus.gov/download/genetics/gene/sumf1.pdf` [title, 0 topics, 3 pages]
+- **SUOX gene** `medlineplus.gov/download/genetics/gene/suox.pdf` [title, 0 topics, 3 pages]
+- **Supravalvular aortic stenosis** `medlineplus.gov/download/genetics/condition/supravalvular-aortic-stenosis.pdf` [title, 0 topics, 4 pages]
+- **SURF1 gene** `medlineplus.gov/download/genetics/gene/surf1.pdf` [title, 0 topics, 3 pages]
+- **Surfactant dysfunction** `medlineplus.gov/download/genetics/condition/surfactant-dysfunction.pdf` [title, 0 topics, 5 pages]
+- **Swyer syndrome** `medlineplus.gov/download/genetics/condition/swyer-syndrome.pdf` [title, 0 topics, 7 pages]
+- **SYNE1 gene** `medlineplus.gov/download/genetics/gene/syne1.pdf` [title, 0 topics, 3 pages]
+- **SYNGAP1 gene** `medlineplus.gov/download/genetics/gene/syngap1.pdf` [headings, 1 topics, 4 pages]
+  - Novomutations In Autism Implicate The Synaptic Elimination
+- **SYNGAP1-related intellectual disability** `medlineplus.gov/download/genetics/condition/syngap1-related-intellectual-disability.pdf` [title, 0 topics, 4 pages]
+- **Systemic lupus erythematosus** `medlineplus.gov/download/genetics/condition/systemic-lupus-erythematosus.pdf` [title, 0 topics, 6 pages]
+- **Systemic mastocytosis** `medlineplus.gov/download/genetics/condition/systemic-mastocytosis.pdf` [title, 0 topics, 4 pages]
+- **Systemic scleroderma** `medlineplus.gov/download/genetics/condition/systemic-scleroderma.pdf` [title, 0 topics, 5 pages]
+- **Sézary syndrome** `medlineplus.gov/download/genetics/condition/sezary-syndrome.pdf` [title, 0 topics, 4 pages]
+- **T-cell immunodeficiency, congenital alopecia, and nail dystrophy** `medlineplus.gov/download/genetics/condition/t-cell-immunodeficiency-congenital-alopecia-and-nail-dystrophy.pdf` [title, 0 topics, 4 pages]
+- **TAF1 gene** `medlineplus.gov/download/genetics/gene/taf1.pdf` [title, 0 topics, 4 pages]
+- **TAFAZZIN gene** `medlineplus.gov/download/genetics/gene/tafazzin.pdf` [title, 0 topics, 4 pages]
+- **Tangier disease** `medlineplus.gov/download/genetics/condition/tangier-disease.pdf` [title, 0 topics, 4 pages]
+- **TAP1 gene** `medlineplus.gov/download/genetics/gene/tap1.pdf` [title, 0 topics, 3 pages]
+- **TAP2 gene** `medlineplus.gov/download/genetics/gene/tap2.pdf` [title, 0 topics, 3 pages]
+- **TARDBP gene** `medlineplus.gov/download/genetics/gene/tardbp.pdf` [title, 0 topics, 3 pages]
+- **Tarsal-carpal coalition syndrome** `medlineplus.gov/download/genetics/condition/tarsal-carpal-coalition-syndrome.pdf` [title, 0 topics, 3 pages]
+- **Task-specific focal dystonia** `medlineplus.gov/download/genetics/condition/task-specific-focal-dystonia.pdf` [title, 0 topics, 4 pages]
+- **TAT gene** `medlineplus.gov/download/genetics/gene/tat.pdf` [title, 0 topics, 2 pages]
+- **Tay-Sachs disease** `medlineplus.gov/download/genetics/condition/tay-sachs-disease.pdf` [title, 0 topics, 4 pages]
+- **TBC1D20 gene** `medlineplus.gov/download/genetics/gene/tbc1d20.pdf` [title, 0 topics, 3 pages]
+- **TBC1D24 gene** `medlineplus.gov/download/genetics/gene/tbc1d24.pdf` [title, 0 topics, 4 pages]
+- **TBP gene** `medlineplus.gov/download/genetics/gene/tbp.pdf` [title, 0 topics, 4 pages]
+- **TBX1 gene** `medlineplus.gov/download/genetics/gene/tbx1.pdf` [title, 0 topics, 4 pages]
+- **TBX5 gene** `medlineplus.gov/download/genetics/gene/tbx5.pdf` [title, 0 topics, 3 pages]
+- **TBXAS1 gene** `medlineplus.gov/download/genetics/gene/tbxas1.pdf` [title, 0 topics, 3 pages]
+- **TBXT gene** `medlineplus.gov/download/genetics/gene/tbxt.pdf` [title, 0 topics, 3 pages]
+- **TCF4 gene** `medlineplus.gov/download/genetics/gene/tcf4.pdf` [title, 0 topics, 3 pages]
+- **TCHH gene** `medlineplus.gov/download/genetics/gene/tchh.pdf` [title, 0 topics, 3 pages]
+- **TCIRG1 gene** `medlineplus.gov/download/genetics/gene/tcirg1.pdf` [title, 0 topics, 4 pages]
+- **TCN2 gene** `medlineplus.gov/download/genetics/gene/tcn2.pdf` [title, 0 topics, 3 pages]
+- **TCOF1 gene** `medlineplus.gov/download/genetics/gene/tcof1.pdf` [title, 0 topics, 3 pages]
+- **TECPR2 gene** `medlineplus.gov/download/genetics/gene/tecpr2.pdf` [title, 0 topics, 3 pages]
+- **TECTA gene** `medlineplus.gov/download/genetics/gene/tecta.pdf` [title, 0 topics, 4 pages]
+- **TEK gene** `medlineplus.gov/download/genetics/gene/tek.pdf` [title, 0 topics, 3 pages]
+- **TERC gene** `medlineplus.gov/download/genetics/gene/terc.pdf` [title, 0 topics, 5 pages]
+- **Terminal osseous dysplasia** `medlineplus.gov/download/genetics/condition/terminal-osseous-dysplasia.pdf` [title, 0 topics, 4 pages]
+- **TERT gene** `medlineplus.gov/download/genetics/gene/tert.pdf` [title, 0 topics, 6 pages]
+- **TET2 gene** `medlineplus.gov/download/genetics/gene/tet2.pdf` [title, 0 topics, 4 pages]
+- **Tetra-amelia syndrome** `medlineplus.gov/download/genetics/condition/tetra-amelia-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Tetrahydrobiopterin deficiency** `medlineplus.gov/download/genetics/condition/tetrahydrobiopterin-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Tetrasomy 18p** `medlineplus.gov/download/genetics/condition/tetrasomy-18p.pdf` [title, 0 topics, 4 pages]
+- **TFAP2A gene** `medlineplus.gov/download/genetics/gene/tfap2a.pdf` [title, 0 topics, 3 pages]
+- **TFAP2B gene** `medlineplus.gov/download/genetics/gene/tfap2b.pdf` [title, 0 topics, 3 pages]
+- **TFR2 gene** `medlineplus.gov/download/genetics/gene/tfr2.pdf` [title, 0 topics, 3 pages]
+- **TG gene** `medlineplus.gov/download/genetics/gene/tg.pdf` [title, 0 topics, 4 pages]
+- **TGFB1 gene** `medlineplus.gov/download/genetics/gene/tgfb1.pdf` [title, 0 topics, 4 pages]
+- **TGFB2 gene** `medlineplus.gov/download/genetics/gene/tgfb2.pdf` [title, 0 topics, 3 pages]
+- **TGFB3 gene** `medlineplus.gov/download/genetics/gene/tgfb3.pdf` [title, 0 topics, 3 pages]
+- **TGFBI gene** `medlineplus.gov/download/genetics/gene/tgfbi.pdf` [title, 0 topics, 4 pages]
+- **TGFBR1 gene** `medlineplus.gov/download/genetics/gene/tgfbr1.pdf` [title, 0 topics, 4 pages]
+- **TGFBR2 gene** `medlineplus.gov/download/genetics/gene/tgfbr2.pdf` [title, 0 topics, 4 pages]
+- **TGIF1 gene** `medlineplus.gov/download/genetics/gene/tgif1.pdf` [title, 0 topics, 3 pages]
+- **TGM1 gene** `medlineplus.gov/download/genetics/gene/tgm1.pdf` [title, 0 topics, 4 pages]
+- **TGM3 gene** `medlineplus.gov/download/genetics/gene/tgm3.pdf` [title, 0 topics, 3 pages]
+- **TGM5 gene** `medlineplus.gov/download/genetics/gene/tgm5.pdf` [title, 0 topics, 3 pages]
+- **TH gene** `medlineplus.gov/download/genetics/gene/th.pdf` [title, 0 topics, 3 pages]
+- **Thanatophoric dysplasia** `medlineplus.gov/download/genetics/condition/thanatophoric-dysplasia.pdf` [title, 0 topics, 3 pages]
+- **THAP1 gene** `medlineplus.gov/download/genetics/gene/thap1.pdf` [title, 0 topics, 4 pages]
+- **Thiamine-responsive megaloblastic anemia syndrome** `medlineplus.gov/download/genetics/condition/thiamine-responsive-megaloblastic-anemia-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Thiopurine S-methyltransferase deficiency** `medlineplus.gov/download/genetics/condition/thiopurine-s-methyltransferase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **THPO gene** `medlineplus.gov/download/genetics/gene/thpo.pdf` [title, 0 topics, 3 pages]
+- **Thrombocytopenia-absent radius syndrome** `medlineplus.gov/download/genetics/condition/thrombocytopenia-absent-radius-syndrome.pdf` [title, 0 topics, 5 pages]
+- **Thrombotic thrombocytopenic purpura** `medlineplus.gov/download/genetics/condition/thrombotic-thrombocytopenic-purpura.pdf` [title, 0 topics, 4 pages]
+- **Tibial muscular dystrophy** `medlineplus.gov/download/genetics/condition/tibial-muscular-dystrophy.pdf` [title, 0 topics, 4 pages]
+- **Tietz syndrome** `medlineplus.gov/download/genetics/condition/tietz-syndrome.pdf` [title, 0 topics, 4 pages]
+- **TIMM8A gene** `medlineplus.gov/download/genetics/gene/timm8a.pdf` [title, 0 topics, 4 pages]
+- **Timothy syndrome** `medlineplus.gov/download/genetics/condition/timothy-syndrome.pdf` [title, 0 topics, 4 pages]
+- **TINF2 gene** `medlineplus.gov/download/genetics/gene/tinf2.pdf` [title, 0 topics, 4 pages]
+- **TK2 gene** `medlineplus.gov/download/genetics/gene/tk2.pdf` [title, 0 topics, 3 pages]
+- **TK2-related mitochondrial DNA depletion syndrome, myopathic form** `medlineplus.gov/download/genetics/condition/tk2-related-mitochondrial-dna-depletion-syndrome-myopathic-form.pdf` [title, 0 topics, 4 pages]
+- **TMCO1 gene** `medlineplus.gov/download/genetics/gene/tmco1.pdf` [title, 0 topics, 3 pages]
+- **TMEM127 gene** `medlineplus.gov/download/genetics/gene/tmem127.pdf` [title, 0 topics, 3 pages]
+- **TMEM70 gene** `medlineplus.gov/download/genetics/gene/tmem70.pdf` [title, 0 topics, 3 pages]
+- **TMPRSS6 gene** `medlineplus.gov/download/genetics/gene/tmprss6.pdf` [title, 0 topics, 3 pages]
+- **TNFRSF11A gene** `medlineplus.gov/download/genetics/gene/tnfrsf11a.pdf` [title, 0 topics, 5 pages]
+- **TNFRSF11B gene** `medlineplus.gov/download/genetics/gene/tnfrsf11b.pdf` [title, 0 topics, 4 pages]
+- **TNFRSF13B gene** `medlineplus.gov/download/genetics/gene/tnfrsf13b.pdf` [title, 0 topics, 4 pages]
+- **TNFRSF1A gene** `medlineplus.gov/download/genetics/gene/tnfrsf1a.pdf` [title, 0 topics, 4 pages]
+- **TNNI2 gene** `medlineplus.gov/download/genetics/gene/tnni2.pdf` [title, 0 topics, 3 pages]
+- **TNNI3 gene** `medlineplus.gov/download/genetics/gene/tnni3.pdf` [title, 0 topics, 4 pages]
+- **TNNT2 gene** `medlineplus.gov/download/genetics/gene/tnnt2.pdf` [title, 0 topics, 4 pages]
+- **TNNT3 gene** `medlineplus.gov/download/genetics/gene/tnnt3.pdf` [title, 0 topics, 3 pages]
+- **TNXB gene** `medlineplus.gov/download/genetics/gene/tnxb.pdf` [title, 0 topics, 4 pages]
+- **TOR1A gene** `medlineplus.gov/download/genetics/gene/tor1a.pdf` [title, 0 topics, 5 pages]
+- **Tourette syndrome** `medlineplus.gov/download/genetics/condition/tourette-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Townes-Brocks Syndrome** `medlineplus.gov/download/genetics/condition/townes-brocks-syndrome.pdf` [title, 0 topics, 4 pages]
+- **TP53 gene** `medlineplus.gov/download/genetics/gene/tp53.pdf` [title, 0 topics, 7 pages]
+- **TP63 gene** `medlineplus.gov/download/genetics/gene/tp63.pdf` [title, 0 topics, 5 pages]
+- **TPI1 gene** `medlineplus.gov/download/genetics/gene/tpi1.pdf` [title, 0 topics, 3 pages]
+- **TPM2 gene** `medlineplus.gov/download/genetics/gene/tpm2.pdf` [title, 0 topics, 4 pages]
+- **TPM3 gene** `medlineplus.gov/download/genetics/gene/tpm3.pdf` [title, 0 topics, 4 pages]
+- **TPMT gene** `medlineplus.gov/download/genetics/gene/tpmt.pdf` [title, 0 topics, 3 pages]
+- **TPO gene** `medlineplus.gov/download/genetics/gene/tpo.pdf` [title, 0 topics, 3 pages]
+- **TPP1 gene** `medlineplus.gov/download/genetics/gene/tpp1.pdf` [title, 0 topics, 4 pages]
+- **Transcobalamin deficiency** `medlineplus.gov/download/genetics/condition/transcobalamin-deficiency.pdf` [title, 0 topics, 3 pages]
+- **Transthyretin amyloidosis** `medlineplus.gov/download/genetics/condition/transthyretin-amyloidosis.pdf` [title, 0 topics, 4 pages]
+- **TRAPPC2 gene** `medlineplus.gov/download/genetics/gene/trappc2.pdf` [title, 0 topics, 3 pages]
+- **Treacher Collins syndrome** `medlineplus.gov/download/genetics/condition/treacher-collins-syndrome.pdf` [title, 0 topics, 4 pages]
+- **TREM2 gene** `medlineplus.gov/download/genetics/gene/trem2.pdf` [title, 0 topics, 4 pages]
+- **TREX1 gene** `medlineplus.gov/download/genetics/gene/trex1.pdf` [title, 0 topics, 5 pages]
+- **Trichohepatoenteric syndrome** `medlineplus.gov/download/genetics/condition/trichohepatoenteric-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Trichorhinophalangeal syndrome type I** `medlineplus.gov/download/genetics/condition/trichorhinophalangeal-syndrome-type-i.pdf` [title, 0 topics, 4 pages]
+- **Trichorhinophalangeal syndrome type II** `medlineplus.gov/download/genetics/condition/trichorhinophalangeal-syndrome-type-ii.pdf` [title, 0 topics, 4 pages]
+- **Trichothiodystrophy** `medlineplus.gov/download/genetics/condition/trichothiodystrophy.pdf` [title, 0 topics, 6 pages]
+- **Trimethylaminuria** `medlineplus.gov/download/genetics/condition/trimethylaminuria.pdf` [title, 0 topics, 4 pages]
+- **Triosephosphate isomerase deficiency** `medlineplus.gov/download/genetics/condition/triosephosphate-isomerase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **TRIP11 gene** `medlineplus.gov/download/genetics/gene/trip11.pdf` [title, 0 topics, 3 pages]
+- **TRIP13 gene** `medlineplus.gov/download/genetics/gene/trip13.pdf` [title, 0 topics, 3 pages]
+- **Triple A syndrome** `medlineplus.gov/download/genetics/condition/triple-a-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Trisomy 13** `medlineplus.gov/download/genetics/condition/trisomy-13.pdf` [title, 0 topics, 4 pages]
+- **Trisomy 18** `medlineplus.gov/download/genetics/condition/trisomy-18.pdf` [title, 0 topics, 5 pages]
+- **Trisomy X** `medlineplus.gov/download/genetics/condition/trisomy-x.pdf` [title, 0 topics, 3 pages]
+- **TRNT1 deficiency** `medlineplus.gov/download/genetics/condition/trnt1-deficiency.pdf` [title, 0 topics, 5 pages]
+- **TRNT1 gene** `medlineplus.gov/download/genetics/gene/trnt1.pdf` [title, 0 topics, 4 pages]
+- **Troyer syndrome** `medlineplus.gov/download/genetics/condition/troyer-syndrome.pdf` [title, 0 topics, 5 pages]
+- **TRPM1 gene** `medlineplus.gov/download/genetics/gene/trpm1.pdf` [title, 0 topics, 3 pages]
+- **TRPM4 gene** `medlineplus.gov/download/genetics/gene/trpm4.pdf` [title, 0 topics, 3 pages]
+- **TRPM6 gene** `medlineplus.gov/download/genetics/gene/trpm6.pdf` [title, 0 topics, 3 pages]
+- **TRPS1 gene** `medlineplus.gov/download/genetics/gene/trps1.pdf` [title, 0 topics, 3 pages]
+- **TRPV4 gene** `medlineplus.gov/download/genetics/gene/trpv4.pdf` [title, 0 topics, 6 pages]
+- **TSC1 gene** `medlineplus.gov/download/genetics/gene/tsc1.pdf` [title, 0 topics, 4 pages]
+- **TSC2 gene** `medlineplus.gov/download/genetics/gene/tsc2.pdf` [title, 0 topics, 3 pages]
+- **TSEN2 gene** `medlineplus.gov/download/genetics/gene/tsen2.pdf` [title, 0 topics, 3 pages]
+- **TSEN34 gene** `medlineplus.gov/download/genetics/gene/tsen34.pdf` [title, 0 topics, 3 pages]
+- **TSEN54 gene** `medlineplus.gov/download/genetics/gene/tsen54.pdf` [title, 0 topics, 4 pages]
+- **TSHB gene** `medlineplus.gov/download/genetics/gene/tshb.pdf` [title, 0 topics, 3 pages]
+- **TSHR gene** `medlineplus.gov/download/genetics/gene/tshr.pdf` [title, 0 topics, 4 pages]
+- **TSPYL1 gene** `medlineplus.gov/download/genetics/gene/tspyl1.pdf` [title, 0 topics, 3 pages]
+- **TTN gene** `medlineplus.gov/download/genetics/gene/ttn.pdf` [title, 0 topics, 6 pages]
+- **TTPA gene** `medlineplus.gov/download/genetics/gene/ttpa.pdf` [title, 0 topics, 3 pages]
+- **TTR gene** `medlineplus.gov/download/genetics/gene/ttr.pdf` [title, 0 topics, 3 pages]
+- **TUBA1A gene** `medlineplus.gov/download/genetics/gene/tuba1a.pdf` [title, 0 topics, 3 pages]
+- **TUBB2B gene** `medlineplus.gov/download/genetics/gene/tubb2b.pdf` [title, 0 topics, 4 pages]
+- **TUBB3 gene** `medlineplus.gov/download/genetics/gene/tubb3.pdf` [title, 0 topics, 4 pages]
+- **TUBB4A gene** `medlineplus.gov/download/genetics/gene/tubb4a.pdf` [title, 0 topics, 4 pages]
+- **TUBB4A-related leukodystrophy** `medlineplus.gov/download/genetics/condition/tubb4a-related-leukodystrophy.pdf` [title, 0 topics, 5 pages]
+- **Tuberous sclerosis complex** `medlineplus.gov/download/genetics/condition/tuberous-sclerosis-complex.pdf` [title, 0 topics, 4 pages]
+- **Tubular aggregate myopathy** `medlineplus.gov/download/genetics/condition/tubular-aggregate-myopathy.pdf` [title, 0 topics, 4 pages]
+- **Tumor necrosis factor receptor-associated periodic syndrome** `medlineplus.gov/download/genetics/condition/tumor-necrosis-factor-receptor-associated-periodic-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Turner syndrome** `medlineplus.gov/download/genetics/condition/turner-syndrome.pdf` [title, 0 topics, 4 pages]
+- **TWIST1 gene** `medlineplus.gov/download/genetics/gene/twist1.pdf` [title, 0 topics, 4 pages]
+- **TWNK gene** `medlineplus.gov/download/genetics/gene/twnk.pdf` [title, 0 topics, 5 pages]
+- **TXNL4A gene** `medlineplus.gov/download/genetics/gene/txnl4a.pdf` [title, 0 topics, 3 pages]
+- **TYMP gene** `medlineplus.gov/download/genetics/gene/tymp.pdf` [title, 0 topics, 4 pages]
+- **Type 1 diabetes** `medlineplus.gov/download/genetics/condition/type-1-diabetes.pdf` [title, 0 topics, 6 pages]
+- **Type 2 diabetes** `medlineplus.gov/download/genetics/condition/type-2-diabetes.pdf` [title, 0 topics, 7 pages]
+- **Type A insulin resistance syndrome** `medlineplus.gov/download/genetics/condition/type-a-insulin-resistance-syndrome.pdf` [title, 0 topics, 4 pages]
+- **TYR gene** `medlineplus.gov/download/genetics/gene/tyr.pdf` [title, 0 topics, 3 pages]
+- **TYROBP gene** `medlineplus.gov/download/genetics/gene/tyrobp.pdf` [title, 0 topics, 4 pages]
+- **Tyrosine hydroxylase deficiency** `medlineplus.gov/download/genetics/condition/tyrosine-hydroxylase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **Tyrosinemia** `medlineplus.gov/download/genetics/condition/tyrosinemia.pdf` [title, 0 topics, 4 pages]
+- **TYRP1 gene** `medlineplus.gov/download/genetics/gene/tyrp1.pdf` [title, 0 topics, 3 pages]
+- **UBA1 gene** `medlineplus.gov/download/genetics/gene/uba1.pdf` [title, 0 topics, 4 pages]
+- **UBE3A gene** `medlineplus.gov/download/genetics/gene/ube3a.pdf` [title, 0 topics, 5 pages]
+- **UBE3B gene** `medlineplus.gov/download/genetics/gene/ube3b.pdf` [title, 0 topics, 3 pages]
+- **UCHL1 gene** `medlineplus.gov/download/genetics/gene/uchl1.pdf` [title, 0 topics, 4 pages]
+- **UGT1A1 gene** `medlineplus.gov/download/genetics/gene/ugt1a1.pdf` [title, 0 topics, 4 pages]
+- **Ulcerative colitis** `medlineplus.gov/download/genetics/condition/ulcerative-colitis.pdf` [title, 0 topics, 5 pages]
+- **UMOD gene** `medlineplus.gov/download/genetics/gene/umod.pdf` [title, 0 topics, 3 pages]
+- **UNC13D gene** `medlineplus.gov/download/genetics/gene/unc13d.pdf` [title, 0 topics, 4 pages]
+- **UNC80 deficiency** `medlineplus.gov/download/genetics/condition/unc80-deficiency.pdf` [title, 0 topics, 4 pages]
+- **UNC80 gene** `medlineplus.gov/download/genetics/gene/unc80.pdf` [title, 0 topics, 3 pages]
+- **Uncombable hair syndrome** `medlineplus.gov/download/genetics/condition/uncombable-hair-syndrome.pdf` [title, 0 topics, 3 pages]
+- **Understanding Medical Words Tutorial** `medlineplus.gov/medwords/Tutorial_Understanding_Medical_Words.pdf` [outline, 11 topics, 25 pages]
+  - MedlinePlus: Understanding Medical Words Tutorial
+- **UPB1 gene** `medlineplus.gov/download/genetics/gene/upb1.pdf` [title, 0 topics, 3 pages]
+- **UROD gene** `medlineplus.gov/download/genetics/gene/urod.pdf` [title, 0 topics, 3 pages]
+- **UROS gene** `medlineplus.gov/download/genetics/gene/uros.pdf` [title, 0 topics, 4 pages]
+- **USB1 gene** `medlineplus.gov/download/genetics/gene/usb1.pdf` [title, 0 topics, 4 pages]
+- **USH2A gene** `medlineplus.gov/download/genetics/gene/ush2a.pdf` [title, 0 topics, 4 pages]
+- **Usher syndrome** `medlineplus.gov/download/genetics/condition/usher-syndrome.pdf` [title, 0 topics, 6 pages]
+- **UTP4 gene** `medlineplus.gov/download/genetics/gene/utp4.pdf` [title, 0 topics, 3 pages]
+- **UV-sensitive syndrome** `medlineplus.gov/download/genetics/condition/uv-sensitive-syndrome.pdf` [title, 0 topics, 4 pages]
+- **UVSSA gene** `medlineplus.gov/download/genetics/gene/uvssa.pdf` [title, 0 topics, 3 pages]
+- **VACTERL association** `medlineplus.gov/download/genetics/condition/vacterl-association.pdf` [title, 0 topics, 3 pages]
+- **Van der Woude syndrome** `medlineplus.gov/download/genetics/condition/van-der-woude-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Variants and Health** `medlineplus.gov/download/genetics/understanding/mutationsanddisorders.pdf` [headings, 1 topics, 41 pages]
+  - Contents
+- **VCAN gene** `medlineplus.gov/download/genetics/gene/vcan.pdf` [title, 0 topics, 3 pages]
+- **VCP gene** `medlineplus.gov/download/genetics/gene/vcp.pdf` [title, 0 topics, 4 pages]
+- **VDR gene** `medlineplus.gov/download/genetics/gene/vdr.pdf` [title, 0 topics, 4 pages]
+- **Very long-chain acyl-CoA dehydrogenase deficiency** `medlineplus.gov/download/genetics/condition/very-long-chain-acyl-coa-dehydrogenase-deficiency.pdf` [title, 0 topics, 4 pages]
+- **VEXAS syndrome** `medlineplus.gov/download/genetics/condition/vexas-syndrome.pdf` [title, 0 topics, 4 pages]
+- **VHL gene** `medlineplus.gov/download/genetics/gene/vhl.pdf` [title, 0 topics, 5 pages]
+- **Vibratory urticaria** `medlineplus.gov/download/genetics/condition/vibratory-urticaria.pdf` [title, 0 topics, 3 pages]
+- **Vici syndrome** `medlineplus.gov/download/genetics/condition/vici-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Vitamin D-dependent rickets** `medlineplus.gov/download/genetics/condition/vitamin-d-dependent-rickets.pdf` [title, 0 topics, 5 pages]
+- **Vitelliform macular dystrophy** `medlineplus.gov/download/genetics/condition/vitelliform-macular-dystrophy.pdf` [title, 0 topics, 4 pages]
+- **Vitiligo** `medlineplus.gov/download/genetics/condition/vitiligo.pdf` [title, 0 topics, 5 pages]
+- **VKORC1 gene** `medlineplus.gov/download/genetics/gene/vkorc1.pdf` [title, 0 topics, 4 pages]
+- **VLDLR gene** `medlineplus.gov/download/genetics/gene/vldlr.pdf` [title, 0 topics, 3 pages]
+- **VLDLR-associated cerebellar hypoplasia** `medlineplus.gov/download/genetics/condition/vldlr-associated-cerebellar-hypoplasia.pdf` [title, 0 topics, 4 pages]
+- **Vohwinkel syndrome** `medlineplus.gov/download/genetics/condition/vohwinkel-syndrome.pdf` [title, 0 topics, 5 pages]
+- **Von Hippel-Lindau syndrome** `medlineplus.gov/download/genetics/condition/von-hippel-lindau-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Von Willebrand disease** `medlineplus.gov/download/genetics/condition/von-willebrand-disease.pdf` [title, 0 topics, 5 pages]
+- **VPS13A gene** `medlineplus.gov/download/genetics/gene/vps13a.pdf` [title, 0 topics, 3 pages]
+- **VPS13B gene** `medlineplus.gov/download/genetics/gene/vps13b.pdf` [title, 0 topics, 4 pages]
+- **VRK1 gene** `medlineplus.gov/download/genetics/gene/vrk1.pdf` [title, 0 topics, 4 pages]
+- **VWF gene** `medlineplus.gov/download/genetics/gene/vwf.pdf` [title, 0 topics, 3 pages]
+- **Waardenburg syndrome** `medlineplus.gov/download/genetics/condition/waardenburg-syndrome.pdf` [title, 0 topics, 5 pages]
+- **Wagner syndrome** `medlineplus.gov/download/genetics/condition/wagner-syndrome.pdf` [title, 0 topics, 3 pages]
+- **WAGR syndrome** `medlineplus.gov/download/genetics/condition/wagr-syndrome.pdf` [title, 0 topics, 5 pages]
+- **Waldenström macroglobulinemia** `medlineplus.gov/download/genetics/condition/waldenstrom-macroglobulinemia.pdf` [title, 0 topics, 5 pages]
+- **Walker-Warburg syndrome** `medlineplus.gov/download/genetics/condition/walker-warburg-syndrome.pdf` [title, 0 topics, 5 pages]
+- **Warfarin resistance** `medlineplus.gov/download/genetics/condition/warfarin-resistance.pdf` [title, 0 topics, 4 pages]
+- **Warfarin sensitivity** `medlineplus.gov/download/genetics/condition/warfarin-sensitivity.pdf` [title, 0 topics, 5 pages]
+- **Warsaw breakage syndrome** `medlineplus.gov/download/genetics/condition/warsaw-breakage-syndrome.pdf` [title, 0 topics, 3 pages]
+- **WAS gene** `medlineplus.gov/download/genetics/gene/was.pdf` [title, 0 topics, 4 pages]
+- **WASHC5 gene** `medlineplus.gov/download/genetics/gene/washc5.pdf` [title, 0 topics, 4 pages]
+- **WDR19 gene** `medlineplus.gov/download/genetics/gene/wdr19.pdf` [title, 0 topics, 4 pages]
+- **WDR35 gene** `medlineplus.gov/download/genetics/gene/wdr35.pdf` [title, 0 topics, 4 pages]
+- **WDR45 gene** `medlineplus.gov/download/genetics/gene/wdr45.pdf` [title, 0 topics, 3 pages]
+- **Weaver syndrome** `medlineplus.gov/download/genetics/condition/weaver-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Weill-Marchesani syndrome** `medlineplus.gov/download/genetics/condition/weill-marchesani-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Weissenbacher-Zweymüller syndrome** `medlineplus.gov/download/genetics/condition/weissenbacher-zweymuller-syndrome.pdf` [title, 0 topics, 3 pages]
+- **Werner syndrome** `medlineplus.gov/download/genetics/condition/werner-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Weyers acrofacial dysostosis** `medlineplus.gov/download/genetics/condition/weyers-acrofacial-dysostosis.pdf` [title, 0 topics, 3 pages]
+- **WFS1 gene** `medlineplus.gov/download/genetics/gene/wfs1.pdf` [title, 0 topics, 5 pages]
+- **White sponge nevus** `medlineplus.gov/download/genetics/condition/white-sponge-nevus.pdf` [title, 0 topics, 4 pages]
+- **White-Sutton syndrome** `medlineplus.gov/download/genetics/condition/white-sutton-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Wiedemann-Rautenstrauch syndrome** `medlineplus.gov/download/genetics/condition/wiedemann-rautenstrauch-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Williams syndrome** `medlineplus.gov/download/genetics/condition/williams-syndrome.pdf` [title, 0 topics, 6 pages]
+- **Wilms tumor** `medlineplus.gov/download/genetics/condition/wilms-tumor.pdf` [title, 0 topics, 6 pages]
+- **Wilson disease** `medlineplus.gov/download/genetics/condition/wilson-disease.pdf` [title, 0 topics, 4 pages]
+- **Winchester syndrome** `medlineplus.gov/download/genetics/condition/winchester-syndrome.pdf` [title, 0 topics, 3 pages]
+- **Wiskott-Aldrich syndrome** `medlineplus.gov/download/genetics/condition/wiskott-aldrich-syndrome.pdf` [title, 0 topics, 4 pages]
+- **WNK1 gene** `medlineplus.gov/download/genetics/gene/wnk1.pdf` [title, 0 topics, 5 pages]
+- **WNK4 gene** `medlineplus.gov/download/genetics/gene/wnk4.pdf` [title, 0 topics, 3 pages]
+- **WNT10A gene** `medlineplus.gov/download/genetics/gene/wnt10a.pdf` [title, 0 topics, 4 pages]
+- **WNT3 gene** `medlineplus.gov/download/genetics/gene/wnt3.pdf` [title, 0 topics, 3 pages]
+- **WNT4 gene** `medlineplus.gov/download/genetics/gene/wnt4.pdf` [title, 0 topics, 4 pages]
+- **WNT5A gene** `medlineplus.gov/download/genetics/gene/wnt5a.pdf` [title, 0 topics, 3 pages]
+- **Wolf-Hirschhorn syndrome** `medlineplus.gov/download/genetics/condition/wolf-hirschhorn-syndrome.pdf` [title, 0 topics, 5 pages]
+- **Wolff-Parkinson-White syndrome** `medlineplus.gov/download/genetics/condition/wolff-parkinson-white-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Wolfram syndrome** `medlineplus.gov/download/genetics/condition/wolfram-syndrome.pdf` [title, 0 topics, 5 pages]
+- **Woodhouse-Sakati syndrome** `medlineplus.gov/download/genetics/condition/woodhouse-sakati-syndrome.pdf` [title, 0 topics, 4 pages]
+- **WRN gene** `medlineplus.gov/download/genetics/gene/wrn.pdf` [title, 0 topics, 4 pages]
+- **WT1 gene** `medlineplus.gov/download/genetics/gene/wt1.pdf` [title, 0 topics, 5 pages]
+- **WWP1 gene** `medlineplus.gov/download/genetics/gene/wwp1.pdf` [title, 0 topics, 3 pages]
+- **X chromosome** `medlineplus.gov/download/genetics/chromosome/x.pdf` [title, 0 topics, 9 pages]
+- **X-linked acrogigantism** `medlineplus.gov/download/genetics/condition/x-linked-acrogigantism.pdf` [title, 0 topics, 5 pages]
+- **X-linked adrenal hypoplasia congenita** `medlineplus.gov/download/genetics/condition/x-linked-adrenal-hypoplasia-congenita.pdf` [title, 0 topics, 4 pages]
+- **X-linked adrenoleukodystrophy** `medlineplus.gov/download/genetics/condition/x-linked-adrenoleukodystrophy.pdf` [title, 0 topics, 5 pages]
+- **X-linked agammaglobulinemia** `medlineplus.gov/download/genetics/condition/x-linked-agammaglobulinemia.pdf` [title, 0 topics, 4 pages]
+- **X-linked cardiac valvular dysplasia** `medlineplus.gov/download/genetics/condition/x-linked-cardiac-valvular-dysplasia.pdf` [title, 0 topics, 4 pages]
+- **X-linked chondrodysplasia punctata 1** `medlineplus.gov/download/genetics/condition/x-linked-chondrodysplasia-punctata-1.pdf` [title, 0 topics, 4 pages]
+- **X-linked chondrodysplasia punctata 2** `medlineplus.gov/download/genetics/condition/x-linked-chondrodysplasia-punctata-2.pdf` [title, 0 topics, 5 pages]
+- **X-linked congenital stationary night blindness** `medlineplus.gov/download/genetics/condition/x-linked-congenital-stationary-night-blindness.pdf` [title, 0 topics, 5 pages]
+- **X-linked creatine deficiency** `medlineplus.gov/download/genetics/condition/x-linked-creatine-deficiency.pdf` [title, 0 topics, 4 pages]
+- **X-linked dilated cardiomyopathy** `medlineplus.gov/download/genetics/condition/x-linked-dilated-cardiomyopathy.pdf` [title, 0 topics, 4 pages]
+- **X-linked dystonia-parkinsonism** `medlineplus.gov/download/genetics/condition/x-linked-dystonia-parkinsonism.pdf` [title, 0 topics, 4 pages]
+- **X-linked hyper IgM syndrome** `medlineplus.gov/download/genetics/condition/x-linked-hyper-igm-syndrome.pdf` [title, 0 topics, 4 pages]
+- **X-linked immunodeficiency with magnesium defect, Epstein-Barr virus infection, and neoplasia** `medlineplus.gov/download/genetics/condition/x-linked-immunodeficiency-with-magnesium-defect-epstein-barr-virus-infection-and-neoplasia.pdf` [title, 0 topics, 4 pages]
+- **X-linked infantile nystagmus** `medlineplus.gov/download/genetics/condition/x-linked-infantile-nystagmus.pdf` [title, 0 topics, 5 pages]
+- **X-linked infantile spinal muscular atrophy** `medlineplus.gov/download/genetics/condition/x-linked-infantile-spinal-muscular-atrophy.pdf` [title, 0 topics, 4 pages]
+- **X-linked intellectual disability, Siderius type** `medlineplus.gov/download/genetics/condition/x-linked-intellectual-disability-siderius-type.pdf` [title, 0 topics, 4 pages]
+- **X-linked juvenile retinoschisis** `medlineplus.gov/download/genetics/condition/x-linked-juvenile-retinoschisis.pdf` [title, 0 topics, 4 pages]
+- **X-linked lissencephaly with abnormal genitalia** `medlineplus.gov/download/genetics/condition/x-linked-lissencephaly-with-abnormal-genitalia.pdf` [title, 0 topics, 4 pages]
+- **X-linked lymphoproliferative disease** `medlineplus.gov/download/genetics/condition/x-linked-lymphoproliferative-disease.pdf` [title, 0 topics, 5 pages]
+- **X-linked myotubular myopathy** `medlineplus.gov/download/genetics/condition/x-linked-myotubular-myopathy.pdf` [title, 0 topics, 5 pages]
+- **X-linked severe combined immunodeficiency** `medlineplus.gov/download/genetics/condition/x-linked-severe-combined-immunodeficiency.pdf` [title, 0 topics, 4 pages]
+- **X-linked sideroblastic anemia** `medlineplus.gov/download/genetics/condition/x-linked-sideroblastic-anemia.pdf` [title, 0 topics, 4 pages]
+- **X-linked sideroblastic anemia and ataxia** `medlineplus.gov/download/genetics/condition/x-linked-sideroblastic-anemia-and-ataxia.pdf` [title, 0 topics, 4 pages]
+- **X-linked spondyloepiphyseal dysplasia tarda** `medlineplus.gov/download/genetics/condition/x-linked-spondyloepiphyseal-dysplasia-tarda.pdf` [title, 0 topics, 4 pages]
+- **X-linked thrombocytopenia** `medlineplus.gov/download/genetics/condition/x-linked-thrombocytopenia.pdf` [title, 0 topics, 4 pages]
+- **XDH gene** `medlineplus.gov/download/genetics/gene/xdh.pdf` [title, 0 topics, 3 pages]
+- **Xeroderma pigmentosum** `medlineplus.gov/download/genetics/condition/xeroderma-pigmentosum.pdf` [title, 0 topics, 6 pages]
+- **Xia-Gibbs syndrome** `medlineplus.gov/download/genetics/condition/xia-gibbs-syndrome.pdf` [title, 0 topics, 4 pages]
+- **XIAP gene** `medlineplus.gov/download/genetics/gene/xiap.pdf` [title, 0 topics, 3 pages]
+- **XK gene** `medlineplus.gov/download/genetics/gene/xk.pdf` [title, 0 topics, 3 pages]
+- **XPA gene** `medlineplus.gov/download/genetics/gene/xpa.pdf` [title, 0 topics, 3 pages]
+- **XPC gene** `medlineplus.gov/download/genetics/gene/xpc.pdf` [title, 0 topics, 4 pages]
+- **Y chromosome** `medlineplus.gov/download/genetics/chromosome/y.pdf` [title, 0 topics, 4 pages]
+- **Y chromosome infertility** `medlineplus.gov/download/genetics/condition/y-chromosome-infertility.pdf` [title, 0 topics, 4 pages]
+- **Yao syndrome** `medlineplus.gov/download/genetics/condition/yao-syndrome.pdf` [title, 0 topics, 4 pages]
+- **Yuan-Harel-Lupski syndrome** `medlineplus.gov/download/genetics/condition/yuan-harel-lupski-syndrome.pdf` [title, 0 topics, 4 pages]
+- **YWHAE gene** `medlineplus.gov/download/genetics/gene/ywhae.pdf` [title, 0 topics, 4 pages]
+- **YY1AP1 gene** `medlineplus.gov/download/genetics/gene/yy1ap1.pdf` [title, 0 topics, 3 pages]
+- **ZAP70 gene** `medlineplus.gov/download/genetics/gene/zap70.pdf` [title, 0 topics, 3 pages]
+- **ZAP70-related severe combined immunodeficiency** `medlineplus.gov/download/genetics/condition/zap70-related-severe-combined-immunodeficiency.pdf` [title, 0 topics, 4 pages]
+- **ZEB2 gene** `medlineplus.gov/download/genetics/gene/zeb2.pdf` [title, 0 topics, 4 pages]
+- **Zellweger spectrum disorder** `medlineplus.gov/download/genetics/condition/zellweger-spectrum-disorder.pdf` [title, 0 topics, 6 pages]
+- **ZFP57 gene** `medlineplus.gov/download/genetics/gene/zfp57.pdf` [title, 0 topics, 4 pages]
+- **ZFYVE26 gene** `medlineplus.gov/download/genetics/gene/zfyve26.pdf` [title, 0 topics, 3 pages]
+- **ZIC2 gene** `medlineplus.gov/download/genetics/gene/zic2.pdf` [title, 0 topics, 4 pages]
+- **ZMPSTE24 gene** `medlineplus.gov/download/genetics/gene/zmpste24.pdf` [title, 0 topics, 3 pages]
+- **ZMYM2 gene** `medlineplus.gov/download/genetics/gene/zmym2.pdf` [title, 0 topics, 3 pages]
+- **ZNF341 gene** `medlineplus.gov/download/genetics/gene/znf341.pdf` [title, 0 topics, 3 pages]
+
+### wwwnc.cdc.gov_en_all_2024-11 (5 PDFs)
+
+- **Una guía de los CDC para LOS viajeros** `wwwnc.cdc.gov/travel/files/zika-travel-brochure-sp.pdf` [headings, 7 topics, 10 pages]
+  - Zika; Para Los Viajeros; Detengaelzika; Fueramosquitos; Consejo:; Usecondones; Cambiodeitinerario
+- **XDR Typhoid Fever in Pakistan (Bengali translation)** `wwwnc.cdc.gov/travel/files/xdr-typhoid-fever-pakistan-thn-bengali-h.pdf` [title, 0 topics, 2 pages]
+- **XDR Typhoid Fever in Pakistan (Hindi translation)** `wwwnc.cdc.gov/travel/files/xdr-typhoid-fever-pakistan-thn-hindi-h.pdf` [outline, 4 topics, 2 pages]
+  - स्तर 4 - सभी यात्राओं से बचें; स्तर 3 - अनावश्यक यात्रा पर पुनर्विचार करें; स्तर 2 - बढ़ी हुई सावधानियों का पालन करें;  पाकिस्तान से आने या वहां जाने वाले यात्रियों में व्यापक रूप से दवा-प्रतिरोधी साल्मोनेला टाइफी संक्रमण और इराक के यात्रियों में सेफ्ट्रिएक्सोन-प्रतिरोधी साल्मोनेला सीरोटाइप टाइफी संक्रमण पर रिपोर्ट पर अपडेट — संयुक्त राज्य अमरीका, 2018–2019 (cdc.gov)
+- **XDR Typhoid Fever in Pakistan (Urdu translation)** `wwwnc.cdc.gov/travel/files/xdr-typhoid-fever-pakistan-thn-urdu-h.pdf` [outline, 4 topics, 2 pages]
+  - سطح 4 - تمام سفر سے گریز کریں۔; سطح 3 - غیر ضروری سفر پر نظر ثانی کریں۔; لیول 2 - بہتر احتیاطی تدابیر پر عمل کریں۔;  پاکستان آنے والے یا پاکستان سے آنے والے مسافروں میں توسیعی پیمانے پر دوا کے لیے مزاحم سالمونیلا سیرو ٹائپ ٹائیفی انفیکشنز اور عراق جانے والے مسافروں میں کیفتریازونی- مزاحم سالمونیلا سیروٹائپ ٹائفی انفیکشنز کی رپورٹ — ریاستہائے متحدہ، 2019–2018 (cdc....
+- **Zika: A CDC Guide for Travelers** `wwwnc.cdc.gov/travel/files/zika-travel-brochure-508.pdf` [headings, 7 topics, 10 pages]
+  - A Cdc Guide For; Zika; Travelers; Stopzika; Bugoff; Usecondoms; Changeofitinerary
+
+### zimgit-post-disaster_en_2024-05 (108 PDFs)
+
+- **"An incredible amount of extremely useful information on the subject of knots, hitches,** `files/Knots (3).pdf` [headings, 73 topics, 152 pages]
+  - Barnes; Book S; Ne W Yor K; Part One; Par T On E; Hempen And Synthetic Ropes; Chapter One; The Construction And Care Of Ropes 15; The Construction And Care Of Ropes 17; The Construction And Care Of Ropes 19; The Construction And Care Of Ropes 21; The Construction And Care Of Ropes 23; The Construction And Care Of Ropes 25; The Construction And Care Of Ropes 27; Chapter Two; Hitches With A Single End 29; Hitches With A Single End 31; Hitches With A Single End 33; Hitches With A Single End 35; Hitches With A Single End 37; Hitches With A Single End 39; Hitches With A Single End 41; Hitches With A Single End 43; Chapter Three; Knots Joining Two Ropes 45; … 48 more
+- **(. Ao?-yb 370 NUCLEAR WINTER: THE ANTHROPOLOGY** `files/Nuclear Threats (1).pdf` [headings, 72 topics, 95 pages]
+  - Nuclear Winter: The Anthropology; Of Human Survival; Nuclear Winter: The Anthropology Of Human Survival; Preface; Subject Guide; Panelists; Nuclear Winter; Bumsted 3; Jones 5; Jones 7; Jones 9; Dirks 11; Dirks 13; Dirks 15; Dirks 17; Dirks 19; Dirks 21; Armelagos 23; Armelagos 25; Armelagos 27; Armelagos 29; Bateson 31; Bateson 33; Bateson 35; Bateson 37; … 47 more
+- **1 THE OLD FARMER’S ALMANAC HOW TO START A** `files/Food Preparation (19).pdf` [headings, 20 topics, 21 pages]
+  - How To Start A; Vegetable Garden; Free Beginners Guide To Gardening; Index; How To Start A Vegetable Garden; Learn More; Choosing Which Vegetables To Grow; Free Sample Garden Plans; Benefits Of Garden Planning Software; Choosing A Location For Your Garden; Soil Preparation: Building The Soil; Sowing Seeds; Transplanting In The Ground; Fertilizing; Compost Tea; Plant Growing Guides; Garden Pests; Raised Bed Gardening; Container Gardening; Preparing Your Garden For Winter
+- **1999_Dutch_Oven_Cookbook.pdf** `files/Food Preparation (4).pdf` [headings, 90 topics, 27 pages]
+  - Dutch Oven Cooking; Introduction; What Your Dutch Oven Can Do; A Little About The Dutch Oven; Other Things You Will Need; Preparation Of Your Oven; Cleaning Your Oven; Tips On Cooking Techniques; Measurements; Substitutions; Beef Main Dishes; Sausage Balls; Poor Man'S Steak; Pizza Hot Dish; Hungarian Goulash; Beef Goulash; Beef Burgundy; Swiss Steak; Steak And Mushrooms; French Style Roast Beef; Corned Beef And Cabbage; Round Steak Hawaiian; Flank Steak Teriyaki; Meat Loaf; Corned Beef With Dijon Glaze; … 65 more
+- **2011 wild edible directory.pdf** `files/Foraging (1).pdf` [title, 0 topics, 76 pages]
+- **22\wq22.PDF** `files/Water (1).pdf` [headings, 5 topics, 4 pages]
+  - Distillation; Distillation Units; Operation, Maintenance And Cost; Certification And Validation; Summary
+- **42511cvr** `files/First Aid and Medicine (3).pdf` [outline, 21 topics, 224 pages]
+  - FM 4-25.11 (FM 21-11)
+- **A Guide to Missouri's Edible and Poisonous Mushrooms** `files/Foraging (7).pdf` [outline, 9 topics, 48 pages]
+  - Structure Bookmarks
+- **animal care, banjos and dulcimers, hide tanning, summer and fall wild plant foods, butter churns,** `files/Traditional Ways (3).pdf` [headings, 202 topics, 506 pages]
+  - Eliot Wigginton; Acknowledgments; Contents; Introduction; Introduction 11; Introduction 13; Introduction 15; Introduction 17; Introduction 19; Plate 1; Simmie Free; Moonshiner; Simmie Free 23; Simmie Free 25; Simmie Free 27; Plate 3; Simmie Free 29; Simmie Free 31; Simmie Free 33; Simmie Free 35; Hunter; Simmie Free 39; Simmie Free 41; Simmie Free 43; Simmie Free 45; … 177 more
+- **Around the Farm** `files/First Aid and Medicine (6).pdf` [outline, 197 topics, 278 pages]
+  - covenantacres.com
+- **Basic Hunting Kentucky Department of** `files/Hunting Trapping (1).pdf` [contents, 55 topics, 68 pages]
+  - Preface; Introduction; Safety; Fair chase; Healthy activity; Family orientation/mentors; Multiple opportunities; Barriers; Turkey hunting; Habitat; Tips; Cleaning; Recipes (2); Squirrel hunting; Habitat; Tips; Cleaning; Recipes (2); Dove hunting; Habitat; Tips; Cleaning; Recipes (2); Deer hunting; Habitat; … 30 more
+- **BASIC KNOTS** `files/Knots (1).pdf` [outline, 30 topics, 49 pages]
+  - BASIC KNOTS 2; Square Knot; Surgeon’s or Friction Knot; Deep Tie; Ligation Around Hemostatic Clamp; Instrument Tie; Granny Knot; Suture Materials; Selected Terms
+- **Brewers' Guardian. December 1995** `files/Traditional Ways (6).pdf` [headings, 4 topics, 7 pages]
+  - Brewing Archaeology; Tuv Cert Iso 9Oo1; Great Britain:; Ireland
+- **Care for pregnancy, birth, and women’s health** `files/First Aid and Medicine (2).pdf` [outline, 37 topics, 544 pages]
+  - Contents; Midwives and community health; 1 Words to midwives; 2 Treating health problems; 3 A woman's body in pregnancy; 4 Helping women stay healthy; 5 Preventing infection; Pregnancy; 6 Common changes in pregnancy; 7 Learning a pregnant woman's health history; 8 Prenatal checkups; Labor and birth; 9 Getting ready for labor and birth; 10 Giving good care during labor and birth; 11 Opening: satge 1 of labor; 12 Pushing: stage 2 of labor; 13 The birth of the placenta: stage 3 of labor; 14 The first few hours after the birth; 15 The first few weeks after the birth; 16 Breastfeeding; Health Skills; 17 Family planning; 18 Sexually transmitted infections; 19 Advanced skills for pregnancy and birth; 20 The pelvic exam; … 12 more
+- **Chapter 08 Mark I** `files/First Aid and Medicine (1).pdf` [outline, 333 topics, 488 pages]
+  - Table Of Contents; Envoi; Ch01 Weapons Effects and Parachute Injuries; Ch02 Levels of Care; Ch03 Triage; Ch04 Aeromedical Evacuation; Ch05 Airway & Breathing; Ch06 Hemorrage Control; Ch07 Shock and Resuscitation; Ch08 Vascular Access; Ch09 Anesthesia; Ch10 Infections; Ch11 Critical Care; Ch12 Damage Control Surgery; Ch13 Face and Neck Injuries; Ch14 Ocular Injuries; Ch15 Head Injuries; Ch16 Thoracic Injuries; Ch17 Abdominal Injuries; Ch18 Genitourinary Tract Injuries; Ch19 Gynecologic Trauma and Emergencies; Ch20 Wounds and Injuries of the Spinal Column and Cord; Ch21 Pelvic Injuries; Ch22 Soft-Tissue Injuries; Ch23 Extremity Fractures; … 15 more
+- **Chapter 1: Surviving the Unexpected Emergency1 Everyone is a prepper. You may not think you are, but you are. To make a decision not to prepare is to** `files/Emergency Preparedness (4).pdf` [title, 0 topics, 14 pages]
+- **Colonial Garden Plants** `files/Food Preparation (18).pdf` [title, 0 topics, 78 pages]
+- **Colonial New England Recipes Gathering as a community to share a big meal was a very important way of** `files/Food Preparation (3).pdf` [outline, 14 topics, 22 pages]
+  - INGREDIENTS; PREPARATION; PREPARATION; 1. Preheat oven to 400 degrees F.; 2. Heat 1 tablespoon oil in a large ovenproof skillet over medium-high heat. Add onions and cook, stirring often, until just starting to soften, 5 to 7 minutes.; 3. Add wine, increase heat to high and cook, stirring often, until the wine is slightly reduced, 2 to 4 minutes.; 4. Place cod on the onions and sprinkle with thyme, salt and pepper. Cover the pan tightly with foil; transfer to the oven and bake for 12 minutes.; 5. Toss bread with the remaining 1 tablespoon oil, paprika and garlic powder in a medium bowl. Spread the bread mixture over the fish and top with cheese. Bake, uncovered, until the fish is opaque in the center, about 10 minutes more.
+- **Colorado Forage Guide Bulletin # 563A** `files/Foraging (4).pdf` [contents, 4 topics, 39 pages]
+  - Appendix A: Species Suggestions for Various Sites; Appendix B: Characteristics of Grasses; Appendix C: Characteristics of Legumes; Appendix D: Seeding Rates for Selected Pasture Plants
+- **Comments to: Keith Conover, M.D., FACEP, Medical Director** `files/Emergency Preparedness (9).pdf` [outline, 16 topics, 26 pages]
+  - Structured bookmarks
+- **Comments to: Keith Conover, M.D., FACEP, Medical Director** `files/First Aid and Medicine (8).pdf` [outline, 16 topics, 26 pages]
+  - Structured bookmarks
+- **Complete Guide to Home Canning** `files/Food Preparation (12).pdf` [contents, 49 topics, 36 pages]
+  - Selection of fresh cucumbers; Low-temperature pasteurization treatment; Suitable containers, covers, and weights for fermenting foods; Salts used in pickling; Fermented foods; Dill pickles; Sauerkraut; Cucumber Pickles; Bread-and-butter pickles; Quick fresh-pack dill pickles; Sweet gherkin pickles; 14-day sweet pickles; Quick sweet pickles; Other Vegetable Pickles; Pickled asparagus; Pickled dilled beans; Pickled three-bean salad; Pickled beets; Pickled carrots; Pickled baby carrots; Pickled cauliflower or Brussels sprouts; Chayote and jicama slaw; Bread-and-butter pickled jicama; Marinated whole mushrooms; Pickled dilled okra; … 24 more
+- **Deadfalls and snares; a book on instruction for trappers about these and other home-made traps** `files/Hunting Trapping (3).pdf` [headings, 19 topics, 248 pages]
+  - Deadimis; Deadfalls; And Snares; Page; Introduction; The Proper Bait,; Chapter Xviil; Steel Traps; Ferret Facts And Fancies; Fur Farming; Science Of Trapping; A Book Op Vai,Uabi,B Information For Bee; Fur Buyers' Guide; Do Not; Remove; Card; From; This; Pocket
+- **DHS FEMA Program Manual Radiological Emergency Preparedness FEMA P-1029 December 2019** `files/Nuclear Threats (2).pdf` [outline, 119 topics, 316 pages]
+  - Introduction to the FEMA REP Program Manual; Part I: The REP Program; Part II: REP Program Planning Guidance; Part III: REP Program Assessment Policies and Guidance; Part IV: FEMA REP Program Administration; Part V: REP Program Alert and Notification System Guidance; Appendix A: Abbreviations and Acronyms Used in the REP Program; Appendix B: Glossary of REP Terms; Appendix C: Authorities and References; Appendix D: Historical REP Guidance References; Appendix E: List of Commercial Nuclear Power Plants
+- **drying fruits/vegs new** `files/Food Preparation (15).pdf` [headings, 6 topics, 12 pages]
+  - Drying Fruits; Drying Fruit Leather; Drying Vegetables; Packaging And Storing Dried Foods; Using Dried Foods; Fdns-E-43-10 07-00
+- **Duck Hunting Tips for Beginners** `files/Hunting Trapping (6).pdf` [title, 0 topics, 3 pages]
+- **Edition Notes - Nuclear War Survival Skills** `files/Nuclear Threats (5).pdf` [contents, 18 topics, 510 pages]
+  - Chapter 1 The Dangers from Nuclear Weapons: Myths and Facts; Chapter 2 Psychological Preparations; Chapter 3 Warnings and Communications; Chapter 4 Evacuation; Chapter 5 Shelter, the Greatest Need; Chapter 6 Ventilation and Cooling of Shelters; Chapter 7 Protection Against Fires and Carbon Monoxide; Chapter 8 Water; Chapter 9 Food; Chapter 10 Fallout Radiation Meters; Chapter 11 Light; Chapter 12 Shelter Sanitation and Preventive Medicine; Chapter 13 Surviving Without Doctors; Chapter 14 Expedient Shelter Furnishings; Chapter 15 Improvised Clothing and Protective Items; Chapter 16 Minimum Pre-Crisis Preparations; Chapter 17 Permanent Family Fallout Shelters for Dual Use; Chapter 18 Trans-Pacific Fallout
+- **Emergency Preparedness** `files/Emergency Preparedness (1).pdf` [title, 0 topics, 24 pages]
+- **Emergency Preparedness Guidelines for Levees** `files/Emergency Preparedness (7).pdf` [outline, 612 topics, 40 pages]
+  - Structure Bookmarks
+- **Environmental Education: Water Purification by Evaporation and Condensation, June 1998** `files/Emergency Preparedness (3).pdf` [headings, 5 topics, 1 pages]
+  - Environmental Education; Water Purification By Evaporation; And Condensation; Materials Needed:; Follow-Up Questions:
+- **FAMOUS RECIPES FROM** `files/Food Preparation (6).pdf` [contents, 5 topics, 247 pages]
+  - Recipes Popular in Early Virginia; Recipes Popular When Club Was Founded; Favorite Recipes from Interesting People; Recipes Popular in Virginia Today; Needful Knowledge and Household Hints
+- **FERMENTING GUIDE & RECIPE BOOK** `files/Food Preparation (21).pdf` [headings, 5 topics, 32 pages]
+  - Fermenting Guide; Fabulous Ferments; Join The Community; Where To Buy:; Fabulous
+- **Field guide to common macrofungi in eastern forests and their ecosystem functions** `files/Foraging (3).pdf` [headings, 9 topics, 90 pages]
+  - Contents; Introduction: About This Guide; Aspen-Birch; Ecosystem; Northern Hardwood; Upland Conifer; Lowland Conifer; Suggested References; Mycological Web Sites
+- **file://C:\Documents and Settings\Stuart Goring\My Documents\Cam** `files/Hunting Trapping (10).pdf` [headings, 31 topics, 240 pages]
+  - Camp Life In The Woods; And The; Tricks Of Trapping; Trap Making; Containing; Comprehensive Hints On Camp; Shelter, Log Huts, Bark Shanties,; Woodland Beds And Bedding, Boat; And Canoe Building, And Valuable; With Extended Chapters On The; Trapper'S Art, Containing All The; For The Use Of The Steel Trap, And; For The Construction Of Traps Of; For The Capture Of All Fur-Bearing; Curing And Tanning Of Fur Skins,; Illustrated By The Author; My Beloved Friends; Kind Instructors, And Participants; In The Brightest Joys Of My Youth,; This Book Is; Affectionately Dedicated By; Quail Snare,; The Hook Trap; How To Tan The Skins Of Beaver, Otter, Raccoon, And; Observations On The History Of Furs And The Fur; … 6 more
+- **file://C:\WINDOWS\Desktop\Campout\eBay%20Recipes\CampRecipes.ht** `files/Food Preparation (2).pdf` [headings, 46 topics, 150 pages]
+  - Armadillo Eggs; Backpacker Bars; Baked Stuffed Fish; Breakfast Sandwich; Bruce'S Championship Utah Chili; Cajun Chili; Camp Hash; Cheese Enchiladas; Chicken Nachos; Chili Cheese Nachos; Chilkat Cheese Potatoes In Foil; Coffee Can Cookery; Commissioner Pepper Steak; Dutch Oven 4-Man Chili; Dutch Oven Casserole; Dutch Oven Chicken Tetrazzini; Dutch Oven London Broil; Dutch Oven Pizza; Dutch Oven Short Ribs; Dutch Oven Steak; Elk Chili With Black Beans; Extreme Garlic Chicken Wings; Green Onion Dip; Hobo Fries; Hobos; … 21 more
+- **Foxfire Book** `files/Traditional Ways (2).pdf` [headings, 259 topics, 383 pages]
+  - Eliot Wigginton; Acknowledgments; Contents; Introduction; Introduction 11; Introduction 13; Aunt Arie; Mike Cook; The Foxfire Book; Plate 2; Plate 1; Plate 3; Plate 4; Paul Gillespie; Aunt Arie 21; Aunt Arie 23; Aunt Arie 27; Aunt Arie 29; Wood; Chestnut; Hickory; Locust; Wood 35; Poplar; Pine; … 234 more
+- **Foxfire Two.pdf** `files/Traditional Ways (4).pdf` [headings, 120 topics, 405 pages]
+  - Eliot Wigginton; Acknowledgments; Contents; Introduction; Introduction 9; Introduction 11; Introduction 13; Introduction 15; Introduction 17; Maude Shope; Plate 2; Plate 3; Maude Shope 23; Plate 5; Maude Shope 25; Plate 6; Maude Shope 27; Sourwood Honey; Plate 7; Plate 8; Plate 9; Sourwood Honey 31; Beekeeping; Beegums; Bee Trees; … 95 more
+- **From The Foxfire Book, Volume 5 - © 1979 The Foxfire Fund; Published by Doubleday Books "Black powder is and isn't hard to make depending on which end** `files/Traditional Ways (5).pdf` [headings, 5 topics, 15 pages]
+  - Instructions; For The; Joseph Leconte,; Published By Authority Of The Executive Council,; Under Direction Of
+- **Front Cover** `files/Hunting Trapping (13).pdf` [contents, 21 topics, 124 pages]
+  - FOREWORD; AUTHOR’S PREFACE; INTRODUCTION; II. MAJOR EQUIPMENT AND CLOTHING; III. SAFETY; IV. BECOMING SKILLED IN WEAPON USE; V. WHERE TO HUNT; VI. WHEN TO HUNT; VII. COMMON METHODS OF HUNTING; VIII. FAVORITE FOODS OF DEER; X. SCOUTING; XI. BAGGING THE DEER; XII. TRACKING WOUNDED DEER; XIII. GETTING THE DEER OUT; GLOSSARY OF TERMINOLOGY/INDEX; MISCELLANEOUS TIPS; Reminisces by Jerry Franklin; Meat by J.L.F; Venison Recipes - J.L.F; Hunter’s Check List; How To Build A Portable Tree Stand
+- **GIARDIA: DRINKING WATER FACT SHEET** `files/Water (3).pdf` [headings, 1 topics, 5 pages]
+  - Giardia: Drinking Water Fact Sheet
+- **GSA Public Buildings Service Child Care Division** `files/Emergency Preparedness (8).pdf` [outline, 15 topics, 20 pages]
+  - Cover Sheet Child Care Toolbox; GSA Child Care OEP Checklist Tool #1; EmergencySupplyChecklist Tool #2; Out of State Emergency Contact Tool #3; Contacts and Evacuation Sites Tool#4; Abbreviated OEP Form Tool #5; Document History Tool #6; Coping After Tool #7; Severe Weather Guidance Tool #8; Emergency Lockdown and Intruder Alert Procedures Tool #9; Emergency Lockdown and Intruder Alert Procedures Tool #9.pdf
+- **H-20 / June 1985** `files/Nuclear Threats (3).pdf` [headings, 18 topics, 42 pages]
+  - Protection In The; Nuclear Age; Foreword; Table Of Contents; Introduction; Part 1; The Effects Of Nuclear Weapons; Part 2; Warning; Part 3; Population; Protection; Evacuation; Shelter; Part 4; Shelter Living; Appendix A; Perman Ent Shelters
+- **HHS Pandemic Influenza Plan** `files/First Aid and Medicine (4).pdf` [contents, 31 topics, 396 pages]
+  - PART 1 - STRATEGIC PLAN
+- **HOW TO AVOID GETTING LOST** `files/Emergency Preparedness (11).pdf` [outline, 21 topics, 21 pages]
+  - INTRODUCTION; FINDING YOUR LOCATION; DETERMINING THE DISTANCE; FINDING THE CORRECT DIRECTION; OTHER TECHNIQUES OF FINDING DIRECTION; FINDING YOUR POSITION; DETERMINING RELIEF AND ELEVATION; CONCLUSION
+- **http://www.doh.wa.gov/Emergencies/EmergencyPreparednessandRespo** `files/Water (2).pdf` [title, 0 topics, 2 pages]
+- **Knots** `files/Knots (2).pdf` [headings, 5 topics, 4 pages]
+  - Knots To Tie On Hooks, Lures, Rigs; Knots You Need To Know; Knots To Join Lines; Loop Knots; Special Knots
+- **Microsoft Word - 12-e-revisie 20-11-04 edited.doc** `files/Food Preparation (14).pdf` [title, 0 topics, 86 pages]
+- **Microsoft Word - 429AE2A1-2035-203AED.doc** `files/First Aid and Medicine (7).pdf` [contents, 21 topics, 213 pages]
+  - Chapter 1 Introduction; Chapter 2 What do I need to know & how do I learn it? (BCE); Chapter 3 Organisation (BCE); Chapter 4 Medical kits (BCE); Chapter 5 Antibiotics (BCE); Chapter 6 Sterilisation and disinfection (TG); Chapter 7 The basic laboratory (GM); Chapter 8 Herbal and Botanical medicine (GL); Chapter 9 Other alternative medicine (BCE); Chapter 10 Medical aspects of shelter living (BCE); Chapter 11 Long-term survival medicine (BCE); Chapter 12 Woman’s Health Issues (BCE); Chapter 13 Medical aspects of NBC warfare (SG); Chapter 14 Wound closure and suturing (BCE); Chapter 15 Austere Dental care (BCE/RQD); Chapter 16 Nursing care in an austere environment (RR); Chapter 17 Frequently asked questions (BCE); Chapter 18 Reference books (RR); Chapter 19 Austere medicine sound bites; Chapter 20 Survival Medicine Fiction; Appendix 1 Equipment suppliers
+- **Microsoft Word - 47C17E55-4E6F-2881C8.doc** `files/Knots (8).pdf` [title, 0 topics, 28 pages]
+- **Microsoft Word - 60 Gift Mixes in-a-jar Recipes!!! (2)** `files/Food Preparation (7).pdf` [headings, 7 topics, 32 pages]
+  - Beef Vegetable And Barley Soup; Pleasing Pasta Soup:; Directions:; Pizza; Do Not Use Margarine; Fruits:; Cake:
+- **Microsoft Word - Document17** `files/Shelters (1).pdf` [title, 0 topics, 9 pages]
+- **Microsoft Word - Dove Hunting for Beginners Lesson Plan_TbJP.doc** `files/Hunting Trapping (5).pdf` [headings, 6 topics, 11 pages]
+  - Curriculum References:; Additional Reading Material: Na; Criterion Test:; Criterion Test Answers:; Course Outline:; Course Content:
+- **Microsoft Word - Drying technologies.doc** `files/Food Preparation (16).pdf` [headings, 2 topics, 4 pages]
+  - Small-Scale Drying; Technologies
+- **Microsoft Word - pionnering book.doc** `files/Knots (10).pdf` [contents, 52 topics, 18 pages]
+  - Pioneering Merit Badge Requirements; Pioneering Knot List; Rope Care and Safety; Sail Maker’s Whipping; English Whipping; Knot Tying Terms; What Kind of Knot is it?; Knots; Bends; Double Sheet Bend; Carrick Bend; Fisherman’s Knot; Water Knot; Sheepshank; Hitches; Rolling Hitch; Pipe Hitch; Round Turn & Two Half Hitches; Scaffold Hitch; Barrel Hitch; Constrictor; Loop Knots; Jug Knot; Bowline on a Bight; Butterfly Knot; … 27 more
+- **Microsoft Word - RIVERSIDEpocket-5May2k11.doc** `files/Foraging (11).pdf` [headings, 8 topics, 50 pages]
+  - Wild Food School; Riverside Foraging; Guide; Safe Wild Plant Foraging; Testing Your Tolerance; Opposite-Leaved Golden Saxifrage -; Reedmace, Lesser & Greater -; Other Species With Something To Offer
+- **Microsoft Word - under the tongue diagnosis.doc** `files/First Aid and Medicine (9).pdf` [title, 0 topics, 24 pages]
+- **Microsoft Word - URBANpocket-11nov.doc** `files/Foraging (9).pdf` [headings, 7 topics, 60 pages]
+  - Wild Food School; Urban Foraging; Guide; Safe Wild Plant Foraging; Testing Your Tolerance; Plantain, Ribwort & Greater; Other Plant Species In Urban Habitats
+- **Microsoft Word - Water.doc** `files/Water (7).pdf` [title, 0 topics, 37 pages]
+- **MoreJerky.max** `files/Food Preparation (13).pdf` [title, 0 topics, 4 pages]
+- **Mushrooms: From Forest to Plate** `files/Foraging (6).pdf` [outline, 42 topics, 42 pages]
+  - Mushrooms: From Forest to Plate; What you will learn during this class!!; Mushroom Safety Tips & Rules; Slide Number 4; Slide Number 5; Slide Number 6; Slide Number 7; Wild Harvesting Tools Needed; Northwest Wild Edibles; Oregon’s State Mushroom: The Pacific Golden Chanterelle (Cantharellus formosas); Winter Chanterelle aka Yellowfoot (Cantharallus Tubaeformis); How to identify the Golden Chanterelle; Cap; Mycorrhizal; False Chanterelles; Slide Number 16; Slide Number 17; Slide Number 18; Other Types of Edible Chanterelles; Morels: (Morchella); Blonde Morels; Black Morels (Burns); How to Identify Morels; False Morels: Helvella crispa; False Morels: Ptychoverpa bohemica; … 17 more
+- **NORTHERN FOREST** `files/Foraging (8).pdf` [headings, 15 topics, 19 pages]
+  - Northern; Forest; Foraging; Guide; Trees Shrubs Herbaceous Plants Fungi; Trees; Identification; Location; Harvesting Time; Uses & Related Information; Cautions; Herbaceous Plants; Shrubs; Note; Fungi
+- **Obtain a 3 Month Supply in 12 Weeks By Kammie Roylance** `files/Emergency Preparedness (2).pdf` [title, 0 topics, 2 pages]
+- **PB724** `files/Food Preparation (10).pdf` [contents, 30 topics, 50 pages]
+  - Timetable for Fruits and Tomatoes; Scorecard for Fruits and Tomatoes; Procedure for Canning Vegetables; Operation of Pressure Canner; Altitude Table – Pressure Canning; Vegetable Recipes; Timetable for Canning Vegetables; Scorecard for Vegetables; Questions and Answers; Introduction; Types of Pickles and Relishes; Ingredients; Equipment; Procedures for Safe Pickling; Pickle and Relish Recipes; Scorecard for Pickles and Relishes; Pickle Troubles and What Causes Them; Introduction; Ingredients; Equipment; Procedure for Making Jams, Jellies and Preserves; Jelly Recipes; Jam Recipes; Preserves Recipes; Fruit Butter Recipes; … 5 more
+- **Philmont Country Cookbook** `files/Food Preparation (1).pdf` [headings, 8 topics, 44 pages]
+  - Shac; Substitutions & Equivalents; One Pot Dinners; Base Vegetable Meat Sauce Spice Topping; Philmont Stew; Drinks; Gorpmm; Additional Reading
+- **Please do not destroy or throv away this publication. JTyou have no further use for it write to the Geological Survey at Washington andiaskf^r a frank** `files/Water (4).pdf` [contents, 48 topics, 115 pages]
+  - part of southern Cuba__ _ _
+- **Preface As a soldier, you can be sent to any area of the world. It may be in a temperate, tropical, arctic, or** `files/Emergency Preparedness (16).pdf` [outline, 191 topics, 443 pages]
+  - Preface; Chapter 1; Introduction; Psychology of Survival; Survival Planning and Survival Kits; Basic Survival Medicine; Shelters; Water Procurement; Firecraft; Food Procurement; Survival Use of Plants; Poisonous Plants; Dangerous Animals; Field-Expedient Weapons, Tools, and Equipment; Desert Survival; Tropical Survival; Cold Weather Survival; Sea Survival; Expedient Water Crossings; Field-Expedient Direction Finding; Signaling Techniques; Survival Movement In Hostile Areas; Camouflage; Camouflage; Survival In Man-Made Hazards; … 8 more
+- **Ready Kids - Family Supply List** `files/Emergency Preparedness (6).pdf` [title, 0 topics, 2 pages]
+- **Recommended Supplies - Checklist** `files/Emergency Preparedness (5).pdf` [title, 0 topics, 2 pages]
+- **Report Title** `files/Food Preparation (20).pdf` [title, 0 topics, 6 pages]
+- **RIDEM, Division of Fish & Widlife, Hunter Education, The basics of deer hunting in Rhode Island** `files/Hunting Trapping (4).pdf` [outline, 9 topics, 42 pages]
+  - Decoys; How to Tag Your Deer and Report Your Harvest; 1. BAG IT!; 2. TAG IT!; 3. Report It!; Hunters: Take your harvest reporting responsibilities seriously!
+- **Safe Water School Training Manual** `files/Water (5).pdf` [headings, 20 topics, 120 pages]
+  - Production Of Chlorine Concentrate; Procedure; Result; Storage; Quality Control Check For Concentrated; Chlorine Solution Produced By Wata; Applications; Preparation; Volume Of; Chlorine; Concentrate; Volume; Water; Clear; Drinking Water Chlorination Disinfection And Cleaning; Wata:; Antenna; Quality Control Procedure; Residual Chlorine; Measurement Check
+- **SEASONING YOUR DUTCH OVEN The trick to a good dutch oven is proper seasoning prior to use. Old Ironware was coated with varnish or** `files/Food Preparation (5).pdf` [headings, 124 topics, 267 pages]
+  - Seasoning Your Dutch Oven; Heating; Dutch Oven Accessories; Damaging Tips; Cooking Secrets; Grilled Pizza Sandwiches (Sandwich Machine); Grilled Shrimp W/Pasta Pesto Salad; Dutch Oven Chicken Recipes; Chicken Pot Pie; Baked Chicken With Cheese; Breast Of Chicken Paprika; Baked Chicken With Rice; Chicken And Dumplings; Apricot Glazed Cornish Hens; Chicken Gumbo; Chicken Pie; Arroz Con Pollo; Eighty Cloves Of Garlic; Hoopla Chicken Lasagna; Potatoes And Chicken Dijon; Potatoes And Chicken Rosemary; Potatoes And Chicken Santa Fe; Chicken Creole; Honey Baked Chicken; Chicken Breasts With Rice; … 99 more
+- **Shellfish Foraging Guide to Port Susan and South Skagit Bay** `files/Foraging (10).pdf` [contents, 3 topics, 24 pages]
+  - Appendix A – Contact Information page; Appendix B – Additional Resources page; Appendix C – 2014 WDOH Early Warning System Report page
+- **Solar Dehydrator.PDF** `files/Food Preparation (17).pdf` [headings, 26 topics, 12 pages]
+  - Technologies Demonstrated At; Echo: The Solar Dehydrator; Includes Drying Fruits And Vegetables, University Of Georgia; Extension Bulletin; By Jason Dahlman With Charlie Forst; An Echo Concept Paper; Introduction; Description; Materials Used; For More Information About Solar Dryers; Information About Drying Fruits And Vegetables; Drying Fruits; Pretreating The Fruit; Drying The Prepared Fruit; Determining Dryness Of Fruits; Conditioning Fruits; Drying Vegetables; Preparing Vegetables; Pretreating Vegetables; Cooling And Drying The Prepared Vegetables; Determining Dryness Of Vegetables; Packaging And Storing Dried Foods; Using Dried Foods; Chart 1: Rehydrating Dried Food; Chart 2: Drying Fruits At Home; … 1 more
+- **Survival** `files/Emergency Preparedness (12).pdf` [outline, 38 topics, 676 pages]
+  - FM 3-05.70
+- **SURVIVAL MANUAL SUMMER 2002** `files/Emergency Preparedness (14).pdf` [headings, 105 topics, 180 pages]
+  - Survival Manual; United States Marine Corps; Summer Survival Course; Handbook; Table Of Contents; Appendixes; A Evasion Plan Of Action (Epa); C Survival Quick Reference Check List; D Animal Habits; E Tactical Considerations; F Grading Standards; Student Handout; Requirements For Survival; Enabling Learning Objectives; Outline; Reference:; Survival Kit; Water Procurement; Caution; Above Ground Solar Still; Below Ground Solar Still; Expedient Shelters And Fires; Lean-To; Double Lean-To; A-Frame; … 80 more
+- **SURVIVAL MANUAL WINTER 2002** `files/Emergency Preparedness (15).pdf` [headings, 119 topics, 187 pages]
+  - Survival Manual; United States Marine Corps; Winter Survival Course Handbook; Table Of Contents; Chap Contents; Appendix; A Evasion Plan Of Action Format; C Survival Quick Reference Checklist; D Animal Habits; E Tactical Considerations; F Grading Standards; Student Handout; Requirements For Survival; Enabling Learning Objectives; Outline; Reference:; Survival Kit; Water Procurement; Water Generator; Expedient Shelters And Fires; Terminal Learning Objective; Snow Wall; Snow Cave; Tree-Pit Shelter; Fallen Tree Bivouac; … 94 more
+- **Taking Shelter from the Storm Building a Safe Room for your Home or Small Business** `files/Shelters (2).pdf` [headings, 5 topics, 2 pages]
+  - Fema; Cj Zonei; Lj Zoneii; Other; Consiperaiions
+- **The Basics of Elk Hunting in Washington** `files/Hunting Trapping (12).pdf` [contents, 38 topics, 32 pages]
+  - Introduction; License and Tag Choices; Elk Species; Roosevelt Elk; Rocky Mountain Elk; General Elk Information; Food and Feeding Habits; Tracks; Droppings; Wallow Sites; Bedding areas; Rubs; General Elk Hunting Techniques; Hunting Equipment; Archery equipment; Muzzleloader equipment; Modern Firearm Equipment; Clothing and Concealment; Knives; Optics; Calls to use; Where to Go; Hunting Ethics; Shot placement; Broadside; … 13 more
+- **The Basics of Turkey Hunting in Washington** `files/Hunting Trapping (11).pdf` [contents, 31 topics, 24 pages]
+  - Introduction; License Choices; Turkey subspecies; Eastern; Merriam’s; Rio Grande; General Turkey Information; Food and Feeding Habits; Tracks; Roosting areas; Hunting Equipment; Shotguns; Muzzleloading shotguns; Archery equipment; Crossbows; Clothing and Concealment; Knives; Optics; Calls; Decoys; Where to Go; Hunting Ethics; Shot placement; Shotgun; Archery/Crossbow; … 6 more
+- **The Basics of Waterfowl Hunting in Wisconsin** `files/Hunting Trapping (2).pdf` [contents, 28 topics, 25 pages]
+  - Intro-DUCK-tion:; Licenses:; A History of Waterfowl Hunting:; WDNR Sponsored Opportunities:; WINGSHOOTING (Advanced shotgun course):; Learn to hunt:; Youth Hunt Weekend:; Hunting Ethics:; Types of Waterfowl:; Puddle Ducks:; Diving ducks:; Sea Ducks:; General Waterfowl Hunting Techniques:; Pass Shooting:; Jump Shooting:; Hunting over Decoys:; Open Water hunting:; Other Important tools:; Shot Size Selection:; Boats:; Aquatic Invasive species:; Duck and Goose Calls:; Dogs:; Where to Go:; Public/Private land signage:; … 3 more
+- **The Prepper Phone The following document outlines how I currently have my smart phone configured. The main tenets that I** `files/Emergency Preparedness (17).pdf` [headings, 6 topics, 7 pages]
+  - Icon; App Name Functionality Link Description; Comms; Tools; Topo Gps; Intel
+- **The Project Gutenberg eBook of Knots, Splices and Rope Work, by A. Hyatt Verrill** `files/Knots (5).pdf` [headings, 98 topics, 75 pages]
+  - A Practical Treatise; Second Revised Edition; Contents; Introduction; Chapter I; Cordage; Chapter Ii; Simple Knots And Bends; Chapter Iii; Ties And Hitches; Chapter Iv; Nooses, Loops, And Mooring Knots; Chapter V; Shortenings, Grommets, And Selvagees; Chapter Vi; Chapter Vii; Fancy Knots And Rope Work; Chapter Iii 4; Index; Index 5; Introduction 6; Chapter I 7; Chapter Ii 8; Chapter Ii 9; Chapter Ii 10; … 73 more
+- **The Ten Bushcraft Books by Robert Graves .introduction** `files/Traditional Ways (7).pdf` [outline, 426 topics, 195 pages]
+  - .introduction; .dust jacket; .introduction; .list of bushcraft books; Introduction; .the making of ropes and cords; .breaking strains; .principles of rope making materials; .gathering and preparation of materials; .to make cord by spinning with the fingers; .setting up a rope walk; .laying the strands; .making rope with single spinner; .feeding; .thickness of strands; .faults common with beginners; .lianas, vines and canes; .bark fibres; .plaiting; .plaiting (cont.); .testing your rope; 'absyle' for rock descent; .tying split canes and vines together; .uses for bush-made ropes; .to measure the distance across a river or gorge; … 276 more
+- **THIS CD PRODUCED BY** `files/Nuclear Threats (4).pdf` [outline, 12 topics, 32 pages]
+  - Return To CD Listing; Cover; Introduction; Table of Contents; Fallout shelter is needed everywhere; The shelters; Living in a shelter; If an attack finds you withour a prepared shelter; Shelter in apartment buildings; Why prepare a shelter now?; Appendix; Construction Diagrams
+- **Traditional fermented food and beverages for improved livelihoods** `files/Food Preparation (11).pdf` [headings, 4 topics, 86 pages]
+  - Injera; Urohlqvwuhqjwkhqlqjolyholkrrgvriploolrqvrishrsohdqguhgxfh; Dovr Surylgh Olqndjhv Wr Rwkhu Lqfrph Jhqhudwlqj Dfwlylwlhv; Srwhqwldo Ri Ihuphqwhg Irrgv Dqg Ehyhudjhv Dv D Yldeoh
+- **Trapper Education Manual** `files/Hunting Trapping (7).pdf` [title, 0 topics, 145 pages]
+- **TRAPPING** `files/Hunting Trapping (8).pdf` [headings, 8 topics, 5 pages]
+  - Trapping -- An American Heritage; Early North America; Recorded Exploration Of North America; The Frontier; Trap Preparation Basics; Other Uses And Values Of Furbearers; Trapper Safety & Health; Maine Furbearers Trapped
+- **Traps.PDF** `files/Hunting Trapping (9).pdf` [title, 0 topics, 4 pages]
+- **Tying Farm Knots A rope is one of the most common of tools used to restrain** `files/Knots (9).pdf` [title, 0 topics, 6 pages]
+- **U.S. MARINE CORPS MOUNTAIN WARFARE TRAINING CENTER** `files/First Aid and Medicine (12).pdf` [headings, 258 topics, 375 pages]
+  - Mountain Warfare Training Center; Wilderness Medicine Course; United States Marine Corps; Student Handbook; Table Of Contents; C Hap Title; Appendix A Survival Techniques; A1 Requirements For Survival; A2 Survival Kit; A3 Survival Signaling; A4 Survival Shelters And Fires; A5 Survival Navigation; A6 Water Procurement; A7 Foraging On Plants And Insects; A8 Traps And Snares; A9 Mountain Weather; Appendix B Swift Water Rescue; B1 Rescue Philosophy For Swiftwater Rescue Teams; B2 Personal And Team Equipment; B3 Swiftwater Terminology And Dynamics; B4 Communications; B5 Throw Bags And Foot Entanglements; B6 Defensive Swimming And Ferry Angle; B7 Fe Et- Wet Rescues And C- Spine Rolls; B8 Boats And Boat Handling; … 233 more
+- **Unknown** `files/Knots (4).pdf` [headings, 4 topics, 31 pages]
+  - Citrograph Printing Company; Back Cover; Front Cover; Climbing Technique
+- **Unusual Old World and American Recipes - 1972** `files/Food Preparation (8).pdf` [headings, 126 topics, 24 pages]
+  - Large Anodized; Aluminum Platter; With Bakelite Holder; Platters And Holders; Servo-King Anodized; Forewor; Table Of Contents; Sour Cream Coffee Cake; Sweet Chocolate; Poppyseed Cake; Spiced Apple Pound Cake; Famous Lemon Cake; From White House Cookbook; Tunnel Of Fudge; Famous Bake-Off Winner; Sausage Cake; Pineapple; Upside-Down Cake; Rum Baba; Rum Syrup; Festive No-Bake; Fruit Cake; False Frommage; German Mini-Bundp' Cake; Mandarin Coffee Bread; … 101 more
+- **Urban Foraging** `files/Foraging (2).pdf` [outline, 46 topics, 166 pages]
+  - Urban Foraging; With recipes, photos, stories, and more; Urban Foraging; David Craft; Disclaimer; Acknowledgments; Contents; -Chapter 1-; City Life; -Chapter 2-; The Linden: A Tea Tree and a Salad Tree; -Chapter 3-; Hearty Spring Weeds: Knotweed, Pokeweed, and Milkweed; -Chapter 4-; Spring Roots; -Chapter 5-; Urban Popeye: Spring and Summer Greens and Such; -Chapter 6-; The Variety of Life: Early Flowers and Early Berries; -Chapter 7-; Road Trip to the Country; -Chapter 8-; Cattails: Some Personal Issues, Some Prospects, and Some Tastier Contemporaneous Plants; -Chapter 9-; City Fruits; … 8 more
+- **uta4394.tmp** `files/Knots (6).pdf` [headings, 42 topics, 45 pages]
+  - Chapter 2; Knots; Knots At The End Of Rope; Knots For Making Loops; Knots For Wire Rope; Hitches; Half Hitch; Two Half Hitches; Round Turn And Two Half Hitches; Timber Hitch; Timber Hitch And Half Hitch; Clove Hitch; Rolling Hitch; Telegraph Hitch; Mooring Hitch; Scaffold Hitch; Blackwall Hitch; Harness Hitch; Girth Hitch; Sheepshank; Lashings; Square Lashing; Shears Lashing; Block Lashing; Fiber-Rope Splices; … 17 more
+- **VermiCOMPOSTING The Complete Guide to** `files/Food Preparation (25).pdf` [contents, 39 topics, 80 pages]
+  - Worm Factory® 360 Parts; Obtaining Worms; Quick Assembly; Preparing Bedding; Starting Your First Feeding Tray; An Active Feeding Tray; Adding A Second Tray; Self-Sorting Upward Migrating System; Harvesting Compost; Vermicomposting Goals; Understanding Basic Concepts of Composting; Adding Worms; Feeding Your Worms; Compost Ingredients; Adding Additional Trays; Bedding; Mineral Rock Dust; Acidity; Aerobic Vs. Anaerobic; Monitoring the Health of Your System; Managing Moisture in the Worm Factory® 360; Controlling Bedding Temperature; When Should You Harvest Your Worm Compost?; Compost Harvesting Steps; Storing Your Worm Compost; … 14 more
+- **WATER** `files/Water (6).pdf` [headings, 75 topics, 31 pages]
+  - Water; Purity; Making Sure It Is Pure; Boiling Takes Only 10 Minutes; Muddy Waters Cleaning Methods; To Make A Filter; Hot Stones Method; Water Purity; Simple Chemical Purification; No Purification Of Water By Chemical Means Is As Safe As; Chloride Of Lime; Emergency Chlorinating Done In 3 Steps; Iodine Water Purification Tablets; Other Chemicals To Sterilize Water; How To Recognize Poisonous Water Holes; Poisoned River; Hard Water; A Way To Sweeten Water; Dysentery; Cholera And Typhoid; Douves; When To Follow Game Trail; Desert Water; Desert Water Part 2; Desert Survival - Walking; … 50 more
+- **Where There Is No Doctor 2011** `files/First Aid and Medicine (11).pdf` [outline, 36 topics, 503 pages]
+  - Contents; Introduction; Note about this New Edition; Words to the Village health Worker; 1 Home Cures and Popular Beliefs; 2 Sicknesses that Are Often Confused; 3 How to Examine a Sick Person; 4 How to Take Care of a Sick Person; 5 Healing Without Medicines; 6 Right and Wrong Uses of Modern Medicines; 7 Antibiotics: What They Are and How to Use Them; 8 How to Measure and Give Medicine; 9 Instructions and Precautions for Injections; 10 First Aid; 11 Nutrition: What to Eat to Be Healthy; 12 Prevention: How to Avoid Many Sicknesses; 13 Some Very Common Sicknesses; 14 Serious Illnesses that Need Special Medical Attention; 15 Skin Problems; 16 The Eyes; 17 The Teeth, Gums, and Mouth; 18 The Urinary System and the Genitals; 19 Information for Mothers and Midwives; 20 Family Planning—Having the Number of Children You Want; 21 Health and Sicknesses of Children; … 11 more
+- **Wound Closure Manual** `files/First Aid and Medicine (5).pdf` [contents, 92 topics, 127 pages]
+  - The Wound; Recovery of Tensile Strength; Patient Factors that Affect Wound Healing; Surgical Principles; Classification of Wounds; Types of Wound Healing; Healing by Primary Intention; Healing by Second Intention; Delayed Primary Closure; What is a Suture?; Personal Suture Preference; Suture Characteristics; Size and Tensile Strength; Monofilament vs. Multifilament; Absorbable vs. Nonabsorbable Sutures; Specific Suturing Materials; Synthetic Absorbable Sutures; Nonabsorbable Sutures; Synthetic Nonabsorbable Sutures; Common Suturing Techniques; Ligatures; The Primary Suture Line; Continuous Sutures; Interrupted Sutures; Deep Sutures; … 67 more
+- **www.seedalliance.org/uploads/publications/Seed_Saving_Guide.pdf** `files/Food Preparation (23).pdf` [contents, 28 topics, 30 pages]
+  - INTRODUCTION; OPEN POLLINATED VARIETIES & HYBRIDS: Know how to choose a variety that produces offspring like its parents; ANNUALS & BIENNIALS: Know how long it will take for your crop to produce seed; BOTANY VOCABULARY: Know some basic botanical terms; INBREEDING AND OUTBREEDING: Know your crop’s mating system; POLLINATION AND FERTILIZATION: Know how to promote a good seed set; ISOLATION, POPULATION SIZE AND ROGUING: Know how to maintain your crop’s genetics; Isolation methods; Population size; Roguing; SOIL AND CULTIVATION: Know the in-field needs of your seed crop; Soil preparation; Spacing; Staking and Trellising; Managing disease; Managing weeds; HARVEST AND PROCESSING: Know about wet seeded and dry seeded crop methods of harvesting and processing; Dry Seeded Crops; Wet Seeded Crops; SEED STORAGE: Know how to protect your seed and keep it viable; GERMINATION: Know your seed’s germination rate; SPECIFIC CROPS: Seed saving tips for common vegetable crops; CROP SPECIFIC CHART:; RESOURCES; Books; … 3 more
+- **Emergency Preparedness (10).pdf** `files/Emergency Preparedness (10).pdf` [title, 0 topics, 576 pages]
+- **Emergency Preparedness (13).pdf** `files/Emergency Preparedness (13).pdf` [outline, 157 topics, 157 pages]
+  - The SAS Self Defense Handbook - By Ruta9 EDATEAM 000; The SAS Self Defense Handbook - By Ruta9 EDATEAM 001; The SAS Self Defense Handbook - By Ruta9 EDATEAM 002; The SAS Self Defense Handbook - By Ruta9 EDATEAM 003; The SAS Self Defense Handbook - By Ruta9 EDATEAM 004; The SAS Self Defense Handbook - By Ruta9 EDATEAM 005; The SAS Self Defense Handbook - By Ruta9 EDATEAM 006; The SAS Self Defense Handbook - By Ruta9 EDATEAM 007; The SAS Self Defense Handbook - By Ruta9 EDATEAM 008; The SAS Self Defense Handbook - By Ruta9 EDATEAM 009; The SAS Self Defense Handbook - By Ruta9 EDATEAM 010; The SAS Self Defense Handbook - By Ruta9 EDATEAM 011; The SAS Self Defense Handbook - By Ruta9 EDATEAM 012; The SAS Self Defense Handbook - By Ruta9 EDATEAM 013; The SAS Self Defense Handbook - By Ruta9 EDATEAM 014; The SAS Self Defense Handbook - By Ruta9 EDATEAM 015; The SAS Self Defense Handbook - By Ruta9 EDATEAM 016; The SAS Self Defense Handbook - By Ruta9 EDATEAM 017; The SAS Self Defense Handbook - By Ruta9 EDATEAM 018; The SAS Self Defense Handbook - By Ruta9 EDATEAM 019; The SAS Self Defense Handbook - By Ruta9 EDATEAM 020; The SAS Self Defense Handbook - By Ruta9 EDATEAM 021; The SAS Self Defense Handbook - By Ruta9 EDATEAM 022; The SAS Self Defense Handbook - By Ruta9 EDATEAM 023; The SAS Self Defense Handbook - By Ruta9 EDATEAM 024; … 132 more
+- **First Aid and Medicine (10).pdf** `files/First Aid and Medicine (10).pdf` [outline, 23 topics, 205 pages]
+  - WTINDfrontcover.pdf; WTINDtitlepage.pdf; WTINDthanks.pdf; WTINDcontents.pdf; WTINDintroduction.pdf; WTINDchapt1.pdf; WTINDchapt2.pdf; WTINDchapt3.pdf; WTINDchapt4.pdf; WTINDchapt5.pdf; WTINDchapt6.pdf; WTINDchapt7.pdf; WTINDchapt8.pdf; WTINDchapt9.pdf; WTINDchapt10.pdf; WTINDchapt11.pdf; WTINDreferencecontents.pdf; WTINDreferencedentalkit.pdf; WTINDreferencerecords.pdf; WTINDreferenceexample.pdf; WTINDreferenceteachingmaterials.pdf; WTINDreferencevocab.pdf; WTINDindex.pdf
+- **Foraging (5).pdf** `files/Foraging (5).pdf` [outline, 28 topics, 28 pages]
+  - ForagingGuide_01; ForagingGuide_02; ForagingGuide_03; ForagingGuide_04; ForagingGuide_05; ForagingGuide_06; ForagingGuide_07; ForagingGuide_08; ForagingGuide_09; ForagingGuide_10; ForagingGuide_11; ForagingGuide_12; ForagingGuide_13; ForagingGuide_14; ForagingGuide_15; ForagingGuide_16; ForagingGuide_17; ForagingGuide_18; ForagingGuide_19; ForagingGuide_20; ForagingGuide_21; ForagingGuide_22; ForagingGuide_23; ForagingGuide_24; ForagingGuide_25; … 3 more
+- **Knots (11).pdf** `files/Knots (11).pdf` [title, 0 topics, 160 pages]
+- **Knots (7).pdf** `files/Knots (7).pdf` [title, 0 topics, 76 pages]
+- **Traditional Ways (1).pdf** `files/Traditional Ways (1).pdf` [headings, 136 topics, 270 pages]
+  - Bush Leatherwork; Ron Edwards; Bush Crafts; Skills Of The Australian; Bushman; Making A Stock Saddle; The Australian Yarn; Overlander Songbook; Mud Brick And Earth; Building The Chinese Way; Yarns And Ballads Of The; Australian Bush; The Rams Skull Press; Craft Shop Saddlery; Stockman'S Plaited; Belts; Stockman'S Plaited Belts; Foreword; Another Use For Belts; Selecting The Lace; Cutting Lace By Hand; The Split Twig Guide; Fingers Only; Method; Standard Flat Plaiting Technique; … 111 more
+- **© 2017 joe gardener 1 joegardener.com JOE LAMP’L** `files/Food Preparation (22).pdf` [headings, 59 topics, 79 pages]
+  - About This Guide 3; The Many Benefits Of Compost 8; How To Make Compost Without Getting Bogged Down; In The Details 9; Just Four Ingredients 13; Recipe For Great Homemade Compost 13; Questionable Characters 15; The Smaller The Better 27; Where To Place Your Compost Pile 29; Passive And Forced-Air Composting 34; Putting Compost To Work (When, How, Where) 37; Sifting Or Screening Compost 40; Two Bins Are Better Than One 41; How To Use When You Only Have A Little 43; Compost Tea 43; How To Store Finished Compost 44; Challenges With Composting 45; Keeping Up With Routine & Making It A Family Affair 46; Composting In Winter 47; Indoor Composting 48; Odor 52; Critter Control 54; Deterring Fire Ants 55; Dealing With Flies 55; Where To Buy And Buying Compost In Bulk 58; … 34 more
+
+## Cards and flows (written from the archived sources)
+
+- card `altitude-illness-treatment`: Altitude illness: what to do (descent first) (12 phrasings, status reviewed, approved_by '')
+- card `altitude-sickness-recognition`: Altitude sickness: how to recognize it (AMS, HACE, HAPE) (11 phrasings, status reviewed, approved_by '')
+- card `anaphylaxis-recognition-treatment`: Severe allergic reaction (anaphylaxis): signs and what to do (12 phrasings, status reviewed, approved_by '')
+- card `animal-bite-first-aid`: Animal bite: first aid and rabies (9 phrasings, status reviewed, approved_by '')
+- card `bleeding-severe-limb`: Severe bleeding from an arm or leg (12 phrasings, status reviewed, approved_by '')
+- card `burn-first-aid`: First aid for a burn (12 phrasings, status reviewed, approved_by '')
+- card `carbon-monoxide-poisoning`: Carbon monoxide poisoning: signs and what to do (10 phrasings, status reviewed, approved_by '')
+- card `choking-adult`: Choking adult: clearing a blocked airway (11 phrasings, status draft, approved_by '')
+- card `cpr-adult`: CPR for an adult (12 phrasings, status reviewed, approved_by '')
+- card `dangerous-animals-encounter`: Wild and dangerous animals: keep your distance (8 phrasings, status reviewed, approved_by '')
+- card `debris-shelter`: How to build a debris hut (emergency shelter from sticks and leaves) (9 phrasings, status reviewed, approved_by '')
+- card `dehydration-signs`: Signs of dehydration (11 phrasings, status reviewed, approved_by '')
+- card `diarrhea-field-care`: Diarrhea in the field: what to do (12 phrasings, status reviewed, approved_by '')
+- card `drowning-rescue-care`: Drowning: rescue and first care (11 phrasings, status draft, approved_by '')
+- card `edibility-test`: Universal edibility test for an unknown plant (last resort) (10 phrasings, status reviewed, approved_by '')
+- card `emergency-food-supply`: Emergency food supply: what to store and how to keep it safe (10 phrasings, status reviewed, approved_by '')
+- card `eye-injury-first-aid`: First aid for an eye injury (11 phrasings, status reviewed, approved_by '')
+- card `fallout-shelter-basics`: Fallout shelter basics: where to shelter from radioactive fallout, and what shields you (10 phrasings, status reviewed, approved_by '')
+- card `find-direction-sun-shadow`: Find direction with the sun and a stick (shadow-tip method) (9 phrasings, status reviewed, approved_by '')
+- card `find-direction-watch`: Find direction with a watch and the sun (9 phrasings, status reviewed, approved_by '')
+- card `find-north-star`: Find north at night with the North Star (Polaris) (10 phrasings, status reviewed, approved_by '')
+- card `fire-in-wet-conditions`: Starting a fire when everything is wet (rain or snow) (10 phrasings, status reviewed, approved_by '')
+- card `fire-starting-methods`: Ways to start a fire: matches, lighter, metal match, battery, lens, flint and steel, friction (11 phrasings, status reviewed, approved_by '')
+- card `food-storage-animals-camp`: Storing food in camp: keeping animals, birds and insects out of it (10 phrasings, status reviewed, approved_by '')
+- card `fracture-splinting`: Splinting a suspected broken arm or leg (11 phrasings, status reviewed, approved_by '')
+- card `frostbite-treatment`: Frostbite: what to do and what not to do (11 phrasings, status reviewed, approved_by '')
+- card `go-kit-contents`: Emergency supply kit (go-kit): what FEMA says to pack (10 phrasings, status reviewed, approved_by '')
+- card `ground-to-air-signals`: Signalling search aircraft and search parties from the ground: fires, smoke, lights and ground markings (10 phrasings, status reviewed, approved_by '')
+- card `head-injury-warning-signs`: Head injury: warning signs of a serious problem (12 phrasings, status reviewed, approved_by '')
+- card `heat-exhaustion-treatment`: Heat exhaustion: signs and first aid (11 phrasings, status reviewed, approved_by '')
+- card `heat-stroke-signs-treatment`: Heat stroke: signs and what to do (11 phrasings, status reviewed, approved_by '')
+- card `hypothermia-signs`: Hypothermia: signs to look for (11 phrasings, status reviewed, approved_by '')
+- card `hypothermia-treatment`: Hypothermia: what to do (11 phrasings, status reviewed, approved_by '')
+- card `insect-sting-bite-care`: Insect stings and bites: first aid (10 phrasings, status reviewed, approved_by '')
+- card `latrine-cat-hole`: Cat-hole latrine: where to dig it and how to use it (9 phrasings, status reviewed, approved_by '')
+- card `lightning-safety`: Lightning and thunderstorms: what to do (11 phrasings, status reviewed, approved_by '')
+- card `lost-what-to-do`: Lost, or separated from your group: what to do (from the Army cold-weather and survival manuals) (10 phrasings, status reviewed, approved_by '')
+- card `nuclear-detonation-first-actions`: Nuclear attack warning or detonation: first actions (get inside, stay inside, stay tuned) (11 phrasings, status reviewed, approved_by '')
+- card `oral-rehydration-solution`: Oral rehydration solution (ORS): home recipe and how to use it (10 phrasings, status reviewed, approved_by '')
+- card `potassium-iodide-radiation`: Potassium iodide (KI) in a radiation emergency: who, when, how much, and what it does not do (14 phrasings, status reviewed, approved_by '')
+- card `river-crossing`: Crossing a river or stream on foot (10 phrasings, status reviewed, approved_by '')
+- card `shelter-site-selection`: Choosing where to build a shelter or make camp (10 phrasings, status reviewed, approved_by '')
+- card `shock-recognition-treatment`: Shock: how to recognize it and what to do (10 phrasings, status reviewed, approved_by '')
+- card `snakebite-do-not`: Snakebite: what NOT to do (11 phrasings, status reviewed, approved_by '')
+- card `snakebite-first-aid`: Snakebite: what to do (11 phrasings, status reviewed, approved_by '')
+- card `snow-cave`: How to build a snow cave (or a snow-mound shelter when there is no deep drift) (11 phrasings, status reviewed, approved_by '')
+- card `spider-scorpion-bite-care`: Spider bites and scorpion stings: what to do (11 phrasings, status reviewed, approved_by '')
+- card `sprain-strain-care`: Care for a sprain or strain (RICE) (11 phrasings, status reviewed, approved_by '')
+- card `sucking-chest-wound`: Open (sucking) chest wound (11 phrasings, status reviewed, approved_by '')
+- card `tinder-kindling-fuel`: Tinder, kindling and fuel: what each is and how much to gather (10 phrasings, status reviewed, approved_by '')
+- card `water-bleach-dose`: How much household bleach to add to make water safe to drink (10 phrasings, status reviewed, approved_by '')
+- card `water-boil-time`: How long to boil water to make it safe to drink (10 phrasings, status reviewed, approved_by '')
+- card `water-storage-emergency`: Storing water for an emergency: how much, and where else to find it (10 phrasings, status reviewed, approved_by '')
+- card `wound-cleaning`: Cleaning and dressing a wound (11 phrasings, status draft, approved_by '')
+- card `wound-infection-signs`: Signs that a wound is infected (11 phrasings, status reviewed, approved_by '')
+- flow file `README.md`
+
+## The phone
+
+On 2026-12-02 the S24+'s BASTION folders held exactly the PC kit: 190 documents, 120 reference documents, 19 ZIM collections (names compared). Documents a user imported with the file picker and notes written on the phone live in BASTION's private storage, which cannot be read from outside on a release build: they are not in this archive and must be kept (or exported) when the phone's library is replaced.
+
+## Limits of this index
+
+160 documents have guessed headings or only a title; their topics are less exact:
+
+- `2-cage-trap-peer-reviewed.pdf`: headings
+- `4-foothold-trap-peer-reviewed.pdf`: headings
+- `AFRRI-Medical-Management-Radiological-Casualties-5th-2022.pdf`: headings
+- `AFWA-BMP-Trapping-American-Marten-2014.pdf`: headings
+- `AFWA-BMP-Trapping-Arctic-Fox-2020.pdf`: headings
+- `AFWA-BMP-Trapping-Badger-2019.pdf`: headings
+- `AFWA-BMP-Trapping-Beaver-2016.pdf`: headings
+- `AFWA-BMP-Trapping-Bobcat-2025.pdf`: headings
+- `AFWA-BMP-Trapping-Canada-Lynx.pdf`: headings
+- `AFWA-BMP-Trapping-Coyote-Western-US-2025.pdf`: headings
+- `AFWA-BMP-Trapping-Fisher-2014.pdf`: headings
+- `AFWA-BMP-Trapping-Gray-Fox-2020.pdf`: headings
+- `AFWA-BMP-Trapping-Introduction-2022.pdf`: headings
+- `AFWA-BMP-Trapping-Mink.pdf`: headings
+- `AFWA-BMP-Trapping-Muskrat-2022.pdf`: headings
+- `AFWA-BMP-Trapping-Nutria-2020.pdf`: headings
+- `AFWA-BMP-Trapping-Opossum-2025.pdf`: headings
+- `AFWA-BMP-Trapping-Raccoon-2025.pdf`: headings
+- `AFWA-BMP-Trapping-Red-Fox-2025.pdf`: headings
+- `AFWA-BMP-Trapping-Ringtail.pdf`: headings
+- `AFWA-BMP-Trapping-Striped-Skunk.pdf`: headings
+- `AFWA-BMP-Trapping-Swift-and-Kit-Foxes.pdf`: headings
+- `AFWA-BMP-Trapping-Weasels.pdf`: headings
+- `AFWA-BMP-Trapping-Wolves-2019.pdf`: headings
+- `ATAK-CIV-Icon-Glossary-v5.5-2024.pdf`: headings
+- `ArcticFoxBMP_2020.pdf`: headings
+- `Army-TB-MED-507-Heat-Stress-Control-2022.pdf`: headings
+- `Army-TB-MED-577-Field-Water-Supplies-2010.pdf`: headings
+- `Badger_BMP_2019_Final.pdf`: headings
+- `Beaver-WDM-Technical-Series.pdf`: title
+- `Beaver_BMP_2016.pdf`: headings
+- `Bobcat_BMP_2025-EDITED.pdf`: headings
+- `CDC-Make-Water-Safe-During-an-Emergency-2024.pdf`: headings
+- `CDC-Use-Safe-Water-During-an-Emergency-2024.pdf`: headings
+- `CPSC-513-Home-Electrical-Safety-Checklist.pdf`: headings
+- `DLIFLC-Spanish-DLPT5-CA-FamGuide.pdf`: headings
+- `DOE-Consumer-Guide-Residential-Renewable-Energy-2022.pdf`: headings
+- `DOE-EPA-Fuel-Saving-and-Vehicle-Maintenance-Tips-2026.pdf`: headings
+- `DOJ-Safe-Storage-of-Firearms-2024.pdf`: headings
+- `Defra-Code-of-Recommendations-Goat-Welfare-2023.pdf`: title
+- `Defra-Code-of-Recommendations-Sheep-Welfare-2023.pdf`: headings
+- `DoD-3Rs-Explosives-Safety-Guide-Wildland-Firefighting-2022.pdf`: headings
+- `EPA-816-F-05-021-What-to-Do-After-the-Flood.pdf`: headings
+- `EPA-Asthma-Action-Plan.pdf`: headings
+- `EPA-Burn-Wise-Tips-2010-Historic.pdf`: headings
+- `EPA-Recognition-Management-Pesticide-Poisonings-6e-Chapter-3.pdf`: headings
+- `EPA-Wildfire-Smoke-At-Risk-2026.pdf`: title
+- `FDA-Seguridad-alimentaria-agua-apagones-inundaciones-2023.pdf`: title
+- `FEMA-P-2131-Plan-de-comunicacion-familiar-para-emergencias-2018.pdf`: headings
+- `Fisher_BMP_2014_F.pdf`: headings
+- `Frank-West-How-to-Repair-Shoes-1912.pdf`: headings
+- `GrayFox_BMP_2020_Final.pdf`: headings
+- `ILRI-Pig-Feeding-Strategies-Manual-16.pdf`: headings
+- `Idaho-Big-Game-Seasons-Rules-2026.pdf`: headings
+- `Idaho-Migratory-Game-Bird-2026-2027.pdf`: headings
+- `Introduction_2022.pdf`: headings
+- `JTS-CPG-Airway_Management_in_Trauma_28_Jan_2026_ID39.pdf`: headings
+- `JTS-CPG-Frostbite_and_Immersion_Foot_Care_26_Jan_2017_ID_59.pdf`: headings
+- `JTS-CPG-Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf`: headings
+- `JTS-CPG-Orthopaedic_Trauma_Extremity_Fractures_ID56_22_Jun_2026.pdf`: headings
+- `JTS-K9-Normal-Clinical-Parameters-2025.pdf`: headings
+- `KState-Cooking-Basics-Meal-from-What-is-on-Hand-MF3534.pdf`: title
+- `Lynx_BMP_F.pdf`: headings
+- `MSHA-Safety-Alert-Stay-Out-of-Abandoned-Mines-2026.pdf`: title
+- `MSHA-Stay-Out-Stay-Alive-2016.pdf`: title
+- `MSU-Composting-Mississippi-Gardener-P1782.pdf`: title
+- `MSU-Extension-Beginning-Beekeeping-in-Mississippi-2024.pdf`: title
+- `MSU-Extension-Food-Safety-Deer-Processors-2026.pdf`: title
+- `MSU-Meat-Goat-Management-P2781.pdf`: title
+- `Maine-CDC-Health-Advisory-2026PHADV025-US-CDC-Rabies-PEP.pdf`: headings
+- `Marten_BMP_2014_F.pdf`: headings
+- `MinkRV3.pdf`: headings
+- `Muskrat_BMP_2022.pdf`: headings
+- `NCVEC-Technician-Question-Pool-2026-2030-Diagrams.pdf`: title
+- `NDSU-Drylot-Beef-Cow-Calf-Production-AS974.pdf`: title
+- `NOAA-Knows-Lightning-2014.pdf`: title
+- `NOAA-NWS-Cloudwise-Cloud-Chart.pdf`: title
+- `NOAA-US-Chart-No-1-Symbols-Abbreviations-Terms-2025.pdf`: headings
+- `NOAA-US-Coast-Pilot-7-General-Information-2026.pdf`: headings
+- `NWS-Extreme-Heat-Alert-Names-and-Thresholds-Factsheet.pdf`: headings
+- `NWS-Flood-Safety-for-You-and-Your-Family.pdf`: headings
+- `NWS-Hurricane-Safety-for-You-and-Your-Family-2018.pdf`: headings
+- `NWS-Tornado-Safety-for-You-and-Your-Family-2018.pdf`: headings
+- `NWS-Weather-Safety-Heat-English-Spanish.pdf`: title
+- `NWS-Winter-Weather-Safety-for-You-and-Your-Family.pdf`: headings
+- `Navy-NEETS-Module-19-Technicians-Handbook-Safety-and-Tools-NAVEDTRA-14191.pdf`: headings
+- `Navy-NEETS-Module-20-Master-Glossary-NAVEDTRA-14192.pdf`: headings
+- `Nutria_BMP_2020.pdf`: headings
+- `OSHA-29-CFR-1910.212-Machine-Guarding-2025.pdf`: title
+- `OSHA-29-CFR-1910.252-Welding-Cutting-and-Brazing.pdf`: headings
+- `OSHA-29-CFR-1926-Subpart-Q-Concrete-and-Masonry-2025.pdf`: headings
+- `Opossum_BMP_2025_EDITED.pdf`: headings
+- `Peace-Corps-Cameroon-French-Pre-Departure.pdf`: headings
+- `Peace-Corps-T0020-Improved-Food-Drying-and-Storage-1984.pdf`: headings
+- `PeaceCorps-Practical-Poultry-Raising-M0011-2015.pdf`: headings
+- `Raccoon_BMP_2025_EDITED.pdf`: headings
+- `Rays-Practical-Arithmetic-1885.pdf`: headings
+- `Red_Fox_BMP_2025_EDITED.pdf`: headings
+- `Ringtail_BMP_Final.pdf`: headings
+- `SkunkRV3.pdf`: headings
+- `Swift_KitFoxes_Final.pdf`: headings
+- `UF-IFAS-ENH1383-Seed-Saving-2024.pdf`: title
+- `US-CFR-42-70-1-General-Definitions-2025.pdf`: title
+- `USCG-Emergency-Radio-Procedures-Placard.pdf`: headings
+- `USDA-7-CFR-58-334-Pasteurization.pdf`: title
+- `USDA-9-CFR-Part-416-Establishment-Sanitation-2026.pdf`: headings
+- `USDA-AMS-IMPS-200-Fresh-Lamb-and-Mutton.pdf`: headings
+- `USDA-AMS-IMPS-400-Fresh-Pork.pdf`: headings
+- `USDA-APHIS-WDM-Technical-Series-Beavers-2017.pdf`: title
+- `USDA-APHIS-WS-Risk-Assessment-Ch2-Cage-Traps-2019.pdf`: headings
+- `USDA-APHIS-WS-Risk-Assessment-Ch4-Foothold-Traps-2019.pdf`: headings
+- `USDA-Best-Practices-Dry-Goods-Storage.pdf`: title
+- `USDA-FB2265-Pork-Slaughtering-Cutting-Preserving-Cooking-on-the-Farm-1981.txt`: headings
+- `USDA-Historic-FB2152-Slaughtering-Cutting-Processing-Lamb-Mutton-1967.pdf`: headings
+- `USDA-Historic-FB876-Making-Butter-on-the-Farm-1924.pdf`: headings
+- `USDA-Historic-Root-Cellar-Storage-Bulletin-119-1966.pdf`: headings
+- `USDA-Historic-Slaughtering-Cutting-Processing-Beef-on-the-Farm-1973.pdf`: headings
+- `USFA-Hear-the-Beep-Where-You-Sleep.pdf`: title
+- `USFA-High-Rise-Apartment-and-Condominium-Fire-Safety.pdf`: title
+- `USFA-Holiday-Fire-Safety-at-Home-Handout.pdf`: title
+- `USFA-Incendios-forestales-Protejase-y-proteja-su-comunidad.pdf`: headings
+- `USFA-Los-generadores-portatiles-y-las-tormentas-de-invierno.pdf`: title
+- `USFA-Our-Home-Fire-Escape-Plan.pdf`: title
+- `USFA-Seguridad-contra-el-monoxido-de-carbono.pdf`: title
+- `USFA-Seguridad-contra-incendios-en-el-hogar.pdf`: title
+- `USFS-One-Moving-Part-2020-Chapter-11a.pdf`: title
+- `USFS-One-Moving-Part-2020-Part0000_RearCovers.pdf`: title
+- `USFS-One-Moving-Part-2020-Part01_Intro.pdf`: title
+- `USFS-One-Moving-Part-2020-Part02-FS-Relevance-Safety.pdf`: title
+- `USFS-One-Moving-Part-2020-Part04_Anatomy.pdf`: title
+- `USFS-One-Moving-Part-2020-Part05_Types.pdf`: headings
+- `USFS-One-Moving-Part-2020-Part06_SelectingAnAx.pdf`: title
+- `USFS-One-Moving-Part-2020-Part07_Files.pdf`: title
+- `USFS-One-Moving-Part-2020-Part08_Sharpening.pdf`: title
+- `USFS-One-Moving-Part-2020-Part09_ReplacingHandles.pdf`: title
+- `USFS-One-Moving-Part-2020-Part10_HangingAnAx.pdf`: title
+- `USFS-One-Moving-Part-2020-Part12_MaintainingAnAx.pdf`: title
+- `USFS-One-Moving-Part-2020-Part14_Conclusion+Resources-new.pdf`: title
+- `USFS-One-Moving-Part-2020-Part15_Appendixes.pdf`: headings
+- `USGS-Topographic-Map-Symbols.pdf`: headings
+- `USGS-US-Topo-Map-Symbols.pdf`: headings
+- `VA-Caregiver-Safe-Transfer-Tip-Sheet-2024.pdf`: title
+- `WHO-Guideline-Management-Pneumonia-and-Diarrhoea-in-Children-9789240103412.pdf`: headings
+- `WHO-IPC-Tertiary-Facilities-Assessment-2023.pdf`: title
+- `WHO-Model-List-Essential-Medicines-24th-2025.pdf`: headings
+- `WHO-Standard-Precautions-Aide-Memoire-2022.pdf`: title
+- `WHO-UNICEF-Community-Hand-Hygiene-Executive-Summary-2025.pdf`: title
+- `WHO-WASH-IPC-Infectious-Diarrhoea-Summary.pdf`: headings
+- `WI-DATCP-Buttermaker-License-Exam-Study-Guide.pdf`: headings
+- `Washington-RCW-77.65.460-Trapper-Licensing.pdf`: title
+- `Washington-WAC-220-417-020-Trapper-Reporting.pdf`: title
+- `WeaselBMP_final.pdf`: headings
+- `Western_Coyotes_BMP_2025_EDITED.pdf`: headings
+- `Wild-Edible-Mushrooms-Blue-Mountains-PNW-GTR-393.pdf`: headings
+- `Wolf_BMP_2019_final.pdf`: headings
+- `chart1.pdf`: headings
+- `cpsc-5123-portable-generator-hazards.pdf`: headings
+- `msha-alert.pdf`: title
+- `msha-sosa-2016.pdf`: title
+- `uxo-wildland.pdf`: headings

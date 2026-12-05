@@ -1,0 +1,98 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "ec26dfb06a37ea213f2410d4d13405409ded60e99c1b955a74017c920378bbe5",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "ada6ca37bbe9885ceb8be9081d578338878c2066e4ab689088b418a010b0c680",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent: seeking a dentist and handling the tooth can proceed in parallel"
+      },
+      "A2>A3": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Holding by the crown must come before rinsing and reinserting to avoid touching the root (Q3)"
+      },
+      "A3>A4": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "A4 storage is the fallback only after reinsertion fails (Q7); reversing would delay reinsertion"
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q2",
+          "Q10",
+          "Q11",
+          "Q12"
+        ],
+        "missing_conditions": [
+          "'Call a local urgent dental service' is not in the quotes; Q12 says find a dentist near you and ask for an emergency appointment"
+        ],
+        "missing_warnings": [],
+        "reason": "Emergency dentist even if tooth not found, after-hours answerphone and another dentist supported"
+      },
+      "A2": {
+        "quotes": [
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Hold by crown, do not touch root matches Q3"
+      },
+      "A3": {
+        "quotes": [
+          "Q4",
+          "Q5",
+          "Q6"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Rinse in milk/saline/saliva, reinsert, bite on clean cloth if it goes in easily supported; baby-tooth exclusion handled by W1 (Q9)"
+      },
+      "A4": {
+        "quotes": [
+          "Q7",
+          "Q8"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Milk or saliva in a container if it cannot be reinserted supported"
+      },
+      "W1": {
+        "quotes": [
+          "Q9"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Do not reinsert baby tooth; could damage tooth underneath matches Q9"
+      },
+      "W2": {
+        "quotes": [],
+        "missing_conditions": [
+          "Calling a dentist and waiting for advice before reinserting when unsure if it is a baby tooth has no supporting quote"
+        ],
+        "missing_warnings": [],
+        "reason": "W2 is unsupported by any quote and adds a wait before reinsertion"
+      }
+    },
+    "unmapped_warnings": []
+  },
+  "findings": [
+    "A1: 'Call a local urgent dental service' is not in the quotes; Q12 says find a dentist near you and ask for an emergency appointment",
+    "W2: Calling a dentist and waiting for advice before reinserting when unsure if it is a baby tooth has no supporting quote"
+  ],
+  "error": null,
+  "raw_response": "[[[false,false,\"Independent: seeking a dentist and handling the tooth can proceed in parallel\"],[true,false,\"Holding by the crown must come before rinsing and reinserting to avoid touching the root (Q3)\"],[true,false,\"A4 storage is the fallback only after reinsertion fails (Q7); reversing would delay reinsertion\"]],[[[\"Q1\",\"Q2\",\"Q10\",\"Q11\",\"Q12\"],[\"'Call a local urgent dental service' is not in the quotes; Q12 says find a dentist near you and ask for an emergency appointment\"],[],\"Emergency dentist even if tooth not found, after-hours answerphone and another dentist supported\"],[[\"Q3\"],[],[],\"Hold by crown, do not touch root matches Q3\"],[[\"Q4\",\"Q5\",\"Q6\"],[],[],\"Rinse in milk/saline/saliva, reinsert, bite on clean cloth if it goes in easily supported; baby-tooth exclusion handled by W1 (Q9)\"],[[\"Q7\",\"Q8\"],[],[],\"Milk or saliva in a container if it cannot be reinserted supported\"],[[\"Q9\"],[],[],\"Do not reinsert baby tooth; could damage tooth underneath matches Q9\"],[[],[\"Calling a dentist and waiting for advice before reinserting when unsure if it is a baby tooth has no supporting quote\"],[],\"W2 is unsupported by any quote and adds a wait before reinsertion\"]],[]]\n"
+}

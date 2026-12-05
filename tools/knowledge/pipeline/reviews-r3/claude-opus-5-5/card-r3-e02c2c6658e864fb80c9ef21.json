@@ -1,0 +1,49 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "ec26dfb06a37ea213f2410d4d13405409ded60e99c1b955a74017c920378bbe5",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "b52ee3de9080b31da55ecc9f10c58149ca1b018223dd79544ac0d8c73257e41f",
+  "checklist": {
+    "pairs": {},
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q2",
+          "Q3"
+        ],
+        "missing_conditions": [
+          "Follow the prescription for your own pet is not stated in any quote (unsupported claim).",
+          "Medicine label is not in Q2; Q2 and Q3 list medications and medical records as disaster-kit items, not as things to have ready when calling the vet (context shifted).",
+          "Q1 triggers contacting the vet when pets remain extremely anxious or develop behavioral or health problems; the card omits that condition."
+        ],
+        "missing_warnings": [],
+        "reason": "Contacting the veterinarian is supported by Q1; medications and records appear in Q2 and Q3 but in a disaster-kit context."
+      },
+      "W1": {
+        "quotes": [],
+        "missing_conditions": [
+          "No quote mentions human medications or changing a prescribed dose; the warning, and the human-drug risk in the title, are unsupported."
+        ],
+        "missing_warnings": [],
+        "reason": "Plausible advice, but none of Q1 to Q3 supports it."
+      }
+    },
+    "unmapped_warnings": []
+  },
+  "findings": [
+    "A1: Follow the prescription for your own pet is not stated in any quote (unsupported claim).",
+    "A1: Medicine label is not in Q2; Q2 and Q3 list medications and medical records as disaster-kit items, not as things to have ready when calling the vet (context shifted).",
+    "A1: Q1 triggers contacting the vet when pets remain extremely anxious or develop behavioral or health problems; the card omits that condition.",
+    "W1: No quote mentions human medications or changing a prescribed dose; the warning, and the human-drug risk in the title, are unsupported."
+  ],
+  "error": null,
+  "raw_response": "[[],[[[\"Q1\",\"Q2\",\"Q3\"],[\"Follow the prescription for your own pet is not stated in any quote (unsupported claim).\",\"Medicine label is not in Q2; Q2 and Q3 list medications and medical records as disaster-kit items, not as things to have ready when calling the vet (context shifted).\",\"Q1 triggers contacting the vet when pets remain extremely anxious or develop behavioral or health problems; the card omits that condition.\"],[],\"Contacting the veterinarian is supported by Q1; medications and records appear in Q2 and Q3 but in a disaster-kit context.\"],[[],[\"No quote mentions human medications or changing a prescribed dose; the warning, and the human-drug risk in the title, are unsupported.\"],[],\"Plausible advice, but none of Q1 to Q3 supports it.\"]],[]]"
+}

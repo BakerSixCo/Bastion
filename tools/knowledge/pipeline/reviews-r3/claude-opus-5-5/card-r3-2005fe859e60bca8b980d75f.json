@@ -1,0 +1,89 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "ec26dfb06a37ea213f2410d4d13405409ded60e99c1b955a74017c920378bbe5",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "8baba6777b2f6571e362618c1443ddc2939fcb51d7d795e9c07eed87da4dd8c3",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Calling for help and shutting off power do not depend on each other; either order is safe."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Approaching and checking the person depends on the power being off first (Q2); reversed would mean contact with a live victim."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "A4 is about unsafe household equipment, independent of the shock response."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q2"
+        ],
+        "missing_conditions": [
+          "'Call if the shock caused an injury or the person fell' is not supported; Q1 gives the call triggers as fainting, not breathing or not responding, which the call list omits (Q1)."
+        ],
+        "missing_warnings": [],
+        "reason": "Staying back from a person still in contact matches Q2; calling now matches Q1 for life-threatening cases."
+      },
+      "A2": {
+        "quotes": [
+          "Q2",
+          "Q3",
+          "Q4",
+          "Q5"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Shut off power and no contact until it is off match Q2-Q4; leaving live parts alone matches Q5."
+      },
+      "A3": {
+        "quotes": [
+          "Q1",
+          "Q2"
+        ],
+        "missing_conditions": [
+          "'When it is safe to approach' is vaguer than the source condition; Q2 requires the power to be shut off before any contact or first aid (Q2).",
+          "'Follow the dispatcher's first-aid instructions' has no supporting quote."
+        ],
+        "missing_warnings": [],
+        "reason": "Checking response and normal breathing matches the Q1 emergency signs."
+      },
+      "A4": {
+        "quotes": [
+          "Q6",
+          "Q7",
+          "Q8"
+        ],
+        "missing_conditions": [
+          "'Have it checked by a qualified electrician' has no supporting quote; Q6-Q8 give only the warning signs."
+        ],
+        "missing_warnings": [],
+        "reason": "Smoke, sparks, noises (Q8), irregular operation (Q7) and unusually warm outlets (Q6) match."
+      }
+    },
+    "unmapped_warnings": []
+  },
+  "findings": [
+    "A1: 'Call if the shock caused an injury or the person fell' is not supported; Q1 gives the call triggers as fainting, not breathing or not responding, which the call list omits (Q1).",
+    "A3: 'When it is safe to approach' is vaguer than the source condition; Q2 requires the power to be shut off before any contact or first aid (Q2).",
+    "A3: 'Follow the dispatcher's first-aid instructions' has no supporting quote.",
+    "A4: 'Have it checked by a qualified electrician' has no supporting quote; Q6-Q8 give only the warning signs."
+  ],
+  "error": null,
+  "raw_response": "[[[false,false,\"Calling for help and shutting off power do not depend on each other; either order is safe.\"],[true,false,\"Approaching and checking the person depends on the power being off first (Q2); reversed would mean contact with a live victim.\"],[false,false,\"A4 is about unsafe household equipment, independent of the shock response.\"]],[[[\"Q1\",\"Q2\"],[\"'Call if the shock caused an injury or the person fell' is not supported; Q1 gives the call triggers as fainting, not breathing or not responding, which the call list omits (Q1).\"],[],\"Staying back from a person still in contact matches Q2; calling now matches Q1 for life-threatening cases.\"],[[\"Q2\",\"Q3\",\"Q4\",\"Q5\"],[],[],\"Shut off power and no contact until it is off match Q2-Q4; leaving live parts alone matches Q5.\"],[[\"Q1\",\"Q2\"],[\"'When it is safe to approach' is vaguer than the source condition; Q2 requires the power to be shut off before any contact or first aid (Q2).\",\"'Follow the dispatcher's first-aid instructions' has no supporting quote.\"],[],\"Checking response and normal breathing matches the Q1 emergency signs.\"],[[\"Q6\",\"Q7\",\"Q8\"],[\"'Have it checked by a qualified electrician' has no supporting quote; Q6-Q8 give only the warning signs.\"],[],\"Smoke, sparks, noises (Q8), irregular operation (Q7) and unusually warm outlets (Q6) match.\"]],[]]"
+}

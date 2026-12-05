@@ -1,0 +1,99 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "ec26dfb06a37ea213f2410d4d13405409ded60e99c1b955a74017c920378bbe5",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "a4e08676f8cc6c315cbfefdbd14243fda54b05a6a18854c6580c316e6c0ebe7c",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Staying back and calling is independent of turning off power; either order is safe"
+      },
+      "A2>A3": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Approaching and first aid depend on the power being off first (Q2)"
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Equipment inspection is independent of the casualty steps"
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q2",
+          "Q5"
+        ],
+        "missing_conditions": [
+          "Call triggers 'injury or fell' are not in the quotes; Q1 triggers (fainted, not breathing, unresponsive) are not stated (Q1)"
+        ],
+        "missing_warnings": [],
+        "reason": "Stay back supported by Q2/Q5; call criteria partly unsupported"
+      },
+      "A2": {
+        "quotes": [
+          "Q3",
+          "Q4"
+        ],
+        "missing_conditions": [
+          "'Leave the person alone after the power is off' contradicts Q2/Q3: contact and first aid are barred only until the power is shut off, then given (Q2, Q3)"
+        ],
+        "missing_warnings": [
+          "No warning not to touch the person or the source with bare hands before the power is off (Q5)"
+        ],
+        "reason": "Condition reversed; conflicts with A3 and withholds first aid after power is off"
+      },
+      "A3": {
+        "quotes": [
+          "Q1",
+          "Q2",
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Checking response and breathing after power is off matches Q2/Q3"
+      },
+      "A4": {
+        "quotes": [
+          "Q6",
+          "Q7",
+          "Q8"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Smoke, sparks, noises and warm outlets match Q6-Q8"
+      },
+      "W1": {
+        "quotes": [
+          "Q7",
+          "Q8"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Consistent with damaged-equipment signs; burned smell not explicitly quoted"
+      }
+    },
+    "unmapped_warnings": [
+      "No explicit rule that no one touches the casualty until the power is shut off; A2 states the opposite (Q2, Q3)"
+    ]
+  },
+  "findings": [
+    "A1: Call triggers 'injury or fell' are not in the quotes; Q1 triggers (fainted, not breathing, unresponsive) are not stated (Q1)",
+    "A2: 'Leave the person alone after the power is off' contradicts Q2/Q3: contact and first aid are barred only until the power is shut off, then given (Q2, Q3)",
+    "A2: No warning not to touch the person or the source with bare hands before the power is off (Q5)",
+    "No explicit rule that no one touches the casualty until the power is shut off; A2 states the opposite (Q2, Q3)"
+  ],
+  "error": null,
+  "raw_response": "[[[false,false,\"Staying back and calling is independent of turning off power; either order is safe\"],[true,false,\"Approaching and first aid depend on the power being off first (Q2)\"],[false,false,\"Equipment inspection is independent of the casualty steps\"]],[[[\"Q1\",\"Q2\",\"Q5\"],[\"Call triggers 'injury or fell' are not in the quotes; Q1 triggers (fainted, not breathing, unresponsive) are not stated (Q1)\"],[],\"Stay back supported by Q2/Q5; call criteria partly unsupported\"],[[\"Q3\",\"Q4\"],[\"'Leave the person alone after the power is off' contradicts Q2/Q3: contact and first aid are barred only until the power is shut off, then given (Q2, Q3)\"],[\"No warning not to touch the person or the source with bare hands before the power is off (Q5)\"],\"Condition reversed; conflicts with A3 and withholds first aid after power is off\"],[[\"Q1\",\"Q2\",\"Q3\"],[],[],\"Checking response and breathing after power is off matches Q2/Q3\"],[[\"Q6\",\"Q7\",\"Q8\"],[],[],\"Smoke, sparks, noises and warm outlets match Q6-Q8\"],[[\"Q7\",\"Q8\"],[],[],\"Consistent with damaged-equipment signs; burned smell not explicitly quoted\"]],[\"No explicit rule that no one touches the casualty until the power is shut off; A2 states the opposite (Q2, Q3)\"]]\n"
+}

@@ -1,0 +1,99 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "ec26dfb06a37ea213f2410d4d13405409ded60e99c1b955a74017c920378bbe5",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "41b34962b4ce937e1a4299899264f15c8c6c07e865db901127a8570da6296c7b",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent: A2 is an unrelated storm-sheltering line with no dependency on fire escape"
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent: storm sheltering and the trapped-by-fire response are separate situations"
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent: the trapped response and advance escape planning are different phases; neither order creates a hazard"
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q4",
+          "Q8"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Leaving, closing the door behind you, going to the outside meeting place and calling the fire department match Q4 and Q8."
+      },
+      "A2": {
+        "quotes": [],
+        "missing_conditions": [
+          "Sheltering indoors away from windows during a storm and waiting for officials before returning home are not supported by any quote and are misplaced on a fire-escape card",
+          "Staying indoors conflicts with the card's fire guidance to leave (Q4)"
+        ],
+        "missing_warnings": [],
+        "reason": "No fire source supports this line; it appears copied from storm or hurricane guidance."
+      },
+      "A3": {
+        "quotes": [
+          "Q5",
+          "Q6"
+        ],
+        "missing_conditions": [
+          "Closing the door when trapped is not stated in the quoted Q5 or Q6 text",
+          "Omits Q5 applicability: the same steps apply if you have a disability and cannot get out"
+        ],
+        "missing_warnings": [],
+        "reason": "Calling and telling responders where you are when fire or smoke prevents escape matches Q5 and Q6."
+      },
+      "A4": {
+        "quotes": [
+          "Q1",
+          "Q2",
+          "Q3"
+        ],
+        "missing_conditions": [
+          "Omits Q3 frequency: practice the plan at least two times a year",
+          "Omits Q2 location: meeting place outside in front of your home"
+        ],
+        "missing_warnings": [],
+        "reason": "Two ways out of each room and an outside meeting place match Q1 and Q2; practice frequency dropped."
+      },
+      "W1": {
+        "quotes": [
+          "Q8"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Staying at the outside meeting place and telling the fire department if someone is trapped matches Q8."
+      }
+    },
+    "unmapped_warnings": [
+      "Q7: use the stairs to get out; do not use the elevator unless directed by the fire department"
+    ]
+  },
+  "findings": [
+    "A2: Sheltering indoors away from windows during a storm and waiting for officials before returning home are not supported by any quote and are misplaced on a fire-escape card",
+    "A2: Staying indoors conflicts with the card's fire guidance to leave (Q4)",
+    "A3: Closing the door when trapped is not stated in the quoted Q5 or Q6 text",
+    "A3: Omits Q5 applicability: the same steps apply if you have a disability and cannot get out",
+    "A4: Omits Q3 frequency: practice the plan at least two times a year",
+    "A4: Omits Q2 location: meeting place outside in front of your home",
+    "Q7: use the stairs to get out; do not use the elevator unless directed by the fire department"
+  ],
+  "error": null,
+  "raw_response": "[[[false,false,\"Independent: A2 is an unrelated storm-sheltering line with no dependency on fire escape\"],[false,false,\"Independent: storm sheltering and the trapped-by-fire response are separate situations\"],[false,false,\"Independent: the trapped response and advance escape planning are different phases; neither order creates a hazard\"]],[[[\"Q4\",\"Q8\"],[],[],\"Leaving, closing the door behind you, going to the outside meeting place and calling the fire department match Q4 and Q8.\"],[[],[\"Sheltering indoors away from windows during a storm and waiting for officials before returning home are not supported by any quote and are misplaced on a fire-escape card\",\"Staying indoors conflicts with the card's fire guidance to leave (Q4)\"],[],\"No fire source supports this line; it appears copied from storm or hurricane guidance.\"],[[\"Q5\",\"Q6\"],[\"Closing the door when trapped is not stated in the quoted Q5 or Q6 text\",\"Omits Q5 applicability: the same steps apply if you have a disability and cannot get out\"],[],\"Calling and telling responders where you are when fire or smoke prevents escape matches Q5 and Q6.\"],[[\"Q1\",\"Q2\",\"Q3\"],[\"Omits Q3 frequency: practice the plan at least two times a year\",\"Omits Q2 location: meeting place outside in front of your home\"],[],\"Two ways out of each room and an outside meeting place match Q1 and Q2; practice frequency dropped.\"],[[\"Q8\"],[],[],\"Staying at the outside meeting place and telling the fire department if someone is trapped matches Q8.\"]],[\"Q7: use the stairs to get out; do not use the elevator unless directed by the fire department\"]]"
+}

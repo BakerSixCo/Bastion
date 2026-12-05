@@ -1,0 +1,283 @@
+package com.bastion.terminal.ui
+
+import androidx.activity.compose.BackHandler
+import android.content.res.Configuration
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.consumeWindowInsets
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.SnackbarDuration
+import androidx.compose.material3.SnackbarHost
+import androidx.compose.material3.SnackbarResult
+import androidx.compose.material3.SnackbarHostState
+import androidx.compose.runtime.rememberCoroutineScope
+import kotlinx.coroutines.launch
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.safeDrawingPadding
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.NavigationRail
+import androidx.compose.material3.NavigationRailItem
+import androidx.compose.ui.platform.LocalConfiguration
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Home
+import androidx.compose.material.icons.filled.Search
+import androidx.compose.material.icons.filled.Settings
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.TopAppBar
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.NavigationBar
+import androidx.compose.material3.NavigationBarItem
+import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.unit.Density
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableLongStateOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.saveable.rememberSaveableStateHolder
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.semantics.heading
+import androidx.compose.ui.semantics.semantics
+import com.bastion.terminal.kiwix.ZimLibrary
+
+private enum class Tab { HOME, ASK, MAP, MESH, LIBRARY }
+
+/**
+ * The device's Home button was pressed while BASTION is the home screen (MainActivity.onNewIntent). Like any
+ * launcher, BASTION then shows Home: Settings, readers and the emergency screen close (a running guide keeps its step).
+ */
+object HomePress {
+    val count = kotlinx.coroutines.flow.MutableStateFlow(0)
+}
+
+@OptIn(androidx.compose.material3.ExperimentalMaterial3Api::class)
+@Composable
+fun BastionApp() {
+    var tab by rememberSaveable { mutableStateOf(Tab.HOME) }
+    // Each tab keeps its own saved state (map view, scroll, typed text) while another tab, Settings or a reader is
+    // open, like Navigation's back stack (screen tour 12-01: reopening Map jumped back to the phone mid-route).
+    // Declared before the early returns below so the saved states outlive those screens.
+    val tabStates = rememberSaveableStateHolder()
+    var readerDocId by rememberSaveable { mutableLongStateOf(-1L) }
+    var readerQuery by rememberSaveable { mutableStateOf("") }
+    var readerZimPath by rememberSaveable { mutableStateOf<String?>(null) }
+    var readerZimFile by rememberSaveable { mutableStateOf("") }
+    var emergency by rememberSaveable { mutableStateOf(false) }
+    var settings by rememberSaveable { mutableStateOf(false) }
+    val presses by HomePress.count.collectAsState()
+    var handledPress by rememberSaveable { mutableIntStateOf(HomePress.count.value) }
+    LaunchedEffect(presses) {
+        if (presses != handledPress) {
+            handledPress = presses
+            tab = Tab.HOME; settings = false; emergency = false; readerDocId = -1L; readerZimPath = null
+        }
+    }
+
+    // Open every ZIM in BASTION's reference folders (phone storage and SD card).
+    val ctx = LocalContext.current
+    // Turn-by-turn keeps the screen on whichever tab is open.
+    val routeSession = androidx.compose.runtime.remember { RouteSession.get(ctx) }
+    val rootView = androidx.compose.ui.platform.LocalView.current
+    androidx.compose.runtime.DisposableEffect(routeSession.navigating) {
+        rootView.keepScreenOn = routeSession.navigating
+        onDispose { }
+    }
+    // Then add the kit's documents (the docs folder, and PDFs inside document bundles) to the library.
+    LaunchedEffect(Unit) {
+        ZimLibrary.get(ctx).restore()
+        com.bastion.terminal.data.LibraryStore.get(ctx).importKit(ZimLibrary.get(ctx))
+    }
+    // The AI model that suits this phone's memory, from BASTION's models folder (no file picker). Beside the
+    // documents, not after them: indexing a kit's documents takes minutes.
+    LaunchedEffect(Unit) { com.bastion.terminal.ai.LocalAi.get(ctx).checkKit() }
+    // Always-on service (if enabled): keeps the mesh inbox and auto-answer alive in the background.
+    LaunchedEffect(Unit) { com.bastion.terminal.BastionService.sync(ctx) }
+    // Make sure the mesh inbox reader is actually connected (Android can leave it unbound).
+    LaunchedEffect(Unit) { com.bastion.terminal.mesh.MeshInbox.reconnect(ctx) }
+
+    // App PIN, if one is set. The wipe PIN is typed in the same box.
+    var locked by androidx.compose.runtime.remember {
+        mutableStateOf(com.bastion.terminal.security.AppLock.needsPin(ctx))
+    }
+    if (locked) {
+        Surface(color = MaterialTheme.colorScheme.background) { LockScreen(onOpen = { locked = false }) }
+        return
+    }
+
+    var needsDisclaimer by androidx.compose.runtime.remember { mutableStateOf(Disclaimer.required(ctx)) }
+    if (needsDisclaimer) {
+        DisclaimerGate(onAccepted = { needsDisclaimer = false })
+        return
+    }
+
+    // Opening Mesh counts its messages as seen (Home shows how many came in since).
+    val meshChanges by androidx.compose.runtime.remember { com.bastion.terminal.mesh.MeshInbox.get(ctx) }.changes.collectAsState()
+    LaunchedEffect(tab, meshChanges) { if (tab == Tab.MESH) com.bastion.terminal.mesh.MeshInbox.get(ctx).markSeen() }
+
+    if (emergency) {
+        // Clear of the status and gesture bars (Android 15 draws apps edge to edge), so the TEST banner and
+        // the bottom buttons are never under them.
+        Surface(Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {
+            androidx.compose.foundation.layout.Box(Modifier.safeDrawingPadding()) { EmergencyScreen(onClose = { emergency = false }) }
+        }
+        return
+    }
+
+    readerZimPath?.let { path ->
+        BackHandler { readerZimPath = null }
+        Surface(color = MaterialTheme.colorScheme.background) {
+            ZimReaderScreen(zimFile = readerZimFile, path = path, query = readerQuery, onClose = { readerZimPath = null })
+        }
+        return
+    }
+
+    if (readerDocId >= 0) {
+        BackHandler { readerDocId = -1L }
+        // The reader sits outside the Scaffold, so it needs its own Surface to
+        // supply the theme's content color; without one, text falls back to
+        // black on the dark window background (found on emulator 2026-11-21).
+        Surface(color = MaterialTheme.colorScheme.background) {
+            ReaderScreen(
+                docId = readerDocId,
+                query = readerQuery,
+                onClose = { readerDocId = -1L },
+            )
+        }
+        return
+    }
+
+    if (settings) {
+        Surface(Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) { SettingsScreen(onClose = { settings = false }) }
+        return
+    }
+
+    val open: (Long, String) -> Unit = { id, q ->
+        readerDocId = id
+        readerQuery = q
+    }
+
+    val items = listOf(
+        Triple(Tab.HOME, "Home", Icons.Filled.Home),
+        Triple(Tab.ASK, "Ask", Icons.Filled.Search),
+        Triple(Tab.MAP, "Map", BastionIcons.Map),
+        Triple(Tab.MESH, "Mesh", BastionIcons.Forum),
+        Triple(Tab.LIBRARY, "Library", BastionIcons.Book),
+    )
+    // Sideways there is little height to spare, so the tabs move to the left edge.
+    val sideways = LocalConfiguration.current.orientation == Configuration.ORIENTATION_LANDSCAPE
+
+    // BASTION's settings: the gear at the top right of every top-level screen (Material 3 top app bar action;
+    // owner 11-30). Sideways the bar would take too much height, so the gear heads the navigation rail instead.
+    val gear: @Composable () -> Unit = {
+        IconButton(onClick = { settings = true }) { Icon(Icons.Filled.Settings, contentDescription = "Settings") }
+    }
+    val title = items.first { it.first == tab }.second.let { if (tab == Tab.HOME) "BASTION" else it }
+    // Back from another top-level screen returns to Home, the start destination (Android navigation principles);
+    // a screen's own back handlers, composed later, still come first. On Home, Back does nothing, like a launcher.
+    BackHandler(enabled = tab != Tab.HOME) { tab = Tab.HOME }
+    // Short confirmations ("Removed X.") are Material snackbars: brief, announced by TalkBack, never left on screen.
+    val snackbar = androidx.compose.runtime.remember { SnackbarHostState() }
+    val scope = rememberCoroutineScope()
+    val say: (String) -> Unit = { text ->
+        scope.launch { snackbar.currentSnackbarData?.dismiss(); snackbar.showSnackbar(text) }
+    }
+    // With Undo: shown long (an action needs time to reach; SnackbarHost also stretches it for accessibility settings).
+    val sayUndoable: (String, () -> Unit) -> Unit = { text, undo ->
+        scope.launch {
+            snackbar.currentSnackbarData?.dismiss()
+            if (snackbar.showSnackbar(text, actionLabel = "Undo", duration = SnackbarDuration.Long) == SnackbarResult.ActionPerformed) undo()
+        }
+    }
+    Scaffold(
+        snackbarHost = { SnackbarHost(snackbar) },
+        // The title is the screen's heading, so a screen reader can jump to it.
+        topBar = { if (!sideways) TopAppBar(title = { Text(title, Modifier.semantics { heading() }) }, actions = { gear() }) },
+        bottomBar = {
+            if (!sideways) NavigationBar {
+                items.forEach { (t, name, icon) ->
+                    NavigationBarItem(
+                        selected = tab == t,
+                        onClick = { tab = t },
+                        icon = { Icon(icon, contentDescription = null) },   // the label names it
+                        label = { NavLabel(name) },
+                    )
+                }
+            }
+        }
+    ) { pad ->
+        // The bars' space is marked as used, so a screen's imePadding adds only the keyboard above them.
+        Row(Modifier.padding(pad).consumeWindowInsets(pad)) {
+            if (sideways) NavigationRail(header = { gear() }) {
+                // Scrolls: five destinations do not fit a short screen at large font sizes, and none may be cut off.
+                Column(Modifier.verticalScroll(rememberScrollState())) {
+                    items.forEach { (t, name, icon) ->
+                        NavigationRailItem(
+                            selected = tab == t,
+                            onClick = { tab = t },
+                            icon = { Icon(icon, contentDescription = null) },   // the label names it
+                            label = { NavLabel(name) },
+                        )
+                    }
+                }
+            }
+            val page = Modifier.weight(1f).fillMaxHeight()
+            tabStates.SaveableStateProvider(tab.name) { when (tab) {
+                Tab.HOME -> HomeScreen(
+                    page,
+                    onEmergency = { emergency = true },
+                    onOpenMap = { tab = Tab.MAP },
+                    onOpenMesh = { tab = Tab.MESH },
+                    onMessage = say,
+                    onUndoable = sayUndoable,
+                    onAsk = { q ->
+                        com.bastion.terminal.ai.AskSession.get(ctx).let { it.query = q; it.search() }
+                        tab = Tab.ASK
+                    },
+                )
+                Tab.ASK -> AskScreen(
+                    page,
+                    onOpen = open,
+                    onOpenZim = { file, path, q ->
+                        readerZimFile = file
+                        readerZimPath = path
+                        readerQuery = q
+                    },
+                )
+                Tab.MAP -> MapScreen(page)
+                Tab.MESH -> MeshScreen(
+                    page,
+                    onAsk = { text ->
+                        com.bastion.terminal.ai.AskSession.get(ctx).query = text
+                        tab = Tab.ASK
+                    },
+                )
+                Tab.LIBRARY -> LibraryScreen(page, onOpen = open)
+            } }
+        }
+    }
+}
+
+/**
+ * A navigation label: one line, its growth capped at 150% of normal. The bar's items have a fixed width, so at 200%
+ * "Library" broke into "Librar|y" (FontScaleUiTest, 12-01). The icon beside it still names the tab; text elsewhere
+ * scales fully.
+ */
+@Composable
+private fun NavLabel(name: String) {
+    val d = LocalDensity.current
+    CompositionLocalProvider(LocalDensity provides Density(d.density, d.fontScale.coerceAtMost(1.5f))) {
+        Text(name, maxLines = 1, softWrap = false)
+    }
+}

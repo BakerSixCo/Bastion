@@ -1,0 +1,334 @@
+pdf_file,physical_page,table,row_id,row_label,column_header,cell_text,x_min_pt,y_min_pt,x_max_pt,y_max_pt,box_kind,status
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,202,Table: Medications used in the Basic Emergency Care course,header-p202,,Drug indication,Drug indication,91.419,501.124,157.558,510.304,glyph,header
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,202,Table: Medications used in the Basic Emergency Care course,header-p202,,Dosage,Dosage,204.809,501.434,236.379,510.304,glyph,header
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,202,Table: Medications used in the Basic Emergency Care course,header-p202,,Adverse effects,Adverse effects,402.739,501.014,468.018,508.324,glyph,header
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,202,Table: Medications used in the Basic Emergency Care course,r01,"Adrenaline
+(Epinephrine)",Drug indication,"Adrenaline
+(Epinephrine)
+Anaphylaxis/severe
+allergic reaction and
+severe wheezing
+[see ABCDE, DIB]",90.929,519.964,174.668,587.534,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,202,Table: Medications used in the Basic Emergency Care course,r01,"Adrenaline
+(Epinephrine)",Dosage,"Solution: 1 mg in 1 ml ampoule (1:1000)
+Note:
+• The doses below are for intramuscular not
+IV administration.
+• The preferred site for injection is the
+outer mid-thigh.
+Adults:
+Intramuscular(IM):
+50 kg or above: 0.5 mg IM (0.5 ml of 1:1000)
+40 kg: 0.4 mg IM (0.4 ml of 1:1000)
+30 kg: 0.3 mg IM (0.3 ml of 1:1000)
+• May repeat at 5-minute intervals
+Paediatrics:
+Anaphylaxis: 0.15 mg IM (0.15 ml of 1:1000),
+repeat every 5–15 minutes as needed
+Severe asthma: 0.01 mg/kg IM up to 0.3 mg,
+repeat every 15 minutes as needed",204.259,519.964,390.747,752.034,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,202,Table: Medications used in the Basic Emergency Care course,r01,"Adrenaline
+(Epinephrine)",Adverse effects,"• Anxiety/fear
+• Palpitations
+• Tachycardia (elevated
+heart rate)
+• Dizziness
+• Sweating
+• Nausea
+• Vomiting
+• Hyperglycaemia
+(elevated blood
+glucose)
+• Chest pain
+• High blood pressure
+• Tissue necrosis at
+injection site",402.874,519.854,497.553,711.444,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,203,Table: Medications used in the Basic Emergency Care course,header-p203,,Drug indication,Drug indication,91.419,105.532,157.558,114.712,glyph,header
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,203,Table: Medications used in the Basic Emergency Care course,header-p203,,Dosage,Dosage,204.809,105.842,236.379,114.712,glyph,header
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,203,Table: Medications used in the Basic Emergency Care course,header-p203,,Adverse effects,Adverse effects,402.739,105.422,468.018,112.732,glyph,header
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,203,Table: Medications used in the Basic Emergency Care course,r02,Antibiotics,Drug indication,Antibiotics,90.929,124.372,137.199,131.572,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,203,Table: Medications used in the Basic Emergency Care course,r02,Antibiotics,Dosage,"Specific drugs in this category will be
+determined by local treatment protocols
+and availability. These should include a
+broad-spectrum regimen for life-threatening
+infections that can be used empirically
+(before the infectious source is definitively
+identified) in very ill patients.",204.459,124.262,388.817,199.672,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,203,Table: Medications used in the Basic Emergency Care course,r02,Antibiotics,Adverse effects,"• Allergic reactions
+• Gastrointestinal upset
+• Other specific effects
+vary by antibiotic",402.889,124.372,499.619,172.332,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,203,Table: Medications used in the Basic Emergency Care course,r03,"Acetylsalicylic acid
+(Aspirin)",Drug indication,"Acetylsalicylic acid
+(Aspirin)
+Suspected heart attack",90.939,209.202,186.268,244.522,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,203,Table: Medications used in the Basic Emergency Care course,r03,"Acetylsalicylic acid
+(Aspirin)",Dosage,"Tablet: 100 mg, 300 mg
+Oral: 300 mg (preferably chewed or
+dispersed in water) given immediately as a
+single dose.
+Do NOT give aspirin until evaluated by an
+advanced provider if there is:
+1. any active bleeding, or
+2. chest pain that is sudden, maximum at
+onset, sharp and tearing, and radiating to
+the back (can indicate a tear in the aorta).",204.199,209.202,379.967,333.502,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,203,Table: Medications used in the Basic Emergency Care course,r03,"Acetylsalicylic acid
+(Aspirin)",Adverse effects,"• Gastrointestinal
+irritation with blood
+loss
+• Tinnitus
+• Anaphylaxis",402.899,209.192,491.409,268.152,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,203,Table: Medications used in the Basic Emergency Care course,r04,"Benzodiazepines
+– Diazepam",Drug indication,"Benzodiazepines
+– Diazepam
+Seizures/convulsions
+[see AMS]",91.039,344.032,177.348,390.902,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,203,Table: Medications used in the Basic Emergency Care course,r04,"Benzodiazepines
+– Diazepam",Dosage,"Tablet: 2 mg, 5 mg
+Solution: 5 mg/1 ml ampoule
+Adults:
+First dose:
+10 mg slow IV push OR 20 mg rectally
+Second dose after 10 minutes:
+5 mg slow IV push or 10 mg rectally
+Maximum IV dose: 30 mg
+Children:
+First dose:
+0.2 mg/kg slow IV push or 0.5 mg/kg rectally.
+Can repeat half of first dose after 10 minutes
+if seizures/convulsions continue.
+Maximum IV dose: 20 mg
+Do not give second dose if respiratory rate
+is less than 10 breaths per minute.
+Do not give diazepam intramuscularly
+(unpredictable absorption).
+How to give rectal diazepam:
+• Draw up the dose from an ampoule of
+diazepam into a small syringe (tuberculin if
+available). Base the dose on the weight of
+the child, when possible.
+• Remove the needle.
+• Insert the syringe 4–5 cm into the rectum,
+and inject the diazepam solution.
+• Hold the buttocks together for a few minutes.",204.209,344.022,390.677,688.842,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,203,Table: Medications used in the Basic Emergency Care course,r04,"Benzodiazepines
+– Diazepam",Adverse effects,"• Sedation
+• Respiratory depression
+• Low blood pressure
+• Bradycardia (low heart
+rate)
+• Nausea and vomiting
+• Abdominal cramps",402.870,344.056,503.149,433.276,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,204,Table: Medications used in the Basic Emergency Care course,header-p204,,Drug indication,Drug indication,91.419,105.532,157.558,114.712,glyph,header
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,204,Table: Medications used in the Basic Emergency Care course,header-p204,,Dosage,Dosage,204.809,105.842,236.379,114.712,glyph,header
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,204,Table: Medications used in the Basic Emergency Care course,header-p204,,Adverse effects,Adverse effects,402.739,105.422,468.018,112.732,glyph,header
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,204,Table: Medications used in the Basic Emergency Care course,r05,Glucose (dextrose),Drug indication,"Glucose (dextrose)
+Hypoglycaemia (low
+blood sugar) [see
+ABCDE, ALTERED
+MENTAL STATUS]",90.969,124.372,175.538,180.832,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,204,Table: Medications used in the Basic Emergency Care course,r05,Glucose (dextrose),Dosage,"Solution: 50% dextrose (D50), 25%
+dextrose (D25), 10% dextrose (D10)
+NOTE: Dextrose should NEVER be given
+intramuscularly as it may cause serious
+tissue damage.
+Adults and children greater than 40 kg:
+25–50 ml IV of D50, or 125–250 ml IV of D10
+Children up to 40 kg:
+5 ml/kg IV 10% dextrose (D10)
+D10 is preferred in children under 40 kg. If
+D10 is not available, you can use the Rule
+of 50 to remember the equivalent amount
+of dextrose in another solution. All of the
+following contain the same amount of
+dextrose:
+5 ml of D10
+2 ml of D25
+1 ml of D50
+If no IV access:
+Place 2–5 ml of 50% dextrose in buccal space
+(inside the cheek)
+OR
+Give sugar solution (1 level teaspoon of
+sugar moistened with water every
+10–20 minutes) in buccal space",204.234,124.372,390.512,446.365,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,204,Table: Medications used in the Basic Emergency Care course,r05,Glucose (dextrose),Adverse effects,"• Hyperglycaemia (high
+blood glucose)
+• Dizziness
+• Skin necrosis if injected
+outside the vein",402.863,124.371,502.997,181.231,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,205,Table: Medications used in the Basic Emergency Care course,header-p205,,Drug indication,Drug indication,91.419,107.516,157.558,116.696,glyph,header
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,205,Table: Medications used in the Basic Emergency Care course,header-p205,,Dosage,Dosage,204.809,107.826,236.379,116.696,glyph,header
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,205,Table: Medications used in the Basic Emergency Care course,header-p205,,Adverse effects,Adverse effects,402.739,107.406,468.018,114.716,glyph,header
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,205,Table: Medications used in the Basic Emergency Care course,r06,Magnesium sulphate,Drug indication,"Magnesium sulphate
+Eclampsia or pregnant
+with seizure/convulsion
+[see ALTERED MENTAL
+STATUS]",90.899,126.356,188.758,182.816,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,205,Table: Medications used in the Basic Emergency Care course,r06,Magnesium sulphate,Dosage,"Solution forms:
+1 g in 2 ml ampoule (50%)
+5 g in 10 ml ampoule (50%)
+To give IV, make a 20% solution:
+*add 3 ml of sterile saline to the 2 ml
+ampule
+OR
+*add 15 ml of sterile saline to the 10 ml
+ampoule.
+Loading dose (IV + IM):
+* 4 g IV (dilute to a 20% solution and give
+20 ml slowly over 20 minutes)
+AND
+*10 g IM (intramuscular): 5 g (10 ml of 50%
+solution) with 1 ml of 2% lidocaine in upper
+outer quadrant of each buttock. Magnesium
+can cause low blood pressure; monitor
+carefully.
+IF unable to give IV, give 10 g IM injection
+only (as above, 5 g in each buttock).
+If seizures/convulsions recur: after 15
+minutes give an additional 2 g (10 ml of 20%)
+IV over 20 minutes.
+If transport delayed, continue treatment: Give
+5 g of 50% solution IM with 1 ml of 2% lidocaine
+every four hours in alternate buttocks.",204.189,126.246,390.538,458.844,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,205,Table: Medications used in the Basic Emergency Care course,r06,Magnesium sulphate,Adverse effects,"• Low blood pressure
+• Respiratory depression
+• Drowsiness
+• Confusion
+• Loss of reflexes
+• Muscle weakness
+• Nausea
+• Vomiting
+• Flushed skin
+• Thirst
+STOP if:
+• Respiratory depression
+(respiratory rate <16)
+develops.
+Toxicity:
+• Low blood pressure
+• Respiratory depression
+• Loss of knee jerk
+• Urine output <100
+ml/4 hours",402.600,126.355,503.149,402.305,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,205,Table: Medications used in the Basic Emergency Care course,r07,Naloxone,Drug indication,"Naloxone
+Opioid overdose
+[see ABCDE, ALTERED
+MENTAL STATUS,
+DIFFICULTY IN
+BREATHING]",91.070,468.315,179.159,540.025,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,205,Table: Medications used in the Basic Emergency Care course,r07,Naloxone,Dosage,"Solution: 400 mcg/ml (hydrochloride) in
+1 ml ampoule
+IV: 100 mcg single dose
+OR
+IM: 400 mcg in single dose
+May repeat every 5 minutes as needed.
+May require continuous infusion at 0.4 mg/
+hour for several hours for long-acting opioids.",204.510,468.315,385.140,574.405,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,205,Table: Medications used in the Basic Emergency Care course,r07,Naloxone,Adverse effects,"• Hypertension (high
+blood pressure)
+• Cardiac arrhythmias
+• Hyperventilation
+• Difficulty in breathing
+• Agitation
+*** Naloxone
+effects only last
+1–3 hours. Many opioid
+medications are longer-
+acting and may need
+more doses of naloxone
+or a naloxone infusion.
+Any patient treated
+with naloxone must be
+monitored closely***",402.700,468.383,501.609,662.503,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,206,Table: Medications used in the Basic Emergency Care course,header-p206,,Drug indication,Drug indication,91.419,105.532,157.558,114.712,glyph,header
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,206,Table: Medications used in the Basic Emergency Care course,header-p206,,Dosage,Dosage,204.809,105.842,236.379,114.712,glyph,header
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,206,Table: Medications used in the Basic Emergency Care course,header-p206,,Adverse effects,Adverse effects,402.739,105.422,468.018,112.732,glyph,header
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,206,Table: Medications used in the Basic Emergency Care course,r08,Oxytocin,Drug indication,"Oxytocin
+Treatment of
+postpartum
+haemorrhage",90.719,124.572,147.159,170.802,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,206,Table: Medications used in the Basic Emergency Care course,r08,Oxytocin,Dosage,"Solution: 10 IU in 1 ml ampule
+Initial dose: Give 10 IU IM AND start IV fluids
+with 20 IU/L at 60 drops/minute.
+Once the placenta is delivered, continue IV
+fluids with 20 IU/L at 30 drops/minute if still
+bleeding.
+If placenta has to be manually removed or
+uterus does not contract: Repeat 10 IU IM.
+Continue IV fluids with 20 IU/L at 20 drops/
+minute for 1 hour after bleeding stops.
+Max Dose: 3 L of IV fluids containing oxytocin.",204.249,124.372,389.433,264.931,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,206,Table: Medications used in the Basic Emergency Care course,r08,Oxytocin,Adverse effects,"• Nausea/vomiting
+• Headache
+• Rash
+• Anaphylaxis
+• Uterine spasm (at low
+doses)
+• Uterine
+hyperstimulation (at
+high doses)",402.873,124.621,498.552,235.701,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,206,Table: Medications used in the Basic Emergency Care course,r09,"Paracetamol
+(acetaminophen)",Drug indication,"Paracetamol
+(acetaminophen)
+Mild to moderate pain,
+fever and headache",90.853,274.451,185.192,318.901,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,206,Table: Medications used in the Basic Emergency Care course,r09,"Paracetamol
+(acetaminophen)",Dosage,"Tablet: 250 mg, 500 mg
+Rectal suppositories: 250 mg, 500 mg
+Adults: 500mg – 1 g every 6 hours
+Max 4 g daily or max 2 g daily if liver
+impairment, cirrhosis
+Children: 10–15 mg/kg up to six times a day",204.183,274.451,387.111,347.251,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,206,Table: Medications used in the Basic Emergency Care course,r09,"Paracetamol
+(acetaminophen)",Adverse effects,"• Rash
+• Liver damage
+following overdoses",402.883,274.451,491.883,308.461,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,206,Table: Medications used in the Basic Emergency Care course,r10,"Salbutamol
+(albuterol)",Drug indication,"Salbutamol
+(albuterol)
+Severe wheezing
+[see ABCDE, DIFFICULTY
+IN BREATHING]",91.133,356.791,190.671,417.501,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,206,Table: Medications used in the Basic Emergency Care course,r10,"Salbutamol
+(albuterol)",Dosage,"Where available, can use nebulizer with
+appropriate dose.
+Inhaler: 100 mcg per puff
+Inhaler with spacer
+Adult: Prime with five puffs and give two
+puffs via spacer every two minutes until
+improved.
+Child: Prime with five puffs and give two
+puffs into spacer. Keep spacer in the child’s
+mouth for three to five breaths. Repeat
+until six puffs of the drug have been given
+to a child < 5 years or 12 puffs for > 5 years
+of age. Repeat regularly until condition
+improves. In severe cases, 6 or 12 puffs can
+be given several times in an hour.
+Remember: child must be able to seal mouth
+around spacer opening. Babies will likely
+require spacer mask or nebulizer.
+Nebulizer: (ADULT) 5mg in 5 ml sterile saline.
+(CHILD) 2.5mg in 3 ml sterile saline.
+For severe wheezing, above doses can be given
+several times in an hour.",204.203,356.791,390.813,618.391,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,206,Table: Medications used in the Basic Emergency Care course,r10,"Salbutamol
+(albuterol)",Adverse effects,"• Palpitations
+• Fine tremor
+• Headache
+• Tachycardia (high
+heart rate)",402.893,356.781,480.763,417.571,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,206,Table: Medications used in the Basic Emergency Care course,r11,Tetanus vaccination,Drug indication,Tetanus vaccination,90.803,630.231,175.672,637.231,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,206,Table: Medications used in the Basic Emergency Care course,r11,Tetanus vaccination,Dosage,"Solution: 5 units per 0.5 ml
+IM 0.5 ml
+Give to all injured children whose
+vaccinations are not up to date and in all
+adults who have not had this vaccination in
+the past 5 years. If immunization status is
+unknown, give vaccination.",204.223,630.031,389.880,713.711,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,206,Table: Medications used in the Basic Emergency Care course,r11,Tetanus vaccination,Adverse effects,"• Pain to injection site
+• Allergic reaction
+• Fever
+• Nausea",402.893,630.341,492.242,678.721,glyph,verified

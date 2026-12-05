@@ -1,0 +1,283 @@
+# Claude's review of kit-coverage-picks.json, 2026-11-28. id <TAB> A <TAB> anchor  |  id <TAB> R <TAB> reason
+# Anchors are copied word-for-word from the page; build re-checks every one and drops any that is not.
+# Reject reasons: not-located (answer not in the page text the generator saw), non-distinctive (several kit
+# documents answer it, so a correct answer from another manual would score a false MISS), admin-trivia
+# (schedules, exams, doctrine definitions: not a field question), misframed (question misstates the source),
+# circular (question contains its own answer).
+# Distinctiveness is code-checked (curate_kit_coverage.elsewhere): reject when another document's page holds
+# >=80% of the question's words, unless that page was read and does not answer (kc042: page is about SS emissions).
+# Build CHECK warnings reviewed: kc042 (Part 97 p34 is about SS emissions) and kc091 (NOAA 'SAME' collides with
+# the ordinary word 'same') are false positives; no other kit document covers those answers.
+# 2026-11-28: kc045, kc195, kc255 shortened: on the phone (PdfBox) an adjacent column interrupts the original
+# phrase (pdftext-parity-1). build now also checks every anchor against the phone-faithful text.
+kc001	A	The LD50 for pressure effects is approximately 50 psi
+kc002	R	circular; the ATAK user guide also covers Bloodhound route mode (non-distinctive)
+kc003	A	red parts represent areas that are obstructed from view
+kc004	A	select the 3D Lock icon to retain this view
+kc005	R	not-located (page says the primary duty does not change; no explicit answer)
+kc006	R	not-located (headings only)
+kc007	A	36-inch-long malleable device comprised of moldable aluminum
+kc008	R	not-located (signs not listed in the text seen)
+kc009	A	proportional to the percent of body surface burned and body weight
+kc010	A	live-agent vaccines should be avoided
+kc011	A	typically found in concentrated hotspots created between ridges
+kc012	R	admin-trivia (doctrine definition)
+kc013	A	After the administration of three injections of ATNAA autoinjectors
+kc014	A	forcibly open it and flush it with copious amounts of water
+kc015	R	non-distinctive (FM 7-22 also gives sleep hours)
+kc016	R	not-located (the common property is not stated in the text seen)
+kc017	R	admin-trivia (training exam)
+kc018	R	admin-trivia (training schedule)
+kc019	R	admin-trivia (fitness-test rules)
+kc020	A	Power exercises before multi-joint exercises
+kc021	R	admin-trivia (training schedule)
+kc022	R	non-distinctive (code + checked: TB MED 508 p102 gives the same first-morning-void rule)
+kc023	A	sweat losses of 1 quart per hour are common
+kc024	A	increased safety surveillance is warranted when the WCT index falls below
+kc025	R	misframed (26.6 F is when skin freezes in air, not instantaneous frostbite)
+kc026	R	non-distinctive (the JTS altitude CPG gives the same AMS altitude threshold)
+kc027	R	non-distinctive (dehydration symptoms are in several kit manuals)
+kc028	R	not-located (cannot confirm the incubation sentence refers to cryptosporidiosis)
+kc029	R	admin-trivia (preventive-medicine procedure)
+kc030	R	admin-trivia (briefing contents)
+kc031	R	not-located (the RMW list items are not in the text seen)
+kc032	R	non-distinctive (code + checked: ATP 4-25.12 p58 has the identical reservoir sentence)
+kc033	R	non-distinctive (code + checked: ATP 4-25.12 p53 gives household-bleach drop tables)
+kc034	R	non-distinctive (code: ORNL-5037 p97 covers preparing infant formula; conservative)
+kc035	A	should be used in systems where no other talkgroups are defined
+kc036	R	non-distinctive (the USCG marine VHF channel list also gives channel 22A)
+kc037	R	admin-trivia (niche satellite talkgroup number)
+kc038	R	not-located (per-quart amount is in a table not in the text seen)
+kc039	R	misframed (ten years is the normal term, not a minimum)
+kc040	R	admin-trivia (vanity call sign rules)
+kc041	R	not-located (license term not in the text seen)
+kc042	A	an amateur operator must have an FCC or Canadian license
+kc043	R	non-distinctive (code + checked: the 2002 KI Q&A p9 repeats the Chernobyl dose-response point)
+kc044	R	non-distinctive (the 2001 KI guidance describes the same stepped approach)
+kc045	A	of moving water may be enough
+kc046	R	not-located (the dose value is in a table cell not in the text seen)
+kc047	R	admin-trivia (EOC planning)
+kc048	R	not-located (the three groups are not in the text seen)
+kc049	R	not-located (only one of the two measures is in the text seen)
+kc050	R	admin-trivia (communications planning)
+kc051	A	The SDZ is expected to have HZ radiation levels or higher
+kc052	R	non-distinctive AND outdated: 2003 text gives 15:2 compressions:ventilations (pre-2005 guideline; see finding)
+kc053	R	admin-trivia (maritime legal duty)
+kc054	A	at least 15 cm (6 inches) above the floor
+kc055	R	not-located (cannot confirm the incubation sentence refers to glanders)
+kc056	R	non-distinctive (code + checked: Moose-Sheep-Goat p41 has the same 10 percent nonresident cap)
+kc057	R	not-located (boundary description cut off)
+kc058	R	misframed (bass limit is region-specific; the question omits the region)
+kc059	R	non-distinctive (code: Upland Game rules p14 have the same shell limit)
+kc060	R	not-located (Hunt Area 19 is not in the text seen)
+kc061	A	a combination of bag-valve-mask ventilation or placement of a supraglottic airway
+kc062	R	admin-trivia (citation)
+kc063	R	admin-trivia (author biography)
+kc064	R	non-distinctive (code: Prolonged Casualty Care p46)
+kc065	R	admin-trivia (document ID)
+kc066	R	non-distinctive (code: TB MED 507 p56)
+kc067	R	non-distinctive (code: Wound Management CPG p4)
+kc068	R	misframed (the 4-week duration is specific to post-tPA frostbite care; the question omits that context)
+kc069	R	not-located (the three areas are not in the text seen)
+kc070	R	non-distinctive (code: TBI CPG p19)
+kc071	R	admin-trivia (kit contents count)
+kc072	A	Initiate endophthalmitis prophylaxis with moxifloxacin 400mg PO daily
+kc073	A	Advance the pin approximately 6-8 turns past this resistance change
+kc074	R	non-distinctive (code: Analgesia and Sedation CPG p3)
+kc075	R	non-distinctive (code: SOF Medical Handbook p114)
+kc076	R	admin-trivia (guideline process)
+kc077	A	Lactated Ringers is acceptable
+kc078	A	elastic crepe bandage to inhibit lymphatic spread
+kc079	R	non-distinctive (code: Drowning CPG p18)
+kc080	R	non-distinctive (code: SOF Medical Handbook p252)
+kc081	R	circular (question copied verbatim from the question pool)
+kc082	R	admin-trivia (which organisation)
+kc083	A	long-term safety of consuming large amounts of peppermint leaf is unknown
+kc084	R	admin-trivia (research database)
+kc085	R	non-distinctive (code: FM 3-25.26 p18)
+kc086	R	not-located (text seen numbers south of the base line; question asks north)
+kc087	A	Within each township are 36 sections, each one mile square
+kc088	R	admin-trivia (leadership principle)
+kc089	R	not-located (coverage level is a table value not in the text seen)
+kc090	R	not-located (heading only)
+kc091	A	You can get your SAME number three ways
+kc092	R	non-distinctive (generic science; code flag)
+kc093	R	not-located (ratings list not in the text seen)
+kc094	R	circular (copied end-of-chapter question)
+kc095	R	non-distinctive (code: NEETS 21 p27; textbook battery example)
+kc096	R	non-distinctive (code: NEETS 01 p163)
+kc097	R	circular (copied end-of-chapter question; needs a figure)
+kc098	R	circular (copied fill-in question)
+kc099	R	admin-trivia (worked math example)
+kc100	R	not-located (the contact names are in a figure)
+kc101	R	circular (copied end-of-chapter question)
+kc102	R	non-distinctive (code: NEETS 21 p38; generic physics)
+kc103	R	circular (copied end-of-chapter question)
+kc104	R	not-located (the three areas are not in the text seen)
+kc105	A	Bind the conductors with at least six turns between two marling hitches
+kc106	R	non-distinctive (code: ORNL-5037 p188; question omits the wire-bundle context)
+kc107	R	non-distinctive (code: NEETS 07 p196; generic safety)
+kc108	A	halfwave rectifier is less than half the amplitude
+kc109	R	non-distinctive (code: NEETS 20 glossary p16)
+kc110	R	not-located (needs a figure)
+kc111	R	misframed (context-free textbook definition)
+kc112	R	circular (copied end-of-chapter question)
+kc113	R	non-distinctive (code: ATP 6-02.53 p146; generic physics)
+kc114	R	admin-trivia (naval network usage)
+kc115	R	circular (copied end-of-chapter question)
+kc116	A	because it is less susceptible to atmospheric interference than amplitude modulation
+kc117	R	non-distinctive (code: ATP 6-02.53 p175)
+kc118	A	sheared every 10 to 12 weeks
+kc119	A	When the temperature in the chicken house exceeds
+kc120	A	Punch a hole about 2 centimeters (3/4 inch) from the open end
+kc121	R	non-distinctive (code: Rabbit Production p59; question omits the animal)
+kc122	R	not-located (scientific names are in a table not in the text seen)
+kc123	R	not-located (table; code flag on the Idaho plant guide)
+kc124	R	misframed (question omits which plant's spores)
+kc125	R	non-distinctive (channel 16 for distress is in the NAVCEN and NIFOG lists too)
+kc126	A	VHF maritime channel 70 (156.525 MHz) is authorized exclusively
+kc127	R	not-located (process time is a table value; the extracted table text is garbled)
+kc128	R	not-located (process time is a table value)
+kc129	R	not-located (process time is a table value)
+kc130	R	non-distinctive (code: Ship's Medicine Chest p90 also gives poultry cooking temperature)
+kc131	R	not-located (the designation is a map symbol, i.e. a graphic)
+kc132	R	non-distinctive (code: FM 3-25.26 p196)
+kc133	R	non-distinctive (code: Prolonged Casualty Care p50)
+kc134	R	non-distinctive (code: TCCC ATP 4-02.11 p126)
+kc135	R	non-distinctive (code: SOF Medical Handbook p188)
+kc136	R	non-distinctive (code: TBI CPG p10)
+kc137	R	non-distinctive (code: SOF Medical Handbook p134)
+kc138	R	misframed (asks how often; source gives a single removal time) and code flag
+kc139	R	non-distinctive (code: SOF Medical Handbook p178)
+kc140	R	not-located (the manoeuvre steps are not in the text seen; needs a figure)
+kc141	A	there is an age or weight restriction on use of the medicine
+kc142	R	non-distinctive (code: Special Forest Products p135)
+# --- round 2 (stricter selection: answer fully located, distinctive by code, not circular, not a list) ---
+kc143	A	required to kill 50% of humans at 60 days
+kc144	R	circular (the answer, create the shape, is in the question)
+kc145	A	exported to a file in KML, GPX, KMZ or a Shapefile format
+kc146	R	admin-trivia (classification scheme)
+kc147	A	should be treated for all other life-threatening injuries first
+kc148	R	not-located (the three phases are not named in the text seen)
+kc149	A	should be uncovered unless clothing is stuck to the wound
+kc150	A	defined as one joule of energy deposited per one kilogram of medium
+kc151	A	particles greater than 5 microns never reach the alveoli
+kc152	R	misframed (enteric feeding is the alternative, not something to find an alternative for)
+kc153	R	admin-trivia (hazard classification level)
+kc154	A	Some of the most widely encountered TICs are ammonia
+kc155	R	admin-trivia (military agent code)
+kc156	A	Let the tripod sit undisturbed for at least ten minutes
+kc157	R	misframed (context-free: which unit)
+kc158	A	there are 15 drops in a milliliter
+kc159	R	admin-trivia (exercise physiology)
+kc160	R	admin-trivia (Army form)
+kc161	R	admin-trivia (survey statistic)
+kc162	R	not-located (the activities to avoid are listed before the text seen)
+kc163	R	misframed (that is the definition of specific gravity, not a ratio value)
+kc164	A	reduce exertional heat illness risk is to stop activity, or rest
+kc165	A	continued lack of feeling beyond 6 weeks suggests neuronal degeneration
+kc166	R	not-located (the reason is not stated in the text seen)
+kc167	R	misframed (context-free: warmed IV fluid for hypothermia is not stated in the question)
+kc168	R	admin-trivia (equipment water chemistry)
+kc169	R	admin-trivia (military equipment)
+kc170	R	admin-trivia (organisation roles)
+kc171	R	admin-trivia (standards footnote)
+kc172	R	admin-trivia (download URL)
+kc173	A	interrupted sleep periods or sleep deprivation, and irregular meals
+kc174	R	admin-trivia (channel naming standard)
+kc175	R	admin-trivia (agency interference reporting)
+kc176	A	may be used for communications between ship stations and aircraft stations
+kc177	R	admin-trivia (which agency)
+kc178	R	admin-trivia (call sign administration)
+kc179	A	the radiation-weighting factor is equal to one
+kc180	R	misframed (too vague to have one answer)
+kc181	A	cellular on wheels and cellular on light trucks
+kc182	R	not-located (the three categories are not named in the text seen)
+kc183	R	admin-trivia (previous name in an earlier edition)
+kc184	A	contamination screening can be accomplished as part of medical triage
+kc185	A	the SI unit of radioactivity, corresponding to one disintegration per second
+kc186	A	jurisdictions rely on mobile cell towers to reestablish connectivity
+kc187	A	Normal peripheral lung tissue resonates on percussion
+kc188	R	admin-trivia (etymology)
+kc189	A	inhaling through the nose directly over an open container
+kc190	R	admin-trivia (maritime reporting organisations)
+kc191	R	not-located (the date is on another page)
+kc192	R	admin-trivia (phone number)
+kc193	R	admin-trivia (boat-ramp etiquette)
+kc194	R	misframed (asks for a shot diameter the text does not give)
+kc195	A	Mountain and one California bighorn sheep
+kc196	A	from the corner of the mouth to the angle of the mandible
+kc197	A	continue for 2 days at stable altitude
+kc198	A	first degree burns, adjust the %TBSA downward
+kc199	A	Placing patients in the recovery position as able can reduce the risk
+kc200	R	admin-trivia (equipment packaging logo)
+kc201	A	use core temperature (rectal or esophageal) measurement for best accuracy
+kc202	A	narrow-spectrum antibiotic protocols (Cefadroxil PO, Ceftriaxone IV)
+kc203	A	every 8 hours or more frequently as dictated by casualty status
+kc204	A	ability to read any printed letters such as labels on medical supplies
+kc205	R	redundant (same external-fixation procedure as kc073)
+kc206	A	consider dilution of 0.4mg of naloxone in 9ml saline
+kc207	A	Trend lactic acid levels at a frequency of every
+kc208	R	admin-trivia (authorship)
+kc209	A	for a partial, semisolid clot that breaks apart and detaches
+kc210	R	admin-trivia (toxin name)
+kc211	R	not-located (the target range is not in the text seen)
+kc212	A	bulky absorbent dressing that can stay in place for
+kc213	R	circular (question pool syllabus line)
+kc214	A	chamomile is promoted for the common cold, indigestion, anxiety, insomnia
+kc215	A	primarily promoted as a dietary supplement for the common cold
+kc216	R	misframed (cinnamon is the common name)
+kc217	R	admin-trivia (refers to the document's own illustrations)
+kc218	R	not-located (contents line)
+kc219	A	shows how the incident has grown over the landscape
+kc220	A	Firefighter safety is the first consideration of line location
+kc221	R	admin-trivia (organisation mission)
+kc222	R	misframed (too vague to have one answer)
+kc223	R	admin-trivia (obsolete battery chemistry)
+kc224	R	admin-trivia (worked circuit example)
+kc225	A	manganese dioxide-alkaline-zinc cell has a voltage of 1.5 volts
+kc226	R	not-located (needs a figure)
+kc227	R	admin-trivia (trivial textbook example)
+kc228	R	circular (copied end-of-chapter question)
+kc229	A	is only 70.7 percent of the heat
+kc230	R	misframed (context-free; refers to a figure)
+kc231	A	can be used to provide for SELECTIVE TRIPPING
+kc232	A	The clip-type fuseholder is used for cartridge fuses
+kc233	A	can be determined from the schematic marked on the switch
+kc234	A	This arrangement is known as MAKE BEFORE BREAK
+kc235	R	circular (copied end-of-chapter question)
+kc236	R	not-located (the two types are not named in the text seen)
+kc237	A	is obtained by squaring the diameter, measured in mils
+kc238	A	you must use spaghetti or heat-shrinkable tubing for insulation
+kc239	R	admin-trivia (textbook definition)
+kc240	R	not-located (worked example tied to a figure)
+kc241	A	vertical polarization is vastly superior to horizontal polarization
+kc242	A	At all even numbered quarter-wavelength points from the short circuit
+kc243	A	The enclosed area is called a LOBE
+kc244	R	admin-trivia (physics definition)
+kc245	R	admin-trivia (equipment-specific count)
+kc246	A	The disadvantage of automatic gain control, attenuating even the weak signal
+kc247	R	misframed (context-free: which receiver)
+kc248	R	admin-trivia (naval broadcast system)
+kc249	A	Remove the nest box 14 days after birth
+kc250	A	reduced by as much as 20 percent if the range is well-managed
+kc251	A	Distinguishing features of the White Leghorn include white feathers and earlobes
+kc252	R	not-located (what the chickens are diverted to is not in the text seen)
+kc253	R	admin-trivia (market types)
+kc254	R	admin-trivia (fragment)
+kc255	A	primary use is external, not recommended for
+kc256	A	Channel 13 should be used to contact a ship
+kc257	A	of sweet corn is needed per canner load of 7 quarts
+kc258	R	admin-trivia (cost saving)
+kc259	A	White distilled and cider vinegars of 5 percent acidity
+kc260	A	safely thaw meat and poultry is in the refrigerator
+kc261	A	Difficulty in breathing (DIB) is a term used to describe a range
+kc262	A	Pale inner surface of lower eyelids suggests severe anaemia
+kc263	R	admin-trivia (course exam)
+kc264	A	may suggest that the airway is swelling and that it may obstruct
+kc265	A	have three syringes ready for use
+kc266	A	blood loss in excess of 500 mL within 24 hours after birth
+kc267	R	not-located (the difference is not stated in the text seen)
+kc268	A	after delivery of the head, release the vacuum, remove the cup
+kc269	A	should be reserved for treatment of confirmed or suspected infections due to
+kc270	R	admin-trivia (permit statistics)

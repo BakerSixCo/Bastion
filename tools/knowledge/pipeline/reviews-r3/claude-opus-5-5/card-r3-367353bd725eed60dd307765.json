@@ -1,0 +1,65 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "ec26dfb06a37ea213f2410d4d13405409ded60e99c1b955a74017c920378bbe5",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "8d256543232b58a3073bb042b28ced3e1d8628fb8d65634c31ef31fa73f4abdf",
+  "checklist": {
+    "pairs": {},
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [
+          "Q1: deferring closure is conditioned on reaching a surgical facility within 24 hours; the card states no time condition or what applies if care is further away",
+          "'Urgent' medical attention for every deep scalp wound is not stated in any quote"
+        ],
+        "missing_warnings": [],
+        "reason": "Deferring closure to professionals matches Q1 only for arrival within 24 hours"
+      },
+      "W1": {
+        "quotes": [
+          "Q3",
+          "Q4",
+          "Q5"
+        ],
+        "missing_conditions": [
+          "Avoiding household glue is unsupported by any quote",
+          "'Needs emergency assessment' is not stated by Q2-Q5, which only list signs"
+        ],
+        "missing_warnings": [
+          "Q2: skull deformity is omitted",
+          "Q5: visual changes, loss of memory and headache are omitted",
+          "Q4: other neurologic deficit is omitted"
+        ],
+        "reason": "Confusion, seizure, vomiting and ear/nose blood or fluid match Q3-Q5; the danger-sign list is incomplete and the glue claim has no source"
+      }
+    },
+    "unmapped_warnings": [
+      "Q2: a scalp wound with skull deformity is a head-injury danger sign",
+      "Q1: closure deferral applies when a surgical facility is reachable within 24 hours; no guidance for longer delays",
+      "Q5: visual changes, loss of memory or headache after a scalp injury are danger signs"
+    ]
+  },
+  "findings": [
+    "A1: Q1: deferring closure is conditioned on reaching a surgical facility within 24 hours; the card states no time condition or what applies if care is further away",
+    "A1: 'Urgent' medical attention for every deep scalp wound is not stated in any quote",
+    "W1: Avoiding household glue is unsupported by any quote",
+    "W1: 'Needs emergency assessment' is not stated by Q2-Q5, which only list signs",
+    "W1: Q2: skull deformity is omitted",
+    "W1: Q5: visual changes, loss of memory and headache are omitted",
+    "W1: Q4: other neurologic deficit is omitted",
+    "Q2: a scalp wound with skull deformity is a head-injury danger sign",
+    "Q1: closure deferral applies when a surgical facility is reachable within 24 hours; no guidance for longer delays",
+    "Q5: visual changes, loss of memory or headache after a scalp injury are danger signs"
+  ],
+  "error": null,
+  "raw_response": "[[],[[[\"Q1\"],[\"Q1: deferring closure is conditioned on reaching a surgical facility within 24 hours; the card states no time condition or what applies if care is further away\",\"'Urgent' medical attention for every deep scalp wound is not stated in any quote\"],[],\"Deferring closure to professionals matches Q1 only for arrival within 24 hours\"],[[\"Q3\",\"Q4\",\"Q5\"],[\"Avoiding household glue is unsupported by any quote\",\"'Needs emergency assessment' is not stated by Q2-Q5, which only list signs\"],[\"Q2: skull deformity is omitted\",\"Q5: visual changes, loss of memory and headache are omitted\",\"Q4: other neurologic deficit is omitted\"],\"Confusion, seizure, vomiting and ear/nose blood or fluid match Q3-Q5; the danger-sign list is incomplete and the glue claim has no source\"]],[\"Q2: a scalp wound with skull deformity is a head-injury danger sign\",\"Q1: closure deferral applies when a surgical facility is reachable within 24 hours; no guidance for longer delays\",\"Q5: visual changes, loss of memory or headache after a scalp injury are danger signs\"]]\n"
+}

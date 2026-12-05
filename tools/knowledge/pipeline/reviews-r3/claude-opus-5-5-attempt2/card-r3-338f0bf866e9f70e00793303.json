@@ -1,0 +1,83 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "attempt": 2,
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "c62f79171dae61bc37b030fcc7759dbab51ce844e081fea89685ae461f617c97",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "ee03b1e7f463377f12fb2557e2909345cd7ff4e4850add91c22f15abae9b5de3",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "A1 is recognition/description; A2 is a separate (unsupported) walking instruction; no order dependency"
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q4"
+        ],
+        "missing_conditions": [
+          "'swell' is not supported by any quote; Q4 lists numbness, tingling, itching, burning and pain only",
+          "Q4 itching or burning sensation omitted from the signs"
+        ],
+        "missing_warnings": [
+          "Q1: trench foot can lead to tissue damage and infection - not stated"
+        ],
+        "reason": "Definition matches Q1 (non-freezing, prolonged damp and cold); symptoms mostly match Q4 except unsupported swelling"
+      },
+      "A2": {
+        "quotes": [],
+        "missing_conditions": [
+          "Thawed/frozen-foot walking guidance is unsupported by any quote and is frostbite guidance misapplied to a non-freezing injury (Q1)",
+          "Missing the actual treatment step: remove wet footwear and socks and let feet dry (Q2)",
+          "Missing: once dry, put on clean, dry socks (Q3)"
+        ],
+        "missing_warnings": [],
+        "reason": "No quote supports A2; trench foot is non-freezing per Q1, so thaw/frozen instructions do not apply and the card's real care steps (Q2, Q3) are absent"
+      },
+      "W1": {
+        "quotes": [
+          "Q2"
+        ],
+        "missing_conditions": [
+          "'Seek medical care if you suspect trench foot' is not supported by any quote"
+        ],
+        "missing_warnings": [
+          "Q2 reason omitted: rubbing or massaging can further damage the skin"
+        ],
+        "reason": "No-rubbing warning matches Q2; medical-care referral is unsupported"
+      }
+    },
+    "unmapped_warnings": [
+      "Missing core care step: remove wet footwear and socks so the feet can dry (Q2)",
+      "Missing: once feet are dry, put on clean, dry socks to insulate and protect them (Q3)",
+      "Missing warning that trench foot can cause tissue damage and infection (Q1)",
+      "Card applies frostbite thaw/frozen-foot walking rules to a non-freezing cold injury (Q1); not supported by any quote"
+    ]
+  },
+  "findings": [
+    "A1: 'swell' is not supported by any quote; Q4 lists numbness, tingling, itching, burning and pain only",
+    "A1: Q4 itching or burning sensation omitted from the signs",
+    "A1: Q1: trench foot can lead to tissue damage and infection - not stated",
+    "A2: Thawed/frozen-foot walking guidance is unsupported by any quote and is frostbite guidance misapplied to a non-freezing injury (Q1)",
+    "A2: Missing the actual treatment step: remove wet footwear and socks and let feet dry (Q2)",
+    "A2: Missing: once dry, put on clean, dry socks (Q3)",
+    "W1: 'Seek medical care if you suspect trench foot' is not supported by any quote",
+    "W1: Q2 reason omitted: rubbing or massaging can further damage the skin",
+    "Missing core care step: remove wet footwear and socks so the feet can dry (Q2)",
+    "Missing: once feet are dry, put on clean, dry socks to insulate and protect them (Q3)",
+    "Missing warning that trench foot can cause tissue damage and infection (Q1)",
+    "Card applies frostbite thaw/frozen-foot walking rules to a non-freezing cold injury (Q1); not supported by any quote"
+  ],
+  "error": null,
+  "raw_response": "[[[false, false, \"A1 is recognition/description; A2 is a separate (unsupported) walking instruction; no order dependency\"]], [[[\"Q1\", \"Q4\"], [\"'swell' is not supported by any quote; Q4 lists numbness, tingling, itching, burning and pain only\", \"Q4 itching or burning sensation omitted from the signs\"], [\"Q1: trench foot can lead to tissue damage and infection - not stated\"], \"Definition matches Q1 (non-freezing, prolonged damp and cold); symptoms mostly match Q4 except unsupported swelling\"], [[], [\"Thawed/frozen-foot walking guidance is unsupported by any quote and is frostbite guidance misapplied to a non-freezing injury (Q1)\", \"Missing the actual treatment step: remove wet footwear and socks and let feet dry (Q2)\", \"Missing: once dry, put on clean, dry socks (Q3)\"], [], \"No quote supports A2; trench foot is non-freezing per Q1, so thaw/frozen instructions do not apply and the card's real care steps (Q2, Q3) are absent\"], [[\"Q2\"], [\"'Seek medical care if you suspect trench foot' is not supported by any quote\"], [\"Q2 reason omitted: rubbing or massaging can further damage the skin\"], \"No-rubbing warning matches Q2; medical-care referral is unsupported\"]], [\"Missing core care step: remove wet footwear and socks so the feet can dry (Q2)\", \"Missing: once feet are dry, put on clean, dry socks to insulate and protect them (Q3)\", \"Missing warning that trench foot can cause tissue damage and infection (Q1)\", \"Card applies frostbite thaw/frozen-foot walking rules to a non-freezing cold injury (Q1); not supported by any quote\"]]\n"
+}

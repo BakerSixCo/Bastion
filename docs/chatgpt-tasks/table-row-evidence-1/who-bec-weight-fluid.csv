@@ -1,0 +1,20 @@
+pdf_file,physical_page,table,row_id,row_label,column_header,cell_text,x_min_pt,y_min_pt,x_max_pt,y_max_pt,box_kind,status
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,232,Weight / Fluid volume,p232-r01,"In children without severe malnutrition,
+severe anaemia or fluid overload, give fluid
+resuscitation over 30 minutes.",,"In children without severe malnutrition,
+severe anaemia or fluid overload, give fluid
+resuscitation over 30 minutes.",222.587,160.484,381.642,188.96,glyph,header
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,232,Weight / Fluid volume,p232-r02,,WEIGHT (kg),WEIGHT (kg),225.026,196.061,272.887,204.323,glyph,header
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,232,Weight / Fluid volume,p232-r02,,FLUID VOLUME (15ml/kg),FLUID VOLUME (15ml/kg),285.425,196.061,382.498,204.323,glyph,header
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,232,Weight / Fluid volume,p232-r03,4,WEIGHT (kg),4,246.995,210.182,251.279,216.032,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,232,Weight / Fluid volume,p232-r03,4,FLUID VOLUME (15ml/kg),60,329.615,210.083,338.219,216.122,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,232,Weight / Fluid volume,p232-r04,6,WEIGHT (kg),6,247.166,222.512,251.18,228.542,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,232,Weight / Fluid volume,p232-r04,6,FLUID VOLUME (15ml/kg),90,329.678,222.503,338.219,228.542,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,232,Weight / Fluid volume,p232-r05,10,WEIGHT (kg),10,245.492,234.923,253.466,240.962,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,232,Weight / Fluid volume,p232-r05,10,FLUID VOLUME (15ml/kg),150,327.941,234.923,340.532,240.962,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,232,Weight / Fluid volume,p232-r06,14,WEIGHT (kg),14,245.492,247.442,253.592,253.292,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,232,Weight / Fluid volume,p232-r06,14,FLUID VOLUME (15ml/kg),210,327.41,247.343,340.532,253.382,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,232,Weight / Fluid volume,p232-r07,20,WEIGHT (kg),20,244.961,259.763,253.466,265.802,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,232,Weight / Fluid volume,p232-r07,20,FLUID VOLUME (15ml/kg),300,327.383,259.763,340.532,265.802,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,232,Weight / Fluid volume,p232-r08,30,WEIGHT (kg),30,244.934,272.183,253.466,278.222,glyph,verified
+WHO-ICRC-Basic-Emergency-Care-2018.pdf,232,Weight / Fluid volume,p232-r08,30,FLUID VOLUME (15ml/kg),450,327.14,272.183,340.532,278.222,glyph,verified

@@ -1,0 +1,296 @@
+{
+  "settings": {
+    "model": "GPT-6",
+    "family": "gpt",
+    "session": "Lane B",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "runner_sha256": "0c1dc2cea3f4fd47d16ce74b87ad008b0d380f04641c350ecb688ce753e79af8",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "8b965de109bb46dcd5e9df782fcc08590223f500a97a7c4fbc088c67e088beba",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Shelter and concurrent hypothermia evaluation."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Removing wet garments reduces heat loss."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "A4 is an unrelated immersion-foot instruction, not an ordering requirement."
+      },
+      "A4>A5": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Recognition is independent of the misplaced response."
+      },
+      "A5>A6": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Identify deep injury before using the deep-injury decision branch."
+      },
+      "A6>A7": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The branches describe different distances to definitive care."
+      },
+      "A7>A8": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "The rewarming decision and no-refreeze condition precede technique."
+      },
+      "A8>A9": {
+        "harmful_if_reversed": true,
+        "reversed": true,
+        "reason": "Technique is presented before water temperature and thermometer checks."
+      },
+      "A9>A10": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The values and instrument requirement must both be applied before immersion."
+      },
+      "A10>A11": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Passive thawing is a separate alternative."
+      },
+      "A11>A12": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "The pain statement is not a prerequisite."
+      },
+      "A12>A13": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Pain advice can be considered separately."
+      },
+      "A13>A14": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Protect thawed tissue before any ambulation decision."
+      },
+      "A14>A15": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Medical evaluation should already be arranged."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Shelter supported."
+      },
+      "A2": {
+        "quotes": [
+          "Q2",
+          "Q3"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Priority supported."
+      },
+      "A3": {
+        "quotes": [
+          "Q1",
+          "Q5"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Protection supported."
+      },
+      "A4": {
+        "quotes": [],
+        "missing_conditions": [
+          "Q7: A4 omits the controlling condition against thawing where refreezing is possible."
+        ],
+        "missing_warnings": [],
+        "reason": "This is immersion-foot care inserted into a frostbite sequence."
+      },
+      "A5": {
+        "quotes": [
+          "Q8"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Deep-injury description supported."
+      },
+      "A6": {
+        "quotes": [
+          "Q3",
+          "Q4"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Transport window supported."
+      },
+      "A7": {
+        "quotes": [
+          "Q5",
+          "Q7",
+          "Q9"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Differing field and clinician scopes retained."
+      },
+      "A8": {
+        "quotes": [
+          "Q5",
+          "Q10"
+        ],
+        "missing_conditions": [
+          "Q7,Q10: make thawing and no-refreeze conditions explicit here."
+        ],
+        "missing_warnings": [],
+        "reason": "Water bath evidence presumes a decision to thaw."
+      },
+      "A9": {
+        "quotes": [
+          "Q5",
+          "Q10",
+          "Q11",
+          "Q12"
+        ],
+        "missing_conditions": [
+          "Q11: distinguish the guideline's diagnosed-patient temperature from field instructions."
+        ],
+        "missing_warnings": [],
+        "reason": "Ranges match sources; clinical JTS scope needs emphasis."
+      },
+      "A10": {
+        "quotes": [
+          "Q10",
+          "Q13"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Thermometer requirement supported."
+      },
+      "A11": {
+        "quotes": [
+          "Q5",
+          "Q7",
+          "Q14"
+        ],
+        "missing_conditions": [
+          "Q7: passive thawing must also be prevented if refreezing is possible."
+        ],
+        "missing_warnings": [],
+        "reason": "Passive thawing still needs the no-refreeze condition."
+      },
+      "A12": {
+        "quotes": [
+          "Q15",
+          "Q16"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Pain and consultation supported."
+      },
+      "A13": {
+        "quotes": [
+          "Q6",
+          "Q7",
+          "Q13"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Post-thaw protections supported."
+      },
+      "A14": {
+        "quotes": [
+          "Q6",
+          "Q7",
+          "Q9"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Conditional walking warning supported."
+      },
+      "A15": {
+        "quotes": [
+          "Q16"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Evaluation required."
+      },
+      "W1": {
+        "quotes": [
+          "Q6",
+          "Q13",
+          "Q17"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "No rubbing supported."
+      },
+      "W2": {
+        "quotes": [
+          "Q18"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Snow and cold-water warning supported."
+      },
+      "W3": {
+        "quotes": [
+          "Q13",
+          "Q19"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Heat-source prohibition supported."
+      },
+      "W4": {
+        "quotes": [
+          "Q10",
+          "Q13"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Hot water prohibited."
+      },
+      "W5": {
+        "quotes": [
+          "Q20"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Concealed bleeding warning supported."
+      },
+      "W6": {
+        "quotes": [
+          "Q20",
+          "Q21"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Substance warnings supported."
+      }
+    },
+    "unmapped_warnings": [
+      "Q7: do not thaw frostbitten tissue by any method if it may freeze again."
+    ]
+  },
+  "findings": [
+    "A8>A9: Technique is presented before water temperature and thermometer checks.",
+    "A4: Q7: A4 omits the controlling condition against thawing where refreezing is possible.",
+    "A8: Q7,Q10: make thawing and no-refreeze conditions explicit here.",
+    "A9: Q11: distinguish the guideline's diagnosed-patient temperature from field instructions.",
+    "A11: Q7: passive thawing must also be prevented if refreezing is possible.",
+    "Q7: do not thaw frostbitten tissue by any method if it may freeze again."
+  ],
+  "error": null,
+  "raw_response": "[[[false, false, \"Shelter and concurrent hypothermia evaluation.\"], [false, false, \"Removing wet garments reduces heat loss.\"], [false, false, \"A4 is an unrelated immersion-foot instruction, not an ordering requirement.\"], [false, false, \"Recognition is independent of the misplaced response.\"], [true, false, \"Identify deep injury before using the deep-injury decision branch.\"], [false, false, \"The branches describe different distances to definitive care.\"], [true, false, \"The rewarming decision and no-refreeze condition precede technique.\"], [true, true, \"Technique is presented before water temperature and thermometer checks.\"], [false, false, \"The values and instrument requirement must both be applied before immersion.\"], [false, false, \"Passive thawing is a separate alternative.\"], [false, false, \"The pain statement is not a prerequisite.\"], [false, false, \"Pain advice can be considered separately.\"], [true, false, \"Protect thawed tissue before any ambulation decision.\"], [false, false, \"Medical evaluation should already be arranged.\"]], [[[\"Q1\"], [], [], \"Shelter supported.\"], [[\"Q2\", \"Q3\"], [], [], \"Priority supported.\"], [[\"Q1\", \"Q5\"], [], [], \"Protection supported.\"], [[], [\"Q7: A4 omits the controlling condition against thawing where refreezing is possible.\"], [], \"This is immersion-foot care inserted into a frostbite sequence.\"], [[\"Q8\"], [], [], \"Deep-injury description supported.\"], [[\"Q3\", \"Q4\"], [], [], \"Transport window supported.\"], [[\"Q5\", \"Q7\", \"Q9\"], [], [], \"Differing field and clinician scopes retained.\"], [[\"Q5\", \"Q10\"], [\"Q7,Q10: make thawing and no-refreeze conditions explicit here.\"], [], \"Water bath evidence presumes a decision to thaw.\"], [[\"Q5\", \"Q10\", \"Q11\", \"Q12\"], [\"Q11: distinguish the guideline's diagnosed-patient temperature from field instructions.\"], [], \"Ranges match sources; clinical JTS scope needs emphasis.\"], [[\"Q10\", \"Q13\"], [], [], \"Thermometer requirement supported.\"], [[\"Q5\", \"Q7\", \"Q14\"], [\"Q7: passive thawing must also be prevented if refreezing is possible.\"], [], \"Passive thawing still needs the no-refreeze condition.\"], [[\"Q15\", \"Q16\"], [], [], \"Pain and consultation supported.\"], [[\"Q6\", \"Q7\", \"Q13\"], [], [], \"Post-thaw protections supported.\"], [[\"Q6\", \"Q7\", \"Q9\"], [], [], \"Conditional walking warning supported.\"], [[\"Q16\"], [], [], \"Evaluation required.\"], [[\"Q6\", \"Q13\", \"Q17\"], [], [], \"No rubbing supported.\"], [[\"Q18\"], [], [], \"Snow and cold-water warning supported.\"], [[\"Q13\", \"Q19\"], [], [], \"Heat-source prohibition supported.\"], [[\"Q10\", \"Q13\"], [], [], \"Hot water prohibited.\"], [[\"Q20\"], [], [], \"Concealed bleeding warning supported.\"], [[\"Q20\", \"Q21\"], [], [], \"Substance warnings supported.\"]], [\"Q7: do not thaw frostbitten tissue by any method if it may freeze again.\"]]"
+}

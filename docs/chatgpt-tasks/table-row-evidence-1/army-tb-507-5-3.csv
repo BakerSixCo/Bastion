@@ -1,0 +1,52 @@
+pdf_file,physical_page,table,row_id,row_label,column_header,cell_text,x_min_pt,y_min_pt,x_max_pt,y_max_pt,box_kind,status
+Army-TB-MED-507-Heat-Stress-Control-2022.pdf,61,Table 5–3. Different types of presentations following collapse of a Service member,p061-r01,,ECAST,ECAST,114.55,281.93,147.36,289.39,glyph,header
+Army-TB-MED-507-Heat-Stress-Control-2022.pdf,61,Table 5–3. Different types of presentations following collapse of a Service member,p061-r01,,EHS,EHS,237.96,281.93,257.37,289.39,glyph,header
+Army-TB-MED-507-Heat-Stress-Control-2022.pdf,61,Table 5–3. Different types of presentations following collapse of a Service member,p061-r01,,"Acute Cardiac
+Event","Acute Cardiac
+Event",326.28,281.93,393.28,300.93,glyph,header
+Army-TB-MED-507-Heat-Stress-Control-2022.pdf,61,Table 5–3. Different types of presentations following collapse of a Service member,p061-r01,,"Asthma/Respiratory
+Collapse","Asthma/Respiratory
+Collapse",429.29,281.93,524.21,302.80,glyph,header
+Army-TB-MED-507-Heat-Stress-Control-2022.pdf,61,Table 5–3. Different types of presentations following collapse of a Service member,p061-r02,,ECAST,"Conscious, can talk",78.29,310.28,164.57,319.04,glyph,verified
+Army-TB-MED-507-Heat-Stress-Control-2022.pdf,61,Table 5–3. Different types of presentations following collapse of a Service member,p061-r02,,EHS,Altered mental status,194.47,310.40,288.13,317.73,glyph,verified
+Army-TB-MED-507-Heat-Stress-Control-2022.pdf,61,Table 5–3. Different types of presentations following collapse of a Service member,p061-r02,,"Acute Cardiac
+Event",Unconscious,312.20,310.40,368.35,317.73,glyph,verified
+Army-TB-MED-507-Heat-Stress-Control-2022.pdf,61,Table 5–3. Different types of presentations following collapse of a Service member,p061-r02,,"Asthma/Respiratory
+Collapse","Breathless, anxious",420.19,310.40,506.40,319.04,glyph,verified
+Army-TB-MED-507-Heat-Stress-Control-2022.pdf,61,Table 5–3. Different types of presentations following collapse of a Service member,p061-r03,,ECAST,Slumps to ground,78.24,339.08,155.60,348.53,glyph,verified
+Army-TB-MED-507-Heat-Stress-Control-2022.pdf,61,Table 5–3. Different types of presentations following collapse of a Service member,p061-r03,,EHS,Bizarre behavior,195.21,339.20,267.56,346.53,glyph,verified
+Army-TB-MED-507-Heat-Stress-Control-2022.pdf,61,Table 5–3. Different types of presentations following collapse of a Service member,p061-r03,,"Acute Cardiac
+Event",Sudden collapse,311.85,339.08,384.98,348.42,glyph,verified
+Army-TB-MED-507-Heat-Stress-Control-2022.pdf,61,Table 5–3. Different types of presentations following collapse of a Service member,p061-r03,,"Asthma/Respiratory
+Collapse",Prior episodes,420.23,339.20,482.88,348.42,glyph,verified
+Army-TB-MED-507-Heat-Stress-Control-2022.pdf,61,Table 5–3. Different types of presentations following collapse of a Service member,p061-r04,,ECAST,Temp often < 104 ˚F,78.02,366.92,168.48,376.50,glyph,verified
+Army-TB-MED-507-Heat-Stress-Control-2022.pdf,61,Table 5–3. Different types of presentations following collapse of a Service member,p061-r04,,EHS,Temp often > 104 ˚F,194.70,366.92,285.18,376.50,glyph,verified
+Army-TB-MED-507-Heat-Stress-Control-2022.pdf,61,Table 5–3. Different types of presentations following collapse of a Service member,p061-r04,,"Acute Cardiac
+Event",Often normothermic,311.88,367.15,399.85,374.61,glyph,verified
+Army-TB-MED-507-Heat-Stress-Control-2022.pdf,61,Table 5–3. Different types of presentations following collapse of a Service member,p061-r04,,"Asthma/Respiratory
+Collapse","Auscultate – poor air
+movement",419.45,367.28,511.52,386.15,glyph,verified
+Army-TB-MED-507-Heat-Stress-Control-2022.pdf,61,Table 5–3. Different types of presentations following collapse of a Service member,p061-r05,,ECAST,"May have cramping
+muscles",78.45,396.10,164.52,414.95,glyph,verified
+Army-TB-MED-507-Heat-Stress-Control-2022.pdf,61,Table 5–3. Different types of presentations following collapse of a Service member,p061-r05,,EHS,"May have cramping
+muscles",195.14,396.10,281.21,414.95,glyph,verified
+Army-TB-MED-507-Heat-Stress-Control-2022.pdf,61,Table 5–3. Different types of presentations following collapse of a Service member,p061-r05,,"Acute Cardiac
+Event",Muscles normal,312.15,396.10,380.83,403.43,glyph,verified
+Army-TB-MED-507-Heat-Stress-Control-2022.pdf,61,Table 5–3. Different types of presentations following collapse of a Service member,p061-r05,,"Asthma/Respiratory
+Collapse","Excessive use of
+respiratory muscles",420.11,395.98,505.91,416.95,glyph,verified
+Army-TB-MED-507-Heat-Stress-Control-2022.pdf,61,Table 5–3. Different types of presentations following collapse of a Service member,p061-r06,,ECAST,No seizure activity,78.55,438.34,159.05,447.67,glyph,verified
+Army-TB-MED-507-Heat-Stress-Control-2022.pdf,61,Table 5–3. Different types of presentations following collapse of a Service member,p061-r06,,EHS,"May have seizure
+activity",194.83,438.34,272.60,459.19,glyph,verified
+Army-TB-MED-507-Heat-Stress-Control-2022.pdf,61,Table 5–3. Different types of presentations following collapse of a Service member,p061-r06,,"Acute Cardiac
+Event","May have seizure
+activity",311.76,438.34,389.53,459.19,glyph,verified
+Army-TB-MED-507-Heat-Stress-Control-2022.pdf,61,Table 5–3. Different types of presentations following collapse of a Service member,p061-r06,,"Asthma/Respiratory
+Collapse",May have seizure activity,420.20,438.34,531.17,447.67,glyph,verified
+Army-TB-MED-507-Heat-Stress-Control-2022.pdf,61,Table 5–3. Different types of presentations following collapse of a Service member,p061-r07,,ECAST,Occurs early in training,78.27,467.27,179.61,476.73,glyph,verified
+Army-TB-MED-507-Heat-Stress-Control-2022.pdf,61,Table 5–3. Different types of presentations following collapse of a Service member,p061-r07,,EHS,Occurs late in training,194.95,467.27,290.77,476.73,glyph,verified
+Army-TB-MED-507-Heat-Stress-Control-2022.pdf,61,Table 5–3. Different types of presentations following collapse of a Service member,p061-r07,,"Acute Cardiac
+Event",No warning,312.17,467.40,361.20,476.73,glyph,verified
+Army-TB-MED-507-Heat-Stress-Control-2022.pdf,61,Table 5–3. Different types of presentations following collapse of a Service member,p061-r07,,"Asthma/Respiratory
+Collapse","Usually after high
+intensity",420.12,467.28,496.32,488.01,glyph,verified

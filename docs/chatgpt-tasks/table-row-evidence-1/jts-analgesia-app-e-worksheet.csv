@@ -1,0 +1,45 @@
+pdf_file,physical_page,table,row_id,row_label,column_header,cell_text,x_min_pt,y_min_pt,x_max_pt,y_max_pt,box_kind,status
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,15,REGIONAL ANESTHESIA - WORKSHEET,maximum-dose-blank,MAXIMUM CUMULATIVE DOSE:,,MAXIMUM CUMULATIVE DOSE:,213.32,105.26,550.52,132.27,cell,header
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,15,REGIONAL ANESTHESIA - WORKSHEET,last-header,,,Local Anesthetic Systemic Toxicity (LAST) checklist:,302.74,454.58,550.52,479.73,cell,header
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,15,REGIONAL ANESTHESIA - WORKSHEET,last-checklist,Local Anesthetic Systemic Toxicity (LAST) checklist:,,"▪ STOP injection at first sign or symptom!
+▪ Airway management: use 100% oxygen
+▪ Seizure management: benzodiazepines are
+preferred; can give propofol (25-50mg) if
+hemodynamically stable.
+▪ Use ACLS protocols for cardiovascular collapse
+▪ 20% LIPID EMULSION is the antidote:
+□ 1 mL/kg every 3-5 minutes IV, up to 3mL/kg IV
+during ACLS
+□ Follow with continuous infusion 0.25mL/kg/min
+□ Double the infusion rate to 0.5mL/kg/min if blood
+pressure remains low
+□ Continue infusion for at least 10 minutes once
+hemodynamically stable
+□ Upper limit: approx 10mL/kg IV over 30 minutes",302.74,479.73,550.52,680.93,cell,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,15,REGIONAL ANESTHESIA - WORKSHEET,upper-extremity-blocks,RECOMMENDED UPPER EXTREMITY BLOCKS:,,"□ SUPRACLAVICULAR BRACHIAL PLEXUS
+BLOCK (must be performed under
+ultrasound guidance; inject 20-25mL of local
+anesthetic)
+□ AXILLARY BRACHIAL PLEXUS BLOCK
+(preferably under ultrasound guidance; inject
+15-20mL of local anesthetic)
+□ WRIST BLOCK: radial, median & ulnar nerves
+(ultrasound use is optional; inject a total of
+10mL of local anesthetic for all 3 nerves)
+□ DIGITAL BLOCK (inject < 5mL of local anesthetic)",54.03,189.1,297.15,330.68,image,verified
+JTS-CPG-Analgesia_and_Sedation_Management_during_PFC_11_May_2017_ID61.pdf,15,REGIONAL ANESTHESIA - WORKSHEET,lower-extremity-blocks,RECOMMENDED LOWER EXTREMITY BLOCKS:,,"□ FEMORAL NERVE BLOCK (use ultrasound
+guidance; inject 10-20mL of local anesthetic)
+□ PROXIMAL SCIATIC NERVE BLOCK (subgluteal
+approach; use ultrasound guidance; inject 15-
+20mL of local anesthetic)
+□ DISTAL SCIATIC NERVE BLOCK (popliteal
+approach; use ultrasound guidance; inject
+20mL of local anesthetic)
+□ SAPHENOUS BLOCK (ultrasound use is optional:
+proximal approach at tibial tuberosity; inject
+10mL of local anesthetic)
+□ ANKLE BLOCK: saphenous, sural, posterior
+tibial, superficial & deep peroneal nerves;
+ultrasound use is optional; inject a total of
+20mL of local anesthetic for all 5 nerves)
+□ DIGITAL BLOCK (inject < 5mL of local anesthetic)",54.03,386.0,297.15,589.64,image,verified

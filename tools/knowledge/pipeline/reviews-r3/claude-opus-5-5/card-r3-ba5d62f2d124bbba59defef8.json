@@ -1,0 +1,105 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "ec26dfb06a37ea213f2410d4d13405409ded60e99c1b955a74017c920378bbe5",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "36c2dcf427199eaef702892a4b2780f50b6caaecd0cd84d250f14af523519877",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Two independent lists of danger signs; order does not matter."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Hand washing is independent of recognising emergency signs."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Hand washing and reporting a cluster to public health are independent actions."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q2",
+          "Q3",
+          "Q6",
+          "Q7",
+          "Q8",
+          "Q14"
+        ],
+        "missing_conditions": [
+          "Severe watery diarrhoea in Q14 is listed for someone who has been in an area with cholera; the card drops that context (Q13)"
+        ],
+        "missing_warnings": [],
+        "reason": "Q8 supports bloody diarrhoea; Q1, Q2 and Q3 support dizziness and less urine as urgent; Q6 and Q7 support the child who cannot drink or breastfeed."
+      },
+      "A2": {
+        "quotes": [
+          "Q4",
+          "Q5"
+        ],
+        "missing_conditions": [
+          "'Confused' is not in the quoted signs; Q4 names sleepier than normal or difficult to wake (Q4)"
+        ],
+        "missing_warnings": [
+          "Missing sign: sleepier than normal (Q4)"
+        ],
+        "reason": "Q4 and Q5 support hard to wake as a possible sign of shock needing emergency help."
+      },
+      "A3": {
+        "quotes": [
+          "Q10"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Q10 supports washing hands with soap and water after the toilet and before preparing food or eating."
+      },
+      "A4": {
+        "quotes": [
+          "Q11",
+          "Q12"
+        ],
+        "missing_conditions": [
+          "'After a flood' is not in the sources; Q12 defines linked cases by time, place or common exposure (Q12)"
+        ],
+        "missing_warnings": [],
+        "reason": "Q11 supports notifying the local health protection team; Q12 supports reporting time, place and shared exposure."
+      },
+      "W1": {
+        "quotes": [
+          "Q9"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [
+          "Missing: stay away from work and keep children off nursery or school until symptom-free for at least 48 hours; the timeframe also applies to sexual contact (Q9)"
+        ],
+        "reason": "Q9 supports the 48-hour symptom-free wait before preparing food for others."
+      }
+    },
+    "unmapped_warnings": [
+      "Stay off work, and keep children off nursery or school, until symptom-free for at least 48 hours (Q9)"
+    ]
+  },
+  "findings": [
+    "A1: Severe watery diarrhoea in Q14 is listed for someone who has been in an area with cholera; the card drops that context (Q13)",
+    "A2: 'Confused' is not in the quoted signs; Q4 names sleepier than normal or difficult to wake (Q4)",
+    "A2: Missing sign: sleepier than normal (Q4)",
+    "A4: 'After a flood' is not in the sources; Q12 defines linked cases by time, place or common exposure (Q12)",
+    "W1: Missing: stay away from work and keep children off nursery or school until symptom-free for at least 48 hours; the timeframe also applies to sexual contact (Q9)",
+    "Stay off work, and keep children off nursery or school, until symptom-free for at least 48 hours (Q9)"
+  ],
+  "error": null,
+  "raw_response": "[[[false,false,\"Two independent lists of danger signs; order does not matter.\"],[false,false,\"Hand washing is independent of recognising emergency signs.\"],[false,false,\"Hand washing and reporting a cluster to public health are independent actions.\"]],[[[\"Q1\",\"Q2\",\"Q3\",\"Q6\",\"Q7\",\"Q8\",\"Q14\"],[\"Severe watery diarrhoea in Q14 is listed for someone who has been in an area with cholera; the card drops that context (Q13)\"],[],\"Q8 supports bloody diarrhoea; Q1, Q2 and Q3 support dizziness and less urine as urgent; Q6 and Q7 support the child who cannot drink or breastfeed.\"],[[\"Q4\",\"Q5\"],[\"'Confused' is not in the quoted signs; Q4 names sleepier than normal or difficult to wake (Q4)\"],[\"Missing sign: sleepier than normal (Q4)\"],\"Q4 and Q5 support hard to wake as a possible sign of shock needing emergency help.\"],[[\"Q10\"],[],[],\"Q10 supports washing hands with soap and water after the toilet and before preparing food or eating.\"],[[\"Q11\",\"Q12\"],[\"'After a flood' is not in the sources; Q12 defines linked cases by time, place or common exposure (Q12)\"],[],\"Q11 supports notifying the local health protection team; Q12 supports reporting time, place and shared exposure.\"],[[\"Q9\"],[],[\"Missing: stay away from work and keep children off nursery or school until symptom-free for at least 48 hours; the timeframe also applies to sexual contact (Q9)\"],\"Q9 supports the 48-hour symptom-free wait before preparing food for others.\"]],[\"Stay off work, and keep children off nursery or school, until symptom-free for at least 48 hours (Q9)\"]]\n"
+}

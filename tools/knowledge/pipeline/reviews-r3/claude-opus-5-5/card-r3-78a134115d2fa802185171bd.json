@@ -1,0 +1,42 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "ec26dfb06a37ea213f2410d4d13405409ded60e99c1b955a74017c920378bbe5",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "0380b8346599c00366076c94b85fd2abd1a346462d817cb73199e651f074f15d",
+  "checklist": {
+    "pairs": {},
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [
+          "'Call emergency services if anyone is in immediate danger' has no supporting quote.",
+          "'Use a channel only after confirming it for your location and incident' and checking with the coordinating organization have no supporting quote; Q1 only says officials send local emergency messages to people who have signed up (Q1)."
+        ],
+        "missing_warnings": [
+          "Waiting to verify a channel must not delay evacuation: if told to evacuate, do so immediately (Q2)."
+        ],
+        "reason": "Only the official-alerts idea is supported (Q1); most of the line rests on no quote."
+      }
+    },
+    "unmapped_warnings": [
+      "If told to evacuate, do so immediately; never drive around barricades in flooded areas (Q2)."
+    ]
+  },
+  "findings": [
+    "A1: 'Call emergency services if anyone is in immediate danger' has no supporting quote.",
+    "A1: 'Use a channel only after confirming it for your location and incident' and checking with the coordinating organization have no supporting quote; Q1 only says officials send local emergency messages to people who have signed up (Q1).",
+    "A1: Waiting to verify a channel must not delay evacuation: if told to evacuate, do so immediately (Q2).",
+    "If told to evacuate, do so immediately; never drive around barricades in flooded areas (Q2)."
+  ],
+  "error": null,
+  "raw_response": "[[],[[[\"Q1\"],[\"'Call emergency services if anyone is in immediate danger' has no supporting quote.\",\"'Use a channel only after confirming it for your location and incident' and checking with the coordinating organization have no supporting quote; Q1 only says officials send local emergency messages to people who have signed up (Q1).\"],[\"Waiting to verify a channel must not delay evacuation: if told to evacuate, do so immediately (Q2).\"],\"Only the official-alerts idea is supported (Q1); most of the line rests on no quote.\"]],[\"If told to evacuate, do so immediately; never drive around barricades in flooded areas (Q2).\"]]"
+}

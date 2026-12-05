@@ -1,0 +1,75 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "ec26dfb06a37ea213f2410d4d13405409ded60e99c1b955a74017c920378bbe5",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "ddde6a76ad37da04522fba432e7f78d06c29429eda0f1b22086d84aa975508e1",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Placement and testing are separate guidance; listing order carries no hazard"
+      },
+      "A2>A3": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Independent: testing/replacement and interconnection/waking others do not depend on each other"
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Every bedroom, outside each sleeping area, every level including basement matches Q1"
+      },
+      "A2": {
+        "quotes": [
+          "Q4",
+          "Q5"
+        ],
+        "missing_conditions": [
+          "Wrong interval: 'once a year' contradicts Q3, which says test at least once a month"
+        ],
+        "missing_warnings": [],
+        "reason": "Replacement at 10 years or on failed test and checking the date are supported (Q4, Q5); test frequency is wrong"
+      },
+      "A3": {
+        "quotes": [
+          "Q2",
+          "Q6"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Interconnected alarms and making sure someone wakes those who may sleep through match Q2/Q6"
+      },
+      "W1": {
+        "quotes": [
+          "Q7",
+          "Q8"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Get outside, stay outside, call from a cellphone or neighbor's phone matches Q7/Q8"
+      }
+    },
+    "unmapped_warnings": [
+      "Test smoke alarms at least once a month using the test button (Q3)"
+    ]
+  },
+  "findings": [
+    "A2: Wrong interval: 'once a year' contradicts Q3, which says test at least once a month",
+    "Test smoke alarms at least once a month using the test button (Q3)"
+  ],
+  "error": null,
+  "raw_response": "[[[false,false,\"Placement and testing are separate guidance; listing order carries no hazard\"],[false,false,\"Independent: testing/replacement and interconnection/waking others do not depend on each other\"]],[[[\"Q1\"],[],[],\"Every bedroom, outside each sleeping area, every level including basement matches Q1\"],[[\"Q4\",\"Q5\"],[\"Wrong interval: 'once a year' contradicts Q3, which says test at least once a month\"],[],\"Replacement at 10 years or on failed test and checking the date are supported (Q4, Q5); test frequency is wrong\"],[[\"Q2\",\"Q6\"],[],[],\"Interconnected alarms and making sure someone wakes those who may sleep through match Q2/Q6\"],[[\"Q7\",\"Q8\"],[],[],\"Get outside, stay outside, call from a cellphone or neighbor's phone matches Q7/Q8\"]],[\"Test smoke alarms at least once a month using the test button (Q3)\"]]\n"
+}

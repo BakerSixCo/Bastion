@@ -1,0 +1,17 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "ec26dfb06a37ea213f2410d4d13405409ded60e99c1b955a74017c920378bbe5",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "941f3c1ecaff0c2a653f685ddb3b27bb2b7d5c556363bf58349b008f4751ea82",
+  "checklist": null,
+  "findings": null,
+  "error": "model checklist omitted card lines",
+  "raw_response": "[[false,false,\"A1 and A2 are separate lists of warning signs; neither depends on the other.\"],[false,false,\"Emergency signs (A2) and handwashing (A3) are independent.\"],[false,false,\"Handwashing (A3) and reporting a cluster (A4) are independent.\"]],[[[\"Q1\",\"Q2\",\"Q3\",\"Q6\",\"Q7\",\"Q8\",\"Q13\",\"Q14\"],[\"Q14 is severe watery diarrhoea and vomiting in someone who has been in a cholera area (Q13); the card drops vomiting and the cholera-area context.\",\"Q3 says reduced peeing and lasting dizziness need urgent treatment; the card downgrades them to get help.\",\"Q2 is peeing less than normal; much less narrows the sign, and fewer wet nappies for a baby is omitted.\"],[],\"Bloody stool (Q8), dizziness and peeing less (Q1, Q2) and a child who cannot drink or breastfeed (Q6, Q7) are supported but with weakened urgency and qualifiers.\"],[[\"Q4\",\"Q5\"],[\"Confused is not in any quote (unsupported claim).\",\"Q4 also lists sleepier than normal; omitted.\"],[],\"Difficult to wake is a shock sign per Q4 and Q5.\"],[[\"Q10\"],[\"Q10 says wash hands before preparing food or eating; the card says after making food or eating, which contradicts the quote.\",\"Q10 says regularly; omitted.\"],[],\"Soap and water after the toilet matches Q10, but the food-handling timing is reversed.\"],[[\"Q11\",\"Q12\"],[\"After a flood is not in Q11 or Q12 (unsupported context).\",\"Q11 says notify immediately; the urgency is omitted.\"],[],\"Reporting cases linked by time, place or common exposure to local public health matches Q11 and Q12.\"],[[\"Q9\"],[\"Follow local public-health instructions is not stated in Q9 (unsupported but low risk).\"],[\"Q9 also says stay away from work, keep children off nursery or school, and avoid sexual contact until symptom-free for at least 48 hours; omitted.\"],\"At least 48 hours symptom-free before preparing food for others matches Q9.\"]],[\"Stay away from work, keep children off nursery or school, and avoid sexual contact until symptom-free for at least 48 hours (Q9).\",\"Wash hands before preparing food or eating, not only after (Q10).\"]]"
+}

@@ -1,0 +1,96 @@
+pdf_file,physical_page,table,row_id,row_label,column_header,cell_text,x_min_pt,y_min_pt,x_max_pt,y_max_pt,box_kind,status
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r01,,,Antivenoms Available in Each Country,64.824,136.32,248.051,146.724,glyph,header
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r02,,Country,Country,65.048,157.601,100.843,166.693,glyph,header
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r02,,Species the antivenom treats,Species the antivenom treats,136.24,157.184,267.863,166.693,glyph,header
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r02,,Antivenom,Antivenom,284.521,157.37,333.959,164.87,glyph,header
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r02,,Antivenom dosing regimen,Antivenom dosing regimen,397.021,157.206,519.15,166.703,glyph,header
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r03,Morocco,Country,Morocco,65.311,174.237,100.909,180.76,glyph,verified
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r03,Morocco,Species the antivenom treats,"Androctonus australis garzonii, B.
+occitanus tunetanus, Tityus
+serrulatus",135.649,173.746,270.242,205.16,glyph,verified
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r03,Morocco,Antivenom,"Polyvalent scorpion
+antivenom",284.851,173.746,362.902,192.92,glyph,verified
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r03,Morocco,Antivenom dosing regimen,2-10 mL IV,397.461,174.137,439.985,180.74,glyph,verified
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r04,Egypt,Country,Egypt,65.311,211.317,87.495,219.514,glyph,verified
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r04,Egypt,Species the antivenom treats,"Leiurus quinquestraitus,
+Androctonus amoreuxi,
+Androctonus crassicauda,
+Androctonus aeneas,
+Androctonus australis, Scorpio
+marus palmatus, Buthus
+occitanus",135.649,211.247,258.095,291.08,glyph,verified
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r04,Egypt,Antivenom,Purified polyvalent anti-scorpion serum (equine),284.801,210.786,382.909,231.754,glyph,verified
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r04,Egypt,Antivenom dosing regimen,5 1-mL ampules IV,397.391,210.826,471.594,219.514,glyph,verified
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r05,Algeria,Country,Algeria,64.73,296.806,93.139,305.494,glyph,verified
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r05,Algeria,Species the antivenom treats,Androctonus australis,135.649,296.906,223.736,303.8,glyph,verified
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r05,Algeria,Antivenom,"Scorpion antivenom
+(Pasteur Institute of
+Algeria)",284.57,297.127,365.007,329.914,glyph,verified
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r05,Algeria,Antivenom dosing regimen,"10 mL IV
+Note: one study showed no benefit
+with this dose.",397.161,297.197,539.505,328.22,glyph,verified
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r06,"Mexico,
+United States",Country,"Mexico,
+United States",65.301,334.057,120.03,353.14,glyph,verified
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r06,"Mexico,
+United States",Species the antivenom treats,"Centruroides limpidus, C. noxius,
+C. suffuses, C. exilicauda",136.461,333.886,265.918,354.814,glyph,verified
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r06,"Mexico,
+United States",Antivenom,"Polyvalent scorpion
+antivenom",284.851,333.886,362.902,353.12,glyph,verified
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r06,"Mexico,
+United States",Antivenom dosing regimen,"3 vials, each reconstituted in 5 mL of
+sterile normal saline (NS). Combine all
+3 reconstituted vials in 50 mL NS
+infused IV over 10 minutes",397.301,333.846,550.565,377.54,glyph,verified
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r07,Brazil,Country,Brazil,65.311,383.266,86.811,390.28,glyph,verified
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r07,Brazil,Species the antivenom treats,Tityus serrulatus,136.702,383.366,202.44,391.954,glyph,verified
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r07,Brazil,Antivenom,Soro antiescorpionico,284.751,383.587,371.803,391.954,glyph,verified
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r07,Brazil,Antivenom dosing regimen,20 mL IV,397.461,383.657,431.825,390.26,glyph,verified
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r08,South Africa,Country,South Africa,64.931,398.706,114.919,405.76,glyph,verified
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r08,South Africa,Species the antivenom treats,Parabuthus spp.,136.301,398.746,200.305,407.434,glyph,verified
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r08,South Africa,Antivenom,"Monovalent scorpion
+antivenom",284.851,398.846,370.107,417.92,glyph,verified
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r08,South Africa,Antivenom dosing regimen,5-10 mL IV,397.391,399.137,439.985,405.74,glyph,verified
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r09,India,Country,India,65.311,423.666,84.859,430.66,glyph,verified
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r09,India,Species the antivenom treats,Hottentotta/Mesobuthus tamulus,136.301,423.255,271.799,431.923,glyph,verified
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r09,India,Antivenom,"Monovalent red
+scorpion antivenom",284.801,423.646,364.347,444.574,glyph,verified
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r09,India,Antivenom dosing regimen,"2-8 vials, each diluted into 10 mL of
+distilled water and administered IV
+over 5-7 minutes",397.341,423.606,540.818,455.06,glyph,verified
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r10,Tunisia,Country,Tunisia,64.68,460.957,93.078,467.8,glyph,verified
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r10,Tunisia,Species the antivenom treats,"A. australis, B. occitanus",135.649,460.786,233.936,469.113,glyph,verified
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r10,Tunisia,Antivenom,"Bivalent scorpion
+antivenom (Institut
+Pasteur, Tunis, Tunisia)",284.851,460.786,374.987,493.793,glyph,verified
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r10,Tunisia,Antivenom dosing regimen,"20 mL IV; however, one study showed
+no benefit",397.461,460.786,548.795,479.96,glyph,verified
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r11,Saudi Arabia,Country,Saudi Arabia,64.931,497.926,116.305,504.94,glyph,verified
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r11,Saudi Arabia,Species the antivenom treats,"Leiurus quinquestriatus,
+Androctonus crassicauda, Buthus
+arenicola, Buthus mimax, Buthus
+occitanus, Leiurus quinquestriatus
+hebreus, A. amoreuxi",135.649,498.347,272.937,555.033,glyph,verified
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r11,Saudi Arabia,Antivenom,"Polyvalent scorpion
+antivenom",284.851,497.926,362.902,517.1,glyph,verified
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r11,Saudi Arabia,Antivenom dosing regimen,"Manufacturer recommends 1 ampule,
+repeated until symptoms are
+controlled. One study found a typical
+effective dose to be 5 to 20 1-mL
+ampules IV",397.341,497.886,550.399,555.394,glyph,verified
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r12,Israel,Country,Israel,65.311,559.426,86.451,566.44,glyph,verified
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r12,Israel,Species the antivenom treats,Leiurus quinquestriatus,136.331,559.847,230.037,568.114,glyph,verified
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r12,Israel,Antivenom,"Monovalent scorpion
+antivenom",284.851,559.526,370.107,578.66,glyph,verified
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r12,Israel,Antivenom dosing regimen,"5 to 15 mL of antivenom diluted in 5%
+dextrose and 33% sodium chloride
+administered IV",397.351,559.386,550.719,590.84,glyph,verified
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r13,Argentina,Country,Argentina,64.73,596.737,104.656,605.254,glyph,verified
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r13,Argentina,Species the antivenom treats,Tityus trivittatus,136.702,596.887,201.529,605.254,glyph,verified
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r13,Argentina,Antivenom,Scorpion antivenom,284.751,596.887,365.007,605.254,glyph,verified
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r13,Argentina,Antivenom dosing regimen,See package instructions.,397.251,596.566,498.531,605.254,glyph,verified
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r14,Venezuela,Country,Venezuela,64.73,612.046,106.519,619.06,glyph,verified
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r14,Venezuela,Species the antivenom treats,Tityus zulianus,136.702,612.146,194.939,620.734,glyph,verified
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r14,Venezuela,Antivenom,Scorpion antivenom,284.751,612.367,365.007,620.734,glyph,verified
+JTS-CPG-Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf,17,Appendix C. Antivenoms Available in Each Country,p017-r14,Venezuela,Antivenom dosing regimen,See package instructions.,397.251,612.046,498.534,620.734,glyph,verified

@@ -1,0 +1,116 @@
+pdf_file,physical_page,table,row_id,row_label,column_header,cell_text,x_min_pt,y_min_pt,x_max_pt,y_max_pt,box_kind,status
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,157,TABLE S-4. Management options for inevitable and incomplete abortion by gestational age,header-groups,,Surgical Management,Surgical Management,53.568,98.203,137.764,106.240,glyph,header
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,157,TABLE S-4. Management options for inevitable and incomplete abortion by gestational age,header-groups,,Medical Management,Medical Management,177.505,98.203,261.056,106.240,glyph,header
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,157,TABLE S-4. Management options for inevitable and incomplete abortion by gestational age,header-groups,,"Expectant
+Management","Expectant
+Management",304.137,93.190,354.357,111.460,glyph,header
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,157,TABLE S-4. Management options for inevitable and incomplete abortion by gestational age,header-p157,,"Surgical Management
+Less than
+12–14
+weeks","Less than
+12–14
+weeks",52.731,123.187,88.999,149.962,glyph,header
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,157,TABLE S-4. Management options for inevitable and incomplete abortion by gestational age,header-p157,,"Surgical Management
+More than
+12–14
+weeks","More than
+12–14
+weeks",100.854,123.187,141.168,149.962,glyph,header
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,157,TABLE S-4. Management options for inevitable and incomplete abortion by gestational age,header-p157,,"Medical Management
+Less than 12–14
+weeks","Less than 12–14
+weeks",151.722,128.218,212.742,144.796,glyph,header
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,157,TABLE S-4. Management options for inevitable and incomplete abortion by gestational age,header-p157,,"Medical Management
+More than
+12–14 weeks","More than
+12–14 weeks",232.542,128.344,279.351,144.796,glyph,header
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,157,TABLE S-4. Management options for inevitable and incomplete abortion by gestational age,header-p157,,"Expectant
+Management
+Any gestational
+age less than 24
+weeks","Any gestational
+age less than 24
+weeks",299.403,123.034,358.971,149.953,glyph,header
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,157,TABLE S-4. Management options for inevitable and incomplete abortion by gestational age,r01,Inevitable abortion,,Inevitable abortion,168.840,162.163,242.181,168.382,glyph,header
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,157,TABLE S-4. Management options for inevitable and incomplete abortion by gestational age,r01,Inevitable abortion,"Surgical Management
+Less than
+12–14
+weeks","Manual
+vacuum
+aspiration
+(page P-75)",48.312,178.999,91.665,218.203,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,157,TABLE S-4. Management options for inevitable and incomplete abortion by gestational age,r01,Inevitable abortion,"Surgical Management
+More than
+12–14
+weeks","D and E
+(page S-18)",99.567,178.999,142.281,197.503,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,157,TABLE S-4. Management options for inevitable and incomplete abortion by gestational age,r01,Inevitable abortion,"Medical Management
+Less than 12–14
+weeks","Misoprostol 800
+mcg by vagina or
+sublingual every
+3–12 hours;
+maximum three
+doses",148.563,178.999,211.327,237.085,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,157,TABLE S-4. Management options for inevitable and incomplete abortion by gestational age,r01,Inevitable abortion,"Medical Management
+More than
+12–14 weeks","Misoprostol 400
+mcg by vagina or
+sublingual every
+three hours,
+maximum five
+doses
+OR
+Oxytocin 40 units
+in 1 L IV fluids at
+40 drops per
+minute",221.940,178.999,286.707,288.862,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,157,TABLE S-4. Management options for inevitable and incomplete abortion by gestational age,r01,Inevitable abortion,"Expectant
+Management
+Any gestational
+age less than 24
+weeks","Reasonable if
+woman is
+haemody-
+namically stable",295.659,178.999,354.151,218.203,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,157,TABLE S-4. Management options for inevitable and incomplete abortion by gestational age,r02,Incomplete abortion,,Incomplete abortion,166.560,299.923,244.357,307.942,glyph,header
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,157,TABLE S-4. Management options for inevitable and incomplete abortion by gestational age,r02,Incomplete abortion,"Surgical Management
+Less than
+12–14
+weeks","Manual
+vacuum
+aspiration
+(page P-75)",48.312,316.759,91.674,356.017,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,157,TABLE S-4. Management options for inevitable and incomplete abortion by gestational age,r02,Incomplete abortion,"Surgical Management
+More than
+12–14
+weeks","D and E
+(page S-18)",99.567,316.759,142.299,335.317,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,157,TABLE S-4. Management options for inevitable and incomplete abortion by gestational age,r02,Incomplete abortion,"Medical Management
+Less than 12–14
+weeks","Misoprostol 400
+mcg sublingual or
+600 mcg by
+mouth for one
+dose",148.563,316.759,213.546,364.522,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,157,TABLE S-4. Management options for inevitable and incomplete abortion by gestational age,r02,Incomplete abortion,"Medical Management
+More than
+12–14 weeks","Misoprostol 200
+mcg by vagina
+every four hours
+until expulsion,
+maximum 800
+mcg
+OR
+Oxytocin 40 units
+in 1L IV fluids at
+40 drops per
+minute",221.877,316.759,286.129,426.622,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,157,TABLE S-4. Management options for inevitable and incomplete abortion by gestational age,r02,Incomplete abortion,"Expectant
+Management
+Any gestational
+age less than 24
+weeks","Reasonable if
+woman is
+haemody-
+namically stable",295.362,316.759,353.851,356.017,glyph,verified

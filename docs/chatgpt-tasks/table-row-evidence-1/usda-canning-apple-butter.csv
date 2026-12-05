@@ -1,0 +1,38 @@
+pdf_file,physical_page,table,row_id,row_label,column_header,cell_text,x_min_pt,y_min_pt,x_max_pt,y_max_pt,box_kind,status
+USDA-Complete-Guide-to-Home-Canning-2015.pdf,57,Recommended process time for Apple Butter in a boiling-water canner,p057-r01,,,Process Time at Altitudes of,228.476,454.383,347.504,460.945,glyph,header
+USDA-Complete-Guide-to-Home-Canning-2015.pdf,57,Recommended process time for Apple Butter in a boiling-water canner,p057-r02,,"Style
+of Pack","Style
+of Pack",114.388,467.823,145.566,484.464,glyph,header
+USDA-Complete-Guide-to-Home-Canning-2015.pdf,57,Recommended process time for Apple Butter in a boiling-water canner,p057-r02,,"Jar
+Size","Jar
+Size",173.982,467.929,191.271,484.473,glyph,header
+USDA-Complete-Guide-to-Home-Canning-2015.pdf,57,Recommended process time for Apple Butter in a boiling-water canner,p057-r02,,"0–
+1,000 ft","0–
+1,000 ft",228.201,467.903,258.322,485.78,glyph,header
+USDA-Complete-Guide-to-Home-Canning-2015.pdf,57,Recommended process time for Apple Butter in a boiling-water canner,p057-r02,,"1,001–
+6,000 ft","1,001–
+6,000 ft",282.2,467.904,312.321,485.78,glyph,header
+USDA-Complete-Guide-to-Home-Canning-2015.pdf,57,Recommended process time for Apple Butter in a boiling-water canner,p057-r02,,"Above
+6,000 ft","Above
+6,000 ft",335.827,467.931,366.321,485.78,glyph,header
+USDA-Complete-Guide-to-Home-Canning-2015.pdf,57,Recommended process time for Apple Butter in a boiling-water canner,p057-r03,Hot,"Style
+of Pack",Hot,114.779,491.929,127.823,498.385,glyph,verified
+USDA-Complete-Guide-to-Home-Canning-2015.pdf,57,Recommended process time for Apple Butter in a boiling-water canner,p057-r03,Hot,"Jar
+Size","Half-pints
+or Pints",174.124,492.542,210.985,509.183,glyph,ambiguous
+USDA-Complete-Guide-to-Home-Canning-2015.pdf,57,Recommended process time for Apple Butter in a boiling-water canner,p057-r03,Hot,"0–
+1,000 ft",5 min,228.201,491.929,248.927,498.385,glyph,ambiguous
+USDA-Complete-Guide-to-Home-Canning-2015.pdf,57,Recommended process time for Apple Butter in a boiling-water canner,p057-r03,Hot,"1,001–
+6,000 ft",10,282.796,491.903,291.277,498.385,glyph,verified
+USDA-Complete-Guide-to-Home-Canning-2015.pdf,57,Recommended process time for Apple Butter in a boiling-water canner,p057-r03,Hot,"Above
+6,000 ft",15,336.796,491.903,345.348,498.385,glyph,verified
+USDA-Complete-Guide-to-Home-Canning-2015.pdf,57,Recommended process time for Apple Butter in a boiling-water canner,p057-r04,,"Style
+of Pack",,,,,,,blank
+USDA-Complete-Guide-to-Home-Canning-2015.pdf,57,Recommended process time for Apple Butter in a boiling-water canner,p057-r04,,"Jar
+Size",Quarts,174.21,515.574,200.131,522.536,glyph,verified
+USDA-Complete-Guide-to-Home-Canning-2015.pdf,57,Recommended process time for Apple Butter in a boiling-water canner,p057-r04,,"0–
+1,000 ft",10,228.796,515.663,237.277,522.145,glyph,verified
+USDA-Complete-Guide-to-Home-Canning-2015.pdf,57,Recommended process time for Apple Butter in a boiling-water canner,p057-r04,,"1,001–
+6,000 ft",15,282.796,515.663,291.348,522.145,glyph,verified
+USDA-Complete-Guide-to-Home-Canning-2015.pdf,57,Recommended process time for Apple Butter in a boiling-water canner,p057-r04,,"Above
+6,000 ft",20,336.095,515.663,345.277,522.145,glyph,verified

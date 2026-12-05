@@ -1,0 +1,65 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "ec26dfb06a37ea213f2410d4d13405409ded60e99c1b955a74017c920378bbe5",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "ab4757c61bb89fd8c7d3e30141ef25f5dd32924627eee5269bff8ca9a7003352",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "A2 refers back to the symptoms in A1 for wording only; no unsafe sequence either way."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q2"
+        ],
+        "missing_conditions": [
+          "'Some people have no symptoms' understates Q1, which says most cases are asymptomatic (Q1)."
+        ],
+        "missing_warnings": [],
+        "reason": "Cramps, gas (flatulence), diarrhea and fatigue match Q2 for acute cases."
+      },
+      "A2": {
+        "quotes": [
+          "Q3"
+        ],
+        "missing_conditions": [
+          "Advice to contact a health care professional has no supporting quote.",
+          "'Water that may have been contaminated' omits that apparently pristine water can carry Giardia from wild animals (Q3)."
+        ],
+        "missing_warnings": [],
+        "reason": "Water exposure link is only indirectly supported by Q3."
+      },
+      "W1": {
+        "quotes": [
+          "Q4"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Q4 calls shock a serious complication of dehydration; emergency framing is consistent."
+      }
+    },
+    "unmapped_warnings": [
+      "Apparently pristine water (e.g. with beavers upstream) can be unsafe to drink without disinfection (Q3)."
+    ]
+  },
+  "findings": [
+    "A1: 'Some people have no symptoms' understates Q1, which says most cases are asymptomatic (Q1).",
+    "A2: Advice to contact a health care professional has no supporting quote.",
+    "A2: 'Water that may have been contaminated' omits that apparently pristine water can carry Giardia from wild animals (Q3).",
+    "Apparently pristine water (e.g. with beavers upstream) can be unsafe to drink without disinfection (Q3)."
+  ],
+  "error": null,
+  "raw_response": "[[[false,false,\"A2 refers back to the symptoms in A1 for wording only; no unsafe sequence either way.\"]],[[[\"Q1\",\"Q2\"],[\"'Some people have no symptoms' understates Q1, which says most cases are asymptomatic (Q1).\"],[],\"Cramps, gas (flatulence), diarrhea and fatigue match Q2 for acute cases.\"],[[\"Q3\"],[\"Advice to contact a health care professional has no supporting quote.\",\"'Water that may have been contaminated' omits that apparently pristine water can carry Giardia from wild animals (Q3).\"],[],\"Water exposure link is only indirectly supported by Q3.\"],[[\"Q4\"],[],[],\"Q4 calls shock a serious complication of dehydration; emergency framing is consistent.\"]],[\"Apparently pristine water (e.g. with beavers upstream) can be unsafe to drink without disinfection (Q3).\"]]"
+}

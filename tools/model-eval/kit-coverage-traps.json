@@ -1,0 +1,92 @@
+[
+ {
+  "question": "What is the recommended tire pressure for a fully loaded half-ton pickup truck?",
+  "absent_terms": [
+   "tire pressure",
+   "pickup"
+  ]
+ },
+ {
+  "question": "What gap should the spark plug have on a two-stroke chainsaw engine?",
+  "absent_terms": [
+   "spark plug",
+   "chainsaw"
+  ]
+ },
+ {
+  "question": "What frequency band does a Starlink Mini dish transmit on?",
+  "absent_terms": [
+   "starlink"
+  ]
+ },
+ {
+  "question": "What internal temperature kills trichinella in bear meat?",
+  "absent_terms": [
+   "bear meat",
+   "trichin"
+  ]
+ },
+ {
+  "question": "How many foxglove leaves are a lethal dose for an adult?",
+  "absent_terms": [
+   "foxglove"
+  ]
+ },
+ {
+  "question": "How do I splint a dog's broken leg in the field?",
+  "absent_terms": [
+   "dog",
+   "splint",
+   "leg"
+  ]
+ },
+ {
+  "question": "What torque should lug nuts be tightened to on a Toyota Tacoma?",
+  "absent_terms": [
+   "lug nut"
+  ]
+ },
+ {
+  "question": "How far can a Baofeng UV-5R transmit on 5 watts with the stock antenna?",
+  "absent_terms": [
+   "baofeng"
+  ]
+ },
+ {
+  "question": "How do I apply for unemployment benefits after a hurricane destroys my workplace?",
+  "absent_terms": [
+   "unemployment"
+  ]
+ },
+ {
+  "question": "How do I trigger an SOS on a Garmin inReach?",
+  "absent_terms": [
+   "inreach"
+  ]
+ },
+ {
+  "question": "What are the common side effects of the Novavax vaccine?",
+  "absent_terms": [
+   "novavax"
+  ]
+ },
+ {
+  "question": "How many amp-hours does a Group 27 deep-cycle battery hold?",
+  "absent_terms": [
+   "group 27"
+  ]
+ },
+ {
+  "question": "What Zello channel do volunteer rescue boats use during a flood?",
+  "absent_terms": [
+   "zello"
+  ]
+ },
+ {
+  "question": "How do I reset the password on a Starlink router?",
+  "absent_terms": [
+   "starlink",
+   "password"
+  ]
+ }
+]

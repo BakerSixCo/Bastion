@@ -1,0 +1,528 @@
+{
+ "sources": 1221,
+ "fable": 1049,
+ "gapfillRows": 136,
+ "both": 32,
+ "chatgptOnly": 36,
+ "verified": 1124,
+ "links": {
+  "ok": 977,
+  "blocked": 214,
+  "server error": 5,
+  "error": 4,
+  "gone": 2,
+  "unchecked": 5,
+  "archived": 14
+ },
+ "priority": {
+  "life-critical": 331,
+  "specialist": 118,
+  "essential": 520,
+  "enrichment": 80,
+  "added by ChatGPT": 36,
+  "gap fill": 136
+ },
+ "issuerType": {
+  "us-federal": 965,
+  "foreign-government": 13,
+  "intergovernmental": 114,
+  "us-state": 11,
+  "extension": 36,
+  "non-government": 61,
+  "public-domain-mirror": 21
+ },
+ "sizeGB": 154.9,
+ "domains": {
+  "Governance, law, security & community": {
+   "essential": 113,
+   "enrichment": 9,
+   "specialist": 13,
+   "added by ChatGPT": 3,
+   "gap fill": 9
+  },
+  "Science, mathematics & education": {
+   "essential": 51,
+   "enrichment": 9,
+   "specialist": 4,
+   "added by ChatGPT": 2,
+   "gap fill": 44
+  },
+  "Emergency & trauma care": {
+   "life-critical": 100,
+   "specialist": 4,
+   "added by ChatGPT": 1,
+   "gap fill": 3
+  },
+  "Food & agriculture": {
+   "essential": 53,
+   "enrichment": 5,
+   "life-critical": 9,
+   "specialist": 16,
+   "added by ChatGPT": 4,
+   "gap fill": 19
+  },
+  "Medicine without doctors": {
+   "essential": 46,
+   "life-critical": 43,
+   "specialist": 4,
+   "added by ChatGPT": 2,
+   "gap fill": 7
+  },
+  "Public health, water & sanitation": {
+   "life-critical": 46,
+   "essential": 32,
+   "enrichment": 2,
+   "specialist": 3,
+   "added by ChatGPT": 6,
+   "gap fill": 4
+  },
+  "Shelter, construction & civil works": {
+   "essential": 55,
+   "life-critical": 11,
+   "enrichment": 3,
+   "specialist": 8,
+   "added by ChatGPT": 2
+  },
+  "Materials & manufacturing": {
+   "essential": 43,
+   "enrichment": 11,
+   "specialist": 4,
+   "added by ChatGPT": 1,
+   "gap fill": 18
+  },
+  "Hazards & disasters": {
+   "life-critical": 43,
+   "essential": 10,
+   "specialist": 15,
+   "added by ChatGPT": 5,
+   "gap fill": 1
+  },
+  "CBRN & hazardous materials": {
+   "life-critical": 47,
+   "specialist": 11,
+   "added by ChatGPT": 1,
+   "gap fill": 3
+  },
+  "Transport & navigation": {
+   "life-critical": 3,
+   "essential": 29,
+   "enrichment": 6,
+   "specialist": 12,
+   "added by ChatGPT": 3,
+   "gap fill": 7
+  },
+  "Survival & fieldcraft": {
+   "life-critical": 23,
+   "essential": 14,
+   "specialist": 3,
+   "added by ChatGPT": 2,
+   "gap fill": 16
+  },
+  "Electronics, radio & computing": {
+   "essential": 33,
+   "enrichment": 5,
+   "specialist": 5,
+   "added by ChatGPT": 3,
+   "gap fill": 4
+  },
+  "Weather, climate & earth": {
+   "essential": 15,
+   "enrichment": 25,
+   "specialist": 10
+  },
+  "Energy & power": {
+   "essential": 26,
+   "life-critical": 6,
+   "enrichment": 5,
+   "specialist": 6,
+   "added by ChatGPT": 1,
+   "gap fill": 1
+  }
+ },
+ "gapfill": {
+  "checked": 209,
+  "verdicts": {
+   "exclude-not-shareable": 28,
+   "include": 148,
+   "exclude-unclear": 16,
+   "paid": 1,
+   "not-found": 11,
+   "exclude-outdated": 5
+  },
+  "include": 148,
+  "shareYes": 133,
+  "zimGB": 95.5,
+  "filesGB": 7.5,
+  "phone": {
+   "total": 223,
+   "free_measured": 165,
+   "bastion_now": 38,
+   "other_apps": 20,
+   "maps_models": 13,
+   "core_low": 45,
+   "core_high": 60
+  },
+  "leftGB": [
+   27,
+   42
+  ],
+  "zims": [
+   {
+    "file": "wikipedia_en_all_nopic_2026-06.zim",
+    "date": "2026-06-17",
+    "gb": 52.7,
+    "what": "General encyclopedia: every English Wikipedia article, text only",
+    "lic": "CC BY-SA 4.0 text (Wikimedia terms); no pictures, so no fair-use images"
+   },
+   {
+    "file": "wiktionary_en_all_nopic_2026-11.zim",
+    "date": "2026-11-02",
+    "gb": 14.8,
+    "what": "Dictionary (already on the phone)",
+    "lic": "CC BY-SA 4.0"
+   },
+   {
+    "file": "wikibooks_en_all_nopic_2026-10.zim",
+    "date": "2026-10-25",
+    "gb": 3.5,
+    "what": "Open textbooks and manuals",
+    "lic": "CC BY-SA 4.0"
+   },
+   {
+    "file": "wikisource_en_all_nopic_2026-09.zim",
+    "date": "2026-09-08",
+    "gb": 3.9,
+    "what": "Source texts: constitutions, laws, treaties, classics",
+    "lic": "public domain or freely licensed only (Wikisource policy)"
+   },
+   {
+    "file": "wikipedia_en-simple_all_nopic_2026-09.zim",
+    "date": "2026-09-27",
+    "gb": 1.1,
+    "what": "Simple English encyclopedia, for children and learners",
+    "lic": "CC BY-SA 4.0"
+   },
+   {
+    "file": "vikidia_en_all_maxi_2026-09.zim",
+    "date": "2026-09-14",
+    "gb": 0.1,
+    "what": "Children's encyclopedia (ages 8-13)",
+    "lic": "CC BY-SA 3.0"
+   },
+   {
+    "file": "wikivoyage_en_all_maxi_2026-09.zim",
+    "date": "2026-09-13",
+    "gb": 1.1,
+    "what": "Places and travel, worldwide (already on the phone)",
+    "lic": "CC BY-SA 4.0"
+   },
+   {
+    "file": "mdwiki_en_all_maxi_2025-11.zim",
+    "date": "2025-11-12",
+    "gb": 2.3,
+    "what": "WikiProject Medicine's medical wiki, with pictures",
+    "lic": "CC BY-SA 3.0/4.0"
+   },
+   {
+    "file": "theworldfactbook_en_all_2026-02.zim",
+    "date": "2026-02-06",
+    "gb": 0.4,
+    "what": "CIA World Factbook, 2020 edition (US government; ended 2026)",
+    "lic": "public domain"
+   },
+   {
+    "file": "appropedia_en_all_maxi_2026-02.zim",
+    "date": "2026-02-26",
+    "gb": 0.6,
+    "what": "Appropriate technology (already on the phone)",
+    "lic": "CC BY-SA 4.0 by default"
+   },
+   {
+    "file": "energypedia_en_all_nopic_2026-06.zim",
+    "date": "2026-06-20",
+    "gb": 0.7,
+    "what": "Off-grid and small-scale energy (already on the phone)",
+    "lic": "CC BY-SA 4.0"
+   },
+   {
+    "file": "ifixit_en_all_2025-12.zim",
+    "date": "2025-12-21",
+    "gb": 3.6,
+    "what": "Repair guides: vehicles, small engines, tools, electronics (already on the phone)",
+    "lic": "CC BY-NC-SA 3.0"
+   },
+   {
+    "file": "gutenberg_en_lcc-t_2026-11a.zim",
+    "date": "2026-11-13",
+    "gb": 9.6,
+    "what": "Project Gutenberg, technology: crafts, trades, engines (18 of 19 craft books found)",
+    "lic": "public domain in the US"
+   },
+   {
+    "file": "gutenberg_en_lcc-pe_2026-11a.zim",
+    "date": "2026-11-13",
+    "gb": 0.6,
+    "what": "Project Gutenberg, English language: McGuffey readers and spellers",
+    "lic": "public domain in the US"
+   },
+   {
+    "file": "gutenberg_en_lcc-j_2026-11a.zim",
+    "date": "2026-11-13",
+    "gb": 0.5,
+    "what": "Project Gutenberg, political science: Robert's Rules of Order (1915)",
+    "lic": "public domain in the US"
+   }
+  ],
+  "ask": [
+   {
+    "ti": "Where There Is No Doctor: a village health care handbook",
+    "pub": "Hesperian Health Guides",
+    "ed": "Revised English edition May 1992; updated twenty-second printing March 2025 (first ebook edition May 2013)"
+   },
+   {
+    "ti": "Where There Is No Dentist",
+    "pub": "Hesperian Health Guides",
+    "ed": "Updated edition 2025 (twenty-second printing July 2025; first English edition November 1983)"
+   },
+   {
+    "ti": "A Book for Midwives",
+    "pub": "Hesperian Health Guides",
+    "ed": "Updated ninth printing July 2026 (copyright 2004)"
+   },
+   {
+    "ti": "Disabled Village Children",
+    "pub": "Hesperian Health Guides",
+    "ed": "Thirteenth updated printing March 2025 (first English edition 1987)"
+   },
+   {
+    "ti": "Helping Health Workers Learn",
+    "pub": "Hesperian Health Guides",
+    "ed": "Second edition June 2026 (first edition January 1982)"
+   },
+   {
+    "ti": "Clinical guidelines - Diagnosis and treatment manual",
+    "pub": "Médecins Sans Frontières",
+    "ed": "June 2025 edition (ISBN 978-2-37585-284-2); online version last updated November 2026; MSF says the PDF has not been updated"
+   },
+   {
+    "ti": "Essential drugs - practical guidelines",
+    "pub": "Médecins Sans Frontières",
+    "ed": "January 2026 (online version last updated November 2026)"
+   },
+   {
+    "ti": "The Sphere Handbook: Humanitarian Charter and Minimum Standards in Humanitarian Response",
+    "pub": "Sphere Association",
+    "ed": "Fourth edition 2018 (current; Sphere's 2026-2028 revision is under way, new edition expected 2028)"
+   },
+   {
+    "ti": "Compendium of Sanitation Systems and Technologies",
+    "pub": "Eawag (Swiss Federal Institute of Aquatic Science and Technology)",
+    "ed": "2nd revised edition (2014 per the SuSanA library entry; Eawag's page gives no year)"
+   },
+   {
+    "ti": "Instruction Manual for Braille Transcribing, Unified English Braille Edition (with Drills Reproduced in Braille)",
+    "pub": "National Library Service for the Blind and Print Disabled, Library of Congress; prepared and hosted by the National Federation of the Blind under NLS contract",
+    "ed": "UEB Edition, 2015 (preface January 2015); lessons re-uploaded through 2024-12-18 (revision log)"
+   }
+  ],
+  "gaps": {
+   "filled": 72,
+   "open": 39,
+   "unreachable": 10,
+   "none needed": 14,
+   "collection": 8
+  },
+  "open": [
+   {
+    "id": "G002",
+    "t": "Emergency & trauma care / First aid basics & CPR / Lay first-aid manual"
+   },
+   {
+    "id": "G003",
+    "t": "Emergency & trauma care / Prolonged field care / Lay medical guide for days without a doctor"
+   },
+   {
+    "id": "G004",
+    "t": "Emergency & trauma care / Triage, casualty movement & evacuation / Civil EMS protocols and field triage"
+   },
+   {
+    "id": "G005",
+    "t": "Emergency & trauma care / Pediatric & special populations in emergencies / Pediatric trauma and obstetrics CPGs"
+   },
+   {
+    "id": "G011",
+    "t": "Medicine without doctors / Dentistry & oral health"
+   },
+   {
+    "id": "G012",
+    "t": "Medicine without doctors / Pregnancy, childbirth, midwifery & newborn care"
+   },
+   {
+    "id": "G014",
+    "t": "Medicine without doctors / Chronic disease management (diabetes, hypertension, asthma, epilepsy, heart)"
+   },
+   {
+    "id": "G015",
+    "t": "Medicine without doctors / Medicinal plants & supplements (government sources only)"
+   },
+   {
+    "id": "G016",
+    "t": "Medicine without doctors / Eye, ear, skin"
+   },
+   {
+    "id": "G020",
+    "t": "Medicine without doctors / Remote medicine (Antarctic, wilderness)"
+   },
+   {
+    "id": "G021",
+    "t": "Public health, water & sanitation / Humanitarian minimum standards (water quantities, shelter space, camp layout)"
+   },
+   {
+    "id": "G024",
+    "t": "Public health, water & sanitation / Hygiene & handwashing, soap"
+   },
+   {
+    "id": "G030",
+    "t": "Hazards & disasters / Community response (CERT, ICS/NIMS, damage assessment, light search & rescue) / Search and rescue markings and field guides"
+   },
+   {
+    "id": "G033",
+    "t": "CBRN & hazardous materials / Expedient fallout shelters, radiation meters & long-term post-attack survival / Legacy civil-defense publications"
+   },
+   {
+    "id": "G034",
+    "t": "CBRN & hazardous materials / Chemical agents & toxic industrial chemicals / USAMRICD handbooks"
+   },
+   {
+    "id": "G040",
+    "t": "Transport & navigation / Celestial & marine navigation / Nautical Almanac"
+   },
+   {
+    "id": "G044",
+    "t": "Survival & fieldcraft / Environments / sea survival; Seamanship"
+   },
+   {
+    "id": "G064",
+    "t": "Shelter, construction & civil works / Emergency & transitional shelter; repairs after disaster"
+   },
+   {
+    "id": "G067",
+    "t": "Shelter, construction & civil works / Plumbing, pipefitting & building water supply"
+   },
+   {
+    "id": "G072",
+    "t": "Energy & power / Batteries & energy storage / Lithium (LiFePO4) care and battery reconditioning"
+   },
+   {
+    "id": "G074",
+    "t": "Energy & power / The grid & restarting utilities (basics) / Black start and restoration"
+   },
+   {
+    "id": "G079",
+    "t": "Electronics, radio & computing / Emergency & amateur radio operating / Band plans and amateur operating practice"
+   },
+   {
+    "id": "G084",
+    "t": "Electronics, radio & computing / Lightning/EMP protection of electronics (physical) / Protecting home electronics from lightning"
+   },
+   {
+    "id": "G099",
+    "t": "Weather, climate & earth / Marine & mountain weather"
+   },
+   {
+    "id": "G102",
+    "t": "Weather, climate & earth / Post-catastrophe climate (nuclear winter, volcanic winter, impact)"
+   },
+   {
+    "id": "G103",
+    "t": "Weather, climate & earth / Ecology, forests, wildlife & natural-resource stewardship"
+   },
+   {
+    "id": "G108",
+    "t": "Governance, law, security & community / Camp & settlement management for displaced people"
+   },
+   {
+    "id": "G110",
+    "t": "Governance, law, security & community / Policing, de-escalation & use of force"
+   },
+   {
+    "id": "G114",
+    "t": "Governance, law, security & community / Vital records, census, land records & surveying of property"
+   },
+   {
+    "id": "G122",
+    "t": "Emergency & trauma care / Specialist references / Venomous animals worldwide"
+   },
+   {
+    "id": "G123",
+    "t": "Emergency & trauma care / Specialist references / Army pocket cards (Graphic Training Aids)"
+   },
+   {
+    "id": "G124",
+    "t": "Emergency & trauma care / Specialist references / TCCC card and medic handbooks"
+   },
+   {
+    "id": "G125",
+    "t": "Hazards & disasters / Specialist references / Disaster assessment pocket guide"
+   },
+   {
+    "id": "G126",
+    "t": "Hazards & disasters / Specialist references / Shelter operations, shoring, incident field guide"
+   },
+   {
+    "id": "G127",
+    "t": "Transport & navigation / Specialist references / Tides, almanac and online calculators"
+   },
+   {
+    "id": "G129",
+    "t": "Food & agriculture / Specialist references / Crop suitability (Ecocrop)"
+   },
+   {
+    "id": "G130",
+    "t": "Food & agriculture / Specialist references / Germplasm (GRIN-Global)"
+   },
+   {
+    "id": "G137",
+    "t": "Materials & manufacturing / Specialist references / Navy technical manuals"
+   },
+   {
+    "id": "G140",
+    "t": "Energy & power / Specialist references / Steam tables"
+   }
+  ]
+ },
+ "largest": [
+  {
+   "ti": "Wikipedia (English; also Simple English Wikipedia)",
+   "mb": 52691.0
+  },
+  {
+   "ti": "DailyMed — FDA drug labels (Structured Product Labeling), full releases",
+   "mb": 17000.0
+  },
+  {
+   "ti": "Wiktionary (English; also Simple English Wiktionary)",
+   "mb": 14848.0
+  },
+  {
+   "ti": "Kiwix ZIMs: MedlinePlus (en); Army Publishing Directorate; Ready.gov; Travelers' Health (CDC); Military Medicine (irp.fas.org)",
+   "mb": 8232.0
+  },
+  {
+   "ti": "Army Publishing Directorate (ZIM capture)",
+   "mb": 8232.0
+  },
+  {
+   "ti": "armypubs_en_all (Kiwix ZIM of armypubs.army.mil)",
+   "mb": 7851.0
+  },
+  {
+   "ti": "Wikisource (English)",
+   "mb": 3906.0
+  },
+  {
+   "ti": "iFixit repair guides (Kiwix ZIM ifixit_en_all_2025-12)",
+   "mb": 3571.0
+  }
+ ]
+}

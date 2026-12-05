@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 108 108">
+  <title>BASTION field patch</title>
+  <g id="artwork">
+    <path fill="#264D08" d="M0,0 H108 V108 H0 Z"/>
+    <path fill="#F7F9F2" fill-rule="evenodd" d="M32,31 L76,31 L81,43 L79,61 L72,73 L54,85 L36,73 L29,61 L27,43 Z M37,37 L71,37 L74,44 L73,59 L67,69 L54,77 L41,69 L35,59 L34,44 Z M45,47 L58,47 L58,41 L64,41 L64,66 L45,66 Z M50,52 L59,52 L59,57 L50,57 Z"/>
+  </g>
+  <g id="safe-zone-guide" display="none">
+    <circle cx="54" cy="54" r="33" fill="none" stroke="#FF00FF" stroke-width="1"/>
+  </g>
+</svg>

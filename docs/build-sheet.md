@@ -1,0 +1,314 @@
+# BASTION Build Sheet — Android pivot (source of truth)
+
+**Date:** 2026-11-21. **Supersedes** the hardware-kit sheets now in
+[archive/](archive/) (12V DIY build; KISS three-module build). This pivot
+replaces the mini-PC terminal with an Android phone. The physical kit
+concepts that survive (case, owned power, nested-bag EMP doctrine) return at
+Milestone 4; nothing here re-opens the discarded 12V bus or home automation.
+
+## Reconciliation with the previous sheets
+
+| Old element | Disposition |
+|---|---|
+| Mini PC terminal (MeLE/N150, Pelican 1500) | **Replaced** by an Android phone (model not yet selected) |
+| Jackery 300-class + SolarSaga 100W | **Owned** (confirmed by owner, 30 Jul 2026 session). Kit power module; the phone runs on its own battery |
+| Starlink Mini | **Owned** (same confirmation). Optional uplink, own case; irrelevant to field-mode software |
+| Baofeng/Wouxun handhelds, RTL-SDR v4, switched USB hub (Wio Tracker L1 Pro: 2 ordered, see Hardware) | **Planned, not verified owned.** Verify inventory before any test that assumes them |
+| Kiwix / local AI / library | **Carried over** as Android components (see reuse assessment) |
+| Home Assistant / home agent / N.O.M.A.D. stack | **Dropped** — out of scope |
+| Nested Faraday-bag EMP doctrine | **Carried over** as a physical requirement; never a software claim |
+
+## Current requirements (phone-centered)
+
+1. Local AI assistant running on the phone (Milestone 2).
+2. Offline reference library stored on the phone; search grounded in it with
+   sources the user can open (Milestone 1 — in progress).
+3. Offline mapping alongside ATAK/TAK (Milestone 3).
+4. Meshtastic messaging + location via external LoRa hardware (Milestone 3).
+5. Practical UI that can become a repeatable kit/install package (Milestone 4).
+6. Field functions work with no internet, no cellular, no companion computer.
+
+## Software choices (current)
+
+| Component | Choice | Status |
+|---|---|---|
+| App | Native Kotlin + Jetpack Compose, package `com.bastion.terminal` | Scaffolded; see status.md for build evidence |
+| Toolchain | Gradle 8.14.3 (wrapper) · AGP 8.7.3 · Kotlin 2.4.21 · Compose BOM 2024.12.01 · min SDK 29 / target 35 | Pinned in `android/gradle/libs.versions.toml` (Kotlin raised from 2.1.0 for LiteRT-LM, 2026-11-21) |
+| Library index | SQLite FTS4, on-device; originals preserved + SHA-256 provenance | Implemented (v0.1) |
+| Packs | Named sets of documents with fill-in templates (trip, hunting, bug-out, team, contacts, reference), an on-phone editor, and per-pack "Use in Ask" / "Answer over the mesh" switches (mesh off by default, including the general library) | Implemented 2026-11-22; tested on emulator incl. a mesh question answered from a pack |
+| Import formats | `.txt`, `.md`, **PDF** (text layer, PdfBox-Android 2.0.27.0, Apache-2.0), **EPUB** (spine order) via SAF picker; original kept, extracted text indexed | Implemented 2026-11-22; tested on emulator (`DocImportTest`). No OCR: scanned PDFs are rejected with a clear message |
+| Offline guarantee | Works with no internet; never connects to the internet. INTERNET is declared only for the loopback link to Meshtastic's local TAK server (owner decision 2026-11-22, replacing "no INTERNET permission"); enforced by code + `NetworkGuardTest`, not by Android | Implemented |
+| Local inference | **Provisional: Google LiteRT-LM 0.19.1** (official Kotlin artifact; MediaPipe LLM Inference is maintenance-only; MLC-LLM dropped). Behind the `LocalModel` interface; **llama.cpp** (GGUF via JNI) is the fallback adapter if model choice requires it | Spike works on the emulator (2026-11-21, see status.md); final after physical-phone measurements. Compute setting Auto (GPU with a one-token warm-up, else CPU) / GPU / CPU — emulator falls back to CPU; GPU untested on hardware |
+| Model | **Provisional: Gemma 4 E2B** (`litert-community/gemma-4-E2B-it-litert-lm`, file `gemma-4-E2B-it.litertlm`, 2,588,147,712 bytes, **Apache-2.0**, not gated). User-imported, never bundled. Smaller fallback for 4 GB phones: Gemma 3 1B (Gemma license — review before use) | Emulator: ~1.5 GB app RAM; phone numbers pending |
+| Retrieval for AI answers | Paragraph-aligned passages (DB v2) ranked by BM25 × coordination + query-term coverage, from FTS4 `matchinfo` | Implemented 2026-11-21; 13/13 on `RetrievalEvalTest` |
+| Embeddings/reranking | Deferred — lexical retrieval first; add only when measured retrieval quality demands it (known gap: no synonyms) | Deliberate |
+| Offline reference in AI answers | libkiwix 2.7.0 reads every Kiwix ZIM in BASTION's folders (phone storage + SD card); ZIM full-text search → article text → same chunking/BM25 as the library; cited articles open in BASTION's reader | Implemented 2026-11-21; tested with WikiMed (Wikipedia Medicine, 1.0 GB) on the emulator; exact-title lookup + section-aware ranking, 14/14 on `ZimRetrievalEvalTest`. Field target: `wikipedia_en_top1m_nopic` (16 GB) or full English |
+| Mesh (M3) | Meshtastic app owns the radio; BASTION sends via Android text share (`MeshBridge`), user presses Send in Meshtastic. Receiving: BASTION reads Meshtastic's message notifications (`MeshInboxService`; user grants notification access; no network/Bluetooth permission), since Meshtastic 2.8.4 exports no third-party service. PC dev: two simulated nodes in WSL (`tools/meshsim`) | Send, inbox and the ask-over-mesh loop tested on emulator against simulated nodes 2026-11-22; no real radio yet |
+| TAK / units (M3) | BASTION connects directly (loopback, mutual TLS) to the Meshtastic app's local TAK server; shows units + TAK chat and sends TAK chat. The separate "BASTION Link" app was merged in at the owner's decision | Tested on emulator with simulated nodes 2026-11-22; real ATAK users and radios untested |
+| Companion apps | Kiwix Android, ATAK-CIV, Meshtastic — detected & launched (Organic Maps dropped 2026-11-25: BASTION's map now does driving routes); Kiwix's own ZIMs are not shared with BASTION (scoped storage), so a ZIM is placed in BASTION's folder too | v0.1 detects/launches |
+
+## Hardware (owned vs. undecided)
+
+**Owned:** Jackery Explorer 300-class + SolarSaga 100W panel, Starlink Mini
+(each with case), iPhone (owner's current phone — possible second comms
+endpoint later, subject to its actual TAK/Meshtastic app capabilities).
+
+**Ordered 2026-11-26 (owner; used, via Swappa), in transit:**
+
+| Role | Phone | Price | Notes to check on arrival |
+|---|---|---|---|
+| 12 GB kit phone | Samsung Galaxy S24+, 12 GB RAM / 256 GB, black | $374 | Chip (U.S. units are Snapdragon 8 Gen 3; others Exynos 2400); Android/One UI version; GPU (OpenCL) backend; Gemma 4 E4B fits; factory reset, no Google or Samsung account before device-owner setup. No microSD slot. |
+| 8 GB test phone | Google Pixel 9a, 8 GB RAM / 256 GB, Iris | $370 | Tensor G4; whether the GPU backend loads or BASTION falls back to CPU; Gemma 4 E2B at the 8 GB floor. No microSD slot. |
+
+LoRa radios for Meshtastic: ordered 2026-11-26, in transit: **2× Seeed Wio Tracker L1 Pro** (owner 12-01; nRF52840 +
+SX1262, GPS, OLED, battery, case, Meshtastic pre-installed). Verify hardware, firmware and US 915 MHz region before
+configuring. The first tests on them replace "simulated radio" with "tested on named physical hardware". Plan
+(12-01): they are the phones' Bluetooth radios (Meshtastic app + TAK); pod development starts by plugging one into the
+S24+ over USB while the Meshtastic app is disconnected from it, the other as the far radio. The full setup (both
+paths at once on each phone) needs two more pod radios (same model) and USB-C data cables, bought once the pod software
+passes on one. The L1 is not on Reticulum's RNode list: a Reticulum test needs a listed board (e.g. RAK4631).
+
+Neither phone has a microSD slot: references, maps and models go in the 256 GB internal storage
+(enough for the current kit: about 12 GB of references, 2.6 GB model, state map packs of 0.8–1.7 GB
+each). The SD-card checks in decision 9 need another phone.
+
+**Not purchased / not decided:** GMRS handhelds, RTL-SDR, rugged phone case.
+
+**R&D buy scope (owner decision, 2026-11-22):** only the phone and the
+mesh/ATAK hardware for now — nothing else until R&D says otherwise.
+- **Dedicated device (owner, 2026-11-22):** the BASTION phone is not a daily-use
+  phone. Keep it in airplane mode except during setup and updates; this is why
+  one app holding the loopback-only network permission is acceptable.
+- **Phone:** cheapest phone that meets the floor — **not a flagship**
+  (owner decision, 2026-11-22). Floor: ≥8 GB RAM (12 preferred), Android 10+
+  64-bit, a mid-range chip (Dimensity 7300 / Snapdragon 6 Gen 3 class or
+  better), microSD slot preferred, 6.5"+ screen. Candidates: CMF Phone 2 Pro
+  (8/12 GB, microSD), Moto G Stylus 2025 (8 GB, microSD, IP68), or a used
+  12 GB flagship from 2022–23. The floor is a judgment from emulator numbers;
+  the phone pass decides whether it holds.
+- **Meshtastic:** two LoRa nodes (Wio Tracker L1 Pro candidate; US 915 MHz)
+  so messaging can be tested end to end; the owner's iPhone can drive the
+  second node via the Meshtastic iOS app.
+- **ATAK:** software only (ATAK-CIV, free); no hardware to buy.
+- Deferred: power bank, Faraday bags, GMRS, RTL-SDR, rugged case.
+
+**Budget posture:** historical kit budgets ($900–1,300 KISS; $3,050
+discarded DIY) are context, not an approved phone or dev budget. Phone
+recommendation comes with measured workload numbers at the end of
+Milestone 2.
+
+## Open decisions (tracked)
+
+1. Phone model/RAM/storage/Android version/quantity — R&D phones ordered 2026-11-26 (Galaxy
+   S24+ 12 GB, Pixel 9a 8 GB; see Hardware). The kit phone model and quantity are decided after
+   both have been measured.
+2. Inference runtime + model + licensing — M2. Provisionally LiteRT-LM +
+   Gemma 4 E2B (Apache-2.0); confirm on the physical phone (CPU vs GPU).
+3. ZIM-wide search vs. selected imported documents first — current answer:
+   selected documents first; ZIM retrieval is its own capability.
+4. Depth of ATAK/Meshtastic integration in first release — M3.
+5. BASTION as launcher — not now; revisit after M3.
+6. Voice in/out — optional later investigation.
+7. Distribution beyond prototype APK (store/sideload/kit image) — M4.
+8. Custom ROM — not selected; requires a demonstrated need. Owner asked about GrapheneOS (2026-11-30). Claude's recommendation: keep BASTION built for stock Android, and test GrapheneOS on the Pixel 9a (the S24+ cannot run it): stronger whole-phone duress wipe, USB data lock, no Google services by default, per-app network switch. To check on the phone: BASTION's native libraries under its hardened memory allocator, ATAK, Quick Share (likely needs sandboxed Google Play), and two defaults that would break field use (auto-reboot after 18 h locked stops auto-answer until unlocked; USB data off while locked would cut a future pod). **Owner 2026-11-30: no** (asked "Should we put GrapheneOS on the Pixel 9a as a test phone?"); stock Android stays.
+9. **Compatible-device list** (owner, 2026-11-26) — to be published with the kit (M4) and grown
+   from phone passes. Three tiers, each labelled like any result: **Verified** (named phone, tested:
+   model loads and answers, ZIM search, maps and routing, GPS, Meshtastic text share and inbox,
+   ATAK-CIV installs, device-owner setup, SD card), **Expected** (meets the floor, not tested),
+   **Not supported** (with the reason). Hard requirements already set by the code: Android 10+
+   (`minSdk 29`), 64-bit ARM (`arm64-v8a`; no 32-bit build), GPS, Bluetooth LE for the Meshtastic
+   app; storage for the 2.6 GB model plus about 1 GB free to start it (measured on the emulator) plus
+   references and maps (microSD preferred). Judged, to confirm on phones: ≥8 GB RAM (12 GB for
+   Gemma 4 E4B), a mid-range chip, OpenCL GPU optional (CPU fallback). Per-phone measurements to
+   record: model load time, tokens/s, app RAM, battery per hour, routing time on a state pack.
+
+## Licensing watchlist (for resale ambitions)
+
+To review before bundling anything: model licenses (per-model), ZIM content
+licenses (CC-BY-SA for Wikipedia and friends), map data (ODbL for OSM),
+ATAK-CIV distribution terms (TAK.gov), Meshtastic (GPL-3.0 app — launch/
+integrate via supported interfaces, don't embed), Kiwix (GPL-3.0 — same).
+A public download is not automatically commercial-redistribution rights.
+
+**Non-commercial gap fills (2026-12-03, `docs/kb-research/gapfill/`):** current OpenStax books are CC BY-NC-SA 4.0
+(only retired editions are still CC BY; checked on OpenStax's catalogue API), Hesperian's books and *Where There Is No
+Animal Doctor* may be copied only free or at cost, the Honey Bee Health Coalition Varroa guide and CORE Econ are
+CC BY-NC-ND, and PhET became CC BY-NC on 2026-03-29 (PhET counts institutional distribution programmes as
+commercial). Fine while BASTION is free and not sold (GPL-3.0, owner 11-22); they would have to come out of any kit
+that is sold. Card text adapted from a ShareAlike source carries that source's licence.
+
+**Non-commercial library sources (2026-12-04, `findings-overrides-1`):** WHO's current guidelines and charts are
+CC BY-NC-SA 3.0 IGO (F0120 malaria guidelines, F0197 growth-standard charts), FAO's INFOODS databases and guides are
+non-commercial (F0522), and the WEDC latrine guides carry WEDC's free-copy permission (non-commercial, credited).
+Borden Institute books (F0015, F0016, F0025, F0032, F0397) keep their copyrighted figures all rights reserved: check
+them before a pack is shared between phones. Pre-2016 WHO books whose imprint reserves all rights are left out even
+where WHO's repository page shows a CC licence (F0191, as F0110, F0204, F0223), until WHO confirms.
+
+## Owner decisions, 2026-11-22 (asked one by one)
+
+| # | Decision | Answer |
+|---|---|---|
+| 1 | BASTION uses the phone's GPS location (adds the location permission) | **Yes** — needed for navigation, map, sharing own position |
+| 2 | Who may query the AI over the radio | **Approved radios only** (allow-list; unknown radios get no answer) |
+| 3 | Run in the background permanently (foreground service + permanent notification) | **Yes** — dedicated device |
+| 4 | Emergency wipe (duress PIN erasing library, packs, inbox, TAK certificates) | **Yes**, optional, off until set |
+| 5 | Voice between team members | **Keep the plan**: Meshtastic text/positions, GMRS voice, OpenMANET later |
+| 6 | AI model | **Middle ground**: support two models side by side (small/fast for radio answers, larger for on-phone Ask); pick the larger model after phone measurements |
+| 7 | Audience | **Team now, product later** — no shortcuts that would block selling it (licences, signing key, setup polish stay on the list) |
+
+Also discussed: **BASTION as the OS.** Recommendation accepted in principle:
+(1) BASTION as the home screen, (2) BASTION as Android *device owner* on the
+dedicated phone (installs/updates companion apps, grants their permissions,
+locks the phone to chosen apps, enforces airplane mode, can wipe) — both on
+stock Android, after the real-phone pass. A custom ROM only if selling
+multiple units and level 2 hits a wall (GrapheneOS is Pixel-only; patching
+burden). Emulator graphics: ATAK crashes in every hardware-GPU mode on this
+PC, so the emulator runs software graphics when ATAK is needed.
+
+**Device-manager mode approved (owner, 2026-11-22):** BASTION as Android device
+owner on the dedicated phone — home screen, installs/updates companion apps,
+grants their permissions, locks the phone to chosen apps, enforces airplane
+mode, can wipe. Stock Android; needs a one-time factory reset per phone.
+
+Build queue: ~~location + team navigation~~ (done) → approved-radio list →
+always-on service → two-model support → wipe PIN → device-manager mode →
+offline map → missed check-in alarm → structured reports → pack sharing.
+
+**Provisioning decision (owner asked for the single best option, 2026-11-22):**
+an **offline kit built by a PC setup tool**. The tool (on a PC with
+internet) downloads BASTION + companion apps at pinned, tested-together
+versions, the AI model and reference/map data, verifies each against a
+known SHA-256, then over USB enrols the factory-reset phone with BASTION as
+device owner, copies the kit and installs everything silently. The phone
+itself never connects to the internet; updates = run the tool again. Not
+chosen: a hand-assembled kit (error-prone) and a phone-side online setup
+mode (breaks "never connects to the internet", fails once the internet is
+gone). Before selling: licence review for redistributing companion apps
+(Meshtastic/Kiwix GPL-3.0; ATAK-CIV terms). Inside-app settings that device
+owner cannot press (e.g. Meshtastic's TAK server switch) stay guided steps
+unless those apps add managed configuration.
+
+**Open source (owner, 2026-11-22):** BASTION will be open source, not sold —
+GPL-3.0 (`LICENSE`). The setup tool downloads companion apps and data from
+their official sources rather than redistributing them. To confirm before
+publishing: libkiwix's exact licence, ATAK-CIV's public-release terms, a
+notices page listing bundled libraries, and trademark-safe wording ("works
+with Meshtastic and ATAK").
+
+## Owner decisions, 2026-11-25
+
+- **No base station** (owner, same day): a laptop base station with a larger model was proposed and rejected —
+  the AI stays on the phone. Radio users without BASTION are served by a BASTION phone (auto-answer).
+  Order: ChatGPT review fixes → field-guide design (topic tree, figures, AI picks topics) → field guide.
+- Radio answers are for people without BASTION; cards go over radio only as approved short versions.
+- Organic Maps dropped; BASTION's map does driving routes (`docs/navigation-design.md`).
+- ChatGPT may be used as a read-only reviewer (`docs/chatgpt-review-tasks.md`); building side by side later.
+
+## Owner decisions, 2026-11-30
+
+- **Sharing between phones** approved over local Wi-Fi (CLAUDE.md "Sharing between phones"): files BASTION to
+  BASTION through Android's share sheet; the library to any browser through libkiwix's own server on a local-only
+  hotspot, `share_ok` default off. Never internet.
+- **Field radio pod (eventual, not now; not the base station):** the owner is open to a custom LoRa radio in a 3D-printed
+  case, with other radio parts, attached to each phone by **cable or Bluetooth** to add capabilities. Until it is
+  designed and decided: radio and sensor access stays behind small interfaces with emulator test doubles; the
+  Meshtastic rule is unchanged (BASTION never takes over the Meshtastic app's radio; a pod radio would be a separate
+  radio). Cable first is the default proposal (no pairing, no Bluetooth permission); Bluetooth needs its own documented
+  decision. Open decision 10 below.
+- **Garmin inReach:** the owner plans to buy one (2026-11-30). Satellite SMS as a BASTION channel stays on hold (CLAUDE.md) until the owner approves a specific use; the proposed first use is handing text to the Garmin Messenger app for the user to send. Model and plan: owner's choice; Claude suggested the inReach Mini 3.
+- **Reticulum** is under evaluation (`reticulum-eval-1`), including as the pod's radio protocol (RNode firmware).
+
+10. **Field radio pod** (owner 2026-11-30, eventual): which radios and sensors (LoRa with RNode or Meshtastic firmware,
+    better GNSS, receive-only SDR for NOAA Weather Radio alerts, environment or radiation sensors, battery), cable or
+    Bluetooth, case, cost and licensing (915 MHz ISM is licence-free within power limits; GMRS and ham transmit need
+    licences). Study first (`field-pod-study-1`), after the phone MVP work in progress.
+11. **Wi-Fi between phones** (owner 2026-11-30, reserved for later): "let's reserve WiFi between phones for later
+    that would be a good way to transfer in the fields." Not approved yet; BASTION adds no phone-to-phone network code
+    beyond the approved read-only library server (CLAUDE.md "Sharing between phones"). Until LoRa radios arrive, mesh
+    tests use the PC's simulated radios over the USB cable.
+12. **Kit from phone to phone** (owner 2026-11-30, later): set up a new phone from another BASTION phone, no PC.
+    Files (apps, models, ZIMs, documents) can already move by Android's share sheet into BASTION's normal import; the
+    device-manager role is the PC-only step today (`adb dpm set-device-owner`). Android's welcome-screen QR setup could
+    replace it, with the first phone serving BASTION's APK on its local-only hotspot; that is phone-to-phone Wi-Fi
+    (decision 11), so it waits for that decision.
+    - **Owner idea (12-02), for decisions 11 and 12; design note only, nothing approved:** "Can I host the install
+      files on a phone and share via hotspot to other phones that don't have the applications?" A BASTION phone would
+      serve the app files (BASTION, Meshtastic, Kiwix, F-Droid; ATAK-CIV only if its licence allows passing it on) to
+      nearby phones over its local-only hotspot, with no PC and no internet.
+      1. **Status:** deferred with decision 11 (reserved for later); needs an explicit owner decision before any code.
+      2. **Works today, no new code** (prefer these maintained tools first): Android's share sheet (Quick Share) sends
+         app files with no internet; F-Droid's Nearby swap (F-Droid is in the kit) shares installed apps over local
+         Wi-Fi or a hotspot, and a phone without F-Droid can fetch it from a QR code or a browser address.
+      3. **If BASTION builds it later,** it follows the approved library server's rules: local-only hotspot, started by
+         the user, off by default, stopped by the user or a time limit; read-only, never connects out, no name lookups;
+         serves only kit files whose SHA-256 matches `tools/kit/sources.json` or the kit manifest; all code in one file
+         in `share/`, with `NetworkGuardTest` extended to exactly that file; never serves notes, contacts, the casualty
+         log, PINs, approved radios or keys.
+      4. **The receiving phone's user installs each app** (allowing "Install unknown apps"); BASTION never installs on
+         another phone.
+      5. **Device manager on the new phone** still needs the PC (`adb`); the welcome-screen QR setup with the first phone
+         serving BASTION's app file is decision 12 and waits for decision 11.
+      6. **Licences:** GPL and Apache apps may be passed on; ATAK-CIV has its own licence agreement, to be checked before
+         it is ever served.
+13. **Design audit decisions** (owner 2026-11-30: "Approve all five", `docs/design-audit-2026-11-30.md`; rules in
+    CLAUDE.md): (a) spike MapLibre Native + Valhalla and replace the custom renderer and driving router if they beat
+    the S24+ baseline and the 14 route trips; (b) the USB pod with Meshtastic's client API is the standard mesh path;
+    (c) release key created now (`~/.bastion/`, not in git; the owner backs it up); (d) the wipe PIN wipes the whole
+    phone on device-owner phones; (e) "zero wrong" rules are certified as measured bounds (≤1% at 95% on fresh sealed
+    sets; planted-error rounds of fixed size, a control ceiling, two consecutive passes, an expert audit sample).
+
+## Owner decisions, 2026-12-01
+
+Asked (gap plan `docs/gap-plan-2026-12-01.md` section 8): "Do you approve the downloads and all six of my
+recommendations, or do you want to pick item by item?" Owner: **"Yes"**.
+
+- **Downloads approved:** one online Gradle run for MapLibre Native 13.7.1 (OpenGL and Vulkan builds),
+  valhalla-mobile 0.6.6 (+ valhalla-models), androidx benchmark / profileinstaller / baseline-profile 1.4.1,
+  `lint-gradle`, and AGP + SDK platform 36 if they are needed; then `org.meshtastic:protobufs` 2.8.2, Meshtastic SDK
+  0.2.0 (comparison only, never in the APK) and `usb-serial-for-android` 3.12.0 (JitPack, scoped to that one group,
+  after dependency verification is in place).
+- **Valhalla gate:** at least 1 legal route on every one of the 14 trips (alternates shown when Valhalla finds them),
+  peak PSS ≤ 400 MB for the worst trip with the rest of the app loaded.
+- **Pod service type:** `FOREGROUND_SERVICE_CONNECTED_DEVICE` for the USB pod link in `BastionService`.
+- **Microphone:** `RECORD_AUDIO` for speech input, push-to-talk only, on-device recognizer only
+  (`createOnDeviceSpeechRecognizer`), never a wake word or always-listening.
+- **No dictation into radio messages:** a transcript is model output; mesh text stays "only text the user typed".
+- **CI:** GitHub Actions runs the JVM tests and lint on every push; no secrets, no release key in CI.
+- **Re-provisioning the S24+ with the release build** (erases BASTION's data once): later; Claude asks before doing it.
+  **Owner 12-02 ("A"): before the field trial**, the next time the S24+ is on USB; Claude asks once more right before
+  anything is erased, then runs `provision.ps1`, `phone-check.ps1` and the release smoke test (ZIM search, PDF import,
+  maps; R8 can break JNI). Prerequisite: the owner's backup of the release key folder (`~/.bastion/`).
+
+## Owner decisions, 2026-12-01 (later)
+
+- **Channel QR codes stay in Meshtastic** (owner: "It should be done from meshtastic we just need a faq or something
+  for shit like that"). BASTION does not show or handle channel keys; the in-app FAQ (Settings → Questions and answers,
+  `docs/FAQ.md`) explains how to do it in Meshtastic, and has a section for other companion-app tasks.
+- **Sky tool** built (stars, moon, twilight; computed, true bearings). **Bowditch** (owner "A", 12-02: use the
+  archived copy): NGA Pub. 9, 2024 edition, both volumes (low-resolution, same text) added to the kit from Internet
+  Archive captures of NGA's own download links, each matching the archive's content digest; NGA's site was still down.
+  Rights: no domestic copyright claimed (17 U.S.C.); NGA reserves foreign rights; some sections third-party protected.
+- **The whole TAK picture comes into BASTION, read-only; acting on it happens in ATAK** (owner: "I'm of the mindset
+  of centralizing information but to act on it you would use the app", then "It's all" to the ranked list). Built:
+  team alerts (911, ring the bell, troops in contact, geofence, custom; cancels honoured) as a red Home banner and a
+  loud notification with computed distance/bearing; CASEVAC 9-line requests in plain words; units and markers in
+  MIL-STD-2525 affiliation colours with notes, accuracy and stale state; routes, lines, areas, rectangles, circles and
+  range lines on BASTION's map; deletions honoured. Formats checked against ATAK-CIV's own source. "Open ATAK" to act;
+  Map → Go to computes BASTION's own route. BASTION sends none of it. Video, sensors, mission sync, imagery and plugin
+  data stay in ATAK.
+- **Team alerts vibrate, felt not heard** (owner: "a slow low vibration that can be felt but not heard"): no sound;
+  seven slow, soft pulses at low strength, about ten seconds (the length of a Wireless Emergency Alert signal), then
+  it stops; alarm priority, so it also works on Mute and through Do Not Disturb's default. BASTION plays it itself
+  (One UI overrides notification channel patterns). Turning the channel off stops it. Mesh → Units and TAK has a sample.
+- **ATAK licence accepted on the test emulator** (owner: "Yes accept it") to measure live TAK traffic. Result: with
+  radio firmware below 2.8, Meshtastic carries only TAK positions and chat; alerts, markers, shapes, routes and CASEVAC
+  need **firmware 2.8.1 or newer on every radio** (2.8.0 was withdrawn). The two L1 Pro radios must be on 2.8.1+.
+  "Send to ATAK" replaces the save-and-import steps (ATAK 5.5's Choose App rejects .zip files).
+- **Firmware 2.8 measured end to end (owner "Yes", 12-02; simulated radios on 2.8.3):** alerts, markers, routes,
+  shapes and CASEVAC from another radio reach BASTION and its map. One gap, upstream: ATAK's CASEVAC crosses the mesh
+  as a plain marker, so its 9-line is lost (Meshtastic's TAKPacket-SDK). BASTION says so and tells the user to ask the
+  sender; reported to Meshtastic (owner OK): https://github.com/meshtastic/TAKPacket-SDK/issues/261 .
+- **Fix submitted upstream (owner "fix it so it works", 12-02):** https://github.com/meshtastic/TAKPacket-SDK/pull/262 (opened with the owner's OK, 12-02; CI green on all five bindings) keeps the 9-line and writes Lines 6/7 the
+  way ATAK reads them, in all five SDK bindings, with a redacted real ATAK 5.5.1.8 capture as the test fixture.
+  Verified end to end on the emulator with simulated radios. Live once Meshtastic releases it.
+

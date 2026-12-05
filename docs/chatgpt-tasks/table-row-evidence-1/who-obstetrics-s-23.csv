@@ -1,0 +1,89 @@
+pdf_file,physical_page,table,row_id,row_label,column_header,cell_text,x_min_pt,y_min_pt,x_max_pt,y_max_pt,box_kind,status
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,299,TABLE S-23. Diagnosis of loss of fetal movements,header-p299,,"Presenting Symptom and
+Other Symptoms and Signs
+Typically Present","Presenting Symptom and
+Other Symptoms and Signs
+Typically Present",54.354,355.543,158.947,384.280,glyph,header
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,299,TABLE S-23. Diagnosis of loss of fetal movements,header-p299,,"Symptoms and Signs
+Sometimes Present","Symptoms and Signs
+Sometimes Present",184.854,360.700,263.958,377.314,glyph,header
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,299,TABLE S-23. Diagnosis of loss of fetal movements,header-p299,,Probable Diagnosis,Probable Diagnosis,286.491,365.857,360.151,373.894,glyph,header
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,299,TABLE S-23. Diagnosis of loss of fetal movements,r01,"Abruptio placentae,
+page S-23","Presenting Symptom and
+Other Symptoms and Signs
+Typically Present","• Decreased/absent fetal
+movements
+• Intermittent or constant
+abdominal pain
+• Bleeding after 22 weeks of
+gestation (may be retained in
+the uterus)",48.681,397.879,161.388,469.411,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,299,TABLE S-23. Diagnosis of loss of fetal movements,r01,"Abruptio placentae,
+page S-23","Symptoms and Signs
+Sometimes Present","• Shock
+• Tense/tender uterus
+• Fetal distress or absent
+fetal heart sounds",171.198,397.888,262.033,436.588,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,299,TABLE S-23. Diagnosis of loss of fetal movements,r01,"Abruptio placentae,
+page S-23",Probable Diagnosis,"Abruptio placentae,
+page S-23",283.932,397.546,360.076,415.906,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,299,TABLE S-23. Diagnosis of loss of fetal movements,r02,"Ruptured uterus,
+page S-24","Presenting Symptom and
+Other Symptoms and Signs
+Typically Present","• Absent fetal movements and
+fetal heart sounds
+• Bleeding (intra-abdominal
+and/or vaginal)
+• Severe abdominal pain (may
+decrease after rupture)",48.681,478.579,160.348,539.734,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,299,TABLE S-23. Diagnosis of loss of fetal movements,r02,"Ruptured uterus,
+page S-24","Symptoms and Signs
+Sometimes Present","• Shock
+• Abdominal distension/free
+fluid
+• Abnormal uterine contour
+• Tender abdomen
+• Easily palpable fetal parts
+• Rapid maternal pulse",171.198,478.588,275.274,552.037,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,299,TABLE S-23. Diagnosis of loss of fetal movements,r02,"Ruptured uterus,
+page S-24",Probable Diagnosis,"Ruptured uterus,
+page S-24",284.031,478.399,350.078,496.615,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,300,TABLE S-23. Diagnosis of loss of fetal movements,header-p300,,"Presenting Symptom and
+Other Symptoms and Signs
+Typically Present","Presenting Symptom and
+Other Symptoms and Signs
+Typically Present",54.354,59.863,158.947,88.600,glyph,header
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,300,TABLE S-23. Diagnosis of loss of fetal movements,header-p300,,"Symptoms and Signs
+Sometimes Present","Symptoms and Signs
+Sometimes Present",184.854,65.020,263.958,81.580,glyph,header
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,300,TABLE S-23. Diagnosis of loss of fetal movements,header-p300,,Probable Diagnosis,Probable Diagnosis,286.491,70.186,360.151,78.223,glyph,header
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,300,TABLE S-23. Diagnosis of loss of fetal movements,r03,"Fetal distress, page
+S-109","Presenting Symptom and
+Other Symptoms and Signs
+Typically Present","• Decreased/absent fetal
+movements
+• Abnormal fetal heart rate
+(less than 100 or more than
+180 beats per minute)",48.681,100.399,155.199,150.619,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,300,TABLE S-23. Diagnosis of loss of fetal movements,r03,"Fetal distress, page
+S-109","Symptoms and Signs
+Sometimes Present","• Thick meconium-stained
+fluid",171.198,100.399,269.614,117.139,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,300,TABLE S-23. Diagnosis of loss of fetal movements,r03,"Fetal distress, page
+S-109",Probable Diagnosis,"Fetal distress, page
+S-109",284.058,100.057,356.852,116.671,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,300,TABLE S-23. Diagnosis of loss of fetal movements,r04,"Fetal death, page
+S-156","Presenting Symptom and
+Other Symptoms and Signs
+Typically Present","• Absent fetal movements and
+fetal heart sounds",48.681,159.739,159.671,176.479,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,300,TABLE S-23. Diagnosis of loss of fetal movements,r04,"Fetal death, page
+S-156","Symptoms and Signs
+Sometimes Present","• Symptoms of pregnancy
+cease
+• Symphysis-fundal height
+decreases
+• Uterine size decreases",171.198,159.748,270.043,208.843,glyph,verified
+WHO-Managing-Complications-Pregnancy-Childbirth-2nd-2017.pdf,300,TABLE S-23. Diagnosis of loss of fetal movements,r04,"Fetal death, page
+S-156",Probable Diagnosis,"Fetal death, page
+S-156",284.058,159.550,349.366,176.020,glyph,verified

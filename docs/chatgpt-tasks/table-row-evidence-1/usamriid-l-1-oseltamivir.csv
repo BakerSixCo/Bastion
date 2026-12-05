@@ -1,0 +1,16 @@
+pdf_file,physical_page,table,row_id,row_label,column_header,cell_text,x_min_pt,y_min_pt,x_max_pt,y_max_pt,box_kind,status
+USAMRIID-Medical-Management-Biological-Casualties-10th-2025.pdf,229,Table L-1. Antimicrobials in Special Populations,p229-r01,,Class of Drug,Class of Drug,56.898,494.434,64.016,540.561,glyph,header
+USAMRIID-Medical-Management-Biological-Casualties-10th-2025.pdf,229,Table L-1. Antimicrobials in Special Populations,p229-r01,,Drug name,Drug name,57.017,435.408,64.016,473.513,glyph,header
+USAMRIID-Medical-Management-Biological-Casualties-10th-2025.pdf,229,Table L-1. Antimicrobials in Special Populations,p229-r01,,Breast milk,Breast milk,56.89,361.822,62.404,401.445,glyph,header
+USAMRIID-Medical-Management-Biological-Casualties-10th-2025.pdf,229,Table L-1. Antimicrobials in Special Populations,p229-r01,,"Standard Pediatric oral dosing regimens¹, ²","Standard Pediatric oral dosing regimens¹, ²",55.934,202.154,64.016,347.197,glyph,header
+USAMRIID-Medical-Management-Biological-Casualties-10th-2025.pdf,229,Table L-1. Antimicrobials in Special Populations,p229-r01,,"Standard Pediatric parenteral dosing
+regimens¹, ²","Standard Pediatric parenteral dosing
+regimens¹, ²",47.65,53.995,64.017,180.825,glyph,header
+USAMRIID-Medical-Management-Biological-Casualties-10th-2025.pdf,229,Table L-1. Antimicrobials in Special Populations,p229-r03,Oseltamivir,Class of Drug,Oseltamivir,107.679,503.133,113.408,540.601,glyph,verified
+USAMRIID-Medical-Management-Biological-Casualties-10th-2025.pdf,229,Table L-1. Antimicrobials in Special Populations,p229-r03,Oseltamivir,Drug name,,86.875,407.0,116.875,479.5,cell,blank
+USAMRIID-Medical-Management-Biological-Casualties-10th-2025.pdf,229,Table L-1. Antimicrobials in Special Populations,p229-r03,Oseltamivir,Breast milk,(+),107.679,392.15,114.996,401.294,glyph,verified
+USAMRIID-Medical-Management-Biological-Casualties-10th-2025.pdf,229,Table L-1. Antimicrobials in Special Populations,p229-r03,Oseltamivir,"Standard Pediatric oral dosing regimens¹, ²","1-12 yrs old: ≤15 kg: 30 mg twice daily; 15-23
+kg: 45 mg 2X/d; 23-40 kg: 60 mg 2X/d; >40 kg:
+adult dose",89.197,193.464,113.4,347.557,glyph,verified
+USAMRIID-Medical-Management-Biological-Casualties-10th-2025.pdf,229,Table L-1. Antimicrobials in Special Populations,p229-r03,Oseltamivir,"Standard Pediatric parenteral dosing
+regimens¹, ²",,86.875,37.625,116.875,186.375,cell,blank

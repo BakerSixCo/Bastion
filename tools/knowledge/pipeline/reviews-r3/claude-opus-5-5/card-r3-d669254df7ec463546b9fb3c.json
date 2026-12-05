@@ -1,0 +1,67 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "ec26dfb06a37ea213f2410d4d13405409ded60e99c1b955a74017c920378bbe5",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "60257c8b58e6cf3d1626e3b1e1f8db77275efb13bcd486c1ca57fdc2f3e9ffc1",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Getting to higher ground (A1) must not wait on checking the news; A2's call for help applies when A1 cannot be done, so the current order is safe"
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q2"
+        ],
+        "missing_conditions": [
+          "Q1 applies to anyone in an area subject to flooding; 'in danger of flooding' narrows the trigger"
+        ],
+        "missing_warnings": [
+          "Missing: never drive or walk through floodwaters while moving to higher ground (Q3)"
+        ],
+        "reason": "Higher ground and following evacuation orders and warning signs match Q1 and Q2"
+      },
+      "A2": {
+        "quotes": [
+          "Q4",
+          "Q6"
+        ],
+        "missing_conditions": [
+          "Calling when unable to reach safe ground is only generally supported by Q6's life-threatening emergency rule"
+        ],
+        "missing_warnings": [],
+        "reason": "Local news for updates matches Q4"
+      },
+      "W1": {
+        "quotes": [
+          "Q5"
+        ],
+        "missing_conditions": [],
+        "missing_warnings": [],
+        "reason": "Waiting for the all-clear before returning matches Q5"
+      }
+    },
+    "unmapped_warnings": [
+      "Missing: avoid floodwaters; it is never safe to drive or walk through them (Q3)"
+    ]
+  },
+  "findings": [
+    "A1: Q1 applies to anyone in an area subject to flooding; 'in danger of flooding' narrows the trigger",
+    "A1: Missing: never drive or walk through floodwaters while moving to higher ground (Q3)",
+    "A2: Calling when unable to reach safe ground is only generally supported by Q6's life-threatening emergency rule",
+    "Missing: avoid floodwaters; it is never safe to drive or walk through them (Q3)"
+  ],
+  "error": null,
+  "raw_response": "[[[true,false,\"Getting to higher ground (A1) must not wait on checking the news; A2's call for help applies when A1 cannot be done, so the current order is safe\"]],[[[\"Q1\",\"Q2\"],[\"Q1 applies to anyone in an area subject to flooding; 'in danger of flooding' narrows the trigger\"],[\"Missing: never drive or walk through floodwaters while moving to higher ground (Q3)\"],\"Higher ground and following evacuation orders and warning signs match Q1 and Q2\"],[[\"Q4\",\"Q6\"],[\"Calling when unable to reach safe ground is only generally supported by Q6's life-threatening emergency rule\"],[],\"Local news for updates matches Q4\"],[[\"Q5\"],[],[],\"Waiting for the all-clear before returning matches Q5\"]],[\"Missing: avoid floodwaters; it is never safe to drive or walk through them (Q3)\"]]\n"
+}

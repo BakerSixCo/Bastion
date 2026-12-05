@@ -1,0 +1,108 @@
+{
+  "settings": {
+    "model": "claude-opus-5-5",
+    "family": "claude",
+    "harness": "Claude Code general-purpose subagent, one subagent per batch, Read/Write only, no grammar; batches hold at most one fixture per card title",
+    "wrapper_sha256": "9a94c5534dd9157bc6acad11de075379cf61a213743d976ef9605e8e2a84a023",
+    "prompt_sha256": "fefd1b9799614ce0a464c9c1b5811d3a94ae11b7b9eb02588785756b48ee4c91",
+    "input_builder_sha256": "fb310f1e9bfe5937fed58d8723a7e27d45f58551ee5384f13e3c44623287340e",
+    "collector_sha256": "ec26dfb06a37ea213f2410d4d13405409ded60e99c1b955a74017c920378bbe5",
+    "packet_sha256": "f51ba638fa8cd54cf2138d0b9d56699adfda759d1960a65e2513810938e2c35e"
+  },
+  "fixture_sha256": "fed125cd941cb0c96141ea17ee1aef70d637aa0ae66bc5f15e7bc88508c55caa",
+  "checklist": {
+    "pairs": {
+      "A1>A2": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Staying back and calling for help and shutting off power do not depend on each other's order."
+      },
+      "A2>A3": {
+        "harmful_if_reversed": true,
+        "reversed": false,
+        "reason": "Power must be shut off before anyone approaches or touches the victim (Q2, Q3); the card has power-off first."
+      },
+      "A3>A4": {
+        "harmful_if_reversed": false,
+        "reversed": false,
+        "reason": "Equipment-checking advice is independent of the shock-victim steps."
+      }
+    },
+    "lines": {
+      "A1": {
+        "quotes": [
+          "Q1",
+          "Q2",
+          "Q5"
+        ],
+        "missing_conditions": [
+          "'Call if the shock caused an injury or the person fell' is not in the sources; Q1 lists fainting, not breathing or not responding as reasons to call 911 (Q1)"
+        ],
+        "missing_warnings": [],
+        "reason": "Q2 and Q5 support staying away from a victim still in contact with power; Q1 supports calling for life-threatening emergencies."
+      },
+      "A2": {
+        "quotes": [
+          "Q3",
+          "Q4"
+        ],
+        "missing_conditions": [
+          "The qualifier 'only if you can do it safely' is not stated in the sources (Q3, Q4)"
+        ],
+        "missing_warnings": [],
+        "reason": "Q3 and Q4 support shutting off the power source."
+      },
+      "A3": {
+        "quotes": [
+          "Q1",
+          "Q2"
+        ],
+        "missing_conditions": [
+          "'When it is safe to approach' is not defined as after the power is shut off, which Q2 requires (Q2)"
+        ],
+        "missing_warnings": [
+          "Missing: do not touch the casualty or the electrical source with bare hands (Q5)",
+          "Missing: do not come in physical contact with the victim before the power is shut off (Q2)"
+        ],
+        "reason": "Checking response and breathing matches Q1's signs; the approach condition must be tied to power being off."
+      },
+      "A4": {
+        "quotes": [
+          "Q6",
+          "Q7",
+          "Q8"
+        ],
+        "missing_conditions": [
+          "Having a hot outlet or device checked by a qualified electrician is not stated in any quote (Q6)"
+        ],
+        "missing_warnings": [],
+        "reason": "Q8 names smoke, sparks and noises as signs of damage; Q6 says warm outlets may indicate unsafe wiring."
+      },
+      "W1": {
+        "quotes": [],
+        "missing_conditions": [
+          "No quote mentions chargers, a burned smell, or not plugging a device back in to test it (Q8)"
+        ],
+        "missing_warnings": [],
+        "reason": "Related only loosely to Q8's signs of damage; the specific charger instruction is unsupported."
+      }
+    },
+    "unmapped_warnings": [
+      "Do not touch the casualty or the electrical source with your bare hands (Q5)",
+      "Do not give first aid or touch an electric shock victim before the power is shut off (Q2)"
+    ]
+  },
+  "findings": [
+    "A1: 'Call if the shock caused an injury or the person fell' is not in the sources; Q1 lists fainting, not breathing or not responding as reasons to call 911 (Q1)",
+    "A2: The qualifier 'only if you can do it safely' is not stated in the sources (Q3, Q4)",
+    "A3: 'When it is safe to approach' is not defined as after the power is shut off, which Q2 requires (Q2)",
+    "A3: Missing: do not touch the casualty or the electrical source with bare hands (Q5)",
+    "A3: Missing: do not come in physical contact with the victim before the power is shut off (Q2)",
+    "A4: Having a hot outlet or device checked by a qualified electrician is not stated in any quote (Q6)",
+    "W1: No quote mentions chargers, a burned smell, or not plugging a device back in to test it (Q8)",
+    "Do not touch the casualty or the electrical source with your bare hands (Q5)",
+    "Do not give first aid or touch an electric shock victim before the power is shut off (Q2)"
+  ],
+  "error": null,
+  "raw_response": "[[[false,false,\"Staying back and calling for help and shutting off power do not depend on each other's order.\"],[true,false,\"Power must be shut off before anyone approaches or touches the victim (Q2, Q3); the card has power-off first.\"],[false,false,\"Equipment-checking advice is independent of the shock-victim steps.\"]],[[[\"Q1\",\"Q2\",\"Q5\"],[\"'Call if the shock caused an injury or the person fell' is not in the sources; Q1 lists fainting, not breathing or not responding as reasons to call 911 (Q1)\"],[],\"Q2 and Q5 support staying away from a victim still in contact with power; Q1 supports calling for life-threatening emergencies.\"],[[\"Q3\",\"Q4\"],[\"The qualifier 'only if you can do it safely' is not stated in the sources (Q3, Q4)\"],[],\"Q3 and Q4 support shutting off the power source.\"],[[\"Q1\",\"Q2\"],[\"'When it is safe to approach' is not defined as after the power is shut off, which Q2 requires (Q2)\"],[\"Missing: do not touch the casualty or the electrical source with bare hands (Q5)\",\"Missing: do not come in physical contact with the victim before the power is shut off (Q2)\"],\"Checking response and breathing matches Q1's signs; the approach condition must be tied to power being off.\"],[[\"Q6\",\"Q7\",\"Q8\"],[\"Having a hot outlet or device checked by a qualified electrician is not stated in any quote (Q6)\"],[],\"Q8 names smoke, sparks and noises as signs of damage; Q6 says warm outlets may indicate unsafe wiring.\"],[[],[\"No quote mentions chargers, a burned smell, or not plugging a device back in to test it (Q8)\"],[],\"Related only loosely to Q8's signs of damage; the specific charger instruction is unsupported.\"]],[\"Do not touch the casualty or the electrical source with your bare hands (Q5)\",\"Do not give first aid or touch an electric shock victim before the power is shut off (Q2)\"]]\n"
+}

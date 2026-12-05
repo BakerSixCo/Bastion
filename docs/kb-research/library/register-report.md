@@ -1,0 +1,63 @@
+# Library register: read from the documents (Claude 12-04)
+
+- Documents on the phone plan (pdf, txt, md): 1660; already in the old kit: 0
+- Registered with quoted evidence: 1609; not registered: 51; unreadable reader lines: 0
+- With audience 958, printed edition 804, publication number 554, supersedes 170, historic 15, edition-printed-differs 69
+- Values dropped because the quote was not on its page: {}
+- Subjects from: {'adjudicated': 808, 'both passes agree': 852, 'patched (audit fix or sweep)': 62, 'audience from the audience pass': 26, 'supersedes added by the sweep or an audit': 4}
+- Against Lane C's unevidenced entries: {'lane C subjects same': 69, 'lane C entries compared': 881, 'lane C audience same': 278}
+- Areas the readers asked for that the schema lacks: {}
+
+## Not registered
+
+- `Medical Consequences of Radiological and Nuclear Weapons (2012) - 15 chap2figure2-4.pdf`: no subject with a quote on its page
+- `Medical Consequences of Radiological and Nuclear Weapons (2012) - 18 chap2figure2-7.pdf`: no subject with a quote on its page
+- `Compiled Acute Exposure Guideline Levels (AEGLs) (2018).pdf`: medical subject, but no audience is stated in its pages or its series
+- `United States Frequency Allocation Chart (2025).pdf`: no subject with a quote on its page
+- `Emergency War Surgery, 5th Edition (2018) - 38 Index.pdf`: no subject with a quote on its page
+- `Medical Aspects of Harsh Environments, Volume 1 - 01 frontise1.pdf`: no subject with a quote on its page
+- `Medical Aspects of Harsh Environments, Volume 1 - 11 frontise2.pdf`: no subject with a quote on its page
+- `Medical Aspects of Harsh Environments, Volume 2 - 21 HE2index.pdf`: no subject with a quote on its page
+- `Military Dermatology - 21 index.pdf`: no subject with a quote on its page
+- `National Agroforestry Center publications - Agroforestry (1992) - 132 1998fallwinter.pdf`: no subject with a quote on its page (no text layer)
+- `National Agroforestry Center publications - Agroforestry (1992) - 137 1996fall.pdf`: no subject with a quote on its page (no text layer)
+- `National Agroforestry Center publications - Agroforestry (1992) - 138 1996summer.pdf`: no subject with a quote on its page (no text layer)
+- `National Agroforestry Center publications - Agroforestry (1992) - 139 1996winter.pdf`: no subject with a quote on its page (no text layer)
+- `National Agroforestry Center publications - Agroforestry (1992) - 140 1996winterspring.pdf`: no subject with a quote on its page (no text layer)
+- `National Agroforestry Center publications - Agroforestry (1992) - 141 1995summer.pdf`: no subject with a quote on its page (no text layer)
+- `National Agroforestry Center publications - Agroforestry (1992) - 142 1995spring.pdf`: no subject with a quote on its page (no text layer)
+- `National Agroforestry Center publications - Agroforestry (1992) - 143 1995fall.pdf`: no subject with a quote on its page (no text layer)
+- `National Agroforestry Center publications - Agroforestry (1992) - 144 1994fall.pdf`: no subject with a quote on its page (no text layer)
+- `National Agroforestry Center publications - Agroforestry (1992) - 145 1994spring.pdf`: no subject with a quote on its page (no text layer)
+- `National Agroforestry Center publications - Agroforestry (1992) - 146 1994winter.pdf`: no subject with a quote on its page (no text layer)
+- `National Agroforestry Center publications - Agroforestry (1992) - 147 1994summer.pdf`: no subject with a quote on its page (no text layer)
+- `National Agroforestry Center publications - Agroforestry (1992) - 148 1993fall.pdf`: no subject with a quote on its page (no text layer)
+- `National Agroforestry Center publications - Agroforestry (1992) - 149 1993summer.pdf`: no subject with a quote on its page (no text layer)
+- `National Agroforestry Center publications - Agroforestry (1992) - 150 1993winter.pdf`: no subject with a quote on its page (no text layer)
+- `National Agroforestry Center publications - Agroforestry (1992) - 151 1993winterspring.pdf`: no subject with a quote on its page (no text layer)
+- `National Agroforestry Center publications - Agroforestry (1992) - 152 1992fall.pdf`: no subject with a quote on its page (no text layer)
+- `National Agroforestry Center publications - Agroforestry (1992) - 81 wtlse.pdf`: no subject with a quote on its page (no text layer)
+- `Homemaking Handbook for Village Workers in Many Countries (1981).pdf`: no subject with a quote on its page (no text layer)
+- `Guiding Principles on Internal Displacement (1998).pdf`: no subject with a quote on its page (no text layer)
+- `NPS Museum Handbook, Part I Museum Collections; Part II (2022) - 67 MHIII AppA PublicationsGlossary.pdf`: no subject with a quote on its page
+- `NIST Handbook 133 - Checking the Net Contents of Packaged (2026) - 15 2026-hb-133-appendix-g.pdf`: no subject with a quote on its page
+- `NIST Handbook 133 - Checking the Net Contents of Packaged (2026) - 16 2026-hb-133-index.pdf`: no subject with a quote on its page
+- `Fundamentals of Military Medicine - 41 Fund index.pdf`: no subject with a quote on its page
+- `US Army Physician Assistant Handbook - 70 PA 2 index.pdf`: no subject with a quote on its page
+- `WHO guidelines for malaria.pdf`: medical subject, but no audience is stated in its pages or its series
+- `Appropriate Community Technology - A Training Manual (1982).pdf`: no subject with a quote on its page (no text layer)
+- `Fences (1988).pdf`: no subject with a quote on its page (no text layer)
+- `Jungle Operations (2020).pdf`: no subject with a quote on its page
+- `Marine Safety with one-page PDF (2012).pdf`: no subject with a quote on its page (no text layer)
+- `Comparative Climatic Data (CCD) (2018) - 01 hghtmp23.txt`: no subject with a quote on its page
+- `Comparative Climatic Data (CCD) (2018) - 02 lowtmp23.txt`: no subject with a quote on its page
+- `Comparative Climatic Data (CCD) (2018) - 03 mxge9023.txt`: no subject with a quote on its page
+- `Comparative Climatic Data (CCD) (2018) - 04 mnls3223.txt`: no subject with a quote on its page
+- `Comparative Climatic Data (CCD) (2018) - 05 prge0123.txt`: no subject with a quote on its page
+- `Comparative Climatic Data (CCD) (2018) - 06 avgsnf23.txt`: no subject with a quote on its page
+- `Comparative Climatic Data (CCD) (2018) - 07 wndspd23.txt`: no subject with a quote on its page
+- `Comparative Climatic Data (CCD) (2018) - 08 maxwnd23.txt`: no subject with a quote on its page
+- `Comparative Climatic Data (CCD) (2018) - 09 pctpos23.txt`: no subject with a quote on its page
+- `Comparative Climatic Data (CCD) (2018) - 10 clpcdy23.txt`: no subject with a quote on its page
+- `Comparative Climatic Data (CCD) (2018) - 11 relhum23.txt`: no subject with a quote on its page
+- `U.S. Standard Atmosphere, 1976.pdf`: no subject with a quote on its page
