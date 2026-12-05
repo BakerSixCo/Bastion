@@ -3,7 +3,7 @@
 Generated from `docs/chatgpt-tasks/tasks/` by `python -I tools/chatgpt/tasks.py board`: do not edit. Each lane runs its
 open tasks top to bottom; `checkin.py` prints the lane's list with live progress and its NEXT task.
 
-**Now:** Needed first (owner 12-04): anything that can put a wrong card, a security hole or a privacy leak on the phone; then what lets cards ship (current sources); then the library rebuild's critical path. Budget (owner's usage screen 12-05 10:36 on the owner's clock): the 5-hour window is empty until about 3 hours later and 32% of the week is left until Thu 12-10 00:38. This morning's run used 16% in about two hours, so about two full windows remain. After the reset Lanes A, C and D run one window; Lane B stays off (Claude does Lane B's fixes). Work your list in order without pausing between tasks, nothing outside it, the tests each task needs and no extra exploration. If the limit stops you mid-task, commit what you have as WIP with a one-line report.
+**Now:** **Slow down (owner 12-05: Claude has 17% of its week left until Monday 12-07, and every lane commit needs a Claude review).** After the 5-hour reset only Lanes A and D run: each finishes the open tasks on its list and then runs `idle_wait.py`. Lanes B and C stay off until Monday. A's later tasks (page view, one message, GPS off, wipe, hardening) are parked until then. Needed first (owner 12-04): anything that can put a wrong card, a security hole or a privacy leak on the phone; then what lets cards ship (current sources); then the library rebuild's critical path. ChatGPT has 32% of its week until Thu 12-10 00:38. Work in order, nothing outside your list, the tests each task needs and no extra exploration. If the limit stops you mid-task, commit what you have as WIP with a one-line report.
 
 ## Lane A
 
@@ -12,11 +12,12 @@ open tasks top to bottom; `checkin.py` prints the lane's list with live progress
 | 1 | [mesh-auth-1-fix-2: actions only for PKI direct messages, and the honest limit back (Claude's second review, 12-05)](tasks/mesh-auth-1-fix-2.md) | fix | `chatgpt/mesh-auth-1` |
 | 2 | [radio-model-eval-1: measure the radio fix in model mode (Claude review 12-04 23:00)](tasks/radio-model-eval-1.md) | ready | `chatgpt/radio-model-eval-1` |
 | 3 | [ask-route-check-1: the same wrong-card path in Ask (Claude review 12-04 23:00)](tasks/ask-route-check-1.md) | ready | `chatgpt/ask-route-check-1` |
-| 4 | [page-view-1: open the original PDF page with the passage highlighted (library method P4, Claude 12-04)](tasks/page-view-1.md) | ready | `chatgpt/page-view-1` |
-| 5 | [one-message-1: enforce one whole message per radio answer in code (Claude 11-30)](tasks/one-message-1.md) | ready | `chatgpt/one-message-1` |
-| 6 | [gps-off-1: say plainly when Location is off (found on the Galaxy S24+, Claude 11-30)](tasks/gps-off-1.md) | ready | `chatgpt/gps-off-1` |
-| 7 | [wipe-2: a wipe that really erases (owner decision 11-30)](tasks/wipe-2.md) | ready | `chatgpt/wipe-2` |
-| 8 | [harden-1: phone hardening that needs no owner decision (design audit items 6, 15, Claude 11-30)](tasks/harden-1.md) | ready | `chatgpt/harden-1` |
+
+- Parked: [gps-off-1](tasks/gps-off-1.md)
+- Parked: [harden-1](tasks/harden-1.md)
+- Parked: [one-message-1](tasks/one-message-1.md)
+- Parked: [page-view-1](tasks/page-view-1.md)
+- Parked: [wipe-2](tasks/wipe-2.md)
 
 ## Lane B
 

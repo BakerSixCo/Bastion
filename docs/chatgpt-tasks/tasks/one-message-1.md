@@ -1,10 +1,9 @@
 ---
 id: one-message-1
 lane: A
-status: ready
-order: 5
+status: parked
 branch: chatgpt/one-message-1
-updated: 2026-12-04 17:00
+updated: 2026-12-05 09:38
 ---
 
 # one-message-1: enforce one whole message per radio answer in code (Claude 11-30)

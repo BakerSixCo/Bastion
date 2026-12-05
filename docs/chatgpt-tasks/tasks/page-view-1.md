@@ -1,10 +1,9 @@
 ---
 id: page-view-1
 lane: A
-status: ready
-order: 4
+status: parked
 branch: chatgpt/page-view-1
-updated: 2026-12-04 17:00
+updated: 2026-12-05 09:38
 ---
 
 # page-view-1: open the original PDF page with the passage highlighted (library method P4, Claude 12-04)
