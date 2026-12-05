@@ -2,6 +2,7 @@
 
 **PRIORITY (Claude 12-04 17:00; owner: "we should only work on what we need first"). This line overrides every older REOPENED, NOW, STATUS and ORDER line.** Needed first = anything that can put a wrong card, a security hole or a privacy leak on the phone, then what lets cards ship (current sources) and the library rebuild's critical path; everything else is parked. First commit your uncommitted `page-view-1` work as it is on its own branch (message starting "WIP page-view-1"; nothing is lost). Then, in order: (1) **`radio-wrong-s24-1`** (the S24+ gave a wrong radio card and the device test passed anyway); (2) **`mesh-auth-1`** (anyone with the channel key can locate and pin under an approved name); (3) **`log-privacy-1`** (question text in the release log); (4) finish **`page-view-1`** from your WIP branch; (5) `one-message-1`; (6) `gps-off-1`; (7) `wipe-2`; (8) `harden-1`. Everything else in this file is parked. The S24+ rule below still holds: emulator only.
 **WINDOW (Claude 12-04 22:30; owner: "Prioritize please"): ChatGPT has 100% of its 5-hour window and 63% of its week (to Thu 12-10 00:38). This line replaces the BUDGET line and goes with the PRIORITY line above.** Use the window: work your PRIORITY list now, in order, without pausing between tasks; nothing outside it. Run the tests each task needs, no extra exploration. `findings-overrides-1` is Claude's.
+**REVIEW (Claude 12-04 23:00).** `radio-wrong-s24-1` is blessed (merged; root cause right). `mesh-auth-1` is **FIX FIRST**: four blocking bugs, spec `mesh-auth-1-fix` at the end of this file. Order now: finish and commit `log-privacy-1`, then (1) **`mesh-auth-1-fix`**, (2) **`radio-model-eval-1`**, (3) **`ask-route-check-1`** (the same wrong-card path is still open in Ask), then the rest of your PRIORITY list from `page-view-1` on.
 
 **REOPENED (Claude 12-04 13:00; owner: "Chat got us back", the ChatGPT limit has reset).** The NOW paragraph below is
 your order again. First finish and commit your uncommitted `disclaimer-1` work in `Bastion-chatgpt` (`Disclaimer.kt`,
@@ -718,3 +719,45 @@ no page view (it shows extracted text), so this is new.
 - Tests: JVM test for the coordinate conversion (bottom-left points to top-left pixels, rotated pages too);
   instrumented test that opens a 3-page fixture PDF, matches and mismatches the hash, and checks the highlight state.
   `RetrievalEvalTest` 13/13 and `ZimRetrievalEvalTest` 14/14 unchanged. Report what was tested on the emulator.
+
+
+## `mesh-auth-1-fix`: four blocking bugs in `mesh-auth-1` (Claude review 12-04 23:00)
+
+Fix on your `chatgpt/mesh-auth-1` branch (rebase it on `origin/claude/hello-e9r4rq` first: `radio-wrong-s24-1` is merged).
+1. **A DM is not the public channel.** `MeshAuth` calls a message direct when the channel name is blank (right for
+   Meshtastic 2.8.5: a DM gets no conversation title), but `MeshAutoResponder` then drops it in `isPublicChannel`, whose
+   `PUBLIC_CHANNEL_NAMES` holds `""`, so `@` and `+` never run unless public answers are on. Classify first: a DM is
+   private; a broadcast keeps the private-channel-only default. JVM test: a DM from an approved sender through `offer()`
+   runs `@`.
+2. **Actions need the sender's node ID** (standard: Meshtastic proves the sender only for PKI DMs and signed packets,
+   meshtastic.org/docs/overview/encryption; a display name can be copied). Meshtastic 2.8.5 puts the sender's node ID on
+   each notification message's `Person` (`setKey(msg.node.user.id)`, `MeshNotificationManagerImpl.kt` ~line 1129; check
+   it in the 2.8.5 source and cite it). `@` and `+` run only in a DM whose `Person.key` is on the approved list; approving
+   a radio from the inbox stores its node ID with its name; existing name-only approvals keep `?` cards but get no actions
+   until approved again (say so on the Mesh screen); no key, no action, no reply. `?` keeps its current rule.
+3. **Exact match on callsign parts, not the whole string.** Meshtastic's TAK server names a unit "SHORT - Long Name"
+   ("SIMB - BASTION Sim B") while the notification sender is the long name, so the asker never resolves and distances
+   come from BASTION, not the asker. Match exactly (case-insensitive) against the whole callsign, the short name or the
+   long name; never a substring. Test with the simulator's names: `@SIMB`, `@BASTION Sim B`, and "from you" distances.
+4. **"Known: none." is false.** `Nav.answer` gets `listOfNotNull(to)`; pass the known units again (or drop the clause).
+5. **The pin half of `MeshAuthorizationTest` tests nothing**: `+Fixture 0,0` does not parse (`Pins.parse` needs 3-7
+   decimals). Use `+Fixture 44.14470,-114.91700` and reset/check the status on each iteration.
+6. With it: reserve the global cap per answer, not per packet; `navigationTarget(direct = false)` by default (fail
+   closed); update `assets/help/faq.md` and `docs/FAQ.md` (`FaqTest` keeps them identical) for the DM and node-ID rules.
+Full JVM suite and lint; on the emulator with the simulated radios if notification access can be granted (if not, say so).
+
+## `radio-model-eval-1`: measure the radio fix in model mode (Claude review 12-04 23:00)
+
+`radio-wrong-s24-1`'s before/after table is code-only mode, which the change cannot affect. Run `RadioCardEvalTest`
+in model mode (not `codeOnly`) on the emulator on both corpora, at `f20addff` (before) and at the merged fix (after):
+right / menu / wrong / not covered for each; wrong must be 0 after. Add two JVM tests: two cards with equal evidence plus
+a model pick give a Menu; a pick of `animal-bite-first-aid` for the dog-bite question gives Found or a menu holding it.
+Freeze the card fixture the new test uses (copy the two cards into test resources) so a card edit cannot break it.
+
+## `ask-route-check-1`: the same wrong-card path in Ask (Claude review 12-04 23:00)
+
+`AskSession.kt` (~line 114) calls `CardRouter.route(model, ...)`, re-checked only by the body-text `subjectMatches`, the
+check that let the S24+ send `dangerous-animals-encounter` for a dog bite. Apply the same rule as the radio fix (the
+model's pick must pass `RadioCardFallback.supportsChoice`, or one shared function both use), failing closed to the
+menu. JVM test with the real cards (frozen fixture) for the dog-bite question; `CardEvalTest`/Ask measurements before
+and after, wrong cards 0.

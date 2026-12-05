@@ -172,7 +172,7 @@ JDK 25 — set `JAVA_HOME` to the installed Temurin 21
   fixed notices — never AI-written text** (owner 2026-11-25). Card matching
   (`MeshAutoResponder.matchCard`): exact title/asked wording → code shortlist
   (`CardRouter.candidates` + subject check) → the local model may only *pick*
-  from that shortlist (`CardRouter.route`, re-checked) → if fewer than 2 pass,
+  from that shortlist (`CardRouter.route`, re-checked by the subject check and `supportsChoice`) → if fewer than 2 pass,
   `mesh/RadioCardFallback`: the model picks from the top 5 by title/asked wording,
   accepted only if `supportsChoice` (the sole card whose title + asks cover every
   question term, light spelling slack, one rare subject term) → otherwise a menu of up to
