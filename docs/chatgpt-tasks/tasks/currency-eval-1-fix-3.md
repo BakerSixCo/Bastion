@@ -1,10 +1,9 @@
 ---
 id: currency-eval-1-fix-3
 lane: D
-status: fix
-order: 1
+status: done
 branch: chatgpt/currency-eval-1
-updated: 2026-12-05 09:47
+updated: 2026-12-05 13:42
 ---
 
 # currency-eval-1-fix-3: user-voice questions, cases a keyword search fails, a sealed holdout (Claude's third review, 12-05)

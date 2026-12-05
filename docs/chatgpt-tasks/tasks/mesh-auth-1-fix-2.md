@@ -1,10 +1,9 @@
 ---
 id: mesh-auth-1-fix-2
 lane: A
-status: fix
-order: 1
+status: done
 branch: chatgpt/mesh-auth-1
-updated: 2026-12-05 07:59
+updated: 2026-12-05 13:42
 ---
 
 # mesh-auth-1-fix-2: actions only for PKI direct messages, and the honest limit back (Claude's second review, 12-05)

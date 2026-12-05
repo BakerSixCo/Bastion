@@ -9,7 +9,6 @@ open tasks top to bottom; `checkin.py` prints the lane's list with live progress
 
 | # | Task | Status | Branch |
 |---|---|---|---|
-| 1 | [mesh-auth-1-fix-2: actions only for PKI direct messages, and the honest limit back (Claude's second review, 12-05)](tasks/mesh-auth-1-fix-2.md) | fix | `chatgpt/mesh-auth-1` |
 | 3 | [ask-route-check-1: the same wrong-card path in Ask (Claude review 12-04 23:00)](tasks/ask-route-check-1.md) | ready | `chatgpt/ask-route-check-1` |
 
 - Parked: [gps-off-1](tasks/gps-off-1.md)
@@ -31,9 +30,9 @@ open tasks top to bottom; `checkin.py` prints the lane's list with live progress
 
 | # | Task | Status | Branch |
 |---|---|---|---|
-| 1 | [currency-eval-1-fix-3: user-voice questions, cases a keyword search fails, a sealed holdout (Claude's third review, 12-05)](tasks/currency-eval-1-fix-3.md) | fix | `chatgpt/currency-eval-1` |
+| 1 | [currency-eval-1-fix-4: a year-only baseline, a bigger holdout, a report that shows no holdout content (Claude's fourth review, 12-05)](tasks/currency-eval-1-fix-4.md) | fix | `chatgpt/currency-eval-1` |
 
 - Blocked: [checklist-v2-1](tasks/checklist-v2-1.md): needs the GPU queue (paused) for the v2 calibration; the draft is committed
 - Blocked: [lib-medical-labels-1](tasks/lib-medical-labels-1.md): needs converted sections and overlap labels on them (the Docling run, about 56 h left)
 
-Done: 10 task files (status `done`).
+Done: 12 task files (status `done`).
