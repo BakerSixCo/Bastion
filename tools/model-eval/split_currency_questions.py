@@ -7,7 +7,7 @@ from pathlib import Path
 import random
 from itertools import combinations
 
-SEED = 2026120504
+SEED = 2026120505
 HOLDOUT_SIZE = 20
 HOLDOUT_TOPICS = 4
 
@@ -46,7 +46,7 @@ def partition(rows, seed):
 
     # Keep a component in tuning if any of its cases lacks an older comparator.
     eligible = [(i, members) for i, (_, members) in enumerate(components)
-                if all(row["must_not_rank_above"] for row in members)]
+                if all(row["must_not_rank_above"] and row["holdout_eligible"] for row in members)]
     target = min(HOLDOUT_SIZE, sum(len(members) for _, members in eligible))
     required_topics = min(HOLDOUT_TOPICS, len({row["group"] for _, members in eligible for row in members}))
     candidates = {(0, 0): ()}
