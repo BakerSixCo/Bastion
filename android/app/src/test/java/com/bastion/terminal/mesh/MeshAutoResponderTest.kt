@@ -1,6 +1,7 @@
 package com.bastion.terminal.mesh
 
 import com.bastion.terminal.ai.Card
+import com.bastion.terminal.ai.CardRouter
 import com.bastion.terminal.ai.CardStore
 import com.bastion.terminal.ai.GenerationStats
 import com.bastion.terminal.ai.LocalModel
@@ -143,10 +144,10 @@ class MeshAutoResponderTest {
         val unrelated = card.copy(id = "fake-moons", title = "Paper moons", asks = listOf("count the pretend moons"))
         val cards = listOf(bodyOnly, other, unrelated)
         val question = "sort practice glyphs"
-        val shortlist = com.bastion.terminal.ai.CardRouter.candidates(question, cards)
-            .filter { com.bastion.terminal.ai.CardRouter.subjectMatches(question, it) }
+        val shortlist = CardRouter.candidates(question, cards)
+            .filter { CardRouter.subjectMatches(question, it) }
         assertEquals(2, shortlist.size)
-        val modelOptions = com.bastion.terminal.ai.CardRouter.candidates(question, shortlist)
+        val modelOptions = CardRouter.candidates(question, shortlist)
         val picker = Picker("""{"choice":${modelOptions.indexOf(other) + 1}}""")
         val parts = MeshAutoResponder.answerFor(question, cards) { picker }
         assertEquals(listOf("BASTION: Classroom glyphs 1. $first 2. $warning"), parts)
@@ -220,17 +221,13 @@ class MeshAutoResponderTest {
 
     @Test
     fun modelCannotTurnAnEncounterCardReferenceIntoBiteTreatment() = runBlocking<Unit> {
-        val repo = generateSequence(java.io.File(".").canonicalFile) { it.parentFile }
-            .first { java.io.File(it, "tools/knowledge/cards").isDirectory }
-        val ids = listOf("animal-bite-first-aid", "dangerous-animals-encounter")
-        val fixtures = ids.joinToString(",") { java.io.File(repo, "tools/knowledge/cards/$it.json").readText() }
-        val cards = com.bastion.terminal.ai.CardStore.parse("""{"cards":[$fixtures]}""")
-        val encounter = cards.single { it.id == ids[1] }
-        val question = "stray dog bite broke skin do we need rabies shots"
-        val shortlist = com.bastion.terminal.ai.CardRouter.candidates(question, cards)
-            .filter { com.bastion.terminal.ai.CardRouter.subjectMatches(question, it) }
+        val cards = frozenBiteCards()
+        val encounter = cards.single { it.id == "dangerous-animals-encounter" }
+        val question = biteQuestion
+        val shortlist = CardRouter.candidates(question, cards)
+            .filter { CardRouter.subjectMatches(question, it) }
         assertEquals(2, shortlist.size)
-        val options = com.bastion.terminal.ai.CardRouter.candidates(question, shortlist)
+        val options = CardRouter.candidates(question, shortlist)
         val choice = options.indexOf(encounter) + 1
         assertTrue(choice > 0)
         assertFalse(RadioCardFallback.supportsChoice(question, encounter, cards))
@@ -238,6 +235,51 @@ class MeshAutoResponderTest {
         val result = MeshAutoResponder.matchCard(question, cards) { picker }
         assertTrue(picker.prompt.isNotEmpty())
         assertTrue("A rejected model pick must return a menu or abstain", result !is CardMatch.Found)
+    }
+
+    @Test
+    fun modelCannotBreakATieInListedEvidence() = runBlocking<Unit> {
+        val first = frozenBiteCards().single { it.id == "animal-bite-first-aid" }
+        val second = first.copy(id = "equal-evidence")
+        val picker = Picker("""{"choice":1}""")
+
+        val result = MeshAutoResponder.matchCard(biteQuestion, listOf(first, second)) { picker }
+
+        assertTrue(picker.prompt.isNotEmpty())
+        assertTrue(result is CardMatch.Menu)
+        assertEquals(setOf(first.id, second.id), (result as CardMatch.Menu).cards.map { it.id }.toSet())
+    }
+
+    @Test
+    fun selectingTheBiteCardKeepsItAvailable() = runBlocking<Unit> {
+        val cards = frozenBiteCards()
+        val bite = cards.single { it.id == "animal-bite-first-aid" }
+        val shortlist = CardRouter.candidates(biteQuestion, cards)
+            .filter { CardRouter.subjectMatches(biteQuestion, it) }
+        val choice = CardRouter.candidates(biteQuestion, shortlist).indexOf(bite) + 1
+        assertTrue(choice > 0)
+        val picker = Picker("""{"choice":$choice}""")
+
+        val result = MeshAutoResponder.matchCard(biteQuestion, cards) { picker }
+
+        assertTrue(picker.prompt.isNotEmpty())
+        assertTrue(
+            when (result) {
+                is CardMatch.Found -> result.card.id == bite.id
+                is CardMatch.Menu -> result.cards.any { it.id == bite.id }
+                CardMatch.NotCovered -> false
+            },
+        )
+    }
+
+    private val biteQuestion = "stray dog bite broke skin do we need rabies shots"
+
+    private fun frozenBiteCards(): List<Card> {
+        val files = listOf("animal-bite-first-aid.json", "dangerous-animals-encounter.json")
+        val fixtures = files.joinToString(",") { name ->
+            requireNotNull(javaClass.getResourceAsStream("/radio/$name")).bufferedReader().use { it.readText() }
+        }
+        return CardStore.parse("""{"cards":[$fixtures]}""")
     }
 
     private class Picker(private val reply: String?) : LocalModel {
