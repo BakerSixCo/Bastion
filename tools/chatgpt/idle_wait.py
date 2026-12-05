@@ -7,8 +7,9 @@ has finished every task its queue gives it runs this instead of ending its turn:
     python -I tools/chatgpt/idle_wait.py --minutes 10      # if your shell kills long commands, use this and repeat
 
 It fetches origin every --every minutes (default 10) and compares the lane's queue file on the integration branch
-with the copy it saw last time (kept in this worktree's git folder, so each worktree has its own). Exit codes:
-  0  NEW WORK  the queue changed (or this is the first check): re-read it from origin and start the next task
+with the copy it saw last time (kept in this worktree's git folder, so each worktree has its own). Since 12-05 it also
+watches the lane's task files (docs/chatgpt-tasks/tasks/). Exit codes:
+  0  NEW WORK  the queue or a task changed (or this is the first check): run checkin.py and start its NEXT task
   3  STILL IDLE  nothing changed within --minutes: run this again (that is the hourly check)
   2  error (fetch failed, unknown lane): report it and run this again
   4  RETIRED  the lane's queue STATUS line retires it: commit any uncommitted work with a short report, then stop
@@ -42,6 +43,11 @@ def snapshot(lane):
     for path in [LANES[lane], *SHARED]:
         r = git("show", f"{BRANCH}:{path}")
         h.update(path.encode() + b"\0" + (r.stdout.encode("utf-8") if r.returncode == 0 else b"<missing>") + b"\0")
+    try:   # the lane's task files and the Now note (docs/chatgpt-tasks/tasks/, since 12-05)
+        import tasks
+        h.update(tasks.lane_fingerprint(lane).encode("utf-8"))
+    except Exception as e:
+        print(f"{stamp()} (task files unreadable: {type(e).__name__}; watching the queue file only)")
     return h.hexdigest()
 
 
@@ -86,7 +92,7 @@ def main():
         if cur != last:
             seen_file.write_text(cur)
             why = "first check" if not last else "the queue or board changed"
-            print(f"{stamp()} NEW WORK ({why}): git show {BRANCH}:{LANES[lane]} and start the next task")
+            print(f"{stamp()} NEW WORK ({why}): run checkin.py and start its NEXT task")
             return 0
         if time.monotonic() >= deadline:
             print(f"{stamp()} STILL IDLE after {a.minutes} min: run idle_wait.py {lane} again")

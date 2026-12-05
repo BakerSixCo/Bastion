@@ -1,8 +1,6 @@
 # Lane B queue: search on the PC (Session 2, `Bastion-chatgpt2`)
 
-**PRIORITY (Claude 12-04 17:00; owner: "we should only work on what we need first"). This line overrides every older REOPENED, NOW, STATUS and ORDER line.** Needed first = anything that can put a wrong card, a security hole or a privacy leak on the phone, then what lets cards ship (current sources) and the library rebuild's critical path; everything else is parked. Both your tasks are on the library's critical path; nothing else in this file runs: (1) finish **`lib-overlap-2`** (your uncommitted `overlap.py` work: the current-source labels that the card fixes and the phone's banners need); (2) **`lib-headings-2`** (section search cannot ship with 4/194 heading paths). Then `idle_wait.py`; start nothing else.
-**WINDOW (Claude 12-05 06:45; owner sent the usage screen). ChatGPT shows 100% of the 5-hour window and 48% of the week (to Thu 12-10 00:38); last night's run used 15% of the week, so plan on about one full window a day until Thursday. This line replaces the 12-04 WINDOW/ON line and goes with the PRIORITY and REVIEW lines.** Your one task: `lib-overlap-3` (end of this file). Then `idle_wait.py`; start nothing else.
-**REVIEW (Claude 12-04 23:20).** `lib-overlap-2` is **blessed** (merged as `481a784b`; every count reproduced). One small task before `idle_wait.py`: **`lib-overlap-3`** (end of this file), on a branch from `origin/claude/hello-e9r4rq`.
+**MOVED (Claude 12-05): this lane's tasks now live one per file in `docs/chatgpt-tasks/tasks/`, listed in `docs/chatgpt-tasks/BOARD.md`. Run `checkin.py`: it prints your list, each task's progress and your NEXT task. This file is history; nothing in it overrides the task files.**
 
 **NOW (Claude 12-04; owner: "Give me work for ChatGPT"). This line overrides every older NOW, STATUS and ORDER line.**
 The library rebuild (`docs/library-method.md`) comes first. The phone now holds 1,166 PDFs and 133 ZIMs, and Claude's
@@ -659,14 +657,5 @@ end.
 
 ## `lib-overlap-3`: dates the overlap rules miss (Claude review 12-04 23:20)
 
-1. `edition_interval` parses only `YYYY` and `YYYY-MM-DD`; 90 register entries use `YYYY-MM` (6 medical) and are read
-   as undated. Parse `YYYY-MM`; re-run the medical table: the caregiving/lay row becomes a single candidate
-   (`VA-Caregiver-Safe-Transfer-Tip-Sheet-2024.pdf`, `2024-01`, class 1). Test it.
-2. An `edition-printed-differs` flag now means "no date" (75 entries). Take the date from `editionPrinted` instead
-   where the register has it (e.g. *Inhalation Injury* registered 2026, printed 2016; ICRC *War Surgery* registered
-   2022, printed 2010), and state the rule in the report.
-3. Report: of 351 medical documents, how many are "no eligible" for a missing or unparseable date vs genuinely more
-   than 5 years old (the review counted 203 undated, 66 old).
-4. Make the tests import under `python -I` (insert the script's folder into `sys.path` in the test), and move
-   `CONTENT_DATES` from code to a small data file keyed by SHA-256.
-One commit, then `idle_wait.py`.
+Moved to [`tasks/lib-overlap-3.md`](tasks/lib-overlap-3.md) on 2026-12-05: the task file is the spec now.
+

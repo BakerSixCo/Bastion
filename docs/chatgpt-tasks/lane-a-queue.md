@@ -1,8 +1,6 @@
 # Lane A queue: Gradle, adb and the emulator (Session 1, `Bastion-chatgpt`)
 
-**PRIORITY (Claude 12-04 17:00; owner: "we should only work on what we need first"). This line overrides every older REOPENED, NOW, STATUS and ORDER line.** Needed first = anything that can put a wrong card, a security hole or a privacy leak on the phone, then what lets cards ship (current sources) and the library rebuild's critical path; everything else is parked. First commit your uncommitted `page-view-1` work as it is on its own branch (message starting "WIP page-view-1"; nothing is lost). Then, in order: (1) **`radio-wrong-s24-1`** (the S24+ gave a wrong radio card and the device test passed anyway); (2) **`mesh-auth-1`** (anyone with the channel key can locate and pin under an approved name); (3) **`log-privacy-1`** (question text in the release log); (4) finish **`page-view-1`** from your WIP branch; (5) `one-message-1`; (6) `gps-off-1`; (7) `wipe-2`; (8) `harden-1`. Everything else in this file is parked. The S24+ rule below still holds: emulator only.
-**WINDOW (Claude 12-05 06:45; owner sent the usage screen). ChatGPT shows 100% of the 5-hour window and 48% of the week (to Thu 12-10 00:38); last night's run used 15% of the week, so plan on about one full window a day until Thursday. This line replaces the 12-04 WINDOW/ON line and goes with the PRIORITY and REVIEW lines.** Work your REVIEW order now without pausing between tasks: `mesh-auth-1-fix` (all 7 items; item 7 is the release-log follow-up to the blessed `log-privacy-1`), `radio-model-eval-1`, `ask-route-check-1`, then `page-view-1`. Tests each task needs, no extra exploration. Then `idle_wait.py`.
-**REVIEW (Claude 12-04 23:00; 23:50: `log-privacy-1` blessed, merged 2853a54e, follow-up is item 7 of `mesh-auth-1-fix`).** `radio-wrong-s24-1` is blessed (merged; root cause right). `mesh-auth-1` is **FIX FIRST**: four blocking bugs, spec `mesh-auth-1-fix` at the end of this file. Order now: finish and commit `log-privacy-1`, then (1) **`mesh-auth-1-fix`**, (2) **`radio-model-eval-1`**, (3) **`ask-route-check-1`** (the same wrong-card path is still open in Ask), then the rest of your PRIORITY list from `page-view-1` on.
+**MOVED (Claude 12-05): this lane's tasks now live one per file in `docs/chatgpt-tasks/tasks/`, listed in `docs/chatgpt-tasks/BOARD.md`. Run `checkin.py`: it prints your list, each task's progress and your NEXT task. This file is history; nothing in it overrides the task files.**
 
 **REOPENED (Claude 12-04 13:00; owner: "Chat got us back", the ChatGPT limit has reset).** The NOW paragraph below is
 your order again. First finish and commit your uncommitted `disclaimer-1` work in `Bastion-chatgpt` (`Disclaimer.kt`,
@@ -534,27 +532,11 @@ Follow CLAUDE.md Mesh notes "Typed replies" exactly.
 
 ## `one-message-1`: enforce one whole message per radio answer in code (Claude 11-30)
 
-CLAUDE.md (owner 11-28): one whole message per answer, never truncated, never split; a NAV route is its own standalone
-message after the position. `MeshAutoResponder.MAX_PARTS` is still 4 and `cardReply` calls `MeshBridge.split(body,
-MAX_PARTS, ::prefix)`, so a card whose radio text does not fit would go out in up to four parts. `build.pl` should stop
-such a card at build time, but the phone must also refuse it. Make a card reply exactly one message or the fixed
-"Not available by radio: <title>…" notice; check the NAV paths (`routePackets`, `splitForNavigation`) send the position
-and the route as one message each; JVM tests for a card radio body one byte over the limit and for a long route. Simulated
-radio check as in `mesh-reply-1`.
+Moved to [`tasks/one-message-1.md`](tasks/one-message-1.md) on 2026-12-05: the task file is the spec now.
 
 ## `gps-off-1`: say plainly when Location is off (found on the Galaxy S24+, Claude 11-30)
 
-The phone was set up offline and Android's Location setting was off. `nav/LocationSource` returns silently when the GPS
-provider is disabled (line 48), so the map said "No GPS position yet. Outdoors it can take a minute." (CLAUDE.md: honest
-states everywhere.)
-1. When Location or the GPS provider is off, every place that waits for a fix (map, NAV replies, Find) says
-   "Location is off" with a button to Android's location settings (Settings stays reachable in kiosk mode).
-2. "Apply setup" (device owner) turns Location on with `DevicePolicyManager.setLocationEnabled` (API 30+) and lists it in
-   its result lines; if it fails, say so.
-3. With no internet there is no assisted GPS: the first fix can take several minutes outdoors with open sky. Say that
-   instead of "a minute".
-4. JVM tests for the three states (off, on with no fix, fix); emulator check with location toggled off and on. Physical
-   check on the S24+ is Claude's (owner's phone).
+Moved to [`tasks/gps-off-1.md`](tasks/gps-off-1.md) on 2026-12-05: the task file is the spec now.
 
 ## `map-drive-1`: driving view with turn instructions (owner request 11-30, from the S24+)
 
@@ -611,13 +593,7 @@ JVM tests for each; simulated-radio check on the emulator.
 
 ## `harden-1`: phone hardening that needs no owner decision (design audit items 6, 15, Claude 11-30)
 
-1. App PIN re-locks when BASTION leaves the screen (ON_STOP) and after a timeout; wrong-try counter and lockout persist
-   across restarts and use `SystemClock.elapsedRealtime` (not the wall clock).
-2. `FLAG_SECURE` on the lock screen, mesh inbox, casualty log and notes (no screenshots, blank in recents).
-3. Kit installs: only APKs whose package name and signing-certificate SHA-256 match a pinned list in the kit manifest.
-4. Kiosk mode: add user restrictions (factory reset, safe boot, add user, USB file transfer, debugging features when a
-   release build is installed) and reach radio pairing through specific Settings intents instead of all of Settings.
-Each with a JVM test where possible; emulator check on `Bastion_Clean` for the device-owner parts.
+Moved to [`tasks/harden-1.md`](tasks/harden-1.md) on 2026-12-05: the task file is the spec now.
 
 ## `maplibre-spike-1`: does MapLibre fix the map? (owner decision 11-30)
 
@@ -648,13 +624,7 @@ Approved radios then move from names to node IDs / public keys (finish `mesh-aut
 
 ## `wipe-2`: a wipe that really erases (owner decision 11-30)
 
-1. Device-owner phones: the wipe PIN calls `DevicePolicyManager.wipeData` (the whole phone, like GrapheneOS's duress
-   PIN). Confirm on `Bastion_Clean` only, never the main AVD or a real phone.
-2. Ordinary installs: private data (library DB, notes, casualty log, inbox, TAK certificates, approved radios) under a
-   Keystore AES-GCM key (Jetpack Security is deprecated: use Keystore directly, optionally Tink); the wipe deletes the
-   key first, then the files; erase the kit docs folder too so nothing re-imports; do not keep `lock` prefs.
-3. The setup and wipe screens say plainly what is erased and what is not (companion apps' data).
-Stage 1 first (small); stage 2 with a migration for existing data and JVM/instrumented tests.
+Moved to [`tasks/wipe-2.md`](tasks/wipe-2.md) on 2026-12-05: the task file is the spec now.
 
 ## `nav-home-1`: an emergency-first Home, Settings behind a gear (owner 11-30) — DONE by Claude 12-01
 
@@ -703,62 +673,17 @@ And the test passed anyway: `RadioCardEvalTest` checks `wrong == 0` only in `cod
 
 ## `page-view-1`: open the original PDF page with the passage highlighted (library method P4, Claude 12-04)
 
-Library method, design 5: a result opens the **original page**, drawn by Android's `android.graphics.pdf.PdfRenderer`
-(no new dependency), with the passage's boxes highlighted **only if the file's SHA-256 matches the pack's**; otherwise
-the page opens with no highlight and says "This copy differs from the indexed one; highlight off". Today BASTION has
-no page view (it shows extracted text), so this is new.
-- Input: `PageTarget(path, sha256, page, boxes)`. `page` is the 1-based page of the file; each box is
-  `[page, l, t, r, b]` in PDF points with the origin at the **bottom left** (Docling's `BOTTOMLEFT`, which Lane B's
-  pack writer keeps). Convert with the page's height; a box may sit on the next page (a passage that runs over).
-- Hash off the main thread with progress and cancel; cache the verified hash by (path, size, modified time) so a
-  2,000-page PDF is hashed once, not on every open.
-- Render at screen density into a pooled bitmap; pinch zoom and pan; previous/next page; keep memory bounded (one
-  page plus neighbours; `PdfRenderer` allows one open page at a time). Show the printed page number when known.
-- Wire it from the Library reader for kit PDFs with a "Show original page" action (page from the passage's existing
-  page data if it has one; otherwise page 1). The search results are not changed in this task.
-- Tests: JVM test for the coordinate conversion (bottom-left points to top-left pixels, rotated pages too);
-  instrumented test that opens a 3-page fixture PDF, matches and mismatches the hash, and checks the highlight state.
-  `RetrievalEvalTest` 13/13 and `ZimRetrievalEvalTest` 14/14 unchanged. Report what was tested on the emulator.
-
+Moved to [`tasks/page-view-1.md`](tasks/page-view-1.md) on 2026-12-05: the task file is the spec now.
 
 ## `mesh-auth-1-fix`: four blocking bugs in `mesh-auth-1` (Claude review 12-04 23:00)
 
-Fix on your `chatgpt/mesh-auth-1` branch (rebase it on `origin/claude/hello-e9r4rq` first: `radio-wrong-s24-1` is merged).
-1. **A DM is not the public channel.** `MeshAuth` calls a message direct when the channel name is blank (right for
-   Meshtastic 2.8.5: a DM gets no conversation title), but `MeshAutoResponder` then drops it in `isPublicChannel`, whose
-   `PUBLIC_CHANNEL_NAMES` holds `""`, so `@` and `+` never run unless public answers are on. Classify first: a DM is
-   private; a broadcast keeps the private-channel-only default. JVM test: a DM from an approved sender through `offer()`
-   runs `@`.
-2. **Actions need the sender's node ID** (standard: Meshtastic proves the sender only for PKI DMs and signed packets,
-   meshtastic.org/docs/overview/encryption; a display name can be copied). Meshtastic 2.8.5 puts the sender's node ID on
-   each notification message's `Person` (`setKey(msg.node.user.id)`, `MeshNotificationManagerImpl.kt` ~line 1129; check
-   it in the 2.8.5 source and cite it). `@` and `+` run only in a DM whose `Person.key` is on the approved list; approving
-   a radio from the inbox stores its node ID with its name; existing name-only approvals keep `?` cards but get no actions
-   until approved again (say so on the Mesh screen); no key, no action, no reply. `?` keeps its current rule.
-3. **Exact match on callsign parts, not the whole string.** Meshtastic's TAK server names a unit "SHORT - Long Name"
-   ("SIMB - BASTION Sim B") while the notification sender is the long name, so the asker never resolves and distances
-   come from BASTION, not the asker. Match exactly (case-insensitive) against the whole callsign, the short name or the
-   long name; never a substring. Test with the simulator's names: `@SIMB`, `@BASTION Sim B`, and "from you" distances.
-4. **"Known: none." is false.** `Nav.answer` gets `listOfNotNull(to)`; pass the known units again (or drop the clause).
-5. **The pin half of `MeshAuthorizationTest` tests nothing**: `+Fixture 0,0` does not parse (`Pins.parse` needs 3-7
-   decimals). Use `+Fixture 44.14470,-114.91700` and reset/check the status on each iteration.
-6. With it: reserve the global cap per answer, not per packet; `navigationTarget(direct = false)` by default (fail
-   closed); update `assets/help/faq.md` and `docs/FAQ.md` (`FaqTest` keeps them identical) for the DM and node-ID rules.
-7. **Release logs name no radio** (follow-up to `log-privacy-1`, Claude 23:50): `MeshAutoResponder` logs `pin-saved sender=`, `nav-answered sender=`, `nav-route sender=`, `nav-nearest sender=` and `auto-answered sender=` at INFO in every build, which puts the user's contacts in the system log. Release builds log the event, counts and bytes only; names and node IDs only under `BuildConfig.DEBUG`, through one helper like `ai/SearchDiagnostics`. Extend `SearchLoggingGuardTest` to `mesh/MeshAutoResponder.kt`, and add `sender=` to the release-build leak pattern in `tools/phone-check.ps1` (its privacy check, with the mesh tag).
-Full JVM suite and lint; on the emulator with the simulated radios if notification access can be granted (if not, say so).
+Moved to [`tasks/mesh-auth-1-fix.md`](tasks/mesh-auth-1-fix.md) on 2026-12-05: the task file is the spec now.
 
 ## `radio-model-eval-1`: measure the radio fix in model mode (Claude review 12-04 23:00)
 
-`radio-wrong-s24-1`'s before/after table is code-only mode, which the change cannot affect. Run `RadioCardEvalTest`
-in model mode (not `codeOnly`) on the emulator on both corpora, at `f20addff` (before) and at the merged fix (after):
-right / menu / wrong / not covered for each; wrong must be 0 after. Add two JVM tests: two cards with equal evidence plus
-a model pick give a Menu; a pick of `animal-bite-first-aid` for the dog-bite question gives Found or a menu holding it.
-Freeze the card fixture the new test uses (copy the two cards into test resources) so a card edit cannot break it.
+Moved to [`tasks/radio-model-eval-1.md`](tasks/radio-model-eval-1.md) on 2026-12-05: the task file is the spec now.
 
 ## `ask-route-check-1`: the same wrong-card path in Ask (Claude review 12-04 23:00)
 
-`AskSession.kt` (~line 114) calls `CardRouter.route(model, ...)`, re-checked only by the body-text `subjectMatches`, the
-check that let the S24+ send `dangerous-animals-encounter` for a dog bite. Apply the same rule as the radio fix (the
-model's pick must pass `RadioCardFallback.supportsChoice`, or one shared function both use), failing closed to the
-menu. JVM test with the real cards (frozen fixture) for the dog-bite question; `CardEvalTest`/Ask measurements before
-and after, wrong cards 0.
+Moved to [`tasks/ask-route-check-1.md`](tasks/ask-route-check-1.md) on 2026-12-05: the task file is the spec now.
+
