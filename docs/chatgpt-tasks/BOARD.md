@@ -20,6 +20,7 @@ open tasks top to bottom; `checkin.py` prints the lane's list with live progress
 ## Lane B
 
 - Parked: [lib-overlap-5](tasks/lib-overlap-5.md)
+- Parked: [library-coverage-map-1](tasks/library-coverage-map-1.md)
 
 ## Lane C
 

@@ -312,3 +312,11 @@ recommendations, or do you want to pick item by item?" Owner: **"Yes"**.
   way ATAK reads them, in all five SDK bindings, with a redacted real ATAK 5.5.1.8 capture as the test fixture.
   Verified end to end on the emulator with simulated radios. Live once Meshtastic releases it.
 
+## Owner decisions, 2026-12-05
+
+- **Library goal: a seed of civilization** (`docs/library-goal.md`). The owner's spec (40 domains, technology levels
+  0-8) is the long-term goal of the library; "millions of topics" live in the library, not in cards. Built by reuse of
+  maintained collections, with three places (phone field subset, base-station archive, printed core for levels 0-3),
+  a technology tree linking topics to what they need, free-to-share licensing for the kit, and provenance tiers.
+  **Religion: history and reference only.** Nothing new enters the phone kit until the library rebuild finishes;
+  `library-coverage-map-1` (Lane B, Monday 12-07) measures what the kit already covers.
