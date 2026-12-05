@@ -196,6 +196,13 @@ fun AskScreen(
             }
         }
 
+        if (s.cardChoices.isNotEmpty()) {
+            item { Text("Not sure which card fits. These verified cards are close: tap the one that matches your question.", style = MaterialTheme.typography.labelLarge) }
+            items(s.cardChoices, key = { it.id }) { choice ->
+                OutlinedButton(onClick = { s.chooseCard(choice) }) { Text(choice.title) }
+            }
+        }
+
         if (s.answer.isNotEmpty() || s.answerError != null) {
             item { AnswerCard(s.answer, s.answerError, s.modelLabel, s.stats, s.check, s.generating, s.withheld, s.stage, s.card) }
             // A verified bleach answer comes with the calculator for other amounts of water.
