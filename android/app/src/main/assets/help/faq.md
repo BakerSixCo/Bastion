@@ -54,8 +54,8 @@ Only answers from approved cards (in their short radio form), fixed notices, nav
 ## Why do I press Send in the Meshtastic app?
 The Meshtastic app does not let other apps send for it. BASTION hands your text to Meshtastic, and you press Send there. A reply to a message in BASTION's inbox can go back through Meshtastic's own reply button. A USB radio that BASTION drives itself (the "pod") is being built.
 
-## What do "?" and "@" do at the start of a message?
-"?" asks BASTION's auto-answer for a card, and "@" asks where a unit is ("@base" is this phone). Anything else is chat and is never answered automatically. Auto-answer is off until you switch it on, and then answers only radios you approved.
+## What do "?", "@", and "+" do at the start of a message?
+"?" asks BASTION for a card. "@" asks where a unit is ("@base" is this phone), and "+" shares a map pin. Location requests and map pins require a direct message from a radio whose node ID you approved. Earlier name approvals still allow card questions. Ask the radio to send a direct message, then approve its node in the inbox. Auto-answer is off until you switch it on.
 
 ## Can BASTION tell me a message arrived?
 Not through the Meshtastic app: BASTION can only say it handed the message to Meshtastic, so check delivery in Meshtastic. With the USB pod, BASTION will say "delivered" only when the other radio confirms it; a channel message can only ever show "heard by the mesh".
@@ -89,7 +89,7 @@ In the Kiwix app, if it is installed. BASTION searches its own copies of the ref
 # Privacy and security
 
 ## Does BASTION track where I am?
-It uses GPS while running and keeps the latest position in memory only; it is not stored. Your position leaves the phone only in a message you send, or when auto-answer (off unless you switch it on) answers an approved radio's "@base" request.
+It uses GPS while running and keeps the latest position in memory only; it is not stored. Your position leaves the phone only in a message you send, or when auto-answer (off unless you switch it on) answers an "@base" direct message from a radio with an approved node ID.
 
 ## What does the wipe PIN erase?
 Typed on the lock screen, the wipe PIN erases BASTION's private data: messages, notes, your imported documents and their index, the casualty log, approved radios and settings. BASTION then opens as if the PIN were the normal one. It keeps the PINs, the AI model, and the maps, references and kit documents in BASTION's media folder. It does not erase other apps (Meshtastic, ATAK, Kiwix). A whole-phone wipe for dedicated phones is planned, not built.

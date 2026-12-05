@@ -140,6 +140,8 @@ class MeshInbox private constructor(app: Context) {
 class MeshInboxService : NotificationListenerService() {
     internal data class ReplyTarget(
         val key: String, val time: Long, val sender: String, val channel: String, val text: String,
+        val actionNodeId: String? = null,
+        val direct: Boolean = false,
     ) {
         fun matches(message: MeshMessage): Boolean =
             time == message.time && sender == message.sender && channel == message.channel && text == message.text
@@ -193,7 +195,9 @@ class MeshInboxService : NotificationListenerService() {
         return style.messages.mapNotNull { message ->
             val sender = message.person?.name?.toString()?.takeIf(String::isNotBlank) ?: return@mapNotNull null
             val text = message.text?.toString()?.takeIf(String::isNotBlank) ?: return@mapNotNull null
-            ReplyTarget(sbn.key, message.timestamp, sender, channel, text)
+            val direct = MeshAuth.directMessage(style.isGroupConversation, channel, senderNamed = true)
+            val node = MeshAuth.nodeId(message.person?.key).takeIf { direct }
+            ReplyTarget(sbn.key, message.timestamp, sender, channel, text, node, direct)
         }.distinct()
     }
 
@@ -244,7 +248,7 @@ class MeshInboxService : NotificationListenerService() {
             // Only brand-new messages can trigger an automatic answer (never a re-announced one).
             if (isNew && auto) {
                 val direct = MeshAuth.directMessage(style.isGroupConversation, channel, !m.person?.name.isNullOrBlank())
-                MeshAutoResponder.offer(this, MeshMessage(0, m.timestamp, sender, channel, text), reply, direct)
+                MeshAutoResponder.offer(this, MeshMessage(0, m.timestamp, sender, channel, text), reply, direct, m.person?.key)
             }
         }
     }

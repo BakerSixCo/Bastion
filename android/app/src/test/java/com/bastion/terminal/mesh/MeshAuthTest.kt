@@ -1,41 +1,63 @@
 package com.bastion.terminal.mesh
 
+import com.bastion.terminal.link.TakContact
+import com.bastion.terminal.nav.Nav
 import org.junit.Assert.*
 import org.junit.Test
 
 class MeshAuthTest {
-    @Test fun onlyNamedNonGroupPrivateConversationsCanRunActions() {
+    private val id = "!cc00000b"
+
+    @Test fun aDirectLocateOfferUsesTheApprovedNodeEvenWhenPublicRepliesAreOff() {
+        val locate = checkNotNull(MeshAutoResponder.commandIn("@SIMB"))
+        val result = MeshAuth.offer(locate, direct = true, publicChannel = true, rawId = id.uppercase(),
+            publicAllowed = { error("A DM must not consult the broadcast setting") },
+            approvedName = { error("An action must not use legacy name approval") },
+            approvedNode = { it == id })
+        assertEquals(MeshAuth.Offer.Allowed(id), result)
+    }
+
+    @Test fun channelAndMissingOrUnapprovedIdsCannotAuthorizeActions() {
         val locate = MeshAutoResponder.Command.Locate("base")
-        val pin = MeshAutoResponder.Command.AddPin("Fixture", 0.0, 0.0)
-        val ask = MeshAutoResponder.Command.Ask("fixture")
+        val pin = checkNotNull(MeshAutoResponder.commandIn("+Fixture 44.14470,-114.91700"))
+        for (action in listOf(locate, pin)) {
+            assertEquals(MeshAuth.Offer.ChannelAction, MeshAuth.offer(action, false, false, id, { true }, { true }, { true }))
+            assertEquals(MeshAuth.Offer.MissingNode, MeshAuth.offer(action, true, true, null, { true }, { true }, { true }))
+            assertEquals(MeshAuth.Offer.NeedsApproval(id, true), MeshAuth.offer(action, true, true, id, { true }, { true }, { false }))
+        }
+        val question = MeshAutoResponder.Command.Ask("fixture")
+        assertEquals(MeshAuth.Offer.Allowed(null), MeshAuth.offer(question, true, true, null, { false }, { true }, { false }))
+        assertEquals(MeshAuth.Offer.PublicBroadcast, MeshAuth.offer(question, false, true, id, { false }, { true }, { true }))
         assertFalse(MeshAuth.directMessage(groupConversation = true, channel = "", senderNamed = true))
         assertFalse(MeshAuth.directMessage(groupConversation = false, channel = "Team", senderNamed = true))
         assertFalse(MeshAuth.directMessage(groupConversation = false, channel = "", senderNamed = false))
-        val direct = MeshAuth.directMessage(groupConversation = false, channel = "", senderNamed = true)
-        assertTrue(MeshAuth.allows(locate, direct))
-        assertTrue(MeshAuth.allows(pin, direct))
-        assertFalse(MeshAuth.allows(locate, false))
-        assertFalse(MeshAuth.allows(pin, false))
-        assertTrue(MeshAuth.allows(ask, false))
-        assertNull(MeshAutoResponder.navigationTarget("where is base", emptyList(), direct = false))
+        assertNull(MeshAutoResponder.navigationTarget("where is base", emptyList()))
         assertEquals("base", MeshAutoResponder.navigationTarget("where is base", emptyList(), direct = true))
     }
 
-    @Test fun namesAreExactAndAmbiguousContactsHaveNoMatch() {
-        assertTrue(MeshAuth.sameName("Example", " eXAMPLE "))
-        assertFalse(MeshAuth.sameName("Example", "Example Two"))
-        assertFalse(MeshAuth.sameName("", ""))
-        assertEquals("Example", MeshAuth.exactContact("example", listOf("Example Two", "Example")) { it })
-        assertNull(MeshAuth.exactContact("example", listOf("Example", "EXAMPLE")) { it })
+    @Test fun simulatorNamesMatchExactPartsAndDistancesCanUseTheAsker() {
+        val a = TakContact("a", "SIMA - BASTION Sim A", "a-f-G-U-C", 44.15, -114.92, null, null, null, 10)
+        val b = TakContact("b", "SIMB - BASTION Sim B", "a-f-G-U-C", 44.144, -114.917, null, null, null, 10)
+        val contacts = listOf(a, b)
+        for (name in listOf("simb", "BASTION Sim B", b.callsign)) {
+            assertEquals(b, MeshAuth.exactContact(name, contacts) { it.callsign })
+        }
+        assertNull(MeshAuth.exactContact("Sim B", contacts) { it.callsign })
+        assertNull(MeshAuth.exactContact("Example", listOf("Example", "EXAMPLE")) { it })
+        val asker = checkNotNull(MeshAuth.exactContact("BASTION Sim B", contacts) { it.callsign })
+        assertTrue(Nav.answer(a.callsign, contacts, Nav.Fix(asker.lat, asker.lon), "you", 10).contains("from you"))
     }
 
-    @Test fun everyPacketSharesTheRollingWindow() {
+    @Test fun allPartsOfAnAnswerShareOneRollingWindowReservation() {
         val cap = AutomaticTransmitBudget()
-        repeat(6) { assertTrue(cap.reserve(100L + it)) }
-        assertFalse(cap.reserve(599_999L))
-        assertFalse(cap.reserve(600_099L))
-        assertTrue(cap.reserve(600_100L))
-        assertFalse(cap.reserve(600_100L))
-        assertTrue(cap.reserve(600_101L))
+        repeat(6) {
+            val answer = AutomaticTransmitBudget.Answer()
+            assertTrue(cap.reserve(answer, 100L + it))
+            assertTrue(cap.reserve(answer, 100L + it))
+        }
+        assertFalse(cap.reserve(AutomaticTransmitBudget.Answer(), 600_099L))
+        assertTrue(cap.reserve(AutomaticTransmitBudget.Answer(), 600_100L))
+        assertFalse(cap.reserve(AutomaticTransmitBudget.Answer(), 600_100L))
+        assertTrue(cap.reserve(AutomaticTransmitBudget.Answer(), 600_101L))
     }
 }
