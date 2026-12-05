@@ -1,8 +1,7 @@
 ---
 id: currency-eval-1-fix-2
 lane: D
-status: fix
-order: 1
+status: done
 branch: chatgpt/currency-eval-1
 updated: 2026-12-05 07:54
 ---
