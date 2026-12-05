@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+from calendar import monthrange
 from collections import Counter, defaultdict
 from datetime import date
 import hashlib
@@ -33,20 +34,7 @@ MIN_TERMS = 2
 LEXICAL_CANDIDATES = 64
 
 # Verified against these bytes. This is comparison metadata, not a register edit.
-CONTENT_DATES = {
-    "fcaae4b38efbfa9393f32049aaa050914f190e9af7d9abad61c2631166bc26cc": {
-        "file": "Geology (2013).pdf",
-        "date": "1971-07-08",
-        "pages": [1],
-        "evidence": "This special conversion does not integrate any changes in Army doctrine since 8 July 1971",
-    },
-    "b0a0ed8a9bb0c2abc2210b383c171fc9ce3591232e7fd0077861c7c462b744d1": {
-        "file": "Facility Sanitation Controls and Inspections (2019).pdf",
-        "date": "2019-03-01",
-        "pages": [1, 3],
-        "evidence": "Updated language in accordance with Executive Order 14168, dated 27 February 2025.",
-    },
-}
+CONTENT_DATES = json.loads(Path(__file__).with_name("overlap-content-dates.json").read_text(encoding="utf-8"))
 
 
 def json_digest(value):
@@ -222,23 +210,72 @@ def issuer_index(path):
     return index
 
 
+MONTHS = ("jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec")
+MONTH_DATE = re.compile(
+    r"\b(?:(\d{1,2})\s+)?"
+    r"(Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|"
+    r"Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\.?"
+    r"(?:\s+(\d{1,2}),?)?\s+(\d{4})\b", re.I,
+)
+ISO_DATE = re.compile(r"(\d{4})(?:-(\d{2})(?:-(\d{2}))?)?")
+
+
+def date_bounds(year, month=None, day=None):
+    """Preserve the source's precision instead of filling in its missing digits."""
+    try:
+        year = int(year)
+        if month is None:
+            return date(year, 1, 1), date(year, 12, 31)
+        month = int(month)
+        if day is None:
+            return date(year, month, 1), date(year, month, monthrange(year, month)[1])
+        value = date(year, month, int(day))
+        return value, value
+    except ValueError:
+        return None
+
+
+def printed_interval(entry):
+    text = entry.get("editionPrinted", {}).get("text", "")
+    text = re.sub(r"[‐‑‒–—]", "-", text)
+    # CFR edition headers use US month-day-year order, with a two-digit year in this register.
+    match = re.fullmatch(r"(\d{1,2})-(\d{1,2})-(\d{2})\s+Edition", text, re.I)
+    registered = ISO_DATE.fullmatch(entry.get("edition") or "")
+    if match and registered and re.match(r"\d+ CFR\b", Path(entry.get("file", "")).name):
+        month, day, short_year = match.groups()
+        reference_year = int(registered[1])
+        offset = (int(short_year) - reference_year + 50) % 100 - 50
+        return date_bounds(reference_year + offset, month, day) if offset != -50 else None
+
+    years = set(re.findall(r"\b(?:18|19|20)\d{2}\b", text))
+    if len(years) != 1:
+        return None
+    year, = years
+    intervals = set()
+    for leading, month, trailing, found_year in MONTH_DATE.findall(text):
+        if found_year != year:
+            continue
+        if leading and trailing:
+            return None
+        intervals.add(date_bounds(found_year, MONTHS.index(month[:3].lower()) + 1,
+                                  leading or trailing or None))
+    for match in re.finditer(r"\b(\d{4})-(\d{2})(?:-(\d{2}))?\b", text):
+        if match[1] == year:
+            intervals.add(date_bounds(*match.groups()))
+    if intervals:
+        return next(iter(intervals)) if len(intervals) == 1 else None
+    return date_bounds(year)
+
+
 def edition_interval(entry):
     verified = CONTENT_DATES.get(entry.get("sha256"))
     if verified:
         content_date = date.fromisoformat(verified["date"])
         return content_date, content_date
-    raw = entry.get("edition", "")
     if "edition-printed-differs" in entry.get("flags", []):
-        return None
-    if not raw:
-        return None
-    if re.fullmatch(r"\d{4}", raw):
-        return date(int(raw),1,1), date(int(raw),12,31)
-    if re.fullmatch(r"\d{4}-\d{2}-\d{2}", raw):
-        value = date.fromisoformat(raw)
-        return value,value
-    return None
-
+        return printed_interval(entry)
+    match = ISO_DATE.fullmatch((entry.get("edition") or "").strip())
+    return date_bounds(*match.groups()) if match else None
 
 def is_review_due(interval, today):
     if interval is None:
@@ -549,11 +586,23 @@ def register_audit(args):
             "recorded_scope":nominations(by_scope), "audience_only_projection":nominations(by_audience),
         }
 
+    medical_entries = {entry["sha256"]: entry for rows in areas.values() for entry, _ in rows}
+    date_counts = dict.fromkeys(("missing_or_unparseable", "older_than_five_years", "within_review_window"), 0)
+    for entry in medical_entries.values():
+        interval = edition_interval(entry)
+        if interval is None:
+            date_counts["missing_or_unparseable"] += 1
+        elif is_review_due(interval, args.as_of):
+            date_counts["older_than_five_years"] += 1
+        else:
+            date_counts["within_review_window"] += 1
+
     refs, absent, ambiguous = referenced_sources(args.cards,cases,register)
     payload = {
         "as_of":args.as_of.isoformat(),"phone_pdfs":len(planned),"matched_by_part":dict(matched),
         "inputs":{field:json_digest(read_json(getattr(args,field))) for field in ("plan","register","cases")},
         "unregistered_pdfs":missed,"medical":results,"conflict_references":refs,
+        "medical_date_counts": date_counts,
         "verified_content_dates": {digest: item for digest, item in CONTENT_DATES.items()
                                    if digest in register},
         "missing_conflict_references":absent,"ambiguous_conflict_references":ambiguous,
