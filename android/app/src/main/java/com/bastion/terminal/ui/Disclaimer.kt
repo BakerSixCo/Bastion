@@ -1,5 +1,6 @@
 package com.bastion.terminal.ui
 
+import android.annotation.SuppressLint
 import android.content.Context
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.layout.*
@@ -33,6 +34,8 @@ internal object Disclaimer {
     )
     fun hash(text: String) = MessageDigest.getInstance("SHA-256")
         .digest(text.toByteArray(Charsets.UTF_8)).joinToString("") { "%02x".format(it) }
+    // The KTX edit(commit = true) {} drops commit()'s result; consent is recorded only if the write succeeded.
+    @SuppressLint("UseKtx")
     fun accept(context: Context): Boolean {
         val info = context.packageManager.getPackageInfo(context.packageName, 0)
         val text = context.getString(R.string.disclaimer_short) + "\n\n" + context.getString(R.string.disclaimer_terms)

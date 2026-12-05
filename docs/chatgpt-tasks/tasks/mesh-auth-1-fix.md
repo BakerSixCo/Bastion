@@ -1,8 +1,7 @@
 ---
 id: mesh-auth-1-fix
 lane: A
-status: fix
-order: 1
+status: done
 branch: chatgpt/mesh-auth-1
 updated: 2026-12-04 23:50
 ---
