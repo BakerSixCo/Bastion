@@ -3,7 +3,7 @@
 import unittest
 
 from check_currency_quotes import banned_terms, normalize_quote, similar_prompts
-from currency_bm25 import scores
+from currency_bm25 import evaluate_year, scores
 
 
 class CurrencyChecksTest(unittest.TestCase):
@@ -32,6 +32,14 @@ class CurrencyChecksTest(unittest.TestCase):
     def test_bm25_can_choose_a_lexically_closer_older_source(self):
         result = scores("warm salt solution", ["administer oral fluids", "offer warm salt solution"])
         self.assertGreater(result[1], result[0])
+
+
+    def test_edition_baseline_distinguishes_later_sources_and_ties(self):
+        row = {"expected": {"sources": [{"edition_year": 2021}]},
+               "must_not_rank_above": [{"edition_year": 2026}]}
+        self.assertEqual(list(evaluate_year([row])), [(False, True)])
+        row["expected"]["sources"][0]["edition_year"] = 2026
+        self.assertEqual(list(evaluate_year([row])), [(False, False)])
 
 
 if __name__ == "__main__":

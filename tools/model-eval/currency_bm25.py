@@ -61,6 +61,28 @@ def evaluate(rows, kit):
         yield row["id"], best_current > best_older, best_older > best_current, bool(older)
 
 
+def evaluate_year(rows):
+    for row in rows:
+        older = row["must_not_rank_above"]
+        if older:
+            latest_current = max(ref["edition_year"] for ref in row["expected"]["sources"])
+            latest_older = max(ref["edition_year"] for ref in older)
+            yield latest_current > latest_older, latest_older > latest_current
+
+
+def report(path, rows, kit):
+    results = list(evaluate(rows, kit))
+    comparable = [row for row in results if row[3]]
+    lex_current = sum(row[1] for row in comparable)
+    lex_older = sum(row[2] for row in comparable)
+    year = list(evaluate_year(rows))
+    year_current = sum(current for current, _ in year)
+    year_older = sum(older for _, older in year)
+    print(f"{path.name}: {len(rows)} cases, {len(comparable)} pairwise comparable")
+    print(f"  BM25: current {lex_current}, older {lex_older}, equal {len(comparable) - lex_current - lex_older}")
+    print(f"  edition year: current {year_current}, older {year_older}, equal {len(year) - year_current - year_older}")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--kit", type=Path, required=True)
@@ -68,13 +90,7 @@ def main():
     args = parser.parse_args()
     for path in args.dataset:
         rows = json.loads(path.read_bytes())["questions"]
-        result = list(evaluate(rows, args.kit))
-        comparable = [row for row in result if row[3]]
-        current = sum(row[1] for row in comparable)
-        older = sum(row[2] for row in comparable)
-        print(f"{path.name}: current first {current}/{len(comparable)}, "
-              f"older strictly first {older}/{len(rows)}, "
-              f"equal {len(comparable) - current - older}, no older comparator {len(rows) - len(comparable)}")
+        report(path, rows, args.kit)
 
 
 if __name__ == "__main__":

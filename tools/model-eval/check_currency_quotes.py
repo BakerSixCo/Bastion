@@ -84,6 +84,9 @@ def check(tuning, holdout, kit, holdout_hash):
            for a in batches[0]["questions"] for b in batches[1]["questions"]):
         raise ValueError("Near-duplicate questions appear across splits")
 
+    if any(not row["must_not_rank_above"] for row in batches[1]["questions"]):
+        raise ValueError("A holdout question has no older comparator")
+
     ids = set()
     digests = {}
     text_cache = {}
@@ -117,6 +120,9 @@ def check(tuning, holdout, kit, holdout_hash):
                 if outcome["lower_rank_sources_require_banner"] is not bool(lower):
                     raise ValueError(f"{identifier}: lower-ranked sources require the older guidance banner")
                 for source in [*gold, *lower]:
+                    year = source["edition_year"]
+                    if type(year) is not int or not 1800 <= year <= 2100:
+                        raise ValueError(f"{identifier}: invalid edition year")
                     document = (kit / source["document"]).resolve()
                     if not document.is_relative_to(kit):
                         raise ValueError(f"{identifier}: source is outside the kit")
