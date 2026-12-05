@@ -134,9 +134,13 @@ class RegisterTests(unittest.TestCase):
                 self.assertEqual(edition_interval(entry)[0],date(2025,1,1))
 
     def test_verified_wrong_edition_and_substantive_revision_are_digest_bound(self):
+        # Wood-Frame House Construction: the file is the 1955 handbook, and the printed-date rule already gives
+        # 1955-02 for these bytes, so it needs no record (Claude review 12-05: a null record wiped a verified date).
+        self.assertFalse(any(e["file"].startswith("Wood-Frame") for e in CONTENT_DATES.values()))
+        wood = {"file": "Wood-Frame House Construction (1989).pdf", "edition": "1989",
+                "flags": ["edition-printed-differs"], "editionPrinted": {"text": "February 1955"}}
+        self.assertEqual(edition_interval(wood), (date(1955, 2, 1), date(1955, 2, 28)))
         examples = {
-            "Wood-Frame House Construction (1989).pdf": (None, (date(1955, 2, 1), date(1955, 2, 28)),
-                                                        "February 1955"),
             "Rocks and Minerals of Pennsylvania (2023).pdf": ((date(2013, 4, 1), date(2013, 4, 30)),
                                                             (date(2004, 5, 1), date(2004, 5, 31)),
                                                             "Fourth Edition, May 2004"),

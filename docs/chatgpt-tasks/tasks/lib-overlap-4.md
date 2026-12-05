@@ -1,8 +1,7 @@
 ---
 id: lib-overlap-4
 lane: B
-status: ready
-order: 1
+status: done
 branch: chatgpt/lib-overlap-4
 updated: 2026-12-05 07:40
 ---

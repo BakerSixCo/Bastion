@@ -1,6 +1,6 @@
 # Library overlap review 4
 
-The edition comparison now rejects review, effective or operation dates, and unchanged printings. A single volume's date cannot stand for a multi-volume entry with a conflicting printed date. The SHA-256 evidence records identify the wrong Wood-Frame edition and the substantive Rocks and Minerals revision. Missing evidence, including a null `editionPrinted`, leaves the edition undated. The source register stays intact.
+The edition comparison now rejects review, effective or operation dates, and unchanged printings. A single volume's date cannot stand for a multi-volume entry with a conflicting printed date. The SHA-256 evidence record identifies the substantive Rocks and Minerals revision (Claude 12-05: the Wood-Frame record, which set the date to null, was removed; the printed-date rule gives the file's real date, 1955-02). Missing evidence, including a null `editionPrinted`, leaves the edition undated. The source register stays intact.
 
 The five-year window starts from the earliest day an edition could have been issued. On 2026-12-05, `2021`, `2021-12` and `2021-12-04` are due. `2021-12-05` is still within the window.
 
@@ -10,7 +10,7 @@ I checked all 75 `edition-printed-differs` entries for an absolute difference of
 
 | Source | Registered → previous parser | Printed evidence and disposition |
 |---|---|---|
-| Wood-Frame House Construction | 1989 → 1955-02 | P. 2, “Agriculture Handbook No. 73, February 1955.” The title page credits L. O. Anderson and O. C. Heyer. This PDF is the 1955 handbook, a different edition from the 1989 catalog entry. The 1989 edition remains unverified and the row is undated for comparison. |
+| Wood-Frame House Construction | 1989 → 1955-02 | P. 2, “Agriculture Handbook No. 73, February 1955.” The title page credits L. O. Anderson and O. C. Heyer. This PDF is the 1955 handbook, a different edition from the 1989 catalog entry. The 1989 edition remains unverified; the file is dated 1955-02 for comparison (Claude 12-05: a null record had wiped this date). |
 | Defra goat welfare code | 2023 → 1989-09-01 | P. 2, “The Code came into operation on 1 September 1989.” This dates operation. The PDF supplied no issue or revision date I could verify. Undated. |
 | The Container Tree Nursery Manual, volumes 1–7 | 1989 → 2010-03 | Pp. 1 and 3 say “Volume Seven.” “March 2010” on p. 3 belongs to that volume. The phone plan points to this one PDF under the set title. The set has no comparison date. |
 | Wild Side of the Menu No. 2 | 2003 → 2022-08 | P. 1, “FN125 (Reviewed Aug. 2022).” This dates review. The PDF supplied no issue or revision date I could verify. Undated. |
