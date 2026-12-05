@@ -1,10 +1,9 @@
 ---
 id: ask-route-check-1
 lane: A
-status: ready
-order: 3
+status: done
 branch: chatgpt/ask-route-check-1
-updated: 2026-12-04 23:00
+updated: 2026-12-05 14:02
 ---
 
 # ask-route-check-1: the same wrong-card path in Ask (Claude review 12-04 23:00)

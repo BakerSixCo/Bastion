@@ -1,10 +1,9 @@
 ---
 id: currency-eval-1-fix-4
 lane: D
-status: fix
-order: 1
+status: done
 branch: chatgpt/currency-eval-1
-updated: 2026-12-05 13:42
+updated: 2026-12-05 14:02
 ---
 
 # currency-eval-1-fix-4: a year-only baseline, a bigger holdout, a report that shows no holdout content (Claude's fourth review, 12-05)
