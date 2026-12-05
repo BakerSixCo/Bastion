@@ -28,8 +28,8 @@ open tasks top to bottom; `checkin.py` prints the lane's list with live progress
 
 | # | Task | Status | Branch |
 |---|---|---|---|
-| 1 | [lib-headings-2-fix: the fixes from Claude's review (12-04 23:20)](tasks/lib-headings-2-fix.md) | fix | `chatgpt/lib-headings-2` |
-| 2 | [lib-headings-3: fix the largest heading miss (Claude 12-05, after `lib-headings-2-fix`)](tasks/lib-headings-3.md) | ready | `chatgpt/lib-headings-3` |
+| 1 | [lib-headings-3-fix: the fixes from Claude's review of `lib-headings-3` (12-05)](tasks/lib-headings-3-fix.md) | fix | `chatgpt/lib-headings-3` |
+| 2 | [lib-headings-4: wrong ancestors and false headings (Claude 12-05, after `lib-headings-3-fix`)](tasks/lib-headings-4.md) | ready | `chatgpt/lib-headings-4` |
 
 - Parked: [redbook-extract-1](tasks/redbook-extract-1.md)
 
@@ -42,4 +42,4 @@ open tasks top to bottom; `checkin.py` prints the lane's list with live progress
 - Blocked: [checklist-v2-1](tasks/checklist-v2-1.md): needs the GPU queue (paused) for the v2 calibration; the draft is committed
 - Blocked: [lib-medical-labels-1](tasks/lib-medical-labels-1.md): needs converted sections and overlap labels on them (the Docling run, about 56 h left)
 
-Done: 1 task file (status `done`).
+Done: 3 task files (status `done`).

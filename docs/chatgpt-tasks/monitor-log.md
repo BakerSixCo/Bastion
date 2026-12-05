@@ -225,3 +225,4 @@ Newest first. Three lines per cycle: health, actions, needs owner.
 - Lanes restarted by the owner; commits 06:49-07:08 from all four. Lane tasks moved to one file per task (`tasks/`, generated `BOARD.md`, `checkin.py` prints each lane's NEXT; owner asked for it), pushed d4046eeb.
 - Blessed B lib-overlap-3 (8ce8e2a4; independent review reproduced every count). B gets lib-overlap-4 (printed dates that are not edition dates; review window fails closed).
 - Reviews running: A mesh-auth-1-fix, C lib-headings-2-fix + lib-headings-3, D currency-eval-1-fix.
+- 08:00 Blessed C lib-headings-2 + fix (2ee05fcc; review reproduced every class count). lib-headings-3 back as lib-headings-3-fix (Docling level use, untested offset, uncommitted diagnosis script, 2c number clause); then lib-headings-4 (ancestors 58/156, false headings). Tuning 23/156 exact.

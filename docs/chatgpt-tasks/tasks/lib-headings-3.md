@@ -1,8 +1,7 @@
 ---
 id: lib-headings-3
 lane: C
-status: ready
-order: 2
+status: done
 branch: chatgpt/lib-headings-3
 updated: 2026-12-05 06:45
 base: chatgpt/lib-headings-2
