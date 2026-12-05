@@ -1,8 +1,7 @@
 ---
 id: radio-model-eval-1
 lane: A
-status: ready
-order: 2
+status: done
 branch: chatgpt/radio-model-eval-1
 updated: 2026-12-04 23:00
 ---

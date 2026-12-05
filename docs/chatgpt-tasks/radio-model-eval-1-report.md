@@ -16,3 +16,12 @@ The JVM regressions freeze the two source cards in test resources. They require 
 All four instrumentation invocations passed. The harness reported LiteRT-LM 0.19.1 on CPU for all four. The reviewed build produced zero wrong cards across 150 cases, matching the baseline on this emulator. The tuning totals show three fewer direct answers and three more menus containing the expected card. The holdout totals show the same shift for two cases. No runtime matcher code was changed in this task. Both prior emulator APKs were restored with the app data in place.
 
 The targeted JVM suite passed 20/20.
+
+## Fixture hashes (added by Claude at review, 12-05; SHA-256 of the committed blobs, LF line endings: a Windows checkout with autocrlf hashes differently)
+
+- `animal-bite-first-aid.json` SHA-256 `1a8f85e393fa65f54f5b64d981a2a790d19c948d1036da2e89afec0b099ad16a`
+- `dangerous-animals-encounter.json` SHA-256 `a50b7f96dbf40cd09d2fe8a1aac9bd866d18c21eb3d5aef76a193ee027127e3a`
+
+Device numbers above are from the emulator (emulator-5554, Gemma 4 E2B, LiteRT-LM CPU) with no saved log; future
+reports paste the `RadioEval SUMMARY` lines and the APK SHA-256. The emulator run had 0 wrong cards before the fix
+too, so the S24+ wrong pick is not reproduced here: that needs the S24+ real-model replay.
