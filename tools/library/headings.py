@@ -17,7 +17,7 @@ NUMBERED = (
     (r"^(?:chapter|appendix|module|part)\s+(?:[a-z]|\d+|[ivxlcdm]+)\b", 1),
     (r"^[IVXLCDM]+\.\s+\S", 1),
     (r"^section\s+(?:[ivxlcdm]+|\d+)\b", 2),
-    (r"^\d+[-â€“â€”]\d+\.\s+\S", 3),
+    (r"^\d+[-–—]\d+\.\s+\S", 3),
     (r"^[a-z]\.\s+\S", 4),
 )
 BARE = re.compile(r"^(?:chapter|appendix|module|part)\s+(?:[a-z]|\d+|[ivxlcdm]+)\.?$", re.I)

@@ -105,13 +105,14 @@ def classify(wanted, candidates):
     if len(paths) != 1:
         return "2d ambiguous paths"
     observed = next(iter(paths))
-    if len(expected) == len(observed) and tuple(map(spelling, expected)) == tuple(map(spelling, observed)):
+    same_words = scoring.tokens(" ".join(expected)) == scoring.tokens(" ".join(observed))
+    if same_words or "".join(map(spelling, expected)) == "".join(map(spelling, observed)):
         return "2c spelling"
     if len(expected) != len(observed):
-        if expected and observed and spelling(expected[-1]) == spelling(observed[-1]):
-            return "2b ancestor"
-        return "2a depth"
-    if expected and spelling(expected[-1]) == spelling(observed[-1]):
+        shorter, longer = sorted((expected, observed), key=len)
+        if shorter == longer[:len(shorter)]:
+            return "2a depth"
+    if expected and observed and spelling(expected[-1]) == spelling(observed[-1]):
         return "2b ancestor"
     return "2d heading"
 
@@ -139,6 +140,8 @@ def audit(pages, sections, match):
                 matched = [row for row in rows if match(passage["anchor"], row["text"])]
             paths = [row["path"] for row in matched]
             issue = classify(passage["path"], paths)
+            if issue == "1 unaligned" and passage["kind"] == "table" and not tables:
+                issue = "1 unaligned table (no table record)"
             counts[issue] += 1
             if issue != "exact":
                 misses[issue].append({"doc": page["doc"], "page": page["page"], "kind": passage["kind"],
