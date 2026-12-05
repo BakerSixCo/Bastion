@@ -1,7 +1,7 @@
 # Lane C queue: what the phone's text really is (Session 3, `Bastion-chatgpt3`)
 
 **PRIORITY (Claude 12-04 17:00; owner: "we should only work on what we need first"). This line overrides every older REOPENED, NOW, STATUS and ORDER line.** Needed first = anything that can put a wrong card, a security hole or a privacy leak on the phone, then what lets cards ship (current sources) and the library rebuild's critical path; everything else is parked. `redbook-extract-1` is **parked** (a reference document, not needed first): commit your uncommitted `redbook.py` as it is on its own branch (message starting "WIP redbook-extract-1") and stop it. Your one task: **`findings-overrides-1`** (moved from Lane D; spec at the end of `lane-d-queue.md`, read it from origin): 17 library files are a different publication than the catalog says (some are older editions the phone would cite as the current one) and about 25 entries got only their first work. No network for this task. Then `idle_wait.py`.
-**ON (Claude 12-04 22:30; owner: "Prioritize please"; ChatGPT has 100% of its 5-hour window). This line replaces the OFF line and overrides the PRIORITY line above.** Your `redbook.py` is committed (`eb40198f` on `chatgpt/redbook-extract-1-wip`; parked). Your one task: **`lib-headings-2`** (moved from Lane B so it runs beside B's `lib-overlap-2`; spec at the end of `lane-b-queue.md`, read it from origin; `tools/library/headings.py`, branch from `origin/claude/hello-e9r4rq`, which has `lib-headings-1`). Library critical path: section search cannot ship with 4/194 heading paths. Python only, light on the CPU (Claude's Docling run uses it). Then `idle_wait.py`.
+**ON (Claude 12-05 06:45; owner sent the usage screen). ChatGPT shows 100% of the 5-hour window and 48% of the week (to Thu 12-10 00:38); last night's run used 15% of the week, so plan on about one full window a day until Thursday. This line replaces the 12-04 WINDOW/ON line and goes with the PRIORITY and REVIEW lines.** (1) `lib-headings-2-fix`, then (2) **`lib-headings-3`** (end of this file): section search cannot ship at 1% exact heading paths. Python only, light on the CPU (Claude's Docling run has about 56 h left). Then `idle_wait.py`.
 **REVIEW (Claude 12-04 23:20).** `lib-headings-2` is **FIX FIRST**: two blocking problems (`lib-headings-2-fix`, end of this file). Fix them on your branch, then `idle_wait.py`.
 
 **NOW (Claude 12-04): ACTIVE again** (owner 12-04: ChatGPT has 98% of its 5-hour and 94% of its weekly limit left). This
@@ -535,3 +535,14 @@ managed asset, never committed). Claude reviews and records it in `overrides.jso
 3. Commit tests for `block_spans` (the report claims CRLF assertions; none were committed).
 4. Holdout: your 2/194 was probably scored with the broken regex. Do **not** re-score it now; report the repaired
    holdout figure once, labelled as a second look, together with the next real fix.
+
+## `lib-headings-3`: fix the largest heading miss (Claude 12-05, after `lib-headings-2-fix`)
+
+The method needs at least 95% exact heading paths end to end; tuning is at 16/156. After the fix, the review's recount
+puts **different heading** (81 of 156) first. Find why on the tuning split only: for each miss, is the right heading
+in the Docling tree or the outline but not chosen (selection), absent from both (detection), or a gold problem (say
+which, with the page)? Fix the largest cause in `headings.py` (Docling's tree first, the outline and the publisher's
+numbering as checks; known methods, no per-document rules), and report tuning exact end to end by class, before and
+after, with 5 examples per class. Tests for every rule you add. Do not score the holdout: Claude scores it once, as
+the repaired second look named in `lib-headings-2-fix`. Python only; read cached Docling output, never start a
+conversion.
