@@ -138,11 +138,17 @@ class MeshAutoResponderTest {
 
     @Test
     fun modelCanPickAShortlistedCardButItsTextNeverReachesTheReply() = runBlocking {
-        val other = card.copy(id = "other-fake", title = "Classroom glyphs")
+        val bodyOnly = card.copy(asks = listOf("what are practice glyphs"), answer = card.answer + "Sort the practice glyphs.")
+        val other = card.copy(id = "other-fake", title = "Classroom glyphs", asks = listOf("sort the classroom practice glyphs"))
         val unrelated = card.copy(id = "fake-moons", title = "Paper moons", asks = listOf("count the pretend moons"))
-        val cards = listOf(card, other, unrelated)
-        val picker = Picker("""{"choice":2}""")
-        val parts = MeshAutoResponder.answerFor("sort practice glyphs", cards) { picker }
+        val cards = listOf(bodyOnly, other, unrelated)
+        val question = "sort practice glyphs"
+        val shortlist = com.bastion.terminal.ai.CardRouter.candidates(question, cards)
+            .filter { com.bastion.terminal.ai.CardRouter.subjectMatches(question, it) }
+        assertEquals(2, shortlist.size)
+        val modelOptions = com.bastion.terminal.ai.CardRouter.candidates(question, shortlist)
+        val picker = Picker("""{"choice":${modelOptions.indexOf(other) + 1}}""")
+        val parts = MeshAutoResponder.answerFor(question, cards) { picker }
         assertEquals(listOf("BASTION: Classroom glyphs 1. $first 2. $warning"), parts)
         assertTrue(picker.prompt.contains("Practice glyphs") && picker.prompt.contains("Classroom glyphs"))
         assertFalse(picker.prompt.contains("Paper moons"))
@@ -210,6 +216,28 @@ class MeshAutoResponderTest {
         val tooLong = "🚀".repeat(60)
         val unbreakable = card.copy(answer = listOf(tooLong), radio = listOf(tooLong))
         assertEquals(listOf(unavailable), MeshAutoResponder.answerFor(question, listOf(unbreakable)))
+    }
+
+    @Test
+    fun modelCannotTurnAnEncounterCardReferenceIntoBiteTreatment() = runBlocking<Unit> {
+        val repo = generateSequence(java.io.File(".").canonicalFile) { it.parentFile }
+            .first { java.io.File(it, "tools/knowledge/cards").isDirectory }
+        val ids = listOf("animal-bite-first-aid", "dangerous-animals-encounter")
+        val fixtures = ids.joinToString(",") { java.io.File(repo, "tools/knowledge/cards/$it.json").readText() }
+        val cards = com.bastion.terminal.ai.CardStore.parse("""{"cards":[$fixtures]}""")
+        val encounter = cards.single { it.id == ids[1] }
+        val question = "stray dog bite broke skin do we need rabies shots"
+        val shortlist = com.bastion.terminal.ai.CardRouter.candidates(question, cards)
+            .filter { com.bastion.terminal.ai.CardRouter.subjectMatches(question, it) }
+        assertEquals(2, shortlist.size)
+        val options = com.bastion.terminal.ai.CardRouter.candidates(question, shortlist)
+        val choice = options.indexOf(encounter) + 1
+        assertTrue(choice > 0)
+        assertFalse(RadioCardFallback.supportsChoice(question, encounter, cards))
+        val picker = Picker("""{"choice":$choice}""")
+        val result = MeshAutoResponder.matchCard(question, cards) { picker }
+        assertTrue(picker.prompt.isNotEmpty())
+        assertTrue("A rejected model pick must return a menu or abstain", result !is CardMatch.Found)
     }
 
     private class Picker(private val reply: String?) : LocalModel {

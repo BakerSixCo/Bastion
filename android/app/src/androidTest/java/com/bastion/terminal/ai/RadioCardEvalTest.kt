@@ -89,7 +89,8 @@ class RadioCardEvalTest {
                 "menu-on-none=$menuOnNone not-covered=$notCovered model=${model?.label} model-requests=$modelRequests",
         )
         check(noneCases >= minimumNone) { "$filename needs at least $minimumNone unmatched cases" }
-        if (codeOnly) check(wrong == 0) { "$filename: $wrong wrong code-only matches" }
+        check(wrong == 0) { "$filename: $wrong wrong matches in $mode mode" }
+        check(codeOnly || modelRequests == 0 || model != null) { "$filename: the local model did not load" }
         check(modelRequests == 0 || model != null) { "The local model did not load: ${ai?.state?.value}" }
     }
 
