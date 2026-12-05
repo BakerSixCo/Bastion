@@ -289,9 +289,11 @@ object MeshAutoResponder {
         if (options.isEmpty()) return CardMatch.NotCovered
         val picked = try {
             model()?.let { local ->
-                if (fallback == null) CardRouter.route(local, question, options, requireChoiceObject = true)
-                else CardRouter.pick(local, question, options, requireChoiceObject = true)
-                    ?.takeIf { RadioCardFallback.supportsChoice(question, it, pool) }
+                // Radio evidence is the title and listed questions. Body text and source quotes
+                // can cross-reference a different card and must not authorize a radio answer.
+                val choice = if (fallback == null) CardRouter.route(local, question, options, requireChoiceObject = true)
+                    else CardRouter.pick(local, question, options, requireChoiceObject = true)
+                choice?.takeIf { RadioCardFallback.supportsChoice(question, it, pool) }
             }
         } catch (cancelled: CancellationException) {
             throw cancelled
