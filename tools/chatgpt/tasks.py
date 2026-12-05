@@ -14,8 +14,10 @@ A task is `docs/chatgpt-tasks/tasks/<id>.md`: a small front matter block, then t
     # mesh-auth-1-fix: ...
 
 Claude owns these files (status, order, spec); lanes only read them. Live progress is not stored: it is read from the
-lane's branch. A branch whose newest commit is newer than `updated` and is not WIP is "committed, waiting for
-review"; a lane skips it and takes the next task. `docs/chatgpt-tasks/BOARD.md` is generated from the task files.
+lane's branch. A branch whose newest commit is newer than `updated`, is not WIP, and holds the task's report
+(`docs/chatgpt-tasks/<id>-report.md`, committed last) is "committed, waiting for review"; a lane skips it and takes
+the next task. A newer commit without the report is still in progress (12-05: a required early commit, a seed
+committed before a draw, made a lane think its task was done). `docs/chatgpt-tasks/BOARD.md` is generated from the task files.
 
     python -I tools/chatgpt/tasks.py board            # rewrite BOARD.md from the task files (Claude)
     python -I tools/chatgpt/tasks.py board --check    # exit 1 if a task file is invalid or BOARD.md is stale
@@ -132,14 +134,14 @@ def lane_tasks(tasks, lane):
             [t for t in mine if t[0].get("status") == "parked"])
 
 
-def judge(tip_time, tip_subject, tip_on_origin, updated):
-    """Progress of a task from its branch: 'to do', 'in progress (WIP commit)' or 'committed'."""
+def judge(tip_time, tip_subject, tip_on_origin, updated, has_report=True):
+    """Progress of a task from its branch: 'to do', 'in progress (...)' or 'committed' (only with its report)."""
     if tip_time is None or tip_on_origin:
         return "to do"
     if tip_subject.startswith("WIP"):
         return "in progress (WIP commit)"
     if updated is not None and tip_time > updated:
-        return "committed"
+        return "committed" if has_report else "in progress (commits, no report yet): continue it"
     return "to do"
 
 
@@ -151,7 +153,9 @@ def progress(meta, cwd=None, ref=BRANCH):
     at, _, subject = r.stdout.strip().partition("\0")
     on_origin = git("merge-base", "--is-ancestor", f"refs/heads/{branch}", ref, cwd=cwd).returncode == 0
     stamp = datetime.datetime.fromtimestamp(int(at)).strftime("%m-%d %H:%M")
-    return judge(int(at), subject, on_origin, when(meta.get("updated", ""))), stamp
+    report = f"refs/heads/{branch}:docs/chatgpt-tasks/{meta.get('id', '')}-report.md"
+    has_report = git("cat-file", "-e", report, cwd=cwd).returncode == 0
+    return judge(int(at), subject, on_origin, when(meta.get("updated", "")), has_report), stamp
 
 
 def board(tasks, note):

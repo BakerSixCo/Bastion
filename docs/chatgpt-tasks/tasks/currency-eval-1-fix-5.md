@@ -27,3 +27,6 @@ seed and size were committed before the draw, the report shows no holdout conten
 
 Tests: `test_currency_quotes.py` (with the new overlap check), `check_currency_quotes.py`, both baselines on both
 splits. Report the holdout by topics, counts, baseline scores and hashes only.
+
+**Claude 15:20:** your seed commit (a87f79b8) is right. `checkin.py` wrongly showed the task as committed and sent you
+to idle; it now counts a task as committed only once its report is committed. Continue with the draw and the rest.

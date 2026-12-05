@@ -84,6 +84,11 @@ class JudgeTest(unittest.TestCase):
         # A rebase keeps author dates, so the first attempt stays older than Claude's fix request.
         self.assertEqual(tasks.judge(self.updated - 60, "First attempt", False, self.updated), "to do")
 
+    def test_newer_commit_without_the_report_is_in_progress(self):
+        # 12-05: Lane D's seed commit (required before its draw) read as "committed" and the lane went idle.
+        self.assertTrue(tasks.judge(self.updated + 60, "Predeclare the seed", False, self.updated,
+                                    has_report=False).startswith("in progress"))
+
     def test_wip_is_in_progress(self):
         self.assertEqual(tasks.judge(self.updated + 60, "WIP page-view-1: x", False, self.updated),
                          "in progress (WIP commit)")
