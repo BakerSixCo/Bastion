@@ -36,5 +36,45 @@ class HeadingAuditTests(unittest.TestCase):
                 self.assertEqual(heading_audit.classify(wanted, output), expected)
 
 
+class HeadingSelectionTests(unittest.TestCase):
+    def test_cached_body_walk_ignores_caption_and_furniture(self):
+        document = {
+            "body": {"children": [{"$ref": "#/groups/0"}, {"$ref": "#/texts/1"}]},
+            "groups": [{"label": "section", "children": [{"$ref": "#/texts/0"}]}],
+            "texts": [{"label": "section_header", "text": "Body", "level": 2},
+                      {"label": "caption", "text": "Caption"},
+                      {"label": "section_header", "text": "Furniture"}],
+        }
+        self.assertEqual(list(headings.docling_headings(document)), [document["texts"][0]])
+
+    def test_model_position_wins_and_numbering_fills_gaps(self):
+        mark = headings.Mark
+        model = [mark(1, 600, 25, "Chapter 4 Grids", 1, None, top_aligned=True)]
+        printed = [mark(1, 590, 20, "CHAPTER 4 GRIDS", 1, (12, True, False)),
+                   mark(1, 520, 20, "Unconfirmed bold line", None, (12, True, False)),
+                   mark(1, 500, 20, "4-1. Reference system", 3, (12, True, False))]
+        actual = headings.combine(printed, [], model, 1, 800)
+        self.assertEqual([(m.text, m.y, m.top_aligned) for m in actual],
+                         [("CHAPTER 4 GRIDS", 600, True), ("4-1. Reference system", 500, False)])
+
+    def test_outline_checks_ancestry_and_excludes_list_entries(self):
+        mark = headings.Mark
+        model = [mark(1, 650, 20, "Contents entry .......... 42", None, None),
+                 mark(1, 580, 20, "A real heading", None, None)]
+        outline = [(("Actual parent", "A real heading"), 580),
+                   (("Figure 1 Example",), 490)]
+        actual = headings.combine([], outline, model, 1, 800)
+        self.assertEqual([(m.text, m.outline) for m in actual],
+                         [("A real heading", ("Actual parent", "A real heading"))])
+
+    def test_printed_fallback_and_block_start(self):
+        printed = headings.Mark(1, 520, 20, "Local printed heading", None, (12, True, False))
+        self.assertEqual(headings.combine([printed], [], [], 1, 800), [printed])
+        marks = [(650, ["Upper"]), (500, ["Next"])]
+        self.assertEqual(headings.block_heading(marks, 660, ["Previous"]), ["Previous"])
+        self.assertEqual(headings.block_heading(marks, 650, ["Previous"]), ["Upper"])
+        self.assertEqual(headings.block_heading(marks, 480, ["Previous"]), ["Next"])
+
+
 if __name__ == "__main__":
     unittest.main()

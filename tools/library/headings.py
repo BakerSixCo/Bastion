@@ -35,6 +35,7 @@ class Mark:
     level: int | None
     style: tuple[float, bool, bool] | None
     outline: tuple[str, ...] | None = None
+    top_aligned: bool = False
 
 
 def compact(text):
@@ -170,6 +171,23 @@ def bookmark_paths(reader):
     return entries
 
 
+def docling_headings(document):
+    """Read the cached body tree in order; exclude furniture and captions."""
+    def walk(children):
+        for child in children:
+            match = re.fullmatch(r"#/(groups|texts)/(\d+)", child["$ref"])
+            if not match:
+                continue
+            collection, number = match.groups()
+            item = document[collection][int(number)]
+            if item["label"] in ("section_header", "title"):
+                yield item
+            if collection == "groups":
+                yield from walk(item.get("children", []))
+
+    yield from walk(document["body"]["children"])
+
+
 def docling_marks(folder, limit, sha256):
     pages = defaultdict(list)
     if folder is None or not folder.is_dir():
@@ -181,8 +199,8 @@ def docling_marks(folder, limit, sha256):
         data = json.loads(path.read_text(encoding="utf-8"))
         if data.get("origin",{}).get("binary_hash") != int(sha256[-16:],16):
             continue
-        for item in data["texts"]:
-            if item["label"] not in ("section_header","title") or not item["text"].strip():
+        for item in docling_headings(data):
+            if not item["text"].strip():
                 continue
             for prov in item["prov"]:
                 page = prov["page_no"]
@@ -193,7 +211,10 @@ def docling_marks(folder, limit, sha256):
                 y = bbox["t"] if bbox["coord_origin"] == "BOTTOMLEFT" else height-bbox["t"]
                 value = compact(item["text"])
                 if .07*height < y < .94*height and not EXCLUDE.match(value):
-                    pages[page].append(Mark(page,y,bbox["l"],value,numbering(value,True),None))
+                    explicit = item.get("level", 1)
+                    level = numbering(value, True) or (explicit if explicit > 1 else None)
+                    pages[page].append(Mark(page, y, bbox["l"], value, level, None,
+                                            top_aligned=True))
     return pages
 
 
@@ -204,29 +225,48 @@ def enough_match(left,right):
     return a == b or (min(len(a),len(b)) >= 13 and (a.startswith(b+" ") or b.startswith(a+" ")))
 
 
+def model_heading(text):
+    return not EXCLUDE.match(text) and not re.search(r"[.·]{3,}\s*\d+\s*$", text)
+
+
 def combine(printed, outlines, model, page, height):
-    marks = list(printed)
+    model = [mark for mark in model if model_heading(mark.text)]
+    if model:
+        # Cached layout supplies the heading and its box. Printed numbering and
+        # font style corroborate it, and numbered headings can fill model gaps.
+        marks = []
+        for item in model:
+            nearby = [mark for mark in printed
+                      if abs(mark.y - item.y) <= 24 and enough_match(mark.text, item.text)]
+            if nearby:
+                match = min(nearby, key=lambda mark: abs(mark.y - item.y))
+                marks.append(Mark(page, item.y, item.x, match.text,
+                                  match.level or item.level, match.style, top_aligned=True))
+            else:
+                marks.append(item)
+        for mark in printed:
+            if mark.level is None or not model_heading(mark.text):
+                continue
+            if not any(abs(mark.y - item.y) <= 24 and enough_match(mark.text, item.text) for item in model):
+                marks.append(mark)
+    else:
+        marks = [mark for mark in printed if model_heading(mark.text)]
     for path, y in outlines:
-        near = [mark for mark in marks if enough_match(mark.text,path[-1])]
+        if not model_heading(path[-1]):
+            continue
+        near = [mark for mark in marks if enough_match(mark.text, path[-1])]
         if near:
-            nearest = min(near,key=lambda m: abs(m.y-y)) if y is not None else near[0]
+            nearest = min(near, key=lambda mark: abs(mark.y - y)) if y is not None else near[0]
             if len(path) == 1 or not BARE.fullmatch(path[-2]) or not key(nearest.text).startswith(key(path[-2])):
                 nearest.outline = path
-        elif y is not None and .06*height < y < .96*height:
-            marks.append(Mark(page,y,0,path[-1],None,None,path))
-    # Model-supplied position may confirm source text. Its inferred level is unused.
-    if model:
-        for mark in marks:
-            if any(enough_match(mark.text,item.text) and abs(mark.y-item.y) <= 24 for item in model):
-                continue
-            if mark.outline is None and mark.level is None and mark.style is not None:
-                if not mark.text.isupper() and not mark.style[2] and len(mark.text.split()) > 14:
-                    mark.level = -1
-        for item in model:
-            if not any(enough_match(item.text,mark.text) and abs(mark.y-item.y) <= 24 for mark in marks):
-                if item.level is not None or len(item.text.split()) <= 12:
-                    marks.append(item)
-    return sorted((mark for mark in marks if mark.level != -1),key=lambda mark:(-mark.y,mark.x))
+        elif y is not None and .06 * height < y < .96 * height:
+            marks.append(Mark(page, y, 0, path[-1], None, None, path, top_aligned=True))
+    return sorted(marks, key=lambda mark: (-mark.y, mark.x))
+
+
+def block_heading(marks, box_top, previous):
+    """Choose the path at a block's start, allowing for a printed baseline."""
+    return next((path for y, path in reversed(marks) if y >= box_top), previous)
 
 
 def advance(stack, mark, base_size, styles):
@@ -278,11 +318,14 @@ def assign(reader, sections, docling):
         state = []
         for mark in marks:
             advance(stack,mark,body_size,scales)
-            state.append((mark.y,list(stack)))
+            # Printed text visitors report a baseline. The block starts at
+            # the glyph top; Docling and outline destinations already use a top.
+            ascent = mark.style[0] * .8 if mark.style and not mark.top_aligned else 0
+            state.append((mark.y + max(3, ascent), list(stack)))
         start = carried if number > 1 else []
         for row in by_page[number]:
             at = max((box[2] for box in row["boxes"] if box[0] == number), default=math.inf)
-            path = next((path for y,path in reversed(state) if y+3 >= at),start)
+            path = block_heading(state, at, start)
             row["path"] = [title for _,title,_ in path]
         carried = list(stack)
 
