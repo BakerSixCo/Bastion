@@ -37,9 +37,9 @@ open tasks top to bottom; `checkin.py` prints the lane's list with live progress
 
 | # | Task | Status | Branch |
 |---|---|---|---|
-| 1 | [currency-eval-1-fix: the fixes from Claude's review (12-04 23:10)](tasks/currency-eval-1-fix.md) | fix | `chatgpt/currency-eval-1` |
+| 1 | [currency-eval-1-fix-2: two blocking problems left (Claude's second review, 12-05)](tasks/currency-eval-1-fix-2.md) | fix | `chatgpt/currency-eval-1` |
 
 - Blocked: [checklist-v2-1](tasks/checklist-v2-1.md): needs the GPU queue (paused) for the v2 calibration; the draft is committed
 - Blocked: [lib-medical-labels-1](tasks/lib-medical-labels-1.md): needs converted sections and overlap labels on them (the Docling run, about 56 h left)
 
-Done: 3 task files (status `done`).
+Done: 4 task files (status `done`).
