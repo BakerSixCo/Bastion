@@ -6,6 +6,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
+import com.bastion.terminal.mesh.RadioCardFallback
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -60,11 +61,27 @@ class AskSession private constructor(context: Context) {
     var card by mutableStateOf<Card?>(null)
         private set
 
+    var cardChoices by mutableStateOf<List<Card>>(emptyList())
+        private set
+
+    fun chooseCard(choice: Card) {
+        if (generating || searching || choice !in cardChoices) return
+        cardChoices = emptyList()
+        showCard(choice)
+    }
+
+    private fun showCard(choice: Card) {
+        card = choice
+        answer = CardRouter.text(choice)
+        SearchDiagnostics.detail(SearchEvent.ASK) { "verified card: ${choice.id}" }
+    }
+
     private var job: Job? = null
     private var running: LocalModel? = null
 
     private fun resetAnswer() {
         answer = ""; answerError = null; stats = null; check = null; withheld = null; stage = ""; card = null
+        cardChoices = emptyList()
     }
 
     fun search() {
@@ -115,11 +132,16 @@ class AskSession private constructor(context: Context) {
                 val cards = CardStore.get(app)
                 if (cards.isNotEmpty()) {
                     stage = "Checking verified answers…"
-                    CardRouter.route(model, question, cards, plan?.standalone)?.let { c ->
-                        card = c
-                        answer = CardRouter.text(c)
-                        SearchDiagnostics.detail(SearchEvent.ASK) { "verified card: ${c.id}" }
-                        return@launch
+                    when (val match = routeCard(model, question, cards, plan?.standalone)) {
+                        is CardRoute.Found -> {
+                            showCard(match.card)
+                            return@launch
+                        }
+                        is CardRoute.Menu -> {
+                            cardChoices = match.cards
+                            return@launch
+                        }
+                        CardRoute.NoMatch -> Unit
                     }
                 }
                 // Release builds never show AI-written text (AiAnswerPolicy): no card matched, so read the sources.
@@ -172,6 +194,19 @@ class AskSession private constructor(context: Context) {
     }
 
     companion object {
+        internal suspend fun routeCard(
+            model: LocalModel, question: String, cards: List<Card>, restated: String? = null,
+        ): CardRoute {
+            val candidates = CardRouter.candidates(question, cards, restated)
+            val picked = CardRouter.pick(model, question, candidates) ?: return CardRoute.NoMatch
+            if (CardRouter.subjectMatches(question, picked, restated) && RadioCardFallback.supportsChoice(question, picked, cards)) {
+                return CardRoute.Found(picked)
+            }
+
+            val choices = RadioCardFallback.shortlist(question, cards).menuCards
+            return if (choices.isEmpty()) CardRoute.NoMatch else CardRoute.Menu(choices)
+        }
+
         internal const val MAX_ANSWER_TOKENS = 384
 
         @Volatile private var inst: AskSession? = null
@@ -191,4 +226,11 @@ class AskSession private constructor(context: Context) {
             }.joinToString(" · ")
         }
     }
+}
+
+
+internal sealed interface CardRoute {
+    data class Found(val card: Card) : CardRoute
+    data class Menu(val cards: List<Card>) : CardRoute
+    data object NoMatch : CardRoute
 }
