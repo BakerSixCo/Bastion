@@ -220,3 +220,8 @@ Newest first. Three lines per cycle: health, actions, needs owner.
 - Owner's usage screen: 5-hour window 100%, week 48% to Thu 12-10 00:38 (last night used 15%): about one window a day. WINDOW lines updated on all four lanes.
 - Lanes still stopped (no heartbeat since 12-04 22:41); restart prompts with the owner. C gets `lib-headings-3` after its fix (largest miss: different heading, 81/156). D stops after `currency-eval-1-fix` (checklist-v2 waits for the GPU queue, medical labels for Docling).
 - Docling full conversion: 45,953 of 157,358 pages, about 56 h left.
+
+## 12-05 07:45
+- Lanes restarted by the owner; commits 06:49-07:08 from all four. Lane tasks moved to one file per task (`tasks/`, generated `BOARD.md`, `checkin.py` prints each lane's NEXT; owner asked for it), pushed d4046eeb.
+- Blessed B lib-overlap-3 (8ce8e2a4; independent review reproduced every count). B gets lib-overlap-4 (printed dates that are not edition dates; review window fails closed).
+- Reviews running: A mesh-auth-1-fix, C lib-headings-2-fix + lib-headings-3, D currency-eval-1-fix.
