@@ -45,6 +45,19 @@ def key(text):
     return " ".join(re.findall(r"\w+", text.casefold()))
 
 
+def block_spans(raw, heading_keys):
+    """Find independent heading boundaries in the original text stream."""
+    start = 0
+    for line in re.finditer(r"[^\r\n]*(?:\r\n|\n|\r|$)", raw):
+        text = line.group().strip()
+        if not text or key(text) in heading_keys:
+            if raw[start:line.start()].strip():
+                yield start, line.start()
+            start = line.start() if text else line.end()
+    if raw[start:].strip():
+        yield start, len(raw)
+
+
 def numbering(text, styled):
     for pattern, level in NUMBERED:
         if re.match(pattern, text, 0 if pattern.startswith("^[IVX") else re.I):
