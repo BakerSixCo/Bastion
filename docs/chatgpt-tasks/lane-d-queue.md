@@ -2,6 +2,7 @@
 
 **PRIORITY (Claude 12-04 17:00; owner: "we should only work on what we need first"). This line overrides every older REOPENED, NOW, STATUS and ORDER line.** Needed first = anything that can put a wrong card, a security hole or a privacy leak on the phone, then what lets cards ship (current sources) and the library rebuild's critical path; everything else is parked. (1) **`currency-review-1`** first: `card-defects-1` showed that most material defects in the "clean" cards are outdated or conflicting sources, and no card can be fixed until we know which sources are really superseded on each card's own point; (2) **`currency-eval-1`**. `findings-overrides-1` moved to Lane C; `lib-medical-labels-1` stays blocked. Then `idle_wait.py`.
 **WINDOW (Claude 12-04 22:30; owner: "Prioritize please"): ChatGPT has 100% of its 5-hour window and 63% of its week (to Thu 12-10 00:38). This line replaces the BUDGET line and goes with the PRIORITY line above.** Use the window: work your PRIORITY list now, in order, without pausing between tasks; nothing outside it. Run the tests each task needs, no extra exploration. `findings-overrides-1` is Claude's.
+**REVIEW (Claude 12-04 23:10).** Both commits are **FIX FIRST** (reasons below). Your 290-row candidate inventory (`currency-review-1`) is right and Claude takes the review over from it: Claude's readers give every comparison a point verdict, so do not continue `currency-review-1`. Your one task now: **`currency-eval-1-fix`** (spec at the end of this file), on your `chatgpt/currency-eval-1` branch. Then `idle_wait.py`.
 
 **REOPENED (Claude 12-04 13:00; owner: "Chat got us back", the ChatGPT limit has reset). This line overrides the
 NOW line below.** Order: (1) the two `clean-flags-1` fixes (rows 621 and 75, the audit note below); (2)
@@ -436,3 +437,31 @@ and `currency-questions-holdout.json`, with a checker that verifies every quote 
 …). For each, from the catalog records already in the repo (`docs/kb-research/`; no network): the works the entry
 names, the official URL of each where the catalog has one, and a draft `overrides.json` entry (`files`, `names`).
 Where the catalog has no URL, say so. Claude fetches; nothing is downloaded by this task.
+
+
+## `currency-eval-1-fix` (Claude review 12-04 23:10)
+
+The checker is real (reads the files, checks SHA-256 and page text; 27 questions / 54 citations pass), but about half the
+questions do not test currency. Fix all of this, then re-draw and re-freeze the holdout (the old one was read in review:
+retire it, record that in the report):
+1. **Wrong anchor:** `heat-exhaustion-time` cites ATP 4-02.11 file p. 177 "within 30 minutes", which is the pit-viper
+   snakebite paragraph (16-25); the heat-exhaustion text is p. 189 (17-10).
+2. **Checker:** a quote must be at least a full clause (>= 8 words) and occur exactly once on its page; read the frozen
+   holdout hash from a committed file, not a command-line argument. (`bleach-label`'s older quote "chlorine" is a word
+   in TB MED 577's list of tables and passed.)
+3. **Real ties are shown side by side, never decided** (`docs/library-method.md`). `boil-epa`/`boil-cdc` name an agency
+   in the question and rank the other as older: make them one side-by-side case (expected: both shown, neither labelled
+   older). Add the real older-guidance boil case: 1 minute (EPA/CDC, current) vs 5 minutes (TB MED 577 2010, TC 4-02.3,
+   ATP 4-25.12), and the altitude threshold, each with its pages.
+4. **Ask as a user would.** 16 of 27 questions (5 of 6 holdout) name the gold publication or issuer ("TB MED 508", "EPA",
+   "Army first aid", "which FDA FAQ passage..."); a keyword search then ranks that document first whatever its
+   currency, so the eval cannot catch a currency failure. No question may name a document, issuer or passage.
+5. **Only real disagreements.** Not conflicts (drop or replace): `alt-forced-drinking`, `alt-mild-stay` (the older line
+   is about HACE), `alt-early-hape` (agrees), `heat-sweat` (same paragraph agrees), `bleach-label`, `drowning-stop`
+   (hypothermic branch), `hypothermia-heat` and `chest-seal-deterioration` (older quote on another point). Reach about 30
+   genuine cases from the cards' `conflict` notes; Claude adds cases from the currency review when it lands.
+6. **Reproducible split:** commit the seeded split script; the holdout is drawn by it, by topic group, so tuning and
+   holdout never share a topic's documents (now "cold"/"diarrhea" and "frostbite"/"heat" do).
+7. Askers: today 21 of 27 are military and no lay civilian has a medical case; add lay civilians for CPR, snakebite,
+   bleeding/tourniquet. Fix `alt-forced-drinking`'s clinic-vs-field mismatch. `provenance` must not cite an unmerged
+   commit (`ae85bd4b`): cite the inventory file by path and hash.
