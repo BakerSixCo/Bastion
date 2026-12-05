@@ -1,6 +1,10 @@
 """Regression tests for library overlap decisions and source evidence."""
 from datetime import date
+from pathlib import Path
+import sys
 import unittest
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from overlap import audit, classify_group, complete_groups, lexical_edges
 
