@@ -2029,6 +2029,20 @@
    "files": [],
    "web": "https://www.fmcsa.dot.gov/regulations/cargo-securement/cargo-securement-rules",
    "why": "Claude 2026-12-04 (read in the browser pane): FMCSA has taken the Driver's Handbook on Cargo Securement down: its address and its chapter addresses answer 404 (as in the Internet Archive's 2023-2026 captures), and FMCSA's Regulations page now links only 'Cargo Securement Rules', FMCSA's current summary; the rules themselves are 49 CFR 393.100-136 (eCFR). The site refuses scripts (403) but its pages load in a browser, as zimit is (its 12-04 attempt got the 404 page, not a block)."
+  },
+  "F0430": {
+   "files": [],
+   "web": "https://www.cdc.gov/niosh/ppe/respirators/",
+   "why": "Claude 2026-12-04 (read in the browser pane): NIOSH moved its respirator pages; the old npptl/respirators.html answers 404 (zimit got the 404 page). The current hub is 'Respirator Types and Use' under niosh/ppe/respirators/, which links the filtering facepiece, elastomeric, PAPR, atmosphere-supplying, CBRN and fit-testing pages in the same folder. The approved-respirator list is NIOSH's searchable database (Certified Equipment List), which a capture cannot hold."
+  },
+  "F0555": {
+   "files": [
+    "https://www.energy.gov/sites/default/files/2021-11/ES-HomeInsulation_081721E-a.pdf"
+   ],
+   "why": "Claude 2026-12-04: DOE has taken the Energy Saver site down: energysaver/insulation, where-insulate-home and air-sealing-your-home answer 404 and energy.gov/energysaver forwards to the DOE home page (read in the browser pane). DOE still serves Energy Saver's own Home Insulation guide (November 2021, 1.1 MB PDF: types of insulation, where to insulate, R-values by climate zone), which takes the pages' place. Air sealing has no current DOE page."
+  },
+  "F0695": {
+   "drop": "All rights reserved (FAO 1992: 'No part of this publication may be reproduced ... without the prior permission of the copyright owner', read on the file's copyright page 12-04); free to read but passing copies on needs FAO's permission (Director, Publications Division). FAO's mechanization page for it is gone (404); the book is in FAO's Knowledge Repository, handle 20.500.14283/t0116e, file https://openknowledge.fao.org/server/api/core/bitstreams/f0dbf46e-9bc3-4a3d-a5d4-28df3d15649b/content (5.1 MB). Unlike FAO's 2004 notices (non-commercial reproduction authorised, e.g. F0475), this one grants nothing. Option: ask FAO for permission."
   }
  }
 }
