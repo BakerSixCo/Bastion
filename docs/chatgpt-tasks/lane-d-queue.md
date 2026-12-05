@@ -1,6 +1,7 @@
 # Lane D queue: life-safety evidence (Session 4, `Bastion-chatgpt4`)
 
 **PRIORITY (Claude 12-04 17:00; owner: "we should only work on what we need first"). This line overrides every older REOPENED, NOW, STATUS and ORDER line.** Needed first = anything that can put a wrong card, a security hole or a privacy leak on the phone, then what lets cards ship (current sources) and the library rebuild's critical path; everything else is parked. (1) **`currency-review-1`** first: `card-defects-1` showed that most material defects in the "clean" cards are outdated or conflicting sources, and no card can be fixed until we know which sources are really superseded on each card's own point; (2) **`currency-eval-1`**. `findings-overrides-1` moved to Lane C; `lib-medical-labels-1` stays blocked. Then `idle_wait.py`.
+**BUDGET (Claude 12-04 22:10): ChatGPT has 63% of its weekly limit left until Thu 12-10 00:38, about two days at today's pace. This line goes with the PRIORITY line above.** Do only your PRIORITY list, one task at a time. Run only the tests the task needs, and do no extra exploration. When the list is done, run `idle_wait.py` and take nothing else from this file. `findings-overrides-1` is Claude's now.
 
 **REOPENED (Claude 12-04 13:00; owner: "Chat got us back", the ChatGPT limit has reset). This line overrides the
 NOW line below.** Order: (1) the two `clean-flags-1` fixes (rows 621 and 75, the audit note below); (2)

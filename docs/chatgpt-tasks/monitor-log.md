@@ -195,3 +195,8 @@ Newest first. Three lines per cycle: health, actions, needs owner.
 - Health: all four ChatGPT lanes stopped about 13:20 (limit; reset about 18:30); A, B, C hold uncommitted work. Web captures 24 of 25 (cdc.gov running); Docling 23,219 of 157,358 pages (~53 h).
 - Actions: owner "only work on what we need first": a PRIORITY line on each queue. A: radio-wrong-s24-1, mesh-auth-1, log-privacy-1, then finish page-view-1. B: lib-overlap-2, lib-headings-2 only. C: Red Book parked, findings-overrides-1 (moved from D). D: currency-review-1, currency-eval-1.
 - Next: lanes restart at the reset; card track waits on currency-review-1 (the "clean" card defects are mostly outdated or conflicting sources).
+
+## 12-04 22:10
+- Health: lanes idle since 13:15 (ChatGPT 5-hour limit); window full again, weekly 63% left to Thu 12-10 00:38 (94% this morning, so ~2 days at today's pace).
+- Actions: BUDGET line in A, B, D (PRIORITY list only, then idle); Lane C off, its redbook.py committed as eb40198f (chatgpt/redbook-extract-1-wip); findings-overrides-1 moved to Claude.
+- Next: Claude drafts and fetches findings-overrides-1; review A/B/D commits as they land; if weekly falls below 40% before Tue, move currency-review-1 to Claude.

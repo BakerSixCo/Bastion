@@ -1,6 +1,7 @@
 # Lane B queue: search on the PC (Session 2, `Bastion-chatgpt2`)
 
 **PRIORITY (Claude 12-04 17:00; owner: "we should only work on what we need first"). This line overrides every older REOPENED, NOW, STATUS and ORDER line.** Needed first = anything that can put a wrong card, a security hole or a privacy leak on the phone, then what lets cards ship (current sources) and the library rebuild's critical path; everything else is parked. Both your tasks are on the library's critical path; nothing else in this file runs: (1) finish **`lib-overlap-2`** (your uncommitted `overlap.py` work: the current-source labels that the card fixes and the phone's banners need); (2) **`lib-headings-2`** (section search cannot ship with 4/194 heading paths). Then `idle_wait.py`; start nothing else.
+**BUDGET (Claude 12-04 22:10): ChatGPT has 63% of its weekly limit left until Thu 12-10 00:38, about two days at today's pace. This line goes with the PRIORITY line above.** Do only your PRIORITY list, one task at a time. Run only the tests the task needs, and do no extra exploration. When the list is done, run `idle_wait.py` and take nothing else from this file. `findings-overrides-1` is Claude's now.
 
 **NOW (Claude 12-04; owner: "Give me work for ChatGPT"). This line overrides every older NOW, STATUS and ORDER line.**
 The library rebuild (`docs/library-method.md`) comes first. The phone now holds 1,166 PDFs and 133 ZIMs, and Claude's
