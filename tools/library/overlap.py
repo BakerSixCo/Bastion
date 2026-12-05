@@ -218,6 +218,16 @@ MONTH_DATE = re.compile(
     r"(?:\s+(\d{1,2}),?)?\s+(\d{4})\b", re.I,
 )
 ISO_DATE = re.compile(r"(\d{4})(?:-(\d{2})(?:-(\d{2}))?)?")
+NON_EDITION_DATE = re.compile(
+    r"\b(?:reviewed|(?:last|next) review|review (?:date|due)|"
+    r"(?:came|comes|coming) into (?:operation|effect|force)|effective|"
+    r"(?:entered|enters|entering) into (?:force|effect))\b", re.I,
+)
+PRINTING = re.compile(r"\b(?:reprint(?:ed|ing)?|printing)\b", re.I)
+REVISION = re.compile(r"\b(?:revised|revisions?)\b", re.I)
+VOLUME_RANGE = re.compile(
+    r"\bvol(?:ume)?s\.?\s+\d+\s*(?:[-‐‑‒–—]|to|through|and|&)\s*\d+\b", re.I,
+)
 
 
 def date_bounds(year, month=None, day=None):
@@ -236,7 +246,12 @@ def date_bounds(year, month=None, day=None):
 
 
 def printed_interval(entry):
-    text = entry.get("editionPrinted", {}).get("text", "")
+    text = ((entry.get("editionPrinted") or {}).get("text") or "").strip()
+    # A date printed on one volume cannot date a multi-volume catalog entry.
+    if any(VOLUME_RANGE.search(entry.get(key) or "") for key in ("title", "file")):
+        return None
+    if NON_EDITION_DATE.search(text) or (PRINTING.search(text) and not REVISION.search(text)):
+        return None
     text = re.sub(r"[‐‑‒–—]", "-", text)
     # CFR edition headers use US month-day-year order, with a two-digit year in this register.
     match = re.fullmatch(r"(\d{1,2})-(\d{1,2})-(\d{2})\s+Edition", text, re.I)
@@ -270,18 +285,20 @@ def printed_interval(entry):
 def edition_interval(entry):
     verified = CONTENT_DATES.get(entry.get("sha256"))
     if verified:
-        content_date = date.fromisoformat(verified["date"])
-        return content_date, content_date
+        match = ISO_DATE.fullmatch(verified["date"] or "")
+        return date_bounds(*match.groups()) if match else None
     if "edition-printed-differs" in entry.get("flags", []):
         return printed_interval(entry)
     match = ISO_DATE.fullmatch((entry.get("edition") or "").strip())
     return date_bounds(*match.groups()) if match else None
 
+
 def is_review_due(interval, today):
     if interval is None:
         return True
-    limit = date(today.year - 5, today.month, min(today.day,28) if today.month == 2 else today.day)
-    return interval[1] < limit
+    year = today.year - 5
+    limit = date(year, today.month, min(today.day, monthrange(year, today.month)[1]))
+    return interval[0] < limit
 
 
 def classify_group(keys, records, by_source, observations, today):
