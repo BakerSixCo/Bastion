@@ -3,7 +3,7 @@
 Generated from `docs/chatgpt-tasks/tasks/` by `python -I tools/chatgpt/tasks.py board`: do not edit. Each lane runs its
 open tasks top to bottom; `checkin.py` prints the lane's list with live progress and its NEXT task.
 
-**Now:** Needed first (owner 12-04): anything that can put a wrong card, a security hole or a privacy leak on the phone; then what lets cards ship (current sources); then the library rebuild's critical path. Budget (owner's usage screen 12-05): 48% of the ChatGPT week until Thu 12-10 00:38, so about one full window a day. Work your list in order without pausing between tasks, nothing outside it, the tests each task needs and no extra exploration.
+**Now:** Needed first (owner 12-04): anything that can put a wrong card, a security hole or a privacy leak on the phone; then what lets cards ship (current sources); then the library rebuild's critical path. Budget (owner's usage screen 12-05 10:36 on the owner's clock): the 5-hour window is empty until about 3 hours later and 32% of the week is left until Thu 12-10 00:38. This morning's run used 16% in about two hours, so about two full windows remain. After the reset Lanes A, C and D run one window; Lane B stays off (Claude does Lane B's fixes). Work your list in order without pausing between tasks, nothing outside it, the tests each task needs and no extra exploration. If the limit stops you mid-task, commit what you have as WIP with a one-line report.
 
 ## Lane A
 
