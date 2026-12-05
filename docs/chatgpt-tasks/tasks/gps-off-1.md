@@ -1,10 +1,9 @@
 ---
 id: gps-off-1
 lane: A
-status: ready
-order: 6
+status: parked
 branch: chatgpt/gps-off-1
-updated: 2026-12-04 17:00
+updated: 2026-12-05 09:38
 ---
 
 # gps-off-1: say plainly when Location is off (found on the Galaxy S24+, Claude 11-30)

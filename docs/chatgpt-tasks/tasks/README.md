@@ -6,13 +6,13 @@ files. A lane runs `tools/chatgpt/checkin.py`, which prints its list, each task'
 
 ## Now
 
-Needed first (owner 12-04): anything that can put a wrong card, a security hole or a privacy leak on the phone; then
-what lets cards ship (current sources); then the library rebuild's critical path. Budget (owner's usage screen 12-05
-10:36 on the owner's clock): the 5-hour window is empty until about 3 hours later and 32% of the week is left until Thu
-12-10 00:38. This morning's run used 16% in about two hours, so about two full windows remain. After the reset Lanes A,
-C and D run one window; Lane B stays off (Claude does Lane B's fixes). Work your list in order without pausing between
-tasks, nothing outside it, the tests each task needs and no extra exploration. If the limit stops you mid-task, commit
-what you have as WIP with a one-line report.
+**Slow down (owner 12-05: Claude has 17% of its week left until Monday 12-07, and every lane commit needs a Claude
+review).** After the 5-hour reset only Lanes A and D run: each finishes the open tasks on its list and then runs
+`idle_wait.py`. Lanes B and C stay off until Monday. A's later tasks (page view, one message, GPS off, wipe, hardening)
+are parked until then. Needed first (owner 12-04): anything that can put a wrong card, a security hole or a privacy
+leak on the phone; then what lets cards ship (current sources); then the library rebuild's critical path. ChatGPT has
+32% of its week until Thu 12-10 00:38. Work in order, nothing outside your list, the tests each task needs and no extra
+exploration. If the limit stops you mid-task, commit what you have as WIP with a one-line report.
 
 ## Fields
 

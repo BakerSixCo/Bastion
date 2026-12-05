@@ -1,10 +1,9 @@
 ---
 id: wipe-2
 lane: A
-status: ready
-order: 7
+status: parked
 branch: chatgpt/wipe-2
-updated: 2026-12-04 17:00
+updated: 2026-12-05 09:38
 ---
 
 # wipe-2: a wipe that really erases (owner decision 11-30)
