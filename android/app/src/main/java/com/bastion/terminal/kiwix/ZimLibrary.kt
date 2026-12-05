@@ -1,5 +1,9 @@
 package com.bastion.terminal.kiwix
 
+import android.os.SystemClock
+import com.bastion.terminal.ai.SearchDiagnostics
+import com.bastion.terminal.ai.SearchEvent
+
 import android.content.Context
 import android.net.Uri
 import android.provider.OpenableColumns
@@ -250,6 +254,7 @@ class ZimLibrary private constructor(private val app: Context) {
      */
     suspend fun titleLookup(phrases: List<String>, max: Int = 2, use: (file: String) -> Boolean = { true }): List<ZimHit> = withContext(Dispatchers.IO) {
         lock.withLock {
+            val started = SystemClock.elapsedRealtime()
             val all = ArrayList<ZimHit>()
             for (o in open.values.filter { use(it.info.file) }) {
                 val a = o.archive
@@ -284,7 +289,8 @@ class ZimLibrary private constructor(private val app: Context) {
                 }
                 all += out
             }
-            android.util.Log.i("BastionZim", "titleLookup $phrases → ${all.map { it.title }}")
+            SearchDiagnostics.counts(SearchEvent.ZIM_TITLE, all.size, SystemClock.elapsedRealtime() - started)
+            SearchDiagnostics.detail(SearchEvent.ZIM_TITLE) { "titleLookup $phrases → ${all.map { it.title }}" }
             all
         }
     }
@@ -353,6 +359,7 @@ class ZimLibrary private constructor(private val app: Context) {
     }
 
     private fun runSearch(s: Searcher, q: String, max: Int, zim: String): List<ZimHit> = runCatching {
+        val started = SystemClock.elapsedRealtime()
         val it = s.search(Query(q)).getResults(0, max)
         val out = ArrayList<ZimHit>()
         while (it.hasNext()) {
@@ -362,7 +369,8 @@ class ZimLibrary private constructor(private val app: Context) {
             if (LISTING.containsMatchIn(e.path) || TRANSLATION.containsMatchIn(e.path)) continue
             out.add(ZimHit(e.title, e.path, score, zim))
         }
-        android.util.Log.i("BastionZim", "query=[$q] zim=${File(zim).name} results=${out.size}")
+        SearchDiagnostics.counts(SearchEvent.ZIM_SEARCH, out.size, SystemClock.elapsedRealtime() - started)
+        SearchDiagnostics.detail(SearchEvent.ZIM_SEARCH) { "query=[$q] zim=${File(zim).name} results=${out.size}" }
         out
     }.getOrDefault(emptyList())
 

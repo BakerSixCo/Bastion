@@ -1,7 +1,7 @@
 package com.bastion.terminal.ai
 
 import android.content.Context
-import android.util.Log
+import android.os.SystemClock
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
@@ -74,12 +74,16 @@ class AskSession private constructor(context: Context) {
             searching = true
             resetAnswer()
             askedFor = q
+            val started = SystemClock.elapsedRealtime()
             passages = retriever.retrieve(q)
             searched = true
             searching = false
             searchNo++
-            Log.i(TAG, "retrieved ${passages.size} | zimArticles=${retriever.lastZimArticles} | ${passages.map { it.label }}")
-            Log.i(TAG, "choice ${retriever.lastChoice}")
+            SearchDiagnostics.counts(SearchEvent.ASK, passages.size, SystemClock.elapsedRealtime() - started)
+            SearchDiagnostics.detail(SearchEvent.ASK) {
+                "retrieved ${passages.size} | zimArticles=${retriever.lastZimArticles} | ${passages.map { it.label }}"
+            }
+            SearchDiagnostics.detail(SearchEvent.ASK) { "choice ${retriever.lastChoice}" }
         }
     }
 
@@ -114,7 +118,7 @@ class AskSession private constructor(context: Context) {
                     CardRouter.route(model, question, cards, plan?.standalone)?.let { c ->
                         card = c
                         answer = CardRouter.text(c)
-                        Log.i(TAG, "verified card: ${c.id}")
+                        SearchDiagnostics.detail(SearchEvent.ASK) { "verified card: ${c.id}" }
                         return@launch
                     }
                 }
@@ -142,13 +146,14 @@ class AskSession private constructor(context: Context) {
                 if (result.isAnswer) passages = result.passages
                 answer = result.shown
                 check = Grounding.checkCitations(answer, if (result.isAnswer) result.passages else sources)
-                Log.i(TAG, "checked answer: stage=${result.stage} failed=${result.failed} missing=${result.missing}")
+                SearchDiagnostics.detail(SearchEvent.ASK) {
+                    "checked answer: stage=${result.stage} failed=${result.failed} missing=${result.missing}"
+                }
                 // One line per answer for benchmarking (no document text logged).
-                Log.i(
-                    TAG,
+                SearchDiagnostics.detail(SearchEvent.ASK) {
                     "done ${model.label} | ${stats?.let(::statsLine)} | cited=${check?.cited} " +
-                        "invalid=${check?.invalid} noAnswer=${check?.isNoAnswer} withheld=${withheld?.failed}",
-                )
+                        "invalid=${check?.invalid} noAnswer=${check?.isNoAnswer} withheld=${withheld?.failed}"
+                }
             } catch (c: CancellationException) {
                 answerError = "Stopped."
                 throw c
@@ -167,7 +172,6 @@ class AskSession private constructor(context: Context) {
     }
 
     companion object {
-        const val TAG = "BastionAI"
         internal const val MAX_ANSWER_TOKENS = 384
 
         @Volatile private var inst: AskSession? = null
