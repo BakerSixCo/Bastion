@@ -199,7 +199,7 @@ class AskSession private constructor(context: Context) {
         ): CardRoute {
             val candidates = CardRouter.candidates(question, cards, restated)
             val picked = CardRouter.pick(model, question, candidates) ?: return CardRoute.NoMatch
-            if (CardRouter.subjectMatches(question, picked, restated) && RadioCardFallback.supportsChoice(question, picked, cards)) {
+            if (CardRouter.subjectMatches(question, picked, restated) && CardChoiceEvidence.supportsChoice(question, picked, cards)) {
                 return CardRoute.Found(picked)
             }
 

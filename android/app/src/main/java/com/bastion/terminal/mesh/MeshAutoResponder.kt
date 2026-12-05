@@ -1,5 +1,6 @@
 package com.bastion.terminal.mesh
 
+import com.bastion.terminal.ai.CardChoiceEvidence
 import android.app.Notification
 import android.content.Context
 import android.os.SystemClock
@@ -324,7 +325,7 @@ object MeshAutoResponder {
             .filter { CardRouter.subjectMatches(question, it) }
         shortlist.singleOrNull()?.let {
             if (CardRouter.subjectMatches(question, it, useListedQuestions = true) &&
-                RadioCardFallback.supportsChoice(question, it, pool)) return CardMatch.Found(it)
+                CardChoiceEvidence.supportsChoice(question, it, pool)) return CardMatch.Found(it)
         }
 
         val fallback = if (shortlist.size < 2) RadioCardFallback.shortlist(question, pool) else null
@@ -336,7 +337,7 @@ object MeshAutoResponder {
                 // can cross-reference a different card and must not authorize a radio answer.
                 val choice = if (fallback == null) CardRouter.route(local, question, options, requireChoiceObject = true)
                     else CardRouter.pick(local, question, options, requireChoiceObject = true)
-                choice?.takeIf { RadioCardFallback.supportsChoice(question, it, pool) }
+                choice?.takeIf { CardChoiceEvidence.supportsChoice(question, it, pool) }
             }
         } catch (cancelled: CancellationException) {
             throw cancelled
