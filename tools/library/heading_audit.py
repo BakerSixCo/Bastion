@@ -1,0 +1,175 @@
+"""Diagnose frozen sample heading misses without changing the gold."""
+from __future__ import annotations
+
+import argparse
+from collections import Counter, defaultdict
+from contextlib import closing
+import hashlib
+import json
+from pathlib import Path
+import re
+import runpy
+import subprocess
+
+import headings
+import score_parse as scoring
+
+
+def frozen_pages(partition):
+    split = headings.read_json(Path(__file__).with_name("parse-sample") / "heading-split.json")
+    blob = subprocess.check_output([
+        "git", "show", f"{split['gold_commit']}:tools/library/parse-sample/gold.json",
+    ])
+    if hashlib.sha256(blob).hexdigest() != split["gold_sha256"]:
+        raise ValueError("frozen gold checksum mismatch")
+    selected = {(entry["doc"], page) for entry in split[partition] for page in entry["pages"]}
+    result = [page for page in json.loads(blob)["pages"] if (page["doc"], page["page"]) in selected]
+    if len(result) != len(selected) or len(selected) != 30:
+        raise ValueError("unexpected gold selection")
+    return result
+
+
+def build_sections(pages, kit, docling, split_headings=False):
+    import pypdfium2
+
+    loader = Path(__file__).resolve().parents[1] / "kit" / "kit.py"
+    reader_type = runpy.run_path(str(loader))["pypdf_module"]().PdfReader
+    plan = {row["phone"]: row["pc"] for row in headings.read_json(kit / "phone-plan.json")["items"]}
+    grouped = defaultdict(list)
+    for page in pages:
+        grouped[page["doc"]].append(page)
+    output = {}
+    for name, marks in grouped.items():
+        fallback = "library/files/Food & agriculture/Complete Guide to Home Canning (2009).pdf"
+        if name not in plan and name != "docs/Complete Guide to Home Canning (2009).pdf":
+            raise ValueError(f"missing PDF in plan: {name}")
+        source = kit / plan.get(name, fallback)
+        with source.open("rb") as pdf:
+            sha = hashlib.file_digest(pdf, "sha256").hexdigest()
+        if {page["sha256"] for page in marks} != {sha}:
+            raise ValueError(f"source checksum mismatch: {name}")
+        sections = []
+        reader = reader_type(str(source))
+        last = max(page["page"] for page in marks)
+        folder = docling / Path(name).stem if docling else None
+        model = headings.docling_marks(folder, last, sha)
+        with pypdfium2.PdfDocument(str(source)) as pdf:
+            for mark in marks:
+                number = mark["page"]
+                with closing(pdf[number - 1]) as page, closing(page.get_textpage()) as text:
+                    raw = text.get_text_range(0, text.count_chars())
+                    boundary_keys = set()
+                    if split_headings:
+                        printed, _ = headings.source_marks(reader.pages[number - 1], number)
+                        candidates = [*printed, *model[number]]
+                        boundary_keys = {headings.key(item.text) for item in candidates
+                                         if item.level is not None or item in model[number]}
+                    for start, end in headings.block_spans(raw, boundary_keys):
+                        block = raw[start:end]
+                        rects = []
+                        for i in range(start, end):
+                            if not raw[i].isspace():
+                                char = pypdfium2.raw.FPDFText_GetCharIndexFromTextIndex(text, i)
+                                if char >= 0:
+                                    rects.append(text.get_charbox(char))
+                        if not rects:
+                            continue
+                        left = min(r[0] for r in rects)
+                        bottom = min(r[1] for r in rects)
+                        right = max(r[2] for r in rects)
+                        top = max(r[3] for r in rects)
+                        sections.append({"pages": [number], "boxes": [[number, left, top, right, bottom]],
+                                         "text": block, "kind": "prose"})
+        if sections:
+            headings.assign(reader, sections, model)
+        for mark in marks:
+            number = mark["page"]
+            output[name, number] = [row for row in sections if row["pages"] == [number]]
+    return output
+
+
+def spelling(heading):
+    # Used only to describe misses. The published scorer still grades the real path.
+    text = re.sub(r"^(?:(?:chapter|section|appendix|part)\s+)?(?:\d+(?:[.-]\d+)*|[ivxlcdm]+)[.)]?\s+",
+                  "", heading, flags=re.I)
+    return "".join(scoring.tokens(text))
+
+
+def classify(wanted, candidates):
+    paths = {scoring.path_signature(path) for path in candidates}
+    expected = scoring.path_signature(wanted)
+    if not paths:
+        return "1 unaligned"
+    if paths == {expected}:
+        return "exact"
+    if len(paths) != 1:
+        return "2d ambiguous paths"
+    observed = next(iter(paths))
+    if len(expected) == len(observed) and tuple(map(spelling, expected)) == tuple(map(spelling, observed)):
+        return "2c spelling"
+    if len(expected) != len(observed):
+        if expected and observed and spelling(expected[-1]) == spelling(observed[-1]):
+            return "2b ancestor"
+        return "2a depth"
+    if expected and spelling(expected[-1]) == spelling(observed[-1]):
+        return "2b ancestor"
+    return "2d heading"
+
+
+def audit(pages, sections, match):
+    counts = Counter()
+    misses = defaultdict(list)
+    for page in pages:
+        rows = sections[page["doc"], page["page"]]
+        tables = scoring.table_links(page["tables"], [row for row in rows if row["kind"] == "table"])
+        table_index = warning_index = 0
+        for passage in page["passages"]:
+            if passage["kind"] == "table":
+                table = tables.get(table_index)
+                matched = [table] if table and scoring.visible_as_one_table(
+                    page["tables"][table_index]["rows"], table) else []
+                table_index += 1
+            elif passage["kind"] == "warning":
+                warning = page["warnings"][warning_index]
+                matched = [row for row in rows if scoring.exact(warning["text"]) in scoring.exact(row["text"])]
+                warning_index += 1
+            elif "exact" in passage:
+                matched = [row for row in rows if scoring.exact(passage["exact"]) in scoring.exact(row["text"])]
+            else:
+                matched = [row for row in rows if match(passage["anchor"], row["text"])]
+            paths = [row["path"] for row in matched]
+            issue = classify(passage["path"], paths)
+            counts[issue] += 1
+            if issue != "exact":
+                misses[issue].append({"doc": page["doc"], "page": page["page"], "kind": passage["kind"],
+                                      "gold": passage["path"], "output": paths})
+    return dict(counts), dict(misses)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("partition", choices=["tuning", "holdout"])
+    parser.add_argument("--kit", type=Path, required=True)
+    parser.add_argument("--docling", type=Path)
+    parser.add_argument("--sections", type=Path, help="read the saved section rows instead of extracting")
+    parser.add_argument("--save-sections", type=Path)
+    parser.add_argument("--split-headings", action="store_true")
+    parser.add_argument("--examples", action="store_true")
+    args = parser.parse_args()
+    pages = frozen_pages(args.partition)
+    if args.sections:
+        sections = {(doc, page): rows for doc, page, rows in headings.read_json(args.sections)}
+    else:
+        sections = build_sections(pages, args.kit, args.docling, args.split_headings)
+    if args.save_sections:
+        args.save_sections.write_text(json.dumps([[*key, rows] for key, rows in sections.items()]),
+                                      encoding="utf-8")
+    counts, misses = audit(pages, sections, scoring.anchor_found)
+    print(json.dumps(counts))
+    if args.examples:
+        for issue, entries in misses.items():
+            print(issue, json.dumps(entries[:5]))
+
+
+if __name__ == "__main__":
+    main()

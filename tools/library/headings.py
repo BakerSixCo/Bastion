@@ -17,7 +17,7 @@ NUMBERED = (
     (r"^(?:chapter|appendix|module|part)\s+(?:[a-z]|\d+|[ivxlcdm]+)\b", 1),
     (r"^[IVXLCDM]+\.\s+\S", 1),
     (r"^section\s+(?:[ivxlcdm]+|\d+)\b", 2),
-    (r"^\d+[-–—]\d+\.\s+\S", 3),
+    (r"^\d+[-â€“â€”]\d+\.\s+\S", 3),
     (r"^[a-z]\.\s+\S", 4),
 )
 BARE = re.compile(r"^(?:chapter|appendix|module|part)\s+(?:[a-z]|\d+|[ivxlcdm]+)\.?$", re.I)
@@ -43,6 +43,19 @@ def compact(text):
 
 def key(text):
     return " ".join(re.findall(r"\w+", text.casefold()))
+
+
+def block_spans(raw, heading_keys):
+    """Find independent heading boundaries in the original text stream."""
+    start = 0
+    for line in re.finditer(r"[^\r\n]*(?:\r\n|\n|\r|$)", raw):
+        text = line.group().strip()
+        if not text or key(text) in heading_keys:
+            if raw[start:line.start()].strip():
+                yield start, line.start()
+            start = line.start() if text else line.end()
+    if raw[start:].strip():
+        yield start, len(raw)
 
 
 def numbering(text, styled):
