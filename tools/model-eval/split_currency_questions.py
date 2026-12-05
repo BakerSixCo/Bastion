@@ -1,19 +1,34 @@
-"""Reproduce the currency corpus split, keeping topics and source documents together."""
+"""Reproduce the currency corpus split, keeping related topics, source pairs and cited pages together."""
 
 import argparse
 import hashlib
 import json
 from pathlib import Path
 import random
+from itertools import combinations
 
-SEED = 20261205
+SEED = 2026120502
+
+
+def leakage_keys(row):
+    acceptable = row["expected"]["sources"]
+    older = row["must_not_rank_above"]
+    keys = {("topic", row["group"])}
+    for ref in [*acceptable, *older]:
+        unit = "file_page" if "file_page" in ref else "file_line"
+        keys.add((unit, ref["sha256"], ref[unit]))
+    pairs = [(a, b) for a in acceptable for b in older]
+    if row["expected"]["mode"] == "side_by_side":
+        pairs.extend(combinations(acceptable, 2))
+    for a, b in pairs:
+        keys.add(("pair", *sorted((a["sha256"], b["sha256"]))))
+    return keys
 
 
 def partition(rows, seed):
     components = []
     for row in sorted(rows, key=lambda item: item["id"]):
-        witnesses = row["expected"]["sources"] + row.get("must_not_rank_above", [])
-        keys = {("topic", row["group"])} | {("document", ref["sha256"]) for ref in witnesses}
+        keys = leakage_keys(row)
         connected = [(k, v) for k, v in components if k & keys]
         components = [(k, v) for k, v in components if not k & keys]
         members = [row]

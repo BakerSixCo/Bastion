@@ -7,9 +7,56 @@ from contextlib import ExitStack, closing
 from hashlib import sha256
 import json
 import re
+import sys
 from pathlib import Path
 
 import pypdfium2 as pdf
+
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from split_currency_questions import leakage_keys
+
+
+# Clinical and household vocabulary can legitimately occur in both a question and a title.
+# Distinctive title words and institutional names still give retrieval an answer cue.
+COMMON_TITLE_WORDS = set("""
+a acute aid an and at bath best body boil burn care casualties casualty chest clinical
+cold combat control drinking emergency environment eye field first food for frostbite go
+guideline guidelines heat hold home illness in injuries injury into intervention learn
+management manual medical medicine of on operations or out park planning pocket potable
+practice prevention publication ready response safety safe severe shelter snakebite source standards
+stress support survival tactical temperature that the to trauma treatment use water weather
+when wilderness with wound wounds work
+""".split())
+ISSUER_TERMS = {
+    "aha", "alaska", "army", "atp", "cdc", "epa", "fda", "fema", "ifrc",
+    "jts", "noaa", "nps", "nih", "nwcg", "osha", "usda", "hhs", "icrc",
+    "world health organization", "red cross", "national park service",
+    "department of veterans affairs", "tb med", "cpg",
+}
+META_TERMS = {"instructions", "guidance", "source", "sources", "agree", "agrees", "disagree"}
+
+
+def banned_terms(row):
+    question = " ".join(re.findall(r"[a-z]+", row["question"].casefold()))
+    banned = ISSUER_TERMS | META_TERMS
+    for ref in row["expected"]["sources"]:
+        title = Path(ref["document"]).stem.casefold()
+        banned |= {
+            word for word in re.findall(r"[a-z]+", title)
+            if len(word) >= 4 and word not in COMMON_TITLE_WORDS
+        }
+    hits = {term for term in banned if f" {term} " in f" {question} "}
+    if re.search(r"\b(?:WHO|TC)\b", row["question"]):
+        hits.update(re.findall(r"\b(?:WHO|TC)\b", row["question"]))
+    return sorted(hits)
+
+
+def normalize_quote(value):
+    # PDF readers sometimes render a bullet as a C1 control; combining a page line
+    # break with adjacent whitespace must have the same effect on both texts.
+    value = re.sub(r"[\x00-\x1f\x7f-\x9f\u2022]", " ", value)
+    return " ".join(value.split())
 
 
 def check(tuning, holdout, kit, holdout_hash):
@@ -24,12 +71,12 @@ def check(tuning, holdout, kit, holdout_hash):
     if not all(groups) or groups[0] & groups[1]:
         raise ValueError("A split is empty or a topic appears in both splits")
 
-    def referenced_hashes(batch):
-        return {ref["sha256"] for row in batch["questions"]
-                for ref in [*row["expected"]["sources"], *row["must_not_rank_above"]]}
-
-    if referenced_hashes(batches[0]) & referenced_hashes(batches[1]):
-        raise ValueError("A source document appears in both splits")
+    overlap = [
+        set().union(*(leakage_keys(row) for row in batch["questions"]))
+        for batch in batches
+    ]
+    if overlap[0] & overlap[1]:
+        raise ValueError("A topic, source pair or document location appears in both splits")
 
     ids = set()
     digests = {}
@@ -44,18 +91,25 @@ def check(tuning, holdout, kit, holdout_hash):
                 if identifier in ids:
                     raise ValueError(f"Duplicate question: {identifier}")
                 ids.add(identifier)
+                cues = banned_terms(row)
+                if cues:
+                    raise ValueError(f"{identifier}: source cues in question: {', '.join(cues)}")
                 outcome = row["expected"]
                 gold = outcome["sources"]
                 lower = row["must_not_rank_above"]
                 mode = outcome["mode"]
                 if mode == "side_by_side":
-                    if len({ref["sha256"] for ref in gold}) < 2 or lower or outcome["older_guidance_label"] != "neither":
+                    if len({ref["sha256"] for ref in gold}) < 2 or outcome["older_guidance_label"] != "neither":
                         raise ValueError(f"{identifier}: tie must show both sources without an older label")
                 elif mode == "current_rank_first":
                     if not gold or not lower or outcome["older_guidance_label"] != "required_for_lower_rank_sources":
                         raise ValueError(f"{identifier}: ranked comparison requires current and older sources")
                 else:
                     raise ValueError(f"{identifier}: unknown evaluation mode")
+                if outcome["rank_policy"] != ("show_all_current" if mode == "side_by_side" else "any_acceptable_first"):
+                    raise ValueError(f"{identifier}: ranking policy conflicts with evaluation mode")
+                if outcome["lower_rank_sources_require_banner"] is not bool(lower):
+                    raise ValueError(f"{identifier}: lower-ranked sources require the older guidance banner")
                 for source in [*gold, *lower]:
                     document = (kit / source["document"]).resolve()
                     if not document.is_relative_to(kit):
@@ -86,10 +140,10 @@ def check(tuning, holdout, kit, holdout_hash):
                             if position > len(lines):
                                 raise ValueError(f"{identifier}: line outside {document.name}")
                             text_cache[key] = lines[position - 1]
-                    exact = " ".join(source["quote"].split())
+                    exact = normalize_quote(source["quote"])
                     if len(re.findall(r"\b\w+\b", exact)) < 8:
                         raise ValueError(f"{identifier}: quote must have at least eight words")
-                    count = " ".join(text_cache[key].split()).count(exact)
+                    count = normalize_quote(text_cache[key]).count(exact)
                     if count != 1:
                         raise ValueError(f"{identifier}: quote occurs {count} times in {document.name} {field} {position}")
                     citation_count += 1

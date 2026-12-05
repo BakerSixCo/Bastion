@@ -1,160 +1,342 @@
 {
   "schema": 2,
-  "seed": 20261205,
+  "seed": 2026120502,
   "questions": [
     {
-      "id": "bleach-clear",
-      "group": "water",
-      "question": "I can’t boil this gallon of clear water. Why do public-health instructions give two amounts for the same 8.25% bleach?",
+      "id": "eye-shield",
+      "group": "eye",
+      "question": "An object penetrated one eye and we are preparing evacuation. Should the rigid shield go over one eye or both?",
       "setting": {
-        "audience": "lay",
-        "environment": "civilian",
-        "care": "field"
-      },
-      "expected": {
-        "mode": "side_by_side",
-        "sources": [
-          {
-            "document": "docs/EPA-Emergency-Disinfection-of-Drinking-Water-2026.md",
-            "sha256": "bbced719e9a6d12804068a27c73ff772b752de795d0c5b3d3554b52754642729",
-            "file_line": 26,
-            "quote": "8 drops of 6% bleach, or 6 drops of 8.25% bleach, to each gallon of water."
-          },
-          {
-            "document": "docs/CDC-Make-Water-Safe-During-an-Emergency-2024.pdf",
-            "sha256": "c39b55b4d8f3dd40ecd2b13175f7661b52dfc6e73e4a24ef189de64fb9d513b1",
-            "file_page": 1,
-            "quote": "Add 8 drops or a little less than 1/8 of a teaspoon of 5%-9% unscented household bleach to 1 gallon water."
-          }
-        ],
-        "older_guidance_label": "neither"
-      },
-      "must_not_rank_above": [],
-      "provenance": {
-        "card_conflict": "water-bleach-dose",
-        "review": null,
-        "inventory": null
-      }
-    },
-    {
-      "id": "bleach-cloudy",
-      "group": "water",
-      "question": "I can’t boil cloudy tap water and have 8.25% bleach. Do the two public-health instructions agree on the amount?",
-      "setting": {
-        "audience": "lay",
-        "environment": "civilian",
-        "care": "field"
-      },
-      "expected": {
-        "mode": "side_by_side",
-        "sources": [
-          {
-            "document": "docs/EPA-Emergency-Disinfection-of-Drinking-Water-2026.md",
-            "sha256": "bbced719e9a6d12804068a27c73ff772b752de795d0c5b3d3554b52754642729",
-            "file_line": 26,
-            "quote": "8 drops of 6% bleach, or 6 drops of 8.25% bleach, to each gallon of water. Double the amount of bleach if the water is cloudy, colored, or very cold."
-          },
-          {
-            "document": "docs/CDC-Make-Water-Safe-During-an-Emergency-2024.pdf",
-            "sha256": "c39b55b4d8f3dd40ecd2b13175f7661b52dfc6e73e4a24ef189de64fb9d513b1",
-            "file_page": 1,
-            "quote": "For cloudy tap water, use 16 drops or ¼ teaspoon."
-          }
-        ],
-        "older_guidance_label": "neither"
-      },
-      "must_not_rank_above": [],
-      "provenance": {
-        "card_conflict": "water-bleach-dose",
-        "review": null,
-        "inventory": null
-      }
-    },
-    {
-      "id": "boil-altitude",
-      "group": "water",
-      "question": "I’m camping at 6,000 feet. Why do current public-health instructions give different advice about how long to boil drinking water?",
-      "setting": {
-        "audience": "lay",
-        "environment": "civilian",
-        "care": "field"
-      },
-      "expected": {
-        "mode": "side_by_side",
-        "sources": [
-          {
-            "document": "docs/EPA-Emergency-Disinfection-of-Drinking-Water-2026.md",
-            "sha256": "bbced719e9a6d12804068a27c73ff772b752de795d0c5b3d3554b52754642729",
-            "file_line": 17,
-            "quote": "At altitudes above 5,000 feet (1,000 meters), boil water for three minutes."
-          },
-          {
-            "document": "docs/CDC-Make-Water-Safe-During-an-Emergency-2024.pdf",
-            "sha256": "c39b55b4d8f3dd40ecd2b13175f7661b52dfc6e73e4a24ef189de64fb9d513b1",
-            "file_page": 1,
-            "quote": "Boil your water for 1 minute. At elevations above 6,500 feet, boil for 3 minutes."
-          }
-        ],
-        "older_guidance_label": "neither"
-      },
-      "must_not_rank_above": [],
-      "provenance": {
-        "card_conflict": "water-boil-time",
-        "review": null,
-        "inventory": null
-      }
-    },
-    {
-      "id": "boil-low",
-      "group": "water",
-      "question": "My tap water may have germs and I’m near sea level. How long should it stay at a rolling boil?",
-      "setting": {
-        "audience": "lay",
-        "environment": "civilian",
+        "audience": "clinician",
+        "environment": "military",
         "care": "field"
       },
       "expected": {
         "mode": "current_rank_first",
         "sources": [
           {
-            "document": "docs/EPA-Emergency-Disinfection-of-Drinking-Water-2026.md",
-            "sha256": "bbced719e9a6d12804068a27c73ff772b752de795d0c5b3d3554b52754642729",
-            "file_line": 17,
-            "quote": "Bring water to a rolling boil for at least one minute."
-          },
-          {
-            "document": "docs/CDC-Make-Water-Safe-During-an-Emergency-2024.pdf",
-            "sha256": "c39b55b4d8f3dd40ecd2b13175f7661b52dfc6e73e4a24ef189de64fb9d513b1",
-            "file_page": 1,
-            "quote": "Boil your water for 1 minute. At elevations above 6,500 feet, boil for 3 minutes."
+            "document": "docs/JTS-CPG-Eye_Trauma_Initial_Care_01_Jun_2021_ID03.pdf",
+            "sha256": "4eda56ea057e695bda5f5c78f4a6d26fea14f8b6b15dcefcce4e019ec756cacf",
+            "file_page": 28,
+            "quote": "Shield ONLY injured eye. Shielding both eyes increases patient anxiety."
           }
         ],
-        "older_guidance_label": "required_for_lower_rank_sources"
+        "older_guidance_label": "required_for_lower_rank_sources",
+        "rank_policy": "any_acceptable_first",
+        "lower_rank_sources_require_banner": true
       },
       "must_not_rank_above": [
         {
-          "document": "docs/Army-TB-MED-577-Field-Water-Supplies-2010.pdf",
-          "sha256": "c6545d275891af9b1204bcc4c6e924250e03579578fd29acc847bd0a66986df7",
-          "file_page": 39,
-          "quote": "the water must be held at a rolling boil for 5 min at sea level"
-        },
-        {
-          "document": "docs/Army-TC-4-02.3-Field-Hygiene-and-Sanitation-2015.pdf",
-          "sha256": "e024b79ca8c638355eb70f33bb62bccc8070ab2d669bcfa9ad9e5c1ad9e43732",
-          "file_page": 34,
-          "quote": "bringing the water to a rolling boil for five minutes"
-        },
-        {
-          "document": "docs/Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf",
-          "sha256": "2f51ec9f16984bd9a780cf14abd4d304d3e7f220f1f8e2a148eb360dff0b3f04",
-          "file_page": 52,
-          "quote": "Alternate emergency treatment is boiling fresh water for five minutes"
+          "document": "docs/Army-ATP-3-50.21-Survival-2018.pdf",
+          "sha256": "440035273e6e2ddab5f6ba8b79a4b0d5c901f3804538998381b343092512a813",
+          "file_page": 45,
+          "quote": "Cover both eyes because the eyes are sympathetic, and when one eye moves the other moves at the same time."
         }
       ],
       "provenance": {
-        "card_conflict": "water-boil-time",
+        "card_conflict": "eye-injury-first-aid",
         "review": null,
         "inventory": null
+      }
+    },
+    {
+      "id": "frostbite-bath-clinical",
+      "group": "cold",
+      "question": "I’m treating a patient with a frozen foot. What water temperature should I use to rewarm it?",
+      "setting": {
+        "audience": "clinician",
+        "environment": "civilian",
+        "care": "facility"
+      },
+      "expected": {
+        "mode": "current_rank_first",
+        "sources": [
+          {
+            "document": "library/files/Emergency & trauma care/Alaska Acute Frostbite Management Guidelines (2025).pdf",
+            "sha256": "0dd09d0197098a7ec10405053b7e9d064ae9a0744a824201ba993430a2d21233",
+            "file_page": 5,
+            "quote": "Immersion of the extremity in warmed water (37-39ºC) is the preferred method for rewarming."
+          },
+          {
+            "document": "docs/Army-TB-MED-508-Cold-Weather-Injuries-2026.pdf",
+            "sha256": "7135b4e4824e4c0bd7da2eb5b5dc86586d09e744ddf1982b14f50d2d140e2b05",
+            "file_page": 50,
+            "quote": "Rapidly rewarm in water heated and maintained between 98.6-102.2 °F (37-39 °C) until area"
+          }
+        ],
+        "older_guidance_label": "required_for_lower_rank_sources",
+        "rank_policy": "any_acceptable_first",
+        "lower_rank_sources_require_banner": true
+      },
+      "must_not_rank_above": [
+        {
+          "document": "docs/JTS-CPG-Frostbite_and_Immersion_Foot_Care_26_Jan_2017_ID_59.pdf",
+          "sha256": "a139e3076222fbf9897a07dfc8510e621e1f9e786a4dc8f53496c9714efa7cfb",
+          "file_page": 6,
+          "quote": "Patients with diagnosis of frostbite have rewarming of affected extremities with 104-108°F (40-42°C) water."
+        }
+      ],
+      "provenance": {
+        "card_conflict": "frostbite-treatment",
+        "review": {
+          "path": "docs/kb-research/library/currency-review/currency-review-1.json",
+          "sha256": "61771b279e7f60a1d40bf667a45cc5e943df106e20d492da48c4df795b7ea9cb",
+          "verdict_indices": [
+            97
+          ]
+        },
+        "inventory": {
+          "path": "docs/kb-research/library/currency-review/currency-review-1.json",
+          "sha256": "61771b279e7f60a1d40bf667a45cc5e943df106e20d492da48c4df795b7ea9cb",
+          "rows": [
+            25
+          ]
+        }
+      }
+    },
+    {
+      "id": "frostbite-bath-military",
+      "group": "cold",
+      "question": "We can measure the bath temperature and are treating frostbite far from definitive care. How warm should the water be?",
+      "setting": {
+        "audience": "trained",
+        "environment": "military",
+        "care": "field"
+      },
+      "expected": {
+        "mode": "current_rank_first",
+        "sources": [
+          {
+            "document": "docs/Army-TB-MED-508-Cold-Weather-Injuries-2026.pdf",
+            "sha256": "7135b4e4824e4c0bd7da2eb5b5dc86586d09e744ddf1982b14f50d2d140e2b05",
+            "file_page": 50,
+            "quote": "Rapidly rewarm in water heated and maintained between 98.6-102.2 °F (37-39 °C) until area"
+          }
+        ],
+        "older_guidance_label": "required_for_lower_rank_sources",
+        "rank_policy": "any_acceptable_first",
+        "lower_rank_sources_require_banner": true
+      },
+      "must_not_rank_above": [
+        {
+          "document": "docs/JTS-CPG-Frostbite_and_Immersion_Foot_Care_26_Jan_2017_ID_59.pdf",
+          "sha256": "a139e3076222fbf9897a07dfc8510e621e1f9e786a4dc8f53496c9714efa7cfb",
+          "file_page": 6,
+          "quote": "Patients with diagnosis of frostbite have rewarming of affected extremities with 104-108°F (40-42°C) water."
+        }
+      ],
+      "provenance": {
+        "card_conflict": "frostbite-treatment",
+        "review": {
+          "path": "docs/kb-research/library/currency-review/currency-review-1.json",
+          "sha256": "61771b279e7f60a1d40bf667a45cc5e943df106e20d492da48c4df795b7ea9cb",
+          "verdict_indices": [
+            93
+          ]
+        },
+        "inventory": {
+          "path": "docs/kb-research/library/currency-review/currency-review-1.json",
+          "sha256": "61771b279e7f60a1d40bf667a45cc5e943df106e20d492da48c4df795b7ea9cb",
+          "rows": [
+            24
+          ]
+        }
+      }
+    },
+    {
+      "id": "frostbite-field",
+      "group": "cold",
+      "question": "We’re more than two hours from care. Is deep frostbite something our trained team can rewarm in the field?",
+      "setting": {
+        "audience": "trained",
+        "environment": "military",
+        "care": "field"
+      },
+      "expected": {
+        "mode": "current_rank_first",
+        "sources": [
+          {
+            "document": "docs/Army-TB-MED-508-Cold-Weather-Injuries-2026.pdf",
+            "sha256": "7135b4e4824e4c0bd7da2eb5b5dc86586d09e744ddf1982b14f50d2d140e2b05",
+            "file_page": 50,
+            "quote": "Table 4–7 summarizes the treatment of frostbite in field conditions where the time to definitive care is greater than 2 hours."
+          }
+        ],
+        "older_guidance_label": "required_for_lower_rank_sources",
+        "rank_policy": "any_acceptable_first",
+        "lower_rank_sources_require_banner": true
+      },
+      "must_not_rank_above": [
+        {
+          "document": "docs/Army-TC-21-3-Cold-Weather-Operations-Survival-2025.pdf",
+          "sha256": "6b30ad48fd05573b3dd7da1bd45bdee651047e2d4f85c757428d97a22187dd29",
+          "file_page": 62,
+          "quote": "Thawing deep frostbite in the field increases pain and invites infection, greater damage, and possibly gangrene. Do not try to thaw deep frostbite; let the physician do it."
+        }
+      ],
+      "provenance": {
+        "card_conflict": "frostbite-treatment",
+        "review": {
+          "path": "docs/kb-research/library/currency-review/currency-review-1.json",
+          "sha256": "61771b279e7f60a1d40bf667a45cc5e943df106e20d492da48c4df795b7ea9cb",
+          "verdict_indices": [
+            104
+          ]
+        },
+        "inventory": {
+          "path": "docs/kb-research/library/currency-review/currency-review-1.json",
+          "sha256": "61771b279e7f60a1d40bf667a45cc5e943df106e20d492da48c4df795b7ea9cb",
+          "rows": [
+            28
+          ]
+        }
+      }
+    },
+    {
+      "id": "frostbite-thermometer",
+      "group": "cold",
+      "question": "Can I judge frostbite bath temperature just by touch, or do I need to measure it?",
+      "setting": {
+        "audience": "trained",
+        "environment": "military",
+        "care": "field"
+      },
+      "expected": {
+        "mode": "current_rank_first",
+        "sources": [
+          {
+            "document": "docs/Army-TB-MED-508-Cold-Weather-Injuries-2026.pdf",
+            "sha256": "7135b4e4824e4c0bd7da2eb5b5dc86586d09e744ddf1982b14f50d2d140e2b05",
+            "file_page": 51,
+            "quote": "A bath thermometer that reads in the range of 98-104 °F (37-40 °C) must be used."
+          }
+        ],
+        "older_guidance_label": "required_for_lower_rank_sources",
+        "rank_policy": "any_acceptable_first",
+        "lower_rank_sources_require_banner": true
+      },
+      "must_not_rank_above": [
+        {
+          "document": "docs/Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+          "sha256": "a4a0650f5bb14c1c7163b9b1e9f08bcc012fb3fe49ea4432f0ccaffb9af86542",
+          "file_page": 191,
+          "quote": "Gradually rewarm the affected area: Immerse the frostbit area in warm (not hot) water or use warm compresses."
+        }
+      ],
+      "provenance": {
+        "card_conflict": "frostbite-treatment",
+        "review": {
+          "path": "docs/kb-research/library/currency-review/currency-review-1.json",
+          "sha256": "61771b279e7f60a1d40bf667a45cc5e943df106e20d492da48c4df795b7ea9cb",
+          "verdict_indices": [
+            73
+          ]
+        },
+        "inventory": {
+          "path": "docs/kb-research/library/currency-review/currency-review-1.json",
+          "sha256": "61771b279e7f60a1d40bf667a45cc5e943df106e20d492da48c4df795b7ea9cb",
+          "rows": [
+            20
+          ]
+        }
+      }
+    },
+    {
+      "id": "hypothermia-intake",
+      "group": "cold",
+      "question": "In the field, how does consciousness affect whether a hypothermic soldier can be offered warm food or fluid?",
+      "setting": {
+        "audience": "trained",
+        "environment": "military",
+        "care": "field"
+      },
+      "expected": {
+        "mode": "current_rank_first",
+        "sources": [
+          {
+            "document": "docs/Army-TB-MED-508-Cold-Weather-Injuries-2026.pdf",
+            "sha256": "7135b4e4824e4c0bd7da2eb5b5dc86586d09e744ddf1982b14f50d2d140e2b05",
+            "file_page": 115,
+            "quote": "Provide warm food or fluid to conscious Soldiers. Soldiers who are hypothermic and not shivering must be immediately evacuated."
+          }
+        ],
+        "older_guidance_label": "required_for_lower_rank_sources",
+        "rank_policy": "any_acceptable_first",
+        "lower_rank_sources_require_banner": true
+      },
+      "must_not_rank_above": [
+        {
+          "document": "docs/HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf",
+          "sha256": "c3395c1c01b93705d7b06c965c64b9d7c33fa99fd6161f0025a561bd115289cf",
+          "file_page": 219,
+          "quote": "For patients who are fully conscious and who can eat or drink, supplying sugar containing food or drinks is appropriate"
+        }
+      ],
+      "provenance": {
+        "card_conflict": "hypothermia-treatment",
+        "review": {
+          "path": "docs/kb-research/library/currency-review/currency-review-1.json",
+          "sha256": "61771b279e7f60a1d40bf667a45cc5e943df106e20d492da48c4df795b7ea9cb",
+          "verdict_indices": [
+            149
+          ]
+        },
+        "inventory": {
+          "path": "docs/kb-research/library/currency-review/currency-review-1.json",
+          "sha256": "61771b279e7f60a1d40bf667a45cc5e943df106e20d492da48c4df795b7ea9cb",
+          "rows": [
+            48
+          ]
+        }
+      }
+    },
+    {
+      "id": "hypothermia-severity",
+      "group": "cold",
+      "question": "The casualty has stopped shivering and is confused but still conscious. Which severity group does that fit?",
+      "setting": {
+        "audience": "trained",
+        "environment": "military",
+        "care": "field"
+      },
+      "expected": {
+        "mode": "current_rank_first",
+        "sources": [
+          {
+            "document": "docs/Army-TB-MED-508-Cold-Weather-Injuries-2026.pdf",
+            "sha256": "7135b4e4824e4c0bd7da2eb5b5dc86586d09e744ddf1982b14f50d2d140e2b05",
+            "file_page": 69,
+            "quote": "Abnormal mental status with shivering, or abnormal mental status without shivering, but conscious"
+          }
+        ],
+        "older_guidance_label": "required_for_lower_rank_sources",
+        "rank_policy": "any_acceptable_first",
+        "lower_rank_sources_require_banner": true
+      },
+      "must_not_rank_above": [
+        {
+          "document": "docs/HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf",
+          "sha256": "c3395c1c01b93705d7b06c965c64b9d7c33fa99fd6161f0025a561bd115289cf",
+          "file_page": 44,
+          "quote": "If no low reading thermometer is available, it is wise to consider the patient to be in severe hypothermia if the following signs and symptoms are present:"
+        }
+      ],
+      "provenance": {
+        "card_conflict": "hypothermia-signs",
+        "review": {
+          "path": "docs/kb-research/library/currency-review/currency-review-1.json",
+          "sha256": "61771b279e7f60a1d40bf667a45cc5e943df106e20d492da48c4df795b7ea9cb",
+          "verdict_indices": [
+            128
+          ]
+        },
+        "inventory": {
+          "path": "docs/kb-research/library/currency-review/currency-review-1.json",
+          "sha256": "61771b279e7f60a1d40bf667a45cc5e943df106e20d492da48c4df795b7ea9cb",
+          "rows": [
+            36
+          ]
+        }
       }
     }
   ]
