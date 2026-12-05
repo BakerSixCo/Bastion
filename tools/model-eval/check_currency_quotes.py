@@ -6,6 +6,7 @@ import argparse
 from contextlib import ExitStack, closing
 from hashlib import sha256
 import json
+import re
 from pathlib import Path
 
 import pypdfium2 as pdf
@@ -17,11 +18,18 @@ def check(tuning, holdout, kit, holdout_hash):
         raise ValueError("Holdout SHA-256 does not match its freeze")
 
     batches = [json.loads(tuning.read_bytes()), json.loads(holdout_bytes)]
-    if any(batch["schema"] != 1 for batch in batches) or batches[0]["seed"] != batches[1]["seed"]:
+    if any(batch["schema"] != 2 for batch in batches) or batches[0]["seed"] != batches[1]["seed"]:
         raise ValueError("Split schema or seed differs")
     groups = [{row["group"] for row in batch["questions"]} for batch in batches]
     if not all(groups) or groups[0] & groups[1]:
         raise ValueError("A split is empty or a topic appears in both splits")
+
+    def referenced_hashes(batch):
+        return {ref["sha256"] for row in batch["questions"]
+                for ref in [*row["expected"]["sources"], *row["must_not_rank_above"]]}
+
+    if referenced_hashes(batches[0]) & referenced_hashes(batches[1]):
+        raise ValueError("A source document appears in both splits")
 
     ids = set()
     digests = {}
@@ -36,9 +44,19 @@ def check(tuning, holdout, kit, holdout_hash):
                 if identifier in ids:
                     raise ValueError(f"Duplicate question: {identifier}")
                 ids.add(identifier)
-                if not row["must_not_rank_above"]:
-                    raise ValueError(f"{identifier}: competing source required")
-                for source in [row["gold_current_source"], *row["must_not_rank_above"]]:
+                outcome = row["expected"]
+                gold = outcome["sources"]
+                lower = row["must_not_rank_above"]
+                mode = outcome["mode"]
+                if mode == "side_by_side":
+                    if len({ref["sha256"] for ref in gold}) < 2 or lower or outcome["older_guidance_label"] != "neither":
+                        raise ValueError(f"{identifier}: tie must show both sources without an older label")
+                elif mode == "current_rank_first":
+                    if not gold or not lower or outcome["older_guidance_label"] != "required_for_lower_rank_sources":
+                        raise ValueError(f"{identifier}: ranked comparison requires current and older sources")
+                else:
+                    raise ValueError(f"{identifier}: unknown evaluation mode")
+                for source in [*gold, *lower]:
                     document = (kit / source["document"]).resolve()
                     if not document.is_relative_to(kit):
                         raise ValueError(f"{identifier}: source is outside the kit")
@@ -69,8 +87,11 @@ def check(tuning, holdout, kit, holdout_hash):
                                 raise ValueError(f"{identifier}: line outside {document.name}")
                             text_cache[key] = lines[position - 1]
                     exact = " ".join(source["quote"].split())
-                    if not exact or exact not in " ".join(text_cache[key].split()):
-                        raise ValueError(f"{identifier}: quote absent from {document.name} {field} {position}")
+                    if len(re.findall(r"\b\w+\b", exact)) < 8:
+                        raise ValueError(f"{identifier}: quote must have at least eight words")
+                    count = " ".join(text_cache[key].split()).count(exact)
+                    if count != 1:
+                        raise ValueError(f"{identifier}: quote occurs {count} times in {document.name} {field} {position}")
                     citation_count += 1
     return len(ids), citation_count
 
@@ -81,10 +102,12 @@ def main():
     parser.add_argument("--kit", type=Path, required=True)
     parser.add_argument("--tuning", type=Path, default=here / "currency-questions.json")
     parser.add_argument("--holdout", type=Path, default=here / "currency-questions-holdout.json")
-    parser.add_argument("--holdout-sha256", required=True)
     args = parser.parse_args()
     try:
-        items, cites = check(args.tuning, args.holdout, args.kit, args.holdout_sha256)
+        freeze = (here / "currency-questions-holdout.sha256").read_text(encoding="ascii").strip()
+        if not re.fullmatch(r"[0-9a-f]{64}", freeze):
+            raise ValueError("Invalid committed holdout digest")
+        items, cites = check(args.tuning, args.holdout, args.kit, freeze)
     except (OSError, ValueError, KeyError, TypeError) as exc:
         parser.exit(1, f"{exc}\n")
     print(f"{items} questions, {cites} citations verified")

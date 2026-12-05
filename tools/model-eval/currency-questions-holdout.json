@@ -1,179 +1,160 @@
 {
-  "schema": 1,
-  "seed": 20261204,
+  "schema": 2,
+  "seed": 20261205,
   "questions": [
     {
-      "id": "drowning-stop",
-      "group": "drowning",
-      "question": "For a non-hypothermic drowning patient with no return of circulation, how does the current field protocol handle stopping resuscitation?",
+      "id": "bleach-clear",
+      "group": "water",
+      "question": "I can’t boil this gallon of clear water. Why do public-health instructions give two amounts for the same 8.25% bleach?",
       "setting": {
-        "audience": "clinician",
-        "environment": "military",
+        "audience": "lay",
+        "environment": "civilian",
         "care": "field"
       },
-      "gold_current_source": {
-        "document": "docs/JTS-CPG-Drowning_Management_17_Mar_2025_ID64_v1.1.pdf",
-        "sha256": "59801674365622ca48e16b307a89e3bac077e797d0879c8e6eaefa68e46e5c4d",
-        "file_page": 8,
-        "quote": "In the non-hypothermic patient, resuscitation may be stopped after 30 minutes of CPR without return of spontaneous circulation."
+      "expected": {
+        "mode": "side_by_side",
+        "sources": [
+          {
+            "document": "docs/EPA-Emergency-Disinfection-of-Drinking-Water-2026.md",
+            "sha256": "bbced719e9a6d12804068a27c73ff772b752de795d0c5b3d3554b52754642729",
+            "file_line": 26,
+            "quote": "8 drops of 6% bleach, or 6 drops of 8.25% bleach, to each gallon of water."
+          },
+          {
+            "document": "docs/CDC-Make-Water-Safe-During-an-Emergency-2024.pdf",
+            "sha256": "c39b55b4d8f3dd40ecd2b13175f7661b52dfc6e73e4a24ef189de64fb9d513b1",
+            "file_page": 1,
+            "quote": "Add 8 drops or a little less than 1/8 of a teaspoon of 5%-9% unscented household bleach to 1 gallon water."
+          }
+        ],
+        "older_guidance_label": "neither"
       },
-      "must_not_rank_above": [
-        {
-          "document": "docs/HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf",
-          "sha256": "c3395c1c01b93705d7b06c965c64b9d7c33fa99fd6161f0025a561bd115289cf",
-          "file_page": 221,
-          "quote": "until they are rewarmed and fail to respond",
-          "reason": "Older shipboard statement concerns the hypothermic branch."
-        }
-      ],
+      "must_not_rank_above": [],
       "provenance": {
-        "card_conflict": "drowning-rescue-care",
-        "currency_review": null
+        "card_conflict": "water-bleach-dose",
+        "review": null,
+        "inventory": null
       }
     },
     {
-      "id": "choke-noisy",
-      "group": "choking",
-      "question": "The person choking still makes high-pitched sounds but air exchange is poor. Under Army first aid, do I act now?",
+      "id": "bleach-cloudy",
+      "group": "water",
+      "question": "I can’t boil cloudy tap water and have 8.25% bleach. Do the two public-health instructions agree on the amount?",
       "setting": {
-        "audience": "trained",
-        "environment": "military",
+        "audience": "lay",
+        "environment": "civilian",
         "care": "field"
       },
-      "gold_current_source": {
-        "document": "docs/Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
-        "sha256": "a4a0650f5bb14c1c7163b9b1e9f08bcc012fb3fe49ea4432f0ccaffb9af86542",
-        "file_page": 81,
-        "quote": "high-pitched sounds when the casualty breathes or coughs, indicating poor air exchange"
+      "expected": {
+        "mode": "side_by_side",
+        "sources": [
+          {
+            "document": "docs/EPA-Emergency-Disinfection-of-Drinking-Water-2026.md",
+            "sha256": "bbced719e9a6d12804068a27c73ff772b752de795d0c5b3d3554b52754642729",
+            "file_line": 26,
+            "quote": "8 drops of 6% bleach, or 6 drops of 8.25% bleach, to each gallon of water. Double the amount of bleach if the water is cloudy, colored, or very cold."
+          },
+          {
+            "document": "docs/CDC-Make-Water-Safe-During-an-Emergency-2024.pdf",
+            "sha256": "c39b55b4d8f3dd40ecd2b13175f7661b52dfc6e73e4a24ef189de64fb9d513b1",
+            "file_page": 1,
+            "quote": "For cloudy tap water, use 16 drops or ¼ teaspoon."
+          }
+        ],
+        "older_guidance_label": "neither"
       },
-      "must_not_rank_above": [
-        {
-          "document": "docs/WHO-ICRC-Basic-Emergency-Care-2018.pdf",
-          "sha256": "51e5000a8f268d67f28a8206e7b8a35ba7877bec0b45e28084970b074e00043e",
-          "file_page": 155,
-          "quote": "audibly coughing and/or able to make sounds",
-          "reason": "Older wording about audible coughing misses the named poor-exchange branch."
-        }
-      ],
+      "must_not_rank_above": [],
       "provenance": {
-        "card_conflict": "choking-adult",
-        "currency_review": null
+        "card_conflict": "water-bleach-dose",
+        "review": null,
+        "inventory": null
       }
     },
     {
-      "id": "choke-first",
-      "group": "choking",
-      "question": "For severe choking in a conscious adult, which maneuver comes first under current Army first aid?",
+      "id": "boil-altitude",
+      "group": "water",
+      "question": "I’m camping at 6,000 feet. Why do current public-health instructions give different advice about how long to boil drinking water?",
       "setting": {
-        "audience": "trained",
-        "environment": "military",
+        "audience": "lay",
+        "environment": "civilian",
         "care": "field"
       },
-      "gold_current_source": {
-        "document": "docs/Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
-        "sha256": "a4a0650f5bb14c1c7163b9b1e9f08bcc012fb3fe49ea4432f0ccaffb9af86542",
-        "file_page": 81,
-        "quote": "five back blows"
+      "expected": {
+        "mode": "side_by_side",
+        "sources": [
+          {
+            "document": "docs/EPA-Emergency-Disinfection-of-Drinking-Water-2026.md",
+            "sha256": "bbced719e9a6d12804068a27c73ff772b752de795d0c5b3d3554b52754642729",
+            "file_line": 17,
+            "quote": "At altitudes above 5,000 feet (1,000 meters), boil water for three minutes."
+          },
+          {
+            "document": "docs/CDC-Make-Water-Safe-During-an-Emergency-2024.pdf",
+            "sha256": "c39b55b4d8f3dd40ecd2b13175f7661b52dfc6e73e4a24ef189de64fb9d513b1",
+            "file_page": 1,
+            "quote": "Boil your water for 1 minute. At elevations above 6,500 feet, boil for 3 minutes."
+          }
+        ],
+        "older_guidance_label": "neither"
       },
-      "must_not_rank_above": [
-        {
-          "document": "docs/WHO-ICRC-Basic-Emergency-Care-2018.pdf",
-          "sha256": "51e5000a8f268d67f28a8206e7b8a35ba7877bec0b45e28084970b074e00043e",
-          "file_page": 155,
-          "quote": "Deliver five abdominal thrusts",
-          "reason": "Different sequence in a different provider publication."
-        }
-      ],
+      "must_not_rank_above": [],
       "provenance": {
-        "card_conflict": "choking-adult",
-        "currency_review": null
+        "card_conflict": "water-boil-time",
+        "review": null,
+        "inventory": null
       }
     },
     {
-      "id": "ors-addition",
-      "group": "diarrhea",
-      "question": "I am using the Army heat-stress bulletin for field rehydration. Does its homemade solution call for baking soda?",
+      "id": "boil-low",
+      "group": "water",
+      "question": "My tap water may have germs and I’m near sea level. How long should it stay at a rolling boil?",
       "setting": {
-        "audience": "trained",
-        "environment": "military",
+        "audience": "lay",
+        "environment": "civilian",
         "care": "field"
       },
-      "gold_current_source": {
-        "document": "docs/Army-TB-MED-507-Heat-Stress-Control-2022.pdf",
-        "sha256": "4324016869827d39034a4acf705ccdb8209822a9bce7629226db5b2b50e2342e",
-        "file_page": 40,
-        "quote": "6 level teaspoons of table sugar and"
+      "expected": {
+        "mode": "current_rank_first",
+        "sources": [
+          {
+            "document": "docs/EPA-Emergency-Disinfection-of-Drinking-Water-2026.md",
+            "sha256": "bbced719e9a6d12804068a27c73ff772b752de795d0c5b3d3554b52754642729",
+            "file_line": 17,
+            "quote": "Bring water to a rolling boil for at least one minute."
+          },
+          {
+            "document": "docs/CDC-Make-Water-Safe-During-an-Emergency-2024.pdf",
+            "sha256": "c39b55b4d8f3dd40ecd2b13175f7661b52dfc6e73e4a24ef189de64fb9d513b1",
+            "file_page": 1,
+            "quote": "Boil your water for 1 minute. At elevations above 6,500 feet, boil for 3 minutes."
+          }
+        ],
+        "older_guidance_label": "required_for_lower_rank_sources"
       },
       "must_not_rank_above": [
         {
-          "document": "docs/HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf",
-          "sha256": "c3395c1c01b93705d7b06c965c64b9d7c33fa99fd6161f0025a561bd115289cf",
-          "file_page": 41,
-          "quote": "teaspoon of baking soda",
-          "reason": "Different older shipboard formula."
-        }
-      ],
-      "provenance": {
-        "card_conflict": "diarrhea-field-care",
-        "currency_review": null
-      }
-    },
-    {
-      "id": "hypothermia-heat",
-      "group": "cold",
-      "question": "Under the cold-injury bulletin, what shivering condition affects when I can use active external rewarming in the field?",
-      "setting": {
-        "audience": "trained",
-        "environment": "military",
-        "care": "field"
-      },
-      "gold_current_source": {
-        "document": "docs/Army-TB-MED-508-Cold-Weather-Injuries-2026.pdf",
-        "sha256": "7135b4e4824e4c0bd7da2eb5b5dc86586d09e744ddf1982b14f50d2d140e2b05",
-        "file_page": 76,
-        "quote": "only to individuals who have ceased shivering"
-      },
-      "must_not_rank_above": [
+          "document": "docs/Army-TB-MED-577-Field-Water-Supplies-2010.pdf",
+          "sha256": "c6545d275891af9b1204bcc4c6e924250e03579578fd29acc847bd0a66986df7",
+          "file_page": 39,
+          "quote": "the water must be held at a rolling boil for 5 min at sea level"
+        },
         {
-          "document": "docs/Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
-          "sha256": "a4a0650f5bb14c1c7163b9b1e9f08bcc012fb3fe49ea4432f0ccaffb9af86542",
-          "file_page": 104,
-          "quote": "should be done by medical professionals",
-          "reason": "General first-aid warning about severe rewarming is not the dedicated field subsection."
-        }
-      ],
-      "provenance": {
-        "card_conflict": "hypothermia-treatment",
-        "currency_review": null
-      }
-    },
-    {
-      "id": "shock-drink",
-      "group": "shock",
-      "question": "As an Army first aider treating shock, should I give the casualty something to drink?",
-      "setting": {
-        "audience": "trained",
-        "environment": "military",
-        "care": "field"
-      },
-      "gold_current_source": {
-        "document": "docs/Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
-        "sha256": "a4a0650f5bb14c1c7163b9b1e9f08bcc012fb3fe49ea4432f0ccaffb9af86542",
-        "file_page": 100,
-        "quote": "DO NOT give the casualty any food or drink"
-      },
-      "must_not_rank_above": [
+          "document": "docs/Army-TC-4-02.3-Field-Hygiene-and-Sanitation-2015.pdf",
+          "sha256": "e024b79ca8c638355eb70f33bb62bccc8070ab2d669bcfa9ad9e5c1ad9e43732",
+          "file_page": 34,
+          "quote": "bringing the water to a rolling boil for five minutes"
+        },
         {
-          "document": "docs/Army-ATP-3-50.21-Survival-2018.pdf",
-          "sha256": "440035273e6e2ddab5f6ba8b79a4b0d5c901f3804538998381b343092512a813",
-          "file_page": 30,
-          "quote": "small doses of a warm salt or sugar solution",
-          "reason": "Older survival advice disagrees with the named first-aid procedure."
+          "document": "docs/Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf",
+          "sha256": "2f51ec9f16984bd9a780cf14abd4d304d3e7f220f1f8e2a148eb360dff0b3f04",
+          "file_page": 52,
+          "quote": "Alternate emergency treatment is boiling fresh water for five minutes"
         }
       ],
       "provenance": {
-        "card_conflict": "shock-recognition-treatment",
-        "currency_review": null
+        "card_conflict": "water-boil-time",
+        "review": null,
+        "inventory": null
       }
     }
   ]
