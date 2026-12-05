@@ -8,7 +8,7 @@ import unittest
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 
-from overlap import CONTENT_DATES, choose_candidate, edition_interval, source_entry
+from overlap import CONTENT_DATES, choose_candidate, edition_interval, is_review_due, source_entry
 
 
 class RegisterTests(unittest.TestCase):
@@ -65,6 +65,8 @@ class RegisterTests(unittest.TestCase):
             ("© ICRC, May 2010", (date(2010, 5, 1), date(2010, 5, 31))),
             ("13th Edition April 15, 2019", (date(2019, 4, 15), date(2019, 4, 15))),
             ("© World Health Organization 2020", (date(2020, 1, 1), date(2020, 12, 31))),
+            ("Revised and reprinted, May 2007", (date(2007, 5, 1), date(2007, 5, 31))),
+            ("Update: June 2024", (date(2024, 6, 1), date(2024, 6, 30))),
             ("Second edition", None),
             ("World Magnetic Model for 2025-2030", None),
             ("31 February 2023", None),
@@ -72,14 +74,55 @@ class RegisterTests(unittest.TestCase):
             with self.subTest(printed=printed):
                 self.assertEqual(edition_interval(dict(entry, editionPrinted={"text": printed})), expected)
 
+    def test_review_operation_and_printing_dates_are_not_editions(self):
+        entry = {"edition": "2026", "flags": ["edition-printed-differs"]}
+        for line in (
+            "FN125 (Reviewed Aug. 2022)",
+            "The Code came into operation on 1 September 1989",
+            "Effective 2024-02-01",
+            "Seventh Printing, December 2023",
+            "Reprinted September 1982",
+        ):
+            with self.subTest(line=line):
+                self.assertIsNone(edition_interval(dict(entry, editionPrinted={"text": line})))
+
+    def test_null_printed_edition(self):
+        entry = {"edition": "2026", "flags": ["edition-printed-differs"], "editionPrinted": None}
+        self.assertIsNone(edition_interval(entry))
+
+    def test_each_volume_uses_its_own_edition(self):
+        entry = {"edition": "1989", "flags": ["edition-printed-differs"],
+                 "editionPrinted": {"text": "March 2010"}}
+        self.assertIsNone(edition_interval(dict(entry, title="Nursery Manual, volumes 1–7")))
+        self.assertIsNone(edition_interval(dict(entry, file="Nursery Manual, vols. 1-7.pdf")))
+        self.assertEqual(edition_interval(dict(entry, title="Nursery Manual, Volume 7")),
+                         (date(2010, 3, 1), date(2010, 3, 31)))
+        self.assertEqual(edition_interval(dict(entry, title="Nursery Manual, Volume 4",
+                                               editionPrinted={"text": "1989"})),
+                         (date(1989, 1, 1), date(1989, 12, 31)))
+
+    def test_review_window_uses_earliest_possible_day(self):
+        today = date(2026, 12, 5)
+        for edition, due in (("2021", True), ("2022", False),
+                             ("2021-12", True), ("2022-01", False),
+                             ("2021-12-04", True), ("2021-12-05", False),
+                             ("2021-12-06", False), (None, True)):
+            with self.subTest(edition=edition):
+                self.assertEqual(is_review_due(edition_interval({"edition": edition}), today), due)
+        self.assertFalse(is_review_due(edition_interval({"edition": "2019-02-28"}), date(2024, 2, 29)))
+
     def test_numeric_cfr_printed_date(self):
         entry = {"file": "47 CFR Part 15.pdf", "edition": "2026", "flags": ["edition-printed-differs"],
                  "editionPrinted": {"text": "10–1–25 Edition"}}
         self.assertEqual(edition_interval(entry), (date(2025, 10, 1), date(2025, 10, 1)))
 
     def test_reprint_content_date_drives_order_and_review_window(self):
-        for digest, evidence in CONTENT_DATES.items():
-            with self.subTest(file=evidence["file"]):
+        reprints = {"Geology (2013).pdf", "Facility Sanitation Controls and Inspections (2019).pdf"}
+        for file in reprints:
+            digest, evidence = next(
+                (sha, item) for sha, item in CONTENT_DATES.items() if item["file"] == file
+            )
+            with self.subTest(file=file):
                 entry, authority = self.candidate(evidence["file"],2025,1)
                 entry["sha256"] = digest
                 expected = date.fromisoformat(evidence["date"])
@@ -89,6 +132,22 @@ class RegisterTests(unittest.TestCase):
                                  "recent.pdf")
                 entry["sha256"] = "different-copy"
                 self.assertEqual(edition_interval(entry)[0],date(2025,1,1))
+
+    def test_verified_wrong_edition_and_substantive_revision_are_digest_bound(self):
+        examples = {
+            "Wood-Frame House Construction (1989).pdf": (None, (date(1955, 2, 1), date(1955, 2, 28)),
+                                                        "February 1955"),
+            "Rocks and Minerals of Pennsylvania (2023).pdf": ((date(2013, 4, 1), date(2013, 4, 30)),
+                                                            (date(2004, 5, 1), date(2004, 5, 31)),
+                                                            "Fourth Edition, May 2004"),
+        }
+        for file, (verified, ordinary, line) in examples.items():
+            with self.subTest(file=file):
+                digest = next(sha for sha, evidence in CONTENT_DATES.items() if evidence["file"] == file)
+                entry = {"file": file, "edition": "2025", "flags": ["edition-printed-differs"],
+                         "editionPrinted": {"text": line}}
+                self.assertEqual(edition_interval(dict(entry, sha256=digest)), verified)
+                self.assertEqual(edition_interval(dict(entry, sha256="different")), ordinary)
 
     def test_date_resolves_equally_ranked_nondedicated_sources(self):
         rows = [self.candidate("older.pdf",2023,2),self.candidate("newer.pdf",2025,2)]
