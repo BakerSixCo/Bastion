@@ -243,7 +243,8 @@ class MeshInboxService : NotificationListenerService() {
             val isNew = inbox.add(m.timestamp, sender, channel, text)
             // Only brand-new messages can trigger an automatic answer (never a re-announced one).
             if (isNew && auto) {
-                MeshAutoResponder.offer(this, MeshMessage(0, m.timestamp, sender, channel, text), reply)
+                val direct = MeshAuth.directMessage(style.isGroupConversation, channel, !m.person?.name.isNullOrBlank())
+                MeshAutoResponder.offer(this, MeshMessage(0, m.timestamp, sender, channel, text), reply, direct)
             }
         }
     }

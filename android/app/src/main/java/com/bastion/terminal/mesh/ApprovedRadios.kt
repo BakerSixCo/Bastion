@@ -12,8 +12,7 @@ import kotlinx.coroutines.flow.StateFlow
  *
  * Honest limit: BASTION learns who sent a message from the name the
  * Meshtastic app shows. A radio's name can be changed by whoever holds it, so
- * this stops strangers and lost radios that keep their name — it is not
- * cryptographic identity. The private channel key remains the real barrier.
+ * this is only a display-name check. Anyone with channel access can use an approved name.
  */
 class ApprovedRadios private constructor(app: Context) {
     private val prefs = app.getSharedPreferences("mesh_approved", Context.MODE_PRIVATE)
@@ -25,7 +24,7 @@ class ApprovedRadios private constructor(app: Context) {
     private val _pending = MutableStateFlow<List<String>>(emptyList())
     val pending: StateFlow<List<String>> = _pending
 
-    fun isApproved(name: String): Boolean = _approved.value.any { it.equals(name.trim(), ignoreCase = true) }
+    fun isApproved(name: String): Boolean = _approved.value.any { MeshAuth.sameName(it, name) }
 
     fun approve(name: String) {
         val n = name.trim()
@@ -34,7 +33,7 @@ class ApprovedRadios private constructor(app: Context) {
         _pending.value = _pending.value.filterNot { it.equals(n, ignoreCase = true) }
     }
 
-    fun remove(name: String) = save(_approved.value.filterNot { it.equals(name, ignoreCase = true) })
+    fun remove(name: String) = save(_approved.value.filterNot { MeshAuth.sameName(it, name) })
 
     fun notePending(name: String) {
         val n = name.trim()

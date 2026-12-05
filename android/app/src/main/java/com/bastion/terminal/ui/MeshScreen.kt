@@ -33,6 +33,7 @@ import androidx.lifecycle.compose.LifecycleResumeEffect
 import com.bastion.terminal.mesh.MeshAutoResponder
 import com.bastion.terminal.mesh.MeshBridge
 import androidx.compose.material3.Switch
+import com.bastion.terminal.mesh.MeshAuth
 import com.bastion.terminal.mesh.MeshInbox
 import com.bastion.terminal.mesh.MeshInboxService
 import com.bastion.terminal.mesh.MeshMessage
@@ -171,11 +172,11 @@ fun MeshScreen(modifier: Modifier = Modifier, onAsk: (String) -> Unit) {
                             Text(
                                 if (approved.isEmpty()) "None yet, so nobody gets answers. When a radio asks a question it " +
                                     "appears here for you to approve."
-                                else "Only these radios get answers. A radio's name can be changed by whoever holds it — " +
-                                    "your private channel key is the real lock.",
+                                else "Only these radios get automatic answers.",
                                 style = MaterialTheme.typography.bodySmall,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                             )
+                            Text(MeshAuth.WARNING, style = MaterialTheme.typography.bodySmall)
                             approved.forEach { name ->
                                 Row(verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
                                     Text(name, Modifier.weight(1f), style = MaterialTheme.typography.bodyMedium)
