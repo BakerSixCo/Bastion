@@ -4,6 +4,7 @@ import android.app.PendingIntent
 import android.content.ComponentName
 import android.content.ContentValues
 import android.content.Context
+import android.database.Cursor
 import android.database.sqlite.SQLiteDatabase
 import android.database.sqlite.SQLiteOpenHelper
 import android.provider.Settings
@@ -16,7 +17,10 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.withContext
 
 /** One received mesh text, as the Meshtastic app announced it. */
-data class MeshMessage(val id: Long, val time: Long, val sender: String, val channel: String, val text: String)
+data class MeshMessage(
+    val id: Long, val time: Long, val sender: String, val channel: String, val text: String,
+    val direct: Boolean = false,
+)
 
 /**
  * Local store of received mesh messages (app-private SQLite; never leaves the
@@ -28,15 +32,18 @@ class MeshInbox private constructor(app: Context) {
     /** The newest message id the user has seen in the Mesh tab (ids only grow: AUTOINCREMENT). Erased by the wipe. */
     private val seen = app.getSharedPreferences("mesh_seen", Context.MODE_PRIVATE)
 
-    private val helper = object : SQLiteOpenHelper(app, "mesh.db", null, 1) {
+    private val helper = object : SQLiteOpenHelper(app, "mesh.db", null, 2) {
         override fun onCreate(db: SQLiteDatabase) {
             db.execSQL(
                 "CREATE TABLE messages (id INTEGER PRIMARY KEY AUTOINCREMENT, time INTEGER NOT NULL, " +
                     "sender TEXT NOT NULL, channel TEXT NOT NULL, text TEXT NOT NULL, " +
+                    "direct INTEGER NOT NULL DEFAULT 0, " +
                     "UNIQUE(time, sender, text))"
             )
         }
-        override fun onUpgrade(db: SQLiteDatabase, oldV: Int, newV: Int) = Unit
+        override fun onUpgrade(db: SQLiteDatabase, oldV: Int, newV: Int) {
+            if (oldV < 2) db.execSQL("ALTER TABLE messages ADD COLUMN direct INTEGER NOT NULL DEFAULT 0")
+        }
     }
 
     private val _changes = MutableStateFlow(0)
@@ -44,12 +51,13 @@ class MeshInbox private constructor(app: Context) {
     val changes: StateFlow<Int> = _changes
 
     /** Inserts if new (same time + sender + text is the same message re-announced). */
-    fun add(time: Long, sender: String, channel: String, text: String): Boolean {
+    fun add(time: Long, sender: String, channel: String, text: String, direct: Boolean = false): Boolean {
         if (text.isBlank()) return false
         val row = helper.writableDatabase.insertWithOnConflict(
             "messages", null,
             ContentValues().apply {
                 put("time", time); put("sender", sender); put("channel", channel); put("text", text)
+                put("direct", if (direct) 1 else 0)
             },
             SQLiteDatabase.CONFLICT_IGNORE,
         )
@@ -59,9 +67,9 @@ class MeshInbox private constructor(app: Context) {
 
     suspend fun recent(limit: Int = 100): List<MeshMessage> = withContext(Dispatchers.IO) {
         helper.readableDatabase.rawQuery(
-            "SELECT id,time,sender,channel,text FROM messages ORDER BY time DESC, id DESC LIMIT $limit", null,
+            "SELECT id,time,sender,channel,text,direct FROM messages ORDER BY time DESC, id DESC LIMIT $limit", null,
         ).use { c ->
-            buildList { while (c.moveToNext()) add(MeshMessage(c.getLong(0), c.getLong(1), c.getString(2), c.getString(3), c.getString(4))) }
+            buildList { while (c.moveToNext()) add(c.toMessage()) }
         }
     }
 
@@ -71,10 +79,13 @@ class MeshInbox private constructor(app: Context) {
         val db = helper.readableDatabase
         val n = db.rawQuery("SELECT COUNT(*) FROM messages WHERE id > ?", after).use { c -> if (c.moveToFirst()) c.getInt(0) else 0 }
         val newest = if (n == 0) null else db.rawQuery(
-            "SELECT id,time,sender,channel,text FROM messages WHERE id > ? ORDER BY time DESC, id DESC LIMIT 1", after,
-        ).use { c -> if (c.moveToFirst()) MeshMessage(c.getLong(0), c.getLong(1), c.getString(2), c.getString(3), c.getString(4)) else null }
+            "SELECT id,time,sender,channel,text,direct FROM messages WHERE id > ? ORDER BY time DESC, id DESC LIMIT 1", after,
+        ).use { c -> if (c.moveToFirst()) c.toMessage() else null }
         n to newest
     }
+
+    private fun Cursor.toMessage(): MeshMessage =
+        MeshMessage(getLong(0), getLong(1), getString(2), getString(3), getString(4), direct = getInt(5) != 0)
 
     /** The Mesh tab is open: every message so far counts as seen. */
     suspend fun markSeen() = withContext(Dispatchers.IO) {
@@ -140,6 +151,8 @@ class MeshInbox private constructor(app: Context) {
 class MeshInboxService : NotificationListenerService() {
     internal data class ReplyTarget(
         val key: String, val time: Long, val sender: String, val channel: String, val text: String,
+        val actionNodeId: String? = null,
+        val direct: Boolean = false,
     ) {
         fun matches(message: MeshMessage): Boolean =
             time == message.time && sender == message.sender && channel == message.channel && text == message.text
@@ -193,7 +206,9 @@ class MeshInboxService : NotificationListenerService() {
         return style.messages.mapNotNull { message ->
             val sender = message.person?.name?.toString()?.takeIf(String::isNotBlank) ?: return@mapNotNull null
             val text = message.text?.toString()?.takeIf(String::isNotBlank) ?: return@mapNotNull null
-            ReplyTarget(sbn.key, message.timestamp, sender, channel, text)
+            val direct = MeshAuth.directMessage(style.isGroupConversation, channel, senderNamed = true)
+            val node = MeshAuth.authenticatedNodeId(message.person?.key, notification.shortcutId).takeIf { direct }
+            ReplyTarget(sbn.key, message.timestamp, sender, channel, text, node, direct)
         }.distinct()
     }
 
@@ -240,10 +255,13 @@ class MeshInboxService : NotificationListenerService() {
             val text = m.text?.toString() ?: continue
             if (m.timestamp <= wipedAt) continue // received before a wipe: never bring it back
             val sender = m.person?.name?.toString() ?: "Unknown node"
-            val isNew = inbox.add(m.timestamp, sender, channel, text)
+            val direct = MeshAuth.directMessage(style.isGroupConversation, channel, !m.person?.name.isNullOrBlank())
+            val isNew = inbox.add(m.timestamp, sender, channel, text, direct)
             // Only brand-new messages can trigger an automatic answer (never a re-announced one).
             if (isNew && auto) {
-                MeshAutoResponder.offer(this, MeshMessage(0, m.timestamp, sender, channel, text), reply)
+                MeshAutoResponder.offer(
+                    this, MeshMessage(0, m.timestamp, sender, channel, text, direct), reply, m.person?.key, n.shortcutId,
+                )
             }
         }
     }

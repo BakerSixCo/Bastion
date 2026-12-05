@@ -216,7 +216,8 @@ fun SetupGuide(status: SetupStatus, onClose: () -> Unit) {
                 "Meshtastic's default channel (LongFast) is encrypted with a key everyone knows. Anyone in range can read it.",
                 "In Meshtastic → Settings → Channels, add a channel, give it your own name, and let the app generate a new key (256-bit).",
                 "Share it with your group by showing them the channel QR code in person. Anyone who gets that code can read the channel, so don't post it.",
-                "Use that channel for anything sensitive. Direct messages between two radios are encrypted separately.",
+                "Use a random AES-256 key on the team channel. Set the strongest signature policy supported by your radios. A shared channel key alone does not verify the sender.",
+                "For locate and pin commands, send a Meshtastic direct message encrypted with public keys (PKI) from a node approved in BASTION.",
                 // Steps seen by the owner on Meshtastic 2.8 (12-01).
                 "To let someone send your radio direct messages, share it as a contact: Meshtastic → Nodes → tap your radio → under Actions, Share contact. A contact code holds your radio's name, number and public key, not the channel key.",
                 "To add their radio: scan their contact code with the phone's camera app. The link opens in Meshtastic, which offers to add the contact.",

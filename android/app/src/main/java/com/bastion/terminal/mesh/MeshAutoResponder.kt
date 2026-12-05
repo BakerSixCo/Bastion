@@ -2,7 +2,7 @@ package com.bastion.terminal.mesh
 
 import android.app.Notification
 import android.content.Context
-import android.util.Log
+import android.os.SystemClock
 import com.bastion.terminal.ai.AskSession
 import com.bastion.terminal.ai.Card
 import com.bastion.terminal.ai.CardRouter
@@ -51,7 +51,6 @@ import kotlinx.coroutines.withTimeoutOrNull
  * - One at a time, a small queue, a per-sender cool-down.
  */
 object MeshAutoResponder {
-    private const val TAG = "BastionMesh"
     private const val PREFS = "mesh"
     private const val KEY_ENABLED = "auto_answer"
     private const val KEY_PUBLIC = "auto_answer_public"
@@ -111,7 +110,11 @@ object MeshAutoResponder {
         context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().putBoolean(KEY_PUBLIC, on).apply()
     }
 
-    private class Job(val msg: MeshMessage, val command: Command, val reply: Notification.Action)
+    private class Job(val msg: MeshMessage, val command: Command, val reply: Notification.Action, val actionNodeId: String?) {
+        val budget = AutomaticTransmitBudget.Answer()
+    }
+
+    private val transmitBudget = AutomaticTransmitBudget()
 
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Default)
     private val queue = Channel<Job>(capacity = 3)
@@ -127,47 +130,71 @@ object MeshAutoResponder {
 
     fun setEnabled(context: Context, on: Boolean) {
         context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().putBoolean(KEY_ENABLED, on).apply()
-        _status.value = if (on) "Auto-answer on. Waiting for “?question” or “@callsign” from an approved radio." else ""
+        _status.value = if (on) "Auto-answer on. Waiting for “?question” from an approved radio, or “@callsign” in a PKI direct message from an approved node." else ""
     }
 
     /** Called by the inbox for each **new** message when auto-answer is on. */
-    fun offer(context: Context, msg: MeshMessage, reply: Notification.Action?) {
+    fun offer(
+        context: Context, msg: MeshMessage, reply: Notification.Action?,
+        rawNodeId: String? = null, shortcutId: String? = null,
+    ) {
         val command = commandIn(msg.text) ?: return
-        if (isPublicChannel(msg.channel) && !publicAllowed(context)) {
-            _status.value = "Not answered: ${msg.sender} asked on the public channel “${msg.channel}”. " +
-                "Auto-answer only replies on private channels."
-            return
-        }
-        // Approved radios only (owner decision). Unknown askers get silence, not a refusal
-        // message — a reply would confirm there is a BASTION listening.
-        val radios = ApprovedRadios.get(context)
-        if (!radios.isApproved(msg.sender)) {
-            radios.notePending(msg.sender)
-            _status.value = "Not answered: “${msg.sender}” is not an approved radio. Approve it below to answer its questions."
-            return
+        val radios by lazy { ApprovedRadios.get(context) }
+        val decision = MeshAuth.offer(
+            command, msg.direct, isPublicChannel(msg.channel), rawNodeId, shortcutId,
+            publicAllowed = { publicAllowed(context) },
+            approvedName = { radios.isApproved(msg.sender) },
+            approvedNode = { radios.isActionApproved(msg.sender, it) },
+        )
+        val actionNodeId = when (decision) {
+            is MeshAuth.Offer.Allowed -> decision.actionNodeId
+            is MeshAuth.Offer.NeedsApproval -> {
+                radios.notePending(msg.sender, decision.nodeId)
+                _status.value = if (decision.action) "This node ID is not approved for locate or pin commands."
+                    else "This radio is not approved for card questions."
+                return
+            }
+            MeshAuth.Offer.ChannelAction -> {
+                _status.value = "Locate and pin commands require a direct message."
+                return
+            }
+            MeshAuth.Offer.MissingNode -> {
+                _status.value = "Locate and pin require a sender node ID."
+                return
+            }
+            MeshAuth.Offer.UnauthenticatedAction -> {
+                _status.value = "Locate and pin require a PKI-encrypted direct message."
+                return
+            }
+            MeshAuth.Offer.PublicBroadcast -> {
+                _status.value = "Auto-answer only replies on private channels and direct messages."
+                return
+            }
         }
         if (command is Command.AddPin) {
             // A pin needs no answer and no AI: save it and say so on the Mesh tab.
             com.bastion.terminal.map.Pins.get(context).add(command.name, command.lat, command.lon, msg.sender)
             _status.value = "Saved pin “${command.name}” from ${msg.sender}. It is on the Map."
-            Log.i(TAG, "pin-saved sender=${msg.sender}")
+            MeshDiagnostics.record(MeshEvent.PIN)
+            MeshDiagnostics.detail(MeshEvent.PIN) { "sender=${msg.sender}" }
             return
         }
         if (reply == null) {
             _status.value = "Message from ${msg.sender}, but Meshtastic offered no reply action — not answered."
             return
         }
-        val now = System.currentTimeMillis()
+        val now = SystemClock.elapsedRealtime()
+        val senderKey = actionNodeId ?: msg.sender.trim().uppercase().lowercase()
         synchronized(lastBySender) {
-            val last = lastBySender[msg.sender] ?: 0L
-            if (now - last < SENDER_COOLDOWN_MS) {
+            val last = lastBySender[senderKey]
+            if (last != null && now - last < SENDER_COOLDOWN_MS) {
                 _status.value = "Skipped a message from ${msg.sender}: sent again within ${SENDER_COOLDOWN_MS / 1000} s."
                 return
             }
-            lastBySender[msg.sender] = now
+            lastBySender[senderKey] = now
         }
         start(context.applicationContext)
-        if (!queue.trySend(Job(msg, command, reply)).isSuccess) {
+        if (!queue.trySend(Job(msg, command, reply, actionNodeId)).isSuccess) {
             _status.value = "Busy: skipped a message from ${msg.sender} (queue full)."
         }
     }
@@ -181,7 +208,8 @@ object MeshAutoResponder {
         scope.launch {
             for (job in queue) {
                 runCatching { handle(app, job) }.onFailure {
-                    Log.w(TAG, "auto-answer failed: ${it.message}")
+                    MeshDiagnostics.record(MeshEvent.FAILURE)
+                    MeshDiagnostics.detail(MeshEvent.FAILURE) { "sender=${job.msg.sender} cause=${it.javaClass.simpleName}" }
                     _status.value = "Could not answer ${job.msg.sender}: ${it.message ?: it.javaClass.simpleName}"
                 }
             }
@@ -190,17 +218,29 @@ object MeshAutoResponder {
 
     private suspend fun handle(app: Context, job: Job) {
         when (val c = job.command) {
-            is Command.Locate -> locate(app, job, c.target)
+            is Command.Locate -> if (mayLocate(app, job)) locate(app, job, c.target)
             is Command.AddPin -> Unit // saved when it arrived
             is Command.Ask -> ask(app, job, c.question)
         }
+    }
+
+    private fun mayLocate(app: Context, job: Job): Boolean =
+        ApprovedRadios.get(app).isActionApproved(job.msg.sender, job.actionNodeId)
+
+    private fun sendAutomatic(app: Context, job: Job, text: String): Boolean {
+        if (!transmitBudget.reserve(job.budget, SystemClock.elapsedRealtime())) {
+            _status.value = "Automatic radio limit reached. Try again later."
+            return false
+        }
+        MeshReply.send(app, job.reply, text)
+        return true
     }
 
     /** `@callsign`: a computed position, measured from the asker's own position when known. */
     private suspend fun locate(app: Context, job: Job, target: String) {
         val who = job.msg.sender
         val contacts = LinkClient.get(app).contacts.value
-        val asker = contacts.firstOrNull { it.hasPosition && it.callsign.contains(who, ignoreCase = true) }
+        val asker = MeshAuth.exactContact(who, contacts.filter { it.hasPosition }) { it.callsign }
         val mine = LocationSource.get(app).fix.value
         // "@base" / "@hq" / "@bastion" = this phone, when it has a GPS fix.
         val self = mine?.let {
@@ -210,27 +250,29 @@ object MeshAutoResponder {
             )
         }
         val from = asker?.let { Nav.Fix(it.lat, it.lon) } ?: mine
-        val known = contacts.filterNot { it.uid == asker?.uid } + listOfNotNull(self)
+        val known = contacts.filterNot { it.uid == asker?.uid }
+        val selfTarget = listOf("base", "hq", "bastion", "you").any { MeshAuth.sameName(it, target) }
+        val to = if (selfTarget) self else MeshAuth.exactContact(target, known) { it.callsign }
         // "@gas", "@hospital": the nearest place of that kind on the offline maps — unless a unit goes by that name.
         val kind = Nav.placeKind(target)
-        if (kind != null && Nav.findContact(target, known) == null) {
+        if (kind != null && to == null) {
             nearest(app, job, kind, from, if (asker != null) "you" else "BASTION")
             return
         }
-        val body = Nav.answer(
-            target, known, from,
+        val body = if (to == null) "No position known for \"$target\"." else Nav.answer(
+            to.callsign, listOf(to), from,
             if (asker != null) "you" else "BASTION", System.currentTimeMillis(),
         )
         // Plain ASCII for radio screens: the degree sign showed as "##" on the simulated node.
         val text = navigationReply(body)
-        MeshReply.send(app, job.reply, text)
+        if (!sendAutomatic(app, job, text)) return
         MeshInbox.get(app).add(System.currentTimeMillis(), "BASTION NAV → $who", job.msg.channel, text)
-        Log.i(TAG, "nav-answered sender=$who bytes=${MeshBridge.byteLength(text)}")
+        MeshDiagnostics.record(MeshEvent.POSITION, bytes = MeshBridge.byteLength(text))
+        MeshDiagnostics.detail(MeshEvent.POSITION) { "sender=$who" }
         _status.value = "Sent $who a position for “$target”."
         // If an offline map covers both ends, follow with a walking route worked out from the
         // ground (computed like the bearing above — the AI model is not involved).
-        val to = Nav.findContact(target, known)?.takeIf { it.hasPosition }
-        val route = if (from != null && to != null) {
+        val route = if (from != null && to?.hasPosition == true) {
             runCatching { com.bastion.terminal.map.MapPacks.get(app).routeBetween(from.lat, from.lon, to.lat, to.lon) }.getOrNull()
         } else null
         if (route != null && route.meters > 150) {
@@ -239,10 +281,11 @@ object MeshAutoResponder {
             val parts = routePackets(summary, legs)
             for (part in parts) {
                 delay(PART_GAP_MS)
-                MeshReply.send(app, job.reply, part)
+                if (!sendAutomatic(app, job, part)) return
                 MeshInbox.get(app).add(System.currentTimeMillis(), "BASTION NAV → $who", job.msg.channel, part)
             }
-            Log.i(TAG, "nav-route sender=$who parts=${parts.size} legs=${route.legs.size}")
+            MeshDiagnostics.record(MeshEvent.ROUTE, count = parts.size, bytes = parts.sumOf(MeshBridge::byteLength))
+            MeshDiagnostics.detail(MeshEvent.ROUTE) { "sender=$who" }
             _status.value = "Sent $who a position and a walking route for “$target”."
         }
     }
@@ -256,8 +299,8 @@ object MeshAutoResponder {
         }
 
     /** A card title from the menu can start with a navigation verb such as "Find". */
-    internal fun navigationTarget(question: String, cards: List<Card>): String? =
-        Nav.targetOf(question)?.takeIf { exactCards(questionKey(question), cards).isEmpty() }
+    internal fun navigationTarget(question: String, cards: List<Card>, direct: Boolean = false): String? =
+        if (direct) Nav.targetOf(question)?.takeIf { exactCards(questionKey(question), cards).isEmpty() } else null
 
     internal sealed interface CardMatch {
         data class Found(val card: Card) : CardMatch
@@ -342,7 +385,7 @@ object MeshAutoResponder {
     private suspend fun ask(app: Context, job: Job, question: String) {
         val who = job.msg.sender
         val cards = CardStore.get(app)
-        navigationTarget(question, cards)?.let { return locate(app, job, it) }
+        navigationTarget(question, cards, direct = mayLocate(app, job))?.let { return locate(app, job, it) }
         val parts = answerFor(question, cards) {
             val session = AskSession.get(app)
             withTimeoutOrNull(ASK_IDLE_TIMEOUT_MS) {
@@ -354,10 +397,11 @@ object MeshAutoResponder {
         }
         for ((i, text) in parts.withIndex()) {
             if (i > 0) delay(PART_GAP_MS)
-            MeshReply.send(app, job.reply, text)
+            if (!sendAutomatic(app, job, text)) return
             MeshInbox.get(app).add(System.currentTimeMillis(), "BASTION CARD → $who", job.msg.channel, text)
         }
-        Log.i(TAG, "auto-answered sender=$who parts=${parts.size}")
+        MeshDiagnostics.record(MeshEvent.CARD, count = parts.size, bytes = parts.sumOf(MeshBridge::byteLength))
+        MeshDiagnostics.detail(MeshEvent.CARD) { "sender=$who" }
         _status.value = "Answered $who" + if (parts.size > 1) " in ${parts.size} messages." else "."
     }
 
@@ -381,9 +425,10 @@ object MeshAutoResponder {
             )
         }
         val text = navigationReply(body)
-        MeshReply.send(app, job.reply, text)
+        if (!sendAutomatic(app, job, text)) return
         MeshInbox.get(app).add(System.currentTimeMillis(), "BASTION NAV → $who", job.msg.channel, text)
-        Log.i(TAG, "nav-nearest sender=$who kind=$kind found=${found.size} bytes=${MeshBridge.byteLength(text)}")
+        MeshDiagnostics.record(MeshEvent.NEAREST, count = found.size, bytes = MeshBridge.byteLength(text))
+        MeshDiagnostics.detail(MeshEvent.NEAREST) { "sender=$who" }
         _status.value = "Sent $who the nearest ${kind.lowercase()}."
         val to = found.firstOrNull() ?: return
         val route = runCatching { maps.routeBetween(from!!.lat, from.lon, to.lat, to.lon) }.getOrNull() ?: return
@@ -393,10 +438,11 @@ object MeshAutoResponder {
         val parts = routePackets(summary, legs)
         for (part in parts) {
             delay(PART_GAP_MS)
-            MeshReply.send(app, job.reply, part)
+            if (!sendAutomatic(app, job, part)) return
             MeshInbox.get(app).add(System.currentTimeMillis(), "BASTION NAV → $who", job.msg.channel, part)
         }
-        Log.i(TAG, "nav-route sender=$who parts=${parts.size} legs=${route.legs.size}")
+        MeshDiagnostics.record(MeshEvent.ROUTE, count = parts.size, bytes = parts.sumOf(MeshBridge::byteLength))
+        MeshDiagnostics.detail(MeshEvent.ROUTE) { "sender=$who" }
     }
 
     private fun navigationReply(body: String): String {

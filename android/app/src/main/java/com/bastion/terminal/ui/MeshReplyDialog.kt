@@ -53,7 +53,7 @@ internal fun MeshReplyDialog(
         title = { Text("Reply to $destination") },
         text = {
             Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                if (MeshAutoResponder.isPublicChannel(message.channel)) {
+                if (target?.direct != true && MeshAutoResponder.isPublicChannel(message.channel)) {
                     Text("Public channel. Anyone in range may read your reply.", color = MaterialTheme.colorScheme.error)
                 }
                 OutlinedTextField(

@@ -133,8 +133,8 @@ class MeshAutoResponderTest {
         val other = card.copy(id = "other-fake", asks = listOf(title))
         val cards = listOf(intended, other)
         assertEquals(CardMatch.Found(intended), MeshAutoResponder.matchCard(title, cards))
-        assertNull(MeshAutoResponder.navigationTarget(title, cards))
-        assertEquals("base", MeshAutoResponder.navigationTarget("where is base", cards))
+        assertNull(MeshAutoResponder.navigationTarget(title, cards, direct = true))
+        assertEquals("base", MeshAutoResponder.navigationTarget("where is base", cards, direct = true))
     }
 
     @Test

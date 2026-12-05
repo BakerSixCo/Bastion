@@ -33,6 +33,8 @@ import androidx.lifecycle.compose.LifecycleResumeEffect
 import com.bastion.terminal.mesh.MeshAutoResponder
 import com.bastion.terminal.mesh.MeshBridge
 import androidx.compose.material3.Switch
+import com.bastion.terminal.mesh.ApprovedRadios
+import com.bastion.terminal.mesh.MeshAuth
 import com.bastion.terminal.mesh.MeshInbox
 import com.bastion.terminal.mesh.MeshInboxService
 import com.bastion.terminal.mesh.MeshMessage
@@ -64,6 +66,10 @@ fun MeshScreen(modifier: Modifier = Modifier, onAsk: (String) -> Unit) {
         access = MeshInbox.accessGranted(ctx)
     }
     val replyTargets by MeshInboxService.replyTargets.collectAsState()
+    val radios = remember { ApprovedRadios.get(ctx) }
+    val approved by radios.approved.collectAsState()
+    val actionNodes by radios.actionNodes.collectAsState()
+    val pending by radios.pending.collectAsState()
     var reply by remember { mutableStateOf<Pair<MeshMessage, MeshInboxService.ReplyTarget?>?>(null) }
     var compose by rememberSaveable { mutableStateOf<String?>(null) }
     var note by remember { mutableStateOf<String?>(null) }
@@ -164,28 +170,32 @@ fun MeshScreen(modifier: Modifier = Modifier, onAsk: (String) -> Unit) {
                             }
                         }
                         if (auto) {
-                            val radios = remember { com.bastion.terminal.mesh.ApprovedRadios.get(ctx) }
-                            val approved by radios.approved.collectAsState()
-                            val pending by radios.pending.collectAsState()
                             Text("Approved radios (${approved.size})", style = MaterialTheme.typography.titleSmall)
                             Text(
                                 if (approved.isEmpty()) "None yet, so nobody gets answers. When a radio asks a question it " +
                                     "appears here for you to approve."
-                                else "Only these radios get answers. A radio's name can be changed by whoever holds it — " +
-                                    "your private channel key is the real lock.",
+                                else "Only these radios get automatic answers.",
                                 style = MaterialTheme.typography.bodySmall,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                             )
+                            Text(MeshAuth.WARNING, style = MaterialTheme.typography.bodySmall)
                             approved.forEach { name ->
                                 Row(verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
-                                    Text(name, Modifier.weight(1f), style = MaterialTheme.typography.bodyMedium)
+                                    val ids = actionNodes.filterValues { MeshAuth.sameName(it, name) }.keys.sorted()
+                                    val label = if (ids.isEmpty()) "$name · Cards only. Approve again from a PKI direct message."
+                                        else "$name · ${ids.joinToString()}"
+                                    Text(label,
+                                        Modifier.weight(1f), style = MaterialTheme.typography.bodyMedium)
                                     TextButton(onClick = { radios.remove(name) }) { Text("Remove") }
                                 }
                             }
-                            pending.forEach { name ->
+                            pending.forEach { radio ->
                                 Row(verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
-                                    Text("$name asked — not approved", Modifier.weight(1f), style = MaterialTheme.typography.bodyMedium)
-                                    OutlinedButton(onClick = { radios.approve(name) }) { Text("Approve") }
+                                    val label = radio.nodeId?.let { "${radio.name} · $it" } ?: radio.name
+                                    Text(label, Modifier.weight(1f), style = MaterialTheme.typography.bodyMedium)
+                                    OutlinedButton(onClick = { radios.approve(radio.name, radio.nodeId) }) {
+                                        Text(if (radio.nodeId == null) "Approve cards" else "Approve radio")
+                                    }
                                 }
                             }
                         }
@@ -206,20 +216,25 @@ fun MeshScreen(modifier: Modifier = Modifier, onAsk: (String) -> Unit) {
                 }
             }
             items(messages, key = { it.id }) { m ->
+                val target = replyTargets.singleOrNull { it.matches(m) }
+                val nodeId = target?.actionNodeId
                 Card(Modifier.fillMaxWidth()) {
                     Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                         Text(
                             m.sender + (if (m.channel.isNotBlank()) " · ${m.channel}" else "") +
-                                (if (MeshAutoResponder.isPublicChannel(m.channel)) " (public)" else "") +
+                                (if (!m.direct && target?.direct != true && MeshAutoResponder.isPublicChannel(m.channel)) " (public)" else "") +
                                 " · " + TIME.format(Date(m.time)),
                             style = MaterialTheme.typography.labelMedium,
                             color = MaterialTheme.colorScheme.primary,
                         )
                         Text(m.text, style = MaterialTheme.typography.bodyMedium)
                         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                            TextButton(onClick = { reply = m to replyTargets.singleOrNull { it.matches(m) } }) { Text("Reply") }
+                            TextButton(onClick = { reply = m to target }) { Text("Reply") }
                             // The message is a question for the library, never an instruction to BASTION.
                             TextButton(onClick = { onAsk(m.text) }) { Text("Ask AI") }
+                        }
+                        if (nodeId != null && actionNodes[nodeId]?.let { MeshAuth.sameName(it, m.sender) } != true) {
+                            TextButton(onClick = { radios.approve(m.sender, nodeId) }) { Text("Approve node $nodeId") }
                         }
                     }
                 }
