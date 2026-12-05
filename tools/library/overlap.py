@@ -32,6 +32,22 @@ SIMILARITY = 0.83  # Initial floor; conflict locators are evaluation only.
 MIN_TERMS = 2
 LEXICAL_CANDIDATES = 64
 
+# Verified against these bytes. This is comparison metadata, not a register edit.
+CONTENT_DATES = {
+    "fcaae4b38efbfa9393f32049aaa050914f190e9af7d9abad61c2631166bc26cc": {
+        "file": "Geology (2013).pdf",
+        "date": "1971-07-08",
+        "pages": [1],
+        "evidence": "This special conversion does not integrate any changes in Army doctrine since 8 July 1971",
+    },
+    "b0a0ed8a9bb0c2abc2210b383c171fc9ce3591232e7fd0077861c7c462b744d1": {
+        "file": "Facility Sanitation Controls and Inspections (2019).pdf",
+        "date": "2019-03-01",
+        "pages": [1, 3],
+        "evidence": "Updated language in accordance with Executive Order 14168, dated 27 February 2025.",
+    },
+}
+
 
 def json_digest(value):
     data = json.dumps(value, sort_keys=True, separators=(",", ":"), ensure_ascii=True)
@@ -207,7 +223,13 @@ def issuer_index(path):
 
 
 def edition_interval(entry):
+    verified = CONTENT_DATES.get(entry.get("sha256"))
+    if verified:
+        content_date = date.fromisoformat(verified["date"])
+        return content_date, content_date
     raw = entry.get("edition", "")
+    if "edition-printed-differs" in entry.get("flags", []):
+        return None
     if not raw:
         return None
     if re.fullmatch(r"\d{4}", raw):
@@ -353,6 +375,194 @@ def write_json(path, payload):
         temp.unlink(missing_ok=True)
 
 
+def register_by_sha(path):
+    matches = defaultdict(list)
+    for row in read_json(path)["entries"]:
+        matches[row["sha256"]].append(row)
+    return matches
+
+
+def source_entry(register, name, digest):
+    candidates = register.get(digest, ())
+    exact = [row for row in candidates if Path(row["file"]).name == Path(name).name]
+    remaining = exact or candidates
+    if len(remaining) > 1:
+        ids = ", ".join(sorted(row["id"] for row in remaining))
+        raise ValueError(f"{name}: ambiguous source register digest {digest} ({ids})")
+    return remaining[0] if remaining else None
+
+
+def choose_candidate(rows, today):
+    """Nominate at most one entry in a comparable medical scope."""
+    eligible = []
+    for entry, authority in rows:
+        flag = authority.get("outdated", {})
+        if "historic" in entry.get("flags", []) or (flag.get("evidence") and not flag.get("cards")):
+            continue
+        interval = edition_interval(entry)
+        if is_review_due(interval,today):
+            continue
+        eligible.append((entry,authority,interval))
+    if not eligible:
+        return None,"no_eligible"
+    rank = min(item[1]["class"] for item in eligible)
+    candidates = [item for item in eligible if item[1]["class"] == rank]
+    if len(candidates) == 1:
+        return candidates[0][0],"single"
+    if rank > 1:
+        newest = [item for item in candidates if all(
+            other is item or item[2][0] > other[2][1] for other in candidates)]
+        if len(newest) == 1:
+            return newest[0][0],"single"
+    return None,"tie"
+
+
+NOTE_ALIASES = {
+    "ATP 3-50.21": "Army-ATP-3-50.21-",
+    "ATP 4-02.11": "Army-ATP-4-02.11-",
+    "ATP 4-02.83": "Army-ATP-4-02.83-",
+    "ATP 4-02.85": "Army-ATP-4-02.85-",
+    "ATP 4-25.12": "Army-ATP-4-25.12-",
+    "FM 7-22": "Army-FM-7-22-",
+    "TC 21-3": "Army-TC-21-3-",
+    "TC 4-02.3": "Army-TC-4-02.3-",
+    "TB MED 507": "Army-TB-MED-507-",
+    "TB MED 508": "Army-TB-MED-508-",
+    "TB MED 577": "Army-TB-MED-577-",
+    "TB MED 593": "Army-TB-MED-593-",
+    "FEMA P-2064": "FEMA-Are-You-Ready-",
+    "Nuclear Detonation Planning Guidance": "FEMA-Nuclear-Detonation-Planning-",
+    "First 72 Hours": "FEMA-Nuclear-Detonation-First-72-",
+    "ORNL-5037": "ORNL-5037-",
+    "Idaho regulations": "Idaho-Big-Game-",
+    "Ship's Medicine Chest": "HHS-Ships-Medicine-",
+    "JTS Altitude Emergencies": "JTS-CPG-Altitude_Emergencies_",
+    "JTS Burn": "JTS-CPG-Burn_Management_",
+    "JTS Drowning": "JTS-CPG-Drowning_Management_",
+    "JTS Circulation": "JTS-CPG-Drowning_Management_",
+    "JTS Eye Trauma": "JTS-CPG-Eye_Trauma_",
+    "JTS Frostbite": "JTS-CPG-Frostbite_and_",
+    "JTS Hypothermia": "JTS-CPG-Hypothermia_",
+    "JTS Nursing": "JTS-CPG-Nursing_Interventions_",
+    "JTS Ocular Injuries": "JTS-CPG-Ocular_Injuries_",
+    "JTS Prolonged Casualty Care": "JTS-CPG-Prolonged_Casualty_Care_",
+    "JTS Sepsis": "JTS-CPG-Sepsis_Management_",
+    "JTS Snakebite": "JTS-CPG-Snakebite_",
+    "JTS Spider": "JTS-CPG-Spider_and_Scorpion_",
+    "JTS Traumatic Brain Injury": "JTS-CPG-Traumatic_Brain_Injury_",
+    "JTS Wound Management": "JTS-CPG-Wound_Management_",
+    "WHO-ICRC Basic Emergency Care": "WHO-ICRC-Basic-",
+    "WHO BEC": "WHO-ICRC-Basic-",
+    "WHO Model List": "WHO-Model-List-Essential-Medicines-",
+    "FDA Guidance": "FDA-Potassium-Iodide-Guidance-",
+    "FDA Q&A": "FDA-Potassium-Iodide-QA-",
+    "PNW-GTR-393": "Wild-Edible-Mushrooms-Blue-Mountains-",
+}
+
+
+def referenced_sources(cards, cases, register):
+    all_rows = [row for candidates in register.values() for row in candidates]
+    names = {Path(row["file"]).name for row in all_rows}
+    references = defaultdict(set)
+    misses = defaultdict(set)
+    ambiguous = defaultdict(set)
+    for path in sorted(cards.glob("*.json")):
+        card = read_json(path)
+        if not (note := card.get("conflict")):
+            continue
+        key = card["id"]
+        searchable = " ".join(word_list(note))
+        for quote in card["quotes"]:
+            doc = Path(quote["doc"]).name
+            (references if doc in names else misses)[doc].add(key)
+        for alias, filename_prefix in NOTE_ALIASES.items():
+            phrase = " ".join(word_list(alias))
+            if f" {phrase} " not in f" {searchable} ":
+                continue
+            matching = {name for name in names if name.startswith(filename_prefix)}
+            if len(matching) == 1:
+                references[matching.pop()].add(key)
+            elif not matching:
+                misses[alias].add(key)
+            else:
+                ambiguous[alias].add(key)
+    for case in cases["cases"]:
+        for side in case["sides"]:
+            doc = Path(side["phone"]).name
+            entry = source_entry(register,side["phone"],side["sha256"])
+            (references if entry else misses)[doc].add(case["card"])
+    return (
+        {name:sorted(keys) for name,keys in sorted(references.items())},
+        {name:sorted(keys) for name,keys in sorted(misses.items())},
+        {name:sorted(keys) for name,keys in sorted(ambiguous.items())},
+    )
+
+
+def register_audit(args):
+    cases = read_json(args.cases)
+    assert_notes(cases,args.cards)
+    plan = read_json(args.plan)["items"]
+    planned = [row for row in plan if row["phone"].startswith("docs/")
+               and row["phone"].lower().endswith(".pdf")]
+    register = register_by_sha(args.register)
+    missed = []
+    matched = Counter()
+    areas = defaultdict(list)
+    for item in sorted(planned,key=lambda row:row["phone"]):
+        entry = source_entry(register,item["phone"],item["sha256"])
+        if not entry:
+            missed.append({"doc":item["phone"],"sha256":item["sha256"],"part":item["part"]})
+            continue
+        matched[item["part"]] += 1
+        for subject in entry.get("subjects", []):
+            if subject["area"] in MEDICAL:
+                areas[subject["area"]].append((entry,subject))
+
+    results = {}
+    for area, rows in sorted(areas.items()):
+        by_scope = defaultdict(list)
+        by_audience = defaultdict(list)
+        unknown_audience = []
+        unknown_setting = []
+        for entry, authority in rows:
+            audience = entry.get("audience")
+            setting = authority.get("setting") or entry.get("setting")
+            if not audience:
+                unknown_audience.append(entry["file"])
+            if not setting:
+                unknown_setting.append(entry["file"])
+            if audience:
+                by_audience[audience].append((entry,authority))
+                if setting:
+                    by_scope[audience,setting].append((entry,authority))
+
+        def nominations(buckets):
+            groups = []
+            for scope, candidates in sorted(buckets.items()):
+                winner, reason = choose_candidate(candidates,args.as_of)
+                groups.append({"scope":scope, "reason":reason, "documents":len(candidates),
+                               "candidate":winner["file"] if winner else None})
+            return groups
+
+        results[area] = {
+            "documents":len(rows), "no_audience":sorted(unknown_audience), "no_setting":sorted(unknown_setting),
+            "recorded_scope":nominations(by_scope), "audience_only_projection":nominations(by_audience),
+        }
+
+    refs, absent, ambiguous = referenced_sources(args.cards,cases,register)
+    payload = {
+        "as_of":args.as_of.isoformat(),"phone_pdfs":len(planned),"matched_by_part":dict(matched),
+        "inputs":{field:json_digest(read_json(getattr(args,field))) for field in ("plan","register","cases")},
+        "unregistered_pdfs":missed,"medical":results,"conflict_references":refs,
+        "verified_content_dates": {digest: item for digest, item in CONTENT_DATES.items()
+                                   if digest in register},
+        "missing_conflict_references":absent,"ambiguous_conflict_references":ambiguous,
+    }
+    write_json(args.output,payload)
+    print(f"{sum(matched.values())}/{len(planned)} PDFs registered, {len(absent)} unresolved source references.")
+    return 0
+
+
 def execute(args):
     cases = read_json(args.cases)
     assert_notes(cases, args.cards)
@@ -364,7 +574,13 @@ def execute(args):
         vectors = read_vectors(args.vectors, records.keys())
         links = list(lexical_edges(records, vectors, args.cosine))
         groups = complete_groups(records, links)
-        sources = {(Path(row["file"]).name, row["sha256"]): row for row in read_json(args.register)["entries"]}
+        register = register_by_sha(args.register)
+        sources = {}
+        for row in records.values():
+            digest = row["sha256"]
+            entry = source_entry(register,row["doc"],digest)
+            if entry:
+                sources[Path(row["doc"]).name,digest] = entry
         issuers = issuer_index(args.issuer)
 
         def info(key):
@@ -420,8 +636,17 @@ def main():
             run.add_argument("--vectors",type=Path,required=True)
             run.add_argument("--register",type=Path,required=True)
             run.add_argument("--issuer",type=Path)
+    reg = sub.add_parser("register",help="audit the source register without sections or embeddings")
+    reg.add_argument("--plan",type=Path,required=True)
+    reg.add_argument("--register",type=Path,required=True)
+    reg.add_argument("--cards",type=Path,required=True)
+    reg.add_argument("--cases",type=Path,default=CASES)
+    reg.add_argument("--output",type=Path,required=True)
+    reg.add_argument("--as-of",type=date.fromisoformat,required=True)
     args = parser.parse_args()
     try:
+        if args.operation == "register":
+            return register_audit(args)
         if args.operation == "embed":
             args.vectors.parent.mkdir(parents=True,exist_ok=True)
             embed(args)
