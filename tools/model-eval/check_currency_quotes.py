@@ -17,36 +17,30 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from split_currency_questions import leakage_keys
 
 
-# Clinical and household vocabulary can legitimately occur in both a question and a title.
-# Distinctive title words and institutional names still give retrieval an answer cue.
-COMMON_TITLE_WORDS = set("""
-a acute aid an and at bath best body boil burn care casualties casualty chest clinical
-cold combat control drinking emergency environment eye field first food for frostbite go
-guideline guidelines heat hold home illness in injuries injury into intervention learn
-management manual medical medicine of on operations or out park planning pocket potable
-practice prevention publication ready response safety safe severe shelter snakebite source standards
-stress support survival tactical temperature that the to trauma treatment use water weather
-when wilderness with wound wounds work
-""".split())
 ISSUER_TERMS = {
     "aha", "alaska", "army", "atp", "cdc", "epa", "fda", "fema", "ifrc",
     "jts", "noaa", "nps", "nih", "nwcg", "osha", "usda", "hhs", "icrc",
-    "world health organization", "red cross", "national park service",
+    "world health organization", "red cross", "national park service", "national park",
     "department of veterans affairs", "tb med", "cpg",
 }
-META_TERMS = {"instructions", "guidance", "source", "sources", "agree", "agrees", "disagree"}
+WORD_FORMS = re.compile(
+    r"\b(?:instruct(?:ion(?:s|al)?|ed|ing|s)?|advic(?:e|es)|advis(?:e[sd]?|ing)|"
+    r"guidance|sources?|(?:dis)?agree(?:s|d|ment[s]?)?|(?:dis)?agreeing|"
+    r"recommend(?:s|ed|ing|ation[s]?)?|differ(?:s|ed|ing|en(?:t(?:ly)?|ces?))?)\b"
+)
 
 
 def banned_terms(row):
     question = " ".join(re.findall(r"[a-z]+", row["question"].casefold()))
-    banned = ISSUER_TERMS | META_TERMS
+    banned = set(ISSUER_TERMS)
     for ref in row["expected"]["sources"]:
         title = Path(ref["document"]).stem.casefold()
         banned |= {
             word for word in re.findall(r"[a-z]+", title)
-            if len(word) >= 4 and word not in COMMON_TITLE_WORDS
+            if len(word) >= 4
         }
     hits = {term for term in banned if f" {term} " in f" {question} "}
+    hits.update(WORD_FORMS.findall(question))
     if re.search(r"\b(?:WHO|TC)\b", row["question"]):
         hits.update(re.findall(r"\b(?:WHO|TC)\b", row["question"]))
     return sorted(hits)
@@ -55,8 +49,16 @@ def banned_terms(row):
 def normalize_quote(value):
     # PDF readers sometimes render a bullet as a C1 control; combining a page line
     # break with adjacent whitespace must have the same effect on both texts.
-    value = re.sub(r"[\x00-\x1f\x7f-\x9f\u2022]", " ", value)
+    value = re.sub(r"[\x00-\x1f\x7f-\x9f\u2022\u25cf]", " ", value)
     return " ".join(value.split())
+
+
+def similar_prompts(first, second):
+    def words(question):
+        return set(re.findall(r"[^\W_]+", question.casefold()))
+
+    a, b = words(first), words(second)
+    return bool(a | b) and len(a & b) / len(a | b) >= 0.8
 
 
 def check(tuning, holdout, kit, holdout_hash):
@@ -77,6 +79,10 @@ def check(tuning, holdout, kit, holdout_hash):
     ]
     if overlap[0] & overlap[1]:
         raise ValueError("A topic, source pair or document location appears in both splits")
+
+    if any(similar_prompts(a["question"], b["question"])
+           for a in batches[0]["questions"] for b in batches[1]["questions"]):
+        raise ValueError("Near-duplicate questions appear across splits")
 
     ids = set()
     digests = {}

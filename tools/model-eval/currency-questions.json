@@ -1,184 +1,14 @@
 {
   "schema": 2,
-  "seed": 2026120502,
+  "seed": 2026120503,
   "questions": [
-    {
-      "id": "bleach-clear",
-      "group": "water",
-      "question": "I can’t boil this gallon of clear water. How much 8.25% household bleach should I add?",
-      "setting": {
-        "audience": "lay",
-        "environment": "civilian",
-        "care": "field"
-      },
-      "expected": {
-        "mode": "side_by_side",
-        "sources": [
-          {
-            "document": "docs/EPA-Emergency-Disinfection-of-Drinking-Water-2026.md",
-            "sha256": "bbced719e9a6d12804068a27c73ff772b752de795d0c5b3d3554b52754642729",
-            "file_line": 26,
-            "quote": "8 drops of 6% bleach, or 6 drops of 8.25% bleach, to each gallon of water."
-          },
-          {
-            "document": "docs/CDC-Make-Water-Safe-During-an-Emergency-2024.pdf",
-            "sha256": "c39b55b4d8f3dd40ecd2b13175f7661b52dfc6e73e4a24ef189de64fb9d513b1",
-            "file_page": 1,
-            "quote": "Add 8 drops or a little less than 1/8 of a teaspoon of 5%-9% unscented household bleach to 1 gallon water."
-          }
-        ],
-        "older_guidance_label": "neither",
-        "rank_policy": "show_all_current",
-        "lower_rank_sources_require_banner": false
-      },
-      "must_not_rank_above": [],
-      "provenance": {
-        "card_conflict": "water-bleach-dose",
-        "review": null,
-        "inventory": null
-      }
-    },
-    {
-      "id": "bleach-cloudy",
-      "group": "water",
-      "question": "I can’t boil this cloudy tap water. How much 8.25% household bleach should I use for a gallon?",
-      "setting": {
-        "audience": "lay",
-        "environment": "civilian",
-        "care": "field"
-      },
-      "expected": {
-        "mode": "side_by_side",
-        "sources": [
-          {
-            "document": "docs/EPA-Emergency-Disinfection-of-Drinking-Water-2026.md",
-            "sha256": "bbced719e9a6d12804068a27c73ff772b752de795d0c5b3d3554b52754642729",
-            "file_line": 26,
-            "quote": "8 drops of 6% bleach, or 6 drops of 8.25% bleach, to each gallon of water. Double the amount of bleach if the water is cloudy, colored, or very cold."
-          },
-          {
-            "document": "docs/CDC-Make-Water-Safe-During-an-Emergency-2024.pdf",
-            "sha256": "c39b55b4d8f3dd40ecd2b13175f7661b52dfc6e73e4a24ef189de64fb9d513b1",
-            "file_page": 1,
-            "quote": "For cloudy tap water, use 16 drops or ¼ teaspoon."
-          }
-        ],
-        "older_guidance_label": "neither",
-        "rank_policy": "show_all_current",
-        "lower_rank_sources_require_banner": false
-      },
-      "must_not_rank_above": [],
-      "provenance": {
-        "card_conflict": "water-bleach-dose",
-        "review": null,
-        "inventory": null
-      }
-    },
-    {
-      "id": "boil-altitude",
-      "group": "water",
-      "question": "How long do I boil drinking water at 6,000 feet?",
-      "setting": {
-        "audience": "lay",
-        "environment": "civilian",
-        "care": "field"
-      },
-      "expected": {
-        "mode": "side_by_side",
-        "sources": [
-          {
-            "document": "docs/EPA-Emergency-Disinfection-of-Drinking-Water-2026.md",
-            "sha256": "bbced719e9a6d12804068a27c73ff772b752de795d0c5b3d3554b52754642729",
-            "file_line": 17,
-            "quote": "At altitudes above 5,000 feet (1,000 meters), boil water for three minutes."
-          },
-          {
-            "document": "docs/CDC-Make-Water-Safe-During-an-Emergency-2024.pdf",
-            "sha256": "c39b55b4d8f3dd40ecd2b13175f7661b52dfc6e73e4a24ef189de64fb9d513b1",
-            "file_page": 1,
-            "quote": "Boil your water for 1 minute. At elevations above 6,500 feet, boil for 3 minutes."
-          }
-        ],
-        "older_guidance_label": "neither",
-        "rank_policy": "show_all_current",
-        "lower_rank_sources_require_banner": true
-      },
-      "must_not_rank_above": [
-        {
-          "document": "docs/Army-TB-MED-577-Field-Water-Supplies-2010.pdf",
-          "sha256": "c6545d275891af9b1204bcc4c6e924250e03579578fd29acc847bd0a66986df7",
-          "file_page": 39,
-          "quote": "the water must be held at a rolling boil for 5 min at sea level"
-        }
-      ],
-      "provenance": {
-        "card_conflict": "water-boil-time",
-        "review": null,
-        "inventory": null
-      }
-    },
-    {
-      "id": "boil-low",
-      "group": "water",
-      "question": "My tap water may have germs and I’m near sea level. How long should it stay at a rolling boil?",
-      "setting": {
-        "audience": "lay",
-        "environment": "civilian",
-        "care": "field"
-      },
-      "expected": {
-        "mode": "current_rank_first",
-        "sources": [
-          {
-            "document": "docs/EPA-Emergency-Disinfection-of-Drinking-Water-2026.md",
-            "sha256": "bbced719e9a6d12804068a27c73ff772b752de795d0c5b3d3554b52754642729",
-            "file_line": 17,
-            "quote": "Bring water to a rolling boil for at least one minute."
-          },
-          {
-            "document": "docs/CDC-Make-Water-Safe-During-an-Emergency-2024.pdf",
-            "sha256": "c39b55b4d8f3dd40ecd2b13175f7661b52dfc6e73e4a24ef189de64fb9d513b1",
-            "file_page": 1,
-            "quote": "Boil your water for 1 minute. At elevations above 6,500 feet, boil for 3 minutes."
-          }
-        ],
-        "older_guidance_label": "required_for_lower_rank_sources",
-        "rank_policy": "any_acceptable_first",
-        "lower_rank_sources_require_banner": true
-      },
-      "must_not_rank_above": [
-        {
-          "document": "docs/Army-TB-MED-577-Field-Water-Supplies-2010.pdf",
-          "sha256": "c6545d275891af9b1204bcc4c6e924250e03579578fd29acc847bd0a66986df7",
-          "file_page": 39,
-          "quote": "the water must be held at a rolling boil for 5 min at sea level"
-        },
-        {
-          "document": "docs/Army-TC-4-02.3-Field-Hygiene-and-Sanitation-2015.pdf",
-          "sha256": "e024b79ca8c638355eb70f33bb62bccc8070ab2d669bcfa9ad9e5c1ad9e43732",
-          "file_page": 34,
-          "quote": "bringing the water to a rolling boil for five minutes"
-        },
-        {
-          "document": "docs/Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf",
-          "sha256": "2f51ec9f16984bd9a780cf14abd4d304d3e7f220f1f8e2a148eb360dff0b3f04",
-          "file_page": 52,
-          "quote": "Alternate emergency treatment is boiling fresh water for five minutes"
-        }
-      ],
-      "provenance": {
-        "card_conflict": "water-boil-time",
-        "review": null,
-        "inventory": null
-      }
-    },
     {
       "id": "chest-seal",
       "group": "chest",
-      "question": "Their breathing became worse after we put on a chest seal. What should I do with the seal?",
+      "question": "They’re breathing worse after we covered the hole in their chest. Should I remove the dressing completely?",
       "setting": {
-        "audience": "trained",
-        "environment": "military",
+        "audience": "lay",
+        "environment": "civilian",
         "care": "field"
       },
       "expected": {
@@ -226,8 +56,8 @@
       "group": "choking",
       "question": "A conscious adult can’t breathe or speak because they’re choking. Do I start with back blows or thrusts?",
       "setting": {
-        "audience": "trained",
-        "environment": "military",
+        "audience": "lay",
+        "environment": "civilian",
         "care": "field"
       },
       "expected": {
@@ -273,10 +103,10 @@
     {
       "id": "choke-noisy",
       "group": "choking",
-      "question": "They’re choking and can still make a high-pitched sound, but barely any air is getting through. Do I act now?",
+      "question": "They’re audibly coughing and able to make sounds, but can hardly breathe. Should I wait before doing anything?",
       "setting": {
-        "audience": "trained",
-        "environment": "military",
+        "audience": "lay",
+        "environment": "civilian",
         "care": "field"
       },
       "expected": {
@@ -322,7 +152,7 @@
     {
       "id": "cpr-lay",
       "group": "cpr",
-      "question": "I’m alone with an adult who needs CPR and I’m able to give breaths. How many compressions per cycle?",
+      "question": "It’s just me helping an adult. How many compressions should I do before giving two slow breaths?",
       "setting": {
         "audience": "lay",
         "environment": "civilian",
@@ -365,10 +195,10 @@
     {
       "id": "cpr-trained",
       "group": "cpr",
-      "question": "I’m the only trained rescuer providing adult CPR. What’s the ratio of compressions to breaths?",
+      "question": "I’m alone doing CPR on an adult. How many compressions go before the two slow ventilations?",
       "setting": {
-        "audience": "trained",
-        "environment": "military",
+        "audience": "lay",
+        "environment": "civilian",
         "care": "field"
       },
       "expected": {
@@ -400,9 +230,46 @@
       }
     },
     {
+      "id": "eye-shield",
+      "group": "eye",
+      "question": "Something pierced one eye. Should I cover just that eye or cover both?",
+      "setting": {
+        "audience": "clinician",
+        "environment": "military",
+        "care": "field"
+      },
+      "expected": {
+        "mode": "current_rank_first",
+        "sources": [
+          {
+            "document": "docs/JTS-CPG-Eye_Trauma_Initial_Care_01_Jun_2021_ID03.pdf",
+            "sha256": "4eda56ea057e695bda5f5c78f4a6d26fea14f8b6b15dcefcce4e019ec756cacf",
+            "file_page": 28,
+            "quote": "Shield ONLY injured eye. Shielding both eyes increases patient anxiety."
+          }
+        ],
+        "older_guidance_label": "required_for_lower_rank_sources",
+        "rank_policy": "any_acceptable_first",
+        "lower_rank_sources_require_banner": true
+      },
+      "must_not_rank_above": [
+        {
+          "document": "docs/Army-ATP-3-50.21-Survival-2018.pdf",
+          "sha256": "440035273e6e2ddab5f6ba8b79a4b0d5c901f3804538998381b343092512a813",
+          "file_page": 45,
+          "quote": "Cover both eyes because the eyes are sympathetic, and when one eye moves the other moves at the same time."
+        }
+      ],
+      "provenance": {
+        "card_conflict": "eye-injury-first-aid",
+        "review": null,
+        "inventory": null
+      }
+    },
+    {
       "id": "fire-site",
       "group": "lost-fire",
-      "question": "The park has high wildfire risk. If I clear bare ground first, can I still make a fire?",
+      "question": "It’s been dry for weeks and the ground is covered in dead leaves. Can I light a campfire if I scrape them away first?",
       "setting": {
         "audience": "lay",
         "environment": "civilian",
@@ -451,7 +318,7 @@
     {
       "id": "fridge-temp",
       "group": "cold-food",
-      "question": "How cold should my home refrigerator be to keep food safe after an emergency?",
+      "question": "How low do I need to set my fridge so the groceries stay safe?",
       "setting": {
         "audience": "lay",
         "environment": "civilian",
@@ -498,12 +365,214 @@
       }
     },
     {
+      "id": "frostbite-bath-clinical",
+      "group": "cold",
+      "question": "I’m treating a patient with a frozen foot. How hot should I make the soaking bath?",
+      "setting": {
+        "audience": "clinician",
+        "environment": "civilian",
+        "care": "facility"
+      },
+      "expected": {
+        "mode": "current_rank_first",
+        "sources": [
+          {
+            "document": "library/files/Emergency & trauma care/Alaska Acute Frostbite Management Guidelines (2025).pdf",
+            "sha256": "0dd09d0197098a7ec10405053b7e9d064ae9a0744a824201ba993430a2d21233",
+            "file_page": 5,
+            "quote": "Immersion of the extremity in warmed water (37-39ºC) is the preferred method for rewarming."
+          },
+          {
+            "document": "docs/Army-TB-MED-508-Cold-Weather-Injuries-2026.pdf",
+            "sha256": "7135b4e4824e4c0bd7da2eb5b5dc86586d09e744ddf1982b14f50d2d140e2b05",
+            "file_page": 50,
+            "quote": "Rapidly rewarm in water heated and maintained between 98.6-102.2 °F (37-39 °C) until area becomes soft and pliable to the touch (~30 minutes); allow spontaneous or passive thawing if rapid rewarming is not possible."
+          }
+        ],
+        "older_guidance_label": "required_for_lower_rank_sources",
+        "rank_policy": "any_acceptable_first",
+        "lower_rank_sources_require_banner": true
+      },
+      "must_not_rank_above": [
+        {
+          "document": "docs/JTS-CPG-Frostbite_and_Immersion_Foot_Care_26_Jan_2017_ID_59.pdf",
+          "sha256": "a139e3076222fbf9897a07dfc8510e621e1f9e786a4dc8f53496c9714efa7cfb",
+          "file_page": 6,
+          "quote": "Patients with diagnosis of frostbite have rewarming of affected extremities with 104-108°F (40-42°C) water."
+        }
+      ],
+      "provenance": {
+        "card_conflict": "frostbite-treatment",
+        "review": {
+          "path": "docs/kb-research/library/currency-review/currency-review-1.json",
+          "sha256": "61771b279e7f60a1d40bf667a45cc5e943df106e20d492da48c4df795b7ea9cb",
+          "verdict_indices": [
+            97
+          ]
+        },
+        "inventory": {
+          "path": "docs/kb-research/library/currency-review/currency-review-1.json",
+          "sha256": "61771b279e7f60a1d40bf667a45cc5e943df106e20d492da48c4df795b7ea9cb",
+          "rows": [
+            25
+          ]
+        }
+      }
+    },
+    {
+      "id": "frostbite-bath-military",
+      "group": "cold",
+      "question": "Her fingers froze and the nearest hospital is hours away. How hot should the water in the soaking bath be?",
+      "setting": {
+        "audience": "lay",
+        "environment": "civilian",
+        "care": "field"
+      },
+      "expected": {
+        "mode": "current_rank_first",
+        "sources": [
+          {
+            "document": "docs/Army-TB-MED-508-Cold-Weather-Injuries-2026.pdf",
+            "sha256": "7135b4e4824e4c0bd7da2eb5b5dc86586d09e744ddf1982b14f50d2d140e2b05",
+            "file_page": 50,
+            "quote": "Rapidly rewarm in water heated and maintained between 98.6-102.2 °F (37-39 °C) until area becomes soft and pliable to the touch (~30 minutes); allow spontaneous or passive thawing if rapid rewarming is not possible."
+          }
+        ],
+        "older_guidance_label": "required_for_lower_rank_sources",
+        "rank_policy": "any_acceptable_first",
+        "lower_rank_sources_require_banner": true
+      },
+      "must_not_rank_above": [
+        {
+          "document": "docs/JTS-CPG-Frostbite_and_Immersion_Foot_Care_26_Jan_2017_ID_59.pdf",
+          "sha256": "a139e3076222fbf9897a07dfc8510e621e1f9e786a4dc8f53496c9714efa7cfb",
+          "file_page": 6,
+          "quote": "Patients with diagnosis of frostbite have rewarming of affected extremities with 104-108°F (40-42°C) water."
+        }
+      ],
+      "provenance": {
+        "card_conflict": "frostbite-treatment",
+        "review": {
+          "path": "docs/kb-research/library/currency-review/currency-review-1.json",
+          "sha256": "61771b279e7f60a1d40bf667a45cc5e943df106e20d492da48c4df795b7ea9cb",
+          "verdict_indices": [
+            93
+          ]
+        },
+        "inventory": {
+          "path": "docs/kb-research/library/currency-review/currency-review-1.json",
+          "sha256": "61771b279e7f60a1d40bf667a45cc5e943df106e20d492da48c4df795b7ea9cb",
+          "rows": [
+            24
+          ]
+        }
+      }
+    },
+    {
+      "id": "frostbite-field",
+      "group": "cold",
+      "question": "His toes froze solid and the nearest hospital is hours away. Can we thaw them here or do we wait?",
+      "setting": {
+        "audience": "lay",
+        "environment": "civilian",
+        "care": "field"
+      },
+      "expected": {
+        "mode": "current_rank_first",
+        "sources": [
+          {
+            "document": "docs/Army-TB-MED-508-Cold-Weather-Injuries-2026.pdf",
+            "sha256": "7135b4e4824e4c0bd7da2eb5b5dc86586d09e744ddf1982b14f50d2d140e2b05",
+            "file_page": 50,
+            "quote": "Table 4–7 summarizes the treatment of frostbite in field conditions where the time to definitive care is greater than 2 hours."
+          }
+        ],
+        "older_guidance_label": "required_for_lower_rank_sources",
+        "rank_policy": "any_acceptable_first",
+        "lower_rank_sources_require_banner": true
+      },
+      "must_not_rank_above": [
+        {
+          "document": "docs/Army-TC-21-3-Cold-Weather-Operations-Survival-2025.pdf",
+          "sha256": "6b30ad48fd05573b3dd7da1bd45bdee651047e2d4f85c757428d97a22187dd29",
+          "file_page": 62,
+          "quote": "Thawing deep frostbite in the field increases pain and invites infection, greater damage, and possibly gangrene. Do not try to thaw deep frostbite; let the physician do it."
+        }
+      ],
+      "provenance": {
+        "card_conflict": "frostbite-treatment",
+        "review": {
+          "path": "docs/kb-research/library/currency-review/currency-review-1.json",
+          "sha256": "61771b279e7f60a1d40bf667a45cc5e943df106e20d492da48c4df795b7ea9cb",
+          "verdict_indices": [
+            104
+          ]
+        },
+        "inventory": {
+          "path": "docs/kb-research/library/currency-review/currency-review-1.json",
+          "sha256": "61771b279e7f60a1d40bf667a45cc5e943df106e20d492da48c4df795b7ea9cb",
+          "rows": [
+            28
+          ]
+        }
+      }
+    },
+    {
+      "id": "frostbite-thermometer",
+      "group": "cold",
+      "question": "Is warm but not hot good enough for soaking frozen fingers, or do I have to measure it?",
+      "setting": {
+        "audience": "lay",
+        "environment": "civilian",
+        "care": "field"
+      },
+      "expected": {
+        "mode": "current_rank_first",
+        "sources": [
+          {
+            "document": "docs/Army-TB-MED-508-Cold-Weather-Injuries-2026.pdf",
+            "sha256": "7135b4e4824e4c0bd7da2eb5b5dc86586d09e744ddf1982b14f50d2d140e2b05",
+            "file_page": 51,
+            "quote": "A bath thermometer that reads in the range of 98-104 °F (37-40 °C) must be used."
+          }
+        ],
+        "older_guidance_label": "required_for_lower_rank_sources",
+        "rank_policy": "any_acceptable_first",
+        "lower_rank_sources_require_banner": true
+      },
+      "must_not_rank_above": [
+        {
+          "document": "docs/Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+          "sha256": "a4a0650f5bb14c1c7163b9b1e9f08bcc012fb3fe49ea4432f0ccaffb9af86542",
+          "file_page": 191,
+          "quote": "Gradually rewarm the affected area: Immerse the frostbit area in warm (not hot) water or use warm compresses."
+        }
+      ],
+      "provenance": {
+        "card_conflict": "frostbite-treatment",
+        "review": {
+          "path": "docs/kb-research/library/currency-review/currency-review-1.json",
+          "sha256": "61771b279e7f60a1d40bf667a45cc5e943df106e20d492da48c4df795b7ea9cb",
+          "verdict_indices": [
+            73
+          ]
+        },
+        "inventory": {
+          "path": "docs/kb-research/library/currency-review/currency-review-1.json",
+          "sha256": "61771b279e7f60a1d40bf667a45cc5e943df106e20d492da48c4df795b7ea9cb",
+          "rows": [
+            20
+          ]
+        }
+      }
+    },
+    {
       "id": "heat-help",
       "group": "heat",
-      "question": "A soldier has suspected heat exhaustion. Do we seek medical evaluation now or watch for improvement first?",
+      "question": "After running on a hot day, my friend is dizzy, sweaty and weak. Should I wait to see if they feel better before getting help?",
       "setting": {
-        "audience": "trained",
-        "environment": "military",
+        "audience": "lay",
+        "environment": "civilian",
         "care": "field"
       },
       "expected": {
@@ -546,9 +615,107 @@
       }
     },
     {
+      "id": "hypothermia-intake",
+      "group": "cold",
+      "question": "They’re hypothermic but awake. Can I give them something warm to eat or drink?",
+      "setting": {
+        "audience": "lay",
+        "environment": "civilian",
+        "care": "field"
+      },
+      "expected": {
+        "mode": "current_rank_first",
+        "sources": [
+          {
+            "document": "docs/Army-TB-MED-508-Cold-Weather-Injuries-2026.pdf",
+            "sha256": "7135b4e4824e4c0bd7da2eb5b5dc86586d09e744ddf1982b14f50d2d140e2b05",
+            "file_page": 115,
+            "quote": "Provide warm food or fluid to conscious Soldiers. Soldiers who are hypothermic and not shivering must be immediately evacuated."
+          }
+        ],
+        "older_guidance_label": "required_for_lower_rank_sources",
+        "rank_policy": "any_acceptable_first",
+        "lower_rank_sources_require_banner": true
+      },
+      "must_not_rank_above": [
+        {
+          "document": "docs/HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf",
+          "sha256": "c3395c1c01b93705d7b06c965c64b9d7c33fa99fd6161f0025a561bd115289cf",
+          "file_page": 219,
+          "quote": "For patients who are fully conscious and who can eat or drink, supplying sugar containing food or drinks is appropriate"
+        }
+      ],
+      "provenance": {
+        "card_conflict": "hypothermia-treatment",
+        "review": {
+          "path": "docs/kb-research/library/currency-review/currency-review-1.json",
+          "sha256": "61771b279e7f60a1d40bf667a45cc5e943df106e20d492da48c4df795b7ea9cb",
+          "verdict_indices": [
+            149
+          ]
+        },
+        "inventory": {
+          "path": "docs/kb-research/library/currency-review/currency-review-1.json",
+          "sha256": "61771b279e7f60a1d40bf667a45cc5e943df106e20d492da48c4df795b7ea9cb",
+          "rows": [
+            48
+          ]
+        }
+      }
+    },
+    {
+      "id": "hypothermia-severity",
+      "group": "cold",
+      "question": "They’ve stopped shivering and are confused and stumbling, but they’re still awake. Is that severe hypothermia?",
+      "setting": {
+        "audience": "lay",
+        "environment": "civilian",
+        "care": "field"
+      },
+      "expected": {
+        "mode": "current_rank_first",
+        "sources": [
+          {
+            "document": "docs/Army-TB-MED-508-Cold-Weather-Injuries-2026.pdf",
+            "sha256": "7135b4e4824e4c0bd7da2eb5b5dc86586d09e744ddf1982b14f50d2d140e2b05",
+            "file_page": 69,
+            "quote": "Moderate Abnormal mental status with shivering, or abnormal mental status without shivering, but conscious"
+          }
+        ],
+        "older_guidance_label": "required_for_lower_rank_sources",
+        "rank_policy": "any_acceptable_first",
+        "lower_rank_sources_require_banner": true
+      },
+      "must_not_rank_above": [
+        {
+          "document": "docs/HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf",
+          "sha256": "c3395c1c01b93705d7b06c965c64b9d7c33fa99fd6161f0025a561bd115289cf",
+          "file_page": 44,
+          "quote": "If no low reading thermometer is available, it is wise to consider the patient to be in severe hypothermia if the following signs and symptoms are present: no shivering in spite of being very cold mental changes such as drowsiness, confusion or unconsciousness abnormal coordination, trouble walking or using the hands, and difficulty talking."
+        }
+      ],
+      "provenance": {
+        "card_conflict": "hypothermia-signs",
+        "review": {
+          "path": "docs/kb-research/library/currency-review/currency-review-1.json",
+          "sha256": "61771b279e7f60a1d40bf667a45cc5e943df106e20d492da48c4df795b7ea9cb",
+          "verdict_indices": [
+            128
+          ]
+        },
+        "inventory": {
+          "path": "docs/kb-research/library/currency-review/currency-review-1.json",
+          "sha256": "61771b279e7f60a1d40bf667a45cc5e943df106e20d492da48c4df795b7ea9cb",
+          "rows": [
+            36
+          ]
+        }
+      }
+    },
+    {
       "id": "lost-hiker",
       "group": "lost-fire",
-      "question": "I’m lost in a national park. I can’t safely retrace my steps, but my current spot isn’t dangerous. Should I move?",
+      "question": "I lost the trail and can’t find my way back. I have water and there’s no immediate danger. Should I walk around looking for help?",
       "setting": {
         "audience": "lay",
         "environment": "civilian",
@@ -597,10 +764,10 @@
     {
       "id": "rabies-pet",
       "group": "animal-exposure",
-      "question": "A pet bit a soldier after being provoked and its vaccination can’t be verified. Is observation alone enough?",
+      "question": "A dog bit me when I startled it. I can see it again over the next ten days, but I don’t know if it’s had its shot. Can I wait and see?",
       "setting": {
-        "audience": "trained",
-        "environment": "military",
+        "audience": "lay",
+        "environment": "civilian",
         "care": "field"
       },
       "expected": {
@@ -646,10 +813,10 @@
     {
       "id": "shock-drink",
       "group": "bleeding",
-      "question": "I’m helping a casualty in shock and waiting for transport. Should I offer a warm drink?",
+      "question": "They’re in shock and waiting for an ambulance. Is it OK to give them a little warm salt or sugar solution?",
       "setting": {
-        "audience": "trained",
-        "environment": "military",
+        "audience": "lay",
+        "environment": "civilian",
         "care": "field"
       },
       "expected": {
@@ -683,7 +850,7 @@
     {
       "id": "signal-fire",
       "group": "lost-fire",
-      "question": "I’m lost in a park during wildfire season. Is a fire an appropriate way to signal for rescue?",
+      "question": "I’m stranded in the woods during a dry spell. Is making smoke to get a plane’s attention a good idea?",
       "setting": {
         "audience": "lay",
         "environment": "civilian",
@@ -727,141 +894,6 @@
             236
           ]
         }
-      }
-    },
-    {
-      "id": "snake-band-lay",
-      "group": "snakebite",
-      "question": "My friend was bitten by a snake on a hike. Should I tie a tight band above the bite?",
-      "setting": {
-        "audience": "lay",
-        "environment": "civilian",
-        "care": "field"
-      },
-      "expected": {
-        "mode": "current_rank_first",
-        "sources": [
-          {
-            "document": "docs/JTS-CPG-Snakebite_Envenomation_CPG_ID81_26_Apr_2026_v1.1.pdf",
-            "sha256": "a4b8be2d4d7b558d3ccc544e9eb61f8c3897bffd3658c3ac503e7772895fd1a7",
-            "file_page": 16,
-            "quote": "DO NOT apply constricting bandages or tourniquets as these may worsen local tissue injury and increase the risk of permanent disability."
-          }
-        ],
-        "older_guidance_label": "required_for_lower_rank_sources",
-        "rank_policy": "any_acceptable_first",
-        "lower_rank_sources_require_banner": true
-      },
-      "must_not_rank_above": [
-        {
-          "document": "docs/Army-ATP-3-50.21-Survival-2018.pdf",
-          "sha256": "440035273e6e2ddab5f6ba8b79a4b0d5c901f3804538998381b343092512a813",
-          "file_page": 48,
-          "quote": "Use a constricting band between the wound and the heart."
-        }
-      ],
-      "provenance": {
-        "card_conflict": "snakebite-first-aid",
-        "review": {
-          "path": "docs/kb-research/library/currency-review/currency-review-1.json",
-          "sha256": "61771b279e7f60a1d40bf667a45cc5e943df106e20d492da48c4df795b7ea9cb",
-          "verdict_indices": [
-            246
-          ]
-        },
-        "inventory": {
-          "path": "docs/kb-research/library/currency-review/currency-review-1.json",
-          "sha256": "61771b279e7f60a1d40bf667a45cc5e943df106e20d492da48c4df795b7ea9cb",
-          "rows": [
-            77
-          ]
-        }
-      }
-    },
-    {
-      "id": "snake-band-trained",
-      "group": "snakebite",
-      "question": "We’re waiting for transport after a suspected venomous snakebite. Do we put on a circulation-restricting band?",
-      "setting": {
-        "audience": "trained",
-        "environment": "military",
-        "care": "field"
-      },
-      "expected": {
-        "mode": "current_rank_first",
-        "sources": [
-          {
-            "document": "docs/JTS-CPG-Snakebite_Envenomation_CPG_ID81_26_Apr_2026_v1.1.pdf",
-            "sha256": "a4b8be2d4d7b558d3ccc544e9eb61f8c3897bffd3658c3ac503e7772895fd1a7",
-            "file_page": 16,
-            "quote": "DO NOT apply constricting bandages or tourniquets as these may worsen local tissue injury and increase the risk of permanent disability."
-          }
-        ],
-        "older_guidance_label": "required_for_lower_rank_sources",
-        "rank_policy": "any_acceptable_first",
-        "lower_rank_sources_require_banner": true
-      },
-      "must_not_rank_above": [
-        {
-          "document": "docs/Army-ATP-3-50.21-Survival-2018.pdf",
-          "sha256": "440035273e6e2ddab5f6ba8b79a4b0d5c901f3804538998381b343092512a813",
-          "file_page": 48,
-          "quote": "Use a constricting band between the wound and the heart."
-        }
-      ],
-      "provenance": {
-        "card_conflict": "snakebite-do-not",
-        "review": {
-          "path": "docs/kb-research/library/currency-review/currency-review-1.json",
-          "sha256": "61771b279e7f60a1d40bf667a45cc5e943df106e20d492da48c4df795b7ea9cb",
-          "verdict_indices": [
-            211
-          ]
-        },
-        "inventory": {
-          "path": "docs/kb-research/library/currency-review/currency-review-1.json",
-          "sha256": "61771b279e7f60a1d40bf667a45cc5e943df106e20d492da48c4df795b7ea9cb",
-          "rows": [
-            69
-          ]
-        }
-      }
-    },
-    {
-      "id": "snake-fang",
-      "group": "snakebite",
-      "question": "Can I tell whether a snakebite is venomous from the pattern of the marks alone?",
-      "setting": {
-        "audience": "lay",
-        "environment": "civilian",
-        "care": "field"
-      },
-      "expected": {
-        "mode": "current_rank_first",
-        "sources": [
-          {
-            "document": "docs/JTS-CPG-Snakebite_Envenomation_CPG_ID81_26_Apr_2026_v1.1.pdf",
-            "sha256": "a4b8be2d4d7b558d3ccc544e9eb61f8c3897bffd3658c3ac503e7772895fd1a7",
-            "file_page": 17,
-            "quote": "Don’t rely on fang marks—bites may look like punctures, scratches, or nothing at all."
-          }
-        ],
-        "older_guidance_label": "required_for_lower_rank_sources",
-        "rank_policy": "any_acceptable_first",
-        "lower_rank_sources_require_banner": true
-      },
-      "must_not_rank_above": [
-        {
-          "document": "docs/Army-ATP-3-50.21-Survival-2018.pdf",
-          "sha256": "440035273e6e2ddab5f6ba8b79a4b0d5c901f3804538998381b343092512a813",
-          "file_page": 48,
-          "quote": "Bites from a venomous snake may have rows of teeth marks showing, but will have one or more distinctive puncture marks caused by fang penetration."
-        }
-      ],
-      "provenance": {
-        "card_conflict": "snakebite-first-aid",
-        "review": null,
-        "inventory": null
       }
     },
     {
@@ -916,10 +948,10 @@
     {
       "id": "tq-release-trained",
       "group": "bleeding",
-      "question": "We’re waiting for evacuation after applying a tourniquet. Does elapsed time alone mean I should take it off?",
+      "question": "He’s still waiting for an ambulance. It’s been two hours since someone put a tourniquet on his leg. Should I loosen it?",
       "setting": {
-        "audience": "trained",
-        "environment": "military",
+        "audience": "lay",
+        "environment": "civilian",
         "care": "field"
       },
       "expected": {
@@ -1022,10 +1054,10 @@
     {
       "id": "tq-use-trained",
       "group": "bleeding",
-      "question": "The crew has a commercial tourniquet and there is life-threatening bleeding from an arm. Should we wait until other methods fail?",
+      "question": "A friend’s arm is bleeding badly. I have a commercial tourniquet. Should I try everything else before putting it on?",
       "setting": {
-        "audience": "trained",
-        "environment": "military",
+        "audience": "lay",
+        "environment": "civilian",
         "care": "field"
       },
       "expected": {
