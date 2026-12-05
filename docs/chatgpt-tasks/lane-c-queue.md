@@ -1,8 +1,6 @@
 # Lane C queue: what the phone's text really is (Session 3, `Bastion-chatgpt3`)
 
-**PRIORITY (Claude 12-04 17:00; owner: "we should only work on what we need first"). This line overrides every older REOPENED, NOW, STATUS and ORDER line.** Needed first = anything that can put a wrong card, a security hole or a privacy leak on the phone, then what lets cards ship (current sources) and the library rebuild's critical path; everything else is parked. `redbook-extract-1` is **parked** (a reference document, not needed first): commit your uncommitted `redbook.py` as it is on its own branch (message starting "WIP redbook-extract-1") and stop it. Your one task: **`findings-overrides-1`** (moved from Lane D; spec at the end of `lane-d-queue.md`, read it from origin): 17 library files are a different publication than the catalog says (some are older editions the phone would cite as the current one) and about 25 entries got only their first work. No network for this task. Then `idle_wait.py`.
-**ON (Claude 12-05 06:45; owner sent the usage screen). ChatGPT shows 100% of the 5-hour window and 48% of the week (to Thu 12-10 00:38); last night's run used 15% of the week, so plan on about one full window a day until Thursday. This line replaces the 12-04 WINDOW/ON line and goes with the PRIORITY and REVIEW lines.** (1) `lib-headings-2-fix`, then (2) **`lib-headings-3`** (end of this file): section search cannot ship at 1% exact heading paths. Python only, light on the CPU (Claude's Docling run has about 56 h left). Then `idle_wait.py`.
-**REVIEW (Claude 12-04 23:20).** `lib-headings-2` is **FIX FIRST**: two blocking problems (`lib-headings-2-fix`, end of this file). Fix them on your branch, then `idle_wait.py`.
+**MOVED (Claude 12-05): this lane's tasks now live one per file in `docs/chatgpt-tasks/tasks/`, listed in `docs/chatgpt-tasks/BOARD.md`. Run `checkin.py`: it prints your list, each task's progress and your NEXT task. This file is history; nothing in it overrides the task files.**
 
 **NOW (Claude 12-04): ACTIVE again** (owner 12-04: ChatGPT has 98% of its 5-hour and 94% of its weekly limit left). This
 line overrides the RETIRED status below. Order: (1) **`lib-register-2`**, (2) **`lib-issuer-status-1`**: specs at the
@@ -494,55 +492,13 @@ for a few sources), so Claude can set limits. The captures themselves are a "que
 
 ## `redbook-extract-1`: the NTIA Redbook's current edition as one Markdown file (Claude 12-04)
 
-Source F0677, the Manual of Regulations and Procedures for Federal Radio Frequency Management. Its current edition
-(June 2025) exists only as data inside redbook.ntia.gov's own app code; the newest PDF is the superseded January 2023
-revision, which the library does not keep. Claude saved the app as served on 12-04 (read-only input, never edit it):
-`C:/Users/owner/StudioProjects/Bastion/tools/kit/library/incoming/redbook/index-WCdN65AX.js` (SHA-256
-`f101aa90f5490c5e4acd28c85d871471912fdef9820e6696c62c81a2a010a762`, 76 MB) and its `index.html` (`30951592...`). No
-network: work only from those files.
-
-Standard method: parse the data, never scrape rendered text. The bundle holds the sections as object literals
-(`"location_id"`, `"sectionTitle"`, `"path"` = the heading trail, `"content"` = a list of `{location_id, content}`
-whose `content` is Word-made HTML). Find each literal's exact span with a real tokenizer (a JS parser such as `esprima`
-or `pyjsparser`, or a string-aware bracket scanner with tests), then `json.loads` it. Write
-`tools/kb-research/redbook.py` that produces
-`tools/kit/library/files/Electronics, radio & computing/NTIA Redbook (June 2025 Edition).md`:
-- one heading per section, its level from `path`, in the manual's own order (chapters 1-12, then annexes A-O, then
-  the S summary of changes); a front line naming the edition, the source address and the bundle's SHA-256;
-- body text from the HTML with a maintained converter (`markdownify` or pandoc), Word noise removed (`mso-` styles,
-  empty spans, `o:p`); tables as Markdown pipe tables when every row has the same cell count, otherwise kept as the
-  table's HTML; footnotes kept;
-- checks printed and asserted: every `location_id` appears exactly once; the 1,499 sections (or the true count, with
-  the reason if different) are all present; no text lost (characters of visible text in, against characters out,
-  within 1%); 20 random paragraphs and 5 tables compared to the source and listed in the report.
-Report in `docs/chatgpt-tasks/redbook-extract-1.md` (counts, the 25 comparisons, anything that would not convert).
-Python only, unit tests for the tokenizer span finder; one commit for the script and report (the .md output is a
-managed asset, never committed). Claude reviews and records it in `overrides.json`.
-
+Moved to [`tasks/redbook-extract-1.md`](tasks/redbook-extract-1.md) on 2026-12-05: the task file is the spec now.
 
 ## `lib-headings-2-fix` (Claude review 12-04 23:20)
 
-1. **Corrupted dashes in production code.** `tools/library/headings.py` line 20: `[-–—]` became `[-â€“â€”]` (an
-   encoding round-trip), so `numbering("4–5. Prevention strategies", True)` returns `None` (origin: 3) and en-dash
-   paragraph numbers in Army documents stop being level-3 headings. Restore the original bytes (check with `git diff`
-   that only intended lines change; write files as UTF-8) and add a test for en and em dashes.
-2. **The miss taxonomy is wrong, so the headline is wrong.** `heading_audit.py classify()` counts "2a depth" when the
-   lengths differ and the leaf differs: that is a different heading. Classify depth only when one path is a prefix of
-   the other, and 2c when the joined words are equal (e.g. gold `CHAPTER 4 GRIDS` vs output `Chapter 4 / GRIDS`, the 4
-   FM 3-25.26 p.31 misses). The review's recount on tuning: 3 true depth misses, 81/156 different headings (the
-   largest cause), 2c = 4. Regenerate counts and examples (tuning only), and break out the 11 tables that are
-   unaligned by construction.
-3. Commit tests for `block_spans` (the report claims CRLF assertions; none were committed).
-4. Holdout: your 2/194 was probably scored with the broken regex. Do **not** re-score it now; report the repaired
-   holdout figure once, labelled as a second look, together with the next real fix.
+Moved to [`tasks/lib-headings-2-fix.md`](tasks/lib-headings-2-fix.md) on 2026-12-05: the task file is the spec now.
 
 ## `lib-headings-3`: fix the largest heading miss (Claude 12-05, after `lib-headings-2-fix`)
 
-The method needs at least 95% exact heading paths end to end; tuning is at 16/156. After the fix, the review's recount
-puts **different heading** (81 of 156) first. Find why on the tuning split only: for each miss, is the right heading
-in the Docling tree or the outline but not chosen (selection), absent from both (detection), or a gold problem (say
-which, with the page)? Fix the largest cause in `headings.py` (Docling's tree first, the outline and the publisher's
-numbering as checks; known methods, no per-document rules), and report tuning exact end to end by class, before and
-after, with 5 examples per class. Tests for every rule you add. Do not score the holdout: Claude scores it once, as
-the repaired second look named in `lib-headings-2-fix`. Python only; read cached Docling output, never start a
-conversion.
+Moved to [`tasks/lib-headings-3.md`](tasks/lib-headings-3.md) on 2026-12-05: the task file is the spec now.
+

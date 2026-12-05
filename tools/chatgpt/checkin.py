@@ -6,7 +6,9 @@
 
 Run it from your worktree: the folder sets the lane (Bastion-chatgpt = A ... Bastion-chatgpt5 = E). It writes
 bastion-checkin.json in the worktree's own git folder (time, lane, branch, task, state, origin head) and prints an ACK
-line to quote in your reply, then your lane's STATUS line and ORDER NOW line from origin. Read-only on the working tree.
+line to quote in your reply, then your task list from origin (docs/chatgpt-tasks/tasks/, via tasks.py): each task's
+progress and your NEXT task. Before the task files existed it printed the queue's STATUS and ORDER NOW lines; it still
+does if they are missing. Read-only on the working tree.
 Exit 4 = your lane is RETIRED (its queue's STATUS line says so): commit any uncommitted work with a short report,
 then stop; do not run idle_wait.py.
 """
@@ -17,6 +19,8 @@ import pathlib
 import re
 import subprocess
 import sys
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))   # -I leaves the script's folder off sys.path
 
 BRANCH = "origin/claude/hello-e9r4rq"
 WORKTREE_LANES = {"bastion-chatgpt": "A", "bastion-chatgpt2": "B", "bastion-chatgpt3": "C", "bastion-chatgpt4": "D",
@@ -75,6 +79,15 @@ def main():
         print(status)
         print(RETIRED_NOTE)
         return 4
+    try:
+        import tasks
+        report = tasks.lane_report(lane)
+    except Exception as e:   # never leave a lane without orders: fall back to the queue file
+        report = None
+        print(f"(task files unreadable: {type(e).__name__}: {e}; showing the old queue)")
+    if report:
+        print(report)
+        return 0
     queue = git("show", f"{BRANCH}:docs/chatgpt-tasks/lane-{lane.lower()}-queue.md").stdout
     order = next((line for line in queue.splitlines() if line.startswith("**ORDER NOW")), "(no ORDER NOW line)")
     print(f"Your queue: git show {BRANCH}:docs/chatgpt-tasks/lane-{lane.lower()}-queue.md")

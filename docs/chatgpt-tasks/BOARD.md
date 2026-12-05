@@ -1,0 +1,45 @@
+# Lane board
+
+Generated from `docs/chatgpt-tasks/tasks/` by `python -I tools/chatgpt/tasks.py board`: do not edit. Each lane runs its
+open tasks top to bottom; `checkin.py` prints the lane's list with live progress and its NEXT task.
+
+**Now:** Needed first (owner 12-04): anything that can put a wrong card, a security hole or a privacy leak on the phone; then what lets cards ship (current sources); then the library rebuild's critical path. Budget (owner's usage screen 12-05): 48% of the ChatGPT week until Thu 12-10 00:38, so about one full window a day. Work your list in order without pausing between tasks, nothing outside it, the tests each task needs and no extra exploration.
+
+## Lane A
+
+| # | Task | Status | Branch |
+|---|---|---|---|
+| 1 | [mesh-auth-1-fix: four blocking bugs in `mesh-auth-1` (Claude review 12-04 23:00)](tasks/mesh-auth-1-fix.md) | fix | `chatgpt/mesh-auth-1` |
+| 2 | [radio-model-eval-1: measure the radio fix in model mode (Claude review 12-04 23:00)](tasks/radio-model-eval-1.md) | ready | `chatgpt/radio-model-eval-1` |
+| 3 | [ask-route-check-1: the same wrong-card path in Ask (Claude review 12-04 23:00)](tasks/ask-route-check-1.md) | ready | `chatgpt/ask-route-check-1` |
+| 4 | [page-view-1: open the original PDF page with the passage highlighted (library method P4, Claude 12-04)](tasks/page-view-1.md) | ready | `chatgpt/page-view-1` |
+| 5 | [one-message-1: enforce one whole message per radio answer in code (Claude 11-30)](tasks/one-message-1.md) | ready | `chatgpt/one-message-1` |
+| 6 | [gps-off-1: say plainly when Location is off (found on the Galaxy S24+, Claude 11-30)](tasks/gps-off-1.md) | ready | `chatgpt/gps-off-1` |
+| 7 | [wipe-2: a wipe that really erases (owner decision 11-30)](tasks/wipe-2.md) | ready | `chatgpt/wipe-2` |
+| 8 | [harden-1: phone hardening that needs no owner decision (design audit items 6, 15, Claude 11-30)](tasks/harden-1.md) | ready | `chatgpt/harden-1` |
+
+## Lane B
+
+| # | Task | Status | Branch |
+|---|---|---|---|
+| 1 | [lib-overlap-3: dates the overlap rules miss (Claude review 12-04 23:20)](tasks/lib-overlap-3.md) | ready | `chatgpt/lib-overlap-3` |
+
+## Lane C
+
+| # | Task | Status | Branch |
+|---|---|---|---|
+| 1 | [lib-headings-2-fix: the fixes from Claude's review (12-04 23:20)](tasks/lib-headings-2-fix.md) | fix | `chatgpt/lib-headings-2` |
+| 2 | [lib-headings-3: fix the largest heading miss (Claude 12-05, after `lib-headings-2-fix`)](tasks/lib-headings-3.md) | ready | `chatgpt/lib-headings-3` |
+
+- Parked: [redbook-extract-1](tasks/redbook-extract-1.md)
+
+## Lane D
+
+| # | Task | Status | Branch |
+|---|---|---|---|
+| 1 | [currency-eval-1-fix: the fixes from Claude's review (12-04 23:10)](tasks/currency-eval-1-fix.md) | fix | `chatgpt/currency-eval-1` |
+
+- Blocked: [checklist-v2-1](tasks/checklist-v2-1.md): needs the GPU queue (paused) for the v2 calibration; the draft is committed
+- Blocked: [lib-medical-labels-1](tasks/lib-medical-labels-1.md): needs converted sections and overlap labels on them (the Docling run, about 56 h left)
+
+Done: 0 task files (status `done`).
