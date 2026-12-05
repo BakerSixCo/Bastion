@@ -181,8 +181,10 @@ fun MeshScreen(modifier: Modifier = Modifier, onAsk: (String) -> Unit) {
                             Text(MeshAuth.WARNING, style = MaterialTheme.typography.bodySmall)
                             approved.forEach { name ->
                                 Row(verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
-                                    val hasNode = actionNodes.values.any { MeshAuth.sameName(it, name) }
-                                    Text(if (hasNode) name else "$name · Cards only. Approve again from a direct message.",
+                                    val ids = actionNodes.filterValues { MeshAuth.sameName(it, name) }.keys.sorted()
+                                    val label = if (ids.isEmpty()) "$name · Cards only. Approve again from a PKI direct message."
+                                        else "$name · ${ids.joinToString()}"
+                                    Text(label,
                                         Modifier.weight(1f), style = MaterialTheme.typography.bodyMedium)
                                     TextButton(onClick = { radios.remove(name) }) { Text("Remove") }
                                 }
@@ -220,7 +222,7 @@ fun MeshScreen(modifier: Modifier = Modifier, onAsk: (String) -> Unit) {
                     Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                         Text(
                             m.sender + (if (m.channel.isNotBlank()) " · ${m.channel}" else "") +
-                                (if (target?.direct != true && MeshAutoResponder.isPublicChannel(m.channel)) " (public)" else "") +
+                                (if (!m.direct && target?.direct != true && MeshAutoResponder.isPublicChannel(m.channel)) " (public)" else "") +
                                 " · " + TIME.format(Date(m.time)),
                             style = MaterialTheme.typography.labelMedium,
                             color = MaterialTheme.colorScheme.primary,

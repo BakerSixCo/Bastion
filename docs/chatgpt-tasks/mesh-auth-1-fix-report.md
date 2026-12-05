@@ -7,7 +7,7 @@
 - The rolling transmit cap reserves one slot per answer, including multi-packet replies. Implicit navigation requires explicit direct-message authorization.
 - Release mesh logs use fixed event names and numeric counts. Sender details are guarded by the debug build flag. The source guard and phone check cover the mesh path.
 
-Meshtastic Android v2.8.5 builds each message's Person key from the node's user ID and supplies a conversation title for channel messages. These are notification fields, with no cryptographic verification flag exposed to the app. [Meshtastic notification implementation](https://github.com/meshtastic/Meshtastic-Android/blob/v2.8.5/core/service/src/androidMain/kotlin/org/meshtastic/core/service/MeshNotificationManagerImpl.kt)
+Meshtastic Android v2.8.5 builds each message's Person key from the node's user ID and supplies a conversation title for channel messages. The second review identified the conversation shortcut as Meshtastic’s PKI indicator. See the mesh-auth-1-fix-2 report for the updated authorization rule. [Meshtastic notification implementation](https://github.com/meshtastic/Meshtastic-Android/blob/v2.8.5/core/service/src/androidMain/kotlin/org/meshtastic/core/service/MeshNotificationManagerImpl.kt)
 
 ## Verification
 

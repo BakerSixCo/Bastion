@@ -1,11 +1,18 @@
 package com.bastion.terminal.mesh
 
 internal object MeshAuth {
-    const val WARNING = "Card questions use approved names. Locate and pin require an approved node ID in a direct message."
+    const val WARNING = "Approved radios are matched by name; anyone with the channel key can use a name. " +
+        "The node ID is what Meshtastic reports. Locate and pin require a PKI-encrypted direct message " +
+        "from an approved node. Older radios without PKI cannot use these actions."
     private val nodePattern = Regex("![0-9a-fA-F]{8}")
 
     fun nodeId(key: String?): String? = key?.takeIf(nodePattern::matches)?.lowercase()
         ?.takeUnless { it == "!00000000" || it == "!ffffffff" }
+
+    // Meshtastic Android v2.8.5: MeshNotificationManagerImpl.kt:1191 sets shortcutId to contactKey.
+    // MeshDataMapper.kt:44 selects the PKI channel, and NodeAddress.kt:50,64 encode it as 8 + node ID.
+    fun authenticatedNodeId(key: String?, shortcutId: String?): String? =
+        nodeId(key)?.takeIf { shortcutId == "8$it" }
 
     fun directMessage(groupConversation: Boolean, channel: String, senderNamed: Boolean): Boolean =
         !groupConversation && channel.isBlank() && senderNamed
@@ -15,17 +22,19 @@ internal object MeshAuth {
         data class NeedsApproval(val nodeId: String?, val action: Boolean) : Offer
         data object ChannelAction : Offer
         data object MissingNode : Offer
+        data object UnauthenticatedAction : Offer
         data object PublicBroadcast : Offer
     }
 
     fun offer(
         command: MeshAutoResponder.Command, direct: Boolean, publicChannel: Boolean, rawId: String?,
-        publicAllowed: () -> Boolean, approvedName: () -> Boolean, approvedNode: (String) -> Boolean,
+        shortcutId: String?, publicAllowed: () -> Boolean, approvedName: () -> Boolean, approvedNode: (String) -> Boolean,
     ): Offer {
         val action = command !is MeshAutoResponder.Command.Ask
         if (action && !direct) return Offer.ChannelAction
-        val id = nodeId(rawId).takeIf { direct }
-        if (action && id == null) return Offer.MissingNode
+        if (action && nodeId(rawId) == null) return Offer.MissingNode
+        val id = authenticatedNodeId(rawId, shortcutId).takeIf { direct }
+        if (action && id == null) return Offer.UnauthenticatedAction
         if (!direct && publicChannel && !publicAllowed()) return Offer.PublicBroadcast
         val approvedId = id?.takeIf(approvedNode)
         if (action && approvedId == null) return Offer.NeedsApproval(id, action = true)

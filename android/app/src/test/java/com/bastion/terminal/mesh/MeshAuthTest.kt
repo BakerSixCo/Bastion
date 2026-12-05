@@ -10,7 +10,7 @@ class MeshAuthTest {
 
     @Test fun aDirectLocateOfferUsesTheApprovedNodeEvenWhenPublicRepliesAreOff() {
         val locate = checkNotNull(MeshAutoResponder.commandIn("@SIMB"))
-        val result = MeshAuth.offer(locate, direct = true, publicChannel = true, rawId = id.uppercase(),
+        val result = MeshAuth.offer(locate, direct = true, publicChannel = true, rawId = id.uppercase(), shortcutId = "8$id",
             publicAllowed = { error("A DM must not consult the broadcast setting") },
             approvedName = { error("An action must not use legacy name approval") },
             approvedNode = { it == id })
@@ -21,18 +21,41 @@ class MeshAuthTest {
         val locate = MeshAutoResponder.Command.Locate("base")
         val pin = checkNotNull(MeshAutoResponder.commandIn("+Fixture 44.14470,-114.91700"))
         for (action in listOf(locate, pin)) {
-            assertEquals(MeshAuth.Offer.ChannelAction, MeshAuth.offer(action, false, false, id, { true }, { true }, { true }))
-            assertEquals(MeshAuth.Offer.MissingNode, MeshAuth.offer(action, true, true, null, { true }, { true }, { true }))
-            assertEquals(MeshAuth.Offer.NeedsApproval(id, true), MeshAuth.offer(action, true, true, id, { true }, { true }, { false }))
+            assertEquals(MeshAuth.Offer.ChannelAction, MeshAuth.offer(action, false, false, id, "8$id", { true }, { true }, { true }))
+            assertEquals(MeshAuth.Offer.MissingNode, MeshAuth.offer(action, true, true, null, null, { true }, { true }, { true }))
+            assertEquals(MeshAuth.Offer.NeedsApproval(id, true), MeshAuth.offer(action, true, true, id, "8$id", { true }, { true }, { false }))
         }
         val question = MeshAutoResponder.Command.Ask("fixture")
-        assertEquals(MeshAuth.Offer.Allowed(null), MeshAuth.offer(question, true, true, null, { false }, { true }, { false }))
-        assertEquals(MeshAuth.Offer.PublicBroadcast, MeshAuth.offer(question, false, true, id, { false }, { true }, { true }))
+        assertEquals(MeshAuth.Offer.Allowed(null), MeshAuth.offer(question, true, true, null, null, { false }, { true }, { false }))
+        assertEquals(MeshAuth.Offer.PublicBroadcast, MeshAuth.offer(question, false, true, id, null, { false }, { true }, { true }))
         assertFalse(MeshAuth.directMessage(groupConversation = true, channel = "", senderNamed = true))
         assertFalse(MeshAuth.directMessage(groupConversation = false, channel = "Team", senderNamed = true))
         assertFalse(MeshAuth.directMessage(groupConversation = false, channel = "", senderNamed = false))
         assertNull(MeshAutoResponder.navigationTarget("where is base", emptyList()))
         assertEquals("base", MeshAutoResponder.navigationTarget("where is base", emptyList(), direct = true))
+    }
+
+    @Test fun onlyTheMatchingPkiShortcutCanAuthorizeActions() {
+        val locate = MeshAutoResponder.Command.Locate("base")
+        val pin = checkNotNull(MeshAutoResponder.commandIn("+Fixture 44.14470,-114.91700"))
+        for (action in listOf(locate, pin)) {
+            for (shortcut in listOf("0$id", null, "8!cc00000a")) {
+                val result = MeshAuth.offer(action, true, false, id, shortcut,
+                    publicAllowed = { error("A DM must not consult the broadcast setting") },
+                    approvedName = { error("An action must not use legacy name approval") },
+                    approvedNode = { error("Check PKI before consulting approvals") })
+                assertEquals(MeshAuth.Offer.UnauthenticatedAction, result)
+            }
+            assertEquals(
+                MeshAuth.Offer.Allowed(id),
+                MeshAuth.offer(action, true, false, id, "8$id", { false }, { false }, { it == id }),
+            )
+        }
+        val question = MeshAutoResponder.Command.Ask("fixture")
+        assertEquals(
+            MeshAuth.Offer.Allowed(null),
+            MeshAuth.offer(question, true, false, id, "0$id", { false }, { true }, { true }),
+        )
     }
 
     @Test fun simulatorNamesMatchExactPartsAndDistancesCanUseTheAsker() {

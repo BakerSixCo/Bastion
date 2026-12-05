@@ -134,11 +134,14 @@ object MeshAutoResponder {
     }
 
     /** Called by the inbox for each **new** message when auto-answer is on. */
-    fun offer(context: Context, msg: MeshMessage, reply: Notification.Action?, direct: Boolean = false, rawNodeId: String? = null) {
+    fun offer(
+        context: Context, msg: MeshMessage, reply: Notification.Action?,
+        rawNodeId: String? = null, shortcutId: String? = null,
+    ) {
         val command = commandIn(msg.text) ?: return
         val radios by lazy { ApprovedRadios.get(context) }
         val decision = MeshAuth.offer(
-            command, direct, isPublicChannel(msg.channel), rawNodeId,
+            command, msg.direct, isPublicChannel(msg.channel), rawNodeId, shortcutId,
             publicAllowed = { publicAllowed(context) },
             approvedName = { radios.isApproved(msg.sender) },
             approvedNode = { radios.isActionApproved(msg.sender, it) },
@@ -157,6 +160,10 @@ object MeshAutoResponder {
             }
             MeshAuth.Offer.MissingNode -> {
                 _status.value = "Locate and pin require a sender node ID."
+                return
+            }
+            MeshAuth.Offer.UnauthenticatedAction -> {
+                _status.value = "Locate and pin require a PKI-encrypted direct message."
                 return
             }
             MeshAuth.Offer.PublicBroadcast -> {
@@ -252,7 +259,7 @@ object MeshAutoResponder {
             nearest(app, job, kind, from, if (asker != null) "you" else "BASTION")
             return
         }
-        val body = if (to == null) "No position known for “$target”." else Nav.answer(
+        val body = if (to == null) "No position known for \"$target\"." else Nav.answer(
             to.callsign, listOf(to), from,
             if (asker != null) "you" else "BASTION", System.currentTimeMillis(),
         )
