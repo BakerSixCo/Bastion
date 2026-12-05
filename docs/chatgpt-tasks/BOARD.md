@@ -21,9 +21,7 @@ open tasks top to bottom; `checkin.py` prints the lane's list with live progress
 
 ## Lane B
 
-| # | Task | Status | Branch |
-|---|---|---|---|
-| 1 | [lib-overlap-4: printed dates that are not edition dates (Claude review of `lib-overlap-3`, 12-05)](tasks/lib-overlap-4.md) | ready | `chatgpt/lib-overlap-4` |
+- Parked: [lib-overlap-5](tasks/lib-overlap-5.md)
 
 ## Lane C
 
@@ -43,4 +41,4 @@ open tasks top to bottom; `checkin.py` prints the lane's list with live progress
 - Blocked: [checklist-v2-1](tasks/checklist-v2-1.md): needs the GPU queue (paused) for the v2 calibration; the draft is committed
 - Blocked: [lib-medical-labels-1](tasks/lib-medical-labels-1.md): needs converted sections and overlap labels on them (the Docling run, about 56 h left)
 
-Done: 5 task files (status `done`).
+Done: 6 task files (status `done`).
