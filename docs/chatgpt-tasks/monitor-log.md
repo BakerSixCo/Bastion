@@ -226,3 +226,4 @@ Newest first. Three lines per cycle: health, actions, needs owner.
 - Blessed B lib-overlap-3 (8ce8e2a4; independent review reproduced every count). B gets lib-overlap-4 (printed dates that are not edition dates; review window fails closed).
 - Reviews running: A mesh-auth-1-fix, C lib-headings-2-fix + lib-headings-3, D currency-eval-1-fix.
 - 08:00 Blessed C lib-headings-2 + fix (2ee05fcc; review reproduced every class count). lib-headings-3 back as lib-headings-3-fix (Docling level use, untested offset, uncommitted diagnosis script, 2c number clause); then lib-headings-4 (ancestors 58/156, false headings). Tuning 23/156 exact.
+- 08:10 D currency-eval-1-fix back as currency-eval-1-fix-2: questions still name sources (4), split groups by any shared document so the holdout has no medical case; review passed the rest (63/65 quotes on a second reader, all 19 verdict-linked cases agree with the currency review).
