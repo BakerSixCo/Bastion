@@ -29,6 +29,8 @@ class HeadingAuditTests(unittest.TestCase):
             (["A", "B"], [["B"]], "2b ancestor"),
             (["CHAPTER 4 GRIDS"], [["Chapter 4", "GRIDS"]], "2c spelling"),
             (["Section 4. Heading"], [["Heading"]], "2c spelling"),
+            (["CHAPTER 3 GRIDS"], [["CHAPTER 4 GRIDS"]], "2b ancestor"),
+            (["4-1. Purpose"], [["4-2. Purpose"]], "2b ancestor"),
             (["A"], [["B"], ["A"]], "2d ambiguous paths"),
         ]
         for wanted, output, expected in cases:
@@ -66,6 +68,16 @@ class HeadingSelectionTests(unittest.TestCase):
         actual = headings.combine([], outline, model, 1, 800)
         self.assertEqual([(m.text, m.outline) for m in actual],
                          [("A real heading", ("Actual parent", "A real heading"))])
+
+    def test_printed_baseline_and_model_top(self):
+        printed = headings.Mark(1, 500, 20, "Printed heading", None, (12, True, False))
+        top = headings.Mark(1, 500, 20, "Model heading", None, (12, True, False), top_aligned=True)
+        self.assertAlmostEqual(headings.heading_top(printed), 509.6)
+        self.assertEqual(headings.heading_top(top), 503)
+        previous = ["Previous"]
+        for mark, expected in ((printed, ["Printed heading"]), (top, previous)):
+            mark_paths = [(headings.heading_top(mark), [mark.text])]
+            self.assertEqual(headings.block_heading(mark_paths, 509.5, previous), expected)
 
     def test_printed_fallback_and_block_start(self):
         printed = headings.Mark(1, 520, 20, "Local printed heading", None, (12, True, False))

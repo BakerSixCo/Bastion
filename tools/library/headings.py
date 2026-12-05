@@ -188,7 +188,7 @@ def docling_headings(document):
     yield from walk(document["body"]["children"])
 
 
-def docling_marks(folder, limit, sha256):
+def docling_marks(folder, limit, sha256, *, body_only=True):
     pages = defaultdict(list)
     if folder is None or not folder.is_dir():
         return pages
@@ -199,8 +199,9 @@ def docling_marks(folder, limit, sha256):
         data = json.loads(path.read_text(encoding="utf-8"))
         if data.get("origin",{}).get("binary_hash") != int(sha256[-16:],16):
             continue
-        for item in docling_headings(data):
-            if not item["text"].strip():
+        items = docling_headings(data) if body_only else data["texts"]
+        for item in items:
+            if item["label"] not in ("section_header", "title") or not item["text"].strip():
                 continue
             for prov in item["prov"]:
                 page = prov["page_no"]
@@ -211,8 +212,7 @@ def docling_marks(folder, limit, sha256):
                 y = bbox["t"] if bbox["coord_origin"] == "BOTTOMLEFT" else height-bbox["t"]
                 value = compact(item["text"])
                 if .07*height < y < .94*height and not EXCLUDE.match(value):
-                    explicit = item.get("level", 1)
-                    level = numbering(value, True) or (explicit if explicit > 1 else None)
+                    level = numbering(value, True)
                     pages[page].append(Mark(page, y, bbox["l"], value, level, None,
                                             top_aligned=True))
     return pages
@@ -262,6 +262,11 @@ def combine(printed, outlines, model, page, height):
         elif y is not None and .06 * height < y < .96 * height:
             marks.append(Mark(page, y, 0, path[-1], None, None, path, top_aligned=True))
     return sorted(marks, key=lambda mark: (-mark.y, mark.x))
+
+
+def heading_top(mark):
+    ascent = mark.style[0] * .8 if mark.style and not mark.top_aligned else 0
+    return mark.y + max(3, ascent)
 
 
 def block_heading(marks, box_top, previous):
@@ -320,8 +325,7 @@ def assign(reader, sections, docling):
             advance(stack,mark,body_size,scales)
             # Printed text visitors report a baseline. The block starts at
             # the glyph top; Docling and outline destinations already use a top.
-            ascent = mark.style[0] * .8 if mark.style and not mark.top_aligned else 0
-            state.append((mark.y + max(3, ascent), list(stack)))
+            state.append((heading_top(mark), list(stack)))
         start = carried if number > 1 else []
         for row in by_page[number]:
             at = max((box[2] for box in row["boxes"] if box[0] == number), default=math.inf)

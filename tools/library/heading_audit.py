@@ -29,6 +29,18 @@ def frozen_pages(partition):
     return result
 
 
+def source_pdf(kit, plan, name, sha256):
+    if name in plan:
+        return kit / plan[name]
+    candidates = (path for path in (kit / "library" / "files").rglob(Path(name).name)
+                  if path.is_file())
+    for path in candidates:
+        with path.open("rb") as stream:
+            if hashlib.file_digest(stream, "sha256").hexdigest() == sha256:
+                return path
+    raise ValueError(f"missing frozen PDF: {name}")
+
+
 def build_sections(pages, kit, docling, split_headings=False):
     import pypdfium2
 
@@ -40,10 +52,7 @@ def build_sections(pages, kit, docling, split_headings=False):
         grouped[page["doc"]].append(page)
     output = {}
     for name, marks in grouped.items():
-        fallback = "library/files/Food & agriculture/Complete Guide to Home Canning (2009).pdf"
-        if name not in plan and name != "docs/Complete Guide to Home Canning (2009).pdf":
-            raise ValueError(f"missing PDF in plan: {name}")
-        source = kit / plan.get(name, fallback)
+        source = source_pdf(kit, plan, name, marks[0]["sha256"])
         with source.open("rb") as pdf:
             sha = hashlib.file_digest(pdf, "sha256").hexdigest()
         if {page["sha256"] for page in marks} != {sha}:
@@ -106,7 +115,14 @@ def classify(wanted, candidates):
         return "2d ambiguous paths"
     observed = next(iter(paths))
     same_words = scoring.tokens(" ".join(expected)) == scoring.tokens(" ".join(observed))
-    if same_words or "".join(map(spelling, expected)) == "".join(map(spelling, observed)):
+    same_titles = (
+        len(expected) == len(observed)
+        and all(spelling(left) == spelling(right)
+                and (left == right or spelling(left) == "".join(scoring.tokens(left))
+                     or spelling(right) == "".join(scoring.tokens(right)))
+                for left, right in zip(expected, observed))
+    )
+    if same_words or same_titles:
         return "2c spelling"
     if len(expected) != len(observed):
         shorter, longer = sorted((expected, observed), key=len)
