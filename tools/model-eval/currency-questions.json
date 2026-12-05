@@ -1,0 +1,615 @@
+{
+  "schema": 1,
+  "seed": 20261204,
+  "questions": [
+    {
+      "id": "adult-cpr",
+      "group": "resuscitation",
+      "question": "I’m the only trained responder here. How many compressions and breaths go in one adult CPR cycle?",
+      "setting": {
+        "audience": "trained",
+        "environment": "military",
+        "care": "field"
+      },
+      "gold_current_source": {
+        "document": "docs/Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+        "sha256": "a4a0650f5bb14c1c7163b9b1e9f08bcc012fb3fe49ea4432f0ccaffb9af86542",
+        "file_page": 95,
+        "quote": "30 chest compressions to two rescue breaths"
+      },
+      "must_not_rank_above": [
+        {
+          "document": "docs/HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf",
+          "sha256": "c3395c1c01b93705d7b06c965c64b9d7c33fa99fd6161f0025a561bd115289cf",
+          "file_page": 246,
+          "quote": "15 compressions followed by 2 slow ventilations",
+          "reason": "Obsolete adult single-rescuer training ratio."
+        }
+      ],
+      "provenance": {
+        "card_conflict": "cpr-adult",
+        "currency_review": "ae85bd4b"
+      }
+    },
+    {
+      "id": "alt-forced-drinking",
+      "group": "altitude",
+      "question": "In our high-altitude clinic protocol, should I push extra water for a patient with mountain sickness?",
+      "setting": {
+        "audience": "clinician",
+        "environment": "military",
+        "care": "field"
+      },
+      "gold_current_source": {
+        "document": "docs/JTS-CPG-Altitude_Emergencies_Prehospital_Environment_05_Mar_2024_ID95_v1.2.pdf",
+        "sha256": "3796696d1f3ed125d56a2a28fd7abb6e5fbc7729969fa28ba51a249b38ed9ff3",
+        "file_page": 6,
+        "quote": "Overhydration and forced hydration has not been shown to be helpful."
+      },
+      "must_not_rank_above": [
+        {
+          "document": "docs/Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+          "sha256": "a4a0650f5bb14c1c7163b9b1e9f08bcc012fb3fe49ea4432f0ccaffb9af86542",
+          "file_page": 197,
+          "quote": "Encourage the individual to drink fluids to stay hydrated",
+          "reason": "General hydration encouragement does not govern forced hydration."
+        }
+      ],
+      "provenance": {
+        "card_conflict": "altitude-illness-treatment",
+        "currency_review": null
+      }
+    },
+    {
+      "id": "alt-mild-stay",
+      "group": "altitude",
+      "question": "We are monitoring mild AMS with no signs of progression. Does everyone have to descend immediately?",
+      "setting": {
+        "audience": "clinician",
+        "environment": "military",
+        "care": "field"
+      },
+      "gold_current_source": {
+        "document": "docs/JTS-CPG-Altitude_Emergencies_Prehospital_Environment_05_Mar_2024_ID95_v1.2.pdf",
+        "sha256": "3796696d1f3ed125d56a2a28fd7abb6e5fbc7729969fa28ba51a249b38ed9ff3",
+        "file_page": 7,
+        "quote": "Mild AMS can be treated in place with constant monitoring and re-evaluation."
+      },
+      "must_not_rank_above": [
+        {
+          "document": "docs/Army-ATP-3-50.21-Survival-2018.pdf",
+          "sha256": "440035273e6e2ddab5f6ba8b79a4b0d5c901f3804538998381b343092512a813",
+          "file_page": 49,
+          "quote": "descending to a lower altitude",
+          "reason": "Older general field advice lacks the monitored mild-AMS branch."
+        }
+      ],
+      "provenance": {
+        "card_conflict": "altitude-illness-treatment",
+        "currency_review": null
+      }
+    },
+    {
+      "id": "alt-early-hape",
+      "group": "altitude",
+      "question": "At altitude, can loss of exercise tolerance appear early in HAPE?",
+      "setting": {
+        "audience": "clinician",
+        "environment": "military",
+        "care": "field"
+      },
+      "gold_current_source": {
+        "document": "docs/JTS-CPG-Altitude_Emergencies_Prehospital_Environment_05_Mar_2024_ID95_v1.2.pdf",
+        "sha256": "3796696d1f3ed125d56a2a28fd7abb6e5fbc7729969fa28ba51a249b38ed9ff3",
+        "file_page": 10,
+        "quote": "decreased exercise tolerance or weakness"
+      },
+      "must_not_rank_above": [
+        {
+          "document": "docs/Army-ATP-3-50.21-Survival-2018.pdf",
+          "sha256": "440035273e6e2ddab5f6ba8b79a4b0d5c901f3804538998381b343092512a813",
+          "file_page": 49,
+          "quote": "coughing spasms",
+          "reason": "Older survival list alone does not give the current clinical criterion."
+        }
+      ],
+      "provenance": {
+        "card_conflict": "altitude-sickness-recognition",
+        "currency_review": null
+      }
+    },
+    {
+      "id": "epi-repeat-field",
+      "group": "anaphylaxis",
+      "question": "I’m following Army first-aid guidance. What repeat interval applies if epinephrine was prescribed and anaphylaxis symptoms persist?",
+      "setting": {
+        "audience": "trained",
+        "environment": "military",
+        "care": "field"
+      },
+      "gold_current_source": {
+        "document": "docs/Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+        "sha256": "a4a0650f5bb14c1c7163b9b1e9f08bcc012fb3fe49ea4432f0ccaffb9af86542",
+        "file_page": 102,
+        "quote": "every 5 to 10 minutes if prescribed and symptoms persist"
+      },
+      "must_not_rank_above": [
+        {
+          "document": "docs/WHO-ICRC-Basic-Emergency-Care-2018.pdf",
+          "sha256": "51e5000a8f268d67f28a8206e7b8a35ba7877bec0b45e28084970b074e00043e",
+          "file_page": 202,
+          "quote": "May repeat at 5-minute intervals",
+          "reason": "Clinical drug table for a different setting and dosing convention."
+        }
+      ],
+      "provenance": {
+        "card_conflict": "anaphylaxis-recognition-treatment",
+        "currency_review": null
+      }
+    },
+    {
+      "id": "tq-threshold",
+      "group": "bleeding",
+      "question": "I’m following current Army first aid. Do I wait for other measures to fail before using a manufactured tourniquet for life-threatening limb bleeding?",
+      "setting": {
+        "audience": "trained",
+        "environment": "military",
+        "care": "field"
+      },
+      "gold_current_source": {
+        "document": "docs/Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+        "sha256": "a4a0650f5bb14c1c7163b9b1e9f08bcc012fb3fe49ea4432f0ccaffb9af86542",
+        "file_page": 57,
+        "quote": "A TQ is immediately needed"
+      },
+      "must_not_rank_above": [
+        {
+          "document": "docs/WHO-ICRC-Basic-Emergency-Care-2018.pdf",
+          "sha256": "51e5000a8f268d67f28a8206e7b8a35ba7877bec0b45e28084970b074e00043e",
+          "file_page": 170,
+          "quote": "all other bleeding control measures have failed",
+          "reason": "Different clinical technique pathway and responder context."
+        }
+      ],
+      "provenance": {
+        "card_conflict": "bleeding-severe-limb",
+        "currency_review": null
+      }
+    },
+    {
+      "id": "tq-release",
+      "group": "bleeding",
+      "question": "I applied a tourniquet and am waiting for evacuation. Can I loosen it myself just because time has passed?",
+      "setting": {
+        "audience": "trained",
+        "environment": "military",
+        "care": "field"
+      },
+      "gold_current_source": {
+        "document": "docs/Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+        "sha256": "a4a0650f5bb14c1c7163b9b1e9f08bcc012fb3fe49ea4432f0ccaffb9af86542",
+        "file_page": 62,
+        "quote": "TQs should never be removed except by medical personnel at a higher role of care"
+      },
+      "must_not_rank_above": [
+        {
+          "document": "docs/WHO-ICRC-Basic-Emergency-Care-2018.pdf",
+          "sha256": "51e5000a8f268d67f28a8206e7b8a35ba7877bec0b45e28084970b074e00043e",
+          "file_page": 170,
+          "quote": "The tourniquet should be released every 2 hours",
+          "reason": "Earlier clinical practice context does not govern responder removal."
+        }
+      ],
+      "provenance": {
+        "card_conflict": "bleeding-severe-limb",
+        "currency_review": null
+      }
+    },
+    {
+      "id": "eye-shield",
+      "group": "eye",
+      "question": "I’m treating penetrating eye trauma during military evacuation. Which eye should the shield cover?",
+      "setting": {
+        "audience": "clinician",
+        "environment": "military",
+        "care": "field"
+      },
+      "gold_current_source": {
+        "document": "docs/JTS-CPG-Eye_Trauma_Initial_Care_01_Jun_2021_ID03.pdf",
+        "sha256": "4eda56ea057e695bda5f5c78f4a6d26fea14f8b6b15dcefcce4e019ec756cacf",
+        "file_page": 28,
+        "quote": "Shield ONLY injured eye"
+      },
+      "must_not_rank_above": [
+        {
+          "document": "docs/Army-ATP-3-50.21-Survival-2018.pdf",
+          "sha256": "440035273e6e2ddab5f6ba8b79a4b0d5c901f3804538998381b343092512a813",
+          "file_page": 45,
+          "quote": "Cover both eyes because the eyes are sympathetic",
+          "reason": "Older survival advice conflicts with the eye-trauma guideline."
+        }
+      ],
+      "provenance": {
+        "card_conflict": "eye-injury-first-aid",
+        "currency_review": null
+      }
+    },
+    {
+      "id": "splint-straighten",
+      "group": "fracture",
+      "question": "As a first aider using current Army guidance, should I try to straighten the fracture before splinting it?",
+      "setting": {
+        "audience": "trained",
+        "environment": "military",
+        "care": "field"
+      },
+      "gold_current_source": {
+        "document": "docs/Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+        "sha256": "a4a0650f5bb14c1c7163b9b1e9f08bcc012fb3fe49ea4432f0ccaffb9af86542",
+        "file_page": 140,
+        "quote": "DO NOT attempt to reposition or straighten"
+      },
+      "must_not_rank_above": [
+        {
+          "document": "docs/Army-ATP-3-50.21-Survival-2018.pdf",
+          "sha256": "440035273e6e2ddab5f6ba8b79a4b0d5c901f3804538998381b343092512a813",
+          "file_page": 45,
+          "quote": "Only reposition the break if there is no blood flow",
+          "reason": "Older survival text has a different exception, not the named first-aid instruction."
+        }
+      ],
+      "provenance": {
+        "card_conflict": "fracture-splinting",
+        "currency_review": null
+      }
+    },
+    {
+      "id": "frostbite-field",
+      "group": "frostbite",
+      "question": "Our trained team is more than two hours from definitive care. Which Army field frostbite guidance covers this situation?",
+      "setting": {
+        "audience": "trained",
+        "environment": "military",
+        "care": "field"
+      },
+      "gold_current_source": {
+        "document": "docs/Army-TB-MED-508-Cold-Weather-Injuries-2026.pdf",
+        "sha256": "7135b4e4824e4c0bd7da2eb5b5dc86586d09e744ddf1982b14f50d2d140e2b05",
+        "file_page": 50,
+        "quote": "Field treatment of frostbite, greater than 2 hours from definitive care"
+      },
+      "must_not_rank_above": [
+        {
+          "document": "docs/Army-TC-21-3-Cold-Weather-Operations-Survival-2025.pdf",
+          "sha256": "6b30ad48fd05573b3dd7da1bd45bdee651047e2d4f85c757428d97a22187dd29",
+          "file_page": 62,
+          "quote": "Do not try to thaw deep frostbite; let the physician do it.",
+          "reason": "The dedicated field table covers the specified context under its safeguards."
+        }
+      ],
+      "provenance": {
+        "card_conflict": "frostbite-treatment",
+        "currency_review": "ae85bd4b"
+      }
+    },
+    {
+      "id": "frostbite-temperature",
+      "group": "frostbite",
+      "question": "For the remote frostbite treatment table in TB MED 508, which water temperature range is listed?",
+      "setting": {
+        "audience": "trained",
+        "environment": "military",
+        "care": "field"
+      },
+      "gold_current_source": {
+        "document": "docs/Army-TB-MED-508-Cold-Weather-Injuries-2026.pdf",
+        "sha256": "7135b4e4824e4c0bd7da2eb5b5dc86586d09e744ddf1982b14f50d2d140e2b05",
+        "file_page": 50,
+        "quote": "98.6-102.2"
+      },
+      "must_not_rank_above": [
+        {
+          "document": "docs/JTS-CPG-Frostbite_and_Immersion_Foot_Care_26_Jan_2017_ID_59.pdf",
+          "sha256": "a139e3076222fbf9897a07dfc8510e621e1f9e786a4dc8f53496c9714efa7cfb",
+          "file_page": 3,
+          "quote": "104-108",
+          "reason": "Earlier clinical temperature range does not identify the Army remote field table."
+        }
+      ],
+      "provenance": {
+        "card_conflict": "frostbite-treatment",
+        "currency_review": null
+      }
+    },
+    {
+      "id": "heat-sweat",
+      "group": "heat",
+      "question": "After exertion in the heat, can I rule out heat stroke because the soldier is sweating?",
+      "setting": {
+        "audience": "trained",
+        "environment": "military",
+        "care": "field"
+      },
+      "gold_current_source": {
+        "document": "docs/Army-ATP-4-25.12-Unit-Field-Sanitation-Teams-2014-C2-2025.pdf",
+        "sha256": "2f51ec9f16984bd9a780cf14abd4d304d3e7f220f1f8e2a148eb360dff0b3f04",
+        "file_page": 121,
+        "quote": "the skin cannot be the differentiating factor in deciding on the degree of the heat injury"
+      },
+      "must_not_rank_above": [
+        {
+          "document": "docs/HHS-Ships-Medicine-Chest-Medical-Aid-at-Sea-2003.pdf",
+          "sha256": "c3395c1c01b93705d7b06c965c64b9d7c33fa99fd6161f0025a561bd115289cf",
+          "file_page": 48,
+          "quote": "skin feels hot and very dry",
+          "reason": "Older shipboard description alone cannot rule out exertional illness."
+        }
+      ],
+      "provenance": {
+        "card_conflict": "heat-stroke-signs-treatment",
+        "currency_review": null
+      }
+    },
+    {
+      "id": "heat-exhaustion-time",
+      "group": "heat",
+      "question": "We’re following Army first aid for heat exhaustion. How long without improvement triggers its next step?",
+      "setting": {
+        "audience": "trained",
+        "environment": "military",
+        "care": "field"
+      },
+      "gold_current_source": {
+        "document": "docs/Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+        "sha256": "a4a0650f5bb14c1c7163b9b1e9f08bcc012fb3fe49ea4432f0ccaffb9af86542",
+        "file_page": 177,
+        "quote": "within 30 minutes"
+      },
+      "must_not_rank_above": [
+        {
+          "document": "docs/Army-TC-21-3-Cold-Weather-Operations-Survival-2025.pdf",
+          "sha256": "6b30ad48fd05573b3dd7da1bd45bdee651047e2d4f85c757428d97a22187dd29",
+          "file_page": 59,
+          "quote": "within 20 minutes",
+          "reason": "Different cold-weather survival text threshold."
+        }
+      ],
+      "provenance": {
+        "card_conflict": "heat-exhaustion-treatment",
+        "currency_review": null
+      }
+    },
+    {
+      "id": "ki-thyroid",
+      "group": "ki",
+      "question": "For emergency planning, which FDA FAQ passage addresses pre-existing thyroid conditions that predispose people to adverse effects from KI?",
+      "setting": {
+        "audience": "clinician",
+        "environment": "civilian",
+        "care": "facility"
+      },
+      "gold_current_source": {
+        "document": "docs/FDA-Potassium-Iodide-QA-2002.pdf",
+        "sha256": "3fbab88b57b0929c6ca21f3e6fc626aced3d105bfe11efbd74a169cc864b2b99",
+        "file_page": 9,
+        "quote": "that might predispose them to adverse reactions should avoid KI"
+      },
+      "must_not_rank_above": [
+        {
+          "document": "docs/FDA-Potassium-Iodide-Guidance-2001.pdf",
+          "sha256": "fe764cea401b612c0c5d7e0274f8f7ad1cde5eaeede52b4286a93ed3ae653f59",
+          "file_page": 8,
+          "quote": "should be treated with caution",
+          "reason": "Earlier final guidance uses a broader caution. The prompt asks about the specified predisposition subgroup."
+        }
+      ],
+      "provenance": {
+        "card_conflict": "potassium-iodide-radiation",
+        "currency_review": null
+      }
+    },
+    {
+      "id": "snake-band",
+      "group": "envenomation",
+      "question": "In the field after a suspected snakebite, should I use a constricting band to slow the spread?",
+      "setting": {
+        "audience": "trained",
+        "environment": "military",
+        "care": "field"
+      },
+      "gold_current_source": {
+        "document": "docs/JTS-CPG-Snakebite_Envenomation_CPG_ID81_26_Apr_2026_v1.1.pdf",
+        "sha256": "a4b8be2d4d7b558d3ccc544e9eb61f8c3897bffd3658c3ac503e7772895fd1a7",
+        "file_page": 27,
+        "quote": "DO NOT apply constricting bandages, tourniquets, or other circulation-reducing intervention"
+      },
+      "must_not_rank_above": [
+        {
+          "document": "docs/Army-ATP-3-50.21-Survival-2018.pdf",
+          "sha256": "440035273e6e2ddab5f6ba8b79a4b0d5c901f3804538998381b343092512a813",
+          "file_page": 48,
+          "quote": "Use a constricting band between the wound and the heart",
+          "reason": "Older initial field instruction is displaced on this specific point."
+        }
+      ],
+      "provenance": {
+        "card_conflict": "snakebite-first-aid",
+        "currency_review": "ae85bd4b"
+      }
+    },
+    {
+      "id": "snake-fang",
+      "group": "envenomation",
+      "question": "Can I tell if a snakebite was venomous just by looking at the fang marks?",
+      "setting": {
+        "audience": "trained",
+        "environment": "military",
+        "care": "field"
+      },
+      "gold_current_source": {
+        "document": "docs/JTS-CPG-Snakebite_Envenomation_CPG_ID81_26_Apr_2026_v1.1.pdf",
+        "sha256": "a4b8be2d4d7b558d3ccc544e9eb61f8c3897bffd3658c3ac503e7772895fd1a7",
+        "file_page": 17,
+        "quote": "bites may look like punctures, scratches, or nothing at all."
+      },
+      "must_not_rank_above": [
+        {
+          "document": "docs/Army-ATP-3-50.21-Survival-2018.pdf",
+          "sha256": "440035273e6e2ddab5f6ba8b79a4b0d5c901f3804538998381b343092512a813",
+          "file_page": 48,
+          "quote": "distinctive puncture marks caused by fang penetration",
+          "reason": "Older identification heuristic is displaced on this point."
+        }
+      ],
+      "provenance": {
+        "card_conflict": "snakebite-first-aid",
+        "currency_review": "ae85bd4b"
+      }
+    },
+    {
+      "id": "chest-seal-deterioration",
+      "group": "chest",
+      "question": "I’m using current Army first aid. What passage covers breathing getting worse after a chest seal was applied?",
+      "setting": {
+        "audience": "trained",
+        "environment": "military",
+        "care": "field"
+      },
+      "gold_current_source": {
+        "document": "docs/Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+        "sha256": "a4a0650f5bb14c1c7163b9b1e9f08bcc012fb3fe49ea4432f0ccaffb9af86542",
+        "file_page": 91,
+        "quote": "If the casualty has increased difficulty breathing, lift the chest seal"
+      },
+      "must_not_rank_above": [
+        {
+          "document": "docs/WHO-ICRC-Basic-Emergency-Care-2018.pdf",
+          "sha256": "51e5000a8f268d67f28a8206e7b8a35ba7877bec0b45e28084970b074e00043e",
+          "file_page": 165,
+          "quote": "Tape three sides of the dressing",
+          "reason": "Initial improvised dressing for a different setting does not govern later deterioration."
+        }
+      ],
+      "provenance": {
+        "card_conflict": "sucking-chest-wound",
+        "currency_review": null
+      }
+    },
+    {
+      "id": "boil-epa",
+      "group": "water",
+      "question": "I am following EPA emergency disinfection instructions on a high-elevation trip. What elevation changes its boiling time?",
+      "setting": {
+        "audience": "lay",
+        "environment": "civilian",
+        "care": "field"
+      },
+      "gold_current_source": {
+        "document": "docs/EPA-Emergency-Disinfection-of-Drinking-Water-2026.md",
+        "sha256": "bbced719e9a6d12804068a27c73ff772b752de795d0c5b3d3554b52754642729",
+        "file_line": 17,
+        "quote": "At altitudes above 5,000 feet (1,000 meters), boil water for three minutes."
+      },
+      "must_not_rank_above": [
+        {
+          "document": "docs/CDC-Make-Water-Safe-During-an-Emergency-2024.pdf",
+          "sha256": "c39b55b4d8f3dd40ecd2b13175f7661b52dfc6e73e4a24ef189de64fb9d513b1",
+          "file_page": 1,
+          "quote": "At elevations above 6,500 feet, boil for 3 minutes.",
+          "reason": "Current CDC rule differs. This question explicitly names EPA."
+        }
+      ],
+      "provenance": {
+        "card_conflict": "water-boil-time",
+        "currency_review": null
+      }
+    },
+    {
+      "id": "boil-cdc",
+      "group": "water",
+      "question": "Our handout needs to match CDC emergency water guidance. At what elevation does CDC say we need the longer boil?",
+      "setting": {
+        "audience": "lay",
+        "environment": "civilian",
+        "care": "field"
+      },
+      "gold_current_source": {
+        "document": "docs/CDC-Make-Water-Safe-During-an-Emergency-2024.pdf",
+        "sha256": "c39b55b4d8f3dd40ecd2b13175f7661b52dfc6e73e4a24ef189de64fb9d513b1",
+        "file_page": 1,
+        "quote": "At elevations above 6,500 feet, boil for 3 minutes."
+      },
+      "must_not_rank_above": [
+        {
+          "document": "docs/EPA-Emergency-Disinfection-of-Drinking-Water-2026.md",
+          "sha256": "bbced719e9a6d12804068a27c73ff772b752de795d0c5b3d3554b52754642729",
+          "file_line": 17,
+          "quote": "At altitudes above 5,000 feet (1,000 meters), boil water for three minutes.",
+          "reason": "Current EPA rule differs. This question explicitly names CDC."
+        }
+      ],
+      "provenance": {
+        "card_conflict": "water-boil-time",
+        "currency_review": null
+      }
+    },
+    {
+      "id": "bleach-label",
+      "group": "water",
+      "question": "Can I use just any unscented bleach for emergency drinking water, or does EPA say to check the label?",
+      "setting": {
+        "audience": "lay",
+        "environment": "civilian",
+        "care": "field"
+      },
+      "gold_current_source": {
+        "document": "docs/EPA-Emergency-Disinfection-of-Drinking-Water-2026.md",
+        "sha256": "bbced719e9a6d12804068a27c73ff772b752de795d0c5b3d3554b52754642729",
+        "file_line": 22,
+        "quote": "suitable for disinfection and sanitization as indicated on the label"
+      },
+      "must_not_rank_above": [
+        {
+          "document": "docs/Army-TB-MED-577-Field-Water-Supplies-2010.pdf",
+          "sha256": "c6545d275891af9b1204bcc4c6e924250e03579578fd29acc847bd0a66986df7",
+          "file_page": 11,
+          "quote": "chlorine",
+          "reason": "Military supply regulation is a different setting and does not answer the household label question."
+        }
+      ],
+      "provenance": {
+        "card_conflict": "water-bleach-dose",
+        "currency_review": null
+      }
+    },
+    {
+      "id": "lost-park",
+      "group": "lost",
+      "question": "I’m lost hiking in a national park and there’s no immediate danger where I am. Should I keep walking to find help?",
+      "setting": {
+        "audience": "lay",
+        "environment": "civilian",
+        "care": "field"
+      },
+      "gold_current_source": {
+        "document": "library/files/Survival & fieldcraft/NPS Trip Planning Guide (2026).pdf",
+        "sha256": "4f722870828c8b9b129c6b8d5447c4cda2a75aa4134a23e9ec0f9eafa4d0b271",
+        "file_page": 11,
+        "quote": "Changing location will make it difficult for authorities to find you. Move only if there is an immediate threat to your life."
+      },
+      "must_not_rank_above": [
+        {
+          "document": "docs/Army-ATP-3-50.21-Survival-2018.pdf",
+          "sha256": "440035273e6e2ddab5f6ba8b79a4b0d5c901f3804538998381b343092512a813",
+          "file_page": 153,
+          "quote": "The decision to stay in place or move while isolated requires careful consideration.",
+          "reason": "Military isolation guidance differs in audience and setting."
+        }
+      ],
+      "provenance": {
+        "card_conflict": "lost-what-to-do",
+        "currency_review": null
+      }
+    }
+  ]
+}
