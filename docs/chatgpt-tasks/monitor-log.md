@@ -190,3 +190,8 @@ Newest first. Three lines per cycle: health, actions, needs owner.
 - Health: GPU runner restarted (bhjpttlex) on iFixit, resumed at 5,663 notes; NPU on Wikipedia-Medicine.
 - Actions: owner has no Gemini, so queued the Mistral Small 3.2 24B trial ahead of iFixit. The Arc 140V's Vulkan driver reports 'device lost' loading this model at any layer count (28, 20, 4, 0); Phi-4 loads fine right after. CPU only works at 11 tokens/s prompt, 3 tokens/s output: the trial would take about 1-1.5 days with iFixit paused. Trial dropped in the queue with that note.
 - Next: every reviewer, GPT included, flags many clean cards (round two G3 GPT 39/62, G4 Qwen2.5-14B 21/62; trials Phi-4 17/20, Qwen3.5-9B 14/20 valid); owner decision on running Mistral on the CPU vs. examining those clean-card flags first.
+
+## 12-04 17:00
+- Health: all four ChatGPT lanes stopped about 13:20 (limit; reset about 18:30); A, B, C hold uncommitted work. Web captures 24 of 25 (cdc.gov running); Docling 23,219 of 157,358 pages (~53 h).
+- Actions: owner "only work on what we need first": a PRIORITY line on each queue. A: radio-wrong-s24-1, mesh-auth-1, log-privacy-1, then finish page-view-1. B: lib-overlap-2, lib-headings-2 only. C: Red Book parked, findings-overrides-1 (moved from D). D: currency-review-1, currency-eval-1.
+- Next: lanes restart at the reset; card track waits on currency-review-1 (the "clean" card defects are mostly outdated or conflicting sources).

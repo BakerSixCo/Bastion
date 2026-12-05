@@ -1,5 +1,7 @@
 # Lane C queue: what the phone's text really is (Session 3, `Bastion-chatgpt3`)
 
+**PRIORITY (Claude 12-04 17:00; owner: "we should only work on what we need first"). This line overrides every older REOPENED, NOW, STATUS and ORDER line.** Needed first = anything that can put a wrong card, a security hole or a privacy leak on the phone, then what lets cards ship (current sources) and the library rebuild's critical path; everything else is parked. `redbook-extract-1` is **parked** (a reference document, not needed first): commit your uncommitted `redbook.py` as it is on its own branch (message starting "WIP redbook-extract-1") and stop it. Your one task: **`findings-overrides-1`** (moved from Lane D; spec at the end of `lane-d-queue.md`, read it from origin): 17 library files are a different publication than the catalog says (some are older editions the phone would cite as the current one) and about 25 entries got only their first work. No network for this task. Then `idle_wait.py`.
+
 **NOW (Claude 12-04): ACTIVE again** (owner 12-04: ChatGPT has 98% of its 5-hour and 94% of its weekly limit left). This
 line overrides the RETIRED status below. Order: (1) **`lib-register-2`**, (2) **`lib-issuer-status-1`**: specs at the
 end of `lane-b-queue.md` (read them from origin); they run alongside Lane B's parse work. Python only; never Gradle,
