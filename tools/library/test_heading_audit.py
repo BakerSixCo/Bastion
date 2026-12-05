@@ -88,5 +88,82 @@ class HeadingSelectionTests(unittest.TestCase):
         self.assertEqual(headings.block_heading(marks, 480, ["Previous"]), ["Next"])
 
 
+class PublisherTreeTests(unittest.TestCase):
+    def test_outline_requires_evidence_and_excludes_run_in_labels(self):
+        mark = headings.Mark
+        model = [mark(1, 700, 20, "Listed", None, None),
+                 mark(1, 600, 20, "Bold callout sentence.", None, None),
+                 mark(1, 550, 20, "1. Run-in:", 1, None),
+                 mark(1, 500, 20, "2. Numbered", 1, None)]
+        candidates = headings.combine(model, [], model, 1, 800,
+                                      outline_titles={"Listed", "1. Run-in:"})
+        self.assertEqual([m.text for m in candidates], ["Listed", "2. Numbered"])
+
+    def test_metadata_cover_wrapper_is_not_a_section_ancestor(self):
+        mark = headings.Mark
+        outline = [(("Manual Title", "Introduction"), 640)]
+        model = [mark(1, 700, 20, "Manual Title", None, None),
+                 mark(1, 640, 20, "Introduction", None, None)]
+        actual = headings.combine([], outline, model, 1, 800, publication={"manual title"})
+        self.assertEqual([(m.text, m.outline) for m in actual],
+                         [("Introduction", ("Introduction",))])
+
+    def test_cover_typography_and_repeated_title_fragment(self):
+        from types import SimpleNamespace
+
+        reader = SimpleNamespace(metadata=None)
+        cover = [headings.Mark(1, 640, 20, "Manual Title", None, (26, True, False)),
+                 headings.Mark(1, 560, 20, "Acknowledgments", None, (12, True, False))]
+        titles = headings.publication_titles(reader, cover)
+        self.assertEqual(titles, {"manual title"})
+        self.assertTrue(headings.is_cover_title("Complete Manual Title", titles))
+        self.assertFalse(headings.is_cover_title("Acknowledgments", titles))
+
+    def test_two_line_chapter_collapses_outline_ancestry(self):
+        chapter = headings.Mark(2, 710, 30, "Chapter 4 GRIDS", 1, (10, True, False))
+        aliases = {}
+        headings.combine([chapter], [(("Chapter 4", "GRIDS"), 708)], [], 2, 800,
+                         aliases=aliases)
+        self.assertEqual(headings.outline_path(("Chapter 4", "GRIDS", "Geography"), aliases),
+                         ("Chapter 4 GRIDS", "Geography"))
+
+    def test_numbered_paragraphs_remain_siblings_without_a_section_heading(self):
+        mark = headings.Mark
+        stack = []
+        for text, depth in (("Chapter 4 GRIDS", 1), ("4-1. Reference system", 3),
+                            ("4-2. Geographic coordinates", 3)):
+            headings.advance(stack, mark(1, 700, 20, text, depth, None), 12, [])
+        self.assertEqual([text for _, text, _ in stack], ["Chapter 4 GRIDS", "4-2. Geographic coordinates"])
+
+    def test_unoutlined_parent_survives_style_and_missing_style(self):
+        mark = headings.Mark
+        parent = mark(1, 700, 20, "Parent", None, (12, True, False))
+        child = mark(1, 640, 20, "First child", None, (10, True, False))
+        sibling = mark(1, 590, 20, "Second child", None, (11.5, True, False))
+        stack = []
+        for item in (parent, child, sibling):
+            headings.advance(stack, item, 12, [], local_styles=True)
+        self.assertEqual([title for _, title, _ in stack], ["Parent", "Second child"])
+        stack = []
+        for item in (parent, mark(2, 500, 20, "Model-only child", None, None)):
+            headings.advance(stack, item, 12, [], local_styles=True)
+        self.assertEqual([title for _, title, _ in stack], ["Parent", "Model-only child"])
+
+    def test_frozen_pdf_fallback_uses_name_and_checksum(self):
+        import hashlib
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+
+        with TemporaryDirectory() as directory:
+            kit = Path(directory)
+            wrong = kit / "library/files/A/sample.pdf"
+            source = kit / "library/files/B/sample.pdf"
+            for path, content in ((wrong, b"wrong"), (source, b"frozen")):
+                path.parent.mkdir(parents=True)
+                path.write_bytes(content)
+            sha = hashlib.sha256(b"frozen").hexdigest()
+            self.assertEqual(heading_audit.source_pdf(kit, {}, "docs/sample.pdf", sha), source)
+
+
 if __name__ == "__main__":
     unittest.main()

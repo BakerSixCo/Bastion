@@ -229,8 +229,54 @@ def model_heading(text):
     return not EXCLUDE.match(text) and not re.search(r"[.·]{3,}\s*\d+\s*$", text)
 
 
-def combine(printed, outlines, model, page, height):
-    model = [mark for mark in model if model_heading(mark.text)]
+def admissible_heading(text):
+    return model_heading(text) and not text.rstrip().endswith(":")
+
+
+def is_cover_title(text, titles):
+    name = key(text)
+    return any(name == title or (min(len(name.split()), len(title.split())) >= 2
+                                 and (title.endswith(" " + name) or name.endswith(" " + title)))
+               for title in titles)
+
+
+def publication_titles(reader, cover_marks):
+    metadata = reader.metadata
+    title = getattr(metadata, "title", None)
+    titles = {key(title)} if title and key(title) else set()
+    candidates = [mark for mark in cover_marks if mark.style and mark.level is None
+                  and admissible_heading(mark.text)]
+    if candidates:
+        largest = max(candidates, key=lambda mark: mark.style[0])
+        if largest.style[0] >= 18:
+            titles.add(key(largest.text))
+    return titles
+
+
+def outline_path(path, aliases):
+    if len(path) >= 2 and path[:2] in aliases:
+        return (aliases[path[:2]], *path[2:])
+    return path
+
+
+def combine(printed, outlines, model, page, height, *, outline_titles=None,
+            publication=(), aliases=None):
+    aliases = {} if aliases is None else aliases
+    for path, _ in outlines:
+        if len(path) != 2 or not BARE.fullmatch(path[0]):
+            continue
+        combined = next((mark for mark in printed if mark.level == 1
+                         and key(mark.text) == key(" ".join(path))), None)
+        if combined:
+            aliases[path] = combined.text
+
+    def allowed(mark):
+        if not admissible_heading(mark.text) or is_cover_title(mark.text, publication):
+            return False
+        return (outline_titles is None or mark.level is not None
+                or any(enough_match(mark.text, title) for title in outline_titles))
+
+    model = [mark for mark in model if allowed(mark)]
     if model:
         # Cached layout supplies the heading and its box. Printed numbering and
         # font style corroborate it, and numbered headings can fill model gaps.
@@ -245,14 +291,17 @@ def combine(printed, outlines, model, page, height):
             else:
                 marks.append(item)
         for mark in printed:
-            if mark.level is None or not model_heading(mark.text):
+            if mark.level is None or not allowed(mark):
                 continue
             if not any(abs(mark.y - item.y) <= 24 and enough_match(mark.text, item.text) for item in model):
                 marks.append(mark)
     else:
-        marks = [mark for mark in printed if model_heading(mark.text)]
-    for path, y in outlines:
-        if not model_heading(path[-1]):
+        marks = [mark for mark in printed if allowed(mark)]
+    for raw_path, y in outlines:
+        path = outline_path(raw_path, aliases)
+        if len(path) > 1 and is_cover_title(path[0], publication):
+            path = path[1:]
+        if not admissible_heading(path[-1]) or is_cover_title(path[-1], publication):
             continue
         near = [mark for mark in marks if enough_match(mark.text, path[-1])]
         if near:
@@ -274,7 +323,7 @@ def block_heading(marks, box_top, previous):
     return next((path for y, path in reversed(marks) if y >= box_top), previous)
 
 
-def advance(stack, mark, base_size, styles):
+def advance(stack, mark, base_size, styles, *, local_styles=False):
     if mark.outline is not None:
         printed = {key(text):text for _,text,_ in stack}
         stack[:] = [(level+1,printed.get(key(text),text),None)
@@ -283,12 +332,18 @@ def advance(stack, mark, base_size, styles):
         return
     level = mark.level
     if level is not None:
-        if level == 3 and not any(slot[0] == 2 for slot in stack):
+        if level == 3 and not any(rank == 2 and numbering(title, True) == 2
+                                  for rank, title, _ in stack):
             level = 2 if any(slot[0] == 1 for slot in stack) else 1
         elif level == 4:
             previous = next((slot[0] for slot in reversed(stack)
                              if not re.match(NUMBERED[-1][0],slot[1])),0)
             level = previous+1
+    elif local_styles and mark.style:
+        level = next((rank + 1 for rank, _, style in reversed(stack)
+                      if style and style[0] > mark.style[0] + .25), 1)
+    elif local_styles:
+        level = next((rank + 1 for rank, _, style in reversed(stack) if style), 1)
     elif mark.style and mark.style[0] >= base_size:
         larger = sum(size > mark.style[0] for size in styles)
         level = larger + 1
@@ -308,13 +363,24 @@ def assign(reader, sections, docling):
         by_page[min(row["pages"])].append(row)
     limit = max(by_page)
     outline = bookmark_paths(reader)
+    cover_marks, _ = source_marks(reader.pages[0], 1)
+    publication = publication_titles(reader, cover_marks)
+    roots = {path[0] for entries in outline.values() for path, _ in entries}
+    if len(roots) != 1:
+        publication = {title for title in publication
+                       if not any(is_cover_title(root, (title,)) for root in roots)}
+    outline_titles = {title for entries in outline.values() for path, _ in entries for title in path}
+    aliases = {}
     styles = Counter()
     page_marks = {}
     for i in range(1,limit+1):
         page = reader.pages[i-1]
         seen, count = source_marks(page,i)
         styles.update(count)
-        page_marks[i] = combine(seen,outline[i],docling[i],i,float(page.mediabox.height))
+        page_marks[i] = combine(
+            seen, outline[i], docling[i], i, float(page.mediabox.height),
+            outline_titles=outline_titles or None, publication=publication, aliases=aliases,
+        )
     body_size = styles.most_common(1)[0][0][0] if styles else 0
     scales = sorted({style[0] for style in styles if style[1] and style[0]>=body_size},reverse=True)
     stack = []
@@ -322,7 +388,7 @@ def assign(reader, sections, docling):
     for number, marks in page_marks.items():
         state = []
         for mark in marks:
-            advance(stack,mark,body_size,scales)
+            advance(stack,mark,body_size,scales,local_styles=not outline_titles)
             # Printed text visitors report a baseline. The block starts at
             # the glyph top; Docling and outline destinations already use a top.
             state.append((heading_top(mark), list(stack)))
