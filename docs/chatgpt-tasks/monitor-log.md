@@ -210,3 +210,8 @@ Newest first. Three lines per cycle: health, actions, needs owner.
 - Blessed: A radio-wrong-s24-1 (6f49440c), B lib-overlap-2 (481a784b). Back for fixes: A mesh-auth-1 (4 blocking), C lib-headings-2 (corrupted dash regex, taxonomy), D currency-eval-1 (7 items). currency-review-1 moved to Claude (13 of 290 verdicts): five Claude readers on all 290 rows.
 - findings-overrides-1 done by Claude: 45 entries corrected, 237 files verified (22 via the pane's live read + identical archive copies), 79 stale records retired (files moved to library/dropped/).
 - JVM suite 423 tests: only PodLiveSimTest fails (the simulator drops the link; same before the merge).
+
+## 12-04 23:50
+- Claude's currency review landed (df693d8a): 290 rows, 675 point verdicts, 20 superseded (tourniquet, choking, chest seal, snakebite band, frostbite, hypothermia, rabies, fridge 40 °F, lost/fire), 1 real tie (heat exhaustion); 1,107 quotes re-checked on their pages, 0 problems. Lane D told to draw its eval cases from it.
+- Blessed A log-privacy-1 (2853a54e): search logs counts/timings only in release; JVM suite all green. Follow-up folded into mesh-auth-1-fix item 7: mesh responder logs sender callsigns in release.
+- Lanes B, C, D: no heartbeat since 22:41 and no idle_wait running (sessions ended); A last checked in 22:40. Owner asked to restart all four.
