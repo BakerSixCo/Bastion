@@ -8659,6 +8659,295 @@
     "ts": "20261030071928",
     "url": "https://web.archive.org/web/20261030071928id_/https://www.ams.usda.gov/sites/default/files/media/StoredGrainInsectsReference2017.pdf"
    }
+  },
+  {
+   "id": "F0368",
+   "url": "https://www.fema.gov/sites/default/files/documents/fema_lifelines-toolkit-v2.1_2023.pdf",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 4632410,
+    "lastModified": "Wed, 26 Jul 2023 20:45:35 GMT",
+    "checked": "2026-12-04",
+    "sha256": "97133c286f74b6259cedd8b1320ad91acafbe0adfb24cd8ed8f0527fe95f4b43",
+    "sha1": "e5c37a7a3d911147b16b464374ca7d9060e97f15"
+   },
+   "archive": {
+    "ts": "20250210114439",
+    "url": "https://web.archive.org/web/20250210114439id_/https://www.fema.gov/sites/default/files/documents/fema_lifelines-toolkit-v2.1_2023.pdf"
+   }
+  },
+  {
+   "id": "F0368",
+   "url": "https://www.fema.gov/sites/default/files/documents/fema_npd_local-elected-officials-guide_2025.pdf",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 1974521,
+    "lastModified": "Thu, 10 Apr 2025 20:28:43 GMT",
+    "checked": "2026-12-04",
+    "sha256": "5dc18170a994e9a02dc83a837e5a34cbbfe40b7228d90150123386d65db1f882",
+    "sha1": "a83a508b438f760e942cd29dfd69c23689d799f3"
+   },
+   "archive": {
+    "ts": "20260306090606",
+    "url": "https://web.archive.org/web/20260306090606id_/https://www.fema.gov/sites/default/files/documents/fema_npd_local-elected-officials-guide_2025.pdf"
+   }
+  },
+  {
+   "id": "F1029",
+   "url": "https://www.fema.gov/sites/default/files/2020-05/fema_nims_nqs_guideline_0.pdf",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 809523,
+    "lastModified": "Fri, 29 May 2020 13:09:01 GMT",
+    "checked": "2026-12-04",
+    "sha256": "ce801989f5d59803834d94d0a3d066148e8dfc6f3015c9311345de19411fcc49",
+    "sha1": "abc63aaeba5e1dea249454fce477045f02aed886"
+   },
+   "archive": {
+    "ts": "20261129055525",
+    "url": "https://web.archive.org/web/20261129055525id_/https://www.fema.gov/sites/default/files/2020-05/fema_nims_nqs_guideline_0.pdf"
+   }
+  },
+  {
+   "id": "F1029",
+   "url": "https://www.fema.gov/sites/default/files/2020-05/fema_nims_nqs_supplemental_coaches-evaluators_0.pdf",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 894864,
+    "lastModified": "Fri, 29 May 2020 13:09:01 GMT",
+    "checked": "2026-12-04",
+    "sha256": "34419e16eb3bc6302f4dae1ce7c16916b5d0365ad8e56afd01258af698f0b1da",
+    "sha1": "09babb92f21b4147fd8685297d886bc72af7a632"
+   },
+   "archive": {
+    "ts": "20250711100150",
+    "url": "https://web.archive.org/web/20250711100150id_/https://www.fema.gov/sites/default/files/2020-05/fema_nims_nqs_supplemental_coaches-evaluators_0.pdf"
+   }
+  },
+  {
+   "id": "F1029",
+   "url": "https://www.fema.gov/sites/default/files/documents/fema_nims-nqs-implementation-objectives_fact-sheet.pdf",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 160895,
+    "lastModified": "Mon, 11 Apr 2022 14:52:20 GMT",
+    "checked": "2026-12-04",
+    "sha256": "3da585d6a584233b8c9226509b525209c8bacfc64427f8cc510099bcf094148a",
+    "sha1": "2a2ea61a19c0de3ca56bfcb8eefd5dc456777424"
+   },
+   "archive": {
+    "ts": "20250224103312",
+    "url": "https://web.archive.org/web/20250224103312id_/https://www.fema.gov/sites/default/files/documents/fema_nims-nqs-implementation-objectives_fact-sheet.pdf"
+   }
+  },
+  {
+   "id": "F1029",
+   "url": "https://www.fema.gov/sites/default/files/documents/fema_nqs-implementation-objectives_faq.pdf",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 180876,
+    "lastModified": "Mon, 11 Apr 2022 14:53:34 GMT",
+    "checked": "2026-12-04",
+    "sha256": "5b48c957a05ece577fae00b517e7aa250e0c59856e3c341e82ff0db8d21c6557",
+    "sha1": "df65e40380ec5c2b8ee7da0d529ccf1e58d28080"
+   },
+   "archive": {
+    "ts": "20250208052642",
+    "url": "https://web.archive.org/web/20250208052642id_/https://www.fema.gov/sites/default/files/documents/fema_nqs-implementation-objectives_faq.pdf"
+   }
+  },
+  {
+   "id": "F1029",
+   "url": "https://www.fema.gov/sites/default/files/documents/fema_nims-guideline-for-mutual-aid.pdf",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 498144,
+    "lastModified": "Tue, 26 Mar 2024 16:42:29 GMT",
+    "checked": "2026-12-04",
+    "sha256": "15f3103c1f3521b72b4349ea794a708231bfe747561085b23c28ed4791ce7e73",
+    "sha1": "838dc099c22f87a75401cd005121224d56569018"
+   },
+   "archive": {
+    "ts": "20250209002940",
+    "url": "https://web.archive.org/web/20250209002940id_/https://www.fema.gov/sites/default/files/documents/fema_nims-guideline-for-mutual-aid.pdf"
+   }
+  },
+  {
+   "id": "F0380",
+   "url": "https://www.fema.gov/pdf/emergency/usr/usr_23_20080205_rog.pdf",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 1753045,
+    "lastModified": "Thu, 19 Jul 2012 12:45:57 GMT",
+    "checked": "2026-12-04",
+    "sha256": "4b9a247cba87cf168049be9dc6e165a36d9555f7d0a372b5dceea2e2d249df67",
+    "sha1": "e46f27658ec4534133c74c23f54aa216b7da53a4"
+   },
+   "archive": {
+    "ts": "20260811121226",
+    "url": "https://web.archive.org/web/20260811121226id_/https://www.fema.gov/pdf/emergency/usr/usr_23_20080205_rog.pdf"
+   }
+  },
+  {
+   "id": "F0798",
+   "url": "https://www.noaa.gov/sites/default/files/2023-02/tidewheel_w.pdf",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 5188755,
+    "lastModified": "Sat, 21 Oct 2023 04:52:26 GMT",
+    "checked": "2026-12-04",
+    "sha256": "dd44ec31dba01dd5d749bd24597e35e415f2dae399190d64045c808efb280218",
+    "sha1": "d380fe66544a34f8dc6e3f513679ee99e4b914b0"
+   },
+   "archive": {
+    "ts": "20260518133106",
+    "url": "https://web.archive.org/web/20260518133106id_/https://www.noaa.gov/sites/default/files/2023-02/tidewheel_w.pdf"
+   }
+  },
+  {
+   "id": "F0798",
+   "url": "https://www.noaa.gov/sites/default/files/2022-10/boltblue_11x17.pdf",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 6249986,
+    "lastModified": "Wed, 12 Oct 2022 17:35:09 GMT",
+    "checked": "2026-12-04",
+    "sha256": "8ffb7f5e4b131332ef5dd2e57f635de9fe708111ff437134fda0ebde069a1814",
+    "sha1": "333ced6d9f73447fb83f8bac7abdc12d55f1c096"
+   },
+   "archive": {
+    "ts": "20260504110905",
+    "url": "https://web.archive.org/web/20260504110905id_/https://www.noaa.gov/sites/default/files/2022-10/boltblue_11x17.pdf"
+   }
+  },
+  {
+   "id": "F0320",
+   "url": "https://www.usda.gov/sites/default/files/guidance-documents/ForestService.Handbook%206709.11%2010%20Travel.pdf",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 2264188,
+    "lastModified": "Thu, 15 Jan 2026 18:57:23 GMT",
+    "checked": "2026-12-04",
+    "sha256": "01656a2f4053e871ab9c83d7e71e82673a8d220307a2cafcb576c4b4259bdcb2",
+    "sha1": "9d9ffcf81ff880e1348a174bc9be473a541ede04"
+   },
+   "archive": {
+    "ts": "20261130205116",
+    "url": "https://web.archive.org/web/20261130205116id_/https://www.usda.gov/sites/default/files/guidance-documents/ForestService.Handbook%206709.11%2010%20Travel.pdf"
+   }
+  },
+  {
+   "id": "F0320",
+   "url": "https://www.usda.gov/sites/default/files/guidance-documents/ForestService.Handbook%206709.11%2020%20Work%20Projects%20and%20Activities.pdf",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 1099434,
+    "lastModified": "Thu, 15 Jan 2026 18:57:23 GMT",
+    "checked": "2026-12-04",
+    "sha256": "5df8bedccd8105b72d3bc07fb85a3c9e92b8cc95737d1b1317b7f4891da47edd",
+    "sha1": "e43429ab0bc38fdf20cc2615cbb813e0a1c936c5"
+   },
+   "archive": {
+    "ts": "20261123091328",
+    "url": "https://web.archive.org/web/20261123091328id_/https://www.usda.gov/sites/default/files/guidance-documents/ForestService.Handbook%206709.11%2020%20Work%20Projects%20and%20Activities.pdf"
+   }
+  },
+  {
+   "id": "F0320",
+   "url": "https://www.usda.gov/sites/default/files/guidance-documents/ForestService.Handbook%206709.11%2030%20Facilities.pdf",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 2749323,
+    "lastModified": "Thu, 15 Jan 2026 18:57:23 GMT",
+    "checked": "2026-12-04",
+    "sha256": "1968865150458184a7686cab4931624943c3c5c7a29d1777fef8eae15cdaabe2",
+    "sha1": "5d170e242275626e18e9ae137151e23c0018d0c5"
+   },
+   "archive": {
+    "ts": "20261123044959",
+    "url": "https://web.archive.org/web/20261123044959id_/https://www.usda.gov/sites/default/files/guidance-documents/ForestService.Handbook%206709.11%2030%20Facilities.pdf"
+   }
+  },
+  {
+   "id": "F0320",
+   "url": "https://www.usda.gov/sites/default/files/guidance-documents/ForestService.Handbook%206709.11%2040%20Equipment%20and%20Machinery.pdf",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 2871077,
+    "lastModified": "Thu, 15 Jan 2026 18:57:23 GMT",
+    "checked": "2026-12-04",
+    "sha256": "b53bc5a3f4d951d2221848897161dd18a59fd6c9dfb9d4e10e0cebd667795c22",
+    "sha1": "c4ed1217ea50c2978866479be2594ca5137720ae"
+   },
+   "archive": {
+    "ts": "20261123044911",
+    "url": "https://web.archive.org/web/20261123044911id_/https://www.usda.gov/sites/default/files/guidance-documents/ForestService.Handbook%206709.11%2040%20Equipment%20and%20Machinery.pdf"
+   }
+  },
+  {
+   "id": "F0320",
+   "url": "https://www.usda.gov/sites/default/files/guidance-documents/ForestService.Handbook%206709.11%2050%20Employee%20Safety%20Security%20and%20Health.pdf",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 5022748,
+    "lastModified": "Thu, 15 Jan 2026 18:57:23 GMT",
+    "checked": "2026-12-04",
+    "sha256": "76ea563d775bb22023ed957d9e43a566a6d52c4a86bf4c26118ddcceeeaea5f7",
+    "sha1": "e7b73b8874d176eae4534187cac20f26010f00ae"
+   },
+   "archive": {
+    "ts": "20261123003540",
+    "url": "https://web.archive.org/web/20261123003540id_/https://www.usda.gov/sites/default/files/guidance-documents/ForestService.Handbook%206709.11%2050%20Employee%20Safety%20Security%20and%20Health.pdf"
+   }
+  },
+  {
+   "id": "F0320",
+   "url": "https://www.usda.gov/sites/default/files/guidance-documents/ForestService.Handbook%206709.11%2060%20Hazardous%20Materials.pdf",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 3727850,
+    "lastModified": "Thu, 15 Jan 2026 18:57:23 GMT",
+    "checked": "2026-12-04",
+    "sha256": "a15b35b4689ce1b52e1a3c3ac130ba192d6901c3c517d722ceee3d16c9975244",
+    "sha1": "a215346b3f41e416fe3878699339e1c1d9ad051b"
+   },
+   "archive": {
+    "ts": "20261123033457",
+    "url": "https://web.archive.org/web/20261123033457id_/https://www.usda.gov/sites/default/files/guidance-documents/ForestService.Handbook%206709.11%2060%20Hazardous%20Materials.pdf"
+   }
+  },
+  {
+   "id": "F0320",
+   "url": "https://www.usda.gov/sites/default/files/guidance-documents/ForestService.Handbook%206709.11%2070%20Personal%20Protective%20Equipment%20Glossary%20and%20Index.pdf",
+   "live": {
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 1032852,
+    "lastModified": "Thu, 15 Jan 2026 18:57:23 GMT",
+    "checked": "2026-12-04",
+    "sha256": "c8be54d7241e193cb648e20d4148213b6e61a58abbbec9ab741f33f54d34583a",
+    "sha1": "a2ee3216b78c07bd6220749705e0a251b76b74f1"
+   },
+   "archive": {
+    "ts": "20261123101151",
+    "url": "https://web.archive.org/web/20261123101151id_/https://www.usda.gov/sites/default/files/guidance-documents/ForestService.Handbook%206709.11%2070%20Personal%20Protective%20Equipment%20Glossary%20and%20Index.pdf"
+   }
   }
  ],
  "updated": "2026-12-04"

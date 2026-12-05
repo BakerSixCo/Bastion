@@ -205,3 +205,8 @@ Newest first. Three lines per cycle: health, actions, needs owner.
 - Owner: "Prioritize please" (100% of the 5-hour window left). The window is used, on priority work only.
 - A: wrong radio card, mesh auth, log privacy, then page view and hardening. B: lib-overlap-2. C (back on): lib-headings-2, moved from B to run in parallel. D: currency-review-1, then currency-eval-1. Claude: findings-overrides-1.
 - Next: review each lane commit as it lands; watch the weekly (63% at 22:00).
+
+## 12-04 23:45
+- Blessed: A radio-wrong-s24-1 (6f49440c), B lib-overlap-2 (481a784b). Back for fixes: A mesh-auth-1 (4 blocking), C lib-headings-2 (corrupted dash regex, taxonomy), D currency-eval-1 (7 items). currency-review-1 moved to Claude (13 of 290 verdicts): five Claude readers on all 290 rows.
+- findings-overrides-1 done by Claude: 45 entries corrected, 237 files verified (22 via the pane's live read + identical archive copies), 79 stale records retired (files moved to library/dropped/).
+- JVM suite 423 tests: only PodLiveSimTest fails (the simulator drops the link; same before the merge).
