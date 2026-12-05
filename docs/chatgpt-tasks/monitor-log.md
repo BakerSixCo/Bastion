@@ -215,3 +215,8 @@ Newest first. Three lines per cycle: health, actions, needs owner.
 - Claude's currency review landed (df693d8a): 290 rows, 675 point verdicts, 20 superseded (tourniquet, choking, chest seal, snakebite band, frostbite, hypothermia, rabies, fridge 40 °F, lost/fire), 1 real tie (heat exhaustion); 1,107 quotes re-checked on their pages, 0 problems. Lane D told to draw its eval cases from it.
 - Blessed A log-privacy-1 (2853a54e): search logs counts/timings only in release; JVM suite all green. Follow-up folded into mesh-auth-1-fix item 7: mesh responder logs sender callsigns in release.
 - Lanes B, C, D: no heartbeat since 22:41 and no idle_wait running (sessions ended); A last checked in 22:40. Owner asked to restart all four.
+
+## 12-05 06:45
+- Owner's usage screen: 5-hour window 100%, week 48% to Thu 12-10 00:38 (last night used 15%): about one window a day. WINDOW lines updated on all four lanes.
+- Lanes still stopped (no heartbeat since 12-04 22:41); restart prompts with the owner. C gets `lib-headings-3` after its fix (largest miss: different heading, 81/156). D stops after `currency-eval-1-fix` (checklist-v2 waits for the GPU queue, medical labels for Docling).
+- Docling full conversion: 45,953 of 157,358 pages, about 56 h left.
