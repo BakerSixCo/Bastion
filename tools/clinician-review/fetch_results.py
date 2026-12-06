@@ -1,17 +1,21 @@
-"""Fetch the clinicians' ratings from bakersix.com/bastion/card-review/results and summarize them (owner 12-06).
+"""Fetch the card review results from bakersix.com/bastion/review/results and summarize them (owner 12-06).
 
-The owner key is read from %USERPROFILE%\\.bastion-review\\keys.json (outside git). Ratings are private reviewer data:
-they are written to tools/clinician-review/results/ (gitignored) and must never be committed.
+The review runs on three sites, one per kind of reviewer (medical, survival, preparedness), each with one shareable
+link; the site, its batches and its deliberate test errors live in the private Baker Six site repository
+(review/build.py there). The owner key is read from %USERPROFILE%\\.bastion-review\\keys.json (outside git).
+Ratings are private reviewer data: they are written to tools/clinician-review/results/ (gitignored) and must never be
+committed.
 
     python -I tools/clinician-review/fetch_results.py
 """
 import json, os, sys, urllib.request
+from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 keys = json.loads((Path(os.environ.get("USERPROFILE", Path.home())) / ".bastion-review" / "keys.json").read_text())
-req = urllib.request.Request("https://bakersix.com/bastion/card-review/results",
+req = urllib.request.Request("https://bakersix.com/bastion/review/results",
                              headers={"Authorization": "Bearer " + keys["owner"], "User-Agent": "bastion-review-fetch"})
 with urllib.request.urlopen(req, timeout=30) as r:
     data = json.load(r)
@@ -19,28 +23,31 @@ with urllib.request.urlopen(req, timeout=30) as r:
 out = HERE / "results"
 out.mkdir(exist_ok=True)
 stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
-(out / f"ratings-{stamp}.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+(out / f"review-{stamp}.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
 
-cards = {c["id"]: c for c in json.loads((HERE / "cards.json").read_text(encoding="utf-8"))}
-total = sum(len(c["answer"]) + len(c.get("warnings", [])) for c in cards.values())
-for rv in data["ratings"]:
-    if rv["label"] == "test":        # the live smoke-test key's row
-        continue
-    who = rv.get("reviewer", {})
-    rated, counts, done, stale = 0, {}, 0, 0
-    for cid, rc in rv.get("cards", {}).items():
-        c = cards.get(cid)
-        if not c:
-            continue
-        if rc.get("hash") and rc["hash"] != c["hash"]:
-            stale += 1
-        n = len(c["answer"]) + len(c.get("warnings", []))
-        got = [v.get("r") for v in rc.get("lines", {}).values() if v.get("r")]
-        rated += len(got)
-        for g in got:
-            counts[g] = counts.get(g, 0) + 1
-        done += len(got) == n and bool(rc.get("verdict"))
-    print(f"{rv['label']}: {who.get('role') or 'role not given'}, {who.get('years') or '?'} years; last sent {rv['received']}; "
-          f"{done}/{len(cards)} cards done, {rated}/{total} lines rated {counts}; {stale} cards rated on older text")
-print("history:", data.get("history"))
-print("saved:", out / f"ratings-{stamp}.json", file=sys.stderr)
+who = {(x["site"], x["rid"]): x for x in data["reviewers"]}
+for site, s in data["sites"].items():
+    rows = [a for a in data["assignments"] if a["site"] == site]
+    people = {a["rid"] for a in rows}
+    print(f"\n== {site}: {len(people)} reviewers, target {s['target']} finished review(s) per batch")
+    for b in s["batches"]:
+        mine = [a for a in rows if a["batch"] == b["n"]]
+        fin = [a for a in mine if a["finished"]]
+        seeds = [it for it in b["items"] if it.get("seed")]
+        print(f"  batch {b['n']}: {len(b['items'])} cards, ~{b['minutes']} min planned; "
+              f"{len(fin)} finished, {len(mine) - len(fin)} in progress; {len(seeds)} test error(s)")
+        for a in mine:
+            body = a["body"] or {"cards": {}, "ms": {}}
+            ratings = Counter(v.get("r") for c in body["cards"].values() for v in c.get("lines", {}).values() if v.get("r"))
+            mins = sum(body.get("ms", {}).values()) / 60000
+            caught = []
+            for it in seeds:
+                sd = data["seeds"][it["seed"]]
+                r = body["cards"].get(it["id"], {}).get("lines", {}).get(sd["line"], {}).get("r", "")
+                caught.append(f"{sd['class']}: {'caught' if r and r != 'ok' else 'missed' if a['finished'] else 'not yet'}")
+            p = who.get((site, a["rid"]), {})
+            print(f"    {a['rid'][:6]} {p.get('role') or 'role not given'}, {p.get('years') or '?'} yrs; "
+                  f"{'finished ' + a['finished'][:16] if a['finished'] else 'last saved ' + a['updated'][:16]}; "
+                  f"{len(body['cards'])}/{len(b['items'])} cards touched, {mins:.0f} min on cards; {dict(ratings)}"
+                  + (f"; {', '.join(caught)}" if caught else ""))
+print("\nsaved:", out / f"review-{stamp}.json", file=sys.stderr)
