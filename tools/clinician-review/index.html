@@ -104,14 +104,18 @@ blockquote{margin:4px 0 0;padding:8px 12px;border-left:3px solid var(--ln);backg
   <div>
     <div>
       <h2>Thank you for reviewing</h2>
-      <p>BASTION is an offline phone app for first aid and survival where there is no signal. Each card below is a short set of steps written from official sources (US Army, CDC, FEMA, WHO and others); the quoted passages are under each card. Nothing here is in use yet: your review decides what may ship.</p>
+      <p><strong>What BASTION is.</strong> A free, open-source Android app for people in the backcountry, where there is no phone signal. It works fully offline: maps, a reference library, text messaging over small off-grid radios, and short first-aid and survival cards to follow step by step. It is not sold.</p>
+      <p><strong>How the cards are made.</strong> Each card is drafted with the help of AI models from official sources (US Army, CDC, FEMA, WHO and others), quoted word for word under the card, and compared with those sources by automated checks. On the phone, the app shows only finished cards; it does not write medical answers itself.</p>
+      <p><strong>Why we are asking you.</strong> Automated checks are not enough for first aid. Our rule is that no medical card reaches anyone until a clinician has reviewed it. Your ratings decide which cards ship, which are fixed and which are dropped, and they show us what our automated checks miss. Nothing here is in use yet.</p>
+      <p><strong>Your privacy.</strong> We ask only your role and years of experience. Only the project owner sees individual ratings. We may publish summary figures (for example, how many cards needed fixes), never who said what. Questions: reply to the email that sent you this link.</p>
+      <h3>How to review</h3>
       <ol>
         <li>Rate every line for a <strong>lay person acting alone in the field</strong>, with what they would carry.</li>
         <li>Judge against <strong>current best practice</strong>, not only the quoted sources. If a source is outdated, say so.</li>
         <li>Then say what is <strong>missing</strong> that the person needs, and give an overall verdict.</li>
         <li>Please rate on your own. The other reviewer cannot see your ratings; do not compare notes until you have both finished.</li>
       </ol>
-      <p class="warnbox">Expect 10 to 15 minutes per card. Your work saves as you go; you can stop and come back.</p>
+      <p class="warnbox" id="effort">There are 55 cards, about 10 to 15 minutes each (roughly 9 to 14 hours in all). Work in as many sittings as you like: your work saves as you go. If you can only do part, please tell us.</p>
       <div class="legend" aria-label="Rating scale">
         <span><b style="background:var(--g)"></b>Correct: right for a lay person</span>
         <span><b style="background:var(--y)"></b>Minor: fix when convenient</span>
@@ -405,6 +409,7 @@ if (siteKey) {
 const inline = $('#cards-data').textContent.trim();
 (inline ? Promise.resolve().then(() => JSON.parse(inline)) : fetch('cards.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })).then(d => {
   cards = d;
+  $('#effort').textContent = `There are ${cards.length} cards, about 10 to 15 minutes each (roughly ${Math.round(cards.length / 6)} to ${Math.round(cards.length / 4)} hours in all). Work in as many sittings as you like: your work saves as you go. If you can only do part, please tell us.`;
   if (matchMedia('(max-width:860px)').matches) $('#navd').open = false;
   go(location.hash.slice(1));
   connect();
