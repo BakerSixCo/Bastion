@@ -1,0 +1,23 @@
+You are one of three independent expert reviewers (statistics, clinical content QA, safety engineering). Answer on your own; you will not see the others' answers first.
+
+CONTEXT
+BASTION is an offline phone app for first aid and survival. It shows "cards": short step lists (about 5 to 15 lines each) written from official sources (US Army, CDC, FEMA, WHO), each line tied to a quoted passage. A user's question is matched to a card; question phrasings are matched by code and measured by automated evals, so phrasings do not need human review. Only the card text does.
+
+Cards are approved by an automated pipeline: a quote/number checker, a check against the newest source edition, hostile reviews by two different model families (neither the drafter), and a line-by-line fact-checker. The owner adopted this acceptance method:
+- Each card has a hazard register (ISO 14971/FMEA): what happens if each line is wrong or missing. It sets defect severity (critical or major).
+- The gates qualify on two sealed rounds of 720 planted errors plus 100 adjudicated-clean controls each. The rules are 0 critical misses, at most 1 major miss per class with a pooled 95% bound of 1% or less, and at most 15 of 100 clean cards held.
+- A natural-defect holdout and capture-recapture estimate the real errors the reviewers missed.
+- Release census: a clinician (paramedic, EMT, wilderness-medicine instructor) audits EVERY approved, phone-rendered card, blind to the gate results, with about 10% seeded defects in their queue. The highest-severity cards get two clinicians. Release needs 0 unresolved material defects.
+- Signed validity manifest, revocation by kit or phone-to-phone share, age banner, and a 120-plant drift check on every change.
+- Release claim: an approved card has a material defect with probability at most 1% (95% confidence), and no approved card has a known critical defect.
+
+Today there are 55 cards, and two clinicians are reviewing all of them now (about 10 to 15 minutes per card). The library will grow to thousands of cards, possibly more than 10,000. There are two volunteer clinicians, about 5 hours a week each. A census of every card is not possible at that scale.
+
+QUESTION
+What is the best proven way to keep the release claim with that clinician budget as the library grows? Be specific and check your arithmetic. In at most 450 words:
+1. When should the method switch from census to sampling, and on what evidence?
+2. Which cards must always get human review, whatever the scale? How do you keep that set small?
+3. What sampling plan and sizes should be used, and from which standard (lot/batch definition, sample size per batch, what happens on a defect, switching rules)? What can a random sample of approved cards honestly claim?
+4. How should today's 55-card census be used? For example, as a baseline that compares clinician findings with the gate findings.
+5. Name any better proven method we have not considered, or say there is none.
+End with one line: KEEP CENSUS or SWITCH TO SAMPLING (with your threshold).

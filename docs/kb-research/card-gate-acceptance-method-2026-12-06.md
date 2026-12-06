@@ -106,3 +106,30 @@ Raised by only one of the three, so not suggested: smaller targeted plant rounds
 rehearsing offline revocation as part of release (GPT); treating the drift check as an investigation trigger (GPT).
 Conformal risk control (Gemini named it and Claude considered it) is not suggested: it adds little with a fixed
 fail-closed gate and about 55 cards.
+
+## Round 4 (12-06): thousands of cards with two clinicians
+
+The owner plans for thousands of cards. The rounds above sized the clinician census for today's 55 cards. Question:
+how do we keep the release claim with two volunteer clinicians at about 5 hours a week each? Brief and answers are in
+`card-gate-delphi/round4-brief.txt` and `r4-*.md`. Claude sealed its answer first. **All three say: switch to sampling
+for non-critical cards, once it has been earned.** The sample sizes below were checked by code (exact hypergeometric
+method).
+
+| Point | Agree |
+|---|---|
+| Cards whose errors could kill or cause permanent harm (hazard register: airway, bleeding, doses, anaphylaxis, toxic exposures and the like) always get human review, with two clinicians for the highest risk, at any scale | 3/3 |
+| Earn the switch first: about 300 consecutive real approved cards pass the blind census with 0 material defects under a frozen pipeline (95% bound 0.99%; about 333 after allowing for clinicians catching about 90% of the seeded defects) | 3/3 (GPT: a blinded pilot must support the bound) |
+| Plan: zero-acceptance lot sampling (ISO 2859-2 isolated lots, exact hypergeometric). Lots of 100, 1,000 and 10,000 cards need 78, 238 and 291 reviews (lots with over 1% defects are rejected 95% of the time); large lots need about 300 | 3/3 |
+| One material defect rejects the lot: hold it, find the root cause, fix the gate, and check the whole lot | 3/3 |
+| Honest claim: the bound is for a randomly chosen card in that lot, not for every card. Scale it by the clinicians' measured catch rate (from seeded defects) | 3/3 (Claude covers it only through the seeds) |
+| Today's 55-card census is the baseline: clinician findings against gate findings, by severity and failure mode. Alone it bounds only 5.3% | 3/3 |
+| Keep the always-human set small: reuse clinician-approved blocks and carry their sign-off forward until the content or guidance changes; keep critical lines in short, focused cards | 3/3 |
+| Also always review: the first 30 to 50 cards from a new source, topic or pipeline change; gate disagreements; changed guidance | 2/3 (Gemini, GPT) |
+| Switching: tightened inspection or census after a rejected lot, reduced after 10 clean lots; continuous sampling (CSP-1) once cards flow steadily | 2/3 (Claude, Gemini) |
+| Trigger: earned evidence (Claude, Gemini) vs clinician capacity, census over 10 hours a week (GPT). Combined: switch when the evidence exists **and** the census no longer fits | combined |
+
+Capacity: two clinicians at 5 hours a week review about 40 to 60 cards a week, so a 1,000-card lot takes about 6 weeks.
+Clinician time sets the release pace: if neither the census nor the sample fits, releases slow down (GPT). Raised by
+only one: rendering doses and thresholds from structured tables without paraphrasing (Gemini).
+
+**Status:** waiting on the owner's decision. Until then the adopted census rule stands.
