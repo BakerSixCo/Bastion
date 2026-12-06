@@ -1,4 +1,4 @@
-"""Fetch the clinicians' ratings from bakersix.com/review/results and summarize them (owner 12-06).
+"""Fetch the clinicians' ratings from bakersix.com/bastion/card-review/results and summarize them (owner 12-06).
 
 The owner key is read from %USERPROFILE%\\.bastion-review\\keys.json (outside git). Ratings are private reviewer data:
 they are written to tools/clinician-review/results/ (gitignored) and must never be committed.
@@ -11,7 +11,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 keys = json.loads((Path(os.environ.get("USERPROFILE", Path.home())) / ".bastion-review" / "keys.json").read_text())
-req = urllib.request.Request("https://bakersix.com/review/results",
+req = urllib.request.Request("https://bakersix.com/bastion/card-review/results",
                              headers={"Authorization": "Bearer " + keys["owner"], "User-Agent": "bastion-review-fetch"})
 with urllib.request.urlopen(req, timeout=30) as r:
     data = json.load(r)

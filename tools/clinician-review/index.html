@@ -168,6 +168,8 @@ function status(c) {
 }
 // bakersix.com/review/?k=<reviewer key>: ratings are also sent, as you go, to the site's own /review/submit.
 const KEYRX = /^[A-Za-z0-9_-]{24,64}$/;
+// Hosted on a website (not claude.ai, not a file opened from disk): saving for the owner needs a personal link.
+const hosted = location.protocol === 'https:' && !location.hostname.includes('claude');
 let siteKey = '', sendT = null, sending = false, sendBad = false, sentOnce = false;
 try { const k = new URLSearchParams(location.search).get('k') || localStorage.getItem(KEY + '-key') || ''; if (KEYRX.test(k) && location.protocol === 'https:') { siteKey = k; localStorage.setItem(KEY + '-key', k); } } catch (e) {}
 function push(now) {
@@ -180,7 +182,7 @@ async function send() {
   if (sending) { push(); return; }
   sending = true; showSave();
   try {
-    const r = await fetch('/review/submit', {method: 'POST', headers: {'content-type': 'application/json'}, body: JSON.stringify({key: siteKey, ratings: exportObj()})});
+    const r = await fetch(new URL('submit', location.href), {method: 'POST', headers: {'content-type': 'application/json'}, body: JSON.stringify({key: siteKey, ratings: exportObj()})});
     if (r.status === 403) { siteKey = ''; sendBad = true; $('#privacy').textContent = 'This link is not active, so your ratings are not being sent. They are saved in this browser: download them and email the file back.'; }
     else if (!r.ok) throw new Error(r.status);
     else { sendBad = false; sentOnce = true; }
@@ -197,6 +199,7 @@ function showSave() {
   }
   if (sendBad) setSave('err', 'Not sent: download your ratings and email them');
   else if (failed) setSave('err', 'Not saved online: download your ratings');
+  else if (hosted && !online) setSave('err', 'Not connected: open your personal link');
   else if (!online) setSave('warn', 'Saved in this browser only');
   else if (outstanding || timers.size) setSave('', 'Saving…');
   else setSave('ok', 'Saved for the project owner');
@@ -393,6 +396,7 @@ async function connect() {
 }
 
 fillWho(); showSave();
+if (hosted && !siteKey) $('#privacy').textContent = 'This page is not connected to your review, so your ratings are not being saved for the project. Please open the personal link you were emailed. Until then, ratings stay only in this browser; you can download them.';
 if (siteKey) {
   $('#privacy').textContent = 'Your ratings are sent as you go to the BASTION project owner only; other reviewers cannot see them. A copy also stays in this browser, and you can download it at any time.';
   if (Object.keys(st.cards).length || st.reviewer.name) push(true);
