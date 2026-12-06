@@ -14,13 +14,13 @@ needs people who do this work for real to check it.
   wilderness medicine), survival skills (survival and outdoor instructors, search and rescue) and emergency
   preparedness (emergency management, public health, water quality). One batch is about 6 cards and takes under an
   hour, on a phone or a computer, with no sign-up. Review links are shared by the maintainer: open a
-  [Volunteer to review cards](../../issues/new?template=volunteer-review.yml) issue and you will get one.
+  [Volunteer to review cards](https://github.com/BakerSixCo/Bastion/issues/new?template=volunteer-review.yml) issue and you will get one.
 - **Credit is your choice.** After a finished batch you can ask to be listed by name in
   [CONTRIBUTORS.md](CONTRIBUTORS.md). We never say which cards anyone reviewed.
 
 ## Report a problem with a card
 
-Use the [Report a problem with a card](../../issues/new?template=card-problem.yml) form: which card, which line, what is
+Use the [Report a problem with a card](https://github.com/BakerSixCo/Bastion/issues/new?template=card-problem.yml) form: which card, which line, what is
 wrong, and what it should say. A source (document, edition, page) helps a lot. Reports of a dangerous step are looked
 at first, and a card found dangerous is withdrawn until it is fixed.
 
@@ -32,7 +32,7 @@ Issues are public. Do not include anyone's personal or medical details.
 
 ## Other ways to help
 
-- **Try the app** on an Android phone and [report bugs](../../issues/new). Build steps are in the
+- **Try the app** on an Android phone and [report bugs](https://github.com/BakerSixCo/Bastion/issues/new/choose). Build steps are in the
   [README](README.md#build).
 - **Meshtastic and radio users:** test messaging between phones and radios, and tell us what breaks.
 - **Suggest sources** for topics we do not cover. We can use government works and material published free to share

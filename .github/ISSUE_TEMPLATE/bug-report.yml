@@ -1,0 +1,47 @@
+name: Report a bug
+description: Something in the app does not work as it should (not a problem with a card's text).
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For a wrong or unsafe card, use **Report a problem with a card** instead. For a security problem, use the
+        private form linked in SECURITY.md. Issues are public: do not include anyone's personal or medical details,
+        or your position.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open Map
+        2. Tap Layers
+        3. ...
+  - type: input
+    id: phone
+    attributes:
+      label: Phone and Android version
+      placeholder: Samsung Galaxy S24+, Android 16
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: BASTION version or commit
+      description: Settings shows the version; if you built it yourself, the commit.
+  - type: input
+    id: radio
+    attributes:
+      label: Radio and Meshtastic versions (messaging bugs only)
+      placeholder: Heltec V3, firmware 2.8.3, Meshtastic app 2.8.5
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or anything else
+      description: Crop out your position, names and messages first.
