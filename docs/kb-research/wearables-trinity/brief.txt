@@ -1,0 +1,17 @@
+You are one of three independent reviewers (wearables and Android engineering, field safety, human factors). Answer on your own; you will not see the others' answers first. Say plainly if the idea is over-engineered.
+
+CONTEXT
+BASTION is an offline Android phone app for groups in the backcountry: offline maps, first-aid cards, an offline library, and off-grid messaging over Meshtastic LoRa radios (about 200-byte messages, low airtime, multi-hop, private channels). It also shows a read-only TAK picture (ATAK through the Meshtastic app's local TAK server). It never uses the internet. Its rules:
+- Nothing is diagnosed or AI-generated over the radio. Only approved card text, fixed notices, or computed numbers (like distance and bearing) are sent.
+- No Bluetooth permission today. This was to keep BASTION off the phone's own Meshtastic radio link; a change needs the owner's decision.
+- Private data (contacts, casualty log) is wiped by a wipe PIN.
+
+THE OWNER'S IDEA
+Group members already wear ordinary watches (Garmin, Android/Wear OS, Apple Watch); nothing medical. Use heart rate only, never for diagnosis. If several people in the same area show elevated heart rates, someone can reach out and check on them. The owner asks: is this worth it, or over-engineering?
+
+QUESTION (at most 400 words)
+1. Is the idea worth building? Is the "several people elevated in one area" signal useful, or mostly noise (exertion, heat, terrain)? What does the evidence or established practice say? Consider lone-worker and man-down devices, firefighter and military physiological status monitoring, and heat-strain estimation from heart rate.
+2. What is realistic for each watch brand from an Android phone offline? Cover Apple Watch, Garmin and Wear OS / Galaxy Watch: live heart rate or delayed, whether it needs a Bluetooth permission, Health Connect, or a companion app.
+3. What is the simplest proven design that delivers most of the value? This covers what is measured, what triggers a check-in, what goes over the mesh and how often, consent and privacy, and how false alarms are kept low.
+4. What should not be built?
+End with one line: BUILD (what, in one phrase), BUILD LATER, or DON'T BUILD.
