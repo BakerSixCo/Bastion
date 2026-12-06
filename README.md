@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/design/icon/bastion-512.png" width="128" alt="BASTION icon: a mountain with linked mesh radio nodes and a signal rising from the summit"></p>
+
 # BASTION
 
 **A free, open-source Android app for when there is no signal.** Offline maps, an offline reference library,
