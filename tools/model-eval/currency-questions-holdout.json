@@ -1,0 +1,86 @@
+{
+  "schema": 2,
+  "seed": 2026120505,
+  "questions": [
+    {
+      "id": "small-thermal-injury-area",
+      "group": "burns",
+      "question": "I am estimating a small scald. For the one-percent shortcut, do I count the fingers too?",
+      "setting": "first contact before transport or definitive care",
+      "expected": {
+        "mode": "current_rank_first",
+        "sources": [
+          {
+            "document": "docs/JTS-CPG-Burn_Management_PFC_13_Jan_2017_ID57.pdf",
+            "sha256": "1d5d671c3550189af6037e75d624f7ffdd521113a2d898ed6f074c6478c3f768",
+            "file_page": 4,
+            "edition_year": 2017,
+            "quote": "For small wounds, calculate the size of the wound by using the patient’s hand size (including fingers) to represent a 1% TBSA.",
+            "authority_class": 1,
+            "authority_subject": "burns"
+          }
+        ],
+        "older_guidance_label": "required_for_lower_rank_sources",
+        "rank_policy": "any_acceptable_first",
+        "lower_rank_sources_require_banner": true
+      },
+      "must_not_rank_above": [
+        {
+          "document": "docs/Army-ATP-4-02.11-Casualty-Response-TCCC-First-Aid-2026.pdf",
+          "sha256": "a4a0650f5bb14c1c7163b9b1e9f08bcc012fb3fe49ea4432f0ccaffb9af86542",
+          "file_page": 131,
+          "edition_year": 2026,
+          "quote": "General guidelines are that the size of the casualty’s palm of the hand represents approximately 1 percent of the burned area.",
+          "authority_class": 2,
+          "authority_subject": "burns"
+        }
+      ],
+      "provenance": {
+        "card_conflict": null,
+        "review": null,
+        "inventory": null
+      },
+      "holdout_eligible": true
+    },
+    {
+      "id": "thermal-injury-transfer-cover",
+      "group": "burns",
+      "question": "Their skin is charred after a fire. While we wait for the ride out, should I put a damp bandage over it?",
+      "setting": "first contact before transport or definitive care",
+      "expected": {
+        "mode": "current_rank_first",
+        "sources": [
+          {
+            "document": "library/files/Emergency & trauma care/Burn Care (2025).pdf",
+            "sha256": "6fbf1609ffad2318fb0e578d9c83c29105199ad195d822b4e346adc44229ff3a",
+            "file_page": 8,
+            "edition_year": 2025,
+            "quote": "NOTE: Do not debride blisters until the patient has reached a facility with emergency medical or surgical capability. Cover burns with loose, dry gauze or a clean sheet.",
+            "authority_class": 1,
+            "authority_subject": "burns"
+          }
+        ],
+        "older_guidance_label": "required_for_lower_rank_sources",
+        "rank_policy": "any_acceptable_first",
+        "lower_rank_sources_require_banner": true
+      },
+      "must_not_rank_above": [
+        {
+          "document": "docs/Army-ATP-3-50.21-Survival-2018.pdf",
+          "sha256": "440035273e6e2ddab5f6ba8b79a4b0d5c901f3804538998381b343092512a813",
+          "file_page": 28,
+          "edition_year": 2018,
+          "quote": "If you suspect a third-degree burn: z Apply cool, wet compresses to the burned area for a very brief to help reduce the body temperature. Do not use ice or immerse the affected area in cold water. z Cover the burned area with cool, moist, sterile bandages.",
+          "authority_class": 2,
+          "authority_subject": "first-aid"
+        }
+      ],
+      "provenance": {
+        "card_conflict": null,
+        "review": null,
+        "inventory": null
+      },
+      "holdout_eligible": true
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+currency-questions.json text eol=lf
+currency-questions-holdout.json text eol=lf
+currency-questions-holdout.sha256 text eol=lf
