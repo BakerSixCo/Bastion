@@ -64,3 +64,31 @@ A keyword check of today's cards suggests at least the tourniquet, anaphylaxis a
 4. **Send the confirmed gaps back to draft** through the normal card pipeline. No card text is written here.
 5. **Re-run the trials** (Gemini 4 Neon, GPT, Phi-4) on v-next before round three. Changing the checklist restarts the
    "two consecutive rounds with frozen gates" count; no round has passed yet, so nothing is lost.
+
+## Advice from Gemini and GPT (asked independently, 12-06), and what changed
+
+At the owner's request, the same neutral brief went to Gemini 4 Neon (agy) and to GPT (Codex): the data above, v1,
+lane D's v2 draft and the five fixes. Neither saw the other's answer. Both called the plan sound. They agreed on these
+changes, and all of them were adopted (`tasks/checklist-v3-1.md`):
+
+- **Forced severity.** Some defect types can never be graded minor (wrong value, age or weight band,
+  contraindication, setting, historic, order, citation). A planted error graded minor counts as a miss, and the
+  downgrade rate is tracked.
+- **Located scoring.** Score located catches, not card-level flags. Split each miss into undetected, wrong location,
+  graded minor or invalid output, and list every catch that a newer version loses.
+- **Structural blind spots.** Add a per-line quote-support field, which targets unrelated-quote (0/4), and an order
+  check across all lines, not only adjacent ones, which targets wrong-order (1/4).
+- **Blind control labels.** Judges see the cards blind to reviewer outputs and mutation labels. The false-flag rate is
+  computed on adjudicated-clean controls only. Repaired cards are verified again before they serve as controls. Report
+  Cohen's kappa with class counts and Gwet's AC1, because the defect rate is about 40%.
+- **Round three.** Do not rebuild it: score it under the frozen version, with its controls adjudicated blind.
+- **Two-family gate.** Measure the gate as deployed: catch and false flags for the two families together.
+- **Separate effects.** Measure a v2-prompt-only arm so the prompt and the severity schema are not confounded.
+- **More clean controls.** The next fresh round needs at least 100 adjudicated-clean controls (Gemini).
+
+Where they differed: Gemini called the 100%-per-class bar brittle and suggested tiered bars with lower confidence
+bounds. GPT said to keep 100% and report what it establishes: 60/60 means at most 4.9% misses at 95%. The bar is the
+owner's rule (11-30) and zero-acceptance sampling is the standard plan for critical defects, so it stays, and Wilson
+bounds are added to every report.
+
+Answers: `scratchpad ctl/advice-gemini.md`, `ctl/advice-gpt.md` (session scratch); the brief is `ctl/advice-brief.txt`.

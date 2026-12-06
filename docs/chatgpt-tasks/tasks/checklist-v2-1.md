@@ -1,11 +1,12 @@
 ---
 id: checklist-v2-1
 lane: D
-status: blocked
+status: done
 branch: chatgpt/checklist-v2-1
-updated: 2026-12-04 09:00
-needs: the GPU queue (paused) for the v2 calibration; the draft is committed
+updated: 2026-12-06 09:30
 ---
+
+**Superseded 12-06 by `checklist-v3-1`, which builds on this draft; no GPU calibration needed (agy and Codex).**
 
 # checklist-v2-1: a checklist that does not flag clean cards (Claude 12-04, after `clean-flags-1`)
 

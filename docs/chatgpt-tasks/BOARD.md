@@ -25,7 +25,10 @@ open tasks top to bottom; `checkin.py` prints the lane's list with live progress
 
 ## Lane D
 
-- Blocked: [checklist-v2-1](tasks/checklist-v2-1.md): needs the GPU queue (paused) for the v2 calibration; the draft is committed
+| # | Task | Status | Branch |
+|---|---|---|---|
+| 1 | [checklist-v3-1: severity-graded checklist, located scoring, blind control labels (owner 12-06: "Yes, do it")](tasks/checklist-v3-1.md) | ready | `chatgpt/checklist-v3-1` |
+
 - Blocked: [lib-medical-labels-1](tasks/lib-medical-labels-1.md): needs converted sections and overlap labels on them (the Docling run, about 56 h left)
 
-Done: 16 task files (status `done`).
+Done: 17 task files (status `done`).
