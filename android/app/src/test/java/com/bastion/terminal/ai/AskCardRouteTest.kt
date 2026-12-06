@@ -19,41 +19,47 @@ class AskCardRouteTest {
         val options = CardRouter.candidates(question, cards)
         assertEquals(cards.map { it.id }.toSet(), options.map { it.id }.toSet())
 
-        val legacy = options.mapIndexed { i, _ -> CardRouter.route(Picker(i + 1), question, cards) }
-        val current = options.mapIndexed { i, _ -> AskSession.routeCard(Picker(i + 1), question, cards) }
+        val current = options.mapIndexed { i, _ -> AskSession.routeCard(AskEvalPicker(i + 1), question, cards) }
 
         val expected = "animal-bite-first-aid"
-        println("AskRoute forced choices=${options.size} " +
-            "before right=${legacy.count { it?.id == expected }} " +
-            "wrong=${legacy.count { it != null && it.id != expected }} " +
-            "after right=${current.count { it is CardRoute.Found && it.card.id == expected }} " +
-            "wrong=${current.count { it is CardRoute.Found && it.card.id != expected }} " +
-            "menu=${current.count { it is CardRoute.Menu }} " +
-            "no-match=${current.count { it == CardRoute.NoMatch }}")
-
         val encounterIndex = options.indexOfFirst { it.id == "dangerous-animals-encounter" }
-        assertEquals("dangerous-animals-encounter", legacy[encounterIndex]?.id)
         assertTrue(current[encounterIndex] is CardRoute.Menu)
         assertTrue((current[encounterIndex] as CardRoute.Menu).cards.any { it.id == "animal-bite-first-aid" })
         assertTrue(current.none { it is CardRoute.Found && it.card.id != "animal-bite-first-aid" })
-        assertEquals(CardRoute.NoMatch, AskSession.routeCard(Picker(0), question, cards))
+        assertEquals(CardRoute.NoMatch, AskSession.routeCard(AskEvalPicker(0), question, cards))
 
         val bite = cards.single { it.id == expected }
         val directChoice = CardRouter.candidates(bite.title, cards).indexOf(bite) + 1
         assertTrue(directChoice > 0)
-        assertEquals(CardRoute.Found(bite), AskSession.routeCard(Picker(directChoice), bite.title, cards))
+        assertEquals(CardRoute.Found(bite), AskSession.routeCard(AskEvalPicker(directChoice), bite.title, cards))
     }
 
-    private class Picker(private val index: Int) : LocalModel {
-        override val label = "Test picker"
-        override suspend fun load() = Unit
-        override fun generate(systemInstruction: String, userPrompt: String, maxOutputTokens: Int): Flow<String> =
-            error("Ask must use constrained selection")
-        override suspend fun generateJson(
-            systemInstruction: String, userPrompt: String, jsonSchema: String, maxOutputTokens: Int,
-        ): String = """{"choice":$index}"""
-        override fun lastStats(): GenerationStats? = null
-        override fun cancel() = Unit
-        override fun close() = Unit
+    @Test
+    fun uniqueCombinedEvidenceStillNeedsOneRareSubjectTerm() {
+        val template = Card("choice", "reference", "Sextant chronometer", emptyList(), emptyList(), emptyList(), emptyList())
+        val sextantOnly = template.copy(id = "sextant", title = "Sextant")
+        val chronometerOnly = template.copy(id = "chronometer", title = "Chronometer")
+        val others = listOf("Anemometer", "Barometer", "Hygrometer").map {
+            template.copy(id = it, title = it)
+        }
+        assertEquals(false, CardChoiceEvidence.supportsChoice(
+            template.title, template, listOf(template, sextantOnly, chronometerOnly) + others,
+        ))
+        assertTrue(CardChoiceEvidence.supportsChoice(
+            template.title, template, listOf(template, sextantOnly) + others,
+        ))
     }
+}
+
+internal class AskEvalPicker(private val index: Int) : LocalModel {
+    override val label = "Test picker"
+    override suspend fun load() = Unit
+    override fun generate(systemInstruction: String, userPrompt: String, maxOutputTokens: Int): Flow<String> =
+        error("Ask must use constrained selection")
+    override suspend fun generateJson(
+        systemInstruction: String, userPrompt: String, jsonSchema: String, maxOutputTokens: Int,
+    ): String = """{"choice":$index}"""
+    override fun lastStats(): GenerationStats? = null
+    override fun cancel() = Unit
+    override fun close() = Unit
 }

@@ -1,5 +1,6 @@
 package com.bastion.terminal.mesh
 
+import com.bastion.terminal.ai.CardChoiceEvidence
 import com.bastion.terminal.ai.Card
 import com.bastion.terminal.ai.CardRouter
 import com.bastion.terminal.ai.CardStore
@@ -230,7 +231,7 @@ class MeshAutoResponderTest {
         val options = CardRouter.candidates(question, shortlist)
         val choice = options.indexOf(encounter) + 1
         assertTrue(choice > 0)
-        assertFalse(RadioCardFallback.supportsChoice(question, encounter, cards))
+        assertFalse(CardChoiceEvidence.supportsChoice(question, encounter, cards))
         val picker = Picker("""{"choice":$choice}""")
         val result = MeshAutoResponder.matchCard(question, cards) { picker }
         assertTrue(picker.prompt.isNotEmpty())
