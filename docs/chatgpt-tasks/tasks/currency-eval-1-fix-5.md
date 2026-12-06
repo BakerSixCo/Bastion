@@ -1,10 +1,9 @@
 ---
 id: currency-eval-1-fix-5
 lane: D
-status: fix
-order: 1
+status: done
 branch: chatgpt/currency-eval-1
-updated: 2026-12-05 14:02
+updated: 2026-12-05 17:54
 ---
 
 # currency-eval-1-fix-5: a holdout of cases nobody has read, with authority classes (Claude's fifth review, 12-05)
