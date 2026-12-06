@@ -39,7 +39,7 @@ The independent structure screen uses explicit spatial cells from Xpdf. It trace
 Reuse the three data directories prepared by `column-order-1` and the independently exported Xpdf layouts. The output contains one row per PDF page, one row per document, and traceable structure changes with both positions. Three focused tests passed. Complete host execution was tested against the shared caches. App compilation, launch, and on-device correctness remain untested.
 
 ```powershell
-$t = 'C:\Users\owner\AppData\Local\Temp'
+$t = "$HOME\AppData\Local\Temp"
 python -B tools/pdftext/stream_review.py --stream (Join-Path $t bastion-column-order-stream) --layout (Join-Path $t Bastion-LaneC-column-layout-1) --column-audit (Join-Path $t bastion-column-order-audit) --comparison (Join-Path $t bastion-column-order-comparison) --output (Join-Path $t bastion-stream-override-review)
 python -B -m unittest discover -s tools/pdftext -p test_stream_review.py -v
 ```

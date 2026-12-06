@@ -17,7 +17,7 @@ Road node IDs and exact microdegree positions are written to temporary partition
 **Compile and run tested on the PC.** Java 21 ran the source launcher in Java 17 mode with a 256 MiB heap. The final real-pack command took 151.15 seconds and exited 0.
 
 ```powershell
-$maps = 'C:\Users\owner\StudioProjects\Bastion\tools\maps'
+$maps = "$HOME\StudioProjects\Bastion\tools\maps"
 $statePacks = @(Get-ChildItem -LiteralPath $maps -Filter 'state-*-roads.bmap' -File |
     Sort-Object Name | ForEach-Object FullName)
 $mapPacks = $statePacks + (Join-Path $maps 'usa-overview.bmap') + (Join-Path $maps 'roadtest.bmap')

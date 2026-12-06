@@ -37,8 +37,8 @@ The scan visited all 145 installed documents, including gated and historic files
 ## Reproduction and validation
 
 ```powershell
-$kit = 'C:/Users/owner/StudioProjects/Bastion/tools/kit'
-$python = 'C:/Users/owner/StudioProjects/Bastion/tools/.venv-npu/Scripts/python.exe'
+$kit = "$HOME/StudioProjects/Bastion/tools/kit"
+$python = "$HOME/StudioProjects/Bastion/tools/.venv-npu/Scripts/python.exe"
 & $python -B tools/safety-audit/misprint_scan.py $kit
 $env:BASTION_AUDIT_KIT = $kit
 & $python -IB -m unittest discover -s tools/safety-audit

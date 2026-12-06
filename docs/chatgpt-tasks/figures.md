@@ -10,7 +10,7 @@ step. Nothing here reaches the phone yet; correctness of *where each image came 
 
 ## Input
 
-- The PDFs in `C:\Users\owner\StudioProjects\Bastion\tools\kit\docs\` (read-only; ~55 files; they are not in
+- The PDFs in `$HOME\StudioProjects\Bastion\tools\kit\docs\` (read-only; ~55 files; they are not in
   git, so read them from Claude's checkout path).
 
 ## Output (in your worktree)

@@ -17,9 +17,9 @@ Device evidence is the Lane A `combined-logcat.txt` (SHA-256 `a047b32549a58a0ec1
 - `cap_study.py` compares the same mirror at 5,000, 10,000, 20,000, and unlimited candidates. The harness accepts only the three named evaluation input files in its code.
 
 ```powershell
-$py = 'C:/Users/owner/StudioProjects/Bastion/tools/.venv-npu/Scripts/python.exe'
-$kit = 'C:/Users/owner/StudioProjects/Bastion/tools/kit'
-$evidence = 'C:/Users/owner/StudioProjects/Bastion-chatgpt/android/build/kit-3-measure'
+$py = "$HOME/StudioProjects/Bastion/tools/.venv-npu/Scripts/python.exe"
+$kit = "$HOME/StudioProjects/Bastion/tools/kit"
+$evidence = "$HOME/StudioProjects/Bastion-chatgpt/android/build/kit-3-measure"
 $out = 'tools/retrieval-mirror/out'
 New-Item -ItemType Directory -Path $out -Force | Out-Null
 & $py -I -B -m unittest discover -s tools/retrieval-mirror

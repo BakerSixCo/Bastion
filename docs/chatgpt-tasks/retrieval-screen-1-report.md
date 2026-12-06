@@ -41,9 +41,9 @@ Use the full PdfBox build configuration from the mirror-2 report, with no transf
 The notes build projected 32,843 chunks. Index cost is wall time on the shared PC. The baseline index came from the prior task, so its build time was outside this measurement.
 
 ```powershell
-$py = 'C:/Users/owner/StudioProjects/Bastion/tools/.venv-npu/Scripts/python.exe'
-$kit = 'C:/Users/owner/StudioProjects/Bastion/tools/kit'
-$notes = 'C:/Users/owner/StudioProjects/Bastion/tools/gpu/out/page-notes.jsonl'
+$py = "$HOME/StudioProjects/Bastion/tools/.venv-npu/Scripts/python.exe"
+$kit = "$HOME/StudioProjects/Bastion/tools/kit"
+$notes = "$HOME/StudioProjects/Bastion/tools/gpu/out/page-notes.jsonl"
 $out = 'tools/retrieval-mirror/out'
 $evals = "$out/evals"
 New-Item -ItemType Directory -Force -Path $evals | Out-Null

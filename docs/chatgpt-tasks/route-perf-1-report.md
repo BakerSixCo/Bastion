@@ -4,7 +4,7 @@ The worst sampled cross-state peak fell from 255.8 to 250.4 MiB at the same 256 
 
 ## Before and after
 
-**Tested on the PC JVM.** Baseline application code was from `d7c7fc0`. Both timed runs used Temurin 21, Gradle `-PunitTestHeap=256m`, and the same seven read-only state road packs at `C:\Users\owner\StudioProjects\Bastion\tools\maps`. Before each trip, the test requested GC and waited 75 ms. A background thread sampled `totalMemory() - freeMemory()` every 10 ms. Peak values include JVM heap unrelated to the search and can miss allocations between samples. Wall time and peaks vary with GC and system load.
+**Tested on the PC JVM.** Baseline application code was from `d7c7fc0`. Both timed runs used Temurin 21, Gradle `-PunitTestHeap=256m`, and the same seven read-only state road packs at `$HOME\StudioProjects\Bastion\tools\maps`. Before each trip, the test requested GC and waited 75 ms. A background thread sampled `totalMemory() - freeMemory()` every 10 ms. Peak values include JVM heap unrelated to the search and can miss allocations between samples. Wall time and peaks vary with GC and system load.
 
 | Trip | Before MiB | After MiB | Saved MiB |
 | --- | ---: | ---: | ---: |

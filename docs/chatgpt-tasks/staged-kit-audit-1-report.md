@@ -38,10 +38,10 @@ PDFium opened 42 PDFs totaling 1,946 pages, of which 1,941 returned nonempty tex
 ## Reproduction and testing
 
 ```powershell
-$kit = 'C:/Users/owner/StudioProjects/Bastion/tools/kit'
-$laneE = 'C:/Users/owner/StudioProjects/Bastion-chatgpt5/tools/kit/incoming/2026-11-28'
-$claude = 'C:/Users/owner/StudioProjects/Bastion/tools/kit/incoming/2026-11-28'
-$python = 'C:/Users/owner/StudioProjects/Bastion/tools/.venv-npu/Scripts/python.exe'
+$kit = "$HOME/StudioProjects/Bastion/tools/kit"
+$laneE = "$HOME/StudioProjects/Bastion-chatgpt5/tools/kit/incoming/2026-11-28"
+$claude = "$HOME/StudioProjects/Bastion/tools/kit/incoming/2026-11-28"
+$python = "$HOME/StudioProjects/Bastion/tools/.venv-npu/Scripts/python.exe"
 & $python -B tools/safety-audit/staged_sweep.py $kit $laneE $claude
 $env:BASTION_AUDIT_KIT = $kit
 & $python -IB -m unittest discover -s tools/safety-audit

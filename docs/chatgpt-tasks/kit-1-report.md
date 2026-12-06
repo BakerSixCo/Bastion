@@ -12,7 +12,7 @@ The command used `python -m pip --isolated --disable-pip-version-check install -
 
 `tools/kit/sources.json` records 81 known documents from the live root and `reference/` folder, including six browser copies. Entries preserve the documented URL or acquisition method, publisher, edition and licence when available, source tier, and expected SHA-256. A null field marks missing edition, licence, or URL evidence. The schema checks the document structure and its source-specific fields. `kit.py` provides streaming verification, HTTPS-only fetch with same-host redirects and hash checking, and ordered one-based PDF trims keyed to a pinned original.
 
-`python -I tools/kit/kit.py verify C:\Users\owner\StudioProjects\Bastion\tools\kit\docs` checked 98 files on this PC. It found 81 verified, 17 unknown, zero missing, zero mismatched, zero unverified and zero unreadable. The unknown inventory causes exit 1. The following files have provenance gaps.
+`python -I tools/kit/kit.py verify $HOME\StudioProjects\Bastion\tools\kit\docs` checked 98 files on this PC. It found 81 verified, 17 unknown, zero missing, zero mismatched, zero unverified and zero unreadable. The unknown inventory causes exit 1. The following files have provenance gaps.
 
 - `ATAK-CIV-Icon-Glossary-v5.5-2024.pdf`
 - `Field-Guide-Forest-Plants-Northern-Idaho-RMRS-GTR-118.pdf`

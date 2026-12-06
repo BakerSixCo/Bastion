@@ -1,6 +1,6 @@
 # Emulator library database export
 
-Lane B can open `C:\Users\owner\StudioProjects\Bastion-chatgpt\tools\kit\out\device-db\bastion.db` directly for exact parity. The requested destination is inside Claude's checkout, so the snapshot and the board note are in Lane A's worktree. The database, `doc-inventory.csv`, and `export-metadata.json` are Git-ignored.
+Lane B can open `$HOME\StudioProjects\Bastion-chatgpt\tools\kit\out\device-db\bastion.db` directly for exact parity. The requested destination is inside Claude's checkout, so the snapshot and the board note are in Lane A's worktree. The database, `doc-inventory.csv`, and `export-metadata.json` are Git-ignored.
 
 - **Device read, tested on emulator-5554.** `adb -s emulator-5554 exec-out run-as com.bastion.terminal cat databases/bastion.db` streamed the 169,566,208-byte main database through Python in binary mode. SHA-256 on the phone before and after the copy and on the PC matched `59b732517d00d8b4ecfb5c709cbcc2f72b97651a182e0f206ac881f24f3fb146`. The journal was empty and there was no WAL. This task issued only read commands on the emulator.
 - **Version, checked on emulator-5554.** `dumpsys package com.bastion.terminal` returned debug app version `0.1.0`, code `1`. The installed x86_64 APK came from `chatgpt/historic-fallback-1` implementation commit `3724e31`.

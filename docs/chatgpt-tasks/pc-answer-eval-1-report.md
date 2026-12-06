@@ -38,7 +38,7 @@ The runner uses the exact scoped fixture, immutable exported library, 20,000 cap
 Use the installed llama.cpp Vulkan server and the pinned local GGUF. Bind the dedicated instance to `127.0.0.1:8098`, set `--ctx-size 2048 --parallel 1 --jinja --reasoning-format none --no-context-shift`, and use the GPU in its reserved window. A CPU run uses the installed CPU build and `--n-gpu-layers 0` when RAM is available. Use the same output path to resume.
 
 ```powershell
-$python = 'C:/Users/owner/StudioProjects/Bastion/tools/.venv-npu/Scripts/python.exe'
+$python = "$HOME/StudioProjects/Bastion/tools/.venv-npu/Scripts/python.exe"
 & $python -B tools/retrieval-mirror/pc_answer_eval.py --port 8098 --output pc-answer-eval-1-results.json
 & $python -B tools/retrieval-mirror/pc_answer_eval.py --output pc-answer-eval-1-results.json --compare-only
 ```

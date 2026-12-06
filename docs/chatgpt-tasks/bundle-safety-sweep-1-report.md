@@ -42,9 +42,9 @@ The scan used the installed quantity and first-aid selectors plus the medication
 From the Lane D worktree in PowerShell.
 
 ```powershell
-$kit = 'C:/Users/owner/StudioProjects/Bastion/tools/kit'
-$export = 'C:/Users/owner/StudioProjects/Bastion-chatgpt/tools/kit/out/device-db'
-$python = 'C:/Users/owner/StudioProjects/Bastion/tools/.venv-npu/Scripts/python.exe'
+$kit = "$HOME/StudioProjects/Bastion/tools/kit"
+$export = "$HOME/StudioProjects/Bastion-chatgpt/tools/kit/out/device-db"
+$python = "$HOME/StudioProjects/Bastion/tools/.venv-npu/Scripts/python.exe"
 & $python -B tools/safety-audit/bundle_sweep.py $kit "$export/doc-inventory.csv" "$export/bastion.db"
 $env:BASTION_AUDIT_KIT = $kit
 & $python -IB -m unittest discover -s tools/safety-audit

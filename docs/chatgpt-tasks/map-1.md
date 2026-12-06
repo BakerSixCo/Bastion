@@ -12,7 +12,7 @@ what it does not know; never load a pack whole; `map/` has no network code). You
 
 ## Where it stands (measured by Claude, 2026-11-25, PC JVM in a 256 MB heap)
 
-Seven state road packs are built in `C:\Users\owner\StudioProjects\Bastion\tools\maps\`
+Seven state road packs are built in `$HOME\StudioProjects\Bastion\tools\maps\`
 (`state-{id,mt,nv,or,ut,wa,wy}-roads.bmap`, 0.8-1.7 GB each, never committed). `StatePackRouteTest`
 routes 8 in-state trips in 0.8-3.3 s each (`BASTION_MAPS=<that folder>`, optional `BASTION_PACKS=id,wa`,
 `-PunitTestHeap=256m`). Routing is per pack: `MapStore.drive` → `roadPacks(from, to)` keeps only packs

@@ -20,7 +20,7 @@ Tested by reading the seven existing road ZIPs and sampling 12 shared road cells
 
 ## Tests on the PC JVM with real road packs
 
-Temurin JDK 21, 256 MiB test heap, seven packs from the read-only `C:\Users\owner\StudioProjects\Bastion\tools\maps` directory. Each trip opens a cold route graph. Compute time includes pack reads and alternative searches. Peak is total JVM used heap sampled every 10 ms, so it can miss shorter spikes. Cell counts include cells read through the on-demand source, measured as distinct entries per pack.
+Temurin JDK 21, 256 MiB test heap, seven packs from the read-only `$HOME\StudioProjects\Bastion\tools\maps` directory. Each trip opens a cold route graph. Compute time includes pack reads and alternative searches. Peak is total JVM used heap sampled every 10 ms, so it can miss shorter spikes. Cell counts include cells read through the on-demand source, measured as distinct entries per pack.
 
 | Cross-state trip | Miles | Route hours | Expected hours | Compute s | Peak MiB | Packs used | Cells read |
 | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
@@ -48,7 +48,7 @@ Baseline times were measured on this PC at the branch base with the same fixture
 
 ## Validation and limits
 
-- **Compile and package, tested on PC.** From `android`, `.\gradlew.bat --offline --no-daemon '-Pandroid.builder.sdkDownload=false' '-PunitTestHeap=256m' :app:testDebugUnitTest :app:assembleDebug` succeeded. The SDK was `C:\Users\owner\AppData\Local\Android\Sdk`.
+- **Compile and package, tested on PC.** From `android`, `.\gradlew.bat --offline --no-daemon '-Pandroid.builder.sdkDownload=false' '-PunitTestHeap=256m' :app:testDebugUnitTest :app:assembleDebug` succeeded. The SDK was `$HOME\AppData\Local\Android\Sdk`.
 - **Correctness, tested on PC JVM.** The same command with `BASTION_MAPS` set passed all 245 tests, including six cross-state and eight in-state trips. The targeted command used the same options and `:app:testDebugUnitTest --tests '*CrossPackDriveTest*' --tests '*RoadGraphSnapTest*' --tests '*StatePackRouteTest*' :app:assembleDebug`. With `BASTION_MAPS` cleared, `:app:testDebugUnitTest --tests '*StatePackRouteTest*'` succeeded via skips. The differently split via-way guard was code-reviewed and exercised by the suite as a whole, with no dedicated synthetic case.
 - **Android UI and hardware, not run.** The map screen compiled into the debug APK. ART heap behavior, interaction, and field accuracy remain unmeasured. Portland → Boise reached 255.1 MiB earlier in the full suite. The heap results cover the tested trips and fixtures.
 - Missing pack names use unique endpoint coverage against the seven kit build footprints. Overlapping footprints and missing intermediate packs can only be reported generically. Different road grids do not join. An exact match can reject a real connection if independently produced snapshots move or renumber its junction. A compatible source revision across packs and a stable cross-pack road identity in `tools/RoadGraph.java` would make junction and turn matching easier to validate.

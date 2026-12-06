@@ -13,7 +13,7 @@ updated: 2026-12-04 17:00
 Source F0677, the Manual of Regulations and Procedures for Federal Radio Frequency Management. Its current edition
 (June 2025) exists only as data inside redbook.ntia.gov's own app code; the newest PDF is the superseded January 2023
 revision, which the library does not keep. Claude saved the app as served on 12-04 (read-only input, never edit it):
-`C:/Users/owner/StudioProjects/Bastion/tools/kit/library/incoming/redbook/index-WCdN65AX.js` (SHA-256
+`$HOME/StudioProjects/Bastion/tools/kit/library/incoming/redbook/index-WCdN65AX.js` (SHA-256
 `f101aa90f5490c5e4acd28c85d871471912fdef9820e6696c62c81a2a010a762`, 76 MB) and its `index.html` (`30951592...`). No
 network: work only from those files.
 

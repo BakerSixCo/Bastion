@@ -25,8 +25,8 @@ The 12 available legacy plain-text cache files (11 Markdown and one TXT) are byt
 Run from the Lane C worktree with the local cached PdfBox-Android AAR and Android SDK platform JAR. The extractor uses the sibling BASTION kit by default. Use `--kit` for a different kit, `--output` for a different destination, and repeat `--pdf` with the source basename to isolate documents.
 
 ```powershell
-$kit = 'C:\Users\owner\StudioProjects\Bastion\tools\kit'
-$sdk = 'C:\Users\owner\AppData\Local\Android\Sdk\platforms\android-35\android.jar'
+$kit = "$HOME\StudioProjects\Bastion\tools\kit"
+$sdk = "$HOME\AppData\Local\Android\Sdk\platforms\android-35\android.jar"
 python -B tools/pdftext/extract.py --kit $kit --android-jar $sdk
 python -B tools/pdftext/audit.py --kit $kit --output "$env:TEMP\bastion-pdftext-audit.md" --page-output "$env:TEMP\bastion-pdftext-pages.tsv"
 ```

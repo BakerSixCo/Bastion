@@ -25,7 +25,7 @@ A tool `tools/map-verify.*` — match how the repo already runs such tools (a Po
 
 ## Measure it
 
-Run it on the real packs in Claude's checkout `C:\Users\owner\StudioProjects\Bastion\tools\maps` (state packs `state-*-roads.bmap`, `usa-overview.bmap`, `roadtest.bmap`). The known-good packs should pass with **no false errors** (explain any you cannot resolve). Add an automated test if you can build a tiny pack in-test from the format; otherwise document the exact manual run and paste its output. These managed assets are read-only.
+Run it on the real packs in Claude's checkout `$HOME\StudioProjects\Bastion\tools\maps` (state packs `state-*-roads.bmap`, `usa-overview.bmap`, `roadtest.bmap`). The known-good packs should pass with **no false errors** (explain any you cannot resolve). Add an automated test if you can build a tiny pack in-test from the format; otherwise document the exact manual run and paste its output. These managed assets are read-only.
 
 ## Files you may change
 

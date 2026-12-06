@@ -13,9 +13,9 @@ The untrimmed HHS 2003 manual is present and unflagged. HHS results describe tha
 Use the full index and the `historic_study.py` baseline described in the historic exposure report. Export only the three allowed evaluation files at `ad2af2e` to the same directory. Their hashes match the prior run.
 
 ```powershell
-$py = 'C:/Users/owner/StudioProjects/Bastion/tools/.venv-npu/Scripts/python.exe'
-$kit = 'C:/Users/owner/StudioProjects/Bastion/tools/kit'
-$audit = 'C:/Users/owner/StudioProjects/Bastion-chatgpt4/docs/chatgpt-tasks/safety-values-audit-1-report.md'
+$py = "$HOME/StudioProjects/Bastion/tools/.venv-npu/Scripts/python.exe"
+$kit = "$HOME/StudioProjects/Bastion/tools/kit"
+$audit = "$HOME/StudioProjects/Bastion-chatgpt4/docs/chatgpt-tasks/safety-values-audit-1-report.md"
 $out = 'tools/retrieval-mirror/out'
 git show ad2af2e:android/app/src/main/assets/library/historic.json | Set-Content -Encoding utf8 "$out/historic-list.json"
 & $py -I -B -m unittest discover -s tools/retrieval-mirror

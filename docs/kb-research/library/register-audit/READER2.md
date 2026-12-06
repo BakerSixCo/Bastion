@@ -7,7 +7,7 @@ between the two passes are decided later. Code checks every quote, so copy each 
 ## Input and output
 
 - **Input:** the extract files `tools/library/out/register/batchNN-partJ.txt`. Paths are relative to
-  `C:/Users/owner/StudioProjects/Bastion`.
+  `$HOME/StudioProjects/Bastion`.
   - Each document starts with a line `=== DOC <n> | sha <12 hex> | file: … | catalog: …`. The catalog values are
     earlier notes, **not evidence**.
   - `[pN]` is the start of file page N; `[pN …]` is a later passage from page N.

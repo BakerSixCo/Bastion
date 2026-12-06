@@ -11,7 +11,7 @@ handoff: any Claude session (Fable returns about 2026-11-30 03:00) can pick up f
 |---|---|---|
 | NPU | `tools/npu/run_queue.py` (background) | re-reads `tools/npu/queue.json` hourly (`--idle-poll`, default 3600 s) |
 | GPU | `run_queue.py --queue tools/gpu/queue.json` (background) | same, on the GPU queue |
-| Sessions 1–4 (lanes A–D; E retired) | their task files (`tasks/`), read through `checkin.py` | `python -I C:/Users/owner/StudioProjects/Bastion/tools/chatgpt/idle_wait.py` run from the worktree (the folder sets the lane): fetches every 10 min, returns on a queue change or after 60 min, then runs again |
+| Sessions 1–4 (lanes A–D; E retired) | their task files (`tasks/`), read through `checkin.py` | `python -I $HOME/StudioProjects/Bastion/tools/chatgpt/idle_wait.py` run from the worktree (the folder sets the lane): fetches every 10 min, returns on a queue change or after 60 min, then runs again |
 | Claude | this cycle | at least hourly |
 
 **Lanes A–D are live (reopened 12-04); E is retired.** Their work is the task shelf, `docs/chatgpt-tasks/tasks/` (its README gives the fields and who changes what). Keep open tasks only in the Now note's priority classes; when a lane has none, say so rather than inventing work.

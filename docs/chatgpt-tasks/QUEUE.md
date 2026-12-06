@@ -1,7 +1,7 @@
 # ChatGPT task queue
 
 One task at a time, each on its own branch from `origin/claude/hello-e9r4rq` (or, where a task says so, from
-the branch it builds on). ChatGPT works in its worktree `C:\Users\owner\StudioProjects\Bastion-chatgpt` with
+the branch it builds on). ChatGPT works in its worktree `$HOME\StudioProjects\Bastion-chatgpt` with
 **Android Studio, the emulator and `adb`** as well as the PC tools; it never pushes or merges. Claude reviews
 each branch and **blesses** (merges into `claude/hello-e9r4rq`) what passes review and the gates (owner,
 2026-11-28: "package and bless"; the cycle and its limits are in `MONITOR.md`). Card and flow approval and merges to
@@ -21,7 +21,7 @@ Gradle build would make every worker slower, so the two sessions split by resour
 immediately. Do not wait to be asked. Before every new task, run `git fetch origin` and read your queue FROM
 ORIGIN (`git show origin/claude/hello-e9r4rq:docs/chatgpt-tasks/lane-X-queue.md`), because Claude reorders
 and adds tasks and your worktree's copy goes stale.** Read the task file first. If your queue is empty, say so in your report and
-run `python -I C:/Users/owner/StudioProjects/Bastion/tools/chatgpt/idle_wait.py` from your worktree until Claude adds more: **never end your turn idle**
+run `python -I $HOME/StudioProjects/Bastion/tools/chatgpt/idle_wait.py` from your worktree until Claude adds more: **never end your turn idle**
 (continuous loop, owner 2026-11-28; it checks origin every 10 min and returns within the hour).
 
 **Each lane's full ordered queue is in its own file. Read yours: `lane-a-queue.md` … `lane-e-queue.md`.**
@@ -367,7 +367,7 @@ the R&D release candidate (5,000 cap) stands.
   5,000-candidate cap (common words like "license" fill it with hunting-regulation chunks) and bundle PDFs extracted
   from ZIMs crowding the top-5. Next: `device-db-export-1` (A), then `device-db-parity-1` (B), then `cap-fix-1`.
 - **Lane A database snapshot ready for Lane B.** The verified `bastion.db` and `doc-inventory.csv` are in
-  `C:\Users\owner\StudioProjects\Bastion-chatgpt\tools\kit\out\device-db\`. [Export report](device-db-export-1-report.md)
+  `$HOME\StudioProjects\Bastion-chatgpt\tools\kit\out\device-db\`. [Export report](device-db-export-1-report.md)
 - **Simulated radio:** 4 × 200 B parts at a 4 s gap left **66.5–94.0%** of LongFast asks with an *incomplete* answer
   over 3–4 links. This is not used for any decision until `meshsim-validate-1` checks it.
 - `ZimRetrievalEvalTest` is **13/14** (the gate is 14/14): `zim-eval-14-1` is investigating.

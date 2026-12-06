@@ -194,9 +194,9 @@ For fo04, removing only the CDC Food Poisoning from Marine Toxins article from t
 The 5,000-row replay and bundle ablation read the export directly. Generate the miss-audit JSON with the commands in the cap-tuning report. It contains the 5,000, 20,000 and uncapped traces on the same snapshot. [Cap-tuning audit commands](cap-tuning-1-report.md#reproduction)
 
 ```powershell
-$py = 'C:/Users/owner/StudioProjects/Bastion/tools/.venv-npu/Scripts/python.exe'
-$kit = 'C:/Users/owner/StudioProjects/Bastion/tools/kit'
-$lane = 'C:/Users/owner/StudioProjects/Bastion-chatgpt'
+$py = "$HOME/StudioProjects/Bastion/tools/.venv-npu/Scripts/python.exe"
+$kit = "$HOME/StudioProjects/Bastion/tools/kit"
+$lane = "$HOME/StudioProjects/Bastion-chatgpt"
 $db = "$lane/tools/kit/out/device-db/bastion.db"
 $out = 'tools/retrieval-mirror/out'
 & $py -I -B -m unittest discover -s tools/retrieval-mirror

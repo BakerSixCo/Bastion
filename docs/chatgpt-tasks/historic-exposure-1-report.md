@@ -15,10 +15,10 @@ The reviewed-excerpt check reads the Lane D quantity audit at commit `300ebc8`. 
 Use the full `.textcache-pdfbox` index build with the receipt and transfer arguments omitted. [Mirror-2 report](retrieval-mirror-2-report.md)
 
 ```powershell
-$py = 'C:/Users/owner/StudioProjects/Bastion/tools/.venv-npu/Scripts/python.exe'
-$kit = 'C:/Users/owner/StudioProjects/Bastion/tools/kit'
+$py = "$HOME/StudioProjects/Bastion/tools/.venv-npu/Scripts/python.exe"
+$kit = "$HOME/StudioProjects/Bastion/tools/kit"
 $out = 'tools/retrieval-mirror/out'
-$audit = 'C:/Users/owner/StudioProjects/Bastion-chatgpt4/docs/chatgpt-tasks/safety-values-audit-1-report.md'
+$audit = "$HOME/StudioProjects/Bastion-chatgpt4/docs/chatgpt-tasks/safety-values-audit-1-report.md"
 $evals = "$out/evals"
 New-Item -ItemType Directory -Path $evals -Force | Out-Null
 foreach ($name in 'kit-questions.json','kit-coverage-v1.json','questions-v2.json') {

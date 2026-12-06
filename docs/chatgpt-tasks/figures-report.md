@@ -37,7 +37,7 @@ $out = 'tools/figures/out'
 $jar = "$out/pdfbox-app-3.0.7.jar"
 $classes = "$out/classes"
 $cp = "$classes;$jar"
-$kit = 'C:/Users/owner/StudioProjects/Bastion/tools/kit/docs'
+$kit = "$HOME/StudioProjects/Bastion/tools/kit/docs"
 & "$jdk/javac.exe" -Xlint:all -encoding UTF-8 -cp $jar -d $classes tools/figures/Figures.java tools/figures/FiguresTest.java
 & "$jdk/java.exe" '-Djava.awt.headless=true' "-Dpdfbox.fontcache=$out" -cp $cp FiguresTest "$out/final-layout-test"
 & "$jdk/java.exe" '-Djava.awt.headless=true' "-Dpdfbox.fontcache=$out" -Xmx2g -cp $cp Figures $kit "$out/handoff" $python tools/figures/render-page.py

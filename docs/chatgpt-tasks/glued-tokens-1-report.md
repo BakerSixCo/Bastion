@@ -39,7 +39,7 @@ The U+FFFD row is limited to letter-bounded runs and includes 2,413 hidden fragm
 ## Reproduce
 
 ```powershell
-$kit = 'C:\Users\owner\StudioProjects\Bastion\tools\kit'
+$kit = "$HOME\StudioProjects\Bastion\tools\kit"
 $out = Join-Path $env:TEMP bastion-glued-tokens-audit
 python -B tools/pdftext/glued_tokens.py --kit $kit --output $out
 python -B tools/pdftext/glue_vectors.py

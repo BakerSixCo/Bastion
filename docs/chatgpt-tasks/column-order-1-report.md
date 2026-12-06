@@ -74,8 +74,8 @@ The baseline is the shared PdfBox-Android 2.0.27.0 cache from `pdftext-parity-1`
 The estimator looks for a three-space gutter across at least four rows of prose-sized fragments with a shared right-column start (within two character cells). A candidate same-column continuation needs at least four words and 16 characters on both physical rows, with a continuation-like line ending and lowercase start. It counts an interruption when a unique four-word anchor from the opposite column occurs between unique anchors from the two same-column rows. A page needs two such interruptions to flag. Reversed joins are recorded separately. Short lines, uppercase starts, duplicate text, and layouts without a stable gutter can escape detection. Panels and tables can mimic prose margins. A zero indicates no flags under this measurement. Share uses all physical pages. The separate scored columns show coverage. Xpdf emitted one surplus final text record for Army ATP 3-50.21, and the measurement uses the 228 physical PdfBox pages there.
 
 ```powershell
-$kit = 'C:\Users\owner\StudioProjects\Bastion\tools\kit'
-$sdk = 'C:\Users\owner\AppData\Local\Android\Sdk\platforms\android-35\android.jar'
+$kit = "$HOME\StudioProjects\Bastion\tools\kit"
+$sdk = "$HOME\AppData\Local\Android\Sdk\platforms\android-35\android.jar"
 $xpdf = 'C:\Program Files\Git\ucrt64\bin\pdftotext.exe'
 $stream = Join-Path $env:TEMP bastion-column-order-stream
 $layouts = Join-Path $env:TEMP Bastion-LaneC-column-layout-1

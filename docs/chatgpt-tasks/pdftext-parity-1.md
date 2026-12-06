@@ -1,6 +1,6 @@
 # Task pdftext-parity-1: extract the kit exactly as the phone does, and audit the gaps (branch `chatgpt/pdftext-parity-1`)
 
-**Lane C (PC-light), Session 3, worktree `C:\Users\owner\StudioProjects\Bastion-chatgpt3`. Never run Gradle, `adb`
+**Lane C (PC-light), Session 3, worktree `$HOME\StudioProjects\Bastion-chatgpt3`. Never run Gradle, `adb`
 or the emulator.** One JVM at a time, with a capped heap (`-Xmx1g`): the PC has about 0.5 GB of RAM to spare.
 
 ```powershell
@@ -32,7 +32,7 @@ emergency care cannot be found. We need to know whether the phone is affected.
    `apk-pdfbox-audit-1`: `find_aar`, `find_android_jar`, `stage_library`, `javac`/`java` without Gradle) to run the
    pinned PdfBox-Android classes. Extract each PDF the way `LibraryStore.kt:144-147` does (same `PDFTextStripper`
    settings), one text per page in page order, then apply `DocExtract.normalizePdf` (port it to Python, citing
-   `DocExtract.kt:133-150`, or call it). Write `C:\Users\owner\StudioProjects\Bastion\tools\kit\.textcache-pdfbox\<file>.txt`
+   `DocExtract.kt:133-150`, or call it). Write `$HOME\StudioProjects\Bastion\tools\kit\.textcache-pdfbox\<file>.txt`
    with pages separated by `\f`. Same layout as `.textcache`, so the other sessions can switch to it. The folder is
    git-ignored by `tools/kit/.gitignore`. Markdown and text kit files need no extraction; note them as identical.
 2. **Audit, per document:** U+FFFD count (PC cache vs PdfBox), words glued by non-ASCII separators (a run of letters

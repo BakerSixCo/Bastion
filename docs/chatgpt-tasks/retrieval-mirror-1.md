@@ -1,7 +1,7 @@
 # Task retrieval-mirror-1: a PC mirror of BASTION's search, validated against the device (branch `chatgpt/retrieval-mirror-1`)
 
 **Lane B (PC-light). Python only: never run Gradle, `adb` or the emulator in this lane.** Worktree
-`C:\Users\owner\StudioProjects\Bastion-chatgpt2`. Start from Claude's branch:
+`$HOME\StudioProjects\Bastion-chatgpt2`. Start from Claude's branch:
 
 ```powershell
 git fetch origin
@@ -34,12 +34,12 @@ seconds, so only the promising ones go to the emulator. The mirror is a **pre-sc
 | `ai/SourceTier.kt` tiers (:24–30) and `SourcePolicy.preferTruth` (:61–108) | which tier is used, and when REFERENCE is allowed |
 
 Python's standard `sqlite3` has FTS4 and `matchinfo`; use it as is. For ZIMs use `libzim` (`Searcher`) from
-`C:\Users\owner\StudioProjects\Bastion\tools\.venv-npu\Scripts\python.exe` (already installed). Document any place
+`$HOME\StudioProjects\Bastion\tools\.venv-npu\Scripts\python.exe` (already installed). Document any place
 libzim's search cannot match libkiwix exactly.
 
-**Inputs (read in place, never copy into git):** kit text from `C:\Users\owner\StudioProjects\Bastion\tools\kit\.textcache\*.txt`
+**Inputs (read in place, never copy into git):** kit text from `$HOME\StudioProjects\Bastion\tools\kit\.textcache\*.txt`
 (PDF pages split on `\f`). The device extracts with PdfBox, the cache came from a PC extractor, so measure where
-they differ. ZIMs from `C:\Users\owner\StudioProjects\Bastion\tools\kit\*.zim`. Mirror the emulator's current set:
+they differ. ZIMs from `$HOME\StudioProjects\Bastion\tools\kit\*.zim`. Mirror the emulator's current set:
 WikiMed, `wwwnc.cdc.gov`, `nhs.uk_en_medicines`, `irp.fas.org`.
 
 ## Do

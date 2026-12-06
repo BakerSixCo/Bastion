@@ -42,10 +42,10 @@ The 2,195 available text units produced 41 quantity and first-aid readings and 1
 ## Reproduction and validation
 
 ```powershell
-$kit = 'C:/Users/owner/StudioProjects/Bastion/tools/kit'
-$laneE = 'C:/Users/owner/StudioProjects/Bastion-chatgpt5/tools/kit/incoming/2026-11-28'
-$claude = 'C:/Users/owner/StudioProjects/Bastion/tools/kit/incoming/2026-11-28'
-$python = 'C:/Users/owner/StudioProjects/Bastion/tools/.venv-npu/Scripts/python.exe'
+$kit = "$HOME/StudioProjects/Bastion/tools/kit"
+$laneE = "$HOME/StudioProjects/Bastion-chatgpt5/tools/kit/incoming/2026-11-28"
+$claude = "$HOME/StudioProjects/Bastion/tools/kit/incoming/2026-11-28"
+$python = "$HOME/StudioProjects/Bastion/tools/.venv-npu/Scripts/python.exe"
 & $python -B tools/safety-audit/staged_sweep.py $kit $laneE $claude --lane-e-batches kit-13 kit-14 kit-15 kit-16 kit-17 kit-18 kit-19 kit-21
 $env:BASTION_AUDIT_KIT = $kit
 & $python -IB -m unittest discover -s tools/safety-audit

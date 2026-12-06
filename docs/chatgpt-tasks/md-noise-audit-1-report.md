@@ -25,7 +25,7 @@ ASCII pipes, heading marks, and emphasis marks serve as token boundaries in host
 Nine host tests passed. The complete kit scan and targeted before/after FTS4 queries were run locally. App compilation, launch, device retrieval, and ranking changes are untested.
 
 ```powershell
-$kit = 'C:\Users\owner\StudioProjects\Bastion\tools\kit'
+$kit = "$HOME\StudioProjects\Bastion\tools\kit"
 $out = Join-Path $env:TEMP bastion-md-noise-audit
 python -B tools/pdftext/md_noise.py --kit $kit --output $out
 python -B -m unittest discover -s tools/pdftext -p 'test_md*.py' -v

@@ -49,8 +49,8 @@ The reviewed output returns four sampled decisions to unresolved. These involved
 ## Reproduction and testing
 
 ```powershell
-$kit = 'C:/Users/owner/StudioProjects/Bastion/tools/kit'
-$python = 'C:/Users/owner/StudioProjects/Bastion/tools/.venv-npu/Scripts/python.exe'
+$kit = "$HOME/StudioProjects/Bastion/tools/kit"
+$python = "$HOME/StudioProjects/Bastion/tools/.venv-npu/Scripts/python.exe"
 & $python -B tools/safety-audit/historic.py $kit | Set-Content -Encoding ascii historic-baseline.json
 & $python -B tools/safety-audit/historic_followup.py $kit historic-baseline.json --evidence historic-evidence.jsonl --sample historic-review-sample.jsonl
 $env:BASTION_AUDIT_KIT = $kit

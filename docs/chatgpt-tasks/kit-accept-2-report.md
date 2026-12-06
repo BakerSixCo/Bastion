@@ -248,7 +248,7 @@ and in the `.md` files by line. All 29 anchors were found on the stated physical
 
 ## Verification
 
-- **Tested on PC.** `python -I tools/kit/kit.py verify C:/Users/owner/StudioProjects/Bastion/tools/kit/docs` printed
+- **Tested on PC.** `python -I tools/kit/kit.py verify $HOME/StudioProjects/Bastion/tools/kit/docs` printed
   "0 missing, 301 verified, 0 mismatched, 0 unknown, 0 unverified, 0 unreadable" and exited 0. Before this task it
   reported 267 verified.
 - **Tested on PC.** `python -I tools/kit/test_kit.py -v` ran 7 tests, all OK, including the schema check and

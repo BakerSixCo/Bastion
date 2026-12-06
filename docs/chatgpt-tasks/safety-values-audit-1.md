@@ -1,6 +1,6 @@
 # Task safety-values-audit-1: every life-safety number in the kit, and where sources disagree (branch `chatgpt/safety-values-audit-1`)
 
-**Lane D (PC-light), Session 4, worktree `C:\Users\owner\StudioProjects\Bastion-chatgpt4`. Python only: never run
+**Lane D (PC-light), Session 4, worktree `$HOME\StudioProjects\Bastion-chatgpt4`. Python only: never run
 Gradle, `adb` or the emulator.**
 
 ```powershell
@@ -23,7 +23,7 @@ been found by hand so far:
 2. Activated charcoal: `Army-ATP-3-50.21-Survival-2018.pdf` gives about **1 gram**, while
    `Army-ATP-4-02.85-Chemical-Casualties-2016.pdf` gives **30–100 grams** (adult 25–100 g is standard).
 
-The NPU conflict scan (`C:\Users\owner\StudioProjects\Bastion\tools\npu\out\conflicts.md`) produced about 42 flags,
+The NPU conflict scan (`$HOME\StudioProjects\Bastion\tools\npu\out\conflicts.md`) produced about 42 flags,
 which Claude judged ~95% false positives; it found the charcoal case and missed most of the signal. This task does it
 systematically, code-first.
 
@@ -45,7 +45,7 @@ systematically, code-first.
    - radiation: shelter-in-place duration after a nuclear detonation
    - acetaminophen and ibuprofen maximum daily adult dose
 2. **Extract, code-first,** over every kit document. Include owner-gated and `historic` documents, because they are
-   on the phone and can be cited; mark them. Text: `C:\Users\owner\StudioProjects\Bastion\tools\kit\.textcache\*.txt`
+   on the phone and can be cited; mark them. Text: `$HOME\StudioProjects\Bastion\tools\kit\.textcache\*.txt`
    (PDF pages split on `\f`). If Session 3 has populated `.textcache-pdfbox\`, prefer it, since it matches the
    phone. Find candidate sentences per quantity, **keep only verbatim sentences** (substring-checked against the page),
    parse numbers and units, and normalize units (°F/°C, mL/oz/drops, g/mg). Record the population and conditions

@@ -98,9 +98,9 @@ At `data/LibraryStore.kt:446–449`, for an overflowing FTS window reserve up to
 The committed tools accept the available export in read-only mode. Use an empty historic filename list and the 116 saved Kit and tuning observation rows. The observation records join by corpus filename and case ID and retain the device verdict and top-three source filenames. The four capture files and their hashes are listed above. Case anchors came from the allowed tuning inputs. The combined gate reuses the same four native ZIMs across variants for each question.
 
 ```powershell
-$py = 'C:/Users/owner/StudioProjects/Bastion/tools/.venv-npu/Scripts/python.exe'
-$kit = 'C:/Users/owner/StudioProjects/Bastion/tools/kit'
-$db = 'C:/Users/owner/StudioProjects/Bastion-chatgpt/tools/kit/out/device-db/bastion.db'
+$py = "$HOME/StudioProjects/Bastion/tools/.venv-npu/Scripts/python.exe"
+$kit = "$HOME/StudioProjects/Bastion/tools/kit"
+$db = "$HOME/StudioProjects/Bastion-chatgpt/tools/kit/out/device-db/bastion.db"
 $out = 'tools/retrieval-mirror/out'
 & $py -I -B -m unittest discover -s tools/retrieval-mirror
 & $py -B tools/retrieval-mirror/cap_miss_audit.py $db --kit $kit --eval-dir "$out/evals" --observations "$out/cap-device-observations.json" --historic-list "$out/empty-historic.json" --output "$out/cap-miss-audit.json"

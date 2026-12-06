@@ -35,7 +35,7 @@ Code-reviewed `LibraryStore.kt:295–315,346–365,374–376,651–652` and `Doc
 Six Python tests and the complete 145-file scan passed. The pinned historical-scan run compiled with `javac -J-Xmx1g` and executed with `java -Xmx1g`. The current kit counts independently match the host extraction gate results from `pdftext-parity-1`. App compilation, launch, on-device imports, and reference retrieval remain untested.
 
 ```powershell
-$kit = 'C:\Users\owner\StudioProjects\Bastion\tools\kit'
+$kit = "$HOME\StudioProjects\Bastion\tools\kit"
 $out = Join-Path $env:TEMP bastion-import-reject-audit
 python -B tools/pdftext/import_audit.py --kit $kit --output $out
 python -B -m unittest discover -s tools/pdftext -p test_import_audit.py -v

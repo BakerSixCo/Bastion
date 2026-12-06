@@ -5,7 +5,7 @@ front pages, which are given to you as text extracts. Code checks every quote yo
 
 ## Input
 
-`tools/library/out/register/batchNN-partJ.txt` (paths relative to `C:/Users/owner/StudioProjects/Bastion`). Each
+`tools/library/out/register/batchNN-partJ.txt` (paths relative to `$HOME/StudioProjects/Bastion`). Each
 document starts with a line like this:
 
 `=== DOC <n> | sha <12 hex> | file: <name> | catalog: title …, issuer …, pub …, edition … | pages read: <k>`

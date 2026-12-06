@@ -54,8 +54,8 @@ The program ran the corpus scan including owner-gated and historic files, and pa
 ## Reproduction and validation
 
 ```powershell
-$kit = 'C:/Users/owner/StudioProjects/Bastion/tools/kit'
-$python = 'C:/Users/owner/StudioProjects/Bastion/tools/.venv-npu/Scripts/python.exe'
+$kit = "$HOME/StudioProjects/Bastion/tools/kit"
+$python = "$HOME/StudioProjects/Bastion/tools/.venv-npu/Scripts/python.exe"
 $env:BASTION_AUDIT_KIT = $kit
 & $python -IB -m unittest discover -s tools/safety-audit -v
 & $python -B tools/safety-audit/dosing_followup.py $kit --evidence dosing-evidence.jsonl

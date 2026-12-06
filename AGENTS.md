@@ -10,13 +10,13 @@ they apply to you in full** — read it first; this file only adds how you work 
 
   | Lane | Folder | Runs |
   |---|---|---|
-  | A | `C:\Users\owner\StudioProjects\Bastion-chatgpt` | Gradle, `adb`, the emulator (the only lane that may). Emulator only, never the S24+; `adb install -r` + `am instrument`, never `connectedAndroidTest`; never wipe the emulator or clear app data. |
-  | B | `C:\Users\owner\StudioProjects\Bastion-chatgpt2` | Python only. |
-  | C | `C:\Users\owner\StudioProjects\Bastion-chatgpt3` | Python only, light on the CPU; never start a Docling conversion. |
-  | D | `C:\Users\owner\StudioProjects\Bastion-chatgpt4` | Python only; read-only on cards, flows, the kit and the manifest; round three stays sealed. |
-  | E | `C:\Users\owner\StudioProjects\Bastion-chatgpt5` | Retired. |
+  | A | `$HOME\StudioProjects\Bastion-chatgpt` | Gradle, `adb`, the emulator (the only lane that may). Emulator only, never the S24+; `adb install -r` + `am instrument`, never `connectedAndroidTest`; never wipe the emulator or clear app data. |
+  | B | `$HOME\StudioProjects\Bastion-chatgpt2` | Python only. |
+  | C | `$HOME\StudioProjects\Bastion-chatgpt3` | Python only, light on the CPU; never start a Docling conversion. |
+  | D | `$HOME\StudioProjects\Bastion-chatgpt4` | Python only; read-only on cards, flows, the kit and the manifest; round three stays sealed. |
+  | E | `$HOME\StudioProjects\Bastion-chatgpt5` | Retired. |
 - **Never** edit, build in, or run git commands that change anything in Claude's checkout
-  `C:\Users\owner\StudioProjects\Bastion`. You may **read** it (for example the kit PDFs in
+  `$HOME\StudioProjects\Bastion`. You may **read** it (for example the kit PDFs in
   `tools\kit\docs`, which are not in git).
 - Commit to your branch as often as you like. **Do not push, merge, or delete any branch** (rebase only your own
   task branch, and only when its task says so), and do not change git settings. Claude reviews your branch and the owner decides what merges.
@@ -59,7 +59,7 @@ Your tasks are files: `docs/chatgpt-tasks/tasks/<id>.md`, one per task (status, 
 in `docs/chatgpt-tasks/BOARD.md`. Only these files give you work; `QUEUE.md` and the `lane-X-queue.md` files are
 history.
 
-1. **Check in:** `python -I C:/Users/owner/StudioProjects/Bastion/tools/chatgpt/checkin.py` from your folder. Quote
+1. **Check in:** `python -I $HOME/StudioProjects/Bastion/tools/chatgpt/checkin.py` from your folder. Quote
    its ACK line. It prints the Now note (priority and budget), your tasks in order with their progress, and **NEXT**.
 2. **Do NEXT:** `git fetch origin`; read the spec with the `git show` command it prints; make or switch to its
    branch (a new branch starts from `origin/claude/hello-e9r4rq` unless the task names a `base`); run
@@ -70,7 +70,7 @@ history.
 4. **Never edit the task files or the board.** If a task is wrong, blocked or needs something missing, say so in its
    report and go to the next one.
 5. **Nothing left:** when NEXT says none, run
-   `python -I C:/Users/owner/StudioProjects/Bastion/tools/chatgpt/idle_wait.py` and repeat it while it says STILL
+   `python -I $HOME/StudioProjects/Bastion/tools/chatgpt/idle_wait.py` and repeat it while it says STILL
    IDLE; when it says NEW WORK, go to step 1. One task at a time; one emulator task at a time.
 
 ## When you finish

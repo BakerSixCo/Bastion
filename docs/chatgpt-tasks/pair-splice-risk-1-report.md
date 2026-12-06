@@ -30,7 +30,7 @@ The screen checks flagged pages from the column audit, uses the Xpdf gutter to a
 Host execution screened 640 flagged pages and yielded two narrow candidates, an Army field-sanitation concentration on p52 and a WHO/ICRC clinical-assessment duration on p232. These automated leads share broad source topics across their columns. The screen by itself cannot assign ownership or establish a clinically incorrect pairing. Three focused tests passed, including a test that rejects a broken fraction's isolated denominator.
 
 ```powershell
-$kit = 'C:\Users\owner\StudioProjects\Bastion\tools\kit'
+$kit = "$HOME\StudioProjects\Bastion\tools\kit"
 $pages = Join-Path $env:TEMP 'bastion-column-order-audit\column-order-pages.tsv'
 $layout = Join-Path $env:TEMP Bastion-LaneC-column-layout-1
 $stream = Join-Path $env:TEMP bastion-column-order-stream

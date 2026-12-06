@@ -9,7 +9,7 @@ confirms the best one or two instead of all of them. **Never look at or tune on 
 
 1. **Candidate cap** (from `retrieval-mirror-2`): raise or remove the 5,000 limit, or pre-rank candidates.
 2. **U+FFFD as a space** in `normalizePdf` (Lane A's `normalize-fix-1`): confirm the gain and look for side effects.
-3. **GPU page notes as an extra indexed field**: `C:\Users\owner\StudioProjects\Bastion\tools\gpu\out\page-notes.jsonl`
+3. **GPU page notes as an extra indexed field**: `$HOME\StudioProjects\Bastion\tools\gpu\out\page-notes.jsonl`
    (a one-line summary and 5–15 key terms per kit page, written by Gemma, a search aid only) added to each chunk's FTS
    text from its page. This is the enrichment the harvest plan never closed the loop on.
 4. **Chunk size**: target 500 / 700 (current) / 900.

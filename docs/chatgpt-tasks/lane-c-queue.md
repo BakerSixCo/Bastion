@@ -26,9 +26,9 @@ on every commit. Then `lib-issuer-status-1`.
 
 **Before every task: `git fetch origin` and read this file from origin (`git show origin/claude/hello-e9r4rq:docs/chatgpt-tasks/lane-c-queue.md`). Claude updates it.**
 
-**Check in (owner, 2026-11-28):** run `python -I C:/Users/owner/StudioProjects/Bastion/tools/chatgpt/checkin.py` from your worktree when you start, `--task <id>` when a task starts and `--task <id> --done` when it is committed; quote its ACK line in your reply. Claude verifies the heartbeat.
+**Check in (owner, 2026-11-28):** run `python -I $HOME/StudioProjects/Bastion/tools/chatgpt/checkin.py` from your worktree when you start, `--task <id>` when a task starts and `--task <id> --done` when it is committed; quote its ACK line in your reply. Claude verifies the heartbeat.
 
-**Continuous loop (owner, 2026-11-28): never end your turn idle.** When every task this file gives you is committed (or blocked and reported), run `python -I C:/Users/owner/StudioProjects/Bastion/tools/chatgpt/idle_wait.py` from your worktree (no letter: your worktree folder sets your lane; the main checkout always has the current script). Exit 0 = NEW WORK: re-read this file from origin and start. Exit 3 = STILL IDLE: run it again (that is the hourly check). If your shell kills long commands, use `--minutes 10` and repeat. A blocked task is not idleness: report it, then take the next unblocked task.
+**Continuous loop (owner, 2026-11-28): never end your turn idle.** When every task this file gives you is committed (or blocked and reported), run `python -I $HOME/StudioProjects/Bastion/tools/chatgpt/idle_wait.py` from your worktree (no letter: your worktree folder sets your lane; the main checkout always has the current script). Exit 0 = NEW WORK: re-read this file from origin and start. Exit 3 = STILL IDLE: run it again (that is the hourly check). If your shell kills long commands, use `--minutes 10` and repeat. A blocked task is not idleness: report it, then take the next unblocked task.
 
 **PC-light: one JVM at a time with `-Xmx1g`, plain `javac`/`java`; never Gradle, `adb` or the emulator. No app-code
 changes, no network.** Rules: `AGENTS.md`, `CLAUDE.md`. Stay off card/flow text, `ai/CheckedAnswer.kt` (read only
@@ -198,7 +198,7 @@ levels, a table under the wrong heading, setext headings, headings inside code o
 ## `kit-text-1`: phone-faithful text for the 122 files accepted in `kit-accept-1`
 
 Claude accepted 122 files (Lane E kit-21, kit-8..19; Claude's rifle TC, 27 trapping guides, 2 tactical trims) into
-`C:/Users/owner/StudioProjects/Bastion/tools/kit/docs/` (trimmed copies in `tools/kit/out/`). For each: PdfBox-Android text,
+`$HOME/StudioProjects/Bastion/tools/kit/docs/` (trimmed copies in `tools/kit/out/`). For each: PdfBox-Android text,
 text-layer rejects, glued tokens, splice and PAIR risk on dose/number tables, as in your earlier audits. Worst first.
 
 ## `md-context-fix-1`: a Kotlin-ready fix for lost Markdown context
@@ -229,7 +229,7 @@ all-caps, wrapped).
 
 ## `kit-text-staged-1`: text QA of everything staged since `kit-accept-2`
 
-Every file Lane E staged under `C:/Users/owner/StudioProjects/Bastion-chatgpt5/tools/kit/incoming/2026-11-28/` from `kit-30`
+Every file Lane E staged under `$HOME/StudioProjects/Bastion-chatgpt5/tools/kit/incoming/2026-11-28/` from `kit-30`
 on (kit-30, kit-31, every `gap-sweep-*`), read-only, same checks as `kit-text-sweep`. This is a gate for Claude's next
 kit acceptance, so do it worst first, 20 files per commit.
 
@@ -275,7 +275,7 @@ units split from numbers, stripped negations). 25 articles per commit, until the
 ## `checker-eval-1`: test the purpose-built fact checkers (critical path, moved from Lane B's stage 1)
 
 The owner approved four checkers; they are downloaded and verified in
-`C:/Users/owner/StudioProjects/Bastion/tools/kit/pc-eval/checkers/` (manifest `checkers.json`: pinned commits, SHA256,
+`$HOME/StudioProjects/Bastion/tools/kit/pc-eval/checkers/` (manifest `checkers.json`: pinned commits, SHA256,
 licences): MiniCheck RoBERTa-L, DeBERTa-v3-L, Flan-T5-L and HHEM-2.1-Open (+ the flan-t5-base tokenizer HHEM loads).
 Score each on the 482 claim/evidence pairs of Lane D's `claim-labels-1` exactly as Lane B scored Gemma in
 `grounded-answer-1-report.md` (branch `chatgpt/grounded-answer-1`): defective claims caught, supported claims wrongly
@@ -338,7 +338,7 @@ copies under `tools/knowledge/pipeline/mutants-r2/`. Then run G1 and G5 on them.
 
 ## `docling-eval-1`: cleaner kit text with Docling (and OCR for scans)
 
-Fetched by Claude 11-29 (owner: "everything that will make this work better"; provenance in each folder's `SOURCE.txt`, PC only): `C:/Users/owner/StudioProjects/Bastion/tools/kit/pc-eval/vocab/medlineplus/` (NLM health topics XML with "also called" names), `C:/Users/owner/StudioProjects/Bastion/tools/kit/pc-eval/vocab/rxnorm/` (RxNorm prescribable: brand and generic drug names), `C:/Users/owner/StudioProjects/Bastion/tools/kit/pc-eval/vocab/cdc-ccindex/` (CDC Clear Communication Index), `C:/Users/owner/StudioProjects/Bastion/tools/kit/pc-eval/ffmpeg/` (FFmpeg), `C:/Users/owner/StudioProjects/Bastion/tools/kit/pc-eval/docling/.venv` (IBM Docling + RapidOCR, models in `docling/models`; run with `HF_HUB_OFFLINE=1` and `artifacts_path`), and `symspellpy` + `textstat` in `C:/Users/owner/StudioProjects/Bastion/tools/kit/pc-eval/augment/.venv` (set `NLTK_DATA=C:/Users/owner/StudioProjects/Bastion/tools/kit/pc-eval/augment/nltk_data` for textstat). Claude smoke-tested each: SymSpell fixed tourniqet/hypothermai/rattlesnak/bleding; textstat graded a plain line 0.7 and a jargon line 19.4; FFmpeg mixed noise; Docling converted a CDC form offline in 80 s to clean Markdown with headings and its 3 tables.
+Fetched by Claude 11-29 (owner: "everything that will make this work better"; provenance in each folder's `SOURCE.txt`, PC only): `$HOME/StudioProjects/Bastion/tools/kit/pc-eval/vocab/medlineplus/` (NLM health topics XML with "also called" names), `$HOME/StudioProjects/Bastion/tools/kit/pc-eval/vocab/rxnorm/` (RxNorm prescribable: brand and generic drug names), `$HOME/StudioProjects/Bastion/tools/kit/pc-eval/vocab/cdc-ccindex/` (CDC Clear Communication Index), `$HOME/StudioProjects/Bastion/tools/kit/pc-eval/ffmpeg/` (FFmpeg), `$HOME/StudioProjects/Bastion/tools/kit/pc-eval/docling/.venv` (IBM Docling + RapidOCR, models in `docling/models`; run with `HF_HUB_OFFLINE=1` and `artifacts_path`), and `symspellpy` + `textstat` in `$HOME/StudioProjects/Bastion/tools/kit/pc-eval/augment/.venv` (set `NLTK_DATA=$HOME/StudioProjects/Bastion/tools/kit/pc-eval/augment/nltk_data` for textstat). Claude smoke-tested each: SymSpell fixed tourniqet/hypothermai/rattlesnak/bleding; textstat graded a plain line 0.7 and a jargon line 19.4; FFmpeg mixed noise; Docling converted a CDC form offline in 80 s to clean Markdown with headings and its 3 tables.
 
 On the worst documents from `kit-text-sweep` (glued tokens, column splices, table rows split from their labels,
 reversed word order such as FEMA P-2131, scan-only pages, the held pistol training circular) compare PdfBox-Android

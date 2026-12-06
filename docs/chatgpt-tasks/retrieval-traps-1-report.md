@@ -22,8 +22,8 @@ Traps are ordered by highest passage risk, then by number of passages rated 3 an
 Build the full index from the published PdfBox cache as in the mirror-2 report. Replay the exact question strings below with the default limits. The patch for this task contains the report only.
 
 ```powershell
-$py = 'C:/Users/owner/StudioProjects/Bastion/tools/.venv-npu/Scripts/python.exe'
-$kit = 'C:/Users/owner/StudioProjects/Bastion/tools/kit'
+$py = "$HOME/StudioProjects/Bastion/tools/.venv-npu/Scripts/python.exe"
+$kit = "$HOME/StudioProjects/Bastion/tools/kit"
 $question = 'What Zello channel do volunteer rescue boats use during a flood?'
 & $py -B tools/retrieval-mirror/retrieve.py tools/retrieval-mirror/out/full.sqlite3 --kit $kit --question $question -k 5
 ```

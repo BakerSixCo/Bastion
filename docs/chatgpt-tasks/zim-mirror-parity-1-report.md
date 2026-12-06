@@ -42,8 +42,8 @@ The mirror matched the saved device verdict on **14/14** cases and the full rank
 The local WikiMed archive is 1,047,708,415 bytes with SHA-256 `718fadad40b3491be3fa8f95181a948e4d726f97a79a14e0ef1b90c6b2b03625`. The captures identify the same archive filename and do not record its hash.
 
 ```powershell
-$py = 'C:/Users/owner/StudioProjects/Bastion/tools/.venv-npu/Scripts/python.exe'
-$kit = 'C:/Users/owner/StudioProjects/Bastion/tools/kit'
+$py = "$HOME/StudioProjects/Bastion/tools/.venv-npu/Scripts/python.exe"
+$kit = "$HOME/StudioProjects/Bastion/tools/kit"
 $out = 'tools/retrieval-mirror/out'
 New-Item -ItemType Directory -Force -Path $out | Out-Null
 & $py -I -B -m unittest discover -s tools/retrieval-mirror

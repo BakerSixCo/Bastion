@@ -45,7 +45,7 @@ Source scope and baseline evidence are in `docs/library-plan.md` (navigation, em
 ## Reproduce
 
 ```powershell
-$sdk = 'C:\Users\owner\AppData\Local\Android\Sdk\platforms\android-35\android.jar'
+$sdk = "$HOME\AppData\Local\Android\Sdk\platforms\android-35\android.jar"
 $out = Join-Path $env:TEMP bastion-big-pdf-import
 python -B tools/pdftext/test_extract.py --android-jar $sdk
 python -B tools/pdftext/extract.py --android-jar $sdk --output (Join-Path $out cache) --timings (Join-Path $out timings)

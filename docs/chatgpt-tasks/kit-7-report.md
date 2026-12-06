@@ -224,7 +224,7 @@ dropping PDF 38–43 (printed 38–43) loses no clinical content. That option is
 
 ## Verification
 
-- **Tested on PC.** `python -I tools/kit/kit.py verify C:/Users/owner/StudioProjects/Bastion/tools/kit/docs` printed
+- **Tested on PC.** `python -I tools/kit/kit.py verify $HOME/StudioProjects/Bastion/tools/kit/docs` printed
   "0 missing, 145 verified, 0 mismatched, 0 unknown, 0 unverified, 0 unreadable" and exited 0. Before the change it
   reported 137 verified and 8 unknown.
 - **Tested on PC.** `python -I tools/kit/test_kit.py -v` ran 7 tests, all OK. These include the schema check and the

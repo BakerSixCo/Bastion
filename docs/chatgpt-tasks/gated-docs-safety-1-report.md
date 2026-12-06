@@ -53,7 +53,7 @@ Run the reportable comparator with Python from this worktree.
 
 ```powershell
 python -B -m unittest discover -s tools/safety-audit -p test_gated_compare.py -v
-python -B tools/safety-audit/gated_compare.py 'C:\Users\owner\StudioProjects\Bastion\tools\kit'
+python -B tools/safety-audit/gated_compare.py "$HOME\StudioProjects\Bastion\tools\kit"
 ```
 
 ## Verbatim excerpts

@@ -82,8 +82,8 @@ Line numbers refer to `ad2af2e` under `android/app/src/main/java/com/bastion/ter
 Run from the project root with the installed kit venv. Use copies of the two approved eval inputs with the hashes above in the eval directory.
 
 ```powershell
-$kit = 'C:/Users/owner/StudioProjects/Bastion/tools/kit'
-$python = 'C:/Users/owner/StudioProjects/Bastion/tools/.venv-npu/Scripts/python.exe'
+$kit = "$HOME/StudioProjects/Bastion/tools/kit"
+$python = "$HOME/StudioProjects/Bastion/tools/.venv-npu/Scripts/python.exe"
 $out = Join-Path $env:TEMP 'bastion-md-noise-study'
 New-Item -ItemType Directory -Force -Path $out | Out-Null
 $common = @('--kit',$kit,'--text-cache',"$kit/.textcache-pdfbox",'--replace-replacement-chars','--markdown-headings')

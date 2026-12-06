@@ -4,7 +4,7 @@
 
 ## Scope
 
-**Tested on PC.** The baseline uses the established device-faithful mirror and its in-place position-sorted `.textcache-pdfbox` cache. The comparison substitutes only the five Lane C `tools/pdftext/override.json` members from `C:/Users/owner/AppData/Local/Temp/bastion-column-order-stream`. Those are existing PdfBox-Android 2.0.27.0 extracts. Both indexes preserve the usual U+FFFD cleanup, document-level normalization, source-byte import order, and 700/1,000 UTF-16 chunk sizes. The rebuild keeps Normalize2, Markdown experiments, page notes, and rare-term reservation off.
+**Tested on PC.** The baseline uses the established device-faithful mirror and its in-place position-sorted `.textcache-pdfbox` cache. The comparison substitutes only the five Lane C `tools/pdftext/override.json` members from `$HOME/AppData/Local/Temp/bastion-column-order-stream`. Those are existing PdfBox-Android 2.0.27.0 extracts. Both indexes preserve the usual U+FFFD cleanup, document-level normalization, source-byte import order, and 700/1,000 UTF-16 chunk sizes. The rebuild keeps Normalize2, Markdown experiments, page notes, and rare-term reservation off.
 
 Both arms use the ordinary 20,000 body-OR cap and five-passage retrieval, the same four lean-kit ZIMs, and the 14 historic filenames from `11797b4517821d3a0d5ebd0ee171007a3ca213fc`. Kit-3 and tuning use that revision's exact filename and normalized phrase. This is a controlled host-kit comparison with 143 documents, including the standalone kit PDFs and direct text. It replays live ZIM articles separately. Imported bundle PDF chunks are outside the host rebuild.
 

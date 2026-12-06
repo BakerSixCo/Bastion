@@ -11,7 +11,7 @@ and PNGs under the ignored output directory.
 `bf70b90aca964bda6f1438d7b87d6f99cfaa9912ba6fcebc0541d9d90ee5ef54`
 
 ```powershell
-$kit = 'C:/Users/owner/StudioProjects/Bastion/tools/kit/docs'
+$kit = "$HOME/StudioProjects/Bastion/tools/kit/docs"
 $out = 'tools/figures/out'
 $jar = "$out/pdfbox-app-3.0.7.jar"
 $classes = "$out/classes"

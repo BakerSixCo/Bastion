@@ -75,7 +75,7 @@ Install the debug app and test APK on the prepared emulator via
 imported model. From the worktree root:
 
 ```powershell
-$adb = 'C:/Users/owner/AppData/Local/Android/Sdk/platform-tools/adb.exe'
+$adb = "$HOME/AppData/Local/Android/Sdk/platform-tools/adb.exe"
 $cards = Get-ChildItem -LiteralPath tools/knowledge/cards -Filter *.json |
     Sort-Object Name | ForEach-Object { Get-Content -LiteralPath $_.FullName -Encoding UTF8 -Raw }
 $staged = Join-Path $PWD 'android/app/build/bastion-radio-cards.json'
@@ -152,7 +152,7 @@ matched the worktree, so the runs reused the existing copies. Both evaluation
 methods passed in 49.8 seconds total and logged zero model requests.
 
 ```powershell
-$adb = 'C:/Users/owner/AppData/Local/Android/Sdk/platform-tools/adb.exe'
+$adb = "$HOME/AppData/Local/Android/Sdk/platform-tools/adb.exe"
 $serial = 'emulator-5554'
 $runner = 'com.bastion.terminal.test/androidx.test.runner.AndroidJUnitRunner'
 & $adb -s $serial install -r --streaming android/app/build/outputs/apk/debug/app-x86_64-debug.apk

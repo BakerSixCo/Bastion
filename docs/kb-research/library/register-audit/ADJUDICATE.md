@@ -7,7 +7,7 @@ document's own pages support.
 
 ## Input and output
 
-- **Input:** `tools/library/out/register/adjKK.txt` (paths relative to `C:/Users/owner/StudioProjects/Bastion`).
+- **Input:** `tools/library/out/register/adjKK.txt` (paths relative to `$HOME/StudioProjects/Bastion`).
   Each item contains:
   - `##### DOC n`;
   - the document's extract (`[pN]` is the start of file page N; `[pN …]` is a later passage from page N);

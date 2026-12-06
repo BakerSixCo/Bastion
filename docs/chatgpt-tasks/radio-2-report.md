@@ -66,7 +66,7 @@ wrote the rebuilt JSON into the worktree's ignored build output.
 $radioPerl = 'C:/Program Files/Git/usr/bin/perl.exe'
 $env:PATH = 'C:\Program Files\Git\ucrt64\bin;C:\Program Files\Git\usr\bin;' + $env:PATH
 & $radioPerl tools/knowledge/radio-test-fixtures/run.pl
-$env:KIT_DOCS = 'C:/Users/owner/StudioProjects/Bastion/tools/kit/docs'
+$env:KIT_DOCS = "$HOME/StudioProjects/Bastion/tools/kit/docs"
 $env:KNOWLEDGE_OUT = 'android/app/build/outputs/radio-2-verified-cards.json'
 & $radioPerl tools/knowledge/build.pl
 ```
@@ -78,7 +78,7 @@ model. Install with `:app:installDebug :app:installDebugAndroidTest`.
 From the worktree root, stage the test-only data and run the class directly:
 
 ```powershell
-$adb = 'C:/Users/owner/AppData/Local/Android/Sdk/platform-tools/adb.exe'
+$adb = "$HOME/AppData/Local/Android/Sdk/platform-tools/adb.exe"
 $cards = Get-ChildItem -LiteralPath tools/knowledge/cards -Filter *.json |
     Sort-Object Name | ForEach-Object { Get-Content -LiteralPath $_.FullName -Encoding UTF8 -Raw }
 $staged = Join-Path $PWD 'android/app/build/bastion-radio-cards.json'

@@ -56,7 +56,7 @@ directory. The app asset was left untouched.
 $radioPerl = 'C:/Program Files/Git/usr/bin/perl.exe'
 $env:PATH = 'C:\Program Files\Git\ucrt64\bin;C:\Program Files\Git\usr\bin;' + $env:PATH
 & $radioPerl tools/knowledge/radio-test-fixtures/run.pl
-$env:KIT_DOCS = 'C:/Users/owner/StudioProjects/Bastion/tools/kit/docs'
+$env:KIT_DOCS = "$HOME/StudioProjects/Bastion/tools/kit/docs"
 $env:KNOWLEDGE_OUT = 'android/app/build/outputs/radio-verified-cards.json'
 & $radioPerl tools/knowledge/build.pl
 ```

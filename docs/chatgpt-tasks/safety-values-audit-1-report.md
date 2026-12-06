@@ -266,7 +266,7 @@ The branch starts at local tracking commit 2ffacc1. The session’s no-network r
 Run from the Session 4 worktree.
 
 ```powershell
-$env:BASTION_AUDIT_KIT = 'C:\Users\owner\StudioProjects\Bastion\tools\kit'
+$env:BASTION_AUDIT_KIT = "$HOME\StudioProjects\Bastion\tools\kit"
 python -B -m unittest discover -s tools/safety-audit -v
 python -B tools/safety-audit/audit.py $env:BASTION_AUDIT_KIT
 ```

@@ -17,7 +17,7 @@ titles) but missed the ≥ 90% kit parity bar. Two causes are now addressable:
 
 1. **Text.** You read the old PC cache: 33 PDFs were missing, and it differs from the phone's text (Session 3
    measured 75–92% similarity on many documents). Session 3 has now written **phone-faithful text for all 118 kit
-   PDFs** to `C:\Users\owner\StudioProjects\Bastion\tools\kit\.textcache-pdfbox\` (PdfBox-Android on the host, same
+   PDFs** to `$HOME\StudioProjects\Bastion\tools\kit\.textcache-pdfbox\` (PdfBox-Android on the host, same
    settings as `LibraryStore.kt:147-151`, one `\f` per physical page). Use it via your `--text-cache` option.
 2. **The candidate cap.** `LibraryStore.retrieve` fetches `… WHERE chunk_fts MATCH ? LIMIT 5000` with **no ordering**
    (`data/LibraryStore.kt:446-449`, `MAX_CANDIDATES` `:659`), so BM25 only ever scores the first 5,000 matching
@@ -27,7 +27,7 @@ titles) but missed the ≥ 90% kit parity bar. Two causes are now addressable:
 ## Do
 
 1. Rebuild the index from `.textcache-pdfbox` and re-run parity against the device capture
-   (`C:\Users\owner\StudioProjects\Bastion-chatgpt\android\build\kit-3-measure\combined-logcat.txt`, and Lane A's
+   (`$HOME\StudioProjects\Bastion-chatgpt\android\build\kit-3-measure\combined-logcat.txt`, and Lane A's
    `kit-3-measure-report.md` when it is committed). Reproduce the device's import order as closely as the receipts
    allow. Report top-3 agreement and classify every divergence as before.
 2. **Cap study, as evidence for Claude's decision:** over `kit-questions.json`, `tools/model-eval/kit-coverage-v1.json`

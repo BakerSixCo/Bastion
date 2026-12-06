@@ -26,9 +26,9 @@ Python libzim 4.1.0 exposes ordered full-text hits without the match percentage 
 Tested on Windows using Python 3.12.10, SQLite 3.49.1, and libzim 4.1.0. Run from the Session 2 repository root.
 
 ```powershell
-$py = 'C:/Users/owner/StudioProjects/Bastion/tools/.venv-npu/Scripts/python.exe'
-$kit = 'C:/Users/owner/StudioProjects/Bastion/tools/kit'
-$deviceLog = 'C:/Users/owner/StudioProjects/Bastion-chatgpt/android/build/kit-3-measure/combined-logcat.txt'
+$py = "$HOME/StudioProjects/Bastion/tools/.venv-npu/Scripts/python.exe"
+$kit = "$HOME/StudioProjects/Bastion/tools/kit"
+$deviceLog = "$HOME/StudioProjects/Bastion-chatgpt/android/build/kit-3-measure/combined-logcat.txt"
 $out = 'tools/retrieval-mirror/out'
 New-Item -ItemType Directory -Path $out -Force | Out-Null
 & $py -I -B -m unittest discover -s tools/retrieval-mirror -v

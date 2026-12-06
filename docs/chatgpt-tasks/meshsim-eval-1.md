@@ -1,6 +1,6 @@
 # Task meshsim-eval-1: does a radio card answer survive a real multi-hop mesh? (branch `chatgpt/meshsim-eval-1`)
 
-**Lane E (PC-light), Session 5, worktree `C:\Users\owner\StudioProjects\Bastion-chatgpt5`. Python only: never run
+**Lane E (PC-light), Session 5, worktree `$HOME\StudioProjects\Bastion-chatgpt5`. Python only: never run
 Gradle, `adb` or the emulator.** **Download approved by the owner 2026-11-28 ("Yes"):** the Meshtasticator repo and its
 Python requirements, as described in step 1, and nothing else.
 
@@ -24,7 +24,7 @@ is a partial safety instruction. We do not know how often that happens across ho
 ## Do
 
 1. **Setup (owner-approved 2026-11-28):** clone the official Meshtastic project's simulator
-   `https://github.com/meshtastic/Meshtasticator` to `C:\Users\owner\StudioProjects\meshtasticator` (outside the repo).
+   `https://github.com/meshtastic/Meshtasticator` to `$HOME\StudioProjects\meshtasticator` (outside the repo).
    Install its Python requirements into a venv beside it. Record the commit hash you used. Use its **discrete-event
    simulator** (no real firmware, no radio).
 2. **Model the responder exactly:** one asker, one BASTION node, the answer as N parts (N = 1–4) of 200 bytes, 4 s apart.

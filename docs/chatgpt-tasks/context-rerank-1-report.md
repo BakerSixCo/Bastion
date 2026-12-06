@@ -6,7 +6,7 @@ On the fixed pool of up to 30 passages, lexical selection recovered CPR for 14/1
 
 ## Queue handoff
 
-Run from Lane B's branch. Set `$kit` to the main checkout's `tools/kit/pc-eval` and `$out` to a single shared output directory. Set `$pool` to the frozen 258-case candidate pool at `C:/Users/owner/.codex/visualizations/2026/11/28/01a223f1-7a97-7ec3-bd55-a82249255d04/rerank-1-candidates.json`. NPU scoring takes one question per checkpoint. GPU grade drafting takes one question-passage pair per checkpoint and records only DRAFT labels. The GPU runner provides the local llama.cpp endpoint and Qwen2.5-14B model alias.
+Run from Lane B's branch. Set `$kit` to the main checkout's `tools/kit/pc-eval` and `$out` to a single shared output directory. Set `$pool` to the frozen 258-case candidate pool at `$HOME/.codex/visualizations/2026/11/28/01a223f1-7a97-7ec3-bd55-a82249255d04/rerank-1-candidates.json`. NPU scoring takes one question per checkpoint. GPU grade drafting takes one question-passage pair per checkpoint and records only DRAFT labels. The GPU runner provides the local llama.cpp endpoint and Qwen2.5-14B model alias.
 
 ```powershell
 # queue: NPU

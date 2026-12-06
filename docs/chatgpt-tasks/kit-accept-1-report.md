@@ -191,7 +191,7 @@ here only.
 ## Trims
 
 Every entry with a trim plan was trimmed with `python -I tools/kit/kit.py trim <id> --kit-dir
-C:/Users/owner/StudioProjects/Bastion/tools/kit/docs --out C:/Users/owner/StudioProjects/Bastion/tools/kit/out`, using
+$HOME/StudioProjects/Bastion/tools/kit/docs --out $HOME/StudioProjects/Bastion/tools/kit/out`, using
 pypdf 7.2.0 and Python 3.12.10. All 7 were then re-run into a fresh scratch folder. Each PDF and its provenance sidecar
 were byte-identical to the delivered copy (**tested on PC**).
 
@@ -339,7 +339,7 @@ emulator, with about 2.4 GB free, should get only a test subset (`kit-device-N`)
 
 ## Verification
 
-- **Tested on PC.** `python -I tools/kit/kit.py verify C:/Users/owner/StudioProjects/Bastion/tools/kit/docs` printed
+- **Tested on PC.** `python -I tools/kit/kit.py verify $HOME/StudioProjects/Bastion/tools/kit/docs` printed
   "0 missing, 267 verified, 0 mismatched, 0 unknown, 0 unverified, 0 unreadable" and exited 0. Before this task it
   reported 145 verified.
 - **Tested on PC.** `python -I tools/kit/test_kit.py -v` ran 7 tests, all OK, including the schema check and
