@@ -27,7 +27,8 @@ out.sort(key=lambda r: r["title"].lower())
 print(len(out), "cards,", (HERE / "cards.json").stat().st_size // 1024, "KB")
 
 SLOT = '<script type="application/json" id="cards-data"></script>'
-page = (HERE / "index.html").read_text(encoding="utf-8")
+# The single file makes no outside request at all (no Google Fonts): it falls back to the system font.
+page = "".join(l for l in (HERE / "index.html").read_text(encoding="utf-8").splitlines(keepends=True) if "fonts.g" not in l)
 assert page.count(SLOT) == 1, "cards-data slot missing from index.html"
 data = json.dumps(out, ensure_ascii=False, separators=(",", ":")).replace("<", chr(92) + "u003c")  # JSON escape for <
 one = HERE / "bastion-card-review.html"
