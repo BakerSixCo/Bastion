@@ -133,3 +133,42 @@ Clinician time sets the release pace: if neither the census nor the sample fits,
 only one: rendering doses and thresholds from structured tables without paraphrasing (Gemini).
 
 **Status:** waiting on the owner's decision. Until then the adopted census rule stands.
+
+## Round 5: the owner's challenge, "no human intervention" (2026-12-06)
+
+The owner said: "I wanted no human intervention. The information I am passing is best effort and makes no assumptions.
+It's better than nothing. Doing nothing could be more catastrophic." Brief: `card-gate-delphi/round5-brief.txt`.
+Claude sealed first (`r5-claude.md`, cc4113a2), then Gemini (`r5-gemini.md`) and GPT (`r5-gpt.md`).
+
+Options in the brief:
+- **A.** A human reviews every card before release.
+- **B.** A baseline of about 300 human-reviewed cards, then automated approval with spot-check sampling; critical
+  cards are always checked by a human.
+- **C.** Cards that pass the gates ship now, labelled "not yet reviewed"; reviews continue in the background.
+- **D.** No humans at all.
+
+| Choice | Who |
+|---|---|
+| A (keep the clinician gate for every AI-condensed medical card) | GPT (keeps its position) |
+| B (baseline census, then automated approval for non-critical cards with sampling; critical always human) | Gemini (changes) |
+| C, quote-only: unreviewed cards may ship only as verbatim official sentences, labelled, with stop rules; dose cards human-first | Claude (changes) |
+| D (no humans at all) | nobody |
+
+| Point | Agree |
+|---|---|
+| The alternative is not "nothing": the phone already shows the official source pages. But dense manuals are hard to use under stress, so a short card has real value | 3/3 |
+| The evidence for cards is mixed. A tourniquet simulation went from 20% to 44% correct with a just-in-time card; a larger trial found no significant gain; a CPR app improved compression quality but delayed the first compression. So test BASTION's cards against its source-page fallback with untrained users | 3/3 (GPT cited the studies; Claude and Gemini cited cognitive-aid evidence) |
+| Never ship no-human medical cards (option D); never generate on the phone; never hide verification status | 3/3 |
+| Critical-hazard content (doses, airway, major bleeding, anaphylaxis, poisoning, children and pregnancy) needs a human before it ships | 3/3 |
+| Stop rules: a credible report of a harmful step pulls that card, and cards that may share the defect, back to source pages until fixed and re-checked | 3/3 |
+| Do not ship unreviewed AI-condensed medical text now: the gates have not passed the sealed planted-error rounds, and labels or quotes under the steps do not protect a person acting under stress (automation bias) | 2/3 (Gemini, GPT) |
+| Faster access to unaltered official text needs no human gate: open the source page at the right section, and surface publishers' own short lay guides intact, labelled "Original source · publisher, edition" | 2/3 (GPT; Claude's quote-only cards are the same idea; Gemini did not address it) |
+
+**Verdict:**
+- No support for removing humans altogether.
+- The common ground that removes humans where it is safe: deliver unaltered official text faster, with no human gate.
+- AI-condensed cards still need a human:
+  - always for critical-hazard cards (3/3);
+  - for the rest, either every card (GPT) or a baseline followed by sampling (Gemini).
+
+**Status:** owner decision pending. The adopted census rule stands until then.
