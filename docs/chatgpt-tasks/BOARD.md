@@ -7,10 +7,6 @@ open tasks top to bottom; `checkin.py` prints the lane's list with live progress
 
 ## Lane A
 
-| # | Task | Status | Branch |
-|---|---|---|---|
-| 1 | [ask-route-eval-1: measure Ask's card check on the real cards (Claude review of ask-route-check-1, 12-05)](tasks/ask-route-eval-1.md) | ready | `chatgpt/ask-route-eval-1` |
-
 - Parked: [gps-off-1](tasks/gps-off-1.md)
 - Parked: [harden-1](tasks/harden-1.md)
 - Parked: [one-message-1](tasks/one-message-1.md)
@@ -36,4 +32,4 @@ open tasks top to bottom; `checkin.py` prints the lane's list with live progress
 - Blocked: [checklist-v2-1](tasks/checklist-v2-1.md): needs the GPU queue (paused) for the v2 calibration; the draft is committed
 - Blocked: [lib-medical-labels-1](tasks/lib-medical-labels-1.md): needs converted sections and overlap labels on them (the Docling run, about 56 h left)
 
-Done: 14 task files (status `done`).
+Done: 15 task files (status `done`).

@@ -1,10 +1,9 @@
 ---
 id: ask-route-eval-1
 lane: A
-status: ready
-order: 1
+status: done
 branch: chatgpt/ask-route-eval-1
-updated: 2026-12-05 14:02
+updated: 2026-12-05 17:14
 ---
 
 # ask-route-eval-1: measure Ask's card check on the real cards (Claude review of ask-route-check-1, 12-05)
