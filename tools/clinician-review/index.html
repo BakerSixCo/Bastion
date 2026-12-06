@@ -166,9 +166,37 @@ function status(c) {
   if (n === ls.length && r.verdict) return 'done';
   return (n || r.verdict || r.missing || r.answers) ? 'part' : 'todo';
 }
+// bakersix.com/review/?k=<reviewer key>: ratings are also sent, as you go, to the site's own /review/submit.
+const KEYRX = /^[A-Za-z0-9_-]{24,64}$/;
+let siteKey = '', sendT = null, sending = false, sendBad = false, sentOnce = false;
+try { const k = new URLSearchParams(location.search).get('k') || localStorage.getItem(KEY + '-key') || ''; if (KEYRX.test(k) && location.protocol === 'https:') { siteKey = k; localStorage.setItem(KEY + '-key', k); } } catch (e) {}
+function push(now) {
+  if (!siteKey) return;
+  clearTimeout(sendT);
+  sendT = setTimeout(send, now ? 0 : 3000); showSave();
+}
+async function send() {
+  sendT = null;
+  if (sending) { push(); return; }
+  sending = true; showSave();
+  try {
+    const r = await fetch('/review/submit', {method: 'POST', headers: {'content-type': 'application/json'}, body: JSON.stringify({key: siteKey, ratings: exportObj()})});
+    if (r.status === 403) { siteKey = ''; sendBad = true; $('#privacy').textContent = 'This link is not active, so your ratings are not being sent. They are saved in this browser: download them and email the file back.'; }
+    else if (!r.ok) throw new Error(r.status);
+    else { sendBad = false; sentOnce = true; }
+  } catch (e) { sendBad = true; clearTimeout(sendT); sendT = setTimeout(send, 60000); }
+  sending = false; showSave();
+}
 function setSave(cls, text) { const s = $('#save'); s.className = cls; s.textContent = text; }
 function showSave() {
-  if (failed) setSave('err', 'Not saved online: download your ratings');
+  if (siteKey) {
+    if (sending || sendT && !sendBad) setSave('', 'Sending…');
+    else if (sendBad) setSave('err', 'Not sent yet, will retry: download a copy to be safe');
+    else setSave(sentOnce ? 'ok' : '', sentOnce ? 'Sent to the project owner' : 'Ready to send');
+    return;
+  }
+  if (sendBad) setSave('err', 'Not sent: download your ratings and email them');
+  else if (failed) setSave('err', 'Not saved online: download your ratings');
   else if (!online) setSave('warn', 'Saved in this browser only');
   else if (outstanding || timers.size) setSave('', 'Saving…');
   else setSave('ok', 'Saved for the project owner');
@@ -193,11 +221,12 @@ function queue(path, getData) {
 function touch(c) {
   const r = recOf(c); r.hash = c.hash; r.updated = new Date().toISOString(); local();
   queue(base + '/cards/' + c.id, () => JSON.parse(JSON.stringify(st.cards[c.id])));
-  renderList();
+  push(); renderList();
 }
 function touchWho() {
   st.reviewer.updated = new Date().toISOString(); local();
   queue(base + '/info/reviewer', () => ({...st.reviewer}));
+  push();
 }
 
 function renderList() {
@@ -291,7 +320,7 @@ $('#resume').addEventListener('change', async e => {
   try {
     const d = JSON.parse(await f.text());
     if (!d || typeof d.cards !== 'object') throw new Error('not a ratings file');
-    merge(d); fillWho(); local(); renderList(); renderCard();
+    merge(d); fillWho(); local(); renderList(); renderCard(); push(true);
     if (online) { for (const id of Object.keys(d.cards)) if (cards.some(c => c.id === id)) queue(base + '/cards/' + id, () => JSON.parse(JSON.stringify(st.cards[id]))); touchWho(); }
     $('#count').textContent += ' · file loaded';
   } catch (err) { $('#count').textContent = 'That file could not be read as BASTION ratings.'; }
@@ -364,6 +393,10 @@ async function connect() {
 }
 
 fillWho(); showSave();
+if (siteKey) {
+  $('#privacy').textContent = 'Your ratings are sent as you go to the BASTION project owner only; other reviewers cannot see them. A copy also stays in this browser, and you can download it at any time.';
+  if (Object.keys(st.cards).length || st.reviewer.name) push(true);
+}
 const inline = $('#cards-data').textContent.trim();
 (inline ? Promise.resolve().then(() => JSON.parse(inline)) : fetch('cards.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })).then(d => {
   cards = d;
