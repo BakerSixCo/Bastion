@@ -20,11 +20,19 @@ What exists: a native Kotlin/Jetpack Compose app (`android/`) with
   full-text index, snippet results, reader with highlights and provenance
   (filename, import date, SHA-256). Binary/PDF/EPUB/ZIM rejected with a clear
   message — those are planned, separate capabilities.
-- **No Internet permission at all** — the offline guarantee is in the
-  manifest, not a promise.
+- **Never connects to the internet.** Its few local network uses (such as the
+  link to the Meshtastic app on the same phone) are each a documented
+  decision in [CLAUDE.md](CLAUDE.md), enforced by a test.
 
 Build/test status lives in [docs/status.md](docs/status.md) with each result
 labeled (emulator / device / built-only / not tested).
+
+## Help with BASTION
+
+BASTION is a community project, and most of the help it needs is not code:
+checking the field cards, reporting problems, testing on phones and radios.
+See [CONTRIBUTING.md](CONTRIBUTING.md). Volunteers who chose to be credited
+are in [CONTRIBUTORS.md](CONTRIBUTORS.md).
 
 ## Build
 

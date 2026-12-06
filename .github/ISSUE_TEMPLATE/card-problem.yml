@@ -1,0 +1,66 @@
+name: Report a problem with a card
+description: Something wrong, unclear, missing or unsafe in one of BASTION's field cards.
+title: "Card problem: "
+labels: ["card-problem"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Reports of a dangerous step are looked at first.
+        Issues are public: please don't include anyone's personal or medical details.
+        If someone is hurt right now, call your local emergency number.
+  - type: input
+    id: card
+    attributes:
+      label: Which card?
+      description: The card's title as the app shows it, or its file name in tools/knowledge/cards/.
+    validations:
+      required: true
+  - type: input
+    id: line
+    attributes:
+      label: Which line?
+      description: "For example: Step 3, or Warning 1. Leave it blank if it is about the whole card."
+  - type: dropdown
+    id: severity
+    attributes:
+      label: How serious is it?
+      options:
+        - "Dangerous: could cause serious harm"
+        - "Must fix: wrong, unclear or unsafe"
+        - "Minor: fix when convenient"
+        - "Something important is missing"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong?
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: What should it say?
+      description: A source helps a lot. Name the document, its edition, and the page or section.
+  - type: dropdown
+    id: background
+    attributes:
+      label: Your background (optional)
+      options:
+        - Prefer not to say
+        - Paramedic or EMT
+        - Nurse or physician
+        - Wilderness medicine (WFR, WEMT)
+        - Firefighter or rescue
+        - Search and rescue
+        - Survival or outdoor instructor
+        - Emergency management or public health
+        - Other
+  - type: checkboxes
+    id: understand
+    attributes:
+      label: Before you send
+      options:
+        - label: I understand BASTION's cards are best-effort emergency information, and that this report is public.
+          required: true
