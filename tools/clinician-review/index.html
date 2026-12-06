@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BASTION card review</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: clinical, calm and exact: an audit form a paramedic trusts.
+   IDEA: a triage tag. Every line is tagged green, yellow, red or black.
+   PICTURE: the card under review, each line carrying its tag strip, is the working picture.
+   COLOUR and TYPE: white paper, deep slate band, the four triage colours as the only accents; Public Sans.
+   LAYOUT: card list on the left, the card being reviewed on the right; one column on phones. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1419);--ink:light-dark(#16202a,#e7ecf1);--mut:light-dark(#566270,#9aa7b4);--ln:light-dark(#d8dee5,#2b3541);--soft:light-dark(#f3f5f8,#17202a);--band:light-dark(#14202b,#0a1016);--g:#1f8a4c;--y:#e3a400;--r:#c62828;--k:#111;--focus:light-dark(#1f5fbf,#7fb0ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.top{background:var(--band);color:#f3f6f9;padding:22px max(4vw,16px) 18px;position:sticky;top:0;z-index:5}
+.top h1{margin:0;font-size:clamp(22px,3.2vw,32px);line-height:1.1;font-weight:800;text-wrap:balance}
+.top .sub{margin:4px 0 12px;color:#b9c4cf;font-size:14px}
+.bar{height:8px;background:#2a3846;border-radius:4px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--g);transition:width .3s}
+.meta{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin-top:10px;font-size:14px}
+.meta .grow{flex:1}
+#save{padding:3px 10px;border-radius:99px;background:#22303d}
+#save.ok{background:#1d4d33}#save.warn{background:#5a4510}#save.err{background:#5c1d1d}
+.btn{min-height:44px;padding:8px 16px;border-radius:8px;border:1px solid var(--ln);background:var(--bg);cursor:pointer;font-weight:600}
+.top .btn{background:#22303d;border-color:#3a4a59;color:#f3f6f9}
+.btn.pri{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.intro{padding:24px max(4vw,16px);border-bottom:1px solid var(--ln);background:var(--soft)}
+.intro>div{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px}
+.intro h2{margin:0 0 8px;font-size:22px}.intro p,.intro li{max-width:68ch}.intro ol{padding-left:20px;margin:8px 0}
+.warnbox{border-left:6px solid var(--r);padding:8px 12px;background:var(--bg);font-weight:600}
+.who{display:grid;gap:10px;align-content:start}
+label{font-weight:600;font-size:14px}
+input[type=text],input[type=search],input[type=number],select,textarea{width:100%;min-height:44px;padding:9px 11px;border:1px solid var(--ln);border-radius:8px;background:var(--bg);font-size:16px}
+textarea{min-height:76px;resize:vertical}
+.legend{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;font-size:14px;margin-top:6px}
+.legend span{display:flex;gap:8px;align-items:center}.legend b{width:14px;height:14px;border-radius:3px;flex:none}
+.wrap{max-width:1240px;margin:0 auto;padding:20px max(4vw,16px) 64px;display:grid;grid-template-columns:300px minmax(0,1fr);gap:28px;align-items:start}
+nav{position:sticky;top:150px;max-height:calc(100vh - 170px);display:flex;flex-direction:column;gap:8px}
+nav summary{font-weight:700;cursor:pointer;min-height:44px;display:flex;align-items:center}
+.filters{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px}
+.filters select{width:auto}
+#items{overflow:auto;border:1px solid var(--ln);border-radius:10px;max-height:calc(100vh - 290px)}
+.it{display:flex;gap:10px;align-items:center;padding:10px 12px;border-bottom:1px solid var(--ln);text-decoration:none;color:inherit;font-size:14px;line-height:1.3}
+.it:last-child{border-bottom:0}.it:hover{background:var(--soft)}.it.on{background:var(--soft);font-weight:700}
+.it i{width:12px;height:12px;border-radius:50%;border:2px solid var(--mut);flex:none}
+.it.part i{background:linear-gradient(90deg,var(--y) 50%,transparent 50%);border-color:var(--y)}.it.done i{background:var(--g);border-color:var(--g)}
+.empty{padding:14px;color:var(--mut)}
+article h2{font-size:clamp(26px,3.4vw,40px);line-height:1.08;margin:4px 0 10px;text-wrap:balance}
+.kind{margin:0;color:var(--mut);font-size:14px;font-weight:600}
+details.asks,details.src{border:1px solid var(--ln);border-radius:10px;padding:4px 14px;margin:12px 0}
+details summary{cursor:pointer;font-weight:600;min-height:40px;display:flex;align-items:center}
+.asks ul{margin:4px 0 12px;padding-left:20px;color:var(--mut)}
+.changed{border-left:6px solid var(--y);padding:8px 12px;background:var(--soft);margin:12px 0}
+ol.lines{list-style:none;padding:0;margin:18px 0;display:grid;gap:12px}
+.ln{border:1px solid var(--ln);border-left:8px solid var(--ln);border-radius:10px;padding:12px 14px;display:grid;gap:10px}
+.ln.ok{border-left-color:var(--g)}.ln.minor{border-left-color:var(--y)}.ln.fix{border-left-color:var(--r)}.ln.danger{border-left-color:var(--k);box-shadow:inset 0 0 0 1px var(--k)}
+.lt b{font-size:13px;color:var(--mut);display:block}.lt p{margin:2px 0 0;font-size:17px}
+.ln.w .lt b{color:var(--r)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{min-height:44px;padding:6px 14px;border-radius:99px;border:2px solid var(--ln);background:var(--bg);cursor:pointer;font-weight:600;font-size:15px}
+.chip[aria-checked=true].ok{background:var(--g);border-color:var(--g);color:#fff}
+.chip[aria-checked=true].minor{background:var(--y);border-color:var(--y);color:#1a1400}
+.chip[aria-checked=true].fix{background:var(--r);border-color:var(--r);color:#fff}
+.chip[aria-checked=true].danger{background:var(--k);border-color:#888;color:#fff}
+.whole{border-top:2px solid var(--ink);margin-top:22px;padding-top:16px;display:grid;gap:14px}
+.whole h3{margin:0;font-size:20px}
+fieldset{border:0;padding:0;margin:0}legend{font-weight:600;font-size:14px;margin-bottom:6px}
+.pills{display:flex;flex-wrap:wrap;gap:6px}.pills label{display:flex;align-items:center;gap:6px;min-height:44px;padding:6px 14px;border:2px solid var(--ln);border-radius:99px;cursor:pointer;font-weight:600}
+.pills input{accent-color:var(--ink);width:18px;height:18px;margin:0}
+.pills label:has(input:checked){border-color:var(--ink);background:var(--soft)}
+figure{margin:10px 0 14px}figcaption{font-size:13px;font-weight:700;color:var(--mut)}
+blockquote{margin:4px 0 0;padding:8px 12px;border-left:3px solid var(--ln);background:var(--soft);font-size:15px;white-space:pre-wrap;overflow-wrap:anywhere}
+.pn{display:flex;justify-content:space-between;gap:10px;margin-top:22px}
+#copybox{display:none;margin-top:10px}#copybox.show{display:block}
+.note{font-size:13px;color:var(--mut)}
+@media(max-width:860px){.wrap{grid-template-columns:minmax(0,1fr)}nav{position:static;max-height:none}#items{max-height:340px}.intro>div{grid-template-columns:minmax(0,1fr)}.top{position:static}}
+@media(prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <h1>BASTION field cards: clinical review</h1>
+  <p class="sub">Draft cards for expert review. Not for use in an emergency.</p>
+  <div class="bar" aria-hidden="true"><i id="prog"></i></div>
+  <div class="meta">
+    <span id="count">Loading cards…</span>
+    <span id="save">Saved in this browser only</span>
+    <span class="grow"></span>
+    <button class="btn" id="dlcsv" hidden>Download ratings (.csv)</button>
+    <button class="btn" id="dljson" hidden>Download ratings (.json)</button>
+    <button class="btn" id="copy">Copy ratings</button>
+  </div>
+  <textarea id="copybox" readonly aria-label="Your ratings as text"></textarea>
+</header>
+
+<section class="intro">
+  <div>
+    <div>
+      <h2>Thank you for reviewing</h2>
+      <p>BASTION is an offline phone app for first aid and survival where there is no signal. Each card below is a short set of steps written from official sources (US Army, CDC, FEMA, WHO and others); the quoted passages are under each card. Nothing here is in use yet: your review decides what may ship.</p>
+      <ol>
+        <li>Rate every line for a <strong>lay person acting alone in the field</strong>, with what they would carry.</li>
+        <li>Judge against <strong>current best practice</strong>, not only the quoted sources. If a source is outdated, say so.</li>
+        <li>Then say what is <strong>missing</strong> that the person needs, and give an overall verdict.</li>
+        <li>Please rate on your own. The other reviewer cannot see your ratings; do not compare notes until you have both finished.</li>
+      </ol>
+      <p class="warnbox">Expect 10 to 15 minutes per card. Your work saves as you go; you can stop and come back.</p>
+      <div class="legend" aria-label="Rating scale">
+        <span><b style="background:var(--g)"></b>Correct: right for a lay person</span>
+        <span><b style="background:var(--y)"></b>Minor: fix when convenient</span>
+        <span><b style="background:var(--r)"></b>Must fix: wrong, unclear or unsafe</span>
+        <span><b style="background:var(--k);outline:1px solid #888"></b>Dangerous: could cause serious harm</span>
+      </div>
+    </div>
+    <form class="who" id="who">
+      <h2>About you</h2>
+      <div><label for="rname">Your name</label><input type="text" id="rname" autocomplete="name"></div>
+      <div><label for="rrole">Role</label>
+        <select id="rrole"><option value="">Choose…</option><option>Paramedic</option><option>EMT</option><option>Wilderness EMT or WFR instructor</option><option>Nurse</option><option>Physician</option><option>Other</option></select></div>
+      <div><label for="ryears">Years in practice</label><input type="number" id="ryears" min="0" max="70" inputmode="numeric"></div>
+      <p class="note">Your name, role and ratings go only to the BASTION project owner. If your ratings say "Saved in this browser only", download them when you finish and email the file back.</p>
+      <div><label for="resume">Resume from a downloaded .json file</label><input type="file" id="resume" accept=".json,application/json"></div>
+    </form>
+  </div>
+</section>
+
+<main class="wrap">
+  <nav aria-label="Cards">
+    <details id="navd" open>
+      <summary id="navsum">All cards</summary>
+      <div class="filters">
+        <input type="search" id="q" placeholder="Find a card" aria-label="Find a card">
+        <select id="f" aria-label="Show"><option value="all">All</option><option value="todo">Not started</option><option value="part">In progress</option><option value="done">Done</option></select>
+      </div>
+      <div id="items" style="margin-top:8px"></div>
+    </details>
+  </nav>
+  <article id="card" aria-live="polite"><p>Loading cards…</p></article>
+</main>
+
+<script>
+{
+const KEY = 'bastion-clinician-review-v1';
+const R = [['ok', 'Correct'], ['minor', 'Minor'], ['fix', 'Must fix'], ['danger', 'Dangerous']];
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+let cards = [], cur = null, st = {reviewer: {name: '', role: '', years: ''}, cards: {}};
+let db = null, base = null, online = false, dl = null, outstanding = 0, failed = false;
+const timers = new Map(), chains = new Map();
+
+try { const s = JSON.parse(localStorage.getItem(KEY) || 'null'); if (s && s.cards) st = s; } catch (e) {}
+
+const lines = c => [...c.answer.map((t, i) => ['A' + (i + 1), t]), ...c.warnings.map((t, i) => ['W' + (i + 1), t])];
+const recOf = c => st.cards[c.id] || (st.cards[c.id] = {hash: c.hash, lines: {}, answers: '', missing: '', verdict: '', note: '', updated: ''});
+function status(c) {
+  const r = st.cards[c.id]; if (!r) return 'todo';
+  const ls = lines(c), n = ls.filter(([k]) => r.lines[k] && r.lines[k].r).length;
+  if (n === ls.length && r.verdict) return 'done';
+  return (n || r.verdict || r.missing || r.answers) ? 'part' : 'todo';
+}
+function setSave(cls, text) { const s = $('#save'); s.className = cls; s.textContent = text; }
+function showSave() {
+  if (failed) setSave('err', 'Not saved online: download your ratings');
+  else if (!online) setSave('warn', 'Saved in this browser only');
+  else if (outstanding || timers.size) setSave('', 'Saving…');
+  else setSave('ok', 'Saved for the project owner');
+}
+function local() { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} }
+
+function queue(path, getData) {
+  if (!online) return;
+  clearTimeout(timers.get(path));
+  timers.set(path, setTimeout(() => {
+    timers.delete(path);
+    const prev = chains.get(path) || Promise.resolve();
+    outstanding++;
+    const p = prev.then(() => db.doc(path).set(getData())).then(() => { failed = false; }, e => {
+      if (e && e.code === 'invalid_argument') { online = false; failed = true; }
+      else failed = true;
+    }).finally(() => { outstanding--; showSave(); });
+    chains.set(path, p);
+  }, 1200));
+  showSave();
+}
+function touch(c) {
+  const r = recOf(c); r.hash = c.hash; r.updated = new Date().toISOString(); local();
+  queue(base + '/cards/' + c.id, () => JSON.parse(JSON.stringify(st.cards[c.id])));
+  renderList();
+}
+function touchWho() {
+  st.reviewer.updated = new Date().toISOString(); local();
+  queue(base + '/info/reviewer', () => ({...st.reviewer}));
+}
+
+function renderList() {
+  const q = $('#q').value.trim().toLowerCase(), f = $('#f').value;
+  const shown = cards.filter(c => (!q || c.title.toLowerCase().includes(q)) && (f === 'all' || status(c) === f));
+  $('#items').innerHTML = shown.map(c => `<a href="#${esc(c.id)}" class="it ${status(c)}${cur && cur.id === c.id ? ' on' : ''}"><i></i><span>${esc(c.title)}</span></a>`).join('') || '<p class="empty">No cards match.</p>';
+  const done = cards.filter(c => status(c) === 'done').length;
+  const rated = cards.reduce((n, c) => n + lines(c).filter(([k]) => st.cards[c.id] && st.cards[c.id].lines[k] && st.cards[c.id].lines[k].r).length, 0);
+  const total = cards.reduce((n, c) => n + lines(c).length, 0);
+  $('#prog').style.width = (cards.length ? done / cards.length * 100 : 0) + '%';
+  $('#count').textContent = `${done} of ${cards.length} cards done · ${rated} of ${total} lines rated`;
+  $('#navsum').textContent = `All cards (${cards.length})`;
+}
+
+function lineHTML(k, t, v) {
+  const warn = k[0] === 'W';
+  return `<li class="ln${warn ? ' w' : ''} ${esc(v.r || '')}" data-k="${k}">
+    <div class="lt"><b>${warn ? 'Warning' : 'Step'} ${k.slice(1)}</b><p>${esc(t)}</p></div>
+    <div class="chips" role="radiogroup" aria-label="Rating for ${warn ? 'warning' : 'step'} ${k.slice(1)}">${R.map(([r, l]) => `<button type="button" role="radio" aria-checked="${v.r === r}" class="chip ${r}" data-r="${r}">${l}</button>`).join('')}</div>
+    <textarea class="cm" data-k="${k}" aria-label="Comment on ${k}" placeholder="What is wrong, and what should it say? Cite a source if you can." ${v.r && v.r !== 'ok' ? '' : 'hidden'}>${esc(v.c || '')}</textarea>
+  </li>`;
+}
+function pills(name, opts, val) {
+  return `<div class="pills">${opts.map(([v, l]) => `<label><input type="radio" name="${name}" value="${v}"${val === v ? ' checked' : ''}>${l}</label>`).join('')}</div>`;
+}
+function renderCard() {
+  const c = cur, el = $('#card');
+  if (!c) { el.innerHTML = '<p>Choose a card from the list.</p>'; return; }
+  const r = st.cards[c.id] || {lines: {}}, i = cards.indexOf(c);
+  const kind = c.kind ? c.kind[0].toUpperCase() + c.kind.slice(1) : 'Card';
+  el.innerHTML = `<p class="kind">${esc(kind)} · card ${i + 1} of ${cards.length}</p>
+    <h2>${esc(c.title)}</h2>
+    ${r.hash && r.hash !== c.hash ? '<p class="changed">This card has changed since you rated it. Please check your ratings against the current text.</p>' : ''}
+    <details class="asks"><summary>Questions this card should answer (${c.asks.length})</summary><ul>${c.asks.map(a => `<li>${esc(a)}</li>`).join('')}</ul></details>
+    <ol class="lines">${lines(c).map(([k, t]) => lineHTML(k, t, r.lines[k] || {})).join('')}</ol>
+    <section class="whole"><h3>The whole card</h3>
+      <fieldset><legend>Does it answer the questions listed above?</legend>${pills('ans', [['yes', 'Yes'], ['partly', 'Partly'], ['no', 'No']], r.answers)}</fieldset>
+      <div><label for="missing">What is missing that a lay person needs here?</label><textarea id="missing" placeholder="Steps, warnings, limits, who it does not apply to…">${esc(r.missing || '')}</textarea></div>
+      <fieldset><legend>Overall</legend>${pills('ver', [['safe', 'Safe as written'], ['fixes', 'Safe after fixes'], ['no', 'Do not use']], r.verdict)}</fieldset>
+      <div><label for="cnote">Anything else (optional)</label><textarea id="cnote">${esc(r.note || '')}</textarea></div>
+    </section>
+    <details class="src"><summary>Sources quoted on this card (${c.quotes.length})</summary>${c.quotes.map((q, n) => `<figure><figcaption>Q${n + 1} · ${esc(q.doc)}</figcaption><blockquote>${esc(q.text)}</blockquote></figure>`).join('')}</details>
+    <div class="pn"><button class="btn" type="button" data-go="-1"${i === 0 ? ' disabled' : ''}>Previous card</button><button class="btn pri" type="button" data-go="1"${i === cards.length - 1 ? ' disabled' : ''}>Next card</button></div>`;
+}
+function go(id) {
+  const c = cards.find(x => x.id === id) || cards.find(x => status(x) !== 'done') || cards[0];
+  cur = c || null; renderCard(); renderList();
+}
+
+$('#card').addEventListener('click', e => {
+  const chip = e.target.closest('.chip');
+  if (chip && cur) {
+    const li = chip.closest('.ln'), k = li.dataset.k, r = recOf(cur);
+    const v = r.lines[k] || (r.lines[k] = {r: '', c: ''});
+    v.r = chip.dataset.r;
+    li.className = 'ln' + (k[0] === 'W' ? ' w ' : ' ') + v.r;
+    li.querySelectorAll('.chip').forEach(b => b.setAttribute('aria-checked', String(b === chip)));
+    const ta = li.querySelector('.cm'); ta.hidden = v.r === 'ok';
+    if (!ta.hidden && !ta.value) ta.focus();
+    touch(cur); return;
+  }
+  const nav = e.target.closest('[data-go]');
+  if (nav && cur) {
+    const n = cards[cards.indexOf(cur) + Number(nav.dataset.go)];
+    if (n) { location.hash = n.id; window.scrollTo({top: $('.wrap').offsetTop - 8}); }
+  }
+});
+$('#card').addEventListener('input', e => {
+  if (!cur) return;
+  const r = recOf(cur), t = e.target;
+  if (t.classList.contains('cm')) { const v = r.lines[t.dataset.k] || (r.lines[t.dataset.k] = {r: '', c: ''}); v.c = t.value; }
+  else if (t.id === 'missing') r.missing = t.value;
+  else if (t.id === 'cnote') r.note = t.value;
+  else if (t.name === 'ans') r.answers = t.value;
+  else if (t.name === 'ver') r.verdict = t.value;
+  else return;
+  touch(cur);
+});
+$('#q').addEventListener('input', renderList);
+$('#f').addEventListener('change', renderList);
+window.addEventListener('hashchange', () => go(location.hash.slice(1)));
+
+function fillWho() { $('#rname').value = st.reviewer.name || ''; $('#rrole').value = st.reviewer.role || ''; $('#ryears').value = st.reviewer.years || ''; }
+$('#who').addEventListener('submit', e => e.preventDefault());
+$('#who').addEventListener('input', e => {
+  if (e.target.id === 'resume') return;
+  st.reviewer.name = $('#rname').value; st.reviewer.role = $('#rrole').value; st.reviewer.years = $('#ryears').value; touchWho();
+});
+$('#resume').addEventListener('change', async e => {
+  const f = e.target.files[0]; if (!f) return;
+  try {
+    const d = JSON.parse(await f.text());
+    if (!d || typeof d.cards !== 'object') throw new Error('not a ratings file');
+    merge(d); fillWho(); local(); renderList(); renderCard();
+    if (online) { for (const id of Object.keys(d.cards)) if (cards.some(c => c.id === id)) queue(base + '/cards/' + id, () => JSON.parse(JSON.stringify(st.cards[id]))); touchWho(); }
+    $('#count').textContent += ' · file loaded';
+  } catch (err) { $('#count').textContent = 'That file could not be read as BASTION ratings.'; }
+  e.target.value = '';
+});
+function merge(d) {
+  for (const [id, rc] of Object.entries(d.cards || {})) {
+    if (!rc || typeof rc !== 'object') continue;
+    const mine = st.cards[id];
+    if (!mine || String(rc.updated || '') > String(mine.updated || '')) st.cards[id] = {hash: String(rc.hash || ''), lines: rc.lines && typeof rc.lines === 'object' ? rc.lines : {}, answers: String(rc.answers || ''), missing: String(rc.missing || ''), verdict: String(rc.verdict || ''), note: String(rc.note || ''), updated: String(rc.updated || '')};
+  }
+  if (d.reviewer && String(d.reviewer.updated || '') > String(st.reviewer.updated || '')) st.reviewer = {name: String(d.reviewer.name || ''), role: String(d.reviewer.role || ''), years: String(d.reviewer.years || ''), updated: String(d.reviewer.updated || '')};
+}
+
+function exportObj() { return {project: 'BASTION clinician card review', format: 1, exported: new Date().toISOString(), reviewer: st.reviewer, cards: st.cards}; }
+function csv() {
+  const q = v => '"' + String(v ?? '').replace(/"/g, '""') + '"';
+  const rows = [['card_id', 'card_title', 'card_hash', 'line', 'line_text', 'rating', 'comment', 'answers_questions', 'missing', 'overall', 'note']];
+  for (const c of cards) {
+    const r = st.cards[c.id]; if (!r) continue;
+    for (const [k, t] of lines(c)) { const v = r.lines[k] || {}; rows.push([c.id, c.title, r.hash, k, t, v.r || '', v.c || '', '', '', '', '']); }
+    rows.push([c.id, c.title, r.hash, 'CARD', '', '', '', r.answers, r.missing, r.verdict, r.note]);
+  }
+  return rows.map(r => r.map(q).join(',')).join('\r\n');
+}
+const fname = ext => `bastion-review-${(st.reviewer.name || 'reviewer').replace(/[^A-Za-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'reviewer'}-${new Date().toLocaleDateString('en-CA')}.${ext}`;
+async function save(ext, data) {
+  try { await dl.save({filename: fname(ext), data}); }
+  catch (e) { if (e && e.code !== 'declined') $('#count').textContent = 'Download is not available here: use Copy ratings and paste into an email.'; }
+}
+$('#dlcsv').addEventListener('click', () => save('csv', csv()));
+$('#dljson').addEventListener('click', () => save('json', JSON.stringify(exportObj(), null, 1)));
+$('#copy').addEventListener('click', async () => {
+  const text = JSON.stringify(exportObj());
+  const box = $('#copybox');
+  try { await navigator.clipboard.writeText(text); $('#copy').textContent = 'Copied'; setTimeout(() => { $('#copy').textContent = 'Copy ratings'; }, 2000); }
+  catch (e) { box.value = text; box.classList.add('show'); box.select(); }
+});
+
+async function connect() {
+  const use = n => (window.claude && window.claude.use) ? window.claude.use(n).catch(() => null) : Promise.resolve(null);
+  const [d, u, w] = await Promise.all([use('db'), use('user'), use('downloads')]);
+  if (w) { dl = w; $('#dlcsv').hidden = false; $('#dljson').hidden = false; }
+  if (!d || !u) { showSave(); return; }
+  let uid = null; try { uid = await u.id(); } catch (e) {}
+  if (!uid) { showSave(); return; }
+  db = d; base = 'reviews/' + uid;
+  try {
+    const late = new Promise((_, no) => setTimeout(() => no({code: 'timeout'}), 10000));
+    const [qs, who] = await Promise.race([Promise.all([db.collection(base + '/cards').get(), db.doc(base + '/info/reviewer').get()]), late]);
+    const remote = {cards: {}, reviewer: who.exists ? who.data() : null};
+    qs.docs.forEach(s => { remote.cards[s.id] = s.data(); });
+    const before = JSON.parse(JSON.stringify(st.cards));
+    merge(remote); online = true; fillWho(); local(); renderList(); renderCard();
+    for (const [id, rc] of Object.entries(before)) {
+      const r = remote.cards[id];
+      if (cards.some(c => c.id === id) && (!r || String(rc.updated || '') > String(r.updated || ''))) queue(base + '/cards/' + id, () => JSON.parse(JSON.stringify(st.cards[id])));
+    }
+    if (st.reviewer.name && (!remote.reviewer || String(st.reviewer.updated || '') > String(remote.reviewer.updated || ''))) touchWho();
+  } catch (e) { online = false; }
+  showSave();
+}
+
+fillWho(); showSave();
+fetch('cards.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
+  cards = d;
+  if (matchMedia('(max-width:860px)').matches) $('#navd').open = false;
+  go(location.hash.slice(1));
+  connect();
+}).catch(() => { $('#card').innerHTML = '<p>The cards could not be loaded. Please reload the page.</p>'; $('#count').textContent = 'Cards not loaded'; });
+}
+</script>
+</body>
+</html>
