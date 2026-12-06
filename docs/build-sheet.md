@@ -256,6 +256,17 @@ with Meshtastic and ATAK").
     (c) release key created now (`~/.bastion/`, not in git; the owner backs it up); (d) the wipe PIN wipes the whole
     phone on device-owner phones; (e) "zero wrong" rules are certified as measured bounds (≤1% at 95% on fresh sealed
     sets; planted-error rounds of fixed size, a control ceiling, two consecutive passes, an expert audit sample).
+14. **Card gate acceptance method** (owner 2026-12-06, "Adopt it"; `docs/kb-research/card-gate-acceptance-method-2026-12-06.md`,
+    a Claude/Gemini/GPT Delphi consensus; rules in CLAUDE.md):
+    - an unsealed pilot first;
+    - blind plant validation before sealing;
+    - two sealed rounds of 720 plants plus 100 adjudicated-clean controls;
+    - 0 critical misses, and major misses 0 for now;
+    - only located catches count;
+    - at most 15 of 100 clean holds per round;
+    - a clinician audits every approved card (owner to recruit; until then no medical card ships);
+    - signed validity manifest, revocation by kit or phone share, an age banner instead of expiry;
+    - a 120-plant drift check on any gate change and each release.
 
 ## Owner decisions, 2026-12-01
 

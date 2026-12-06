@@ -2493,3 +2493,16 @@ change). APKs and `PACKAGE.txt` in Lane A's git-ignored `Bastion-chatgpt/tools/k
   APK was verified on PC only: **not tested on physical hardware.**
 - **Not yet measured on this package:** checked-answer wrong answers (`CheckedAnswerEvalTest`) and the trap set.
   Owner decides whether it goes onto the phones.
+
+## Card gate acceptance method adopted (2026-12-06, owner "Adopt it")
+
+Method and record: `docs/kb-research/card-gate-acceptance-method-2026-12-06.md` (Claude/Gemini/GPT Delphi consensus);
+rules in CLAUDE.md. Next, in order:
+1. Lane D `checklist-v3-1`: located findings, forced severity, blind control labels, Codex runner and scorer.
+2. Claude runs the unsealed pilot: v1, v2 and v3 with Gemini (agy) and GPT (Codex) on the 68-card released trial,
+   then all five gates on about 60 plants plus 20 to 30 clean cards.
+3. Owner: recruit a clinician (paramedic, EMT or wilderness-medicine instructor) for the release census, about 10 to
+   14 hours for today's 55 cards. Until then no medical card ships.
+4. After the pilot: plant validation, then two sealed rounds (720 plants plus 100 clean controls each). Round three
+   is scored under the frozen version.
+5. App, later (Lane A): signed card validity manifest, revocation through the kit or phone share, and an age banner.

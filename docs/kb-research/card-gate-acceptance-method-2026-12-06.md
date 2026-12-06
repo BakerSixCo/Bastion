@@ -1,5 +1,8 @@
 # When may the pipeline approve cards? Three-way consensus (2026-12-06)
 
+**ADOPTED by the owner 2026-12-06 ("Adopt it").** For major plants the current rule stands (0 misses) unless the owner
+chooses the relaxed option. The owner is to recruit a clinician for the release audit.
+
 The owner asked "Is my rule too harsh?", then: "determine what the best method to do this is between the 3 of you,
 s-tier". Claude (Opus 5.5), Gemini 4 Neon (agy, AI Ultra) and GPT (Codex, ChatGPT sign-in) answered.
 

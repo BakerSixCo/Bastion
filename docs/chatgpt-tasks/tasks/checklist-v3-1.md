@@ -107,5 +107,10 @@ Claude runs the judges: Claude Sonnet and GPT (Codex) blind, with Gemini as the 
 
 Freezing a version is Claude's call, made on the numbers. Round three is then scored under the frozen version, not
 rebuilt, with its controls adjudicated blind when it is unsealed. The next fresh round needs at least 100
-adjudicated-clean controls. The owner's 100%-per-class bar (at least 60 per class) is unchanged; reports add Wilson
-bounds (60/60 means at most 4.9% misses at 95%).
+adjudicated-clean controls. The owner adopted the acceptance method (12-06, `docs/kb-research/card-gate-acceptance-method-2026-12-06.md`). The
+scorer must support it:
+- each plant's severity grade (critical or major) from the blind validation;
+- 0 critical misses;
+- clean holds of at most 15 per 100 controls, timeouts included;
+- located catches only;
+- Wilson or Clopper-Pearson bounds on every rate.

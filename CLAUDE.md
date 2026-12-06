@@ -397,6 +397,21 @@ Do not use `gradlew connectedDebugAndroidTest` on an emulator that holds a set-u
   ((owner 2026-11-30, "Approve all five" on `docs/design-audit-2026-11-30.md`): on a round whose size is fixed in advance, at least 60 per class; with a ceiling on clean
   controls flagged; on two consecutive fresh rounds with frozen gates; plus an expert audit sample of approved cards)
   of seeded defects (wrong number, dropped qualifier, outdated step, unsafe-in-the-field step, wrong population…).
+  **Acceptance method (owner 2026-12-06, "Adopt it" on `docs/kb-research/card-gate-acceptance-method-2026-12-06.md`,
+  a Claude/Gemini/GPT Delphi consensus; it makes the rule above concrete):**
+  - Run an unsealed pilot first.
+  - Validate plants blind before sealing, with severity graded per defect. Replace invalid plants from a sealed
+    reserve; never void one after a miss.
+  - Qualify on two sealed rounds, each of 720 plants plus 100 adjudicated-clean controls.
+  - **0 critical misses.** Major misses are also 0 (the owner may relax this to at most 1 per class, with a pooled
+    95% bound of 1% or less).
+  - A catch is a block **with a finding on the planted line**.
+  - At most 15 of 100 clean holds per round: this is a safety limit.
+  - **A clinician audits every approved, phone-rendered card** (the "expert audit"). Without one, no medical card
+    ships.
+  - Each card has a signed validity manifest. Revocations travel by kit or phone share, and an old card shows an age
+    banner; there is no expiry.
+  - Any gate change, and each release, runs a 120-plant drift check.
   Gates, all fail-closed, any flag sends the card back to draft: `build.pl` quote/number check; evidence against the
   newest kit source (no mismatch or stale point); hostile review by **two model families, neither the drafter's**; the
   fact-checker model on every line against its quote. A pipeline approval records `approved_by: "pipeline vN"` and its
