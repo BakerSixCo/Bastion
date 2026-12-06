@@ -91,8 +91,8 @@ blockquote{margin:4px 0 0;padding:8px 12px;border-left:3px solid var(--ln);backg
     <span id="count">Loading cards…</span>
     <span id="save">Saved in this browser only</span>
     <span class="grow"></span>
-    <button class="btn" id="dlcsv" hidden>Download ratings (.csv)</button>
-    <button class="btn" id="dljson" hidden>Download ratings (.json)</button>
+    <button class="btn" id="dljson">Download my ratings</button>
+    <button class="btn" id="dlcsv">Download as spreadsheet (.csv)</button>
     <button class="btn" id="copy">Copy ratings</button>
   </div>
   <textarea id="copybox" readonly aria-label="Your ratings as text"></textarea>
@@ -123,7 +123,7 @@ blockquote{margin:4px 0 0;padding:8px 12px;border-left:3px solid var(--ln);backg
       <div><label for="rrole">Role</label>
         <select id="rrole"><option value="">Choose…</option><option>Paramedic</option><option>EMT</option><option>Wilderness EMT or WFR instructor</option><option>Nurse</option><option>Physician</option><option>Other</option></select></div>
       <div><label for="ryears">Years in practice</label><input type="number" id="ryears" min="0" max="70" inputmode="numeric"></div>
-      <p class="note">Your name, role and ratings go only to the BASTION project owner. If your ratings say "Saved in this browser only", download them when you finish and email the file back.</p>
+      <p class="note" id="privacy">Nothing is sent anywhere: your ratings stay in this browser on this device. When you finish (or to move to another device), press "Download my ratings" and email that file back to whoever sent you this page.</p>
       <div><label for="resume">Resume from a downloaded .json file</label><input type="file" id="resume" accept=".json,application/json"></div>
     </form>
   </div>
@@ -143,6 +143,7 @@ blockquote{margin:4px 0 0;padding:8px 12px;border-left:3px solid var(--ln);backg
   <article id="card" aria-live="polite"><p>Loading cards…</p></article>
 </main>
 
+<script type="application/json" id="cards-data"></script>
 <script>
 {
 const KEY = 'bastion-clinician-review-v1';
@@ -316,6 +317,11 @@ function csv() {
 }
 const fname = ext => `bastion-review-${(st.reviewer.name || 'reviewer').replace(/[^A-Za-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'reviewer'}-${new Date().toLocaleDateString('en-CA')}.${ext}`;
 async function save(ext, data) {
+  if (!dl) {
+    const a = document.createElement('a'), url = URL.createObjectURL(new Blob([data], {type: ext === 'csv' ? 'text/csv' : 'application/json'}));
+    a.href = url; a.download = fname(ext); document.body.append(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 5000); return;
+  }
   try { await dl.save({filename: fname(ext), data}); }
   catch (e) { if (e && e.code !== 'declined') $('#count').textContent = 'Download is not available here: use Copy ratings and paste into an email.'; }
 }
@@ -331,10 +337,12 @@ $('#copy').addEventListener('click', async () => {
 async function connect() {
   const use = n => (window.claude && window.claude.use) ? window.claude.use(n).catch(() => null) : Promise.resolve(null);
   const [d, u, w] = await Promise.all([use('db'), use('user'), use('downloads')]);
-  if (w) { dl = w; $('#dlcsv').hidden = false; $('#dljson').hidden = false; }
+  if (w) dl = w;
   if (!d || !u) { showSave(); return; }
   let uid = null; try { uid = await u.id(); } catch (e) {}
   if (!uid) { showSave(); return; }
+  let may = null; try { may = await u.can('data.write'); } catch (e) {}
+  if (may === false) { showSave(); return; }
   db = d; base = 'reviews/' + uid;
   try {
     const late = new Promise((_, no) => setTimeout(() => no({code: 'timeout'}), 10000));
@@ -342,7 +350,8 @@ async function connect() {
     const remote = {cards: {}, reviewer: who.exists ? who.data() : null};
     qs.docs.forEach(s => { remote.cards[s.id] = s.data(); });
     const before = JSON.parse(JSON.stringify(st.cards));
-    merge(remote); online = true; fillWho(); local(); renderList(); renderCard();
+    merge(remote); online = true; fillWho();
+    $('#privacy').textContent = 'Your ratings save as you go and only the BASTION project owner can read them; other reviewers cannot. You can also download a copy at any time.'; local(); renderList(); renderCard();
     for (const [id, rc] of Object.entries(before)) {
       const r = remote.cards[id];
       if (cards.some(c => c.id === id) && (!r || String(rc.updated || '') > String(r.updated || ''))) queue(base + '/cards/' + id, () => JSON.parse(JSON.stringify(st.cards[id])));
@@ -353,7 +362,8 @@ async function connect() {
 }
 
 fillWho(); showSave();
-fetch('cards.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
+const inline = $('#cards-data').textContent.trim();
+(inline ? Promise.resolve().then(() => JSON.parse(inline)) : fetch('cards.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })).then(d => {
   cards = d;
   if (matchMedia('(max-width:860px)').matches) $('#navd').open = false;
   go(location.hash.slice(1));

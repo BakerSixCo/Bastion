@@ -5,6 +5,9 @@ Blind by design: no review notes, status, drafter, reviewer, gate results or con
 SHA-256 of exactly this content, so every rating is tied to the text that was rated.
 
     python -I tools/clinician-review/build.py
+
+Also writes bastion-card-review.html: index.html with the cards inside, one file that works with no server and no
+internet (email it, or host it anywhere static). Ratings stay in the reviewer's browser until they download them.
 """
 import hashlib, json
 from pathlib import Path
@@ -22,3 +25,11 @@ for f in sorted(CARDS.glob("*.json")):
 out.sort(key=lambda r: r["title"].lower())
 (HERE / "cards.json").write_text("[\n" + ",\n".join(json.dumps(r, ensure_ascii=False) for r in out) + "\n]\n", encoding="utf-8")
 print(len(out), "cards,", (HERE / "cards.json").stat().st_size // 1024, "KB")
+
+SLOT = '<script type="application/json" id="cards-data"></script>'
+page = (HERE / "index.html").read_text(encoding="utf-8")
+assert page.count(SLOT) == 1, "cards-data slot missing from index.html"
+data = json.dumps(out, ensure_ascii=False, separators=(",", ":")).replace("<", chr(92) + "u003c")  # JSON escape for <
+one = HERE / "bastion-card-review.html"
+one.write_text(page.replace(SLOT, SLOT[:-9] + data + "</script>"), encoding="utf-8")
+print(one.name + ",", one.stat().st_size // 1024, "KB")
