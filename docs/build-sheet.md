@@ -269,6 +269,17 @@ with Meshtastic and ATAK").
     - simulated-use tests with about 15 lay users;
     - signed validity manifest, revocation by kit or phone share, an age banner;
     - a 120-plant drift check.
+15. **Chest-strap heart rate for pacing** (owner 2026-12-06, "I like the pacing part"; later, after the phone MVP;
+    trinity review in `docs/kb-research/wearables-trinity/`):
+    - **For:** the wearer only. A standard Bluetooth heart-rate chest strap (Heart Rate service 0x180D, for example
+      Polar H10, Garmin HRM, Wahoo TICKR) shown on the wearer's own phone, with heart-rate zones for pacing on hard,
+      hot days. A heart-rate trend could also go into the casualty log if the injured person wore one.
+    - **Not:** no diagnosis, no group or area alarm (the trinity, 3/3: mostly noise), and no heart rate sent over LoRa.
+      Wrist watches are not used (wrist readings are unreliable on the move; Apple Watch cannot feed Android).
+    - **Needs first:** an owner decision on Bluetooth permission. Scanning only for the heart-rate service keeps the
+      reason for the current "no Bluetooth" rule: BASTION never touches the Meshtastic radio. Heat-strain estimates
+      from heart rate have mixed evidence, so they are shown as a pacing aid, never as a warning of illness.
+    - **Related, not decided:** opt-in mesh buddy check-ins (the trinity's recommendation for group safety, 2/3).
 
 ## Owner decisions, 2026-12-01
 
