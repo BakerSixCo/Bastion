@@ -397,18 +397,23 @@ Do not use `gradlew connectedDebugAndroidTest` on an emulator that holds a set-u
   ((owner 2026-11-30, "Approve all five" on `docs/design-audit-2026-11-30.md`): on a round whose size is fixed in advance, at least 60 per class; with a ceiling on clean
   controls flagged; on two consecutive fresh rounds with frozen gates; plus an expert audit sample of approved cards)
   of seeded defects (wrong number, dropped qualifier, outdated step, unsafe-in-the-field step, wrong population…).
-  **Acceptance method (owner 2026-12-06, "Adopt it" on `docs/kb-research/card-gate-acceptance-method-2026-12-06.md`,
-  a Claude/Gemini/GPT Delphi consensus; it makes the rule above concrete):**
+  **Acceptance method (owner 2026-12-06, "Adopt it" then "Adopt all" on `docs/kb-research/card-gate-acceptance-method-2026-12-06.md`,
+  a three-round Claude/Gemini/GPT Delphi consensus; it makes the rule above concrete):**
+  - Keep a hazard register for each card (ISO 14971/FMEA): what happens if each line is wrong or missing. It sets each
+    defect's severity and the clinician's focus.
   - Run an unsealed pilot first.
-  - Validate plants blind before sealing, with severity graded per defect. Replace invalid plants from a sealed
-    reserve; never void one after a miss.
-  - Qualify on two sealed rounds, each of 720 plants plus 100 adjudicated-clean controls.
-  - **0 critical misses.** Major misses are also 0 (the owner may relax this to at most 1 per class, with a pooled
-    95% bound of 1% or less).
+  - Validate plants blind before sealing. Replace invalid plants from a sealed reserve; never void one after a miss.
+  - Qualify on two sealed rounds, each of 720 plants plus 100 adjudicated-clean controls, with bounds that count
+    variants of one card together.
+  - **0 critical misses;** a round stops at its first critical miss.
+  - Major misses: **at most 1 per class**, with a pooled 95% bound of 1% or less.
   - A catch is a block **with a finding on the planted line**.
   - At most 15 of 100 clean holds per round: this is a safety limit.
-  - **A clinician audits every approved, phone-rendered card** (the "expert audit"). Without one, no medical card
-    ships.
+  - Natural defects are measured too: a blind holdout of real draft defects, plus a capture-recapture estimate of what
+    the independent reviews both missed. Report both apart from the planted results.
+  - **A clinician audits every approved, phone-rendered card,** blind to the gate results, with about 10% seeded test
+    defects in the queue. The highest-severity cards get two clinicians. Without a clinician, no medical card ships.
+  - Simulated-use tests with about 15 lay users (IEC 62366-1) cover the highest-harm scenarios and the card layout.
   - Each card has a signed validity manifest. Revocations travel by kit or phone share, and an old card shows an age
     banner; there is no expiry.
   - Any gate change, and each release, runs a 120-plant drift check.

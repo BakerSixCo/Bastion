@@ -28,6 +28,8 @@ open tasks top to bottom; `checkin.py` prints the lane's list with live progress
 | # | Task | Status | Branch |
 |---|---|---|---|
 | 1 | [checklist-v3-1: severity-graded checklist, located scoring, blind control labels (owner 12-06: "Yes, do it")](tasks/checklist-v3-1.md) | ready | `chatgpt/checklist-v3-1` |
+| 2 | [hazard-register-1: a hazard register for every card (ISO 14971 / FMEA; owner 12-06 "Adopt all")](tasks/hazard-register-1.md) | ready | `chatgpt/hazard-register-1` |
+| 3 | [natural-defects-1: measure real draft defects, not only planted ones (owner 12-06 "Adopt all")](tasks/natural-defects-1.md) | ready | `chatgpt/natural-defects-1` |
 
 - Blocked: [lib-medical-labels-1](tasks/lib-medical-labels-1.md): needs converted sections and overlap labels on them (the Docling run, about 56 h left)
 

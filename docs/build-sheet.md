@@ -256,17 +256,19 @@ with Meshtastic and ATAK").
     (c) release key created now (`~/.bastion/`, not in git; the owner backs it up); (d) the wipe PIN wipes the whole
     phone on device-owner phones; (e) "zero wrong" rules are certified as measured bounds (≤1% at 95% on fresh sealed
     sets; planted-error rounds of fixed size, a control ceiling, two consecutive passes, an expert audit sample).
-14. **Card gate acceptance method** (owner 2026-12-06, "Adopt it"; `docs/kb-research/card-gate-acceptance-method-2026-12-06.md`,
-    a Claude/Gemini/GPT Delphi consensus; rules in CLAUDE.md):
-    - an unsealed pilot first;
-    - blind plant validation before sealing;
-    - two sealed rounds of 720 plants plus 100 adjudicated-clean controls;
-    - 0 critical misses, and major misses 0 for now;
-    - only located catches count;
-    - at most 15 of 100 clean holds per round;
-    - a clinician audits every approved card (owner to recruit; until then no medical card ships);
-    - signed validity manifest, revocation by kit or phone share, an age banner instead of expiry;
-    - a 120-plant drift check on any gate change and each release.
+14. **Card gate acceptance method** (owner 2026-12-06, "Adopt it" then "Adopt all";
+    `docs/kb-research/card-gate-acceptance-method-2026-12-06.md`, a three-round Claude/Gemini/GPT Delphi consensus; rules
+    in CLAUDE.md):
+    - a hazard register for each card;
+    - an unsealed pilot, then blind plant validation;
+    - two sealed rounds of 720 plants plus 100 clean controls, with cluster-aware bounds;
+    - 0 critical misses, stopping at the first; at most 1 major miss per class, pooled bound 1% or less;
+    - only located catches count; at most 15 of 100 clean holds;
+    - natural-defect holdout plus capture-recapture estimate;
+    - a clinician census, blind and seeded, with two clinicians on the highest-severity cards (owner to recruit);
+    - simulated-use tests with about 15 lay users;
+    - signed validity manifest, revocation by kit or phone share, an age banner;
+    - a 120-plant drift check.
 
 ## Owner decisions, 2026-12-01
 

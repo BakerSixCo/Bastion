@@ -2506,3 +2506,11 @@ rules in CLAUDE.md. Next, in order:
 4. After the pilot: plant validation, then two sealed rounds (720 plants plus 100 clean controls each). Round three
    is scored under the frozen version.
 5. App, later (Lane A): signed card validity manifest, revocation through the kit or phone share, and an age banner.
+6. Added 12-06 ("Adopt all", round 3):
+   - Lane D builds `hazard-register-1` (a per-card ISO 14971 register) and `natural-defects-1` (a holdout of real
+     defects plus capture-recapture).
+   - The scorer gains: the relaxed major rule, a stop at the first critical miss, and cluster-aware bounds.
+   - Owner: recruit **two** clinicians, so the highest-severity cards get a second review. The audit runs blind to the
+     gate results, with about 10% seeded test defects.
+   - Owner: arrange simulated-use tests (IEC 62366-1) with about 15 lay users on the highest-harm scenarios. Claude
+     drafts the protocol when the first cards near release.

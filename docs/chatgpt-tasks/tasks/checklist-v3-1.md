@@ -114,3 +114,10 @@ scorer must support it:
 - clean holds of at most 15 per 100 controls, timeouts included;
 - located catches only;
 - Wilson or Clopper-Pearson bounds on every rate.
+
+Amended 12-06 ("Adopt all"). The scorer also needs:
+- the major rule: at most 1 miss per class, with a pooled 95% bound of 1% or less;
+- **a stop at the first critical miss** (the round has failed, so it reports and ends);
+- **cluster-aware bounds**: plants from the same card count as one cluster. Use a design-based or card-level
+  bootstrap bound beside the naive Clopper-Pearson one, and say which one governs;
+- **planted results and natural-defect results reported separately** (`natural-defects-1`).
