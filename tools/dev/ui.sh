@@ -2,7 +2,7 @@
 # Tiny adb UI driver. Usage: source ui.sh; dump; texts; tap "Label"; shot name
 export MSYS_NO_PATHCONV=1
 ADB="$LOCALAPPDATA/Android/Sdk/platform-tools/adb.exe"
-SP="C:/Users/owner/AppData/Local/Temp/claude/db1e0671e10103a6/5348af1c-bc17-4fc7-b9f0-e76fbad2477a/scratchpad"
+SP="${SP:-${TMP:-/tmp}}"   # where ui.xml and screenshots go; set SP to your scratch folder
 dump() { "$ADB" shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1; "$ADB" exec-out cat /sdcard/ui.xml > "$SP/ui.xml"; }
 # print all visible text / content-desc values
 texts() { dump; grep -o -E '(text|content-desc)="[^"]+"' "$SP/ui.xml" | sed -E 's/^[a-z-]+="//; s/"$//' ; }

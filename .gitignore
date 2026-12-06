@@ -4,3 +4,6 @@ __pycache__/
 
 # IDE settings (Android Studio)
 .idea/
+
+# Live accelerator queue (machine-local paths, changes while jobs run)
+tools/gpu/queue.json

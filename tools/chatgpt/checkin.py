@@ -1,8 +1,8 @@
 """Check-in for a ChatGPT lane session: fetch, record a heartbeat Claude can verify, print the lane's orders.
 
-    python -I C:/Users/owner/StudioProjects/Bastion/tools/chatgpt/checkin.py                 # on start
-    python -I C:/Users/owner/StudioProjects/Bastion/tools/chatgpt/checkin.py --task kit-7    # when a task starts
-    python -I C:/Users/owner/StudioProjects/Bastion/tools/chatgpt/checkin.py --task kit-7 --done
+    python -I tools/chatgpt/checkin.py                 # on start
+    python -I tools/chatgpt/checkin.py --task kit-7    # when a task starts
+    python -I tools/chatgpt/checkin.py --task kit-7 --done
 
 Run it from your worktree: the folder sets the lane (Bastion-chatgpt = A ... Bastion-chatgpt5 = E). It writes
 bastion-checkin.json in the worktree's own git folder (time, lane, branch, task, state, origin head) and prints an ACK

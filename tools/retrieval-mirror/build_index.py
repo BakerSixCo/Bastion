@@ -18,7 +18,7 @@ from md_search_text import markdown_search_text
 from md_table_rows import find_table_rows, keep_row_whole
 
 
-DEFAULT_KIT = Path("C:/Users/owner/StudioProjects/Bastion/tools/kit")
+DEFAULT_KIT = Path(__file__).resolve().parents[1] / "kit"
 DEFAULT_DB = Path(__file__).with_name("index.sqlite3")
 
 # data/LibraryStore.kt:649–658, ai/SourceTier.kt:43–50

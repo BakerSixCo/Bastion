@@ -4,16 +4,17 @@ Run on the NEW PC, in PowerShell (not as administrator):
 
     C:\bastion-move\setup.ps1
 
-Use the same Windows user name as the old PC (owner): the emulator phones and Claude's
-memory have that path saved inside them.
+Use the same Windows user name as the old PC (pass it as -OldUser to be warned if it differs):
+the emulator phones and Claude's memory have that path saved inside them.
 It installs programs with winget (Windows asks you to approve each), moves the files into
 place, and prints what is left for you. Safe to run again: finished steps are skipped.
 #>
+param([string]$OldUser = '')
 $ErrorActionPreference = 'Stop'
 $src = $PSScriptRoot
 
-if ($env:USERNAME -ne 'owner') {
-    Write-Warning "This PC's user is '$env:USERNAME'; the old one was 'owner'. The emulator phones and Claude's memory expect C:\Users\owner."
+if ($OldUser -and $env:USERNAME -ne $OldUser) {
+    Write-Warning "This PC's user is '$env:USERNAME'; the old one was '$OldUser'. The emulator phones and Claude's memory expect C:\Users\$OldUser."
     if ((Read-Host 'Continue anyway? (y/n)') -ne 'y') { return }
 }
 
