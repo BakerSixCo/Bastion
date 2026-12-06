@@ -64,7 +64,9 @@ def page_count(path: Path) -> int:
         doc.close()
 
 
-def converter(threads: int = THREADS):
+def converter(threads: int = THREADS, device: str = "cpu"):
+    """device "xpu" runs Docling's layout and table models on the Intel Arc GPU; it needs the environment with
+    Intel's GPU build of PyTorch (tools/.venv-docling-xpu, 12-05)."""
     from docling.datamodel.accelerator_options import AcceleratorDevice, AcceleratorOptions
     from docling.datamodel.base_models import InputFormat
     from docling.datamodel.pipeline_options import PdfPipelineOptions, TableFormerMode
@@ -75,8 +77,10 @@ def converter(threads: int = THREADS):
     opts.do_table_structure = True
     opts.table_structure_options.mode = TableFormerMode.ACCURATE   # dose and timing tables matter
     opts.table_structure_options.do_cell_matching = True           # cell text from the PDF's own text layer
-    opts.accelerator_options = AcceleratorOptions(num_threads=threads, device=AcceleratorDevice.CPU)
+    opts.accelerator_options = AcceleratorOptions(num_threads=threads, device=AcceleratorDevice(device))
     settings = {"do_ocr": False, "table_mode": "accurate", "cell_matching": True, "threads": threads, "range": RANGE}
+    if device != "cpu":
+        settings["device"] = device
     return DocumentConverter(format_options={InputFormat.PDF: PdfFormatOption(pipeline_options=opts)}), settings
 
 
@@ -84,6 +88,8 @@ def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--only", help="convert only PDFs whose name contains this text")
     ap.add_argument("--threads", type=int, default=THREADS, help="CPU threads (default %(default)s)")
+    ap.add_argument("--device", choices=("cpu", "xpu"), default="cpu",
+                    help="where the layout and table models run (xpu = Intel GPU, needs tools/.venv-docling-xpu)")
     ap.add_argument("--dry", action="store_true", help="list the work, convert nothing")
     a = ap.parse_args(argv)
 
@@ -108,7 +114,7 @@ def main(argv=None) -> int:
 
     import docling
     from importlib.metadata import version
-    conv, settings = converter(a.threads)
+    conv, settings = converter(a.threads, a.device)
     done_pages = converted = 0
     started = time.time()
     for _, pages, name, pdf in work:
@@ -130,7 +136,7 @@ def main(argv=None) -> int:
                 tmp = dest / (rng + ".part")
                 res.document.save_as_json(tmp)
                 os.replace(tmp, dest / rng)
-                log["ranges"][rng] = {"seconds": round(time.time() - t, 1), "status": str(res.status)}
+                log["ranges"][rng] = {"seconds": round(time.time() - t, 1), "status": str(res.status), "device": a.device}
             except Exception as e:   # one bad range must not stop the library; it is recorded and retried next run
                 log["ranges"][rng] = {"seconds": round(time.time() - t, 1), "error": f"{type(e).__name__}: {e}"[:300]}
             log_path.write_text(json.dumps(log, indent=1), encoding="utf-8")
