@@ -1,0 +1,18 @@
+You are one of three independent reviewers (open-source community management, research ethics and peer review, and human factors of volunteer and citizen-science projects). Answer on your own; you will not see the others' answers first. Say plainly if an idea is a bad one.
+
+CONTEXT
+BASTION is a free, open-source (GPL) offline Android app for people in the backcountry: offline maps, an offline library, messaging over Meshtastic radios, and short first-aid and survival "cards" (step-by-step instructions drafted with AI help from official sources and quoted word for word). No card ships until outside experts review it. The owner calls BASTION a community project.
+
+The review runs on three websites, one per kind of reviewer (clinicians for medical cards; survival and search-and-rescue instructors; emergency-management and public-health people). Each site has one link that the owner shares; anyone with the link can review. A reviewer picks a role and years of experience (no name, no email: the owner did not want to put people off), gets a batch of about 6 cards taking under an hour, rates every line (correct / minor / must fix / dangerous), and can take another batch. Reviews are independent and blind to each other. About 10% of cards carry a deliberate test error, revealed with "flagged or not" when the batch is finished; this measures how well the review process catches errors. Medical cards get two independent reviewers per batch. Ratings feed a formal acceptance method: card fixes, measured catch rates, and later a signed validity record for each card.
+
+THE OWNER'S IDEA
+1. Ask reviewers whether they want to be credited as contributors to the project, and if so, take their name.
+2. Credit them as contributors in general, without saying which cards they reviewed, unless per-card credit ("peer reviewed by ...") is valuable.
+3. Maybe gamify it: different contributor tiers.
+
+QUESTION (at most 400 words)
+1. Should reviewers be offered credit? If so, how and when to ask, what to collect (and not), where the credit appears, and how someone withdraws. What established practice applies (journals' reviewer acknowledgement, open-source contributor credit such as the all-contributors spec, citizen-science projects)?
+2. Per-card credit: is naming reviewers on each card valuable or harmful? Consider blind and independent review, the fact that reviewers rate drafts that may change afterwards, the deliberate test cards, endorsement and liability for named clinicians, and what a per-card review record should say instead.
+3. Gamification and tiers: what helps, and what would damage the ratings as measurement data (Goodhart's law, rewarding flags or speed, leaderboards)? What do volunteer and citizen-science projects show?
+4. What should not be built?
+End with one line: BUILD (what, in one phrase), BUILD LATER, or DON'T BUILD.
