@@ -1,0 +1,25 @@
+You are one of three independent reviewers (emergency medicine and first-aid education, patient safety and medical-device risk management, and human factors). Answer on your own; you will not see the others' answers first. This is a challenge to an earlier unanimous position of yours, so say plainly whether you change it and why. Do not just agree with the owner, and do not just defend the earlier answer.
+
+CONTEXT
+BASTION is a free, open-source offline Android app for people in the backcountry, often hours or days from help, with no phone signal. Among other things it holds "cards": short step-by-step first-aid and survival instructions. Cards are written at build time on a PC by strong AI models from official sources (US Army manuals, CDC, FEMA, WHO and others), never generated on the phone. Every line carries a word-for-word quote of its source, shown under the card.
+- Automated gates before a card can be approved: (G1) a code check that every line is backed by a verbatim quote and that every number appears in a quote near the question's subject words, so a dose cannot come from the wrong table row; (G2) a check against the newest edition of the source; (G3, G4) two independent hostile reviews by two model families, neither the drafter's, that assume the card is wrong and dangerous; and a fact-checker model on every line against its quote. Any flag sends the card back to draft.
+- Measurement so far: the "planted-error test" (seeded defects such as a wrong number, a dropped qualifier, an unsafe step or a wrong population) has not yet shown 100% catch on the required sealed rounds. The natural error rate of approved cards is unknown. Separately, blind tests of the small on-phone models writing answers themselves were 49 to 61% wrong, which is why answers are now written at build time, not on the phone.
+- Today, when no approved card matches, the phone shows "not answered, read these": the official source pages and a search of the offline library (WikiMed and others). It never shows an AI-written answer.
+- 55 cards today; thousands are planned.
+- Earlier unanimous position (yours, adopted by the owner): an independent clinician audits every approved card before release; model audits cannot stand in, because the gates, the planted errors and the judges share blind spots; without a clinician, medical cards do not ship and the phone shows source pages. A later round proposed: a census of about 300 cards first, then acceptance sampling for non-critical cards, with critical-hazard cards (doses, airway, bleeding) always checked by a human.
+- The owner also stated on 2026-11-24: "never show a wrong answer". Expert review sites are built and ready (batches under an hour, about 10% seeded test errors).
+
+THE OWNER'S CHALLENGE
+"I wanted no human intervention. The information I am passing is best effort and makes no assumptions. It's better than nothing. Doing nothing could be more catastrophic."
+
+OPTIONS ON THE TABLE
+A. Keep the rule: human review of every card before release.
+B. Humans for a baseline (about 300 cards), then automated approval with human spot-check sampling; critical-hazard cards always human.
+C. No human gate: cards that pass the automated gates ship now, plainly labelled "machine-checked, not yet reviewed by an expert; check the quoted source under each step"; expert reviews continue in the background without blocking, and fix, pull or un-label cards.
+D. No human involvement at all.
+
+QUESTION (at most 450 words)
+1. Is the owner right that a gated, sourced card is "better than nothing" here? Is the alternative really nothing, given the source pages? Weigh the evidence on simplified instructions and cognitive aids for untrained people in emergencies against the risk of machine-condensed medical text.
+2. Choose among A to D, or propose a better option. For your choice, give the exact conditions: which cards, what the label says, what must pass first, what stops shipping (stop rules), and what humans do.
+3. What must not be done under any option?
+End with one line: CHOOSE <letter or "other: ..."> and whether you CHANGE or KEEP your earlier position.
