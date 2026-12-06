@@ -1,0 +1,17 @@
+## 1. Verdict — too weak as a release rule
+
+Two perfect planted rounds can still leave important failure modes untested. The owner’s rule also gives a pipeline with a true 0.1% planted miss rate only a 24% chance of passing, while leaving the audit of actual approvals unspecified. Keep zero tolerance for observed severe misses and make the audit of real approvals a binding release criterion.
+
+## 2. Proposed rule
+
+**Qualification.** Freeze the full pipeline, source policy, and eligible card scope. Run two fresh, sealed rounds with no feedback between them. Each round has 225 plants per class across all 12 classes and 500 clean controls. Randomize presentation and sample distinct scenario families within each class. Cover high-risk populations, source conflicts, and realistic omissions. Hold out scenario families from development and use the same production entry point throughout.
+
+**Scoring.** Pool the rounds as specified in advance. Require **zero misses on plants capable of causing serious harm or delaying urgent care**, **at most one miss per class across 450 plants**, and **at most 70 of 1,000 clean controls held**, including holds caused by timeouts. A catch requires a gate to block approval for a reason tied to the defect. Two qualified domain experts independently label severity, source support, and correctness while blinded to gate results. A third adjudicates disagreements. Log invalid plants and replace them from a sealed reserve in the same class before scores are revealed. A valid miss stays in the tally. If the reserve runs out, the round is invalid.
+
+**Release audit.** From each frozen lot of gate-approved cards, randomly sample the final phone-rendered cards before shipping. Require **zero adjudicated material defects** and a **98% one-sided upper bound of 0.1%** on the lot’s material-defect rate. A sample of 4,000 with zero defects meets that bound. For smaller finite lots, use the exact hypergeometric calculation and audit the whole lot if necessary. Experts check action lines, warnings, omissions, applicability, and current authoritative sources. Their findings govern the lot. Every card still earns approval through the five gates. Under the prespecified sampling designs, the class limits, clean ceiling, and first lot audit together use less than a 5% false-qualification budget at their respective limits.
+
+**Failure and monitoring.** A failed qualification blocks release. Diagnose the cause, add the case to regression tests, refreeze, and restart with two fresh sealed rounds. A failed lot audit quarantines the lot and triggers review of previously shipped cards exposed to the same failure. After launch, audit every new or revised lot, review incident reports as they arrive, and run 60 fresh plants per class quarterly. Any confirmed material defect in an approved card, severe sentinel miss, or two sentinel misses in one class suspends the affected scope pending investigation. Requalify after a material pipeline or scope change. Expire offline cards through a signed validity manifest, apply revocations on sync, and use the source-page fallback when approval expires.
+
+## 3. Main risk
+
+The gates, plant writers, and auditors can share the same blind spot, especially when a source supports each sentence but the card omits an action that matters in context. The confidence bounds quantify sampling error within the tested scope. They cannot quantify that shared blind spot or establish the risk of harm per use.

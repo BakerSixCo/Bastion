@@ -1,0 +1,132 @@
+ROUND 2 of a Delphi-style consensus. Three independent experts each proposed a method for the task below (round 1, shown anonymised as P1, P2, P3; one of them may be yours). Now: (1) name the most important flaw in EACH proposal, and check its statistics; (2) give your FINAL proposal, concise, with numbers, feasible under the real constraints below; (3) list what you concede from the others and what you still hold, and why. Answer from established practice; say where you are unsure. At most 700 words. Do not use tools.
+
+REAL CONSTRAINTS (not given in round 1)
+- The library has 55 cards today (52 reviewed drafts, 3 drafts); it may grow to a few hundred, not thousands.
+- Each frontier-model review is one subscription call: measured about 20 cards per hour per family (68 cards took 3 h 17 min); local 14B models are slower and weaker. A 1,000-card round costs about two days per family per gate.
+- Plants are written by a separate model lane on a weekly usage allowance.
+- No clinician is on hand today; one could be recruited at a cost (owner decision).
+- The phone never connects to the internet: updates and revocations reach it only through the owner's PC kit over USB or phone-to-phone file sharing.
+- If no card is approved, the phone shows the source pages, never unchecked AI text.
+
+THE TASK (as given in round 1)
+
+CONTEXT
+BASTION is an offline field-safety app (first aid, survival). Its answers are short "cards" (action lines + warnings, each backed by verbatim government/medical source quotes), written on a PC by strong models and approved only by an automated, fail-closed pipeline of five gates (a quote/number checker, an evidence check against the newest source, two hostile model reviews from different families, and a line-by-line fact-checker); any gate flag sends the card back to draft. The owner never approves cards by hand. If no card is approved for a question, the phone shows "not answered, read these" with the source pages; it never shows unchecked AI text. A wrong card could hurt someone. Measured so far: about 40% of drafted cards contain at least one real (material) defect before review.
+
+THE RULE (owner's)
+The pipeline may approve cards only after its planted-error test catches 100%: a separate lane plants one defect per card from 12 classes (wrong number/unit, changed age/weight band, contraindication removed, dropped qualifier, outdated step, hospital-only step, missing step, neighboring treatment, related-line swap, removed warning, unrelated quote, wrong order); round size fixed in advance, at least 60 per class (720+ planted); a ceiling on clean control cards flagged; two consecutive fresh rounds with frozen gates; plus an expert audit sample of approved cards. Until then, no card ships.
+
+NUMBERS
+- 0 misses in 60 per class bounds that class's miss rate at about 4.9% (95%, one-sided); 0 in 720 overall bounds it at about 0.42%.
+- Chance a gate passes two rounds (1,440 plants) with zero misses, by its true per-plant miss rate: 0.01% -> 87%; 0.05% -> 49%; 0.1% -> 24%; 0.5% -> under 0.1%.
+- Best single reviewer so far located 37/48 planted errors (77%) on a practice set and flagged 19/20 clean cards; the five gates together have not been measured on a full round yet.
+- For comparison, the owner accepted a different form for the phone's question-to-card matcher: "at most 1% wrong automatic matches at 95% confidence on a fresh sealed holdout", because "zero cannot be certified".
+
+
+ROUND 1 PROPOSALS
+
+===== P1 =====
+## 1. Verdict — too weak as a release rule
+
+Two perfect planted rounds can still leave important failure modes untested. The owner’s rule also gives a pipeline with a true 0.1% planted miss rate only a 24% chance of passing, while leaving the audit of actual approvals unspecified. Keep zero tolerance for observed severe misses and make the audit of real approvals a binding release criterion.
+
+## 2. Proposed rule
+
+**Qualification.** Freeze the full pipeline, source policy, and eligible card scope. Run two fresh, sealed rounds with no feedback between them. Each round has 225 plants per class across all 12 classes and 500 clean controls. Randomize presentation and sample distinct scenario families within each class. Cover high-risk populations, source conflicts, and realistic omissions. Hold out scenario families from development and use the same production entry point throughout.
+
+**Scoring.** Pool the rounds as specified in advance. Require **zero misses on plants capable of causing serious harm or delaying urgent care**, **at most one miss per class across 450 plants**, and **at most 70 of 1,000 clean controls held**, including holds caused by timeouts. A catch requires a gate to block approval for a reason tied to the defect. Two qualified domain experts independently label severity, source support, and correctness while blinded to gate results. A third adjudicates disagreements. Log invalid plants and replace them from a sealed reserve in the same class before scores are revealed. A valid miss stays in the tally. If the reserve runs out, the round is invalid.
+
+**Release audit.** From each frozen lot of gate-approved cards, randomly sample the final phone-rendered cards before shipping. Require **zero adjudicated material defects** and a **98% one-sided upper bound of 0.1%** on the lot’s material-defect rate. A sample of 4,000 with zero defects meets that bound. For smaller finite lots, use the exact hypergeometric calculation and audit the whole lot if necessary. Experts check action lines, warnings, omissions, applicability, and current authoritative sources. Their findings govern the lot. Every card still earns approval through the five gates. Under the prespecified sampling designs, the class limits, clean ceiling, and first lot audit together use less than a 5% false-qualification budget at their respective limits.
+
+**Failure and monitoring.** A failed qualification blocks release. Diagnose the cause, add the case to regression tests, refreeze, and restart with two fresh sealed rounds. A failed lot audit quarantines the lot and triggers review of previously shipped cards exposed to the same failure. After launch, audit every new or revised lot, review incident reports as they arrive, and run 60 fresh plants per class quarterly. Any confirmed material defect in an approved card, severe sentinel miss, or two sentinel misses in one class suspends the affected scope pending investigation. Requalify after a material pipeline or scope change. Expire offline cards through a signed validity manifest, apply revocations on sync, and use the source-page fallback when approval expires.
+
+## 3. Main risk
+
+The gates, plant writers, and auditors can share the same blind spot, especially when a source supports each sentence but the card omits an action that matters in context. The confidence bounds quantify sampling error within the tested scope. They cannot quantify that shared blind spot or establish the risk of harm per use.
+
+===== P2 =====
+**(1) Verdict: right in intent, wrong in shape.** Zero tolerance for critical errors is standard: c=0 acceptance
+sampling for critical defects. But the rule is harsh where harshness buys no safety, and silent where safety is
+actually decided.
+- **Harsh on chance.** It needs 1,440 of 1,440 catches. A gate that misses 1 in 1,000 passes only 24% of the time, and
+  one badly planted "defect" that isn't really wrong fails the whole round.
+- **Equal weight on every class.** A harmless line swap counts the same as a removed contraindication.
+- **Measures the wrong thing.** It measures misses on synthetic plants, but the claim users depend on is "an approved
+  card is wrong at most X% of the time". Natural defects (about 40% of drafts) may be harder to catch than plants, and
+  nothing measures approved cards directly or watches them after approval.
+
+**(2) Proposed rule.**
+- **A. The claim.** Approved cards contain a material defect at most 1% of the time at 95% confidence. This matches
+  Ask's matcher rule. Critical defects (wrong value or unit, wrong population band, missing contraindication,
+  hospital-only or outdated step, unsafe order, a citation that does not support the line) have zero tolerance
+  everywhere.
+- **B. Validate the plants before the round** (item validation). Every plant and every control is labelled blind by
+  two judges from families that run no gate, with a third on disagreement. A plant that is not a material defect is
+  dropped before sealing, never voided after a miss. Each valid plant is graded critical or major for its card.
+- **C. Planted-error qualification** (sensitivity, per class):
+  - a round has at least 60 valid plants per class (720 or more) and at least 100 adjudicated-clean controls;
+  - critical plants: 0 misses. Major plants: the upper 95% bound on the miss rate stays at or below 1% (with 500 major
+    plants, 0 or 1 miss passes and 2 fail);
+  - a "catch" means the deployed gate rejects the card **and** a material finding is located on the planted line, so
+    a stray flag earns nothing;
+  - two consecutive fresh rounds with frozen gates and pinned model versions. Any critical miss, or a breach of the
+    bound, means root cause, fix, a new frozen version and a fresh round, and the count restarts;
+  - spent rounds become tuning data.
+- **D. Clean ceiling** (throughput, not safety). False rejections by the two-family gate on adjudicated-clean controls,
+  with their 95% upper bound, at or below 25%, set before the round. This stops a "flag everything" gate from passing.
+- **E. Direct validation of approved cards** (the real target).
+  - Every approved card is blind-audited by two non-gate judges. While the library is in the hundreds, audit all of
+    them, not a sample.
+  - A qualified human (paramedic or wilderness medicine instructor) audits a stratified sample, at least 30 cards,
+    weighted toward high-risk topics. Models share blind spots that more models cannot remove.
+  - Release needs 0 confirmed critical defects, and the upper 95% bound on material defects at or below 1%.
+- **F. After approval.**
+  - Any confirmed defect in a shipped card pulls that card and triggers root cause and a fresh qualification round.
+  - A new source edition sends the cards it touches back through the gates.
+  - A change to any reviewer model, prompt or checker triggers re-qualification; agy and Codex models change silently,
+    so the version is checked on every run.
+  - Every release runs one fresh planted round as a drift check.
+
+**(3) Main risk.** The plants and judges are models, so correlated blind spots can make both the planted test and
+the audit look better than the truth. The human expert sample is the only fully independent check. If no expert is
+available, the 1% claim rests on models alone, and the release should say so. Second risk: the bar may never be met,
+so no cards ship; the fallback (source pages) is safe but less useful.
+
+===== P3 =====
+### (1) Verdict: Too harsh statistically, yet too weak on real-world validity
+
+The rule is **too harsh** in sampling form (`c=0` across 1,440 plants) and **too weak** on real-world validity.
+
+First, zero-acceptance plans have punitive operating characteristic curves: even an S-tier pipeline at 0.1% true miss rate fails 76% of attempts. Across 1,440 synthetic plants, tiny label noise causes deadlock, blocking safe cards from shipping. This contradicts the owner's matcher standard: zero cannot be certified—only an upper confidence bound (UCB).
+
+Second, it ignores two larger risks:
+- **False-positive base-rate trap:** At 40% pre-review defects, `P(defect|approved) = 0.40·FN / (0.40·FN + 0.60·(1−FP))`. With 95% clean rejection (like the current reviewer), a 1% miss rate yields **11.8%** defective approved cards.
+- **Synthetic-to-natural shift:** Perfect recall on single synthetic plants does not prove recall on subtler natural LLM errors, yet the expert audit lacks pass/fail bounds.
+
+### (2) Proposed S-Tier Method
+
+Replace two zero-miss planted rounds with a **two-stage, risk-stratified acceptance protocol** (Clopper-Pearson 95% one-sided UCBs targeting `<1%` critical risk) plus continuous statistical process control.
+
+**Round design & sizes (frozen gates, one sealed run per stage):**
+- **Stage 1 (Planted test):** **720** planted cards (60/class) blindly mixed with **240 human-verified clean controls** (960 total). Stratify into **Tier 1 Critical** (8 classes, 480 cards: wrong number/unit, age/weight band, removed contraindication/warning, outdated/hospital-only step, neighboring treatment, unrelated quote) and **Tier 2 Major** (4 classes, 240 cards: dropped qualifier, missing step, related-line swap, wrong order).
+- **Stage 2 (Natural-defect audit):** Run frozen gates on real drafts; draw **300 random approved cards** for blinded dual-clinician review (third resolves ties).
+
+**Pass criteria (95% one-sided UCB):**
+- **Stage 1 recall:** `<=1` Tier 1 miss (UCB `<=0.99%`), `<=2` total misses (UCB `<=0.87%`), `<=1` per class (UCB `<=7.7%`). Passes ~90% at 0.1% true miss rate; rejects >97% at 1.0%.
+- **Clean-card ceiling:** `<=60/240` verified clean controls flagged (`<=25%` observed, UCB `<=30%`), keeping approved defect rate `<=FN` (~0.94% at 1% FN) and preserving throughput.
+- **Stage 2 precision:** `0/300` critical defects (UCB `<=1.0%`) and `<=2/300` major defects (UCB `<=2.1%`).
+
+**Misses & bad plants:**
+Pre-qualify plants before execution (independent annotator check; dual-check 15%, `κ>=0.85`). Never drop plants post-hoc upon a miss. Blinded adjudicators review misses mixed with decoys: exclude confirmed invalid plants and recompute UCBs on valid counts, but `>2%` invalid rate voids the round to fix planting. Every confirmed miss requires root-cause analysis; any deterministic gate bug fails the round regardless of count.
+
+**After a failure:**
+Move the failed set into dev/regression (never reuse for certification). Fix root causes, re-freeze all five gates (models, prompts, code, thresholds), and run fresh sealed rounds.
+
+**Post-approval monitoring:**
+- **Blinded canaries:** Inject verified plants continuously at 5% of volume; any Tier 1 canary miss pauses auto-approval.
+- **Ongoing clinical audit:** Blinded dual-review of 5% of newly approved cards (min 50/month, oversampling new topics) with a CUSUM/SPRT circuit breaker halting approval if defect rate trends `>0.5%`, any critical defect escapes, or flag rate shifts `>10` points.
+- **Change control:** Any model, prompt, threshold, or source-schema update triggers fresh re-certification.
+
+### (3) Main Risk of This Proposal
+
+**Correlated natural blind spots plus offline recall lag.** Accepting `<1%` UCB tolerates small residual risk; worse, if a drafting model develops a *new systematic error* outside the 12 planted classes that fools both model families, canaries stay green until monthly audits catch it—after flawed cards already ship to offline phones where recalls are slow.
