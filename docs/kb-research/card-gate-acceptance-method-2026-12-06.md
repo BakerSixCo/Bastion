@@ -83,3 +83,25 @@ Every brief and all six answers are in `card-gate-delphi/`. All statistics were 
 
 `checklist-v3-1` (Lane D) is the step before the pilot: located findings, forced severity, and blind control labels.
 Round three stays sealed and is scored under the frozen version.
+
+## Round 3 (12-06): the relaxed option, and proven methods we had not used
+
+The owner asked for a suggestion that at least 2 of the 3 agree on: is this the right way, or is there a better proven
+method? The brief and the three answers are in `card-gate-delphi/round3-*` and `r3-*`. Claude sealed its answer
+first. **No one proposes replacing the method. All three say: keep it, and amend it.**
+
+| Suggestion | Agree | Proven basis |
+|---|---|---|
+| Major errors: allow at most 1 miss per class (pooled bound ≤1%) | 3/3 | ISO 2859 operating-characteristic curves; the clinician census is the backstop |
+| A hazard register per card (what happens if a line is wrong or missing) sets each defect's severity and the clinician's focus | 3/3 | ISO 14971:2019, FMEA |
+| Simulated-use tests: about 15 lay users act on the phone cards in the highest-harm scenarios, plus the shared card layout (wrong card picked, warning missed, finding the source page) | 2/3 (Gemini, GPT) | IEC 62366-1; FDA human-factors guidance (2016) |
+| A blind holdout of real draft defects, adjudicated and reported apart from planted ones | 2/3 (Gemini, GPT) | FDA/MHRA Good Machine Learning Practice (2021) |
+| Capture-recapture: estimate the real defects both reviewers missed from the overlap of independent reviews | 2/3 (Claude, Gemini) | Software inspections: Eick 1992; Briand 2000; Chao's estimators |
+| Clinicians blind to gate results, about 10% known defects seeded in their queue, two clinicians for the highest-severity cards | 2/3 (Claude, Gemini) | AGREE II; IOM 2011; automation-bias literature |
+| Stop a round at its first critical miss (it has already failed); keep the fixed round size for passing | 2/3 (Claude, Gemini; GPT keeps the fixed design) | Wald's SPRT; curtailed sampling (ISO 2859) |
+| Bounds that respect clustering: variants of the same card counted together | 2/3 (GPT, Gemini) | Clopper-Pearson for independent trials; cluster-aware design otherwise |
+
+Raised by only one of the three, so not suggested: smaller targeted plant rounds instead of 720 per round (Gemini);
+rehearsing offline revocation as part of release (GPT); treating the drift check as an investigation trigger (GPT).
+Conformal risk control (Gemini named it and Claude considered it) is not suggested: it adds little with a fixed
+fail-closed gate and about 55 cards.

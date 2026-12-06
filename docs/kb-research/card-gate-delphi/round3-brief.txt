@@ -1,0 +1,20 @@
+ROUND 3 of a three-expert consensus (you, and two other independent experts). Answer from established, proven practice; name the standard or the literature; say where you are unsure. At most 500 words. Do not use tools.
+
+CONTEXT
+BASTION is an offline field-safety phone app (first aid, survival). Answers are short "cards" (action lines + warnings, each backed by verbatim government/medical source quotes), drafted on a PC by strong AI models. About 40% of drafts contain at least one real defect. 55 cards today, a few hundred at most later. If no card is approved, the phone shows the source pages instead. Five automated fail-closed gates check each card (quote/number checker, evidence-vs-newest-source check, two hostile AI reviews from different model families, a line-by-line AI fact-checker); any flag sends the card back to draft.
+
+THE METHOD THE OWNER JUST ADOPTED (consensus of the three experts in rounds 1-2)
+1. Unsealed pilot first (about 60 planted errors + 20-30 clean cards).
+2. Planted errors (12 classes) validated blind before sealing; severity graded per planted error (critical = could directly cause serious harm, e.g. wrong dose, missing contraindication; major = a real error but less dangerous); invalid plants replaced from a sealed reserve, never voided after a miss.
+3. Two sealed rounds, each 720 planted errors (60 per class) + 100 adjudicated-clean controls, frozen and version-pinned. 0 critical misses. A catch counts only if the gate blocks the card with a finding on the planted line. At most 15 of 100 clean cards held per round (a safety limit: holding clean cards enriches the approved pile with missed defects).
+4. A clinician audits every approved, phone-rendered card before release; without one, no medical card ships.
+5. Signed validity manifest; revocations via the owner's PC kit or phone-to-phone sharing (no internet); an age banner, no expiry.
+6. A 120-plant drift check on any gate change and each release.
+
+OPEN CHOICE
+Major (non-critical) planted errors: STRICT = 0 misses allowed (the owner's original rule; at a true miss rate of 1 in 1,000 the gate passes both rounds only about 24% of the time, and each failure restarts weeks of work), or RELAXED = at most 1 miss per class across the two rounds (120 per class) with a pooled 95% upper bound of 1% or less on major misses. In round 2 two experts favoured RELAXED, one kept STRICT out of deference to the owner.
+
+QUESTIONS
+1. STRICT or RELAXED for major errors, given the clinician audit of every card? One-line reason.
+2. Is there an already-proven, better method (or a missing piece) for this problem that the method above has not used or thought about? Consider fields such as medical-device risk management, clinical content governance, software inspection and defect estimation, sequential acceptance sampling, high-reliability verification, and modern statistical guarantees for AI systems. For each idea: what it is, the standard or source, what it would replace or add here, and whether it is worth it at this scale (55 to a few hundred cards). Rank your top 3.
+3. Your bottom line: keep the adopted method as is, amend it (how), or replace it (with what)?
