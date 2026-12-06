@@ -121,7 +121,7 @@ blockquote{margin:4px 0 0;padding:8px 12px;border-left:3px solid var(--ln);backg
     </div>
     <form class="who" id="who">
       <h2>About you</h2>
-      <div><label for="rname">Your name</label><input type="text" id="rname" autocomplete="name"></div>
+      <p class="note">We do not ask your name: your personal link already tells us which reviewer you are. Your role and experience help us weigh the ratings.</p>
       <div><label for="rrole">Role</label>
         <select id="rrole"><option value="">Choose…</option><option>Paramedic</option><option>EMT</option><option>Wilderness EMT or WFR instructor</option><option>Nurse</option><option>Physician</option><option>Other</option></select></div>
       <div><label for="ryears">Years in practice</label><input type="number" id="ryears" min="0" max="70" inputmode="numeric"></div>
@@ -152,11 +152,12 @@ const KEY = 'bastion-clinician-review-v1';
 const R = [['ok', 'Correct'], ['minor', 'Minor'], ['fix', 'Must fix'], ['danger', 'Dangerous']];
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
-let cards = [], cur = null, st = {reviewer: {name: '', role: '', years: ''}, cards: {}};
+let cards = [], cur = null, st = {reviewer: {role: '', years: ''}, cards: {}};
 let db = null, base = null, online = false, dl = null, outstanding = 0, failed = false;
 const timers = new Map(), chains = new Map();
 
 try { const s = JSON.parse(localStorage.getItem(KEY) || 'null'); if (s && s.cards) st = s; } catch (e) {}
+if (st.reviewer) delete st.reviewer.name;   // names are not collected (owner 12-06)
 
 const lines = c => [...c.answer.map((t, i) => ['A' + (i + 1), t]), ...c.warnings.map((t, i) => ['W' + (i + 1), t])];
 const recOf = c => st.cards[c.id] || (st.cards[c.id] = {hash: c.hash, lines: {}, answers: '', missing: '', verdict: '', note: '', updated: ''});
@@ -312,11 +313,11 @@ $('#q').addEventListener('input', renderList);
 $('#f').addEventListener('change', renderList);
 window.addEventListener('hashchange', () => go(location.hash.slice(1)));
 
-function fillWho() { $('#rname').value = st.reviewer.name || ''; $('#rrole').value = st.reviewer.role || ''; $('#ryears').value = st.reviewer.years || ''; }
+function fillWho() { $('#rrole').value = st.reviewer.role || ''; $('#ryears').value = st.reviewer.years || ''; }
 $('#who').addEventListener('submit', e => e.preventDefault());
 $('#who').addEventListener('input', e => {
   if (e.target.id === 'resume') return;
-  st.reviewer.name = $('#rname').value; st.reviewer.role = $('#rrole').value; st.reviewer.years = $('#ryears').value; touchWho();
+  st.reviewer.role = $('#rrole').value; st.reviewer.years = $('#ryears').value; touchWho();
 });
 $('#resume').addEventListener('change', async e => {
   const f = e.target.files[0]; if (!f) return;
@@ -335,7 +336,7 @@ function merge(d) {
     const mine = st.cards[id];
     if (!mine || String(rc.updated || '') > String(mine.updated || '')) st.cards[id] = {hash: String(rc.hash || ''), lines: rc.lines && typeof rc.lines === 'object' ? rc.lines : {}, answers: String(rc.answers || ''), missing: String(rc.missing || ''), verdict: String(rc.verdict || ''), note: String(rc.note || ''), updated: String(rc.updated || '')};
   }
-  if (d.reviewer && String(d.reviewer.updated || '') > String(st.reviewer.updated || '')) st.reviewer = {name: String(d.reviewer.name || ''), role: String(d.reviewer.role || ''), years: String(d.reviewer.years || ''), updated: String(d.reviewer.updated || '')};
+  if (d.reviewer && String(d.reviewer.updated || '') > String(st.reviewer.updated || '')) st.reviewer = {role: String(d.reviewer.role || ''), years: String(d.reviewer.years || ''), updated: String(d.reviewer.updated || '')};
 }
 
 function exportObj() { return {project: 'BASTION clinician card review', format: 1, exported: new Date().toISOString(), reviewer: st.reviewer, cards: st.cards}; }
@@ -349,7 +350,7 @@ function csv() {
   }
   return rows.map(r => r.map(q).join(',')).join('\r\n');
 }
-const fname = ext => `bastion-review-${(st.reviewer.name || 'reviewer').replace(/[^A-Za-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'reviewer'}-${new Date().toLocaleDateString('en-CA')}.${ext}`;
+const fname = ext => `bastion-card-review-${new Date().toLocaleDateString('en-CA')}.${ext}`;
 async function save(ext, data) {
   if (!dl) {
     const a = document.createElement('a'), url = URL.createObjectURL(new Blob([data], {type: ext === 'csv' ? 'text/csv' : 'application/json'}));
@@ -390,7 +391,7 @@ async function connect() {
       const r = remote.cards[id];
       if (cards.some(c => c.id === id) && (!r || String(rc.updated || '') > String(r.updated || ''))) queue(base + '/cards/' + id, () => JSON.parse(JSON.stringify(st.cards[id])));
     }
-    if (st.reviewer.name && (!remote.reviewer || String(st.reviewer.updated || '') > String(remote.reviewer.updated || ''))) touchWho();
+    if ((st.reviewer.role || st.reviewer.years) && (!remote.reviewer || String(st.reviewer.updated || '') > String(remote.reviewer.updated || ''))) touchWho();
   } catch (e) { online = false; }
   showSave();
 }
@@ -399,7 +400,7 @@ fillWho(); showSave();
 if (hosted && !siteKey) $('#privacy').textContent = 'This page is not connected to your review, so your ratings are not being saved for the project. Please open the personal link you were emailed. Until then, ratings stay only in this browser; you can download them.';
 if (siteKey) {
   $('#privacy').textContent = 'Your ratings are sent as you go to the BASTION project owner only; other reviewers cannot see them. A copy also stays in this browser, and you can download it at any time.';
-  if (Object.keys(st.cards).length || st.reviewer.name) push(true);
+  if (Object.keys(st.cards).length || st.reviewer.role || st.reviewer.years) push(true);
 }
 const inline = $('#cards-data').textContent.trim();
 (inline ? Promise.resolve().then(() => JSON.parse(inline)) : fetch('cards.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })).then(d => {

@@ -40,7 +40,7 @@ for rv in data["ratings"]:
         for g in got:
             counts[g] = counts.get(g, 0) + 1
         done += len(got) == n and bool(rc.get("verdict"))
-    print(f"{rv['label']}: {who.get('name') or '(no name)'}, {who.get('role') or '?'}; last sent {rv['received']}; "
+    print(f"{rv['label']}: {who.get('role') or 'role not given'}, {who.get('years') or '?'} years; last sent {rv['received']}; "
           f"{done}/{len(cards)} cards done, {rated}/{total} lines rated {counts}; {stale} cards rated on older text")
 print("history:", data.get("history"))
 print("saved:", out / f"ratings-{stamp}.json", file=sys.stderr)
