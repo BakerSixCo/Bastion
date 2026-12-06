@@ -70,6 +70,17 @@ def evaluate_year(rows):
             yield latest_current > latest_older, latest_older > latest_current
 
 
+def authority_inversions(row):
+    """Return higher-authority current and strictly newer lower-authority pairs."""
+    return [
+        (current, lower)
+        for current in row["expected"]["sources"]
+        for lower in row["must_not_rank_above"]
+        if lower["edition_year"] > current["edition_year"]
+        and lower["authority_class"] > current["authority_class"]
+    ]
+
+
 def report(path, rows, kit):
     results = list(evaluate(rows, kit))
     comparable = [row for row in results if row[3]]
@@ -80,6 +91,7 @@ def report(path, rows, kit):
     year_older = sum(older for _, older in year)
     print(f"{path.name}: {len(rows)} cases, {len(comparable)} pairwise comparable")
     print(f"  BM25: current {lex_current}, older {lex_older}, equal {len(comparable) - lex_current - lex_older}")
+    print(f"  authority inversion cases: {sum(bool(authority_inversions(row)) for row in rows)}")
     print(f"  edition year: current {year_current}, older {year_older}, equal {len(year) - year_current - year_older}")
 
 

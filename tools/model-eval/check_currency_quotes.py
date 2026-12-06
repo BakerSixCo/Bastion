@@ -8,6 +8,7 @@ from hashlib import sha256
 import json
 import re
 import sys
+import unicodedata
 from pathlib import Path
 
 import pypdfium2 as pdf
@@ -61,6 +62,33 @@ def similar_prompts(first, second):
     return bool(a | b) and len(a & b) / len(a | b) >= 0.8
 
 
+def question_hash(question):
+    folded = unicodedata.normalize("NFKC", question).casefold()
+    words = re.findall(r"[^\W_]+", folded)
+    return sha256(" ".join(words).encode("utf-8")).hexdigest()
+
+
+def check_holdout_reuse(tuning, holdout, retired):
+    if retired["schema"] != 1 or not retired["holdouts"]:
+        raise ValueError("No retired holdout registry")
+    known = {row["id"] for row in tuning}
+    hashes = {question_hash(row["question"]) for row in tuning}
+    for record in retired["holdouts"]:
+        if not re.fullmatch(r"[0-9a-f]{64}", record["sha256"]) or not record["cases"]:
+            raise ValueError("Invalid retired holdout record")
+        for row in record["cases"]:
+            known.add(row["id"])
+            digest = row["question_sha256"]
+            if not re.fullmatch(r"[0-9a-f]{64}", digest):
+                raise ValueError("Invalid retired question digest")
+            hashes.add(digest)
+    for row in holdout:
+        if row["id"] in known or question_hash(row["question"]) in hashes:
+            raise ValueError("A holdout ID or normalized question was previously used")
+        if row.get("holdout_eligible") is not True:
+            raise ValueError("A holdout question is missing its fresh eligibility marker")
+
+
 def check(tuning, holdout, kit, holdout_hash):
     holdout_bytes = holdout.read_bytes()
     if sha256(holdout_bytes).hexdigest() != holdout_hash:
@@ -72,6 +100,9 @@ def check(tuning, holdout, kit, holdout_hash):
     groups = [{row["group"] for row in batch["questions"]} for batch in batches]
     if not all(groups) or groups[0] & groups[1]:
         raise ValueError("A split is empty or a topic appears in both splits")
+
+    retired_path = Path(__file__).with_name("currency-retired-holdouts.json")
+    check_holdout_reuse(*(batch["questions"] for batch in batches), json.loads(retired_path.read_bytes()))
 
     overlap = [
         set().union(*(leakage_keys(row) for row in batch["questions"]))
@@ -120,6 +151,9 @@ def check(tuning, holdout, kit, holdout_hash):
                 if outcome["lower_rank_sources_require_banner"] is not bool(lower):
                     raise ValueError(f"{identifier}: lower-ranked sources require the older guidance banner")
                 for source in [*gold, *lower]:
+                    authority = source["authority_class"]
+                    if type(authority) is not int or authority not in (1, 2, 3) or not source["authority_subject"]:
+                        raise ValueError(f"{identifier}: invalid authority class or subject")
                     year = source["edition_year"]
                     if type(year) is not int or not 1800 <= year <= 2100:
                         raise ValueError(f"{identifier}: invalid edition year")

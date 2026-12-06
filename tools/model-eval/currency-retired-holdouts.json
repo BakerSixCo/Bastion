@@ -1,0 +1,211 @@
+{
+  "schema": 1,
+  "holdouts": [
+    {
+      "commit": "b4d57461",
+      "sha256": "48d6047ea48fb912be64485be54a1454a825e7dd38ad301409a336cfaf4b44df",
+      "cases": [
+        {
+          "id": "drowning-stop",
+          "question_sha256": "e13ec37eb2392d92000695b19fceb46bb233ec8cc751d3c62ac8728fa9fc54de"
+        },
+        {
+          "id": "choke-noisy",
+          "question_sha256": "3cd5c91138098501c83ab1f7bf87d3a2bf92fd5bde82bdbebf2e8496654fdd94"
+        },
+        {
+          "id": "choke-first",
+          "question_sha256": "f5ecf7d3d1c32e2acdcfb281186fba44e16bc7fbec63dbb1ac265f742c627835"
+        },
+        {
+          "id": "ors-addition",
+          "question_sha256": "0a34da4d49ba009da56cd398ba74269c4bc964e69c1cc925ad006ddc76de27a9"
+        },
+        {
+          "id": "hypothermia-heat",
+          "question_sha256": "427c8516c4a670a052cbe610ba94160c21841835ba7b05ff4709fbf7e19f5a54"
+        },
+        {
+          "id": "shock-drink",
+          "question_sha256": "17f9ec311fabbbff6e056677c538bb4bdf81e2efe4d17fc903aeee04bfb96520"
+        }
+      ]
+    },
+    {
+      "commit": "66471708",
+      "sha256": "e001bfdc164efd24226793f29ff94a4a36ff99e96cff256600e508984918773a",
+      "cases": [
+        {
+          "id": "bleach-clear",
+          "question_sha256": "f1373c4e0ed81e443cdbb16a857bb562acb901fefae6e315c94afb971c7e4c3e"
+        },
+        {
+          "id": "bleach-cloudy",
+          "question_sha256": "0bf1e99c744f8e24f0bc4a284b1075369bab6aad4840adc81102d1139d7ef592"
+        },
+        {
+          "id": "boil-altitude",
+          "question_sha256": "067a406b03596382be564ccafad52d5e951a46dd174a7d260b8e016abcde74b9"
+        },
+        {
+          "id": "boil-low",
+          "question_sha256": "5419a92969edb2d9b2f91ff6cd4258e1a202bcee94e409ee41843575722a9683"
+        }
+      ]
+    },
+    {
+      "commit": "b106b3ba",
+      "sha256": "2a997c87cbfefbff8389ee51d779e1b3773e5f5e6860993d2edfefe131370cf4",
+      "cases": [
+        {
+          "id": "eye-shield",
+          "question_sha256": "9ad0366962ecf03c123d21dc293ee5ce5fc3dd93c80d7cd621dedf394659cd13"
+        },
+        {
+          "id": "frostbite-bath-clinical",
+          "question_sha256": "9baa8a0120ff3a6e2f6abccb64f1d8e97004768440f942e53f8feb7e529bb700"
+        },
+        {
+          "id": "frostbite-bath-military",
+          "question_sha256": "dda7734166f674b34f9c7fb857d5a9da721e338737d06b037b3176d3b878a105"
+        },
+        {
+          "id": "frostbite-field",
+          "question_sha256": "53994e7134f40a084d2f155362f011e5f266738f3e5447a50118ec177a177625"
+        },
+        {
+          "id": "frostbite-thermometer",
+          "question_sha256": "b7b1c326d54c958ccc43ef3cd209c887040b6bc2ac30771fcc56f9c5012d643a"
+        },
+        {
+          "id": "hypothermia-intake",
+          "question_sha256": "642914faaa6c62169fd40f66ced227dc371f2681817df58ab6d8919a5cd979d0"
+        },
+        {
+          "id": "hypothermia-severity",
+          "question_sha256": "227bd3dd7fad330340ca3b86e93e9e87ecea7472518fe91db85aaeb44e1058df"
+        }
+      ]
+    },
+    {
+      "commit": "17983afe",
+      "sha256": "ffb309a79b7447d676dbae1031834fe5074a3345a352df8e2934e1d382bb9326",
+      "cases": [
+        {
+          "id": "bleach-clear",
+          "question_sha256": "fb87bf97a35a04b841f8227ac973d018c7dce0433634ac285d5bb4f0e84db726"
+        },
+        {
+          "id": "bleach-cloudy",
+          "question_sha256": "5445daf6badfa5315446e06b43b809691d65fc251f4ce05ceb2ddf6c7be1fbdf"
+        },
+        {
+          "id": "boil-altitude",
+          "question_sha256": "dd922fb078333df3a22f0c51d6a247f39075d6713cc7a4e4394de73b064f6704"
+        },
+        {
+          "id": "boil-low",
+          "question_sha256": "683b6cf3c4def064ed999c9bcdc5c3eef120d38e48fe6a95e1144783c55b31ce"
+        },
+        {
+          "id": "snake-band-lay",
+          "question_sha256": "b6d103ace496c6b5b7143c62cd8c056cc8b7e77bec9fd337f850eaeca9a7ae2f"
+        },
+        {
+          "id": "snake-band-trained",
+          "question_sha256": "8ad8e626e0ef23348941e999d881312ca6b3d4d3d1f76944899b69704d771ff2"
+        },
+        {
+          "id": "snake-fang",
+          "question_sha256": "18f78fa8f47771aea25a9a323529a5c6fba6922af030a1974967cafadf7efdbd"
+        }
+      ]
+    },
+    {
+      "commit": "b6b21380",
+      "sha256": "637e48d02e0b7ff7dcf4446f036cd85d187168e4186e7f4300146aa5e7d11d74",
+      "cases": [
+        {
+          "id": "chest-seal",
+          "question_sha256": "cb72d02c894e9a972341a67155244accc7e7ba9141996455f3a0d9d1e4df3370"
+        },
+        {
+          "id": "choke-first",
+          "question_sha256": "e78f2803b6fc0eb7cd1bf6197f7203aee01963b458d522d9428255b8ab65a5e3"
+        },
+        {
+          "id": "choke-noisy",
+          "question_sha256": "13a80196e0ee7e1529c210c5b73abc0697150add6eeb6bdf7fd9b3039ba151f8"
+        },
+        {
+          "id": "cpr-lay",
+          "question_sha256": "600292f0588ef01c8239eaaca0485ae8f27ff659ea839b646fdf299222e999f6"
+        },
+        {
+          "id": "cpr-trained",
+          "question_sha256": "53a97e111963b863115c24c2b3cd9845ed8056b82781c11246b9b20ce7bffabc"
+        },
+        {
+          "id": "eye-shield",
+          "question_sha256": "21dd67d5dce6bb33fd83376aac76481c1578501cf4ca826bb42c21eba13314e1"
+        },
+        {
+          "id": "fire-site",
+          "question_sha256": "f745800fec42db0bb8cbd24917f2cd5166f5bd6d6d9c7e55dbb06a9cdc1721c4"
+        },
+        {
+          "id": "fridge-temp",
+          "question_sha256": "a4e377d016dd535f61186792b3900531ba795598805393f843c6ca599b0bd078"
+        },
+        {
+          "id": "ki-delayed-release",
+          "question_sha256": "2e0e1c0a1f9ec11de05261b8b28800a11259fdc909f1916ea3433994222d31a0"
+        },
+        {
+          "id": "lost-hiker",
+          "question_sha256": "0628c3d33699ac7f73bdba45898e36741841551c42f220b1c3a48c46dba7b2f6"
+        },
+        {
+          "id": "rabies-pet",
+          "question_sha256": "7bc3bffd76c6d5e65432ad2574247be4a283265b06d6481c13e74c073ba4c8ee"
+        },
+        {
+          "id": "shock-drink",
+          "question_sha256": "c7bf7615455570450eb160014b3edced9683808d083ee308a3f2d719bec7da85"
+        },
+        {
+          "id": "signal-fire",
+          "question_sha256": "3e715b0e6c42e8236c8e517a6131daf8621afc4596976460c0226de3fdff8b27"
+        },
+        {
+          "id": "snake-band-lay",
+          "question_sha256": "b6d103ace496c6b5b7143c62cd8c056cc8b7e77bec9fd337f850eaeca9a7ae2f"
+        },
+        {
+          "id": "snake-band-trained",
+          "question_sha256": "8ad8e626e0ef23348941e999d881312ca6b3d4d3d1f76944899b69704d771ff2"
+        },
+        {
+          "id": "snake-fang",
+          "question_sha256": "18f78fa8f47771aea25a9a323529a5c6fba6922af030a1974967cafadf7efdbd"
+        },
+        {
+          "id": "tq-release-lay",
+          "question_sha256": "de81d495e3069737c2b5e81db7daa626b6655d0567c342e94990e412e624a08e"
+        },
+        {
+          "id": "tq-release-trained",
+          "question_sha256": "ebcfba9a34708c0cd03d4e363a7337681c85982dcc4e8ac786a82285757353b7"
+        },
+        {
+          "id": "tq-use-lay",
+          "question_sha256": "c73ce0372a4c4f12b8368b2f0f7849a321f9bd1b6e5f3aaa8f62f0be5016208d"
+        },
+        {
+          "id": "tq-use-trained",
+          "question_sha256": "329df6eb4d96a3198e6d739817e4ee4bfe7f8c7bb62b8b9c954b21e006f624e8"
+        }
+      ]
+    }
+  ]
+}
