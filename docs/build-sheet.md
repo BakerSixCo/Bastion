@@ -279,7 +279,28 @@ with Meshtastic and ATAK").
     - **Needs first:** an owner decision on Bluetooth permission. Scanning only for the heart-rate service keeps the
       reason for the current "no Bluetooth" rule: BASTION never touches the Meshtastic radio. Heat-strain estimates
       from heart rate have mixed evidence, so they are shown as a pacing aid, never as a warning of illness.
-    - **Related, not decided:** opt-in mesh buddy check-ins (the trinity's recommendation for group safety, 2/3).
+    - **Related:** opt-in mesh buddy check-ins, approved as decision 16.
+16. **Mesh buddy check-ins** (owner 2026-12-06, "Buddy check ins approved"; after the phone MVP; the trinity's
+    recommendation for group safety, `docs/kb-research/wearables-trinity/consensus.md`; makes the "missed check-in
+    alarm" in the 11-22 build queue concrete). Standard method: lone-worker check-in practice, where the monitor, not
+    the worker's device, notices a missed check-in.
+    - **Opt-in per trip:** the group agrees on check-in times and buddy pairs; the trip and hunting pack templates
+      already hold a check-in schedule as text, and this makes it live.
+    - **Sending:** "OK" and "Need help" are fixed notices, sent only on the user's tap, on the private channel, one
+      whole message within `MeshBridge.MAX_BYTES`. A position is added only when the user chooses to share it, and it
+      is computed (`nav/Nav`). A local reminder comes before each check-in time.
+    - **Missed check-in:** the buddy's own BASTION notices that no "OK" arrived within the grace period, marks the
+      person overdue and prompts the buddy to follow up. No phone sends anything by itself, so the person in trouble
+      does not need to act.
+    - **Recognized only by a fixed leading marker**, chosen at design time (standing symbol rule), never by guessing at
+      wording. Received check-ins are data.
+    - **Honest states:** "handed to Meshtastic" on the fallback path; delivery state only through the pod. A check-in
+      that could not be sent is shown plainly.
+    - **Privacy:** check-in records expire after the trip and are erased by the wipe PIN. No heart rate or other body
+      data is sent.
+    - **Not decided:** a local "are you OK?" prompt on no movement, with a cancel countdown (trinity 2/3; GPT
+      advises no automatic distress alerts). Settle it against man-down device practice at design time. If it is
+      adopted, it only prompts on the phone and never transmits by itself.
 
 ## Owner decisions, 2026-12-01
 

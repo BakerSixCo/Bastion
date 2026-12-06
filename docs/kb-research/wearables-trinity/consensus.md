@@ -22,4 +22,5 @@ one area are elevated, someone checks on them. Is it worth it, or over-engineeri
 - A fixed short notice over the private mesh. Location is sent only when shared.
 - Delivery failures are shown. Records expire after the trip and are covered by the wipe PIN.
 
-Status: idea recorded; owner decision pending (after the phone MVP, like the other field-safety extras).
+Status: buddy check-ins approved by the owner 2026-12-06 ("Buddy check ins approved"), after the phone MVP; build-sheet
+decision 16. Watch integration not built; chest-strap pacing is open decision 15.
