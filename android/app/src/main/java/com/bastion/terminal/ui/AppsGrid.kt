@@ -4,6 +4,7 @@ import android.content.ActivityNotFoundException
 import android.content.Context
 import android.content.Intent
 import android.graphics.drawable.Drawable
+import android.provider.Telephony
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.Image
@@ -82,10 +83,7 @@ internal fun homeApps(c: Context): List<AppTile> {
     val pm = c.packageManager
     val tiles = ArrayList<AppTile>()
     tiles += AppTile("phone", "Phone", Intent(Intent.ACTION_DIAL), false, Icons.Filled.Phone)
-    tiles += AppTile(
-        "messages", "Messages",
-        Intent.makeMainSelectorActivity(Intent.ACTION_MAIN, Intent.CATEGORY_APP_MESSAGING), false, BastionIcons.Sms,
-    )
+    tiles += AppTile("messages", "Messages", messagesIntent(c), false, BastionIcons.Sms)
     for (choices in COMPANION_APPS) {
         val pkg = choices.firstOrNull { pm.getLaunchIntentForPackage(it) != null } ?: continue
         tiles += AppTile(pkg, DeviceManager.appLabel(c, pkg), pm.getLaunchIntentForPackage(pkg)!!, false, null)
@@ -96,6 +94,27 @@ internal fun homeApps(c: Context): List<AppTile> {
     }.sortedBy { it.label.lowercase() }.forEach { tiles += it }
     return tiles
 }
+
+/**
+ * The phone's own texting app, opened the way a launcher opens it, so the tile also shows that app's icon. It is the
+ * app holding Android's SMS role, else the only messaging app. The category selector used before opens Android's
+ * chooser when two apps can text (S24+ 12-05: Google and Samsung Messages), and kiosk mode blocks that chooser, so the
+ * tile did nothing and showed BASTION's icon. The selector stays only when no single app can be named.
+ */
+internal fun messagesIntent(c: Context): Intent {
+    val pm = c.packageManager
+    val handlers = runCatching {
+        pm.queryIntentActivities(Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_APP_MESSAGING), 0)
+            .map { it.activityInfo.packageName }
+    }.getOrDefault(emptyList())
+    val default = runCatching { Telephony.Sms.getDefaultSmsPackage(c) }.getOrNull()
+    return messagesPackage(default, handlers)?.let { pm.getLaunchIntentForPackage(it) }
+        ?: Intent.makeMainSelectorActivity(Intent.ACTION_MAIN, Intent.CATEGORY_APP_MESSAGING)
+}
+
+/** Which app the Messages tile opens: the SMS role holder, else the only messaging app; null lets Android choose. */
+internal fun messagesPackage(defaultSms: String?, handlers: List<String>): String? =
+    defaultSms?.takeIf { it.isNotBlank() } ?: handlers.distinct().singleOrNull()
 
 /** Where the Apps grid reads and changes its apps: the phone's, or a test's (AppsGridUiTest). */
 internal class AppsSource(

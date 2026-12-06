@@ -68,6 +68,10 @@ $sos = A shell cmd package resolve-activity --brief -a android.intent.action.CAL
 Check 'Phone app' ($dial -notmatch 'No activity found') 'something handles normal calls (dialer not hidden)' (($dial -split "`n")[-1])
 Check 'Messages app' ($text -notmatch 'No activity found') 'something handles texts (messaging not hidden)' (($text -split "`n")[-1])
 Check 'Emergency calls' ($sos -notmatch 'No activity found') 'the emergency call screen is reachable' (($sos -split "`n")[-1])
+# Home's Messages tile opens the app holding the SMS role. Without one it falls back to Android's chooser, which kiosk
+# mode blocks (S24+ 12-05: Google and Samsung Messages both installed, and the tile did nothing).
+$smsRole = ((A shell cmd role get-role-holders android.app.role.SMS) -join '').Trim()
+Check 'Default texting app' ($smsRole -match '^[\w.]+$') 'an app holds the SMS role (Home''s Messages tile opens it)' $smsRole
 # Kiosk mode must allow Android's install screen, or F-Droid cannot install anything (S24+ 12-01: kiosk was locked).
 $kiosk = A shell dumpsys activity activities
 if ($kiosk -match 'mLockTaskModeState=LOCKED') {
