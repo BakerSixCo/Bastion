@@ -31,4 +31,7 @@ tiers? Claude sealed its answer first (`answer-claude.md`, f93ed498), then Gemin
 card" needs reviewers whose qualification is known. With one shared link, that cannot be shown. Standard practice is
 how journal editors work: identity and qualification are known privately, and published reviews stay anonymous.
 
-Status: owner decision pending.
+**Owner decision 2026-12-06:** "One shared link and yes opt in". The opt-in credit is built: name only, after a
+finished batch, kept apart from the ratings, removal code, `CONTRIBUTORS.md`. The medical site keeps one shared link.
+So a medical card's review record must say what was measured: "reviewed by 2 reviewers who said they are clinicians".
+It must not say "2 clinicians" until reviewers' qualifications are known.

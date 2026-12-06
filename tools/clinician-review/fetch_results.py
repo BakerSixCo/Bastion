@@ -6,7 +6,11 @@ link; the site, its batches and its deliberate test errors live in the private B
 Ratings are private reviewer data: they are written to tools/clinician-review/results/ (gitignored) and must never be
 committed.
 
-    python -I tools/clinician-review/fetch_results.py
+    python -I tools/clinician-review/fetch_results.py [--write-contributors]
+
+With --write-contributors, the names of reviewers who opted in to credit (after a finished batch; trinity 2026-12-06)
+replace the reviewer list in CONTRIBUTORS.md, grouped by kind of reviewer, alphabetical. Glance at them before
+committing: the review link is shared, so a name could be junk.
 """
 import json, os, sys, urllib.request
 from collections import Counter
@@ -50,4 +54,19 @@ for site, s in data["sites"].items():
                   f"{'finished ' + a['finished'][:16] if a['finished'] else 'last saved ' + a['updated'][:16]}; "
                   f"{len(body['cards'])}/{len(b['items'])} cards touched, {mins:.0f} min on cards; {dict(ratings)}"
                   + (f"; {', '.join(caught)}" if caught else ""))
+credits = data.get("credits", [])
+print(f"\ncredit: {len(credits)} name(s) opted in", ", ".join(f"{c['name']} ({c['site']})" for c in credits))
+if "--write-contributors" in sys.argv:
+    heads = {"medical": "Medical cards", "survival": "Survival skills cards", "preparedness": "Emergency preparedness cards"}
+    md = lambda n: "".join("\\" + ch if ch in "\\`*_[]<>#|" else ch for ch in n)   # names are shown as plain text
+    lines = []
+    for site, head in heads.items():
+        names = sorted({c["name"] for c in credits if c["site"] == site}, key=str.casefold)
+        if names:
+            lines.append(f"**{head}:** " + ", ".join(md(n) for n in names) + "  ")
+    cf = HERE.parents[1] / "CONTRIBUTORS.md"
+    t = cf.read_text(encoding="utf-8")
+    a, b = t.index("-->", t.index("<!-- reviewers:start")) + 3, t.index("<!-- reviewers:end -->")
+    cf.write_text(t[:a] + "\n" + ("\n".join(lines) or "No reviewers listed yet.") + "\n" + t[b:], encoding="utf-8")
+    print("wrote", cf)
 print("\nsaved:", out / f"review-{stamp}.json", file=sys.stderr)
