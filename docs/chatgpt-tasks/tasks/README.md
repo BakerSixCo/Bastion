@@ -14,13 +14,10 @@ the prep list in `docs/kb-research/source-cards-trinity/consensus.md` is queued.
 `lay-sources-1` then `source-questions-1`, Lane C runs `html-tree-1`, and Lane A runs `source-list-phone-1` after
 `page-view-1`.
 
-**Slow down (owner 12-05: Claude has 17% of its week left until Monday 12-07, and every lane commit needs a Claude
-review).** After the 5-hour reset only Lanes A and D run: each finishes the open tasks on its list and then runs
-`idle_wait.py`. Lanes B and C stay off until Monday. A's later tasks (page view, one message, GPS off, wipe, hardening)
-are parked until then. Needed first (owner 12-04): anything that can put a wrong card, a security hole or a privacy
-leak on the phone; then what lets cards ship (current sources); then the library rebuild's critical path. ChatGPT has
-32% of its week until Thu 12-10 00:38. Work in order, nothing outside your list, the tests each task needs and no extra
-exploration. If the limit stops you mid-task, commit what you have as WIP with a one-line report.
+**Budget reset (owner 12-07: "Claude has reset").** Lanes A to D run their lists; Lane E stays decommissioned.
+ChatGPT's week runs until Thu 12-10 00:38. Needed first: anything that can put a wrong card, a security hole or a
+privacy leak on the phone, then the source-card pilot. Work in order, nothing outside your list, the tests each task
+needs and no extra exploration. If the limit stops you mid-task, commit what you have as WIP with a one-line report.
 
 ## Fields
 
