@@ -1,7 +1,7 @@
 {
   "seed": 202612041304,
   "algorithm": "minimum squared per-family imbalance with seeded order for ties",
-  "gold_commit": "c04240c5a0312b70e94bbd95a75d71752e4d4259",
+  "gold_commit": "c049b1ec360405da784393386d51b02e979f4b42",
   "gold_sha256": "886a0a4adfa0f5deb4d7bdea96230097d60b764bc9e12d1653f47bdff58e5463",
   "tuning": [
     {

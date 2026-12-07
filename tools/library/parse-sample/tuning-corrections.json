@@ -1,0 +1,541 @@
+{
+ "schemaVersion": 1,
+ "gold_sha256": "886a0a4adfa0f5deb4d7bdea96230097d60b764bc9e12d1653f47bdff58e5463",
+ "partition": "tuning",
+ "applied_by": "heading_audit.frozen_pages('tuning'); never to the holdout",
+ "note": "Each entry names the frozen value it replaces; the loader refuses an entry whose 'from' no longer matches. Recorded 2026-12-07 for lib-headings-5 (Claude), from lib-headings-4-fix item 6.",
+ "corrections": [
+  {
+   "doc": "docs/Finding Your Way with Map and Compass (2000).pdf",
+   "page": 1,
+   "target": "passages",
+   "index": 0,
+   "field": "path",
+   "from": [
+    "Finding Your Way with Map and Compass"
+   ],
+   "to": [],
+   "reason": "Convention (lib-headings-4-fix item 6): paths start below the document title. 'Finding Your Way with Map and Compass' is the publication's title (the PDF's metadata title and the large title line on page 1), not a section of it."
+  },
+  {
+   "doc": "docs/Finding Your Way with Map and Compass (2000).pdf",
+   "page": 1,
+   "target": "passages",
+   "index": 1,
+   "field": "path",
+   "from": [
+    "Finding Your Way with Map and Compass"
+   ],
+   "to": [],
+   "reason": "Convention (lib-headings-4-fix item 6): paths start below the document title. 'Finding Your Way with Map and Compass' is the publication's title (the PDF's metadata title and the large title line on page 1), not a section of it."
+  },
+  {
+   "doc": "docs/Finding Your Way with Map and Compass (2000).pdf",
+   "page": 1,
+   "target": "passages",
+   "index": 2,
+   "field": "path",
+   "from": [
+    "Finding Your Way with Map and Compass"
+   ],
+   "to": [],
+   "reason": "Convention (lib-headings-4-fix item 6): paths start below the document title. 'Finding Your Way with Map and Compass' is the publication's title (the PDF's metadata title and the large title line on page 1), not a section of it."
+  },
+  {
+   "doc": "docs/Finding Your Way with Map and Compass (2000).pdf",
+   "page": 1,
+   "target": "passages",
+   "index": 3,
+   "field": "path",
+   "from": [
+    "Finding Your Way with Map and Compass"
+   ],
+   "to": [],
+   "reason": "Convention (lib-headings-4-fix item 6): paths start below the document title. 'Finding Your Way with Map and Compass' is the publication's title (the PDF's metadata title and the large title line on page 1), not a section of it."
+  },
+  {
+   "doc": "docs/Finding Your Way with Map and Compass (2000).pdf",
+   "page": 1,
+   "target": "passages",
+   "index": 4,
+   "field": "path",
+   "from": [
+    "Finding Your Way with Map and Compass"
+   ],
+   "to": [],
+   "reason": "Convention (lib-headings-4-fix item 6): paths start below the document title. 'Finding Your Way with Map and Compass' is the publication's title (the PDF's metadata title and the large title line on page 1), not a section of it."
+  },
+  {
+   "doc": "docs/Finding Your Way with Map and Compass (2000).pdf",
+   "page": 1,
+   "target": "passages",
+   "index": 5,
+   "field": "path",
+   "from": [
+    "Finding Your Way with Map and Compass"
+   ],
+   "to": [],
+   "reason": "Convention (lib-headings-4-fix item 6): paths start below the document title. 'Finding Your Way with Map and Compass' is the publication's title (the PDF's metadata title and the large title line on page 1), not a section of it."
+  },
+  {
+   "doc": "docs/Finding Your Way with Map and Compass (2000).pdf",
+   "page": 1,
+   "target": "passages",
+   "index": 6,
+   "field": "path",
+   "from": [
+    "Finding Your Way with Map and Compass"
+   ],
+   "to": [],
+   "reason": "Convention (lib-headings-4-fix item 6): paths start below the document title. 'Finding Your Way with Map and Compass' is the publication's title (the PDF's metadata title and the large title line on page 1), not a section of it."
+  },
+  {
+   "doc": "docs/Finding Your Way with Map and Compass (2000).pdf",
+   "page": 1,
+   "target": "passages",
+   "index": 7,
+   "field": "path",
+   "from": [
+    "Finding Your Way with Map and Compass",
+    "From Near to Far: Distance"
+   ],
+   "to": [
+    "From Near to Far: Distance"
+   ],
+   "reason": "Convention (lib-headings-4-fix item 6): paths start below the document title. 'Finding Your Way with Map and Compass' is the publication's title (the PDF's metadata title and the large title line on page 1), not a section of it."
+  },
+  {
+   "doc": "docs/Finding Your Way with Map and Compass (2000).pdf",
+   "page": 1,
+   "target": "passages",
+   "index": 8,
+   "field": "path",
+   "from": [
+    "Finding Your Way with Map and Compass",
+    "From Near to Far: Distance"
+   ],
+   "to": [
+    "From Near to Far: Distance"
+   ],
+   "reason": "Convention (lib-headings-4-fix item 6): paths start below the document title. 'Finding Your Way with Map and Compass' is the publication's title (the PDF's metadata title and the large title line on page 1), not a section of it."
+  },
+  {
+   "doc": "docs/Finding Your Way with Map and Compass (2000).pdf",
+   "page": 1,
+   "target": "passages",
+   "index": 9,
+   "field": "path",
+   "from": [
+    "Finding Your Way with Map and Compass",
+    "From Here to There: Determining Direction"
+   ],
+   "to": [
+    "From Here to There: Determining Direction"
+   ],
+   "reason": "Convention (lib-headings-4-fix item 6): paths start below the document title. 'Finding Your Way with Map and Compass' is the publication's title (the PDF's metadata title and the large title line on page 1), not a section of it."
+  },
+  {
+   "doc": "docs/Finding Your Way with Map and Compass (2000).pdf",
+   "page": 1,
+   "target": "passages",
+   "index": 10,
+   "field": "path",
+   "from": [
+    "Finding Your Way with Map and Compass",
+    "From Here to There: Determining Direction"
+   ],
+   "to": [
+    "From Here to There: Determining Direction"
+   ],
+   "reason": "Convention (lib-headings-4-fix item 6): paths start below the document title. 'Finding Your Way with Map and Compass' is the publication's title (the PDF's metadata title and the large title line on page 1), not a section of it."
+  },
+  {
+   "doc": "docs/Finding Your Way with Map and Compass (2000).pdf",
+   "page": 1,
+   "target": "passages",
+   "index": 11,
+   "field": "path",
+   "from": [
+    "Finding Your Way with Map and Compass",
+    "From Near to Far: Distance"
+   ],
+   "to": [
+    "From Near to Far: Distance"
+   ],
+   "reason": "Convention (lib-headings-4-fix item 6): paths start below the document title. 'Finding Your Way with Map and Compass' is the publication's title (the PDF's metadata title and the large title line on page 1), not a section of it."
+  },
+  {
+   "doc": "docs/Finding Your Way with Map and Compass (2000).pdf",
+   "page": 1,
+   "target": "tables",
+   "index": 0,
+   "field": "path",
+   "from": [
+    "Finding Your Way with Map and Compass",
+    "From Near to Far: Distance"
+   ],
+   "to": [
+    "From Near to Far: Distance"
+   ],
+   "reason": "Convention (lib-headings-4-fix item 6): paths start below the document title. 'Finding Your Way with Map and Compass' is the publication's title (the PDF's metadata title and the large title line on page 1), not a section of it."
+  },
+  {
+   "doc": "docs/Finding Your Way with Map and Compass (2000).pdf",
+   "page": 1,
+   "target": "passages",
+   "index": 1,
+   "field": "anchor",
+   "from": "A topographic map tells you where things W are",
+   "to": "A topographic map tells you where things are",
+   "reason": "Malformed anchor: the frozen text interleaves letters from the neighbouring column or drops the paragraph's first letter, so it occurs nowhere on the page. Replaced by the same passage start as printed, read from the PDF text layer (PDFium) of this page; the passage and its path are unchanged by this entry."
+  },
+  {
+   "doc": "docs/Finding Your Way with Map and Compass (2000).pdf",
+   "page": 1,
+   "target": "passages",
+   "index": 2,
+   "field": "anchor",
+   "from": "These maps describe the shape of the a land.",
+   "to": "These maps describe the shape of the land.",
+   "reason": "Malformed anchor: the frozen text interleaves letters from the neighbouring column or drops the paragraph's first letter, so it occurs nowhere on the page. Replaced by the same passage start as printed, read from the PDF text layer (PDFium) of this page; the passage and its path are unchanged by this entry."
+  },
+  {
+   "doc": "docs/Finding Your Way with Map and Compass (2000).pdf",
+   "page": 1,
+   "target": "passages",
+   "index": 3,
+   "field": "anchor",
+   "from": "They show the distance between any two a places,",
+   "to": "They show the distance between any two places,",
+   "reason": "Malformed anchor: the frozen text interleaves letters from the neighbouring column or drops the paragraph's first letter, so it occurs nowhere on the page. Replaced by the same passage start as printed, read from the PDF text layer (PDFium) of this page; the passage and its path are unchanged by this entry."
+  },
+  {
+   "doc": "docs/Finding Your Way with Map and Compass (2000).pdf",
+   "page": 1,
+   "target": "passages",
+   "index": 5,
+   "field": "anchor",
+   "from": "Natural and manmade features are repre- s sented by",
+   "to": "Natural and manmade features are repre- sented by",
+   "reason": "Malformed anchor: the frozen text interleaves letters from the neighbouring column or drops the paragraph's first letter, so it occurs nowhere on the page. Replaced by the same passage start as printed, read from the PDF text layer (PDFium) of this page; the passage and its path are unchanged by this entry."
+  },
+  {
+   "doc": "docs/Finding Your Way with Map and Compass (2000).pdf",
+   "page": 1,
+   "target": "passages",
+   "index": 6,
+   "field": "anchor",
+   "from": "tandard symbols on all U.S. Geological F urvey (USGS)",
+   "to": "standard symbols on all U.S. Geological Survey (USGS)",
+   "reason": "Malformed anchor: the frozen text interleaves letters from the neighbouring column or drops the paragraph's first letter, so it occurs nowhere on the page. Replaced by the same passage start as printed, read from the PDF text layer (PDFium) of this page; the passage and its path are unchanged by this entry."
+  },
+  {
+   "doc": "docs/Finding Your Way with Map and Compass (2000).pdf",
+   "page": 1,
+   "target": "passages",
+   "index": 7,
+   "field": "anchor",
+   "from": "aps are made to scale; that is, there is",
+   "to": "Maps are made to scale; that is, there is",
+   "reason": "Malformed anchor: the frozen text interleaves letters from the neighbouring column or drops the paragraph's first letter, so it occurs nowhere on the page. Replaced by the same passage start as printed, read from the PDF text layer (PDFium) of this page; the passage and its path are unchanged by this entry."
+  },
+  {
+   "doc": "docs/Finding Your Way with Map and Compass (2000).pdf",
+   "page": 1,
+   "target": "passages",
+   "index": 8,
+   "field": "anchor",
+   "from": "convenient way of representing map n istance is by",
+   "to": "A convenient way of representing map distance is by",
+   "reason": "Malformed anchor: the frozen text interleaves letters from the neighbouring column or drops the paragraph's first letter, so it occurs nowhere on the page. Replaced by the same passage start as printed, read from the PDF text layer (PDFium) of this page; the passage and its path are unchanged by this entry."
+  },
+  {
+   "doc": "docs/Finding Your Way with Map and Compass (2000).pdf",
+   "page": 1,
+   "target": "passages",
+   "index": 9,
+   "field": "anchor",
+   "from": "o determine the direction, or bearing, rom one point",
+   "to": "To determine the direction, or bearing, from one point",
+   "reason": "Malformed anchor: the frozen text interleaves letters from the neighbouring column or drops the paragraph's first letter, so it occurs nowhere on the page. Replaced by the same passage start as printed, read from the PDF text layer (PDFium) of this page; the passage and its path are unchanged by this entry."
+  },
+  {
+   "doc": "docs/Finding Your Way with Map and Compass (2000).pdf",
+   "page": 1,
+   "target": "passages",
+   "index": 10,
+   "field": "anchor",
+   "from": "ne thing to remember is that a compass oes",
+   "to": "One thing to remember is that a compass does",
+   "reason": "Malformed anchor: the frozen text interleaves letters from the neighbouring column or drops the paragraph's first letter, so it occurs nowhere on the page. Replaced by the same passage start as printed, read from the PDF text layer (PDFium) of this page; the passage and its path are unchanged by this entry."
+  },
+  {
+   "doc": "docs/Finding Your Way with Map and Compass (2000).pdf",
+   "page": 2,
+   "target": "passages",
+   "index": 0,
+   "field": "path",
+   "from": [
+    "Finding Your Way with Map and Compass",
+    "From Here to There: Determining Direction"
+   ],
+   "to": [
+    "From Here to There: Determining Direction"
+   ],
+   "reason": "Convention (lib-headings-4-fix item 6): paths start below the document title. 'Finding Your Way with Map and Compass' is the publication's title (the PDF's metadata title and the large title line on page 1), not a section of it."
+  },
+  {
+   "doc": "docs/Finding Your Way with Map and Compass (2000).pdf",
+   "page": 2,
+   "target": "passages",
+   "index": 1,
+   "field": "path",
+   "from": [
+    "Finding Your Way with Map and Compass",
+    "From Here to There: Determining Direction"
+   ],
+   "to": [
+    "From Here to There: Determining Direction"
+   ],
+   "reason": "Convention (lib-headings-4-fix item 6): paths start below the document title. 'Finding Your Way with Map and Compass' is the publication's title (the PDF's metadata title and the large title line on page 1), not a section of it."
+  },
+  {
+   "doc": "docs/Finding Your Way with Map and Compass (2000).pdf",
+   "page": 2,
+   "target": "passages",
+   "index": 2,
+   "field": "path",
+   "from": [
+    "Finding Your Way with Map and Compass",
+    "From Here to There: Determining Direction"
+   ],
+   "to": [
+    "From Here to There: Determining Direction"
+   ],
+   "reason": "Convention (lib-headings-4-fix item 6): paths start below the document title. 'Finding Your Way with Map and Compass' is the publication's title (the PDF's metadata title and the large title line on page 1), not a section of it."
+  },
+  {
+   "doc": "docs/Finding Your Way with Map and Compass (2000).pdf",
+   "page": 2,
+   "target": "passages",
+   "index": 3,
+   "field": "path",
+   "from": [
+    "Finding Your Way with Map and Compass",
+    "From Here to There: Determining Direction"
+   ],
+   "to": [
+    "From Here to There: Determining Direction"
+   ],
+   "reason": "Convention (lib-headings-4-fix item 6): paths start below the document title. 'Finding Your Way with Map and Compass' is the publication's title (the PDF's metadata title and the large title line on page 1), not a section of it."
+  },
+  {
+   "doc": "docs/Finding Your Way with Map and Compass (2000).pdf",
+   "page": 2,
+   "target": "passages",
+   "index": 4,
+   "field": "path",
+   "from": [
+    "Finding Your Way with Map and Compass",
+    "From Here to There: Determining Direction"
+   ],
+   "to": [
+    "From Here to There: Determining Direction"
+   ],
+   "reason": "Convention (lib-headings-4-fix item 6): paths start below the document title. 'Finding Your Way with Map and Compass' is the publication's title (the PDF's metadata title and the large title line on page 1), not a section of it."
+  },
+  {
+   "doc": "docs/Finding Your Way with Map and Compass (2000).pdf",
+   "page": 2,
+   "target": "passages",
+   "index": 5,
+   "field": "path",
+   "from": [
+    "Finding Your Way with Map and Compass",
+    "Taking a compass bearing from a map:"
+   ],
+   "to": [
+    "Taking a compass bearing from a map:"
+   ],
+   "reason": "Convention (lib-headings-4-fix item 6): paths start below the document title. 'Finding Your Way with Map and Compass' is the publication's title (the PDF's metadata title and the large title line on page 1), not a section of it."
+  },
+  {
+   "doc": "docs/Finding Your Way with Map and Compass (2000).pdf",
+   "page": 2,
+   "target": "passages",
+   "index": 6,
+   "field": "path",
+   "from": [
+    "Finding Your Way with Map and Compass",
+    "Taking a compass bearing from a map:"
+   ],
+   "to": [
+    "Taking a compass bearing from a map:"
+   ],
+   "reason": "Convention (lib-headings-4-fix item 6): paths start below the document title. 'Finding Your Way with Map and Compass' is the publication's title (the PDF's metadata title and the large title line on page 1), not a section of it."
+  },
+  {
+   "doc": "docs/Finding Your Way with Map and Compass (2000).pdf",
+   "page": 2,
+   "target": "passages",
+   "index": 7,
+   "field": "path",
+   "from": [
+    "Finding Your Way with Map and Compass",
+    "Taking a compass bearing from a map:"
+   ],
+   "to": [
+    "Taking a compass bearing from a map:"
+   ],
+   "reason": "Convention (lib-headings-4-fix item 6): paths start below the document title. 'Finding Your Way with Map and Compass' is the publication's title (the PDF's metadata title and the large title line on page 1), not a section of it."
+  },
+  {
+   "doc": "docs/Finding Your Way with Map and Compass (2000).pdf",
+   "page": 2,
+   "target": "passages",
+   "index": 8,
+   "field": "path",
+   "from": [
+    "Finding Your Way with Map and Compass",
+    "A Word of Caution"
+   ],
+   "to": [
+    "A Word of Caution"
+   ],
+   "reason": "Convention (lib-headings-4-fix item 6): paths start below the document title. 'Finding Your Way with Map and Compass' is the publication's title (the PDF's metadata title and the large title line on page 1), not a section of it."
+  },
+  {
+   "doc": "docs/Finding Your Way with Map and Compass (2000).pdf",
+   "page": 2,
+   "target": "passages",
+   "index": 9,
+   "field": "path",
+   "from": [
+    "Finding Your Way with Map and Compass",
+    "Information"
+   ],
+   "to": [
+    "Information"
+   ],
+   "reason": "Convention (lib-headings-4-fix item 6): paths start below the document title. 'Finding Your Way with Map and Compass' is the publication's title (the PDF's metadata title and the large title line on page 1), not a section of it."
+  },
+  {
+   "doc": "docs/Finding Your Way with Map and Compass (2000).pdf",
+   "page": 2,
+   "target": "passages",
+   "index": 10,
+   "field": "path",
+   "from": [
+    "Finding Your Way with Map and Compass",
+    "Information"
+   ],
+   "to": [
+    "Information"
+   ],
+   "reason": "Convention (lib-headings-4-fix item 6): paths start below the document title. 'Finding Your Way with Map and Compass' is the publication's title (the PDF's metadata title and the large title line on page 1), not a section of it."
+  },
+  {
+   "doc": "docs/Finding Your Way with Map and Compass (2000).pdf",
+   "page": 2,
+   "target": "warnings",
+   "index": 0,
+   "field": "path",
+   "from": [
+    "Finding Your Way with Map and Compass",
+    "A Word of Caution"
+   ],
+   "to": [
+    "A Word of Caution"
+   ],
+   "reason": "Convention (lib-headings-4-fix item 6): paths start below the document title. 'Finding Your Way with Map and Compass' is the publication's title (the PDF's metadata title and the large title line on page 1), not a section of it."
+  },
+  {
+   "doc": "docs/Finding Your Way with Map and Compass (2000).pdf",
+   "page": 2,
+   "target": "passages",
+   "index": 6,
+   "field": "anchor",
+   "from": "(2) Center the compass where your I drawn line",
+   "to": "(2) Center the compass where your drawn line",
+   "reason": "Malformed anchor: the frozen text interleaves letters from the neighbouring column or drops the paragraph's first letter, so it occurs nowhere on the page. Replaced by the same passage start as printed, read from the PDF text layer (PDFium) of this page; the passage and its path are unchanged by this entry."
+  },
+  {
+   "doc": "docs/Finding Your Way with Map and Compass (2000).pdf",
+   "page": 2,
+   "target": "passages",
+   "index": 7,
+   "field": "anchor",
+   "from": "(3) To use this bearing, you must com- x",
+   "to": "(3) To use this bearing, you must com-",
+   "reason": "Malformed anchor: the frozen text interleaves letters from the neighbouring column or drops the paragraph's first letter, so it occurs nowhere on the page. Replaced by the same passage start as printed, read from the PDF text layer (PDFium) of this page; the passage and its path are unchanged by this entry."
+  },
+  {
+   "doc": "docs/Finding Your Way with Map and Compass (2000).pdf",
+   "page": 2,
+   "target": "passages",
+   "index": 9,
+   "field": "anchor",
+   "from": "or information on these and other USGS roducts and",
+   "to": "For information on these and other USGS products and",
+   "reason": "Malformed anchor: the frozen text interleaves letters from the neighbouring column or drops the paragraph's first letter, so it occurs nowhere on the page. Replaced by the same passage start as printed, read from the PDF text layer (PDFium) of this page; the passage and its path are unchanged by this entry."
+  },
+  {
+   "doc": "docs/Finding Your Way with Map and Compass (2000).pdf",
+   "page": 2,
+   "target": "passages",
+   "index": 10,
+   "field": "anchor",
+   "from": "or additional information, visit the sk.usgs.gov Web site or",
+   "to": "For additional information, visit the ask.usgs.gov Web site or",
+   "reason": "Malformed anchor: the frozen text interleaves letters from the neighbouring column or drops the paragraph's first letter, so it occurs nowhere on the page. Replaced by the same passage start as printed, read from the PDF text layer (PDFium) of this page; the passage and its path are unchanged by this entry."
+  },
+  {
+   "doc": "docs/Complete Guide to Home Canning (2009).pdf",
+   "page": 3,
+   "target": "passages",
+   "index": 0,
+   "field": "path",
+   "from": [
+    "Complete Guide to Home Canning"
+   ],
+   "to": [],
+   "reason": "Convention (lib-headings-4-fix item 6): paths start below the document title. 'Complete Guide to Home Canning' is the publication's title (the two-line title block on the cover, page 1, repeated as the half-title on page 3), not a section of it; the caution and notices on page 3 are front matter."
+  },
+  {
+   "doc": "docs/Complete Guide to Home Canning (2009).pdf",
+   "page": 3,
+   "target": "passages",
+   "index": 1,
+   "field": "path",
+   "from": [
+    "Complete Guide to Home Canning"
+   ],
+   "to": [],
+   "reason": "Convention (lib-headings-4-fix item 6): paths start below the document title. 'Complete Guide to Home Canning' is the publication's title (the two-line title block on the cover, page 1, repeated as the half-title on page 3), not a section of it; the caution and notices on page 3 are front matter."
+  },
+  {
+   "doc": "docs/Complete Guide to Home Canning (2009).pdf",
+   "page": 3,
+   "target": "passages",
+   "index": 2,
+   "field": "path",
+   "from": [
+    "Complete Guide to Home Canning"
+   ],
+   "to": [],
+   "reason": "Convention (lib-headings-4-fix item 6): paths start below the document title. 'Complete Guide to Home Canning' is the publication's title (the two-line title block on the cover, page 1, repeated as the half-title on page 3), not a section of it; the caution and notices on page 3 are front matter."
+  },
+  {
+   "doc": "docs/Complete Guide to Home Canning (2009).pdf",
+   "page": 3,
+   "target": "warnings",
+   "index": 0,
+   "field": "path",
+   "from": [
+    "Complete Guide to Home Canning"
+   ],
+   "to": [],
+   "reason": "Convention (lib-headings-4-fix item 6): paths start below the document title. 'Complete Guide to Home Canning' is the publication's title (the two-line title block on the cover, page 1, repeated as the half-title on page 3), not a section of it; the caution and notices on page 3 are front matter."
+  }
+ ]
+}

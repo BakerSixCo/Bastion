@@ -18,8 +18,29 @@ import headings  # noqa: E402
 import score_parse as scoring  # noqa: E402
 
 
+SAMPLE = Path(__file__).with_name("parse-sample")
+
+
+def apply_corrections(pages, payload, partition, gold_sha256):
+    """Recorded tuning-gold corrections (parse-sample/tuning-corrections.json), applied to the selected pages.
+    Fail closed: only the tuning partition, only the frozen gold they were written against, and every entry must
+    name the exact frozen value it replaces."""
+    if partition != payload["partition"] or payload["gold_sha256"] != gold_sha256:
+        raise ValueError("gold corrections do not belong to this partition or frozen gold")
+    index = {(page["doc"], page["page"]): page for page in pages}
+    for entry in payload["corrections"]:
+        page = index.get((entry["doc"], entry["page"]))
+        if page is None:
+            raise ValueError(f"gold correction outside the {partition} pages: {entry['doc']} p.{entry['page']}")
+        item = page[entry["target"]][entry["index"]]
+        if entry["field"] not in ("path", "anchor") or item[entry["field"]] != entry["from"]:
+            raise ValueError(f"gold correction does not match the frozen value: {entry['doc']} p.{entry['page']}")
+        item[entry["field"]] = entry["to"]
+    return pages
+
+
 def frozen_pages(partition):
-    split = headings.read_json(Path(__file__).with_name("parse-sample") / "heading-split.json")
+    split = headings.read_json(SAMPLE / "heading-split.json")
     blob = subprocess.check_output([
         "git", "show", f"{split['gold_commit']}:tools/library/parse-sample/gold.json",
     ])
@@ -29,6 +50,9 @@ def frozen_pages(partition):
     result = [page for page in json.loads(blob)["pages"] if (page["doc"], page["page"]) in selected]
     if len(result) != len(selected) or len(selected) != 30:
         raise ValueError("unexpected gold selection")
+    if partition == "tuning":
+        apply_corrections(result, headings.read_json(SAMPLE / "tuning-corrections.json"), partition,
+                          split["gold_sha256"])
     return result
 
 

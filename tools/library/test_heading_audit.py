@@ -48,6 +48,38 @@ class HeadingAuditTests(unittest.TestCase):
             with self.subTest(wanted=wanted, output=output):
                 self.assertEqual(heading_audit.classify(wanted, output), expected)
 
+    def test_gold_corrections_apply_only_to_the_tuning_pages_they_name(self):
+        import copy
+
+        pages = [{"doc": "d", "page": 1, "passages": [{"path": ["Title", "A"], "anchor": "bad W text"}],
+                  "tables": [], "warnings": []}]
+        payload = {"partition": "tuning", "gold_sha256": "g", "corrections": [
+            {"doc": "d", "page": 1, "target": "passages", "index": 0, "field": "path", "from": ["Title", "A"],
+             "to": ["A"], "reason": "title"},
+            {"doc": "d", "page": 1, "target": "passages", "index": 0, "field": "anchor", "from": "bad W text",
+             "to": "bad text", "reason": "malformed"}]}
+        fixed = heading_audit.apply_corrections(copy.deepcopy(pages), payload, "tuning", "g")
+        self.assertEqual(fixed[0]["passages"][0], {"path": ["A"], "anchor": "bad text"})
+        for partition, gold, data in (("holdout", "g", pages), ("tuning", "other", pages),
+                                      ("tuning", "g", [dict(pages[0], page=2)])):
+            with self.subTest(partition=partition, gold=gold):
+                with self.assertRaises(ValueError):
+                    heading_audit.apply_corrections(copy.deepcopy(data), payload, partition, gold)
+        stale = copy.deepcopy(payload)
+        stale["corrections"][1]["from"] = "something else"
+        with self.assertRaises(ValueError):
+            heading_audit.apply_corrections(copy.deepcopy(pages), stale, "tuning", "g")
+
+    def test_recorded_corrections_name_tuning_pages_only(self):
+        import json
+
+        split = json.loads((heading_audit.SAMPLE / "heading-split.json").read_text(encoding="utf-8"))
+        payload = json.loads((heading_audit.SAMPLE / "tuning-corrections.json").read_text(encoding="utf-8"))
+        tuning = {(entry["doc"], page) for entry in split["tuning"] for page in entry["pages"]}
+        self.assertEqual(payload["gold_sha256"], split["gold_sha256"])
+        self.assertTrue(all((entry["doc"], entry["page"]) in tuning and entry["reason"]
+                            for entry in payload["corrections"]))
+
     def test_leaf_numbers(self):
         self.assertEqual(heading_audit.leaf_number("4–1. Purpose"), "4-1")
         self.assertEqual(heading_audit.leaf_number("CHAPTER 4 GRIDS"), "4")
