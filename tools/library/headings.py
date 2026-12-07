@@ -84,7 +84,9 @@ def transformed(cm, tm):
     return e*A+f*C+E, e*B+f*D+F, math.hypot(a*A+b*C, a*B+b*D)
 
 
-def source_marks(pdf_page, number):
+def page_lines(pdf_page, *, body_band=True):
+    """Printed text lines as (baseline y, x, text, (size, bold, italic)), top to bottom. With body_band, running
+    heads and feet (top 7.5%, bottom 8.5% of the page) are left out."""
     fragments = []
     lower, upper = float(pdf_page.mediabox.bottom), float(pdf_page.mediabox.top)
     height = upper - lower
@@ -93,7 +95,7 @@ def source_marks(pdf_page, number):
         if not body.strip():
             return
         x,y,scale = transformed(cm,tm)
-        if not lower+.085*height < y < upper-.075*height:
+        if body_band and not lower+.085*height < y < upper-.075*height:
             return
         face = str(font.get("/BaseFont", "")) if font else ""
         size = round(float(size)*scale*2)/2
@@ -109,9 +111,7 @@ def source_marks(pdf_page, number):
             rows[-1].append(fragment)
         else:
             rows.append([fragment])
-
-    marks = []
-    style_counts = Counter()
+    lines = []
     for row in rows:
         pieces = sorted(row,key=lambda f:f[1])
         parts = [[]]
@@ -128,16 +128,23 @@ def source_marks(pdf_page, number):
             measures = Counter()
             for f in part:
                 measures[f[3:]] += len(f[2].strip())
-            style = measures.most_common(1)[0][0]
-            style_counts[style] += len(text)
-            level = numbering(text, style[1] or style[2])
-            if EXCLUDE.match(text) or len(text) < 4:
+            lines.append((part[0][0], part[0][1], text, measures.most_common(1)[0][0]))
+    return lines
+
+
+def source_marks(pdf_page, number):
+    marks = []
+    style_counts = Counter()
+    for y, x, text, style in page_lines(pdf_page):
+        style_counts[style] += len(text)
+        level = numbering(text, style[1] or style[2])
+        if EXCLUDE.match(text) or len(text) < 4:
+            continue
+        if level is not None or ((style[1] or style[2]) and 1 <= len(text.split()) <= 24):
+            if level is None and (text.endswith((",", ";")) or "..." in text
+                                  or re.search(r"\b(?:table|figure)\s+\d", text, re.I)):
                 continue
-            if level is not None or ((style[1] or style[2]) and 1 <= len(text.split()) <= 24):
-                if level is None and (text.endswith((",", ";")) or "..." in text
-                                      or re.search(r"\b(?:table|figure)\s+\d", text, re.I)):
-                    continue
-                marks.append(Mark(number, part[0][0], part[0][1], text, level, style))
+            marks.append(Mark(number, y, x, text, level, style))
     marks.sort(key=lambda m:(-m.y,m.x))
     if not marks:
         return marks, style_counts
@@ -231,7 +238,9 @@ def enough_match(left,right):
 
 
 def model_heading(text):
-    return not EXCLUDE.match(text) and not re.search(r"[.·]{3,}\s*\d+\s*$", text)
+    # Contents-list entries ("Darns ..... 6") and an archive's own notice are not headings of the publication.
+    return (not EXCLUDE.match(text) and not re.search(r"[.·]{3,}\s*\d+\s*$", text)
+            and not ARCHIVE_NOTICE.match(text))
 
 
 SENTENCE_WORDS = 12     # a proposed heading this long that ends in "." is a sentence (a bold callout), not a heading
@@ -257,17 +266,60 @@ def outline_exempt(publication, roots):
     return {title for title in publication if not any(is_cover_title(root, (title,)) for root in roots)}
 
 
-def publication_titles(reader, cover_marks):
+TITLE_SIZE = 18
+# The notice the USDA National Agricultural Library prints on page 1 of its scans; the publication starts after it.
+ARCHIVE_NOTICE = re.compile(r"^historic,?\s+archived\s+document\b", re.I)
+FRONT_MATTER = re.compile(r"^(?:(?:table\s+of\s+)?contents|foreword|preface|acknowledge?ments|abstract)\W*$", re.I)
+
+
+def archive_cover(lines):
+    return any(ARCHIVE_NOTICE.match(text) for _, _, text, _ in lines)
+
+
+def cover_title(lines):
+    """The title block of a cover: the largest type (at least 18 pt) and the lines of title-sized type printed
+    directly above or below it ("Complete Guide to" / "Home Canning"), top to bottom. A block that carries a
+    publisher number ("CHAPTER 1" / "INTRODUCTION") is a chapter opening, not a cover."""
+    sized = sorted((line for line in lines if line[3][0] >= TITLE_SIZE and model_heading(line[2])
+                    and not ARCHIVE_NOTICE.match(line[2])), key=lambda line: -line[0])
+    if not sized:
+        return []
+    start = max(range(len(sized)), key=lambda i: sized[i][3][0])
+    block = {start}
+    for step in (-1, 1):
+        i = start
+        while 0 <= i + step < len(sized) and (
+                abs(sized[i][0] - sized[i + step][0]) <= 1.6 * max(sized[i][3][0], sized[i + step][3][0])):
+            i += step
+            block.add(i)
+    if any(numbering(sized[i][2], True) is not None for i in block):
+        return []
+    return [sized[i][2] for i in sorted(block)]
+
+
+def publication_titles(reader, cover_lines, *, outline=None, first_headings=()):
+    """Titles that name the whole publication; section paths start below them.
+    Sources, in order: the PDF's metadata title; an outline whose single root has children (the root wraps the
+    document); the cover's title block. A scan whose page 1 is an archive notice has an image cover, so its title is
+    the caption title: the first heading in reading order that is not front matter (bibliographic practice:
+    the title at the head of the first page of text)."""
     metadata = reader.metadata
     title = getattr(metadata, "title", None)
     titles = {key(title)} if title and key(title) else set()
-    candidates = [mark for mark in cover_marks if mark.style and mark.level is None
-                  and admissible_heading(mark.text)]
-    if candidates:
-        largest = max(candidates, key=lambda mark: mark.style[0])
-        if largest.style[0] >= 18:
-            titles.add(key(largest.text))
-    return titles
+    paths = [path for entries in (outline or {}).values() for path, _ in entries]
+    if len({path[0] for path in paths}) == 1 and any(len(path) > 1 for path in paths):
+        titles.add(key(paths[0][0]))
+    if archive_cover(cover_lines):
+        caption = next((text for text in first_headings
+                        if not ARCHIVE_NOTICE.match(text) and not FRONT_MATTER.match(text.strip())), None)
+        if caption:
+            titles.add(key(caption))
+        return titles - {""}
+    block = cover_title(cover_lines)
+    if block:
+        titles.add(key(" ".join(block)))
+        titles.update(key(text) for text in block)
+    return titles - {""}
 
 
 def outline_path(path, aliases):
@@ -411,8 +463,10 @@ def assign(reader, sections, docling):
         by_page[min(row["pages"])].append(row)
     limit = max(by_page)
     outline = bookmark_paths(reader)
-    cover_marks, _ = source_marks(reader.pages[0], 1)
-    publication = publication_titles(reader, cover_marks)
+    first = [mark.text for number in sorted(docling) if number <= 6
+             for mark in sorted(docling[number], key=lambda mark: (-mark.y, mark.x))]
+    publication = publication_titles(reader, page_lines(reader.pages[0], body_band=False), outline=outline,
+                                     first_headings=first)
     roots = {path[0] for entries in outline.values() for path, _ in entries}
     publication = outline_exempt(publication, roots)
     outline_titles = {title for entries in outline.values() for path, _ in entries for title in path}

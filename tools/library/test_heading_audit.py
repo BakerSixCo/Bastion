@@ -175,12 +175,35 @@ class PublisherTreeTests(unittest.TestCase):
         from types import SimpleNamespace
 
         reader = SimpleNamespace(metadata=None)
-        cover = [headings.Mark(1, 640, 20, "Manual Title", None, (26, True, False)),
-                 headings.Mark(1, 560, 20, "Acknowledgments", None, (12, True, False))]
+        cover = [(640, 20, "Manual Title", (26, True, False)),
+                 (560, 20, "Acknowledgments", (12, True, False))]
         titles = headings.publication_titles(reader, cover)
         self.assertEqual(titles, {"manual title"})
         self.assertTrue(headings.is_cover_title("MANUAL TITLE", titles))
         self.assertFalse(headings.is_cover_title("Acknowledgments", titles))
+
+    def test_title_on_scanned_and_two_line_covers(self):
+        # lib-headings-4-fix item 5.
+        from types import SimpleNamespace
+
+        reader = SimpleNamespace(metadata=None)
+        two_lines = [(720, 214, "Complete Guide to", (30, False, False)), (687, 220, "Home Canning", (51, True, False)),
+                     (600, 74, "Agriculture Information Bulletin No. 539", (12, True, False))]
+        self.assertEqual(headings.publication_titles(reader, two_lines),
+                         {"complete guide to home canning", "complete guide to", "home canning"})
+        chapter = [(700, 72, "CHAPTER 1", (24, True, False)), (650, 72, "INTRODUCTION", (24, True, False))]
+        self.assertEqual(headings.publication_titles(reader, chapter), set())
+        archive = [(502, 139, "Historic, archived document", (24.5, True, False)),
+                   (470, 139, "Do not assume content reflects current", (24.5, False, False))]
+        self.assertEqual(headings.publication_titles(reader, archive,
+                                                     first_headings=["Historic, archived document", "Contents",
+                                                                     "ABCS OF MENDING", "Save Mending"]),
+                         {"abcs of mending"})
+        self.assertEqual(headings.publication_titles(reader, archive), set())
+        wrapped = {2: [(("Toolkit Title",), 700)], 5: [(("Toolkit Title", "Introduction"), 700)]}
+        self.assertEqual(headings.publication_titles(reader, [], outline=wrapped), {"toolkit title"})
+        flat = {2: [(("Purpose",), 700)], 5: [(("Appendix A",), 700)]}
+        self.assertEqual(headings.publication_titles(reader, [], outline=flat), set())
 
     def test_cover_title_is_an_exact_match_only(self):
         # lib-headings-4-fix item 2: the old suffix match dropped these real headings.
