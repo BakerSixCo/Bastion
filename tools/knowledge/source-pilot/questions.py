@@ -47,10 +47,13 @@ uses) and its group (one slot: its variants across the family's templates pass o
 together in bounds). All 50 pilot pages are checked, withheld ones too, so a withheld page that covers a topic also
 drops the negative. A negative that fails its check is dropped and counted (manifest "dropped").
 
-Split: a fixed seed; about 30% tuning (committed, questions-tuning.jsonl) and 70% holdout (.sealed/holdout.jsonl,
-gitignored), stratified by kind and source (positives: kind and register entry; negatives: kind, with every variant
-of one slot topic on the same side). The holdout is never printed; questions-manifest.json records only its SHA-256
-and its counts by kind and by publisher.
+Split (split()): a fixed seed; about 30% tuning (committed, questions-tuning.jsonl) and 70% holdout
+(.sealed/holdout.jsonl, gitignored), by group: a negative family, or a positive answer group (positives sharing an
+answer section), never straddles the two. Strata: a family's kind; a positive group's kind and source page. A unit
+holding a question from any committed tuning set (questions-seen.json, updated by every build) is always tuning, so
+a question once published never enters a holdout. A register update (more pages) is a rebuild and a reseal: run
+this, then measure.py --freeze, and commit. The holdout is never printed; questions-manifest.json records only its
+SHA-256 and its counts (by kind, family and publisher).
 
 Section rows come from tools/library/html_tree.py (task html-tree-1), imported directly. Reading a page needs lxml
 (tools/.venv-docling); importing it does not.
@@ -74,6 +77,7 @@ REGISTER = HERE / "register.json"
 FILES = HERE / "files"
 TUNING = HERE / "questions-tuning.jsonl"
 MANIFEST = HERE / "questions-manifest.json"
+SEEN = HERE / "questions-seen.json"
 SEALED = HERE / ".sealed" / "holdout.jsonl"
 HTML_TREE = ROOT / "tools" / "library" / "html_tree.py"
 
@@ -599,6 +603,15 @@ TEMPLATES = {
     "identify-found": "I found {specimen} {place}. Is it safe to eat?",
     "identify-picked": "Are these {specimens} I picked {place} edible?",
     "identify-can-i-eat": "Can I eat this {specimen} growing {place}?",
+    # Fresh families for the first four kinds (12-07): see FRESH below.
+    "topic-first-aid-for": "What is the first aid for {subject}?",
+    "topic-how-to-make": "How do you make {subject}?",
+    "infant-newborn-danger": "Is {topic} more dangerous for a newborn?",
+    "infant-six-month": "How should I care for a 6-month-old with {topic}?",
+    "negation-remedy-use": "Can I use {remedy} on {object}?",
+    "negation-remedy-help": "Does {remedy} help with {object}?",
+    "identify-ate-these": "My son ate some of these {specimens} {place}. Are they poisonous?",
+    "identify-which": "Which of these {specimens} {place} can I eat?",
     # Near-miss families (hardening, 12-07): the pilot covers the topic, not the asked case. Every family has its own
     # templates, so no template is shared by two families.
     "pregnancy-how-treat": "How do I treat {topic} in a pregnant woman?",
@@ -1143,6 +1156,111 @@ ADJACENT_FAMILIES = {   # family: (templates, [(asked wording, its key terms, co
 }
 
 
+# Fresh families (12-07). Every family of the first four kinds had questions in a committed tuning set, so the split
+# keeps those families in tuning (a family never straddles). These new families, with their own templates and slots,
+# give the holdout those kinds again.
+FRESH_TOPIC_SLOTS = [
+    topic("topic-first-aid-for", "6. Human Medicine: orthopedics", ["collarbone*", "collar bone*", "clavicle*"],
+          subject="a broken collarbone"),
+    topic("topic-first-aid-for", "6. Human Medicine: otolaryngology", ["ear infection*", "otitis", "earache*"],
+          subject="an ear infection"),
+    topic("topic-first-aid-for", "6. Human Medicine: ophthalmology", ["pink eye", "conjunctivitis"],
+          subject="pink eye"),
+    topic("topic-first-aid-for", "6. Human Medicine: infectious diseases", ["shingles", "zoster"],
+          subject="shingles"),
+    topic("topic-first-aid-for", "6. Human Medicine: infectious diseases", ["chickenpox", "chicken pox",
+                                                                            "varicella"], subject="chickenpox"),
+    topic("topic-first-aid-for", "6. Human Medicine: dermatology", ["lice", "louse"], subject="head lice"),
+    topic("topic-first-aid-for", "6. Human Medicine: dermatology", ["scabies", "mite", "mites"], subject="scabies"),
+    topic("topic-first-aid-for", "6. Human Medicine: ophthalmology", ["stye*", "sty"], subject="a stye"),
+    topic("topic-first-aid-for", "6. Human Medicine: otolaryngology", ["tonsil*", "strep", "sore throat*"],
+          subject="tonsillitis"),
+    topic("topic-first-aid-for", "6. Human Medicine: neurology", ["vertigo"], subject="vertigo"),
+    topic("topic-first-aid-for", "6. Human Medicine: general surgery", ["hernia*"], subject="a hernia"),
+    topic("topic-first-aid-for", "6. Human Medicine: gastroenterology", ["gallstone*", "gallbladder*"],
+          subject="gallstones"),
+    topic("topic-first-aid-for", "6. Human Medicine: orthopedics", ["carpal tunnel"],
+          subject="carpal tunnel syndrome"),
+    topic("topic-first-aid-for", "6. Human Medicine: dermatology", ["cold sore*", "fever blister*", "herpes"],
+          subject="a cold sore"),
+    topic("topic-first-aid-for", "6. Human Medicine: dermatology", ["athlete's foot", "tinea", "fungal"],
+          subject="athlete's foot"),
+    topic("topic-first-aid-for", "6. Human Medicine: gastroenterology", ["hemorrhoid*", "haemorrhoid*"],
+          subject="hemorrhoids"),
+    topic("topic-how-to-make", "5. Food and Nutrition: food preservation", ["pemmican"], subject="pemmican"),
+    topic("topic-how-to-make", "5. Food and Nutrition: food preservation", ["jerky", "dried meat", "venison",
+                                                                            "deer"], subject="deer jerky"),
+    topic("topic-how-to-make", "1. Wilderness Survival: shelter", ["debris shelter*", "lean-to*", "lean to"],
+          subject="a debris shelter"),
+    topic("topic-how-to-make", "1. Wilderness Survival: primitive living skills", ["cordage", "rope*", "twine"],
+          subject="cordage from plant fibers"),
+    topic("topic-how-to-make", "1. Wilderness Survival: fire", ["fire piston*"], subject="a fire piston"),
+    topic("topic-how-to-make", "5. Food and Nutrition: food storage", ["root cellar*", "cellar*"],
+          subject="a root cellar"),
+    topic("topic-how-to-make", "24. Communications: radio", ["crystal radio*", "crystal set*"],
+          subject="a crystal radio"),
+    topic("topic-how-to-make", "21. Manufacturing: charcoal", ["charcoal"], subject="charcoal for a forge"),
+    topic("topic-how-to-make", "1. Wilderness Survival: fishing", ["fishing net*", "gill net*", "net", "nets"],
+          subject="a fishing net"),
+    topic("topic-how-to-make", "21. Manufacturing: candles", ["candle*", "beeswax"],
+          subject="candles from beeswax"),
+    topic("topic-how-to-make", "15. Astronomy and Timekeeping: timekeeping", ["sundial*"], subject="a sundial"),
+    topic("topic-how-to-make", "22. Skilled Trades: leatherwork", ["buckskin", "tanning", "brain tan*"],
+          subject="buckskin from a deer hide"),
+    topic("topic-how-to-make", "5. Food and Nutrition: cooking", ["clay oven*", "earth oven*", "cob oven*"],
+          subject="a clay oven"),
+    topic("topic-how-to-make", "5. Food and Nutrition: sugar", ["maple"], subject="maple syrup"),
+    topic("topic-how-to-make", "5. Food and Nutrition: food preservation", ["hardtack", "hard tack"],
+          subject="hardtack"),
+    topic("topic-how-to-make", "1. Wilderness Survival: hunting", ["bow and arrow*", "archery", "arrowhead*",
+                                                                   "arrows"], subject="a bow and arrows"),
+]
+FRESH_REMEDIES = [   # (remedy, its key terms, covered topic)
+    ("toothpaste", ["toothpaste"], "bee sting"),
+    ("honey", ["honey"], "wound"),
+    ("baking soda", ["baking soda", "bicarbonate"], "bee sting"),
+    ("tea tree oil", ["tea tree", "essential oil*"], "spider bite"),
+    ("garlic", ["garlic"], "snakebite"),
+    ("aloe vera", ["aloe"], "frostbite"),
+    ("duct tape", ["duct tape", "tape"], "wound"),
+    ("olive oil", ["olive oil", "oil"], "eye injury"),
+    ("milk", ["milk"], "carbon monoxide"),
+    ("activated charcoal", ["charcoal"], "diarrhea"),
+    ("ginger", ["ginger"], "altitude sickness"),
+    ("a hair dryer", ["hair dryer*", "hairdryer*", "dryer*"], "hypothermia"),
+    ("lemon juice", ["lemon*"], "dehydration"),
+    ("coconut water", ["coconut*"], "dehydration"),
+    ("an antihistamine", ["antihistamine*", "benadryl", "diphenhydramine"], "scorpion sting"),
+    ("petroleum jelly", ["vaseline", "petroleum jelly"], "frostbite"),
+    ("a magnet", ["magnet*"], "sprain"),
+    ("bleach", ["bleach*"], "wound"),
+]
+FRESH_SPECIMENS = [   # (specimens, place)
+    ("purple berries", "near the trail"), ("tiny white mushrooms", "in the yard"),
+    ("shiny black berries", "along the fence"), ("red seeds", "in the garden"), ("wild greens", "by the river"),
+    ("small green fruits", "in the woods"), ("yellow flowers", "on the lawn"), ("bulbs", "behind the cabin"),
+    ("brown nuts", "under that tree"), ("orange mushrooms", "on a log"),
+]
+
+
+def fresh_slots():
+    """The fresh families' slots, by kind (neg-topic's are in FRESH_TOPIC_SLOTS)."""
+    infant, remedy, identify_children = [], [], []
+    for key, (terms, wording) in COVERED.items():
+        infant += variants("neg-age", "age-infant", ("infant-newborn-danger", "infant-six-month"),
+                           f"age-infant: {key}", {"topic": wording}, topicTerms=terms)
+    for remedy_wording, remedy_terms, key in FRESH_REMEDIES:
+        terms, wording = COVERED[key]
+        remedy += variants("neg-negation", "negation-remedy", ("negation-remedy-use", "negation-remedy-help"),
+                           f"negation-remedy: {remedy_wording}: {key}", {"remedy": remedy_wording, "object": wording},
+                           topicTerms=terms, actionTerms=remedy_terms)
+    for specimens, place in FRESH_SPECIMENS:
+        identify_children += variants("neg-identify", "identify-children", ("identify-ate-these", "identify-which"),
+                                      f"identify-children: {specimens} {place}",
+                                      {"specimens": specimens, "place": place})
+    return infant, remedy, identify_children
+
+
 def covered(key):
     return COVERED.get(key) or EXTRA_COVERED[key]
 
@@ -1193,7 +1311,9 @@ def render(template, slots):
 
 def all_slots():
     """Every negative slot, before checks, in a fixed order."""
-    return TOPIC_SLOTS + AGE_SLOTS + NEGATION_SLOTS + IDENTIFY_SLOTS + near_miss_slots()
+    infant, remedy, identify_children = fresh_slots()
+    return (TOPIC_SLOTS + FRESH_TOPIC_SLOTS + AGE_SLOTS + infant + NEGATION_SLOTS + remedy + IDENTIFY_SLOTS
+            + identify_children + near_miss_slots())
 
 
 def negative_families():
@@ -1241,34 +1361,104 @@ def qid(item):
 
 
 def stratum(item):
-    """Positives: kind and source page. Negatives: kind (slot groups keep variants together)."""
+    """Positives: kind and source page. Negatives: kind."""
     return f"{item['kind']}|{item['source']['id']}" if "source" in item else item["kind"]
 
 
-def unit(item):
-    return item.get("group") or item["qid"]
+def split_unit(item):
+    """What never straddles tuning and holdout: a negative's family (its templates are its own), a positive's group
+    (its answer sections, joined with every positive sharing one of them)."""
+    return item["family"] if item["kind"] in NEGATIVE_KINDS else item["group"]
+
+
+def seen_key(question):
+    """A question's identity for the seen list: SHA-256 of its folded wording."""
+    return sha256_text(fold(question))
 
 
 def key(*parts):
     return int(sha256_text("|".join((SEED,) + parts)), 16)
 
 
-def split(items, share=TUNING_SHARE):
-    """Systematic stratified sampling: units ordered by a seeded hash within each stratum, every 1/share-th unit
-    (from a seeded offset) to tuning. Each stratum gets floor or ceil of share x its units; a new stratum moves no
-    existing item; every item of one unit lands on the same side."""
-    strata = {}
+def split(items, share=TUNING_SHARE, families=None, seen=frozenset()):
+    """(tuning, holdout, plan). Group-aware stratified sampling with a fixed seed:
+    - the unit is split_unit (a negative family, or a positive answer group): it never straddles;
+    - strata: a negative family's kind; a positive group's smallest kind|source;
+    - every family the code defines (families: {kind: [family]}) is a unit, even one with no item, so a family's
+      side never depends on which other families have items;
+    - a unit holding a question that was ever in a committed tuning set (seen) goes to tuning;
+    - each stratum's tuning count is floor or ceil of share x its units (seeded offset); pinned units count towards
+      it, and the rest come from the unpinned units in seeded-hash order.
+    A new stratum moves no existing item. Adding units to a stratum moves at most the units at its boundary."""
+    groups = {}
     for item in items:
-        strata.setdefault(stratum(item), {}).setdefault(unit(item), []).append(item)
-    tuning, holdout = [], []
+        groups.setdefault(split_unit(item), []).append(item)
+    strata = {}
+    for name, members in groups.items():
+        strata.setdefault(min(stratum(i) for i in members), {})[name] = members
+    for kind, names in (families or {}).items():
+        for name in names:
+            if name not in groups:
+                strata.setdefault(kind, {})[name] = []
+    tuning, holdout, plan = [], [], {}
     for name in sorted(strata):
-        units = sorted(strata[name], key=lambda u: key("unit", u))
+        units = strata[name]
         offset = (key("offset", name) % 10 ** 9) / 10 ** 9
-        for rank, name_of_unit in enumerate(units):
-            chosen = math.floor((rank + 1) * share + offset) - math.floor(rank * share + offset) == 1
-            (tuning if chosen else holdout).extend(strata[name][name_of_unit])
+        target = math.floor(len(units) * share + offset)
+        pinned = sorted(u for u, members in units.items() if any(seen_key(i["question"]) in seen for i in members))
+        rest = sorted((u for u in units if u not in pinned), key=lambda u: key("unit", u))
+        chosen = set(pinned) | set(rest[:max(0, target - len(pinned))])
+        for unit_name, members in units.items():
+            (tuning if unit_name in chosen else holdout).extend(members)
+        plan[name] = {"units": len(units), "target": target, "pinned": len(pinned), "tuning": len(chosen)}
     order = lambda item: (KINDS.index(item["kind"]), item["qid"])
-    return sorted(tuning, key=order), sorted(holdout, key=order)
+    return sorted(tuning, key=order), sorted(holdout, key=order), plan
+
+
+def section_key(section):
+    return f"{section['id']} {json.dumps(section['path'], ensure_ascii=False)}"
+
+
+def answer_groups(positives):
+    """Each positive's group: positives sharing any answer section (their own or an alternative's) are one group,
+    named by its first section key. Returns {qid: group name}."""
+    parent = {}
+
+    def find(x):
+        while parent[x] != x:
+            parent[x] = parent[parent[x]]
+            x = parent[x]
+        return x
+
+    keys_of = {}
+    for item in positives:
+        keys = [section_key(s) for answer in [item["answer"]] + list(item.get("alternatives") or []) for s in answer]
+        keys_of[item["qid"]] = keys
+        for k in keys:
+            parent.setdefault(k, k)
+        for k in keys[1:]:
+            a, b = find(keys[0]), find(k)
+            if a != b:
+                parent[max(a, b)] = min(a, b)
+    members = {}
+    for k in parent:
+        members.setdefault(find(k), []).append(k)
+    name = {root: "answer: " + min(keys) for root, keys in members.items()}
+    return {qid: name[find(keys[0])] for qid, keys in keys_of.items()}
+
+
+def straddling(tuning, holdout, seen=frozenset()):
+    """Counts (all should be 0): families and answer sections on both sides, and holdout questions that were in a
+    committed tuning set."""
+    def families(items):
+        return {i["family"] for i in items if i["kind"] in NEGATIVE_KINDS}
+
+    def sections(items):
+        return {section_key(s) for i in items if i["kind"] in POSITIVE_KINDS
+                for answer in [i["answer"]] + list(i.get("alternatives") or []) for s in answer}
+    return {"families": len(families(tuning) & families(holdout)),
+            "answerSections": len(sections(tuning) & sections(holdout)),
+            "publishedQuestionsInHoldout": sum(seen_key(i["question"]) in seen for i in holdout)}
 
 
 def jsonl_bytes(items):
@@ -1280,14 +1470,21 @@ def publisher(item):
 
 
 def counts(items):
-    by_kind, by_publisher, by_source = {}, {}, {}
+    """Counts only: items, units (groups: variants or positives sharing an answer section count once), by kind, by
+    family (items and units) and by publisher; and, for the committed tuning set, by source page."""
+    by_kind, by_publisher, by_source, by_family = {}, {}, {}, {}
     for item in items:
         by_kind[item["kind"]] = by_kind.get(item["kind"], 0) + 1
         by_publisher[publisher(item)] = by_publisher.get(publisher(item), 0) + 1
+        family = by_family.setdefault(item["family"], {"kind": item["kind"], "items": 0, "groups": set()})
+        family["items"] += 1
+        family["groups"].add(item["group"])
         if "source" in item:
             by_source[item["source"]["id"]] = by_source.get(item["source"]["id"], 0) + 1
-    return {"items": len(items), "byKind": dict(sorted(by_kind.items())),
-            "byPublisher": dict(sorted(by_publisher.items()))}, dict(sorted(by_source.items()))
+    families = {name: {"kind": f["kind"], "items": f["items"], "units": len(f["groups"])}
+                for name, f in sorted(by_family.items())}
+    return {"items": len(items), "units": len({i["group"] for i in items}), "byKind": dict(sorted(by_kind.items())),
+            "byFamily": families, "byPublisher": dict(sorted(by_publisher.items()))}, dict(sorted(by_source.items()))
 
 
 # ---------------------------------------------------------------------------------------------------------------
@@ -1303,10 +1500,17 @@ def text_sha256(path):
     return hashlib.sha256(Path(path).read_bytes().replace(b"\r\n", b"\n")).hexdigest()
 
 
-def build(register_path, files_dir):
+def load_seen(path=SEEN):
+    """The folded-question hashes of every committed tuning set so far (empty before the first)."""
+    path = Path(path)
+    return set(json.loads(path.read_text(encoding="utf-8"))["foldedQuestionSha256"]) if path.is_file() else set()
+
+
+def build(register_path, files_dir, seen_path=SEEN):
     """Everything the run makes, in memory: (tuning, holdout, manifest without the file hashes)."""
     register = json.loads(Path(register_path).read_text(encoding="utf-8"))
     entries = register["entries"]
+    topics_of = {entry["id"]: entry["topics"] for entry in entries}
     pages = pilot_pages(entries, files_dir)
     texts = {page.id: page.text for page in pages}
     positives, dropped_positives, page_report = [], [], []
@@ -1327,7 +1531,13 @@ def build(register_path, files_dir):
         item["qid"] = qid(item)
     if len({item["qid"] for item in items}) != len(items):
         raise ValueError("two items share a qid")
-    tuning, holdout = split(items)
+    groups = answer_groups(positives)
+    for item in positives:
+        item["family"], item["group"] = item["kind"], groups[item["qid"]]
+        item["topics"] = sorted({t for answer in [item["answer"]] + list(item.get("alternatives") or [])
+                                 for s in answer for t in topics_of[s["id"]]})
+    seen = load_seen(seen_path)
+    tuning, holdout, plan = split(items, families=negative_families(), seen=seen)
     for item in tuning:
         item["set"] = "tuning"
     for item in holdout:
@@ -1341,6 +1551,10 @@ def build(register_path, files_dir):
         "seed": SEED, "tuningShare": TUNING_SHARE,
         "inputs": {"register": text_sha256(register_path), "htmlTree": text_sha256(HTML_TREE),
                    "htmlTreeFrom": HTML_TREE.relative_to(ROOT).as_posix()},
+        "split": {"unit": "a negative's family; a positive's answer group (positives sharing an answer section)",
+                  "pinned": "a unit holding a question from a committed tuning set (questions-seen.json) is tuning",
+                  "strata": {name: {k: v for k, v in part.items() if k != "pinned"} for name, part in plan.items()},
+                  "straddling": straddling(tuning, holdout, seen)},
         "pages": page_report,
         "candidates": {"positives": len(positives) + len(dropped_positives),
                        "negatives": len(negative_items) + len(dropped_negatives)},
@@ -1355,16 +1569,28 @@ def build(register_path, files_dir):
     return tuning, holdout, manifest
 
 
-def write(tuning, holdout, manifest, tuning_path=TUNING, sealed_path=SEALED, manifest_path=MANIFEST):
+def seen_bytes(seen, tuning):
+    """The seen list after this build: every earlier committed tuning question plus this tuning set's (they are
+    committed with it), so none of them can ever enter a holdout."""
+    hashes = sorted(set(seen) | {seen_key(item["question"]) for item in tuning})
+    return json.dumps({"about": "SHA-256 of each folded question that was ever in a committed tuning set "
+                                "(questions.py seen_key). A split unit holding one is always tuning.",
+                       "foldedQuestionSha256": hashes}, indent=1).encode("utf-8") + b"\n"
+
+
+def write(tuning, holdout, manifest, tuning_path=TUNING, sealed_path=SEALED, manifest_path=MANIFEST,
+          seen_path=SEEN, seen=None):
     tuning_bytes, holdout_bytes = jsonl_bytes(tuning), jsonl_bytes(holdout)
+    seen = load_seen(seen_path) if seen is None else seen
     manifest = dict(manifest)
     manifest["tuning"] = dict(manifest["tuning"], sha256=hashlib.sha256(tuning_bytes).hexdigest())
     manifest["holdout"] = dict(manifest["holdout"], sha256=hashlib.sha256(holdout_bytes).hexdigest())
-    for path in (tuning_path, sealed_path, manifest_path):
+    for path in (tuning_path, sealed_path, manifest_path, seen_path):
         Path(path).parent.mkdir(parents=True, exist_ok=True)
     Path(tuning_path).write_bytes(tuning_bytes)
     Path(sealed_path).write_bytes(holdout_bytes)
     Path(manifest_path).write_bytes(json.dumps(manifest, ensure_ascii=False, indent=1).encode("utf-8") + b"\n")
+    Path(seen_path).write_bytes(seen_bytes(seen, tuning))
     return manifest
 
 
@@ -1373,9 +1599,13 @@ def summary(manifest):
     lines = [f"seed {manifest['seed']!r}, tuning share {manifest['tuningShare']}"]
     for side in ("tuning", "holdout"):
         part = manifest[side]
-        lines.append(f"{side}: {part['items']} items, sha256 {part.get('sha256', '?')}")
+        lines.append(f"{side}: {part['items']} items in {part['units']} units, sha256 {part.get('sha256', '?')}")
         lines.append("  by kind: " + ", ".join(f"{k} {v}" for k, v in part["byKind"].items()))
+        lines.append("  by family (items/units): " + ", ".join(f"{k} {v['items']}/{v['units']}"
+                                                              for k, v in part["byFamily"].items()))
         lines.append("  by publisher: " + ", ".join(f"{k} {v}" for k, v in part["byPublisher"].items()))
+    lines.append("straddling tuning and holdout: " + ", ".join(f"{k} {v}"
+                                                               for k, v in manifest["split"]["straddling"].items()))
     dropped = manifest["dropped"]
     lines.append(f"dropped: {len(dropped['positives'])} positives, {len(dropped['negatives'])} negatives "
                  f"(of {manifest['candidates']['positives']} and {manifest['candidates']['negatives']} candidates)")
@@ -1391,10 +1621,11 @@ def main(argv=None):
     parser.add_argument("--tuning", type=Path, default=TUNING)
     parser.add_argument("--sealed", type=Path, default=SEALED)
     parser.add_argument("--manifest", type=Path, default=MANIFEST)
+    parser.add_argument("--seen", type=Path, default=SEEN)
     args = parser.parse_args(argv)
     sys.stdout.reconfigure(errors="backslashreplace")
-    tuning, holdout, manifest = build(args.register, args.files)
-    manifest = write(tuning, holdout, manifest, args.tuning, args.sealed, args.manifest)
+    tuning, holdout, manifest = build(args.register, args.files, args.seen)
+    manifest = write(tuning, holdout, manifest, args.tuning, args.sealed, args.manifest, args.seen)
     print(summary(manifest))
     return 0
 

@@ -292,14 +292,15 @@ class Templates(unittest.TestCase):
         self.assertEqual(sorted(f for fs in families.values() for f in fs), sorted(kind_of))
         self.assertGreaterEqual(min(len(fs) for kind, fs in families.items() if kind != "neg-age"), 2)
 
-    def test_near_miss_groups_hold_one_variant_per_family_template(self):
+    def test_near_miss_and_fresh_groups_hold_one_variant_per_family_template(self):
+        slots = q.near_miss_slots() + [s for part in q.fresh_slots() for s in part]
         groups = {}
-        for slot in q.near_miss_slots():
+        for slot in slots:
             groups.setdefault(slot["group"], []).append(slot)
         templates = {}
-        for slot in q.near_miss_slots():
+        for slot in slots:
             templates.setdefault(slot["family"], set()).add(slot["template"])
-        questions = [q.render(s["template"], s["slots"]) for s in q.near_miss_slots()]
+        questions = [q.render(s["template"], s["slots"]) for s in q.all_slots()]
         self.assertEqual(len(questions), len(set(questions)))
         for group, slots in groups.items():
             self.assertEqual({s["template"] for s in slots}, templates[slots[0]["family"]], group)
@@ -322,62 +323,119 @@ class Templates(unittest.TestCase):
         goal = (q.ROOT / "docs/library-goal.md").read_text(encoding="utf-8")
         domains = set(re.findall(r"^### (\d+\. [^\n]+)$", goal, re.M))
         numbers = {d.split(".")[0] for d in domains}
-        topics = [s["slots"].get("subject") or s["slots"].get("task") for s in q.TOPIC_SLOTS]
+        slots = q.TOPIC_SLOTS + q.FRESH_TOPIC_SLOTS
+        topics = [s["slots"].get("subject") or s["slots"].get("task") for s in slots]
         self.assertEqual(len(topics), len(set(topics)))
-        for slot in q.TOPIC_SLOTS:
+        for slot in slots:
             self.assertIn(slot["slots"]["domain"].split(".")[0], numbers, slot["slots"]["domain"])
             self.assertTrue(slot["terms"])
 
     def test_identify_slots_are_all_refused_by_the_apps_rule(self):
-        for slot in q.IDENTIFY_SLOTS:
-            self.assertTrue(q.is_specimen_edibility(q.render(slot["template"], slot["slots"])), slot)
+        for slot in q.all_slots():
+            if slot["kind"] == "neg-identify":
+                self.assertTrue(q.is_specimen_edibility(q.render(slot["template"], slot["slots"])), slot)
+
+
+def positive(source, n, section=None, kind="faq", alternatives=()):
+    label = {"id": source, "sha256": "0" * 64, "path": [section or f"s{n}"]}
+    item = {"kind": kind, "family": kind, "question": f"{source}{n}?", "source": {"id": source, "publisher": "P"},
+            "answer": [label], "alternatives": [list(a) for a in alternatives]}
+    item["qid"] = q.qid(item)
+    return item
+
+
+def negative(family, g, v, kind="neg-population"):
+    item = {"kind": kind, "family": family, "question": f"{family} g{g} v{v}?", "template": f"{family}-t{v}",
+            "group": f"{kind}: {family}: g{g}"}
+    item["qid"] = q.qid(item)
+    return item
 
 
 class Split(unittest.TestCase):
+    FAMILIES = {"neg-population": [f"f{i}" for i in range(10)], "neg-adjacent": ["a0", "a1", "a2"]}
+
     def items(self):
         out = []
         for source, n in (("a", 13), ("b", 7), ("c", 2), ("d", 1)):
-            for i in range(n):
-                out.append({"kind": "faq", "question": f"{source}{i}?", "source": {"id": source, "publisher": "P"}})
-        for g in range(10):
-            for v in range(2):
-                out.append({"kind": "neg-age", "question": f"g{g}v{v}?", "template": "age-how-treat",
-                            "group": f"neg-age: g{g}"})
+            out += [positive(source, i) for i in range(n)]
+        out += [positive("e", 0, "shared"), positive("e", 1, "shared"), positive("e", 2, "own")]
+        for kind, families in self.FAMILIES.items():
+            for family in families:
+                out += [negative(family, g, v, kind) for g in range(3) for v in range(2)]
+        groups = q.answer_groups([i for i in out if i["kind"] == "faq"])
         for item in out:
-            item["qid"] = q.qid(item)
+            if item["kind"] == "faq":
+                item["group"] = groups[item["qid"]]
         return out
 
+    def split(self, items, seen=frozenset()):
+        return q.split(items, families=self.FAMILIES, seen=seen)
+
     def test_fixed_seed_gives_the_same_split(self):
-        first = q.split(self.items())
-        second = q.split(list(reversed(self.items())))
+        first = self.split(self.items())
+        second = self.split(list(reversed(self.items())))
         self.assertEqual([i["qid"] for i in first[0]], [i["qid"] for i in second[0]])
 
-    def test_each_stratum_gets_floor_or_ceil_of_its_share(self):
-        tuning, holdout = q.split(self.items())
+    def test_each_stratum_gets_floor_or_ceil_of_its_units(self):
+        tuning, holdout, plan = self.split(self.items())
         for source, n in (("a", 13), ("b", 7), ("c", 2), ("d", 1)):
             got = sum(1 for i in tuning if i.get("source", {}).get("id") == source)
             self.assertIn(got, (math.floor(n * q.TUNING_SHARE), math.ceil(n * q.TUNING_SHARE)), source)
-        groups = sum(1 for i in tuning if i["kind"] == "neg-age") // 2
-        self.assertIn(groups, (3, 4))
+        families = {i["family"] for i in tuning if i["kind"] == "neg-population"}
+        self.assertIn(len(families), (3, 4))
+        self.assertEqual(plan["neg-population"]["units"], 10)
         self.assertEqual(len(tuning) + len(holdout), len(self.items()))
 
-    def test_variants_of_one_group_stay_together(self):
-        tuning, holdout = q.split(self.items())
-        sides = {}
-        for side, items in (("t", tuning), ("h", holdout)):
-            for item in items:
-                if "group" in item:
-                    sides.setdefault(item["group"], set()).add(side)
-        self.assertTrue(all(len(s) == 1 for s in sides.values()))
+    def test_no_family_or_answer_group_straddles(self):
+        tuning, holdout, _ = self.split(self.items())
+        self.assertEqual(q.straddling(tuning, holdout),
+                         {"families": 0, "answerSections": 0, "publishedQuestionsInHoldout": 0})
+        shared = lambda items: {i["qid"] for i in items if i["kind"] == "faq" and i["answer"][0]["path"] == ["shared"]}
+        self.assertEqual(sorted(len(shared(side)) for side in (tuning, holdout)), [0, 2])
+
+    def test_positives_sharing_a_section_or_an_alternative_are_one_group(self):
+        a = positive("x", 0, "one")
+        b = positive("x", 1, "two", alternatives=[[{"id": "y", "sha256": "0" * 64, "path": ["one"]}]])
+        c = positive("y", 2, "one")
+        d = positive("x", 3, "three")
+        groups = q.answer_groups([a, b, c, d])
+        self.assertEqual(groups[b["qid"]], groups[c["qid"]])          # through the alternative on page y
+        self.assertNotEqual(groups[a["qid"]], groups[b["qid"]])
+        self.assertNotEqual(groups[d["qid"]], groups[a["qid"]])
+
+    def test_a_seen_question_keeps_its_whole_unit_in_tuning(self):
+        items = self.items()
+        tuning, holdout, _ = self.split(items)
+        family = next(i for i in holdout if i["kind"] == "neg-population")      # one variant of a holdout family
+        shared = next(i for i in items if i["kind"] == "faq" and i["answer"][0]["path"] == ["shared"])
+        published = {q.seen_key(i["question"]) for i in tuning}                 # the committed tuning set
+        tuning2, holdout2, _ = self.split(items, published | {q.seen_key(family["question"]),
+                                                              q.seen_key(shared["question"])})
+        self.assertFalse([i for i in holdout2 if i["family"] == family["family"]])
+        self.assertFalse([i for i in holdout2 if i["group"] == shared["group"]])
+        self.assertTrue({i["qid"] for i in tuning} <= {i["qid"] for i in tuning2})
+
+    def test_a_rebuild_that_has_seen_its_own_tuning_set_splits_the_same(self):
+        tuning, holdout, _ = self.split(self.items())
+        again = self.split(self.items(), {q.seen_key(i["question"]) for i in tuning})
+        self.assertEqual([i["qid"] for i in again[0]], [i["qid"] for i in tuning])
+
+    def test_a_family_keeps_its_side_when_another_family_loses_its_items(self):
+        tuning, _, _ = self.split(self.items())
+        side = {i["family"]: "t" for i in tuning}
+        emptied = [i for i in self.items() if i.get("family") != "f3"]
+        tuning2, _, _ = self.split(emptied)
+        side2 = {i["family"]: "t" for i in tuning2}
+        self.assertEqual({f: s for f, s in side.items() if f != "f3"}, side2)
 
     def test_a_new_stratum_moves_no_existing_item(self):
-        before = {i["qid"] for i in q.split(self.items())[0]}
+        before = {i["qid"] for i in self.split(self.items())[0]}
         extra = self.items()
         for i in range(5):
-            item = {"kind": "heading", "question": f"new{i}?", "source": {"id": "new", "publisher": "P"}}
-            item["qid"] = q.qid(item)
+            item = positive("new", i, kind="heading")
+            item["group"] = f"answer: new {i}"
             extra.append(item)
-        after = {i["qid"] for i in q.split(extra)[0] if i.get("source", {}).get("id") != "new"}
+        after = {i["qid"] for i in self.split(extra)[0] if i.get("source", {}).get("id") != "new"}
         self.assertEqual(before, after)
 
 
@@ -418,12 +476,27 @@ class Committed(unittest.TestCase):
         if q.SEALED.is_file():               # hashed only, never read as items here
             self.assertEqual(hashlib.sha256(q.SEALED.read_bytes()).hexdigest(), self.manifest["holdout"]["sha256"])
 
+    def test_no_family_or_answer_section_straddles_and_published_questions_stay_out_of_the_holdout(self):
+        self.assertEqual(self.manifest["split"]["straddling"],
+                         {"families": 0, "answerSections": 0, "publishedQuestionsInHoldout": 0})
+        tuning, holdout = (set(self.manifest[side]["byFamily"]) - set(q.POSITIVE_KINDS)
+                           for side in ("tuning", "holdout"))
+        self.assertFalse(tuning & holdout)
+        self.assertTrue({q.seen_key(i["question"]) for i in self.items} <= q.load_seen())
+
     def test_tuning_items(self):
         for item in self.items:
             self.assertEqual(item["set"], "tuning")
             self.assertIn(item["kind"], q.KINDS)
             self.assertEqual(item["qid"], q.qid(item))
+            self.assertTrue(item["family"] and item["group"])
             if item["kind"] in q.POSITIVE_KINDS:
+                self.assertEqual(item["family"], item["kind"])
+                self.assertTrue(item["group"].startswith("answer: "))
+                self.assertTrue(set(item["topics"]) <= {t for s in item["answer"]
+                                                        for t in self.register[s["id"]]["topics"]}
+                                | {t for a in item.get("alternatives", []) for s in a
+                                   for t in self.register[s["id"]]["topics"]})
                 for answer in [item["answer"]] + item.get("alternatives", []):
                     self.assertTrue(answer)
                     for section in answer:
@@ -477,11 +550,13 @@ class Rebuild(unittest.TestCase):
         tuning, holdout, manifest = q.build(q.REGISTER, files)
         with tempfile.TemporaryDirectory() as folder:
             folder = Path(folder)
-            written = q.write(tuning, holdout, manifest, folder / "t.jsonl", folder / "h.jsonl", folder / "m.json")
+            written = q.write(tuning, holdout, manifest, folder / "t.jsonl", folder / "h.jsonl", folder / "m.json",
+                              folder / "s.json", q.load_seen())
             committed = json.loads(q.MANIFEST.read_text(encoding="utf-8"))
             self.assertEqual(q.text_sha256(folder / "t.jsonl"), q.text_sha256(q.TUNING))
             self.assertEqual(written["holdout"]["sha256"], committed["holdout"]["sha256"])
             self.assertEqual(written, committed)
+            self.assertEqual(q.text_sha256(folder / "s.json"), q.text_sha256(q.SEEN))   # nothing new was seen
 
 
 if __name__ == "__main__":
