@@ -36,6 +36,17 @@ class HtmlTextTest {
         assertFalse(t, t.contains("References") || t.contains("Some citation") || t.contains("Link text"))
     }
 
+    /** A saved publisher page is shown whole: nothing the page says is dropped; head, scripts and styles still go. */
+    @Test
+    fun extractWhole_keepsEverythingThePageSays() {
+        val t = HtmlText.extract(html, whole = true)
+        assertTrue(t, t.contains("## Treatment"))
+        assertTrue(t, t.contains("[1]") && t.contains("[2][citation needed]"))
+        assertTrue(t, t.contains("A caption"))
+        assertTrue(t, t.contains("## References") && t.contains("Some citation") && t.contains("Link text"))
+        assertFalse(t, t.contains("var x") || t.contains("color:red") || t.contains("PageTitleOnly"))
+    }
+
     @Test
     fun decodeEntities_handlesNamedNumericAndUnknown() {
         assertEquals("a & b < c ° — x", HtmlText.decodeEntities("a &amp; b &lt; c &deg; &#x2014; x"))

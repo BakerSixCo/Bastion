@@ -599,6 +599,40 @@ class LibraryStore private constructor(
         }.getOrNull()
     }
 
+    /**
+     * The original PDF behind document [id], to show its pages ("Show original page"), with the digest it was indexed
+     * from: a kit PDF in a docs folder (or its reference subfolder), or the preserved original of a PDF imported with
+     * the file picker. Null for other documents (notes, text, PDFs read from inside a ZIM bundle) or a missing file.
+     * The library's passages carry no page data yet, so the page is 1 and there are no boxes to highlight.
+     */
+    internal suspend fun originalPage(id: Long): PageTarget? = withContext(Dispatchers.IO) {
+        var name = ""
+        var size = 0L
+        var sha = ""
+        var provenance = ""
+        val known = helper.readableDatabase.rawQuery(
+            "SELECT filename,size_bytes,sha256,provenance FROM docs WHERE id=?", arrayOf(id.toString()),
+        ).use { c ->
+            c.moveToFirst().also {
+                if (it) {
+                    name = c.getString(0); size = c.getLong(1); sha = c.getString(2); provenance = c.getString(3)
+                }
+            }
+        }
+        if (!known || !name.endsWith(".pdf", ignoreCase = true)) return@withContext null
+        fun inKit(sub: String?): File? {
+            if ('/' in name || '\\' in name || name == "." || name == "..") return null
+            val copies = docFolders().map { File(if (sub == null) it else File(it, sub), name) }.filter { it.isFile }
+            return copies.firstOrNull { it.length() == size } ?: copies.firstOrNull()
+        }
+        val file = when {
+            provenance.startsWith(DOCS_PROVENANCE) -> inKit(null)
+            provenance.startsWith(SourceTier.REFERENCE_DOCS_PROVENANCE) -> inKit(REFERENCE_DIR)
+            else -> File(libDir(), "$id.orig").takeIf { it.isFile }
+        } ?: return@withContext null
+        PageTarget(file, sha, page = 1)
+    }
+
     suspend fun docMeta(id: Long): DocMeta? = withContext(Dispatchers.IO) {
         helper.readableDatabase.rawQuery(
             "SELECT id,title,filename,imported_at,size_bytes,provenance,pack_id FROM docs WHERE id=?",
