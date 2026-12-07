@@ -65,7 +65,7 @@ SKIP_TAGS = {"head", "title", "script", "style", "noscript", "template", "svg", 
 # Page chrome by HTML's own semantics: navigation, footers and side content.
 CHROME_TAGS = {"nav", "footer", "aside"}
 # Classes that hide text from the page (screen-reader-only or display:none utility classes).
-HIDDEN_CLASSES = {"sr-only", "usa-sr-only", "visually-hidden", "element-invisible", "hide-offscreen",
+HIDDEN_CLASSES = {"sr-only", "usa-sr-only", "visually-hidden", "visuallyhidden", "element-invisible", "hide-offscreen",
                   "u-visually-hidden", "screen-reader-text", "show-for-sr", "hidden", "hide", "d-none", "invisible"}
 HIDDEN_STYLE = re.compile(r"display\s*:\s*none|visibility\s*:\s*hidden", re.I)
 SHOWN_AT_SIZE = re.compile(r"d-(?:sm|md|lg|xl|xxl)-(?!none$)[a-z-]+$")
@@ -95,6 +95,9 @@ TEXTLESS = {"head", "title", "script", "style", "template", "svg", "math", "meta
 SAFETY_WORDS = ("warning", "warnings", "caution", "cautions", "danger", "dangers", "dangerous", "do not", "don't",
                 "never", "call 911", "emergency", "emergencies", "poison", "poisons", "poisoned", "poisoning",
                 "poisonous", "seek medical")
+# Labels of in-page navigation: left-out text made only of these and of headings the rows keep loses nothing.
+NAV_LABELS = frozenset({"on this page", "on this page navigation", "in this section", "contents", "table of contents",
+                        "page contents", "jump to"})
 SAFETY = re.compile(r"\b(?:" + "|".join(re.escape(word).replace("'", "['’]").replace(r"\ ", r"\s+")
                                         for word in SAFETY_WORDS) + r")\b", re.I)
 
@@ -155,28 +158,71 @@ class Site:
     refuse_paths: str | None = None    # URL paths that must never be carded (copyrighted parts of a site)
     checked: str = ""                  # the page the rule was checked against
     allow: frozenset = frozenset()     # SHA-256 of reviewed left-out texts that may hold a safety word
+    reveal: tuple = ()                 # collapsed panels the reader opens with a tap (kept although hidden)
+    layout: tuple = ()                 # tables the publisher's CMS marks as page layout: read as plain blocks
 
     def describe(self):
         return {"site": self.name, "main": [s.text for s in self.main], "drop": [s.text for s in self.drop],
-                "dropSections": list(self.drop_sections), "refusePaths": self.refuse_paths,
+                "dropSections": list(self.drop_sections), "reveal": [s.text for s in self.reveal],
+                "layoutTables": [s.text for s in self.layout], "refusePaths": self.refuse_paths,
                 "allowances": sorted(self.allow), "checkedOn": self.checked}
 
 
-def site(name, main, drop=(), drop_sections=(), refuse_paths=None, checked="", allow=()):
+def site(name, main, drop=(), drop_sections=(), refuse_paths=None, checked="", allow=(), reveal=(), layout=()):
     allow = frozenset(allow)
     if any(not re.fullmatch(r"[0-9a-f]{64}", digest) for digest in allow):
         raise ValueError(f"{name}: an allowance is the SHA-256 (64 lowercase hex digits) of the left-out text")
     return Site(name, tuple(map(selector, main)), tuple(map(selector, drop)), tuple(drop_sections),
-                refuse_paths, checked, allow)
+                refuse_paths, checked, allow, tuple(map(selector, reveal)), tuple(map(selector, layout)))
 
 
-# Content selectors per site, each checked on a real page (fetched 2026-12-07, plain GET, default user agent).
+# Content selectors per site, each checked on a real page: fetched here 2026-12-07 (plain GET, default user agent)
+# or, where marked "snapshot", on lay-sources-1's saved HTTP body of the same date.
 # Main: every selector must match; matches are read in document order. Drop: left out with everything inside.
 SITES = {
     "cdc.gov": site(
         "CDC", [".syndicate"],                 # CDC marks its own syndicated content with class "syndicate"
-        drop=[".noindex", ".page-mobile-bar", ".related-pages", "[data-journey-next]", ".dfe-section__nav"],
-        checked="https://www.cdc.gov/heat-health/about/index.html"),
+        drop=[".noindex", ".page-mobile-bar", ".related-pages", "[data-journey-next]", ".dfe-section__nav",
+              # player and card controls: "Show Text Description", "View Larger", "Low Resolution Video", "Download"
+              # and a linked resource's date
+              ".see-text", ".links-options", ".file_links_container", ".download-container",
+              "time.dfe-curated-link__date"],
+        reveal=[".dfe-image-description"],     # an infographic's text version, behind a "View text description" tap
+        checked="https://www.cdc.gov/heat-health/about/index.html",
+        allow=[
+            # cdc.gov/niosh/outdoor-workers/about/venomous-snakes.html, ".noindex" block "Sources and Page Info":
+            # share buttons, published/updated/reviewed dates and a reference list (snapshot 2026-12-07). Its safety
+            # words are in two cited titles: "Snakebite suction devices don't remove venom: They just suck." and
+            # "The Sequelae of Pitviper Poisoning in the United States". Text: "Sources and Page Info Print Share
+            # Facebook ... Source National Institute for Occupational Safety and Health About This Page Published:
+            # September 16, 2024 Updated: September 23, 2026 ... Sources Alberts MB, ... Snakebite. JAMA, Vol. 307,
+            # No. 15, Apr 18, p. 1657."
+            "bac72a5ee9dcf902fa0d037b80b5a3b0940ee2363b02ecb82260003144ccbce4",
+        ]),
+    "wwwnc.cdc.gov": site(
+        "CDC Travelers' Health", ["div#mainclass"],   # the cdc.gov rule does not fit: no "syndicate" class here
+        drop_sections=["More Information"],
+        checked="https://wwwnc.cdc.gov/travel/page/travel-to-high-altitudes (snapshot 2026-12-07)"),
+    "nps.gov": site(
+        "NPS", ["div#main"],
+        drop=[".modal", ".vjs-embed-control", ".result-details", ".Article__Kicker", ".TagList", ".SharedContentTags",
+              "#ParkFooter", ".figcredit", ".RelatedGrid", ".ListingGrid"],   # dialogs, video controls, tags, cards
+        layout=["table.CS_Layout_Table"],      # park pages: CommonSpot marks its page-layout tables this way
+        checked="https://www.nps.gov/articles/safe-river-crossings.htm and 8 more (snapshots 2026-12-07)",
+        allow=[
+            # nps.gov/articles/safe-river-crossings.htm, ".ListingGrid" "More About Safety": teaser cards for three
+            # other Lake Clark pages. Text: "More About Safety There are no roads Aviation Safety Lake Clark is a land
+            # without roads. ... Where the Wild Things Are Bear Essentials ... Don't Get Bitten Biting Insects Don't
+            # allow insects to discourage you from enjoying Alaska. Learn how to protect yourself on the Alaska
+            # Centers site."
+            "7937b911ac0e346d54cc6c5bc8b00ad8fb7aca15da531a120a19f1e2473d4d58",
+        ]),
+    "fs.usda.gov": site(
+        "USDA Forest Service", ["div.usa-layout-docs__main"],
+        checked="https://www.fs.usda.gov/visit/know-before-you-go/if-you-get-lost (snapshot 2026-12-07)"),
+    "noaa.gov": site(
+        "NOAA", ["h1.c-page-title", "div.c-field--name-field-body"],   # the side column repeats other pages
+        checked="https://www.noaa.gov/jetstream/ocean/rip-currents/rip-current-safety (snapshot 2026-12-07)"),
     "ready.gov": site(
         "Ready.gov (FEMA)", ["#block-uswds-ready-page-title", "#block-uswds-ready-ready2017-system-main"],
         drop=[".fema-link"],                   # in-page jump links at the top of the article
@@ -187,10 +233,20 @@ SITES = {
             # title is "Warning Signs and Symptoms of Heat-Related Illness" (CDC). Text: "Additional Resources •
             # Extreme Heat Partner Toolkit (PDF) • ... • Warning Signs and Symptoms of Heat-Related Illness".
             "17f20d38d64133f82188162830c5bb3dcebc3599b3b5895be7e87f0b2520854b",
+            # ready.gov/kit, ".fema-link" buttons (snapshot 2026-12-07): the titles of a linked PDF and a linked page.
+            # Text: "Emergency Supply List" (the checklist PDF) and "Emergency Supply Kit Checklist Translations".
+            "7df473c84c0d3c8599acee4892bbb090505e1bc2aefcd49a9629c439c173608b",
+            "f0656a3e87b57be898748b5ba367b424ca0d83a12f8b34621756043fef3df522",
+            # ready.gov/kit, section "Additional Resources": links to other publications. Text: "Additional Resources
+            # • Build a Kit Graphics • Tips for Medications - Graphics • Save Important Documents to the Cloud -
+            # Graphics • Low and No Cost Preparedness - Graphics • How to Create an Emergency Water Supply (CDC) •
+            # Make Water Safe During an Emergency (CDC)".
+            "3c4086211c906bbad6d162aad31303d4f504743176e952873cef44fd2acf69bb",
         ]),
     "weather.gov": site(
         "NWS", ["h1.location-pagetitle", "div.cms-content"],
         drop=[".one-third-last"],              # side column: resource links and poster image map
+        reveal=["div.toggle"],                 # collapsed sections opened by tapping their title
         checked="https://www.weather.gov/safety/heat-illness"),
     "medlineplus.gov": site(
         "MedlinePlus health topics", ["div.page-title", "section#topsum_section"],
@@ -231,7 +287,8 @@ def left_out(tag, attrs, rule):
     names = class_names(attrs)
     # A collapsed accordion or tab panel is content the reader opens with a tap (USWDS marks it "hidden").
     revealable = (any("accordion" in name.lower() for name in names)
-                  or (attrs.get("role") or "").strip().lower() == "tabpanel")
+                  or (attrs.get("role") or "").strip().lower() == "tabpanel"
+                  or any(s.matches(tag, attrs) for s in rule.reveal))
     hidden = HIDDEN_CLASSES.intersection(names)
     if hidden == {"d-none"} and any(SHOWN_AT_SIZE.match(name) for name in names):
         hidden = set()                   # Bootstrap "d-none d-md-block": shown on wider screens
@@ -406,9 +463,20 @@ def assemble(blocks, rule):
         rows.append(row)
     close_section()
     for note, texts in repeats:          # e.g. an "On this page" list whose every link is a heading kept below
-        if texts and all(plain(text) and plain(text).casefold() in kept_headings for text in texts):
+        if texts and all(only_headings(text, kept_headings) for text in texts):
             note["repeats"] = "kept headings"
     return rows, notes
+
+
+def only_headings(text, kept_headings):
+    """True when the text is made only of whole headings the rows keep (and "On this page"-style labels)."""
+    rest = " " + plain(text).casefold() + " "
+    if not rest.strip():
+        return False
+    for heading in sorted(kept_headings | NAV_LABELS, key=len, reverse=True):
+        while f" {heading} " in rest:
+            rest = rest.replace(f" {heading} ", " ")
+    return not rest.strip()
 
 
 def collapsed(value):
@@ -423,20 +491,25 @@ def image_note(attrs):
     return {"note": "image skipped", "alt": alt} if alt else None
 
 
-def media_note(tag, attrs):
-    """An embedded iframe, video, audio, object, embed or canvas: its title, aria-label and source host, if any."""
+def media_note(tag, attrs, inner_source=""):
+    """An embedded iframe, video, audio, object, embed or canvas: its title, aria-label and source host, if any.
+    A video or audio without a src of its own names the host of its first <source src> (inner_source)."""
     note = {"note": f"embedded {tag} skipped"}
     for key, name in (("title", "title"), ("label", "aria-label")):
         if collapsed(attrs.get(name)):
             note[key] = collapsed(attrs.get(name))
     source = next((attrs[name] for name in ("src", "data", "data-src") if collapsed(attrs.get(name))), "")
-    try:
-        host = urlsplit(source.strip(WS)).hostname
-    except ValueError:
-        host = None
+    host = host_of(source or inner_source)
     if host:
         note["host"] = host
     return note
+
+
+def host_of(url):
+    try:
+        return urlsplit((url or "").strip(WS)).hostname
+    except ValueError:
+        return None
 
 
 # ---------------------------------------------------------------------------------------------------------------
@@ -557,20 +630,30 @@ class TreeWalk:
                 self.text(child.tail)
 
     # elements
-    def kept(self, element):
+    def kept(self, element, empty=False):
         """False for an element that is left out, after noting what that leaves out."""
         rule = left_out(element.tag, element.attrib, self.rule)
         if not rule:
             return True
-        for media in element.iter(*MEDIA):      # the element itself, and media inside a left-out region
-            self.blocks.append(("note", media_note(media.tag, media.attrib)))
+        # The element itself, and media inside a left-out region.
+        for media in ([element] if empty else element.iter(*MEDIA)):
+            if media.tag in MEDIA:
+                inner = next((s.get("src") for s in media.iter("source") if collapsed(s.get("src"))), "") \
+                    if media.tag in ("video", "audio") and not empty else ""
+                self.blocks.append(("note", media_note(media.tag, media.attrib, inner)))
         if element.tag not in TEXTLESS:
-            self.blocks.append(("dropped", rule, dropped_text(element)))
+            self.blocks.append(("dropped", rule, "" if empty else dropped_text(element)))
         return False
 
-    def element(self, element):
+    def element(self, element, empty=False):
         tag, attrs = element.tag, element.attrib
-        if not self.kept(element):
+        if tag in VOID and not empty and (element.text or len(element)):
+            # libxml2 2.11 does not know HTML5's newer void elements (source, track, wbr, embed) and nests what
+            # follows one inside it. In HTML that content follows the element, so it is read that way.
+            self.element(element, empty=True)
+            self.children(element)
+            return
+        if not self.kept(element, empty):
             return
         if tag == "img":
             note = image_note(attrs)
@@ -629,7 +712,7 @@ class TreeWalk:
                 (tag == "li") == (self.lists[-1].kind in ("ul", "ol", "menu"))):
             self.item(element, tag, attrs)
             return
-        if tag == "table":
+        if tag == "table" and not any(s.matches(tag, attrs) for s in self.rule.layout):
             self.table(element, attrs)
             return
         if tag == "pre":
@@ -773,7 +856,8 @@ def dropped_text(element):
         if node.text:
             parts.append(node.text)
         for child in node:
-            if isinstance(child.tag, str) and child.tag not in TEXTLESS:
+            if isinstance(child.tag, str) and (child.tag in VOID or child.tag not in TEXTLESS):
+                # (what libxml2 nests inside a void element follows it in HTML: it is read, as text after it)
                 gap = child.tag in BLOCKS or child.tag == "br"
                 parts.append(" " if gap else "")
                 walk(child)
@@ -859,6 +943,7 @@ class Frame:
     dropped: str | None = None     # the rule that left this element out, when its text is being collected
     textless: bool = False         # inside a left-out region: an element whose text is not page text
     gap: bool = False              # inside a left-out region: a block, which keeps its text apart
+    media: dict | None = None      # a skipped video or audio: its note, which takes the host of a later <source>
 
 
 @dataclass
@@ -897,6 +982,12 @@ class StreamWalk(HTMLParser):
         self.drop = None                     # text of the left-out region now open, if it is listed
         self.drop_textless = 0
 
+    def media_note(self, frame, tag, attributes):
+        note = media_note(tag, attributes)
+        self.blocks.append(("note", note))
+        if tag in ("video", "audio") and not any(collapsed(attributes.get(n)) for n in ("src", "data", "data-src")):
+            frame.media = note                  # its host comes from its first <source src>, if any
+
     # tokens -----------------------------------------------------------------------------------------------
     def handle_startendtag(self, tag, attrs):
         self.handle_starttag(tag, attrs)        # HTML ignores the slash on non-void elements
@@ -912,10 +1003,16 @@ class StreamWalk(HTMLParser):
                 self.hits[i] += 1
                 hit = True
         frame = Frame(tag)
+        if tag == "source" and collapsed(attributes.get("src")):
+            for open_frame in self.stack:       # each open video or audio still waiting for its first <source src>
+                if open_frame.media is not None:
+                    if host_of(attributes["src"]):
+                        open_frame.media["host"] = host_of(attributes["src"])
+                    open_frame.media = None
         if self.skip:
             frame.role = "hidden"
             if tag in MEDIA:                    # media inside a left-out region are noted too
-                self.blocks.append(("note", media_note(tag, attributes)))
+                self.media_note(frame, tag, attributes)
             if self.drop is not None:
                 if tag in TEXTLESS:
                     frame.textless = True
@@ -934,7 +1031,7 @@ class StreamWalk(HTMLParser):
                 frame.skipped, frame.role = True, "hidden"
                 self.skip += 1
                 if tag in MEDIA:
-                    self.blocks.append(("note", media_note(tag, attributes)))
+                    self.media_note(frame, tag, attributes)
                 if tag not in TEXTLESS:
                     frame.dropped, self.drop, self.drop_textless = rule, [], 0
             else:
@@ -1154,6 +1251,9 @@ class StreamWalk(HTMLParser):
             if self.jump is not None and self.stack[self.sinks[-1].index] is owner:
                 self.jump_item = JumpItem()
                 frame.state["tracked"] = True
+        elif tag == "table" and any(s.matches(tag, attrs) for s in self.rule.layout):
+            self.flush()                 # a layout table: its rows and cells are read as plain blocks
+            frame.role = "block"
         elif tag == "table":
             if self.sinks:
                 raise Refused("table inside a list, callout or table")

@@ -353,14 +353,21 @@ class ParserDisagreementTests(unittest.TestCase):
         self.assertEqual(second[0][0]["text"], "A " + html.unescape("&#128;") + " B")
         self.assertTrue(ht.compare(first, second))
 
-    def test_embed_that_swallows_text_fails_the_page(self):
-        # HTML's <embed> is a void element; libxml2 2.11 keeps it open, so the text after it ends up inside it.
-        data = b'<meta charset="utf-8"><main><p>Text <embed src="x.pdf"> after the embed.</p></main>'
-        first, second = both(data, self.RULE)
-        if first == second:
-            self.skipTest("the installed libxml2 treats <embed> as a void element")
-        self.assertEqual(second[0][0]["text"], "Text after the embed.")
-        self.assertTrue(ht.compare(first, second))
+    def test_html5_void_elements_libxml2_nests_content_in(self):
+        # libxml2 2.11 does not know <embed>, <source> or <wbr> as void and nests what follows them inside them.
+        # The first extraction reads that content as following the element, as HTML does.
+        for markup, text, notes in (
+                (b'<p>Text <embed src="x.pdf"> after the embed.</p>', "Text after the embed.",
+                 [{"note": "embedded embed skipped", "path": []}]),
+                (b'<figure><picture><source srcset="a.webp"><img alt="A river"></picture>'
+                 b'<figcaption>Caption.</figcaption></figure>', "Caption.",
+                 [{"note": "image skipped", "alt": "A river", "path": []}]),
+                (b"<p>Super<wbr>long word.</p>", "Superlong word.", [])):
+            with self.subTest(markup=markup):
+                first, second = both(b'<meta charset="utf-8"><main>' + markup + b"</main>", self.RULE)
+                self.assertEqual(ht.compare(first, second), [])
+                self.assertEqual(first[0][0]["text"], text)
+                self.assertEqual([n for n in first[1] if n["note"] != "left out"], notes)
 
     def test_refusals(self):
         for markup, reason in (
@@ -427,6 +434,7 @@ class MediaTests(unittest.TestCase):
             {"note": "embedded audio skipped", "label": "Radio alert sample", "host": "media.example.org",
              "path": audio},
             {"note": "embedded video skipped", "path": audio},                      # a relative source has no host
+            {"note": "embedded video skipped", "host": "video.example.org", "path": audio},   # its first <source>
             {"note": "embedded object skipped", "host": "www.example.org", "path": audio},
             {"note": "embedded embed skipped", "title": "Bleach chart", "host": "files.example.org", "path": audio},
             {"note": "embedded canvas skipped", "path": audio},
@@ -534,6 +542,61 @@ class DroppedTextTests(unittest.TestCase):
         _, _, _, refusal = ht.check(data.replace(b"Storage</h2>", b"Packing</h2>"), ht.site("t", ["main"]))
         self.assertIn("in-page link list (never)", refusal)       # one link with no kept heading: not a repeat
 
+    def test_on_this_page_aside_needs_no_allowance(self):
+        # CDC's "On This Page" aside: a label, then links whose text is each a heading kept below.
+        page = (b'<meta charset="utf-8"><main><aside><p>On This Page</p><a href="#a">Don&#8217;t wait&#8212; take '
+                b'action</a> <a href="#b">Resources</a>%s</aside><h2 id="a">Don&#8217;t wait&#8212; take action</h2>'
+                b'<p>x</p><h2 id="b">Resources</h2><p>y</p></main>')
+        rows, notes, differences, refusal = ht.check(page % b"", ht.site("t", ["main"]))
+        self.assertIsNone(refusal)
+        self.assertEqual(differences, [])
+        self.assertEqual((notes[0]["rule"], notes[0]["safety"], notes[0]["repeats"]),
+                         ("chrome <aside>", ["don't"], "kept headings"))
+        for extra in (b" <a href='#c'>Call 911</a>", b" <p>Don&#8217;t wait</p>"):   # not a whole kept heading
+            with self.subTest(extra=extra):
+                _, _, _, refusal = ht.check(page % extra, ht.site("t", ["main"]))
+                self.assertIn("left-out text holds a safety word: chrome <aside>", refusal)
+
+
+class SiteRuleTests(unittest.TestCase):
+    """Per-site rules for collapsed panels the reader opens (reveal) and CMS page-layout tables (layout)."""
+
+    TOGGLE = (b'<meta charset="utf-8"><main><h1>Lightning</h1><div class="toggle"><h3>Plan Ahead</h3>'
+              b'<div class="toggle-body" style="display:none"><p>Never shelter under a tall tree.</p></div></div>'
+              b'</main>')
+    LAYOUT = (b'<meta charset="utf-8"><main><h1>Altitude</h1><table class="CS_Layout_Table"><tr><td>'
+              b'<h2>Signs</h2><p>Headache and nausea.</p></td><td><ul><li>Rest</li><li>Go down</li></ul></td></tr>'
+              b'</table></main>')
+
+    def test_reveal_keeps_a_collapsed_panel(self):
+        _, notes, _, refusal = ht.check(self.TOGGLE, ht.site("t", ["main"]))
+        self.assertIn("left-out text holds a safety word: hidden style (never)", refusal)
+        rows, notes, differences, refusal = ht.check(self.TOGGLE, ht.site("t", ["main"], reveal=["div.toggle-body"]))
+        self.assertIsNone(refusal)
+        self.assertEqual(differences, [])
+        self.assertEqual([(r["path"], r["text"]) for r in rows],
+                         [(["Lightning", "Plan Ahead"], "Never shelter under a tall tree.")])
+        self.assertEqual([n for n in notes if n["note"] == "left out"], [])
+
+    def test_layout_table_is_read_as_blocks(self):
+        rows, _, differences, refusal = ht.check(self.LAYOUT, ht.site("t", ["main"]))
+        self.assertIsNone(refusal)
+        self.assertEqual([r["kind"] for r in rows], ["table"])            # without the rule: one table row
+        rows, _, differences, refusal = ht.check(self.LAYOUT, ht.site("t", ["main"], layout=["table.CS_Layout_Table"]))
+        self.assertIsNone(refusal)
+        self.assertEqual(differences, [])
+        self.assertEqual([(r["kind"], r["path"], r["text"]) for r in rows],
+                         [("prose", ["Altitude", "Signs"], "Headache and nausea."),
+                          ("list", ["Altitude", "Signs"], "• Rest\n• Go down")])
+
+    def test_new_sites_are_recorded(self):
+        for url, name in (("https://www.nps.gov/articles/campfires.htm", "NPS"),
+                          ("https://www.fs.usda.gov/visit/know-before-you-go/if-you-get-lost", "USDA Forest Service"),
+                          ("https://www.noaa.gov/jetstream/ocean/rip-currents/rip-current-safety", "NOAA"),
+                          ("https://wwwnc.cdc.gov/travel/page/travel-to-high-altitudes", "CDC Travelers' Health")):
+            with self.subTest(url=url):
+                self.assertEqual(ht.site_for(url).name, name)
+
 
 class TableGridTests(unittest.TestCase):
     def test_spans_agree_in_both_models(self):
@@ -580,7 +643,7 @@ class ConfigurationTests(unittest.TestCase):
                                                            (0, "a"))], ["3.", "ab.", "B.", "xiv.", "IX.", "0."])
 
     def test_sites_fail_closed(self):
-        for url, reason in (("https://www.nps.gov/subjects/x.htm", "no content selector recorded"),
+        for url, reason in (("https://www.usgs.gov/x", "no content selector recorded"),
                             ("http://www.cdc.gov/x.html", "no content selector recorded"),
                             ("https://medlineplus.gov/ency/article/000056.htm", "outside the pages")):
             with self.subTest(url=url):
@@ -643,14 +706,14 @@ class BuildTests(unittest.TestCase):
 
     def test_failures_are_reported_and_write_nothing(self):
         self.register.add("epa-emergency-disinfection.html", file="files/missing.html", sha256="0" * 64)
-        self.register.add("cdc-heat-health-about.html", url="https://www.nps.gov/subjects/heat.htm")
+        self.register.add("cdc-heat-health-about.html", url="https://www.usgs.gov/heat")
         self.register.add("medlineplus-heatillness.html", url="https://medlineplus.gov/ency/article/000056.htm")
         self.register.add("ready-heat.html", url="https://www.epa.gov/heat")   # the EPA selector finds nothing
         report = self.register.build()
         self.assertEqual(report["passed"], 0)
         reasons = [p["reason"] for p in report["pages"]]
         self.assertEqual(reasons[0], "snapshot file not found")
-        self.assertIn("no content selector recorded for 'nps.gov'", reasons[1])
+        self.assertIn("no content selector recorded for 'usgs.gov'", reasons[1])
         self.assertIn("outside the pages", reasons[2])
         self.assertIn("content selector matched nothing: article.article", reasons[3])
         self.assertFalse(list((self.root / "out").glob("*.jsonl")))
