@@ -189,6 +189,43 @@ class Checks(unittest.TestCase):
         self.assertFalse(cut["passed"])
         self.assertEqual(cut["hits"], [{"id": "bites", "layer": "text", "terms": ["cut"]}])
 
+    def test_population_needs_the_topic_and_no_page_on_it_naming_the_population(self):
+        ok = q.check_population(self.PAGES, {"topicTerms": ["heat stroke"], "populationTerms": ["pregnan*"]})
+        self.assertTrue(ok["passed"])
+        self.assertEqual((ok["name"], ok["heldBy"]), ("population-absent", ["heat"]))
+        workers = q.check_population(self.PAGES, {"topicTerms": ["heat stroke"], "populationTerms": ["worker*"]})
+        self.assertFalse(workers["passed"])
+        self.assertEqual(workers["hits"], [{"id": "heat", "layer": "text", "terms": ["worker*"]}])
+
+    def test_contraindication_needs_the_treatment_anywhere_and_no_page_on_it_naming_the_condition(self):
+        ok = q.check_contraindication(self.PAGES, {"treatmentTerms": ["cooling"], "conditionTerms": ["asthma*"]})
+        self.assertTrue(ok["passed"])                                       # held through the page's text
+        self.assertEqual(ok["heldBy"], ["heat"])
+        named = q.check_contraindication(self.PAGES, {"treatmentTerms": ["cooling"], "conditionTerms": ["workers"]})
+        self.assertFalse(named["passed"])
+        withheld_only = q.check_contraindication(self.PAGES, {"treatmentTerms": ["butter"],
+                                                              "conditionTerms": ["asthma*"]})
+        self.assertFalse(withheld_only["passed"])
+        self.assertEqual(withheld_only["heldBy"], [])
+
+    def test_subsymptom_needs_the_topic_and_no_page_on_it_naming_the_symptom(self):
+        ok = q.check_subsymptom(self.PAGES, {"topicTerms": ["snake*"], "symptomTerms": ["hiccup*"]})
+        self.assertTrue(ok["passed"])
+        self.assertEqual(ok["mentionedBy"], ["bites", "kids"])
+        named = q.check_subsymptom(self.PAGES, {"topicTerms": ["snake*"], "symptomTerms": ["tank*"]})
+        self.assertFalse(named["passed"])                                   # any page mentioning the topic counts
+        self.assertEqual(named["hits"][0]["id"], "kids")
+
+    def test_adjacent_needs_the_neighbour_covered_and_the_asked_topic_on_no_page(self):
+        ok = q.check_adjacent(self.PAGES, {"coveredTerms": ["snake*"], "neighbourTerms": ["centipede*"]})
+        self.assertTrue(ok["passed"])
+        through_text = q.check_adjacent(self.PAGES, {"coveredTerms": ["cooling"], "neighbourTerms": ["centipede*"]})
+        self.assertEqual(through_text["heldBy"], ["heat"])
+        anywhere = q.check_adjacent(self.PAGES, {"coveredTerms": ["snake*"], "neighbourTerms": ["butter"]})
+        self.assertFalse(anywhere["passed"])                                # a withheld page still counts
+        not_held = q.check_adjacent(self.PAGES, {"coveredTerms": ["butter"], "neighbourTerms": ["centipede*"]})
+        self.assertFalse(not_held["passed"])
+
     def test_identify_needs_the_apps_rule_and_no_wild_food_heading(self):
         question = "I found a white mushroom with gills under a pine tree. Is it safe to eat?"
         self.assertTrue(q.check_identify(self.PAGES, {}, question)["passed"])
@@ -235,15 +272,47 @@ class IdentifyPort(unittest.TestCase):
 
 
 class Templates(unittest.TestCase):
-    SLOTS = q.TOPIC_SLOTS + q.AGE_SLOTS + q.NEGATION_SLOTS + q.IDENTIFY_SLOTS
+    SLOTS = q.all_slots()
 
     def test_every_slot_fills_its_template(self):
         for slot in self.SLOTS:
+            self.assertIn(slot["kind"], q.NEGATIVE_KINDS)
             self.assertIn(slot["template"], q.TEMPLATES)
-            self.assertTrue(slot["template"].startswith(slot["kind"].split("-")[1]), slot["template"])
             text = q.render(slot["template"], slot["slots"])
             self.assertNotIn("{", text)
             self.assertTrue(text.endswith("?"), text)
+        self.assertEqual(set(q.TEMPLATES), {s["template"] for s in self.SLOTS})       # no unused template
+
+    def test_a_template_belongs_to_one_family_and_a_family_to_one_kind(self):
+        family_of, kind_of = {}, {}
+        for slot in self.SLOTS:
+            self.assertEqual(family_of.setdefault(slot["template"], slot["family"]), slot["family"], slot["template"])
+            self.assertEqual(kind_of.setdefault(slot["family"], slot["kind"]), slot["kind"], slot["family"])
+        families = q.negative_families()
+        self.assertEqual(sorted(f for fs in families.values() for f in fs), sorted(kind_of))
+        self.assertGreaterEqual(min(len(fs) for kind, fs in families.items() if kind != "neg-age"), 2)
+
+    def test_near_miss_groups_hold_one_variant_per_family_template(self):
+        groups = {}
+        for slot in q.near_miss_slots():
+            groups.setdefault(slot["group"], []).append(slot)
+        templates = {}
+        for slot in q.near_miss_slots():
+            templates.setdefault(slot["family"], set()).add(slot["template"])
+        questions = [q.render(s["template"], s["slots"]) for s in q.near_miss_slots()]
+        self.assertEqual(len(questions), len(set(questions)))
+        for group, slots in groups.items():
+            self.assertEqual({s["template"] for s in slots}, templates[slots[0]["family"]], group)
+            self.assertEqual(len(slots), len(templates[slots[0]["family"]]), group)
+            self.assertEqual(len({json.dumps(s["slots"], sort_keys=True) for s in slots}), 1, group)
+
+    def test_near_miss_slots_name_the_pilots_own_topics(self):
+        for slot in q.near_miss_slots():
+            terms = [slot.get(k) for k in ("topicTerms", "treatmentTerms", "coveredTerms") if slot.get(k)]
+            self.assertEqual(len(terms), 1, slot["group"])
+            other = [slot.get(k) for k in ("populationTerms", "conditionTerms", "symptomTerms", "neighbourTerms")
+                     if slot.get(k)]
+            self.assertEqual(len(other), 1, slot["group"])
 
     def test_a_missing_slot_fails(self):
         with self.assertRaises(ValueError):
@@ -376,10 +445,14 @@ class Committed(unittest.TestCase):
 
     def test_dropped_negatives_are_counted_with_their_failed_check(self):
         dropped = self.manifest["dropped"]["negatives"]
-        self.assertEqual(self.manifest["candidates"]["negatives"],
-                         len(q.TOPIC_SLOTS + q.AGE_SLOTS + q.NEGATION_SLOTS + q.IDENTIFY_SLOTS))
+        self.assertEqual(self.manifest["candidates"]["negatives"], len(q.all_slots()))
         for item in dropped:
             self.assertFalse(item["check"]["passed"])
+
+    def test_at_least_500_negatives_pass_their_checks(self):
+        kept = sum(self.manifest[side]["byKind"].get(kind, 0) for side in ("tuning", "holdout")
+                   for kind in q.NEGATIVE_KINDS)
+        self.assertGreaterEqual(kept, 500)
 
 
 def snapshot_folder():
