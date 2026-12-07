@@ -225,7 +225,7 @@ SITES = {
         checked="https://www.noaa.gov/jetstream/ocean/rip-currents/rip-current-safety (snapshot 2026-12-07)"),
     "ready.gov": site(
         "Ready.gov (FEMA)", ["#block-uswds-ready-page-title", "#block-uswds-ready-ready2017-system-main"],
-        drop=[".fema-link"],                   # in-page jump links at the top of the article
+        drop=[".fema-link"],                   # FEMA link buttons: in-page jump links, links to PDFs and pages
         drop_sections=["Additional Resources"],
         checked="https://www.ready.gov/heat",
         allow=[
