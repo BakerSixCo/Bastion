@@ -166,7 +166,7 @@ class Packets(unittest.TestCase):
                            "--- reading B: none (no valid answer)"])
         view = au.compact(block).split("\n")
         self.assertEqual(view[0], "=== D0001 | file: f.pdf")
-        self.assertEqual(len(view[1]), 400)
+        self.assertEqual(len(view[1]), 300)
         self.assertIn("[p5 …] This guide is intended for teachers.", view)
         self.assertNotIn("[p2] nothing here", view)
         self.assertNotIn("[p6 …] background text", view)

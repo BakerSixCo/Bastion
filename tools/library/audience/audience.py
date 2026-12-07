@@ -451,20 +451,39 @@ def decide(a: dict | None, b: dict | None, verified_a: bool, verified_b: bool) -
     return "adjudicate"
 
 
-def compact(block: str, head: int = 400, passage: int = 500, most: int = 3) -> str:
+def compact(block: str, head: int = 300, passage: int = 450, most: int = 3, reading: int = 420) -> str:
     """A shorter adjudication view of one packet: the title page start, the passages with audience wording and the
     readings. The full packet stays in adjudicate.txt for documents this does not settle."""
     lines = block.split("\n")
     keep, shown = [lines[0]], 0
     for line in lines[1:]:
-        if line.startswith("--- reading") or line.startswith("(no text"):
-            keep.append(line)
+        if line.startswith("--- reading") or line.startswith("(no text") or " dropped] " in line[:16]:
+            keep.append(line[:reading])
         elif line.startswith("[p1] "):
             keep.append(line[:head])
         elif line.startswith("[p") and shown < most and STRONG.search(line):
             keep.append(line[:passage])
             shown += 1
     return "\n".join(keep)
+
+
+def dropped(doc: dict, pages_shown: int = 3) -> list[str]:
+    """Adjudication aid. The run-2 packets dropped any passage that began inside the title-page text shown for pages
+    1-3, so a statement just past it ("The Brief is intended to provide owners …") reached neither coder. The
+    adjudicator is shown those statements; the coders' packets are left exactly as they were run."""
+    pages = read_pages(KIT / doc["pc"], 1, pages_shown)
+    heads = [1500] if len(pages) == 1 else [900, 500, 300]
+    out = []
+    for n, text in enumerate(pages, 1):
+        for pattern in (TIGHT, STRONG):
+            for m in pattern.finditer(text, max(0, heads[n - 1] - 5)):
+                if NOISE.search(text[max(0, m.start() - 20):m.end() + 60]):
+                    continue
+                passage = text[max(0, m.start() - 150):m.end() + 300]
+                if text[m.start():m.end() + 40] not in doc["text"] and not any(passage[150:190] in x for x in out):
+                    out.append(f"[p{n} dropped] {passage}")
+                break
+    return out[:2]
 
 
 def compare(_args) -> int:
@@ -525,7 +544,7 @@ def compare(_args) -> int:
                 reads.append(f"--- reading {label}: {ans['audience']} | page {ans['page']} | quote "
                              f"{'on page' if ok else 'NOT on page'}: {ans['quote']!r}"
                              + (f" | note: {ans['note']}" if ans.get("note") else ""))
-        blocks.append(doc["text"] + "\n" + "\n".join(reads))
+        blocks.append(doc["text"] + "\n" + "\n".join(dropped(doc) + reads))
     (OUT / "adjudicate.txt").write_text("\n\n".join(blocks) + "\n", encoding="utf-8")
     (OUT / "adjudicate-compact.txt").write_text("\n\n".join(compact(b) for b in blocks) + "\n", encoding="utf-8")
     (OUT / "adjudicate-key.json").write_text(json.dumps(index), encoding="utf-8")
@@ -554,11 +573,16 @@ def adjudications(data: dict) -> dict[str, dict]:
 
 
 def sibling_path(data: dict, phone_file: str) -> str | None:
-    """PC path of another packet document by its phone name (evidence from a sibling file of the same publication)."""
+    """PC path of another register document by its phone name (evidence from a sibling file of the same
+    publication): a packet document, else any register entry resolved through the phone plan."""
     for doc in data["docs"].values():
         if doc["file"] == phone_file:
             return doc["pc"]
-    return None
+    entries = [e for e in register() if e["file"] == phone_file]
+    if len(entries) != 1:
+        return None
+    found = resolve(entries, json.loads(PLAN.read_text(encoding="utf-8")))[entries[0]["id"]]
+    return found["pc"] if found["exists"] else None
 
 
 def merge(_args) -> int:
@@ -657,7 +681,24 @@ rules. Each was read off how the 958 evidence-backed library codes already fall
 | Military doctrine | `trained`; military medical publications for medical personnel `clinician` | all 12 "Soldiers" quotes `trained` |
 | Historic yearbooks and bulletins | from their own foreword: for farmers or the public `lay`; nothing stated `unknown` | Yearbook "every American", "farmers and many other persons" `lay` |
 | Subject is not audience | the reader, not the people described | "teachers and other school personnel … with students" `trained` |
+| Technical and workmanship standards | `trained` (the practitioners who apply them); a specification that government inspectors enforce on businesses `official` | DOE Fundamentals Handbooks for operators `trained`; 47 CFR and FSIS rules `official` |
+| Compliance guides for regulated businesses | `official` | OSHA small-entity compliance guide "help small businesses comply" `official` |
+| Founding documents and other legal texts with no scope or applicability clause | `unknown` | (adjudication rule; no precedent) |
 | Nothing stated or plain | `unknown`: never carded | the register left 2 medical documents unregistered for the same reason |
+
+## Evidence and runs
+
+- Packets: for each document, the start of file pages 1-3, then passages that state a reader ("intended audience",
+  "written for", "prepared primarily for", "this manual is for" …) with what follows them, then passages with
+  audience or purpose words, from the first 30 file pages (pdftotext, whitespace squashed as `register_read.py`
+  does); about 2,800 characters per document. Disclaimers ("not intended to imply endorsement") and contents lines
+  are skipped. Files are resolved through `tools/kit/phone-plan.json` by SHA-256, as `tools/library/convert.py`
+  does; six old-kit entries retired from the plan in favour of a library copy are read from their old kit file.
+- Models: agy offers Claude Sonnet 5.5 only with an effort suffix; `claude-sonnet-5-5-high` was pinned to match
+  Gemini's `gemini-4-neon-high`.
+- Run 1 was stopped after 4 Gemini and 26 Claude batches because its packets spent their room on disclaimers and
+  contents lines and cut off stated readers (an "Intended Audience" section on page 11, a preface on page 10). It
+  is kept aside and not used; every result here is from run 2 on the improved packets.
 
 Chapters of one publication whose own pages state no audience were decided at adjudication from the publication's
 own front matter in a sibling file (the register merge's series rule); the evidence then names that file
