@@ -8,6 +8,9 @@ package com.bastion.terminal.kiwix
  * Removes: scripts/styles, footnote markers (`<sup class="reference">`, "[12]",
  * "[citation needed]" — they would clash with BASTION's own [n] citations),
  * and trailing reference sections (References, External links, …).
+ *
+ * With `whole = true` (a saved publisher page shown for reading, not searched) it keeps everything the page says: no
+ * footnote, figure, Q&A or trailing-section removal. Only head, scripts, styles, comments and site chrome go.
  */
 object HtmlText {
 
@@ -16,7 +19,7 @@ object HtmlText {
         "bibliography", "sources", "citations", "footnotes",
     )
 
-    fun extract(html: String): String {
+    fun extract(html: String, whole: Boolean = false): String {
         var s = html
         // Content we never want.
         s = s.replace(Regex("(?is)<head\\b.*?</head>"), " ") // <title> would duplicate the heading
@@ -24,8 +27,10 @@ object HtmlText {
         s = s.replace(Regex("(?is)<!--.*?-->"), " ")
         // Site chrome (Q&A sites: "Questions - Tags - Users - About" on every page).
         s = s.replace(Regex("(?is)<(nav|header|footer)\\b.*?</\\1>"), " ")
-        s = s.replace(Regex("(?is)<sup\\b[^>]*class=\"[^\"]*reference[^\"]*\"[^>]*>.*?</sup>"), "")
-        s = s.replace(Regex("(?is)<(figure|figcaption)\\b.*?</\\1>"), " ")
+        if (!whole) {
+            s = s.replace(Regex("(?is)<sup\\b[^>]*class=\"[^\"]*reference[^\"]*\"[^>]*>.*?</sup>"), "")
+            s = s.replace(Regex("(?is)<(figure|figcaption)\\b.*?</\\1>"), " ")
+        }
         // Structure → newlines / Markdown headings.
         s = s.replace(Regex("(?is)<h([1-4])\\b[^>]*>(.*?)</h\\1>")) { m ->
             "\n\n" + "#".repeat(m.groupValues[1].toInt().coerceAtLeast(2)) + " " +
@@ -38,17 +43,17 @@ object HtmlText {
         s = stripTags(s)
         s = decodeEntities(s)
         // Wiki footnote markers left as plain text.
-        s = s.replace(Regex("\\[(\\d{1,3}|[a-z]|citation needed|clarification needed|when\\?|who\\?|note \\d+)]", RegexOption.IGNORE_CASE), "")
+        if (!whole) s = s.replace(Regex("\\[(\\d{1,3}|[a-z]|citation needed|clarification needed|when\\?|who\\?|note \\d+)]", RegexOption.IGNORE_CASE), "")
         // Whitespace normalisation, keeping paragraph breaks.
         s = s.replace(' ', ' ')
         s = s.replace(Regex("[ \\t\\x0B\\f\\r]+"), " ")
         s = s.replace(Regex(" *\\n *"), "\n")
         // Q&A post statistics ("Asked Feb 25 '17 at 13:16 Active … Viewed 1,914 times").
         // and signatures ("asked Dec 03 '12 at 08:43 Chris - 133 - 1 - 5"): noise for search and the AI.
-        s = s.replace(Regex("\\bAsked\\s[\\s\\S]{0,90}?Viewed\\s+[\\d.,]+[km]?\\s+times?"), "")
-        s = s.replace(Regex("(?mi)^(asked|answered|edited) \\w{3} \\d{1,2} '\\d\\d at \\d{1,2}:\\d\\d\\n[^\\n]{0,60}(\\n- [\\d.,k]+)*$"), "")
+        if (!whole) s = s.replace(Regex("\\bAsked\\s[\\s\\S]{0,90}?Viewed\\s+[\\d.,]+[km]?\\s+times?"), "")
+        if (!whole) s = s.replace(Regex("(?mi)^(asked|answered|edited) \\w{3} \\d{1,2} '\\d\\d at \\d{1,2}:\\d\\d\\n[^\\n]{0,60}(\\n- [\\d.,k]+)*$"), "")
         s = s.replace(Regex("\\n{3,}"), "\n\n")
-        return dropTrailingSections(s.trim())
+        return if (whole) s.trim() else dropTrailingSections(s.trim())
     }
 
     /**
