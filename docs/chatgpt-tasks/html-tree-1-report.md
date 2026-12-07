@@ -18,17 +18,25 @@ part (PC tool).
 - Validation is `pack.checked_sections`, imported and unchanged. It needs an overlap label per row; those come later
   (overlap.py), so a placeholder label is used only to reach the row checks and is discarded.
 - Structure comes only from the page: `h1`–`h6` make the heading path; `ul`/`ol`/`dl` make list rows; tables make
-  table rows; a callout the page marks as a warning (USWDS `usa-alert`, classes with warning / caution / danger /
-  alert / emergency, `role="alert"`) becomes one whole warning row.
+  table rows; a callout becomes one whole warning row only when its classes say warning, caution, danger, emergency
+  or error (USWDS `usa-alert--warning`, Bootstrap `alert-danger`, ...), or when it is an alert of no stated kind (a
+  bare `alert` class or `role="alert"` with no modifier). Info, success and notice callouts are prose; a warning word
+  wins over an info word.
 - Left out: everything outside the site's content selector; `nav`, `footer`, `aside`; scripts, forms, iframes, media;
   text the page hides (`hidden`, `display:none`, screen-reader-only classes), except collapsed accordions and tab
   panels, which the reader opens with a tap (USWDS marks them `hidden`); the site's drop selectors; "related"
   sections named by heading; in-page jump-link lists. Images are never carded: each with alt text gets an
   "image skipped" note (empty alt is decorative, no note).
+- Every left-out region inside the main content is listed in the page result (`leftOut`): the rule that left it out,
+  its first 120 characters, the SHA-256 of its whole text and the safety words it holds. Text inside scripts, styles
+  and other text-less elements is not page text and is not listed. Every skipped iframe, video, audio, object, embed
+  or canvas leaves an "embedded <kind> skipped" note with its title, aria-label and source host, when it has them.
+  Both extractions produce these notes and the parse check compares them.
 - Fails closed, no rows written: unknown host or `http:`; MedlinePlus encyclopedia, drug and herb paths (licensed
   text); a content selector matching nothing; layout tables (`role="presentation"`); a table inside a list, callout
   or table; text loose in a table; a reversed `ol`; any parser exception; a file whose SHA-256 differs from the
-  register; a missing snapshot; any difference between the two extractions.
+  register; a missing snapshot; any difference between the two extractions; left-out text holding a safety word,
+  unless that exact text was reviewed (below).
 
 ## Parser pair, and why they are independent
 
@@ -46,23 +54,29 @@ how blocks become rows. Everything that reads the bytes is written twice, by dif
 languages, with different error recovery, so one parser's misreading is unlikely to be repeated exactly by the other.
 Compared: every row's kind, path, text, list items, table cells and caption, in order, plus the image and left-out
 notes. A difference fails the page and is reported (first differing text offset, cell or item); it is never fixed by
-hand. Limit: neither side is a WHATWG HTML5 tree builder, so a page both misread the same way would pass (see the
-recommendation).
+hand. Limit: neither side is a WHATWG HTML5 tree builder, so a page both misread the same way would pass (see Known
+limits).
 
 ## Results (tested on PC, fixtures)
 
-`tools/.venv-docling/Scripts/python -I -B tools/library/test_html_tree.py`: **33 tests, OK, none skipped.** (The
+`tools/.venv-docling/Scripts/python -I -B tools/library/test_html_tree.py`: **47 tests, OK, none skipped.** (The
 system Python has no lxml; the tests stop with a message there.)
 
-| Fixture | Site | Rows (prose / list / table / warning) | Notes | Parse check | pack.py check |
-|---|---|---|---|---|---|
-| `synthetic.html` (hand-written, not guidance) | test rule | 9 (6 / 1 / 1 / 1) | 5 | passed | passed |
-| `cdc-heat-health-about.html` | CDC | 23 (16 / 7 / 0 / 0) | 4 images | passed | passed |
-| `ready-heat.html` | Ready.gov | 21 (11 / 9 / 0 / 1) | 9 images, 1 related section | passed | passed |
-| `nws-heat-illness.html` | NWS | 6 (3 / 3 / 0 / 0) | 1 image, 3 blank | passed | passed |
-| `medlineplus-heatillness.html` | MedlinePlus | 7 (6 / 1 / 0 / 0) | none | passed | passed |
-| `epa-emergency-disinfection.html` | EPA | 10 (5 / 4 / 1 / 0) | 4 images | passed | passed |
-| `fda-power-outages-floods.html` | FDA | 32 (23 / 9 / 0 / 0) | 1 image, 1 jump list, 1 related section, 1 blank | passed | passed |
+| Fixture | Site | Rows (prose / list / table / warning) | Notes | Left-out regions (with a safety word) | Parse check | pack.py check |
+|---|---|---|---|---|---|---|
+| `synthetic.html` (hand-written, not guidance) | test rule | 9 (6 / 1 / 1 / 1) | 2 images, 1 blank | 8 (0) | passed | passed |
+| `cdc-heat-health-about.html` | CDC | 23 (16 / 7 / 0 / 0) | 4 images | 9 (0) | passed | passed |
+| `ready-heat.html` | Ready.gov | 21 (11 / 9 / 0 / 1) | 9 images | 12 (1, reviewed allowance) | passed | passed |
+| `nws-heat-illness.html` | NWS | 6 (3 / 3 / 0 / 0) | 1 image, 3 blank | 2 (0) | passed | passed |
+| `medlineplus-heatillness.html` | MedlinePlus | 7 (6 / 1 / 0 / 0) | none | 0 | passed | passed |
+| `epa-emergency-disinfection.html` | EPA | 10 (5 / 4 / 1 / 0) | 4 images | 2 (0) | passed | passed |
+| `fda-power-outages-floods.html` | FDA | 32 (23 / 9 / 0 / 0) | 1 image, 1 embedded iframe (YouTube), 1 blank | 6 (1, repeats kept headings) | passed | passed |
+
+Fixtures added by the send-back, all hand-written and labelled not guidance: `callouts.html` (13 callout cases: each
+warning word, bare `alert` class and `role="alert"`, info / success / notice variants, an info modifier on an alert
+role, info and warning together), `media.html` (iframe, audio, video, object, embed, canvas, one inside a hidden
+region and one in a dropped section), `dropped-safety.html` (visually hidden "Never run a stove inside a tent.", fails)
+and `dropped-allowed.html` (a related section holding "Carbon Monoxide Poisoning", passes only with its allowance).
 
 **7 passed, 0 failed.** Each real fixture gives the same rows and notes as the full page it was cut from.
 
@@ -111,6 +125,25 @@ every selector must match; matches are read in document order. Drop: left out wi
 
 Not recorded, so they fail closed with "no content selector recorded": nps.gov, USFS (fs.usda.gov), fema.gov and
 every other host. Each needs a look at a real page before it is added.
+
+## Left-out text and allowances
+
+- Safety words (a data list, `SAFETY_WORDS`; case-insensitive, whole words, `’` counts as `'`): warning(s),
+  caution(s), danger(s), dangerous, do not, don't, never, call 911, emergency / emergencies, poison(s), poisoned,
+  poisoning, poisonous, seek medical.
+- A left-out region holding one fails the page ("left-out text holds a safety word: <rule> (<words>) sha256 <digest>:
+  <first 80 characters>"), unless the site's `allow` list has the SHA-256 of that region's whole normalized text. Each
+  allowance carries the text in a comment and was checked on a real page. A changed word changes the digest, so a
+  page edit fails closed again.
+- The text of each left-out region is part of the parse check: both extractions must list the same regions with the
+  same text.
+- One exemption, beyond the letter of the send-back: left-out text made only of whole headings the rows keep (an
+  in-page link list or "On this page" list) loses nothing and needs no allowance (`"repeats": "kept headings"`). One
+  link that is not a kept heading and it fails (tested).
+- Of the six real fixtures, **one needed an allowance**: Ready's "Additional Resources" section, a list of links to
+  other publications whose last title is "Warning Signs and Symptoms of Heat-Related Illness" (CDC). FDA's jump list
+  holds "emergencies" but every link repeats a heading kept below (exempt). CDC, NWS, MedlinePlus and EPA leave out
+  no text with a safety word.
 
 ## Rows of three pages, in full
 
@@ -331,23 +364,34 @@ Notes:
 4. **Other templates on the same site.** Each selector was checked on one page. Another template (older CDC pages,
    Ready landing pages, other NWS sections, FDA consumer updates, other EPA layouts) may match nothing (fails
    closed) or carry a chrome block the drop list does not know (it would pass as content). Look at each new template.
-5. **Warning by class name.** Any `usa-alert` counts, including info and success: Ready's FEMA notice for disaster
-   survivors becomes a warning row. Over-labelling, not lost text; the source-card step should look at it.
+5. **Warning by class name.** Fixed in the send-back: info, success and notice callouts are prose. Ready's FEMA notice
+   for disaster survivors stays a warning row: FEMA marks it only `fema-callout fcf6f6 alert`, an alert of no stated
+   kind, which is treated as the serious one. Over-labelling, not lost text.
 6. **Kept as prose though arguably chrome:** figure captions, EPA's "Print Emergency Disinfection of Drinking Water
    document." link line, MedlinePlus's "Centers for Disease Control and Prevention" attribution line. Headings keep
    their no-break spaces (Ready's "Summer Break" heading ends in two).
-7. **Left out without a note:** hidden text, iframes and videos (for example an embedded video), forms. Hidden
-   content that is not a USWDS accordion or tab panel (another framework's collapsed panel) is dropped silently.
+7. **Left out, now listed:** hidden text, forms and dropped blocks are `leftOut` regions; iframes and media are
+   notes. Hidden content that is not a USWDS accordion or tab panel (another framework's collapsed panel) is still
+   left out, but it is listed and safety-checked, so a collapsed warning fails the page instead of vanishing.
 8. **Lists and tables:** text after a nested list is an unindented continuation line (marker ""); overlapping spans
    fail the page; a `rowspan` is clipped at the end of the table, not of its row group.
 9. **Parser versions.** The Windows lxml wheel bundles libxml2 2.11.9; libxml2 2.14 moved to an HTML5 tokenizer. A
    different build could change results: pages would fail, not pass wrongly, unless both sides converge on the same
    wrong reading. `report.json` records both versions.
 
-## Recommendation (not installed, per the task rules)
+## Known limits
 
-Add a WHATWG HTML5-conformant parser, which reads pages the way browsers do: `html5lib` (pure Python, slow) or
-`selectolax` (lexbor, C, fast). Use it as a third extraction or in place of one side. Nothing was installed.
+- **Neither parser is HTML5-standard.** libxml2 2.11 is an HTML 4-era parser (it does not know `<embed>`, `<source>`
+  or `<wbr>` as void elements), and `html.parser` is only a tokenizer: our own stack applies a subset of HTML's
+  implied-end rules. A page both read wrongly in the same way would pass.
+- **Recommended: `html5lib` as a third extraction** (pure Python, WHATWG tree builder, reads pages as browsers do).
+  It waits on the owner's OK to install; nothing was installed.
+- **The shared configuration is not independently checked.** Site selectors, drop lists, dropped sections, the tag
+  tables and the hidden-class list are used by both extractions, so a selector that drops real guidance drops it on
+  both sides and the parse check cannot see it.
+- **Mitigation: the left-out accounting above.** Every left-out region is listed with the digest of its whole text,
+  and a safety word in it fails the page unless that exact text was reviewed. It does not catch dropped guidance
+  without any safety word (for example "Drink water slowly."); the listed regions are there for a reviewer to read.
 
 ## Fixtures
 
@@ -363,4 +407,8 @@ and notes as the full page. The Ready fixture keeps FEMA's public help-desk addr
 - `8ca0040f` fixtures and tests (33), incl. planted differences per class
 - `1a689264` keep collapsed accordion and tab panels (USWDS marks them hidden)
 - `4085d16f` NWS fixture without the footer contact block
-- this report
+- `73ed6337` this report, first version
+- `c2ff7089` warning rows only for warning / caution / danger / emergency / error callouts (send-back fix 1)
+- `a9526421` every skipped iframe, video, audio, object, embed or canvas leaves a note (fix 2)
+- `f5d641c0` every left-out region listed; a safety word in left-out text fails the page unless reviewed (fix 3)
+- report update: fixes 1-3 and Known limits (fix 4)
