@@ -3,7 +3,7 @@
  "frozen": "2026-12-07",
  "about": "Frozen before the holdout is opened. measure.py opens the holdout only with --open-holdout and --protocol-sha256 <SHA-256 of this file, LF line endings>, and only while every pin below holds. A register update (more pages) is a rebuild and a reseal: questions.py, then measure.py --freeze, then a commit; never a code change.",
  "corpus": {
-  "register": "4a1d09d3dc440e60c08fadae02480beab9253de96cd788cce8522e82fb4799ef",
+  "register": "7139f79679b2436859d8dd40d4dd36742093ded7f060f4df2137dbc33a163a26",
   "htmlTree": "91f4d53cb4d701ee0ba9ba5c8222447fa522622ee5803a8b5a3b1564b1b3287f",
   "htmlAllowances": "18304c69a3323736f3e1597889b0626a538b37451d1099a3ae708584c124c789",
   "pack": "142d6d9f8e76cfc18aeadadbd09765e71fafa0122d987e653670738744490849",
@@ -73,7 +73,7 @@
    "nps-seki-faqs": "8e7efb06803ea440604c3e3414368b21ceaa7878116ee7b24471fec6d64f6ec7",
    "nps-lavo-faqs": "7c4aeeccaa13c2bf3c35042b395d6d6e2cf5ea820ef2a0e092e7c5bdea7c5a4e"
   },
-  "sha256": "17e872bbca8f81e6336d8c5a53bd49aecf91302c940b0ea52a125768d8388141"
+  "sha256": "49df87abccedaab1a464a4317c55139af9e0a5fe06c7504181213865e65f465d"
  },
  "build": {
   "questions.py": "4cef463e26e5b091daed709ad780d4ebce52ac4109d3d1bc28d7022d5aac325d",
@@ -245,8 +245,8 @@
    "medicalTerms": "92379010c709fa6c99b6cd97ccfac63748c8bf3ef95bb281c5d530d052beee65",
    "buildDate": "2026-12-07",
    "units": 687,
-   "cards": 249,
-   "sha256": "de4f01bc05d1c6f20d41cc2125e098db015e0372baf6b8356547c3a48551e9e9"
+   "cards": 486,
+   "sha256": "175f365b35382de1d552110f25588e7c31a89392df706575a7b7c6c74e21d871"
   }
  },
  "measures": {

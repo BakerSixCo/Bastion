@@ -96,3 +96,22 @@ The holdout was built by the same rule, so its headline recall will be low by co
 - `test_measure.py`: 29 (4 new).
 - `test_questions.py`: 46, with 1 skipped. The skip is the rebuild test, which needs snapshots; `questions.py` is
   unchanged.
+
+## After merge (Claude, 12-07): NPS FAQ pages carded, masked-heading result
+
+- **Register change:** seven NPS FAQ pages and `nps-yell-backcountry-safety` now have the default scope. Their old
+  "only the on-topic items" scope could not be checked by code (`faq.onTopic` is a keyword count), so the builder
+  refused every unit on those pages. Every unit now goes through all seven gates. Off-topic items (fees, hours)
+  are verbatim official text; the matcher's every-term rule keeps them off unrelated questions. The question sets
+  are unchanged (same hashes), and the protocol is re-frozen.
+- **Tuning, measured on the PC:**
+  - Positives: recall@5 79/87 units (90.8%, lower bound 84.0%); among carded labels, 79/79 (lower bound 96.3%).
+  - Positives: recall@1 76/87. Wrong-above-right 0/87.
+  - Negatives: false match 0/142 units (upper bound 2.1%).
+- **The open gap:** with the question's own heading masked, recall@5 falls to 6/86 units (7.0%), and
+  wrong-above-right is 3/86. The matcher finds a card when the user types the publisher's wording, but almost never
+  for a paraphrase. Asks (question wordings per card) are the designed remedy (trinity 12-07, 2/3). They must be
+  measured on independently written paraphrases, reported apart from publisher wording.
+- **Still not carded:** `fda-ki-faq`. Its questions are bold paragraphs with `<a id>` anchors, not headings, so the
+  page is one unit, and its table of contents links to anchors html_tree cannot place. The fix is in html_tree:
+  place non-heading anchors under their section.
