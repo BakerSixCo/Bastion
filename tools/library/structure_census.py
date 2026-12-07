@@ -29,8 +29,9 @@ import sections  # noqa: E402
 
 
 CONTENTS = re.compile(r"^(?:table\s+of\s+)?contents\b\W*$", re.I)
-ENTRY = re.compile(r"([^\s\d][^\n]*?[A-Za-z][^\n]*?)\s*(?:\.{2,}|…+|_{2,}|·{2,}|\s)\s*"
-                   r"(\d{1,4}(?:[-–]\d{1,3})?|[ivxlc]{1,6})(?=\s|$)")
+# A page number, possibly with its dot leader attached: "6", "....6", "4-1", "iv" (lower-case Roman numerals up to 39).
+PAGE = re.compile(r"^[.·…_]*(\d{1,4}(?:[-–]\d{1,3})?|(?=[ivx])x{0,3}(?:ix|iv|v?i{0,3}))$")
+LEADER = re.compile(r"^[.·…_]+$")
 TOC_PAGES = 30
 
 
@@ -48,8 +49,18 @@ def outline_counts(path):
 
 
 def entries_in(text):
-    return [(title.strip(" .·…_"), page) for title, page in ENTRY.findall(" ".join(text.split()))
-            if len(re.findall(r"[A-Za-z]", title)) >= 2]
+    """(title, page) pairs in one block of contents text, read token by token (linear in the text)."""
+    entries, title = [], []
+    for token in text.split():
+        page = PAGE.match(token)
+        if page and page[1] and title:
+            name = " ".join(title).strip(" .·…_")
+            if len(re.findall(r"[A-Za-z]", name)) >= 2:
+                entries.append((name, page[1]))
+            title = []
+        elif not (page and page[1]) and not LEADER.match(token):
+            title.append(token)
+    return entries
 
 
 def toc_counts(folder, sha256):
