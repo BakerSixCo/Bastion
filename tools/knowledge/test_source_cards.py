@@ -21,6 +21,7 @@ import sys
 import tempfile
 from types import SimpleNamespace
 import unittest
+from unittest import mock
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
@@ -65,8 +66,8 @@ class PatternDataTests(unittest.TestCase):
         for item in PATTERN_DATA["crossReferences"]:
             self.assertIn(item["resolve"], sc.RESOLVERS, item["id"])
         for item in (PATTERN_DATA["crossReferences"] + PATTERN_DATA["inheritedContext"] +
-                     PATTERN_DATA["notCardedScope"] + TERM_DATA["terms"] +
-                     [PATTERN_DATA["footnoteStart"], PATTERN_DATA["footnoteMarker"]]):
+                     PATTERN_DATA["notCardedScope"] + TERM_DATA["terms"] + PATTERN_DATA["stubSections"]["patterns"] +
+                     [PATTERN_DATA["footnoteStart"], PATTERN_DATA["footnoteMarker"], PATTERN_DATA["leadIn"]]):
             self.assertTrue(item["examples"] and item["nonExamples"], item.get("id"))
             self.assertLessEqual(set(item.get("flags", "")), {"i"})
         for item in TERM_DATA["terms"]:
@@ -136,6 +137,41 @@ class PatternDataTests(unittest.TestCase):
         self.assertIn("hypothermia", patterns.medical_terms("signs of hypo-\nthermia"))
         self.assertIn("frostbite", patterns.medical_terms("frost-\nbite"))
         self.assertEqual(patterns.medical_terms("Build the shelter away from dead trees."), [])
+
+    def test_procedures_the_term_list_missed(self):
+        # Review round 3, finding 8.
+        patterns = sc.Patterns.load()
+        for text in ("Establish intravenous access.", "Start an IV line.", "Give an injection.", "Insert a catheter.",
+                     "Use a nasal cannula.", "Give an intramuscular dose.", "Prepare for intubation.",
+                     "Apply a chest seal.", "Give morphine.", "Fill the syringe.", "Hang normal saline.",
+                     "Use the epinephrine auto-injector.", "Check the oxygen saturation.", "Suture the cut.",
+                     "Call EMS."):
+            with self.subTest(text=text):
+                self.assertTrue(patterns.medical_terms(text))
+        for text in ("Chapter IV covers knots.", "Clean the fuel injector.", "A fire needs oxygen."):
+            with self.subTest(text=text):
+                self.assertEqual(patterns.medical_terms(text), [])
+
+    def test_thin_card_patterns(self):
+        self.check(PATTERN_DATA["stubSections"]["patterns"])
+        self.check([PATTERN_DATA["leadIn"]])
+        self.assertEqual(sc.Patterns.load().thin_links_words, 8)
+
+    def test_stubs_and_lead_ins_alone_are_not_carded(self):
+        # Review round 3, thin cards: reject rather than merge.
+        probe = SimpleNamespace(patterns=sc.Patterns.load(), row=lambda key: None)
+
+        def thin(*rows):
+            return bool(sc.thin_problems({"rows": [{"kind": kind, "text": text} for kind, text in rows]}, probe))
+
+        listing = ("list", "• Drink water.\n• Rest in the shade.")
+        self.assertTrue(thin(("prose", "Also called: Cat bites, Dog bites")))
+        self.assertFalse(thin(("prose", "Also called: Cat bites"), ("prose", "Wash the bite with soap and water.")))
+        self.assertTrue(thin(("prose", "To stay safe in the cold, take these steps.")))
+        self.assertTrue(thin(("prose", "Heat stroke is an emergency."), ("prose", "Do the following:")))
+        self.assertFalse(thin(("prose", "Follow these steps:"), listing))
+        self.assertFalse(thin(("prose", "Call 911 now.")))
+        self.assertFalse(thin(("prose", "In cold temperatures, your body loses heat faster than it can make it.")))
 
     def check(self, items):
         for item in items:
@@ -262,12 +298,81 @@ class FixtureTests(unittest.TestCase):
                     return fixture, unit
         self.fail("no fixture unit fits this test")
 
-    def test_clean_fixture_library_gives_a_card_per_unit(self):
-        self.assertEqual(self.summary["rejected_units_by_gate"], {})
-        self.assertEqual(len(self.summary["cards"]), self.summary["units"])
+    def test_clean_fixture_library_gives_a_card_per_unit_without_a_table(self):
+        # Every clean unit is carded, except those that show a table: the PDF table rule alone rejects them.
+        tables = [(f, u) for f in self.fixtures for u in self.units(f) if plants.has_table(u)]
+        self.assertTrue(tables)
+        self.assertEqual(self.summary["rejected_units_by_gate"], {"Parse check": len(tables)})
+        self.assertEqual(len(self.summary["cards"]), self.summary["units"] - len(tables))
         self.assertEqual(json.loads(Path(self.lab.args.page_only).read_text(encoding="utf-8")), [])
-        self.assertEqual(Path(self.lab.args.rejects).read_text(encoding="utf-8"), "")
+        for line in Path(self.lab.args.rejects).read_text(encoding="utf-8").splitlines():
+            self.assertTrue(plants.table_rule_only({"Parse check": json.loads(line)["reasons"]}), line)
         self.assertTrue(self.summary["parse_engine"].startswith("pypdfium2"))
+
+    def test_pdf_tables_wait_for_phase_two(self):
+        # Review round 3, finding 7: a column moved down one row together with its cell boxes still agrees with
+        # PDFium's text layer cell by cell, so only the table rule can reject it.
+        fixture, unit = self.find(lambda f, u: plants.has_table(u))
+        failed = sc.check_unit(unit, self.lab.clean(fixture))
+        self.assertTrue(plants.table_rule_only(failed), failed)
+        tried = 0
+        for fixture, unit in ((f, u) for f in self.fixtures for u in self.units(f) if plants.has_table(u)):
+            made = plants.plant_shifted_cells(random.Random(tried), self.lab, fixture, unit)
+            if made is None:
+                continue
+            planted, doc, variant = made
+            try:
+                self.assertIn("with its cell boxes", variant)
+                self.assertIn(sc.PDF_TABLE, " ".join(sc.check_unit(planted, doc).get("Parse check", [])))
+            finally:
+                doc.close()
+            tried += 1
+        self.assertGreaterEqual(tried, 3)
+
+    def test_third_party_material_on_an_inherited_page_or_section_fails_rights(self):
+        # Review round 3, finding 10: Rights read only the unit's own pages and heading path.
+        fixture, unit = self.find(lambda f, u: not plants.has_table(u) and any(
+            set(i["pages"]) - set(u["pages"]) for i in u["inherited"]))
+        page = min(p for item in unit["inherited"] for p in item["pages"] if p not in unit["pages"])
+        rights = dict(fixture.entry["rights"], thirdParty=[{"kind": "text", "pages": [page]}])
+        self.assertIn("Rights", self.gates(fixture, unit, entry=dict(fixture.entry, rights=rights)))
+        # A footnote the unit inherits from another section: third-party material located by that section's path.
+        fixture, unit = self.find(lambda f, u: not plants.has_table(u) and any(
+            i["text"][:1] in "*†" for i in u["inherited"]))
+        note = next(item for item in unit["inherited"] if item["text"][:1] in "*†")
+        rows = copy.deepcopy(fixture.rows)
+        index = fixture.ids().index(note["id"])
+        rows[index]["path"] = ["Partner box"]
+        entry = dict(fixture.entry, rights=dict(fixture.entry["rights"],
+                                                thirdParty=[{"kind": "text", "path": ["Partner box"]}]))
+        doc = self.lab.context(fixture, rows=rows, entry=entry)
+        try:
+            built = plants.rebuild(doc, unit["path"], [item["id"] for item in unit["rows"]])
+            self.assertIn(["Partner box"], [item["path"] for item in built["inherited"]])
+            self.assertIn("Rights", sc.check_unit(built, doc))
+        finally:
+            doc.close()
+
+    def test_a_medical_unit_makes_its_chapter_medical_in_a_source_that_is_not_lay(self):
+        # Review round 3, finding 8: in a trained source with a medical area, a chapter that holds a medical unit is
+        # medical throughout; a lay source keeps the per-unit decision.
+        _, field = self.kinds()
+        rows = copy.deepcopy(field.rows)
+        index = next(k for k, row in enumerate(rows) if len(row["path"]) >= 2 and row["kind"] == "prose")
+        chapter = rows[index]["path"][0]
+        rows[index]["text"] += " Apply a tourniquet."
+        for audience, spread in (("trained", True), ("lay", False)):
+            entry = dict(plants.medical_subject_entry(field), audience=audience)
+            doc = self.lab.context(field, rows=rows, entry=entry)
+            try:
+                units = [sc.build_unit(doc, run) for run in doc.runs]
+                same = [u for u in units if u["path"][0] == chapter]
+                self.assertGreater(len(same), 1)
+                self.assertEqual(all(u["medical"] for u in same), spread, audience)
+                self.assertTrue(any(u["medical"] for u in same))
+                self.assertFalse(any(u["medical"] for u in units if u["path"][0] != chapter), audience)
+            finally:
+                doc.close()
 
     def test_cards_are_the_tree_rows_word_for_word(self):
         out = Path(self.lab.args.out)
@@ -303,11 +408,33 @@ class FixtureTests(unittest.TestCase):
 
     def test_planted_defects_small_run(self):
         result = plants.run(per_class=4, docs=6, control_docs=2, controls=12, log=lambda *_: None)
-        for row in result["classes"]:
+        for row in result["classes"] + result["html"].get("classes", []):
             with self.subTest(defect=row["class"]):
                 self.assertEqual(row["planted"], 4)
                 self.assertEqual(row["caught"], row["planted"], row["misses"])
+                self.assertEqual(row["twin_failures"], 0)
         self.assertEqual(result["controls"]["rejected"], 0, result["controls"]["details"])
+        self.assertEqual(result["controls"]["table_units_not_by_the_rule_alone"], 0, result["controls"])
+        self.assertEqual((result["twin_failures"], result["html"]["twin_failures"]), ([], []))
+
+    def test_a_failed_twin_or_control_anywhere_fails_the_run(self):
+        # Review round 3, finding 12 (c): later plants filling the quota must not hide a failed twin.
+        row = {"planted": 4, "caught": 4, "twin_failures": 0}
+        result = {"classes": [dict(row)], "twin_failures": [], "html": {"classes": [dict(row)], "twin_failures": []},
+                  "controls": {"units": 12, "rejected": 0, "table_units_not_by_the_rule_alone": 0}}
+        self.assertTrue(plants.passed(result, 4, 12))
+        for change in (lambda r: r["html"]["twin_failures"].append({"class": "media"}),
+                       lambda r: r["twin_failures"].append({"class": "medical"}),
+                       lambda r: r["html"]["classes"][0].update(twin_failures=1),
+                       lambda r: r["classes"][0].update(twin_failures=1),
+                       lambda r: r["controls"].update(rejected=1),
+                       lambda r: r["controls"].update(table_units_not_by_the_rule_alone=1),
+                       lambda r: r["controls"].update(units=11),
+                       lambda r: r["classes"][0].update(caught=3),
+                       lambda r: r["html"].update(skipped="no lxml")):
+            broken = copy.deepcopy(result)
+            change(broken)
+            self.assertFalse(plants.passed(broken, 4, 12), broken)
 
     def gates(self, fixture, unit=None, **changes):
         doc = self.lab.context(fixture, **changes)
@@ -618,10 +745,14 @@ class FixtureTests(unittest.TestCase):
             summary = lab.build()
             lab.close()
             self.assertFalse(stale.exists())
-            self.assertEqual(summary["rejected_units_by_gate"], {"Input": 1})
             rejects = [json.loads(line) for line in Path(lab.args.rejects).read_text(encoding="utf-8").splitlines()]
-            self.assertEqual(rejects[0]["gate"], "Input")
-            self.assertIn("phone plan", rejects[0]["reasons"][0])
+            inputs = [line for line in rejects if line["gate"] == "Input"]
+            self.assertEqual(len(inputs), 1)
+            self.assertIn("phone plan", inputs[0]["reasons"][0])
+            # Every other rejection is the PDF table rule's.
+            self.assertTrue(all(line["gate"] == "Parse check"
+                                and plants.table_rule_only({"Parse check": line["reasons"]})
+                                for line in rejects if line["gate"] != "Input"))
 
     def test_subject_and_audience_filters(self):
         args = SimpleNamespace(**vars(self.lab.args))
@@ -683,11 +814,25 @@ class HtmlTests(unittest.TestCase):
             for item in card["rows"] + card["inherited"]:
                 self.assertEqual(item["text"], rows[item["id"]]["text"])
 
-    def test_only_the_two_dangling_references_are_rejected(self):
-        self.assertEqual(self.summary["rejected_units_by_gate"], {"Stands alone": 2})
+    def test_only_the_known_stands_alone_failures_are_rejected(self):
+        # Round 1: two dangling references. Round 3: MedlinePlus's "Also called" title block; NWS's lead text with
+        # "listed below", now inherited by its three subsections (it holds safety words); and an in-page link on
+        # Ready.gov that points to another section.
+        self.assertEqual(self.summary["rejected_units_by_gate"], {"Stands alone": 7})
         rejects = [json.loads(line) for line in Path(self.lab.args.rejects).read_text(encoding="utf-8").splitlines()]
-        self.assertEqual(sorted(line["doc"] for line in rejects),
-                         ["fda-power-outages-floods.html", "nws-heat-illness.html"])
+        found = sorted((line["doc"], line["path"][-1], reason.split(":")[0].split("(")[0].strip())
+                       for line in rejects for reason in line["reasons"][:1])
+        self.assertEqual(found, [
+            ("fda-power-outages-floods.html", "Keep Food Safe", "row 2"),
+            ("medlineplus-heatillness.html", "Heat Illness", "the section is only a stub"),
+            ("nws-heat-illness.html", "Heat Cramps", "inherited row 1"),
+            ("nws-heat-illness.html", "Heat Cramps, Exhaustion, Stroke", "row 1"),
+            ("nws-heat-illness.html", "Heat Exhaustion", "inherited row 1"),
+            ("nws-heat-illness.html", "Heat Stroke", "inherited row 1"),
+            ("ready-heat.html", "Before Extreme Heat", "in-page link 'recognize the signs of heat illnesses' in this "
+                                                      "section points to 'Extreme Heat > Heat-Related Illnesses', "
+                                                      "which is not in the card"),
+        ])
 
     def test_two_publishers_on_the_same_topic_both_pass(self):
         out = Path(self.lab.args.out)
@@ -699,13 +844,20 @@ class HtmlTests(unittest.TestCase):
     def test_recheck_by_must_be_later_than_the_build_date(self):
         fixture = self.lab.fixtures["cdc-heat-health-about.html"]
         self.assertEqual(self.gates(fixture), {})
-        for value, fails in (("2026-12-08", False), (plants.DATE, True), ("2026-12-06", True), ("2013-05-01", True),
-                             (None, True), ("next spring", True)):
+        # Review round 3, finding 9: and at most 12 months after the page was retrieved (2026-12-07).
+        for value, fails in (("2026-12-08", False), ("2027-12-07", False), ("2027-12-08", True), ("2031-01-01", True),
+                             (plants.DATE, True), ("2026-12-06", True), ("2013-05-01", True), (None, True),
+                             ("next spring", True)):
             entry = dict(fixture.entry, recheckBy=value)
             if value is None:
                 del entry["recheckBy"]
             self.assertEqual(set(self.gates(fixture, entry)) == {"Current"}, fails, value)
             self.assertEqual(bool(self.gates(fixture, entry)), fails, value)
+        for retrieved in (None, "yesterday"):
+            entry = dict(fixture.entry, retrieved=retrieved)
+            self.assertIn("Current", self.gates(fixture, entry), retrieved)
+        self.assertIsNone(sc.recheck_problem({"retrieved": "2028-02-29T10:00:00Z", "recheckBy": "2029-02-28"},
+                                             datetime.date(2028, 3, 1)))
 
     def test_html_entries_must_state_a_carded_scope(self):
         fixture = self.fixtures[0]
@@ -734,12 +886,17 @@ class HtmlTests(unittest.TestCase):
         planted, doc, _ = plants.plant_bare_title(None, self.lab, fixture, unit)
         self.assertIn("title is not the section's whole heading path", sc.check_unit(planted, doc)["Verbatim"])
 
-    def test_decorative_images_do_not_fail_whole(self):
+    def test_only_an_empty_alt_makes_an_image_decorative(self):
+        # WCAG H67. Review round 3, finding 2: role presentation or none, and aria-hidden, hide an image from
+        # assistive technology only; with alt text it is still content on screen, and the unit is not whole.
         fixture, unit = next((f, u) for f, u in self.passing() if u["format"] == "html")
         for markup, whole in (('<img src="/p.jpg" alt="">', False),
-                              ('<img src="/p.jpg" alt="Trail" role="presentation">', False),
-                              ('<img src="/p.jpg" alt="Trail" role="none">', False),
-                              ('<img src="/p.jpg" alt="Trail" aria-hidden="true">', False),
+                              ('<img src="/p.jpg" alt="" role="presentation">', False),
+                              ('<img src="/p.jpg" alt="" aria-hidden="true">', False),
+                              ('<img src="/p.jpg" alt="Trail" role="presentation">', True),
+                              ('<img src="/p.jpg" alt="Trail" role="none">', True),
+                              ('<img src="/p.jpg" alt="Trail" aria-hidden="true">', True),
+                              ('<img src="/p.jpg" aria-hidden="true">', True),
                               ('<img src="/p.jpg" alt="Trail">', True), ('<img src="/p.jpg">', True),
                               ('<img src="/p.jpg" alt="Trail" role="img">', True)):
             with self.subTest(markup=markup):
@@ -764,12 +921,145 @@ class HtmlTests(unittest.TestCase):
                     reasons = sc.check_unit(planted, doc).get("Stands alone", [])
                 finally:
                     doc.close()
-                self.assertTrue(any("only the titles of" in r for r in reasons), (variant, reasons))
+                self.assertTrue(any("only the titles of" in r or "other word(s), fewer than 8" in r for r in reasons),
+                                (variant, reasons))
                 tried += 1
-            if tried >= 3:
+            if tried >= 4:
                 break
-        self.assertGreaterEqual(tried, 3)
+        self.assertGreaterEqual(tried, 4)
         self.assertEqual(self.lab.twin_failures, [])
+
+    def subsection(self, body, title="Planted section", heading=""):
+        """(doc, path) for the first passing unit's page with a new subsection right after the unit's own rows: a
+        heading `title` (with `heading` attributes) and `body`, where {h} and {h+1} are the subsection's heading
+        level and the one below it."""
+        for fixture, unit in self.passing():
+            made = plants.before_next_heading(fixture.data, unit["path"][-1], "")
+            if made is None or made[1] >= 5 or title.encode() in fixture.data:
+                continue
+            level = made[1] + 1
+            html = (f"<h{level}{heading}>{title}</h{level}>" +
+                    body.replace("{h+1}", f"h{level + 1}").replace("{h}", f"h{level}"))
+            doc = self.lab.page_context(fixture, plants.before_next_heading(fixture.data, unit["path"][-1], html)[0])
+            if doc is None:
+                continue
+            return doc, list(unit["path"]) + [title]
+        self.fail("no passing fixture unit takes a subsection")
+
+    def built(self, body, *more, **heading):
+        doc, path = self.subsection(body, **heading)
+        self.addCleanup(doc.close)
+        unit = plants.rebuild(doc, path + list(more), [])
+        self.assertIsNotNone(unit)
+        return unit, sc.check_unit(unit, doc), doc
+
+    def test_in_page_links_must_point_into_the_card(self):
+        # Review round 3, finding 3: a fragment link whose target is outside the card fails; inside, it passes.
+        text = '<p>Match the valve to <a href="#{}">its pressure rating</a> before you open it on a cold morning.</p>'
+        other = '<{h} id="planted-other">Planted ratings</{h}><p>Ten bar is the rating for this valve type.</p>'
+        unit, failed, _ = self.built(text.format("planted-own"), heading=' id="planted-own"')
+        self.assertEqual(failed, {})
+        for body in (text.format("planted-other") + other, text.format("nowhere")):
+            unit, failed, _ = self.built(body)
+            self.assertIn("in-page link 'its pressure rating'", " ".join(failed.get("Stands alone", [])), body)
+        unit, failed, _ = self.built(text.replace("#{}", "/{}").format("other-page"))
+        self.assertEqual(failed, {})
+        # An empty fragment (an accordion heading's toggle) names no id and no part of the page.
+        unit, failed, _ = self.built(text.replace("#{}", "#"), heading=' id="planted-own"')
+        self.assertEqual(failed, {})
+
+    def test_two_sections_with_one_heading_path_are_not_whole(self):
+        # Review round 3, finding 4: never merge two publisher sections; reject the units there and below.
+        body = ('<p>Open the valve slowly with both hands and wait.</p><{h}>Planted section</{h}><{h+1}>Later</{h+1}>'
+                '<p>Close the valve before you leave the site for the night.</p>')
+        unit, failed, _ = self.built(body)
+        self.assertIn("another publisher section has this section's heading path", " ".join(failed.get("Whole", [])))
+        unit, failed, _ = self.built(body, "Later")
+        self.assertIn("another publisher section has the parent section", " ".join(failed.get("Whole", [])))
+        unit, failed, _ = self.built('<p>Open the valve slowly with both hands and wait.</p>')
+        self.assertEqual(failed, {})
+
+    def test_a_parents_lead_qualifier_is_inherited(self):
+        # Review round 3, finding 5: the text between a heading and its first subsection is inherited verbatim
+        # when it holds html_tree's safety or qualifier vocabulary.
+        body = '<p>LEAD</p><{h+1}>Planted child</{h+1}><p>Drink a cup of water every fifteen minutes while working.</p>'
+        unit, failed, doc = self.built(body.replace("LEAD", "For adults only."), "Planted child")
+        self.assertEqual([item["text"] for item in unit["inherited"]][-1:], ["For adults only."])
+        self.assertEqual(failed, {})
+        dropped = copy.deepcopy(unit)
+        dropped["inherited"].pop()
+        self.assertIn("inherited context left out", " ".join(sc.check_unit(dropped, doc).get("Whole", [])))
+        unit, failed, _ = self.built(body.replace("LEAD", "Water helps the body cool down."), "Planted child")
+        self.assertNotIn("Water helps the body cool down.", [item["text"] for item in unit["inherited"]])
+        self.assertEqual(failed, {})
+        with mock.patch.object(sc, "safety_regex", side_effect=ImportError("planted: no html_tree")):
+            unit, failed, _ = self.built(body.replace("LEAD", "Water helps the body cool down."), "Planted child")
+            self.assertIn("cannot tell which of the parent sections' lead rows", " ".join(failed.get("Whole", [])))
+
+    def test_thin_html_sections_are_not_carded(self):
+        # Review round 3, thin cards.
+        for body in ("<p>Also called: Planted name, Other planted name</p>",
+                     "<p>To stay safe in the cold, take these steps.</p><{h+1}>Planted step</{h+1}>"
+                     "<p>Put on a warm hat and dry gloves before you go out.</p>",
+                     '<p>Read more: <a href="/planted/a.html">Cold stress fact sheet</a></p>'):
+            unit, failed, _ = self.built(body)
+            self.assertIn("Stands alone", failed, body)
+        # A real short warning with a link still passes: it holds safety vocabulary.
+        unit, failed, _ = self.built('<p><a href="tel:911">Call 911</a> now.</p>')
+        self.assertEqual(failed, {})
+
+    def test_an_exponent_is_not_a_footnote_mark(self):
+        # Review round 3, finding 11 (b): a bare <sup> with no footnote label on the page is plain superscript.
+        tried = 0
+        for fixture, unit in self.passing():
+            words = sorted({w for item in unit["rows"] for w in re.findall(r"\b[A-Za-z]{5,}\b", item["text"])
+                            if fixture.data.count(w.encode("ascii")) == 1})
+            if not words:
+                continue
+            page = fixture.data.replace(words[0].encode("ascii"), words[0].encode("ascii") + b"<sup>3</sup>", 1)
+            labelled = plants.other_section_with(page, unit["path"], "<ul><li>3 A planted note.</li></ul>")
+            doc = self.lab.page_context(fixture, page)
+            if doc is None or labelled is None or plants.mark_notes(doc, unit["path"]) != ["superscript"]:
+                if doc is not None:
+                    doc.close()
+                continue
+            try:
+                self.assertNotIn("Stands alone", sc.check_unit(plants.rebuild(doc, unit["path"], []), doc))
+            finally:
+                doc.close()
+            doc = self.lab.page_context(fixture, labelled)
+            try:
+                reasons = sc.check_unit(plants.rebuild(doc, unit["path"], []), doc).get("Stands alone", [])
+                self.assertTrue(any("has no footnote text in the card" in r for r in reasons), reasons)
+            finally:
+                doc.close()
+            tried += 1
+            if tried >= 2:
+                break
+        self.assertGreaterEqual(tried, 2)
+
+    def test_edited_stored_list_items_or_cells_fail_the_parse_check(self):
+        # Review round 3, finding 6: the row id hashes the text, not the cells or items the card shows.
+        tried = 0
+        for fixture in self.fixtures:
+            stored = self.stored_rows(fixture)
+            k = next((k for k, row in enumerate(stored) if row.get("items") or row.get("cells")), None)
+            if k is None:
+                continue
+            if stored[k].get("cells"):
+                stored[k]["cells"][-1][-1] += " planted"
+            else:
+                stored[k]["items"][-1][2] += " planted"
+            self.assertEqual(pack_id(stored[k]), pack_id(self.stored_rows(fixture)[k]))
+            with tempfile.TemporaryDirectory() as temporary:
+                rows = self.copied_rows(temporary)
+                (rows / f"{fixture.sha256}.jsonl").write_text("".join(json.dumps(r) + "\n" for r in stored),
+                                                              encoding="utf-8")
+                failed = self.gates(fixture, inputs=self.inputs(rows))
+                self.assertTrue(any("differs from a fresh extraction" in r for r in failed.get("Parse check", [])),
+                                failed)
+            tried += 1
+        self.assertGreaterEqual(tried, 2)
 
     def test_a_footnote_mark_needs_its_footnote_and_is_shown_apart(self):
         tried = 0

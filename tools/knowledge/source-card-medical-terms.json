@@ -1208,6 +1208,181 @@
     "Stress the rope.",
     "a stress test of the bridge"
    ]
+  },
+  {
+   "id": "intravenous-access",
+   "flags": "i",
+   "regex": "\\bintra-?venous(?:ly)?\\b|\\bvenous\\s+access\\b|\\bintra-?osseous\\b|(?-i:\\bIVs?\\b)(?=\\s*(?:/\\s*IO\\b|access|lines?\\b|fluids?\\b|drips?\\b|bags?\\b|sites?\\b|start|therapy|catheters?\\b|cannula|push|tubing|infusions?\\b))|(?-i:\\bIO\\b)(?=\\s+(?:access|needles?|lines?|infusions?)\\b)",
+   "examples": [
+    "Establish intravenous access.",
+    "Start an IV line.",
+    "Give IV fluids.",
+    "IV/IO access",
+    "an intraosseous needle",
+    "IO access in the shin"
+   ],
+   "nonExamples": [
+    "Chapter IV",
+    "Annex IV. Forms",
+    "an inventory of supplies",
+    "Part IV lists the knots."
+   ]
+  },
+  {
+   "id": "injection",
+   "flags": "i",
+   "regex": "\\binject(?:ion|ions|ed|ing|able|ables|s)?\\b|\\bauto-?injectors?\\b|\\bepi-?pens?\\b|\\bsyringes?\\b|\\bhypodermic\\b|\\bintra-?muscular(?:ly)?\\b|\\bsub-?cutaneous(?:ly)?\\b",
+   "examples": [
+    "Give an injection.",
+    "an epinephrine auto-injector",
+    "Fill the syringe.",
+    "an intramuscular dose",
+    "subcutaneous",
+    "injected into the thigh"
+   ],
+   "nonExamples": [
+    "Clean the fuel injector.",
+    "a subject of the study",
+    "the muscle of the boat"
+   ]
+  },
+  {
+   "id": "catheter",
+   "flags": "i",
+   "regex": "\\bcatheter\\w*|\\bcannula\\w*|\\bcannulat\\w*",
+   "examples": [
+    "Insert a catheter.",
+    "a nasal cannula",
+    "urinary catheterization",
+    "cannulation"
+   ],
+   "nonExamples": [
+    "a cannon",
+    "the cathedral",
+    "a canal lock"
+   ]
+  },
+  {
+   "id": "advanced-airway",
+   "flags": "i",
+   "regex": "\\bintubat\\w*|\\bendotracheal\\b|\\b(?:naso|oro)pharyngeal\\b|\\bcricothyro\\w*|\\btracheo?stom\\w*|\\btracheotom\\w*|\\bsurgical\\s+airway\\b|\\bbag[-\\s]+valve[-\\s]+mask\\b|(?-i:\\b(?:NPA|OPA|BVM)\\b)",
+   "examples": [
+    "intubation",
+    "a nasopharyngeal airway",
+    "cricothyroidotomy",
+    "a tracheostomy",
+    "a bag-valve-mask",
+    "insert an NPA"
+   ],
+   "nonExamples": [
+    "the tractor",
+    "an oral history",
+    "a valve on the tank"
+   ]
+  },
+  {
+   "id": "oxygen-therapy",
+   "flags": "i",
+   "regex": "\\b(?:supplemental|medical|high-flow|low-flow)\\s+oxygen\\b|\\boxygen\\s+(?:masks?|therapy|cylinders?|tanks?|saturation|concentrators?|delivery)\\b|(?-i:\\bSpO2\\b)|\\bpulse\\s+oximet\\w*|\\boximeters?\\b",
+   "examples": [
+    "an oxygen mask",
+    "supplemental oxygen",
+    "oxygen saturation",
+    "SpO2 above 94",
+    "a pulse oximeter"
+   ],
+   "nonExamples": [
+    "A fire needs oxygen.",
+    "oxygen in the air",
+    "Water holds less oxygen when warm."
+   ]
+  },
+  {
+   "id": "chest-injury-care",
+   "flags": "i",
+   "regex": "\\bchest\\s+seals?\\b|\\bneedle\\s+(?:decompression|thoracostomy|thoracentesis)\\b|\\bpneumothorax\\b|\\bhemothorax\\b|\\bhaemothorax\\b|\\bsucking\\s+chest\\b|\\bocclusive\\s+dressings?\\b",
+   "examples": [
+    "Apply a chest seal.",
+    "needle decompression",
+    "a tension pneumothorax",
+    "an occlusive dressing",
+    "a sucking chest wound"
+   ],
+   "nonExamples": [
+    "a sealed chest of tools",
+    "decompression stops on a dive",
+    "Seal the chest freezer."
+   ]
+  },
+  {
+   "id": "analgesics-and-other-medicines",
+   "flags": "i",
+   "regex": "\\banalges\\w*|\\bopioids?\\b|\\bopiates?\\b|\\bmorphine\\b|\\bfentanyl\\b|\\bketamine\\b|\\bnaloxone\\b|\\bnarcan\\b|\\bacetaminophen\\b|\\bparacetamol\\b|\\bibuprofen\\b|\\baspirin\\b|\\bnaproxen\\b|\\bantibiotics?\\b|\\bantiven(?:om|in)s?\\b|\\bantiseptics?\\b|\\bantihistamines?\\b|\\bepinephrine\\b|\\binsulin\\b|\\binhalers?\\b|\\bnebuli[sz]ers?\\b|\\bointments?\\b",
+   "examples": [
+    "an analgesic",
+    "morphine",
+    "naloxone (Narcan)",
+    "antivenom",
+    "an inhaler",
+    "antibiotic ointment"
+   ],
+   "nonExamples": [
+    "the anchor line",
+    "an inhalation of smoke",
+    "a nebula in the sky"
+   ]
+  },
+  {
+   "id": "fluids-and-transfusion",
+   "flags": "i",
+   "regex": "\\binfusions?\\b|\\bsaline\\s+(?:solution|drip|flush|bags?|fluids?)\\b|\\bnormal\\s+saline\\b|\\blactated\\s+ringer\\w*|\\btransfus\\w*",
+   "examples": [
+    "an infusion",
+    "normal saline",
+    "lactated Ringer's",
+    "a blood transfusion",
+    "saline solution"
+   ],
+   "nonExamples": [
+    "a herbal tea",
+    "a drip from the tent",
+    "a saline lake"
+   ]
+  },
+  {
+   "id": "surgery-and-wound-closure",
+   "flags": "i",
+   "regex": "\\bsutur\\w*|\\bsurg(?:ery|eries|ical|ically|eon|eons)\\b|\\bamputat\\w*|\\bdebrid\\w*|\\bincisions?\\b|\\bscalpels?\\b|\\bsterile\\s+(?:technique|field|gloves|dressings?|gauze)\\b|\\bgauze\\b",
+   "examples": [
+    "Suture the cut.",
+    "surgery",
+    "an amputation",
+    "a sterile dressing",
+    "gauze pads",
+    "an incision"
+   ],
+   "nonExamples": [
+    "a surge of water",
+    "sterile soil",
+    "a sharp knife"
+   ]
+  },
+  {
+   "id": "emergency-medical-services",
+   "flags": "i",
+   "regex": "(?-i:\\bEMS\\b)|\\bemergency\\s+medical\\s+(?:services?|technicians?|care)\\b|\\bblood\\s+(?:glucose|sugar)\\b|\\bglucose\\b|\\bhypo-?glyc\\w*|\\bhyper-?glyc\\w*",
+   "examples": [
+    "Call EMS.",
+    "emergency medical services",
+    "blood glucose",
+    "hypoglycemia",
+    "low blood sugar"
+   ],
+   "nonExamples": [
+    "the items in the pack",
+    "emergency shelter",
+    "sugar for the tea"
+   ]
   }
  ]
 }

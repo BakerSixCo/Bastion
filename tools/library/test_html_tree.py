@@ -302,7 +302,7 @@ class RealPageTests(unittest.TestCase):
         self.assertEqual(rows[0]["path"], ["Heat Cramps, Exhaustion, Stroke"])
         cramps = next(r for r in rows if r["path"][-1] == "Heat Cramps" and r["kind"] == "list")
         self.assertTrue(cramps["items"][1][2].endswith(
-            "then stop giving water. \n\nSeek immediate medical attention if cramps last longer than 1 hour."))
+            "then stop giving water. \nSeek immediate medical attention if cramps last longer than 1 hour."))
         self.assertNotIn("Heat Safety Resources", json.dumps(rows))
 
     def test_medlineplus_summary_only(self):
@@ -552,12 +552,14 @@ class DroppedTextTests(unittest.TestCase):
                 self.assertEqual(ht.left_note("test", text, [])["safety"], words)
 
     def test_decorative_images_are_noted_with_the_reason(self):
-        # WCAG H67 / ARIA: alt="", a first role token presentation or none, or aria-hidden="true" mark an image
-        # decorative. Every image is noted; only those carry "decorative".
+        # WCAG H67: only an empty alt marks an image decorative. Role presentation or none and aria-hidden hide it
+        # from assistive technology only; it stays visible, so with alt text it is content (review round 3).
         for markup, decorative in ((b'<img src="a.png" alt="">', 'alt=""'), (b'<img src="a.png" alt="  ">', 'alt=""'),
-                                   (b'<img src="a.png" alt="Flag" role="presentation">', "role=presentation"),
-                                   (b'<img src="a.png" alt="Flag" role="none img">', "role=none"),
-                                   (b'<img src="a.png" alt="Flag" aria-hidden=" TRUE ">', 'aria-hidden="true"'),
+                                   (b'<img src="a.png" alt="" role="presentation">', 'alt=""'),
+                                   (b'<img src="a.png" alt="" aria-hidden="true">', 'alt=""'),
+                                   (b'<img src="a.png" alt="Flag" role="presentation">', None),
+                                   (b'<img src="a.png" alt="Flag" role="none img">', None),
+                                   (b'<img src="a.png" alt="Valve settings" aria-hidden=" TRUE ">', None),
                                    (b'<img src="a.png" alt="Flag" role="img presentation">', None),
                                    (b'<img src="a.png" alt="Flag" aria-hidden="false">', None),
                                    (b'<img src="a.png">', None), (b'<img src="a.png" alt="A burn">', None)):
@@ -587,8 +589,11 @@ class DroppedTextTests(unittest.TestCase):
                 (b"symptoms<sup>[4]</sup> rest", "symptoms[4] rest", "[4]", None),
                 (b"symptoms<sup>*</sup> rest", "symptoms* rest", "*", None)):
             with self.subTest(markup=markup):
-                rows, notes, differences, refusal = ht.check(b'<meta charset="utf-8"><main><p>' + markup +
-                                                             b"</p></main>", ht.site("t", ["main"]))
+                # a footnote label on the page ("12 ...", "[4] ...", "* ...") makes a <sup> a mark
+                rows, notes, differences, refusal = ht.check(
+                    b'<meta charset="utf-8"><main><p>' + markup + b"</p><p>12 Note.</p><p>1 Note.</p><p>2 Note.</p>"
+                    b"<p>[4] Note.</p><p>* Note.</p></main>",
+                    ht.site("t", ["main"]))
                 self.assertEqual((differences, refusal), ([], None))
                 self.assertEqual(rows[0]["text"], text)
                 marks = [n for n in notes if n["note"] == "footnote mark"]
@@ -598,6 +603,53 @@ class DroppedTextTests(unittest.TestCase):
                 rows, notes, _, _ = ht.check(b'<meta charset="utf-8"><main><p>' + markup + b"</p></main>",
                                              ht.site("t", ["main"]))
                 self.assertEqual([n for n in notes if n["note"] == "footnote mark"], [])
+
+    def test_an_exponent_is_plain_superscript(self):
+        # A <sup> with no link and no footnote label on the page is not a footnote mark (review round 3, (b)).
+        rows, notes, differences, refusal = ht.check(
+            b'<meta charset="utf-8"><main><h2>Floor area</h2><p>Floor area is 2 m<sup>2</sup>.</p></main>',
+            ht.site("t", ["main"]))
+        self.assertEqual((differences, refusal), ([], None))
+        self.assertEqual(rows[0]["text"], "Floor area is 2 m\u00b2.")
+        self.assertEqual([n for n in notes if n["note"] in ("footnote mark", "superscript")],
+                         [{"note": "superscript", "mark": "2", "target": None, "path": ["Floor area"]}])
+
+    def test_a_mark_in_a_heading_belongs_to_that_heading(self):
+        rows, notes, differences, refusal = ht.check(
+            b'<meta charset="utf-8"><main><h1>Equipment</h1><h2>Use<sup><a href="#n7">7</a></sup></h2>'
+            b'<p>Turn the handle slowly.</p><h2>Exceptions</h2><p id="n7">For adults only.</p></main>',
+            ht.site("t", ["main"]))
+        self.assertEqual((differences, refusal), ([], None))
+        marks = [n for n in notes if n["note"] == "footnote mark"]
+        self.assertEqual([m["path"] for m in marks], [["Equipment", "Use\u2077"]])
+        self.assertEqual([n["path"] for n in notes if n["note"] == "link"], [["Equipment", "Use\u2077"]])
+
+    def test_in_page_links_name_their_target_path(self):
+        rows, notes, differences, refusal = ht.check(
+            b'<meta charset="utf-8"><main><h2 id="use">Use</h2><p>Match the valve to <a href="#rating">its rating</a>'
+            b' and see <a href="#use">use</a> and <a href="/x">x</a>.</p><h2 id="rating">Ratings</h2><p>10 bar.</p>'
+            b'</main>', ht.site("t", ["main"]))
+        self.assertEqual((differences, refusal), ([], None))
+        self.assertEqual([(n["text"], n.get("target"), n.get("targetPath")) for n in notes if n["note"] == "link"],
+                         [("its rating", "rating", ["Ratings"]), ("use", "use", ["Use"]), ("x", None, None)])
+
+    def test_a_repeated_heading_path_is_noted(self):
+        rows, notes, differences, refusal = ht.check(
+            b'<meta charset="utf-8"><main><h1>Equipment</h1><section><h2 id="a">Operation</h2><p>Open the valve.</p>'
+            b'</section><section><h2 id="b">Operation</h2><p>Close the valve.</p></section></main>',
+            ht.site("t", ["main"]))
+        self.assertEqual((differences, refusal), ([], None))
+        self.assertEqual([n for n in notes if n["note"] == "repeated heading path"],
+                         [{"note": "repeated heading path", "path": ["Equipment", "Operation"]}])
+
+    def test_in_page_link_lists_leave_no_link_notes_and_items_no_empty_lines(self):
+        rows, notes, differences, refusal = ht.check(
+            b'<meta charset="utf-8"><main><ul><li><a href="#a">Steps</a></li></ul><h2 id="a">Steps</h2>'
+            b'<ul><li>Stack the wood.<br><br>Light it.</li></ul></main>', ht.site("t", ["main"]))
+        self.assertEqual((differences, refusal), ([], None))
+        self.assertEqual([n for n in notes if n["note"] == "link"], [])
+        self.assertNotIn("\n\n", rows[0]["text"])
+        self.assertEqual(" ".join(rows[0]["text"].split()), "\u2022 Stack the wood. Light it.")
 
     def test_repeated_headings_need_no_allowance(self):
         data = (b'<meta charset="utf-8"><main><ul><li><a href="#a">Never Use a Grill Indoors</a></li>'

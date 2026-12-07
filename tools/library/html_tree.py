@@ -494,6 +494,8 @@ def assemble(blocks, rule):
     path = []                            # heading entries: level, text, ids, shown (in an emitted row's path)
     section = None                       # a related section being left out by its heading
     checks = []                          # (note, links, rest): left-out text that may only repeat shown headings
+    targets = {}                         # heading id -> the heading path it opens
+    opened = set()                       # heading paths opened so far
 
     def close_section():
         nonlocal section
@@ -533,6 +535,12 @@ def assemble(blocks, rule):
             entry = {"level": level, "text": text, "ids": ids, "shown": False, "path": [e["text"] for e in path]}
             path.append(entry)
             items.append(("heading", entry))
+            full = entry["path"] + [text]
+            for value in ids:
+                targets.setdefault(value, full)
+            if tuple(full) in opened:        # two publisher sections with one heading path: their rows would merge
+                items.append(("note", {"note": "repeated heading path", "path": full}, None))
+            opened.add(tuple(full))
             continue
         if kind == "note":
             items.append(("note", dict(block[1], path=here), None))
@@ -550,9 +558,13 @@ def assemble(blocks, rule):
             row = {"kind": "warning", "text": render_lines(block[1])}
         elif kind == "list":
             lines, jump, links = block[1:]
+            # An empty line inside an item shows nothing: dropped, and blank lines in an item's text closed up.
+            lines = [[depth, marker, BLANK_LINES.sub("\n", text)] for depth, marker, text in lines if marker or text]
             if not lines:
                 continue
             if jump:
+                while items and items[-1][0] == "note" and items[-1][1].get("inList"):
+                    items.pop()              # the links of a left-out in-page link list are not kept text
                 text = render_lines(lines)
                 note = left_note("in-page link list", text, here, items=len(lines))
                 items.append(("note", note, text))
@@ -608,7 +620,42 @@ def assemble(blocks, rule):
         if rest[0] is not None:
             run.append((thing, rest[0]))
     end_run()
+    labels = footnote_labels(rows)
+    for note in notes:
+        note.pop("inList", None)
+        if note["note"] == "link" and "target" in note:
+            note["targetPath"] = targets.get(note["target"])
+        elif note["note"] == "footnote mark" and note["target"] is None and not mark_labelled(note["mark"], labels):
+            note["note"] = "superscript"     # an exponent (m²): no footnote on the page has this label
     return rows, notes
+
+
+BLANK_LINES = re.compile(r"\n[ \t]*(?:\n[ \t]*)+")
+
+
+def footnote_labels(rows):
+    """Where a footnote's label can stand on the page: the start of every line of every row, every list item's text,
+    and every ordered-list marker (strict: a numbered step also counts)."""
+    starts = []
+    for row in rows:
+        starts += (row.get("text") or "").split("\n")
+        for _, marker, text in row.get("items") or []:
+            starts += [text, marker]
+    return [" ".join(start.split()) for start in starts if start.strip()]
+
+
+def mark_labelled(mark, labels):
+    """True when every number or symbol of a <sup> mark starts some label on the page: "12", "12.", "12)", "[12]" or
+    "¹²" before the text, or the symbol itself."""
+    parts = [part for part in re.split(r"[\[\],\u2013-]", mark) if part] or [mark]
+    for part in parts:
+        if part[0].isdigit():
+            pattern = re.compile(r"\[?(?:" + part + "|" + part.translate(SUPERSCRIPT) + r")(?:[.)\]]|\s|\Z)")
+        else:
+            pattern = re.compile(re.escape(part))
+        if not any(pattern.match(label) for label in labels):
+            return False
+    return True
 
 
 def nav_only(text):
@@ -625,17 +672,13 @@ def collapsed(value):
 
 
 def image_note(attrs):
-    """Every <img> in the content is noted. One the page marks as decorative (WCAG H67 / ARIA: alt="", a first role
-    token of presentation or none, or aria-hidden="true") says why in "decorative"; any other image has none."""
+    """Every <img> in the content is noted. Only an empty alt (WCAG H67) marks it decorative ("decorative"): role
+    presentation or none and aria-hidden only hide an image from assistive technology, and it stays visible on the
+    page, so with alt text it is content (review round 3)."""
     alt = attrs.get("alt")
     note = {"note": "image skipped", "alt": None if alt is None else collapsed(alt)}
-    roles = CLASS_SPLIT.split((attrs.get("role") or "").strip(WS).lower())
     if alt is not None and not note["alt"]:
         note["decorative"] = 'alt=""'
-    elif roles[0] in ("presentation", "none"):
-        note["decorative"] = f"role={roles[0]}"
-    elif (attrs.get("aria-hidden") or "").strip(WS).lower() == "true":
-        note["decorative"] = 'aria-hidden="true"'
     return note
 
 
@@ -671,17 +714,27 @@ def footnote_mark(kind, attrs, pieces):
     return {"note": "footnote mark", "mark": mark, "target": target or None}, bool(numbers) and "[" not in mark
 
 
-def link_note(pieces):
-    """A link in the content: its text as shown, so a section made only of link titles can be told apart."""
+def link_note(pieces, attrs, in_list):
+    """A link in the content: its text as shown, so a section made only of link titles can be told apart, and for an
+    in-page link (href="#id") the id it goes to ("target"; assemble adds the heading path that id opens). in_list:
+    the link sits in a list that may turn out to be an in-page link list (left out, so its links are not noted)."""
     text = plain("".join(piece for piece in pieces if piece is not NOTED))
-    return {"note": "link", "text": text} if text else None
+    if not text:
+        return None
+    note = {"note": "link", "text": text}
+    href = (attrs.get("href") or "").strip(WS)
+    if href.startswith("#"):
+        note["target"] = href[1:]
+    if in_list:
+        note["inList"] = True
+    return note
 
 
 def inline_open(walk, tag, attrs, buffer):
     """Start collecting the text of a link (href) and of a possible footnote mark. buffer: the walk's current line."""
     opened = []
     if tag == "a" and attrs.get("href") is not None:
-        opened.append(("link", []))
+        opened.append(("link", [], walk.jump is not None))
     kind = mark_kind(tag, attrs)
     if kind:
         opened.append((kind, [], buffer, len(buffer)))
@@ -695,7 +748,7 @@ def inline_close(walk, opened, attrs, buffer):
     for item in reversed(opened):
         walk.collect = [pieces for pieces in walk.collect if pieces is not item[1]]
         if item[0] == "link":
-            note = link_note(item[1])
+            note = link_note(item[1], attrs, item[2])
         else:
             note, superscript = footnote_mark(item[0], attrs, item[1])
             if superscript and buffer is item[2] and len(buffer) >= item[3]:
@@ -705,7 +758,7 @@ def inline_close(walk, opened, attrs, buffer):
                 for pieces in walk.collect:
                     pieces.append(NOTED)
         if note:
-            walk.blocks.append(("note", note))
+            walk.note(note)
 
 
 def media_note(tag, attrs, inner_source=""):
@@ -818,6 +871,10 @@ class TreeWalk:
         self.regions, self.ancestors = set(), set()
         self.piece = Gathered()    # text outside the content regions
         self.collect = []          # open links and footnote marks: the text each has shown so far
+        self.heading_notes = []    # notes made inside an open heading: they follow its heading block
+
+    def note(self, note):
+        (self.heading_notes if self.heading else self.blocks).append(("note", note))
 
     def page(self, root):
         hits = [0] * len(self.rule.main)
@@ -1005,9 +1062,7 @@ class TreeWalk:
 
     def visit(self, element, tag, attrs):
         if tag == "img":
-            note = image_note(attrs)
-            if note:
-                self.blocks.append(("note", note))
+            self.note(image_note(attrs))
             if self.jump_item is not None:
                 self.jump.ok = False
             return
@@ -1057,6 +1112,8 @@ class TreeWalk:
             text = tree_text(self.run)
             self.run, self.pending = [], []
             self.blocks.append(("heading", int(tag[1]), text, ids, parent[0] if parent else None))
+            self.blocks.extend(self.heading_notes)
+            self.heading_notes = []
             return
         if is_warning(tag, attrs):
             if self.lines is None:
@@ -1446,6 +1503,10 @@ class StreamWalk(HTMLParser):
         self.anchor_before = None
         self.mute = 0                        # open textless elements inside left-out regions
         self.collect = []                    # open links and footnote marks: the text each has shown so far
+        self.heading_notes = []              # notes made inside an open heading: they follow its heading block
+
+    def note(self, note):
+        (self.heading_notes if self.heading else self.blocks).append(("note", note))
 
     def media_note(self, frame, tag, attributes):
         note = media_note(tag, attributes)
@@ -1724,9 +1785,7 @@ class StreamWalk(HTMLParser):
         if opened:
             frame.opened = (opened, attrs)
         if tag == "img":
-            note = image_note(attrs)
-            if note:
-                self.blocks.append(("note", note))
+            self.note(image_note(attrs))
             if self.jump_item is not None:
                 self.jump.ok = False
             return
@@ -1886,6 +1945,8 @@ class StreamWalk(HTMLParser):
             self.heading = 0
             ids, self.heading_ids = sorted(self.heading_ids), None
             self.blocks.append(("heading", int(frame.tag[1]), self.take(), ids, frame.state))
+            self.blocks.extend(self.heading_notes)
+            self.heading_notes = []
         elif role == "gap":
             self.space = True
         elif role == "warning":

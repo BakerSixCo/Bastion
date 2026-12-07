@@ -490,6 +490,47 @@
   "about": "The one scope a register entry may have and be carded: what the code checks (html_tree's content selector, its image and media notes, the Rights gate's third-party paths). Any other scope limits cards to a part the code cannot check, so Current and Rights reject every unit of the entry (fail closed). A PDF entry may leave scope out.",
   "text": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded."
  },
+ "stubSections": {
+  "about": "Stands alone (review round 3, thin cards): a unit whose every own row is a stub line is a title block, not guidance, and is not carded. A stub line is a whole row these patterns match.",
+  "patterns": [
+   {
+    "id": "also-called",
+    "regex": "\\A\\s*also\\s+called\\s*:[^\\n]*\\Z",
+    "flags": "i",
+    "examples": [
+     "Also called: Cat bites, Dog bites",
+     "Also called: Anaphylactic shock",
+     "ALSO CALLED: Dysentery, The runs"
+    ],
+    "nonExamples": [
+     "Heat stroke is also called sunstroke.",
+     "Also called: CPR\nPush hard and fast in the center of the chest.",
+     "Call 911 now."
+    ]
+   }
+  ]
+ },
+ "leadIn": {
+  "about": "Stands alone (review round 3, thin cards): a unit with no list or table whose last row's last sentence matches this is a lead-in whose content is somewhere else (its subsections, or nowhere): not carded. It ends with a colon, or introduces 'these' or 'the following' steps, tips or another forward noun (openingNouns.forward).",
+  "regex": "(?::\\s*\\Z|\\b(?:these|the\\s+following)\\s+(?:[\\w'-]+\\s+){0,2}?(?:tips|steps|ways|actions|things|measures|precautions|suggestions|recommendations|guidelines|rules|questions|items|supplies|instructions|points|strategies|practices)\\b|\\bthe\\s+following\\s*[.!]?\\s*\\Z)",
+  "flags": "i",
+  "examples": [
+   "Follow these steps:",
+   "To stay safe in the cold, take these steps.",
+   "Use the following simple steps to protect yourself.",
+   "Do the following.",
+   "Here is what to do:"
+  ],
+  "nonExamples": [
+   "Call 911 now.",
+   "In cold temperatures, your body begins to lose heat faster than it can be produced.",
+   "Wash your hands after washing your pet."
+  ]
+ },
+ "thinLinks": {
+  "about": "Stands alone (review round 3, thin cards), HTML: a unit whose own rows hold links (html_tree's link notes) and, without the link titles, fewer than minWords words, with no list or table, is a pointer to other pages, not guidance: not carded. A unit with html_tree's safety vocabulary (SAFETY: 'Call 911 now.') is never rejected by this rule.",
+  "minWords": 8
+ },
  "notCardedScope": [
   {
    "id": "not-carded",

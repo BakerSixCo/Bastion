@@ -17,29 +17,39 @@ with its reason:
                   file's SHA-256 equals the register's; the title is the whole heading path; the document,
                   publisher, edition and the phone's fields (subjects, audienceStated, retrieved, lastReviewed,
                   recheckBy) are the register's
-    Parse check   PDF: the text, reading order and table cells agree with PDFium's text layer (see below). HTML:
-                  html_tree's two-parser check passes for that exact SHA-256, in its report and when run again here,
-                  and gives the same rows. A document that fails is listed for page-only display and gives no cards
+    Parse check   PDF: the text, reading order and table cells agree with PDFium's text layer (see below); a unit
+                  that shows a table is not carded until phase 2 (a cell moved together with its box agrees with the
+                  text layer). HTML: html_tree's two-parser check passes for that exact SHA-256, in its report and
+                  when run again here, and gives the same rows, every field (text, cells, list items). A document
+                  that fails is listed for page-only display and gives no cards
     Whole         no row of the section missing, extra or out of order; tables and lists complete; the inherited
-                  context and footnotes present. HTML: no image or embedded media that html_tree skipped in the
-                  section or in a section the unit inherits rows from (the card cannot show it); an image the page
-                  marks as decorative (alt="", role presentation or none, aria-hidden) is counted, not failed
+                  context and footnotes present, with the ancestors' lead rows (the text between an ancestor heading
+                  and its first subsection) that hold html_tree's safety and qualifier vocabulary. HTML: no image or
+                  embedded media that html_tree skipped in the section or in a section the unit inherits rows from
+                  (the card cannot show it); an image with alt="" (WCAG H67) is counted, not failed; no second
+                  publisher section with the same heading path as the unit or one of its ancestors
     Stands alone  no cross-reference whose target is outside the unit, and the first row does not open with a
                   reference whose antecedent is not in the card ("These symptoms...", "It is red...", "As
-                  described..."); patterns and the documented exceptions are data: source-card-patterns.json.
-                  HTML: not only link titles (html_tree's link notes); every footnote mark html_tree noted has its
-                  footnote among the inherited rows
+                  described..."); patterns and the documented exceptions are data: source-card-patterns.json. Not
+                  a stub ("Also called: ..."), and not a lead-in alone (its last row ends with a colon or introduces
+                  "these steps", and it has no list or table). HTML: not only link titles, nor links with fewer than
+                  8 other words and no list, table or safety word (html_tree's link notes); no in-page link (#id)
+                  whose target is not the unit's own section; every footnote mark html_tree noted has its footnote
+                  among the inherited rows
     Current       PDF: overlap label current or only-source. HTML (no overlap map): the register's recheckBy is later
-                  than the build date. Both: no OCR row; no register flag (the allow-list is empty); the register
-                  scope is the default scope (any other scope is not carded); no subject marked outdated
+                  than the build date and at most 12 months after retrieved. Both: no OCR row; no register flag (the
+                  allow-list is empty); the register scope is the default scope (any other scope is not carded); no
+                  subject marked outdated
     Audience      a medical unit only from a lay source; nothing from clinician sources; others carry their audience
                   label. Medical per unit: in a document with a medical subject area (the MEDICAL set of
                   tools/kit/test_kit.py), a unit is medical when its heading path, rows or inherited rows match a
                   medical term (data: source-card-medical-terms.json), or when the document lists no area, every
-                  area it lists is medical, or the unit has no readable heading path (fail-safe). Units of
+                  area it lists is medical, or the unit has no readable heading path (fail-safe). In a document
+                  that is not lay, every unit of a top-level chapter that holds a medical unit is medical. Units of
                   documents without a medical area are not medical
     Rights        the register records rights {basis, attribution, thirdParty: [{kind, pages|path|text}]}, nothing
-                  third-party is in the unit, no register flag, and the scope does not say the entry is not carded
+                  third-party is in the unit or on a page or in a section of a row it inherits, no register flag,
+                  and the scope does not say the entry is not carded
 
 Parse check, independent text layer: Docling's default PDF backend (docling 2.150.1) takes its words from
 docling-parse, IBM's own C++ parser; TableFormer's cells are matched to those words. The check reads the PDF again
@@ -99,10 +109,12 @@ ALLOWED_FLAGS = frozenset()
 NOT_TEXT = frozenset({"image", "figure", "photo", "photograph", "logo", "illustration", "drawing", "map", "chart",
                       "video", "audio", "embed", "media", "link"})
 CARD_FILE = re.compile(r"[0-9a-f]{24}\.json\Z")
-# html_tree's notes for what it skipped in the main content: "image skipped" (an <img> with alt text or with no alt
-# attribute; an empty alt marks a decorative image and gets no note) and "embedded iframe|video|audio|object|embed|
-# canvas skipped". A section with one may carry its steps in the graphic (e.g. tourniquet steps drawn, not written).
+# html_tree's notes for what it skipped in the main content: "image skipped" (every <img>; only an empty alt marks
+# it "decorative") and "embedded iframe|video|audio|object|embed|svg|canvas skipped". A section with one may carry
+# its steps in the graphic (e.g. tourniquet steps drawn, not written).
 MEDIA_NOTE = re.compile(r"(?:image|embedded \w+) skipped\Z")
+# Parse check: PDF tables wait for phase 2 (review round 3, finding 7).
+PDF_TABLE = "a PDF table is not carded until phase 2"
 # Running heads and feet: the bands tools/library/headings.py also leaves out (top 7.5%, bottom 8.5% of the page).
 TOP_BAND, BOTTOM_BAND = 0.075, 0.085
 TOLERANCE = 0.5      # pt: a character belongs to a box when its centre is inside the box, within this margin
@@ -202,6 +214,11 @@ class Patterns:
         if unknown:
             raise ValueError(f"source-card patterns: unknown opening rule(s) {sorted(unknown)}")
         self.opening_nouns = {kind: frozenset(data["openingNouns"][kind]) for kind in ("document", "forward")}
+        self.stubs = [(item["id"], compiled(item)) for item in data["stubSections"]["patterns"]]
+        self.lead_in = compiled(data["leadIn"])
+        self.thin_links_words = data["thinLinks"]["minWords"]
+        if not (isinstance(self.thin_links_words, int) and self.thin_links_words > 0):
+            raise ValueError("source-card patterns: thinLinks.minWords must be a positive whole number")
         self.medical = [(item["id"], compiled(item)) for item in terms["terms"]]
         if not self.medical:
             raise ValueError("medical terms: the list is empty")
@@ -500,8 +517,9 @@ def media_notes(doc, path):
 
 
 def decorative(note):
-    """An image html_tree says the page marks as decorative (alt="", role presentation/none, aria-hidden)."""
-    return note.get("note") == "image skipped" and bool(note.get("decorative"))
+    """An image html_tree says the page marks as decorative: alt="" only (WCAG H67). Role presentation or none and
+    aria-hidden only hide an image from assistive technology; it stays on screen, so with alt text it is content."""
+    return note.get("note") == "image skipped" and note.get("decorative") == 'alt=""' and note.get("alt") == ""
 
 
 def unit_paths(unit):
@@ -552,7 +570,17 @@ class Doc:
             if row["kind"] == "warning" or patterns.inherits(row_text(row)):
                 self.inheritable.add(i)
         self.heading_keys = {text_key(title) for row in rows for title in row["path"]}
+        # Each heading path's lead rows: its first run, when no row of a subsection comes before it (the text between
+        # the heading and its first subsection).
+        self.lead, seen, below = {}, set(), set()
+        for run in self.runs:
+            path = tuple(rows[run[0]]["path"])
+            if path and path not in seen and path not in below:
+                self.lead[path] = list(run)
+            seen.add(path)
+            below.update(path[:depth] for depth in range(1, len(path)))
         self._layer, self._layer_error, self._digest, self._parse = layer, None, None, None
+        self._chapters = None
 
     def row(self, key):
         position = self.index.get(key)
@@ -578,12 +606,35 @@ class Doc:
             self._parse = parse_document(self)
         return self._parse
 
+    def lead_rows(self, path):
+        """The lead rows of every ancestor of this heading path, in reading order."""
+        path = tuple(path)
+        return [i for depth in range(1, len(path)) for i in self.lead.get(path[:depth], ())]
+
+    def lead_problem(self, path):
+        """Why the ancestors' lead rows cannot be chosen (html_tree's vocabulary cannot be loaded), or None."""
+        if not self.lead_rows(path):
+            return None
+        try:
+            safety_regex()
+        except Exception as error:
+            return (f"cannot tell which of the parent sections' lead rows hold safety or qualifier words "
+                    f"(html_tree's vocabulary: {type(error).__name__}: {error})")
+        return None
+
     def expected_inherited(self, positions):
-        """Parent- and chapter-level rows the unit carries, then the footnotes its text marks, in reading order."""
+        """Parent- and chapter-level rows the unit carries (cautions and warnings anywhere in an ancestor section,
+        and an ancestor's lead rows that hold html_tree's safety or qualifier vocabulary), then the footnotes its
+        text marks, in reading order."""
         path = tuple(self.rows[positions[0]]["path"])
         own = set(positions)
         chosen = {i for depth in range(1, len(path)) for i in self.by_path.get(path[:depth], ())
                   if i in self.inheritable}
+        try:
+            safety = safety_regex()
+            chosen.update(i for i in self.lead_rows(path) if safety.search(row_text(self.rows[i])))
+        except Exception:                # cannot tell: every lead row is expected, and Whole rejects (lead_problem)
+            chosen.update(self.lead_rows(path))
         shown = "\n".join(row_text(self.rows[i]) for i in sorted(own | chosen))
         pages = {page for i in positions for page in self.rows[i]["pages"]}
         for page in pages:
@@ -591,6 +642,23 @@ class Doc:
                 if i not in own and (mark == "" or mark_in(mark, shown)):
                     chosen.add(i)
         return sorted(chosen - own)
+
+    def medical_chapters(self):
+        """{top-level heading: (title of its first unit that holds a medical term, that term)}, from the tree rows of
+        each unit and of the rows it inherits."""
+        if self._chapters is None:
+            self._chapters = {}
+            for run in self.runs:
+                path = self.rows[run[0]]["path"]
+                if not readable_path(path) or path[0] in self._chapters:
+                    continue
+                texts = list(path)
+                for i in list(run) + self.expected_inherited(run):
+                    texts += list(self.rows[i]["path"]) + [row_text(self.rows[i])]
+                terms = self.patterns.medical_terms("\n".join(texts))
+                if terms:
+                    self._chapters[path[0]] = (card_title(path), terms[0])
+        return self._chapters
 
     def close(self):
         if self._layer is not None:
@@ -625,7 +693,20 @@ def html_parse_document(doc):
         at = next((k for k, (a, b) in enumerate(zip(fresh, stored)) if a != b), min(len(fresh), len(stored)))
         problems.append(f"the stored html_tree rows differ from a fresh extraction of the snapshot "
                         f"({len(stored)} stored, {len(fresh)} fresh; first difference at row {at + 1})")
+        return problems
+    # The id hashes the text but not the table cells or list items the card shows: every field is compared.
+    for k, (row, kept) in enumerate(zip(rows, doc.rows), 1):
+        row = json.loads(json.dumps(row))
+        fields = sorted(name for name in set(row) | (set(kept) - DERIVED_FIELDS) if row.get(name) != kept.get(name))
+        if fields:
+            problems.append(f"stored html_tree row {k} differs from a fresh extraction of the snapshot in "
+                            f"{', '.join(fields)}")
+            break
     return problems
+
+
+# Fields pack.checked_sections and HtmlInputs add to each stored row (not html_tree's).
+DERIVED_FIELDS = frozenset({"id", "header", "label", "title", "edition", "audience", "overlap_group", "see_also"})
 
 
 def parse_document(doc):
@@ -755,7 +836,10 @@ def medical_unit(unit, doc):
     or its inherited rows contain a medical term; both the card's text and the tree's text for each row id are read
     (conservative: either one counts). Fail-safe: no subject areas, every subject area medical (a medical manual:
     the 12-07 audit read about 45 of the 72 units the terms cleared in two such manuals as medical), or no readable
-    heading path, counts as medical. Units of documents with only non-medical areas are never medical."""
+    heading path, counts as medical. In a document that is not lay, every unit of a top-level chapter (the first
+    heading of its path) that holds a medical unit is medical too (review round 3: a chapter on casualty care has
+    units whose own words name no medical term). Units of documents with only non-medical areas are never
+    medical."""
     areas = subject_areas(doc.entry)
     if not areas:
         return True, ["(the register lists no subject areas)"]
@@ -773,7 +857,13 @@ def medical_unit(unit, doc):
         if source is not None:
             texts += list(source["path"]) + [row_text(source)]
     terms = doc.patterns.medical_terms("\n".join(texts))
-    return bool(terms), terms
+    if terms:
+        return True, terms
+    if doc.entry.get("audience") != "lay":
+        found = doc.medical_chapters().get(path[0])
+        if found:
+            return True, [f"(chapter {path[0]!r} holds a medical unit: {found[0]!r}, {found[1]})"]
+    return False, []
 
 
 # ---------------------------------------------------------------------------------------------------------------
@@ -849,10 +939,15 @@ def gate_parse(unit, doc):
             problems.append(f"the page fails the parse check and is listed for page-only display "
                             f"({len(failures)} problem(s); first: {failures[0]})")
         return problems
+    # Review round 3, finding 7: a cell that TableFormer put in the wrong row, with its box, agrees with PDFium's text
+    # layer, so this check cannot see it. Tables wait for phase 2 (fail closed).
+    tables = [f"{where} {k}" for where, k, item in shown_items(unit)
+              if item.get("kind") == "table" or (doc.row(item.get("id")) or {}).get("kind") == "table"]
+    problems = [f"{', '.join(tables)}: {PDF_TABLE} (a cell moved together with its box agrees with the text layer)"
+                ] if tables else []
     layer, error = doc.text_layer()
     if layer is None:
-        return [f"no independent PDF text layer: {error}"]
-    problems = []
+        return problems + [f"no independent PDF text layer: {error}"]
     try:
         for where, k, item in shown_items(unit):
             source = doc.row(item.get("id"))
@@ -925,15 +1020,35 @@ def gate_whole(unit, doc):
         problems.append("an inherited row is not a parent- or chapter-level caution or a footnote of this unit")
     if not left_out and sorted(got) == sorted(want) and got != want:
         problems.append("inherited rows out of reading order")
+    if lead := doc.lead_problem(path):
+        problems.append(lead)
     if doc.format == "html":
-        problems += media_problems(unit, doc)
+        problems += media_problems(unit, doc) + repeated_path_problems(unit, doc)
+    return problems
+
+
+def repeated_path_problems(unit, doc):
+    """HTML: two publisher sections with the same heading path (html_tree's "repeated heading path" note) at the
+    unit's own path or one of its ancestors' cannot be told apart: their rows would merge into one unit, and a child
+    would inherit the other section's lead. Every unit there is rejected. Fails closed when html_tree cannot say."""
+    path = list(unit.get("path") or [])
+    problems = []
+    for depth in range(1, len(path) + 1):
+        try:
+            notes = section_notes(doc, path[:depth], "repeated heading path")
+        except Exception as error:
+            return [f"cannot tell whether two sections share this heading path: {error}"]
+        if notes:
+            where = "this section's" if depth == len(path) else f"the parent section {' > '.join(path[:depth])!r}'s"
+            problems.append(f"another publisher section has {where} heading path, so where each ends cannot be told")
     return problems
 
 
 def media_problems(unit, doc):
     """A section whose own rows or inherited rows sit beside a graphic or media html_tree skipped: the card cannot
-    show it, and the text may only make sense with it. Images the page marks as decorative (WCAG: alt="", role
-    presentation or none, aria-hidden) are counted on the card instead. Fails closed when html_tree cannot say."""
+    show it, and the text may only make sense with it. Images with alt="" (WCAG H67: decorative) are counted on the
+    card instead; role presentation or none, or aria-hidden, with alt text is content. Fails closed when html_tree
+    cannot say."""
     paths = unit_paths(unit)
     problems = []
     count = 0
@@ -971,9 +1086,64 @@ def row_words(row):
     return row_text(row)
 
 
+def source_kind(item, doc):
+    return (doc.row(item.get("id")) or item).get("kind")
+
+
+def thin_problems(unit, doc):
+    """Review round 3, thin cards. A unit whose every own row is a stub line ("Also called: ...", data: stubSections)
+    is a title block, not guidance. A unit with no list or table whose last row's last sentence is a lead-in (ends
+    with a colon, or introduces "these steps", data: leadIn) has its content somewhere else."""
+    rows = unit.get("rows") or []
+    if not rows:
+        return []
+    problems = []
+    texts = [row_text(doc.row(item.get("id")) or item) for item in rows]
+    hits = [[name for name, regex in doc.patterns.stubs if regex.search(text)] for text in texts]
+    if all(hits):
+        problems.append(f"the section is only a stub ({', '.join(sorted({n for names in hits for n in names}))}), "
+                        f"a title block, not guidance")
+    if not {source_kind(item, doc) for item in rows} & {"list", "table"}:
+        last = [line.strip() for line in texts[-1].split("\n") if line.strip()]
+        sentence = re.split(r"(?<=[.!?])\s+", last[-1])[-1] if last else ""
+        if doc.patterns.lead_in.search(sentence):
+            problems.append(f"the section is a lead-in ({short(sentence, 50)!r}) whose content is not in the card: "
+                            f"it has no list or table")
+    return problems
+
+
+def fragment_link_problems(unit, doc):
+    """HTML: an in-page link (href="#id") in the text the card keeps must point into the unit's own section. A target
+    in another section, or one html_tree cannot place under a heading, is not in the card. In an inherited section,
+    a link counts when its text is in the rows the card inherits from it. An empty fragment (href="#", e.g. an
+    accordion heading's toggle) names no id and no part of the page. Fails closed when html_tree cannot say."""
+    own = list(unit.get("path") or [])
+    problems = []
+    for path in unit_paths(unit):
+        try:
+            notes = [note for note in section_notes(doc, path, "link") if note.get("target", "") != ""]
+        except Exception as error:
+            return [f"cannot tell where the section's in-page links point: {error}"]
+        if list(path) != own:
+            kept = shown_key("\n".join(row_text(item) for item in unit.get("inherited") or []
+                                       if list(item.get("path") or []) == list(path)))
+            notes = [note for note in notes if shown_key(note.get("text") or "") in kept]
+        for note in notes:
+            target = note.get("targetPath")
+            if target == own:
+                continue
+            where = "this section" if list(path) == own else repr(" > ".join(path))
+            to = repr(" > ".join(target)) if target else f"#{note.get('target')} (not a heading html_tree read)"
+            problems.append(f"in-page link {short(note.get('text') or '', 40)!r} in {where} points to {to}, which "
+                            f"is not in the card")
+    return problems
+
+
 def links_only_problems(unit, doc):
     """HTML: a section whose own rows hold nothing but the titles of links html_tree noted in it ("More information",
-    "Resources") is not guidance. Fails closed when html_tree cannot say."""
+    "Resources") is not guidance; nor are links with fewer than thinLinks.minWords other words, when the section has
+    no list or table and no safety or qualifier word (html_tree's SAFETY; "Call 911 now." passes). Fails closed when
+    html_tree cannot say."""
     try:
         links = sorted({shown_key(note.get("text") or "") for note in section_notes(doc, unit.get("path") or [], "link")}
                        - {""}, key=len, reverse=True)
@@ -990,11 +1160,23 @@ def links_only_problems(unit, doc):
         rest.append(text)
     if not any(ch.isalnum() for text in rest for ch in text):
         return [f"the section holds only the titles of {len(links)} link(s), not guidance"]
-    return []
+    rows = unit.get("rows") or []
+    left = len(re.findall(r"[^\W_]+", " ".join(rest)))
+    if {source_kind(item, doc) for item in rows} & {"list", "table"} or left >= doc.patterns.thin_links_words:
+        return []
+    try:
+        safety = safety_regex()
+    except Exception as error:
+        return [f"cannot tell whether the short linked section holds a safety word: {type(error).__name__}: {error}"]
+    if safety.search("\n".join(row_text(doc.row(item.get("id")) or item) for item in rows)):
+        return []
+    return [f"the section holds {len(links)} link(s) and only {left} other word(s), fewer than "
+            f"{doc.patterns.thin_links_words}, with no list, table or safety word: not guidance"]
 
 
 def footnote_mark_problems(unit, doc):
-    """HTML: every footnote mark html_tree noted in the unit's sections (a <sup> or in-page link whose text is a mark)
+    """HTML: every footnote mark html_tree noted in the unit's sections (an in-page link whose text is a mark, or a
+    <sup> mark whose label stands on the page; a <sup> with neither is an exponent, "m²", noted as a superscript)
     needs its footnote among the card's inherited rows, with the same mark. Fails closed when html_tree cannot say."""
     problems = []
     carried = {unicodedata.normalize("NFKC", mark) for item in unit.get("inherited") or []
@@ -1095,9 +1277,10 @@ def gate_stands_alone(unit, doc):
                     message = f"{where} {k}: cross-reference {short(match.group(0), 40)!r} ({name}) points outside the unit"
                     if message not in problems:
                         problems.append(message)
-    problems += opening_problems(unit, doc)
+    problems += opening_problems(unit, doc) + thin_problems(unit, doc)
     if doc.format == "html":
-        problems += links_only_problems(unit, doc) + footnote_mark_problems(unit, doc)
+        problems += (links_only_problems(unit, doc) + fragment_link_problems(unit, doc) +
+                     footnote_mark_problems(unit, doc))
     return problems
 
 
@@ -1163,14 +1346,30 @@ def entry_scope_problem(doc):
     return doc.patterns.scope_problem(doc.entry.get("scope"))
 
 
+def a_year_after(day):
+    try:
+        return day.replace(year=day.year + 1)
+    except ValueError:                   # 29 February
+        return day.replace(year=day.year + 1, day=28)
+
+
 def recheck_problem(entry, date):
     """Web pages have no overlap map: a page counts as current only while the register's recheckBy is later than
-    the build date."""
+    the build date, and recheckBy is at most 12 months after the page was retrieved (review round 3: a far recheckBy
+    would keep a page current for years)."""
     value = entry.get("recheckBy")
     try:
         due = datetime.date.fromisoformat(value)
     except (TypeError, ValueError):
         return f"the register's recheckBy {value!r} is not a date, so the page cannot be counted as current"
+    retrieved = iso_date(entry.get("retrieved"))
+    if retrieved is None:
+        return (f"the register's retrieved {entry.get('retrieved')!r} is not a date, so how long the page counts as "
+                f"current is unknown")
+    saved = datetime.date.fromisoformat(retrieved)
+    if not saved < due <= a_year_after(saved):
+        return (f"the register's recheckBy ({due.isoformat()}) is not within 12 months after the page was retrieved "
+                f"({saved.isoformat()})")
     if due <= date:
         return (f"the register's recheckBy ({due.isoformat()}) is not later than the build date ({date.isoformat()}): "
                 f"the page must be checked again before it is carded")
@@ -1242,6 +1441,14 @@ def gate_rights(unit, doc):
             problems.append("third-party material is not recorded (thirdParty must be a list, empty if none)")
         else:
             text = text_key("\n".join(row_text(item) for _, _, item in shown_items(unit)))
+            # Every page and heading path the card shows: its own and each inherited row's (card and tree alike).
+            shown_pages = set(unit.get("pages") or [])
+            shown_paths = [list(unit.get("path") or [])]
+            for item in unit.get("inherited") or []:
+                for source in (item, doc.row(item.get("id")) or {}):
+                    shown_pages.update(page for page in source.get("pages") or [] if type(page) is int)
+                    if isinstance(source.get("path"), list):
+                        shown_paths.append(list(source["path"]))
             for n, item in enumerate(third, 1):
                 if not isinstance(item, dict) or not isinstance(item.get("kind"), str) or not item["kind"].strip():
                     problems.append(f"third-party element {n} has no kind, so it cannot be located")
@@ -1254,14 +1461,14 @@ def gate_rights(unit, doc):
                     problems.append(f"third-party {kind} {n} has no pages, heading path or text to locate it")
                 if pages is not None:
                     if isinstance(pages, list) and pages and all(type(p) is int and p >= 1 for p in pages):
-                        if set(pages) & set(unit.get("pages") or []):
-                            problems.append(f"third-party {kind} {n} is on page(s) of this unit")
+                        if set(pages) & shown_pages:
+                            problems.append(f"third-party {kind} {n} is on page(s) this card shows")
                     else:
                         problems.append(f"third-party {kind} {n}: pages is not a list of page numbers")
                 if path is not None:
                     if readable_path(path):
-                        if (unit.get("path") or [])[:len(path)] == list(path):
-                            problems.append(f"third-party {kind} {n} covers this section")
+                        if any(shown[:len(path)] == list(path) for shown in shown_paths):
+                            problems.append(f"third-party {kind} {n} covers a section this card shows")
                     else:
                         problems.append(f"third-party {kind} {n}: path is not a heading path (a list of headings), "
                                         f"so the material cannot be located")
@@ -1356,6 +1563,13 @@ def load_html_tree(path=None):
             raise ImportError(f"html_tree.py not found at {path.name} in {path.parent.name}/ (task html-tree-1)")
         _HTML_TREES[path] = _load("library_html_tree", path)
     return _HTML_TREES[path]
+
+
+def safety_regex():
+    """html_tree's safety and qualifier vocabulary (its SAFETY pattern): the words whose loss changes who or when an
+    instruction is for ("For adults only.", "Do not...", "Call 911"). Raises when html_tree cannot be loaded; every
+    caller fails closed."""
+    return load_html_tree().SAFETY
 
 
 def is_html_entry(entry):
@@ -1644,14 +1858,21 @@ def medical_sample(args, log=print):
             documents.append({"id": entry["id"], "docling": False})
             continue
         counts, sole = Counter(), Counter()
-        for unit in docling_units(folder, patterns):
-            text = "\n".join(unit["path"] + [row["text"] for row in unit["rows"] + unit["inherited"]])
-            terms = patterns.medical_terms(text)
+        units = list(docling_units(folder, patterns))
+        found = [patterns.medical_terms("\n".join(unit["path"] + [row["text"] for row in unit["rows"] +
+                                                                  unit["inherited"]])) for unit in units]
+        # As medical_unit: in a document that is not lay, a chapter with a medical unit makes all its units medical.
+        chapters = {unit["path"][0] for unit, terms in zip(units, found) if terms}
+        for unit, terms in zip(units, found):
             counts["units"] += 1
             if terms:
                 counts["medical"] += 1
                 if len(terms) == 1:
                     sole[terms[0]] += 1
+                continue
+            if unit["path"][0] in chapters:
+                counts["medical"] += 1
+                counts["chapter"] += 1
                 continue
             pages = sorted({row["page"] for row in unit["rows"] if row["page"]})
             cleared.append({"id": entry["id"], "title": entry.get("title"), "audience": entry.get("audience"),
@@ -1660,7 +1881,8 @@ def medical_sample(args, log=print):
                             "rows": [row["text"] for row in unit["rows"]],
                             "inherited": [row["text"] for row in unit["inherited"]]})
         documents.append({"id": entry["id"], "docling": True, "units": counts["units"], "medical": counts["medical"],
-                          "cleared": counts["units"] - counts["medical"], "sole_term": dict(sole.most_common(8))})
+                          "medical_by_chapter": counts["chapter"], "cleared": counts["units"] - counts["medical"],
+                          "sole_term": dict(sole.most_common(8))})
         log(f"{entry['id']}: {counts['units']} units, {counts['medical']} medical")
     sample = random.Random(args.seed).sample(cleared, min(args.count, len(cleared)))
     result = {"seed": args.seed, "source": "Docling's converted JSON (approximate units, not the accepted tree)",

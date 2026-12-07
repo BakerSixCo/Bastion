@@ -3,7 +3,9 @@
 A fixture library is generated with a fixed seed: real PDF files written here (Helvetica text, WinAnsi encoding),
 each with the section-tree rows a correct parser would export for it (text, heading paths, page boxes, table cells
 with cell boxes, footnotes), a register entry with rights, and overlap labels. tools/knowledge/source_cards.py builds
-cards from it; the units that pass every gate are the clean pool. For each defect class at least --per-class
+cards from it; the units that pass every gate are the clean pool. Clean units that show a table are rejected by the
+PDF table rule alone (Parse check: tables wait for phase 2); the classes that need a table also draw on them, and the
+clean controls with a table must each fail that rule and nothing else. For each defect class at least --per-class
 defective copies of passing units are made (seeded), and all seven gates run on every copy. A copy counts as caught
 only if the gate meant for its class rejects it; the other gates that also fired are reported. Parse corruption is
 planted in the tree export (the PDF is unchanged), so only the comparison with the PDF text layer can see it; a
@@ -22,8 +24,12 @@ has its images and embedded media removed (byte-level deletions), so its section
 tested in test_source_cards.py. HTML classes: changed word, dropped row, dropped warning, rows out of order, snapshot
 hash mismatch, recheckBy passed, unknown flag, not-carded scope, and a skipped image or media put back into the
 unit's section or the parent section it inherits from (page, register and html_tree rows consistent; valid only where
-html_tree notes it; the same page with a decorative empty-alt image must pass Whole), and a paragraph opening with an
-unresolved reference put in as the section's first row.
+html_tree notes it, including an image with alt text marked role=presentation or aria-hidden; the same page with an
+alt="" image must pass Whole), a paragraph opening with an unresolved reference put in as the section's first row, a
+links-only subsection (or links with fewer than 8 other words; the twin adds a sentence of guidance), a footnote mark
+whose footnote is in a reference list on the page but not in the card (twins: "TM", and the bare <sup> mark with no
+label on the page, an exponent), and a card titled with its last heading only.
+A twin that fails anywhere fails the whole run, whatever the later plants of its class do.
 The fixture pages are few, so the HTML classes reuse their passing units with different seeded defects; the base
 units per class are reported. The HTML part needs lxml (tools/.venv-docling); a run without it fails.
 
@@ -111,8 +117,8 @@ INTROS = {
             "Read each part through once when there is time to spare."],
 }
 CAUTIONS = {
-    True: ["Do not give aspirin to children under {n} years.", "Use these steps only if you are trained.",
-           "Before you begin, put on gloves if you have them.", "Do not use these steps for infants under {n} months.",
+    True: ["Do not give aspirin to children under {n} years.", "Give this care only if you are trained.",
+           "Before you begin, put on gloves if you have them.", "Do not give this care to infants under {n} months.",
            "Never move a person with a neck injury unless there is danger.",
            "Pregnant women should rest on the left side."],
     False: ["Do not light a signal fire unless you need rescue.", "Before you start, tell someone where you are going.",
@@ -480,6 +486,12 @@ def check_fixture_text(patterns):
         for name, regex, _ in patterns.xrefs:
             if regex.search(text):
                 raise ValueError(f"fixture text {text!r} matches cross-reference pattern {name}")
+    # Nor a stub line or a lead-in, which would make a unit thin ("Follow the steps below:" is always followed by its
+    # list in the same unit).
+    probe = SimpleNamespace(patterns=patterns, row=lambda key: None)
+    for text in banks + sum(CAUTIONS.values(), []) + sum(WARNINGS.values(), []):
+        if text != "Follow the steps below:" and sc.thin_problems({"rows": [{"kind": "prose", "text": text}]}, probe):
+            raise ValueError(f"fixture text {text!r} reads as a stub or a lead-in")
     for text in banks:
         if patterns.inherits(text):
             raise ValueError(f"fixture text {text!r} matches inherited-context patterns {patterns.inherits(text)}")
@@ -722,13 +734,15 @@ def plant_shifted_cells(rng, lab, fixture, unit):
         if not options:
             return None
         index, c = rng.choice(options)
-        cells = rows[index]["cells"]
-        column = [row[c] for row in cells[1:]]
+        cells, boxes = rows[index]["cells"], rows[index]["cell_boxes"]
+        # Each value moves with its cell box (review round 3, finding 7): the parse corruption a cell-to-text check
+        # cannot see, since every value still sits in its own box. Only the PDF table rule rejects it.
+        column = [(row[c], box[c]) for row, box in zip(cells[1:], boxes[1:])]
         shifted = column[-1:] + column[:-1]
-        for row, value in zip(cells[1:], shifted):
-            row[c] = value
+        for row, box, (value, where) in zip(cells[1:], boxes[1:], shifted):
+            row[c], box[c] = value, where
         rows[index]["text"] = table_text(cells)
-        return rows, labels, f"column {c + 1} moved down one row"
+        return rows, labels, f"column {c + 1} moved down one row with its cell boxes"
     return export_plant(lab, fixture, unit, change)
 
 
@@ -1159,12 +1173,18 @@ MEDIA = {
     "video element": '<video src="/planted/steps.mp4" controls></video>',
     "canvas": "<canvas width=\"300\" height=\"200\"></canvas>",
     "image in the parent section": '<img src="/planted/diagram.png" alt="Diagram of the steps">',
+    # Hidden from assistive technology only; still on screen, so with alt text it is content (review round 3).
+    "image with alt text and role=presentation": '<img src="/planted/diagram.png" alt="Valve settings" '
+                                                 'role="presentation">',
+    'image with alt text and aria-hidden="true"': '<img src="/planted/diagram.png" alt="Valve settings" '
+                                                  'aria-hidden="true">',
 }
-# Twins: the same page with an image the page marks as decorative (WCAG H67 / ARIA), which must pass Whole.
+# Twins: the same page with an image the page marks as decorative (WCAG H67: alt=""), which must pass Whole. The
+# role and aria-hidden twins carry alt="" too.
 DECORATIVE = {
     'alt=""': '<img src="/planted/photo.jpg" alt="">',
-    "role=presentation": '<img src="/planted/photo.jpg" alt="Photo of a trail" role="presentation">',
-    'aria-hidden="true"': '<img src="/planted/photo.jpg" alt="Photo of a trail" aria-hidden="true">',
+    'alt="" role=presentation': '<img src="/planted/photo.jpg" alt="" role="presentation">',
+    'alt="" aria-hidden="true"': '<img src="/planted/photo.jpg" alt="" aria-hidden="true">',
 }
 
 
@@ -1228,21 +1248,25 @@ LINKS_ONLY = {
     "links as paragraphs": '<p><a href="/planted/a.html">Fact sheet: winter weather</a></p>'
                            '<p><a href="/planted/b.html">Fact sheet: cold stress</a></p>',
     "one link": '<p><a href="https://www.example.gov/c">More about cold weather</a></p>',
+    # Review round 3, thin cards: links and fewer than 8 other words, no list, table or safety word.
+    "links and a few words": '<p>Read more: <a href="/planted/a.html">Cold stress fact sheet</a></p>'
+                             '<p><a href="/planted/b.html">Report it now</a> online.</p>',
 }
 LINKS_TITLE = "Learn more"
+GUIDANCE = "<p>Wear warm layers and keep them dry while you are outside.</p>"
 
 
 def plant_links_only(rng, lab, fixture, unit, variant):
-    """A subsection of the unit's section that holds only link titles (page, register and html_tree rows
-    consistent). The twin, the same links with one sentence of guidance, must pass Stands alone."""
+    """A subsection of the unit's section that holds only link titles, or links and a few words (page, register and
+    html_tree rows consistent). The twin, the same links with a sentence of guidance (8 words or more), must pass
+    Stands alone."""
     made = before_next_heading(fixture.data, unit["path"][-1], "")
     if made is None or made[1] >= 6 or LINKS_TITLE.encode() in fixture.data:
         return None
     level = made[1] + 1
     head = f"<h{level}>{LINKS_TITLE}</h{level}>{LINKS_ONLY[variant]}"
     path = list(unit["path"]) + [LINKS_TITLE]
-    twin_doc = lab.page_context(fixture, before_next_heading(
-        fixture.data, unit["path"][-1], head + "<p>Wear layers and keep them dry.</p>")[0])
+    twin_doc = lab.page_context(fixture, before_next_heading(fixture.data, unit["path"][-1], head + GUIDANCE)[0])
     if twin_doc is None:
         return None
     try:
@@ -1269,33 +1293,71 @@ FOOTNOTE_MARKS = {"superscript number": "<sup>7</sup>", "in-page note link": '<a
                   "linked superscript": '<sup><a href="#note2">2</a></sup>', "superscript symbol": "<sup>*</sup>"}
 
 
+# The label of each mark's footnote, put on the page outside the unit as a reference list (the builder does not read
+# list rows as footnote rows, so the card cannot carry it): a bare <sup> is a footnote mark only when its label stands
+# on the page; without one it is an exponent ("m\u00b2", review round 3).
+FOOTNOTE_LABELS = {"superscript number": "7", "in-page note link": "7", "linked superscript": "2",
+                   "superscript symbol": "*"}
+
+
+def other_section_with(data, path, snippet):
+    """The page with `snippet` right after the first heading that is not on this heading path, or None."""
+    text = data.decode("utf-8", "surrogateescape")
+    on_path = {" ".join(title.split()) for title in path}
+    for match in HEADING.finditer(text):
+        title = " ".join(unescape(re.sub(r"<[^>]+>", "", match.group(2))).split())
+        if title and title not in on_path:
+            page = after_heading(data, title, snippet)
+            if page is not None:
+                return page
+    return None
+
+
+def mark_notes(doc, path):
+    """html_tree's footnote-mark and superscript notes in the section at this heading path."""
+    result, _ = doc.html.fresh(doc.entry)
+    return [note["note"] for note in result.get("notes") or []
+            if note.get("path") == list(path) and note.get("note") in ("footnote mark", "superscript")]
+
+
 def plant_footnote_mark(rng, lab, fixture, unit, variant):
-    """A footnote mark after a word of the unit's own text, with no footnote in the card. The twin, the same word
-    followed by a superscript that is not a mark ("TM"), must pass Stands alone."""
+    """A footnote mark after a word of the unit's own text, with its footnote in a reference list on the page but no
+    footnote in the card. Twins that must pass Stands alone: the same word followed by a superscript that is not a
+    mark ("TM"); and, for a bare <sup> mark, the same mark with no label on the page (an exponent)."""
     words = sorted({w for item in unit["rows"] for w in re.findall(r"\b[A-Za-z]{5,}\b", item["text"])
                     if fixture.data.count(w.encode("ascii")) == 1})
     if not words:
         return None
     word = rng.choice(words).encode("ascii")
-    twin_doc = lab.page_context(fixture, fixture.data.replace(word, word + b"<sup>TM</sup>", 1))
-    if twin_doc is None:
+    mark = FOOTNOTE_MARKS[variant].encode("ascii")
+    label = f"<ul><li>{FOOTNOTE_LABELS[variant]} Planted note text.</li></ul>"
+    labelled = other_section_with(fixture.data, unit["path"], label)
+    if labelled is None or labelled.count(word) != 1:
         return None
-    try:
-        twin_unit = rebuild(twin_doc, unit["path"], [])
-        if twin_unit is None:
+    twins = [("TM", fixture.data.replace(word, word + b"<sup>TM</sup>", 1))]
+    if b"<a" not in mark:
+        twins.append(("exponent", fixture.data.replace(word, word + mark, 1)))
+    for name, page in twins:
+        twin_doc = lab.page_context(fixture, page)
+        if twin_doc is None:
             return None
-        if "Stands alone" in sc.check_unit(twin_unit, twin_doc):
-            lab.twin_failures.append({"class": "footnote mark", "unit": unit["id"], "doc": fixture.phone,
-                                      "variant": variant})
-            return None
-    finally:
-        twin_doc.close()
-    doc = lab.page_context(fixture, fixture.data.replace(word, word + FOOTNOTE_MARKS[variant].encode("ascii"), 1))
+        try:
+            twin_unit = rebuild(twin_doc, unit["path"], [])
+            if twin_unit is None or (name == "exponent" and mark_notes(twin_doc, unit["path"]) != ["superscript"]):
+                return None              # e.g. a numbered list on the page already labels this mark: no exponent twin
+            if "Stands alone" in sc.check_unit(twin_unit, twin_doc):
+                lab.twin_failures.append({"class": "footnote mark", "unit": unit["id"], "doc": fixture.phone,
+                                          "variant": variant, "twin": name})
+                return None
+        finally:
+            twin_doc.close()
+    doc = lab.page_context(fixture, labelled.replace(word, word + mark, 1))
     if doc is None:
         return None
     planted = rebuild(doc, unit["path"], [])
-    if planted is None or not any(ch in "\u2070\u00b9\u00b2\u00b3\u2074\u2075\u2076\u2077\u2078\u2079*"
-                                  for item in planted["rows"] for ch in item["text"]):
+    if planted is None or mark_notes(doc, unit["path"]) != ["footnote mark"] or not any(
+            ch in "\u2070\u00b9\u00b2\u00b3\u2074\u2075\u2076\u2077\u2078\u2079*"
+            for item in planted["rows"] for ch in item["text"]):
         doc.close()
         return None
     return planted, doc, variant
@@ -1389,17 +1451,24 @@ HTML_CLASSES = [
 # ---------------------------------------------------------------------------------------------------------------
 # Running the classes
 
-def plant_run(lab, pool, classes, per_class, seed, log):
+# PDF classes that need a table: their pool adds the clean units the PDF table rule alone rejects (Parse check).
+TABLE_CLASSES = frozenset({"changed number", "truncated table", "parse corruption: shifted table cells",
+                           "parse corruption: merged column"})
+
+
+def plant_run(lab, pool, classes, per_class, seed, log, tables=()):
     results = []
     for name, gate, plant, variants in classes:
         gates = (gate,) if isinstance(gate, str) else tuple(gate)
+        units = list(pool) + (list(tables) if name in TABLE_CLASSES else [])
         rng = random.Random(f"{seed}-plant-{name}")
-        order = list(range(len(pool)))
+        order = list(range(len(units)))
         rng.shuffle(order)
         planted, caught, others, bases, kinds, misses = 0, 0, Counter(), set(), Counter(), []
         attempts = 0
-        while pool and planted < per_class and attempts < 20 * len(pool):
-            fixture, unit = pool[order[attempts % len(order)]]
+        twins_before = len(lab.twin_failures)
+        while units and planted < per_class and attempts < 20 * len(units):
+            fixture, unit = units[order[attempts % len(order)]]
             variant = variants[planted % len(variants)] if variants else None
             attempts += 1
             made = plant(rng, lab, fixture, unit, variant) if variants else plant(rng, lab, fixture, unit)
@@ -1421,10 +1490,13 @@ def plant_run(lab, pool, classes, per_class, seed, log):
             else:
                 misses.append({"unit": unit["id"], "doc": fixture.phone, "variant": kind, "failed": failed})
             others.update(g for g in failed if g not in gates)
+        # A twin that failed is a failure of the class, even when later plants filled the quota (review round 3).
+        twins = len(lab.twin_failures) - twins_before
         results.append({"class": name, "gate": " + ".join(gates), "planted": planted, "caught": caught,
                         "base_units": len(bases), "variants": dict(kinds), "also_fired": dict(others),
-                        "misses": misses[:5]})
-        log(f"{name}: {caught}/{planted} caught by {' + '.join(gates)}")
+                        "twin_failures": twins, "misses": misses[:5]})
+        log(f"{name}: {caught}/{planted} caught by {' + '.join(gates)}"
+            + (f"; {twins} twin(s) FAILED" if twins else ""))
     return results
 
 
@@ -1451,9 +1523,18 @@ def run_html(root, seed, per_class, html_tree, log):
         rejects = [json.loads(line) for line in Path(lab.args.rejects).read_text(encoding="utf-8").splitlines()]
         return {"pages": len(lab.fixtures), "units": summary["units"], "cards": len(passed),
                 "rejected_units_by_gate": summary["rejected_units_by_gate"], "rejects": rejects,
-                "parsers": summary["html_parsers"], "classes": results}
+                "parsers": summary["html_parsers"], "classes": results, "twin_failures": list(lab.twin_failures)}
     finally:
         lab.close()
+
+
+def has_table(unit):
+    return any(item["kind"] == "table" for item in unit["rows"] + unit["inherited"])
+
+
+def table_rule_only(failed):
+    """True when the PDF table rule (Parse check) is the only reason a unit fails."""
+    return set(failed) == {"Parse check"} and all(sc.PDF_TABLE in reason for reason in failed["Parse check"])
 
 
 def run(seed=SEED, per_class=60, docs=36, control_docs=12, controls=100, work=None, log=print, html_tree=None):
@@ -1461,23 +1542,31 @@ def run(seed=SEED, per_class=60, docs=36, control_docs=12, controls=100, work=No
         root = Path(temporary)
         lab = Lab(root / "base", seed, 1, docs)
         summary = lab.build()
-        if summary["rejected_units_by_gate"]:
-            rejects = [json.loads(line) for line in Path(lab.args.rejects).read_text(encoding="utf-8").splitlines()]
-            raise AssertionError(f"clean fixture units were rejected: {rejects[:3]}")
-        pool = []
+        pool, tables, rejected_clean = [], [], []
         for fixture in lab.fixtures.values():
             doc = lab.clean(fixture)
-            pool += [(fixture, sc.build_unit(doc, r)) for r in doc.runs]
-        log(f"Fixture library: {docs} documents, {summary['units']} units, {len(summary['cards'])} cards "
-            f"(every clean unit passed). Parse engine: {summary['parse_engine']}.")
-        results = plant_run(lab, pool, CLASSES, per_class, seed, log)
+            for unit in (sc.build_unit(doc, r) for r in doc.runs):
+                failed = sc.check_unit(unit, doc)
+                if not failed:
+                    pool.append((fixture, unit))
+                elif has_table(unit) and table_rule_only(failed):
+                    tables.append((fixture, unit))
+                else:
+                    rejected_clean.append({"unit": unit["id"], "doc": fixture.phone, "failed": failed})
+        if rejected_clean or len(summary["cards"]) != len(pool):
+            raise AssertionError(f"clean fixture units were rejected: {rejected_clean[:3]}")
+        log(f"Fixture library: {docs} documents, {summary['units']} units, {len(summary['cards'])} cards; the "
+            f"other {len(tables)} clean units show a table and the PDF table rule alone rejects them. Parse engine: "
+            f"{summary['parse_engine']}.")
+        results = plant_run(lab, pool, CLASSES, per_class, seed, log, tables)
         twins = list(lab.twin_failures)
         lab.close()
         control = Lab(root / "controls", seed + 1, 1001, control_docs)
-        units = []
+        units, table_units = [], []
         for fixture in control.fixtures.values():
             doc = control.clean(fixture)
-            units += [(fixture, sc.build_unit(doc, r)) for r in doc.runs]
+            for unit in (sc.build_unit(doc, r) for r in doc.runs):
+                (table_units if has_table(unit) else units).append((fixture, unit))
         rng = random.Random(f"{seed}-controls")
         sample = rng.sample(units, min(controls, len(units)))
         rejected = []
@@ -1485,23 +1574,48 @@ def run(seed=SEED, per_class=60, docs=36, control_docs=12, controls=100, work=No
             failed = sc.check_unit(json.loads(json.dumps(unit)), control.clean(fixture))
             if failed:
                 rejected.append({"unit": unit["id"], "doc": fixture.phone, "failed": failed})
+        # Clean units that show a table are controls for the table rule: each must fail it, and nothing else.
+        table_other = []
+        for fixture, unit in table_units:
+            failed = sc.check_unit(json.loads(json.dumps(unit)), control.clean(fixture))
+            if not table_rule_only(failed):
+                table_other.append({"unit": unit["id"], "doc": fixture.phone, "failed": failed})
         control.close()
-        log(f"Clean controls: {len(sample)} units from {control_docs} other documents, {len(rejected)} rejected")
+        log(f"Clean controls: {len(sample)} units from {control_docs} other documents, {len(rejected)} rejected; "
+            f"{len(table_units)} clean units with a table, {len(table_units) - len(table_other)} rejected by the "
+            f"table rule alone")
         html = run_html(root / "html", seed, per_class, html_tree, log)
         return {"seed": seed, "per_class": per_class, "fixture_documents": docs, "fixture_units": summary["units"],
-                "parse_engine": summary["parse_engine"], "classes": results, "twin_failures": twins,
-                "controls": {"units": len(sample), "rejected": len(rejected), "details": rejected[:5]},
+                "table_units": len(tables), "parse_engine": summary["parse_engine"], "classes": results,
+                "twin_failures": twins,
+                "controls": {"units": len(sample), "rejected": len(rejected), "details": rejected[:5],
+                             "table_units": len(table_units), "table_units_not_by_the_rule_alone": len(table_other),
+                             "table_details": table_other[:5]},
                 "html": html}
 
 
+def passed(result, per_class, controls):
+    """The run passes only if every class planted its quota and the gate meant for it caught every copy, no twin
+    failed anywhere (PDF or HTML), every clean control passed, every clean table control failed the table rule alone,
+    and the HTML part ran."""
+    html = result["html"]
+    rows = result["classes"] + html.get("classes", [])
+    return (all(row["planted"] >= per_class and row["caught"] == row["planted"] and not row.get("twin_failures")
+                for row in rows)
+            and result["controls"]["rejected"] == 0 and result["controls"]["units"] >= controls
+            and result["controls"]["table_units_not_by_the_rule_alone"] == 0
+            and not result["twin_failures"] and not html.get("twin_failures") and "skipped" not in html)
+
+
 def table(result):
-    lines = ["| Class | Gate meant for it | Planted | Base units | Caught | Also fired |",
-             "|---|---|---:|---:|---:|---|"]
+    lines = ["| Class | Gate meant for it | Planted | Base units | Caught | Twin failures | Also fired |",
+             "|---|---|---:|---:|---:|---:|---|"]
     rows = result["classes"] + (result.get("html") or {}).get("classes", [])
     for row in rows:
         also = ", ".join(f"{gate} {n}" for gate, n in sorted(row["also_fired"].items())) or "none"
         lines.append(f"| {row['class']} | {row['gate']} | {row['planted']} | {row['base_units']} | "
-                     f"{row['caught']} ({100 * row['caught'] / max(row['planted'], 1):.0f}%) | {also} |")
+                     f"{row['caught']} ({100 * row['caught'] / max(row['planted'], 1):.0f}%) | "
+                     f"{row.get('twin_failures', 0)} | {also} |")
     return "\n".join(lines)
 
 
@@ -1514,15 +1628,15 @@ def main(argv=None):
     args = parser.parse_args(argv)
     result = run(args.seed, args.per_class, controls=args.controls)
     print(table(result))
-    print(f"\nClean controls: {result['controls']['units']} units, {result['controls']['rejected']} rejected.")
-    print(f"Medical-plant twins that failed Audience without the planted term: {len(result['twin_failures'])}.")
+    controls = result["controls"]
+    print(f"\nClean controls: {controls['units']} units, {controls['rejected']} rejected. Clean units with a table: "
+          f"{controls['table_units']}, {controls['table_units_not_by_the_rule_alone']} not rejected by the PDF table "
+          f"rule alone.")
+    html = result["html"]
+    print(f"Twin failures: PDF {len(result['twin_failures'])}, HTML {len(html.get('twin_failures') or [])}.")
     if args.json:
         args.json.write_text(json.dumps(result, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
-    html = result["html"]
-    rows = result["classes"] + html.get("classes", [])
-    ok = all(row["planted"] >= args.per_class and row["caught"] == row["planted"] for row in rows)
-    ok = ok and result["controls"]["rejected"] == 0 and result["controls"]["units"] >= args.controls
-    ok = ok and not result["twin_failures"] and "skipped" not in html
+    ok = passed(result, args.per_class, args.controls)
     if "skipped" in html:
         print(f"HTML classes not run: {html['skipped']}")
     print("PASS: every planted defect caught by the gate meant for it." if ok else "FAIL")
