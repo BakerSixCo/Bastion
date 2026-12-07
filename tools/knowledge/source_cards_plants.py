@@ -16,8 +16,12 @@ and the same unit without the planted term (its "twin") must pass. Register flag
 scope that says the entry is not carded must fail both Current and Rights.
 
 HTML part: html_tree's real publisher fixture pages (tools/library/html-fixtures/) as a lay-source register;
-html_tree (tools/library/html_tree.py) builds their rows and the same gates run on them. HTML classes: changed word, dropped
-row, dropped warning, rows out of order, snapshot hash mismatch, recheckBy passed, unknown flag, not-carded scope.
+html_tree (tools/library/html_tree.py) builds their rows and the same gates run on them. The lab's copy of each page
+has its images and embedded media removed (byte-level deletions), so its sections pass Whole; the unchanged pages are
+tested in test_source_cards.py. HTML classes: changed word, dropped row, dropped warning, rows out of order, snapshot
+hash mismatch, recheckBy passed, unknown flag, not-carded scope, and a skipped image or media put back into the
+unit's section or the parent section it inherits from (page, register and html_tree rows consistent; valid only where
+html_tree notes it; the same page with a decorative empty-alt image must pass Whole).
 The fixture pages are few, so the HTML classes reuse their passing units with different seeded defects; the base
 units per class are reported. The HTML part needs lxml (tools/.venv-docling); a run without it fails.
 
@@ -35,6 +39,7 @@ from collections import Counter
 import contextlib
 import copy
 import hashlib
+from html import unescape
 import io
 import json
 from pathlib import Path
@@ -992,13 +997,25 @@ SOURCE_URL = re.compile(rb"Source: (https://\S+)")
 SCOPE = "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded."
 
 
+# Images and embedded media, removed from the lab's copy of each fixture page (byte-level deletions, nothing else
+# changed) so its sections pass Whole; the media plant puts one back. The unchanged pages are tested too.
+MEDIA_ELEMENT = re.compile(rb"(?is)<(iframe|video|audio|object|canvas)\b.*?</\1\s*>|<(?:img|embed)\b[^>]*>")
+
+
+def strip_media(data):
+    return MEDIA_ELEMENT.sub(b"", data)
+
+
 class HtmlFixture:
-    """One saved publisher page and its fixture register entry (lay audience, rights in the card builder's shape)."""
+    """One saved publisher page and its fixture register entry (lay audience, rights in the card builder's shape).
+    `original` is the page as html_tree's fixture holds it; `data`, the lab's copy, has its images and embedded media
+    removed."""
 
     def __init__(self, name, title, publisher, areas):
         self.stem = Path(name).stem
         self.phone = name                    # html_tree's rows name the document by the register's file name
-        self.data = (HTML_FIXTURES / name).read_bytes()
+        self.original = (HTML_FIXTURES / name).read_bytes()
+        self.data = strip_media(self.original)
         self.sha256 = hashlib.sha256(self.data).hexdigest()
         self.url = SOURCE_URL.search(self.data[:2000]).group(1).decode("ascii")
         self.entry = {
@@ -1041,6 +1058,7 @@ class HtmlLab:
         self.scratch = self.root / "scratch"
         self.scratch.mkdir(exist_ok=True)
         self._clean = {}
+        self._pages = 0
         self.twin_failures = []
 
     def build(self):
@@ -1061,10 +1079,90 @@ class HtmlLab:
             self._clean[fixture.phone] = self.context(fixture)
         return self._clean[fixture.phone]
 
+    def page_context(self, fixture, data):
+        """A Doc for a changed page that is consistent end to end, as if the publisher's page were this one: the
+        register entry names its SHA-256 and html_tree builds its rows and report. None if html_tree rejects it."""
+        self._pages += 1
+        folder = self.scratch / f"page-{self._pages}"
+        (folder / "files").mkdir(parents=True)
+        (folder / "files" / fixture.phone).write_bytes(data)
+        entry = dict(fixture.entry, sha256=hashlib.sha256(data).hexdigest())
+        register = folder / "register.json"
+        register.write_text(json.dumps({"schemaVersion": 1, "entries": [entry]}), encoding="utf-8")
+        with contextlib.redirect_stdout(io.StringIO()):
+            report = self.tree.build(register, folder / "rows", folder / "files")
+        if report["passed"] != 1:
+            return None
+        return sc.HtmlInputs(register, folder / "rows", folder / "files", date=sc.build_date(DATE)).open(entry)
+
     def close(self):
         for doc in self._clean.values():
             doc.close()
         self._clean.clear()
+
+
+HEADING = re.compile(r"(?is)<h([1-6])\b[^>]*>(.*?)</h\1\s*>")
+
+
+def after_heading(data, heading, snippet):
+    """The page with `snippet` inserted right after the heading element whose text is `heading`, or None."""
+    text = data.decode("utf-8", "surrogateescape")
+    hits = [m for m in HEADING.finditer(text)
+            if " ".join(unescape(re.sub(r"<[^>]+>", "", m.group(2))).split()) == " ".join(heading.split())]
+    if len(hits) != 1:
+        return None
+    at = hits[0].end()
+    return (text[:at] + snippet + text[at:]).encode("utf-8", "surrogateescape")
+
+
+MEDIA = {
+    "image with alt text": '<img src="/planted/diagram.png" alt="Diagram of the steps">',
+    "image without alt": '<img src="/planted/diagram.png">',
+    "embedded video (iframe)": '<iframe src="https://www.youtube.com/embed/planted" title="How to do it"></iframe>',
+    "video element": '<video src="/planted/steps.mp4" controls></video>',
+    "canvas": "<canvas width=\"300\" height=\"200\"></canvas>",
+    "image in the parent section": '<img src="/planted/diagram.png" alt="Diagram of the steps">',
+}
+DECORATIVE = '<img src="/planted/photo.jpg" alt="">'
+
+
+def plant_media(rng, lab, fixture, unit, variant):
+    """Put an image or embedded media into the publisher's page, in the unit's own section or (last variant) in the
+    parent section it inherits a row from; the page, register entry and html_tree rows stay consistent. The same
+    page with a decorative image (empty alt, no note) instead must pass Whole: the twin."""
+    path = unit["path"]
+    if variant == "image in the parent section":
+        parents = {tuple(item["path"]) for item in unit["inherited"] if len(item["path"]) < len(path)}
+        if not parents:
+            return None
+        section = list(max(parents, key=len))
+    else:
+        section = path
+    planted = after_heading(fixture.data, section[-1], MEDIA[variant])
+    twin = after_heading(fixture.data, section[-1], DECORATIVE)
+    if planted is None or twin is None:
+        return None
+    twin_doc = lab.page_context(fixture, twin)
+    if twin_doc is None:
+        return None
+    try:
+        twin_unit = rebuild(twin_doc, path, [])
+        if twin_unit is None or "Whole" in sc.check_unit(twin_unit, twin_doc):
+            lab.twin_failures.append({"class": "media", "unit": unit["id"], "doc": fixture.phone, "variant": variant})
+            return None
+    finally:
+        twin_doc.close()
+    doc = lab.page_context(fixture, planted)
+    if doc is None:
+        return None
+    # Valid only if the media landed in the main content html_tree reads, in the section meant (e.g. an image after
+    # a page title that sits above the content block is not in the page's content at all).
+    result, _ = doc.html.fresh(doc.entry)
+    if not any(note.get("path") == list(section) and sc.MEDIA_NOTE.match(note.get("note", ""))
+               for note in result.get("notes") or []):
+        doc.close()
+        return None
+    return rebuild(doc, path, []), doc, variant
 
 
 def plant_dropped_any_warning(rng, lab, fixture, unit):
@@ -1121,6 +1219,7 @@ HTML_CLASSES = [
     ("HTML: recheckBy passed", "Current", plant_recheck, list(RECHECK)),
     ("HTML: unknown register flag", ("Current", "Rights"), plant_flag, FLAGS),
     ("HTML: not-carded scope", ("Current", "Rights"), plant_scope, SCOPES),
+    ("HTML: skipped image or media", "Whole", plant_media, list(MEDIA)),
 ]
 
 

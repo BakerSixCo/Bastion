@@ -671,6 +671,42 @@ class HtmlTests(unittest.TestCase):
             self.assertIn("Parse check", failed)
             self.assertIn("Verbatim", failed)
 
+    def test_a_section_with_a_graphic_or_media_is_not_whole(self):
+        fixture = self.lab.fixtures["cdc-heat-health-about.html"]
+        doc = self.lab.clean(fixture)
+        unit = sc.build_unit(doc, doc.runs[1])
+        self.assertEqual(sc.check_unit(unit, doc), {})
+        for snippet, fails in ((plants.MEDIA["image with alt text"], True), (plants.MEDIA["image without alt"], True),
+                               (plants.MEDIA["embedded video (iframe)"], True), (plants.MEDIA["canvas"], True),
+                               (plants.DECORATIVE, False)):
+            page = plants.after_heading(fixture.data, unit["path"][-1], snippet)
+            changed = self.lab.page_context(fixture, page)
+            try:
+                failed = sc.check_unit(plants.rebuild(changed, unit["path"], []), changed)
+                self.assertEqual(set(failed), {"Whole"} if fails else set(), snippet)
+                if fails:
+                    self.assertIn("relies on a graphic or media", failed["Whole"][0])
+            finally:
+                changed.close()
+
+    def test_the_publishers_own_pages_keep_their_graphics_off_the_card_list(self):
+        # The lab's copies have their images removed; the pages as saved have an infographic in this section.
+        fixture = self.lab.fixtures["cdc-heat-health-about.html"]
+        doc = self.lab.page_context(fixture, fixture.original)
+        try:
+            failed = [sc.check_unit(sc.build_unit(doc, run), doc).get("Whole", []) for run in doc.runs]
+            self.assertTrue(any("Heat Action Plan Infographic" in reason for reasons in failed for reason in reasons))
+        finally:
+            doc.close()
+
+    def test_the_media_check_fails_closed_without_html_tree(self):
+        fixture = self.fixtures[0]
+        with tempfile.TemporaryDirectory() as temporary:
+            inputs = self.inputs(self.lab.rows, Path(temporary) / "absent" / "html_tree.py")
+            failed = self.gates(fixture, inputs=inputs)
+            self.assertTrue(any("cannot tell whether the section relies on a graphic" in reason
+                                for reason in failed["Whole"]))
+
     def test_entries_without_rows_or_not_html_are_input_failures(self):
         fixture = self.fixtures[0]
         with self.assertRaisesRegex(ValueError, "no rows"):

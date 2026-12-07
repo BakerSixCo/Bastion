@@ -19,7 +19,8 @@ with its reason:
                   html_tree's two-parser check passes for that exact SHA-256, in its report and when run again here,
                   and gives the same rows. A document that fails is listed for page-only display and gives no cards
     Whole         no row of the section missing, extra or out of order; tables and lists complete; the inherited
-                  context and footnotes present
+                  context and footnotes present. HTML: no image or embedded media that html_tree skipped in the
+                  section or in a section the unit inherits rows from (the card cannot show it)
     Stands alone  no cross-reference whose target is outside the unit (patterns are data:
                   source-card-patterns.json)
     Current       PDF: overlap label current or only-source. HTML (no overlap map): the register's recheckBy is later
@@ -92,6 +93,10 @@ ALLOWED_FLAGS = frozenset()
 NOT_TEXT = frozenset({"image", "figure", "photo", "photograph", "logo", "illustration", "drawing", "map", "chart",
                       "video", "audio", "embed", "media", "link"})
 CARD_FILE = re.compile(r"[0-9a-f]{24}\.json\Z")
+# html_tree's notes for what it skipped in the main content: "image skipped" (an <img> with alt text or with no alt
+# attribute; an empty alt marks a decorative image and gets no note) and "embedded iframe|video|audio|object|embed|
+# canvas skipped". A section with one may carry its steps in the graphic (e.g. tourniquet steps drawn, not written).
+MEDIA_NOTE = re.compile(r"(?:image|embedded \w+) skipped\Z")
 # Running heads and feet: the bands tools/library/headings.py also leaves out (top 7.5%, bottom 8.5% of the page).
 TOP_BAND, BOTTOM_BAND = 0.075, 0.085
 TOLERANCE = 0.5      # pt: a character belongs to a box when its centre is inside the box, within this margin
@@ -436,6 +441,32 @@ class HtmlSource:
     def __init__(self, tree, register_dir, files_dir, report, error=None):
         self.tree, self.register_dir, self.files_dir, self.report, self.error = (
             tree, Path(register_dir), Path(files_dir), report, error)
+        self._fresh = None
+
+    def fresh(self, entry):
+        """html_tree run again on the snapshot now (once per document): (result, rows), or raises."""
+        if self._fresh is None:
+            try:
+                self._fresh = ("ok", self.tree.page(entry, self.register_dir, self.files_dir))
+            except Exception as error:      # kept, so every gate that asks sees the same failure
+                self._fresh = ("error", error)
+        kind, value = self._fresh
+        if kind == "error":
+            raise value
+        return value
+
+
+def media_notes(doc, path):
+    """html_tree's notes for images, video, audio, iframes, objects, embeds or canvases it skipped in the section at
+    this heading path (a fresh run on the snapshot). Raises when html_tree cannot say."""
+    source = doc.html
+    if source is None or source.tree is None:
+        raise ValueError(f"html_tree is not available: {source.error if source else 'no HTML context'}")
+    result, _ = source.fresh(doc.entry)
+    if result.get("status") != "passed":
+        raise ValueError(f"html_tree did not pass the snapshot: {result.get('reason')}")
+    return [note for note in result.get("notes") or [] if note.get("path") == list(path) and MEDIA_NOTE.match(
+        str(note.get("note") or ""))]
 
 
 class Doc:
@@ -530,7 +561,7 @@ def html_parse_document(doc):
     elif report.get("status") != "passed" or report.get("differences"):
         problems.append(f"html_tree's report says {report.get('status')!r}: {report.get('reason') or 'differences'}")
     try:
-        result, rows = source.tree.page(doc.entry, source.register_dir, source.files_dir)
+        result, rows = source.fresh(doc.entry)
     except Exception as error:          # an extraction that cannot finish fails this page (fail closed)
         return problems + [f"html_tree failed on the snapshot: {type(error).__name__}: {error}"]
     if result.get("status") != "passed" or not rows:
@@ -800,6 +831,28 @@ def gate_whole(unit, doc):
         problems.append("an inherited row is not a parent- or chapter-level caution or a footnote of this unit")
     if not left_out and sorted(got) == sorted(want) and got != want:
         problems.append("inherited rows out of reading order")
+    if doc.format == "html":
+        problems += media_problems(unit, doc)
+    return problems
+
+
+def media_problems(unit, doc):
+    """A section whose own rows or inherited rows sit beside a graphic or media html_tree skipped: the card cannot
+    show it, and the text may only make sense with it. Fails closed when html_tree cannot say."""
+    paths = [tuple(unit.get("path") or [])]
+    paths += [tuple(item.get("path") or []) for item in unit.get("inherited") or []]
+    problems = []
+    for path in dict.fromkeys(paths):
+        try:
+            notes = media_notes(doc, path)
+        except Exception as error:
+            return [f"cannot tell whether the section relies on a graphic or media: {error}"]
+        for note in notes:
+            what = note["note"].replace(" skipped", "")
+            label = note.get("alt") or note.get("title") or note.get("label") or note.get("host")
+            where = "this section" if path == paths[0] else f"inherited section {' > '.join(path)!r}"
+            problems.append(f"the section relies on a graphic or media the card cannot show ({what} in {where}"
+                            + (f": {short(label, 60)!r})" if label else ")"))
     return problems
 
 
