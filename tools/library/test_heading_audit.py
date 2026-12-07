@@ -1,7 +1,11 @@
+from pathlib import Path
+import sys
 import unittest
 
-import heading_audit
-import headings
+sys.path.insert(0, str(Path(__file__).resolve().parent))   # python -I does not add the script's folder
+
+import heading_audit  # noqa: E402
+import headings  # noqa: E402
 
 
 class HeadingAuditTests(unittest.TestCase):
@@ -29,13 +33,27 @@ class HeadingAuditTests(unittest.TestCase):
             (["A", "B"], [["B"]], "2b ancestor"),
             (["CHAPTER 4 GRIDS"], [["Chapter 4", "GRIDS"]], "2c spelling"),
             (["Section 4. Heading"], [["Heading"]], "2c spelling"),
-            (["CHAPTER 3 GRIDS"], [["CHAPTER 4 GRIDS"]], "2b ancestor"),
-            (["4-1. Purpose"], [["4-2. Purpose"]], "2b ancestor"),
+            # Both leaves numbered: the numbers must agree for 2b and 2c (lib-headings-4-fix item 1).
+            (["CHAPTER 3 GRIDS"], [["CHAPTER 4 GRIDS"]], "2d heading"),
+            (["4-1. Purpose"], [["4-2. Purpose"]], "2d heading"),
+            (["A", "4-1. Purpose"], [["B", "4-1. Purpose"]], "2b ancestor"),
+            (["A", "4-1. Purpose"], [["B", "4-2. Purpose"]], "2d heading"),
+            (["Purpose"], [["4-2. Purpose"]], "2c spelling"),
+            (["Section 4. Heading"], [["4. Heading"]], "2c spelling"),
+            (["Section 4. Heading"], [["5. Heading"]], "2d heading"),
+            (["Mild cases"], [["Civil cases"]], "2d heading"),
             (["A"], [["B"], ["A"]], "2d ambiguous paths"),
         ]
         for wanted, output, expected in cases:
             with self.subTest(wanted=wanted, output=output):
                 self.assertEqual(heading_audit.classify(wanted, output), expected)
+
+    def test_leaf_numbers(self):
+        self.assertEqual(heading_audit.leaf_number("4–1. Purpose"), "4-1")
+        self.assertEqual(heading_audit.leaf_number("CHAPTER 4 GRIDS"), "4")
+        self.assertEqual(heading_audit.leaf_number("IV. Scope"), "iv")
+        self.assertIsNone(heading_audit.leaf_number("Mild hypothermia"))
+        self.assertIsNone(heading_audit.leaf_number("Purpose"))
 
 
 class HeadingSelectionTests(unittest.TestCase):

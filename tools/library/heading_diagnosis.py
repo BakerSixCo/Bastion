@@ -4,9 +4,12 @@ import argparse
 import json
 from pathlib import Path
 import runpy
+import sys
 
-import heading_audit as audit
-import headings
+sys.path.insert(0, str(Path(__file__).resolve().parent))   # python -I does not add the script's folder
+
+import heading_audit as audit  # noqa: E402
+import headings  # noqa: E402
 
 
 def diagnose(pages, rows, kit, cache, body_only=True):
@@ -31,13 +34,13 @@ def diagnose(pages, rows, kit, cache, body_only=True):
             continue
         for entry in entries:
             gold = entry["gold"]
-            leaf = audit.spelling(gold[-1]) if gold else ""
+            leaf = gold[-1] if gold else ""
             page = entry["page"]
             model, outline = source_by_doc[entry["doc"]]
             model_hits = [(n, mark.text) for n, marks in model.items() if n <= page
-                          for mark in marks if leaf and audit.spelling(mark.text) == leaf]
+                          for mark in marks if leaf and audit.same_leaf(mark.text, leaf)]
             outline_hits = [(n, path[-1]) for n, marks in outline.items() if 0 < n <= page
-                            for path, _ in marks if leaf and audit.spelling(path[-1]) == leaf]
+                            for path, _ in marks if leaf and audit.same_leaf(path[-1], leaf)]
             kind = "selection" if model_hits or outline_hits else "detection"
             result[kind].append({**entry, "docling": model_hits, "outline": outline_hits})
     return dict(result)

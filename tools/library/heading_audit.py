@@ -10,9 +10,12 @@ from pathlib import Path
 import re
 import runpy
 import subprocess
+import sys
 
-import headings
-import score_parse as scoring
+sys.path.insert(0, str(Path(__file__).resolve().parent))   # python -I does not add the script's folder
+
+import headings  # noqa: E402
+import score_parse as scoring  # noqa: E402
 
 
 def frozen_pages(partition):
@@ -97,11 +100,29 @@ def build_sections(pages, kit, docling, split_headings=False):
     return output
 
 
+# A leading publisher number: "Chapter 4", "4-1.", "2.3", "IV." (a bare Roman numeral needs its "." or ")", so that
+# words such as "Mild" or "Civil" are not read as numbers).
+LEAF_NUMBER = re.compile(r"^(?:(?:chapter|section|appendix|part)\s+(\d+(?:[.\-‐‑‒–—]\d+)*|[ivxlcdm]+)[.):]?"
+                         r"|(\d+(?:[.\-‐‑‒–—]\d+)*)[.)]?|([ivxlcdm]+)[.)])\s+", re.I)
+
+
 def spelling(heading):
     # Used only to describe misses. The published scorer still grades the real path.
-    text = re.sub(r"^(?:(?:chapter|section|appendix|part)\s+)?(?:\d+(?:[.-]\d+)*|[ivxlcdm]+)[.)]?\s+",
-                  "", heading, flags=re.I)
-    return "".join(scoring.tokens(text))
+    return "".join(scoring.tokens(LEAF_NUMBER.sub("", heading)))
+
+
+def leaf_number(heading):
+    """The publisher's number at the start of a heading ("4-1", "4", "iv"), or None."""
+    match = LEAF_NUMBER.match(heading)
+    if not match:
+        return None
+    return re.sub(r"[‐‑‒–—]", "-", next(group for group in match.groups() if group).casefold())
+
+
+def same_leaf(left, right):
+    """Same title wording; when both carry a number, the same number ("4-1. Purpose" is not "4-2. Purpose")."""
+    numbers = leaf_number(left), leaf_number(right)
+    return spelling(left) == spelling(right) and (None in numbers or numbers[0] == numbers[1])
 
 
 def classify(wanted, candidates):
@@ -115,20 +136,14 @@ def classify(wanted, candidates):
         return "2d ambiguous paths"
     observed = next(iter(paths))
     same_words = scoring.tokens(" ".join(expected)) == scoring.tokens(" ".join(observed))
-    same_titles = (
-        len(expected) == len(observed)
-        and all(spelling(left) == spelling(right)
-                and (left == right or spelling(left) == "".join(scoring.tokens(left))
-                     or spelling(right) == "".join(scoring.tokens(right)))
-                for left, right in zip(expected, observed))
-    )
+    same_titles = len(expected) == len(observed) and all(map(same_leaf, expected, observed))
     if same_words or same_titles:
         return "2c spelling"
     if len(expected) != len(observed):
         shorter, longer = sorted((expected, observed), key=len)
         if shorter == longer[:len(shorter)]:
             return "2a depth"
-    if expected and observed and spelling(expected[-1]) == spelling(observed[-1]):
+    if expected and observed and same_leaf(expected[-1], observed[-1]):
         return "2b ancestor"
     return "2d heading"
 
