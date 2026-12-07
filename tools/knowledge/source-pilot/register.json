@@ -3203,6 +3203,948 @@
         "tool": "curl",
         "status": 200
       }
+    },
+    {
+      "id": "cdc-radiation-faq",
+      "file": "8e92340df53941f3aa6619a20627ec2d5d4c9a4ace2d334521cf0fc5d2e8067c.html",
+      "title": "Frequently Asked Questions about Radiation Emergencies (CDC)",
+      "publisher": "Centers for Disease Control and Prevention",
+      "edition": "2024-04-12",
+      "sha256": "8e92340df53941f3aa6619a20627ec2d5d4c9a4ace2d334521cf0fc5d2e8067c",
+      "origin": "url",
+      "url": "https://www.cdc.gov/radiation-emergencies/faq/index.html",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html",
+      "charset": null,
+      "audience": "lay",
+      "audienceStated": "CDC's 'For Everyone' audience label (topic navigation; the other groups are 'Health Care Providers' and 'Public Health')",
+      "audienceEvidence": {
+        "quote": "For Everyone About Radiation Emergencies Signs and Symptoms Contamination versus Exposure Prevention Preparing for a Radiation Emergency What to Do in Radiation Emergencies Treatment",
+        "kind": "label",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "radiation-protection",
+          "class": 1
+        },
+        {
+          "area": "emergency-preparedness",
+          "class": 2
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so.",
+        "attribution": "CDC's conditions (policy): credit CDC (e.g. \"Source: CDC\"); show a disclaimer that the use implies no endorsement by CDC, HHS or the U.S. Government; do not change the substantive content; state that the material is available free on the CDC website.",
+        "thirdParty": [
+          {
+            "kind": "image",
+            "path": "graphic 'Radiation FAQs' (no credit printed; CDC says images other than its Public Health Image Library may be licensed stock)"
+          }
+        ]
+      },
+      "rightsPolicy": "cdc-agency-materials",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
+      "retrieved": "2026-12-07T16:05:02Z",
+      "lastReviewed": {
+        "text": "April 12, 2024",
+        "date": "2024-04-12",
+        "kind": "updated",
+        "note": "unlabeled title-bar date; equals cdc:last_updated (cdc:last_reviewed is April 19, 2022)"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Nuclear attack warning or detonation: first actions (get inside, stay inside, stay tuned)",
+        "Fallout shelter basics: where to shelter from radioactive fallout, and what shields you",
+        "Potassium iodide (KI) in a radiation emergency: who, when, how much, and what it does not do"
+      ],
+      "partial": {
+        "Nuclear attack warning or detonation: first actions (get inside, stay inside, stay tuned)": "FAQ answers on getting inside, staying inside and staying tuned; no step list",
+        "Fallout shelter basics: where to shelter from radioactive fallout, and what shields you": "FAQ answers on sheltering in place and what to do in a car; no shielding guidance",
+        "Potassium iodide (KI) in a radiation emergency: who, when, how much, and what it does not do": "one FAQ answer on whether to take KI; no dose or timing"
+      },
+      "faq": {
+        "items": 40,
+        "onTopic": 34,
+        "method": "code count of distinct publisher question items in html_tree rows (heading ending '?', 'Q:' line, or a bold/dt/heading question at the start of a list item); onTopic = keyword match, crude"
+      },
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      }
+    },
+    {
+      "id": "cdc-dirty-bombs-faq",
+      "file": "689a4b84e7b696e735215667c8c1849e839cf040ac1d6f97c58fc2eeb71d2842.html",
+      "title": "Dirty Bombs: Frequently Asked Questions (CDC)",
+      "publisher": "Centers for Disease Control and Prevention",
+      "edition": "2024-04-10",
+      "sha256": "689a4b84e7b696e735215667c8c1849e839cf040ac1d6f97c58fc2eeb71d2842",
+      "origin": "url",
+      "url": "https://www.cdc.gov/radiation-emergencies/about/dirty-bombs-faq.html",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html",
+      "charset": null,
+      "audience": "lay",
+      "audienceStated": "CDC's 'For Everyone' audience label (topic navigation; the other groups are 'Health Care Providers' and 'Public Health')",
+      "audienceEvidence": {
+        "quote": "For Everyone About Radiation Emergencies Signs and Symptoms Contamination versus Exposure Prevention Preparing for a Radiation Emergency What to Do in Radiation Emergencies Treatment",
+        "kind": "label",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "radiation-protection",
+          "class": 1
+        },
+        {
+          "area": "emergency-preparedness",
+          "class": 2
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so.",
+        "attribution": "CDC's conditions (policy): credit CDC (e.g. \"Source: CDC\"); show a disclaimer that the use implies no endorsement by CDC, HHS or the U.S. Government; do not change the substantive content; state that the material is available free on the CDC website.",
+        "thirdParty": [
+          {
+            "kind": "image",
+            "path": "illustration of a dirty bomb explosion (no credit printed; CDC says images other than its Public Health Image Library may be licensed stock)"
+          }
+        ]
+      },
+      "rightsPolicy": "cdc-agency-materials",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
+      "retrieved": "2026-12-07T16:08:19Z",
+      "lastReviewed": {
+        "text": "April 10, 2024",
+        "date": "2024-04-10",
+        "kind": "reviewed",
+        "note": "unlabeled title-bar date; equals cdc:last_reviewed (cdc:last_updated is December 20, 2023)"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Fallout shelter basics: where to shelter from radioactive fallout, and what shields you",
+        "Potassium iodide (KI) in a radiation emergency: who, when, how much, and what it does not do"
+      ],
+      "partial": {
+        "Fallout shelter basics: where to shelter from radioactive fallout, and what shields you": "dirty-bomb FAQ: get inside and stay inside; no shelter guidance",
+        "Potassium iodide (KI) in a radiation emergency: who, when, how much, and what it does not do": "says KI protects the thyroid only; no dose or timing"
+      },
+      "faq": {
+        "items": 6,
+        "onTopic": 4,
+        "method": "code count of distinct publisher question items in html_tree rows (heading ending '?', 'Q:' line, or a bold/dt/heading question at the start of a list item); onTopic = keyword match, crude"
+      },
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      }
+    },
+    {
+      "id": "cdc-nuclear-blast-faq",
+      "file": "6a4a27f2c012de3aeee1bffb1dac14d07f0922ffbf412e1baf56250c4b344c7c.html",
+      "title": "Nuclear Blasts: Frequently Asked Questions (CDC)",
+      "publisher": "Centers for Disease Control and Prevention",
+      "edition": "2024-04-10",
+      "sha256": "6a4a27f2c012de3aeee1bffb1dac14d07f0922ffbf412e1baf56250c4b344c7c",
+      "origin": "url",
+      "url": "https://www.cdc.gov/radiation-emergencies/about/nuclear-blast-faq.html",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html",
+      "charset": null,
+      "audience": "lay",
+      "audienceStated": "CDC's 'For Everyone' audience label (topic navigation; the other groups are 'Health Care Providers' and 'Public Health')",
+      "audienceEvidence": {
+        "quote": "For Everyone About Radiation Emergencies Signs and Symptoms Contamination versus Exposure Prevention Preparing for a Radiation Emergency What to Do in Radiation Emergencies Treatment",
+        "kind": "label",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "radiation-protection",
+          "class": 1
+        },
+        {
+          "area": "emergency-preparedness",
+          "class": 2
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so.",
+        "attribution": "CDC's conditions (policy): credit CDC (e.g. \"Source: CDC\"); show a disclaimer that the use implies no endorsement by CDC, HHS or the U.S. Government; do not change the substantive content; state that the material is available free on the CDC website.",
+        "thirdParty": [
+          {
+            "kind": "image",
+            "path": "graphic of fallout reaching people, livestock and agriculture (no credit printed; CDC says images other than its Public Health Image Library may be licensed stock)"
+          }
+        ]
+      },
+      "rightsPolicy": "cdc-agency-materials",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
+      "retrieved": "2026-12-07T16:08:21Z",
+      "lastReviewed": {
+        "text": "April 10, 2024",
+        "date": "2024-04-10",
+        "kind": "reviewed",
+        "note": "unlabeled title-bar date; equals cdc:last_reviewed (cdc:last_updated is December 22, 2023)"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Nuclear attack warning or detonation: first actions (get inside, stay inside, stay tuned)",
+        "Fallout shelter basics: where to shelter from radioactive fallout, and what shields you",
+        "Potassium iodide (KI) in a radiation emergency: who, when, how much, and what it does not do"
+      ],
+      "partial": {
+        "Nuclear attack warning or detonation: first actions (get inside, stay inside, stay tuned)": "short FAQ; protective steps only; no detail on timing",
+        "Fallout shelter basics: where to shelter from radioactive fallout, and what shields you": "short FAQ; no shelter guidance",
+        "Potassium iodide (KI) in a radiation emergency: who, when, how much, and what it does not do": "one FAQ answer on whether to take KI after a blast; no dose"
+      },
+      "faq": {
+        "items": 4,
+        "onTopic": 4,
+        "method": "code count of distinct publisher question items in html_tree rows (heading ending '?', 'Q:' line, or a bold/dt/heading question at the start of a list item); onTopic = keyword match, crude"
+      },
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      }
+    },
+    {
+      "id": "nws-rip-current-faqs",
+      "file": "8f36adce552ef4693a0a718701ee670fa797edb8382d37fbd77e1ffc566d42e4.html",
+      "title": "Rip Current Questions and Answers (NWS)",
+      "publisher": "National Oceanic and Atmospheric Administration",
+      "edition": null,
+      "sha256": "8f36adce552ef4693a0a718701ee670fa797edb8382d37fbd77e1ffc566d42e4",
+      "origin": "url",
+      "url": "https://www.weather.gov/safety/ripcurrent-faqs",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html; charset=UTF-8",
+      "charset": "UTF-8",
+      "audience": "lay",
+      "audienceStated": "The public (page: a clear rip current safety message to the public)",
+      "audienceEvidence": {
+        "quote": "to provide a clear rip current safety message to the public.",
+        "kind": "page",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "drowning",
+          "class": 1
+        },
+        {
+          "area": "weather",
+          "class": 2
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so.",
+        "attribution": "NWS terms (policy): do not claim it as your own, do not imply NOAA/NWS endorsement, and do not present modified content as official government material. Credit the National Weather Service.",
+        "thirdParty": []
+      },
+      "rightsPolicy": "nws-disclaimer",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
+      "retrieved": "2026-12-07T16:06:46Z",
+      "lastReviewed": null,
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Drowning: rescue and first care"
+      ],
+      "partial": {
+        "Drowning: rescue and first care": "rip currents only: what to do if caught and how to help; no in-water rescue or first care"
+      },
+      "faq": {
+        "items": 23,
+        "onTopic": 19,
+        "method": "code count of distinct publisher question items in html_tree rows (heading ending '?', 'Q:' line, or a bold/dt/heading question at the start of a list item); onTopic = keyword match, crude"
+      },
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      }
+    },
+    {
+      "id": "nws-cold-faqs",
+      "file": "27fb3f51d6ade2a374514965b79c1a8c5b7c4f87b7c391420224517e6d4737d2.html",
+      "title": "Wind Chill Questions (NWS)",
+      "publisher": "National Oceanic and Atmospheric Administration",
+      "edition": null,
+      "sha256": "27fb3f51d6ade2a374514965b79c1a8c5b7c4f87b7c391420224517e6d4737d2",
+      "origin": "url",
+      "url": "https://www.weather.gov/safety/cold-faqs",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html; charset=UTF-8",
+      "charset": "UTF-8",
+      "audience": "lay",
+      "audienceStated": "The public (page addresses 'you')",
+      "audienceEvidence": {
+        "quote": "Wear a hat because much of your body heat can be lost from your head.",
+        "kind": "page",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "cold-injury",
+          "class": 1
+        },
+        {
+          "area": "weather",
+          "class": 2
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so.",
+        "attribution": "NWS terms (policy): do not claim it as your own, do not imply NOAA/NWS endorsement, and do not present modified content as official government material. Credit the National Weather Service.",
+        "thirdParty": []
+      },
+      "rightsPolicy": "nws-disclaimer",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
+      "retrieved": "2026-12-07T16:10:26Z",
+      "lastReviewed": null,
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Hypothermia: signs to look for",
+        "Hypothermia: what to do",
+        "Frostbite: what to do and what not to do"
+      ],
+      "partial": {
+        "Hypothermia: signs to look for": "warning signs listed in one FAQ answer; no stages",
+        "Hypothermia: what to do": "get help, warm the core first; no full steps",
+        "Frostbite: what to do and what not to do": "rewarm slowly in warm, not hot, water; no do-not list"
+      },
+      "faq": {
+        "items": 10,
+        "onTopic": 9,
+        "method": "code count of distinct publisher question items in html_tree rows (heading ending '?', 'Q:' line, or a bold/dt/heading question at the start of a list item); onTopic = keyword match, crude"
+      },
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      }
+    },
+    {
+      "id": "nps-grca-hiking-faq",
+      "file": "5bae6588c50024583d0f742944acc4b8b23eab7dd9712de79ffc35daf1938694.html",
+      "title": "Hiking Frequently Asked Questions (Grand Canyon NP)",
+      "publisher": "National Park Service",
+      "edition": "2026-08-06",
+      "sha256": "5bae6588c50024583d0f742944acc4b8b23eab7dd9712de79ffc35daf1938694",
+      "origin": "url",
+      "url": "https://www.nps.gov/grca/planyourvisit/hiking-faq.htm",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html;charset=UTF-8",
+      "charset": "UTF-8",
+      "audience": "lay",
+      "audienceStated": "Hikers",
+      "audienceEvidence": {
+        "quote": "Mental attitude and adequate water and food consumption are absolutely essential to the success of any hike into the Grand Canyon",
+        "kind": "page",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "water-treatment",
+          "class": 1
+        },
+        {
+          "area": "camp-management",
+          "class": 2
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. NPS: material it created is generally public domain unless otherwise indicated.",
+        "attribution": "Credit the National Park Service; items marked as others' work are excluded (policy).",
+        "thirdParty": [
+          {
+            "kind": "audio",
+            "path": "embedded NPS audio recording (credit 'NPS'; never carded)"
+          }
+        ]
+      },
+      "rightsPolicy": "nps-disclaimer",
+      "scope": "Only the question-and-answer items on water, water treatment, emergencies and snakes (see faq.onTopic); the park's other items (fees, hours, services, history) are never carded. Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
+      "retrieved": "2026-11-14T18:56:58Z",
+      "lastReviewed": {
+        "text": "Last updated: August 6, 2026",
+        "date": "2026-08-06",
+        "kind": "updated"
+      },
+      "recheckBy": "2027-11-14",
+      "topics": [
+        "How long to boil water to make it safe to drink",
+        "Snakebite: what to do"
+      ],
+      "partial": {
+        "How long to boil water to make it safe to drink": "names boiling, iodine tablets and filters; no boil time",
+        "Snakebite: what to do": "tells the hiker to signal a ranger and have any bite examined; no first-aid steps"
+      },
+      "faq": {
+        "items": 41,
+        "onTopic": 14,
+        "method": "code count of distinct publisher question items in html_tree rows (heading ending '?', 'Q:' line, or a bold/dt/heading question at the start of a list item); onTopic = keyword match, crude"
+      },
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      }
+    },
+    {
+      "id": "nps-noca-food-storage-requirements",
+      "file": "425390c52ae9bb9f1a46b9fc4c0aa7874b1f47cbcf37134748b4e0cd3cb5114b.html",
+      "title": "Food Storage Requirements (North Cascades NP)",
+      "publisher": "National Park Service",
+      "edition": "2026-04-02",
+      "sha256": "425390c52ae9bb9f1a46b9fc4c0aa7874b1f47cbcf37134748b4e0cd3cb5114b",
+      "origin": "url",
+      "url": "https://www.nps.gov/noca/planyourvisit/food-storage-requirements.htm",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html;charset=UTF-8",
+      "charset": "UTF-8",
+      "audience": "lay",
+      "audienceStated": "Park visitors (campers)",
+      "audienceEvidence": {
+        "quote": "problematic for you and/or the next visitor",
+        "kind": "page",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "wildlife",
+          "class": 1
+        },
+        {
+          "area": "camp-management",
+          "class": 2
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. NPS: material it created is generally public domain unless otherwise indicated.",
+        "attribution": "Credit the National Park Service; items marked as others' work are excluded (policy).",
+        "thirdParty": [
+          {
+            "kind": "image",
+            "path": "photographs credited to 'K. Beckwith' and 'Rosemary Seifried' (not stated to be NPS staff)"
+          },
+          {
+            "kind": "image",
+            "path": "photograph credited 'NPS'"
+          }
+        ]
+      },
+      "rightsPolicy": "nps-disclaimer",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
+      "retrieved": "2026-11-17T14:39:19Z",
+      "lastReviewed": {
+        "text": "Last updated: April 2, 2026",
+        "date": "2026-04-02",
+        "kind": "updated"
+      },
+      "recheckBy": "2027-11-17",
+      "topics": [
+        "Storing food in camp: keeping animals, birds and insects out of it",
+        "Wild and dangerous animals: keep your distance"
+      ],
+      "partial": {
+        "Wild and dangerous animals: keep your distance": "food-attractant and bear-track context only; no encounter guidance"
+      },
+      "faq": {
+        "items": 8,
+        "onTopic": 7,
+        "method": "code count of distinct publisher question items in html_tree rows (heading ending '?', 'Q:' line, or a bold/dt/heading question at the start of a list item); onTopic = keyword match, crude"
+      },
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      }
+    },
+    {
+      "id": "nps-yell-backcountry-safety",
+      "file": "884606cf320e96e85f1317a00f09c2ab65aebfac7cc478952068c0309d8b728a.html",
+      "title": "Backcountry Safety (Yellowstone NP)",
+      "publisher": "National Park Service",
+      "edition": "2025-04-24",
+      "sha256": "884606cf320e96e85f1317a00f09c2ab65aebfac7cc478952068c0309d8b728a",
+      "origin": "url",
+      "url": "https://www.nps.gov/yell/planyourvisit/backcountrysafety.htm",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html;charset=UTF-8",
+      "charset": "UTF-8",
+      "audience": "lay",
+      "audienceStated": "Hikers",
+      "audienceEvidence": {
+        "quote": "Your safety is not guaranteed, but there are several ways you can increase your safety while hiking in Yellowstone.",
+        "kind": "page",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "wildlife",
+          "class": 1
+        },
+        {
+          "area": "camp-management",
+          "class": 2
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. NPS: material it created is generally public domain unless otherwise indicated.",
+        "attribution": "Credit the National Park Service; items marked as others' work are excluded (policy).",
+        "thirdParty": [
+          {
+            "kind": "video",
+            "path": "embedded NPS video (nps.gov/media; never carded)"
+          }
+        ]
+      },
+      "rightsPolicy": "nps-disclaimer",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded. Bear questions are the page's question headings.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
+      "retrieved": "2026-11-16T17:51:52Z",
+      "lastReviewed": {
+        "text": "Last updated: April 24, 2025",
+        "date": "2025-04-24",
+        "kind": "updated"
+      },
+      "recheckBy": "2027-11-16",
+      "topics": [
+        "Wild and dangerous animals: keep your distance",
+        "Storing food in camp: keeping animals, birds and insects out of it"
+      ],
+      "partial": {
+        "Storing food in camp: keeping animals, birds and insects out of it": "what must be hung or stored and how far; park rules, not general method"
+      },
+      "faq": {
+        "items": 4,
+        "onTopic": 4,
+        "method": "code count of distinct publisher question items in html_tree rows (heading ending '?', 'Q:' line, or a bold/dt/heading question at the start of a list item); onTopic = keyword match, crude"
+      },
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      }
+    },
+    {
+      "id": "nps-grsm-faqs",
+      "file": "94ecf61565c23fd4f2c2a715efbc2b07f9b7745d365998c37c664409c2369e4b.html",
+      "title": "Frequently Asked Questions (Great Smoky Mountains NP)",
+      "publisher": "National Park Service",
+      "edition": "2026-09-28",
+      "sha256": "94ecf61565c23fd4f2c2a715efbc2b07f9b7745d365998c37c664409c2369e4b",
+      "origin": "url",
+      "url": "https://www.nps.gov/grsm/faqs.htm",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html;charset=UTF-8",
+      "charset": "UTF-8",
+      "audience": "lay",
+      "audienceStated": "Park visitors",
+      "audienceEvidence": {
+        "quote": "Plan ahead by downloading an offline map (park maps are available on the NPS app) and picking up a paper map from a visitor center.",
+        "kind": "page",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "wildlife",
+          "class": 1
+        },
+        {
+          "area": "camp-management",
+          "class": 2
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. NPS: material it created is generally public domain unless otherwise indicated.",
+        "attribution": "Credit the National Park Service; items marked as others' work are excluded (policy).",
+        "thirdParty": [
+          {
+            "kind": "image",
+            "path": "photograph credited 'NPS'"
+          }
+        ]
+      },
+      "rightsPolicy": "nps-disclaimer",
+      "scope": "Only the question-and-answer items on bears, wildlife and storing food (see faq.onTopic); the park's other items (fees, hours, services, history) are never carded. Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
+      "retrieved": "2026-11-15T04:00:04Z",
+      "lastReviewed": {
+        "text": "Last updated: September 28, 2026",
+        "date": "2026-09-28",
+        "kind": "updated"
+      },
+      "recheckBy": "2027-11-15",
+      "topics": [
+        "Wild and dangerous animals: keep your distance",
+        "Storing food in camp: keeping animals, birds and insects out of it"
+      ],
+      "partial": {
+        "Wild and dangerous animals: keep your distance": "two bear answers; no general encounter guidance",
+        "Storing food in camp: keeping animals, birds and insects out of it": "one answer on storing food from wildlife"
+      },
+      "faq": {
+        "items": 69,
+        "onTopic": 10,
+        "method": "code count of distinct publisher question items in html_tree rows (heading ending '?', 'Q:' line, or a bold/dt/heading question at the start of a list item); onTopic = keyword match, crude"
+      },
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      }
+    },
+    {
+      "id": "nps-deva-faqs",
+      "file": "e5dfc0cd0cad2a8c0fd53cc2d0343395b3071e37ea65c43f813239ee6b84aa49.html",
+      "title": "Frequently Asked Questions (Death Valley NP)",
+      "publisher": "National Park Service",
+      "edition": "2026-08-15",
+      "sha256": "e5dfc0cd0cad2a8c0fd53cc2d0343395b3071e37ea65c43f813239ee6b84aa49",
+      "origin": "url",
+      "url": "https://www.nps.gov/deva/faqs.htm",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html;charset=UTF-8",
+      "charset": "UTF-8",
+      "audience": "lay",
+      "audienceStated": "Park visitors",
+      "audienceEvidence": {
+        "quote": "Always bring plenty of water in your car in case of emergency and drink at least 2 to 4 liters per day, more if you are active in the heat.",
+        "kind": "page",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "wildlife",
+          "class": 1
+        },
+        {
+          "area": "heat-illness",
+          "class": 2
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. NPS: material it created is generally public domain unless otherwise indicated.",
+        "attribution": "Credit the National Park Service; items marked as others' work are excluded (policy).",
+        "thirdParty": []
+      },
+      "rightsPolicy": "nps-disclaimer",
+      "scope": "Only the question-and-answer items on dangerous animals and summer travel (see faq.onTopic); the park's other items (fees, hours, services, history) are never carded. Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
+      "retrieved": "2026-11-22T14:57:02Z",
+      "lastReviewed": {
+        "text": "Last updated: August 15, 2026",
+        "date": "2026-08-15",
+        "kind": "updated"
+      },
+      "recheckBy": "2027-11-22",
+      "topics": [
+        "Wild and dangerous animals: keep your distance"
+      ],
+      "partial": {
+        "Wild and dangerous animals: keep your distance": "one answer naming the animals and 'avoid all contact'; no encounter guidance"
+      },
+      "faq": {
+        "items": 18,
+        "onTopic": 5,
+        "method": "code count of distinct publisher question items in html_tree rows (heading ending '?', 'Q:' line, or a bold/dt/heading question at the start of a list item); onTopic = keyword match, crude"
+      },
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      }
+    },
+    {
+      "id": "nps-jotr-faqs",
+      "file": "2e8f9f73d58908f5eb5862983bda953b58c6b922b03f8af46b44781485598e30.html",
+      "title": "Frequently Asked Questions (Joshua Tree NP)",
+      "publisher": "National Park Service",
+      "edition": "2025-09-17",
+      "sha256": "2e8f9f73d58908f5eb5862983bda953b58c6b922b03f8af46b44781485598e30",
+      "origin": "url",
+      "url": "https://www.nps.gov/jotr/faqs.htm",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html;charset=UTF-8",
+      "charset": "UTF-8",
+      "audience": "lay",
+      "audienceStated": "Park visitors",
+      "audienceEvidence": {
+        "quote": "You are welcome to drive in and out of the park during these hours.",
+        "kind": "page",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "wildlife",
+          "class": 1
+        },
+        {
+          "area": "camp-management",
+          "class": 2
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. NPS: material it created is generally public domain unless otherwise indicated.",
+        "attribution": "Credit the National Park Service; items marked as others' work are excluded (policy).",
+        "thirdParty": []
+      },
+      "rightsPolicy": "nps-disclaimer",
+      "scope": "Only the question-and-answer items on wildlife and food and trash (see faq.onTopic); the park's other items (fees, hours, services, history) are never carded. Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
+      "retrieved": "2026-11-25T14:07:30Z",
+      "lastReviewed": {
+        "text": "Last updated: September 17, 2025",
+        "date": "2025-09-17",
+        "kind": "updated"
+      },
+      "recheckBy": "2027-11-25",
+      "topics": [
+        "Wild and dangerous animals: keep your distance",
+        "Storing food in camp: keeping animals, birds and insects out of it"
+      ],
+      "partial": {
+        "Wild and dangerous animals: keep your distance": "wildlife-viewing answers; little safety guidance",
+        "Storing food in camp: keeping animals, birds and insects out of it": "one answer on food and trash left out"
+      },
+      "faq": {
+        "items": 59,
+        "onTopic": 12,
+        "method": "code count of distinct publisher question items in html_tree rows (heading ending '?', 'Q:' line, or a bold/dt/heading question at the start of a list item); onTopic = keyword match, crude"
+      },
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      }
+    },
+    {
+      "id": "nps-noca-faqs",
+      "file": "16bcd98e81b80df2a856dc26cf0be8c5f7ec5d42935fe8c94cfad08deeb0420d.html",
+      "title": "Frequently Asked Questions (North Cascades NP)",
+      "publisher": "National Park Service",
+      "edition": "2026-11-03",
+      "sha256": "16bcd98e81b80df2a856dc26cf0be8c5f7ec5d42935fe8c94cfad08deeb0420d",
+      "origin": "url",
+      "url": "https://www.nps.gov/noca/faqs.htm",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html;charset=UTF-8",
+      "charset": "UTF-8",
+      "audience": "lay",
+      "audienceStated": "Park visitors",
+      "audienceEvidence": {
+        "quote": "Information about these areas and how to get there can be found on the Places to Go page.",
+        "kind": "page",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "wildlife",
+          "class": 1
+        },
+        {
+          "area": "camp-management",
+          "class": 2
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. NPS: material it created is generally public domain unless otherwise indicated.",
+        "attribution": "Credit the National Park Service; items marked as others' work are excluded (policy).",
+        "thirdParty": []
+      },
+      "rightsPolicy": "nps-disclaimer",
+      "scope": "Only the question-and-answer items on wildlife and food and trash (see faq.onTopic); the park's other items (fees, hours, services, history) are never carded. Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
+      "retrieved": "2026-11-10T14:13:23Z",
+      "lastReviewed": {
+        "text": "Last updated: November 3, 2026",
+        "date": "2026-11-03",
+        "kind": "updated"
+      },
+      "recheckBy": "2027-11-10",
+      "topics": [
+        "Wild and dangerous animals: keep your distance",
+        "Storing food in camp: keeping animals, birds and insects out of it"
+      ],
+      "partial": {
+        "Wild and dangerous animals: keep your distance": "wildlife-viewing answers; little safety guidance",
+        "Storing food in camp: keeping animals, birds and insects out of it": "one answer on food and trash left out"
+      },
+      "faq": {
+        "items": 51,
+        "onTopic": 8,
+        "method": "code count of distinct publisher question items in html_tree rows (heading ending '?', 'Q:' line, or a bold/dt/heading question at the start of a list item); onTopic = keyword match, crude"
+      },
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      }
+    },
+    {
+      "id": "nps-seki-faqs",
+      "file": "8e7efb06803ea440604c3e3414368b21ceaa7878116ee7b24471fec6d64f6ec7.html",
+      "title": "Frequently Asked Questions (Sequoia and Kings Canyon NP)",
+      "publisher": "National Park Service",
+      "edition": "2025-06-03",
+      "sha256": "8e7efb06803ea440604c3e3414368b21ceaa7878116ee7b24471fec6d64f6ec7",
+      "origin": "url",
+      "url": "https://www.nps.gov/seki/faqs.htm",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html;charset=UTF-8",
+      "charset": "UTF-8",
+      "audience": "lay",
+      "audienceStated": "Park visitors",
+      "audienceEvidence": {
+        "quote": "visitors get the best of both worlds!",
+        "kind": "page",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "wildlife",
+          "class": 1
+        },
+        {
+          "area": "camp-management",
+          "class": 2
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. NPS: material it created is generally public domain unless otherwise indicated.",
+        "attribution": "Credit the National Park Service; items marked as others' work are excluded (policy).",
+        "thirdParty": []
+      },
+      "rightsPolicy": "nps-disclaimer",
+      "scope": "Only the question-and-answer items on bears and safety (see faq.onTopic); the park's other items (fees, hours, services, history) are never carded. Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
+      "retrieved": "2026-12-05T05:41:45Z",
+      "lastReviewed": {
+        "text": "Last updated: June 3, 2025",
+        "date": "2025-06-03",
+        "kind": "updated"
+      },
+      "recheckBy": "2027-12-05",
+      "topics": [
+        "Wild and dangerous animals: keep your distance"
+      ],
+      "partial": {
+        "Wild and dangerous animals: keep your distance": "bear and safety-issue answers; no encounter steps"
+      },
+      "faq": {
+        "items": 34,
+        "onTopic": 9,
+        "method": "code count of distinct publisher question items in html_tree rows (heading ending '?', 'Q:' line, or a bold/dt/heading question at the start of a list item); onTopic = keyword match, crude"
+      },
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      }
+    },
+    {
+      "id": "nps-lavo-faqs",
+      "file": "7c4aeeccaa13c2bf3c35042b395d6d6e2cf5ea820ef2a0e092e7c5bdea7c5a4e.html",
+      "title": "Frequently Asked Questions (Lassen Volcanic NP)",
+      "publisher": "National Park Service",
+      "edition": "2026-01-05",
+      "sha256": "7c4aeeccaa13c2bf3c35042b395d6d6e2cf5ea820ef2a0e092e7c5bdea7c5a4e",
+      "origin": "url",
+      "url": "https://www.nps.gov/lavo/faqs.htm",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html;charset=UTF-8",
+      "charset": "UTF-8",
+      "audience": "lay",
+      "audienceStated": "Park visitors",
+      "audienceEvidence": {
+        "quote": "Where can I find information or a ranger when I arrive?",
+        "kind": "page",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "wildlife",
+          "class": 1
+        },
+        {
+          "area": "camp-management",
+          "class": 2
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. NPS: material it created is generally public domain unless otherwise indicated.",
+        "attribution": "Credit the National Park Service; items marked as others' work are excluded (policy).",
+        "thirdParty": []
+      },
+      "rightsPolicy": "nps-disclaimer",
+      "scope": "Only the question-and-answer items on bears and food storage (see faq.onTopic); the park's other items (fees, hours, services, history) are never carded. Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
+      "retrieved": "2026-11-18T18:39:55Z",
+      "lastReviewed": {
+        "text": "Last updated: January 5, 2026",
+        "date": "2026-01-05",
+        "kind": "updated"
+      },
+      "recheckBy": "2027-11-18",
+      "topics": [
+        "Wild and dangerous animals: keep your distance",
+        "Storing food in camp: keeping animals, birds and insects out of it"
+      ],
+      "partial": {
+        "Wild and dangerous animals: keep your distance": "one bear answer; no encounter guidance",
+        "Storing food in camp: keeping animals, birds and insects out of it": "bear-box answers; no methods"
+      },
+      "faq": {
+        "items": 64,
+        "onTopic": 9,
+        "method": "code count of distinct publisher question items in html_tree rows (heading ending '?', 'Q:' line, or a bold/dt/heading question at the start of a list item); onTopic = keyword match, crude"
+      },
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      }
     }
   ]
 }
