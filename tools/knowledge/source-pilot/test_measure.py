@@ -15,17 +15,21 @@ import measure as m  # noqa: E402
 A = {"id": "a", "sha256": "1" * 64, "path": ["Heat illness", "Heat stroke"]}
 B = {"id": "a", "sha256": "1" * 64, "path": ["Heat illness", "Heat stroke", "First aid"]}
 C = {"id": "c", "sha256": "2" * 64, "path": ["Snake bites"]}
+D = {"id": "d", "sha256": "3" * 64, "path": ["Heat and snakes"]}
+TOPICS = {"a": ["Heat stroke"], "c": ["Snakebite"], "d": ["Heat stroke", "Snakebite"]}
 
 
-def positive(qid, question, answer, alternatives=None):
-    item = {"qid": qid, "kind": "heading", "question": question, "answer": answer}
+def positive(qid, question, answer, alternatives=None, group=None, family="heading", topics=("Heat stroke",),
+             heading=False):
+    item = {"qid": qid, "kind": family, "family": family, "group": group or f"answer: {qid}", "question": question,
+            "answer": answer, "topics": list(topics), "evidence": {"headingPath": ["x"]} if heading else {}}
     if alternatives:
         item["alternatives"] = alternatives
     return item
 
 
-def negative(qid, question):
-    return {"qid": qid, "kind": "neg-topic", "question": question}
+def negative(qid, question, family="topic-signs", group=None, kind="neg-topic"):
+    return {"qid": qid, "kind": kind, "family": family, "group": group or f"{kind}: {qid}", "question": question}
 
 
 def fixed(table):
@@ -33,37 +37,62 @@ def fixed(table):
     return lambda question: [m.section_id(s) for s in table.get(question, [])]
 
 
-class Recall(unittest.TestCase):
-    def test_hit_when_the_answer_section_is_in_the_first_k(self):
-        matcher = fixed({"q1": [C, A], "q2": [C, C, C, A]})
-        result = m.menu_recall([positive("1", "q1", [A]), positive("2", "q2", [A])], matcher, k=3)
-        self.assertEqual([r["hit"] for r in result["items"]], [True, False])
-        self.assertEqual((result["hits"], result["n"]), (1, 2))
+def score(item, ranked, k=5):
+    return m.score_positive(item, m.ranked(fixed({item["question"]: ranked}), item["question"], k), TOPICS)
 
-    def test_a_spanning_answer_needs_every_section(self):
+
+class Positives(unittest.TestCase):
+    def test_recall_at_1_and_at_k(self):
+        item = positive("1", "q", [A])
+        self.assertEqual((score(item, [A, C])["hit1"], score(item, [A, C])["hitK"]), (True, True))
+        self.assertEqual((score(item, [C, A])["hit1"], score(item, [C, A])["hitK"]), (False, True))
+        self.assertFalse(score(item, [C, C, C, C, C, A])["hitK"])          # sixth is beyond the limit
+
+    def test_a_spanning_answer_needs_every_section_for_recall_at_k(self):
         item = positive("1", "q", [A, B])
-        self.assertFalse(m.menu_recall([item], fixed({"q": [A, C]}))["items"][0]["hit"])
-        self.assertTrue(m.menu_recall([item], fixed({"q": [B, C, A]}))["items"][0]["hit"])
+        self.assertFalse(score(item, [A, C])["hitK"])
+        self.assertTrue(score(item, [B, C, A])["hitK"])
+        self.assertTrue(score(item, [B, C, A])["hit1"])                     # a section of the answer is first
 
     def test_an_alternative_page_answer_counts(self):
         item = positive("1", "q", [A], alternatives=[[C]])
-        self.assertTrue(m.menu_recall([item], fixed({"q": [C]}))["items"][0]["hit"])
+        self.assertTrue(score(item, [C])["hitK"])
 
     def test_candidates_from_json_lists_compare_equal(self):
         item = positive("1", "q", [A])
-        matcher = lambda q: [[A["id"], A["sha256"], list(A["path"])]]
-        self.assertTrue(m.menu_recall([item], matcher)["items"][0]["hit"])
+        listed = m.ranked(lambda q: [[A["id"], A["sha256"], list(A["path"])]], "q", 5)
+        self.assertTrue(m.score_positive(item, listed, TOPICS)["hit1"])
+
+    def test_inapplicable_is_a_page_whose_topics_miss_the_items_topics(self):
+        item = positive("1", "q", [A], topics=["Heat stroke"])
+        row = score(item, [D, C, A])
+        self.assertEqual(row["inapplicable"], 1)                             # C (snakebite only); D shares a topic
+        self.assertTrue(row["wrongAboveRight"])                             # C is above A
+        self.assertFalse(score(item, [A, C])["wrongAboveRight"])            # C is below the right one
+        self.assertTrue(score(item, [D, C])["wrongAboveRight"])             # no right one listed: any counts
+        self.assertFalse(score(item, [])["wrongAboveRight"])
 
 
-class FalseMatch(unittest.TestCase):
+class Negatives(unittest.TestCase):
     def test_any_candidate_is_a_false_match(self):
-        matcher = fixed({"n1": [C], "n2": []})
-        result = m.false_match([negative("1", "n1"), negative("2", "n2")], matcher, k=5)
-        self.assertEqual([r["falseMatch"] for r in result["items"]], [True, False])
-        self.assertEqual(result["falseMatches"], 1)
+        listed = m.ranked(fixed({"n1": [C]}), "n1", 5)
+        self.assertTrue(m.score_negative(negative("1", "n1"), listed)["falseMatch"])
+        self.assertFalse(m.score_negative(negative("2", "n2"), m.ranked(fixed({}), "n2", 5))["falseMatch"])
 
     def test_k_zero_lists_nothing(self):
-        self.assertEqual(m.false_match([negative("1", "n1")], fixed({"n1": [C]}), k=0)["falseMatches"], 0)
+        self.assertEqual(m.ranked(fixed({"n1": [C]}), "n1", 0), [])
+
+
+class Units(unittest.TestCase):
+    def test_a_unit_fails_if_any_item_fails_and_hits_only_if_every_item_hits(self):
+        rows = [{"group": "g1", "x": True}, {"group": "g1", "x": False}, {"group": "g2", "x": False}]
+        failure = m.tally(rows, "x", success=False)
+        self.assertEqual((failure["items"], failure["itemCount"], failure["units"], failure["unitCount"]),
+                         (3, 1, 2, 1))
+        self.assertAlmostEqual(failure["upper95"], m.upper_bound(1, 2))
+        success = m.tally(rows, "x", success=True)
+        self.assertEqual(success["unitCount"], 0)
+        self.assertAlmostEqual(success["lower95"], m.lower_bound(0, 2))
 
 
 class Bounds(unittest.TestCase):
@@ -91,12 +120,27 @@ class Baseline(unittest.TestCase):
         self.assertEqual(matcher("what about a toothache?"), [])
         self.assertEqual(m.OverlapMatcher(self.SECTIONS, min_overlap=3)("snake bite"), [])
 
-    def test_evaluate_splits_positives_and_negatives(self):
-        items = [positive("1", "heat stroke first aid", [B]), negative("2", "toothache"),
-                 negative("3", "snakes")]
-        result = m.evaluate(items, m.OverlapMatcher(self.SECTIONS), 5)
-        self.assertEqual((result["recall"]["hits"], result["falseMatch"]["falseMatches"]), (1, 1))
-        self.assertEqual(result["byKind"]["neg-topic"], {"n": 2, "falseMatches": 1})
+    def test_masking_removes_the_question_heading_from_what_the_matcher_reads(self):
+        sections = [dict(C, path=["Snake bites", "Is it venomous?"], title="Venomous Snakes")]
+        hidden = m.masked(sections, "is it  VENOMOUS?")
+        self.assertEqual(hidden[0]["indexPath"], ["Snake bites"])
+        self.assertEqual(hidden[0]["path"], ["Snake bites", "Is it venomous?"])       # the identity is kept
+        self.assertEqual(m.OverlapMatcher(hidden)("venomous?"), [m.section_id(hidden[0])])   # title still matches
+        self.assertEqual(m.OverlapMatcher(hidden, 2)("is it venomous today?"), [])
+
+    def test_evaluate_scores_positives_masked_headings_and_negatives_by_family(self):
+        sections = [dict(A, title="Heat-related Illnesses"), dict(C, title="Venomous Snakes")]
+        items = [positive("1", "Heat stroke?", [A], heading=True), negative("2", "toothache"),
+                 negative("3", "snakes", family="topic-how-do-i", group="neg-topic: g"),
+                 negative("4", "venomous snakes", family="topic-how-do-i", group="neg-topic: g")]
+        result = m.evaluate(items, m.baseline(), sections, TOPICS, 5)
+        self.assertEqual(result["positives"]["pooled"]["recall1"]["unitCount"], 1)
+        self.assertEqual(result["masked"]["pooled"]["recallK"]["items"], 1)
+        self.assertEqual(result["masked"]["pooled"]["recallK"]["unitCount"], 1)      # "heat" is in the title too
+        false = result["negatives"]["byFamily"]["topic-how-do-i"]["falseMatch"]
+        self.assertEqual((false["items"], false["itemCount"], false["units"], false["unitCount"]), (2, 2, 1, 1))
+        self.assertEqual(result["negatives"]["pooled"]["falseMatch"]["unitCount"], 1)
+        self.assertIn("recall@5", m.report(result, "test"))
 
 
 class Holdout(unittest.TestCase):
