@@ -285,10 +285,11 @@ class ProtocolError(Exception):
 
 def corpus(register_path=questions.REGISTER):
     """What the sections and checks are made from: the register (each snapshot is checked against its SHA-256 when
-    read), html_tree.py and the pack.py checks it runs."""
+    read), html_tree.py, its reviewed allowances and the pack.py checks it runs."""
     register = json.loads(Path(register_path).read_text(encoding="utf-8"))
     parts = {"register": questions.text_sha256(register_path),
              "htmlTree": questions.text_sha256(questions.HTML_TREE),
+             "htmlAllowances": questions.text_sha256(questions.HTML_TREE.parent / "html-allowances.json"),
              "pack": questions.text_sha256(questions.HTML_TREE.parent / "pack.py"),
              "snapshots": {entry["id"]: entry["sha256"] for entry in register["entries"]}}
     return dict(parts, sha256=questions.sha256_text(json.dumps(parts, sort_keys=True)))
