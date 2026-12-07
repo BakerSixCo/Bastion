@@ -139,6 +139,15 @@ class Evidence(unittest.TestCase):
         self.assertFalse(files["stray"]["exists"])
 
 
+class Claims(unittest.TestCase):
+    def test_one_worker_per_batch_and_stale_claims_expire(self):
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "b001.claim"
+            self.assertTrue(au.claim(path, 3600))
+            self.assertFalse(au.claim(path, 3600))
+            self.assertTrue(au.claim(path, -1))  # older than the limit: a dead worker's claim is taken over
+
+
 class Packets(unittest.TestCase):
     def test_packet_shows_title_pages_then_audience_passages_once(self):
         pages = ["COVER TITLE", "Inside cover", "Contents", "x " * 400 + "This manual is intended for farmers and "
@@ -149,6 +158,19 @@ class Packets(unittest.TestCase):
         self.assertEqual(text.count("intended for farmers"), 1)
         self.assertRegex(text, r"\[p4 …\] .*intended for farmers")
         self.assertLessEqual(len(text), au.DOC_CHARS + 400)
+
+    def test_compact_view_keeps_title_audience_passages_and_readings(self):
+        block = "\n".join(["=== D0001 | file: f.pdf", "[p1] " + "T" * 900, "[p2] nothing here",
+                           "[p5 …] This guide is intended for teachers.", "[p6 …] background text",
+                           "--- reading A: trained | page 5 | quote on page: 'intended for teachers'",
+                           "--- reading B: none (no valid answer)"])
+        view = au.compact(block).split("\n")
+        self.assertEqual(view[0], "=== D0001 | file: f.pdf")
+        self.assertEqual(len(view[1]), 400)
+        self.assertIn("[p5 …] This guide is intended for teachers.", view)
+        self.assertNotIn("[p2] nothing here", view)
+        self.assertNotIn("[p6 …] background text", view)
+        self.assertEqual(sum(line.startswith("--- reading") for line in view), 2)
 
     def test_no_text_is_said_plainly(self):
         text = au.packet("D0001", {"file": "scan.pdf", "title": "T", "publisher": "P"}, ["", "", ""])

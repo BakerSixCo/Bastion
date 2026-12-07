@@ -61,11 +61,17 @@ QUOTA = ("RESOURCE_EXHAUSTED", "QUOTA", "RATE_LIMIT")
 SEED = 20261207
 BATCH = 20
 READ_PAGES = 30            # pages searched for audience statements
-DOC_CHARS = 3600           # evidence packet ceiling per document
+DOC_CHARS = 4200           # evidence packet ceiling per document
 CALIBRATION_PER_VALUE = 10
 AUDIT_SAMPLE = 40
 QUOTE_WORDS = 40           # the prompt asks for 30; a little slack before an answer is refused
 
+TIGHT = re.compile(  # a statement of the reader: shown first, with more of what follows it
+    r"intended audience|target(?:ed)? (?:audience|readers?|users?)|(?:primary|principal) audience|audience (?:for|of) "
+    r"this|(?:intended|written|designed|prepared|developed|meant|aimed) (?:primarily |specifically |mainly |chiefly )?"
+    r"(?:for|at) |for (?:the )?use (?:of|by) |who should (?:use|read)|this (?:manual|guide|guidebook|handbook|"
+    r"publication|book|document|bulletin|booklet|pamphlet|fact ?sheet|course|report|series|brief|note|card|leaflet) "
+    r"(?:is|was|has been) (?:for|written|designed|intended|prepared|meant|addressed)", re.I)
 STRONG = re.compile(
     r"intended (?:for|to|as|primarily|audience)|target(?:ed)? (?:audience|readers?|users?)|audience|"
     r"written (?:for|primarily|to help|by \w+ for)|designed (?:for|to help|as a|primarily)|prepared (?:for|as a)|"
@@ -77,6 +83,7 @@ STRONG = re.compile(
     r"planners|emergency managers|managers|physicians|clinicians|nurses|health ?care (?:providers|professionals|"
     r"workers)|soldiers|commanders|families|parents|the (?:general )?public|consumers|travell?ers|operators|"
     r"technicians|engineers|inspectors|extension)", re.I)
+NOISE = re.compile(r"not (?:be )?intended to|intended to imply|endorse|\.{5,}|(?:\. ){4,}|…{2,}", re.I)  # disclaimers, contents
 WEAK = re.compile(r"purpose|scope|foreword|preface|introduction|applicab|about this|how to use", re.I)
 
 
@@ -148,44 +155,45 @@ def resolve(entries: list[dict], plan: dict) -> dict[str, dict]:
 
 # --------------------------------------------------------------------------------------------------- packets
 
-def windows(pages: list[str], skip: dict[int, int], pattern, width: int, most: int) -> list[tuple[int, str]]:
-    """Passages around pattern matches, page by page, past the part of each page already shown."""
+def windows(pages: list[str], pattern, before: int, after: int) -> list[tuple[int, int, int]]:
+    """(page, start, end) of a passage around every match, skipping disclaimers and contents lines."""
     found = []
     for n, text in enumerate(pages, 1):
-        spans = []
-        for m in pattern.finditer(text, skip.get(n, 0)):
-            a, b = max(skip.get(n, 0), m.start() - width), min(len(text), m.end() + width)
-            if spans and a <= spans[-1][1]:
-                spans[-1][1] = b
-            else:
-                spans.append([a, b])
-        for a, b in spans:
-            found.append((n, text[a:b], a, b))
-            if len(found) >= most:
-                return found
+        for m in pattern.finditer(text):
+            if NOISE.search(text[max(0, m.start() - 20):m.end() + 60]):
+                continue
+            found.append((n, max(0, m.start() - before), min(len(text), m.end() + after)))
     return found
 
 
 def packet(key: str, entry: dict, pages: list[str]) -> str:
+    """The title-page start of pages 1-3, then passages that state a reader (TIGHT), then passages with audience
+    or purpose words (STRONG, WEAK), each shown once, until DOC_CHARS."""
     head = (f"=== {key} | file: {entry['file']} | catalog (context, not evidence): {entry.get('title')} / "
             f"{entry.get('publisher')} | pages read: {len(pages)}")
-    lines, used, skip = [head], len(head), {}
+    lines, used, shown = [head], len(head), defaultdict(list)
     if not any(pages):
         lines.append("(no text layer on the pages read: likely a scan)")
         return "\n".join(lines)
-    heads = [1500] if len(pages) == 1 else [900, 600, 400]
+    heads = [1500] if len(pages) == 1 else [900, 500, 300]
     for n, keep in enumerate(heads, 1):
         if n <= len(pages) and pages[n - 1]:
             lines.append(f"[p{n}] {pages[n - 1][:keep]}")
-            used += keep
-            skip[n] = keep
-    for pattern, width, most in ((STRONG, 260, 6), (WEAK, 200, 3)):
-        for n, text, a, b in windows(pages, skip, pattern, width, most):
-            if used + len(text) > DOC_CHARS:
+            used += min(keep, len(pages[n - 1]))
+            shown[n].append((0, keep))
+    for pattern, before, after, most in ((TIGHT, 150, 450, 5), (STRONG, 250, 250, 4), (WEAK, 200, 200, 2)):
+        taken = 0
+        for n, a, b in windows(pages, pattern, before, after):
+            if taken >= most:
                 break
-            lines.append(f"[p{n} …] {text}")
-            used += len(text)
-            skip[n] = max(skip.get(n, 0), b)  # never show the same passage twice
+            if any(a < y and x < b for x, y in shown[n]):
+                continue  # overlaps a passage already shown
+            if used + (b - a) > DOC_CHARS:
+                continue
+            lines.append(f"[p{n} …] {pages[n - 1][a:b]}")
+            used += b - a
+            shown[n].append((a, b))
+            taken += 1
     return "\n".join(lines)
 
 
@@ -318,6 +326,19 @@ def parse_answers(response: str, keys: list[str]) -> tuple[dict[str, dict], list
     return answers, problems
 
 
+def claim(path: Path, stale_after: float) -> bool:
+    """Several workers of one coder share its batches: a worker takes a batch by creating its claim file first.
+    A claim older than stale_after seconds (a worker that died) may be taken over."""
+    try:
+        if path.exists() and time.time() - path.stat().st_mtime > stale_after:
+            path.unlink(missing_ok=True)
+        with open(path, "x", encoding="utf-8") as f:
+            f.write(str(os.getpid()))
+        return True
+    except FileExistsError:
+        return False
+
+
 def code(args) -> int:
     data = load_packets()
     model = args.model or CODERS[args.coder]
@@ -334,7 +355,8 @@ def code(args) -> int:
                 "packets_sha256": sha256(OUT / "packets.json")}
     lo, hi = (int(x) for x in args.batches.split("-")) if args.batches else (1, len(data["batches"]))
     done = failed = 0
-    for k in range(lo, min(hi, len(data["batches"])) + 1):
+    order = list(range(lo, min(hi, len(data["batches"])) + 1))
+    for k in reversed(order) if args.reverse else order:
         keys = data["batches"][k - 1]
         path = folder / f"b{k:03d}.json"
         old = json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
@@ -342,6 +364,8 @@ def code(args) -> int:
             raise SystemExit(f"{path.name} was coded with other settings; move it away to recode")
         if old and (old["error"] is None or old["attempts"] >= args.attempts):
             continue
+        if not claim(folder / f"b{k:03d}.claim", args.timeout + 300):
+            continue  # another worker of this coder has it
         content = prompt + "\n\n## Documents\n\n" + "\n\n".join(data["docs"][key]["text"] for key in keys) + "\n"
         start = time.monotonic()
         error, response, answers, problems = None, "", {}, []
@@ -362,9 +386,10 @@ def code(args) -> int:
         record = {"settings": settings, "batch": k, "docs": keys, "attempts": (old or {}).get("attempts", 0) + 1,
                   "seconds": round(time.monotonic() - start, 1), "error": error, "problems": problems,
                   "answers": answers, "raw_response": response}
-        tmp = path.with_suffix(".tmp")
+        tmp = path.with_suffix(f".{os.getpid()}.tmp")
         tmp.write_text(json.dumps(record, indent=1, ensure_ascii=False), encoding="utf-8")
         tmp.replace(path)
+        (folder / f"b{k:03d}.claim").unlink(missing_ok=True)
         print(f"b{k:03d}: {'ok' if error is None else 'FAILED ' + error[:120]} ({len(answers)}/{len(keys)} answers, "
               f"{len(problems)} problems) in {record['seconds']}s", flush=True)
         if stray:
@@ -375,6 +400,16 @@ def code(args) -> int:
         time.sleep(args.interval)
     print(f"{args.coder}: {done} batches coded, {failed} failed this run", flush=True)
     return 0 if failed == 0 else 1
+
+
+def coder_final(coder: str, attempts: int = 2) -> set[str]:
+    """Documents whose batch this coder has finished: answered, or failed on every allowed attempt."""
+    keys = set()
+    for f in (OUT / coder).glob("b*.json"):
+        record = json.loads(f.read_text(encoding="utf-8"))
+        if record.get("error") is None or record.get("attempts", 0) >= attempts:
+            keys.update(record["docs"])
+    return keys
 
 
 def coder_answers(coder: str, data: dict) -> dict[str, dict]:
@@ -416,12 +451,33 @@ def decide(a: dict | None, b: dict | None, verified_a: bool, verified_b: bool) -
     return "adjudicate"
 
 
+def compact(block: str, head: int = 400, passage: int = 500, most: int = 3) -> str:
+    """A shorter adjudication view of one packet: the title page start, the passages with audience wording and the
+    readings. The full packet stays in adjudicate.txt for documents this does not settle."""
+    lines = block.split("\n")
+    keep, shown = [lines[0]], 0
+    for line in lines[1:]:
+        if line.startswith("--- reading") or line.startswith("(no text"):
+            keep.append(line)
+        elif line.startswith("[p1] "):
+            keep.append(line[:head])
+        elif line.startswith("[p") and shown < most and STRONG.search(line):
+            keep.append(line[:passage])
+            shown += 1
+    return "\n".join(keep)
+
+
 def compare(_args) -> int:
     data = load_packets()
     reg = {e["id"]: e for e in register()}
     g, c = coder_answers("gemini", data), coder_answers("claude", data)
-    rows, todo = {}, []
+    final = coder_final("gemini") & coder_final("claude")
+    done = set(adjudications(data))
+    rows, todo, pending = {}, [], []
     for key, doc in data["docs"].items():
+        if key not in final:
+            pending.append(key)  # a coder has not finished its batch yet
+            continue
         a, b = g.get(key), c.get(key)
         qa = verify(doc, a["quote"], a["page"]) if a and a["audience"] in VALUES else None
         qb = verify(doc, b["quote"], b["page"]) if b and b["audience"] in VALUES else None
@@ -433,19 +489,21 @@ def compare(_args) -> int:
             rows[key].update(audience=best[0]["audience"], quote=best[1], page=best[0]["page"])
         elif not doc["calibration"]:
             todo.append(key)
-    both = [k for k in data["docs"] if g.get(k) and c.get(k)]
+    both = [k for k in rows if g.get(k) and c.get(k)]
     pairs = [(g[k]["audience"], c[k]["audience"]) for k in both]
-    stats = {"documents": len(data["docs"]), "gemini answers": len(g), "claude answers": len(c),
+    stats = {"documents": len(data["docs"]), "gemini answers": sum(k in g for k in rows),
+             "claude answers": sum(k in c for k in rows),
              "both answered": len(both), "raw agreement": round(sum(x == y for x, y in pairs) / max(1, len(pairs)), 4),
              "kappa": round(kappa(pairs), 4),
              "gemini quotes verified": sum(r["gemini_verified"] for r in rows.values()),
              "claude quotes verified": sum(r["claude_verified"] for r in rows.values()),
-             "gemini coded (not unknown)": sum(1 for v in g.values() if v["audience"] in VALUES),
-             "claude coded (not unknown)": sum(1 for v in c.values() if v["audience"] in VALUES),
-             "agreed": sum(r["how"] == "agreed" for r in rows.values()), "to adjudicate": len(todo)}
+             "gemini coded (not unknown)": sum(1 for k in rows if (g.get(k) or {}).get("audience") in VALUES),
+             "claude coded (not unknown)": sum(1 for k in rows if (c.get(k) or {}).get("audience") in VALUES),
+             "agreed": sum(r["how"] == "agreed" for r in rows.values()), "to adjudicate": len(todo),
+             "pending (a coder not finished)": len(pending)}
     calib = {}
     for key, doc in data["docs"].items():
-        if doc["calibration"]:
+        if doc["calibration"] and key in rows:
             calib[key] = {"register": reg[doc["id"]]["audience"],
                           "gemini": (g.get(key) or {}).get("audience"), "claude": (c.get(key) or {}).get("audience"),
                           "agreed": rows[key].get("audience")}
@@ -454,7 +512,7 @@ def compare(_args) -> int:
     # Blind adjudication packet: the two readings in a random order, labelled A and B.
     rng = random.Random(SEED + 1)
     blocks, index = [], {}
-    for key in todo:
+    for key in (k for k in todo if k not in done):  # adjudicated already: not shown again
         doc, r = data["docs"][key], rows[key]
         pair = [("gemini", r["gemini"], r["gemini_verified"]), ("claude", r["claude"], r["claude_verified"])]
         rng.shuffle(pair)
@@ -469,8 +527,10 @@ def compare(_args) -> int:
                              + (f" | note: {ans['note']}" if ans.get("note") else ""))
         blocks.append(doc["text"] + "\n" + "\n".join(reads))
     (OUT / "adjudicate.txt").write_text("\n\n".join(blocks) + "\n", encoding="utf-8")
+    (OUT / "adjudicate-compact.txt").write_text("\n\n".join(compact(b) for b in blocks) + "\n", encoding="utf-8")
     (OUT / "adjudicate-key.json").write_text(json.dumps(index), encoding="utf-8")
     print(json.dumps(stats, indent=1))
+    print(f"adjudication packet: {len(blocks)} documents not yet adjudicated")
     print("calibration (register vs coders):", Counter((v["register"] == v["gemini"], v["register"] == v["claude"])
                                                        for v in calib.values()))
     return 0
@@ -511,7 +571,10 @@ def merge(_args) -> int:
     for key, doc in data["docs"].items():
         if doc["calibration"]:
             continue
-        r = rows[key]
+        r = rows.get(key)
+        if r is None:
+            problems.append(f"{key}: a coder has not finished its batch")
+            continue
         item = {"id": doc["id"], "file": doc["file"], "sha256": doc["sha256"]}
         coders = {name: (r[name] or {}).get("audience") for name in ("gemini", "claude")}
         if r["how"] == "agreed":
@@ -666,6 +729,7 @@ def main(argv=None) -> int:
     c.add_argument("--agy", type=Path, default=AGY)
     c.add_argument("--workdir", default=str(WORKDIR))
     c.add_argument("--batches", help="a-b, 1-based, inclusive")
+    c.add_argument("--reverse", action="store_true", help="last batch first (a second worker meets the first)")
     c.add_argument("--attempts", type=int, default=2, help="tries per batch before it is left for adjudication")
     c.add_argument("--timeout", type=int, default=1200)
     c.add_argument("--interval", type=float, default=3.0)
