@@ -48,6 +48,13 @@ An opened card shows a banner: "From <publisher>, <document>, <edition>, page <n
 "Open the page" shows the original PDF page with the section highlighted (`page-view-1`). If the edition is past its
 recheck date, a banner says so.
 
+Dates (Claude 12-07, after `lay-sources-1`: 32 of 50 pages printed a "last reviewed" date over a year old while the
+publisher still served them as its current page): a source shows "Checked current <retrieved>", the day we confirmed
+the publisher still serves it, and "Publisher last reviewed <date>" when the page prints one. `recheckBy` is
+`retrieved` plus 12 months; past it, the banner reads "Not checked as current since <retrieved>". An old printed
+review date alone does not make a page outdated: conflicts between sources are decided by the currency rules, and a
+source flagged in the register (for example `conflicts-with-newer-source`) gives no cards.
+
 Why a list (trinity 2/3, the top change for both Gemini and GPT): a faithful excerpt can still be the wrong one for
 the situation, and no unpaid method can certify an automatic pick. A list the user picks from never claims to be the
 answer. That keeps the owner's rule: never show a wrong answer.

@@ -1,10 +1,10 @@
 ---
 id: html-tree-1
 lane: C
-status: parked  # until ChatGPT resets Thu 12-10 (owner 12-07)
+status: done  # blessed 12-07 (Claude): merged from claude/html-tree-1 (6ba3b56f)
 order: 1
-branch: chatgpt/html-tree-1
-updated: 2026-12-06 21:00
+branch: claude/html-tree-1
+updated: 2026-12-07 06:55
 ---
 
 # html-tree-1: publisher HTML into section rows, checked by a second parser (owner 12-06: "Proceed")

@@ -1,10 +1,10 @@
 ---
 id: source-questions-1
 lane: B
-status: ready
+status: parked  # Claude is building this on claude/source-questions-1 (owner 12-07: "as quickly and as accurately as possible")
 order: 2
-branch: chatgpt/source-questions-1
-updated: 2026-12-06 21:00
+branch: claude/source-questions-1
+updated: 2026-12-07 06:55
 ---
 
 # source-questions-1: question sets the publishers wrote, plus questions that must get no card (owner 12-06)

@@ -1,10 +1,10 @@
 ---
 id: page-view-1
 lane: A
-status: parked  # until ChatGPT resets Thu 12-10 (owner 12-07)
+status: parked  # Claude is building this on claude/page-view-1 (owner 12-07: "as quickly and as accurately as possible")
 order: 1
-branch: chatgpt/page-view-1
-updated: 2026-12-06 19:45
+branch: claude/page-view-1
+updated: 2026-12-07 06:55
 ---
 
 # page-view-1: open the original PDF page with the passage highlighted (library method P4, Claude 12-04)

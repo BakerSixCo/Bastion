@@ -1,10 +1,10 @@
 ---
 id: lay-sources-1
 lane: B
-status: ready
+status: done  # blessed 12-07 (Claude): merged from claude/lay-sources-1 (47799d6b)
 order: 1
-branch: chatgpt/lay-sources-1
-updated: 2026-12-06 21:00
+branch: claude/lay-sources-1
+updated: 2026-12-07 06:55
 ---
 
 # lay-sources-1: public-facing official sources for the source-card pilot (owner 12-06: "Proceed")

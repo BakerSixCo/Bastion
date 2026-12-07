@@ -1,10 +1,10 @@
 ---
 id: source-list-phone-1
 lane: A
-status: parked  # until ChatGPT resets Thu 12-10 (owner 12-07)
+status: parked  # Claude is building this on claude/source-list-phone-1 (owner 12-07: "as quickly and as accurately as possible")
 order: 2
-branch: chatgpt/source-list-phone-1
-updated: 2026-12-06 21:00
+branch: claude/source-list-phone-1
+updated: 2026-12-07 06:55
 ---
 
 # source-list-phone-1: Ask shows a list of source cards and the user picks (owner 12-06, trinity 2/3)

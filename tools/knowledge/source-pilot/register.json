@@ -1,0 +1,3208 @@
+{
+  "schemaVersion": 1,
+  "task": "lay-sources-1",
+  "about": "Source-card pilot: public-facing US federal pages for the 55 card topics (docs/source-cards-design.md). Kit register field names plus rights, retrieved, lastReviewed, recheckBy, audience evidence and topics. Snapshots: files/<sha256>.<format> (gitignored). Checked by test_register.py.",
+  "evidence": [
+    {
+      "id": "cdc-agency-materials",
+      "publisher": "Centers for Disease Control and Prevention",
+      "title": "Using CDC Materials (agency materials policy)",
+      "url": "https://www.cdc.gov/other/agencymaterials.html",
+      "file": "ce4947eeeef60392ec42e43ee160d0ca628d9296717cdc3539820c95a4020f23.html",
+      "sha256": "ce4947eeeef60392ec42e43ee160d0ca628d9296717cdc3539820c95a4020f23",
+      "format": "html",
+      "contentType": "text/html",
+      "charset": null,
+      "retrieved": "2026-12-07T14:48:08Z",
+      "use": "rights",
+      "quotes": [
+        "Most of the information on the CDC and ATSDR websites is not subject to copyright, is in the public domain, and may be freely used or reproduced without obtaining copyright permission.",
+        "1) Attribution to the agency that developed the material must be provided in your use of the materials. Such attribution should clearly state the materials were developed by CDC ATSDR and/or HHS (e.g., “Source: CDC”; “Materials developed by CDC”);",
+        "3) You may not change the substantive content of the materials; and 4) You must state that the material is otherwise available on the agency website for no charge."
+      ]
+    },
+    {
+      "id": "medlineplus-using-content",
+      "publisher": "National Library of Medicine",
+      "title": "Using MedlinePlus Content",
+      "url": "https://medlineplus.gov/about/using/usingcontent/",
+      "file": "ab501fb72b5f91a581c67babf975928177b61360bbc4620210653f8a66ee57c5.html",
+      "sha256": "ab501fb72b5f91a581c67babf975928177b61360bbc4620210653f8a66ee57c5",
+      "format": "html",
+      "contentType": "text/html",
+      "charset": null,
+      "retrieved": "2026-12-07T14:48:10Z",
+      "use": "rights",
+      "quotes": [
+        "Works produced by the federal government are not copyrighted under U.S. law. You may reproduce, redistribute, and link freely to non-copyrighted content, including on social media.",
+        "Summaries on health topic pages",
+        "Please acknowledge MedlinePlus as the source of the information by including the phrase \"Courtesy of MedlinePlus from the National Library of Medicine\" or \"Source: MedlinePlus, National Library of Medicine.\"",
+        "Any content from the A.D.A.M. Medical Encyclopedia, including but not limited to articles and videos"
+      ]
+    },
+    {
+      "id": "medlineplus-about",
+      "publisher": "National Library of Medicine",
+      "title": "About MedlinePlus",
+      "url": "https://medlineplus.gov/about/general/aboutmedlineplus/",
+      "file": "fa8d6d6c9ebf73b08ac32321354599d977b434ecc109ef03e5eccd2fce0b373a.html",
+      "sha256": "fa8d6d6c9ebf73b08ac32321354599d977b434ecc109ef03e5eccd2fce0b373a",
+      "format": "html",
+      "contentType": "text/html",
+      "charset": null,
+      "retrieved": "2026-12-07T14:52:34Z",
+      "use": "audience",
+      "quotes": [
+        "MedlinePlus is an online health information resource for patients and their families and friends."
+      ]
+    },
+    {
+      "id": "nws-disclaimer",
+      "publisher": "National Oceanic and Atmospheric Administration",
+      "title": "NWS Disclaimer",
+      "url": "https://www.weather.gov/disclaimer",
+      "file": "c08c1597ebd52b31e3ba749f76d2217c290dcd16dc894cb4c109655566ecbbd1.html",
+      "sha256": "c08c1597ebd52b31e3ba749f76d2217c290dcd16dc894cb4c109655566ecbbd1",
+      "format": "html",
+      "contentType": "text/html; charset=UTF-8",
+      "charset": "UTF-8",
+      "retrieved": "2026-12-07T14:48:12Z",
+      "use": "rights",
+      "quotes": [
+        "The information on National Weather Service (NWS) Web pages are in the public domain, unless specifically noted otherwise, and may be used without charge for any lawful purpose so long as you do not: 1) claim it is your own (e.g., by claiming copyright for NWS information -- see below), 2) use it in a manner that implies an endorsement or affiliation with NOAA/NWS, or 3) modify its content and then present it as official government material."
+      ]
+    },
+    {
+      "id": "nws-lightning-hazards",
+      "publisher": "National Oceanic and Atmospheric Administration",
+      "title": "NWS Lightning Safety (hazards page)",
+      "url": "https://www.weather.gov/safety/lightning-hazards",
+      "file": "28760d2711aba4adf506b06f6d23f66af93ba446a5d7781ac166ff520f941c3a.html",
+      "sha256": "28760d2711aba4adf506b06f6d23f66af93ba446a5d7781ac166ff520f941c3a",
+      "format": "html",
+      "contentType": "text/html; charset=UTF-8",
+      "charset": "UTF-8",
+      "retrieved": "2026-12-07T14:55:19Z",
+      "use": "audience",
+      "quotes": [
+        "Stay informed about lightning safety – explore the comprehensive resources below. They provide easy-to-understand infographics, educational materials, and social media content to help the public better prepare for and understand the impacts of lightning."
+      ]
+    },
+    {
+      "id": "nps-disclaimer",
+      "publisher": "National Park Service",
+      "title": "NPS Disclaimer",
+      "url": "https://www.nps.gov/aboutus/disclaimer.htm",
+      "file": "22a45f3db2dad4253d4eba7c6535206865df4f8ec47e01e17823baf77765eb7b.html",
+      "sha256": "22a45f3db2dad4253d4eba7c6535206865df4f8ec47e01e17823baf77765eb7b",
+      "format": "html",
+      "contentType": "text/html;charset=UTF-8",
+      "charset": "UTF-8",
+      "retrieved": "2026-12-07T14:48:13Z",
+      "use": "rights",
+      "quotes": [
+        "material created by the National Park Service and presented on this website, unless otherwise indicated, is generally considered in the public domain. It may be distributed or copied as permitted by applicable law."
+      ]
+    },
+    {
+      "id": "epa-disclaimers",
+      "publisher": "U.S. Environmental Protection Agency",
+      "title": "EPA Disclaimers",
+      "url": "https://www.epa.gov/web-policies-and-procedures/epa-disclaimers",
+      "file": "db549d31470996bee7792a441c65b2456dd6af8cd8dae8fc59c7385237fdd1d0.html",
+      "sha256": "db549d31470996bee7792a441c65b2456dd6af8cd8dae8fc59c7385237fdd1d0",
+      "format": "html",
+      "contentType": "text/html; charset=UTF-8",
+      "charset": "UTF-8",
+      "retrieved": "2026-12-07T14:48:15Z",
+      "use": "rights",
+      "quotes": [
+        "Copyright Status The U.S. Government retains a nonexclusive, royalty-free license to publish or reproduce these documents, or allow others to do so, for U.S. Government purposes. These documents may be freely distributed and used for non-commercial, scientific and educational purposes. Commercial use of the documents available from the EPA websites may be protected under the U.S. and Foreign Copyright Laws. Individual documents on the EPA website may have different copyright conditions, and that will be noted in those documents."
+      ]
+    },
+    {
+      "id": "fda-website-policies",
+      "publisher": "U.S. Food and Drug Administration",
+      "title": "FDA Website Policies",
+      "url": "https://www.fda.gov/about-fda/about-website/website-policies",
+      "file": "63c476fe2ed5779b520e853d52d434e93fcad0c5b8b20965313acfe05abcb035.html",
+      "sha256": "63c476fe2ed5779b520e853d52d434e93fcad0c5b8b20965313acfe05abcb035",
+      "format": "html",
+      "contentType": "text/html; charset=UTF-8",
+      "charset": "UTF-8",
+      "retrieved": "2026-12-07T14:48:16Z",
+      "use": "rights",
+      "quotes": [
+        "Unless otherwise noted, the contents of the FDA website (www.fda.gov) — both text and graphics — are not copyrighted. They are in the public domain and may be republished, reprinted and otherwise used freely by anyone without the need to obtain permission from FDA. Credit to the U.S. Food and Drug Administration as the source is appreciated but not required."
+      ]
+    },
+    {
+      "id": "usfs-notices",
+      "publisher": "U.S. Forest Service",
+      "title": "Forest Service Disclaimers and Important Notices",
+      "url": "https://www.fs.usda.gov/about-agency/disclaimers-important-notices",
+      "file": "fe86380149cf154c6ddafb65df2d2dbbe169c39422c70cea3d5dd310578e21f2.html",
+      "sha256": "fe86380149cf154c6ddafb65df2d2dbbe169c39422c70cea3d5dd310578e21f2",
+      "format": "html",
+      "contentType": "text/html; charset=UTF-8",
+      "charset": "UTF-8",
+      "retrieved": "2026-12-07T15:03:02Z",
+      "use": "rights",
+      "quotes": [
+        "Information presented on the Forest Service website is considered public information and may be distributed or copied. Use of appropriate byline/photo/image credits is requested."
+      ]
+    },
+    {
+      "id": "fema-website-information",
+      "publisher": "Federal Emergency Management Agency",
+      "title": "FEMA Website Information",
+      "url": "https://www.fema.gov/about/website-information",
+      "file": "4724112d2f1895da5ef7aea823e2dd8d08c82c1ac8d137bb600fdda6a5a01cc8.html",
+      "sha256": "4724112d2f1895da5ef7aea823e2dd8d08c82c1ac8d137bb600fdda6a5a01cc8",
+      "format": "html",
+      "contentType": "text/html; charset=utf-8",
+      "charset": "utf-8",
+      "retrieved": "2026-12-07T15:03:08Z",
+      "use": "rights",
+      "quotes": [
+        "Most material on FEMA.gov is free of copyright and may be copied and distributed without permission.",
+        "We sometimes use photos or graphics that we licensed or that are restricted."
+      ]
+    },
+    {
+      "id": "ready-publications",
+      "publisher": "Federal Emergency Management Agency",
+      "title": "Ready.gov Publications (reprint terms)",
+      "url": "https://www.ready.gov/publications",
+      "file": "720028a07629faf2214916b928c9364aab0a2e05afa7cb7659e310ad9ebf99dd.html",
+      "sha256": "720028a07629faf2214916b928c9364aab0a2e05afa7cb7659e310ad9ebf99dd",
+      "format": "html",
+      "contentType": "text/html; charset=utf-8",
+      "charset": "utf-8",
+      "retrieved": "2026-12-07T15:03:28Z",
+      "use": "rights",
+      "quotes": [
+        "Reprint Terms of Use In reproducing the publication, you agree to the following: The content, photos, graphics and figures will not be altered in any way."
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "id": "cdc-niosh-heat-related-illnesses",
+      "file": "d6ee91c93d4a5f05d8ec47a4e6840053e69096b03784a5f963a73a5c8561699d.html",
+      "title": "Heat-related Illnesses (NIOSH)",
+      "publisher": "Centers for Disease Control and Prevention",
+      "edition": "2026-03-03",
+      "sha256": "d6ee91c93d4a5f05d8ec47a4e6840053e69096b03784a5f963a73a5c8561699d",
+      "origin": "url",
+      "url": "https://www.cdc.gov/niosh/heat-stress/about/illnesses.html",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html",
+      "charset": null,
+      "audience": "lay",
+      "audienceStated": "Workers; CDC's 'For Everyone' audience label (topic navigation; the other groups are 'Health Care Providers' and 'Public Health')",
+      "audienceEvidence": {
+        "quote": "For Everyone About Heat Stress Workplace Recommendations Communication Resources",
+        "kind": "label",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "heat-illness",
+          "class": 1
+        },
+        {
+          "area": "occupational-safety",
+          "class": 2
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so.",
+        "attribution": "CDC's conditions (policy): credit CDC (e.g. \"Source: CDC\"); show a disclaimer that the use implies no endorsement by CDC, HHS or the U.S. Government; do not change the substantive content; state that the material is available free on the CDC website.",
+        "thirdParty": [
+          {
+            "kind": "image",
+            "path": "photograph of a worker resting (no credit printed; CDC says images other than its Public Health Image Library may be licensed stock)"
+          }
+        ]
+      },
+      "rightsPolicy": "cdc-agency-materials",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
+      "retrieved": "2026-12-07T14:48:22Z",
+      "lastReviewed": {
+        "text": "Mar. 3, 2026",
+        "date": "2026-03-03",
+        "kind": "reviewed",
+        "note": "unlabeled title-bar date; cdc:last_reviewed and cdc:last_updated metadata are both March 3, 2026"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Heat exhaustion: signs and first aid",
+        "Heat stroke: signs and what to do"
+      ],
+      "fetch": {
+        "tool": "python-urllib",
+        "status": 200
+      }
+    },
+    {
+      "id": "cdc-niosh-venomous-snakes",
+      "file": "4b95ac1e1524a74079b397da382b9b1e79e447c60987ced3900ef51e281d02f6.html",
+      "title": "Venomous Snakes at Work (NIOSH)",
+      "publisher": "Centers for Disease Control and Prevention",
+      "edition": "2026-09-23",
+      "sha256": "4b95ac1e1524a74079b397da382b9b1e79e447c60987ced3900ef51e281d02f6",
+      "origin": "url",
+      "url": "https://www.cdc.gov/niosh/outdoor-workers/about/venomous-snakes.html",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html",
+      "charset": null,
+      "audience": "lay",
+      "audienceStated": "For Everyone (page audience label); written for outdoor workers",
+      "audienceEvidence": {
+        "quote": "For Everyone Sept. 23, 2026",
+        "kind": "label",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "envenomation",
+          "class": 1
+        },
+        {
+          "area": "occupational-safety",
+          "class": 2
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so.",
+        "attribution": "CDC's conditions (policy): credit CDC (e.g. \"Source: CDC\"); show a disclaimer that the use implies no endorsement by CDC, HHS or the U.S. Government; do not change the substantive content; state that the material is available free on the CDC website.",
+        "thirdParty": [
+          {
+            "kind": "image",
+            "path": "snake photographs (courtesy of Sean P. Bush)"
+          },
+          {
+            "kind": "image",
+            "path": "snake photograph (courtesy of Sean P. Bush and Frederick S. Boyce)"
+          },
+          {
+            "kind": "image",
+            "path": "snake photograph (courtesy of Mike Cardwell and Elda Sánchez)"
+          },
+          {
+            "kind": "image",
+            "path": "photograph of a blistered hand (courtesy of Sean P. Bush)"
+          }
+        ]
+      },
+      "rightsPolicy": "cdc-agency-materials",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
+      "retrieved": "2026-12-07T14:50:57Z",
+      "lastReviewed": {
+        "text": "Reviewed: September 23, 2026",
+        "date": "2026-09-23",
+        "kind": "reviewed"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Snakebite: what to do",
+        "Snakebite: what NOT to do"
+      ],
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      }
+    },
+    {
+      "id": "cdc-niosh-venomous-spiders",
+      "file": "de599c717c53f33a10993fd48da3a0a4b9c4c915070c47d8df51347d2381f728.html",
+      "title": "Venomous Spiders at Work (NIOSH)",
+      "publisher": "Centers for Disease Control and Prevention",
+      "edition": "2026-09-28",
+      "sha256": "de599c717c53f33a10993fd48da3a0a4b9c4c915070c47d8df51347d2381f728",
+      "origin": "url",
+      "url": "https://www.cdc.gov/niosh/outdoor-workers/about/venomous-spiders.html",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html",
+      "charset": null,
+      "audience": "lay",
+      "audienceStated": "For Everyone (page audience label); written for outdoor workers",
+      "audienceEvidence": {
+        "quote": "For Everyone Sept. 28, 2026",
+        "kind": "label",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "envenomation",
+          "class": 1
+        },
+        {
+          "area": "occupational-safety",
+          "class": 2
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so.",
+        "attribution": "CDC's conditions (policy): credit CDC (e.g. \"Source: CDC\"); show a disclaimer that the use implies no endorsement by CDC, HHS or the U.S. Government; do not change the substantive content; state that the material is available free on the CDC website.",
+        "thirdParty": [
+          {
+            "kind": "image",
+            "path": "black widow photograph (no credit printed; CDC says images other than its Public Health Image Library may be licensed stock)"
+          }
+        ]
+      },
+      "rightsPolicy": "cdc-agency-materials",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
+      "retrieved": "2026-12-07T14:50:59Z",
+      "lastReviewed": {
+        "text": "Reviewed: September 28, 2026",
+        "date": "2026-09-28",
+        "kind": "reviewed"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Spider bites and scorpion stings: what to do"
+      ],
+      "partial": {
+        "Spider bites and scorpion stings: what to do": "spiders only (scorpions: cdc-niosh-insects-scorpions)"
+      },
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      }
+    },
+    {
+      "id": "cdc-niosh-insects-scorpions",
+      "file": "2d5a830bbb7a2137d8124574b38b062f882c97f1bc131d9f713f8676a455c62c.html",
+      "title": "Insects and Scorpions at Work (NIOSH)",
+      "publisher": "Centers for Disease Control and Prevention",
+      "edition": "2026-09-28",
+      "sha256": "2d5a830bbb7a2137d8124574b38b062f882c97f1bc131d9f713f8676a455c62c",
+      "origin": "url",
+      "url": "https://www.cdc.gov/niosh/outdoor-workers/about/insects-and-scorpions.html",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html",
+      "charset": null,
+      "audience": "lay",
+      "audienceStated": "For Everyone (page audience label); written for outdoor workers",
+      "audienceEvidence": {
+        "quote": "For Everyone Sept. 28, 2026",
+        "kind": "label",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "envenomation",
+          "class": 1
+        },
+        {
+          "area": "occupational-safety",
+          "class": 2
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so.",
+        "attribution": "CDC's conditions (policy): credit CDC (e.g. \"Source: CDC\"); show a disclaimer that the use implies no endorsement by CDC, HHS or the U.S. Government; do not change the substantive content; state that the material is available free on the CDC website.",
+        "thirdParty": [
+          {
+            "kind": "image",
+            "path": "wasp nest photograph (no credit printed; CDC says images other than its Public Health Image Library may be licensed stock)"
+          }
+        ]
+      },
+      "rightsPolicy": "cdc-agency-materials",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
+      "retrieved": "2026-12-07T14:59:22Z",
+      "lastReviewed": {
+        "text": "Reviewed: September 28, 2026",
+        "date": "2026-09-28",
+        "kind": "reviewed"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Insect stings and bites: first aid",
+        "Spider bites and scorpion stings: what to do",
+        "Severe allergic reaction (anaphylaxis): signs and what to do"
+      ],
+      "partial": {
+        "Spider bites and scorpion stings: what to do": "scorpions only",
+        "Severe allergic reaction (anaphylaxis): signs and what to do": "names anaphylaxis as needing immediate emergency care; no sign list or epinephrine steps"
+      },
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      }
+    },
+    {
+      "id": "cdc-animals-after-disaster",
+      "file": "076aa2f41bef26feba349e588b65cf7540fcd61243639213e5768722b0230c6c.html",
+      "title": "What to Do to Protect Yourself From Animals After a Disaster",
+      "publisher": "Centers for Disease Control and Prevention",
+      "edition": "2026-08-26",
+      "sha256": "076aa2f41bef26feba349e588b65cf7540fcd61243639213e5768722b0230c6c",
+      "origin": "url",
+      "url": "https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-from-animals-after-a-disaster.html",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html",
+      "charset": null,
+      "audience": "lay",
+      "audienceStated": "For Everyone (page audience label)",
+      "audienceEvidence": {
+        "quote": "For Everyone Aug. 26, 2026",
+        "kind": "label",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "envenomation",
+          "class": 2
+        },
+        {
+          "area": "emergency-preparedness",
+          "class": 1
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so.",
+        "attribution": "CDC's conditions (policy): credit CDC (e.g. \"Source: CDC\"); show a disclaimer that the use implies no endorsement by CDC, HHS or the U.S. Government; do not change the substantive content; state that the material is available free on the CDC website.",
+        "thirdParty": [
+          {
+            "kind": "image",
+            "path": "mosquito photograph (no credit printed; CDC says images other than its Public Health Image Library may be licensed stock)"
+          }
+        ]
+      },
+      "rightsPolicy": "cdc-agency-materials",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
+      "retrieved": "2026-12-07T14:55:50Z",
+      "lastReviewed": {
+        "text": "Reviewed: August 26, 2026",
+        "date": "2026-08-26",
+        "kind": "reviewed"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Snakebite: what to do",
+        "Snakebite: what NOT to do"
+      ],
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      },
+      "notes": "Also prints 'Updated: January 29, 2024'."
+    },
+    {
+      "id": "cdc-preventing-hypothermia",
+      "file": "380693c877fb57ec60d9f4d6b0ee4674f3b3e604c8efe10966ea4f900e4cf543.html",
+      "title": "Preventing Hypothermia",
+      "publisher": "Centers for Disease Control and Prevention",
+      "edition": "2026-08-25",
+      "sha256": "380693c877fb57ec60d9f4d6b0ee4674f3b3e604c8efe10966ea4f900e4cf543",
+      "origin": "url",
+      "url": "https://www.cdc.gov/winter-weather/prevention/index.html",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html",
+      "charset": null,
+      "audience": "lay",
+      "audienceStated": "For Everyone (page audience label)",
+      "audienceEvidence": {
+        "quote": "For Everyone Aug. 25, 2026",
+        "kind": "label",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "cold-injury",
+          "class": 1
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so.",
+        "attribution": "CDC's conditions (policy): credit CDC (e.g. \"Source: CDC\"); show a disclaimer that the use implies no endorsement by CDC, HHS or the U.S. Government; do not change the substantive content; state that the material is available free on the CDC website.",
+        "thirdParty": [
+          {
+            "kind": "image",
+            "path": "thermometer-in-snow photograph (no credit printed; CDC says images other than its Public Health Image Library may be licensed stock)"
+          }
+        ]
+      },
+      "rightsPolicy": "cdc-agency-materials",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
+      "retrieved": "2026-12-07T14:51:30Z",
+      "lastReviewed": {
+        "text": "Reviewed: August 25, 2026",
+        "date": "2026-08-25",
+        "kind": "reviewed"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Hypothermia: signs to look for",
+        "Hypothermia: what to do"
+      ],
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      },
+      "notes": "Also prints 'Updated: January 30, 2024'. The avoid/spot/treat infographic is an image, not page text."
+    },
+    {
+      "id": "cdc-preventing-frostbite",
+      "file": "f91693f0ee77ac71426cbb9db1f05c29f0fd86102d183da3328dac75c5c93b17.html",
+      "title": "Preventing Frostbite",
+      "publisher": "Centers for Disease Control and Prevention",
+      "edition": "2026-08-25",
+      "sha256": "f91693f0ee77ac71426cbb9db1f05c29f0fd86102d183da3328dac75c5c93b17",
+      "origin": "url",
+      "url": "https://www.cdc.gov/winter-weather/prevention/preventing-frostbite.html",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html",
+      "charset": null,
+      "audience": "lay",
+      "audienceStated": "For Everyone (page audience label)",
+      "audienceEvidence": {
+        "quote": "For Everyone Aug. 25, 2026",
+        "kind": "label",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "cold-injury",
+          "class": 1
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so.",
+        "attribution": "CDC's conditions (policy): credit CDC (e.g. \"Source: CDC\"); show a disclaimer that the use implies no endorsement by CDC, HHS or the U.S. Government; do not change the substantive content; state that the material is available free on the CDC website.",
+        "thirdParty": [
+          {
+            "kind": "image",
+            "path": "cold-hands photograph (no credit printed; CDC says images other than its Public Health Image Library may be licensed stock)"
+          }
+        ]
+      },
+      "rightsPolicy": "cdc-agency-materials",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
+      "retrieved": "2026-12-07T14:51:32Z",
+      "lastReviewed": {
+        "text": "Reviewed: August 25, 2026",
+        "date": "2026-08-25",
+        "kind": "reviewed"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Frostbite: what to do and what not to do"
+      ],
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      }
+    },
+    {
+      "id": "cdc-carbon-monoxide-basics",
+      "file": "0283c21b685dec7c0c12e3790f0322002b79a59a02f5525f2d5ba098b5ccdaaf.html",
+      "title": "Carbon Monoxide (CO) Poisoning Basics",
+      "publisher": "Centers for Disease Control and Prevention",
+      "edition": "2026-10-26",
+      "sha256": "0283c21b685dec7c0c12e3790f0322002b79a59a02f5525f2d5ba098b5ccdaaf",
+      "origin": "url",
+      "url": "https://www.cdc.gov/carbon-monoxide/about/index.html",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html",
+      "charset": null,
+      "audience": "lay",
+      "audienceStated": "For Everyone (page audience label)",
+      "audienceEvidence": {
+        "quote": "Carbon Monoxide (CO) Poisoning Basics For Everyone Oct. 26, 2026",
+        "kind": "label",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "poisoning",
+          "class": 1
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so.",
+        "attribution": "CDC's conditions (policy): credit CDC (e.g. \"Source: CDC\"); show a disclaimer that the use implies no endorsement by CDC, HHS or the U.S. Government; do not change the substantive content; state that the material is available free on the CDC website.",
+        "thirdParty": [
+          {
+            "kind": "image",
+            "path": "photographs (CO detector, technician) (no credit printed; CDC says images other than its Public Health Image Library may be licensed stock)"
+          }
+        ]
+      },
+      "rightsPolicy": "cdc-agency-materials",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
+      "retrieved": "2026-12-07T14:48:25Z",
+      "lastReviewed": {
+        "text": "Reviewed: October 26, 2026",
+        "date": "2026-10-26",
+        "kind": "reviewed"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Carbon monoxide poisoning: signs and what to do"
+      ],
+      "partial": {
+        "Carbon monoxide poisoning: signs and what to do": "symptoms and prevention only; no what-to-do steps"
+      },
+      "fetch": {
+        "tool": "python-urllib",
+        "status": 200
+      }
+    },
+    {
+      "id": "cdc-potassium-iodide",
+      "file": "50acd0f00a1751ef9e3478a4ad3e5d0fdba650710fb2ebf8fb7994bfe8e3f23d.html",
+      "title": "Potassium Iodide (KI)",
+      "publisher": "Centers for Disease Control and Prevention",
+      "edition": "2025-01-30",
+      "sha256": "50acd0f00a1751ef9e3478a4ad3e5d0fdba650710fb2ebf8fb7994bfe8e3f23d",
+      "origin": "url",
+      "url": "https://www.cdc.gov/radiation-emergencies/treatment/potassium-iodide.html",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html",
+      "charset": null,
+      "audience": "lay",
+      "audienceStated": "CDC's 'For Everyone' audience label (topic navigation; the other groups are 'Health Care Providers' and 'Public Health'); page in its Treatment section",
+      "audienceEvidence": {
+        "quote": "For Everyone About Radiation Emergencies Signs and Symptoms Contamination versus Exposure Prevention Preparing for a Radiation Emergency What to Do in Radiation Emergencies Treatment",
+        "kind": "label",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "cbrn-medical",
+          "class": 1
+        },
+        {
+          "area": "radiation-protection",
+          "class": 2
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so.",
+        "attribution": "CDC's conditions (policy): credit CDC (e.g. \"Source: CDC\"); show a disclaimer that the use implies no endorsement by CDC, HHS or the U.S. Government; do not change the substantive content; state that the material is available free on the CDC website.",
+        "thirdParty": [
+          {
+            "kind": "video",
+            "path": "two embedded YouTube videos (not stated on the page; never carded)"
+          }
+        ]
+      },
+      "rightsPolicy": "cdc-agency-materials",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
+      "retrieved": "2026-12-07T14:50:52Z",
+      "lastReviewed": {
+        "text": "January 30, 2025",
+        "date": "2025-01-30",
+        "kind": "updated",
+        "note": "unlabeled title-bar date; equals cdc:last_updated (cdc:last_reviewed is April 16, 2024)"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Potassium iodide (KI) in a radiation emergency: who, when, how much, and what it does not do"
+      ],
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      }
+    },
+    {
+      "id": "cdc-radiation-get-inside",
+      "file": "0441fcca72555aefd6f06821d32b162e20900521f90c73a32c70e119682c9da5.html",
+      "title": "What to Do: Get Inside (radiation emergencies)",
+      "publisher": "Centers for Disease Control and Prevention",
+      "edition": "2024-04-15",
+      "sha256": "0441fcca72555aefd6f06821d32b162e20900521f90c73a32c70e119682c9da5",
+      "origin": "url",
+      "url": "https://www.cdc.gov/radiation-emergencies/response/get-inside.html",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html",
+      "charset": null,
+      "audience": "lay",
+      "audienceStated": "CDC's 'For Everyone' audience label (topic navigation; the other groups are 'Health Care Providers' and 'Public Health'); page in its 'What to Do in Radiation Emergencies' section",
+      "audienceEvidence": {
+        "quote": "For Everyone About Radiation Emergencies Signs and Symptoms Contamination versus Exposure Prevention Preparing for a Radiation Emergency What to Do in Radiation Emergencies Treatment",
+        "kind": "label",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "radiation-protection",
+          "class": 1
+        },
+        {
+          "area": "emergency-preparedness",
+          "class": 2
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so.",
+        "attribution": "CDC's conditions (policy): credit CDC (e.g. \"Source: CDC\"); show a disclaimer that the use implies no endorsement by CDC, HHS or the U.S. Government; do not change the substantive content; state that the material is available free on the CDC website.",
+        "thirdParty": [
+          {
+            "kind": "video",
+            "path": "embedded YouTube video (not stated on the page; never carded)"
+          }
+        ]
+      },
+      "rightsPolicy": "cdc-agency-materials",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
+      "retrieved": "2026-12-07T14:55:52Z",
+      "lastReviewed": {
+        "text": "April 15, 2024",
+        "date": "2024-04-15",
+        "kind": "reviewed",
+        "note": "unlabeled title-bar date; equals cdc:last_reviewed (cdc:last_updated is January 10, 2024)"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Nuclear attack warning or detonation: first actions (get inside, stay inside, stay tuned)",
+        "Fallout shelter basics: where to shelter from radioactive fallout, and what shields you"
+      ],
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      }
+    },
+    {
+      "id": "cdc-make-water-safe",
+      "file": "784b6c05a5bd8f6d97db197d27e883ad1be3f3b4a20d52761c85a5cde99ae2ec.html",
+      "title": "How to Make Water Safe in an Emergency",
+      "publisher": "Centers for Disease Control and Prevention",
+      "edition": "2024-09-19",
+      "sha256": "784b6c05a5bd8f6d97db197d27e883ad1be3f3b4a20d52761c85a5cde99ae2ec",
+      "origin": "url",
+      "url": "https://www.cdc.gov/water-emergency/about/index.html",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html",
+      "charset": null,
+      "audience": "lay",
+      "audienceStated": "CDC's 'For Everyone' audience label (topic navigation; the other groups are 'Health Care Providers' and 'Public Health'); page in its 'Make Water Safe' section",
+      "audienceEvidence": {
+        "quote": "For Everyone Make Water Safe Prevent Diarrhea Communication Resources Toolkit",
+        "kind": "label",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "water-treatment",
+          "class": 1
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so.",
+        "attribution": "CDC's conditions (policy): credit CDC (e.g. \"Source: CDC\"); show a disclaimer that the use implies no endorsement by CDC, HHS or the U.S. Government; do not change the substantive content; state that the material is available free on the CDC website.",
+        "thirdParty": [
+          {
+            "kind": "image",
+            "path": "photograph of a pot of boiling water (Getty Images (file name))"
+          }
+        ]
+      },
+      "rightsPolicy": "cdc-agency-materials",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
+      "retrieved": "2026-12-07T14:55:56Z",
+      "lastReviewed": {
+        "text": "Sept. 19, 2024",
+        "date": "2024-09-19",
+        "kind": "reviewed",
+        "note": "unlabeled title-bar date; cdc:last_reviewed and cdc:last_updated are both September 19, 2024"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "How long to boil water to make it safe to drink",
+        "How much household bleach to add to make water safe to drink"
+      ],
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      }
+    },
+    {
+      "id": "cdc-emergency-water-supply",
+      "file": "8320a10549004de36d4db4c91af40887ad0fe1012f2b9665df161100afce82fa.html",
+      "title": "How to Create an Emergency Water Supply",
+      "publisher": "Centers for Disease Control and Prevention",
+      "edition": "2025-06-27",
+      "sha256": "8320a10549004de36d4db4c91af40887ad0fe1012f2b9665df161100afce82fa",
+      "origin": "url",
+      "url": "https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html",
+      "charset": null,
+      "audience": "lay",
+      "audienceStated": "CDC's 'For Everyone' audience label (topic navigation; the other groups are 'Health Care Providers' and 'Public Health'); page in its 'Make Water Safe' section",
+      "audienceEvidence": {
+        "quote": "For Everyone Make Water Safe Prevent Diarrhea Communication Resources Toolkit",
+        "kind": "label",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "water-supply",
+          "class": 1
+        },
+        {
+          "area": "emergency-preparedness",
+          "class": 2
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so.",
+        "attribution": "CDC's conditions (policy): credit CDC (e.g. \"Source: CDC\"); show a disclaimer that the use implies no endorsement by CDC, HHS or the U.S. Government; do not change the substantive content; state that the material is available free on the CDC website.",
+        "thirdParty": [
+          {
+            "kind": "image",
+            "path": "three photographs of water containers (Getty Images (file names))"
+          }
+        ]
+      },
+      "rightsPolicy": "cdc-agency-materials",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
+      "retrieved": "2026-12-07T14:55:58Z",
+      "lastReviewed": {
+        "text": "June 27, 2025",
+        "date": "2025-06-27",
+        "kind": "reviewed",
+        "note": "unlabeled title-bar date; cdc:last_reviewed and cdc:last_updated are both June 27, 2025"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Storing water for an emergency: how much, and where else to find it"
+      ],
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      }
+    },
+    {
+      "id": "cdc-rabies-prevention",
+      "file": "ef6551abe33654b0e7c2c0674b3e62f4202d48471b52b45d6ffcd9a14ecba4fd.html",
+      "title": "Rabies Prevention and Control",
+      "publisher": "Centers for Disease Control and Prevention",
+      "edition": "2025-07-01",
+      "sha256": "ef6551abe33654b0e7c2c0674b3e62f4202d48471b52b45d6ffcd9a14ecba4fd",
+      "origin": "url",
+      "url": "https://www.cdc.gov/rabies/prevention/index.html",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html",
+      "charset": null,
+      "audience": "lay",
+      "audienceStated": "CDC's 'For Everyone' audience label (topic navigation; the other groups are 'Health Care Providers' and 'Public Health'); page in its 'Prevention' section",
+      "audienceEvidence": {
+        "quote": "For Everyone About Rabies Prevention Rabies Status by Country Global Rabies",
+        "kind": "label",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "infection",
+          "class": 1
+        },
+        {
+          "area": "first-aid",
+          "class": 2
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so.",
+        "attribution": "CDC's conditions (policy): credit CDC (e.g. \"Source: CDC\"); show a disclaimer that the use implies no endorsement by CDC, HHS or the U.S. Government; do not change the substantive content; state that the material is available free on the CDC website.",
+        "thirdParty": [
+          {
+            "kind": "image",
+            "path": "photograph of a boy hugging a dog (no credit printed; CDC says images other than its Public Health Image Library may be licensed stock)"
+          }
+        ]
+      },
+      "rightsPolicy": "cdc-agency-materials",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
+      "retrieved": "2026-12-07T14:56:02Z",
+      "lastReviewed": {
+        "text": "July 1, 2025",
+        "date": "2025-07-01",
+        "kind": "reviewed",
+        "note": "unlabeled title-bar date; cdc:last_reviewed and cdc:last_updated are both July 1, 2025"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Animal bite: first aid and rabies"
+      ],
+      "partial": {
+        "Animal bite: first aid and rabies": "wash wounds with soap and water for 15 minutes and talk to a professional about rabies; no other wound care"
+      },
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      }
+    },
+    {
+      "id": "cdc-concussion-signs",
+      "file": "1a5a6adea71988e9974d718a6de853a78db0cd27a1eaff892a9ac095c1475ec7.html",
+      "title": "Signs and Symptoms of Concussion (HEADS UP)",
+      "publisher": "Centers for Disease Control and Prevention",
+      "edition": "2025-09-15",
+      "sha256": "1a5a6adea71988e9974d718a6de853a78db0cd27a1eaff892a9ac095c1475ec7",
+      "origin": "url",
+      "url": "https://www.cdc.gov/heads-up/signs-symptoms/index.html",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html",
+      "charset": null,
+      "audience": "lay",
+      "audienceStated": "Parents and caregivers of children; CDC's 'For Everyone' audience label (topic navigation; the other groups are 'Health Care Providers' and 'Public Health')",
+      "audienceEvidence": {
+        "quote": "For Everyone Concussion Basics Signs and Symptoms",
+        "kind": "label",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "first-aid",
+          "class": 2
+        },
+        {
+          "area": "pediatrics",
+          "class": 2
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so.",
+        "attribution": "CDC's conditions (policy): credit CDC (e.g. \"Source: CDC\"); show a disclaimer that the use implies no endorsement by CDC, HHS or the U.S. Government; do not change the substantive content; state that the material is available free on the CDC website.",
+        "thirdParty": [
+          {
+            "kind": "image",
+            "path": "photograph of a young woman holding her head (no credit printed; CDC says images other than its Public Health Image Library may be licensed stock)"
+          },
+          {
+            "kind": "link",
+            "path": "linked YouTube video (not stated; never carded)"
+          }
+        ]
+      },
+      "rightsPolicy": "cdc-agency-materials",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
+      "retrieved": "2026-12-07T14:50:56Z",
+      "lastReviewed": {
+        "text": "Sept. 15, 2025",
+        "date": "2025-09-15",
+        "kind": "reviewed",
+        "note": "unlabeled title-bar date; cdc:last_reviewed and cdc:last_updated are both September 15, 2025"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Head injury: warning signs of a serious problem"
+      ],
+      "partial": {
+        "Head injury: warning signs of a serious problem": "danger signs written for parents about children"
+      },
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      },
+      "notes": "Has a Footnotes/References section citing clinical literature (not lay text; not carded)."
+    },
+    {
+      "id": "cdc-treating-cholera",
+      "file": "a5a9bd7d9eff16ff588247fa7aa41d76bf5cd2fd0458ddf543e2808015240ca6.html",
+      "title": "Treating Cholera",
+      "publisher": "Centers for Disease Control and Prevention",
+      "edition": "2025-05-29",
+      "sha256": "a5a9bd7d9eff16ff588247fa7aa41d76bf5cd2fd0458ddf543e2808015240ca6",
+      "origin": "url",
+      "url": "https://www.cdc.gov/cholera/treatment/index.html",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html",
+      "charset": null,
+      "audience": "lay",
+      "audienceStated": "CDC's 'For Everyone' audience label (topic navigation; the other groups are 'Health Care Providers' and 'Public Health'); page in its 'Treatment' section",
+      "audienceEvidence": {
+        "quote": "For Everyone About Signs and Symptoms Causes Prevention Treatment Communication Resources",
+        "kind": "label",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "infection",
+          "class": 1
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so.",
+        "attribution": "CDC's conditions (policy): credit CDC (e.g. \"Source: CDC\"); show a disclaimer that the use implies no endorsement by CDC, HHS or the U.S. Government; do not change the substantive content; state that the material is available free on the CDC website.",
+        "thirdParty": [
+          {
+            "kind": "image",
+            "path": "photograph of a health care provider checking an IV drip (no credit printed; CDC says images other than its Public Health Image Library may be licensed stock)"
+          }
+        ]
+      },
+      "rightsPolicy": "cdc-agency-materials",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
+      "retrieved": "2026-12-07T14:59:29Z",
+      "lastReviewed": {
+        "text": "May 29, 2025",
+        "date": "2025-05-29",
+        "kind": "updated",
+        "note": "unlabeled title-bar date; equals cdc:last_updated (cdc:last_reviewed is April 12, 2024)"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Oral rehydration solution (ORS): home recipe and how to use it",
+        "Diarrhea in the field: what to do"
+      ],
+      "partial": {
+        "Oral rehydration solution (ORS): home recipe and how to use it": "start drinking ORS and get care; no home recipe",
+        "Diarrhea in the field: what to do": "cholera only"
+      },
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      }
+    },
+    {
+      "id": "cdc-travel-high-altitudes",
+      "file": "a5cce37a79e4a122b26604a1e6fe66b2a9793be42e2d8ea836390ebcbc0a9da7.html",
+      "title": "Travel to High Altitudes (Travelers' Health)",
+      "publisher": "Centers for Disease Control and Prevention",
+      "edition": "2022-08-16",
+      "sha256": "a5cce37a79e4a122b26604a1e6fe66b2a9793be42e2d8ea836390ebcbc0a9da7",
+      "origin": "url",
+      "url": "https://wwwnc.cdc.gov/travel/page/travel-to-high-altitudes",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html; charset=utf-8",
+      "charset": "utf-8",
+      "audience": "lay",
+      "audienceStated": "Travelers (CDC Travelers' Health, listed under 'Advice for Travelers')",
+      "audienceEvidence": {
+        "quote": "Learn the symptoms of altitude illness so that you can take steps to prevent it.",
+        "kind": "page",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "altitude-illness",
+          "class": 1
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so.",
+        "attribution": "CDC's conditions (policy): credit CDC (e.g. \"Source: CDC\"); show a disclaimer that the use implies no endorsement by CDC, HHS or the U.S. Government; do not change the substantive content; state that the material is available free on the CDC website.",
+        "thirdParty": [
+          {
+            "kind": "image",
+            "path": "photographs (mountain scene, skier) (no credit printed; CDC says images other than its Public Health Image Library may be licensed stock)"
+          }
+        ]
+      },
+      "rightsPolicy": "cdc-agency-materials",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
+      "retrieved": "2026-12-07T14:59:26Z",
+      "lastReviewed": {
+        "text": "Page last reviewed: August 16, 2022",
+        "date": "2022-08-16",
+        "kind": "reviewed"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Altitude sickness: how to recognize it (AMS, HACE, HAPE)",
+        "Altitude illness: what to do (descent first)"
+      ],
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      }
+    },
+    {
+      "id": "cdc-emergency-wound-care",
+      "file": "ee9b0b61906c5a731d6d0a8ed6c3c5ebaddf9a11f6588219e2b2c9dee2f87a6f.pdf",
+      "title": "Emergency Wound Care After a Natural Disaster (fact sheet)",
+      "publisher": "Centers for Disease Control and Prevention",
+      "edition": "2017-10-26",
+      "sha256": "ee9b0b61906c5a731d6d0a8ed6c3c5ebaddf9a11f6588219e2b2c9dee2f87a6f",
+      "origin": "url",
+      "url": "https://www.cdc.gov/disasters/hurricanes/pdf/woundcare.pdf",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "pdf",
+      "contentType": "application/pdf",
+      "charset": null,
+      "audience": "lay",
+      "audienceStated": "The public after a disaster (page addresses 'you and your family')",
+      "audienceEvidence": {
+        "quote": "Take the following steps to protect yourself and your family:",
+        "kind": "page",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "wound-care",
+          "class": 1
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so.",
+        "attribution": "CDC's conditions (policy): credit CDC (e.g. \"Source: CDC\"); show a disclaimer that the use implies no endorsement by CDC, HHS or the U.S. Government; do not change the substantive content; state that the material is available free on the CDC website.",
+        "thirdParty": []
+      },
+      "rightsPolicy": "cdc-agency-materials",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
+      "retrieved": "2026-12-07T14:59:30Z",
+      "lastReviewed": {
+        "text": "CS285676-A October 26, 2017",
+        "date": "2017-10-26",
+        "kind": "published"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Cleaning and dressing a wound",
+        "Signs that a wound is infected"
+      ],
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      },
+      "notes": "PDF because the publisher's HTML page for it only links to this PDF."
+    },
+    {
+      "id": "medlineplus-cpr",
+      "file": "33ef66ee9c051e9ab804cf0482e5fb2e94153c316ed5be0d22245f80c1081edb.html",
+      "title": "CPR (MedlinePlus health topic summary)",
+      "publisher": "National Library of Medicine",
+      "edition": "2026-07-28",
+      "sha256": "33ef66ee9c051e9ab804cf0482e5fb2e94153c316ed5be0d22245f80c1081edb",
+      "origin": "url",
+      "url": "https://medlineplus.gov/cpr.html",
+      "licence": "US government work (public domain); health-topic summary only",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html",
+      "charset": null,
+      "audience": "lay",
+      "audienceStated": "Patients and their families and friends (MedlinePlus about page)",
+      "audienceEvidence": {
+        "quote": "MedlinePlus is an online health information resource for patients and their families and friends.",
+        "kind": "site",
+        "source": "medlineplus-about"
+      },
+      "subjects": [
+        {
+          "area": "first-aid",
+          "class": 1
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. MedlinePlus lists health-topic summaries as public domain.",
+        "attribution": "Credit \"Courtesy of MedlinePlus from the National Library of Medicine\" or \"Source: MedlinePlus, National Library of Medicine\" (policy).",
+        "thirdParty": [
+          {
+            "kind": "image",
+            "path": "Topic Image beside the summary (no credit printed; MedlinePlus says images may be copyright protected)"
+          },
+          {
+            "kind": "text",
+            "path": "MEDICAL ENCYCLOPEDIA box and every /ency/ link (A.D.A.M., Inc.; MedlinePlus lists A.D.A.M. content as copyrighted)"
+          },
+          {
+            "kind": "link",
+            "path": "linked articles, videos and handouts outside the summary (their own publishers)"
+          }
+        ]
+      },
+      "rightsPolicy": "medlineplus-using-content",
+      "scope": "The health-topic summary only (the page's summary section, div#topic-summary). Everything else on the page links to other publishers' content.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
+      "retrieved": "2026-12-07T14:52:46Z",
+      "lastReviewed": {
+        "text": "Last updated July 28, 2026",
+        "date": "2026-07-28",
+        "kind": "updated"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "CPR for an adult"
+      ],
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      }
+    },
+    {
+      "id": "medlineplus-anaphylaxis",
+      "file": "b53234ea04c1223a8656863fe813a5fc14030e2333242ade9200849f0657424d.html",
+      "title": "Anaphylaxis (MedlinePlus health topic summary)",
+      "publisher": "National Library of Medicine",
+      "edition": "2025-12-04",
+      "sha256": "b53234ea04c1223a8656863fe813a5fc14030e2333242ade9200849f0657424d",
+      "origin": "url",
+      "url": "https://medlineplus.gov/anaphylaxis.html",
+      "licence": "US government work (public domain); health-topic summary only",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html",
+      "charset": null,
+      "audience": "lay",
+      "audienceStated": "Patients and their families and friends (MedlinePlus about page)",
+      "audienceEvidence": {
+        "quote": "MedlinePlus is an online health information resource for patients and their families and friends.",
+        "kind": "site",
+        "source": "medlineplus-about"
+      },
+      "subjects": [
+        {
+          "area": "first-aid",
+          "class": 1
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. MedlinePlus lists health-topic summaries as public domain.",
+        "attribution": "Credit \"Courtesy of MedlinePlus from the National Library of Medicine\" or \"Source: MedlinePlus, National Library of Medicine\" (policy).",
+        "thirdParty": [
+          {
+            "kind": "image",
+            "path": "Topic Image beside the summary (no credit printed; MedlinePlus says images may be copyright protected)"
+          },
+          {
+            "kind": "text",
+            "path": "MEDICAL ENCYCLOPEDIA box and every /ency/ link (A.D.A.M., Inc.; MedlinePlus lists A.D.A.M. content as copyrighted)"
+          },
+          {
+            "kind": "link",
+            "path": "linked articles, videos and handouts outside the summary (their own publishers)"
+          }
+        ]
+      },
+      "rightsPolicy": "medlineplus-using-content",
+      "scope": "The health-topic summary only (the page's summary section, div#topic-summary). Everything else on the page links to other publishers' content.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
+      "retrieved": "2026-12-07T14:52:37Z",
+      "lastReviewed": {
+        "text": "Last updated December 4, 2025",
+        "date": "2025-12-04",
+        "kind": "updated"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Severe allergic reaction (anaphylaxis): signs and what to do"
+      ],
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      }
+    },
+    {
+      "id": "medlineplus-head-injuries",
+      "file": "579932b8484c9b7c9944a472ecb8fbcb12cbecf7842dfe31186a1d5052d4f1f8.html",
+      "title": "Head Injuries (MedlinePlus health topic summary)",
+      "publisher": "National Library of Medicine",
+      "edition": "2024-08-08",
+      "sha256": "579932b8484c9b7c9944a472ecb8fbcb12cbecf7842dfe31186a1d5052d4f1f8",
+      "origin": "url",
+      "url": "https://medlineplus.gov/headinjuries.html",
+      "licence": "US government work (public domain); health-topic summary only",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html",
+      "charset": null,
+      "audience": "lay",
+      "audienceStated": "Patients and their families and friends (MedlinePlus about page)",
+      "audienceEvidence": {
+        "quote": "MedlinePlus is an online health information resource for patients and their families and friends.",
+        "kind": "site",
+        "source": "medlineplus-about"
+      },
+      "subjects": [
+        {
+          "area": "trauma-care",
+          "class": 1
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. MedlinePlus lists health-topic summaries as public domain.",
+        "attribution": "Credit \"Courtesy of MedlinePlus from the National Library of Medicine\" or \"Source: MedlinePlus, National Library of Medicine\" (policy).",
+        "thirdParty": [
+          {
+            "kind": "image",
+            "path": "Topic Image beside the summary (no credit printed; MedlinePlus says images may be copyright protected)"
+          },
+          {
+            "kind": "text",
+            "path": "MEDICAL ENCYCLOPEDIA box and every /ency/ link (A.D.A.M., Inc.; MedlinePlus lists A.D.A.M. content as copyrighted)"
+          },
+          {
+            "kind": "link",
+            "path": "linked articles, videos and handouts outside the summary (their own publishers)"
+          }
+        ]
+      },
+      "rightsPolicy": "medlineplus-using-content",
+      "scope": "The health-topic summary only (the page's summary section, div#topic-summary). Everything else on the page links to other publishers' content.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
+      "retrieved": "2026-12-07T14:52:56Z",
+      "lastReviewed": {
+        "text": "Last updated August 8, 2024",
+        "date": "2024-08-08",
+        "kind": "updated"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Head injury: warning signs of a serious problem"
+      ],
+      "contentSource": "Summary attribution line: NIH: National Institute of Neurological Disorders and Stroke",
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      }
+    },
+    {
+      "id": "medlineplus-dehydration",
+      "file": "467a8382cac9effe4ae2262853cab0092439290753fe79800fa8c1a2986ce14c.html",
+      "title": "Dehydration (MedlinePlus health topic summary)",
+      "publisher": "National Library of Medicine",
+      "edition": "2023-12-29",
+      "sha256": "467a8382cac9effe4ae2262853cab0092439290753fe79800fa8c1a2986ce14c",
+      "origin": "url",
+      "url": "https://medlineplus.gov/dehydration.html",
+      "licence": "US government work (public domain); health-topic summary only",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html",
+      "charset": null,
+      "audience": "lay",
+      "audienceStated": "Patients and their families and friends (MedlinePlus about page)",
+      "audienceEvidence": {
+        "quote": "MedlinePlus is an online health information resource for patients and their families and friends.",
+        "kind": "site",
+        "source": "medlineplus-about"
+      },
+      "subjects": [
+        {
+          "area": "first-aid",
+          "class": 1
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. MedlinePlus lists health-topic summaries as public domain.",
+        "attribution": "Credit \"Courtesy of MedlinePlus from the National Library of Medicine\" or \"Source: MedlinePlus, National Library of Medicine\" (policy).",
+        "thirdParty": [
+          {
+            "kind": "image",
+            "path": "Topic Image beside the summary (no credit printed; MedlinePlus says images may be copyright protected)"
+          },
+          {
+            "kind": "text",
+            "path": "MEDICAL ENCYCLOPEDIA box and every /ency/ link (A.D.A.M., Inc.; MedlinePlus lists A.D.A.M. content as copyrighted)"
+          },
+          {
+            "kind": "link",
+            "path": "linked articles, videos and handouts outside the summary (their own publishers)"
+          }
+        ]
+      },
+      "rightsPolicy": "medlineplus-using-content",
+      "scope": "The health-topic summary only (the page's summary section, div#topic-summary). Everything else on the page links to other publishers' content.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
+      "retrieved": "2026-12-07T14:52:48Z",
+      "lastReviewed": {
+        "text": "Last updated December 29, 2023",
+        "date": "2023-12-29",
+        "kind": "updated"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Signs of dehydration",
+        "Oral rehydration solution (ORS): home recipe and how to use it"
+      ],
+      "partial": {
+        "Oral rehydration solution (ORS): home recipe and how to use it": "names oral rehydration solutions for children; no recipe"
+      },
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      }
+    },
+    {
+      "id": "medlineplus-diarrhea",
+      "file": "4c9fac78eaabec0c95bfc323c8e27e61c200ec287533b42da95ba0f4144476d2.html",
+      "title": "Diarrhea (MedlinePlus health topic summary)",
+      "publisher": "National Library of Medicine",
+      "edition": "2025-06-01",
+      "sha256": "4c9fac78eaabec0c95bfc323c8e27e61c200ec287533b42da95ba0f4144476d2",
+      "origin": "url",
+      "url": "https://medlineplus.gov/diarrhea.html",
+      "licence": "US government work (public domain); health-topic summary only",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html",
+      "charset": null,
+      "audience": "lay",
+      "audienceStated": "Patients and their families and friends (MedlinePlus about page)",
+      "audienceEvidence": {
+        "quote": "MedlinePlus is an online health information resource for patients and their families and friends.",
+        "kind": "site",
+        "source": "medlineplus-about"
+      },
+      "subjects": [
+        {
+          "area": "infection",
+          "class": 1
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. MedlinePlus lists health-topic summaries as public domain.",
+        "attribution": "Credit \"Courtesy of MedlinePlus from the National Library of Medicine\" or \"Source: MedlinePlus, National Library of Medicine\" (policy).",
+        "thirdParty": [
+          {
+            "kind": "image",
+            "path": "Topic Image beside the summary (no credit printed; MedlinePlus says images may be copyright protected)"
+          },
+          {
+            "kind": "text",
+            "path": "MEDICAL ENCYCLOPEDIA box and every /ency/ link (A.D.A.M., Inc.; MedlinePlus lists A.D.A.M. content as copyrighted)"
+          },
+          {
+            "kind": "link",
+            "path": "linked articles, videos and handouts outside the summary (their own publishers)"
+          }
+        ]
+      },
+      "rightsPolicy": "medlineplus-using-content",
+      "scope": "The health-topic summary only (the page's summary section, div#topic-summary). Everything else on the page links to other publishers' content.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
+      "retrieved": "2026-12-07T14:52:49Z",
+      "lastReviewed": {
+        "text": "Last updated June 1, 2025",
+        "date": "2025-06-01",
+        "kind": "updated"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Diarrhea in the field: what to do"
+      ],
+      "contentSource": "Summary attribution line: NIH: National Institute of Diabetes and Digestive and Kidney Diseases",
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      }
+    },
+    {
+      "id": "medlineplus-shock",
+      "file": "4bc1f3d629be3ec5e60b58c6c23d188201d9bc0c9991fc99c545ffb3ca3f5f99.html",
+      "title": "Shock (MedlinePlus health topic summary)",
+      "publisher": "National Library of Medicine",
+      "edition": "2025-09-03",
+      "sha256": "4bc1f3d629be3ec5e60b58c6c23d188201d9bc0c9991fc99c545ffb3ca3f5f99",
+      "origin": "url",
+      "url": "https://medlineplus.gov/shock.html",
+      "licence": "US government work (public domain); health-topic summary only",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html",
+      "charset": null,
+      "audience": "lay",
+      "audienceStated": "Patients and their families and friends (MedlinePlus about page)",
+      "audienceEvidence": {
+        "quote": "MedlinePlus is an online health information resource for patients and their families and friends.",
+        "kind": "site",
+        "source": "medlineplus-about"
+      },
+      "subjects": [
+        {
+          "area": "first-aid",
+          "class": 1
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. MedlinePlus lists health-topic summaries as public domain.",
+        "attribution": "Credit \"Courtesy of MedlinePlus from the National Library of Medicine\" or \"Source: MedlinePlus, National Library of Medicine\" (policy).",
+        "thirdParty": [
+          {
+            "kind": "image",
+            "path": "Topic Image beside the summary (no credit printed; MedlinePlus says images may be copyright protected)"
+          },
+          {
+            "kind": "text",
+            "path": "MEDICAL ENCYCLOPEDIA box and every /ency/ link (A.D.A.M., Inc.; MedlinePlus lists A.D.A.M. content as copyrighted)"
+          },
+          {
+            "kind": "link",
+            "path": "linked articles, videos and handouts outside the summary (their own publishers)"
+          }
+        ]
+      },
+      "rightsPolicy": "medlineplus-using-content",
+      "scope": "The health-topic summary only (the page's summary section, div#topic-summary). Everything else on the page links to other publishers' content.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
+      "retrieved": "2026-12-07T14:53:02Z",
+      "lastReviewed": {
+        "text": "Last updated September 3, 2025",
+        "date": "2025-09-03",
+        "kind": "updated"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Shock: how to recognize it and what to do"
+      ],
+      "partial": {
+        "Shock: how to recognize it and what to do": "signs and 'get help'; no first-aid steps"
+      },
+      "contentSource": "Summary attribution line: NIH: National Heart, Lung, and Blood Institute",
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      }
+    },
+    {
+      "id": "medlineplus-spider-bites",
+      "file": "c5fda67a1e2df7b6ec711c06deba208493e5a8cb723462d448a82422e3dcb28c.html",
+      "title": "Spider Bites (MedlinePlus health topic summary)",
+      "publisher": "National Library of Medicine",
+      "edition": "2023-03-09",
+      "sha256": "c5fda67a1e2df7b6ec711c06deba208493e5a8cb723462d448a82422e3dcb28c",
+      "origin": "url",
+      "url": "https://medlineplus.gov/spiderbites.html",
+      "licence": "US government work (public domain); health-topic summary only",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html",
+      "charset": null,
+      "audience": "lay",
+      "audienceStated": "Patients and their families and friends (MedlinePlus about page)",
+      "audienceEvidence": {
+        "quote": "MedlinePlus is an online health information resource for patients and their families and friends.",
+        "kind": "site",
+        "source": "medlineplus-about"
+      },
+      "subjects": [
+        {
+          "area": "envenomation",
+          "class": 1
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. MedlinePlus lists health-topic summaries as public domain.",
+        "attribution": "Credit \"Courtesy of MedlinePlus from the National Library of Medicine\" or \"Source: MedlinePlus, National Library of Medicine\" (policy).",
+        "thirdParty": [
+          {
+            "kind": "image",
+            "path": "Topic Image beside the summary (no credit printed; MedlinePlus says images may be copyright protected)"
+          },
+          {
+            "kind": "text",
+            "path": "MEDICAL ENCYCLOPEDIA box and every /ency/ link (A.D.A.M., Inc.; MedlinePlus lists A.D.A.M. content as copyrighted)"
+          },
+          {
+            "kind": "link",
+            "path": "linked articles, videos and handouts outside the summary (their own publishers)"
+          }
+        ]
+      },
+      "rightsPolicy": "medlineplus-using-content",
+      "scope": "The health-topic summary only (the page's summary section, div#topic-summary). Everything else on the page links to other publishers' content.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
+      "retrieved": "2026-12-07T14:53:05Z",
+      "lastReviewed": {
+        "text": "Last updated March 9, 2023",
+        "date": "2023-03-09",
+        "kind": "updated"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Spider bites and scorpion stings: what to do"
+      ],
+      "partial": {
+        "Spider bites and scorpion stings: what to do": "spiders only"
+      },
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      }
+    },
+    {
+      "id": "medlineplus-sprains-strains",
+      "file": "e26cd57577d9897c9cd5d889eaf924ad67222318e60699a741991a331c879aa1.html",
+      "title": "Sprains and Strains (MedlinePlus health topic summary)",
+      "publisher": "National Library of Medicine",
+      "edition": "2025-09-22",
+      "sha256": "e26cd57577d9897c9cd5d889eaf924ad67222318e60699a741991a331c879aa1",
+      "origin": "url",
+      "url": "https://medlineplus.gov/sprainsandstrains.html",
+      "licence": "US government work (public domain); health-topic summary only",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html",
+      "charset": null,
+      "audience": "lay",
+      "audienceStated": "Patients and their families and friends (MedlinePlus about page)",
+      "audienceEvidence": {
+        "quote": "MedlinePlus is an online health information resource for patients and their families and friends.",
+        "kind": "site",
+        "source": "medlineplus-about"
+      },
+      "subjects": [
+        {
+          "area": "first-aid",
+          "class": 1
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. MedlinePlus lists health-topic summaries as public domain.",
+        "attribution": "Credit \"Courtesy of MedlinePlus from the National Library of Medicine\" or \"Source: MedlinePlus, National Library of Medicine\" (policy).",
+        "thirdParty": [
+          {
+            "kind": "image",
+            "path": "Topic Image beside the summary (no credit printed; MedlinePlus says images may be copyright protected)"
+          },
+          {
+            "kind": "text",
+            "path": "MEDICAL ENCYCLOPEDIA box and every /ency/ link (A.D.A.M., Inc.; MedlinePlus lists A.D.A.M. content as copyrighted)"
+          },
+          {
+            "kind": "link",
+            "path": "linked articles, videos and handouts outside the summary (their own publishers)"
+          }
+        ]
+      },
+      "rightsPolicy": "medlineplus-using-content",
+      "scope": "The health-topic summary only (the page's summary section, div#topic-summary). Everything else on the page links to other publishers' content.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
+      "retrieved": "2026-12-07T14:53:07Z",
+      "lastReviewed": {
+        "text": "Last updated September 22, 2025",
+        "date": "2025-09-22",
+        "kind": "updated"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Care for a sprain or strain (RICE)"
+      ],
+      "partial": {
+        "Care for a sprain or strain (RICE)": "names rest, ice, compression and medicines; no elevation or how-to"
+      },
+      "contentSource": "Summary attribution line: NIH: National Institute of Arthritis and Musculoskeletal and Skin Diseases",
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      }
+    },
+    {
+      "id": "medlineplus-animal-bites",
+      "file": "df8d1351a758771a21dc28cf1cbcb2112f13740e5a3777d1ffca0f030e0469e8.html",
+      "title": "Animal Bites (MedlinePlus health topic summary)",
+      "publisher": "National Library of Medicine",
+      "edition": "2021-09-08",
+      "sha256": "df8d1351a758771a21dc28cf1cbcb2112f13740e5a3777d1ffca0f030e0469e8",
+      "origin": "url",
+      "url": "https://medlineplus.gov/animalbites.html",
+      "licence": "US government work (public domain); health-topic summary only",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html",
+      "charset": null,
+      "audience": "lay",
+      "audienceStated": "Patients and their families and friends (MedlinePlus about page)",
+      "audienceEvidence": {
+        "quote": "MedlinePlus is an online health information resource for patients and their families and friends.",
+        "kind": "site",
+        "source": "medlineplus-about"
+      },
+      "subjects": [
+        {
+          "area": "first-aid",
+          "class": 1
+        },
+        {
+          "area": "infection",
+          "class": 2
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. MedlinePlus lists health-topic summaries as public domain.",
+        "attribution": "Credit \"Courtesy of MedlinePlus from the National Library of Medicine\" or \"Source: MedlinePlus, National Library of Medicine\" (policy).",
+        "thirdParty": [
+          {
+            "kind": "image",
+            "path": "Topic Image beside the summary (no credit printed; MedlinePlus says images may be copyright protected)"
+          },
+          {
+            "kind": "text",
+            "path": "MEDICAL ENCYCLOPEDIA box and every /ency/ link (A.D.A.M., Inc.; MedlinePlus lists A.D.A.M. content as copyrighted)"
+          },
+          {
+            "kind": "link",
+            "path": "linked articles, videos and handouts outside the summary (their own publishers)"
+          }
+        ]
+      },
+      "rightsPolicy": "medlineplus-using-content",
+      "scope": "The health-topic summary only (the page's summary section, div#topic-summary). Everything else on the page links to other publishers' content.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
+      "retrieved": "2026-12-07T14:52:39Z",
+      "lastReviewed": {
+        "text": "Last updated September 8, 2021",
+        "date": "2021-09-08",
+        "kind": "updated"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Animal bite: first aid and rabies"
+      ],
+      "partial": {
+        "Animal bite: first aid and rabies": "clean with soap and water, get care if needed; no rabies steps"
+      },
+      "contentSource": "Summary attribution line: Centers for Disease Control and Prevention",
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      },
+      "notes": "Not independent of CDC: the summary is attributed to CDC."
+    },
+    {
+      "id": "medlineplus-choking",
+      "file": "3ac3bf2fc984f27cd7da850bfab40b0668caa09bfb0d32c70431cc1ee9fd0a45.html",
+      "title": "Choking (MedlinePlus health topic summary)",
+      "publisher": "National Library of Medicine",
+      "edition": "2024-10-16",
+      "sha256": "3ac3bf2fc984f27cd7da850bfab40b0668caa09bfb0d32c70431cc1ee9fd0a45",
+      "origin": "url",
+      "url": "https://medlineplus.gov/choking.html",
+      "licence": "US government work (public domain); health-topic summary only",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html",
+      "charset": null,
+      "audience": "lay",
+      "audienceStated": "Patients and their families and friends (MedlinePlus about page)",
+      "audienceEvidence": {
+        "quote": "MedlinePlus is an online health information resource for patients and their families and friends.",
+        "kind": "site",
+        "source": "medlineplus-about"
+      },
+      "subjects": [
+        {
+          "area": "first-aid",
+          "class": 1
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. MedlinePlus lists health-topic summaries as public domain.",
+        "attribution": "Credit \"Courtesy of MedlinePlus from the National Library of Medicine\" or \"Source: MedlinePlus, National Library of Medicine\" (policy).",
+        "thirdParty": [
+          {
+            "kind": "image",
+            "path": "Topic Image beside the summary (no credit printed; MedlinePlus says images may be copyright protected)"
+          },
+          {
+            "kind": "text",
+            "path": "MEDICAL ENCYCLOPEDIA box and every /ency/ link (A.D.A.M., Inc.; MedlinePlus lists A.D.A.M. content as copyrighted)"
+          },
+          {
+            "kind": "link",
+            "path": "linked articles, videos and handouts outside the summary (their own publishers)"
+          }
+        ]
+      },
+      "rightsPolicy": "medlineplus-using-content",
+      "scope": "The health-topic summary only (the page's summary section, div#topic-summary). Everything else on the page links to other publishers' content.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
+      "retrieved": "2026-12-07T14:52:45Z",
+      "lastReviewed": {
+        "text": "Last updated October 16, 2024",
+        "date": "2024-10-16",
+        "kind": "updated"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Choking adult: clearing a blocked airway"
+      ],
+      "partial": {
+        "Choking adult: clearing a blocked airway": "names back blows, abdominal thrusts and CPR; no steps"
+      },
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      }
+    },
+    {
+      "id": "medlineplus-eye-injuries",
+      "file": "aec9c2a1a84c7223675726667450bf91f3e128d0b471f0725189de9862e4f567.html",
+      "title": "Eye Injuries (MedlinePlus health topic summary)",
+      "publisher": "National Library of Medicine",
+      "edition": "2019-07-26",
+      "sha256": "aec9c2a1a84c7223675726667450bf91f3e128d0b471f0725189de9862e4f567",
+      "origin": "url",
+      "url": "https://medlineplus.gov/eyeinjuries.html",
+      "licence": "US government work (public domain); health-topic summary only",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html",
+      "charset": null,
+      "audience": "lay",
+      "audienceStated": "Patients and their families and friends (MedlinePlus about page)",
+      "audienceEvidence": {
+        "quote": "MedlinePlus is an online health information resource for patients and their families and friends.",
+        "kind": "site",
+        "source": "medlineplus-about"
+      },
+      "subjects": [
+        {
+          "area": "eye-injury",
+          "class": 1
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. MedlinePlus lists health-topic summaries as public domain.",
+        "attribution": "Credit \"Courtesy of MedlinePlus from the National Library of Medicine\" or \"Source: MedlinePlus, National Library of Medicine\" (policy).",
+        "thirdParty": [
+          {
+            "kind": "image",
+            "path": "Topic Image beside the summary (no credit printed; MedlinePlus says images may be copyright protected)"
+          },
+          {
+            "kind": "text",
+            "path": "MEDICAL ENCYCLOPEDIA box and every /ency/ link (A.D.A.M., Inc.; MedlinePlus lists A.D.A.M. content as copyrighted)"
+          },
+          {
+            "kind": "link",
+            "path": "linked articles, videos and handouts outside the summary (their own publishers)"
+          }
+        ]
+      },
+      "rightsPolicy": "medlineplus-using-content",
+      "scope": "The health-topic summary only (the page's summary section, div#topic-summary). Everything else on the page links to other publishers' content.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
+      "retrieved": "2026-12-07T14:52:51Z",
+      "lastReviewed": {
+        "text": "Last updated July 26, 2019",
+        "date": "2019-07-26",
+        "kind": "updated"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "First aid for an eye injury"
+      ],
+      "partial": {
+        "First aid for an eye injury": "chemical burns only: wash the eye out while waiting for help"
+      },
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      }
+    },
+    {
+      "id": "ready-build-a-kit",
+      "file": "0bb99b71c7e710e2185a93519985d8b53e3898a93591f3579016b4402e3b69e4.html",
+      "title": "Build A Kit (Ready.gov)",
+      "publisher": "Federal Emergency Management Agency",
+      "edition": "2026-07-01",
+      "sha256": "0bb99b71c7e710e2185a93519985d8b53e3898a93591f3579016b4402e3b69e4",
+      "origin": "url",
+      "url": "https://www.ready.gov/kit",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html; charset=utf-8",
+      "charset": "utf-8",
+      "audience": "lay",
+      "audienceStated": "Households (page addresses 'your household' and 'your family')",
+      "audienceEvidence": {
+        "quote": "A disaster supplies kit is a collection of basic items your household may need in the event of an emergency.",
+        "kind": "page",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "emergency-preparedness",
+          "class": 1
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. FEMA: most material is free of copyright.",
+        "attribution": "Cite FEMA / Ready.gov with a link back (appreciated, policy); FEMA licenses some photos and graphics, so check credits.",
+        "thirdParty": []
+      },
+      "rightsPolicy": "fema-website-information",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
+      "retrieved": "2026-12-07T14:51:07Z",
+      "lastReviewed": {
+        "text": "Last Updated: 07/01/2026",
+        "date": "2026-07-01",
+        "kind": "updated"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Emergency supply kit (go-kit): what FEMA says to pack"
+      ],
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      },
+      "notes": "Embeds the DHS National Terrorism Advisory System widget (federal; not carded)."
+    },
+    {
+      "id": "ready-water",
+      "file": "2a65514400c763f28f02c95d9bd346dc383c1f1853f06f6ccb6286fc349753d4.html",
+      "title": "Water (Ready.gov)",
+      "publisher": "Federal Emergency Management Agency",
+      "edition": "2021-02-22",
+      "sha256": "2a65514400c763f28f02c95d9bd346dc383c1f1853f06f6ccb6286fc349753d4",
+      "origin": "url",
+      "url": "https://www.ready.gov/water",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html; charset=utf-8",
+      "charset": "utf-8",
+      "audience": "lay",
+      "audienceStated": "Households (page addresses 'your family')",
+      "audienceEvidence": {
+        "quote": "Prepare yourself by building a supply of water that will meet your family’s needs during an emergency.",
+        "kind": "page",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "water-supply",
+          "class": 1
+        },
+        {
+          "area": "water-treatment",
+          "class": 1
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. FEMA: most material is free of copyright.",
+        "attribution": "Cite FEMA / Ready.gov with a link back (appreciated, policy); FEMA licenses some photos and graphics, so check credits.",
+        "thirdParty": []
+      },
+      "rightsPolicy": "fema-website-information",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
+      "retrieved": "2026-12-07T14:58:07Z",
+      "lastReviewed": {
+        "text": "Last Updated: 02/22/2021",
+        "date": "2021-02-22",
+        "kind": "updated"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Storing water for an emergency: how much, and where else to find it",
+        "How long to boil water to make it safe to drink",
+        "How much household bleach to add to make water safe to drink"
+      ],
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      }
+    },
+    {
+      "id": "ready-food",
+      "file": "0f5a6d813334f895ee99a9186ce269cb7810f2a36d69f8a717639a3df46dbd94.html",
+      "title": "Food (Ready.gov)",
+      "publisher": "Federal Emergency Management Agency",
+      "edition": "2026-03-12",
+      "sha256": "0f5a6d813334f895ee99a9186ce269cb7810f2a36d69f8a717639a3df46dbd94",
+      "origin": "url",
+      "url": "https://www.ready.gov/food",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html; charset=utf-8",
+      "charset": "utf-8",
+      "audience": "lay",
+      "audienceStated": "Households (page addresses 'your family')",
+      "audienceEvidence": {
+        "quote": "Choose foods your family will eat.",
+        "kind": "page",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "food-safety",
+          "class": 1
+        },
+        {
+          "area": "emergency-preparedness",
+          "class": 2
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. FEMA: most material is free of copyright.",
+        "attribution": "Cite FEMA / Ready.gov with a link back (appreciated, policy); FEMA licenses some photos and graphics, so check credits.",
+        "thirdParty": []
+      },
+      "rightsPolicy": "fema-website-information",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
+      "retrieved": "2026-12-07T14:58:08Z",
+      "lastReviewed": {
+        "text": "Last Updated: 03/12/2026",
+        "date": "2026-03-12",
+        "kind": "updated"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Emergency food supply: what to store and how to keep it safe"
+      ],
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      }
+    },
+    {
+      "id": "ready-radiation",
+      "file": "97d049fec116f4463737790a2bd9cf60ac515f9c29ae61ed4e6cefe6dce62bfa.html",
+      "title": "Radiation Emergencies (Ready.gov)",
+      "publisher": "Federal Emergency Management Agency",
+      "edition": "2025-01-07",
+      "sha256": "97d049fec116f4463737790a2bd9cf60ac515f9c29ae61ed4e6cefe6dce62bfa",
+      "origin": "url",
+      "url": "https://www.ready.gov/radiation",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html; charset=utf-8",
+      "charset": "utf-8",
+      "audience": "lay",
+      "audienceStated": "Households (page addresses 'your family')",
+      "audienceEvidence": {
+        "quote": "You can keep your family safe by knowing what to do and being prepared if an incident occurs.",
+        "kind": "page",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "radiation-protection",
+          "class": 1
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. FEMA: most material is free of copyright.",
+        "attribution": "Cite FEMA / Ready.gov with a link back (appreciated, policy); FEMA licenses some photos and graphics, so check credits.",
+        "thirdParty": []
+      },
+      "rightsPolicy": "fema-website-information",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
+      "retrieved": "2026-12-07T14:58:10Z",
+      "lastReviewed": {
+        "text": "Last Updated: 01/07/2025",
+        "date": "2025-01-07",
+        "kind": "updated"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Nuclear attack warning or detonation: first actions (get inside, stay inside, stay tuned)",
+        "Fallout shelter basics: where to shelter from radioactive fallout, and what shields you"
+      ],
+      "fetch": {
+        "tool": "curl",
+        "status": 200,
+        "requested": "https://www.ready.gov/nuclear-explosion"
+      }
+    },
+    {
+      "id": "ready-burns",
+      "file": "0b6d8eb4df3a44f26ba63a391d0ffe904dc0578d800abb6e2a574794f811c881.html",
+      "title": "Preventing and Treating Burns (Ready.gov)",
+      "publisher": "Federal Emergency Management Agency",
+      "edition": "2023-08-31",
+      "sha256": "0b6d8eb4df3a44f26ba63a391d0ffe904dc0578d800abb6e2a574794f811c881",
+      "origin": "url",
+      "url": "https://www.ready.gov/preventing-and-treating-burns",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [
+        "rights-unverified"
+      ],
+      "format": "html",
+      "contentType": "text/html; charset=utf-8",
+      "charset": "utf-8",
+      "audience": "lay",
+      "audienceStated": "Households (minor burns cared for at home)",
+      "audienceEvidence": {
+        "quote": "You can care for most minor first or second-degree burns at home.",
+        "kind": "page",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "burns",
+          "class": 1
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. FEMA: most material is free of copyright.",
+        "attribution": "Cite FEMA / Ready.gov with a link back (appreciated, policy); FEMA licenses some photos and graphics, so check credits.",
+        "thirdParty": []
+      },
+      "rightsPolicy": "fema-website-information",
+      "scope": "Not carded: until the care text is shown to be FEMA's own (rights unverified; its aftercare wording may resemble a commercial health encyclopedia's).",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
+      "retrieved": "2026-12-07T14:58:12Z",
+      "lastReviewed": {
+        "text": "Last Updated: 08/31/2023",
+        "date": "2023-08-31",
+        "kind": "updated"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "First aid for a burn"
+      ],
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      },
+      "notes": "Cites an NIH statistic."
+    },
+    {
+      "id": "ready-until-help-arrives",
+      "file": "dfd40fef7c0ee4cd8381d8a2eea41f82811f6c440f792b562bda4b30dfd45680.pdf",
+      "title": "Until Help Arrives, web tutorial (Version 1.0)",
+      "publisher": "Federal Emergency Management Agency",
+      "edition": null,
+      "sha256": "dfd40fef7c0ee4cd8381d8a2eea41f82811f6c440f792b562bda4b30dfd45680",
+      "origin": "url",
+      "url": "https://www.ready.gov/sites/default/files/2020-07/until-help-arrives-web-tutorial.pdf",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "pdf",
+      "contentType": "application/pdf",
+      "charset": null,
+      "audience": "lay",
+      "audienceStated": "Bystanders: members of the public",
+      "audienceEvidence": {
+        "quote": "this film calls on all Americans to remake what it means to be a bystander",
+        "kind": "page",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "first-aid",
+          "class": 1
+        },
+        {
+          "area": "trauma-care",
+          "class": 2
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. FEMA: most material is free of copyright.",
+        "attribution": "Cite FEMA / Ready.gov with a link back (appreciated, policy); FEMA licenses some photos and graphics, so check credits.",
+        "thirdParty": [
+          {
+            "kind": "text",
+            "path": "video transcripts quoting named clinicians and interviewees (e.g. Dr. Lutz, Dr. E. Reed Smith) (speakers named in the transcript; quoted speech is not carded)"
+          },
+          {
+            "kind": "image",
+            "path": "images and the step-by-step tourniquet list graphic (not stated)"
+          }
+        ]
+      },
+      "rightsPolicy": "ready-publications",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
+      "retrieved": "2026-12-07T15:02:26Z",
+      "lastReviewed": null,
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Severe bleeding from an arm or leg",
+        "Shock: how to recognize it and what to do"
+      ],
+      "partial": {
+        "Severe bleeding from an arm or leg": "pressure steps and when to use a tourniquet are in the text; the step-by-step tourniquet list is not in the text layer",
+        "Shock: how to recognize it and what to do": "keep the injured person warm to lower the risk of shock; no recognition"
+      },
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      },
+      "notes": "No printed date (Version 1.0; '2020-07' in the URL is an upload folder). PDF because the HTML page ready.gov/you-are-help-until-help-arrives redirects to community.fema.gov, whose name does not resolve."
+    },
+    {
+      "id": "nws-heat-illness",
+      "file": "7c046e14b553ec44a7a94bae146a604771a9b1e962042f7eb55a9879d7750690.html",
+      "title": "Heat Cramps, Exhaustion, Stroke (NWS)",
+      "publisher": "National Oceanic and Atmospheric Administration",
+      "edition": null,
+      "sha256": "7c046e14b553ec44a7a94bae146a604771a9b1e962042f7eb55a9879d7750690",
+      "origin": "url",
+      "url": "https://www.weather.gov/safety/heat-illness",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html; charset=UTF-8",
+      "charset": "UTF-8",
+      "audience": "lay",
+      "audienceStated": "The public (page addresses 'you or someone you care about')",
+      "audienceEvidence": {
+        "quote": "body temperatures rise and you or someone you care about may experience a heat-related illness.",
+        "kind": "page",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "heat-illness",
+          "class": 1
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so.",
+        "attribution": "NWS terms (policy): do not claim it as your own, do not imply NOAA/NWS endorsement, and do not present modified content as official government material. Credit the National Weather Service.",
+        "thirdParty": []
+      },
+      "rightsPolicy": "nws-disclaimer",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
+      "retrieved": "2026-12-07T14:48:20Z",
+      "lastReviewed": null,
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Heat exhaustion: signs and first aid",
+        "Heat stroke: signs and what to do"
+      ],
+      "contentSource": "The Centers for Disease Control and Prevention (CDC) provides a list of warning signs and symptoms of heat illness, and recommended first aid steps.",
+      "fetch": {
+        "tool": "python-urllib",
+        "status": 200
+      },
+      "notes": "Not independent of CDC: the page says its symptoms and first-aid steps come from CDC. No printed date (NWS pages print none)."
+    },
+    {
+      "id": "nws-lightning-outdoors",
+      "file": "1d82ddc4e7fc7da059bf25b39575e106609e295c585d914b950fa6403321dece.html",
+      "title": "Lightning: when a safe building or vehicle is nearby (NWS)",
+      "publisher": "National Oceanic and Atmospheric Administration",
+      "edition": null,
+      "sha256": "1d82ddc4e7fc7da059bf25b39575e106609e295c585d914b950fa6403321dece",
+      "origin": "url",
+      "url": "https://www.weather.gov/safety/lightning-outdoors",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html; charset=UTF-8",
+      "charset": "UTF-8",
+      "audience": "lay",
+      "audienceStated": "The public (NWS lightning safety resources)",
+      "audienceEvidence": {
+        "quote": "They provide easy-to-understand infographics, educational materials, and social media content to help the public better prepare for and understand the impacts of lightning.",
+        "kind": "site",
+        "source": "nws-lightning-hazards"
+      },
+      "subjects": [
+        {
+          "area": "weather",
+          "class": 1
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so.",
+        "attribution": "NWS terms (policy): do not claim it as your own, do not imply NOAA/NWS endorsement, and do not present modified content as official government material. Credit the National Weather Service.",
+        "thirdParty": []
+      },
+      "rightsPolicy": "nws-disclaimer",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
+      "retrieved": "2026-12-07T14:54:38Z",
+      "lastReviewed": null,
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Lightning and thunderstorms: what to do"
+      ],
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      },
+      "notes": "Links to NOLS tips (link only, not carded). No printed date."
+    },
+    {
+      "id": "noaa-rip-current-safety",
+      "file": "71ea4e30a067c1560fe2980f2702df23808a93f197fd39e84e328faac615cf76.html",
+      "title": "Rip Current Safety (NOAA JetStream)",
+      "publisher": "National Oceanic and Atmospheric Administration",
+      "edition": "2023-07-11",
+      "sha256": "71ea4e30a067c1560fe2980f2702df23808a93f197fd39e84e328faac615cf76",
+      "origin": "url",
+      "url": "https://www.noaa.gov/jetstream/ocean/rip-currents/rip-current-safety",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html; charset=UTF-8",
+      "charset": "UTF-8",
+      "audience": "lay",
+      "audienceStated": "Beachgoers (page addresses 'you')",
+      "audienceEvidence": {
+        "quote": "If you need help, yell and wave for assistance.",
+        "kind": "page",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "drowning",
+          "class": 1
+        },
+        {
+          "area": "weather",
+          "class": 2
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so.",
+        "attribution": "NWS terms (policy): do not claim it as your own, do not imply NOAA/NWS endorsement, and do not present modified content as official government material. Credit the National Weather Service.",
+        "thirdParty": [
+          {
+            "kind": "image",
+            "path": "rip current safety poster image (NOAA / United States Lifesaving Association partnership; not carded)"
+          }
+        ]
+      },
+      "rightsPolicy": "nws-disclaimer",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
+      "retrieved": "2026-12-07T14:59:33Z",
+      "lastReviewed": {
+        "text": "Last updated July 11, 2023",
+        "date": "2023-07-11",
+        "kind": "updated"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Drowning: rescue and first care"
+      ],
+      "partial": {
+        "Drowning: rescue and first care": "rip currents only: get a lifeguard or call 9-1-1, throw something that floats; no in-water rescue or first care"
+      },
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      },
+      "notes": "noaa.gov/disclaimer has no copyright statement; the rights policy cited is the NWS disclaimer (NWS is part of NOAA). Basis is 17 U.S.C. 105, so it is not flagged."
+    },
+    {
+      "id": "nps-romo-acute-mountain-sickness",
+      "file": "38684de08193ecab61a05337ea48f07212b38f122fc5304b5009ce21e056fcee.html",
+      "title": "Acute Mountain Sickness (Rocky Mountain NP)",
+      "publisher": "National Park Service",
+      "edition": "2012-03-31",
+      "sha256": "38684de08193ecab61a05337ea48f07212b38f122fc5304b5009ce21e056fcee",
+      "origin": "url",
+      "url": "https://www.nps.gov/romo/acute_mountain_sickness.htm",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html;charset=UTF-8",
+      "charset": "UTF-8",
+      "audience": "lay",
+      "audienceStated": "Park visitors",
+      "audienceEvidence": {
+        "quote": "Every year, rangers in Rocky Mountain National Park treat countless park visitors with headaches, nausea, dizziness, and a host of other ailments.",
+        "kind": "page",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "altitude-illness",
+          "class": 1
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. NPS: material it created is generally public domain unless otherwise indicated.",
+        "attribution": "Credit the National Park Service; items marked as others' work are excluded (policy).",
+        "thirdParty": []
+      },
+      "rightsPolicy": "nps-disclaimer",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
+      "retrieved": "2026-12-07T14:59:35Z",
+      "lastReviewed": {
+        "text": "Last updated: March 31, 2012",
+        "date": "2012-03-31",
+        "kind": "updated"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Altitude sickness: how to recognize it (AMS, HACE, HAPE)",
+        "Altitude illness: what to do (descent first)"
+      ],
+      "partial": {
+        "Altitude sickness: how to recognize it (AMS, HACE, HAPE)": "acute mountain sickness only; no HACE or HAPE",
+        "Altitude illness: what to do (descent first)": "descend and rest; no HACE or HAPE specifics"
+      },
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      },
+      "notes": "Old (2012). Its ascent advice differs from CDC Travelers' Health (currency step decides)."
+    },
+    {
+      "id": "nps-safe-river-crossings",
+      "file": "8acd0d99a19a737ac7704bf207ed80156e9d239021899d4fab598c985676cd46.html",
+      "title": "Safe River Crossings",
+      "publisher": "National Park Service",
+      "edition": "2024-04-30",
+      "sha256": "8acd0d99a19a737ac7704bf207ed80156e9d239021899d4fab598c985676cd46",
+      "origin": "url",
+      "url": "https://www.nps.gov/articles/safe-river-crossings.htm",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html;charset=UTF-8",
+      "charset": "UTF-8",
+      "audience": "lay",
+      "audienceStated": "Wilderness hikers",
+      "audienceEvidence": {
+        "quote": "Knowing how to cross rivers safely is an essential skill to master for wilderness travel in many national parks like Lake Clark National Park and Preserve.",
+        "kind": "page",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "survival",
+          "class": 1
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. NPS: material it created is generally public domain unless otherwise indicated.",
+        "attribution": "Credit the National Park Service; items marked as others' work are excluded (policy).",
+        "thirdParty": []
+      },
+      "rightsPolicy": "nps-disclaimer",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
+      "retrieved": "2026-12-07T14:59:37Z",
+      "lastReviewed": {
+        "text": "Last updated: April 30, 2024",
+        "date": "2024-04-30",
+        "kind": "updated"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Crossing a river or stream on foot"
+      ],
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      },
+      "notes": "Written for Alaska parks (Lake Clark)."
+    },
+    {
+      "id": "nps-7-ways-watch-wildlife",
+      "file": "cdc98a44fccfb4afd44bc456669d909003c4798638950d9a992c05b819cacbde.html",
+      "title": "7 Ways to Safely Watch Wildlife",
+      "publisher": "National Park Service",
+      "edition": "2024-09-09",
+      "sha256": "cdc98a44fccfb4afd44bc456669d909003c4798638950d9a992c05b819cacbde",
+      "origin": "url",
+      "url": "https://www.nps.gov/subjects/watchingwildlife/7ways.htm",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html;charset=UTF-8",
+      "charset": "UTF-8",
+      "audience": "lay",
+      "audienceStated": "Park visitors",
+      "audienceEvidence": {
+        "quote": "When you go out into a national park, it’s your responsibility to keep yourself, your family, and the wildlife safe.",
+        "kind": "page",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "wildlife",
+          "class": 1
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. NPS: material it created is generally public domain unless otherwise indicated.",
+        "attribution": "Credit the National Park Service; items marked as others' work are excluded (policy).",
+        "thirdParty": []
+      },
+      "rightsPolicy": "nps-disclaimer",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
+      "retrieved": "2026-12-07T14:59:38Z",
+      "lastReviewed": {
+        "text": "Last updated: September 9, 2024",
+        "date": "2024-09-09",
+        "kind": "updated"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Wild and dangerous animals: keep your distance",
+        "Storing food in camp: keeping animals, birds and insects out of it"
+      ],
+      "partial": {
+        "Storing food in camp: keeping animals, birds and insects out of it": "store food and trash securely; no methods"
+      },
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      }
+    },
+    {
+      "id": "nps-campfires",
+      "file": "8222659c5b6d9a34315cbf18c439458242db5ec5863cafa1dc7eaf3040982e9d.html",
+      "title": "Campfires",
+      "publisher": "National Park Service",
+      "edition": "2017-04-17",
+      "sha256": "8222659c5b6d9a34315cbf18c439458242db5ec5863cafa1dc7eaf3040982e9d",
+      "origin": "url",
+      "url": "https://www.nps.gov/articles/campfires.htm",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html;charset=UTF-8",
+      "charset": "UTF-8",
+      "audience": "lay",
+      "audienceStated": "Park visitors (campers)",
+      "audienceEvidence": {
+        "quote": "Ask at the visitor center or contact the park before you visit so you know any relevant rules.",
+        "kind": "page",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "camp-management",
+          "class": 1
+        },
+        {
+          "area": "wildland-fire",
+          "class": 2
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. NPS: material it created is generally public domain unless otherwise indicated.",
+        "attribution": "Credit the National Park Service; items marked as others' work are excluded (policy).",
+        "thirdParty": []
+      },
+      "rightsPolicy": "nps-disclaimer",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
+      "retrieved": "2026-12-07T14:59:40Z",
+      "lastReviewed": {
+        "text": "Last updated: April 17, 2017",
+        "date": "2017-04-17",
+        "kind": "updated"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Ways to start a fire: matches, lighter, metal match, battery, lens, flint and steel, friction",
+        "Tinder, kindling and fuel: what each is and how much to gather"
+      ],
+      "partial": {
+        "Ways to start a fire: matches, lighter, metal match, battery, lens, flint and steel, friction": "matches or a lighter on firestarter only",
+        "Tinder, kindling and fuel: what each is and how much to gather": "names kindling, firestarter and wood; no amounts"
+      },
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      }
+    },
+    {
+      "id": "nps-olympic-wilderness-sanitation",
+      "file": "e99073e65247edd9236a40bd53309a6e791101faf1eae9ec1fc5c7dc889c5062.html",
+      "title": "Wilderness Sanitation & Water Treatment (Olympic NP)",
+      "publisher": "National Park Service",
+      "edition": "2017-03-09",
+      "sha256": "e99073e65247edd9236a40bd53309a6e791101faf1eae9ec1fc5c7dc889c5062",
+      "origin": "url",
+      "url": "https://www.nps.gov/olym/planyourvisit/wilderness-sanitation.htm",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html;charset=UTF-8",
+      "charset": "UTF-8",
+      "audience": "lay",
+      "audienceStated": "Wilderness visitors",
+      "audienceEvidence": {
+        "quote": "Human body waste must be disposed of in these structures when you are within 1/4 mile of a toilet.",
+        "kind": "page",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "sanitation",
+          "class": 1
+        },
+        {
+          "area": "water-treatment",
+          "class": 2
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. NPS: material it created is generally public domain unless otherwise indicated.",
+        "attribution": "Credit the National Park Service; items marked as others' work are excluded (policy).",
+        "thirdParty": []
+      },
+      "rightsPolicy": "nps-disclaimer",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
+      "retrieved": "2026-12-07T14:59:42Z",
+      "lastReviewed": {
+        "text": "Last updated: March 9, 2017",
+        "date": "2017-03-09",
+        "kind": "updated"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Cat-hole latrine: where to dig it and how to use it",
+        "How long to boil water to make it safe to drink"
+      ],
+      "partial": {
+        "How long to boil water to make it safe to drink": "one full minute at a rolling boil; no altitude rule"
+      },
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      }
+    },
+    {
+      "id": "nps-bear-safety-storing-food",
+      "file": "ef9397241ed054fe1421ebe4f6b32db33b39e1f32a848bb76cca78a9592b22b2.html",
+      "title": "Bear Safety: Storing Food",
+      "publisher": "National Park Service",
+      "edition": "2025-05-13",
+      "sha256": "ef9397241ed054fe1421ebe4f6b32db33b39e1f32a848bb76cca78a9592b22b2",
+      "origin": "url",
+      "url": "https://www.nps.gov/articles/bearsafetyfood.htm",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html;charset=UTF-8",
+      "charset": "UTF-8",
+      "audience": "lay",
+      "audienceStated": "Park visitors and backpackers",
+      "audienceEvidence": {
+        "quote": "Do NOT store food in your tent or backpack.",
+        "kind": "page",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "wildlife",
+          "class": 1
+        },
+        {
+          "area": "camp-management",
+          "class": 2
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. NPS: material it created is generally public domain unless otherwise indicated.",
+        "attribution": "Credit the National Park Service; items marked as others' work are excluded (policy).",
+        "thirdParty": []
+      },
+      "rightsPolicy": "nps-disclaimer",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
+      "retrieved": "2026-12-07T15:02:33Z",
+      "lastReviewed": {
+        "text": "Last updated: May 13, 2025",
+        "date": "2025-05-13",
+        "kind": "updated"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Storing food in camp: keeping animals, birds and insects out of it"
+      ],
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      }
+    },
+    {
+      "id": "nps-ozark-night-sky",
+      "file": "505856b05e7b91f888c6dede8ae5e6c0f8380cea351f938c78cabe9dd02884c2.html",
+      "title": "Night Sky Viewing (Ozark NSR)",
+      "publisher": "National Park Service",
+      "edition": "2025-08-14",
+      "sha256": "505856b05e7b91f888c6dede8ae5e6c0f8380cea351f938c78cabe9dd02884c2",
+      "origin": "url",
+      "url": "https://www.nps.gov/ozar/planyourvisit/night-sky-viewing.htm",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html;charset=UTF-8",
+      "charset": "UTF-8",
+      "audience": "lay",
+      "audienceStated": "Park visitors (stargazing)",
+      "audienceEvidence": {
+        "quote": "To help you find your way around the night sky, there are some stars you can use to “point” to other constellations.",
+        "kind": "page",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "astronomy",
+          "class": 1
+        },
+        {
+          "area": "land-navigation",
+          "class": 2
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. NPS: material it created is generally public domain unless otherwise indicated.",
+        "attribution": "Credit the National Park Service; items marked as others' work are excluded (policy).",
+        "thirdParty": [
+          {
+            "kind": "image",
+            "path": "night-sky photograph (credited 'Shaun Heise', no agency named)"
+          }
+        ]
+      },
+      "rightsPolicy": "nps-disclaimer",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
+      "retrieved": "2026-12-07T15:02:35Z",
+      "lastReviewed": {
+        "text": "Last updated: August 14, 2025",
+        "date": "2025-08-14",
+        "kind": "updated"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Find north at night with the North Star (Polaris)"
+      ],
+      "partial": {
+        "Find north at night with the North Star (Polaris)": "Big Dipper pointer stars to Polaris, for stargazing; does not use it to find north"
+      },
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      }
+    },
+    {
+      "id": "nps-yose-rattlesnakes",
+      "file": "6c21b15192b7dabb9212acaf542b9631758af635c281d1b7b451c3bbab520a9c.html",
+      "title": "Rattlesnakes (Yosemite NP)",
+      "publisher": "National Park Service",
+      "edition": "2023-06-01",
+      "sha256": "6c21b15192b7dabb9212acaf542b9631758af635c281d1b7b451c3bbab520a9c",
+      "origin": "url",
+      "url": "https://www.nps.gov/yose/learn/nature/rattlesnake.htm",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [
+        "conflicts-with-newer-source"
+      ],
+      "format": "html",
+      "contentType": "text/html;charset=UTF-8",
+      "charset": "UTF-8",
+      "audience": "lay",
+      "audienceStated": "Park visitors",
+      "audienceEvidence": {
+        "quote": "Because rattlesnakes are venomous, visitors should educate themselves on identification and precautions.",
+        "kind": "page",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "envenomation",
+          "class": 1
+        },
+        {
+          "area": "wildlife",
+          "class": 2
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. NPS: material it created is generally public domain unless otherwise indicated.",
+        "attribution": "Credit the National Park Service; items marked as others' work are excluded (policy).",
+        "thirdParty": []
+      },
+      "rightsPolicy": "nps-disclaimer",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
+      "retrieved": "2026-12-07T15:15:50Z",
+      "lastReviewed": {
+        "text": "Last updated: June 1, 2023",
+        "date": "2023-06-01",
+        "kind": "updated"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Snakebite: what to do",
+        "Snakebite: what NOT to do"
+      ],
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      },
+      "notes": "Conflicts with CDC NIOSH (reviewed 2026-09-23): Yosemite advises a cold, wet cloth and, if care is over 30 minutes away, a bandage 2-4 inches above the bite; CDC says do not apply a tourniquet, ice, or immerse the wound in water. For the currency step."
+    },
+    {
+      "id": "nps-grca-summer-hike-smart",
+      "file": "9757891cf27eb15a1d70d817c5670073aea759318d8463c4ccb92884bffa7320.html",
+      "title": "Summer Hiking - Hike Smart (Grand Canyon NP)",
+      "publisher": "National Park Service",
+      "edition": "2026-06-26",
+      "sha256": "9757891cf27eb15a1d70d817c5670073aea759318d8463c4ccb92884bffa7320",
+      "origin": "url",
+      "url": "https://www.nps.gov/grca/planyourvisit/hike-smart.htm",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html;charset=UTF-8",
+      "charset": "UTF-8",
+      "audience": "lay",
+      "audienceStated": "Hikers",
+      "audienceEvidence": {
+        "quote": "If you have any pre-existing health issues, we strongly recommend consulting with your physician before attempting rigorous hikes, especially in hot weather.",
+        "kind": "page",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "heat-illness",
+          "class": 1
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. NPS: material it created is generally public domain unless otherwise indicated.",
+        "attribution": "Credit the National Park Service; items marked as others' work are excluded (policy).",
+        "thirdParty": []
+      },
+      "rightsPolicy": "nps-disclaimer",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
+      "retrieved": "2026-12-07T15:16:07Z",
+      "lastReviewed": {
+        "text": "Last updated: June 26, 2026",
+        "date": "2026-06-26",
+        "kind": "updated"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Heat exhaustion: signs and first aid",
+        "Heat stroke: signs and what to do"
+      ],
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      }
+    },
+    {
+      "id": "usfs-if-you-get-lost",
+      "file": "7d2a14dca1e14b57a9b8f91fba7491f1d540b7fa6e8a74282c642d6121fde4bf.html",
+      "title": "If You Get Lost (Know Before You Go)",
+      "publisher": "U.S. Forest Service",
+      "edition": null,
+      "sha256": "7d2a14dca1e14b57a9b8f91fba7491f1d540b7fa6e8a74282c642d6121fde4bf",
+      "origin": "url",
+      "url": "https://www.fs.usda.gov/visit/know-before-you-go/if-you-get-lost",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html; charset=UTF-8",
+      "charset": "UTF-8",
+      "audience": "lay",
+      "audienceStated": "Forest visitors",
+      "audienceEvidence": {
+        "quote": "Even if you are going out for just a few hours, pack enough essentials that you can stay hydrated, fueled and prepared for any type of weather.",
+        "kind": "page",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "survival",
+          "class": 1
+        },
+        {
+          "area": "search-and-rescue",
+          "class": 2
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. USFS: public information that may be distributed or copied.",
+        "attribution": "Credit the Forest Service; byline, photo and image credits are requested (policy).",
+        "thirdParty": []
+      },
+      "rightsPolicy": "usfs-notices",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
+      "retrieved": "2026-12-07T14:59:43Z",
+      "lastReviewed": null,
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Lost, or separated from your group: what to do (from the Army cold-weather and survival manuals)"
+      ],
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      },
+      "notes": "No printed date."
+    },
+    {
+      "id": "usfs-sequoia-brave-the-elements",
+      "file": "a41603b052e2a8ce69b43d4339bf9f41dc5b64cf6daa3ac6bd100b7748d1e06f.html",
+      "title": "Brave the Elements (Sequoia NF)",
+      "publisher": "U.S. Forest Service",
+      "edition": "2026-09-01",
+      "sha256": "a41603b052e2a8ce69b43d4339bf9f41dc5b64cf6daa3ac6bd100b7748d1e06f",
+      "origin": "url",
+      "url": "https://www.fs.usda.gov/r05/sequoia/safety-ethics/brave-elements",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [
+        "medical-sections-outdated"
+      ],
+      "format": "html",
+      "contentType": "text/html; charset=utf-8",
+      "charset": "utf-8",
+      "audience": "lay",
+      "audienceStated": "Forest visitors (winter recreation)",
+      "audienceEvidence": {
+        "quote": "Visitors are encouraged to view the Recreate Responsibly Winter Toolkit",
+        "kind": "page",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "survival",
+          "class": 1
+        },
+        {
+          "area": "cold-weather",
+          "class": 2
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. USFS: public information that may be distributed or copied.",
+        "attribution": "Credit the Forest Service; byline, photo and image credits are requested (policy).",
+        "thirdParty": []
+      },
+      "rightsPolicy": "usfs-notices",
+      "scope": "Only the 'Lost or Injured' section (lost, distress and ground-to-air signals) and the lightning advice; the medical sections are never carded (outdated advice).",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
+      "retrieved": "2026-12-07T14:59:46Z",
+      "lastReviewed": {
+        "text": "Last updated September 1, 2026",
+        "date": "2026-09-01",
+        "kind": "updated"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Lost, or separated from your group: what to do (from the Army cold-weather and survival manuals)",
+        "Signalling search aircraft and search parties from the ground: fires, smoke, lights and ground markings",
+        "Lightning and thunderstorms: what to do"
+      ],
+      "partial": {
+        "Signalling search aircraft and search parties from the ground: fires, smoke, lights and ground markings": "signals in threes and SOS; the ground-to-air code table is a graphic",
+        "Lightning and thunderstorms: what to do": "a few outdoor tips"
+      },
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      },
+      "notes": "Its medical sections give outdated advice (e.g. mouth-to-mouth resuscitation, skin-to-skin rewarming in a sleeping bag), so no medical topic is registered from this page."
+    },
+    {
+      "id": "epa-emergency-disinfection",
+      "file": "a50dac407f95031222552e8589657bd25ac1cfd92006bb33bb8f0a3fe2685695.html",
+      "title": "Emergency Disinfection of Drinking Water",
+      "publisher": "U.S. Environmental Protection Agency",
+      "edition": "2026-02-24",
+      "sha256": "a50dac407f95031222552e8589657bd25ac1cfd92006bb33bb8f0a3fe2685695",
+      "origin": "url",
+      "url": "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water",
+      "licence": "US government work; EPA terms: free for non-commercial, scientific and educational use",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html; charset=UTF-8",
+      "charset": "UTF-8",
+      "audience": "lay",
+      "audienceStated": "The public (page addresses 'you')",
+      "audienceEvidence": {
+        "quote": "The instructions below show you how to boil and disinfect water to kill most disease-causing microorganisms that may be present in the water.",
+        "kind": "page",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "water-treatment",
+          "class": 1
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government (17 U.S.C. 105). EPA's own wording is narrower: free to distribute and use for non-commercial, scientific and educational purposes; commercial use may be protected (policy).",
+        "attribution": "Credit the U.S. EPA; BASTION is non-commercial (GPL, not for sale), which is within EPA's stated use.",
+        "thirdParty": []
+      },
+      "rightsPolicy": "epa-disclaimers",
+      "scope": "Not carded: EPA's site terms (\"non-commercial, scientific and educational purposes\") conflict with GPL redistribution, and CDC and Ready.gov cover the same water steps. Kept for the record.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
+      "retrieved": "2026-12-07T14:51:05Z",
+      "lastReviewed": {
+        "text": "Last updated on February 24, 2026",
+        "date": "2026-02-24",
+        "kind": "updated"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "How long to boil water to make it safe to drink",
+        "How much household bleach to add to make water safe to drink"
+      ],
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      },
+      "notes": "Boil 1 minute, 3 minutes above 5,000 feet (CDC says above 6,500 feet)."
+    },
+    {
+      "id": "fda-ki-faq",
+      "file": "9c2a63ba75e381f0438bd9ffcd71213aaf2a89c5db143e946c8d002dd5a729b1.html",
+      "title": "Frequently Asked Questions on Potassium Iodide (KI)",
+      "publisher": "U.S. Food and Drug Administration",
+      "edition": "2022-03-24",
+      "sha256": "9c2a63ba75e381f0438bd9ffcd71213aaf2a89c5db143e946c8d002dd5a729b1",
+      "origin": "url",
+      "url": "https://www.fda.gov/drugs/bioterrorism-and-drug-preparedness/frequently-asked-questions-potassium-iodide-ki",
+      "licence": "US government work (public domain)",
+      "tier": "own",
+      "flags": [],
+      "format": "html",
+      "contentType": "text/html; charset=UTF-8",
+      "charset": "UTF-8",
+      "audience": "lay",
+      "audienceStated": "The public",
+      "audienceEvidence": {
+        "quote": "After an event in the US, you should follow the instructions given to you by these local authorities.",
+        "kind": "page",
+        "source": "page"
+      },
+      "subjects": [
+        {
+          "area": "cbrn-medical",
+          "class": 1
+        },
+        {
+          "area": "medicines",
+          "class": 2
+        }
+      ],
+      "rights": {
+        "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. FDA: text and graphics are public domain unless otherwise noted.",
+        "attribution": "Credit to the U.S. Food and Drug Administration is appreciated but not required (policy).",
+        "thirdParty": []
+      },
+      "rightsPolicy": "fda-website-policies",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
+      "retrieved": "2026-12-07T14:50:54Z",
+      "lastReviewed": {
+        "text": "Content current as of: 03/24/2022",
+        "date": "2022-03-24",
+        "kind": "reviewed"
+      },
+      "recheckBy": "2027-12-07",
+      "topics": [
+        "Potassium iodide (KI) in a radiation emergency: who, when, how much, and what it does not do"
+      ],
+      "fetch": {
+        "tool": "curl",
+        "status": 200
+      }
+    }
+  ]
+}
