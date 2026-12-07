@@ -28,6 +28,5 @@ open tasks top to bottom; `checkin.py` prints the lane's list with live progress
 - Parked: [checklist-v3-1](tasks/checklist-v3-1.md)
 - Parked: [hazard-register-1](tasks/hazard-register-1.md)
 - Parked: [natural-defects-1](tasks/natural-defects-1.md)
-- Parked: [source-cards-1](tasks/source-cards-1.md)
 
-Done: 22 task files (status `done`).
+Done: 23 task files (status `done`).

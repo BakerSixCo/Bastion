@@ -1,7 +1,7 @@
 ---
 id: source-cards-1
 lane: D
-status: parked  # Claude is building this on claude/source-cards-1 (owner 12-07: "as quickly and as accurately as possible")
+status: done # blessed 12-07 (Claude)
 order: 1
 branch: claude/source-cards-1
 updated: 2026-12-07 06:55

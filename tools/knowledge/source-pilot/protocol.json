@@ -3,10 +3,10 @@
  "frozen": "2026-12-07",
  "about": "Frozen before the holdout is opened. measure.py opens the holdout only with --open-holdout and --protocol-sha256 <SHA-256 of this file, LF line endings>, and only while every pin below holds. A register update (more pages) is a rebuild and a reseal: questions.py, then measure.py --freeze, then a commit; never a code change.",
  "corpus": {
-  "register": "387e3ef37c6d2ab4b326e3b9ac40865cec553a22d177fac4efc0e32cb976fd6a",
-  "htmlTree": "13bf6b12f6b4794f371a28ec8a9f9dd1a8d2c9c21f72f6b28fbe46d440b50446",
+  "register": "4a1d09d3dc440e60c08fadae02480beab9253de96cd788cce8522e82fb4799ef",
+  "htmlTree": "91f4d53cb4d701ee0ba9ba5c8222447fa522622ee5803a8b5a3b1564b1b3287f",
   "htmlAllowances": "18304c69a3323736f3e1597889b0626a538b37451d1099a3ae708584c124c789",
-  "pack": "78c4935c51585f486fd98ec3a551fbfb2035dd3dac792b8bfef27cba778ba866",
+  "pack": "142d6d9f8e76cfc18aeadadbd09765e71fafa0122d987e653670738744490849",
   "snapshots": {
    "cdc-niosh-heat-related-illnesses": "d6ee91c93d4a5f05d8ec47a4e6840053e69096b03784a5f963a73a5c8561699d",
    "cdc-niosh-venomous-snakes": "4b95ac1e1524a74079b397da382b9b1e79e447c60987ced3900ef51e281d02f6",
@@ -73,7 +73,7 @@
    "nps-seki-faqs": "8e7efb06803ea440604c3e3414368b21ceaa7878116ee7b24471fec6d64f6ec7",
    "nps-lavo-faqs": "7c4aeeccaa13c2bf3c35042b395d6d6e2cf5ea820ef2a0e092e7c5bdea7c5a4e"
   },
-  "sha256": "8563e9d9856df9fe57af0cf680aefdb30875613a1b84218ac81acf40a789294b"
+  "sha256": "17e872bbca8f81e6336d8c5a53bd49aecf91302c940b0ea52a125768d8388141"
  },
  "build": {
   "questions.py": "4cef463e26e5b091daed709ad780d4ebce52ac4109d3d1bc28d7022d5aac325d",
