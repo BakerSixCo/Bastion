@@ -228,6 +228,24 @@
    "approved": true,
    "est_hours": 8.0,
    "output": "tools/gpu/out/zim-notes/wikipedia_en_medicine_nopic_2026-10.jsonl"
+  },
+  {
+   "id": "asks-1",
+   "title": "Source-card asks (task asks-1, branch claude/asks-1): Qwen3-8B on the NPU writes up to 8 lay questions per card for the 486 pilot cards, from each card's title path and text only. Raw output only; tools/knowledge/source-pilot/asks.py check applies the code checks. Resumes per card. Runs a copy of tools/npu/write_asks.py kept in out/asks-1/ (the branch is not merged yet). Queued 12-07 behind the WikiMed enrichment.",
+   "cmd": [
+    "{python}",
+    "-I",
+    "tools/npu/out/asks-1/write_asks.py",
+    "--input",
+    "tools/npu/out/asks-1/prompts.jsonl",
+    "--out",
+    "tools/npu/out/asks-1/raw.jsonl",
+    "--device",
+    "NPU"
+   ],
+   "approved": true,
+   "est_hours": 2.0,
+   "output": "tools/npu/out/asks-1/raw.jsonl"
   }
  ]
 }
