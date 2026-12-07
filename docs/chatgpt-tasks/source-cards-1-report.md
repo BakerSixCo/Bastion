@@ -1,5 +1,43 @@
 # source-cards-1 report: source cards with code gates (2026-12-07)
 
+**Status note (WIP, stopped at the usage limit, 2026-12-07).** Done and committed:
+- the HTML input path (html_tree imported, not copied, with a fresh `check()` at build time);
+- medical per unit, with a fail-safe: every unit is medical when all of a document's register areas are medical;
+- 87 medical terms, as data with tests;
+- fail-closed register flags and scope;
+- the lead-in patterns;
+- skipped media fails Whole;
+- unresolved opening references fail Stands alone;
+- 54 unit tests, all passing (measured on the PC, `.venv-docling`).
+
+The full planted-defect run on `3daae809` passed. All 20 PDF classes and 10 HTML classes caught 60/60 by the gate meant for each, 100 clean controls had 0 rejected, and there were 0 twin failures (measured on the PC). A rerun on `de88b15b` exited 0. **No plant run has been done on the last two commits** (`8f6895d3`, all-medical fail-safe; `75d95a28`, terms).
+
+The HTML pilot ran on 48 pages at `3daae809` (measured on the PC). It made 341 units and 184 cards; nothing went to page-only.
+
+| Gate | Units rejected |
+|---|---:|
+| Whole (all skipped media: 81 own images, 36 inherited, 19 video or iframe; many are decorative photos whose alt text marks them as informative) | 92 |
+| Rights (all 11 MedlinePlus pages: the register's thirdParty "path" is a description, not a heading path; plus flags and scope) | 70 |
+| Current (register flags or "not carded" scope) | 40 |
+| Stands alone (cross-reference lead-ins such as "the tables below" and "listed above") | 13 |
+| Input (the 2 PDF entries) | 2 |
+
+Ten random passing cards were read. They raised these points:
+- a links-only "More information" section passes;
+- footnote marks are glued to words ("symptoms:12");
+- a "Don't:" heading needs its path shown.
+
+The medical audit used Docling units and seed 20261207:
+- The first draw of 30 cleared units held 1 medical miss.
+- The second draw held 1 more.
+- Reading all 72 units cleared in WHO BEC and ATP 4-02.11 found about 45 medical, so the all-medical fail-safe was added.
+
+Not done:
+- this report's body below, which is still round 1;
+- a plant run and pilot rerun on the final commits;
+- a third audit draw;
+- the queued items: PDFium's line-end hyphen; the phone metadata fields on cards; any non-default `scope` counting as not carded.
+
 **Result:** the builder, its seven gates and the planted-defect test are done. Every planted defect was caught by
 the gate meant for it, and no clean control was rejected (measured on the PC, on generated fixture PDFs). **The
 first-aid pilot is blocked:** there is no accepted section tree and no full overlap map yet, and the one lay
