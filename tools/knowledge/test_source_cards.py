@@ -1,14 +1,17 @@
 """Tests for the source-card builder and its gates (task source-cards-1).
 
-    tools\\.venv\\Scripts\\python -I tools/knowledge/test_source_cards.py
+    tools\\.venv-docling\\Scripts\\python -I tools/knowledge/test_source_cards.py
 
 The pattern, key and register-rule tests need only the standard library. The tests that read PDFs need pypdfium2
-(tools/requirements.txt) and are skipped, with that reason, without it.
+(tools/requirements.txt); the HTML tests need lxml for tools/library/html_tree.py and use html_tree's own publisher
+fixtures (tools/library/html-fixtures/). Each group is skipped, with that reason, when its part is missing.
+tools/.venv-docling has both libraries.
 """
 from __future__ import annotations
 
 import ast
 import copy
+import datetime
 import importlib.util
 import json
 from pathlib import Path
@@ -28,6 +31,20 @@ PDFIUM = importlib.util.find_spec("pypdfium2") is not None
 PATTERN_DATA = json.loads(sc.PATTERNS.read_text(encoding="utf-8"))
 
 
+def html_tree_missing():
+    """Why the HTML tests cannot run, or None."""
+    if importlib.util.find_spec("lxml") is None:
+        return "lxml is not installed: run with tools/.venv-docling"
+    try:
+        sc.load_html_tree()
+    except Exception as error:
+        return f"html_tree is not available: {error}"
+    return None
+
+
+HTML_MISSING = html_tree_missing()
+
+
 def compiled(item):
     return re.compile(item["regex"], re.IGNORECASE if "i" in item.get("flags", "") else 0)
 
@@ -37,14 +54,26 @@ class PatternDataTests(unittest.TestCase):
 
     def test_schema(self):
         self.assertEqual(PATTERN_DATA["schemaVersion"], 1)
-        ids = [item["id"] for item in PATTERN_DATA["crossReferences"] + PATTERN_DATA["inheritedContext"]]
+        ids = [item["id"] for item in PATTERN_DATA["crossReferences"] + PATTERN_DATA["inheritedContext"] +
+               PATTERN_DATA["notCardedScope"]]
         self.assertEqual(len(ids), len(set(ids)), "pattern ids are unique")
         for item in PATTERN_DATA["crossReferences"]:
             self.assertIn(item["resolve"], sc.RESOLVERS, item["id"])
         for item in (PATTERN_DATA["crossReferences"] + PATTERN_DATA["inheritedContext"] +
+                     PATTERN_DATA["notCardedScope"] +
                      [PATTERN_DATA["footnoteStart"], PATTERN_DATA["footnoteMarker"]]):
             self.assertTrue(item["examples"] and item["nonExamples"], item.get("id"))
             self.assertLessEqual(set(item.get("flags", "")), {"i"})
+
+    def test_not_carded_scope_patterns(self):
+        self.check(PATTERN_DATA["notCardedScope"])
+
+    def test_scope_rule(self):
+        patterns = sc.Patterns.load()
+        self.assertIsNone(patterns.scope_problem(plants.SCOPE))
+        self.assertIsNone(patterns.scope_problem("The health-topic summary only (the page's summary section)."))
+        for scope in ("Not carded: links only.", "Reference only.", "", "  ", None, 3):
+            self.assertIsNotNone(patterns.scope_problem(scope), scope)
 
     def check(self, items):
         for item in items:
@@ -180,9 +209,13 @@ class FixtureTests(unittest.TestCase):
         finally:
             doc.close()
 
-    def test_audience_rules(self):
+    def kinds(self):
         medical = next(f for f in self.fixtures if f.entry["subjects"][0]["area"] == "first-aid")
         field = next(f for f in self.fixtures if f.entry["subjects"][0]["area"] != "first-aid")
+        return medical, field
+
+    def test_audience_rules(self):
+        medical, field = self.kinds()
         self.assertNotIn("Audience", self.gates(medical))
         for audience in ("trained", "official", "clinician", None):
             entry = dict(medical.entry, audience=audience)
@@ -192,6 +225,20 @@ class FixtureTests(unittest.TestCase):
             entry = dict(field.entry, audience=audience)
             self.assertEqual("Audience" in self.gates(field, entry=entry), fails, audience)
         self.assertIn("Audience", self.gates(field, entry=dict(field.entry, subjects=[])))
+
+    def test_flags_and_scope_keep_an_entry_off_the_card_list(self):
+        fixture = self.fixtures[1]
+        self.assertEqual(sc.ALLOWED_FLAGS, frozenset())
+        self.assertEqual(self.gates(fixture), {})
+        for flags in [[flag] for flag in plants.FLAGS] + [["historic"], "historic"]:
+            failed = self.gates(fixture, entry=dict(fixture.entry, flags=flags))
+            self.assertIn("Current", failed, flags)
+            self.assertIn("Rights", failed, flags)
+        for scope in plants.SCOPES[:-1]:
+            failed = self.gates(fixture, entry=dict(fixture.entry, scope=scope))
+            self.assertIn("Current", failed, scope)
+            self.assertIn("Rights", failed, scope)
+        self.assertEqual(self.gates(fixture, entry=dict(fixture.entry, scope=plants.SCOPE)), {})
 
     def test_rights_rules(self):
         fixture = self.fixtures[0]
@@ -207,6 +254,31 @@ class FixtureTests(unittest.TestCase):
             self.assertIn("Rights", self.gates(fixture, entry=dict(fixture.entry, rights=broken)), broken)
         self.assertIn("Rights", self.gates(fixture, entry=dict(fixture.entry, flags=["third-party-sections"])))
 
+    def test_third_party_locators_must_be_usable(self):
+        fixture = self.fixtures[0]
+        rights = fixture.entry["rights"]
+        unit = self.units(fixture)[-1]
+
+        def failed(*items):
+            entry = dict(fixture.entry, rights=dict(rights, thirdParty=list(items)))
+            return "Rights" in self.gates(fixture, unit, entry=entry)
+
+        # Non-text kinds never reach a card, whatever their locator says (the lay register's shape).
+        for kind in ("image", "video", "link", "audio", "embed"):
+            self.assertFalse(failed({"kind": kind, "path": "Photo of a first aid kit in the page header"}), kind)
+        # Text elsewhere, located by pages, a heading path or a quoted passage: passes.
+        self.assertFalse(failed({"kind": "text", "path": ["Some other chapter"]}))
+        self.assertFalse(failed({"kind": "text", "text": "A passage that is not on this card."}))
+        # Text located on this unit: fails.
+        self.assertTrue(failed({"kind": "text", "path": unit["path"][:1]}))
+        self.assertTrue(failed({"kind": "text", "pages": unit["pages"]}))
+        self.assertTrue(failed({"kind": "text", "text": unit["rows"][0]["text"]}))
+        # Text that cannot be located: fails closed.
+        for item in ({"kind": "text", "path": "Partner content in the sidebar (Mayo Clinic excerpt)"},
+                     {"kind": "text", "path": []}, {"kind": "text", "pages": "3-4"}, {"kind": "text", "pages": [0]},
+                     {"kind": "text", "text": "  "}, {"kind": "quote"}, {"kind": " ", "pages": [999]}):
+            self.assertTrue(failed(item), item)
+
     def test_current_rules(self):
         fixture = self.fixtures[1]
         for label, fails in (("current", False), ("only-source", False), ("see-also", True),
@@ -220,6 +292,13 @@ class FixtureTests(unittest.TestCase):
         ids = fixture.ids()
         labels = ["older-guidance" if key == unit["inherited"][0]["id"] else "current" for key in ids]
         self.assertIn("Current", self.gates(fixture, unit, labels=labels))
+
+    def test_scope_is_optional_for_pdf_entries_and_must_not_say_not_carded(self):
+        fixture = self.fixtures[1]
+        self.assertNotIn("scope", fixture.entry)
+        self.assertEqual(self.gates(fixture), {})
+        failed = self.gates(fixture, entry=dict(fixture.entry, scope="Not carded: index page."))
+        self.assertEqual(set(failed), {"Current", "Rights"})
 
     def test_parse_check_fails_closed_without_a_text_layer(self):
         fixture = self.fixtures[0]
@@ -296,6 +375,29 @@ class FixtureTests(unittest.TestCase):
             with self.subTest(sentence=sentence):
                 self.assertTrue(sc.gate_stands_alone(planted, doc))
 
+    def test_lead_ins_need_what_they_introduce_in_the_card(self):
+        doc = self.lab.clean(self.fixtures[0])
+        unit = sc.build_unit(doc, doc.runs[1])
+        self.assertEqual(sc.gate_stands_alone(unit, doc), [])
+        for lead in ("Do the following:", "Pay attention to the following signs.", "HOW TO STAY SAFE OUTSIDE"):
+            with self.subTest(lead=lead):
+                # Last row of the unit: what it introduces is elsewhere.
+                last = copy.deepcopy(unit)
+                last["rows"].append({"id": "x", "kind": "prose", "text": lead})
+                self.assertTrue(sc.gate_stands_alone(last, doc))
+                # A list nested in the same row: it stands alone.
+                nested = copy.deepcopy(unit)
+                nested["rows"].append({"id": "x", "kind": "list", "text": f"{lead}\n  • Move to shade."})
+                self.assertEqual(sc.gate_stands_alone(nested, doc), [])
+                # An inherited lead-in without its list: what it introduced was left with the parent.
+                inherited = copy.deepcopy(unit)
+                inherited["inherited"].append({"id": "y", "kind": "prose", "text": lead, "path": unit["path"][:1]})
+                self.assertTrue(sc.gate_stands_alone(inherited, doc))
+        # Followed by a later row of the unit's own text: resolved.
+        early = copy.deepcopy(unit)
+        early["rows"].insert(0, {"id": "x", "kind": "prose", "text": "Do the following:"})
+        self.assertEqual(sc.gate_stands_alone(early, doc), [])
+
     def test_builder_reuses_the_pack_input_checks(self):
         args = self.lab.args
         overlap = json.loads(Path(args.overlap).read_text(encoding="utf-8"))
@@ -342,6 +444,145 @@ class FixtureTests(unittest.TestCase):
             docs = {json.loads((args.out / f"{key}.json").read_text(encoding="utf-8"))["doc"]
                     for key in summary["cards"]}
             self.assertEqual(docs, {f.phone for f in medical})
+
+
+@unittest.skipIf(HTML_MISSING, HTML_MISSING or "")
+class HtmlTests(unittest.TestCase):
+    """html_tree's real fixture pages as a lay-source register, built through the HTML path."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.temporary = tempfile.TemporaryDirectory()
+        cls.lab = plants.HtmlLab(Path(cls.temporary.name) / "html")
+        cls.summary = cls.lab.build()
+        cls.fixtures = list(cls.lab.fixtures.values())
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.lab.close()
+        cls.temporary.cleanup()
+
+    def stored_rows(self, fixture):
+        path = self.lab.rows / f"{fixture.sha256}.jsonl"
+        return [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
+
+    def gates(self, fixture, entry=None, inputs=None):
+        doc = (inputs or self.lab.inputs).open(entry or fixture.entry)
+        try:
+            return sc.check_unit(sc.build_unit(doc, doc.runs[0]), doc)
+        finally:
+            doc.close()
+
+    def test_every_fixture_page_passed_html_trees_two_parser_check(self):
+        self.assertEqual({page["status"] for page in self.lab.report["pages"]}, {"passed"})
+        self.assertEqual(len(self.lab.report["pages"]), len(self.fixtures))
+
+    def test_cards_are_html_trees_rows_word_for_word(self):
+        out = Path(self.lab.args.out)
+        rows, register = {}, {f.phone: f for f in self.fixtures}
+        for fixture in self.fixtures:
+            for row in self.stored_rows(fixture):
+                rows[pack_id(row)] = row
+        self.assertTrue(self.summary["cards"])
+        for card_id in self.summary["cards"]:
+            card = json.loads((out / f"{card_id}.json").read_text(encoding="utf-8"))
+            fixture = register[card["doc"]]
+            self.assertEqual((card["format"], card["url"], card["sha256"]), ("html", fixture.url, fixture.sha256))
+            self.assertEqual(card["label"], "current")
+            for item in card["rows"] + card["inherited"]:
+                self.assertEqual(item["text"], rows[item["id"]]["text"])
+
+    def test_only_the_two_dangling_references_are_rejected(self):
+        self.assertEqual(self.summary["rejected_units_by_gate"], {"Stands alone": 2})
+        rejects = [json.loads(line) for line in Path(self.lab.args.rejects).read_text(encoding="utf-8").splitlines()]
+        self.assertEqual(sorted(line["doc"] for line in rejects),
+                         ["fda-power-outages-floods.html", "nws-heat-illness.html"])
+
+    def test_two_publishers_on_the_same_topic_both_pass(self):
+        out = Path(self.lab.args.out)
+        docs = {json.loads((out / f"{key}.json").read_text(encoding="utf-8"))["doc"] for key in self.summary["cards"]}
+        heat = {f.phone for f in self.fixtures if any(s["area"] == "heat-illness" for s in f.entry["subjects"])}
+        self.assertGreaterEqual(len(heat & docs), 2)
+        self.assertGreaterEqual(len({self.lab.fixtures[name].entry["publisher"] for name in heat & docs}), 2)
+
+    def test_recheck_by_must_be_later_than_the_build_date(self):
+        fixture = self.lab.fixtures["cdc-heat-health-about.html"]
+        self.assertEqual(self.gates(fixture), {})
+        for value, fails in (("2026-12-08", False), (plants.DATE, True), ("2026-12-06", True), ("2013-05-01", True),
+                             (None, True), ("next spring", True)):
+            entry = dict(fixture.entry, recheckBy=value)
+            if value is None:
+                del entry["recheckBy"]
+            self.assertEqual(set(self.gates(fixture, entry)) == {"Current"}, fails, value)
+            self.assertEqual(bool(self.gates(fixture, entry)), fails, value)
+
+    def test_html_entries_must_state_a_carded_scope(self):
+        fixture = self.fixtures[0]
+        for scope in (None, "", "Not carded: mostly links.", "Page only: show the saved page."):
+            entry = dict(fixture.entry, scope=scope)
+            if scope is None:
+                del entry["scope"]
+            self.assertEqual(set(self.gates(fixture, entry)), {"Current", "Rights"}, scope)
+
+    def copied_rows(self, root):
+        rows = Path(root) / "rows"
+        rows.mkdir()
+        for file in self.lab.rows.iterdir():
+            (rows / file.name).write_bytes(file.read_bytes())
+        return rows
+
+    def inputs(self, rows, html_tree=None):
+        return sc.HtmlInputs(self.lab.register, rows, self.lab.args.html_files, html_tree,
+                             date=sc.build_date(plants.DATE))
+
+    def test_edited_stored_rows_fail_the_parse_check(self):
+        fixture = self.lab.fixtures["cdc-heat-health-about.html"]
+        with tempfile.TemporaryDirectory() as temporary:
+            rows = self.copied_rows(temporary)
+            stored = self.stored_rows(fixture)
+            stored[0]["text"] = stored[0]["text"].replace("heat", "cold", 1)
+            self.assertNotEqual(stored, self.stored_rows(fixture))
+            (rows / f"{fixture.sha256}.jsonl").write_text("".join(json.dumps(r) + "\n" for r in stored),
+                                                          encoding="utf-8")
+            failed = self.gates(fixture, inputs=self.inputs(rows))
+            self.assertIn("Parse check", failed)
+            self.assertTrue(any("differ from a fresh extraction" in r for r in failed["Parse check"]))
+
+    def test_a_report_that_did_not_pass_fails_the_parse_check(self):
+        fixture = self.lab.fixtures["cdc-heat-health-about.html"]
+        for change in ({"status": "failed", "reason": "the two parsers differ"},
+                       {"differences": [{"row": 1}]}, None):
+            with tempfile.TemporaryDirectory() as temporary:
+                rows = self.copied_rows(temporary)
+                report = json.loads((rows / "report.json").read_text(encoding="utf-8"))
+                pages = [p for p in report["pages"] if p["sha256"] != fixture.sha256]
+                if change is not None:
+                    pages.append(dict(next(p for p in report["pages"] if p["sha256"] == fixture.sha256), **change))
+                (rows / "report.json").write_text(json.dumps(dict(report, pages=pages)), encoding="utf-8")
+                self.assertIn("Parse check", self.gates(fixture, inputs=self.inputs(rows)), change)
+
+    def test_without_html_tree_every_page_fails_the_parse_check(self):
+        fixture = self.fixtures[0]
+        with tempfile.TemporaryDirectory() as temporary:
+            inputs = self.inputs(self.lab.rows, Path(temporary) / "absent" / "html_tree.py")
+            self.assertIsNotNone(inputs.tree_error)
+            failed = self.gates(fixture, inputs=inputs)
+            self.assertIn("Parse check", failed)
+            self.assertIn("Verbatim", failed)
+
+    def test_entries_without_rows_or_not_html_are_input_failures(self):
+        fixture = self.fixtures[0]
+        with self.assertRaisesRegex(ValueError, "no rows"):
+            self.lab.inputs.open(dict(fixture.entry, sha256="0" * 64))
+        pdf = dict(fixture.entry, file="guide.pdf", format="pdf", contentType="application/pdf")
+        with self.assertRaisesRegex(ValueError, "not an HTML snapshot"):
+            self.lab.inputs.open(pdf)
+        with self.assertRaisesRegex(ValueError, "no file name"):
+            self.lab.inputs.open(dict(fixture.entry, sha256="not-a-digest"))
+
+
+def pack_id(row):
+    return sc.pack.section_id(row)
 
 
 if __name__ == "__main__":

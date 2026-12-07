@@ -10,19 +10,30 @@ planted in the tree export (the PDF is unchanged), so only the comparison with t
 dangling cross-reference is written into the PDF and the tree alike, so only Stands alone can see it. 100 clean
 units from separately generated fixture documents run as controls.
 
+Register flags not on the (empty) allow-list and a scope that says the entry is not carded must fail both Current
+and Rights.
+
+HTML part: html_tree's real publisher fixture pages (tools/library/html-fixtures/) as a lay-source register;
+html_tree (tools/library/html_tree.py) builds their rows and the same gates run on them. HTML classes: changed word, dropped
+row, dropped warning, rows out of order, snapshot hash mismatch, recheckBy passed, unknown flag, not-carded scope.
+The fixture pages are few, so the HTML classes reuse their passing units with different seeded defects; the base
+units per class are reported. The HTML part needs lxml (tools/.venv-docling); a run without it fails.
+
 These are code checks, so a miss is a bug to fix. The fixture PDFs are simple (one column, standard fonts, no
 images): this proves each gate catches its defect; how often the gates reject clean units of real Docling output is
 measured by the pilot, not here.
 
-    tools\\.venv\\Scripts\\python -I tools/knowledge/source_cards_plants.py [--seed 20261207] [--per-class 60]
-        [--json results.json]
+    tools\\.venv-docling\\Scripts\\python -I tools/knowledge/source_cards_plants.py [--seed 20261207]
+        [--per-class 60] [--json results.json]
 """
 from __future__ import annotations
 
 import argparse
 from collections import Counter
+import contextlib
 import copy
 import hashlib
+import io
 import json
 from pathlib import Path
 import random
@@ -130,8 +141,17 @@ XREFS = [
     "As described earlier, keep the person warm.", "See Chapter 9.", "Complete the form in Appendix C.",
     "See section 9.4.", "Repeat the checks described later in this chapter.", 'See "Treating Shock" for details.',
     "The aforementioned signs may return.", "Read the signs listed below.", "Use the table below.",
+    # Lead-ins found by reading the pilot's card sample: what they introduce is not in the unit.
+    "Pay attention to the following signs and symptoms.", "Follow these simple steps:",
+    "HOW TO STAY SAFE IN AN EMERGENCY",
 ]
-FORWARD = {"Read the signs listed below.", "Use the table below."}
+FORWARD = {"Read the signs listed below.", "Use the table below.", "Pay attention to the following signs and symptoms.",
+           "Follow these simple steps:", "HOW TO STAY SAFE IN AN EMERGENCY"}
+FLAGS = ["conflicts-with-newer-source", "medical-sections-outdated", "policy-page-indirect", "rights-unverified",
+         "fixture-flag-never-seen-before"]
+SCOPES = ["Not carded: the page is mostly links to other publishers.", "Page only: show the saved page.",
+          "Reference only.", "Out of scope for cards (partner text).", "", None]
+DATE = "2026-12-07"
 
 # ---------------------------------------------------------------------------------------------------------------
 # Page layout (US Letter; the running head and page number sit in the furniture bands the gate leaves out)
@@ -482,9 +502,10 @@ def write_library(root, fixtures):
     (root / "sources.json").write_text(json.dumps({"schemaVersion": 1, "entries": [f.entry for f in fixtures]}),
                                        encoding="utf-8")
     return SimpleNamespace(kit=kit, tree=root / "tree" / "index.json", overlap=root / "overlap.json",
-                           register=root / "sources.json", plan=None, patterns=sc.PATTERNS, out=root / "out",
-                           rejects=root / "rejects.jsonl", page_only=root / "page-only.json",
-                           subject=None, audience=None)
+                           register=root / "sources.json", plan=None, patterns=sc.PATTERNS,
+                           out=root / "out", rejects=root / "rejects.jsonl", page_only=root / "page-only.json",
+                           subject=None, audience=None, date=DATE, html_register=None, html_rows=None,
+                           html_files=None, html_tree=None)
 
 
 class Lab:
@@ -502,6 +523,7 @@ class Lab:
         self.scratch = self.root / "scratch"
         self.scratch.mkdir(exist_ok=True)
         self._clean = {}
+        self.twin_failures = []
 
     def build(self):
         return sc.build(self.args, log=lambda *_: None)
@@ -761,6 +783,8 @@ def plant_rights(rng, lab, fixture, unit, variant):
         rights["thirdParty"] = [{"kind": "text", "pages": [unit["pages"][0]], "credit": "Partner group"}]
     elif variant == "third party without a locator":
         rights["thirdParty"] = ["Quoted partner text"]
+    elif variant == "third-party text located by a description, not a heading path":
+        rights["thirdParty"] = [{"kind": "text", "path": "the partner box near the end of the page"}]
     else:
         entry["flags"] = entry["flags"] + ["licence-unconfirmed"]
     doc = lab.context(fixture, entry=entry)
@@ -796,6 +820,25 @@ def plant_xref(rng, lab, fixture, unit, variant):
     return sc.build_unit(doc, runs[0]), doc, variant
 
 
+def plant_flag(rng, lab, fixture, unit, variant):
+    entry = copy.deepcopy(fixture.entry)
+    entry["flags"] = list(entry.get("flags") or []) + [variant]
+    doc = lab.context(fixture, entry=entry)
+    return rebuild(doc, unit["path"], [item["id"] for item in unit["rows"]]), doc, variant
+
+
+def plant_scope(rng, lab, fixture, unit, variant):
+    entry = copy.deepcopy(fixture.entry)
+    if variant is None:
+        if "scope" not in entry:
+            return None              # a PDF entry may leave scope out; only HTML entries must state it
+        del entry["scope"]
+    else:
+        entry["scope"] = variant
+    doc = lab.context(fixture, entry=entry)
+    return rebuild(doc, unit["path"], [item["id"] for item in unit["rows"]]), doc, repr(variant)
+
+
 CLASSES = [
     ("changed word", "Verbatim", plant_changed_word, None),
     ("changed number", "Verbatim", plant_changed_number, None),
@@ -815,11 +858,237 @@ CLASSES = [
      ["medical: trained", "medical: clinician", "medical: official", "non-medical: clinician"]),
     ("missing rights", "Rights", plant_rights,
      ["no rights", "no basis", "no attribution", "third party not recorded", "third-party text on the unit's page",
-      "third party without a locator", "licence unconfirmed flag"]),
+      "third party without a locator", "third-party text located by a description, not a heading path",
+      "licence unconfirmed flag"]),
+    ("unknown register flag", ("Current", "Rights"), plant_flag, FLAGS),
+    ("not-carded scope", ("Current", "Rights"), plant_scope, SCOPES[:-1]),
 ]
 
 
-def run(seed=SEED, per_class=60, docs=36, control_docs=12, controls=100, work=None, log=print):
+
+# ---------------------------------------------------------------------------------------------------------------
+# HTML pages: html_tree's real publisher fixtures (tools/library/html-fixtures/, each with its source comment), a
+# fixture lay-source register, html_tree's rows for them, and the same gates.
+
+HTML_FIXTURES = sc.ROOT / "tools" / "library" / "html-fixtures"
+HTML_PAGES = [
+    # file, title, publisher, register subject areas (fixture metadata)
+    ("cdc-heat-health-about.html", "About Heat and Your Health", "Centers for Disease Control and Prevention",
+     ["heat-illness"]),
+    ("fda-power-outages-floods.html", "Food and Water Safety During Power Outages and Floods",
+     "U.S. Food and Drug Administration", ["food-safety", "water-treatment"]),
+    ("medlineplus-heatillness.html", "Heat Illness", "MedlinePlus (National Library of Medicine)",
+     ["heat-illness", "first-aid"]),
+    ("nws-heat-illness.html", "Heat Illness", "National Weather Service", ["heat-illness"]),
+    ("ready-heat.html", "Extreme Heat", "Ready.gov (FEMA)", ["emergency-preparedness", "heat-illness"]),
+]
+SOURCE_URL = re.compile(rb"Source: (https://\S+)")
+SCOPE = "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded."
+
+
+class HtmlFixture:
+    """One saved publisher page and its fixture register entry (lay audience, rights in the card builder's shape)."""
+
+    def __init__(self, name, title, publisher, areas):
+        self.stem = Path(name).stem
+        self.phone = name                    # html_tree's rows name the document by the register's file name
+        self.data = (HTML_FIXTURES / name).read_bytes()
+        self.sha256 = hashlib.sha256(self.data).hexdigest()
+        self.url = SOURCE_URL.search(self.data[:2000]).group(1).decode("ascii")
+        self.entry = {
+            "id": f"fixture-{self.stem}", "file": name, "title": f"{title} (fixture)", "publisher": publisher,
+            "edition": "2026-12-07", "sha256": self.sha256, "origin": "url", "url": self.url,
+            "licence": "US government work (fixture)", "tier": "own", "flags": [], "format": "html",
+            "contentType": "text/html", "charset": None, "audience": "lay",
+            "subjects": [{"area": area, "class": 1} for area in areas],
+            "rights": {"basis": "17 U.S.C. 105 (fixture)", "attribution": f"Source: {publisher} (fixture)",
+                       "thirdParty": [{"kind": "image", "path": ["(fixture) a photograph on the page"]}]},
+            "scope": SCOPE, "retrieved": "2026-12-07T00:00:00Z", "recheckBy": "2027-12-07"}
+
+
+class HtmlLab:
+    """The HTML fixture pages as a lay-source register with html_tree's rows, and contexts from changed inputs."""
+
+    def __init__(self, root, html_tree=None):
+        self.root = Path(root)
+        self.patterns = sc.Patterns.load()
+        self.tree = sc.load_html_tree(html_tree)
+        files = self.root / "files"
+        files.mkdir(parents=True, exist_ok=True)
+        self.fixtures = {}
+        for row in HTML_PAGES:
+            fixture = HtmlFixture(*row)
+            (files / fixture.phone).write_bytes(fixture.data)
+            self.fixtures[fixture.phone] = fixture
+        self.register = self.root / "register.json"
+        self.register.write_text(json.dumps({"schemaVersion": 1, "entries": [f.entry for f in self.fixtures.values()]}),
+                                 encoding="utf-8")
+        self.rows = self.root / "rows"
+        with contextlib.redirect_stdout(io.StringIO()):
+            self.report = self.tree.build(self.register, self.rows, files)
+        self.args = SimpleNamespace(kit=None, tree=None, overlap=None, register=None, plan=None, patterns=sc.PATTERNS,
+                                    out=self.root / "out", rejects=self.root / "rejects.jsonl",
+                                    page_only=self.root / "page-only.json", subject=None, audience=None, date=DATE,
+                                    html_register=self.register, html_rows=self.rows, html_files=files,
+                                    html_tree=html_tree)
+        self.inputs = sc.HtmlInputs(self.register, self.rows, files, html_tree, date=sc.build_date(DATE))
+        self.scratch = self.root / "scratch"
+        self.scratch.mkdir(exist_ok=True)
+        self._clean = {}
+        self.twin_failures = []
+
+    def build(self):
+        return sc.build(self.args, log=lambda *_: None)
+
+    def context(self, fixture, entry=None, snapshot=None):
+        inputs = self.inputs
+        if snapshot is not None:
+            folder = self.scratch / "files"
+            folder.mkdir(exist_ok=True)
+            (folder / fixture.phone).write_bytes(snapshot)
+            inputs = copy.copy(self.inputs)
+            inputs.files_dir = folder
+        return inputs.open(entry if entry is not None else fixture.entry)
+
+    def clean(self, fixture):
+        if fixture.phone not in self._clean:
+            self._clean[fixture.phone] = self.context(fixture)
+        return self._clean[fixture.phone]
+
+    def close(self):
+        for doc in self._clean.values():
+            doc.close()
+        self._clean.clear()
+
+
+def plant_dropped_any_warning(rng, lab, fixture, unit):
+    """Drop a warning row the card shows: its own or an inherited one."""
+    spots = [("rows", k) for k, item in enumerate(unit["rows"]) if item["kind"] == "warning"]
+    spots += [("inherited", k) for k, item in enumerate(unit["inherited"]) if item["kind"] == "warning"]
+    if not spots or (len(unit["rows"]) < 2 and all(where == "rows" for where, _ in spots)):
+        return None
+    where, k = rng.choice(spots)
+    unit = copy.deepcopy(unit)
+    unit[where].pop(k)
+    return unit, lab.clean(fixture), f"{'own' if where == 'rows' else 'inherited'} warning"
+
+
+def plant_snapshot(rng, lab, fixture, unit, variant):
+    data = fixture.data
+    if variant == "a byte added at the end":
+        changed = data + b"\n"
+    elif variant == "a word changed in the page":
+        words_in = [w for item in unit["rows"] for w in re.findall(r"\b[A-Za-z]{5,}\b", item["text"])
+                    if w.encode("ascii") in data]
+        if not words_in:
+            return None
+        word = rng.choice(words_in).encode("ascii")
+        changed = data.replace(word, word[::-1] if word[::-1] != word else word + b"s", 1)
+    else:
+        other = [f for f in lab.fixtures.values() if f is not fixture]
+        changed = rng.choice(other).data
+    doc = lab.context(fixture, snapshot=changed)
+    return rebuild(doc, unit["path"], [item["id"] for item in unit["rows"]]), doc, variant
+
+
+RECHECK = {"the day before the build date": "2026-12-06", "the build date itself": DATE,
+           "a year before the build date": "2025-12-07", "missing": None, "not a date": "next spring"}
+
+
+def plant_recheck(rng, lab, fixture, unit, variant):
+    entry = copy.deepcopy(fixture.entry)
+    if RECHECK[variant] is None:
+        del entry["recheckBy"]
+    else:
+        entry["recheckBy"] = RECHECK[variant]
+    doc = lab.context(fixture, entry=entry)
+    return rebuild(doc, unit["path"], [item["id"] for item in unit["rows"]]), doc, variant
+
+
+HTML_CLASSES = [
+    ("HTML: changed word", "Verbatim", plant_changed_word, None),
+    ("HTML: dropped row", "Whole", plant_dropped_row, None),
+    ("HTML: dropped warning", "Whole", plant_dropped_any_warning, None),
+    ("HTML: rows out of order", "Whole", plant_out_of_order, None),
+    ("HTML: snapshot hash mismatch", "Verbatim", plant_snapshot,
+     ["a byte added at the end", "a word changed in the page", "another page's snapshot under this name"]),
+    ("HTML: recheckBy passed", "Current", plant_recheck, list(RECHECK)),
+    ("HTML: unknown register flag", ("Current", "Rights"), plant_flag, FLAGS),
+    ("HTML: not-carded scope", ("Current", "Rights"), plant_scope, SCOPES),
+]
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Running the classes
+
+def plant_run(lab, pool, classes, per_class, seed, log):
+    results = []
+    for name, gate, plant, variants in classes:
+        gates = (gate,) if isinstance(gate, str) else tuple(gate)
+        rng = random.Random(f"{seed}-plant-{name}")
+        order = list(range(len(pool)))
+        rng.shuffle(order)
+        planted, caught, others, bases, kinds, misses = 0, 0, Counter(), set(), Counter(), []
+        attempts = 0
+        while pool and planted < per_class and attempts < 20 * len(pool):
+            fixture, unit = pool[order[attempts % len(order)]]
+            variant = variants[planted % len(variants)] if variants else None
+            attempts += 1
+            made = plant(rng, lab, fixture, unit, variant) if variants else plant(rng, lab, fixture, unit)
+            if made is None:
+                continue
+            defect, doc, kind = made
+            try:
+                if defect is None:
+                    continue
+                failed = sc.check_unit(json.loads(json.dumps(defect)), doc)
+            finally:
+                if doc is not lab.clean(fixture):
+                    doc.close()
+            planted += 1
+            bases.add(unit["id"])
+            kinds[kind] += 1
+            if all(g in failed for g in gates):
+                caught += 1
+            else:
+                misses.append({"unit": unit["id"], "doc": fixture.phone, "variant": kind, "failed": failed})
+            others.update(g for g in failed if g not in gates)
+        results.append({"class": name, "gate": " + ".join(gates), "planted": planted, "caught": caught,
+                        "base_units": len(bases), "variants": dict(kinds), "also_fired": dict(others),
+                        "misses": misses[:5]})
+        log(f"{name}: {caught}/{planted} caught by {' + '.join(gates)}")
+    return results
+
+
+def run_html(root, seed, per_class, html_tree, log):
+    try:
+        lab = HtmlLab(root, html_tree)
+    except ImportError as error:
+        log(f"HTML plants skipped: {error}")
+        return {"skipped": str(error)}
+    try:
+        summary = lab.build()
+        passed = set(summary["cards"])
+        if not passed:
+            reasons = [page.get("reason") for page in lab.report.get("pages", [])]
+            log(f"HTML plants skipped: no HTML fixture unit passed ({reasons[:2]})")
+            return {"skipped": f"no HTML fixture unit passed; html_tree: {reasons[:2]}"}
+        pool = []
+        for fixture in lab.fixtures.values():
+            doc = lab.clean(fixture)
+            pool += [(fixture, unit) for unit in (sc.build_unit(doc, r) for r in doc.runs) if unit["id"] in passed]
+        log(f"HTML fixtures: {len(lab.fixtures)} pages, {summary['units']} units, {len(passed)} cards; rejected by "
+            f"gate: {summary['rejected_units_by_gate']}. html_tree parsers: {summary['html_parsers']}.")
+        results = plant_run(lab, pool, HTML_CLASSES, per_class, seed, log)
+        rejects = [json.loads(line) for line in Path(lab.args.rejects).read_text(encoding="utf-8").splitlines()]
+        return {"pages": len(lab.fixtures), "units": summary["units"], "cards": len(passed),
+                "rejected_units_by_gate": summary["rejected_units_by_gate"], "rejects": rejects,
+                "parsers": summary["html_parsers"], "classes": results}
+    finally:
+        lab.close()
+
+
+def run(seed=SEED, per_class=60, docs=36, control_docs=12, controls=100, work=None, log=print, html_tree=None):
     with tempfile.TemporaryDirectory(dir=work) as temporary:
         root = Path(temporary)
         lab = Lab(root / "base", seed, 1, docs)
@@ -830,49 +1099,17 @@ def run(seed=SEED, per_class=60, docs=36, control_docs=12, controls=100, work=No
         pool = []
         for fixture in lab.fixtures.values():
             doc = lab.clean(fixture)
-            pool += [(fixture, sc.build_unit(doc, run)) for run in doc.runs]
+            pool += [(fixture, sc.build_unit(doc, r)) for r in doc.runs]
         log(f"Fixture library: {docs} documents, {summary['units']} units, {len(summary['cards'])} cards "
             f"(every clean unit passed). Parse engine: {summary['parse_engine']}.")
-        results = []
-        for name, gate, plant, variants in CLASSES:
-            rng = random.Random(f"{seed}-plant-{name}")
-            order = list(range(len(pool)))
-            rng.shuffle(order)
-            planted, caught, others, bases, kinds, misses = 0, 0, Counter(), set(), Counter(), []
-            attempts = 0
-            while planted < per_class and attempts < 20 * len(pool):
-                fixture, unit = pool[order[attempts % len(order)]]
-                variant = variants[planted % len(variants)] if variants else None
-                attempts += 1
-                made = plant(rng, lab, fixture, unit, variant) if variants else plant(rng, lab, fixture, unit)
-                if made is None:
-                    continue
-                defect, doc, kind = made
-                try:
-                    if defect is None:
-                        continue
-                    failed = sc.check_unit(json.loads(json.dumps(defect)), doc)
-                finally:
-                    if doc is not lab.clean(fixture):
-                        doc.close()
-                planted += 1
-                bases.add(unit["id"])
-                kinds[kind] += 1
-                if gate in failed:
-                    caught += 1
-                else:
-                    misses.append({"unit": unit["id"], "doc": fixture.phone, "variant": kind, "failed": failed})
-                others.update(g for g in failed if g != gate)
-            results.append({"class": name, "gate": gate, "planted": planted, "caught": caught,
-                            "base_units": len(bases), "variants": dict(kinds), "also_fired": dict(others),
-                            "misses": misses[:5]})
-            log(f"{name}: {caught}/{planted} caught by {gate}")
+        results = plant_run(lab, pool, CLASSES, per_class, seed, log)
+        twins = list(lab.twin_failures)
         lab.close()
         control = Lab(root / "controls", seed + 1, 1001, control_docs)
         units = []
         for fixture in control.fixtures.values():
             doc = control.clean(fixture)
-            units += [(fixture, sc.build_unit(doc, run)) for run in doc.runs]
+            units += [(fixture, sc.build_unit(doc, r)) for r in doc.runs]
         rng = random.Random(f"{seed}-controls")
         sample = rng.sample(units, min(controls, len(units)))
         rejected = []
@@ -882,15 +1119,18 @@ def run(seed=SEED, per_class=60, docs=36, control_docs=12, controls=100, work=No
                 rejected.append({"unit": unit["id"], "doc": fixture.phone, "failed": failed})
         control.close()
         log(f"Clean controls: {len(sample)} units from {control_docs} other documents, {len(rejected)} rejected")
+        html = run_html(root / "html", seed, per_class, html_tree, log)
         return {"seed": seed, "per_class": per_class, "fixture_documents": docs, "fixture_units": summary["units"],
-                "parse_engine": summary["parse_engine"], "classes": results,
-                "controls": {"units": len(sample), "rejected": len(rejected), "details": rejected[:5]}}
+                "parse_engine": summary["parse_engine"], "classes": results, "twin_failures": twins,
+                "controls": {"units": len(sample), "rejected": len(rejected), "details": rejected[:5]},
+                "html": html}
 
 
 def table(result):
     lines = ["| Class | Gate meant for it | Planted | Base units | Caught | Also fired |",
              "|---|---|---:|---:|---:|---|"]
-    for row in result["classes"]:
+    rows = result["classes"] + (result.get("html") or {}).get("classes", [])
+    for row in rows:
         also = ", ".join(f"{gate} {n}" for gate, n in sorted(row["also_fired"].items())) or "none"
         lines.append(f"| {row['class']} | {row['gate']} | {row['planted']} | {row['base_units']} | "
                      f"{row['caught']} ({100 * row['caught'] / max(row['planted'], 1):.0f}%) | {also} |")
@@ -909,8 +1149,13 @@ def main(argv=None):
     print(f"\nClean controls: {result['controls']['units']} units, {result['controls']['rejected']} rejected.")
     if args.json:
         args.json.write_text(json.dumps(result, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
-    ok = all(row["planted"] >= args.per_class and row["caught"] == row["planted"] for row in result["classes"])
+    html = result["html"]
+    rows = result["classes"] + html.get("classes", [])
+    ok = all(row["planted"] >= args.per_class and row["caught"] == row["planted"] for row in rows)
     ok = ok and result["controls"]["rejected"] == 0 and result["controls"]["units"] >= args.controls
+    ok = ok and not result["twin_failures"] and "skipped" not in html
+    if "skipped" in html:
+        print(f"HTML classes not run: {html['skipped']}")
     print("PASS: every planted defect caught by the gate meant for it." if ok else "FAIL")
     return 0 if ok else 1
 

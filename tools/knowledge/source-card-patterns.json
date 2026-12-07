@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "about": "Data for tools/knowledge/source_cards.py (task source-cards-1, docs/source-cards-design.md). crossReferences: the Stands alone gate. A match whose target is not in the unit rejects the unit; 'resolve' names the code rule that looks for the target (never = always outside the unit). inheritedContext: which parent- and chapter-level rows a unit carries; every warning-kind row is carried without a pattern. footnoteStart / footnoteMarker: prose rows that are footnotes when the tree gives no role, and the mark that links a footnote to the text. Python re syntax; flags 'i' = ignore case; a named group 'n' holds referenced numbers. test_source_cards.py checks every pattern against its examples (must match) and nonExamples (must not).",
+ "about": "Data for tools/knowledge/source_cards.py (task source-cards-1, docs/source-cards-design.md). crossReferences: the Stands alone gate. A match whose target is not in the unit rejects the unit; 'resolve' names the code rule that looks for the target (never = always outside the unit). The lead-ins 'the-following', 'closing-colon' and 'title-line' (resolve later-text) need what they introduce on a later line of the same row or in a later row of the unit. inheritedContext: which parent- and chapter-level rows a unit carries; every warning-kind row is carried without a pattern. footnoteStart / footnoteMarker: prose rows that are footnotes when the tree gives no role, and the mark that links a footnote to the text. Python re syntax; flags 'i' = ignore case; a named group 'n' holds referenced numbers. test_source_cards.py checks every pattern against its examples (must match) and nonExamples (must not). notCardedScope: a register scope matching any of these says the entry is not carded, and Current and Rights reject every unit of it (an entry whose scope mixes carded and not-carded parts must say only what is carded).",
  "crossReferences": [
   {
    "id": "paragraph-number",
@@ -237,6 +237,61 @@
    ]
   },
   {
+   "id": "the-following",
+   "resolve": "later-text",
+   "flags": "i",
+   "regex": "\\b(?:the\\s+following(?!\\s+(?:days?|mornings?|nights?|evenings?|weeks?|months?|years?|seasons?|spring|summer|fall|autumn|winter)\\b)|as\\s+follows)\\b",
+   "examples": [
+    "Pay attention to the following snake bite signs and symptoms.",
+    "Workers with heat cramps should do the following:",
+    "The steps are as follows:",
+    "Bring the following items."
+   ],
+   "nonExamples": [
+    "Following a disaster, boil water.",
+    "Check the wound again the following day.",
+    "after following the label directions",
+    "by the following morning"
+   ]
+  },
+  {
+   "id": "closing-colon",
+   "resolve": "later-text",
+   "flags": "",
+   "regex": ":\\s*\\Z",
+   "examples": [
+    "Follow these simple steps:",
+    "Depending on the type of snake, the signs and symptoms may include:",
+    "If you or someone else is bitten by a snake:  "
+   ],
+   "nonExamples": [
+    "Note: boil water for one minute.",
+    "Ratio: 1 part bleach to 10 parts water",
+    "Call 911.",
+    "Signs:\n- red skin"
+   ]
+  },
+  {
+   "id": "title-line",
+   "resolve": "later-text",
+   "flags": "",
+   "regex": "\\A[^a-z.!?|\\n]*\\b[A-Z]{2,}\\b(?:[^a-z.!?|\\n]*\\b[A-Z]{2,}\\b)+[^a-z.!?|\\n]*\\Z",
+   "examples": [
+    "HOW TO STAY SAFE IN THE EVENT OF A RADIATION EMERGENCY",
+    "BEFORE A FLOOD",
+    "STEP 2 - SHELTER"
+   ],
+   "nonExamples": [
+    "KNOW HOW TO SWIM.",
+    "Call 911",
+    "DANGER: Do not enter.",
+    "CPR",
+    "JAN | FEB | MAR",
+    "GET INSIDE: Go to the basement.",
+    "DO NOT\nDRINK"
+   ]
+  },
+  {
    "id": "next-structure",
    "resolve": "never",
    "flags": "i",
@@ -430,5 +485,64 @@
    "Apply pressure.",
    "(1) Check."
   ]
- }
+ },
+ "notCardedScope": [
+  {
+   "id": "not-carded",
+   "flags": "i",
+   "regex": "\\b(?:not|never)\\s+(?:to\\s+be\\s+|be\\s+)?carded\\b",
+   "examples": [
+    "Not carded: the page is mostly links.",
+    "This entry is never carded.",
+    "Reference material; not to be carded."
+   ],
+   "nonExamples": [
+    "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+    "The health-topic summary only (the page's summary section, div#topic-summary).",
+    "Only the summary is carded."
+   ]
+  },
+  {
+   "id": "no-cards",
+   "flags": "i",
+   "regex": "\\bno\\s+cards?\\b|\\bdo\\s+not\\s+card\\b|\\bnot\\s+for\\s+cards?\\b",
+   "examples": [
+    "No cards from this page.",
+    "Do not card this entry.",
+    "Not for cards."
+   ],
+   "nonExamples": [
+    "Cards come from the summary only.",
+    "A card per section."
+   ]
+  },
+  {
+   "id": "page-only",
+   "flags": "i",
+   "regex": "\\bpage[\\s-]+only\\b|\\breference[\\s-]+only\\b",
+   "examples": [
+    "Page only: show the saved page.",
+    "Reference only.",
+    "page-only display"
+   ],
+   "nonExamples": [
+    "The page's main content.",
+    "Only the first page."
+   ]
+  },
+  {
+   "id": "out-of-scope",
+   "flags": "i",
+   "regex": "\\bout\\s+of\\s+scope\\b|\\bexcluded\\s+from\\s+card(?:s|ing)\\b|\\bnothing\\s+(?:on\\s+the\\s+page\\s+)?(?:is\\s+)?carded\\b",
+   "examples": [
+    "Out of scope for the card pilot.",
+    "Excluded from cards: copyrighted text.",
+    "Nothing is carded."
+   ],
+   "nonExamples": [
+    "Partner content is excluded.",
+    "Images are out of the main content."
+   ]
+  }
+ ]
 }

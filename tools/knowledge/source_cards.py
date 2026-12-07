@@ -6,41 +6,55 @@ warning-kind row, and every caution, prohibition, contraindication, age limit or
 parent or chapter level, plus its footnotes. This code never writes, shortens or rewords source text; the only field
 it leaves for words of ours is `asks`, which stays empty here.
 
+Two inputs, the same units and gates: PDF documents (the accepted section tree and overlap map that
+tools/library/pack.py reads, with the kit register) and publisher HTML pages (tools/library/html_tree.py's rows for
+each snapshot in the lay-source register, tools/knowledge/source-pilot/register.json).
+
 Seven gates, all code, all fail closed. A unit becomes a card only when every gate passes; every failure is logged
 with its reason:
 
-    Verbatim      every row equals the tree export; tree, register and PDF file SHA-256 agree
-    Parse check   the text, reading order and table cells agree with PDFium's text layer of the PDF (see below);
-                  a document with any disagreement is listed for page-only display and gives no cards
+    Verbatim      every row equals the tree export (PDF) or html_tree's rows for the snapshot (HTML); the source
+                  file's SHA-256 equals the register's
+    Parse check   PDF: the text, reading order and table cells agree with PDFium's text layer (see below). HTML:
+                  html_tree's two-parser check passes for that exact SHA-256, in its report and when run again here,
+                  and gives the same rows. A document that fails is listed for page-only display and gives no cards
     Whole         no row of the section missing, extra or out of order; tables and lists complete; the inherited
                   context and footnotes present
     Stands alone  no cross-reference whose target is outside the unit (patterns are data:
                   source-card-patterns.json)
-    Current       overlap label current or only-source; no OCR row; source not historic, outdated or superseded
+    Current       PDF: overlap label current or only-source. HTML (no overlap map): the register's recheckBy is later
+                  than the build date. Both: no OCR row; no register flag (the allow-list is empty); the register
+                  scope does not say the entry is not carded; no subject marked outdated
     Audience      medical units (register subject areas, the MEDICAL set of tools/kit/test_kit.py) only from lay
                   sources; nothing from clinician sources; others carry their audience label
-    Rights        the register records rights {basis, attribution, thirdParty} and nothing third-party is in the unit
+    Rights        the register records rights {basis, attribution, thirdParty: [{kind, pages|path|text}]}, nothing
+                  third-party is in the unit, no register flag, and the scope does not say the entry is not carded
 
 Parse check, independent text layer: Docling's default PDF backend (docling 2.150.1) takes its words from
 docling-parse, IBM's own C++ parser; TableFormer's cells are matched to those words. The check reads the PDF again
 with PDFium (pypdfium2, pinned in tools/requirements.txt), a separate code base, and compares character by character
 inside each row's page boxes and each table cell's box. Both read the same text layer, so a PDF whose text layer is
-itself wrong (glyphs that do not match their Unicode) passes both; that needs the page image.
+itself wrong (glyphs that do not match their Unicode) passes both; that needs the page image. HTML pages are checked
+by html_tree itself (lxml against CPython's html.parser), run again on the snapshot at build time.
 
-    tools\\.venv\\Scripts\\python -I tools/knowledge/source_cards.py build --kit tools/kit \\
+    tools\\.venv-docling\\Scripts\\python -I tools/knowledge/source_cards.py build --kit tools/kit \\
         --tree tools/library/out/accepted-tree/manifest.json --overlap tools/library/out/overlap.json \\
         --register tools/kit/sources.json [--subject first-aid --audience lay]
-    tools\\.venv\\Scripts\\python -I tools/knowledge/source_cards.py readiness --kit tools/kit \\
+    tools\\.venv-docling\\Scripts\\python -I tools/knowledge/source_cards.py build \\
+        --html-register tools/knowledge/source-pilot/register.json --html-rows tools/library/out/html
+    tools\\.venv-docling\\Scripts\\python -I tools/knowledge/source_cards.py readiness --kit tools/kit \\
         --register tools/kit/sources.json --subject first-aid --audience lay
 
-Output: tools/knowledge/source-cards/<id>.json (one per passing unit; --out holds exactly this run's cards) and
-manifest.json; source-cards-rejects.jsonl (one line per unit and failed gate); source-cards-page-only.json.
+tools/.venv-docling has both pypdfium2 (PDF parse check) and lxml (html_tree's first parser); tools/.venv has only
+pypdfium2. Output: tools/knowledge/source-cards/<id>.json (one per passing unit; --out holds exactly this run's cards)
+and manifest.json; source-cards-rejects.jsonl (one line per unit and failed gate); source-cards-page-only.json.
 """
 from __future__ import annotations
 
 import argparse
 import ast
 from collections import Counter, OrderedDict, defaultdict
+import datetime
 import hashlib
 import importlib.util
 import json
@@ -52,6 +66,7 @@ import unicodedata
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 PATTERNS = HERE / "source-card-patterns.json"
+HTML_TREE = ROOT / "tools" / "library" / "html_tree.py"
 OUT = HERE / "source-cards"
 REJECTS = HERE / "source-cards-rejects.jsonl"
 PAGE_ONLY = HERE / "source-cards-page-only.json"
@@ -60,9 +75,14 @@ GATES = ("Verbatim", "Parse check", "Whole", "Stands alone", "Current", "Audienc
 PASSING_LABELS = ("current", "only-source")
 # Order of precedence when a unit mixes labels: the most restrictive one names the unit.
 LABEL_ORDER = ("historic", "older-guidance", "see-also", "only-source", "current")
-STALE_FLAGS = frozenset({"historic", "outdated", "superseded", "rescinded", "withdrawn"})
-RIGHTS_FLAGS = frozenset({"licence-unconfirmed", "owner-copy-rights-unconfirmed", "third-party-sections"})
-NOT_TEXT = frozenset({"image", "figure", "photo", "photograph", "logo", "illustration", "drawing", "map", "chart"})
+# Register flags a card source may carry. Empty: any flag (stale, rights unconfirmed, conflicts with a newer source,
+# outdated medical sections, an indirect rights policy, or one not seen before) keeps every unit of the entry off
+# the card list until the flag is resolved in the register or added here by a documented decision.
+ALLOWED_FLAGS = frozenset()
+# Third-party kinds whose content never reaches a text card (an image's credit line, an embedded or linked video,
+# the article behind a link). Every other kind must be located by pages, heading path or exact text.
+NOT_TEXT = frozenset({"image", "figure", "photo", "photograph", "logo", "illustration", "drawing", "map", "chart",
+                      "video", "audio", "embed", "media", "link"})
 CARD_FILE = re.compile(r"[0-9a-f]{24}\.json\Z")
 # Running heads and feet: the bands tools/library/headings.py also leaves out (top 7.5%, bottom 8.5% of the page).
 TOP_BAND, BOTTOM_BAND = 0.075, 0.085
@@ -73,7 +93,12 @@ COLUMN_GAP = 1.0     # x the font size: a wider gap inside one cell's line is a 
 def _load(name, path):
     spec = importlib.util.spec_from_file_location(name, path)
     module = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(module)
+    sys.modules[name] = module          # dataclasses look their module up while the file runs
+    try:
+        spec.loader.exec_module(module)
+    except BaseException:
+        del sys.modules[name]
+        raise
     return module
 
 
@@ -151,6 +176,7 @@ class Patterns:
         self.inherit = [(item["id"], compiled(item)) for item in data["inheritedContext"]]
         self.footnote_start = compiled(data["footnoteStart"])
         self.footnote_marker = compiled(data["footnoteMarker"])
+        self.not_carded = [(item["id"], compiled(item)) for item in data["notCardedScope"]]
 
     @classmethod
     def load(cls, path=PATTERNS):
@@ -158,6 +184,13 @@ class Patterns:
 
     def inherits(self, text):
         return [name for name, regex in self.inherit if regex.search(text)]
+
+    def scope_problem(self, scope):
+        """Why the register scope keeps the entry off the card list, or None."""
+        if not isinstance(scope, str) or not scope.strip():
+            return "the register scope is missing or empty, so what may be carded is unknown"
+        hits = [name for name, regex in self.not_carded if regex.search(scope)]
+        return f"the register scope says the entry is not carded ({', '.join(hits)})" if hits else None
 
     def marker(self, row):
         """None if the row is not a footnote; otherwise its mark ('' when the mark cannot be read)."""
@@ -377,9 +410,21 @@ def coverage_problems(doc, number, layer):
 # ---------------------------------------------------------------------------------------------------------------
 # One document: its tree rows (checked by pack.checked_sections), register entry and PDF
 
+class HtmlSource:
+    """What the HTML parse check needs: html_tree (or why it cannot be loaded), the register folder, the snapshot
+    folder, and html_tree's stored report entry for this snapshot."""
+
+    def __init__(self, tree, register_dir, files_dir, report, error=None):
+        self.tree, self.register_dir, self.files_dir, self.report, self.error = (
+            tree, Path(register_dir), Path(files_dir), report, error)
+
+
 class Doc:
-    def __init__(self, name, sha256, entry, rows, pdf, patterns, layer=None):
+    """One source document: its section rows, register entry and source file (a PDF, or an HTML snapshot)."""
+
+    def __init__(self, name, sha256, entry, rows, pdf, patterns, layer=None, fmt="pdf", html=None, date=None):
         self.name, self.sha256, self.entry, self.rows, self.pdf, self.patterns = name, sha256, entry, rows, pdf, patterns
+        self.format, self.html, self.date = fmt, html, date or datetime.date.today()
         self.index = {}
         for i, row in enumerate(rows):
             self.index[row["id"]] = None if row["id"] in self.index else i
@@ -453,7 +498,39 @@ class Doc:
             self._layer = None
 
 
+def html_parse_document(doc):
+    """html_tree's two-parser check for this exact snapshot: its stored report must say passed with no
+    differences, and running it again on the snapshot now must pass and give the same rows."""
+    source = doc.html
+    if source is None or source.tree is None:
+        return [f"html_tree is not available: {source.error if source else 'no HTML context'}"]
+    problems = []
+    report = source.report
+    if not isinstance(report, dict):
+        problems.append("html_tree's report has no result for this snapshot's SHA-256")
+    elif report.get("status") != "passed" or report.get("differences"):
+        problems.append(f"html_tree's report says {report.get('status')!r}: {report.get('reason') or 'differences'}")
+    try:
+        result, rows = source.tree.page(doc.entry, source.register_dir, source.files_dir)
+    except Exception as error:          # an extraction that cannot finish fails this page (fail closed)
+        return problems + [f"html_tree failed on the snapshot: {type(error).__name__}: {error}"]
+    if result.get("status") != "passed" or not rows:
+        first = (result.get("differences") or [None])[0]
+        problems.append(f"html_tree's two-parser check fails now: {result.get('reason')}"
+                        + (f" (first difference: {short(json.dumps(first, ensure_ascii=False), 120)})" if first else ""))
+        return problems
+    fresh = [pack.section_id(row) for row in rows]
+    stored = [row["id"] for row in doc.rows]
+    if fresh != stored:
+        at = next((k for k, (a, b) in enumerate(zip(fresh, stored)) if a != b), min(len(fresh), len(stored)))
+        problems.append(f"the stored html_tree rows differ from a fresh extraction of the snapshot "
+                        f"({len(stored)} stored, {len(fresh)} fresh; first difference at row {at + 1})")
+    return problems
+
+
 def parse_document(doc):
+    if doc.format == "html":
+        return html_parse_document(doc)
     layer, error = doc.text_layer()
     if layer is None:
         return [f"no independent PDF text layer: {error}"]
@@ -514,9 +591,9 @@ def build_unit(doc, positions):
     ids = [row["id"] for row in rows]
     own = set(ids)
     entry = doc.entry
-    return {
+    unit = {
         "id": hashlib.sha256(pack.json_bytes({"doc": doc.name, "sha256": doc.sha256, "rows": ids})).hexdigest()[:24],
-        "doc": doc.name, "sha256": doc.sha256,
+        "doc": doc.name, "sha256": doc.sha256, "format": doc.format, "url": entry.get("url"),
         "title": entry.get("title"), "publisher": entry.get("publisher"), "edition": rows[0]["edition"],
         "audience": entry.get("audience"), "rights": entry.get("rights"),
         "path": list(rows[0]["path"]), "pages": pages, "printed": printed,
@@ -528,6 +605,11 @@ def build_unit(doc, positions):
         "see_also": sorted({key for row in rows for key in row["see_also"]} - own),
         "asks": [],
     }
+    return unit
+
+
+def readable_path(path):
+    return isinstance(path, list) and bool(path) and all(isinstance(t, str) and t.strip() for t in path)
 
 
 # ---------------------------------------------------------------------------------------------------------------
@@ -546,16 +628,18 @@ def gate_verbatim(unit, doc):
     if entry.get("sha256") != doc.sha256:
         problems.append("the register's SHA-256 differs from the tree export")
     digest = doc.digest()
+    kind = "HTML snapshot" if doc.format == "html" else "PDF"
     if not digest:
-        problems.append("the source PDF is missing")
+        problems.append(f"the source {kind} is missing")
     elif digest != entry.get("sha256"):
-        problems.append("the source PDF's SHA-256 differs from the register")
+        problems.append(f"the source {kind}'s SHA-256 differs from the register")
     if not unit.get("rows"):
         problems.append("the card has no rows")
     first = doc.row((unit.get("rows") or [{}])[0].get("id"))
     # The edition string is the one pack.checked_sections derived from the register for each row.
     for field, expected in (("title", entry.get("title")), ("publisher", entry.get("publisher")),
-                            ("edition", first["edition"] if first else None)):
+                            ("edition", first["edition"] if first else None), ("url", entry.get("url")),
+                            ("format", doc.format)):
         if unit.get(field) != expected:
             problems.append(f"{field} differs from the register")
     for where, k, item in shown_items(unit):
@@ -588,6 +672,14 @@ def gate_verbatim(unit, doc):
 
 
 def gate_parse(unit, doc):
+    if doc.format == "html":
+        problems = [f"{where} {k}: not in html_tree's rows for this snapshot" for where, k, item in shown_items(unit)
+                    if doc.row(item.get("id")) is None]
+        failures = doc.parse_problems()
+        if failures:
+            problems.append(f"the page fails the parse check and is listed for page-only display "
+                            f"({len(failures)} problem(s); first: {failures[0]})")
+        return problems
     layer, error = doc.text_layer()
     if layer is None:
         return [f"no independent PDF text layer: {error}"]
@@ -722,10 +814,18 @@ def resolve_later_row(match, unit, doc, where, k):
     return any(row is not None and doc.patterns.marker(row) is None for row in later)
 
 
+def resolve_later_text(match, unit, doc, where, k):
+    """A lead-in ('the following', a closing colon, a title line): what it introduces must be in the card, either
+    on a later line of the same row (a list nested in the row) or in a later row of the unit's own text."""
+    if re.search(r"\n\s*\S", match.string[match.end():]):
+        return True
+    return resolve_later_row(match, unit, doc, where, k)
+
+
 RESOLVERS = {
     "own-heading": resolve_own_heading, "caption-in-unit": resolve_caption_in_unit,
     "caption-on-pages": resolve_caption_on_pages, "printed-page": resolve_printed_page,
-    "step-in-unit": resolve_step_in_unit, "later-row": resolve_later_row,
+    "step-in-unit": resolve_step_in_unit, "later-row": resolve_later_row, "later-text": resolve_later_text,
     "never": lambda match, unit, doc, where, k: False,
 }
 
@@ -743,28 +843,61 @@ def gate_stands_alone(unit, doc):
     return problems
 
 
+def flag_problems(entry):
+    """Register flags not on the (empty) allow-list, and a flags field that is not a list of strings."""
+    flags = entry.get("flags", [])
+    if not isinstance(flags, list) or any(not isinstance(flag, str) for flag in flags):
+        return ["the register's flags field is not a list of flag names"]
+    blocked = sorted(set(flags) - ALLOWED_FLAGS)
+    return [f"the register flags the source: {', '.join(blocked)} (no flag is on the allow-list)"] if blocked else []
+
+
+def entry_scope_problem(doc):
+    """HTML entries must state their scope; any entry's stated scope must not say it is not carded."""
+    if "scope" not in doc.entry and doc.format != "html":
+        return None
+    return doc.patterns.scope_problem(doc.entry.get("scope"))
+
+
+def recheck_problem(entry, date):
+    """Web pages have no overlap map: a page counts as current only while the register's recheckBy is later than
+    the build date."""
+    value = entry.get("recheckBy")
+    try:
+        due = datetime.date.fromisoformat(value)
+    except (TypeError, ValueError):
+        return f"the register's recheckBy {value!r} is not a date, so the page cannot be counted as current"
+    if due <= date:
+        return (f"the register's recheckBy ({due.isoformat()}) is not later than the build date ({date.isoformat()}): "
+                f"the page must be checked again before it is carded")
+    return None
+
+
 def gate_current(unit, doc):
     problems = []
     rows = [doc.row(item.get("id")) for item in unit.get("rows") or []]
     rows = [row for row in rows if row]
-    bad = Counter(row["label"] for row in rows if row["label"] not in PASSING_LABELS)
+    source_of_labels = "the register's recheckBy" if doc.format == "html" else "the overlap map"
+    bad = Counter(str(row["label"]) for row in rows if row["label"] not in PASSING_LABELS)
     for label, count in sorted(bad.items()):
-        problems.append(f"{count} row(s) labelled {label!r} by the overlap map (cards need current or only-source)")
+        problems.append(f"{count} row(s) labelled {label} by {source_of_labels} (cards need current or only-source)")
     if unit.get("label") not in PASSING_LABELS:
         problems.append(f"card label {unit.get('label')!r} is not current or only-source")
     if rows and unit.get("label") != unit_label(rows):
-        problems.append("card label differs from the overlap map")
+        problems.append(f"card label differs from {source_of_labels}")
+    if doc.format == "html" and (late := recheck_problem(doc.entry, doc.date)):
+        problems.append(late)
     for where, k, item in shown_items(unit):
         source = doc.row(item.get("id"))
         if source is None:
             continue
         if source["ocr"]:
             problems.append(f"{where} {k} is OCR text")
-        if where == "inherited row" and source["label"] in ("historic", "older-guidance"):
+        if where == "inherited row" and source["label"] not in PASSING_LABELS + ("see-also",):
             problems.append(f"inherited row {k} is labelled {source['label']!r}")
-    stale = sorted(set(doc.entry.get("flags", [])) & STALE_FLAGS)
-    if stale:
-        problems.append(f"the register marks the source {', '.join(stale)}")
+    problems += flag_problems(doc.entry)
+    if scope := entry_scope_problem(doc):
+        problems.append(scope)
     for subject in doc.entry.get("subjects", []):
         if (subject.get("outdated") or {}).get("evidence"):
             problems.append(f"the register marks the source outdated for {subject.get('area')}")
@@ -807,25 +940,37 @@ def gate_rights(unit, doc):
         else:
             text = text_key("\n".join(row_text(item) for _, _, item in shown_items(unit)))
             for n, item in enumerate(third, 1):
-                if not isinstance(item, dict) or not str(item.get("kind") or "").strip():
+                if not isinstance(item, dict) or not isinstance(item.get("kind"), str) or not item["kind"].strip():
                     problems.append(f"third-party element {n} has no kind, so it cannot be located")
                     continue
                 kind = item["kind"].casefold()
                 if kind in NOT_TEXT:
                     continue                     # cards carry text only; an image credit never reaches a card
                 pages, path, anchor = item.get("pages"), item.get("path"), item.get("text")
-                if not pages and not path and not anchor:
+                if pages is None and path is None and anchor is None:
                     problems.append(f"third-party {kind} {n} has no pages, heading path or text to locate it")
-                    continue
-                if pages and set(pages) & set(unit.get("pages") or []):
-                    problems.append(f"third-party {kind} {n} is on page(s) of this unit")
-                if path and (unit.get("path") or [])[:len(path)] == list(path):
-                    problems.append(f"third-party {kind} {n} covers this section")
-                if anchor and text_key(anchor) and text_key(anchor) in text:
-                    problems.append(f"third-party {kind} {n} is quoted in this unit")
-    flags = sorted(set(doc.entry.get("flags", [])) & RIGHTS_FLAGS)
-    if flags:
-        problems.append(f"the register flags the rights as unresolved: {', '.join(flags)}")
+                if pages is not None:
+                    if isinstance(pages, list) and pages and all(type(p) is int and p >= 1 for p in pages):
+                        if set(pages) & set(unit.get("pages") or []):
+                            problems.append(f"third-party {kind} {n} is on page(s) of this unit")
+                    else:
+                        problems.append(f"third-party {kind} {n}: pages is not a list of page numbers")
+                if path is not None:
+                    if readable_path(path):
+                        if (unit.get("path") or [])[:len(path)] == list(path):
+                            problems.append(f"third-party {kind} {n} covers this section")
+                    else:
+                        problems.append(f"third-party {kind} {n}: path is not a heading path (a list of headings), "
+                                        f"so the material cannot be located")
+                if anchor is not None:
+                    if isinstance(anchor, str) and text_key(anchor):
+                        if text_key(anchor) in text:
+                            problems.append(f"third-party {kind} {n} is quoted in this unit")
+                    else:
+                        problems.append(f"third-party {kind} {n}: text is empty or not a string")
+    problems += flag_problems(doc.entry)
+    if scope := entry_scope_problem(doc):
+        problems.append(scope)
     return problems
 
 
@@ -854,7 +999,7 @@ def check_unit(unit, doc):
 class Inputs:
     """The accepted section tree, overlap map, register and phone plan, validated as the library pack does."""
 
-    def __init__(self, kit, tree, overlap, register, plan=None, patterns=PATTERNS):
+    def __init__(self, kit, tree, overlap, register, plan=None, patterns=PATTERNS, date=None):
         self.kit, self.tree_file = Path(kit), Path(tree)
         self.plan_file = Path(plan) if plan else self.kit / "phone-plan.json"
         self.overlap_file, self.register_file, self.patterns_file = Path(overlap), Path(register), Path(patterns)
@@ -868,6 +1013,7 @@ class Inputs:
         plan_items = pack.read_json(self.plan_file)["items"]
         self.pc = {(item["phone"], item["sha256"]): item["pc"] for item in plan_items}
         self.documents = sorted(self.tree["documents"], key=lambda data: data["doc"])
+        self.date = date or datetime.date.today()
 
     def fingerprints(self):
         return {name: pack.file_digest(path) for name, path in (
@@ -886,7 +1032,90 @@ class Inputs:
         if (name, sha256) not in self.pc:
             raise ValueError(f"{name}: not in the phone plan, so its PDF cannot be found")
         pdf = self.kit / pack.contained(self.kit, self.pc[name, sha256])
-        return Doc(name, sha256, entry, rows, pdf, self.patterns)
+        return Doc(name, sha256, entry, rows, pdf, self.patterns, date=self.date)
+
+    def items(self):
+        """(name, entry thunk, open thunk) per document."""
+        for data in self.documents:
+            yield data["doc"], (lambda data=data: self.entry(data)), (lambda entry, data=data: self.open(data, entry))
+
+
+_HTML_TREES = {}
+
+
+def load_html_tree(path=None):
+    """tools/library/html_tree.py (task html-tree-1), loaded from its own folder (it imports pack.py beside it).
+    Another path is for tests only."""
+    path = Path(path or HTML_TREE).resolve()
+    if path not in _HTML_TREES:
+        if not path.is_file():
+            raise ImportError(f"html_tree.py not found at {path.name} in {path.parent.name}/ (task html-tree-1)")
+        _HTML_TREES[path] = _load("library_html_tree", path)
+    return _HTML_TREES[path]
+
+
+def is_html_entry(entry):
+    kind = str(entry.get("format") or entry.get("contentType") or "").lower()
+    return "html" in kind or Path(str(entry.get("file") or "")).suffix.lower() in (".html", ".htm")
+
+
+class HtmlInputs:
+    """The lay-source register and html_tree's rows (<sha256>.jsonl) and report.json for its HTML snapshots. There is
+    no overlap map for web pages: a page's rows are labelled current while the register's recheckBy is later than the
+    build date, and carry no label otherwise."""
+
+    def __init__(self, register, rows, files=None, html_tree=None, patterns=PATTERNS, date=None):
+        self.register_file, self.rows_dir = Path(register), Path(rows)
+        self.files_dir = Path(files) if files else self.register_file.parent / "files"
+        self.patterns_file = Path(patterns)
+        register_data = pack.read_json(self.register_file)
+        self.entries = register_data["entries"] if isinstance(register_data, dict) else register_data
+        self.report_file = self.rows_dir / "report.json"
+        report = pack.read_json(self.report_file)
+        pages = defaultdict(list)
+        for page in report.get("pages", []):
+            pages[page.get("sha256")].append(page)
+        self.report = {sha256: found[0] for sha256, found in pages.items() if len(found) == 1}
+        self.parsers = report.get("parsers")
+        self.patterns = Patterns.load(self.patterns_file)
+        self.date = date or datetime.date.today()
+        try:
+            self.tree, self.tree_error = load_html_tree(html_tree), None
+        except Exception as error:      # html_tree missing or broken: every HTML page fails its parse check
+            self.tree, self.tree_error = None, f"{type(error).__name__}: {error}"
+
+    def fingerprints(self):
+        return {name: pack.file_digest(path) for name, path in (
+            ("html_register", self.register_file), ("html_report", self.report_file),
+            ("patterns", self.patterns_file))}
+
+    def open(self, entry):
+        name, sha256 = entry.get("file"), entry.get("sha256")
+        if not isinstance(name, str) or not name or not isinstance(sha256, str) or not pack.SHA.fullmatch(sha256):
+            raise ValueError("the register entry has no file name or no valid SHA-256")
+        if not is_html_entry(entry):
+            raise ValueError("not an HTML snapshot: PDFs are built from the accepted section tree")
+        rows_file = self.rows_dir / f"{sha256}.jsonl"
+        if not rows_file.is_file():
+            raise ValueError("html_tree wrote no rows for this snapshot (it failed or was not run)")
+        with rows_file.open(encoding="utf-8") as stream:
+            keys = [pack.section_id(json.loads(line)) for line in stream if line.strip()]
+        # pack.py's row checks need a label per row; the placeholder only reaches them. The real label is below.
+        placeholder = {key: {"doc": name, "sha256": sha256, "label": "only-source"} for key in keys}
+        label = "current" if recheck_problem(entry, self.date) is None else None
+        rows = [dict(row, label=label) for row in
+                pack.checked_sections(rows_file, name, sha256, entry, placeholder, {}, {})]
+        snapshot = None
+        if self.tree is not None:
+            snapshot = self.tree.snapshot(entry, self.register_file.parent, self.files_dir)
+        source = HtmlSource(self.tree, self.register_file.parent, self.files_dir, self.report.get(sha256),
+                            self.tree_error)
+        return Doc(name, sha256, entry, rows, snapshot, self.patterns, fmt="html", html=source, date=self.date)
+
+    def items(self):
+        for entry in self.entries:
+            name = entry.get("file") or entry.get("id") or "?"
+            yield name, (lambda entry=entry: entry), (lambda entry: self.open(entry))
 
 
 def selected(entry, subjects, audiences):
@@ -904,47 +1133,65 @@ def write_json(path, value):
         (json.dumps(value, ensure_ascii=False, indent=1) + "\n").encode("utf-8")))
 
 
+def build_date(value):
+    return datetime.date.fromisoformat(str(value)) if value else datetime.date.today()
+
+
 def build(args, log=print):
-    inputs = Inputs(args.kit, args.tree, args.overlap, args.register, args.plan, args.patterns)
+    date = build_date(getattr(args, "date", None))
+    patterns = getattr(args, "patterns", PATTERNS)
+    sources = []
+    tree, overlap = getattr(args, "tree", None), getattr(args, "overlap", None)
+    if tree or overlap:
+        if not (tree and overlap):
+            raise ValueError("--tree and --overlap go together")
+        sources.append(Inputs(args.kit, tree, overlap, args.register, args.plan, patterns, date))
+    html_register, html_rows = getattr(args, "html_register", None), getattr(args, "html_rows", None)
+    if html_register or html_rows:
+        if not (html_register and html_rows):
+            raise ValueError("--html-register and --html-rows go together")
+        sources.append(HtmlInputs(html_register, html_rows, getattr(args, "html_files", None), None, patterns, date))
+    if not sources:
+        raise ValueError("nothing to build: give --tree and --overlap, or --html-register and --html-rows")
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
     rejects, page_only, cards = [], [], []
     per_gate, first_gate = Counter(), Counter()
     units_total = 0
-    for data in inputs.documents:
-        name = data["doc"]
-        try:
-            entry = inputs.entry(data)
-            if not selected(entry, args.subject, args.audience):
+    for source in sources:
+        for name, get_entry, open_doc in source.items():
+            try:
+                entry = get_entry()
+                if not selected(entry, args.subject, args.audience):
+                    continue
+                doc = open_doc(entry)
+            except (ValueError, KeyError, TypeError, OSError) as error:
+                rejects.append(reject_line(None, "Input", [f"{type(error).__name__}: {error}"], name))
+                per_gate["Input"] += 1
+                log(f"REJECT {name}: {error}")
                 continue
-            doc = inputs.open(data, entry)
-        except (ValueError, KeyError, TypeError, OSError) as error:
-            rejects.append(reject_line(None, "Input", [f"{type(error).__name__}: {error}"], name))
-            per_gate["Input"] += 1
-            log(f"REJECT {name}: {error}")
-            continue
-        try:
-            passed = 0
-            units = [build_unit(doc, run) for run in doc.runs]
-            for unit in units:
-                failed = check_unit(unit, doc)
-                if failed:
-                    for gate, reasons in failed.items():
-                        rejects.append(reject_line(unit, gate, reasons, name))
-                        per_gate[gate] += 1
-                    first_gate[next(gate for gate in GATES if gate in failed)] += 1
-                else:
-                    write_json(out / f"{unit['id']}.json", unit)
-                    cards.append(unit["id"])
-                    passed += 1
-            units_total += len(units)
-            failures = doc.parse_problems()
-            if failures:
-                page_only.append({"doc": name, "sha256": doc.sha256, "problems": len(failures),
-                                  "first": failures[:5]})
-            log(f"{name}: {len(units)} units, {passed} cards")
-        finally:
-            doc.close()
+            try:
+                passed = 0
+                units = [build_unit(doc, run) for run in doc.runs]
+                for unit in units:
+                    failed = check_unit(unit, doc)
+                    if failed:
+                        for gate, reasons in failed.items():
+                            rejects.append(reject_line(unit, gate, reasons, name))
+                            per_gate[gate] += 1
+                        first_gate[next(gate for gate in GATES if gate in failed)] += 1
+                    else:
+                        write_json(out / f"{unit['id']}.json", unit)
+                        cards.append(unit["id"])
+                        passed += 1
+                units_total += len(units)
+                failures = doc.parse_problems()
+                if failures:
+                    page_only.append({"doc": name, "sha256": doc.sha256, "format": doc.format,
+                                      "problems": len(failures), "first": failures[:5]})
+                log(f"{name}: {len(units)} units, {passed} cards")
+            finally:
+                doc.close()
     produced = set(cards)
     for stale in out.iterdir():
         if CARD_FILE.fullmatch(stale.name) and stale.stem not in produced:
@@ -954,7 +1201,15 @@ def build(args, log=print):
         engine = PdfText.engine()
     except ImportError:
         pass
-    summary = {"schemaVersion": 1, "inputs": inputs.fingerprints(), "parse_engine": engine,
+    html_parsers = None
+    for source in sources:
+        if isinstance(source, HtmlInputs):
+            html_parsers = source.tree.parsers() if source.tree is not None else f"unavailable ({source.tree_error})"
+    inputs = {}
+    for source in sources:
+        inputs.update(source.fingerprints())
+    summary = {"schemaVersion": 1, "build_date": date.isoformat(), "inputs": inputs, "parse_engine": engine,
+               "html_parsers": html_parsers,
                "filters": {"subject": args.subject or [], "audience": args.audience or []},
                "units": units_total, "cards": sorted(cards),
                "rejected_units_by_gate": dict(per_gate), "rejected_units_by_first_gate": dict(first_gate),
@@ -1015,10 +1270,15 @@ def main(argv=None):
         run.add_argument("--register", type=Path, default=ROOT / "tools" / "kit" / "sources.json")
         run.add_argument("--subject", action="append", help="only documents with this register subject area")
         run.add_argument("--audience", action="append", help="only documents with this register audience")
-        run.add_argument("--tree", type=Path, required=command == "build",
-                         help="index of the accepted per-PDF section files (tools/library/pack.py format)")
-        run.add_argument("--overlap", type=Path, required=command == "build", help="the full overlap map")
+    for command in ("build", "readiness"):
+        sub.choices[command].add_argument("--tree", type=Path,
+                                          help="index of the accepted per-PDF section files (pack.py format)")
+        sub.choices[command].add_argument("--overlap", type=Path, help="the full overlap map")
     build_parser = sub.choices["build"]
+    build_parser.add_argument("--html-register", type=Path, help="lay-source register (source-pilot/register.json)")
+    build_parser.add_argument("--html-rows", type=Path, help="html_tree's output: <sha256>.jsonl rows and report.json")
+    build_parser.add_argument("--html-files", type=Path, help="snapshot folder (default: files/ beside the register)")
+    build_parser.add_argument("--date", help="build date, YYYY-MM-DD (default: today); recheckBy must be later")
     build_parser.add_argument("--patterns", type=Path, default=PATTERNS)
     build_parser.add_argument("--out", type=Path, default=OUT)
     build_parser.add_argument("--rejects", type=Path, default=REJECTS)
