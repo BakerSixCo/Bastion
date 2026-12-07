@@ -43,6 +43,7 @@ import com.bastion.terminal.ai.Grounding
 import com.bastion.terminal.ai.LocalAi
 import com.bastion.terminal.ai.LocalModel
 import com.bastion.terminal.ai.Passage
+import com.bastion.terminal.ai.SourceCardStore
 import com.bastion.terminal.ai.SourceTier
 import com.bastion.terminal.mesh.MeshBridge
 import androidx.compose.runtime.LaunchedEffect
@@ -97,6 +98,23 @@ fun AskScreen(
     var shownSearch by rememberSaveable { mutableIntStateOf(-1) }
     LaunchedEffect(s.searchNo) {
         if (s.searchNo != shownSearch) { shownSearch = s.searchNo; list.scrollToItem(0) }
+    }
+
+    // A source card the user opened from the list (debug builds only): shown in Ask's place until Back, which
+    // returns to the list where it was.
+    val sources = s.sources
+    val opened = sources?.opened
+    if (sources != null && opened != null) {
+        SourceCardScreen(
+            card = opened,
+            today = sources.today,
+            seeAlso = sources.seeAlso,
+            onOpen = { s.openSource(it) },
+            onClose = { s.closeSource() },
+            locate = { doc -> SourceCardStore.locate(ctx, doc) },
+            modifier = modifier,
+        )
+        return
     }
 
     LazyColumn(
@@ -173,6 +191,10 @@ fun AskScreen(
         }
         if (showSky) item { SkyTool(onRead = { q -> s.query = q; s.search() }) }
         if (s.searching) item { LinearProgressIndicator(Modifier.fillMaxWidth()) }
+
+        // Source cards (debug builds only): a list to pick from, never one card as the answer. With no candidate it
+        // says "No matching source found", and the library search results follow below.
+        if (!s.searching) sources?.let { view -> item { SourceChoices(view) { s.openSource(it) } } }
 
         if (s.searched && !s.searching && s.passages.isEmpty()) {
             item {
