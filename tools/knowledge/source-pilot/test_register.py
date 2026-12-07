@@ -68,6 +68,21 @@ MEDICAL_CARDS = {
 }
 
 
+# Flags: any flag stops the card builder (source-cards-1), which fails closed on a flag it does not know.
+FLAGS = {
+    "rights-unverified": "the text is not yet shown to be the publisher's own work",
+    "conflicts-with-newer-source": "its advice conflicts with a newer source; the currency step decides first",
+    "medical-sections-outdated": "its medical sections give outdated advice; only the sections named in scope may "
+                                 "be carded",
+}
+NOT_CARDED = "Not carded:"
+
+
+def not_carded(entry):
+    """A source the card builder must skip: any flag, or a scope that starts with 'Not carded:'."""
+    return bool(entry.get("flags")) or str(entry.get("scope") or "").startswith(NOT_CARDED)
+
+
 def norm(text):
     """One line, single spaces, no space before closing punctuation or after an opening bracket."""
     text = " ".join(text.replace("­", "").split())
@@ -225,16 +240,20 @@ def check_entry(entry, evidence, titles, areas, problems):
                 and printed.get("kind") in DATE_KINDS):
             problems.append(f"{where}: lastReviewed needs text, date and kind")
             return
-        base = date.fromisoformat(printed["date"])
         if entry["edition"] != printed["date"]:
             problems.append(f"{where}: edition must be the printed date")
-    else:
-        base = datetime.strptime(entry["retrieved"], "%Y-%m-%dT%H:%M:%SZ").date()
-        if entry["edition"] is not None:
-            problems.append(f"{where}: no printed date, so edition is null")
+    elif entry["edition"] is not None:
+        problems.append(f"{where}: no printed date, so edition is null")
+    # Recheck 12 months after retrieval: on that day the publisher served the page as current (coordinator 12-07).
+    # The printed date stays in lastReviewed and is shown beside it.
+    base = datetime.strptime(entry["retrieved"], "%Y-%m-%dT%H:%M:%SZ").date()
     if entry["recheckBy"] != add_months(base, 12).isoformat():
-        problems.append(f"{where}: recheckBy must be {add_months(base, 12)} (12 months after "
-                        f"{'the printed date' if printed else 'retrieval'})")
+        problems.append(f"{where}: recheckBy must be {add_months(base, 12)} (12 months after retrieval)")
+    for flag in entry["flags"]:
+        if flag not in FLAGS:
+            problems.append(f"{where}: unknown flag {flag!r} (add it to FLAGS with its meaning)")
+    if "rights-unverified" in entry["flags"] and not str(entry["scope"]).startswith(NOT_CARDED):
+        problems.append(f"{where}: a rights-unverified source must have a scope that says it is not carded")
     subjects = entry["subjects"]
     if not subjects or any(s.get("area") not in areas or s.get("class") not in (1, 2, 3) for s in subjects):
         problems.append(f"{where}: subjects need kit areas and a class 1-3")
@@ -269,6 +288,16 @@ class RegisterTest(unittest.TestCase):
         for entry in self.entries:
             check_entry(entry, self.evidence, self.titles, self.areas, problems)
         self.assertEqual([], problems)
+
+    def test_sources_withheld_from_cards(self):
+        """Coordinator decisions 12-07: these must never reach the card builder as cardable."""
+        by_id = {e["id"]: e for e in self.entries}
+        for source in ("epa-emergency-disinfection", "ready-burns", "nps-yose-rattlesnakes",
+                       "usfs-sequoia-brave-the-elements"):
+            with self.subTest(source=source):
+                self.assertTrue(not_carded(by_id[source]))
+        self.assertTrue(by_id["epa-emergency-disinfection"]["scope"].startswith(NOT_CARDED))
+        self.assertIn("rights-unverified", by_id["ready-burns"]["flags"])
 
     def test_size_and_unique(self):
         self.assertTrue(20 <= len(self.entries) <= 50, f"{len(self.entries)} sources; the pilot takes 20 to 50")
@@ -363,6 +392,8 @@ class RulesRejectTest(unittest.TestCase):
                 lambda e: e["rights"]["thirdParty"].append({"kind": "image", "pages": [2]})),
             "extra key in rights": planted(lambda e: e["rights"].update(policy="cdc-agency-materials")),
             "no third-party check recorded": planted(lambda e: e.update(thirdPartyChecked="")),
+            "unknown flag": planted(lambda e: e.update(flags=["looks-fine"])),
+            "rights unverified but carded": planted(lambda e: e.update(flags=["rights-unverified"])),
             "content type not the format's": planted(lambda e: e.update(contentType="application/pdf")),
             "clinician source on a medical topic": planted(
                 lambda e: e.update(audience="clinician", topics=["CPR for an adult"])),

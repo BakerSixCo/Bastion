@@ -239,7 +239,7 @@
         "kind": "reviewed",
         "note": "unlabeled title-bar date; cdc:last_reviewed and cdc:last_updated metadata are both March 3, 2026"
       },
-      "recheckBy": "2027-03-03",
+      "recheckBy": "2027-12-07",
       "topics": [
         "Heat exhaustion: signs and first aid",
         "Heat stroke: signs and what to do"
@@ -312,7 +312,7 @@
         "date": "2026-09-23",
         "kind": "reviewed"
       },
-      "recheckBy": "2027-09-23",
+      "recheckBy": "2027-12-07",
       "topics": [
         "Snakebite: what to do",
         "Snakebite: what NOT to do"
@@ -373,7 +373,7 @@
         "date": "2026-09-28",
         "kind": "reviewed"
       },
-      "recheckBy": "2027-09-28",
+      "recheckBy": "2027-12-07",
       "topics": [
         "Spider bites and scorpion stings: what to do"
       ],
@@ -436,7 +436,7 @@
         "date": "2026-09-28",
         "kind": "reviewed"
       },
-      "recheckBy": "2027-09-28",
+      "recheckBy": "2027-12-07",
       "topics": [
         "Insect stings and bites: first aid",
         "Spider bites and scorpion stings: what to do",
@@ -502,7 +502,7 @@
         "date": "2026-08-26",
         "kind": "reviewed"
       },
-      "recheckBy": "2027-08-26",
+      "recheckBy": "2027-12-07",
       "topics": [
         "Snakebite: what to do",
         "Snakebite: what NOT to do"
@@ -560,7 +560,7 @@
         "date": "2026-08-25",
         "kind": "reviewed"
       },
-      "recheckBy": "2027-08-25",
+      "recheckBy": "2027-12-07",
       "topics": [
         "Hypothermia: signs to look for",
         "Hypothermia: what to do"
@@ -618,7 +618,7 @@
         "date": "2026-08-25",
         "kind": "reviewed"
       },
-      "recheckBy": "2027-08-25",
+      "recheckBy": "2027-12-07",
       "topics": [
         "Frostbite: what to do and what not to do"
       ],
@@ -674,7 +674,7 @@
         "date": "2026-10-26",
         "kind": "reviewed"
       },
-      "recheckBy": "2027-10-26",
+      "recheckBy": "2027-12-07",
       "topics": [
         "Carbon monoxide poisoning: signs and what to do"
       ],
@@ -738,7 +738,7 @@
         "kind": "updated",
         "note": "unlabeled title-bar date; equals cdc:last_updated (cdc:last_reviewed is April 16, 2024)"
       },
-      "recheckBy": "2026-01-30",
+      "recheckBy": "2027-12-07",
       "topics": [
         "Potassium iodide (KI) in a radiation emergency: who, when, how much, and what it does not do"
       ],
@@ -799,7 +799,7 @@
         "kind": "reviewed",
         "note": "unlabeled title-bar date; equals cdc:last_reviewed (cdc:last_updated is January 10, 2024)"
       },
-      "recheckBy": "2025-04-15",
+      "recheckBy": "2027-12-07",
       "topics": [
         "Nuclear attack warning or detonation: first actions (get inside, stay inside, stay tuned)",
         "Fallout shelter basics: where to shelter from radioactive fallout, and what shields you"
@@ -857,7 +857,7 @@
         "kind": "reviewed",
         "note": "unlabeled title-bar date; cdc:last_reviewed and cdc:last_updated are both September 19, 2024"
       },
-      "recheckBy": "2025-09-19",
+      "recheckBy": "2027-12-07",
       "topics": [
         "How long to boil water to make it safe to drink",
         "How much household bleach to add to make water safe to drink"
@@ -919,7 +919,7 @@
         "kind": "reviewed",
         "note": "unlabeled title-bar date; cdc:last_reviewed and cdc:last_updated are both June 27, 2025"
       },
-      "recheckBy": "2026-06-27",
+      "recheckBy": "2027-12-07",
       "topics": [
         "Storing water for an emergency: how much, and where else to find it"
       ],
@@ -980,7 +980,7 @@
         "kind": "reviewed",
         "note": "unlabeled title-bar date; cdc:last_reviewed and cdc:last_updated are both July 1, 2025"
       },
-      "recheckBy": "2026-07-01",
+      "recheckBy": "2027-12-07",
       "topics": [
         "Animal bite: first aid and rabies"
       ],
@@ -1048,7 +1048,7 @@
         "kind": "reviewed",
         "note": "unlabeled title-bar date; cdc:last_reviewed and cdc:last_updated are both September 15, 2025"
       },
-      "recheckBy": "2026-09-15",
+      "recheckBy": "2027-12-07",
       "topics": [
         "Head injury: warning signs of a serious problem"
       ],
@@ -1109,7 +1109,7 @@
         "kind": "updated",
         "note": "unlabeled title-bar date; equals cdc:last_updated (cdc:last_reviewed is April 12, 2024)"
       },
-      "recheckBy": "2026-05-29",
+      "recheckBy": "2027-12-07",
       "topics": [
         "Oral rehydration solution (ORS): home recipe and how to use it",
         "Diarrhea in the field: what to do"
@@ -1170,7 +1170,7 @@
         "date": "2022-08-16",
         "kind": "reviewed"
       },
-      "recheckBy": "2023-08-16",
+      "recheckBy": "2027-12-07",
       "topics": [
         "Altitude sickness: how to recognize it (AMS, HACE, HAPE)",
         "Altitude illness: what to do (descent first)"
@@ -1222,7 +1222,7 @@
         "date": "2017-10-26",
         "kind": "published"
       },
-      "recheckBy": "2018-10-26",
+      "recheckBy": "2027-12-07",
       "topics": [
         "Cleaning and dressing a wound",
         "Signs that a wound is infected"
@@ -1288,7 +1288,7 @@
         "date": "2026-07-28",
         "kind": "updated"
       },
-      "recheckBy": "2027-07-28",
+      "recheckBy": "2027-12-07",
       "topics": [
         "CPR for an adult"
       ],
@@ -1352,7 +1352,7 @@
         "date": "2025-12-04",
         "kind": "updated"
       },
-      "recheckBy": "2026-12-04",
+      "recheckBy": "2027-12-07",
       "topics": [
         "Severe allergic reaction (anaphylaxis): signs and what to do"
       ],
@@ -1416,7 +1416,7 @@
         "date": "2024-08-08",
         "kind": "updated"
       },
-      "recheckBy": "2025-08-08",
+      "recheckBy": "2027-12-07",
       "topics": [
         "Head injury: warning signs of a serious problem"
       ],
@@ -1481,7 +1481,7 @@
         "date": "2023-12-29",
         "kind": "updated"
       },
-      "recheckBy": "2024-12-29",
+      "recheckBy": "2027-12-07",
       "topics": [
         "Signs of dehydration",
         "Oral rehydration solution (ORS): home recipe and how to use it"
@@ -1549,7 +1549,7 @@
         "date": "2025-06-01",
         "kind": "updated"
       },
-      "recheckBy": "2026-06-01",
+      "recheckBy": "2027-12-07",
       "topics": [
         "Diarrhea in the field: what to do"
       ],
@@ -1614,7 +1614,7 @@
         "date": "2025-09-03",
         "kind": "updated"
       },
-      "recheckBy": "2026-09-03",
+      "recheckBy": "2027-12-07",
       "topics": [
         "Shock: how to recognize it and what to do"
       ],
@@ -1682,7 +1682,7 @@
         "date": "2023-03-09",
         "kind": "updated"
       },
-      "recheckBy": "2024-03-09",
+      "recheckBy": "2027-12-07",
       "topics": [
         "Spider bites and scorpion stings: what to do"
       ],
@@ -1749,7 +1749,7 @@
         "date": "2025-09-22",
         "kind": "updated"
       },
-      "recheckBy": "2026-09-22",
+      "recheckBy": "2027-12-07",
       "topics": [
         "Care for a sprain or strain (RICE)"
       ],
@@ -1821,7 +1821,7 @@
         "date": "2021-09-08",
         "kind": "updated"
       },
-      "recheckBy": "2022-09-08",
+      "recheckBy": "2027-12-07",
       "topics": [
         "Animal bite: first aid and rabies"
       ],
@@ -1890,7 +1890,7 @@
         "date": "2024-10-16",
         "kind": "updated"
       },
-      "recheckBy": "2025-10-16",
+      "recheckBy": "2027-12-07",
       "topics": [
         "Choking adult: clearing a blocked airway"
       ],
@@ -1957,7 +1957,7 @@
         "date": "2019-07-26",
         "kind": "updated"
       },
-      "recheckBy": "2020-07-26",
+      "recheckBy": "2027-12-07",
       "topics": [
         "First aid for an eye injury"
       ],
@@ -2011,7 +2011,7 @@
         "date": "2026-07-01",
         "kind": "updated"
       },
-      "recheckBy": "2027-07-01",
+      "recheckBy": "2027-12-07",
       "topics": [
         "Emergency supply kit (go-kit): what FEMA says to pack"
       ],
@@ -2067,7 +2067,7 @@
         "date": "2021-02-22",
         "kind": "updated"
       },
-      "recheckBy": "2022-02-22",
+      "recheckBy": "2027-12-07",
       "topics": [
         "Storing water for an emergency: how much, and where else to find it",
         "How long to boil water to make it safe to drink",
@@ -2124,7 +2124,7 @@
         "date": "2026-03-12",
         "kind": "updated"
       },
-      "recheckBy": "2027-03-12",
+      "recheckBy": "2027-12-07",
       "topics": [
         "Emergency food supply: what to store and how to keep it safe"
       ],
@@ -2175,7 +2175,7 @@
         "date": "2025-01-07",
         "kind": "updated"
       },
-      "recheckBy": "2026-01-07",
+      "recheckBy": "2027-12-07",
       "topics": [
         "Nuclear attack warning or detonation: first actions (get inside, stay inside, stay tuned)",
         "Fallout shelter basics: where to shelter from radioactive fallout, and what shields you"
@@ -2197,7 +2197,9 @@
       "url": "https://www.ready.gov/preventing-and-treating-burns",
       "licence": "US government work (public domain)",
       "tier": "own",
-      "flags": [],
+      "flags": [
+        "rights-unverified"
+      ],
       "format": "html",
       "contentType": "text/html; charset=utf-8",
       "charset": "utf-8",
@@ -2220,7 +2222,7 @@
         "thirdParty": []
       },
       "rightsPolicy": "fema-website-information",
-      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "scope": "Not carded: until the care text is shown to be FEMA's own (rights unverified; its aftercare wording may resemble a commercial health encyclopedia's).",
       "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
       "retrieved": "2026-12-07T14:58:12Z",
       "lastReviewed": {
@@ -2228,7 +2230,7 @@
         "date": "2023-08-31",
         "kind": "updated"
       },
-      "recheckBy": "2024-08-31",
+      "recheckBy": "2027-12-07",
       "topics": [
         "First aid for a burn"
       ],
@@ -2236,7 +2238,7 @@
         "tool": "curl",
         "status": 200
       },
-      "notes": "Cites an NIH statistic; the care steps are Ready.gov text."
+      "notes": "Cites an NIH statistic."
     },
     {
       "id": "ready-until-help-arrives",
@@ -2413,9 +2415,7 @@
       "url": "https://www.noaa.gov/jetstream/ocean/rip-currents/rip-current-safety",
       "licence": "US government work (public domain)",
       "tier": "own",
-      "flags": [
-        "policy-page-indirect"
-      ],
+      "flags": [],
       "format": "html",
       "contentType": "text/html; charset=UTF-8",
       "charset": "UTF-8",
@@ -2455,7 +2455,7 @@
         "date": "2023-07-11",
         "kind": "updated"
       },
-      "recheckBy": "2024-07-11",
+      "recheckBy": "2027-12-07",
       "topics": [
         "Drowning: rescue and first care"
       ],
@@ -2466,7 +2466,7 @@
         "tool": "curl",
         "status": 200
       },
-      "notes": "noaa.gov/disclaimer has no copyright statement; the rights policy cited is the NWS disclaimer (NWS is part of NOAA). Basis is 17 U.S.C. 105."
+      "notes": "noaa.gov/disclaimer has no copyright statement; the rights policy cited is the NWS disclaimer (NWS is part of NOAA). Basis is 17 U.S.C. 105, so it is not flagged."
     },
     {
       "id": "nps-romo-acute-mountain-sickness",
@@ -2510,7 +2510,7 @@
         "date": "2012-03-31",
         "kind": "updated"
       },
-      "recheckBy": "2013-03-31",
+      "recheckBy": "2027-12-07",
       "topics": [
         "Altitude sickness: how to recognize it (AMS, HACE, HAPE)",
         "Altitude illness: what to do (descent first)"
@@ -2567,7 +2567,7 @@
         "date": "2024-04-30",
         "kind": "updated"
       },
-      "recheckBy": "2025-04-30",
+      "recheckBy": "2027-12-07",
       "topics": [
         "Crossing a river or stream on foot"
       ],
@@ -2619,7 +2619,7 @@
         "date": "2024-09-09",
         "kind": "updated"
       },
-      "recheckBy": "2025-09-09",
+      "recheckBy": "2027-12-07",
       "topics": [
         "Wild and dangerous animals: keep your distance",
         "Storing food in camp: keeping animals, birds and insects out of it"
@@ -2678,7 +2678,7 @@
         "date": "2017-04-17",
         "kind": "updated"
       },
-      "recheckBy": "2018-04-17",
+      "recheckBy": "2027-12-07",
       "topics": [
         "Ways to start a fire: matches, lighter, metal match, battery, lens, flint and steel, friction",
         "Tinder, kindling and fuel: what each is and how much to gather"
@@ -2738,7 +2738,7 @@
         "date": "2017-03-09",
         "kind": "updated"
       },
-      "recheckBy": "2018-03-09",
+      "recheckBy": "2027-12-07",
       "topics": [
         "Cat-hole latrine: where to dig it and how to use it",
         "How long to boil water to make it safe to drink"
@@ -2797,7 +2797,7 @@
         "date": "2025-05-13",
         "kind": "updated"
       },
-      "recheckBy": "2026-05-13",
+      "recheckBy": "2027-12-07",
       "topics": [
         "Storing food in camp: keeping animals, birds and insects out of it"
       ],
@@ -2857,7 +2857,7 @@
         "date": "2025-08-14",
         "kind": "updated"
       },
-      "recheckBy": "2026-08-14",
+      "recheckBy": "2027-12-07",
       "topics": [
         "Find north at night with the North Star (Polaris)"
       ],
@@ -2917,7 +2917,7 @@
         "date": "2023-06-01",
         "kind": "updated"
       },
-      "recheckBy": "2024-06-01",
+      "recheckBy": "2027-12-07",
       "topics": [
         "Snakebite: what to do",
         "Snakebite: what NOT to do"
@@ -2970,7 +2970,7 @@
         "date": "2026-06-26",
         "kind": "updated"
       },
-      "recheckBy": "2027-06-26",
+      "recheckBy": "2027-12-07",
       "topics": [
         "Heat exhaustion: signs and first aid",
         "Heat stroke: signs and what to do"
@@ -3072,7 +3072,7 @@
         "thirdParty": []
       },
       "rightsPolicy": "usfs-notices",
-      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "scope": "Only the 'Lost or Injured' section (lost, distress and ground-to-air signals) and the lightning advice; the medical sections are never carded (outdated advice).",
       "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
       "retrieved": "2026-12-07T14:59:46Z",
       "lastReviewed": {
@@ -3080,7 +3080,7 @@
         "date": "2026-09-01",
         "kind": "updated"
       },
-      "recheckBy": "2027-09-01",
+      "recheckBy": "2027-12-07",
       "topics": [
         "Lost, or separated from your group: what to do (from the Army cold-weather and survival manuals)",
         "Signalling search aircraft and search parties from the ground: fires, smoke, lights and ground markings",
@@ -3130,7 +3130,7 @@
         "thirdParty": []
       },
       "rightsPolicy": "epa-disclaimers",
-      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "scope": "Not carded: EPA's site terms (\"non-commercial, scientific and educational purposes\") conflict with GPL redistribution, and CDC and Ready.gov cover the same water steps. Kept for the record.",
       "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
       "retrieved": "2026-12-07T14:51:05Z",
       "lastReviewed": {
@@ -3138,7 +3138,7 @@
         "date": "2026-02-24",
         "kind": "updated"
       },
-      "recheckBy": "2027-02-24",
+      "recheckBy": "2027-12-07",
       "topics": [
         "How long to boil water to make it safe to drink",
         "How much household bleach to add to make water safe to drink"
@@ -3195,7 +3195,7 @@
         "date": "2022-03-24",
         "kind": "reviewed"
       },
-      "recheckBy": "2023-03-24",
+      "recheckBy": "2027-12-07",
       "topics": [
         "Potassium iodide (KI) in a radiation emergency: who, when, how much, and what it does not do"
       ],

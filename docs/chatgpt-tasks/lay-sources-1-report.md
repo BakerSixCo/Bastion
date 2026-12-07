@@ -7,7 +7,7 @@ Branch `claude/lay-sources-1` (run by a Claude lane instead of ChatGPT; spec `do
   curl's default user agent. About 1.2 s between requests, 104 requests in all. No browser, no spoofed user agent, no
   retries around a refusal.
 - **Snapshots** are the raw response bodies, exactly as received. Hashes, printed dates, audience quotes and rights quotes are **checked by
-  code**: `python -I tools/knowledge/source-pilot/test_register.py` passes 6/6, and a mutation check fails it.
+  code**: `python -I tools/knowledge/source-pilot/test_register.py` passes 7/7, and a mutation check fails it.
 - **Topic coverage** ("full" or "partial") is my own reading of each page: **code-reviewed only**. No clinician has
   reviewed it.
 - **The fit with html-tree-1** is code-reviewed only. I read `html_tree.py` on `claude/html-tree-1` but did not run it.
@@ -39,41 +39,62 @@ gitignored.
 - CDC's wound-care page only links to its PDF;
 - Ready.gov's "Until Help Arrives" HTML page redirects to a host that does not resolve.
 
+**Decisions applied (coordinator, 2026-12-07):**
+- `recheckBy` is now `retrieved` + 12 months for every page; `lastReviewed` stays exactly as printed.
+- Not carded: EPA (site terms) and Ready.gov burns (rights unverified).
+- Independence follows the organization each page credits as its content source.
+
+Counts below are **cardable** sources: any `flags`, or a `scope` that starts "Not carded:", withholds a source from the
+card builder.
+
 **Medical topics (31):**
 
 | Result | Topics |
 |---|---|
-| A lay source covers the whole topic | 19 of 31 |
-| Only partial lay sources | 10 |
-| No lay source | 2 (`fracture-splinting`, `sucking-chest-wound`) |
+| A cardable lay source covers the whole topic | 18 of 31 |
+| Only partial cardable sources | 10 |
+| No cardable source | 3: `fracture-splinting`, `sucking-chest-wound`, and `burn-first-aid` (its only source, `ready-burns`, is withheld) |
 
-So 29 of 31 have at least one lay source. Two independent publishers fully cover these 5:
+Two independent sources fully cover 3 topics:
 - `heat-exhaustion-treatment` and `heat-stroke-signs-treatment` (CDC and NPS);
-- `potassium-iodide-radiation` (CDC and FDA);
-- `snakebite-first-aid` and `snakebite-do-not` (CDC and NPS).
+- `potassium-iodide-radiation` (CDC and FDA).
+
+The snakebite cards drop to CDC alone: the Yosemite page is withheld (flag `conflicts-with-newer-source`).
 
 **Non-medical topics (24):**
 
 | Result | Topics |
 |---|---|
 | Covered | 13 |
-| Only partial | 4 |
-| No source | 7 |
+| Only partial | 3 |
+| No cardable source | 8 |
+
+`ground-to-air-signals` has only the Sequoia page. It is withheld (flag `medical-sections-outdated`) until the builder
+honours its non-medical scope.
+
+**Registered, counting withheld sources:**
+- medical: 19 full, 10 partial, 2 none;
+- non-medical: 13 full, 4 partial, 7 none.
 
 All 50 sources are `audience: "lay"`. No clinician or health-care-provider page is registered.
 
-**Independence rule:** a page whose text says it comes from another publisher counts as that publisher (field
-`contentSource`):
-- NWS "Heat Cramps, Exhaustion, Stroke" says its list is CDC's;
-- MedlinePlus "Animal Bites" carries the attribution line "Centers for Disease Control and Prevention".
+**Independence rule** (confirmed by the coordinator): a source counts as the organization it credits as the
+content's source (field `contentSource`):
+- MedlinePlus summaries:
+  - credited to CDC count as CDC;
+  - credited to an NIH institute count as that institute (NINDS, NIDDK, NHLBI, NIAMS);
+  - written by NLM count as NLM.
+- NWS "Heat Cramps, Exhaustion, Stroke" says its list is CDC's, so it counts as CDC.
 
-NIOSH counts as CDC, and NWS counts as NOAA.
+NIOSH counts as CDC.
 
 ## Coverage: topic, lay sources, publishers
 
 In the tables:
 - **(P)** marks a partial source. The register's `partial` field says what each one lacks.
-- **Independent** counts publishers after the rule above. "full" counts only sources that cover the whole topic;
+- **(not carded)** marks a withheld source. It is listed but not counted.
+- **Publishers** shows the credited content source.
+- **Independent** counts cardable sources after the rule above: "full" counts only sources that cover the whole topic,
   "any" also counts partial ones.
 
 ### Medical (31)
@@ -82,33 +103,33 @@ In the tables:
 |---|---|---|---|
 | altitude-illness-treatment | cdc-travel-high-altitudes, nps-romo-acute-mountain-sickness (P) | CDC, NPS | 1 full / 2 any |
 | altitude-sickness-recognition | cdc-travel-high-altitudes, nps-romo-acute-mountain-sickness (P) | CDC, NPS | 1 full / 2 any |
-| anaphylaxis-recognition-treatment | medlineplus-anaphylaxis, cdc-niosh-insects-scorpions (P) | NLM, CDC | 1 full / 2 any |
-| animal-bite-first-aid | cdc-rabies-prevention (P), medlineplus-animal-bites (P) | CDC, NLM (CDC-attributed) | 0 full / 1 any |
+| anaphylaxis-recognition-treatment | cdc-niosh-insects-scorpions (P), medlineplus-anaphylaxis | CDC, NLM | 1 full / 2 any |
+| animal-bite-first-aid | cdc-rabies-prevention (P), medlineplus-animal-bites (P) | CDC | 0 full / 1 any |
 | bleeding-severe-limb | ready-until-help-arrives (P) | FEMA | 0 full / 1 any |
-| burn-first-aid | ready-burns | FEMA | 1 full / 1 any |
+| burn-first-aid | ready-burns (not carded) | - | 0 full / 0 any |
 | carbon-monoxide-poisoning | cdc-carbon-monoxide-basics (P) | CDC | 0 full / 1 any |
 | choking-adult | medlineplus-choking (P) | NLM | 0 full / 1 any |
 | cpr-adult | medlineplus-cpr | NLM | 1 full / 1 any |
 | dehydration-signs | medlineplus-dehydration | NLM | 1 full / 1 any |
-| diarrhea-field-care | medlineplus-diarrhea, cdc-treating-cholera (P) | NLM, CDC | 1 full / 2 any |
+| diarrhea-field-care | cdc-treating-cholera (P), medlineplus-diarrhea | CDC, NIDDK | 1 full / 2 any |
 | drowning-rescue-care | noaa-rip-current-safety (P) | NOAA | 0 full / 1 any |
 | eye-injury-first-aid | medlineplus-eye-injuries (P) | NLM | 0 full / 1 any |
-| fracture-splinting | none | - | - |
+| fracture-splinting | none | - | 0 full / 0 any |
 | frostbite-treatment | cdc-preventing-frostbite | CDC | 1 full / 1 any |
-| head-injury-warning-signs | medlineplus-head-injuries, cdc-concussion-signs (P) | NLM, CDC | 1 full / 2 any |
-| heat-exhaustion-treatment | cdc-niosh-heat-related-illnesses, nps-grca-summer-hike-smart, nws-heat-illness | CDC, NPS, NOAA (CDC text) | 2 full / 2 any |
-| heat-stroke-signs-treatment | cdc-niosh-heat-related-illnesses, nps-grca-summer-hike-smart, nws-heat-illness | CDC, NPS, NOAA (CDC text) | 2 full / 2 any |
+| head-injury-warning-signs | cdc-concussion-signs (P), medlineplus-head-injuries | CDC, NINDS | 1 full / 2 any |
+| heat-exhaustion-treatment | cdc-niosh-heat-related-illnesses, nws-heat-illness, nps-grca-summer-hike-smart | CDC, NPS | 2 full / 2 any |
+| heat-stroke-signs-treatment | cdc-niosh-heat-related-illnesses, nws-heat-illness, nps-grca-summer-hike-smart | CDC, NPS | 2 full / 2 any |
 | hypothermia-signs | cdc-preventing-hypothermia | CDC | 1 full / 1 any |
 | hypothermia-treatment | cdc-preventing-hypothermia | CDC | 1 full / 1 any |
 | insect-sting-bite-care | cdc-niosh-insects-scorpions | CDC | 1 full / 1 any |
 | oral-rehydration-solution | cdc-treating-cholera (P), medlineplus-dehydration (P) | CDC, NLM | 0 full / 2 any |
 | potassium-iodide-radiation | cdc-potassium-iodide, fda-ki-faq | CDC, FDA | 2 full / 2 any |
-| shock-recognition-treatment | medlineplus-shock (P), ready-until-help-arrives (P) | NLM, FEMA | 0 full / 2 any |
-| snakebite-do-not | cdc-niosh-venomous-snakes, cdc-animals-after-disaster, nps-yose-rattlesnakes | CDC, NPS | 2 full / 2 any |
-| snakebite-first-aid | cdc-niosh-venomous-snakes, cdc-animals-after-disaster, nps-yose-rattlesnakes | CDC, NPS | 2 full / 2 any |
-| spider-scorpion-bite-care | cdc-niosh-venomous-spiders (P), cdc-niosh-insects-scorpions (P), medlineplus-spider-bites (P) | CDC, NLM | 0 full / 2 any (the two CDC pages together cover spiders and scorpions) |
-| sprain-strain-care | medlineplus-sprains-strains (P) | NLM | 0 full / 1 any |
-| sucking-chest-wound | none | - | - |
+| shock-recognition-treatment | medlineplus-shock (P), ready-until-help-arrives (P) | FEMA, NHLBI | 0 full / 2 any |
+| snakebite-do-not | cdc-niosh-venomous-snakes, cdc-animals-after-disaster, nps-yose-rattlesnakes (not carded) | CDC | 1 full / 1 any |
+| snakebite-first-aid | cdc-niosh-venomous-snakes, cdc-animals-after-disaster, nps-yose-rattlesnakes (not carded) | CDC | 1 full / 1 any |
+| spider-scorpion-bite-care | cdc-niosh-venomous-spiders (P), cdc-niosh-insects-scorpions (P), medlineplus-spider-bites (P) | CDC, NLM | 0 full / 2 any |
+| sprain-strain-care | medlineplus-sprains-strains (P) | NIAMS | 0 full / 1 any |
+| sucking-chest-wound | none | - | 0 full / 0 any |
 | wound-cleaning | cdc-emergency-wound-care | CDC | 1 full / 1 any |
 | wound-infection-signs | cdc-emergency-wound-care | CDC | 1 full / 1 any |
 
@@ -117,33 +138,33 @@ In the tables:
 | Topic (card) | Lay sources | Publishers | Independent |
 |---|---|---|---|
 | dangerous-animals-encounter | nps-7-ways-watch-wildlife | NPS | 1 full / 1 any |
-| debris-shelter | none | - | - |
-| edibility-test | none | - | - |
+| debris-shelter | none | - | 0 full / 0 any |
+| edibility-test | none | - | 0 full / 0 any |
 | emergency-food-supply | ready-food | FEMA | 1 full / 1 any |
 | fallout-shelter-basics | cdc-radiation-get-inside, ready-radiation | CDC, FEMA | 2 full / 2 any |
-| find-direction-sun-shadow | none | - | - |
-| find-direction-watch | none | - | - |
+| find-direction-sun-shadow | none | - | 0 full / 0 any |
+| find-direction-watch | none | - | 0 full / 0 any |
 | find-north-star | nps-ozark-night-sky (P) | NPS | 0 full / 1 any |
-| fire-in-wet-conditions | none | - | - |
+| fire-in-wet-conditions | none | - | 0 full / 0 any |
 | fire-starting-methods | nps-campfires (P) | NPS | 0 full / 1 any |
-| food-storage-animals-camp | nps-bear-safety-storing-food, nps-7-ways-watch-wildlife (P) | NPS | 1 full / 1 any |
+| food-storage-animals-camp | nps-7-ways-watch-wildlife (P), nps-bear-safety-storing-food | NPS | 1 full / 1 any |
 | go-kit-contents | ready-build-a-kit | FEMA | 1 full / 1 any |
-| ground-to-air-signals | usfs-sequoia-brave-the-elements (P) | USFS | 0 full / 1 any |
+| ground-to-air-signals | usfs-sequoia-brave-the-elements (not carded) | - | 0 full / 0 any |
 | latrine-cat-hole | nps-olympic-wilderness-sanitation | NPS | 1 full / 1 any |
-| lightning-safety | nws-lightning-outdoors, usfs-sequoia-brave-the-elements (P) | NOAA, USFS | 1 full / 2 any |
-| lost-what-to-do | usfs-if-you-get-lost, usfs-sequoia-brave-the-elements | USFS | 1 full / 1 any |
+| lightning-safety | nws-lightning-outdoors, usfs-sequoia-brave-the-elements (not carded) | NOAA | 1 full / 1 any |
+| lost-what-to-do | usfs-if-you-get-lost, usfs-sequoia-brave-the-elements (not carded) | USFS | 1 full / 1 any |
 | nuclear-detonation-first-actions | cdc-radiation-get-inside, ready-radiation | CDC, FEMA | 2 full / 2 any |
 | river-crossing | nps-safe-river-crossings | NPS | 1 full / 1 any |
-| shelter-site-selection | none | - | - |
-| snow-cave | none | - | - |
+| shelter-site-selection | none | - | 0 full / 0 any |
+| snow-cave | none | - | 0 full / 0 any |
 | tinder-kindling-fuel | nps-campfires (P) | NPS | 0 full / 1 any |
-| water-bleach-dose | cdc-make-water-safe, ready-water, epa-emergency-disinfection | CDC, FEMA, EPA | 3 full / 3 any |
-| water-boil-time | cdc-make-water-safe, ready-water, epa-emergency-disinfection, nps-olympic-wilderness-sanitation (P) | CDC, FEMA, EPA, NPS | 3 full / 4 any |
+| water-bleach-dose | cdc-make-water-safe, ready-water, epa-emergency-disinfection (not carded) | CDC, FEMA | 2 full / 2 any |
+| water-boil-time | cdc-make-water-safe, ready-water, nps-olympic-wilderness-sanitation (P), epa-emergency-disinfection (not carded) | CDC, FEMA, NPS | 2 full / 3 any |
 | water-storage-emergency | cdc-emergency-water-supply, ready-water | CDC, FEMA | 2 full / 2 any |
 
 ## Topics with no lay source, and why
 
-### Medical, no source at all
+### Medical, no cardable source
 
 **`fracture-splinting`.** No federal lay page found that gives splinting steps.
 - MedlinePlus "Fractures" (checked) describes how to recognize a fracture and its treatment by professionals.
@@ -153,6 +174,10 @@ In the tables:
 **`sucking-chest-wound`.** No federal lay page found.
 - The MedlinePlus "Chest Injuries and Disorders" summary has no first aid.
 - Open-chest-wound care appears only in trained or military material (TCCC, CERT), which is not lay.
+
+**`burn-first-aid`.** Ready.gov "Preventing and Treating Burns" is registered but **not carded**.
+- Flag `rights-unverified`; its scope starts "Not carded:" until the care text is shown to be FEMA's own.
+- No other federal lay burn page was found. MedlinePlus "Burns" has no first-aid steps.
 
 ### Medical, partial only (what is missing)
 
@@ -185,15 +210,19 @@ In the tables:
 - These live in trained or military manuals (FM 3-05.70, ATP 3-50.21), which non-medical cards may use with a label,
   per the design.
 
-**`edibility-test`:** no federal lay source teaches it. Note the card's subject overlaps the IDENTIFY rule (never
-judge one specimen's edibility). That is a scope question for the card, not a sourcing gap.
+**`edibility-test`:** decided, **no card**. Such a question will get "No matching source found" plus library results.
+No federal lay source teaches the test.
 
 **`tinder-kindling-fuel`:** a clear tinder/kindling/fuel breakdown exists at
 https://www.fs.usda.gov/r09/huron-manistee/fire/prevention. It is **not registered** because:
 - it is introduced as "tips from Smokey Bear";
 - the Smokey Bear campaign is run with the Ad Council and the National Association of State Foresters;
-- the name and character are protected by 18 U.S.C. 711;
+- the name and character are protected by federal law (18 U.S.C. 711);
 - the text's rights are unverified.
+
+The coordinator confirmed that it stays out.
+
+**`ground-to-air-signals`:** only `usfs-sequoia-brave-the-elements`, which is withheld (see above).
 
 ## Blocked and failed URLs
 
@@ -204,8 +233,12 @@ https://www.fs.usda.gov/r09/huron-manistee/fire/prevention. It is **not register
 | https://community.fema.gov/until-help-arrives | **unreachable**: host name does not resolve | curl |
 | https://www.ready.gov/you-are-help-until-help-arrives | 301 to community.fema.gov (above), so **unreachable** | curl |
 
-After the ready.gov/about-us 403, the remaining ready.gov pages were fetched with curl's default user agent. Each
-answered 200 to a first plain GET. Whether that counts as "working around a refusal" is an open question below.
+**Disclosed deviation (accepted by the coordinator, 2026-12-07):**
+- After the ready.gov/about-us 403, the other ready.gov pages were fetched with curl's default user agent. Each
+  answered 200 to a first plain GET.
+- The refused URL was not retried.
+- curl sent its own, true user agent; nothing was spoofed.
+- Ready.gov's robots.txt allows these paths (checked by the coordinator, not by this lane).
 
 Not blocked, but no page (404, wrong guess or moved; not used):
 - https://medlineplus.gov/altitudesickness.html
@@ -277,7 +310,7 @@ https://www.weather.gov/safety/lightning-outdoors
 > They provide easy-to-understand infographics, educational materials, and social media content to help the public
 > better prepare for and understand the impacts of lightning.
 
-**Printed date:** none (NWS pages print none), so `recheckBy` is retrieval date + 12 months.
+**Printed date:** none (NWS pages print none).
 
 ### 4. `nps-safe-river-crossings`
 
@@ -310,6 +343,9 @@ https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drink
 
 **Printed date:** "Last updated on February 24, 2026".
 
+**Not carded** (coordinator decision): its "non-commercial, scientific and educational" terms conflict with GPL
+redistribution, and CDC and Ready.gov cover the same water steps. The entry is kept for the record.
+
 ## Register notes
 
 **Audience evidence kinds:**
@@ -324,6 +360,10 @@ https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drink
   - it is the later of `cdc:last_reviewed` and `cdc:last_updated`;
   - `kind` is set to match that field.
 - `edition` is the printed date, or null when nothing is printed.
+- `recheckBy` is `retrieved` + 12 months for every page: 2027-12-07 for all 50 (coordinator decision). On that day each
+  publisher served the page as current.
+  - The printed date stays in `lastReviewed`, and the phone shows both.
+  - By printed date, 32 of 50 would already have been past due; the oldest is the NPS Rocky Mountain page (2012).
 
 **No printed date (4 sources):**
 - `ready-until-help-arrives`: only "Version 1.0"; the 2020-07 in its URL is an upload folder.
@@ -334,11 +374,18 @@ https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drink
 **Charset fields, for html-tree-1:** `contentType` is the HTTP header verbatim, and `charset` is its parameter (null
 when absent). CDC and MedlinePlus send `text/html` with no charset. NWS sends `text/html; charset=UTF-8`.
 
-**Flags (3):**
-- `nps-yose-rattlesnakes` `conflicts-with-newer-source`;
-- `usfs-sequoia-brave-the-elements` `medical-sections-outdated`: no medical topic is registered from it;
-- `noaa-rip-current-safety` `policy-page-indirect`: noaa.gov's disclaimer has no copyright statement, so the NWS
-  disclaimer is cited.
+**Withheld from the card builder (4).** The builder fails closed on any flag it does not know. The test
+keeps the flag vocabulary (`FLAGS`) and checks that these four stay withheld.
+
+| Entry | Flag | Scope |
+|---|---|---|
+| `ready-burns` | `rights-unverified` | "Not carded: until the care text is shown to be FEMA's own…" |
+| `epa-emergency-disinfection` | none | "Not carded: EPA's site terms … conflict with GPL redistribution…" |
+| `nps-yose-rattlesnakes` | `conflicts-with-newer-source` | default; the currency step decides first |
+| `usfs-sequoia-brave-the-elements` | `medical-sections-outdated` | only 'Lost or Injured' and the lightning advice; medical sections never carded |
+
+The NOAA rip-current page no longer carries the earlier `policy-page-indirect` flag. Its basis is 17 U.S.C. 105, and
+noaa.gov's missing copyright statement is recorded in `notes`. A flag there would have withheld a sound source.
 
 **MedlinePlus scope:** the summary section only. The Topic Image, the encyclopedia box and all linked material are
 listed as third party.
@@ -386,28 +433,22 @@ matches the exact host after stripping `www.`.
 
 | Host | Entries | Note |
 |---|---|---|
-| nps.gov | 9 | They give the second publisher for heat, snakebite and altitude, and the only lay pages for river crossing, wildlife, latrine, campfires, bear food storage and the North Star. Covered hosts have no equivalent pages. |
+| nps.gov | 9 | They give the second publisher for heat and altitude (and for snakebite once the currency step clears Yosemite), and the only lay pages for river crossing, wildlife, latrine, campfires, bear food storage and the North Star. Covered hosts have no equivalent pages. |
 | fs.usda.gov | 2 | |
 | noaa.gov | 1 | JetStream rip currents |
 | wwwnc.cdc.gov | 1 | Travelers' Health. Not matched because the host is not `cdc.gov`. The page does carry CDC's `syndicate` class, so the CDC rule may fit, untested. |
 
 The two PDFs (`cdc-emergency-wound-care`, `ready-until-help-arrives`) need the PDF path.
 
-## Open questions
+## Decisions on the open questions (coordinator, 2026-12-07)
 
-1. **`recheckBy` is already past for 32 of 50 sources.** By the spec's rule (printed date + 12 months), the oldest is
-   the NPS Rocky Mountain page: printed 2012, so recheck by 2013. Should the pilot keep the rule and treat these as
-   "recheck now", or measure from `retrieved` for pages that are still served?
-2. **Ready.gov after a 403.** ready.gov/about-us refused Python urllib's default user agent. I then fetched other
-   ready.gov pages with curl's default user agent and did not retry that URL. Is that acceptable under "never work
-   around a refusal", or should ready.gov pages be marked blocked?
-3. **EPA's terms are narrower than public domain.** EPA allows "non-commercial, scientific and educational purposes".
-   BASTION is GPL and not for sale, but redistribution under GPL may allow others' commercial use. Is the EPA page
-   acceptable, given that CDC and Ready.gov cover the same water topics?
-4. **Independence of MedlinePlus summaries.** I count an NIH-institute-attributed summary as NLM, independent of CDC,
-   and a CDC-attributed one as CDC. Is that the rule the pilot wants?
-5. **CDC NIOSH pages are written for workers.** They carry CDC's "For Everyone" label, and I registered them as lay. Is
-   that right?
-6. **Ready.gov "Preventing and Treating Burns".** Its aftercare wording may resemble a commercial health
-   encyclopedia's. This is unverified and low confidence. Worth a check before carding.
-7. **`edibility-test`.** No lay federal source exists, and the topic overlaps the IDENTIFY rule. Keep the card?
+1. **`recheckBy`:** `retrieved` + 12 months for every page; `lastReviewed` stays as printed. Applied.
+2. **Ready.gov after the 403:** accepted as a disclosed deviation. robots.txt allows the paths, curl sent its true
+   user agent, and the refused URL was not retried. Applied (see Blocked and failed URLs).
+3. **EPA:** not carded (scope), kept for the record. Applied.
+4. **Independence:** the organization credited as the content's source. Confirmed and applied to the tables.
+5. **NIOSH "For Everyone":** lay. Confirmed.
+6. **Ready.gov burns:** not carded until the text is shown to be FEMA's own; flag `rights-unverified`. Applied.
+7. **Edibility test:** no card. Smokey Bear's tinder page stays out (18 U.S.C. 711).
+
+No open questions remain from this task.
