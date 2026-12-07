@@ -221,16 +221,17 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so.",
-        "policy": "cdc-agency-materials",
         "attribution": "CDC's conditions (policy): credit CDC (e.g. \"Source: CDC\"); show a disclaimer that the use implies no endorsement by CDC, HHS or the U.S. Government; do not change the substantive content; state that the material is available free on the CDC website.",
-        "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
         "thirdParty": [
           {
-            "element": "photograph of a worker resting",
-            "credit": "no credit printed; CDC says images other than its Public Health Image Library may be licensed stock"
+            "kind": "image",
+            "path": "photograph of a worker resting (no credit printed; CDC says images other than its Public Health Image Library may be licensed stock)"
           }
         ]
       },
+      "rightsPolicy": "cdc-agency-materials",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
       "retrieved": "2026-12-07T14:48:22Z",
       "lastReviewed": {
         "text": "Mar. 3, 2026",
@@ -282,28 +283,29 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so.",
-        "policy": "cdc-agency-materials",
         "attribution": "CDC's conditions (policy): credit CDC (e.g. \"Source: CDC\"); show a disclaimer that the use implies no endorsement by CDC, HHS or the U.S. Government; do not change the substantive content; state that the material is available free on the CDC website.",
-        "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
         "thirdParty": [
           {
-            "element": "snake photographs",
-            "credit": "courtesy of Sean P. Bush"
+            "kind": "image",
+            "path": "snake photographs (courtesy of Sean P. Bush)"
           },
           {
-            "element": "snake photograph",
-            "credit": "courtesy of Sean P. Bush and Frederick S. Boyce"
+            "kind": "image",
+            "path": "snake photograph (courtesy of Sean P. Bush and Frederick S. Boyce)"
           },
           {
-            "element": "snake photograph",
-            "credit": "courtesy of Mike Cardwell and Elda Sánchez"
+            "kind": "image",
+            "path": "snake photograph (courtesy of Mike Cardwell and Elda Sánchez)"
           },
           {
-            "element": "photograph of a blistered hand",
-            "credit": "courtesy of Sean P. Bush"
+            "kind": "image",
+            "path": "photograph of a blistered hand (courtesy of Sean P. Bush)"
           }
         ]
       },
+      "rightsPolicy": "cdc-agency-materials",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
       "retrieved": "2026-12-07T14:50:57Z",
       "lastReviewed": {
         "text": "Reviewed: September 23, 2026",
@@ -354,16 +356,17 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so.",
-        "policy": "cdc-agency-materials",
         "attribution": "CDC's conditions (policy): credit CDC (e.g. \"Source: CDC\"); show a disclaimer that the use implies no endorsement by CDC, HHS or the U.S. Government; do not change the substantive content; state that the material is available free on the CDC website.",
-        "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
         "thirdParty": [
           {
-            "element": "black widow photograph",
-            "credit": "no credit printed; CDC says images other than its Public Health Image Library may be licensed stock"
+            "kind": "image",
+            "path": "black widow photograph (no credit printed; CDC says images other than its Public Health Image Library may be licensed stock)"
           }
         ]
       },
+      "rightsPolicy": "cdc-agency-materials",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
       "retrieved": "2026-12-07T14:50:59Z",
       "lastReviewed": {
         "text": "Reviewed: September 28, 2026",
@@ -416,16 +419,17 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so.",
-        "policy": "cdc-agency-materials",
         "attribution": "CDC's conditions (policy): credit CDC (e.g. \"Source: CDC\"); show a disclaimer that the use implies no endorsement by CDC, HHS or the U.S. Government; do not change the substantive content; state that the material is available free on the CDC website.",
-        "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
         "thirdParty": [
           {
-            "element": "wasp nest photograph",
-            "credit": "no credit printed; CDC says images other than its Public Health Image Library may be licensed stock"
+            "kind": "image",
+            "path": "wasp nest photograph (no credit printed; CDC says images other than its Public Health Image Library may be licensed stock)"
           }
         ]
       },
+      "rightsPolicy": "cdc-agency-materials",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
       "retrieved": "2026-12-07T14:59:22Z",
       "lastReviewed": {
         "text": "Reviewed: September 28, 2026",
@@ -481,16 +485,17 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so.",
-        "policy": "cdc-agency-materials",
         "attribution": "CDC's conditions (policy): credit CDC (e.g. \"Source: CDC\"); show a disclaimer that the use implies no endorsement by CDC, HHS or the U.S. Government; do not change the substantive content; state that the material is available free on the CDC website.",
-        "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
         "thirdParty": [
           {
-            "element": "mosquito photograph",
-            "credit": "no credit printed; CDC says images other than its Public Health Image Library may be licensed stock"
+            "kind": "image",
+            "path": "mosquito photograph (no credit printed; CDC says images other than its Public Health Image Library may be licensed stock)"
           }
         ]
       },
+      "rightsPolicy": "cdc-agency-materials",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
       "retrieved": "2026-12-07T14:55:50Z",
       "lastReviewed": {
         "text": "Reviewed: August 26, 2026",
@@ -538,16 +543,17 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so.",
-        "policy": "cdc-agency-materials",
         "attribution": "CDC's conditions (policy): credit CDC (e.g. \"Source: CDC\"); show a disclaimer that the use implies no endorsement by CDC, HHS or the U.S. Government; do not change the substantive content; state that the material is available free on the CDC website.",
-        "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
         "thirdParty": [
           {
-            "element": "thermometer-in-snow photograph",
-            "credit": "no credit printed; CDC says images other than its Public Health Image Library may be licensed stock"
+            "kind": "image",
+            "path": "thermometer-in-snow photograph (no credit printed; CDC says images other than its Public Health Image Library may be licensed stock)"
           }
         ]
       },
+      "rightsPolicy": "cdc-agency-materials",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
       "retrieved": "2026-12-07T14:51:30Z",
       "lastReviewed": {
         "text": "Reviewed: August 25, 2026",
@@ -595,16 +601,17 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so.",
-        "policy": "cdc-agency-materials",
         "attribution": "CDC's conditions (policy): credit CDC (e.g. \"Source: CDC\"); show a disclaimer that the use implies no endorsement by CDC, HHS or the U.S. Government; do not change the substantive content; state that the material is available free on the CDC website.",
-        "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
         "thirdParty": [
           {
-            "element": "cold-hands photograph",
-            "credit": "no credit printed; CDC says images other than its Public Health Image Library may be licensed stock"
+            "kind": "image",
+            "path": "cold-hands photograph (no credit printed; CDC says images other than its Public Health Image Library may be licensed stock)"
           }
         ]
       },
+      "rightsPolicy": "cdc-agency-materials",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
       "retrieved": "2026-12-07T14:51:32Z",
       "lastReviewed": {
         "text": "Reviewed: August 25, 2026",
@@ -650,16 +657,17 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so.",
-        "policy": "cdc-agency-materials",
         "attribution": "CDC's conditions (policy): credit CDC (e.g. \"Source: CDC\"); show a disclaimer that the use implies no endorsement by CDC, HHS or the U.S. Government; do not change the substantive content; state that the material is available free on the CDC website.",
-        "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
         "thirdParty": [
           {
-            "element": "photographs (CO detector, technician)",
-            "credit": "no credit printed; CDC says images other than its Public Health Image Library may be licensed stock"
+            "kind": "image",
+            "path": "photographs (CO detector, technician) (no credit printed; CDC says images other than its Public Health Image Library may be licensed stock)"
           }
         ]
       },
+      "rightsPolicy": "cdc-agency-materials",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
       "retrieved": "2026-12-07T14:48:25Z",
       "lastReviewed": {
         "text": "Reviewed: October 26, 2026",
@@ -712,16 +720,17 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so.",
-        "policy": "cdc-agency-materials",
         "attribution": "CDC's conditions (policy): credit CDC (e.g. \"Source: CDC\"); show a disclaimer that the use implies no endorsement by CDC, HHS or the U.S. Government; do not change the substantive content; state that the material is available free on the CDC website.",
-        "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
         "thirdParty": [
           {
-            "element": "two embedded YouTube videos",
-            "credit": "not stated on the page; never carded"
+            "kind": "video",
+            "path": "two embedded YouTube videos (not stated on the page; never carded)"
           }
         ]
       },
+      "rightsPolicy": "cdc-agency-materials",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
       "retrieved": "2026-12-07T14:50:52Z",
       "lastReviewed": {
         "text": "January 30, 2025",
@@ -772,16 +781,17 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so.",
-        "policy": "cdc-agency-materials",
         "attribution": "CDC's conditions (policy): credit CDC (e.g. \"Source: CDC\"); show a disclaimer that the use implies no endorsement by CDC, HHS or the U.S. Government; do not change the substantive content; state that the material is available free on the CDC website.",
-        "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
         "thirdParty": [
           {
-            "element": "embedded YouTube video",
-            "credit": "not stated on the page; never carded"
+            "kind": "video",
+            "path": "embedded YouTube video (not stated on the page; never carded)"
           }
         ]
       },
+      "rightsPolicy": "cdc-agency-materials",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
       "retrieved": "2026-12-07T14:55:52Z",
       "lastReviewed": {
         "text": "April 15, 2024",
@@ -829,16 +839,17 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so.",
-        "policy": "cdc-agency-materials",
         "attribution": "CDC's conditions (policy): credit CDC (e.g. \"Source: CDC\"); show a disclaimer that the use implies no endorsement by CDC, HHS or the U.S. Government; do not change the substantive content; state that the material is available free on the CDC website.",
-        "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
         "thirdParty": [
           {
-            "element": "photograph of a pot of boiling water",
-            "credit": "Getty Images (file name)"
+            "kind": "image",
+            "path": "photograph of a pot of boiling water (Getty Images (file name))"
           }
         ]
       },
+      "rightsPolicy": "cdc-agency-materials",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
       "retrieved": "2026-12-07T14:55:56Z",
       "lastReviewed": {
         "text": "Sept. 19, 2024",
@@ -890,16 +901,17 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so.",
-        "policy": "cdc-agency-materials",
         "attribution": "CDC's conditions (policy): credit CDC (e.g. \"Source: CDC\"); show a disclaimer that the use implies no endorsement by CDC, HHS or the U.S. Government; do not change the substantive content; state that the material is available free on the CDC website.",
-        "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
         "thirdParty": [
           {
-            "element": "three photographs of water containers",
-            "credit": "Getty Images (file names)"
+            "kind": "image",
+            "path": "three photographs of water containers (Getty Images (file names))"
           }
         ]
       },
+      "rightsPolicy": "cdc-agency-materials",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
       "retrieved": "2026-12-07T14:55:58Z",
       "lastReviewed": {
         "text": "June 27, 2025",
@@ -950,16 +962,17 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so.",
-        "policy": "cdc-agency-materials",
         "attribution": "CDC's conditions (policy): credit CDC (e.g. \"Source: CDC\"); show a disclaimer that the use implies no endorsement by CDC, HHS or the U.S. Government; do not change the substantive content; state that the material is available free on the CDC website.",
-        "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
         "thirdParty": [
           {
-            "element": "photograph of a boy hugging a dog",
-            "credit": "no credit printed; CDC says images other than its Public Health Image Library may be licensed stock"
+            "kind": "image",
+            "path": "photograph of a boy hugging a dog (no credit printed; CDC says images other than its Public Health Image Library may be licensed stock)"
           }
         ]
       },
+      "rightsPolicy": "cdc-agency-materials",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
       "retrieved": "2026-12-07T14:56:02Z",
       "lastReviewed": {
         "text": "July 1, 2025",
@@ -1013,20 +1026,21 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so.",
-        "policy": "cdc-agency-materials",
         "attribution": "CDC's conditions (policy): credit CDC (e.g. \"Source: CDC\"); show a disclaimer that the use implies no endorsement by CDC, HHS or the U.S. Government; do not change the substantive content; state that the material is available free on the CDC website.",
-        "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
         "thirdParty": [
           {
-            "element": "photograph of a young woman holding her head",
-            "credit": "no credit printed; CDC says images other than its Public Health Image Library may be licensed stock"
+            "kind": "image",
+            "path": "photograph of a young woman holding her head (no credit printed; CDC says images other than its Public Health Image Library may be licensed stock)"
           },
           {
-            "element": "linked YouTube video",
-            "credit": "not stated; never carded"
+            "kind": "link",
+            "path": "linked YouTube video (not stated; never carded)"
           }
         ]
       },
+      "rightsPolicy": "cdc-agency-materials",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
       "retrieved": "2026-12-07T14:50:56Z",
       "lastReviewed": {
         "text": "Sept. 15, 2025",
@@ -1077,16 +1091,17 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so.",
-        "policy": "cdc-agency-materials",
         "attribution": "CDC's conditions (policy): credit CDC (e.g. \"Source: CDC\"); show a disclaimer that the use implies no endorsement by CDC, HHS or the U.S. Government; do not change the substantive content; state that the material is available free on the CDC website.",
-        "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
         "thirdParty": [
           {
-            "element": "photograph of a health care provider checking an IV drip",
-            "credit": "no credit printed; CDC says images other than its Public Health Image Library may be licensed stock"
+            "kind": "image",
+            "path": "photograph of a health care provider checking an IV drip (no credit printed; CDC says images other than its Public Health Image Library may be licensed stock)"
           }
         ]
       },
+      "rightsPolicy": "cdc-agency-materials",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
       "retrieved": "2026-12-07T14:59:29Z",
       "lastReviewed": {
         "text": "May 29, 2025",
@@ -1138,16 +1153,17 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so.",
-        "policy": "cdc-agency-materials",
         "attribution": "CDC's conditions (policy): credit CDC (e.g. \"Source: CDC\"); show a disclaimer that the use implies no endorsement by CDC, HHS or the U.S. Government; do not change the substantive content; state that the material is available free on the CDC website.",
-        "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
         "thirdParty": [
           {
-            "element": "photographs (mountain scene, skier)",
-            "credit": "no credit printed; CDC says images other than its Public Health Image Library may be licensed stock"
+            "kind": "image",
+            "path": "photographs (mountain scene, skier) (no credit printed; CDC says images other than its Public Health Image Library may be licensed stock)"
           }
         ]
       },
+      "rightsPolicy": "cdc-agency-materials",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
       "retrieved": "2026-12-07T14:59:26Z",
       "lastReviewed": {
         "text": "Page last reviewed: August 16, 2022",
@@ -1194,11 +1210,12 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so.",
-        "policy": "cdc-agency-materials",
         "attribution": "CDC's conditions (policy): credit CDC (e.g. \"Source: CDC\"); show a disclaimer that the use implies no endorsement by CDC, HHS or the U.S. Government; do not change the substantive content; state that the material is available free on the CDC website.",
-        "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
         "thirdParty": []
       },
+      "rightsPolicy": "cdc-agency-materials",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
       "retrieved": "2026-12-07T14:59:30Z",
       "lastReviewed": {
         "text": "CS285676-A October 26, 2017",
@@ -1246,24 +1263,25 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. MedlinePlus lists health-topic summaries as public domain.",
-        "policy": "medlineplus-using-content",
         "attribution": "Credit \"Courtesy of MedlinePlus from the National Library of Medicine\" or \"Source: MedlinePlus, National Library of Medicine\" (policy).",
-        "scope": "The health-topic summary only (the page's summary section, div#topic-summary). Everything else on the page links to other publishers' content.",
         "thirdParty": [
           {
-            "element": "Topic Image",
-            "credit": "no credit printed; MedlinePlus says images may be copyright protected"
+            "kind": "image",
+            "path": "Topic Image beside the summary (no credit printed; MedlinePlus says images may be copyright protected)"
           },
           {
-            "element": "MEDICAL ENCYCLOPEDIA box and every /ency/ link",
-            "credit": "A.D.A.M., Inc. (copyright; MedlinePlus lists A.D.A.M. content as copyrighted)"
+            "kind": "text",
+            "path": "MEDICAL ENCYCLOPEDIA box and every /ency/ link (A.D.A.M., Inc.; MedlinePlus lists A.D.A.M. content as copyrighted)"
           },
           {
-            "element": "linked articles, videos and handouts outside the summary",
-            "credit": "their own publishers"
+            "kind": "link",
+            "path": "linked articles, videos and handouts outside the summary (their own publishers)"
           }
         ]
       },
+      "rightsPolicy": "medlineplus-using-content",
+      "scope": "The health-topic summary only (the page's summary section, div#topic-summary). Everything else on the page links to other publishers' content.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
       "retrieved": "2026-12-07T14:52:46Z",
       "lastReviewed": {
         "text": "Last updated July 28, 2026",
@@ -1309,24 +1327,25 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. MedlinePlus lists health-topic summaries as public domain.",
-        "policy": "medlineplus-using-content",
         "attribution": "Credit \"Courtesy of MedlinePlus from the National Library of Medicine\" or \"Source: MedlinePlus, National Library of Medicine\" (policy).",
-        "scope": "The health-topic summary only (the page's summary section, div#topic-summary). Everything else on the page links to other publishers' content.",
         "thirdParty": [
           {
-            "element": "Topic Image",
-            "credit": "no credit printed; MedlinePlus says images may be copyright protected"
+            "kind": "image",
+            "path": "Topic Image beside the summary (no credit printed; MedlinePlus says images may be copyright protected)"
           },
           {
-            "element": "MEDICAL ENCYCLOPEDIA box and every /ency/ link",
-            "credit": "A.D.A.M., Inc. (copyright; MedlinePlus lists A.D.A.M. content as copyrighted)"
+            "kind": "text",
+            "path": "MEDICAL ENCYCLOPEDIA box and every /ency/ link (A.D.A.M., Inc.; MedlinePlus lists A.D.A.M. content as copyrighted)"
           },
           {
-            "element": "linked articles, videos and handouts outside the summary",
-            "credit": "their own publishers"
+            "kind": "link",
+            "path": "linked articles, videos and handouts outside the summary (their own publishers)"
           }
         ]
       },
+      "rightsPolicy": "medlineplus-using-content",
+      "scope": "The health-topic summary only (the page's summary section, div#topic-summary). Everything else on the page links to other publishers' content.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
       "retrieved": "2026-12-07T14:52:37Z",
       "lastReviewed": {
         "text": "Last updated December 4, 2025",
@@ -1372,24 +1391,25 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. MedlinePlus lists health-topic summaries as public domain.",
-        "policy": "medlineplus-using-content",
         "attribution": "Credit \"Courtesy of MedlinePlus from the National Library of Medicine\" or \"Source: MedlinePlus, National Library of Medicine\" (policy).",
-        "scope": "The health-topic summary only (the page's summary section, div#topic-summary). Everything else on the page links to other publishers' content.",
         "thirdParty": [
           {
-            "element": "Topic Image",
-            "credit": "no credit printed; MedlinePlus says images may be copyright protected"
+            "kind": "image",
+            "path": "Topic Image beside the summary (no credit printed; MedlinePlus says images may be copyright protected)"
           },
           {
-            "element": "MEDICAL ENCYCLOPEDIA box and every /ency/ link",
-            "credit": "A.D.A.M., Inc. (copyright; MedlinePlus lists A.D.A.M. content as copyrighted)"
+            "kind": "text",
+            "path": "MEDICAL ENCYCLOPEDIA box and every /ency/ link (A.D.A.M., Inc.; MedlinePlus lists A.D.A.M. content as copyrighted)"
           },
           {
-            "element": "linked articles, videos and handouts outside the summary",
-            "credit": "their own publishers"
+            "kind": "link",
+            "path": "linked articles, videos and handouts outside the summary (their own publishers)"
           }
         ]
       },
+      "rightsPolicy": "medlineplus-using-content",
+      "scope": "The health-topic summary only (the page's summary section, div#topic-summary). Everything else on the page links to other publishers' content.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
       "retrieved": "2026-12-07T14:52:56Z",
       "lastReviewed": {
         "text": "Last updated August 8, 2024",
@@ -1436,24 +1456,25 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. MedlinePlus lists health-topic summaries as public domain.",
-        "policy": "medlineplus-using-content",
         "attribution": "Credit \"Courtesy of MedlinePlus from the National Library of Medicine\" or \"Source: MedlinePlus, National Library of Medicine\" (policy).",
-        "scope": "The health-topic summary only (the page's summary section, div#topic-summary). Everything else on the page links to other publishers' content.",
         "thirdParty": [
           {
-            "element": "Topic Image",
-            "credit": "no credit printed; MedlinePlus says images may be copyright protected"
+            "kind": "image",
+            "path": "Topic Image beside the summary (no credit printed; MedlinePlus says images may be copyright protected)"
           },
           {
-            "element": "MEDICAL ENCYCLOPEDIA box and every /ency/ link",
-            "credit": "A.D.A.M., Inc. (copyright; MedlinePlus lists A.D.A.M. content as copyrighted)"
+            "kind": "text",
+            "path": "MEDICAL ENCYCLOPEDIA box and every /ency/ link (A.D.A.M., Inc.; MedlinePlus lists A.D.A.M. content as copyrighted)"
           },
           {
-            "element": "linked articles, videos and handouts outside the summary",
-            "credit": "their own publishers"
+            "kind": "link",
+            "path": "linked articles, videos and handouts outside the summary (their own publishers)"
           }
         ]
       },
+      "rightsPolicy": "medlineplus-using-content",
+      "scope": "The health-topic summary only (the page's summary section, div#topic-summary). Everything else on the page links to other publishers' content.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
       "retrieved": "2026-12-07T14:52:48Z",
       "lastReviewed": {
         "text": "Last updated December 29, 2023",
@@ -1503,24 +1524,25 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. MedlinePlus lists health-topic summaries as public domain.",
-        "policy": "medlineplus-using-content",
         "attribution": "Credit \"Courtesy of MedlinePlus from the National Library of Medicine\" or \"Source: MedlinePlus, National Library of Medicine\" (policy).",
-        "scope": "The health-topic summary only (the page's summary section, div#topic-summary). Everything else on the page links to other publishers' content.",
         "thirdParty": [
           {
-            "element": "Topic Image",
-            "credit": "no credit printed; MedlinePlus says images may be copyright protected"
+            "kind": "image",
+            "path": "Topic Image beside the summary (no credit printed; MedlinePlus says images may be copyright protected)"
           },
           {
-            "element": "MEDICAL ENCYCLOPEDIA box and every /ency/ link",
-            "credit": "A.D.A.M., Inc. (copyright; MedlinePlus lists A.D.A.M. content as copyrighted)"
+            "kind": "text",
+            "path": "MEDICAL ENCYCLOPEDIA box and every /ency/ link (A.D.A.M., Inc.; MedlinePlus lists A.D.A.M. content as copyrighted)"
           },
           {
-            "element": "linked articles, videos and handouts outside the summary",
-            "credit": "their own publishers"
+            "kind": "link",
+            "path": "linked articles, videos and handouts outside the summary (their own publishers)"
           }
         ]
       },
+      "rightsPolicy": "medlineplus-using-content",
+      "scope": "The health-topic summary only (the page's summary section, div#topic-summary). Everything else on the page links to other publishers' content.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
       "retrieved": "2026-12-07T14:52:49Z",
       "lastReviewed": {
         "text": "Last updated June 1, 2025",
@@ -1567,24 +1589,25 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. MedlinePlus lists health-topic summaries as public domain.",
-        "policy": "medlineplus-using-content",
         "attribution": "Credit \"Courtesy of MedlinePlus from the National Library of Medicine\" or \"Source: MedlinePlus, National Library of Medicine\" (policy).",
-        "scope": "The health-topic summary only (the page's summary section, div#topic-summary). Everything else on the page links to other publishers' content.",
         "thirdParty": [
           {
-            "element": "Topic Image",
-            "credit": "no credit printed; MedlinePlus says images may be copyright protected"
+            "kind": "image",
+            "path": "Topic Image beside the summary (no credit printed; MedlinePlus says images may be copyright protected)"
           },
           {
-            "element": "MEDICAL ENCYCLOPEDIA box and every /ency/ link",
-            "credit": "A.D.A.M., Inc. (copyright; MedlinePlus lists A.D.A.M. content as copyrighted)"
+            "kind": "text",
+            "path": "MEDICAL ENCYCLOPEDIA box and every /ency/ link (A.D.A.M., Inc.; MedlinePlus lists A.D.A.M. content as copyrighted)"
           },
           {
-            "element": "linked articles, videos and handouts outside the summary",
-            "credit": "their own publishers"
+            "kind": "link",
+            "path": "linked articles, videos and handouts outside the summary (their own publishers)"
           }
         ]
       },
+      "rightsPolicy": "medlineplus-using-content",
+      "scope": "The health-topic summary only (the page's summary section, div#topic-summary). Everything else on the page links to other publishers' content.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
       "retrieved": "2026-12-07T14:53:02Z",
       "lastReviewed": {
         "text": "Last updated September 3, 2025",
@@ -1634,24 +1657,25 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. MedlinePlus lists health-topic summaries as public domain.",
-        "policy": "medlineplus-using-content",
         "attribution": "Credit \"Courtesy of MedlinePlus from the National Library of Medicine\" or \"Source: MedlinePlus, National Library of Medicine\" (policy).",
-        "scope": "The health-topic summary only (the page's summary section, div#topic-summary). Everything else on the page links to other publishers' content.",
         "thirdParty": [
           {
-            "element": "Topic Image",
-            "credit": "no credit printed; MedlinePlus says images may be copyright protected"
+            "kind": "image",
+            "path": "Topic Image beside the summary (no credit printed; MedlinePlus says images may be copyright protected)"
           },
           {
-            "element": "MEDICAL ENCYCLOPEDIA box and every /ency/ link",
-            "credit": "A.D.A.M., Inc. (copyright; MedlinePlus lists A.D.A.M. content as copyrighted)"
+            "kind": "text",
+            "path": "MEDICAL ENCYCLOPEDIA box and every /ency/ link (A.D.A.M., Inc.; MedlinePlus lists A.D.A.M. content as copyrighted)"
           },
           {
-            "element": "linked articles, videos and handouts outside the summary",
-            "credit": "their own publishers"
+            "kind": "link",
+            "path": "linked articles, videos and handouts outside the summary (their own publishers)"
           }
         ]
       },
+      "rightsPolicy": "medlineplus-using-content",
+      "scope": "The health-topic summary only (the page's summary section, div#topic-summary). Everything else on the page links to other publishers' content.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
       "retrieved": "2026-12-07T14:53:05Z",
       "lastReviewed": {
         "text": "Last updated March 9, 2023",
@@ -1700,24 +1724,25 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. MedlinePlus lists health-topic summaries as public domain.",
-        "policy": "medlineplus-using-content",
         "attribution": "Credit \"Courtesy of MedlinePlus from the National Library of Medicine\" or \"Source: MedlinePlus, National Library of Medicine\" (policy).",
-        "scope": "The health-topic summary only (the page's summary section, div#topic-summary). Everything else on the page links to other publishers' content.",
         "thirdParty": [
           {
-            "element": "Topic Image",
-            "credit": "no credit printed; MedlinePlus says images may be copyright protected"
+            "kind": "image",
+            "path": "Topic Image beside the summary (no credit printed; MedlinePlus says images may be copyright protected)"
           },
           {
-            "element": "MEDICAL ENCYCLOPEDIA box and every /ency/ link",
-            "credit": "A.D.A.M., Inc. (copyright; MedlinePlus lists A.D.A.M. content as copyrighted)"
+            "kind": "text",
+            "path": "MEDICAL ENCYCLOPEDIA box and every /ency/ link (A.D.A.M., Inc.; MedlinePlus lists A.D.A.M. content as copyrighted)"
           },
           {
-            "element": "linked articles, videos and handouts outside the summary",
-            "credit": "their own publishers"
+            "kind": "link",
+            "path": "linked articles, videos and handouts outside the summary (their own publishers)"
           }
         ]
       },
+      "rightsPolicy": "medlineplus-using-content",
+      "scope": "The health-topic summary only (the page's summary section, div#topic-summary). Everything else on the page links to other publishers' content.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
       "retrieved": "2026-12-07T14:53:07Z",
       "lastReviewed": {
         "text": "Last updated September 22, 2025",
@@ -1771,24 +1796,25 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. MedlinePlus lists health-topic summaries as public domain.",
-        "policy": "medlineplus-using-content",
         "attribution": "Credit \"Courtesy of MedlinePlus from the National Library of Medicine\" or \"Source: MedlinePlus, National Library of Medicine\" (policy).",
-        "scope": "The health-topic summary only (the page's summary section, div#topic-summary). Everything else on the page links to other publishers' content.",
         "thirdParty": [
           {
-            "element": "Topic Image",
-            "credit": "no credit printed; MedlinePlus says images may be copyright protected"
+            "kind": "image",
+            "path": "Topic Image beside the summary (no credit printed; MedlinePlus says images may be copyright protected)"
           },
           {
-            "element": "MEDICAL ENCYCLOPEDIA box and every /ency/ link",
-            "credit": "A.D.A.M., Inc. (copyright; MedlinePlus lists A.D.A.M. content as copyrighted)"
+            "kind": "text",
+            "path": "MEDICAL ENCYCLOPEDIA box and every /ency/ link (A.D.A.M., Inc.; MedlinePlus lists A.D.A.M. content as copyrighted)"
           },
           {
-            "element": "linked articles, videos and handouts outside the summary",
-            "credit": "their own publishers"
+            "kind": "link",
+            "path": "linked articles, videos and handouts outside the summary (their own publishers)"
           }
         ]
       },
+      "rightsPolicy": "medlineplus-using-content",
+      "scope": "The health-topic summary only (the page's summary section, div#topic-summary). Everything else on the page links to other publishers' content.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
       "retrieved": "2026-12-07T14:52:39Z",
       "lastReviewed": {
         "text": "Last updated September 8, 2021",
@@ -1839,24 +1865,25 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. MedlinePlus lists health-topic summaries as public domain.",
-        "policy": "medlineplus-using-content",
         "attribution": "Credit \"Courtesy of MedlinePlus from the National Library of Medicine\" or \"Source: MedlinePlus, National Library of Medicine\" (policy).",
-        "scope": "The health-topic summary only (the page's summary section, div#topic-summary). Everything else on the page links to other publishers' content.",
         "thirdParty": [
           {
-            "element": "Topic Image",
-            "credit": "no credit printed; MedlinePlus says images may be copyright protected"
+            "kind": "image",
+            "path": "Topic Image beside the summary (no credit printed; MedlinePlus says images may be copyright protected)"
           },
           {
-            "element": "MEDICAL ENCYCLOPEDIA box and every /ency/ link",
-            "credit": "A.D.A.M., Inc. (copyright; MedlinePlus lists A.D.A.M. content as copyrighted)"
+            "kind": "text",
+            "path": "MEDICAL ENCYCLOPEDIA box and every /ency/ link (A.D.A.M., Inc.; MedlinePlus lists A.D.A.M. content as copyrighted)"
           },
           {
-            "element": "linked articles, videos and handouts outside the summary",
-            "credit": "their own publishers"
+            "kind": "link",
+            "path": "linked articles, videos and handouts outside the summary (their own publishers)"
           }
         ]
       },
+      "rightsPolicy": "medlineplus-using-content",
+      "scope": "The health-topic summary only (the page's summary section, div#topic-summary). Everything else on the page links to other publishers' content.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
       "retrieved": "2026-12-07T14:52:45Z",
       "lastReviewed": {
         "text": "Last updated October 16, 2024",
@@ -1905,24 +1932,25 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. MedlinePlus lists health-topic summaries as public domain.",
-        "policy": "medlineplus-using-content",
         "attribution": "Credit \"Courtesy of MedlinePlus from the National Library of Medicine\" or \"Source: MedlinePlus, National Library of Medicine\" (policy).",
-        "scope": "The health-topic summary only (the page's summary section, div#topic-summary). Everything else on the page links to other publishers' content.",
         "thirdParty": [
           {
-            "element": "Topic Image",
-            "credit": "no credit printed; MedlinePlus says images may be copyright protected"
+            "kind": "image",
+            "path": "Topic Image beside the summary (no credit printed; MedlinePlus says images may be copyright protected)"
           },
           {
-            "element": "MEDICAL ENCYCLOPEDIA box and every /ency/ link",
-            "credit": "A.D.A.M., Inc. (copyright; MedlinePlus lists A.D.A.M. content as copyrighted)"
+            "kind": "text",
+            "path": "MEDICAL ENCYCLOPEDIA box and every /ency/ link (A.D.A.M., Inc.; MedlinePlus lists A.D.A.M. content as copyrighted)"
           },
           {
-            "element": "linked articles, videos and handouts outside the summary",
-            "credit": "their own publishers"
+            "kind": "link",
+            "path": "linked articles, videos and handouts outside the summary (their own publishers)"
           }
         ]
       },
+      "rightsPolicy": "medlineplus-using-content",
+      "scope": "The health-topic summary only (the page's summary section, div#topic-summary). Everything else on the page links to other publishers' content.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
       "retrieved": "2026-12-07T14:52:51Z",
       "lastReviewed": {
         "text": "Last updated July 26, 2019",
@@ -1971,16 +1999,12 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. FEMA: most material is free of copyright.",
-        "policy": "fema-website-information",
         "attribution": "Cite FEMA / Ready.gov with a link back (appreciated, policy); FEMA licenses some photos and graphics, so check credits.",
-        "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
-        "thirdParty": [
-          {
-            "element": "embedded DHS National Terrorism Advisory System widget",
-            "credit": "DHS; not carded"
-          }
-        ]
+        "thirdParty": []
       },
+      "rightsPolicy": "fema-website-information",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
       "retrieved": "2026-12-07T14:51:07Z",
       "lastReviewed": {
         "text": "Last Updated: 07/01/2026",
@@ -1994,7 +2018,8 @@
       "fetch": {
         "tool": "curl",
         "status": 200
-      }
+      },
+      "notes": "Embeds the DHS National Terrorism Advisory System widget (federal; not carded)."
     },
     {
       "id": "ready-water",
@@ -2030,11 +2055,12 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. FEMA: most material is free of copyright.",
-        "policy": "fema-website-information",
         "attribution": "Cite FEMA / Ready.gov with a link back (appreciated, policy); FEMA licenses some photos and graphics, so check credits.",
-        "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
         "thirdParty": []
       },
+      "rightsPolicy": "fema-website-information",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
       "retrieved": "2026-12-07T14:58:07Z",
       "lastReviewed": {
         "text": "Last Updated: 02/22/2021",
@@ -2086,11 +2112,12 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. FEMA: most material is free of copyright.",
-        "policy": "fema-website-information",
         "attribution": "Cite FEMA / Ready.gov with a link back (appreciated, policy); FEMA licenses some photos and graphics, so check credits.",
-        "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
         "thirdParty": []
       },
+      "rightsPolicy": "fema-website-information",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
       "retrieved": "2026-12-07T14:58:08Z",
       "lastReviewed": {
         "text": "Last Updated: 03/12/2026",
@@ -2136,11 +2163,12 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. FEMA: most material is free of copyright.",
-        "policy": "fema-website-information",
         "attribution": "Cite FEMA / Ready.gov with a link back (appreciated, policy); FEMA licenses some photos and graphics, so check credits.",
-        "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
         "thirdParty": []
       },
+      "rightsPolicy": "fema-website-information",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
       "retrieved": "2026-12-07T14:58:10Z",
       "lastReviewed": {
         "text": "Last Updated: 01/07/2025",
@@ -2188,11 +2216,12 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. FEMA: most material is free of copyright.",
-        "policy": "fema-website-information",
         "attribution": "Cite FEMA / Ready.gov with a link back (appreciated, policy); FEMA licenses some photos and graphics, so check credits.",
-        "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
         "thirdParty": []
       },
+      "rightsPolicy": "fema-website-information",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
       "retrieved": "2026-12-07T14:58:12Z",
       "lastReviewed": {
         "text": "Last Updated: 08/31/2023",
@@ -2243,20 +2272,21 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. FEMA: most material is free of copyright.",
-        "policy": "ready-publications",
         "attribution": "Cite FEMA / Ready.gov with a link back (appreciated, policy); FEMA licenses some photos and graphics, so check credits.",
-        "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
         "thirdParty": [
           {
-            "element": "video transcripts quoting named clinicians and interviewees (e.g. Dr. Lutz, Dr. E. Reed Smith)",
-            "credit": "speakers named in the transcript; quoted speech is not carded"
+            "kind": "text",
+            "path": "video transcripts quoting named clinicians and interviewees (e.g. Dr. Lutz, Dr. E. Reed Smith) (speakers named in the transcript; quoted speech is not carded)"
           },
           {
-            "element": "images and the step-by-step tourniquet list graphic",
-            "credit": "not stated"
+            "kind": "image",
+            "path": "images and the step-by-step tourniquet list graphic (not stated)"
           }
         ]
       },
+      "rightsPolicy": "ready-publications",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
       "retrieved": "2026-12-07T15:02:26Z",
       "lastReviewed": null,
       "recheckBy": "2027-12-07",
@@ -2304,11 +2334,12 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so.",
-        "policy": "nws-disclaimer",
         "attribution": "NWS terms (policy): do not claim it as your own, do not imply NOAA/NWS endorsement, and do not present modified content as official government material. Credit the National Weather Service.",
-        "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
         "thirdParty": []
       },
+      "rightsPolicy": "nws-disclaimer",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
       "retrieved": "2026-12-07T14:48:20Z",
       "lastReviewed": null,
       "recheckBy": "2027-12-07",
@@ -2353,11 +2384,12 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so.",
-        "policy": "nws-disclaimer",
         "attribution": "NWS terms (policy): do not claim it as your own, do not imply NOAA/NWS endorsement, and do not present modified content as official government material. Credit the National Weather Service.",
-        "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
         "thirdParty": []
       },
+      "rightsPolicy": "nws-disclaimer",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
       "retrieved": "2026-12-07T14:54:38Z",
       "lastReviewed": null,
       "recheckBy": "2027-12-07",
@@ -2406,16 +2438,17 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so.",
-        "policy": "nws-disclaimer",
         "attribution": "NWS terms (policy): do not claim it as your own, do not imply NOAA/NWS endorsement, and do not present modified content as official government material. Credit the National Weather Service.",
-        "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
         "thirdParty": [
           {
-            "element": "rip current safety poster image",
-            "credit": "NOAA / United States Lifesaving Association partnership; not carded"
+            "kind": "image",
+            "path": "rip current safety poster image (NOAA / United States Lifesaving Association partnership; not carded)"
           }
         ]
       },
+      "rightsPolicy": "nws-disclaimer",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
       "retrieved": "2026-12-07T14:59:33Z",
       "lastReviewed": {
         "text": "Last updated July 11, 2023",
@@ -2465,11 +2498,12 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. NPS: material it created is generally public domain unless otherwise indicated.",
-        "policy": "nps-disclaimer",
         "attribution": "Credit the National Park Service; items marked as others' work are excluded (policy).",
-        "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
         "thirdParty": []
       },
+      "rightsPolicy": "nps-disclaimer",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
       "retrieved": "2026-12-07T14:59:35Z",
       "lastReviewed": {
         "text": "Last updated: March 31, 2012",
@@ -2521,16 +2555,12 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. NPS: material it created is generally public domain unless otherwise indicated.",
-        "policy": "nps-disclaimer",
         "attribution": "Credit the National Park Service; items marked as others' work are excluded (policy).",
-        "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
-        "thirdParty": [
-          {
-            "element": "photographs",
-            "credit": "as printed under each (e.g. 'NPS / Kelly Martin'); any non-NPS credit is third-party"
-          }
-        ]
+        "thirdParty": []
       },
+      "rightsPolicy": "nps-disclaimer",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
       "retrieved": "2026-12-07T14:59:37Z",
       "lastReviewed": {
         "text": "Last updated: April 30, 2024",
@@ -2577,11 +2607,12 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. NPS: material it created is generally public domain unless otherwise indicated.",
-        "policy": "nps-disclaimer",
         "attribution": "Credit the National Park Service; items marked as others' work are excluded (policy).",
-        "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
         "thirdParty": []
       },
+      "rightsPolicy": "nps-disclaimer",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
       "retrieved": "2026-12-07T14:59:38Z",
       "lastReviewed": {
         "text": "Last updated: September 9, 2024",
@@ -2635,11 +2666,12 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. NPS: material it created is generally public domain unless otherwise indicated.",
-        "policy": "nps-disclaimer",
         "attribution": "Credit the National Park Service; items marked as others' work are excluded (policy).",
-        "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
         "thirdParty": []
       },
+      "rightsPolicy": "nps-disclaimer",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
       "retrieved": "2026-12-07T14:59:40Z",
       "lastReviewed": {
         "text": "Last updated: April 17, 2017",
@@ -2694,11 +2726,12 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. NPS: material it created is generally public domain unless otherwise indicated.",
-        "policy": "nps-disclaimer",
         "attribution": "Credit the National Park Service; items marked as others' work are excluded (policy).",
-        "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
         "thirdParty": []
       },
+      "rightsPolicy": "nps-disclaimer",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
       "retrieved": "2026-12-07T14:59:42Z",
       "lastReviewed": {
         "text": "Last updated: March 9, 2017",
@@ -2752,11 +2785,12 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. NPS: material it created is generally public domain unless otherwise indicated.",
-        "policy": "nps-disclaimer",
         "attribution": "Credit the National Park Service; items marked as others' work are excluded (policy).",
-        "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
         "thirdParty": []
       },
+      "rightsPolicy": "nps-disclaimer",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
       "retrieved": "2026-12-07T15:02:33Z",
       "lastReviewed": {
         "text": "Last updated: May 13, 2025",
@@ -2806,11 +2840,17 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. NPS: material it created is generally public domain unless otherwise indicated.",
-        "policy": "nps-disclaimer",
         "attribution": "Credit the National Park Service; items marked as others' work are excluded (policy).",
-        "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
-        "thirdParty": []
+        "thirdParty": [
+          {
+            "kind": "image",
+            "path": "night-sky photograph (credited 'Shaun Heise', no agency named)"
+          }
+        ]
       },
+      "rightsPolicy": "nps-disclaimer",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
       "retrieved": "2026-12-07T15:02:35Z",
       "lastReviewed": {
         "text": "Last updated: August 14, 2025",
@@ -2865,11 +2905,12 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. NPS: material it created is generally public domain unless otherwise indicated.",
-        "policy": "nps-disclaimer",
         "attribution": "Credit the National Park Service; items marked as others' work are excluded (policy).",
-        "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
         "thirdParty": []
       },
+      "rightsPolicy": "nps-disclaimer",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
       "retrieved": "2026-12-07T15:15:50Z",
       "lastReviewed": {
         "text": "Last updated: June 1, 2023",
@@ -2917,11 +2958,12 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. NPS: material it created is generally public domain unless otherwise indicated.",
-        "policy": "nps-disclaimer",
         "attribution": "Credit the National Park Service; items marked as others' work are excluded (policy).",
-        "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
         "thirdParty": []
       },
+      "rightsPolicy": "nps-disclaimer",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
       "retrieved": "2026-12-07T15:16:07Z",
       "lastReviewed": {
         "text": "Last updated: June 26, 2026",
@@ -2972,11 +3014,12 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. USFS: public information that may be distributed or copied.",
-        "policy": "usfs-notices",
         "attribution": "Credit the Forest Service; byline, photo and image credits are requested (policy).",
-        "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
         "thirdParty": []
       },
+      "rightsPolicy": "usfs-notices",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
       "retrieved": "2026-12-07T14:59:43Z",
       "lastReviewed": null,
       "recheckBy": "2027-12-07",
@@ -3025,11 +3068,12 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. USFS: public information that may be distributed or copied.",
-        "policy": "usfs-notices",
         "attribution": "Credit the Forest Service; byline, photo and image credits are requested (policy).",
-        "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
         "thirdParty": []
       },
+      "rightsPolicy": "usfs-notices",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
       "retrieved": "2026-12-07T14:59:46Z",
       "lastReviewed": {
         "text": "Last updated September 1, 2026",
@@ -3082,11 +3126,12 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government (17 U.S.C. 105). EPA's own wording is narrower: free to distribute and use for non-commercial, scientific and educational purposes; commercial use may be protected (policy).",
-        "policy": "epa-disclaimers",
         "attribution": "Credit the U.S. EPA; BASTION is non-commercial (GPL, not for sale), which is within EPA's stated use.",
-        "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
         "thirdParty": []
       },
+      "rightsPolicy": "epa-disclaimers",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
       "retrieved": "2026-12-07T14:51:05Z",
       "lastReviewed": {
         "text": "Last updated on February 24, 2026",
@@ -3138,11 +3183,12 @@
       ],
       "rights": {
         "basis": "Work of the U.S. Government, not subject to copyright in the U.S. (17 U.S.C. 105); the publisher's policy page (rights.policy) says so. FDA: text and graphics are public domain unless otherwise noted.",
-        "policy": "fda-website-policies",
         "attribution": "Credit to the U.S. Food and Drug Administration is appreciated but not required (policy).",
-        "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
         "thirdParty": []
       },
+      "rightsPolicy": "fda-website-policies",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
+      "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. None is credited to a non-federal party.",
       "retrieved": "2026-12-07T14:50:54Z",
       "lastReviewed": {
         "text": "Content current as of: 03/24/2022",

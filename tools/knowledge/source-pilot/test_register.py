@@ -164,7 +164,8 @@ def check_entry(entry, evidence, titles, areas, problems):
     where = entry.get("id", "?")
     required = ("id", "file", "title", "publisher", "edition", "sha256", "origin", "url", "licence", "tier",
                 "flags", "format", "contentType", "charset", "audience", "audienceStated", "audienceEvidence",
-                "subjects", "rights", "retrieved", "lastReviewed", "recheckBy", "topics")
+                "subjects", "rights", "rightsPolicy", "scope", "thirdPartyChecked", "retrieved", "lastReviewed",
+                "recheckBy", "topics")
     for field in required:
         if field not in entry:
             problems.append(f"{where}: no {field}")
@@ -189,18 +190,24 @@ def check_entry(entry, evidence, titles, areas, problems):
     if not isinstance(rights, dict) or not str(rights.get("basis") or "").strip():
         problems.append(f"{where}: no rights.basis")
     else:
-        for field in ("attribution", "thirdParty", "scope", "policy"):
-            if field not in rights:
-                problems.append(f"{where}: no rights.{field}")
-        if rights.get("policy") not in evidence:
-            problems.append(f"{where}: rights.policy names no evidence page")
-        elif evidence[rights["policy"]]["publisher"] != entry["publisher"]:
-            problems.append(f"{where}: rights policy belongs to another publisher")
+        # The card builder (source-cards-1) reads rights as exactly {basis, attribution, thirdParty}.
+        if set(rights) != {"basis", "attribution", "thirdParty"}:
+            problems.append(f"{where}: rights must hold exactly basis, attribution and thirdParty")
+        if not str(rights.get("attribution") or "").strip():
+            problems.append(f"{where}: no rights.attribution")
         if not isinstance(rights.get("thirdParty"), list):
             problems.append(f"{where}: rights.thirdParty must be a list (empty when none)")
         for item in rights.get("thirdParty") or []:
-            if not (isinstance(item, dict) and item.get("element") and item.get("credit")):
-                problems.append(f"{where}: a third-party element needs element and credit")
+            located = [k for k in ("path", "text") if isinstance(item, dict) and str(item.get(k) or "").strip()]
+            if not (isinstance(item, dict) and item.get("kind") and len(located) == 1 and set(item) == {"kind", *located}):
+                problems.append(f"{where}: a third-party element is {{kind, path}} or {{kind, text}}")
+    if entry.get("rightsPolicy") not in evidence:
+        problems.append(f"{where}: rightsPolicy names no evidence page")
+    elif evidence[entry["rightsPolicy"]]["publisher"] != entry["publisher"]:
+        problems.append(f"{where}: rights policy belongs to another publisher")
+    for field in ("scope", "thirdPartyChecked"):
+        if not str(entry.get(field) or "").strip():
+            problems.append(f"{where}: no {field}")
     if entry["audience"] not in AUDIENCES:
         problems.append(f"{where}: audience must be one of {AUDIENCES}")
     proof = entry["audienceEvidence"]
@@ -350,6 +357,12 @@ class RulesRejectTest(unittest.TestCase):
             "unknown topic": planted(lambda e: e.update(topics=["Not a card"])),
             "wrong recheck date": planted(lambda e: e.update(recheckBy="2099-01-01")),
             "charset not the header's": planted(lambda e: e.update(charset="windows-1252")),
+            "third-party element without path or text": planted(
+                lambda e: e["rights"]["thirdParty"].append({"kind": "image"})),
+            "third-party element by page number": planted(
+                lambda e: e["rights"]["thirdParty"].append({"kind": "image", "pages": [2]})),
+            "extra key in rights": planted(lambda e: e["rights"].update(policy="cdc-agency-materials")),
+            "no third-party check recorded": planted(lambda e: e.update(thirdPartyChecked="")),
             "content type not the format's": planted(lambda e: e.update(contentType="application/pdf")),
             "clinician source on a medical topic": planted(
                 lambda e: e.update(audience="clinician", topics=["CPR for an adult"])),
