@@ -267,6 +267,13 @@ def check_entry(entry, evidence, titles, areas, problems):
     for topic in entry.get("partial", {}):
         if topic not in entry["topics"]:
             problems.append(f"{where}: partial topic {topic!r} is not in topics")
+    faq = entry.get("faq")
+    if faq is not None:
+        # lay-sources-2: publisher question items counted by code (html_tree rows), kept as test-question coverage.
+        if not (isinstance(faq, dict) and set(faq) == {"items", "onTopic", "method"} and isinstance(faq["items"], int)
+                and isinstance(faq["onTopic"], int) and 1 <= faq["items"] and 0 <= faq["onTopic"] <= faq["items"]
+                and str(faq["method"]).strip()):
+            problems.append(f"{where}: faq must be {{items >= 1, onTopic <= items, method}}")
 
 
 def load():
@@ -300,7 +307,8 @@ class RegisterTest(unittest.TestCase):
         self.assertIn("rights-unverified", by_id["ready-burns"]["flags"])
 
     def test_size_and_unique(self):
-        self.assertTrue(20 <= len(self.entries) <= 50, f"{len(self.entries)} sources; the pilot takes 20 to 50")
+        # lay-sources-1 took 20 to 50; lay-sources-2 adds up to 60 FAQ pages (110 in all).
+        self.assertTrue(20 <= len(self.entries) <= 110, f"{len(self.entries)} sources; the pilot takes 20 to 110")
         ids = [e["id"] for e in self.entries] + list(self.evidence)
         self.assertEqual(len(ids), len(set(ids)), "ids are unique")
         urls = [e["url"] for e in self.entries]
@@ -392,6 +400,7 @@ class RulesRejectTest(unittest.TestCase):
                 lambda e: e["rights"]["thirdParty"].append({"kind": "image", "pages": [2]})),
             "extra key in rights": planted(lambda e: e["rights"].update(policy="cdc-agency-materials")),
             "no third-party check recorded": planted(lambda e: e.update(thirdPartyChecked="")),
+            "faq on-topic above items": planted(lambda e: e.update(faq={"items": 3, "onTopic": 5, "method": "x"})),
             "unknown flag": planted(lambda e: e.update(flags=["looks-fine"])),
             "rights unverified but carded": planted(lambda e: e.update(flags=["rights-unverified"])),
             "content type not the format's": planted(lambda e: e.update(contentType="application/pdf")),
