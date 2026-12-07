@@ -1160,13 +1160,18 @@ MEDIA = {
     "canvas": "<canvas width=\"300\" height=\"200\"></canvas>",
     "image in the parent section": '<img src="/planted/diagram.png" alt="Diagram of the steps">',
 }
-DECORATIVE = '<img src="/planted/photo.jpg" alt="">'
+# Twins: the same page with an image the page marks as decorative (WCAG H67 / ARIA), which must pass Whole.
+DECORATIVE = {
+    'alt=""': '<img src="/planted/photo.jpg" alt="">',
+    "role=presentation": '<img src="/planted/photo.jpg" alt="Photo of a trail" role="presentation">',
+    'aria-hidden="true"': '<img src="/planted/photo.jpg" alt="Photo of a trail" aria-hidden="true">',
+}
 
 
 def plant_media(rng, lab, fixture, unit, variant):
     """Put an image or embedded media into the publisher's page, in the unit's own section or (last variant) in the
     parent section it inherits a row from; the page, register entry and html_tree rows stay consistent. The same
-    page with a decorative image (empty alt, no note) instead must pass Whole: the twin."""
+    page with a decorative image instead (alt="", role=presentation or aria-hidden="true") must pass Whole: the twin."""
     path = unit["path"]
     if variant == "image in the parent section":
         parents = {tuple(item["path"]) for item in unit["inherited"] if len(item["path"]) < len(path)}
@@ -1176,7 +1181,7 @@ def plant_media(rng, lab, fixture, unit, variant):
     else:
         section = path
     planted = after_heading(fixture.data, section[-1], MEDIA[variant])
-    twin = after_heading(fixture.data, section[-1], DECORATIVE)
+    twin = after_heading(fixture.data, section[-1], DECORATIVE[rng.choice(sorted(DECORATIVE))])
     if planted is None or twin is None:
         return None
     twin_doc = lab.page_context(fixture, twin)
@@ -1200,6 +1205,109 @@ def plant_media(rng, lab, fixture, unit, variant):
         doc.close()
         return None
     return rebuild(doc, path, []), doc, variant
+
+
+def before_next_heading(data, heading, snippet):
+    """(the page with `snippet` inserted just before the first heading after the one whose text is `heading`, or before
+    </main> when none follows; that heading's level), or None."""
+    text = data.decode("utf-8", "surrogateescape")
+    hits = [m for m in HEADING.finditer(text)
+            if " ".join(unescape(re.sub(r"<[^>]+>", "", m.group(2))).split()) == " ".join(heading.split())]
+    if len(hits) != 1:
+        return None
+    after = HEADING.search(text, hits[0].end())
+    at = after.start() if after else text.find("</main>", hits[0].end())
+    if at < 0:
+        return None
+    return (text[:at] + snippet + text[at:]).encode("utf-8", "surrogateescape"), int(hits[0].group(1))
+
+
+LINKS_ONLY = {
+    "list of links": '<ul><li><a href="/planted/a.html">Winter weather safety</a></li>'
+                     '<li><a href="https://www.example.gov/b.pdf">Cold stress fact sheet</a></li></ul>',
+    "links as paragraphs": '<p><a href="/planted/a.html">Fact sheet: winter weather</a></p>'
+                           '<p><a href="/planted/b.html">Fact sheet: cold stress</a></p>',
+    "one link": '<p><a href="https://www.example.gov/c">More about cold weather</a></p>',
+}
+LINKS_TITLE = "Learn more"
+
+
+def plant_links_only(rng, lab, fixture, unit, variant):
+    """A subsection of the unit's section that holds only link titles (page, register and html_tree rows
+    consistent). The twin, the same links with one sentence of guidance, must pass Stands alone."""
+    made = before_next_heading(fixture.data, unit["path"][-1], "")
+    if made is None or made[1] >= 6 or LINKS_TITLE.encode() in fixture.data:
+        return None
+    level = made[1] + 1
+    head = f"<h{level}>{LINKS_TITLE}</h{level}>{LINKS_ONLY[variant]}"
+    path = list(unit["path"]) + [LINKS_TITLE]
+    twin_doc = lab.page_context(fixture, before_next_heading(
+        fixture.data, unit["path"][-1], head + "<p>Wear layers and keep them dry.</p>")[0])
+    if twin_doc is None:
+        return None
+    try:
+        twin_unit = rebuild(twin_doc, path, [])
+        if twin_unit is None:
+            return None
+        if "Stands alone" in sc.check_unit(twin_unit, twin_doc):
+            lab.twin_failures.append({"class": "links only", "unit": unit["id"], "doc": fixture.phone,
+                                      "variant": variant})
+            return None
+    finally:
+        twin_doc.close()
+    doc = lab.page_context(fixture, before_next_heading(fixture.data, unit["path"][-1], head)[0])
+    if doc is None:
+        return None
+    planted = rebuild(doc, path, [])
+    if planted is None:
+        doc.close()
+        return None
+    return planted, doc, variant
+
+
+FOOTNOTE_MARKS = {"superscript number": "<sup>7</sup>", "in-page note link": '<a href="#fn7">7</a>',
+                  "linked superscript": '<sup><a href="#note2">2</a></sup>', "superscript symbol": "<sup>*</sup>"}
+
+
+def plant_footnote_mark(rng, lab, fixture, unit, variant):
+    """A footnote mark after a word of the unit's own text, with no footnote in the card. The twin, the same word
+    followed by a superscript that is not a mark ("TM"), must pass Stands alone."""
+    words = sorted({w for item in unit["rows"] for w in re.findall(r"\b[A-Za-z]{5,}\b", item["text"])
+                    if fixture.data.count(w.encode("ascii")) == 1})
+    if not words:
+        return None
+    word = rng.choice(words).encode("ascii")
+    twin_doc = lab.page_context(fixture, fixture.data.replace(word, word + b"<sup>TM</sup>", 1))
+    if twin_doc is None:
+        return None
+    try:
+        twin_unit = rebuild(twin_doc, unit["path"], [])
+        if twin_unit is None:
+            return None
+        if "Stands alone" in sc.check_unit(twin_unit, twin_doc):
+            lab.twin_failures.append({"class": "footnote mark", "unit": unit["id"], "doc": fixture.phone,
+                                      "variant": variant})
+            return None
+    finally:
+        twin_doc.close()
+    doc = lab.page_context(fixture, fixture.data.replace(word, word + FOOTNOTE_MARKS[variant].encode("ascii"), 1))
+    if doc is None:
+        return None
+    planted = rebuild(doc, unit["path"], [])
+    if planted is None or not any(ch in "\u2070\u00b9\u00b2\u00b3\u2074\u2075\u2076\u2077\u2078\u2079*"
+                                  for item in planted["rows"] for ch in item["text"]):
+        doc.close()
+        return None
+    return planted, doc, variant
+
+
+def plant_bare_title(rng, lab, fixture, unit):
+    """The card titled with its last heading alone ("Don't:"), not its whole heading path."""
+    if len(unit["path"]) < 2:
+        return None
+    unit = copy.deepcopy(unit)
+    unit["title"] = unit["path"][-1]
+    return unit, lab.clean(fixture), "last heading only"
 
 
 def plant_html_opening(rng, lab, fixture, unit, variant):
@@ -1272,6 +1380,9 @@ HTML_CLASSES = [
     ("HTML: not-carded scope", ("Current", "Rights"), plant_scope, SCOPES),
     ("HTML: skipped image or media", "Whole", plant_media, list(MEDIA)),
     ("HTML: unresolved opening reference", "Stands alone", plant_html_opening, OPENINGS),
+    ("HTML: links-only section", "Stands alone", plant_links_only, list(LINKS_ONLY)),
+    ("HTML: footnote mark without its footnote", "Stands alone", plant_footnote_mark, list(FOOTNOTE_MARKS)),
+    ("HTML: title without its heading path", "Verbatim", plant_bare_title, None),
 ]
 
 

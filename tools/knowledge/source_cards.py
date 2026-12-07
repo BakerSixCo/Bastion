@@ -14,19 +14,24 @@ Seven gates, all code, all fail closed. A unit becomes a card only when every ga
 with its reason:
 
     Verbatim      every row equals the tree export (PDF) or html_tree's rows for the snapshot (HTML); the source
-                  file's SHA-256 equals the register's
+                  file's SHA-256 equals the register's; the title is the whole heading path; the document,
+                  publisher, edition and the phone's fields (subjects, audienceStated, retrieved, lastReviewed,
+                  recheckBy) are the register's
     Parse check   PDF: the text, reading order and table cells agree with PDFium's text layer (see below). HTML:
                   html_tree's two-parser check passes for that exact SHA-256, in its report and when run again here,
                   and gives the same rows. A document that fails is listed for page-only display and gives no cards
     Whole         no row of the section missing, extra or out of order; tables and lists complete; the inherited
                   context and footnotes present. HTML: no image or embedded media that html_tree skipped in the
-                  section or in a section the unit inherits rows from (the card cannot show it)
+                  section or in a section the unit inherits rows from (the card cannot show it); an image the page
+                  marks as decorative (alt="", role presentation or none, aria-hidden) is counted, not failed
     Stands alone  no cross-reference whose target is outside the unit, and the first row does not open with a
                   reference whose antecedent is not in the card ("These symptoms...", "It is red...", "As
-                  described..."); patterns and the documented exceptions are data: source-card-patterns.json
+                  described..."); patterns and the documented exceptions are data: source-card-patterns.json.
+                  HTML: not only link titles (html_tree's link notes); every footnote mark html_tree noted has its
+                  footnote among the inherited rows
     Current       PDF: overlap label current or only-source. HTML (no overlap map): the register's recheckBy is later
                   than the build date. Both: no OCR row; no register flag (the allow-list is empty); the register
-                  scope does not say the entry is not carded; no subject marked outdated
+                  scope is the default scope (any other scope is not carded); no subject marked outdated
     Audience      a medical unit only from a lay source; nothing from clinician sources; others carry their audience
                   label. Medical per unit: in a document with a medical subject area (the MEDICAL set of
                   tools/kit/test_kit.py), a unit is medical when its heading path, rows or inherited rows match a
@@ -191,6 +196,7 @@ class Patterns:
         self.footnote_start = compiled(data["footnoteStart"])
         self.footnote_marker = compiled(data["footnoteMarker"])
         self.not_carded = [(item["id"], compiled(item)) for item in data["notCardedScope"]]
+        self.default_scope = data["defaultScope"]["text"]
         self.openings = [(item["id"], compiled(item), item["resolve"]) for item in data["openingReferences"]]
         unknown = {resolve for _, _, resolve in self.openings} - OPENING_RESOLVERS.keys()
         if unknown:
@@ -220,7 +226,12 @@ class Patterns:
         if not isinstance(scope, str) or not scope.strip():
             return "the register scope is missing or empty, so what may be carded is unknown"
         hits = [name for name, regex in self.not_carded if regex.search(scope)]
-        return f"the register scope says the entry is not carded ({', '.join(hits)})" if hits else None
+        if hits:
+            return f"the register scope says the entry is not carded ({', '.join(hits)})"
+        if scope != self.default_scope:
+            return (f"the register scope is not the default scope, so the part it limits cards to is not checked by "
+                    f"code: not carded ({short(scope, 70)!r})")
+        return None
 
     def marker(self, row):
         """None if the row is not a footnote; otherwise its mark ('' when the mark cannot be read)."""
@@ -256,6 +267,14 @@ class Page:
         return y > self.top - TOP_BAND * height or y < self.bottom + BOTTOM_BAND * height
 
 
+def pdfium_char(code):
+    """One PDFium character code as text. PDFium reports a hyphen it found at a line end (a soft hyphen in the
+    content stream) as code 2; it is shown as "-", which text_key then treats like any line-end hyphen."""
+    if code == 2:
+        return "-"
+    return chr(code) if 0 < code < 0x110000 else ""
+
+
 class PdfText:
     """PDFium's text layer of one PDF, a few pages in memory at a time."""
 
@@ -285,8 +304,7 @@ class PdfText:
             for i in range(text.count_chars()):
                 if self._raw.FPDFText_IsGenerated(text.raw, i):
                     continue
-                code = self._raw.FPDFText_GetUnicode(text.raw, i)
-                char = chr(code) if 0 < code < 0x110000 else ""
+                char = pdfium_char(self._raw.FPDFText_GetUnicode(text.raw, i))
                 if not char or char.isspace():
                     continue
                 left, bottom, right, top = text.get_charbox(i)
@@ -462,17 +480,43 @@ class HtmlSource:
         return value
 
 
-def media_notes(doc, path):
-    """html_tree's notes for images, video, audio, iframes, objects, embeds or canvases it skipped in the section at
-    this heading path (a fresh run on the snapshot). Raises when html_tree cannot say."""
+def section_notes(doc, path, kind=None):
+    """html_tree's notes for the section at this heading path (a fresh run on the snapshot), only those whose
+    "note" is `kind` when given. Raises when html_tree cannot say."""
     source = doc.html
     if source is None or source.tree is None:
         raise ValueError(f"html_tree is not available: {source.error if source else 'no HTML context'}")
     result, _ = source.fresh(doc.entry)
     if result.get("status") != "passed":
         raise ValueError(f"html_tree did not pass the snapshot: {result.get('reason')}")
-    return [note for note in result.get("notes") or [] if note.get("path") == list(path) and MEDIA_NOTE.match(
-        str(note.get("note") or ""))]
+    return [note for note in result.get("notes") or [] if note.get("path") == list(path)
+            and (kind is None or note.get("note") == kind)]
+
+
+def media_notes(doc, path):
+    """html_tree's notes for images, video, audio, iframes, objects, embeds or canvases it skipped in the section at
+    this heading path. Raises when html_tree cannot say."""
+    return [note for note in section_notes(doc, path) if MEDIA_NOTE.match(str(note.get("note") or ""))]
+
+
+def decorative(note):
+    """An image html_tree says the page marks as decorative (alt="", role presentation/none, aria-hidden)."""
+    return note.get("note") == "image skipped" and bool(note.get("decorative"))
+
+
+def unit_paths(unit):
+    """The unit's own heading path, then each inherited row's, once each."""
+    paths = [tuple(unit.get("path") or [])] + [tuple(item.get("path") or []) for item in unit.get("inherited") or []]
+    return list(dict.fromkeys(paths))
+
+
+def decorative_images(unit, doc):
+    """How many images in the unit's sections the page marks as decorative (recorded on the card; they do not fail
+    Whole). None when html_tree cannot say."""
+    try:
+        return sum(decorative(note) for path in unit_paths(unit) for note in media_notes(doc, path))
+    except Exception:
+        return None
 
 
 class Doc:
@@ -650,8 +694,9 @@ def build_unit(doc, positions):
     unit = {
         "id": hashlib.sha256(pack.json_bytes({"doc": doc.name, "sha256": doc.sha256, "rows": ids})).hexdigest()[:24],
         "doc": doc.name, "sha256": doc.sha256, "format": doc.format, "url": entry.get("url"),
-        "title": entry.get("title"), "publisher": entry.get("publisher"), "edition": rows[0]["edition"],
-        "audience": entry.get("audience"), "rights": entry.get("rights"),
+        "title": card_title(rows[0]["path"]), "document": entry.get("title"), "publisher": entry.get("publisher"),
+        "edition": rows[0]["edition"], "audience": entry.get("audience"), "rights": entry.get("rights"),
+        **phone_fields(entry),
         "path": list(rows[0]["path"]), "pages": pages, "printed": printed,
         "boxes": [box for row in rows for box in row["boxes"]],
         "words": words(rows) + words(inherited),
@@ -662,7 +707,37 @@ def build_unit(doc, positions):
         "asks": [],
     }
     unit["medical"], unit["medical_terms"] = medical_unit(unit, doc)
+    if doc.format == "html":
+        unit["decorativeImages"] = decorative_images(unit, doc)
     return unit
+
+
+def card_title(path):
+    """The card's title is its whole heading path, so a bare lead-in heading ("Don't:", "Steps", "What to do") is
+    never shown without the sections it belongs to."""
+    return " > ".join(" ".join(str(title).split()) for title in path or [])
+
+
+def iso_date(value):
+    """The ISO date at the start of a register date or timestamp ("2026-12-07T14:48:22Z" -> "2026-12-07"), or None."""
+    try:
+        return datetime.date.fromisoformat(str(value)[:10]).isoformat() if value else None
+    except ValueError:
+        return None
+
+
+def phone_fields(entry):
+    """The register facts the phone's source list shows (android ai/SourceCards.kt): subject areas in register order,
+    the audience as the publisher states it, and the retrieved, last-reviewed and recheck dates."""
+    reviewed = entry.get("lastReviewed")
+    return {
+        "subjects": list(dict.fromkeys(subject["area"] for subject in entry.get("subjects") or []
+                                       if isinstance(subject, dict) and isinstance(subject.get("area"), str))),
+        "audienceStated": entry.get("audienceStated"),
+        "retrieved": iso_date(entry.get("retrieved")),
+        "lastReviewed": iso_date(reviewed.get("date")) if isinstance(reviewed, dict) else None,
+        "recheckBy": iso_date(entry.get("recheckBy")),
+    }
 
 
 def readable_path(path):
@@ -726,11 +801,16 @@ def gate_verbatim(unit, doc):
         problems.append("the card has no rows")
     first = doc.row((unit.get("rows") or [{}])[0].get("id"))
     # The edition string is the one pack.checked_sections derived from the register for each row.
-    for field, expected in (("title", entry.get("title")), ("publisher", entry.get("publisher")),
+    for field, expected in (("document", entry.get("title")), ("publisher", entry.get("publisher")),
                             ("edition", first["edition"] if first else None), ("url", entry.get("url")),
-                            ("format", doc.format)):
+                            ("format", doc.format), *phone_fields(entry).items()):
         if unit.get(field) != expected:
             problems.append(f"{field} differs from the register")
+    if unit.get("title") != card_title(first["path"] if first else unit.get("path")):
+        problems.append("title is not the section's whole heading path")
+    if doc.format == "html" and iso_date(entry.get("retrieved")) is None:
+        # recheckBy is Current's (recheck_problem); without a retrieved date the phone cannot show the card
+        problems.append("the register's retrieved is not a date, so the phone cannot show when the page was saved")
     for where, k, item in shown_items(unit):
         source = doc.row(item.get("id"))
         if source is None:
@@ -852,21 +932,85 @@ def gate_whole(unit, doc):
 
 def media_problems(unit, doc):
     """A section whose own rows or inherited rows sit beside a graphic or media html_tree skipped: the card cannot
-    show it, and the text may only make sense with it. Fails closed when html_tree cannot say."""
-    paths = [tuple(unit.get("path") or [])]
-    paths += [tuple(item.get("path") or []) for item in unit.get("inherited") or []]
+    show it, and the text may only make sense with it. Images the page marks as decorative (WCAG: alt="", role
+    presentation or none, aria-hidden) are counted on the card instead. Fails closed when html_tree cannot say."""
+    paths = unit_paths(unit)
     problems = []
-    for path in dict.fromkeys(paths):
+    count = 0
+    for path in paths:
         try:
             notes = media_notes(doc, path)
         except Exception as error:
             return [f"cannot tell whether the section relies on a graphic or media: {error}"]
         for note in notes:
+            if decorative(note):
+                count += 1
+                continue
             what = note["note"].replace(" skipped", "")
             label = note.get("alt") or note.get("title") or note.get("label") or note.get("host")
             where = "this section" if path == paths[0] else f"inherited section {' > '.join(path)!r}"
             problems.append(f"the section relies on a graphic or media the card cannot show ({what} in {where}"
                             + (f": {short(label, 60)!r})" if label else ")"))
+    if unit.get("decorativeImages") != count:
+        problems.append(f"the card's decorative image count ({unit.get('decorativeImages')!r}) differs from "
+                        f"html_tree's notes ({count})")
+    return problems
+
+
+def shown_key(text):
+    """Text compared with html_tree's link notes: compatibility forms folded (a superscript mark is its digit), every
+    run of white space one space."""
+    return " ".join(unicodedata.normalize("NFKC", text).split())
+
+
+def row_words(row):
+    """What a row says, without list markers (a numbered list's "1." is not words): list item texts, or the text."""
+    items = row.get("items")
+    if row.get("kind") == "list" and isinstance(items, list) and items:
+        return "\n".join(str(item[2]) for item in items if isinstance(item, list) and len(item) == 3)
+    return row_text(row)
+
+
+def links_only_problems(unit, doc):
+    """HTML: a section whose own rows hold nothing but the titles of links html_tree noted in it ("More information",
+    "Resources") is not guidance. Fails closed when html_tree cannot say."""
+    try:
+        links = sorted({shown_key(note.get("text") or "") for note in section_notes(doc, unit.get("path") or [], "link")}
+                       - {""}, key=len, reverse=True)
+    except Exception as error:
+        return [f"cannot tell whether the section is only links: {error}"]
+    if not links:
+        return []
+    rest = []
+    for item in unit.get("rows") or []:
+        source = doc.row(item.get("id"))
+        text = shown_key(row_words(source) if source is not None else row_text(item))
+        for link in links:
+            text = text.replace(link, " ")
+        rest.append(text)
+    if not any(ch.isalnum() for text in rest for ch in text):
+        return [f"the section holds only the titles of {len(links)} link(s), not guidance"]
+    return []
+
+
+def footnote_mark_problems(unit, doc):
+    """HTML: every footnote mark html_tree noted in the unit's sections (a <sup> or in-page link whose text is a mark)
+    needs its footnote among the card's inherited rows, with the same mark. Fails closed when html_tree cannot say."""
+    problems = []
+    carried = {unicodedata.normalize("NFKC", mark) for item in unit.get("inherited") or []
+               if (mark := doc.patterns.marker(doc.row(item.get("id")) or item)) is not None}
+    for path in unit_paths(unit):
+        try:
+            notes = section_notes(doc, path, "footnote mark")
+        except Exception as error:
+            return [f"cannot tell whether the section has footnote marks: {error}"]
+        for note in notes:
+            mark = str(note.get("mark") or "")
+            wanted = [part for part in re.split(r"[\[\],–-]", mark) if part] or [mark]
+            if not mark or any(part not in carried for part in wanted):
+                problems.append(f"footnote mark {mark!r} in "
+                                + ("this section" if path == unit_paths(unit)[0] else repr(" > ".join(path)))
+                                + " has no footnote text in the card")
     return problems
 
 
@@ -951,7 +1095,10 @@ def gate_stands_alone(unit, doc):
                     message = f"{where} {k}: cross-reference {short(match.group(0), 40)!r} ({name}) points outside the unit"
                     if message not in problems:
                         problems.append(message)
-    return problems + opening_problems(unit, doc)
+    problems += opening_problems(unit, doc)
+    if doc.format == "html":
+        problems += links_only_problems(unit, doc) + footnote_mark_problems(unit, doc)
+    return problems
 
 
 # A list mark or item number before the first sentence; the first sentence (to . ! ? or : before a space, a line end).

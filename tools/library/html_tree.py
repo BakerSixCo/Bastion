@@ -625,11 +625,87 @@ def collapsed(value):
 
 
 def image_note(attrs):
+    """Every <img> in the content is noted. One the page marks as decorative (WCAG H67 / ARIA: alt="", a first role
+    token of presentation or none, or aria-hidden="true") says why in "decorative"; any other image has none."""
     alt = attrs.get("alt")
-    if alt is None:
-        return {"note": "image skipped", "alt": None}
-    alt = collapsed(alt)
-    return {"note": "image skipped", "alt": alt} if alt else None
+    note = {"note": "image skipped", "alt": None if alt is None else collapsed(alt)}
+    roles = CLASS_SPLIT.split((attrs.get("role") or "").strip(WS).lower())
+    if alt is not None and not note["alt"]:
+        note["decorative"] = 'alt=""'
+    elif roles[0] in ("presentation", "none"):
+        note["decorative"] = f"role={roles[0]}"
+    elif (attrs.get("aria-hidden") or "").strip(WS).lower() == "true":
+        note["decorative"] = 'aria-hidden="true"'
+    return note
+
+
+# A footnote mark: a <sup>, or an in-page link (href="#..."), whose whole text (white space removed) is a mark: numbers
+# ("12", "3,4", "5-7", "[2]") or, in a <sup>, footnote symbols. Its digits are shown as superscript digits, so the mark
+# stays apart from the word ("symptoms:¹²", never "symptoms:12"), and it is noted with the id the link names.
+FOOTNOTE_NUMBERS = re.compile(r"\[?[0-9]{1,3}(?:[,–-][0-9]{1,3})*\]?\Z")
+FOOTNOTE_SYMBOLS = re.compile(r"[*†‡§¶]{1,3}\Z")
+SUPERSCRIPT = str.maketrans("0123456789", "⁰¹²³⁴⁵⁶⁷⁸⁹")
+
+
+def mark_kind(tag, attrs):
+    """"sup" or "anchor" for an element that may hold a footnote mark, else None."""
+    if tag == "sup":
+        return "sup"
+    if tag == "a" and (attrs.get("href") or "").strip(WS).startswith("#"):
+        return "anchor"
+    return None
+
+
+NOTED = object()    # put in the open collectors when a mark inside them is noted: a mark is noted once
+
+
+def footnote_mark(kind, attrs, pieces):
+    """(note, superscript) for the text an element showed (its pieces), or (None, False) when it is not a mark."""
+    if any(piece is NOTED for piece in pieces):
+        return None, False
+    mark =re.sub(r"[ \t\n\r\f]+", "", "".join(pieces))
+    numbers = FOOTNOTE_NUMBERS.match(mark)
+    if not (numbers or (kind == "sup" and FOOTNOTE_SYMBOLS.match(mark))):
+        return None, False
+    target = (attrs.get("href") or "").strip(WS)[1:] if kind == "anchor" else ""
+    return {"note": "footnote mark", "mark": mark, "target": target or None}, bool(numbers) and "[" not in mark
+
+
+def link_note(pieces):
+    """A link in the content: its text as shown, so a section made only of link titles can be told apart."""
+    text = plain("".join(piece for piece in pieces if piece is not NOTED))
+    return {"note": "link", "text": text} if text else None
+
+
+def inline_open(walk, tag, attrs, buffer):
+    """Start collecting the text of a link (href) and of a possible footnote mark. buffer: the walk's current line."""
+    opened = []
+    if tag == "a" and attrs.get("href") is not None:
+        opened.append(("link", []))
+    kind = mark_kind(tag, attrs)
+    if kind:
+        opened.append((kind, [], buffer, len(buffer)))
+    walk.collect.extend(item[1] for item in opened)
+    return opened
+
+
+def inline_close(walk, opened, attrs, buffer):
+    """At the element's end (innermost first): note the link or the footnote mark, and show a numeric mark's digits
+    as superscript digits in the line, while that line is still the one the mark was written to."""
+    for item in reversed(opened):
+        walk.collect = [pieces for pieces in walk.collect if pieces is not item[1]]
+        if item[0] == "link":
+            note = link_note(item[1])
+        else:
+            note, superscript = footnote_mark(item[0], attrs, item[1])
+            if superscript and buffer is item[2] and len(buffer) >= item[3]:
+                buffer[item[3]:] = [piece.translate(SUPERSCRIPT) if isinstance(piece, str) else piece
+                                    for piece in buffer[item[3]:]]
+            if note:
+                for pieces in walk.collect:
+                    pieces.append(NOTED)
+        if note:
+            walk.blocks.append(("note", note))
 
 
 def media_note(tag, attrs, inner_source=""):
@@ -741,6 +817,7 @@ class TreeWalk:
         self.targets = frozenset()
         self.regions, self.ancestors = set(), set()
         self.piece = Gathered()    # text outside the content regions
+        self.collect = []          # open links and footnote marks: the text each has shown so far
 
     def page(self, root):
         hits = [0] * len(self.rule.main)
@@ -828,6 +905,8 @@ class TreeWalk:
         return any(piece is not BREAK and piece.strip(WS) for piece in self.run)
 
     def text(self, value):
+        for pieces in self.collect:
+            pieces.append(value)
         if self.pending and value.strip(WS):
             for info in self.pending:            # kept text after a drop, in the same line: the drop is a cut
                 info["inline"] = True
@@ -909,12 +988,20 @@ class TreeWalk:
             return
         holder = [None]
         self.open.append(holder)
+        opened = self.inline_open(tag, attrs)
         try:
             self.visit(element, tag, attrs)
         finally:
             self.open.pop()
+        self.inline_close(opened, attrs)
         if holder[0] is not None:                # the end of a container that holds a section heading
             self.blocks.append(("end", holder[0]))
+
+    def inline_open(self, tag, attrs):
+        return inline_open(self, tag, attrs, self.raw if self.raw is not None else self.run)
+
+    def inline_close(self, opened, attrs):
+        inline_close(self, opened, attrs, self.raw if self.raw is not None else self.run)
 
     def visit(self, element, tag, attrs):
         if tag == "img":
@@ -1287,6 +1374,7 @@ class Frame:
     inline: bool = False           # a left-out region that starts after kept text in the same line
     anchor: tuple | None = None    # a link: (its id and name, the text and tag counts when it opened)
     mute: bool = False             # a textless element inside a left-out region: media inside it are not noted
+    opened: tuple | None = None    # a kept link or possible footnote mark: (what inline_open returned, attributes)
 
 
 @dataclass
@@ -1357,6 +1445,7 @@ class StreamWalk(HTMLParser):
         self.seen = [0, 0]                   # text and start tags seen so far
         self.anchor_before = None
         self.mute = 0                        # open textless elements inside left-out regions
+        self.collect = []                    # open links and footnote marks: the text each has shown so far
 
     def media_note(self, frame, tag, attributes):
         note = media_note(tag, attributes)
@@ -1506,6 +1595,8 @@ class StreamWalk(HTMLParser):
             if self.drop is not None and not self.drop_textless:
                 self.drop.add(data)
             return
+        for pieces in self.collect:
+            pieces.append(data)
         if self.pending and data.strip(WS):
             for info in self.pending:           # kept text after a drop, in the same line: the drop is a cut
                 info["inline"] = True
@@ -1629,6 +1720,9 @@ class StreamWalk(HTMLParser):
 
     # roles ------------------------------------------------------------------------------------------------
     def start(self, frame, tag, attrs):
+        opened = inline_open(self, tag, attrs, self.pre if self.pre is not None else self.out)
+        if opened:
+            frame.opened = (opened, attrs)
         if tag == "img":
             note = image_note(attrs)
             if note:
@@ -1841,6 +1935,8 @@ class StreamWalk(HTMLParser):
                 self.emit(text)
         elif role == "block":
             self.flush()
+        if frame.opened:
+            inline_close(self, *frame.opened, self.pre if self.pre is not None else self.out)
         if frame.token is not None:              # the end of a container that holds a section heading
             self.blocks.append(("end", frame.token))
         if frame.textless:

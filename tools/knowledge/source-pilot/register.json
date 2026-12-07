@@ -1266,21 +1266,86 @@
         "attribution": "Credit \"Courtesy of MedlinePlus from the National Library of Medicine\" or \"Source: MedlinePlus, National Library of Medicine\" (policy).",
         "thirdParty": [
           {
-            "kind": "image",
-            "path": "Topic Image beside the summary (no credit printed; MedlinePlus says images may be copyright protected)"
-          },
-          {
-            "kind": "text",
-            "path": "MEDICAL ENCYCLOPEDIA box and every /ency/ link (A.D.A.M., Inc.; MedlinePlus lists A.D.A.M. content as copyrighted)"
+            "kind": "link",
+            "path": [
+              "CPR",
+              "Start Here"
+            ]
           },
           {
             "kind": "link",
-            "path": "linked articles, videos and handouts outside the summary (their own publishers)"
+            "path": [
+              "CPR",
+              "Specifics"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "CPR",
+              "Images"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "CPR",
+              "Videos and Tutorials"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "CPR",
+              "Statistics and Research"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "CPR",
+              "Clinical Trials"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "CPR",
+              "Journal Articles References and abstracts from MEDLINE/PubMed (National Library of Medicine)"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "CPR",
+              "Find an Expert"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "CPR",
+              "Children"
+            ]
+          },
+          {
+            "kind": "image",
+            "path": [
+              "CPR",
+              "Topic Image"
+            ]
+          },
+          {
+            "kind": "text",
+            "path": [
+              "CPR",
+              "MEDICAL ENCYCLOPEDIA"
+            ]
           }
         ]
       },
       "rightsPolicy": "medlineplus-using-content",
-      "scope": "The health-topic summary only (the page's summary section, div#topic-summary). Everything else on the page links to other publishers' content.",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
       "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
       "retrieved": "2026-12-07T14:52:46Z",
       "lastReviewed": {
@@ -1330,21 +1395,37 @@
         "attribution": "Credit \"Courtesy of MedlinePlus from the National Library of Medicine\" or \"Source: MedlinePlus, National Library of Medicine\" (policy).",
         "thirdParty": [
           {
-            "kind": "image",
-            "path": "Topic Image beside the summary (no credit printed; MedlinePlus says images may be copyright protected)"
-          },
-          {
-            "kind": "text",
-            "path": "MEDICAL ENCYCLOPEDIA box and every /ency/ link (A.D.A.M., Inc.; MedlinePlus lists A.D.A.M. content as copyrighted)"
+            "kind": "link",
+            "path": [
+              "Anaphylaxis",
+              "Learn More"
+            ]
           },
           {
             "kind": "link",
-            "path": "linked articles, videos and handouts outside the summary (their own publishers)"
+            "path": [
+              "Anaphylaxis",
+              "Clinical Trials"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Anaphylaxis",
+              "Journal Articles References and abstracts from MEDLINE/PubMed (National Library of Medicine)"
+            ]
+          },
+          {
+            "kind": "image",
+            "path": [
+              "Anaphylaxis",
+              "Topic Image"
+            ]
           }
         ]
       },
       "rightsPolicy": "medlineplus-using-content",
-      "scope": "The health-topic summary only (the page's summary section, div#topic-summary). Everything else on the page links to other publishers' content.",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
       "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
       "retrieved": "2026-12-07T14:52:37Z",
       "lastReviewed": {
@@ -1394,21 +1475,86 @@
         "attribution": "Credit \"Courtesy of MedlinePlus from the National Library of Medicine\" or \"Source: MedlinePlus, National Library of Medicine\" (policy).",
         "thirdParty": [
           {
-            "kind": "image",
-            "path": "Topic Image beside the summary (no credit printed; MedlinePlus says images may be copyright protected)"
-          },
-          {
-            "kind": "text",
-            "path": "MEDICAL ENCYCLOPEDIA box and every /ency/ link (A.D.A.M., Inc.; MedlinePlus lists A.D.A.M. content as copyrighted)"
+            "kind": "link",
+            "path": [
+              "Head Injuries",
+              "Start Here"
+            ]
           },
           {
             "kind": "link",
-            "path": "linked articles, videos and handouts outside the summary (their own publishers)"
+            "path": [
+              "Head Injuries",
+              "Diagnosis and Tests"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Head Injuries",
+              "Treatments and Therapies"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Head Injuries",
+              "Specifics"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Head Injuries",
+              "Clinical Trials"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Head Injuries",
+              "Journal Articles References and abstracts from MEDLINE/PubMed (National Library of Medicine)"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Head Injuries",
+              "Find an Expert"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Head Injuries",
+              "Children"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Head Injuries",
+              "Patient Handouts"
+            ]
+          },
+          {
+            "kind": "image",
+            "path": [
+              "Head Injuries",
+              "Topic Image"
+            ]
+          },
+          {
+            "kind": "text",
+            "path": [
+              "Head Injuries",
+              "MEDICAL ENCYCLOPEDIA"
+            ]
           }
         ]
       },
       "rightsPolicy": "medlineplus-using-content",
-      "scope": "The health-topic summary only (the page's summary section, div#topic-summary). Everything else on the page links to other publishers' content.",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
       "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
       "retrieved": "2026-12-07T14:52:56Z",
       "lastReviewed": {
@@ -1459,21 +1605,86 @@
         "attribution": "Credit \"Courtesy of MedlinePlus from the National Library of Medicine\" or \"Source: MedlinePlus, National Library of Medicine\" (policy).",
         "thirdParty": [
           {
-            "kind": "image",
-            "path": "Topic Image beside the summary (no credit printed; MedlinePlus says images may be copyright protected)"
-          },
-          {
-            "kind": "text",
-            "path": "MEDICAL ENCYCLOPEDIA box and every /ency/ link (A.D.A.M., Inc.; MedlinePlus lists A.D.A.M. content as copyrighted)"
+            "kind": "link",
+            "path": [
+              "Dehydration",
+              "Start Here"
+            ]
           },
           {
             "kind": "link",
-            "path": "linked articles, videos and handouts outside the summary (their own publishers)"
+            "path": [
+              "Dehydration",
+              "Diagnosis and Tests"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Dehydration",
+              "Treatments and Therapies"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Dehydration",
+              "Clinical Trials"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Dehydration",
+              "Journal Articles References and abstracts from MEDLINE/PubMed (National Library of Medicine)"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Dehydration",
+              "Find an Expert"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Dehydration",
+              "Children"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Dehydration",
+              "Patient Handouts"
+            ]
+          },
+          {
+            "kind": "image",
+            "path": [
+              "Dehydration",
+              "Topic Image"
+            ]
+          },
+          {
+            "kind": "text",
+            "path": [
+              "Dehydration",
+              "MEDICAL ENCYCLOPEDIA"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Dehydration",
+              "NIH MedlinePlus Magazine"
+            ]
           }
         ]
       },
       "rightsPolicy": "medlineplus-using-content",
-      "scope": "The health-topic summary only (the page's summary section, div#topic-summary). Everything else on the page links to other publishers' content.",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
       "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
       "retrieved": "2026-12-07T14:52:48Z",
       "lastReviewed": {
@@ -1527,21 +1738,128 @@
         "attribution": "Credit \"Courtesy of MedlinePlus from the National Library of Medicine\" or \"Source: MedlinePlus, National Library of Medicine\" (policy).",
         "thirdParty": [
           {
-            "kind": "image",
-            "path": "Topic Image beside the summary (no credit printed; MedlinePlus says images may be copyright protected)"
-          },
-          {
-            "kind": "text",
-            "path": "MEDICAL ENCYCLOPEDIA box and every /ency/ link (A.D.A.M., Inc.; MedlinePlus lists A.D.A.M. content as copyrighted)"
+            "kind": "link",
+            "path": [
+              "Diarrhea",
+              "Start Here"
+            ]
           },
           {
             "kind": "link",
-            "path": "linked articles, videos and handouts outside the summary (their own publishers)"
+            "path": [
+              "Diarrhea",
+              "Diagnosis and Tests"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Diarrhea",
+              "Prevention and Risk Factors"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Diarrhea",
+              "Treatments and Therapies"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Diarrhea",
+              "Related Issues"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Diarrhea",
+              "Specifics"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Diarrhea",
+              "Genetics"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Diarrhea",
+              "Health Check Tools"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Diarrhea",
+              "Test Your Knowledge"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Diarrhea",
+              "Clinical Trials"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Diarrhea",
+              "Journal Articles References and abstracts from MEDLINE/PubMed (National Library of Medicine)"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Diarrhea",
+              "Find an Expert"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Diarrhea",
+              "Children"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Diarrhea",
+              "Older Adults"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Diarrhea",
+              "Patient Handouts"
+            ]
+          },
+          {
+            "kind": "image",
+            "path": [
+              "Diarrhea",
+              "Topic Image"
+            ]
+          },
+          {
+            "kind": "text",
+            "path": [
+              "Diarrhea",
+              "MEDICAL ENCYCLOPEDIA"
+            ]
           }
         ]
       },
       "rightsPolicy": "medlineplus-using-content",
-      "scope": "The health-topic summary only (the page's summary section, div#topic-summary). Everything else on the page links to other publishers' content.",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
       "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
       "retrieved": "2026-12-07T14:52:49Z",
       "lastReviewed": {
@@ -1592,21 +1910,93 @@
         "attribution": "Credit \"Courtesy of MedlinePlus from the National Library of Medicine\" or \"Source: MedlinePlus, National Library of Medicine\" (policy).",
         "thirdParty": [
           {
-            "kind": "image",
-            "path": "Topic Image beside the summary (no credit printed; MedlinePlus says images may be copyright protected)"
-          },
-          {
-            "kind": "text",
-            "path": "MEDICAL ENCYCLOPEDIA box and every /ency/ link (A.D.A.M., Inc.; MedlinePlus lists A.D.A.M. content as copyrighted)"
+            "kind": "link",
+            "path": [
+              "Shock",
+              "Diagnosis and Tests"
+            ]
           },
           {
             "kind": "link",
-            "path": "linked articles, videos and handouts outside the summary (their own publishers)"
+            "path": [
+              "Shock",
+              "Treatments and Therapies"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Shock",
+              "Related Issues"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Shock",
+              "Specifics"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Shock",
+              "Clinical Trials"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Shock",
+              "Journal Articles References and abstracts from MEDLINE/PubMed (National Library of Medicine)"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Shock",
+              "Find an Expert"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Shock",
+              "Children"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Shock",
+              "Teenagers"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Shock",
+              "Patient Handouts"
+            ]
+          },
+          {
+            "kind": "image",
+            "path": [
+              "Shock",
+              "Topic Image"
+            ]
+          },
+          {
+            "kind": "text",
+            "path": [
+              "Shock",
+              "MEDICAL ENCYCLOPEDIA"
+            ]
           }
         ]
       },
       "rightsPolicy": "medlineplus-using-content",
-      "scope": "The health-topic summary only (the page's summary section, div#topic-summary). Everything else on the page links to other publishers' content.",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
       "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
       "retrieved": "2026-12-07T14:53:02Z",
       "lastReviewed": {
@@ -1660,21 +2050,72 @@
         "attribution": "Credit \"Courtesy of MedlinePlus from the National Library of Medicine\" or \"Source: MedlinePlus, National Library of Medicine\" (policy).",
         "thirdParty": [
           {
-            "kind": "image",
-            "path": "Topic Image beside the summary (no credit printed; MedlinePlus says images may be copyright protected)"
-          },
-          {
-            "kind": "text",
-            "path": "MEDICAL ENCYCLOPEDIA box and every /ency/ link (A.D.A.M., Inc.; MedlinePlus lists A.D.A.M. content as copyrighted)"
+            "kind": "link",
+            "path": [
+              "Spider Bites",
+              "Start Here"
+            ]
           },
           {
             "kind": "link",
-            "path": "linked articles, videos and handouts outside the summary (their own publishers)"
+            "path": [
+              "Spider Bites",
+              "Treatments and Therapies"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Spider Bites",
+              "Specifics"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Spider Bites",
+              "Clinical Trials"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Spider Bites",
+              "Journal Articles References and abstracts from MEDLINE/PubMed (National Library of Medicine)"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Spider Bites",
+              "Find an Expert"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Spider Bites",
+              "Patient Handouts"
+            ]
+          },
+          {
+            "kind": "image",
+            "path": [
+              "Spider Bites",
+              "Topic Image"
+            ]
+          },
+          {
+            "kind": "text",
+            "path": [
+              "Spider Bites",
+              "MEDICAL ENCYCLOPEDIA"
+            ]
           }
         ]
       },
       "rightsPolicy": "medlineplus-using-content",
-      "scope": "The health-topic summary only (the page's summary section, div#topic-summary). Everything else on the page links to other publishers' content.",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
       "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
       "retrieved": "2026-12-07T14:53:05Z",
       "lastReviewed": {
@@ -1727,21 +2168,121 @@
         "attribution": "Credit \"Courtesy of MedlinePlus from the National Library of Medicine\" or \"Source: MedlinePlus, National Library of Medicine\" (policy).",
         "thirdParty": [
           {
-            "kind": "image",
-            "path": "Topic Image beside the summary (no credit printed; MedlinePlus says images may be copyright protected)"
-          },
-          {
-            "kind": "text",
-            "path": "MEDICAL ENCYCLOPEDIA box and every /ency/ link (A.D.A.M., Inc.; MedlinePlus lists A.D.A.M. content as copyrighted)"
+            "kind": "link",
+            "path": [
+              "Sprains and Strains",
+              "Start Here"
+            ]
           },
           {
             "kind": "link",
-            "path": "linked articles, videos and handouts outside the summary (their own publishers)"
+            "path": [
+              "Sprains and Strains",
+              "Diagnosis and Tests"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Sprains and Strains",
+              "Prevention and Risk Factors"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Sprains and Strains",
+              "Treatments and Therapies"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Sprains and Strains",
+              "Living With"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Sprains and Strains",
+              "Related Issues"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Sprains and Strains",
+              "Specifics"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Sprains and Strains",
+              "Clinical Trials"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Sprains and Strains",
+              "Journal Articles References and abstracts from MEDLINE/PubMed (National Library of Medicine)"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Sprains and Strains",
+              "Find an Expert"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Sprains and Strains",
+              "Children"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Sprains and Strains",
+              "Teenagers"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Sprains and Strains",
+              "Patient Handouts"
+            ]
+          },
+          {
+            "kind": "image",
+            "path": [
+              "Sprains and Strains",
+              "Topic Image"
+            ]
+          },
+          {
+            "kind": "text",
+            "path": [
+              "Sprains and Strains",
+              "MEDICAL ENCYCLOPEDIA"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Sprains and Strains",
+              "Other Languages"
+            ]
           }
         ]
       },
       "rightsPolicy": "medlineplus-using-content",
-      "scope": "The health-topic summary only (the page's summary section, div#topic-summary). Everything else on the page links to other publishers' content.",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
       "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
       "retrieved": "2026-12-07T14:53:07Z",
       "lastReviewed": {
@@ -1799,21 +2340,86 @@
         "attribution": "Credit \"Courtesy of MedlinePlus from the National Library of Medicine\" or \"Source: MedlinePlus, National Library of Medicine\" (policy).",
         "thirdParty": [
           {
-            "kind": "image",
-            "path": "Topic Image beside the summary (no credit printed; MedlinePlus says images may be copyright protected)"
-          },
-          {
-            "kind": "text",
-            "path": "MEDICAL ENCYCLOPEDIA box and every /ency/ link (A.D.A.M., Inc.; MedlinePlus lists A.D.A.M. content as copyrighted)"
+            "kind": "link",
+            "path": [
+              "Animal Bites",
+              "Start Here"
+            ]
           },
           {
             "kind": "link",
-            "path": "linked articles, videos and handouts outside the summary (their own publishers)"
+            "path": [
+              "Animal Bites",
+              "Prevention and Risk Factors"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Animal Bites",
+              "Treatments and Therapies"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Animal Bites",
+              "Images"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Animal Bites",
+              "Clinical Trials"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Animal Bites",
+              "Journal Articles References and abstracts from MEDLINE/PubMed (National Library of Medicine)"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Animal Bites",
+              "Find an Expert"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Animal Bites",
+              "Patient Handouts"
+            ]
+          },
+          {
+            "kind": "image",
+            "path": [
+              "Animal Bites",
+              "Topic Image"
+            ]
+          },
+          {
+            "kind": "text",
+            "path": [
+              "Animal Bites",
+              "MEDICAL ENCYCLOPEDIA"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Animal Bites",
+              "Other Languages"
+            ]
           }
         ]
       },
       "rightsPolicy": "medlineplus-using-content",
-      "scope": "The health-topic summary only (the page's summary section, div#topic-summary). Everything else on the page links to other publishers' content.",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
       "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
       "retrieved": "2026-12-07T14:52:39Z",
       "lastReviewed": {
@@ -1868,21 +2474,72 @@
         "attribution": "Credit \"Courtesy of MedlinePlus from the National Library of Medicine\" or \"Source: MedlinePlus, National Library of Medicine\" (policy).",
         "thirdParty": [
           {
-            "kind": "image",
-            "path": "Topic Image beside the summary (no credit printed; MedlinePlus says images may be copyright protected)"
-          },
-          {
-            "kind": "text",
-            "path": "MEDICAL ENCYCLOPEDIA box and every /ency/ link (A.D.A.M., Inc.; MedlinePlus lists A.D.A.M. content as copyrighted)"
+            "kind": "link",
+            "path": [
+              "Choking",
+              "Start Here"
+            ]
           },
           {
             "kind": "link",
-            "path": "linked articles, videos and handouts outside the summary (their own publishers)"
+            "path": [
+              "Choking",
+              "Prevention and Risk Factors"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Choking",
+              "Treatments and Therapies"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Choking",
+              "Images"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Choking",
+              "Journal Articles References and abstracts from MEDLINE/PubMed (National Library of Medicine)"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Choking",
+              "Find an Expert"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Choking",
+              "Patient Handouts"
+            ]
+          },
+          {
+            "kind": "image",
+            "path": [
+              "Choking",
+              "Topic Image"
+            ]
+          },
+          {
+            "kind": "text",
+            "path": [
+              "Choking",
+              "MEDICAL ENCYCLOPEDIA"
+            ]
           }
         ]
       },
       "rightsPolicy": "medlineplus-using-content",
-      "scope": "The health-topic summary only (the page's summary section, div#topic-summary). Everything else on the page links to other publishers' content.",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
       "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
       "retrieved": "2026-12-07T14:52:45Z",
       "lastReviewed": {
@@ -1935,21 +2592,135 @@
         "attribution": "Credit \"Courtesy of MedlinePlus from the National Library of Medicine\" or \"Source: MedlinePlus, National Library of Medicine\" (policy).",
         "thirdParty": [
           {
-            "kind": "image",
-            "path": "Topic Image beside the summary (no credit printed; MedlinePlus says images may be copyright protected)"
-          },
-          {
-            "kind": "text",
-            "path": "MEDICAL ENCYCLOPEDIA box and every /ency/ link (A.D.A.M., Inc.; MedlinePlus lists A.D.A.M. content as copyrighted)"
+            "kind": "link",
+            "path": [
+              "Eye Injuries",
+              "Start Here"
+            ]
           },
           {
             "kind": "link",
-            "path": "linked articles, videos and handouts outside the summary (their own publishers)"
+            "path": [
+              "Eye Injuries",
+              "Symptoms"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Eye Injuries",
+              "Diagnosis and Tests"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Eye Injuries",
+              "Prevention and Risk Factors"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Eye Injuries",
+              "Treatments and Therapies"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Eye Injuries",
+              "Specifics"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Eye Injuries",
+              "Images"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Eye Injuries",
+              "Videos and Tutorials"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Eye Injuries",
+              "Statistics and Research"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Eye Injuries",
+              "Clinical Trials"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Eye Injuries",
+              "Journal Articles References and abstracts from MEDLINE/PubMed (National Library of Medicine)"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Eye Injuries",
+              "Reference Desk"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Eye Injuries",
+              "Find an Expert"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Eye Injuries",
+              "Children"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Eye Injuries",
+              "Teenagers"
+            ]
+          },
+          {
+            "kind": "link",
+            "path": [
+              "Eye Injuries",
+              "Patient Handouts"
+            ]
+          },
+          {
+            "kind": "image",
+            "path": [
+              "Eye Injuries",
+              "Topic Image"
+            ]
+          },
+          {
+            "kind": "text",
+            "path": [
+              "Eye Injuries",
+              "MEDICAL ENCYCLOPEDIA"
+            ]
           }
         ]
       },
       "rightsPolicy": "medlineplus-using-content",
-      "scope": "The health-topic summary only (the page's summary section, div#topic-summary). Everything else on the page links to other publishers' content.",
+      "scope": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded.",
       "thirdPartyChecked": "2026-12-07: read the snapshot's images, embedded media, credit and caption lines and quoted partner text. Listed in rights.thirdParty.",
       "retrieved": "2026-12-07T14:52:51Z",
       "lastReviewed": {

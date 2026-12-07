@@ -486,6 +486,10 @@
    "(1) Check."
   ]
  },
+ "defaultScope": {
+  "about": "The one scope a register entry may have and be carded: what the code checks (html_tree's content selector, its image and media notes, the Rights gate's third-party paths). Any other scope limits cards to a part the code cannot check, so Current and Rights reject every unit of the entry (fail closed). A PDF entry may leave scope out.",
+  "text": "Text the publisher wrote in the page's main content; images, embedded media and partner content are excluded."
+ },
  "notCardedScope": [
   {
    "id": "not-carded",

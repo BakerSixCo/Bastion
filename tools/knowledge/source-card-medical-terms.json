@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "about": "Medical terms for the Audience gate of tools/knowledge/source_cards.py (owner-session review 12-07: medical per unit, not per document). In a document whose register lists a medical subject area (the MEDICAL set of tools/kit/test_kit.py), a unit is medical when its heading path, its rows or its inherited rows match any term; a medical unit needs a lay source. When every area the register lists is medical (a medical manual), every unit is medical (fail-safe, audit 12-07): the terms decide only in documents that also list non-medical areas. The list is deliberately broad: a false 'medical' only keeps a unit of a trained-audience source off the card list, while a missed term would let one through. Python re syntax, matched case-insensitively (a (?-i:...) group is case-sensitive); the text is also matched with words joined across a line-end hyphen. test_source_cards.py checks every term against its examples (must match) and nonExamples (must not). Wider list (trinity 12-07, adopted from Gemini): water disinfection and purification, boiling, bleach, sanitation, latrines, foraging, edible and wild plants, mushrooms, berries, chemical exposure, contamination, radiation, carbon monoxide and lightning count as medical too. Audit 12-07 (30 cleared units, seed 20261207): mental status, physical or history findings and diagnosis count as medical too; 'diagnose' also matches equipment faults, which errs toward medical (fail-safe). From reading every unit the list cleared in two medical manuals and a second audit draw (12-07): trauma, coma and the Glasgow Coma Scale, laceration, lethargy, finger sweep, CBRN agents and combat stress count as medical too.",
+ "about": "Medical terms for the Audience gate of tools/knowledge/source_cards.py (owner-session review 12-07: medical per unit, not per document). In a document whose register lists a medical subject area (the MEDICAL set of tools/kit/test_kit.py), a unit is medical when its heading path, its rows or its inherited rows match any term; a medical unit needs a lay source. When every area the register lists is medical (a medical manual), every unit is medical (fail-safe, audit 12-07): the terms decide only in documents that also list non-medical areas. The list is deliberately broad: a false 'medical' only keeps a unit of a trained-audience source off the card list, while a missed term would let one through. Python re syntax, matched case-insensitively (a (?-i:...) group is case-sensitive); the text is also matched with words joined across a line-end hyphen. test_source_cards.py checks every term against its examples (must match) and nonExamples (must not). Wider list (trinity 12-07, adopted from Gemini): water disinfection and purification, boiling, bleach, sanitation, latrines, foraging, edible and wild plants, mushrooms, berries, chemical exposure, contamination, radiation, carbon monoxide and lightning count as medical too. Audit 12-07 (30 cleared units, seed 20261207): mental status, physical or history findings and diagnosis count as medical too; 'diagnose' also matches equipment faults, which errs toward medical (fail-safe). From reading every unit the list cleared in two medical manuals and a second audit draw (12-07): trauma, coma and the Glasgow Coma Scale, laceration, lethargy, finger sweep, CBRN agents and combat stress count as medical too. Third audit draw (12-07, seed 20261209, 30 cleared units): 2 misses, maternal health and a shelter's birth plans for a pregnant woman, so maternal and perinatal care count as medical too.",
  "terms": [
   {
    "id": "first-aid",
@@ -541,6 +541,24 @@
    ],
    "nonExamples": [
     "a birthday cake"
+   ]
+  },
+  {
+   "id": "maternal-care",
+   "flags": "i",
+   "regex": "\\bmaternal\\b|\\bdoulas?\\b|\\bbirth\\s+plans?\\b|\\bexpecting\\s+(?:a\\s+baby|any\\s+day)\\b|\\b(?:pre|ante|post)natal\\b|\\bpostpartum\\b|\\bperinatal\\b",
+   "examples": [
+    "poor maternal health and well-being",
+    "asked for her birth plans",
+    "she was expecting any day",
+    "her doula",
+    "prenatal visits",
+    "postpartum bleeding"
+   ],
+   "nonExamples": [
+    "maternity leave policy",
+    "we are expecting rain",
+    "a birthday plan"
    ]
   },
   {

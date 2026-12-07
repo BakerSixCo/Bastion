@@ -15,6 +15,7 @@ import datetime
 import importlib.util
 import json
 from pathlib import Path
+import random
 import re
 import sys
 import tempfile
@@ -103,9 +104,32 @@ class PatternDataTests(unittest.TestCase):
     def test_scope_rule(self):
         patterns = sc.Patterns.load()
         self.assertIsNone(patterns.scope_problem(plants.SCOPE))
-        self.assertIsNone(patterns.scope_problem("The health-topic summary only (the page's summary section)."))
-        for scope in ("Not carded: links only.", "Reference only.", "", "  ", None, 3):
+        self.assertEqual(plants.SCOPE, PATTERN_DATA["defaultScope"]["text"])
+        # Any scope other than the default limits cards to a part the code does not check: not carded.
+        for scope in ("Not carded: links only.", "Reference only.", "", "  ", None, 3,
+                      "The health-topic summary only (the page's summary section).", plants.SCOPE + " Bears only."):
             self.assertIsNotNone(patterns.scope_problem(scope), scope)
+
+    def test_pdfium_line_end_hyphen_is_a_hyphen(self):
+        # PDFium reports a hyphen it found at a line end as code 2; shown as "-", it is a line-end hyphen to text_key.
+        self.assertEqual(sc.pdfium_char(2), "-")
+        self.assertEqual((sc.pdfium_char(0), sc.pdfium_char(0x41), sc.pdfium_char(0x110000)), ("", "A", ""))
+        self.assertEqual(sc.text_key("hypo" + sc.pdfium_char(2) + "thermia"), sc.text_key("hypothermia"))
+
+    def test_card_title_is_the_whole_heading_path(self):
+        self.assertEqual(sc.card_title(["Snakebite", "What to do", "Don't:"]), "Snakebite > What to do > Don't:")
+        self.assertEqual(sc.card_title(["  Heat   stroke "]), "Heat stroke")
+
+    def test_phone_fields_from_the_register(self):
+        entry = {"subjects": [{"area": "heat-illness", "class": 1}, {"area": "first-aid"}, {"area": "heat-illness"}],
+                 "audienceStated": "For Everyone", "retrieved": "2026-12-07T14:48:22Z",
+                 "lastReviewed": {"text": "Mar. 3, 2026", "date": "2026-03-03"}, "recheckBy": "2027-12-07"}
+        self.assertEqual(sc.phone_fields(entry), {"subjects": ["heat-illness", "first-aid"],
+                                                  "audienceStated": "For Everyone", "retrieved": "2026-12-07",
+                                                  "lastReviewed": "2026-03-03", "recheckBy": "2027-12-07"})
+        self.assertEqual(sc.phone_fields({"lastReviewed": None, "retrieved": "yesterday"}),
+                         {"subjects": [], "audienceStated": None, "retrieved": None, "lastReviewed": None,
+                          "recheckBy": None})
 
     def test_medical_terms_read_hyphen_broken_words(self):
         patterns = sc.Patterns.load()
@@ -691,6 +715,83 @@ class HtmlTests(unittest.TestCase):
                 del entry["scope"]
             self.assertEqual(set(self.gates(fixture, entry)), {"Current", "Rights"}, scope)
 
+    def passing(self):
+        """(fixture, unit) for every fixture unit that passes every gate."""
+        found = []
+        for fixture in self.fixtures:
+            doc = self.lab.clean(fixture)
+            found += [(fixture, unit) for unit in (sc.build_unit(doc, run) for run in doc.runs)
+                      if not sc.check_unit(unit, doc)]
+        return found
+
+    def test_cards_carry_the_whole_heading_path_and_the_phone_fields(self):
+        fixture, unit = next((f, u) for f, u in self.passing() if len(u["path"]) > 1)
+        self.assertEqual(unit["title"], " > ".join(unit["path"]))
+        self.assertEqual(unit["document"], fixture.entry["title"])
+        for field in ("publisher", "subjects", "audienceStated", "retrieved", "lastReviewed", "recheckBy", "path"):
+            self.assertIn(field, unit)
+        self.assertEqual(unit["retrieved"], fixture.entry["retrieved"][:10])
+        planted, doc, _ = plants.plant_bare_title(None, self.lab, fixture, unit)
+        self.assertIn("title is not the section's whole heading path", sc.check_unit(planted, doc)["Verbatim"])
+
+    def test_decorative_images_do_not_fail_whole(self):
+        fixture, unit = next((f, u) for f, u in self.passing() if u["format"] == "html")
+        for markup, whole in (('<img src="/p.jpg" alt="">', False),
+                              ('<img src="/p.jpg" alt="Trail" role="presentation">', False),
+                              ('<img src="/p.jpg" alt="Trail" role="none">', False),
+                              ('<img src="/p.jpg" alt="Trail" aria-hidden="true">', False),
+                              ('<img src="/p.jpg" alt="Trail">', True), ('<img src="/p.jpg">', True),
+                              ('<img src="/p.jpg" alt="Trail" role="img">', True)):
+            with self.subTest(markup=markup):
+                doc = self.lab.page_context(fixture, plants.after_heading(fixture.data, unit["path"][-1], markup))
+                try:
+                    built = plants.rebuild(doc, unit["path"], [])
+                    failed = sc.check_unit(built, doc)
+                    self.assertEqual("Whole" in failed, whole, failed)
+                    self.assertEqual(built["decorativeImages"], 0 if whole else 1)
+                finally:
+                    doc.close()
+
+    def test_a_section_of_only_link_titles_fails_stands_alone(self):
+        tried = 0
+        for fixture, unit in self.passing():
+            for variant in plants.LINKS_ONLY:
+                made = plants.plant_links_only(random.Random(1), self.lab, fixture, unit, variant)
+                if made is None:
+                    continue
+                planted, doc, _ = made
+                try:
+                    reasons = sc.check_unit(planted, doc).get("Stands alone", [])
+                finally:
+                    doc.close()
+                self.assertTrue(any("only the titles of" in r for r in reasons), (variant, reasons))
+                tried += 1
+            if tried >= 3:
+                break
+        self.assertGreaterEqual(tried, 3)
+        self.assertEqual(self.lab.twin_failures, [])
+
+    def test_a_footnote_mark_needs_its_footnote_and_is_shown_apart(self):
+        tried = 0
+        for fixture, unit in self.passing():
+            for variant in plants.FOOTNOTE_MARKS:
+                made = plants.plant_footnote_mark(random.Random(2), self.lab, fixture, unit, variant)
+                if made is None:
+                    continue
+                planted, doc, _ = made
+                try:
+                    reasons = sc.check_unit(planted, doc).get("Stands alone", [])
+                finally:
+                    doc.close()
+                self.assertTrue(any("has no footnote text in the card" in r for r in reasons), (variant, reasons))
+                text = "\n".join(item["text"] for item in planted["rows"])
+                self.assertIsNone(re.search(r"[A-Za-z][0-9]", text) if variant != "superscript symbol" else None)
+                tried += 1
+            if tried >= 4:
+                break
+        self.assertGreaterEqual(tried, 4)
+        self.assertEqual(self.lab.twin_failures, [])
+
     def test_a_medical_unit_from_a_trained_web_source_fails(self):
         fixture = self.lab.fixtures["medlineplus-heatillness.html"]
         doc = self.lab.inputs.open(dict(fixture.entry, audience="trained"))
@@ -754,7 +855,7 @@ class HtmlTests(unittest.TestCase):
         self.assertEqual(sc.check_unit(unit, doc), {})
         for snippet, fails in ((plants.MEDIA["image with alt text"], True), (plants.MEDIA["image without alt"], True),
                                (plants.MEDIA["embedded video (iframe)"], True), (plants.MEDIA["canvas"], True),
-                               (plants.DECORATIVE, False)):
+                               *((markup, False) for markup in plants.DECORATIVE.values())):
             page = plants.after_heading(fixture.data, unit["path"][-1], snippet)
             changed = self.lab.page_context(fixture, page)
             try:
