@@ -22,7 +22,6 @@ open tasks top to bottom; `checkin.py` prints the lane's list with live progress
 
 ## Lane C
 
-- Parked: [html-tree-1](tasks/html-tree-1.md)
 - Parked: [lib-headings-4-fix](tasks/lib-headings-4-fix.md)
 - Parked: [redbook-extract-1](tasks/redbook-extract-1.md)
 
@@ -34,4 +33,4 @@ open tasks top to bottom; `checkin.py` prints the lane's list with live progress
 - Parked: [natural-defects-1](tasks/natural-defects-1.md)
 - Parked: [source-cards-1](tasks/source-cards-1.md)
 
-Done: 18 task files (status `done`).
+Done: 19 task files (status `done`).
