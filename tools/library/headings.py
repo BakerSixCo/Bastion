@@ -234,10 +234,17 @@ def admissible_heading(text):
 
 
 def is_cover_title(text, titles):
-    name = key(text)
-    return any(name == title or (min(len(name.split()), len(title.split())) >= 2
-                                 and (title.endswith(" " + name) or name.endswith(" " + title)))
-               for title in titles)
+    """Exact match only: a heading that merely ends with the title's words ("How to use this Participant
+    Workbook", "LAND NAVIGATION" in "Map Reading and Land Navigation") is a real heading."""
+    return key(text) in titles
+
+
+def outline_exempt(publication, roots):
+    """In an outline with several roots, a root that is the publication title is a listed section, not a wrapper:
+    keep it eligible by dropping that title from the cover titles."""
+    if len(roots) == 1:
+        return set(publication)
+    return {title for title in publication if not any(is_cover_title(root, (title,)) for root in roots)}
 
 
 def publication_titles(reader, cover_marks):
@@ -366,9 +373,7 @@ def assign(reader, sections, docling):
     cover_marks, _ = source_marks(reader.pages[0], 1)
     publication = publication_titles(reader, cover_marks)
     roots = {path[0] for entries in outline.values() for path, _ in entries}
-    if len(roots) != 1:
-        publication = {title for title in publication
-                       if not any(is_cover_title(root, (title,)) for root in roots)}
+    publication = outline_exempt(publication, roots)
     outline_titles = {title for entries in outline.values() for path, _ in entries for title in path}
     aliases = {}
     styles = Counter()

@@ -134,8 +134,25 @@ class PublisherTreeTests(unittest.TestCase):
                  headings.Mark(1, 560, 20, "Acknowledgments", None, (12, True, False))]
         titles = headings.publication_titles(reader, cover)
         self.assertEqual(titles, {"manual title"})
-        self.assertTrue(headings.is_cover_title("Complete Manual Title", titles))
+        self.assertTrue(headings.is_cover_title("MANUAL TITLE", titles))
         self.assertFalse(headings.is_cover_title("Acknowledgments", titles))
+
+    def test_cover_title_is_an_exact_match_only(self):
+        # lib-headings-4-fix item 2: the old suffix match dropped these real headings.
+        for heading, title in (("How to use this Participant Workbook", "participant workbook"),
+                               ("LAND NAVIGATION", "map reading and land navigation"),
+                               ("Complete Guide to Home Canning", "home canning")):
+            with self.subTest(heading=heading):
+                self.assertFalse(headings.is_cover_title(heading, {title}))
+                candidates = headings.combine([], [], [headings.Mark(1, 600, 20, heading, None, None)], 1, 800,
+                                              publication={title})
+                self.assertEqual([mark.text for mark in candidates], [heading])
+
+    def test_outlined_title_in_a_multi_root_outline_stays_eligible(self):
+        self.assertEqual(headings.outline_exempt({"field manual"}, {"Field Manual"}), {"field manual"})
+        self.assertEqual(headings.outline_exempt({"field manual"}, {"Field Manual", "Appendix A"}), set())
+        self.assertEqual(headings.outline_exempt({"field manual"}, {"Preface", "Appendix A"}), {"field manual"})
+        self.assertEqual(headings.outline_exempt({"field manual"}, set()), {"field manual"})
 
     def test_two_line_chapter_collapses_outline_ancestry(self):
         chapter = headings.Mark(2, 710, 30, "Chapter 4 GRIDS", 1, (10, True, False))
