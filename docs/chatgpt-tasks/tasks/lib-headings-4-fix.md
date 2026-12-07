@@ -1,9 +1,9 @@
 ---
 id: lib-headings-4-fix
 lane: C
-status: parked
+status: parked  # Claude is doing this on claude/lib-headings-5 (owner 12-07: "as quickly and as accurately as possible")
 branch: chatgpt/lib-headings-4
-updated: 2026-12-05 09:47
+updated: 2026-12-07 09:00
 ---
 
 # lib-headings-4-fix: two small fixes, then score on the real section records (Claude's review, 12-05)

@@ -17,7 +17,7 @@ the prep list in `docs/kb-research/source-cards-trinity/consensus.md` is queued.
 **Claude builds the source-card pipeline (owner 12-07: "Let's go as quickly and as accurately as possible with what we
 have, we have Claude and Gemini, gpu and npu").** The lanes had stopped on 12-05 and ChatGPT resets Thu 12-10 00:38, so
 Claude took `source-cards-1`, `lay-sources-1`, `html-tree-1`, `page-view-1`, `source-list-phone-1` and
-`source-questions-1` (branches `claude/<id>`). Do not start them. Lane E stays decommissioned. After the reset, new
+`source-questions-1` (branches `claude/<id>`), and `lib-headings-4-fix` (on `claude/lib-headings-5`). Do not start them. Lane E stays decommissioned. After the reset, new
 lane work is written here; until then no lane has open work.
 
 ## Fields
