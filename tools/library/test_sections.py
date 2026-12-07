@@ -6,6 +6,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))   # python -I does not 
 
 import headings  # noqa: E402
 import sections  # noqa: E402
+import structure_census  # noqa: E402
 
 
 def text(label, orig, page=1, box=(10, 700, 200, 680), children=()):
@@ -114,6 +115,20 @@ class SectionRecordTests(unittest.TestCase):
         self.assertEqual(headings.place(whole, blocks), 7)
         self.assertEqual(headings.place(run_in, blocks), 7.5)
         self.assertEqual(headings.place(outline_only, blocks), 8.5)
+
+
+class StructureCensusTests(unittest.TestCase):
+    def test_toc_entries_need_a_title_and_a_page_number(self):
+        self.assertEqual(structure_census.entries_in("Save mending 3 Keep a mending basket handy 3 Darns ...... 6"),
+                         [("Save mending", "3"), ("Keep a mending basket handy", "3"), ("Darns", "6")])
+        self.assertEqual(structure_census.entries_in("Preface iv Chapter text without a page"), [("Preface", "iv")])
+        self.assertEqual(structure_census.entries_in("12 34"), [])
+
+    def test_contents_heading(self):
+        for value in ("Contents", "TABLE OF CONTENTS", "Table of Contents:"):
+            with self.subTest(value=value):
+                self.assertTrue(structure_census.CONTENTS.match(value))
+        self.assertFalse(structure_census.CONTENTS.match("Contents of a first-aid kit"))
 
 
 if __name__ == "__main__":
