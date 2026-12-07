@@ -12,7 +12,10 @@ The first extraction needs lxml (installed in tools/.venv-docling, not in the sy
 
 Main content only: each site has a recorded content selector (SITES) and drop selectors; navigation, footers,
 asides, "related pages" blocks, share buttons, scripts, forms and text the page hides are left out. A host with no
-recorded selector fails closed. Images are never carded: each one with alt text is skipped with a note.
+recorded selector fails closed. Images are never carded: each one with alt text is skipped with a note; so is every
+embedded iframe, video, audio, object, embed and canvas. Every region left out of the main content is listed with the
+rule that dropped it (report.json "leftOut"), and left-out text holding a safety word (SAFETY_WORDS) fails the page
+unless it only repeats kept headings or its SHA-256 is in the site's reviewed allowance list.
 
 Rows (pack.py's fields): kind prose / list / table / warning; path = the heading path; text as the page shows it
 (white space collapsed as a browser does, <br> kept as a line break); cells for tables (rectangular, spanned cells
@@ -34,6 +37,7 @@ import argparse
 import codecs
 from dataclasses import dataclass, field
 import difflib
+import hashlib
 from html.parser import HTMLParser
 import json
 from pathlib import Path
@@ -82,6 +86,17 @@ CLASS_SPLIT = re.compile(r"[ \t\n\r\f]+")
 # Embedded media are never carded but always noted ("embedded video skipped"), so a section whose substance is a
 # video cannot pass as complete.
 MEDIA = {"iframe", "video", "audio", "object", "embed", "canvas"}
+# Left out without being listed: these never hold text a reader sees (code, styles, graphics, metadata).
+TEXTLESS = {"head", "title", "script", "style", "template", "svg", "math", "meta", "link", "base", "param", "source",
+            "track"}
+# The parse check cannot see a shared-configuration mistake (a drop or hidden rule removing real content), so every
+# left-out region in the main content is listed, and the page fails closed when left-out text holds one of these,
+# unless that exact text is in the site's reviewed allowance list. Case-insensitive, whole words, ' also matches ’.
+SAFETY_WORDS = ("warning", "warnings", "caution", "cautions", "danger", "dangers", "dangerous", "do not", "don't",
+                "never", "call 911", "emergency", "emergencies", "poison", "poisons", "poisoned", "poisoning",
+                "poisonous", "seek medical")
+SAFETY = re.compile(r"\b(?:" + "|".join(re.escape(word).replace("'", "['’]").replace(r"\ ", r"\s+")
+                                        for word in SAFETY_WORDS) + r")\b", re.I)
 
 
 class Refused(Exception):
@@ -139,15 +154,20 @@ class Site:
     drop_sections: tuple = ()          # headings whose whole section is a related-pages block
     refuse_paths: str | None = None    # URL paths that must never be carded (copyrighted parts of a site)
     checked: str = ""                  # the page the rule was checked against
+    allow: frozenset = frozenset()     # SHA-256 of reviewed left-out texts that may hold a safety word
 
     def describe(self):
         return {"site": self.name, "main": [s.text for s in self.main], "drop": [s.text for s in self.drop],
-                "dropSections": list(self.drop_sections), "checkedOn": self.checked}
+                "dropSections": list(self.drop_sections), "refusePaths": self.refuse_paths,
+                "allowances": sorted(self.allow), "checkedOn": self.checked}
 
 
-def site(name, main, drop=(), drop_sections=(), refuse_paths=None, checked=""):
+def site(name, main, drop=(), drop_sections=(), refuse_paths=None, checked="", allow=()):
+    allow = frozenset(allow)
+    if any(not re.fullmatch(r"[0-9a-f]{64}", digest) for digest in allow):
+        raise ValueError(f"{name}: an allowance is the SHA-256 (64 lowercase hex digits) of the left-out text")
     return Site(name, tuple(map(selector, main)), tuple(map(selector, drop)), tuple(drop_sections),
-                refuse_paths, checked)
+                refuse_paths, checked, allow)
 
 
 # Content selectors per site, each checked on a real page (fetched 2026-12-07, plain GET, default user agent).
@@ -161,7 +181,13 @@ SITES = {
         "Ready.gov (FEMA)", ["#block-uswds-ready-page-title", "#block-uswds-ready-ready2017-system-main"],
         drop=[".fema-link"],                   # in-page jump links at the top of the article
         drop_sections=["Additional Resources"],
-        checked="https://www.ready.gov/heat"),
+        checked="https://www.ready.gov/heat",
+        allow=[
+            # ready.gov/heat, section "Additional Resources": a list of links to other publications, whose last
+            # title is "Warning Signs and Symptoms of Heat-Related Illness" (CDC). Text: "Additional Resources •
+            # Extreme Heat Partner Toolkit (PDF) • ... • Warning Signs and Symptoms of Heat-Related Illness".
+            "17f20d38d64133f82188162830c5bb3dcebc3599b3b5895be7e87f0b2520854b",
+        ]),
     "weather.gov": site(
         "NWS", ["h1.location-pagetitle", "div.cms-content"],
         drop=[".one-third-last"],              # side column: resource links and poster image map
@@ -197,8 +223,11 @@ def class_names(attrs):
 
 
 def left_out(tag, attrs, rule):
-    if tag in SKIP_TAGS or tag in CHROME_TAGS:
-        return True
+    """The rule that leaves this element out (with everything inside it), or None when it is kept."""
+    if tag in SKIP_TAGS:
+        return f"skipped <{tag}>"
+    if tag in CHROME_TAGS:
+        return f"chrome <{tag}>"
     names = class_names(attrs)
     # A collapsed accordion or tab panel is content the reader opens with a tap (USWDS marks it "hidden").
     revealable = (any("accordion" in name.lower() for name in names)
@@ -206,9 +235,14 @@ def left_out(tag, attrs, rule):
     hidden = HIDDEN_CLASSES.intersection(names)
     if hidden == {"d-none"} and any(SHOWN_AT_SIZE.match(name) for name in names):
         hidden = set()                   # Bootstrap "d-none d-md-block": shown on wider screens
-    if not revealable and ("hidden" in attrs or hidden or HIDDEN_STYLE.search(attrs.get("style") or "")):
-        return True
-    return any(s.matches(tag, attrs) for s in rule.drop)
+    if not revealable:
+        if "hidden" in attrs:
+            return "hidden attribute"
+        if hidden:
+            return f"hidden class {min(hidden)}"
+        if HIDDEN_STYLE.search(attrs.get("style") or ""):
+            return "hidden style"
+    return next((f"drop selector {s.text}" for s in rule.drop if s.matches(tag, attrs)), None)
 
 
 def is_warning(tag, attrs):
@@ -264,35 +298,83 @@ def render_lines(lines):
     return "\n".join(render_line(line) for line in lines)
 
 
+def plain(text):
+    """Left-out text as it is listed, hashed and searched: every run of white space (NBSP too) as one space."""
+    return " ".join(text.split())
+
+
+def left_note(rule, text, path, **extra):
+    """One left-out region: the rule that dropped it, its first 120 characters, the SHA-256 of its whole text (what
+    an allowance names) and the safety words in it."""
+    text = plain(text)
+    found = sorted({" ".join(m.group(0).lower().replace("’", "'").split()) for m in SAFETY.finditer(text)})
+    return {"note": "left out", "rule": rule, **extra, "text": text[:120],
+            "sha256": hashlib.sha256(text.encode("utf-8")).hexdigest(), "safety": found, "path": path}
+
+
+def table_text(caption, grid):
+    return "\n".join(([caption] if caption else []) + [" | ".join(cells) for cells in grid])
+
+
+def block_text(block):
+    kind = block[0]
+    if kind == "heading":
+        return block[2]
+    if kind == "prose":
+        return block[1]
+    if kind in ("warning", "list"):
+        return render_lines(block[1])
+    if kind == "table":
+        return table_text(block[1], block[2])
+    if kind == "dropped":
+        return block[2]
+    return ""                            # notes: an image's alt text is not page text
+
+
 def assemble(blocks, rule):
-    """Blocks from either extraction into rows and notes: heading paths, related-section drops, in-page link lists."""
+    """Blocks from either extraction into rows and notes: heading paths, related-section drops, in-page link lists,
+    and a "left out" note for every region left out of the main content."""
     rows, notes, path = [], [], []
-    dropping = None
+    section = None                       # a related section being left out by its heading
+    kept_headings, repeats = set(), []   # left-out text that only repeats headings the rows keep loses nothing
+
+    def close_section():
+        nonlocal section
+        if section is not None:
+            notes.append(left_note("drop section", " ".join(section["parts"]), section["path"],
+                                   heading=section["heading"]))
+            section = None
+
     for block in blocks:
         kind = block[0]
+        here = [t for _, t in path]
+        if section is not None:
+            if kind != "heading" or block[1] > section["level"]:
+                if kind == "note" and block[1]["note"].startswith("embedded "):
+                    notes.append(dict(block[1], path=here))       # media in a left-out section are still noted
+                else:
+                    section["parts"].append(block_text(block))
+                continue
+            close_section()
         if kind == "heading":
             level, text = block[1], block[2]
-            if dropping is not None and level > dropping:
-                continue
-            dropping = None
             if not text:
-                notes.append({"note": "empty heading", "level": level, "path": [t for _, t in path]})
+                notes.append({"note": "empty heading", "level": level, "path": here})
                 continue
             while path and path[-1][0] >= level:
                 path.pop()
             if text in rule.drop_sections:
-                dropping = level
-                notes.append({"note": "related section left out", "heading": text, "path": [t for _, t in path]})
+                section = {"level": level, "heading": text, "parts": [text], "path": [t for _, t in path]}
                 continue
             path.append((level, text))
-            continue
-        here = [t for _, t in path]
-        if dropping is not None:
-            if kind == "note" and block[1]["note"].startswith("embedded "):
-                notes.append(dict(block[1], path=here))       # media in a left-out section are still noted
+            kept_headings.add(plain(text).casefold())
             continue
         if kind == "note":
             notes.append(dict(block[1], path=here))
+            continue
+        if kind == "dropped":
+            notes.append(left_note(block[1], block[2], here))
+            repeats.append((notes[-1], [block[2]]))
             continue
         if kind == "prose":
             row = {"kind": "prose", "text": block[1]}
@@ -303,7 +385,8 @@ def assemble(blocks, rule):
             if not lines:
                 continue
             if jump:
-                notes.append({"note": "in-page link list left out", "items": len(lines), "path": here})
+                notes.append(left_note("in-page link list", render_lines(lines), here, items=len(lines)))
+                repeats.append((notes[-1], [line[2] for line in lines]))
                 continue
             row = {"kind": "list", "text": render_lines(lines), "items": [list(line) for line in lines]}
         elif kind == "table":
@@ -311,8 +394,7 @@ def assemble(blocks, rule):
             if not any(cell for cells in grid for cell in cells):
                 notes.append({"note": "empty table left out", "path": here})
                 continue
-            row = {"kind": "table", "text": "\n".join(([caption] if caption else []) +
-                                                      [" | ".join(cells) for cells in grid]), "cells": grid}
+            row = {"kind": "table", "text": table_text(caption, grid), "cells": grid}
             if caption:
                 row["caption"] = caption
         else:
@@ -322,6 +404,10 @@ def assemble(blocks, rule):
             continue
         row["path"] = here
         rows.append(row)
+    close_section()
+    for note, texts in repeats:          # e.g. an "On this page" list whose every link is a heading kept below
+        if texts and all(plain(text) and plain(text).casefold() in kept_headings for text in texts):
+            note["repeats"] = "kept headings"
     return rows, notes
 
 
@@ -473,10 +559,13 @@ class TreeWalk:
     # elements
     def kept(self, element):
         """False for an element that is left out, after noting what that leaves out."""
-        if not left_out(element.tag, element.attrib, self.rule):
+        rule = left_out(element.tag, element.attrib, self.rule)
+        if not rule:
             return True
         for media in element.iter(*MEDIA):      # the element itself, and media inside a left-out region
             self.blocks.append(("note", media_note(media.tag, media.attrib)))
+        if element.tag not in TEXTLESS:
+            self.blocks.append(("dropped", rule, dropped_text(element)))
         return False
 
     def element(self, element):
@@ -676,6 +765,25 @@ class TreeWalk:
         self.blocks.append(("table", caption, tree_grid(head + body + foot)))
 
 
+def dropped_text(element):
+    """All text inside a left-out element (not inside script, style, svg and the like), blocks kept apart."""
+    parts = []
+
+    def walk(node):
+        if node.text:
+            parts.append(node.text)
+        for child in node:
+            if isinstance(child.tag, str) and child.tag not in TEXTLESS:
+                gap = child.tag in BLOCKS or child.tag == "br"
+                parts.append(" " if gap else "")
+                walk(child)
+                parts.append(" " if gap else "")
+            if child.tail:
+                parts.append(child.tail)
+    walk(element)
+    return plain("".join(parts))
+
+
 def tree_grid(rows):
     """HTML's table model: each cell takes the first free slot; spans fill every slot they cover."""
     taken = {}
@@ -748,6 +856,9 @@ class Frame:
     region: bool = False
     skipped: bool = False
     state: object = None
+    dropped: str | None = None     # the rule that left this element out, when its text is being collected
+    textless: bool = False         # inside a left-out region: an element whose text is not page text
+    gap: bool = False              # inside a left-out region: a block, which keeps its text apart
 
 
 @dataclass
@@ -783,6 +894,8 @@ class StreamWalk(HTMLParser):
         self.jump = None
         self.jump_item = None
         self.link_open = 0
+        self.drop = None                     # text of the left-out region now open, if it is listed
+        self.drop_textless = 0
 
     # tokens -----------------------------------------------------------------------------------------------
     def handle_startendtag(self, tag, attrs):
@@ -803,17 +916,27 @@ class StreamWalk(HTMLParser):
             frame.role = "hidden"
             if tag in MEDIA:                    # media inside a left-out region are noted too
                 self.blocks.append(("note", media_note(tag, attributes)))
+            if self.drop is not None:
+                if tag in TEXTLESS:
+                    frame.textless = True
+                    self.drop_textless += 1
+                elif tag in BLOCKS or tag == "br":
+                    frame.gap = True
+                    self.drop.append(" ")
         elif not self.region and not hit:
             frame.role = "outside"
         else:
             if not self.region:
                 frame.region = True
                 self.region += 1
-            if left_out(tag, attributes, self.rule):
+            rule = left_out(tag, attributes, self.rule)
+            if rule:
                 frame.skipped, frame.role = True, "hidden"
                 self.skip += 1
                 if tag in MEDIA:
                     self.blocks.append(("note", media_note(tag, attributes)))
+                if tag not in TEXTLESS:
+                    frame.dropped, self.drop, self.drop_textless = rule, [], 0
             else:
                 self.start(frame, tag, attributes)
         if tag in VOID:
@@ -844,6 +967,8 @@ class StreamWalk(HTMLParser):
 
     def handle_data(self, data):
         if not self.region or self.skip:
+            if self.skip and self.drop is not None and not self.drop_textless:
+                self.drop.append(data)
             return
         if self.pre is not None:
             self.pre.append(data)
@@ -1134,6 +1259,13 @@ class StreamWalk(HTMLParser):
                 self.emit(text)
         elif role == "block":
             self.flush()
+        if frame.textless:
+            self.drop_textless -= 1
+        if frame.gap and self.drop is not None:
+            self.drop.append(" ")
+        if frame.dropped:
+            self.blocks.append(("dropped", frame.dropped, plain("".join(self.drop))))
+            self.drop = None
         if frame.skipped:
             self.skip -= 1
         if frame.region:
@@ -1273,7 +1405,20 @@ def check(data, rule, charset=None):
         return None, None, [], "; ".join(dict.fromkeys(refusals))
     differences = compare(results[0], results[1])
     rows, notes = results[0]
-    return rows, notes, differences, None
+    if differences:
+        return rows, notes, differences, None
+    blocked = []
+    for note in notes:                   # left-out text with a safety word fails the page unless it was reviewed
+        if note["note"] == "left out" and note["safety"] and not note.get("repeats"):
+            if note["sha256"] in rule.allow:
+                note["allowed"] = True
+            else:
+                blocked.append(note)
+    if blocked:
+        return None, notes, [], "left-out text holds a safety word: " + "; ".join(
+            f"{n['rule']}{' ' + repr(n['heading']) if 'heading' in n else ''} ({', '.join(n['safety'])}) "
+            f"sha256 {n['sha256']}: {n['text'][:80]!r}" for n in blocked)
+    return rows, notes, [], None
 
 
 def page_rows(rows, entry, url):
@@ -1342,9 +1487,12 @@ def page(entry, register_dir, files_dir):
         return dict(result, reason=str(error)), None
     result["selector"] = rule.describe()
     rows, notes, differences, refusal = check(data, rule, charset_of(entry))
+    if notes is not None:                # every left-out region is listed, whether the page passes or not
+        result.update(leftOut=[n for n in notes if n["note"] == "left out"],
+                      notes=[n for n in notes if n["note"] != "left out"])
     if refusal:
         return dict(result, reason=refusal), None
-    result.update(notes=notes, rows=len(rows))
+    result["rows"] = len(rows)
     if differences:
         return dict(result, reason="parse check: the two extractions differ", differences=differences), None
     if not rows:
