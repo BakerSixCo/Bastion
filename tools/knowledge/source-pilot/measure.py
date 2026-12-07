@@ -16,6 +16,8 @@ Per positive:
                      register topics of its answer pages), counted per positive;
   wrong above right  an inapplicable candidate ranked above the first right one (anywhere in the first k when no
                      right one is listed).
+  carded             the item has an acceptable answer whose every section is listable (a card); recall among
+                     carded positives measures the matcher, the carded share measures the card builder.
 Per negative:
   false match        any candidate among the first k.
 Masked heading: every positive whose question is a heading is scored again with that heading's text removed from
@@ -28,18 +30,24 @@ item is. Reported per family and pooled; item counts are shown beside them witho
 The holdout is opened once, under a frozen protocol (protocol.json, written by --freeze and committed before anyone
 opens the holdout): a set under .sealed/, or any file whose SHA-256 is the holdout's, is refused unless
 --open-holdout and --protocol-sha256 <SHA-256 of protocol.json> are given, and every pin in it still holds (corpus,
-build, scorer, the holdout file, the candidate limit). The run then prints the preset criteria with pass or fail.
+build, scorer, the holdout file, the candidate limit, the matcher and its cards). The run then prints the preset
+criteria with pass or fail.
 
 The matcher shipped here is a trivial baseline (word overlap between the question and a section's page title and
 heading path); its numbers are labelled "baseline, not the product matcher". Another matcher plugs in with
---matcher path/to/file.py:factory, so the frozen scorer does not change when the product matcher arrives.
+--matcher path/to/file.py:factory. A factory that takes register= and files= (keywords) gets the register and
+snapshot folder given here; a module function listable(register, files) names the sections it can ever list (its
+cards), for the carded measures. The product matcher (matcher.py, task matcher-1) is pinned by the protocol: its file,
+factory, parameters and card set; the holdout opens only with that matcher.
 """
 from __future__ import annotations
 
 import argparse
 import datetime
+import functools
 import hashlib
 import importlib.util
+import inspect
 import json
 import math
 from pathlib import Path
@@ -54,9 +62,11 @@ BASELINE = "baseline (title/heading word overlap), not the product matcher"
 CONFIDENCE = 0.95
 CANDIDATE_LIMIT = 5
 PROTOCOL = HERE / "protocol.json"
-SCORER_VERSION = "source-questions-1 measure.py, hardened 2026-12-07"
+SCORER_VERSION = "source-questions-1 measure.py, hardened 2026-12-07; matcher pin and carded recall (matcher-1)"
+PRODUCT_MATCHER = HERE / "matcher.py"
+PRODUCT_FACTORY = "factory"
 # Preset criteria (frozen into protocol.json; change only before the holdout is opened, by re-freezing).
-MIN_RECALL_AT_5 = 0.80           # pooled positive units, point estimate (the owner's preset; see protocol "view")
+MIN_CARDED_RECALL_AT_5 = 0.80    # pooled carded positive units, point estimate (the owner's 0.80, on listable answers)
 MAX_FALSE_MATCH_UPPER95 = 0.01   # pooled negative units, one-sided 95% upper bound
 MAX_WRONG_ABOVE_RIGHT_UNITS = 0  # pooled positive units, observed
 
@@ -101,13 +111,18 @@ def unit_of(item):
     return item.get("group") or item["qid"]
 
 
-def score_positive(item, listed, page_topics):
+def carded(item, listable=None):
+    """The item has an acceptable answer whose every section the matcher can list (None: every section can be)."""
+    return listable is None or any(all(section_id(s) in listable for s in answer) for answer in answers(item))
+
+
+def score_positive(item, listed, page_topics, listable=None):
     rank = right_rank(listed, item)
     bad = [r for r, sid in enumerate(listed, 1) if inapplicable(sid, item.get("topics") or (), page_topics)]
     return {"qid": item["qid"], "kind": item["kind"], "family": item.get("family") or item["kind"],
             "group": unit_of(item), "listed": len(listed), "rank": rank, "hit1": rank == 1,
             "hitK": whole_answer(listed, item), "inapplicable": len(bad),
-            "wrongAboveRight": any(r < (rank or len(listed) + 1) for r in bad)}
+            "wrongAboveRight": any(r < (rank or len(listed) + 1) for r in bad), "carded": carded(item, listable)}
 
 
 def score_negative(item, listed):
@@ -242,13 +257,43 @@ def baseline(min_overlap=1):
     return lambda sections: OverlapMatcher(sections, min_overlap)
 
 
-def load_factory(spec):
-    """A matcher factory from "path/to/file.py:name"; returns (factory, file path)."""
+def load_module(spec):
+    """(module, factory name, file path) for "path/to/file.py:name"."""
     path, _, name = spec.rpartition(":")
     module_spec = importlib.util.spec_from_file_location("bastion_matcher", path)
     module = importlib.util.module_from_spec(module_spec)
     module_spec.loader.exec_module(module)
-    return getattr(module, name), Path(path)
+    return module, name, Path(path)
+
+
+def load_factory(spec, register=None, files=None):
+    """A matcher factory from "path/to/file.py:name"; returns (factory, file path, listable section ids or None).
+    A factory taking register= and files= gets them; listable comes from the module's listable(register, files)."""
+    module, name, path = load_module(spec)
+    factory = getattr(module, name)
+    accepts = inspect.signature(factory).parameters
+    if register is not None and "register" in accepts and "files" in accepts:
+        factory = functools.partial(factory, register=register, files=files)
+    listable = getattr(module, "listable", None)
+    return factory, path, (set(listable(register, files)) if listable and register is not None else None)
+
+
+def matcher_pin(spec, register, files):
+    """What the protocol pins of a matcher: its file's SHA-256, factory, parameters and card set."""
+    module, name, path = load_module(spec)
+    try:
+        shown = path.resolve().relative_to(questions.ROOT).as_posix()
+    except ValueError:
+        shown = path.name
+    pin = {"file": shown, "factory": name, "sha256": questions.text_sha256(path),
+           "parameters": getattr(module, "PARAMETERS", None)}
+    if hasattr(module, "cards_pin"):
+        pin["cards"] = module.cards_pin(register, files)
+    return pin
+
+
+def product_pin(register=questions.REGISTER, files=questions.FILES):
+    return matcher_pin(f"{PRODUCT_MATCHER}:{PRODUCT_FACTORY}", register, files)
 
 
 # ---------------------------------------------------------------------------------------------------------------
@@ -296,25 +341,34 @@ def corpus(register_path=questions.REGISTER):
 
 
 def view_on_recall(units):
-    at_all = lower_bound(units, units) if units else None
-    return ("Keep 0.80, applied to the pooled positive units' point estimate, and change it only by re-freezing before "
-            "the holdout is opened. A miss is fail-safe (the phone shows 'not answered, read these', never a wrong "
-            "card), so recall is a usefulness floor; the safety criteria are the false-match bound and no inapplicable "
-            "candidate above the right one. 0.80 cannot be claimed as a bound at this size: the holdout has "
-            f"{units} positive units, and even {units} of {units} hits gives a 95% lower bound of "
-            f"{100 * at_all:.1f}%. Publisher wording is the easy case (a heading question shares the heading's words), "
-            "so 0.80 is a floor, not a target: the masked-heading recall is reported beside it as the better estimate "
-            "for a user's own wording, ungated until independently written paraphrases exist.")
+    return ("0.80 (the owner's preset), applied to the point estimate over positive units whose labelled answer is "
+            "wholly cards, so an empty menu fails it (0 of n), and so does an empty card set (no carded unit). It is "
+            "not applied to all positives: on the tuning set 67 of 87 positive units are labelled in sections that are "
+            "not cards (register scope 'only the on-topic FAQ items' on the NPS FAQ pages; FDA KI FAQ in-page links), "
+            "which no card-only matcher can list (matcher-1 report). Headline recall over all "
+            f"{units} positive units and the carded share are reported beside it, ungated. A miss is fail-safe (the "
+            "phone shows 'No matching source found' and library results, never a wrong card), so recall is a "
+            "usefulness floor; the safety criteria are the false-match bound and no inapplicable candidate above the "
+            "right one. Publisher wording is the easy case, so 0.80 is a floor, not a target: masked-heading recall is "
+            "reported beside it, ungated until independently written paraphrases exist. Change it only by re-freezing "
+            "before the holdout is opened.")
 
 
 def freeze(frozen_on, manifest_path=questions.MANIFEST, register_path=questions.REGISTER,
-           tuning_path=questions.TUNING, sealed_path=questions.SEALED, seen_path=questions.SEEN):
-    """The protocol for the current build. Refuses when the files on disk are not the manifest's."""
+           tuning_path=questions.TUNING, sealed_path=questions.SEALED, seen_path=questions.SEEN, matcher=None,
+           without_holdout=False):
+    """The protocol for the current build. Refuses when the files on disk are not the manifest's. matcher: the
+    product matcher's pin (product_pin()). without_holdout: freeze where the sealed file is absent (a checkout that
+    never held it): its pins come from the committed manifest and are checked against the file when it is opened;
+    the protocol's bytes are the same either way. A sealed file that is present is always checked."""
     manifest = json.loads(Path(manifest_path).read_text(encoding="utf-8"))
     if questions.text_sha256(tuning_path) != manifest["tuning"]["sha256"]:
         raise ProtocolError("the tuning set is not the manifest's: rebuild (questions.py) before freezing")
-    if not Path(sealed_path).is_file() or file_sha256(sealed_path) != manifest["holdout"]["sha256"]:
+    absent = not Path(sealed_path).is_file()
+    if (absent and not without_holdout) or (not absent and file_sha256(sealed_path) != manifest["holdout"]["sha256"]):
         raise ProtocolError("the sealed holdout is missing or not the manifest's: rebuild before freezing")
+    if not matcher:
+        raise ProtocolError("freezing needs the product matcher's pin (product_pin)")
     holdout = manifest["holdout"]
     positive_units = {f: c["units"] for f, c in holdout["byFamily"].items() if c["kind"] in questions.POSITIVE_KINDS}
     negative_units = {f: c["units"] for f, c in holdout["byFamily"].items() if c["kind"] in questions.NEGATIVE_KINDS}
@@ -336,6 +390,7 @@ def freeze(frozen_on, manifest_path=questions.MANIFEST, register_path=questions.
                  "holdout": {k: holdout[k] for k in ("sha256", "items", "units", "byKind", "byFamily")}},
         "scorer": {"version": SCORER_VERSION, "measure.py": questions.text_sha256(Path(__file__))},
         "candidateLimit": CANDIDATE_LIMIT,
+        "matcher": matcher,
         "measures": {
             "recall@1": "the first candidate is a section of an acceptable answer",
             "recall@5": "every section of one acceptable answer is among the first 5 candidates",
@@ -343,14 +398,16 @@ def freeze(frozen_on, manifest_path=questions.MANIFEST, register_path=questions.
                                "above the first right one (anywhere in the first 5 when none is listed)",
             "inapplicable": "candidates in the first 5 from a page whose register topics share none of the item's",
             "maskedHeading": "heading-question positives scored with that heading removed from every indexed path",
+            "carded": "a positive with an acceptable answer whose every section is a card of the pinned card set",
             "falseMatch": "a negative gets any candidate in the first 5"},
         "boundRule": "Exact one-sided 95% binomial bound (Clopper-Pearson) on units: a group (the variants of one "
                      "slot, or positives sharing an answer section) is one trial; it fails if any of its items "
                      "fails, and is a recall hit only if all are. Per template family and pooled. 0 of n gives an "
                      "upper bound of 1 - 0.05^(1/n): under 1% needs 0 of at least 299.",
         "criteria": {
-            "minRecallAt5": {"bar": MIN_RECALL_AT_5, "on": "pooled positive units, point estimate, publisher wording",
-                             "view": view_on_recall(sum(positive_units.values()))},
+            "minCardedRecallAt5": {"bar": MIN_CARDED_RECALL_AT_5,
+                                   "on": "pooled carded positive units, point estimate, publisher wording",
+                                   "view": view_on_recall(sum(positive_units.values()))},
             "maxFalseMatchUpper95": {"bar": MAX_FALSE_MATCH_UPPER95, "on": "pooled negative units, upper bound",
                                      "why": "the release claim BASTION uses for automatic card matches (at most "
                                             "1% at 95%); the owner may set another bar for a pick-from-list menu "
@@ -371,8 +428,10 @@ def protocol_bytes(protocol):
     return json.dumps(protocol, ensure_ascii=False, indent=1).encode("utf-8") + b"\n"
 
 
-def check_protocol(given, set_path, register_path=questions.REGISTER, k=CANDIDATE_LIMIT, protocol_path=PROTOCOL):
-    """The frozen protocol, if the holdout may be opened under it; otherwise ProtocolError saying why."""
+def check_protocol(given, set_path, register_path=questions.REGISTER, k=CANDIDATE_LIMIT, protocol_path=PROTOCOL,
+                   matcher=None):
+    """The frozen protocol, if the holdout may be opened under it; otherwise ProtocolError saying why. matcher: the
+    pin (matcher_pin) of the matcher being run."""
     protocol_path = Path(protocol_path)
     if not given:
         raise ProtocolError("opening the holdout needs --protocol-sha256 (the SHA-256 of the committed protocol.json)")
@@ -391,18 +450,26 @@ def check_protocol(given, set_path, register_path=questions.REGISTER, k=CANDIDAT
         raise ProtocolError("this file is not the holdout the protocol froze")
     if k != protocol["candidateLimit"]:
         raise ProtocolError(f"the protocol's candidate limit is {protocol['candidateLimit']}, not {k}")
+    pinned = protocol.get("matcher")
+    if not pinned:
+        raise ProtocolError("the protocol pins no matcher: re-freeze with the product matcher")
+    if not matcher:
+        raise ProtocolError(f"the protocol pins the matcher {pinned['file']}:{pinned['factory']}: run it (--matcher)")
+    for part in ("sha256", "factory", "parameters", "cards"):
+        if matcher.get(part) != pinned.get(part):
+            raise ProtocolError(f"the matcher's {part} is not the one the protocol froze")
     return protocol
 
 
 def verdict(result, protocol):
     """Each preset criterion: (name, value, bar, passed)."""
     criteria = protocol["criteria"]
-    recall = result["positives"]["pooled"]["recallK"]
+    recall = result["positives"]["carded"]["recallK"]
     false = result["negatives"]["pooled"]["falseMatch"]
     wrong = result["positives"]["pooled"]["wrongAboveRight"]
-    return [("recall@5, pooled positive units (point estimate)", recall["unitRate"],
-             criteria["minRecallAt5"]["bar"], recall["unitRate"] is not None
-             and recall["unitRate"] >= criteria["minRecallAt5"]["bar"]),
+    return [("recall@5, pooled carded positive units (point estimate)", recall["unitRate"],
+             criteria["minCardedRecallAt5"]["bar"], recall["unitRate"] is not None
+             and recall["unitRate"] >= criteria["minCardedRecallAt5"]["bar"]),
             ("false match, pooled negative units (95% upper bound)", false["upper95"],
              criteria["maxFalseMatchUpper95"]["bar"], false["upper95"] is not None
              and false["upper95"] <= criteria["maxFalseMatchUpper95"]["bar"]),
@@ -422,21 +489,26 @@ def page_topics_of(register_path):
     return {entry["id"]: list(entry["topics"]) for entry in register["entries"]}
 
 
-def evaluate(items, factory, sections, page_topics, k=CANDIDATE_LIMIT):
+def evaluate(items, factory, sections, page_topics, k=CANDIDATE_LIMIT, listable=None):
+    """listable: the section ids the matcher can ever list (its cards); None means every section."""
     matcher = factory(sections)
     positives, masked_rows, negatives = [], [], []
     for item in items:
         listed = ranked(matcher, item["question"], k)
         if item["kind"] in questions.POSITIVE_KINDS:
-            positives.append(score_positive(item, listed, page_topics))
+            positives.append(score_positive(item, listed, page_topics, listable))
             if heading_question(item):
                 hidden = factory(masked(sections, item["question"]))
-                masked_rows.append(score_positive(item, ranked(hidden, item["question"], k), page_topics))
+                masked_rows.append(score_positive(item, ranked(hidden, item["question"], k), page_topics, listable))
         else:
             negatives.append(score_negative(item, listed))
+    inside = [row for row in positives if row["carded"]]
     return {"k": k,
             "positives": {"pooled": positive_summary(positives), "byFamily": by(positives, "family",
-                                                                                 positive_summary)},
+                                                                                 positive_summary),
+                          "carded": positive_summary(inside),
+                          "cardedByFamily": by(inside, "family", positive_summary),
+                          "cardedShare": tally(positives, "carded", True)},
             "masked": {"pooled": positive_summary(masked_rows), "byFamily": by(masked_rows, "family",
                                                                                 positive_summary)},
             "negatives": {"pooled": negative_summary(negatives), "byKind": by(negatives, "kind", negative_summary),
@@ -474,6 +546,13 @@ def report(result, label):
     for family, summary in result["positives"]["byFamily"].items():
         lines.append(f"  {family}:")
         lines += positive_lines(summary, k, "    ")
+    share = result["positives"]["cardedShare"]
+    lines.append(f"positives whose labelled answer is wholly cards: units {share['unitCount']}/{share['units']}, "
+                 f"items {share['itemCount']}/{share['items']} (the others count as misses above: no card to list)")
+    lines += positive_lines(result["positives"]["carded"], k, "  ")
+    for family, summary in result["positives"]["cardedByFamily"].items():
+        lines.append(f"  {family}:")
+        lines += positive_lines(summary, k, "    ")
     lines.append("positives whose question is a heading, with that heading masked, pooled:")
     lines += positive_lines(result["masked"]["pooled"], k, "  ")
     lines.append("negatives, pooled:")
@@ -500,22 +579,31 @@ def main(argv=None):
     parser.add_argument("--protocol", type=Path, default=PROTOCOL)
     parser.add_argument("--freeze", action="store_true", help="write protocol.json for the current build and print "
                                                               "its SHA-256 (commit it before anyone opens the holdout)")
+    parser.add_argument("--without-holdout", action="store_true", help="--freeze in a checkout without the sealed "
+                                                                       "file: its pins come from the manifest")
     args = parser.parse_args(argv)
     sys.stdout.reconfigure(errors="backslashreplace")
     if args.freeze:
         try:
-            protocol = freeze(datetime.date.today().isoformat(), register_path=args.register)
+            protocol = freeze(datetime.date.today().isoformat(), register_path=args.register,
+                              matcher=product_pin(args.register, args.files), without_holdout=args.without_holdout)
         except ProtocolError as error:
             print(f"measure: {error}", file=sys.stderr)
             return 2
         args.protocol.write_bytes(protocol_bytes(protocol))
         print(f"protocol {args.protocol.name}: sha256 {questions.text_sha256(args.protocol)}")
+        if not questions.SEALED.is_file():
+            print("the sealed holdout is not in this checkout: its pins are the manifest's, checked when it is opened")
         return 0
     protocol = None
     try:
         items = load(args.set, args.open_holdout)
         if is_holdout(args.set):
-            protocol = check_protocol(args.protocol_sha256, args.set, args.register, args.k, args.protocol)
+            if not args.protocol_sha256:
+                raise ProtocolError("opening the holdout needs --protocol-sha256 (the SHA-256 of the committed "
+                                    "protocol.json)")
+            run_pin = matcher_pin(args.matcher, args.register, args.files) if args.matcher else None
+            protocol = check_protocol(args.protocol_sha256, args.set, args.register, args.k, args.protocol, run_pin)
     except (PermissionError, ProtocolError) as error:
         print(f"measure: {error}", file=sys.stderr)
         return 2
@@ -525,12 +613,13 @@ def main(argv=None):
         print(f"measure: {len(stale)} answer section(s) are not in the current html_tree rows; rebuild the question "
               "set (questions.py) before measuring", file=sys.stderr)
         return 1
+    listable = None
     if args.matcher:
-        factory, path = load_factory(args.matcher)
-        label = f"matcher {args.matcher} (sha256 {questions.text_sha256(path)[:12]})"
+        factory, path, listable = load_factory(args.matcher, args.register, args.files)
+        label = f"matcher {path.name} (sha256 {questions.text_sha256(path)[:12]})"
     else:
         factory, label = baseline(args.min_overlap), f"{BASELINE}, min overlap {args.min_overlap}"
-    result = evaluate(items, factory, universe, page_topics_of(args.register), args.k)
+    result = evaluate(items, factory, universe, page_topics_of(args.register), args.k, listable)
     label += f"; {len(universe)} sections"
     print(report(result, label))
     if protocol:

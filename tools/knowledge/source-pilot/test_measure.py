@@ -37,6 +37,10 @@ def fixed(table):
     return lambda question: [m.section_id(s) for s in table.get(question, [])]
 
 
+PIN = {"file": "tools/knowledge/source-pilot/matcher.py", "factory": "factory", "sha256": "a" * 64,
+       "parameters": {"limit": 5}, "cards": {"sha256": "b" * 64, "cards": 2}}
+
+
 def score(item, ranked, k=5):
     return m.score_positive(item, m.ranked(fixed({item["question"]: ranked}), item["question"], k), TOPICS)
 
@@ -142,6 +146,17 @@ class Baseline(unittest.TestCase):
         self.assertEqual(result["negatives"]["pooled"]["falseMatch"]["unitCount"], 1)
         self.assertIn("recall@5", m.report(result, "test"))
 
+    def test_carded_recall_counts_only_positives_whose_answer_is_wholly_cards(self):
+        sections = [dict(A, title="Heat-related Illnesses"), dict(C, title="Venomous Snakes")]
+        items = [positive("1", "Heat stroke?", [A]), positive("2", "Snake bites?", [C], topics=("Snakebite",)),
+                 positive("3", "Heat and snakes?", [A, C])]
+        result = m.evaluate(items, m.baseline(), sections, TOPICS, 5, listable={m.section_id(A)})
+        share = result["positives"]["cardedShare"]
+        self.assertEqual((share["units"], share["unitCount"]), (3, 1))
+        self.assertEqual(result["positives"]["carded"]["recallK"]["units"], 1)
+        everything = m.evaluate(items, m.baseline(), sections, TOPICS, 5)
+        self.assertEqual(everything["positives"]["cardedShare"]["unitCount"], 3)   # no listable: every section
+
 
 class Holdout(unittest.TestCase):
     def test_a_sealed_file_is_refused_unless_opened_on_purpose(self):
@@ -183,14 +198,15 @@ class Protocol(unittest.TestCase):
         self.folder.cleanup()
 
     def frozen(self):
-        return m.freeze("2026-12-07", self.manifest, m.questions.REGISTER, self.tuning, self.sealed, self.seen)
+        return m.freeze("2026-12-07", self.manifest, m.questions.REGISTER, self.tuning, self.sealed, self.seen,
+                        matcher=PIN)
 
     def write(self, protocol):
         self.protocol.write_bytes(m.protocol_bytes(protocol))
         return m.questions.text_sha256(self.protocol)
 
-    def check(self, given, k=5):
-        return m.check_protocol(given, self.sealed, m.questions.REGISTER, k, self.protocol)
+    def check(self, given, k=5, matcher=PIN):
+        return m.check_protocol(given, self.sealed, m.questions.REGISTER, k, self.protocol, matcher)
 
     def test_the_holdout_opens_only_with_the_frozen_protocols_hash(self):
         given = m.questions.text_sha256(self.protocol)
@@ -202,7 +218,7 @@ class Protocol(unittest.TestCase):
     def test_a_protocol_edited_after_freezing_is_refused(self):
         given = m.questions.text_sha256(self.protocol)
         edited = self.frozen()
-        edited["criteria"]["minRecallAt5"]["bar"] = 0.5
+        edited["criteria"]["minCardedRecallAt5"]["bar"] = 0.5
         self.write(edited)
         with self.assertRaisesRegex(m.ProtocolError, "changed after it was frozen"):
             self.check(given)
@@ -218,6 +234,37 @@ class Protocol(unittest.TestCase):
                 self.check(self.write(protocol))
         with self.assertRaisesRegex(m.ProtocolError, "candidate limit"):
             self.check(self.write(self.frozen()), k=10)
+
+    def test_the_holdout_opens_only_with_the_pinned_matcher(self):
+        given = self.write(self.frozen())
+        self.assertEqual(self.check(given)["matcher"], PIN)
+        with self.assertRaisesRegex(m.ProtocolError, "run it"):
+            self.check(given, matcher=None)
+        for part, value in (("sha256", "0" * 64), ("factory", "other"), ("parameters", {"limit": 6}),
+                            ("cards", {"sha256": "0" * 64, "cards": 2})):
+            with self.assertRaisesRegex(m.ProtocolError, part, msg=part):
+                self.check(given, matcher=dict(PIN, **{part: value}))
+        unpinned = self.frozen()
+        del unpinned["matcher"]
+        with self.assertRaisesRegex(m.ProtocolError, "pins no matcher"):
+            self.check(self.write(unpinned))
+
+    def test_freezing_needs_the_matchers_pin(self):
+        with self.assertRaisesRegex(m.ProtocolError, "matcher"):
+            m.freeze("2026-12-07", self.manifest, m.questions.REGISTER, self.tuning, self.sealed, self.seen)
+
+    def test_freezing_without_the_sealed_file_is_explicit_and_gives_the_same_bytes(self):
+        present = m.protocol_bytes(self.frozen())
+        missing = Path(self.folder.name) / "elsewhere" / "holdout.jsonl"
+        with self.assertRaisesRegex(m.ProtocolError, "sealed holdout"):
+            m.freeze("2026-12-07", self.manifest, m.questions.REGISTER, self.tuning, missing, self.seen, matcher=PIN)
+        absent = m.freeze("2026-12-07", self.manifest, m.questions.REGISTER, self.tuning, missing, self.seen,
+                          matcher=PIN, without_holdout=True)
+        self.assertEqual(m.protocol_bytes(absent), present)
+        self.sealed.write_text(json.dumps(negative("9", "other")) + "\n", encoding="utf-8")
+        with self.assertRaisesRegex(m.ProtocolError, "sealed holdout"):     # a present file is always checked
+            m.freeze("2026-12-07", self.manifest, m.questions.REGISTER, self.tuning, self.sealed, self.seen,
+                     matcher=PIN, without_holdout=True)
 
     def test_a_changed_holdout_file_is_refused(self):
         given = m.questions.text_sha256(self.protocol)
@@ -245,7 +292,9 @@ class Protocol(unittest.TestCase):
 
     def test_the_protocol_states_its_criteria_and_trials(self):
         protocol = self.frozen()
-        self.assertEqual(protocol["criteria"]["minRecallAt5"]["bar"], 0.80)
+        self.assertEqual(protocol["criteria"]["minCardedRecallAt5"]["bar"], 0.80)
+        self.assertNotIn("minRecallAt5", protocol["criteria"])
+        self.assertEqual(protocol["matcher"], PIN)
         self.assertEqual(protocol["candidateLimit"], 5)
         self.assertEqual(protocol["trials"]["pooled"], {"positive": 1, "negative": 1})
         self.assertIn("Clopper-Pearson", protocol["boundRule"])
@@ -265,8 +314,15 @@ class Committed(unittest.TestCase):
         self.assertEqual(protocol["scorer"]["measure.py"], m.questions.text_sha256(Path(m.__file__)))
         self.assertEqual(protocol["sets"]["holdout"]["sha256"], manifest["holdout"]["sha256"])
         self.assertEqual(protocol["sets"]["tuning"]["sha256"], manifest["tuning"]["sha256"])
-        self.assertEqual((protocol["candidateLimit"], protocol["criteria"]["minRecallAt5"]["bar"]),
-                         (m.CANDIDATE_LIMIT, m.MIN_RECALL_AT_5))
+        self.assertEqual((protocol["candidateLimit"], protocol["criteria"]["minCardedRecallAt5"]["bar"]),
+                         (m.CANDIDATE_LIMIT, m.MIN_CARDED_RECALL_AT_5))
+        import matcher
+        pinned = protocol["matcher"]
+        self.assertEqual((pinned["file"], pinned["factory"]), ("tools/knowledge/source-pilot/matcher.py", "factory"))
+        self.assertEqual(pinned["sha256"], m.questions.text_sha256(m.PRODUCT_MATCHER))
+        self.assertEqual(pinned["parameters"], matcher.PARAMETERS)
+        self.assertEqual(pinned["cards"]["builder"], m.questions.text_sha256(matcher.SOURCE_CARDS))
+        self.assertEqual(pinned["cards"]["buildDate"], matcher.CARD_DATE)
         self.assertEqual(protocol["claimScope"], "the tested template families and pages, not all questions")
 
 
