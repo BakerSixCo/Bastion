@@ -122,21 +122,43 @@ def source_entry(entries, name, sha256):
     return candidates[0]
 
 
-def build(args):
-    plan_file = args.plan or args.kit / "phone-plan.json"
-    plan = read_json(plan_file)
-    tree = read_json(args.tree)
-    labels = read_json(args.overlap)
+def accepted_inputs(tree, labels):
+    """Reject anything but an accepted v0 section tree and a full (not preview) overlap map."""
     if tree.get("accepted") is not True or tree.get("schemaVersion") != 0:
         raise ValueError("section tree must be an accepted v0 export")
     if labels.get("mode") != "map" or labels.get("preview") is not False:
         raise ValueError("expected a full overlap map")
-    sources = by_digest(read_json(args.register))
+
+
+def overlap_relations(labels):
+    """Overlap group per section id, and the see-also neighbours of each section id."""
     groups = {key:group["id"] for group in labels["groups"] for key in group["sections"]}
     related = defaultdict(set)
     for edge in labels["links"]:
         related[edge["a"]].add(edge["b"])
         related[edge["b"]].add(edge["a"])
+    return groups, related
+
+
+def section_file(tree_file, data):
+    """The accepted per-PDF section file of one tree entry, checked against its recorded digest."""
+    versions = data["parser_versions"]
+    if not ROLES <= versions.keys() or not all(isinstance(v,str) and v.strip() for v in versions.values()):
+        raise ValueError(f"{data['doc']}: missing headings, tables or boxes parser versions")
+    tree_path = tree_file.parent / contained(tree_file.parent,data["file"])
+    if file_digest(tree_path) != data["sections_sha256"]:
+        raise ValueError(f"{data['doc']}: accepted section file digest mismatch")
+    return tree_path, versions
+
+
+def build(args):
+    plan_file = args.plan or args.kit / "phone-plan.json"
+    plan = read_json(plan_file)
+    tree = read_json(args.tree)
+    labels = read_json(args.overlap)
+    accepted_inputs(tree, labels)
+    sources = by_digest(read_json(args.register))
+    groups, related = overlap_relations(labels)
     chosen = [r for r in plan["items"] if r["phone"].startswith("docs/")
               and r["phone"].lower().endswith(".pdf")]
     if not chosen or len({row["sha256"] for row in chosen}) != len(chosen):
@@ -164,12 +186,7 @@ def build(args):
             if file_digest(source) != sha256:
                 raise ValueError(f"{name}: source PDF hash differs from the phone plan")
             data = input_index[name,sha256]
-            versions = data["parser_versions"]
-            if not ROLES <= versions.keys() or not all(isinstance(v,str) and v.strip() for v in versions.values()):
-                raise ValueError(f"{name}: missing headings, tables or boxes parser versions")
-            tree_path = args.tree.parent / contained(args.tree.parent,data["file"])
-            if file_digest(tree_path) != data["sections_sha256"]:
-                raise ValueError(f"{name}: accepted section file digest mismatch")
+            tree_path, versions = section_file(args.tree, data)
             target = out / (sha256 + ".jsonl")
             found = checkpoint.execute("SELECT row_json FROM completed WHERE sha256=?", (sha256,)).fetchone()
             if found and target.is_file():

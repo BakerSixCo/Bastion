@@ -1,0 +1,1388 @@
+{
+ "schemaVersion": 1,
+ "about": "Medical terms for the Audience gate of tools/knowledge/source_cards.py (owner-session review 12-07: medical per unit, not per document). In a document whose register lists a medical subject area (the MEDICAL set of tools/kit/test_kit.py), a unit is medical when its heading path, its rows or its inherited rows match any term; a medical unit needs a lay source. When every area the register lists is medical (a medical manual), every unit is medical (fail-safe, audit 12-07): the terms decide only in documents that also list non-medical areas. The list is deliberately broad: a false 'medical' only keeps a unit of a trained-audience source off the card list, while a missed term would let one through. Python re syntax, matched case-insensitively (a (?-i:...) group is case-sensitive); the text is also matched with words joined across a line-end hyphen. test_source_cards.py checks every term against its examples (must match) and nonExamples (must not). Wider list (trinity 12-07, adopted from Gemini): water disinfection and purification, boiling, bleach, sanitation, latrines, foraging, edible and wild plants, mushrooms, berries, chemical exposure, contamination, radiation, carbon monoxide and lightning count as medical too. Audit 12-07 (30 cleared units, seed 20261207): mental status, physical or history findings and diagnosis count as medical too; 'diagnose' also matches equipment faults, which errs toward medical (fail-safe). From reading every unit the list cleared in two medical manuals and a second audit draw (12-07): trauma, coma and the Glasgow Coma Scale, laceration, lethargy, finger sweep, CBRN agents and combat stress count as medical too. Third audit draw (12-07, seed 20261209, 30 cleared units): 2 misses, maternal health and a shelter's birth plans for a pregnant woman, so maternal and perinatal care count as medical too.",
+ "terms": [
+  {
+   "id": "first-aid",
+   "flags": "i",
+   "regex": "\\bfirst[\\s-]*aid",
+   "examples": [
+    "Keep a first aid kit in the car.",
+    "First-aid for burns",
+    "FIRST AID"
+   ],
+   "nonExamples": [
+    "Aid stations open first.",
+    "First, find water."
+   ]
+  },
+  {
+   "id": "injury",
+   "flags": "i",
+   "regex": "\\binjur(?:y|ies|ed|e|es|ing)\\b",
+   "examples": [
+    "Check for injuries.",
+    "an injured hiker",
+    "Avoid injury."
+   ],
+   "nonExamples": [
+    "Do not jury-rig the stove.",
+    "The injunction was lifted."
+   ]
+  },
+  {
+   "id": "wound",
+   "flags": "i",
+   "regex": "\\bwound(?:s|ed)?\\b",
+   "examples": [
+    "Clean the wound.",
+    "wounded soldiers"
+   ],
+   "nonExamples": [
+    "Woundwort grows here.",
+    "Wind the clock."
+   ]
+  },
+  {
+   "id": "bleeding",
+   "flags": "i",
+   "regex": "\\bbleed(?:s|ing)?\\b|\\bbled\\b|\\bblood(?:y|ied)?\\b|\\bha?emorrhag\\w*",
+   "examples": [
+    "Stop the bleeding.",
+    "He bled for minutes.",
+    "blood loss",
+    "severe hemorrhage",
+    "haemorrhaging"
+   ],
+   "nonExamples": [
+    "Bloodroot is a plant.",
+    "Blend the mix."
+   ]
+  },
+  {
+   "id": "tourniquet",
+   "flags": "i",
+   "regex": "\\btourniquets?\\b",
+   "examples": [
+    "Apply a tourniquet.",
+    "Tourniquets save lives."
+   ],
+   "nonExamples": [
+    "Tour the site."
+   ]
+  },
+  {
+   "id": "fracture",
+   "flags": "i",
+   "regex": "\\bfractur(?:e|es|ed|ing)\\b|\\bbroken\\s+(?:bones?|arms?|legs?|ankles?|wrists?|necks?|backs?|hips?|ribs?|fingers?|toes?|jaws?|skulls?|collarbones?)\\b",
+   "examples": [
+    "a fractured leg",
+    "Splint a broken arm.",
+    "broken ribs"
+   ],
+   "nonExamples": [
+    "Fractional distillation",
+    "A broken branch"
+   ]
+  },
+  {
+   "id": "splint",
+   "flags": "i",
+   "regex": "\\bsplint(?:s|ed|ing|ers?)?\\b",
+   "examples": [
+    "Splint the leg.",
+    "a padded splint",
+    "Remove a splinter."
+   ],
+   "nonExamples": [
+    "Split the log.",
+    "Sprint to the car."
+   ]
+  },
+  {
+   "id": "burn",
+   "flags": "i",
+   "regex": "\\b(?:sun)?burn(?:s|ed|t|ing)?\\b|\\bscald(?:s|ed|ing)?\\b",
+   "examples": [
+    "Cool a burn.",
+    "a sunburn",
+    "burned skin",
+    "scalds",
+    "The fire is burning."
+   ],
+   "nonExamples": [
+    "Bureau of Land Management",
+    "Burnish the blade."
+   ]
+  },
+  {
+   "id": "cpr",
+   "flags": "i",
+   "regex": "\\bCPR\\b|\\bcardiopulmonary\\b|\\bresuscitat\\w*|\\bAEDs?\\b|\\bdefibrillat\\w*",
+   "examples": [
+    "Start CPR.",
+    "Use the AED.",
+    "resuscitation",
+    "defibrillator"
+   ],
+   "nonExamples": [
+    "The CPU is hot.",
+    "Aided by friends"
+   ]
+  },
+  {
+   "id": "breathing",
+   "flags": "i",
+   "regex": "\\bbreath(?:e|es|ed|ing|less|lessness)?\\b|\\bbreaths\\b|\\brespirat\\w*",
+   "examples": [
+    "Check breathing.",
+    "short of breath",
+    "respiratory distress",
+    "two rescue breaths"
+   ],
+   "nonExamples": [
+    "Breathable fabric keeps you dry."
+   ]
+  },
+  {
+   "id": "airway",
+   "flags": "i",
+   "regex": "\\bairways?\\b",
+   "examples": [
+    "Open the airway."
+   ],
+   "nonExamples": [
+    "Air the sleeping bag.",
+    "The airplane landed."
+   ]
+  },
+  {
+   "id": "choking",
+   "flags": "i",
+   "regex": "\\bchok(?:e|es|ed|ing)\\b",
+   "examples": [
+    "A choking child",
+    "If someone chokes"
+   ],
+   "nonExamples": [
+    "The chokecherry is ripe."
+   ]
+  },
+  {
+   "id": "shock",
+   "flags": "i",
+   "regex": "\\bshock\\b",
+   "examples": [
+    "Treat for shock.",
+    "signs of shock"
+   ],
+   "nonExamples": [
+    "Shockingly cold",
+    "Shocks absorb bumps."
+   ]
+  },
+  {
+   "id": "hypothermia",
+   "flags": "i",
+   "regex": "\\bhypotherm\\w*",
+   "examples": [
+    "Hypothermia can kill.",
+    "a hypothermic hiker"
+   ],
+   "nonExamples": [
+    "Thermal underwear"
+   ]
+  },
+  {
+   "id": "frostbite",
+   "flags": "i",
+   "regex": "\\bfrost[\\s-]*(?:bite|bites|bitten|nip|nipped)\\b",
+   "examples": [
+    "frostbite on the toes",
+    "frost-nipped ears"
+   ],
+   "nonExamples": [
+    "Frost on the tent."
+   ]
+  },
+  {
+   "id": "heat-illness",
+   "flags": "i",
+   "regex": "\\bheat[\\s-]*(?:stroke|exhaustion|cramps?|illness(?:es)?|rash|syncope|injur\\w*|related\\s+illness(?:es)?)\\b|\\bsun[\\s-]*stroke\\b|\\bhypertherm\\w*",
+   "examples": [
+    "Heat stroke is an emergency.",
+    "heat exhaustion",
+    "heat-related illness",
+    "hyperthermia"
+   ],
+   "nonExamples": [
+    "Heat the water.",
+    "The heat wave ended."
+   ]
+  },
+  {
+   "id": "dehydration",
+   "flags": "i",
+   "regex": "\\bdehydrat\\w*",
+   "examples": [
+    "Dehydration is common.",
+    "dehydrated hikers"
+   ],
+   "nonExamples": [
+    "Hydrate before the hike."
+   ]
+  },
+  {
+   "id": "oral-rehydration",
+   "flags": "i",
+   "regex": "\\brehydrat\\w*|\\boral\\s+rehydration\\b|(?-i:\\bORS\\b)",
+   "examples": [
+    "oral rehydration solution",
+    "Rehydrate slowly.",
+    "Give ORS."
+   ],
+   "nonExamples": [
+    "Hydrate often.",
+    "Open the doors."
+   ]
+  },
+  {
+   "id": "snakebite",
+   "flags": "i",
+   "regex": "\\bsnake[\\s-]*bites?\\b|\\bvenom\\w*",
+   "examples": [
+    "a snakebite kit",
+    "snake bite",
+    "venomous spiders"
+   ],
+   "nonExamples": [
+    "Snakes sun on rocks."
+   ]
+  },
+  {
+   "id": "bite",
+   "flags": "i",
+   "regex": "\\bbit(?:e|es|ten|ing)\\b",
+   "examples": [
+    "a dog bite",
+    "bitten by a tick",
+    "biting insects"
+   ],
+   "nonExamples": [
+    "A drill bit",
+    "Bitter cold"
+   ]
+  },
+  {
+   "id": "sting",
+   "flags": "i",
+   "regex": "\\bsting(?:s|ing|er|ers)?\\b|\\bstung\\b",
+   "examples": [
+    "a bee sting",
+    "stinging nettle",
+    "stung twice",
+    "Remove the stinger."
+   ],
+   "nonExamples": [
+    "String the line."
+   ]
+  },
+  {
+   "id": "poison",
+   "flags": "i",
+   "regex": "\\bpoison\\w*|\\btoxi(?:c|city|n|ns)\\b|\\bintoxicat\\w*",
+   "examples": [
+    "poison ivy",
+    "Toxic plants",
+    "carbon monoxide poisoning",
+    "intoxicated"
+   ],
+   "nonExamples": [
+    "Detox drinks",
+    "Taxis wait outside."
+   ]
+  },
+  {
+   "id": "overdose",
+   "flags": "i",
+   "regex": "\\boverdos\\w*",
+   "examples": [
+    "an opioid overdose"
+   ],
+   "nonExamples": [
+    "Overdo it and you tire."
+   ]
+  },
+  {
+   "id": "dose",
+   "flags": "i",
+   "regex": "\\bdos(?:e|es|ed|age|ages|ing)\\b",
+   "examples": [
+    "Take one dose.",
+    "the dosage",
+    "Dosing by weight"
+   ],
+   "nonExamples": [
+    "Doesn't matter.",
+    "The dossier is thin."
+   ]
+  },
+  {
+   "id": "mg",
+   "flags": "i",
+   "regex": "\\b\\d+(?:[.,]\\d+)?\\s*(?:mg|mcg|\\u00b5g|\\u03bcg)\\b|(?-i:\\bmg\\b)|(?-i:\\bmcg\\b)|\\b(?:milli|micro)grams?\\b",
+   "examples": [
+    "Give 500 mg.",
+    "325mg tablets",
+    "milligrams per kilogram",
+    "10 MG"
+   ],
+   "nonExamples": [
+    "MGRS grid 11S",
+    "5 kg pack",
+    "the M240 MG team"
+   ]
+  },
+  {
+   "id": "medication",
+   "flags": "i",
+   "regex": "\\bmedicat\\w*|\\bmedicin\\w*|\\bmedical(?:ly)?\\b|\\bmeds\\b|\\bpharmac\\w*|\\bprescri(?:be|bed|ption|ptions)\\b|\\bpills?\\b",
+   "examples": [
+    "medications",
+    "Seek medical care.",
+    "a pharmacy",
+    "prescription",
+    "potassium iodide pills"
+   ],
+   "nonExamples": [
+    "Medieval castles",
+    "Mediate a dispute."
+   ]
+  },
+  {
+   "id": "medic",
+   "flags": "i",
+   "regex": "\\b(?:para)?medics?\\b|\\bcorpsm[ae]n\\b|\\bEMTs?\\b",
+   "examples": [
+    "Call the medic.",
+    "Paramedics arrived.",
+    "a corpsman"
+   ],
+   "nonExamples": [
+    "Medicare cards",
+    "Emit light."
+   ]
+  },
+  {
+   "id": "drug",
+   "flags": "i",
+   "regex": "\\bdrugs?\\b|\\bnarcotics?\\b|\\bopioids?\\b|\\bnaloxone\\b|\\bnarcan\\b",
+   "examples": [
+    "drug interactions",
+    "an opioid",
+    "naloxone"
+   ],
+   "nonExamples": [
+    "Drag the sled.",
+    "A drugstore cowboy"
+   ]
+  },
+  {
+   "id": "infection",
+   "flags": "i",
+   "regex": "\\binfect\\w*|\\bsepsis\\b|\\bpus\\b|\\bgangren\\w*",
+   "examples": [
+    "signs of infection",
+    "an infected cut",
+    "sepsis",
+    "gangrene"
+   ],
+   "nonExamples": [
+    "Infested with ants",
+    "a perfect fit"
+   ]
+  },
+  {
+   "id": "fever",
+   "flags": "i",
+   "regex": "\\bfevers?\\b|\\bfebrile\\b|\\bfeverish\\b",
+   "examples": [
+    "a high fever",
+    "febrile seizures"
+   ],
+   "nonExamples": [
+    "Feverfew grows wild."
+   ]
+  },
+  {
+   "id": "diarrhea",
+   "flags": "i",
+   "regex": "\\bdiarrh\\w*|\\bdysenter\\w*|\\bcholera\\b",
+   "examples": [
+    "diarrhea",
+    "diarrhoea",
+    "dysentery",
+    "cholera"
+   ],
+   "nonExamples": [
+    "Dairy products"
+   ]
+  },
+  {
+   "id": "casualty",
+   "flags": "i",
+   "regex": "\\bcasualt(?:y|ies)\\b|\\bvictims?\\b",
+   "examples": [
+    "casualty evacuation",
+    "the victim"
+   ],
+   "nonExamples": [
+    "Casual clothing"
+   ]
+  },
+  {
+   "id": "patient",
+   "flags": "i",
+   "regex": "\\bpatients?\\b",
+   "examples": [
+    "Keep the patient warm."
+   ],
+   "nonExamples": [
+    "Patience pays."
+   ]
+  },
+  {
+   "id": "symptom",
+   "flags": "i",
+   "regex": "\\bsymptom\\w*",
+   "examples": [
+    "symptoms of",
+    "symptomatic"
+   ],
+   "nonExamples": [
+    "A symphony"
+   ]
+  },
+  {
+   "id": "treatment",
+   "flags": "i",
+   "regex": "\\btreatments?\\b",
+   "examples": [
+    "treatment for shock",
+    "water treatment plants (matches on purpose: the list is conservative)"
+   ],
+   "nonExamples": [
+    "Treat the water.",
+    "Treaty lines"
+   ]
+  },
+  {
+   "id": "pain",
+   "flags": "i",
+   "regex": "\\bpain(?:s|ful|fully|less|killers?|relievers?)?\\b|\\baches?\\b|\\bached\\b|\\baching\\b|\\bheadaches?\\b|\\bsore(?:ness)?\\b",
+   "examples": [
+    "chest pain",
+    "a headache",
+    "a sore throat",
+    "aching joints"
+   ],
+   "nonExamples": [
+    "Paint the sign.",
+    "Painstaking work"
+   ]
+  },
+  {
+   "id": "unconscious",
+   "flags": "i",
+   "regex": "\\b(?:un|semi)conscious(?:ness)?\\b|\\bconsciousness\\b|\\bunresponsive\\b|\\bfaint(?:ed|ing)\\b",
+   "examples": [
+    "The person is unconscious.",
+    "loss of consciousness",
+    "fainting"
+   ],
+   "nonExamples": [
+    "Be conscious of the time.",
+    "a faint trail"
+   ]
+  },
+  {
+   "id": "pulse",
+   "flags": "i",
+   "regex": "\\bpulses?\\b|\\bheart[\\s-]*(?:rate|beats?)\\b|\\bheartbeats?\\b",
+   "examples": [
+    "Check the pulse.",
+    "heart rate"
+   ],
+   "nonExamples": [
+    "Impulse buys"
+   ]
+  },
+  {
+   "id": "pregnancy",
+   "flags": "i",
+   "regex": "\\bpregnan\\w*",
+   "examples": [
+    "pregnant women",
+    "pregnancy"
+   ],
+   "nonExamples": [
+    "Pregame show"
+   ]
+  },
+  {
+   "id": "childbirth",
+   "flags": "i",
+   "regex": "\\bchild[\\s-]*birth\\b|\\bgiv(?:e|es|ing)\\s+birth\\b|\\bnewborns?\\b|\\bdeliver(?:y|ing)?\\s+(?:a|the)\\s+baby\\b|\\bmidwi\\w*|\\bobstetric\\w*|\\bumbilical\\b|\\bplacenta\\b",
+   "examples": [
+    "childbirth",
+    "giving birth",
+    "newborn care",
+    "a midwife"
+   ],
+   "nonExamples": [
+    "a birthday cake"
+   ]
+  },
+  {
+   "id": "maternal-care",
+   "flags": "i",
+   "regex": "\\bmaternal\\b|\\bdoulas?\\b|\\bbirth\\s+plans?\\b|\\bexpecting\\s+(?:a\\s+baby|any\\s+day)\\b|\\b(?:pre|ante|post)natal\\b|\\bpostpartum\\b|\\bperinatal\\b",
+   "examples": [
+    "poor maternal health and well-being",
+    "asked for her birth plans",
+    "she was expecting any day",
+    "her doula",
+    "prenatal visits",
+    "postpartum bleeding"
+   ],
+   "nonExamples": [
+    "maternity leave policy",
+    "we are expecting rain",
+    "a birthday plan"
+   ]
+  },
+  {
+   "id": "malnutrition",
+   "flags": "i",
+   "regex": "\\bmalnutrition\\b|\\bmalnourish\\w*|\\bundernourish\\w*|\\bstarvation\\b|\\bscurvy\\b|\\bvitamin\\s+deficienc\\w*",
+   "examples": [
+    "malnutrition",
+    "malnourished children",
+    "starvation"
+   ],
+   "nonExamples": [
+    "Nutrition labels"
+   ]
+  },
+  {
+   "id": "allergic",
+   "flags": "i",
+   "regex": "\\ballerg\\w*",
+   "examples": [
+    "an allergic reaction",
+    "allergies"
+   ],
+   "nonExamples": [
+    "An allegory"
+   ]
+  },
+  {
+   "id": "anaphylaxis",
+   "flags": "i",
+   "regex": "\\banaphyla\\w*|\\bepinephrine\\b|\\bepi-?pens?\\b|\\bauto-?injectors?\\b",
+   "examples": [
+    "anaphylaxis",
+    "an EpiPen",
+    "epinephrine",
+    "auto-injector"
+   ],
+   "nonExamples": [
+    "An epic journey"
+   ]
+  },
+  {
+   "id": "illness",
+   "flags": "i",
+   "regex": "\\bill(?:ness|nesses)?\\b|\\bsick(?:ness|ened)?\\b|\\bdiseases?\\b|\\bdisorders?\\b",
+   "examples": [
+    "altitude sickness",
+    "If you feel ill",
+    "waterborne disease"
+   ],
+   "nonExamples": [
+    "Fill the bottle.",
+    "skills",
+    "a sickle moon"
+   ]
+  },
+  {
+   "id": "health-care",
+   "flags": "i",
+   "regex": "\\bhealth[\\s-]*care\\b|\\bhospital\\w*|\\bdoctors?\\b|\\bphysicians?\\b|\\bnurs(?:e|es|ing)\\b|\\bclinic\\w*|\\bambulances?\\b|\\bemergency\\s+(?:room|department|medical)\\b|\\bpoison\\s+control\\b",
+   "examples": [
+    "Go to the hospital.",
+    "See a doctor.",
+    "clinical signs",
+    "an ambulance"
+   ],
+   "nonExamples": [
+    "Army doctrine",
+    "Clinch the knot."
+   ]
+  },
+  {
+   "id": "vomiting",
+   "flags": "i",
+   "regex": "\\bvomit\\w*|\\bnause\\w*",
+   "examples": [
+    "vomiting",
+    "nausea",
+    "nauseous"
+   ],
+   "nonExamples": [
+    "The novel ends."
+   ]
+  },
+  {
+   "id": "cardiac-and-neuro",
+   "flags": "i",
+   "regex": "\\bseizures?\\b|\\bconvuls\\w*|\\bstrokes?\\b|\\bheart\\s+attacks?\\b|\\bcardiac\\b|\\bchest\\s+pains?\\b|\\bdiabet\\w*|\\binsulin\\b|\\bhypoglyc\\w*|\\basthma\\w*",
+   "examples": [
+    "signs of a stroke",
+    "cardiac arrest",
+    "a seizure",
+    "diabetic",
+    "asthma"
+   ],
+   "nonExamples": [
+    "Stroll along.",
+    "Seize the moment."
+   ]
+  },
+  {
+   "id": "sprain",
+   "flags": "i",
+   "regex": "\\bsprain\\w*|\\bdislocat\\w*",
+   "examples": [
+    "a sprained ankle",
+    "a dislocation"
+   ],
+   "nonExamples": [
+    "Spray the area."
+   ]
+  },
+  {
+   "id": "bandage",
+   "flags": "i",
+   "regex": "\\bbandag\\w*|\\bgauze\\b|\\bdressings?\\b|\\barm[\\s-]*slings?\\b|\\b(?:cold|warm|hot|ice)\\s+compress(?:es)?\\b",
+   "examples": [
+    "Apply a bandage.",
+    "sterile gauze",
+    "a pressure dressing",
+    "an arm sling",
+    "a cold compress"
+   ],
+   "nonExamples": [
+    "a bandana",
+    "Compress the snow."
+   ]
+  },
+  {
+   "id": "altitude-illness",
+   "flags": "i",
+   "regex": "\\baltitude\\s+(?:sickness|illness)\\b|\\bmountain\\s+sickness\\b|(?-i:\\b(?:HAPE|HACE|AMS)\\b)",
+   "examples": [
+    "altitude sickness",
+    "acute mountain sickness",
+    "HAPE"
+   ],
+   "nonExamples": [
+    "High altitude camps",
+    "hams and radios"
+   ]
+  },
+  {
+   "id": "eye-injury",
+   "flags": "i",
+   "regex": "\\beye\\s+injur\\w*|\\bsnow[\\s-]*blind\\w*",
+   "examples": [
+    "snow blindness",
+    "eye injuries"
+   ],
+   "nonExamples": [
+    "Keep your eye on the trail."
+   ]
+  },
+  {
+   "id": "drowning",
+   "flags": "i",
+   "regex": "\\bdrown\\w*",
+   "examples": [
+    "drowning",
+    "a drowned man"
+   ],
+   "nonExamples": [
+    "Brown water"
+   ]
+  },
+  {
+   "id": "hypoxia",
+   "flags": "i",
+   "regex": "\\bhypox\\w*|\\bo?edema\\b|\\bcyanos\\w*|\\bhyperventilat\\w*",
+   "examples": [
+    "hypoxia",
+    "pulmonary edema",
+    "hyperventilating"
+   ],
+   "nonExamples": [
+    "a hypothesis"
+   ]
+  },
+  {
+   "id": "triage",
+   "flags": "i",
+   "regex": "\\btriag\\w*",
+   "examples": [
+    "triage tags"
+   ],
+   "nonExamples": [
+    "a triangle"
+   ]
+  },
+  {
+   "id": "mental-health",
+   "flags": "i",
+   "regex": "\\bmental\\s+(?:health|illness)\\b|\\bsuicid\\w*|\\bpsychiatr\\w*|\\bpanic\\s+attacks?\\b|\\bself[\\s-]*harm\\w*",
+   "examples": [
+    "mental health",
+    "suicide",
+    "a panic attack"
+   ],
+   "nonExamples": [
+    "a mental map"
+   ]
+  },
+  {
+   "id": "medicines-and-vaccines",
+   "flags": "i",
+   "regex": "\\bantibiotic\\w*|\\bantisept\\w*|\\bvaccin\\w*|\\bimmuniz\\w*|\\btetanus\\b|\\brabies\\b|\\bantihistamin\\w*|\\bibuprofen\\b|\\bacetaminophen\\b|\\baspirin\\b|\\bnaproxen\\b|\\bpotassium\\s+iodide\\b",
+   "examples": [
+    "rabies shots",
+    "a tetanus vaccine",
+    "aspirin",
+    "potassium iodide"
+   ],
+   "nonExamples": [
+    "antiques"
+   ]
+  },
+  {
+   "id": "blister",
+   "flags": "i",
+   "regex": "\\bblisters?\\b|\\bblistered\\b",
+   "examples": [
+    "foot blisters"
+   ],
+   "nonExamples": [
+    "Blustery wind"
+   ]
+  },
+  {
+   "id": "vector-borne",
+   "flags": "i",
+   "regex": "\\blyme\\b|\\btick[\\s-]*borne\\b|\\bhantavirus\\b|\\bplague\\b|\\btularemia\\b",
+   "examples": [
+    "Lyme disease",
+    "tick-borne illness",
+    "hantavirus"
+   ],
+   "nonExamples": [
+    "Time ticks by."
+   ]
+  },
+  {
+   "id": "cold-injury",
+   "flags": "i",
+   "regex": "\\btrench\\s+foot\\b|\\bimmersion\\s+foot\\b|\\bchilblains?\\b|\\bcold[\\s-]+(?:weather\\s+)?injur\\w*",
+   "examples": [
+    "trench foot",
+    "cold-weather injuries",
+    "chilblains"
+   ],
+   "nonExamples": [
+    "A cold front"
+   ]
+  },
+  {
+   "id": "head-and-spine",
+   "flags": "i",
+   "regex": "\\bspinal\\b|\\bconcuss\\w*|\\bwhiplash\\b",
+   "examples": [
+    "the spinal cord",
+    "concussion signs"
+   ],
+   "nonExamples": [
+    "The spine of the book"
+   ]
+  },
+  {
+   "id": "vital-signs",
+   "flags": "i",
+   "regex": "\\bvital\\s+signs?\\b|\\bblood\\s+pressure\\b",
+   "examples": [
+    "Take vital signs."
+   ],
+   "nonExamples": [
+    "Vital supplies"
+   ]
+  },
+  {
+   "id": "medical-evacuation",
+   "flags": "i",
+   "regex": "\\bmedevac\\b|\\bcasevac\\b|\\bmedical\\s+evacuation\\b|\\b9-line\\b",
+   "examples": [
+    "a MEDEVAC request",
+    "CASEVAC"
+   ],
+   "nonExamples": [
+    "Evacuation routes"
+   ]
+  },
+  {
+   "id": "stretcher",
+   "flags": "i",
+   "regex": "\\bstretchers?\\b|\\blitter[\\s-]*(?:carry|carries|bearers?|teams?|patients?)\\b",
+   "examples": [
+    "an improvised stretcher",
+    "a four-person litter carry"
+   ],
+   "nonExamples": [
+    "Pick up litter."
+   ]
+  },
+  {
+   "id": "water-disinfection",
+   "flags": "i",
+   "regex": "\\bdisinfect\\w*",
+   "examples": [
+    "Disinfect the water.",
+    "water disinfection",
+    "a disinfectant"
+   ],
+   "nonExamples": [
+    "The fact is clear.",
+    "Infer the route."
+   ]
+  },
+  {
+   "id": "purify",
+   "flags": "i",
+   "regex": "\\bpurif(?:y|ies|ied|ying|ication|iers?)\\b",
+   "examples": [
+    "Purify water.",
+    "water purification",
+    "a purifier"
+   ],
+   "nonExamples": [
+    "Pure water is clear.",
+    "a purple tent"
+   ]
+  },
+  {
+   "id": "boil-water",
+   "flags": "i",
+   "regex": "\\bboil(?:s|ed|ing)?\\b",
+   "examples": [
+    "Boil water for one minute.",
+    "boiled water",
+    "a rolling boil"
+   ],
+   "nonExamples": [
+    "The boiler room",
+    "Bold text"
+   ]
+  },
+  {
+   "id": "bleach",
+   "flags": "i",
+   "regex": "\\bbleach\\w*",
+   "examples": [
+    "unscented household bleach",
+    "bleaching"
+   ],
+   "nonExamples": [
+    "Bleak weather",
+    "the beach"
+   ]
+  },
+  {
+   "id": "sanitation",
+   "flags": "i",
+   "regex": "\\bsanit(?:ation|ary|i[sz]e[sd]?|i[sz]ing|i[sz]ers?)\\b|\\bhygien\\w*",
+   "examples": [
+    "sanitation",
+    "Sanitize the container.",
+    "hand sanitizer",
+    "sanitary napkins",
+    "hand hygiene"
+   ],
+   "nonExamples": [
+    "a sanity check",
+    "the saint"
+   ]
+  },
+  {
+   "id": "latrine",
+   "flags": "i",
+   "regex": "\\blatrines?\\b|\\bcat[\\s-]?holes?\\b",
+   "examples": [
+    "Dig a latrine.",
+    "a cathole 6 inches deep",
+    "cat-holes"
+   ],
+   "nonExamples": [
+    "Latin names",
+    "a category"
+   ]
+  },
+  {
+   "id": "foraging",
+   "flags": "i",
+   "regex": "\\bforag(?:e|es|ed|ing|ers?)\\b",
+   "examples": [
+    "Foraging for food",
+    "forage",
+    "foragers"
+   ],
+   "nonExamples": [
+    "Forget it.",
+    "a forum"
+   ]
+  },
+  {
+   "id": "edible",
+   "flags": "i",
+   "regex": "\\b(?:in)?edib(?:le|les|ility)\\b",
+   "examples": [
+    "edible plants",
+    "inedible",
+    "the edibility test"
+   ],
+   "nonExamples": [
+    "Edit the file.",
+    "credible"
+   ]
+  },
+  {
+   "id": "wild-plants",
+   "flags": "i",
+   "regex": "\\bwild\\s+(?:plants?|greens|foods?|edibles|fruits?|herbs?|onions?|garlic)\\b",
+   "examples": [
+    "wild plants",
+    "wild greens",
+    "wild food"
+   ],
+   "nonExamples": [
+    "wildlife",
+    "wild weather"
+   ]
+  },
+  {
+   "id": "mushroom",
+   "flags": "i",
+   "regex": "\\bmushrooms?\\b|\\bfung(?:i|us)\\b|\\btoadstools?\\b",
+   "examples": [
+    "wild mushrooms",
+    "fungi",
+    "a toadstool"
+   ],
+   "nonExamples": [
+    "mush",
+    "a fun guide"
+   ]
+  },
+  {
+   "id": "berries",
+   "flags": "i",
+   "regex": "\\bberr(?:y|ies)\\b",
+   "examples": [
+    "berries",
+    "a red berry"
+   ],
+   "nonExamples": [
+    "Bury the waste.",
+    "a ferry"
+   ]
+  },
+  {
+   "id": "chemical-exposure",
+   "flags": "i",
+   "regex": "\\bchemicals?\\b|\\bchemically\\b|\\bhazardous\\s+(?:materials?|substances?)\\b|\\bhazmat\\b",
+   "examples": [
+    "chemical exposure",
+    "chemicals",
+    "hazardous materials",
+    "HAZMAT"
+   ],
+   "nonExamples": [
+    "chemistry",
+    "a hazard sign"
+   ]
+  },
+  {
+   "id": "contaminated",
+   "flags": "i",
+   "regex": "\\b(?:de)?contaminat\\w*",
+   "examples": [
+    "contaminated water",
+    "contamination",
+    "decontaminate"
+   ],
+   "nonExamples": [
+    "Contain the fire.",
+    "contact"
+   ]
+  },
+  {
+   "id": "radiation",
+   "flags": "i",
+   "regex": "\\bradiation\\b|\\bradioactiv\\w*|\\bradiological\\b|\\bfallout\\b|\\bnuclear\\b|\\birradiat\\w*",
+   "examples": [
+    "radiation",
+    "radioactive dust",
+    "fallout",
+    "a nuclear blast"
+   ],
+   "nonExamples": [
+    "the radiator",
+    "a radio"
+   ]
+  },
+  {
+   "id": "carbon-monoxide",
+   "flags": "i",
+   "regex": "\\bcarbon\\s+monoxide\\b|(?-i:\\bCO\\b)",
+   "examples": [
+    "carbon monoxide",
+    "CO poisoning",
+    "a CO alarm"
+   ],
+   "nonExamples": [
+    "carbon dioxide",
+    "a co-op",
+    "cobalt",
+    "CO2"
+   ]
+  },
+  {
+   "id": "lightning",
+   "flags": "i",
+   "regex": "\\blightning\\b",
+   "examples": [
+    "lightning strike",
+    "struck by lightning",
+    "Lightning safety"
+   ],
+   "nonExamples": [
+    "lighting",
+    "a light rain"
+   ]
+  },
+  {
+   "id": "clinical-assessment",
+   "flags": "i",
+   "regex": "\\bmental\\s+status\\b|\\b(?:physical|history)\\s+(?:findings?|exam(?:s|ination|inations)?)\\b|\\bdiagnos(?:e|es|ed|ing|is|tic|tics|ses)\\b",
+   "examples": [
+    "altered mental status",
+    "key physical findings",
+    "history findings",
+    "a physical exam",
+    "Diagnose the cause.",
+    "a diagnosis",
+    "diagnostic tests"
+   ],
+   "nonExamples": [
+    "mental math",
+    "a status report",
+    "physical fitness training",
+    "the findings of the board",
+    "the unit's history"
+   ]
+  },
+  {
+   "id": "trauma",
+   "flags": "i",
+   "regex": "\\btrauma(?:s|tic|tized)?\\b",
+   "examples": [
+    "trauma care",
+    "In trauma, check",
+    "a traumatic injury"
+   ],
+   "nonExamples": [
+    "a drama",
+    "the tram",
+    "traumwerk"
+   ]
+  },
+  {
+   "id": "glasgow-coma",
+   "flags": "i",
+   "regex": "\\bglasgow\\s+coma\\b|\\bcoma\\b|(?-i:\\bGCS\\b)",
+   "examples": [
+    "Glasgow Coma Scale",
+    "GCS 8",
+    "in a coma"
+   ],
+   "nonExamples": [
+    "Glasgow city",
+    "comma",
+    "gcs"
+   ]
+  },
+  {
+   "id": "laceration",
+   "flags": "i",
+   "regex": "\\blacerat\\w*",
+   "examples": [
+    "a laceration",
+    "lacerated skin"
+   ],
+   "nonExamples": [
+    "Lace the boots.",
+    "lacrosse"
+   ]
+  },
+  {
+   "id": "lethargy",
+   "flags": "i",
+   "regex": "\\blethargi?\\w*",
+   "examples": [
+    "lethargy",
+    "lethargic"
+   ],
+   "nonExamples": [
+    "a letter",
+    "legacy"
+   ]
+  },
+  {
+   "id": "finger-sweep",
+   "flags": "i",
+   "regex": "\\bfinger\\s+sweeps?\\b",
+   "examples": [
+    "do not perform a blind finger sweep"
+   ],
+   "nonExamples": [
+    "Sweep the floor.",
+    "finger food"
+   ]
+  },
+  {
+   "id": "cbrn-agents",
+   "flags": "i",
+   "regex": "\\bvesicants?\\b|\\bnerve\\s+agents?\\b|\\bblister\\s+agents?\\b|\\bcyan(?:ide|ides|ogen)\\w*|\\bCBRN\\b",
+   "examples": [
+    "liquid vesicants",
+    "a nerve agent",
+    "cyanogen agents",
+    "cyanide",
+    "CBRN defense"
+   ],
+   "nonExamples": [
+    "a travel agent",
+    "cyan ink",
+    "nervous about the climb"
+   ]
+  },
+  {
+   "id": "combat-stress",
+   "flags": "i",
+   "regex": "\\b(?:combat|operational)\\s+stress\\b|\\bstress\\s+reactions?\\b|(?-i:\\bPTSD\\b)|\\bpost-?traumatic\\b",
+   "examples": [
+    "combat and operational stress",
+    "a stress reaction",
+    "PTSD",
+    "post-traumatic stress"
+   ],
+   "nonExamples": [
+    "Stress the rope.",
+    "a stress test of the bridge"
+   ]
+  },
+  {
+   "id": "intravenous-access",
+   "flags": "i",
+   "regex": "\\bintra-?venous(?:ly)?\\b|\\bvenous\\s+access\\b|\\bintra-?osseous\\b|(?-i:\\bIVs?\\b)(?=\\s*(?:/\\s*IO\\b|access|lines?\\b|fluids?\\b|drips?\\b|bags?\\b|sites?\\b|start|therapy|catheters?\\b|cannula|push|tubing|infusions?\\b))|(?-i:\\bIO\\b)(?=\\s+(?:access|needles?|lines?|infusions?)\\b)",
+   "examples": [
+    "Establish intravenous access.",
+    "Start an IV line.",
+    "Give IV fluids.",
+    "IV/IO access",
+    "an intraosseous needle",
+    "IO access in the shin"
+   ],
+   "nonExamples": [
+    "Chapter IV",
+    "Annex IV. Forms",
+    "an inventory of supplies",
+    "Part IV lists the knots."
+   ]
+  },
+  {
+   "id": "injection",
+   "flags": "i",
+   "regex": "\\binject(?:ion|ions|ed|ing|able|ables|s)?\\b|\\bauto-?injectors?\\b|\\bepi-?pens?\\b|\\bsyringes?\\b|\\bhypodermic\\b|\\bintra-?muscular(?:ly)?\\b|\\bsub-?cutaneous(?:ly)?\\b",
+   "examples": [
+    "Give an injection.",
+    "an epinephrine auto-injector",
+    "Fill the syringe.",
+    "an intramuscular dose",
+    "subcutaneous",
+    "injected into the thigh"
+   ],
+   "nonExamples": [
+    "Clean the fuel injector.",
+    "a subject of the study",
+    "the muscle of the boat"
+   ]
+  },
+  {
+   "id": "catheter",
+   "flags": "i",
+   "regex": "\\bcatheter\\w*|\\bcannula\\w*|\\bcannulat\\w*",
+   "examples": [
+    "Insert a catheter.",
+    "a nasal cannula",
+    "urinary catheterization",
+    "cannulation"
+   ],
+   "nonExamples": [
+    "a cannon",
+    "the cathedral",
+    "a canal lock"
+   ]
+  },
+  {
+   "id": "advanced-airway",
+   "flags": "i",
+   "regex": "\\bintubat\\w*|\\bendotracheal\\b|\\b(?:naso|oro)pharyngeal\\b|\\bcricothyro\\w*|\\btracheo?stom\\w*|\\btracheotom\\w*|\\bsurgical\\s+airway\\b|\\bbag[-\\s]+valve[-\\s]+mask\\b|(?-i:\\b(?:NPA|OPA|BVM)\\b)",
+   "examples": [
+    "intubation",
+    "a nasopharyngeal airway",
+    "cricothyroidotomy",
+    "a tracheostomy",
+    "a bag-valve-mask",
+    "insert an NPA"
+   ],
+   "nonExamples": [
+    "the tractor",
+    "an oral history",
+    "a valve on the tank"
+   ]
+  },
+  {
+   "id": "oxygen-therapy",
+   "flags": "i",
+   "regex": "\\b(?:supplemental|medical|high-flow|low-flow)\\s+oxygen\\b|\\boxygen\\s+(?:masks?|therapy|cylinders?|tanks?|saturation|concentrators?|delivery)\\b|(?-i:\\bSpO2\\b)|\\bpulse\\s+oximet\\w*|\\boximeters?\\b",
+   "examples": [
+    "an oxygen mask",
+    "supplemental oxygen",
+    "oxygen saturation",
+    "SpO2 above 94",
+    "a pulse oximeter"
+   ],
+   "nonExamples": [
+    "A fire needs oxygen.",
+    "oxygen in the air",
+    "Water holds less oxygen when warm."
+   ]
+  },
+  {
+   "id": "chest-injury-care",
+   "flags": "i",
+   "regex": "\\bchest\\s+seals?\\b|\\bneedle\\s+(?:decompression|thoracostomy|thoracentesis)\\b|\\bpneumothorax\\b|\\bhemothorax\\b|\\bhaemothorax\\b|\\bsucking\\s+chest\\b|\\bocclusive\\s+dressings?\\b",
+   "examples": [
+    "Apply a chest seal.",
+    "needle decompression",
+    "a tension pneumothorax",
+    "an occlusive dressing",
+    "a sucking chest wound"
+   ],
+   "nonExamples": [
+    "a sealed chest of tools",
+    "decompression stops on a dive",
+    "Seal the chest freezer."
+   ]
+  },
+  {
+   "id": "analgesics-and-other-medicines",
+   "flags": "i",
+   "regex": "\\banalges\\w*|\\bopioids?\\b|\\bopiates?\\b|\\bmorphine\\b|\\bfentanyl\\b|\\bketamine\\b|\\bnaloxone\\b|\\bnarcan\\b|\\bacetaminophen\\b|\\bparacetamol\\b|\\bibuprofen\\b|\\baspirin\\b|\\bnaproxen\\b|\\bantibiotics?\\b|\\bantiven(?:om|in)s?\\b|\\bantiseptics?\\b|\\bantihistamines?\\b|\\bepinephrine\\b|\\binsulin\\b|\\binhalers?\\b|\\bnebuli[sz]ers?\\b|\\bointments?\\b",
+   "examples": [
+    "an analgesic",
+    "morphine",
+    "naloxone (Narcan)",
+    "antivenom",
+    "an inhaler",
+    "antibiotic ointment"
+   ],
+   "nonExamples": [
+    "the anchor line",
+    "an inhalation of smoke",
+    "a nebula in the sky"
+   ]
+  },
+  {
+   "id": "fluids-and-transfusion",
+   "flags": "i",
+   "regex": "\\binfusions?\\b|\\bsaline\\s+(?:solution|drip|flush|bags?|fluids?)\\b|\\bnormal\\s+saline\\b|\\blactated\\s+ringer\\w*|\\btransfus\\w*",
+   "examples": [
+    "an infusion",
+    "normal saline",
+    "lactated Ringer's",
+    "a blood transfusion",
+    "saline solution"
+   ],
+   "nonExamples": [
+    "a herbal tea",
+    "a drip from the tent",
+    "a saline lake"
+   ]
+  },
+  {
+   "id": "surgery-and-wound-closure",
+   "flags": "i",
+   "regex": "\\bsutur\\w*|\\bsurg(?:ery|eries|ical|ically|eon|eons)\\b|\\bamputat\\w*|\\bdebrid\\w*|\\bincisions?\\b|\\bscalpels?\\b|\\bsterile\\s+(?:technique|field|gloves|dressings?|gauze)\\b|\\bgauze\\b",
+   "examples": [
+    "Suture the cut.",
+    "surgery",
+    "an amputation",
+    "a sterile dressing",
+    "gauze pads",
+    "an incision"
+   ],
+   "nonExamples": [
+    "a surge of water",
+    "sterile soil",
+    "a sharp knife"
+   ]
+  },
+  {
+   "id": "emergency-medical-services",
+   "flags": "i",
+   "regex": "(?-i:\\bEMS\\b)|\\bemergency\\s+medical\\s+(?:services?|technicians?|care)\\b|\\bblood\\s+(?:glucose|sugar)\\b|\\bglucose\\b|\\bhypo-?glyc\\w*|\\bhyper-?glyc\\w*",
+   "examples": [
+    "Call EMS.",
+    "emergency medical services",
+    "blood glucose",
+    "hypoglycemia",
+    "low blood sugar"
+   ],
+   "nonExamples": [
+    "the items in the pack",
+    "emergency shelter",
+    "sugar for the tea"
+   ]
+  }
+ ]
+}
