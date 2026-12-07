@@ -1,0 +1,467 @@
+"""Fixture tests for html_tree.py: publisher HTML into section rows, and the parse check that guards them.
+
+Run with the library environment, which has lxml (the first extraction):
+    tools/.venv-docling/Scripts/python -I -B tools/library/test_html_tree.py
+"""
+from contextlib import redirect_stdout
+import copy
+import hashlib
+import html
+import io
+import json
+from pathlib import Path
+import sys
+import tempfile
+import unittest
+from unittest import mock
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+import html_tree as ht  # noqa: E402
+import pack  # noqa: E402
+
+try:
+    import lxml  # noqa: F401
+except ImportError as error:                     # the parse check needs both parsers: never skip it quietly
+    raise SystemExit("test_html_tree needs lxml: run it with tools/.venv-docling/Scripts/python -I") from error
+
+FIXTURES = Path(__file__).resolve().parent / "html-fixtures"
+SYNTHETIC = ht.site("Synthetic fixture", ["main#content"], drop=[".share", ".related-pages"],
+                    drop_sections=["More Resources"])
+REAL = {   # fixture -> the page it was cut from (fetched 2026-12-07)
+    "cdc-heat-health-about.html": "https://www.cdc.gov/heat-health/about/index.html",
+    "ready-heat.html": "https://www.ready.gov/heat",
+    "nws-heat-illness.html": "https://www.weather.gov/safety/heat-illness",
+    "medlineplus-heatillness.html": "https://medlineplus.gov/heatillness.html",
+    "epa-emergency-disinfection.html":
+        "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water",
+    "fda-power-outages-floods.html":
+        "https://www.fda.gov/food/buy-store-serve-safe-food/food-and-water-safety-during-power-outages-and-floods",
+}
+LANTERN = "Camp Lantern Care"
+
+
+def fixture(name):
+    return (FIXTURES / name).read_bytes()
+
+
+def both(data, rule):
+    return (ht.assemble(ht.lxml_blocks(data, rule), rule), ht.assemble(ht.stream_blocks(data, rule), rule))
+
+
+class SyntheticPageTests(unittest.TestCase):
+    """Headings, nested lists, a table, a warning callout, images and a related-pages block, by hand."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.rows, cls.notes, cls.differences, cls.refusal = ht.check(fixture("synthetic.html"), SYNTHETIC)
+
+    def test_both_extractions_agree(self):
+        self.assertIsNone(self.refusal)
+        self.assertEqual(self.differences, [])
+
+    def test_rows_follow_the_publisher_structure(self):
+        self.assertEqual([(r["kind"], r["path"]) for r in self.rows], [
+            ("prose", [LANTERN]),
+            ("prose", [LANTERN, "Parts"]),                    # a figure caption is page text
+            ("table", [LANTERN, "Parts"]),
+            ("prose", [LANTERN, "Parts"]),
+            ("list", [LANTERN, "Steps"]),
+            ("warning", [LANTERN, "Steps"]),                  # the callout's own h4 is not a section heading
+            ("prose", [LANTERN, "Steps", "Storage"]),         # h4 under h2: the skipped level is not invented
+            ("prose", [LANTERN, "Cleaning"]),
+        ])
+
+    def test_text_as_the_page_shows_it(self):
+        self.assertEqual(self.rows[0]["text"],
+                         "Test fixture text – not guidance.\nA lantern works best when it is clean and dry.")
+        self.assertNotIn("screen-reader", json.dumps(self.rows))
+
+    def test_nested_lists_keep_items_markers_and_order(self):
+        rows = [r for r in self.rows if r["kind"] == "list"]
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0]["items"], [
+            [0, "1.", "Check the tank."], [1, "•", "Look for cracks."], [1, "•", "Look for rust."],
+            [0, "", "Then wipe it dry."], [0, "5.", "Fit the mantle."], [1, "a.", "Tie it on."],
+            [1, "b.", "Burn it off."], [0, "6.", "Light it."]])
+        self.assertEqual(rows[0]["text"], "1. Check the tank.\n  • Look for cracks.\n  • Look for rust.\n"
+                                          "Then wipe it dry.\n5. Fit the mantle.\n  a. Tie it on.\n"
+                                          "  b. Burn it off.\n6. Light it.")
+
+    def test_table_cells_spans_and_caption(self):
+        table = next(r for r in self.rows if r["kind"] == "table")
+        self.assertEqual(table["caption"], "Table 1. Fuel use at 20 °C")
+        self.assertEqual(table["cells"], [["Setting", "Hours per tank", "Hours per tank"],
+                                          ["", "Summer", "Winter"],
+                                          ["High", "4", "3"],
+                                          ["High", "4.5*", "3.5"],
+                                          ["Low", "9", ""]])
+
+    def test_warning_callout_is_one_whole_row(self):
+        warning = next(r for r in self.rows if r["kind"] == "warning")
+        self.assertEqual(warning["text"], "Warning\nLet the lantern cool before you refill it.\n"
+                                          "• Never refill indoors.")
+
+    def test_images_are_skipped_with_a_note(self):
+        images = [n for n in self.notes if n["note"] == "image skipped"]
+        self.assertEqual(images, [
+            {"note": "image skipped", "alt": "Diagram of a camp lantern", "path": [LANTERN, "Parts"]},
+            {"note": "image skipped", "alt": None, "path": [LANTERN, "Steps", "Storage"]}])   # alt="" is decorative
+        self.assertNotIn("Diagram", json.dumps([r["text"] for r in self.rows]))
+
+    def test_chrome_related_pages_and_hidden_text_left_out(self):
+        text = json.dumps(self.rows)
+        for absent in ("Skip to main content", "Home", "Share", "Print", "Stoves", "Related Pages", "Popular",
+                       "Side content", "Footer text", "Hidden paragraph", "Hidden by style", "not content",
+                       "More Resources", "Fuel\"", "Inside the left-out section"):
+            self.assertNotIn(absent, text)
+        self.assertIn({"note": "related section left out", "heading": "More Resources", "path": [LANTERN]},
+                      self.notes)
+        self.assertIn({"note": "in-page link list left out", "items": 2, "path": [LANTERN]}, self.notes)
+        self.assertIn({"note": "no words, left out", "kind": "prose", "text": " | ", "path": [LANTERN]},
+                      self.notes)
+
+
+def planted_word(blocks):
+    for i, block in enumerate(blocks):
+        if block[0] == "prose" and " " in block[1]:
+            words = block[1].split(" ")
+            k = len(words) // 2
+            words[k] = words[k][::-1] + "x"
+            blocks[i] = ("prose", " ".join(words))
+            return i
+    raise AssertionError("no prose block to plant in")
+
+
+def planted_cell(blocks):
+    for i, block in enumerate(blocks):
+        if block[0] == "table" and len(block[2]) > 1 and len(block[2][-1]) > 1:
+            grid = copy.deepcopy(block[2])
+            grid[-1] = [""] + grid[-1][:-1]           # the last row's cells shifted one column right
+            blocks[i] = ("table", block[1], grid)
+            return i
+    raise AssertionError("no table block to plant in")
+
+
+def planted_item(blocks):
+    for i, block in enumerate(blocks):
+        if block[0] == "list" and not block[2] and len(block[1]) > 1:
+            lines = copy.deepcopy(block[1])
+            del lines[1]                              # one list item dropped
+            blocks[i] = ("list", lines, block[2])
+            return i
+    raise AssertionError("no list block to plant in")
+
+
+class PlantedDifferenceTests(unittest.TestCase):
+    """One planted difference per class, made in one extraction only, must fail the page."""
+
+    CASES = (("synthetic.html", SYNTHETIC), ("epa-emergency-disinfection.html", None),
+             ("fda-power-outages-floods.html", None), ("cdc-heat-health-about.html", None))
+
+    def corrupt(self, plant, side):
+        real = {"first": ht.lxml_blocks, "second": ht.stream_blocks}[side]
+
+        def extract(data, rule, charset=None):
+            blocks = real(data, rule, charset)
+            plant(blocks)
+            return blocks
+        return mock.patch.object(ht, {"first": "lxml_blocks", "second": "stream_blocks"}[side], extract)
+
+    def caught(self, name, rule, plant, side, field):
+        rule = rule or ht.site_for(REAL[name])
+        with self.corrupt(plant, side):
+            rows, _, differences, refusal = ht.check(fixture(name), rule)
+        self.assertIsNone(refusal)
+        self.assertTrue(differences, f"{plant.__name__} in {name} ({side}) was not caught")
+        self.assertIn(field, {d["field"] for d in differences})
+        return differences
+
+    def test_changed_word_is_caught(self):
+        for name, rule in self.CASES:
+            for side in ("first", "second"):
+                with self.subTest(name=name, side=side):
+                    found = self.caught(name, rule, planted_word, side, "text")
+                    self.assertNotEqual(found[0]["first"], found[0]["second"])
+
+    def test_shifted_cell_is_caught(self):
+        for name, rule in (("synthetic.html", SYNTHETIC), ("epa-emergency-disinfection.html", None)):
+            for side in ("first", "second"):
+                with self.subTest(name=name, side=side):
+                    found = [d for d in self.caught(name, rule, planted_cell, side, "cells") if d["field"] == "cells"]
+                    self.assertEqual(found[0]["cell"][1], 0)          # the first shifted slot is reported
+
+    def test_dropped_list_item_is_caught(self):
+        for name, rule in self.CASES:
+            for side in ("first", "second"):
+                with self.subTest(name=name, side=side):
+                    found = [d for d in self.caught(name, rule, planted_item, side, "items") if d["field"] == "items"]
+                    self.assertEqual(found[0]["item"], 1)
+                    self.assertNotEqual(found[0]["counts"][0], found[0]["counts"][1])
+
+    def test_planted_page_writes_no_rows(self):
+        with tempfile.TemporaryDirectory() as folder:
+            register = Register(Path(folder))
+            register.add("epa-emergency-disinfection.html")
+            with self.corrupt(planted_cell, "first"):
+                report = register.build()
+            self.assertEqual(report["failed"], 1)
+            self.assertEqual(report["pages"][0]["reason"], "parse check: the two extractions differ")
+            self.assertFalse(list((Path(folder) / "out").glob("*.jsonl")))
+
+
+class RealPageTests(unittest.TestCase):
+    """Six real US-government pages, stripped of scripts and styles only (see each fixture's first comment)."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.result = {name: ht.check(fixture(name), ht.site_for(url)) for name, url in REAL.items()}
+
+    def rows(self, name):
+        return self.result[name][0]
+
+    def notes(self, name):
+        return self.result[name][1]
+
+    def test_every_page_passes_the_parse_check(self):
+        for name, (rows, _, differences, refusal) in self.result.items():
+            with self.subTest(page=name):
+                self.assertIsNone(refusal)
+                self.assertEqual(differences, [])
+                self.assertTrue(rows)
+
+    def test_fixture_comment_names_a_government_source(self):
+        for name, url in REAL.items():
+            with self.subTest(page=name):
+                self.assertIn(f"Source: {url} (US government work)", fixture(name)[:800].decode("utf-8"))
+                self.assertLess(len(fixture(name)), 100_000)
+
+    def test_cdc_syndicated_content_only(self):
+        rows = self.rows("cdc-heat-health-about.html")
+        self.assertEqual(rows[0]["path"], ["About Heat and Your Health", "Key points"])
+        text = json.dumps(rows)
+        for absent in ("On This Page", "Content Source", "For Everyone", "Facebook", "Espa"):
+            self.assertNotIn(absent, text)
+        symptoms = next(r for r in rows if r["kind"] == "list" and "Muscle cramping" in r["text"])
+        self.assertEqual([i[2] for i in symptoms["items"]], ["Muscle cramping", "Unusually heavy sweating",
+                                                             "Shortness of breath", "Dizziness", "Headaches",
+                                                             "Weakness", "Nausea"])
+
+    def test_ready_warning_callout_and_related_section(self):
+        rows = self.rows("ready-heat.html")
+        self.assertEqual(rows[0]["kind"], "warning")
+        self.assertTrue(rows[0]["text"].startswith("If you are a disaster survivor"))
+        signs = next(r for r in rows if r["kind"] == "list" and r["text"].startswith("• Signs:\n"))
+        self.assertEqual(signs["items"][:2], [[0, "•", "Signs:"],
+                                              [1, "•", "Extremely high body temperature (above 103 degrees F)"]])
+        self.assertIn({"note": "related section left out", "heading": "Additional Resources",
+                       "path": ["Extreme Heat"]}, self.notes("ready-heat.html"))
+        self.assertNotIn("Before Extreme Heat", [r["text"] for r in rows])          # the jump links
+        text = json.dumps(rows)
+        for absent in ("Avalanche", "Partner Toolkit", "feature_mini"):              # side nav, resources, alt text
+            self.assertNotIn(absent, text)
+
+    def test_nws_line_breaks_inside_list_items(self):
+        rows = self.rows("nws-heat-illness.html")
+        self.assertEqual(rows[0]["path"], ["Heat Cramps, Exhaustion, Stroke"])
+        cramps = next(r for r in rows if r["path"][-1] == "Heat Cramps" and r["kind"] == "list")
+        self.assertTrue(cramps["items"][1][2].endswith(
+            "then stop giving water. \n\nSeek immediate medical attention if cramps last longer than 1 hour."))
+        self.assertNotIn("Heat Safety Resources", json.dumps(rows))
+
+    def test_medlineplus_summary_only(self):
+        rows = self.rows("medlineplus-heatillness.html")
+        self.assertEqual({tuple(r["path"]) for r in rows}, {("Heat Illness",), ("Heat Illness", "Summary")})
+        self.assertEqual(rows[0]["text"], "Also called: Heat exhaustion, Heat stroke, Sunstroke")
+        self.assertEqual(len(next(r for r in rows if r["kind"] == "list")["items"]), 4)
+
+    def test_epa_bleach_table_every_cell(self):
+        table = next(r for r in self.rows("epa-emergency-disinfection.html") if r["kind"] == "table")
+        self.assertEqual(table["cells"], [
+            ["Volume of Water", "Amount of 6% Bleach to Add*", "Amount of 8.25% Bleach to Add*"],
+            ["1 quart/liter", "2 drops", "2 drops"],
+            ["1 gallon", "8 drops", "6 drops"],
+            ["2 gallons", "16 drops (1/4 tsp)", "12 drops (1/8 teaspoon)"],
+            ["4 gallons", "1/3 teaspoon", "1/4 teaspoon"],
+            ["8 gallons", "2/3 teaspoon", "1/2 teaspoon"]])
+        self.assertNotIn("relacionada", json.dumps(self.rows("epa-emergency-disinfection.html")))
+
+    def test_fda_jump_links_buttons_and_related_resources(self):
+        rows, notes = self.rows("fda-power-outages-floods.html"), self.notes("fda-power-outages-floods.html")
+        title = "Food and Water Safety During Power Outages and Floods"
+        self.assertIn({"note": "in-page link list left out", "items": 6, "path": [title]}, notes)
+        self.assertIn({"note": "related section left out", "heading": "Related Resources", "path": [title]}, notes)
+        text = json.dumps(rows)
+        for absent in ("Print & Share", "Fran", "Content current as of", "Tips on Drugs Damaged"):
+            self.assertNotIn(absent, text)
+        steps = next(r for r in rows if r["path"][-1] == "How to Boil or Disinfect Water To Make It Safe"
+                     and r["kind"] == "list")
+        self.assertEqual(steps["text"], "1. Boil the water for 1 minute.\n"
+                                        "2. Let it cool, and store it in clean containers with covers.")
+
+
+class ParserDisagreementTests(unittest.TestCase):
+    """Real differences between the two parsers (not planted) fail the page."""
+
+    RULE = ht.site("test", ["main"])
+
+    def test_undeclared_charset_cannot_pass_silently(self):
+        data = "<main><p>café crème</p></main>".encode("utf-8")
+        rows, _, differences, refusal = ht.check(data, self.RULE)
+        if rows and not differences:
+            self.assertEqual(rows[0]["text"], "café crème")   # both decoded it the same way
+        else:
+            self.assertTrue(differences or refusal)
+        rows, _, differences, _ = ht.check(data, self.RULE, charset="utf-8")   # the HTTP charset settles it
+        self.assertEqual((rows[0]["text"], differences), ("café crème", []))
+
+    def test_tokenizer_difference_fails_the_page(self):
+        data = b'<meta charset="utf-8"><main><p>A &#128; B</p></main>'
+        first, second = both(data, self.RULE)
+        if first == second:
+            self.skipTest("the installed libxml2 decodes &#128; as html.unescape does")
+        self.assertEqual(second[0][0]["text"], "A " + html.unescape("&#128;") + " B")
+        self.assertTrue(ht.compare(first, second))
+
+    def test_refusals(self):
+        for markup, reason in (
+                ("<table role=presentation><tr><td>x</td></tr></table>", "layout table"),
+                ("<ul><li><table><tr><td>x</td></tr></table></li></ul>", "table inside a list"),
+                ("<table><tr><td>x</td></tr>stray</table>", "text outside table cells"),
+                ("<ol reversed><li>x</li></ol>", "reversed ordered list")):
+            with self.subTest(markup=markup):
+                _, _, _, refusal = ht.check(f'<meta charset="utf-8"><main>{markup}</main>'.encode(), self.RULE)
+                self.assertIn(reason, refusal)
+        _, _, _, refusal = ht.check(b"<p>no main here</p>", self.RULE)
+        self.assertIn("content selector matched nothing: main", refusal)
+
+
+class TableGridTests(unittest.TestCase):
+    def test_spans_agree_in_both_models(self):
+        rows = [[("A", 1, 3), ("B", 2, 1)], [("C", 1, 1)], [("D", 1, 1), ("E", 1, 1)], [("F", 3, 1)]]
+        expected = [["A", "B", "B"], ["A", "C", ""], ["A", "D", "E"], ["F", "F", "F"]]
+        self.assertEqual(ht.tree_grid(rows), expected)
+        self.assertEqual(ht.stream_grid(rows), expected)
+
+    def test_rowspan_zero_reaches_the_last_row(self):
+        rows = [[("A", 1, 0), ("B", 1, 1)], [("C", 1, 1)], [("D", 1, 1)]]
+        self.assertEqual(ht.tree_grid(rows), [["A", "B"], ["A", "C"], ["A", "D"]])
+        self.assertEqual(ht.stream_grid(rows), ht.tree_grid(rows))
+
+
+class ConfigurationTests(unittest.TestCase):
+    def test_selectors(self):
+        rule = ht.selector("div.cms-content[role=main]")
+        self.assertTrue(rule.matches("div", {"class": "x cms-content", "role": "main"}))
+        self.assertFalse(rule.matches("div", {"class": "cms-content"}))
+        self.assertTrue(ht.selector("[data-journey-next]").matches("div", {"data-journey-next": ""}))
+        self.assertTrue(ht.selector("#topsum_section").matches("section", {"id": "topsum_section"}))
+        for bad in ("div > p", "main p", "a:hover", ""):
+            with self.assertRaises(ValueError):
+                ht.selector(bad)
+
+    def test_text_the_page_hides(self):
+        rule = ht.site("test", ["main"])
+        for attrs, hidden in (({"class": "sr-only"}, True), ({"class": "d-none"}, True),
+                              ({"class": "d-none d-md-block"}, False), ({"class": "d-none d-md-none"}, True),
+                              ({"style": "color:red; DISPLAY : none"}, True), ({"hidden": ""}, True),
+                              ({"class": "collapse"}, False), ({"aria-hidden": "true"}, False)):
+            with self.subTest(attrs=attrs):
+                self.assertEqual(ht.left_out("div", attrs, rule), hidden)
+
+    def test_markers(self):
+        self.assertEqual([ht.ol_marker(n, s) for n, s in ((3, "1"), (28, "a"), (2, "A"), (14, "i"), (9, "I"),
+                                                           (0, "a"))], ["3.", "ab.", "B.", "xiv.", "IX.", "0."])
+
+    def test_sites_fail_closed(self):
+        for url, reason in (("https://www.nps.gov/subjects/x.htm", "no content selector recorded"),
+                            ("http://www.cdc.gov/x.html", "no content selector recorded"),
+                            ("https://medlineplus.gov/ency/article/000056.htm", "outside the pages")):
+            with self.subTest(url=url):
+                with self.assertRaisesRegex(ht.Refused, reason):
+                    ht.site_for(url)
+        self.assertEqual(ht.site_for("https://www.cdc.gov/heat-health/about/index.html").name, "CDC")
+        self.assertEqual(ht.site_for("https://weather.gov/safety/heat").name, "NWS")
+
+
+class Register:
+    """A temporary source register with fixture snapshots named by SHA-256, as lay-sources-1 stores them."""
+
+    def __init__(self, root):
+        self.root = root
+        (root / "files").mkdir()
+        self.entries = []
+
+    def add(self, name, url=None, **fields):
+        data = fixture(name)
+        digest = hashlib.sha256(data).hexdigest()
+        (self.root / "files" / f"{digest}.html").write_bytes(data)
+        entry = {"id": name.rsplit(".", 1)[0], "file": f"files/{digest}.html", "title": name, "sha256": digest,
+                 "url": url or REAL[name], "publisher": "fixture", "audience": "lay"}
+        entry.update(fields)
+        self.entries.append(entry)
+        return entry
+
+    def build(self):
+        path = self.root / "register.json"
+        path.write_text(json.dumps({"schemaVersion": 1, "entries": self.entries}), encoding="utf-8")
+        with redirect_stdout(io.StringIO()):
+            return ht.build(path, self.root / "out")
+
+
+class BuildTests(unittest.TestCase):
+    def setUp(self):
+        folder = tempfile.TemporaryDirectory()
+        self.addCleanup(folder.cleanup)
+        self.root = Path(folder.name)
+        self.register = Register(self.root)
+
+    def test_register_run_writes_validated_rows_and_a_report(self):
+        for name in REAL:
+            self.register.add(name, charset="utf-8" if name.startswith("nws") else None)
+        report = self.register.build()
+        self.assertEqual((report["passed"], report["failed"]), (6, 0))
+        self.assertIn("libxml2", report["parsers"]["first"])
+        for page in report["pages"]:
+            rows = [json.loads(line) for line in (self.root / "out" / page["file"]).read_text().splitlines()]
+            self.assertEqual(len(rows), page["rows"])
+            entry = next(e for e in self.register.entries if e["sha256"] == page["sha256"])
+            for row in rows:
+                self.assertEqual((row["doc"], row["sha256"], row["url"], row["format"], row["pages"],
+                                  row["printed"], row["boxes"], row["ocr"]),
+                                 (entry["file"], entry["sha256"], entry["url"], "html", [1], [None], [], False))
+            ht.validate(rows, entry)             # pack.py's own checks, again, on what was written
+            self.assertEqual(page["selector"]["main"], [s.text for s in ht.site_for(entry["url"]).main])
+        saved = json.loads((self.root / "out" / "report.json").read_text(encoding="utf-8"))
+        self.assertEqual(saved["passed"], 6)
+
+    def test_failures_are_reported_and_write_nothing(self):
+        self.register.add("epa-emergency-disinfection.html", file="files/missing.html", sha256="0" * 64)
+        self.register.add("cdc-heat-health-about.html", url="https://www.nps.gov/subjects/heat.htm")
+        self.register.add("medlineplus-heatillness.html", url="https://medlineplus.gov/ency/article/000056.htm")
+        self.register.add("ready-heat.html", url="https://www.epa.gov/heat")   # the EPA selector finds nothing
+        report = self.register.build()
+        self.assertEqual(report["passed"], 0)
+        reasons = [p["reason"] for p in report["pages"]]
+        self.assertEqual(reasons[0], "snapshot file not found")
+        self.assertIn("no content selector recorded for 'nps.gov'", reasons[1])
+        self.assertIn("outside the pages", reasons[2])
+        self.assertIn("content selector matched nothing: article.article", reasons[3])
+        self.assertFalse(list((self.root / "out").glob("*.jsonl")))
+
+    def test_changed_snapshot_fails_its_digest(self):
+        entry = self.register.add("synthetic.html", url="https://www.cdc.gov/x.html")
+        (self.root / entry["file"]).write_bytes(fixture("synthetic.html") + b" ")
+        report = self.register.build()
+        self.assertEqual(report["pages"][0]["reason"], "snapshot SHA-256 differs from the register")
+
+    def test_pack_validation_rejects_a_bad_row(self):
+        entry = {"file": "files/x.html", "sha256": "a" * 64, "title": "t"}
+        good = ht.page_rows([{"kind": "table", "path": ["A"], "text": "x", "cells": [["1", "2"], ["3"]]}],
+                            entry, "https://www.cdc.gov/x")
+        with self.assertRaisesRegex(ValueError, "rectangular"):
+            ht.validate(good, entry)
+
+
+if __name__ == "__main__":
+    unittest.main()
