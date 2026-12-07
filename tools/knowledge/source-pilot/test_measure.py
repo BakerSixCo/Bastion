@@ -159,5 +159,116 @@ class Holdout(unittest.TestCase):
         self.assertEqual(m.stale_labels(items, [A]), [m.section_id(C)])
 
 
+class Protocol(unittest.TestCase):
+    """measure.py opens the holdout only under the frozen protocol, and only while every pin holds."""
+
+    def setUp(self):
+        self.folder = tempfile.TemporaryDirectory()
+        root = Path(self.folder.name)
+        self.tuning, self.sealed = root / "tuning.jsonl", root / ".sealed" / "holdout.jsonl"
+        self.manifest, self.seen, self.protocol = root / "manifest.json", root / "seen.json", root / "protocol.json"
+        self.sealed.parent.mkdir()
+        self.tuning.write_text(json.dumps(negative("1", "n")) + "\n", encoding="utf-8")
+        self.sealed.write_text(json.dumps(negative("2", "m")) + "\n", encoding="utf-8")
+        self.seen.write_text("{}\n", encoding="utf-8")
+        family = {"topic-signs": {"kind": "neg-topic", "items": 1, "units": 1},
+                  "heading": {"kind": "heading", "items": 1, "units": 1}}
+        self.manifest.write_text(json.dumps({
+            "tuning": {"sha256": m.questions.text_sha256(self.tuning), "items": 1, "units": 1},
+            "holdout": {"sha256": m.file_sha256(self.sealed), "items": 2, "units": 2, "byKind": {"neg-topic": 1},
+                        "byFamily": family}}), encoding="utf-8")
+        self.write(self.frozen())
+
+    def tearDown(self):
+        self.folder.cleanup()
+
+    def frozen(self):
+        return m.freeze("2026-12-07", self.manifest, m.questions.REGISTER, self.tuning, self.sealed, self.seen)
+
+    def write(self, protocol):
+        self.protocol.write_bytes(m.protocol_bytes(protocol))
+        return m.questions.text_sha256(self.protocol)
+
+    def check(self, given, k=5):
+        return m.check_protocol(given, self.sealed, m.questions.REGISTER, k, self.protocol)
+
+    def test_the_holdout_opens_only_with_the_frozen_protocols_hash(self):
+        given = m.questions.text_sha256(self.protocol)
+        self.assertEqual(self.check(given)["claimScope"], "the tested template families and pages, not all questions")
+        for wrong in (None, "", "0" * 64):
+            with self.assertRaises(m.ProtocolError):
+                self.check(wrong)
+
+    def test_a_protocol_edited_after_freezing_is_refused(self):
+        given = m.questions.text_sha256(self.protocol)
+        edited = self.frozen()
+        edited["criteria"]["minRecallAt5"]["bar"] = 0.5
+        self.write(edited)
+        with self.assertRaisesRegex(m.ProtocolError, "changed after it was frozen"):
+            self.check(given)
+
+    def test_every_pin_is_checked(self):
+        for pin, change in (("corpus", lambda p: p["corpus"].update(sha256="0" * 64)),
+                            ("questions.py", lambda p: p["build"].update({"questions.py": "0" * 64})),
+                            ("scorer", lambda p: p["scorer"].update({"measure.py": "0" * 64})),
+                            ("holdout", lambda p: p["sets"]["holdout"].update(sha256="0" * 64))):
+            protocol = self.frozen()
+            change(protocol)
+            with self.assertRaises(m.ProtocolError, msg=pin):
+                self.check(self.write(protocol))
+        with self.assertRaisesRegex(m.ProtocolError, "candidate limit"):
+            self.check(self.write(self.frozen()), k=10)
+
+    def test_a_changed_holdout_file_is_refused(self):
+        given = m.questions.text_sha256(self.protocol)
+        self.sealed.write_text(json.dumps(negative("3", "other")) + "\n", encoding="utf-8")
+        with self.assertRaisesRegex(m.ProtocolError, "not the holdout"):
+            self.check(given)
+
+    def test_main_refuses_the_holdout_without_the_right_hash(self):
+        self.assertEqual(m.main(["--set", str(self.sealed), "--open-holdout", "--protocol", str(self.protocol)]), 2)
+        self.assertEqual(m.main(["--set", str(self.sealed), "--open-holdout", "--protocol", str(self.protocol),
+                                 "--protocol-sha256", "0" * 64]), 2)
+
+    def test_a_copy_of_the_holdout_elsewhere_is_still_the_holdout(self):
+        copy = Path(self.folder.name) / "copy.jsonl"
+        copy.write_bytes(self.sealed.read_bytes())
+        self.assertTrue(m.is_holdout(copy, self.manifest))
+        with self.assertRaises(PermissionError):
+            m.load(copy, manifest_path=self.manifest)
+        self.assertFalse(m.is_holdout(self.tuning, self.manifest))
+
+    def test_freezing_needs_the_manifests_own_files(self):
+        self.tuning.write_text("changed\n", encoding="utf-8")
+        with self.assertRaisesRegex(m.ProtocolError, "tuning set"):
+            self.frozen()
+
+    def test_the_protocol_states_its_criteria_and_trials(self):
+        protocol = self.frozen()
+        self.assertEqual(protocol["criteria"]["minRecallAt5"]["bar"], 0.80)
+        self.assertEqual(protocol["candidateLimit"], 5)
+        self.assertEqual(protocol["trials"]["pooled"], {"positive": 1, "negative": 1})
+        self.assertIn("Clopper-Pearson", protocol["boundRule"])
+
+
+class Committed(unittest.TestCase):
+    """The committed protocol.json pins the current corpus, build, scorer and sets."""
+
+    def test_the_committed_protocol_is_current(self):
+        if not m.PROTOCOL.is_file():
+            self.skipTest("no protocol frozen yet")
+        protocol = json.loads(m.PROTOCOL.read_text(encoding="utf-8"))
+        manifest = json.loads(m.questions.MANIFEST.read_text(encoding="utf-8"))
+        self.assertEqual(protocol["corpus"]["sha256"], m.corpus()["sha256"])
+        self.assertEqual(protocol["build"]["questions.py"], m.questions.text_sha256(Path(m.questions.__file__)))
+        self.assertEqual(protocol["build"]["seen"], m.questions.text_sha256(m.questions.SEEN))
+        self.assertEqual(protocol["scorer"]["measure.py"], m.questions.text_sha256(Path(m.__file__)))
+        self.assertEqual(protocol["sets"]["holdout"]["sha256"], manifest["holdout"]["sha256"])
+        self.assertEqual(protocol["sets"]["tuning"]["sha256"], manifest["tuning"]["sha256"])
+        self.assertEqual((protocol["candidateLimit"], protocol["criteria"]["minRecallAt5"]["bar"]),
+                         (m.CANDIDATE_LIMIT, m.MIN_RECALL_AT_5))
+        self.assertEqual(protocol["claimScope"], "the tested template families and pages, not all questions")
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

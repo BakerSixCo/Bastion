@@ -25,14 +25,20 @@ Bounds are exact one-sided 95% binomial bounds (Clopper-Pearson) on units: a gro
 positives sharing an answer section) is one trial; it fails if any of its items fails, and is a hit only if every
 item is. Reported per family and pooled; item counts are shown beside them without a bound.
 
-The tuning set only: a file under .sealed/ is refused unless --open-holdout is given, which is for the pilot's one
-holdout measurement. The matcher shipped here is a trivial baseline (word overlap between the question and a
-section's page title and heading path); its numbers are labelled "baseline, not the product matcher". Another
-matcher plugs in with --matcher path/to/file.py:factory.
+The holdout is opened once, under a frozen protocol (protocol.json, written by --freeze and committed before anyone
+opens the holdout): a set under .sealed/, or any file whose SHA-256 is the holdout's, is refused unless
+--open-holdout and --protocol-sha256 <SHA-256 of protocol.json> are given, and every pin in it still holds (corpus,
+build, scorer, the holdout file, the candidate limit). The run then prints the preset criteria with pass or fail.
+
+The matcher shipped here is a trivial baseline (word overlap between the question and a section's page title and
+heading path); its numbers are labelled "baseline, not the product matcher". Another matcher plugs in with
+--matcher path/to/file.py:factory, so the frozen scorer does not change when the product matcher arrives.
 """
 from __future__ import annotations
 
 import argparse
+import datetime
+import hashlib
 import importlib.util
 import json
 import math
@@ -47,6 +53,12 @@ import questions  # noqa: E402
 BASELINE = "baseline (title/heading word overlap), not the product matcher"
 CONFIDENCE = 0.95
 CANDIDATE_LIMIT = 5
+PROTOCOL = HERE / "protocol.json"
+SCORER_VERSION = "source-questions-1 measure.py, hardened 2026-12-07"
+# Preset criteria (frozen into protocol.json; change only before the holdout is opened, by re-freezing).
+MIN_RECALL_AT_5 = 0.80           # pooled positive units, point estimate (the owner's preset; see protocol "view")
+MAX_FALSE_MATCH_UPPER95 = 0.01   # pooled negative units, one-sided 95% upper bound
+MAX_WRONG_ABOVE_RIGHT_UNITS = 0  # pooled positive units, observed
 
 
 def section_id(label):
@@ -241,12 +253,160 @@ def load_factory(spec):
 
 # ---------------------------------------------------------------------------------------------------------------
 
-def load(path, open_holdout=False):
+def file_sha256(path):
+    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+
+
+def is_holdout(path, manifest_path=questions.MANIFEST):
+    """A set under .sealed/, or any file holding the sealed holdout's bytes (a copy elsewhere is still the holdout)."""
     path = Path(path)
-    if ".sealed" in path.resolve().parts and not open_holdout:
-        raise PermissionError(f"{path.name} is in .sealed/: the holdout is opened once, for the pilot's measurement "
-                              "(--open-holdout)")
+    if ".sealed" in path.resolve().parts:
+        return True
+    if Path(manifest_path).is_file():
+        sealed = json.loads(Path(manifest_path).read_text(encoding="utf-8")).get("holdout", {}).get("sha256")
+        return sealed is not None and file_sha256(path) == sealed
+    return False
+
+
+def load(path, open_holdout=False, manifest_path=questions.MANIFEST):
+    path = Path(path)
+    if is_holdout(path, manifest_path) and not open_holdout:
+        raise PermissionError(f"{path.name} is the sealed holdout: it is opened once, for the pilot's measurement, "
+                              "under the frozen protocol (--open-holdout --protocol-sha256)")
     return [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# The frozen protocol
+
+class ProtocolError(Exception):
+    pass
+
+
+def corpus(register_path=questions.REGISTER):
+    """What the sections and checks are made from: the register (each snapshot is checked against its SHA-256 when
+    read), html_tree.py and the pack.py checks it runs."""
+    register = json.loads(Path(register_path).read_text(encoding="utf-8"))
+    parts = {"register": questions.text_sha256(register_path),
+             "htmlTree": questions.text_sha256(questions.HTML_TREE),
+             "pack": questions.text_sha256(questions.HTML_TREE.parent / "pack.py"),
+             "snapshots": {entry["id"]: entry["sha256"] for entry in register["entries"]}}
+    return dict(parts, sha256=questions.sha256_text(json.dumps(parts, sort_keys=True)))
+
+
+def view_on_recall(units):
+    at_all = lower_bound(units, units) if units else None
+    return ("Keep 0.80, applied to the pooled positive units' point estimate, and change it only by re-freezing before "
+            "the holdout is opened. A miss is fail-safe (the phone shows 'not answered, read these', never a wrong "
+            "card), so recall is a usefulness floor; the safety criteria are the false-match bound and no inapplicable "
+            "candidate above the right one. 0.80 cannot be claimed as a bound at this size: the holdout has "
+            f"{units} positive units, and even {units} of {units} hits gives a 95% lower bound of "
+            f"{100 * at_all:.1f}%. Publisher wording is the easy case (a heading question shares the heading's words), "
+            "so 0.80 is a floor, not a target: the masked-heading recall is reported beside it as the better estimate "
+            "for a user's own wording, ungated until independently written paraphrases exist.")
+
+
+def freeze(frozen_on, manifest_path=questions.MANIFEST, register_path=questions.REGISTER,
+           tuning_path=questions.TUNING, sealed_path=questions.SEALED, seen_path=questions.SEEN):
+    """The protocol for the current build. Refuses when the files on disk are not the manifest's."""
+    manifest = json.loads(Path(manifest_path).read_text(encoding="utf-8"))
+    if questions.text_sha256(tuning_path) != manifest["tuning"]["sha256"]:
+        raise ProtocolError("the tuning set is not the manifest's: rebuild (questions.py) before freezing")
+    if not Path(sealed_path).is_file() or file_sha256(sealed_path) != manifest["holdout"]["sha256"]:
+        raise ProtocolError("the sealed holdout is missing or not the manifest's: rebuild before freezing")
+    holdout = manifest["holdout"]
+    positive_units = {f: c["units"] for f, c in holdout["byFamily"].items() if c["kind"] in questions.POSITIVE_KINDS}
+    negative_units = {f: c["units"] for f, c in holdout["byFamily"].items() if c["kind"] in questions.NEGATIVE_KINDS}
+    return {
+        "task": "source-questions-1",
+        "frozen": frozen_on,
+        "about": "Frozen before the holdout is opened. measure.py opens the holdout only with --open-holdout and "
+                 "--protocol-sha256 <SHA-256 of this file, LF line endings>, and only while every pin below holds. A "
+                 "register update (more pages) is a rebuild and a reseal: questions.py, then measure.py --freeze, "
+                 "then a commit; never a code change.",
+        "corpus": corpus(register_path),
+        "build": {"questions.py": questions.text_sha256(Path(questions.__file__)), "seed": questions.SEED,
+                  "tuningShare": questions.TUNING_SHARE, "seen": questions.text_sha256(seen_path),
+                  "plan": "Group split (questions.split): a negative family or a positive answer group never "
+                          "straddles; strata are a family's kind and a positive group's kind and source page; each "
+                          "stratum puts floor or ceil of 30% of its units in tuning (seeded order, fixed seed); a unit "
+                          "holding a question from any committed tuning set (questions-seen.json) is always tuning."},
+        "sets": {"tuning": {k: manifest["tuning"][k] for k in ("sha256", "items", "units")},
+                 "holdout": {k: holdout[k] for k in ("sha256", "items", "units", "byKind", "byFamily")}},
+        "scorer": {"version": SCORER_VERSION, "measure.py": questions.text_sha256(Path(__file__))},
+        "candidateLimit": CANDIDATE_LIMIT,
+        "measures": {
+            "recall@1": "the first candidate is a section of an acceptable answer",
+            "recall@5": "every section of one acceptable answer is among the first 5 candidates",
+            "wrongAboveRight": "a candidate from a page whose register topics share none of the item's is ranked "
+                               "above the first right one (anywhere in the first 5 when none is listed)",
+            "inapplicable": "candidates in the first 5 from a page whose register topics share none of the item's",
+            "maskedHeading": "heading-question positives scored with that heading removed from every indexed path",
+            "falseMatch": "a negative gets any candidate in the first 5"},
+        "boundRule": "Exact one-sided 95% binomial bound (Clopper-Pearson) on units: a group (the variants of one "
+                     "slot, or positives sharing an answer section) is one trial; it fails if any of its items "
+                     "fails, and is a recall hit only if all are. Per template family and pooled. 0 of n gives an "
+                     "upper bound of 1 - 0.05^(1/n): under 1% needs 0 of at least 299.",
+        "criteria": {
+            "minRecallAt5": {"bar": MIN_RECALL_AT_5, "on": "pooled positive units, point estimate, publisher wording",
+                             "view": view_on_recall(sum(positive_units.values()))},
+            "maxFalseMatchUpper95": {"bar": MAX_FALSE_MATCH_UPPER95, "on": "pooled negative units, upper bound",
+                                     "why": "the release claim BASTION uses for automatic card matches (at most "
+                                            "1% at 95%); the owner may set another bar for a pick-from-list menu "
+                                            "before the holdout is opened"},
+            "maxWrongAboveRightUnits": {"bar": MAX_WRONG_ABOVE_RIGHT_UNITS, "on": "pooled positive units, observed",
+                                        "why": "the right card first and no wrong card above it (method trinity "
+                                               "12-07); too few units for a bound, so the observed count is gated"}},
+        "trials": {"positiveUnits": positive_units, "negativeUnits": negative_units,
+                   "pooled": {"positive": sum(positive_units.values()), "negative": sum(negative_units.values())}},
+        "claimScope": "the tested template families and pages, not all questions",
+        "claimScopeDetail": "A claim covers only the holdout's families (sets.holdout.byFamily) in their templates' "
+                            "wording, on the pilot pages pinned by corpus. Tuning-only families are not claimed. "
+                            "Positives are the publishers' own wording.",
+    }
+
+
+def protocol_bytes(protocol):
+    return json.dumps(protocol, ensure_ascii=False, indent=1).encode("utf-8") + b"\n"
+
+
+def check_protocol(given, set_path, register_path=questions.REGISTER, k=CANDIDATE_LIMIT, protocol_path=PROTOCOL):
+    """The frozen protocol, if the holdout may be opened under it; otherwise ProtocolError saying why."""
+    protocol_path = Path(protocol_path)
+    if not given:
+        raise ProtocolError("opening the holdout needs --protocol-sha256 (the SHA-256 of the committed protocol.json)")
+    if not protocol_path.is_file():
+        raise ProtocolError("protocol.json not found: freeze it (--freeze) and commit it before opening the holdout")
+    if questions.text_sha256(protocol_path) != given.lower():
+        raise ProtocolError("protocol.json's SHA-256 is not the one given: the protocol changed after it was frozen")
+    protocol = json.loads(protocol_path.read_text(encoding="utf-8"))
+    if protocol["corpus"]["sha256"] != corpus(register_path)["sha256"]:
+        raise ProtocolError("the corpus (register, snapshots or html_tree) changed since the protocol was frozen")
+    if protocol["build"]["questions.py"] != questions.text_sha256(Path(questions.__file__)):
+        raise ProtocolError("questions.py changed since the protocol was frozen")
+    if protocol["scorer"]["measure.py"] != questions.text_sha256(Path(__file__)):
+        raise ProtocolError("the scorer (measure.py) changed since the protocol was frozen")
+    if file_sha256(set_path) != protocol["sets"]["holdout"]["sha256"]:
+        raise ProtocolError("this file is not the holdout the protocol froze")
+    if k != protocol["candidateLimit"]:
+        raise ProtocolError(f"the protocol's candidate limit is {protocol['candidateLimit']}, not {k}")
+    return protocol
+
+
+def verdict(result, protocol):
+    """Each preset criterion: (name, value, bar, passed)."""
+    criteria = protocol["criteria"]
+    recall = result["positives"]["pooled"]["recallK"]
+    false = result["negatives"]["pooled"]["falseMatch"]
+    wrong = result["positives"]["pooled"]["wrongAboveRight"]
+    return [("recall@5, pooled positive units (point estimate)", recall["unitRate"],
+             criteria["minRecallAt5"]["bar"], recall["unitRate"] is not None
+             and recall["unitRate"] >= criteria["minRecallAt5"]["bar"]),
+            ("false match, pooled negative units (95% upper bound)", false["upper95"],
+             criteria["maxFalseMatchUpper95"]["bar"], false["upper95"] is not None
+             and false["upper95"] <= criteria["maxFalseMatchUpper95"]["bar"]),
+            ("wrong above right, pooled positive units (observed)", wrong["unitCount"],
+             criteria["maxWrongAboveRightUnits"]["bar"], wrong["unitCount"] <= criteria["maxWrongAboveRightUnits"]["bar"])]
 
 
 def stale_labels(items, universe):
@@ -333,13 +493,29 @@ def main(argv=None):
     parser.add_argument("--min-overlap", type=int, default=1, help="baseline: shared words needed to list a section")
     parser.add_argument("--matcher", help="another matcher: path/to/file.py:factory, factory(sections) -> matcher")
     parser.add_argument("--json", type=Path, help="write the full result (per item) here")
-    parser.add_argument("--open-holdout", action="store_true", help="allow a file under .sealed/ (once, for the "
-                                                                    "pilot's holdout measurement)")
+    parser.add_argument("--open-holdout", action="store_true", help="open the sealed holdout (once, for the pilot's "
+                                                                    "measurement, under the frozen protocol)")
+    parser.add_argument("--protocol-sha256", help="SHA-256 of the committed protocol.json (needed to open the holdout)")
+    parser.add_argument("--protocol", type=Path, default=PROTOCOL)
+    parser.add_argument("--freeze", action="store_true", help="write protocol.json for the current build and print "
+                                                              "its SHA-256 (commit it before anyone opens the holdout)")
     args = parser.parse_args(argv)
     sys.stdout.reconfigure(errors="backslashreplace")
+    if args.freeze:
+        try:
+            protocol = freeze(datetime.date.today().isoformat(), register_path=args.register)
+        except ProtocolError as error:
+            print(f"measure: {error}", file=sys.stderr)
+            return 2
+        args.protocol.write_bytes(protocol_bytes(protocol))
+        print(f"protocol {args.protocol.name}: sha256 {questions.text_sha256(args.protocol)}")
+        return 0
+    protocol = None
     try:
         items = load(args.set, args.open_holdout)
-    except PermissionError as error:
+        if is_holdout(args.set):
+            protocol = check_protocol(args.protocol_sha256, args.set, args.register, args.k, args.protocol)
+    except (PermissionError, ProtocolError) as error:
         print(f"measure: {error}", file=sys.stderr)
         return 2
     universe = questions.section_universe(args.register, args.files)
@@ -356,6 +532,11 @@ def main(argv=None):
     result = evaluate(items, factory, universe, page_topics_of(args.register), args.k)
     label += f"; {len(universe)} sections"
     print(report(result, label))
+    if protocol:
+        print(f"preset criteria (protocol frozen {protocol['frozen']}; claim scope: {protocol['claimScope']}):")
+        for name, value, bar, passed in verdict(result, protocol):
+            shown = pct(value) if isinstance(value, float) else value
+            print(f"  {'PASS' if passed else 'FAIL'} {name}: {shown} (bar {bar})")
     if args.json:
         args.json.write_text(json.dumps(dict(result, matcher=label), indent=1) + "\n", encoding="utf-8")
     return 0
