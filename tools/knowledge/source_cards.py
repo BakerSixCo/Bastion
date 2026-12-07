@@ -25,8 +25,12 @@ with its reason:
     Current       PDF: overlap label current or only-source. HTML (no overlap map): the register's recheckBy is later
                   than the build date. Both: no OCR row; no register flag (the allow-list is empty); the register
                   scope does not say the entry is not carded; no subject marked outdated
-    Audience      medical units (register subject areas, the MEDICAL set of tools/kit/test_kit.py) only from lay
-                  sources; nothing from clinician sources; others carry their audience label
+    Audience      a medical unit only from a lay source; nothing from clinician sources; others carry their audience
+                  label. Medical per unit: in a document with a medical subject area (the MEDICAL set of
+                  tools/kit/test_kit.py), a unit is medical when its heading path, rows or inherited rows match a
+                  medical term (data: source-card-medical-terms.json), or when the document lists no area or the
+                  unit has no readable heading path (fail-safe). Units of documents without a medical area are not
+                  medical
     Rights        the register records rights {basis, attribution, thirdParty: [{kind, pages|path|text}]}, nothing
                   third-party is in the unit, no register flag, and the scope does not say the entry is not carded
 
@@ -44,6 +48,8 @@ by html_tree itself (lxml against CPython's html.parser), run again on the snaps
         --html-register tools/knowledge/source-pilot/register.json --html-rows tools/library/out/html
     tools\\.venv-docling\\Scripts\\python -I tools/knowledge/source_cards.py readiness --kit tools/kit \\
         --register tools/kit/sources.json --subject first-aid --audience lay
+    tools\\.venv-docling\\Scripts\\python -I tools/knowledge/source_cards.py medical-sample --register \\
+        tools/kit/sources.json --kit tools/kit --docling tools/library/out/docling --subject first-aid
 
 tools/.venv-docling has both pypdfium2 (PDF parse check) and lxml (html_tree's first parser); tools/.venv has only
 pypdfium2. Output: tools/knowledge/source-cards/<id>.json (one per passing unit; --out holds exactly this run's cards)
@@ -59,6 +65,7 @@ import hashlib
 import importlib.util
 import json
 from pathlib import Path
+import random
 import re
 import sys
 import unicodedata
@@ -66,6 +73,7 @@ import unicodedata
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 PATTERNS = HERE / "source-card-patterns.json"
+MEDICAL_TERMS = HERE / "source-card-medical-terms.json"
 HTML_TREE = ROOT / "tools" / "library" / "html_tree.py"
 OUT = HERE / "source-cards"
 REJECTS = HERE / "source-cards-rejects.jsonl"
@@ -166,9 +174,9 @@ def compiled(item):
 
 
 class Patterns:
-    def __init__(self, data):
-        if data.get("schemaVersion") != 1:
-            raise ValueError("source-card patterns: unknown schema version")
+    def __init__(self, data, terms):
+        if data.get("schemaVersion") != 1 or terms.get("schemaVersion") != 1:
+            raise ValueError("source-card patterns or medical terms: unknown schema version")
         self.xrefs = [(item["id"], compiled(item), item["resolve"]) for item in data["crossReferences"]]
         unknown = {resolve for _, _, resolve in self.xrefs} - RESOLVERS.keys()
         if unknown:
@@ -177,13 +185,24 @@ class Patterns:
         self.footnote_start = compiled(data["footnoteStart"])
         self.footnote_marker = compiled(data["footnoteMarker"])
         self.not_carded = [(item["id"], compiled(item)) for item in data["notCardedScope"]]
+        self.medical = [(item["id"], compiled(item)) for item in terms["terms"]]
+        if not self.medical:
+            raise ValueError("medical terms: the list is empty")
 
     @classmethod
-    def load(cls, path=PATTERNS):
-        return cls(json.loads(Path(path).read_text(encoding="utf-8")))
+    def load(cls, path=PATTERNS, terms=MEDICAL_TERMS):
+        return cls(json.loads(Path(path).read_text(encoding="utf-8")),
+                   json.loads(Path(terms).read_text(encoding="utf-8")))
 
     def inherits(self, text):
         return [name for name, regex in self.inherit if regex.search(text)]
+
+    def medical_terms(self, text):
+        """Ids of the medical terms in the text, also with words joined across a line-end hyphen (conservative:
+        either spelling counts)."""
+        text = unicodedata.normalize("NFKC", text).replace("­", "")
+        joined = HYPHEN_BREAK.sub("", text)
+        return [name for name, regex in self.medical if regex.search(text) or regex.search(joined)]
 
     def scope_problem(self, scope):
         """Why the register scope keeps the entry off the card list, or None."""
@@ -605,11 +624,36 @@ def build_unit(doc, positions):
         "see_also": sorted({key for row in rows for key in row["see_also"]} - own),
         "asks": [],
     }
+    unit["medical"], unit["medical_terms"] = medical_unit(unit, doc)
     return unit
 
 
 def readable_path(path):
     return isinstance(path, list) and bool(path) and all(isinstance(t, str) and t.strip() for t in path)
+
+
+def medical_unit(unit, doc):
+    """(medical, why). In a document with a MEDICAL subject area, a unit is medical when its heading path, its rows
+    or its inherited rows contain a medical term; both the card's text and the tree's text for each row id are read
+    (conservative: either one counts). Fail-safe: no subject areas, or no readable heading path, counts as medical.
+    Units of documents with only non-medical areas are never medical."""
+    areas = {subject.get("area") for subject in doc.entry.get("subjects") or [] if isinstance(subject, dict)}
+    areas.discard(None)
+    if not areas:
+        return True, ["(the register lists no subject areas)"]
+    if not areas & MEDICAL:
+        return False, []
+    path = unit.get("path")
+    if not readable_path(path):
+        return True, ["(no readable heading path)"]
+    texts = list(path)
+    for _, _, item in shown_items(unit):
+        texts.append(row_text(item))
+        source = doc.row(item.get("id"))
+        if source is not None:
+            texts += list(source["path"]) + [row_text(source)]
+    terms = doc.patterns.medical_terms("\n".join(texts))
+    return bool(terms), terms
 
 
 # ---------------------------------------------------------------------------------------------------------------
@@ -907,18 +951,17 @@ def gate_current(unit, doc):
 def gate_audience(unit, doc):
     problems = []
     audience = doc.entry.get("audience")
-    areas = {subject.get("area") for subject in doc.entry.get("subjects", [])}
     if unit.get("audience") != audience:
         problems.append("card audience differs from the register")
-    if not areas:
-        problems.append("the register lists no subject areas, so medical or not is unknown")
     if audience is None:
         problems.append("the register states no audience")
     elif audience == "clinician":
         problems.append("the source is written for clinicians")
-    medical = sorted(areas & MEDICAL)
+    medical, why = medical_unit(unit, doc)
+    if (unit.get("medical"), unit.get("medical_terms")) != (medical, why):
+        problems.append("the card's medical flag or terms differ from the medical-term check")
     if medical and audience != "lay":
-        problems.append(f"medical source ({', '.join(medical)}) written for {audience!r}, not the public")
+        problems.append(f"medical unit ({', '.join(why)}) from a source written for {audience!r}, not the public")
     return problems
 
 
@@ -999,17 +1042,18 @@ def check_unit(unit, doc):
 class Inputs:
     """The accepted section tree, overlap map, register and phone plan, validated as the library pack does."""
 
-    def __init__(self, kit, tree, overlap, register, plan=None, patterns=PATTERNS, date=None):
+    def __init__(self, kit, tree, overlap, register, plan=None, patterns=PATTERNS, terms=MEDICAL_TERMS, date=None):
         self.kit, self.tree_file = Path(kit), Path(tree)
         self.plan_file = Path(plan) if plan else self.kit / "phone-plan.json"
         self.overlap_file, self.register_file, self.patterns_file = Path(overlap), Path(register), Path(patterns)
+        self.terms_file = Path(terms)
         self.tree = pack.read_json(self.tree_file)
         self.labels = pack.read_json(self.overlap_file)
         pack.accepted_inputs(self.tree, self.labels)
         self.register = pack.read_json(self.register_file)
         self.sources = pack.by_digest(self.register)
         self.groups, self.related = pack.overlap_relations(self.labels)
-        self.patterns = Patterns.load(self.patterns_file)
+        self.patterns = Patterns.load(self.patterns_file, self.terms_file)
         plan_items = pack.read_json(self.plan_file)["items"]
         self.pc = {(item["phone"], item["sha256"]): item["pc"] for item in plan_items}
         self.documents = sorted(self.tree["documents"], key=lambda data: data["doc"])
@@ -1018,7 +1062,7 @@ class Inputs:
     def fingerprints(self):
         return {name: pack.file_digest(path) for name, path in (
             ("tree", self.tree_file), ("overlap", self.overlap_file), ("register", self.register_file),
-            ("plan", self.plan_file), ("patterns", self.patterns_file))}
+            ("plan", self.plan_file), ("patterns", self.patterns_file), ("medical_terms", self.terms_file))}
 
     def entry(self, data):
         return pack.source_entry(self.sources, data["doc"], data["sha256"])
@@ -1064,10 +1108,11 @@ class HtmlInputs:
     no overlap map for web pages: a page's rows are labelled current while the register's recheckBy is later than the
     build date, and carry no label otherwise."""
 
-    def __init__(self, register, rows, files=None, html_tree=None, patterns=PATTERNS, date=None):
+    def __init__(self, register, rows, files=None, html_tree=None, patterns=PATTERNS, terms=MEDICAL_TERMS,
+                 date=None):
         self.register_file, self.rows_dir = Path(register), Path(rows)
         self.files_dir = Path(files) if files else self.register_file.parent / "files"
-        self.patterns_file = Path(patterns)
+        self.patterns_file, self.terms_file = Path(patterns), Path(terms)
         register_data = pack.read_json(self.register_file)
         self.entries = register_data["entries"] if isinstance(register_data, dict) else register_data
         self.report_file = self.rows_dir / "report.json"
@@ -1077,7 +1122,7 @@ class HtmlInputs:
             pages[page.get("sha256")].append(page)
         self.report = {sha256: found[0] for sha256, found in pages.items() if len(found) == 1}
         self.parsers = report.get("parsers")
-        self.patterns = Patterns.load(self.patterns_file)
+        self.patterns = Patterns.load(self.patterns_file, self.terms_file)
         self.date = date or datetime.date.today()
         try:
             self.tree, self.tree_error = load_html_tree(html_tree), None
@@ -1087,7 +1132,7 @@ class HtmlInputs:
     def fingerprints(self):
         return {name: pack.file_digest(path) for name, path in (
             ("html_register", self.register_file), ("html_report", self.report_file),
-            ("patterns", self.patterns_file))}
+            ("patterns", self.patterns_file), ("medical_terms", self.terms_file))}
 
     def open(self, entry):
         name, sha256 = entry.get("file"), entry.get("sha256")
@@ -1139,18 +1184,19 @@ def build_date(value):
 
 def build(args, log=print):
     date = build_date(getattr(args, "date", None))
-    patterns = getattr(args, "patterns", PATTERNS)
+    patterns, terms = getattr(args, "patterns", PATTERNS), getattr(args, "terms", MEDICAL_TERMS)
     sources = []
     tree, overlap = getattr(args, "tree", None), getattr(args, "overlap", None)
     if tree or overlap:
         if not (tree and overlap):
             raise ValueError("--tree and --overlap go together")
-        sources.append(Inputs(args.kit, tree, overlap, args.register, args.plan, patterns, date))
+        sources.append(Inputs(args.kit, tree, overlap, args.register, args.plan, patterns, terms, date))
     html_register, html_rows = getattr(args, "html_register", None), getattr(args, "html_rows", None)
     if html_register or html_rows:
         if not (html_register and html_rows):
             raise ValueError("--html-register and --html-rows go together")
-        sources.append(HtmlInputs(html_register, html_rows, getattr(args, "html_files", None), None, patterns, date))
+        sources.append(HtmlInputs(html_register, html_rows, getattr(args, "html_files", None), None, patterns,
+                                  terms, date))
     if not sources:
         raise ValueError("nothing to build: give --tree and --overlap, or --html-register and --html-rows")
     out = Path(args.out)
@@ -1260,16 +1306,117 @@ def readiness(args, log=print):
     return report
 
 
+# ---------------------------------------------------------------------------------------------------------------
+# Medical-term audit sample: units the term list clears as non-medical in documents with a medical subject area
+
+CHAPTER_HEADING = re.compile(r"(?i)^\s*(?:chapter|appendix|annex|part|module|unit)\s+[\w.-]+")
+SKIPPED_LABELS = {"page_header", "page_footer"}
+
+
+def docling_items(folder):
+    """(label, text, page) in Docling's body order, one converted JSON file in memory at a time."""
+    for file in sorted(Path(folder).glob("p*.json")):
+        data = json.loads(file.read_text(encoding="utf-8"))
+
+        def resolve(ref):
+            _, kind, index = ref.split("/")
+            return kind, data[kind][int(index)]
+
+        stack = list(reversed(data["body"].get("children", [])))
+        while stack:
+            kind, node = resolve(stack.pop()["$ref"])
+            page = (node.get("prov") or [{}])[0].get("page_no")
+            if kind == "texts" and node.get("label") not in SKIPPED_LABELS and node.get("text", "").strip():
+                yield node["label"], node["text"], page
+            elif kind == "tables":
+                cells = [cell.get("text", "") for cell in (node.get("data") or {}).get("table_cells", [])]
+                if any(cell.strip() for cell in cells):
+                    yield "table", " | ".join(cells), page
+            stack.extend(reversed(node.get("children", [])))
+        del data
+
+
+def docling_units(folder, patterns):
+    """Approximate units from Docling's converted text, for the medical-term audit only (not the accepted tree):
+    a section header starts a unit; a header naming a chapter, appendix or part is the top level and other headers
+    sit under it; chapter-level warnings and cautions are carried by the units under that chapter."""
+    chapter, path, rows, cautions = None, None, [], []
+
+    def unit():
+        return {"path": path, "rows": rows, "inherited": list(cautions) if path and len(path) > 1 else []}
+
+    for label, text, page in docling_items(folder):
+        if label == "section_header":
+            if path and rows:
+                yield unit()
+            if CHAPTER_HEADING.match(text):
+                chapter, path, cautions = text, [text], []
+            else:
+                path = [chapter, text] if chapter else [text]
+            rows = []
+            continue
+        if path is None:
+            continue
+        rows.append({"text": text, "page": page})
+        if len(path) == 1 and (patterns.inherits(text) or re.match(r"(?i)^\s*(?:warning|caution|danger)\b", text)):
+            cautions.append({"text": text, "page": page})
+    if path and rows:
+        yield unit()
+
+
+def medical_sample(args, log=print):
+    patterns = Patterns.load(PATTERNS, args.terms)
+    register = pack.read_json(Path(args.register))["entries"]
+    plan_file = Path(args.plan) if args.plan else Path(args.kit) / "phone-plan.json"
+    phone = {item["sha256"]: item["phone"] for item in pack.read_json(plan_file)["items"]}
+    documents, cleared = [], []
+    for entry in register:
+        areas = {subject.get("area") for subject in entry.get("subjects", [])}
+        if not areas & MEDICAL or entry.get("audience") == "lay" or not selected(entry, args.subject, args.audience):
+            continue
+        name = phone.get(entry.get("sha256"))
+        folder = Path(args.docling) / Path(name).stem if name else None
+        if not folder or not folder.is_dir():
+            documents.append({"id": entry["id"], "docling": False})
+            continue
+        counts, sole = Counter(), Counter()
+        for unit in docling_units(folder, patterns):
+            text = "\n".join(unit["path"] + [row["text"] for row in unit["rows"] + unit["inherited"]])
+            terms = patterns.medical_terms(text)
+            counts["units"] += 1
+            if terms:
+                counts["medical"] += 1
+                if len(terms) == 1:
+                    sole[terms[0]] += 1
+                continue
+            pages = sorted({row["page"] for row in unit["rows"] if row["page"]})
+            cleared.append({"id": entry["id"], "title": entry.get("title"), "audience": entry.get("audience"),
+                            "path": unit["path"], "pages": pages,
+                            "words": len(" ".join(row["text"] for row in unit["rows"]).split()),
+                            "rows": [row["text"] for row in unit["rows"]],
+                            "inherited": [row["text"] for row in unit["inherited"]]})
+        documents.append({"id": entry["id"], "docling": True, "units": counts["units"], "medical": counts["medical"],
+                          "cleared": counts["units"] - counts["medical"], "sole_term": dict(sole.most_common(8))})
+        log(f"{entry['id']}: {counts['units']} units, {counts['medical']} medical")
+    sample = random.Random(args.seed).sample(cleared, min(args.count, len(cleared)))
+    result = {"seed": args.seed, "source": "Docling's converted JSON (approximate units, not the accepted tree)",
+              "documents": documents, "cleared_total": len(cleared), "sample": sample}
+    if args.out:
+        write_json(args.out, result)
+    return result
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = parser.add_subparsers(dest="command", required=True)
-    for command in ("build", "readiness"):
+    for command in ("build", "readiness", "medical-sample"):
         run = sub.add_parser(command)
         run.add_argument("--kit", type=Path, default=ROOT / "tools" / "kit")
         run.add_argument("--plan", type=Path)
         run.add_argument("--register", type=Path, default=ROOT / "tools" / "kit" / "sources.json")
         run.add_argument("--subject", action="append", help="only documents with this register subject area")
         run.add_argument("--audience", action="append", help="only documents with this register audience")
+        run.add_argument("--terms", type=Path, default=MEDICAL_TERMS, help="medical term list (data)")
     for command in ("build", "readiness"):
         sub.choices[command].add_argument("--tree", type=Path,
                                           help="index of the accepted per-PDF section files (pack.py format)")
@@ -1283,12 +1430,19 @@ def main(argv=None):
     build_parser.add_argument("--out", type=Path, default=OUT)
     build_parser.add_argument("--rejects", type=Path, default=REJECTS)
     build_parser.add_argument("--page-only", type=Path, default=PAGE_ONLY)
-    sub.choices["readiness"].add_argument("--docling", type=Path,
+    for command in ("readiness", "medical-sample"):
+        sub.choices[command].add_argument("--docling", type=Path,
                                           default=ROOT / "tools" / "library" / "out" / "docling")
+    sample_parser = sub.choices["medical-sample"]
+    sample_parser.add_argument("--seed", type=int, default=20261207)
+    sample_parser.add_argument("--count", type=int, default=30)
+    sample_parser.add_argument("--out", type=Path, help="write the sample here (JSON)")
     args = parser.parse_args(argv)
     try:
         if args.command == "readiness":
             readiness(args)
+        elif args.command == "medical-sample":
+            medical_sample(args)
         else:
             build(args)
     except (OSError, ValueError, KeyError, TypeError) as error:

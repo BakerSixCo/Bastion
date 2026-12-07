@@ -29,6 +29,7 @@ import source_cards_plants as plants  # noqa: E402
 
 PDFIUM = importlib.util.find_spec("pypdfium2") is not None
 PATTERN_DATA = json.loads(sc.PATTERNS.read_text(encoding="utf-8"))
+TERM_DATA = json.loads(sc.MEDICAL_TERMS.read_text(encoding="utf-8"))
 
 
 def html_tree_missing():
@@ -54,16 +55,37 @@ class PatternDataTests(unittest.TestCase):
 
     def test_schema(self):
         self.assertEqual(PATTERN_DATA["schemaVersion"], 1)
+        self.assertEqual(TERM_DATA["schemaVersion"], 1)
         ids = [item["id"] for item in PATTERN_DATA["crossReferences"] + PATTERN_DATA["inheritedContext"] +
                PATTERN_DATA["notCardedScope"]]
         self.assertEqual(len(ids), len(set(ids)), "pattern ids are unique")
+        terms = [item["id"] for item in TERM_DATA["terms"]]
+        self.assertEqual(len(terms), len(set(terms)), "medical term ids are unique")
         for item in PATTERN_DATA["crossReferences"]:
             self.assertIn(item["resolve"], sc.RESOLVERS, item["id"])
         for item in (PATTERN_DATA["crossReferences"] + PATTERN_DATA["inheritedContext"] +
-                     PATTERN_DATA["notCardedScope"] +
+                     PATTERN_DATA["notCardedScope"] + TERM_DATA["terms"] +
                      [PATTERN_DATA["footnoteStart"], PATTERN_DATA["footnoteMarker"]]):
             self.assertTrue(item["examples"] and item["nonExamples"], item.get("id"))
             self.assertLessEqual(set(item.get("flags", "")), {"i"})
+        for item in TERM_DATA["terms"]:
+            self.assertEqual(item.get("flags"), "i", f"{item['id']}: terms match case-insensitively")
+
+    def test_the_term_list_covers_the_reviewed_starting_list(self):
+        # Owner-session review 12-07: the list must cover at least these words (one example each).
+        start = ["first aid", "injury", "wound", "bleeding", "tourniquet", "fracture", "splint", "burn", "CPR",
+                 "breathing", "airway", "choking", "shock", "hypothermia", "frostbite", "heat stroke", "dehydration",
+                 "oral rehydration", "snakebite", "bite", "sting", "poison", "overdose", "dose", "mg", "medication",
+                 "drug", "infection", "fever", "diarrhea", "casualty", "patient", "medic", "symptom", "treatment",
+                 "pain", "unconscious", "pulse", "pregnancy", "childbirth", "malnutrition", "allergic",
+                 "anaphylaxis"]
+        patterns = sc.Patterns.load()
+        for word in start:
+            with self.subTest(word=word):
+                self.assertTrue(patterns.medical_terms(f"About {word} here."))
+
+    def test_medical_terms(self):
+        self.check(TERM_DATA["terms"])
 
     def test_not_carded_scope_patterns(self):
         self.check(PATTERN_DATA["notCardedScope"])
@@ -74,6 +96,12 @@ class PatternDataTests(unittest.TestCase):
         self.assertIsNone(patterns.scope_problem("The health-topic summary only (the page's summary section)."))
         for scope in ("Not carded: links only.", "Reference only.", "", "  ", None, 3):
             self.assertIsNotNone(patterns.scope_problem(scope), scope)
+
+    def test_medical_terms_read_hyphen_broken_words(self):
+        patterns = sc.Patterns.load()
+        self.assertIn("hypothermia", patterns.medical_terms("signs of hypo-\nthermia"))
+        self.assertIn("frostbite", patterns.medical_terms("frost-\nbite"))
+        self.assertEqual(patterns.medical_terms("Build the shelter away from dead trees."), [])
 
     def check(self, items):
         for item in items:
@@ -216,15 +244,78 @@ class FixtureTests(unittest.TestCase):
 
     def test_audience_rules(self):
         medical, field = self.kinds()
-        self.assertNotIn("Audience", self.gates(medical))
+        _, medical_unit = self.find(lambda f, u: f is medical and u["medical"])
+        _, field_unit = self.find(lambda f, u: f is field)
+        self.assertFalse(field_unit["medical"])
+        self.assertNotIn("Audience", self.gates(medical, medical_unit))
         for audience in ("trained", "official", "clinician", None):
             entry = dict(medical.entry, audience=audience)
-            self.assertIn("Audience", self.gates(medical, entry=entry), audience)
+            self.assertIn("Audience", self.gates(medical, medical_unit, entry=entry), audience)
         for audience, fails in (("trained", False), ("official", False), ("lay", False), ("clinician", True),
                                 (None, True)):
             entry = dict(field.entry, audience=audience)
-            self.assertEqual("Audience" in self.gates(field, entry=entry), fails, audience)
-        self.assertIn("Audience", self.gates(field, entry=dict(field.entry, subjects=[])))
+            self.assertEqual("Audience" in self.gates(field, field_unit, entry=entry), fails, audience)
+        # Fail-safe: a document that lists no subject area counts as medical.
+        self.assertIn("Audience", self.gates(field, field_unit, entry=dict(field.entry, subjects=[],
+                                                                           audience="trained")))
+        self.assertNotIn("Audience", self.gates(field, field_unit, entry=dict(field.entry, subjects=[],
+                                                                              audience="lay")))
+
+    def test_medical_is_decided_per_unit(self):
+        medical, field = self.kinds()
+        # A trained source that lists first aid among its areas: its units without a medical term pass.
+        doc = self.lab.context(field, entry=plants.medical_subject_entry(field))
+        try:
+            for run in doc.runs:
+                unit = sc.build_unit(doc, run)
+                self.assertEqual((unit["medical"], unit["medical_terms"]), (False, []))
+                self.assertNotIn("Audience", sc.check_unit(unit, doc))
+        finally:
+            doc.close()
+        # The first-aid fixture as a trained source: exactly the units with a term (path, rows, inherited) fail.
+        doc = self.lab.context(medical, entry=dict(medical.entry, audience="trained"))
+        seen = set()
+        try:
+            for run in doc.runs:
+                unit = sc.build_unit(doc, run)
+                text = "\n".join(unit["path"] + [sc.row_text(item) for item in unit["rows"] + unit["inherited"]])
+                expected = bool(doc.patterns.medical_terms(text))
+                seen.add(expected)
+                self.assertEqual(unit["medical"], expected)
+                self.assertEqual("Audience" in sc.check_unit(unit, doc), expected)
+        finally:
+            doc.close()
+        self.assertIn(True, seen)
+
+    def test_unreadable_path_counts_as_medical(self):
+        _, field = self.kinds()
+        doc = self.lab.context(field, entry=plants.medical_subject_entry(field))
+        try:
+            unit = sc.build_unit(doc, doc.runs[0])
+            self.assertFalse(unit["medical"])
+            for path in ([], None, "Heading", [""], ["  "], [3], ["Heading", None]):
+                self.assertEqual(sc.medical_unit(dict(unit, path=path), doc), (True, ["(no readable heading path)"]),
+                                 path)
+            # Only-non-medical areas: never medical, whatever the path.
+            plain = self.lab.context(field, entry=dict(field.entry, audience="trained"))
+            try:
+                self.assertEqual(sc.medical_unit(dict(unit, path=[]), plain), (False, []))
+            finally:
+                plain.close()
+        finally:
+            doc.close()
+
+    def test_a_card_cannot_claim_to_be_non_medical(self):
+        medical, _ = self.kinds()
+        doc = self.lab.context(medical, entry=dict(medical.entry, audience="trained"))
+        try:
+            unit = next(u for u in (sc.build_unit(doc, run) for run in doc.runs) if u["medical"])
+            forged = dict(unit, medical=False, medical_terms=[])
+            reasons = sc.check_unit(forged, doc)["Audience"]
+            self.assertTrue(any("differ from the medical-term check" in reason for reason in reasons))
+            self.assertTrue(any("medical unit" in reason for reason in reasons))
+        finally:
+            doc.close()
 
     def test_flags_and_scope_keep_an_entry_off_the_card_list(self):
         fixture = self.fixtures[1]
@@ -524,6 +615,16 @@ class HtmlTests(unittest.TestCase):
                 del entry["scope"]
             self.assertEqual(set(self.gates(fixture, entry)), {"Current", "Rights"}, scope)
 
+    def test_a_medical_unit_from_a_trained_web_source_fails(self):
+        fixture = self.lab.fixtures["medlineplus-heatillness.html"]
+        doc = self.lab.inputs.open(dict(fixture.entry, audience="trained"))
+        try:
+            units = [sc.build_unit(doc, run) for run in doc.runs]
+            self.assertTrue(all(unit["medical"] for unit in units))
+            self.assertTrue(all("Audience" in sc.check_unit(unit, doc) for unit in units))
+        finally:
+            doc.close()
+
     def copied_rows(self, root):
         rows = Path(root) / "rows"
         rows.mkdir()
@@ -583,6 +684,36 @@ class HtmlTests(unittest.TestCase):
 
 def pack_id(row):
     return sc.pack.section_id(row)
+
+
+class DoclingSampleTests(unittest.TestCase):
+    """The medical-term audit reads Docling's converted JSON; its approximate units on a tiny synthetic file."""
+
+    def test_docling_units(self):
+        texts = [("section_header", "Chapter 3 Water"), ("text", "Warning: boil all water first."),
+                 ("section_header", "3-1. Finding water"), ("text", "Dig at the outside bend of a dry stream."),
+                 ("page_header", "FM 3-05.70"), ("section_header", "3-2. Bleeding"),
+                 ("list_item", "Apply direct pressure.")]
+        data = {"texts": [{"label": label, "text": text, "prov": [{"page_no": 7 + n // 4}]}
+                          for n, (label, text) in enumerate(texts)],
+                "tables": [{"data": {"table_cells": [{"text": "Source"}, {"text": "Litres"}]},
+                            "prov": [{"page_no": 9}]}],
+                "body": {"children": [{"$ref": f"#/texts/{n}"} for n in range(len(texts))] +
+                         [{"$ref": "#/tables/0"}]}}
+        patterns = sc.Patterns.load()
+        with tempfile.TemporaryDirectory() as temporary:
+            (Path(temporary) / "p0001.json").write_text(json.dumps(data), encoding="utf-8")
+            units = list(sc.docling_units(temporary, patterns))
+        self.assertEqual([unit["path"] for unit in units],
+                         [["Chapter 3 Water"], ["Chapter 3 Water", "3-1. Finding water"],
+                          ["Chapter 3 Water", "3-2. Bleeding"]])
+        self.assertEqual([row["text"] for row in units[1]["rows"]], ["Dig at the outside bend of a dry stream."])
+        self.assertEqual([row["text"] for row in units[1]["inherited"]], ["Warning: boil all water first."])
+        self.assertEqual([row["text"] for row in units[2]["rows"]], ["Apply direct pressure.", "Source | Litres"])
+        self.assertEqual([row["page"] for row in units[2]["rows"]], [8, 9])
+        cleared = [unit for unit in units if not patterns.medical_terms(
+            "\n".join(unit["path"] + [row["text"] for row in unit["rows"] + unit["inherited"]]))]
+        self.assertEqual([unit["path"][-1] for unit in cleared], ["Chapter 3 Water", "3-1. Finding water"])
 
 
 if __name__ == "__main__":

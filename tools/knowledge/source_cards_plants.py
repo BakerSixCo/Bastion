@@ -10,8 +10,10 @@ planted in the tree export (the PDF is unchanged), so only the comparison with t
 dangling cross-reference is written into the PDF and the tree alike, so only Stands alone can see it. 100 clean
 units from separately generated fixture documents run as controls.
 
-Register flags not on the (empty) allow-list and a scope that says the entry is not carded must fail both Current
-and Rights.
+Medical is decided per unit: two classes plant a medical term only in a unit's heading path, or only in a warning the
+unit inherits, in a document from a trained source that also lists a medical subject area; Audience must reject both,
+and the same unit without the planted term (its "twin") must pass. Register flags not on the (empty) allow-list and a
+scope that says the entry is not carded must fail both Current and Rights.
 
 HTML part: html_tree's real publisher fixture pages (tools/library/html-fixtures/) as a lay-source register;
 html_tree (tools/library/html_tree.py) builds their rows and the same gates run on them. HTML classes: changed word, dropped
@@ -147,6 +149,12 @@ XREFS = [
 ]
 FORWARD = {"Read the signs listed below.", "Use the table below.", "Pay attention to the following signs and symptoms.",
            "Follow these simple steps:", "HOW TO STAY SAFE IN AN EMERGENCY"}
+# Medical words planted into field-skills documents (medical per unit: the term alone makes a unit medical).
+MEDICAL_HEADINGS = ["First aid", "Injuries", "Burns", "Bleeding", "Hypothermia", "Snakebite", "Casualty care",
+                    "Frostbite"]
+MEDICAL_WARNINGS = ["Do not move a casualty with a neck injury.", "Treat every snakebite as an emergency.",
+                    "Watch for hypothermia in wet weather.", "Do not give medication to a person who is unconscious.",
+                    "Stop severe bleeding before anything else.", "Check fingers and toes for frostbite every hour."]
 FLAGS = ["conflicts-with-newer-source", "medical-sections-outdated", "policy-page-indirect", "rights-unverified",
          "fixture-flag-never-seen-before"]
 SCOPES = ["Not carded: the page is mostly links to other publishers.", "Page only: show the saved page.",
@@ -471,6 +479,16 @@ def check_fixture_text(patterns):
     for text in sum(CAUTIONS.values(), []):
         if not patterns.inherits(text.format(n=3)):
             raise ValueError(f"fixture caution {text!r} matches no inherited-context pattern")
+    # Field-skills text must hold no medical term: the medical-per-unit plants rely on it.
+    field = (FIELD_SENTENCES + STEPS[False] + INTROS[False] + CAUTIONS[False] + WARNINGS[False] + FOOTNOTES[False] +
+             CHAPTERS[False] + SECTIONS[False] + COLUMNS[False] + ROW_LABELS[False] + CAPTIONS[False] +
+             ["Fixture Field Skills Manual", "Table", "Chapter"])
+    for text in field:
+        if patterns.medical_terms(text.format(n=3)):
+            raise ValueError(f"field fixture text {text!r} matches medical terms {patterns.medical_terms(text)}")
+    for text in MEDICAL_HEADINGS + MEDICAL_WARNINGS:
+        if not patterns.medical_terms(text):
+            raise ValueError(f"planted medical text {text!r} matches no medical term")
 
 
 # ---------------------------------------------------------------------------------------------------------------
@@ -502,7 +520,7 @@ def write_library(root, fixtures):
     (root / "sources.json").write_text(json.dumps({"schemaVersion": 1, "entries": [f.entry for f in fixtures]}),
                                        encoding="utf-8")
     return SimpleNamespace(kit=kit, tree=root / "tree" / "index.json", overlap=root / "overlap.json",
-                           register=root / "sources.json", plan=None, patterns=sc.PATTERNS,
+                           register=root / "sources.json", plan=None, patterns=sc.PATTERNS, terms=sc.MEDICAL_TERMS,
                            out=root / "out", rejects=root / "rejects.jsonl", page_only=root / "page-only.json",
                            subject=None, audience=None, date=DATE, html_register=None, html_rows=None,
                            html_files=None, html_tree=None)
@@ -762,6 +780,8 @@ def plant_audience(rng, lab, fixture, unit, variant):
     medical = bool({s["area"] for s in fixture.entry["subjects"]} & sc.MEDICAL)
     if variant.startswith("medical") != medical:
         return None
+    if medical and not sc.medical_unit(unit, lab.clean(fixture))[0]:
+        return None                  # a unit with no medical term is not medical (medical per unit)
     entry = copy.deepcopy(fixture.entry)
     entry["audience"] = variant.split(": ")[1]
     doc = lab.context(fixture, entry=entry)
@@ -839,6 +859,88 @@ def plant_scope(rng, lab, fixture, unit, variant):
     return rebuild(doc, unit["path"], [item["id"] for item in unit["rows"]]), doc, repr(variant)
 
 
+def medical_subject_entry(fixture):
+    """The fixture's register entry as a trained-audience source that lists a medical subject area."""
+    entry = copy.deepcopy(fixture.entry)
+    entry["audience"] = "trained"
+    entry["subjects"] = entry["subjects"] + [{"area": "first-aid", "class": 2}]
+    return entry
+
+
+def respec(lab, fixture, spec, entry, path):
+    """A regenerated fixture (PDF and tree) and the unit at `path` in it, or None."""
+    changed = Fixture(fixture.number, spec, entry, fixture.label_seed)
+    changed.labels = ["current"] * len(changed.rows)
+    pdf = lab.scratch / f"medical-{fixture.stem}.pdf"
+    pdf.write_bytes(changed.pdf)
+    doc = lab.context(changed, pdf=pdf)
+    runs = doc.runs_by_path.get(tuple(path), [])
+    if len(runs) != 1:
+        doc.close()
+        return None
+    return sc.build_unit(doc, runs[0]), doc
+
+
+def twin_passes(lab, fixture, unit, entry):
+    """The same unit, without the planted term, from the same medical-subject trained entry, must pass Audience:
+    otherwise the plant would not show that the term (and only the term) made the unit medical."""
+    doc = lab.context(fixture, entry=entry)
+    try:
+        twin = rebuild(doc, unit["path"], [item["id"] for item in unit["rows"]])
+        return twin is not None and "Audience" not in sc.check_unit(twin, doc)
+    finally:
+        doc.close()
+
+
+def plant_medical_path(rng, lab, fixture, unit, variant):
+    """A non-medical unit of a trained source with a medical subject area, given a medical heading."""
+    if {s["area"] for s in fixture.entry["subjects"]} & sc.MEDICAL:
+        return None
+    path = unit["path"]
+    depth = len(path) - 1 if variant == "own heading" else len(path) - 2
+    if depth < 0:
+        return None
+    entry = medical_subject_entry(fixture)
+    if not twin_passes(lab, fixture, unit, entry):
+        lab.twin_failures.append({"class": "medical path", "unit": unit["id"], "doc": fixture.phone})
+        return None
+    new = f"{path[depth]} ({rng.choice(MEDICAL_HEADINGS)})"
+    spec = copy.deepcopy(fixture.spec)
+    for element in spec["elements"]:
+        if element.get("path", [])[:depth + 1] == path[:depth + 1]:
+            element["path"] = element["path"][:depth] + [new] + element["path"][depth + 1:]
+    made = respec(lab, fixture, spec, entry, path[:depth] + [new] + path[depth + 1:])
+    return None if made is None else (made[0], made[1], variant)
+
+
+def plant_medical_inherited(rng, lab, fixture, unit, variant):
+    """A non-medical unit of a trained source with a medical subject area, under a parent- or chapter-level warning
+    that holds a medical term."""
+    if {s["area"] for s in fixture.entry["subjects"]} & sc.MEDICAL:
+        return None
+    path = unit["path"]
+    if len(path) < 2 or (variant == "chapter-level warning" and len(path) < 3):
+        return None
+    parent = path[:1] if variant == "chapter-level warning" else path[:-1]
+    entry = medical_subject_entry(fixture)
+    if not twin_passes(lab, fixture, unit, entry):
+        lab.twin_failures.append({"class": "medical inherited", "unit": unit["id"], "doc": fixture.phone})
+        return None
+    spec = copy.deepcopy(fixture.spec)
+    at = next(k for k, element in enumerate(spec["elements"])
+              if element["kind"] == "heading" and element["path"] == parent)
+    spec["elements"].insert(at + 1, {"kind": "warning", "path": parent, "text": rng.choice(MEDICAL_WARNINGS)})
+    made = respec(lab, fixture, spec, entry, path)
+    if made is None:
+        return None
+    planted, doc = made
+    if not any(item["kind"] == "warning" and item["text"].split("\n", 1)[-1] in MEDICAL_WARNINGS
+               for item in planted["inherited"]):
+        doc.close()
+        return None
+    return planted, doc, variant
+
+
 CLASSES = [
     ("changed word", "Verbatim", plant_changed_word, None),
     ("changed number", "Verbatim", plant_changed_number, None),
@@ -860,6 +962,10 @@ CLASSES = [
      ["no rights", "no basis", "no attribution", "third party not recorded", "third-party text on the unit's page",
       "third party without a locator", "third-party text located by a description, not a heading path",
       "licence unconfirmed flag"]),
+    ("medical term only in the heading path (trained source)", "Audience", plant_medical_path,
+     ["own heading", "parent heading"]),
+    ("medical term only in an inherited warning (trained source)", "Audience", plant_medical_inherited,
+     ["parent-level warning", "chapter-level warning"]),
     ("unknown register flag", ("Current", "Rights"), plant_flag, FLAGS),
     ("not-carded scope", ("Current", "Rights"), plant_scope, SCOPES[:-1]),
 ]
@@ -927,7 +1033,7 @@ class HtmlLab:
         with contextlib.redirect_stdout(io.StringIO()):
             self.report = self.tree.build(self.register, self.rows, files)
         self.args = SimpleNamespace(kit=None, tree=None, overlap=None, register=None, plan=None, patterns=sc.PATTERNS,
-                                    out=self.root / "out", rejects=self.root / "rejects.jsonl",
+                                    terms=sc.MEDICAL_TERMS, out=self.root / "out", rejects=self.root / "rejects.jsonl",
                                     page_only=self.root / "page-only.json", subject=None, audience=None, date=DATE,
                                     html_register=self.register, html_rows=self.rows, html_files=files,
                                     html_tree=html_tree)
@@ -1147,6 +1253,7 @@ def main(argv=None):
     result = run(args.seed, args.per_class, controls=args.controls)
     print(table(result))
     print(f"\nClean controls: {result['controls']['units']} units, {result['controls']['rejected']} rejected.")
+    print(f"Medical-plant twins that failed Audience without the planted term: {len(result['twin_failures'])}.")
     if args.json:
         args.json.write_text(json.dumps(result, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     html = result["html"]
