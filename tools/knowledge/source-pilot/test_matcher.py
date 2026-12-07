@@ -106,6 +106,54 @@ class Cards(unittest.TestCase):
     def test_a_question_of_function_words_lists_nothing(self):
         self.assertEqual(self.matcher([card(["Heat"], "What to do.")])("what should I do?"), [])
 
+    def test_an_ask_lists_a_card_whose_text_lacks_the_words_only_with_its_rule(self):
+        cards = [card(["Hypothermia", "Signs"], "Shivering, confusion, slurred speech.")]
+        asks = {cards[0]["id"]: ["How can I tell if someone is getting too cold?"]}
+        sid = self.sid("Hypothermia", "Signs")
+        self.assertEqual(self.matcher(cards)("how to tell someone is too cold"), [])       # no asks: abstain
+        title = self.matcher(cards, asks=asks, askRule="title")
+        self.assertEqual(title("how to tell someone is too cold"), [])                      # no title hit
+        self.assertEqual(title("signs someone is too cold"), [])                            # "signs" not in the ask
+        cover = self.matcher(cards, asks=asks, askRule="cover", askCover=0.5)
+        self.assertEqual(cover("how to tell someone is too cold"), [sid])                   # 3 of the ask's 4 terms
+        self.assertEqual(cover("cold"), [])                                                 # 1 of 4: under half
+        self.assertEqual(cover("someone too cold in a tent"), [])                           # "tent" is in no ask
+        self.assertEqual(self.matcher(cards, asks=asks, askRule="title")("hypothermia signs"), [sid])
+
+    def test_without_asks_the_ranking_is_unchanged(self):
+        cards = [card(["Hypothermia"], "Shivering and cold skin. Frostbite may also occur."),
+                 card(["Frostbite", "Signs"], "Cold, numb skin; hypothermia may also occur.")]
+        for question in ("frostbite cold skin", "hypothermia cold skin", "cold skin"):
+            self.assertEqual(self.matcher(cards)(question), self.matcher(cards, asks={})(question))
+
+    def test_a_better_covered_ask_ranks_next_after_title_hits(self):
+        cards = [card(["Cold", "Hypothermia"], "Shivering."), card(["Cold", "Frostbite"], "Numb skin.")]
+        asks = {cards[0]["id"]: ["Why is my friend shivering so hard in the cold?"],
+                cards[1]["id"]: ["Is shivering in the cold a sign of frostbite or worse?"]}
+        m = self.matcher(cards, asks=asks, askRule="title")
+        self.assertEqual(m("shivering hard in the cold"), [self.sid("Cold", "Hypothermia")])  # "hard": one ask
+        self.assertEqual(m("shivering in the cold"), [self.sid("Cold", "Hypothermia"), self.sid("Cold", "Frostbite")])
+
+    def test_masking_hides_an_ask_equal_to_the_masked_heading(self):
+        cards = [card(["Snake bites", "Should I suck out the venom?"], "No. Keep still.")]
+        asks = {cards[0]["id"]: ["Should I suck out the venom?", "Can I suck venom out of a bite?"]}
+        masked = [section(cards[0]["path"], index=["Snake bites"])]
+        m = self.matcher(cards, masked, asks=asks, askRule="cover", askCover=0.5)
+        self.assertEqual(m("should I suck out the venom?"), [self.sid("Snake bites", "Should I suck out the venom?")])
+        hidden = self.matcher(cards, masked, asks={cards[0]["id"]: asks[cards[0]["id"]][:1]}, askRule="cover")
+        self.assertEqual(hidden("should I suck out the venom?"), [])
+
+    def test_asks_for_uses_only_asks_written_for_the_cards_current_text_and_prompt(self):
+        import asks as writer
+        cards = [card(["Burns"], "Cool the burn."), card(["Bleeding"], "Press on the wound.")]
+        records = [{"card": cards[0]["id"], "cardSha256": writer.card_input(cards[0])[1],
+                    "promptSha256": writer.PROMPT_SHA256, "asks": [{"text": "How do I treat a burn?"}]},
+                   {"card": cards[1]["id"], "cardSha256": "0" * 64, "promptSha256": writer.PROMPT_SHA256,
+                    "asks": [{"text": "How do I stop bleeding?"}]}]
+        path = Path(self.folder.name) / "asks.jsonl"          # an absolute path stands for itself
+        path.write_text("".join(json.dumps(r) + "\n" for r in records), encoding="utf-8")
+        self.assertEqual(mt.asks_for(cards, path), {cards[0]["id"]: ["How do I treat a burn?"]})
+
     def test_stem(self):
         for word, out in (("berries", "berry"), ("stings", "sting"), ("bleeding", "bleed"), ("stopped", "stop"),
                           ("swelling", "swell"), ("stored", "stor"), ("store", "stor"), ("glasses", "glass")):

@@ -39,6 +39,12 @@ heading path); its numbers are labelled "baseline, not the product matcher". Ano
 snapshot folder given here; a module function listable(register, files) names the sections it can ever list (its
 cards), for the carded measures. The product matcher (matcher.py, task matcher-1) is pinned by the protocol: its file,
 factory, parameters and card set; the holdout opens only with that matcher.
+
+Paraphrases (task asks-1): paraphrase.py writes lay paraphrases of the positives (tuning: tracked; holdout: sealed
+beside the holdout, its SHA-256 in paraphrases-manifest.json). They are scored as positives of their own set and
+reported apart from publisher wording. The protocol pins both files and the matcher's asks file (asks.py); the sealed
+paraphrase file opens like the holdout, under the frozen protocol, with recall reported (not gated) and wrong above
+right gated.
 """
 from __future__ import annotations
 
@@ -62,9 +68,11 @@ BASELINE = "baseline (title/heading word overlap), not the product matcher"
 CONFIDENCE = 0.95
 CANDIDATE_LIMIT = 5
 PROTOCOL = HERE / "protocol.json"
-SCORER_VERSION = "source-questions-1 measure.py, hardened 2026-12-07; matcher pin and carded recall (matcher-1)"
+SCORER_VERSION = ("source-questions-1 measure.py, hardened 2026-12-07; matcher pin and carded recall (matcher-1); "
+                  "asks and paraphrase pins (asks-1)")
 PRODUCT_MATCHER = HERE / "matcher.py"
 PRODUCT_FACTORY = "factory"
+PARAPHRASES = HERE / "paraphrases-manifest.json"     # paraphrase.py: the paraphrase sets' pins (task asks-1)
 # Preset criteria (frozen into protocol.json; change only before the holdout is opened, by re-freezing).
 MIN_CARDED_RECALL_AT_5 = 0.80    # pooled carded positive units, point estimate (the owner's 0.80, on listable answers)
 MAX_FALSE_MATCH_UPPER95 = 0.01   # pooled negative units, one-sided 95% upper bound
@@ -289,6 +297,8 @@ def matcher_pin(spec, register, files):
            "parameters": getattr(module, "PARAMETERS", None)}
     if hasattr(module, "cards_pin"):
         pin["cards"] = module.cards_pin(register, files)
+    if hasattr(module, "asks_pin"):
+        pin["asks"] = module.asks_pin()
     return pin
 
 
@@ -340,6 +350,29 @@ def corpus(register_path=questions.REGISTER):
     return dict(parts, sha256=questions.sha256_text(json.dumps(parts, sort_keys=True)))
 
 
+def paraphrase_pins(manifest_path=PARAPHRASES, sealed_path=questions.SEALED):
+    """The paraphrase sets' pins from paraphrase.py's manifest (None without one), checked against the files that are
+    present: the tracked tuning paraphrases always, the sealed holdout paraphrases when this checkout holds them."""
+    path = Path(manifest_path)
+    if not path.is_file():
+        return None
+    manifest = json.loads(path.read_text(encoding="utf-8"))
+    out = {"model": manifest.get("model"), "promptSha256": manifest.get("promptSha256")}
+    tuning = manifest.get("tuning")
+    if tuning:
+        file = path.parent / tuning["file"]
+        if not file.is_file() or questions.text_sha256(file) != tuning["sha256"]:
+            raise ProtocolError("the tuning paraphrases are not the paraphrase manifest's: rewrite them first")
+        out["tuning"] = {key: tuning[key] for key in ("file", "sha256", "kept", "units") if key in tuning}
+    holdout = manifest.get("holdout")
+    if holdout:
+        sealed = Path(sealed_path).parent / holdout["file"]
+        if sealed.is_file() and file_sha256(sealed) != holdout["sha256"]:
+            raise ProtocolError("the sealed holdout paraphrases are not the paraphrase manifest's")
+        out["holdout"] = {"file": holdout["file"], "sha256": holdout["sha256"]}
+    return out
+
+
 def view_on_recall(units):
     return ("0.80 (the owner's preset), applied to the point estimate over positive units whose labelled answer is "
             "wholly cards, so an empty menu fails it (0 of n), and so does an empty card set (no carded unit). It is "
@@ -356,7 +389,7 @@ def view_on_recall(units):
 
 def freeze(frozen_on, manifest_path=questions.MANIFEST, register_path=questions.REGISTER,
            tuning_path=questions.TUNING, sealed_path=questions.SEALED, seen_path=questions.SEEN, matcher=None,
-           without_holdout=False):
+           without_holdout=False, paraphrases_path=PARAPHRASES):
     """The protocol for the current build. Refuses when the files on disk are not the manifest's. matcher: the
     product matcher's pin (product_pin()). without_holdout: freeze where the sealed file is absent (a checkout that
     never held it): its pins come from the committed manifest and are checked against the file when it is opened;
@@ -387,7 +420,8 @@ def freeze(frozen_on, manifest_path=questions.MANIFEST, register_path=questions.
                           "stratum puts floor or ceil of 30% of its units in tuning (seeded order, fixed seed); a unit "
                           "holding a question from any committed tuning set (questions-seen.json) is always tuning."},
         "sets": {"tuning": {k: manifest["tuning"][k] for k in ("sha256", "items", "units")},
-                 "holdout": {k: holdout[k] for k in ("sha256", "items", "units", "byKind", "byFamily")}},
+                 "holdout": {k: holdout[k] for k in ("sha256", "items", "units", "byKind", "byFamily")},
+                 "paraphrases": paraphrase_pins(paraphrases_path, sealed_path)},
         "scorer": {"version": SCORER_VERSION, "measure.py": questions.text_sha256(Path(__file__))},
         "candidateLimit": CANDIDATE_LIMIT,
         "matcher": matcher,
@@ -399,7 +433,10 @@ def freeze(frozen_on, manifest_path=questions.MANIFEST, register_path=questions.
             "inapplicable": "candidates in the first 5 from a page whose register topics share none of the item's",
             "maskedHeading": "heading-question positives scored with that heading removed from every indexed path",
             "carded": "a positive with an acceptable answer whose every section is a card of the pinned card set",
-            "falseMatch": "a negative gets any candidate in the first 5"},
+            "falseMatch": "a negative gets any candidate in the first 5",
+            "paraphrases": "each positive's publisher question rewritten as lay paraphrases by another model family "
+                           "from the question alone (paraphrase.py), scored as positives with the source's answer "
+                           "and unit"},
         "boundRule": "Exact one-sided 95% binomial bound (Clopper-Pearson) on units: a group (the variants of one "
                      "slot, or positives sharing an answer section) is one trial; it fails if any of its items "
                      "fails, and is a recall hit only if all are. Per template family and pooled. 0 of n gives an "
@@ -414,7 +451,11 @@ def freeze(frozen_on, manifest_path=questions.MANIFEST, register_path=questions.
                                             "before the holdout is opened"},
             "maxWrongAboveRightUnits": {"bar": MAX_WRONG_ABOVE_RIGHT_UNITS, "on": "pooled positive units, observed",
                                         "why": "the right card first and no wrong card above it (method trinity "
-                                               "12-07); too few units for a bound, so the observed count is gated"}},
+                                               "12-07); too few units for a bound, so the observed count is gated"},
+            "paraphraseRecallAt5": {"bar": None, "on": "pooled carded paraphrase units, point estimate",
+                                    "view": "reported apart from publisher wording (trinity 12-07), not gated: no "
+                                            "preset bar exists for lay wording yet. Wrong above right is gated on the "
+                                            "paraphrase set too (maxWrongAboveRightUnits)."}},
         "trials": {"positiveUnits": positive_units, "negativeUnits": negative_units,
                    "pooled": {"positive": sum(positive_units.values()), "negative": sum(negative_units.values())}},
         "claimScope": "the tested template families and pages, not all questions",
@@ -446,8 +487,12 @@ def check_protocol(given, set_path, register_path=questions.REGISTER, k=CANDIDAT
         raise ProtocolError("questions.py changed since the protocol was frozen")
     if protocol["scorer"]["measure.py"] != questions.text_sha256(Path(__file__)):
         raise ProtocolError("the scorer (measure.py) changed since the protocol was frozen")
-    if file_sha256(set_path) != protocol["sets"]["holdout"]["sha256"]:
-        raise ProtocolError("this file is not the holdout the protocol froze")
+    allowed = {protocol["sets"]["holdout"]["sha256"]}
+    sealed_paraphrases = (protocol["sets"].get("paraphrases") or {}).get("holdout")
+    if sealed_paraphrases:
+        allowed.add(sealed_paraphrases["sha256"])
+    if file_sha256(set_path) not in allowed:
+        raise ProtocolError("this file is not the holdout (or its paraphrases) the protocol froze")
     if k != protocol["candidateLimit"]:
         raise ProtocolError(f"the protocol's candidate limit is {protocol['candidateLimit']}, not {k}")
     pinned = protocol.get("matcher")
@@ -455,18 +500,29 @@ def check_protocol(given, set_path, register_path=questions.REGISTER, k=CANDIDAT
         raise ProtocolError("the protocol pins no matcher: re-freeze with the product matcher")
     if not matcher:
         raise ProtocolError(f"the protocol pins the matcher {pinned['file']}:{pinned['factory']}: run it (--matcher)")
-    for part in ("sha256", "factory", "parameters", "cards"):
+    for part in ("sha256", "factory", "parameters", "cards", "asks"):
         if matcher.get(part) != pinned.get(part):
             raise ProtocolError(f"the matcher's {part} is not the one the protocol froze")
     return protocol
 
 
-def verdict(result, protocol):
-    """Each preset criterion: (name, value, bar, passed)."""
+def is_paraphrase_set(set_path, protocol):
+    sealed = (protocol["sets"].get("paraphrases") or {}).get("holdout")
+    return bool(sealed) and file_sha256(set_path) == sealed["sha256"]
+
+
+def verdict(result, protocol, paraphrases=False):
+    """Each preset criterion: (name, value, bar, passed). paraphrases: the set is the sealed paraphrase set, whose
+    recall is reported, not gated, and which holds no negatives."""
     criteria = protocol["criteria"]
     recall = result["positives"]["carded"]["recallK"]
     false = result["negatives"]["pooled"]["falseMatch"]
     wrong = result["positives"]["pooled"]["wrongAboveRight"]
+    if paraphrases:
+        return [("recall@5, pooled carded paraphrase units (reported, not gated)", recall["unitRate"], None, True),
+                ("wrong above right, pooled paraphrase units (observed)", wrong["unitCount"],
+                 criteria["maxWrongAboveRightUnits"]["bar"],
+                 wrong["unitCount"] <= criteria["maxWrongAboveRightUnits"]["bar"])]
     return [("recall@5, pooled carded positive units (point estimate)", recall["unitRate"],
              criteria["minCardedRecallAt5"]["bar"], recall["unitRate"] is not None
              and recall["unitRate"] >= criteria["minCardedRecallAt5"]["bar"]),
@@ -503,7 +559,7 @@ def evaluate(items, factory, sections, page_topics, k=CANDIDATE_LIMIT, listable=
         else:
             negatives.append(score_negative(item, listed))
     inside = [row for row in positives if row["carded"]]
-    return {"k": k,
+    return {"k": k, "paraphrases": sum(1 for item in items if "paraphrase" in item),
             "positives": {"pooled": positive_summary(positives), "byFamily": by(positives, "family",
                                                                                  positive_summary),
                           "carded": positive_summary(inside),
@@ -541,7 +597,8 @@ def positive_lines(summary, k, indent):
 
 def report(result, label):
     k = result["k"]
-    lines = [f"{label}; candidate limit k = {k}", "positives (publisher wording), pooled:"]
+    wording = "lay paraphrases" if result.get("paraphrases") else "publisher wording"
+    lines = [f"{label}; candidate limit k = {k}", f"positives ({wording}), pooled:"]
     lines += positive_lines(result["positives"]["pooled"], k, "  ")
     for family, summary in result["positives"]["byFamily"].items():
         lines.append(f"  {family}:")
@@ -624,9 +681,10 @@ def main(argv=None):
     print(report(result, label))
     if protocol:
         print(f"preset criteria (protocol frozen {protocol['frozen']}; claim scope: {protocol['claimScope']}):")
-        for name, value, bar, passed in verdict(result, protocol):
+        for name, value, bar, passed in verdict(result, protocol, is_paraphrase_set(args.set, protocol)):
             shown = pct(value) if isinstance(value, float) else value
-            print(f"  {'PASS' if passed else 'FAIL'} {name}: {shown} (bar {bar})")
+            print(f"  {'REPORTED' if bar is None else 'PASS' if passed else 'FAIL'} {name}: {shown}"
+                  + ("" if bar is None else f" (bar {bar})"))
     if args.json:
         args.json.write_text(json.dumps(dict(result, matcher=label), indent=1) + "\n", encoding="utf-8")
     return 0

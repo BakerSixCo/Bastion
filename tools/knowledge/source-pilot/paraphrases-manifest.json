@@ -1,0 +1,29 @@
+{
+ "model": "gemini-4-neon-high",
+ "promptSha256": "940cde34c40299fa3c8647b1896cb279a39c10374b79a9fccc9fd8a7bb3ca2ff",
+ "checks": [
+  "a question: ends with '?' and holds a word",
+  "not the source question (case, spacing and punctuation folded)",
+  "not a repeat of the other paraphrase of the same question"
+ ],
+ "perQuestion": 2,
+ "tuning": {
+  "file": "paraphrases-tuning.jsonl",
+  "sha256": "9d5225290bba5ebe589a8cb00bf29af72273ae20e3df90201d08acdeec4c6027",
+  "of": "questions-tuning.jsonl",
+  "ofSha256": "f1b6ceae469ba611f3d3f20ce0a7f85e2550c03b742058022724d073734bbe3c",
+  "written": "2026-12-07",
+  "positives": 101,
+  "questions": 101,
+  "questionsFailed": 0,
+  "kept": 202,
+  "dropped": {},
+  "units": 87
+ },
+ "holdout": {
+  "file": "paraphrases-holdout.jsonl",
+  "sha256": "b39bcd707163ec76695733eeff66d1bf2b6fa87caa77019282f6c3aac0362ef2",
+  "ofSha256": "dd3e26642f146846a26224f98ba0fed089355f085c1032f1021b2f91da55be5d",
+  "written": "2026-12-07"
+ }
+}
