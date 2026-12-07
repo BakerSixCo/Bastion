@@ -1,0 +1,23 @@
+You are one of three independent reviewers (clinical information safety, information retrieval and evaluation, technical publishing). Answer on your own; you will not see the others' answers first. Say plainly if the plan is wrong.
+
+CONTEXT
+BASTION is a free, open-source offline Android app for lay people in the backcountry with no phone signal: offline maps, an offline reference library, and off-grid text messaging over Meshtastic LoRa radios (about 200-byte messages). It never connects to the internet. The owner's requirements: never show a wrong answer; honest states (if something is not covered, say so and show the sources); "we are not giving advice, we're providing information".
+
+History. On-phone language models wrote wrong answers 49-61% of the time in blind reviews, so the phone no longer generates answers. Instead, short "cards" were written at build time by strong models from official sources (US Army, CDC, FEMA, WHO), quoted underneath and checked by automated gates. A planted-error test showed AI reviewers cannot certify those cards: the best reviewer located 37 of 48 planted errors and flagged 19 of 20 clean cards as defective. The method adopted for written cards needed clinicians for every medical card and about 15 lay test users. The owner will not pay anyone and expects no volunteers. So there are no human reviewers at all.
+
+PROPOSED PLAN: "source cards"
+- BASTION stops writing card text. A source card is one whole leaf section of a current official publication (government, military, public health; or free-to-share material from established publishers), unchanged: all its paragraphs, whole lists and tables, and every WARNING, CAUTION or NOTE in scope. It is shown with publisher, edition date, page and audience, and a button opens the original PDF page with the section highlighted.
+- BASTION adds only question wordings ("asks") that each card answers, used for matching. The phone matches a user's question to cards (lexical shortlist, a check that the question's subject words are in the card, a short menu when matches are close). If nothing matches: "Not covered; read these", with library search results.
+- Code gates, all fail-closed: verbatim (equal to the parsed section; file hash checked), whole, stands alone (no unresolved cross-reference such as "see paragraph 4-21"), current (the source register says it is the current edition; no historic text, no unchecked OCR), audience (medical cards only from lay or trained-audience sources; clinician-audience sections stay in library search), length (300 words or fewer). A planted-defect test must show the gates catch 100%.
+- Matching is measured on a sealed holdout of questions labelled by three model families for relevance only ("does this section answer this question?"); target at most 1% wrong automatic matches at 95% confidence; questions the labellers disagree on get a menu, never an automatic match.
+- Current sources that disagree are shown side by side; agreement between independent publishers is noted.
+- The radio sends a source card only if the whole unit fits in one 200-byte message; otherwise a fixed "Not available by radio" notice.
+- Library: about 1,700 documents converted by a layout parser (Docling) into a heading tree with page boxes; a source register records each document's edition, audience, authority class and currency status.
+
+QUESTIONS (at most 600 words in total)
+1. Is this the best established method for safe offline lay health and survival information with no human reviewers? Name the practice or evidence it matches or departs from. What would you change?
+2. What must be prepared before the first source card ships? Give a concrete ordered list (sources, licensing, parse quality, register, question sets, evaluation, phone features).
+3. Is a relevance holdout labelled by three model families an acceptable substitute for human labels here? If not, what is, with no human reviewers?
+4. The biggest remaining risks, and what should not be built.
+5. Is the radio rule right?
+End with one line: ADOPT (as is), ADOPT WITH CHANGES (the top change), or REJECT (the alternative).
