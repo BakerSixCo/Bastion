@@ -301,6 +301,17 @@ with Meshtastic and ATAK").
     - **Not decided:** a local "are you OK?" prompt on no movement, with a cancel countdown (trinity 2/3; GPT
       advises no automatic distress alerts). Settle it against man-down device practice at design time. If it is
       adopted, it only prompts on the phone and never transmits by itself.
+17. **Source cards** (owner 2026-12-06: "We are not giving advice we're providing information", "we need a tremendous
+    more", then "No one is going to spend their time for free to review and I'm not going to pay anyone. Find a better
+    solution"; design in `docs/source-cards-design.md`, not built). **Decided: no reviewers are assumed, and BASTION
+    stops writing card text.** A source card shows one whole section of a current official publication, unchanged,
+    with its source, edition and page; BASTION adds only the question wordings it answers. Standard method:
+    extractive over abstractive text for high-stakes content, whole-topic reuse, a reference library's split (the
+    publisher answers for the words, the library for the shelf). Code gates (verbatim, whole, stands alone, current,
+    audience, length, match) must catch 100% of planted defects; matches keep the wrong-card bound, measured on a
+    holdout labelled by three model families for relevance only. The 55 written cards are rebuilt as source cards and
+    retired; "without a clinician, no medical card ships" stays true because no medical text of ours ships. Radio
+    sends a source unit only if the whole unit fits one message. Volunteer feedback is welcome, never required.
 
 ## Owner decisions, 2026-12-01
 

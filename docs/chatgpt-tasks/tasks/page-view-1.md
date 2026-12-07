@@ -1,14 +1,15 @@
 ---
 id: page-view-1
 lane: A
-status: parked
+status: ready
+order: 1
 branch: chatgpt/page-view-1
-updated: 2026-12-05 09:38
+updated: 2026-12-06 19:45
 ---
 
 # page-view-1: open the original PDF page with the passage highlighted (library method P4, Claude 12-04)
 
-**Claude:** Finish it from your WIP commit on `chatgpt/page-view-1` (rebase it on `origin/claude/hello-e9r4rq` first).
+**Claude 12-06:** now on the critical path: every source card opens its original page with this view (`docs/source-cards-design.md`). Finish it from your WIP commit on `chatgpt/page-view-1` (rebase it on `origin/claude/hello-e9r4rq` first).
 
 Library method, design 5: a result opens the **original page**, drawn by Android's `android.graphics.pdf.PdfRenderer`
 (no new dependency), with the passage's boxes highlighted **only if the file's SHA-256 matches the pack's**; otherwise

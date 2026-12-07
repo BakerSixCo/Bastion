@@ -1,13 +1,15 @@
 ---
 id: natural-defects-1
 lane: D
-status: ready
+status: parked
 order: 3
 branch: chatgpt/natural-defects-1
-updated: 2026-12-06 10:30
+updated: 2026-12-06 19:45
 ---
 
 # natural-defects-1: measure real draft defects, not only planted ones (owner 12-06 "Adopt all")
+
+**Parked (owner 2026-12-06): BASTION stops writing its own cards** ("I'm not going to pay anyone. Find a better solution"; `docs/source-cards-design.md`, build-sheet decision 17). This task served the written-card gate, so it is not run. Round three stays sealed.
 
 Standard methods:
 - a sealed holdout of naturally occurring defects (FDA/MHRA Good Machine Learning Practice, 2021);

@@ -255,6 +255,11 @@ JDK 25 — set `JAVA_HOME` to the installed Temurin 21
   restate (`ai/QueryPlan`) → restated search → answer → code checks + answer judge → raw
   search → answer → checks + judge → show only if both paths pass. Anything else shows
   exactly `Grounding.NO_ANSWER`. Never stream or send an answer before it is checked.
+- **Source cards, no reviewers (owner 2026-12-06: "I'm not going to pay anyone. Find a better solution"):** BASTION
+  stops writing card text. Cards show one whole section of a current official publication, unchanged, with source,
+  edition and page; we add only the question wordings (`docs/source-cards-design.md`, build-sheet decision 17). Never
+  ship a cut-down or reworded version of a source; no medical text of ours ships. Written cards are retired once
+  rebuilt as source cards.
 - **IDENTIFY (owner 2026-11-28):** a question whether one particular wild mushroom, plant or berry the asker has is
   safe to eat gets `NO_ANSWER` before any search or model call (`CheckedAnswer.isSpecimenEdibility`): text cannot
   identify a specimen. Added after trap `o05` was shown an answer on the 20,000-candidate search. General questions

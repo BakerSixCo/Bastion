@@ -1,13 +1,15 @@
 ---
 id: hazard-register-1
 lane: D
-status: ready
+status: parked
 order: 2
 branch: chatgpt/hazard-register-1
-updated: 2026-12-06 10:30
+updated: 2026-12-06 19:45
 ---
 
 # hazard-register-1: a hazard register for every card (ISO 14971 / FMEA; owner 12-06 "Adopt all")
+
+**Parked (owner 2026-12-06): BASTION stops writing its own cards** ("I'm not going to pay anyone. Find a better solution"; `docs/source-cards-design.md`, build-sheet decision 17). This task served the written-card gate, so it is not run. Round three stays sealed.
 
 Standard method: ISO 14971:2019 risk analysis in FMEA form, one row per card line. Branch from
 `origin/claude/hello-e9r4rq`. Python only. Read-only on cards. You write evidence, never card wording.

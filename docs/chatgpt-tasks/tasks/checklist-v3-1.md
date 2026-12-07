@@ -1,13 +1,15 @@
 ---
 id: checklist-v3-1
 lane: D
-status: ready
+status: parked
 order: 1
 branch: chatgpt/checklist-v3-1
-updated: 2026-12-06 09:30
+updated: 2026-12-06 19:45
 ---
 
 # checklist-v3-1: severity-graded checklist, located scoring, blind control labels (owner 12-06: "Yes, do it")
+
+**Parked (owner 2026-12-06): BASTION stops writing its own cards** ("I'm not going to pay anyone. Find a better solution"; `docs/source-cards-design.md`, build-sheet decision 17). This task served the written-card gate, so it is not run. Round three stays sealed.
 
 Why: `docs/kb-research/reviewer-clean-card-flags-2026-12-06.md`.
 - Gemini 4 Neon found the planted line in 37 of 48 cards, but it flagged 19 of 20 clean controls.
