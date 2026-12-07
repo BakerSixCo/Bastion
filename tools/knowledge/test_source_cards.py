@@ -79,6 +79,11 @@ class PatternDataTests(unittest.TestCase):
                  "drug", "infection", "fever", "diarrhea", "casualty", "patient", "medic", "symptom", "treatment",
                  "pain", "unconscious", "pulse", "pregnancy", "childbirth", "malnutrition", "allergic",
                  "anaphylaxis"]
+        # Trinity 12-07 (adopted from Gemini, stricter): the wider list.
+        start += ["water disinfection", "purify", "purification", "boil water", "bleach", "sanitation", "latrine",
+                  "foraging", "edible", "wild plants", "mushroom", "berries", "chemical exposure", "contaminated",
+                  "radiation", "carbon monoxide", "lightning strike", "heat illness", "cold injury", "frostbite",
+                  "immersion foot"]
         patterns = sc.Patterns.load()
         for word in start:
             with self.subTest(word=word):
@@ -773,7 +778,7 @@ class DoclingSampleTests(unittest.TestCase):
     """The medical-term audit reads Docling's converted JSON; its approximate units on a tiny synthetic file."""
 
     def test_docling_units(self):
-        texts = [("section_header", "Chapter 3 Water"), ("text", "Warning: boil all water first."),
+        texts = [("section_header", "Chapter 3 Water"), ("text", "Warning: carry extra water."),
                  ("section_header", "3-1. Finding water"), ("text", "Dig at the outside bend of a dry stream."),
                  ("page_header", "FM 3-05.70"), ("section_header", "3-2. Bleeding"),
                  ("list_item", "Apply direct pressure.")]
@@ -791,7 +796,7 @@ class DoclingSampleTests(unittest.TestCase):
                          [["Chapter 3 Water"], ["Chapter 3 Water", "3-1. Finding water"],
                           ["Chapter 3 Water", "3-2. Bleeding"]])
         self.assertEqual([row["text"] for row in units[1]["rows"]], ["Dig at the outside bend of a dry stream."])
-        self.assertEqual([row["text"] for row in units[1]["inherited"]], ["Warning: boil all water first."])
+        self.assertEqual([row["text"] for row in units[1]["inherited"]], ["Warning: carry extra water."])
         self.assertEqual([row["text"] for row in units[2]["rows"]], ["Apply direct pressure.", "Source | Litres"])
         self.assertEqual([row["page"] for row in units[2]["rows"]], [8, 9])
         cleared = [unit for unit in units if not patterns.medical_terms(

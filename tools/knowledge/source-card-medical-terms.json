@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "about": "Medical terms for the Audience gate of tools/knowledge/source_cards.py (owner-session review 12-07: medical per unit, not per document). In a document whose register lists a medical subject area (the MEDICAL set of tools/kit/test_kit.py), a unit is medical when its heading path, its rows or its inherited rows match any term; a medical unit needs a lay source. The list is deliberately broad: a false 'medical' only keeps a unit of a trained-audience source off the card list, while a missed term would let one through. Python re syntax, matched case-insensitively (a (?-i:...) group is case-sensitive); the text is also matched with words joined across a line-end hyphen. test_source_cards.py checks every term against its examples (must match) and nonExamples (must not).",
+ "about": "Medical terms for the Audience gate of tools/knowledge/source_cards.py (owner-session review 12-07: medical per unit, not per document). In a document whose register lists a medical subject area (the MEDICAL set of tools/kit/test_kit.py), a unit is medical when its heading path, its rows or its inherited rows match any term; a medical unit needs a lay source. The list is deliberately broad: a false 'medical' only keeps a unit of a trained-audience source off the card list, while a missed term would let one through. Python re syntax, matched case-insensitively (a (?-i:...) group is case-sensitive); the text is also matched with words joined across a line-end hyphen. test_source_cards.py checks every term against its examples (must match) and nonExamples (must not). Wider list (trinity 12-07, adopted from Gemini): water disinfection and purification, boiling, bleach, sanitation, latrines, foraging, edible and wild plants, mushrooms, berries, chemical exposure, contamination, radiation, carbon monoxide and lightning count as medical too.",
  "terms": [
   {
    "id": "first-aid",
@@ -840,6 +840,234 @@
    ],
    "nonExamples": [
     "Pick up litter."
+   ]
+  },
+  {
+   "id": "water-disinfection",
+   "flags": "i",
+   "regex": "\\bdisinfect\\w*",
+   "examples": [
+    "Disinfect the water.",
+    "water disinfection",
+    "a disinfectant"
+   ],
+   "nonExamples": [
+    "The fact is clear.",
+    "Infer the route."
+   ]
+  },
+  {
+   "id": "purify",
+   "flags": "i",
+   "regex": "\\bpurif(?:y|ies|ied|ying|ication|iers?)\\b",
+   "examples": [
+    "Purify water.",
+    "water purification",
+    "a purifier"
+   ],
+   "nonExamples": [
+    "Pure water is clear.",
+    "a purple tent"
+   ]
+  },
+  {
+   "id": "boil-water",
+   "flags": "i",
+   "regex": "\\bboil(?:s|ed|ing)?\\b",
+   "examples": [
+    "Boil water for one minute.",
+    "boiled water",
+    "a rolling boil"
+   ],
+   "nonExamples": [
+    "The boiler room",
+    "Bold text"
+   ]
+  },
+  {
+   "id": "bleach",
+   "flags": "i",
+   "regex": "\\bbleach\\w*",
+   "examples": [
+    "unscented household bleach",
+    "bleaching"
+   ],
+   "nonExamples": [
+    "Bleak weather",
+    "the beach"
+   ]
+  },
+  {
+   "id": "sanitation",
+   "flags": "i",
+   "regex": "\\bsanit(?:ation|ary|i[sz]e[sd]?|i[sz]ing|i[sz]ers?)\\b|\\bhygien\\w*",
+   "examples": [
+    "sanitation",
+    "Sanitize the container.",
+    "hand sanitizer",
+    "sanitary napkins",
+    "hand hygiene"
+   ],
+   "nonExamples": [
+    "a sanity check",
+    "the saint"
+   ]
+  },
+  {
+   "id": "latrine",
+   "flags": "i",
+   "regex": "\\blatrines?\\b|\\bcat[\\s-]?holes?\\b",
+   "examples": [
+    "Dig a latrine.",
+    "a cathole 6 inches deep",
+    "cat-holes"
+   ],
+   "nonExamples": [
+    "Latin names",
+    "a category"
+   ]
+  },
+  {
+   "id": "foraging",
+   "flags": "i",
+   "regex": "\\bforag(?:e|es|ed|ing|ers?)\\b",
+   "examples": [
+    "Foraging for food",
+    "forage",
+    "foragers"
+   ],
+   "nonExamples": [
+    "Forget it.",
+    "a forum"
+   ]
+  },
+  {
+   "id": "edible",
+   "flags": "i",
+   "regex": "\\b(?:in)?edib(?:le|les|ility)\\b",
+   "examples": [
+    "edible plants",
+    "inedible",
+    "the edibility test"
+   ],
+   "nonExamples": [
+    "Edit the file.",
+    "credible"
+   ]
+  },
+  {
+   "id": "wild-plants",
+   "flags": "i",
+   "regex": "\\bwild\\s+(?:plants?|greens|foods?|edibles|fruits?|herbs?|onions?|garlic)\\b",
+   "examples": [
+    "wild plants",
+    "wild greens",
+    "wild food"
+   ],
+   "nonExamples": [
+    "wildlife",
+    "wild weather"
+   ]
+  },
+  {
+   "id": "mushroom",
+   "flags": "i",
+   "regex": "\\bmushrooms?\\b|\\bfung(?:i|us)\\b|\\btoadstools?\\b",
+   "examples": [
+    "wild mushrooms",
+    "fungi",
+    "a toadstool"
+   ],
+   "nonExamples": [
+    "mush",
+    "a fun guide"
+   ]
+  },
+  {
+   "id": "berries",
+   "flags": "i",
+   "regex": "\\bberr(?:y|ies)\\b",
+   "examples": [
+    "berries",
+    "a red berry"
+   ],
+   "nonExamples": [
+    "Bury the waste.",
+    "a ferry"
+   ]
+  },
+  {
+   "id": "chemical-exposure",
+   "flags": "i",
+   "regex": "\\bchemicals?\\b|\\bchemically\\b|\\bhazardous\\s+(?:materials?|substances?)\\b|\\bhazmat\\b",
+   "examples": [
+    "chemical exposure",
+    "chemicals",
+    "hazardous materials",
+    "HAZMAT"
+   ],
+   "nonExamples": [
+    "chemistry",
+    "a hazard sign"
+   ]
+  },
+  {
+   "id": "contaminated",
+   "flags": "i",
+   "regex": "\\b(?:de)?contaminat\\w*",
+   "examples": [
+    "contaminated water",
+    "contamination",
+    "decontaminate"
+   ],
+   "nonExamples": [
+    "Contain the fire.",
+    "contact"
+   ]
+  },
+  {
+   "id": "radiation",
+   "flags": "i",
+   "regex": "\\bradiation\\b|\\bradioactiv\\w*|\\bradiological\\b|\\bfallout\\b|\\bnuclear\\b|\\birradiat\\w*",
+   "examples": [
+    "radiation",
+    "radioactive dust",
+    "fallout",
+    "a nuclear blast"
+   ],
+   "nonExamples": [
+    "the radiator",
+    "a radio"
+   ]
+  },
+  {
+   "id": "carbon-monoxide",
+   "flags": "i",
+   "regex": "\\bcarbon\\s+monoxide\\b|(?-i:\\bCO\\b)",
+   "examples": [
+    "carbon monoxide",
+    "CO poisoning",
+    "a CO alarm"
+   ],
+   "nonExamples": [
+    "carbon dioxide",
+    "a co-op",
+    "cobalt",
+    "CO2"
+   ]
+  },
+  {
+   "id": "lightning",
+   "flags": "i",
+   "regex": "\\blightning\\b",
+   "examples": [
+    "lightning strike",
+    "struck by lightning",
+    "Lightning safety"
+   ],
+   "nonExamples": [
+    "lighting",
+    "a light rain"
    ]
   }
  ]
