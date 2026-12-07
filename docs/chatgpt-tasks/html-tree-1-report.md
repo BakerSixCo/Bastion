@@ -606,3 +606,65 @@ address inside its warning callout (publisher text in the main content, used by 
 - `bea24c2b` checked selectors for nps.gov, fs.usda.gov, noaa.gov and wwwnc.cdc.gov; reveal and layout rules; five
   allowances; parser fixes found on the snapshots (51 tests)
 - report update: register run on lay-sources-1's 48 HTML snapshots
+
+## Review round 2 (branch `claude/html-tree-2`; tested on PC, fixtures and the 48 snapshots)
+
+A hostile GPT review sent 12 findings. Each has a test in `ReviewRoundTwoTests`, written from the review's own input.
+**All 12 reproduced:** the 13 tests (finding 1 has two) fail on the previous `html_tree.py` and pass now. Each is fixed
+at its cause and fails closed:
+
+1. Every visible text is now either a row or a "left out" note. Notes with no row or shown heading between them are
+   read together ("joined left-out text"), so a safety word split across two drops is found. Text that a visible
+   rule cuts from inside a kept line ("inline") fails the page unless it is allowed, even with no safety word.
+2. Text outside the content selector is listed ("outside content") and checked like any left-out text.
+3. `rowspan=0` ends at its row group (`thead`/`tbody`/`tfoot`), in both grid builders.
+4. The repeat exemption needs every link to point at `#id` of a heading shown in a row's path, with the same text.
+   FDA's jump list (`#power`, `#if`, ... match no id on the page) now needs an allowance.
+5. Inline `<svg>` is skipped media with a note, and its text is checked.
+6. A dropped section ends where its heading's container closes, not at the next heading.
+7. 911 is matched however it is written (`9-1-1`, `9 1 1`, `9.1.1`, with or without "call").
+8. A hidden accordion or tab panel is kept only when a control opens it (`aria-controls`, or `href="#id"` on an `a` or
+   `button`).
+9. A warning callout inside a list, table or caption fails the page ("warning callout inside a list, table or caption").
+10. Allowances moved to `tools/library/html-allowances.json`, keyed by site + page path + rule + SHA-256. The six old
+    allowances were re-keyed and allow exactly what they did before.
+11. The last `display`/`visibility` declaration wins, and `!important` beats a normal one. A style with an escape is
+    treated as hidden.
+12. The vocabulary is wider: not, only, except, unless, adult(s), child/children, kid(s), infant(s), baby/babies,
+    toddler(s), elderly, pregnant/pregnancy, breastfeeding, age(s)/aged, years old.
+
+**Third parser.** html5lib 1.1 (the WHATWG algorithm) builds a third tree, and the same tree walk reads it. Any
+difference from the first extraction fails the page. It agrees on all 48 snapshots and all six real fixtures (once
+`<textarea>` was made textless in all three). It is pinned in `requirements-docling.txt` with webencodings 0.6.1; six
+1.17.0 was already pinned.
+
+**Allowances.** The wider check blocked 100 distinct texts across the snapshots and fixtures. Each was read before
+any was allowed. 99 were allowed, each with its reason in the file:
+
+- .gov banners, skip links and site menus
+- CDC topic headers
+- MedlinePlus link lists and its footer disclaimer
+- NPS photo credits
+- FDA's language buttons and its table of contents
+
+One was refused: the CDC concussion page's `.noindex` footnote, "these are general age ranges and signs of concussion
+will vary by child…", a real qualifier.
+
+**Register run, 48 HTML snapshots.**
+
+- Before: 48 passed, 0 failed.
+- After: 47 passed, 1 failed.
+- The new failure is `cdc-concussion-signs`: left-out text in `drop selector .noindex` holds a safety word (the
+  footnote above). Fixing that is a site-rule decision, not an allowance.
+- 46 pages give byte-identical rows.
+- `cdc-travel-high-altitudes` grows from 15 to 17 rows. "Page last reviewed: August 16, 2022" and the content-source
+  line used to be swallowed by the dropped "More Information" section (finding 6); they are now rows.
+
+**Fixture wording.** Two hand-written fixtures used words the wider list now flags: "(screen-reader only)" became "(for
+screen readers)", and "does not play" became "cannot play this". No check was loosened.
+
+**Effect on the source pilot.** `protocol.json` and `questions-manifest.json` pin the hash of `html_tree.py`. Their
+`Committed` tests fail until the pilot rebuilds its sections and re-freezes. Because the allowances moved out of
+`html_tree.py`, `measure.corpus()` now pins `html-allowances.json` too.
+
+**Tests:** 67 in `test_html_tree.py`, all passing.

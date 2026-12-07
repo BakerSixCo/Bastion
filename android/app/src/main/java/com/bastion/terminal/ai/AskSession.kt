@@ -13,6 +13,8 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+import java.time.LocalDate
 import java.util.Locale
 
 /**
@@ -64,6 +66,17 @@ class AskSession private constructor(context: Context) {
     var cardChoices by mutableStateOf<List<Card>>(emptyList())
         private set
 
+    /**
+     * Source cards for the last search (debug builds only, [SourceCardPolicy]): a list the user picks from. A search
+     * never opens one; only [openSource], from the user's tap, does.
+     */
+    internal var sources by mutableStateOf<SourceView?>(null)
+        private set
+
+    internal fun openSource(id: String) { sources = sources?.open(id) }
+
+    internal fun closeSource() { sources = sources?.close() }
+
     fun chooseCard(choice: Card) {
         if (generating || searching || choice !in cardChoices) return
         cardChoices = emptyList()
@@ -91,8 +104,15 @@ class AskSession private constructor(context: Context) {
             searching = true
             resetAnswer()
             askedFor = q
+            sources = null
             val started = SystemClock.elapsedRealtime()
             passages = retriever.retrieve(q)
+            // Code only (no model): the list works on every phone and in airplane mode.
+            if (SourceCardPolicy.enabled) {
+                val loaded = withContext(Dispatchers.IO) { SourceCardStore.load(app) }
+                sources = SourceView.search(q, loaded.cards, LocalDate.now(), loaded.refused)
+                SearchDiagnostics.detail(SearchEvent.ASK) { "source cards listed ${sources?.entries?.map { it.id }}" }
+            }
             searched = true
             searching = false
             searchNo++

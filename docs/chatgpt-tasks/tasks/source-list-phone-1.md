@@ -1,7 +1,7 @@
 ---
 id: source-list-phone-1
 lane: A
-status: parked  # Claude is building this on claude/source-list-phone-1 (owner 12-07: "as quickly and as accurately as possible")
+status: done # blessed 12-07 (Claude)
 order: 2
 branch: claude/source-list-phone-1
 updated: 2026-12-07 06:55

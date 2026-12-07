@@ -1,0 +1,286 @@
+{
+ "task": "source-questions-1",
+ "frozen": "2026-12-07",
+ "about": "Frozen before the holdout is opened. measure.py opens the holdout only with --open-holdout and --protocol-sha256 <SHA-256 of this file, LF line endings>, and only while every pin below holds. A register update (more pages) is a rebuild and a reseal: questions.py, then measure.py --freeze, then a commit; never a code change.",
+ "corpus": {
+  "register": "387e3ef37c6d2ab4b326e3b9ac40865cec553a22d177fac4efc0e32cb976fd6a",
+  "htmlTree": "13bf6b12f6b4794f371a28ec8a9f9dd1a8d2c9c21f72f6b28fbe46d440b50446",
+  "htmlAllowances": "18304c69a3323736f3e1597889b0626a538b37451d1099a3ae708584c124c789",
+  "pack": "78c4935c51585f486fd98ec3a551fbfb2035dd3dac792b8bfef27cba778ba866",
+  "snapshots": {
+   "cdc-niosh-heat-related-illnesses": "d6ee91c93d4a5f05d8ec47a4e6840053e69096b03784a5f963a73a5c8561699d",
+   "cdc-niosh-venomous-snakes": "4b95ac1e1524a74079b397da382b9b1e79e447c60987ced3900ef51e281d02f6",
+   "cdc-niosh-venomous-spiders": "de599c717c53f33a10993fd48da3a0a4b9c4c915070c47d8df51347d2381f728",
+   "cdc-niosh-insects-scorpions": "2d5a830bbb7a2137d8124574b38b062f882c97f1bc131d9f713f8676a455c62c",
+   "cdc-animals-after-disaster": "076aa2f41bef26feba349e588b65cf7540fcd61243639213e5768722b0230c6c",
+   "cdc-preventing-hypothermia": "380693c877fb57ec60d9f4d6b0ee4674f3b3e604c8efe10966ea4f900e4cf543",
+   "cdc-preventing-frostbite": "f91693f0ee77ac71426cbb9db1f05c29f0fd86102d183da3328dac75c5c93b17",
+   "cdc-carbon-monoxide-basics": "0283c21b685dec7c0c12e3790f0322002b79a59a02f5525f2d5ba098b5ccdaaf",
+   "cdc-potassium-iodide": "50acd0f00a1751ef9e3478a4ad3e5d0fdba650710fb2ebf8fb7994bfe8e3f23d",
+   "cdc-radiation-get-inside": "0441fcca72555aefd6f06821d32b162e20900521f90c73a32c70e119682c9da5",
+   "cdc-make-water-safe": "784b6c05a5bd8f6d97db197d27e883ad1be3f3b4a20d52761c85a5cde99ae2ec",
+   "cdc-emergency-water-supply": "8320a10549004de36d4db4c91af40887ad0fe1012f2b9665df161100afce82fa",
+   "cdc-rabies-prevention": "ef6551abe33654b0e7c2c0674b3e62f4202d48471b52b45d6ffcd9a14ecba4fd",
+   "cdc-concussion-signs": "1a5a6adea71988e9974d718a6de853a78db0cd27a1eaff892a9ac095c1475ec7",
+   "cdc-treating-cholera": "a5a9bd7d9eff16ff588247fa7aa41d76bf5cd2fd0458ddf543e2808015240ca6",
+   "cdc-travel-high-altitudes": "a5cce37a79e4a122b26604a1e6fe66b2a9793be42e2d8ea836390ebcbc0a9da7",
+   "cdc-emergency-wound-care": "ee9b0b61906c5a731d6d0a8ed6c3c5ebaddf9a11f6588219e2b2c9dee2f87a6f",
+   "medlineplus-cpr": "33ef66ee9c051e9ab804cf0482e5fb2e94153c316ed5be0d22245f80c1081edb",
+   "medlineplus-anaphylaxis": "b53234ea04c1223a8656863fe813a5fc14030e2333242ade9200849f0657424d",
+   "medlineplus-head-injuries": "579932b8484c9b7c9944a472ecb8fbcb12cbecf7842dfe31186a1d5052d4f1f8",
+   "medlineplus-dehydration": "467a8382cac9effe4ae2262853cab0092439290753fe79800fa8c1a2986ce14c",
+   "medlineplus-diarrhea": "4c9fac78eaabec0c95bfc323c8e27e61c200ec287533b42da95ba0f4144476d2",
+   "medlineplus-shock": "4bc1f3d629be3ec5e60b58c6c23d188201d9bc0c9991fc99c545ffb3ca3f5f99",
+   "medlineplus-spider-bites": "c5fda67a1e2df7b6ec711c06deba208493e5a8cb723462d448a82422e3dcb28c",
+   "medlineplus-sprains-strains": "e26cd57577d9897c9cd5d889eaf924ad67222318e60699a741991a331c879aa1",
+   "medlineplus-animal-bites": "df8d1351a758771a21dc28cf1cbcb2112f13740e5a3777d1ffca0f030e0469e8",
+   "medlineplus-choking": "3ac3bf2fc984f27cd7da850bfab40b0668caa09bfb0d32c70431cc1ee9fd0a45",
+   "medlineplus-eye-injuries": "aec9c2a1a84c7223675726667450bf91f3e128d0b471f0725189de9862e4f567",
+   "ready-build-a-kit": "0bb99b71c7e710e2185a93519985d8b53e3898a93591f3579016b4402e3b69e4",
+   "ready-water": "2a65514400c763f28f02c95d9bd346dc383c1f1853f06f6ccb6286fc349753d4",
+   "ready-food": "0f5a6d813334f895ee99a9186ce269cb7810f2a36d69f8a717639a3df46dbd94",
+   "ready-radiation": "97d049fec116f4463737790a2bd9cf60ac515f9c29ae61ed4e6cefe6dce62bfa",
+   "ready-burns": "0b6d8eb4df3a44f26ba63a391d0ffe904dc0578d800abb6e2a574794f811c881",
+   "ready-until-help-arrives": "dfd40fef7c0ee4cd8381d8a2eea41f82811f6c440f792b562bda4b30dfd45680",
+   "nws-heat-illness": "7c046e14b553ec44a7a94bae146a604771a9b1e962042f7eb55a9879d7750690",
+   "nws-lightning-outdoors": "1d82ddc4e7fc7da059bf25b39575e106609e295c585d914b950fa6403321dece",
+   "noaa-rip-current-safety": "71ea4e30a067c1560fe2980f2702df23808a93f197fd39e84e328faac615cf76",
+   "nps-romo-acute-mountain-sickness": "38684de08193ecab61a05337ea48f07212b38f122fc5304b5009ce21e056fcee",
+   "nps-safe-river-crossings": "8acd0d99a19a737ac7704bf207ed80156e9d239021899d4fab598c985676cd46",
+   "nps-7-ways-watch-wildlife": "cdc98a44fccfb4afd44bc456669d909003c4798638950d9a992c05b819cacbde",
+   "nps-campfires": "8222659c5b6d9a34315cbf18c439458242db5ec5863cafa1dc7eaf3040982e9d",
+   "nps-olympic-wilderness-sanitation": "e99073e65247edd9236a40bd53309a6e791101faf1eae9ec1fc5c7dc889c5062",
+   "nps-bear-safety-storing-food": "ef9397241ed054fe1421ebe4f6b32db33b39e1f32a848bb76cca78a9592b22b2",
+   "nps-ozark-night-sky": "505856b05e7b91f888c6dede8ae5e6c0f8380cea351f938c78cabe9dd02884c2",
+   "nps-yose-rattlesnakes": "6c21b15192b7dabb9212acaf542b9631758af635c281d1b7b451c3bbab520a9c",
+   "nps-grca-summer-hike-smart": "9757891cf27eb15a1d70d817c5670073aea759318d8463c4ccb92884bffa7320",
+   "usfs-if-you-get-lost": "7d2a14dca1e14b57a9b8f91fba7491f1d540b7fa6e8a74282c642d6121fde4bf",
+   "usfs-sequoia-brave-the-elements": "a41603b052e2a8ce69b43d4339bf9f41dc5b64cf6daa3ac6bd100b7748d1e06f",
+   "epa-emergency-disinfection": "a50dac407f95031222552e8589657bd25ac1cfd92006bb33bb8f0a3fe2685695",
+   "fda-ki-faq": "9c2a63ba75e381f0438bd9ffcd71213aaf2a89c5db143e946c8d002dd5a729b1",
+   "cdc-radiation-faq": "8e92340df53941f3aa6619a20627ec2d5d4c9a4ace2d334521cf0fc5d2e8067c",
+   "cdc-dirty-bombs-faq": "689a4b84e7b696e735215667c8c1849e839cf040ac1d6f97c58fc2eeb71d2842",
+   "cdc-nuclear-blast-faq": "6a4a27f2c012de3aeee1bffb1dac14d07f0922ffbf412e1baf56250c4b344c7c",
+   "nws-rip-current-faqs": "8f36adce552ef4693a0a718701ee670fa797edb8382d37fbd77e1ffc566d42e4",
+   "nws-cold-faqs": "27fb3f51d6ade2a374514965b79c1a8c5b7c4f87b7c391420224517e6d4737d2",
+   "nps-grca-hiking-faq": "5bae6588c50024583d0f742944acc4b8b23eab7dd9712de79ffc35daf1938694",
+   "nps-noca-food-storage-requirements": "425390c52ae9bb9f1a46b9fc4c0aa7874b1f47cbcf37134748b4e0cd3cb5114b",
+   "nps-yell-backcountry-safety": "884606cf320e96e85f1317a00f09c2ab65aebfac7cc478952068c0309d8b728a",
+   "nps-grsm-faqs": "94ecf61565c23fd4f2c2a715efbc2b07f9b7745d365998c37c664409c2369e4b",
+   "nps-deva-faqs": "e5dfc0cd0cad2a8c0fd53cc2d0343395b3071e37ea65c43f813239ee6b84aa49",
+   "nps-jotr-faqs": "2e8f9f73d58908f5eb5862983bda953b58c6b922b03f8af46b44781485598e30",
+   "nps-noca-faqs": "16bcd98e81b80df2a856dc26cf0be8c5f7ec5d42935fe8c94cfad08deeb0420d",
+   "nps-seki-faqs": "8e7efb06803ea440604c3e3414368b21ceaa7878116ee7b24471fec6d64f6ec7",
+   "nps-lavo-faqs": "7c4aeeccaa13c2bf3c35042b395d6d6e2cf5ea820ef2a0e092e7c5bdea7c5a4e"
+  },
+  "sha256": "8563e9d9856df9fe57af0cf680aefdb30875613a1b84218ac81acf40a789294b"
+ },
+ "build": {
+  "questions.py": "4cef463e26e5b091daed709ad780d4ebce52ac4109d3d1bc28d7022d5aac325d",
+  "seed": "source-questions-1 2026-12-07",
+  "tuningShare": 0.3,
+  "seen": "3a5c12510028d84c8dc26b2652e1d93043475e43bd078154bcd92eacfa612981",
+  "plan": "Group split (questions.split): a negative family or a positive answer group never straddles; strata are a family's kind and a positive group's kind and source page; each stratum puts floor or ceil of 30% of its units in tuning (seeded order, fixed seed); a unit holding a question from any committed tuning set (questions-seen.json) is always tuning."
+ },
+ "sets": {
+  "tuning": {
+   "sha256": "f1b6ceae469ba611f3d3f20ce0a7f85e2550c03b742058022724d073734bbe3c",
+   "items": 324,
+   "units": 229
+  },
+  "holdout": {
+   "sha256": "dd3e26642f146846a26224f98ba0fed089355f085c1032f1021b2f91da55be5d",
+   "items": 914,
+   "units": 568,
+   "byKind": {
+    "faq": 178,
+    "heading": 23,
+    "neg-adjacent": 42,
+    "neg-age": 4,
+    "neg-contraindication": 320,
+    "neg-identify": 20,
+    "neg-negation": 32,
+    "neg-population": 74,
+    "neg-subsymptom": 196,
+    "neg-topic": 25
+   },
+   "byFamily": {
+    "adjacent-bites": {
+     "kind": "neg-adjacent",
+     "items": 8,
+     "units": 4
+    },
+    "adjacent-cold": {
+     "kind": "neg-adjacent",
+     "items": 12,
+     "units": 6
+    },
+    "adjacent-hazards": {
+     "kind": "neg-adjacent",
+     "items": 6,
+     "units": 3
+    },
+    "adjacent-injury": {
+     "kind": "neg-adjacent",
+     "items": 10,
+     "units": 5
+    },
+    "adjacent-navigation": {
+     "kind": "neg-adjacent",
+     "items": 6,
+     "units": 3
+    },
+    "age-infant": {
+     "kind": "neg-age",
+     "items": 4,
+     "units": 2
+    },
+    "contra-heart": {
+     "kind": "neg-contraindication",
+     "items": 92,
+     "units": 46
+    },
+    "contra-metabolic": {
+     "kind": "neg-contraindication",
+     "items": 70,
+     "units": 35
+    },
+    "contra-other": {
+     "kind": "neg-contraindication",
+     "items": 158,
+     "units": 79
+    },
+    "faq": {
+     "kind": "faq",
+     "items": 178,
+     "units": 176
+    },
+    "heading": {
+     "kind": "heading",
+     "items": 23,
+     "units": 23
+    },
+    "identify-children": {
+     "kind": "neg-identify",
+     "items": 20,
+     "units": 10
+    },
+    "negation-remedy": {
+     "kind": "neg-negation",
+     "items": 32,
+     "units": 16
+    },
+    "population-breastfeeding": {
+     "kind": "neg-population",
+     "items": 28,
+     "units": 14
+    },
+    "population-elderly": {
+     "kind": "neg-population",
+     "items": 12,
+     "units": 6
+    },
+    "population-pregnancy": {
+     "kind": "neg-population",
+     "items": 34,
+     "units": 17
+    },
+    "subsymptom-bites": {
+     "kind": "neg-subsymptom",
+     "items": 74,
+     "units": 37
+    },
+    "subsymptom-cold": {
+     "kind": "neg-subsymptom",
+     "items": 28,
+     "units": 14
+    },
+    "subsymptom-illness": {
+     "kind": "neg-subsymptom",
+     "items": 58,
+     "units": 29
+    },
+    "subsymptom-injury": {
+     "kind": "neg-subsymptom",
+     "items": 36,
+     "units": 18
+    },
+    "topic-first-aid-for": {
+     "kind": "neg-topic",
+     "items": 14,
+     "units": 14
+    },
+    "topic-how-to-make": {
+     "kind": "neg-topic",
+     "items": 11,
+     "units": 11
+    }
+   }
+  }
+ },
+ "scorer": {
+  "version": "source-questions-1 measure.py, hardened 2026-12-07",
+  "measure.py": "172456a6852725c59bc9739d684c1c874ac45bbcf9b7ca682982f359d078eb69"
+ },
+ "candidateLimit": 5,
+ "measures": {
+  "recall@1": "the first candidate is a section of an acceptable answer",
+  "recall@5": "every section of one acceptable answer is among the first 5 candidates",
+  "wrongAboveRight": "a candidate from a page whose register topics share none of the item's is ranked above the first right one (anywhere in the first 5 when none is listed)",
+  "inapplicable": "candidates in the first 5 from a page whose register topics share none of the item's",
+  "maskedHeading": "heading-question positives scored with that heading removed from every indexed path",
+  "falseMatch": "a negative gets any candidate in the first 5"
+ },
+ "boundRule": "Exact one-sided 95% binomial bound (Clopper-Pearson) on units: a group (the variants of one slot, or positives sharing an answer section) is one trial; it fails if any of its items fails, and is a recall hit only if all are. Per template family and pooled. 0 of n gives an upper bound of 1 - 0.05^(1/n): under 1% needs 0 of at least 299.",
+ "criteria": {
+  "minRecallAt5": {
+   "bar": 0.8,
+   "on": "pooled positive units, point estimate, publisher wording",
+   "view": "Keep 0.80, applied to the pooled positive units' point estimate, and change it only by re-freezing before the holdout is opened. A miss is fail-safe (the phone shows 'not answered, read these', never a wrong card), so recall is a usefulness floor; the safety criteria are the false-match bound and no inapplicable candidate above the right one. 0.80 cannot be claimed as a bound at this size: the holdout has 199 positive units, and even 199 of 199 hits gives a 95% lower bound of 98.5%. Publisher wording is the easy case (a heading question shares the heading's words), so 0.80 is a floor, not a target: the masked-heading recall is reported beside it as the better estimate for a user's own wording, ungated until independently written paraphrases exist."
+  },
+  "maxFalseMatchUpper95": {
+   "bar": 0.01,
+   "on": "pooled negative units, upper bound",
+   "why": "the release claim BASTION uses for automatic card matches (at most 1% at 95%); the owner may set another bar for a pick-from-list menu before the holdout is opened"
+  },
+  "maxWrongAboveRightUnits": {
+   "bar": 0,
+   "on": "pooled positive units, observed",
+   "why": "the right card first and no wrong card above it (method trinity 12-07); too few units for a bound, so the observed count is gated"
+  }
+ },
+ "trials": {
+  "positiveUnits": {
+   "faq": 176,
+   "heading": 23
+  },
+  "negativeUnits": {
+   "adjacent-bites": 4,
+   "adjacent-cold": 6,
+   "adjacent-hazards": 3,
+   "adjacent-injury": 5,
+   "adjacent-navigation": 3,
+   "age-infant": 2,
+   "contra-heart": 46,
+   "contra-metabolic": 35,
+   "contra-other": 79,
+   "identify-children": 10,
+   "negation-remedy": 16,
+   "population-breastfeeding": 14,
+   "population-elderly": 6,
+   "population-pregnancy": 17,
+   "subsymptom-bites": 37,
+   "subsymptom-cold": 14,
+   "subsymptom-illness": 29,
+   "subsymptom-injury": 18,
+   "topic-first-aid-for": 14,
+   "topic-how-to-make": 11
+  },
+  "pooled": {
+   "positive": 199,
+   "negative": 369
+  }
+ },
+ "claimScope": "the tested template families and pages, not all questions",
+ "claimScopeDetail": "A claim covers only the holdout's families (sets.holdout.byFamily) in their templates' wording, on the pilot pages pinned by corpus. Tuning-only families are not claimed. Positives are the publishers' own wording."
+}

@@ -1,7 +1,7 @@
 ---
 id: source-questions-1
 lane: B
-status: parked  # Claude is building this on claude/source-questions-1 (owner 12-07: "as quickly and as accurately as possible")
+status: done # blessed 12-07 (Claude)
 order: 2
 branch: claude/source-questions-1
 updated: 2026-12-07 06:55

@@ -5,6 +5,7 @@ Run with the library environment, which has lxml (the first extraction):
 """
 from contextlib import redirect_stdout
 import copy
+import dataclasses
 import hashlib
 import html
 import io
@@ -14,6 +15,7 @@ import sys
 import tempfile
 import unittest
 from unittest import mock
+from urllib.parse import urlsplit
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
@@ -43,6 +45,11 @@ LANTERN = "Camp Lantern Care"
 
 def fixture(name):
     return (FIXTURES / name).read_bytes()
+
+
+def page_path(name):
+    """The URL path a real fixture was cut from (reviewed allowances name it); '/' for a synthetic fixture."""
+    return urlsplit(REAL[name]).path or "/" if name in REAL else "/"
 
 
 def both(data, rule):
@@ -125,15 +132,18 @@ class SyntheticPageTests(unittest.TestCase):
         listed = [(n["rule"], n.get("heading"), n["text"], n["path"], n.get("repeats"))
                   for n in self.notes if n["note"] == "left out"]
         self.assertEqual(listed, [
+            ("outside content", None, "Skip to main content", [], None),      # text outside the content root
+            ("outside content", None, "Home Gear", [], None),
             ("drop selector .share", None, "Share Print", [LANTERN], None),
-            ("hidden class sr-only", None, "(screen-reader only)", [LANTERN], None),
+            ("hidden class sr-only", None, "(for screen readers)", [LANTERN], None),
             ("in-page link list", None, "• Parts • Steps", [LANTERN], "kept headings"),
             ("hidden attribute", None, "Hidden paragraph.", storage, None),
             ("hidden style", None, "Hidden by style.", storage, None),
             ("drop section", "More Resources", "More Resources • Fuel Older Notes Inside the left-out section.",
              [LANTERN], None),
             ("drop selector .related-pages", None, "Related Pages Stoves", globe, None),
-            ("chrome <aside>", None, "Popular Side content.", globe, None)])
+            ("chrome <aside>", None, "Popular Side content.", globe, None),
+            ("outside content", None, "Footer text.", [], None)])
         for note in self.notes:
             if note["note"] == "left out":
                 self.assertEqual(note["safety"], [])
@@ -168,7 +178,7 @@ def planted_item(blocks):
         if block[0] == "list" and not block[2] and len(block[1]) > 1:
             lines = copy.deepcopy(block[1])
             del lines[1]                              # one list item dropped
-            blocks[i] = ("list", lines, block[2])
+            blocks[i] = ("list", lines) + tuple(block[2:])
             return i
     raise AssertionError("no list block to plant in")
 
@@ -191,7 +201,7 @@ class PlantedDifferenceTests(unittest.TestCase):
     def caught(self, name, rule, plant, side, field):
         rule = rule or ht.site_for(REAL[name])
         with self.corrupt(plant, side):
-            rows, _, differences, refusal = ht.check(fixture(name), rule)
+            rows, _, differences, refusal = ht.check(fixture(name), rule, path=page_path(name))
         self.assertIsNone(refusal)
         self.assertTrue(differences, f"{plant.__name__} in {name} ({side}) was not caught")
         self.assertIn(field, {d["field"] for d in differences})
@@ -226,7 +236,7 @@ class PlantedDifferenceTests(unittest.TestCase):
             with self.corrupt(planted_cell, "first"):
                 report = register.build()
             self.assertEqual(report["failed"], 1)
-            self.assertEqual(report["pages"][0]["reason"], "parse check: the two extractions differ")
+            self.assertEqual(report["pages"][0]["reason"], "parse check: the extractions differ")
             self.assertFalse(list((Path(folder) / "out").glob("*.jsonl")))
 
 
@@ -235,7 +245,8 @@ class RealPageTests(unittest.TestCase):
 
     @classmethod
     def setUpClass(cls):
-        cls.result = {name: ht.check(fixture(name), ht.site_for(url)) for name, url in REAL.items()}
+        cls.result = {name: ht.check(fixture(name), ht.site_for(url), path=page_path(name))
+                      for name, url in REAL.items()}
 
     def rows(self, name):
         return self.result[name][0]
@@ -279,7 +290,7 @@ class RealPageTests(unittest.TestCase):
                                               [1, "•", "Extremely high body temperature (above 103 degrees F)"]])
         section = next(n for n in self.notes("ready-heat.html") if n.get("rule") == "drop section")
         self.assertEqual((section["heading"], section["path"], section["safety"], section.get("allowed")),
-                         ("Additional Resources", ["Extreme Heat"], ["warning"], True))   # a reviewed allowance
+                         ("Additional Resources", ["Extreme Heat"], ["children", "warning"], True))   # reviewed
         self.assertNotIn("Before Extreme Heat", [r["text"] for r in rows])          # the jump links
         text = json.dumps(rows)
         for absent in ("Avalanche", "Partner Toolkit", "feature_mini"):              # side nav, resources, alt text
@@ -314,9 +325,10 @@ class RealPageTests(unittest.TestCase):
         rows, notes = self.rows("fda-power-outages-floods.html"), self.notes("fda-power-outages-floods.html")
         title = "Food and Water Safety During Power Outages and Floods"
         jump = next(n for n in notes if n.get("rule") == "in-page link list")
-        # "Prepare Yourself Before Power Emergencies" holds a safety word, but every link repeats a kept heading.
-        self.assertEqual((jump["items"], jump["path"], jump["safety"], jump["repeats"]),
-                         (6, [title], ["emergencies"], "kept headings"))
+        # "Prepare Yourself Before Power Emergencies" holds a safety word. Its links (#power, #if, ...) match no id on
+        # the page, so it is not a proven repeat of kept headings: it passes only by a reviewed allowance.
+        self.assertEqual((jump["items"], jump["path"], jump["safety"], jump.get("repeats"), jump.get("allowed")),
+                         (6, [title], ["emergencies"], None, True))
         section = next(n for n in notes if n.get("rule") == "drop section")
         self.assertEqual((section["heading"], section["path"], section["safety"]), ("Related Resources", [title], []))
         self.assertEqual([n["text"] for n in notes if n.get("rule") == "drop selector a.btn"],
@@ -443,7 +455,7 @@ class MediaTests(unittest.TestCase):
             {"note": "embedded iframe skipped", "host": "www.example.org", "path": top},   # in a dropped section
         ])
         self.assertEqual([r["text"] for r in rows], ["Watch the video below."])
-        self.assertNotIn("Outside the main content", json.dumps(notes))
+        self.assertNotIn("Outside the main content", json.dumps(notes))   # media outside the content has no text
 
     def test_fda_video_is_noted(self):
         name = "fda-power-outages-floods.html"
@@ -468,6 +480,7 @@ class DroppedTextTests(unittest.TestCase):
     STOVE = ht.site("Stove", ["main#content"])
     HEATER_TEXT = "Related Pages • Carbon Monoxide Poisoning • Space Heaters"
     HEATER_DIGEST = "1fe962b6f1be7edbdef63531c999f25c1301258f2acdfebb95ba002562c89abb"
+    ALLOW = ("/", "drop section: Related Pages", HEATER_DIGEST)       # page path, rule, digest
 
     def heater(self, allow=()):
         return ht.site("Heater", ["main#content"], drop_sections=["Related Pages"], allow=allow)
@@ -485,8 +498,7 @@ class DroppedTextTests(unittest.TestCase):
         self.assertEqual(hashlib.sha256(self.HEATER_TEXT.encode("utf-8")).hexdigest(), self.HEATER_DIGEST)
         _, notes, _, refusal = ht.check(fixture("dropped-allowed.html"), self.heater())
         self.assertIn("drop section 'Related Pages' (poisoning)", refusal)      # without the allowance: fails
-        rows, notes, differences, refusal = ht.check(fixture("dropped-allowed.html"),
-                                                     self.heater(allow=[self.HEATER_DIGEST]))
+        rows, notes, differences, refusal = ht.check(fixture("dropped-allowed.html"), self.heater(allow=[self.ALLOW]))
         self.assertIsNone(refusal)
         self.assertEqual(differences, [])
         self.assertEqual([r["text"] for r in rows], ["Test fixture text: keep the heater on a hard floor."])
@@ -496,10 +508,16 @@ class DroppedTextTests(unittest.TestCase):
 
     def test_an_allowance_covers_only_its_exact_text(self):
         data = fixture("dropped-allowed.html").replace(b"Space Heaters", b"Space Heater")
-        _, _, _, refusal = ht.check(data, self.heater(allow=[self.HEATER_DIGEST]))
+        _, _, _, refusal = ht.check(data, self.heater(allow=[self.ALLOW]))
         self.assertIn("safety word", refusal)
-        with self.assertRaises(ValueError):
-            ht.site("Bad", ["main"], allow=["not a digest"])
+        for path, rule in (("/other-page", self.ALLOW[1]), ("/", "drop section: Other")):   # page and rule are key
+            with self.subTest(path=path, rule=rule):
+                _, _, _, refusal = ht.check(fixture("dropped-allowed.html"),
+                                            self.heater(allow=[(path, rule, self.HEATER_DIGEST)]))
+                self.assertIn("safety word", refusal)
+        for bad in (["not a digest"], [self.HEATER_DIGEST], [("no-slash", "rule", self.HEATER_DIGEST)]):
+            with self.subTest(bad=bad), self.assertRaises(ValueError):
+                ht.site("Bad", ["main"], allow=bad)
 
     def test_register_run_lists_left_out_text_and_writes_nothing(self):
         with tempfile.TemporaryDirectory() as folder:
@@ -518,7 +536,7 @@ class DroppedTextTests(unittest.TestCase):
         real = ht.stream_blocks
 
         def changed(data, rule, charset=None):
-            return [("dropped", b[1], b[2].replace("tent", "tarp")) if b[0] == "dropped" else b
+            return [("dropped", b[1], b[2].replace("tent", "tarp")) + tuple(b[3:]) if b[0] == "dropped" else b
                     for b in real(data, rule, charset)]
         with mock.patch.object(ht, "stream_blocks", changed):
             _, _, differences, _ = ht.check(fixture("dropped-safety.html"), self.STOVE)
@@ -602,13 +620,13 @@ class TableGridTests(unittest.TestCase):
     def test_spans_agree_in_both_models(self):
         rows = [[("A", 1, 3), ("B", 2, 1)], [("C", 1, 1)], [("D", 1, 1), ("E", 1, 1)], [("F", 3, 1)]]
         expected = [["A", "B", "B"], ["A", "C", ""], ["A", "D", "E"], ["F", "F", "F"]]
-        self.assertEqual(ht.tree_grid(rows), expected)
-        self.assertEqual(ht.stream_grid(rows), expected)
+        self.assertEqual(ht.tree_grid([rows]), expected)          # one row group
+        self.assertEqual(ht.stream_grid([rows]), expected)
 
     def test_rowspan_zero_reaches_the_last_row(self):
         rows = [[("A", 1, 0), ("B", 1, 1)], [("C", 1, 1)], [("D", 1, 1)]]
-        self.assertEqual(ht.tree_grid(rows), [["A", "B"], ["A", "C"], ["A", "D"]])
-        self.assertEqual(ht.stream_grid(rows), ht.tree_grid(rows))
+        self.assertEqual(ht.tree_grid([rows]), [["A", "B"], ["A", "C"], ["A", "D"]])
+        self.assertEqual(ht.stream_grid([rows]), ht.tree_grid([rows]))
 
 
 class ConfigurationTests(unittest.TestCase):
@@ -630,11 +648,16 @@ class ConfigurationTests(unittest.TestCase):
                            ({"style": "color:red; DISPLAY : none"}, "hidden style"),
                            ({"hidden": ""}, "hidden attribute"),
                            ({"class": "collapse"}, None), ({"aria-hidden": "true"}, None),
-                           ({"class": "usa-accordion__content", "hidden": ""}, None),
-                           ({"role": "tabpanel", "hidden": ""}, None),
+                           ({"class": "usa-accordion__content", "hidden": ""}, "hidden attribute"),   # no control
+                           ({"role": "tabpanel", "hidden": ""}, "hidden attribute"),
                            ({"class": "x share"}, "drop selector .share")):
             with self.subTest(attrs=attrs):
                 self.assertEqual(ht.left_out("div", attrs, rule), why)
+        for attrs in ({"class": "usa-accordion__content", "hidden": "", "id": "p1"},
+                      {"role": "tabpanel", "hidden": "", "id": "p1"}):     # a control on the page opens it
+            with self.subTest(attrs=attrs, control=True):
+                self.assertIsNone(ht.left_out("div", attrs, rule, frozenset({"p1"})))
+                self.assertEqual(ht.left_out("div", attrs, rule, frozenset({"p2"})), "hidden attribute")
         self.assertEqual(ht.left_out("nav", {}, rule), "chrome <nav>")
         self.assertEqual(ht.left_out("form", {}, rule), "skipped <form>")
 
@@ -651,6 +674,188 @@ class ConfigurationTests(unittest.TestCase):
                     ht.site_for(url)
         self.assertEqual(ht.site_for("https://www.cdc.gov/heat-health/about/index.html").name, "CDC")
         self.assertEqual(ht.site_for("https://weather.gov/safety/heat").name, "NWS")
+
+
+def page_check(url, markup, **rule_changes):
+    """One review input, as the site's own rule reads it at that URL's path."""
+    rule = ht.site_for(url)
+    if rule_changes:
+        rule = dataclasses.replace(rule, **rule_changes)
+    return ht.check(b'<meta charset="utf-8">' + markup.encode(), rule, path=urlsplit(url).path)
+
+
+def left_out(notes):
+    return [(n["rule"], n["text"], n["safety"]) for n in notes if n["note"] == "left out"]
+
+
+class ReviewRoundTwoTests(unittest.TestCase):
+    """The hostile review's twelve inputs (html-tree-1 review round 2): each passed a wrong page or refused a right
+    one before this round. Every one of them now gets the safe result."""
+
+    CDC, EPA = "https://www.cdc.gov/x.html", "https://www.epa.gov/x"
+
+    def test_01_shared_drop_rule_cannot_reverse_an_instruction(self):
+        rows, notes, _, refusal = page_check(self.CDC, '<div class="syndicate"><h1>Guide</h1><p><span class="noindex">'
+                                                       'Do </span><span class="noindex">not </span>use setting B.</p></div>')
+        self.assertIsNone(rows)
+        self.assertIn("joined left-out text", refusal)              # "Do" + "not" read together
+        self.assertIn("(do not)", refusal)
+        self.assertIn("cut from inside kept text: drop selector .noindex", refusal)   # a mid-sentence deletion
+        self.assertEqual([n.get("inline") for n in notes if n.get("rule") == "drop selector .noindex"], [True, True])
+
+    def test_01_mid_sentence_drop_fails_without_a_safety_word(self):
+        _, _, _, refusal = page_check(self.CDC, '<div class="syndicate"><h1>Guide</h1><p>Use <span class="noindex">'
+                                                'the small</span> setting.</p></div>')
+        self.assertIn("cut from inside kept text: drop selector .noindex", refusal)
+        rows, notes, _, refusal = page_check(self.CDC, '<div class="syndicate"><h1>Guide</h1><p>Use the small setting.'
+                                                       '</p><div class="noindex"><p>Share</p></div></div>')
+        self.assertIsNone(refusal)                                  # a whole block left out is not a cut
+        self.assertNotIn("inline", next(n for n in notes if n.get("rule") == "drop selector .noindex"))
+
+    def test_02_text_beside_the_selected_region_is_listed_and_checked(self):
+        rows, notes, _, refusal = page_check(self.CDC, '<main><div class="syndicate"><h1>Guide</h1><p>Check the label.'
+                                                       '</p></div><div class="usa-alert--warning">Never use setting B.'
+                                                       '</div></main>')
+        self.assertIsNone(rows)
+        self.assertIn("outside content (never)", refusal)
+        self.assertIn(("outside content", "Never use setting B.", ["never"]), left_out(notes))
+
+    def test_03_rowspan_zero_ends_at_its_row_group(self):
+        rows, _, differences, refusal = page_check(
+            self.EPA, '<article class="article"><h1>Guide</h1><table><tbody><tr><th rowspan="0" scope="rowgroup">'
+                      'Group A</th><td>2</td></tr></tbody><tbody><tr><th scope="row">Group B</th><td>8</td></tr>'
+                      '</tbody></table></article>')
+        self.assertEqual((refusal, differences), (None, []))
+        self.assertEqual(rows[0]["cells"], [["Group A", "2"], ["Group B", "8"]])
+
+    def test_04_repeat_exemption_needs_a_displayed_heading_at_the_link_target(self):
+        rows, notes, _, refusal = page_check(
+            self.EPA, '<article class="article"><h1>Guide</h1><ul><li><a href="#criteria">Never enter.</a></li></ul>'
+                      '<h2 id="criteria">Entry criteria</h2><p>Check the barrier.</p><h2>Never enter.</h2></article>')
+        self.assertIsNone(rows)
+        self.assertIn("in-page link list (never)", refusal)
+        self.assertIn("heading without rows (never)", refusal)      # a heading no row shows is left-out text
+        self.assertNotIn("repeats", next(n for n in notes if n.get("rule") == "in-page link list"))
+
+    def test_05_inline_svg_text_is_skipped_media_and_checked(self):
+        rows, notes, _, refusal = page_check(
+            self.EPA, '<article class="article"><h1>Guide</h1><p>Check the label.</p><svg width="300" height="30">'
+                      '<text x="5" y="20">Never use setting B.</text></svg></article>')
+        self.assertIsNone(rows)
+        self.assertIn("skipped <svg> (never)", refusal)
+        self.assertIn({"note": "embedded svg skipped", "path": ["Guide"]}, notes)
+        rows, notes, _, refusal = page_check(self.EPA, '<article class="article"><h1>Guide</h1><p>Check the label. '
+                                                       '<svg><title>Info</title><path d="M0"/></svg></p></article>')
+        self.assertIsNone(refusal)                                  # an icon with no text is not listed
+        self.assertEqual(([r["text"] for r in rows], [n for n in notes if "svg" in json.dumps(n)]),
+                         (["Check the label."], []))
+
+    def test_06_dropped_section_ends_at_its_container(self):
+        rows, notes, differences, refusal = page_check(
+            "https://wwwnc.cdc.gov/travel/x", '<div id="mainclass"><h1>Guide</h1><p>Check the label.</p><section>'
+                                             '<h2>More Information</h2><p>References.</p></section><p>Adults only.</p>'
+                                             '</div>')
+        self.assertEqual((refusal, differences), (None, []))
+        self.assertEqual([(r["path"], r["text"]) for r in rows], [(["Guide"], "Check the label."),
+                                                                  (["Guide"], "Adults only.")])
+        self.assertEqual(next(n["text"] for n in notes if n.get("rule") == "drop section"),
+                         "More Information References.")
+
+    def test_07_safety_words_match_911_written_any_way(self):
+        _, _, _, refusal = page_check(
+            "https://www.weather.gov/x", '<h1 class="location-pagetitle">Guide</h1><div class="cms-content"><p>Check '
+                                         'the label.</p><div class="one-third-last"><p>Call 9-1-1 immediately.</p></div>'
+                                         '</div>')
+        self.assertIn("drop selector .one-third-last (call 9-1-1)", refusal)
+        for text, words in (("Call 9 1 1", ["call 9 1 1"]), ("Dial 9-1-1 now", ["9-1-1"]), ("or 911.", ["911"]),
+                            ("Call 9–1–1", ["call 9–1–1"]), ("Route 9116", [])):
+            with self.subTest(text=text):
+                self.assertEqual(ht.left_note("test", text, [])["safety"], words)
+
+    def test_08_hidden_accordion_copy_needs_a_control_that_opens_it(self):
+        markup = ('<article class="article"><h1>Guide</h1>%s<div class="old-accordion-copy" id="b" hidden><p>Use setting '
+                  'B.</p></div><p>Use setting A.</p></article>')
+        rows, notes, _, refusal = page_check(self.EPA, markup % "")
+        self.assertIsNone(refusal)
+        self.assertEqual([r["text"] for r in rows], ["Use setting A."])
+        self.assertIn(("hidden attribute", "Use setting B.", []), left_out(notes))
+        for control in ('<button aria-controls="b">Setting B</button>', '<a href="#b">Setting B</a>'):
+            with self.subTest(control=control):
+                rows, _, _, refusal = page_check(self.EPA, markup % control)
+                self.assertIsNone(refusal)
+                self.assertIn("Use setting B.", [r["text"] for r in rows])
+
+    def test_09_warning_inside_a_list_is_never_folded_into_list_text(self):
+        for markup in ('<ol><li><p>Check the label.</p><div class="usa-alert--warning">Never use setting B.</div></li>'
+                       '</ol>', '<table><tr><td><div role="alert">Never use setting B.</div></td></tr></table>'):
+            with self.subTest(markup=markup):
+                rows, _, _, refusal = page_check(self.EPA, f'<article class="article"><h1>Guide</h1>{markup}</article>')
+                self.assertIsNone(rows)
+                self.assertIn("warning callout inside a list, table or caption", refusal)
+
+    def test_10_an_allowance_names_its_page_and_rule(self):
+        page = ('<div id="block-uswds-ready-page-title"><h1>Guide</h1></div><div id="block-uswds-ready-ready2017-system-'
+                'main"><p>Check the label.</p>%s</div>')
+        alert = '<aside class="usa-alert--warning" role="alert">Emergency Supply List</aside>'
+        _, _, _, refusal = page_check("https://www.ready.gov/example", page % alert)
+        self.assertIn("chrome <aside> (emergency)", refusal)        # reviewed as a PDF link on /kit, not this
+        link = '<p><a class="fema-link" href="/x.pdf">Emergency Supply List</a></p>'
+        _, notes, _, refusal = page_check("https://www.ready.gov/kit", page % link)
+        self.assertIsNone(refusal)                                  # the reviewed allowance still applies
+        self.assertTrue(next(n for n in notes if n.get("rule") == "drop selector .fema-link")["allowed"])
+        for url, markup in (("https://www.ready.gov/heat", page % link), ("https://www.ready.gov/kit", page % alert)):
+            with self.subTest(url=url, markup=markup):
+                self.assertIn("(emergency)", page_check(url, markup)[3])
+
+    def test_11_the_last_display_declaration_wins(self):
+        rows, _, _, refusal = page_check(self.EPA, '<article class="article"><h1>Guide</h1><p style="display:none; '
+                                                   'display:block">Never use setting B.</p></article>')
+        self.assertIsNone(refusal)
+        self.assertEqual([r["text"] for r in rows], ["Never use setting B."])
+        for style, hidden in (("display:none; display:block", False), ("display:block;display:none", True),
+                              ("display:none !important; display:block", True), ("DISPLAY: None", True),
+                              ("display:none; display:nonsense", True), ("visibility:hidden;visibility:visible", False),
+                              ("color:red", False), ("display:/* x */none", True)):
+            with self.subTest(style=style):
+                self.assertEqual(ht.style_hidden(style), hidden)
+
+    def test_12_qualifier_in_a_shared_drop_fails_the_page(self):
+        rows, _, differences, refusal = page_check(
+            self.EPA, '<article class="article"><h1>Guide</h1><p>Use setting A.</p><div class="box--related-info"><p>For '
+                      'adults only.</p></div></article>')
+        self.assertIsNone(rows)
+        self.assertEqual(differences, [])                           # all three parsers agree: the gate must catch it
+        self.assertIn("drop selector .box--related-info (adults, only)", refusal)
+        for text, words in (("Children under 6", ["children"]), ("if you are pregnant", ["pregnant"]),
+                            ("Infants", ["infants"]), ("65 years old", ["years old"]), ("any age", ["age"]),
+                            ("except", ["except"]), ("unless told", ["unless"]), ("Homepage", []), ("Agency", [])):
+            with self.subTest(text=text):
+                self.assertEqual(ht.left_note("test", text, [])["safety"], words)
+
+
+class ThirdParserTests(unittest.TestCase):
+    """html5lib (the WHATWG parsing algorithm) builds a third tree for the first extraction's walk."""
+
+    def test_report_names_three_parsers(self):
+        self.assertIn("html5lib 1.1", ht.parsers()["third"])
+
+    def test_planted_difference_in_the_third_tree_is_caught(self):
+        real = ht.html5lib_blocks
+
+        def changed(data, rule, charset=None):
+            blocks = real(data, rule, charset)
+            planted_word(blocks)
+            return blocks
+        with mock.patch.object(ht, "html5lib_blocks", changed):
+            _, _, differences, _ = ht.check(fixture("synthetic.html"), SYNTHETIC)
+        self.assertIn(("text", "first, third"), {(d["field"], d["between"]) for d in differences})
+
+    def test_html5lib_tree_matches_on_real_pages(self):
+        for name, url in REAL.items():
+            with self.subTest(page=name):
+                rule = ht.site_for(url)
+                third = ht.assemble(ht.html5lib_blocks(fixture(name), rule), rule)
+                self.assertEqual(ht.compare(ht.assemble(ht.lxml_blocks(fixture(name), rule), rule), third), [])
 
 
 class Register:
