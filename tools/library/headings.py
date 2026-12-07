@@ -36,6 +36,11 @@ class Mark:
     style: tuple[float, bool, bool] | None
     outline: tuple[str, ...] | None = None
     top_aligned: bool = False
+    # A layout-model heading that the PDF outline does not list and that has no publisher number: a heading only
+    # where the outline does not reach (below an outline leaf), never at a depth the outline covers.
+    unlisted: bool = False
+    raw: tuple[str, ...] | None = None      # the outline entry's own path, before cover and alias handling
+    order: float | None = None              # position in the layout model's reading order
 
 
 def compact(text):
@@ -229,8 +234,13 @@ def model_heading(text):
     return not EXCLUDE.match(text) and not re.search(r"[.·]{3,}\s*\d+\s*$", text)
 
 
+SENTENCE_WORDS = 12     # a proposed heading this long that ends in "." is a sentence (a bold callout), not a heading
+
+
 def admissible_heading(text):
-    return model_heading(text) and not text.rstrip().endswith(":")
+    text = text.rstrip()
+    return (model_heading(text) and not text.endswith(":")
+            and not (text.endswith(".") and len(text.split()) > SENTENCE_WORDS))
 
 
 def is_cover_title(text, titles):
@@ -277,13 +287,14 @@ def combine(printed, outlines, model, page, height, *, outline_titles=None,
         if combined:
             aliases[path] = combined.text
 
-    def allowed(mark):
-        if not admissible_heading(mark.text) or is_cover_title(mark.text, publication):
-            return False
+    def admissible(mark):
+        return admissible_heading(mark.text) and not is_cover_title(mark.text, publication)
+
+    def listed(mark):
         return (outline_titles is None or mark.level is not None
                 or any(enough_match(mark.text, title) for title in outline_titles))
 
-    model = [mark for mark in model if allowed(mark)]
+    model = [mark for mark in model if admissible(mark)]
     if model:
         # Cached layout supplies the heading and its box. Printed numbering and
         # font style corroborate it, and numbered headings can fill model gaps.
@@ -293,17 +304,21 @@ def combine(printed, outlines, model, page, height, *, outline_titles=None,
                       if abs(mark.y - item.y) <= 24 and enough_match(mark.text, item.text)]
             if nearby:
                 match = min(nearby, key=lambda mark: abs(mark.y - item.y))
-                marks.append(Mark(page, item.y, item.x, match.text,
-                                  match.level or item.level, match.style, top_aligned=True))
+                mark = Mark(page, item.y, item.x, match.text, match.level or item.level, match.style,
+                            top_aligned=True, order=item.order)
             else:
-                marks.append(item)
+                mark = item
+            # Unlisted and unnumbered: kept, but only used below an outline leaf (see sweep()).
+            mark.unlisted = not listed(mark)
+            marks.append(mark)
         for mark in printed:
-            if mark.level is None or not allowed(mark):
+            if mark.level is None or not admissible(mark):
                 continue
             if not any(abs(mark.y - item.y) <= 24 and enough_match(mark.text, item.text) for item in model):
                 marks.append(mark)
     else:
-        marks = [mark for mark in printed if allowed(mark)]
+        # Bold print alone never proposes an unlisted heading in an outlined document.
+        marks = [mark for mark in printed if admissible(mark) and listed(mark)]
     for raw_path, y in outlines:
         path = outline_path(raw_path, aliases)
         if len(path) > 1 and is_cover_title(path[0], publication):
@@ -316,10 +331,30 @@ def combine(printed, outlines, model, page, height, *, outline_titles=None,
         if near:
             nearest = min(near, key=lambda mark: abs(mark.y - y)) if y is not None else near[0]
             if len(path) == 1 or not BARE.fullmatch(path[-2]) or not key(nearest.text).startswith(key(path[-2])):
-                nearest.outline = path
+                nearest.outline, nearest.raw, nearest.unlisted = path, raw_path, False
         elif y is not None and .06 * height < y < .96 * height:
-            marks.append(Mark(page, y, 0, path[-1], None, None, path, top_aligned=True))
+            marks.append(Mark(page, y, 0, path[-1], None, None, path, top_aligned=True, raw=raw_path))
     return sorted(marks, key=lambda mark: (-mark.y, mark.x))
+
+
+def outline_parents(outline):
+    """Every outline entry that has children: below any other entry, the outline does not reach."""
+    return {path[:i] for entries in outline.values() for path, _ in entries for i in range(1, len(path))}
+
+
+def sweep(stack, mark, state, base_size, styles, *, local_styles=False):
+    """Advance the heading stack by one mark in reading order; False when the mark is not used as a heading.
+    `state` holds the running outline entry ("raw", "floor") and the outline's parents."""
+    if mark.unlisted:
+        current = state.get("raw")
+        if current is None or current in state["parents"]:
+            return False        # the outline lists this depth, and does not list this heading
+        advance(stack, mark, base_size, styles, local_styles=local_styles, floor=state["floor"])
+        return True
+    advance(stack, mark, base_size, styles, local_styles=local_styles)
+    if mark.outline is not None:
+        state["raw"], state["floor"] = mark.raw, len(mark.outline)
+    return True
 
 
 def heading_top(mark):
@@ -332,7 +367,7 @@ def block_heading(marks, box_top, previous):
     return next((path for y, path in reversed(marks) if y >= box_top), previous)
 
 
-def advance(stack, mark, base_size, styles, *, local_styles=False):
+def advance(stack, mark, base_size, styles, *, local_styles=False, floor=None):
     if mark.outline is not None:
         printed = {key(text):text for _,text,_ in stack}
         stack[:] = [(level+1,printed.get(key(text),text),None)
@@ -340,7 +375,11 @@ def advance(stack, mark, base_size, styles, *, local_styles=False):
         stack.append((len(mark.outline),mark.text,mark.style))
         return
     level = mark.level
-    if level is not None:
+    if floor is not None:
+        # Below an outline leaf: a child of the leaf, nested further only by smaller type than a heading above it.
+        level = next((rank + 1 for rank, _, style in reversed(stack)
+                      if rank > floor and style and mark.style and style[0] > mark.style[0] + .25), floor + 1)
+    elif level is not None:
         if level == 3 and not any(rank == 2 and numbering(title, True) == 2
                                   for rank, title, _ in stack):
             level = 2 if any(slot[0] == 1 for slot in stack) else 1
@@ -392,10 +431,12 @@ def assign(reader, sections, docling):
     scales = sorted({style[0] for style in styles if style[1] and style[0]>=body_size},reverse=True)
     stack = []
     carried = []
+    running = {"parents": outline_parents(outline)}
     for number, marks in page_marks.items():
         state = []
         for mark in marks:
-            advance(stack,mark,body_size,scales,local_styles=not outline_titles)
+            if not sweep(stack, mark, running, body_size, scales, local_styles=not outline_titles):
+                continue
             # Printed text visitors report a baseline. The block starts at
             # the glyph top; Docling and outline destinations already use a top.
             state.append((heading_top(mark), list(stack)))

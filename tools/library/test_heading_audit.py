@@ -115,7 +115,40 @@ class PublisherTreeTests(unittest.TestCase):
                  mark(1, 500, 20, "2. Numbered", 1, None)]
         candidates = headings.combine(model, [], model, 1, 800,
                                       outline_titles={"Listed", "1. Run-in:"})
-        self.assertEqual([m.text for m in candidates], ["Listed", "2. Numbered"])
+        self.assertEqual([(m.text, m.unlisted) for m in candidates],
+                         [("Listed", False), ("Bold callout sentence.", True), ("2. Numbered", False)])
+
+    def test_a_long_sentence_is_a_callout_not_a_heading(self):
+        callout = "The goal of an evacuation is to move as few people as needed the shortest distance to safety."
+        self.assertFalse(headings.admissible_heading(callout))
+        for heading in ("THE PROCESS OF CHURNING.", "a. Body core temperature.", "Child Life Jacket Requirements",
+                        "SUCTION, OXYGEN, AIRWAY, PHARMACY, MONITORS/MACHINE, END-TIDAL CARBON DIOXIDE (ETCO2) & "
+                        "OTHER EQUIPMENT"):
+            with self.subTest(heading=heading):
+                self.assertTrue(headings.admissible_heading(heading))
+
+    def test_unlisted_heading_only_below_an_outline_leaf(self):
+        # lib-headings-4-fix item 4: the outline decides only the depths it covers.
+        mark = headings.Mark
+        outline = {1: [(("Equipment",), 700), (("Equipment", "Life Jackets"), 600)], 2: [(("Tips",), 700)]}
+        running = {"parents": headings.outline_parents(outline)}
+        self.assertEqual(running["parents"], {("Equipment",)})
+        stack = []
+
+        def step(text, path=None, unlisted=False):
+            item = mark(1, 0, 0, text, None, None, path, raw=path, unlisted=unlisted)
+            used = headings.sweep(stack, item, running, 12, [])
+            return used, [title for _, title, _ in stack]
+
+        self.assertEqual(step("Front callout", unlisted=True), (False, []))
+        self.assertEqual(step("Equipment", ("Equipment",)), (True, ["Equipment"]))
+        self.assertEqual(step("Bold callout", unlisted=True), (False, ["Equipment"]))
+        self.assertEqual(step("Life Jackets", ("Equipment", "Life Jackets")), (True, ["Equipment", "Life Jackets"]))
+        self.assertEqual(step("Accessibility", unlisted=True), (True, ["Equipment", "Life Jackets", "Accessibility"]))
+        self.assertEqual(step("Child Requirements", unlisted=True),
+                         (True, ["Equipment", "Life Jackets", "Child Requirements"]))
+        self.assertEqual(step("Tips", ("Tips",)), (True, ["Tips"]))
+        self.assertEqual(step("Safe Loading", unlisted=True), (True, ["Tips", "Safe Loading"]))
 
     def test_outline_entry_ending_in_a_colon_is_still_a_heading(self):
         # lib-headings-4-fix item 3: the colon rule is for proposed headings only.
