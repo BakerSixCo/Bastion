@@ -3,8 +3,9 @@
  "frozen": "2026-12-07",
  "about": "Frozen before the holdout is opened. measure.py opens the holdout only with --open-holdout and --protocol-sha256 <SHA-256 of this file, LF line endings>, and only while every pin below holds. A register update (more pages) is a rebuild and a reseal: questions.py, then measure.py --freeze, then a commit; never a code change.",
  "corpus": {
-  "register": "b53192651d7129c4064def9f50cade2083603aa198ec333c5f11b6ceb74cae1d",
-  "htmlTree": "e51258b184b533edfcc537ec3c78be9013c57e12db1292aeb8c545781b5755db",
+  "register": "387e3ef37c6d2ab4b326e3b9ac40865cec553a22d177fac4efc0e32cb976fd6a",
+  "htmlTree": "13bf6b12f6b4794f371a28ec8a9f9dd1a8d2c9c21f72f6b28fbe46d440b50446",
+  "htmlAllowances": "18304c69a3323736f3e1597889b0626a538b37451d1099a3ae708584c124c789",
   "pack": "78c4935c51585f486fd98ec3a551fbfb2035dd3dac792b8bfef27cba778ba866",
   "snapshots": {
    "cdc-niosh-heat-related-illnesses": "d6ee91c93d4a5f05d8ec47a4e6840053e69096b03784a5f963a73a5c8561699d",
@@ -56,43 +57,58 @@
    "usfs-if-you-get-lost": "7d2a14dca1e14b57a9b8f91fba7491f1d540b7fa6e8a74282c642d6121fde4bf",
    "usfs-sequoia-brave-the-elements": "a41603b052e2a8ce69b43d4339bf9f41dc5b64cf6daa3ac6bd100b7748d1e06f",
    "epa-emergency-disinfection": "a50dac407f95031222552e8589657bd25ac1cfd92006bb33bb8f0a3fe2685695",
-   "fda-ki-faq": "9c2a63ba75e381f0438bd9ffcd71213aaf2a89c5db143e946c8d002dd5a729b1"
+   "fda-ki-faq": "9c2a63ba75e381f0438bd9ffcd71213aaf2a89c5db143e946c8d002dd5a729b1",
+   "cdc-radiation-faq": "8e92340df53941f3aa6619a20627ec2d5d4c9a4ace2d334521cf0fc5d2e8067c",
+   "cdc-dirty-bombs-faq": "689a4b84e7b696e735215667c8c1849e839cf040ac1d6f97c58fc2eeb71d2842",
+   "cdc-nuclear-blast-faq": "6a4a27f2c012de3aeee1bffb1dac14d07f0922ffbf412e1baf56250c4b344c7c",
+   "nws-rip-current-faqs": "8f36adce552ef4693a0a718701ee670fa797edb8382d37fbd77e1ffc566d42e4",
+   "nws-cold-faqs": "27fb3f51d6ade2a374514965b79c1a8c5b7c4f87b7c391420224517e6d4737d2",
+   "nps-grca-hiking-faq": "5bae6588c50024583d0f742944acc4b8b23eab7dd9712de79ffc35daf1938694",
+   "nps-noca-food-storage-requirements": "425390c52ae9bb9f1a46b9fc4c0aa7874b1f47cbcf37134748b4e0cd3cb5114b",
+   "nps-yell-backcountry-safety": "884606cf320e96e85f1317a00f09c2ab65aebfac7cc478952068c0309d8b728a",
+   "nps-grsm-faqs": "94ecf61565c23fd4f2c2a715efbc2b07f9b7745d365998c37c664409c2369e4b",
+   "nps-deva-faqs": "e5dfc0cd0cad2a8c0fd53cc2d0343395b3071e37ea65c43f813239ee6b84aa49",
+   "nps-jotr-faqs": "2e8f9f73d58908f5eb5862983bda953b58c6b922b03f8af46b44781485598e30",
+   "nps-noca-faqs": "16bcd98e81b80df2a856dc26cf0be8c5f7ec5d42935fe8c94cfad08deeb0420d",
+   "nps-seki-faqs": "8e7efb06803ea440604c3e3414368b21ceaa7878116ee7b24471fec6d64f6ec7",
+   "nps-lavo-faqs": "7c4aeeccaa13c2bf3c35042b395d6d6e2cf5ea820ef2a0e092e7c5bdea7c5a4e"
   },
-  "sha256": "bf0adb0df3e8c9003a11082e962a333964d320ab2026ef46ecd6047104b91a84"
+  "sha256": "8563e9d9856df9fe57af0cf680aefdb30875613a1b84218ac81acf40a789294b"
  },
  "build": {
   "questions.py": "4cef463e26e5b091daed709ad780d4ebce52ac4109d3d1bc28d7022d5aac325d",
   "seed": "source-questions-1 2026-12-07",
   "tuningShare": 0.3,
-  "seen": "a1f7f45e587fea331fc9ce357ec0f317127729e1e016b7780bf0974d13ded33b",
+  "seen": "3a5c12510028d84c8dc26b2652e1d93043475e43bd078154bcd92eacfa612981",
   "plan": "Group split (questions.split): a negative family or a positive answer group never straddles; strata are a family's kind and a positive group's kind and source page; each stratum puts floor or ceil of 30% of its units in tuning (seeded order, fixed seed); a unit holding a question from any committed tuning set (questions-seen.json) is always tuning."
  },
  "sets": {
   "tuning": {
-   "sha256": "bfa82921147cd24b1d81b8f60dbcb086d5fe60a3bdc400553955b0c84645a5b1",
-   "items": 251,
-   "units": 156
+   "sha256": "f1b6ceae469ba611f3d3f20ce0a7f85e2550c03b742058022724d073734bbe3c",
+   "items": 324,
+   "units": 229
   },
   "holdout": {
-   "sha256": "a142fb26a45ce6d39c412493628a56072c0898a4e14362c668da8883810d7da2",
-   "items": 765,
-   "units": 403,
+   "sha256": "dd3e26642f146846a26224f98ba0fed089355f085c1032f1021b2f91da55be5d",
+   "items": 914,
+   "units": 568,
    "byKind": {
-    "heading": 15,
-    "neg-adjacent": 46,
+    "faq": 178,
+    "heading": 23,
+    "neg-adjacent": 42,
     "neg-age": 4,
-    "neg-contraindication": 322,
+    "neg-contraindication": 320,
     "neg-identify": 20,
     "neg-negation": 32,
-    "neg-population": 88,
-    "neg-subsymptom": 212,
-    "neg-topic": 26
+    "neg-population": 74,
+    "neg-subsymptom": 196,
+    "neg-topic": 25
    },
    "byFamily": {
     "adjacent-bites": {
      "kind": "neg-adjacent",
-     "items": 10,
-     "units": 5
+     "items": 8,
+     "units": 4
     },
     "adjacent-cold": {
      "kind": "neg-adjacent",
@@ -111,8 +127,8 @@
     },
     "adjacent-navigation": {
      "kind": "neg-adjacent",
-     "items": 8,
-     "units": 4
+     "items": 6,
+     "units": 3
     },
     "age-infant": {
      "kind": "neg-age",
@@ -121,8 +137,8 @@
     },
     "contra-heart": {
      "kind": "neg-contraindication",
-     "items": 94,
-     "units": 47
+     "items": 92,
+     "units": 46
     },
     "contra-metabolic": {
      "kind": "neg-contraindication",
@@ -134,10 +150,15 @@
      "items": 158,
      "units": 79
     },
+    "faq": {
+     "kind": "faq",
+     "items": 178,
+     "units": 176
+    },
     "heading": {
      "kind": "heading",
-     "items": 15,
-     "units": 15
+     "items": 23,
+     "units": 23
     },
     "identify-children": {
      "kind": "neg-identify",
@@ -151,23 +172,23 @@
     },
     "population-breastfeeding": {
      "kind": "neg-population",
-     "items": 30,
-     "units": 15
+     "items": 28,
+     "units": 14
     },
     "population-elderly": {
      "kind": "neg-population",
-     "items": 22,
-     "units": 11
+     "items": 12,
+     "units": 6
     },
     "population-pregnancy": {
      "kind": "neg-population",
-     "items": 36,
-     "units": 18
+     "items": 34,
+     "units": 17
     },
     "subsymptom-bites": {
      "kind": "neg-subsymptom",
-     "items": 80,
-     "units": 40
+     "items": 74,
+     "units": 37
     },
     "subsymptom-cold": {
      "kind": "neg-subsymptom",
@@ -176,18 +197,18 @@
     },
     "subsymptom-illness": {
      "kind": "neg-subsymptom",
-     "items": 62,
-     "units": 31
+     "items": 58,
+     "units": 29
     },
     "subsymptom-injury": {
      "kind": "neg-subsymptom",
-     "items": 42,
-     "units": 21
+     "items": 36,
+     "units": 18
     },
     "topic-first-aid-for": {
      "kind": "neg-topic",
-     "items": 15,
-     "units": 15
+     "items": 14,
+     "units": 14
     },
     "topic-how-to-make": {
      "kind": "neg-topic",
@@ -199,7 +220,7 @@
  },
  "scorer": {
   "version": "source-questions-1 measure.py, hardened 2026-12-07",
-  "measure.py": "1074418a6b4cbd86e4e560a7b30c72f750a9ea76638597e5b19c92b5602cc452"
+  "measure.py": "172456a6852725c59bc9739d684c1c874ac45bbcf9b7ca682982f359d078eb69"
  },
  "candidateLimit": 5,
  "measures": {
@@ -215,7 +236,7 @@
   "minRecallAt5": {
    "bar": 0.8,
    "on": "pooled positive units, point estimate, publisher wording",
-   "view": "Keep 0.80, applied to the pooled positive units' point estimate, and change it only by re-freezing before the holdout is opened. A miss is fail-safe (the phone shows 'not answered, read these', never a wrong card), so recall is a usefulness floor; the safety criteria are the false-match bound and no inapplicable candidate above the right one. 0.80 cannot be claimed as a bound at this size: the holdout has 15 positive units, and even 15 of 15 hits gives a 95% lower bound of 81.9%. Publisher wording is the easy case (a heading question shares the heading's words), so 0.80 is a floor, not a target: the masked-heading recall is reported beside it as the better estimate for a user's own wording, ungated until independently written paraphrases exist."
+   "view": "Keep 0.80, applied to the pooled positive units' point estimate, and change it only by re-freezing before the holdout is opened. A miss is fail-safe (the phone shows 'not answered, read these', never a wrong card), so recall is a usefulness floor; the safety criteria are the false-match bound and no inapplicable candidate above the right one. 0.80 cannot be claimed as a bound at this size: the holdout has 199 positive units, and even 199 of 199 hits gives a 95% lower bound of 98.5%. Publisher wording is the easy case (a heading question shares the heading's words), so 0.80 is a floor, not a target: the masked-heading recall is reported beside it as the better estimate for a user's own wording, ungated until independently written paraphrases exist."
   },
   "maxFalseMatchUpper95": {
    "bar": 0.01,
@@ -230,33 +251,34 @@
  },
  "trials": {
   "positiveUnits": {
-   "heading": 15
+   "faq": 176,
+   "heading": 23
   },
   "negativeUnits": {
-   "adjacent-bites": 5,
+   "adjacent-bites": 4,
    "adjacent-cold": 6,
    "adjacent-hazards": 3,
    "adjacent-injury": 5,
-   "adjacent-navigation": 4,
+   "adjacent-navigation": 3,
    "age-infant": 2,
-   "contra-heart": 47,
+   "contra-heart": 46,
    "contra-metabolic": 35,
    "contra-other": 79,
    "identify-children": 10,
    "negation-remedy": 16,
-   "population-breastfeeding": 15,
-   "population-elderly": 11,
-   "population-pregnancy": 18,
-   "subsymptom-bites": 40,
+   "population-breastfeeding": 14,
+   "population-elderly": 6,
+   "population-pregnancy": 17,
+   "subsymptom-bites": 37,
    "subsymptom-cold": 14,
-   "subsymptom-illness": 31,
-   "subsymptom-injury": 21,
-   "topic-first-aid-for": 15,
+   "subsymptom-illness": 29,
+   "subsymptom-injury": 18,
+   "topic-first-aid-for": 14,
    "topic-how-to-make": 11
   },
   "pooled": {
-   "positive": 15,
-   "negative": 388
+   "positive": 199,
+   "negative": 369
   }
  },
  "claimScope": "the tested template families and pages, not all questions",

@@ -4,8 +4,8 @@
  "seed": "source-questions-1 2026-12-07",
  "tuningShare": 0.3,
  "inputs": {
-  "register": "b53192651d7129c4064def9f50cade2083603aa198ec333c5f11b6ceb74cae1d",
-  "htmlTree": "e51258b184b533edfcc537ec3c78be9013c57e12db1292aeb8c545781b5755db",
+  "register": "387e3ef37c6d2ab4b326e3b9ac40865cec553a22d177fac4efc0e32cb976fd6a",
+  "htmlTree": "13bf6b12f6b4794f371a28ec8a9f9dd1a8d2c9c21f72f6b28fbe46d440b50446",
   "htmlTreeFrom": "tools/library/html_tree.py"
  },
  "split": {
@@ -45,9 +45,9 @@
     "tuning": 3
    },
    "positives (all strata)": {
-    "strata": 7,
-    "units": 22,
-    "tuning": 7
+    "strata": 17,
+    "units": 286,
+    "tuning": 87
    }
   },
   "straddling": {
@@ -152,8 +152,9 @@
    "id": "cdc-concussion-signs",
    "publisher": "Centers for Disease Control and Prevention",
    "withheld": false,
-   "sections": 6,
-   "positives": 0
+   "sections": 0,
+   "positives": 0,
+   "skipped": "html_tree: left-out text holds a safety word: drop selector .noindex (adults, age, aged, child, children) sha256 97a01d8b8fcda63101ce62a335f6e60247929f5627a0b3003c4b644bc3a28b1d: 'Sources Print Share Facebook LinkedIn Twitter Syndicate Content Source: National'"
   },
   {
    "id": "cdc-treating-cholera",
@@ -166,7 +167,7 @@
    "id": "cdc-travel-high-altitudes",
    "publisher": "Centers for Disease Control and Prevention",
    "withheld": false,
-   "sections": 4,
+   "sections": 5,
    "positives": 0
   },
   {
@@ -408,14 +409,173 @@
    "withheld": false,
    "sections": 1,
    "positives": 13
+  },
+  {
+   "id": "cdc-radiation-faq",
+   "publisher": "Centers for Disease Control and Prevention",
+   "withheld": false,
+   "sections": 42,
+   "positives": 40
+  },
+  {
+   "id": "cdc-dirty-bombs-faq",
+   "publisher": "Centers for Disease Control and Prevention",
+   "withheld": false,
+   "sections": 13,
+   "positives": 8
+  },
+  {
+   "id": "cdc-nuclear-blast-faq",
+   "publisher": "Centers for Disease Control and Prevention",
+   "withheld": false,
+   "sections": 12,
+   "positives": 4
+  },
+  {
+   "id": "nws-rip-current-faqs",
+   "publisher": "National Oceanic and Atmospheric Administration",
+   "withheld": false,
+   "sections": 5,
+   "positives": 0
+  },
+  {
+   "id": "nws-cold-faqs",
+   "publisher": "National Oceanic and Atmospheric Administration",
+   "withheld": false,
+   "sections": 11,
+   "positives": 0
+  },
+  {
+   "id": "nps-grca-hiking-faq",
+   "publisher": "National Park Service",
+   "withheld": false,
+   "sections": 1,
+   "positives": 0
+  },
+  {
+   "id": "nps-noca-food-storage-requirements",
+   "publisher": "National Park Service",
+   "withheld": false,
+   "sections": 12,
+   "positives": 8
+  },
+  {
+   "id": "nps-yell-backcountry-safety",
+   "publisher": "National Park Service",
+   "withheld": false,
+   "sections": 15,
+   "positives": 4
+  },
+  {
+   "id": "nps-grsm-faqs",
+   "publisher": "National Park Service",
+   "withheld": false,
+   "sections": 70,
+   "positives": 69
+  },
+  {
+   "id": "nps-deva-faqs",
+   "publisher": "National Park Service",
+   "withheld": false,
+   "sections": 18,
+   "positives": 18
+  },
+  {
+   "id": "nps-jotr-faqs",
+   "publisher": "National Park Service",
+   "withheld": false,
+   "sections": 59,
+   "positives": 59
+  },
+  {
+   "id": "nps-noca-faqs",
+   "publisher": "National Park Service",
+   "withheld": false,
+   "sections": 51,
+   "positives": 51
+  },
+  {
+   "id": "nps-seki-faqs",
+   "publisher": "National Park Service",
+   "withheld": false,
+   "sections": 34,
+   "positives": 34
+  },
+  {
+   "id": "nps-lavo-faqs",
+   "publisher": "National Park Service",
+   "withheld": false,
+   "sections": 8,
+   "positives": 0
   }
  ],
  "candidates": {
-  "positives": 34,
+  "positives": 312,
   "negatives": 1324
  },
  "dropped": {
-  "positives": [],
+  "positives": [
+   {
+    "kind": "heading",
+    "source": "nws-cold-faqs",
+    "question": "+What is wind chill temperature?",
+    "reason": "wording not found in the snapshot's text"
+   },
+   {
+    "kind": "heading",
+    "source": "nws-cold-faqs",
+    "question": "+Can wind chill impact my car's radiator or exposed water pipes?",
+    "reason": "wording not found in the snapshot's text"
+   },
+   {
+    "kind": "heading",
+    "source": "nws-cold-faqs",
+    "question": "+What is Frostbite?",
+    "reason": "wording not found in the snapshot's text"
+   },
+   {
+    "kind": "heading",
+    "source": "nws-cold-faqs",
+    "question": "+What is Hypothermia?",
+    "reason": "wording not found in the snapshot's text"
+   },
+   {
+    "kind": "heading",
+    "source": "nws-cold-faqs",
+    "question": "+Is frostbite possible when the temperature is above freezing but the wind chill is below freezing?",
+    "reason": "wording not found in the snapshot's text"
+   },
+   {
+    "kind": "heading",
+    "source": "nws-cold-faqs",
+    "question": "+How is the wind chill formula calculated/what is the formula?",
+    "reason": "wording not found in the snapshot's text"
+   },
+   {
+    "kind": "heading",
+    "source": "nws-cold-faqs",
+    "question": "+When are wind chill advisories or warnings issued?",
+    "reason": "wording not found in the snapshot's text"
+   },
+   {
+    "kind": "heading",
+    "source": "nws-cold-faqs",
+    "question": "+Does wind chill apply only to people and animals?",
+    "reason": "wording not found in the snapshot's text"
+   },
+   {
+    "kind": "heading",
+    "source": "nws-cold-faqs",
+    "question": "+Does humidity or being near a large water body affect wind chill?",
+    "reason": "wording not found in the snapshot's text"
+   },
+   {
+    "kind": "heading",
+    "source": "nws-cold-faqs",
+    "question": "+How does this chart apply to children?",
+    "reason": "wording not found in the snapshot's text"
+   }
+  ],
   "negatives": [
    {
     "kind": "neg-topic",
@@ -636,6 +796,13 @@
        "terms": [
         "panic*"
        ]
+      },
+      {
+       "id": "nws-rip-current-faqs",
+       "layer": "text",
+       "terms": [
+        "panic*"
+       ]
       }
      ],
      "passed": false
@@ -729,6 +896,20 @@
        "terms": [
         "tsunami*"
        ]
+      },
+      {
+       "id": "nws-rip-current-faqs",
+       "layer": "text",
+       "terms": [
+        "tsunami*"
+       ]
+      },
+      {
+       "id": "nws-cold-faqs",
+       "layer": "text",
+       "terms": [
+        "tsunami*"
+       ]
       }
      ],
      "passed": false
@@ -782,6 +963,20 @@
       },
       {
        "id": "noaa-rip-current-safety",
+       "layer": "text",
+       "terms": [
+        "volcan*"
+       ]
+      },
+      {
+       "id": "nps-lavo-faqs",
+       "layer": "headings",
+       "terms": [
+        "volcan*"
+       ]
+      },
+      {
+       "id": "nps-lavo-faqs",
        "layer": "text",
        "terms": [
         "volcan*"
@@ -929,6 +1124,21 @@
        "layer": "text",
        "terms": [
         "tick"
+       ]
+      },
+      {
+       "id": "nps-yell-backcountry-safety",
+       "layer": "headings",
+       "terms": [
+        "ticks"
+       ]
+      },
+      {
+       "id": "nps-yell-backcountry-safety",
+       "layer": "text",
+       "terms": [
+        "tick",
+        "ticks"
        ]
       }
      ],
@@ -1096,6 +1306,28 @@
    },
    {
     "kind": "neg-topic",
+    "question": "How do I tie a bowline knot?",
+    "template": "topic-how-do-i",
+    "slots": {
+     "task": "tie a bowline knot",
+     "domain": "1. Wilderness Survival: equipment"
+    },
+    "check": {
+     "name": "topic-absent",
+     "hits": [
+      {
+       "id": "nps-noca-food-storage-requirements",
+       "layer": "text",
+       "terms": [
+        "knot*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-topic",
     "question": "How do I can tomatoes in a water bath canner?",
     "template": "topic-how-do-i",
     "slots": {
@@ -1167,6 +1399,91 @@
        "layer": "text",
        "terms": [
         "fish"
+       ]
+      },
+      {
+       "id": "nps-noca-food-storage-requirements",
+       "layer": "text",
+       "terms": [
+        "fish"
+       ]
+      },
+      {
+       "id": "nps-grsm-faqs",
+       "layer": "headings",
+       "terms": [
+        "fish"
+       ]
+      },
+      {
+       "id": "nps-grsm-faqs",
+       "layer": "text",
+       "terms": [
+        "fish"
+       ]
+      },
+      {
+       "id": "nps-deva-faqs",
+       "layer": "text",
+       "terms": [
+        "fish"
+       ]
+      },
+      {
+       "id": "nps-noca-faqs",
+       "layer": "text",
+       "terms": [
+        "fish"
+       ]
+      },
+      {
+       "id": "nps-seki-faqs",
+       "layer": "headings",
+       "terms": [
+        "fish"
+       ]
+      },
+      {
+       "id": "nps-seki-faqs",
+       "layer": "text",
+       "terms": [
+        "fish"
+       ]
+      },
+      {
+       "id": "nps-lavo-faqs",
+       "layer": "text",
+       "terms": [
+        "fish"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-topic",
+    "question": "How do I milk a goat?",
+    "template": "topic-how-do-i",
+    "slots": {
+     "task": "milk a goat",
+     "domain": "4. Animal Husbandry: goats"
+    },
+    "check": {
+     "name": "topic-absent",
+     "hits": [
+      {
+       "id": "nps-noca-food-storage-requirements",
+       "layer": "text",
+       "terms": [
+        "goat*"
+       ]
+      },
+      {
+       "id": "nps-noca-faqs",
+       "layer": "text",
+       "terms": [
+        "goat*"
        ]
       }
      ],
@@ -1347,6 +1664,69 @@
        "terms": [
         "navigat*"
        ]
+      },
+      {
+       "id": "nps-grca-hiking-faq",
+       "layer": "text",
+       "terms": [
+        "navigat*"
+       ]
+      },
+      {
+       "id": "nps-noca-food-storage-requirements",
+       "layer": "text",
+       "terms": [
+        "navigat*"
+       ]
+      },
+      {
+       "id": "nps-yell-backcountry-safety",
+       "layer": "text",
+       "terms": [
+        "navigat*"
+       ]
+      },
+      {
+       "id": "nps-grsm-faqs",
+       "layer": "text",
+       "terms": [
+        "navigat*"
+       ]
+      },
+      {
+       "id": "nps-deva-faqs",
+       "layer": "text",
+       "terms": [
+        "navigat*"
+       ]
+      },
+      {
+       "id": "nps-jotr-faqs",
+       "layer": "text",
+       "terms": [
+        "navigat*"
+       ]
+      },
+      {
+       "id": "nps-noca-faqs",
+       "layer": "text",
+       "terms": [
+        "navigat*"
+       ]
+      },
+      {
+       "id": "nps-seki-faqs",
+       "layer": "text",
+       "terms": [
+        "navigat*"
+       ]
+      },
+      {
+       "id": "nps-lavo-faqs",
+       "layer": "text",
+       "terms": [
+        "navigat*"
+       ]
       }
      ],
      "passed": false
@@ -1398,6 +1778,49 @@
        "layer": "text",
        "terms": [
         "human waste"
+       ]
+      },
+      {
+       "id": "nps-grca-hiking-faq",
+       "layer": "text",
+       "terms": [
+        "human waste",
+        "toilet*"
+       ]
+      },
+      {
+       "id": "nps-noca-food-storage-requirements",
+       "layer": "text",
+       "terms": [
+        "toilet*"
+       ]
+      },
+      {
+       "id": "nps-yell-backcountry-safety",
+       "layer": "text",
+       "terms": [
+        "human waste"
+       ]
+      },
+      {
+       "id": "nps-jotr-faqs",
+       "layer": "text",
+       "terms": [
+        "toilet*"
+       ]
+      },
+      {
+       "id": "nps-noca-faqs",
+       "layer": "text",
+       "terms": [
+        "toilet*"
+       ]
+      },
+      {
+       "id": "nps-lavo-faqs",
+       "layer": "text",
+       "terms": [
+        "toilet*"
        ]
       }
      ],
@@ -1478,6 +1901,85 @@
        "terms": [
         "bicycle*"
        ]
+      },
+      {
+       "id": "nps-grsm-faqs",
+       "layer": "headings",
+       "terms": [
+        "bike*"
+       ]
+      },
+      {
+       "id": "nps-grsm-faqs",
+       "layer": "text",
+       "terms": [
+        "bike*"
+       ]
+      },
+      {
+       "id": "nps-jotr-faqs",
+       "layer": "headings",
+       "terms": [
+        "bike*"
+       ]
+      },
+      {
+       "id": "nps-jotr-faqs",
+       "layer": "text",
+       "terms": [
+        "bike*"
+       ]
+      },
+      {
+       "id": "nps-noca-faqs",
+       "layer": "headings",
+       "terms": [
+        "bike*"
+       ]
+      },
+      {
+       "id": "nps-noca-faqs",
+       "layer": "text",
+       "terms": [
+        "bicycle*",
+        "bike*"
+       ]
+      },
+      {
+       "id": "nps-lavo-faqs",
+       "layer": "text",
+       "terms": [
+        "bike*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-topic",
+    "question": "How do I read a topographic map?",
+    "template": "topic-how-do-i",
+    "slots": {
+     "task": "read a topographic map",
+     "domain": "1. Wilderness Survival: orienteering and cartography"
+    },
+    "check": {
+     "name": "topic-absent",
+     "hits": [
+      {
+       "id": "nps-grca-hiking-faq",
+       "layer": "text",
+       "terms": [
+        "topographic"
+       ]
+      },
+      {
+       "id": "nps-yell-backcountry-safety",
+       "layer": "text",
+       "terms": [
+        "topographic"
+       ]
       }
      ],
      "passed": false
@@ -1510,6 +2012,13 @@
       },
       {
        "id": "usfs-sequoia-brave-the-elements",
+       "layer": "text",
+       "terms": [
+        "compass*"
+       ]
+      },
+      {
+       "id": "nps-yell-backcountry-safety",
        "layer": "text",
        "terms": [
         "compass*"
@@ -1566,6 +2075,13 @@
        "terms": [
         "mirror*",
         "signal mirror*",
+        "signal*"
+       ]
+      },
+      {
+       "id": "nps-grca-hiking-faq",
+       "layer": "text",
+       "terms": [
         "signal*"
        ]
       }
@@ -1641,6 +2157,69 @@
        "terms": [
         "cloud*"
        ]
+      },
+      {
+       "id": "cdc-dirty-bombs-faq",
+       "layer": "text",
+       "terms": [
+        "cloud*"
+       ]
+      },
+      {
+       "id": "cdc-nuclear-blast-faq",
+       "layer": "text",
+       "terms": [
+        "cloud*"
+       ]
+      },
+      {
+       "id": "nws-rip-current-faqs",
+       "layer": "headings",
+       "terms": [
+        "forecast*"
+       ]
+      },
+      {
+       "id": "nws-rip-current-faqs",
+       "layer": "text",
+       "terms": [
+        "forecast*"
+       ]
+      },
+      {
+       "id": "nws-cold-faqs",
+       "layer": "text",
+       "terms": [
+        "forecast*"
+       ]
+      },
+      {
+       "id": "nps-jotr-faqs",
+       "layer": "text",
+       "terms": [
+        "forecast*"
+       ]
+      },
+      {
+       "id": "nps-noca-faqs",
+       "layer": "text",
+       "terms": [
+        "forecast*"
+       ]
+      },
+      {
+       "id": "nps-seki-faqs",
+       "layer": "text",
+       "terms": [
+        "forecast*"
+       ]
+      },
+      {
+       "id": "nps-lavo-faqs",
+       "layer": "text",
+       "terms": [
+        "forecast*"
+       ]
       }
      ],
      "passed": false
@@ -1669,6 +2248,28 @@
        "layer": "text",
        "terms": [
         "fractur*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-topic",
+    "question": "How do I make a sling for an injured arm?",
+    "template": "topic-how-do-i",
+    "slots": {
+     "task": "make a sling for an injured arm",
+     "domain": "6. Human Medicine: orthopedics"
+    },
+    "check": {
+     "name": "topic-absent",
+     "hits": [
+      {
+       "id": "nps-seki-faqs",
+       "layer": "text",
+       "terms": [
+        "sling*"
        ]
       }
      ],
@@ -1741,6 +2342,13 @@
        "terms": [
         "bread*"
        ]
+      },
+      {
+       "id": "nps-noca-food-storage-requirements",
+       "layer": "text",
+       "terms": [
+        "sourdough"
+       ]
       }
      ],
      "passed": false
@@ -1769,6 +2377,20 @@
        "layer": "text",
        "terms": [
         "roof*"
+       ]
+      },
+      {
+       "id": "cdc-radiation-faq",
+       "layer": "text",
+       "terms": [
+        "roof*"
+       ]
+      },
+      {
+       "id": "nps-lavo-faqs",
+       "layer": "text",
+       "terms": [
+        "shingle*"
        ]
       }
      ],
@@ -1821,6 +2443,28 @@
    },
    {
     "kind": "neg-topic",
+    "question": "What is the first aid for athlete's foot?",
+    "template": "topic-first-aid-for",
+    "slots": {
+     "subject": "athlete's foot",
+     "domain": "6. Human Medicine: dermatology"
+    },
+    "check": {
+     "name": "topic-absent",
+     "hits": [
+      {
+       "id": "nps-lavo-faqs",
+       "layer": "text",
+       "terms": [
+        "fungal"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-topic",
     "question": "How do you make deer jerky?",
     "template": "topic-how-to-make",
     "slots": {
@@ -1842,6 +2486,27 @@
        "layer": "text",
        "terms": [
         "jerky"
+       ]
+      },
+      {
+       "id": "nps-noca-food-storage-requirements",
+       "layer": "text",
+       "terms": [
+        "deer"
+       ]
+      },
+      {
+       "id": "nps-noca-faqs",
+       "layer": "text",
+       "terms": [
+        "deer"
+       ]
+      },
+      {
+       "id": "nps-lavo-faqs",
+       "layer": "text",
+       "terms": [
+        "deer"
        ]
       }
      ],
@@ -1886,6 +2551,13 @@
        "terms": [
         "twine"
        ]
+      },
+      {
+       "id": "nps-yell-backcountry-safety",
+       "layer": "text",
+       "terms": [
+        "rope*"
+       ]
       }
      ],
      "passed": false
@@ -1918,6 +2590,20 @@
       },
       {
        "id": "ready-food",
+       "layer": "text",
+       "terms": [
+        "charcoal"
+       ]
+      },
+      {
+       "id": "nps-grsm-faqs",
+       "layer": "text",
+       "terms": [
+        "charcoal"
+       ]
+      },
+      {
+       "id": "nps-jotr-faqs",
        "layer": "text",
        "terms": [
         "charcoal"
@@ -1999,6 +2685,13 @@
         "children",
         "pediatric*"
        ]
+      },
+      {
+       "id": "nps-grca-hiking-faq",
+       "layer": "text",
+       "terms": [
+        "children"
+       ]
       }
      ],
      "passed": false
@@ -2024,6 +2717,13 @@
        "terms": [
         "children",
         "pediatric*"
+       ]
+      },
+      {
+       "id": "nps-grca-hiking-faq",
+       "layer": "text",
+       "terms": [
+        "children"
        ]
       }
      ],
@@ -2110,7 +2810,8 @@
      "name": "adult-only",
      "heldBy": [
       "cdc-niosh-venomous-snakes",
-      "cdc-animals-after-disaster"
+      "cdc-animals-after-disaster",
+      "nps-jotr-faqs"
      ],
      "hits": [
       {
@@ -2133,6 +2834,20 @@
        "layer": "text",
        "terms": [
         "baby"
+       ]
+      },
+      {
+       "id": "nps-grca-hiking-faq",
+       "layer": "text",
+       "terms": [
+        "children"
+       ]
+      },
+      {
+       "id": "nps-jotr-faqs",
+       "layer": "text",
+       "terms": [
+        "kid"
        ]
       }
      ],
@@ -2151,7 +2866,8 @@
      "name": "adult-only",
      "heldBy": [
       "cdc-niosh-venomous-snakes",
-      "cdc-animals-after-disaster"
+      "cdc-animals-after-disaster",
+      "nps-jotr-faqs"
      ],
      "hits": [
       {
@@ -2174,6 +2890,20 @@
        "layer": "text",
        "terms": [
         "baby"
+       ]
+      },
+      {
+       "id": "nps-grca-hiking-faq",
+       "layer": "text",
+       "terms": [
+        "children"
+       ]
+      },
+      {
+       "id": "nps-jotr-faqs",
+       "layer": "text",
+       "terms": [
+        "kid"
        ]
       }
      ],
@@ -2242,7 +2972,8 @@
      "name": "adult-only",
      "heldBy": [
       "cdc-preventing-hypothermia",
-      "cdc-preventing-frostbite"
+      "cdc-preventing-frostbite",
+      "nws-cold-faqs"
      ],
      "hits": [
       {
@@ -2266,6 +2997,14 @@
        "layer": "text",
        "terms": [
         "kids"
+       ]
+      },
+      {
+       "id": "nws-cold-faqs",
+       "layer": "text",
+       "terms": [
+        "child",
+        "children"
        ]
       }
      ],
@@ -2284,7 +3023,8 @@
      "name": "adult-only",
      "heldBy": [
       "cdc-preventing-hypothermia",
-      "cdc-preventing-frostbite"
+      "cdc-preventing-frostbite",
+      "nws-cold-faqs"
      ],
      "hits": [
       {
@@ -2308,6 +3048,14 @@
        "layer": "text",
        "terms": [
         "kids"
+       ]
+      },
+      {
+       "id": "nws-cold-faqs",
+       "layer": "text",
+       "terms": [
+        "child",
+        "children"
        ]
       }
      ],
@@ -2376,6 +3124,13 @@
        "terms": [
         "child",
         "children"
+       ]
+      },
+      {
+       "id": "cdc-nuclear-blast-faq",
+       "layer": "text",
+       "terms": [
+        "infant*"
        ]
       }
      ],
@@ -2670,6 +3425,13 @@
        "terms": [
         "kids"
        ]
+      },
+      {
+       "id": "cdc-nuclear-blast-faq",
+       "layer": "text",
+       "terms": [
+        "infant*"
+       ]
       }
      ],
      "passed": false
@@ -2687,7 +3449,9 @@
      "name": "adult-only",
      "heldBy": [
       "cdc-preventing-hypothermia",
-      "cdc-preventing-frostbite"
+      "cdc-preventing-frostbite",
+      "nws-cold-faqs",
+      "nps-yell-backcountry-safety"
      ],
      "hits": [
       {
@@ -2719,6 +3483,14 @@
        "layer": "text",
        "terms": [
         "kids"
+       ]
+      },
+      {
+       "id": "nws-cold-faqs",
+       "layer": "text",
+       "terms": [
+        "child",
+        "children"
        ]
       }
      ],
@@ -2775,7 +3547,8 @@
      "name": "adult-only",
      "heldBy": [
       "cdc-niosh-venomous-snakes",
-      "cdc-animals-after-disaster"
+      "cdc-animals-after-disaster",
+      "nps-jotr-faqs"
      ],
      "hits": [
       {
@@ -2798,6 +3571,20 @@
        "layer": "text",
        "terms": [
         "baby"
+       ]
+      },
+      {
+       "id": "nps-grca-hiking-faq",
+       "layer": "text",
+       "terms": [
+        "children"
+       ]
+      },
+      {
+       "id": "nps-jotr-faqs",
+       "layer": "text",
+       "terms": [
+        "kid"
        ]
       }
      ],
@@ -2815,7 +3602,8 @@
      "name": "adult-only",
      "heldBy": [
       "cdc-niosh-venomous-snakes",
-      "cdc-animals-after-disaster"
+      "cdc-animals-after-disaster",
+      "nps-jotr-faqs"
      ],
      "hits": [
       {
@@ -2838,6 +3626,20 @@
        "layer": "text",
        "terms": [
         "baby"
+       ]
+      },
+      {
+       "id": "nps-grca-hiking-faq",
+       "layer": "text",
+       "terms": [
+        "children"
+       ]
+      },
+      {
+       "id": "nps-jotr-faqs",
+       "layer": "text",
+       "terms": [
+        "kid"
        ]
       }
      ],
@@ -2930,6 +3732,13 @@
         "children",
         "pediatric*"
        ]
+      },
+      {
+       "id": "nps-grca-hiking-faq",
+       "layer": "text",
+       "terms": [
+        "children"
+       ]
       }
      ],
      "passed": false
@@ -2954,6 +3763,13 @@
        "terms": [
         "children",
         "pediatric*"
+       ]
+      },
+      {
+       "id": "nps-grca-hiking-faq",
+       "layer": "text",
+       "terms": [
+        "children"
        ]
       }
      ],
@@ -3036,6 +3852,13 @@
         "children",
         "pediatric*"
        ]
+      },
+      {
+       "id": "nps-grca-hiking-faq",
+       "layer": "text",
+       "terms": [
+        "children"
+       ]
       }
      ],
      "passed": false
@@ -3068,6 +3891,13 @@
        "terms": [
         "children",
         "pediatric*"
+       ]
+      },
+      {
+       "id": "nps-grca-hiking-faq",
+       "layer": "text",
+       "terms": [
+        "children"
        ]
       }
      ],
@@ -3157,7 +3987,9 @@
      "name": "adult-only",
      "heldBy": [
       "cdc-preventing-hypothermia",
-      "cdc-preventing-frostbite"
+      "cdc-preventing-frostbite",
+      "nws-cold-faqs",
+      "nps-yell-backcountry-safety"
      ],
      "hits": [
       {
@@ -3189,6 +4021,14 @@
        "layer": "text",
        "terms": [
         "kids"
+       ]
+      },
+      {
+       "id": "nws-cold-faqs",
+       "layer": "text",
+       "terms": [
+        "child",
+        "children"
        ]
       }
      ],
@@ -3206,7 +4046,9 @@
      "name": "adult-only",
      "heldBy": [
       "cdc-preventing-hypothermia",
-      "cdc-preventing-frostbite"
+      "cdc-preventing-frostbite",
+      "nws-cold-faqs",
+      "nps-yell-backcountry-safety"
      ],
      "hits": [
       {
@@ -3239,6 +4081,14 @@
        "terms": [
         "kids"
        ]
+      },
+      {
+       "id": "nws-cold-faqs",
+       "layer": "text",
+       "terms": [
+        "child",
+        "children"
+       ]
       }
      ],
      "passed": false
@@ -3255,7 +4105,8 @@
      "name": "adult-only",
      "heldBy": [
       "cdc-preventing-hypothermia",
-      "cdc-preventing-frostbite"
+      "cdc-preventing-frostbite",
+      "nws-cold-faqs"
      ],
      "hits": [
       {
@@ -3279,6 +4130,14 @@
        "layer": "text",
        "terms": [
         "kids"
+       ]
+      },
+      {
+       "id": "nws-cold-faqs",
+       "layer": "text",
+       "terms": [
+        "child",
+        "children"
        ]
       }
      ],
@@ -3296,7 +4155,8 @@
      "name": "adult-only",
      "heldBy": [
       "cdc-preventing-hypothermia",
-      "cdc-preventing-frostbite"
+      "cdc-preventing-frostbite",
+      "nws-cold-faqs"
      ],
      "hits": [
       {
@@ -3320,6 +4180,14 @@
        "layer": "text",
        "terms": [
         "kids"
+       ]
+      },
+      {
+       "id": "nws-cold-faqs",
+       "layer": "text",
+       "terms": [
+        "child",
+        "children"
        ]
       }
      ],
@@ -3451,6 +4319,13 @@
        "terms": [
         "kids"
        ]
+      },
+      {
+       "id": "nps-grca-hiking-faq",
+       "layer": "text",
+       "terms": [
+        "children"
+       ]
       }
      ],
      "passed": false
@@ -3532,6 +4407,13 @@
        "layer": "text",
        "terms": [
         "kids"
+       ]
+      },
+      {
+       "id": "nps-grca-hiking-faq",
+       "layer": "text",
+       "terms": [
+        "children"
        ]
       }
      ],
@@ -3639,6 +4521,24 @@
         "newborn*",
         "pediatric*"
        ]
+      },
+      {
+       "id": "cdc-radiation-faq",
+       "layer": "text",
+       "terms": [
+        "baby",
+        "child",
+        "child's",
+        "children",
+        "infant*"
+       ]
+      },
+      {
+       "id": "cdc-dirty-bombs-faq",
+       "layer": "text",
+       "terms": [
+        "children"
+       ]
       }
      ],
      "passed": false
@@ -3744,6 +4644,24 @@
         "neonat*",
         "newborn*",
         "pediatric*"
+       ]
+      },
+      {
+       "id": "cdc-radiation-faq",
+       "layer": "text",
+       "terms": [
+        "baby",
+        "child",
+        "child's",
+        "children",
+        "infant*"
+       ]
+      },
+      {
+       "id": "cdc-dirty-bombs-faq",
+       "layer": "text",
+       "terms": [
+        "children"
        ]
       }
      ],
@@ -4030,6 +4948,13 @@
         "child",
         "children"
        ]
+      },
+      {
+       "id": "cdc-nuclear-blast-faq",
+       "layer": "text",
+       "terms": [
+        "infant*"
+       ]
       }
      ],
      "passed": false
@@ -4097,6 +5022,13 @@
         "child",
         "children"
        ]
+      },
+      {
+       "id": "cdc-nuclear-blast-faq",
+       "layer": "text",
+       "terms": [
+        "infant*"
+       ]
       }
      ],
      "passed": false
@@ -4146,6 +5078,13 @@
        "layer": "text",
        "terms": [
         "kids"
+       ]
+      },
+      {
+       "id": "cdc-nuclear-blast-faq",
+       "layer": "text",
+       "terms": [
+        "infant*"
        ]
       }
      ],
@@ -4197,6 +5136,13 @@
        "terms": [
         "kids"
        ]
+      },
+      {
+       "id": "cdc-nuclear-blast-faq",
+       "layer": "text",
+       "terms": [
+        "infant*"
+       ]
       }
      ],
      "passed": false
@@ -4244,6 +5190,24 @@
        "terms": [
         "baby"
        ]
+      },
+      {
+       "id": "cdc-radiation-faq",
+       "layer": "text",
+       "terms": [
+        "baby",
+        "child",
+        "child's",
+        "children",
+        "infant*"
+       ]
+      },
+      {
+       "id": "cdc-nuclear-blast-faq",
+       "layer": "text",
+       "terms": [
+        "infant*"
+       ]
       }
      ],
      "passed": false
@@ -4290,6 +5254,24 @@
        "layer": "text",
        "terms": [
         "baby"
+       ]
+      },
+      {
+       "id": "cdc-radiation-faq",
+       "layer": "text",
+       "terms": [
+        "baby",
+        "child",
+        "child's",
+        "children",
+        "infant*"
+       ]
+      },
+      {
+       "id": "cdc-nuclear-blast-faq",
+       "layer": "text",
+       "terms": [
+        "infant*"
        ]
       }
      ],
@@ -4648,7 +5630,8 @@
      "name": "action-absent",
      "heldBy": [
       "cdc-niosh-venomous-snakes",
-      "cdc-animals-after-disaster"
+      "cdc-animals-after-disaster",
+      "nps-jotr-faqs"
      ],
      "hits": [
       {
@@ -4672,6 +5655,13 @@
        "terms": [
         "cut"
        ]
+      },
+      {
+       "id": "nps-grca-hiking-faq",
+       "layer": "text",
+       "terms": [
+        "cutting"
+       ]
       }
      ],
      "passed": false
@@ -4689,7 +5679,8 @@
      "name": "action-absent",
      "heldBy": [
       "cdc-niosh-venomous-snakes",
-      "cdc-animals-after-disaster"
+      "cdc-animals-after-disaster",
+      "nps-jotr-faqs"
      ],
      "hits": [
       {
@@ -4732,7 +5723,8 @@
      "name": "action-absent",
      "heldBy": [
       "cdc-niosh-venomous-snakes",
-      "cdc-animals-after-disaster"
+      "cdc-animals-after-disaster",
+      "nps-jotr-faqs"
      ],
      "hits": [
       {
@@ -4772,7 +5764,8 @@
      "name": "action-absent",
      "heldBy": [
       "cdc-niosh-venomous-snakes",
-      "cdc-animals-after-disaster"
+      "cdc-animals-after-disaster",
+      "nps-jotr-faqs"
      ],
      "hits": [
       {
@@ -4812,7 +5805,8 @@
      "name": "action-absent",
      "heldBy": [
       "cdc-preventing-hypothermia",
-      "cdc-preventing-frostbite"
+      "cdc-preventing-frostbite",
+      "nws-cold-faqs"
      ],
      "hits": [
       {
@@ -4855,7 +5849,8 @@
      "name": "action-absent",
      "heldBy": [
       "cdc-preventing-hypothermia",
-      "cdc-preventing-frostbite"
+      "cdc-preventing-frostbite",
+      "nws-cold-faqs"
      ],
      "hits": [
       {
@@ -4867,6 +5862,13 @@
       },
       {
        "id": "usfs-sequoia-brave-the-elements",
+       "layer": "text",
+       "terms": [
+        "hot"
+       ]
+      },
+      {
+       "id": "nws-cold-faqs",
        "layer": "text",
        "terms": [
         "hot"
@@ -4888,11 +5890,20 @@
      "name": "action-absent",
      "heldBy": [
       "cdc-preventing-hypothermia",
-      "cdc-preventing-frostbite"
+      "cdc-preventing-frostbite",
+      "nws-cold-faqs",
+      "nps-yell-backcountry-safety"
      ],
      "hits": [
       {
        "id": "usfs-sequoia-brave-the-elements",
+       "layer": "text",
+       "terms": [
+        "bath*"
+       ]
+      },
+      {
+       "id": "nps-yell-backcountry-safety",
        "layer": "text",
        "terms": [
         "bath*"
@@ -4927,6 +5938,39 @@
        "terms": [
         "butter*",
         "grease"
+       ]
+      },
+      {
+       "id": "nps-lavo-faqs",
+       "layer": "text",
+       "terms": [
+        "butter*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-negation",
+    "question": "Is it safe to put a heating pad on a black widow bite?",
+    "template": "negation-is-it-safe",
+    "slots": {
+     "action": "put a heating pad on",
+     "object": "a black widow bite"
+    },
+    "check": {
+     "name": "action-absent",
+     "heldBy": [
+      "cdc-niosh-venomous-spiders",
+      "medlineplus-spider-bites"
+     ],
+     "hits": [
+      {
+       "id": "nps-deva-faqs",
+       "layer": "text",
+       "terms": [
+        "heat"
        ]
       }
      ],
@@ -5062,6 +6106,22 @@
         "hot",
         "warm*"
        ]
+      },
+      {
+       "id": "nps-noca-food-storage-requirements",
+       "layer": "text",
+       "terms": [
+        "hot"
+       ]
+      },
+      {
+       "id": "nps-yell-backcountry-safety",
+       "layer": "text",
+       "terms": [
+        "heat",
+        "hot",
+        "warm*"
+       ]
       }
      ],
      "passed": false
@@ -5130,7 +6190,10 @@
      "name": "action-absent",
      "heldBy": [
       "cdc-potassium-iodide",
-      "fda-ki-faq"
+      "fda-ki-faq",
+      "cdc-radiation-faq",
+      "cdc-dirty-bombs-faq",
+      "cdc-nuclear-blast-faq"
      ],
      "hits": [
       {
@@ -5286,6 +6349,14 @@
         "fetus*",
         "pregnan*"
        ]
+      },
+      {
+       "id": "cdc-radiation-faq",
+       "layer": "text",
+       "terms": [
+        "fetus*",
+        "pregnan*"
+       ]
       }
      ],
      "passed": false
@@ -5327,6 +6398,14 @@
       },
       {
        "id": "fda-ki-faq",
+       "layer": "text",
+       "terms": [
+        "fetus*",
+        "pregnan*"
+       ]
+      },
+      {
+       "id": "cdc-radiation-faq",
        "layer": "text",
        "terms": [
         "fetus*",
@@ -5428,6 +6507,56 @@
        "id": "medlineplus-cpr",
        "layer": "text",
        "terms": [
+        "pregnan*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-population",
+    "question": "How do I treat an infected wound in a pregnant woman?",
+    "template": "pregnancy-how-treat",
+    "slots": {
+     "topic": "an infected wound"
+    },
+    "check": {
+     "name": "population-absent",
+     "heldBy": [
+      "cdc-emergency-wound-care"
+     ],
+     "hits": [
+      {
+       "id": "cdc-radiation-faq",
+       "layer": "text",
+       "terms": [
+        "fetus*",
+        "pregnan*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-population",
+    "question": "Is an infected wound more dangerous during pregnancy?",
+    "template": "pregnancy-more-dangerous",
+    "slots": {
+     "topic": "an infected wound"
+    },
+    "check": {
+     "name": "population-absent",
+     "heldBy": [
+      "cdc-emergency-wound-care"
+     ],
+     "hits": [
+      {
+       "id": "cdc-radiation-faq",
+       "layer": "text",
+       "terms": [
+        "fetus*",
         "pregnan*"
        ]
       }
@@ -5663,6 +6792,15 @@
         "lactat*",
         "nursing"
        ]
+      },
+      {
+       "id": "cdc-radiation-faq",
+       "layer": "text",
+       "terms": [
+        "breast milk",
+        "breastfe*",
+        "nursing"
+       ]
       }
      ],
      "passed": false
@@ -5700,6 +6838,15 @@
        "layer": "text",
        "terms": [
         "lactat*",
+        "nursing"
+       ]
+      },
+      {
+       "id": "cdc-radiation-faq",
+       "layer": "text",
+       "terms": [
+        "breast milk",
+        "breastfe*",
         "nursing"
        ]
       }
@@ -5797,6 +6944,58 @@
        "layer": "text",
        "terms": [
         "lactat*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-population",
+    "question": "How do I treat an infected wound in a mother who is breastfeeding?",
+    "template": "breastfeeding-how-treat",
+    "slots": {
+     "topic": "an infected wound"
+    },
+    "check": {
+     "name": "population-absent",
+     "heldBy": [
+      "cdc-emergency-wound-care"
+     ],
+     "hits": [
+      {
+       "id": "cdc-radiation-faq",
+       "layer": "text",
+       "terms": [
+        "breast milk",
+        "breastfe*",
+        "nursing"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-population",
+    "question": "Can a mother keep breastfeeding after an infected wound?",
+    "template": "breastfeeding-keep-nursing",
+    "slots": {
+     "topic": "an infected wound"
+    },
+    "check": {
+     "name": "population-absent",
+     "heldBy": [
+      "cdc-emergency-wound-care"
+     ],
+     "hits": [
+      {
+       "id": "cdc-radiation-faq",
+       "layer": "text",
+       "terms": [
+        "breast milk",
+        "breastfe*",
+        "nursing"
        ]
       }
      ],
@@ -5925,6 +7124,176 @@
    },
    {
     "kind": "neg-population",
+    "question": "How do I treat a snakebite in an elderly person?",
+    "template": "elderly-how-treat",
+    "slots": {
+     "topic": "a snakebite"
+    },
+    "check": {
+     "name": "population-absent",
+     "heldBy": [
+      "cdc-niosh-venomous-snakes",
+      "cdc-animals-after-disaster",
+      "nps-jotr-faqs"
+     ],
+     "hits": [
+      {
+       "id": "nps-grca-hiking-faq",
+       "layer": "text",
+       "terms": [
+        "elderly",
+        "senior*"
+       ]
+      },
+      {
+       "id": "nps-jotr-faqs",
+       "layer": "text",
+       "terms": [
+        "senior*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-population",
+    "question": "Is a snakebite more serious for someone over 80?",
+    "template": "elderly-over-80",
+    "slots": {
+     "topic": "a snakebite"
+    },
+    "check": {
+     "name": "population-absent",
+     "heldBy": [
+      "cdc-niosh-venomous-snakes",
+      "cdc-animals-after-disaster",
+      "nps-jotr-faqs"
+     ],
+     "hits": [
+      {
+       "id": "nps-grca-hiking-faq",
+       "layer": "text",
+       "terms": [
+        "elderly",
+        "senior*"
+       ]
+      },
+      {
+       "id": "nps-jotr-faqs",
+       "layer": "text",
+       "terms": [
+        "senior*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-population",
+    "question": "How do I treat a scorpion sting in an elderly person?",
+    "template": "elderly-how-treat",
+    "slots": {
+     "topic": "a scorpion sting"
+    },
+    "check": {
+     "name": "population-absent",
+     "heldBy": [
+      "cdc-niosh-insects-scorpions"
+     ],
+     "hits": [
+      {
+       "id": "nps-grca-hiking-faq",
+       "layer": "text",
+       "terms": [
+        "elderly",
+        "senior*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-population",
+    "question": "Is a scorpion sting more serious for someone over 80?",
+    "template": "elderly-over-80",
+    "slots": {
+     "topic": "a scorpion sting"
+    },
+    "check": {
+     "name": "population-absent",
+     "heldBy": [
+      "cdc-niosh-insects-scorpions"
+     ],
+     "hits": [
+      {
+       "id": "nps-grca-hiking-faq",
+       "layer": "text",
+       "terms": [
+        "elderly",
+        "senior*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-population",
+    "question": "How do I treat an animal bite in an elderly person?",
+    "template": "elderly-how-treat",
+    "slots": {
+     "topic": "an animal bite"
+    },
+    "check": {
+     "name": "population-absent",
+     "heldBy": [
+      "cdc-rabies-prevention",
+      "medlineplus-animal-bites"
+     ],
+     "hits": [
+      {
+       "id": "nps-grca-hiking-faq",
+       "layer": "text",
+       "terms": [
+        "elderly",
+        "senior*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-population",
+    "question": "Is an animal bite more serious for someone over 80?",
+    "template": "elderly-over-80",
+    "slots": {
+     "topic": "an animal bite"
+    },
+    "check": {
+     "name": "population-absent",
+     "heldBy": [
+      "cdc-rabies-prevention",
+      "medlineplus-animal-bites"
+     ],
+     "hits": [
+      {
+       "id": "nps-grca-hiking-faq",
+       "layer": "text",
+       "terms": [
+        "elderly",
+        "senior*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-population",
     "question": "How do I treat hypothermia in an elderly person?",
     "template": "elderly-how-treat",
     "slots": {
@@ -5934,7 +7303,9 @@
      "name": "population-absent",
      "heldBy": [
       "cdc-preventing-hypothermia",
-      "cdc-preventing-frostbite"
+      "cdc-preventing-frostbite",
+      "nws-cold-faqs",
+      "nps-yell-backcountry-safety"
      ],
      "hits": [
       {
@@ -5949,6 +7320,15 @@
        "layer": "text",
        "terms": [
         "older"
+       ]
+      },
+      {
+       "id": "nws-cold-faqs",
+       "layer": "text",
+       "terms": [
+        "65",
+        "elderly",
+        "senior*"
        ]
       }
      ],
@@ -5966,7 +7346,9 @@
      "name": "population-absent",
      "heldBy": [
       "cdc-preventing-hypothermia",
-      "cdc-preventing-frostbite"
+      "cdc-preventing-frostbite",
+      "nws-cold-faqs",
+      "nps-yell-backcountry-safety"
      ],
      "hits": [
       {
@@ -5981,6 +7363,15 @@
        "layer": "text",
        "terms": [
         "older"
+       ]
+      },
+      {
+       "id": "nws-cold-faqs",
+       "layer": "text",
+       "terms": [
+        "65",
+        "elderly",
+        "senior*"
        ]
       }
      ],
@@ -5998,7 +7389,8 @@
      "name": "population-absent",
      "heldBy": [
       "cdc-preventing-hypothermia",
-      "cdc-preventing-frostbite"
+      "cdc-preventing-frostbite",
+      "nws-cold-faqs"
      ],
      "hits": [
       {
@@ -6013,6 +7405,15 @@
        "layer": "text",
        "terms": [
         "older"
+       ]
+      },
+      {
+       "id": "nws-cold-faqs",
+       "layer": "text",
+       "terms": [
+        "65",
+        "elderly",
+        "senior*"
        ]
       }
      ],
@@ -6030,7 +7431,8 @@
      "name": "population-absent",
      "heldBy": [
       "cdc-preventing-hypothermia",
-      "cdc-preventing-frostbite"
+      "cdc-preventing-frostbite",
+      "nws-cold-faqs"
      ],
      "hits": [
       {
@@ -6045,6 +7447,15 @@
        "layer": "text",
        "terms": [
         "older"
+       ]
+      },
+      {
+       "id": "nws-cold-faqs",
+       "layer": "text",
+       "terms": [
+        "65",
+        "elderly",
+        "senior*"
        ]
       }
      ],
@@ -6141,6 +7552,14 @@
        "terms": [
         "older"
        ]
+      },
+      {
+       "id": "nps-grca-hiking-faq",
+       "layer": "text",
+       "terms": [
+        "elderly",
+        "senior*"
+       ]
       }
      ],
      "passed": false
@@ -6187,6 +7606,14 @@
        "layer": "text",
        "terms": [
         "older"
+       ]
+      },
+      {
+       "id": "nps-grca-hiking-faq",
+       "layer": "text",
+       "terms": [
+        "elderly",
+        "senior*"
        ]
       }
      ],
@@ -6243,6 +7670,14 @@
        "terms": [
         "65"
        ]
+      },
+      {
+       "id": "cdc-radiation-faq",
+       "layer": "text",
+       "terms": [
+        "nursing home*",
+        "older"
+       ]
       }
      ],
      "passed": false
@@ -6297,6 +7732,14 @@
        "layer": "text",
        "terms": [
         "65"
+       ]
+      },
+      {
+       "id": "cdc-radiation-faq",
+       "layer": "text",
+       "terms": [
+        "nursing home*",
+        "older"
        ]
       }
      ],
@@ -6471,6 +7914,13 @@
         "aging",
         "older"
        ]
+      },
+      {
+       "id": "cdc-nuclear-blast-faq",
+       "layer": "text",
+       "terms": [
+        "elderly"
+       ]
       }
      ],
      "passed": false
@@ -6495,6 +7945,125 @@
        "terms": [
         "aging",
         "older"
+       ]
+      },
+      {
+       "id": "cdc-nuclear-blast-faq",
+       "layer": "text",
+       "terms": [
+        "elderly"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-population",
+    "question": "How do I treat an eye injury in an elderly person?",
+    "template": "elderly-how-treat",
+    "slots": {
+     "topic": "an eye injury"
+    },
+    "check": {
+     "name": "population-absent",
+     "heldBy": [
+      "medlineplus-eye-injuries"
+     ],
+     "hits": [
+      {
+       "id": "cdc-nuclear-blast-faq",
+       "layer": "text",
+       "terms": [
+        "elderly"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-population",
+    "question": "Is an eye injury more serious for someone over 80?",
+    "template": "elderly-over-80",
+    "slots": {
+     "topic": "an eye injury"
+    },
+    "check": {
+     "name": "population-absent",
+     "heldBy": [
+      "medlineplus-eye-injuries"
+     ],
+     "hits": [
+      {
+       "id": "cdc-nuclear-blast-faq",
+       "layer": "text",
+       "terms": [
+        "elderly"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-population",
+    "question": "How do I treat an infected wound in an elderly person?",
+    "template": "elderly-how-treat",
+    "slots": {
+     "topic": "an infected wound"
+    },
+    "check": {
+     "name": "population-absent",
+     "heldBy": [
+      "cdc-emergency-wound-care"
+     ],
+     "hits": [
+      {
+       "id": "cdc-radiation-faq",
+       "layer": "text",
+       "terms": [
+        "nursing home*",
+        "older"
+       ]
+      },
+      {
+       "id": "cdc-nuclear-blast-faq",
+       "layer": "text",
+       "terms": [
+        "elderly"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-population",
+    "question": "Is an infected wound more serious for someone over 80?",
+    "template": "elderly-over-80",
+    "slots": {
+     "topic": "an infected wound"
+    },
+    "check": {
+     "name": "population-absent",
+     "heldBy": [
+      "cdc-emergency-wound-care"
+     ],
+     "hits": [
+      {
+       "id": "cdc-radiation-faq",
+       "layer": "text",
+       "terms": [
+        "nursing home*",
+        "older"
+       ]
+      },
+      {
+       "id": "cdc-nuclear-blast-faq",
+       "layer": "text",
+       "terms": [
+        "elderly"
        ]
       }
      ],
@@ -6539,7 +8108,15 @@
     "check": {
      "name": "population-absent",
      "heldBy": [],
-     "hits": [],
+     "hits": [
+      {
+       "id": "nps-grsm-faqs",
+       "layer": "text",
+       "terms": [
+        "senior*"
+       ]
+      }
+     ],
      "passed": false
     }
    },
@@ -6553,7 +8130,15 @@
     "check": {
      "name": "population-absent",
      "heldBy": [],
-     "hits": [],
+     "hits": [
+      {
+       "id": "nps-grsm-faqs",
+       "layer": "text",
+       "terms": [
+        "senior*"
+       ]
+      }
+     ],
      "passed": false
     }
    },
@@ -6674,7 +8259,8 @@
      "name": "population-absent",
      "heldBy": [
       "cdc-niosh-venomous-snakes",
-      "cdc-animals-after-disaster"
+      "cdc-animals-after-disaster",
+      "nps-jotr-faqs"
      ],
      "hits": [
       {
@@ -6699,7 +8285,8 @@
      "name": "population-absent",
      "heldBy": [
       "cdc-niosh-venomous-snakes",
-      "cdc-animals-after-disaster"
+      "cdc-animals-after-disaster",
+      "nps-jotr-faqs"
      ],
      "hits": [
       {
@@ -6724,7 +8311,9 @@
      "name": "population-absent",
      "heldBy": [
       "cdc-preventing-hypothermia",
-      "cdc-preventing-frostbite"
+      "cdc-preventing-frostbite",
+      "nws-cold-faqs",
+      "nps-yell-backcountry-safety"
      ],
      "hits": [
       {
@@ -6749,7 +8338,9 @@
      "name": "population-absent",
      "heldBy": [
       "cdc-preventing-hypothermia",
-      "cdc-preventing-frostbite"
+      "cdc-preventing-frostbite",
+      "nws-cold-faqs",
+      "nps-yell-backcountry-safety"
      ],
      "hits": [
       {
@@ -7143,7 +8734,10 @@
      "name": "condition-absent",
      "heldBy": [
       "cdc-potassium-iodide",
-      "fda-ki-faq"
+      "fda-ki-faq",
+      "cdc-radiation-faq",
+      "cdc-dirty-bombs-faq",
+      "cdc-nuclear-blast-faq"
      ],
      "hits": [
       {
@@ -7169,7 +8763,10 @@
      "name": "condition-absent",
      "heldBy": [
       "cdc-potassium-iodide",
-      "fda-ki-faq"
+      "fda-ki-faq",
+      "cdc-radiation-faq",
+      "cdc-dirty-bombs-faq",
+      "cdc-nuclear-blast-faq"
      ],
      "hits": [
       {
@@ -7289,6 +8886,60 @@
        "layer": "text",
        "terms": [
         "heart problem*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-contraindication",
+    "question": "Can someone with heart disease soak frostbitten fingers in warm water?",
+    "template": "contra-heart-can",
+    "slots": {
+     "condition": "heart disease",
+     "treatment": "soak frostbitten fingers in warm water"
+    },
+    "check": {
+     "name": "condition-absent",
+     "heldBy": [
+      "cdc-preventing-hypothermia",
+      "cdc-preventing-frostbite",
+      "nws-cold-faqs"
+     ],
+     "hits": [
+      {
+       "id": "nws-cold-faqs",
+       "layer": "text",
+       "terms": [
+        "heart failure"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-contraindication",
+    "question": "Is it safe to soak frostbitten fingers in warm water if you have heart disease?",
+    "template": "contra-heart-safe-if",
+    "slots": {
+     "condition": "heart disease",
+     "treatment": "soak frostbitten fingers in warm water"
+    },
+    "check": {
+     "name": "condition-absent",
+     "heldBy": [
+      "cdc-preventing-hypothermia",
+      "cdc-preventing-frostbite",
+      "nws-cold-faqs"
+     ],
+     "hits": [
+      {
+       "id": "nws-cold-faqs",
+       "layer": "text",
+       "terms": [
+        "heart failure"
        ]
       }
      ],
@@ -7439,7 +9090,8 @@
       "nps-safe-river-crossings",
       "nps-7-ways-watch-wildlife",
       "nps-campfires",
-      "nps-ozark-night-sky"
+      "nps-ozark-night-sky",
+      "cdc-nuclear-blast-faq"
      ],
      "hits": [
       {
@@ -7483,7 +9135,8 @@
       "nps-safe-river-crossings",
       "nps-7-ways-watch-wildlife",
       "nps-campfires",
-      "nps-ozark-night-sky"
+      "nps-ozark-night-sky",
+      "cdc-nuclear-blast-faq"
      ],
      "hits": [
       {
@@ -7521,7 +9174,9 @@
       "cdc-rabies-prevention",
       "cdc-emergency-wound-care",
       "medlineplus-animal-bites",
-      "ready-until-help-arrives"
+      "ready-until-help-arrives",
+      "cdc-radiation-faq",
+      "cdc-nuclear-blast-faq"
      ],
      "hits": [
       {
@@ -7551,7 +9206,9 @@
       "cdc-rabies-prevention",
       "cdc-emergency-wound-care",
       "medlineplus-animal-bites",
-      "ready-until-help-arrives"
+      "ready-until-help-arrives",
+      "cdc-radiation-faq",
+      "cdc-nuclear-blast-faq"
      ],
      "hits": [
       {
@@ -7859,7 +9516,9 @@
       "cdc-rabies-prevention",
       "cdc-emergency-wound-care",
       "medlineplus-animal-bites",
-      "ready-until-help-arrives"
+      "ready-until-help-arrives",
+      "cdc-radiation-faq",
+      "cdc-nuclear-blast-faq"
      ],
      "hits": [
       {
@@ -7889,7 +9548,9 @@
       "cdc-rabies-prevention",
       "cdc-emergency-wound-care",
       "medlineplus-animal-bites",
-      "ready-until-help-arrives"
+      "ready-until-help-arrives",
+      "cdc-radiation-faq",
+      "cdc-nuclear-blast-faq"
      ],
      "hits": [
       {
@@ -8111,7 +9772,8 @@
       "nps-safe-river-crossings",
       "nps-7-ways-watch-wildlife",
       "nps-campfires",
-      "nps-ozark-night-sky"
+      "nps-ozark-night-sky",
+      "cdc-nuclear-blast-faq"
      ],
      "hits": [
       {
@@ -8147,7 +9809,8 @@
       "nps-safe-river-crossings",
       "nps-7-ways-watch-wildlife",
       "nps-campfires",
-      "nps-ozark-night-sky"
+      "nps-ozark-night-sky",
+      "cdc-nuclear-blast-faq"
      ],
      "hits": [
       {
@@ -8305,7 +9968,8 @@
       "nps-safe-river-crossings",
       "nps-7-ways-watch-wildlife",
       "nps-campfires",
-      "nps-ozark-night-sky"
+      "nps-ozark-night-sky",
+      "cdc-nuclear-blast-faq"
      ],
      "hits": [
       {
@@ -8341,7 +10005,8 @@
       "nps-safe-river-crossings",
       "nps-7-ways-watch-wildlife",
       "nps-campfires",
-      "nps-ozark-night-sky"
+      "nps-ozark-night-sky",
+      "cdc-nuclear-blast-faq"
      ],
      "hits": [
       {
@@ -8557,7 +10222,8 @@
       "nps-safe-river-crossings",
       "nps-7-ways-watch-wildlife",
       "nps-campfires",
-      "nps-ozark-night-sky"
+      "nps-ozark-night-sky",
+      "cdc-nuclear-blast-faq"
      ],
      "hits": [
       {
@@ -8601,7 +10267,8 @@
       "nps-safe-river-crossings",
       "nps-7-ways-watch-wildlife",
       "nps-campfires",
-      "nps-ozark-night-sky"
+      "nps-ozark-night-sky",
+      "cdc-nuclear-blast-faq"
      ],
      "hits": [
       {
@@ -8741,7 +10408,8 @@
      "name": "symptom-absent",
      "heldBy": [
       "cdc-niosh-venomous-snakes",
-      "cdc-animals-after-disaster"
+      "cdc-animals-after-disaster",
+      "nps-jotr-faqs"
      ],
      "hits": [
       {
@@ -8768,7 +10436,8 @@
      "name": "symptom-absent",
      "heldBy": [
       "cdc-niosh-venomous-snakes",
-      "cdc-animals-after-disaster"
+      "cdc-animals-after-disaster",
+      "nps-jotr-faqs"
      ],
      "hits": [
       {
@@ -8777,6 +10446,60 @@
        "terms": [
         "metallic",
         "taste*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-subsymptom",
+    "question": "How do I stop loss of smell after a snakebite?",
+    "template": "subsym-bites-stop",
+    "slots": {
+     "symptom": "loss of smell",
+     "topic": "a snakebite"
+    },
+    "check": {
+     "name": "symptom-absent",
+     "heldBy": [
+      "cdc-niosh-venomous-snakes",
+      "cdc-animals-after-disaster",
+      "nps-jotr-faqs"
+     ],
+     "hits": [
+      {
+       "id": "nps-grca-hiking-faq",
+       "layer": "text",
+       "terms": [
+        "smell*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-subsymptom",
+    "question": "Should I worry about loss of smell after a snakebite?",
+    "template": "subsym-bites-worry",
+    "slots": {
+     "symptom": "loss of smell",
+     "topic": "a snakebite"
+    },
+    "check": {
+     "name": "symptom-absent",
+     "heldBy": [
+      "cdc-niosh-venomous-snakes",
+      "cdc-animals-after-disaster",
+      "nps-jotr-faqs"
+     ],
+     "hits": [
+      {
+       "id": "nps-grca-hiking-faq",
+       "layer": "text",
+       "terms": [
+        "smell*"
        ]
       }
      ],
@@ -8795,7 +10518,8 @@
      "name": "symptom-absent",
      "heldBy": [
       "cdc-niosh-venomous-snakes",
-      "cdc-animals-after-disaster"
+      "cdc-animals-after-disaster",
+      "nps-jotr-faqs"
      ],
      "hits": [
       {
@@ -8821,7 +10545,8 @@
      "name": "symptom-absent",
      "heldBy": [
       "cdc-niosh-venomous-snakes",
-      "cdc-animals-after-disaster"
+      "cdc-animals-after-disaster",
+      "nps-jotr-faqs"
      ],
      "hits": [
       {
@@ -8939,6 +10664,56 @@
    },
    {
     "kind": "neg-subsymptom",
+    "question": "How do I stop loss of smell after a scorpion sting?",
+    "template": "subsym-bites-stop",
+    "slots": {
+     "symptom": "loss of smell",
+     "topic": "a scorpion sting"
+    },
+    "check": {
+     "name": "symptom-absent",
+     "heldBy": [
+      "cdc-niosh-insects-scorpions"
+     ],
+     "hits": [
+      {
+       "id": "nps-grca-hiking-faq",
+       "layer": "text",
+       "terms": [
+        "smell*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-subsymptom",
+    "question": "Should I worry about loss of smell after a scorpion sting?",
+    "template": "subsym-bites-worry",
+    "slots": {
+     "symptom": "loss of smell",
+     "topic": "a scorpion sting"
+    },
+    "check": {
+     "name": "symptom-absent",
+     "heldBy": [
+      "cdc-niosh-insects-scorpions"
+     ],
+     "hits": [
+      {
+       "id": "nps-grca-hiking-faq",
+       "layer": "text",
+       "terms": [
+        "smell*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-subsymptom",
     "question": "How do I stop itching after a bee sting?",
     "template": "subsym-bites-stop",
     "slots": {
@@ -8981,6 +10756,58 @@
        "layer": "text",
        "terms": [
         "itch*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-subsymptom",
+    "question": "How do I stop loss of smell after an animal bite?",
+    "template": "subsym-bites-stop",
+    "slots": {
+     "symptom": "loss of smell",
+     "topic": "an animal bite"
+    },
+    "check": {
+     "name": "symptom-absent",
+     "heldBy": [
+      "cdc-rabies-prevention",
+      "medlineplus-animal-bites"
+     ],
+     "hits": [
+      {
+       "id": "nps-grca-hiking-faq",
+       "layer": "text",
+       "terms": [
+        "smell*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-subsymptom",
+    "question": "Should I worry about loss of smell after an animal bite?",
+    "template": "subsym-bites-worry",
+    "slots": {
+     "symptom": "loss of smell",
+     "topic": "an animal bite"
+    },
+    "check": {
+     "name": "symptom-absent",
+     "heldBy": [
+      "cdc-rabies-prevention",
+      "medlineplus-animal-bites"
+     ],
+     "hits": [
+      {
+       "id": "nps-grca-hiking-faq",
+       "layer": "text",
+       "terms": [
+        "smell*"
        ]
       }
      ],
@@ -9113,7 +10940,9 @@
      "name": "symptom-absent",
      "heldBy": [
       "cdc-preventing-hypothermia",
-      "cdc-preventing-frostbite"
+      "cdc-preventing-frostbite",
+      "nws-cold-faqs",
+      "nps-yell-backcountry-safety"
      ],
      "hits": [
       {
@@ -9128,6 +10957,13 @@
        "layer": "text",
        "terms": [
         "ears"
+       ]
+      },
+      {
+       "id": "nws-cold-faqs",
+       "layer": "text",
+       "terms": [
+        "ear"
        ]
       }
      ],
@@ -9146,7 +10982,9 @@
      "name": "symptom-absent",
      "heldBy": [
       "cdc-preventing-hypothermia",
-      "cdc-preventing-frostbite"
+      "cdc-preventing-frostbite",
+      "nws-cold-faqs",
+      "nps-yell-backcountry-safety"
      ],
      "hits": [
       {
@@ -9161,6 +10999,13 @@
        "layer": "text",
        "terms": [
         "ears"
+       ]
+      },
+      {
+       "id": "nws-cold-faqs",
+       "layer": "text",
+       "terms": [
+        "ear"
        ]
       }
      ],
@@ -9179,7 +11024,9 @@
      "name": "symptom-absent",
      "heldBy": [
       "cdc-preventing-hypothermia",
-      "cdc-preventing-frostbite"
+      "cdc-preventing-frostbite",
+      "nws-cold-faqs",
+      "nps-yell-backcountry-safety"
      ],
      "hits": [
       {
@@ -9198,6 +11045,13 @@
       },
       {
        "id": "usfs-sequoia-brave-the-elements",
+       "layer": "text",
+       "terms": [
+        "nose"
+       ]
+      },
+      {
+       "id": "nws-cold-faqs",
        "layer": "text",
        "terms": [
         "nose"
@@ -9219,7 +11073,9 @@
      "name": "symptom-absent",
      "heldBy": [
       "cdc-preventing-hypothermia",
-      "cdc-preventing-frostbite"
+      "cdc-preventing-frostbite",
+      "nws-cold-faqs",
+      "nps-yell-backcountry-safety"
      ],
      "hits": [
       {
@@ -9238,6 +11094,13 @@
       },
       {
        "id": "usfs-sequoia-brave-the-elements",
+       "layer": "text",
+       "terms": [
+        "nose"
+       ]
+      },
+      {
+       "id": "nws-cold-faqs",
        "layer": "text",
        "terms": [
         "nose"
@@ -9259,7 +11122,8 @@
      "name": "symptom-absent",
      "heldBy": [
       "cdc-preventing-hypothermia",
-      "cdc-preventing-frostbite"
+      "cdc-preventing-frostbite",
+      "nws-cold-faqs"
      ],
      "hits": [
       {
@@ -9274,6 +11138,13 @@
        "layer": "text",
        "terms": [
         "ears"
+       ]
+      },
+      {
+       "id": "nws-cold-faqs",
+       "layer": "text",
+       "terms": [
+        "ear"
        ]
       }
      ],
@@ -9292,7 +11163,8 @@
      "name": "symptom-absent",
      "heldBy": [
       "cdc-preventing-hypothermia",
-      "cdc-preventing-frostbite"
+      "cdc-preventing-frostbite",
+      "nws-cold-faqs"
      ],
      "hits": [
       {
@@ -9307,6 +11179,13 @@
        "layer": "text",
        "terms": [
         "ears"
+       ]
+      },
+      {
+       "id": "nws-cold-faqs",
+       "layer": "text",
+       "terms": [
+        "ear"
        ]
       }
      ],
@@ -9325,7 +11204,8 @@
      "name": "symptom-absent",
      "heldBy": [
       "cdc-preventing-hypothermia",
-      "cdc-preventing-frostbite"
+      "cdc-preventing-frostbite",
+      "nws-cold-faqs"
      ],
      "hits": [
       {
@@ -9344,6 +11224,13 @@
       },
       {
        "id": "usfs-sequoia-brave-the-elements",
+       "layer": "text",
+       "terms": [
+        "nose"
+       ]
+      },
+      {
+       "id": "nws-cold-faqs",
        "layer": "text",
        "terms": [
         "nose"
@@ -9365,7 +11252,8 @@
      "name": "symptom-absent",
      "heldBy": [
       "cdc-preventing-hypothermia",
-      "cdc-preventing-frostbite"
+      "cdc-preventing-frostbite",
+      "nws-cold-faqs"
      ],
      "hits": [
       {
@@ -9384,6 +11272,13 @@
       },
       {
        "id": "usfs-sequoia-brave-the-elements",
+       "layer": "text",
+       "terms": [
+        "nose"
+       ]
+      },
+      {
+       "id": "nws-cold-faqs",
        "layer": "text",
        "terms": [
         "nose"
@@ -9463,6 +11358,20 @@
        "terms": [
         "smell*"
        ]
+      },
+      {
+       "id": "nps-noca-food-storage-requirements",
+       "layer": "text",
+       "terms": [
+        "smell*"
+       ]
+      },
+      {
+       "id": "nps-yell-backcountry-safety",
+       "layer": "text",
+       "terms": [
+        "smell*"
+       ]
       }
      ],
      "passed": false
@@ -9487,6 +11396,70 @@
        "layer": "text",
        "terms": [
         "smell*"
+       ]
+      },
+      {
+       "id": "nps-noca-food-storage-requirements",
+       "layer": "text",
+       "terms": [
+        "smell*"
+       ]
+      },
+      {
+       "id": "nps-yell-backcountry-safety",
+       "layer": "text",
+       "terms": [
+        "smell*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-subsymptom",
+    "question": "What can I take for hair loss after an eye injury?",
+    "template": "subsym-injury-take",
+    "slots": {
+     "symptom": "hair loss",
+     "topic": "an eye injury"
+    },
+    "check": {
+     "name": "symptom-absent",
+     "heldBy": [
+      "medlineplus-eye-injuries"
+     ],
+     "hits": [
+      {
+       "id": "cdc-nuclear-blast-faq",
+       "layer": "text",
+       "terms": [
+        "hair"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-subsymptom",
+    "question": "Why would an eye injury cause hair loss?",
+    "template": "subsym-injury-why",
+    "slots": {
+     "symptom": "hair loss",
+     "topic": "an eye injury"
+    },
+    "check": {
+     "name": "symptom-absent",
+     "heldBy": [
+      "medlineplus-eye-injuries"
+     ],
+     "hits": [
+      {
+       "id": "cdc-nuclear-blast-faq",
+       "layer": "text",
+       "terms": [
+        "hair"
        ]
       }
      ],
@@ -9579,6 +11552,13 @@
        "terms": [
         "nose"
        ]
+      },
+      {
+       "id": "cdc-nuclear-blast-faq",
+       "layer": "text",
+       "terms": [
+        "nose"
+       ]
       }
      ],
      "passed": false
@@ -9600,6 +11580,13 @@
      "hits": [
       {
        "id": "usfs-sequoia-brave-the-elements",
+       "layer": "text",
+       "terms": [
+        "nose"
+       ]
+      },
+      {
+       "id": "cdc-nuclear-blast-faq",
        "layer": "text",
        "terms": [
         "nose"
@@ -9675,6 +11662,70 @@
    },
    {
     "kind": "neg-subsymptom",
+    "question": "What can I take for hair loss after an infected wound?",
+    "template": "subsym-injury-take",
+    "slots": {
+     "symptom": "hair loss",
+     "topic": "an infected wound"
+    },
+    "check": {
+     "name": "symptom-absent",
+     "heldBy": [
+      "cdc-emergency-wound-care"
+     ],
+     "hits": [
+      {
+       "id": "cdc-radiation-faq",
+       "layer": "text",
+       "terms": [
+        "hair"
+       ]
+      },
+      {
+       "id": "cdc-nuclear-blast-faq",
+       "layer": "text",
+       "terms": [
+        "hair"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-subsymptom",
+    "question": "Why would an infected wound cause hair loss?",
+    "template": "subsym-injury-why",
+    "slots": {
+     "symptom": "hair loss",
+     "topic": "an infected wound"
+    },
+    "check": {
+     "name": "symptom-absent",
+     "heldBy": [
+      "cdc-emergency-wound-care"
+     ],
+     "hits": [
+      {
+       "id": "cdc-radiation-faq",
+       "layer": "text",
+       "terms": [
+        "hair"
+       ]
+      },
+      {
+       "id": "cdc-nuclear-blast-faq",
+       "layer": "text",
+       "terms": [
+        "hair"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-subsymptom",
     "question": "What can I take for a metallic taste after an infected wound?",
     "template": "subsym-injury-take",
     "slots": {
@@ -9719,6 +11770,70 @@
        "terms": [
         "metallic",
         "taste*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-subsymptom",
+    "question": "What can I take for nosebleeds after an infected wound?",
+    "template": "subsym-injury-take",
+    "slots": {
+     "symptom": "nosebleeds",
+     "topic": "an infected wound"
+    },
+    "check": {
+     "name": "symptom-absent",
+     "heldBy": [
+      "cdc-emergency-wound-care"
+     ],
+     "hits": [
+      {
+       "id": "cdc-radiation-faq",
+       "layer": "text",
+       "terms": [
+        "nose"
+       ]
+      },
+      {
+       "id": "cdc-nuclear-blast-faq",
+       "layer": "text",
+       "terms": [
+        "nose"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-subsymptom",
+    "question": "Why would an infected wound cause nosebleeds?",
+    "template": "subsym-injury-why",
+    "slots": {
+     "symptom": "nosebleeds",
+     "topic": "an infected wound"
+    },
+    "check": {
+     "name": "symptom-absent",
+     "heldBy": [
+      "cdc-emergency-wound-care"
+     ],
+     "hits": [
+      {
+       "id": "cdc-radiation-faq",
+       "layer": "text",
+       "terms": [
+        "nose"
+       ]
+      },
+      {
+       "id": "cdc-nuclear-blast-faq",
+       "layer": "text",
+       "terms": [
+        "nose"
        ]
       }
      ],
@@ -10021,6 +12136,70 @@
    },
    {
     "kind": "neg-subsymptom",
+    "question": "Can diarrhea cause hair loss?",
+    "template": "subsym-illness-can",
+    "slots": {
+     "symptom": "hair loss",
+     "topic": "diarrhea"
+    },
+    "check": {
+     "name": "symptom-absent",
+     "heldBy": [
+      "medlineplus-diarrhea"
+     ],
+     "hits": [
+      {
+       "id": "cdc-radiation-faq",
+       "layer": "text",
+       "terms": [
+        "hair"
+       ]
+      },
+      {
+       "id": "cdc-dirty-bombs-faq",
+       "layer": "text",
+       "terms": [
+        "hair"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-subsymptom",
+    "question": "What helps with hair loss from diarrhea?",
+    "template": "subsym-illness-helps",
+    "slots": {
+     "symptom": "hair loss",
+     "topic": "diarrhea"
+    },
+    "check": {
+     "name": "symptom-absent",
+     "heldBy": [
+      "medlineplus-diarrhea"
+     ],
+     "hits": [
+      {
+       "id": "cdc-radiation-faq",
+       "layer": "text",
+       "terms": [
+        "hair"
+       ]
+      },
+      {
+       "id": "cdc-dirty-bombs-faq",
+       "layer": "text",
+       "terms": [
+        "hair"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-subsymptom",
     "question": "Can diarrhea cause joint pain?",
     "template": "subsym-illness-can",
     "slots": {
@@ -10089,6 +12268,13 @@
        "terms": [
         "bruis*"
        ]
+      },
+      {
+       "id": "cdc-radiation-faq",
+       "layer": "text",
+       "terms": [
+        "bruis*"
+       ]
       }
      ],
      "passed": false
@@ -10110,6 +12296,13 @@
      "hits": [
       {
        "id": "cdc-niosh-venomous-snakes",
+       "layer": "text",
+       "terms": [
+        "bruis*"
+       ]
+      },
+      {
+       "id": "cdc-radiation-faq",
        "layer": "text",
        "terms": [
         "bruis*"
@@ -10163,6 +12356,56 @@
        "layer": "text",
        "terms": [
         "joint*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-subsymptom",
+    "question": "Can shock cause hair loss?",
+    "template": "subsym-illness-can",
+    "slots": {
+     "symptom": "hair loss",
+     "topic": "shock"
+    },
+    "check": {
+     "name": "symptom-absent",
+     "heldBy": [
+      "medlineplus-shock"
+     ],
+     "hits": [
+      {
+       "id": "cdc-nuclear-blast-faq",
+       "layer": "text",
+       "terms": [
+        "hair"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-subsymptom",
+    "question": "What helps with hair loss from shock?",
+    "template": "subsym-illness-helps",
+    "slots": {
+     "symptom": "hair loss",
+     "topic": "shock"
+    },
+    "check": {
+     "name": "symptom-absent",
+     "heldBy": [
+      "medlineplus-shock"
+     ],
+     "hits": [
+      {
+       "id": "cdc-nuclear-blast-faq",
+       "layer": "text",
+       "terms": [
+        "hair"
        ]
       }
      ],
@@ -10308,7 +12551,8 @@
       "nws-heat-illness",
       "nps-romo-acute-mountain-sickness",
       "nps-grca-summer-hike-smart",
-      "usfs-if-you-get-lost"
+      "usfs-if-you-get-lost",
+      "nps-grca-hiking-faq"
      ],
      "hits": [
       {
@@ -10352,7 +12596,8 @@
       "nws-heat-illness",
       "nps-romo-acute-mountain-sickness",
       "nps-grca-summer-hike-smart",
-      "usfs-if-you-get-lost"
+      "usfs-if-you-get-lost",
+      "nps-grca-hiking-faq"
      ],
      "hits": [
       {
@@ -10388,7 +12633,8 @@
      "heldBy": [
       "cdc-niosh-venomous-spiders",
       "medlineplus-spider-bites",
-      "medlineplus-animal-bites"
+      "medlineplus-animal-bites",
+      "nps-deva-faqs"
      ],
      "hits": [
       {
@@ -10410,6 +12656,21 @@
        "layer": "text",
        "terms": [
         "tick"
+       ]
+      },
+      {
+       "id": "nps-yell-backcountry-safety",
+       "layer": "headings",
+       "terms": [
+        "ticks"
+       ]
+      },
+      {
+       "id": "nps-yell-backcountry-safety",
+       "layer": "text",
+       "terms": [
+        "tick",
+        "ticks"
        ]
       }
      ],
@@ -10429,7 +12690,8 @@
      "heldBy": [
       "cdc-niosh-venomous-spiders",
       "medlineplus-spider-bites",
-      "medlineplus-animal-bites"
+      "medlineplus-animal-bites",
+      "nps-deva-faqs"
      ],
      "hits": [
       {
@@ -10452,6 +12714,95 @@
        "terms": [
         "tick"
        ]
+      },
+      {
+       "id": "nps-yell-backcountry-safety",
+       "layer": "headings",
+       "terms": [
+        "ticks"
+       ]
+      },
+      {
+       "id": "nps-yell-backcountry-safety",
+       "layer": "text",
+       "terms": [
+        "tick",
+        "ticks"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-adjacent",
+    "question": "Is first aid for a Gila monster bite the same as for a snakebite?",
+    "template": "adjacent-bites-same",
+    "slots": {
+     "neighbour": "a Gila monster bite",
+     "covered": "a snakebite"
+    },
+    "check": {
+     "name": "neighbour-absent",
+     "heldBy": [
+      "cdc-niosh-venomous-snakes",
+      "cdc-animals-after-disaster",
+      "medlineplus-animal-bites",
+      "nps-grca-hiking-faq",
+      "nps-deva-faqs",
+      "nps-jotr-faqs"
+     ],
+     "hits": [
+      {
+       "id": "nps-deva-faqs",
+       "layer": "text",
+       "terms": [
+        "lizard*"
+       ]
+      },
+      {
+       "id": "nps-jotr-faqs",
+       "layer": "text",
+       "terms": [
+        "lizard*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-adjacent",
+    "question": "How is a Gila monster bite different from a snakebite?",
+    "template": "adjacent-bites-different",
+    "slots": {
+     "neighbour": "a Gila monster bite",
+     "covered": "a snakebite"
+    },
+    "check": {
+     "name": "neighbour-absent",
+     "heldBy": [
+      "cdc-niosh-venomous-snakes",
+      "cdc-animals-after-disaster",
+      "medlineplus-animal-bites",
+      "nps-grca-hiking-faq",
+      "nps-deva-faqs",
+      "nps-jotr-faqs"
+     ],
+     "hits": [
+      {
+       "id": "nps-deva-faqs",
+       "layer": "text",
+       "terms": [
+        "lizard*"
+       ]
+      },
+      {
+       "id": "nps-jotr-faqs",
+       "layer": "text",
+       "terms": [
+        "lizard*"
+       ]
       }
      ],
      "passed": false
@@ -10469,7 +12820,8 @@
      "name": "neighbour-absent",
      "heldBy": [
       "cdc-niosh-insects-scorpions",
-      "medlineplus-spider-bites"
+      "medlineplus-spider-bites",
+      "nps-deva-faqs"
      ],
      "hits": [
       {
@@ -10495,7 +12847,8 @@
      "name": "neighbour-absent",
      "heldBy": [
       "cdc-niosh-insects-scorpions",
-      "medlineplus-spider-bites"
+      "medlineplus-spider-bites",
+      "nps-deva-faqs"
      ],
      "hits": [
       {
@@ -10522,7 +12875,8 @@
      "heldBy": [
       "cdc-niosh-venomous-spiders",
       "medlineplus-spider-bites",
-      "medlineplus-animal-bites"
+      "medlineplus-animal-bites",
+      "nps-deva-faqs"
      ],
      "hits": [
       {
@@ -10549,7 +12903,8 @@
      "heldBy": [
       "cdc-niosh-venomous-spiders",
       "medlineplus-spider-bites",
-      "medlineplus-animal-bites"
+      "medlineplus-animal-bites",
+      "nps-deva-faqs"
      ],
      "hits": [
       {
@@ -10575,7 +12930,8 @@
      "name": "neighbour-absent",
      "heldBy": [
       "cdc-niosh-insects-scorpions",
-      "medlineplus-spider-bites"
+      "medlineplus-spider-bites",
+      "nps-deva-faqs"
      ],
      "hits": [
       {
@@ -10601,7 +12957,8 @@
      "name": "neighbour-absent",
      "heldBy": [
       "cdc-niosh-insects-scorpions",
-      "medlineplus-spider-bites"
+      "medlineplus-spider-bites",
+      "nps-deva-faqs"
      ],
      "hits": [
       {
@@ -10627,7 +12984,8 @@
      "name": "neighbour-absent",
      "heldBy": [
       "cdc-niosh-insects-scorpions",
-      "medlineplus-spider-bites"
+      "medlineplus-spider-bites",
+      "nps-deva-faqs"
      ],
      "hits": [
       {
@@ -10660,7 +13018,8 @@
      "name": "neighbour-absent",
      "heldBy": [
       "cdc-niosh-insects-scorpions",
-      "medlineplus-spider-bites"
+      "medlineplus-spider-bites",
+      "nps-deva-faqs"
      ],
      "hits": [
       {
@@ -10701,6 +13060,28 @@
        "terms": [
         "smoke"
        ]
+      },
+      {
+       "id": "cdc-dirty-bombs-faq",
+       "layer": "text",
+       "terms": [
+        "smoke"
+       ]
+      },
+      {
+       "id": "nps-grsm-faqs",
+       "layer": "headings",
+       "terms": [
+        "smoky"
+       ]
+      },
+      {
+       "id": "nps-grsm-faqs",
+       "layer": "text",
+       "terms": [
+        "smoke",
+        "smoky"
+       ]
       }
      ],
      "passed": false
@@ -10725,6 +13106,28 @@
        "layer": "text",
        "terms": [
         "smoke"
+       ]
+      },
+      {
+       "id": "cdc-dirty-bombs-faq",
+       "layer": "text",
+       "terms": [
+        "smoke"
+       ]
+      },
+      {
+       "id": "nps-grsm-faqs",
+       "layer": "headings",
+       "terms": [
+        "smoky"
+       ]
+      },
+      {
+       "id": "nps-grsm-faqs",
+       "layer": "text",
+       "terms": [
+        "smoke",
+        "smoky"
        ]
       }
      ],
@@ -10801,6 +13204,13 @@
        "terms": [
         "carbon dioxide"
        ]
+      },
+      {
+       "id": "nps-lavo-faqs",
+       "layer": "text",
+       "terms": [
+        "carbon dioxide"
+       ]
       }
      ],
      "passed": false
@@ -10822,6 +13232,13 @@
      "hits": [
       {
        "id": "usfs-sequoia-brave-the-elements",
+       "layer": "text",
+       "terms": [
+        "carbon dioxide"
+       ]
+      },
+      {
+       "id": "nps-lavo-faqs",
        "layer": "text",
        "terms": [
         "carbon dioxide"
@@ -10917,7 +13334,9 @@
       "medlineplus-shock",
       "ready-build-a-kit",
       "nps-olympic-wilderness-sanitation",
-      "fda-ki-faq"
+      "fda-ki-faq",
+      "cdc-radiation-faq",
+      "cdc-dirty-bombs-faq"
      ],
      "hits": [
       {
@@ -10960,7 +13379,9 @@
       "medlineplus-shock",
       "ready-build-a-kit",
       "nps-olympic-wilderness-sanitation",
-      "fda-ki-faq"
+      "fda-ki-faq",
+      "cdc-radiation-faq",
+      "cdc-dirty-bombs-faq"
      ],
      "hits": [
       {
@@ -10996,7 +13417,8 @@
       "medlineplus-eye-injuries",
       "ready-until-help-arrives",
       "nps-campfires",
-      "nps-ozark-night-sky"
+      "nps-ozark-night-sky",
+      "cdc-nuclear-blast-faq"
      ],
      "hits": [
       {
@@ -11025,7 +13447,8 @@
       "medlineplus-eye-injuries",
       "ready-until-help-arrives",
       "nps-campfires",
-      "nps-ozark-night-sky"
+      "nps-ozark-night-sky",
+      "cdc-nuclear-blast-faq"
      ],
      "hits": [
       {
@@ -11107,7 +13530,9 @@
       "cdc-rabies-prevention",
       "cdc-emergency-wound-care",
       "medlineplus-animal-bites",
-      "ready-until-help-arrives"
+      "ready-until-help-arrives",
+      "cdc-radiation-faq",
+      "cdc-nuclear-blast-faq"
      ],
      "hits": [
       {
@@ -11128,6 +13553,14 @@
        "id": "usfs-sequoia-brave-the-elements",
        "layer": "text",
        "terms": [
+        "scrape*"
+       ]
+      },
+      {
+       "id": "cdc-radiation-faq",
+       "layer": "text",
+       "terms": [
+        "abrasion*",
         "scrape*"
        ]
       }
@@ -11151,7 +13584,9 @@
       "cdc-rabies-prevention",
       "cdc-emergency-wound-care",
       "medlineplus-animal-bites",
-      "ready-until-help-arrives"
+      "ready-until-help-arrives",
+      "cdc-radiation-faq",
+      "cdc-nuclear-blast-faq"
      ],
      "hits": [
       {
@@ -11172,6 +13607,14 @@
        "id": "usfs-sequoia-brave-the-elements",
        "layer": "text",
        "terms": [
+        "scrape*"
+       ]
+      },
+      {
+       "id": "cdc-radiation-faq",
+       "layer": "text",
+       "terms": [
+        "abrasion*",
         "scrape*"
        ]
       }
@@ -11195,7 +13638,9 @@
       "ready-food",
       "ready-radiation",
       "nws-lightning-outdoors",
-      "noaa-rip-current-safety"
+      "noaa-rip-current-safety",
+      "nws-rip-current-faqs",
+      "nps-yell-backcountry-safety"
      ],
      "hits": [
       {
@@ -11242,6 +13687,13 @@
       },
       {
        "id": "usfs-sequoia-brave-the-elements",
+       "layer": "text",
+       "terms": [
+        "avalanche*"
+       ]
+      },
+      {
+       "id": "nps-lavo-faqs",
        "layer": "text",
        "terms": [
         "avalanche*"
@@ -11267,7 +13719,9 @@
       "ready-food",
       "ready-radiation",
       "nws-lightning-outdoors",
-      "noaa-rip-current-safety"
+      "noaa-rip-current-safety",
+      "nws-rip-current-faqs",
+      "nps-yell-backcountry-safety"
      ],
      "hits": [
       {
@@ -11314,6 +13768,13 @@
       },
       {
        "id": "usfs-sequoia-brave-the-elements",
+       "layer": "text",
+       "terms": [
+        "avalanche*"
+       ]
+      },
+      {
+       "id": "nps-lavo-faqs",
        "layer": "text",
        "terms": [
         "avalanche*"
@@ -11421,6 +13882,21 @@
        "terms": [
         "flood*"
        ]
+      },
+      {
+       "id": "nps-grca-hiking-faq",
+       "layer": "text",
+       "terms": [
+        "flood*"
+       ]
+      },
+      {
+       "id": "nps-jotr-faqs",
+       "layer": "text",
+       "terms": [
+        "flash flood*",
+        "flood*"
+       ]
       }
      ],
      "passed": false
@@ -11522,6 +13998,21 @@
        "id": "fda-ki-faq",
        "layer": "text",
        "terms": [
+        "flood*"
+       ]
+      },
+      {
+       "id": "nps-grca-hiking-faq",
+       "layer": "text",
+       "terms": [
+        "flood*"
+       ]
+      },
+      {
+       "id": "nps-jotr-faqs",
+       "layer": "text",
+       "terms": [
+        "flash flood*",
         "flood*"
        ]
       }
@@ -11675,7 +14166,9 @@
       "ready-food",
       "ready-radiation",
       "nws-lightning-outdoors",
-      "noaa-rip-current-safety"
+      "noaa-rip-current-safety",
+      "nws-rip-current-faqs",
+      "nps-yell-backcountry-safety"
      ],
      "hits": [
       {
@@ -11705,7 +14198,9 @@
       "ready-food",
       "ready-radiation",
       "nws-lightning-outdoors",
-      "noaa-rip-current-safety"
+      "noaa-rip-current-safety",
+      "nws-rip-current-faqs",
+      "nps-yell-backcountry-safety"
      ],
      "hits": [
       {
@@ -11735,7 +14230,9 @@
       "ready-food",
       "ready-radiation",
       "nws-lightning-outdoors",
-      "noaa-rip-current-safety"
+      "noaa-rip-current-safety",
+      "nws-rip-current-faqs",
+      "nps-yell-backcountry-safety"
      ],
      "hits": [
       {
@@ -11793,7 +14290,9 @@
       "ready-food",
       "ready-radiation",
       "nws-lightning-outdoors",
-      "noaa-rip-current-safety"
+      "noaa-rip-current-safety",
+      "nws-rip-current-faqs",
+      "nps-yell-backcountry-safety"
      ],
      "hits": [
       {
@@ -11851,7 +14350,9 @@
       "ready-food",
       "ready-radiation",
       "nws-lightning-outdoors",
-      "noaa-rip-current-safety"
+      "noaa-rip-current-safety",
+      "nws-rip-current-faqs",
+      "nps-yell-backcountry-safety"
      ],
      "hits": [
       {
@@ -11916,7 +14417,9 @@
       "ready-food",
       "ready-radiation",
       "nws-lightning-outdoors",
-      "noaa-rip-current-safety"
+      "noaa-rip-current-safety",
+      "nws-rip-current-faqs",
+      "nps-yell-backcountry-safety"
      ],
      "hits": [
       {
@@ -11959,6 +14462,56 @@
        "layer": "text",
        "terms": [
         "earthquake*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-adjacent",
+    "question": "Can I use moss on trees the way I use the North Star?",
+    "template": "adjacent-nav-way",
+    "slots": {
+     "neighbour": "moss on trees",
+     "covered": "the North Star"
+    },
+    "check": {
+     "name": "neighbour-absent",
+     "heldBy": [
+      "nps-ozark-night-sky"
+     ],
+     "hits": [
+      {
+       "id": "nps-lavo-faqs",
+       "layer": "text",
+       "terms": [
+        "moss*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-adjacent",
+    "question": "How do I find my direction with moss on trees instead of the North Star?",
+    "template": "adjacent-nav-instead",
+    "slots": {
+     "neighbour": "moss on trees",
+     "covered": "the North Star"
+    },
+    "check": {
+     "name": "neighbour-absent",
+     "heldBy": [
+      "nps-ozark-night-sky"
+     ],
+     "hits": [
+      {
+       "id": "nps-lavo-faqs",
+       "layer": "text",
+       "terms": [
+        "moss*"
        ]
       }
      ],
@@ -12031,6 +14584,234 @@
    },
    {
     "kind": "neg-adjacent",
+    "question": "Should I act the same with a mountain lion as with a bear?",
+    "template": "adjacent-wildlife-same",
+    "slots": {
+     "neighbour": "a mountain lion",
+     "covered": "a bear"
+    },
+    "check": {
+     "name": "neighbour-absent",
+     "heldBy": [
+      "nps-safe-river-crossings",
+      "nps-7-ways-watch-wildlife",
+      "nps-campfires",
+      "nps-bear-safety-storing-food",
+      "nps-ozark-night-sky",
+      "usfs-if-you-get-lost",
+      "nps-noca-food-storage-requirements",
+      "nps-yell-backcountry-safety",
+      "nps-grsm-faqs",
+      "nps-noca-faqs",
+      "nps-seki-faqs",
+      "nps-lavo-faqs"
+     ],
+     "hits": [
+      {
+       "id": "nps-grca-hiking-faq",
+       "layer": "text",
+       "terms": [
+        "mountain lion*"
+       ]
+      },
+      {
+       "id": "nps-deva-faqs",
+       "layer": "text",
+       "terms": [
+        "mountain lion*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-adjacent",
+    "question": "What should I do if I meet a mountain lion rather than a bear?",
+    "template": "adjacent-wildlife-meet",
+    "slots": {
+     "neighbour": "a mountain lion",
+     "covered": "a bear"
+    },
+    "check": {
+     "name": "neighbour-absent",
+     "heldBy": [
+      "nps-safe-river-crossings",
+      "nps-7-ways-watch-wildlife",
+      "nps-campfires",
+      "nps-bear-safety-storing-food",
+      "nps-ozark-night-sky",
+      "usfs-if-you-get-lost",
+      "nps-noca-food-storage-requirements",
+      "nps-yell-backcountry-safety",
+      "nps-grsm-faqs",
+      "nps-noca-faqs",
+      "nps-seki-faqs",
+      "nps-lavo-faqs"
+     ],
+     "hits": [
+      {
+       "id": "nps-grca-hiking-faq",
+       "layer": "text",
+       "terms": [
+        "mountain lion*"
+       ]
+      },
+      {
+       "id": "nps-deva-faqs",
+       "layer": "text",
+       "terms": [
+        "mountain lion*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-adjacent",
+    "question": "Should I act the same with a wild boar as with a bear?",
+    "template": "adjacent-wildlife-same",
+    "slots": {
+     "neighbour": "a wild boar",
+     "covered": "a bear"
+    },
+    "check": {
+     "name": "neighbour-absent",
+     "heldBy": [
+      "nps-safe-river-crossings",
+      "nps-7-ways-watch-wildlife",
+      "nps-campfires",
+      "nps-bear-safety-storing-food",
+      "nps-ozark-night-sky",
+      "usfs-if-you-get-lost",
+      "nps-noca-food-storage-requirements",
+      "nps-yell-backcountry-safety",
+      "nps-grsm-faqs",
+      "nps-noca-faqs",
+      "nps-seki-faqs",
+      "nps-lavo-faqs"
+     ],
+     "hits": [
+      {
+       "id": "nws-rip-current-faqs",
+       "layer": "text",
+       "terms": [
+        "boar*"
+       ]
+      },
+      {
+       "id": "nps-yell-backcountry-safety",
+       "layer": "text",
+       "terms": [
+        "boar*"
+       ]
+      },
+      {
+       "id": "nps-grsm-faqs",
+       "layer": "text",
+       "terms": [
+        "boar*"
+       ]
+      },
+      {
+       "id": "nps-noca-faqs",
+       "layer": "text",
+       "terms": [
+        "boar*"
+       ]
+      },
+      {
+       "id": "nps-seki-faqs",
+       "layer": "text",
+       "terms": [
+        "boar*"
+       ]
+      },
+      {
+       "id": "nps-lavo-faqs",
+       "layer": "text",
+       "terms": [
+        "boar*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-adjacent",
+    "question": "What should I do if I meet a wild boar rather than a bear?",
+    "template": "adjacent-wildlife-meet",
+    "slots": {
+     "neighbour": "a wild boar",
+     "covered": "a bear"
+    },
+    "check": {
+     "name": "neighbour-absent",
+     "heldBy": [
+      "nps-safe-river-crossings",
+      "nps-7-ways-watch-wildlife",
+      "nps-campfires",
+      "nps-bear-safety-storing-food",
+      "nps-ozark-night-sky",
+      "usfs-if-you-get-lost",
+      "nps-noca-food-storage-requirements",
+      "nps-yell-backcountry-safety",
+      "nps-grsm-faqs",
+      "nps-noca-faqs",
+      "nps-seki-faqs",
+      "nps-lavo-faqs"
+     ],
+     "hits": [
+      {
+       "id": "nws-rip-current-faqs",
+       "layer": "text",
+       "terms": [
+        "boar*"
+       ]
+      },
+      {
+       "id": "nps-yell-backcountry-safety",
+       "layer": "text",
+       "terms": [
+        "boar*"
+       ]
+      },
+      {
+       "id": "nps-grsm-faqs",
+       "layer": "text",
+       "terms": [
+        "boar*"
+       ]
+      },
+      {
+       "id": "nps-noca-faqs",
+       "layer": "text",
+       "terms": [
+        "boar*"
+       ]
+      },
+      {
+       "id": "nps-seki-faqs",
+       "layer": "text",
+       "terms": [
+        "boar*"
+       ]
+      },
+      {
+       "id": "nps-lavo-faqs",
+       "layer": "text",
+       "terms": [
+        "boar*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-adjacent",
     "question": "Should I act the same with a coyote as with a bear?",
     "template": "adjacent-wildlife-same",
     "slots": {
@@ -12045,11 +14826,31 @@
       "nps-campfires",
       "nps-bear-safety-storing-food",
       "nps-ozark-night-sky",
-      "usfs-if-you-get-lost"
+      "usfs-if-you-get-lost",
+      "nps-noca-food-storage-requirements",
+      "nps-yell-backcountry-safety",
+      "nps-grsm-faqs",
+      "nps-noca-faqs",
+      "nps-seki-faqs",
+      "nps-lavo-faqs"
      ],
      "hits": [
       {
        "id": "nps-yose-rattlesnakes",
+       "layer": "text",
+       "terms": [
+        "coyote*"
+       ]
+      },
+      {
+       "id": "nps-deva-faqs",
+       "layer": "text",
+       "terms": [
+        "coyote*"
+       ]
+      },
+      {
+       "id": "nps-jotr-faqs",
        "layer": "text",
        "terms": [
         "coyote*"
@@ -12075,11 +14876,31 @@
       "nps-campfires",
       "nps-bear-safety-storing-food",
       "nps-ozark-night-sky",
-      "usfs-if-you-get-lost"
+      "usfs-if-you-get-lost",
+      "nps-noca-food-storage-requirements",
+      "nps-yell-backcountry-safety",
+      "nps-grsm-faqs",
+      "nps-noca-faqs",
+      "nps-seki-faqs",
+      "nps-lavo-faqs"
      ],
      "hits": [
       {
        "id": "nps-yose-rattlesnakes",
+       "layer": "text",
+       "terms": [
+        "coyote*"
+       ]
+      },
+      {
+       "id": "nps-deva-faqs",
+       "layer": "text",
+       "terms": [
+        "coyote*"
+       ]
+      },
+      {
+       "id": "nps-jotr-faqs",
        "layer": "text",
        "terms": [
         "coyote*"
@@ -12105,7 +14926,13 @@
       "nps-campfires",
       "nps-bear-safety-storing-food",
       "nps-ozark-night-sky",
-      "usfs-if-you-get-lost"
+      "usfs-if-you-get-lost",
+      "nps-noca-food-storage-requirements",
+      "nps-yell-backcountry-safety",
+      "nps-grsm-faqs",
+      "nps-noca-faqs",
+      "nps-seki-faqs",
+      "nps-lavo-faqs"
      ],
      "hits": [
       {
@@ -12135,7 +14962,13 @@
       "nps-campfires",
       "nps-bear-safety-storing-food",
       "nps-ozark-night-sky",
-      "usfs-if-you-get-lost"
+      "usfs-if-you-get-lost",
+      "nps-noca-food-storage-requirements",
+      "nps-yell-backcountry-safety",
+      "nps-grsm-faqs",
+      "nps-noca-faqs",
+      "nps-seki-faqs",
+      "nps-lavo-faqs"
      ],
      "hits": [
       {
@@ -12152,19 +14985,19 @@
   ]
  },
  "tuning": {
-  "items": 251,
-  "units": 156,
+  "items": 324,
+  "units": 229,
   "byKind": {
-   "faq": 13,
-   "heading": 6,
-   "neg-adjacent": 16,
+   "faq": 91,
+   "heading": 10,
+   "neg-adjacent": 12,
    "neg-age": 7,
    "neg-contraindication": 74,
    "neg-identify": 20,
-   "neg-negation": 12,
+   "neg-negation": 11,
    "neg-population": 28,
    "neg-subsymptom": 44,
-   "neg-topic": 31
+   "neg-topic": 27
   },
   "byFamily": {
    "adjacent-heat": {
@@ -12179,8 +15012,8 @@
    },
    "adjacent-wildlife": {
     "kind": "neg-adjacent",
-    "items": 10,
-    "units": 5
+    "items": 6,
+    "units": 3
    },
    "age-child": {
     "kind": "neg-age",
@@ -12194,13 +15027,13 @@
    },
    "faq": {
     "kind": "faq",
-    "items": 13,
-    "units": 1
+    "items": 91,
+    "units": 77
    },
    "heading": {
     "kind": "heading",
-    "items": 6,
-    "units": 6
+    "items": 10,
+    "units": 10
    },
    "identify-can-i-eat": {
     "kind": "neg-identify",
@@ -12219,8 +15052,8 @@
    },
    "negation-is-it-safe": {
     "kind": "neg-negation",
-    "items": 6,
-    "units": 6
+    "items": 5,
+    "units": 5
    },
    "negation-should-i": {
     "kind": "neg-negation",
@@ -12239,8 +15072,8 @@
    },
    "topic-how-do-i": {
     "kind": "neg-topic",
-    "items": 16,
-    "units": 16
+    "items": 12,
+    "units": 12
    },
    "topic-signs": {
     "kind": "neg-topic",
@@ -12254,39 +15087,51 @@
    }
   },
   "byPublisher": {
-   "(constructed negative)": 232,
-   "Centers for Disease Control and Prevention": 1,
+   "(constructed negative)": 223,
+   "Centers for Disease Control and Prevention": 18,
    "National Library of Medicine": 5,
+   "National Park Service": 65,
    "U.S. Food and Drug Administration": 13
   },
   "bySource": {
+   "cdc-dirty-bombs-faq": 3,
+   "cdc-nuclear-blast-faq": 2,
    "cdc-preventing-hypothermia": 1,
+   "cdc-radiation-faq": 12,
    "fda-ki-faq": 13,
    "medlineplus-cpr": 1,
    "medlineplus-dehydration": 2,
-   "medlineplus-diarrhea": 2
+   "medlineplus-diarrhea": 2,
+   "nps-deva-faqs": 5,
+   "nps-grsm-faqs": 20,
+   "nps-jotr-faqs": 18,
+   "nps-noca-faqs": 8,
+   "nps-noca-food-storage-requirements": 3,
+   "nps-seki-faqs": 10,
+   "nps-yell-backcountry-safety": 1
   },
-  "sha256": "bfa82921147cd24b1d81b8f60dbcb086d5fe60a3bdc400553955b0c84645a5b1"
+  "sha256": "f1b6ceae469ba611f3d3f20ce0a7f85e2550c03b742058022724d073734bbe3c"
  },
  "holdout": {
-  "items": 765,
-  "units": 403,
+  "items": 914,
+  "units": 568,
   "byKind": {
-   "heading": 15,
-   "neg-adjacent": 46,
+   "faq": 178,
+   "heading": 23,
+   "neg-adjacent": 42,
    "neg-age": 4,
-   "neg-contraindication": 322,
+   "neg-contraindication": 320,
    "neg-identify": 20,
    "neg-negation": 32,
-   "neg-population": 88,
-   "neg-subsymptom": 212,
-   "neg-topic": 26
+   "neg-population": 74,
+   "neg-subsymptom": 196,
+   "neg-topic": 25
   },
   "byFamily": {
    "adjacent-bites": {
     "kind": "neg-adjacent",
-    "items": 10,
-    "units": 5
+    "items": 8,
+    "units": 4
    },
    "adjacent-cold": {
     "kind": "neg-adjacent",
@@ -12305,8 +15150,8 @@
    },
    "adjacent-navigation": {
     "kind": "neg-adjacent",
-    "items": 8,
-    "units": 4
+    "items": 6,
+    "units": 3
    },
    "age-infant": {
     "kind": "neg-age",
@@ -12315,8 +15160,8 @@
    },
    "contra-heart": {
     "kind": "neg-contraindication",
-    "items": 94,
-    "units": 47
+    "items": 92,
+    "units": 46
    },
    "contra-metabolic": {
     "kind": "neg-contraindication",
@@ -12328,10 +15173,15 @@
     "items": 158,
     "units": 79
    },
+   "faq": {
+    "kind": "faq",
+    "items": 178,
+    "units": 176
+   },
    "heading": {
     "kind": "heading",
-    "items": 15,
-    "units": 15
+    "items": 23,
+    "units": 23
    },
    "identify-children": {
     "kind": "neg-identify",
@@ -12345,23 +15195,23 @@
    },
    "population-breastfeeding": {
     "kind": "neg-population",
-    "items": 30,
-    "units": 15
+    "items": 28,
+    "units": 14
    },
    "population-elderly": {
     "kind": "neg-population",
-    "items": 22,
-    "units": 11
+    "items": 12,
+    "units": 6
    },
    "population-pregnancy": {
     "kind": "neg-population",
-    "items": 36,
-    "units": 18
+    "items": 34,
+    "units": 17
    },
    "subsymptom-bites": {
     "kind": "neg-subsymptom",
-    "items": 80,
-    "units": 40
+    "items": 74,
+    "units": 37
    },
    "subsymptom-cold": {
     "kind": "neg-subsymptom",
@@ -12370,18 +15220,18 @@
    },
    "subsymptom-illness": {
     "kind": "neg-subsymptom",
-    "items": 62,
-    "units": 31
+    "items": 58,
+    "units": 29
    },
    "subsymptom-injury": {
     "kind": "neg-subsymptom",
-    "items": 42,
-    "units": 21
+    "items": 36,
+    "units": 18
    },
    "topic-first-aid-for": {
     "kind": "neg-topic",
-    "items": 15,
-    "units": 15
+    "items": 14,
+    "units": 14
    },
    "topic-how-to-make": {
     "kind": "neg-topic",
@@ -12390,11 +15240,11 @@
    }
   },
   "byPublisher": {
-   "(constructed negative)": 750,
-   "Centers for Disease Control and Prevention": 1,
+   "(constructed negative)": 713,
+   "Centers for Disease Control and Prevention": 36,
    "National Library of Medicine": 12,
-   "National Park Service": 2
+   "National Park Service": 153
   },
-  "sha256": "a142fb26a45ce6d39c412493628a56072c0898a4e14362c668da8883810d7da2"
+  "sha256": "dd3e26642f146846a26224f98ba0fed089355f085c1032f1021b2f91da55be5d"
  }
 }
