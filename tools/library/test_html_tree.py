@@ -328,6 +328,15 @@ class ParserDisagreementTests(unittest.TestCase):
         self.assertEqual(second[0][0]["text"], "A " + html.unescape("&#128;") + " B")
         self.assertTrue(ht.compare(first, second))
 
+    def test_embed_that_swallows_text_fails_the_page(self):
+        # HTML's <embed> is a void element; libxml2 2.11 keeps it open, so the text after it ends up inside it.
+        data = b'<meta charset="utf-8"><main><p>Text <embed src="x.pdf"> after the embed.</p></main>'
+        first, second = both(data, self.RULE)
+        if first == second:
+            self.skipTest("the installed libxml2 treats <embed> as a void element")
+        self.assertEqual(second[0][0]["text"], "Text after the embed.")
+        self.assertTrue(ht.compare(first, second))
+
     def test_refusals(self):
         for markup, reason in (
                 ("<table role=presentation><tr><td>x</td></tr></table>", "layout table"),
@@ -375,6 +384,49 @@ class CalloutTests(unittest.TestCase):
                 ("div", {"role": " Alert "}, True)):
             with self.subTest(tag=tag, attrs=attrs):
                 self.assertEqual(ht.is_warning(tag, attrs), warning)
+
+
+class MediaTests(unittest.TestCase):
+    """Every skipped iframe, video, audio, object, embed or canvas in the main content leaves a note."""
+
+    RULE = ht.site("Media", ["main#content"], drop_sections=["Related Videos"])
+
+    def test_every_embed_is_noted_by_both_parsers(self):
+        rows, notes, differences, refusal = ht.check(fixture("media.html"), self.RULE)
+        self.assertIsNone(refusal)
+        self.assertEqual(differences, [])          # notes are part of the parse check
+        top, audio = ["Media Fixture"], ["Media Fixture", "Audio"]
+        self.assertEqual([n for n in notes if n["note"].startswith("embedded ")], [
+            {"note": "embedded iframe skipped", "title": "How to purify water", "host": "www.example.org",
+             "path": top},
+            {"note": "embedded audio skipped", "label": "Radio alert sample", "host": "media.example.org",
+             "path": audio},
+            {"note": "embedded video skipped", "path": audio},                      # a relative source has no host
+            {"note": "embedded object skipped", "host": "www.example.org", "path": audio},
+            {"note": "embedded embed skipped", "title": "Bleach chart", "host": "files.example.org", "path": audio},
+            {"note": "embedded canvas skipped", "path": audio},
+            {"note": "embedded iframe skipped", "title": "Hidden clip", "host": "player.example.org",
+             "path": audio},                                                         # inside a hidden region
+            {"note": "embedded iframe skipped", "host": "www.example.org", "path": top},   # in a dropped section
+        ])
+        self.assertEqual([r["text"] for r in rows], ["Watch the video below."])
+        self.assertNotIn("Outside the main content", json.dumps(notes))
+
+    def test_fda_video_is_noted(self):
+        name = "fda-power-outages-floods.html"
+        _, notes, _, _ = ht.check(fixture(name), ht.site_for(REAL[name]))
+        self.assertIn({"note": "embedded iframe skipped", "host": "www.youtube.com",
+                       "path": ["Food and Water Safety During Power Outages and Floods"]}, notes)
+
+    def test_a_missing_media_note_fails_the_page(self):
+        real = ht.stream_blocks
+
+        def without_media_notes(data, rule, charset=None):
+            return [b for b in real(data, rule, charset)
+                    if not (b[0] == "note" and b[1]["note"].startswith("embedded"))]
+        with mock.patch.object(ht, "stream_blocks", without_media_notes):
+            _, _, differences, _ = ht.check(fixture("media.html"), self.RULE)
+        self.assertIn("notes", {d["field"] for d in differences})
 
 
 class TableGridTests(unittest.TestCase):

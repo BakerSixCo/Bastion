@@ -79,6 +79,9 @@ CALM_WORDS = {"info", "success", "notice"}
 WARNING_TAGS = {"div", "section", "article", "p", "blockquote", "aside"}
 BULLET = "•"
 CLASS_SPLIT = re.compile(r"[ \t\n\r\f]+")
+# Embedded media are never carded but always noted ("embedded video skipped"), so a section whose substance is a
+# video cannot pass as complete.
+MEDIA = {"iframe", "video", "audio", "object", "embed", "canvas"}
 
 
 class Refused(Exception):
@@ -283,9 +286,11 @@ def assemble(blocks, rule):
                 continue
             path.append((level, text))
             continue
-        if dropping is not None:
-            continue
         here = [t for _, t in path]
+        if dropping is not None:
+            if kind == "note" and block[1]["note"].startswith("embedded "):
+                notes.append(dict(block[1], path=here))       # media in a left-out section are still noted
+            continue
         if kind == "note":
             notes.append(dict(block[1], path=here))
             continue
@@ -320,12 +325,32 @@ def assemble(blocks, rule):
     return rows, notes
 
 
+def collapsed(value):
+    return " ".join(part for part in CLASS_SPLIT.split(value or "") if part)
+
+
 def image_note(attrs):
     alt = attrs.get("alt")
     if alt is None:
         return {"note": "image skipped", "alt": None}
-    alt = " ".join(part for part in CLASS_SPLIT.split(alt) if part)
+    alt = collapsed(alt)
     return {"note": "image skipped", "alt": alt} if alt else None
+
+
+def media_note(tag, attrs):
+    """An embedded iframe, video, audio, object, embed or canvas: its title, aria-label and source host, if any."""
+    note = {"note": f"embedded {tag} skipped"}
+    for key, name in (("title", "title"), ("label", "aria-label")):
+        if collapsed(attrs.get(name)):
+            note[key] = collapsed(attrs.get(name))
+    source = next((attrs[name] for name in ("src", "data", "data-src") if collapsed(attrs.get(name))), "")
+    try:
+        host = urlsplit(source.strip(WS)).hostname
+    except ValueError:
+        host = None
+    if host:
+        note["host"] = host
+    return note
 
 
 # ---------------------------------------------------------------------------------------------------------------
@@ -446,9 +471,17 @@ class TreeWalk:
                 self.text(child.tail)
 
     # elements
+    def kept(self, element):
+        """False for an element that is left out, after noting what that leaves out."""
+        if not left_out(element.tag, element.attrib, self.rule):
+            return True
+        for media in element.iter(*MEDIA):      # the element itself, and media inside a left-out region
+            self.blocks.append(("note", media_note(media.tag, media.attrib)))
+        return False
+
     def element(self, element):
         tag, attrs = element.tag, element.attrib
-        if left_out(tag, attrs, self.rule):
+        if not self.kept(element):
             return
         if tag == "img":
             note = image_note(attrs)
@@ -611,7 +644,7 @@ class TreeWalk:
             cells = []
             stray(tr.text)
             for cell in tr:
-                if isinstance(cell.tag, str) and not left_out(cell.tag, cell.attrib, self.rule):
+                if isinstance(cell.tag, str) and self.kept(cell):
                     if cell.tag not in ("td", "th"):
                         raise Refused(f"<{cell.tag}> inside a table row")
                     span = (max(1, min(1000, html_int(cell.get("colspan"), 1))),
@@ -623,14 +656,14 @@ class TreeWalk:
         stray(element.text)
         for child in element:
             tag = child.tag
-            if isinstance(tag, str) and not left_out(tag, child.attrib, self.rule):
+            if isinstance(tag, str) and self.kept(child):
                 if tag == "caption":
                     caption = self.container(child, "caption") or None
                 elif tag in ("thead", "tbody", "tfoot"):
                     stray(child.text)
                     group = {"thead": head, "tbody": body, "tfoot": foot}[tag]
                     for tr in child:
-                        if isinstance(tr.tag, str) and not left_out(tr.tag, tr.attrib, self.rule):
+                        if isinstance(tr.tag, str) and self.kept(tr):
                             if tr.tag != "tr":
                                 raise Refused(f"<{tr.tag}> inside a table section")
                             group.append(row(tr))
@@ -768,6 +801,8 @@ class StreamWalk(HTMLParser):
         frame = Frame(tag)
         if self.skip:
             frame.role = "hidden"
+            if tag in MEDIA:                    # media inside a left-out region are noted too
+                self.blocks.append(("note", media_note(tag, attributes)))
         elif not self.region and not hit:
             frame.role = "outside"
         else:
@@ -777,6 +812,8 @@ class StreamWalk(HTMLParser):
             if left_out(tag, attributes, self.rule):
                 frame.skipped, frame.role = True, "hidden"
                 self.skip += 1
+                if tag in MEDIA:
+                    self.blocks.append(("note", media_note(tag, attributes)))
             else:
                 self.start(frame, tag, attributes)
         if tag in VOID:
