@@ -3,8 +3,8 @@
 Run: python -I tools/knowledge/source-pilot/test_questions.py
 
 Logic tests run on any Python. The committed tuning set and manifest are checked when present. The rebuild test needs
-lxml (tools/.venv-docling), the snapshots (files/ beside the register, or BASTION_SOURCE_FILES) and html_tree.py
-(tools/library, or BASTION_HTML_TREE until html-tree-1 merges); without them it is skipped. No test prints a holdout
+lxml (tools/.venv-docling) and the snapshots (files/ beside the register, or BASTION_SOURCE_FILES); without them it
+is skipped. No test prints a holdout
 item: the sealed file is only hashed.
 """
 import hashlib
@@ -50,6 +50,14 @@ def faq_rows():
 
 def page(id, title="", headings=(), text="", held=False):
     return q.PilotPage(id, title, list(headings), text, held)
+
+
+class SectionRows(unittest.TestCase):
+    def test_rows_come_from_the_repositorys_html_tree(self):
+        self.assertEqual(Path(q.html_tree.__file__).resolve(), q.HTML_TREE.resolve())
+
+    def test_a_pdf_has_no_rows_yet(self):
+        self.assertEqual(q.section_rows(entry(format="pdf"), HERE, HERE)[0], None)
 
 
 class Positives(unittest.TestCase):
@@ -334,6 +342,8 @@ class Committed(unittest.TestCase):
             self.assertEqual(sum(part["byPublisher"].values()), part["items"])
             self.assertTrue(re.fullmatch(r"[0-9a-f]{64}", part["sha256"]))
         self.assertEqual(self.manifest["inputs"]["register"], q.text_sha256(q.REGISTER))
+        self.assertEqual(self.manifest["inputs"]["htmlTree"], q.text_sha256(q.HTML_TREE))
+        self.assertEqual(self.manifest["inputs"]["htmlTreeFrom"], "tools/library/html_tree.py")
         share = self.manifest["tuning"]["items"] / (self.manifest["tuning"]["items"] + self.manifest["holdout"]["items"])
         self.assertLess(abs(share - q.TUNING_SHARE), 0.05)
         if q.SEALED.is_file():               # hashed only, never read as items here
@@ -372,29 +382,26 @@ class Committed(unittest.TestCase):
             self.assertFalse(item["check"]["passed"])
 
 
-def rebuild_inputs():
+def snapshot_folder():
+    """(folder, None), or (None, why the rebuild cannot run here)."""
     files = Path(os.environ.get("BASTION_SOURCE_FILES") or q.FILES)
-    tree = os.environ.get("BASTION_HTML_TREE")
     try:
         import lxml  # noqa: F401
     except ImportError:
         return None, "lxml not installed (use tools/.venv-docling)"
     if not files.is_dir():
         return None, "snapshot folder not found (set BASTION_SOURCE_FILES)"
-    if not (Path(tree) if tree else q.HTML_TREE_HOME / "html_tree.py").exists():
-        return None, "html_tree.py not found (set BASTION_HTML_TREE until html-tree-1 merges)"
-    return (files, tree), None
+    return files, None
 
 
 class Rebuild(unittest.TestCase):
     def test_a_rebuild_gives_the_committed_tuning_set_and_holdout_hash(self):
-        inputs, why = rebuild_inputs()
-        if inputs is None:
+        files, why = snapshot_folder()
+        if files is None:
             self.skipTest(why)
         if not q.MANIFEST.is_file():
             self.skipTest("no committed manifest yet")
-        files, tree = inputs
-        tuning, holdout, manifest = q.build(q.REGISTER, files, tree)
+        tuning, holdout, manifest = q.build(q.REGISTER, files)
         with tempfile.TemporaryDirectory() as folder:
             folder = Path(folder)
             written = q.write(tuning, holdout, manifest, folder / "t.jsonl", folder / "h.jsonl", folder / "m.json")

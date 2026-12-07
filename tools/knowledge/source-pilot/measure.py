@@ -195,7 +195,6 @@ def main(argv=None):
     parser.add_argument("--set", type=Path, default=questions.TUNING, help="question set (default: the tuning set)")
     parser.add_argument("--register", type=Path, default=questions.REGISTER)
     parser.add_argument("--files", type=Path, default=questions.FILES, help="snapshot folder")
-    parser.add_argument("--html-tree", type=Path, help="folder holding html_tree.py (until html-tree-1 merges)")
     parser.add_argument("-k", type=int, default=5, help="candidates the phone lists (default 5)")
     parser.add_argument("--min-overlap", type=int, default=1, help="baseline: shared words needed to list a section")
     parser.add_argument("--json", type=Path, help="write the full result (per item) here")
@@ -208,7 +207,7 @@ def main(argv=None):
     except PermissionError as error:
         print(f"measure: {error}", file=sys.stderr)
         return 2
-    universe = questions.section_universe(args.register, args.files, args.html_tree)
+    universe = questions.section_universe(args.register, args.files)
     stale = stale_labels(items, universe)
     if stale:
         print(f"measure: {len(stale)} answer section(s) are not in the current html_tree rows; rebuild the question "

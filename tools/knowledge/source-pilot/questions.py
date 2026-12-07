@@ -40,8 +40,8 @@ gitignored), stratified by kind and source (positives: kind and register entry; 
 of one slot topic on the same side). The holdout is never printed; questions-manifest.json records only its SHA-256
 and its counts by kind and by publisher.
 
-Section rows come from tools/library/html_tree.py. Until html-tree-1 merges, --html-tree names a folder holding a copy
-of html_tree.py and pack.py (outside git); after the merge, the default (tools/library) needs no argument.
+Section rows come from tools/library/html_tree.py (task html-tree-1), imported directly. Reading a page needs lxml
+(tools/.venv-docling); importing it does not.
 """
 from __future__ import annotations
 
@@ -49,7 +49,6 @@ import argparse
 from dataclasses import dataclass, field
 import hashlib
 from html.parser import HTMLParser
-import importlib
 import json
 import math
 from pathlib import Path
@@ -63,7 +62,10 @@ FILES = HERE / "files"
 TUNING = HERE / "questions-tuning.jsonl"
 MANIFEST = HERE / "questions-manifest.json"
 SEALED = HERE / ".sealed" / "holdout.jsonl"
-HTML_TREE_HOME = ROOT / "tools" / "library"
+HTML_TREE = ROOT / "tools" / "library" / "html_tree.py"
+
+sys.path.insert(0, str(HTML_TREE.parent))
+import html_tree  # noqa: E402  section rows: publisher HTML into heading-path rows, checked by two parsers
 
 SEED = "source-questions-1 2026-12-07"
 TUNING_SHARE = 0.3
@@ -100,19 +102,11 @@ def label(entry, path):
 # ---------------------------------------------------------------------------------------------------------------
 # Section rows (html_tree.py)
 
-def html_tree_module(folder=None):
-    """html_tree (task html-tree-1). After the merge it is tools/library/html_tree.py; until then `folder` is a copy."""
-    home = str(Path(folder).resolve()) if folder else str(HTML_TREE_HOME)
-    if home not in sys.path:
-        sys.path.insert(0, home)
-    return importlib.import_module("html_tree")
-
-
-def section_rows(tree, entry, register_dir, files_dir):
+def section_rows(entry, register_dir, files_dir):
     """(rows, reason): html_tree's rows for one register entry, or None and why there are none."""
     if entry.get("format") != "html":
         return None, "not HTML: PDF section rows come from the Docling route, not built for the pilot"
-    result, rows = tree.page(entry, register_dir, files_dir)
+    result, rows = html_tree.page(entry, register_dir, files_dir)
     if not rows:
         return None, "html_tree: " + str(result.get("reason") or "no rows")
     return rows, None
@@ -126,16 +120,15 @@ def sections_of(entry, rows):
     return [label(entry, path) for path in seen]
 
 
-def section_universe(register_path=REGISTER, files_dir=FILES, html_tree_dir=None):
+def section_universe(register_path=REGISTER, files_dir=FILES):
     """Every section a card could come from: html_tree's sections of each carded (not withheld) page, each with its
     register title. Pages without section rows give none."""
     register = json.loads(Path(register_path).read_text(encoding="utf-8"))
-    tree = html_tree_module(html_tree_dir)
     out = []
     for entry in register["entries"]:
         if withheld(entry):
             continue
-        rows, _ = section_rows(tree, entry, Path(register_path).parent, Path(files_dir))
+        rows, _ = section_rows(entry, Path(register_path).parent, Path(files_dir))
         for section in sections_of(entry, rows or []):
             out.append(dict(section, title=entry["title"]))
     return out
@@ -917,24 +910,15 @@ def text_sha256(path):
     return hashlib.sha256(Path(path).read_bytes().replace(b"\r\n", b"\n")).hexdigest()
 
 
-def html_tree_origin(tree):
-    """Where html_tree.py came from, without a machine path: its repository path, or a note for an outside copy."""
-    try:
-        return Path(tree.__file__).resolve().relative_to(ROOT).as_posix()
-    except ValueError:
-        return "a copy of tools/library/html_tree.py from claude/html-tree-1 (not merged), outside the repository"
-
-
-def build(register_path, files_dir, html_tree_dir=None):
+def build(register_path, files_dir):
     """Everything the run makes, in memory: (tuning, holdout, manifest without the file hashes)."""
     register = json.loads(Path(register_path).read_text(encoding="utf-8"))
     entries = register["entries"]
-    tree = html_tree_module(html_tree_dir)
     pages = pilot_pages(entries, files_dir)
     texts = {page.id: page.text for page in pages}
     positives, dropped_positives, page_report = [], [], []
     for entry in entries:
-        rows, reason = section_rows(tree, entry, Path(register_path).parent, Path(files_dir))
+        rows, reason = section_rows(entry, Path(register_path).parent, Path(files_dir))
         record = {"id": entry["id"], "publisher": entry["publisher"], "withheld": withheld(entry)}
         if rows is None:
             page_report.append(dict(record, sections=0, positives=0, skipped=reason))
@@ -962,8 +946,8 @@ def build(register_path, files_dir, html_tree_dir=None):
         "about": "Question sets for the source-card pilot (questions.py). The tuning set is questions-tuning.jsonl; the "
                  "holdout is .sealed/holdout.jsonl (gitignored, never printed): only its SHA-256 and counts are here.",
         "seed": SEED, "tuningShare": TUNING_SHARE,
-        "inputs": {"register": text_sha256(register_path), "htmlTree": text_sha256(tree.__file__),
-                   "htmlTreeFrom": html_tree_origin(tree)},
+        "inputs": {"register": text_sha256(register_path), "htmlTree": text_sha256(HTML_TREE),
+                   "htmlTreeFrom": HTML_TREE.relative_to(ROOT).as_posix()},
         "pages": page_report,
         "candidates": {"positives": len(positives) + len(dropped_positives),
                        "negatives": len(negative_items) + len(dropped_negatives)},
@@ -1011,14 +995,12 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--register", type=Path, default=REGISTER)
     parser.add_argument("--files", type=Path, default=FILES, help="snapshot folder (lay-sources-1's files/)")
-    parser.add_argument("--html-tree", type=Path, help="folder holding html_tree.py and pack.py, until html-tree-1 "
-                                                       "merges (default: tools/library)")
     parser.add_argument("--tuning", type=Path, default=TUNING)
     parser.add_argument("--sealed", type=Path, default=SEALED)
     parser.add_argument("--manifest", type=Path, default=MANIFEST)
     args = parser.parse_args(argv)
     sys.stdout.reconfigure(errors="backslashreplace")
-    tuning, holdout, manifest = build(args.register, args.files, args.html_tree)
+    tuning, holdout, manifest = build(args.register, args.files)
     manifest = write(tuning, holdout, manifest, args.tuning, args.sealed, args.manifest)
     print(summary(manifest))
     return 0
