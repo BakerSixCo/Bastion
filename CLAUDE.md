@@ -258,8 +258,9 @@ JDK 25 — set `JAVA_HOME` to the installed Temurin 21
 - **Source cards, no reviewers (owner 2026-12-06: "I'm not going to pay anyone. Find a better solution"):** BASTION
   stops writing card text. Cards show one whole section of a current official publication, unchanged, with source,
   edition and page; we add only the question wordings (`docs/source-cards-design.md`, build-sheet decision 17). Never
-  ship a cut-down or reworded version of a source; no medical text of ours ships. Written cards are retired once
-  rebuilt as source cards.
+  ship a cut-down or reworded version of a source; no medical text of ours ships. The phone never shows one card as
+  the answer: the user picks from a short list with source, audience and date (trinity 12-06, 2/3). Written cards are
+  retired once rebuilt as source cards.
 - **IDENTIFY (owner 2026-11-28):** a question whether one particular wild mushroom, plant or berry the asker has is
   safe to eat gets `NO_ANSWER` before any search or model call (`CheckedAnswer.isSpecimenEdibility`): text cannot
   identify a specimen. Added after trap `o05` was shown an answer on the 20,000-candidate search. General questions

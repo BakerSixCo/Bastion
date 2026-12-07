@@ -307,9 +307,11 @@ with Meshtastic and ATAK").
     stops writing card text.** A source card shows one whole section of a current official publication, unchanged,
     with its source, edition and page; BASTION adds only the question wordings it answers. Standard method:
     extractive over abstractive text for high-stakes content, whole-topic reuse, a reference library's split (the
-    publisher answers for the words, the library for the shelf). Code gates (verbatim, whole, stands alone, current,
-    audience, length, match) must catch 100% of planted defects; matches keep the wrong-card bound, measured on a
-    holdout labelled by three model families for relevance only. The 55 written cards are rebuilt as source cards and
+    publisher answers for the words, the library for the shelf). Code gates (verbatim, parse check against the PDF, whole
+    with inherited context, stands alone, current, lay audience, rights) must catch 100% of planted defects. The phone
+    never shows one card as the answer: the user picks from a short list showing source, audience and date, and
+    "No matching source found" when nothing fits. That list is measured by menu recall and false matches, on publisher
+    FAQs and negatives built to be not covered, never by model labels (trinity 12-06, `docs/kb-research/source-cards-trinity/`). The 55 written cards are rebuilt as source cards and
     retired; "without a clinician, no medical card ships" stays true because no medical text of ours ships. Radio
     sends a source unit only if the whole unit fits one message. Volunteer feedback is welcome, never required.
 
