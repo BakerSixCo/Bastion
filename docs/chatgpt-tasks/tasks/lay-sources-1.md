@@ -1,7 +1,7 @@
 ---
 id: lay-sources-1
 lane: B
-status: parked  # Claude is building this on claude/lay-sources-1 (owner 12-07: "as quickly and as accurately as possible")
+status: done  # blessed 12-07 (Claude): merged from claude/lay-sources-1 (47799d6b)
 order: 1
 branch: claude/lay-sources-1
 updated: 2026-12-07 06:55

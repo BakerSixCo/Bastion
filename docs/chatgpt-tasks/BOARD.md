@@ -16,7 +16,6 @@ open tasks top to bottom; `checkin.py` prints the lane's list with live progress
 
 ## Lane B
 
-- Parked: [lay-sources-1](tasks/lay-sources-1.md)
 - Parked: [lib-overlap-5](tasks/lib-overlap-5.md)
 - Parked: [library-coverage-map-1](tasks/library-coverage-map-1.md)
 - Parked: [source-questions-1](tasks/source-questions-1.md)
@@ -35,4 +34,4 @@ open tasks top to bottom; `checkin.py` prints the lane's list with live progress
 - Parked: [natural-defects-1](tasks/natural-defects-1.md)
 - Parked: [source-cards-1](tasks/source-cards-1.md)
 
-Done: 17 task files (status `done`).
+Done: 18 task files (status `done`).
