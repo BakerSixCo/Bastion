@@ -216,17 +216,31 @@
      "units": 11
     }
    }
+  },
+  "paraphrases": {
+   "model": "gemini-4-neon-high",
+   "promptSha256": "940cde34c40299fa3c8647b1896cb279a39c10374b79a9fccc9fd8a7bb3ca2ff",
+   "tuning": {
+    "file": "paraphrases-tuning.jsonl",
+    "sha256": "9d5225290bba5ebe589a8cb00bf29af72273ae20e3df90201d08acdeec4c6027",
+    "kept": 202,
+    "units": 87
+   },
+   "holdout": {
+    "file": "paraphrases-holdout.jsonl",
+    "sha256": "b39bcd707163ec76695733eeff66d1bf2b6fa87caa77019282f6c3aac0362ef2"
+   }
   }
  },
  "scorer": {
-  "version": "source-questions-1 measure.py, hardened 2026-12-07; matcher pin and carded recall (matcher-1)",
-  "measure.py": "9c30f5ba136fda2e869749762e8bd0e1bfa4dd22a86950f1cf805143f35e0d4e"
+  "version": "source-questions-1 measure.py, hardened 2026-12-07; matcher pin and carded recall (matcher-1); asks and paraphrase pins (asks-1)",
+  "measure.py": "c46fb062508c7098cced08fb17f0dccd9b250652715340af09e3f95747d609c0"
  },
  "candidateLimit": 5,
  "matcher": {
   "file": "tools/knowledge/source-pilot/matcher.py",
   "factory": "factory",
-  "sha256": "90eb7b44365f8928acc9b2c0cabdfccde8ee5e0493c45184242e94d052ac2974",
+  "sha256": "61700b365453d2c2c01f9f1c74fac0cf81aec0c2472206c8a5897f6dcb31696c",
   "parameters": {
    "limit": 5,
    "cardDate": "2026-12-07",
@@ -237,7 +251,10 @@
    "text": true,
    "inherited": false,
    "minTitle": 1,
-   "rank": "title"
+   "rank": "title",
+   "asks": null,
+   "askRule": "title",
+   "askCover": 0.5
   },
   "cards": {
    "builder": "e9782aa0e9f6579e860f6b9a4f65efa85b156dcfedd8dd14b8dbe16aa77d4536",
@@ -247,7 +264,8 @@
    "units": 687,
    "cards": 486,
    "sha256": "175f365b35382de1d552110f25588e7c31a89392df706575a7b7c6c74e21d871"
-  }
+  },
+  "asks": null
  },
  "measures": {
   "recall@1": "the first candidate is a section of an acceptable answer",
@@ -256,7 +274,8 @@
   "inapplicable": "candidates in the first 5 from a page whose register topics share none of the item's",
   "maskedHeading": "heading-question positives scored with that heading removed from every indexed path",
   "carded": "a positive with an acceptable answer whose every section is a card of the pinned card set",
-  "falseMatch": "a negative gets any candidate in the first 5"
+  "falseMatch": "a negative gets any candidate in the first 5",
+  "paraphrases": "each positive's publisher question rewritten as lay paraphrases by another model family from the question alone (paraphrase.py), scored as positives with the source's answer and unit"
  },
  "boundRule": "Exact one-sided 95% binomial bound (Clopper-Pearson) on units: a group (the variants of one slot, or positives sharing an answer section) is one trial; it fails if any of its items fails, and is a recall hit only if all are. Per template family and pooled. 0 of n gives an upper bound of 1 - 0.05^(1/n): under 1% needs 0 of at least 299.",
  "criteria": {
@@ -274,6 +293,11 @@
    "bar": 0,
    "on": "pooled positive units, observed",
    "why": "the right card first and no wrong card above it (method trinity 12-07); too few units for a bound, so the observed count is gated"
+  },
+  "paraphraseRecallAt5": {
+   "bar": null,
+   "on": "pooled carded paraphrase units, point estimate",
+   "view": "reported apart from publisher wording (trinity 12-07), not gated: no preset bar exists for lay wording yet. Wrong above right is gated on the paraphrase set too (maxWrongAboveRightUnits)."
   }
  },
  "trials": {

@@ -290,6 +290,65 @@ class Protocol(unittest.TestCase):
         with self.assertRaisesRegex(m.ProtocolError, "tuning set"):
             self.frozen()
 
+    def paraphrase_manifest(self, sealed_text=None):
+        """A paraphrase manifest pinning a tuning paraphrase file and (optionally) a sealed one beside the holdout."""
+        root = Path(self.folder.name)
+        tuning = root / "paraphrases-tuning.jsonl"
+        tuning.write_text(json.dumps(positive("1-p1", "q?", [A])) + "\n", encoding="utf-8")
+        data = {"model": "gemini", "promptSha256": "c" * 64,
+                "tuning": {"file": tuning.name, "sha256": m.questions.text_sha256(tuning), "kept": 1, "units": 1}}
+        if sealed_text is not None:
+            sealed = self.sealed.parent / "paraphrases-holdout.jsonl"
+            sealed.write_text(sealed_text, encoding="utf-8")
+            data["holdout"] = {"file": sealed.name, "sha256": m.file_sha256(sealed)}
+        manifest = root / "paraphrases-manifest.json"
+        manifest.write_text(json.dumps(data), encoding="utf-8")
+        return manifest, tuning
+
+    def frozen_with(self, manifest):
+        return m.freeze("2026-12-07", self.manifest, m.questions.REGISTER, self.tuning, self.sealed, self.seen,
+                        matcher=PIN, paraphrases_path=manifest)
+
+    def test_freezing_pins_the_paraphrase_sets_and_checks_the_files_present(self):
+        manifest, tuning = self.paraphrase_manifest(json.dumps(positive("2-p1", "r?", [A])) + "\n")
+        pins = self.frozen_with(manifest)["sets"]["paraphrases"]
+        self.assertEqual(pins["tuning"]["sha256"], m.questions.text_sha256(tuning))
+        self.assertEqual(pins["holdout"]["sha256"], m.file_sha256(self.sealed.parent / "paraphrases-holdout.jsonl"))
+        self.assertIsNone(self.frozen_with(Path(self.folder.name) / "none.json")["sets"]["paraphrases"])
+        (self.sealed.parent / "paraphrases-holdout.jsonl").write_text("changed\n", encoding="utf-8")
+        with self.assertRaisesRegex(m.ProtocolError, "sealed holdout paraphrases"):
+            self.frozen_with(manifest)
+        manifest, tuning = self.paraphrase_manifest()
+        tuning.write_text("changed\n", encoding="utf-8")
+        with self.assertRaisesRegex(m.ProtocolError, "tuning paraphrases"):
+            self.frozen_with(manifest)
+
+    def test_the_sealed_paraphrases_open_only_under_the_protocol_with_wrong_above_right_gated(self):
+        manifest, _ = self.paraphrase_manifest(json.dumps(positive("2-p1", "r?", [A])) + "\n")
+        protocol = self.frozen_with(manifest)
+        given = self.write(protocol)
+        sealed = self.sealed.parent / "paraphrases-holdout.jsonl"
+        self.assertTrue(m.is_holdout(sealed))
+        with self.assertRaises(PermissionError):
+            m.load(sealed)
+        self.assertEqual(m.check_protocol(given, sealed, m.questions.REGISTER, 5, self.protocol, PIN), protocol)
+        self.assertTrue(m.is_paraphrase_set(sealed, protocol))
+        self.assertFalse(m.is_paraphrase_set(self.sealed, protocol))
+        items = [positive("2-p1", "r?", [A])]
+        hit = m.evaluate(items, lambda s: fixed({"r?": [A]}), [A], TOPICS)
+        wrong = m.evaluate(items, lambda s: fixed({"r?": [C, A]}), [A, C], TOPICS)
+        self.assertEqual([passed for *_, passed in m.verdict(hit, protocol, paraphrases=True)], [True, True])
+        self.assertEqual([passed for *_, passed in m.verdict(wrong, protocol, paraphrases=True)], [True, False])
+        self.assertIsNone(protocol["criteria"]["paraphraseRecallAt5"]["bar"])
+
+    def test_the_matchers_asks_pin_is_checked(self):
+        given = self.write(dict(self.frozen(), matcher=dict(PIN, asks={"sha256": "d" * 64, "asks": 3})))
+        with self.assertRaisesRegex(m.ProtocolError, "asks"):
+            self.check(given)
+        with self.assertRaisesRegex(m.ProtocolError, "asks"):
+            self.check(given, matcher=dict(PIN, asks={"sha256": "0" * 64, "asks": 3}))
+        self.check(given, matcher=dict(PIN, asks={"sha256": "d" * 64, "asks": 3}))
+
     def test_the_protocol_states_its_criteria_and_trials(self):
         protocol = self.frozen()
         self.assertEqual(protocol["criteria"]["minCardedRecallAt5"]["bar"], 0.80)
@@ -324,6 +383,19 @@ class Committed(unittest.TestCase):
         self.assertEqual(pinned["cards"]["builder"], m.questions.text_sha256(matcher.SOURCE_CARDS))
         self.assertEqual(pinned["cards"]["buildDate"], matcher.CARD_DATE)
         self.assertEqual(protocol["claimScope"], "the tested template families and pages, not all questions")
+
+    def test_the_committed_protocol_pins_the_asks_and_paraphrase_files(self):
+        if not m.PROTOCOL.is_file() or not m.PARAPHRASES.is_file():
+            self.skipTest("no protocol or paraphrase manifest yet")
+        import matcher
+        protocol = json.loads(m.PROTOCOL.read_text(encoding="utf-8"))
+        manifest = json.loads(m.PARAPHRASES.read_text(encoding="utf-8"))
+        pins = protocol["sets"]["paraphrases"]
+        self.assertEqual(pins["tuning"]["sha256"], manifest["tuning"]["sha256"])
+        self.assertEqual(pins["tuning"]["sha256"], m.questions.text_sha256(HERE / manifest["tuning"]["file"]))
+        self.assertEqual(pins.get("holdout"), {k: manifest["holdout"][k] for k in ("file", "sha256")}
+                         if "holdout" in manifest else None)
+        self.assertEqual(protocol["matcher"]["asks"], matcher.asks_pin())
 
 
 if __name__ == "__main__":

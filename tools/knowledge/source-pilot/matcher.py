@@ -18,7 +18,16 @@ CardChoiceEvidence.supportsChoice for the subject check), made strict for a pick
              covers, then term weight in the text (BM25), then register order. At most LIMIT (5) are listed.
   abstain    no card passes the check: an empty list (the phone shows "No matching source found").
 
-No model is called and no synonym is added: a word the publisher did not write on the card does not match it.
+No model is called at match time and no synonym is added: a word the publisher did not write on the card does not
+match it, unless it is in one of the card's asks (task asks-1):
+
+  asks       question wordings per card, written by a local model from the card alone and code-checked (asks.py),
+             used only when PARAMETERS["asks"] names the asks file. A card is also listed when one of its asks holds
+             every content term of the question (spelling slack as above), and either the question has a title hit
+             (askRule "title", the same rule as the text path) or covers at least askCover of that ask's terms
+             (askRule "cover"). Ranking puts the better-covered ask next after title hits. An ask is never the only
+             evidence for a card the text path rejects unless that rule holds; asks written for another card text or
+             prompt are ignored. When measure.py masks a heading, an ask equal to the masked heading is hidden too.
 
 A section is (register id, sha256, heading path). The matcher reads the heading path the scorer gives it
 (indexPath when measure.py masks a heading question), so masking hides the heading from the check too.
@@ -52,7 +61,8 @@ SOURCE_CARDS = ROOT / "tools" / "knowledge" / "source_cards.py"
 CARD_DATE = "2026-12-07"          # the pilot's card build date (source-cards-1 report); recheckBy must be later
 LIMIT = 5
 PARAMETERS = {"limit": LIMIT, "cardDate": CARD_DATE, "stem": True, "edits": True, "editMin": 5, "pageTitle": True,
-              "text": True, "inherited": False, "minTitle": 1, "rank": "title"}
+              "text": True, "inherited": False, "minTitle": 1, "rank": "title", "asks": None, "askRule": "title",
+              "askCover": 0.5}
 
 # Function words: articles, pronouns, auxiliaries, prepositions, conjunctions, question words and contraction pieces.
 # Everything else in a question is a content term and must be on the card.
@@ -223,9 +233,11 @@ class CardMatcher:
     `limit`; lists nothing otherwise."""
 
     def __init__(self, cards, sections, limit=LIMIT, stem=True, edits=True, editMin=5, pageTitle=True, text=True,
-                 inherited=False, minTitle=1, rank="title", register=questions.REGISTER, **_):
+                 inherited=False, minTitle=1, rank="title", register=questions.REGISTER, asks=None, askRule="title",
+                 askCover=0.5, **_):
         self.limit, self.use_stem, self.edits, self.edit_min, self.rank = limit, stem, edits, editMin, rank
-        self.min_title = minTitle
+        self.min_title, self.ask_rule, self.ask_cover = minTitle, askRule, askCover
+        asks = asks or {}
         by_id = {(s["id"], s["sha256"], tuple(s["path"])): s for s in sections}
         self.cards = []
         seen = set()
@@ -242,9 +254,12 @@ class CardMatcher:
             counts = {}
             for word in body:
                 counts[word] = counts.get(word, 0) + 1
+            hidden = {bare(p) for p in section["path"]} - {bare(p) for p in heading}
+            wordings = [set(terms_of(ask, stem)) for ask in asks.get(card["id"], ()) if bare(ask) not in hidden]
             self.cards.append({"sid": sid, "heading": heading_words, "last": last, "page": page, "counts": counts,
-                               "length": len(body), "all": heading_words | page | set(counts)})
-        self.vocabulary = set().union(*(c["all"] for c in self.cards)) if self.cards else set()
+                               "length": len(body), "all": heading_words | page | set(counts),
+                               "asks": [w for w in wordings if w]})
+        self.vocabulary = set().union(*(c["all"].union(*c["asks"]) for c in self.cards)) if self.cards else set()
         self.average = (sum(c["length"] for c in self.cards) / len(self.cards)) if self.cards else 0.0
         self.document_frequency = {}
         for c in self.cards:
@@ -268,6 +283,16 @@ class CardMatcher:
             score += idf * tf * 2.2 / (tf + norm) if tf else 0.0
         return score
 
+    @staticmethod
+    def ask_match(card, forms):
+        """The best share of an ask's terms the question covers, among the card's asks holding every question term
+        (0 when none does)."""
+        best = 0.0
+        for ask in card["asks"]:
+            if all(matched & ask for matched in forms):
+                best = max(best, sum(1 for term in ask if any(term in matched for matched in forms)) / len(ask))
+        return best
+
     def __call__(self, question):
         terms = terms_of(question, self.use_stem)
         if not terms:
@@ -275,24 +300,54 @@ class CardMatcher:
         forms = [self.forms(term) for term in terms]
         listed = []
         for order, card in enumerate(self.cards):
-            if not all(matched & card["all"] for matched in forms):
-                continue
             title = sum(1 for matched in forms if matched & card["heading"])
-            if title < self.min_title:
+            cover = self.ask_match(card, forms)
+            by_text = title >= self.min_title and all(matched & card["all"] for matched in forms)
+            by_ask = cover > 0 and (title >= self.min_title if self.ask_rule == "title" else cover >= self.ask_cover)
+            if not (by_text or by_ask):
                 continue
             focus = len(card["last"] & set(terms)) / len(card["last"]) if card["last"] else 0.0
             weight = self.bm25(card, forms)
-            key = (-title, -focus, -weight, order) if self.rank == "title" else (-weight, order)
+            key = (-title, -cover, -focus, -weight, order) if self.rank == "title" else (-weight, order)
             listed.append((key, card["sid"]))
         listed.sort()
         return [sid for _, sid in listed[:self.limit]]
+
+
+def bare(text):
+    """Folded text without punctuation, for comparing an ask with a heading."""
+    return " ".join(tokens(text))
+
+
+def asks_for(cards, name):
+    """card id -> its kept asks, from the asks file `name` beside this file (asks.py); only asks written for the
+    card's current text and the current prompt."""
+    import asks as writer
+    records = writer.load_asks(HERE / name)
+    out = {}
+    for card in cards:
+        record = records.get(card["id"])
+        if record and record["cardSha256"] == writer.card_input(card)[1] and \
+                record.get("promptSha256") == writer.PROMPT_SHA256:
+            out[card["id"]] = [ask["text"] for ask in record["asks"]]
+    return out
 
 
 def factory(sections, register=questions.REGISTER, files=questions.FILES, **parameters):
     """measure.py's plug-in: factory(sections) -> matcher. measure.py passes its register and snapshot folder."""
     chosen = dict(PARAMETERS, **parameters)
     cards, _ = build_cards(register, files, chosen["cardDate"])
+    if chosen["asks"]:
+        chosen["asks"] = asks_for(cards, chosen["asks"])
     return CardMatcher(cards, sections, register=register, **chosen)
+
+
+def asks_pin():
+    """The asks file the product matcher reads (asks.pin), or None when it reads none."""
+    if not PARAMETERS["asks"]:
+        return None
+    import asks as writer
+    return writer.pin(HERE / PARAMETERS["asks"])
 
 
 def listable(register=questions.REGISTER, files=questions.FILES):
@@ -327,6 +382,38 @@ def line(name, result):
             f"{masked['unitCount']}/{masked['units']} |")
 
 
+def bounded(t):
+    import measure
+    return f"{t['unitCount']}/{t['units']} ({measure.pct(t.get('lower95', t.get('upper95')))})"
+
+
+ASK_VARIANTS = [("asks, title hit needed", {"askRule": "title"}),
+                ("asks, covers half the ask", {"askRule": "cover", "askCover": 0.5}),
+                ("asks, covers two thirds of the ask", {"askRule": "cover", "askCover": 2 / 3}),
+                ("asks, covers the whole ask", {"askRule": "cover", "askCover": 1.0})]
+
+
+def comparison(items, paraphrases, run, universe, topics, card_ids, asks_file):
+    """The asks-1 table, in its order: publisher wording, masked heading, paraphrases, negatives; baseline (no asks)
+    first. Recall columns give units and the 95% lower bound; wrong above right and false match the upper bound."""
+    import measure
+    rows = ["| matcher | publisher recall@5 | publisher wrong above right | masked recall@5 | paraphrase recall@5 "
+            "(items) | paraphrase wrong above right | false match |", "|---|---|---|---|---|---|---|"]
+    variants = [("baseline: no asks", {"asks": None})]
+    if asks_file:
+        variants += [(name, dict(change, asks=asks_file)) for name, change in ASK_VARIANTS]
+    for name, change in variants:
+        made = functools.partial(run, **change)
+        main = measure.evaluate(items, made, universe, topics, listable=card_ids)
+        para = measure.evaluate(paraphrases, made, universe, topics, listable=card_ids)["positives"]["pooled"]
+        pub = main["positives"]["pooled"]
+        rows.append(f"| {name} | {bounded(pub['recallK'])} | {bounded(pub['wrongAboveRight'])} | "
+                    f"{bounded(main['masked']['pooled']['recallK'])} | {bounded(para['recallK'])} "
+                    f"({para['recallK']['itemCount']}/{para['recallK']['items']}) | "
+                    f"{bounded(para['wrongAboveRight'])} | {bounded(main['negatives']['pooled']['falseMatch'])} |")
+    return "\n".join(rows)
+
+
 def main(argv=None):
     import measure
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -334,6 +421,9 @@ def main(argv=None):
     parser.add_argument("--register", type=Path, default=questions.REGISTER)
     parser.add_argument("--files", type=Path, default=questions.FILES, help="snapshot folder")
     parser.add_argument("--choices", action="store_true", help="also measure each design choice flipped")
+    parser.add_argument("--paraphrases", type=Path, help="paraphrases of the set's positives (paraphrase.py): print "
+                                                         "the asks-1 comparison, baseline against asks")
+    parser.add_argument("--asks", default="asks.jsonl", help="the asks file beside this file, for the comparison")
     args = parser.parse_args(argv)
     sys.stdout.reconfigure(errors="backslashreplace")
     try:
@@ -356,6 +446,16 @@ def main(argv=None):
             outside.setdefault(item["answer"][0]["id"], []).append(item["qid"])
     print("positives whose labelled section is not a card, by page (items): "
           + ", ".join(f"{page} {len(qids)}" for page, qids in sorted(outside.items())))
+    if args.paraphrases:
+        try:
+            paraphrases = measure.load(args.paraphrases)       # refuses the sealed holdout and anything sealed
+        except PermissionError as error:
+            print(f"matcher: {error}", file=sys.stderr)
+            return 2
+        present = (HERE / args.asks).is_file()
+        print(f"\nasks-1 comparison ({len(paraphrases)} paraphrases; asks file {args.asks}"
+              f"{'' if present else ' not written yet: baseline only'}):")
+        print(comparison(items, paraphrases, run, universe, topics, card_ids, args.asks if present else None))
     if args.choices:
         print("\n| choice | recall@1 units | recall@5 units | recall@5 carded units | wrong above right units | "
               "inapplicable / positive | false match units | masked recall@5 units |\n"
