@@ -212,6 +212,9 @@
   },
   {
    "id": "zim-enrich-wikipedia-medicine-npu",
+   "after": [
+    "asks-1"
+   ],
    "title": "ZIM retrieval enrichment (NPU/OpenVINO Qwen3-8B), Wikipedia-Medicine: FINISHES the GPU run (moved back 11-30 22:55 so the GPU can start the reviewer calibration, which is on the round-three critical path). Resumes per article from the same output file. SEARCH-INDEX AID ONLY, never an answer; the medical ZIM stays the source of record.",
    "cmd": [
     "{python}",
