@@ -308,7 +308,9 @@ def combine(printed, outlines, model, page, height, *, outline_titles=None,
         path = outline_path(raw_path, aliases)
         if len(path) > 1 and is_cover_title(path[0], publication):
             path = path[1:]
-        if not admissible_heading(path[-1]) or is_cover_title(path[-1], publication):
+        # The publisher's own outline entry is a heading even when it ends in ":"; the run-in label rule is only for
+        # headings proposed by the layout model or bold print.
+        if not model_heading(path[-1]) or is_cover_title(path[-1], publication):
             continue
         near = [mark for mark in marks if enough_match(mark.text, path[-1])]
         if near:

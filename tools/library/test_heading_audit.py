@@ -117,6 +117,18 @@ class PublisherTreeTests(unittest.TestCase):
                                       outline_titles={"Listed", "1. Run-in:"})
         self.assertEqual([m.text for m in candidates], ["Listed", "2. Numbered"])
 
+    def test_outline_entry_ending_in_a_colon_is_still_a_heading(self):
+        # lib-headings-4-fix item 3: the colon rule is for proposed headings only.
+        mark = headings.Mark
+        model = [mark(1, 650, 20, "Before you start:", None, None)]
+        outline = [(("Before you start:",), 650)]
+        listed = headings.combine([], outline, model, 1, 800, outline_titles={"Before you start:"})
+        self.assertEqual([(m.text, m.outline) for m in listed], [("Before you start:", ("Before you start:",))])
+        destination_only = headings.combine([], outline, [], 1, 800, outline_titles={"Before you start:"})
+        self.assertEqual([m.outline for m in destination_only], [("Before you start:",)])
+        proposed = headings.combine([], [], model, 1, 800, outline_titles={"Something else"})
+        self.assertEqual(proposed, [])
+
     def test_metadata_cover_wrapper_is_not_a_section_ancestor(self):
         mark = headings.Mark
         outline = [(("Manual Title", "Introduction"), 640)]
