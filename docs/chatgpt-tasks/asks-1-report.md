@@ -93,3 +93,29 @@ If an ask rule passes the entry rule, set `PARAMETERS["asks"] = "asks.jsonl"` an
 - `test_matcher.py`: 17 (5 new for the ask path), including the 2 card-set tests (snapshots given).
 - `test_measure.py`: 33 (4 new: paraphrase pins, sealed paraphrases under the protocol, asks pin, committed pins).
 - `test_questions.py`: 46. All pass.
+
+## Result (Claude, 12-07, after the NPU run): asks do not enter
+
+The NPU job ran 14:12–15:30 (WikiMed paused for it, owner 12-07 "Pause"; 9.3 s/card, 486/486). `asks.py check`:
+3,888 raw asks, **1,121 kept**, 2,767 rejected (2,749 "names another card's subject", 10 "number not in the card",
+8 "over 15 words"). Raw `raw.jsonl` sha256 `49e6cede229435141493937e449aa1c7e48fc4ca1816d12a096b70788a577674`; kept `asks.jsonl` sha256 `6136849cfd472c8baa792cda68d3178df27ddcc72422890c1cf835b18766dbc1`. Both stay in
+`tools/npu/out/asks-1/` (not tracked): asks did not enter, so the protocol keeps `matcher.asks` null.
+
+| matcher | publisher recall@5 | publisher wrong above right | masked recall@5 | paraphrase recall@5 (items) | paraphrase wrong above right | false match |
+|---|---|---|---|---|---|---|
+| baseline: no asks | 79/87 (84.0%) | 0/87 (3.4%) | 6/86 (3.1%) | 0/87 (0.0%) (4/202) | 0/87 (3.4%) | 0/142 (2.1%) |
+| asks, title hit needed | 78/87 (82.6%) | 0/87 (3.4%) | 14/86 (10.1%) | 0/87 (0.0%) (5/202) | 0/87 (3.4%) | 0/142 (2.1%) |
+| asks, covers half the ask | 78/87 (82.6%) | 0/87 (3.4%) | 28/86 (24.2%) | 0/87 (0.0%) (5/202) | 0/87 (3.4%) | 0/142 (2.1%) |
+| asks, covers two thirds of the ask | 78/87 (82.6%) | 0/87 (3.4%) | 26/86 (22.1%) | 0/87 (0.0%) (5/202) | 0/87 (3.4%) | 0/142 (2.1%) |
+| asks, covers the whole ask | 78/87 (82.6%) | 0/87 (3.4%) | 20/86 (16.0%) | 0/87 (0.0%) (5/202) | 0/87 (3.4%) | 0/142 (2.1%) |
+
+**Entry rule not met:** paraphrase recall@5 stays 0/87 units (items 4 → 5 of 202) and publisher recall@5 drops one
+unit. Asks help only when the heading is masked.
+
+**Why paraphrases fail (diagnosis, tuning only):** the matcher needs every content term of the question in the card.
+Of 202 paraphrases, 44 point at sections with no card (fda-ki-faq mostly), 4 are listed, and 153 miss because of
+uncovered terms: 43 by one term, 51 by two, 59 by three or more. The most common are everyday words the function-word
+list lacks (get 17, go 11, allow 10, people 9, inside 9, spot 9, up 6, out 6, see 5, need 5, take 5…), then true
+synonyms (shut/close, establish/found, watch/view, indoors/inside, mobile/smartphone) and derivations the stemmer
+does not join (exposed/exposure). Asks cannot fix this: an ask is only used when it holds every question term too.
+The next round is the matcher's term rule, not more asks (`matcher-2`).
