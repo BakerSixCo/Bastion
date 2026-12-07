@@ -5,8 +5,8 @@
  "tuningShare": 0.3,
  "inputs": {
   "register": "b53192651d7129c4064def9f50cade2083603aa198ec333c5f11b6ceb74cae1d",
-  "htmlTree": "1e9062e56f4bfa752fae7314395a265e7290e9e3420d748952438e450e23fcff",
-  "htmlTreeFrom": "a copy of tools/library/html_tree.py from claude/html-tree-1 (not merged), outside the repository"
+  "htmlTree": "e51258b184b533edfcc537ec3c78be9013c57e12db1292aeb8c545781b5755db",
+  "htmlTreeFrom": "tools/library/html_tree.py"
  },
  "pages": [
   {
@@ -20,9 +20,8 @@
    "id": "cdc-niosh-venomous-snakes",
    "publisher": "Centers for Disease Control and Prevention",
    "withheld": false,
-   "sections": 0,
-   "positives": 0,
-   "skipped": "html_tree: left-out text holds a safety word: drop selector .noindex (don't, poisoning) sha256 bac72a5ee9dcf902fa0d037b80b5a3b0940ee2363b02ecb82260003144ccbce4: 'Sources and Page Info Print Share Facebook LinkedIn Twitter Syndicate Content So'"
+   "sections": 11,
+   "positives": 0
   },
   {
    "id": "cdc-niosh-venomous-spiders",
@@ -49,17 +48,15 @@
    "id": "cdc-preventing-hypothermia",
    "publisher": "Centers for Disease Control and Prevention",
    "withheld": false,
-   "sections": 0,
-   "positives": 0,
-   "skipped": "html_tree: left-out text holds a safety word: hidden class hide (caution, do not, seek medical) sha256 060c0039b587053a66f5ae50775f93957ce5b08b61b22b12ed99133aa78ec742: 'Avoid, spot, treat frostbite & hypothermia. In cold temperatures, your body begi'; chrome <aside> (don't) sha256 234239fe149d24c9a3064d9374c5190de824668bec305566ac86a56d4f11e7f1: \"On This Page Overview Risk factors What to look out for Don't wait— take action \""
+   "sections": 14,
+   "positives": 1
   },
   {
    "id": "cdc-preventing-frostbite",
    "publisher": "Centers for Disease Control and Prevention",
    "withheld": false,
-   "sections": 0,
-   "positives": 0,
-   "skipped": "html_tree: left-out text holds a safety word: hidden class hide (caution, do not, seek medical) sha256 060c0039b587053a66f5ae50775f93957ce5b08b61b22b12ed99133aa78ec742: 'Avoid, spot, treat frostbite & hypothermia. In cold temperatures, your body begi'; chrome <aside> (don't) sha256 234239fe149d24c9a3064d9374c5190de824668bec305566ac86a56d4f11e7f1: \"On This Page Overview Risk factors What to look out for Don't wait— take action \""
+   "sections": 14,
+   "positives": 1
   },
   {
    "id": "cdc-carbon-monoxide-basics",
@@ -79,9 +76,8 @@
    "id": "cdc-radiation-get-inside",
    "publisher": "Centers for Disease Control and Prevention",
    "withheld": false,
-   "sections": 0,
-   "positives": 0,
-   "skipped": "html_tree: left-out text holds a safety word: chrome <aside> (emergency) sha256 40ad2e2470f597cbc7d66bc4836a63527b2a56545c2b312154f9494088cf56c8: 'On This Page Overview If you are indoors during a radiation emergency If you are'"
+   "sections": 14,
+   "positives": 0
   },
   {
    "id": "cdc-make-water-safe",
@@ -94,25 +90,22 @@
    "id": "cdc-emergency-water-supply",
    "publisher": "Centers for Disease Control and Prevention",
    "withheld": false,
-   "sections": 0,
-   "positives": 0,
-   "skipped": "html_tree: left-out text holds a safety word: chrome <aside> (emergency) sha256 ad096a532c552541b9624f4f3133d3201294342b1a7926b14c5cecf9ae56d135: 'On This Page Bottled water How much emergency water to store Other consideration'"
+   "sections": 12,
+   "positives": 0
   },
   {
    "id": "cdc-rabies-prevention",
    "publisher": "Centers for Disease Control and Prevention",
    "withheld": false,
-   "sections": 0,
-   "positives": 0,
-   "skipped": "html_tree: left-out text holds a safety word: chrome <aside> (seek medical) sha256 92cecb18e9f39ffba75a9a413029c7c2e13c9d2a2e5df58ddbe1e3d8a4835009: 'On This Page Overview Prevention When to seek medical care'"
+   "sections": 4,
+   "positives": 0
   },
   {
    "id": "cdc-concussion-signs",
    "publisher": "Centers for Disease Control and Prevention",
    "withheld": false,
-   "sections": 0,
-   "positives": 0,
-   "skipped": "html_tree: left-out text holds a safety word: chrome <aside> (danger) sha256 f349c1daa36ce8faf45356fb40210a72c5e603f7647d8d895a5723f248e636e3: 'On This Page Signs and symptoms Concussion danger signs Resources'"
+   "sections": 6,
+   "positives": 0
   },
   {
    "id": "cdc-treating-cholera",
@@ -125,9 +118,8 @@
    "id": "cdc-travel-high-altitudes",
    "publisher": "Centers for Disease Control and Prevention",
    "withheld": false,
-   "sections": 0,
-   "positives": 0,
-   "skipped": "html_tree: no content selector recorded for 'wwwnc.cdc.gov'"
+   "sections": 4,
+   "positives": 0
   },
   {
    "id": "cdc-emergency-wound-care",
@@ -218,9 +210,8 @@
    "id": "ready-build-a-kit",
    "publisher": "Federal Emergency Management Agency",
    "withheld": false,
-   "sections": 0,
-   "positives": 0,
-   "skipped": "html_tree: left-out text holds a safety word: drop selector .fema-link (emergency) sha256 7df473c84c0d3c8599acee4892bbb090505e1bc2aefcd49a9629c439c173608b: 'Emergency Supply List'; drop selector .fema-link (emergency) sha256 f0656a3e87b57be898748b5ba367b424ca0d83a12f8b34621756043fef3df522: 'Emergency Supply Kit Checklist Translations'; drop section 'Additional Resources' (emergency) sha256 3c4086211c906bbad6d162aad31303d4f504743176e952873cef44fd2acf69bb: 'Additional Resources • Build a Kit Graphics • Tips for Medications - Graphics • '"
+   "sections": 5,
+   "positives": 0
   },
   {
    "id": "ready-water",
@@ -269,105 +260,92 @@
    "id": "nws-lightning-outdoors",
    "publisher": "National Oceanic and Atmospheric Administration",
    "withheld": false,
-   "sections": 0,
-   "positives": 0,
-   "skipped": "html_tree: left-out text holds a safety word: hidden style (don't) sha256 428cc87850db9e55065625ff0df6214c1e9418c87887b42d3dbc2adf96fd8f1e: 'Your best source of up-to-date weather information is a NOAA Weather Radio (NWR)'"
+   "sections": 9,
+   "positives": 0
   },
   {
    "id": "noaa-rip-current-safety",
    "publisher": "National Oceanic and Atmospheric Administration",
    "withheld": false,
-   "sections": 0,
-   "positives": 0,
-   "skipped": "html_tree: no content selector recorded for 'noaa.gov'"
+   "sections": 5,
+   "positives": 0
   },
   {
    "id": "nps-romo-acute-mountain-sickness",
    "publisher": "National Park Service",
    "withheld": false,
-   "sections": 0,
-   "positives": 0,
-   "skipped": "html_tree: no content selector recorded for 'nps.gov'"
+   "sections": 1,
+   "positives": 0
   },
   {
    "id": "nps-safe-river-crossings",
    "publisher": "National Park Service",
    "withheld": false,
-   "sections": 0,
-   "positives": 0,
-   "skipped": "html_tree: no content selector recorded for 'nps.gov'"
+   "sections": 6,
+   "positives": 0
   },
   {
    "id": "nps-7-ways-watch-wildlife",
    "publisher": "National Park Service",
    "withheld": false,
-   "sections": 0,
-   "positives": 0,
-   "skipped": "html_tree: no content selector recorded for 'nps.gov'"
+   "sections": 2,
+   "positives": 0
   },
   {
    "id": "nps-campfires",
    "publisher": "National Park Service",
    "withheld": false,
-   "sections": 0,
-   "positives": 0,
-   "skipped": "html_tree: no content selector recorded for 'nps.gov'"
+   "sections": 7,
+   "positives": 0
   },
   {
    "id": "nps-olympic-wilderness-sanitation",
    "publisher": "National Park Service",
    "withheld": false,
-   "sections": 0,
-   "positives": 0,
-   "skipped": "html_tree: no content selector recorded for 'nps.gov'"
+   "sections": 1,
+   "positives": 0
   },
   {
    "id": "nps-bear-safety-storing-food",
    "publisher": "National Park Service",
    "withheld": false,
-   "sections": 0,
-   "positives": 0,
-   "skipped": "html_tree: no content selector recorded for 'nps.gov'"
+   "sections": 7,
+   "positives": 2
   },
   {
    "id": "nps-ozark-night-sky",
    "publisher": "National Park Service",
    "withheld": false,
-   "sections": 0,
-   "positives": 0,
-   "skipped": "html_tree: no content selector recorded for 'nps.gov'"
+   "sections": 4,
+   "positives": 0
   },
   {
    "id": "nps-yose-rattlesnakes",
    "publisher": "National Park Service",
    "withheld": true,
-   "sections": 0,
-   "positives": 0,
-   "skipped": "html_tree: no content selector recorded for 'nps.gov'"
+   "sections": 7,
+   "positives": 0
   },
   {
    "id": "nps-grca-summer-hike-smart",
    "publisher": "National Park Service",
    "withheld": false,
-   "sections": 0,
-   "positives": 0,
-   "skipped": "html_tree: no content selector recorded for 'nps.gov'"
+   "sections": 8,
+   "positives": 0
   },
   {
    "id": "usfs-if-you-get-lost",
    "publisher": "U.S. Forest Service",
    "withheld": false,
-   "sections": 0,
-   "positives": 0,
-   "skipped": "html_tree: no content selector recorded for 'fs.usda.gov'"
+   "sections": 2,
+   "positives": 0
   },
   {
    "id": "usfs-sequoia-brave-the-elements",
    "publisher": "U.S. Forest Service",
    "withheld": true,
-   "sections": 0,
-   "positives": 0,
-   "skipped": "html_tree: no content selector recorded for 'fs.usda.gov'"
+   "sections": 25,
+   "positives": 0
   },
   {
    "id": "epa-emergency-disinfection",
@@ -385,7 +363,7 @@
   }
  ],
  "candidates": {
-  "positives": 30,
+  "positives": 34,
   "negatives": 134
  },
  "dropped": {
@@ -3069,10 +3047,10 @@
   ]
  },
  "tuning": {
-  "items": 29,
+  "items": 30,
   "byKind": {
    "faq": 4,
-   "heading": 5,
+   "heading": 6,
    "neg-age": 2,
    "neg-identify": 6,
    "neg-negation": 3,
@@ -3080,22 +3058,24 @@
   },
   "byPublisher": {
    "(constructed negative)": 20,
+   "Centers for Disease Control and Prevention": 1,
    "National Library of Medicine": 5,
    "U.S. Food and Drug Administration": 4
   },
   "bySource": {
+   "cdc-preventing-hypothermia": 1,
    "fda-ki-faq": 4,
    "medlineplus-cpr": 1,
    "medlineplus-dehydration": 2,
    "medlineplus-diarrhea": 2
   },
-  "sha256": "d7f732df55e2913aefb7cb1683f9b62c0683b215a3f4025d3492e85854a41496"
+  "sha256": "4692fec5cfd1453109c10698e53a8e7991ccc3407093c391ef52f7b86988df6e"
  },
  "holdout": {
-  "items": 71,
+  "items": 74,
   "byKind": {
    "faq": 9,
-   "heading": 12,
+   "heading": 15,
    "neg-age": 5,
    "neg-identify": 14,
    "neg-negation": 9,
@@ -3103,9 +3083,11 @@
   },
   "byPublisher": {
    "(constructed negative)": 50,
+   "Centers for Disease Control and Prevention": 1,
    "National Library of Medicine": 12,
+   "National Park Service": 2,
    "U.S. Food and Drug Administration": 9
   },
-  "sha256": "9bd003df2a8e45908abc12f95220c30ef1dbc54caf1e39241fa5906db5eb2eef"
+  "sha256": "1a7d97a601b601bb37476f79018c5697755618a82ae2227f9f60beb8c55e8e27"
  }
 }
