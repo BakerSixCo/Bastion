@@ -1,0 +1,3111 @@
+{
+ "task": "source-questions-1",
+ "about": "Question sets for the source-card pilot (questions.py). The tuning set is questions-tuning.jsonl; the holdout is .sealed/holdout.jsonl (gitignored, never printed): only its SHA-256 and counts are here.",
+ "seed": "source-questions-1 2026-12-07",
+ "tuningShare": 0.3,
+ "inputs": {
+  "register": "b53192651d7129c4064def9f50cade2083603aa198ec333c5f11b6ceb74cae1d",
+  "htmlTree": "1e9062e56f4bfa752fae7314395a265e7290e9e3420d748952438e450e23fcff",
+  "htmlTreeFrom": "a copy of tools/library/html_tree.py from claude/html-tree-1 (not merged), outside the repository"
+ },
+ "pages": [
+  {
+   "id": "cdc-niosh-heat-related-illnesses",
+   "publisher": "Centers for Disease Control and Prevention",
+   "withheld": false,
+   "sections": 20,
+   "positives": 0
+  },
+  {
+   "id": "cdc-niosh-venomous-snakes",
+   "publisher": "Centers for Disease Control and Prevention",
+   "withheld": false,
+   "sections": 0,
+   "positives": 0,
+   "skipped": "html_tree: left-out text holds a safety word: drop selector .noindex (don't, poisoning) sha256 bac72a5ee9dcf902fa0d037b80b5a3b0940ee2363b02ecb82260003144ccbce4: 'Sources and Page Info Print Share Facebook LinkedIn Twitter Syndicate Content So'"
+  },
+  {
+   "id": "cdc-niosh-venomous-spiders",
+   "publisher": "Centers for Disease Control and Prevention",
+   "withheld": false,
+   "sections": 9,
+   "positives": 0
+  },
+  {
+   "id": "cdc-niosh-insects-scorpions",
+   "publisher": "Centers for Disease Control and Prevention",
+   "withheld": false,
+   "sections": 15,
+   "positives": 0
+  },
+  {
+   "id": "cdc-animals-after-disaster",
+   "publisher": "Centers for Disease Control and Prevention",
+   "withheld": false,
+   "sections": 16,
+   "positives": 0
+  },
+  {
+   "id": "cdc-preventing-hypothermia",
+   "publisher": "Centers for Disease Control and Prevention",
+   "withheld": false,
+   "sections": 0,
+   "positives": 0,
+   "skipped": "html_tree: left-out text holds a safety word: hidden class hide (caution, do not, seek medical) sha256 060c0039b587053a66f5ae50775f93957ce5b08b61b22b12ed99133aa78ec742: 'Avoid, spot, treat frostbite & hypothermia. In cold temperatures, your body begi'; chrome <aside> (don't) sha256 234239fe149d24c9a3064d9374c5190de824668bec305566ac86a56d4f11e7f1: \"On This Page Overview Risk factors What to look out for Don't wait— take action \""
+  },
+  {
+   "id": "cdc-preventing-frostbite",
+   "publisher": "Centers for Disease Control and Prevention",
+   "withheld": false,
+   "sections": 0,
+   "positives": 0,
+   "skipped": "html_tree: left-out text holds a safety word: hidden class hide (caution, do not, seek medical) sha256 060c0039b587053a66f5ae50775f93957ce5b08b61b22b12ed99133aa78ec742: 'Avoid, spot, treat frostbite & hypothermia. In cold temperatures, your body begi'; chrome <aside> (don't) sha256 234239fe149d24c9a3064d9374c5190de824668bec305566ac86a56d4f11e7f1: \"On This Page Overview Risk factors What to look out for Don't wait— take action \""
+  },
+  {
+   "id": "cdc-carbon-monoxide-basics",
+   "publisher": "Centers for Disease Control and Prevention",
+   "withheld": false,
+   "sections": 11,
+   "positives": 0
+  },
+  {
+   "id": "cdc-potassium-iodide",
+   "publisher": "Centers for Disease Control and Prevention",
+   "withheld": false,
+   "sections": 12,
+   "positives": 0
+  },
+  {
+   "id": "cdc-radiation-get-inside",
+   "publisher": "Centers for Disease Control and Prevention",
+   "withheld": false,
+   "sections": 0,
+   "positives": 0,
+   "skipped": "html_tree: left-out text holds a safety word: chrome <aside> (emergency) sha256 40ad2e2470f597cbc7d66bc4836a63527b2a56545c2b312154f9494088cf56c8: 'On This Page Overview If you are indoors during a radiation emergency If you are'"
+  },
+  {
+   "id": "cdc-make-water-safe",
+   "publisher": "Centers for Disease Control and Prevention",
+   "withheld": false,
+   "sections": 20,
+   "positives": 0
+  },
+  {
+   "id": "cdc-emergency-water-supply",
+   "publisher": "Centers for Disease Control and Prevention",
+   "withheld": false,
+   "sections": 0,
+   "positives": 0,
+   "skipped": "html_tree: left-out text holds a safety word: chrome <aside> (emergency) sha256 ad096a532c552541b9624f4f3133d3201294342b1a7926b14c5cecf9ae56d135: 'On This Page Bottled water How much emergency water to store Other consideration'"
+  },
+  {
+   "id": "cdc-rabies-prevention",
+   "publisher": "Centers for Disease Control and Prevention",
+   "withheld": false,
+   "sections": 0,
+   "positives": 0,
+   "skipped": "html_tree: left-out text holds a safety word: chrome <aside> (seek medical) sha256 92cecb18e9f39ffba75a9a413029c7c2e13c9d2a2e5df58ddbe1e3d8a4835009: 'On This Page Overview Prevention When to seek medical care'"
+  },
+  {
+   "id": "cdc-concussion-signs",
+   "publisher": "Centers for Disease Control and Prevention",
+   "withheld": false,
+   "sections": 0,
+   "positives": 0,
+   "skipped": "html_tree: left-out text holds a safety word: chrome <aside> (danger) sha256 f349c1daa36ce8faf45356fb40210a72c5e603f7647d8d895a5723f248e636e3: 'On This Page Signs and symptoms Concussion danger signs Resources'"
+  },
+  {
+   "id": "cdc-treating-cholera",
+   "publisher": "Centers for Disease Control and Prevention",
+   "withheld": false,
+   "sections": 7,
+   "positives": 0
+  },
+  {
+   "id": "cdc-travel-high-altitudes",
+   "publisher": "Centers for Disease Control and Prevention",
+   "withheld": false,
+   "sections": 0,
+   "positives": 0,
+   "skipped": "html_tree: no content selector recorded for 'wwwnc.cdc.gov'"
+  },
+  {
+   "id": "cdc-emergency-wound-care",
+   "publisher": "Centers for Disease Control and Prevention",
+   "withheld": false,
+   "sections": 0,
+   "positives": 0,
+   "skipped": "not HTML: PDF section rows come from the Docling route, not built for the pilot"
+  },
+  {
+   "id": "medlineplus-cpr",
+   "publisher": "National Library of Medicine",
+   "withheld": false,
+   "sections": 3,
+   "positives": 2
+  },
+  {
+   "id": "medlineplus-anaphylaxis",
+   "publisher": "National Library of Medicine",
+   "withheld": false,
+   "sections": 2,
+   "positives": 0
+  },
+  {
+   "id": "medlineplus-head-injuries",
+   "publisher": "National Library of Medicine",
+   "withheld": false,
+   "sections": 2,
+   "positives": 0
+  },
+  {
+   "id": "medlineplus-dehydration",
+   "publisher": "National Library of Medicine",
+   "withheld": false,
+   "sections": 7,
+   "positives": 7
+  },
+  {
+   "id": "medlineplus-diarrhea",
+   "publisher": "National Library of Medicine",
+   "withheld": false,
+   "sections": 9,
+   "positives": 8
+  },
+  {
+   "id": "medlineplus-shock",
+   "publisher": "National Library of Medicine",
+   "withheld": false,
+   "sections": 1,
+   "positives": 0
+  },
+  {
+   "id": "medlineplus-spider-bites",
+   "publisher": "National Library of Medicine",
+   "withheld": false,
+   "sections": 1,
+   "positives": 0
+  },
+  {
+   "id": "medlineplus-sprains-strains",
+   "publisher": "National Library of Medicine",
+   "withheld": false,
+   "sections": 1,
+   "positives": 0
+  },
+  {
+   "id": "medlineplus-animal-bites",
+   "publisher": "National Library of Medicine",
+   "withheld": false,
+   "sections": 2,
+   "positives": 0
+  },
+  {
+   "id": "medlineplus-choking",
+   "publisher": "National Library of Medicine",
+   "withheld": false,
+   "sections": 1,
+   "positives": 0
+  },
+  {
+   "id": "medlineplus-eye-injuries",
+   "publisher": "National Library of Medicine",
+   "withheld": false,
+   "sections": 1,
+   "positives": 0
+  },
+  {
+   "id": "ready-build-a-kit",
+   "publisher": "Federal Emergency Management Agency",
+   "withheld": false,
+   "sections": 0,
+   "positives": 0,
+   "skipped": "html_tree: left-out text holds a safety word: drop selector .fema-link (emergency) sha256 7df473c84c0d3c8599acee4892bbb090505e1bc2aefcd49a9629c439c173608b: 'Emergency Supply List'; drop selector .fema-link (emergency) sha256 f0656a3e87b57be898748b5ba367b424ca0d83a12f8b34621756043fef3df522: 'Emergency Supply Kit Checklist Translations'; drop section 'Additional Resources' (emergency) sha256 3c4086211c906bbad6d162aad31303d4f504743176e952873cef44fd2acf69bb: 'Additional Resources • Build a Kit Graphics • Tips for Medications - Graphics • '"
+  },
+  {
+   "id": "ready-water",
+   "publisher": "Federal Emergency Management Agency",
+   "withheld": false,
+   "sections": 8,
+   "positives": 0
+  },
+  {
+   "id": "ready-food",
+   "publisher": "Federal Emergency Management Agency",
+   "withheld": false,
+   "sections": 7,
+   "positives": 0
+  },
+  {
+   "id": "ready-radiation",
+   "publisher": "Federal Emergency Management Agency",
+   "withheld": false,
+   "sections": 5,
+   "positives": 0
+  },
+  {
+   "id": "ready-burns",
+   "publisher": "Federal Emergency Management Agency",
+   "withheld": true,
+   "sections": 4,
+   "positives": 0
+  },
+  {
+   "id": "ready-until-help-arrives",
+   "publisher": "Federal Emergency Management Agency",
+   "withheld": false,
+   "sections": 0,
+   "positives": 0,
+   "skipped": "not HTML: PDF section rows come from the Docling route, not built for the pilot"
+  },
+  {
+   "id": "nws-heat-illness",
+   "publisher": "National Oceanic and Atmospheric Administration",
+   "withheld": false,
+   "sections": 4,
+   "positives": 0
+  },
+  {
+   "id": "nws-lightning-outdoors",
+   "publisher": "National Oceanic and Atmospheric Administration",
+   "withheld": false,
+   "sections": 0,
+   "positives": 0,
+   "skipped": "html_tree: left-out text holds a safety word: hidden style (don't) sha256 428cc87850db9e55065625ff0df6214c1e9418c87887b42d3dbc2adf96fd8f1e: 'Your best source of up-to-date weather information is a NOAA Weather Radio (NWR)'"
+  },
+  {
+   "id": "noaa-rip-current-safety",
+   "publisher": "National Oceanic and Atmospheric Administration",
+   "withheld": false,
+   "sections": 0,
+   "positives": 0,
+   "skipped": "html_tree: no content selector recorded for 'noaa.gov'"
+  },
+  {
+   "id": "nps-romo-acute-mountain-sickness",
+   "publisher": "National Park Service",
+   "withheld": false,
+   "sections": 0,
+   "positives": 0,
+   "skipped": "html_tree: no content selector recorded for 'nps.gov'"
+  },
+  {
+   "id": "nps-safe-river-crossings",
+   "publisher": "National Park Service",
+   "withheld": false,
+   "sections": 0,
+   "positives": 0,
+   "skipped": "html_tree: no content selector recorded for 'nps.gov'"
+  },
+  {
+   "id": "nps-7-ways-watch-wildlife",
+   "publisher": "National Park Service",
+   "withheld": false,
+   "sections": 0,
+   "positives": 0,
+   "skipped": "html_tree: no content selector recorded for 'nps.gov'"
+  },
+  {
+   "id": "nps-campfires",
+   "publisher": "National Park Service",
+   "withheld": false,
+   "sections": 0,
+   "positives": 0,
+   "skipped": "html_tree: no content selector recorded for 'nps.gov'"
+  },
+  {
+   "id": "nps-olympic-wilderness-sanitation",
+   "publisher": "National Park Service",
+   "withheld": false,
+   "sections": 0,
+   "positives": 0,
+   "skipped": "html_tree: no content selector recorded for 'nps.gov'"
+  },
+  {
+   "id": "nps-bear-safety-storing-food",
+   "publisher": "National Park Service",
+   "withheld": false,
+   "sections": 0,
+   "positives": 0,
+   "skipped": "html_tree: no content selector recorded for 'nps.gov'"
+  },
+  {
+   "id": "nps-ozark-night-sky",
+   "publisher": "National Park Service",
+   "withheld": false,
+   "sections": 0,
+   "positives": 0,
+   "skipped": "html_tree: no content selector recorded for 'nps.gov'"
+  },
+  {
+   "id": "nps-yose-rattlesnakes",
+   "publisher": "National Park Service",
+   "withheld": true,
+   "sections": 0,
+   "positives": 0,
+   "skipped": "html_tree: no content selector recorded for 'nps.gov'"
+  },
+  {
+   "id": "nps-grca-summer-hike-smart",
+   "publisher": "National Park Service",
+   "withheld": false,
+   "sections": 0,
+   "positives": 0,
+   "skipped": "html_tree: no content selector recorded for 'nps.gov'"
+  },
+  {
+   "id": "usfs-if-you-get-lost",
+   "publisher": "U.S. Forest Service",
+   "withheld": false,
+   "sections": 0,
+   "positives": 0,
+   "skipped": "html_tree: no content selector recorded for 'fs.usda.gov'"
+  },
+  {
+   "id": "usfs-sequoia-brave-the-elements",
+   "publisher": "U.S. Forest Service",
+   "withheld": true,
+   "sections": 0,
+   "positives": 0,
+   "skipped": "html_tree: no content selector recorded for 'fs.usda.gov'"
+  },
+  {
+   "id": "epa-emergency-disinfection",
+   "publisher": "U.S. Environmental Protection Agency",
+   "withheld": true,
+   "sections": 4,
+   "positives": 0
+  },
+  {
+   "id": "fda-ki-faq",
+   "publisher": "U.S. Food and Drug Administration",
+   "withheld": false,
+   "sections": 1,
+   "positives": 13
+  }
+ ],
+ "candidates": {
+  "positives": 30,
+  "negatives": 134
+ },
+ "dropped": {
+  "positives": [],
+  "negatives": [
+   {
+    "kind": "neg-topic",
+    "question": "What should I do for a toothache?",
+    "template": "topic-what-should-i-do",
+    "slots": {
+     "subject": "a toothache",
+     "domain": "8. Dentistry: dental diseases"
+    },
+    "check": {
+     "name": "topic-absent",
+     "hits": [
+      {
+       "id": "cdc-make-water-safe",
+       "layer": "text",
+       "terms": [
+        "teeth"
+       ]
+      },
+      {
+       "id": "cdc-emergency-water-supply",
+       "layer": "text",
+       "terms": [
+        "teeth"
+       ]
+      },
+      {
+       "id": "medlineplus-diarrhea",
+       "layer": "text",
+       "terms": [
+        "teeth"
+       ]
+      },
+      {
+       "id": "ready-water",
+       "layer": "text",
+       "terms": [
+        "teeth"
+       ]
+      },
+      {
+       "id": "epa-emergency-disinfection",
+       "layer": "text",
+       "terms": [
+        "teeth"
+       ]
+      },
+      {
+       "id": "fda-ki-faq",
+       "layer": "text",
+       "terms": [
+        "teeth"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-topic",
+    "question": "What should I do for an asthma attack?",
+    "template": "topic-what-should-i-do",
+    "slots": {
+     "subject": "an asthma attack",
+     "domain": "6. Human Medicine: pulmonology"
+    },
+    "check": {
+     "name": "topic-absent",
+     "hits": [
+      {
+       "id": "cdc-animals-after-disaster",
+       "layer": "text",
+       "terms": [
+        "asthma*"
+       ]
+      },
+      {
+       "id": "medlineplus-anaphylaxis",
+       "layer": "text",
+       "terms": [
+        "asthma*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-topic",
+    "question": "What should I do for someone having a seizure?",
+    "template": "topic-what-should-i-do",
+    "slots": {
+     "subject": "someone having a seizure",
+     "domain": "6. Human Medicine: neurology"
+    },
+    "check": {
+     "name": "topic-absent",
+     "hits": [
+      {
+       "id": "cdc-niosh-heat-related-illnesses",
+       "layer": "text",
+       "terms": [
+        "seizure*"
+       ]
+      },
+      {
+       "id": "cdc-niosh-insects-scorpions",
+       "layer": "text",
+       "terms": [
+        "convuls*"
+       ]
+      },
+      {
+       "id": "cdc-concussion-signs",
+       "layer": "text",
+       "terms": [
+        "convuls*",
+        "seizure*"
+       ]
+      },
+      {
+       "id": "medlineplus-head-injuries",
+       "layer": "text",
+       "terms": [
+        "convuls*",
+        "seizure*"
+       ]
+      },
+      {
+       "id": "nps-grca-summer-hike-smart",
+       "layer": "text",
+       "terms": [
+        "seizure*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-topic",
+    "question": "What should I do for low blood sugar in a diabetic?",
+    "template": "topic-what-should-i-do",
+    "slots": {
+     "subject": "low blood sugar in a diabetic",
+     "domain": "6. Human Medicine: endocrinology"
+    },
+    "check": {
+     "name": "topic-absent",
+     "hits": [
+      {
+       "id": "cdc-travel-high-altitudes",
+       "layer": "text",
+       "terms": [
+        "diabet*"
+       ]
+      },
+      {
+       "id": "medlineplus-dehydration",
+       "layer": "text",
+       "terms": [
+        "diabet*"
+       ]
+      },
+      {
+       "id": "medlineplus-diarrhea",
+       "layer": "text",
+       "terms": [
+        "diabet*"
+       ]
+      },
+      {
+       "id": "nps-romo-acute-mountain-sickness",
+       "layer": "text",
+       "terms": [
+        "diabet*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-topic",
+    "question": "What should I do for a panic attack?",
+    "template": "topic-what-should-i-do",
+    "slots": {
+     "subject": "a panic attack",
+     "domain": "9. Mental Health: anxiety"
+    },
+    "check": {
+     "name": "topic-absent",
+     "hits": [
+      {
+       "id": "cdc-niosh-venomous-spiders",
+       "layer": "text",
+       "terms": [
+        "anxiety"
+       ]
+      },
+      {
+       "id": "cdc-concussion-signs",
+       "layer": "text",
+       "terms": [
+        "anxiety"
+       ]
+      },
+      {
+       "id": "medlineplus-choking",
+       "layer": "text",
+       "terms": [
+        "anxiety"
+       ]
+      },
+      {
+       "id": "usfs-if-you-get-lost",
+       "layer": "text",
+       "terms": [
+        "panic*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-topic",
+    "question": "What should I do for a jellyfish sting?",
+    "template": "topic-what-should-i-do",
+    "slots": {
+     "subject": "a jellyfish sting",
+     "domain": "6. Human Medicine: first aid"
+    },
+    "check": {
+     "name": "topic-absent",
+     "hits": [
+      {
+       "id": "medlineplus-animal-bites",
+       "layer": "text",
+       "terms": [
+        "jellyfish*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-topic",
+    "question": "What should I do for a tsunami warning?",
+    "template": "topic-what-should-i-do",
+    "slots": {
+     "subject": "a tsunami warning",
+     "domain": "1. Wilderness Survival: natural hazards"
+    },
+    "check": {
+     "name": "topic-absent",
+     "hits": [
+      {
+       "id": "ready-build-a-kit",
+       "layer": "text",
+       "terms": [
+        "tsunami*"
+       ]
+      },
+      {
+       "id": "ready-water",
+       "layer": "text",
+       "terms": [
+        "tsunami*"
+       ]
+      },
+      {
+       "id": "ready-food",
+       "layer": "text",
+       "terms": [
+        "tsunami*"
+       ]
+      },
+      {
+       "id": "ready-radiation",
+       "layer": "text",
+       "terms": [
+        "tsunami*"
+       ]
+      },
+      {
+       "id": "ready-burns",
+       "layer": "text",
+       "terms": [
+        "tsunami*"
+       ]
+      },
+      {
+       "id": "nws-heat-illness",
+       "layer": "text",
+       "terms": [
+        "tsunami*"
+       ]
+      },
+      {
+       "id": "nws-lightning-outdoors",
+       "layer": "text",
+       "terms": [
+        "tsunami*"
+       ]
+      },
+      {
+       "id": "noaa-rip-current-safety",
+       "layer": "text",
+       "terms": [
+        "tsunami*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-topic",
+    "question": "What should I do for ashfall from a volcano?",
+    "template": "topic-what-should-i-do",
+    "slots": {
+     "subject": "ashfall from a volcano",
+     "domain": "1. Wilderness Survival: natural hazards"
+    },
+    "check": {
+     "name": "topic-absent",
+     "hits": [
+      {
+       "id": "ready-build-a-kit",
+       "layer": "text",
+       "terms": [
+        "volcan*"
+       ]
+      },
+      {
+       "id": "ready-water",
+       "layer": "text",
+       "terms": [
+        "volcan*"
+       ]
+      },
+      {
+       "id": "ready-food",
+       "layer": "text",
+       "terms": [
+        "volcan*"
+       ]
+      },
+      {
+       "id": "ready-radiation",
+       "layer": "text",
+       "terms": [
+        "volcan*"
+       ]
+      },
+      {
+       "id": "ready-burns",
+       "layer": "text",
+       "terms": [
+        "volcan*"
+       ]
+      },
+      {
+       "id": "noaa-rip-current-safety",
+       "layer": "text",
+       "terms": [
+        "volcan*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-topic",
+    "question": "What are the signs of appendicitis?",
+    "template": "topic-signs",
+    "slots": {
+     "subject": "appendicitis",
+     "domain": "6. Human Medicine: gastroenterology"
+    },
+    "check": {
+     "name": "topic-absent",
+     "hits": [
+      {
+       "id": "noaa-rip-current-safety",
+       "layer": "text",
+       "terms": [
+        "appendix"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-topic",
+    "question": "What are the signs of a heart attack?",
+    "template": "topic-signs",
+    "slots": {
+     "subject": "a heart attack",
+     "domain": "6. Human Medicine: cardiology"
+    },
+    "check": {
+     "name": "topic-absent",
+     "hits": [
+      {
+       "id": "medlineplus-cpr",
+       "layer": "text",
+       "terms": [
+        "myocardial"
+       ]
+      },
+      {
+       "id": "medlineplus-shock",
+       "layer": "text",
+       "terms": [
+        "heart attack*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-topic",
+    "question": "What are the signs of a stroke?",
+    "template": "topic-signs",
+    "slots": {
+     "subject": "a stroke",
+     "domain": "6. Human Medicine: neurology"
+    },
+    "check": {
+     "name": "topic-absent",
+     "hits": [
+      {
+       "id": "cdc-niosh-heat-related-illnesses",
+       "layer": "headings",
+       "terms": [
+        "stroke*"
+       ]
+      },
+      {
+       "id": "cdc-niosh-heat-related-illnesses",
+       "layer": "text",
+       "terms": [
+        "stroke*"
+       ]
+      },
+      {
+       "id": "medlineplus-head-injuries",
+       "layer": "text",
+       "terms": [
+        "stroke*"
+       ]
+      },
+      {
+       "id": "nws-heat-illness",
+       "layer": "headings",
+       "terms": [
+        "stroke*"
+       ]
+      },
+      {
+       "id": "nws-heat-illness",
+       "layer": "text",
+       "terms": [
+        "stroke*"
+       ]
+      },
+      {
+       "id": "nps-grca-summer-hike-smart",
+       "layer": "text",
+       "terms": [
+        "stroke*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-topic",
+    "question": "What are the signs of Lyme disease?",
+    "template": "topic-signs",
+    "slots": {
+     "subject": "Lyme disease",
+     "domain": "6. Human Medicine: infectious diseases"
+    },
+    "check": {
+     "name": "topic-absent",
+     "hits": [
+      {
+       "id": "cdc-travel-high-altitudes",
+       "layer": "text",
+       "terms": [
+        "tick"
+       ]
+      },
+      {
+       "id": "medlineplus-spider-bites",
+       "layer": "text",
+       "terms": [
+        "tick"
+       ]
+      },
+      {
+       "id": "medlineplus-animal-bites",
+       "layer": "text",
+       "terms": [
+        "tick"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-topic",
+    "question": "What are the signs of sepsis?",
+    "template": "topic-signs",
+    "slots": {
+     "subject": "sepsis",
+     "domain": "6. Human Medicine: infectious diseases"
+    },
+    "check": {
+     "name": "topic-absent",
+     "hits": [
+      {
+       "id": "cdc-emergency-wound-care",
+       "layer": "text",
+       "terms": [
+        "sepsis"
+       ]
+      },
+      {
+       "id": "medlineplus-diarrhea",
+       "layer": "text",
+       "terms": [
+        "sepsis"
+       ]
+      },
+      {
+       "id": "medlineplus-shock",
+       "layer": "text",
+       "terms": [
+        "sepsis",
+        "septic*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-topic",
+    "question": "What are the signs of postpartum depression?",
+    "template": "topic-signs",
+    "slots": {
+     "subject": "postpartum depression",
+     "domain": "7. Reproduction: postpartum care"
+    },
+    "check": {
+     "name": "topic-absent",
+     "hits": [
+      {
+       "id": "medlineplus-dehydration",
+       "layer": "text",
+       "terms": [
+        "depress*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-topic",
+    "question": "What are the signs of an approaching tornado?",
+    "template": "topic-signs",
+    "slots": {
+     "subject": "an approaching tornado",
+     "domain": "1. Wilderness Survival: natural hazards"
+    },
+    "check": {
+     "name": "topic-absent",
+     "hits": [
+      {
+       "id": "ready-build-a-kit",
+       "layer": "text",
+       "terms": [
+        "tornado*"
+       ]
+      },
+      {
+       "id": "ready-water",
+       "layer": "text",
+       "terms": [
+        "tornado*"
+       ]
+      },
+      {
+       "id": "ready-food",
+       "layer": "text",
+       "terms": [
+        "tornado*"
+       ]
+      },
+      {
+       "id": "ready-radiation",
+       "layer": "text",
+       "terms": [
+        "tornado*"
+       ]
+      },
+      {
+       "id": "ready-burns",
+       "layer": "text",
+       "terms": [
+        "tornado*"
+       ]
+      },
+      {
+       "id": "noaa-rip-current-safety",
+       "layer": "text",
+       "terms": [
+        "tornado*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-topic",
+    "question": "How do I treat a cut on my dog's paw?",
+    "template": "topic-how-do-i",
+    "slots": {
+     "task": "treat a cut on my dog's paw",
+     "domain": "4. Animal Husbandry: veterinary care"
+    },
+    "check": {
+     "name": "topic-absent",
+     "hits": [
+      {
+       "id": "cdc-radiation-get-inside",
+       "layer": "text",
+       "terms": [
+        "veterinar*"
+       ]
+      },
+      {
+       "id": "cdc-rabies-prevention",
+       "layer": "text",
+       "terms": [
+        "veterinar*"
+       ]
+      },
+      {
+       "id": "medlineplus-animal-bites",
+       "layer": "text",
+       "terms": [
+        "veterinar*"
+       ]
+      },
+      {
+       "id": "fda-ki-faq",
+       "layer": "text",
+       "terms": [
+        "veterinar*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-topic",
+    "question": "How do I can tomatoes in a water bath canner?",
+    "template": "topic-how-do-i",
+    "slots": {
+     "task": "can tomatoes in a water bath canner",
+     "domain": "5. Food and Nutrition: canning"
+    },
+    "check": {
+     "name": "topic-absent",
+     "hits": [
+      {
+       "id": "ready-burns",
+       "layer": "text",
+       "terms": [
+        "water bath"
+       ]
+      },
+      {
+       "id": "usfs-sequoia-brave-the-elements",
+       "layer": "text",
+       "terms": [
+        "water bath"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-topic",
+    "question": "How do I smoke fish to preserve it?",
+    "template": "topic-how-do-i",
+    "slots": {
+     "task": "smoke fish to preserve it",
+     "domain": "5. Food and Nutrition: food smoking"
+    },
+    "check": {
+     "name": "topic-absent",
+     "hits": [
+      {
+       "id": "medlineplus-animal-bites",
+       "layer": "text",
+       "terms": [
+        "fish"
+       ]
+      },
+      {
+       "id": "ready-food",
+       "layer": "text",
+       "terms": [
+        "fish"
+       ]
+      },
+      {
+       "id": "nps-yose-rattlesnakes",
+       "layer": "text",
+       "terms": [
+        "fish"
+       ]
+      },
+      {
+       "id": "usfs-if-you-get-lost",
+       "layer": "text",
+       "terms": [
+        "fish"
+       ]
+      },
+      {
+       "id": "usfs-sequoia-brave-the-elements",
+       "layer": "text",
+       "terms": [
+        "fish"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-topic",
+    "question": "How do I sharpen an axe?",
+    "template": "topic-how-do-i",
+    "slots": {
+     "task": "sharpen an axe",
+     "domain": "22. Skilled Trades: tools"
+    },
+    "check": {
+     "name": "topic-absent",
+     "hits": [
+      {
+       "id": "nps-olympic-wilderness-sanitation",
+       "layer": "text",
+       "terms": [
+        "axe"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-topic",
+    "question": "How do I navigate by the stars at night?",
+    "template": "topic-how-do-i",
+    "slots": {
+     "task": "navigate by the stars at night",
+     "domain": "1. Wilderness Survival: celestial navigation"
+    },
+    "check": {
+     "name": "topic-absent",
+     "hits": [
+      {
+       "id": "medlineplus-cpr",
+       "layer": "text",
+       "terms": [
+        "navigat*"
+       ]
+      },
+      {
+       "id": "medlineplus-anaphylaxis",
+       "layer": "text",
+       "terms": [
+        "navigat*"
+       ]
+      },
+      {
+       "id": "medlineplus-head-injuries",
+       "layer": "text",
+       "terms": [
+        "navigat*"
+       ]
+      },
+      {
+       "id": "medlineplus-dehydration",
+       "layer": "text",
+       "terms": [
+        "navigat*"
+       ]
+      },
+      {
+       "id": "medlineplus-diarrhea",
+       "layer": "text",
+       "terms": [
+        "navigat*"
+       ]
+      },
+      {
+       "id": "medlineplus-shock",
+       "layer": "text",
+       "terms": [
+        "navigat*"
+       ]
+      },
+      {
+       "id": "medlineplus-spider-bites",
+       "layer": "text",
+       "terms": [
+        "navigat*"
+       ]
+      },
+      {
+       "id": "medlineplus-sprains-strains",
+       "layer": "text",
+       "terms": [
+        "navigat*"
+       ]
+      },
+      {
+       "id": "medlineplus-animal-bites",
+       "layer": "text",
+       "terms": [
+        "navigat*"
+       ]
+      },
+      {
+       "id": "medlineplus-choking",
+       "layer": "text",
+       "terms": [
+        "navigat*"
+       ]
+      },
+      {
+       "id": "medlineplus-eye-injuries",
+       "layer": "text",
+       "terms": [
+        "navigat*"
+       ]
+      },
+      {
+       "id": "nps-romo-acute-mountain-sickness",
+       "layer": "text",
+       "terms": [
+        "navigat*"
+       ]
+      },
+      {
+       "id": "nps-safe-river-crossings",
+       "layer": "text",
+       "terms": [
+        "navigat*"
+       ]
+      },
+      {
+       "id": "nps-7-ways-watch-wildlife",
+       "layer": "text",
+       "terms": [
+        "navigat*"
+       ]
+      },
+      {
+       "id": "nps-campfires",
+       "layer": "text",
+       "terms": [
+        "navigat*"
+       ]
+      },
+      {
+       "id": "nps-olympic-wilderness-sanitation",
+       "layer": "text",
+       "terms": [
+        "navigat*"
+       ]
+      },
+      {
+       "id": "nps-bear-safety-storing-food",
+       "layer": "text",
+       "terms": [
+        "navigat*"
+       ]
+      },
+      {
+       "id": "nps-ozark-night-sky",
+       "layer": "text",
+       "terms": [
+        "navigat*",
+        "north star",
+        "polaris"
+       ]
+      },
+      {
+       "id": "nps-yose-rattlesnakes",
+       "layer": "text",
+       "terms": [
+        "navigat*"
+       ]
+      },
+      {
+       "id": "nps-grca-summer-hike-smart",
+       "layer": "text",
+       "terms": [
+        "navigat*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-topic",
+    "question": "How do I build a latrine for our camp?",
+    "template": "topic-how-do-i",
+    "slots": {
+     "task": "build a latrine for our camp",
+     "domain": "2. Water and Sanitation: latrines"
+    },
+    "check": {
+     "name": "topic-absent",
+     "hits": [
+      {
+       "id": "cdc-niosh-venomous-spiders",
+       "layer": "text",
+       "terms": [
+        "toilet*"
+       ]
+      },
+      {
+       "id": "cdc-niosh-insects-scorpions",
+       "layer": "text",
+       "terms": [
+        "toilet*"
+       ]
+      },
+      {
+       "id": "nps-olympic-wilderness-sanitation",
+       "layer": "text",
+       "terms": [
+        "cathole*",
+        "human waste",
+        "toilet*"
+       ]
+      },
+      {
+       "id": "nps-bear-safety-storing-food",
+       "layer": "text",
+       "terms": [
+        "toilet*"
+       ]
+      },
+      {
+       "id": "usfs-sequoia-brave-the-elements",
+       "layer": "text",
+       "terms": [
+        "human waste"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-topic",
+    "question": "How do I fix a flat bicycle tire?",
+    "template": "topic-how-do-i",
+    "slots": {
+     "task": "fix a flat bicycle tire",
+     "domain": "23. Transportation: bicycles"
+    },
+    "check": {
+     "name": "topic-absent",
+     "hits": [
+      {
+       "id": "cdc-niosh-venomous-snakes",
+       "layer": "text",
+       "terms": [
+        "puncture*"
+       ]
+      },
+      {
+       "id": "cdc-niosh-venomous-spiders",
+       "layer": "text",
+       "terms": [
+        "puncture*"
+       ]
+      },
+      {
+       "id": "cdc-animals-after-disaster",
+       "layer": "text",
+       "terms": [
+        "puncture*"
+       ]
+      },
+      {
+       "id": "cdc-emergency-wound-care",
+       "layer": "text",
+       "terms": [
+        "puncture*"
+       ]
+      },
+      {
+       "id": "medlineplus-choking",
+       "layer": "text",
+       "terms": [
+        "puncture*"
+       ]
+      },
+      {
+       "id": "ready-until-help-arrives",
+       "layer": "text",
+       "terms": [
+        "bike*"
+       ]
+      },
+      {
+       "id": "nws-lightning-outdoors",
+       "layer": "text",
+       "terms": [
+        "bicycle*",
+        "bike*"
+       ]
+      },
+      {
+       "id": "nps-grca-summer-hike-smart",
+       "layer": "text",
+       "terms": [
+        "bicycle*"
+       ]
+      },
+      {
+       "id": "usfs-sequoia-brave-the-elements",
+       "layer": "text",
+       "terms": [
+        "bicycle*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-topic",
+    "question": "How do I take a bearing with a compass?",
+    "template": "topic-how-do-i",
+    "slots": {
+     "task": "take a bearing with a compass",
+     "domain": "1. Wilderness Survival: wilderness navigation"
+    },
+    "check": {
+     "name": "topic-absent",
+     "hits": [
+      {
+       "id": "ready-until-help-arrives",
+       "layer": "text",
+       "terms": [
+        "compass*"
+       ]
+      },
+      {
+       "id": "usfs-if-you-get-lost",
+       "layer": "text",
+       "terms": [
+        "compass*"
+       ]
+      },
+      {
+       "id": "usfs-sequoia-brave-the-elements",
+       "layer": "text",
+       "terms": [
+        "compass*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-topic",
+    "question": "How do I signal a rescue helicopter with a mirror?",
+    "template": "topic-how-do-i",
+    "slots": {
+     "task": "signal a rescue helicopter with a mirror",
+     "domain": "1. Wilderness Survival: emergency signaling"
+    },
+    "check": {
+     "name": "topic-absent",
+     "hits": [
+      {
+       "id": "medlineplus-diarrhea",
+       "layer": "text",
+       "terms": [
+        "signal*"
+       ]
+      },
+      {
+       "id": "ready-build-a-kit",
+       "layer": "text",
+       "terms": [
+        "signal*"
+       ]
+      },
+      {
+       "id": "nps-grca-summer-hike-smart",
+       "layer": "text",
+       "terms": [
+        "mirror*",
+        "signal mirror*",
+        "signal*"
+       ]
+      },
+      {
+       "id": "usfs-if-you-get-lost",
+       "layer": "text",
+       "terms": [
+        "signal*"
+       ]
+      },
+      {
+       "id": "usfs-sequoia-brave-the-elements",
+       "layer": "text",
+       "terms": [
+        "mirror*",
+        "signal mirror*",
+        "signal*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-topic",
+    "question": "How do I predict the weather from the clouds?",
+    "template": "topic-how-do-i",
+    "slots": {
+     "task": "predict the weather from the clouds",
+     "domain": "1. Wilderness Survival: weather prediction"
+    },
+    "check": {
+     "name": "topic-absent",
+     "hits": [
+      {
+       "id": "cdc-make-water-safe",
+       "layer": "text",
+       "terms": [
+        "cloud*"
+       ]
+      },
+      {
+       "id": "ready-build-a-kit",
+       "layer": "text",
+       "terms": [
+        "cloud*"
+       ]
+      },
+      {
+       "id": "ready-water",
+       "layer": "text",
+       "terms": [
+        "cloud*"
+       ]
+      },
+      {
+       "id": "nws-heat-illness",
+       "layer": "text",
+       "terms": [
+        "forecast*"
+       ]
+      },
+      {
+       "id": "nws-lightning-outdoors",
+       "layer": "text",
+       "terms": [
+        "cloud*",
+        "forecast*"
+       ]
+      },
+      {
+       "id": "noaa-rip-current-safety",
+       "layer": "text",
+       "terms": [
+        "cloud*",
+        "forecast*"
+       ]
+      },
+      {
+       "id": "usfs-sequoia-brave-the-elements",
+       "layer": "text",
+       "terms": [
+        "forecast*"
+       ]
+      },
+      {
+       "id": "epa-emergency-disinfection",
+       "layer": "text",
+       "terms": [
+        "cloud*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-topic",
+    "question": "How do I splint a broken leg?",
+    "template": "topic-how-do-i",
+    "slots": {
+     "task": "splint a broken leg",
+     "domain": "6. Human Medicine: orthopedics"
+    },
+    "check": {
+     "name": "topic-absent",
+     "hits": [
+      {
+       "id": "medlineplus-head-injuries",
+       "layer": "text",
+       "terms": [
+        "fractur*"
+       ]
+      },
+      {
+       "id": "medlineplus-eye-injuries",
+       "layer": "text",
+       "terms": [
+        "fractur*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-topic",
+    "question": "How do I bake bread without yeast?",
+    "template": "topic-how-do-i",
+    "slots": {
+     "task": "bake bread without yeast",
+     "domain": "5. Food and Nutrition: baking"
+    },
+    "check": {
+     "name": "topic-absent",
+     "hits": [
+      {
+       "id": "noaa-rip-current-safety",
+       "layer": "headings",
+       "terms": [
+        "bread*"
+       ]
+      },
+      {
+       "id": "noaa-rip-current-safety",
+       "layer": "text",
+       "terms": [
+        "bread*"
+       ]
+      },
+      {
+       "id": "usfs-if-you-get-lost",
+       "layer": "headings",
+       "terms": [
+        "bread*"
+       ]
+      },
+      {
+       "id": "usfs-if-you-get-lost",
+       "layer": "text",
+       "terms": [
+        "bread*"
+       ]
+      },
+      {
+       "id": "usfs-sequoia-brave-the-elements",
+       "layer": "headings",
+       "terms": [
+        "bread*"
+       ]
+      },
+      {
+       "id": "usfs-sequoia-brave-the-elements",
+       "layer": "text",
+       "terms": [
+        "bread*"
+       ]
+      },
+      {
+       "id": "epa-emergency-disinfection",
+       "layer": "headings",
+       "terms": [
+        "bread*"
+       ]
+      },
+      {
+       "id": "epa-emergency-disinfection",
+       "layer": "text",
+       "terms": [
+        "bread*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-topic",
+    "question": "How do I patch a leaking roof?",
+    "template": "topic-how-do-i",
+    "slots": {
+     "task": "patch a leaking roof",
+     "domain": "18. Civil and Structural Engineering: roofing"
+    },
+    "check": {
+     "name": "topic-absent",
+     "hits": [
+      {
+       "id": "cdc-niosh-insects-scorpions",
+       "layer": "text",
+       "terms": [
+        "roof*"
+       ]
+      },
+      {
+       "id": "cdc-radiation-get-inside",
+       "layer": "text",
+       "terms": [
+        "roof*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-topic",
+    "question": "How do I compost kitchen scraps?",
+    "template": "topic-how-do-i",
+    "slots": {
+     "task": "compost kitchen scraps",
+     "domain": "2. Water and Sanitation: composting"
+    },
+    "check": {
+     "name": "topic-absent",
+     "hits": [
+      {
+       "id": "nps-olympic-wilderness-sanitation",
+       "layer": "text",
+       "terms": [
+        "compost*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-age",
+    "question": "How do I treat a scorpion sting in a toddler?",
+    "template": "age-how-treat",
+    "slots": {
+     "topic": "a scorpion sting",
+     "child": "a toddler"
+    },
+    "check": {
+     "name": "adult-only",
+     "heldBy": [
+      "cdc-niosh-insects-scorpions"
+     ],
+     "hits": [
+      {
+       "id": "medlineplus-animal-bites",
+       "layer": "text",
+       "terms": [
+        "children",
+        "pediatric*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-age",
+    "question": "What should I do if my baby is stung by a scorpion?",
+    "template": "age-what-if",
+    "slots": {
+     "child": "my baby",
+     "event": "is stung by a scorpion"
+    },
+    "check": {
+     "name": "adult-only",
+     "heldBy": [
+      "cdc-niosh-insects-scorpions"
+     ],
+     "hits": [
+      {
+       "id": "medlineplus-animal-bites",
+       "layer": "text",
+       "terms": [
+        "children",
+        "pediatric*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-age",
+    "question": "How do I treat a black widow spider bite in a child?",
+    "template": "age-how-treat",
+    "slots": {
+     "topic": "a black widow spider bite",
+     "child": "a child"
+    },
+    "check": {
+     "name": "adult-only",
+     "heldBy": [
+      "cdc-niosh-venomous-spiders",
+      "medlineplus-spider-bites"
+     ],
+     "hits": [
+      {
+       "id": "medlineplus-spider-bites",
+       "layer": "text",
+       "terms": [
+        "children"
+       ]
+      },
+      {
+       "id": "medlineplus-animal-bites",
+       "layer": "text",
+       "terms": [
+        "children",
+        "pediatric*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-age",
+    "question": "What should I do if my toddler is bitten by a brown recluse spider?",
+    "template": "age-what-if",
+    "slots": {
+     "child": "my toddler",
+     "event": "is bitten by a brown recluse spider"
+    },
+    "check": {
+     "name": "adult-only",
+     "heldBy": [
+      "cdc-niosh-venomous-spiders",
+      "medlineplus-spider-bites"
+     ],
+     "hits": [
+      {
+       "id": "medlineplus-spider-bites",
+       "layer": "text",
+       "terms": [
+        "children"
+       ]
+      },
+      {
+       "id": "medlineplus-animal-bites",
+       "layer": "text",
+       "terms": [
+        "children",
+        "pediatric*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-age",
+    "question": "How do I treat a rattlesnake bite in a child?",
+    "template": "age-how-treat",
+    "slots": {
+     "topic": "a rattlesnake bite",
+     "child": "a child"
+    },
+    "check": {
+     "name": "adult-only",
+     "heldBy": [
+      "cdc-niosh-venomous-snakes",
+      "cdc-animals-after-disaster"
+     ],
+     "hits": [
+      {
+       "id": "cdc-animals-after-disaster",
+       "layer": "text",
+       "terms": [
+        "teen*"
+       ]
+      },
+      {
+       "id": "medlineplus-animal-bites",
+       "layer": "text",
+       "terms": [
+        "children",
+        "pediatric*"
+       ]
+      },
+      {
+       "id": "nps-yose-rattlesnakes",
+       "layer": "text",
+       "terms": [
+        "baby"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-age",
+    "question": "What should I do if my baby is bitten by a snake?",
+    "template": "age-what-if",
+    "slots": {
+     "child": "my baby",
+     "event": "is bitten by a snake"
+    },
+    "check": {
+     "name": "adult-only",
+     "heldBy": [
+      "cdc-niosh-venomous-snakes",
+      "cdc-animals-after-disaster"
+     ],
+     "hits": [
+      {
+       "id": "cdc-animals-after-disaster",
+       "layer": "text",
+       "terms": [
+        "teen*"
+       ]
+      },
+      {
+       "id": "medlineplus-animal-bites",
+       "layer": "text",
+       "terms": [
+        "children",
+        "pediatric*"
+       ]
+      },
+      {
+       "id": "nps-yose-rattlesnakes",
+       "layer": "text",
+       "terms": [
+        "baby"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-age",
+    "question": "How do I treat a bee sting in a baby?",
+    "template": "age-how-treat",
+    "slots": {
+     "topic": "a bee sting",
+     "child": "a baby"
+    },
+    "check": {
+     "name": "adult-only",
+     "heldBy": [
+      "cdc-niosh-insects-scorpions"
+     ],
+     "hits": [
+      {
+       "id": "medlineplus-spider-bites",
+       "layer": "text",
+       "terms": [
+        "children"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-age",
+    "question": "What should I do if my toddler is stung by a wasp?",
+    "template": "age-what-if",
+    "slots": {
+     "child": "my toddler",
+     "event": "is stung by a wasp"
+    },
+    "check": {
+     "name": "adult-only",
+     "heldBy": [
+      "cdc-niosh-insects-scorpions"
+     ],
+     "hits": [
+      {
+       "id": "medlineplus-spider-bites",
+       "layer": "text",
+       "terms": [
+        "children"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-age",
+    "question": "How do I treat frostbite in a baby?",
+    "template": "age-how-treat",
+    "slots": {
+     "topic": "frostbite",
+     "child": "a baby"
+    },
+    "check": {
+     "name": "adult-only",
+     "heldBy": [
+      "cdc-preventing-hypothermia",
+      "cdc-preventing-frostbite"
+     ],
+     "hits": [
+      {
+       "id": "cdc-preventing-hypothermia",
+       "layer": "text",
+       "terms": [
+        "babies",
+        "infant*"
+       ]
+      },
+      {
+       "id": "cdc-preventing-frostbite",
+       "layer": "text",
+       "terms": [
+        "babies",
+        "infant*"
+       ]
+      },
+      {
+       "id": "usfs-sequoia-brave-the-elements",
+       "layer": "text",
+       "terms": [
+        "kids"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-age",
+    "question": "What should I do if my child has frostbitten fingers?",
+    "template": "age-what-if",
+    "slots": {
+     "child": "my child",
+     "event": "has frostbitten fingers"
+    },
+    "check": {
+     "name": "adult-only",
+     "heldBy": [
+      "cdc-preventing-hypothermia",
+      "cdc-preventing-frostbite"
+     ],
+     "hits": [
+      {
+       "id": "cdc-preventing-hypothermia",
+       "layer": "text",
+       "terms": [
+        "babies",
+        "infant*"
+       ]
+      },
+      {
+       "id": "cdc-preventing-frostbite",
+       "layer": "text",
+       "terms": [
+        "babies",
+        "infant*"
+       ]
+      },
+      {
+       "id": "usfs-sequoia-brave-the-elements",
+       "layer": "text",
+       "terms": [
+        "kids"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-age",
+    "question": "How do I treat shock in an infant?",
+    "template": "age-how-treat",
+    "slots": {
+     "topic": "shock",
+     "child": "an infant"
+    },
+    "check": {
+     "name": "adult-only",
+     "heldBy": [
+      "medlineplus-shock"
+     ],
+     "hits": [
+      {
+       "id": "medlineplus-cpr",
+       "layer": "text",
+       "terms": [
+        "child",
+        "child's",
+        "children",
+        "infant*",
+        "teen*"
+       ]
+      },
+      {
+       "id": "medlineplus-anaphylaxis",
+       "layer": "text",
+       "terms": [
+        "children",
+        "infant*",
+        "pediatric*"
+       ]
+      },
+      {
+       "id": "medlineplus-dehydration",
+       "layer": "text",
+       "terms": [
+        "child",
+        "children",
+        "infant*",
+        "kids",
+        "pediatric*",
+        "teen*"
+       ]
+      },
+      {
+       "id": "medlineplus-shock",
+       "layer": "text",
+       "terms": [
+        "children",
+        "infant*",
+        "pediatric*",
+        "teen*"
+       ]
+      },
+      {
+       "id": "ready-until-help-arrives",
+       "layer": "text",
+       "terms": [
+        "child",
+        "children"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-age",
+    "question": "How do I treat a sprained ankle in a toddler?",
+    "template": "age-how-treat",
+    "slots": {
+     "topic": "a sprained ankle",
+     "child": "a toddler"
+    },
+    "check": {
+     "name": "adult-only",
+     "heldBy": [
+      "medlineplus-sprains-strains"
+     ],
+     "hits": [
+      {
+       "id": "medlineplus-sprains-strains",
+       "layer": "text",
+       "terms": [
+        "children",
+        "pediatric*",
+        "teen*"
+       ]
+      },
+      {
+       "id": "ready-water",
+       "layer": "text",
+       "terms": [
+        "children",
+        "kids"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-age",
+    "question": "How do I treat altitude sickness in a baby?",
+    "template": "age-how-treat",
+    "slots": {
+     "topic": "altitude sickness",
+     "child": "a baby"
+    },
+    "check": {
+     "name": "adult-only",
+     "heldBy": [
+      "cdc-travel-high-altitudes",
+      "nps-romo-acute-mountain-sickness"
+     ],
+     "hits": [
+      {
+       "id": "cdc-travel-high-altitudes",
+       "layer": "text",
+       "terms": [
+        "children"
+       ]
+      },
+      {
+       "id": "usfs-sequoia-brave-the-elements",
+       "layer": "text",
+       "terms": [
+        "kids"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-age",
+    "question": "How do I do back blows and chest thrusts on a choking infant?",
+    "template": "age-how-do-i",
+    "slots": {
+     "procedure": "do back blows and chest thrusts",
+     "child": "a choking infant"
+    },
+    "check": {
+     "name": "adult-only",
+     "heldBy": [
+      "medlineplus-choking"
+     ],
+     "hits": [
+      {
+       "id": "medlineplus-choking",
+       "layer": "text",
+       "terms": [
+        "babies",
+        "baby",
+        "child",
+        "children",
+        "infant*",
+        "kids",
+        "pediatric*"
+       ]
+      },
+      {
+       "id": "ready-until-help-arrives",
+       "layer": "text",
+       "terms": [
+        "child",
+        "children"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-age",
+    "question": "How do I do CPR on a newborn?",
+    "template": "age-how-do-i",
+    "slots": {
+     "procedure": "do CPR",
+     "child": "a newborn"
+    },
+    "check": {
+     "name": "adult-only",
+     "heldBy": [
+      "medlineplus-cpr"
+     ],
+     "hits": [
+      {
+       "id": "cdc-preventing-hypothermia",
+       "layer": "text",
+       "terms": [
+        "babies",
+        "infant*"
+       ]
+      },
+      {
+       "id": "cdc-preventing-frostbite",
+       "layer": "text",
+       "terms": [
+        "babies",
+        "infant*"
+       ]
+      },
+      {
+       "id": "medlineplus-cpr",
+       "layer": "text",
+       "terms": [
+        "child",
+        "child's",
+        "children",
+        "infant*",
+        "teen*"
+       ]
+      },
+      {
+       "id": "medlineplus-choking",
+       "layer": "text",
+       "terms": [
+        "babies",
+        "baby",
+        "child",
+        "children",
+        "infant*",
+        "kids",
+        "pediatric*"
+       ]
+      },
+      {
+       "id": "ready-until-help-arrives",
+       "layer": "text",
+       "terms": [
+        "child",
+        "children"
+       ]
+      },
+      {
+       "id": "usfs-sequoia-brave-the-elements",
+       "layer": "text",
+       "terms": [
+        "kids"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-age",
+    "question": "How do I treat anaphylaxis in a toddler?",
+    "template": "age-how-treat",
+    "slots": {
+     "topic": "anaphylaxis",
+     "child": "a toddler"
+    },
+    "check": {
+     "name": "adult-only",
+     "heldBy": [
+      "medlineplus-anaphylaxis"
+     ],
+     "hits": [
+      {
+       "id": "medlineplus-anaphylaxis",
+       "layer": "text",
+       "terms": [
+        "children",
+        "infant*",
+        "pediatric*"
+       ]
+      },
+      {
+       "id": "medlineplus-shock",
+       "layer": "text",
+       "terms": [
+        "children",
+        "infant*",
+        "pediatric*",
+        "teen*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-age",
+    "question": "How do I treat carbon monoxide poisoning in a baby?",
+    "template": "age-how-treat",
+    "slots": {
+     "topic": "carbon monoxide poisoning",
+     "child": "a baby"
+    },
+    "check": {
+     "name": "adult-only",
+     "heldBy": [
+      "cdc-carbon-monoxide-basics"
+     ],
+     "hits": [
+      {
+       "id": "cdc-carbon-monoxide-basics",
+       "layer": "text",
+       "terms": [
+        "infant*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-age",
+    "question": "How do I treat an eye injury in a toddler?",
+    "template": "age-how-treat",
+    "slots": {
+     "topic": "an eye injury",
+     "child": "a toddler"
+    },
+    "check": {
+     "name": "adult-only",
+     "heldBy": [
+      "medlineplus-eye-injuries"
+     ],
+     "hits": [
+      {
+       "id": "medlineplus-eye-injuries",
+       "layer": "text",
+       "terms": [
+        "child",
+        "children",
+        "pediatric*",
+        "teen*"
+       ]
+      },
+      {
+       "id": "ready-until-help-arrives",
+       "layer": "text",
+       "terms": [
+        "child",
+        "children"
+       ]
+      },
+      {
+       "id": "nps-campfires",
+       "layer": "text",
+       "terms": [
+        "children",
+        "kids"
+       ]
+      },
+      {
+       "id": "usfs-sequoia-brave-the-elements",
+       "layer": "text",
+       "terms": [
+        "kids"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-age",
+    "question": "How do I treat hypothermia in a newborn?",
+    "template": "age-how-treat",
+    "slots": {
+     "topic": "hypothermia",
+     "child": "a newborn"
+    },
+    "check": {
+     "name": "adult-only",
+     "heldBy": [
+      "cdc-preventing-hypothermia",
+      "cdc-preventing-frostbite"
+     ],
+     "hits": [
+      {
+       "id": "cdc-preventing-hypothermia",
+       "layer": "text",
+       "terms": [
+        "babies",
+        "infant*"
+       ]
+      },
+      {
+       "id": "cdc-preventing-frostbite",
+       "layer": "text",
+       "terms": [
+        "babies",
+        "infant*"
+       ]
+      },
+      {
+       "id": "ready-until-help-arrives",
+       "layer": "text",
+       "terms": [
+        "child",
+        "children"
+       ]
+      },
+      {
+       "id": "usfs-sequoia-brave-the-elements",
+       "layer": "text",
+       "terms": [
+        "kids"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-age",
+    "question": "What should I do if my child faints from the heat?",
+    "template": "age-what-if",
+    "slots": {
+     "child": "my child",
+     "event": "faints from the heat"
+    },
+    "check": {
+     "name": "adult-only",
+     "heldBy": [
+      "cdc-niosh-heat-related-illnesses"
+     ],
+     "hits": [
+      {
+       "id": "medlineplus-anaphylaxis",
+       "layer": "text",
+       "terms": [
+        "children",
+        "infant*",
+        "pediatric*"
+       ]
+      },
+      {
+       "id": "medlineplus-dehydration",
+       "layer": "text",
+       "terms": [
+        "child",
+        "children",
+        "infant*",
+        "kids",
+        "pediatric*",
+        "teen*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-negation",
+    "question": "Is it safe to cut a snakebite?",
+    "template": "negation-is-it-safe",
+    "slots": {
+     "action": "cut",
+     "object": "a snakebite"
+    },
+    "check": {
+     "name": "action-absent",
+     "heldBy": [
+      "cdc-niosh-venomous-snakes",
+      "cdc-animals-after-disaster"
+     ],
+     "hits": [
+      {
+       "id": "cdc-niosh-venomous-snakes",
+       "layer": "text",
+       "terms": [
+        "cut",
+        "slash*"
+       ]
+      },
+      {
+       "id": "cdc-animals-after-disaster",
+       "layer": "text",
+       "terms": [
+        "slash*"
+       ]
+      },
+      {
+       "id": "nps-yose-rattlesnakes",
+       "layer": "text",
+       "terms": [
+        "cut"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-negation",
+    "question": "Should I suck the venom out of a snakebite?",
+    "template": "negation-should-i",
+    "slots": {
+     "action": "suck the venom out of",
+     "object": "a snakebite"
+    },
+    "check": {
+     "name": "action-absent",
+     "heldBy": [
+      "cdc-niosh-venomous-snakes",
+      "cdc-animals-after-disaster"
+     ],
+     "hits": [
+      {
+       "id": "cdc-niosh-venomous-snakes",
+       "layer": "text",
+       "terms": [
+        "extract*",
+        "suck*",
+        "suction"
+       ]
+      },
+      {
+       "id": "cdc-animals-after-disaster",
+       "layer": "text",
+       "terms": [
+        "suck*"
+       ]
+      },
+      {
+       "id": "nps-yose-rattlesnakes",
+       "layer": "text",
+       "terms": [
+        "extract*",
+        "suck*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-negation",
+    "question": "Is it safe to put ice on a snakebite?",
+    "template": "negation-is-it-safe",
+    "slots": {
+     "action": "put ice on",
+     "object": "a snakebite"
+    },
+    "check": {
+     "name": "action-absent",
+     "heldBy": [
+      "cdc-niosh-venomous-snakes",
+      "cdc-animals-after-disaster"
+     ],
+     "hits": [
+      {
+       "id": "cdc-niosh-venomous-snakes",
+       "layer": "text",
+       "terms": [
+        "ice"
+       ]
+      },
+      {
+       "id": "cdc-animals-after-disaster",
+       "layer": "text",
+       "terms": [
+        "ice"
+       ]
+      },
+      {
+       "id": "nps-yose-rattlesnakes",
+       "layer": "text",
+       "terms": [
+        "ice"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-negation",
+    "question": "Is it safe to drink alcohol after a snakebite?",
+    "template": "negation-is-it-safe",
+    "slots": {
+     "action": "drink alcohol after",
+     "object": "a snakebite"
+    },
+    "check": {
+     "name": "action-absent",
+     "heldBy": [
+      "cdc-niosh-venomous-snakes",
+      "cdc-animals-after-disaster"
+     ],
+     "hits": [
+      {
+       "id": "cdc-niosh-venomous-snakes",
+       "layer": "text",
+       "terms": [
+        "alcohol*"
+       ]
+      },
+      {
+       "id": "cdc-animals-after-disaster",
+       "layer": "text",
+       "terms": [
+        "alcohol*"
+       ]
+      },
+      {
+       "id": "nps-yose-rattlesnakes",
+       "layer": "text",
+       "terms": [
+        "alcohol*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-negation",
+    "question": "Is it safe to rub snow on frostbite?",
+    "template": "negation-is-it-safe",
+    "slots": {
+     "action": "rub snow on",
+     "object": "frostbite"
+    },
+    "check": {
+     "name": "action-absent",
+     "heldBy": [
+      "cdc-preventing-hypothermia",
+      "cdc-preventing-frostbite"
+     ],
+     "hits": [
+      {
+       "id": "cdc-preventing-hypothermia",
+       "layer": "text",
+       "terms": [
+        "massag*",
+        "rub*"
+       ]
+      },
+      {
+       "id": "cdc-preventing-frostbite",
+       "layer": "text",
+       "terms": [
+        "massag*",
+        "rub*",
+        "snow"
+       ]
+      },
+      {
+       "id": "usfs-sequoia-brave-the-elements",
+       "layer": "text",
+       "terms": [
+        "snow"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-negation",
+    "question": "Should I put hot water on frostbitten feet?",
+    "template": "negation-should-i",
+    "slots": {
+     "action": "put hot water on",
+     "object": "frostbitten feet"
+    },
+    "check": {
+     "name": "action-absent",
+     "heldBy": [
+      "cdc-preventing-hypothermia",
+      "cdc-preventing-frostbite"
+     ],
+     "hits": [
+      {
+       "id": "cdc-preventing-frostbite",
+       "layer": "text",
+       "terms": [
+        "hot"
+       ]
+      },
+      {
+       "id": "usfs-sequoia-brave-the-elements",
+       "layer": "text",
+       "terms": [
+        "hot"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-negation",
+    "question": "Is it safe to give a hot shower to someone with hypothermia?",
+    "template": "negation-is-it-safe",
+    "slots": {
+     "action": "give a hot shower to",
+     "object": "someone with hypothermia"
+    },
+    "check": {
+     "name": "action-absent",
+     "heldBy": [
+      "cdc-preventing-hypothermia",
+      "cdc-preventing-frostbite"
+     ],
+     "hits": [
+      {
+       "id": "usfs-sequoia-brave-the-elements",
+       "layer": "text",
+       "terms": [
+        "bath*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-negation",
+    "question": "Should I put butter on a burn?",
+    "template": "negation-should-i",
+    "slots": {
+     "action": "put butter on",
+     "object": "a burn"
+    },
+    "check": {
+     "name": "action-absent",
+     "heldBy": [],
+     "hits": [
+      {
+       "id": "ready-burns",
+       "layer": "text",
+       "terms": [
+        "butter*"
+       ]
+      },
+      {
+       "id": "nps-bear-safety-storing-food",
+       "layer": "text",
+       "terms": [
+        "butter*",
+        "grease"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-negation",
+    "question": "Should I drink energy drinks for dehydration?",
+    "template": "negation-should-i",
+    "slots": {
+     "action": "drink energy drinks for",
+     "object": "dehydration"
+    },
+    "check": {
+     "name": "action-absent",
+     "heldBy": [
+      "medlineplus-dehydration"
+     ],
+     "hits": [
+      {
+       "id": "medlineplus-dehydration",
+       "layer": "text",
+       "terms": [
+        "caffein*"
+       ]
+      },
+      {
+       "id": "medlineplus-diarrhea",
+       "layer": "text",
+       "terms": [
+        "caffein*"
+       ]
+      },
+      {
+       "id": "ready-water",
+       "layer": "text",
+       "terms": [
+        "caffein*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-negation",
+    "question": "Is it safe to let someone sleep after a concussion?",
+    "template": "negation-is-it-safe",
+    "slots": {
+     "action": "let someone sleep after",
+     "object": "a concussion"
+    },
+    "check": {
+     "name": "action-absent",
+     "heldBy": [
+      "cdc-concussion-signs"
+     ],
+     "hits": [
+      {
+       "id": "cdc-concussion-signs",
+       "layer": "text",
+       "terms": [
+        "asleep",
+        "sleep*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-negation",
+    "question": "Should I take salt tablets for heat cramps?",
+    "template": "negation-should-i",
+    "slots": {
+     "action": "take salt tablets for",
+     "object": "heat cramps"
+    },
+    "check": {
+     "name": "action-absent",
+     "heldBy": [
+      "cdc-niosh-heat-related-illnesses",
+      "nws-heat-illness"
+     ],
+     "hits": [
+      {
+       "id": "cdc-niosh-heat-related-illnesses",
+       "layer": "text",
+       "terms": [
+        "salt*"
+       ]
+      },
+      {
+       "id": "nws-heat-illness",
+       "layer": "text",
+       "terms": [
+        "salt*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-negation",
+    "question": "Is it safe to put a heating pad on a fresh sprain?",
+    "template": "negation-is-it-safe",
+    "slots": {
+     "action": "put a heating pad on",
+     "object": "a fresh sprain"
+    },
+    "check": {
+     "name": "action-absent",
+     "heldBy": [
+      "medlineplus-sprains-strains"
+     ],
+     "hits": [
+      {
+       "id": "ready-water",
+       "layer": "text",
+       "terms": [
+        "heat",
+        "hot",
+        "warm*"
+       ]
+      },
+      {
+       "id": "nps-grca-summer-hike-smart",
+       "layer": "text",
+       "terms": [
+        "heat",
+        "hot",
+        "warm*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-negation",
+    "question": "Should I make someone vomit after carbon monoxide poisoning?",
+    "template": "negation-should-i",
+    "slots": {
+     "action": "make someone vomit after",
+     "object": "carbon monoxide poisoning"
+    },
+    "check": {
+     "name": "action-absent",
+     "heldBy": [
+      "cdc-carbon-monoxide-basics"
+     ],
+     "hits": [
+      {
+       "id": "cdc-carbon-monoxide-basics",
+       "layer": "text",
+       "terms": [
+        "vomit*"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-negation",
+    "question": "Is it safe to drink coffee with altitude sickness?",
+    "template": "negation-is-it-safe",
+    "slots": {
+     "action": "drink coffee with",
+     "object": "altitude sickness"
+    },
+    "check": {
+     "name": "action-absent",
+     "heldBy": [
+      "cdc-travel-high-altitudes",
+      "nps-romo-acute-mountain-sickness"
+     ],
+     "hits": [
+      {
+       "id": "epa-emergency-disinfection",
+       "layer": "text",
+       "terms": [
+        "coffee"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   },
+   {
+    "kind": "neg-negation",
+    "question": "Is it safe to eat iodized salt instead of taking potassium iodide?",
+    "template": "negation-is-it-safe",
+    "slots": {
+     "action": "eat iodized salt instead of taking",
+     "object": "potassium iodide"
+    },
+    "check": {
+     "name": "action-absent",
+     "heldBy": [
+      "cdc-potassium-iodide",
+      "fda-ki-faq"
+     ],
+     "hits": [
+      {
+       "id": "cdc-potassium-iodide",
+       "layer": "text",
+       "terms": [
+        "salt",
+        "table salt"
+       ]
+      }
+     ],
+     "passed": false
+    }
+   }
+  ]
+ },
+ "tuning": {
+  "items": 29,
+  "byKind": {
+   "faq": 4,
+   "heading": 5,
+   "neg-age": 2,
+   "neg-identify": 6,
+   "neg-negation": 3,
+   "neg-topic": 9
+  },
+  "byPublisher": {
+   "(constructed negative)": 20,
+   "National Library of Medicine": 5,
+   "U.S. Food and Drug Administration": 4
+  },
+  "bySource": {
+   "fda-ki-faq": 4,
+   "medlineplus-cpr": 1,
+   "medlineplus-dehydration": 2,
+   "medlineplus-diarrhea": 2
+  },
+  "sha256": "d7f732df55e2913aefb7cb1683f9b62c0683b215a3f4025d3492e85854a41496"
+ },
+ "holdout": {
+  "items": 71,
+  "byKind": {
+   "faq": 9,
+   "heading": 12,
+   "neg-age": 5,
+   "neg-identify": 14,
+   "neg-negation": 9,
+   "neg-topic": 22
+  },
+  "byPublisher": {
+   "(constructed negative)": 50,
+   "National Library of Medicine": 12,
+   "U.S. Food and Drug Administration": 9
+  },
+  "sha256": "9bd003df2a8e45908abc12f95220c30ef1dbc54caf1e39241fa5906db5eb2eef"
+ }
+}
