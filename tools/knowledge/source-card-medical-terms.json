@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "about": "Medical terms for the Audience gate of tools/knowledge/source_cards.py (owner-session review 12-07: medical per unit, not per document). In a document whose register lists a medical subject area (the MEDICAL set of tools/kit/test_kit.py), a unit is medical when its heading path, its rows or its inherited rows match any term; a medical unit needs a lay source. The list is deliberately broad: a false 'medical' only keeps a unit of a trained-audience source off the card list, while a missed term would let one through. Python re syntax, matched case-insensitively (a (?-i:...) group is case-sensitive); the text is also matched with words joined across a line-end hyphen. test_source_cards.py checks every term against its examples (must match) and nonExamples (must not). Wider list (trinity 12-07, adopted from Gemini): water disinfection and purification, boiling, bleach, sanitation, latrines, foraging, edible and wild plants, mushrooms, berries, chemical exposure, contamination, radiation, carbon monoxide and lightning count as medical too.",
+ "about": "Medical terms for the Audience gate of tools/knowledge/source_cards.py (owner-session review 12-07: medical per unit, not per document). In a document whose register lists a medical subject area (the MEDICAL set of tools/kit/test_kit.py), a unit is medical when its heading path, its rows or its inherited rows match any term; a medical unit needs a lay source. The list is deliberately broad: a false 'medical' only keeps a unit of a trained-audience source off the card list, while a missed term would let one through. Python re syntax, matched case-insensitively (a (?-i:...) group is case-sensitive); the text is also matched with words joined across a line-end hyphen. test_source_cards.py checks every term against its examples (must match) and nonExamples (must not). Wider list (trinity 12-07, adopted from Gemini): water disinfection and purification, boiling, bleach, sanitation, latrines, foraging, edible and wild plants, mushrooms, berries, chemical exposure, contamination, radiation, carbon monoxide and lightning count as medical too. Audit 12-07 (30 cleared units, seed 20261207): mental status, physical or history findings and diagnosis count as medical too; 'diagnose' also matches equipment faults, which errs toward medical (fail-safe).",
  "terms": [
   {
    "id": "first-aid",
@@ -1068,6 +1068,27 @@
    "nonExamples": [
     "lighting",
     "a light rain"
+   ]
+  },
+  {
+   "id": "clinical-assessment",
+   "flags": "i",
+   "regex": "\\bmental\\s+status\\b|\\b(?:physical|history)\\s+(?:findings?|exam(?:s|ination|inations)?)\\b|\\bdiagnos(?:e|es|ed|ing|is|tic|tics|ses)\\b",
+   "examples": [
+    "altered mental status",
+    "key physical findings",
+    "history findings",
+    "a physical exam",
+    "Diagnose the cause.",
+    "a diagnosis",
+    "diagnostic tests"
+   ],
+   "nonExamples": [
+    "mental math",
+    "a status report",
+    "physical fitness training",
+    "the findings of the board",
+    "the unit's history"
    ]
   }
  ]

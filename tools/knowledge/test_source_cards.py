@@ -84,6 +84,8 @@ class PatternDataTests(unittest.TestCase):
                   "foraging", "edible", "wild plants", "mushroom", "berries", "chemical exposure", "contaminated",
                   "radiation", "carbon monoxide", "lightning strike", "heat illness", "cold injury", "frostbite",
                   "immersion foot"]
+        # The 30-unit audit (12-07, seed 20261207) found a cleared unit about these.
+        start += ["altered mental status", "physical findings", "history findings", "diagnosis"]
         patterns = sc.Patterns.load()
         for word in start:
             with self.subTest(word=word):
