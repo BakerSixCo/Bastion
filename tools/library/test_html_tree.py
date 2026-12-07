@@ -70,7 +70,9 @@ class SyntheticPageTests(unittest.TestCase):
             ("warning", [LANTERN, "Steps"]),                  # the callout's own h4 is not a section heading
             ("prose", [LANTERN, "Steps", "Storage"]),         # h4 under h2: the skipped level is not invented
             ("prose", [LANTERN, "Cleaning"]),
+            ("prose", [LANTERN, "Cleaning", "Globe care"]),   # a collapsed accordion panel is kept
         ])
+        self.assertEqual(self.rows[-1]["text"], "Let the globe cool first.")
 
     def test_text_as_the_page_shows_it(self):
         self.assertEqual(self.rows[0]["text"],
@@ -365,7 +367,9 @@ class ConfigurationTests(unittest.TestCase):
         for attrs, hidden in (({"class": "sr-only"}, True), ({"class": "d-none"}, True),
                               ({"class": "d-none d-md-block"}, False), ({"class": "d-none d-md-none"}, True),
                               ({"style": "color:red; DISPLAY : none"}, True), ({"hidden": ""}, True),
-                              ({"class": "collapse"}, False), ({"aria-hidden": "true"}, False)):
+                              ({"class": "collapse"}, False), ({"aria-hidden": "true"}, False),
+                              ({"class": "usa-accordion__content", "hidden": ""}, False),
+                              ({"role": "tabpanel", "hidden": ""}, False)):
             with self.subTest(attrs=attrs):
                 self.assertEqual(ht.left_out("div", attrs, rule), hidden)
 

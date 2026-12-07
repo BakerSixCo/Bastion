@@ -191,13 +191,16 @@ def class_names(attrs):
 
 
 def left_out(tag, attrs, rule):
-    if tag in SKIP_TAGS or tag in CHROME_TAGS or "hidden" in attrs:
+    if tag in SKIP_TAGS or tag in CHROME_TAGS:
         return True
     names = class_names(attrs)
+    # A collapsed accordion or tab panel is content the reader opens with a tap (USWDS marks it "hidden").
+    revealable = (any("accordion" in name.lower() for name in names)
+                  or (attrs.get("role") or "").strip().lower() == "tabpanel")
     hidden = HIDDEN_CLASSES.intersection(names)
     if hidden == {"d-none"} and any(SHOWN_AT_SIZE.match(name) for name in names):
         hidden = set()                   # Bootstrap "d-none d-md-block": shown on wider screens
-    if HIDDEN_STYLE.search(attrs.get("style") or "") or hidden:
+    if not revealable and ("hidden" in attrs or hidden or HIDDEN_STYLE.search(attrs.get("style") or "")):
         return True
     return any(s.matches(tag, attrs) for s in rule.drop)
 
