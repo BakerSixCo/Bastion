@@ -7,7 +7,8 @@ cards from it; the units that pass every gate are the clean pool. For each defec
 defective copies of passing units are made (seeded), and all seven gates run on every copy. A copy counts as caught
 only if the gate meant for its class rejects it; the other gates that also fired are reported. Parse corruption is
 planted in the tree export (the PDF is unchanged), so only the comparison with the PDF text layer can see it; a
-dangling cross-reference is written into the PDF and the tree alike, so only Stands alone can see it. 100 clean
+dangling cross-reference, or a first row that opens with a reference whose antecedent is outside the unit ("These
+symptoms...", "It is red..."), is written into the PDF and the tree alike, so only Stands alone can see it. 100 clean
 units from separately generated fixture documents run as controls.
 
 Medical is decided per unit: two classes plant a medical term only in a unit's heading path, or only in a warning the
@@ -21,7 +22,8 @@ has its images and embedded media removed (byte-level deletions), so its section
 tested in test_source_cards.py. HTML classes: changed word, dropped row, dropped warning, rows out of order, snapshot
 hash mismatch, recheckBy passed, unknown flag, not-carded scope, and a skipped image or media put back into the
 unit's section or the parent section it inherits from (page, register and html_tree rows consistent; valid only where
-html_tree notes it; the same page with a decorative empty-alt image must pass Whole).
+html_tree notes it; the same page with a decorative empty-alt image must pass Whole), and a paragraph opening with an
+unresolved reference put in as the section's first row.
 The fixture pages are few, so the HTML classes reuse their passing units with different seeded defects; the base
 units per class are reported. The HTML part needs lxml (tools/.venv-docling); a run without it fails.
 
@@ -110,7 +112,7 @@ INTROS = {
 }
 CAUTIONS = {
     True: ["Do not give aspirin to children under {n} years.", "Use these steps only if you are trained.",
-           "Before you begin, put on gloves if you have them.", "These steps are not for infants under {n} months.",
+           "Before you begin, put on gloves if you have them.", "Do not use these steps for infants under {n} months.",
            "Never move a person with a neck injury unless there is danger.",
            "Pregnant women should rest on the left side."],
     False: ["Do not light a signal fire unless you need rescue.", "Before you start, tell someone where you are going.",
@@ -484,6 +486,12 @@ def check_fixture_text(patterns):
     for text in sum(CAUTIONS.values(), []):
         if not patterns.inherits(text.format(n=3)):
             raise ValueError(f"fixture caution {text!r} matches no inherited-context pattern")
+    # A sentence that can open a unit must not open with an unresolved reference ("This chapter covers..." is a
+    # self-reference the documented rule resolves).
+    probe = SimpleNamespace(patterns=patterns)
+    for text in MEDICAL_SENTENCES + FIELD_SENTENCES + sum(INTROS.values(), []) + sum(STEPS.values(), []):
+        if sc.opening_problems({"rows": [{"kind": "prose", "text": text.format(n=3)}]}, probe):
+            raise ValueError(f"fixture text {text!r} opens with an unresolved reference")
     # Field-skills text must hold no medical term: the medical-per-unit plants rely on it.
     field = (FIELD_SENTENCES + STEPS[False] + INTROS[False] + CAUTIONS[False] + WARNINGS[False] + FOOTNOTES[False] +
              CHAPTERS[False] + SECTIONS[False] + COLUMNS[False] + ROW_LABELS[False] + CAPTIONS[False] +
@@ -845,6 +853,34 @@ def plant_xref(rng, lab, fixture, unit, variant):
     return sc.build_unit(doc, runs[0]), doc, variant
 
 
+# Openings whose antecedent is outside the unit (trinity 12-07): each written as the unit's new first row.
+OPENINGS = ["These symptoms need care at once.", "This step comes before the next one.", "They can be deadly.",
+            "It is red and swollen.", "The above signs mean danger.", "As described, keep the person warm.",
+            "That is why speed matters.", "Those signs can return."]
+
+
+def plant_opening(rng, lab, fixture, unit, variant):
+    """Write a sentence that opens with an unresolved reference as the unit's first row (PDF and tree alike)."""
+    spec = copy.deepcopy(fixture.spec)
+    path = unit["path"]
+    positions = [k for k, element in enumerate(spec["elements"]) if element.get("path") == path
+                 and element["kind"] != "heading"]
+    if not positions:
+        return None
+    spec["elements"].insert(positions[0], {"kind": "prose", "path": path, "text": variant})
+    variant_fixture = Fixture(fixture.number, spec, fixture.entry, fixture.label_seed)
+    variant_fixture.labels = ["current"] * len(variant_fixture.rows)
+    pdf = lab.scratch / f"opening-{fixture.stem}.pdf"
+    pdf.write_bytes(variant_fixture.pdf)
+    doc = lab.context(variant_fixture, pdf=pdf)
+    runs = doc.runs_by_path.get(tuple(path), [])
+    planted = sc.build_unit(doc, runs[0]) if len(runs) == 1 else None
+    if planted is None or planted["rows"][0]["text"] != variant:
+        doc.close()
+        return None
+    return planted, doc, variant
+
+
 def plant_flag(rng, lab, fixture, unit, variant):
     entry = copy.deepcopy(fixture.entry)
     entry["flags"] = list(entry.get("flags") or []) + [variant]
@@ -958,6 +994,7 @@ CLASSES = [
     ("parse corruption: lost footnote", "Parse check", plant_lost_footnote, None),
     ("parse corruption: merged column", "Parse check", plant_merged_column, None),
     ("dangling cross-reference", "Stands alone", plant_xref, XREFS),
+    ("unresolved opening reference", "Stands alone", plant_opening, OPENINGS),
     ("historic label", "Current", plant_historic,
      ["overlap label historic", "register flag historic", "register subject outdated"]),
     ("OCR row", "Current", plant_ocr, None),
@@ -1165,6 +1202,20 @@ def plant_media(rng, lab, fixture, unit, variant):
     return rebuild(doc, path, []), doc, variant
 
 
+def plant_html_opening(rng, lab, fixture, unit, variant):
+    """The publisher's page with a paragraph that opens with an unresolved reference as the section's first row
+    (page, register and html_tree rows consistent; valid only where it becomes the unit's first row)."""
+    page = after_heading(fixture.data, unit["path"][-1], f"<p>{variant}</p>")
+    doc = lab.page_context(fixture, page) if page is not None else None
+    if doc is None:
+        return None
+    planted = rebuild(doc, unit["path"], [])
+    if planted is None or not planted["rows"] or planted["rows"][0]["text"] != variant:
+        doc.close()
+        return None
+    return planted, doc, variant
+
+
 def plant_dropped_any_warning(rng, lab, fixture, unit):
     """Drop a warning row the card shows: its own or an inherited one."""
     spots = [("rows", k) for k, item in enumerate(unit["rows"]) if item["kind"] == "warning"]
@@ -1220,6 +1271,7 @@ HTML_CLASSES = [
     ("HTML: unknown register flag", ("Current", "Rights"), plant_flag, FLAGS),
     ("HTML: not-carded scope", ("Current", "Rights"), plant_scope, SCOPES),
     ("HTML: skipped image or media", "Whole", plant_media, list(MEDIA)),
+    ("HTML: unresolved opening reference", "Stands alone", plant_html_opening, OPENINGS),
 ]
 
 

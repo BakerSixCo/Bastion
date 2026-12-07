@@ -544,5 +544,148 @@
     "Images are out of the main content."
    ]
   }
- ]
+ ],
+ "openingReferences": [
+  {
+   "id": "demonstrative",
+   "resolve": "document-or-forward",
+   "flags": "i",
+   "regex": "\\A(?P<det>these|this|those|that|such)\\s+(?!(?:who|whom|whose|with|in|at|on|of)\\b)(?P<words>[a-z][\\w'-]*(?:\\s+[a-z][\\w'-]*){0,2})",
+   "examples": [
+    "These symptoms need care at once.",
+    "This step comes first.",
+    "That is why you must act fast.",
+    "Those signs can return.",
+    "This page explains how to stay cool.",
+    "These tips can help you:",
+    "Such bites need care."
+   ],
+   "nonExamples": [
+    "Those who work outdoors should drink water.",
+    "Thistles grow here.",
+    "The step is easy.",
+    "Then call 911."
+   ]
+  },
+  {
+   "id": "pronoun",
+   "resolve": "never",
+   "flags": "i",
+   "regex": "\\A(?:they|them|their|theirs|he|she|his|her|its)\\b",
+   "examples": [
+    "They can bite.",
+    "Their bite is painful.",
+    "Its venom is weak.",
+    "She should rest."
+   ],
+   "nonExamples": [
+    "Thermal layers help.",
+    "There are three kinds.",
+    "Then rest.",
+    "Help her up."
+   ]
+  },
+  {
+   "id": "it",
+   "resolve": "never",
+   "flags": "i",
+   "regex": "\\Ait\\b(?!(?:'s|\\s+is|\\s+was|\\s+can\\s+be|\\s+may\\s+be|\\s+might\\s+be|\\s+will\\s+be|\\s+would\\s+be|\\s+could\\s+be)\\s+(?:not\\s+)?(?:(?:very|also|always|often|usually|especially|extremely|so|too|more|most|less|a|an)\\s+)*[a-z]+(?:\\s+[a-z]+)?\\s+(?:to|that)\\b)",
+   "examples": [
+    "It is red and swollen.",
+    "It can kill.",
+    "It may take hours to heal.",
+    "It's deadly."
+   ],
+   "nonExamples": [
+    "It is important to drink water.",
+    "It is a good idea to rest.",
+    "It's best to wait.",
+    "It is not safe to drink.",
+    "It is likely that the bite is dry.",
+    "Itching is common."
+   ]
+  },
+  {
+   "id": "the-above",
+   "resolve": "never",
+   "flags": "i",
+   "regex": "\\A(?:the\\s+above|the\\s+(?:steps|signs|symptoms|tips|measures|precautions)\\s+above)\\b",
+   "examples": [
+    "The above signs mean shock.",
+    "The above steps apply.",
+    "The steps above apply."
+   ],
+   "nonExamples": [
+    "Above all, stay calm.",
+    "Above the wound, tie a band.",
+    "The area above the knee"
+   ]
+  },
+  {
+   "id": "as-described",
+   "resolve": "never",
+   "flags": "i",
+   "regex": "\\Aas\\s+(?:described|mentioned|noted|discussed|explained|shown|stated|listed|outlined|above|before|previously|earlier|said)\\b",
+   "examples": [
+    "As described, keep the person warm.",
+    "As mentioned earlier, rest.",
+    "As above, call 911."
+   ],
+   "nonExamples": [
+    "As soon as you can, call 911.",
+    "As the water rises, move up.",
+    "Ask for help."
+   ]
+  }
+ ],
+ "openingNouns": {
+  "about": "openingReferences: the first sentence of a unit's first row may not open with a reference whose antecedent is not in the card (nothing of the section comes before it). 'never' always fails; 'document-or-forward' passes only by a documented rule: (1) self-reference: 'this' or 'these' followed within three words by a document noun (the card names its source and shows its heading path), e.g. 'This page explains'; (2) forward: the first sentence ends with a colon and what it introduces follows in the card; (3) forward list: 'these' followed within three words by a forward noun, the row is that one sentence, and the next row of the unit is a list, e.g. 'These tips can help you stay cool.' then a list. Anything else fails closed (e.g. 'This is a medical emergency.' under a heading: the code cannot tell that 'this' means the heading). 'It' is a reference unless it is the empty subject of 'it is <adjective> to/that'; 'those who' is not a reference.",
+  "document": [
+   "page",
+   "pages",
+   "webpage",
+   "site",
+   "website",
+   "guide",
+   "booklet",
+   "brochure",
+   "pamphlet",
+   "leaflet",
+   "article",
+   "document",
+   "publication",
+   "handbook",
+   "manual",
+   "chapter",
+   "section",
+   "factsheet",
+   "fact",
+   "handout",
+   "toolkit",
+   "resource",
+   "resources",
+   "infographic",
+   "card"
+  ],
+  "forward": [
+   "tips",
+   "steps",
+   "ways",
+   "actions",
+   "things",
+   "measures",
+   "precautions",
+   "suggestions",
+   "recommendations",
+   "guidelines",
+   "rules",
+   "questions",
+   "items",
+   "supplies",
+   "instructions",
+   "points",
+   "strategies",
+   "practices"
+  ]
+ }
 }

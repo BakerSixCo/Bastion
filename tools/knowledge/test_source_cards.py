@@ -116,6 +116,53 @@ class PatternDataTests(unittest.TestCase):
     def test_cross_reference_patterns(self):
         self.check(PATTERN_DATA["crossReferences"])
 
+    def test_opening_reference_patterns(self):
+        items = PATTERN_DATA["openingReferences"]
+        self.assertEqual(len({item["id"] for item in items}), len(items))
+        for item in items:
+            self.assertIn(item["resolve"], sc.OPENING_RESOLVERS, item["id"])
+            self.assertTrue(item["examples"] and item["nonExamples"], item["id"])
+        self.check(items)
+        nouns = PATTERN_DATA["openingNouns"]
+        self.assertTrue(nouns["document"] and nouns["forward"] and nouns["about"])
+
+    def test_opening_references_follow_the_documented_rule(self):
+        probe = SimpleNamespace(patterns=sc.Patterns.load())
+
+        def fails(first, *more):
+            rows = [{"kind": kind, "text": text} for kind, text in ((("prose", first),) + more)]
+            return bool(sc.opening_problems({"rows": rows}, probe))
+
+        listing = ("list", "• Drink water.\n• Rest in the shade.")
+        # Rule 1, self-reference: the card names its source and shows its heading path.
+        self.assertFalse(fails("This page explains how to stay safe in the heat."))
+        self.assertFalse(fails("This chapter covers common injuries."))
+        self.assertFalse(fails("This section lists the supplies to keep."))
+        # Rule 2, a colon-ended lead-in whose content follows in the card.
+        self.assertFalse(fails("These tips can help you:", listing))
+        self.assertFalse(fails("These symptoms include:", listing))
+        self.assertFalse(fails("This is what to do:\n• Call 911."))
+        self.assertTrue(fails("These tips can help you:"))
+        # Rule 3, 'these' + a forward noun as the whole row, then a list.
+        self.assertFalse(fails("These tips can help you stay cool.", listing))
+        self.assertTrue(fails("These tips can help you stay cool.", ("prose", "Drink water.")))
+        self.assertTrue(fails("These tips can help you stay cool. Drink water.", listing))
+        self.assertTrue(fails("These symptoms need care at once.", listing))
+        # Not references at all.
+        for text in ("It is important to drink water.", "It is a good idea to rest.", "Those who work outdoors should "
+                     "drink water.", "Above all, stay calm.", "As soon as you can, call 911.", "Heat stroke kills.",
+                     "• Move to shade."):
+            self.assertFalse(fails(text), text)
+        # Fail closed: the code cannot tell what these point to.
+        for text in ("This is a medical emergency.", "This step comes first.", "That is why speed matters.",
+                     "They can bite.", "It is red and swollen.", "The above signs mean shock.",
+                     "As described, keep the person warm.", "• These signs can return.", "1. This step comes first.",
+                     "Those signs can return."):
+            self.assertTrue(fails(text), text)
+        # Only the first sentence of the first row counts.
+        self.assertFalse(fails("Heat stroke kills. It is red and swollen."))
+        self.assertFalse(fails("Move to shade.", ("prose", "They can bite.")))
+
     def test_inherited_context_patterns(self):
         self.check(PATTERN_DATA["inheritedContext"])
 

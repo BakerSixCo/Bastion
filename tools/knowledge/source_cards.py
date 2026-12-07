@@ -21,8 +21,9 @@ with its reason:
     Whole         no row of the section missing, extra or out of order; tables and lists complete; the inherited
                   context and footnotes present. HTML: no image or embedded media that html_tree skipped in the
                   section or in a section the unit inherits rows from (the card cannot show it)
-    Stands alone  no cross-reference whose target is outside the unit (patterns are data:
-                  source-card-patterns.json)
+    Stands alone  no cross-reference whose target is outside the unit, and the first row does not open with a
+                  reference whose antecedent is not in the card ("These symptoms...", "It is red...", "As
+                  described..."); patterns and the documented exceptions are data: source-card-patterns.json
     Current       PDF: overlap label current or only-source. HTML (no overlap map): the register's recheckBy is later
                   than the build date. Both: no OCR row; no register flag (the allow-list is empty); the register
                   scope does not say the entry is not carded; no subject marked outdated
@@ -190,6 +191,11 @@ class Patterns:
         self.footnote_start = compiled(data["footnoteStart"])
         self.footnote_marker = compiled(data["footnoteMarker"])
         self.not_carded = [(item["id"], compiled(item)) for item in data["notCardedScope"]]
+        self.openings = [(item["id"], compiled(item), item["resolve"]) for item in data["openingReferences"]]
+        unknown = {resolve for _, _, resolve in self.openings} - OPENING_RESOLVERS.keys()
+        if unknown:
+            raise ValueError(f"source-card patterns: unknown opening rule(s) {sorted(unknown)}")
+        self.opening_nouns = {kind: frozenset(data["openingNouns"][kind]) for kind in ("document", "forward")}
         self.medical = [(item["id"], compiled(item)) for item in terms["terms"]]
         if not self.medical:
             raise ValueError("medical terms: the list is empty")
@@ -937,7 +943,53 @@ def gate_stands_alone(unit, doc):
                     message = f"{where} {k}: cross-reference {short(match.group(0), 40)!r} ({name}) points outside the unit"
                     if message not in problems:
                         problems.append(message)
+    return problems + opening_problems(unit, doc)
+
+
+# A list mark or item number before the first sentence; the first sentence (to . ! ? or : before a space, a line end).
+LEAD = re.compile(r"\A[\s•·▪◦*\-–—]*(?:\(?(?:\d+|[a-z])[.)]\s+)?")
+FIRST_SENTENCE = re.compile(r"(?s)\A.*?(?:[.!?:](?=\s|\Z)|(?=\n)|\Z)")
+
+
+def opening_problems(unit, doc):
+    """The first sentence of the unit's first row may not open with a reference whose antecedent is not in the card:
+    nothing of the section comes before it. Rules and nouns are data (openingReferences, openingNouns)."""
+    rows = unit.get("rows") or []
+    if not rows:
+        return []
+    text = row_text(rows[0])
+    body = text[LEAD.match(text).end():]
+    found = FIRST_SENTENCE.match(body)
+    sentence, after = found.group(0).strip(), body[found.end():]
+    problems = []
+    for name, regex, resolve in doc.patterns.openings:
+        match = regex.match(sentence)
+        if match and not OPENING_RESOLVERS[resolve](match, sentence, after, unit, doc):
+            problems.append(f"row 1 opens with a reference ({short(match.group(0), 40)!r}, {name}) whose antecedent "
+                            f"is not in the card")
     return problems
+
+
+def opening_document_or_forward(match, sentence, after, unit, doc):
+    """The documented rule (source-card-patterns.json, openingNouns.about): a self-reference to the source, a
+    colon-ended lead-in whose content follows in the card, or 'these <forward noun> ...' as the whole row before a
+    list. Anything else fails closed."""
+    det = match.group("det").casefold()
+    words = [word.strip("'").casefold() for word in match.group("words").split()]
+    nouns = doc.patterns.opening_nouns
+    rows = unit.get("rows") or []
+    if det in ("this", "these") and any(word in nouns["document"] for word in words):
+        return True
+    if sentence.endswith(":") and (after.strip() or len(rows) > 1):
+        return True
+    return (det == "these" and any(word in nouns["forward"] for word in words) and not after.strip()
+            and len(rows) > 1 and rows[1].get("kind") == "list")
+
+
+OPENING_RESOLVERS = {
+    "document-or-forward": opening_document_or_forward,
+    "never": lambda match, sentence, after, unit, doc: False,
+}
 
 
 def flag_problems(entry):
