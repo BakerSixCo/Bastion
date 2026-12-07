@@ -70,9 +70,12 @@ BLOCKS = HEADINGS | LISTS | {
     "address", "article", "aside", "blockquote", "body", "caption", "center", "dd", "details", "dialog", "dir",
     "div", "dt", "fieldset", "figcaption", "figure", "footer", "form", "header", "hgroup", "hr", "html", "legend",
     "li", "main", "nav", "p", "pre", "section", "summary", "table", "tbody", "td", "tfoot", "th", "thead", "tr"}
-# A callout the page marks as a warning, caution, danger, alert or emergency (USWDS usa-alert--warning, FEMA's
-# fema-callout alert, Bootstrap alert-danger, role="alert").
-WARNING_CLASS = re.compile(r"(?:^|[-_])(?:warning|caution|danger|alert|emergency)(?:$|[-_])")
+# A callout is a warning when its classes say warning, caution, danger, emergency or error (USWDS
+# usa-alert--warning / --error / --emergency, Bootstrap alert-danger). An info, success or notice variant
+# (usa-alert--info, alert-success) is ordinary prose. A bare "alert" class or role="alert" with no modifier stays a
+# warning: when the page does not say which kind, the callout is treated as the more serious one.
+WARNING_WORDS = {"warning", "caution", "danger", "emergency", "error"}
+CALM_WORDS = {"info", "success", "notice"}
 WARNING_TAGS = {"div", "section", "article", "p", "blockquote", "aside"}
 BULLET = "•"
 CLASS_SPLIT = re.compile(r"[ \t\n\r\f]+")
@@ -206,8 +209,16 @@ def left_out(tag, attrs, rule):
 
 
 def is_warning(tag, attrs):
-    return tag in WARNING_TAGS and ((attrs.get("role") or "").strip().lower() == "alert"
-                                    or any(WARNING_CLASS.search(name.lower()) for name in class_names(attrs)))
+    if tag not in WARNING_TAGS:
+        return False
+    words = set()
+    for name in class_names(attrs):
+        if "__" not in name:             # a BEM element (usa-alert__body) is a part of a callout, not a callout
+            words.update(word for word in re.split(r"[-_]+", name.lower()) if word)
+    if words & WARNING_WORDS:
+        return True
+    alert = "alert" in words or (attrs.get("role") or "").strip().lower() == "alert"
+    return alert and not words & CALM_WORDS
 
 
 def html_int(value, default):

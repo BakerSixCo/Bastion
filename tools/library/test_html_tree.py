@@ -251,8 +251,11 @@ class RealPageTests(unittest.TestCase):
 
     def test_ready_warning_callout_and_related_section(self):
         rows = self.rows("ready-heat.html")
+        # FEMA marks this notice only with a bare "alert" class (fema-callout fcf6f6 alert), no info modifier, so it
+        # stays a warning row: a callout of no stated kind is treated as the serious one.
         self.assertEqual(rows[0]["kind"], "warning")
         self.assertTrue(rows[0]["text"].startswith("If you are a disaster survivor"))
+        self.assertEqual([r["kind"] for r in rows].count("warning"), 1)
         signs = next(r for r in rows if r["kind"] == "list" and r["text"].startswith("• Signs:\n"))
         self.assertEqual(signs["items"][:2], [[0, "•", "Signs:"],
                                               [1, "•", "Extremely high body temperature (above 103 degrees F)"]])
@@ -336,6 +339,42 @@ class ParserDisagreementTests(unittest.TestCase):
                 self.assertIn(reason, refusal)
         _, _, _, refusal = ht.check(b"<p>no main here</p>", self.RULE)
         self.assertIn("content selector matched nothing: main", refusal)
+
+
+class CalloutTests(unittest.TestCase):
+    """A callout is a warning row only when its classes say so, or when it is an alert of no stated kind."""
+
+    RULE = ht.site("Callouts", ["main#content"])
+    EXPECTED = {
+        "uswds-warning": "warning", "uswds-error": "warning", "uswds-emergency": "warning",
+        "bootstrap-danger": "warning", "caution-class": "warning",
+        "bare-alert-class": "warning", "bare-alert-role": "warning",       # no stated kind: the serious one
+        "uswds-info": "prose", "uswds-success": "prose", "bootstrap-info": "prose", "notice-variant": "prose",
+        "info-with-alert-role": "prose",                                    # the modifier says info
+        "info-and-warning": "warning",                                      # any warning word wins
+    }
+
+    def test_each_callout_class(self):
+        rows, _, differences, refusal = ht.check(fixture("callouts.html"), self.RULE)
+        self.assertIsNone(refusal)
+        self.assertEqual(differences, [])
+        kinds = {r["text"][len("Case "):-1]: r["kind"] for r in rows}
+        self.assertEqual(kinds, self.EXPECTED)
+        self.assertTrue(all(r["path"] == ["Callout Fixture"] for r in rows))
+
+    def test_classes(self):
+        for tag, attrs, warning in (
+                ("div", {"class": "usa-alert usa-alert--warning"}, True),
+                ("div", {"class": "usa-alert__body"}, False),         # a part of a callout, not a callout
+                ("p", {"class": "usa-alert__text"}, False),
+                ("div", {"class": "alerts-list"}, False),             # whole words only
+                ("div", {"class": "fema-callout fcf6f6 alert"}, True),
+                ("h4", {"class": "usa-alert--warning"}, False),       # callouts are blocks, not headings
+                ("div", {"class": "lcds-alert lcds-alert--info"}, False),
+                ("section", {"class": "usa-site-alert usa-site-alert--emergency"}, True),
+                ("div", {"role": " Alert "}, True)):
+            with self.subTest(tag=tag, attrs=attrs):
+                self.assertEqual(ht.is_warning(tag, attrs), warning)
 
 
 class TableGridTests(unittest.TestCase):
