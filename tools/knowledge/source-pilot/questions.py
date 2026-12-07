@@ -907,6 +907,11 @@ def counts(items):
 # ---------------------------------------------------------------------------------------------------------------
 # Build
 
+# A dropped negative is recorded by its failed check: which rule, which carded pages hold the topic, and the hits
+# that failed it (the key-term lists are in the slots above).
+DROPPED_CHECK_FIELDS = ("name", "passed", "heldBy", "refusedByIdentifyRule", "hits")
+
+
 def text_sha256(path):
     """SHA-256 of a text file in git, with CRLF read as LF (a Windows checkout may convert line endings)."""
     return hashlib.sha256(Path(path).read_bytes().replace(b"\r\n", b"\n")).hexdigest()
@@ -964,7 +969,9 @@ def build(register_path, files_dir, html_tree_dir=None):
                        "negatives": len(negative_items) + len(dropped_negatives)},
         "dropped": {"positives": dropped_positives,
                     "negatives": [{"kind": d["kind"], "question": d["question"], "template": d["template"],
-                                   "slots": d["slots"], "check": d["check"]} for d in dropped_negatives]},
+                                   "slots": d["slots"], "check": {k: v for k, v in d["check"].items()
+                                                                  if k in DROPPED_CHECK_FIELDS}}
+                                  for d in dropped_negatives]},
         "tuning": dict(tuning_counts, bySource=tuning_sources),
         "holdout": holdout_counts,
     }
