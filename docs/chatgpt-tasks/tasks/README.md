@@ -14,10 +14,11 @@ the prep list in `docs/kb-research/source-cards-trinity/consensus.md` is queued.
 `lay-sources-1` then `source-questions-1`, Lane C runs `html-tree-1`, and Lane A runs `source-list-phone-1` after
 `page-view-1`.
 
-**Budget reset (owner 12-07: "Claude has reset").** Lanes A to D run their lists; Lane E stays decommissioned.
-ChatGPT's week runs until Thu 12-10 00:38. Needed first: anything that can put a wrong card, a security hole or a
-privacy leak on the phone, then the source-card pilot. Work in order, nothing outside your list, the tests each task
-needs and no extra exploration. If the limit stops you mid-task, commit what you have as WIP with a one-line report.
+**ChatGPT has not reset (owner 12-07); its week runs until Thu 12-10 00:38.** Claude has reset. Until Thursday only
+Lane D (`source-cards-1`) and Lane B (`lay-sources-1`, then `source-questions-1`) run; Lanes A and C are parked and
+Lane E stays decommissioned. Needed first: anything that can put a wrong card, a security hole or a privacy leak on
+the phone, then the source-card pilot. Work in order, nothing outside your list, the tests each task needs and no
+extra exploration. If the limit stops you mid-task, commit what you have as WIP with a one-line report.
 
 ## Fields
 

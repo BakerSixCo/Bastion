@@ -1,7 +1,7 @@
 ---
 id: page-view-1
 lane: A
-status: ready
+status: parked  # until ChatGPT resets Thu 12-10 (owner 12-07)
 order: 1
 branch: chatgpt/page-view-1
 updated: 2026-12-06 19:45

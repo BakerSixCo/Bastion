@@ -1,7 +1,7 @@
 ---
 id: html-tree-1
 lane: C
-status: ready
+status: parked  # until ChatGPT resets Thu 12-10 (owner 12-07)
 order: 1
 branch: chatgpt/html-tree-1
 updated: 2026-12-06 21:00
