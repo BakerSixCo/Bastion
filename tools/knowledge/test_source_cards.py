@@ -86,6 +86,9 @@ class PatternDataTests(unittest.TestCase):
                   "immersion foot"]
         # The 30-unit audit (12-07, seed 20261207) found a cleared unit about these.
         start += ["altered mental status", "physical findings", "history findings", "diagnosis"]
+        # Read in the units it cleared in two medical manuals, and in the audit's second draw.
+        start += ["trauma", "Glasgow Coma Scale", "laceration", "lethargy", "blind finger sweep", "vesicants",
+                  "nerve agent", "cyanogen", "combat stress"]
         patterns = sc.Patterns.load()
         for word in start:
             with self.subTest(word=word):

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "about": "Medical terms for the Audience gate of tools/knowledge/source_cards.py (owner-session review 12-07: medical per unit, not per document). In a document whose register lists a medical subject area (the MEDICAL set of tools/kit/test_kit.py), a unit is medical when its heading path, its rows or its inherited rows match any term; a medical unit needs a lay source. When every area the register lists is medical (a medical manual), every unit is medical (fail-safe, audit 12-07): the terms decide only in documents that also list non-medical areas. The list is deliberately broad: a false 'medical' only keeps a unit of a trained-audience source off the card list, while a missed term would let one through. Python re syntax, matched case-insensitively (a (?-i:...) group is case-sensitive); the text is also matched with words joined across a line-end hyphen. test_source_cards.py checks every term against its examples (must match) and nonExamples (must not). Wider list (trinity 12-07, adopted from Gemini): water disinfection and purification, boiling, bleach, sanitation, latrines, foraging, edible and wild plants, mushrooms, berries, chemical exposure, contamination, radiation, carbon monoxide and lightning count as medical too. Audit 12-07 (30 cleared units, seed 20261207): mental status, physical or history findings and diagnosis count as medical too; 'diagnose' also matches equipment faults, which errs toward medical (fail-safe).",
+ "about": "Medical terms for the Audience gate of tools/knowledge/source_cards.py (owner-session review 12-07: medical per unit, not per document). In a document whose register lists a medical subject area (the MEDICAL set of tools/kit/test_kit.py), a unit is medical when its heading path, its rows or its inherited rows match any term; a medical unit needs a lay source. When every area the register lists is medical (a medical manual), every unit is medical (fail-safe, audit 12-07): the terms decide only in documents that also list non-medical areas. The list is deliberately broad: a false 'medical' only keeps a unit of a trained-audience source off the card list, while a missed term would let one through. Python re syntax, matched case-insensitively (a (?-i:...) group is case-sensitive); the text is also matched with words joined across a line-end hyphen. test_source_cards.py checks every term against its examples (must match) and nonExamples (must not). Wider list (trinity 12-07, adopted from Gemini): water disinfection and purification, boiling, bleach, sanitation, latrines, foraging, edible and wild plants, mushrooms, berries, chemical exposure, contamination, radiation, carbon monoxide and lightning count as medical too. Audit 12-07 (30 cleared units, seed 20261207): mental status, physical or history findings and diagnosis count as medical too; 'diagnose' also matches equipment faults, which errs toward medical (fail-safe). From reading every unit the list cleared in two medical manuals and a second audit draw (12-07): trauma, coma and the Glasgow Coma Scale, laceration, lethargy, finger sweep, CBRN agents and combat stress count as medical too.",
  "terms": [
   {
    "id": "first-aid",
@@ -1089,6 +1089,106 @@
     "physical fitness training",
     "the findings of the board",
     "the unit's history"
+   ]
+  },
+  {
+   "id": "trauma",
+   "flags": "i",
+   "regex": "\\btrauma(?:s|tic|tized)?\\b",
+   "examples": [
+    "trauma care",
+    "In trauma, check",
+    "a traumatic injury"
+   ],
+   "nonExamples": [
+    "a drama",
+    "the tram",
+    "traumwerk"
+   ]
+  },
+  {
+   "id": "glasgow-coma",
+   "flags": "i",
+   "regex": "\\bglasgow\\s+coma\\b|\\bcoma\\b|(?-i:\\bGCS\\b)",
+   "examples": [
+    "Glasgow Coma Scale",
+    "GCS 8",
+    "in a coma"
+   ],
+   "nonExamples": [
+    "Glasgow city",
+    "comma",
+    "gcs"
+   ]
+  },
+  {
+   "id": "laceration",
+   "flags": "i",
+   "regex": "\\blacerat\\w*",
+   "examples": [
+    "a laceration",
+    "lacerated skin"
+   ],
+   "nonExamples": [
+    "Lace the boots.",
+    "lacrosse"
+   ]
+  },
+  {
+   "id": "lethargy",
+   "flags": "i",
+   "regex": "\\blethargi?\\w*",
+   "examples": [
+    "lethargy",
+    "lethargic"
+   ],
+   "nonExamples": [
+    "a letter",
+    "legacy"
+   ]
+  },
+  {
+   "id": "finger-sweep",
+   "flags": "i",
+   "regex": "\\bfinger\\s+sweeps?\\b",
+   "examples": [
+    "do not perform a blind finger sweep"
+   ],
+   "nonExamples": [
+    "Sweep the floor.",
+    "finger food"
+   ]
+  },
+  {
+   "id": "cbrn-agents",
+   "flags": "i",
+   "regex": "\\bvesicants?\\b|\\bnerve\\s+agents?\\b|\\bblister\\s+agents?\\b|\\bcyan(?:ide|ides|ogen)\\w*|\\bCBRN\\b",
+   "examples": [
+    "liquid vesicants",
+    "a nerve agent",
+    "cyanogen agents",
+    "cyanide",
+    "CBRN defense"
+   ],
+   "nonExamples": [
+    "a travel agent",
+    "cyan ink",
+    "nervous about the climb"
+   ]
+  },
+  {
+   "id": "combat-stress",
+   "flags": "i",
+   "regex": "\\b(?:combat|operational)\\s+stress\\b|\\bstress\\s+reactions?\\b|(?-i:\\bPTSD\\b)|\\bpost-?traumatic\\b",
+   "examples": [
+    "combat and operational stress",
+    "a stress reaction",
+    "PTSD",
+    "post-traumatic stress"
+   ],
+   "nonExamples": [
+    "Stress the rope.",
+    "a stress test of the bridge"
    ]
   }
  ]
