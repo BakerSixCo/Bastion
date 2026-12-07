@@ -1,0 +1,434 @@
+{
+ "schemaVersion": 1,
+ "about": "Data for tools/knowledge/source_cards.py (task source-cards-1, docs/source-cards-design.md). crossReferences: the Stands alone gate. A match whose target is not in the unit rejects the unit; 'resolve' names the code rule that looks for the target (never = always outside the unit). inheritedContext: which parent- and chapter-level rows a unit carries; every warning-kind row is carried without a pattern. footnoteStart / footnoteMarker: prose rows that are footnotes when the tree gives no role, and the mark that links a footnote to the text. Python re syntax; flags 'i' = ignore case; a named group 'n' holds referenced numbers. test_source_cards.py checks every pattern against its examples (must match) and nonExamples (must not).",
+ "crossReferences": [
+  {
+   "id": "paragraph-number",
+   "resolve": "own-heading",
+   "flags": "i",
+   "regex": "\\b(?:paragraphs?|paras?\\.)\\s+(?P<n>[A-Z]?\\d+(?:[-–.]\\d+)*[a-z]?(?:\\s*(?:,|&|and|or|through|to)\\s*[A-Z]?\\d+(?:[-–.]\\d+)*[a-z]?)*)\\b",
+   "examples": [
+    "Apply pressure (see paragraph 4-21).",
+    "as in para. 2-3 above",
+    "Paragraphs 3-1 through 3-4 apply.",
+    "Paragraph 12.4.1 lists the signs.",
+    "see paragraph 4"
+   ],
+   "nonExamples": [
+    "This paragraph describes the signs.",
+    "Read each paragraph slowly."
+   ]
+  },
+  {
+   "id": "section-number",
+   "resolve": "own-heading",
+   "flags": "i",
+   "regex": "(?:\\bsections?\\s+|§+\\s*)(?P<n>[A-Z]?\\d+(?:[-–.]\\d+)*[a-z]?(?:\\s*(?:,|&|and|or|through|to)\\s*[A-Z]?\\d+(?:[-–.]\\d+)*[a-z]?)*|(?-i:[IVXLC]+)\\b)",
+   "examples": [
+    "See Section 3.2 for the steps.",
+    "described in section 4",
+    "under § 5.1",
+    "Section IV covers shelters."
+   ],
+   "nonExamples": [
+    "This section explains how to help.",
+    "Cut a section of cloth.",
+    "The section is short."
+   ]
+  },
+  {
+   "id": "chapter-number",
+   "resolve": "own-heading",
+   "flags": "i",
+   "regex": "\\bchapters?\\s+(?P<n>\\d+(?:\\s*(?:,|&|and|or|through|to)\\s*\\d+)*|(?-i:[IVXLC]+)\\b)",
+   "examples": [
+    "See Chapter 5.",
+    "Chapters 2 and 3 explain this.",
+    "as covered in chapter IV"
+   ],
+   "nonExamples": [
+    "This chapter covers burns.",
+    "Each chapter ends with a review."
+   ]
+  },
+  {
+   "id": "appendix",
+   "resolve": "own-heading",
+   "flags": "i",
+   "regex": "\\b(?:appendix|appendices|annex(?:es)?)\\s+(?P<n>(?-i:[A-Z])\\b(?:\\s*(?:,|&|and|or|through|to)\\s*(?-i:[A-Z])\\b)*|\\d+)",
+   "examples": [
+    "Use the form in Appendix C.",
+    "See annex 3.",
+    "Appendices B and D list the kits."
+   ],
+   "nonExamples": [
+    "The appendix has a glossary.",
+    "an appendix of forms"
+   ]
+  },
+  {
+   "id": "table-number",
+   "resolve": "caption-in-unit",
+   "flags": "i",
+   "regex": "\\btables?\\s+(?P<n>[A-Z]?\\d+(?:[-–.]\\d+)*[a-z]?(?:\\s*(?:,|&|and|or|through|to)\\s*[A-Z]?\\d+(?:[-–.]\\d+)*[a-z]?)*)\\b",
+   "examples": [
+    "Use the doses in Table 3-2.",
+    "listed in table 4",
+    "Tables 2-1 and 2-2 compare them.",
+    "Table 3-2. Signs of shock"
+   ],
+   "nonExamples": [
+    "Use the table below.",
+    "a table of contents",
+    "Add table salt to the water."
+   ]
+  },
+  {
+   "id": "figure-number",
+   "resolve": "caption-on-pages",
+   "flags": "i",
+   "regex": "\\b(?:figures?|figs?\\.)\\s*(?P<n>[A-Z]?\\d+(?:[-–.]\\d+)*[a-z]?(?:\\s*(?:,|&|and|or|through|to)\\s*[A-Z]?\\d+(?:[-–.]\\d+)*[a-z]?)*)\\b",
+   "examples": [
+    "See Figure 3-1 for the grip.",
+    "(fig. 4)",
+    "Figures 2-5 and 2-6 show the knot."
+   ],
+   "nonExamples": [
+    "Figure out the dose first.",
+    "The figure below shows it."
+   ]
+  },
+  {
+   "id": "page-number",
+   "resolve": "printed-page",
+   "flags": "i",
+   "regex": "\\b(?:see|on|at|from|to)\\s+(?:pages?|pp?\\.)\\s*(?P<n>\\d+(?:\\s*(?:,|&|and|or|through|to|-|–)\\s*\\d+)*|(?-i:[ivxlc]+)\\b)",
+   "examples": [
+    "See page 12 for the list.",
+    "the chart on pp. 4-5",
+    "Turn to page 40."
+   ],
+   "nonExamples": [
+    "Write on this page.",
+    "Page through the guide."
+   ]
+  },
+  {
+   "id": "step-number",
+   "resolve": "step-in-unit",
+   "flags": "i",
+   "regex": "\\bsteps?\\s+(?P<n>\\d+(?:\\s*(?:,|&|and|or|through|to|-|–)\\s*\\d+)*)\\b",
+   "examples": [
+    "Repeat steps 2 through 4.",
+    "Go back to step 3.",
+    "Step 4: apply the dressing."
+   ],
+   "nonExamples": [
+    "Steps to take after a burn.",
+    "Take it step by step."
+   ]
+  },
+  {
+   "id": "as-described-in",
+   "resolve": "never",
+   "flags": "i",
+   "regex": "\\bas\\s+(?:described|discussed|explained|outlined|noted|shown|listed|mentioned|detailed|stated|indicated|specified|defined|covered|illustrated|presented)\\s+(?:in|under|on|at)\\b(?!\\s+(?:this|these|the\\s+following|tables?|figures?|figs?\\.|paragraphs?|paras?\\.|sections?|chapters?|appendix|appendices|annex|steps?|pages?|pp?\\.)\\b)",
+   "examples": [
+    "Treat it as described in FM 4-25.11.",
+    "as outlined in the previous section",
+    "Splint the limb as shown in the training video."
+   ],
+   "nonExamples": [
+    "as described in this section",
+    "as shown in Figure 2",
+    "as described below",
+    "as listed in the following steps"
+   ]
+  },
+  {
+   "id": "see-above",
+   "resolve": "never",
+   "flags": "i",
+   "regex": "\\b(?:see|listed|described|discussed|explained|outlined|noted|shown|mentioned|detailed|stated|given|presented|covered|illustrated|indicated|referenced)\\s+(?:above|earlier|previously)\\b",
+   "examples": [
+    "See above.",
+    "Check the signs listed above.",
+    "As described earlier, keep the person warm.",
+    "the measures discussed previously"
+   ],
+   "nonExamples": [
+    "Raise the leg above the heart.",
+    "Above 5,000 feet, boil for 3 minutes.",
+    "a fever above 104 °F"
+   ]
+  },
+  {
+   "id": "the-x-above",
+   "resolve": "never",
+   "flags": "i",
+   "regex": "\\b(?:the|these|those)\\s+(?:steps|procedures?|instructions|measures|precautions|guidelines|methods|techniques|signs|symptoms|information|actions|points|items|lists?|tables?|figures?|examples?|recommendations|criteria|conditions|rules|treatments?|principles|questions|tips|options|guidance|directions)\\s+(?:above|earlier)\\b",
+   "examples": [
+    "Repeat the steps above if needed.",
+    "These signs above mean shock.",
+    "Use the table above."
+   ],
+   "nonExamples": [
+    "Hold the arm above the head.",
+    "the area above the wound"
+   ]
+  },
+  {
+   "id": "previous-structure",
+   "resolve": "never",
+   "flags": "i",
+   "regex": "\\b(?:previous|preceding|prior|earlier)\\s+(?:chapters?|sections?|paragraphs?|pages?|steps?|tables?|figures?|parts?|discussion|lessons?|modules?)\\b",
+   "examples": [
+    "as in the previous section",
+    "the preceding chapter",
+    "Repeat the prior step."
+   ],
+   "nonExamples": [
+    "Ask about previous injuries.",
+    "prior to treatment"
+   ]
+  },
+  {
+   "id": "aforementioned",
+   "resolve": "never",
+   "flags": "i",
+   "regex": "\\b(?:aforementioned|above-mentioned|abovementioned|aforesaid)\\b",
+   "examples": [
+    "The aforementioned signs may return.",
+    "the above-mentioned steps"
+   ],
+   "nonExamples": [
+    "The signs may return."
+   ]
+  },
+  {
+   "id": "see-below",
+   "resolve": "later-row",
+   "flags": "i",
+   "regex": "\\b(?:see|listed|described|discussed|explained|outlined|noted|shown|mentioned|detailed|stated|given|presented|covered|illustrated|indicated|referenced)\\s+below\\b",
+   "examples": [
+    "See below.",
+    "Follow the steps listed below.",
+    "as described below"
+   ],
+   "nonExamples": [
+    "Splint below the knee.",
+    "temperatures below 95 °F",
+    "below freezing"
+   ]
+  },
+  {
+   "id": "the-x-below",
+   "resolve": "later-row",
+   "flags": "i",
+   "regex": "\\b(?:the|these|those)\\s+(?:steps|procedures?|instructions|measures|precautions|guidelines|methods|techniques|signs|symptoms|information|actions|points|items|lists?|tables?|figures?|examples?|recommendations|criteria|conditions|rules|treatments?|principles|questions|tips|options|guidance|directions)\\s+(?:below|that\\s+follows?)\\b",
+   "examples": [
+    "Follow the steps below.",
+    "Use the table below.",
+    "Do these steps that follow."
+   ],
+   "nonExamples": [
+    "the skin below the wound",
+    "Press the area below the cut."
+   ]
+  },
+  {
+   "id": "next-structure",
+   "resolve": "never",
+   "flags": "i",
+   "regex": "\\b(?:next|following|subsequent|later)\\s+(?:chapters?|sections?|paragraphs?|pages?|parts?|lessons?|modules?)\\b",
+   "examples": [
+    "This is covered in the next chapter.",
+    "described on the following pages",
+    "the following paragraphs explain it"
+   ],
+   "nonExamples": [
+    "Do the following steps.",
+    "The next step is to call for help."
+   ]
+  },
+  {
+   "id": "described-later",
+   "resolve": "never",
+   "flags": "i",
+   "regex": "\\b(?:described|discussed|explained|covered|addressed|presented|detailed)\\s+later\\b",
+   "examples": [
+    "Repeat the checks described later in this chapter.",
+    "This is explained later."
+   ],
+   "nonExamples": [
+    "Check again later.",
+    "Call later if needed."
+   ]
+  },
+  {
+   "id": "see-also",
+   "resolve": "never",
+   "flags": "i",
+   "regex": "\\bsee\\s+also\\b",
+   "examples": [
+    "See also: Shock.",
+    "(see also hypothermia)"
+   ],
+   "nonExamples": [
+    "You may also see a rash."
+   ]
+  },
+  {
+   "id": "see-the-section-on",
+   "resolve": "never",
+   "flags": "i",
+   "regex": "\\b(?:see|refer\\s+to|read|consult)\\s+(?:the\\s+)?(?:sections?|chapters?|paragraphs?|appendix|appendices|annex|parts?|units?|modules?)\\s+(?:on|about|titled|entitled|called|for|that|which)\\b",
+   "examples": [
+    "Refer to the section on burns.",
+    "See the chapter about shock.",
+    "Read the part titled Shelters."
+   ],
+   "nonExamples": [
+    "See a doctor.",
+    "Refer to a health care provider."
+   ]
+  },
+  {
+   "id": "see-quoted",
+   "resolve": "never",
+   "flags": "i",
+   "regex": "\\bsee\\s+[\\\"“'‘][^\\\"”’]{2,80}[\\\"”'’]",
+   "examples": [
+    "See \"Treating Shock\" for details.",
+    "See “Shock.”"
+   ],
+   "nonExamples": [
+    "See a doctor.",
+    "see if it moves"
+   ]
+  },
+  {
+   "id": "other-publication",
+   "resolve": "never",
+   "flags": "i",
+   "regex": "\\b(?:see|refer\\s+to|in|per|IAW|according\\s+to|under)\\s+(?-i:(?:FM|ATP|ATTP|TC|TB(?:\\s+MED)?|AR|DA\\s+PAM|JP|MCRP|MCWP|NAVMED|AFI|AFMAN|DoDI|DODI|DHA-PI))\\s*\\d",
+   "examples": [
+    "See FM 4-25.11.",
+    "IAW AR 40-5",
+    "according to TB MED 508"
+   ],
+   "nonExamples": [
+    "Tune the radio in FM.",
+    "See a medic."
+   ]
+  }
+ ],
+ "inheritedContext": [
+  {
+   "id": "signal-word",
+   "flags": "i",
+   "regex": "(?-i:\\b(?:WARNINGS?|CAUTIONS?|DANGER|NOTES?|IMPORTANT|ATTENTION)\\b)|\\b(?:warning|caution|danger|note|important|attention)\\s*[:!]",
+   "examples": [
+    "WARNING Do not give water.",
+    "Caution: the metal is hot.",
+    "NOTE The casualty may vomit.",
+    "Important! Call for help first."
+   ],
+   "nonExamples": [
+    "Learn the warning signs of a stroke.",
+    "Note the time the tourniquet was applied.",
+    "It is important to stay warm."
+   ]
+  },
+  {
+   "id": "prohibition",
+   "flags": "i",
+   "regex": "\\b(?:do\\s+not|don['’]t|never|must\\s+not|should\\s+not|may\\s+not)\\b",
+   "examples": [
+    "Do not move the casualty.",
+    "Never give aspirin to a child.",
+    "You must not drive.",
+    "Don’t rub the skin."
+   ],
+   "nonExamples": [
+    "Move the casualty to shade.",
+    "This does not apply to burns."
+   ]
+  },
+  {
+   "id": "contraindication",
+   "flags": "i",
+   "regex": "\\bcontra-?indicat\\w*|\\b(?:allerg(?:y|ic|ies)|hypersensitiv\\w*)\\b",
+   "examples": [
+    "Aspirin is contraindicated in children.",
+    "Ask about allergies first.",
+    "if the person is allergic"
+   ],
+   "nonExamples": [
+    "Apply a clean dressing."
+   ]
+  },
+  {
+   "id": "population",
+   "flags": "i",
+   "regex": "\\b(?:infants?|newborns?|babies|baby|child|children|kids?|adolescents?|teens?|teenagers?|elderly|older\\s+adults?|pregnan\\w*|breast-?feeding|nursing\\s+mothers?)\\b|\\b(?:under|over|younger\\s+than|older\\s+than|less\\s+than|more\\s+than|at\\s+least|aged?)\\s+(?:the\\s+age\\s+of\\s+)?\\d+\\s*(?:years?|yrs?|months?|mos?|weeks?)\\b|\\b\\d+\\s*(?:years?|months?|yrs?)\\s+(?:of\\s+age|old|and\\s+(?:older|younger|over|under))\\b|\\bages?\\s+\\d+",
+   "examples": [
+    "For children under 12 years, use half.",
+    "Not for infants.",
+    "Adults 65 years and older",
+    "people aged 12 years",
+    "during pregnancy",
+    "ages 2 to 5"
+   ],
+   "nonExamples": [
+    "Apply pressure for 10 minutes.",
+    "Wait 2 hours before eating."
+   ]
+  },
+  {
+   "id": "prerequisite",
+   "flags": "i",
+   "regex": "\\b(?:before\\s+(?:you|starting|beginning|attempting|using|giving|applying|performing|treating|moving)|prerequisites?|only\\s+(?:if|when|after|by|under)|unless|must\\s+(?:first|be\\s+trained|be\\s+certified)|requires?\\s+(?:training|a\\s+trained|certification|a\\s+prescription)|trained\\s+(?:personnel|responders?|providers?|rescuers?|persons?)|if\\s+(?:you\\s+are\\s+)?trained|prescription)\\b",
+   "examples": [
+    "Before you begin, put on gloves.",
+    "Use only if trained.",
+    "Only trained rescuers should try this.",
+    "unless the person is unconscious",
+    "This requires training."
+   ],
+   "nonExamples": [
+    "Put on gloves.",
+    "Check for breathing.",
+    "The person is trained in first aid now."
+   ]
+  }
+ ],
+ "footnoteStart": {
+  "regex": "^\\s*(?:[*†‡§¶]+|[¹²³⁴⁵⁶⁷⁸⁹⁰]+)\\s*\\S",
+  "flags": "",
+  "examples": [
+   "* Seek care if bleeding continues.",
+   "† Data from 2019.",
+   "¹ Adapted from WHO."
+  ],
+  "nonExamples": [
+   "1. Apply pressure.",
+   "Apply pressure*",
+   "(1) Check breathing."
+  ]
+ },
+ "footnoteMarker": {
+  "regex": "^\\s*([*†‡§¶]+|[¹²³⁴⁵⁶⁷⁸⁹⁰]+|\\d{1,2}(?=\\s))",
+  "flags": "",
+  "examples": [
+   "* Seek care.",
+   "†† Note.",
+   "² Source.",
+   "3 Adapted from the 2019 edition."
+  ],
+  "nonExamples": [
+   "Apply pressure.",
+   "(1) Check."
+  ]
+ }
+}
