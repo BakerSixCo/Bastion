@@ -1,10 +1,10 @@
 ---
 id: lay-sources-1
 lane: B
-status: ready
+status: parked  # Claude is building this on claude/lay-sources-1 (owner 12-07: "as quickly and as accurately as possible")
 order: 1
-branch: chatgpt/lay-sources-1
-updated: 2026-12-06 21:00
+branch: claude/lay-sources-1
+updated: 2026-12-07 06:55
 ---
 
 # lay-sources-1: public-facing official sources for the source-card pilot (owner 12-06: "Proceed")

@@ -3,7 +3,9 @@
 Layout-aware conversion (Docling): reading order, section headers, table structure, and the page and box of every
 element, so the phone can show the original page with the passage highlighted. Runs offline from the models in
 ~/.cache/docling/models (downloaded once, owner OK 2026-12-02). Resumable: one JSON per document per page range;
-ranges already written are skipped. Documents the cards quote go first, then the rest smallest first.
+ranges already written are skipped. Order (owner 12-07, source cards first): documents the cards quote; then those a
+source card may use (lay, official or trained audience, not historic); then audience not yet recorded; then
+clinician and historic documents (library search only, never carded). Smallest first within each group.
 Input (2026-12-04): every PDF the phone holds, by tools/kit/phone-plan.json (kb-research/phone_kit.py plan), old kit
 and new library alike, under the name the phone gives it (the name cards cite). Retired editions are not on the plan.
 
@@ -55,6 +57,23 @@ def card_docs() -> set[str]:
     return used
 
 
+REGISTER = ROOT / "tools" / "kit" / "sources.json"
+
+
+def card_rank(first: set[str]) -> "callable":
+    """0 quoted by cards, 1 usable by source cards, 2 audience not recorded, 3 clinician or historic."""
+    entries = {Path(e["file"]).stem: e for e in json.loads(REGISTER.read_text(encoding="utf-8"))["entries"]}
+
+    def rank(name: str) -> int:
+        if name in first:
+            return 0
+        e = entries.get(Path(name).stem, {})
+        if "historic" in (e.get("flags") or []) or e.get("audience") == "clinician":
+            return 3
+        return 1 if e.get("audience") in ("lay", "official", "trained") else 2
+    return rank
+
+
 def page_count(path: Path) -> int:
     import pypdfium2 as pdfium
     doc = pdfium.PdfDocument(str(path))
@@ -93,7 +112,7 @@ def main(argv=None) -> int:
     ap.add_argument("--dry", action="store_true", help="list the work, convert nothing")
     a = ap.parse_args(argv)
 
-    first = card_docs()
+    rank = card_rank(card_docs())
     work = []
     for name, pdf in kit_pdfs():
         if a.only and a.only.lower() not in name.lower():
@@ -103,13 +122,13 @@ def main(argv=None) -> int:
         except Exception as e:   # unreadable PDF: listed, not converted
             print(f"  cannot open {name}: {type(e).__name__}: {e}"[:200], flush=True)
             continue
-        work.append((name not in first, pages, name, pdf))
+        work.append((rank(name), pages, name, pdf))
     work.sort(key=lambda w: (w[0], w[1], w[2]))
     total = sum(w[1] for w in work)
-    print(f"{len(work)} PDFs, {total} pages ({sum(1 for w in work if not w[0])} quoted by cards go first)", flush=True)
+    print(f"{len(work)} PDFs, {total} pages ({sum(1 for w in work if w[0] == 0)} quoted by cards go first)", flush=True)
     if a.dry:
-        for later, pages, name, _ in work:
-            print(f"  {'card' if not later else '    '} {pages:5} {name}")
+        for r, pages, name, _ in work:
+            print(f"  {r} {pages:5} {name}")
         return 0
 
     import docling
