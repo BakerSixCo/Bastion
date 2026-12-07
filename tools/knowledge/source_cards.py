@@ -30,9 +30,9 @@ with its reason:
     Audience      a medical unit only from a lay source; nothing from clinician sources; others carry their audience
                   label. Medical per unit: in a document with a medical subject area (the MEDICAL set of
                   tools/kit/test_kit.py), a unit is medical when its heading path, rows or inherited rows match a
-                  medical term (data: source-card-medical-terms.json), or when the document lists no area or the
-                  unit has no readable heading path (fail-safe). Units of documents without a medical area are not
-                  medical
+                  medical term (data: source-card-medical-terms.json), or when the document lists no area, every
+                  area it lists is medical, or the unit has no readable heading path (fail-safe). Units of
+                  documents without a medical area are not medical
     Rights        the register records rights {basis, attribution, thirdParty: [{kind, pages|path|text}]}, nothing
                   third-party is in the unit, no register flag, and the scope does not say the entry is not carded
 
@@ -669,17 +669,25 @@ def readable_path(path):
     return isinstance(path, list) and bool(path) and all(isinstance(t, str) and t.strip() for t in path)
 
 
+def subject_areas(entry):
+    areas = {subject.get("area") for subject in entry.get("subjects") or [] if isinstance(subject, dict)}
+    areas.discard(None)
+    return areas
+
+
 def medical_unit(unit, doc):
     """(medical, why). In a document with a MEDICAL subject area, a unit is medical when its heading path, its rows
     or its inherited rows contain a medical term; both the card's text and the tree's text for each row id are read
-    (conservative: either one counts). Fail-safe: no subject areas, or no readable heading path, counts as medical.
-    Units of documents with only non-medical areas are never medical."""
-    areas = {subject.get("area") for subject in doc.entry.get("subjects") or [] if isinstance(subject, dict)}
-    areas.discard(None)
+    (conservative: either one counts). Fail-safe: no subject areas, every subject area medical (a medical manual:
+    the 12-07 audit read about 45 of the 72 units the terms cleared in two such manuals as medical), or no readable
+    heading path, counts as medical. Units of documents with only non-medical areas are never medical."""
+    areas = subject_areas(doc.entry)
     if not areas:
         return True, ["(the register lists no subject areas)"]
     if not areas & MEDICAL:
         return False, []
+    if areas <= MEDICAL:
+        return True, ["(every subject area of the document is medical)"]
     path = unit.get("path")
     if not readable_path(path):
         return True, ["(no readable heading path)"]
@@ -1476,8 +1484,12 @@ def medical_sample(args, log=print):
     phone = {item["sha256"]: item["phone"] for item in pack.read_json(plan_file)["items"]}
     documents, cleared = [], []
     for entry in register:
-        areas = {subject.get("area") for subject in entry.get("subjects", [])}
+        areas = subject_areas(entry)
         if not areas & MEDICAL or entry.get("audience") == "lay" or not selected(entry, args.subject, args.audience):
+            continue
+        if areas <= MEDICAL:
+            documents.append({"id": entry["id"], "every_area_medical": True, "cleared": 0})
+            log(f"{entry['id']}: every subject area is medical, so no unit is cleared")
             continue
         name = phone.get(entry.get("sha256"))
         folder = Path(args.docling) / Path(name).stem if name else None

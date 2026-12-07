@@ -326,8 +326,10 @@ class FixtureTests(unittest.TestCase):
                 self.assertNotIn("Audience", sc.check_unit(unit, doc))
         finally:
             doc.close()
-        # The first-aid fixture as a trained source: exactly the units with a term (path, rows, inherited) fail.
-        doc = self.lab.context(medical, entry=dict(medical.entry, audience="trained"))
+        # The first-aid fixture as a trained source that also lists a non-medical area: exactly the units with a
+        # term (path, rows, inherited) fail.
+        mixed = medical.entry["subjects"] + [{"area": "land-navigation", "class": 2}]
+        doc = self.lab.context(medical, entry=dict(medical.entry, audience="trained", subjects=mixed))
         seen = set()
         try:
             for run in doc.runs:
@@ -340,6 +342,23 @@ class FixtureTests(unittest.TestCase):
         finally:
             doc.close()
         self.assertIn(True, seen)
+
+    def test_every_area_medical_makes_every_unit_medical(self):
+        # Fail-safe (12-07 audit): in a document whose register areas are all medical, a unit without any term is
+        # still medical, so a trained medical manual gives no cards and a lay one labels every card medical.
+        medical, _ = self.kinds()
+        self.assertTrue(sc.subject_areas(medical.entry) <= sc.MEDICAL)
+        for audience in ("trained", "lay"):
+            doc = self.lab.context(medical, entry=dict(medical.entry, audience=audience))
+            try:
+                for run in doc.runs:
+                    unit = sc.build_unit(doc, run)
+                    self.assertEqual(unit["medical"], True)
+                    self.assertEqual(sc.medical_unit(dict(unit, rows=[], inherited=[], path=["Contents"]), doc),
+                                     (True, ["(every subject area of the document is medical)"]))
+                    self.assertEqual("Audience" in sc.check_unit(unit, doc), audience == "trained")
+            finally:
+                doc.close()
 
     def test_unreadable_path_counts_as_medical(self):
         _, field = self.kinds()
