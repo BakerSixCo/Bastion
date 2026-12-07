@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "gemini",
+  "model": "gemini-4-neon-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 10,
+ "docs": [
+  "D0181",
+  "D0182",
+  "D0183",
+  "D0184",
+  "D0185",
+  "D0186",
+  "D0187",
+  "D0188",
+  "D0189",
+  "D0190",
+  "D0191",
+  "D0192",
+  "D0193",
+  "D0194",
+  "D0195",
+  "D0196",
+  "D0197",
+  "D0198",
+  "D0199",
+  "D0200"
+ ],
+ "attempts": 1,
+ "seconds": 138.2,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0181": {
+   "audience": "lay",
+   "quote": "FARMERS' BULLETIN No. 1925 U.S. DEPARTMENT OF AGRICULTURE",
+   "page": 2,
+   "note": ""
+  },
+  "D0182": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Overview of DOE's Weatherization Assistance Program; does not state its intended audience."
+  },
+  "D0183": {
+   "audience": "trained",
+   "quote": "The information provided in this Tech Note can serve as a basis for discussions between the historic property manager and the developer of the adjacent site",
+   "page": 2,
+   "note": ""
+  },
+  "D0184": {
+   "audience": "trained",
+   "quote": "Writing Guide with Handbook was conceived in 2020—the year that brought everything into question for students and instructors alike.",
+   "page": 16,
+   "note": ""
+  },
+  "D0185": {
+   "audience": "official",
+   "quote": "§ 1910.213 29 CFR Ch. XVII (7–1–25 Edition)",
+   "page": 2,
+   "note": ""
+  },
+  "D0186": {
+   "audience": "lay",
+   "quote": "QUICKTM CARD Beryllium Medical Surveillance Information for Workers",
+   "page": 1,
+   "note": ""
+  },
+  "D0187": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Case study of paint removal at the Truman Home; extract does not state an intended audience."
+  },
+  "D0188": {
+   "audience": "lay",
+   "quote": "QUICKTM CARD Working Safely in Trenches When done safely, trenching operations can reduce worker exposure to cave-ins, falling loads, hazardous atmospheres, and hazards from mobile equipment.",
+   "page": 1,
+   "note": ""
+  },
+  "D0189": {
+   "audience": "trained",
+   "quote": "The principal audience for TC 4-02.3 is commanders, subordinate leaders, individual Soldiers, Department of Defense (DOD) civilians and contractors.",
+   "page": 5,
+   "note": ""
+  },
+  "D0190": {
+   "audience": "trained",
+   "quote": "The Sight Reduction Tables for Air Navigation consist of three volumes of comprehensive tables of altitude and azimuth designed for the rapid reduction of astronomical sights in the air.",
+   "page": 2,
+   "note": ""
+  },
+  "D0191": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Overview of residential PV battery backup systems; mentions homeowners in the third person without stating the intended reader."
+  },
+  "D0192": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Extract contains only map page headers and footers with no audience statement."
+  },
+  "D0193": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Raw tabular climate normals data with no stated audience."
+  },
+  "D0194": {
+   "audience": "trained",
+   "quote": "Calculus is designed for the typical two- or three-semester general calculus course, incorporating innovative features to enhance student learning.",
+   "page": 9,
+   "note": ""
+  },
+  "D0195": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Raw tabular climate normals data with no stated audience."
+  },
+  "D0196": {
+   "audience": "lay",
+   "quote": "DATOS RÁPIDOS PROTEJA Trabajo Seguro en Zanjas/Excavaciones LE APUNTA Cuando hecho con seguridad, las operaciones de excavaciones pueden reducir exposición de los trabajadores a derrumbes",
+   "page": 1,
+   "note": ""
+  },
+  "D0197": {
+   "audience": "official",
+   "quote": "This form is intended for use on a single rainwater collection system. Where there are multiple rainwater systems to be inspected, additional forms will be needed.",
+   "page": 2,
+   "note": ""
+  },
+  "D0198": {
+   "audience": "trained",
+   "quote": "LIBRARY OF CONGRESS CLASSIFICATION OUTLINE CLASS P - LANGUAGE AND LITERATURE",
+   "page": 1,
+   "note": ""
+  },
+  "D0199": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Case study of iron truss bridge rehabilitation; extract does not state an intended audience."
+  },
+  "D0200": {
+   "audience": "trained",
+   "quote": "the Peace Corps has edited and revised several technical manuals designed for use by Volunteers.",
+   "page": 9,
+   "note": ""
+  }
+ },
+ "raw_response": "[\n  {\n    \"doc\": \"D0181\",\n    \"audience\": \"lay\",\n    \"quote\": \"FARMERS' BULLETIN No. 1925 U.S. DEPARTMENT OF AGRICULTURE\",\n    \"page\": 2\n  },\n  {\n    \"doc\": \"D0182\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Overview of DOE's Weatherization Assistance Program; does not state its intended audience.\"\n  },\n  {\n    \"doc\": \"D0183\",\n    \"audience\": \"trained\",\n    \"quote\": \"The information provided in this Tech Note can serve as a basis for discussions between the historic property manager and the developer of the adjacent site\",\n    \"page\": 2\n  },\n  {\n    \"doc\": \"D0184\",\n    \"audience\": \"trained\",\n    \"quote\": \"Writing Guide with Handbook was conceived in 2020—the year that brought everything into question for students and instructors alike.\",\n    \"page\": 16\n  },\n  {\n    \"doc\": \"D0185\",\n    \"audience\": \"official\",\n    \"quote\": \"§ 1910.213 29 CFR Ch. XVII (7–1–25 Edition)\",\n    \"page\": 2\n  },\n  {\n    \"doc\": \"D0186\",\n    \"audience\": \"lay\",\n    \"quote\": \"QUICKTM CARD Beryllium Medical Surveillance Information for Workers\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0187\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Case study of paint removal at the Truman Home; extract does not state an intended audience.\"\n  },\n  {\n    \"doc\": \"D0188\",\n    \"audience\": \"lay\",\n    \"quote\": \"QUICKTM CARD Working Safely in Trenches When done safely, trenching operations can reduce worker exposure to cave-ins, falling loads, hazardous atmospheres, and hazards from mobile equipment.\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0189\",\n    \"audience\": \"trained\",\n    \"quote\": \"The principal audience for TC 4-02.3 is commanders, subordinate leaders, individual Soldiers, Department of Defense (DOD) civilians and contractors.\",\n    \"page\": 5\n  },\n  {\n    \"doc\": \"D0190\",\n    \"audience\": \"trained\",\n    \"quote\": \"The Sight Reduction Tables for Air Navigation consist of three volumes of comprehensive tables of altitude and azimuth designed for the rapid reduction of astronomical sights in the air.\",\n    \"page\": 2\n  },\n  {\n    \"doc\": \"D0191\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Overview of residential PV battery backup systems; mentions homeowners in the third person without stating the intended reader.\"\n  },\n  {\n    \"doc\": \"D0192\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Extract contains only map page headers and footers with no audience statement.\"\n  },\n  {\n    \"doc\": \"D0193\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Raw tabular climate normals data with no stated audience.\"\n  },\n  {\n    \"doc\": \"D0194\",\n    \"audience\": \"trained\",\n    \"quote\": \"Calculus is designed for the typical two- or three-semester general calculus course, incorporating innovative features to enhance student learning.\",\n    \"page\": 9\n  },\n  {\n    \"doc\": \"D0195\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Raw tabular climate normals data with no stated audience.\"\n  },\n  {\n    \"doc\": \"D0196\",\n    \"audience\": \"lay\",\n    \"quote\": \"DATOS RÁPIDOS PROTEJA Trabajo Seguro en Zanjas/Excavaciones LE APUNTA Cuando hecho con seguridad, las operaciones de excavaciones pueden reducir exposición de los trabajadores a derrumbes\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0197\",\n    \"audience\": \"official\",\n    \"quote\": \"This form is intended for use on a single rainwater collection system. Where there are multiple rainwater systems to be inspected, additional forms will be needed.\",\n    \"page\": 2\n  },\n  {\n    \"doc\": \"D0198\",\n    \"audience\": \"trained\",\n    \"quote\": \"LIBRARY OF CONGRESS CLASSIFICATION OUTLINE CLASS P - LANGUAGE AND LITERATURE\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0199\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Case study of iron truss bridge rehabilitation; extract does not state an intended audience.\"\n  },\n  {\n    \"doc\": \"D0200\",\n    \"audience\": \"trained\",\n    \"quote\": \"the Peace Corps has edited and revised several technical manuals designed for use by Volunteers.\",\n    \"page\": 9\n  }\n]\n"
+}

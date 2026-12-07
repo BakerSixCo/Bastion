@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "claude",
+  "model": "claude-sonnet-5-5-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 35,
+ "docs": [
+  "D0681",
+  "D0682",
+  "D0683",
+  "D0684",
+  "D0685",
+  "D0686",
+  "D0687",
+  "D0688",
+  "D0689",
+  "D0690",
+  "D0691",
+  "D0692",
+  "D0693",
+  "D0694",
+  "D0695",
+  "D0696",
+  "D0697",
+  "D0698",
+  "D0699",
+  "D0700"
+ ],
+ "attempts": 1,
+ "seconds": 11.4,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0681": {
+   "audience": "clinician",
+   "quote": "The guideline is intended for a wide audience, including practitioners, policy-makers, subject technical expert advisers, and technical and programme staff",
+   "page": 16,
+   "note": "Wide audience named, with practitioners and health workers first"
+  },
+  "D0682": {
+   "audience": "official",
+   "quote": "The rules and regulations in this part are designed to provide an amateur radio service having a fundamental purpose as expressed in the following principles:",
+   "page": 1,
+   "note": "Regulation text that binds licensed operators"
+  },
+  "D0683": {
+   "audience": "lay",
+   "quote": "farmers and ranchers often need to see how a practice works on land that is similar to theirs and with a neighbor who shares many of the same social and economic considerations",
+   "page": 2,
+   "note": ""
+  },
+  "D0684": {
+   "audience": "lay",
+   "quote": "Although some woodland owners pursue Forest Farming as a source of income, many people enjoy collecting or growing non-timber forest products as part of their cultural and family tra",
+   "page": 1,
+   "note": "Working Trees info sheet for landowners"
+  },
+  "D0685": {
+   "audience": "trained",
+   "quote": "consult with your park facilities manager, and regional curator to determine what environment your structure is capable of maintaining.",
+   "page": 15,
+   "note": "Handbook for NPS museum and park staff"
+  },
+  "D0686": {
+   "audience": "lay",
+   "quote": "Build a small supply of food that is part of your normal, daily diet by purchasing a few extra items each week.",
+   "page": 9,
+   "note": "Extension guide for households"
+  },
+  "D0687": {
+   "audience": "lay",
+   "quote": "Fortunately, most USDA Farm Bill programs can be used to assist landowners in promoting one or several agroforestry practices that can provide wildlife benefits.",
+   "page": 2,
+   "note": "Newsletter aimed at landowners; audience only implied"
+  },
+  "D0688": {
+   "audience": "trained",
+   "quote": "Forest Service employees should pin their ax heads to their handles.",
+   "page": 2,
+   "note": "Forest Service ax manual for employees"
+  },
+  "D0689": {
+   "audience": "trained",
+   "quote": "If you are assisting a landowner, use this information to help the landowner become aware of all the possible benefits a buffer can provide.",
+   "page": 1,
+   "note": "Agroforestry Note for advisers"
+  },
+  "D0690": {
+   "audience": "official",
+   "quote": "Regulations for the Child Nutrition Programs (CNP) require that each reimbursable meal contains fruits.",
+   "page": 2,
+   "note": "Guide for program operators who must meet meal pattern regulations; audience is implied"
+  },
+  "D0691": {
+   "audience": "lay",
+   "quote": "Every module begins with a set of clear and concise learning objectives. These objectives are designed to help the instructor decide what content to include or assign",
+   "page": 15,
+   "note": "Political science textbook; students and instructors, no vocational or medical course named"
+  },
+  "D0692": {
+   "audience": "trained",
+   "quote": "This publication has been prepared under our direction for use by our respective commands and other commands as appropriate.",
+   "page": 5,
+   "note": "Military technical bulletin for preventive medicine and field personnel"
+  },
+  "D0693": {
+   "audience": "trained",
+   "quote": "Simple boxes for the protection of library materials have become an important collections care tool for many reasons including:",
+   "page": 1,
+   "note": "NPS conservation leaflet for collections staff"
+  },
+  "D0694": {
+   "audience": "lay",
+   "quote": "To the People of the State of New York:",
+   "page": 1,
+   "note": "Addressed to the public"
+  },
+  "D0695": {
+   "audience": "lay",
+   "quote": "Unlike drugs, dietary supplements are not approved by the U.S. Food and Drug Administration (FDA) before they are sold to the public.",
+   "page": 1,
+   "note": "NCCIH consumer information; audience implied"
+  },
+  "D0696": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "The extract does not state the audience. It only mentions a calculator for healthcare professionals."
+  },
+  "D0697": {
+   "audience": "lay",
+   "quote": "Special application practices are tree and shrub plantings that may be used to help solve special farm concerns such as disposal of animal wastes and filtering irrigation tailwater.",
+   "page": 1,
+   "note": "Audience implied: farmers and landowners"
+  },
+  "D0698": {
+   "audience": "official",
+   "quote": "Child Nutrition Programs (CNP) operators may include these foods in small portions.",
+   "page": 2,
+   "note": "Guide for program operators"
+  },
+  "D0699": {
+   "audience": "official",
+   "quote": "The MER is intended for use by members of Congress, federal and state agencies, energy analysts, and the general public.",
+   "page": 2,
+   "note": "Members of Congress and agencies named first"
+  },
+  "D0700": {
+   "audience": "trained",
+   "quote": "This Preservation Brief is intended to assist owners, architects, and planning officials in answering such questions about how to evaluate and preserve the character of historic storefronts.",
+   "page": 1,
+   "note": "Owners named first, but architects and planners are also primary readers"
+  }
+ },
+ "raw_response": "[{\"doc\":\"D0681\",\"audience\":\"clinician\",\"quote\":\"The guideline is intended for a wide audience, including practitioners, policy-makers, subject technical expert advisers, and technical and programme staff\",\"page\":16,\"note\":\"Wide audience named, with practitioners and health workers first\"},{\"doc\":\"D0682\",\"audience\":\"official\",\"quote\":\"The rules and regulations in this part are designed to provide an amateur radio service having a fundamental purpose as expressed in the following principles:\",\"page\":1,\"note\":\"Regulation text that binds licensed operators\"},{\"doc\":\"D0683\",\"audience\":\"lay\",\"quote\":\"farmers and ranchers often need to see how a practice works on land that is similar to theirs and with a neighbor who shares many of the same social and economic considerations\",\"page\":2},{\"doc\":\"D0684\",\"audience\":\"lay\",\"quote\":\"Although some woodland owners pursue Forest Farming as a source of income, many people enjoy collecting or growing non-timber forest products as part of their cultural and family tra\",\"page\":1,\"note\":\"Working Trees info sheet for landowners\"},{\"doc\":\"D0685\",\"audience\":\"trained\",\"quote\":\"consult with your park facilities manager, and regional curator to determine what environment your structure is capable of maintaining.\",\"page\":15,\"note\":\"Handbook for NPS museum and park staff\"},{\"doc\":\"D0686\",\"audience\":\"lay\",\"quote\":\"Build a small supply of food that is part of your normal, daily diet by purchasing a few extra items each week.\",\"page\":9,\"note\":\"Extension guide for households\"},{\"doc\":\"D0687\",\"audience\":\"lay\",\"quote\":\"Fortunately, most USDA Farm Bill programs can be used to assist landowners in promoting one or several agroforestry practices that can provide wildlife benefits.\",\"page\":2,\"note\":\"Newsletter aimed at landowners; audience only implied\"},{\"doc\":\"D0688\",\"audience\":\"trained\",\"quote\":\"Forest Service employees should pin their ax heads to their handles.\",\"page\":2,\"note\":\"Forest Service ax manual for employees\"},{\"doc\":\"D0689\",\"audience\":\"trained\",\"quote\":\"If you are assisting a landowner, use this information to help the landowner become aware of all the possible benefits a buffer can provide.\",\"page\":1,\"note\":\"Agroforestry Note for advisers\"},{\"doc\":\"D0690\",\"audience\":\"official\",\"quote\":\"Regulations for the Child Nutrition Programs (CNP) require that each reimbursable meal contains fruits.\",\"page\":2,\"note\":\"Guide for program operators who must meet meal pattern regulations; audience is implied\"},{\"doc\":\"D0691\",\"audience\":\"lay\",\"quote\":\"Every module begins with a set of clear and concise learning objectives. These objectives are designed to help the instructor decide what content to include or assign\",\"page\":15,\"note\":\"Political science textbook; students and instructors, no vocational or medical course named\"},{\"doc\":\"D0692\",\"audience\":\"trained\",\"quote\":\"This publication has been prepared under our direction for use by our respective commands and other commands as appropriate.\",\"page\":5,\"note\":\"Military technical bulletin for preventive medicine and field personnel\"},{\"doc\":\"D0693\",\"audience\":\"trained\",\"quote\":\"Simple boxes for the protection of library materials have become an important collections care tool for many reasons including:\",\"page\":1,\"note\":\"NPS conservation leaflet for collections staff\"},{\"doc\":\"D0694\",\"audience\":\"lay\",\"quote\":\"To the People of the State of New York:\",\"page\":1,\"note\":\"Addressed to the public\"},{\"doc\":\"D0695\",\"audience\":\"lay\",\"quote\":\"Unlike drugs, dietary supplements are not approved by the U.S. Food and Drug Administration (FDA) before they are sold to the public.\",\"page\":1,\"note\":\"NCCIH consumer information; audience implied\"},{\"doc\":\"D0696\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"The extract does not state the audience. It only mentions a calculator for healthcare professionals.\"},{\"doc\":\"D0697\",\"audience\":\"lay\",\"quote\":\"Special application practices are tree and shrub plantings that may be used to help solve special farm concerns such as disposal of animal wastes and filtering irrigation tailwater.\",\"page\":1,\"note\":\"Audience implied: farmers and landowners\"},{\"doc\":\"D0698\",\"audience\":\"official\",\"quote\":\"Child Nutrition Programs (CNP) operators may include these foods in small portions.\",\"page\":2,\"note\":\"Guide for program operators\"},{\"doc\":\"D0699\",\"audience\":\"official\",\"quote\":\"The MER is intended for use by members of Congress, federal and state agencies, energy analysts, and the general public.\",\"page\":2,\"note\":\"Members of Congress and agencies named first\"},{\"doc\":\"D0700\",\"audience\":\"trained\",\"quote\":\"This Preservation Brief is intended to assist owners, architects, and planning officials in answering such questions about how to evaluate and preserve the character of historic storefronts.\",\"page\":1,\"note\":\"Owners named first, but architects and planners are also primary readers\"}]\n"
+}

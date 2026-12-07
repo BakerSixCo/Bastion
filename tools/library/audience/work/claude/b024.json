@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "claude",
+  "model": "claude-sonnet-5-5-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 24,
+ "docs": [
+  "D0461",
+  "D0462",
+  "D0463",
+  "D0464",
+  "D0465",
+  "D0466",
+  "D0467",
+  "D0468",
+  "D0469",
+  "D0470",
+  "D0471",
+  "D0472",
+  "D0473",
+  "D0474",
+  "D0475",
+  "D0476",
+  "D0477",
+  "D0478",
+  "D0479",
+  "D0480"
+ ],
+ "attempts": 1,
+ "seconds": 11.1,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0461": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Technical note on silvopasture water and fencing; no explicit reader named."
+  },
+  "D0462": {
+   "audience": "lay",
+   "quote": "One purpose of this Yearbook is to supply as much information as we can about water in a practical, useful way for farmers and others who use water.",
+   "page": 8,
+   "note": "Preface names farmers and others who use water."
+  },
+  "D0463": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Information sheet on windbreaks and crop yields; audience not stated."
+  },
+  "D0464": {
+   "audience": "clinician",
+   "quote": "The chapters in this book are meant as a guide to help you develop the casualty care plans for your unit.",
+   "page": 13,
+   "note": "Military medical book for medics and far-forward providers."
+  },
+  "D0465": {
+   "audience": "official",
+   "quote": "Mass care, emergency assistance, temporary housing, and human services agencies and organizations at the local, state, tribal, territorial, insular area, and Federal levels work together to provide l",
+   "page": 1,
+   "note": "NRF annex for agencies and government coordination."
+  },
+  "D0466": {
+   "audience": "trained",
+   "quote": "a document intended as a guide to NIST staff was also considered to be of significant value to the international measurement community.",
+   "page": 4,
+   "note": "Guide for NIST staff and scientists/metrologists."
+  },
+  "D0467": {
+   "audience": "trained",
+   "quote": "The staff person who is responsible for the museum collection must:",
+   "page": 21,
+   "note": "Handbook for park museum staff."
+  },
+  "D0468": {
+   "audience": "lay",
+   "quote": "Working Trees for Energy can help farms, ranches and communities reduce energy use, diversify sources of income and provide environmental benefits.",
+   "page": 1,
+   "note": "Brochure aimed at farms, ranches and communities."
+  },
+  "D0469": {
+   "audience": "lay",
+   "quote": "Debe conocer los signos de riesgo y peligro de los distintos tipos de desastres. También debe tener un plan ante un desastre.",
+   "page": 1,
+   "note": "Health topic page addressed to the general public."
+  },
+  "D0470": {
+   "audience": "official",
+   "quote": "develop and make available to Federal agencies and State and local governments information concerning professional methods and techniques for preserving, improving, restoring and maintaining historic properties.",
+   "page": 8,
+   "note": "Executive Order text naming Federal agencies and State and local governments."
+  },
+  "D0471": {
+   "audience": "trained",
+   "quote": "is designed to facilitate the practice of celestial navigation at sea by the Marcq Saint Hilaire or intercept method.",
+   "page": 6,
+   "note": "Navigation tables for navigators."
+  },
+  "D0472": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Classification outline; audience not stated."
+  },
+  "D0473": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Preservation tech note; audience not stated in extract."
+  },
+  "D0474": {
+   "audience": "lay",
+   "quote": "American Sign Language (ASL) is a complete, natural language that has the same linguistic properties as spoken languages, with grammar that differs from English.",
+   "page": 1,
+   "note": "Public fact sheet."
+  },
+  "D0475": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Agroforestry note on silvopasture biology; audience not stated."
+  },
+  "D0476": {
+   "audience": "official",
+   "quote": "This guideline is designed to respond to commonly asked questions from small and very small establishments that manufacture RTE, shelf-stable, fermented, salt-cured, and dried meat and poultry produc",
+   "page": 4,
+   "note": "Guideline for regulated small meat and poultry establishments."
+  },
+  "D0477": {
+   "audience": "official",
+   "quote": "All samples shall be received in moisture proof containers.",
+   "page": 7,
+   "note": "Regulatory handbook text enforced by weights and measures officials."
+  },
+  "D0478": {
+   "audience": "lay",
+   "quote": "After a disaster or emergency, tap water may not be safe to use. Always listen to your local authorities for speci c advice.",
+   "page": 1,
+   "note": "Plain-language guidance for the public."
+  },
+  "D0479": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Climate data table; audience not stated."
+  },
+  "D0480": {
+   "audience": "trained",
+   "quote": "Perform scheduled maintenance to be prepared for storms. Ensure that culverts have their maximum capacity, that ditches are armored and cleaned",
+   "page": 5,
+   "note": "Engineering field guide for road managers and engineers."
+  }
+ },
+ "raw_response": "[{\"doc\":\"D0461\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Technical note on silvopasture water and fencing; no explicit reader named.\"},{\"doc\":\"D0462\",\"audience\":\"lay\",\"quote\":\"One purpose of this Yearbook is to supply as much information as we can about water in a practical, useful way for farmers and others who use water.\",\"page\":8,\"note\":\"Preface names farmers and others who use water.\"},{\"doc\":\"D0463\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Information sheet on windbreaks and crop yields; audience not stated.\"},{\"doc\":\"D0464\",\"audience\":\"clinician\",\"quote\":\"The chapters in this book are meant as a guide to help you develop the casualty care plans for your unit.\",\"page\":13,\"note\":\"Military medical book for medics and far-forward providers.\"},{\"doc\":\"D0465\",\"audience\":\"official\",\"quote\":\"Mass care, emergency assistance, temporary housing, and human services agencies and organizations at the local, state, tribal, territorial, insular area, and Federal levels work together to provide l\",\"page\":1,\"note\":\"NRF annex for agencies and government coordination.\"},{\"doc\":\"D0466\",\"audience\":\"trained\",\"quote\":\"a document intended as a guide to NIST staff was also considered to be of significant value to the international measurement community.\",\"page\":4,\"note\":\"Guide for NIST staff and scientists/metrologists.\"},{\"doc\":\"D0467\",\"audience\":\"trained\",\"quote\":\"The staff person who is responsible for the museum collection must:\",\"page\":21,\"note\":\"Handbook for park museum staff.\"},{\"doc\":\"D0468\",\"audience\":\"lay\",\"quote\":\"Working Trees for Energy can help farms, ranches and communities reduce energy use, diversify sources of income and provide environmental benefits.\",\"page\":1,\"note\":\"Brochure aimed at farms, ranches and communities.\"},{\"doc\":\"D0469\",\"audience\":\"lay\",\"quote\":\"Debe conocer los signos de riesgo y peligro de los distintos tipos de desastres. También debe tener un plan ante un desastre.\",\"page\":1,\"note\":\"Health topic page addressed to the general public.\"},{\"doc\":\"D0470\",\"audience\":\"official\",\"quote\":\"develop and make available to Federal agencies and State and local governments information concerning professional methods and techniques for preserving, improving, restoring and maintaining historic properties.\",\"page\":8,\"note\":\"Executive Order text naming Federal agencies and State and local governments.\"},{\"doc\":\"D0471\",\"audience\":\"trained\",\"quote\":\"is designed to facilitate the practice of celestial navigation at sea by the Marcq Saint Hilaire or intercept method.\",\"page\":6,\"note\":\"Navigation tables for navigators.\"},{\"doc\":\"D0472\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Classification outline; audience not stated.\"},{\"doc\":\"D0473\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Preservation tech note; audience not stated in extract.\"},{\"doc\":\"D0474\",\"audience\":\"lay\",\"quote\":\"American Sign Language (ASL) is a complete, natural language that has the same linguistic properties as spoken languages, with grammar that differs from English.\",\"page\":1,\"note\":\"Public fact sheet.\"},{\"doc\":\"D0475\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Agroforestry note on silvopasture biology; audience not stated.\"},{\"doc\":\"D0476\",\"audience\":\"official\",\"quote\":\"This guideline is designed to respond to commonly asked questions from small and very small establishments that manufacture RTE, shelf-stable, fermented, salt-cured, and dried meat and poultry produc\",\"page\":4,\"note\":\"Guideline for regulated small meat and poultry establishments.\"},{\"doc\":\"D0477\",\"audience\":\"official\",\"quote\":\"All samples shall be received in moisture proof containers.\",\"page\":7,\"note\":\"Regulatory handbook text enforced by weights and measures officials.\"},{\"doc\":\"D0478\",\"audience\":\"lay\",\"quote\":\"After a disaster or emergency, tap water may not be safe to use. Always listen to your local authorities for speci c advice.\",\"page\":1,\"note\":\"Plain-language guidance for the public.\"},{\"doc\":\"D0479\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Climate data table; audience not stated.\"},{\"doc\":\"D0480\",\"audience\":\"trained\",\"quote\":\"Perform scheduled maintenance to be prepared for storms. Ensure that culverts have their maximum capacity, that ditches are armored and cleaned\",\"page\":5,\"note\":\"Engineering field guide for road managers and engineers.\"}]\n"
+}

@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "claude",
+  "model": "claude-sonnet-5-5-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 34,
+ "docs": [
+  "D0661",
+  "D0662",
+  "D0663",
+  "D0664",
+  "D0665",
+  "D0666",
+  "D0667",
+  "D0668",
+  "D0669",
+  "D0670",
+  "D0671",
+  "D0672",
+  "D0673",
+  "D0674",
+  "D0675",
+  "D0676",
+  "D0677",
+  "D0678",
+  "D0679",
+  "D0680"
+ ],
+ "attempts": 1,
+ "seconds": 12.4,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0661": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Explains map symbols but never names an intended audience."
+  },
+  "D0662": {
+   "audience": "lay",
+   "quote": "You can custom-design silvopastures for individual landowners, but four key characteristics are the essence of silvopasture",
+   "page": 1,
+   "note": "Inside Agroforestry newsletter; addresses landowners."
+  },
+  "D0663": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Technical preservation brief with no explicit audience statement in the extract."
+  },
+  "D0664": {
+   "audience": "official",
+   "quote": "This code applies to liquid measures; that is, to rigid measures of capacity designed for general and repeat",
+   "page": 3,
+   "note": "Specifications and tolerances enforced by weights and measures officials."
+  },
+  "D0665": {
+   "audience": "official",
+   "quote": "This report provides the Congressand others with (1) an overview of the scienceof nuclear winter, (2) pertinent information for considering policy implications",
+   "page": 4,
+   "note": "GAO report to Congress."
+  },
+  "D0666": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Multiple audiences are implied (owners, architects, engineers, officials), but none is stated as the intended audience."
+  },
+  "D0667": {
+   "audience": "lay",
+   "quote": "The instructions below show you how to boil and disinfect water to kill most disease-causing microorganisms that may be present in the water.",
+   "page": 1,
+   "note": "Plain-language instructions for the public."
+  },
+  "D0668": {
+   "audience": "trained",
+   "quote": "This Preservation Brief is designed for those responsible for the care of small and medium size historic buildings, including owners, property administrators, in-house maintenance staff, volunteers, architects, and maintenance contractors.",
+   "page": 1,
+   "note": "Owners are named first, but the audience is mixed and mostly building-care professionals."
+  },
+  "D0669": {
+   "audience": "clinician",
+   "quote": "This guidance explains how Approved Medical Examiners of Divers (AMEDs) should conduct fitness to dive assessments on working divers",
+   "page": 5,
+   "note": "Written for approved medical examiners."
+  },
+  "D0670": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Technical note on installing insulating glass; the extract does not state an audience."
+  },
+  "D0671": {
+   "audience": "official",
+   "quote": "approval seal. – A label, tag, stamped or etched impression, or the like, indicating official approval of a device.",
+   "page": 7,
+   "note": "Definitions appendix of an enforced specifications handbook."
+  },
+  "D0672": {
+   "audience": "official",
+   "quote": "The purpose of these rules is to establish the requirements and conditions under which stations and devices incorporating radio transmitters may be designed, manufactured, certified, marketed, operated and used",
+   "page": 1,
+   "note": "Regulation text binding manufacturers and operators."
+  },
+  "D0673": {
+   "audience": "lay",
+   "quote": "Asegúrese de tener detectores de monóxido de carbono en su hogar.",
+   "page": 1,
+   "note": "Household safety tip in Spanish."
+  },
+  "D0674": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "The extract does not state an audience; it is likely for NRCS staff or producers."
+  },
+  "D0675": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "The guide aims to raise awareness of the species and harvest techniques, but names no specific audience."
+  },
+  "D0676": {
+   "audience": "clinician",
+   "quote": "Health Care Providers",
+   "page": 1,
+   "note": "The advisory is addressed 'To: Health Care Providers'."
+  },
+  "D0677": {
+   "audience": "trained",
+   "quote": "was developed for use by personnel in many electrical- and electronic-related Navy ratings.",
+   "page": 4,
+   "note": "Navy training series for technicians."
+  },
+  "D0678": {
+   "audience": "trained",
+   "quote": "World History works to present an honest and authentic view of history for students to explore.",
+   "page": 12,
+   "note": "Textbook for college history courses, where students are the readers; closest fit under the course-material rules."
+  },
+  "D0679": {
+   "audience": "official",
+   "quote": "All United States flag vessels must adhere to these Rules where applicable.",
+   "page": 6,
+   "note": "Rules binding vessels and operators."
+  },
+  "D0680": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Technical preservation brief with no audience stated in the extract."
+  }
+ },
+ "raw_response": "[{\"doc\":\"D0661\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Explains map symbols but never names an intended audience.\"},\n{\"doc\":\"D0662\",\"audience\":\"lay\",\"quote\":\"You can custom-design silvopastures for individual landowners, but four key characteristics are the essence of silvopasture\",\"page\":1,\"note\":\"Inside Agroforestry newsletter; addresses landowners.\"},\n{\"doc\":\"D0663\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Technical preservation brief with no explicit audience statement in the extract.\"},\n{\"doc\":\"D0664\",\"audience\":\"official\",\"quote\":\"This code applies to liquid measures; that is, to rigid measures of capacity designed for general and repeat\",\"page\":3,\"note\":\"Specifications and tolerances enforced by weights and measures officials.\"},\n{\"doc\":\"D0665\",\"audience\":\"official\",\"quote\":\"This report provides the Congressand others with (1) an overview of the scienceof nuclear winter, (2) pertinent information for considering policy implications\",\"page\":4,\"note\":\"GAO report to Congress.\"},\n{\"doc\":\"D0666\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Multiple audiences are implied (owners, architects, engineers, officials), but none is stated as the intended audience.\"},\n{\"doc\":\"D0667\",\"audience\":\"lay\",\"quote\":\"The instructions below show you how to boil and disinfect water to kill most disease-causing microorganisms that may be present in the water.\",\"page\":1,\"note\":\"Plain-language instructions for the public.\"},\n{\"doc\":\"D0668\",\"audience\":\"trained\",\"quote\":\"This Preservation Brief is designed for those responsible for the care of small and medium size historic buildings, including owners, property administrators, in-house maintenance staff, volunteers, architects, and maintenance contractors.\",\"page\":1,\"note\":\"Owners are named first, but the audience is mixed and mostly building-care professionals.\"},\n{\"doc\":\"D0669\",\"audience\":\"clinician\",\"quote\":\"This guidance explains how Approved Medical Examiners of Divers (AMEDs) should conduct fitness to dive assessments on working divers\",\"page\":5,\"note\":\"Written for approved medical examiners.\"},\n{\"doc\":\"D0670\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Technical note on installing insulating glass; the extract does not state an audience.\"},\n{\"doc\":\"D0671\",\"audience\":\"official\",\"quote\":\"approval seal. – A label, tag, stamped or etched impression, or the like, indicating official approval of a device.\",\"page\":7,\"note\":\"Definitions appendix of an enforced specifications handbook.\"},\n{\"doc\":\"D0672\",\"audience\":\"official\",\"quote\":\"The purpose of these rules is to establish the requirements and conditions under which stations and devices incorporating radio transmitters may be designed, manufactured, certified, marketed, operated and used\",\"page\":1,\"note\":\"Regulation text binding manufacturers and operators.\"},\n{\"doc\":\"D0673\",\"audience\":\"lay\",\"quote\":\"Asegúrese de tener detectores de monóxido de carbono en su hogar.\",\"page\":1,\"note\":\"Household safety tip in Spanish.\"},\n{\"doc\":\"D0674\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"The extract does not state an audience; it is likely for NRCS staff or producers.\"},\n{\"doc\":\"D0675\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"The guide aims to raise awareness of the species and harvest techniques, but names no specific audience.\"},\n{\"doc\":\"D0676\",\"audience\":\"clinician\",\"quote\":\"Health Care Providers\",\"page\":1,\"note\":\"The advisory is addressed 'To: Health Care Providers'.\"},\n{\"doc\":\"D0677\",\"audience\":\"trained\",\"quote\":\"was developed for use by personnel in many electrical- and electronic-related Navy ratings.\",\"page\":4,\"note\":\"Navy training series for technicians.\"},\n{\"doc\":\"D0678\",\"audience\":\"trained\",\"quote\":\"World History works to present an honest and authentic view of history for students to explore.\",\"page\":12,\"note\":\"Textbook for college history courses, where students are the readers; closest fit under the course-material rules.\"},\n{\"doc\":\"D0679\",\"audience\":\"official\",\"quote\":\"All United States flag vessels must adhere to these Rules where applicable.\",\"page\":6,\"note\":\"Rules binding vessels and operators.\"},\n{\"doc\":\"D0680\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Technical preservation brief with no audience stated in the extract.\"}]\n"
+}

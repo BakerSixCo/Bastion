@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "claude",
+  "model": "claude-sonnet-5-5-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 30,
+ "docs": [
+  "D0581",
+  "D0582",
+  "D0583",
+  "D0584",
+  "D0585",
+  "D0586",
+  "D0587",
+  "D0588",
+  "D0589",
+  "D0590",
+  "D0591",
+  "D0592",
+  "D0593",
+  "D0594",
+  "D0595",
+  "D0596",
+  "D0597",
+  "D0598",
+  "D0599",
+  "D0600"
+ ],
+ "attempts": 1,
+ "seconds": 27.4,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0581": {
+   "audience": "lay",
+   "quote": "Before hunting or trapping, check here for updates to seasons and rules",
+   "page": 1,
+   "note": ""
+  },
+  "D0582": {
+   "audience": "trained",
+   "quote": "consumers of this information— teachers, parents, students, and policymakers",
+   "page": 8,
+   "note": "Several audiences named; teachers listed first"
+  },
+  "D0583": {
+   "audience": "official",
+   "quote": "Adequate provision shall be made for conveniently affixing a security seal or seals",
+   "page": 6,
+   "note": "Regulatory specifications enforced by inspectors"
+  },
+  "D0584": {
+   "audience": "clinician",
+   "quote": "This CPG is intended for use by VA and DOD primary care providers and others on the health care team involved in assessing and managing patients",
+   "page": 11,
+   "note": ""
+  },
+  "D0585": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Audience not stated in the extract"
+  },
+  "D0586": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Data chart with no stated audience"
+  },
+  "D0587": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Appendix maps with almost no text; no audience stated"
+  },
+  "D0588": {
+   "audience": "lay",
+   "quote": "designed to address animal welfare and increase trappers’ efficiency and selectivity",
+   "page": 2,
+   "note": ""
+  },
+  "D0589": {
+   "audience": "official",
+   "quote": "This code applies to taximeters; that is, to devices that automatically calculate at a predetermined rate or rates",
+   "page": 3,
+   "note": "Regulatory code enforced by inspectors"
+  },
+  "D0590": {
+   "audience": "lay",
+   "quote": "To the People of the State of New York",
+   "page": 1,
+   "note": ""
+  },
+  "D0591": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Research report; intended readers not stated"
+  },
+  "D0592": {
+   "audience": "official",
+   "quote": "Printed for the use of THE COMMITTEE ON THE JUDICIARY HOUSE OF REPRESENTATIVES",
+   "page": 1,
+   "note": "Legal rules text"
+  },
+  "D0593": {
+   "audience": "official",
+   "quote": "These specifications are recommended for use by any meat product procuring activity.",
+   "page": 3,
+   "note": "Purchase specification"
+  },
+  "D0594": {
+   "audience": "trained",
+   "quote": "MARINERS SHOULD REFER TO NGA’S MARITIME SAFETY INFORMTAION WEBSITE",
+   "page": 1,
+   "note": ""
+  },
+  "D0595": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Audience not stated in the extract"
+  },
+  "D0596": {
+   "audience": "lay",
+   "quote": "It is important to understand key aspects of meat goat management when deciding to produce meat goats.",
+   "page": 1,
+   "note": "Extension publication for producers"
+  },
+  "D0597": {
+   "audience": "trained",
+   "quote": "Glossary of Related Terms EXTRACTED FROM - E/L/G 0300 INTERMEDIATE INCIDENT COMMAND SYSTEM FOR EXPANDING INCIDENTS, ICS 300",
+   "page": 1,
+   "note": "Glossary from an incident command course for responders"
+  },
+  "D0598": {
+   "audience": "clinician",
+   "quote": "Based on the State of Michigan EMS Protocols Revised 2023",
+   "page": 1,
+   "note": ""
+  },
+  "D0599": {
+   "audience": "lay",
+   "quote": "intended to encourage all those responsible for looking after these animals to adopt the highest standards of husbandry",
+   "page": 1,
+   "note": ""
+  },
+  "D0600": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Audience not stated in the extract"
+  }
+ },
+ "raw_response": "[{\"doc\":\"D0581\",\"audience\":\"lay\",\"quote\":\"Before hunting or trapping, check here for updates to seasons and rules\",\"page\":1},\n{\"doc\":\"D0582\",\"audience\":\"trained\",\"quote\":\"consumers of this information— teachers, parents, students, and policymakers\",\"page\":8,\"note\":\"Several audiences named; teachers listed first\"},\n{\"doc\":\"D0583\",\"audience\":\"official\",\"quote\":\"Adequate provision shall be made for conveniently affixing a security seal or seals\",\"page\":6,\"note\":\"Regulatory specifications enforced by inspectors\"},\n{\"doc\":\"D0584\",\"audience\":\"clinician\",\"quote\":\"This CPG is intended for use by VA and DOD primary care providers and others on the health care team involved in assessing and managing patients\",\"page\":11},\n{\"doc\":\"D0585\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Audience not stated in the extract\"},\n{\"doc\":\"D0586\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Data chart with no stated audience\"},\n{\"doc\":\"D0587\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Appendix maps with almost no text; no audience stated\"},\n{\"doc\":\"D0588\",\"audience\":\"lay\",\"quote\":\"designed to address animal welfare and increase trappers’ efficiency and selectivity\",\"page\":2},\n{\"doc\":\"D0589\",\"audience\":\"official\",\"quote\":\"This code applies to taximeters; that is, to devices that automatically calculate at a predetermined rate or rates\",\"page\":3,\"note\":\"Regulatory code enforced by inspectors\"},\n{\"doc\":\"D0590\",\"audience\":\"lay\",\"quote\":\"To the People of the State of New York\",\"page\":1},\n{\"doc\":\"D0591\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Research report; intended readers not stated\"},\n{\"doc\":\"D0592\",\"audience\":\"official\",\"quote\":\"Printed for the use of THE COMMITTEE ON THE JUDICIARY HOUSE OF REPRESENTATIVES\",\"page\":1,\"note\":\"Legal rules text\"},\n{\"doc\":\"D0593\",\"audience\":\"official\",\"quote\":\"These specifications are recommended for use by any meat product procuring activity.\",\"page\":3,\"note\":\"Purchase specification\"},\n{\"doc\":\"D0594\",\"audience\":\"trained\",\"quote\":\"MARINERS SHOULD REFER TO NGA’S MARITIME SAFETY INFORMTAION WEBSITE\",\"page\":1},\n{\"doc\":\"D0595\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Audience not stated in the extract\"},\n{\"doc\":\"D0596\",\"audience\":\"lay\",\"quote\":\"It is important to understand key aspects of meat goat management when deciding to produce meat goats.\",\"page\":1,\"note\":\"Extension publication for producers\"},\n{\"doc\":\"D0597\",\"audience\":\"trained\",\"quote\":\"Glossary of Related Terms EXTRACTED FROM - E/L/G 0300 INTERMEDIATE INCIDENT COMMAND SYSTEM FOR EXPANDING INCIDENTS, ICS 300\",\"page\":1,\"note\":\"Glossary from an incident command course for responders\"},\n{\"doc\":\"D0598\",\"audience\":\"clinician\",\"quote\":\"Based on the State of Michigan EMS Protocols Revised 2023\",\"page\":1},\n{\"doc\":\"D0599\",\"audience\":\"lay\",\"quote\":\"intended to encourage all those responsible for looking after these animals to adopt the highest standards of husbandry\",\"page\":1},\n{\"doc\":\"D0600\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Audience not stated in the extract\"}]\n"
+}

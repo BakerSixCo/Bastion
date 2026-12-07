@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "gemini",
+  "model": "gemini-4-neon-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 39,
+ "docs": [
+  "D0761",
+  "D0762",
+  "D0763",
+  "D0764",
+  "D0765",
+  "D0766",
+  "D0767",
+  "D0768",
+  "D0769",
+  "D0770",
+  "D0771",
+  "D0772",
+  "D0773",
+  "D0774",
+  "D0775",
+  "D0776",
+  "D0777",
+  "D0778",
+  "D0779",
+  "D0780"
+ ],
+ "attempts": 1,
+ "seconds": 206.1,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0761": {
+   "audience": "clinician",
+   "quote": "CLINICAL PRACTICE GUIDELINE Drowning Management This guide helps first responders, prehospital emergency medical service personnel, and medical department personnel evaluate, diagnose, and manage common in-water pathologies",
+   "page": 1,
+   "note": ""
+  },
+  "D0762": {
+   "audience": "lay",
+   "quote": "Never enter a trench unless it is properly inspected Trench Safety PSA",
+   "page": 1,
+   "note": "Plain-language OSHA safety alert/PSA telling excavation workers how to protect themselves."
+  },
+  "D0763": {
+   "audience": "clinician",
+   "quote": "minimum standard of infection prevention and control (IPC) practices that should be used by all health-care workers, during the care of all patients",
+   "page": 1,
+   "note": ""
+  },
+  "D0764": {
+   "audience": "trained",
+   "quote": "This manual provides information about different types of axes and their historic and current usage in the U.S. Department of Agriculture, Forest Service.",
+   "page": 22,
+   "note": ""
+  },
+  "D0765": {
+   "audience": "official",
+   "quote": "Dry, edible beans, peas, and lentils (product/commodity) produced under this Commodity Specification must meet the requirements specified in the applicable United States Standard",
+   "page": 3,
+   "note": ""
+  },
+  "D0766": {
+   "audience": "trained",
+   "quote": "Some national forests actually prohibit employees from chopping alone. This manual provides an overview of basic chopping techniques and proper chopping ergonomics",
+   "page": 1,
+   "note": ""
+  },
+  "D0767": {
+   "audience": "trained",
+   "quote": "The National Interoperability Field Operations Guide (NIFOG) is a technical reference designed to support incident communications.",
+   "page": 3,
+   "note": ""
+  },
+  "D0768": {
+   "audience": "lay",
+   "quote": "Home processing of poultry is not difficult and requires a minimum of equipment.",
+   "page": 1,
+   "note": ""
+  },
+  "D0769": {
+   "audience": "lay",
+   "quote": "Complete Guide to Home Canning Guide 4 Selecting, Preparing, and Canning Vegetables and Vegetable Products",
+   "page": 1,
+   "note": ""
+  },
+  "D0770": {
+   "audience": "trained",
+   "quote": "2026-2030 Technician Pool Diagram",
+   "page": 1,
+   "note": "Exam question-pool diagrams for Technician Class amateur radio licensing."
+  },
+  "D0771": {
+   "audience": "official",
+   "quote": "It is our hope that this Circular will contribute to the use of such effective policies and management practices.",
+   "page": 4,
+   "note": "Foreword frames the Circular to support water-resource policies and management practices."
+  },
+  "D0772": {
+   "audience": "lay",
+   "quote": "These agreements between farmers and landowners can support a wide range of agroforestry systems.",
+   "page": 2,
+   "note": ""
+  },
+  "D0773": {
+   "audience": "trained",
+   "quote": "The INSARAG Guidelines, Volume III: Field Operational Guide targets all USAR managers and team members and is designed to be a quick-reference guide",
+   "page": 7,
+   "note": ""
+  },
+  "D0774": {
+   "audience": "trained",
+   "quote": "Work with the facility manager and PSFC to ensure that location and condition information in FMSS for structures housing collections is up-to-date",
+   "page": 15,
+   "note": ""
+  },
+  "D0775": {
+   "audience": "official",
+   "quote": "The EAC's Quick Start Guides are intended to familiarize local election officials with various topics they will likely encounter in election administration.",
+   "page": 1,
+   "note": ""
+  },
+  "D0776": {
+   "audience": "trained",
+   "quote": "Using baldosa in a combustion chamber surrounded by loose insulation adds one more material option for the stove designer.",
+   "page": 27,
+   "note": ""
+  },
+  "D0777": {
+   "audience": "trained",
+   "quote": "The information contained in this manual applies to all Soldiers, regardless of rank or job specialty.",
+   "page": 7,
+   "note": ""
+  },
+  "D0778": {
+   "audience": "trained",
+   "quote": "Discharge (design flow) will depend on the watershed drainage area, runoff characteristics, design rainfall intensity, and return period (frequency) of the design storm.",
+   "page": 1,
+   "note": ""
+  },
+  "D0779": {
+   "audience": "clinician",
+   "quote": "The DMO should remain at the submarine control throughout DDS launch and recovery operations. In general, management of a medical emergency in the DDS consists of four phases:",
+   "page": 16,
+   "note": ""
+  },
+  "D0780": {
+   "audience": "trained",
+   "quote": "Each landscape inventory should address issues of boundary delineation, documentation methodologies and techniques, the limitations of the inventory, and the scope of inventory efforts.",
+   "page": 5,
+   "note": ""
+  }
+ },
+ "raw_response": "[\n  {\n    \"doc\": \"D0761\",\n    \"audience\": \"clinician\",\n    \"quote\": \"CLINICAL PRACTICE GUIDELINE Drowning Management This guide helps first responders, prehospital emergency medical service personnel, and medical department personnel evaluate, diagnose, and manage common in-water pathologies\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0762\",\n    \"audience\": \"lay\",\n    \"quote\": \"Never enter a trench unless it is properly inspected Trench Safety PSA\",\n    \"page\": 1,\n    \"note\": \"Plain-language OSHA safety alert/PSA telling excavation workers how to protect themselves.\"\n  },\n  {\n    \"doc\": \"D0763\",\n    \"audience\": \"clinician\",\n    \"quote\": \"minimum standard of infection prevention and control (IPC) practices that should be used by all health-care workers, during the care of all patients\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0764\",\n    \"audience\": \"trained\",\n    \"quote\": \"This manual provides information about different types of axes and their historic and current usage in the U.S. Department of Agriculture, Forest Service.\",\n    \"page\": 22\n  },\n  {\n    \"doc\": \"D0765\",\n    \"audience\": \"official\",\n    \"quote\": \"Dry, edible beans, peas, and lentils (product/commodity) produced under this Commodity Specification must meet the requirements specified in the applicable United States Standard\",\n    \"page\": 3\n  },\n  {\n    \"doc\": \"D0766\",\n    \"audience\": \"trained\",\n    \"quote\": \"Some national forests actually prohibit employees from chopping alone. This manual provides an overview of basic chopping techniques and proper chopping ergonomics\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0767\",\n    \"audience\": \"trained\",\n    \"quote\": \"The National Interoperability Field Operations Guide (NIFOG) is a technical reference designed to support incident communications.\",\n    \"page\": 3\n  },\n  {\n    \"doc\": \"D0768\",\n    \"audience\": \"lay\",\n    \"quote\": \"Home processing of poultry is not difficult and requires a minimum of equipment.\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0769\",\n    \"audience\": \"lay\",\n    \"quote\": \"Complete Guide to Home Canning Guide 4 Selecting, Preparing, and Canning Vegetables and Vegetable Products\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0770\",\n    \"audience\": \"trained\",\n    \"quote\": \"2026-2030 Technician Pool Diagram\",\n    \"page\": 1,\n    \"note\": \"Exam question-pool diagrams for Technician Class amateur radio licensing.\"\n  },\n  {\n    \"doc\": \"D0771\",\n    \"audience\": \"official\",\n    \"quote\": \"It is our hope that this Circular will contribute to the use of such effective policies and management practices.\",\n    \"page\": 4,\n    \"note\": \"Foreword frames the Circular to support water-resource policies and management practices.\"\n  },\n  {\n    \"doc\": \"D0772\",\n    \"audience\": \"lay\",\n    \"quote\": \"These agreements between farmers and landowners can support a wide range of agroforestry systems.\",\n    \"page\": 2\n  },\n  {\n    \"doc\": \"D0773\",\n    \"audience\": \"trained\",\n    \"quote\": \"The INSARAG Guidelines, Volume III: Field Operational Guide targets all USAR managers and team members and is designed to be a quick-reference guide\",\n    \"page\": 7\n  },\n  {\n    \"doc\": \"D0774\",\n    \"audience\": \"trained\",\n    \"quote\": \"Work with the facility manager and PSFC to ensure that location and condition information in FMSS for structures housing collections is up-to-date\",\n    \"page\": 15\n  },\n  {\n    \"doc\": \"D0775\",\n    \"audience\": \"official\",\n    \"quote\": \"The EAC's Quick Start Guides are intended to familiarize local election officials with various topics they will likely encounter in election administration.\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0776\",\n    \"audience\": \"trained\",\n    \"quote\": \"Using baldosa in a combustion chamber surrounded by loose insulation adds one more material option for the stove designer.\",\n    \"page\": 27\n  },\n  {\n    \"doc\": \"D0777\",\n    \"audience\": \"trained\",\n    \"quote\": \"The information contained in this manual applies to all Soldiers, regardless of rank or job specialty.\",\n    \"page\": 7\n  },\n  {\n    \"doc\": \"D0778\",\n    \"audience\": \"trained\",\n    \"quote\": \"Discharge (design flow) will depend on the watershed drainage area, runoff characteristics, design rainfall intensity, and return period (frequency) of the design storm.\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0779\",\n    \"audience\": \"clinician\",\n    \"quote\": \"The DMO should remain at the submarine control throughout DDS launch and recovery operations. In general, management of a medical emergency in the DDS consists of four phases:\",\n    \"page\": 16\n  },\n  {\n    \"doc\": \"D0780\",\n    \"audience\": \"trained\",\n    \"quote\": \"Each landscape inventory should address issues of boundary delineation, documentation methodologies and techniques, the limitations of the inventory, and the scope of inventory efforts.\",\n    \"page\": 5\n  }\n]\n"
+}

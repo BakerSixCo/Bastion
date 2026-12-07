@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "gemini",
+  "model": "gemini-4-neon-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 26,
+ "docs": [
+  "D0501",
+  "D0502",
+  "D0503",
+  "D0504",
+  "D0505",
+  "D0506",
+  "D0507",
+  "D0508",
+  "D0509",
+  "D0510",
+  "D0511",
+  "D0512",
+  "D0513",
+  "D0514",
+  "D0515",
+  "D0516",
+  "D0517",
+  "D0518",
+  "D0519",
+  "D0520"
+ ],
+ "attempts": 1,
+ "seconds": 191.3,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0501": {
+   "audience": "clinician",
+   "quote": "The goal of this chapter is to educate prospective PAs, PA students, and current PAs about these organizations",
+   "page": 1,
+   "note": ""
+  },
+  "D0502": {
+   "audience": "lay",
+   "quote": "Sit back for a moment and take an armchair tour of your land. Let your mind wander over the fields, woods, creeks, and ditches around your farm",
+   "page": 3,
+   "note": ""
+  },
+  "D0503": {
+   "audience": "trained",
+   "quote": "This manual is written as a guide for those Volunteers getting started with rabbit production projects.",
+   "page": 7,
+   "note": ""
+  },
+  "D0504": {
+   "audience": "trained",
+   "quote": "in standard museum storage. Use this only for short periods as film materials are prepared for duplication prior to cold storage.",
+   "page": 24,
+   "note": ""
+  },
+  "D0505": {
+   "audience": "lay",
+   "quote": "If you regularly see or smell smoke, you may have a problem. Reduce smoke inside and outside your home using the steps.",
+   "page": 1,
+   "note": ""
+  },
+  "D0506": {
+   "audience": "trained",
+   "quote": "ICS Review Document EXTRACTED FROM - E/L/G 0300 INTERMEDIATE INCIDENT COMMAND SYSTEM FOR EXPANDING INCIDENTS, ICS 300",
+   "page": 1,
+   "note": "Review material from FEMA ICS 300 professional training course."
+  },
+  "D0507": {
+   "audience": "trained",
+   "quote": "PRESERVATION Tech Notes U.S. DEPARTMENT OF THE INTERIOR NATIONAL PARK SERVICE WASHINGTON , D.C. MUSEUM COLLECTIONS NUMBER2 Reducing Visible and Ultraviolet Light Damage to Interior Wood Finishes",
+   "page": 1,
+   "note": "NPS Preservation Tech Note on museum collections conservation for museum and preservation staff."
+  },
+  "D0508": {
+   "audience": "trained",
+   "quote": "NAC has delivered more than 1.3 million requested publications into the hands of natural resource professionals",
+   "page": 2,
+   "note": ""
+  },
+  "D0509": {
+   "audience": "official",
+   "quote": "Ongoing coordination with international humanitarian community Assessments of damage and needs. Establishment of beneﬁciary lists. Support for reconstruction",
+   "page": 19,
+   "note": "UN OCHA guidance for disaster response planners, coordinators, and agencies."
+  },
+  "D0510": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Newsletter discusses water quality, conservation buffers, and workshops, but does not state or make plain its intended audience."
+  },
+  "D0511": {
+   "audience": "trained",
+   "quote": "The principal audience for TC 3-22.240 is all members of the profession of arms.",
+   "page": 9,
+   "note": ""
+  },
+  "D0512": {
+   "audience": "trained",
+   "quote": "This guidance has been written for people who run and work in small engineering workshops",
+   "page": 5,
+   "note": "Occupational health and safety guide for trained engineering workshop workers and operators."
+  },
+  "D0513": {
+   "audience": "clinician",
+   "quote": "Remember: Treat the patient, not the poison. Symptomatic and supportive care is the mainstay of therapy. Severe poisoning should be treated in an intensive care unit setting",
+   "page": 1,
+   "note": ""
+  },
+  "D0514": {
+   "audience": "trained",
+   "quote": "Cirrus - In hooks or filaments, increasing in density - Often indicates cold air aloft, watch for possible instability leading to more active fire",
+   "page": 1,
+   "note": "Field fire-weather cloud chart for wildland firefighters and fire personnel."
+  },
+  "D0515": {
+   "audience": "official",
+   "quote": "WAC 220-417-020 Report required of licensed trappers. All trappers purchasing a trapping license must report their trapping activity, regardless of trapping success or whether they trapped or not.",
+   "page": 1,
+   "note": "Text of a state administrative regulation."
+  },
+  "D0516": {
+   "audience": "lay",
+   "quote": "Install smoke alarms in every bedroom, outside each separate sleeping area, and on every level of the home, including the basement.",
+   "page": 1,
+   "note": ""
+  },
+  "D0517": {
+   "audience": "lay",
+   "quote": "Make A Difference In Your Neighborhood, Your Landscape",
+   "page": 3,
+   "note": ""
+  },
+  "D0518": {
+   "audience": "clinician",
+   "quote": "Prior to any interaction with a patient, health and care workers should assess the likelihood of potential exposure to infectious agents",
+   "page": 1,
+   "note": ""
+  },
+  "D0519": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Describes Farm Bill and grant programs for landowners in the third person; does not state whether intended for landowners or natural resource advisers."
+  },
+  "D0520": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Extract contains only general unit-of-measurement tables; the audience statement on p3 is truncated."
+  }
+ },
+ "raw_response": "[\n  {\n    \"doc\": \"D0501\",\n    \"audience\": \"clinician\",\n    \"quote\": \"The goal of this chapter is to educate prospective PAs, PA students, and current PAs about these organizations\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0502\",\n    \"audience\": \"lay\",\n    \"quote\": \"Sit back for a moment and take an armchair tour of your land. Let your mind wander over the fields, woods, creeks, and ditches around your farm\",\n    \"page\": 3\n  },\n  {\n    \"doc\": \"D0503\",\n    \"audience\": \"trained\",\n    \"quote\": \"This manual is written as a guide for those Volunteers getting started with rabbit production projects.\",\n    \"page\": 7\n  },\n  {\n    \"doc\": \"D0504\",\n    \"audience\": \"trained\",\n    \"quote\": \"in standard museum storage. Use this only for short periods as film materials are prepared for duplication prior to cold storage.\",\n    \"page\": 24\n  },\n  {\n    \"doc\": \"D0505\",\n    \"audience\": \"lay\",\n    \"quote\": \"If you regularly see or smell smoke, you may have a problem. Reduce smoke inside and outside your home using the steps.\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0506\",\n    \"audience\": \"trained\",\n    \"quote\": \"ICS Review Document EXTRACTED FROM - E/L/G 0300 INTERMEDIATE INCIDENT COMMAND SYSTEM FOR EXPANDING INCIDENTS, ICS 300\",\n    \"page\": 1,\n    \"note\": \"Review material from FEMA ICS 300 professional training course.\"\n  },\n  {\n    \"doc\": \"D0507\",\n    \"audience\": \"trained\",\n    \"quote\": \"PRESERVATION Tech Notes U.S. DEPARTMENT OF THE INTERIOR NATIONAL PARK SERVICE WASHINGTON , D.C. MUSEUM COLLECTIONS NUMBER2 Reducing Visible and Ultraviolet Light Damage to Interior Wood Finishes\",\n    \"page\": 1,\n    \"note\": \"NPS Preservation Tech Note on museum collections conservation for museum and preservation staff.\"\n  },\n  {\n    \"doc\": \"D0508\",\n    \"audience\": \"trained\",\n    \"quote\": \"NAC has delivered more than 1.3 million requested publications into the hands of natural resource professionals\",\n    \"page\": 2\n  },\n  {\n    \"doc\": \"D0509\",\n    \"audience\": \"official\",\n    \"quote\": \"Ongoing coordination with international humanitarian community Assessments of damage and needs. Establishment of beneﬁciary lists. Support for reconstruction\",\n    \"page\": 19,\n    \"note\": \"UN OCHA guidance for disaster response planners, coordinators, and agencies.\"\n  },\n  {\n    \"doc\": \"D0510\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Newsletter discusses water quality, conservation buffers, and workshops, but does not state or make plain its intended audience.\"\n  },\n  {\n    \"doc\": \"D0511\",\n    \"audience\": \"trained\",\n    \"quote\": \"The principal audience for TC 3-22.240 is all members of the profession of arms.\",\n    \"page\": 9\n  },\n  {\n    \"doc\": \"D0512\",\n    \"audience\": \"trained\",\n    \"quote\": \"This guidance has been written for people who run and work in small engineering workshops\",\n    \"page\": 5,\n    \"note\": \"Occupational health and safety guide for trained engineering workshop workers and operators.\"\n  },\n  {\n    \"doc\": \"D0513\",\n    \"audience\": \"clinician\",\n    \"quote\": \"Remember: Treat the patient, not the poison. Symptomatic and supportive care is the mainstay of therapy. Severe poisoning should be treated in an intensive care unit setting\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0514\",\n    \"audience\": \"trained\",\n    \"quote\": \"Cirrus - In hooks or filaments, increasing in density - Often indicates cold air aloft, watch for possible instability leading to more active fire\",\n    \"page\": 1,\n    \"note\": \"Field fire-weather cloud chart for wildland firefighters and fire personnel.\"\n  },\n  {\n    \"doc\": \"D0515\",\n    \"audience\": \"official\",\n    \"quote\": \"WAC 220-417-020 Report required of licensed trappers. All trappers purchasing a trapping license must report their trapping activity, regardless of trapping success or whether they trapped or not.\",\n    \"page\": 1,\n    \"note\": \"Text of a state administrative regulation.\"\n  },\n  {\n    \"doc\": \"D0516\",\n    \"audience\": \"lay\",\n    \"quote\": \"Install smoke alarms in every bedroom, outside each separate sleeping area, and on every level of the home, including the basement.\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0517\",\n    \"audience\": \"lay\",\n    \"quote\": \"Make A Difference In Your Neighborhood, Your Landscape\",\n    \"page\": 3\n  },\n  {\n    \"doc\": \"D0518\",\n    \"audience\": \"clinician\",\n    \"quote\": \"Prior to any interaction with a patient, health and care workers should assess the likelihood of potential exposure to infectious agents\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0519\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Describes Farm Bill and grant programs for landowners in the third person; does not state whether intended for landowners or natural resource advisers.\"\n  },\n  {\n    \"doc\": \"D0520\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Extract contains only general unit-of-measurement tables; the audience statement on p3 is truncated.\"\n  }\n]\n"
+}

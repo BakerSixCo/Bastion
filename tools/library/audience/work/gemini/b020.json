@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "gemini",
+  "model": "gemini-4-neon-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 20,
+ "docs": [
+  "D0381",
+  "D0382",
+  "D0383",
+  "D0384",
+  "D0385",
+  "D0386",
+  "D0387",
+  "D0388",
+  "D0389",
+  "D0390",
+  "D0391",
+  "D0392",
+  "D0393",
+  "D0394",
+  "D0395",
+  "D0396",
+  "D0397",
+  "D0398",
+  "D0399",
+  "D0400"
+ ],
+ "attempts": 1,
+ "seconds": 234.9,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0381": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Extract defines SI units and mentions 'Users of this NIST publication' without stating an intended audience."
+  },
+  "D0382": {
+   "audience": "lay",
+   "quote": "They have written for technicians, because in a day of specialization there is much to be shared and explored; for farmers and gardeners and foresters",
+   "page": 9,
+   "note": "Multiple audiences named including farmers, gardeners, and general readers ('the rest of us')."
+  },
+  "D0383": {
+   "audience": "lay",
+   "quote": "owners of historic buildings in areas at risk for wildfire should take preemptive action to adapt them to be more resilient well before one occurs.",
+   "page": 1,
+   "note": "Addressed to owners of historic buildings (advised on p2 to consult professionals)."
+  },
+  "D0384": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Map appendix pages containing only title, authors, and page numbers; no audience stated."
+  },
+  "D0385": {
+   "audience": "lay",
+   "quote": "Holiday Safety at Home A simple checklist for your family",
+   "page": 1,
+   "note": ""
+  },
+  "D0386": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Technical case study of a window replacement project; extract does not state an intended audience."
+  },
+  "D0387": {
+   "audience": "lay",
+   "quote": "Homeowners may also want to try using a ready-mix perlited base-coat plaster for scratch and brown coat repair.",
+   "page": 13,
+   "note": "Addresses building owners and homeowners (as well as preservationists)."
+  },
+  "D0388": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Technical case study of industrial steel window repair; extract does not state an intended audience."
+  },
+  "D0389": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Bare classification schedule outline; extract does not state an intended audience."
+  },
+  "D0390": {
+   "audience": "official",
+   "quote": "§ 1910.252 29 CFR Ch. XVII (7–1–25 Edition)",
+   "page": 2,
+   "note": "Code of Federal Regulations (OSHA) regulation text."
+  },
+  "D0391": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Newsletter extract does not state its own intended audience (p6 describes a separate forthcoming handbook)."
+  },
+  "D0392": {
+   "audience": "lay",
+   "quote": "Can windbreaks benefit your soil health management system?",
+   "page": 1,
+   "note": "Addresses farmers/landowners directly in plain language about their fields and soil health."
+  },
+  "D0393": {
+   "audience": "lay",
+   "quote": "Best Management Practices (BMPs) are carefully researched recommendations designed to address animal welfare and increase trappers’ efficiency and selectivity.",
+   "page": 2,
+   "note": "Written for trappers (grouped with hunters and anglers)."
+  },
+  "D0394": {
+   "audience": "trained",
+   "quote": "Improving Steam System Performance: A Sourcebook for Industry",
+   "page": 1,
+   "note": "Sourcebook for industrial plant engineers and steam system operators."
+  },
+  "D0395": {
+   "audience": "official",
+   "quote": "Section 4.42. Farm Milk Tanks A. Application A.1. General. – This code applies to farm milk tanks on the premises of producers",
+   "page": 3,
+   "note": "Official NIST Handbook 44 code of specifications and tolerances."
+  },
+  "D0396": {
+   "audience": "trained",
+   "quote": "Appendix I: Curatorial Care of Archeological Objects",
+   "page": 1,
+   "note": "Curatorial guidance for museum and park staff."
+  },
+  "D0397": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Technical case study of ceiling medallion fabrication; extract does not state an intended audience."
+  },
+  "D0398": {
+   "audience": "trained",
+   "quote": "The audience for NIMS includes emergency responders and other emergency management personnel, NGOs (e.g., faith-based and community-based groups), the private sector, and elected and appointed officials",
+   "page": 12,
+   "note": "Multiple audiences named; emergency responders are listed first."
+  },
+  "D0399": {
+   "audience": "lay",
+   "quote": "FCC consumer guide: Personal Radio Services (CB, FRS, GMRS, LPRS, MURS)",
+   "page": 1,
+   "note": ""
+  },
+  "D0400": {
+   "audience": "trained",
+   "quote": "1. First, it will help you or your purchasing agent buy the right amount of food and purchase it in the most cost-effective manner.",
+   "page": 10,
+   "note": "Written for Child Nutrition Program food service staff and purchasing agents."
+  }
+ },
+ "raw_response": "[\n  {\n    \"doc\": \"D0381\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Extract defines SI units and mentions 'Users of this NIST publication' without stating an intended audience.\"\n  },\n  {\n    \"doc\": \"D0382\",\n    \"audience\": \"lay\",\n    \"quote\": \"They have written for technicians, because in a day of specialization there is much to be shared and explored; for farmers and gardeners and foresters\",\n    \"page\": 9,\n    \"note\": \"Multiple audiences named including farmers, gardeners, and general readers ('the rest of us').\"\n  },\n  {\n    \"doc\": \"D0383\",\n    \"audience\": \"lay\",\n    \"quote\": \"owners of historic buildings in areas at risk for wildfire should take preemptive action to adapt them to be more resilient well before one occurs.\",\n    \"page\": 1,\n    \"note\": \"Addressed to owners of historic buildings (advised on p2 to consult professionals).\"\n  },\n  {\n    \"doc\": \"D0384\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Map appendix pages containing only title, authors, and page numbers; no audience stated.\"\n  },\n  {\n    \"doc\": \"D0385\",\n    \"audience\": \"lay\",\n    \"quote\": \"Holiday Safety at Home A simple checklist for your family\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0386\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Technical case study of a window replacement project; extract does not state an intended audience.\"\n  },\n  {\n    \"doc\": \"D0387\",\n    \"audience\": \"lay\",\n    \"quote\": \"Homeowners may also want to try using a ready-mix perlited base-coat plaster for scratch and brown coat repair.\",\n    \"page\": 13,\n    \"note\": \"Addresses building owners and homeowners (as well as preservationists).\"\n  },\n  {\n    \"doc\": \"D0388\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Technical case study of industrial steel window repair; extract does not state an intended audience.\"\n  },\n  {\n    \"doc\": \"D0389\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Bare classification schedule outline; extract does not state an intended audience.\"\n  },\n  {\n    \"doc\": \"D0390\",\n    \"audience\": \"official\",\n    \"quote\": \"§ 1910.252 29 CFR Ch. XVII (7–1–25 Edition)\",\n    \"page\": 2,\n    \"note\": \"Code of Federal Regulations (OSHA) regulation text.\"\n  },\n  {\n    \"doc\": \"D0391\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Newsletter extract does not state its own intended audience (p6 describes a separate forthcoming handbook).\"\n  },\n  {\n    \"doc\": \"D0392\",\n    \"audience\": \"lay\",\n    \"quote\": \"Can windbreaks benefit your soil health management system?\",\n    \"page\": 1,\n    \"note\": \"Addresses farmers/landowners directly in plain language about their fields and soil health.\"\n  },\n  {\n    \"doc\": \"D0393\",\n    \"audience\": \"lay\",\n    \"quote\": \"Best Management Practices (BMPs) are carefully researched recommendations designed to address animal welfare and increase trappers’ efficiency and selectivity.\",\n    \"page\": 2,\n    \"note\": \"Written for trappers (grouped with hunters and anglers).\"\n  },\n  {\n    \"doc\": \"D0394\",\n    \"audience\": \"trained\",\n    \"quote\": \"Improving Steam System Performance: A Sourcebook for Industry\",\n    \"page\": 1,\n    \"note\": \"Sourcebook for industrial plant engineers and steam system operators.\"\n  },\n  {\n    \"doc\": \"D0395\",\n    \"audience\": \"official\",\n    \"quote\": \"Section 4.42. Farm Milk Tanks A. Application A.1. General. – This code applies to farm milk tanks on the premises of producers\",\n    \"page\": 3,\n    \"note\": \"Official NIST Handbook 44 code of specifications and tolerances.\"\n  },\n  {\n    \"doc\": \"D0396\",\n    \"audience\": \"trained\",\n    \"quote\": \"Appendix I: Curatorial Care of Archeological Objects\",\n    \"page\": 1,\n    \"note\": \"Curatorial guidance for museum and park staff.\"\n  },\n  {\n    \"doc\": \"D0397\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Technical case study of ceiling medallion fabrication; extract does not state an intended audience.\"\n  },\n  {\n    \"doc\": \"D0398\",\n    \"audience\": \"trained\",\n    \"quote\": \"The audience for NIMS includes emergency responders and other emergency management personnel, NGOs (e.g., faith-based and community-based groups), the private sector, and elected and appointed officials\",\n    \"page\": 12,\n    \"note\": \"Multiple audiences named; emergency responders are listed first.\"\n  },\n  {\n    \"doc\": \"D0399\",\n    \"audience\": \"lay\",\n    \"quote\": \"FCC consumer guide: Personal Radio Services (CB, FRS, GMRS, LPRS, MURS)\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0400\",\n    \"audience\": \"trained\",\n    \"quote\": \"1. First, it will help you or your purchasing agent buy the right amount of food and purchase it in the most cost-effective manner.\",\n    \"page\": 10,\n    \"note\": \"Written for Child Nutrition Program food service staff and purchasing agents.\"\n  }\n]\n"
+}

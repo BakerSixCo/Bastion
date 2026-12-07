@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "claude",
+  "model": "claude-sonnet-5-5-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 32,
+ "docs": [
+  "D0621",
+  "D0622",
+  "D0623",
+  "D0624",
+  "D0625",
+  "D0626",
+  "D0627",
+  "D0628",
+  "D0629",
+  "D0630",
+  "D0631",
+  "D0632",
+  "D0633",
+  "D0634",
+  "D0635",
+  "D0636",
+  "D0637",
+  "D0638",
+  "D0639",
+  "D0640"
+ ],
+ "attempts": 1,
+ "seconds": 29.3,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0621": {
+   "audience": "trained",
+   "quote": "In working with historic canopies, it is important to understand that mechanisms of deterioration and repair approaches are very different,",
+   "page": 2,
+   "note": "Written for preservation practitioners; audience is implied, not stated"
+  },
+  "D0622": {
+   "audience": "trained",
+   "quote": "MARINERS SHOULD REFER TO NGA’S MARITIME SAFETY INFORMATION WEBSITE",
+   "page": 1,
+   "note": ""
+  },
+  "D0623": {
+   "audience": "lay",
+   "quote": "Best Management Practices (BMPs) are carefully researched educational guides designed to address animal welfare and increase trappers’ efficiency and selectivity.",
+   "page": 2,
+   "note": ""
+  },
+  "D0624": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "No audience stated in the extract"
+  },
+  "D0625": {
+   "audience": "lay",
+   "quote": "Long-term lease agreements can support a wide range of operations and provide benefits to both farmers and landowners.",
+   "page": 1,
+   "note": ""
+  },
+  "D0626": {
+   "audience": "trained",
+   "quote": "In determining value, for example, you need to ensure that the collection materials support the park's approved Scope of Collection Statement",
+   "page": 8,
+   "note": "Museum and park staff"
+  },
+  "D0627": {
+   "audience": "trained",
+   "quote": "Calculus is designed for the typical two- or three-semester general calculus course, incorporating innovative features to enhance student learning.",
+   "page": 9,
+   "note": "Non-medical course students"
+  },
+  "D0628": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Audience of this Agroforestry Note is not stated"
+  },
+  "D0629": {
+   "audience": "lay",
+   "quote": "The Hazard Communication Standard (HCS) requires pictograms on labels to caution users of the chemical hazards that they may be exposed to.",
+   "page": 1,
+   "note": "Plain-language worker card"
+  },
+  "D0630": {
+   "audience": "official",
+   "quote": "recommended by NCWM for official promulgation in and use by the states in exercising their control of commercial weighing and measuring apparatus",
+   "page": 15,
+   "note": ""
+  },
+  "D0631": {
+   "audience": "lay",
+   "quote": "This guide is for anyone who experiences stress, ranging from parents and other carers to health professionals working in dangerous situations.",
+   "page": 7,
+   "note": ""
+  },
+  "D0632": {
+   "audience": "lay",
+   "quote": "Best Management Practices (BMPs) are carefully researched educational guides designed to address animal welfare and increase trappers’ efficiency and selectivity.",
+   "page": 2,
+   "note": ""
+  },
+  "D0633": {
+   "audience": "trained",
+   "quote": "Should I provide on-site care myself or contact a conservator?",
+   "page": 1,
+   "note": "Museum staff"
+  },
+  "D0634": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "No audience stated in the extract"
+  },
+  "D0635": {
+   "audience": "trained",
+   "quote": "If your ship is not participating in this worthwhile international program, we urge you to join.",
+   "page": 2,
+   "note": "Addressed to ship operators and mariners"
+  },
+  "D0636": {
+   "audience": "trained",
+   "quote": "These objectives are designed to help the instructor decide what content to include or assign, and to guide student expectations of learning.",
+   "page": 14,
+   "note": "Course textbook for non-medical students"
+  },
+  "D0637": {
+   "audience": "trained",
+   "quote": "MARINERS SHOULD REFER TO NGA’S MARITIME SAFETY INFORMATION WEBSITE",
+   "page": 1,
+   "note": ""
+  },
+  "D0638": {
+   "audience": "lay",
+   "quote": "Many new residents and younger generations do not have a full appreciation of the richness of island agroforest resources",
+   "page": 1,
+   "note": "Written for island residents and communities; audience is implied"
+  },
+  "D0639": {
+   "audience": "trained",
+   "quote": "Drainage issues that must be addressed in road design and construction include roadway surface drainage",
+   "page": 1,
+   "note": "Engineering field guide; audience implied"
+  },
+  "D0640": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Audience not stated in the extract"
+  }
+ },
+ "raw_response": "[\n{\"doc\":\"D0621\",\"audience\":\"trained\",\"quote\":\"In working with historic canopies, it is important to understand that mechanisms of deterioration and repair approaches are very different,\",\"page\":2,\"note\":\"Written for preservation practitioners; audience is implied, not stated\"},\n{\"doc\":\"D0622\",\"audience\":\"trained\",\"quote\":\"MARINERS SHOULD REFER TO NGA’S MARITIME SAFETY INFORMATION WEBSITE\",\"page\":1},\n{\"doc\":\"D0623\",\"audience\":\"lay\",\"quote\":\"Best Management Practices (BMPs) are carefully researched educational guides designed to address animal welfare and increase trappers’ efficiency and selectivity.\",\"page\":2},\n{\"doc\":\"D0624\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"No audience stated in the extract\"},\n{\"doc\":\"D0625\",\"audience\":\"lay\",\"quote\":\"Long-term lease agreements can support a wide range of operations and provide benefits to both farmers and landowners.\",\"page\":1},\n{\"doc\":\"D0626\",\"audience\":\"trained\",\"quote\":\"In determining value, for example, you need to ensure that the collection materials support the park's approved Scope of Collection Statement\",\"page\":8,\"note\":\"Museum and park staff\"},\n{\"doc\":\"D0627\",\"audience\":\"trained\",\"quote\":\"Calculus is designed for the typical two- or three-semester general calculus course, incorporating innovative features to enhance student learning.\",\"page\":9,\"note\":\"Non-medical course students\"},\n{\"doc\":\"D0628\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Audience of this Agroforestry Note is not stated\"},\n{\"doc\":\"D0629\",\"audience\":\"lay\",\"quote\":\"The Hazard Communication Standard (HCS) requires pictograms on labels to caution users of the chemical hazards that they may be exposed to.\",\"page\":1,\"note\":\"Plain-language worker card\"},\n{\"doc\":\"D0630\",\"audience\":\"official\",\"quote\":\"recommended by NCWM for official promulgation in and use by the states in exercising their control of commercial weighing and measuring apparatus\",\"page\":15},\n{\"doc\":\"D0631\",\"audience\":\"lay\",\"quote\":\"This guide is for anyone who experiences stress, ranging from parents and other carers to health professionals working in dangerous situations.\",\"page\":7},\n{\"doc\":\"D0632\",\"audience\":\"lay\",\"quote\":\"Best Management Practices (BMPs) are carefully researched educational guides designed to address animal welfare and increase trappers’ efficiency and selectivity.\",\"page\":2},\n{\"doc\":\"D0633\",\"audience\":\"trained\",\"quote\":\"Should I provide on-site care myself or contact a conservator?\",\"page\":1,\"note\":\"Museum staff\"},\n{\"doc\":\"D0634\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"No audience stated in the extract\"},\n{\"doc\":\"D0635\",\"audience\":\"trained\",\"quote\":\"If your ship is not participating in this worthwhile international program, we urge you to join.\",\"page\":2,\"note\":\"Addressed to ship operators and mariners\"},\n{\"doc\":\"D0636\",\"audience\":\"trained\",\"quote\":\"These objectives are designed to help the instructor decide what content to include or assign, and to guide student expectations of learning.\",\"page\":14,\"note\":\"Course textbook for non-medical students\"},\n{\"doc\":\"D0637\",\"audience\":\"trained\",\"quote\":\"MARINERS SHOULD REFER TO NGA’S MARITIME SAFETY INFORMATION WEBSITE\",\"page\":1},\n{\"doc\":\"D0638\",\"audience\":\"lay\",\"quote\":\"Many new residents and younger generations do not have a full appreciation of the richness of island agroforest resources\",\"page\":1,\"note\":\"Written for island residents and communities; audience is implied\"},\n{\"doc\":\"D0639\",\"audience\":\"trained\",\"quote\":\"Drainage issues that must be addressed in road design and construction include roadway surface drainage\",\"page\":1,\"note\":\"Engineering field guide; audience implied\"},\n{\"doc\":\"D0640\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Audience not stated in the extract\"}\n]\n"
+}

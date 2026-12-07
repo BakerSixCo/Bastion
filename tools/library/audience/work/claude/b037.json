@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "claude",
+  "model": "claude-sonnet-5-5-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 37,
+ "docs": [
+  "D0721",
+  "D0722",
+  "D0723",
+  "D0724",
+  "D0725",
+  "D0726",
+  "D0727",
+  "D0728",
+  "D0729",
+  "D0730",
+  "D0731",
+  "D0732",
+  "D0733",
+  "D0734",
+  "D0735",
+  "D0736",
+  "D0737",
+  "D0738",
+  "D0739",
+  "D0740"
+ ],
+ "attempts": 1,
+ "seconds": 39.0,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0721": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Newsletter article on alley cropping. It names landowners and producers but does not state its intended reader."
+  },
+  "D0722": {
+   "audience": "trained",
+   "quote": "To Properly Store Your Archival Collections You Must Do This...",
+   "page": 1,
+   "note": "Leaflet for staff who care for archival collections; the text does not name the reader."
+  },
+  "D0723": {
+   "audience": "official",
+   "quote": "Each official establishment must be operated and maintained in a manner sufficient to prevent the creation of insanitary conditions and to ensure that product is not adulterated.",
+   "page": 1,
+   "note": ""
+  },
+  "D0724": {
+   "audience": "trained",
+   "quote": "Each windbreak needs to be developed based on a detailed site analysis and a discussion with the landowner about his or her desired outcomes.",
+   "page": 7,
+   "note": "Written for advisers who plan windbreaks with landowners."
+  },
+  "D0725": {
+   "audience": "trained",
+   "quote": "Establish a security perimeter in accordance with unit tactical standard operating procedures and/or battle drills.",
+   "page": 2,
+   "note": "Military guidelines for units. Medical readers are not named in the extract."
+  },
+  "D0726": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Appendix of unit tables; the extract does not state a reader."
+  },
+  "D0727": {
+   "audience": "trained",
+   "quote": "This book is written for workers, both male and female, whom we call AHAs (Animal Health Agents).",
+   "page": 21,
+   "note": ""
+  },
+  "D0728": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Constitutional text; the extract names no intended reader."
+  },
+  "D0729": {
+   "audience": "lay",
+   "quote": "This document provides information to help growers make informed decisions about how to minimize the risk of pesticides to bees.",
+   "page": 6,
+   "note": ""
+  },
+  "D0730": {
+   "audience": "lay",
+   "quote": "Keeping You and Your Family Safe, Room-by-Room",
+   "page": 1,
+   "note": ""
+  },
+  "D0731": {
+   "audience": "official",
+   "quote": "Model Inspection Report Forms",
+   "page": 1,
+   "note": "Inspection forms for weights and measures officials."
+  },
+  "D0732": {
+   "audience": "trained",
+   "quote": "will aid today’s, and future, mariners for years to come",
+   "page": 9,
+   "note": ""
+  },
+  "D0733": {
+   "audience": "trained",
+   "quote": "Carefully examine a painting to identify damage and active deterioration.",
+   "page": 11,
+   "note": "Handbook for museum staff."
+  },
+  "D0734": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Classification outline; no reader is stated."
+  },
+  "D0735": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "No audience is stated in the extract."
+  },
+  "D0736": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "No audience is stated; the opening addresses anyone who has seen composition ornament."
+  },
+  "D0737": {
+   "audience": "official",
+   "quote": "In addition to the requirements of this code, Fabric-Measuring Devices shall meet the requirements of Section 1.10. General Code.",
+   "page": 5,
+   "note": ""
+  },
+  "D0738": {
+   "audience": "lay",
+   "quote": "Complete Guide to Home Canning Guide 5 Preparing and Canning Poultry, Red Meats, and Seafoods",
+   "page": 1,
+   "note": ""
+  },
+  "D0739": {
+   "audience": "official",
+   "quote": "Use these procedures to determine the net contents of pack",
+   "page": 3,
+   "note": "Test procedures for weights and measures inspectors; the extract does not name them."
+  },
+  "D0740": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "No audience is stated in the extract."
+  }
+ },
+ "raw_response": "[\n{\"doc\":\"D0721\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Newsletter article on alley cropping. It names landowners and producers but does not state its intended reader.\"},\n{\"doc\":\"D0722\",\"audience\":\"trained\",\"quote\":\"To Properly Store Your Archival Collections You Must Do This...\",\"page\":1,\"note\":\"Leaflet for staff who care for archival collections; the text does not name the reader.\"},\n{\"doc\":\"D0723\",\"audience\":\"official\",\"quote\":\"Each official establishment must be operated and maintained in a manner sufficient to prevent the creation of insanitary conditions and to ensure that product is not adulterated.\",\"page\":1},\n{\"doc\":\"D0724\",\"audience\":\"trained\",\"quote\":\"Each windbreak needs to be developed based on a detailed site analysis and a discussion with the landowner about his or her desired outcomes.\",\"page\":7,\"note\":\"Written for advisers who plan windbreaks with landowners.\"},\n{\"doc\":\"D0725\",\"audience\":\"trained\",\"quote\":\"Establish a security perimeter in accordance with unit tactical standard operating procedures and/or battle drills.\",\"page\":2,\"note\":\"Military guidelines for units. Medical readers are not named in the extract.\"},\n{\"doc\":\"D0726\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Appendix of unit tables; the extract does not state a reader.\"},\n{\"doc\":\"D0727\",\"audience\":\"trained\",\"quote\":\"This book is written for workers, both male and female, whom we call AHAs (Animal Health Agents).\",\"page\":21},\n{\"doc\":\"D0728\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Constitutional text; the extract names no intended reader.\"},\n{\"doc\":\"D0729\",\"audience\":\"lay\",\"quote\":\"This document provides information to help growers make informed decisions about how to minimize the risk of pesticides to bees.\",\"page\":6},\n{\"doc\":\"D0730\",\"audience\":\"lay\",\"quote\":\"Keeping You and Your Family Safe, Room-by-Room\",\"page\":1},\n{\"doc\":\"D0731\",\"audience\":\"official\",\"quote\":\"Model Inspection Report Forms\",\"page\":1,\"note\":\"Inspection forms for weights and measures officials.\"},\n{\"doc\":\"D0732\",\"audience\":\"trained\",\"quote\":\"will aid today’s, and future, mariners for years to come\",\"page\":9},\n{\"doc\":\"D0733\",\"audience\":\"trained\",\"quote\":\"Carefully examine a painting to identify damage and active deterioration.\",\"page\":11,\"note\":\"Handbook for museum staff.\"},\n{\"doc\":\"D0734\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Classification outline; no reader is stated.\"},\n{\"doc\":\"D0735\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"No audience is stated in the extract.\"},\n{\"doc\":\"D0736\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"No audience is stated; the opening addresses anyone who has seen composition ornament.\"},\n{\"doc\":\"D0737\",\"audience\":\"official\",\"quote\":\"In addition to the requirements of this code, Fabric-Measuring Devices shall meet the requirements of Section 1.10. General Code.\",\"page\":5},\n{\"doc\":\"D0738\",\"audience\":\"lay\",\"quote\":\"Complete Guide to Home Canning Guide 5 Preparing and Canning Poultry, Red Meats, and Seafoods\",\"page\":1},\n{\"doc\":\"D0739\",\"audience\":\"official\",\"quote\":\"Use these procedures to determine the net contents of pack\",\"page\":3,\"note\":\"Test procedures for weights and measures inspectors; the extract does not name them.\"},\n{\"doc\":\"D0740\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"No audience is stated in the extract.\"}\n]\n"
+}

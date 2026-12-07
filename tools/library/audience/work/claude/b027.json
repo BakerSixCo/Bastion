@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "claude",
+  "model": "claude-sonnet-5-5-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 27,
+ "docs": [
+  "D0521",
+  "D0522",
+  "D0523",
+  "D0524",
+  "D0525",
+  "D0526",
+  "D0527",
+  "D0528",
+  "D0529",
+  "D0530",
+  "D0531",
+  "D0532",
+  "D0533",
+  "D0534",
+  "D0535",
+  "D0536",
+  "D0537",
+  "D0538",
+  "D0539",
+  "D0540"
+ ],
+ "attempts": 1,
+ "seconds": 26.6,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0521": {
+   "audience": "lay",
+   "quote": "To the People of the State of New York:",
+   "page": 1,
+   "note": ""
+  },
+  "D0522": {
+   "audience": "lay",
+   "quote": "Workers in poultry processing plants encounter many hazards, including dangerous equipment, slippery surfaces",
+   "page": 1,
+   "note": ""
+  },
+  "D0523": {
+   "audience": "trained",
+   "quote": "We feel that this manual is another step in the process of developing useful, relevant training materials for technical and extension workers.",
+   "page": 2,
+   "note": ""
+  },
+  "D0524": {
+   "audience": "lay",
+   "quote": "TRENCHING SAFETY 5 Things You Should Know to Stay Safe",
+   "page": 1,
+   "note": ""
+  },
+  "D0525": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Extract does not name the intended reader."
+  },
+  "D0526": {
+   "audience": "trained",
+   "quote": "In order to ease the task of developing a new design for each buffer application, we present a general width and vegetation design",
+   "page": 1,
+   "note": "Written for those designing buffers."
+  },
+  "D0527": {
+   "audience": "clinician",
+   "quote": "Medical Aspects of Biological Warfare",
+   "page": 2,
+   "note": "Textbooks of Military Medicine series."
+  },
+  "D0528": {
+   "audience": "lay",
+   "quote": "OSHAisdedicatedtopromotingthesafetyandhealthofAmerica'sworkers",
+   "page": 1,
+   "note": ""
+  },
+  "D0529": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Conversion card; audience not stated."
+  },
+  "D0530": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Data table; audience not stated."
+  },
+  "D0531": {
+   "audience": "trained",
+   "quote": "Construct cut and fill slopes that are flat enough to be stable over time and that can be revegetated.",
+   "page": 1,
+   "note": "Engineering field guide for road builders."
+  },
+  "D0532": {
+   "audience": "trained",
+   "quote": "Logisticians should utilize planning tools, such as Power Optimizer for the Warfighter",
+   "page": 16,
+   "note": ""
+  },
+  "D0533": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "General information sheet; reader not stated."
+  },
+  "D0534": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Reader not stated in extract."
+  },
+  "D0535": {
+   "audience": "trained",
+   "quote": "This information is used to calculate the amount of food the CNP operator needs to purchase and/or prepare",
+   "page": 1,
+   "note": ""
+  },
+  "D0536": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Reader not clearly stated."
+  },
+  "D0537": {
+   "audience": "lay",
+   "quote": "E-1006 Calving Time Management for Beef Cows and Heifers",
+   "page": 1,
+   "note": "Extension bulletin for cattle producers."
+  },
+  "D0538": {
+   "audience": "trained",
+   "quote": "It provides practical advice for both users and suppliers about guarding and safe use of these machines.",
+   "page": 1,
+   "note": ""
+  },
+  "D0539": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Reader not stated in extract."
+  },
+  "D0540": {
+   "audience": "trained",
+   "quote": "for the use of those actively engaged or interested in the development or improvement of the use of bamboo",
+   "page": 6,
+   "note": ""
+  }
+ },
+ "raw_response": "[\n{\"doc\":\"D0521\",\"audience\":\"lay\",\"quote\":\"To the People of the State of New York:\",\"page\":1},\n{\"doc\":\"D0522\",\"audience\":\"lay\",\"quote\":\"Workers in poultry processing plants encounter many hazards, including dangerous equipment, slippery surfaces\",\"page\":1},\n{\"doc\":\"D0523\",\"audience\":\"trained\",\"quote\":\"We feel that this manual is another step in the process of developing useful, relevant training materials for technical and extension workers.\",\"page\":2},\n{\"doc\":\"D0524\",\"audience\":\"lay\",\"quote\":\"TRENCHING SAFETY 5 Things You Should Know to Stay Safe\",\"page\":1},\n{\"doc\":\"D0525\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Extract does not name the intended reader.\"},\n{\"doc\":\"D0526\",\"audience\":\"trained\",\"quote\":\"In order to ease the task of developing a new design for each buffer application, we present a general width and vegetation design\",\"page\":1,\"note\":\"Written for those designing buffers.\"},\n{\"doc\":\"D0527\",\"audience\":\"clinician\",\"quote\":\"Medical Aspects of Biological Warfare\",\"page\":2,\"note\":\"Textbooks of Military Medicine series.\"},\n{\"doc\":\"D0528\",\"audience\":\"lay\",\"quote\":\"OSHAisdedicatedtopromotingthesafetyandhealthofAmerica'sworkers\",\"page\":1},\n{\"doc\":\"D0529\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Conversion card; audience not stated.\"},\n{\"doc\":\"D0530\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Data table; audience not stated.\"},\n{\"doc\":\"D0531\",\"audience\":\"trained\",\"quote\":\"Construct cut and fill slopes that are flat enough to be stable over time and that can be revegetated.\",\"page\":1,\"note\":\"Engineering field guide for road builders.\"},\n{\"doc\":\"D0532\",\"audience\":\"trained\",\"quote\":\"Logisticians should utilize planning tools, such as Power Optimizer for the Warfighter\",\"page\":16},\n{\"doc\":\"D0533\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"General information sheet; reader not stated.\"},\n{\"doc\":\"D0534\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Reader not stated in extract.\"},\n{\"doc\":\"D0535\",\"audience\":\"trained\",\"quote\":\"This information is used to calculate the amount of food the CNP operator needs to purchase and/or prepare\",\"page\":1},\n{\"doc\":\"D0536\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Reader not clearly stated.\"},\n{\"doc\":\"D0537\",\"audience\":\"lay\",\"quote\":\"E-1006 Calving Time Management for Beef Cows and Heifers\",\"page\":1,\"note\":\"Extension bulletin for cattle producers.\"},\n{\"doc\":\"D0538\",\"audience\":\"trained\",\"quote\":\"It provides practical advice for both users and suppliers about guarding and safe use of these machines.\",\"page\":1},\n{\"doc\":\"D0539\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Reader not stated in extract.\"},\n{\"doc\":\"D0540\",\"audience\":\"trained\",\"quote\":\"for the use of those actively engaged or interested in the development or improvement of the use of bamboo\",\"page\":6}\n]\n"
+}

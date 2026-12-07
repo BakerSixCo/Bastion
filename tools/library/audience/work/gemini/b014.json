@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "gemini",
+  "model": "gemini-4-neon-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 14,
+ "docs": [
+  "D0261",
+  "D0262",
+  "D0263",
+  "D0264",
+  "D0265",
+  "D0266",
+  "D0267",
+  "D0268",
+  "D0269",
+  "D0270",
+  "D0271",
+  "D0272",
+  "D0273",
+  "D0274",
+  "D0275",
+  "D0276",
+  "D0277",
+  "D0278",
+  "D0279",
+  "D0280"
+ ],
+ "attempts": 1,
+ "seconds": 157.2,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0261": {
+   "audience": "lay",
+   "quote": "The US Topo map is intended for conventional map users, not for advanced GIS analysis.",
+   "page": 2,
+   "note": ""
+  },
+  "D0262": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Case study of historic window rehabilitation; extract does not state intended audience."
+  },
+  "D0263": {
+   "audience": "official",
+   "quote": "All reimbursable meals offered in the National School Lunch Program (NSLP), Child and Adult Care Food Program (CACFP), and Summer Food Service Program (SFSP) must include a grain item.",
+   "page": 2,
+   "note": "Federal Child Nutrition Program regulatory compliance guidance for schools and program operators."
+  },
+  "D0264": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Classification schedule outline only; extract does not state intended audience."
+  },
+  "D0265": {
+   "audience": "trained",
+   "quote": "Peace Corps Volunteers, their co-workers, and their counterparts could be made available to_the wide range of development organizations and individual workers Who might find them useful;",
+   "page": 2,
+   "note": "Peace Corps ICE publication for volunteers, development organizations, and field workers."
+  },
+  "D0266": {
+   "audience": "official",
+   "quote": "The information contained in this Appendix provides guidance on meeting the Meal Pattern Requirements for grains served in the Summer Food Service Program (SFSP)",
+   "page": 1,
+   "note": "Federal compliance guidance for SFSP and CNP operators on FNS meal pattern regulations."
+  },
+  "D0267": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Agroforestry newsletter; extract does not state intended readership of the publication."
+  },
+  "D0268": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Case study of historic farmhouse stabilization; extract does not state intended audience."
+  },
+  "D0269": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Case study of historic steel window rehabilitation; extract does not state intended audience."
+  },
+  "D0270": {
+   "audience": "clinician",
+   "quote": "it is important for healthcare providers to routinely assess and be aware of these risks.",
+   "page": 9,
+   "note": "Military medical textbook chapter for military medical officers and healthcare providers."
+  },
+  "D0271": {
+   "audience": "trained",
+   "quote": "This appendix provides a list of the major organizations and societies that provide professional guidance to individuals and institutions in the functions of museum and archival work.",
+   "page": 2,
+   "note": ""
+  },
+  "D0272": {
+   "audience": "trained",
+   "quote": "The Checklist is designed as a tool to facilitate this self-assessment. It will assist you in identifying the preservation and protection needs of your unit’s museum collection.",
+   "page": 4,
+   "note": ""
+  },
+  "D0273": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Agroforestry newsletter; extract does not state intended readership of the publication."
+  },
+  "D0274": {
+   "audience": "trained",
+   "quote": "This chapter has information on occupational health and safety hazards that are unique to the museum work environment.",
+   "page": 3,
+   "note": ""
+  },
+  "D0275": {
+   "audience": "clinician",
+   "quote": "This clinical practice guideline (CPG) provides guidance for human healthcare providers (HCPs) in deployed or expeditionary areas of operations",
+   "page": 2,
+   "note": ""
+  },
+  "D0276": {
+   "audience": "official",
+   "quote": "To create an OSHA label per HazCom 2012: Step 1: Perform the classification in accordance with Appendix A: Health Hazards & Appendix B Physical Hazards of 29 CFR 1910.1200",
+   "page": 2,
+   "note": "Instructions for regulatory compliance with OSHA HazCom 2012 labeling under 29 CFR 1910.1200."
+  },
+  "D0277": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Agroforestry fact sheet on riparian buffers; extract does not state whether intended for landowners or advisers."
+  },
+  "D0278": {
+   "audience": "trained",
+   "quote": "It is intended that this book will provide the designer with an important source of information.",
+   "page": 10,
+   "note": ""
+  },
+  "D0279": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Historic USDA Yearbook; title and foreword extract do not state intended audience."
+  },
+  "D0280": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Agroforestry newsletter; extract does not state intended readership of the publication."
+  }
+ },
+ "raw_response": "[\n  {\n    \"doc\": \"D0261\",\n    \"audience\": \"lay\",\n    \"quote\": \"The US Topo map is intended for conventional map users, not for advanced GIS analysis.\",\n    \"page\": 2\n  },\n  {\n    \"doc\": \"D0262\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Case study of historic window rehabilitation; extract does not state intended audience.\"\n  },\n  {\n    \"doc\": \"D0263\",\n    \"audience\": \"official\",\n    \"quote\": \"All reimbursable meals offered in the National School Lunch Program (NSLP), Child and Adult Care Food Program (CACFP), and Summer Food Service Program (SFSP) must include a grain item.\",\n    \"page\": 2,\n    \"note\": \"Federal Child Nutrition Program regulatory compliance guidance for schools and program operators.\"\n  },\n  {\n    \"doc\": \"D0264\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Classification schedule outline only; extract does not state intended audience.\"\n  },\n  {\n    \"doc\": \"D0265\",\n    \"audience\": \"trained\",\n    \"quote\": \"Peace Corps Volunteers, their co-workers, and their counterparts could be made available to_the wide range of development organizations and individual workers Who might find them useful;\",\n    \"page\": 2,\n    \"note\": \"Peace Corps ICE publication for volunteers, development organizations, and field workers.\"\n  },\n  {\n    \"doc\": \"D0266\",\n    \"audience\": \"official\",\n    \"quote\": \"The information contained in this Appendix provides guidance on meeting the Meal Pattern Requirements for grains served in the Summer Food Service Program (SFSP)\",\n    \"page\": 1,\n    \"note\": \"Federal compliance guidance for SFSP and CNP operators on FNS meal pattern regulations.\"\n  },\n  {\n    \"doc\": \"D0267\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Agroforestry newsletter; extract does not state intended readership of the publication.\"\n  },\n  {\n    \"doc\": \"D0268\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Case study of historic farmhouse stabilization; extract does not state intended audience.\"\n  },\n  {\n    \"doc\": \"D0269\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Case study of historic steel window rehabilitation; extract does not state intended audience.\"\n  },\n  {\n    \"doc\": \"D0270\",\n    \"audience\": \"clinician\",\n    \"quote\": \"it is important for healthcare providers to routinely assess and be aware of these risks.\",\n    \"page\": 9,\n    \"note\": \"Military medical textbook chapter for military medical officers and healthcare providers.\"\n  },\n  {\n    \"doc\": \"D0271\",\n    \"audience\": \"trained\",\n    \"quote\": \"This appendix provides a list of the major organizations and societies that provide professional guidance to individuals and institutions in the functions of museum and archival work.\",\n    \"page\": 2\n  },\n  {\n    \"doc\": \"D0272\",\n    \"audience\": \"trained\",\n    \"quote\": \"The Checklist is designed as a tool to facilitate this self-assessment. It will assist you in identifying the preservation and protection needs of your unit’s museum collection.\",\n    \"page\": 4\n  },\n  {\n    \"doc\": \"D0273\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Agroforestry newsletter; extract does not state intended readership of the publication.\"\n  },\n  {\n    \"doc\": \"D0274\",\n    \"audience\": \"trained\",\n    \"quote\": \"This chapter has information on occupational health and safety hazards that are unique to the museum work environment.\",\n    \"page\": 3\n  },\n  {\n    \"doc\": \"D0275\",\n    \"audience\": \"clinician\",\n    \"quote\": \"This clinical practice guideline (CPG) provides guidance for human healthcare providers (HCPs) in deployed or expeditionary areas of operations\",\n    \"page\": 2\n  },\n  {\n    \"doc\": \"D0276\",\n    \"audience\": \"official\",\n    \"quote\": \"To create an OSHA label per HazCom 2012: Step 1: Perform the classification in accordance with Appendix A: Health Hazards & Appendix B Physical Hazards of 29 CFR 1910.1200\",\n    \"page\": 2,\n    \"note\": \"Instructions for regulatory compliance with OSHA HazCom 2012 labeling under 29 CFR 1910.1200.\"\n  },\n  {\n    \"doc\": \"D0277\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Agroforestry fact sheet on riparian buffers; extract does not state whether intended for landowners or advisers.\"\n  },\n  {\n    \"doc\": \"D0278\",\n    \"audience\": \"trained\",\n    \"quote\": \"It is intended that this book will provide the designer with an important source of information.\",\n    \"page\": 10\n  },\n  {\n    \"doc\": \"D0279\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Historic USDA Yearbook; title and foreword extract do not state intended audience.\"\n  },\n  {\n    \"doc\": \"D0280\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Agroforestry newsletter; extract does not state intended readership of the publication.\"\n  }\n]\n"
+}

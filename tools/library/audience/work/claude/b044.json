@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "claude",
+  "model": "claude-sonnet-5-5-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 44,
+ "docs": [
+  "D0861",
+  "D0862",
+  "D0863",
+  "D0864",
+  "D0865",
+  "D0866",
+  "D0867",
+  "D0868",
+  "D0869",
+  "D0870",
+  "D0871",
+  "D0872",
+  "D0873",
+  "D0874",
+  "D0875",
+  "D0876",
+  "D0877",
+  "D0878",
+  "D0879",
+  "D0880"
+ ],
+ "attempts": 1,
+ "seconds": 25.1,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0861": {
+   "audience": "official",
+   "quote": "This code applies to odometers that are used or are to be used to determine the charges for rent or hire of passenger ve",
+   "page": 3,
+   "note": ""
+  },
+  "D0862": {
+   "audience": "trained",
+   "quote": "The Navy Electricity and Electronics Training Series (NEETS) was developed for use by personnel in many electrical and electronic-related Navy ratings.",
+   "page": 7,
+   "note": ""
+  },
+  "D0863": {
+   "audience": "clinician",
+   "quote": "A clinician working as a CACO must be prepared for an increased operational tempo",
+   "page": 13,
+   "note": ""
+  },
+  "D0864": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Extract does not name the intended readers."
+  },
+  "D0865": {
+   "audience": "lay",
+   "quote": "This bill provides numerous opportunities Ofor landowners to get financial support for agroforestry through USDA programs.",
+   "page": 3,
+   "note": ""
+  },
+  "D0866": {
+   "audience": "trained",
+   "quote": "TM 3-34.51 (TM 5-581B/8 December 1972) CONSTRUCTION DRAFTING June 2012",
+   "page": 1,
+   "note": "Army technical manual; audience implied by the publication type."
+  },
+  "D0867": {
+   "audience": "official",
+   "quote": "This code applies to devices used to measure time during which services are being dispensed (such as vehicle p",
+   "page": 3,
+   "note": ""
+  },
+  "D0868": {
+   "audience": "trained",
+   "quote": "Road engineers doing basic hydraulic design should become familiar with it and its applications.",
+   "page": 1,
+   "note": ""
+  },
+  "D0869": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Constitutional text; no audience stated."
+  },
+  "D0870": {
+   "audience": "trained",
+   "quote": "The principal audience for TC 3-20.40 is all members of the profession of arms.",
+   "page": 29,
+   "note": ""
+  },
+  "D0871": {
+   "audience": "official",
+   "quote": "This code applies to devices used for the measurement of water; generally applicable to, but not limited to, utili",
+   "page": 3,
+   "note": ""
+  },
+  "D0872": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Classification outline; no audience stated."
+  },
+  "D0873": {
+   "audience": "clinician",
+   "quote": "remains available to UK Health Security (UKHSA) clinicians via the Duty Doctor pack.",
+   "page": 1,
+   "note": ""
+  },
+  "D0874": {
+   "audience": "lay",
+   "quote": "This Brief outlines a three-step approach that can be used by anyone to id",
+   "page": 1,
+   "note": ""
+  },
+  "D0875": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Audience not stated; mentions landowners only as subject."
+  },
+  "D0876": {
+   "audience": "official",
+   "quote": "Employers should provide toolbox safety talks to ensure that workers are aware of hazards associated with plugging and unplugging reefer units.",
+   "page": 1,
+   "note": "Card centres on employer duties."
+  },
+  "D0877": {
+   "audience": "trained",
+   "quote": "Part 637 Environmental Engineering National Engineering Handbook Chapter 2 Composting",
+   "page": 1,
+   "note": "Engineering handbook."
+  },
+  "D0878": {
+   "audience": "clinician",
+   "quote": "PERFORMANCE NUTRITION AND THE MILITARY MEDICAL OFFICER",
+   "page": 1,
+   "note": ""
+  },
+  "D0879": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Audience not stated."
+  },
+  "D0880": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Audience not stated."
+  }
+ },
+ "raw_response": "[{\"doc\":\"D0861\",\"audience\":\"official\",\"quote\":\"This code applies to odometers that are used or are to be used to determine the charges for rent or hire of passenger ve\",\"page\":3},\n{\"doc\":\"D0862\",\"audience\":\"trained\",\"quote\":\"The Navy Electricity and Electronics Training Series (NEETS) was developed for use by personnel in many electrical and electronic-related Navy ratings.\",\"page\":7},\n{\"doc\":\"D0863\",\"audience\":\"clinician\",\"quote\":\"A clinician working as a CACO must be prepared for an increased operational tempo\",\"page\":13},\n{\"doc\":\"D0864\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Extract does not name the intended readers.\"},\n{\"doc\":\"D0865\",\"audience\":\"lay\",\"quote\":\"This bill provides numerous opportunities Ofor landowners to get financial support for agroforestry through USDA programs.\",\"page\":3},\n{\"doc\":\"D0866\",\"audience\":\"trained\",\"quote\":\"TM 3-34.51 (TM 5-581B/8 December 1972) CONSTRUCTION DRAFTING June 2012\",\"page\":1,\"note\":\"Army technical manual; audience implied by the publication type.\"},\n{\"doc\":\"D0867\",\"audience\":\"official\",\"quote\":\"This code applies to devices used to measure time during which services are being dispensed (such as vehicle p\",\"page\":3},\n{\"doc\":\"D0868\",\"audience\":\"trained\",\"quote\":\"Road engineers doing basic hydraulic design should become familiar with it and its applications.\",\"page\":1},\n{\"doc\":\"D0869\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Constitutional text; no audience stated.\"},\n{\"doc\":\"D0870\",\"audience\":\"trained\",\"quote\":\"The principal audience for TC 3-20.40 is all members of the profession of arms.\",\"page\":29},\n{\"doc\":\"D0871\",\"audience\":\"official\",\"quote\":\"This code applies to devices used for the measurement of water; generally applicable to, but not limited to, utili\",\"page\":3},\n{\"doc\":\"D0872\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Classification outline; no audience stated.\"},\n{\"doc\":\"D0873\",\"audience\":\"clinician\",\"quote\":\"remains available to UK Health Security (UKHSA) clinicians via the Duty Doctor pack.\",\"page\":1},\n{\"doc\":\"D0874\",\"audience\":\"lay\",\"quote\":\"This Brief outlines a three-step approach that can be used by anyone to id\",\"page\":1},\n{\"doc\":\"D0875\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Audience not stated; mentions landowners only as subject.\"},\n{\"doc\":\"D0876\",\"audience\":\"official\",\"quote\":\"Employers should provide toolbox safety talks to ensure that workers are aware of hazards associated with plugging and unplugging reefer units.\",\"page\":1,\"note\":\"Card centres on employer duties.\"},\n{\"doc\":\"D0877\",\"audience\":\"trained\",\"quote\":\"Part 637 Environmental Engineering National Engineering Handbook Chapter 2 Composting\",\"page\":1,\"note\":\"Engineering handbook.\"},\n{\"doc\":\"D0878\",\"audience\":\"clinician\",\"quote\":\"PERFORMANCE NUTRITION AND THE MILITARY MEDICAL OFFICER\",\"page\":1},\n{\"doc\":\"D0879\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Audience not stated.\"},\n{\"doc\":\"D0880\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Audience not stated.\"}]\n"
+}

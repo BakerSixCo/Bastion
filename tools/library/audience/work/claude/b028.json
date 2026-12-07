@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "claude",
+  "model": "claude-sonnet-5-5-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 28,
+ "docs": [
+  "D0541",
+  "D0542",
+  "D0543",
+  "D0544",
+  "D0545",
+  "D0546",
+  "D0547",
+  "D0548",
+  "D0549",
+  "D0550",
+  "D0551",
+  "D0552",
+  "D0553",
+  "D0554",
+  "D0555",
+  "D0556",
+  "D0557",
+  "D0558",
+  "D0559",
+  "D0560"
+ ],
+ "attempts": 1,
+ "seconds": 26.8,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0541": {
+   "audience": "lay",
+   "quote": "Trapping BMPs provide additional technical and practical information to help trappers and managers identify and select",
+   "page": 4,
+   "note": "Trappers named first; managers also named"
+  },
+  "D0542": {
+   "audience": "trained",
+   "quote": "a problem familiar to collection managers",
+   "page": 1,
+   "note": ""
+  },
+  "D0543": {
+   "audience": "lay",
+   "quote": "FARMERS' BULLETIN NO. 2152",
+   "page": 2,
+   "note": ""
+  },
+  "D0544": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Extract does not state an audience"
+  },
+  "D0545": {
+   "audience": "trained",
+   "quote": "This manual assumes basic familiarity with reforestation terms and methodst",
+   "page": 14,
+   "note": "Peace Corps manual for Volunteers and field workers"
+  },
+  "D0546": {
+   "audience": "lay",
+   "quote": "Mountain goat hunters were required to pass an online course in 2023 and 2024",
+   "page": 5,
+   "note": "Hunting seasons and rules for hunters"
+  },
+  "D0547": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Extract does not state an audience"
+  },
+  "D0548": {
+   "audience": "official",
+   "quote": "the target audience includes national and subnational public health policy-makers, implementers and managers of maternal, newborn and child health programmes",
+   "page": 18,
+   "note": "Policy-makers and programme managers named first"
+  },
+  "D0549": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Extract does not state an audience"
+  },
+  "D0550": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Inspection form; intended users not named"
+  },
+  "D0551": {
+   "audience": "trained",
+   "quote": "The following check list is intended to help NIST authors review the conformity of their manuscripts",
+   "page": 7,
+   "note": "Written for NIST scientists and authors"
+  },
+  "D0552": {
+   "audience": "trained",
+   "quote": "This series of manuals on techniques and methods (TM) describes approved scientific and data-collection procedures and standard methods for planning and executing studies",
+   "page": 5,
+   "note": "Technical manual for hydrographers and scientists"
+  },
+  "D0553": {
+   "audience": "trained",
+   "quote": "was developed for use by personnel in many electrical and electronic-related Navy ratings",
+   "page": 6,
+   "note": ""
+  },
+  "D0554": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Maps and page headers only; no audience stated"
+  },
+  "D0555": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Rear covers only; no audience stated"
+  },
+  "D0556": {
+   "audience": "lay",
+   "quote": "World History works to present an honest and authentic view of history for students to explore.",
+   "page": 12,
+   "note": "General history textbook for students"
+  },
+  "D0557": {
+   "audience": "lay",
+   "quote": "QUICKTM CARD Protect Yourself Pest Control Pyrotechnics",
+   "page": 1,
+   "note": "Plain-language worker self-protection card"
+  },
+  "D0558": {
+   "audience": "lay",
+   "quote": "Farmers and ranchers need to consider how to manage each acre so that it improves production without degrading the natural resource foundation",
+   "page": 1,
+   "note": ""
+  },
+  "D0559": {
+   "audience": "trained",
+   "quote": "Appendix K: Curatorial Care of Textile Objects",
+   "page": 1,
+   "note": "Museum handbook for museum staff"
+  },
+  "D0560": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Extract does not state an audience"
+  }
+ },
+ "raw_response": "[\n{\"doc\":\"D0541\",\"audience\":\"lay\",\"quote\":\"Trapping BMPs provide additional technical and practical information to help trappers and managers identify and select\",\"page\":4,\"note\":\"Trappers named first; managers also named\"},\n{\"doc\":\"D0542\",\"audience\":\"trained\",\"quote\":\"a problem familiar to collection managers\",\"page\":1},\n{\"doc\":\"D0543\",\"audience\":\"lay\",\"quote\":\"FARMERS' BULLETIN NO. 2152\",\"page\":2},\n{\"doc\":\"D0544\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Extract does not state an audience\"},\n{\"doc\":\"D0545\",\"audience\":\"trained\",\"quote\":\"This manual assumes basic familiarity with reforestation terms and methodst\",\"page\":14,\"note\":\"Peace Corps manual for Volunteers and field workers\"},\n{\"doc\":\"D0546\",\"audience\":\"lay\",\"quote\":\"Mountain goat hunters were required to pass an online course in 2023 and 2024\",\"page\":5,\"note\":\"Hunting seasons and rules for hunters\"},\n{\"doc\":\"D0547\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Extract does not state an audience\"},\n{\"doc\":\"D0548\",\"audience\":\"official\",\"quote\":\"the target audience includes national and subnational public health policy-makers, implementers and managers of maternal, newborn and child health programmes\",\"page\":18,\"note\":\"Policy-makers and programme managers named first\"},\n{\"doc\":\"D0549\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Extract does not state an audience\"},\n{\"doc\":\"D0550\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Inspection form; intended users not named\"},\n{\"doc\":\"D0551\",\"audience\":\"trained\",\"quote\":\"The following check list is intended to help NIST authors review the conformity of their manuscripts\",\"page\":7,\"note\":\"Written for NIST scientists and authors\"},\n{\"doc\":\"D0552\",\"audience\":\"trained\",\"quote\":\"This series of manuals on techniques and methods (TM) describes approved scientific and data-collection procedures and standard methods for planning and executing studies\",\"page\":5,\"note\":\"Technical manual for hydrographers and scientists\"},\n{\"doc\":\"D0553\",\"audience\":\"trained\",\"quote\":\"was developed for use by personnel in many electrical and electronic-related Navy ratings\",\"page\":6},\n{\"doc\":\"D0554\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Maps and page headers only; no audience stated\"},\n{\"doc\":\"D0555\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Rear covers only; no audience stated\"},\n{\"doc\":\"D0556\",\"audience\":\"lay\",\"quote\":\"World History works to present an honest and authentic view of history for students to explore.\",\"page\":12,\"note\":\"General history textbook for students\"},\n{\"doc\":\"D0557\",\"audience\":\"lay\",\"quote\":\"QUICKTM CARD Protect Yourself Pest Control Pyrotechnics\",\"page\":1,\"note\":\"Plain-language worker self-protection card\"},\n{\"doc\":\"D0558\",\"audience\":\"lay\",\"quote\":\"Farmers and ranchers need to consider how to manage each acre so that it improves production without degrading the natural resource foundation\",\"page\":1},\n{\"doc\":\"D0559\",\"audience\":\"trained\",\"quote\":\"Appendix K: Curatorial Care of Textile Objects\",\"page\":1,\"note\":\"Museum handbook for museum staff\"},\n{\"doc\":\"D0560\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Extract does not state an audience\"}\n]\n"
+}

@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "claude",
+  "model": "claude-sonnet-5-5-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 6,
+ "docs": [
+  "D0101",
+  "D0102",
+  "D0103",
+  "D0104",
+  "D0105",
+  "D0106",
+  "D0107",
+  "D0108",
+  "D0109",
+  "D0110",
+  "D0111",
+  "D0112",
+  "D0113",
+  "D0114",
+  "D0115",
+  "D0116",
+  "D0117",
+  "D0118",
+  "D0119",
+  "D0120"
+ ],
+ "attempts": 1,
+ "seconds": 27.2,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0101": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Appendix text on photochemical units; no audience stated."
+  },
+  "D0102": {
+   "audience": "official",
+   "quote": "is hereby approved for use by the Departments of Defense and Commerce.",
+   "page": 9,
+   "note": "Federal standard approved for use by government departments."
+  },
+  "D0103": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Case-study tech note; reader not named in the extract."
+  },
+  "D0104": {
+   "audience": "trained",
+   "quote": "The principal audience for ATP 6-02.53 is leaders, staffs, supervisors, planners, and radio operators responsible for operating tactical radios or employing tactical radio networks at echelons corps and below.",
+   "page": 7,
+   "note": ""
+  },
+  "D0105": {
+   "audience": "trained",
+   "quote": "this textbook can be modified as needed for use by the instructor depending on the needs of the students in the course.",
+   "page": 14,
+   "note": "High school textbook for instructors and students; judgement call."
+  },
+  "D0106": {
+   "audience": "lay",
+   "quote": "For reasons of personal preference, consumers may choose to cook food to higher temperatures.",
+   "page": 1,
+   "note": ""
+  },
+  "D0107": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Only a title page; no audience stated."
+  },
+  "D0108": {
+   "audience": "official",
+   "quote": "It is the employer’s responsibility to ensure the safety of workers.",
+   "page": 1,
+   "note": "Card addressed mainly to employers' duties under OSHA standards."
+  },
+  "D0109": {
+   "audience": "trained",
+   "quote": "DEATH INVESTIGATION: A Guide for the Scene Investigator",
+   "page": 1,
+   "note": "Title names the reader: scene investigators (non-clinician role)."
+  },
+  "D0110": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Data documentation; audience not stated."
+  },
+  "D0111": {
+   "audience": "trained",
+   "quote": "The principal audience for ATP 3-90.96/MCTP 12-10E includes all Army/Marine Corps commanders, leaders, staff, and Soldiers/Marines.",
+   "page": 13,
+   "note": ""
+  },
+  "D0112": {
+   "audience": "trained",
+   "quote": "This Familiarization Guide is designed to provide prospective examinees with information about the Defense Language Proficiency Test 5 Computer Adaptive (DLPT5-CA) in multiple-choice format.",
+   "page": 4,
+   "note": "Written for military test takers."
+  },
+  "D0113": {
+   "audience": "trained",
+   "quote": "The manual is a ready reference for anyone engaged in field-oriented engineering geology or geotechnical engineering.",
+   "page": 19,
+   "note": ""
+  },
+  "D0114": {
+   "audience": "lay",
+   "quote": "are intended for individuals such as family members and friends, scouting troops, emergency response groups, and hobbyists to communicate with each other over short distances",
+   "page": 1,
+   "note": ""
+  },
+  "D0115": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Random number tables appendix; no audience stated."
+  },
+  "D0116": {
+   "audience": "trained",
+   "quote": "As Peace Corps Volunteers, you will need to be functional in French for most of your professional and social interactions in Cameroon.",
+   "page": 1,
+   "note": ""
+  },
+  "D0117": {
+   "audience": "trained",
+   "quote": "This six-volume series of Sight Reduction Tables for Marine Navigation is designed to facilitate the practice of celestial navigation at sea",
+   "page": 6,
+   "note": "Written for navigators."
+  },
+  "D0118": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "General reference book; intended readers not specified."
+  },
+  "D0119": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Reader not explicitly named in the extract."
+  },
+  "D0120": {
+   "audience": "lay",
+   "quote": "Seeds for North Florida Farmers and Gardeners",
+   "page": 1,
+   "note": ""
+  }
+ },
+ "raw_response": "[{\"doc\":\"D0101\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Appendix text on photochemical units; no audience stated.\"},{\"doc\":\"D0102\",\"audience\":\"official\",\"quote\":\"is hereby approved for use by the Departments of Defense and Commerce.\",\"page\":9,\"note\":\"Federal standard approved for use by government departments.\"},{\"doc\":\"D0103\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Case-study tech note; reader not named in the extract.\"},{\"doc\":\"D0104\",\"audience\":\"trained\",\"quote\":\"The principal audience for ATP 6-02.53 is leaders, staffs, supervisors, planners, and radio operators responsible for operating tactical radios or employing tactical radio networks at echelons corps and below.\",\"page\":7},{\"doc\":\"D0105\",\"audience\":\"trained\",\"quote\":\"this textbook can be modified as needed for use by the instructor depending on the needs of the students in the course.\",\"page\":14,\"note\":\"High school textbook for instructors and students; judgement call.\"},{\"doc\":\"D0106\",\"audience\":\"lay\",\"quote\":\"For reasons of personal preference, consumers may choose to cook food to higher temperatures.\",\"page\":1},{\"doc\":\"D0107\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Only a title page; no audience stated.\"},{\"doc\":\"D0108\",\"audience\":\"official\",\"quote\":\"It is the employer’s responsibility to ensure the safety of workers.\",\"page\":1,\"note\":\"Card addressed mainly to employers' duties under OSHA standards.\"},{\"doc\":\"D0109\",\"audience\":\"trained\",\"quote\":\"DEATH INVESTIGATION: A Guide for the Scene Investigator\",\"page\":1,\"note\":\"Title names the reader: scene investigators (non-clinician role).\"},{\"doc\":\"D0110\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Data documentation; audience not stated.\"},{\"doc\":\"D0111\",\"audience\":\"trained\",\"quote\":\"The principal audience for ATP 3-90.96/MCTP 12-10E includes all Army/Marine Corps commanders, leaders, staff, and Soldiers/Marines.\",\"page\":13},{\"doc\":\"D0112\",\"audience\":\"trained\",\"quote\":\"This Familiarization Guide is designed to provide prospective examinees with information about the Defense Language Proficiency Test 5 Computer Adaptive (DLPT5-CA) in multiple-choice format.\",\"page\":4,\"note\":\"Written for military test takers.\"},{\"doc\":\"D0113\",\"audience\":\"trained\",\"quote\":\"The manual is a ready reference for anyone engaged in field-oriented engineering geology or geotechnical engineering.\",\"page\":19},{\"doc\":\"D0114\",\"audience\":\"lay\",\"quote\":\"are intended for individuals such as family members and friends, scouting troops, emergency response groups, and hobbyists to communicate with each other over short distances\",\"page\":1},{\"doc\":\"D0115\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Random number tables appendix; no audience stated.\"},{\"doc\":\"D0116\",\"audience\":\"trained\",\"quote\":\"As Peace Corps Volunteers, you will need to be functional in French for most of your professional and social interactions in Cameroon.\",\"page\":1},{\"doc\":\"D0117\",\"audience\":\"trained\",\"quote\":\"This six-volume series of Sight Reduction Tables for Marine Navigation is designed to facilitate the practice of celestial navigation at sea\",\"page\":6,\"note\":\"Written for navigators.\"},{\"doc\":\"D0118\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"General reference book; intended readers not specified.\"},{\"doc\":\"D0119\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Reader not explicitly named in the extract.\"},{\"doc\":\"D0120\",\"audience\":\"lay\",\"quote\":\"Seeds for North Florida Farmers and Gardeners\",\"page\":1}]\n"
+}

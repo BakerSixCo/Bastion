@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "gemini",
+  "model": "gemini-4-neon-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 45,
+ "docs": [
+  "D0881",
+  "D0882",
+  "D0883",
+  "D0884",
+  "D0885",
+  "D0886",
+  "D0887",
+  "D0888",
+  "D0889",
+  "D0890",
+  "D0891",
+  "D0892",
+  "D0893",
+  "D0894",
+  "D0895",
+  "D0896",
+  "D0897",
+  "D0898",
+  "D0899",
+  "D0900"
+ ],
+ "attempts": 1,
+ "seconds": 200.7,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0881": {
+   "audience": "lay",
+   "quote": "QUICKTM CARD Protect Yourself Lead in Construction",
+   "page": 1,
+   "note": "Plain-language OSHA QuickCard advising workers how to protect themselves."
+  },
+  "D0882": {
+   "audience": "trained",
+   "quote": "How do I determine my park’s museum collections management needs? • Become familiar with the park’s museum collection.",
+   "page": 3,
+   "note": "Written for park and museum staff managing park museum collections."
+  },
+  "D0883": {
+   "audience": "lay",
+   "quote": "Best Management Practices (BMPs) are carefully researched educational guides designed to address animal welfare and increase trappers’ efficiency and selectivity.",
+   "page": 2,
+   "note": "Educational guide written for trappers."
+  },
+  "D0884": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Agroforestry note on noise buffers that does not state or make plain its intended audience."
+  },
+  "D0885": {
+   "audience": "official",
+   "quote": "Section 5.51. Wire- and Cordage-Measuring Devices A. Application A.1. General. – This code applies to mechanisms and machines",
+   "page": 3,
+   "note": "Official NIST Handbook 44 specification code for weighing and measuring devices."
+  },
+  "D0886": {
+   "audience": "lay",
+   "quote": "Check the package for the ‘best if used by’ date and use this handout to learn how to safely handle dry goods.",
+   "page": 1,
+   "note": "Plain-language consumer handout on handling and storing dry goods at home."
+  },
+  "D0887": {
+   "audience": "lay",
+   "quote": "Those today who choose to learn and master traditional skills help to preserve this heritage for future generations.",
+   "page": 1,
+   "note": "Addresses anyone choosing to learn traditional ax and hand-tool skills, including society as a whole."
+  },
+  "D0888": {
+   "audience": "trained",
+   "quote": "not expected to have the expertise of a coating formulator or a coating engineer, but should be reasonably familiar with the materials being applied.",
+   "page": 19,
+   "note": "Technical maintenance and inspection guide for Reclamation coating and engineering staff."
+  },
+  "D0889": {
+   "audience": "lay",
+   "quote": "Complete Guide to Home Canning Guide 1 Principles of Home Canning",
+   "page": 1,
+   "note": "Guide written for home canners."
+  },
+  "D0890": {
+   "audience": "official",
+   "quote": "Tolerances are primarily accuracy criteria for use by the regulatory official.",
+   "page": 4,
+   "note": "Enforcement guidance for weights and measures regulatory officials."
+  },
+  "D0891": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Newsletter on community agroforestry applications that does not state or make plain its intended readership."
+  },
+  "D0892": {
+   "audience": "trained",
+   "quote": "The Navy Electricity and Electronics Training Series (NEETS) was developed for use by personnel in many electrical and electronic-related Navy ratings.",
+   "page": 6,
+   "note": "Navy technical self-study course for electrical and electronics personnel."
+  },
+  "D0893": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Bare Library of Congress classification outline with no statement of intended audience."
+  },
+  "D0894": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Bare Library of Congress classification outline with no statement of intended audience."
+  },
+  "D0895": {
+   "audience": "lay",
+   "quote": "In many cases, you may need to evacuate your home. Are you prepared to care for your pets during an evacuation?",
+   "page": 1,
+   "note": "Disaster preparedness guide for households and pet owners."
+  },
+  "D0896": {
+   "audience": "trained",
+   "quote": "This manual applies to every soldier in the Army regardless of service branch, MOS, or rank.",
+   "page": 6,
+   "note": "Army field manual for soldiers."
+  },
+  "D0897": {
+   "audience": "official",
+   "quote": "Here is information to help small-scale soap producers understand the laws and regulations they need to know about.",
+   "page": 1,
+   "note": "FDA regulatory compliance guidance for producers bound by FD&C Act and CPSC rules."
+  },
+  "D0898": {
+   "audience": "lay",
+   "quote": "Water quality is the end result of the individual actions of all the “neighbors” in a watershed. Rural landowners and community residents need to",
+   "page": 1,
+   "note": "Outreach brochure for rural landowners and community residents."
+  },
+  "D0899": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Overview sheet on agroforestry and green infrastructure that does not state or make plain its intended audience."
+  },
+  "D0900": {
+   "audience": "lay",
+   "quote": "Forest farming ramps and managing ramp populations can generate income for landowners with small woodlots.",
+   "page": 6,
+   "note": "Practical forest farming note for landowners with woodlots."
+  }
+ },
+ "raw_response": "```json\n[\n  {\n    \"doc\": \"D0881\",\n    \"audience\": \"lay\",\n    \"quote\": \"QUICKTM CARD Protect Yourself Lead in Construction\",\n    \"page\": 1,\n    \"note\": \"Plain-language OSHA QuickCard advising workers how to protect themselves.\"\n  },\n  {\n    \"doc\": \"D0882\",\n    \"audience\": \"trained\",\n    \"quote\": \"How do I determine my park’s museum collections management needs? • Become familiar with the park’s museum collection.\",\n    \"page\": 3,\n    \"note\": \"Written for park and museum staff managing park museum collections.\"\n  },\n  {\n    \"doc\": \"D0883\",\n    \"audience\": \"lay\",\n    \"quote\": \"Best Management Practices (BMPs) are carefully researched educational guides designed to address animal welfare and increase trappers’ efficiency and selectivity.\",\n    \"page\": 2,\n    \"note\": \"Educational guide written for trappers.\"\n  },\n  {\n    \"doc\": \"D0884\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Agroforestry note on noise buffers that does not state or make plain its intended audience.\"\n  },\n  {\n    \"doc\": \"D0885\",\n    \"audience\": \"official\",\n    \"quote\": \"Section 5.51. Wire- and Cordage-Measuring Devices A. Application A.1. General. – This code applies to mechanisms and machines\",\n    \"page\": 3,\n    \"note\": \"Official NIST Handbook 44 specification code for weighing and measuring devices.\"\n  },\n  {\n    \"doc\": \"D0886\",\n    \"audience\": \"lay\",\n    \"quote\": \"Check the package for the ‘best if used by’ date and use this handout to learn how to safely handle dry goods.\",\n    \"page\": 1,\n    \"note\": \"Plain-language consumer handout on handling and storing dry goods at home.\"\n  },\n  {\n    \"doc\": \"D0887\",\n    \"audience\": \"lay\",\n    \"quote\": \"Those today who choose to learn and master traditional skills help to preserve this heritage for future generations.\",\n    \"page\": 1,\n    \"note\": \"Addresses anyone choosing to learn traditional ax and hand-tool skills, including society as a whole.\"\n  },\n  {\n    \"doc\": \"D0888\",\n    \"audience\": \"trained\",\n    \"quote\": \"not expected to have the expertise of a coating formulator or a coating engineer, but should be reasonably familiar with the materials being applied.\",\n    \"page\": 19,\n    \"note\": \"Technical maintenance and inspection guide for Reclamation coating and engineering staff.\"\n  },\n  {\n    \"doc\": \"D0889\",\n    \"audience\": \"lay\",\n    \"quote\": \"Complete Guide to Home Canning Guide 1 Principles of Home Canning\",\n    \"page\": 1,\n    \"note\": \"Guide written for home canners.\"\n  },\n  {\n    \"doc\": \"D0890\",\n    \"audience\": \"official\",\n    \"quote\": \"Tolerances are primarily accuracy criteria for use by the regulatory official.\",\n    \"page\": 4,\n    \"note\": \"Enforcement guidance for weights and measures regulatory officials.\"\n  },\n  {\n    \"doc\": \"D0891\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Newsletter on community agroforestry applications that does not state or make plain its intended readership.\"\n  },\n  {\n    \"doc\": \"D0892\",\n    \"audience\": \"trained\",\n    \"quote\": \"The Navy Electricity and Electronics Training Series (NEETS) was developed for use by personnel in many electrical and electronic-related Navy ratings.\",\n    \"page\": 6,\n    \"note\": \"Navy technical self-study course for electrical and electronics personnel.\"\n  },\n  {\n    \"doc\": \"D0893\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Bare Library of Congress classification outline with no statement of intended audience.\"\n  },\n  {\n    \"doc\": \"D0894\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Bare Library of Congress classification outline with no statement of intended audience.\"\n  },\n  {\n    \"doc\": \"D0895\",\n    \"audience\": \"lay\",\n    \"quote\": \"In many cases, you may need to evacuate your home. Are you prepared to care for your pets during an evacuation?\",\n    \"page\": 1,\n    \"note\": \"Disaster preparedness guide for households and pet owners.\"\n  },\n  {\n    \"doc\": \"D0896\",\n    \"audience\": \"trained\",\n    \"quote\": \"This manual applies to every soldier in the Army regardless of service branch, MOS, or rank.\",\n    \"page\": 6,\n    \"note\": \"Army field manual for soldiers.\"\n  },\n  {\n    \"doc\": \"D0897\",\n    \"audience\": \"official\",\n    \"quote\": \"Here is information to help small-scale soap producers understand the laws and regulations they need to know about.\",\n    \"page\": 1,\n    \"note\": \"FDA regulatory compliance guidance for producers bound by FD&C Act and CPSC rules.\"\n  },\n  {\n    \"doc\": \"D0898\",\n    \"audience\": \"lay\",\n    \"quote\": \"Water quality is the end result of the individual actions of all the “neighbors” in a watershed. Rural landowners and community residents need to\",\n    \"page\": 1,\n    \"note\": \"Outreach brochure for rural landowners and community residents.\"\n  },\n  {\n    \"doc\": \"D0899\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Overview sheet on agroforestry and green infrastructure that does not state or make plain its intended audience.\"\n  },\n  {\n    \"doc\": \"D0900\",\n    \"audience\": \"lay\",\n    \"quote\": \"Forest farming ramps and managing ramp populations can generate income for landowners with small woodlots.\",\n    \"page\": 6,\n    \"note\": \"Practical forest farming note for landowners with woodlots.\"\n  }\n]\n```\n"
+}

@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "claude",
+  "model": "claude-sonnet-5-5-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 45,
+ "docs": [
+  "D0881",
+  "D0882",
+  "D0883",
+  "D0884",
+  "D0885",
+  "D0886",
+  "D0887",
+  "D0888",
+  "D0889",
+  "D0890",
+  "D0891",
+  "D0892",
+  "D0893",
+  "D0894",
+  "D0895",
+  "D0896",
+  "D0897",
+  "D0898",
+  "D0899",
+  "D0900"
+ ],
+ "attempts": 1,
+ "seconds": 22.1,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0881": {
+   "audience": "lay",
+   "quote": "QUICKTM CARD Protect Yourself Lead in Construction",
+   "page": 1,
+   "note": ""
+  },
+  "D0882": {
+   "audience": "trained",
+   "quote": "How do I determine my park’s museum collections management needs?",
+   "page": 3,
+   "note": "written for park museum staff"
+  },
+  "D0883": {
+   "audience": "lay",
+   "quote": "Best Management Practices (BMPs) are carefully researched educational guides designed to address animal welfare and increase trappers’ efficiency and selectivity.",
+   "page": 2,
+   "note": "trappers, treated like hunters and anglers"
+  },
+  "D0884": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "audience not stated"
+  },
+  "D0885": {
+   "audience": "official",
+   "quote": "wire- or cordage-measuring device shall be so constructed that the measuring elements are readily visible and accessible",
+   "page": 4,
+   "note": "regulatory specifications"
+  },
+  "D0886": {
+   "audience": "lay",
+   "quote": "Check the package for the ‘best if used by’ date and use this handout to learn how to safely handle dry goods.",
+   "page": 1,
+   "note": ""
+  },
+  "D0887": {
+   "audience": "trained",
+   "quote": "As you learn to properly use an ax, a crosscut saw, or any other traditional tool, you learn",
+   "page": 1,
+   "note": "Forest Service tool-skills manual"
+  },
+  "D0888": {
+   "audience": "trained",
+   "quote": "This guide is intended to provide the most basic background on generic material types, surface preparation, application, and inspection methods.",
+   "page": 19,
+   "note": "coating applicators and inspectors"
+  },
+  "D0889": {
+   "audience": "lay",
+   "quote": "Complete Guide to Home Canning Guide 1 Principles of Home Canning",
+   "page": 1,
+   "note": ""
+  },
+  "D0890": {
+   "audience": "official",
+   "quote": "Tolerances are primarily accuracy criteria for use by the regulatory official.",
+   "page": 4,
+   "note": ""
+  },
+  "D0891": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "newsletter; audience not stated"
+  },
+  "D0892": {
+   "audience": "trained",
+   "quote": "The Navy Electricity and Electronics Training Series (NEETS) was developed for use by personnel in many electrical and electronic-related Navy ratings.",
+   "page": 6,
+   "note": ""
+  },
+  "D0893": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "classification outline; audience not stated"
+  },
+  "D0894": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "classification outline; audience not stated"
+  },
+  "D0895": {
+   "audience": "lay",
+   "quote": "Are you prepared to care for your pets during an evacuation?",
+   "page": 1,
+   "note": ""
+  },
+  "D0896": {
+   "audience": "trained",
+   "quote": "This manual applies to every soldier in the Army regardless of service branch, MOS, or rank.",
+   "page": 6,
+   "note": ""
+  },
+  "D0897": {
+   "audience": "lay",
+   "quote": "Here is information to help small-scale soap producers understand the laws and regulations they need to know about.",
+   "page": 1,
+   "note": "small businesses"
+  },
+  "D0898": {
+   "audience": "lay",
+   "quote": "Rural landowners and community residents need to",
+   "page": 1,
+   "note": ""
+  },
+  "D0899": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "audience not stated"
+  },
+  "D0900": {
+   "audience": "lay",
+   "quote": "Forest farming ramps and managing ramp populations can generate income for landowners with small woodlots.",
+   "page": 6,
+   "note": ""
+  }
+ },
+ "raw_response": "[{\"doc\":\"D0881\",\"audience\":\"lay\",\"quote\":\"QUICKTM CARD Protect Yourself Lead in Construction\",\"page\":1},\n{\"doc\":\"D0882\",\"audience\":\"trained\",\"quote\":\"How do I determine my park’s museum collections management needs?\",\"page\":3,\"note\":\"written for park museum staff\"},\n{\"doc\":\"D0883\",\"audience\":\"lay\",\"quote\":\"Best Management Practices (BMPs) are carefully researched educational guides designed to address animal welfare and increase trappers’ efficiency and selectivity.\",\"page\":2,\"note\":\"trappers, treated like hunters and anglers\"},\n{\"doc\":\"D0884\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"audience not stated\"},\n{\"doc\":\"D0885\",\"audience\":\"official\",\"quote\":\"wire- or cordage-measuring device shall be so constructed that the measuring elements are readily visible and accessible\",\"page\":4,\"note\":\"regulatory specifications\"},\n{\"doc\":\"D0886\",\"audience\":\"lay\",\"quote\":\"Check the package for the ‘best if used by’ date and use this handout to learn how to safely handle dry goods.\",\"page\":1},\n{\"doc\":\"D0887\",\"audience\":\"trained\",\"quote\":\"As you learn to properly use an ax, a crosscut saw, or any other traditional tool, you learn\",\"page\":1,\"note\":\"Forest Service tool-skills manual\"},\n{\"doc\":\"D0888\",\"audience\":\"trained\",\"quote\":\"This guide is intended to provide the most basic background on generic material types, surface preparation, application, and inspection methods.\",\"page\":19,\"note\":\"coating applicators and inspectors\"},\n{\"doc\":\"D0889\",\"audience\":\"lay\",\"quote\":\"Complete Guide to Home Canning Guide 1 Principles of Home Canning\",\"page\":1},\n{\"doc\":\"D0890\",\"audience\":\"official\",\"quote\":\"Tolerances are primarily accuracy criteria for use by the regulatory official.\",\"page\":4},\n{\"doc\":\"D0891\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"newsletter; audience not stated\"},\n{\"doc\":\"D0892\",\"audience\":\"trained\",\"quote\":\"The Navy Electricity and Electronics Training Series (NEETS) was developed for use by personnel in many electrical and electronic-related Navy ratings.\",\"page\":6},\n{\"doc\":\"D0893\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"classification outline; audience not stated\"},\n{\"doc\":\"D0894\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"classification outline; audience not stated\"},\n{\"doc\":\"D0895\",\"audience\":\"lay\",\"quote\":\"Are you prepared to care for your pets during an evacuation?\",\"page\":1},\n{\"doc\":\"D0896\",\"audience\":\"trained\",\"quote\":\"This manual applies to every soldier in the Army regardless of service branch, MOS, or rank.\",\"page\":6},\n{\"doc\":\"D0897\",\"audience\":\"lay\",\"quote\":\"Here is information to help small-scale soap producers understand the laws and regulations they need to know about.\",\"page\":1,\"note\":\"small businesses\"},\n{\"doc\":\"D0898\",\"audience\":\"lay\",\"quote\":\"Rural landowners and community residents need to\",\"page\":1},\n{\"doc\":\"D0899\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"audience not stated\"},\n{\"doc\":\"D0900\",\"audience\":\"lay\",\"quote\":\"Forest farming ramps and managing ramp populations can generate income for landowners with small woodlots.\",\"page\":6}]\n"
+}

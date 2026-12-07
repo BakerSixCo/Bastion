@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "claude",
+  "model": "claude-sonnet-5-5-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 26,
+ "docs": [
+  "D0501",
+  "D0502",
+  "D0503",
+  "D0504",
+  "D0505",
+  "D0506",
+  "D0507",
+  "D0508",
+  "D0509",
+  "D0510",
+  "D0511",
+  "D0512",
+  "D0513",
+  "D0514",
+  "D0515",
+  "D0516",
+  "D0517",
+  "D0518",
+  "D0519",
+  "D0520"
+ ],
+ "attempts": 1,
+ "seconds": 26.5,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0501": {
+   "audience": "clinician",
+   "quote": "The goal of this chapter is to educate prospective PAs, PA students, and current PAs about these organizations",
+   "page": 1,
+   "note": ""
+  },
+  "D0502": {
+   "audience": "lay",
+   "quote": "Sit back for a moment and take an armchair tour of your land. Let your mind wander over the fields, woods, creeks, and ditches around your farm",
+   "page": 3,
+   "note": ""
+  },
+  "D0503": {
+   "audience": "trained",
+   "quote": "This manual is written as a guide for those Volunteers getting started with rabbit production projects.",
+   "page": 7,
+   "note": ""
+  },
+  "D0504": {
+   "audience": "trained",
+   "quote": "How do I train my staff to handle, house, store, and manage nitrate and cellulose ester film?",
+   "page": 2,
+   "note": ""
+  },
+  "D0505": {
+   "audience": "lay",
+   "quote": "Reduce smoke inside and outside your home using the steps.",
+   "page": 1,
+   "note": ""
+  },
+  "D0506": {
+   "audience": "trained",
+   "quote": "Intermediate Incident Command System for Expanding Incidents, ICS 300",
+   "page": 2,
+   "note": "ICS course material for responders; audience implied by course"
+  },
+  "D0507": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Audience not stated in the extract"
+  },
+  "D0508": {
+   "audience": "trained",
+   "quote": "NAC has delivered more than 1.3 million requested publications into the hands of natural resource professionals",
+   "page": 2,
+   "note": ""
+  },
+  "D0509": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Audience not stated in the extract"
+  },
+  "D0510": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Newsletter mixes landowners and professionals; no stated audience"
+  },
+  "D0511": {
+   "audience": "trained",
+   "quote": "The purpose of Training Circular (TC) 3-21.60 is to standardize visual signals and to serve as a training reference.",
+   "page": 9,
+   "note": ""
+  },
+  "D0512": {
+   "audience": "lay",
+   "quote": "This guidance has been written for people who run and work in small engineering workshops",
+   "page": 5,
+   "note": ""
+  },
+  "D0513": {
+   "audience": "clinician",
+   "quote": "Remember: Treat the patient, not the poison.",
+   "page": 1,
+   "note": ""
+  },
+  "D0514": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Audience not stated in the extract"
+  },
+  "D0515": {
+   "audience": "official",
+   "quote": "All trappers purchasing a trapping license must report their trapping activity, regardless of trapping success or whether they trapped or not.",
+   "page": 1,
+   "note": "Regulation text binding licensed trappers"
+  },
+  "D0516": {
+   "audience": "lay",
+   "quote": "Install smoke alarms in every bedroom, outside each separate sleeping area, and on every level of the home, including the basement.",
+   "page": 1,
+   "note": ""
+  },
+  "D0517": {
+   "audience": "lay",
+   "quote": "Working Trees provide wildlife habitat and contribute to the social and economic well-being of landowners and community residents.",
+   "page": 1,
+   "note": ""
+  },
+  "D0518": {
+   "audience": "clinician",
+   "quote": "Prior to any interaction with a patient, health and care workers should assess the likelihood of potential exposure",
+   "page": 1,
+   "note": ""
+  },
+  "D0519": {
+   "audience": "lay",
+   "quote": "Private landowners will benefit from a portfolio of voluntary assistance, including cost-share, land rental, incentive payments, and technical assistance.",
+   "page": 1,
+   "note": ""
+  },
+  "D0520": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Extract does not state who the tables are for"
+  }
+ },
+ "raw_response": "```json\n[\n{\"doc\":\"D0501\",\"audience\":\"clinician\",\"quote\":\"The goal of this chapter is to educate prospective PAs, PA students, and current PAs about these organizations\",\"page\":1},\n{\"doc\":\"D0502\",\"audience\":\"lay\",\"quote\":\"Sit back for a moment and take an armchair tour of your land. Let your mind wander over the fields, woods, creeks, and ditches around your farm\",\"page\":3},\n{\"doc\":\"D0503\",\"audience\":\"trained\",\"quote\":\"This manual is written as a guide for those Volunteers getting started with rabbit production projects.\",\"page\":7},\n{\"doc\":\"D0504\",\"audience\":\"trained\",\"quote\":\"How do I train my staff to handle, house, store, and manage nitrate and cellulose ester film?\",\"page\":2},\n{\"doc\":\"D0505\",\"audience\":\"lay\",\"quote\":\"Reduce smoke inside and outside your home using the steps.\",\"page\":1},\n{\"doc\":\"D0506\",\"audience\":\"trained\",\"quote\":\"Intermediate Incident Command System for Expanding Incidents, ICS 300\",\"page\":2,\"note\":\"ICS course material for responders; audience implied by course\"},\n{\"doc\":\"D0507\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Audience not stated in the extract\"},\n{\"doc\":\"D0508\",\"audience\":\"trained\",\"quote\":\"NAC has delivered more than 1.3 million requested publications into the hands of natural resource professionals\",\"page\":2},\n{\"doc\":\"D0509\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Audience not stated in the extract\"},\n{\"doc\":\"D0510\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Newsletter mixes landowners and professionals; no stated audience\"},\n{\"doc\":\"D0511\",\"audience\":\"trained\",\"quote\":\"The purpose of Training Circular (TC) 3-21.60 is to standardize visual signals and to serve as a training reference.\",\"page\":9},\n{\"doc\":\"D0512\",\"audience\":\"lay\",\"quote\":\"This guidance has been written for people who run and work in small engineering workshops\",\"page\":5},\n{\"doc\":\"D0513\",\"audience\":\"clinician\",\"quote\":\"Remember: Treat the patient, not the poison.\",\"page\":1},\n{\"doc\":\"D0514\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Audience not stated in the extract\"},\n{\"doc\":\"D0515\",\"audience\":\"official\",\"quote\":\"All trappers purchasing a trapping license must report their trapping activity, regardless of trapping success or whether they trapped or not.\",\"page\":1,\"note\":\"Regulation text binding licensed trappers\"},\n{\"doc\":\"D0516\",\"audience\":\"lay\",\"quote\":\"Install smoke alarms in every bedroom, outside each separate sleeping area, and on every level of the home, including the basement.\",\"page\":1},\n{\"doc\":\"D0517\",\"audience\":\"lay\",\"quote\":\"Working Trees provide wildlife habitat and contribute to the social and economic well-being of landowners and community residents.\",\"page\":1},\n{\"doc\":\"D0518\",\"audience\":\"clinician\",\"quote\":\"Prior to any interaction with a patient, health and care workers should assess the likelihood of potential exposure\",\"page\":1},\n{\"doc\":\"D0519\",\"audience\":\"lay\",\"quote\":\"Private landowners will benefit from a portfolio of voluntary assistance, including cost-share, land rental, incentive payments, and technical assistance.\",\"page\":1},\n{\"doc\":\"D0520\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Extract does not state who the tables are for\"}\n]\n```\n"
+}

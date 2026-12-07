@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "claude",
+  "model": "claude-sonnet-5-5-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 16,
+ "docs": [
+  "D0301",
+  "D0302",
+  "D0303",
+  "D0304",
+  "D0305",
+  "D0306",
+  "D0307",
+  "D0308",
+  "D0309",
+  "D0310",
+  "D0311",
+  "D0312",
+  "D0313",
+  "D0314",
+  "D0315",
+  "D0316",
+  "D0317",
+  "D0318",
+  "D0319",
+  "D0320"
+ ],
+ "attempts": 1,
+ "seconds": 31.1,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0301": {
+   "audience": "clinician",
+   "quote": "All Army physician assistants (PAs) must be involved in continually improving the organizations in which they serve.",
+   "page": 1,
+   "note": ""
+  },
+  "D0302": {
+   "audience": "lay",
+   "quote": "The purpose of this handbook is to provide a mechanically proficient lay person with sufficient information to evaluate microhydropower site potential",
+   "page": 21,
+   "note": ""
+  },
+  "D0303": {
+   "audience": "lay",
+   "quote": "Hunters should review Idaho’s hunting seasons and rules to ensure they act",
+   "page": 3,
+   "note": ""
+  },
+  "D0304": {
+   "audience": "trained",
+   "quote": "Land Navigation is pre-course work for several courses in the National Wildfire Coordinating Group (NWCG) wildland fire curriculum.",
+   "page": 5,
+   "note": ""
+  },
+  "D0305": {
+   "audience": "lay",
+   "quote": "Agroforestry systems using Working Trees that produce pine straw can provide supplemental income to woodland owners during years when no trees are being harvested",
+   "page": 1,
+   "note": ""
+  },
+  "D0306": {
+   "audience": "lay",
+   "quote": "Odor management should encompass all aspects of the farm operation.",
+   "page": 2,
+   "note": "Audience implied: livestock producers/farm operators"
+  },
+  "D0307": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Reader not stated in the extract"
+  },
+  "D0308": {
+   "audience": "trained",
+   "quote": "This manual provides the doctrinal guidance for HUMINT collectors and commanders and staffs of the MI organizations responsible for planning and executing HUMINT operations.",
+   "page": 8,
+   "note": ""
+  },
+  "D0309": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Reader not stated in the extract"
+  },
+  "D0310": {
+   "audience": "lay",
+   "quote": "will enable woodland managers and owners to make in",
+   "page": 12,
+   "note": "Readers implied: woodland managers and owners"
+  },
+  "D0311": {
+   "audience": "lay",
+   "quote": "What motivates landowners, researchers, educators, planners, technology transfer specialists and others to engage in agroforestry?",
+   "page": 2,
+   "note": "Landowners named first"
+  },
+  "D0312": {
+   "audience": "trained",
+   "quote": "These guidelines were prepared by the NWS Office of Climate, Water and Weather Services for use by all NWS observing programs.",
+   "page": 2,
+   "note": ""
+  },
+  "D0313": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Audience not stated; clinical triage content but no reader named"
+  },
+  "D0314": {
+   "audience": "lay",
+   "quote": "Director Jim Fredericks' letter to Idaho migratory game bird hunters",
+   "page": 3,
+   "note": ""
+  },
+  "D0315": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Reader not stated in the extract"
+  },
+  "D0316": {
+   "audience": "lay",
+   "quote": "Assumptions: 1) landowner wants a three-row design with a",
+   "page": 2,
+   "note": "Landowners/livestock producers implied"
+  },
+  "D0317": {
+   "audience": "lay",
+   "quote": "Test your private well annually for total coliform bacteria, nitrates, total dissolved solids, and pH levels.",
+   "page": 1,
+   "note": ""
+  },
+  "D0318": {
+   "audience": "lay",
+   "quote": "Any radio that tunes these can listen; no licence is needed.",
+   "page": 1,
+   "note": "Public listing; general listeners implied"
+  },
+  "D0319": {
+   "audience": "lay",
+   "quote": "by changing the way you burn wood you can save money, reduce air pollution and protect your health?",
+   "page": 1,
+   "note": ""
+  },
+  "D0320": {
+   "audience": "official",
+   "quote": "This document has been prepared by the Committee in response to the need for an official up-to-date document containing the latest amendments to the rules.",
+   "page": 4,
+   "note": "Text of procedural rules"
+  }
+ },
+ "raw_response": "```json\n[\n{\"doc\":\"D0301\",\"audience\":\"clinician\",\"quote\":\"All Army physician assistants (PAs) must be involved in continually improving the organizations in which they serve.\",\"page\":1},\n{\"doc\":\"D0302\",\"audience\":\"lay\",\"quote\":\"The purpose of this handbook is to provide a mechanically proficient lay person with sufficient information to evaluate microhydropower site potential\",\"page\":21},\n{\"doc\":\"D0303\",\"audience\":\"lay\",\"quote\":\"Hunters should review Idaho’s hunting seasons and rules to ensure they act\",\"page\":3},\n{\"doc\":\"D0304\",\"audience\":\"trained\",\"quote\":\"Land Navigation is pre-course work for several courses in the National Wildfire Coordinating Group (NWCG) wildland fire curriculum.\",\"page\":5},\n{\"doc\":\"D0305\",\"audience\":\"lay\",\"quote\":\"Agroforestry systems using Working Trees that produce pine straw can provide supplemental income to woodland owners during years when no trees are being harvested\",\"page\":1},\n{\"doc\":\"D0306\",\"audience\":\"lay\",\"quote\":\"Odor management should encompass all aspects of the farm operation.\",\"page\":2,\"note\":\"Audience implied: livestock producers/farm operators\"},\n{\"doc\":\"D0307\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Reader not stated in the extract\"},\n{\"doc\":\"D0308\",\"audience\":\"trained\",\"quote\":\"This manual provides the doctrinal guidance for HUMINT collectors and commanders and staffs of the MI organizations responsible for planning and executing HUMINT operations.\",\"page\":8},\n{\"doc\":\"D0309\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Reader not stated in the extract\"},\n{\"doc\":\"D0310\",\"audience\":\"lay\",\"quote\":\"will enable woodland managers and owners to make in\",\"page\":12,\"note\":\"Readers implied: woodland managers and owners\"},\n{\"doc\":\"D0311\",\"audience\":\"lay\",\"quote\":\"What motivates landowners, researchers, educators, planners, technology transfer specialists and others to engage in agroforestry?\",\"page\":2,\"note\":\"Landowners named first\"},\n{\"doc\":\"D0312\",\"audience\":\"trained\",\"quote\":\"These guidelines were prepared by the NWS Office of Climate, Water and Weather Services for use by all NWS observing programs.\",\"page\":2},\n{\"doc\":\"D0313\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Audience not stated; clinical triage content but no reader named\"},\n{\"doc\":\"D0314\",\"audience\":\"lay\",\"quote\":\"Director Jim Fredericks' letter to Idaho migratory game bird hunters\",\"page\":3},\n{\"doc\":\"D0315\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Reader not stated in the extract\"},\n{\"doc\":\"D0316\",\"audience\":\"lay\",\"quote\":\"Assumptions: 1) landowner wants a three-row design with a\",\"page\":2,\"note\":\"Landowners/livestock producers implied\"},\n{\"doc\":\"D0317\",\"audience\":\"lay\",\"quote\":\"Test your private well annually for total coliform bacteria, nitrates, total dissolved solids, and pH levels.\",\"page\":1},\n{\"doc\":\"D0318\",\"audience\":\"lay\",\"quote\":\"Any radio that tunes these can listen; no licence is needed.\",\"page\":1,\"note\":\"Public listing; general listeners implied\"},\n{\"doc\":\"D0319\",\"audience\":\"lay\",\"quote\":\"by changing the way you burn wood you can save money, reduce air pollution and protect your health?\",\"page\":1},\n{\"doc\":\"D0320\",\"audience\":\"official\",\"quote\":\"This document has been prepared by the Committee in response to the need for an official up-to-date document containing the latest amendments to the rules.\",\"page\":4,\"note\":\"Text of procedural rules\"}\n]\n```\n"
+}

@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "claude",
+  "model": "claude-sonnet-5-5-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 7,
+ "docs": [
+  "D0121",
+  "D0122",
+  "D0123",
+  "D0124",
+  "D0125",
+  "D0126",
+  "D0127",
+  "D0128",
+  "D0129",
+  "D0130",
+  "D0131",
+  "D0132",
+  "D0133",
+  "D0134",
+  "D0135",
+  "D0136",
+  "D0137",
+  "D0138",
+  "D0139",
+  "D0140"
+ ],
+ "attempts": 1,
+ "seconds": 34.0,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0121": {
+   "audience": "lay",
+   "quote": "Hot work performed on hollow or enclosed structures on a vessel or shoreside can present hazards to workers",
+   "page": 1,
+   "note": "QuickCard telling workers in plain language about hazards and protection"
+  },
+  "D0122": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Information sheet on living snow fences; no reader is named in the extract"
+  },
+  "D0123": {
+   "audience": "lay",
+   "quote": "Llame al 911 de inmediato ante emergencias que pongan en peligro la vida",
+   "page": 1,
+   "note": "Public health information addressed to the general reader"
+  },
+  "D0124": {
+   "audience": "trained",
+   "quote": "PRESERVATION Tech Notes NATIONAL PARK SERVICE U.S. DEPARTMENT OF THE INTERIOR",
+   "page": 1,
+   "note": "Technical series for preservation and design professionals; audience not stated outright"
+  },
+  "D0125": {
+   "audience": "official",
+   "quote": "it is important for employers to ensure that exposed workers receive appropriate information about the hazards associated with lithium-ion batteries",
+   "page": 3,
+   "note": "Fact sheet focused on employer duties"
+  },
+  "D0126": {
+   "audience": "trained",
+   "quote": "These procedure boxes provide an easy reference for students.",
+   "page": 13,
+   "note": "Math textbook for students"
+  },
+  "D0127": {
+   "audience": "lay",
+   "quote": "WINTER WEATHER SAFETY FOR YOU AND YOUR FAMILY",
+   "page": 1,
+   "note": ""
+  },
+  "D0128": {
+   "audience": "trained",
+   "quote": "The changes are intended to ensure Bowditch remains the premier reference work for modern, practical marine navigation.",
+   "page": 8,
+   "note": "Navigation reference for mariners and navigators"
+  },
+  "D0129": {
+   "audience": "official",
+   "quote": "this guidance is intended to provide planners with an achievable starting point",
+   "page": 10,
+   "note": "Planning guidance for jurisdictions and SLTT governments"
+  },
+  "D0130": {
+   "audience": "lay",
+   "quote": "Best Management Practices (BMP) are carefully researched recommendations designed to address animal welfare and increase trappers’ efficiency and selectivity.",
+   "page": 2,
+   "note": "Written for trappers"
+  },
+  "D0131": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Newsletter reaching both professionals and landowners; no primary audience stated"
+  },
+  "D0132": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Primer offering a baseline of understanding; no specific audience named"
+  },
+  "D0133": {
+   "audience": "official",
+   "quote": "When applicable, the adjusting mechanism shall be readily accessible for purposes of affixing a security seal.",
+   "page": 7,
+   "note": "Specifications and tolerances enforced by weights and measures officials"
+  },
+  "D0134": {
+   "audience": "trained",
+   "quote": "This review is intended to aid the teacher, but not to prevent his asking other questions, or presenting different illustrations.",
+   "page": 14,
+   "note": "School arithmetic textbook for pupils and teachers"
+  },
+  "D0135": {
+   "audience": "trained",
+   "quote": "what is the role of one natural resource professional or landowner in this global debate?",
+   "page": 1,
+   "note": "Professionals named first"
+  },
+  "D0136": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "No audience statement in the extract"
+  },
+  "D0137": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Extract has only the title page, license and contents; no audience stated"
+  },
+  "D0138": {
+   "audience": "lay",
+   "quote": "All human beings are born free and equal in dignity and rights.",
+   "page": 2,
+   "note": "Addressed to all people"
+  },
+  "D0139": {
+   "audience": "trained",
+   "quote": "provides planning, design, construction, sustainment, restoration, and modernization criteria",
+   "page": 4,
+   "note": "Design criteria for engineers and facility design teams"
+  },
+  "D0140": {
+   "audience": "trained",
+   "quote": "FCC amateur radio Technician exam: questions with their correct answers",
+   "page": 1,
+   "note": "Exam question pool for amateur radio license candidates"
+  }
+ },
+ "raw_response": "[\n{\"doc\":\"D0121\",\"audience\":\"lay\",\"quote\":\"Hot work performed on hollow or enclosed structures on a vessel or shoreside can present hazards to workers\",\"page\":1,\"note\":\"QuickCard telling workers in plain language about hazards and protection\"},\n{\"doc\":\"D0122\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Information sheet on living snow fences; no reader is named in the extract\"},\n{\"doc\":\"D0123\",\"audience\":\"lay\",\"quote\":\"Llame al 911 de inmediato ante emergencias que pongan en peligro la vida\",\"page\":1,\"note\":\"Public health information addressed to the general reader\"},\n{\"doc\":\"D0124\",\"audience\":\"trained\",\"quote\":\"PRESERVATION Tech Notes NATIONAL PARK SERVICE U.S. DEPARTMENT OF THE INTERIOR\",\"page\":1,\"note\":\"Technical series for preservation and design professionals; audience not stated outright\"},\n{\"doc\":\"D0125\",\"audience\":\"official\",\"quote\":\"it is important for employers to ensure that exposed workers receive appropriate information about the hazards associated with lithium-ion batteries\",\"page\":3,\"note\":\"Fact sheet focused on employer duties\"},\n{\"doc\":\"D0126\",\"audience\":\"trained\",\"quote\":\"These procedure boxes provide an easy reference for students.\",\"page\":13,\"note\":\"Math textbook for students\"},\n{\"doc\":\"D0127\",\"audience\":\"lay\",\"quote\":\"WINTER WEATHER SAFETY FOR YOU AND YOUR FAMILY\",\"page\":1},\n{\"doc\":\"D0128\",\"audience\":\"trained\",\"quote\":\"The changes are intended to ensure Bowditch remains the premier reference work for modern, practical marine navigation.\",\"page\":8,\"note\":\"Navigation reference for mariners and navigators\"},\n{\"doc\":\"D0129\",\"audience\":\"official\",\"quote\":\"this guidance is intended to provide planners with an achievable starting point\",\"page\":10,\"note\":\"Planning guidance for jurisdictions and SLTT governments\"},\n{\"doc\":\"D0130\",\"audience\":\"lay\",\"quote\":\"Best Management Practices (BMP) are carefully researched recommendations designed to address animal welfare and increase trappers’ efficiency and selectivity.\",\"page\":2,\"note\":\"Written for trappers\"},\n{\"doc\":\"D0131\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Newsletter reaching both professionals and landowners; no primary audience stated\"},\n{\"doc\":\"D0132\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Primer offering a baseline of understanding; no specific audience named\"},\n{\"doc\":\"D0133\",\"audience\":\"official\",\"quote\":\"When applicable, the adjusting mechanism shall be readily accessible for purposes of affixing a security seal.\",\"page\":7,\"note\":\"Specifications and tolerances enforced by weights and measures officials\"},\n{\"doc\":\"D0134\",\"audience\":\"trained\",\"quote\":\"This review is intended to aid the teacher, but not to prevent his asking other questions, or presenting different illustrations.\",\"page\":14,\"note\":\"School arithmetic textbook for pupils and teachers\"},\n{\"doc\":\"D0135\",\"audience\":\"trained\",\"quote\":\"what is the role of one natural resource professional or landowner in this global debate?\",\"page\":1,\"note\":\"Professionals named first\"},\n{\"doc\":\"D0136\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"No audience statement in the extract\"},\n{\"doc\":\"D0137\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Extract has only the title page, license and contents; no audience stated\"},\n{\"doc\":\"D0138\",\"audience\":\"lay\",\"quote\":\"All human beings are born free and equal in dignity and rights.\",\"page\":2,\"note\":\"Addressed to all people\"},\n{\"doc\":\"D0139\",\"audience\":\"trained\",\"quote\":\"provides planning, design, construction, sustainment, restoration, and modernization criteria\",\"page\":4,\"note\":\"Design criteria for engineers and facility design teams\"},\n{\"doc\":\"D0140\",\"audience\":\"trained\",\"quote\":\"FCC amateur radio Technician exam: questions with their correct answers\",\"page\":1,\"note\":\"Exam question pool for amateur radio license candidates\"}\n]\n"
+}

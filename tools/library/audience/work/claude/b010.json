@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "claude",
+  "model": "claude-sonnet-5-5-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 10,
+ "docs": [
+  "D0181",
+  "D0182",
+  "D0183",
+  "D0184",
+  "D0185",
+  "D0186",
+  "D0187",
+  "D0188",
+  "D0189",
+  "D0190",
+  "D0191",
+  "D0192",
+  "D0193",
+  "D0194",
+  "D0195",
+  "D0196",
+  "D0197",
+  "D0198",
+  "D0199",
+  "D0200"
+ ],
+ "attempts": 1,
+ "seconds": 23.9,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0181": {
+   "audience": "lay",
+   "quote": "FARMERS' BULLETIN No. 1925 U.S. DEPARTMENT OF AGRICULTURE",
+   "page": 2,
+   "note": ""
+  },
+  "D0182": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Program description; no reader named."
+  },
+  "D0183": {
+   "audience": "trained",
+   "quote": "The information provided in this Tech Note can serve as a basis for discussions between the historic property manager and the developer of the adjacent site",
+   "page": 2,
+   "note": "Preservation practitioners; the audience is only implied."
+  },
+  "D0184": {
+   "audience": "trained",
+   "quote": "which must allow itself to be shaped by students as much as it seeks to shape them",
+   "page": 16,
+   "note": "Writing course textbook for students; not medical."
+  },
+  "D0185": {
+   "audience": "official",
+   "quote": "operation exposes an employee to injury, shall be guarded.",
+   "page": 1,
+   "note": "Regulation text."
+  },
+  "D0186": {
+   "audience": "lay",
+   "quote": "Beryllium Medical Surveillance Information for Workers",
+   "page": 1,
+   "note": ""
+  },
+  "D0187": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Audience not stated."
+  },
+  "D0188": {
+   "audience": "lay",
+   "quote": "Working Safely in Trenches",
+   "page": 1,
+   "note": "Plain-language worker card."
+  },
+  "D0189": {
+   "audience": "trained",
+   "quote": "The principal audience for TC 4-02.3 is commanders, subordinate leaders, individual Soldiers, Department of Defense (DOD) civilians and contractors.",
+   "page": 5,
+   "note": ""
+  },
+  "D0190": {
+   "audience": "trained",
+   "quote": "tables of altitude and azimuth designed for the rapid reduction of astronomical sights in the air",
+   "page": 2,
+   "note": "Written for air navigators; the audience is only implied."
+  },
+  "D0191": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Audience not stated."
+  },
+  "D0192": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Maps and tables only."
+  },
+  "D0193": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Data table only."
+  },
+  "D0194": {
+   "audience": "trained",
+   "quote": "Calculus is designed for the typical two- or three-semester general calculus course",
+   "page": 9,
+   "note": "Course textbook for students."
+  },
+  "D0195": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Data table only."
+  },
+  "D0196": {
+   "audience": "lay",
+   "quote": "Trabajo Seguro en Zanjas/Excavaciones",
+   "page": 1,
+   "note": "Spanish-language worker card."
+  },
+  "D0197": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Inspection form; the user is not stated."
+  },
+  "D0198": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Classification outline; no audience stated."
+  },
+  "D0199": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Audience not stated."
+  },
+  "D0200": {
+   "audience": "trained",
+   "quote": "several technical manuals designed for use by Volunteers",
+   "page": 9,
+   "note": ""
+  }
+ },
+ "raw_response": "[\n{\"doc\":\"D0181\",\"audience\":\"lay\",\"quote\":\"FARMERS' BULLETIN No. 1925 U.S. DEPARTMENT OF AGRICULTURE\",\"page\":2},\n{\"doc\":\"D0182\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Program description; no reader named.\"},\n{\"doc\":\"D0183\",\"audience\":\"trained\",\"quote\":\"The information provided in this Tech Note can serve as a basis for discussions between the historic property manager and the developer of the adjacent site\",\"page\":2,\"note\":\"Preservation practitioners; the audience is only implied.\"},\n{\"doc\":\"D0184\",\"audience\":\"trained\",\"quote\":\"which must allow itself to be shaped by students as much as it seeks to shape them\",\"page\":16,\"note\":\"Writing course textbook for students; not medical.\"},\n{\"doc\":\"D0185\",\"audience\":\"official\",\"quote\":\"operation exposes an employee to injury, shall be guarded.\",\"page\":1,\"note\":\"Regulation text.\"},\n{\"doc\":\"D0186\",\"audience\":\"lay\",\"quote\":\"Beryllium Medical Surveillance Information for Workers\",\"page\":1},\n{\"doc\":\"D0187\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Audience not stated.\"},\n{\"doc\":\"D0188\",\"audience\":\"lay\",\"quote\":\"Working Safely in Trenches\",\"page\":1,\"note\":\"Plain-language worker card.\"},\n{\"doc\":\"D0189\",\"audience\":\"trained\",\"quote\":\"The principal audience for TC 4-02.3 is commanders, subordinate leaders, individual Soldiers, Department of Defense (DOD) civilians and contractors.\",\"page\":5},\n{\"doc\":\"D0190\",\"audience\":\"trained\",\"quote\":\"tables of altitude and azimuth designed for the rapid reduction of astronomical sights in the air\",\"page\":2,\"note\":\"Written for air navigators; the audience is only implied.\"},\n{\"doc\":\"D0191\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Audience not stated.\"},\n{\"doc\":\"D0192\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Maps and tables only.\"},\n{\"doc\":\"D0193\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Data table only.\"},\n{\"doc\":\"D0194\",\"audience\":\"trained\",\"quote\":\"Calculus is designed for the typical two- or three-semester general calculus course\",\"page\":9,\"note\":\"Course textbook for students.\"},\n{\"doc\":\"D0195\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Data table only.\"},\n{\"doc\":\"D0196\",\"audience\":\"lay\",\"quote\":\"Trabajo Seguro en Zanjas/Excavaciones\",\"page\":1,\"note\":\"Spanish-language worker card.\"},\n{\"doc\":\"D0197\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Inspection form; the user is not stated.\"},\n{\"doc\":\"D0198\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Classification outline; no audience stated.\"},\n{\"doc\":\"D0199\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Audience not stated.\"},\n{\"doc\":\"D0200\",\"audience\":\"trained\",\"quote\":\"several technical manuals designed for use by Volunteers\",\"page\":9}\n]\n"
+}

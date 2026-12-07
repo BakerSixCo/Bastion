@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "gemini",
+  "model": "gemini-4-neon-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 23,
+ "docs": [
+  "D0441",
+  "D0442",
+  "D0443",
+  "D0444",
+  "D0445",
+  "D0446",
+  "D0447",
+  "D0448",
+  "D0449",
+  "D0450",
+  "D0451",
+  "D0452",
+  "D0453",
+  "D0454",
+  "D0455",
+  "D0456",
+  "D0457",
+  "D0458",
+  "D0459",
+  "D0460"
+ ],
+ "attempts": 1,
+ "seconds": 178.2,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0441": {
+   "audience": "lay",
+   "quote": "how efficiently your refrigerator or freezer runs and the temperature in your cupboards.",
+   "page": 1,
+   "note": "Extension food storage guide for household consumers."
+  },
+  "D0442": {
+   "audience": "trained",
+   "quote": "Locate borrow areas out of sight of the road. (NOTE: Safe backslope excavation height depends on soil type. Keep backslopes low, sloped or terraced for safety purposes.)",
+   "page": 13,
+   "note": "Road engineering and earthwork BMPs for road builders and engineers."
+  },
+  "D0443": {
+   "audience": "official",
+   "quote": "This subpart sets forth requirements to protect all construction employees from the hazards associated with concrete and masonry construction operations performed in workplaces covered under 29 CFR part 1926.",
+   "page": 1,
+   "note": "Code of Federal Regulations (OSHA 29 CFR 1926 Subpart Q) regulatory text."
+  },
+  "D0444": {
+   "audience": "official",
+   "quote": "Officials wanting to conduct an official examination of a Non-Utility Electricity-Measuring System (NUEMS) are advised to see paragraph G A.3. Special and Unclassified Equipment.",
+   "page": 5,
+   "note": "NIST Handbook 44 tentative code for weights-and-measures officials and regulators."
+  },
+  "D0445": {
+   "audience": "official",
+   "quote": "It is a complete republishing and incorporates the promulgation of and amendments to the Preamble, Rules for Courts-Martial, Military Rules of Evidence, Punitive Articles",
+   "page": 3,
+   "note": "Promulgated military legal code, rules of procedure, and punitive articles."
+  },
+  "D0446": {
+   "audience": "lay",
+   "quote": "The suggestions described in this bulletin are intended for use at home or on the farm where facilities for curing are limited.",
+   "page": 1,
+   "note": "USDA Farmers' Bulletin for home and farm use."
+  },
+  "D0447": {
+   "audience": "trained",
+   "quote": "Assess the severity of bank erosion and its influence on existing or planned plan material establishment. Incorporate bank stability activities wher ever and whenever needed.",
+   "page": 2,
+   "note": "Technical agroforestry design note for forestry and conservation planners."
+  },
+  "D0448": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Map pages only; extract contains only running headers and page numbers."
+  },
+  "D0449": {
+   "audience": "official",
+   "quote": "These Guidelines are primarily designed for use by any government ministry (or their local counterpart) with a mandate for leading hand hygiene efforts in community settings",
+   "page": 2,
+   "note": "WHO/UNICEF guidelines primarily for government ministries."
+  },
+  "D0450": {
+   "audience": "trained",
+   "quote": "Instead of making new mullions, the decayed frame was reinforced in an unusual manner, using a method developed by Paul Stumes, the consulting engineer for the project.",
+   "page": 2,
+   "note": "NPS Preservation Tech Note detailing a technical conservation-engineering repair."
+  },
+  "D0451": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Map pages only; extract contains only running headers and page numbers."
+  },
+  "D0452": {
+   "audience": "lay",
+   "quote": "Farmers have been the main readers of the Yearbooks of Agriculture these m years.",
+   "page": 8,
+   "note": "1959 Yearbook of Agriculture preface explicitly names farmers and general public readers."
+  },
+  "D0453": {
+   "audience": "lay",
+   "quote": "From the New York Packet Tuesday, January 1, 1788. Author: Alexander Hamilton To the People of the State of New York:",
+   "page": 1,
+   "note": "Newspaper essays addressed to the public of New York."
+  },
+  "D0454": {
+   "audience": "trained",
+   "quote": "Training methods Proposed training schedule Tools and materials (prepare in advance) Training aids/handouts",
+   "page": 5,
+   "note": "Trainer's manual and schedule field-tested with extension staff."
+  },
+  "D0455": {
+   "audience": "trained",
+   "quote": "an interior design treatment was developed that allowed the cration of a more open office plan while preserving the significant historic qualities of the central corridors. Rehabilitation Design Problem",
+   "page": 2,
+   "note": "NPS Preservation Tech Note on architectural/interior rehabilitation design."
+  },
+  "D0456": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "General overview of agroforestry; extract does not state or make plain a specific audience."
+  },
+  "D0457": {
+   "audience": "lay",
+   "quote": "Best Management Practices (BMPs) are carefully researched recommendations designed to address animal welfare and increase trappers’ efficiency and selectivity.",
+   "page": 2,
+   "note": "Trapping BMP guide written for trappers."
+  },
+  "D0458": {
+   "audience": "trained",
+   "quote": "NFPA 241 should be a reference standard in any selective demolition specification, and a foundation for addressing fire safety on building rehabilitation sites.",
+   "page": 2,
+   "note": "NPS Preservation Tech Note for architects and specifiers writing contract specifications."
+  },
+  "D0459": {
+   "audience": "lay",
+   "quote": "For the Independent Journal. Author: James Madison To the People of the State of New York:",
+   "page": 1,
+   "note": "Newspaper essays addressed to the public of New York."
+  },
+  "D0460": {
+   "audience": "lay",
+   "quote": "NOAA Weatherwise T he weather we experience every day on the ground is a result of what is happening far above our heads.",
+   "page": 2,
+   "note": "Plain-language public weather and cloud identification chart."
+  }
+ },
+ "raw_response": "[\n  {\"doc\": \"D0441\", \"audience\": \"lay\", \"quote\": \"how efficiently your refrigerator or freezer runs and the temperature in your cupboards.\", \"page\": 1, \"note\": \"Extension food storage guide for household consumers.\"},\n  {\"doc\": \"D0442\", \"audience\": \"trained\", \"quote\": \"Locate borrow areas out of sight of the road. (NOTE: Safe backslope excavation height depends on soil type. Keep backslopes low, sloped or terraced for safety purposes.)\", \"page\": 13, \"note\": \"Road engineering and earthwork BMPs for road builders and engineers.\"},\n  {\"doc\": \"D0443\", \"audience\": \"official\", \"quote\": \"This subpart sets forth requirements to protect all construction employees from the hazards associated with concrete and masonry construction operations performed in workplaces covered under 29 CFR part 1926.\", \"page\": 1, \"note\": \"Code of Federal Regulations (OSHA 29 CFR 1926 Subpart Q) regulatory text.\"},\n  {\"doc\": \"D0444\", \"audience\": \"official\", \"quote\": \"Officials wanting to conduct an official examination of a Non-Utility Electricity-Measuring System (NUEMS) are advised to see paragraph G A.3. Special and Unclassified Equipment.\", \"page\": 5, \"note\": \"NIST Handbook 44 tentative code for weights-and-measures officials and regulators.\"},\n  {\"doc\": \"D0445\", \"audience\": \"official\", \"quote\": \"It is a complete republishing and incorporates the promulgation of and amendments to the Preamble, Rules for Courts-Martial, Military Rules of Evidence, Punitive Articles\", \"page\": 3, \"note\": \"Promulgated military legal code, rules of procedure, and punitive articles.\"},\n  {\"doc\": \"D0446\", \"audience\": \"lay\", \"quote\": \"The suggestions described in this bulletin are intended for use at home or on the farm where facilities for curing are limited.\", \"page\": 1, \"note\": \"USDA Farmers' Bulletin for home and farm use.\"},\n  {\"doc\": \"D0447\", \"audience\": \"trained\", \"quote\": \"Assess the severity of bank erosion and its influence on existing or planned plan material establishment. Incorporate bank stability activities wher ever and whenever needed.\", \"page\": 2, \"note\": \"Technical agroforestry design note for forestry and conservation planners.\"},\n  {\"doc\": \"D0448\", \"audience\": \"unknown\", \"quote\": \"\", \"page\": null, \"note\": \"Map pages only; extract contains only running headers and page numbers.\"},\n  {\"doc\": \"D0449\", \"audience\": \"official\", \"quote\": \"These Guidelines are primarily designed for use by any government ministry (or their local counterpart) with a mandate for leading hand hygiene efforts in community settings\", \"page\": 2, \"note\": \"WHO/UNICEF guidelines primarily for government ministries.\"},\n  {\"doc\": \"D0450\", \"audience\": \"trained\", \"quote\": \"Instead of making new mullions, the decayed frame was reinforced in an unusual manner, using a method developed by Paul Stumes, the consulting engineer for the project.\", \"page\": 2, \"note\": \"NPS Preservation Tech Note detailing a technical conservation-engineering repair.\"},\n  {\"doc\": \"D0451\", \"audience\": \"unknown\", \"quote\": \"\", \"page\": null, \"note\": \"Map pages only; extract contains only running headers and page numbers.\"},\n  {\"doc\": \"D0452\", \"audience\": \"lay\", \"quote\": \"Farmers have been the main readers of the Yearbooks of Agriculture these m years.\", \"page\": 8, \"note\": \"1959 Yearbook of Agriculture preface explicitly names farmers and general public readers.\"},\n  {\"doc\": \"D0453\", \"audience\": \"lay\", \"quote\": \"From the New York Packet Tuesday, January 1, 1788. Author: Alexander Hamilton To the People of the State of New York:\", \"page\": 1, \"note\": \"Newspaper essays addressed to the public of New York.\"},\n  {\"doc\": \"D0454\", \"audience\": \"trained\", \"quote\": \"Training methods Proposed training schedule Tools and materials (prepare in advance) Training aids/handouts\", \"page\": 5, \"note\": \"Trainer's manual and schedule field-tested with extension staff.\"},\n  {\"doc\": \"D0455\", \"audience\": \"trained\", \"quote\": \"an interior design treatment was developed that allowed the cration of a more open office plan while preserving the significant historic qualities of the central corridors. Rehabilitation Design Problem\", \"page\": 2, \"note\": \"NPS Preservation Tech Note on architectural/interior rehabilitation design.\"},\n  {\"doc\": \"D0456\", \"audience\": \"unknown\", \"quote\": \"\", \"page\": null, \"note\": \"General overview of agroforestry; extract does not state or make plain a specific audience.\"},\n  {\"doc\": \"D0457\", \"audience\": \"lay\", \"quote\": \"Best Management Practices (BMPs) are carefully researched recommendations designed to address animal welfare and increase trappers’ efficiency and selectivity.\", \"page\": 2, \"note\": \"Trapping BMP guide written for trappers.\"},\n  {\"doc\": \"D0458\", \"audience\": \"trained\", \"quote\": \"NFPA 241 should be a reference standard in any selective demolition specification, and a foundation for addressing fire safety on building rehabilitation sites.\", \"page\": 2, \"note\": \"NPS Preservation Tech Note for architects and specifiers writing contract specifications.\"},\n  {\"doc\": \"D0459\", \"audience\": \"lay\", \"quote\": \"For the Independent Journal. Author: James Madison To the People of the State of New York:\", \"page\": 1, \"note\": \"Newspaper essays addressed to the public of New York.\"},\n  {\"doc\": \"D0460\", \"audience\": \"lay\", \"quote\": \"NOAA Weatherwise T he weather we experience every day on the ground is a result of what is happening far above our heads.\", \"page\": 2, \"note\": \"Plain-language public weather and cloud identification chart.\"}\n]\n"
+}

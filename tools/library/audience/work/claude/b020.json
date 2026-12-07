@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "claude",
+  "model": "claude-sonnet-5-5-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 20,
+ "docs": [
+  "D0381",
+  "D0382",
+  "D0383",
+  "D0384",
+  "D0385",
+  "D0386",
+  "D0387",
+  "D0388",
+  "D0389",
+  "D0390",
+  "D0391",
+  "D0392",
+  "D0393",
+  "D0394",
+  "D0395",
+  "D0396",
+  "D0397",
+  "D0398",
+  "D0399",
+  "D0400"
+ ],
+ "attempts": 1,
+ "seconds": 25.7,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0381": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Reference brochure on the SI; the extract states no intended reader."
+  },
+  "D0382": {
+   "audience": "lay",
+   "quote": "for farmers and gardeners and foresters and others who work in the fields of applied biology",
+   "page": 9,
+   "note": ""
+  },
+  "D0383": {
+   "audience": "lay",
+   "quote": "owners of historic buildings in areas at risk for wildfire should take preemptive action to adapt them to be more resilient",
+   "page": 1,
+   "note": "Addressed to owners of historic buildings."
+  },
+  "D0384": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Only map pages with no audience statement."
+  },
+  "D0385": {
+   "audience": "lay",
+   "quote": "A simple checklist for your family",
+   "page": 1,
+   "note": ""
+  },
+  "D0386": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Project case study; no reader stated."
+  },
+  "D0387": {
+   "audience": "lay",
+   "quote": "Homeowners may also want to try using a ready-mix perlited base-coat plaster for scratch and brown coat repair.",
+   "page": 13,
+   "note": "Owners and homeowners are the only readers addressed."
+  },
+  "D0388": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Project case study; no reader stated."
+  },
+  "D0389": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Classification outline; no audience stated."
+  },
+  "D0390": {
+   "audience": "official",
+   "quote": "Insist that cutters or welders and their supervisors are suitably trained in the safe operation of their equipment and the safe use of the process.",
+   "page": 3,
+   "note": "Regulation text binding employers."
+  },
+  "D0391": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Newsletter with mixed content; no clear reader stated."
+  },
+  "D0392": {
+   "audience": "lay",
+   "quote": "Can windbreaks benefit your soil health management system?",
+   "page": 1,
+   "note": "Info sheet addressed to land managers."
+  },
+  "D0393": {
+   "audience": "lay",
+   "quote": "carefully researched recommendations designed to address animal welfare and increase trappers’ efficiency and selectivity",
+   "page": 2,
+   "note": "Written for trappers."
+  },
+  "D0394": {
+   "audience": "trained",
+   "quote": "Improving Steam System Performance: A Sourcebook for Industry",
+   "page": 1,
+   "note": "Written for industrial plant operators and engineers."
+  },
+  "D0395": {
+   "audience": "official",
+   "quote": "A farm milk tank shall be designed to be in normal operating position when it is in level.",
+   "page": 3,
+   "note": "Specifications enforced by weights and measures officials."
+  },
+  "D0396": {
+   "audience": "trained",
+   "quote": "This appendix provides guidance only on the care of objects excavated from the ground.",
+   "page": 3,
+   "note": "Handbook for museum staff; audience is implied."
+  },
+  "D0397": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Project case study; no reader stated."
+  },
+  "D0398": {
+   "audience": "trained",
+   "quote": "The audience for NIMS includes emergency responders and other emergency management personnel, NGOs (e.g., faith-based and community-based groups)",
+   "page": 12,
+   "note": "Emergency responders are named first."
+  },
+  "D0399": {
+   "audience": "lay",
+   "quote": "FCC consumer guide: Personal Radio Services (CB, FRS, GMRS, LPRS, MURS)",
+   "page": 1,
+   "note": ""
+  },
+  "D0400": {
+   "audience": "trained",
+   "quote": "it will help you or your purchasing agent buy the right amount of food and purchase it in the most cost-effective manner.",
+   "page": 10,
+   "note": "Written for school food service staff."
+  }
+ },
+ "raw_response": "[\n{\"doc\":\"D0381\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Reference brochure on the SI; the extract states no intended reader.\"},\n{\"doc\":\"D0382\",\"audience\":\"lay\",\"quote\":\"for farmers and gardeners and foresters and others who work in the fields of applied biology\",\"page\":9},\n{\"doc\":\"D0383\",\"audience\":\"lay\",\"quote\":\"owners of historic buildings in areas at risk for wildfire should take preemptive action to adapt them to be more resilient\",\"page\":1,\"note\":\"Addressed to owners of historic buildings.\"},\n{\"doc\":\"D0384\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Only map pages with no audience statement.\"},\n{\"doc\":\"D0385\",\"audience\":\"lay\",\"quote\":\"A simple checklist for your family\",\"page\":1},\n{\"doc\":\"D0386\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Project case study; no reader stated.\"},\n{\"doc\":\"D0387\",\"audience\":\"lay\",\"quote\":\"Homeowners may also want to try using a ready-mix perlited base-coat plaster for scratch and brown coat repair.\",\"page\":13,\"note\":\"Owners and homeowners are the only readers addressed.\"},\n{\"doc\":\"D0388\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Project case study; no reader stated.\"},\n{\"doc\":\"D0389\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Classification outline; no audience stated.\"},\n{\"doc\":\"D0390\",\"audience\":\"official\",\"quote\":\"Insist that cutters or welders and their supervisors are suitably trained in the safe operation of their equipment and the safe use of the process.\",\"page\":3,\"note\":\"Regulation text binding employers.\"},\n{\"doc\":\"D0391\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Newsletter with mixed content; no clear reader stated.\"},\n{\"doc\":\"D0392\",\"audience\":\"lay\",\"quote\":\"Can windbreaks benefit your soil health management system?\",\"page\":1,\"note\":\"Info sheet addressed to land managers.\"},\n{\"doc\":\"D0393\",\"audience\":\"lay\",\"quote\":\"carefully researched recommendations designed to address animal welfare and increase trappers’ efficiency and selectivity\",\"page\":2,\"note\":\"Written for trappers.\"},\n{\"doc\":\"D0394\",\"audience\":\"trained\",\"quote\":\"Improving Steam System Performance: A Sourcebook for Industry\",\"page\":1,\"note\":\"Written for industrial plant operators and engineers.\"},\n{\"doc\":\"D0395\",\"audience\":\"official\",\"quote\":\"A farm milk tank shall be designed to be in normal operating position when it is in level.\",\"page\":3,\"note\":\"Specifications enforced by weights and measures officials.\"},\n{\"doc\":\"D0396\",\"audience\":\"trained\",\"quote\":\"This appendix provides guidance only on the care of objects excavated from the ground.\",\"page\":3,\"note\":\"Handbook for museum staff; audience is implied.\"},\n{\"doc\":\"D0397\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Project case study; no reader stated.\"},\n{\"doc\":\"D0398\",\"audience\":\"trained\",\"quote\":\"The audience for NIMS includes emergency responders and other emergency management personnel, NGOs (e.g., faith-based and community-based groups)\",\"page\":12,\"note\":\"Emergency responders are named first.\"},\n{\"doc\":\"D0399\",\"audience\":\"lay\",\"quote\":\"FCC consumer guide: Personal Radio Services (CB, FRS, GMRS, LPRS, MURS)\",\"page\":1},\n{\"doc\":\"D0400\",\"audience\":\"trained\",\"quote\":\"it will help you or your purchasing agent buy the right amount of food and purchase it in the most cost-effective manner.\",\"page\":10,\"note\":\"Written for school food service staff.\"}\n]\n"
+}

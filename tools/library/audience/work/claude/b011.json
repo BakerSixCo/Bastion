@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "claude",
+  "model": "claude-sonnet-5-5-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 11,
+ "docs": [
+  "D0201",
+  "D0202",
+  "D0203",
+  "D0204",
+  "D0205",
+  "D0206",
+  "D0207",
+  "D0208",
+  "D0209",
+  "D0210",
+  "D0211",
+  "D0212",
+  "D0213",
+  "D0214",
+  "D0215",
+  "D0216",
+  "D0217",
+  "D0218",
+  "D0219",
+  "D0220"
+ ],
+ "attempts": 1,
+ "seconds": 24.2,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0201": {
+   "audience": "trained",
+   "quote": "This chapter is an overview of three common materials found in many museums",
+   "page": 3,
+   "note": "Curatorial guidance for museum staff; audience implied"
+  },
+  "D0202": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Extract shows contents only; no stated audience"
+  },
+  "D0203": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Newsletter for a mixed agroforestry community; no clear primary audience"
+  },
+  "D0204": {
+   "audience": "trained",
+   "quote": "The principal audience for ATP 3-21.8 is the commanders, staff, officers, noncommissioned officers, and Soldiers within the Infantry battalion.",
+   "page": 17,
+   "note": ""
+  },
+  "D0205": {
+   "audience": "official",
+   "quote": "A device shall be so installed that the",
+   "page": 8,
+   "note": "Specifications and requirements enforced by weights and measures officials"
+  },
+  "D0206": {
+   "audience": "lay",
+   "quote": "Complete Guide to Home Canning",
+   "page": 1,
+   "note": "Title names home canners"
+  },
+  "D0207": {
+   "audience": "trained",
+   "quote": "a series of ten nautical books (volumes) that encompasses a wide variety of information important to navigators of U.S. coastal/intracoastal waters",
+   "page": 1,
+   "note": ""
+  },
+  "D0208": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "No stated audience in the extract"
+  },
+  "D0209": {
+   "audience": "trained",
+   "quote": "The ax is a primary tool for accomplishing the Forest Service mission.",
+   "page": 1,
+   "note": "Written mainly for Forest Service field personnel and crews"
+  },
+  "D0210": {
+   "audience": "trained",
+   "quote": "Calculus is designed for the typical two- or three-semester general calculus course",
+   "page": 9,
+   "note": "Non-medical course students"
+  },
+  "D0211": {
+   "audience": "lay",
+   "quote": "This Preservation Brief is designed for owners, property managers, architects, contractors, and others involved in the preservation of historic structures.",
+   "page": 1,
+   "note": "Owners named first"
+  },
+  "D0212": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Newsletter; no stated audience"
+  },
+  "D0213": {
+   "audience": "trained",
+   "quote": "Curators and collection managers maintain natural history specimens",
+   "page": 4,
+   "note": "Museum collections care guidance for staff"
+  },
+  "D0214": {
+   "audience": "trained",
+   "quote": "For responsible resource management, you must evaluate",
+   "page": 11,
+   "note": "Museum collections care guidance for staff"
+  },
+  "D0215": {
+   "audience": "lay",
+   "quote": "To date, very little has been written for the layman on the subject of architectural investigation.",
+   "page": 1,
+   "note": ""
+  },
+  "D0216": {
+   "audience": "lay",
+   "quote": "Complete Guide to Home Canning",
+   "page": 1,
+   "note": "Title names home canners"
+  },
+  "D0217": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Audience not stated in the extract"
+  },
+  "D0218": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Constants chart; no audience stated"
+  },
+  "D0219": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Audience not stated in the extract"
+  },
+  "D0220": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Audience not stated in the extract"
+  }
+ },
+ "raw_response": "[\n{\"doc\":\"D0201\",\"audience\":\"trained\",\"quote\":\"This chapter is an overview of three common materials found in many museums\",\"page\":3,\"note\":\"Curatorial guidance for museum staff; audience implied\"},\n{\"doc\":\"D0202\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Extract shows contents only; no stated audience\"},\n{\"doc\":\"D0203\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Newsletter for a mixed agroforestry community; no clear primary audience\"},\n{\"doc\":\"D0204\",\"audience\":\"trained\",\"quote\":\"The principal audience for ATP 3-21.8 is the commanders, staff, officers, noncommissioned officers, and Soldiers within the Infantry battalion.\",\"page\":17},\n{\"doc\":\"D0205\",\"audience\":\"official\",\"quote\":\"A device shall be so installed that the\",\"page\":8,\"note\":\"Specifications and requirements enforced by weights and measures officials\"},\n{\"doc\":\"D0206\",\"audience\":\"lay\",\"quote\":\"Complete Guide to Home Canning\",\"page\":1,\"note\":\"Title names home canners\"},\n{\"doc\":\"D0207\",\"audience\":\"trained\",\"quote\":\"a series of ten nautical books (volumes) that encompasses a wide variety of information important to navigators of U.S. coastal/intracoastal waters\",\"page\":1},\n{\"doc\":\"D0208\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"No stated audience in the extract\"},\n{\"doc\":\"D0209\",\"audience\":\"trained\",\"quote\":\"The ax is a primary tool for accomplishing the Forest Service mission.\",\"page\":1,\"note\":\"Written mainly for Forest Service field personnel and crews\"},\n{\"doc\":\"D0210\",\"audience\":\"trained\",\"quote\":\"Calculus is designed for the typical two- or three-semester general calculus course\",\"page\":9,\"note\":\"Non-medical course students\"},\n{\"doc\":\"D0211\",\"audience\":\"lay\",\"quote\":\"This Preservation Brief is designed for owners, property managers, architects, contractors, and others involved in the preservation of historic structures.\",\"page\":1,\"note\":\"Owners named first\"},\n{\"doc\":\"D0212\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Newsletter; no stated audience\"},\n{\"doc\":\"D0213\",\"audience\":\"trained\",\"quote\":\"Curators and collection managers maintain natural history specimens\",\"page\":4,\"note\":\"Museum collections care guidance for staff\"},\n{\"doc\":\"D0214\",\"audience\":\"trained\",\"quote\":\"For responsible resource management, you must evaluate\",\"page\":11,\"note\":\"Museum collections care guidance for staff\"},\n{\"doc\":\"D0215\",\"audience\":\"lay\",\"quote\":\"To date, very little has been written for the layman on the subject of architectural investigation.\",\"page\":1},\n{\"doc\":\"D0216\",\"audience\":\"lay\",\"quote\":\"Complete Guide to Home Canning\",\"page\":1,\"note\":\"Title names home canners\"},\n{\"doc\":\"D0217\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Audience not stated in the extract\"},\n{\"doc\":\"D0218\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Constants chart; no audience stated\"},\n{\"doc\":\"D0219\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Audience not stated in the extract\"},\n{\"doc\":\"D0220\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Audience not stated in the extract\"}\n]\n"
+}

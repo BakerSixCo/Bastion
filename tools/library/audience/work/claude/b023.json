@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "claude",
+  "model": "claude-sonnet-5-5-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 23,
+ "docs": [
+  "D0441",
+  "D0442",
+  "D0443",
+  "D0444",
+  "D0445",
+  "D0446",
+  "D0447",
+  "D0448",
+  "D0449",
+  "D0450",
+  "D0451",
+  "D0452",
+  "D0453",
+  "D0454",
+  "D0455",
+  "D0456",
+  "D0457",
+  "D0458",
+  "D0459",
+  "D0460"
+ ],
+ "attempts": 1,
+ "seconds": 26.8,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0441": {
+   "audience": "lay",
+   "quote": "always read the package labels and buy the products with the most distant expiration dates",
+   "page": 1,
+   "note": ""
+  },
+  "D0442": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Extract gives no explicit statement of audience."
+  },
+  "D0443": {
+   "audience": "official",
+   "quote": "This subpart sets forth requirements to protect all construction employees from the hazards associated with concrete and masonry construction operations",
+   "page": 1,
+   "note": ""
+  },
+  "D0444": {
+   "audience": "official",
+   "quote": "Officials wanting to conduct an official examination of a Non-Utility Electricity-Measuring System (NUEMS) are advised to see paragraph G A.3.",
+   "page": 5,
+   "note": ""
+  },
+  "D0445": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Preface extract does not state the audience."
+  },
+  "D0446": {
+   "audience": "lay",
+   "quote": "The suggestions described in this bulletin are intended for use at home or on the farm where facilities for curing are limited.",
+   "page": 1,
+   "note": ""
+  },
+  "D0447": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Technical note; the intended reader is not stated."
+  },
+  "D0448": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Only map pages and page numbers; no audience stated."
+  },
+  "D0449": {
+   "audience": "official",
+   "quote": "These Guidelines are primarily designed for use by any government ministry (or their local counterpart) with a mandate for leading hand hygiene efforts in community settings",
+   "page": 2,
+   "note": ""
+  },
+  "D0450": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Case-study note; the audience is not stated in the extract."
+  },
+  "D0451": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Only map pages and page numbers; no audience stated."
+  },
+  "D0452": {
+   "audience": "lay",
+   "quote": "women and women-to-be dominated our thinking, it is a book as well for men and men-",
+   "page": 8,
+   "note": "Public and farmers named as readers."
+  },
+  "D0453": {
+   "audience": "lay",
+   "quote": "To the People of the State of New York:",
+   "page": 1,
+   "note": ""
+  },
+  "D0454": {
+   "audience": "trained",
+   "quote": "all extension staff who participated in the field testing of the module in Uganda",
+   "page": 7,
+   "note": "Training manual tested with extension staff."
+  },
+  "D0455": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Audience not stated in the extract."
+  },
+  "D0456": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "General overview; the audience is not stated."
+  },
+  "D0457": {
+   "audience": "lay",
+   "quote": "carefully researched recommendations designed to address animal welfare and increase trappers’ efficiency and selectivity",
+   "page": 2,
+   "note": "Written for trappers."
+  },
+  "D0458": {
+   "audience": "trained",
+   "quote": "All work involving historic buildings, however, shares the need to properly plan for and specify appropriate temporary protection measures.",
+   "page": 1,
+   "note": "Specification guidance for design professionals."
+  },
+  "D0459": {
+   "audience": "lay",
+   "quote": "To the People of the State of New York:",
+   "page": 1,
+   "note": ""
+  },
+  "D0460": {
+   "audience": "lay",
+   "quote": "The weather we experience every day on the ground is a result of what is happening far above our heads.",
+   "page": 2,
+   "note": "Plain-language public chart."
+  }
+ },
+ "raw_response": "[{\"doc\":\"D0441\",\"audience\":\"lay\",\"quote\":\"always read the package labels and buy the products with the most distant expiration dates\",\"page\":1},{\"doc\":\"D0442\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Extract gives no explicit statement of audience.\"},{\"doc\":\"D0443\",\"audience\":\"official\",\"quote\":\"This subpart sets forth requirements to protect all construction employees from the hazards associated with concrete and masonry construction operations\",\"page\":1},{\"doc\":\"D0444\",\"audience\":\"official\",\"quote\":\"Officials wanting to conduct an official examination of a Non-Utility Electricity-Measuring System (NUEMS) are advised to see paragraph G A.3.\",\"page\":5},{\"doc\":\"D0445\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Preface extract does not state the audience.\"},{\"doc\":\"D0446\",\"audience\":\"lay\",\"quote\":\"The suggestions described in this bulletin are intended for use at home or on the farm where facilities for curing are limited.\",\"page\":1},{\"doc\":\"D0447\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Technical note; the intended reader is not stated.\"},{\"doc\":\"D0448\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Only map pages and page numbers; no audience stated.\"},{\"doc\":\"D0449\",\"audience\":\"official\",\"quote\":\"These Guidelines are primarily designed for use by any government ministry (or their local counterpart) with a mandate for leading hand hygiene efforts in community settings\",\"page\":2},{\"doc\":\"D0450\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Case-study note; the audience is not stated in the extract.\"},{\"doc\":\"D0451\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Only map pages and page numbers; no audience stated.\"},{\"doc\":\"D0452\",\"audience\":\"lay\",\"quote\":\"women and women-to-be dominated our thinking, it is a book as well for men and men-\",\"page\":8,\"note\":\"Public and farmers named as readers.\"},{\"doc\":\"D0453\",\"audience\":\"lay\",\"quote\":\"To the People of the State of New York:\",\"page\":1},{\"doc\":\"D0454\",\"audience\":\"trained\",\"quote\":\"all extension staff who participated in the field testing of the module in Uganda\",\"page\":7,\"note\":\"Training manual tested with extension staff.\"},{\"doc\":\"D0455\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Audience not stated in the extract.\"},{\"doc\":\"D0456\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"General overview; the audience is not stated.\"},{\"doc\":\"D0457\",\"audience\":\"lay\",\"quote\":\"carefully researched recommendations designed to address animal welfare and increase trappers’ efficiency and selectivity\",\"page\":2,\"note\":\"Written for trappers.\"},{\"doc\":\"D0458\",\"audience\":\"trained\",\"quote\":\"All work involving historic buildings, however, shares the need to properly plan for and specify appropriate temporary protection measures.\",\"page\":1,\"note\":\"Specification guidance for design professionals.\"},{\"doc\":\"D0459\",\"audience\":\"lay\",\"quote\":\"To the People of the State of New York:\",\"page\":1},{\"doc\":\"D0460\",\"audience\":\"lay\",\"quote\":\"The weather we experience every day on the ground is a result of what is happening far above our heads.\",\"page\":2,\"note\":\"Plain-language public chart.\"}]\n"
+}

@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "claude",
+  "model": "claude-sonnet-5-5-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 21,
+ "docs": [
+  "D0401",
+  "D0402",
+  "D0403",
+  "D0404",
+  "D0405",
+  "D0406",
+  "D0407",
+  "D0408",
+  "D0409",
+  "D0410",
+  "D0411",
+  "D0412",
+  "D0413",
+  "D0414",
+  "D0415",
+  "D0416",
+  "D0417",
+  "D0418",
+  "D0419",
+  "D0420"
+ ],
+ "attempts": 1,
+ "seconds": 26.9,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0401": {
+   "audience": "trained",
+   "quote": "Psychological First Aid is designed for delivery by mental health and other disaster response workers",
+   "page": 9,
+   "note": ""
+  },
+  "D0402": {
+   "audience": "lay",
+   "quote": "Those landowners that remain often find themselves located near or even adjacent to expanding cities.",
+   "page": 2,
+   "note": ""
+  },
+  "D0403": {
+   "audience": "trained",
+   "quote": "FBMP helps program operators serve costeffective meals that are varied",
+   "page": 2,
+   "note": ""
+  },
+  "D0404": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Audience not stated in the extract."
+  },
+  "D0405": {
+   "audience": "official",
+   "quote": "This handbook has been developed primarily for the use of state, local, and some federal officials.",
+   "page": 3,
+   "note": ""
+  },
+  "D0406": {
+   "audience": "lay",
+   "quote": "Every livestock man knows that keeping animals healthy is a, major part of the production job",
+   "page": 17,
+   "note": ""
+  },
+  "D0407": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Risk assessment. The extract does not name its readers."
+  },
+  "D0408": {
+   "audience": "lay",
+   "quote": "This guide suggests things you can do to avoid your asthma triggers.",
+   "page": 2,
+   "note": ""
+  },
+  "D0409": {
+   "audience": "trained",
+   "quote": "The park management staff considered the following approaches to provide a permanent collection storage facility",
+   "page": 2,
+   "note": "Written for museum and park staff. Inferred from the content."
+  },
+  "D0410": {
+   "audience": "lay",
+   "quote": "A continuación se muestran consejos importantes para mantener su hogar protegido contra incendios.",
+   "page": 1,
+   "note": ""
+  },
+  "D0411": {
+   "audience": "lay",
+   "quote": "This guide describes the 7 most important ideas, or Essential Principles, about the ocean that everyone should know.",
+   "page": 4,
+   "note": ""
+  },
+  "D0412": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Audience not stated in the extract."
+  },
+  "D0413": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "The foreword and preface do not name a specific audience."
+  },
+  "D0414": {
+   "audience": "trained",
+   "quote": "Contact your regional/SO curator for examples of approved SOCS that show how different parks have written their statement.",
+   "page": 3,
+   "note": ""
+  },
+  "D0415": {
+   "audience": "lay",
+   "quote": "After an emergency or disaster, your tap water may not be available or safe to use.",
+   "page": 1,
+   "note": ""
+  },
+  "D0416": {
+   "audience": "lay",
+   "quote": "A producer must understand each of the three components, trees, forage, and livestock, and how they interact in order to be successful.",
+   "page": 3,
+   "note": ""
+  },
+  "D0417": {
+   "audience": "trained",
+   "quote": "Accession objects before you catalog them.",
+   "page": 3,
+   "note": ""
+  },
+  "D0418": {
+   "audience": "lay",
+   "quote": "Best Management Practices (BMPs) are carefully researched educational guides designed to address animal welfare and increase trappers",
+   "page": 2,
+   "note": ""
+  },
+  "D0419": {
+   "audience": "lay",
+   "quote": "Have a family plan that includes an emergency meeting place and shelter spaces.",
+   "page": 2,
+   "note": ""
+  },
+  "D0420": {
+   "audience": "lay",
+   "quote": "one of the many landowner objectives that agroforestry can support",
+   "page": 2,
+   "note": "Weak evidence. Audience inferred as landowners."
+  }
+ },
+ "raw_response": "```json\n[\n{\"doc\":\"D0401\",\"audience\":\"trained\",\"quote\":\"Psychological First Aid is designed for delivery by mental health and other disaster response workers\",\"page\":9},\n{\"doc\":\"D0402\",\"audience\":\"lay\",\"quote\":\"Those landowners that remain often find themselves located near or even adjacent to expanding cities.\",\"page\":2},\n{\"doc\":\"D0403\",\"audience\":\"trained\",\"quote\":\"FBMP helps program operators serve costeffective meals that are varied\",\"page\":2},\n{\"doc\":\"D0404\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Audience not stated in the extract.\"},\n{\"doc\":\"D0405\",\"audience\":\"official\",\"quote\":\"This handbook has been developed primarily for the use of state, local, and some federal officials.\",\"page\":3},\n{\"doc\":\"D0406\",\"audience\":\"lay\",\"quote\":\"Every livestock man knows that keeping animals healthy is a, major part of the production job\",\"page\":17},\n{\"doc\":\"D0407\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Risk assessment. The extract does not name its readers.\"},\n{\"doc\":\"D0408\",\"audience\":\"lay\",\"quote\":\"This guide suggests things you can do to avoid your asthma triggers.\",\"page\":2},\n{\"doc\":\"D0409\",\"audience\":\"trained\",\"quote\":\"The park management staff considered the following approaches to provide a permanent collection storage facility\",\"page\":2,\"note\":\"Written for museum and park staff. Inferred from the content.\"},\n{\"doc\":\"D0410\",\"audience\":\"lay\",\"quote\":\"A continuación se muestran consejos importantes para mantener su hogar protegido contra incendios.\",\"page\":1},\n{\"doc\":\"D0411\",\"audience\":\"lay\",\"quote\":\"This guide describes the 7 most important ideas, or Essential Principles, about the ocean that everyone should know.\",\"page\":4},\n{\"doc\":\"D0412\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Audience not stated in the extract.\"},\n{\"doc\":\"D0413\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"The foreword and preface do not name a specific audience.\"},\n{\"doc\":\"D0414\",\"audience\":\"trained\",\"quote\":\"Contact your regional/SO curator for examples of approved SOCS that show how different parks have written their statement.\",\"page\":3},\n{\"doc\":\"D0415\",\"audience\":\"lay\",\"quote\":\"After an emergency or disaster, your tap water may not be available or safe to use.\",\"page\":1},\n{\"doc\":\"D0416\",\"audience\":\"lay\",\"quote\":\"A producer must understand each of the three components, trees, forage, and livestock, and how they interact in order to be successful.\",\"page\":3},\n{\"doc\":\"D0417\",\"audience\":\"trained\",\"quote\":\"Accession objects before you catalog them.\",\"page\":3},\n{\"doc\":\"D0418\",\"audience\":\"lay\",\"quote\":\"Best Management Practices (BMPs) are carefully researched educational guides designed to address animal welfare and increase trappers\",\"page\":2},\n{\"doc\":\"D0419\",\"audience\":\"lay\",\"quote\":\"Have a family plan that includes an emergency meeting place and shelter spaces.\",\"page\":2},\n{\"doc\":\"D0420\",\"audience\":\"lay\",\"quote\":\"one of the many landowner objectives that agroforestry can support\",\"page\":2,\"note\":\"Weak evidence. Audience inferred as landowners.\"}\n]\n```\n"
+}

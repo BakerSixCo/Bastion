@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "claude",
+  "model": "claude-sonnet-5-5-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 36,
+ "docs": [
+  "D0701",
+  "D0702",
+  "D0703",
+  "D0704",
+  "D0705",
+  "D0706",
+  "D0707",
+  "D0708",
+  "D0709",
+  "D0710",
+  "D0711",
+  "D0712",
+  "D0713",
+  "D0714",
+  "D0715",
+  "D0716",
+  "D0717",
+  "D0718",
+  "D0719",
+  "D0720"
+ ],
+ "attempts": 1,
+ "seconds": 30.1,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0701": {
+   "audience": "lay",
+   "quote": "you can take steps now to protect yourself and your family",
+   "page": 1,
+   "note": ""
+  },
+  "D0702": {
+   "audience": "clinician",
+   "quote": "VA/DOD CLINICAL PRACTICE GUIDELINES Lipid Management for Cardiovascular Disease Risk Reduction Management Algorithm",
+   "page": 1,
+   "note": "Audience not stated; clinical practice guideline pocket card for prescribers (statin intensity, patient risk)."
+  },
+  "D0703": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Classification outline; no audience stated."
+  },
+  "D0704": {
+   "audience": "lay",
+   "quote": "Protect Yourself Filling, Moving and Placing Sandbags During Flooding Disasters",
+   "page": 1,
+   "note": ""
+  },
+  "D0705": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Classification outline; no audience stated."
+  },
+  "D0706": {
+   "audience": "lay",
+   "quote": "conocer las precauciones de seguridad alimentaria adecuadas que debe tomar antes, durante y después de un apagón eléctrico",
+   "page": 1,
+   "note": ""
+  },
+  "D0707": {
+   "audience": "lay",
+   "quote": "Think of all the things that people buy",
+   "page": 1,
+   "note": "General-reader consumer economics article."
+  },
+  "D0708": {
+   "audience": "lay",
+   "quote": "educational guides designed to address animal welfare and increase trappers’ efficiency and selectivity",
+   "page": 2,
+   "note": "Written for trappers (like hunters)."
+  },
+  "D0709": {
+   "audience": "lay",
+   "quote": "Improve income — Whether a grain, vegetable, hay, vine or orchard crop, net yields",
+   "page": 1,
+   "note": "Info sheet aimed at farm and landowners; audience implied."
+  },
+  "D0710": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Extracts give only title and credits; no audience stated."
+  },
+  "D0711": {
+   "audience": "official",
+   "quote": "The primary audiences for this planning guidance are federal, state, local, tribal, and territorial (FSLTT) emergency response planners at all levels and their leadership.",
+   "page": 11,
+   "note": ""
+  },
+  "D0712": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "No audience statement in extracts."
+  },
+  "D0713": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "No audience statement in extracts."
+  },
+  "D0714": {
+   "audience": "trained",
+   "quote": "The Navy Electricity and Electronics Training Series (NEETS) was developed for use by personnel in many electrical- and electronic-related Navy ratings.",
+   "page": 4,
+   "note": ""
+  },
+  "D0715": {
+   "audience": "trained",
+   "quote": "The principle audience for this publication is all members of the profession of arms.",
+   "page": 17,
+   "note": ""
+  },
+  "D0716": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "No audience statement in extracts."
+  },
+  "D0717": {
+   "audience": "official",
+   "quote": "After initial certification, the standards must be routinely recertified according to your agency’s measurement assurance policies.",
+   "page": 10,
+   "note": "Procedures for weights and measures agencies/inspectors."
+  },
+  "D0718": {
+   "audience": "lay",
+   "quote": "Heat Safety For You And Your Family.",
+   "page": 1,
+   "note": ""
+  },
+  "D0719": {
+   "audience": "trained",
+   "quote": "It is intended as a guide to the design, testing, operation, and manufacture of small-scale",
+   "page": 1,
+   "note": ""
+  },
+  "D0720": {
+   "audience": "official",
+   "quote": "These specifications are recommended for use by any meat product procuring activity.",
+   "page": 3,
+   "note": "Purchase specifications certified by AMS."
+  }
+ },
+ "raw_response": "[\n{\"doc\":\"D0701\",\"audience\":\"lay\",\"quote\":\"you can take steps now to protect yourself and your family\",\"page\":1},\n{\"doc\":\"D0702\",\"audience\":\"clinician\",\"quote\":\"VA/DOD CLINICAL PRACTICE GUIDELINES Lipid Management for Cardiovascular Disease Risk Reduction Management Algorithm\",\"page\":1,\"note\":\"Audience not stated; clinical practice guideline pocket card for prescribers (statin intensity, patient risk).\"},\n{\"doc\":\"D0703\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Classification outline; no audience stated.\"},\n{\"doc\":\"D0704\",\"audience\":\"lay\",\"quote\":\"Protect Yourself Filling, Moving and Placing Sandbags During Flooding Disasters\",\"page\":1},\n{\"doc\":\"D0705\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Classification outline; no audience stated.\"},\n{\"doc\":\"D0706\",\"audience\":\"lay\",\"quote\":\"conocer las precauciones de seguridad alimentaria adecuadas que debe tomar antes, durante y después de un apagón eléctrico\",\"page\":1},\n{\"doc\":\"D0707\",\"audience\":\"lay\",\"quote\":\"Think of all the things that people buy\",\"page\":1,\"note\":\"General-reader consumer economics article.\"},\n{\"doc\":\"D0708\",\"audience\":\"lay\",\"quote\":\"educational guides designed to address animal welfare and increase trappers’ efficiency and selectivity\",\"page\":2,\"note\":\"Written for trappers (like hunters).\"},\n{\"doc\":\"D0709\",\"audience\":\"lay\",\"quote\":\"Improve income — Whether a grain, vegetable, hay, vine or orchard crop, net yields\",\"page\":1,\"note\":\"Info sheet aimed at farm and landowners; audience implied.\"},\n{\"doc\":\"D0710\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Extracts give only title and credits; no audience stated.\"},\n{\"doc\":\"D0711\",\"audience\":\"official\",\"quote\":\"The primary audiences for this planning guidance are federal, state, local, tribal, and territorial (FSLTT) emergency response planners at all levels and their leadership.\",\"page\":11},\n{\"doc\":\"D0712\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"No audience statement in extracts.\"},\n{\"doc\":\"D0713\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"No audience statement in extracts.\"},\n{\"doc\":\"D0714\",\"audience\":\"trained\",\"quote\":\"The Navy Electricity and Electronics Training Series (NEETS) was developed for use by personnel in many electrical- and electronic-related Navy ratings.\",\"page\":4},\n{\"doc\":\"D0715\",\"audience\":\"trained\",\"quote\":\"The principle audience for this publication is all members of the profession of arms.\",\"page\":17},\n{\"doc\":\"D0716\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"No audience statement in extracts.\"},\n{\"doc\":\"D0717\",\"audience\":\"official\",\"quote\":\"After initial certification, the standards must be routinely recertified according to your agency’s measurement assurance policies.\",\"page\":10,\"note\":\"Procedures for weights and measures agencies/inspectors.\"},\n{\"doc\":\"D0718\",\"audience\":\"lay\",\"quote\":\"Heat Safety For You And Your Family.\",\"page\":1},\n{\"doc\":\"D0719\",\"audience\":\"trained\",\"quote\":\"It is intended as a guide to the design, testing, operation, and manufacture of small-scale\",\"page\":1},\n{\"doc\":\"D0720\",\"audience\":\"official\",\"quote\":\"These specifications are recommended for use by any meat product procuring activity.\",\"page\":3,\"note\":\"Purchase specifications certified by AMS.\"}\n]\n"
+}

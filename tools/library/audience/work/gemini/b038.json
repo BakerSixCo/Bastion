@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "gemini",
+  "model": "gemini-4-neon-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 38,
+ "docs": [
+  "D0741",
+  "D0742",
+  "D0743",
+  "D0744",
+  "D0745",
+  "D0746",
+  "D0747",
+  "D0748",
+  "D0749",
+  "D0750",
+  "D0751",
+  "D0752",
+  "D0753",
+  "D0754",
+  "D0755",
+  "D0756",
+  "D0757",
+  "D0758",
+  "D0759",
+  "D0760"
+ ],
+ "attempts": 1,
+ "seconds": 148.9,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0741": {
+   "audience": "lay",
+   "quote": "All this, and more, is described here in an effort to enlarge the knowledge and wisdom with which daily we face the demands of our personal lives",
+   "page": 6,
+   "note": "Foreword addresses general readers in their daily personal lives."
+  },
+  "D0742": {
+   "audience": "trained",
+   "quote": "A digital version of this CALL publication is available to view, download, or reproduce from the CALL restricted website, <https://call2.army.mil>.",
+   "page": 3,
+   "note": "US Army CALL handbook for military leaders and team members."
+  },
+  "D0743": {
+   "audience": "trained",
+   "quote": "this text will aid today’s, and future, mariners for years to come",
+   "page": 9,
+   "note": "Reference work for mariners and marine navigators."
+  },
+  "D0744": {
+   "audience": "official",
+   "quote": "Simulated loading conditions as recommended by the manufacturer and approved by the official with statutory authority",
+   "page": 7,
+   "note": "NIST Handbook 44 code and official test procedures enforced by statutory officials."
+  },
+  "D0745": {
+   "audience": "trained",
+   "quote": "This publication is designed specifically for the Soldier’s use on the range during training, and as a reference while deployed.",
+   "page": 20,
+   "note": "US Army training circular for Soldiers."
+  },
+  "D0746": {
+   "audience": "official",
+   "quote": "Regulations for Child Nutrition Programs (CNP) require that fluid milk be offered at each breakfast, lunch, or supper meal service.",
+   "page": 2,
+   "note": "Regulatory requirements binding Child Nutrition Program operators for reimbursement."
+  },
+  "D0747": {
+   "audience": "official",
+   "quote": "https://doi.org/10.6028/NIST.HB.133-2026 Handbook 133 – 2026 Chapter 4. Test Procedures – Packages Labeled by Count, Linear Measure, Area, Thickness, and Combinations of Quantities",
+   "page": 1,
+   "note": "Official NIST handbook of package-checking test procedures for inspectors."
+  },
+  "D0748": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Extract contains only map page headers with no statement of intended audience."
+  },
+  "D0749": {
+   "audience": "trained",
+   "quote": "NPS museum procedures require you to accession only objects that are appropriate to the park’s scope of collection.",
+   "page": 5,
+   "note": "NPS Museum Handbook chapter for museum and park staff."
+  },
+  "D0750": {
+   "audience": "lay",
+   "quote": "Production of high-value mushrooms on small diameter logs of almost any hardwood species enables a private forest landowner to utilize forest thinning",
+   "page": 1,
+   "note": "Agroforestry how-to note for private forest landowners and growers."
+  },
+  "D0751": {
+   "audience": "trained",
+   "quote": "Safe use of manually operated cross-cut sawing machines HSE information sheet Information Sheet No 36 (Revision 1) Scope This sheet gives information on cross-cut saws",
+   "page": 1,
+   "note": "Occupational machine-safety sheet for woodworking equipment operators."
+  },
+  "D0752": {
+   "audience": "trained",
+   "quote": "by talking with the landowner, making field observations, and consulting resource surveys.",
+   "page": 2,
+   "note": "Agroforestry planning note for advisers and planners working with landowners."
+  },
+  "D0753": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Raw tabular climate data with no statement of intended audience."
+  },
+  "D0754": {
+   "audience": "trained",
+   "quote": "The “Field Book for Describing and Sampling Soils,” often called the “Field Book,” is a National Cooperative Soil Survey (NCSS) standard.",
+   "page": 6,
+   "note": "Technical field standard for soil scientists and survey personnel."
+  },
+  "D0755": {
+   "audience": "trained",
+   "quote": "The NWCG Fire Behavior Field Reference Guide provides reference material to support decisionmaking for fire analysts using various tools and methodologies.",
+   "page": 2,
+   "note": "Field reference guide for fire analysts and fieldgoing fire managers."
+  },
+  "D0756": {
+   "audience": "lay",
+   "quote": "Conozca qué puede hacer para proteger a su familia de los peligros del CO.",
+   "page": 1,
+   "note": "Public safety fact sheet for families and households."
+  },
+  "D0757": {
+   "audience": "trained",
+   "quote": "This manual serves as a guide for Forest Service employees, volunteers, and cooperators who work in the backcountry to maintain Forest Service trail systems",
+   "page": 1,
+   "note": "Guide for Forest Service employees, volunteers, and cooperators in their role."
+  },
+  "D0758": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Extract discusses building code history and compliance options for historic buildings without stating the intended audience."
+  },
+  "D0759": {
+   "audience": "trained",
+   "quote": "Appendix S: Curatorial Care of Objects Made From Leather and Skin Products",
+   "page": 1,
+   "note": "NPS Museum Handbook appendix on curatorial care for museum staff."
+  },
+  "D0760": {
+   "audience": "trained",
+   "quote": "The curator provides the PSC with information drawn from self-assessments, the Scope of Collections Statement, Collection Management Plan (CMP), and other documents",
+   "page": 12,
+   "note": "NPS Museum Handbook chapter for museum curators and park staff."
+  }
+ },
+ "raw_response": "[\n  {\"doc\": \"D0741\", \"audience\": \"lay\", \"quote\": \"All this, and more, is described here in an effort to enlarge the knowledge and wisdom with which daily we face the demands of our personal lives\", \"page\": 6, \"note\": \"Foreword addresses general readers in their daily personal lives.\"},\n  {\"doc\": \"D0742\", \"audience\": \"trained\", \"quote\": \"A digital version of this CALL publication is available to view, download, or reproduce from the CALL restricted website, <https://call2.army.mil>.\", \"page\": 3, \"note\": \"US Army CALL handbook for military leaders and team members.\"},\n  {\"doc\": \"D0743\", \"audience\": \"trained\", \"quote\": \"this text will aid today’s, and future, mariners for years to come\", \"page\": 9, \"note\": \"Reference work for mariners and marine navigators.\"},\n  {\"doc\": \"D0744\", \"audience\": \"official\", \"quote\": \"Simulated loading conditions as recommended by the manufacturer and approved by the official with statutory authority\", \"page\": 7, \"note\": \"NIST Handbook 44 code and official test procedures enforced by statutory officials.\"},\n  {\"doc\": \"D0745\", \"audience\": \"trained\", \"quote\": \"This publication is designed specifically for the Soldier’s use on the range during training, and as a reference while deployed.\", \"page\": 20, \"note\": \"US Army training circular for Soldiers.\"},\n  {\"doc\": \"D0746\", \"audience\": \"official\", \"quote\": \"Regulations for Child Nutrition Programs (CNP) require that fluid milk be offered at each breakfast, lunch, or supper meal service.\", \"page\": 2, \"note\": \"Regulatory requirements binding Child Nutrition Program operators for reimbursement.\"},\n  {\"doc\": \"D0747\", \"audience\": \"official\", \"quote\": \"https://doi.org/10.6028/NIST.HB.133-2026 Handbook 133 – 2026 Chapter 4. Test Procedures – Packages Labeled by Count, Linear Measure, Area, Thickness, and Combinations of Quantities\", \"page\": 1, \"note\": \"Official NIST handbook of package-checking test procedures for inspectors.\"},\n  {\"doc\": \"D0748\", \"audience\": \"unknown\", \"quote\": \"\", \"page\": null, \"note\": \"Extract contains only map page headers with no statement of intended audience.\"},\n  {\"doc\": \"D0749\", \"audience\": \"trained\", \"quote\": \"NPS museum procedures require you to accession only objects that are appropriate to the park’s scope of collection.\", \"page\": 5, \"note\": \"NPS Museum Handbook chapter for museum and park staff.\"},\n  {\"doc\": \"D0750\", \"audience\": \"lay\", \"quote\": \"Production of high-value mushrooms on small diameter logs of almost any hardwood species enables a private forest landowner to utilize forest thinning\", \"page\": 1, \"note\": \"Agroforestry how-to note for private forest landowners and growers.\"},\n  {\"doc\": \"D0751\", \"audience\": \"trained\", \"quote\": \"Safe use of manually operated cross-cut sawing machines HSE information sheet Information Sheet No 36 (Revision 1) Scope This sheet gives information on cross-cut saws\", \"page\": 1, \"note\": \"Occupational machine-safety sheet for woodworking equipment operators.\"},\n  {\"doc\": \"D0752\", \"audience\": \"trained\", \"quote\": \"by talking with the landowner, making field observations, and consulting resource surveys.\", \"page\": 2, \"note\": \"Agroforestry planning note for advisers and planners working with landowners.\"},\n  {\"doc\": \"D0753\", \"audience\": \"unknown\", \"quote\": \"\", \"page\": null, \"note\": \"Raw tabular climate data with no statement of intended audience.\"},\n  {\"doc\": \"D0754\", \"audience\": \"trained\", \"quote\": \"The “Field Book for Describing and Sampling Soils,” often called the “Field Book,” is a National Cooperative Soil Survey (NCSS) standard.\", \"page\": 6, \"note\": \"Technical field standard for soil scientists and survey personnel.\"},\n  {\"doc\": \"D0755\", \"audience\": \"trained\", \"quote\": \"The NWCG Fire Behavior Field Reference Guide provides reference material to support decisionmaking for fire analysts using various tools and methodologies.\", \"page\": 2, \"note\": \"Field reference guide for fire analysts and fieldgoing fire managers.\"},\n  {\"doc\": \"D0756\", \"audience\": \"lay\", \"quote\": \"Conozca qué puede hacer para proteger a su familia de los peligros del CO.\", \"page\": 1, \"note\": \"Public safety fact sheet for families and households.\"},\n  {\"doc\": \"D0757\", \"audience\": \"trained\", \"quote\": \"This manual serves as a guide for Forest Service employees, volunteers, and cooperators who work in the backcountry to maintain Forest Service trail systems\", \"page\": 1, \"note\": \"Guide for Forest Service employees, volunteers, and cooperators in their role.\"},\n  {\"doc\": \"D0758\", \"audience\": \"unknown\", \"quote\": \"\", \"page\": null, \"note\": \"Extract discusses building code history and compliance options for historic buildings without stating the intended audience.\"},\n  {\"doc\": \"D0759\", \"audience\": \"trained\", \"quote\": \"Appendix S: Curatorial Care of Objects Made From Leather and Skin Products\", \"page\": 1, \"note\": \"NPS Museum Handbook appendix on curatorial care for museum staff.\"},\n  {\"doc\": \"D0760\", \"audience\": \"trained\", \"quote\": \"The curator provides the PSC with information drawn from self-assessments, the Scope of Collections Statement, Collection Management Plan (CMP), and other documents\", \"page\": 12, \"note\": \"NPS Museum Handbook chapter for museum curators and park staff.\"}\n]\n"
+}

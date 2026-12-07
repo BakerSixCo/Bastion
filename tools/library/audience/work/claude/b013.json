@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "claude",
+  "model": "claude-sonnet-5-5-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 13,
+ "docs": [
+  "D0241",
+  "D0242",
+  "D0243",
+  "D0244",
+  "D0245",
+  "D0246",
+  "D0247",
+  "D0248",
+  "D0249",
+  "D0250",
+  "D0251",
+  "D0252",
+  "D0253",
+  "D0254",
+  "D0255",
+  "D0256",
+  "D0257",
+  "D0258",
+  "D0259",
+  "D0260"
+ ],
+ "attempts": 1,
+ "seconds": 29.8,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0241": {
+   "audience": "lay",
+   "quote": "carefully researched educational guides designed to address animal welfare and increase trappers’ efficiency and selectivity",
+   "page": 2,
+   "note": ""
+  },
+  "D0242": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Case study; no audience stated."
+  },
+  "D0243": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Audience not clearly stated in extract."
+  },
+  "D0244": {
+   "audience": "trained",
+   "quote": "The first lesson in developing axmanship skills is becoming familiar with the parts of the tool.",
+   "page": 1,
+   "note": "Training manual for ax users."
+  },
+  "D0245": {
+   "audience": "official",
+   "quote": "the NRF Worker Safety and Health Support Annex can provide the technical assistance needed to help protect Federal, State, tribal, and local organizations’ response and recovery workers",
+   "page": 1,
+   "note": ""
+  },
+  "D0246": {
+   "audience": "trained",
+   "quote": "Do road transportation analysis to determine the optimum road system for an area, user needs, and to evaluate future options.",
+   "page": 2,
+   "note": "Field guide for road planners and engineers; audience implied."
+  },
+  "D0247": {
+   "audience": "lay",
+   "quote": "To the People of the State of New York:",
+   "page": 1,
+   "note": ""
+  },
+  "D0248": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Says 'general use' but names no specific audience."
+  },
+  "D0249": {
+   "audience": "trained",
+   "quote": "Implement procedures in this section in accordance with NPS Museum Standards for Firearms, Small Ammunition, Munitions, Artillery, and Non-Combat Explosives",
+   "page": 19,
+   "note": "Museum staff handbook."
+  },
+  "D0250": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Newsletter; audience not stated."
+  },
+  "D0251": {
+   "audience": "lay",
+   "quote": "Imagine this scenario: You decide to start saving at age 25, so you open an investment account that you want to add to each year.",
+   "page": 2,
+   "note": "Addresses general readers; audience implied."
+  },
+  "D0252": {
+   "audience": "trained",
+   "quote": "It is designed as a working and teaching tool for development workers in their field activities.",
+   "page": 8,
+   "note": ""
+  },
+  "D0253": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "No audience stated."
+  },
+  "D0254": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Outline only; no audience stated."
+  },
+  "D0255": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Constitution text; no audience stated."
+  },
+  "D0256": {
+   "audience": "lay",
+   "quote": "Protect Your Family From Lead in Your Home",
+   "page": 1,
+   "note": ""
+  },
+  "D0257": {
+   "audience": "lay",
+   "quote": "Flaggers should wear high-visibility clothing with a fluorescent background and made of retroreflective material.",
+   "page": 1,
+   "note": "Worker safety card; audience implied."
+  },
+  "D0258": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Newsletter; audience not stated."
+  },
+  "D0259": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Audience not clearly stated in extract."
+  },
+  "D0260": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Newsletter; audience not stated."
+  }
+ },
+ "raw_response": "[{\"doc\":\"D0241\",\"audience\":\"lay\",\"quote\":\"carefully researched educational guides designed to address animal welfare and increase trappers’ efficiency and selectivity\",\"page\":2},\n{\"doc\":\"D0242\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Case study; no audience stated.\"},\n{\"doc\":\"D0243\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Audience not clearly stated in extract.\"},\n{\"doc\":\"D0244\",\"audience\":\"trained\",\"quote\":\"The first lesson in developing axmanship skills is becoming familiar with the parts of the tool.\",\"page\":1,\"note\":\"Training manual for ax users.\"},\n{\"doc\":\"D0245\",\"audience\":\"official\",\"quote\":\"the NRF Worker Safety and Health Support Annex can provide the technical assistance needed to help protect Federal, State, tribal, and local organizations’ response and recovery workers\",\"page\":1},\n{\"doc\":\"D0246\",\"audience\":\"trained\",\"quote\":\"Do road transportation analysis to determine the optimum road system for an area, user needs, and to evaluate future options.\",\"page\":2,\"note\":\"Field guide for road planners and engineers; audience implied.\"},\n{\"doc\":\"D0247\",\"audience\":\"lay\",\"quote\":\"To the People of the State of New York:\",\"page\":1},\n{\"doc\":\"D0248\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Says 'general use' but names no specific audience.\"},\n{\"doc\":\"D0249\",\"audience\":\"trained\",\"quote\":\"Implement procedures in this section in accordance with NPS Museum Standards for Firearms, Small Ammunition, Munitions, Artillery, and Non-Combat Explosives\",\"page\":19,\"note\":\"Museum staff handbook.\"},\n{\"doc\":\"D0250\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Newsletter; audience not stated.\"},\n{\"doc\":\"D0251\",\"audience\":\"lay\",\"quote\":\"Imagine this scenario: You decide to start saving at age 25, so you open an investment account that you want to add to each year.\",\"page\":2,\"note\":\"Addresses general readers; audience implied.\"},\n{\"doc\":\"D0252\",\"audience\":\"trained\",\"quote\":\"It is designed as a working and teaching tool for development workers in their field activities.\",\"page\":8},\n{\"doc\":\"D0253\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"No audience stated.\"},\n{\"doc\":\"D0254\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Outline only; no audience stated.\"},\n{\"doc\":\"D0255\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Constitution text; no audience stated.\"},\n{\"doc\":\"D0256\",\"audience\":\"lay\",\"quote\":\"Protect Your Family From Lead in Your Home\",\"page\":1},\n{\"doc\":\"D0257\",\"audience\":\"lay\",\"quote\":\"Flaggers should wear high-visibility clothing with a fluorescent background and made of retroreflective material.\",\"page\":1,\"note\":\"Worker safety card; audience implied.\"},\n{\"doc\":\"D0258\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Newsletter; audience not stated.\"},\n{\"doc\":\"D0259\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Audience not clearly stated in extract.\"},\n{\"doc\":\"D0260\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Newsletter; audience not stated.\"}]\n"
+}

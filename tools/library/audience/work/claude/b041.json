@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "claude",
+  "model": "claude-sonnet-5-5-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 41,
+ "docs": [
+  "D0801",
+  "D0802",
+  "D0803",
+  "D0804",
+  "D0805",
+  "D0806",
+  "D0807",
+  "D0808",
+  "D0809",
+  "D0810",
+  "D0811",
+  "D0812",
+  "D0813",
+  "D0814",
+  "D0815",
+  "D0816",
+  "D0817",
+  "D0818",
+  "D0819",
+  "D0820"
+ ],
+ "attempts": 1,
+ "seconds": 27.1,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0801": {
+   "audience": "trained",
+   "quote": "WTWQ is written and designed at a level to help inform and educate your clients, including community members, landowners, youth, and others.",
+   "page": 2,
+   "note": "newsletter addresses natural resource professionals who have clients"
+  },
+  "D0802": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "data table with no stated audience"
+  },
+  "D0803": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "extract does not state an audience"
+  },
+  "D0804": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "newsletter extract does not state its audience"
+  },
+  "D0805": {
+   "audience": "lay",
+   "quote": "a guide for individuals and Communities",
+   "page": 1,
+   "note": ""
+  },
+  "D0806": {
+   "audience": "trained",
+   "quote": "This allows the mariner to look back and forth between the chart on the ECDIS display",
+   "page": 9,
+   "note": "written for mariners"
+  },
+  "D0807": {
+   "audience": "lay",
+   "quote": "To the People of the State of New York:",
+   "page": 1,
+   "note": ""
+  },
+  "D0808": {
+   "audience": "lay",
+   "quote": "Complete Guide to Home Canning",
+   "page": 1,
+   "note": ""
+  },
+  "D0809": {
+   "audience": "official",
+   "quote": "This code applies to devices used for the measurement of milk",
+   "page": 3,
+   "note": "code enforced by weights and measures officials"
+  },
+  "D0810": {
+   "audience": "lay",
+   "quote": "Dehydration means your body loses more fluids than you take in.",
+   "page": 1,
+   "note": ""
+  },
+  "D0811": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "audience not stated in extract"
+  },
+  "D0812": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "audience not clearly stated"
+  },
+  "D0813": {
+   "audience": "trained",
+   "quote": "has developed this information for the guidance of its employees, volunteers, partners, contractors, and cooperating Federal and State agencies",
+   "page": 3,
+   "note": ""
+  },
+  "D0814": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "newsletter with mixed content; audience not stated"
+  },
+  "D0815": {
+   "audience": "lay",
+   "quote": "Best Management Practices (BMPs) are carefully researched educational guides designed to address animal welfare and increase trappers’ efficiency and selectivity.",
+   "page": 2,
+   "note": ""
+  },
+  "D0816": {
+   "audience": "lay",
+   "quote": "provides a concise source of general industrial hygiene information for workers, employers, and occupational health professionals.",
+   "page": 7,
+   "note": ""
+  },
+  "D0817": {
+   "audience": "official",
+   "quote": "All transportation network measurement system indicating elements shall display for the purposes of identification the following information",
+   "page": 4,
+   "note": ""
+  },
+  "D0818": {
+   "audience": "lay",
+   "quote": "You can store vegetables and fruits without refrigeration in basements, cellars, outbuildings, and pits",
+   "page": 3,
+   "note": ""
+  },
+  "D0819": {
+   "audience": "trained",
+   "quote": "This volume is one of a two-volume series which sets forth the grounding, bonding, and shielding applications for communications electronics (C-E) equipments and facilities.",
+   "page": 3,
+   "note": ""
+  },
+  "D0820": {
+   "audience": "trained",
+   "quote": "designed to facilitate the practice of celestial navigation at sea by the Marcq Saint Hilaire or intercept method",
+   "page": 6,
+   "note": ""
+  }
+ },
+ "raw_response": "[{\"doc\":\"D0801\",\"audience\":\"trained\",\"quote\":\"WTWQ is written and designed at a level to help inform and educate your clients, including community members, landowners, youth, and others.\",\"page\":2,\"note\":\"newsletter addresses natural resource professionals who have clients\"},\n{\"doc\":\"D0802\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"data table with no stated audience\"},\n{\"doc\":\"D0803\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"extract does not state an audience\"},\n{\"doc\":\"D0804\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"newsletter extract does not state its audience\"},\n{\"doc\":\"D0805\",\"audience\":\"lay\",\"quote\":\"a guide for individuals and Communities\",\"page\":1},\n{\"doc\":\"D0806\",\"audience\":\"trained\",\"quote\":\"This allows the mariner to look back and forth between the chart on the ECDIS display\",\"page\":9,\"note\":\"written for mariners\"},\n{\"doc\":\"D0807\",\"audience\":\"lay\",\"quote\":\"To the People of the State of New York:\",\"page\":1},\n{\"doc\":\"D0808\",\"audience\":\"lay\",\"quote\":\"Complete Guide to Home Canning\",\"page\":1},\n{\"doc\":\"D0809\",\"audience\":\"official\",\"quote\":\"This code applies to devices used for the measurement of milk\",\"page\":3,\"note\":\"code enforced by weights and measures officials\"},\n{\"doc\":\"D0810\",\"audience\":\"lay\",\"quote\":\"Dehydration means your body loses more fluids than you take in.\",\"page\":1},\n{\"doc\":\"D0811\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"audience not stated in extract\"},\n{\"doc\":\"D0812\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"audience not clearly stated\"},\n{\"doc\":\"D0813\",\"audience\":\"trained\",\"quote\":\"has developed this information for the guidance of its employees, volunteers, partners, contractors, and cooperating Federal and State agencies\",\"page\":3},\n{\"doc\":\"D0814\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"newsletter with mixed content; audience not stated\"},\n{\"doc\":\"D0815\",\"audience\":\"lay\",\"quote\":\"Best Management Practices (BMPs) are carefully researched educational guides designed to address animal welfare and increase trappers’ efficiency and selectivity.\",\"page\":2},\n{\"doc\":\"D0816\",\"audience\":\"lay\",\"quote\":\"provides a concise source of general industrial hygiene information for workers, employers, and occupational health professionals.\",\"page\":7},\n{\"doc\":\"D0817\",\"audience\":\"official\",\"quote\":\"All transportation network measurement system indicating elements shall display for the purposes of identification the following information\",\"page\":4},\n{\"doc\":\"D0818\",\"audience\":\"lay\",\"quote\":\"You can store vegetables and fruits without refrigeration in basements, cellars, outbuildings, and pits\",\"page\":3},\n{\"doc\":\"D0819\",\"audience\":\"trained\",\"quote\":\"This volume is one of a two-volume series which sets forth the grounding, bonding, and shielding applications for communications electronics (C-E) equipments and facilities.\",\"page\":3},\n{\"doc\":\"D0820\",\"audience\":\"trained\",\"quote\":\"designed to facilitate the practice of celestial navigation at sea by the Marcq Saint Hilaire or intercept method\",\"page\":6}]\n"
+}

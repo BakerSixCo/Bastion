@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "claude",
+  "model": "claude-sonnet-5-5-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 9,
+ "docs": [
+  "D0161",
+  "D0162",
+  "D0163",
+  "D0164",
+  "D0165",
+  "D0166",
+  "D0167",
+  "D0168",
+  "D0169",
+  "D0170",
+  "D0171",
+  "D0172",
+  "D0173",
+  "D0174",
+  "D0175",
+  "D0176",
+  "D0177",
+  "D0178",
+  "D0179",
+  "D0180"
+ ],
+ "attempts": 1,
+ "seconds": 28.8,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0161": {
+   "audience": "trained",
+   "quote": "The Navy Electricity and Electronics Training Series (NEETS) was developed for use by personnel in many electrical and electronic-related Navy ratings.",
+   "page": 6,
+   "note": ""
+  },
+  "D0162": {
+   "audience": "lay",
+   "quote": "a landowner can use available space, time and resources more effectively.",
+   "page": 1,
+   "note": ""
+  },
+  "D0163": {
+   "audience": "official",
+   "quote": "This publication provides requirements for the program management, maintenance, inspection, test, certification, repair, alteration, operation, and/or use of weight handling equipment (WHE)",
+   "page": 29,
+   "note": ""
+  },
+  "D0164": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Extract does not name its readers."
+  },
+  "D0165": {
+   "audience": "trained",
+   "quote": "a comprehensive review of the International Code of Signals intended to meet the present day requirements of mariners",
+   "page": 4,
+   "note": ""
+  },
+  "D0166": {
+   "audience": "official",
+   "quote": "The licensee of the amateur station must make all necessary adjustments, including termination of transmissions, if harmful interference is caused.",
+   "page": 26,
+   "note": "Regulation text binding licensees."
+  },
+  "D0167": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Audience not stated in extract."
+  },
+  "D0168": {
+   "audience": "lay",
+   "quote": "FOR FIREARMS OWNERS",
+   "page": 2,
+   "note": ""
+  },
+  "D0169": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Audience not stated in extract."
+  },
+  "D0170": {
+   "audience": "lay",
+   "quote": "Workers in the marine cargo-handling industry are at risk of being struck by top/side handlers when working in marine terminals.",
+   "page": 1,
+   "note": "Plain-language worker safety card."
+  },
+  "D0171": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Readers not explicitly named in extract."
+  },
+  "D0172": {
+   "audience": "trained",
+   "quote": "projects aimed at improving student learning in developmental math courses.",
+   "page": 14,
+   "note": "College course textbook; audience inferred."
+  },
+  "D0173": {
+   "audience": "trained",
+   "quote": "Preplanning allows firefighters to:",
+   "page": 3,
+   "note": ""
+  },
+  "D0174": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Audience not stated in extract."
+  },
+  "D0175": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Described only as a general reference; readers not named."
+  },
+  "D0176": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Audience not clearly stated."
+  },
+  "D0177": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Audience not stated in extract."
+  },
+  "D0178": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Data table; no audience stated."
+  },
+  "D0179": {
+   "audience": "trained",
+   "quote": "This publication is intended for use by military engineer project crew leaders",
+   "page": 21,
+   "note": ""
+  },
+  "D0180": {
+   "audience": "lay",
+   "quote": "By reducing livestock stress, operators can realize direct economic savings.",
+   "page": 2,
+   "note": ""
+  }
+ },
+ "raw_response": "[\n{\"doc\":\"D0161\",\"audience\":\"trained\",\"quote\":\"The Navy Electricity and Electronics Training Series (NEETS) was developed for use by personnel in many electrical and electronic-related Navy ratings.\",\"page\":6},\n{\"doc\":\"D0162\",\"audience\":\"lay\",\"quote\":\"a landowner can use available space, time and resources more effectively.\",\"page\":1},\n{\"doc\":\"D0163\",\"audience\":\"official\",\"quote\":\"This publication provides requirements for the program management, maintenance, inspection, test, certification, repair, alteration, operation, and/or use of weight handling equipment (WHE)\",\"page\":29},\n{\"doc\":\"D0164\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Extract does not name its readers.\"},\n{\"doc\":\"D0165\",\"audience\":\"trained\",\"quote\":\"a comprehensive review of the International Code of Signals intended to meet the present day requirements of mariners\",\"page\":4},\n{\"doc\":\"D0166\",\"audience\":\"official\",\"quote\":\"The licensee of the amateur station must make all necessary adjustments, including termination of transmissions, if harmful interference is caused.\",\"page\":26,\"note\":\"Regulation text binding licensees.\"},\n{\"doc\":\"D0167\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Audience not stated in extract.\"},\n{\"doc\":\"D0168\",\"audience\":\"lay\",\"quote\":\"FOR FIREARMS OWNERS\",\"page\":2},\n{\"doc\":\"D0169\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Audience not stated in extract.\"},\n{\"doc\":\"D0170\",\"audience\":\"lay\",\"quote\":\"Workers in the marine cargo-handling industry are at risk of being struck by top/side handlers when working in marine terminals.\",\"page\":1,\"note\":\"Plain-language worker safety card.\"},\n{\"doc\":\"D0171\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Readers not explicitly named in extract.\"},\n{\"doc\":\"D0172\",\"audience\":\"trained\",\"quote\":\"projects aimed at improving student learning in developmental math courses.\",\"page\":14,\"note\":\"College course textbook; audience inferred.\"},\n{\"doc\":\"D0173\",\"audience\":\"trained\",\"quote\":\"Preplanning allows firefighters to:\",\"page\":3},\n{\"doc\":\"D0174\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Audience not stated in extract.\"},\n{\"doc\":\"D0175\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Described only as a general reference; readers not named.\"},\n{\"doc\":\"D0176\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Audience not clearly stated.\"},\n{\"doc\":\"D0177\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Audience not stated in extract.\"},\n{\"doc\":\"D0178\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Data table; no audience stated.\"},\n{\"doc\":\"D0179\",\"audience\":\"trained\",\"quote\":\"This publication is intended for use by military engineer project crew leaders\",\"page\":21},\n{\"doc\":\"D0180\",\"audience\":\"lay\",\"quote\":\"By reducing livestock stress, operators can realize direct economic savings.\",\"page\":2}\n]\n"
+}

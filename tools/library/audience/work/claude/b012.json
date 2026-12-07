@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "claude",
+  "model": "claude-sonnet-5-5-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 12,
+ "docs": [
+  "D0221",
+  "D0222",
+  "D0223",
+  "D0224",
+  "D0225",
+  "D0226",
+  "D0227",
+  "D0228",
+  "D0229",
+  "D0230",
+  "D0231",
+  "D0232",
+  "D0233",
+  "D0234",
+  "D0235",
+  "D0236",
+  "D0237",
+  "D0238",
+  "D0239",
+  "D0240"
+ ],
+ "attempts": 1,
+ "seconds": 11.4,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0221": {
+   "audience": "trained",
+   "quote": "Target audience and objectives The Compendium targets engineers, planners,",
+   "page": 19,
+   "note": "Engineers named first; planners also named, but the extract cuts off after that"
+  },
+  "D0222": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Scale table of effects; no audience stated"
+  },
+  "D0223": {
+   "audience": "lay",
+   "quote": "Complete Guide to Home Canning Guide 7 Preparing and Canning Jams and Jellies",
+   "page": 1,
+   "note": "Home canning guide, plainly written for households"
+  },
+  "D0224": {
+   "audience": "lay",
+   "quote": "The Toolkit is designed primarily for capacity building activities, especially for small-scale farmers and small and medium-scale entrepreneurs",
+   "page": 7,
+   "note": "Primary readers are small-scale farmers; policymakers are secondary"
+  },
+  "D0225": {
+   "audience": "lay",
+   "quote": "This book is written for the majority of Americans who, in a crisis threatening nuclear war, would want to improve their chances of surviving.",
+   "page": 17,
+   "note": ""
+  },
+  "D0226": {
+   "audience": "trained",
+   "quote": "rarely do these courses train Lieutenants and noncommissio",
+   "page": 4,
+   "note": "Army lessons-learned handbook for junior leaders and units; the extract is truncated"
+  },
+  "D0227": {
+   "audience": "trained",
+   "quote": "A guide to integrating plant, soil, and water relationships for drainage of irrigated lands.",
+   "page": 2,
+   "note": "Bureau of Reclamation technical manual; the audience is implied, not stated outright"
+  },
+  "D0228": {
+   "audience": "official",
+   "quote": "This document is intended only to provide clarity to industry regarding existing requirements under the regulations.",
+   "page": 4,
+   "note": "Regulatory guideline for establishments bound by the FSIS regulations"
+  },
+  "D0229": {
+   "audience": "official",
+   "quote": "This code applies to automatic bulk weighing systems, that is, weighing sys",
+   "page": 3,
+   "note": "Handbook of specifications and tolerances enforced by weights and measures officials"
+  },
+  "D0230": {
+   "audience": "lay",
+   "quote": "The purpose of this manual is to demonstrate how smallholder farmers and garden producers in tropical or semi-tropical climates can increase their production.",
+   "page": 4,
+   "note": ""
+  },
+  "D0231": {
+   "audience": "trained",
+   "quote": "Hydraulic Design Series Number 5 HYDRAULIC DESIGN OF HIGHWAY CULVERTS Third Edition",
+   "page": 1,
+   "note": "Engineering design manual; the audience is implied by the title and series"
+  },
+  "D0232": {
+   "audience": "clinician",
+   "quote": "US Army Physician Assistant Handbook",
+   "page": 2,
+   "note": "Handbook for Army physician assistants"
+  },
+  "D0233": {
+   "audience": "trained",
+   "quote": "Handling and dusting of museum property is performed only by staff who have received appropriate training.",
+   "page": 5,
+   "note": "Checklist completed by NPS park and museum staff"
+  },
+  "D0234": {
+   "audience": "trained",
+   "quote": "Buffer Planning Tools Conservation Buffers: Design Guidelines for Buffers, Corridors, and Greenways: This tool provides information on design considerations to match specific buffer goals",
+   "page": 3,
+   "note": "Agroforestry Notes technical series; the audience is implied, not stated"
+  },
+  "D0235": {
+   "audience": "lay",
+   "quote": "the advice and guidance provided in this Tech Note will assist property owners in complying with Federal tax requirements.",
+   "page": 4,
+   "note": "Property owners are the named audience"
+  },
+  "D0236": {
+   "audience": "lay",
+   "quote": "LEARN HOW YOU CAN USE AGROFORESTRY TO HELP POLLINATORS",
+   "page": 1,
+   "note": "Addresses landowners and the public directly"
+  },
+  "D0237": {
+   "audience": "clinician",
+   "quote": "Commissioned officers and warrant officers, including physician assistants (PAs), can be assigned as detailed IGs",
+   "page": 1,
+   "note": "Chapter of the Army PA Handbook"
+  },
+  "D0238": {
+   "audience": "trained",
+   "quote": "ENGINEERING GEOLOGY FIELD MANUAL SECOND EDITION VOLUME II 2001",
+   "page": 2,
+   "note": "Technical field manual for geologists and engineers; the audience is implied"
+  },
+  "D0239": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Technical note on planting guidelines; no audience stated"
+  },
+  "D0240": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "No audience stated; the Brief mentions architects and consultants only in passing"
+  }
+ },
+ "raw_response": "[{\"doc\":\"D0221\",\"audience\":\"trained\",\"quote\":\"Target audience and objectives The Compendium targets engineers, planners,\",\"page\":19,\"note\":\"Engineers named first; planners also named, but the extract cuts off after that\"},{\"doc\":\"D0222\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Scale table of effects; no audience stated\"},{\"doc\":\"D0223\",\"audience\":\"lay\",\"quote\":\"Complete Guide to Home Canning Guide 7 Preparing and Canning Jams and Jellies\",\"page\":1,\"note\":\"Home canning guide, plainly written for households\"},{\"doc\":\"D0224\",\"audience\":\"lay\",\"quote\":\"The Toolkit is designed primarily for capacity building activities, especially for small-scale farmers and small and medium-scale entrepreneurs\",\"page\":7,\"note\":\"Primary readers are small-scale farmers; policymakers are secondary\"},{\"doc\":\"D0225\",\"audience\":\"lay\",\"quote\":\"This book is written for the majority of Americans who, in a crisis threatening nuclear war, would want to improve their chances of surviving.\",\"page\":17},{\"doc\":\"D0226\",\"audience\":\"trained\",\"quote\":\"rarely do these courses train Lieutenants and noncommissio\",\"page\":4,\"note\":\"Army lessons-learned handbook for junior leaders and units; the extract is truncated\"},{\"doc\":\"D0227\",\"audience\":\"trained\",\"quote\":\"A guide to integrating plant, soil, and water relationships for drainage of irrigated lands.\",\"page\":2,\"note\":\"Bureau of Reclamation technical manual; the audience is implied, not stated outright\"},{\"doc\":\"D0228\",\"audience\":\"official\",\"quote\":\"This document is intended only to provide clarity to industry regarding existing requirements under the regulations.\",\"page\":4,\"note\":\"Regulatory guideline for establishments bound by the FSIS regulations\"},{\"doc\":\"D0229\",\"audience\":\"official\",\"quote\":\"This code applies to automatic bulk weighing systems, that is, weighing sys\",\"page\":3,\"note\":\"Handbook of specifications and tolerances enforced by weights and measures officials\"},{\"doc\":\"D0230\",\"audience\":\"lay\",\"quote\":\"The purpose of this manual is to demonstrate how smallholder farmers and garden producers in tropical or semi-tropical climates can increase their production.\",\"page\":4},{\"doc\":\"D0231\",\"audience\":\"trained\",\"quote\":\"Hydraulic Design Series Number 5 HYDRAULIC DESIGN OF HIGHWAY CULVERTS Third Edition\",\"page\":1,\"note\":\"Engineering design manual; the audience is implied by the title and series\"},{\"doc\":\"D0232\",\"audience\":\"clinician\",\"quote\":\"US Army Physician Assistant Handbook\",\"page\":2,\"note\":\"Handbook for Army physician assistants\"},{\"doc\":\"D0233\",\"audience\":\"trained\",\"quote\":\"Handling and dusting of museum property is performed only by staff who have received appropriate training.\",\"page\":5,\"note\":\"Checklist completed by NPS park and museum staff\"},{\"doc\":\"D0234\",\"audience\":\"trained\",\"quote\":\"Buffer Planning Tools Conservation Buffers: Design Guidelines for Buffers, Corridors, and Greenways: This tool provides information on design considerations to match specific buffer goals\",\"page\":3,\"note\":\"Agroforestry Notes technical series; the audience is implied, not stated\"},{\"doc\":\"D0235\",\"audience\":\"lay\",\"quote\":\"the advice and guidance provided in this Tech Note will assist property owners in complying with Federal tax requirements.\",\"page\":4,\"note\":\"Property owners are the named audience\"},{\"doc\":\"D0236\",\"audience\":\"lay\",\"quote\":\"LEARN HOW YOU CAN USE AGROFORESTRY TO HELP POLLINATORS\",\"page\":1,\"note\":\"Addresses landowners and the public directly\"},{\"doc\":\"D0237\",\"audience\":\"clinician\",\"quote\":\"Commissioned officers and warrant officers, including physician assistants (PAs), can be assigned as detailed IGs\",\"page\":1,\"note\":\"Chapter of the Army PA Handbook\"},{\"doc\":\"D0238\",\"audience\":\"trained\",\"quote\":\"ENGINEERING GEOLOGY FIELD MANUAL SECOND EDITION VOLUME II 2001\",\"page\":2,\"note\":\"Technical field manual for geologists and engineers; the audience is implied\"},{\"doc\":\"D0239\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Technical note on planting guidelines; no audience stated\"},{\"doc\":\"D0240\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"No audience stated; the Brief mentions architects and consultants only in passing\"}]\n"
+}

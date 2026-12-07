@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "gemini",
+  "model": "gemini-4-neon-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 41,
+ "docs": [
+  "D0801",
+  "D0802",
+  "D0803",
+  "D0804",
+  "D0805",
+  "D0806",
+  "D0807",
+  "D0808",
+  "D0809",
+  "D0810",
+  "D0811",
+  "D0812",
+  "D0813",
+  "D0814",
+  "D0815",
+  "D0816",
+  "D0817",
+  "D0818",
+  "D0819",
+  "D0820"
+ ],
+ "attempts": 1,
+ "seconds": 152.5,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0801": {
+   "audience": "trained",
+   "quote": "WTWQ is written and designed at a level to help inform and educate your clients, including community members, landowners, youth, and others.",
+   "page": 2,
+   "note": "Addresses natural resource professionals and advisers whose clients are landowners and community members."
+  },
+  "D0802": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Raw climatic normals data table with no audience statement."
+  },
+  "D0803": {
+   "audience": "trained",
+   "quote": "a user is now free to choose any convenient equation of physics that links the defining constants to the quantity intended to be measured.",
+   "page": 22,
+   "note": "Technical metrology standard written for scientists, physicists, and engineers realizing SI units."
+  },
+  "D0804": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Newsletter extract describes NAC and Canadian agroforestry programs without stating its own intended audience."
+  },
+  "D0805": {
+   "audience": "lay",
+   "quote": "a Climate-oriented approaCh for learnerS of all ageS a guide for individuals and Communities",
+   "page": 1,
+   "note": ""
+  },
+  "D0806": {
+   "audience": "trained",
+   "quote": "preserving night vision on a dimly lit bridge in the evening. This allows the mariner to look back and forth between the chart on the ECDIS display",
+   "page": 9,
+   "note": "Reference for mariners operating paper and ECDIS nautical charts on a ship bridge."
+  },
+  "D0807": {
+   "audience": "lay",
+   "quote": "For the Independent Journal. Author: Alexander Hamilton To the People of the State of New York:",
+   "page": 1,
+   "note": ""
+  },
+  "D0808": {
+   "audience": "lay",
+   "quote": "Complete Guide to Home Canning Guide 3 Selecting, Preparing, and Canning Tomatoes and Tomato Products",
+   "page": 1,
+   "note": ""
+  },
+  "D0809": {
+   "audience": "official",
+   "quote": "Handbook 44 – 2026 3.35. Milk Meters Section 3.35. Milk Meters A. Application A.1. General. – This code applies to devices used for the measurement of milk",
+   "page": 3,
+   "note": "Official NIST Handbook 44 weights-and-measures code enforced by inspectors."
+  },
+  "D0810": {
+   "audience": "lay",
+   "quote": "Dehydration means your body loses more fluids than you take in. If it's not treated, it can get worse and become a serious problem.",
+   "page": 1,
+   "note": ""
+  },
+  "D0811": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Preservation guidance on historic awnings; extract does not state whether aimed at building owners or design professionals."
+  },
+  "D0812": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Discusses silvopasture wild turkey habitat management without stating whether written for landowners or forestry advisers."
+  },
+  "D0813": {
+   "audience": "trained",
+   "quote": "has developed this information for the guidance of its employees, volunteers, partners, contractors, and cooperating Federal and State agencies",
+   "page": 3,
+   "note": "Forest Service trail manual for agency employees, volunteers in their role, contractors, and partners."
+  },
+  "D0814": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Newsletter extract describes agroforestry foods and systems without stating its intended readership."
+  },
+  "D0815": {
+   "audience": "lay",
+   "quote": "Best Management Practices (BMPs) are carefully researched educational guides designed to address animal welfare and increase trappers’ efficiency and selectivity.",
+   "page": 2,
+   "note": ""
+  },
+  "D0816": {
+   "audience": "trained",
+   "quote": "The NIOSH Pocket Guide to Chemical Hazards provides a concise source of general industrial hygiene information for workers, employers, and occupational health professionals.",
+   "page": 7,
+   "note": "Technical tabular industrial hygiene reference rather than plain-language worker tips."
+  },
+  "D0817": {
+   "audience": "official",
+   "quote": "data required by law to a weights and measures jurisdiction with statutory authority. S.1.3. Identification. – All transportation network measurement system indicating elements shall display",
+   "page": 4,
+   "note": "Official NIST Handbook 44 tentative weights-and-measures code."
+  },
+  "D0818": {
+   "audience": "lay",
+   "quote": "HOME AND GARDEN BULLETIN NO. ) 19",
+   "page": 1,
+   "note": ""
+  },
+  "D0819": {
+   "audience": "trained",
+   "quote": "MILITARY HANDBOOK GROUNDING, BONDING, AND SHIELDING FOR ELECTRONIC EQUIPMENTS AND FACILITIES",
+   "page": 1,
+   "note": ""
+  },
+  "D0820": {
+   "audience": "trained",
+   "quote": "This six-volume series of Sight Reduction Tables for Marine Navigation is designed to facilitate the practice of celestial navigation at sea by the Marcq Saint Hilaire or intercept method.",
+   "page": 6,
+   "note": ""
+  }
+ },
+ "raw_response": "```json\n[\n  {\n    \"doc\": \"D0801\",\n    \"audience\": \"trained\",\n    \"quote\": \"WTWQ is written and designed at a level to help inform and educate your clients, including community members, landowners, youth, and others.\",\n    \"page\": 2,\n    \"note\": \"Addresses natural resource professionals and advisers whose clients are landowners and community members.\"\n  },\n  {\n    \"doc\": \"D0802\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Raw climatic normals data table with no audience statement.\"\n  },\n  {\n    \"doc\": \"D0803\",\n    \"audience\": \"trained\",\n    \"quote\": \"a user is now free to choose any convenient equation of physics that links the defining constants to the quantity intended to be measured.\",\n    \"page\": 22,\n    \"note\": \"Technical metrology standard written for scientists, physicists, and engineers realizing SI units.\"\n  },\n  {\n    \"doc\": \"D0804\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Newsletter extract describes NAC and Canadian agroforestry programs without stating its own intended audience.\"\n  },\n  {\n    \"doc\": \"D0805\",\n    \"audience\": \"lay\",\n    \"quote\": \"a Climate-oriented approaCh for learnerS of all ageS a guide for individuals and Communities\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0806\",\n    \"audience\": \"trained\",\n    \"quote\": \"preserving night vision on a dimly lit bridge in the evening. This allows the mariner to look back and forth between the chart on the ECDIS display\",\n    \"page\": 9,\n    \"note\": \"Reference for mariners operating paper and ECDIS nautical charts on a ship bridge.\"\n  },\n  {\n    \"doc\": \"D0807\",\n    \"audience\": \"lay\",\n    \"quote\": \"For the Independent Journal. Author: Alexander Hamilton To the People of the State of New York:\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0808\",\n    \"audience\": \"lay\",\n    \"quote\": \"Complete Guide to Home Canning Guide 3 Selecting, Preparing, and Canning Tomatoes and Tomato Products\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0809\",\n    \"audience\": \"official\",\n    \"quote\": \"Handbook 44 – 2026 3.35. Milk Meters Section 3.35. Milk Meters A. Application A.1. General. – This code applies to devices used for the measurement of milk\",\n    \"page\": 3,\n    \"note\": \"Official NIST Handbook 44 weights-and-measures code enforced by inspectors.\"\n  },\n  {\n    \"doc\": \"D0810\",\n    \"audience\": \"lay\",\n    \"quote\": \"Dehydration means your body loses more fluids than you take in. If it's not treated, it can get worse and become a serious problem.\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0811\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Preservation guidance on historic awnings; extract does not state whether aimed at building owners or design professionals.\"\n  },\n  {\n    \"doc\": \"D0812\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Discusses silvopasture wild turkey habitat management without stating whether written for landowners or forestry advisers.\"\n  },\n  {\n    \"doc\": \"D0813\",\n    \"audience\": \"trained\",\n    \"quote\": \"has developed this information for the guidance of its employees, volunteers, partners, contractors, and cooperating Federal and State agencies\",\n    \"page\": 3,\n    \"note\": \"Forest Service trail manual for agency employees, volunteers in their role, contractors, and partners.\"\n  },\n  {\n    \"doc\": \"D0814\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Newsletter extract describes agroforestry foods and systems without stating its intended readership.\"\n  },\n  {\n    \"doc\": \"D0815\",\n    \"audience\": \"lay\",\n    \"quote\": \"Best Management Practices (BMPs) are carefully researched educational guides designed to address animal welfare and increase trappers’ efficiency and selectivity.\",\n    \"page\": 2\n  },\n  {\n    \"doc\": \"D0816\",\n    \"audience\": \"trained\",\n    \"quote\": \"The NIOSH Pocket Guide to Chemical Hazards provides a concise source of general industrial hygiene information for workers, employers, and occupational health professionals.\",\n    \"page\": 7,\n    \"note\": \"Technical tabular industrial hygiene reference rather than plain-language worker tips.\"\n  },\n  {\n    \"doc\": \"D0817\",\n    \"audience\": \"official\",\n    \"quote\": \"data required by law to a weights and measures jurisdiction with statutory authority. S.1.3. Identification. – All transportation network measurement system indicating elements shall display\",\n    \"page\": 4,\n    \"note\": \"Official NIST Handbook 44 tentative weights-and-measures code.\"\n  },\n  {\n    \"doc\": \"D0818\",\n    \"audience\": \"lay\",\n    \"quote\": \"HOME AND GARDEN BULLETIN NO. ) 19\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0819\",\n    \"audience\": \"trained\",\n    \"quote\": \"MILITARY HANDBOOK GROUNDING, BONDING, AND SHIELDING FOR ELECTRONIC EQUIPMENTS AND FACILITIES\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0820\",\n    \"audience\": \"trained\",\n    \"quote\": \"This six-volume series of Sight Reduction Tables for Marine Navigation is designed to facilitate the practice of celestial navigation at sea by the Marcq Saint Hilaire or intercept method.\",\n    \"page\": 6\n  }\n]\n```\n"
+}

@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "gemini",
+  "model": "gemini-4-neon-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 7,
+ "docs": [
+  "D0121",
+  "D0122",
+  "D0123",
+  "D0124",
+  "D0125",
+  "D0126",
+  "D0127",
+  "D0128",
+  "D0129",
+  "D0130",
+  "D0131",
+  "D0132",
+  "D0133",
+  "D0134",
+  "D0135",
+  "D0136",
+  "D0137",
+  "D0138",
+  "D0139",
+  "D0140"
+ ],
+ "attempts": 1,
+ "seconds": 284.8,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0121": {
+   "audience": "lay",
+   "quote": "Prior to Doing Hot Work • Always wear proper personal protective equipment (PPE) for the eyes, face, head, torso, extremities and respiratory system",
+   "page": 2,
+   "note": "OSHA QuickCard giving shipyard workers plain-language safety steps to protect themselves."
+  },
+  "D0122": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Describes living snow fences and NAC's mission without stating the brochure's intended reader."
+  },
+  "D0123": {
+   "audience": "lay",
+   "quote": "Conocer los primeros auxilios básicos y saber cuándo llamar al 911 puede ser útil para mantener la calma y actuar de manera rápida.",
+   "page": 1,
+   "note": "Plain-language consumer health overview of basic first aid and when to call 911."
+  },
+  "D0124": {
+   "audience": "trained",
+   "quote": "While in many cases the historic character of specific buildings would preclude the use of such a retrofit solution, it has applicability to many large-scale buildings",
+   "page": 6,
+   "note": "Technical preservation case study with architectural sections and custom extrusions for design and preservation professionals."
+  },
+  "D0125": {
+   "audience": "official",
+   "quote": "it is important for employers to ensure that exposed workers receive appropriate information about the hazards associated with lithium-ion batteries and that workers receive training",
+   "page": 3,
+   "note": "OSHA FactSheet addressing workplace hazard controls, Hazard Communication Standard coverage, and employer responsibilities."
+  },
+  "D0126": {
+   "audience": "trained",
+   "quote": "summarizes the series of steps from the example. These procedure boxes provide an easy reference for students.",
+   "page": 13,
+   "note": "College mathematics textbook for students and teachers."
+  },
+  "D0127": {
+   "audience": "lay",
+   "quote": "WINTER WEATHER SAFETY FOR YOU AND YOUR FAMILY",
+   "page": 1,
+   "note": "Household and family winter storm preparedness sheet."
+  },
+  "D0128": {
+   "audience": "trained",
+   "quote": "this text will aid today’s, and future, mariners for years to come",
+   "page": 9,
+   "note": "Reference manual for marine navigators and mariners."
+  },
+  "D0129": {
+   "audience": "official",
+   "quote": "this guidance is intended to provide planners with an achievable starting point by narrowing down the scope to just the most critical actions that a jurisdiction must execute",
+   "page": 10,
+   "note": "FEMA response guidance for emergency planners and SLTT jurisdictions."
+  },
+  "D0130": {
+   "audience": "lay",
+   "quote": "Best Management Practices (BMP) are carefully researched recommendations designed to address animal welfare and increase trappers’ efficiency and selectivity.",
+   "page": 2,
+   "note": "Recommendations written for trappers."
+  },
+  "D0131": {
+   "audience": "trained",
+   "quote": "First is “agroforestry illiteracy” in the natural resource professions. And second, is the lack of accounting for agroforestry land use in America. This issue of Inside Agroforestry highlights",
+   "page": 1,
+   "note": "Newsletter issue aimed at natural resource professionals and forestry assistance providers."
+  },
+  "D0132": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "States its purpose as a baseline primer on the electricity industry without naming the intended audience."
+  },
+  "D0133": {
+   "audience": "official",
+   "quote": "When applicable, the adjusting mechanism shall be readily accessible for purposes of affixing a security seal.",
+   "page": 7,
+   "note": "Official NIST Handbook 44 technical code and inspection specifications."
+  },
+  "D0134": {
+   "audience": "trained",
+   "quote": "This review is intended to aid the teacher, but not to prevent his asking other questions, or presenting different illustrations.",
+   "page": 14,
+   "note": "Arithmetic textbook with pedagogical instructions intended to aid the teacher."
+  },
+  "D0135": {
+   "audience": "lay",
+   "quote": "what is the role of one natural resource professional or landowner in this global debate? Well, we hope that this issue of Inside Agroforestry helps to explain",
+   "page": 1,
+   "note": "Names both natural resource professionals and landowners as primary readers."
+  },
+  "D0136": {
+   "audience": "lay",
+   "quote": "Tiles can usually be cleaned with a non-soap-based household floor cleaner, such as one of the commercial products intended for cleaning ceramic tile floors available on the market.",
+   "page": 9,
+   "note": "Plain-language historic tile care guidance covering private houses and household cleaners."
+  },
+  "D0137": {
+   "audience": "trained",
+   "quote": "©2026 Rice University. Textbook content produced by OpenStax is licensed under a Creative Commons Attribution Non-Commercial ShareAlike 4.0 International License",
+   "page": 4,
+   "note": "University precalculus textbook for students of a technical course."
+  },
+  "D0138": {
+   "audience": "official",
+   "quote": "by progressive measures, national and international, to secure their universal and effective recognition and observance, both among the peoples of Member States themselves",
+   "page": 2,
+   "note": "UN General Assembly declaration setting legal and human rights norms for Member States."
+  },
+  "D0139": {
+   "audience": "trained",
+   "quote": "The Unified Facilities Criteria (UFC) system is prescribed by MIL-STD 3007 and provides planning, design, construction, sustainment, restoration, and modernization criteria",
+   "page": 4,
+   "note": "DoD military engineering design and construction criteria for facility engineers and design professionals."
+  },
+  "D0140": {
+   "audience": "trained",
+   "quote": "FCC amateur radio Technician exam: questions with their correct answers (2026–2030 pool)",
+   "page": 1,
+   "note": "FCC licensing exam question pool for prospective amateur radio operators."
+  }
+ },
+ "raw_response": "[\n  {\n    \"doc\": \"D0121\",\n    \"audience\": \"lay\",\n    \"quote\": \"Prior to Doing Hot Work • Always wear proper personal protective equipment (PPE) for the eyes, face, head, torso, extremities and respiratory system\",\n    \"page\": 2,\n    \"note\": \"OSHA QuickCard giving shipyard workers plain-language safety steps to protect themselves.\"\n  },\n  {\n    \"doc\": \"D0122\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Describes living snow fences and NAC's mission without stating the brochure's intended reader.\"\n  },\n  {\n    \"doc\": \"D0123\",\n    \"audience\": \"lay\",\n    \"quote\": \"Conocer los primeros auxilios básicos y saber cuándo llamar al 911 puede ser útil para mantener la calma y actuar de manera rápida.\",\n    \"page\": 1,\n    \"note\": \"Plain-language consumer health overview of basic first aid and when to call 911.\"\n  },\n  {\n    \"doc\": \"D0124\",\n    \"audience\": \"trained\",\n    \"quote\": \"While in many cases the historic character of specific buildings would preclude the use of such a retrofit solution, it has applicability to many large-scale buildings\",\n    \"page\": 6,\n    \"note\": \"Technical preservation case study with architectural sections and custom extrusions for design and preservation professionals.\"\n  },\n  {\n    \"doc\": \"D0125\",\n    \"audience\": \"official\",\n    \"quote\": \"it is important for employers to ensure that exposed workers receive appropriate information about the hazards associated with lithium-ion batteries and that workers receive training\",\n    \"page\": 3,\n    \"note\": \"OSHA FactSheet addressing workplace hazard controls, Hazard Communication Standard coverage, and employer responsibilities.\"\n  },\n  {\n    \"doc\": \"D0126\",\n    \"audience\": \"trained\",\n    \"quote\": \"summarizes the series of steps from the example. These procedure boxes provide an easy reference for students.\",\n    \"page\": 13,\n    \"note\": \"College mathematics textbook for students and teachers.\"\n  },\n  {\n    \"doc\": \"D0127\",\n    \"audience\": \"lay\",\n    \"quote\": \"WINTER WEATHER SAFETY FOR YOU AND YOUR FAMILY\",\n    \"page\": 1,\n    \"note\": \"Household and family winter storm preparedness sheet.\"\n  },\n  {\n    \"doc\": \"D0128\",\n    \"audience\": \"trained\",\n    \"quote\": \"this text will aid today’s, and future, mariners for years to come\",\n    \"page\": 9,\n    \"note\": \"Reference manual for marine navigators and mariners.\"\n  },\n  {\n    \"doc\": \"D0129\",\n    \"audience\": \"official\",\n    \"quote\": \"this guidance is intended to provide planners with an achievable starting point by narrowing down the scope to just the most critical actions that a jurisdiction must execute\",\n    \"page\": 10,\n    \"note\": \"FEMA response guidance for emergency planners and SLTT jurisdictions.\"\n  },\n  {\n    \"doc\": \"D0130\",\n    \"audience\": \"lay\",\n    \"quote\": \"Best Management Practices (BMP) are carefully researched recommendations designed to address animal welfare and increase trappers’ efficiency and selectivity.\",\n    \"page\": 2,\n    \"note\": \"Recommendations written for trappers.\"\n  },\n  {\n    \"doc\": \"D0131\",\n    \"audience\": \"trained\",\n    \"quote\": \"First is “agroforestry illiteracy” in the natural resource professions. And second, is the lack of accounting for agroforestry land use in America. This issue of Inside Agroforestry highlights\",\n    \"page\": 1,\n    \"note\": \"Newsletter issue aimed at natural resource professionals and forestry assistance providers.\"\n  },\n  {\n    \"doc\": \"D0132\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"States its purpose as a baseline primer on the electricity industry without naming the intended audience.\"\n  },\n  {\n    \"doc\": \"D0133\",\n    \"audience\": \"official\",\n    \"quote\": \"When applicable, the adjusting mechanism shall be readily accessible for purposes of affixing a security seal.\",\n    \"page\": 7,\n    \"note\": \"Official NIST Handbook 44 technical code and inspection specifications.\"\n  },\n  {\n    \"doc\": \"D0134\",\n    \"audience\": \"trained\",\n    \"quote\": \"This review is intended to aid the teacher, but not to prevent his asking other questions, or presenting different illustrations.\",\n    \"page\": 14,\n    \"note\": \"Arithmetic textbook with pedagogical instructions intended to aid the teacher.\"\n  },\n  {\n    \"doc\": \"D0135\",\n    \"audience\": \"lay\",\n    \"quote\": \"what is the role of one natural resource professional or landowner in this global debate? Well, we hope that this issue of Inside Agroforestry helps to explain\",\n    \"page\": 1,\n    \"note\": \"Names both natural resource professionals and landowners as primary readers.\"\n  },\n  {\n    \"doc\": \"D0136\",\n    \"audience\": \"lay\",\n    \"quote\": \"Tiles can usually be cleaned with a non-soap-based household floor cleaner, such as one of the commercial products intended for cleaning ceramic tile floors available on the market.\",\n    \"page\": 9,\n    \"note\": \"Plain-language historic tile care guidance covering private houses and household cleaners.\"\n  },\n  {\n    \"doc\": \"D0137\",\n    \"audience\": \"trained\",\n    \"quote\": \"©2026 Rice University. Textbook content produced by OpenStax is licensed under a Creative Commons Attribution Non-Commercial ShareAlike 4.0 International License\",\n    \"page\": 4,\n    \"note\": \"University precalculus textbook for students of a technical course.\"\n  },\n  {\n    \"doc\": \"D0138\",\n    \"audience\": \"official\",\n    \"quote\": \"by progressive measures, national and international, to secure their universal and effective recognition and observance, both among the peoples of Member States themselves\",\n    \"page\": 2,\n    \"note\": \"UN General Assembly declaration setting legal and human rights norms for Member States.\"\n  },\n  {\n    \"doc\": \"D0139\",\n    \"audience\": \"trained\",\n    \"quote\": \"The Unified Facilities Criteria (UFC) system is prescribed by MIL-STD 3007 and provides planning, design, construction, sustainment, restoration, and modernization criteria\",\n    \"page\": 4,\n    \"note\": \"DoD military engineering design and construction criteria for facility engineers and design professionals.\"\n  },\n  {\n    \"doc\": \"D0140\",\n    \"audience\": \"trained\",\n    \"quote\": \"FCC amateur radio Technician exam: questions with their correct answers (2026–2030 pool)\",\n    \"page\": 1,\n    \"note\": \"FCC licensing exam question pool for prospective amateur radio operators.\"\n  }\n]\n"
+}

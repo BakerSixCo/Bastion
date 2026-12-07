@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "claude",
+  "model": "claude-sonnet-5-5-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 17,
+ "docs": [
+  "D0321",
+  "D0322",
+  "D0323",
+  "D0324",
+  "D0325",
+  "D0326",
+  "D0327",
+  "D0328",
+  "D0329",
+  "D0330",
+  "D0331",
+  "D0332",
+  "D0333",
+  "D0334",
+  "D0335",
+  "D0336",
+  "D0337",
+  "D0338",
+  "D0339",
+  "D0340"
+ ],
+ "attempts": 1,
+ "seconds": 29.5,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0321": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Case-study tech note; no stated reader."
+  },
+  "D0322": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Fact sheet on product renaming; audience not stated."
+  },
+  "D0323": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Excerpts give no explicit intended reader."
+  },
+  "D0324": {
+   "audience": "lay",
+   "quote": "If you have been diagnosed with high blood pressure, it is important that you continue your treatment plan.",
+   "page": 1,
+   "note": ""
+  },
+  "D0325": {
+   "audience": "trained",
+   "quote": "contractors, and Federal agency managers in identifying the causes of ornamental plaster failure, specifying repair and replacement techniques and engaging qualified professionals to do the work.",
+   "page": 3,
+   "note": "Purpose sentence is truncated; the named readers are design and construction professionals."
+  },
+  "D0326": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Glossary appendix; audience not stated."
+  },
+  "D0327": {
+   "audience": "trained",
+   "quote": "Clients often say that if they could just see a picture of the proposed action, then they could make a decision.",
+   "page": 1,
+   "note": "Written for agroforestry planners and advisers who work with clients."
+  },
+  "D0328": {
+   "audience": "trained",
+   "quote": "Is this right for operators you may work with?",
+   "page": 2,
+   "note": "Newsletter addresses advisers and partners who work with operators."
+  },
+  "D0329": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Classification outline; audience not stated."
+  },
+  "D0330": {
+   "audience": "lay",
+   "quote": "Stay at least 10 feet (3 meters) away from overhead wires during cleanup and other activities.",
+   "page": 1,
+   "note": "Plain-language worker safety card."
+  },
+  "D0331": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Case-study tech note; no stated reader."
+  },
+  "D0332": {
+   "audience": "trained",
+   "quote": "Guides oom Use - Guides (For Teachers) (052)",
+   "page": 1,
+   "note": "Peace Corps ICE guide; the catalog record marks it as a guide for teachers."
+  },
+  "D0333": {
+   "audience": "lay",
+   "quote": "If you or someone you care about must venture outdoors during extreme cold this winter, dress in layers.",
+   "page": 1,
+   "note": ""
+  },
+  "D0334": {
+   "audience": "official",
+   "quote": "This guidance provides health protection organisations in England with principles to support local health protection system responses to outbreaks of communicable disease.",
+   "page": 1,
+   "note": ""
+  },
+  "D0335": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Maps only; no audience text."
+  },
+  "D0336": {
+   "audience": "lay",
+   "quote": "As an operator, you have a responsibility to maintain certain standards of cleanliness and ensure the integrity of the products that are delivered to your customers.",
+   "page": 1,
+   "note": "Addressed to small-business deer processors."
+  },
+  "D0337": {
+   "audience": "official",
+   "quote": "This code applies to near-infrared (NIR) grain analyzers; that is, devices used",
+   "page": 3,
+   "note": "Regulatory code of specifications and tolerances."
+  },
+  "D0338": {
+   "audience": "clinician",
+   "quote": "Care provided to Military Working Dogs (MWDs) in an operational environment may be provided by veterinary and human healthcare providers.",
+   "page": 2,
+   "note": ""
+  },
+  "D0339": {
+   "audience": "trained",
+   "quote": "Self-Check questions are not simple look-up questions. They push the student to think beyond what is said in the text.",
+   "page": 20,
+   "note": "Non-medical college course textbook."
+  },
+  "D0340": {
+   "audience": "trained",
+   "quote": "With appropriate training by a conservator, collections management staff can be trained to coat metals with wax.",
+   "page": 12,
+   "note": "Museum staff handbook."
+  }
+ },
+ "raw_response": "[\n{\"doc\":\"D0321\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Case-study tech note; no stated reader.\"},\n{\"doc\":\"D0322\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Fact sheet on product renaming; audience not stated.\"},\n{\"doc\":\"D0323\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Excerpts give no explicit intended reader.\"},\n{\"doc\":\"D0324\",\"audience\":\"lay\",\"quote\":\"If you have been diagnosed with high blood pressure, it is important that you continue your treatment plan.\",\"page\":1},\n{\"doc\":\"D0325\",\"audience\":\"trained\",\"quote\":\"contractors, and Federal agency managers in identifying the causes of ornamental plaster failure, specifying repair and replacement techniques and engaging qualified professionals to do the work.\",\"page\":3,\"note\":\"Purpose sentence is truncated; the named readers are design and construction professionals.\"},\n{\"doc\":\"D0326\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Glossary appendix; audience not stated.\"},\n{\"doc\":\"D0327\",\"audience\":\"trained\",\"quote\":\"Clients often say that if they could just see a picture of the proposed action, then they could make a decision.\",\"page\":1,\"note\":\"Written for agroforestry planners and advisers who work with clients.\"},\n{\"doc\":\"D0328\",\"audience\":\"trained\",\"quote\":\"Is this right for operators you may work with?\",\"page\":2,\"note\":\"Newsletter addresses advisers and partners who work with operators.\"},\n{\"doc\":\"D0329\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Classification outline; audience not stated.\"},\n{\"doc\":\"D0330\",\"audience\":\"lay\",\"quote\":\"Stay at least 10 feet (3 meters) away from overhead wires during cleanup and other activities.\",\"page\":1,\"note\":\"Plain-language worker safety card.\"},\n{\"doc\":\"D0331\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Case-study tech note; no stated reader.\"},\n{\"doc\":\"D0332\",\"audience\":\"trained\",\"quote\":\"Guides oom Use - Guides (For Teachers) (052)\",\"page\":1,\"note\":\"Peace Corps ICE guide; the catalog record marks it as a guide for teachers.\"},\n{\"doc\":\"D0333\",\"audience\":\"lay\",\"quote\":\"If you or someone you care about must venture outdoors during extreme cold this winter, dress in layers.\",\"page\":1},\n{\"doc\":\"D0334\",\"audience\":\"official\",\"quote\":\"This guidance provides health protection organisations in England with principles to support local health protection system responses to outbreaks of communicable disease.\",\"page\":1},\n{\"doc\":\"D0335\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Maps only; no audience text.\"},\n{\"doc\":\"D0336\",\"audience\":\"lay\",\"quote\":\"As an operator, you have a responsibility to maintain certain standards of cleanliness and ensure the integrity of the products that are delivered to your customers.\",\"page\":1,\"note\":\"Addressed to small-business deer processors.\"},\n{\"doc\":\"D0337\",\"audience\":\"official\",\"quote\":\"This code applies to near-infrared (NIR) grain analyzers; that is, devices used\",\"page\":3,\"note\":\"Regulatory code of specifications and tolerances.\"},\n{\"doc\":\"D0338\",\"audience\":\"clinician\",\"quote\":\"Care provided to Military Working Dogs (MWDs) in an operational environment may be provided by veterinary and human healthcare providers.\",\"page\":2},\n{\"doc\":\"D0339\",\"audience\":\"trained\",\"quote\":\"Self-Check questions are not simple look-up questions. They push the student to think beyond what is said in the text.\",\"page\":20,\"note\":\"Non-medical college course textbook.\"},\n{\"doc\":\"D0340\",\"audience\":\"trained\",\"quote\":\"With appropriate training by a conservator, collections management staff can be trained to coat metals with wax.\",\"page\":12,\"note\":\"Museum staff handbook.\"}\n]\n"
+}

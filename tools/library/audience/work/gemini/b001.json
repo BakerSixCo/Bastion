@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "gemini",
+  "model": "gemini-4-neon-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 1,
+ "docs": [
+  "D0001",
+  "D0002",
+  "D0003",
+  "D0004",
+  "D0005",
+  "D0006",
+  "D0007",
+  "D0008",
+  "D0009",
+  "D0010",
+  "D0011",
+  "D0012",
+  "D0013",
+  "D0014",
+  "D0015",
+  "D0016",
+  "D0017",
+  "D0018",
+  "D0019",
+  "D0020"
+ ],
+ "attempts": 1,
+ "seconds": 218.8,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0001": {
+   "audience": "lay",
+   "quote": "It is therefore a book for city people as well as for farmers.",
+   "page": 8,
+   "note": "Yearbook of Agriculture preface names city people and farmers."
+  },
+  "D0002": {
+   "audience": "trained",
+   "quote": "It is important that CNP operators are aware of the yields for food items that industry uses for determining the meal pattern contribution",
+   "page": 5,
+   "note": "Written for Child Nutrition Program operators planning menus and food purchases."
+  },
+  "D0003": {
+   "audience": "trained",
+   "quote": "The Museum Handbook, Part II, Museum Records, tells you about the records you need to manage National Park Service (NPS) museum collections.",
+   "page": 2,
+   "note": "Handbook for NPS museum and park staff."
+  },
+  "D0004": {
+   "audience": "official",
+   "quote": "A.1. General. – This code applies to rigid measures of capacity designed for general and repeated use in the measurement of solids",
+   "page": 3,
+   "note": "NIST Handbook 44 official weights-and-measures code."
+  },
+  "D0005": {
+   "audience": "lay",
+   "quote": "As with all silvopasture systems, the producer will need to monitor forage condition and tree growth to determine when to prune or thin the trees for optimal forage production.",
+   "page": 2,
+   "note": "Agricultural information sheet for farmers/producers."
+  },
+  "D0006": {
+   "audience": "lay",
+   "quote": "Alternative, specialty crops provide a product for landowners and are also great for pollinators.",
+   "page": 3,
+   "note": "Step-by-step agricultural bulletin for farmers and landowners."
+  },
+  "D0007": {
+   "audience": "official",
+   "quote": "The following text is a transcription of the first ten amendments to the Constitution in their original form.",
+   "page": 1,
+   "note": "Constitutional amendments (binding legal text)."
+  },
+  "D0008": {
+   "audience": "trained",
+   "quote": "Pilot Charts and the NGA World Chart, Series 1145, which portray ocean routes worldwide. Any of these products may be used to assist the user in planning a voyage.",
+   "page": 2,
+   "note": "NGA maritime navigation reference for mariners and voyage planners."
+  },
+  "D0009": {
+   "audience": "lay",
+   "quote": "Check the condition of your well. Make sure there is no exposed or damaged wiring. If you notice any damage, call a professional before the disinfection process.",
+   "page": 2,
+   "note": "EPA guidance for private household well owners."
+  },
+  "D0010": {
+   "audience": "trained",
+   "quote": "resources professionals when providing tech- nical assistance to a producer in establishing and maintaining agroforestry systems",
+   "page": 1,
+   "note": "Technical note for natural resources professionals advising producers."
+  },
+  "D0011": {
+   "audience": "trained",
+   "quote": "We intend to submit a journal article on this matter which, if and when accepted, would replace this report as the authoritative reference for the computations",
+   "page": 17,
+   "note": "Technical methodology report for climate scientists and researchers."
+  },
+  "D0012": {
+   "audience": "trained",
+   "quote": "Examples are placed strategically throughout the text to show students the step-by-step process of interpreting and solving statistical problems.",
+   "page": 14,
+   "note": "College statistics course textbook for students and instructors."
+  },
+  "D0013": {
+   "audience": "official",
+   "quote": "2.2. Audience This document is intended primarily for experts and authorities having jurisdiction in wildfire evacuation planning",
+   "page": 15,
+   "note": "Wildfire evacuation planning guidance for emergency managers and FSLTT authorities."
+  },
+  "D0014": {
+   "audience": "lay",
+   "quote": "Its aim is to give complete, practical discussions of one topic in clear (but not elementary) language. It is prepared primarily for American farmers",
+   "page": 10,
+   "note": "Yearbook of Agriculture preface states it is prepared primarily for farmers."
+  },
+  "D0015": {
+   "audience": "lay",
+   "quote": "If your family gets drinking water from your own well, do you know if your water is safe to drink?",
+   "page": 3,
+   "note": "EPA pamphlet for families using household wells."
+  },
+  "D0016": {
+   "audience": "official",
+   "quote": "General Code. – This code applies to grain moisture meters, that is, devices used to indicate directly the moisture content of cereal grain and oil seeds.",
+   "page": 3,
+   "note": "NIST Handbook 44 official weights-and-measures code."
+  },
+  "D0017": {
+   "audience": "trained",
+   "quote": "It is described in the following sections, with some liberty taken in making minor refinements for the benefit of others wishing to use it.",
+   "page": 1,
+   "note": "NPS Preservation Tech Note for historic preservation and renovation professionals."
+  },
+  "D0018": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Extract is a history chapter; text does not state or make plain the intended audience."
+  },
+  "D0019": {
+   "audience": "trained",
+   "quote": "This manual supplies engineer officers and noncommissioned officers with doctrinal tenets and technical facts concerning the use and management of soils during military construction.",
+   "page": 16,
+   "note": "Military technical manual for engineer officers and NCOs."
+  },
+  "D0020": {
+   "audience": "official",
+   "quote": "§ 15.1 47 CFR Ch. I (10–1–25 Edition)",
+   "page": 3,
+   "note": "Code of Federal Regulations text (FCC Part 15)."
+  }
+ },
+ "raw_response": "[\n  {\n    \"doc\": \"D0001\",\n    \"audience\": \"lay\",\n    \"quote\": \"It is therefore a book for city people as well as for farmers.\",\n    \"page\": 8,\n    \"note\": \"Yearbook of Agriculture preface names city people and farmers.\"\n  },\n  {\n    \"doc\": \"D0002\",\n    \"audience\": \"trained\",\n    \"quote\": \"It is important that CNP operators are aware of the yields for food items that industry uses for determining the meal pattern contribution\",\n    \"page\": 5,\n    \"note\": \"Written for Child Nutrition Program operators planning menus and food purchases.\"\n  },\n  {\n    \"doc\": \"D0003\",\n    \"audience\": \"trained\",\n    \"quote\": \"The Museum Handbook, Part II, Museum Records, tells you about the records you need to manage National Park Service (NPS) museum collections.\",\n    \"page\": 2,\n    \"note\": \"Handbook for NPS museum and park staff.\"\n  },\n  {\n    \"doc\": \"D0004\",\n    \"audience\": \"official\",\n    \"quote\": \"A.1. General. – This code applies to rigid measures of capacity designed for general and repeated use in the measurement of solids\",\n    \"page\": 3,\n    \"note\": \"NIST Handbook 44 official weights-and-measures code.\"\n  },\n  {\n    \"doc\": \"D0005\",\n    \"audience\": \"lay\",\n    \"quote\": \"As with all silvopasture systems, the producer will need to monitor forage condition and tree growth to determine when to prune or thin the trees for optimal forage production.\",\n    \"page\": 2,\n    \"note\": \"Agricultural information sheet for farmers/producers.\"\n  },\n  {\n    \"doc\": \"D0006\",\n    \"audience\": \"lay\",\n    \"quote\": \"Alternative, specialty crops provide a product for landowners and are also great for pollinators.\",\n    \"page\": 3,\n    \"note\": \"Step-by-step agricultural bulletin for farmers and landowners.\"\n  },\n  {\n    \"doc\": \"D0007\",\n    \"audience\": \"official\",\n    \"quote\": \"The following text is a transcription of the first ten amendments to the Constitution in their original form.\",\n    \"page\": 1,\n    \"note\": \"Constitutional amendments (binding legal text).\"\n  },\n  {\n    \"doc\": \"D0008\",\n    \"audience\": \"trained\",\n    \"quote\": \"Pilot Charts and the NGA World Chart, Series 1145, which portray ocean routes worldwide. Any of these products may be used to assist the user in planning a voyage.\",\n    \"page\": 2,\n    \"note\": \"NGA maritime navigation reference for mariners and voyage planners.\"\n  },\n  {\n    \"doc\": \"D0009\",\n    \"audience\": \"lay\",\n    \"quote\": \"Check the condition of your well. Make sure there is no exposed or damaged wiring. If you notice any damage, call a professional before the disinfection process.\",\n    \"page\": 2,\n    \"note\": \"EPA guidance for private household well owners.\"\n  },\n  {\n    \"doc\": \"D0010\",\n    \"audience\": \"trained\",\n    \"quote\": \"resources professionals when providing tech- nical assistance to a producer in establishing and maintaining agroforestry systems\",\n    \"page\": 1,\n    \"note\": \"Technical note for natural resources professionals advising producers.\"\n  },\n  {\n    \"doc\": \"D0011\",\n    \"audience\": \"trained\",\n    \"quote\": \"We intend to submit a journal article on this matter which, if and when accepted, would replace this report as the authoritative reference for the computations\",\n    \"page\": 17,\n    \"note\": \"Technical methodology report for climate scientists and researchers.\"\n  },\n  {\n    \"doc\": \"D0012\",\n    \"audience\": \"trained\",\n    \"quote\": \"Examples are placed strategically throughout the text to show students the step-by-step process of interpreting and solving statistical problems.\",\n    \"page\": 14,\n    \"note\": \"College statistics course textbook for students and instructors.\"\n  },\n  {\n    \"doc\": \"D0013\",\n    \"audience\": \"official\",\n    \"quote\": \"2.2. Audience This document is intended primarily for experts and authorities having jurisdiction in wildfire evacuation planning\",\n    \"page\": 15,\n    \"note\": \"Wildfire evacuation planning guidance for emergency managers and FSLTT authorities.\"\n  },\n  {\n    \"doc\": \"D0014\",\n    \"audience\": \"lay\",\n    \"quote\": \"Its aim is to give complete, practical discussions of one topic in clear (but not elementary) language. It is prepared primarily for American farmers\",\n    \"page\": 10,\n    \"note\": \"Yearbook of Agriculture preface states it is prepared primarily for farmers.\"\n  },\n  {\n    \"doc\": \"D0015\",\n    \"audience\": \"lay\",\n    \"quote\": \"If your family gets drinking water from your own well, do you know if your water is safe to drink?\",\n    \"page\": 3,\n    \"note\": \"EPA pamphlet for families using household wells.\"\n  },\n  {\n    \"doc\": \"D0016\",\n    \"audience\": \"official\",\n    \"quote\": \"General Code. – This code applies to grain moisture meters, that is, devices used to indicate directly the moisture content of cereal grain and oil seeds.\",\n    \"page\": 3,\n    \"note\": \"NIST Handbook 44 official weights-and-measures code.\"\n  },\n  {\n    \"doc\": \"D0017\",\n    \"audience\": \"trained\",\n    \"quote\": \"It is described in the following sections, with some liberty taken in making minor refinements for the benefit of others wishing to use it.\",\n    \"page\": 1,\n    \"note\": \"NPS Preservation Tech Note for historic preservation and renovation professionals.\"\n  },\n  {\n    \"doc\": \"D0018\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Extract is a history chapter; text does not state or make plain the intended audience.\"\n  },\n  {\n    \"doc\": \"D0019\",\n    \"audience\": \"trained\",\n    \"quote\": \"This manual supplies engineer officers and noncommissioned officers with doctrinal tenets and technical facts concerning the use and management of soils during military construction.\",\n    \"page\": 16,\n    \"note\": \"Military technical manual for engineer officers and NCOs.\"\n  },\n  {\n    \"doc\": \"D0020\",\n    \"audience\": \"official\",\n    \"quote\": \"§ 15.1 47 CFR Ch. I (10–1–25 Edition)\",\n    \"page\": 3,\n    \"note\": \"Code of Federal Regulations text (FCC Part 15).\"\n  }\n]\n"
+}

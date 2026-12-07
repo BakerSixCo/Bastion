@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "gemini",
+  "model": "gemini-4-neon-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 19,
+ "docs": [
+  "D0361",
+  "D0362",
+  "D0363",
+  "D0364",
+  "D0365",
+  "D0366",
+  "D0367",
+  "D0368",
+  "D0369",
+  "D0370",
+  "D0371",
+  "D0372",
+  "D0373",
+  "D0374",
+  "D0375",
+  "D0376",
+  "D0377",
+  "D0378",
+  "D0379",
+  "D0380"
+ ],
+ "attempts": 1,
+ "seconds": 232.9,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0361": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Extract describes silvopasture conversion as a technical note but does not state whether it is for landowners/ranchers or forestry/extension advisers."
+  },
+  "D0362": {
+   "audience": "trained",
+   "quote": "All of the Working Trees brochures are written and designed at a level to help inform and educate your clients including community members, landowners, youth, and others.",
+   "page": 2,
+   "note": "Newsletter addresses natural resource professionals whose clients include landowners and community members."
+  },
+  "D0363": {
+   "audience": "trained",
+   "quote": "This information sheet is one of a series produced by HSE’s manufacturing sector. It gives practical guidance on safe working practices at circular saw benches.",
+   "page": 1,
+   "note": "Safe operating guidance for manufacturing circular saw bench operators."
+  },
+  "D0364": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Extract gives goldenseal cultivation practices but does not state whether it is intended for growers or forestry/extension advisers."
+  },
+  "D0365": {
+   "audience": "trained",
+   "quote": "This publication adopts the two values for k used by the Nautical Almanac Office from 1968 through 1980. The larger value (k=0.2724880) is utilized for all partial (penumbral) eclipses.",
+   "page": 15,
+   "note": "NASA technical publication in computational astronomy for scientists and researchers."
+  },
+  "D0366": {
+   "audience": "official",
+   "quote": "Section 4.46. Berry Baskets and Boxes A. Application A.1. General. – This code applies to baskets and boxes for berries and small fruits",
+   "page": 3,
+   "note": "Official code of weights and measures specifications enforced by inspectors."
+  },
+  "D0367": {
+   "audience": "lay",
+   "quote": "During an earthquake, your family might be apart, so use the sections below to write down 911 important information that will help you get in touch with each other.",
+   "page": 2,
+   "note": "Household and family earthquake preparedness checklist."
+  },
+  "D0368": {
+   "audience": "trained",
+   "quote": "Once all applicable information has been added, the CASEVAC may be sent to available contacts by selecting Send. Multiple ZMIST reports can be associated with one CASEVAC",
+   "page": 29,
+   "note": "Software manual for tactical, military, or first-responder operators using CASEVAC and ZMIST reports."
+  },
+  "D0369": {
+   "audience": "trained",
+   "quote": "W e often think of farmers and large acreage landowners as target audiences for reforestation and riparian buffer programs.",
+   "page": 4,
+   "note": "Newsletter written for forestry and conservation professionals who serve landowners as target audiences."
+  },
+  "D0370": {
+   "audience": "trained",
+   "quote": "This chapter outlines handling, packing, and shipping guidelines for safely moving museum objects. By following these guidelines, you can prevent damage to the objects in your museum collection.",
+   "page": 3,
+   "note": "Museum handbook chapter for museum staff."
+  },
+  "D0371": {
+   "audience": "clinician",
+   "quote": "Investigational New Drug Status of Therapeutics and Vaccines Summary Points OPTIONS FOR FULFILLING MISSION AND ETHICAL RESPONSIBILITIES TO MILITARY PERSONNEL",
+   "page": 1,
+   "note": "Military medical textbook chapter on biodefense medical ethics and IND countermeasures."
+  },
+  "D0372": {
+   "audience": "official",
+   "quote": "The Hazard Communication Standard (HCS) requires chemical manufacturers, distributors, or importers to provide Safety Data Sheets (SDSs) for each hazardous chemical.",
+   "page": 1,
+   "note": "Summarizes regulatory SDS requirements binding chemical manufacturers, distributors, importers, and employers under the HCS."
+  },
+  "D0373": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Reference periodic table with physical constants and historical notes; no intended audience is stated."
+  },
+  "D0374": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Chapter extract describes gully erosion and stabilization methods without stating its intended audience."
+  },
+  "D0375": {
+   "audience": "trained",
+   "quote": "1-1. Usage. The manual is to be used to provide basic descriptive information to the field and to service and troop schools",
+   "page": 28,
+   "note": "U.S. Army technical manual for field personnel and service and troop schools."
+  },
+  "D0376": {
+   "audience": "official",
+   "quote": "No two or more states shall enter into any treaty, confederation, or alliance whatever between them, without the consent of the united states, in congress assembled",
+   "page": 1,
+   "note": "Founding constitutional compact legally binding the states and Congress."
+  },
+  "D0377": {
+   "audience": "clinician",
+   "quote": "Only through a thorough understanding of the ship, the ship’s cycle, and its specific mission can the MO give the Captain necessary advice and optimize care of the crew.",
+   "page": 3,
+   "note": "Military medical textbook chapter written for naval medical officers (MOs)."
+  },
+  "D0378": {
+   "audience": "lay",
+   "quote": "The specific goals of this publication are to • prepare new beekeepers with the requirements for getting started",
+   "page": 1,
+   "note": "Extension publication written for beginning beekeepers."
+  },
+  "D0379": {
+   "audience": "clinician",
+   "quote": "US Army Physician Assistant Handbook",
+   "page": 2,
+   "note": "Handbook title names U.S. Army physician assistants as the audience."
+  },
+  "D0380": {
+   "audience": "trained",
+   "quote": "Since 1899, the U.S. Geological Survey (USGS) Geologic Names Committee (GNC) has been responsible for defining standards that promote uniform geologic nomenclature and classifications among geoscientists.",
+   "page": 2,
+   "note": "USGS geologic nomenclature standards for geoscientists and report authors."
+  }
+ },
+ "raw_response": "[\n  {\"doc\": \"D0361\", \"audience\": \"unknown\", \"quote\": \"\", \"page\": null, \"note\": \"Extract describes silvopasture conversion as a technical note but does not state whether it is for landowners/ranchers or forestry/extension advisers.\"},\n  {\"doc\": \"D0362\", \"audience\": \"trained\", \"quote\": \"All of the Working Trees brochures are written and designed at a level to help inform and educate your clients including community members, landowners, youth, and others.\", \"page\": 2, \"note\": \"Newsletter addresses natural resource professionals whose clients include landowners and community members.\"},\n  {\"doc\": \"D0363\", \"audience\": \"trained\", \"quote\": \"This information sheet is one of a series produced by HSE’s manufacturing sector. It gives practical guidance on safe working practices at circular saw benches.\", \"page\": 1, \"note\": \"Safe operating guidance for manufacturing circular saw bench operators.\"},\n  {\"doc\": \"D0364\", \"audience\": \"unknown\", \"quote\": \"\", \"page\": null, \"note\": \"Extract gives goldenseal cultivation practices but does not state whether it is intended for growers or forestry/extension advisers.\"},\n  {\"doc\": \"D0365\", \"audience\": \"trained\", \"quote\": \"This publication adopts the two values for k used by the Nautical Almanac Office from 1968 through 1980. The larger value (k=0.2724880) is utilized for all partial (penumbral) eclipses.\", \"page\": 15, \"note\": \"NASA technical publication in computational astronomy for scientists and researchers.\"},\n  {\"doc\": \"D0366\", \"audience\": \"official\", \"quote\": \"Section 4.46. Berry Baskets and Boxes A. Application A.1. General. – This code applies to baskets and boxes for berries and small fruits\", \"page\": 3, \"note\": \"Official code of weights and measures specifications enforced by inspectors.\"},\n  {\"doc\": \"D0367\", \"audience\": \"lay\", \"quote\": \"During an earthquake, your family might be apart, so use the sections below to write down 911 important information that will help you get in touch with each other.\", \"page\": 2, \"note\": \"Household and family earthquake preparedness checklist.\"},\n  {\"doc\": \"D0368\", \"audience\": \"trained\", \"quote\": \"Once all applicable information has been added, the CASEVAC may be sent to available contacts by selecting Send. Multiple ZMIST reports can be associated with one CASEVAC\", \"page\": 29, \"note\": \"Software manual for tactical, military, or first-responder operators using CASEVAC and ZMIST reports.\"},\n  {\"doc\": \"D0369\", \"audience\": \"trained\", \"quote\": \"W e often think of farmers and large acreage landowners as target audiences for reforestation and riparian buffer programs.\", \"page\": 4, \"note\": \"Newsletter written for forestry and conservation professionals who serve landowners as target audiences.\"},\n  {\"doc\": \"D0370\", \"audience\": \"trained\", \"quote\": \"This chapter outlines handling, packing, and shipping guidelines for safely moving museum objects. By following these guidelines, you can prevent damage to the objects in your museum collection.\", \"page\": 3, \"note\": \"Museum handbook chapter for museum staff.\"},\n  {\"doc\": \"D0371\", \"audience\": \"clinician\", \"quote\": \"Investigational New Drug Status of Therapeutics and Vaccines Summary Points OPTIONS FOR FULFILLING MISSION AND ETHICAL RESPONSIBILITIES TO MILITARY PERSONNEL\", \"page\": 1, \"note\": \"Military medical textbook chapter on biodefense medical ethics and IND countermeasures.\"},\n  {\"doc\": \"D0372\", \"audience\": \"official\", \"quote\": \"The Hazard Communication Standard (HCS) requires chemical manufacturers, distributors, or importers to provide Safety Data Sheets (SDSs) for each hazardous chemical.\", \"page\": 1, \"note\": \"Summarizes regulatory SDS requirements binding chemical manufacturers, distributors, importers, and employers under the HCS.\"},\n  {\"doc\": \"D0373\", \"audience\": \"unknown\", \"quote\": \"\", \"page\": null, \"note\": \"Reference periodic table with physical constants and historical notes; no intended audience is stated.\"},\n  {\"doc\": \"D0374\", \"audience\": \"unknown\", \"quote\": \"\", \"page\": null, \"note\": \"Chapter extract describes gully erosion and stabilization methods without stating its intended audience.\"},\n  {\"doc\": \"D0375\", \"audience\": \"trained\", \"quote\": \"1-1. Usage. The manual is to be used to provide basic descriptive information to the field and to service and troop schools\", \"page\": 28, \"note\": \"U.S. Army technical manual for field personnel and service and troop schools.\"},\n  {\"doc\": \"D0376\", \"audience\": \"official\", \"quote\": \"No two or more states shall enter into any treaty, confederation, or alliance whatever between them, without the consent of the united states, in congress assembled\", \"page\": 1, \"note\": \"Founding constitutional compact legally binding the states and Congress.\"},\n  {\"doc\": \"D0377\", \"audience\": \"clinician\", \"quote\": \"Only through a thorough understanding of the ship, the ship’s cycle, and its specific mission can the MO give the Captain necessary advice and optimize care of the crew.\", \"page\": 3, \"note\": \"Military medical textbook chapter written for naval medical officers (MOs).\"},\n  {\"doc\": \"D0378\", \"audience\": \"lay\", \"quote\": \"The specific goals of this publication are to • prepare new beekeepers with the requirements for getting started\", \"page\": 1, \"note\": \"Extension publication written for beginning beekeepers.\"},\n  {\"doc\": \"D0379\", \"audience\": \"clinician\", \"quote\": \"US Army Physician Assistant Handbook\", \"page\": 2, \"note\": \"Handbook title names U.S. Army physician assistants as the audience.\"},\n  {\"doc\": \"D0380\", \"audience\": \"trained\", \"quote\": \"Since 1899, the U.S. Geological Survey (USGS) Geologic Names Committee (GNC) has been responsible for defining standards that promote uniform geologic nomenclature and classifications among geoscientists.\", \"page\": 2, \"note\": \"USGS geologic nomenclature standards for geoscientists and report authors.\"}\n]\n"
+}

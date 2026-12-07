@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "gemini",
+  "model": "gemini-4-neon-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 11,
+ "docs": [
+  "D0201",
+  "D0202",
+  "D0203",
+  "D0204",
+  "D0205",
+  "D0206",
+  "D0207",
+  "D0208",
+  "D0209",
+  "D0210",
+  "D0211",
+  "D0212",
+  "D0213",
+  "D0214",
+  "D0215",
+  "D0216",
+  "D0217",
+  "D0218",
+  "D0219",
+  "D0220"
+ ],
+ "attempts": 1,
+ "seconds": 221.6,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0201": {
+   "audience": "trained",
+   "quote": "APPENDIX P: CURATORIAL CARE OF CERAMIC, GLASS, AND STONE OBJECTS A. Overview This chapter is an overview of three common materials found in many museums:",
+   "page": 3,
+   "note": "Curatorial care guide for museum staff."
+  },
+  "D0202": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Extract contains only the table of contents and copyright note; intended audience is not stated."
+  },
+  "D0203": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Newsletter extract mentions farmers, researchers, and land managers without stating its intended audience."
+  },
+  "D0204": {
+   "audience": "trained",
+   "quote": "The principal audience for ATP 3-21.8 is the commanders, staff, officers, noncommissioned officers, and Soldiers within the Infantry battalion.",
+   "page": 17,
+   "note": ""
+  },
+  "D0205": {
+   "audience": "official",
+   "quote": "Section 3.33. Hydrocarbon Gas Vapor-Measuring Devices A. Application A.1. General. – This code applies to devices",
+   "page": 3,
+   "note": "Official NIST Handbook 44 technical specification and tolerance code."
+  },
+  "D0206": {
+   "audience": "lay",
+   "quote": "Complete Guide to Home Canning Guide 6 Preparing and Canning Fermented Foods and Pickled Vegetables",
+   "page": 1,
+   "note": ""
+  },
+  "D0207": {
+   "audience": "trained",
+   "quote": "encompasses a wide variety of information important to navigators of U.S. coastal/intracoastal waters and the waters of the Great Lakes.",
+   "page": 1,
+   "note": ""
+  },
+  "D0208": {
+   "audience": "trained",
+   "quote": "Through landscape-level assessment and planning, a limited number of agroforestry installations can deliver significant improvements if designed and placed in critical locations.",
+   "page": 1,
+   "note": "Landscape-level agroforestry planning guidelines for forestry and conservation advisers."
+  },
+  "D0209": {
+   "audience": "trained",
+   "quote": "Relevance of the Ax in the Forest Service Today The ax is a primary tool for accomplishing the Forest Service mission.",
+   "page": 1,
+   "note": "Forest Service manual primarily for field crews, rangers, and firefighters."
+  },
+  "D0210": {
+   "audience": "trained",
+   "quote": "Calculus is designed for the typical two- or three-semester general calculus course, incorporating innovative features to enhance student learning.",
+   "page": 9,
+   "note": "College technical course textbook."
+  },
+  "D0211": {
+   "audience": "lay",
+   "quote": "This Preservation Brief is designed for owners, property managers, architects, contractors, and others involved in the preservation of historic structures.",
+   "page": 1,
+   "note": "Property owners are named first among the primary readers."
+  },
+  "D0212": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Newsletter extract discusses soil health and farmers in the third person without stating its intended audience."
+  },
+  "D0213": {
+   "audience": "trained",
+   "quote": "Appendix Q: Curatorial Care of Natural History Collections",
+   "page": 1,
+   "note": "Curatorial care guide for museum and park staff."
+  },
+  "D0214": {
+   "audience": "trained",
+   "quote": "Appendix T: Curatorial Care of Biological Collections",
+   "page": 1,
+   "note": "Curatorial care guide for museum and park staff."
+  },
+  "D0215": {
+   "audience": "lay",
+   "quote": "written for the layman on the subject of architectural investigation. This Preservation Brief thus addresses the often complex investigative process in broad, easy-to-understand terminology.",
+   "page": 1,
+   "note": ""
+  },
+  "D0216": {
+   "audience": "lay",
+   "quote": "Complete Guide to Home Canning Guide 2 Selecting, Preparing, and Canning Fruit and Fruit Products",
+   "page": 1,
+   "note": ""
+  },
+  "D0217": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Case study of historic window replacement; extract does not state intended audience."
+  },
+  "D0218": {
+   "audience": "trained",
+   "quote": "CODATA RECOMMENDED VALUES OF THE FUNDAMENTAL PHYSICAL CONSTANTS: 2022 NIST SP 961 (May 2024) An extensive list of constants is available on the NIST Physics Laboratory Web site",
+   "page": 1,
+   "note": "Technical physics constants reference for scientists and engineers."
+  },
+  "D0219": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Case study of historic masonry cornice repair; extract does not state intended audience."
+  },
+  "D0220": {
+   "audience": "trained",
+   "quote": "Like other hydraulic structures for stream crossings, they require specific site considerations and specific hydrologic, hydraulic, and biotic analyses.",
+   "page": 1,
+   "note": "Road engineering design guidance for hydraulic structures."
+  }
+ },
+ "raw_response": "[\n  {\"doc\": \"D0201\", \"audience\": \"trained\", \"quote\": \"APPENDIX P: CURATORIAL CARE OF CERAMIC, GLASS, AND STONE OBJECTS A. Overview This chapter is an overview of three common materials found in many museums:\", \"page\": 3, \"note\": \"Curatorial care guide for museum staff.\"},\n  {\"doc\": \"D0202\", \"audience\": \"unknown\", \"quote\": \"\", \"page\": null, \"note\": \"Extract contains only the table of contents and copyright note; intended audience is not stated.\"},\n  {\"doc\": \"D0203\", \"audience\": \"unknown\", \"quote\": \"\", \"page\": null, \"note\": \"Newsletter extract mentions farmers, researchers, and land managers without stating its intended audience.\"},\n  {\"doc\": \"D0204\", \"audience\": \"trained\", \"quote\": \"The principal audience for ATP 3-21.8 is the commanders, staff, officers, noncommissioned officers, and Soldiers within the Infantry battalion.\", \"page\": 17},\n  {\"doc\": \"D0205\", \"audience\": \"official\", \"quote\": \"Section 3.33. Hydrocarbon Gas Vapor-Measuring Devices A. Application A.1. General. – This code applies to devices\", \"page\": 3, \"note\": \"Official NIST Handbook 44 technical specification and tolerance code.\"},\n  {\"doc\": \"D0206\", \"audience\": \"lay\", \"quote\": \"Complete Guide to Home Canning Guide 6 Preparing and Canning Fermented Foods and Pickled Vegetables\", \"page\": 1},\n  {\"doc\": \"D0207\", \"audience\": \"trained\", \"quote\": \"encompasses a wide variety of information important to navigators of U.S. coastal/intracoastal waters and the waters of the Great Lakes.\", \"page\": 1},\n  {\"doc\": \"D0208\", \"audience\": \"trained\", \"quote\": \"Through landscape-level assessment and planning, a limited number of agroforestry installations can deliver significant improvements if designed and placed in critical locations.\", \"page\": 1, \"note\": \"Landscape-level agroforestry planning guidelines for forestry and conservation advisers.\"},\n  {\"doc\": \"D0209\", \"audience\": \"trained\", \"quote\": \"Relevance of the Ax in the Forest Service Today The ax is a primary tool for accomplishing the Forest Service mission.\", \"page\": 1, \"note\": \"Forest Service manual primarily for field crews, rangers, and firefighters.\"},\n  {\"doc\": \"D0210\", \"audience\": \"trained\", \"quote\": \"Calculus is designed for the typical two- or three-semester general calculus course, incorporating innovative features to enhance student learning.\", \"page\": 9, \"note\": \"College technical course textbook.\"},\n  {\"doc\": \"D0211\", \"audience\": \"lay\", \"quote\": \"This Preservation Brief is designed for owners, property managers, architects, contractors, and others involved in the preservation of historic structures.\", \"page\": 1, \"note\": \"Property owners are named first among the primary readers.\"},\n  {\"doc\": \"D0212\", \"audience\": \"unknown\", \"quote\": \"\", \"page\": null, \"note\": \"Newsletter extract discusses soil health and farmers in the third person without stating its intended audience.\"},\n  {\"doc\": \"D0213\", \"audience\": \"trained\", \"quote\": \"Appendix Q: Curatorial Care of Natural History Collections\", \"page\": 1, \"note\": \"Curatorial care guide for museum and park staff.\"},\n  {\"doc\": \"D0214\", \"audience\": \"trained\", \"quote\": \"Appendix T: Curatorial Care of Biological Collections\", \"page\": 1, \"note\": \"Curatorial care guide for museum and park staff.\"},\n  {\"doc\": \"D0215\", \"audience\": \"lay\", \"quote\": \"written for the layman on the subject of architectural investigation. This Preservation Brief thus addresses the often complex investigative process in broad, easy-to-understand terminology.\", \"page\": 1},\n  {\"doc\": \"D0216\", \"audience\": \"lay\", \"quote\": \"Complete Guide to Home Canning Guide 2 Selecting, Preparing, and Canning Fruit and Fruit Products\", \"page\": 1},\n  {\"doc\": \"D0217\", \"audience\": \"unknown\", \"quote\": \"\", \"page\": null, \"note\": \"Case study of historic window replacement; extract does not state intended audience.\"},\n  {\"doc\": \"D0218\", \"audience\": \"trained\", \"quote\": \"CODATA RECOMMENDED VALUES OF THE FUNDAMENTAL PHYSICAL CONSTANTS: 2022 NIST SP 961 (May 2024) An extensive list of constants is available on the NIST Physics Laboratory Web site\", \"page\": 1, \"note\": \"Technical physics constants reference for scientists and engineers.\"},\n  {\"doc\": \"D0219\", \"audience\": \"unknown\", \"quote\": \"\", \"page\": null, \"note\": \"Case study of historic masonry cornice repair; extract does not state intended audience.\"},\n  {\"doc\": \"D0220\", \"audience\": \"trained\", \"quote\": \"Like other hydraulic structures for stream crossings, they require specific site considerations and specific hydrologic, hydraulic, and biotic analyses.\", \"page\": 1, \"note\": \"Road engineering design guidance for hydraulic structures.\"}\n]\n"
+}

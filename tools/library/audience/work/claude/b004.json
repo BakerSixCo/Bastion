@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "claude",
+  "model": "claude-sonnet-5-5-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 4,
+ "docs": [
+  "D0061",
+  "D0062",
+  "D0063",
+  "D0064",
+  "D0065",
+  "D0066",
+  "D0067",
+  "D0068",
+  "D0069",
+  "D0070",
+  "D0071",
+  "D0072",
+  "D0073",
+  "D0074",
+  "D0075",
+  "D0076",
+  "D0077",
+  "D0078",
+  "D0079",
+  "D0080"
+ ],
+ "attempts": 1,
+ "seconds": 29.5,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0061": {
+   "audience": "lay",
+   "quote": "As farmers and forest managers face extreme weather events and climate variability, they should consider plants that are likely to be resilient now and in the future.",
+   "page": 1,
+   "note": ""
+  },
+  "D0062": {
+   "audience": "trained",
+   "quote": "FSIS designed this guideline for beef (including veal) slaughter establishments.",
+   "page": 2,
+   "note": "Industry guideline for plant operators; voluntary best practices, not regulation text"
+  },
+  "D0063": {
+   "audience": "lay",
+   "quote": "Protect Yourself Respirators Respiratory protection must be worn whenever you are working in a hazardous atmosphere.",
+   "page": 1,
+   "note": ""
+  },
+  "D0064": {
+   "audience": "lay",
+   "quote": "understanding how it spreads is key to protecting yourself and others.",
+   "page": 1,
+   "note": ""
+  },
+  "D0065": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Extract states the Brief's purpose but does not name its readers"
+  },
+  "D0066": {
+   "audience": "lay",
+   "quote": "This issue highlights the opportunities that agroforestry is providing to new and beginning farmers, a sector that received special attention in the 2014 Farm Bill.",
+   "page": 2,
+   "note": ""
+  },
+  "D0067": {
+   "audience": "lay",
+   "quote": "It is written primarily to give decision makers, whether heads of families or officials responsible for transporting food to millions,",
+   "page": 15,
+   "note": "Heads of families named first"
+  },
+  "D0068": {
+   "audience": "lay",
+   "quote": "Make sure you know where all the exit stairs are in your building.",
+   "page": 1,
+   "note": ""
+  },
+  "D0069": {
+   "audience": "official",
+   "quote": "In addition to the requirements of this code, Electronic Livestock, Meat, and Poultry Evaluation Systems shall meet the requirements of",
+   "page": 3,
+   "note": "Handbook of specifications enforced by inspectors"
+  },
+  "D0070": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Classification outline; no audience stated"
+  },
+  "D0071": {
+   "audience": "clinician",
+   "quote": "The tool will assist tertiary health care facilities to assess their situation regarding the WHO minimum requirements for each IPC core component",
+   "page": 1,
+   "note": ""
+  },
+  "D0072": {
+   "audience": "trained",
+   "quote": "Therefore, prudent mariners will not rely solely on any single aid to navigation",
+   "page": 3,
+   "note": ""
+  },
+  "D0073": {
+   "audience": "official",
+   "quote": "The State Fish and Wildlife Commission, by rule, shall prescribe and administer a trapper education program to provide instruction in the proper use of trapping equipment.",
+   "page": 1,
+   "note": "Statute text"
+  },
+  "D0074": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Founding document; no intended audience stated"
+  },
+  "D0075": {
+   "audience": "lay",
+   "quote": "Draw a map or floor plan of your home.",
+   "page": 1,
+   "note": ""
+  },
+  "D0076": {
+   "audience": "trained",
+   "quote": "University Physics is designed for the two- or threesemester calculus-based physics course.",
+   "page": 13,
+   "note": "Non-medical course students"
+  },
+  "D0077": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Maps only; no audience text"
+  },
+  "D0078": {
+   "audience": "trained",
+   "quote": "This technical manual (TM) is intended for use as a training guide and reference text for engineer personnel",
+   "page": 13,
+   "note": ""
+  },
+  "D0079": {
+   "audience": "lay",
+   "quote": "you can maintain your peace of mind and resilience by maintaining a well-prepared food supply for extended periods.",
+   "page": 1,
+   "note": ""
+  },
+  "D0080": {
+   "audience": "lay",
+   "quote": "The Toolkit is designed primarily for capacity building activities, especially for small-scale farmers and small and medium-scale entrepreneurs",
+   "page": 7,
+   "note": ""
+  }
+ },
+ "raw_response": "[\n{\"doc\":\"D0061\",\"audience\":\"lay\",\"quote\":\"As farmers and forest managers face extreme weather events and climate variability, they should consider plants that are likely to be resilient now and in the future.\",\"page\":1},\n{\"doc\":\"D0062\",\"audience\":\"trained\",\"quote\":\"FSIS designed this guideline for beef (including veal) slaughter establishments.\",\"page\":2,\"note\":\"Industry guideline for plant operators; voluntary best practices, not regulation text\"},\n{\"doc\":\"D0063\",\"audience\":\"lay\",\"quote\":\"Protect Yourself Respirators Respiratory protection must be worn whenever you are working in a hazardous atmosphere.\",\"page\":1},\n{\"doc\":\"D0064\",\"audience\":\"lay\",\"quote\":\"understanding how it spreads is key to protecting yourself and others.\",\"page\":1},\n{\"doc\":\"D0065\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Extract states the Brief's purpose but does not name its readers\"},\n{\"doc\":\"D0066\",\"audience\":\"lay\",\"quote\":\"This issue highlights the opportunities that agroforestry is providing to new and beginning farmers, a sector that received special attention in the 2014 Farm Bill.\",\"page\":2},\n{\"doc\":\"D0067\",\"audience\":\"lay\",\"quote\":\"It is written primarily to give decision makers, whether heads of families or officials responsible for transporting food to millions,\",\"page\":15,\"note\":\"Heads of families named first\"},\n{\"doc\":\"D0068\",\"audience\":\"lay\",\"quote\":\"Make sure you know where all the exit stairs are in your building.\",\"page\":1},\n{\"doc\":\"D0069\",\"audience\":\"official\",\"quote\":\"In addition to the requirements of this code, Electronic Livestock, Meat, and Poultry Evaluation Systems shall meet the requirements of\",\"page\":3,\"note\":\"Handbook of specifications enforced by inspectors\"},\n{\"doc\":\"D0070\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Classification outline; no audience stated\"},\n{\"doc\":\"D0071\",\"audience\":\"clinician\",\"quote\":\"The tool will assist tertiary health care facilities to assess their situation regarding the WHO minimum requirements for each IPC core component\",\"page\":1},\n{\"doc\":\"D0072\",\"audience\":\"trained\",\"quote\":\"Therefore, prudent mariners will not rely solely on any single aid to navigation\",\"page\":3},\n{\"doc\":\"D0073\",\"audience\":\"official\",\"quote\":\"The State Fish and Wildlife Commission, by rule, shall prescribe and administer a trapper education program to provide instruction in the proper use of trapping equipment.\",\"page\":1,\"note\":\"Statute text\"},\n{\"doc\":\"D0074\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Founding document; no intended audience stated\"},\n{\"doc\":\"D0075\",\"audience\":\"lay\",\"quote\":\"Draw a map or floor plan of your home.\",\"page\":1},\n{\"doc\":\"D0076\",\"audience\":\"trained\",\"quote\":\"University Physics is designed for the two- or threesemester calculus-based physics course.\",\"page\":13,\"note\":\"Non-medical course students\"},\n{\"doc\":\"D0077\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Maps only; no audience text\"},\n{\"doc\":\"D0078\",\"audience\":\"trained\",\"quote\":\"This technical manual (TM) is intended for use as a training guide and reference text for engineer personnel\",\"page\":13},\n{\"doc\":\"D0079\",\"audience\":\"lay\",\"quote\":\"you can maintain your peace of mind and resilience by maintaining a well-prepared food supply for extended periods.\",\"page\":1},\n{\"doc\":\"D0080\",\"audience\":\"lay\",\"quote\":\"The Toolkit is designed primarily for capacity building activities, especially for small-scale farmers and small and medium-scale entrepreneurs\",\"page\":7}\n]\n"
+}

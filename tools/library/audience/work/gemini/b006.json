@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "gemini",
+  "model": "gemini-4-neon-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 6,
+ "docs": [
+  "D0101",
+  "D0102",
+  "D0103",
+  "D0104",
+  "D0105",
+  "D0106",
+  "D0107",
+  "D0108",
+  "D0109",
+  "D0110",
+  "D0111",
+  "D0112",
+  "D0113",
+  "D0114",
+  "D0115",
+  "D0116",
+  "D0117",
+  "D0118",
+  "D0119",
+  "D0120"
+ ],
+ "attempts": 1,
+ "seconds": 233.6,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0101": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Appendix on photochemical and photobiological SI units; extract does not state an intended audience."
+  },
+  "D0102": {
+   "audience": "official",
+   "quote": "Screw-Thread Standards for Federal Services, submitted by the Interdepartmental Screw Thread Committee, is hereby approved for use by the Departments of Defense and Commerce.",
+   "page": 9,
+   "note": ""
+  },
+  "D0103": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Case study of historic office building corridor rehabilitation; extract does not state an intended audience."
+  },
+  "D0104": {
+   "audience": "trained",
+   "quote": "The principal audience for ATP 6-02.53 is leaders, staffs, supervisors, planners, and radio operators responsible for operating tactical radios or employing tactical radio networks",
+   "page": 7,
+   "note": ""
+  },
+  "D0105": {
+   "audience": "trained",
+   "quote": "this textbook can be modified as needed for use by the instructor depending on the needs of the students in the course.",
+   "page": 14,
+   "note": ""
+  },
+  "D0106": {
+   "audience": "lay",
+   "quote": "For reasons of personal preference, consumers may choose to cook food to higher temperatures.",
+   "page": 1,
+   "note": ""
+  },
+  "D0107": {
+   "audience": "trained",
+   "quote": "LOW-VOLUME ROADS ENGINEERING Best Management Practices Field Guide",
+   "page": 1,
+   "note": ""
+  },
+  "D0108": {
+   "audience": "official",
+   "quote": "It is the employer’s responsibility to ensure the safety of workers.",
+   "page": 1,
+   "note": "OSHA QuickCard detailing employer safety responsibilities and CFR compliance duties."
+  },
+  "D0109": {
+   "audience": "trained",
+   "quote": "DEATH INVESTIGATION: A Guide for the Scene Investigator",
+   "page": 1,
+   "note": ""
+  },
+  "D0110": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Technical documentation of monthly climate normals format and flags; extract does not state an intended audience."
+  },
+  "D0111": {
+   "audience": "trained",
+   "quote": "The principal audience for ATP 3-90.96/MCTP 12-10E includes all Army/Marine Corps commanders, leaders, staff, and Soldiers/Marines.",
+   "page": 13,
+   "note": ""
+  },
+  "D0112": {
+   "audience": "trained",
+   "quote": "This Familiarization Guide is designed to provide prospective examinees with information about the Defense Language Proficiency Test 5 Computer Adaptive (DLPT5-CA) in multiple-choice format.",
+   "page": 4,
+   "note": ""
+  },
+  "D0113": {
+   "audience": "trained",
+   "quote": "The manual is a ready reference for anyone engaged in field-oriented engineering geology or geotechnical engineering.",
+   "page": 19,
+   "note": ""
+  },
+  "D0114": {
+   "audience": "lay",
+   "quote": "are intended for individuals such as family members and friends, scouting troops, emergency response groups, and hobbyists to communicate with each other over short distances",
+   "page": 1,
+   "note": ""
+  },
+  "D0115": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Appendix containing only random number tables; extract does not state an intended audience."
+  },
+  "D0116": {
+   "audience": "trained",
+   "quote": "As Peace Corps Volunteers, you will need to be functional in French for most of your professional and social interactions in Cameroon.",
+   "page": 1,
+   "note": ""
+  },
+  "D0117": {
+   "audience": "trained",
+   "quote": "This six-volume series of Sight Reduction Tables for Marine Navigation is designed to facilitate the practice of celestial navigation at sea",
+   "page": 6,
+   "note": ""
+  },
+  "D0118": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Annual statistical reference book for diverse common use; only one conversion table mentions USDA workers."
+  },
+  "D0119": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Guidance on making historic properties accessible; extract does not specify an intended reader."
+  },
+  "D0120": {
+   "audience": "lay",
+   "quote": "A Beginner’s Guide to Producing and Saving OpenPollinated Seeds for North Florida Farmers and Gardeners1",
+   "page": 1,
+   "note": ""
+  }
+ },
+ "raw_response": "[\n  {\n    \"doc\": \"D0101\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Appendix on photochemical and photobiological SI units; extract does not state an intended audience.\"\n  },\n  {\n    \"doc\": \"D0102\",\n    \"audience\": \"official\",\n    \"quote\": \"Screw-Thread Standards for Federal Services, submitted by the Interdepartmental Screw Thread Committee, is hereby approved for use by the Departments of Defense and Commerce.\",\n    \"page\": 9\n  },\n  {\n    \"doc\": \"D0103\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Case study of historic office building corridor rehabilitation; extract does not state an intended audience.\"\n  },\n  {\n    \"doc\": \"D0104\",\n    \"audience\": \"trained\",\n    \"quote\": \"The principal audience for ATP 6-02.53 is leaders, staffs, supervisors, planners, and radio operators responsible for operating tactical radios or employing tactical radio networks\",\n    \"page\": 7\n  },\n  {\n    \"doc\": \"D0105\",\n    \"audience\": \"trained\",\n    \"quote\": \"this textbook can be modified as needed for use by the instructor depending on the needs of the students in the course.\",\n    \"page\": 14\n  },\n  {\n    \"doc\": \"D0106\",\n    \"audience\": \"lay\",\n    \"quote\": \"For reasons of personal preference, consumers may choose to cook food to higher temperatures.\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0107\",\n    \"audience\": \"trained\",\n    \"quote\": \"LOW-VOLUME ROADS ENGINEERING Best Management Practices Field Guide\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0108\",\n    \"audience\": \"official\",\n    \"quote\": \"It is the employer’s responsibility to ensure the safety of workers.\",\n    \"page\": 1,\n    \"note\": \"OSHA QuickCard detailing employer safety responsibilities and CFR compliance duties.\"\n  },\n  {\n    \"doc\": \"D0109\",\n    \"audience\": \"trained\",\n    \"quote\": \"DEATH INVESTIGATION: A Guide for the Scene Investigator\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0110\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Technical documentation of monthly climate normals format and flags; extract does not state an intended audience.\"\n  },\n  {\n    \"doc\": \"D0111\",\n    \"audience\": \"trained\",\n    \"quote\": \"The principal audience for ATP 3-90.96/MCTP 12-10E includes all Army/Marine Corps commanders, leaders, staff, and Soldiers/Marines.\",\n    \"page\": 13\n  },\n  {\n    \"doc\": \"D0112\",\n    \"audience\": \"trained\",\n    \"quote\": \"This Familiarization Guide is designed to provide prospective examinees with information about the Defense Language Proficiency Test 5 Computer Adaptive (DLPT5-CA) in multiple-choice format.\",\n    \"page\": 4\n  },\n  {\n    \"doc\": \"D0113\",\n    \"audience\": \"trained\",\n    \"quote\": \"The manual is a ready reference for anyone engaged in field-oriented engineering geology or geotechnical engineering.\",\n    \"page\": 19\n  },\n  {\n    \"doc\": \"D0114\",\n    \"audience\": \"lay\",\n    \"quote\": \"are intended for individuals such as family members and friends, scouting troops, emergency response groups, and hobbyists to communicate with each other over short distances\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0115\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Appendix containing only random number tables; extract does not state an intended audience.\"\n  },\n  {\n    \"doc\": \"D0116\",\n    \"audience\": \"trained\",\n    \"quote\": \"As Peace Corps Volunteers, you will need to be functional in French for most of your professional and social interactions in Cameroon.\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0117\",\n    \"audience\": \"trained\",\n    \"quote\": \"This six-volume series of Sight Reduction Tables for Marine Navigation is designed to facilitate the practice of celestial navigation at sea\",\n    \"page\": 6\n  },\n  {\n    \"doc\": \"D0118\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Annual statistical reference book for diverse common use; only one conversion table mentions USDA workers.\"\n  },\n  {\n    \"doc\": \"D0119\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Guidance on making historic properties accessible; extract does not specify an intended reader.\"\n  },\n  {\n    \"doc\": \"D0120\",\n    \"audience\": \"lay\",\n    \"quote\": \"A Beginner’s Guide to Producing and Saving OpenPollinated Seeds for North Florida Farmers and Gardeners1\",\n    \"page\": 1\n  }\n]\n"
+}

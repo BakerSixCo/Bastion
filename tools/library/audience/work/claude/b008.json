@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "claude",
+  "model": "claude-sonnet-5-5-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 8,
+ "docs": [
+  "D0141",
+  "D0142",
+  "D0143",
+  "D0144",
+  "D0145",
+  "D0146",
+  "D0147",
+  "D0148",
+  "D0149",
+  "D0150",
+  "D0151",
+  "D0152",
+  "D0153",
+  "D0154",
+  "D0155",
+  "D0156",
+  "D0157",
+  "D0158",
+  "D0159",
+  "D0160"
+ ],
+ "attempts": 1,
+ "seconds": 23.3,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0141": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Newsletter issue; readers not stated."
+  },
+  "D0142": {
+   "audience": "official",
+   "quote": "Persons purchasing a state trapping license for the first time shall present certification of completion of a course of instruction",
+   "page": 1,
+   "note": "Statute text binding licensees."
+  },
+  "D0143": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Newsletter issue; readers not stated."
+  },
+  "D0144": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Tables only; audience not stated."
+  },
+  "D0145": {
+   "audience": "lay",
+   "quote": "When you use a portable generator, remember that you cannot see or smell CO.",
+   "page": 1,
+   "note": ""
+  },
+  "D0146": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Classification outline; audience not stated."
+  },
+  "D0147": {
+   "audience": "trained",
+   "quote": "are examples of activities that drinking water and wastewater utilities can take to prepare for, respond to and recover from power outages",
+   "page": 1,
+   "note": ""
+  },
+  "D0148": {
+   "audience": "lay",
+   "quote": "FILL IN NECESSARY INFORMATION ABOVE AND POST NEXT TO RADIO",
+   "page": 1,
+   "note": "Plain-language placard for fishing vessel operators."
+  },
+  "D0149": {
+   "audience": "trained",
+   "quote": "was developed for use by personnel in many electrical and electronic-related Navy ratings",
+   "page": 6,
+   "note": ""
+  },
+  "D0150": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Newsletter issue; readers not stated."
+  },
+  "D0151": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Data documentation; audience not stated."
+  },
+  "D0152": {
+   "audience": "lay",
+   "quote": "recommendations designed to address animal welfare and increase trappers’ efficiency and selectivity",
+   "page": 2,
+   "note": "Written for trappers."
+  },
+  "D0153": {
+   "audience": "lay",
+   "quote": "Si está muy enfermo o gravemente herido y necesita ayuda inmediata, debe utilizar los servicios médicos de urgencia.",
+   "page": 1,
+   "note": ""
+  },
+  "D0154": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Case-study note; audience not stated."
+  },
+  "D0155": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Case-study note; audience not stated."
+  },
+  "D0156": {
+   "audience": "trained",
+   "quote": "The guidance within this Addendum is intended to assist SAR personnel without preempting their experience and sound judgment.",
+   "page": 29,
+   "note": ""
+  },
+  "D0157": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Reader not stated."
+  },
+  "D0158": {
+   "audience": "lay",
+   "quote": "community residents, businesses, rural landowners and local leaders must look beyond their own backyards.",
+   "page": 1,
+   "note": ""
+  },
+  "D0159": {
+   "audience": "clinician",
+   "quote": "US Army Physician Assistant Handbook",
+   "page": 2,
+   "note": "Title names the reader."
+  },
+  "D0160": {
+   "audience": "trained",
+   "quote": "maintenance topics are intended for the crosscut sawyer.",
+   "page": 20,
+   "note": ""
+  }
+ },
+ "raw_response": "```json\n[\n{\"doc\":\"D0141\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Newsletter issue; readers not stated.\"},\n{\"doc\":\"D0142\",\"audience\":\"official\",\"quote\":\"Persons purchasing a state trapping license for the first time shall present certification of completion of a course of instruction\",\"page\":1,\"note\":\"Statute text binding licensees.\"},\n{\"doc\":\"D0143\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Newsletter issue; readers not stated.\"},\n{\"doc\":\"D0144\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Tables only; audience not stated.\"},\n{\"doc\":\"D0145\",\"audience\":\"lay\",\"quote\":\"When you use a portable generator, remember that you cannot see or smell CO.\",\"page\":1},\n{\"doc\":\"D0146\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Classification outline; audience not stated.\"},\n{\"doc\":\"D0147\",\"audience\":\"trained\",\"quote\":\"are examples of activities that drinking water and wastewater utilities can take to prepare for, respond to and recover from power outages\",\"page\":1},\n{\"doc\":\"D0148\",\"audience\":\"lay\",\"quote\":\"FILL IN NECESSARY INFORMATION ABOVE AND POST NEXT TO RADIO\",\"page\":1,\"note\":\"Plain-language placard for fishing vessel operators.\"},\n{\"doc\":\"D0149\",\"audience\":\"trained\",\"quote\":\"was developed for use by personnel in many electrical and electronic-related Navy ratings\",\"page\":6},\n{\"doc\":\"D0150\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Newsletter issue; readers not stated.\"},\n{\"doc\":\"D0151\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Data documentation; audience not stated.\"},\n{\"doc\":\"D0152\",\"audience\":\"lay\",\"quote\":\"recommendations designed to address animal welfare and increase trappers’ efficiency and selectivity\",\"page\":2,\"note\":\"Written for trappers.\"},\n{\"doc\":\"D0153\",\"audience\":\"lay\",\"quote\":\"Si está muy enfermo o gravemente herido y necesita ayuda inmediata, debe utilizar los servicios médicos de urgencia.\",\"page\":1},\n{\"doc\":\"D0154\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Case-study note; audience not stated.\"},\n{\"doc\":\"D0155\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Case-study note; audience not stated.\"},\n{\"doc\":\"D0156\",\"audience\":\"trained\",\"quote\":\"The guidance within this Addendum is intended to assist SAR personnel without preempting their experience and sound judgment.\",\"page\":29},\n{\"doc\":\"D0157\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Reader not stated.\"},\n{\"doc\":\"D0158\",\"audience\":\"lay\",\"quote\":\"community residents, businesses, rural landowners and local leaders must look beyond their own backyards.\",\"page\":1},\n{\"doc\":\"D0159\",\"audience\":\"clinician\",\"quote\":\"US Army Physician Assistant Handbook\",\"page\":2,\"note\":\"Title names the reader.\"},\n{\"doc\":\"D0160\",\"audience\":\"trained\",\"quote\":\"maintenance topics are intended for the crosscut sawyer.\",\"page\":20}\n]\n```\n"
+}

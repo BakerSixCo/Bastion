@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "claude",
+  "model": "claude-sonnet-5-5-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 2,
+ "docs": [
+  "D0021",
+  "D0022",
+  "D0023",
+  "D0024",
+  "D0025",
+  "D0026",
+  "D0027",
+  "D0028",
+  "D0029",
+  "D0030",
+  "D0031",
+  "D0032",
+  "D0033",
+  "D0034",
+  "D0035",
+  "D0036",
+  "D0037",
+  "D0038",
+  "D0039",
+  "D0040"
+ ],
+ "attempts": 1,
+ "seconds": 27.6,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0021": {
+   "audience": "lay",
+   "quote": "Raising ginseng is something that a patient person who enjoys growing things can find interesting and potentially profitable",
+   "page": 1,
+   "note": ""
+  },
+  "D0022": {
+   "audience": "trained",
+   "quote": "Work with a paper conservator to determine the amount of stabilization required to meet that goal.",
+   "page": 27,
+   "note": "Handbook for NPS park museum staff"
+  },
+  "D0023": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Audience not stated in the extract"
+  },
+  "D0024": {
+   "audience": "trained",
+   "quote": "Being part of the NPS facilitates the review of your park museum.",
+   "page": 3,
+   "note": "Addressed to NPS park museum staff"
+  },
+  "D0025": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Foreword not read; audience not stated"
+  },
+  "D0026": {
+   "audience": "trained",
+   "quote": "You may lend objects from the park museum collection for purposes such as",
+   "page": 3,
+   "note": "Addressed to NPS museum staff"
+  },
+  "D0027": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Classification outline; audience not stated"
+  },
+  "D0028": {
+   "audience": "lay",
+   "quote": "depending on your particular farm and climate",
+   "page": 2,
+   "note": ""
+  },
+  "D0029": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Audience not stated in the extract"
+  },
+  "D0030": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Audience not stated in the pages read"
+  },
+  "D0031": {
+   "audience": "trained",
+   "quote": "technical reference and training information to aid trained volunteer Auxiliary Communications (AuxComm) personnel",
+   "page": 3,
+   "note": ""
+  },
+  "D0032": {
+   "audience": "lay",
+   "quote": "To the People of the State of New York:",
+   "page": 1,
+   "note": ""
+  },
+  "D0033": {
+   "audience": "lay",
+   "quote": "carefully researched educational guides designed to address animal welfare and increase trappers’ efficiency and selectivity",
+   "page": 2,
+   "note": "Trappers, grouped with hunters and anglers"
+  },
+  "D0034": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Audience not clearly stated"
+  },
+  "D0035": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Research report; audience not stated"
+  },
+  "D0036": {
+   "audience": "trained",
+   "quote": "This publication provides a basic foundation of concepts and ideas to any person tasked with or interested in understanding how to secure systems.",
+   "page": 11,
+   "note": ""
+  },
+  "D0037": {
+   "audience": "trained",
+   "quote": "allow users of this information to implement this reference frame and its associated geophysical models and constants",
+   "page": 6,
+   "note": ""
+  },
+  "D0038": {
+   "audience": "trained",
+   "quote": "Schools, child care providers (centers, sponsors, and day care homes), and summer meal sites that participate in CNP may request free printed copies of certain materials.",
+   "page": 1,
+   "note": ""
+  },
+  "D0039": {
+   "audience": "trained",
+   "quote": "NAC has developed a software program that allows resource professionals to create realistic simulations with minimal computer skills.",
+   "page": 5,
+   "note": ""
+  },
+  "D0040": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Map pages with no audience statement"
+  }
+ },
+ "raw_response": "```json\n[\n{\"doc\":\"D0021\",\"audience\":\"lay\",\"quote\":\"Raising ginseng is something that a patient person who enjoys growing things can find interesting and potentially profitable\",\"page\":1},\n{\"doc\":\"D0022\",\"audience\":\"trained\",\"quote\":\"Work with a paper conservator to determine the amount of stabilization required to meet that goal.\",\"page\":27,\"note\":\"Handbook for NPS park museum staff\"},\n{\"doc\":\"D0023\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Audience not stated in the extract\"},\n{\"doc\":\"D0024\",\"audience\":\"trained\",\"quote\":\"Being part of the NPS facilitates the review of your park museum.\",\"page\":3,\"note\":\"Addressed to NPS park museum staff\"},\n{\"doc\":\"D0025\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Foreword not read; audience not stated\"},\n{\"doc\":\"D0026\",\"audience\":\"trained\",\"quote\":\"You may lend objects from the park museum collection for purposes such as\",\"page\":3,\"note\":\"Addressed to NPS museum staff\"},\n{\"doc\":\"D0027\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Classification outline; audience not stated\"},\n{\"doc\":\"D0028\",\"audience\":\"lay\",\"quote\":\"depending on your particular farm and climate\",\"page\":2},\n{\"doc\":\"D0029\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Audience not stated in the extract\"},\n{\"doc\":\"D0030\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Audience not stated in the pages read\"},\n{\"doc\":\"D0031\",\"audience\":\"trained\",\"quote\":\"technical reference and training information to aid trained volunteer Auxiliary Communications (AuxComm) personnel\",\"page\":3},\n{\"doc\":\"D0032\",\"audience\":\"lay\",\"quote\":\"To the People of the State of New York:\",\"page\":1},\n{\"doc\":\"D0033\",\"audience\":\"lay\",\"quote\":\"carefully researched educational guides designed to address animal welfare and increase trappers’ efficiency and selectivity\",\"page\":2,\"note\":\"Trappers, grouped with hunters and anglers\"},\n{\"doc\":\"D0034\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Audience not clearly stated\"},\n{\"doc\":\"D0035\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Research report; audience not stated\"},\n{\"doc\":\"D0036\",\"audience\":\"trained\",\"quote\":\"This publication provides a basic foundation of concepts and ideas to any person tasked with or interested in understanding how to secure systems.\",\"page\":11},\n{\"doc\":\"D0037\",\"audience\":\"trained\",\"quote\":\"allow users of this information to implement this reference frame and its associated geophysical models and constants\",\"page\":6},\n{\"doc\":\"D0038\",\"audience\":\"trained\",\"quote\":\"Schools, child care providers (centers, sponsors, and day care homes), and summer meal sites that participate in CNP may request free printed copies of certain materials.\",\"page\":1},\n{\"doc\":\"D0039\",\"audience\":\"trained\",\"quote\":\"NAC has developed a software program that allows resource professionals to create realistic simulations with minimal computer skills.\",\"page\":5},\n{\"doc\":\"D0040\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Map pages with no audience statement\"}\n]\n```\n"
+}

@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "claude",
+  "model": "claude-sonnet-5-5-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 14,
+ "docs": [
+  "D0261",
+  "D0262",
+  "D0263",
+  "D0264",
+  "D0265",
+  "D0266",
+  "D0267",
+  "D0268",
+  "D0269",
+  "D0270",
+  "D0271",
+  "D0272",
+  "D0273",
+  "D0274",
+  "D0275",
+  "D0276",
+  "D0277",
+  "D0278",
+  "D0279",
+  "D0280"
+ ],
+ "attempts": 1,
+ "seconds": 31.7,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0261": {
+   "audience": "lay",
+   "quote": "The US Topo map is intended for conventional map users, not for advanced GIS analysis.",
+   "page": 2,
+   "note": ""
+  },
+  "D0262": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "No reader named in the extract."
+  },
+  "D0263": {
+   "audience": "trained",
+   "quote": "Schools may offer grains, meats/meat alternates, or a combination of both to meet the combined component requirement in the School Breakfast Program (SBP).",
+   "page": 2,
+   "note": "Written for school and child nutrition program food service operators."
+  },
+  "D0264": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Classification outline. It names no audience."
+  },
+  "D0265": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "The extract does not say whether the reader is a volunteer, a builder or a self-help homeowner."
+  },
+  "D0266": {
+   "audience": "trained",
+   "quote": "SFSP operators may also choose to follow the guidance listed in Section 4.",
+   "page": 1,
+   "note": ""
+  },
+  "D0267": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Newsletter that mixes landowners and resource professionals. No primary audience is stated."
+  },
+  "D0268": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "No reader named in the extract."
+  },
+  "D0269": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "No reader named in the extract."
+  },
+  "D0270": {
+   "audience": "clinician",
+   "quote": "FAMILY READINESS—THE ROLE OF THE MILITARY MEDICAL OFFICER",
+   "page": 1,
+   "note": ""
+  },
+  "D0271": {
+   "audience": "trained",
+   "quote": "This appendix provides a list of the major organizations and societies that provide professional guidance to individuals and institutions in the functions of museum and archival work.",
+   "page": 2,
+   "note": "Museum handbook for museum and park staff. The extract does not name the reader."
+  },
+  "D0272": {
+   "audience": "trained",
+   "quote": "Each unit (park, center, or office) is required to conduct a self-assessment in order to update progress on how well it is preserving and protecting the museum collections",
+   "page": 4,
+   "note": ""
+  },
+  "D0273": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "No audience stated."
+  },
+  "D0274": {
+   "audience": "trained",
+   "quote": "This chapter has information on occupational health and safety hazards that are unique to the museum work environment.",
+   "page": 3,
+   "note": ""
+  },
+  "D0275": {
+   "audience": "clinician",
+   "quote": "This clinical practice guideline (CPG) provides guidance for human healthcare providers (HCPs) in deployed or expeditionary areas of operations",
+   "page": 2,
+   "note": ""
+  },
+  "D0276": {
+   "audience": "official",
+   "quote": "To create an OSHA label per HazCom 2012: Step 1: Perform the classification in accordance with Appendix A: Health Hazards & Appendix B Physical Hazards of 29 CFR 1910.1200",
+   "page": 2,
+   "note": "Card on complying with the HazCom standard."
+  },
+  "D0277": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "No audience stated."
+  },
+  "D0278": {
+   "audience": "trained",
+   "quote": "It is intended to serve primarily as a guide to safe practices for those concerned with the design of small dams",
+   "page": 12,
+   "note": ""
+  },
+  "D0279": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "The foreword in the extract does not name the readers."
+  },
+  "D0280": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "No audience stated."
+  }
+ },
+ "raw_response": "[\n{\"doc\":\"D0261\",\"audience\":\"lay\",\"quote\":\"The US Topo map is intended for conventional map users, not for advanced GIS analysis.\",\"page\":2},\n{\"doc\":\"D0262\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"No reader named in the extract.\"},\n{\"doc\":\"D0263\",\"audience\":\"trained\",\"quote\":\"Schools may offer grains, meats/meat alternates, or a combination of both to meet the combined component requirement in the School Breakfast Program (SBP).\",\"page\":2,\"note\":\"Written for school and child nutrition program food service operators.\"},\n{\"doc\":\"D0264\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Classification outline. It names no audience.\"},\n{\"doc\":\"D0265\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"The extract does not say whether the reader is a volunteer, a builder or a self-help homeowner.\"},\n{\"doc\":\"D0266\",\"audience\":\"trained\",\"quote\":\"SFSP operators may also choose to follow the guidance listed in Section 4.\",\"page\":1},\n{\"doc\":\"D0267\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Newsletter that mixes landowners and resource professionals. No primary audience is stated.\"},\n{\"doc\":\"D0268\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"No reader named in the extract.\"},\n{\"doc\":\"D0269\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"No reader named in the extract.\"},\n{\"doc\":\"D0270\",\"audience\":\"clinician\",\"quote\":\"FAMILY READINESS—THE ROLE OF THE MILITARY MEDICAL OFFICER\",\"page\":1},\n{\"doc\":\"D0271\",\"audience\":\"trained\",\"quote\":\"This appendix provides a list of the major organizations and societies that provide professional guidance to individuals and institutions in the functions of museum and archival work.\",\"page\":2,\"note\":\"Museum handbook for museum and park staff. The extract does not name the reader.\"},\n{\"doc\":\"D0272\",\"audience\":\"trained\",\"quote\":\"Each unit (park, center, or office) is required to conduct a self-assessment in order to update progress on how well it is preserving and protecting the museum collections\",\"page\":4},\n{\"doc\":\"D0273\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"No audience stated.\"},\n{\"doc\":\"D0274\",\"audience\":\"trained\",\"quote\":\"This chapter has information on occupational health and safety hazards that are unique to the museum work environment.\",\"page\":3},\n{\"doc\":\"D0275\",\"audience\":\"clinician\",\"quote\":\"This clinical practice guideline (CPG) provides guidance for human healthcare providers (HCPs) in deployed or expeditionary areas of operations\",\"page\":2},\n{\"doc\":\"D0276\",\"audience\":\"official\",\"quote\":\"To create an OSHA label per HazCom 2012: Step 1: Perform the classification in accordance with Appendix A: Health Hazards & Appendix B Physical Hazards of 29 CFR 1910.1200\",\"page\":2,\"note\":\"Card on complying with the HazCom standard.\"},\n{\"doc\":\"D0277\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"No audience stated.\"},\n{\"doc\":\"D0278\",\"audience\":\"trained\",\"quote\":\"It is intended to serve primarily as a guide to safe practices for those concerned with the design of small dams\",\"page\":12},\n{\"doc\":\"D0279\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"The foreword in the extract does not name the readers.\"},\n{\"doc\":\"D0280\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"No audience stated.\"}\n]\n"
+}

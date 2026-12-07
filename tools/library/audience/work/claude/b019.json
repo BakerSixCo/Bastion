@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "claude",
+  "model": "claude-sonnet-5-5-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 19,
+ "docs": [
+  "D0361",
+  "D0362",
+  "D0363",
+  "D0364",
+  "D0365",
+  "D0366",
+  "D0367",
+  "D0368",
+  "D0369",
+  "D0370",
+  "D0371",
+  "D0372",
+  "D0373",
+  "D0374",
+  "D0375",
+  "D0376",
+  "D0377",
+  "D0378",
+  "D0379",
+  "D0380"
+ ],
+ "attempts": 1,
+ "seconds": 33.9,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0361": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Technical note on silvopasture; no reader is named."
+  },
+  "D0362": {
+   "audience": "trained",
+   "quote": "All of the Working Trees brochures are written and designed at a level to help inform and educate your clients including community members, landowners, youth, and others.",
+   "page": 2,
+   "note": "Newsletter addresses working professionals who serve clients."
+  },
+  "D0363": {
+   "audience": "trained",
+   "quote": "It gives practical guidance on safe working practices at circular saw benches.",
+   "page": 1,
+   "note": "Operator guidance for woodworking machinery; reader not named explicitly."
+  },
+  "D0364": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Goldenseal production note; no audience stated."
+  },
+  "D0365": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Eclipse canon; no audience stated."
+  },
+  "D0366": {
+   "audience": "official",
+   "quote": "This code applies to baskets and boxes for berries and small fruits in capacities of 1 dry",
+   "page": 3,
+   "note": "Handbook of specifications and tolerances enforced by weights and measures officials."
+  },
+  "D0367": {
+   "audience": "lay",
+   "quote": "During an earthquake, your family might be apart, so use the sections below to write down",
+   "page": 2,
+   "note": ""
+  },
+  "D0368": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Software user manual; the intended users are not stated."
+  },
+  "D0369": {
+   "audience": "trained",
+   "quote": "W e often think of farmers and large acreage landowners as target audiences for reforestation and riparian buffer programs.",
+   "page": 4,
+   "note": "Newsletter written from the viewpoint of conservation program staff; not stated outright."
+  },
+  "D0370": {
+   "audience": "trained",
+   "quote": "This chapter outlines handling, packing, and shipping guidelines for safely moving museum objects.",
+   "page": 3,
+   "note": "Handbook for museum staff."
+  },
+  "D0371": {
+   "audience": "clinician",
+   "quote": "Medical Aspects of Biological Warfare",
+   "page": 2,
+   "note": "Textbooks of Military Medicine; military medical personnel."
+  },
+  "D0372": {
+   "audience": "official",
+   "quote": "The Hazard Communication Standard (HCS) requires chemical manufacturers, distributors, or importers to provide Safety Data Sheets (SDSs) for each hazardous chemical.",
+   "page": 1,
+   "note": "Describes duties under a regulation."
+  },
+  "D0373": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Reference chart; no audience stated."
+  },
+  "D0374": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "The extract does not name the reader."
+  },
+  "D0375": {
+   "audience": "trained",
+   "quote": "The manual is to be used to provide basic descriptive information to the field and to service and troop schools",
+   "page": 28,
+   "note": ""
+  },
+  "D0376": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Historic founding document; no audience stated."
+  },
+  "D0377": {
+   "audience": "clinician",
+   "quote": "can the MO give the Captain necessary advice and optimize care of the crew.",
+   "page": 3,
+   "note": "Medical officer textbook."
+  },
+  "D0378": {
+   "audience": "lay",
+   "quote": "prepare new beekeepers with the requirements for getting started",
+   "page": 1,
+   "note": ""
+  },
+  "D0379": {
+   "audience": "clinician",
+   "quote": "formal education system for field-grade, mid-career Army officers preparing to serve in staff and command roles.",
+   "page": 1,
+   "note": "Army Physician Assistant Handbook for medical personnel."
+  },
+  "D0380": {
+   "audience": "trained",
+   "quote": "standards that promote uniform geologic nomenclature and classifications among geoscientists.",
+   "page": 2,
+   "note": ""
+  }
+ },
+ "raw_response": "```json\n[\n{\"doc\":\"D0361\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Technical note on silvopasture; no reader is named.\"},\n{\"doc\":\"D0362\",\"audience\":\"trained\",\"quote\":\"All of the Working Trees brochures are written and designed at a level to help inform and educate your clients including community members, landowners, youth, and others.\",\"page\":2,\"note\":\"Newsletter addresses working professionals who serve clients.\"},\n{\"doc\":\"D0363\",\"audience\":\"trained\",\"quote\":\"It gives practical guidance on safe working practices at circular saw benches.\",\"page\":1,\"note\":\"Operator guidance for woodworking machinery; reader not named explicitly.\"},\n{\"doc\":\"D0364\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Goldenseal production note; no audience stated.\"},\n{\"doc\":\"D0365\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Eclipse canon; no audience stated.\"},\n{\"doc\":\"D0366\",\"audience\":\"official\",\"quote\":\"This code applies to baskets and boxes for berries and small fruits in capacities of 1 dry\",\"page\":3,\"note\":\"Handbook of specifications and tolerances enforced by weights and measures officials.\"},\n{\"doc\":\"D0367\",\"audience\":\"lay\",\"quote\":\"During an earthquake, your family might be apart, so use the sections below to write down\",\"page\":2},\n{\"doc\":\"D0368\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Software user manual; the intended users are not stated.\"},\n{\"doc\":\"D0369\",\"audience\":\"trained\",\"quote\":\"W e often think of farmers and large acreage landowners as target audiences for reforestation and riparian buffer programs.\",\"page\":4,\"note\":\"Newsletter written from the viewpoint of conservation program staff; not stated outright.\"},\n{\"doc\":\"D0370\",\"audience\":\"trained\",\"quote\":\"This chapter outlines handling, packing, and shipping guidelines for safely moving museum objects.\",\"page\":3,\"note\":\"Handbook for museum staff.\"},\n{\"doc\":\"D0371\",\"audience\":\"clinician\",\"quote\":\"Medical Aspects of Biological Warfare\",\"page\":2,\"note\":\"Textbooks of Military Medicine; military medical personnel.\"},\n{\"doc\":\"D0372\",\"audience\":\"official\",\"quote\":\"The Hazard Communication Standard (HCS) requires chemical manufacturers, distributors, or importers to provide Safety Data Sheets (SDSs) for each hazardous chemical.\",\"page\":1,\"note\":\"Describes duties under a regulation.\"},\n{\"doc\":\"D0373\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Reference chart; no audience stated.\"},\n{\"doc\":\"D0374\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"The extract does not name the reader.\"},\n{\"doc\":\"D0375\",\"audience\":\"trained\",\"quote\":\"The manual is to be used to provide basic descriptive information to the field and to service and troop schools\",\"page\":28},\n{\"doc\":\"D0376\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Historic founding document; no audience stated.\"},\n{\"doc\":\"D0377\",\"audience\":\"clinician\",\"quote\":\"can the MO give the Captain necessary advice and optimize care of the crew.\",\"page\":3,\"note\":\"Medical officer textbook.\"},\n{\"doc\":\"D0378\",\"audience\":\"lay\",\"quote\":\"prepare new beekeepers with the requirements for getting started\",\"page\":1},\n{\"doc\":\"D0379\",\"audience\":\"clinician\",\"quote\":\"formal education system for field-grade, mid-career Army officers preparing to serve in staff and command roles.\",\"page\":1,\"note\":\"Army Physician Assistant Handbook for medical personnel.\"},\n{\"doc\":\"D0380\",\"audience\":\"trained\",\"quote\":\"standards that promote uniform geologic nomenclature and classifications among geoscientists.\",\"page\":2}\n]\n```\n"
+}

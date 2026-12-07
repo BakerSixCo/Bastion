@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "claude",
+  "model": "claude-sonnet-5-5-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 38,
+ "docs": [
+  "D0741",
+  "D0742",
+  "D0743",
+  "D0744",
+  "D0745",
+  "D0746",
+  "D0747",
+  "D0748",
+  "D0749",
+  "D0750",
+  "D0751",
+  "D0752",
+  "D0753",
+  "D0754",
+  "D0755",
+  "D0756",
+  "D0757",
+  "D0758",
+  "D0759",
+  "D0760"
+ ],
+ "attempts": 1,
+ "seconds": 11.5,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0741": {
+   "audience": "lay",
+   "quote": "The value of this book is that it pictures on a wide screen and in sharp focus the technological revolution that now is changing not only agriculture but our",
+   "page": 6,
+   "note": "Yearbook of Agriculture; foreword is addressed to the general public and farmers. Quote is not an exact match because the case differs."
+  },
+  "D0742": {
+   "audience": "trained",
+   "quote": "This guide is for anyone participating as a member of a team.",
+   "page": 7,
+   "note": "Army CALL leader guide for team leaders in the military context."
+  },
+  "D0743": {
+   "audience": "trained",
+   "quote": "This edition replaces but does not cancel former editions",
+   "page": 8,
+   "note": "Marine navigation reference for mariners and navigators."
+  },
+  "D0744": {
+   "audience": "official",
+   "quote": "An official test of a belt-conveyor scale system shall include tests specified in N.3.1. Zero Load Tests, N.3.2. Material Tests",
+   "page": 7,
+   "note": "Regulatory specifications enforced by weights and measures officials."
+  },
+  "D0745": {
+   "audience": "trained",
+   "quote": "The principal audience for TC 3-22.9 is all members of the profession of arms.",
+   "page": 19,
+   "note": ""
+  },
+  "D0746": {
+   "audience": "official",
+   "quote": "Regulations for Child Nutrition Programs (CNP) require that fluid milk be offered at each breakfast, lunch, or supper meal service.",
+   "page": 2,
+   "note": "Guide for program operators of child nutrition programs, who are bound by program regulations."
+  },
+  "D0747": {
+   "audience": "official",
+   "quote": "Testing samples shall be received and retained in moisture proof containers until the weight of the sample prepared for purity analysis is recorded.",
+   "page": 25,
+   "note": "Test procedures handbook used by weights and measures inspectors."
+  },
+  "D0748": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Only map and title pages with no audience statement."
+  },
+  "D0749": {
+   "audience": "trained",
+   "quote": "NPS museum procedures require you to accession only objects that are appropriate to the park's scope of collection.",
+   "page": 5,
+   "note": "Handbook for NPS museum and park staff."
+  },
+  "D0750": {
+   "audience": "lay",
+   "quote": "enables a private forest landowner to utilize forest thinning",
+   "page": 1,
+   "note": "Agroforestry note aimed at landowners."
+  },
+  "D0751": {
+   "audience": "trained",
+   "quote": "This sheet gives information on cross-cut saws, where the blade is moved through the workpiece by human effort to cut material to length.",
+   "page": 1,
+   "note": "HSE information sheet for woodworking machine operators and employers."
+  },
+  "D0752": {
+   "audience": "lay",
+   "quote": "Few things disappoint a landowner more than spending money, time, and effort on a project that fails",
+   "page": 1,
+   "note": "Planning note addressed to landowners."
+  },
+  "D0753": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Data table only, with no audience statement."
+  },
+  "D0754": {
+   "audience": "trained",
+   "quote": "The “Field Book for Describing and Sampling Soils,” often called the “Field Book,” is a National Cooperative Soil Survey (NCSS) standard.",
+   "page": 6,
+   "note": "Standard for soil scientists."
+  },
+  "D0755": {
+   "audience": "trained",
+   "quote": "The NWCG Fire Behavior Field Reference Guide provides reference material to support decisionmaking for fire analysts using various tools and methodologies.",
+   "page": 2,
+   "note": ""
+  },
+  "D0756": {
+   "audience": "lay",
+   "quote": "Conozca qué puede hacer para proteger a su familia de los peligros del CO.",
+   "page": 1,
+   "note": ""
+  },
+  "D0757": {
+   "audience": "trained",
+   "quote": "This manual serves as a guide for Forest Service employees, volunteers, and cooperators who work in the backcountry to maintain Forest Service trail systems",
+   "page": 1,
+   "note": ""
+  },
+  "D0758": {
+   "audience": "trained",
+   "quote": "The rehabilitation of historic and existing buildings often triggers compliance with building codes that establish the minimum level of safety and performance",
+   "page": 1,
+   "note": "Preservation brief for architects and design professionals."
+  },
+  "D0759": {
+   "audience": "trained",
+   "quote": "You will find the National Park Service's present understanding of objects",
+   "page": 3,
+   "note": "Handbook for NPS museum staff."
+  },
+  "D0760": {
+   "audience": "trained",
+   "quote": "The curator provides the PSC with information drawn from self-assessments, the Scope of Collections Statement, Collection Management Plan (CMP), and other documents",
+   "page": 12,
+   "note": "Handbook for NPS museum staff."
+  }
+ },
+ "raw_response": "[{\"doc\":\"D0741\",\"audience\":\"lay\",\"quote\":\"The value of this book is that it pictures on a wide screen and in sharp focus the technological revolution that now is changing not only agriculture but our\",\"page\":6,\"note\":\"Yearbook of Agriculture; foreword is addressed to the general public and farmers. Quote is not an exact match because the case differs.\"},{\"doc\":\"D0742\",\"audience\":\"trained\",\"quote\":\"This guide is for anyone participating as a member of a team.\",\"page\":7,\"note\":\"Army CALL leader guide for team leaders in the military context.\"},{\"doc\":\"D0743\",\"audience\":\"trained\",\"quote\":\"This edition replaces but does not cancel former editions\",\"page\":8,\"note\":\"Marine navigation reference for mariners and navigators.\"},{\"doc\":\"D0744\",\"audience\":\"official\",\"quote\":\"An official test of a belt-conveyor scale system shall include tests specified in N.3.1. Zero Load Tests, N.3.2. Material Tests\",\"page\":7,\"note\":\"Regulatory specifications enforced by weights and measures officials.\"},{\"doc\":\"D0745\",\"audience\":\"trained\",\"quote\":\"The principal audience for TC 3-22.9 is all members of the profession of arms.\",\"page\":19},{\"doc\":\"D0746\",\"audience\":\"official\",\"quote\":\"Regulations for Child Nutrition Programs (CNP) require that fluid milk be offered at each breakfast, lunch, or supper meal service.\",\"page\":2,\"note\":\"Guide for program operators of child nutrition programs, who are bound by program regulations.\"},{\"doc\":\"D0747\",\"audience\":\"official\",\"quote\":\"Testing samples shall be received and retained in moisture proof containers until the weight of the sample prepared for purity analysis is recorded.\",\"page\":25,\"note\":\"Test procedures handbook used by weights and measures inspectors.\"},{\"doc\":\"D0748\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Only map and title pages with no audience statement.\"},{\"doc\":\"D0749\",\"audience\":\"trained\",\"quote\":\"NPS museum procedures require you to accession only objects that are appropriate to the park's scope of collection.\",\"page\":5,\"note\":\"Handbook for NPS museum and park staff.\"},{\"doc\":\"D0750\",\"audience\":\"lay\",\"quote\":\"enables a private forest landowner to utilize forest thinning\",\"page\":1,\"note\":\"Agroforestry note aimed at landowners.\"},{\"doc\":\"D0751\",\"audience\":\"trained\",\"quote\":\"This sheet gives information on cross-cut saws, where the blade is moved through the workpiece by human effort to cut material to length.\",\"page\":1,\"note\":\"HSE information sheet for woodworking machine operators and employers.\"},{\"doc\":\"D0752\",\"audience\":\"lay\",\"quote\":\"Few things disappoint a landowner more than spending money, time, and effort on a project that fails\",\"page\":1,\"note\":\"Planning note addressed to landowners.\"},{\"doc\":\"D0753\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Data table only, with no audience statement.\"},{\"doc\":\"D0754\",\"audience\":\"trained\",\"quote\":\"The “Field Book for Describing and Sampling Soils,” often called the “Field Book,” is a National Cooperative Soil Survey (NCSS) standard.\",\"page\":6,\"note\":\"Standard for soil scientists.\"},{\"doc\":\"D0755\",\"audience\":\"trained\",\"quote\":\"The NWCG Fire Behavior Field Reference Guide provides reference material to support decisionmaking for fire analysts using various tools and methodologies.\",\"page\":2},{\"doc\":\"D0756\",\"audience\":\"lay\",\"quote\":\"Conozca qué puede hacer para proteger a su familia de los peligros del CO.\",\"page\":1},{\"doc\":\"D0757\",\"audience\":\"trained\",\"quote\":\"This manual serves as a guide for Forest Service employees, volunteers, and cooperators who work in the backcountry to maintain Forest Service trail systems\",\"page\":1},{\"doc\":\"D0758\",\"audience\":\"trained\",\"quote\":\"The rehabilitation of historic and existing buildings often triggers compliance with building codes that establish the minimum level of safety and performance\",\"page\":1,\"note\":\"Preservation brief for architects and design professionals.\"},{\"doc\":\"D0759\",\"audience\":\"trained\",\"quote\":\"You will find the National Park Service's present understanding of objects\",\"page\":3,\"note\":\"Handbook for NPS museum staff.\"},{\"doc\":\"D0760\",\"audience\":\"trained\",\"quote\":\"The curator provides the PSC with information drawn from self-assessments, the Scope of Collections Statement, Collection Management Plan (CMP), and other documents\",\"page\":12,\"note\":\"Handbook for NPS museum staff.\"}]\n"
+}

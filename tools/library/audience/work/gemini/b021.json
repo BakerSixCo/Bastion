@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "gemini",
+  "model": "gemini-4-neon-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 21,
+ "docs": [
+  "D0401",
+  "D0402",
+  "D0403",
+  "D0404",
+  "D0405",
+  "D0406",
+  "D0407",
+  "D0408",
+  "D0409",
+  "D0410",
+  "D0411",
+  "D0412",
+  "D0413",
+  "D0414",
+  "D0415",
+  "D0416",
+  "D0417",
+  "D0418",
+  "D0419",
+  "D0420"
+ ],
+ "attempts": 1,
+ "seconds": 162.2,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0401": {
+   "audience": "trained",
+   "quote": "Psychological First Aid is designed for delivery by mental health and other disaster response workers who provide early assistance to affected children, families, and adults",
+   "page": 9,
+   "note": "Field guide for disaster response workers (including mental health and other responders)."
+  },
+  "D0402": {
+   "audience": "lay",
+   "quote": "It’s hard out there for a farmer... ... and you can never have too many options.",
+   "page": 2,
+   "note": ""
+  },
+  "D0403": {
+   "audience": "official",
+   "quote": "Child Nutrition Program (CNP) regulations require all program operators and school food authorities",
+   "page": 2,
+   "note": "Compliance and crediting guide for program operators and school food authorities under federal CNP regulations."
+  },
+  "D0404": {
+   "audience": "lay",
+   "quote": "Native bees, however, contribute significantly to crop pollination and, on farms with sufficient natural habitat located nearby, may even provide all of the required pollination for some crops.",
+   "page": 1,
+   "note": "Practical farm and field guidance for enhancing native bee crop pollinator nest sites."
+  },
+  "D0405": {
+   "audience": "official",
+   "quote": "This handbook has been developed primarily for the use of state, local, and some federal officials.",
+   "page": 3,
+   "note": ""
+  },
+  "D0406": {
+   "audience": "lay",
+   "quote": "the job calls for full cooperation between farmers and scientists; hence each should know what the other is talking about.",
+   "page": 17,
+   "note": "Yearbook of Agriculture written for livestock owners and farmers as well as scientists."
+  },
+  "D0407": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Risk assessment describes USDA-APHIS-WS cage trap use without stating its intended audience."
+  },
+  "D0408": {
+   "audience": "lay",
+   "quote": "This guide suggests things you can do to avoid your asthma triggers.",
+   "page": 2,
+   "note": ""
+  },
+  "D0409": {
+   "audience": "trained",
+   "quote": "PRESERVATION Tech Notes NAT IONAL PA RK SERV ICE U.S. DEPA RTMENTOFTHE INTER IOR WASH INGTON. D .C. MUSEUM COLLECTION STORAGE NUMBER 1",
+   "page": 1,
+   "note": "Technical preservation note on museum collection storage for museum and park staff."
+  },
+  "D0410": {
+   "audience": "lay",
+   "quote": "A continuación se muestran consejos importantes para mantener su hogar protegido contra incendios.",
+   "page": 1,
+   "note": ""
+  },
+  "D0411": {
+   "audience": "lay",
+   "quote": "Ocean Literacy The Essential Principles and Fundamental Concepts of Ocean Sciences for Learners of All Ages",
+   "page": 1,
+   "note": "Also used by educators, but titled for learners of all ages and describes ideas everyone should know."
+  },
+  "D0412": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Covers landscape-scale agroforestry planning and landscape ecology without stating whether intended readers are advisers, planners, or landowners."
+  },
+  "D0413": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Foreword promotes earth construction to inspire all who want to help meet housing needs, without naming a specific audience."
+  },
+  "D0414": {
+   "audience": "trained",
+   "quote": "Who can assist me in writing or revising my park’s Scope of Collection Statement?",
+   "page": 1,
+   "note": ""
+  },
+  "D0415": {
+   "audience": "lay",
+   "quote": "After an emergency or disaster, your tap water may not be available or safe to use.",
+   "page": 1,
+   "note": ""
+  },
+  "D0416": {
+   "audience": "lay",
+   "quote": "A producer must understand each of the three components, trees, forage, and livestock, and how they interact in order to be successful.",
+   "page": 3,
+   "note": ""
+  },
+  "D0417": {
+   "audience": "trained",
+   "quote": "Catalog all objects, specimens, and archival and manuscript collections that are part of the park’s museum collection.",
+   "page": 3,
+   "note": ""
+  },
+  "D0418": {
+   "audience": "lay",
+   "quote": "Best Management Practices (BMPs) are carefully researched educational guides designed to address animal welfare and increase trappers’ efficiency and selectivity.",
+   "page": 2,
+   "note": ""
+  },
+  "D0419": {
+   "audience": "lay",
+   "quote": "Have a family plan that includes an emergency meeting place and shelter spaces.",
+   "page": 2,
+   "note": ""
+  },
+  "D0420": {
+   "audience": "lay",
+   "quote": "This issue of Inside Agroforestry is focused on one of the many landowner objectives that agroforestry can support – wildlife.",
+   "page": 2,
+   "note": ""
+  }
+ },
+ "raw_response": "[\n  {\n    \"doc\": \"D0401\",\n    \"audience\": \"trained\",\n    \"quote\": \"Psychological First Aid is designed for delivery by mental health and other disaster response workers who provide early assistance to affected children, families, and adults\",\n    \"page\": 9,\n    \"note\": \"Field guide for disaster response workers (including mental health and other responders).\"\n  },\n  {\n    \"doc\": \"D0402\",\n    \"audience\": \"lay\",\n    \"quote\": \"It’s hard out there for a farmer... ... and you can never have too many options.\",\n    \"page\": 2\n  },\n  {\n    \"doc\": \"D0403\",\n    \"audience\": \"official\",\n    \"quote\": \"Child Nutrition Program (CNP) regulations require all program operators and school food authorities\",\n    \"page\": 2,\n    \"note\": \"Compliance and crediting guide for program operators and school food authorities under federal CNP regulations.\"\n  },\n  {\n    \"doc\": \"D0404\",\n    \"audience\": \"lay\",\n    \"quote\": \"Native bees, however, contribute significantly to crop pollination and, on farms with sufficient natural habitat located nearby, may even provide all of the required pollination for some crops.\",\n    \"page\": 1,\n    \"note\": \"Practical farm and field guidance for enhancing native bee crop pollinator nest sites.\"\n  },\n  {\n    \"doc\": \"D0405\",\n    \"audience\": \"official\",\n    \"quote\": \"This handbook has been developed primarily for the use of state, local, and some federal officials.\",\n    \"page\": 3\n  },\n  {\n    \"doc\": \"D0406\",\n    \"audience\": \"lay\",\n    \"quote\": \"the job calls for full cooperation between farmers and scientists; hence each should know what the other is talking about.\",\n    \"page\": 17,\n    \"note\": \"Yearbook of Agriculture written for livestock owners and farmers as well as scientists.\"\n  },\n  {\n    \"doc\": \"D0407\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Risk assessment describes USDA-APHIS-WS cage trap use without stating its intended audience.\"\n  },\n  {\n    \"doc\": \"D0408\",\n    \"audience\": \"lay\",\n    \"quote\": \"This guide suggests things you can do to avoid your asthma triggers.\",\n    \"page\": 2\n  },\n  {\n    \"doc\": \"D0409\",\n    \"audience\": \"trained\",\n    \"quote\": \"PRESERVATION Tech Notes NAT IONAL PA RK SERV ICE U.S. DEPA RTMENTOFTHE INTER IOR WASH INGTON. D .C. MUSEUM COLLECTION STORAGE NUMBER 1\",\n    \"page\": 1,\n    \"note\": \"Technical preservation note on museum collection storage for museum and park staff.\"\n  },\n  {\n    \"doc\": \"D0410\",\n    \"audience\": \"lay\",\n    \"quote\": \"A continuación se muestran consejos importantes para mantener su hogar protegido contra incendios.\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0411\",\n    \"audience\": \"lay\",\n    \"quote\": \"Ocean Literacy The Essential Principles and Fundamental Concepts of Ocean Sciences for Learners of All Ages\",\n    \"page\": 1,\n    \"note\": \"Also used by educators, but titled for learners of all ages and describes ideas everyone should know.\"\n  },\n  {\n    \"doc\": \"D0412\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Covers landscape-scale agroforestry planning and landscape ecology without stating whether intended readers are advisers, planners, or landowners.\"\n  },\n  {\n    \"doc\": \"D0413\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Foreword promotes earth construction to inspire all who want to help meet housing needs, without naming a specific audience.\"\n  },\n  {\n    \"doc\": \"D0414\",\n    \"audience\": \"trained\",\n    \"quote\": \"Who can assist me in writing or revising my park’s Scope of Collection Statement?\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0415\",\n    \"audience\": \"lay\",\n    \"quote\": \"After an emergency or disaster, your tap water may not be available or safe to use.\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0416\",\n    \"audience\": \"lay\",\n    \"quote\": \"A producer must understand each of the three components, trees, forage, and livestock, and how they interact in order to be successful.\",\n    \"page\": 3\n  },\n  {\n    \"doc\": \"D0417\",\n    \"audience\": \"trained\",\n    \"quote\": \"Catalog all objects, specimens, and archival and manuscript collections that are part of the park’s museum collection.\",\n    \"page\": 3\n  },\n  {\n    \"doc\": \"D0418\",\n    \"audience\": \"lay\",\n    \"quote\": \"Best Management Practices (BMPs) are carefully researched educational guides designed to address animal welfare and increase trappers’ efficiency and selectivity.\",\n    \"page\": 2\n  },\n  {\n    \"doc\": \"D0419\",\n    \"audience\": \"lay\",\n    \"quote\": \"Have a family plan that includes an emergency meeting place and shelter spaces.\",\n    \"page\": 2\n  },\n  {\n    \"doc\": \"D0420\",\n    \"audience\": \"lay\",\n    \"quote\": \"This issue of Inside Agroforestry is focused on one of the many landowner objectives that agroforestry can support – wildlife.\",\n    \"page\": 2\n  }\n]\n"
+}

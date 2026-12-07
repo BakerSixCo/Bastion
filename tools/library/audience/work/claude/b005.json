@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "claude",
+  "model": "claude-sonnet-5-5-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 5,
+ "docs": [
+  "D0081",
+  "D0082",
+  "D0083",
+  "D0084",
+  "D0085",
+  "D0086",
+  "D0087",
+  "D0088",
+  "D0089",
+  "D0090",
+  "D0091",
+  "D0092",
+  "D0093",
+  "D0094",
+  "D0095",
+  "D0096",
+  "D0097",
+  "D0098",
+  "D0099",
+  "D0100"
+ ],
+ "attempts": 1,
+ "seconds": 36.3,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0081": {
+   "audience": "trained",
+   "quote": "As you read this issue, think of innovative landowners who you can talk to who might benefit from alley cropping’s versatility.",
+   "page": 1,
+   "note": "Readers are advisers who talk to landowners"
+  },
+  "D0082": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Reader not named; only describes data content"
+  },
+  "D0083": {
+   "audience": "trained",
+   "quote": "These instructions have been prepared as a manual for use by any mechanic who is reasonably proficient in metal fabrication or engine repair.",
+   "page": 6,
+   "note": ""
+  },
+  "D0084": {
+   "audience": "trained",
+   "quote": "designed for use by people with minimal botanical training",
+   "page": 4,
+   "note": "Field identification guide for forest plants; readers are field users"
+  },
+  "D0085": {
+   "audience": "official",
+   "quote": "This document has been prepared by the Committee in response to the need for an official up-to-date document containing the latest amendments to the rules.",
+   "page": 4,
+   "note": "Rules of court text"
+  },
+  "D0086": {
+   "audience": "lay",
+   "quote": "¿Cómo puede una persona prevenir una concentración baja de glucosa en la sangre si tiene diabetes?",
+   "page": 1,
+   "note": "Plain-language patient information page"
+  },
+  "D0087": {
+   "audience": "lay",
+   "quote": "Best Management Practices (BMPs) are carefully researched educational guides designed to address animal welfare and increase trappers’ efficiency and selectivity.",
+   "page": 2,
+   "note": "Written for trappers"
+  },
+  "D0088": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Audience not stated in extract"
+  },
+  "D0089": {
+   "audience": "trained",
+   "quote": "This manual was written so those of you who use crosscut saws can maintain them yourselves and overcome some of the misery of that ol’ whip.",
+   "page": 5,
+   "note": ""
+  },
+  "D0090": {
+   "audience": "lay",
+   "quote": "This publication gives in tabular form the nutritive values for household measures of commonly used foods.",
+   "page": 3,
+   "note": "Home and Garden Bulletin; household measures"
+  },
+  "D0091": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Audience not named; describes on-farm tests only"
+  },
+  "D0092": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Audience not stated in extract"
+  },
+  "D0093": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Audience not stated in extract"
+  },
+  "D0094": {
+   "audience": "official",
+   "quote": "Other Regulatory Agencies Responsible for Package Regulations and Applicable Requirements",
+   "page": 1,
+   "note": "Test procedures for weights and measures regulators; inferred from contents"
+  },
+  "D0095": {
+   "audience": "lay",
+   "quote": "It also provides information on how to keep these pests from getting into your home in the first place",
+   "page": 2,
+   "note": ""
+  },
+  "D0096": {
+   "audience": "trained",
+   "quote": "Before shaping and sharpening your ax, you must understand the importance of files and learn proper filing techniques.",
+   "page": 1,
+   "note": "Forest Service ax manual"
+  },
+  "D0097": {
+   "audience": "trained",
+   "quote": "The main purpose of these tables is to facilitate the practice of celestial navigation at sea.",
+   "page": 8,
+   "note": "Tables for navigators"
+  },
+  "D0098": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Audience not stated in extract"
+  },
+  "D0099": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Audience not clearly stated"
+  },
+  "D0100": {
+   "audience": "trained",
+   "quote": "IMPORTANT MARINERS SHOULD REFER TO NGA’S MARITIME SAFETY INFORMATION WEBSITE TO OBTAIN THE MOST RECENT VERSION OF THIS PUBLICATION",
+   "page": 1,
+   "note": "Written for mariners"
+  }
+ },
+ "raw_response": "[\n{\"doc\":\"D0081\",\"audience\":\"trained\",\"quote\":\"As you read this issue, think of innovative landowners who you can talk to who might benefit from alley cropping’s versatility.\",\"page\":1,\"note\":\"Readers are advisers who talk to landowners\"},\n{\"doc\":\"D0082\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Reader not named; only describes data content\"},\n{\"doc\":\"D0083\",\"audience\":\"trained\",\"quote\":\"These instructions have been prepared as a manual for use by any mechanic who is reasonably proficient in metal fabrication or engine repair.\",\"page\":6},\n{\"doc\":\"D0084\",\"audience\":\"trained\",\"quote\":\"designed for use by people with minimal botanical training\",\"page\":4,\"note\":\"Field identification guide for forest plants; readers are field users\"},\n{\"doc\":\"D0085\",\"audience\":\"official\",\"quote\":\"This document has been prepared by the Committee in response to the need for an official up-to-date document containing the latest amendments to the rules.\",\"page\":4,\"note\":\"Rules of court text\"},\n{\"doc\":\"D0086\",\"audience\":\"lay\",\"quote\":\"¿Cómo puede una persona prevenir una concentración baja de glucosa en la sangre si tiene diabetes?\",\"page\":1,\"note\":\"Plain-language patient information page\"},\n{\"doc\":\"D0087\",\"audience\":\"lay\",\"quote\":\"Best Management Practices (BMPs) are carefully researched educational guides designed to address animal welfare and increase trappers’ efficiency and selectivity.\",\"page\":2,\"note\":\"Written for trappers\"},\n{\"doc\":\"D0088\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Audience not stated in extract\"},\n{\"doc\":\"D0089\",\"audience\":\"trained\",\"quote\":\"This manual was written so those of you who use crosscut saws can maintain them yourselves and overcome some of the misery of that ol’ whip.\",\"page\":5},\n{\"doc\":\"D0090\",\"audience\":\"lay\",\"quote\":\"This publication gives in tabular form the nutritive values for household measures of commonly used foods.\",\"page\":3,\"note\":\"Home and Garden Bulletin; household measures\"},\n{\"doc\":\"D0091\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Audience not named; describes on-farm tests only\"},\n{\"doc\":\"D0092\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Audience not stated in extract\"},\n{\"doc\":\"D0093\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Audience not stated in extract\"},\n{\"doc\":\"D0094\",\"audience\":\"official\",\"quote\":\"Other Regulatory Agencies Responsible for Package Regulations and Applicable Requirements\",\"page\":1,\"note\":\"Test procedures for weights and measures regulators; inferred from contents\"},\n{\"doc\":\"D0095\",\"audience\":\"lay\",\"quote\":\"It also provides information on how to keep these pests from getting into your home in the first place\",\"page\":2},\n{\"doc\":\"D0096\",\"audience\":\"trained\",\"quote\":\"Before shaping and sharpening your ax, you must understand the importance of files and learn proper filing techniques.\",\"page\":1,\"note\":\"Forest Service ax manual\"},\n{\"doc\":\"D0097\",\"audience\":\"trained\",\"quote\":\"The main purpose of these tables is to facilitate the practice of celestial navigation at sea.\",\"page\":8,\"note\":\"Tables for navigators\"},\n{\"doc\":\"D0098\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Audience not stated in extract\"},\n{\"doc\":\"D0099\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Audience not clearly stated\"},\n{\"doc\":\"D0100\",\"audience\":\"trained\",\"quote\":\"IMPORTANT MARINERS SHOULD REFER TO NGA’S MARITIME SAFETY INFORMATION WEBSITE TO OBTAIN THE MOST RECENT VERSION OF THIS PUBLICATION\",\"page\":1,\"note\":\"Written for mariners\"}\n]\n"
+}

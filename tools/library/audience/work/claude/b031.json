@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "claude",
+  "model": "claude-sonnet-5-5-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 31,
+ "docs": [
+  "D0601",
+  "D0602",
+  "D0603",
+  "D0604",
+  "D0605",
+  "D0606",
+  "D0607",
+  "D0608",
+  "D0609",
+  "D0610",
+  "D0611",
+  "D0612",
+  "D0613",
+  "D0614",
+  "D0615",
+  "D0616",
+  "D0617",
+  "D0618",
+  "D0619",
+  "D0620"
+ ],
+ "attempts": 1,
+ "seconds": 29.2,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0601": {
+   "audience": "lay",
+   "quote": "Durante un desastre, usted tendrá que enviar y recibir información de su familia.",
+   "page": 1,
+   "note": ""
+  },
+  "D0602": {
+   "audience": "lay",
+   "quote": "Read on to learn more about how to safely use your insulin pump.",
+   "page": 1,
+   "note": ""
+  },
+  "D0603": {
+   "audience": "lay",
+   "quote": "The challenge to building owners and preservation professionals alike is to understand the patterns of moisture movement in order to better manage it",
+   "page": 1,
+   "note": "owners named first"
+  },
+  "D0604": {
+   "audience": "trained",
+   "quote": "Variability in carcass size can influence carcass chilling rates, which could result in issues associated with beef tenderness and color.",
+   "page": 1,
+   "note": "research journal article, written for researchers"
+  },
+  "D0605": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "No audience stated in the extract."
+  },
+  "D0606": {
+   "audience": "lay",
+   "quote": "This fact sheet is designed to aid the new backyard butcher in successful harvesting of a sheep or goat.",
+   "page": 1,
+   "note": ""
+  },
+  "D0607": {
+   "audience": "trained",
+   "quote": "This chapter provides an introduction on how to develop park procedures and programs to achieve one of the main goals of the National Park Service",
+   "page": 2,
+   "note": "park and museum staff"
+  },
+  "D0608": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "No audience stated in the extract."
+  },
+  "D0609": {
+   "audience": "lay",
+   "quote": "Farmers Bulletin Mo. 2209",
+   "page": 3,
+   "note": ""
+  },
+  "D0610": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "No audience stated in the extract."
+  },
+  "D0611": {
+   "audience": "trained",
+   "quote": "Locate and manage roads to minimize degradation of water quality in local streams.",
+   "page": 6,
+   "note": "field guide for road engineers and practitioners; audience implied"
+  },
+  "D0612": {
+   "audience": "official",
+   "quote": "serves a very useful purpose by supplying essential information, not only to the Members of Congress but also to the public at large",
+   "page": 3,
+   "note": "Members of Congress named first"
+  },
+  "D0613": {
+   "audience": "lay",
+   "quote": "Allow vegetables to cool prior to testing for dryness.",
+   "page": 1,
+   "note": "extension food preservation fact sheet for home preservers"
+  },
+  "D0614": {
+   "audience": "trained",
+   "quote": "It is intended as a training guide and reference material to be used by machinery operators, enterprise managers and all those involved in maintenance of seed-processing equipment.",
+   "page": 11,
+   "note": ""
+  },
+  "D0615": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "No audience stated in the extract."
+  },
+  "D0616": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Newsletter issue; no clear primary audience stated."
+  },
+  "D0617": {
+   "audience": "lay",
+   "quote": "designed as a set of reference volumes for modern farmers dealing with all the important aspects of present-day agriculture",
+   "page": 14,
+   "note": ""
+  },
+  "D0618": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Newsletter issue; no clear primary audience stated."
+  },
+  "D0619": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "No audience stated in the extract."
+  },
+  "D0620": {
+   "audience": "trained",
+   "quote": "Advice to Authors and Editors The GPO Style Manual is intended to facilitate the production of Government publications.",
+   "page": 15,
+   "note": "writers and editors"
+  }
+ },
+ "raw_response": "```json\n[\n{\"doc\":\"D0601\",\"audience\":\"lay\",\"quote\":\"Durante un desastre, usted tendrá que enviar y recibir información de su familia.\",\"page\":1},\n{\"doc\":\"D0602\",\"audience\":\"lay\",\"quote\":\"Read on to learn more about how to safely use your insulin pump.\",\"page\":1},\n{\"doc\":\"D0603\",\"audience\":\"lay\",\"quote\":\"The challenge to building owners and preservation professionals alike is to understand the patterns of moisture movement in order to better manage it\",\"page\":1,\"note\":\"owners named first\"},\n{\"doc\":\"D0604\",\"audience\":\"trained\",\"quote\":\"Variability in carcass size can influence carcass chilling rates, which could result in issues associated with beef tenderness and color.\",\"page\":1,\"note\":\"research journal article, written for researchers\"},\n{\"doc\":\"D0605\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"No audience stated in the extract.\"},\n{\"doc\":\"D0606\",\"audience\":\"lay\",\"quote\":\"This fact sheet is designed to aid the new backyard butcher in successful harvesting of a sheep or goat.\",\"page\":1},\n{\"doc\":\"D0607\",\"audience\":\"trained\",\"quote\":\"This chapter provides an introduction on how to develop park procedures and programs to achieve one of the main goals of the National Park Service\",\"page\":2,\"note\":\"park and museum staff\"},\n{\"doc\":\"D0608\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"No audience stated in the extract.\"},\n{\"doc\":\"D0609\",\"audience\":\"lay\",\"quote\":\"Farmers Bulletin Mo. 2209\",\"page\":3},\n{\"doc\":\"D0610\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"No audience stated in the extract.\"},\n{\"doc\":\"D0611\",\"audience\":\"trained\",\"quote\":\"Locate and manage roads to minimize degradation of water quality in local streams.\",\"page\":6,\"note\":\"field guide for road engineers and practitioners; audience implied\"},\n{\"doc\":\"D0612\",\"audience\":\"official\",\"quote\":\"serves a very useful purpose by supplying essential information, not only to the Members of Congress but also to the public at large\",\"page\":3,\"note\":\"Members of Congress named first\"},\n{\"doc\":\"D0613\",\"audience\":\"lay\",\"quote\":\"Allow vegetables to cool prior to testing for dryness.\",\"page\":1,\"note\":\"extension food preservation fact sheet for home preservers\"},\n{\"doc\":\"D0614\",\"audience\":\"trained\",\"quote\":\"It is intended as a training guide and reference material to be used by machinery operators, enterprise managers and all those involved in maintenance of seed-processing equipment.\",\"page\":11},\n{\"doc\":\"D0615\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"No audience stated in the extract.\"},\n{\"doc\":\"D0616\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Newsletter issue; no clear primary audience stated.\"},\n{\"doc\":\"D0617\",\"audience\":\"lay\",\"quote\":\"designed as a set of reference volumes for modern farmers dealing with all the important aspects of present-day agriculture\",\"page\":14},\n{\"doc\":\"D0618\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Newsletter issue; no clear primary audience stated.\"},\n{\"doc\":\"D0619\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"No audience stated in the extract.\"},\n{\"doc\":\"D0620\",\"audience\":\"trained\",\"quote\":\"Advice to Authors and Editors The GPO Style Manual is intended to facilitate the production of Government publications.\",\"page\":15,\"note\":\"writers and editors\"}\n]\n```\n"
+}

@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "gemini",
+  "model": "gemini-4-neon-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 42,
+ "docs": [
+  "D0821",
+  "D0822",
+  "D0823",
+  "D0824",
+  "D0825",
+  "D0826",
+  "D0827",
+  "D0828",
+  "D0829",
+  "D0830",
+  "D0831",
+  "D0832",
+  "D0833",
+  "D0834",
+  "D0835",
+  "D0836",
+  "D0837",
+  "D0838",
+  "D0839",
+  "D0840"
+ ],
+ "attempts": 1,
+ "seconds": 209.4,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0821": {
+   "audience": "lay",
+   "quote": "One style of ax is usually sufficient for most people and their basic chopping needs.",
+   "page": 4,
+   "note": "Plain-language guide on selecting an ax for general users."
+  },
+  "D0822": {
+   "audience": "trained",
+   "quote": "Where does collection storage fit in my park’s preventive conservation program?",
+   "page": 1,
+   "note": "NPS handbook for park and museum staff."
+  },
+  "D0823": {
+   "audience": "trained",
+   "quote": "estimates the measurement uncertainties of the radio signals, both as transmitted by NIST and as received by customers.",
+   "page": 9,
+   "note": "Technical metrology documentation of NIST time/frequency radio stations."
+  },
+  "D0824": {
+   "audience": "lay",
+   "quote": "From the National Center for Home Food Preservation website, University of Georgia. Publisher disclaimer: “may be printed and copied for not-for-profit personal and educational use.”",
+   "page": 1,
+   "note": "Home food preservation guide for personal use."
+  },
+  "D0825": {
+   "audience": "trained",
+   "quote": "The text has been developed to meet the scope and sequence of most university physics courses and provides a foundation for a career in mathematics, science, or engineering.",
+   "page": 11,
+   "note": "University calculus-based physics textbook."
+  },
+  "D0826": {
+   "audience": "lay",
+   "quote": "Follow these safe handling tips for buying, preparing, and storing fish and shellfish – and you and your family",
+   "page": 1,
+   "note": "Consumer food-safety guide for families."
+  },
+  "D0827": {
+   "audience": "lay",
+   "quote": "the general public or the media, a teacher, community official, or a public information officer, this guide is for you.",
+   "page": 3,
+   "note": "General public named first among primary audiences."
+  },
+  "D0828": {
+   "audience": "lay",
+   "quote": "Consumer Guide to Residential Renewable Energy",
+   "page": 1,
+   "note": "Consumer guide for homeowners."
+  },
+  "D0829": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Risk assessment of agency trapping methods; extract does not state intended audience."
+  },
+  "D0830": {
+   "audience": "official",
+   "quote": "develop and make available to Federal agencies and State and local governments information concerning professional methods and techniques for preserving, improving, restoring and maintaining historic properties.",
+   "page": 8,
+   "note": "Prepared under EO 11593 for federal, state, and local governments."
+  },
+  "D0831": {
+   "audience": "lay",
+   "quote": "Equipment for farm buttermaking__ Plan for dairy house Summary of steps in making butter on the farm",
+   "page": 4,
+   "note": "Historic USDA how-to guide for making butter on the farm."
+  },
+  "D0832": {
+   "audience": "trained",
+   "quote": "The Navy Electricity and Electronics Training Series (NEETS) was developed for use by personnel in many electrical and electronic-related Navy ratings.",
+   "page": 6,
+   "note": "U.S. Navy technical self-study training course."
+  },
+  "D0833": {
+   "audience": "lay",
+   "quote": "you or someone you care about may experience a heat-related illness. It is important to know the symptoms of extreme heat exposure and the appropriate responses.",
+   "page": 1,
+   "note": "Public heat-safety and first-aid guidance."
+  },
+  "D0834": {
+   "audience": "lay",
+   "quote": "The Technical Preservation Services Branch, National Park Service, prepares standards, guidelines and other educational materials on responsible historic preservation treatments for a broad public audience.",
+   "page": 16,
+   "note": "Explicitly prepared for a broad public audience."
+  },
+  "D0835": {
+   "audience": "trained",
+   "quote": "Other workshop & training related resources  Support on using this document in your work CAWST provides mentorship and coaching on the use of its education and training resources.",
+   "page": 3,
+   "note": "Technical construction and training manual for practitioners."
+  },
+  "D0836": {
+   "audience": "lay",
+   "quote": "Best Management Practices (BMPs) are carefully researched educational guides designed to address animal welfare and increase trappers’ efficiency and selectivity.",
+   "page": 2,
+   "note": "Educational guide written for trappers."
+  },
+  "D0837": {
+   "audience": "trained",
+   "quote": "not responsible for the interpretation or use of this information by anyone except its own employees.",
+   "page": 3,
+   "note": "USDA Forest Service MTDC manual for Forest Service employees."
+  },
+  "D0838": {
+   "audience": "trained",
+   "quote": "must follow this chapter to accession museum objects and archival collections. You must accession all items that are part of the park’s permanent museum collection",
+   "page": 7,
+   "note": "NPS handbook for park and museum staff."
+  },
+  "D0839": {
+   "audience": "clinician",
+   "quote": "requires phototesting (and photopatch testing in cases of photoallergic contact dermatitis). The technique of phototesting, which may require specialized equipment, is beyond the scope of this chapter.",
+   "page": 12,
+   "note": "Military medical text on dermatology diagnosis and treatment."
+  },
+  "D0840": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Agricultural statistics reference report; extract does not state intended audience."
+  }
+ },
+ "raw_response": "[\n  {\"doc\": \"D0821\", \"audience\": \"lay\", \"quote\": \"One style of ax is usually sufficient for most people and their basic chopping needs.\", \"page\": 4, \"note\": \"Plain-language guide on selecting an ax for general users.\"},\n  {\"doc\": \"D0822\", \"audience\": \"trained\", \"quote\": \"Where does collection storage fit in my park’s preventive conservation program?\", \"page\": 1, \"note\": \"NPS handbook for park and museum staff.\"},\n  {\"doc\": \"D0823\", \"audience\": \"trained\", \"quote\": \"estimates the measurement uncertainties of the radio signals, both as transmitted by NIST and as received by customers.\", \"page\": 9, \"note\": \"Technical metrology documentation of NIST time/frequency radio stations.\"},\n  {\"doc\": \"D0824\", \"audience\": \"lay\", \"quote\": \"From the National Center for Home Food Preservation website, University of Georgia. Publisher disclaimer: “may be printed and copied for not-for-profit personal and educational use.”\", \"page\": 1, \"note\": \"Home food preservation guide for personal use.\"},\n  {\"doc\": \"D0825\", \"audience\": \"trained\", \"quote\": \"The text has been developed to meet the scope and sequence of most university physics courses and provides a foundation for a career in mathematics, science, or engineering.\", \"page\": 11, \"note\": \"University calculus-based physics textbook.\"},\n  {\"doc\": \"D0826\", \"audience\": \"lay\", \"quote\": \"Follow these safe handling tips for buying, preparing, and storing fish and shellfish – and you and your family\", \"page\": 1, \"note\": \"Consumer food-safety guide for families.\"},\n  {\"doc\": \"D0827\", \"audience\": \"lay\", \"quote\": \"the general public or the media, a teacher, community official, or a public information officer, this guide is for you.\", \"page\": 3, \"note\": \"General public named first among primary audiences.\"},\n  {\"doc\": \"D0828\", \"audience\": \"lay\", \"quote\": \"Consumer Guide to Residential Renewable Energy\", \"page\": 1, \"note\": \"Consumer guide for homeowners.\"},\n  {\"doc\": \"D0829\", \"audience\": \"unknown\", \"quote\": \"\", \"page\": null, \"note\": \"Risk assessment of agency trapping methods; extract does not state intended audience.\"},\n  {\"doc\": \"D0830\", \"audience\": \"official\", \"quote\": \"develop and make available to Federal agencies and State and local governments information concerning professional methods and techniques for preserving, improving, restoring and maintaining historic properties.\", \"page\": 8, \"note\": \"Prepared under EO 11593 for federal, state, and local governments.\"},\n  {\"doc\": \"D0831\", \"audience\": \"lay\", \"quote\": \"Equipment for farm buttermaking__ Plan for dairy house Summary of steps in making butter on the farm\", \"page\": 4, \"note\": \"Historic USDA how-to guide for making butter on the farm.\"},\n  {\"doc\": \"D0832\", \"audience\": \"trained\", \"quote\": \"The Navy Electricity and Electronics Training Series (NEETS) was developed for use by personnel in many electrical and electronic-related Navy ratings.\", \"page\": 6, \"note\": \"U.S. Navy technical self-study training course.\"},\n  {\"doc\": \"D0833\", \"audience\": \"lay\", \"quote\": \"you or someone you care about may experience a heat-related illness. It is important to know the symptoms of extreme heat exposure and the appropriate responses.\", \"page\": 1, \"note\": \"Public heat-safety and first-aid guidance.\"},\n  {\"doc\": \"D0834\", \"audience\": \"lay\", \"quote\": \"The Technical Preservation Services Branch, National Park Service, prepares standards, guidelines and other educational materials on responsible historic preservation treatments for a broad public audience.\", \"page\": 16, \"note\": \"Explicitly prepared for a broad public audience.\"},\n  {\"doc\": \"D0835\", \"audience\": \"trained\", \"quote\": \"Other workshop & training related resources  Support on using this document in your work CAWST provides mentorship and coaching on the use of its education and training resources.\", \"page\": 3, \"note\": \"Technical construction and training manual for practitioners.\"},\n  {\"doc\": \"D0836\", \"audience\": \"lay\", \"quote\": \"Best Management Practices (BMPs) are carefully researched educational guides designed to address animal welfare and increase trappers’ efficiency and selectivity.\", \"page\": 2, \"note\": \"Educational guide written for trappers.\"},\n  {\"doc\": \"D0837\", \"audience\": \"trained\", \"quote\": \"not responsible for the interpretation or use of this information by anyone except its own employees.\", \"page\": 3, \"note\": \"USDA Forest Service MTDC manual for Forest Service employees.\"},\n  {\"doc\": \"D0838\", \"audience\": \"trained\", \"quote\": \"must follow this chapter to accession museum objects and archival collections. You must accession all items that are part of the park’s permanent museum collection\", \"page\": 7, \"note\": \"NPS handbook for park and museum staff.\"},\n  {\"doc\": \"D0839\", \"audience\": \"clinician\", \"quote\": \"requires phototesting (and photopatch testing in cases of photoallergic contact dermatitis). The technique of phototesting, which may require specialized equipment, is beyond the scope of this chapter.\", \"page\": 12, \"note\": \"Military medical text on dermatology diagnosis and treatment.\"},\n  {\"doc\": \"D0840\", \"audience\": \"unknown\", \"quote\": \"\", \"page\": null, \"note\": \"Agricultural statistics reference report; extract does not state intended audience.\"}\n]\n"
+}

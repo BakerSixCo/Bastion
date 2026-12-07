@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "claude",
+  "model": "claude-sonnet-5-5-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 15,
+ "docs": [
+  "D0281",
+  "D0282",
+  "D0283",
+  "D0284",
+  "D0285",
+  "D0286",
+  "D0287",
+  "D0288",
+  "D0289",
+  "D0290",
+  "D0291",
+  "D0292",
+  "D0293",
+  "D0294",
+  "D0295",
+  "D0296",
+  "D0297",
+  "D0298",
+  "D0299",
+  "D0300"
+ ],
+ "attempts": 1,
+ "seconds": 34.7,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0281": {
+   "audience": "lay",
+   "quote": "Best Management Practices (BMPs) are carefully researched educational guides designed to address animal welfare and increase trappers’ efficiency and selectivity.",
+   "page": 2,
+   "note": ""
+  },
+  "D0282": {
+   "audience": "trained",
+   "quote": "Like any OpenStax content, this textbook can be modified as needed for use by the instructor depending on the needs of the students in the course.",
+   "page": 14,
+   "note": "High school course textbook for instructors and students; no general-public audience named."
+  },
+  "D0283": {
+   "audience": "lay",
+   "quote": "Best Management Practices (BMPs) are carefully researched educational guides designed to address animal welfare and increase trappers’ efficiency and selectivity.",
+   "page": 2,
+   "note": ""
+  },
+  "D0284": {
+   "audience": "trained",
+   "quote": "At a minimum, the Rational Method, a rainfall based method, should be used to determine the discharge from small watersheds, with a drainage area of up to around 120 hectares.",
+   "page": 2,
+   "note": "Engineering design guide; audience plain from content."
+  },
+  "D0285": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Newsletter mixes farmers, advisers and agencies; no single audience stated."
+  },
+  "D0286": {
+   "audience": "lay",
+   "quote": "When you hear thunder or see lightning, you should immediately seek safe shelter",
+   "page": 2,
+   "note": ""
+  },
+  "D0287": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Refers only to SPS 'users'; no specific audience group stated."
+  },
+  "D0288": {
+   "audience": "official",
+   "quote": "The professional standards and guidance contained in this document provide a framework for conducting high-quality engagements with competence, integrity, objectivity, and independence.",
+   "page": 13,
+   "note": "Standards binding on government auditors."
+  },
+  "D0289": {
+   "audience": "trained",
+   "quote": "This subpart provides a reasonable introduction, overview, and background to these laws and policies, but it should not be substituted for a direct familiarity of the legal and policy documents themselves.",
+   "page": 1,
+   "note": "NRCS technical field handbook for conservation staff."
+  },
+  "D0290": {
+   "audience": "trained",
+   "quote": "It is intended that the reader who wishes to pursue the subject further will consult the references cited.",
+   "page": 18,
+   "note": "Technical radio propagation text; audience not named, plainly scientists and engineers."
+  },
+  "D0291": {
+   "audience": "trained",
+   "quote": "thin sill extension of the sub-frame beyond the exterior face of the lower sash to minimize the introduction of a non-historic double sill",
+   "page": 3,
+   "note": "Technical preservation series for preservation professionals; audience not named."
+  },
+  "D0292": {
+   "audience": "lay",
+   "quote": "To test for dryness, remove a few pieces and allow them to cool to room temperature.",
+   "page": 1,
+   "note": "Extension home food preservation."
+  },
+  "D0293": {
+   "audience": "official",
+   "quote": "This approach can also prove valuable for planners as they develop local and state core capabilities for effectively managing risks posed by various biological threats.",
+   "page": 6,
+   "note": "Chapter on consequence management addressed to planners and responders."
+  },
+  "D0294": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Newsletter addresses landowners and agencies; no single audience stated."
+  },
+  "D0295": {
+   "audience": "trained",
+   "quote": "they provide technical guidance for the use of the DoD pest management community and others.",
+   "page": 5,
+   "note": ""
+  },
+  "D0296": {
+   "audience": "lay",
+   "quote": "Process Safety is a team effort. Know your role and work with your fellow employees to protect yourself and others.",
+   "page": 1,
+   "note": ""
+  },
+  "D0297": {
+   "audience": "trained",
+   "quote": "The Navy Electricity and Electronics Training Series (NEETS) was developed for use by personnel in many electrical and electronic-related Navy ratings.",
+   "page": 6,
+   "note": ""
+  },
+  "D0298": {
+   "audience": "lay",
+   "quote": "Some additional easy, quick ideas for families today include pizza and sandwiches or wraps.",
+   "page": 3,
+   "note": ""
+  },
+  "D0299": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Extracted text is garbled and states no audience."
+  },
+  "D0300": {
+   "audience": "lay",
+   "quote": "In a silvopasture, the producer’s primary concern with open-grown trees is the management of large diameter branches that can reduce wood quality.",
+   "page": 1,
+   "note": ""
+  }
+ },
+ "raw_response": "[\n{\"doc\":\"D0281\",\"audience\":\"lay\",\"quote\":\"Best Management Practices (BMPs) are carefully researched educational guides designed to address animal welfare and increase trappers’ efficiency and selectivity.\",\"page\":2},\n{\"doc\":\"D0282\",\"audience\":\"trained\",\"quote\":\"Like any OpenStax content, this textbook can be modified as needed for use by the instructor depending on the needs of the students in the course.\",\"page\":14,\"note\":\"High school course textbook for instructors and students; no general-public audience named.\"},\n{\"doc\":\"D0283\",\"audience\":\"lay\",\"quote\":\"Best Management Practices (BMPs) are carefully researched educational guides designed to address animal welfare and increase trappers’ efficiency and selectivity.\",\"page\":2},\n{\"doc\":\"D0284\",\"audience\":\"trained\",\"quote\":\"At a minimum, the Rational Method, a rainfall based method, should be used to determine the discharge from small watersheds, with a drainage area of up to around 120 hectares.\",\"page\":2,\"note\":\"Engineering design guide; audience plain from content.\"},\n{\"doc\":\"D0285\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Newsletter mixes farmers, advisers and agencies; no single audience stated.\"},\n{\"doc\":\"D0286\",\"audience\":\"lay\",\"quote\":\"When you hear thunder or see lightning, you should immediately seek safe shelter\",\"page\":2},\n{\"doc\":\"D0287\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Refers only to SPS 'users'; no specific audience group stated.\"},\n{\"doc\":\"D0288\",\"audience\":\"official\",\"quote\":\"The professional standards and guidance contained in this document provide a framework for conducting high-quality engagements with competence, integrity, objectivity, and independence.\",\"page\":13,\"note\":\"Standards binding on government auditors.\"},\n{\"doc\":\"D0289\",\"audience\":\"trained\",\"quote\":\"This subpart provides a reasonable introduction, overview, and background to these laws and policies, but it should not be substituted for a direct familiarity of the legal and policy documents themselves.\",\"page\":1,\"note\":\"NRCS technical field handbook for conservation staff.\"},\n{\"doc\":\"D0290\",\"audience\":\"trained\",\"quote\":\"It is intended that the reader who wishes to pursue the subject further will consult the references cited.\",\"page\":18,\"note\":\"Technical radio propagation text; audience not named, plainly scientists and engineers.\"},\n{\"doc\":\"D0291\",\"audience\":\"trained\",\"quote\":\"thin sill extension of the sub-frame beyond the exterior face of the lower sash to minimize the introduction of a non-historic double sill\",\"page\":3,\"note\":\"Technical preservation series for preservation professionals; audience not named.\"},\n{\"doc\":\"D0292\",\"audience\":\"lay\",\"quote\":\"To test for dryness, remove a few pieces and allow them to cool to room temperature.\",\"page\":1,\"note\":\"Extension home food preservation.\"},\n{\"doc\":\"D0293\",\"audience\":\"official\",\"quote\":\"This approach can also prove valuable for planners as they develop local and state core capabilities for effectively managing risks posed by various biological threats.\",\"page\":6,\"note\":\"Chapter on consequence management addressed to planners and responders.\"},\n{\"doc\":\"D0294\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Newsletter addresses landowners and agencies; no single audience stated.\"},\n{\"doc\":\"D0295\",\"audience\":\"trained\",\"quote\":\"they provide technical guidance for the use of the DoD pest management community and others.\",\"page\":5},\n{\"doc\":\"D0296\",\"audience\":\"lay\",\"quote\":\"Process Safety is a team effort. Know your role and work with your fellow employees to protect yourself and others.\",\"page\":1},\n{\"doc\":\"D0297\",\"audience\":\"trained\",\"quote\":\"The Navy Electricity and Electronics Training Series (NEETS) was developed for use by personnel in many electrical and electronic-related Navy ratings.\",\"page\":6},\n{\"doc\":\"D0298\",\"audience\":\"lay\",\"quote\":\"Some additional easy, quick ideas for families today include pizza and sandwiches or wraps.\",\"page\":3},\n{\"doc\":\"D0299\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Extracted text is garbled and states no audience.\"},\n{\"doc\":\"D0300\",\"audience\":\"lay\",\"quote\":\"In a silvopasture, the producer’s primary concern with open-grown trees is the management of large diameter branches that can reduce wood quality.\",\"page\":1}\n]\n"
+}

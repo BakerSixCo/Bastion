@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "claude",
+  "model": "claude-sonnet-5-5-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 22,
+ "docs": [
+  "D0421",
+  "D0422",
+  "D0423",
+  "D0424",
+  "D0425",
+  "D0426",
+  "D0427",
+  "D0428",
+  "D0429",
+  "D0430",
+  "D0431",
+  "D0432",
+  "D0433",
+  "D0434",
+  "D0435",
+  "D0436",
+  "D0437",
+  "D0438",
+  "D0439",
+  "D0440"
+ ],
+ "attempts": 1,
+ "seconds": 26.6,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0421": {
+   "audience": "official",
+   "quote": "Modify the worksheet, package report and the box numbers to meet your agency’s needs.",
+   "page": 26,
+   "note": ""
+  },
+  "D0422": {
+   "audience": "trained",
+   "quote": "University Physics is designed for the two- or threesemester calculus-based physics course.",
+   "page": 13,
+   "note": ""
+  },
+  "D0423": {
+   "audience": "lay",
+   "quote": "The Toolkit is designed primarily for capacity building activities, especially for small-scale farmers and small and medium-scale entrepreneurs",
+   "page": 9,
+   "note": ""
+  },
+  "D0424": {
+   "audience": "clinician",
+   "quote": "medical practitioners should be fully prepared to treat chemical warfare casualties from a variety of locations.",
+   "page": 18,
+   "note": ""
+  },
+  "D0425": {
+   "audience": "trained",
+   "quote": "have worked together on several projects aimed at improving student learning in developmental math courses.",
+   "page": 15,
+   "note": "Students of a math course; audience implied"
+  },
+  "D0426": {
+   "audience": "lay",
+   "quote": "Best Management Practices (BMPs) are carefully researched recommendations designed to address animal welfare and increase trappers’ efficiency and selectivity.",
+   "page": 2,
+   "note": ""
+  },
+  "D0427": {
+   "audience": "trained",
+   "quote": "What are the curator’s responsibilities for museum fire protection?",
+   "page": 1,
+   "note": ""
+  },
+  "D0428": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Outline of classes; no audience stated"
+  },
+  "D0429": {
+   "audience": "trained",
+   "quote": "Schools choosing to offer vegetables at breakfast in place of fruits two or more days per week must offer vegetables from at least two different vegetable subgroups.",
+   "page": 3,
+   "note": "Addressed to school meal program operators; audience implied"
+  },
+  "D0430": {
+   "audience": "lay",
+   "quote": "Following these simple steps will help you properly put on and take off your respirator, and keep you and everyone else safe.",
+   "page": 1,
+   "note": ""
+  },
+  "D0431": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Forms and figures; audience not stated"
+  },
+  "D0432": {
+   "audience": "trained",
+   "quote": "While this manual focuses on typical axes that the Forest Service uses today, the reader should understand that there are axes designed for other purposes.",
+   "page": 15,
+   "note": ""
+  },
+  "D0433": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "No audience stated in extracts"
+  },
+  "D0434": {
+   "audience": "lay",
+   "quote": "This handbook is intended to be a resource for people affected by landslides to acquire further knowledge",
+   "page": 17,
+   "note": ""
+  },
+  "D0435": {
+   "audience": "lay",
+   "quote": "Best Management Practices (BMPs) are carefully researched recommendations designed to address animal welfare and increase trappers’ efficiency and selectivity.",
+   "page": 2,
+   "note": ""
+  },
+  "D0436": {
+   "audience": "lay",
+   "quote": "Best Management Practices (BMPs) are carefully researched educational guides designed to address animal welfare and increase trappers’ efficiency and selectivity.",
+   "page": 2,
+   "note": ""
+  },
+  "D0437": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Map pages only; no audience stated"
+  },
+  "D0438": {
+   "audience": "lay",
+   "quote": "Always inspect the ladder prior to using it.",
+   "page": 1,
+   "note": "Plain-language worker safety card"
+  },
+  "D0439": {
+   "audience": "trained",
+   "quote": "was developed for use by personnel in many electrical and electronic-related Navy ratings.",
+   "page": 7,
+   "note": ""
+  },
+  "D0440": {
+   "audience": "lay",
+   "quote": "The Toolkit is designed primarily for capacity building activities, especially for small-scale farmers and small and medium-scale entrepreneurs",
+   "page": 7,
+   "note": ""
+  }
+ },
+ "raw_response": "[\n{\"doc\":\"D0421\",\"audience\":\"official\",\"quote\":\"Modify the worksheet, package report and the box numbers to meet your agency’s needs.\",\"page\":26},\n{\"doc\":\"D0422\",\"audience\":\"trained\",\"quote\":\"University Physics is designed for the two- or threesemester calculus-based physics course.\",\"page\":13},\n{\"doc\":\"D0423\",\"audience\":\"lay\",\"quote\":\"The Toolkit is designed primarily for capacity building activities, especially for small-scale farmers and small and medium-scale entrepreneurs\",\"page\":9},\n{\"doc\":\"D0424\",\"audience\":\"clinician\",\"quote\":\"medical practitioners should be fully prepared to treat chemical warfare casualties from a variety of locations.\",\"page\":18},\n{\"doc\":\"D0425\",\"audience\":\"trained\",\"quote\":\"have worked together on several projects aimed at improving student learning in developmental math courses.\",\"page\":15,\"note\":\"Students of a math course; audience implied\"},\n{\"doc\":\"D0426\",\"audience\":\"lay\",\"quote\":\"Best Management Practices (BMPs) are carefully researched recommendations designed to address animal welfare and increase trappers’ efficiency and selectivity.\",\"page\":2},\n{\"doc\":\"D0427\",\"audience\":\"trained\",\"quote\":\"What are the curator’s responsibilities for museum fire protection?\",\"page\":1},\n{\"doc\":\"D0428\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Outline of classes; no audience stated\"},\n{\"doc\":\"D0429\",\"audience\":\"trained\",\"quote\":\"Schools choosing to offer vegetables at breakfast in place of fruits two or more days per week must offer vegetables from at least two different vegetable subgroups.\",\"page\":3,\"note\":\"Addressed to school meal program operators; audience implied\"},\n{\"doc\":\"D0430\",\"audience\":\"lay\",\"quote\":\"Following these simple steps will help you properly put on and take off your respirator, and keep you and everyone else safe.\",\"page\":1},\n{\"doc\":\"D0431\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Forms and figures; audience not stated\"},\n{\"doc\":\"D0432\",\"audience\":\"trained\",\"quote\":\"While this manual focuses on typical axes that the Forest Service uses today, the reader should understand that there are axes designed for other purposes.\",\"page\":15},\n{\"doc\":\"D0433\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"No audience stated in extracts\"},\n{\"doc\":\"D0434\",\"audience\":\"lay\",\"quote\":\"This handbook is intended to be a resource for people affected by landslides to acquire further knowledge\",\"page\":17},\n{\"doc\":\"D0435\",\"audience\":\"lay\",\"quote\":\"Best Management Practices (BMPs) are carefully researched recommendations designed to address animal welfare and increase trappers’ efficiency and selectivity.\",\"page\":2},\n{\"doc\":\"D0436\",\"audience\":\"lay\",\"quote\":\"Best Management Practices (BMPs) are carefully researched educational guides designed to address animal welfare and increase trappers’ efficiency and selectivity.\",\"page\":2},\n{\"doc\":\"D0437\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Map pages only; no audience stated\"},\n{\"doc\":\"D0438\",\"audience\":\"lay\",\"quote\":\"Always inspect the ladder prior to using it.\",\"page\":1,\"note\":\"Plain-language worker safety card\"},\n{\"doc\":\"D0439\",\"audience\":\"trained\",\"quote\":\"was developed for use by personnel in many electrical and electronic-related Navy ratings.\",\"page\":7},\n{\"doc\":\"D0440\",\"audience\":\"lay\",\"quote\":\"The Toolkit is designed primarily for capacity building activities, especially for small-scale farmers and small and medium-scale entrepreneurs\",\"page\":7}\n]\n"
+}

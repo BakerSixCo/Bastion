@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "gemini",
+  "model": "gemini-4-neon-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 13,
+ "docs": [
+  "D0241",
+  "D0242",
+  "D0243",
+  "D0244",
+  "D0245",
+  "D0246",
+  "D0247",
+  "D0248",
+  "D0249",
+  "D0250",
+  "D0251",
+  "D0252",
+  "D0253",
+  "D0254",
+  "D0255",
+  "D0256",
+  "D0257",
+  "D0258",
+  "D0259",
+  "D0260"
+ ],
+ "attempts": 1,
+ "seconds": 210.1,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0241": {
+   "audience": "lay",
+   "quote": "Best Management Practices (BMPs) are carefully researched educational guides designed to address animal welfare and increase trappers’ efficiency and selectivity.",
+   "page": 2,
+   "note": "Educational guide for trappers."
+  },
+  "D0242": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Case study tech note on historic paint failure; extract does not state the intended audience."
+  },
+  "D0243": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Preservation brief on historic stucco; extract states purpose but does not name the intended audience."
+  },
+  "D0244": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Chapter excerpt on ax anatomy; extract does not state the intended audience."
+  },
+  "D0245": {
+   "audience": "official",
+   "quote": "When State, tribal, and local assets are overwhelmed and assistance is needed to protect employees during an emergency, FEMA can activate OSHA to coordinate employee safety and health.",
+   "page": 2,
+   "note": "NRF emergency coordination guidance for Federal, State, tribal, and local officials."
+  },
+  "D0246": {
+   "audience": "trained",
+   "quote": "Chapter 4 Low-Volume Roads Engineering “You get what you Inspect, not what you Expect.”",
+   "page": 1,
+   "note": "Engineering best-practices guide for road design, construction, and inspection."
+  },
+  "D0247": {
+   "audience": "lay",
+   "quote": "To the People of the State of New York:",
+   "page": 1,
+   "note": "Public essays addressed to the people of New York."
+  },
+  "D0248": {
+   "audience": "lay",
+   "quote": "The International System of Units (SI) – Conversion Factors for General Use",
+   "page": 1,
+   "note": "SI conversion factor guidance for general use."
+  },
+  "D0249": {
+   "audience": "trained",
+   "quote": "Implement procedures in this section in accordance with NPS Museum Standards for Firearms, Small Ammunition, Munitions, Artillery, and Non-Combat Explosives (2) and (3) (G.B.1.2-3).",
+   "page": 19,
+   "note": "Collections management procedures for NPS museum and park staff."
+  },
+  "D0250": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Agroforestry newsletter; extract does not state whether intended for landowners or natural resource advisers."
+  },
+  "D0251": {
+   "audience": "lay",
+   "quote": "Imagine this scenario: You decide to start saving at age 25, so you open an investment account that you want to add to each year.",
+   "page": 2,
+   "note": "Plain-language personal finance lesson for general readers and students."
+  },
+  "D0252": {
+   "audience": "trained",
+   "quote": "It is designed as a working and teaching tool for development workers in their field activities.",
+   "page": 8,
+   "note": "Manual for development workers and Peace Corps volunteers advising farmers."
+  },
+  "D0253": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Historic Bureau of Standards circular on lime; extract does not state the intended audience."
+  },
+  "D0254": {
+   "audience": "trained",
+   "quote": "LIBRARY OF CONGRESS CLASSIFICATION OUTLINE CLASS V - NAVAL SCIENCE For naval history, see D-F",
+   "page": 1,
+   "note": "Library classification outline for librarians."
+  },
+  "D0255": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Edition of the U.S. Constitution and Declaration of Independence; extract does not state an intended audience."
+  },
+  "D0256": {
+   "audience": "lay",
+   "quote": "Protect Your Family From Lead in Your Home",
+   "page": 1,
+   "note": "Brochure for families, homeowners, and renters."
+  },
+  "D0257": {
+   "audience": "lay",
+   "quote": "Flaggers should wear high-visibility clothing with a fluorescent background and made of retroreflective material. This makes workers visible for at least 1,000 feet in any direction.",
+   "page": 1,
+   "note": "Plain-language OSHA QuickCard telling work-zone workers how to protect themselves."
+  },
+  "D0258": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Agroforestry newsletter; extract does not state whether intended for landowners or natural resource advisers."
+  },
+  "D0259": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Preservation brief on historic interior paints; extract does not state the intended audience."
+  },
+  "D0260": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Agroforestry newsletter; extract does not state whether intended for landowners or natural resource advisers."
+  }
+ },
+ "raw_response": "[\n  {\n    \"doc\": \"D0241\",\n    \"audience\": \"lay\",\n    \"quote\": \"Best Management Practices (BMPs) are carefully researched educational guides designed to address animal welfare and increase trappers’ efficiency and selectivity.\",\n    \"page\": 2,\n    \"note\": \"Educational guide for trappers.\"\n  },\n  {\n    \"doc\": \"D0242\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Case study tech note on historic paint failure; extract does not state the intended audience.\"\n  },\n  {\n    \"doc\": \"D0243\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Preservation brief on historic stucco; extract states purpose but does not name the intended audience.\"\n  },\n  {\n    \"doc\": \"D0244\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Chapter excerpt on ax anatomy; extract does not state the intended audience.\"\n  },\n  {\n    \"doc\": \"D0245\",\n    \"audience\": \"official\",\n    \"quote\": \"When State, tribal, and local assets are overwhelmed and assistance is needed to protect employees during an emergency, FEMA can activate OSHA to coordinate employee safety and health.\",\n    \"page\": 2,\n    \"note\": \"NRF emergency coordination guidance for Federal, State, tribal, and local officials.\"\n  },\n  {\n    \"doc\": \"D0246\",\n    \"audience\": \"trained\",\n    \"quote\": \"Chapter 4 Low-Volume Roads Engineering “You get what you Inspect, not what you Expect.”\",\n    \"page\": 1,\n    \"note\": \"Engineering best-practices guide for road design, construction, and inspection.\"\n  },\n  {\n    \"doc\": \"D0247\",\n    \"audience\": \"lay\",\n    \"quote\": \"To the People of the State of New York:\",\n    \"page\": 1,\n    \"note\": \"Public essays addressed to the people of New York.\"\n  },\n  {\n    \"doc\": \"D0248\",\n    \"audience\": \"lay\",\n    \"quote\": \"The International System of Units (SI) – Conversion Factors for General Use\",\n    \"page\": 1,\n    \"note\": \"SI conversion factor guidance for general use.\"\n  },\n  {\n    \"doc\": \"D0249\",\n    \"audience\": \"trained\",\n    \"quote\": \"Implement procedures in this section in accordance with NPS Museum Standards for Firearms, Small Ammunition, Munitions, Artillery, and Non-Combat Explosives (2) and (3) (G.B.1.2-3).\",\n    \"page\": 19,\n    \"note\": \"Collections management procedures for NPS museum and park staff.\"\n  },\n  {\n    \"doc\": \"D0250\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Agroforestry newsletter; extract does not state whether intended for landowners or natural resource advisers.\"\n  },\n  {\n    \"doc\": \"D0251\",\n    \"audience\": \"lay\",\n    \"quote\": \"Imagine this scenario: You decide to start saving at age 25, so you open an investment account that you want to add to each year.\",\n    \"page\": 2,\n    \"note\": \"Plain-language personal finance lesson for general readers and students.\"\n  },\n  {\n    \"doc\": \"D0252\",\n    \"audience\": \"trained\",\n    \"quote\": \"It is designed as a working and teaching tool for development workers in their field activities.\",\n    \"page\": 8,\n    \"note\": \"Manual for development workers and Peace Corps volunteers advising farmers.\"\n  },\n  {\n    \"doc\": \"D0253\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Historic Bureau of Standards circular on lime; extract does not state the intended audience.\"\n  },\n  {\n    \"doc\": \"D0254\",\n    \"audience\": \"trained\",\n    \"quote\": \"LIBRARY OF CONGRESS CLASSIFICATION OUTLINE CLASS V - NAVAL SCIENCE For naval history, see D-F\",\n    \"page\": 1,\n    \"note\": \"Library classification outline for librarians.\"\n  },\n  {\n    \"doc\": \"D0255\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Edition of the U.S. Constitution and Declaration of Independence; extract does not state an intended audience.\"\n  },\n  {\n    \"doc\": \"D0256\",\n    \"audience\": \"lay\",\n    \"quote\": \"Protect Your Family From Lead in Your Home\",\n    \"page\": 1,\n    \"note\": \"Brochure for families, homeowners, and renters.\"\n  },\n  {\n    \"doc\": \"D0257\",\n    \"audience\": \"lay\",\n    \"quote\": \"Flaggers should wear high-visibility clothing with a fluorescent background and made of retroreflective material. This makes workers visible for at least 1,000 feet in any direction.\",\n    \"page\": 1,\n    \"note\": \"Plain-language OSHA QuickCard telling work-zone workers how to protect themselves.\"\n  },\n  {\n    \"doc\": \"D0258\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Agroforestry newsletter; extract does not state whether intended for landowners or natural resource advisers.\"\n  },\n  {\n    \"doc\": \"D0259\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Preservation brief on historic interior paints; extract does not state the intended audience.\"\n  },\n  {\n    \"doc\": \"D0260\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Agroforestry newsletter; extract does not state whether intended for landowners or natural resource advisers.\"\n  }\n]\n"
+}

@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "gemini",
+  "model": "gemini-4-neon-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 27,
+ "docs": [
+  "D0521",
+  "D0522",
+  "D0523",
+  "D0524",
+  "D0525",
+  "D0526",
+  "D0527",
+  "D0528",
+  "D0529",
+  "D0530",
+  "D0531",
+  "D0532",
+  "D0533",
+  "D0534",
+  "D0535",
+  "D0536",
+  "D0537",
+  "D0538",
+  "D0539",
+  "D0540"
+ ],
+ "attempts": 1,
+ "seconds": 267.5,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0521": {
+   "audience": "lay",
+   "quote": "To the People of the State of New York:",
+   "page": 1,
+   "note": ""
+  },
+  "D0522": {
+   "audience": "lay",
+   "quote": "QUICKTM CARD Safe Work Practices in Poultry Processing Workers in poultry processing plants encounter many hazards",
+   "page": 1,
+   "note": ""
+  },
+  "D0523": {
+   "audience": "trained",
+   "quote": "We feel that this manual is another step in the process of developing useful, relevant training materials for technical and extension workers.",
+   "page": 2,
+   "note": ""
+  },
+  "D0524": {
+   "audience": "lay",
+   "quote": "TRENCHING SAFETY 5 Things You Should Know to Stay Safe",
+   "page": 1,
+   "note": ""
+  },
+  "D0525": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Chapter 8 extract on ax sharpening; does not state whether intended for Forest Service staff or general readers."
+  },
+  "D0526": {
+   "audience": "trained",
+   "quote": "Provide some guidelines for adjusting this general design to better fit site-specific conditions or landowner needs",
+   "page": 1,
+   "note": ""
+  },
+  "D0527": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Chapter 1 historical overview of biological warfare; extract does not state or make plain the intended audience."
+  },
+  "D0528": {
+   "audience": "lay",
+   "quote": "Formoreinformation, talktoyouremployer,orvisitwww.osha.govorwww.americanpyro.com.",
+   "page": 1,
+   "note": ""
+  },
+  "D0529": {
+   "audience": "lay",
+   "quote": "Metric Conversion Card Approximate Scales and Conversions to Metric",
+   "page": 1,
+   "note": ""
+  },
+  "D0530": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Raw precipitation normals data table; no audience stated or indicated."
+  },
+  "D0531": {
+   "audience": "trained",
+   "quote": "Also Figure 11.1 and Figure 11.2 show typical cut slope and fill slope design options",
+   "page": 3,
+   "note": ""
+  },
+  "D0532": {
+   "audience": "trained",
+   "quote": "Logisticians should utilize planning tools, such as Power Optimizer for the Warfighter’s Energy Requirements, designed to help plan and manage the energy needs of dismounted soldiers",
+   "page": 16,
+   "note": ""
+  },
+  "D0533": {
+   "audience": "lay",
+   "quote": "Agroforestry is the intentional mixing of trees and shrubs into crop and/or animal production systems to create environmental, economic and social benefits.",
+   "page": 1,
+   "note": ""
+  },
+  "D0534": {
+   "audience": "trained",
+   "quote": "based on calculations intended to keep the wood fibers from shearing away from the imbedded rebars. Another situation might require different dimensions.",
+   "page": 4,
+   "note": ""
+  },
+  "D0535": {
+   "audience": "trained",
+   "quote": "This information is used to calculate the amount of food the CNP operator needs to purchase and/or prepare based on specific yield information.",
+   "page": 1,
+   "note": ""
+  },
+  "D0536": {
+   "audience": "lay",
+   "quote": "T hese products can be harvested and sold at retail or wholesale markets, and used at home.",
+   "page": 1,
+   "note": ""
+  },
+  "D0537": {
+   "audience": "lay",
+   "quote": "Calving Time Management for Beef Cows and Heifers Animal Science Department Oklahoma Cooperative Extension Service Oklahoma State University",
+   "page": 1,
+   "note": ""
+  },
+  "D0538": {
+   "audience": "trained",
+   "quote": "It provides practical advice for both users and suppliers about guarding and safe use of these machines.",
+   "page": 1,
+   "note": ""
+  },
+  "D0539": {
+   "audience": "trained",
+   "quote": "it would have been possible to add tinted heat-absorbing insulating glass by rabbeting out the existing sash frames.",
+   "page": 2,
+   "note": ""
+  },
+  "D0540": {
+   "audience": "trained",
+   "quote": "Peace Corps VOlanteers,theiroo7wOrkers, and their counterparts could be made available to the wide rangccf_ development orcanizations and individual workers",
+   "page": 3,
+   "note": ""
+  }
+ },
+ "raw_response": "[\n  {\n    \"doc\": \"D0521\",\n    \"audience\": \"lay\",\n    \"quote\": \"To the People of the State of New York:\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0522\",\n    \"audience\": \"lay\",\n    \"quote\": \"QUICKTM CARD Safe Work Practices in Poultry Processing Workers in poultry processing plants encounter many hazards\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0523\",\n    \"audience\": \"trained\",\n    \"quote\": \"We feel that this manual is another step in the process of developing useful, relevant training materials for technical and extension workers.\",\n    \"page\": 2\n  },\n  {\n    \"doc\": \"D0524\",\n    \"audience\": \"lay\",\n    \"quote\": \"TRENCHING SAFETY 5 Things You Should Know to Stay Safe\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0525\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Chapter 8 extract on ax sharpening; does not state whether intended for Forest Service staff or general readers.\"\n  },\n  {\n    \"doc\": \"D0526\",\n    \"audience\": \"trained\",\n    \"quote\": \"Provide some guidelines for adjusting this general design to better fit site-specific conditions or landowner needs\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0527\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Chapter 1 historical overview of biological warfare; extract does not state or make plain the intended audience.\"\n  },\n  {\n    \"doc\": \"D0528\",\n    \"audience\": \"lay\",\n    \"quote\": \"Formoreinformation, talktoyouremployer,orvisitwww.osha.govorwww.americanpyro.com.\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0529\",\n    \"audience\": \"lay\",\n    \"quote\": \"Metric Conversion Card Approximate Scales and Conversions to Metric\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0530\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Raw precipitation normals data table; no audience stated or indicated.\"\n  },\n  {\n    \"doc\": \"D0531\",\n    \"audience\": \"trained\",\n    \"quote\": \"Also Figure 11.1 and Figure 11.2 show typical cut slope and fill slope design options\",\n    \"page\": 3\n  },\n  {\n    \"doc\": \"D0532\",\n    \"audience\": \"trained\",\n    \"quote\": \"Logisticians should utilize planning tools, such as Power Optimizer for the Warfighter’s Energy Requirements, designed to help plan and manage the energy needs of dismounted soldiers\",\n    \"page\": 16\n  },\n  {\n    \"doc\": \"D0533\",\n    \"audience\": \"lay\",\n    \"quote\": \"Agroforestry is the intentional mixing of trees and shrubs into crop and/or animal production systems to create environmental, economic and social benefits.\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0534\",\n    \"audience\": \"trained\",\n    \"quote\": \"based on calculations intended to keep the wood fibers from shearing away from the imbedded rebars. Another situation might require different dimensions.\",\n    \"page\": 4\n  },\n  {\n    \"doc\": \"D0535\",\n    \"audience\": \"trained\",\n    \"quote\": \"This information is used to calculate the amount of food the CNP operator needs to purchase and/or prepare based on specific yield information.\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0536\",\n    \"audience\": \"lay\",\n    \"quote\": \"T hese products can be harvested and sold at retail or wholesale markets, and used at home.\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0537\",\n    \"audience\": \"lay\",\n    \"quote\": \"Calving Time Management for Beef Cows and Heifers Animal Science Department Oklahoma Cooperative Extension Service Oklahoma State University\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0538\",\n    \"audience\": \"trained\",\n    \"quote\": \"It provides practical advice for both users and suppliers about guarding and safe use of these machines.\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0539\",\n    \"audience\": \"trained\",\n    \"quote\": \"it would have been possible to add tinted heat-absorbing insulating glass by rabbeting out the existing sash frames.\",\n    \"page\": 2\n  },\n  {\n    \"doc\": \"D0540\",\n    \"audience\": \"trained\",\n    \"quote\": \"Peace Corps VOlanteers,theiroo7wOrkers, and their counterparts could be made available to the wide rangccf_ development orcanizations and individual workers\",\n    \"page\": 3\n  }\n]\n"
+}

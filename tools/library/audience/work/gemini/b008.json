@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "gemini",
+  "model": "gemini-4-neon-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 8,
+ "docs": [
+  "D0141",
+  "D0142",
+  "D0143",
+  "D0144",
+  "D0145",
+  "D0146",
+  "D0147",
+  "D0148",
+  "D0149",
+  "D0150",
+  "D0151",
+  "D0152",
+  "D0153",
+  "D0154",
+  "D0155",
+  "D0156",
+  "D0157",
+  "D0158",
+  "D0159",
+  "D0160"
+ ],
+ "attempts": 1,
+ "seconds": 179.0,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0141": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Newsletter extract discusses agroforestry research and benefits for landowners but does not state its intended readership."
+  },
+  "D0142": {
+   "audience": "official",
+   "quote": "RCW 77.65.460 Trapper's license—Training program or examination requisite for issuance to initial licensee.",
+   "page": 1,
+   "note": "State statutory text binding license applicants and the agency director."
+  },
+  "D0143": {
+   "audience": "trained",
+   "quote": "available to download and use at your next workshop/event. Please feel free to customize the slides as needed for your local area and audience.",
+   "page": 2,
+   "note": "Addresses agroforestry advisers and educators presenting at local workshops."
+  },
+  "D0144": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Extract contains only star index and time tables with no title page, preface, or audience statement."
+  },
+  "D0145": {
+   "audience": "lay",
+   "quote": "Follow these safety tips to protect against CO poisoning. • NEVER use a generator inside homes, garages, crawlspaces, sheds, or similar areas",
+   "page": 1,
+   "note": "Consumer safety alert for household and general public generator users."
+  },
+  "D0146": {
+   "audience": "trained",
+   "quote": "LIBRARY OF CONGRESS CLASSIFICATION OUTLINE CLASS H - SOCIAL SCIENCES",
+   "page": 1,
+   "note": "Library classification schedule outline for librarians and catalogers."
+  },
+  "D0147": {
+   "audience": "trained",
+   "quote": "examples of activities that drinking water and wastewater utilities can take to prepare for, respond to and recover from power outages.",
+   "page": 1,
+   "note": "Operational incident checklist for drinking water and wastewater utility staff."
+  },
+  "D0148": {
+   "audience": "lay",
+   "quote": "FILL IN NECESSARY INFORMATION ABOVE AND POST NEXT TO RADIO The life you save may be your own!",
+   "page": 1,
+   "note": "Plain-language emergency radio placard for fishing vessel crew and boaters."
+  },
+  "D0149": {
+   "audience": "trained",
+   "quote": "The Navy Electricity and Electronics Training Series (NEETS) was developed for use by personnel in many electrical and electronic-related Navy ratings.",
+   "page": 6,
+   "note": "Military technical training course for Navy enlisted ratings."
+  },
+  "D0150": {
+   "audience": "trained",
+   "quote": "NAC developed two new, free standing, vertical display banners (40”W x 90”H) for promoting agroforestry for use by partners",
+   "page": 5,
+   "note": "Newsletter offering promotional display resources to agroforestry outreach partners."
+  },
+  "D0151": {
+   "audience": "trained",
+   "quote": "II. Format/Element (Value) Definitions (Note: the term ‘element’ is used throughout this document and refers to an individual meteorological / climatologicalmeasurement or statistical value",
+   "page": 2,
+   "note": "Technical dataset format documentation for climatology researchers and analysts."
+  },
+  "D0152": {
+   "audience": "lay",
+   "quote": "Best Management Practices (BMPs) are carefully researched recommendations designed to address animal welfare and increase trappers’ efficiency and selectivity.",
+   "page": 2,
+   "note": "Voluntary trapping recommendations written for trappers."
+  },
+  "D0153": {
+   "audience": "lay",
+   "quote": "Si usted o alguien que conoce necesitan atención de urgencia, diríjase a la sala de urgencias de su hospital.",
+   "page": 1,
+   "note": "Consumer health overview for the general public in Spanish."
+  },
+  "D0154": {
+   "audience": "trained",
+   "quote": "Storm Window Detail The thin aluminum storm window frame CYs\" wide, I ½\" deep) was attached to a small new subframe by two pins",
+   "page": 3,
+   "note": "Technical preservation note detailing architectural storm window rehabilitation for a historic museum."
+  },
+  "D0155": {
+   "audience": "trained",
+   "quote": "Technical Preservation Services Preservation Tech Notes HISTORIC GLASS NUMBER2 Repair and Rehabilitation of Historic Sidewalk Vault Lights",
+   "page": 1,
+   "note": "Technical preservation note on rehabilitating commercial historic building elements."
+  },
+  "D0156": {
+   "audience": "trained",
+   "quote": "The guidance within this Addendum is intended to assist SAR personnel without preempting their experience and sound judgment.",
+   "page": 29,
+   "note": "Operational guidance for search and rescue personnel."
+  },
+  "D0157": {
+   "audience": "lay",
+   "quote": "Add tylosin (500g/ton) to the feed for 10 days, withhold the medication for 5 days",
+   "page": 3,
+   "note": "Agricultural extension bulletin giving practical disease management instructions for poultry keepers."
+  },
+  "D0158": {
+   "audience": "lay",
+   "quote": "Today, community residents, businesses, rural landowners and local leaders must look beyond their own backyards.",
+   "page": 1,
+   "note": "Brochure addressing community residents, businesses, and rural landowners alongside local leaders."
+  },
+  "D0159": {
+   "audience": "clinician",
+   "quote": "US Army Physician Assistant Handbook",
+   "page": 2,
+   "note": "Handbook chapter for US Army physician assistants."
+  },
+  "D0160": {
+   "audience": "trained",
+   "quote": "A condensed version of this text is included in the USDA Forest Service’s Chain Saw and Crosscut Saw Training Course (Wolf and Whitlock 2006).",
+   "page": 7,
+   "note": "Detailed reference for USDA Forest Service crosscut saw training and certified sawyers."
+  }
+ },
+ "raw_response": "[\n  {\n    \"doc\": \"D0141\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Newsletter extract discusses agroforestry research and benefits for landowners but does not state its intended readership.\"\n  },\n  {\n    \"doc\": \"D0142\",\n    \"audience\": \"official\",\n    \"quote\": \"RCW 77.65.460 Trapper's license—Training program or examination requisite for issuance to initial licensee.\",\n    \"page\": 1,\n    \"note\": \"State statutory text binding license applicants and the agency director.\"\n  },\n  {\n    \"doc\": \"D0143\",\n    \"audience\": \"trained\",\n    \"quote\": \"available to download and use at your next workshop/event. Please feel free to customize the slides as needed for your local area and audience.\",\n    \"page\": 2,\n    \"note\": \"Addresses agroforestry advisers and educators presenting at local workshops.\"\n  },\n  {\n    \"doc\": \"D0144\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Extract contains only star index and time tables with no title page, preface, or audience statement.\"\n  },\n  {\n    \"doc\": \"D0145\",\n    \"audience\": \"lay\",\n    \"quote\": \"Follow these safety tips to protect against CO poisoning. • NEVER use a generator inside homes, garages, crawlspaces, sheds, or similar areas\",\n    \"page\": 1,\n    \"note\": \"Consumer safety alert for household and general public generator users.\"\n  },\n  {\n    \"doc\": \"D0146\",\n    \"audience\": \"trained\",\n    \"quote\": \"LIBRARY OF CONGRESS CLASSIFICATION OUTLINE CLASS H - SOCIAL SCIENCES\",\n    \"page\": 1,\n    \"note\": \"Library classification schedule outline for librarians and catalogers.\"\n  },\n  {\n    \"doc\": \"D0147\",\n    \"audience\": \"trained\",\n    \"quote\": \"examples of activities that drinking water and wastewater utilities can take to prepare for, respond to and recover from power outages.\",\n    \"page\": 1,\n    \"note\": \"Operational incident checklist for drinking water and wastewater utility staff.\"\n  },\n  {\n    \"doc\": \"D0148\",\n    \"audience\": \"lay\",\n    \"quote\": \"FILL IN NECESSARY INFORMATION ABOVE AND POST NEXT TO RADIO The life you save may be your own!\",\n    \"page\": 1,\n    \"note\": \"Plain-language emergency radio placard for fishing vessel crew and boaters.\"\n  },\n  {\n    \"doc\": \"D0149\",\n    \"audience\": \"trained\",\n    \"quote\": \"The Navy Electricity and Electronics Training Series (NEETS) was developed for use by personnel in many electrical and electronic-related Navy ratings.\",\n    \"page\": 6,\n    \"note\": \"Military technical training course for Navy enlisted ratings.\"\n  },\n  {\n    \"doc\": \"D0150\",\n    \"audience\": \"trained\",\n    \"quote\": \"NAC developed two new, free standing, vertical display banners (40”W x 90”H) for promoting agroforestry for use by partners\",\n    \"page\": 5,\n    \"note\": \"Newsletter offering promotional display resources to agroforestry outreach partners.\"\n  },\n  {\n    \"doc\": \"D0151\",\n    \"audience\": \"trained\",\n    \"quote\": \"II. Format/Element (Value) Definitions (Note: the term ‘element’ is used throughout this document and refers to an individual meteorological / climatologicalmeasurement or statistical value\",\n    \"page\": 2,\n    \"note\": \"Technical dataset format documentation for climatology researchers and analysts.\"\n  },\n  {\n    \"doc\": \"D0152\",\n    \"audience\": \"lay\",\n    \"quote\": \"Best Management Practices (BMPs) are carefully researched recommendations designed to address animal welfare and increase trappers’ efficiency and selectivity.\",\n    \"page\": 2,\n    \"note\": \"Voluntary trapping recommendations written for trappers.\"\n  },\n  {\n    \"doc\": \"D0153\",\n    \"audience\": \"lay\",\n    \"quote\": \"Si usted o alguien que conoce necesitan atención de urgencia, diríjase a la sala de urgencias de su hospital.\",\n    \"page\": 1,\n    \"note\": \"Consumer health overview for the general public in Spanish.\"\n  },\n  {\n    \"doc\": \"D0154\",\n    \"audience\": \"trained\",\n    \"quote\": \"Storm Window Detail The thin aluminum storm window frame CYs\\\" wide, I ½\\\" deep) was attached to a small new subframe by two pins\",\n    \"page\": 3,\n    \"note\": \"Technical preservation note detailing architectural storm window rehabilitation for a historic museum.\"\n  },\n  {\n    \"doc\": \"D0155\",\n    \"audience\": \"trained\",\n    \"quote\": \"Technical Preservation Services Preservation Tech Notes HISTORIC GLASS NUMBER2 Repair and Rehabilitation of Historic Sidewalk Vault Lights\",\n    \"page\": 1,\n    \"note\": \"Technical preservation note on rehabilitating commercial historic building elements.\"\n  },\n  {\n    \"doc\": \"D0156\",\n    \"audience\": \"trained\",\n    \"quote\": \"The guidance within this Addendum is intended to assist SAR personnel without preempting their experience and sound judgment.\",\n    \"page\": 29,\n    \"note\": \"Operational guidance for search and rescue personnel.\"\n  },\n  {\n    \"doc\": \"D0157\",\n    \"audience\": \"lay\",\n    \"quote\": \"Add tylosin (500g/ton) to the feed for 10 days, withhold the medication for 5 days\",\n    \"page\": 3,\n    \"note\": \"Agricultural extension bulletin giving practical disease management instructions for poultry keepers.\"\n  },\n  {\n    \"doc\": \"D0158\",\n    \"audience\": \"lay\",\n    \"quote\": \"Today, community residents, businesses, rural landowners and local leaders must look beyond their own backyards.\",\n    \"page\": 1,\n    \"note\": \"Brochure addressing community residents, businesses, and rural landowners alongside local leaders.\"\n  },\n  {\n    \"doc\": \"D0159\",\n    \"audience\": \"clinician\",\n    \"quote\": \"US Army Physician Assistant Handbook\",\n    \"page\": 2,\n    \"note\": \"Handbook chapter for US Army physician assistants.\"\n  },\n  {\n    \"doc\": \"D0160\",\n    \"audience\": \"trained\",\n    \"quote\": \"A condensed version of this text is included in the USDA Forest Service’s Chain Saw and Crosscut Saw Training Course (Wolf and Whitlock 2006).\",\n    \"page\": 7,\n    \"note\": \"Detailed reference for USDA Forest Service crosscut saw training and certified sawyers.\"\n  }\n]\n"
+}

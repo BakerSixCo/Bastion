@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "gemini",
+  "model": "gemini-4-neon-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 15,
+ "docs": [
+  "D0281",
+  "D0282",
+  "D0283",
+  "D0284",
+  "D0285",
+  "D0286",
+  "D0287",
+  "D0288",
+  "D0289",
+  "D0290",
+  "D0291",
+  "D0292",
+  "D0293",
+  "D0294",
+  "D0295",
+  "D0296",
+  "D0297",
+  "D0298",
+  "D0299",
+  "D0300"
+ ],
+ "attempts": 1,
+ "seconds": 207.0,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0281": {
+   "audience": "lay",
+   "quote": "Best Management Practices (BMPs) are carefully researched educational guides designed to address animal welfare and increase trappers’ efficiency and selectivity.",
+   "page": 2,
+   "note": "Educational guide for trappers (parallel to hunters and anglers)."
+  },
+  "D0282": {
+   "audience": "lay",
+   "quote": "HIGH SCHOOL",
+   "page": 1,
+   "note": "High school general-education statistics textbook for students (not a vocational or professional course)."
+  },
+  "D0283": {
+   "audience": "lay",
+   "quote": "Best Management Practices (BMPs) are carefully researched educational guides designed to address animal welfare and increase trappers’ efficiency and selectivity.",
+   "page": 2,
+   "note": "Educational guide for trappers (parallel to hunters and anglers)."
+  },
+  "D0284": {
+   "audience": "trained",
+   "quote": "Determining the correct or a reasonable design flow for any engineered drainage structure is critically important",
+   "page": 1,
+   "note": "Hydrology and drainage crossing engineering design chapter for road engineers."
+  },
+  "D0285": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Newsletter extract does not state whether it is aimed at resource professionals or landowners/farmers."
+  },
+  "D0286": {
+   "audience": "lay",
+   "quote": "When Thunder Roars, Go Indoors When you hear thunder or see lightning, you should immediately seek safe shelter",
+   "page": 2,
+   "note": "Public lightning safety education sheet."
+  },
+  "D0287": {
+   "audience": "trained",
+   "quote": "providing users -- civil and military alike -- complete, consistent, and appropriate performance standards for both the SPS SIS and PPS SIS.",
+   "page": 11,
+   "note": "Technical Signal-in-Space performance standard for civil and military GPS system users and engineers."
+  },
+  "D0288": {
+   "audience": "official",
+   "quote": "Auditors of government entities, entities that receive government awards, and other entities, as required by law or regulation",
+   "page": 13,
+   "note": "Mandatory government auditing standards for government auditors and legally bound entities."
+  },
+  "D0289": {
+   "audience": "trained",
+   "quote": "Title 210 – National Engineering Handbook Part 651 – Agricultural Waste Management Field Handbook",
+   "page": 1,
+   "note": "USDA NRCS engineering handbook providing legal/policy background for engineering and technical assistance staff."
+  },
+  "D0290": {
+   "audience": "trained",
+   "quote": "Chapter 2 Theory of Wave Propagation 2.1, Purpose 2.2. Electromagnetic Waves 2.2.1. Electrostatics and Magnetostatics 2.2.2. Ampere's Circuital Law 2.2.3. Faraday's Law",
+   "page": 7,
+   "note": "Technical NBS monograph on electromagnetic theory and ionospheric propagation for scientists and radio engineers."
+  },
+  "D0291": {
+   "audience": "trained",
+   "quote": "After evaluating the mock-up , two additional extrusions were developed at the recommendation of local preservation officials to create a narrower meeting rail",
+   "page": 4,
+   "note": "Technical historic preservation case study of custom architectural window rehabilitation for architects and preservation professionals."
+  },
+  "D0292": {
+   "audience": "lay",
+   "quote": "To test for dryness, remove a few pieces and allow them to cool to room temperature. Squeeze a handful of the fruit.",
+   "page": 1,
+   "note": "Home food preservation extension guide in plain language."
+  },
+  "D0293": {
+   "audience": "official",
+   "quote": "This approach can also prove valuable for planners as they develop local and state core capabilities for effectively managing risks posed by various biological threats.",
+   "page": 6,
+   "note": "Chapter on consequence management explicitly focused on local and state emergency planners."
+  },
+  "D0294": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Newsletter extract addresses 'you' without stating whether the intended readers are landowners, resource professionals, or local officials."
+  },
+  "D0295": {
+   "audience": "trained",
+   "quote": "TGs (formerly Technical Information Memoranda or TIMs) are not policy documents; rather, they provide technical guidance for the use of the DoD pest management community and others.",
+   "page": 5,
+   "note": "DoD technical guide for military pest management personnel and certified applicators."
+  },
+  "D0296": {
+   "audience": "lay",
+   "quote": "Process Safety is a team effort. Know your role and work with your fellow employees to protect yourself and others.",
+   "page": 1,
+   "note": "OSHA QuickCard telling workers in plain language how to protect themselves."
+  },
+  "D0297": {
+   "audience": "trained",
+   "quote": "The Navy Electricity and Electronics Training Series (NEETS) was developed for use by personnel in many electrical and electronic-related Navy ratings.",
+   "page": 6,
+   "note": "U.S. Navy technical self-study training course for electrical and electronics personnel."
+  },
+  "D0298": {
+   "audience": "lay",
+   "quote": "Some additional easy, quick ideas for families today include pizza and sandwiches or wraps.",
+   "page": 3,
+   "note": "SNAP-Ed extension cooking guide for families and households."
+  },
+  "D0299": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Extracted text has garbled PDF font encoding (unreadable without decoding)."
+  },
+  "D0300": {
+   "audience": "lay",
+   "quote": "In a silvopasture, the producer’s primary concern with open-grown trees is the management of large diameter branches that can reduce wood quality.",
+   "page": 1,
+   "note": "Practical silvopasture tree pruning guide for agricultural producers."
+  }
+ },
+ "raw_response": "[\n  {\n    \"doc\": \"D0281\",\n    \"audience\": \"lay\",\n    \"quote\": \"Best Management Practices (BMPs) are carefully researched educational guides designed to address animal welfare and increase trappers’ efficiency and selectivity.\",\n    \"page\": 2,\n    \"note\": \"Educational guide for trappers (parallel to hunters and anglers).\"\n  },\n  {\n    \"doc\": \"D0282\",\n    \"audience\": \"lay\",\n    \"quote\": \"HIGH SCHOOL\",\n    \"page\": 1,\n    \"note\": \"High school general-education statistics textbook for students (not a vocational or professional course).\"\n  },\n  {\n    \"doc\": \"D0283\",\n    \"audience\": \"lay\",\n    \"quote\": \"Best Management Practices (BMPs) are carefully researched educational guides designed to address animal welfare and increase trappers’ efficiency and selectivity.\",\n    \"page\": 2,\n    \"note\": \"Educational guide for trappers (parallel to hunters and anglers).\"\n  },\n  {\n    \"doc\": \"D0284\",\n    \"audience\": \"trained\",\n    \"quote\": \"Determining the correct or a reasonable design flow for any engineered drainage structure is critically important\",\n    \"page\": 1,\n    \"note\": \"Hydrology and drainage crossing engineering design chapter for road engineers.\"\n  },\n  {\n    \"doc\": \"D0285\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Newsletter extract does not state whether it is aimed at resource professionals or landowners/farmers.\"\n  },\n  {\n    \"doc\": \"D0286\",\n    \"audience\": \"lay\",\n    \"quote\": \"When Thunder Roars, Go Indoors When you hear thunder or see lightning, you should immediately seek safe shelter\",\n    \"page\": 2,\n    \"note\": \"Public lightning safety education sheet.\"\n  },\n  {\n    \"doc\": \"D0287\",\n    \"audience\": \"trained\",\n    \"quote\": \"providing users -- civil and military alike -- complete, consistent, and appropriate performance standards for both the SPS SIS and PPS SIS.\",\n    \"page\": 11,\n    \"note\": \"Technical Signal-in-Space performance standard for civil and military GPS system users and engineers.\"\n  },\n  {\n    \"doc\": \"D0288\",\n    \"audience\": \"official\",\n    \"quote\": \"Auditors of government entities, entities that receive government awards, and other entities, as required by law or regulation\",\n    \"page\": 13,\n    \"note\": \"Mandatory government auditing standards for government auditors and legally bound entities.\"\n  },\n  {\n    \"doc\": \"D0289\",\n    \"audience\": \"trained\",\n    \"quote\": \"Title 210 – National Engineering Handbook Part 651 – Agricultural Waste Management Field Handbook\",\n    \"page\": 1,\n    \"note\": \"USDA NRCS engineering handbook providing legal/policy background for engineering and technical assistance staff.\"\n  },\n  {\n    \"doc\": \"D0290\",\n    \"audience\": \"trained\",\n    \"quote\": \"Chapter 2 Theory of Wave Propagation 2.1, Purpose 2.2. Electromagnetic Waves 2.2.1. Electrostatics and Magnetostatics 2.2.2. Ampere's Circuital Law 2.2.3. Faraday's Law\",\n    \"page\": 7,\n    \"note\": \"Technical NBS monograph on electromagnetic theory and ionospheric propagation for scientists and radio engineers.\"\n  },\n  {\n    \"doc\": \"D0291\",\n    \"audience\": \"trained\",\n    \"quote\": \"After evaluating the mock-up , two additional extrusions were developed at the recommendation of local preservation officials to create a narrower meeting rail\",\n    \"page\": 4,\n    \"note\": \"Technical historic preservation case study of custom architectural window rehabilitation for architects and preservation professionals.\"\n  },\n  {\n    \"doc\": \"D0292\",\n    \"audience\": \"lay\",\n    \"quote\": \"To test for dryness, remove a few pieces and allow them to cool to room temperature. Squeeze a handful of the fruit.\",\n    \"page\": 1,\n    \"note\": \"Home food preservation extension guide in plain language.\"\n  },\n  {\n    \"doc\": \"D0293\",\n    \"audience\": \"official\",\n    \"quote\": \"This approach can also prove valuable for planners as they develop local and state core capabilities for effectively managing risks posed by various biological threats.\",\n    \"page\": 6,\n    \"note\": \"Chapter on consequence management explicitly focused on local and state emergency planners.\"\n  },\n  {\n    \"doc\": \"D0294\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Newsletter extract addresses 'you' without stating whether the intended readers are landowners, resource professionals, or local officials.\"\n  },\n  {\n    \"doc\": \"D0295\",\n    \"audience\": \"trained\",\n    \"quote\": \"TGs (formerly Technical Information Memoranda or TIMs) are not policy documents; rather, they provide technical guidance for the use of the DoD pest management community and others.\",\n    \"page\": 5,\n    \"note\": \"DoD technical guide for military pest management personnel and certified applicators.\"\n  },\n  {\n    \"doc\": \"D0296\",\n    \"audience\": \"lay\",\n    \"quote\": \"Process Safety is a team effort. Know your role and work with your fellow employees to protect yourself and others.\",\n    \"page\": 1,\n    \"note\": \"OSHA QuickCard telling workers in plain language how to protect themselves.\"\n  },\n  {\n    \"doc\": \"D0297\",\n    \"audience\": \"trained\",\n    \"quote\": \"The Navy Electricity and Electronics Training Series (NEETS) was developed for use by personnel in many electrical and electronic-related Navy ratings.\",\n    \"page\": 6,\n    \"note\": \"U.S. Navy technical self-study training course for electrical and electronics personnel.\"\n  },\n  {\n    \"doc\": \"D0298\",\n    \"audience\": \"lay\",\n    \"quote\": \"Some additional easy, quick ideas for families today include pizza and sandwiches or wraps.\",\n    \"page\": 3,\n    \"note\": \"SNAP-Ed extension cooking guide for families and households.\"\n  },\n  {\n    \"doc\": \"D0299\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Extracted text has garbled PDF font encoding (unreadable without decoding).\"\n  },\n  {\n    \"doc\": \"D0300\",\n    \"audience\": \"lay\",\n    \"quote\": \"In a silvopasture, the producer’s primary concern with open-grown trees is the management of large diameter branches that can reduce wood quality.\",\n    \"page\": 1,\n    \"note\": \"Practical silvopasture tree pruning guide for agricultural producers.\"\n  }\n]\n"
+}

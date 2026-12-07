@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "claude",
+  "model": "claude-sonnet-5-5-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 43,
+ "docs": [
+  "D0841",
+  "D0842",
+  "D0843",
+  "D0844",
+  "D0845",
+  "D0846",
+  "D0847",
+  "D0848",
+  "D0849",
+  "D0850",
+  "D0851",
+  "D0852",
+  "D0853",
+  "D0854",
+  "D0855",
+  "D0856",
+  "D0857",
+  "D0858",
+  "D0859",
+  "D0860"
+ ],
+ "attempts": 1,
+ "seconds": 10.1,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0841": {
+   "audience": "lay",
+   "quote": "Agroforestry is a unique land management approach for landowners and anyone who cares about working lands and natural resources.",
+   "page": 1,
+   "note": ""
+  },
+  "D0842": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Icon glossary for ATAK; the extract does not state the intended audience."
+  },
+  "D0843": {
+   "audience": "official",
+   "quote": "Only a licensed gunsmith or a certified armorer may repair a firearm used for official duty.",
+   "page": 1,
+   "note": "Agency policy binding FWS personnel."
+  },
+  "D0844": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "The preface describes the technical level, but does not name the audience."
+  },
+  "D0845": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Plant data table with no stated audience."
+  },
+  "D0846": {
+   "audience": "official",
+   "quote": "No hunting license shall be issued to a person born after January 1, 1975, unless the person has previously held a valid hunting license",
+   "page": 1,
+   "note": "Statute text."
+  },
+  "D0847": {
+   "audience": "official",
+   "quote": "Specifications, Tolerances and Other Technical Requirements for Weighing and Measuring Devices",
+   "page": 1,
+   "note": "Handbook of specifications enforced by inspectors."
+  },
+  "D0848": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "User guide; the extract does not state a specific audience."
+  },
+  "D0849": {
+   "audience": "lay",
+   "quote": "To the People of the State of New York:",
+   "page": 1,
+   "note": ""
+  },
+  "D0850": {
+   "audience": "official",
+   "quote": "Weigh-In-Motion Systems Used for Vehicle Enforcement Screening – Tentative Code",
+   "page": 3,
+   "note": "NIST Handbook 44 code of specifications enforced by inspectors."
+  },
+  "D0851": {
+   "audience": "lay",
+   "quote": "Several sightings have been reported in the neighborhoods adjacent to the park as well.",
+   "page": 1,
+   "note": "Public FAQ about coyotes; audience is plainly the public."
+  },
+  "D0852": {
+   "audience": "lay",
+   "quote": "Each year throughout the nation dozens of people are injured or killed while exploring or playing on mine property.",
+   "page": 1,
+   "note": "Public safety alert."
+  },
+  "D0853": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Historical publication; the extract does not state the audience."
+  },
+  "D0854": {
+   "audience": "lay",
+   "quote": "Some of these articles focus on direct interventions that landowners can take to lessen the impacts of extreme weather events on their land.",
+   "page": 1,
+   "note": ""
+  },
+  "D0855": {
+   "audience": "official",
+   "quote": "Carbon Dioxide Liquid-Measuring Devices Section 3.38.",
+   "page": 3,
+   "note": "NIST Handbook 44 code of specifications enforced by inspectors."
+  },
+  "D0856": {
+   "audience": "lay",
+   "quote": "How can agroforestry help landowners adapt to increased rain intensity?",
+   "page": 1,
+   "note": ""
+  },
+  "D0857": {
+   "audience": "official",
+   "quote": "This code applies to measure-containers",
+   "page": 3,
+   "note": "NIST Handbook 44 code of specifications enforced by inspectors."
+  },
+  "D0858": {
+   "audience": "lay",
+   "quote": "Another potential opportunity for landowners planting timberbelts is obtaining carbon sequestration credits, which could help offset planting and establishment costs.",
+   "page": 3,
+   "note": ""
+  },
+  "D0859": {
+   "audience": "official",
+   "quote": "Agencies Responsible for Package Regulations and Applicable Requirements",
+   "page": 3,
+   "note": "NIST Handbook 133 on package regulations; used by inspectors."
+  },
+  "D0860": {
+   "audience": "lay",
+   "quote": "By composting these organic waste materials, homeowners can produce beneficial material",
+   "page": 1,
+   "note": ""
+  }
+ },
+ "raw_response": "[{\"doc\":\"D0841\",\"audience\":\"lay\",\"quote\":\"Agroforestry is a unique land management approach for landowners and anyone who cares about working lands and natural resources.\",\"page\":1},\n{\"doc\":\"D0842\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Icon glossary for ATAK; the extract does not state the intended audience.\"},\n{\"doc\":\"D0843\",\"audience\":\"official\",\"quote\":\"Only a licensed gunsmith or a certified armorer may repair a firearm used for official duty.\",\"page\":1,\"note\":\"Agency policy binding FWS personnel.\"},\n{\"doc\":\"D0844\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"The preface describes the technical level, but does not name the audience.\"},\n{\"doc\":\"D0845\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Plant data table with no stated audience.\"},\n{\"doc\":\"D0846\",\"audience\":\"official\",\"quote\":\"No hunting license shall be issued to a person born after January 1, 1975, unless the person has previously held a valid hunting license\",\"page\":1,\"note\":\"Statute text.\"},\n{\"doc\":\"D0847\",\"audience\":\"official\",\"quote\":\"Specifications, Tolerances and Other Technical Requirements for Weighing and Measuring Devices\",\"page\":1,\"note\":\"Handbook of specifications enforced by inspectors.\"},\n{\"doc\":\"D0848\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"User guide; the extract does not state a specific audience.\"},\n{\"doc\":\"D0849\",\"audience\":\"lay\",\"quote\":\"To the People of the State of New York:\",\"page\":1},\n{\"doc\":\"D0850\",\"audience\":\"official\",\"quote\":\"Weigh-In-Motion Systems Used for Vehicle Enforcement Screening – Tentative Code\",\"page\":3,\"note\":\"NIST Handbook 44 code of specifications enforced by inspectors.\"},\n{\"doc\":\"D0851\",\"audience\":\"lay\",\"quote\":\"Several sightings have been reported in the neighborhoods adjacent to the park as well.\",\"page\":1,\"note\":\"Public FAQ about coyotes; audience is plainly the public.\"},\n{\"doc\":\"D0852\",\"audience\":\"lay\",\"quote\":\"Each year throughout the nation dozens of people are injured or killed while exploring or playing on mine property.\",\"page\":1,\"note\":\"Public safety alert.\"},\n{\"doc\":\"D0853\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Historical publication; the extract does not state the audience.\"},\n{\"doc\":\"D0854\",\"audience\":\"lay\",\"quote\":\"Some of these articles focus on direct interventions that landowners can take to lessen the impacts of extreme weather events on their land.\",\"page\":1},\n{\"doc\":\"D0855\",\"audience\":\"official\",\"quote\":\"Carbon Dioxide Liquid-Measuring Devices Section 3.38.\",\"page\":3,\"note\":\"NIST Handbook 44 code of specifications enforced by inspectors.\"},\n{\"doc\":\"D0856\",\"audience\":\"lay\",\"quote\":\"How can agroforestry help landowners adapt to increased rain intensity?\",\"page\":1},\n{\"doc\":\"D0857\",\"audience\":\"official\",\"quote\":\"This code applies to measure-containers\",\"page\":3,\"note\":\"NIST Handbook 44 code of specifications enforced by inspectors.\"},\n{\"doc\":\"D0858\",\"audience\":\"lay\",\"quote\":\"Another potential opportunity for landowners planting timberbelts is obtaining carbon sequestration credits, which could help offset planting and establishment costs.\",\"page\":3},\n{\"doc\":\"D0859\",\"audience\":\"official\",\"quote\":\"Agencies Responsible for Package Regulations and Applicable Requirements\",\"page\":3,\"note\":\"NIST Handbook 133 on package regulations; used by inspectors.\"},\n{\"doc\":\"D0860\",\"audience\":\"lay\",\"quote\":\"By composting these organic waste materials, homeowners can produce beneficial material\",\"page\":1}]\n"
+}

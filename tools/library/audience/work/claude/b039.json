@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "claude",
+  "model": "claude-sonnet-5-5-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 39,
+ "docs": [
+  "D0761",
+  "D0762",
+  "D0763",
+  "D0764",
+  "D0765",
+  "D0766",
+  "D0767",
+  "D0768",
+  "D0769",
+  "D0770",
+  "D0771",
+  "D0772",
+  "D0773",
+  "D0774",
+  "D0775",
+  "D0776",
+  "D0777",
+  "D0778",
+  "D0779",
+  "D0780"
+ ],
+ "attempts": 1,
+ "seconds": 32.8,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0761": {
+   "audience": "clinician",
+   "quote": "This guide helps first responders, prehospital emergency medical service personnel, and medical department personnel evaluate, diagnose, and manage common in-water pathologies",
+   "page": 1,
+   "note": "Military clinical practice guideline; first responders are named first, but it is plainly written for medical personnel."
+  },
+  "D0762": {
+   "audience": "official",
+   "quote": "Trench hazards can be controlled when employers act responsibly, train employees, and follow federal standards.",
+   "page": 1,
+   "note": "Addresses employers' duties under federal standards."
+  },
+  "D0763": {
+   "audience": "clinician",
+   "quote": "should be used by all health-care workers, during the care of all patients, at all times, in all settings",
+   "page": 1,
+   "note": ""
+  },
+  "D0764": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Appendix pages (illustrations, library card) do not state the audience."
+  },
+  "D0765": {
+   "audience": "official",
+   "quote": "produced under this Commodity Specification must meet the requirements specified in the applicable",
+   "page": 3,
+   "note": "Purchase specification that binds vendors."
+  },
+  "D0766": {
+   "audience": "trained",
+   "quote": "Some national forests actually prohibit employees from chopping alone.",
+   "page": 1,
+   "note": "Forest Service manual for employees using axes."
+  },
+  "D0767": {
+   "audience": "trained",
+   "quote": "The National Interoperability Field Operations Guide (NIFOG) is a technical reference designed to support incident communications.",
+   "page": 3,
+   "note": "Field reference for public safety communicators and responders."
+  },
+  "D0768": {
+   "audience": "lay",
+   "quote": "Home processing of poultry is not difficult and requires a minimum of equipment.",
+   "page": 1,
+   "note": ""
+  },
+  "D0769": {
+   "audience": "lay",
+   "quote": "Complete Guide to Home Canning",
+   "page": 1,
+   "note": ""
+  },
+  "D0770": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Only diagram pages; no audience stated."
+  },
+  "D0771": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Foreword does not name the intended readers."
+  },
+  "D0772": {
+   "audience": "lay",
+   "quote": "Long-term land access strategies are particularly key for farmers engaged in agroforestry ventures",
+   "page": 1,
+   "note": "Written for farmers and landowners."
+  },
+  "D0773": {
+   "audience": "trained",
+   "quote": "targets all USAR managers and team members and is designed to be a quick-reference guide",
+   "page": 7,
+   "note": ""
+  },
+  "D0774": {
+   "audience": "trained",
+   "quote": "Who is responsible for museum emergency planning?",
+   "page": 1,
+   "note": "Handbook for park and museum staff; no explicit audience statement in the extract."
+  },
+  "D0775": {
+   "audience": "official",
+   "quote": "intended to familiarize local election officials with various topics they will likely encounter in election administration",
+   "page": 1,
+   "note": ""
+  },
+  "D0776": {
+   "audience": "trained",
+   "quote": "These recipes are intended to assist stove promoters in making insulative ceramics for use in improved wood burning cook stoves.",
+   "page": 27,
+   "note": "Technical design guide for stove designers and promoters."
+  },
+  "D0777": {
+   "audience": "trained",
+   "quote": "The information contained in this manual applies to all Soldiers, regardless of rank or job specialty.",
+   "page": 7,
+   "note": ""
+  },
+  "D0778": {
+   "audience": "trained",
+   "quote": "Natural drainages need to have pipes large enough to pass the expected flow plus extra capacity to pass debris without plugging",
+   "page": 1,
+   "note": "Engineering field guide for road designers and managers."
+  },
+  "D0779": {
+   "audience": "clinician",
+   "quote": "In general, management of a medical emergency in the DDS consists of four phases",
+   "page": 16,
+   "note": "Military medical text for medical officers and diving medical officers."
+  },
+  "D0780": {
+   "audience": "trained",
+   "quote": "Professionals may have expertise in landscape architecture, history, landscape archeology, forestry, agriculture, horticulture, pomology, pollen analysis, planning, architecture",
+   "page": 3,
+   "note": "Technical guidance for preservation and landscape professionals; the audience is inferred."
+  }
+ },
+ "raw_response": "```json\n[\n{\"doc\":\"D0761\",\"audience\":\"clinician\",\"quote\":\"This guide helps first responders, prehospital emergency medical service personnel, and medical department personnel evaluate, diagnose, and manage common in-water pathologies\",\"page\":1,\"note\":\"Military clinical practice guideline; first responders are named first, but it is plainly written for medical personnel.\"},\n{\"doc\":\"D0762\",\"audience\":\"official\",\"quote\":\"Trench hazards can be controlled when employers act responsibly, train employees, and follow federal standards.\",\"page\":1,\"note\":\"Addresses employers' duties under federal standards.\"},\n{\"doc\":\"D0763\",\"audience\":\"clinician\",\"quote\":\"should be used by all health-care workers, during the care of all patients, at all times, in all settings\",\"page\":1},\n{\"doc\":\"D0764\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Appendix pages (illustrations, library card) do not state the audience.\"},\n{\"doc\":\"D0765\",\"audience\":\"official\",\"quote\":\"produced under this Commodity Specification must meet the requirements specified in the applicable\",\"page\":3,\"note\":\"Purchase specification that binds vendors.\"},\n{\"doc\":\"D0766\",\"audience\":\"trained\",\"quote\":\"Some national forests actually prohibit employees from chopping alone.\",\"page\":1,\"note\":\"Forest Service manual for employees using axes.\"},\n{\"doc\":\"D0767\",\"audience\":\"trained\",\"quote\":\"The National Interoperability Field Operations Guide (NIFOG) is a technical reference designed to support incident communications.\",\"page\":3,\"note\":\"Field reference for public safety communicators and responders.\"},\n{\"doc\":\"D0768\",\"audience\":\"lay\",\"quote\":\"Home processing of poultry is not difficult and requires a minimum of equipment.\",\"page\":1},\n{\"doc\":\"D0769\",\"audience\":\"lay\",\"quote\":\"Complete Guide to Home Canning\",\"page\":1},\n{\"doc\":\"D0770\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Only diagram pages; no audience stated.\"},\n{\"doc\":\"D0771\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Foreword does not name the intended readers.\"},\n{\"doc\":\"D0772\",\"audience\":\"lay\",\"quote\":\"Long-term land access strategies are particularly key for farmers engaged in agroforestry ventures\",\"page\":1,\"note\":\"Written for farmers and landowners.\"},\n{\"doc\":\"D0773\",\"audience\":\"trained\",\"quote\":\"targets all USAR managers and team members and is designed to be a quick-reference guide\",\"page\":7},\n{\"doc\":\"D0774\",\"audience\":\"trained\",\"quote\":\"Who is responsible for museum emergency planning?\",\"page\":1,\"note\":\"Handbook for park and museum staff; no explicit audience statement in the extract.\"},\n{\"doc\":\"D0775\",\"audience\":\"official\",\"quote\":\"intended to familiarize local election officials with various topics they will likely encounter in election administration\",\"page\":1},\n{\"doc\":\"D0776\",\"audience\":\"trained\",\"quote\":\"These recipes are intended to assist stove promoters in making insulative ceramics for use in improved wood burning cook stoves.\",\"page\":27,\"note\":\"Technical design guide for stove designers and promoters.\"},\n{\"doc\":\"D0777\",\"audience\":\"trained\",\"quote\":\"The information contained in this manual applies to all Soldiers, regardless of rank or job specialty.\",\"page\":7},\n{\"doc\":\"D0778\",\"audience\":\"trained\",\"quote\":\"Natural drainages need to have pipes large enough to pass the expected flow plus extra capacity to pass debris without plugging\",\"page\":1,\"note\":\"Engineering field guide for road designers and managers.\"},\n{\"doc\":\"D0779\",\"audience\":\"clinician\",\"quote\":\"In general, management of a medical emergency in the DDS consists of four phases\",\"page\":16,\"note\":\"Military medical text for medical officers and diving medical officers.\"},\n{\"doc\":\"D0780\",\"audience\":\"trained\",\"quote\":\"Professionals may have expertise in landscape architecture, history, landscape archeology, forestry, agriculture, horticulture, pomology, pollen analysis, planning, architecture\",\"page\":3,\"note\":\"Technical guidance for preservation and landscape professionals; the audience is inferred.\"}\n]\n```\n"
+}

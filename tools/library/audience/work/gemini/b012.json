@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "gemini",
+  "model": "gemini-4-neon-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 12,
+ "docs": [
+  "D0221",
+  "D0222",
+  "D0223",
+  "D0224",
+  "D0225",
+  "D0226",
+  "D0227",
+  "D0228",
+  "D0229",
+  "D0230",
+  "D0231",
+  "D0232",
+  "D0233",
+  "D0234",
+  "D0235",
+  "D0236",
+  "D0237",
+  "D0238",
+  "D0239",
+  "D0240"
+ ],
+ "attempts": 1,
+ "seconds": 214.8,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0221": {
+   "audience": "trained",
+   "quote": "Target audience and objectives The Compendium targets engineers, planners,",
+   "page": 19,
+   "note": "Engineers named first among target audiences."
+  },
+  "D0222": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Space weather scale table; no intended audience stated."
+  },
+  "D0223": {
+   "audience": "lay",
+   "quote": "Complete Guide to Home Canning Guide 7 Preparing and Canning Jams and Jellies",
+   "page": 1,
+   "note": ""
+  },
+  "D0224": {
+   "audience": "lay",
+   "quote": "The Toolkit is designed primarily for capacity building activities, especially for small-scale farmers and small and medium-scale entrepreneurs",
+   "page": 7,
+   "note": "Small-scale farmers and small entrepreneurs are primary audience."
+  },
+  "D0225": {
+   "audience": "lay",
+   "quote": "This book is written for the majority of Americans",
+   "page": 17,
+   "note": ""
+  },
+  "D0226": {
+   "audience": "trained",
+   "quote": "The Army provides leaders at all levels training in deliberate planning during their professional military education (PME) courses. However, rarely do these courses train Lieutenants",
+   "page": 4,
+   "note": "Military handbook for Army leaders."
+  },
+  "D0227": {
+   "audience": "trained",
+   "quote": "Drainage Manual A Water Technical Resources Publication A guide to integrating plant, soil, and water relationships for drainage of irrigated lands.",
+   "page": 2,
+   "note": "Technical water resources manual for irrigation drainage specialists."
+  },
+  "D0228": {
+   "audience": "official",
+   "quote": "This document is intended only to provide clarity to industry regarding existing requirements under the regulations.",
+   "page": 4,
+   "note": "Regulatory compliance guidance for federally regulated establishments."
+  },
+  "D0229": {
+   "audience": "official",
+   "quote": "Handbook 44 – 2026 2.22. Automatic Bulk Weighing Systems Section 2.22. Automatic Bulk Weighing Systems1 A. Application A.1. General. – This code applies to automatic bulk weighing systems",
+   "page": 3,
+   "note": "Official code of specifications, tolerances, and test procedures."
+  },
+  "D0230": {
+   "audience": "trained",
+   "quote": "the Peace Corps has edited and revised several existing technical manuals designed for use by Volunteers.",
+   "page": 4,
+   "note": ""
+  },
+  "D0231": {
+   "audience": "trained",
+   "quote": "Hydraulic Design Series Number 5 HYDRAULIC DESIGN OF HIGHWAY CULVERTS Third Edition U.S. Department of Transportation Federal Highway Administration",
+   "page": 1,
+   "note": "Engineering design manual for highway culverts."
+  },
+  "D0232": {
+   "audience": "clinician",
+   "quote": "US Army Physician Assistant Handbook",
+   "page": 2,
+   "note": ""
+  },
+  "D0233": {
+   "audience": "trained",
+   "quote": "NATIONAL PARK SERVICE CHECKLIST FOR PRESERVATION AND PROTECTION OF MUSEUM COLLECTIONS CHECKLIST COVER SHEET (Park/Center Acronym) Please complete and attach this cover sheet to your completed checklist.",
+   "page": 2,
+   "note": "Checklist for park and museum staff."
+  },
+  "D0234": {
+   "audience": "trained",
+   "quote": "Adding these species may make riparian forest buffers more appealing to landowners interested in growing local foods and having additional income opportunities.",
+   "page": 5,
+   "note": "Written for conservation advisers/foresters working with landowners."
+  },
+  "D0235": {
+   "audience": "lay",
+   "quote": "the advice and guidance provided in this Tech Note will assist property owners in complying with Federal tax requirements.",
+   "page": 4,
+   "note": ""
+  },
+  "D0236": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Newsletter extract does not state its intended audience."
+  },
+  "D0237": {
+   "audience": "clinician",
+   "quote": "US Army Physician Assistant Handbook",
+   "page": 2,
+   "note": ""
+  },
+  "D0238": {
+   "audience": "trained",
+   "quote": "ENGINEERING GEOLOGY FIELD MANUAL SECOND EDITION VOLUME II 2001 U.S. Department of the Interior Bureau of Reclamation",
+   "page": 2,
+   "note": "Field manual for engineering geologists."
+  },
+  "D0239": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Planting guidelines do not state whether written for landowners or advisers."
+  },
+  "D0240": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Extract does not state the intended audience."
+  }
+ },
+ "raw_response": "```json\n[\n  {\n    \"doc\": \"D0221\",\n    \"audience\": \"trained\",\n    \"quote\": \"Target audience and objectives The Compendium targets engineers, planners,\",\n    \"page\": 19,\n    \"note\": \"Engineers named first among target audiences.\"\n  },\n  {\n    \"doc\": \"D0222\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Space weather scale table; no intended audience stated.\"\n  },\n  {\n    \"doc\": \"D0223\",\n    \"audience\": \"lay\",\n    \"quote\": \"Complete Guide to Home Canning Guide 7 Preparing and Canning Jams and Jellies\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0224\",\n    \"audience\": \"lay\",\n    \"quote\": \"The Toolkit is designed primarily for capacity building activities, especially for small-scale farmers and small and medium-scale entrepreneurs\",\n    \"page\": 7,\n    \"note\": \"Small-scale farmers and small entrepreneurs are primary audience.\"\n  },\n  {\n    \"doc\": \"D0225\",\n    \"audience\": \"lay\",\n    \"quote\": \"This book is written for the majority of Americans\",\n    \"page\": 17\n  },\n  {\n    \"doc\": \"D0226\",\n    \"audience\": \"trained\",\n    \"quote\": \"The Army provides leaders at all levels training in deliberate planning during their professional military education (PME) courses. However, rarely do these courses train Lieutenants\",\n    \"page\": 4,\n    \"note\": \"Military handbook for Army leaders.\"\n  },\n  {\n    \"doc\": \"D0227\",\n    \"audience\": \"trained\",\n    \"quote\": \"Drainage Manual A Water Technical Resources Publication A guide to integrating plant, soil, and water relationships for drainage of irrigated lands.\",\n    \"page\": 2,\n    \"note\": \"Technical water resources manual for irrigation drainage specialists.\"\n  },\n  {\n    \"doc\": \"D0228\",\n    \"audience\": \"official\",\n    \"quote\": \"This document is intended only to provide clarity to industry regarding existing requirements under the regulations.\",\n    \"page\": 4,\n    \"note\": \"Regulatory compliance guidance for federally regulated establishments.\"\n  },\n  {\n    \"doc\": \"D0229\",\n    \"audience\": \"official\",\n    \"quote\": \"Handbook 44 – 2026 2.22. Automatic Bulk Weighing Systems Section 2.22. Automatic Bulk Weighing Systems1 A. Application A.1. General. – This code applies to automatic bulk weighing systems\",\n    \"page\": 3,\n    \"note\": \"Official code of specifications, tolerances, and test procedures.\"\n  },\n  {\n    \"doc\": \"D0230\",\n    \"audience\": \"trained\",\n    \"quote\": \"the Peace Corps has edited and revised several existing technical manuals designed for use by Volunteers.\",\n    \"page\": 4\n  },\n  {\n    \"doc\": \"D0231\",\n    \"audience\": \"trained\",\n    \"quote\": \"Hydraulic Design Series Number 5 HYDRAULIC DESIGN OF HIGHWAY CULVERTS Third Edition U.S. Department of Transportation Federal Highway Administration\",\n    \"page\": 1,\n    \"note\": \"Engineering design manual for highway culverts.\"\n  },\n  {\n    \"doc\": \"D0232\",\n    \"audience\": \"clinician\",\n    \"quote\": \"US Army Physician Assistant Handbook\",\n    \"page\": 2\n  },\n  {\n    \"doc\": \"D0233\",\n    \"audience\": \"trained\",\n    \"quote\": \"NATIONAL PARK SERVICE CHECKLIST FOR PRESERVATION AND PROTECTION OF MUSEUM COLLECTIONS CHECKLIST COVER SHEET (Park/Center Acronym) Please complete and attach this cover sheet to your completed checklist.\",\n    \"page\": 2,\n    \"note\": \"Checklist for park and museum staff.\"\n  },\n  {\n    \"doc\": \"D0234\",\n    \"audience\": \"trained\",\n    \"quote\": \"Adding these species may make riparian forest buffers more appealing to landowners interested in growing local foods and having additional income opportunities.\",\n    \"page\": 5,\n    \"note\": \"Written for conservation advisers/foresters working with landowners.\"\n  },\n  {\n    \"doc\": \"D0235\",\n    \"audience\": \"lay\",\n    \"quote\": \"the advice and guidance provided in this Tech Note will assist property owners in complying with Federal tax requirements.\",\n    \"page\": 4\n  },\n  {\n    \"doc\": \"D0236\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Newsletter extract does not state its intended audience.\"\n  },\n  {\n    \"doc\": \"D0237\",\n    \"audience\": \"clinician\",\n    \"quote\": \"US Army Physician Assistant Handbook\",\n    \"page\": 2\n  },\n  {\n    \"doc\": \"D0238\",\n    \"audience\": \"trained\",\n    \"quote\": \"ENGINEERING GEOLOGY FIELD MANUAL SECOND EDITION VOLUME II 2001 U.S. Department of the Interior Bureau of Reclamation\",\n    \"page\": 2,\n    \"note\": \"Field manual for engineering geologists.\"\n  },\n  {\n    \"doc\": \"D0239\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Planting guidelines do not state whether written for landowners or advisers.\"\n  },\n  {\n    \"doc\": \"D0240\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Extract does not state the intended audience.\"\n  }\n]\n```\n"
+}

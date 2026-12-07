@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "gemini",
+  "model": "gemini-4-neon-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 24,
+ "docs": [
+  "D0461",
+  "D0462",
+  "D0463",
+  "D0464",
+  "D0465",
+  "D0466",
+  "D0467",
+  "D0468",
+  "D0469",
+  "D0470",
+  "D0471",
+  "D0472",
+  "D0473",
+  "D0474",
+  "D0475",
+  "D0476",
+  "D0477",
+  "D0478",
+  "D0479",
+  "D0480"
+ ],
+ "attempts": 1,
+ "seconds": 193.4,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0461": {
+   "audience": "lay",
+   "quote": "Consider utilizing portable livestock tanks that can be removed during tree management or harvesting operations.",
+   "page": 3,
+   "note": "Direct practical guidance for cattle farmers/ranchers managing silvopasture paddocks."
+  },
+  "D0462": {
+   "audience": "lay",
+   "quote": "One purpose of this Yearbook is to supply as much information as we can about water in a practical, useful way for farmers and others who use water.",
+   "page": 8,
+   "note": ""
+  },
+  "D0463": {
+   "audience": "lay",
+   "quote": "A windbreak often increases crop yields enough to compensate for the land taken out of production in the windbreak’s footprint",
+   "page": 2,
+   "note": "Plain-language agricultural info sheet for farmers and landowners evaluating windbreaks."
+  },
+  "D0464": {
+   "audience": "clinician",
+   "quote": "left to the front-line medic, Special Forces physician assistant, or other far forward detached provider to develop how to prolong life when in austere environments.",
+   "page": 13,
+   "note": "Military medical guide for front-line medics, physician assistants, and detached providers."
+  },
+  "D0465": {
+   "audience": "official",
+   "quote": "Scope Mass care, emergency assistance, temporary housing, and human services agencies and organizations at the local, state, tribal, territorial, insular area, and Federal levels work together",
+   "page": 1,
+   "note": ""
+  },
+  "D0466": {
+   "audience": "trained",
+   "quote": "We were, of course, pleased that a document intended as a guide to NIST staff was also considered to be of significant value to the international measurement community.",
+   "page": 4,
+   "note": ""
+  },
+  "D0467": {
+   "audience": "trained",
+   "quote": "The staff person who is responsible for the museum collection must: • report losses to a park law enforcement officer and the accountable officer as soon as possible",
+   "page": 21,
+   "note": ""
+  },
+  "D0468": {
+   "audience": "lay",
+   "quote": "Using proven agroforestry practices, Working Trees for Energy can help farms, ranches and communities reduce energy use, diversify sources of income and provide environmental benefits.",
+   "page": 1,
+   "note": ""
+  },
+  "D0469": {
+   "audience": "lay",
+   "quote": "También debe tener un plan ante un desastre. Asegúrese de evacuar su casa y saber cómo tratar problemas médicos básicos.",
+   "page": 1,
+   "note": ""
+  },
+  "D0470": {
+   "audience": "official",
+   "quote": "develop and make available to Federal agencies and State and local governments information concerning professional methods and techniques for preserving, improving, restoring and maintaining historic properties.",
+   "page": 8,
+   "note": ""
+  },
+  "D0471": {
+   "audience": "trained",
+   "quote": "Sight Reduction Tables for Marine Navigation is designed to facilitate the practice of celestial navigation at sea by the Marcq Saint Hilaire or intercept method.",
+   "page": 6,
+   "note": ""
+  },
+  "D0472": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Bare classification outline with no stated audience; usable by librarians or general library users."
+  },
+  "D0473": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Window restoration case study and drawing with no stated audience; could serve architects, contractors, or building owners."
+  },
+  "D0474": {
+   "audience": "lay",
+   "quote": "NIDCD Fact Sheet | Hearing and Balance American Sign Language What is American Sign Language? American Sign Language (ASL) is a complete, natural language",
+   "page": 1,
+   "note": ""
+  },
+  "D0475": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Descriptive note on silvopasture biology with no stated audience; could serve landowners or natural resource advisers."
+  },
+  "D0476": {
+   "audience": "official",
+   "quote": "This document is intended only to provide clarity to industry regarding existing requirements under the regulations.",
+   "page": 4,
+   "note": "FSIS regulatory compliance guideline for regulated meat and poultry establishments under 9 CFR part 417."
+  },
+  "D0477": {
+   "audience": "official",
+   "quote": "https://doi.org/10.6028/NIST.HB.133-2026 Handbook 133 – 2026 Appendix D. AOSA Rules for Testing Seeds",
+   "page": 3,
+   "note": "Official NIST handbook of mandatory test rules and procedures enforced by inspectors."
+  },
+  "D0478": {
+   "audience": "lay",
+   "quote": "Use bottled water for drinking, cooking, and brushing teeth if possible. If bottled water is not available, choose one of the following methods to make your water safe.",
+   "page": 1,
+   "note": ""
+  },
+  "D0479": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Raw tabular climate normals data with no text stating an intended audience."
+  },
+  "D0480": {
+   "audience": "trained",
+   "quote": "Ensure that culverts have their maximum capacity, that ditches are armored and cleaned (Photo 3.5), and that channels are free of debris and brush than can plug structures.",
+   "page": 5,
+   "note": "Technical civil/road engineering guidance on road planning, drainage structures, and maintenance."
+  }
+ },
+ "raw_response": "[\n  {\n    \"doc\": \"D0461\",\n    \"audience\": \"lay\",\n    \"quote\": \"Consider utilizing portable livestock tanks that can be removed during tree management or harvesting operations.\",\n    \"page\": 3,\n    \"note\": \"Direct practical guidance for cattle farmers/ranchers managing silvopasture paddocks.\"\n  },\n  {\n    \"doc\": \"D0462\",\n    \"audience\": \"lay\",\n    \"quote\": \"One purpose of this Yearbook is to supply as much information as we can about water in a practical, useful way for farmers and others who use water.\",\n    \"page\": 8\n  },\n  {\n    \"doc\": \"D0463\",\n    \"audience\": \"lay\",\n    \"quote\": \"A windbreak often increases crop yields enough to compensate for the land taken out of production in the windbreak’s footprint\",\n    \"page\": 2,\n    \"note\": \"Plain-language agricultural info sheet for farmers and landowners evaluating windbreaks.\"\n  },\n  {\n    \"doc\": \"D0464\",\n    \"audience\": \"clinician\",\n    \"quote\": \"left to the front-line medic, Special Forces physician assistant, or other far forward detached provider to develop how to prolong life when in austere environments.\",\n    \"page\": 13,\n    \"note\": \"Military medical guide for front-line medics, physician assistants, and detached providers.\"\n  },\n  {\n    \"doc\": \"D0465\",\n    \"audience\": \"official\",\n    \"quote\": \"Scope Mass care, emergency assistance, temporary housing, and human services agencies and organizations at the local, state, tribal, territorial, insular area, and Federal levels work together\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0466\",\n    \"audience\": \"trained\",\n    \"quote\": \"We were, of course, pleased that a document intended as a guide to NIST staff was also considered to be of significant value to the international measurement community.\",\n    \"page\": 4\n  },\n  {\n    \"doc\": \"D0467\",\n    \"audience\": \"trained\",\n    \"quote\": \"The staff person who is responsible for the museum collection must: • report losses to a park law enforcement officer and the accountable officer as soon as possible\",\n    \"page\": 21\n  },\n  {\n    \"doc\": \"D0468\",\n    \"audience\": \"lay\",\n    \"quote\": \"Using proven agroforestry practices, Working Trees for Energy can help farms, ranches and communities reduce energy use, diversify sources of income and provide environmental benefits.\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0469\",\n    \"audience\": \"lay\",\n    \"quote\": \"También debe tener un plan ante un desastre. Asegúrese de evacuar su casa y saber cómo tratar problemas médicos básicos.\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0470\",\n    \"audience\": \"official\",\n    \"quote\": \"develop and make available to Federal agencies and State and local governments information concerning professional methods and techniques for preserving, improving, restoring and maintaining historic properties.\",\n    \"page\": 8\n  },\n  {\n    \"doc\": \"D0471\",\n    \"audience\": \"trained\",\n    \"quote\": \"Sight Reduction Tables for Marine Navigation is designed to facilitate the practice of celestial navigation at sea by the Marcq Saint Hilaire or intercept method.\",\n    \"page\": 6\n  },\n  {\n    \"doc\": \"D0472\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Bare classification outline with no stated audience; usable by librarians or general library users.\"\n  },\n  {\n    \"doc\": \"D0473\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Window restoration case study and drawing with no stated audience; could serve architects, contractors, or building owners.\"\n  },\n  {\n    \"doc\": \"D0474\",\n    \"audience\": \"lay\",\n    \"quote\": \"NIDCD Fact Sheet | Hearing and Balance American Sign Language What is American Sign Language? American Sign Language (ASL) is a complete, natural language\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0475\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Descriptive note on silvopasture biology with no stated audience; could serve landowners or natural resource advisers.\"\n  },\n  {\n    \"doc\": \"D0476\",\n    \"audience\": \"official\",\n    \"quote\": \"This document is intended only to provide clarity to industry regarding existing requirements under the regulations.\",\n    \"page\": 4,\n    \"note\": \"FSIS regulatory compliance guideline for regulated meat and poultry establishments under 9 CFR part 417.\"\n  },\n  {\n    \"doc\": \"D0477\",\n    \"audience\": \"official\",\n    \"quote\": \"https://doi.org/10.6028/NIST.HB.133-2026 Handbook 133 – 2026 Appendix D. AOSA Rules for Testing Seeds\",\n    \"page\": 3,\n    \"note\": \"Official NIST handbook of mandatory test rules and procedures enforced by inspectors.\"\n  },\n  {\n    \"doc\": \"D0478\",\n    \"audience\": \"lay\",\n    \"quote\": \"Use bottled water for drinking, cooking, and brushing teeth if possible. If bottled water is not available, choose one of the following methods to make your water safe.\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0479\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Raw tabular climate normals data with no text stating an intended audience.\"\n  },\n  {\n    \"doc\": \"D0480\",\n    \"audience\": \"trained\",\n    \"quote\": \"Ensure that culverts have their maximum capacity, that ditches are armored and cleaned (Photo 3.5), and that channels are free of debris and brush than can plug structures.\",\n    \"page\": 5,\n    \"note\": \"Technical civil/road engineering guidance on road planning, drainage structures, and maintenance.\"\n  }\n]\n"
+}

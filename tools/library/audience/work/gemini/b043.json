@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "gemini",
+  "model": "gemini-4-neon-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 43,
+ "docs": [
+  "D0841",
+  "D0842",
+  "D0843",
+  "D0844",
+  "D0845",
+  "D0846",
+  "D0847",
+  "D0848",
+  "D0849",
+  "D0850",
+  "D0851",
+  "D0852",
+  "D0853",
+  "D0854",
+  "D0855",
+  "D0856",
+  "D0857",
+  "D0858",
+  "D0859",
+  "D0860"
+ ],
+ "attempts": 1,
+ "seconds": 198.0,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0841": {
+   "audience": "lay",
+   "quote": "Agroforestry is a unique land management approach for landowners and anyone who cares about working lands and natural resources.",
+   "page": 1,
+   "note": ""
+  },
+  "D0842": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Icon glossary describes ATAK-CIV interface actions without stating who its intended users are."
+  },
+  "D0843": {
+   "audience": "official",
+   "quote": "Every firearm used for official business must be inspected annually by the firearm’s user(s) to ensure that it is in serviceable condition.",
+   "page": 1,
+   "note": "U.S. Fish and Wildlife Service policy manual setting mandatory inspection, repair, and recordkeeping duties for agency personnel and Project Leaders."
+  },
+  "D0844": {
+   "audience": "lay",
+   "quote": "the first part is written at a fairly low technical level whereas the second treats some of the more technical and mathematical aspects.",
+   "page": 4,
+   "note": "Two-part chapter design accommodates non-technical general readers as well as technical specialists."
+  },
+  "D0845": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Raw CSV plant taxonomy table with no title page, preface, or audience statement."
+  },
+  "D0846": {
+   "audience": "official",
+   "quote": "TITLE 36 FISH AND GAME CHAPTER 4 LICENSES TO HUNT, FISH AND TRAP 36-411. Certificate of completion. (a) Hunter education. No hunting license shall be issued",
+   "page": 1,
+   "note": "State statutory text binding the licensing agency, license vendors, and applicants."
+  },
+  "D0847": {
+   "audience": "official",
+   "quote": "Section 3.32. Liquefied Petroleum Gas and Anhydrous Ammonia Liquid-Measuring Devices A. Application A.1. General. – This code applies",
+   "page": 3,
+   "note": "NIST Handbook 44 regulatory code of specifications and tolerances enforced by weights and measures inspectors."
+  },
+  "D0848": {
+   "audience": "lay",
+   "quote": "Meshtastic documentation (user guide: overview, getting started, configuration, hardware, Android app)",
+   "page": 1,
+   "note": "User guide for general Meshtastic hardware and Android app users, excluding developer pages."
+  },
+  "D0849": {
+   "audience": "lay",
+   "quote": "From the New York Packet Tuesday, February 26, 1788. Author: Alexander Hamilton To the People of the State of New York:",
+   "page": 1,
+   "note": ""
+  },
+  "D0850": {
+   "audience": "official",
+   "quote": "Section 2.25. Weigh-In-Motion Systems Used for Vehicle Enforcement Screening – Tentative Code",
+   "page": 3,
+   "note": "NIST Handbook 44 tentative code for vehicle enforcement screening."
+  },
+  "D0851": {
+   "audience": "lay",
+   "quote": "Frequently asked questions 1. Are there coyotes in Rock Creek Park? Yes. The first recorded sighting in the park was in May 2004; they were confirmed by park staff",
+   "page": 1,
+   "note": "Plain-language National Park Service public FAQ for park visitors and adjacent neighborhoods."
+  },
+  "D0852": {
+   "audience": "trained",
+   "quote": "MSHA are issuing this alert to help focus the industry’s attention on “Stay Out – Stay Alive” efforts to prevent trespasser fatalities on mine properties.",
+   "page": 1,
+   "note": "Alert addressed to the mining industry to raise awareness and deter trespassers."
+  },
+  "D0853": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "No preface or audience statement in extract; later pages reprint historic census enumerator instructions."
+  },
+  "D0854": {
+   "audience": "trained",
+   "quote": "Extreme weather – means “game on” for agroforestry professionals!",
+   "page": 2,
+   "note": ""
+  },
+  "D0855": {
+   "audience": "official",
+   "quote": "Section 3.38. Carbon Dioxide Liquid-Measuring Devices A. Application A.1. General. – This code applies to liquid-measuring devices",
+   "page": 3,
+   "note": "NIST Handbook 44 regulatory code enforced by weights and measures inspectors."
+  },
+  "D0856": {
+   "audience": "lay",
+   "quote": "How can agroforestry help landowners adapt to increased rain intensity?",
+   "page": 1,
+   "note": ""
+  },
+  "D0857": {
+   "audience": "official",
+   "quote": "Section 4.43. Measure-Containers A. Application A.1. General. – This code applies to measure-containers, including lids or closures",
+   "page": 3,
+   "note": "NIST Handbook 44 regulatory code enforced by weights and measures inspectors."
+  },
+  "D0858": {
+   "audience": "lay",
+   "quote": "Another potential opportunity for landowners planting timberbelts is obtaining carbon sequestration credits, which could help offset planting and establishment costs.",
+   "page": 3,
+   "note": "Agroforestry planning note written for farmers and landowners establishing timberbelts."
+  },
+  "D0859": {
+   "audience": "official",
+   "quote": "Handbook 133 – 2026 Appendix A. Tables Appendix A. Table 1-1. Agencies Responsible for Package Regulations and Applicable Requirements",
+   "page": 3,
+   "note": "NIST Handbook 133 official package-checking tables for regulatory agencies and inspectors."
+  },
+  "D0860": {
+   "audience": "lay",
+   "quote": "Composting for the Mississippi Gardener",
+   "page": 1,
+   "note": ""
+  }
+ },
+ "raw_response": "[\n  {\n    \"doc\": \"D0841\",\n    \"audience\": \"lay\",\n    \"quote\": \"Agroforestry is a unique land management approach for landowners and anyone who cares about working lands and natural resources.\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0842\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Icon glossary describes ATAK-CIV interface actions without stating who its intended users are.\"\n  },\n  {\n    \"doc\": \"D0843\",\n    \"audience\": \"official\",\n    \"quote\": \"Every firearm used for official business must be inspected annually by the firearm’s user(s) to ensure that it is in serviceable condition.\",\n    \"page\": 1,\n    \"note\": \"U.S. Fish and Wildlife Service policy manual setting mandatory inspection, repair, and recordkeeping duties for agency personnel and Project Leaders.\"\n  },\n  {\n    \"doc\": \"D0844\",\n    \"audience\": \"lay\",\n    \"quote\": \"the first part is written at a fairly low technical level whereas the second treats some of the more technical and mathematical aspects.\",\n    \"page\": 4,\n    \"note\": \"Two-part chapter design accommodates non-technical general readers as well as technical specialists.\"\n  },\n  {\n    \"doc\": \"D0845\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Raw CSV plant taxonomy table with no title page, preface, or audience statement.\"\n  },\n  {\n    \"doc\": \"D0846\",\n    \"audience\": \"official\",\n    \"quote\": \"TITLE 36 FISH AND GAME CHAPTER 4 LICENSES TO HUNT, FISH AND TRAP 36-411. Certificate of completion. (a) Hunter education. No hunting license shall be issued\",\n    \"page\": 1,\n    \"note\": \"State statutory text binding the licensing agency, license vendors, and applicants.\"\n  },\n  {\n    \"doc\": \"D0847\",\n    \"audience\": \"official\",\n    \"quote\": \"Section 3.32. Liquefied Petroleum Gas and Anhydrous Ammonia Liquid-Measuring Devices A. Application A.1. General. – This code applies\",\n    \"page\": 3,\n    \"note\": \"NIST Handbook 44 regulatory code of specifications and tolerances enforced by weights and measures inspectors.\"\n  },\n  {\n    \"doc\": \"D0848\",\n    \"audience\": \"lay\",\n    \"quote\": \"Meshtastic documentation (user guide: overview, getting started, configuration, hardware, Android app)\",\n    \"page\": 1,\n    \"note\": \"User guide for general Meshtastic hardware and Android app users, excluding developer pages.\"\n  },\n  {\n    \"doc\": \"D0849\",\n    \"audience\": \"lay\",\n    \"quote\": \"From the New York Packet Tuesday, February 26, 1788. Author: Alexander Hamilton To the People of the State of New York:\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0850\",\n    \"audience\": \"official\",\n    \"quote\": \"Section 2.25. Weigh-In-Motion Systems Used for Vehicle Enforcement Screening – Tentative Code\",\n    \"page\": 3,\n    \"note\": \"NIST Handbook 44 tentative code for vehicle enforcement screening.\"\n  },\n  {\n    \"doc\": \"D0851\",\n    \"audience\": \"lay\",\n    \"quote\": \"Frequently asked questions 1. Are there coyotes in Rock Creek Park? Yes. The first recorded sighting in the park was in May 2004; they were confirmed by park staff\",\n    \"page\": 1,\n    \"note\": \"Plain-language National Park Service public FAQ for park visitors and adjacent neighborhoods.\"\n  },\n  {\n    \"doc\": \"D0852\",\n    \"audience\": \"trained\",\n    \"quote\": \"MSHA are issuing this alert to help focus the industry’s attention on “Stay Out – Stay Alive” efforts to prevent trespasser fatalities on mine properties.\",\n    \"page\": 1,\n    \"note\": \"Alert addressed to the mining industry to raise awareness and deter trespassers.\"\n  },\n  {\n    \"doc\": \"D0853\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"No preface or audience statement in extract; later pages reprint historic census enumerator instructions.\"\n  },\n  {\n    \"doc\": \"D0854\",\n    \"audience\": \"trained\",\n    \"quote\": \"Extreme weather – means “game on” for agroforestry professionals!\",\n    \"page\": 2\n  },\n  {\n    \"doc\": \"D0855\",\n    \"audience\": \"official\",\n    \"quote\": \"Section 3.38. Carbon Dioxide Liquid-Measuring Devices A. Application A.1. General. – This code applies to liquid-measuring devices\",\n    \"page\": 3,\n    \"note\": \"NIST Handbook 44 regulatory code enforced by weights and measures inspectors.\"\n  },\n  {\n    \"doc\": \"D0856\",\n    \"audience\": \"lay\",\n    \"quote\": \"How can agroforestry help landowners adapt to increased rain intensity?\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0857\",\n    \"audience\": \"official\",\n    \"quote\": \"Section 4.43. Measure-Containers A. Application A.1. General. – This code applies to measure-containers, including lids or closures\",\n    \"page\": 3,\n    \"note\": \"NIST Handbook 44 regulatory code enforced by weights and measures inspectors.\"\n  },\n  {\n    \"doc\": \"D0858\",\n    \"audience\": \"lay\",\n    \"quote\": \"Another potential opportunity for landowners planting timberbelts is obtaining carbon sequestration credits, which could help offset planting and establishment costs.\",\n    \"page\": 3,\n    \"note\": \"Agroforestry planning note written for farmers and landowners establishing timberbelts.\"\n  },\n  {\n    \"doc\": \"D0859\",\n    \"audience\": \"official\",\n    \"quote\": \"Handbook 133 – 2026 Appendix A. Tables Appendix A. Table 1-1. Agencies Responsible for Package Regulations and Applicable Requirements\",\n    \"page\": 3,\n    \"note\": \"NIST Handbook 133 official package-checking tables for regulatory agencies and inspectors.\"\n  },\n  {\n    \"doc\": \"D0860\",\n    \"audience\": \"lay\",\n    \"quote\": \"Composting for the Mississippi Gardener\",\n    \"page\": 1\n  }\n]\n"
+}

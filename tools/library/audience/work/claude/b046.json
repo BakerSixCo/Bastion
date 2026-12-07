@@ -1,0 +1,70 @@
+{
+ "settings": {
+  "coder": "claude",
+  "model": "claude-sonnet-5-5-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 46,
+ "docs": [
+  "D0901",
+  "D0902",
+  "D0903",
+  "D0904",
+  "D0905",
+  "D0906",
+  "D0907"
+ ],
+ "attempts": 1,
+ "seconds": 16.3,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0901": {
+   "audience": "official",
+   "quote": "This code applies to devices that are designed to dynamically measure the mass, or the mass and density of",
+   "page": 3,
+   "note": "Handbook of specifications and tolerances enforced by weights-and-measures inspectors"
+  },
+  "D0902": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Extract does not name the intended reader of the inspection packages"
+  },
+  "D0903": {
+   "audience": "official",
+   "quote": "Is used as a guide by military public health regulators when developing local policies to address food-related activities or operations",
+   "page": 27,
+   "note": "Food code with debitable provisions for inspection reports"
+  },
+  "D0904": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Only table of contents and figure lists; no audience stated"
+  },
+  "D0905": {
+   "audience": "official",
+   "quote": "Apprehension means the temporary taking into custody of an individual or group for purposes of determining whether Federal quarantine, isolation, or conditional release is warranted.",
+   "page": 1,
+   "note": "Regulation text"
+  },
+  "D0906": {
+   "audience": "trained",
+   "quote": "comprehensive tables of altitude and azimuth designed for the rapid reduction of astronomical sights in the air",
+   "page": 2,
+   "note": "Navigation tables for air navigators"
+  },
+  "D0907": {
+   "audience": "trained",
+   "quote": "As the entry aims to act as a quick refresher rather than an exhaustive guide",
+   "page": 2,
+   "note": "Operational guidance for humanitarian WASH practitioners; audience implied"
+  }
+ },
+ "raw_response": "[{\"doc\":\"D0901\",\"audience\":\"official\",\"quote\":\"This code applies to devices that are designed to dynamically measure the mass, or the mass and density of\",\"page\":3,\"note\":\"Handbook of specifications and tolerances enforced by weights-and-measures inspectors\"},{\"doc\":\"D0902\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Extract does not name the intended reader of the inspection packages\"},{\"doc\":\"D0903\",\"audience\":\"official\",\"quote\":\"Is used as a guide by military public health regulators when developing local policies to address food-related activities or operations\",\"page\":27,\"note\":\"Food code with debitable provisions for inspection reports\"},{\"doc\":\"D0904\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Only table of contents and figure lists; no audience stated\"},{\"doc\":\"D0905\",\"audience\":\"official\",\"quote\":\"Apprehension means the temporary taking into custody of an individual or group for purposes of determining whether Federal quarantine, isolation, or conditional release is warranted.\",\"page\":1,\"note\":\"Regulation text\"},{\"doc\":\"D0906\",\"audience\":\"trained\",\"quote\":\"comprehensive tables of altitude and azimuth designed for the rapid reduction of astronomical sights in the air\",\"page\":2,\"note\":\"Navigation tables for air navigators\"},{\"doc\":\"D0907\",\"audience\":\"trained\",\"quote\":\"As the entry aims to act as a quick refresher rather than an exhaustive guide\",\"page\":2,\"note\":\"Operational guidance for humanitarian WASH practitioners; audience implied\"}]\n"
+}

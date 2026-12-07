@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "gemini",
+  "model": "gemini-4-neon-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 16,
+ "docs": [
+  "D0301",
+  "D0302",
+  "D0303",
+  "D0304",
+  "D0305",
+  "D0306",
+  "D0307",
+  "D0308",
+  "D0309",
+  "D0310",
+  "D0311",
+  "D0312",
+  "D0313",
+  "D0314",
+  "D0315",
+  "D0316",
+  "D0317",
+  "D0318",
+  "D0319",
+  "D0320"
+ ],
+ "attempts": 1,
+ "seconds": 191.9,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0301": {
+   "audience": "clinician",
+   "quote": "US Army Physician Assistant Handbook",
+   "page": 2,
+   "note": "Military medical handbook for Army physician assistants."
+  },
+  "D0302": {
+   "audience": "lay",
+   "quote": "The purpose of this handbook is to provide a mechanically proficient lay person with sufficient information",
+   "page": 21,
+   "note": ""
+  },
+  "D0303": {
+   "audience": "lay",
+   "quote": "Hunters should review Idaho’s hunting seasons and rules",
+   "page": 3,
+   "note": "State hunting seasons and rules guide written for hunters."
+  },
+  "D0304": {
+   "audience": "trained",
+   "quote": "is pre-course work for several courses in the National Wildfire Coordinating Group (NWCG) wildland fire curriculum. It is primarily designed for students",
+   "page": 5,
+   "note": "Training workbook for NWCG wildland fire courses."
+  },
+  "D0305": {
+   "audience": "lay",
+   "quote": "Agroforestry systems using Working Trees that produce pine straw can provide supplemental income to woodland owners during years when no trees are being harvested",
+   "page": 1,
+   "note": "How-to enterprise guide for woodland owners."
+  },
+  "D0306": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Does not name the audience; could be livestock producers or conservation advisers."
+  },
+  "D0307": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Does not state whether written for building owners, preservation professionals, or officials."
+  },
+  "D0308": {
+   "audience": "trained",
+   "quote": "This manual provides the doctrinal guidance for HUMINT collectors and commanders and staffs of the MI organizations responsible for planning and executing HUMINT operations.",
+   "page": 8,
+   "note": ""
+  },
+  "D0309": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Does not state the intended audience; refers to owners, officials, and designers in third person."
+  },
+  "D0310": {
+   "audience": "lay",
+   "quote": "Distinguishing the potential positive eﬀects from the negative eﬀects of these fungi will enable woodland managers and owners",
+   "page": 12,
+   "note": "Names woodland managers and owners; co-primary landowner audience falls under lay."
+  },
+  "D0311": {
+   "audience": "lay",
+   "quote": "What motivates landowners, researchers, educators, planners, technology transfer specialists and others to engage in agroforestry? Why agroforestry? Why us? We all have stories",
+   "page": 2,
+   "note": "Landowners are named first among the readers and farmers are directly addressed."
+  },
+  "D0312": {
+   "audience": "trained",
+   "quote": "These guidelines were prepared by the NWS Office of Climate, Water and Weather Services for use by all NWS observing programs.",
+   "page": 2,
+   "note": "Technical measurement guidelines for NWS weather observers."
+  },
+  "D0313": {
+   "audience": "clinician",
+   "quote": "to four triage categories using clinical assessment of mobility, spontaneous breathing, signs of respiratory distress, adequacy of perfusion, and mental status.",
+   "page": 1,
+   "note": "Emergency medical triage algorithm using clinical assessment."
+  },
+  "D0314": {
+   "audience": "lay",
+   "quote": "Director Jim Fredericks' letter to Idaho migratory game bird hunters",
+   "page": 3,
+   "note": "State hunting seasons and rules booklet for hunters."
+  },
+  "D0315": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Does not name the audience; could be conservation advisers or government planners."
+  },
+  "D0316": {
+   "audience": "trained",
+   "quote": "Design an OLB for 50 brood cows held in an open pasture. Assumptions: 1) landowner wants a three-row design with a “trip row” (figure 2)",
+   "page": 2,
+   "note": "Worked design example for an adviser designing a windbreak for a landowner."
+  },
+  "D0317": {
+   "audience": "lay",
+   "quote": "Test your private well annually for total coliform bacteria, nitrates, total dissolved solids, and pH levels.",
+   "page": 1,
+   "note": "Homeowner guidance on testing private household wells."
+  },
+  "D0318": {
+   "audience": "lay",
+   "quote": "Any radio that tunes these can listen; no licence is needed.",
+   "page": 1,
+   "note": "Public station directory for unlicensed weather radio listeners."
+  },
+  "D0319": {
+   "audience": "lay",
+   "quote": "by changing the way you burn wood you can save money, reduce air pollution and protect your health?",
+   "page": 1,
+   "note": "Plain-language consumer tips for household wood-burning."
+  },
+  "D0320": {
+   "audience": "official",
+   "quote": "Printed for the use of THE COMMITTEE ON THE JUDICIARY HOUSE OF REPRESENTATIVES",
+   "page": 1,
+   "note": "Official federal court rules printed for a Congressional committee."
+  }
+ },
+ "raw_response": "[\n  {\"doc\": \"D0301\", \"audience\": \"clinician\", \"quote\": \"US Army Physician Assistant Handbook\", \"page\": 2, \"note\": \"Military medical handbook for Army physician assistants.\"},\n  {\"doc\": \"D0302\", \"audience\": \"lay\", \"quote\": \"The purpose of this handbook is to provide a mechanically proficient lay person with sufficient information\", \"page\": 21},\n  {\"doc\": \"D0303\", \"audience\": \"lay\", \"quote\": \"Hunters should review Idaho’s hunting seasons and rules\", \"page\": 3, \"note\": \"State hunting seasons and rules guide written for hunters.\"},\n  {\"doc\": \"D0304\", \"audience\": \"trained\", \"quote\": \"is pre-course work for several courses in the National Wildfire Coordinating Group (NWCG) wildland fire curriculum. It is primarily designed for students\", \"page\": 5, \"note\": \"Training workbook for NWCG wildland fire courses.\"},\n  {\"doc\": \"D0305\", \"audience\": \"lay\", \"quote\": \"Agroforestry systems using Working Trees that produce pine straw can provide supplemental income to woodland owners during years when no trees are being harvested\", \"page\": 1, \"note\": \"How-to enterprise guide for woodland owners.\"},\n  {\"doc\": \"D0306\", \"audience\": \"unknown\", \"quote\": \"\", \"page\": null, \"note\": \"Does not name the audience; could be livestock producers or conservation advisers.\"},\n  {\"doc\": \"D0307\", \"audience\": \"unknown\", \"quote\": \"\", \"page\": null, \"note\": \"Does not state whether written for building owners, preservation professionals, or officials.\"},\n  {\"doc\": \"D0308\", \"audience\": \"trained\", \"quote\": \"This manual provides the doctrinal guidance for HUMINT collectors and commanders and staffs of the MI organizations responsible for planning and executing HUMINT operations.\", \"page\": 8},\n  {\"doc\": \"D0309\", \"audience\": \"unknown\", \"quote\": \"\", \"page\": null, \"note\": \"Does not state the intended audience; refers to owners, officials, and designers in third person.\"},\n  {\"doc\": \"D0310\", \"audience\": \"lay\", \"quote\": \"Distinguishing the potential positive eﬀects from the negative eﬀects of these fungi will enable woodland managers and owners\", \"page\": 12, \"note\": \"Names woodland managers and owners; co-primary landowner audience falls under lay.\"},\n  {\"doc\": \"D0311\", \"audience\": \"lay\", \"quote\": \"What motivates landowners, researchers, educators, planners, technology transfer specialists and others to engage in agroforestry? Why agroforestry? Why us? We all have stories\", \"page\": 2, \"note\": \"Landowners are named first among the readers and farmers are directly addressed.\"},\n  {\"doc\": \"D0312\", \"audience\": \"trained\", \"quote\": \"These guidelines were prepared by the NWS Office of Climate, Water and Weather Services for use by all NWS observing programs.\", \"page\": 2, \"note\": \"Technical measurement guidelines for NWS weather observers.\"},\n  {\"doc\": \"D0313\", \"audience\": \"clinician\", \"quote\": \"to four triage categories using clinical assessment of mobility, spontaneous breathing, signs of respiratory distress, adequacy of perfusion, and mental status.\", \"page\": 1, \"note\": \"Emergency medical triage algorithm using clinical assessment.\"},\n  {\"doc\": \"D0314\", \"audience\": \"lay\", \"quote\": \"Director Jim Fredericks' letter to Idaho migratory game bird hunters\", \"page\": 3, \"note\": \"State hunting seasons and rules booklet for hunters.\"},\n  {\"doc\": \"D0315\", \"audience\": \"unknown\", \"quote\": \"\", \"page\": null, \"note\": \"Does not name the audience; could be conservation advisers or government planners.\"},\n  {\"doc\": \"D0316\", \"audience\": \"trained\", \"quote\": \"Design an OLB for 50 brood cows held in an open pasture. Assumptions: 1) landowner wants a three-row design with a “trip row” (figure 2)\", \"page\": 2, \"note\": \"Worked design example for an adviser designing a windbreak for a landowner.\"},\n  {\"doc\": \"D0317\", \"audience\": \"lay\", \"quote\": \"Test your private well annually for total coliform bacteria, nitrates, total dissolved solids, and pH levels.\", \"page\": 1, \"note\": \"Homeowner guidance on testing private household wells.\"},\n  {\"doc\": \"D0318\", \"audience\": \"lay\", \"quote\": \"Any radio that tunes these can listen; no licence is needed.\", \"page\": 1, \"note\": \"Public station directory for unlicensed weather radio listeners.\"},\n  {\"doc\": \"D0319\", \"audience\": \"lay\", \"quote\": \"by changing the way you burn wood you can save money, reduce air pollution and protect your health?\", \"page\": 1, \"note\": \"Plain-language consumer tips for household wood-burning.\"},\n  {\"doc\": \"D0320\", \"audience\": \"official\", \"quote\": \"Printed for the use of THE COMMITTEE ON THE JUDICIARY HOUSE OF REPRESENTATIVES\", \"page\": 1, \"note\": \"Official federal court rules printed for a Congressional committee.\"}\n]\n"
+}

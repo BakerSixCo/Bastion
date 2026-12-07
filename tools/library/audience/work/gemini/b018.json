@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "gemini",
+  "model": "gemini-4-neon-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 18,
+ "docs": [
+  "D0341",
+  "D0342",
+  "D0343",
+  "D0344",
+  "D0345",
+  "D0346",
+  "D0347",
+  "D0348",
+  "D0349",
+  "D0350",
+  "D0351",
+  "D0352",
+  "D0353",
+  "D0354",
+  "D0355",
+  "D0356",
+  "D0357",
+  "D0358",
+  "D0359",
+  "D0360"
+ ],
+ "attempts": 1,
+ "seconds": 177.2,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0341": {
+   "audience": "official",
+   "quote": "When applicable, the adjusting mechanism shall be readily accessible for purposes of affixing a security seal.",
+   "page": 12,
+   "note": "Official NIST Handbook 44 weighing and measuring device code enforced by inspectors."
+  },
+  "D0342": {
+   "audience": "lay",
+   "quote": "This issue of Inside Agroforestry highlights a variety of considerations for identifying and acquiring productive plants to achieve producer goals.",
+   "page": 2,
+   "note": "Written for agricultural producers selecting trees and shrubs."
+  },
+  "D0343": {
+   "audience": "official",
+   "quote": "Section 5.58. Multiple Dimension Measuring Devices A. Application A.1. General. – This code applies to dimension and volume measuring devices",
+   "page": 3,
+   "note": "Official NIST Handbook 44 measuring device code."
+  },
+  "D0344": {
+   "audience": "lay",
+   "quote": "These Frequently Asked Questions (FAQs) are intended to address commonly asked questions about water contamination from public water system (PWS) customers",
+   "page": 1,
+   "note": ""
+  },
+  "D0345": {
+   "audience": "trained",
+   "quote": "The principal audience for ATP 6-22.5 is commanders, their staffs, command surgeons, leaders, Soldiers, and Army civilian personnel at all levels",
+   "page": 7,
+   "note": ""
+  },
+  "D0346": {
+   "audience": "lay",
+   "quote": "Save money and fuel by following these tips: • Drive sensibly. Aggressive driving can lower your MPG by roughly 15% to 30% at highway speeds",
+   "page": 2,
+   "note": ""
+  },
+  "D0347": {
+   "audience": "trained",
+   "quote": "The chapter includes sample formats for a Museum Housekeeping Plan. This format is not required. You can contact your Support Office curator for other sample housekeeping plans",
+   "page": 2,
+   "note": "Written for NPS museum and park staff."
+  },
+  "D0348": {
+   "audience": "lay",
+   "quote": "Private landowners can do a lot to support these critical pollinators by providing habitat and food sources for honey bees, native bees, butterflies, and others.",
+   "page": 1,
+   "note": ""
+  },
+  "D0349": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Explains riparian forest buffers and design considerations without stating whether the reader is a landowner or a resource professional."
+  },
+  "D0350": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Case study on replicating historic elevator enclosures; extract does not state the intended audience."
+  },
+  "D0351": {
+   "audience": "trained",
+   "quote": "What codes of ethics apply to all NPS employees with responsibility for museum collections?",
+   "page": 3,
+   "note": "Ethics guidance for NPS museum and park staff."
+  },
+  "D0352": {
+   "audience": "lay",
+   "quote": "It is an invaluable resource book for persons who are canning food for the irst time. Experienced canners will ind updated information to help them improve their canning practices.",
+   "page": 4,
+   "note": ""
+  },
+  "D0353": {
+   "audience": "lay",
+   "quote": "FARMERS' BULLETIN 1775 The housekeeper wants flour to suit her particular purposes—that is, for bread, for pastry, or for cake.",
+   "page": 5,
+   "note": ""
+  },
+  "D0354": {
+   "audience": "trained",
+   "quote": "Using the “Keywords” field, search for the creditable recipe ingredients as found in the \"Food Buying Guide for Child Nutrition Programs\" (FBG).",
+   "page": 3,
+   "note": "Operational crediting instructions for Child Nutrition Program food service staff."
+  },
+  "D0355": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Provides general guidance on historic cast iron preservation without stating whether the reader is a building owner or a design professional."
+  },
+  "D0356": {
+   "audience": "official",
+   "quote": "https://doi.org/10.6028/NIST.HB.44-2026 Handbook 44 – 2026 Appendix B. Units and Systems of Measurement",
+   "page": 1,
+   "note": "Reference appendix of NIST Handbook 44, an official weights and measures handbook."
+  },
+  "D0357": {
+   "audience": "trained",
+   "quote": "The principal audience for TM 3-34.48-1 is the United States Army, United States Marine Corps, United States Navy, and the United States Air Force.",
+   "page": 13,
+   "note": ""
+  },
+  "D0358": {
+   "audience": "trained",
+   "quote": "Planning tree wastewater use systems requires both agroforestry and engineering expertise.",
+   "page": 1,
+   "note": "Technical planning and engineering note for agroforestry and engineering professionals."
+  },
+  "D0359": {
+   "audience": "official",
+   "quote": "We, the people of the state of Idaho, grateful to Almighty God for our freedom, to secure its blessings and promote our common welfare do establish this Constitution.",
+   "page": 1,
+   "note": "Binding state constitutional text."
+  },
+  "D0360": {
+   "audience": "lay",
+   "quote": "We encourage readers to distribute it to beekeepers and anyone else who can benefit from it.",
+   "page": 1,
+   "note": ""
+  }
+ },
+ "raw_response": "[\n  {\"doc\": \"D0341\", \"audience\": \"official\", \"quote\": \"When applicable, the adjusting mechanism shall be readily accessible for purposes of affixing a security seal.\", \"page\": 12, \"note\": \"Official NIST Handbook 44 weighing and measuring device code enforced by inspectors.\"},\n  {\"doc\": \"D0342\", \"audience\": \"lay\", \"quote\": \"This issue of Inside Agroforestry highlights a variety of considerations for identifying and acquiring productive plants to achieve producer goals.\", \"page\": 2, \"note\": \"Written for agricultural producers selecting trees and shrubs.\"},\n  {\"doc\": \"D0343\", \"audience\": \"official\", \"quote\": \"Section 5.58. Multiple Dimension Measuring Devices A. Application A.1. General. – This code applies to dimension and volume measuring devices\", \"page\": 3, \"note\": \"Official NIST Handbook 44 measuring device code.\"},\n  {\"doc\": \"D0344\", \"audience\": \"lay\", \"quote\": \"These Frequently Asked Questions (FAQs) are intended to address commonly asked questions about water contamination from public water system (PWS) customers\", \"page\": 1},\n  {\"doc\": \"D0345\", \"audience\": \"trained\", \"quote\": \"The principal audience for ATP 6-22.5 is commanders, their staffs, command surgeons, leaders, Soldiers, and Army civilian personnel at all levels\", \"page\": 7},\n  {\"doc\": \"D0346\", \"audience\": \"lay\", \"quote\": \"Save money and fuel by following these tips: • Drive sensibly. Aggressive driving can lower your MPG by roughly 15% to 30% at highway speeds\", \"page\": 2},\n  {\"doc\": \"D0347\", \"audience\": \"trained\", \"quote\": \"The chapter includes sample formats for a Museum Housekeeping Plan. This format is not required. You can contact your Support Office curator for other sample housekeeping plans\", \"page\": 2, \"note\": \"Written for NPS museum and park staff.\"},\n  {\"doc\": \"D0348\", \"audience\": \"lay\", \"quote\": \"Private landowners can do a lot to support these critical pollinators by providing habitat and food sources for honey bees, native bees, butterflies, and others.\", \"page\": 1},\n  {\"doc\": \"D0349\", \"audience\": \"unknown\", \"quote\": \"\", \"page\": null, \"note\": \"Explains riparian forest buffers and design considerations without stating whether the reader is a landowner or a resource professional.\"},\n  {\"doc\": \"D0350\", \"audience\": \"unknown\", \"quote\": \"\", \"page\": null, \"note\": \"Case study on replicating historic elevator enclosures; extract does not state the intended audience.\"},\n  {\"doc\": \"D0351\", \"audience\": \"trained\", \"quote\": \"What codes of ethics apply to all NPS employees with responsibility for museum collections?\", \"page\": 3, \"note\": \"Ethics guidance for NPS museum and park staff.\"},\n  {\"doc\": \"D0352\", \"audience\": \"lay\", \"quote\": \"It is an invaluable resource book for persons who are canning food for the irst time. Experienced canners will ind updated information to help them improve their canning practices.\", \"page\": 4},\n  {\"doc\": \"D0353\", \"audience\": \"lay\", \"quote\": \"FARMERS' BULLETIN 1775 The housekeeper wants flour to suit her particular purposes—that is, for bread, for pastry, or for cake.\", \"page\": 5},\n  {\"doc\": \"D0354\", \"audience\": \"trained\", \"quote\": \"Using the “Keywords” field, search for the creditable recipe ingredients as found in the \\\"Food Buying Guide for Child Nutrition Programs\\\" (FBG).\", \"page\": 3, \"note\": \"Operational crediting instructions for Child Nutrition Program food service staff.\"},\n  {\"doc\": \"D0355\", \"audience\": \"unknown\", \"quote\": \"\", \"page\": null, \"note\": \"Provides general guidance on historic cast iron preservation without stating whether the reader is a building owner or a design professional.\"},\n  {\"doc\": \"D0356\", \"audience\": \"official\", \"quote\": \"https://doi.org/10.6028/NIST.HB.44-2026 Handbook 44 – 2026 Appendix B. Units and Systems of Measurement\", \"page\": 1, \"note\": \"Reference appendix of NIST Handbook 44, an official weights and measures handbook.\"},\n  {\"doc\": \"D0357\", \"audience\": \"trained\", \"quote\": \"The principal audience for TM 3-34.48-1 is the United States Army, United States Marine Corps, United States Navy, and the United States Air Force.\", \"page\": 13},\n  {\"doc\": \"D0358\", \"audience\": \"trained\", \"quote\": \"Planning tree wastewater use systems requires both agroforestry and engineering expertise.\", \"page\": 1, \"note\": \"Technical planning and engineering note for agroforestry and engineering professionals.\"},\n  {\"doc\": \"D0359\", \"audience\": \"official\", \"quote\": \"We, the people of the state of Idaho, grateful to Almighty God for our freedom, to secure its blessings and promote our common welfare do establish this Constitution.\", \"page\": 1, \"note\": \"Binding state constitutional text.\"},\n  {\"doc\": \"D0360\", \"audience\": \"lay\", \"quote\": \"We encourage readers to distribute it to beekeepers and anyone else who can benefit from it.\", \"page\": 1}\n]\n"
+}

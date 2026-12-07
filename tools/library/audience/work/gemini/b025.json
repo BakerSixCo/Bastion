@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "gemini",
+  "model": "gemini-4-neon-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 25,
+ "docs": [
+  "D0481",
+  "D0482",
+  "D0483",
+  "D0484",
+  "D0485",
+  "D0486",
+  "D0487",
+  "D0488",
+  "D0489",
+  "D0490",
+  "D0491",
+  "D0492",
+  "D0493",
+  "D0494",
+  "D0495",
+  "D0496",
+  "D0497",
+  "D0498",
+  "D0499",
+  "D0500"
+ ],
+ "attempts": 1,
+ "seconds": 191.7,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0481": {
+   "audience": "official",
+   "quote": "Section 5.52. Linear Measures A. Application A.1. General. – This code applies to any linear measure or measure of length, whether flexible or inflexible",
+   "page": 3,
+   "note": "NIST Handbook 44 technical code enforced by weights and measures officials."
+  },
+  "D0482": {
+   "audience": "clinician",
+   "quote": "DIAGNOSIS Clinical Diagnosis Specimen Collection and Handling Phenotypic Diagnosis Immunodiagnosis Nucleic Acid Diagnosis MEDICAL MANAGEMENT Prophylaxis Treatment",
+   "page": 1,
+   "note": "Military medical textbook chapter covering clinical diagnosis and medical management."
+  },
+  "D0483": {
+   "audience": "clinician",
+   "quote": "This bulletin provides technical guidance to the preventive medicine community on the proper management of waste in field settings.",
+   "page": 7,
+   "note": "Army Medical Technical Bulletin (TB MED) for the preventive medicine community."
+  },
+  "D0484": {
+   "audience": "trained",
+   "quote": "While this book is intended primarily for teaching university- and college-level agricultural engineering students about rural structures and services",
+   "page": 11,
+   "note": "Textbook primarily for agricultural engineering students."
+  },
+  "D0485": {
+   "audience": "official",
+   "quote": "§ 58.334 Pasteurization. The milk or cream shall be pasteurized at the plant where the milk or cream is processed into the finished product",
+   "page": 1,
+   "note": "Text of a USDA Code of Federal Regulations section."
+  },
+  "D0486": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Brief chapter on the Vaccine Damage Payment Scheme; extract does not state intended audience."
+  },
+  "D0487": {
+   "audience": "official",
+   "quote": "Section 4.44. Graduates A. Application A.1. General. – This code applies to subdivided glass measures of capacity, either cylindrical or conical in shape.",
+   "page": 3,
+   "note": "NIST Handbook 44 technical code enforced by weights and measures officials."
+  },
+  "D0488": {
+   "audience": "lay",
+   "quote": "Proper cleanup will reduce workers’ exposure to the low levels of mercury anticipated when a fluorescent bulb is accidentally broken. How Workers Can Be Exposed",
+   "page": 1,
+   "note": "Plain-language OSHA QuickCard telling workers how to protect themselves."
+  },
+  "D0489": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Agroforestry newsletter issue; extract does not state its intended audience."
+  },
+  "D0490": {
+   "audience": "trained",
+   "quote": "They do require detailed site considerations and specific hydraulic analyses and structural design. Bridges should be designed to ensure that they have adequate structural capacity",
+   "page": 1,
+   "note": "Engineering guidance on hydraulic analysis, structural design, and inspection of bridges."
+  },
+  "D0491": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Historic preservation brief on stained and leaded glass; extract does not state its intended audience."
+  },
+  "D0492": {
+   "audience": "official",
+   "quote": "These specifications are recommended for use by any meat product procuring activity.",
+   "page": 3,
+   "note": "USDA official institutional procurement specifications certified by AMS Quality Assessment Division."
+  },
+  "D0493": {
+   "audience": "lay",
+   "quote": "Finding an ax that is right for you may be as simple as replacing a bad or broken handle and reusing the head.",
+   "page": 1,
+   "note": "Plain-language DIY how-to guidance addressed directly to any ax user."
+  },
+  "D0494": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Raw CSV data table of the periodic table of elements; no audience is stated."
+  },
+  "D0495": {
+   "audience": "trained",
+   "quote": "discusses Reclamation's methodology for concrete maintenance and repair and is designed to serve as a supplement for the “Standard Specifications for Repair of Concrete, M-47,” in Part II.",
+   "page": 20,
+   "note": "Technical engineering guide for concrete maintenance and repair practitioners."
+  },
+  "D0496": {
+   "audience": "official",
+   "quote": "The code consists of general requirements applicable to all moisture meters and specific requirements applicable only to certain types of moisture meters.",
+   "page": 3,
+   "note": "NIST Handbook 44 technical code enforced by weights and measures officials."
+  },
+  "D0497": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Historic preservation brief on HVAC in historic buildings; extract does not state its intended audience."
+  },
+  "D0498": {
+   "audience": "lay",
+   "quote": "There are things you can do yourself before seeing a dentist if your tooth has been knocked out.",
+   "page": 1,
+   "note": "NHS plain-language first-aid advice for the general public and parents."
+  },
+  "D0499": {
+   "audience": "lay",
+   "quote": "Create a communications plan so your family will know how to connect during an emergency.",
+   "page": 2,
+   "note": "Flood safety guidance for the general public and families."
+  },
+  "D0500": {
+   "audience": "lay",
+   "quote": "Check with local consulting or extension service foresters before proceeding with pruning.",
+   "page": 3,
+   "note": "Agroforestry guidance for landowners and ranchers who consult extension foresters."
+  }
+ },
+ "raw_response": "[\n  {\n    \"doc\": \"D0481\",\n    \"audience\": \"official\",\n    \"quote\": \"Section 5.52. Linear Measures A. Application A.1. General. – This code applies to any linear measure or measure of length, whether flexible or inflexible\",\n    \"page\": 3,\n    \"note\": \"NIST Handbook 44 technical code enforced by weights and measures officials.\"\n  },\n  {\n    \"doc\": \"D0482\",\n    \"audience\": \"clinician\",\n    \"quote\": \"DIAGNOSIS Clinical Diagnosis Specimen Collection and Handling Phenotypic Diagnosis Immunodiagnosis Nucleic Acid Diagnosis MEDICAL MANAGEMENT Prophylaxis Treatment\",\n    \"page\": 1,\n    \"note\": \"Military medical textbook chapter covering clinical diagnosis and medical management.\"\n  },\n  {\n    \"doc\": \"D0483\",\n    \"audience\": \"clinician\",\n    \"quote\": \"This bulletin provides technical guidance to the preventive medicine community on the proper management of waste in field settings.\",\n    \"page\": 7,\n    \"note\": \"Army Medical Technical Bulletin (TB MED) for the preventive medicine community.\"\n  },\n  {\n    \"doc\": \"D0484\",\n    \"audience\": \"trained\",\n    \"quote\": \"While this book is intended primarily for teaching university- and college-level agricultural engineering students about rural structures and services\",\n    \"page\": 11,\n    \"note\": \"Textbook primarily for agricultural engineering students.\"\n  },\n  {\n    \"doc\": \"D0485\",\n    \"audience\": \"official\",\n    \"quote\": \"§ 58.334 Pasteurization. The milk or cream shall be pasteurized at the plant where the milk or cream is processed into the finished product\",\n    \"page\": 1,\n    \"note\": \"Text of a USDA Code of Federal Regulations section.\"\n  },\n  {\n    \"doc\": \"D0486\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Brief chapter on the Vaccine Damage Payment Scheme; extract does not state intended audience.\"\n  },\n  {\n    \"doc\": \"D0487\",\n    \"audience\": \"official\",\n    \"quote\": \"Section 4.44. Graduates A. Application A.1. General. – This code applies to subdivided glass measures of capacity, either cylindrical or conical in shape.\",\n    \"page\": 3,\n    \"note\": \"NIST Handbook 44 technical code enforced by weights and measures officials.\"\n  },\n  {\n    \"doc\": \"D0488\",\n    \"audience\": \"lay\",\n    \"quote\": \"Proper cleanup will reduce workers’ exposure to the low levels of mercury anticipated when a fluorescent bulb is accidentally broken. How Workers Can Be Exposed\",\n    \"page\": 1,\n    \"note\": \"Plain-language OSHA QuickCard telling workers how to protect themselves.\"\n  },\n  {\n    \"doc\": \"D0489\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Agroforestry newsletter issue; extract does not state its intended audience.\"\n  },\n  {\n    \"doc\": \"D0490\",\n    \"audience\": \"trained\",\n    \"quote\": \"They do require detailed site considerations and specific hydraulic analyses and structural design. Bridges should be designed to ensure that they have adequate structural capacity\",\n    \"page\": 1,\n    \"note\": \"Engineering guidance on hydraulic analysis, structural design, and inspection of bridges.\"\n  },\n  {\n    \"doc\": \"D0491\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Historic preservation brief on stained and leaded glass; extract does not state its intended audience.\"\n  },\n  {\n    \"doc\": \"D0492\",\n    \"audience\": \"official\",\n    \"quote\": \"These specifications are recommended for use by any meat product procuring activity.\",\n    \"page\": 3,\n    \"note\": \"USDA official institutional procurement specifications certified by AMS Quality Assessment Division.\"\n  },\n  {\n    \"doc\": \"D0493\",\n    \"audience\": \"lay\",\n    \"quote\": \"Finding an ax that is right for you may be as simple as replacing a bad or broken handle and reusing the head.\",\n    \"page\": 1,\n    \"note\": \"Plain-language DIY how-to guidance addressed directly to any ax user.\"\n  },\n  {\n    \"doc\": \"D0494\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Raw CSV data table of the periodic table of elements; no audience is stated.\"\n  },\n  {\n    \"doc\": \"D0495\",\n    \"audience\": \"trained\",\n    \"quote\": \"discusses Reclamation's methodology for concrete maintenance and repair and is designed to serve as a supplement for the “Standard Specifications for Repair of Concrete, M-47,” in Part II.\",\n    \"page\": 20,\n    \"note\": \"Technical engineering guide for concrete maintenance and repair practitioners.\"\n  },\n  {\n    \"doc\": \"D0496\",\n    \"audience\": \"official\",\n    \"quote\": \"The code consists of general requirements applicable to all moisture meters and specific requirements applicable only to certain types of moisture meters.\",\n    \"page\": 3,\n    \"note\": \"NIST Handbook 44 technical code enforced by weights and measures officials.\"\n  },\n  {\n    \"doc\": \"D0497\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Historic preservation brief on HVAC in historic buildings; extract does not state its intended audience.\"\n  },\n  {\n    \"doc\": \"D0498\",\n    \"audience\": \"lay\",\n    \"quote\": \"There are things you can do yourself before seeing a dentist if your tooth has been knocked out.\",\n    \"page\": 1,\n    \"note\": \"NHS plain-language first-aid advice for the general public and parents.\"\n  },\n  {\n    \"doc\": \"D0499\",\n    \"audience\": \"lay\",\n    \"quote\": \"Create a communications plan so your family will know how to connect during an emergency.\",\n    \"page\": 2,\n    \"note\": \"Flood safety guidance for the general public and families.\"\n  },\n  {\n    \"doc\": \"D0500\",\n    \"audience\": \"lay\",\n    \"quote\": \"Check with local consulting or extension service foresters before proceeding with pruning.\",\n    \"page\": 3,\n    \"note\": \"Agroforestry guidance for landowners and ranchers who consult extension foresters.\"\n  }\n]\n"
+}

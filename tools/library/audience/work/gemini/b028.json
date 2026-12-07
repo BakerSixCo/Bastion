@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "gemini",
+  "model": "gemini-4-neon-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 28,
+ "docs": [
+  "D0541",
+  "D0542",
+  "D0543",
+  "D0544",
+  "D0545",
+  "D0546",
+  "D0547",
+  "D0548",
+  "D0549",
+  "D0550",
+  "D0551",
+  "D0552",
+  "D0553",
+  "D0554",
+  "D0555",
+  "D0556",
+  "D0557",
+  "D0558",
+  "D0559",
+  "D0560"
+ ],
+ "attempts": 1,
+ "seconds": 196.3,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0541": {
+   "audience": "lay",
+   "quote": "BMPs are intended to inform people about traps and trapping systems considered to be state of the art in animal welfare and efficiency.",
+   "page": 3,
+   "note": "Informs the public and trappers first, alongside wildlife managers."
+  },
+  "D0542": {
+   "audience": "trained",
+   "quote": "Textiles are particularly susceptible to damage through microorganism growth, a problem familiar to collection managers.",
+   "page": 1,
+   "note": "Written for museum and park collection managers."
+  },
+  "D0543": {
+   "audience": "lay",
+   "quote": "slaughtering, cutting, and processing LAMB and MUTTON on the farm FARMERS' BULLETIN NO. 2152",
+   "page": 2,
+   "note": ""
+  },
+  "D0544": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Describes historic barns and NHPA mandate without stating an intended audience."
+  },
+  "D0545": {
+   "audience": "trained",
+   "quote": "it takes for_granted that the reader will be familiar with laterite soils and with the use of such forestry tools as climate maps And vegetation charts.",
+   "page": 14,
+   "note": "Peace Corps reforestation manual assuming forestry familiarity."
+  },
+  "D0546": {
+   "audience": "lay",
+   "quote": "Idaho Moose, Bighorn Sheep & Mountain Goat 2025 & 2026 Seasons & Rules Controlled Hunt Application Period April 1–30",
+   "page": 1,
+   "note": "State hunting seasons and rules booklet for hunters."
+  },
+  "D0547": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Discusses historic wood shingle roofs and specifications without naming the intended reader."
+  },
+  "D0548": {
+   "audience": "official",
+   "quote": "Therefore, the target audience includes national and subnational public health policy-makers, implementers and managers of maternal, newborn and child health programmes, health facility managers, health workers",
+   "page": 8,
+   "note": "Public health policy-makers are named first among target audiences."
+  },
+  "D0549": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Discusses grave marker care and maintenance without stating who the brief is written for."
+  },
+  "D0550": {
+   "audience": "trained",
+   "quote": "A.4. Water quality sample information Record details of any water quality samples taken during the inspection. Include information for any parameters tested.",
+   "page": 1,
+   "note": "Field sanitary inspection and water-sampling form for trained water/WASH personnel."
+  },
+  "D0551": {
+   "audience": "trained",
+   "quote": "The following check list is intended to help NIST authors review the conformity of their manuscripts with proper SI usage and the basic principles concerning quantities and units.",
+   "page": 7,
+   "note": "Guide for NIST scientific and technical authors."
+  },
+  "D0552": {
+   "audience": "trained",
+   "quote": "This series of manuals on techniques and methods (TM) describes approved scientific and data-collection procedures and standard methods for planning and executing studies and laboratory analyses.",
+   "page": 5,
+   "note": ""
+  },
+  "D0553": {
+   "audience": "trained",
+   "quote": "The Navy Electricity and Electronics Training Series (NEETS) was developed for use by personnel in many electrical and electronic-related Navy ratings.",
+   "page": 6,
+   "note": ""
+  },
+  "D0554": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Extract contains only map page headers and title, with no audience stated."
+  },
+  "D0555": {
+   "audience": "trained",
+   "quote": "One Moving Part: The Forest Service Ax Manual",
+   "page": 3,
+   "note": "Title identifies it as a Forest Service manual."
+  },
+  "D0556": {
+   "audience": "trained",
+   "quote": "The end-of-chapter Review, Check Your Understanding, and Reflection Questions are intended for homework assignments or classroom discussion; thus, student-facing answers are not provided in the book.",
+   "page": 13,
+   "note": "College classroom textbook with instructor-facing materials and guidance."
+  },
+  "D0557": {
+   "audience": "lay",
+   "quote": "QUICKTM CARD Protect Yourself Pest Control Pyrotechnics Pest control pyrotechnics are specialized explosive devices used to disperse nuisance wild animals without injuring them.",
+   "page": 1,
+   "note": "OSHA QuickCard telling workers in plain language how to protect themselves."
+  },
+  "D0558": {
+   "audience": "lay",
+   "quote": "Farmers and ranchers need to consider how to manage each acre so that it improves production without degrading the natural resource foundation",
+   "page": 1,
+   "note": ""
+  },
+  "D0559": {
+   "audience": "trained",
+   "quote": "Appendix K: Curatorial Care of Textile Objects",
+   "page": 1,
+   "note": "Museum handbook appendix for curators and museum staff."
+  },
+  "D0560": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Introduction describes soap composition, varieties, and manufacture without stating an intended audience."
+  }
+ },
+ "raw_response": "[\n  {\n    \"doc\": \"D0541\",\n    \"audience\": \"lay\",\n    \"quote\": \"BMPs are intended to inform people about traps and trapping systems considered to be state of the art in animal welfare and efficiency.\",\n    \"page\": 3,\n    \"note\": \"Informs the public and trappers first, alongside wildlife managers.\"\n  },\n  {\n    \"doc\": \"D0542\",\n    \"audience\": \"trained\",\n    \"quote\": \"Textiles are particularly susceptible to damage through microorganism growth, a problem familiar to collection managers.\",\n    \"page\": 1,\n    \"note\": \"Written for museum and park collection managers.\"\n  },\n  {\n    \"doc\": \"D0543\",\n    \"audience\": \"lay\",\n    \"quote\": \"slaughtering, cutting, and processing LAMB and MUTTON on the farm FARMERS' BULLETIN NO. 2152\",\n    \"page\": 2\n  },\n  {\n    \"doc\": \"D0544\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Describes historic barns and NHPA mandate without stating an intended audience.\"\n  },\n  {\n    \"doc\": \"D0545\",\n    \"audience\": \"trained\",\n    \"quote\": \"it takes for_granted that the reader will be familiar with laterite soils and with the use of such forestry tools as climate maps And vegetation charts.\",\n    \"page\": 14,\n    \"note\": \"Peace Corps reforestation manual assuming forestry familiarity.\"\n  },\n  {\n    \"doc\": \"D0546\",\n    \"audience\": \"lay\",\n    \"quote\": \"Idaho Moose, Bighorn Sheep & Mountain Goat 2025 & 2026 Seasons & Rules Controlled Hunt Application Period April 1–30\",\n    \"page\": 1,\n    \"note\": \"State hunting seasons and rules booklet for hunters.\"\n  },\n  {\n    \"doc\": \"D0547\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Discusses historic wood shingle roofs and specifications without naming the intended reader.\"\n  },\n  {\n    \"doc\": \"D0548\",\n    \"audience\": \"official\",\n    \"quote\": \"Therefore, the target audience includes national and subnational public health policy-makers, implementers and managers of maternal, newborn and child health programmes, health facility managers, health workers\",\n    \"page\": 8,\n    \"note\": \"Public health policy-makers are named first among target audiences.\"\n  },\n  {\n    \"doc\": \"D0549\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Discusses grave marker care and maintenance without stating who the brief is written for.\"\n  },\n  {\n    \"doc\": \"D0550\",\n    \"audience\": \"trained\",\n    \"quote\": \"A.4. Water quality sample information Record details of any water quality samples taken during the inspection. Include information for any parameters tested.\",\n    \"page\": 1,\n    \"note\": \"Field sanitary inspection and water-sampling form for trained water/WASH personnel.\"\n  },\n  {\n    \"doc\": \"D0551\",\n    \"audience\": \"trained\",\n    \"quote\": \"The following check list is intended to help NIST authors review the conformity of their manuscripts with proper SI usage and the basic principles concerning quantities and units.\",\n    \"page\": 7,\n    \"note\": \"Guide for NIST scientific and technical authors.\"\n  },\n  {\n    \"doc\": \"D0552\",\n    \"audience\": \"trained\",\n    \"quote\": \"This series of manuals on techniques and methods (TM) describes approved scientific and data-collection procedures and standard methods for planning and executing studies and laboratory analyses.\",\n    \"page\": 5\n  },\n  {\n    \"doc\": \"D0553\",\n    \"audience\": \"trained\",\n    \"quote\": \"The Navy Electricity and Electronics Training Series (NEETS) was developed for use by personnel in many electrical and electronic-related Navy ratings.\",\n    \"page\": 6\n  },\n  {\n    \"doc\": \"D0554\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Extract contains only map page headers and title, with no audience stated.\"\n  },\n  {\n    \"doc\": \"D0555\",\n    \"audience\": \"trained\",\n    \"quote\": \"One Moving Part: The Forest Service Ax Manual\",\n    \"page\": 3,\n    \"note\": \"Title identifies it as a Forest Service manual.\"\n  },\n  {\n    \"doc\": \"D0556\",\n    \"audience\": \"trained\",\n    \"quote\": \"The end-of-chapter Review, Check Your Understanding, and Reflection Questions are intended for homework assignments or classroom discussion; thus, student-facing answers are not provided in the book.\",\n    \"page\": 13,\n    \"note\": \"College classroom textbook with instructor-facing materials and guidance.\"\n  },\n  {\n    \"doc\": \"D0557\",\n    \"audience\": \"lay\",\n    \"quote\": \"QUICKTM CARD Protect Yourself Pest Control Pyrotechnics Pest control pyrotechnics are specialized explosive devices used to disperse nuisance wild animals without injuring them.\",\n    \"page\": 1,\n    \"note\": \"OSHA QuickCard telling workers in plain language how to protect themselves.\"\n  },\n  {\n    \"doc\": \"D0558\",\n    \"audience\": \"lay\",\n    \"quote\": \"Farmers and ranchers need to consider how to manage each acre so that it improves production without degrading the natural resource foundation\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0559\",\n    \"audience\": \"trained\",\n    \"quote\": \"Appendix K: Curatorial Care of Textile Objects\",\n    \"page\": 1,\n    \"note\": \"Museum handbook appendix for curators and museum staff.\"\n  },\n  {\n    \"doc\": \"D0560\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Introduction describes soap composition, varieties, and manufacture without stating an intended audience.\"\n  }\n]\n"
+}

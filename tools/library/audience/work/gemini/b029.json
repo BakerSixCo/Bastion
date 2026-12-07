@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "gemini",
+  "model": "gemini-4-neon-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 29,
+ "docs": [
+  "D0561",
+  "D0562",
+  "D0563",
+  "D0564",
+  "D0565",
+  "D0566",
+  "D0567",
+  "D0568",
+  "D0569",
+  "D0570",
+  "D0571",
+  "D0572",
+  "D0573",
+  "D0574",
+  "D0575",
+  "D0576",
+  "D0577",
+  "D0578",
+  "D0579",
+  "D0580"
+ ],
+ "attempts": 1,
+ "seconds": 229.8,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0561": {
+   "audience": "official",
+   "quote": "This publication supplements Senate Document 117−12, The Constitution of the United States of America: Analysis and Interpretation. 118th Congress F 1st Session SENATE E DOCUMENT No. 118-15",
+   "page": 1,
+   "note": "Senate Document prepared by the Congressional Research Service for Congress."
+  },
+  "D0562": {
+   "audience": "trained",
+   "quote": "this text will aid today’s, and future, mariners for years to come",
+   "page": 9,
+   "note": "Marine navigation reference manual for mariners."
+  },
+  "D0563": {
+   "audience": "clinician",
+   "quote": "Military healthcare providers have a role in responding to national events, whether terrorist attacks, natural disasters, or emerging diseases. This chapter outlines the organizational framework",
+   "page": 2,
+   "note": "Military medical publication addressing military healthcare providers."
+  },
+  "D0564": {
+   "audience": "lay",
+   "quote": "Have a Family Emergency Plan: Before an emergency happens, sit down with your family or close friends and decide how you will get in contact with each other",
+   "page": 2,
+   "note": "Hurricane safety and emergency planning guide for households and families."
+  },
+  "D0565": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Historic Yearbook of Agriculture; title, foreword, and preface extracts do not state an intended audience."
+  },
+  "D0566": {
+   "audience": "lay",
+   "quote": "Your emergency account should be based on your spending on the essentials, but you should also notice how much you spend on the non-essentials, as a financial checkup.",
+   "page": 3,
+   "note": "Plain-language personal finance guide for general readers and consumers."
+  },
+  "D0567": {
+   "audience": "lay",
+   "quote": "This guide shows you how to protect individual trees from damage or felling by beavers by using wire mesh fitted around the base of the tree",
+   "page": 1,
+   "note": "Practical guide for landowners and gardeners protecting ornamental or fruit trees."
+  },
+  "D0568": {
+   "audience": "lay",
+   "quote": "Safe Driving Practices for Employees You are your employer’s most valuable asset! The way that you drive says everything about you and your company.",
+   "page": 1,
+   "note": "Plain-language OSHA QuickCard advising workers on safe driving."
+  },
+  "D0569": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "DOE/ORNL technical conference paper on nuclear winter and civil defense; extract does not state intended audience."
+  },
+  "D0570": {
+   "audience": "trained",
+   "quote": "In determining the concepts, skills, and topics to cover, we engaged dozens of highly experienced instructors with a range of student audiences.",
+   "page": 11,
+   "note": "College mathematics textbook for instructors and college course students."
+  },
+  "D0571": {
+   "audience": "official",
+   "quote": "Section 2.24. Automatic Weighing Systems A. Application A.1. General. – This code applies to devices used to automatically weigh pre-assembled discrete loads",
+   "page": 3,
+   "note": "Official NIST Handbook 44 regulatory specifications and test code."
+  },
+  "D0572": {
+   "audience": "lay",
+   "quote": "The Toolkit is designed primarily for capacity building activities, especially for small-scale farmers and small and medium-scale entrepreneurs, and contains six interrelated modules.",
+   "page": 9,
+   "note": "Primarily for small-scale farmers and small and medium-scale entrepreneurs."
+  },
+  "D0573": {
+   "audience": "lay",
+   "quote": "Puede proteger a su familia y su hogar de incendios forestales, siguiendo estas recomendaciones de seguridad:",
+   "page": 2,
+   "note": "Spanish-language wildfire preparedness guide for families and homeowners."
+  },
+  "D0574": {
+   "audience": "lay",
+   "quote": "The Code is intended to encourage all those who care for farm animals to adopt the highest standards of husbandry.",
+   "page": 7,
+   "note": "Statutory code of husbandry recommendations addressed to farmers and stock-keepers."
+  },
+  "D0575": {
+   "audience": "trained",
+   "quote": "This Unified Facilities Criteria (UFC) has been issued to provide guidance for the design of interior electrical systems.",
+   "page": 11,
+   "note": "DoD engineering design criteria for military facilities and design professionals."
+  },
+  "D0576": {
+   "audience": "lay",
+   "quote": "Best Management Practices (BMPs) are carefully researched educational guides designed to address animal welfare and increase trappers’ efficiency and selectivity.",
+   "page": 2,
+   "note": "Educational guide written for trappers."
+  },
+  "D0577": {
+   "audience": "official",
+   "quote": "Since the establishment of Federal standards for grain under the pro-visions of the Grain Standards Act, Federal grain supervisors and federally licensed grain inspectors",
+   "page": 5,
+   "note": "Reference for Federal grain supervisors and federally licensed grain inspectors."
+  },
+  "D0578": {
+   "audience": "lay",
+   "quote": "There are things you can do to help avoid getting ill while travelling in areas where cholera is found.",
+   "page": 1,
+   "note": "Public health advice for travellers."
+  },
+  "D0579": {
+   "audience": "lay",
+   "quote": "Mitigating Heat Stress in Cattle What causes heat stress? Heat stress in cattle causes a reduction in feed intake, weight gains, milk production and breeding efficiency.",
+   "page": 1,
+   "note": "Plain-language agroforestry info sheet for beef and dairy cattle producers."
+  },
+  "D0580": {
+   "audience": "clinician",
+   "quote": "Fundamentals of Military Medicine",
+   "page": 2,
+   "note": "Military medical textbook chapter covering enlisted military medical personnel."
+  }
+ },
+ "raw_response": "[\n  {\n    \"doc\": \"D0561\",\n    \"audience\": \"official\",\n    \"quote\": \"This publication supplements Senate Document 117−12, The Constitution of the United States of America: Analysis and Interpretation. 118th Congress F 1st Session SENATE E DOCUMENT No. 118-15\",\n    \"page\": 1,\n    \"note\": \"Senate Document prepared by the Congressional Research Service for Congress.\"\n  },\n  {\n    \"doc\": \"D0562\",\n    \"audience\": \"trained\",\n    \"quote\": \"this text will aid today’s, and future, mariners for years to come\",\n    \"page\": 9,\n    \"note\": \"Marine navigation reference manual for mariners.\"\n  },\n  {\n    \"doc\": \"D0563\",\n    \"audience\": \"clinician\",\n    \"quote\": \"Military healthcare providers have a role in responding to national events, whether terrorist attacks, natural disasters, or emerging diseases. This chapter outlines the organizational framework\",\n    \"page\": 2,\n    \"note\": \"Military medical publication addressing military healthcare providers.\"\n  },\n  {\n    \"doc\": \"D0564\",\n    \"audience\": \"lay\",\n    \"quote\": \"Have a Family Emergency Plan: Before an emergency happens, sit down with your family or close friends and decide how you will get in contact with each other\",\n    \"page\": 2,\n    \"note\": \"Hurricane safety and emergency planning guide for households and families.\"\n  },\n  {\n    \"doc\": \"D0565\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Historic Yearbook of Agriculture; title, foreword, and preface extracts do not state an intended audience.\"\n  },\n  {\n    \"doc\": \"D0566\",\n    \"audience\": \"lay\",\n    \"quote\": \"Your emergency account should be based on your spending on the essentials, but you should also notice how much you spend on the non-essentials, as a financial checkup.\",\n    \"page\": 3,\n    \"note\": \"Plain-language personal finance guide for general readers and consumers.\"\n  },\n  {\n    \"doc\": \"D0567\",\n    \"audience\": \"lay\",\n    \"quote\": \"This guide shows you how to protect individual trees from damage or felling by beavers by using wire mesh fitted around the base of the tree\",\n    \"page\": 1,\n    \"note\": \"Practical guide for landowners and gardeners protecting ornamental or fruit trees.\"\n  },\n  {\n    \"doc\": \"D0568\",\n    \"audience\": \"lay\",\n    \"quote\": \"Safe Driving Practices for Employees You are your employer’s most valuable asset! The way that you drive says everything about you and your company.\",\n    \"page\": 1,\n    \"note\": \"Plain-language OSHA QuickCard advising workers on safe driving.\"\n  },\n  {\n    \"doc\": \"D0569\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"DOE/ORNL technical conference paper on nuclear winter and civil defense; extract does not state intended audience.\"\n  },\n  {\n    \"doc\": \"D0570\",\n    \"audience\": \"trained\",\n    \"quote\": \"In determining the concepts, skills, and topics to cover, we engaged dozens of highly experienced instructors with a range of student audiences.\",\n    \"page\": 11,\n    \"note\": \"College mathematics textbook for instructors and college course students.\"\n  },\n  {\n    \"doc\": \"D0571\",\n    \"audience\": \"official\",\n    \"quote\": \"Section 2.24. Automatic Weighing Systems A. Application A.1. General. – This code applies to devices used to automatically weigh pre-assembled discrete loads\",\n    \"page\": 3,\n    \"note\": \"Official NIST Handbook 44 regulatory specifications and test code.\"\n  },\n  {\n    \"doc\": \"D0572\",\n    \"audience\": \"lay\",\n    \"quote\": \"The Toolkit is designed primarily for capacity building activities, especially for small-scale farmers and small and medium-scale entrepreneurs, and contains six interrelated modules.\",\n    \"page\": 9,\n    \"note\": \"Primarily for small-scale farmers and small and medium-scale entrepreneurs.\"\n  },\n  {\n    \"doc\": \"D0573\",\n    \"audience\": \"lay\",\n    \"quote\": \"Puede proteger a su familia y su hogar de incendios forestales, siguiendo estas recomendaciones de seguridad:\",\n    \"page\": 2,\n    \"note\": \"Spanish-language wildfire preparedness guide for families and homeowners.\"\n  },\n  {\n    \"doc\": \"D0574\",\n    \"audience\": \"lay\",\n    \"quote\": \"The Code is intended to encourage all those who care for farm animals to adopt the highest standards of husbandry.\",\n    \"page\": 7,\n    \"note\": \"Statutory code of husbandry recommendations addressed to farmers and stock-keepers.\"\n  },\n  {\n    \"doc\": \"D0575\",\n    \"audience\": \"trained\",\n    \"quote\": \"This Unified Facilities Criteria (UFC) has been issued to provide guidance for the design of interior electrical systems.\",\n    \"page\": 11,\n    \"note\": \"DoD engineering design criteria for military facilities and design professionals.\"\n  },\n  {\n    \"doc\": \"D0576\",\n    \"audience\": \"lay\",\n    \"quote\": \"Best Management Practices (BMPs) are carefully researched educational guides designed to address animal welfare and increase trappers’ efficiency and selectivity.\",\n    \"page\": 2,\n    \"note\": \"Educational guide written for trappers.\"\n  },\n  {\n    \"doc\": \"D0577\",\n    \"audience\": \"official\",\n    \"quote\": \"Since the establishment of Federal standards for grain under the pro-visions of the Grain Standards Act, Federal grain supervisors and federally licensed grain inspectors\",\n    \"page\": 5,\n    \"note\": \"Reference for Federal grain supervisors and federally licensed grain inspectors.\"\n  },\n  {\n    \"doc\": \"D0578\",\n    \"audience\": \"lay\",\n    \"quote\": \"There are things you can do to help avoid getting ill while travelling in areas where cholera is found.\",\n    \"page\": 1,\n    \"note\": \"Public health advice for travellers.\"\n  },\n  {\n    \"doc\": \"D0579\",\n    \"audience\": \"lay\",\n    \"quote\": \"Mitigating Heat Stress in Cattle What causes heat stress? Heat stress in cattle causes a reduction in feed intake, weight gains, milk production and breeding efficiency.\",\n    \"page\": 1,\n    \"note\": \"Plain-language agroforestry info sheet for beef and dairy cattle producers.\"\n  },\n  {\n    \"doc\": \"D0580\",\n    \"audience\": \"clinician\",\n    \"quote\": \"Fundamentals of Military Medicine\",\n    \"page\": 2,\n    \"note\": \"Military medical textbook chapter covering enlisted military medical personnel.\"\n  }\n]\n"
+}

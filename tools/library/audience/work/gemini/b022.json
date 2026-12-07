@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "gemini",
+  "model": "gemini-4-neon-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 22,
+ "docs": [
+  "D0421",
+  "D0422",
+  "D0423",
+  "D0424",
+  "D0425",
+  "D0426",
+  "D0427",
+  "D0428",
+  "D0429",
+  "D0430",
+  "D0431",
+  "D0432",
+  "D0433",
+  "D0434",
+  "D0435",
+  "D0436",
+  "D0437",
+  "D0438",
+  "D0439",
+  "D0440"
+ ],
+ "attempts": 1,
+ "seconds": 184.8,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0421": {
+   "audience": "official",
+   "quote": "“Model Inspection Report Forms.” Modify the worksheet, package report and the box numbers to meet your agency’s needs.",
+   "page": 26,
+   "note": "Official inspection handbook and forms for weights-and-measures agencies"
+  },
+  "D0422": {
+   "audience": "trained",
+   "quote": "The text has been developed to meet the scope and sequence of most university physics courses and provides a foundation for a career in mathematics, science, or engineering.",
+   "page": 13,
+   "note": "University calculus-based physics textbook for STEM course students"
+  },
+  "D0423": {
+   "audience": "lay",
+   "quote": "The Toolkit is designed primarily for capacity building activities, especially for small-scale farmers and small and medium-scale entrepreneurs, and contains six interrelated modules.",
+   "page": 9,
+   "note": "Primary audience is small-scale farmers and small/medium entrepreneurs"
+  },
+  "D0424": {
+   "audience": "clinician",
+   "quote": "medical practitioners should be fully prepared to treat chemical warfare casualties from a variety of locations.",
+   "page": 18,
+   "note": "Military medicine publication addressing medical practitioners"
+  },
+  "D0425": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Extract includes title, license, TOC, and author bios, without stating the book's intended audience"
+  },
+  "D0426": {
+   "audience": "lay",
+   "quote": "Best Management Practices (BMPs) are carefully researched recommendations designed to address animal welfare and increase trappers’ efficiency and selectivity.",
+   "page": 2,
+   "note": "Written for trappers"
+  },
+  "D0427": {
+   "audience": "trained",
+   "quote": "What are the curator’s responsibilities for museum fire protection?",
+   "page": 1,
+   "note": "NPS Museum Handbook for museum curators and park staff"
+  },
+  "D0428": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Classification outline table only; does not state intended audience"
+  },
+  "D0429": {
+   "audience": "official",
+   "quote": "Vegetables are required as a meal component in the National School Lunch Program (NSLP) and Child and Adult Care Food Program (CACFP) lunch and supper meal pattern requirements.",
+   "page": 2,
+   "note": "Federal Child Nutrition Program meal pattern compliance requirements for participating schools and programs"
+  },
+  "D0430": {
+   "audience": "lay",
+   "quote": "Following these simple steps will help you properly put on and take off your respirator, and keep you and everyone else safe.",
+   "page": 1,
+   "note": "Plain-language OSHA worker self-protection sheet"
+  },
+  "D0431": {
+   "audience": "trained",
+   "quote": "Figure 2.5. Gift Acknowledgment Certificate NPS Museum Handbook, Part II (2000)",
+   "page": 1,
+   "note": "NPS Museum Handbook forms and instructions for museum and park staff"
+  },
+  "D0432": {
+   "audience": "trained",
+   "quote": "While this manual focuses on typical axes that the Forest Service uses today, the reader should understand that there are axes designed for other purposes.",
+   "page": 15,
+   "note": "USDA Forest Service technical tool manual for foresters and Forest Service personnel"
+  },
+  "D0433": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Extract describes historic gas station preservation and reuse without stating whether the intended audience is property owners, architects, or preservation staff"
+  },
+  "D0434": {
+   "audience": "lay",
+   "quote": "This handbook is intended to be a resource for people affected by landslides to acquire further knowledge, especially about the conditions that are unique to their neighborhoods and communities.",
+   "page": 17,
+   "note": "General-public resource for residents affected by landslides"
+  },
+  "D0435": {
+   "audience": "lay",
+   "quote": "Best Management Practices (BMPs) are carefully researched recommendations designed to address animal welfare and increase trappers’ efficiency and selectivity.",
+   "page": 2,
+   "note": "Written for trappers"
+  },
+  "D0436": {
+   "audience": "lay",
+   "quote": "Best Management Practices (BMPs) are carefully researched educational guides designed to address animal welfare and increase trappers’ efficiency and selectivity.",
+   "page": 2,
+   "note": "Written for trappers"
+  },
+  "D0437": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Extract contains only map page headers and page numbers; no audience stated"
+  },
+  "D0438": {
+   "audience": "lay",
+   "quote": "Falls from portable ladders (step, straight, combination and extension) are one of the leading causes of occupational fatalities and injuries. • Read and follow all labels/markings on the ladder.",
+   "page": 1,
+   "note": "OSHA QuickCard giving workers plain-language safety steps"
+  },
+  "D0439": {
+   "audience": "trained",
+   "quote": "The Navy Electricity and Electronics Training Series (NEETS) was developed for use by personnel in many electrical and electronic-related Navy ratings.",
+   "page": 7,
+   "note": "U.S. Navy technical training course for electrical and electronics personnel"
+  },
+  "D0440": {
+   "audience": "lay",
+   "quote": "The Toolkit is designed primarily for capacity building activities, especially for small-scale farmers and small and medium-scale entrepreneurs, and contains six interrelated modules.",
+   "page": 7,
+   "note": "Primary audience is small-scale farmers and small/medium entrepreneurs"
+  }
+ },
+ "raw_response": "[\n  {\n    \"doc\": \"D0421\",\n    \"audience\": \"official\",\n    \"quote\": \"“Model Inspection Report Forms.” Modify the worksheet, package report and the box numbers to meet your agency’s needs.\",\n    \"page\": 26,\n    \"note\": \"Official inspection handbook and forms for weights-and-measures agencies\"\n  },\n  {\n    \"doc\": \"D0422\",\n    \"audience\": \"trained\",\n    \"quote\": \"The text has been developed to meet the scope and sequence of most university physics courses and provides a foundation for a career in mathematics, science, or engineering.\",\n    \"page\": 13,\n    \"note\": \"University calculus-based physics textbook for STEM course students\"\n  },\n  {\n    \"doc\": \"D0423\",\n    \"audience\": \"lay\",\n    \"quote\": \"The Toolkit is designed primarily for capacity building activities, especially for small-scale farmers and small and medium-scale entrepreneurs, and contains six interrelated modules.\",\n    \"page\": 9,\n    \"note\": \"Primary audience is small-scale farmers and small/medium entrepreneurs\"\n  },\n  {\n    \"doc\": \"D0424\",\n    \"audience\": \"clinician\",\n    \"quote\": \"medical practitioners should be fully prepared to treat chemical warfare casualties from a variety of locations.\",\n    \"page\": 18,\n    \"note\": \"Military medicine publication addressing medical practitioners\"\n  },\n  {\n    \"doc\": \"D0425\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Extract includes title, license, TOC, and author bios, without stating the book's intended audience\"\n  },\n  {\n    \"doc\": \"D0426\",\n    \"audience\": \"lay\",\n    \"quote\": \"Best Management Practices (BMPs) are carefully researched recommendations designed to address animal welfare and increase trappers’ efficiency and selectivity.\",\n    \"page\": 2,\n    \"note\": \"Written for trappers\"\n  },\n  {\n    \"doc\": \"D0427\",\n    \"audience\": \"trained\",\n    \"quote\": \"What are the curator’s responsibilities for museum fire protection?\",\n    \"page\": 1,\n    \"note\": \"NPS Museum Handbook for museum curators and park staff\"\n  },\n  {\n    \"doc\": \"D0428\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Classification outline table only; does not state intended audience\"\n  },\n  {\n    \"doc\": \"D0429\",\n    \"audience\": \"official\",\n    \"quote\": \"Vegetables are required as a meal component in the National School Lunch Program (NSLP) and Child and Adult Care Food Program (CACFP) lunch and supper meal pattern requirements.\",\n    \"page\": 2,\n    \"note\": \"Federal Child Nutrition Program meal pattern compliance requirements for participating schools and programs\"\n  },\n  {\n    \"doc\": \"D0430\",\n    \"audience\": \"lay\",\n    \"quote\": \"Following these simple steps will help you properly put on and take off your respirator, and keep you and everyone else safe.\",\n    \"page\": 1,\n    \"note\": \"Plain-language OSHA worker self-protection sheet\"\n  },\n  {\n    \"doc\": \"D0431\",\n    \"audience\": \"trained\",\n    \"quote\": \"Figure 2.5. Gift Acknowledgment Certificate NPS Museum Handbook, Part II (2000)\",\n    \"page\": 1,\n    \"note\": \"NPS Museum Handbook forms and instructions for museum and park staff\"\n  },\n  {\n    \"doc\": \"D0432\",\n    \"audience\": \"trained\",\n    \"quote\": \"While this manual focuses on typical axes that the Forest Service uses today, the reader should understand that there are axes designed for other purposes.\",\n    \"page\": 15,\n    \"note\": \"USDA Forest Service technical tool manual for foresters and Forest Service personnel\"\n  },\n  {\n    \"doc\": \"D0433\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Extract describes historic gas station preservation and reuse without stating whether the intended audience is property owners, architects, or preservation staff\"\n  },\n  {\n    \"doc\": \"D0434\",\n    \"audience\": \"lay\",\n    \"quote\": \"This handbook is intended to be a resource for people affected by landslides to acquire further knowledge, especially about the conditions that are unique to their neighborhoods and communities.\",\n    \"page\": 17,\n    \"note\": \"General-public resource for residents affected by landslides\"\n  },\n  {\n    \"doc\": \"D0435\",\n    \"audience\": \"lay\",\n    \"quote\": \"Best Management Practices (BMPs) are carefully researched recommendations designed to address animal welfare and increase trappers’ efficiency and selectivity.\",\n    \"page\": 2,\n    \"note\": \"Written for trappers\"\n  },\n  {\n    \"doc\": \"D0436\",\n    \"audience\": \"lay\",\n    \"quote\": \"Best Management Practices (BMPs) are carefully researched educational guides designed to address animal welfare and increase trappers’ efficiency and selectivity.\",\n    \"page\": 2,\n    \"note\": \"Written for trappers\"\n  },\n  {\n    \"doc\": \"D0437\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Extract contains only map page headers and page numbers; no audience stated\"\n  },\n  {\n    \"doc\": \"D0438\",\n    \"audience\": \"lay\",\n    \"quote\": \"Falls from portable ladders (step, straight, combination and extension) are one of the leading causes of occupational fatalities and injuries. • Read and follow all labels/markings on the ladder.\",\n    \"page\": 1,\n    \"note\": \"OSHA QuickCard giving workers plain-language safety steps\"\n  },\n  {\n    \"doc\": \"D0439\",\n    \"audience\": \"trained\",\n    \"quote\": \"The Navy Electricity and Electronics Training Series (NEETS) was developed for use by personnel in many electrical and electronic-related Navy ratings.\",\n    \"page\": 7,\n    \"note\": \"U.S. Navy technical training course for electrical and electronics personnel\"\n  },\n  {\n    \"doc\": \"D0440\",\n    \"audience\": \"lay\",\n    \"quote\": \"The Toolkit is designed primarily for capacity building activities, especially for small-scale farmers and small and medium-scale entrepreneurs, and contains six interrelated modules.\",\n    \"page\": 7,\n    \"note\": \"Primary audience is small-scale farmers and small/medium entrepreneurs\"\n  }\n]\n"
+}

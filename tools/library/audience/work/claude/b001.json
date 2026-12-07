@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "claude",
+  "model": "claude-sonnet-5-5-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 1,
+ "docs": [
+  "D0001",
+  "D0002",
+  "D0003",
+  "D0004",
+  "D0005",
+  "D0006",
+  "D0007",
+  "D0008",
+  "D0009",
+  "D0010",
+  "D0011",
+  "D0012",
+  "D0013",
+  "D0014",
+  "D0015",
+  "D0016",
+  "D0017",
+  "D0018",
+  "D0019",
+  "D0020"
+ ],
+ "attempts": 1,
+ "seconds": 10.6,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0001": {
+   "audience": "lay",
+   "quote": "It is therefore a book for city people as well as for farmers.",
+   "page": 8,
+   "note": ""
+  },
+  "D0002": {
+   "audience": "official",
+   "quote": "CN labeled products provide CNP operators with a warranty against audit claims when the product is prepared according to the manufacturer’s instructions.",
+   "page": 1,
+   "note": "Addressed to Child Nutrition Program operators; no explicit audience statement"
+  },
+  "D0003": {
+   "audience": "trained",
+   "quote": "The Museum Handbook, Part II, Museum Records, tells you about the records you need to manage National Park Service (NPS) museum collections.",
+   "page": 2,
+   "note": ""
+  },
+  "D0004": {
+   "audience": "official",
+   "quote": "This code applies to rigid measures of capacity designed for general and repeated use in the measurement of solids",
+   "page": 3,
+   "note": "Specifications and tolerances code enforced by weights and measures officials"
+  },
+  "D0005": {
+   "audience": "lay",
+   "quote": "Producers practice alley cropping for a variety of reasons.",
+   "page": 1,
+   "note": "Information sheet for producers/landowners"
+  },
+  "D0006": {
+   "audience": "lay",
+   "quote": "Alternative, specialty crops provide a product for landowners and are also great for pollinators.",
+   "page": 3,
+   "note": "Notes aimed at landowners and farmers; audience not explicitly stated"
+  },
+  "D0007": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Founding legal text; no intended audience stated"
+  },
+  "D0008": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Reference tables for voyage planning; audience (mariners) not explicitly stated"
+  },
+  "D0009": {
+   "audience": "lay",
+   "quote": "If you suspect that your well may be contaminated, contact your local or state health department or agriculture extension agent for speciﬁc advice on disinfecting your well.",
+   "page": 1,
+   "note": ""
+  },
+  "D0010": {
+   "audience": "trained",
+   "quote": "resources professionals when providing tech- nical assistance to a producer in establishing and maintaining agroforestry systems",
+   "page": 1,
+   "note": ""
+  },
+  "D0011": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Technical methodology documentation; audience not stated"
+  },
+  "D0012": {
+   "audience": "trained",
+   "quote": "the examples are drawn from a broad spectrum of practical topics, including examples about college life and learning, health and medicine, retail and business, and sports and entertainment.",
+   "page": 14,
+   "note": "Student textbook; college statistics course, not medical"
+  },
+  "D0013": {
+   "audience": "official",
+   "quote": "This document is intended primarily for experts and authorities having jurisdiction in wildfire evacuation planning including:",
+   "page": 15,
+   "note": ""
+  },
+  "D0014": {
+   "audience": "lay",
+   "quote": "It is prepared primarily for American farmers, but changes in the farm population and the increasing interest of nonfarm citizens",
+   "page": 10,
+   "note": ""
+  },
+  "D0015": {
+   "audience": "lay",
+   "quote": "If your family gets drinking water from your own well, do you know if your water is safe to drink?",
+   "page": 3,
+   "note": ""
+  },
+  "D0016": {
+   "audience": "official",
+   "quote": "The operating instructions for the use of the grain moisture meter shall be readily available to the user, service technician, and weights and measures official at the place of installation.",
+   "page": 11,
+   "note": "Handbook of specifications enforced by weights and measures officials"
+  },
+  "D0017": {
+   "audience": "trained",
+   "quote": "It is described in the following sections, with some liberty taken in making minor refinements for the benefit of others wishing to use it.",
+   "page": 1,
+   "note": "Technical note for preservation professionals; audience implied"
+  },
+  "D0018": {
+   "audience": "clinician",
+   "quote": "Medical Aspects of Chemical Warfare",
+   "page": 2,
+   "note": "Textbooks of Military Medicine for medical personnel"
+  },
+  "D0019": {
+   "audience": "trained",
+   "quote": "This manual supplies engineer officers and noncommissioned officers with doctrinal tenets and technical facts concerning the use and management of soils during military construction.",
+   "page": 16,
+   "note": ""
+  },
+  "D0020": {
+   "audience": "official",
+   "quote": "Such equipment shall comply with the technical standards specified in § 15.118 and the provisions of § 15.19(d).",
+   "page": 6,
+   "note": ""
+  }
+ },
+ "raw_response": "[{\"doc\":\"D0001\",\"audience\":\"lay\",\"quote\":\"It is therefore a book for city people as well as for farmers.\",\"page\":8},\n{\"doc\":\"D0002\",\"audience\":\"official\",\"quote\":\"CN labeled products provide CNP operators with a warranty against audit claims when the product is prepared according to the manufacturer’s instructions.\",\"page\":1,\"note\":\"Addressed to Child Nutrition Program operators; no explicit audience statement\"},\n{\"doc\":\"D0003\",\"audience\":\"trained\",\"quote\":\"The Museum Handbook, Part II, Museum Records, tells you about the records you need to manage National Park Service (NPS) museum collections.\",\"page\":2},\n{\"doc\":\"D0004\",\"audience\":\"official\",\"quote\":\"This code applies to rigid measures of capacity designed for general and repeated use in the measurement of solids\",\"page\":3,\"note\":\"Specifications and tolerances code enforced by weights and measures officials\"},\n{\"doc\":\"D0005\",\"audience\":\"lay\",\"quote\":\"Producers practice alley cropping for a variety of reasons.\",\"page\":1,\"note\":\"Information sheet for producers/landowners\"},\n{\"doc\":\"D0006\",\"audience\":\"lay\",\"quote\":\"Alternative, specialty crops provide a product for landowners and are also great for pollinators.\",\"page\":3,\"note\":\"Notes aimed at landowners and farmers; audience not explicitly stated\"},\n{\"doc\":\"D0007\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Founding legal text; no intended audience stated\"},\n{\"doc\":\"D0008\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Reference tables for voyage planning; audience (mariners) not explicitly stated\"},\n{\"doc\":\"D0009\",\"audience\":\"lay\",\"quote\":\"If you suspect that your well may be contaminated, contact your local or state health department or agriculture extension agent for speciﬁc advice on disinfecting your well.\",\"page\":1},\n{\"doc\":\"D0010\",\"audience\":\"trained\",\"quote\":\"resources professionals when providing tech- nical assistance to a producer in establishing and maintaining agroforestry systems\",\"page\":1},\n{\"doc\":\"D0011\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Technical methodology documentation; audience not stated\"},\n{\"doc\":\"D0012\",\"audience\":\"trained\",\"quote\":\"the examples are drawn from a broad spectrum of practical topics, including examples about college life and learning, health and medicine, retail and business, and sports and entertainment.\",\"page\":14,\"note\":\"Student textbook; college statistics course, not medical\"},\n{\"doc\":\"D0013\",\"audience\":\"official\",\"quote\":\"This document is intended primarily for experts and authorities having jurisdiction in wildfire evacuation planning including:\",\"page\":15},\n{\"doc\":\"D0014\",\"audience\":\"lay\",\"quote\":\"It is prepared primarily for American farmers, but changes in the farm population and the increasing interest of nonfarm citizens\",\"page\":10},\n{\"doc\":\"D0015\",\"audience\":\"lay\",\"quote\":\"If your family gets drinking water from your own well, do you know if your water is safe to drink?\",\"page\":3},\n{\"doc\":\"D0016\",\"audience\":\"official\",\"quote\":\"The operating instructions for the use of the grain moisture meter shall be readily available to the user, service technician, and weights and measures official at the place of installation.\",\"page\":11,\"note\":\"Handbook of specifications enforced by weights and measures officials\"},\n{\"doc\":\"D0017\",\"audience\":\"trained\",\"quote\":\"It is described in the following sections, with some liberty taken in making minor refinements for the benefit of others wishing to use it.\",\"page\":1,\"note\":\"Technical note for preservation professionals; audience implied\"},\n{\"doc\":\"D0018\",\"audience\":\"clinician\",\"quote\":\"Medical Aspects of Chemical Warfare\",\"page\":2,\"note\":\"Textbooks of Military Medicine for medical personnel\"},\n{\"doc\":\"D0019\",\"audience\":\"trained\",\"quote\":\"This manual supplies engineer officers and noncommissioned officers with doctrinal tenets and technical facts concerning the use and management of soils during military construction.\",\"page\":16},\n{\"doc\":\"D0020\",\"audience\":\"official\",\"quote\":\"Such equipment shall comply with the technical standards specified in § 15.118 and the provisions of § 15.19(d).\",\"page\":6}]\n"
+}

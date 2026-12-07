@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "claude",
+  "model": "claude-sonnet-5-5-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 25,
+ "docs": [
+  "D0481",
+  "D0482",
+  "D0483",
+  "D0484",
+  "D0485",
+  "D0486",
+  "D0487",
+  "D0488",
+  "D0489",
+  "D0490",
+  "D0491",
+  "D0492",
+  "D0493",
+  "D0494",
+  "D0495",
+  "D0496",
+  "D0497",
+  "D0498",
+  "D0499",
+  "D0500"
+ ],
+ "attempts": 1,
+ "seconds": 27.8,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0481": {
+   "audience": "official",
+   "quote": "This code applies to any linear measure or measure of length, whether flexible or inflexible, permanently in",
+   "page": 3,
+   "note": "Weights and measures code enforced by officials"
+  },
+  "D0482": {
+   "audience": "clinician",
+   "quote": "Medical Aspects of Biological Warfare",
+   "page": 2,
+   "note": "Textbooks of Military Medicine series; audience inferred from title"
+  },
+  "D0483": {
+   "audience": "trained",
+   "quote": "This bulletin provides technical guidance to the preventive medicine community on the proper management of waste in field settings.",
+   "page": 7,
+   "note": ""
+  },
+  "D0484": {
+   "audience": "trained",
+   "quote": "While this book is intended primarily for teaching university- and college-level agricultural engineering students about rural structures and services",
+   "page": 11,
+   "note": ""
+  },
+  "D0485": {
+   "audience": "official",
+   "quote": "The milk or cream shall be pasteurized at the plant where the milk or cream is processed into the finished product",
+   "page": 1,
+   "note": "CFR regulation text"
+  },
+  "D0486": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Extract describes a payment scheme and does not state the audience"
+  },
+  "D0487": {
+   "audience": "official",
+   "quote": "This code applies to subdivided glass measures of capacity, either cylindrical or conical in shape.",
+   "page": 3,
+   "note": "Weights and measures code enforced by officials"
+  },
+  "D0488": {
+   "audience": "lay",
+   "quote": "Proper cleanup will reduce workers’ exposure to the low levels of mercury anticipated when a fluorescent bulb is accidentally broken.",
+   "page": 1,
+   "note": "Plain-language worker safety card"
+  },
+  "D0489": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Newsletter extract does not state its intended readers"
+  },
+  "D0490": {
+   "audience": "trained",
+   "quote": "Bridges should be designed to ensure that they have adequate structural capacity to support the heaviest anticipated vehicle or posted for load limits.",
+   "page": 1,
+   "note": "Engineering field guide; audience inferred from content"
+  },
+  "D0491": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Extract does not name the intended readers"
+  },
+  "D0492": {
+   "audience": "official",
+   "quote": "These specifications are recommended for use by any meat product procuring activity.",
+   "page": 3,
+   "note": "Procurement specification for purchasing agencies"
+  },
+  "D0493": {
+   "audience": "trained",
+   "quote": "Finding an ax that is right for you may be as simple as replacing a bad or broken handle and reusing the head.",
+   "page": 1,
+   "note": "Forest Service ax manual for ax users; audience inferred"
+  },
+  "D0494": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Data table with no stated audience"
+  },
+  "D0495": {
+   "audience": "trained",
+   "quote": "Part I of this Guide discusses Reclamation's methodology for concrete maintenance and repair",
+   "page": 20,
+   "note": "Technical guide by a civil engineer; audience inferred"
+  },
+  "D0496": {
+   "audience": "official",
+   "quote": "shall be readily available to the user, service technician, and weights and measures official at the place of installation",
+   "page": 8,
+   "note": "Weights and measures code enforced by officials"
+  },
+  "D0497": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Extract does not name the intended readers"
+  },
+  "D0498": {
+   "audience": "lay",
+   "quote": "There are things you can do yourself before seeing a dentist if your tooth has been knocked out.",
+   "page": 1,
+   "note": ""
+  },
+  "D0499": {
+   "audience": "lay",
+   "quote": "Create a communications plan so your family will know how to connect during an emergency.",
+   "page": 2,
+   "note": ""
+  },
+  "D0500": {
+   "audience": "lay",
+   "quote": "Check with local consulting or extension service foresters before proceeding with pruning.",
+   "page": 3,
+   "note": "Written for landowners and producers; audience inferred"
+  }
+ },
+ "raw_response": "[\n{\"doc\":\"D0481\",\"audience\":\"official\",\"quote\":\"This code applies to any linear measure or measure of length, whether flexible or inflexible, permanently in\",\"page\":3,\"note\":\"Weights and measures code enforced by officials\"},\n{\"doc\":\"D0482\",\"audience\":\"clinician\",\"quote\":\"Medical Aspects of Biological Warfare\",\"page\":2,\"note\":\"Textbooks of Military Medicine series; audience inferred from title\"},\n{\"doc\":\"D0483\",\"audience\":\"trained\",\"quote\":\"This bulletin provides technical guidance to the preventive medicine community on the proper management of waste in field settings.\",\"page\":7},\n{\"doc\":\"D0484\",\"audience\":\"trained\",\"quote\":\"While this book is intended primarily for teaching university- and college-level agricultural engineering students about rural structures and services\",\"page\":11},\n{\"doc\":\"D0485\",\"audience\":\"official\",\"quote\":\"The milk or cream shall be pasteurized at the plant where the milk or cream is processed into the finished product\",\"page\":1,\"note\":\"CFR regulation text\"},\n{\"doc\":\"D0486\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Extract describes a payment scheme and does not state the audience\"},\n{\"doc\":\"D0487\",\"audience\":\"official\",\"quote\":\"This code applies to subdivided glass measures of capacity, either cylindrical or conical in shape.\",\"page\":3,\"note\":\"Weights and measures code enforced by officials\"},\n{\"doc\":\"D0488\",\"audience\":\"lay\",\"quote\":\"Proper cleanup will reduce workers’ exposure to the low levels of mercury anticipated when a fluorescent bulb is accidentally broken.\",\"page\":1,\"note\":\"Plain-language worker safety card\"},\n{\"doc\":\"D0489\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Newsletter extract does not state its intended readers\"},\n{\"doc\":\"D0490\",\"audience\":\"trained\",\"quote\":\"Bridges should be designed to ensure that they have adequate structural capacity to support the heaviest anticipated vehicle or posted for load limits.\",\"page\":1,\"note\":\"Engineering field guide; audience inferred from content\"},\n{\"doc\":\"D0491\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Extract does not name the intended readers\"},\n{\"doc\":\"D0492\",\"audience\":\"official\",\"quote\":\"These specifications are recommended for use by any meat product procuring activity.\",\"page\":3,\"note\":\"Procurement specification for purchasing agencies\"},\n{\"doc\":\"D0493\",\"audience\":\"trained\",\"quote\":\"Finding an ax that is right for you may be as simple as replacing a bad or broken handle and reusing the head.\",\"page\":1,\"note\":\"Forest Service ax manual for ax users; audience inferred\"},\n{\"doc\":\"D0494\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Data table with no stated audience\"},\n{\"doc\":\"D0495\",\"audience\":\"trained\",\"quote\":\"Part I of this Guide discusses Reclamation's methodology for concrete maintenance and repair\",\"page\":20,\"note\":\"Technical guide by a civil engineer; audience inferred\"},\n{\"doc\":\"D0496\",\"audience\":\"official\",\"quote\":\"shall be readily available to the user, service technician, and weights and measures official at the place of installation\",\"page\":8,\"note\":\"Weights and measures code enforced by officials\"},\n{\"doc\":\"D0497\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Extract does not name the intended readers\"},\n{\"doc\":\"D0498\",\"audience\":\"lay\",\"quote\":\"There are things you can do yourself before seeing a dentist if your tooth has been knocked out.\",\"page\":1},\n{\"doc\":\"D0499\",\"audience\":\"lay\",\"quote\":\"Create a communications plan so your family will know how to connect during an emergency.\",\"page\":2},\n{\"doc\":\"D0500\",\"audience\":\"lay\",\"quote\":\"Check with local consulting or extension service foresters before proceeding with pruning.\",\"page\":3,\"note\":\"Written for landowners and producers; audience inferred\"}\n]\n"
+}

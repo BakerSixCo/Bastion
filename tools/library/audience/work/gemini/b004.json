@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "gemini",
+  "model": "gemini-4-neon-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 4,
+ "docs": [
+  "D0061",
+  "D0062",
+  "D0063",
+  "D0064",
+  "D0065",
+  "D0066",
+  "D0067",
+  "D0068",
+  "D0069",
+  "D0070",
+  "D0071",
+  "D0072",
+  "D0073",
+  "D0074",
+  "D0075",
+  "D0076",
+  "D0077",
+  "D0078",
+  "D0079",
+  "D0080"
+ ],
+ "attempts": 1,
+ "seconds": 137.5,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0061": {
+   "audience": "lay",
+   "quote": "As farmers and forest managers face extreme weather events and climate variability, they should consider plants that are likely to be resilient now and in the future.",
+   "page": 1,
+   "note": "Farmers are named first among the primary readers."
+  },
+  "D0062": {
+   "audience": "official",
+   "quote": "Who is this guideline designed for? FSIS designed this guideline for beef (including veal) slaughter establishments.",
+   "page": 2,
+   "note": "FSIS compliance guideline for regulated slaughter establishments on HACCP and STEC adulterant requirements."
+  },
+  "D0063": {
+   "audience": "lay",
+   "quote": "QUICKTM CARD Protect Yourself Respirators Respiratory protection must be worn whenever you are working in a hazardous atmosphere.",
+   "page": 1,
+   "note": "Plain-language OSHA QuickCard telling workers how to protect themselves."
+  },
+  "D0064": {
+   "audience": "lay",
+   "quote": "It's more common than many people realise and understanding how it spreads is key to protecting yourself and others.",
+   "page": 1,
+   "note": ""
+  },
+  "D0065": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "States the brief's topic and preservation guidance without naming whether readers are owners or professionals."
+  },
+  "D0066": {
+   "audience": "lay",
+   "quote": "If you are, or know of, a new farmer engaging in agroforestry, please let us know.",
+   "page": 2,
+   "note": "Directly addresses new and beginning farmers and landowners."
+  },
+  "D0067": {
+   "audience": "lay",
+   "quote": "It is written primarily to give decision makers, whether heads of families or officials responsible for transporting food to millions, practical information on aspects of nutrition",
+   "page": 15,
+   "note": "Names heads of families first alongside officials as primary readers."
+  },
+  "D0068": {
+   "audience": "lay",
+   "quote": "If you cannot get out of your apartment because of fire, smoke or if you have a disability:",
+   "page": 1,
+   "note": ""
+  },
+  "D0069": {
+   "audience": "official",
+   "quote": "A.2. Additional Code Requirements. – In addition to the requirements of this code, Electronic Livestock, Meat, and Poultry Evaluation Systems shall meet the requirements",
+   "page": 3,
+   "note": "Official NIST handbook of technical code requirements for weighing and measuring devices."
+  },
+  "D0070": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Bare classification outline of call-number ranges with no statement of intended audience."
+  },
+  "D0071": {
+   "audience": "clinician",
+   "quote": "The tool will assist tertiary health care facilities to assess their situation regarding the WHO minimum requirements for each IPC core component",
+   "page": 1,
+   "note": "Self-assessment tool for infection prevention and control teams in tertiary health care facilities."
+  },
+  "D0072": {
+   "audience": "trained",
+   "quote": "IMPORTANT MARINERS SHOULD REFER TO NGA’S MARITIME SAFETY INFORMATION WEBSITE TO OBTAIN THE MOST RECENT VERSION OF THIS PUBLICATION",
+   "page": 1,
+   "note": "Maritime navigation reference addressed to mariners."
+  },
+  "D0073": {
+   "audience": "official",
+   "quote": "(1) The State Fish and Wildlife Commission is authorized to issue, upon application, to persons desiring to take fur-bearing mammals the following licenses",
+   "page": 1,
+   "note": "State statutory text binding the agency and licensees."
+  },
+  "D0074": {
+   "audience": "lay",
+   "quote": "a decent respect to the opinions of mankind requires that they should declare the causes which impel them to the separation.",
+   "page": 1,
+   "note": "Public declaration addressed to mankind and a candid world."
+  },
+  "D0075": {
+   "audience": "lay",
+   "quote": "Draw a map or floor plan of your home. Show all windows and doors.",
+   "page": 1,
+   "note": ""
+  },
+  "D0076": {
+   "audience": "trained",
+   "quote": "The text has been developed to meet the scope and sequence of most university physics courses and provides a foundation for a career in mathematics, science, or engineering.",
+   "page": 13,
+   "note": "University textbook for students of a technical/scientific course."
+  },
+  "D0077": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Extract contains only map page headers with title and authors; no audience stated."
+  },
+  "D0078": {
+   "audience": "trained",
+   "quote": "This technical manual (TM) is intended for use as a training guide and reference text for engineer personnel",
+   "page": 13,
+   "note": ""
+  },
+  "D0079": {
+   "audience": "lay",
+   "quote": "having an emergency food supply that can last weeks or even months can be a lifeline, ensuring that you and your loved ones remain well-nourished",
+   "page": 1,
+   "note": ""
+  },
+  "D0080": {
+   "audience": "lay",
+   "quote": "The Toolkit is designed primarily for capacity building activities, especially for small-scale farmers and small and medium-scale entrepreneurs",
+   "page": 7,
+   "note": "Primary audience is small-scale farmers and small and medium-scale entrepreneurs."
+  }
+ },
+ "raw_response": "[\n  {\n    \"doc\": \"D0061\",\n    \"audience\": \"lay\",\n    \"quote\": \"As farmers and forest managers face extreme weather events and climate variability, they should consider plants that are likely to be resilient now and in the future.\",\n    \"page\": 1,\n    \"note\": \"Farmers are named first among the primary readers.\"\n  },\n  {\n    \"doc\": \"D0062\",\n    \"audience\": \"official\",\n    \"quote\": \"Who is this guideline designed for? FSIS designed this guideline for beef (including veal) slaughter establishments.\",\n    \"page\": 2,\n    \"note\": \"FSIS compliance guideline for regulated slaughter establishments on HACCP and STEC adulterant requirements.\"\n  },\n  {\n    \"doc\": \"D0063\",\n    \"audience\": \"lay\",\n    \"quote\": \"QUICKTM CARD Protect Yourself Respirators Respiratory protection must be worn whenever you are working in a hazardous atmosphere.\",\n    \"page\": 1,\n    \"note\": \"Plain-language OSHA QuickCard telling workers how to protect themselves.\"\n  },\n  {\n    \"doc\": \"D0064\",\n    \"audience\": \"lay\",\n    \"quote\": \"It's more common than many people realise and understanding how it spreads is key to protecting yourself and others.\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0065\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"States the brief's topic and preservation guidance without naming whether readers are owners or professionals.\"\n  },\n  {\n    \"doc\": \"D0066\",\n    \"audience\": \"lay\",\n    \"quote\": \"If you are, or know of, a new farmer engaging in agroforestry, please let us know.\",\n    \"page\": 2,\n    \"note\": \"Directly addresses new and beginning farmers and landowners.\"\n  },\n  {\n    \"doc\": \"D0067\",\n    \"audience\": \"lay\",\n    \"quote\": \"It is written primarily to give decision makers, whether heads of families or officials responsible for transporting food to millions, practical information on aspects of nutrition\",\n    \"page\": 15,\n    \"note\": \"Names heads of families first alongside officials as primary readers.\"\n  },\n  {\n    \"doc\": \"D0068\",\n    \"audience\": \"lay\",\n    \"quote\": \"If you cannot get out of your apartment because of fire, smoke or if you have a disability:\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0069\",\n    \"audience\": \"official\",\n    \"quote\": \"A.2. Additional Code Requirements. – In addition to the requirements of this code, Electronic Livestock, Meat, and Poultry Evaluation Systems shall meet the requirements\",\n    \"page\": 3,\n    \"note\": \"Official NIST handbook of technical code requirements for weighing and measuring devices.\"\n  },\n  {\n    \"doc\": \"D0070\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Bare classification outline of call-number ranges with no statement of intended audience.\"\n  },\n  {\n    \"doc\": \"D0071\",\n    \"audience\": \"clinician\",\n    \"quote\": \"The tool will assist tertiary health care facilities to assess their situation regarding the WHO minimum requirements for each IPC core component\",\n    \"page\": 1,\n    \"note\": \"Self-assessment tool for infection prevention and control teams in tertiary health care facilities.\"\n  },\n  {\n    \"doc\": \"D0072\",\n    \"audience\": \"trained\",\n    \"quote\": \"IMPORTANT MARINERS SHOULD REFER TO NGA’S MARITIME SAFETY INFORMATION WEBSITE TO OBTAIN THE MOST RECENT VERSION OF THIS PUBLICATION\",\n    \"page\": 1,\n    \"note\": \"Maritime navigation reference addressed to mariners.\"\n  },\n  {\n    \"doc\": \"D0073\",\n    \"audience\": \"official\",\n    \"quote\": \"(1) The State Fish and Wildlife Commission is authorized to issue, upon application, to persons desiring to take fur-bearing mammals the following licenses\",\n    \"page\": 1,\n    \"note\": \"State statutory text binding the agency and licensees.\"\n  },\n  {\n    \"doc\": \"D0074\",\n    \"audience\": \"lay\",\n    \"quote\": \"a decent respect to the opinions of mankind requires that they should declare the causes which impel them to the separation.\",\n    \"page\": 1,\n    \"note\": \"Public declaration addressed to mankind and a candid world.\"\n  },\n  {\n    \"doc\": \"D0075\",\n    \"audience\": \"lay\",\n    \"quote\": \"Draw a map or floor plan of your home. Show all windows and doors.\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0076\",\n    \"audience\": \"trained\",\n    \"quote\": \"The text has been developed to meet the scope and sequence of most university physics courses and provides a foundation for a career in mathematics, science, or engineering.\",\n    \"page\": 13,\n    \"note\": \"University textbook for students of a technical/scientific course.\"\n  },\n  {\n    \"doc\": \"D0077\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Extract contains only map page headers with title and authors; no audience stated.\"\n  },\n  {\n    \"doc\": \"D0078\",\n    \"audience\": \"trained\",\n    \"quote\": \"This technical manual (TM) is intended for use as a training guide and reference text for engineer personnel\",\n    \"page\": 13\n  },\n  {\n    \"doc\": \"D0079\",\n    \"audience\": \"lay\",\n    \"quote\": \"having an emergency food supply that can last weeks or even months can be a lifeline, ensuring that you and your loved ones remain well-nourished\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0080\",\n    \"audience\": \"lay\",\n    \"quote\": \"The Toolkit is designed primarily for capacity building activities, especially for small-scale farmers and small and medium-scale entrepreneurs\",\n    \"page\": 7,\n    \"note\": \"Primary audience is small-scale farmers and small and medium-scale entrepreneurs.\"\n  }\n]\n"
+}

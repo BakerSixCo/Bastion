@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "gemini",
+  "model": "gemini-4-neon-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 3,
+ "docs": [
+  "D0041",
+  "D0042",
+  "D0043",
+  "D0044",
+  "D0045",
+  "D0046",
+  "D0047",
+  "D0048",
+  "D0049",
+  "D0050",
+  "D0051",
+  "D0052",
+  "D0053",
+  "D0054",
+  "D0055",
+  "D0056",
+  "D0057",
+  "D0058",
+  "D0059",
+  "D0060"
+ ],
+ "attempts": 1,
+ "seconds": 343.4,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0041": {
+   "audience": "lay",
+   "quote": "U.S. History offers two types of end-of-module questions for students:",
+   "page": 18,
+   "note": "Introductory general-education textbook for students, not a vocational or professional course."
+  },
+  "D0042": {
+   "audience": "lay",
+   "quote": "With modern food dehydrators fruit leathers, banana chips, pumpkin seeds and beef jerky can all be dried year-round at home.",
+   "page": 1,
+   "note": ""
+  },
+  "D0043": {
+   "audience": "trained",
+   "quote": "IMPORTANT MARINERS SHOULD REFER TO NGA’S MARITIME SAFETY INFORMATION WEBSITE TO OBTAIN THE MOST RECENT VERSION OF THIS PUBLICATION",
+   "page": 1,
+   "note": ""
+  },
+  "D0044": {
+   "audience": "trained",
+   "quote": "You can contact the GRD Paleontology Program Coordinator, the Senior Curator of Natural History, or your regional/SO curator for advice. NPS Museum Handbook, Part I (2005)",
+   "page": 13,
+   "note": ""
+  },
+  "D0045": {
+   "audience": "lay",
+   "quote": "planning and policy, building professionals and engineers (contractors, builders, engineers, and architects), and private sector and small business",
+   "page": 10,
+   "note": "Document is FEMA P-787 catalog (mismatched from catalog title); covers multiple audiences including small businesses."
+  },
+  "D0046": {
+   "audience": "trained",
+   "quote": "LIBRARY OF CONGRESS CLASSIFICATION OUTLINE CLASS D - WORLD HISTORY AND HISTORY OF EUROPE, ASIA, AFRICA, AUSTRALIA, NEW ZEALAND, ETC.",
+   "page": 1,
+   "note": "Library classification outline plainly for librarians."
+  },
+  "D0047": {
+   "audience": "lay",
+   "quote": "Best Management Practices (BMPs) are carefully researched recommendations designed to address animal welfare and increase trappers’ efficiency and selectivity.",
+   "page": 2,
+   "note": ""
+  },
+  "D0048": {
+   "audience": "lay",
+   "quote": "Rocks are among the most basic things on Earth. They can be found just about everywhere. They do not seem very exciting at first glance.",
+   "page": 5,
+   "note": ""
+  },
+  "D0049": {
+   "audience": "trained",
+   "quote": "Preservation Assistance Division MASONRY NUMBER 3 Water Soak Cleaning of Limestone",
+   "page": 1,
+   "note": "Technical historic-preservation case study for preservation and building professionals."
+  },
+  "D0050": {
+   "audience": "trained",
+   "quote": "MCRP 3-40.3B FMFM 3-36 RADIO OPERATORS HANDBOOK U.S. Marine Corps",
+   "page": 1,
+   "note": ""
+  },
+  "D0051": {
+   "audience": "trained",
+   "quote": "LIBRARY OF CONGRESS CLASSIFICATION OUTLINE Subclass Z Subclass ZA CLASS Z - BIBLIOGRAPHY. LIBRARY SCIENCE. INFORMATION RESOURCES (GENERAL)",
+   "page": 1,
+   "note": "Library classification outline plainly for librarians."
+  },
+  "D0052": {
+   "audience": "trained",
+   "quote": "educate your clients including community members, landowners, youth, and others. They are written for the landowner and developed especially to aid you with publicity and technology transfer",
+   "page": 2,
+   "note": ""
+  },
+  "D0053": {
+   "audience": "trained",
+   "quote": "Preservarion Assistance Division METALS: NUMBER3 THE HEXAGON (Ephraim Shay House) Harbor Springs, Michigan In-Kind Replacement of Historic Stamped Metal Exterior Siding",
+   "page": 1,
+   "note": "Technical historic-preservation case study for preservation and building professionals."
+  },
+  "D0054": {
+   "audience": "lay",
+   "quote": "silvopasture systems can provide a feasible opportunity to realize multiple products from the same acreage and an opportunity for landowners to diversify their management systems and economic strategies.",
+   "page": 3,
+   "note": "Addressed to landowners/land users; p. 3 refers them to Extension or NRCS recommendations."
+  },
+  "D0055": {
+   "audience": "trained",
+   "quote": "This six-volume series of Sight Reduction Tables for Marine Navigation is designed to facilitate the practice of celestial navigation at sea",
+   "page": 4,
+   "note": ""
+  },
+  "D0056": {
+   "audience": "trained",
+   "quote": "LIBRARY OF CONGRESS CLASSIFICATION OUTLINE CLASS R - MEDICINE",
+   "page": 1,
+   "note": "Library classification outline plainly for librarians (medicine is subject, not audience)."
+  },
+  "D0057": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Extract covers title, license, partial TOC, and preface updates without stating whether the primary audience is regulators or water-system operators."
+  },
+  "D0058": {
+   "audience": "trained",
+   "quote": "The storm windows , moreover, are detailed so that almost any local mill could easily make them.",
+   "page": 3,
+   "note": "NPS Preservation Tech Note on custom historic window detailing for preservation and design professionals."
+  },
+  "D0059": {
+   "audience": "trained",
+   "quote": "This book is for ski patrolers, snow rangers, mountaineers, rescue teams, and others who encounter avalanches in work or recreation.",
+   "page": 5,
+   "note": ""
+  },
+  "D0060": {
+   "audience": "clinician",
+   "quote": "US Army Physician Assistant Handbook",
+   "page": 2,
+   "note": ""
+  }
+ },
+ "raw_response": "```json\n[\n  {\n    \"doc\": \"D0041\",\n    \"audience\": \"lay\",\n    \"quote\": \"U.S. History offers two types of end-of-module questions for students:\",\n    \"page\": 18,\n    \"note\": \"Introductory general-education textbook for students, not a vocational or professional course.\"\n  },\n  {\n    \"doc\": \"D0042\",\n    \"audience\": \"lay\",\n    \"quote\": \"With modern food dehydrators fruit leathers, banana chips, pumpkin seeds and beef jerky can all be dried year-round at home.\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0043\",\n    \"audience\": \"trained\",\n    \"quote\": \"IMPORTANT MARINERS SHOULD REFER TO NGA’S MARITIME SAFETY INFORMATION WEBSITE TO OBTAIN THE MOST RECENT VERSION OF THIS PUBLICATION\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0044\",\n    \"audience\": \"trained\",\n    \"quote\": \"You can contact the GRD Paleontology Program Coordinator, the Senior Curator of Natural History, or your regional/SO curator for advice. NPS Museum Handbook, Part I (2005)\",\n    \"page\": 13\n  },\n  {\n    \"doc\": \"D0045\",\n    \"audience\": \"lay\",\n    \"quote\": \"planning and policy, building professionals and engineers (contractors, builders, engineers, and architects), and private sector and small business\",\n    \"page\": 10,\n    \"note\": \"Document is FEMA P-787 catalog (mismatched from catalog title); covers multiple audiences including small businesses.\"\n  },\n  {\n    \"doc\": \"D0046\",\n    \"audience\": \"trained\",\n    \"quote\": \"LIBRARY OF CONGRESS CLASSIFICATION OUTLINE CLASS D - WORLD HISTORY AND HISTORY OF EUROPE, ASIA, AFRICA, AUSTRALIA, NEW ZEALAND, ETC.\",\n    \"page\": 1,\n    \"note\": \"Library classification outline plainly for librarians.\"\n  },\n  {\n    \"doc\": \"D0047\",\n    \"audience\": \"lay\",\n    \"quote\": \"Best Management Practices (BMPs) are carefully researched recommendations designed to address animal welfare and increase trappers’ efficiency and selectivity.\",\n    \"page\": 2\n  },\n  {\n    \"doc\": \"D0048\",\n    \"audience\": \"lay\",\n    \"quote\": \"Rocks are among the most basic things on Earth. They can be found just about everywhere. They do not seem very exciting at first glance.\",\n    \"page\": 5\n  },\n  {\n    \"doc\": \"D0049\",\n    \"audience\": \"trained\",\n    \"quote\": \"Preservation Assistance Division MASONRY NUMBER 3 Water Soak Cleaning of Limestone\",\n    \"page\": 1,\n    \"note\": \"Technical historic-preservation case study for preservation and building professionals.\"\n  },\n  {\n    \"doc\": \"D0050\",\n    \"audience\": \"trained\",\n    \"quote\": \"MCRP 3-40.3B FMFM 3-36 RADIO OPERATORS HANDBOOK U.S. Marine Corps\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0051\",\n    \"audience\": \"trained\",\n    \"quote\": \"LIBRARY OF CONGRESS CLASSIFICATION OUTLINE Subclass Z Subclass ZA CLASS Z - BIBLIOGRAPHY. LIBRARY SCIENCE. INFORMATION RESOURCES (GENERAL)\",\n    \"page\": 1,\n    \"note\": \"Library classification outline plainly for librarians.\"\n  },\n  {\n    \"doc\": \"D0052\",\n    \"audience\": \"trained\",\n    \"quote\": \"educate your clients including community members, landowners, youth, and others. They are written for the landowner and developed especially to aid you with publicity and technology transfer\",\n    \"page\": 2\n  },\n  {\n    \"doc\": \"D0053\",\n    \"audience\": \"trained\",\n    \"quote\": \"Preservarion Assistance Division METALS: NUMBER3 THE HEXAGON (Ephraim Shay House) Harbor Springs, Michigan In-Kind Replacement of Historic Stamped Metal Exterior Siding\",\n    \"page\": 1,\n    \"note\": \"Technical historic-preservation case study for preservation and building professionals.\"\n  },\n  {\n    \"doc\": \"D0054\",\n    \"audience\": \"lay\",\n    \"quote\": \"silvopasture systems can provide a feasible opportunity to realize multiple products from the same acreage and an opportunity for landowners to diversify their management systems and economic strategies.\",\n    \"page\": 3,\n    \"note\": \"Addressed to landowners/land users; p. 3 refers them to Extension or NRCS recommendations.\"\n  },\n  {\n    \"doc\": \"D0055\",\n    \"audience\": \"trained\",\n    \"quote\": \"This six-volume series of Sight Reduction Tables for Marine Navigation is designed to facilitate the practice of celestial navigation at sea\",\n    \"page\": 4\n  },\n  {\n    \"doc\": \"D0056\",\n    \"audience\": \"trained\",\n    \"quote\": \"LIBRARY OF CONGRESS CLASSIFICATION OUTLINE CLASS R - MEDICINE\",\n    \"page\": 1,\n    \"note\": \"Library classification outline plainly for librarians (medicine is subject, not audience).\"\n  },\n  {\n    \"doc\": \"D0057\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Extract covers title, license, partial TOC, and preface updates without stating whether the primary audience is regulators or water-system operators.\"\n  },\n  {\n    \"doc\": \"D0058\",\n    \"audience\": \"trained\",\n    \"quote\": \"The storm windows , moreover, are detailed so that almost any local mill could easily make them.\",\n    \"page\": 3,\n    \"note\": \"NPS Preservation Tech Note on custom historic window detailing for preservation and design professionals.\"\n  },\n  {\n    \"doc\": \"D0059\",\n    \"audience\": \"trained\",\n    \"quote\": \"This book is for ski patrolers, snow rangers, mountaineers, rescue teams, and others who encounter avalanches in work or recreation.\",\n    \"page\": 5\n  },\n  {\n    \"doc\": \"D0060\",\n    \"audience\": \"clinician\",\n    \"quote\": \"US Army Physician Assistant Handbook\",\n    \"page\": 2\n  }\n]\n```\n"
+}

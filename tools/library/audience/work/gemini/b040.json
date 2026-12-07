@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "gemini",
+  "model": "gemini-4-neon-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 40,
+ "docs": [
+  "D0781",
+  "D0782",
+  "D0783",
+  "D0784",
+  "D0785",
+  "D0786",
+  "D0787",
+  "D0788",
+  "D0789",
+  "D0790",
+  "D0791",
+  "D0792",
+  "D0793",
+  "D0794",
+  "D0795",
+  "D0796",
+  "D0797",
+  "D0798",
+  "D0799",
+  "D0800"
+ ],
+ "attempts": 1,
+ "seconds": 169.0,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0781": {
+   "audience": "official",
+   "quote": "When applicable, any adjusting mechanism shall be readily accessible for purposes of affixing a security seal.",
+   "page": 6,
+   "note": "Official code of device specifications and tolerances enforced by inspectors."
+  },
+  "D0782": {
+   "audience": "clinician",
+   "quote": "THE ARMY ACQUISITION CORPS: BASIC KNOWLEDGE FOR THE ARMY PHYSICIAN ASSISTANT",
+   "page": 1,
+   "note": ""
+  },
+  "D0783": {
+   "audience": "clinician",
+   "quote": "PHYSICAL FITNESS AND THE MILITARY MEDICAL OFFICER Role of the Military Medical Officer Guidance to the Commanding Officer",
+   "page": 1,
+   "note": ""
+  },
+  "D0784": {
+   "audience": "lay",
+   "quote": "Debe buscar atención médica si la herida es profunda, si no puede cerrarse por sí sola, si no puede detener la hemorragia o limpiarla o si no se cura.",
+   "page": 1,
+   "note": ""
+  },
+  "D0785": {
+   "audience": "lay",
+   "quote": "Can landowners expect more out of their windbreaks?",
+   "page": 1,
+   "note": ""
+  },
+  "D0786": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Provides general guidance to be used with qualified professionals; no specific reader group is named."
+  },
+  "D0787": {
+   "audience": "trained",
+   "quote": "This manual presents the lists of causes of death for tabulation and dissemination of mortality data by the National Center for Health Statistics (NCHS)",
+   "page": 6,
+   "note": "Technical vital statistics data preparation manual for statistical coders and researchers."
+  },
+  "D0788": {
+   "audience": "lay",
+   "quote": "This fact sheet tells you when to be concerned about wildfire smoke, who is at risk and why, and how to protect your health from smoke.",
+   "page": 1,
+   "note": ""
+  },
+  "D0789": {
+   "audience": "trained",
+   "quote": "What are the responsibilities of staff involved in developing and implementing the museum IPM plan?",
+   "page": 15,
+   "note": ""
+  },
+  "D0790": {
+   "audience": "trained",
+   "quote": "Working Trees brochures are designed to help you inform and educate your clients including community members, landowners, youth, and others.",
+   "page": 2,
+   "note": "Written for natural resource advisers and extension agents who educate landowners."
+  },
+  "D0791": {
+   "audience": "lay",
+   "quote": "Recreational boaters would continue to call the Coast Guard and any commercial facility on channel 16.",
+   "page": 1,
+   "note": "Covers recreational boaters alongside commercial vessels."
+  },
+  "D0792": {
+   "audience": "trained",
+   "quote": "The purpose of this training manual is to acquaint a Buttermaker license applicant with the topics covered in the Wisconsin Buttermaker Exam.",
+   "page": 1,
+   "note": ""
+  },
+  "D0793": {
+   "audience": "lay",
+   "quote": "After buying an NWR SAME receiver, you must program your county, parish, independent city or marine area into the radio.",
+   "page": 1,
+   "note": ""
+  },
+  "D0794": {
+   "audience": "trained",
+   "quote": "MARINERS SHOULD REFER TO NGA’S MARITIME SAFETY INFORMATION WEBSITE TO OBTAIN THE MOST RECENT VERSION OF THIS PUBLICATION",
+   "page": 1,
+   "note": ""
+  },
+  "D0795": {
+   "audience": "trained",
+   "quote": "Many requirements exist for the solution of the general astronomical or navigational triangle, for which the navigator’s needs are foremost",
+   "page": 6,
+   "note": ""
+  },
+  "D0796": {
+   "audience": "trained",
+   "quote": "The Navy Electricity and Electronics Training Series (NEETS) was developed for use by personnel in many electrical and electronic-related Navy ratings.",
+   "page": 6,
+   "note": ""
+  },
+  "D0797": {
+   "audience": "lay",
+   "quote": "It is then quite a simple operation to spray out small strips or spots to use for tree planting. Manage your herd",
+   "page": 7,
+   "note": "Addresses landowners, farmers, and livestock producers directly."
+  },
+  "D0798": {
+   "audience": "trained",
+   "quote": "The following authorities and guidelines cover curatorial health and safety in the NPS:",
+   "page": 2,
+   "note": ""
+  },
+  "D0799": {
+   "audience": "official",
+   "quote": "When applicable, the adjusting mechanism shall be readily accessible for purposes of affixing a security seal.",
+   "page": 6,
+   "note": "Official code of device specifications and tolerances enforced by inspectors."
+  },
+  "D0800": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Extract contains only map page headers and titles; no audience stated."
+  }
+ },
+ "raw_response": "[\n  {\"doc\": \"D0781\", \"audience\": \"official\", \"quote\": \"When applicable, any adjusting mechanism shall be readily accessible for purposes of affixing a security seal.\", \"page\": 6, \"note\": \"Official code of device specifications and tolerances enforced by inspectors.\"},\n  {\"doc\": \"D0782\", \"audience\": \"clinician\", \"quote\": \"THE ARMY ACQUISITION CORPS: BASIC KNOWLEDGE FOR THE ARMY PHYSICIAN ASSISTANT\", \"page\": 1},\n  {\"doc\": \"D0783\", \"audience\": \"clinician\", \"quote\": \"PHYSICAL FITNESS AND THE MILITARY MEDICAL OFFICER Role of the Military Medical Officer Guidance to the Commanding Officer\", \"page\": 1},\n  {\"doc\": \"D0784\", \"audience\": \"lay\", \"quote\": \"Debe buscar atención médica si la herida es profunda, si no puede cerrarse por sí sola, si no puede detener la hemorragia o limpiarla o si no se cura.\", \"page\": 1},\n  {\"doc\": \"D0785\", \"audience\": \"lay\", \"quote\": \"Can landowners expect more out of their windbreaks?\", \"page\": 1},\n  {\"doc\": \"D0786\", \"audience\": \"unknown\", \"quote\": \"\", \"page\": null, \"note\": \"Provides general guidance to be used with qualified professionals; no specific reader group is named.\"},\n  {\"doc\": \"D0787\", \"audience\": \"trained\", \"quote\": \"This manual presents the lists of causes of death for tabulation and dissemination of mortality data by the National Center for Health Statistics (NCHS)\", \"page\": 6, \"note\": \"Technical vital statistics data preparation manual for statistical coders and researchers.\"},\n  {\"doc\": \"D0788\", \"audience\": \"lay\", \"quote\": \"This fact sheet tells you when to be concerned about wildfire smoke, who is at risk and why, and how to protect your health from smoke.\", \"page\": 1},\n  {\"doc\": \"D0789\", \"audience\": \"trained\", \"quote\": \"What are the responsibilities of staff involved in developing and implementing the museum IPM plan?\", \"page\": 15},\n  {\"doc\": \"D0790\", \"audience\": \"trained\", \"quote\": \"Working Trees brochures are designed to help you inform and educate your clients including community members, landowners, youth, and others.\", \"page\": 2, \"note\": \"Written for natural resource advisers and extension agents who educate landowners.\"},\n  {\"doc\": \"D0791\", \"audience\": \"lay\", \"quote\": \"Recreational boaters would continue to call the Coast Guard and any commercial facility on channel 16.\", \"page\": 1, \"note\": \"Covers recreational boaters alongside commercial vessels.\"},\n  {\"doc\": \"D0792\", \"audience\": \"trained\", \"quote\": \"The purpose of this training manual is to acquaint a Buttermaker license applicant with the topics covered in the Wisconsin Buttermaker Exam.\", \"page\": 1},\n  {\"doc\": \"D0793\", \"audience\": \"lay\", \"quote\": \"After buying an NWR SAME receiver, you must program your county, parish, independent city or marine area into the radio.\", \"page\": 1},\n  {\"doc\": \"D0794\", \"audience\": \"trained\", \"quote\": \"MARINERS SHOULD REFER TO NGA’S MARITIME SAFETY INFORMATION WEBSITE TO OBTAIN THE MOST RECENT VERSION OF THIS PUBLICATION\", \"page\": 1},\n  {\"doc\": \"D0795\", \"audience\": \"trained\", \"quote\": \"Many requirements exist for the solution of the general astronomical or navigational triangle, for which the navigator’s needs are foremost\", \"page\": 6},\n  {\"doc\": \"D0796\", \"audience\": \"trained\", \"quote\": \"The Navy Electricity and Electronics Training Series (NEETS) was developed for use by personnel in many electrical and electronic-related Navy ratings.\", \"page\": 6},\n  {\"doc\": \"D0797\", \"audience\": \"lay\", \"quote\": \"It is then quite a simple operation to spray out small strips or spots to use for tree planting. Manage your herd\", \"page\": 7, \"note\": \"Addresses landowners, farmers, and livestock producers directly.\"},\n  {\"doc\": \"D0798\", \"audience\": \"trained\", \"quote\": \"The following authorities and guidelines cover curatorial health and safety in the NPS:\", \"page\": 2},\n  {\"doc\": \"D0799\", \"audience\": \"official\", \"quote\": \"When applicable, the adjusting mechanism shall be readily accessible for purposes of affixing a security seal.\", \"page\": 6, \"note\": \"Official code of device specifications and tolerances enforced by inspectors.\"},\n  {\"doc\": \"D0800\", \"audience\": \"unknown\", \"quote\": \"\", \"page\": null, \"note\": \"Extract contains only map page headers and titles; no audience stated.\"}\n]\n"
+}

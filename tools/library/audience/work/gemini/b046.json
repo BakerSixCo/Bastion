@@ -1,0 +1,70 @@
+{
+ "settings": {
+  "coder": "gemini",
+  "model": "gemini-4-neon-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 46,
+ "docs": [
+  "D0901",
+  "D0902",
+  "D0903",
+  "D0904",
+  "D0905",
+  "D0906",
+  "D0907"
+ ],
+ "attempts": 1,
+ "seconds": 122.2,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0901": {
+   "audience": "official",
+   "quote": "This test may be conducted as part of the normal inspection and test of the meter.",
+   "page": 12,
+   "note": "Official NIST Handbook 44 code of specifications and test procedures for inspecting weighing and measuring devices."
+  },
+  "D0902": {
+   "audience": "trained",
+   "quote": "Standard operating procedures (SOPs) should be developed for important O&M tasks (e.g. removing the pump for maintenance, repairing the well wall).",
+   "page": 23,
+   "note": "WHO sanitary inspection and O&M tool for water supply operators and trained field staff."
+  },
+  "D0903": {
+   "audience": "official",
+   "quote": "Is used as a guide by military public health regulators when developing local policies",
+   "page": 27,
+   "note": "Tri-Service Food Code for military public health regulators and food establishment inspections."
+  },
+  "D0904": {
+   "audience": "trained",
+   "quote": "Curator/Collections Manager/Archivist and Conservator in Object Conservation Management in the Museum",
+   "page": 10,
+   "note": "NPS Museum Handbook for museum and park staff (curators, collections managers, archivists, conservators)."
+  },
+  "D0905": {
+   "audience": "official",
+   "quote": "§ 70.1 42 CFR Ch. I (10–1–25 Edition)",
+   "page": 3,
+   "note": "Code of Federal Regulations text (42 CFR Part 70, Interstate Quarantine)."
+  },
+  "D0906": {
+   "audience": "trained",
+   "quote": "The Sight Reduction Tables for Air Navigation consist of three volumes of comprehensive tables of altitude and azimuth designed for the rapid reduction of astronomical sights in the air.",
+   "page": 2,
+   "note": "Technical celestial navigation tables for trained air navigators."
+  },
+  "D0907": {
+   "audience": "official",
+   "quote": "Seek the support of and complementarity with other agencies specialized in the area of WASH, including relevant authorities",
+   "page": 1,
+   "note": "UNHCR emergency-management and inter-agency coordination guidance for WASH in emergencies."
+  }
+ },
+ "raw_response": "[\n  {\n    \"doc\": \"D0901\",\n    \"audience\": \"official\",\n    \"quote\": \"This test may be conducted as part of the normal inspection and test of the meter.\",\n    \"page\": 12,\n    \"note\": \"Official NIST Handbook 44 code of specifications and test procedures for inspecting weighing and measuring devices.\"\n  },\n  {\n    \"doc\": \"D0902\",\n    \"audience\": \"trained\",\n    \"quote\": \"Standard operating procedures (SOPs) should be developed for important O&M tasks (e.g. removing the pump for maintenance, repairing the well wall).\",\n    \"page\": 23,\n    \"note\": \"WHO sanitary inspection and O&M tool for water supply operators and trained field staff.\"\n  },\n  {\n    \"doc\": \"D0903\",\n    \"audience\": \"official\",\n    \"quote\": \"Is used as a guide by military public health regulators when developing local policies\",\n    \"page\": 27,\n    \"note\": \"Tri-Service Food Code for military public health regulators and food establishment inspections.\"\n  },\n  {\n    \"doc\": \"D0904\",\n    \"audience\": \"trained\",\n    \"quote\": \"Curator/Collections Manager/Archivist and Conservator in Object Conservation Management in the Museum\",\n    \"page\": 10,\n    \"note\": \"NPS Museum Handbook for museum and park staff (curators, collections managers, archivists, conservators).\"\n  },\n  {\n    \"doc\": \"D0905\",\n    \"audience\": \"official\",\n    \"quote\": \"§ 70.1 42 CFR Ch. I (10–1–25 Edition)\",\n    \"page\": 3,\n    \"note\": \"Code of Federal Regulations text (42 CFR Part 70, Interstate Quarantine).\"\n  },\n  {\n    \"doc\": \"D0906\",\n    \"audience\": \"trained\",\n    \"quote\": \"The Sight Reduction Tables for Air Navigation consist of three volumes of comprehensive tables of altitude and azimuth designed for the rapid reduction of astronomical sights in the air.\",\n    \"page\": 2,\n    \"note\": \"Technical celestial navigation tables for trained air navigators.\"\n  },\n  {\n    \"doc\": \"D0907\",\n    \"audience\": \"official\",\n    \"quote\": \"Seek the support of and complementarity with other agencies specialized in the area of WASH, including relevant authorities\",\n    \"page\": 1,\n    \"note\": \"UNHCR emergency-management and inter-agency coordination guidance for WASH in emergencies.\"\n  }\n]\n"
+}

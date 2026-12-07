@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "claude",
+  "model": "claude-sonnet-5-5-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 33,
+ "docs": [
+  "D0641",
+  "D0642",
+  "D0643",
+  "D0644",
+  "D0645",
+  "D0646",
+  "D0647",
+  "D0648",
+  "D0649",
+  "D0650",
+  "D0651",
+  "D0652",
+  "D0653",
+  "D0654",
+  "D0655",
+  "D0656",
+  "D0657",
+  "D0658",
+  "D0659",
+  "D0660"
+ ],
+ "attempts": 1,
+ "seconds": 34.3,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0641": {
+   "audience": "lay",
+   "quote": "Producers are encouraged to work with a nutritionist to formulate diets with appropriate S content for their production environments.",
+   "page": 5,
+   "note": "Extension bulletin addressed to cattle producers"
+  },
+  "D0642": {
+   "audience": "official",
+   "quote": "The following procedures are used in either verifying the net quantity of contents of retail multiun",
+   "page": 3,
+   "note": "Test procedures handbook for weights and measures inspectors"
+  },
+  "D0643": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Newsletter on woody biomass; no stated audience"
+  },
+  "D0644": {
+   "audience": "official",
+   "quote": "Valves intended to prevent reversal of flow shall be automatic in operation.",
+   "page": 7,
+   "note": "Regulatory specifications enforced by inspectors"
+  },
+  "D0645": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Case study; extract does not state the audience"
+  },
+  "D0646": {
+   "audience": "lay",
+   "quote": "Do not enter any mine opening, shaft, or fenced/posted area. Treat every opening as deadly.",
+   "page": 1,
+   "note": "Safety alert for the public"
+  },
+  "D0647": {
+   "audience": "trained",
+   "quote": "nothing in the form of writing and illustrations which I might use to keep constantly be- fore my pupils while teaching them how to repair and make shoes",
+   "page": 7,
+   "note": "Preface; written for pupils in a vocational trade course"
+  },
+  "D0648": {
+   "audience": "clinician",
+   "quote": "This CPG is intended for use by VA and DoD primary care providers (PCPs) including physicians, nurse practitioners, physician assistants, nurses, pharmacists, psychologists, social workers",
+   "page": 8,
+   "note": ""
+  },
+  "D0649": {
+   "audience": "trained",
+   "quote": "provides policies and requirements for the management, preservation, protection, documentation, and access to and the use of park museum collections.",
+   "page": 3,
+   "note": "Handbook for NPS museum staff; audience is plain from the content, not stated outright"
+  },
+  "D0650": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Foreword and preface excerpts do not name a reader"
+  },
+  "D0651": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Names 'individuals and organizations interested' and environmental analysis; no clear primary audience"
+  },
+  "D0652": {
+   "audience": "trained",
+   "quote": "intended to help commercial and institutional facility owners and managers from multiple sectors understand and better manage their water use",
+   "page": 2,
+   "note": ""
+  },
+  "D0653": {
+   "audience": "trained",
+   "quote": "This chapter explains what conservation treatment is, when it is appropriate, and how to obtain the services of a professional conservator.",
+   "page": 2,
+   "note": "Handbook for NPS museum staff"
+  },
+  "D0654": {
+   "audience": "lay",
+   "quote": "Director Jim Fredericks' letter to the anglers of Idaho",
+   "page": 3,
+   "note": ""
+  },
+  "D0655": {
+   "audience": "official",
+   "quote": "These rules apply to persons who wish to participate in the Mentored Hunting Program as mentees or mentors.",
+   "page": 1,
+   "note": "Regulation text binding those persons"
+  },
+  "D0656": {
+   "audience": "lay",
+   "quote": "A BOATER’S GUIDE TO THE FEDERAL REQUIREMENTS FOR RECREATIONAL BOATS",
+   "page": 1,
+   "note": ""
+  },
+  "D0657": {
+   "audience": "trained",
+   "quote": "230,000 young workers under the age of 18 suffer work-related injuries in the United States each year.",
+   "page": 5,
+   "note": "Student manual for electrical trades; audience inferred from the file name and foreword"
+  },
+  "D0658": {
+   "audience": "trained",
+   "quote": "Peace Corps Romania Survival Romanian Language Lessons Pre-Departure On-Line Training",
+   "page": 1,
+   "note": "For Peace Corps trainees; audience inferred from the title"
+  },
+  "D0659": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Newsletter; mentions landowners but does not state the audience"
+  },
+  "D0660": {
+   "audience": "trained",
+   "quote": "This manual provides essential technical information on nonstandard fixed bridges for engineer staff officers.",
+   "page": 16,
+   "note": ""
+  }
+ },
+ "raw_response": "```json\n[\n{\"doc\":\"D0641\",\"audience\":\"lay\",\"quote\":\"Producers are encouraged to work with a nutritionist to formulate diets with appropriate S content for their production environments.\",\"page\":5,\"note\":\"Extension bulletin addressed to cattle producers\"},\n{\"doc\":\"D0642\",\"audience\":\"official\",\"quote\":\"The following procedures are used in either verifying the net quantity of contents of retail multiun\",\"page\":3,\"note\":\"Test procedures handbook for weights and measures inspectors\"},\n{\"doc\":\"D0643\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Newsletter on woody biomass; no stated audience\"},\n{\"doc\":\"D0644\",\"audience\":\"official\",\"quote\":\"Valves intended to prevent reversal of flow shall be automatic in operation.\",\"page\":7,\"note\":\"Regulatory specifications enforced by inspectors\"},\n{\"doc\":\"D0645\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Case study; extract does not state the audience\"},\n{\"doc\":\"D0646\",\"audience\":\"lay\",\"quote\":\"Do not enter any mine opening, shaft, or fenced/posted area. Treat every opening as deadly.\",\"page\":1,\"note\":\"Safety alert for the public\"},\n{\"doc\":\"D0647\",\"audience\":\"trained\",\"quote\":\"nothing in the form of writing and illustrations which I might use to keep constantly be- fore my pupils while teaching them how to repair and make shoes\",\"page\":7,\"note\":\"Preface; written for pupils in a vocational trade course\"},\n{\"doc\":\"D0648\",\"audience\":\"clinician\",\"quote\":\"This CPG is intended for use by VA and DoD primary care providers (PCPs) including physicians, nurse practitioners, physician assistants, nurses, pharmacists, psychologists, social workers\",\"page\":8},\n{\"doc\":\"D0649\",\"audience\":\"trained\",\"quote\":\"provides policies and requirements for the management, preservation, protection, documentation, and access to and the use of park museum collections.\",\"page\":3,\"note\":\"Handbook for NPS museum staff; audience is plain from the content, not stated outright\"},\n{\"doc\":\"D0650\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Foreword and preface excerpts do not name a reader\"},\n{\"doc\":\"D0651\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Names 'individuals and organizations interested' and environmental analysis; no clear primary audience\"},\n{\"doc\":\"D0652\",\"audience\":\"trained\",\"quote\":\"intended to help commercial and institutional facility owners and managers from multiple sectors understand and better manage their water use\",\"page\":2},\n{\"doc\":\"D0653\",\"audience\":\"trained\",\"quote\":\"This chapter explains what conservation treatment is, when it is appropriate, and how to obtain the services of a professional conservator.\",\"page\":2,\"note\":\"Handbook for NPS museum staff\"},\n{\"doc\":\"D0654\",\"audience\":\"lay\",\"quote\":\"Director Jim Fredericks' letter to the anglers of Idaho\",\"page\":3},\n{\"doc\":\"D0655\",\"audience\":\"official\",\"quote\":\"These rules apply to persons who wish to participate in the Mentored Hunting Program as mentees or mentors.\",\"page\":1,\"note\":\"Regulation text binding those persons\"},\n{\"doc\":\"D0656\",\"audience\":\"lay\",\"quote\":\"A BOATER’S GUIDE TO THE FEDERAL REQUIREMENTS FOR RECREATIONAL BOATS\",\"page\":1},\n{\"doc\":\"D0657\",\"audience\":\"trained\",\"quote\":\"230,000 young workers under the age of 18 suffer work-related injuries in the United States each year.\",\"page\":5,\"note\":\"Student manual for electrical trades; audience inferred from the file name and foreword\"},\n{\"doc\":\"D0658\",\"audience\":\"trained\",\"quote\":\"Peace Corps Romania Survival Romanian Language Lessons Pre-Departure On-Line Training\",\"page\":1,\"note\":\"For Peace Corps trainees; audience inferred from the title\"},\n{\"doc\":\"D0659\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Newsletter; mentions landowners but does not state the audience\"},\n{\"doc\":\"D0660\",\"audience\":\"trained\",\"quote\":\"This manual provides essential technical information on nonstandard fixed bridges for engineer staff officers.\",\"page\":16}\n]\n```\n"
+}

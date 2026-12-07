@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "gemini",
+  "model": "gemini-4-neon-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 9,
+ "docs": [
+  "D0161",
+  "D0162",
+  "D0163",
+  "D0164",
+  "D0165",
+  "D0166",
+  "D0167",
+  "D0168",
+  "D0169",
+  "D0170",
+  "D0171",
+  "D0172",
+  "D0173",
+  "D0174",
+  "D0175",
+  "D0176",
+  "D0177",
+  "D0178",
+  "D0179",
+  "D0180"
+ ],
+ "attempts": 1,
+ "seconds": 220.5,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0161": {
+   "audience": "trained",
+   "quote": "The Navy Electricity and Electronics Training Series (NEETS) was developed for use by personnel in many electrical and electronic-related Navy ratings.",
+   "page": 6,
+   "note": ""
+  },
+  "D0162": {
+   "audience": "lay",
+   "quote": "By combining annual and perennial crops that yield mulitple products and profits at different times, a landowner can use available space, time and resources more effectively.",
+   "page": 1,
+   "note": ""
+  },
+  "D0163": {
+   "audience": "official",
+   "quote": "This publication provides requirements for the program management, maintenance, inspection, test, certification, repair, alteration, operation, and/or use of weight handling equipment (WHE) owned by the Navy",
+   "page": 29,
+   "note": "Mandatory Navy program-management and compliance requirements for managers, certifying officials, and contractors."
+  },
+  "D0164": {
+   "audience": "trained",
+   "quote": "Table 13.1 Key Elements of an Erosion Control and Revegetation Plan for Road Projects",
+   "page": 3,
+   "note": ""
+  },
+  "D0165": {
+   "audience": "trained",
+   "quote": "a comprehensive review of the International Code of Signals intended to meet the present day requirements of mariners.",
+   "page": 4,
+   "note": ""
+  },
+  "D0166": {
+   "audience": "official",
+   "quote": "Pt. 97 47 CFR Ch. I (10–1–25 Edition)",
+   "page": 1,
+   "note": ""
+  },
+  "D0167": {
+   "audience": "trained",
+   "quote": "Rehabilitation Design Problem Conversion of the Mountain View Motel into apartments was problematic due to the fact that bedrooms were to be located in the former garage spaces",
+   "page": 2,
+   "note": ""
+  },
+  "D0168": {
+   "audience": "lay",
+   "quote": "SAFE STORAGE OF FIREARMS Unload it, Lock it, Store it. FOR FIREARMS OWNERS",
+   "page": 2,
+   "note": ""
+  },
+  "D0169": {
+   "audience": "trained",
+   "quote": "TECHNICAL NOTES ON DRINKING-WATER, SANITATION AND HYGIENE IN EMERGENCIES",
+   "page": 1,
+   "note": "Field technical note for WASH engineers and emergency relief practitioners."
+  },
+  "D0170": {
+   "audience": "lay",
+   "quote": "QUICKTM CARD Top/Side Handler Safety in Marine Terminals Workers in the marine cargo-handling industry are at risk of being struck by top/side handlers when working in marine terminals.",
+   "page": 1,
+   "note": ""
+  },
+  "D0171": {
+   "audience": "lay",
+   "quote": "If you use an ax properly, maintenance is fairly straightforward and simple.",
+   "page": 1,
+   "note": ""
+  },
+  "D0172": {
+   "audience": "lay",
+   "quote": "1.1 Introduction to Whole Numbers 7 1.2 Use the Language of Algebra 23 1.3 Add and Subtract Integers 42 1.4 Multiply and Divide Integers 62 1.5 Visualize Fractions",
+   "page": 7,
+   "note": "Introductory general-education math textbook, not a vocational or technical course."
+  },
+  "D0173": {
+   "audience": "trained",
+   "quote": "Preplanning allows firefighters to: • Become familiar with areas where munitions may be present.",
+   "page": 3,
+   "note": ""
+  },
+  "D0174": {
+   "audience": "trained",
+   "quote": "LIBRARY OF CONGRESS CLASSIFICATION OUTLINE CLASS K - LAW",
+   "page": 1,
+   "note": ""
+  },
+  "D0175": {
+   "audience": "trained",
+   "quote": "Agricultural Research Service Agriculture Handbook Number 66 Revised February 2016 The Commercial Storage of Fruits, Vegetables, and Florist and Nursery Stocks",
+   "page": 1,
+   "note": ""
+  },
+  "D0176": {
+   "audience": "trained",
+   "quote": "PRESERVATION Tech Notes NATJONAL PARK SERV ICE U.S. DEPARTMENT OF T HE INTERI OR WAS HINGTON, D.C. WINDOWS NUMBER4 PROTECTING WOODWORK AGAINST DECAY WITH OUT CHEMICAL PRESERVATIVES",
+   "page": 1,
+   "note": ""
+  },
+  "D0177": {
+   "audience": "trained",
+   "quote": "These factors should be evaluated for each individual design.",
+   "page": 21,
+   "note": ""
+  },
+  "D0178": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Raw tabular climate-normal data with no prose or stated audience."
+  },
+  "D0179": {
+   "audience": "trained",
+   "quote": "This publication is intended for use by military engineer project crew leaders, but it is also useful to staff-level engineers serving as liaison officers and training and educational institutions.",
+   "page": 21,
+   "note": ""
+  },
+  "D0180": {
+   "audience": "lay",
+   "quote": "Producers can plant trees in pastures to create outdoor “living barns”",
+   "page": 2,
+   "note": ""
+  }
+ },
+ "raw_response": "[\n  {\n    \"doc\": \"D0161\",\n    \"audience\": \"trained\",\n    \"quote\": \"The Navy Electricity and Electronics Training Series (NEETS) was developed for use by personnel in many electrical and electronic-related Navy ratings.\",\n    \"page\": 6\n  },\n  {\n    \"doc\": \"D0162\",\n    \"audience\": \"lay\",\n    \"quote\": \"By combining annual and perennial crops that yield mulitple products and profits at different times, a landowner can use available space, time and resources more effectively.\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0163\",\n    \"audience\": \"official\",\n    \"quote\": \"This publication provides requirements for the program management, maintenance, inspection, test, certification, repair, alteration, operation, and/or use of weight handling equipment (WHE) owned by the Navy\",\n    \"page\": 29,\n    \"note\": \"Mandatory Navy program-management and compliance requirements for managers, certifying officials, and contractors.\"\n  },\n  {\n    \"doc\": \"D0164\",\n    \"audience\": \"trained\",\n    \"quote\": \"Table 13.1 Key Elements of an Erosion Control and Revegetation Plan for Road Projects\",\n    \"page\": 3\n  },\n  {\n    \"doc\": \"D0165\",\n    \"audience\": \"trained\",\n    \"quote\": \"a comprehensive review of the International Code of Signals intended to meet the present day requirements of mariners.\",\n    \"page\": 4\n  },\n  {\n    \"doc\": \"D0166\",\n    \"audience\": \"official\",\n    \"quote\": \"Pt. 97 47 CFR Ch. I (10–1–25 Edition)\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0167\",\n    \"audience\": \"trained\",\n    \"quote\": \"Rehabilitation Design Problem Conversion of the Mountain View Motel into apartments was problematic due to the fact that bedrooms were to be located in the former garage spaces\",\n    \"page\": 2\n  },\n  {\n    \"doc\": \"D0168\",\n    \"audience\": \"lay\",\n    \"quote\": \"SAFE STORAGE OF FIREARMS Unload it, Lock it, Store it. FOR FIREARMS OWNERS\",\n    \"page\": 2\n  },\n  {\n    \"doc\": \"D0169\",\n    \"audience\": \"trained\",\n    \"quote\": \"TECHNICAL NOTES ON DRINKING-WATER, SANITATION AND HYGIENE IN EMERGENCIES\",\n    \"page\": 1,\n    \"note\": \"Field technical note for WASH engineers and emergency relief practitioners.\"\n  },\n  {\n    \"doc\": \"D0170\",\n    \"audience\": \"lay\",\n    \"quote\": \"QUICKTM CARD Top/Side Handler Safety in Marine Terminals Workers in the marine cargo-handling industry are at risk of being struck by top/side handlers when working in marine terminals.\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0171\",\n    \"audience\": \"lay\",\n    \"quote\": \"If you use an ax properly, maintenance is fairly straightforward and simple.\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0172\",\n    \"audience\": \"lay\",\n    \"quote\": \"1.1 Introduction to Whole Numbers 7 1.2 Use the Language of Algebra 23 1.3 Add and Subtract Integers 42 1.4 Multiply and Divide Integers 62 1.5 Visualize Fractions\",\n    \"page\": 7,\n    \"note\": \"Introductory general-education math textbook, not a vocational or technical course.\"\n  },\n  {\n    \"doc\": \"D0173\",\n    \"audience\": \"trained\",\n    \"quote\": \"Preplanning allows firefighters to: • Become familiar with areas where munitions may be present.\",\n    \"page\": 3\n  },\n  {\n    \"doc\": \"D0174\",\n    \"audience\": \"trained\",\n    \"quote\": \"LIBRARY OF CONGRESS CLASSIFICATION OUTLINE CLASS K - LAW\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0175\",\n    \"audience\": \"trained\",\n    \"quote\": \"Agricultural Research Service Agriculture Handbook Number 66 Revised February 2016 The Commercial Storage of Fruits, Vegetables, and Florist and Nursery Stocks\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0176\",\n    \"audience\": \"trained\",\n    \"quote\": \"PRESERVATION Tech Notes NATJONAL PARK SERV ICE U.S. DEPARTMENT OF T HE INTERI OR WAS HINGTON, D.C. WINDOWS NUMBER4 PROTECTING WOODWORK AGAINST DECAY WITH OUT CHEMICAL PRESERVATIVES\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0177\",\n    \"audience\": \"trained\",\n    \"quote\": \"These factors should be evaluated for each individual design.\",\n    \"page\": 21\n  },\n  {\n    \"doc\": \"D0178\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Raw tabular climate-normal data with no prose or stated audience.\"\n  },\n  {\n    \"doc\": \"D0179\",\n    \"audience\": \"trained\",\n    \"quote\": \"This publication is intended for use by military engineer project crew leaders, but it is also useful to staff-level engineers serving as liaison officers and training and educational institutions.\",\n    \"page\": 21\n  },\n  {\n    \"doc\": \"D0180\",\n    \"audience\": \"lay\",\n    \"quote\": \"Producers can plant trees in pastures to create outdoor “living barns”\",\n    \"page\": 2\n  }\n]\n"
+}

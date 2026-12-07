@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "gemini",
+  "model": "gemini-4-neon-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 17,
+ "docs": [
+  "D0321",
+  "D0322",
+  "D0323",
+  "D0324",
+  "D0325",
+  "D0326",
+  "D0327",
+  "D0328",
+  "D0329",
+  "D0330",
+  "D0331",
+  "D0332",
+  "D0333",
+  "D0334",
+  "D0335",
+  "D0336",
+  "D0337",
+  "D0338",
+  "D0339",
+  "D0340"
+ ],
+ "attempts": 1,
+ "seconds": 183.7,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0321": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Case study of historic storm window retrofitting; extract does not state intended audience."
+  },
+  "D0322": {
+   "audience": "lay",
+   "quote": "What Do You Need To Know? • As part of the ongoing NWS Hazard Simplification Project, the NWS is acting upon data collected during public and partner engagements",
+   "page": 1,
+   "note": "Plain-language NWS public factsheet on renamed heat watches and warnings."
+  },
+  "D0323": {
+   "audience": "official",
+   "quote": "which directs the Secretary of the Interior to \"develop and make available to Federal agencies and State and local governments information concerning professional methods and tech-",
+   "page": 8,
+   "note": "Prepared to provide technical preservation information to federal, state, and local governments."
+  },
+  "D0324": {
+   "audience": "lay",
+   "quote": "If you have been diagnosed with high blood pressure, it is important that you continue your treatment plan.",
+   "page": 1,
+   "note": "Patient-facing health guidance."
+  },
+  "D0325": {
+   "audience": "trained",
+   "quote": "contractors, and Federal agency managers in identifying the causes of ornamental plaster failure, specifying repair and replacement techniques and engaging qualified professionals to do the work.",
+   "page": 3,
+   "note": "Names contractors first among intended readers in extract."
+  },
+  "D0326": {
+   "audience": "official",
+   "quote": "allowable difference. The amount, by which the actual quantity in the package may differ from the declared quantity.",
+   "page": 3,
+   "note": "Glossary for official weights-and-measures package inspection handbook (NIST Handbook 133)."
+  },
+  "D0327": {
+   "audience": "trained",
+   "quote": "Despite the use of plans and written descriptions, many clients still have difficulty conceptualizing what a proposed activity will look like on their landscape after it has matured.",
+   "page": 1,
+   "note": "Agroforestry planning tool for advisers and foresters working with clients."
+  },
+  "D0328": {
+   "audience": "trained",
+   "quote": "Is this right for operators you may work with? Be sure to get a copy of our new Working Trees for Treating Waste brochure",
+   "page": 2,
+   "note": "Agroforestry newsletter addressing advisers who work with farm operators."
+  },
+  "D0329": {
+   "audience": "trained",
+   "quote": "LIBRARY OF CONGRESS CLASSIFICATION OUTLINE CLASS G - GEOGRAPHY. ANTHROPOLOGY. RECREATION",
+   "page": 1,
+   "note": "Library classification schedule outline for librarians."
+  },
+  "D0330": {
+   "audience": "lay",
+   "quote": "Never repair electrical cords or equipment unless qualified and authorized. • Have a qualified electrician inspect electrical equipment that has gotten wet before energizing it.",
+   "page": 1,
+   "note": "Plain-language OSHA QuickCard on electrical safety for general workers."
+  },
+  "D0331": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Case study of a metal cornice restoration; extract does not state intended audience."
+  },
+  "D0332": {
+   "audience": "trained",
+   "quote": "strategies and technologies developed by Peace Corps VOlunteers, their co-workers, and their counterparts could be made available to the wide range of development organizations",
+   "page": 3,
+   "note": "Peace Corps ICE reprint for volunteers, development organizations, and teachers."
+  },
+  "D0333": {
+   "audience": "lay",
+   "quote": "If you or someone you care about must venture outdoors during extreme cold this winter, dress in layers. Cover exposed skin to reduce your risk of frostbite or hypothermia.",
+   "page": 1,
+   "note": "Public extreme-cold safety guidance."
+  },
+  "D0334": {
+   "audience": "official",
+   "quote": "This guidance provides health protection organisations in England with principles to support local health protection system responses to outbreaks of communicable disease.",
+   "page": 1,
+   "note": "Outbreak management guidance for public health authorities and local health protection agencies."
+  },
+  "D0335": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Eclipse map pages with only title and author headers; no audience stated."
+  },
+  "D0336": {
+   "audience": "lay",
+   "quote": "Food Safety and Risk Reduction for Deer Processors Processing wild game, particularly deer, can be a profitable business.",
+   "page": 1,
+   "note": "Extension guide for small-business custom deer processors."
+  },
+  "D0337": {
+   "audience": "official",
+   "quote": "The code consists of general requirements applicable to all NIR analyzers and specific requirements applicable only to certain types of NIR analyzers, grain types, or grain constituents.",
+   "page": 3,
+   "note": "Official NIST Handbook 44 technical requirements code enforced by weights-and-measures inspectors."
+  },
+  "D0338": {
+   "audience": "clinician",
+   "quote": "Care provided to Military Working Dogs (MWDs) in an operational environment may be provided by veterinary and human healthcare providers.",
+   "page": 2,
+   "note": "Military clinical practice guideline for veterinary and human healthcare providers."
+  },
+  "D0339": {
+   "audience": "trained",
+   "quote": "You may then include the graphic on your syllabus, present it in your first course meeting, or create a handout for students.",
+   "page": 23,
+   "note": "College economics textbook and course material for instructors and students."
+  },
+  "D0340": {
+   "audience": "trained",
+   "quote": "With appropriate training by a conservator, collections management staff can be trained to coat metals with wax.",
+   "page": 12,
+   "note": "Museum curatorial care handbook for collections management staff."
+  }
+ },
+ "raw_response": "[\n  {\n    \"doc\": \"D0321\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Case study of historic storm window retrofitting; extract does not state intended audience.\"\n  },\n  {\n    \"doc\": \"D0322\",\n    \"audience\": \"lay\",\n    \"quote\": \"What Do You Need To Know? • As part of the ongoing NWS Hazard Simplification Project, the NWS is acting upon data collected during public and partner engagements\",\n    \"page\": 1,\n    \"note\": \"Plain-language NWS public factsheet on renamed heat watches and warnings.\"\n  },\n  {\n    \"doc\": \"D0323\",\n    \"audience\": \"official\",\n    \"quote\": \"which directs the Secretary of the Interior to \\\"develop and make available to Federal agencies and State and local governments information concerning professional methods and tech-\",\n    \"page\": 8,\n    \"note\": \"Prepared to provide technical preservation information to federal, state, and local governments.\"\n  },\n  {\n    \"doc\": \"D0324\",\n    \"audience\": \"lay\",\n    \"quote\": \"If you have been diagnosed with high blood pressure, it is important that you continue your treatment plan.\",\n    \"page\": 1,\n    \"note\": \"Patient-facing health guidance.\"\n  },\n  {\n    \"doc\": \"D0325\",\n    \"audience\": \"trained\",\n    \"quote\": \"contractors, and Federal agency managers in identifying the causes of ornamental plaster failure, specifying repair and replacement techniques and engaging qualified professionals to do the work.\",\n    \"page\": 3,\n    \"note\": \"Names contractors first among intended readers in extract.\"\n  },\n  {\n    \"doc\": \"D0326\",\n    \"audience\": \"official\",\n    \"quote\": \"allowable difference. The amount, by which the actual quantity in the package may differ from the declared quantity.\",\n    \"page\": 3,\n    \"note\": \"Glossary for official weights-and-measures package inspection handbook (NIST Handbook 133).\"\n  },\n  {\n    \"doc\": \"D0327\",\n    \"audience\": \"trained\",\n    \"quote\": \"Despite the use of plans and written descriptions, many clients still have difficulty conceptualizing what a proposed activity will look like on their landscape after it has matured.\",\n    \"page\": 1,\n    \"note\": \"Agroforestry planning tool for advisers and foresters working with clients.\"\n  },\n  {\n    \"doc\": \"D0328\",\n    \"audience\": \"trained\",\n    \"quote\": \"Is this right for operators you may work with? Be sure to get a copy of our new Working Trees for Treating Waste brochure\",\n    \"page\": 2,\n    \"note\": \"Agroforestry newsletter addressing advisers who work with farm operators.\"\n  },\n  {\n    \"doc\": \"D0329\",\n    \"audience\": \"trained\",\n    \"quote\": \"LIBRARY OF CONGRESS CLASSIFICATION OUTLINE CLASS G - GEOGRAPHY. ANTHROPOLOGY. RECREATION\",\n    \"page\": 1,\n    \"note\": \"Library classification schedule outline for librarians.\"\n  },\n  {\n    \"doc\": \"D0330\",\n    \"audience\": \"lay\",\n    \"quote\": \"Never repair electrical cords or equipment unless qualified and authorized. • Have a qualified electrician inspect electrical equipment that has gotten wet before energizing it.\",\n    \"page\": 1,\n    \"note\": \"Plain-language OSHA QuickCard on electrical safety for general workers.\"\n  },\n  {\n    \"doc\": \"D0331\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Case study of a metal cornice restoration; extract does not state intended audience.\"\n  },\n  {\n    \"doc\": \"D0332\",\n    \"audience\": \"trained\",\n    \"quote\": \"strategies and technologies developed by Peace Corps VOlunteers, their co-workers, and their counterparts could be made available to the wide range of development organizations\",\n    \"page\": 3,\n    \"note\": \"Peace Corps ICE reprint for volunteers, development organizations, and teachers.\"\n  },\n  {\n    \"doc\": \"D0333\",\n    \"audience\": \"lay\",\n    \"quote\": \"If you or someone you care about must venture outdoors during extreme cold this winter, dress in layers. Cover exposed skin to reduce your risk of frostbite or hypothermia.\",\n    \"page\": 1,\n    \"note\": \"Public extreme-cold safety guidance.\"\n  },\n  {\n    \"doc\": \"D0334\",\n    \"audience\": \"official\",\n    \"quote\": \"This guidance provides health protection organisations in England with principles to support local health protection system responses to outbreaks of communicable disease.\",\n    \"page\": 1,\n    \"note\": \"Outbreak management guidance for public health authorities and local health protection agencies.\"\n  },\n  {\n    \"doc\": \"D0335\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Eclipse map pages with only title and author headers; no audience stated.\"\n  },\n  {\n    \"doc\": \"D0336\",\n    \"audience\": \"lay\",\n    \"quote\": \"Food Safety and Risk Reduction for Deer Processors Processing wild game, particularly deer, can be a profitable business.\",\n    \"page\": 1,\n    \"note\": \"Extension guide for small-business custom deer processors.\"\n  },\n  {\n    \"doc\": \"D0337\",\n    \"audience\": \"official\",\n    \"quote\": \"The code consists of general requirements applicable to all NIR analyzers and specific requirements applicable only to certain types of NIR analyzers, grain types, or grain constituents.\",\n    \"page\": 3,\n    \"note\": \"Official NIST Handbook 44 technical requirements code enforced by weights-and-measures inspectors.\"\n  },\n  {\n    \"doc\": \"D0338\",\n    \"audience\": \"clinician\",\n    \"quote\": \"Care provided to Military Working Dogs (MWDs) in an operational environment may be provided by veterinary and human healthcare providers.\",\n    \"page\": 2,\n    \"note\": \"Military clinical practice guideline for veterinary and human healthcare providers.\"\n  },\n  {\n    \"doc\": \"D0339\",\n    \"audience\": \"trained\",\n    \"quote\": \"You may then include the graphic on your syllabus, present it in your first course meeting, or create a handout for students.\",\n    \"page\": 23,\n    \"note\": \"College economics textbook and course material for instructors and students.\"\n  },\n  {\n    \"doc\": \"D0340\",\n    \"audience\": \"trained\",\n    \"quote\": \"With appropriate training by a conservator, collections management staff can be trained to coat metals with wax.\",\n    \"page\": 12,\n    \"note\": \"Museum curatorial care handbook for collections management staff.\"\n  }\n]\n"
+}

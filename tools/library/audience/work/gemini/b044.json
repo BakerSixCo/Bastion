@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "gemini",
+  "model": "gemini-4-neon-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 44,
+ "docs": [
+  "D0861",
+  "D0862",
+  "D0863",
+  "D0864",
+  "D0865",
+  "D0866",
+  "D0867",
+  "D0868",
+  "D0869",
+  "D0870",
+  "D0871",
+  "D0872",
+  "D0873",
+  "D0874",
+  "D0875",
+  "D0876",
+  "D0877",
+  "D0878",
+  "D0879",
+  "D0880"
+ ],
+ "attempts": 1,
+ "seconds": 259.3,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0861": {
+   "audience": "official",
+   "quote": "A.1. General. – This code applies to odometers that are used or are to be used to determine the charges for rent or hire",
+   "page": 3,
+   "note": "Official NIST Handbook 44 code of specifications and test procedures."
+  },
+  "D0862": {
+   "audience": "trained",
+   "quote": "The Navy Electricity and Electronics Training Series (NEETS) was developed for use by personnel in many electrical and electronic-related Navy ratings.",
+   "page": 7,
+   "note": ""
+  },
+  "D0863": {
+   "audience": "clinician",
+   "quote": "US Army Physician Assistant Handbook",
+   "page": 2,
+   "note": ""
+  },
+  "D0864": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Technical brief on repairing historic steel windows; extract does not state or make plain the intended reader."
+  },
+  "D0865": {
+   "audience": "lay",
+   "quote": "Contact your local state forester or consulting forester to show you how to use the prism to determine basal area.",
+   "page": 5,
+   "note": "Addresses landowners/farmers directly and advises contacting a forester for help."
+  },
+  "D0866": {
+   "audience": "trained",
+   "quote": "Technical Manual No. 3-34.51 (5-581B) *TM 3-34.51 (TM 5-581B) Headquarters Department of the Army",
+   "page": 3,
+   "note": "U.S. Army technical manual."
+  },
+  "D0867": {
+   "audience": "official",
+   "quote": "Section 5.55. Timing Devices A. Application A.1. General. – This code applies to devices used to measure time during which services are being dispensed",
+   "page": 3,
+   "note": "Official NIST Handbook 44 code of specifications."
+  },
+  "D0868": {
+   "audience": "trained",
+   "quote": "Road engineers doing basic hydraulic design should become familiar with it and its applications.",
+   "page": 1,
+   "note": ""
+  },
+  "D0869": {
+   "audience": "official",
+   "quote": "The Judicial power of the United States shall not be construed to extend to any suit in law or equity",
+   "page": 1,
+   "note": "Constitutional amendment text legally binding government institutions."
+  },
+  "D0870": {
+   "audience": "trained",
+   "quote": "The principal audience for TC 3-20.40 is all members of the profession of arms.",
+   "page": 29,
+   "note": ""
+  },
+  "D0871": {
+   "audience": "official",
+   "quote": "Section 3.36. Water Meters A. Application A.1. General. – This code applies to devices used for the measurement of water",
+   "page": 3,
+   "note": "Official NIST Handbook 44 code of specifications and test procedures."
+  },
+  "D0872": {
+   "audience": "trained",
+   "quote": "LIBRARY OF CONGRESS CLASSIFICATION OUTLINE CLASS L - EDUCATION",
+   "page": 1,
+   "note": "Library classification schedule for librarians and researchers."
+  },
+  "D0873": {
+   "audience": "clinician",
+   "quote": "Information for healthcare professionals",
+   "page": 1,
+   "note": ""
+  },
+  "D0874": {
+   "audience": "lay",
+   "quote": "This Brief outlines a three-step approach that can be used by anyone",
+   "page": 1,
+   "note": ""
+  },
+  "D0875": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Agroforestry Note on short-rotation woody crops; extract refers to landowners in the third person and does not state whether it is written for landowners or advisers."
+  },
+  "D0876": {
+   "audience": "official",
+   "quote": "Plugs, Cords and Power Supply (see 29 CFR 1910, Subpart S) • Employers must ensure that all live parts on reefer units are suitably guarded",
+   "page": 1,
+   "note": "Primarily states employers' legal duties under OSHA standards."
+  },
+  "D0877": {
+   "audience": "trained",
+   "quote": "Part 637 Environmental Engineering National Engineering Handbook Chapter 2 Composting",
+   "page": 1,
+   "note": "USDA NRCS engineering handbook for engineers."
+  },
+  "D0878": {
+   "audience": "clinician",
+   "quote": "PERFORMANCE NUTRITION AND THE MILITARY MEDICAL OFFICER Role of the Military Medical Officer Guidance to Commanding Officer",
+   "page": 1,
+   "note": ""
+  },
+  "D0879": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Case study of historic window replacement; extract does not state or make plain the intended audience."
+  },
+  "D0880": {
+   "audience": "lay",
+   "quote": "For all but the simplest projects, hiring a team of preservation specialists is recommended",
+   "page": 1,
+   "note": "Written for non-specialist building owners who may hire preservation specialists."
+  }
+ },
+ "raw_response": "[\n  {\n    \"doc\": \"D0861\",\n    \"audience\": \"official\",\n    \"quote\": \"A.1. General. – This code applies to odometers that are used or are to be used to determine the charges for rent or hire\",\n    \"page\": 3,\n    \"note\": \"Official NIST Handbook 44 code of specifications and test procedures.\"\n  },\n  {\n    \"doc\": \"D0862\",\n    \"audience\": \"trained\",\n    \"quote\": \"The Navy Electricity and Electronics Training Series (NEETS) was developed for use by personnel in many electrical and electronic-related Navy ratings.\",\n    \"page\": 7\n  },\n  {\n    \"doc\": \"D0863\",\n    \"audience\": \"clinician\",\n    \"quote\": \"US Army Physician Assistant Handbook\",\n    \"page\": 2\n  },\n  {\n    \"doc\": \"D0864\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Technical brief on repairing historic steel windows; extract does not state or make plain the intended reader.\"\n  },\n  {\n    \"doc\": \"D0865\",\n    \"audience\": \"lay\",\n    \"quote\": \"Contact your local state forester or consulting forester to show you how to use the prism to determine basal area.\",\n    \"page\": 5,\n    \"note\": \"Addresses landowners/farmers directly and advises contacting a forester for help.\"\n  },\n  {\n    \"doc\": \"D0866\",\n    \"audience\": \"trained\",\n    \"quote\": \"Technical Manual No. 3-34.51 (5-581B) *TM 3-34.51 (TM 5-581B) Headquarters Department of the Army\",\n    \"page\": 3,\n    \"note\": \"U.S. Army technical manual.\"\n  },\n  {\n    \"doc\": \"D0867\",\n    \"audience\": \"official\",\n    \"quote\": \"Section 5.55. Timing Devices A. Application A.1. General. – This code applies to devices used to measure time during which services are being dispensed\",\n    \"page\": 3,\n    \"note\": \"Official NIST Handbook 44 code of specifications.\"\n  },\n  {\n    \"doc\": \"D0868\",\n    \"audience\": \"trained\",\n    \"quote\": \"Road engineers doing basic hydraulic design should become familiar with it and its applications.\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0869\",\n    \"audience\": \"official\",\n    \"quote\": \"The Judicial power of the United States shall not be construed to extend to any suit in law or equity\",\n    \"page\": 1,\n    \"note\": \"Constitutional amendment text legally binding government institutions.\"\n  },\n  {\n    \"doc\": \"D0870\",\n    \"audience\": \"trained\",\n    \"quote\": \"The principal audience for TC 3-20.40 is all members of the profession of arms.\",\n    \"page\": 29\n  },\n  {\n    \"doc\": \"D0871\",\n    \"audience\": \"official\",\n    \"quote\": \"Section 3.36. Water Meters A. Application A.1. General. – This code applies to devices used for the measurement of water\",\n    \"page\": 3,\n    \"note\": \"Official NIST Handbook 44 code of specifications and test procedures.\"\n  },\n  {\n    \"doc\": \"D0872\",\n    \"audience\": \"trained\",\n    \"quote\": \"LIBRARY OF CONGRESS CLASSIFICATION OUTLINE CLASS L - EDUCATION\",\n    \"page\": 1,\n    \"note\": \"Library classification schedule for librarians and researchers.\"\n  },\n  {\n    \"doc\": \"D0873\",\n    \"audience\": \"clinician\",\n    \"quote\": \"Information for healthcare professionals\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0874\",\n    \"audience\": \"lay\",\n    \"quote\": \"This Brief outlines a three-step approach that can be used by anyone\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0875\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Agroforestry Note on short-rotation woody crops; extract refers to landowners in the third person and does not state whether it is written for landowners or advisers.\"\n  },\n  {\n    \"doc\": \"D0876\",\n    \"audience\": \"official\",\n    \"quote\": \"Plugs, Cords and Power Supply (see 29 CFR 1910, Subpart S) • Employers must ensure that all live parts on reefer units are suitably guarded\",\n    \"page\": 1,\n    \"note\": \"Primarily states employers' legal duties under OSHA standards.\"\n  },\n  {\n    \"doc\": \"D0877\",\n    \"audience\": \"trained\",\n    \"quote\": \"Part 637 Environmental Engineering National Engineering Handbook Chapter 2 Composting\",\n    \"page\": 1,\n    \"note\": \"USDA NRCS engineering handbook for engineers.\"\n  },\n  {\n    \"doc\": \"D0878\",\n    \"audience\": \"clinician\",\n    \"quote\": \"PERFORMANCE NUTRITION AND THE MILITARY MEDICAL OFFICER Role of the Military Medical Officer Guidance to Commanding Officer\",\n    \"page\": 1\n  },\n  {\n    \"doc\": \"D0879\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Case study of historic window replacement; extract does not state or make plain the intended audience.\"\n  },\n  {\n    \"doc\": \"D0880\",\n    \"audience\": \"lay\",\n    \"quote\": \"For all but the simplest projects, hiring a team of preservation specialists is recommended\",\n    \"page\": 1,\n    \"note\": \"Written for non-specialist building owners who may hire preservation specialists.\"\n  }\n]\n"
+}

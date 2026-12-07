@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "gemini",
+  "model": "gemini-4-neon-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 5,
+ "docs": [
+  "D0081",
+  "D0082",
+  "D0083",
+  "D0084",
+  "D0085",
+  "D0086",
+  "D0087",
+  "D0088",
+  "D0089",
+  "D0090",
+  "D0091",
+  "D0092",
+  "D0093",
+  "D0094",
+  "D0095",
+  "D0096",
+  "D0097",
+  "D0098",
+  "D0099",
+  "D0100"
+ ],
+ "attempts": 1,
+ "seconds": 256.5,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0081": {
+   "audience": "trained",
+   "quote": "As you read this issue, think of innovative landowners who you can talk to who might benefit from alley cropping’s versatility.",
+   "page": 1,
+   "note": "Addresses advisers who talk to landowners."
+  },
+  "D0082": {
+   "audience": "trained",
+   "quote": "This manual presents monthly and yearly average solar radiation values for various flat-plate and concentrating collectors to enable quick estimates of the incident solar energy for common collectors.",
+   "page": 8,
+   "note": "Technical solar radiation reference for system designers and engineers."
+  },
+  "D0083": {
+   "audience": "trained",
+   "quote": "These instructions have been prepared as a manual for use by any mechanic who is reasonably proficient in metal fabrication or engine repair.",
+   "page": 6,
+   "note": ""
+  },
+  "D0084": {
+   "audience": "lay",
+   "quote": "This field guide -- designed for use by people with minimal botanical training -- is an identification aid for nearly 200 plant species",
+   "page": 4,
+   "note": "Explicitly designed for people with minimal botanical training."
+  },
+  "D0085": {
+   "audience": "official",
+   "quote": "Printed for the use of THE COMMITTEE ON THE JUDICIARY HOUSE OF REPRESENTATIVES",
+   "page": 1,
+   "note": "Official court rules printed for a Congressional committee."
+  },
+  "D0086": {
+   "audience": "lay",
+   "quote": "¿Cómo puede una persona prevenir una concentración baja de glucosa en la sangre si tiene diabetes?",
+   "page": 1,
+   "note": "Plain-language patient health information in Spanish."
+  },
+  "D0087": {
+   "audience": "lay",
+   "quote": "Best Management Practices (BMPs) are carefully researched educational guides designed to address animal welfare and increase trappers’ efficiency and selectivity.",
+   "page": 2,
+   "note": ""
+  },
+  "D0088": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Fact sheet on ginseng production does not state whether it is for woodlot owners or advisers."
+  },
+  "D0089": {
+   "audience": "lay",
+   "quote": "This manual was written so those of you who use crosscut saws can maintain them yourselves and overcome some of the misery of that ol’ whip.",
+   "page": 5,
+   "note": ""
+  },
+  "D0090": {
+   "audience": "lay",
+   "quote": "Home and Garden Bulletin 72 This publication gives in tabular form the nutritive values for household measures of commonly used foods.",
+   "page": 3,
+   "note": ""
+  },
+  "D0091": {
+   "audience": "lay",
+   "quote": "Section I of this guide provides a list of supplies and instructions for conducting a number of on-farm tests to assess soil quality.",
+   "page": 5,
+   "note": "Plain-language guide for on-farm soil testing."
+  },
+  "D0092": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Does not state whether the reader is a landowner or a natural resource professional."
+  },
+  "D0093": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Informational sheet does not state its intended audience."
+  },
+  "D0094": {
+   "audience": "official",
+   "quote": "1.4. Other Regulatory Agencies Responsible for Package Regulations and Applicable Requirements",
+   "page": 1,
+   "note": "Table of contents for an official regulatory package-testing handbook."
+  },
+  "D0095": {
+   "audience": "lay",
+   "quote": "It also provides information on how to keep these pests from getting into your home in the first place",
+   "page": 2,
+   "note": ""
+  },
+  "D0096": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Chapter 7 extract only; no front matter or stated audience."
+  },
+  "D0097": {
+   "audience": "trained",
+   "quote": "The main purpose of these tables is to facilitate the practice of celestial navigation at sea.",
+   "page": 8,
+   "note": "Technical navigation tables for marine navigators."
+  },
+  "D0098": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Newsletter extract does not state its intended audience."
+  },
+  "D0099": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Agroforestry note discusses producers in third person without stating whether it is for farmers or advisers."
+  },
+  "D0100": {
+   "audience": "trained",
+   "quote": "MARINERS SHOULD REFER TO NGA’S MARITIME SAFETY INFORMATION WEBSITE TO OBTAIN THE MOST RECENT VERSION OF THIS PUBLICATION",
+   "page": 1,
+   "note": ""
+  }
+ },
+ "raw_response": "[\n  {\"doc\": \"D0081\", \"audience\": \"trained\", \"quote\": \"As you read this issue, think of innovative landowners who you can talk to who might benefit from alley cropping’s versatility.\", \"page\": 1, \"note\": \"Addresses advisers who talk to landowners.\"},\n  {\"doc\": \"D0082\", \"audience\": \"trained\", \"quote\": \"This manual presents monthly and yearly average solar radiation values for various flat-plate and concentrating collectors to enable quick estimates of the incident solar energy for common collectors.\", \"page\": 8, \"note\": \"Technical solar radiation reference for system designers and engineers.\"},\n  {\"doc\": \"D0083\", \"audience\": \"trained\", \"quote\": \"These instructions have been prepared as a manual for use by any mechanic who is reasonably proficient in metal fabrication or engine repair.\", \"page\": 6},\n  {\"doc\": \"D0084\", \"audience\": \"lay\", \"quote\": \"This field guide -- designed for use by people with minimal botanical training -- is an identification aid for nearly 200 plant species\", \"page\": 4, \"note\": \"Explicitly designed for people with minimal botanical training.\"},\n  {\"doc\": \"D0085\", \"audience\": \"official\", \"quote\": \"Printed for the use of THE COMMITTEE ON THE JUDICIARY HOUSE OF REPRESENTATIVES\", \"page\": 1, \"note\": \"Official court rules printed for a Congressional committee.\"},\n  {\"doc\": \"D0086\", \"audience\": \"lay\", \"quote\": \"¿Cómo puede una persona prevenir una concentración baja de glucosa en la sangre si tiene diabetes?\", \"page\": 1, \"note\": \"Plain-language patient health information in Spanish.\"},\n  {\"doc\": \"D0087\", \"audience\": \"lay\", \"quote\": \"Best Management Practices (BMPs) are carefully researched educational guides designed to address animal welfare and increase trappers’ efficiency and selectivity.\", \"page\": 2},\n  {\"doc\": \"D0088\", \"audience\": \"unknown\", \"quote\": \"\", \"page\": null, \"note\": \"Fact sheet on ginseng production does not state whether it is for woodlot owners or advisers.\"},\n  {\"doc\": \"D0089\", \"audience\": \"lay\", \"quote\": \"This manual was written so those of you who use crosscut saws can maintain them yourselves and overcome some of the misery of that ol’ whip.\", \"page\": 5},\n  {\"doc\": \"D0090\", \"audience\": \"lay\", \"quote\": \"Home and Garden Bulletin 72 This publication gives in tabular form the nutritive values for household measures of commonly used foods.\", \"page\": 3},\n  {\"doc\": \"D0091\", \"audience\": \"lay\", \"quote\": \"Section I of this guide provides a list of supplies and instructions for conducting a number of on-farm tests to assess soil quality.\", \"page\": 5, \"note\": \"Plain-language guide for on-farm soil testing.\"},\n  {\"doc\": \"D0092\", \"audience\": \"unknown\", \"quote\": \"\", \"page\": null, \"note\": \"Does not state whether the reader is a landowner or a natural resource professional.\"},\n  {\"doc\": \"D0093\", \"audience\": \"unknown\", \"quote\": \"\", \"page\": null, \"note\": \"Informational sheet does not state its intended audience.\"},\n  {\"doc\": \"D0094\", \"audience\": \"official\", \"quote\": \"1.4. Other Regulatory Agencies Responsible for Package Regulations and Applicable Requirements\", \"page\": 1, \"note\": \"Table of contents for an official regulatory package-testing handbook.\"},\n  {\"doc\": \"D0095\", \"audience\": \"lay\", \"quote\": \"It also provides information on how to keep these pests from getting into your home in the first place\", \"page\": 2},\n  {\"doc\": \"D0096\", \"audience\": \"unknown\", \"quote\": \"\", \"page\": null, \"note\": \"Chapter 7 extract only; no front matter or stated audience.\"},\n  {\"doc\": \"D0097\", \"audience\": \"trained\", \"quote\": \"The main purpose of these tables is to facilitate the practice of celestial navigation at sea.\", \"page\": 8, \"note\": \"Technical navigation tables for marine navigators.\"},\n  {\"doc\": \"D0098\", \"audience\": \"unknown\", \"quote\": \"\", \"page\": null, \"note\": \"Newsletter extract does not state its intended audience.\"},\n  {\"doc\": \"D0099\", \"audience\": \"unknown\", \"quote\": \"\", \"page\": null, \"note\": \"Agroforestry note discusses producers in third person without stating whether it is for farmers or advisers.\"},\n  {\"doc\": \"D0100\", \"audience\": \"trained\", \"quote\": \"MARINERS SHOULD REFER TO NGA’S MARITIME SAFETY INFORMATION WEBSITE TO OBTAIN THE MOST RECENT VERSION OF THIS PUBLICATION\", \"page\": 1}\n]\n"
+}

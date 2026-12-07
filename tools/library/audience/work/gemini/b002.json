@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "gemini",
+  "model": "gemini-4-neon-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 2,
+ "docs": [
+  "D0021",
+  "D0022",
+  "D0023",
+  "D0024",
+  "D0025",
+  "D0026",
+  "D0027",
+  "D0028",
+  "D0029",
+  "D0030",
+  "D0031",
+  "D0032",
+  "D0033",
+  "D0034",
+  "D0035",
+  "D0036",
+  "D0037",
+  "D0038",
+  "D0039",
+  "D0040"
+ ],
+ "attempts": 1,
+ "seconds": 252.3,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0021": {
+   "audience": "lay",
+   "quote": "Raising ginseng is something that a patient person who enjoys growing things can find interesting and potentially profitable",
+   "page": 1,
+   "note": "Written for prospective ginseng growers and landowners."
+  },
+  "D0022": {
+   "audience": "trained",
+   "quote": "NPS Museum Handbook, Part I (2003)",
+   "page": 18,
+   "note": "NPS Museum Handbook appendix on curatorial care for museum staff."
+  },
+  "D0023": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Case study of mill window repairs; extract does not state intended audience."
+  },
+  "D0024": {
+   "audience": "trained",
+   "quote": "Why should my park museum apply for accreditation?",
+   "page": 1,
+   "note": "Addresses NPS park museum staff."
+  },
+  "D0025": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Only title, catalog data, and table of contents extracted; audience not stated."
+  },
+  "D0026": {
+   "audience": "trained",
+   "quote": "You may lend objects from the park museum collection",
+   "page": 3,
+   "note": "Addresses NPS park museum staff managing outgoing loans."
+  },
+  "D0027": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Classification outline headings and call number ranges only; audience not stated."
+  },
+  "D0028": {
+   "audience": "lay",
+   "quote": "options for silvopasture trees, depending on your particular farm and climate.",
+   "page": 2,
+   "note": "Directly addresses farmers and landowners."
+  },
+  "D0029": {
+   "audience": "trained",
+   "quote": "in drawing up rehabilitation plans and specifications and in assessing the impact of changes to the property for historic preservation certification purposes.",
+   "page": 4,
+   "note": "Guidance for architects and preservation professionals preparing rehabilitation plans and certification documentation."
+  },
+  "D0030": {
+   "audience": "trained",
+   "quote": "WORKMANSHIP STANDARD FOR CRIMPING, INTERCONNECTING CABLES, HARNESSES, AND WIRING",
+   "page": 1,
+   "note": "NASA technical workmanship standard for aerospace wiring technicians and engineers."
+  },
+  "D0031": {
+   "audience": "trained",
+   "quote": "a collection of technical reference and training information to aid trained volunteer Auxiliary Communications (AuxComm) personnel, and the agencies they serve",
+   "page": 3,
+   "note": "Primary audience is trained volunteer auxiliary communications personnel."
+  },
+  "D0032": {
+   "audience": "lay",
+   "quote": "To the People of the State of New York:",
+   "page": 1,
+   "note": "Addressed to the general public."
+  },
+  "D0033": {
+   "audience": "lay",
+   "quote": "Best Management Practices (BMPs) are carefully researched educational guides designed to address animal welfare and increase trappers’ efficiency and selectivity.",
+   "page": 2,
+   "note": "Written for trappers."
+  },
+  "D0034": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Overview of indigenous ecological knowledge in agroforestry; intended audience not stated."
+  },
+  "D0035": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Forest Service research report stating study purpose but not intended audience."
+  },
+  "D0036": {
+   "audience": "lay",
+   "quote": "This publication provides a basic foundation of concepts and ideas to any person tasked with or interested in understanding how to secure systems.",
+   "page": 11,
+   "note": "Explicitly aimed at beginners and anyone interested in understanding information security."
+  },
+  "D0037": {
+   "audience": "trained",
+   "quote": "to allow users of this information to implement this reference frame and its associated geophysical models and constants.",
+   "page": 6,
+   "note": "Technical geodetic standard for scientists, geodesists, and engineers."
+  },
+  "D0038": {
+   "audience": "trained",
+   "quote": "We provide resources to schools, child care settings, and summer meal sites that participate in these programs.",
+   "page": 1,
+   "note": "Primary audience is school, child care, and summer meal program staff and providers."
+  },
+  "D0039": {
+   "audience": "trained",
+   "quote": "NAC has developed a software program that allows resource professionals to create realistic simulations with minimal computer skills.",
+   "page": 5,
+   "note": "Newsletter addresses readers (resource professionals) using design tools like CanVis and GIS for agroforestry plantings."
+  },
+  "D0040": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Eclipse map page headers only; no text stating audience."
+  }
+ },
+ "raw_response": "[\n  {\n    \"doc\": \"D0021\",\n    \"audience\": \"lay\",\n    \"quote\": \"Raising ginseng is something that a patient person who enjoys growing things can find interesting and potentially profitable\",\n    \"page\": 1,\n    \"note\": \"Written for prospective ginseng growers and landowners.\"\n  },\n  {\n    \"doc\": \"D0022\",\n    \"audience\": \"trained\",\n    \"quote\": \"NPS Museum Handbook, Part I (2003)\",\n    \"page\": 18,\n    \"note\": \"NPS Museum Handbook appendix on curatorial care for museum staff.\"\n  },\n  {\n    \"doc\": \"D0023\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Case study of mill window repairs; extract does not state intended audience.\"\n  },\n  {\n    \"doc\": \"D0024\",\n    \"audience\": \"trained\",\n    \"quote\": \"Why should my park museum apply for accreditation?\",\n    \"page\": 1,\n    \"note\": \"Addresses NPS park museum staff.\"\n  },\n  {\n    \"doc\": \"D0025\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Only title, catalog data, and table of contents extracted; audience not stated.\"\n  },\n  {\n    \"doc\": \"D0026\",\n    \"audience\": \"trained\",\n    \"quote\": \"You may lend objects from the park museum collection\",\n    \"page\": 3,\n    \"note\": \"Addresses NPS park museum staff managing outgoing loans.\"\n  },\n  {\n    \"doc\": \"D0027\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Classification outline headings and call number ranges only; audience not stated.\"\n  },\n  {\n    \"doc\": \"D0028\",\n    \"audience\": \"lay\",\n    \"quote\": \"options for silvopasture trees, depending on your particular farm and climate.\",\n    \"page\": 2,\n    \"note\": \"Directly addresses farmers and landowners.\"\n  },\n  {\n    \"doc\": \"D0029\",\n    \"audience\": \"trained\",\n    \"quote\": \"in drawing up rehabilitation plans and specifications and in assessing the impact of changes to the property for historic preservation certification purposes.\",\n    \"page\": 4,\n    \"note\": \"Guidance for architects and preservation professionals preparing rehabilitation plans and certification documentation.\"\n  },\n  {\n    \"doc\": \"D0030\",\n    \"audience\": \"trained\",\n    \"quote\": \"WORKMANSHIP STANDARD FOR CRIMPING, INTERCONNECTING CABLES, HARNESSES, AND WIRING\",\n    \"page\": 1,\n    \"note\": \"NASA technical workmanship standard for aerospace wiring technicians and engineers.\"\n  },\n  {\n    \"doc\": \"D0031\",\n    \"audience\": \"trained\",\n    \"quote\": \"a collection of technical reference and training information to aid trained volunteer Auxiliary Communications (AuxComm) personnel, and the agencies they serve\",\n    \"page\": 3,\n    \"note\": \"Primary audience is trained volunteer auxiliary communications personnel.\"\n  },\n  {\n    \"doc\": \"D0032\",\n    \"audience\": \"lay\",\n    \"quote\": \"To the People of the State of New York:\",\n    \"page\": 1,\n    \"note\": \"Addressed to the general public.\"\n  },\n  {\n    \"doc\": \"D0033\",\n    \"audience\": \"lay\",\n    \"quote\": \"Best Management Practices (BMPs) are carefully researched educational guides designed to address animal welfare and increase trappers’ efficiency and selectivity.\",\n    \"page\": 2,\n    \"note\": \"Written for trappers.\"\n  },\n  {\n    \"doc\": \"D0034\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Overview of indigenous ecological knowledge in agroforestry; intended audience not stated.\"\n  },\n  {\n    \"doc\": \"D0035\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Forest Service research report stating study purpose but not intended audience.\"\n  },\n  {\n    \"doc\": \"D0036\",\n    \"audience\": \"lay\",\n    \"quote\": \"This publication provides a basic foundation of concepts and ideas to any person tasked with or interested in understanding how to secure systems.\",\n    \"page\": 11,\n    \"note\": \"Explicitly aimed at beginners and anyone interested in understanding information security.\"\n  },\n  {\n    \"doc\": \"D0037\",\n    \"audience\": \"trained\",\n    \"quote\": \"to allow users of this information to implement this reference frame and its associated geophysical models and constants.\",\n    \"page\": 6,\n    \"note\": \"Technical geodetic standard for scientists, geodesists, and engineers.\"\n  },\n  {\n    \"doc\": \"D0038\",\n    \"audience\": \"trained\",\n    \"quote\": \"We provide resources to schools, child care settings, and summer meal sites that participate in these programs.\",\n    \"page\": 1,\n    \"note\": \"Primary audience is school, child care, and summer meal program staff and providers.\"\n  },\n  {\n    \"doc\": \"D0039\",\n    \"audience\": \"trained\",\n    \"quote\": \"NAC has developed a software program that allows resource professionals to create realistic simulations with minimal computer skills.\",\n    \"page\": 5,\n    \"note\": \"Newsletter addresses readers (resource professionals) using design tools like CanVis and GIS for agroforestry plantings.\"\n  },\n  {\n    \"doc\": \"D0040\",\n    \"audience\": \"unknown\",\n    \"quote\": \"\",\n    \"page\": null,\n    \"note\": \"Eclipse map page headers only; no text stating audience.\"\n  }\n]\n"
+}

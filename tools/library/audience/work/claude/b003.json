@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "claude",
+  "model": "claude-sonnet-5-5-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 3,
+ "docs": [
+  "D0041",
+  "D0042",
+  "D0043",
+  "D0044",
+  "D0045",
+  "D0046",
+  "D0047",
+  "D0048",
+  "D0049",
+  "D0050",
+  "D0051",
+  "D0052",
+  "D0053",
+  "D0054",
+  "D0055",
+  "D0056",
+  "D0057",
+  "D0058",
+  "D0059",
+  "D0060"
+ ],
+ "attempts": 1,
+ "seconds": 28.5,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0041": {
+   "audience": "lay",
+   "quote": "U.S. History offers two types of end-of-module questions for students",
+   "page": 18,
+   "note": "General-education history textbook for students; not a vocational or medical course"
+  },
+  "D0042": {
+   "audience": "lay",
+   "quote": "With modern food dehydrators fruit leathers, banana chips, pumpkin seeds and beef jerky can all be dried year-round at home.",
+   "page": 1,
+   "note": ""
+  },
+  "D0043": {
+   "audience": "trained",
+   "quote": "prudent mariners will not rely solely on any single aid to navigation",
+   "page": 3,
+   "note": ""
+  },
+  "D0044": {
+   "audience": "trained",
+   "quote": "You can contact the GRD Paleontology Program Coordinator, the Senior Curator of Natural History, or your regional/SO curator for advice.",
+   "page": 13,
+   "note": ""
+  },
+  "D0045": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Extract is a catalog of FEMA publications for several audiences; none is stated as primary"
+  },
+  "D0046": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Classification outline; no audience stated"
+  },
+  "D0047": {
+   "audience": "lay",
+   "quote": "recommendations designed to address animal welfare and increase trappers’ efficiency and selectivity",
+   "page": 2,
+   "note": ""
+  },
+  "D0048": {
+   "audience": "lay",
+   "quote": "This booklet provides only a brief introduction to",
+   "page": 29,
+   "note": "General educational booklet for the public"
+  },
+  "D0049": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Technical case study; audience not stated"
+  },
+  "D0050": {
+   "audience": "trained",
+   "quote": "RADIO OPERATORS HANDBOOK U.S. Marine Corps",
+   "page": 1,
+   "note": ""
+  },
+  "D0051": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Classification outline; no audience stated"
+  },
+  "D0052": {
+   "audience": "trained",
+   "quote": "the Working Trees brochures are designed to help inform and educate your clients including community members, landowners, youth, and others.",
+   "page": 2,
+   "note": "Newsletter addresses professionals who serve clients"
+  },
+  "D0053": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Technical case study; audience not stated"
+  },
+  "D0054": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Audience not stated"
+  },
+  "D0055": {
+   "audience": "trained",
+   "quote": "The main purpose of these tables is to facilitate the practice of celestial navigation at sea.",
+   "page": 6,
+   "note": "Written for navigators"
+  },
+  "D0056": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Classification outline; no audience stated"
+  },
+  "D0057": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Extract does not state the audience"
+  },
+  "D0058": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Technical case study; audience not stated"
+  },
+  "D0059": {
+   "audience": "trained",
+   "quote": "This book is for ski patrolers, snow rangers, mountaineers, rescue teams, and others who encounter avalanches in work or recreation.",
+   "page": 5,
+   "note": ""
+  },
+  "D0060": {
+   "audience": "clinician",
+   "quote": "PAs must seriously consider the choice of taking command.",
+   "page": 1,
+   "note": "Army physician assistant handbook"
+  }
+ },
+ "raw_response": "[\n{\"doc\":\"D0041\",\"audience\":\"lay\",\"quote\":\"U.S. History offers two types of end-of-module questions for students\",\"page\":18,\"note\":\"General-education history textbook for students; not a vocational or medical course\"},\n{\"doc\":\"D0042\",\"audience\":\"lay\",\"quote\":\"With modern food dehydrators fruit leathers, banana chips, pumpkin seeds and beef jerky can all be dried year-round at home.\",\"page\":1},\n{\"doc\":\"D0043\",\"audience\":\"trained\",\"quote\":\"prudent mariners will not rely solely on any single aid to navigation\",\"page\":3},\n{\"doc\":\"D0044\",\"audience\":\"trained\",\"quote\":\"You can contact the GRD Paleontology Program Coordinator, the Senior Curator of Natural History, or your regional/SO curator for advice.\",\"page\":13},\n{\"doc\":\"D0045\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Extract is a catalog of FEMA publications for several audiences; none is stated as primary\"},\n{\"doc\":\"D0046\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Classification outline; no audience stated\"},\n{\"doc\":\"D0047\",\"audience\":\"lay\",\"quote\":\"recommendations designed to address animal welfare and increase trappers’ efficiency and selectivity\",\"page\":2},\n{\"doc\":\"D0048\",\"audience\":\"lay\",\"quote\":\"This booklet provides only a brief introduction to\",\"page\":29,\"note\":\"General educational booklet for the public\"},\n{\"doc\":\"D0049\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Technical case study; audience not stated\"},\n{\"doc\":\"D0050\",\"audience\":\"trained\",\"quote\":\"RADIO OPERATORS HANDBOOK U.S. Marine Corps\",\"page\":1},\n{\"doc\":\"D0051\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Classification outline; no audience stated\"},\n{\"doc\":\"D0052\",\"audience\":\"trained\",\"quote\":\"the Working Trees brochures are designed to help inform and educate your clients including community members, landowners, youth, and others.\",\"page\":2,\"note\":\"Newsletter addresses professionals who serve clients\"},\n{\"doc\":\"D0053\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Technical case study; audience not stated\"},\n{\"doc\":\"D0054\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Audience not stated\"},\n{\"doc\":\"D0055\",\"audience\":\"trained\",\"quote\":\"The main purpose of these tables is to facilitate the practice of celestial navigation at sea.\",\"page\":6,\"note\":\"Written for navigators\"},\n{\"doc\":\"D0056\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Classification outline; no audience stated\"},\n{\"doc\":\"D0057\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Extract does not state the audience\"},\n{\"doc\":\"D0058\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Technical case study; audience not stated\"},\n{\"doc\":\"D0059\",\"audience\":\"trained\",\"quote\":\"This book is for ski patrolers, snow rangers, mountaineers, rescue teams, and others who encounter avalanches in work or recreation.\",\"page\":5},\n{\"doc\":\"D0060\",\"audience\":\"clinician\",\"quote\":\"PAs must seriously consider the choice of taking command.\",\"page\":1,\"note\":\"Army physician assistant handbook\"}\n]\n"
+}

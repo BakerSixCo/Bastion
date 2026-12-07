@@ -1,0 +1,161 @@
+{
+ "settings": {
+  "coder": "claude",
+  "model": "claude-sonnet-5-5-high",
+  "client": "agy 1.5.25",
+  "sandbox": true,
+  "input": "stream-json",
+  "prompt_sha256": "57574e78ac7a346a18f13eaa47306645fb77210b605a4b0bab30098c0c5d200f",
+  "packets_sha256": "fb3ec006d76da7bd693887f8d2628a9a12fbfc8a3b05e37bbd997e5febe7d4e3"
+ },
+ "batch": 42,
+ "docs": [
+  "D0821",
+  "D0822",
+  "D0823",
+  "D0824",
+  "D0825",
+  "D0826",
+  "D0827",
+  "D0828",
+  "D0829",
+  "D0830",
+  "D0831",
+  "D0832",
+  "D0833",
+  "D0834",
+  "D0835",
+  "D0836",
+  "D0837",
+  "D0838",
+  "D0839",
+  "D0840"
+ ],
+ "attempts": 1,
+ "seconds": 33.2,
+ "error": null,
+ "problems": [],
+ "answers": {
+  "D0821": {
+   "audience": "trained",
+   "quote": "Selecting the correct head weight and handle length are two of the most important factors for any axman to consider.",
+   "page": 2,
+   "note": "Forest Service ax manual for people who use axes in their work"
+  },
+  "D0822": {
+   "audience": "trained",
+   "quote": "Where does collection storage fit in my park’s preventive conservation program?",
+   "page": 1,
+   "note": "NPS handbook written for park museum staff"
+  },
+  "D0823": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Technical description of the stations. No intended reader is named."
+  },
+  "D0824": {
+   "audience": "lay",
+   "quote": "From the National Center for Home Food Preservation website, University of Georgia.",
+   "page": 1,
+   "note": "Home food preservation for the general public"
+  },
+  "D0825": {
+   "audience": "trained",
+   "quote": "University Physics is designed for the two- or threesemester calculus-based physics course.",
+   "page": 11,
+   "note": "Textbook for students of a science and engineering course"
+  },
+  "D0826": {
+   "audience": "lay",
+   "quote": "you and your family can safely enjoy the fine taste and good nutrition of seafood",
+   "page": 1,
+   "note": ""
+  },
+  "D0827": {
+   "audience": "lay",
+   "quote": "This guide will benefit anyone who wants to know more about tsunamis, the U.S. Tsunami Warning System,",
+   "page": 3,
+   "note": "Anyone interested, including the public, teachers and officials"
+  },
+  "D0828": {
+   "audience": "lay",
+   "quote": "can save energy, lower utility bills, and earn homeowners money.",
+   "page": 1,
+   "note": ""
+  },
+  "D0829": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Risk assessment. The extract does not name a target audience."
+  },
+  "D0830": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "The extract does not name the readers of this brief."
+  },
+  "D0831": {
+   "audience": "lay",
+   "quote": "On many farms it is customary to churn only two or three times a week.",
+   "page": 8,
+   "note": "Farm bulletin on making butter on the farm"
+  },
+  "D0832": {
+   "audience": "trained",
+   "quote": "The Navy Electricity and Electronics Training Series (NEETS) was developed for use by personnel in many electrical and electronic-related Navy ratings.",
+   "page": 6,
+   "note": ""
+  },
+  "D0833": {
+   "audience": "lay",
+   "quote": "you or someone you care about may experience a heat-related illness.",
+   "page": 1,
+   "note": ""
+  },
+  "D0834": {
+   "audience": "lay",
+   "quote": "prepares standards, guidelines and other educational materials on responsible historic preservation treatments for a broad public audience.",
+   "page": 16,
+   "note": ""
+  },
+  "D0835": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "The extract does not state who the manual is for."
+  },
+  "D0836": {
+   "audience": "lay",
+   "quote": "Best Management Practices (BMPs) are carefully researched educational guides designed to address animal welfare and increase trappers’ efficiency and selectivity.",
+   "page": 2,
+   "note": "Written for trappers, who are treated here like hunters and anglers"
+  },
+  "D0837": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Practical ax manual. The extract does not name a specific audience."
+  },
+  "D0838": {
+   "audience": "trained",
+   "quote": "must follow this chapter to accession museum objects and archival collections.",
+   "page": 7,
+   "note": "Procedures for park museum staff"
+  },
+  "D0839": {
+   "audience": "clinician",
+   "quote": "For practical purposes, it is enough to remember that sunburn acts like a true burn, although third-degree injury (dermal necrosis) does not occur.",
+   "page": 10,
+   "note": "Military medical textbook chapter for medical personnel"
+  },
+  "D0840": {
+   "audience": "unknown",
+   "quote": "",
+   "page": null,
+   "note": "Statistical handbook. No audience is stated."
+  }
+ },
+ "raw_response": "[{\"doc\":\"D0821\",\"audience\":\"trained\",\"quote\":\"Selecting the correct head weight and handle length are two of the most important factors for any axman to consider.\",\"page\":2,\"note\":\"Forest Service ax manual for people who use axes in their work\"},\n{\"doc\":\"D0822\",\"audience\":\"trained\",\"quote\":\"Where does collection storage fit in my park’s preventive conservation program?\",\"page\":1,\"note\":\"NPS handbook written for park museum staff\"},\n{\"doc\":\"D0823\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Technical description of the stations. No intended reader is named.\"},\n{\"doc\":\"D0824\",\"audience\":\"lay\",\"quote\":\"From the National Center for Home Food Preservation website, University of Georgia.\",\"page\":1,\"note\":\"Home food preservation for the general public\"},\n{\"doc\":\"D0825\",\"audience\":\"trained\",\"quote\":\"University Physics is designed for the two- or threesemester calculus-based physics course.\",\"page\":11,\"note\":\"Textbook for students of a science and engineering course\"},\n{\"doc\":\"D0826\",\"audience\":\"lay\",\"quote\":\"you and your family can safely enjoy the fine taste and good nutrition of seafood\",\"page\":1},\n{\"doc\":\"D0827\",\"audience\":\"lay\",\"quote\":\"This guide will benefit anyone who wants to know more about tsunamis, the U.S. Tsunami Warning System,\",\"page\":3,\"note\":\"Anyone interested, including the public, teachers and officials\"},\n{\"doc\":\"D0828\",\"audience\":\"lay\",\"quote\":\"can save energy, lower utility bills, and earn homeowners money.\",\"page\":1},\n{\"doc\":\"D0829\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Risk assessment. The extract does not name a target audience.\"},\n{\"doc\":\"D0830\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"The extract does not name the readers of this brief.\"},\n{\"doc\":\"D0831\",\"audience\":\"lay\",\"quote\":\"On many farms it is customary to churn only two or three times a week.\",\"page\":8,\"note\":\"Farm bulletin on making butter on the farm\"},\n{\"doc\":\"D0832\",\"audience\":\"trained\",\"quote\":\"The Navy Electricity and Electronics Training Series (NEETS) was developed for use by personnel in many electrical and electronic-related Navy ratings.\",\"page\":6},\n{\"doc\":\"D0833\",\"audience\":\"lay\",\"quote\":\"you or someone you care about may experience a heat-related illness.\",\"page\":1},\n{\"doc\":\"D0834\",\"audience\":\"lay\",\"quote\":\"prepares standards, guidelines and other educational materials on responsible historic preservation treatments for a broad public audience.\",\"page\":16},\n{\"doc\":\"D0835\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"The extract does not state who the manual is for.\"},\n{\"doc\":\"D0836\",\"audience\":\"lay\",\"quote\":\"Best Management Practices (BMPs) are carefully researched educational guides designed to address animal welfare and increase trappers’ efficiency and selectivity.\",\"page\":2,\"note\":\"Written for trappers, who are treated here like hunters and anglers\"},\n{\"doc\":\"D0837\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Practical ax manual. The extract does not name a specific audience.\"},\n{\"doc\":\"D0838\",\"audience\":\"trained\",\"quote\":\"must follow this chapter to accession museum objects and archival collections.\",\"page\":7,\"note\":\"Procedures for park museum staff\"},\n{\"doc\":\"D0839\",\"audience\":\"clinician\",\"quote\":\"For practical purposes, it is enough to remember that sunburn acts like a true burn, although third-degree injury (dermal necrosis) does not occur.\",\"page\":10,\"note\":\"Military medical textbook chapter for medical personnel\"},\n{\"doc\":\"D0840\",\"audience\":\"unknown\",\"quote\":\"\",\"page\":null,\"note\":\"Statistical handbook. No audience is stated.\"}]\n"
+}
