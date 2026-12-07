@@ -1,5 +1,39 @@
 # source-questions-1 report: publisher question sets and constructed negatives for the source-card pilot
 
+> **Status, 2026-12-07 (work in progress; stopped at the coordinator's usage limit).** The hardening code is done:
+> - near-miss negatives;
+> - the group split with seen-question pinning;
+> - recall@1 and @5, wrong-above-right and inapplicable measures, and the masked heading;
+> - unit bounds per family;
+> - the frozen protocol, with the refusal.
+>
+> The data is rebuilt and resealed, and `protocol.json` is frozen. Its SHA-256 (LF line endings) is
+> `209ebfcf3ad0fabedcbd19983a1d5a97c637597a57ee5367a1f1ffb3de074c60`. Both test files pass (the JVM-free
+> Python tests, venv run).
+>
+> | Set | Items | Units | Notes |
+> |---|---|---|---|
+> | Tuning | 251 | 156 | |
+> | Holdout | 765 | 403 | 15 heading positives in 15 units; 750 negatives |
+>
+> Holdout SHA-256: `a142fb26a45ce6d39c412493628a56072c0898a4e14362c668da8883810d7da2`.
+>
+> - **Negatives:** 982 passed their checks, of 1,324 candidates.
+> - **Straddling:** 0 families, 0 answer sections and 0 published questions cross between tuning and holdout.
+> - **Pinned to tuning:** every family of the first four kinds, and the whole FDA KI FAQ section. Each held questions
+>   from the earlier committed tuning set. So the holdout has no FAQ positives until the new FAQ pages are rebuilt in.
+> - **Baseline, tuning set only** (word overlap, not the product matcher; counted in units):
+>   - recall@5: 6/7;
+>   - recall@1: 4/7;
+>   - wrong above right: 0/7;
+>   - masked-heading recall@5: 5/6;
+>   - false match: 121/149.
+> - **Not done:** the body of this report below still describes the pre-hardening state. It does not yet cover:
+>   - independent trials per claim, and what can and cannot be claimed;
+>   - per-family counts. These are in `questions-manifest.json` and `protocol.json` (`trials`).
+>
+> The holdout has not been opened.
+
 Branch `claude/source-questions-1`, from `claude/hello-e9r4rq`. A Claude lane ran it instead of ChatGPT. The spec is
 `docs/chatgpt-tasks/tasks/source-questions-1.md`, and the method comes from
 `docs/kb-research/source-cards-trinity/consensus.md` and `docs/source-cards-design.md`.

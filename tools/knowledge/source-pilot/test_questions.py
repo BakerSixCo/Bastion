@@ -471,7 +471,8 @@ class Committed(unittest.TestCase):
         self.assertEqual(self.manifest["inputs"]["register"], q.text_sha256(q.REGISTER))
         self.assertEqual(self.manifest["inputs"]["htmlTree"], q.text_sha256(q.HTML_TREE))
         self.assertEqual(self.manifest["inputs"]["htmlTreeFrom"], "tools/library/html_tree.py")
-        share = self.manifest["tuning"]["items"] / (self.manifest["tuning"]["items"] + self.manifest["holdout"]["items"])
+        # The split samples units (families and answer groups), so the share is checked on units.
+        share = self.manifest["tuning"]["units"] / (self.manifest["tuning"]["units"] + self.manifest["holdout"]["units"])
         self.assertLess(abs(share - q.TUNING_SHARE), 0.05)
         if q.SEALED.is_file():               # hashed only, never read as items here
             self.assertEqual(hashlib.sha256(q.SEALED.read_bytes()).hexdigest(), self.manifest["holdout"]["sha256"])

@@ -1500,6 +1500,21 @@ def text_sha256(path):
     return hashlib.sha256(Path(path).read_bytes().replace(b"\r\n", b"\n")).hexdigest()
 
 
+def plan_counts(plan):
+    """The split plan as published: units and tuning units per negative kind, and the positive strata (one per kind
+    and source page) summed, so no count per source page of the holdout is published. Pinned counts are left out:
+    after a build they include its own tuning set, so a rebuild would differ."""
+    out, positive = {}, {"strata": 0, "units": 0, "tuning": 0}
+    for name, part in sorted(plan.items()):
+        if name in NEGATIVE_KINDS:
+            out[name] = {"units": part["units"], "tuning": part["tuning"]}
+        else:
+            positive = {"strata": positive["strata"] + 1, "units": positive["units"] + part["units"],
+                        "tuning": positive["tuning"] + part["tuning"]}
+    out["positives (all strata)"] = positive
+    return out
+
+
 def load_seen(path=SEEN):
     """The folded-question hashes of every committed tuning set so far (empty before the first)."""
     path = Path(path)
@@ -1553,7 +1568,7 @@ def build(register_path, files_dir, seen_path=SEEN):
                    "htmlTreeFrom": HTML_TREE.relative_to(ROOT).as_posix()},
         "split": {"unit": "a negative's family; a positive's answer group (positives sharing an answer section)",
                   "pinned": "a unit holding a question from a committed tuning set (questions-seen.json) is tuning",
-                  "strata": {name: {k: v for k, v in part.items() if k != "pinned"} for name, part in plan.items()},
+                  "strata": plan_counts(plan),
                   "straddling": straddling(tuning, holdout, seen)},
         "pages": page_report,
         "candidates": {"positives": len(positives) + len(dropped_positives),
