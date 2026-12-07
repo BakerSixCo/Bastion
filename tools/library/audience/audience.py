@@ -591,7 +591,7 @@ def merge(_args) -> int:
     rows, stats = cmp["rows"], cmp["stats"]
     adj = adjudications(data)
     reg = {e["id"]: e for e in register()}
-    out, problems = [], []
+    out, problems, faults = [], [], []
     for key, doc in data["docs"].items():
         if doc["calibration"]:
             continue
@@ -601,8 +601,13 @@ def merge(_args) -> int:
             continue
         item = {"id": doc["id"], "file": doc["file"], "sha256": doc["sha256"]}
         coders = {name: (r[name] or {}).get("audience") for name in ("gemini", "claude")}
-        if r["how"] == "agreed":
+        # An agreement stands unless the coders never saw a stated reader (the run-2 packet fault) and the
+        # adjudicator, shown that statement, decided otherwise ("override" in the adjudication record).
+        if r["how"] == "agreed" and not adj.get(key, {}).get("override"):
             item.update(audience=r["audience"], quote=r["quote"], page=r["page"], how="agreed")
+            missed = dropped(doc)
+            if missed:
+                faults.append((doc["file"], r["audience"], missed[0].split("] ", 1)[1][:260]))
         elif key in adj:
             a = adj[key]
             if a["audience"] in VALUES:
@@ -643,7 +648,7 @@ def merge(_args) -> int:
                 "audience: never carded), file missing (planned file not on disk). Written by audience.py merge.",
         "models": CODERS, "prompt_sha256": text_sha(PROMPT.read_text(encoding="utf-8")),
         "entries": out}, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
-    write_report(data, cmp, out, adj)
+    write_report(data, cmp, out, adj, faults)
     print(f"{len(out)} entries -> {CODED.name}; report -> {REPORT.name}")
     return 0
 
@@ -684,6 +689,11 @@ rules. Each was read off how the 958 evidence-backed library codes already fall
 | Technical and workmanship standards | `trained` (the practitioners who apply them); a specification that government inspectors enforce on businesses `official` | DOE Fundamentals Handbooks for operators `trained`; 47 CFR and FSIS rules `official` |
 | Compliance guides for regulated businesses | `official` | OSHA small-entity compliance guide "help small businesses comply" `official` |
 | Founding documents and other legal texts with no scope or applicability clause | `unknown` | (adjudication rule; no precedent) |
+| Textbook for a general-education course (not vocational or professional), e.g. elementary algebra | `lay` | (adjudication rule; the definitions put role training, not schooling, in `trained`) |
+| Forms and checklists | whoever the form says completes it: an inspector from an agency or organization `official` | (adjudication rule) |
+| Development manuals "designed for use by Volunteers" that teach farmers or builders through the Volunteer | `trained`; a self-help manual written for the builders themselves `lay` | Peace Corps Volunteer manuals `trained` |
+| Series statements that give only a purpose ("designed to provide practical information on …") | `unknown` | (adjudication rule: a purpose is not a reader) |
+| Statutory boilerplate ("prepared pursuant to the … Act, which directs the Secretary to make available to government agencies and individuals information …") | not a reader statement: `unknown` unless the document names its readers elsewhere | (adjudication rule: the NPS Briefs and Tech Notes the register coded were coded from their own reader sentences, never from the mandate) |
 | Nothing stated or plain | `unknown`: never carded | the register left 2 medical documents unregistered for the same reason |
 
 ## Evidence and runs
@@ -699,6 +709,10 @@ rules. Each was read off how the 958 evidence-backed library codes already fall
 - Run 1 was stopped after 4 Gemini and 26 Claude batches because its packets spent their room on disclaimers and
   contents lines and cut off stated readers (an "Intended Audience" section on page 11, a preface on page 10). It
   is kept aside and not used; every result here is from run 2 on the improved packets.
+- Known packet fault in run 2: a reader passage that began inside the title-page text already shown for pages 1-3
+  was skipped as a duplicate, so a statement just past that text (for example a Preservation Brief's "intended to
+  provide owners …") reached neither coder. The coders were not rerun. The adjudication view showed the
+  adjudicator every such statement, and the agreed documents that had one are listed below for the audit.
 
 Chapters of one publication whose own pages state no audience were decided at adjudication from the publication's
 own front matter in a sibling file (the register merge's series rule); the evidence then names that file
@@ -706,7 +720,7 @@ own front matter in a sibling file (the register merge's series rule); the evide
 """
 
 
-def write_report(data: dict, cmp: dict, out: list[dict], adj: dict) -> None:
+def write_report(data: dict, cmp: dict, out: list[dict], adj: dict, faults: list[tuple] = ()) -> None:
     stats, calib = cmp["stats"], cmp["calibration"]
     how = Counter(x["how"] for x in out)
     dist = Counter(x["audience"] for x in out if x["audience"])
@@ -747,6 +761,22 @@ def write_report(data: dict, cmp: dict, out: list[dict], adj: dict) -> None:
         "| Register | Gemini | Claude | Agreed |", "|---|---|---|---|"]
     lines += [f"| {v['register']} | {v['gemini']} | {v['claude']} | {v['agreed'] or '-'} |"
               for v in sorted(calib.values(), key=lambda v: v["register"])]
+    series = [x for x in out if x.get("evidenceFile")]
+    overrides = [k for k, a in adj.items() if a.get("override")]
+    lines += ["", "## Adjudication", "",
+              f"- Adjudicated by Claude Opus, blind to which coder gave which reading: {len(adj)} documents "
+              f"({how['adjudicated']} given an audience with a quote found on its page by code, {how['unknown']} "
+              "unknown).",
+              f"- Decided from the publication's own front matter in a sibling file (series rule): {len(series)}.",
+              f"- Agreements overruled because the coders never saw a stated reader (packet fault): {len(overrides)}.",
+              "", "## Agreed documents whose packet dropped a stated reader (packet fault; for the audit)", "",
+              f"{len(faults)} agreed documents had a reader statement on pages 1-3 that their packet left out. The "
+              "agreement stands unless listed as overruled above; each is listed with the statement the coders did "
+              "not see.", "", "| File | Agreed | Statement not shown to the coders |", "|---|---|---|"]
+    lines += [f"| {f} | {v} | {s.replace('|', '/')} |" for f, v, s in faults]
+    wrong = [x for x in out if "The file holds" in (x.get("note") or "")]
+    lines += ["", "## Files that are not what the catalog says (for the library owner)", ""]
+    lines += [f"- `{x['file']}`: {x['note']}" for x in wrong] or ["- None found."]
     lines += ["", "## Unknown", ""]
     lines += [f"- `{x['file']}`" + (f": {x['note']}" if x.get("note") else "") for x in out if x["how"] == "unknown"]
     lines += ["", "## File missing", ""]
