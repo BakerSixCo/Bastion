@@ -329,7 +329,7 @@ def outline_path(path, aliases):
 
 
 def combine(printed, outlines, model, page, height, *, outline_titles=None,
-            publication=(), aliases=None):
+            publication=(), aliases=None, model_pages=False):
     aliases = {} if aliases is None else aliases
     for path, _ in outlines:
         if len(path) != 2 or not BARE.fullmatch(path[0]):
@@ -368,6 +368,11 @@ def combine(printed, outlines, model, page, height, *, outline_titles=None,
                 continue
             if not any(abs(mark.y - item.y) <= 24 and enough_match(mark.text, item.text) for item in model):
                 marks.append(mark)
+    elif model_pages:
+        # The layout model read this page and proposed no heading: print alone proposes one only with a publisher
+        # number or an outline entry, never by bold type (bold run-in text and callouts are not headings).
+        marks = [mark for mark in printed if admissible(mark) and listed(mark)
+                 and (mark.level is not None or outline_titles is not None)]
     else:
         # Bold print alone never proposes an unlisted heading in an outlined document.
         marks = [mark for mark in printed if admissible(mark) and listed(mark)]
@@ -500,6 +505,89 @@ def assign(reader, sections, docling):
             path = block_heading(state, at, start)
             row["path"] = [title for _,title,_ in path]
         carried = list(stack)
+
+
+def block_top(block, page):
+    return max((box[2] for box in block["boxes"] if box[0] == page), default=-math.inf)
+
+
+def place(mark, blocks):
+    """Reading-order position of a heading that the layout model did not propose (a printed numbered heading or an
+    outline destination): the block that prints it, else the nearest block that starts below it in the same
+    column. Equal to that block's order when the block is the heading itself; half a step before it otherwise."""
+    top = heading_top(mark)
+    words = key(mark.text)
+    size = mark.style[0] if mark.style else 12
+    for block in blocks:
+        start = key(block["text"])
+        if words and start.startswith(words) and abs(block_top(block, mark.page) - top) <= max(12, 1.5 * size):
+            return block["order"] if start == words else block["order"] - .5
+    below = [block for block in blocks if block_top(block, mark.page) <= top + 2]
+    column = [block for block in below if mark.x and any(
+        box[0] == mark.page and box[1] - 2 <= mark.x <= box[3] for box in block["boxes"])]
+    pool = column or below
+    if pool:
+        return max(pool, key=lambda block: (block_top(block, mark.page), -block["order"]))["order"] - .5
+    return max((block["order"] for block in blocks), default=-1) + .5
+
+
+def assign_in_order(reader, blocks, limit):
+    """Heading paths in the layout model's reading order. `blocks` are Docling's blocks in reading order (order,
+    pages, boxes, text, heading); heading candidates are decided by the same sources as assign() (outline, printed
+    numbering and type, the model), and a candidate that is not used as a heading stays a row. Returns the rows with
+    their paths and the publication titles."""
+    outline = bookmark_paths(reader)
+    on_page = defaultdict(list)
+    model = defaultdict(list)
+    for block in blocks:
+        page = min(block["pages"])
+        on_page[page].append(block)
+        if not block.get("heading"):
+            continue
+        box = next(box for box in block["boxes"] if box[0] == page)
+        height = float(reader.pages[page - 1].mediabox.height)
+        value = compact(block["text"])
+        if value and .07 * height < box[2] < .94 * height and not EXCLUDE.match(value):
+            model[page].append(Mark(page, box[2], box[1], value, numbering(value, True), None, top_aligned=True,
+                                    order=block["order"]))
+    first = [mark.text for number in sorted(model) if number <= 6 for mark in model[number]]
+    publication = publication_titles(reader, page_lines(reader.pages[0], body_band=False), outline=outline,
+                                     first_headings=first)
+    roots = {path[0] for entries in outline.values() for path, _ in entries}
+    publication = outline_exempt(publication, roots)
+    outline_titles = {title for entries in outline.values() for path, _ in entries for title in path}
+    aliases = {}
+    styles = Counter()
+    marks = []
+    for i in range(1, min(limit, len(reader.pages)) + 1):
+        page = reader.pages[i - 1]
+        seen, count = source_marks(page, i)
+        styles.update(count)
+        for mark in combine(seen, outline[i], model[i], i, float(page.mediabox.height),
+                            outline_titles=outline_titles or None, publication=publication, aliases=aliases,
+                            model_pages=True):
+            if mark.order is None:
+                mark.order = place(mark, on_page[i])
+            marks.append(mark)
+    body_size = styles.most_common(1)[0][0][0] if styles else 0
+    scales = sorted({style[0] for style in styles if style[1] and style[0] >= body_size}, reverse=True)
+    stack = []
+    running = {"parents": outline_parents(outline)}
+    events = sorted([(mark.order, 0, n, mark) for n, mark in enumerate(marks)]
+                    + [(block["order"], 1, n, block) for n, block in enumerate(blocks)], key=lambda e: e[:3])
+    used = set()        # blocks that print a heading used in the path
+    rows = []
+    for order, kind, _, item in events:
+        if kind == 0:
+            if order not in used and sweep(stack, item, running, body_size, scales,
+                                           local_styles=not outline_titles) and float(order).is_integer():
+                used.add(order)
+            continue
+        if order in used:
+            continue            # this block prints the heading itself
+        item["path"] = [title for _, title, _ in stack]
+        rows.append(item)
+    return rows, publication
 
 
 def read_json(path):

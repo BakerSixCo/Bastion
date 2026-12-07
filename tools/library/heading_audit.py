@@ -124,6 +124,32 @@ def build_sections(pages, kit, docling, split_headings=False):
     return output
 
 
+def docling_sections(pages, kit, docling, stats=None):
+    """The Docling section records (sections.document_rows) of each sampled document, read up to its last sampled
+    page; a row is listed on every page it covers."""
+    import sections as records
+
+    loader = Path(__file__).resolve().parents[1] / "kit" / "kit.py"
+    reader_type = runpy.run_path(str(loader))["pypdf_module"]().PdfReader
+    plan = {row["phone"]: row["pc"] for row in headings.read_json(kit / "phone-plan.json")["items"]}
+    grouped = defaultdict(list)
+    for page in pages:
+        grouped[page["doc"]].append(page)
+    output = {}
+    for name, marks in grouped.items():
+        sha = marks[0]["sha256"]
+        source = source_pdf(kit, plan, name, sha)
+        with source.open("rb") as pdf:
+            if hashlib.file_digest(pdf, "sha256").hexdigest() != sha:
+                raise ValueError(f"source checksum mismatch: {name}")
+        last = max(page["page"] for page in marks)
+        rows = records.document_rows(name, sha, source, docling / Path(name).stem, reader_type(str(source)),
+                                     last_page=last, stats=stats)
+        for mark in marks:
+            output[name, mark["page"]] = [row for row in rows if mark["page"] in row["pages"]]
+    return output
+
+
 # A leading publisher number: "Chapter 4", "4-1.", "2.3", "IV." (a bare Roman numeral needs its "." or ")", so that
 # words such as "Mild" or "Civil" are not read as numbers).
 LEAF_NUMBER = re.compile(r"^(?:(?:chapter|section|appendix|part)\s+(\d+(?:[.\-‐‑‒–—]\d+)*|[ivxlcdm]+)[.):]?"
@@ -212,11 +238,20 @@ def main():
     parser.add_argument("--sections", type=Path, help="read the saved section rows instead of extracting")
     parser.add_argument("--save-sections", type=Path)
     parser.add_argument("--split-headings", action="store_true")
+    parser.add_argument("--records", choices=["docling", "pdfium"], default="pdfium",
+                        help="docling: the Docling section records (sections.py), tables included; pdfium: the "
+                             "PDFium line-block harness (no table records)")
     parser.add_argument("--examples", action="store_true")
     args = parser.parse_args()
     pages = frozen_pages(args.partition)
+    stats = Counter()
     if args.sections:
         sections = {(doc, page): rows for doc, page, rows in headings.read_json(args.sections)}
+    elif args.records == "docling":
+        if not args.docling:
+            parser.error("--records docling needs --docling")
+        sections = docling_sections(pages, args.kit, args.docling, stats)
+        print(json.dumps(dict(stats)), file=sys.stderr)
     else:
         sections = build_sections(pages, args.kit, args.docling, args.split_headings)
     if args.save_sections:
