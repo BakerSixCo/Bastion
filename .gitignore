@@ -7,3 +7,6 @@ __pycache__/
 
 # Live accelerator queue (machine-local paths, changes while jobs run)
 tools/gpu/queue.json
+# Source-card pilot: fetched publisher pages (managed content, never committed) and the sealed holdout
+tools/knowledge/source-pilot/files/
+tools/knowledge/source-pilot/.sealed/

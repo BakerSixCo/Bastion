@@ -9,7 +9,10 @@ files. A lane runs `tools/chatgpt/checkin.py`, which prints its list, each task'
 **Redirect (owner 2026-12-06): BASTION stops writing its own cards.** Cards become source cards: whole, unchanged
 sections of current official publications (`docs/source-cards-design.md`, build-sheet decision 17). The written-card
 gate work (reviewer trials, checklists, hazard registers) is parked, and round three stays sealed. Lane D builds
-`source-cards-1`; Lane A finishes `page-view-1`, the original-page view every source card opens.
+`source-cards-1`; Lane A finishes `page-view-1`, the original-page view every source card opens. **Owner 12-06 "Proceed":**
+the prep list in `docs/kb-research/source-cards-trinity/consensus.md` is queued. From Monday 12-07, Lane B runs
+`lay-sources-1` then `source-questions-1`, Lane C runs `html-tree-1`, and Lane A runs `source-list-phone-1` after
+`page-view-1`.
 
 **Slow down (owner 12-05: Claude has 17% of its week left until Monday 12-07, and every lane commit needs a Claude
 review).** After the 5-hour reset only Lanes A and D run: each finishes the open tasks on its list and then runs

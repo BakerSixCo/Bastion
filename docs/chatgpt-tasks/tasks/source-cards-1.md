@@ -47,7 +47,7 @@ word count only.
 | Whole | A row of the path is missing or out of order, a table or list is partial, or inherited context or a footnote is left out. |
 | Stands alone | The unit has a cross-reference ("see paragraph 4-21", "the steps above", "Table 3-2", "as described in") whose target is not in the unit. Write the pattern list as data, with tests for each pattern. |
 | Current | The label is not `current` or `only-source`. Also fails on OCR text, and on a source marked historic, outdated or superseded. |
-| Audience | The source audience is not `lay`. Trained, military and clinician material stays in library search. |
+| Audience | A medical unit (by the register's subject areas) whose source audience is not `lay`, or any unit whose source audience is `clinician`. Non-medical units from `trained` sources pass and carry the audience label. |
 | Rights | The register has no redistribution rights or attribution recorded for the item. |
 
 ## Planted-defect test (the release gate for the code)

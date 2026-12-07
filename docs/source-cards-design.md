@@ -61,7 +61,7 @@ answer. That keeps the owner's rule: never show a wrong answer.
 | Whole | No row of the unit missing or out of order; lists and tables complete; inherited context and footnotes present. |
 | Stands alone | No reference outside the unit ("see paragraph 4-21", "the steps above", "Table 3-2") unless its target is included. A figure reference opens the page. |
 | Current | Only `current` sections (or `only-source` with its label). Never historic, outdated, superseded, or unchecked OCR. |
-| Audience | Default lay results use only lay-audience sources. Trained-responder, military and clinician material stays in the library search, where it is labelled. |
+| Audience | Medical topics: lay-audience sources only; trained-responder, military and clinician material stays in the library search, labelled. Non-medical topics (fire, shelter, navigation, signalling): trained or military sources are allowed, labelled "Written for soldiers" (or the stated audience) and listed after lay sources. |
 | Rights | The register records redistribution rights and required attribution per item, including third-party material inside government documents. Unknown rights mean no card. |
 
 **Planted-defect test:** every gate must catch 100% of its planted defects. The planted classes are:

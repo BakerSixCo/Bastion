@@ -10,7 +10,9 @@ Codex, high) answered in parallel. Verdicts: **all three ADOPT WITH CHANGES.**
   (abstractive), and whole units keep their warnings (DITA/S1000D, DISCERN-style provenance).
 - **Lay sources first.** Trained-responder, military and clinician material is not in the default lay medical
   results. Gemini and GPT say to exclude it; Claude said rank it lower and label it. Exclusion is adopted, as the
-  stricter reading.
+  stricter reading, for **medical** topics. For non-medical survival skills (fire, shelter, navigation), Claude and
+  Gemini allow trained or military sources with a label, and they are listed after lay sources. Gemini's exclusion
+  named military *medical* texts. Without this, those topics would have no public-domain source.
 - **Verify the parse against the PDF itself.** Equality with Docling's output only shows the text was copied
   correctly, not that the parse was right (Gemini and GPT called this gate circular; Claude asked for comparison with
   the text layer). Check reading order, tables and section boundaries independently. Where that is not possible, open
