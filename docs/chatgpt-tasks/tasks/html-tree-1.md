@@ -1,7 +1,7 @@
 ---
 id: html-tree-1
 lane: C
-status: parked  # Claude is building this on claude/html-tree-1 (owner 12-07: "as quickly and as accurately as possible")
+status: done  # blessed 12-07 (Claude): merged from claude/html-tree-1 (6ba3b56f)
 order: 1
 branch: claude/html-tree-1
 updated: 2026-12-07 06:55
