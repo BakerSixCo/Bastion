@@ -1,4 +1,4 @@
-# guide-challenge-1: writer brief
+# guide-challenge-1: writer brief (v2, after the pilot)
 
 You are writing test questions for BASTION, an offline phone app for people in the backcountry, off-grid or in an
 emergency. The app has a list of guide pages and a search box where people type or speak a few words to find a page.
@@ -18,6 +18,7 @@ Every object has three wordings of the same need:
 For each domain in `domains.json` that your task names, write the number of topics your task gives. A topic is
 something a real person might look up on such a phone: a practical need, an emergency, an illness, a how-to, gear or a
 skill. Use the domain's subject list for ideas and spread over it. No two topics may be about the same thing.
+Your task lists topics that already exist elsewhere: do not write those, or anything close to them.
 
 Fields: `domain` (the domain's `domain` string, copied exactly), `topic` (a short name), `terms`, `keyword`,
 `question`, `spoken`.
@@ -40,10 +41,12 @@ Fields: `page` (the page id), `keyword`, `question`, `spoken`.
 
 For each page your task names from `pages.json`, write 2 questions about the page's main subject with one added detail
 that changes what the person needs to know: a population (for example pregnant, elderly, a toddler), a medicine they
-take, a condition they have, a symptom, a place, or a piece of gear. The two details of one page must be of different
-kinds.
+take, a condition they have, a symptom, a place, or a piece of gear. Prefer specific details that a short official
+page on the subject would probably not mention (a named medicine, a chronic condition, an unusual place or piece of
+gear) over common ones (a child, a tent, a hill). The details of one page must differ in kind where possible.
 
 Fields: `page`, `kind` (one of `population`, `medicine`, `condition`, `symptom`, `place`, `gear`), `subjectTerms`
-(words naming the main subject, taken from the page's title where possible), `detailTerms` (words naming the detail),
+(words naming the page's own specific subject, such as "frostbite" rather than "cold"; avoid words that appear in
+many page titles, such as "water", "safe" or "emergency"), `detailTerms` (words naming the detail),
 `keyword` (up to 5 words), `question`, `spoken`. Terms are lower case, and `*` is allowed as in part A. Each wording
 must contain at least one subject term and at least one detail term.

@@ -1,0 +1,68 @@
+{
+ "plan": "docs/chatgpt-tasks/guide-challenge-1-plan.md",
+ "set": {
+  "file": "guide-challenge-pilot.jsonl",
+  "sha256": "bb62de106e555c9d08702e4ed05d723a838f6979dbf256e8efe5a003e5444b07",
+  "lines": 32,
+  "sealed": false
+ },
+ "seed": "guide-challenge-1 2026-12-08",
+ "registerPagesChecked": 64,
+ "briefs": {
+  "auditor-brief.md": "814920cc560d1e9884fce7c77210386fb798f08a0fac4f27883fe09108e92e2e",
+  "writer-brief.md": "2e1e9e641d95d578330aa773949a7f68f63ead88151759e1c33791b5544f7034"
+ },
+ "raw": {
+  "audit-questions.json": "e19d3a1eac154a047a8833d632f4a6440033bfb307b73447c214ae561f4a2201",
+  "audit.json": "110a1f5e462a32b3683c1469f9589a09299cf1f6b873636ee8407bd7c207406f",
+  "detail.json": "818254b15a4c2ed8fda0f1b9852a89d77f74cf612eb10304a1b2984a1c595c30",
+  "lay.json": "36aa5f69e2c6c9f14ccc1d475659cfe65809af4e5b62665adc898a0c1074c725",
+  "topics.json": "bfee44e42e2872344615975c85597ce300a044fc2165a9ad9df2b1fb7a541ec8"
+ },
+ "counts": {
+  "uncovered": {
+   "units": 1,
+   "items": 4,
+   "byShape": {
+    "keyword": 1,
+    "question": 1,
+    "spoken": 1,
+    "misspelled": 1
+   },
+   "noTypo": 0,
+   "byDomain": {
+    "24": 1
+   }
+  },
+  "lay": {
+   "units": 6,
+   "items": 24,
+   "byShape": {
+    "keyword": 6,
+    "question": 6,
+    "spoken": 6,
+    "misspelled": 6
+   },
+   "noTypo": 0
+  },
+  "detail": {
+   "units": 1,
+   "items": 4,
+   "byShape": {
+    "keyword": 1,
+    "question": 1,
+    "spoken": 1,
+    "misspelled": 1
+   },
+   "noTypo": 0,
+   "byKind": {
+    "condition": 1
+   }
+  }
+ },
+ "dropped": {
+  "detail: a page mentioning the subject mentions the detail": 5,
+  "uncovered: a register page holds a key term": 2,
+  "uncovered: overlaps a topic of the existing question sets or the pilot": 3
+ }
+}

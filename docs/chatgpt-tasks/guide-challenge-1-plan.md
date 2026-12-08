@@ -19,14 +19,15 @@ All questions are written blind and checked by code. Questions that fail a check
 edited.
 
 **1. Uncovered topics.** Bar: nothing listed.
-- About 240 candidate topics, 6 for each of the 40 domains of `docs/library-goal.md`. The writer is not shown which
-  pages BASTION has.
+- About 320 candidate topics, 8 for each of the 40 domains of `docs/library-goal.md`. The writer is not shown which
+  pages BASTION has. It is told the existing sets' topics, to avoid them.
 - Each topic gets its key terms (the words that name it: synonyms and plurals).
 - Code keeps a topic only if none of its key terms appears in any register page's title, headings or text (all 64
   pages, withheld ones too). This is `questions.check_topic`, unchanged.
 - A blind auditor then sees the Guides pages' names (title, topic names, headings). It drops any topic it thinks a
   page covers, even partly. This step fails closed.
-- If two topics share a key term, only the first is kept. A topic is one unit.
+- Every topic is new. A topic is dropped if one of its key terms overlaps one of an earlier topic, the pilot's,
+  or the existing question sets' 60 topics (`questions.TOPIC_SLOTS`, tuning and holdout). A topic is one unit.
 
 **2. Lay questions for covered pages.** Bar: the right page is in the first 5.
 - For each of the 57 Guides pages, the writer gets the title and register topic names, the same text the browse screen
@@ -34,16 +35,28 @@ edited.
 - The instruction asks for lay words: "write how a worried person with no training would type or say it; don't copy
   the page's technical words unless such a person would use them." The writer is not told how the search works.
 - Right pages: the target page, plus any page that shares one of its register topic names (fixed by code).
-- A blind auditor checks that the target page fits the situation. If it says no, the question is dropped.
+- A blind auditor, not told the target, names the pages that fit the situation. The question is kept only if one of
+  them is a right page.
 - A situation is one unit.
 
 **3. Covered subject with an uncovered detail.** Bar: the subject's page is in the first 5.
-- For each Guides page, the writer writes 2 questions about the page's subject with an added detail: a population, a
+- For each Guides page, the writer writes 4 questions about the page's subject with an added detail: a population, a
   medicine, a condition, a symptom, a place or a piece of gear. It gives the subject terms and the detail terms.
 - Code keeps a question only if `questions.near_miss` holds:
   - a page names the subject in its title or a heading (these pages, `heldBy`, are the right pages);
   - no page that mentions the subject mentions the detail.
 - A question is one unit.
+
+## Changed after the pilot (12-08), before any sealed question
+
+The unsealed pilot (`guide-challenge-pilot.jsonl`, writer brief v1) kept 1 of 6 topics, 6 of 6 situations and 1 of 6
+details. Its causes, and what changed:
+- 3 of the 5 dropped topics repeated the existing sets' topics. The writer is now told them, and writes 8 topics per
+  domain instead of 6.
+- 5 of 6 details were mentioned beside their subject on some page, because the subject words were broad ("water" is on
+  52 of 64 pages) or the details common (tent, ridge, child). Writer brief v2 asks for subject words specific to the
+  page and less common details, and the writer writes 4 per page instead of 2. The checks themselves are unchanged.
+- Writer and auditor output may be split over several files, so the work can go to several agents.
 
 ## Shapes
 

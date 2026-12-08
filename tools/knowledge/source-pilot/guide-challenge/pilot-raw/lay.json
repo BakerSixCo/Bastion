@@ -1,0 +1,8 @@
+[
+ {"page": "nps-campfires", "keyword": "fire won't light", "question": "Everything is wet from the rain and I can't get my fire to catch, what do I do?", "spoken": "everything's soaked and my fire just won't catch"},
+ {"page": "nps-campfires", "keyword": "fire without lighter", "question": "My lighter died and I have no matches, how else can I start a fire?", "spoken": "my lighter's dead and I've got no matches, how else can I get a fire going"},
+ {"page": "nps-campfires", "keyword": "what wood to gather", "question": "I've never built a campfire before, what kind of sticks and how many do I need to collect?", "spoken": "I've never made a campfire, what sticks should I pick up and how many"},
+ {"page": "medlineplus-choking", "keyword": "man choking", "question": "My husband is grabbing his throat and can't talk at dinner, what do I do?", "spoken": "my husband's choking on his food and can't talk, help"},
+ {"page": "medlineplus-choking", "keyword": "choking alone", "question": "I'm alone and food is stuck in my throat, what can I do to myself?", "spoken": "I'm by myself and something's stuck in my throat"},
+ {"page": "medlineplus-choking", "keyword": "food stuck face blue", "question": "Grandma swallowed a piece of meat and her face is turning blue, what should I do?", "spoken": "grandma swallowed some meat and her lips are turning blue"}
+]

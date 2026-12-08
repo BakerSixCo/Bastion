@@ -97,9 +97,24 @@ def cmd_inputs(args):
 # Writer output, auditor input
 
 def read_raw(raw):
+    """(topics, lay, detail): each the concatenation of NAME.json or NAME-*.json in file-name order (several writer
+    agents may each write one file)."""
     raw = Path(raw)
-    load = lambda name: json.loads((raw / name).read_text(encoding="utf-8")) if (raw / name).is_file() else []
-    return load("topics.json"), load("lay.json"), load("detail.json")
+    def load(name):
+        files = sorted(raw.glob(f"{name}.json")) + sorted(raw.glob(f"{name}-*.json"))
+        return [row for f in files for row in json.loads(f.read_text(encoding="utf-8"))]
+    return load("topics"), load("lay"), load("detail")
+
+
+def read_audit(raw):
+    """{qid: pages} from audit.json or audit-*.json (not audit-questions*.json)."""
+    out = {}
+    for f in sorted(Path(raw).glob("audit*.json")):
+        if f.name.startswith("audit-questions"):
+            continue
+        for a in json.loads(f.read_text(encoding="utf-8")):
+            out[a["qid"]] = list(a.get("pages") or [])
+    return out
 
 
 def audit_questions(topics, lay):
@@ -114,9 +129,11 @@ def audit_questions(topics, lay):
 def cmd_audit_input(args):
     topics, lay, _ = read_raw(args.raw)
     rows = audit_questions(topics, lay)
-    (Path(args.raw) / "audit-questions.json").write_text(json.dumps(rows, indent=1, ensure_ascii=False),
-                                                         encoding="utf-8")
-    print(f"audit-input: {len(rows)} questions")
+    n = max(1, args.parts)
+    for k in range(n):
+        name = "audit-questions.json" if n == 1 else f"audit-questions-{k + 1}.json"
+        (Path(args.raw) / name).write_text(json.dumps(rows[k::n], indent=1, ensure_ascii=False), encoding="utf-8")
+    print(f"audit-input: {len(rows)} questions in {n} file(s)")
     return 0
 
 
@@ -178,6 +195,13 @@ def contains_any(terms, text):
     return any(questions.term_pattern(t).search(folded) for t in terms)
 
 
+def overlaps(terms, others):
+    """Two key-term lists name the same thing: a term of one matches inside a term of the other (whole words)."""
+    plain = lambda t: t.rstrip("*")
+    return any(questions.term_pattern(a).search(plain(b)) or questions.term_pattern(b).search(plain(a))
+               for a in terms for b in others)
+
+
 def wordings(row):
     return {s: str(row.get(s) or "").strip() for s in SHAPES}
 
@@ -196,16 +220,15 @@ def variants(part, unit, row, right, extra):
 def build(raw, all_pages, gpages, exclude_raw=None):
     """(items, counts, dropped). all_pages: questions.pilot_pages of every register entry; gpages: guide_pages()."""
     topics, lay, detail = read_raw(raw)
-    audit = {}
-    audit_path = Path(raw) / "audit.json"
-    if audit_path.is_file():
-        audit = {a["qid"]: list(a.get("pages") or []) for a in json.loads(audit_path.read_text(encoding="utf-8"))}
+    audit = read_audit(raw)
     gids = {p["id"] for p in gpages}
     topics_of = {p["id"]: set(p["topics"]) for p in gpages}
-    excluded_terms, excluded_text = set(), set()
+    # Every topic is new: none overlaps the existing question sets' topics (tuning and holdout) or the pilot's.
+    excluded_terms = {questions.fold(x) for slot in questions.TOPIC_SLOTS for x in slot["terms"]}
+    excluded_text = set()
     if exclude_raw:
         et, el, ed = read_raw(exclude_raw)
-        excluded_terms = {questions.fold(x) for t in et for x in t.get("terms", [])}
+        excluded_terms |= {questions.fold(x) for t in et for x in t.get("terms", [])}
         excluded_text = {questions.fold(r.get(s, "")) for r in el + ed for s in SHAPES}
     dropped = collections.Counter()
     items, seen_text, seen_terms = [], set(), set()
@@ -225,8 +248,10 @@ def build(raw, all_pages, gpages, exclude_raw=None):
         reason = fresh(t)
         if not reason and not terms:
             reason = "no key terms"
-        if not reason and set(terms) & (seen_terms | excluded_terms):
-            reason = "shares a key term with another topic or the pilot"
+        if not reason and overlaps(terms, excluded_terms):
+            reason = "overlaps a topic of the existing question sets or the pilot"
+        if not reason and overlaps(terms, seen_terms):
+            reason = "overlaps an earlier topic"
         if not reason and not all(contains_any(terms, v) for v in wordings(t).values()):
             reason = "a wording has none of its key terms"
         check = questions.check_topic(all_pages, {"terms": terms}) if not reason else None
@@ -443,6 +468,7 @@ def main(argv=None):
     p.add_argument("--out", required=True)
     p = sub.add_parser("audit-input")
     p.add_argument("--raw", required=True)
+    p.add_argument("--parts", type=int, default=1)
     p = sub.add_parser("build")
     p.add_argument("--raw", required=True)
     p.add_argument("--pilot", action="store_true")
