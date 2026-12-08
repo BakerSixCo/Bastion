@@ -16,6 +16,7 @@ import android.util.Log
 import kotlinx.coroutines.launch
 import com.bastion.terminal.link.LinkClient
 import com.bastion.terminal.nav.LocationSource
+import com.bastion.terminal.nav.TrailSession
 
 /**
  * Keeps BASTION alive in the background (owner decision 2026-11-22: always
@@ -42,7 +43,14 @@ class BastionService : Service() {
         val n: Notification = Notification.Builder(this, CHANNEL)
             .setSmallIcon(R.drawable.ic_stat_bastion)
             .setContentTitle("BASTION is on")
-            .setContentText("Receiving mesh messages. Turn off in BASTION → Mesh.")
+            .setContentText(
+                when (TrailSession.mode()) {
+                    // Android also shows its location indicator; this says why.
+                    TrailSession.Mode.RECORDING -> "Recording your trail (in memory only). Open BASTION to walk back."
+                    TrailSession.Mode.RETRACING -> "Guiding you back along your trail."
+                    TrailSession.Mode.OFF -> "Receiving mesh messages. Turn off in BASTION → Mesh."
+                }
+            )
             .setOngoing(true)
             .setContentIntent(open)
             .build()
@@ -93,11 +101,14 @@ class BastionService : Service() {
             sync(context)
         }
 
-        /** Starts or stops the service to match the setting. Call from the foreground. */
+        /**
+         * Starts or stops the service to match the setting, or keeps it running while a trail records or guides
+         * (it is what keeps GPS coming with the screen off). Call from the foreground.
+         */
         fun sync(context: Context) {
             val app = context.applicationContext
             val intent = Intent(app, BastionService::class.java)
-            if (isEnabled(app)) {
+            if (isEnabled(app) || TrailSession.mode() != TrailSession.Mode.OFF) {
                 runCatching { app.startForegroundService(intent) }
                     .onFailure { Log.w("Bastion", "start refused: ${it.message}") }
             } else {

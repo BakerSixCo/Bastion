@@ -335,6 +335,8 @@ private fun MapView(store: MapPacks, packs: List<MapPack>, modifier: Modifier) {
     var nearKind by remember { mutableStateOf("") }
     var nearList by remember { mutableStateOf<List<MapPacks.Place>?>(null) }
     var showLegs by rememberSaveable { mutableStateOf(false) }
+    // The retrace trail (Home → Trail), drawn in orange; stretches with no GPS fix dashed.
+    val trail by remember { com.bastion.terminal.nav.TrailSession.get(ctx) }.state.collectAsState()
     // Back closes the route steps first, then leaves Map (screen tour 12-01: Back left Map with the steps open).
     BackHandler(enabled = showLegs) { showLegs = false }
     var drive by rs::drive
@@ -611,6 +613,15 @@ private fun MapView(store: MapPacks, packs: List<MapPack>, modifier: Modifier) {
                 r.legs.forEachIndexed { i, leg ->
                     if (i > 0) marker(text, sx(Geo.x(leg.from.lon)), sy(Geo.y(leg.from.lat)), Color(0xFF0D47A1), "$i", density)
                 }
+            }
+            // Retrace trail.
+            for (i in 1 until trail.points.size) {
+                val a = trail.points[i - 1]; val b = trail.points[i]
+                drawLine(
+                    Color(0xFFE65100), Offset(sx(Geo.x(a.lon)), sy(Geo.y(a.lat))), Offset(sx(Geo.x(b.lon)), sy(Geo.y(b.lat))),
+                    strokeWidth = 4f * density,
+                    pathEffect = if (b.gapBefore) PathEffect.dashPathEffect(floatArrayOf(10f * density, 6f * density)) else null,
+                )
             }
             // Driving routes: the others thin and grey under the chosen one.
             drives.forEachIndexed { i, r ->

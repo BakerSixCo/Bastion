@@ -79,6 +79,7 @@ fun HomeScreen(
     onEmergency: () -> Unit = {},
     onOpenMap: () -> Unit = {},
     onOpenMesh: () -> Unit = {},
+    onOpenTrail: () -> Unit = {},
     onAsk: (String) -> Unit = {},
     onMessage: (String) -> Unit = {},
     onUndoable: (String, () -> Unit) -> Unit = { m, _ -> onMessage(m) },
@@ -92,7 +93,7 @@ fun HomeScreen(
         AppsGrid(onMessage = onMessage, onUndoable = onUndoable)
     }
     val know: @Composable () -> Unit = {
-        PositionCard(field, onOpenMap, onMessage)
+        PositionCard(field, onOpenMap, onOpenTrail, onMessage)
         MeshCard(onOpenMesh)
         QuickAsk(onAsk)
     }
@@ -178,7 +179,7 @@ private fun StatusItem(text: String, warn: Boolean = false) {
 
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
-private fun PositionCard(s: FieldState, onOpenMap: () -> Unit, onMessage: (String) -> Unit) {
+private fun PositionCard(s: FieldState, onOpenMap: () -> Unit, onOpenTrail: () -> Unit, onMessage: (String) -> Unit) {
     val p = s.position
     val ctx = LocalContext.current
     Card(Modifier.fillMaxWidth()) {
@@ -209,6 +210,11 @@ private fun PositionCard(s: FieldState, onOpenMap: () -> Unit, onMessage: (Strin
                     FilledTonalButton(onClick = { s.openLocationSettings() }, modifier = Modifier.heightIn(min = 48.dp)) { Text("Turn on Location") }
                 }
                 TextButton(onClick = onOpenMap, modifier = Modifier.heightIn(min = 48.dp)) { Text("Open map") }
+                // Retrace trail ("walk back the way I came"); says when one is recording.
+                val trail by remember { com.bastion.terminal.nav.TrailSession.get(ctx) }.state.collectAsState()
+                TextButton(onClick = onOpenTrail, modifier = Modifier.heightIn(min = 48.dp)) {
+                    Text(if (trail.mode == com.bastion.terminal.nav.TrailSession.Mode.OFF) TrailText.TITLE else "${TrailText.TITLE} (on)")
+                }
                 if (p.grid) {
                     // A grid is read out or typed elsewhere (ATAK, a message): copy it, with its age when it is old.
                     TextButton(

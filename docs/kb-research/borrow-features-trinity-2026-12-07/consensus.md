@@ -107,3 +107,9 @@ time, and skip the Morse SOS for now.
      the phone's satellite SOS.
    - While the page is open, GPS asks for a fix every second and the screen stays on.
    - Evidence is in `docs/status.md`.
+2. **Retrace trail: built** (`nav/Trail.kt`, `nav/TrailSession.kt`, `ui/TrailScreen.kt`, `TrailTest`).
+   - Home → "Trail", and EMERGENCY → "Walk back the way I came" once a trail exists. In memory only, as the majority
+     chose; the page says so first.
+   - Pass, simulated: a forked walk recorded with the screen locked on the emulator, followed back, with the stretch
+     that had no GPS drawn dashed and warned about. Nothing was written to storage.
+   - The trinity's 5 km real walk on a phone is still to do. Evidence is in `docs/status.md`.

@@ -77,6 +77,7 @@ fun BastionApp() {
     var readerZimFile by rememberSaveable { mutableStateOf("") }
     var emergency by rememberSaveable { mutableStateOf(false) }
     var settings by rememberSaveable { mutableStateOf(false) }
+    var trail by rememberSaveable { mutableStateOf(false) }
     // Library passage search, opened over Guides (from Guides, or from Home and Mesh with a query).
     var librarySearch by rememberSaveable { mutableStateOf(false) }
     // A Guides topic to open, from an emergency tile on the EMERGENCY screen ("" = the index); Guides clears it once open.
@@ -175,6 +176,14 @@ fun BastionApp() {
         return
     }
 
+    if (trail) {
+        BackHandler { trail = false }
+        Surface(Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {
+            androidx.compose.foundation.layout.Box(Modifier.safeDrawingPadding()) { TrailScreen(onClose = { trail = false }) }
+        }
+        return
+    }
+
     val open: (Long, String) -> Unit = { id, q ->
         readerDocId = id
         readerQuery = q
@@ -251,6 +260,7 @@ fun BastionApp() {
                     onEmergency = { emergency = true },
                     onOpenMap = { tab = Tab.MAP },
                     onOpenMesh = { tab = Tab.MESH },
+                    onOpenTrail = { trail = true },
                     onMessage = say,
                     onUndoable = sayUndoable,
                     // A typed question goes to the library passage search (Guides never answers questions).

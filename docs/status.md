@@ -41,6 +41,64 @@ Implemented (v0.1.0, `android/`):
 
 ## Test evidence
 
+### Retrace trail, "walk back the way I came" (2026-12-08, borrow-features trinity 3/3, memory only 2/3)
+
+- **What it does:** Home → position card → "Trail" (and EMERGENCY → "Walk back the way I came" once a trail exists)
+  starts, stops and follows a trail, like Garmin TrackBack and Apple Watch Backtrack. `nav/Trail.kt` (record and
+  guide, pure logic), `nav/TrailSession.kt` (the one trail, in memory), `ui/TrailScreen.kt`. The map draws it in
+  orange.
+  - Recording keeps a fix when it is accurate to 50 m, at most 30 s old, and at least 15 m (or twice its accuracy)
+    from the last point. A stretch with no usable fix for over 20 s across more than 50 m is marked and drawn dashed.
+  - Walking back follows the trail point by point from its newest end, never across to another part of the trail
+    while the walker is still on the stretch being followed (switchbacks). Only after the walker has left that
+    stretch by over 50 m and stands on an earlier part of the trail does it carry on from there. It shows the
+    distance and bearing to the next trail point, the distance along the trail to its start, "You are N m from your
+    trail", a warning on stretches with no fix, and what the arrow does not know.
+  - The page says first: "Kept in memory only, never saved." While a trail records or guides, BastionService runs as
+    a location foreground service (also when "always on" is off), so GPS keeps coming with the screen off.
+- **Bugs found and fixed while testing:**
+  - Started while standing still, a trail got no start point: Android sends the regular fixes only after 10 m of
+    movement, and the last one was over 30 s old. `LocationSource.freshFix()` now asks GPS for one fix when a trail
+    starts.
+  - A simulated 5 km walk with independent ±4 m jitter on every 1 s fix recorded 11.7 km. The test now uses the
+    standard GPS error model (Gauss-Markov, 30 s correlation), and the step is 15 m or twice the accuracy.
+  - Guidance could point back at a point already passed when a cut corner was noticed late, until the 50 m rejoin
+    rule caught it (51 m behind). Fixed with a "past the end of the stretch" check.
+  - The TAK card's "Forget" button broke at 200% font (`FontScaleUiTest`): its row now wraps (`FlowRow`).
+- **JVM tests (simulated walks, tested on the PC):** `TrailTest` (10), each walk over 20 random seeds.
+  - Forked walk (a 250 m spur out and back): walked back, it turns into the spur at the junction. It always points
+    at a trail point at most 60 m away and never back up the trail. Near the spur's tip, where both legs lie on one
+    line, it may turn back before the tip.
+  - Skipping the spur on the way back: it carries on from the earlier track and gets home.
+  - Switchbacks 20 m apart: followed leg by leg. The next point is never more than 75 m ahead or 45 m behind along
+    the trail; a jump to the leg below would be 150 m or more.
+  - 5 km walk with 2 minutes of lost GPS: one gap, shown as straight; recorded length 5,051 to 5,111 m; worst
+    target 47 m ahead and 11 m behind along the trail; home every time.
+  - Ten minutes standing still with drifting GPS: at most 5 points and 62 m of drift (bound in the test: 6 and 80).
+  - Source checks: no file, preference, database, saved UI state or track file in the trail code; the memory-only
+    notice comes before any button.
+- **Tested on emulator** (debug build, `Medium_Phone_API_37.0`, simulated GPS by `adb emu geo fix`, a fix every 11 s
+  while locked):
+  - A forked walk (200 m north, a 100 m spur east and back, then 212 m north-west) recorded with the screen locked:
+    every 20 m step was kept, 24 points and 460 m. BastionService ran with the location type (0x8).
+  - Location turned off for over a minute mid-walk, then on: recording carried on, and the stretch was drawn dashed
+    (600 m, 26 points).
+  - Walking back with the screen on: at the far end "20 m at 135° SE" with the no-fix warning; past the junction
+    "30 m at 090° E" into the spur; near the tip "50 m at 270° W"; then "30 m at 180° S"; at the start "You are back
+    at the start of your trail."
+  - Nothing stored: all 369 private files of BASTION were the same size and time before and after, and none holds
+    the trail's coordinates.
+  - At 200% font the trail page has no broken words. `FontScaleUiTest` passes 7/7.
+- **Not tested:**
+  - A real walk on a physical phone (the trinity's 5 km, screen locked, within 15 m).
+  - Battery use over hours.
+  - The wipe PIN with a trail recording: not run, because it erases the emulator's set-up data. The trail's only
+    copy is process memory, which the wipe's restart ends.
+  - The notification text while recording: notifications are off for BASTION on this emulator.
+  - Doze over hours with the screen off.
+  - The release APK.
+  - Guiding pages and the EMERGENCY button at 200% font.
+
 ### Red Cross First Aid app beside BASTION (2026-12-08, owner "Yes")
 
 The American Red Cross's own first-aid app (`com.cube.arc.fa`; IFRC's `com.cube.gdpc.fa` is the alternative) is
@@ -129,7 +187,7 @@ satellite SOS. While the page is open, GPS asks for a fix every second and the s
     topics" opens the index. `HomeUiTest` (6) and `DisclaimerUiTest` (2) pass on the device; `HomeLayoutTest` checks
     the wiring on the JVM.
   - `FontScaleUiTest` fails once on this emulator: the TAK card's "Forget" button breaks at 200% font size. That card
-    shows only with a TAK package imported, and this change did not touch it. It is not fixed yet.
+    shows only with a TAK package imported, and this change did not touch it. Fixed 2026-12-08 (the row wraps).
 - **Not tested:** the release APK, a physical phone, the "every page opens within 1 s on the slowest phone" check,
   and a misheard voice query. `adb input text` dropped letters from one long string; typing word by word did not.
   Whether a slow phone drops keystrokes is unmeasured.

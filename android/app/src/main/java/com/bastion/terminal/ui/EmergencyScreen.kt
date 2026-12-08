@@ -31,6 +31,7 @@ import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
@@ -97,6 +98,8 @@ fun EmergencyScreen(approvedOnly: Boolean = false, onClose: () -> Unit, onGuideT
     }
     var showLog by rememberSaveable { mutableStateOf(false) }
     var showPosition by rememberSaveable { mutableStateOf(false) }
+    var showTrail by rememberSaveable { mutableStateOf(false) }
+    val trail by androidx.compose.runtime.remember { com.bastion.terminal.nav.TrailSession.get(ctx) }.state.collectAsState()
 
     session.flow?.takeUnless { approvedOnly && it.test }?.let { f ->
         FlowPlayer(session, f, approvedOnly = approvedOnly, onExit = { session.close() })
@@ -105,6 +108,11 @@ fun EmergencyScreen(approvedOnly: Boolean = false, onClose: () -> Unit, onGuideT
     if (showPosition) {
         BackHandler { showPosition = false }
         PositionScreen(onClose = { showPosition = false })
+        return
+    }
+    if (showTrail) {
+        BackHandler { showTrail = false }
+        TrailScreen(onClose = { showTrail = false })
         return
     }
     if (showLog) {
@@ -127,6 +135,12 @@ fun EmergencyScreen(approvedOnly: Boolean = false, onClose: () -> Unit, onGuideT
             Column(horizontalAlignment = Alignment.CenterHorizontally) {
                 Text(PositionText.TITLE, fontSize = 24.sp, fontWeight = FontWeight.Bold)
                 Text(PositionText.SUBTITLE, fontSize = 14.sp, textAlign = androidx.compose.ui.text.style.TextAlign.Center)
+            }
+        }
+        // Only when there is a trail to follow: lost people need the way back, not a button that does nothing.
+        if (trail.points.isNotEmpty()) {
+            Button(onClick = { showTrail = true }, modifier = Modifier.fillMaxWidth().heightIn(min = 64.dp)) {
+                Text(TrailText.EMERGENCY, fontSize = 20.sp, fontWeight = FontWeight.Bold)
             }
         }
         val l = loaded

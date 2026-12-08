@@ -50,6 +50,24 @@ class LocationSource private constructor(private val app: Context) {
         gps.start()
     }
 
+    /**
+     * One fresh fix now, beside the regular updates. Those come only after 10 m of movement, so someone standing
+     * still when a trail starts would otherwise get no start point (found on emulator 2026-12-08).
+     */
+    fun freshFix() {
+        if (!hasPermission()) return
+        val m = lm ?: return
+        if (!m.isProviderEnabled(LocationManager.GPS_PROVIDER)) return
+        runCatching {
+            if (android.os.Build.VERSION.SDK_INT >= 30) {
+                m.getCurrentLocation(LocationManager.GPS_PROVIDER, null, app.mainExecutor) { l -> if (l != null) publish(l) }
+            } else {
+                @Suppress("DEPRECATION")
+                m.requestSingleUpdate(LocationManager.GPS_PROVIDER, { l -> publish(l) }, Looper.getMainLooper())
+            }
+        }
+    }
+
     /** Turn-by-turn needs a fix every second; otherwise every 10 s / 10 m saves battery. */
     fun fast(on: Boolean) {
         if (!gps.listening) start()

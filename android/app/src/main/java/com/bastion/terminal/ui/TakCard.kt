@@ -2,6 +2,8 @@ package com.bastion.terminal.ui
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
@@ -34,6 +36,7 @@ import java.util.Locale
 /** What the TAK package picker shows: zip files only (a data package is a .zip; some file apps label it octet-stream). */
 internal val TAK_PACKAGE_TYPES = arrayOf("application/zip", "application/x-zip-compressed", "application/octet-stream")
 
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun TakCard() {
     val ctx = LocalContext.current
@@ -75,7 +78,8 @@ fun TakCard() {
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
-            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            // Wraps at large font sizes; a Row squeezed "Forget" until the word broke (FontScaleUiTest at 200%).
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 if (!state.connected) OutlinedButton(onClick = {
                     note = null
                     // Only .zip files: "*/*" listed every file on the phone and the package had to be found in a long
