@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BASTION Guides prototype</title>
+<meta name="claude:search" content="A clickable phone-screen prototype of an offline first-aid and survival guide. People tap emergency tiles or topics, or type a few words to filter topic names, and read official government pages word for word. It looks like a simple mobile app with red emergency tiles, a topic index and a reader.">
+<style>
+/* VOICE: calm, clinical, field-ready; nothing decorative.
+   IDEA: the laminated index card on the inside cover of a field first-aid manual.
+   PICTURE: the working screen itself: red emergency tiles, then the topic index.
+   COLOUR and TYPE: white or near-black ground, ink, one signal red; Public Sans for its government-signage plainness.
+   LAYOUT: one phone-width column, large tap targets, the reader opens full width. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111214);--ink:light-dark(#15171a,#eceef1);--mute:light-dark(#5b6168,#a3a9b0);--line:light-dark(#dfe2e6,#2b2f35);--red:light-dark(#b3261e,#ff6b5e);--redbg:light-dark(#b3261e,#8e1f18);--card:light-dark(#f4f5f7,#1b1d21);--warn:light-dark(#fff4e5,#2e2414)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+.app{max-width:560px;margin:0 auto;padding:0 16px 48px}
+header{position:sticky;top:0;background:var(--bg);padding:14px 0 10px;border-bottom:1px solid var(--line);z-index:2}
+h1{font-size:30px;line-height:1.1;margin:0 0 4px}
+.sub{color:var(--mute);font-size:14px;margin:0 0 10px}
+.search{display:flex;gap:8px}
+input{flex:1;font:inherit;font-size:17px;padding:12px 14px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);min-height:48px}
+input:focus{outline:3px solid var(--red);outline-offset:1px}
+button{font:inherit;cursor:pointer;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:8px 14px}
+button:focus-visible{outline:3px solid var(--red)}
+.hint{font-size:13px;color:var(--mute);margin:6px 0 0}
+h2{font-size:20px;margin:22px 0 10px}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.tile{background:var(--redbg);color:#fff;border:0;text-align:left;font-weight:700;font-size:16px;line-height:1.25;padding:14px;min-height:76px}
+.row{display:flex;justify-content:space-between;align-items:center;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:12px 2px;min-height:52px}
+.row small{color:var(--mute);white-space:nowrap;padding-left:10px}
+.area{font-size:13px;font-weight:700;color:var(--mute);margin:18px 0 2px;letter-spacing:.02em}
+.result{display:block;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);margin:0 0 10px;padding:12px 14px}
+.result b{display:block;font-size:17px}.result span{display:block;font-size:14px;color:var(--mute)}
+.notice{border-left:4px solid var(--red);background:var(--card);padding:10px 12px;margin:12px 0;font-size:15px}
+.none{padding:18px 0}.none p{margin:0 0 12px;font-weight:600}
+.btns{display:flex;flex-wrap:wrap;gap:8px}
+.back{margin:12px 0 4px}
+.meta{color:var(--mute);font-size:14px;margin:4px 0 14px}
+.meta a{color:inherit;overflow-wrap:anywhere}
+.badge{display:inline-block;font-size:12px;font-weight:700;border:1px solid var(--line);border-radius:6px;padding:1px 6px;margin-right:6px}
+.sec{scroll-margin-top:150px}
+.sec h3{font-size:19px;margin:20px 0 6px;line-height:1.25}.sec .crumb{font-size:12px;color:var(--mute);margin:16px 0 -14px}
+.sec.target h3{color:var(--red)}
+.sec p{margin:0 0 10px}.sec ul{margin:0 0 10px;padding-left:20px}
+.warn{background:var(--warn);border-left:4px solid #d97706;padding:8px 12px;margin:0 0 10px}
+.scroll{overflow-x:auto;margin:0 0 12px}table{border-collapse:collapse;font-size:14px}td,th{border:1px solid var(--line);padding:4px 6px;vertical-align:top;text-align:left}
+footer{color:var(--mute);font-size:13px;margin-top:28px;border-top:1px solid var(--line);padding-top:10px}
+@media(max-width:600px){h1{font-size:26px}}
+</style>
+</head>
+<body>
+<div class="app">
+<header>
+<h1>Guides</h1>
+<p class="sub">Official first-aid and survival pages, word for word. Works offline.</p>
+<div class="search"><input id="q" type="search" placeholder="Type a topic: snake, burn, bleeding…" autocomplete="off" aria-label="Find a topic"></div>
+<p class="hint">Finds topic names and page headings. It does not answer questions.</p>
+</header>
+<main id="view"></main>
+<footer>Prototype on the PC, before any phone code: the real official pages and the real filter from guide_test.py (variant A: any word in a page's title, topic names or headings). Push-to-talk and library search are not in this prototype.</footer>
+</div>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+{
+const D = JSON.parse(document.getElementById('data').textContent);
+const FW = new Set(D.functionWords), byId = Object.fromEntries(D.pages.map(p => [p.id, p]));
+const wordSets = Object.fromEntries(D.pages.map(p => [p.id, new Set(p.words)]));
+const view = document.getElementById('view'), q = document.getElementById('q');
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// matcher.py's tokens/stem/terms_of, ported
+const DOUBLED = /([b-df-hj-km-np-rtv-y])\1$/;
+function stem(w) {
+  const cut = n => (w.length - n >= 3 ? w.slice(0, -n) : w);
+  let out = w, suffix = true;
+  if (w.endsWith('ies') && w.length > 4) out = w.length - 3 >= 3 ? cut(3) + 'y' : w;
+  else if (w.endsWith('sses')) out = cut(2);
+  else if (/(x|ch|sh|ss)es$/.test(w)) out = cut(2);
+  else if (w.endsWith('ing') && w.length > 5) out = cut(3);
+  else if (w.endsWith('ed') && w.length > 4 && !w.endsWith('eed')) out = cut(2);
+  else if (w.endsWith('s') && !/(ss|us|is)$/.test(w) && w.length > 3) out = cut(1);
+  else suffix = false;
+  if (suffix && out !== w && DOUBLED.test(out)) out = out.slice(0, -1);
+  if (out.endsWith('e') && out.length >= 4) out = out.slice(0, -1);
+  return out;
+}
+const tokens = t => (String(t).replace(/\s+/g, ' ').trim().replace(/[’‘]/g, "'").toLowerCase()
+  .replace(/'s\b/g, '').match(/[\p{L}\p{N}]+/gu) || []);
+function termsOf(t) { const out = []; for (const w of tokens(t)) { if (w.length < 2 || FW.has(w)) continue; const s = stem(w); if (!out.includes(s)) out.push(s); } return out; }
+function filter(text) {
+  const terms = termsOf(text), unknown = [], seenWords = new Map();
+  for (const w of tokens(text)) if (w.length >= 2 && !FW.has(w)) seenWords.set(stem(w), w);
+  for (const t of terms) if (!(t in D.idf)) unknown.push(seenWords.get(t) || t);
+  const scored = [];
+  D.pages.forEach((p, i) => {
+    const hit = terms.filter(t => wordSets[p.id].has(t));
+    if (hit.length) scored.push({p, i, hit, score: hit.reduce((a, t) => a + D.idf[t], 0)});
+  });
+  scored.sort((a, b) => b.score - a.score || a.i - b.i);
+  return {list: scored.slice(0, 5).map(s => ({p: s.p, hit: s.hit.map(t => seenWords.get(t) || t), stems: s.hit})), unknown};
+}
+const stack = [];
+function go(v) { stack.push(v); render(); window.scrollTo(0, 0); }
+function back() { stack.pop(); render(); }
+function render() {
+  const v = stack[stack.length - 1] || {kind: 'home'};
+  if (v.kind === 'page') return renderPage(v);
+  if (v.kind === 'topic') return renderTopic(v);
+  if (q.value.trim()) return renderResults(q.value);
+  renderHome();
+}
+function topicRow(t) { return `<button class="row" data-topic="${esc(t.name)}"><span>${esc(t.name)}</span><small>${t.pages.length > 1 ? t.pages.length + ' pages' : '1 page'} ›</small></button>`; }
+function renderHome() {
+  const tiles = D.pinned.map(n => `<button class="tile" data-topic="${esc(n)}">${esc(n)}</button>`).join('');
+  const areas = {};
+  for (const t of D.topics) (areas[t.area] = areas[t.area] || []).push(t);
+  const index = Object.keys(areas).sort().map(a => `<div class="area">${esc(a)}</div>` + areas[a].map(topicRow).join('')).join('');
+  view.innerHTML = `<h2>Emergencies</h2><div class="tiles">${tiles}</div><h2>All topics</h2>${index}`;
+}
+function renderResults(text) {
+  const {list, unknown} = filter(text);
+  let html = unknown.length ? `<div class="notice">Words not in any guide: <b>${unknown.map(esc).join(', ')}</b></div>` : '';
+  if (!list.length) {
+    html += `<div class="none"><p>No matching guide. Individual questions are not covered.</p><div class="btns"><button id="all">Show all topics</button><button disabled title="Not in this prototype">Search the library</button></div></div>`;
+  } else {
+    html += `<h2>Pages with these words</h2>` + list.map(r => `<button class="result" data-page="${esc(r.p.id)}" data-stems="${esc(r.stems.join(' '))}"><b>${esc(r.p.title)}</b><span>${esc(r.p.publisher)} · words found: ${r.hit.map(esc).join(', ')}</span></button>`).join('')
+      + `<div class="btns"><button id="all">Show all topics</button></div>`;
+  }
+  view.innerHTML = html;
+}
+function renderTopic(v) {
+  const t = D.topics.find(x => x.name === v.name);
+  view.innerHTML = `<button class="back" id="bk">‹ Back</button><h2>${esc(t.name)}</h2>` + t.pages.map(id => byId[id]).map(p =>
+    `<button class="result" data-page="${esc(p.id)}"><b>${esc(p.title)}</b><span>${esc(p.publisher)}${p.date ? ' · ' + esc(p.date) : ''}</span></button>`).join('');
+}
+function rowHtml(r) {
+  if (r.k === 'list') return '<ul>' + r.t.split('\n').map(l => `<li>${esc(l.replace(/^\s*[•\-◦▪]\s*/, ''))}</li>`).join('') + '</ul>';
+  if (r.k === 'warning') return `<div class="warn">${r.t.split('\n').map(esc).join('<br>')}</div>`;
+  if (r.k === 'table') {
+    const lines = r.t.split('\n'), cap = lines[0].includes(' | ') ? '' : lines.shift();
+    const rows = lines.map((l, i) => '<tr>' + l.split(' | ').map(c => i ? `<td>${esc(c)}</td>` : `<th>${esc(c)}</th>`).join('') + '</tr>').join('');
+    return (cap ? `<p><b>${esc(cap)}</b></p>` : '') + `<div class="scroll"><table>${rows}</table></div>`;
+  }
+  return r.t.split('\n').map(l => `<p>${esc(l)}</p>`).join('');
+}
+function renderPage(v) {
+  const p = byId[v.id], stems = v.stems || [];
+  let target = stems.length ? p.sections.findIndex(s => stems.some(t => s.last.includes(t))) : -1;
+  if (target < 0 && stems.length) target = p.sections.findIndex(s => stems.some(t => s.heads.includes(t)));
+  const secs = p.sections.map((s, i) => {
+    const crumb = s.path.length > 1 ? `<div class="crumb">${s.path.slice(0, -1).map(esc).join(' › ')}</div>` : '';
+    return `<section class="sec${i === target ? ' target' : ''}" id="s${i}">${crumb}${s.path.length ? `<h3>${esc(s.path[s.path.length - 1])}</h3>` : ""}${s.rows.map(rowHtml).join('')}</section>`;
+  }).join('');
+  view.innerHTML = `<button class="back" id="bk">‹ Back</button><h2>${esc(p.title)}</h2>
+    <div class="meta"><span class="badge">Official text, word for word</span>${esc(p.publisher)}${p.date ? ' · reviewed ' + esc(p.date) : ''}<br>Source: <a href="${esc(p.url)}">${esc(p.url)}</a></div>${secs}`;
+  if (target > 0) requestAnimationFrame(() => document.getElementById('s' + target).scrollIntoView());
+}
+view.addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  if (b.id === 'bk') return back();
+  if (b.id === 'all') { q.value = ''; stack.length = 0; return render(); }
+  if (b.dataset.topic) { const t = D.topics.find(x => x.name === b.dataset.topic); return t.pages.length === 1 ? go({kind: 'page', id: t.pages[0]}) : go({kind: 'topic', name: t.name}); }
+  if (b.dataset.page) return go({kind: 'page', id: b.dataset.page, stems: (b.dataset.stems || '').split(' ').filter(Boolean)});
+});
+q.addEventListener('input', () => { stack.length = 0; render(); });
+render();
+}
+</script>
+</body>
+</html>
