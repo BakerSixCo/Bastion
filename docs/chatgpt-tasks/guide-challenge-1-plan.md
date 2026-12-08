@@ -19,7 +19,7 @@ All questions are written blind and checked by code. Questions that fail a check
 edited.
 
 **1. Uncovered topics.** Bar: nothing listed.
-- About 220 candidate topics, spread over the 36 domains of `docs/library-goal.md`. The writer is not shown which
+- About 240 candidate topics, 6 for each of the 40 domains of `docs/library-goal.md`. The writer is not shown which
   pages BASTION has.
 - Each topic gets its key terms (the words that name it: synonyms and plurals).
 - Code keeps a topic only if none of its key terms appears in any register page's title, headings or text (all 64
