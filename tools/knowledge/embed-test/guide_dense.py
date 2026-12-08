@@ -12,6 +12,8 @@ Variants, each with a cosine floor swept (a page's score is its best-matching na
   dense   pages at or above the floor, best first, at most 5.
   gate    filter A's ranking, keeping only pages at or above the floor (meaning as a check on word hits).
   fill    filter B's pages first, then pages at or above the floor (strict first, dense after: the trinity's hybrid).
+  both    (--both) pages at or above a high floor, plus pages that hold a rare query word (guide_tuned's common-terms
+          rule, cutoff 0.2) at or above a low floor: word evidence lowers the bar (guide-dense trinity 12-08, point 5).
 """
 from __future__ import annotations
 
@@ -28,6 +30,7 @@ PILOT = HERE.parent / "source-pilot"
 sys.path.insert(0, str(PILOT))
 sys.path.insert(0, str(HERE))
 import guide_test as gt  # noqa: E402
+import guide_tuned  # noqa: E402
 import matcher  # noqa: E402
 import measure  # noqa: E402
 import questions  # noqa: E402
@@ -86,6 +89,10 @@ def variant(name, floor, dense, cache):
             listed = [pid for pid, v in sorted(s.items(), key=lambda kv: -kv[1]) if v >= floor]
         elif name == "gate":
             listed = [pid for pid in anyw if s[pid] >= floor]
+        elif name == "both":
+            high, low = floor
+            rare = set(RARE(question)[0])
+            listed = [pid for pid, v in sorted(s.items(), key=lambda kv: -kv[1]) if v >= high or (pid in rare and v >= low)]
         else:
             listed = allw + [pid for pid, v in sorted(s.items(), key=lambda kv: -kv[1]) if v >= floor and pid not in allw]
         return listed[:gt.LIMIT], unknown
@@ -93,29 +100,54 @@ def variant(name, floor, dense, cache):
 
 
 WORDS = {m: gt.Filter(gt.PAGES, m) for m in ("any", "all")}
+RARE_FILTER = guide_tuned.Tuned(gt.PAGES, common=0.2)
+
+
+def RARE(question):
+    """Every page the common-terms rule would list (no cut at 5)."""
+    saved, gt.LIMIT = gt.LIMIT, len(gt.PAGES)
+    try:
+        return RARE_FILTER(question)
+    finally:
+        gt.LIMIT = saved
+
+
+def with_covered(result, f, items):
+    """Trinity 12-08 point 5: a covered subject with an uncovered qualifier should still list the subject's page."""
+    groups = collections.defaultdict(list)
+    for it in items:
+        if it["kind"] in guide_tuned.QUALIFIED:
+            listed, _ = f(it["question"])
+            groups[measure.unit_of(it)].append(bool(set(listed) & set(it["check"].get("heldBy", []))))
+    result["covered"] = (sum(all(v) for v in groups.values()), len(groups))
+    return result
 
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--model", choices=sorted(MODELS), required=True)
     ap.add_argument("--out", type=Path, default=HERE / "out")
+    ap.add_argument("--both", action="store_true", help="only the 'both' sweep")
     args = ap.parse_args(argv)
     items = measure.load(questions.TUNING)
     paraphrases = measure.load(PILOT / "paraphrases-tuning.jsonl")
     dense = Dense(Encoder(args.model), gt.PAGES)
     cache, rows = {}, []
+    if args.both:
+        return sweep_both(dense, cache, items, paraphrases)
     for mode in ("any", "all"):
-        rows.append(("words " + mode, "-", gt.run(mode, items, paraphrases)))
+        rows.append(("words " + mode, "-", with_covered(gt.run(mode, items, paraphrases), gt.Filter(gt.PAGES, mode), items)))
     for name in ("dense", "gate", "fill"):
         for floor in FLOORS:
-            rows.append((name, f"{floor:.2f}", gt.run(name, items, paraphrases, variant(name, floor, dense, cache))))
+            f = variant(name, floor, dense, cache)
+            rows.append((name, f"{floor:.2f}", with_covered(gt.run(name, items, paraphrases, f), f, items)))
     best = sorted(max(cache[it["question"]][0].values()) for it in items if it["kind"] == "neg-topic")
     args.out.mkdir(parents=True, exist_ok=True)
     (args.out / f"guide-{args.model}.json").write_text(json.dumps(
         {"model": args.model, "repo": MODELS[args.model]["repo"], "uncoveredBest": best,
          "rows": [{"variant": n, "floor": fl, **r} for n, fl, r in rows]}, indent=1), encoding="utf-8")
     print(f"{args.model} ({MODELS[args.model]['repo']}); bars: lay groups >= 80%, uncovered topics nothing listed >= 95%")
-    print("variant floor | lay groups  questions | uncovered nothing listed | other kinds nothing listed")
+    print("variant floor | lay groups  questions | uncovered nothing listed | covered subject listed")
     last = None
     for n, fl, r in rows:
         g, i, neg = r["layGroups"], r["layItems"], r["nothingListed"]
@@ -125,10 +157,20 @@ def main(argv=None):
             continue
         last = key
         mark = " <- both bars" if g[0] >= 0.8 * g[1] and t[0] >= 0.95 * t[1] else ""
-        other = ", ".join(f"{k[4:]} {a}/{b}" for k, (a, b) in neg.items() if k != "neg-topic")
-        print(f"{n:>11} {fl:>5} | {g[0]:>3}/{g[1]} {i[0]:>4}/{i[1]} | {t[0]:>3}/{t[1]}{mark} | {other}")
+        c = r["covered"]
+        print(f"{n:>11} {fl:>5} | {g[0]:>3}/{g[1]} {i[0]:>4}/{i[1]} | {t[0]:>3}/{t[1]}{mark} | covered subject listed {c[0]}/{c[1]}")
     print(f"best page score for the {len(best)} uncovered-topic questions: min {best[0]:.3f}, "
           f"median {best[len(best) // 2]:.3f}, max {best[-1]:.3f}")
+    return 0
+
+
+def sweep_both(dense, cache, items, paraphrases):
+    for high in (0.40, 0.42, 0.44, 0.46, 0.48):
+        for low in [round(0.20 + 0.02 * i, 2) for i in range(int(round((high - 0.20) / 0.02)) + 1)]:
+            f = variant("both", (high, low), dense, cache)
+            r = with_covered(gt.run("both", items, paraphrases, f), f, items)
+            g, t, c = r["layGroups"], r["nothingListed"]["neg-topic"], r["covered"]
+            print(f"both high {high:.2f} low {low:.2f} | lay {g[0]}/{g[1]} | uncovered {t[0]}/{t[1]} | covered {c[0]}/{c[1]}")
     return 0
 
 

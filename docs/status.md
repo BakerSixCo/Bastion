@@ -59,6 +59,15 @@ Scripts: `tools/knowledge/embed-test/`. The holdout was not opened, nothing is f
   - a tuned word search with lay entry terms;
   - a larger sealed set of uncovered and short queries;
   - a phone check that the phone's scores match the PC's.
+- **guide-tuned-1 (12-08, steps 1–2; `docs/chatgpt-tasks/guide-tuned-1-report.md`):**
+  - **Licence:** EmbeddingGemma 300M is Gemma-terms and gated. EmbeddingGemma 2 (Oct 2026) is Apache-2.0, not gated,
+    and ships as an official LiteRT-LM file. It has not been measured.
+  - **Tuned word search:** it cannot keep quiet on uncovered topics without losing lay recall or the covered page.
+    The common-terms rule is a free gain over filter A (uncovered quiet 13/27 vs 8/27, nothing else lost).
+  - **The 300M model at 0.42** lists the covered subject's page for only 10/95 qualified groups; filter A lists it
+    for 86/95.
+  - **A word-plus-meaning hybrid** gets 85/87 lay, 25/27 uncovered and 84/95 covered: one question short of the
+    uncovered bar, with its floors read off the tuning set.
 - **Not done:**
   - the frozen floor and the one-time holdout check;
   - any phone measurement (LiteRT loading, latency, memory, size);

@@ -63,7 +63,7 @@ a 300M model the wrong tool for 57 titles.
 - **Gemini:** "bge-small led raw recall, 85/87 vs 82/87". The 85 comes at a floor where bge lists pages for 16 of 27
   uncovered topics, so it is not comparable.
 
-## Next, in the panel's order (not started)
+## Next, in the panel's order (steps 1–2 done 12-08: `docs/chatgpt-tasks/guide-tuned-1-report.md`)
 
 1. The licence and provenance check: a web lookup, cheap.
 2. Tune the word search on the tuning set: template stop-phrases, a floor, lay entry terms per page.
