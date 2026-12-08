@@ -44,7 +44,9 @@ class AppStoreKeptTest {
             assertEquals("BASTION grants it nothing", emptyList<String>(), DeviceManager.COMPANIONS[it])
             assertTrue("manifest must query $it", "<package android:name=\"$it\" />" in read("AndroidManifest.xml"))
         }
-        assertTrue("Settings says where it comes from (not the kit)", "get it from Google Play while online" in read("ui/SettingsScreen.kt"))
+        assertTrue("not a kit app: Settings lists it only once installed",
+            "if (choices == RED_CROSS_FIRST_AID && pkg == null) return@forEach" in read("ui/SettingsScreen.kt"))
+        assertTrue("the setup step says it needs a Google account", "so it needs a Google account" in read("ui/SetupGuide.kt"))
     }
 
     @Test

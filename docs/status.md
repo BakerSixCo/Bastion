@@ -52,12 +52,18 @@ handled like a companion app:
 
 Its Google Play listing (checked 12-08, updated Nov 27, 2026) says its content is preloaded and works "even without
 reception or an Internet connection". It is on Google Play only, with no official direct download, so the kit cannot
-pin or carry it: the user installs it while online.
+pin or carry it, and it needs a Google account.
+- **Owner, the same day:** "I'm not logging into Google." On the owner's phones it never shows.
+- Aurora Store, the only no-login route, is not offered. It uses shared anonymous accounts that Google keeps banning,
+  and its login service has been offline before. Unofficial APK copies are not used either.
+- Settings lists the app only once it is installed. The setup step says it needs a Google account, and that the
+  Guides tab has the official first-aid pages without one.
 - **JVM tests:** `AppStoreKeptTest` (4) checks the packages, Home, the kiosk keep-list, no granted permissions, the
-  manifest queries and the Settings wording. All `ui` and `device` JVM tests pass, and lint is clean.
-- **Tested on emulator:**
-  - Settings → Kit apps reads "Red Cross First Aid: not installed (get it from Google Play while online)".
-  - The setup guide shows step 13 with "Get Red Cross First Aid".
+  manifest queries and the Settings and setup wording. All `ui` and `device` JVM tests pass, and lint is clean.
+- **Tested on emulator, before the rewording:**
+  - Settings → Kit apps listed the app as not installed. It now hides it until installed.
+  - The setup guide showed step 13 with "Get Red Cross First Aid".
+  - The reworded text is JVM-tested only.
 - **Not tested:**
   - The Home tile with the app installed. The emulator has no Google account to install it.
   - Kiosk mode with it on a device-owner phone.

@@ -69,7 +69,9 @@ internal data class AppTile(val key: String, val label: String, val intent: Inte
 /**
  * The Red Cross first-aid app (owner 2026-12-08, "Yes"): official first aid, and its content is preloaded, so it works
  * with no signal (its Google Play listing). The American Red Cross edition first, IFRC's as the alternative. Google Play
- * only, with no official direct download, so the kit cannot carry it: the user installs it while online.
+ * only, with no official direct download, so the kit cannot carry it, and it needs a Google account. The owner's phones
+ * have none (12-08: "I'm not logging into Google"), so there it never shows. Unofficial copies and Aurora Store's shared
+ * anonymous accounts are not offered: they are not a trusted or reliable source.
  */
 internal val RED_CROSS_FIRST_AID = listOf("com.cube.arc.fa", "com.cube.gdpc.fa")
 

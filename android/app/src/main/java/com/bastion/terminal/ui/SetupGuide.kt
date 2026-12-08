@@ -313,7 +313,8 @@ fun SetupGuide(status: SetupStatus, onClose: () -> Unit) {
             n = 13, title = "Red Cross First Aid app", done = status.redCrossInstalled, optional = true,
             state = if (status.redCrossInstalled) "Installed. It shows on Home." else "Not installed.",
             steps = listOf(
-                "The American Red Cross's own first-aid app, from Google Play. Its listing says the content is preloaded and works without reception. Install it while you have internet; BASTION cannot download it.",
+                "The American Red Cross's own first-aid app. Its Google Play listing says the content is preloaded and works without reception.",
+                "It comes only from Google Play, so it needs a Google account and internet. Without a Google account, skip it: the Guides tab has the official first-aid pages.",
             ),
             actions = if (status.redCrossInstalled) listOf("Open Red Cross First Aid" to { launch(RED_CROSS_FIRST_AID.first(), "Red Cross First Aid") })
             else listOf("Get Red Cross First Aid" to { store(RED_CROSS_FIRST_AID.first(), "Red Cross First Aid") }),
