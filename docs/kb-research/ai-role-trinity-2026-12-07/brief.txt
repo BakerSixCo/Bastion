@@ -1,0 +1,24 @@
+You are one of three independent reviewers (information retrieval, safety-critical information systems, and on-device ML for mobile). Answer on your own; you will not see the others' answers first. Say plainly if an idea is wrong. Follow established practice and name it.
+
+CONTEXT
+BASTION is a free, open-source offline Android app for lay people with no phone signal (backcountry, disasters): offline reference library, maps, off-grid text messaging over Meshtastic LoRa radios. It never connects to the internet. Owner rules: never show a wrong answer; say "not covered" plainly; no paid or volunteer human reviewers. Blind reviews found on-phone language models (Gemma 4 E2B/E4B, Qwen3.5-4B) wrong on 49-61% of the answers they showed, so release builds generate no answers.
+
+Current design (agreed by this panel earlier today and on 12-06):
+- Built-in content = "source cards": whole sections of official web pages, cut at the publisher's headings by plain code on the PC, shown word for word with source and dates. The phone finds them with plain word search (BM25; no model): one list, strict hits first, an abstention floor, each entry showing which question words it lacks ("Not mentioned: spider"). Measured on tuning: right section in the top 5 for 131 of 158 lay-worded questions. Still to be measured against 142 near-miss negatives before the phone screen is built.
+- User-added documents (the user's own PDFs, notes, files): imported on the phone, text extracted, indexed with SQLite FTS4 (whole-document and passage index), searchable today by the same kind of plain word search, shown as passages with document name and page, labelled as the user's own. Nobody checks them.
+- AI on the phone today: on-device speech recognition (push-to-talk) and an offline text-to-speech voice; a 2-4 GB chat model whose only release role is picking one approved card from a code-made shortlist (old written cards being retired; the radio auto-answer, which never sends model-written text). That picker has not been measured to make zero wrong picks. Debug builds can generate answers for evaluation only.
+- A small on-device embedding model (EmbeddingGemma, ~300 MB, Q8) is on the PC; meaning-based ranking was not measured (the owner stopped it: "You keep trying to have AI capture it word for word but that obviously does not work, just cut them up and use exactly what is there").
+
+OWNER PROPOSAL (today): "What about using search for what we build in and then using AI for any information the user adds in addition to what we provide, otherwise we cannot search those docs."
+
+QUESTIONS (answer each with a verdict: accept / change / reject, and why)
+1. The owner's proposal: plain search for built-in cards, AI for user-added documents.
+2. For each possible AI role on the phone, say keep, add, test or drop, with conditions and how to measure it:
+   a) meaning-based ranking (embedding model) of verbatim passages, for built-in cards and/or user documents;
+   b) AI-generated answers from user documents;
+   c) the chat model picking one card from a code-made shortlist (radio auto-answer);
+   d) speech in / speech out.
+3. Should the 2-4 GB chat model ship in release builds at all, given it has no measured safe role?
+4. What order of work do you recommend?
+
+Reply in at most 450 words, plain English, one short section per question.
