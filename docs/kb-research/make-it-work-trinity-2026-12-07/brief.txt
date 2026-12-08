@@ -1,0 +1,26 @@
+You are one of three independent senior reviewers (consumer health information products, information retrieval, safety-critical mobile software). Answer on your own; you will not see the others' answers first. Be blunt. Recommend what is proven in shipped products and name it. If our goal or method is wrong, say so.
+
+THE PRODUCT
+BASTION: a free, open-source offline Android app for lay people with no signal (backcountry, disasters). It never connects to the internet. It holds an offline library (Kiwix ZIMs such as WikiMed with full-text search; the user's own PDFs and notes, word-searchable), maps, off-grid messaging over Meshtastic LoRa radios, push-to-talk speech input and an offline voice. Owner rules: never show a wrong answer; say "not covered" plainly; no paid or volunteer human reviewers (no clinicians); show official sources word for word, never text we wrote.
+
+THE GOAL WE HAVE BEEN CHASING
+A stressed lay person types or says a question ("buddy got bit by a rattlesnake what do I do") and gets the right official guidance, or "not covered". After one week and a great deal of compute, the release app ships 0 answer cards and 0 guided flows; Ask shows only library search passages.
+
+WHAT WE TRIED (all measured)
+1. On-phone language models (Gemma 4 E2B/E4B, Qwen3.5-4B) writing answers from retrieved passages, with code checks: 49-61% of shown answers wrong in blind review. Release builds now ship no chat model.
+2. Answer cards drafted by strong PC models, gated by code quote/number checks, two hostile model reviewers from other families, and a planted-error test that must catch 100%. Reviewers flag nearly every clean card (e.g. 19 of 20); a clinician audit was required and none is available. No card shipped. Dropped 12-06.
+3. "Source cards": whole sections of official pages (CDC, MedlinePlus, NPS, NWS, ready.gov...), cut at the publisher's headings by code, shown verbatim with source and date; 486 cards from 75 pages. The user picks from a list of at most 5; never shown as "the answer".
+4. Finding the card from the question, measured on a tuning set (79 lay-worded question groups = 162 paraphrases; 142 near-miss negative groups such as "I have asthma. Can I still be given CPR?" or "What are the signs of a urinary tract infection?" where nothing covers the qualifier or topic):
+   - strict word match (every question word on the card): publisher wording 79/79, lay wording 0/79, near misses 0/142;
+   - model-written question wordings attached to each card: no gain;
+   - plain BM25: lay 58/79 but 126/142 near misses list something (snake bite card first for "warfarin + anaphylaxis"); floors that cut near misses cut lay recall to 3-14/79;
+   - embedding ranking (EmbeddingGemma 300M): no floor lay 74/79; at 0/142 near misses on tuning, 35/79; at 9/142, 47/79.
+   Today's panel: ship no list until a frozen candidate passes a sealed holdout; recalibrate; get independent paraphrases. Bars still disputed.
+
+QUESTIONS
+1. Is the goal itself wrong? What do trusted shipped offline first-aid / medical reference products actually do (for example the Red Cross First Aid app, WHO/ICRC/military field manuals, triage protocol systems, WikEM, Kiwix), and what should we copy?
+2. Give one concrete design that will work on the phone under these rules: what the user sees and does, how content is found, how a question outside the content is handled, and what "works" means as a measurable acceptance test.
+3. What should we stop doing?
+4. A short build plan in order, each step with a pass/fail check, sized, so this cannot spin again.
+
+Reply in at most 600 words, plain English, one section per question.
