@@ -57,8 +57,9 @@ class Filter:
         return [pid for _, _, pid in scored[:LIMIT]], unknown
 
 
-def run(mode, items, paraphrases):
-    f = Filter(PAGES, mode)
+def run(mode, items, paraphrases, f=None):
+    """f: any filter with Filter's call shape (embed-test/guide_dense.py passes its own); default the word filter."""
+    f = f or Filter(PAGES, mode)
     groups = collections.defaultdict(list)
     for it in paraphrases:
         listed, _ = f(it["question"])

@@ -41,6 +41,23 @@ Implemented (v0.1.0, `android/`):
 
 ## Test evidence
 
+### Meaning-based ranking for the Guides filter (2026-12-08, owner "Yes"; tested on the PC, tuning set only)
+
+The test behind decision 19 ("an embedding model only if it beats plain search") was run on the screen typed words now
+reach: the Guides topic filter, measured like guide-test-1. Report: `docs/chatgpt-tasks/guide-dense-1-report.md`.
+Scripts: `tools/knowledge/embed-test/`. The holdout was not opened, nothing is frozen, and the phone is unchanged.
+
+- **EmbeddingGemma (300M) passes both Guides bars at every floor from 0.40 to 0.48.** At 0.42 it finds the right
+  page for 82/87 lay groups (94%) and lists nothing for 26/27 uncovered topics.
+  - The phone's any-word filter: 75/87 and 8/27.
+  - All words: 2/87 and 27/27.
+- **bge-small (33M) beats the any-word filter on both counts at floors 0.61–0.70.** It passes both bars only at
+  0.73, a floor read off the tuning set with no margin.
+- **Not done:**
+  - the frozen floor and the one-time holdout check;
+  - any phone measurement (LiteRT loading, latency, memory, size);
+  - the model's licence and provenance review (Gemma terms; the test used unsloth's ungated copy of Google's weights).
+
 ### Retrace trail, "walk back the way I came" (2026-12-08, borrow-features trinity 3/3, memory only 2/3)
 
 - **What it does:** Home → position card → "Trail" (and EMERGENCY → "Walk back the way I came" once a trail exists)
