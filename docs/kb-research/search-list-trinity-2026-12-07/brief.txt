@@ -1,0 +1,30 @@
+You are one of three independent reviewers (information retrieval and search evaluation, safety-critical information systems, and mobile product design). Answer on your own; you will not see the others' answers first. Say plainly if the plan is wrong. Follow established practice and name it.
+
+CONTEXT
+BASTION is a free, open-source offline Android app for lay people with no phone signal (backcountry, disasters). It has an offline reference library and never connects to the internet. Owner rules: never show a wrong answer; say "not covered" plainly; no paid or volunteer human reviewers. On-phone language models wrote wrong answers 49-61% of the time in blind reviews, so the phone generates no answers.
+
+Adopted design ("source cards", agreed by this panel 12-06 and 12-07): a card is one whole section of a current official web page (FAQ answer, how-to section), cut at the publisher's own headings by plain code and shown word for word, with inherited context (warnings, age limits) and source, publisher, audience and dates. No AI writes or edits card text. The phone lists up to 5 cards and the user picks; it never presents one card as the answer. Pilot: 486 cards from 75 government HTML pages (park FAQs, CDC/FEMA/FDA/MedlinePlus pages). PDFs come later.
+
+WHAT WAS MEASURED TODAY (tuning set only; a sealed holdout and its sealed paraphrases are unopened)
+- Strict matcher (lists a card only if the card holds EVERY content term of the question and at least one is in its heading): publisher-worded questions recall@5 79/87 units; false match on 142 near-miss negative units 0; wrong card ranked above the right one 0.
+- Lay rewordings (an independent model rewrote each publisher question twice in everyday words; 202 items, 158 whose section has a card): the strict matcher finds 4 of 158. Cause: everyday words (get, go, need, see, people) and synonyms (shut/close, establish/found, indoors/inside) are not in the card.
+- AI-written question wordings per card ("asks", local Qwen3-8B, code-checked): 5 of 202. Not adopted.
+- 19 lexical relaxations (Snowball stop list; Lucene-style minimum-should-match over 5 cutoffs x 2 slacks; combined; with asks): best 35 of 202, but every variant that helps lists a wrong-topic card above the right one or matches a negative (e.g. "solar still" lists a solar-disinfection card; a spider-bite negation question lists the snake-bite card; "radiation sickness" lists Acute Mountain Sickness). Not adopted.
+- Plain word search (BM25 over each card's heading path + text, plus a boost per question word in the heading; no abstention; top 5): right section in the top 5 for 131 of 158 lay questions (top 1: 86); publisher wording top 5: 74 of 79.
+
+OWNER DIRECTION (today): "You keep trying to have AI capture it word for word but that obviously does not work, just cut them up and use exactly what is there." Embedding/semantic search was about to be measured and was stopped on this direction.
+
+PROPOSAL
+The Ask screen shows two labelled lists over the same verbatim cards:
+1. "Matches": the strict matcher (unchanged, measured 0 wrong on tuning).
+2. "Sections that may help": plain word search, at most 5, each shown with heading path, publisher, audience and date, labelled as search results, not answers. No model anywhere on this path. If neither list has anything: "No matching source found" plus the existing library search.
+Existing guards stay: a question asking whether one particular wild plant/mushroom is safe to eat is refused before any search; the radio (mesh) path never sends search results.
+
+QUESTIONS (answer each with a verdict: accept / change / reject, and why)
+1. Is the two-list design sound practice for this safety context? Or should it be one ranked list, or strict only?
+2. What must the search list do or never do (labels, count, minimum match, near-miss cases like spider vs snake bite, negation, medical topics)?
+3. What should be measured before it ships, with what preset bars, and what changes to the sealed-holdout protocol before it is opened (it can be opened once)?
+4. Is "no model on the finding path" right, given the numbers? If not, what exactly, and how measured?
+5. What is the next step: build this on the phone, or something else first?
+
+Reply in at most 500 words, plain English, one short section per question.
