@@ -92,6 +92,24 @@ Scripts: `tools/knowledge/embed-test/`. The holdout was not opened, nothing is f
   - Hybrid at high 0.73, low 0.63: 85/87 lay, 20/27 uncovered quiet, 84/95 covered.
   - Hybrid at high 0.73, low 0.72: 26/27 uncovered quiet, but only 39/95 covered.
   - The 300M model, which cannot ship, separated better (25/27 at 84/95).
+- **Bigger sealed test built (guide-challenge-1, 12-08, owner "Yes"; trinity step 3; plan
+  `docs/chatgpt-tasks/guide-challenge-1-plan.md`).** Sealed in `.sealed/guide-challenge-1.jsonl`; only
+  `guide-challenge-manifest.json` (hashes and counts) is committed. Claude never read the sealed questions.
+  - **Who wrote it:** 4 fresh Claude Sonnet writers (not Google's family), told nothing about the search. 2 fresh Sonnet
+    auditors judged the uncovered and lay questions blind, mixed together.
+  - **188 uncovered topics** (of 320 written), over 38 of the 40 domains. Bar: at most 4 listed (upper bound 4.8%).
+  - **166 lay situations** (of 171) for the 57 pages. Bar: 80% with a right page in the first 5.
+  - **83 covered-subject-with-uncovered-detail questions** (of 228). Bar: 80%. Kinds: gear 21, medicine 18,
+    condition 16, place 16, population 12, symptom 0.
+  - **Shapes:** each unit has keyword, question and spoken wordings, plus a code-made misspelling (reported, no bar).
+  - **Limits:**
+    - No uncovered topic survived from domains 1 (wilderness survival) or 6 (human medicine). Every candidate there
+      was in some page's text, or repeated an existing topic. Field-medicine misses are tested only by the older sets.
+    - No symptom detail survived: the pages name the symptoms.
+    - Most detail questions were dropped because a page names the detail beside the subject. The rule is unchanged.
+  - **Pilot (unsealed, 6 lay units, not a result):** the phone's filter found the right page for 2 of 6 Claude-written
+    situations.
+  - **Opened once, at freeze,** with a committed freeze file naming one candidate (plan, "When it is opened").
 - **Not done:**
   - the frozen floor and the one-time holdout check;
   - any phone measurement (LiteRT loading, latency, memory, size);

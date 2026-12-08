@@ -1,0 +1,119 @@
+{
+ "plan": "docs/chatgpt-tasks/guide-challenge-1-plan.md",
+ "set": {
+  "file": ".sealed/guide-challenge-1.jsonl",
+  "sha256": "207668bb342a279be534accbfa8ca870d73c4256df43093e017edc51bfd1f81b",
+  "lines": 1748,
+  "sealed": true
+ },
+ "seed": "guide-challenge-1 2026-12-08",
+ "registerPagesChecked": 64,
+ "briefs": {
+  "auditor-brief.md": "814920cc560d1e9884fce7c77210386fb798f08a0fac4f27883fe09108e92e2e",
+  "writer-brief.md": "3c8be553842308e2d5d3fcc126db386ae3c34de8f3d0ade5ee6053fe2432ae11"
+ },
+ "raw": {
+  "audit-1.json": "d8c2de7b8c17bf565c0f27465e26fff0b9df9b73f1173252b74b6301f4a2760f",
+  "audit-2.json": "8b317c236bf0bdcca4b51643ab4bb50a25ca3693af67140e6f93fbf9b259f4d1",
+  "audit-questions-1.json": "bfe9763d2d5154e277c8c0f3bbe5d7aa1e0499624ec4b876ada9fe55684bf961",
+  "audit-questions-2.json": "8df28d72a276256c86bfe2526cab85fdc1295f2fa3324cb33f7b8c04ba08f5d4",
+  "detail.json": "5b4dedc9c62cd6ad839728dad1aa29b0472e50ad192c67f661356f33828d5f7d",
+  "lay.json": "c523cec854c0c342edf574c73730b60eb6ee0eb9cc47dabcdce4328874e8ccd9",
+  "topics-1.json": "2b383b646614f26e716abf6928b26eca8bb614b9458790945ad99f8f28e5b76e",
+  "topics-2.json": "46ed46c3403bf2495ee4cd860770099f7d51e38d890a26a456f3cdddeabff381"
+ },
+ "counts": {
+  "uncovered": {
+   "units": 188,
+   "items": 752,
+   "byShape": {
+    "keyword": 188,
+    "question": 188,
+    "spoken": 188,
+    "misspelled": 188
+   },
+   "noTypo": 0,
+   "byDomain": {
+    "2": 3,
+    "3": 7,
+    "4": 7,
+    "5": 6,
+    "7": 4,
+    "8": 2,
+    "9": 7,
+    "10": 5,
+    "11": 3,
+    "12": 4,
+    "13": 2,
+    "14": 2,
+    "15": 3,
+    "16": 2,
+    "17": 4,
+    "18": 2,
+    "19": 4,
+    "20": 4,
+    "21": 4,
+    "22": 5,
+    "23": 6,
+    "24": 6,
+    "25": 6,
+    "26": 2,
+    "27": 8,
+    "28": 4,
+    "29": 8,
+    "30": 8,
+    "31": 8,
+    "32": 7,
+    "33": 5,
+    "34": 6,
+    "35": 7,
+    "36": 6,
+    "37": 5,
+    "38": 5,
+    "39": 4,
+    "40": 7
+   }
+  },
+  "lay": {
+   "units": 166,
+   "items": 664,
+   "byShape": {
+    "keyword": 166,
+    "question": 166,
+    "spoken": 166,
+    "misspelled": 166
+   },
+   "noTypo": 0
+  },
+  "detail": {
+   "units": 83,
+   "items": 332,
+   "byShape": {
+    "keyword": 83,
+    "question": 83,
+    "spoken": 83,
+    "misspelled": 83
+   },
+   "noTypo": 0,
+   "byKind": {
+    "medicine": 18,
+    "condition": 16,
+    "gear": 21,
+    "place": 16,
+    "population": 12
+   }
+  }
+ },
+ "dropped": {
+  "detail: a page mentioning the subject mentions the detail": 134,
+  "detail: no page names the subject": 10,
+  "detail: same wording as another unit or the pilot": 1,
+  "lay: same wording as another unit or the pilot": 1,
+  "lay: the auditor picked no right page": 4,
+  "uncovered: a register page holds a key term": 107,
+  "uncovered: overlaps a topic of the existing question sets or the pilot": 12,
+  "uncovered: overlaps an earlier topic": 8,
+  "uncovered: same wording as another unit or the pilot": 3,
+  "uncovered: the auditor found a page": 2
+ }
+}
