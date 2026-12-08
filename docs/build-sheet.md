@@ -314,6 +314,20 @@ with Meshtastic and ATAK").
     FAQs and negatives built to be not covered, never by model labels (trinity 12-06, `docs/kb-research/source-cards-trinity/`). The 55 written cards are rebuilt as source cards and
     retired; "without a clinician, no medical card ships" stays true because no medical text of ours ships. Radio
     sends a source unit only if the whole unit fits one message. Volunteer feedback is welcome, never required.
+18. **Plain search, one list** (owner 2026-12-07: "just cut them up and use exactly what is there", then "Ask
+    trinity"; `docs/kb-research/search-list-trinity-2026-12-07/`). Cards are found by plain word search (BM25 over
+    heading path and text, no model): one list, strict hits first, an abstention floor, each entry showing which
+    question words it lacks ("Not mentioned: spider"). Measured on tuning before any phone work: 131 of 158 lay-worded
+    questions in the top 5; the floor is set on the 142 near-miss negatives and frozen before the holdout opens.
+    AI-written question wordings (asks) and 19 lexical relaxations were measured and not adopted (`asks-1`, `matcher-2`).
+19. **No chat model in release** (owner 2026-12-07, "Take it out", after `docs/kb-research/ai-role-trinity-2026-12-07/`,
+    3/3). User documents are searched by the same plain search (SQLite FTS4), shown verbatim, labelled as the user's
+    own; no AI writes answers from them. Release builds never import, load or call the chat model
+    (`AiAnswerPolicy.chatModelAllowed`, `ChatModelGateTest`); radio card matching is code-only in every build (2/3).
+    `provision.ps1` copies a model only with `-WithChatModel` (debug/eval phones). On-phone AI: speech in/out; an
+    embedding model for ranking only if it beats plain search. **Open:** move LiteRT-LM (about 10.5 MB compressed, an
+    estimated 29% of the release APK) to debug-only; whether decision 9's 8 GB RAM floor still applies without the
+    model.
 
 ## Owner decisions, 2026-12-01
 

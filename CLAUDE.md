@@ -13,6 +13,12 @@ library with grounded search and open-able sources, offline mapping alongside
 ATAK/TAK, and off-grid messaging via Meshtastic with external radio hardware.
 
 **The AI stays on the phone** (owner 2026-11-25): no laptop/PC base station with a larger model.
+**No chat model in release** (owner 2026-12-07, "Take it out", after `docs/kb-research/ai-role-trinity-2026-12-07/`):
+the 2–4 GB chat model had no measured safe role, so release builds never import, load or call it
+(`AiAnswerPolicy.chatModelAllowed` = debug only, `ChatModelGateTest`); debug keeps it for evals. Built-in cards and the
+user's own documents are found by plain word search, shown verbatim; no AI writes answers from either. On-phone AI is
+speech in/out; meaning-based ranking (an embedding model) only if it beats plain search on the PC without more near
+misses.
 
 **Out of scope:** home automation (no Home Assistant, no home server, no
 home-control agent), cloud AI fallback in field mode, custom ROMs/rooting
@@ -102,7 +108,9 @@ The speech model (`tools/kit/speech/vosk-model-small-en-us-0.15/`, Apache-2.0) i
 `Android/media/com.bastion.terminal/speech/` by `provision.ps1`, never downloaded by the app. Push-to-talk is in Ask
 only (owner 12-01): one phrase per tap, shown for 2 s before it searches, never used for mesh messages (`SpeechTest`).
 
-Model files (`.litertlm`) are managed assets in app storage (`files/models/`): `provision.ps1` copies the one that
+Model files (`.litertlm`, debug/eval phones only since 12-07: `provision.ps1 -WithChatModel`; release builds never
+import or load one, and Settings offers a user-tapped delete for one left from before) are managed assets in app
+storage (`files/models/`): `provision.ps1 -WithChatModel` copies the one that
 suits the phone's memory to `Android/media/com.bastion.terminal/models/` and BASTION imports it by itself (at start,
 when Settings opens, on Rescan), then deletes that copy (`LocalAi.pick`/`toImport`, owner 12-02); the user may also
 import one with the file picker. The app never downloads them (BASTION never connects to the internet) and they are
@@ -171,13 +179,10 @@ JDK 25 — set `JAVA_HOME` to the installed Temurin 21
   "BASTION"/"NAV". **Over the radio BASTION sends only approved card text or
   fixed notices — never AI-written text** (owner 2026-11-25). Card matching
   (`MeshAutoResponder.matchCard`): exact title/asked wording → code shortlist
-  (`CardRouter.candidates` + subject check) → the local model may only *pick*
-  from that shortlist (`CardRouter.route`, re-checked by the subject check and `supportsChoice`) → if fewer than 2 pass,
-  `mesh/RadioCardFallback`: the model picks from the top 5 by title/asked wording,
-  accepted only if `supportsChoice` (the sole card whose title + asks cover every
-  question term, light spelling slack, one rare subject term) → otherwise a menu of up to
-  3 card titles for the asker to send back, only when the best score ≥ `MIN_MENU_SCORE`
-  → otherwise "Not covered by radio." Ask's `CardRouter` defaults are unchanged.
+  (`CardRouter.candidates` + subject check) → a menu of up to 3 card titles for the asker to send back
+  (`mesh/RadioCardFallback.menu` when fewer than 2 pass), only when the best score ≥ `MIN_MENU_SCORE`
+  → otherwise "Not covered by radio." **No model in this path in any build** (owner 12-07, trinity 2/3: a wrong card
+  sent over the radio is a silent wrong answer); `ChatModelGateTest` checks nothing under `mesh/` touches a model.
   **One whole message per answer** (owner 2026-11-28, from the simulated multi-hop study
   `meshsim-validate-1`/`meshsim-mitigate-1`: multi-part answers mostly arrive incomplete): 200 bytes
   hard limit with the prefix, about 120 bytes target (`build.pl` notes anything over); never
@@ -248,8 +253,8 @@ JDK 25 — set `JAVA_HOME` to the installed Temurin 21
   in your library". AI-written answers are off in release builds (debug switch only, for evals; enforced by `ai/AiAnswerPolicy`
   and `AiAnswerGateTest` since 2026-11-30, when the design audit found the rule was not in code). The match is measured
   like an answer: **0 wrong cards** observed, certified as a bound (owner 2026-11-30, "Approve all five" on `docs/design-audit-2026-11-30.md`): at most 1% wrong automatic
-  cards at 95% confidence on a fresh sealed holdout (about 300 automatic matches; "zero" cannot be certified). Phones under 12 GB run Ask without the chat model and say so; on larger phones the
-  model may only break ties between close cards, and only if that measures 0 wrong picks. A topic returns to
+  cards at 95% confidence on a fresh sealed holdout (about 300 automatic matches; "zero" cannot be certified). Release builds run Ask without the chat model
+  (owner 12-07) and always show matched cards as a list the user picks from. A topic returns to
   AI-written answers only after 0 wrong on 30+ blind questions plus the hidden set.
 - When generation is used (debug/evals), every AI answer goes through `ai/CheckedAnswer.twoPaths` (the radio sends no AI-written text):
   restate (`ai/QueryPlan`) → restated search → answer → code checks + answer judge → raw

@@ -134,8 +134,9 @@ class AskSession private constructor(context: Context) {
         job = scope.launch {
             // Release builds have no chat model (AiAnswerPolicy.chatModelAllowed): code matching only, never a model.
             if (!AiAnswerPolicy.chatModelAllowed) {
+                // Always a list the user picks from, never one card shown as the answer (source-cards design, 12-06).
                 when (val match = codeRoute(question, CardStore.get(app))) {
-                    is CardRoute.Found -> showCard(match.card)
+                    is CardRoute.Found -> cardChoices = listOf(match.card)
                     is CardRoute.Menu -> cardChoices = match.cards
                     CardRoute.NoMatch -> answer = AiAnswerPolicy.NOT_VERIFIED
                 }
