@@ -48,14 +48,33 @@ MODELS = {
                        # bfloat16 to fit beside the library conversion (model card: float32 or bfloat16, not float16).
                        "dtype": "bfloat16"},
 }
+MODELS["embeddinggemma-2"] = {
+    # Google EmbeddingGemma 2 (Apache-2.0, not gated), the LiteRT-LM file the phone would load, run by Google's litert-lm
+    # 0.19.1 (the app's version) through litert_embed.py in tools/.venv-litert. File embeddinggemma-2-740m.litertlm,
+    # litert-community/embeddinggemma-2-740m-litert-lm at 2a07a303, 484,622,336 bytes, SHA-256
+    # e7a8a2204b91e0f96e92960e84a09a89212e1633dcb7575a9bf3378b4df77f4c. Prompts from google/embeddinggemma-2's card.
+    "repo": "litert-community/embeddinggemma-2-740m-litert-lm", "runtime": "litert",
+    "query": "task: search result | query: ", "doc": "title: {title} | text: {text}"}
 FLOORS = [round(0.30 + 0.02 * i, 2) for i in range(36)]   # 0.30 .. 1.00
+
+
+def vectors_file(name):
+    return HERE / "out" / f"vectors-{name}.json"
 
 
 class Encoder:
     def __init__(self, name):
         import torch
+        self.torch, self.spec, self.name = torch, MODELS[name], name
+        self.cache, self.missing = {}, []
+        if self.spec.get("runtime") == "litert":
+            # Vectors computed by litert_embed.py from the shipping file; texts not there yet are collected (missing)
+            # and get a zero vector, so a first run lists them and no score from it is used.
+            f = vectors_file(name)
+            if f.exists():
+                self.cache = {t: torch.tensor(v) for t, v in json.loads(f.read_text(encoding="utf-8")).items()}
+            return
         from transformers import AutoModel, AutoTokenizer
-        self.torch, self.spec = torch, MODELS[name]
         # The files downloaded once (URLs and SHA-256 in docs/status.md); nothing is fetched here.
         cache = Path.home() / ".cache" / "huggingface" / "hub" / ("models--" + self.spec["repo"].replace("/", "--"))
         path = next((cache / "snapshots").iterdir())
@@ -66,10 +85,15 @@ class Encoder:
             from safetensors.torch import load_file
             for d in ("2_Dense", "3_Dense"):
                 self.dense.append(load_file(str(path / d / "model.safetensors"))["linear.weight"].float())
-        self.cache = {}
 
     def encode(self, texts, batch=16):
         torch = self.torch
+        if self.spec.get("runtime") == "litert":
+            for t in texts:
+                if t not in self.cache:
+                    self.missing.append(t)
+                    self.cache[t] = torch.zeros(768)
+            return [self.cache[t] for t in texts]
         todo = [t for t in dict.fromkeys(texts) if t not in self.cache]
         for i in range(0, len(todo), batch):
             part = todo[i:i + batch]

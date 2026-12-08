@@ -82,11 +82,47 @@ scratchpad and is not committed.
    - Its two floors were read off these 27 questions, so this is a candidate, not a result.
    - It needs the larger sealed set the trinity asked for, and a model that can ship.
 
+## 3. EmbeddingGemma 2, the file the phone would load (owner 12-08 "Yes" to the download)
+
+**Tested on the PC (CPU), tuning set only.**
+
+**The file:** `embeddinggemma-2-740m.litertlm`.
+- Source: `litert-community/embeddinggemma-2-740m-litert-lm`, at commit 2a07a303.
+- Licence Apache-2.0; not gated.
+- 484,622,336 bytes, SHA-256 `e7a8a2204b91e0f96e92960e84a09a89212e1633dcb7575a9bf3378b4df77f4c`, matching the
+  published hash.
+- Kept in the PC's model folder (`~/.cache/bastion-models/`), never in git.
+
+**How it ran:**
+- Google's `litert-lm` 0.19.1, the app's version, in its own venv (`tools/.venv-litert`).
+- `tools/knowledge/embed-test/litert_embed.py` checks the file's hash, then writes the vectors that `guide_dense.py`
+  reads.
+- Prompts from Google's model card, the same as the 300M model.
+- Load 4.6 s; about 0.14 s per text on the busy PC (1,393 texts in 195 s).
+
+| list | lay groups | uncovered, nothing listed | covered subject's page listed |
+|---|---|---|---|
+| A, any word (on the phone now) | 75/87 | 8/27 | 86/95 |
+| common-terms rule, cutoff 0.2 (no model) | 75/87 | 13/27 | 86/95 |
+| EmbeddingGemma 2, fill, floor 0.73 | 81/87 | 26/27 | 19/95 |
+| EmbeddingGemma 2 hybrid, high 0.73, low 0.72 | 83/87 | 26/27 | 39/95 |
+| EmbeddingGemma 2 hybrid, high 0.73, low 0.63 | 85/87 | 20/27 | 84/95 |
+| EmbeddingGemma 2 hybrid, high 0.73, low 0.67 | 85/87 | 23/27 | 79/95 |
+| (EmbeddingGemma 300M hybrid, for comparison; cannot ship) | 85/87 | 25/27 | 84/95 |
+
+- **Its scores sit on another scale.** Uncovered topics score 0.62 to 0.78, with the top five at 0.713, 0.713,
+  0.715, 0.723 and 0.779. Floors do not carry over between models.
+- **It separates less well than the 300M model.** At the covered level of filter A it keeps 20 of 27 uncovered
+  topics quiet; the 300M model keeps 25.
+- **It still beats word search on tuning.** At high 0.73, low 0.63 it finds 10 more lay groups and keeps 7 more
+  uncovered topics quiet, for 2 fewer covered pages.
+- **No setting meets all three bars**, and every floor here was read off the tuning set.
+- **Not checked:** the same file on a phone. The same runtime version on Android should give the same vectors; the
+  phone spike has to show it.
+
 ## Next (the rest of the trinity's order)
 
-1. **Re-measure with EmbeddingGemma 2**, the only shippable candidate. Run the same `.litertlm` file through Google's
-   `litert-lm` Python package on the PC. That is the same file and runtime as the phone, which also gives the
-   phone-versus-PC check the trinity asked for. Needs a 485 MB model download and one pip package.
+1. **Done 12-08 (section 3).** EmbeddingGemma 2 was re-measured on the PC with the shipping file and runtime.
 2. **Seal a larger set**, with the covered-subject bar fixed in advance:
    - about 60–90 uncovered questions;
    - short, misspelled and spoken-style queries;

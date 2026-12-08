@@ -34,7 +34,7 @@ import guide_tuned  # noqa: E402
 import matcher  # noqa: E402
 import measure  # noqa: E402
 import questions  # noqa: E402
-from embed_test import MODELS, Encoder  # noqa: E402
+from embed_test import MODELS, Encoder, vectors_file  # noqa: E402
 
 FLOORS = [round(0.40 + 0.01 * i, 2) for i in range(56)]   # 0.40 .. 0.95
 
@@ -128,13 +128,24 @@ def main(argv=None):
     ap.add_argument("--model", choices=sorted(MODELS), required=True)
     ap.add_argument("--out", type=Path, default=HERE / "out")
     ap.add_argument("--both", action="store_true", help="only the 'both' sweep")
+    ap.add_argument("--high", default="0.40,0.42,0.44,0.46,0.48", help="--both: high floors (each model has its own scale)")
+    ap.add_argument("--low-from", type=float, default=0.20, help="--both: the lowest low floor")
     args = ap.parse_args(argv)
     items = measure.load(questions.TUNING)
     paraphrases = measure.load(PILOT / "paraphrases-tuning.jsonl")
-    dense = Dense(Encoder(args.model), gt.PAGES)
+    encoder = Encoder(args.model)
+    dense = Dense(encoder, gt.PAGES)
     cache, rows = {}, []
+    if encoder.spec.get("runtime") == "litert":
+        for it in items + paraphrases:                     # every query, so one pass finds every missing text
+            dense.scores(it["question"])
+        if encoder.missing:
+            todo = vectors_file(args.model).with_suffix(".todo.json")
+            todo.write_text(json.dumps(sorted(set(encoder.missing))), encoding="utf-8")
+            print(f"{len(set(encoder.missing))} texts have no vector yet; run litert_embed.py {todo}", file=sys.stderr)
+            return 2
     if args.both:
-        return sweep_both(dense, cache, items, paraphrases)
+        return sweep_both(dense, cache, items, paraphrases, [float(x) for x in args.high.split(",")], args.low_from)
     for mode in ("any", "all"):
         rows.append(("words " + mode, "-", with_covered(gt.run(mode, items, paraphrases), gt.Filter(gt.PAGES, mode), items)))
     for name in ("dense", "gate", "fill"):
@@ -164,9 +175,9 @@ def main(argv=None):
     return 0
 
 
-def sweep_both(dense, cache, items, paraphrases):
-    for high in (0.40, 0.42, 0.44, 0.46, 0.48):
-        for low in [round(0.20 + 0.02 * i, 2) for i in range(int(round((high - 0.20) / 0.02)) + 1)]:
+def sweep_both(dense, cache, items, paraphrases, highs, low_from):
+    for high in highs:
+        for low in [round(low_from + 0.01 * i, 2) for i in range(int(round((high - low_from) / 0.01)) + 1)]:
             f = variant("both", (high, low), dense, cache)
             r = with_covered(gt.run("both", items, paraphrases, f), f, items)
             g, t, c = r["layGroups"], r["nothingListed"]["neg-topic"], r["covered"]

@@ -68,6 +68,11 @@ Scripts: `tools/knowledge/embed-test/`. The holdout was not opened, nothing is f
     for 86/95.
   - **A word-plus-meaning hybrid** gets 85/87 lay, 25/27 uncovered and 84/95 covered: one question short of the
     uncovered bar, with its floors read off the tuning set.
+- **EmbeddingGemma 2 (Apache-2.0, the LiteRT-LM file the phone would load), PC, tuning set.** It runs through
+  `litert-lm` 0.19.1, the app's version. No setting meets all three bars.
+  - Hybrid at high 0.73, low 0.63: 85/87 lay, 20/27 uncovered quiet, 84/95 covered.
+  - Hybrid at high 0.73, low 0.72: 26/27 uncovered quiet, but only 39/95 covered.
+  - The 300M model, which cannot ship, separated better (25/27 at 84/95).
 - **Not done:**
   - the frozen floor and the one-time holdout check;
   - any phone measurement (LiteRT loading, latency, memory, size);
