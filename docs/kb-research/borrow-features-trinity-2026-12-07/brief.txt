@@ -1,0 +1,33 @@
+You are one of three independent senior reviewers (field and outdoor navigation products, emergency communications, safety-critical mobile software). Answer on your own; you will not see the others' answers first. Be blunt. Recommend what is proven in shipped products and name it. If an idea is a bad fit, say so.
+
+THE PRODUCT
+BASTION: a free, open-source (GPL) offline Android app for lay people with no signal (backcountry, disasters). It runs on an ordinary phone and never connects to the internet. What it has today:
+- Guides: 57 official first-aid and survival web pages (CDC, NIOSH, MedlinePlus, NPS, NWS, ready.gov...), shown word for word with publisher and date, browsed by topic; a red EMERGENCY button opens 7 emergency topics. Typed or spoken words only find topic names and headings, never an answer.
+- Library: Kiwix ZIMs (e.g. WikiMed) with full-text search; the user's own PDFs and notes.
+- Offline maps built on a PC: USGS topo, BLM public land, elevation; slope, shaded relief and walking routes computed on the phone; driving routes on OpenStreetMap roads; MGRS grid; sun, moon and sky tools; water-disinfection, angle and ballistics calculators.
+- Messaging through the Meshtastic app (LoRa radios): BASTION hands text to Meshtastic, reads Meshtastic's message notifications, and can auto-reply to approved radios with fixed notices or computed positions and routes. A second radio on USB, driven through Meshtastic's official serial API, is in progress.
+- A read-only TAK picture (team alerts, CASEVAC, markers, routes) from the Meshtastic app's local TAK server; acted on in ATAK.
+- Casualty log, app PIN and wipe PIN, push-to-talk speech input (on-device recognizer), offline voice for directions, file sharing between phones through Android's share sheet.
+
+OWNER RULES
+- No internet, ever. No Bluetooth permission and no direct link to the phone's own radio (the Meshtastic app owns it).
+- No AI-written text anywhere; the release build has no chat model. Guidance is official text word for word. Every distance, bearing or position is computed in code.
+- Never say whether a particular wild plant, mushroom or berry is safe to eat.
+- Today the phone's location is kept in memory only, never stored. Private data is erased by the wipe PIN.
+- Reuse maintained apps and components rather than writing custom code, where one fits.
+- Phone first. A home base station (Linux server, SDR receivers, LoRa relay) and a small LoRa radio pod come after the phone works.
+- Efficiency matters: few, high-value features, each measured.
+
+SIMILAR PRODUCTS (facts from their own pages, December 2026)
+- MeshTrail (iPhone, $0.99): offline maps with region download; GPS track recording with GPX export; compass and two-bearing triangulation; multi-stop routes with Naismith time; BLM/USFS land overlay; AR peak identification; Meshtastic and MeshCore over Bluetooth with a live node map and position broadcast; 130+ wildlife species, track and scat; 75+ plants and mushrooms with edibility ratings; hunting and fishing guides; field journal; first aid for 30+ scenarios; SOS beacon (flashlight Morse, whistle, GPS coordinates to the mesh); barometric trend, wind chill, altitude-sickness and avalanche assessments; USGS stream gauges; radio frequency reference (emergency, GMRS, ham, CB, FRS); geologic map; media player; games.
+- GridDown (Android tablet web app, BlackAtlas; $799-1,999 bundles): encrypted LoRa voice and text; passive drone detection (Wi-Fi, FAA Remote ID, 900 MHz links); gunshot detection; RF jamming detection; 406 MHz SARSAT distress-beacon receiver; SSTV; Meshtastic; APRS; ADS-B aircraft on the map via a Raspberry Pi and RTL-SDR; gamma spectrometer; offline maps.
+- Tony (Android, free): offline map and GPS; chat hopping phone to phone over Bluetooth; SOS beacon; first aid (16 topics); survival guide; encrypted document vault; radio frequencies; phrase translation in 10 languages.
+- Project NOMAD (open-source server on a PC, reached from any browser on the local network, no login): Kiwix library; Kolibri (Khan Academy) education; ProtoMaps maps; CyberChef; notes; app catalog; curated content collections; an AI chat using a general-purpose model through Ollama with search over uploaded documents only. Its README names no model and mentions no source citations, answer checks or warnings.
+
+QUESTIONS
+1. Which of these features should BASTION adopt now, which later (base station or pod), and which never? Rank the "now" list by value to a lay person with no signal.
+2. For each "now" feature: the established method or shipped product to copy (name it), how BASTION's rules constrain it, and a pass/fail acceptance check.
+3. Which are better met by recommending an existing maintained app beside BASTION than by building?
+4. What, if anything, does Project NOMAD's AI approach teach BASTION?
+
+Reply in at most 600 words, plain English, one section per question.
