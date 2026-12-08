@@ -55,6 +55,9 @@ object DeviceManager {
         "org.kiwix.kiwixmobile.standalone" to listOf(Manifest.permission.POST_NOTIFICATIONS),
         // The app store (owner 11-30): free, open-source apps, no account. Needs internet, or another phone nearby.
         FDROID to listOf(Manifest.permission.POST_NOTIFICATIONS),
+        // Red Cross first aid (owner 12-08), from Google Play: kept and allowed in kiosk; BASTION grants it nothing.
+        "com.cube.arc.fa" to emptyList(),
+        "com.cube.gdpc.fa" to emptyList(),
     )
     const val FDROID = "org.fdroid.fdroid"
     private val OWN = listOf(

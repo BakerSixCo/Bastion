@@ -54,6 +54,7 @@ data class SetupStatus(
     val mapPacks: Int,
     val deviceSecure: Boolean = false,
     val linkInstalled: Boolean = false,
+    val redCrossInstalled: Boolean = false,
 ) {
     /**
      * The steps BASTION needs to be useful: something to answer from, mesh, and in debug builds the AI model (release
@@ -98,6 +99,7 @@ fun rememberSetupStatus(): SetupStatus {
             kiwixInstalled = installed(ctx, PKG_KIWIX) || installed(ctx, "org.kiwix.kiwixmobile.standalone"),
             mapPacks = com.bastion.terminal.map.MapPacks.get(ctx).packs.value.size,
             linkInstalled = com.bastion.terminal.link.LinkClient.get(ctx).isSetUp(),
+            redCrossInstalled = RED_CROSS_FIRST_AID.any { installed(ctx, it) },
             deviceSecure = (ctx.getSystemService(Context.KEYGUARD_SERVICE) as? android.app.KeyguardManager)?.isDeviceSecure == true,
         )
     }
@@ -146,7 +148,7 @@ fun SetupGuide(status: SetupStatus, onClose: () -> Unit) {
         "No app store on this phone. Install $name another way, then come back.",
     )
     fun launch(pkg: String, name: String) {
-        val alt = mapOf(PKG_KIWIX to "org.kiwix.kiwixmobile.standalone")[pkg]
+        val alt = mapOf(PKG_KIWIX to "org.kiwix.kiwixmobile.standalone", RED_CROSS_FIRST_AID[0] to RED_CROSS_FIRST_AID[1])[pkg]
         val i = ctx.packageManager.getLaunchIntentForPackage(pkg)
             ?: alt?.let { ctx.packageManager.getLaunchIntentForPackage(it) }
         if (i != null) open(i, "Could not open $name.") else note = "$name is not installed."
@@ -306,6 +308,15 @@ fun SetupGuide(status: SetupStatus, onClose: () -> Unit) {
                 "In BASTION → Mesh → Units and TAK → “Import TAK data package”, pick that .zip. Units with positions and TAK chat then appear there.",
                 "This is BASTION's only network connection and it stays inside this phone. Keep the phone in airplane mode in the field anyway.",
             ),
+        )
+        Step(
+            n = 13, title = "Red Cross First Aid app", done = status.redCrossInstalled, optional = true,
+            state = if (status.redCrossInstalled) "Installed. It shows on Home." else "Not installed.",
+            steps = listOf(
+                "The American Red Cross's own first-aid app, from Google Play. Its listing says the content is preloaded and works without reception. Install it while you have internet; BASTION cannot download it.",
+            ),
+            actions = if (status.redCrossInstalled) listOf("Open Red Cross First Aid" to { launch(RED_CROSS_FIRST_AID.first(), "Red Cross First Aid") })
+            else listOf("Get Red Cross First Aid" to { store(RED_CROSS_FIRST_AID.first(), "Red Cross First Aid") }),
         )
         Text(
             "Before you rely on it: switch on airplane mode and ask BASTION a question. If it answers with sources, " +

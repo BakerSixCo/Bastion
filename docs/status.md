@@ -41,6 +41,27 @@ Implemented (v0.1.0, `android/`):
 
 ## Test evidence
 
+### Red Cross First Aid app beside BASTION (2026-12-08, owner "Yes")
+
+The American Red Cross's own first-aid app (`com.cube.arc.fa`; IFRC's `com.cube.gdpc.fa` is the alternative) is
+handled like a companion app:
+- **On Home:** it gets a tile when it is installed.
+- **Device manager:** it is never hidden, and it is allowed in kiosk mode. BASTION grants it no permissions.
+- **Settings → Kit apps:** it is listed with where to get it.
+- **Setup guide:** step 13 is an optional "Get Red Cross First Aid" step.
+
+Its Google Play listing (checked 12-08, updated Nov 27, 2026) says its content is preloaded and works "even without
+reception or an Internet connection". It is on Google Play only, with no official direct download, so the kit cannot
+pin or carry it: the user installs it while online.
+- **JVM tests:** `AppStoreKeptTest` (4) checks the packages, Home, the kiosk keep-list, no granted permissions, the
+  manifest queries and the Settings wording. All `ui` and `device` JVM tests pass, and lint is clean.
+- **Tested on emulator:**
+  - Settings → Kit apps reads "Red Cross First Aid: not installed (get it from Google Play while online)".
+  - The setup guide shows step 13 with "Get Red Cross First Aid".
+- **Not tested:**
+  - The Home tile with the app installed. The emulator has no Google account to install it.
+  - Kiosk mode with it on a device-owner phone.
+
 ### Emergency position page (2026-12-08, borrow-features trinity 3/3, Claude's call on the order)
 
 EMERGENCY → "My position" (`ui/PositionScreen.kt`, texts in `ui/PositionText.kt`): the MGRS grid and latitude/longitude

@@ -33,6 +33,20 @@ class AppStoreKeptTest {
         assertTrue("manifest must query F-Droid", "<package android:name=\"org.fdroid.fdroid\" />" in read("AndroidManifest.xml"))
     }
 
+    /** Owner 12-08 "Yes": the Red Cross first-aid app on Home when installed, kept and allowed in kiosk like a companion. */
+    @Test
+    fun redCrossFirstAidIsAKeptCompanion() {
+        val pkgs = com.bastion.terminal.ui.RED_CROSS_FIRST_AID
+        assertEquals(listOf("com.cube.arc.fa", "com.cube.gdpc.fa"), pkgs)
+        assertTrue("on Home when installed", pkgs in com.bastion.terminal.ui.COMPANION_APPS)
+        pkgs.forEach {
+            assertTrue("$it never hidden, allowed in kiosk", it in DeviceManager.COMPANIONS)
+            assertEquals("BASTION grants it nothing", emptyList<String>(), DeviceManager.COMPANIONS[it])
+            assertTrue("manifest must query $it", "<package android:name=\"$it\" />" in read("AndroidManifest.xml"))
+        }
+        assertTrue("Settings says where it comes from (not the kit)", "get it from Google Play while online" in read("ui/SettingsScreen.kt"))
+    }
+
     @Test
     fun addedAppsAreNeverHiddenAndAllowedInKiosk() {
         val dm = read("device/DeviceManager.kt")

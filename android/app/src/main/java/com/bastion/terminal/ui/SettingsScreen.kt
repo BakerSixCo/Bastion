@@ -336,7 +336,11 @@ private fun AppsSettingsCard() {
                 val pkg = choices.firstOrNull { ctx.packageManager.getLaunchIntentForPackage(it) != null }
                 val name = pkg?.let { DeviceManager.appLabel(ctx, it) } ?: KIT_NAMES[choices.first()] ?: choices.first()
                 Text(
-                    name + if (pkg != null) ": on Home" else ": not installed (Device manager, Install kit apps)",
+                    name + when {
+                        pkg != null -> ": on Home"
+                        choices == RED_CROSS_FIRST_AID -> ": not installed (get it from Google Play while online)"
+                        else -> ": not installed (Device manager, Install kit apps)"
+                    },
                     style = MaterialTheme.typography.bodyMedium,
                 )
             }
@@ -391,6 +395,7 @@ private fun PhoneSettingsCard() {
 private val KIT_NAMES = mapOf(
     "com.geeksville.mesh" to "Meshtastic", "com.atakmap.app.civ" to "ATAK-CIV",
     "org.kiwix.kiwixmobile.standalone" to "Kiwix", DeviceManager.FDROID to "F-Droid",
+    "com.cube.arc.fa" to "Red Cross First Aid",
 )
 
 @Composable

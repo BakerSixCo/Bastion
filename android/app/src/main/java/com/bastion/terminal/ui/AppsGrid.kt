@@ -66,17 +66,25 @@ import kotlinx.coroutines.withContext
 /** One app on Home. [removable]: added by the user (the defaults and kit companions cannot be removed here). */
 internal data class AppTile(val key: String, val label: String, val intent: Intent, val removable: Boolean, val fallback: ImageVector?)
 
+/**
+ * The Red Cross first-aid app (owner 2026-12-08, "Yes"): official first aid, and its content is preloaded, so it works
+ * with no signal (its Google Play listing). The American Red Cross edition first, IFRC's as the alternative. Google Play
+ * only, with no official direct download, so the kit cannot carry it: the user installs it while online.
+ */
+internal val RED_CROSS_FIRST_AID = listOf("com.cube.arc.fa", "com.cube.gdpc.fa")
+
 /** Kit companion apps, shown on Home when installed (the same app outside the Play Store has its own package). */
 internal val COMPANION_APPS = listOf(
     listOf("com.geeksville.mesh"),
     listOf("com.atakmap.app.civ"),
+    RED_CROSS_FIRST_AID,
     listOf("org.kiwix.kiwixmobile.standalone", "org.kiwix.kiwixmobile"),
     listOf(DeviceManager.FDROID),
 )
 
 /**
  * Home's apps, in launcher order: Phone and Messages (the phone's own; owner 11-30 "those two should be default"),
- * the installed kit companions (Meshtastic, ATAK, Kiwix, F-Droid), then the apps the user added. Android's own
+ * the installed companions (Meshtastic, ATAK, Red Cross First Aid, Kiwix, F-Droid), then the apps the user added. Android's own
  * settings are not here: they are "Phone settings" in BASTION Settings (owner 12-01: two things called Settings).
  */
 internal fun homeApps(c: Context): List<AppTile> {
