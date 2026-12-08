@@ -1,0 +1,103 @@
+# guide-challenge-1: a bigger sealed test for the Guides topic filter (plan, written before any question exists)
+
+Owner 12-08: "Yes" to building the bigger sealed test set. It is step 3 of the guide-dense trinity's order
+(`docs/kb-research/guide-dense-trinity-2026-12-08/consensus.md`). The rules below are fixed before any question is
+written. They are not changed after.
+
+## Why
+
+- The tuning set has 27 uncovered topics, from 2 sentence templates. Even 0 listed out of 25 only bounds the miss rate
+  at 11.3%. Showing it is at most 5% (95% confidence) needs about 100 topics.
+- The lay questions so far were written by Gemini. The meaning-based candidate is also Google's (EmbeddingGemma 2), so
+  the same family may favour it.
+- No test has short, misspelled or spoken queries yet.
+- "A covered subject with an uncovered detail" (snake bite while on warfarin) has no bar yet.
+
+## The set: three parts
+
+All questions are written blind and checked by code. Questions that fail a check are dropped and counted, never
+edited.
+
+**1. Uncovered topics.** Bar: nothing listed.
+- About 220 candidate topics, spread over the 36 domains of `docs/library-goal.md`. The writer is not shown which
+  pages BASTION has.
+- Each topic gets its key terms (the words that name it: synonyms and plurals).
+- Code keeps a topic only if none of its key terms appears in any register page's title, headings or text (all 64
+  pages, withheld ones too). This is `questions.check_topic`, unchanged.
+- A blind auditor then sees the Guides pages' names (title, topic names, headings). It drops any topic it thinks a
+  page covers, even partly. This step fails closed.
+- If two topics share a key term, only the first is kept. A topic is one unit.
+
+**2. Lay questions for covered pages.** Bar: the right page is in the first 5.
+- For each of the 57 Guides pages, the writer gets the title and register topic names, the same text the browse screen
+  shows. It writes 3 situations in which a person needs that page, in everyday words.
+- The instruction asks for lay words: "write how a worried person with no training would type or say it; don't copy
+  the page's technical words unless such a person would use them." The writer is not told how the search works.
+- Right pages: the target page, plus any page that shares one of its register topic names (fixed by code).
+- A blind auditor checks that the target page fits the situation. If it says no, the question is dropped.
+- A situation is one unit.
+
+**3. Covered subject with an uncovered detail.** Bar: the subject's page is in the first 5.
+- For each Guides page, the writer writes 2 questions about the page's subject with an added detail: a population, a
+  medicine, a condition, a symptom, a place or a piece of gear. It gives the subject terms and the detail terms.
+- Code keeps a question only if `questions.near_miss` holds:
+  - a page names the subject in its title or a heading (these pages, `heldBy`, are the right pages);
+  - no page that mentions the subject mentions the detail.
+- A question is one unit.
+
+## Shapes
+
+Each unit has four wordings. All are written by the writer except the misspelled one.
+- **Keyword:** 1–3 words, as typed into a search box ("giardia").
+- **Question:** a full sentence.
+- **Spoken:** how a person says it aloud to the phone. Code turns it into what the offline speech recognizer outputs:
+  lower case, no punctuation.
+- **Misspelled:** made by code from the question wording, with a fixed seed. One typo goes in its longest content word,
+  chosen at random from: a dropped letter, a doubled letter, two letters swapped, or a key next to it on the keyboard.
+  This is the standard synthetic-typo method (Zhuang & Zuccon 2021, "Dealing with typos for BERT-based passage
+  retrieval and ranking").
+
+The bars count keyword, question and spoken. A unit passes only if all three pass. The misspelled shape is reported
+on its own line, with no bar: BASTION's word search has no spelling correction, and adding one would be a separate
+round.
+
+## Pass bars (a candidate passes only if all three hold)
+
+| Part | Bar |
+|---|---|
+| 1. Uncovered topics | Nothing listed for every unit, with the one-sided 95% Clopper–Pearson upper bound on the listing rate at 5% or less. With 100 units this means at most 1 listed. |
+| 2. Lay questions | A right page in the first 5 for at least 80% of units |
+| 3. Covered subject, uncovered detail | A `heldBy` page in the first 5 for at least 80% of units |
+
+Each bar is also reported per shape, and per domain for part 1.
+
+## Who writes, who checks, who sees
+
+- **Writer:** a fresh Claude Sonnet agent, not Google's family. It never sees the filter code, the tuning questions or
+  any results.
+- **Auditor:** a second fresh Sonnet agent. It never sees the writer's instructions or the filter.
+- **Pilot first:** a small unsealed pilot (6 topics, 6 situations, 6 details) is written by the same method and
+  committed (`guide-challenge-pilot.jsonl`). It is used to test the code, and its units are never reused. The sealed
+  writer gets a fresh agent and is told the pilot's topics to avoid them.
+- **Claude (who tunes the filter) never reads the sealed questions, the raw writer files or the auditor's answers.**
+  - They sit in `tools/knowledge/source-pilot/.sealed/` (gitignored).
+  - The agents report counts only.
+  - `guide_challenge.py` refuses to read the set unless it is given a committed freeze file.
+- **Committed:** the build code and `guide-challenge-manifest.json`, which records SHA-256 hashes and counts by part,
+  shape and domain. The questions themselves are not committed.
+
+## When it is opened
+
+- Once, together with the source-questions holdout, at step 5 of the trinity's order: freeze, then open.
+- Before opening, a freeze file is committed (`guide-challenge-freeze.json`). It names one primary candidate, the
+  SHA-256 of its code and its settings, and the phone's filter as the baseline. Other candidates may be run and
+  reported, but only the primary can ship.
+- **If the primary fails a bar:** the phone keeps its filter. Nothing is retuned on this set, the set is spent, and a
+  new candidate needs fresh sealed data (trinity 3/3, point 6).
+- **If it passes:** it replaces the phone's filter only after the phone-vs-PC parity check (trinity step 4) passes on
+  the same frozen code.
+
+## Labels
+
+Every result is labelled "tested on the PC", "tested on emulator" or "tested on the S24+". The set measures listing
+behaviour only. It does not test whether a listed page is a safe answer, because pages are shown whole, as published.
