@@ -44,8 +44,10 @@ official publication, unchanged, with its source, edition and page. The publishe
 title, source, audience, edition date and "current as of". The user opens the one that fits. If nothing fits, the
 phone says "No matching source found" and shows the library search results.
 
-**Plain search under the matches (owner 12-07: "just cut them up and use exactly what is there").** Below the
-strict matches, the phone lists "Sections that may help": plain word search (BM25 over each card's heading path and
+**Plain search, one list (owner 12-07: "just cut them up and use exactly what is there"; trinity 12-07,
+`docs/kb-research/search-list-trinity-2026-12-07/`: one list, not two, with an abstention floor and "Not mentioned: …"
+on each entry, measured against the negatives before the phone is built).** The first draft below proposed two lists
+("Matches" plus "Sections that may help"); the trinity changed it to one list, strict hits first. Draft: plain word search (BM25 over each card's heading path and
 text, no model) over the same cut sections, at most 5, shown unchanged and labelled as search results, not answers.
 No AI finds or writes anything on this path. Why: questions in everyday words rarely use the publisher's words, and no
 change to the strict rule kept it safe (`asks-1`, `matcher-2` reports). Measured on the PC, tuning set, sections that
