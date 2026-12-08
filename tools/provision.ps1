@@ -10,8 +10,10 @@
 #     account (no Google sign-in). Android refuses the device-manager role otherwise.
 #   - Enable USB debugging (Settings > About > tap Build number 7 times > Developer options).
 #   - Put companion app .apk files in tools\kit\ (Meshtastic, ATAK-CIV, Kiwix),
-#     plus optionally .litertlm models and .zim files. BASTION installs the apps itself, and
-#     imports the one model that suits the phone's memory when it starts.
+#     plus optionally .zim files. BASTION installs the apps itself.
+#   - Release builds have no chat model (owner 2026-12-07), so no .litertlm is copied unless
+#     -WithChatModel is given (debug/eval phones only): then the one model that suits the
+#     phone's memory is copied, and a debug BASTION imports it when it starts.
 #
 # Build the kit folder first with tools\kit-build.ps1 (downloads from official sources and
 # verifies every file). Add -Sd to put reference files on the phone's SD card.
@@ -22,7 +24,10 @@ param(
     # Map packs built by tools\map-build.ps1. A state pack with roads replaces the same state without them.
     [string]$Maps = (Join-Path $PSScriptRoot 'maps'),
     # Put reference (.zim) files on the phone's SD card instead of its internal storage.
-    [switch]$Sd
+    [switch]$Sd,
+    # Debug/eval phones only: also copy the .litertlm chat model that suits the phone's memory. Release builds
+    # never use one (owner 2026-12-07); phone-check.ps1 takes the same switch.
+    [switch]$WithChatModel
 )
 $ErrorActionPreference = 'Stop'
 $adb = Join-Path $env:LOCALAPPDATA 'Android\Sdk\platform-tools\adb.exe'
@@ -77,8 +82,12 @@ if (Test-Path $Kit) {
     # AI model: only the one that suits this phone's memory, by LocalAi.pick's rule (the largest no bigger than
     # MEMORY_SHARE of the memory, else the smallest; ModelPickTest checks the share matches). BASTION imports it
     # from its models folder when it starts, then deletes this copy. Found 12-02: the file-picker import was a chore.
+    # Only with -WithChatModel (debug/eval phones): release builds have no chat model (owner 2026-12-07).
     $models = @(Get-ChildItem $Kit -File -Filter '*.litertlm' | Sort-Object Length)
-    if ($models) {
+    if ($models -and -not $WithChatModel) {
+        Write-Host "Chat model: not copied (release builds have none; use -WithChatModel for a debug/eval phone)."
+    }
+    if ($models -and $WithChatModel) {
         $memKb = [long](("$(A shell grep MemTotal /proc/meminfo)") -replace '\D', '')
         $share = 0.35
         $fit = @($models | Where-Object { $_.Length -le $memKb * 1024 * $share })
