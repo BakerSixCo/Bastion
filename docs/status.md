@@ -41,6 +41,24 @@ Implemented (v0.1.0, `android/`):
 
 ## Test evidence
 
+### Guides screen (2026-12-07, owner "Proceed", build-sheet decision 20)
+
+- **JVM tests (tested on the PC):** `GuideFilterTest` matches the PC filter on all 536 golden cases
+  (`guides-filter-golden.json`); `GuideStoreTest` loads the 57 pages and refuses bad items one by one.
+- **Tested on emulator** (debug build, `Medium_Phone_API_37.0`, airplane mode on):
+  - The bottom tab reads "Guides". The screen shows 7 Emergencies tiles and the topic list by area.
+  - The Snakebite tile lists 3 pages. A page opens word for word with its publisher, the publisher's review date, a
+    "Checked current" date and the source URL as plain text.
+  - "my buddy got bit by a rattlesnake" lists the NIOSH snake page first, with "Words not in any guide: buddy, got".
+    That page opens at its "Rattlesnakes" heading, which is the description, not the first-aid section (same as the
+    prototype).
+  - "malaria" lists nothing and says "No matching guide. Individual questions are not covered." It also offers "Show
+    all topics" and "Search the library". Library search opens with the words carried over, and Back returns to Guides.
+  - No BASTION crash was logged.
+- **Not tested:** the release APK, a physical phone, the "every page opens within 1 s on the slowest phone" check,
+  and a misheard voice query. `adb input text` dropped letters from one long string; typing word by word did not.
+  Whether a slow phone drops keystrokes is unmeasured.
+
 ### Map flicker and shading seam (2026-12-03, owner report)
 
 - **Flicker:** a zoomed-out view (50 km, several state packs, shaded relief on) asked for more tiles than the 200-image

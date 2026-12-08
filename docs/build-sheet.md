@@ -328,6 +328,24 @@ with Meshtastic and ATAK").
     embedding model for ranking only if it beats plain search. **Open:** move LiteRT-LM (about 10.5 MB compressed, an
     estimated 29% of the release APK) to debug-only; whether decision 9's 8 GB RAM floor still applies without the
     model.
+20. **Guides replace Ask** (owner 2026-12-07: "Proceed", after the make-it-work trinity of each family's top model,
+    `docs/kb-research/make-it-work-trinity-2026-12-07/`, 3/3, and the PC test `docs/chatgpt-tasks/guide-test-1-report.md`).
+    No trusted offline first-aid product answers free-text questions, so BASTION stops trying. The Guides tab is a
+    table of contents of official pages:
+    - It shows emergency tiles, then topics by area. Every page is at most 2 taps away, and a page opens only on the
+      user's tap, whole and word for word.
+    - Typed or spoken words only find topic names and page headings. Any word may match, and words no guide holds are
+      named; it is never an answer.
+    - "Search the library" (ZIMs and the user's documents) stays a separate screen, labelled as reference passages.
+    - No model and no score floor. Decision 18's one-list matcher and its holdout are stopped. The 142 near misses stay
+      as regression cases.
+    - Measured on tuning: the right page is in the first 5 for 86% of lay question groups. For uncovered topics,
+      pages are still listed 70% of the time, with "Words not in any guide: …" above them. The owner accepted this
+      after trying the prototype.
+    - **Open:**
+      - Severe bleeding has no guide yet: its pages are PDFs, not yet cut.
+      - Official aliases (MeSH, MedlinePlus "also called") are untested.
+      - People test: undecided.
 
 ## Owner decisions, 2026-12-01
 

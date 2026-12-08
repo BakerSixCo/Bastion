@@ -15,8 +15,10 @@ ATAK/TAK, and off-grid messaging via Meshtastic with external radio hardware.
 **The AI stays on the phone** (owner 2026-11-25): no laptop/PC base station with a larger model.
 **No chat model in release** (owner 2026-12-07, "Take it out", after `docs/kb-research/ai-role-trinity-2026-12-07/`):
 the 2–4 GB chat model had no measured safe role, so release builds never import, load or call it
-(`AiAnswerPolicy.chatModelAllowed` = debug only, `ChatModelGateTest`); debug keeps it for evals. Built-in cards and the
-user's own documents are found by plain word search, shown verbatim; no AI writes answers from either. On-phone AI is
+(`AiAnswerPolicy.chatModelAllowed` = debug only, `ChatModelGateTest`); debug keeps it for evals. **Guides replace Ask**
+(owner 2026-12-07, "Proceed", build-sheet decision 20): official pages, word for word, browsed by topic. Typed or
+spoken words only find topic names and headings, never an answer. The user's own documents and ZIMs are found by
+library search, shown verbatim. No AI writes answers from either. On-phone AI is
 speech in/out; meaning-based ranking (an embedding model) only if it beats plain search on the PC without more near
 misses.
 
@@ -105,8 +107,9 @@ Lint is a gate (`app/lint-baseline.xml`, warnings are errors); CI (`.github/work
 lint on every push.
 
 The speech model (`tools/kit/speech/vosk-model-small-en-us-0.15/`, Apache-2.0) is a managed asset like ZIMs: copied to
-`Android/media/com.bastion.terminal/speech/` by `provision.ps1`, never downloaded by the app. Push-to-talk is in Ask
-only (owner 12-01): one phrase per tap, shown for 2 s before it searches, never used for mesh messages (`SpeechTest`).
+`Android/media/com.bastion.terminal/speech/` by `provision.ps1`, never downloaded by the app. Push-to-talk is in Guides
+and library search only (owner 12-01; Guides 12-07): one phrase per tap. In Guides it only fills the topic filter (shown,
+nothing opens by itself); in library search it is shown for 2 s before it searches. Never used for mesh messages (`SpeechTest`).
 
 Model files (`.litertlm`, debug/eval phones only since 12-07: `provision.ps1 -WithChatModel`; release builds never
 import or load one, and Settings offers a user-tapped delete for one left from before) are managed assets in app
