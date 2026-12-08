@@ -7,6 +7,7 @@ import android.location.LocationManager
 import android.os.Build
 import android.os.Environment
 import android.os.StatFs
+import com.bastion.terminal.ai.AiAnswerPolicy
 import com.bastion.terminal.ai.LocalAi
 import com.bastion.terminal.device.DeviceManager
 import com.bastion.terminal.mesh.MeshBridge
@@ -135,8 +136,12 @@ internal object DeviceCheck {
         )
     }
 
-    /** A pure check. An imported model occupies storage already, so only the start reserve remains. */
-    fun evaluate(facts: DeviceFacts): DeviceVerdict {
+    /**
+     * A pure check. An imported model occupies storage already, so only the start reserve remains. Without a chat
+     * model ([chatModel] false: release builds, owner 2026-12-07) there is no model storage to require and no model
+     * memory target to note.
+     */
+    fun evaluate(facts: DeviceFacts, chatModel: Boolean = AiAnswerPolicy.chatModelAllowed): DeviceVerdict {
         val android = facts.sdk >= MIN_SDK
         val arm64 = REQUIRED_ABI in facts.abis
         val advertised = facts.advertisedRamBytes?.takeIf { it > 0 }
@@ -152,7 +157,7 @@ internal object DeviceCheck {
             "${gb(extra)} free on the phone for the model's first-load reserve (${gb(model)} already imported)"
         }
         return DeviceVerdict(
-            requirements = listOf(
+            requirements = listOfNotNull(
                 DeviceRequirement("Android 10+", android, if (android) "Android reports SDK ${facts.sdk}." else
                     "Android 10 or later (SDK $MIN_SDK) is required. Android reports SDK ${facts.sdk}."),
                 DeviceRequirement("64-bit ARM", arm64, if (arm64) "$REQUIRED_ABI is available." else
@@ -161,11 +166,12 @@ internal object DeviceCheck {
                 DeviceRequirement("Bluetooth LE", facts.ble, if (facts.ble) "Android declares Bluetooth LE support." else
                     "Android declares no Bluetooth LE support."),
                 DeviceRequirement("Phone storage", free != null && free >= requiredFree,
-                    "Need $storageNeed. ${free?.let { "${gb(it)} available." } ?: "Available space could not be read."}"),
+                    "Need $storageNeed. ${free?.let { "${gb(it)} available." } ?: "Available space could not be read."}")
+                    .takeIf { chatModel },
                 DeviceRequirement("8 GB RAM", ram, if (ramBytes <= 0) "Could not confirm the 8 GB RAM minimum." else
                     "Need at least 8 GB RAM. Android ${if (advertised == null) "reports" else "advertises"} ${gb(ramBytes)}."),
             ),
-            notes = listOf(if (ramBytes >= E4B_RAM_BYTES)
+            notes = if (!chatModel) listOf(AiAnswerPolicy.NO_CHAT_MODEL) else listOf(if (ramBytes >= E4B_RAM_BYTES)
                 "Meets the 12 GB memory target for Gemma 4 E4B." else "Gemma 4 E4B has a 12 GB memory target."),
             emulator = facts.emulator,
         )

@@ -4,17 +4,13 @@ import com.bastion.terminal.ai.CardChoiceEvidence
 import android.app.Notification
 import android.content.Context
 import android.os.SystemClock
-import com.bastion.terminal.ai.AskSession
 import com.bastion.terminal.ai.Card
 import com.bastion.terminal.ai.CardRouter
 import com.bastion.terminal.ai.CardStore
-import com.bastion.terminal.ai.LocalAi
-import com.bastion.terminal.ai.LocalModel
 import com.bastion.terminal.link.LinkClient
 import com.bastion.terminal.link.TakContact
 import com.bastion.terminal.nav.LocationSource
 import com.bastion.terminal.nav.Nav
-import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -23,7 +19,6 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.launch
-import kotlinx.coroutines.withTimeoutOrNull
 
 /**
  * Answers commands that arrive over the mesh — for people who do **not**
@@ -45,8 +40,9 @@ import kotlinx.coroutines.withTimeoutOrNull
  * Guard rails — this transmits on the owner's behalf:
  * - Off by default; approved radios only; private channels only unless the
  *   owner also allows public ones.
- * - Questions can match a card by wording, by subject, or by local model choice.
- *   Replies contain approved radio lines, card titles, or a fixed notice.
+ * - Questions match a card by code only: exact wording, then the code shortlist and subject check, then a menu.
+ *   No model is involved in any build (owner 2026-12-07). Replies contain approved radio lines, card titles,
+ *   or a fixed notice.
  * - Positions and distances are computed ([Nav]), never generated.
  * - A few short numbered messages per card or navigation reply, marked "BASTION" / "NAV".
  * - One at a time, a small queue, a per-sender cool-down.
@@ -62,7 +58,6 @@ object MeshAutoResponder {
     /** At most this many radio messages per answer. */
     private const val MAX_PARTS = 4
     private const val PART_GAP_MS = 4_000L
-    private const val ASK_IDLE_TIMEOUT_MS = 180_000L
     private const val NOT_COVERED = "Not covered by radio."
     private const val UNAVAILABLE_SUFFIX = "Too long to send safely. Get to someone with BASTION or medical help."
     private val QUESTION_WHITESPACE = Regex("\\s+")
@@ -309,12 +304,13 @@ object MeshAutoResponder {
         data object NotCovered : CardMatch
     }
 
-    /** The model can select a shortlist item. Its output is never used as reply text. */
-    internal suspend fun matchCard(
-        question: String,
-        cards: List<Card>,
-        model: suspend () -> LocalModel? = { null },
-    ): CardMatch {
+    /**
+     * Code only, in every build (owner 2026-12-07, "Take it out": radio sends must not depend on a model): an exact
+     * title or asked wording; else a lone card on the code shortlist that passes the subject check and the choice
+     * evidence; else a menu of up to 3 titles (the shortlist, or the ranked fallback when its best score is at least
+     * `RadioCardFallback.MIN_MENU_SCORE`); else not covered.
+     */
+    internal fun matchCard(question: String, cards: List<Card>): CardMatch {
         val key = questionKey(question)
         if (key.isEmpty()) return CardMatch.NotCovered
         val exact = exactCards(key, cards)
@@ -328,32 +324,13 @@ object MeshAutoResponder {
                 CardChoiceEvidence.supportsChoice(question, it, pool)) return CardMatch.Found(it)
         }
 
-        val fallback = if (shortlist.size < 2) RadioCardFallback.shortlist(question, pool) else null
-        val options = fallback?.cards ?: shortlist
-        if (options.isEmpty()) return CardMatch.NotCovered
-        val picked = try {
-            model()?.let { local ->
-                // Radio evidence is the title and listed questions. Body text and source quotes
-                // can cross-reference a different card and must not authorize a radio answer.
-                val choice = if (fallback == null) CardRouter.route(local, question, options, requireChoiceObject = true)
-                    else CardRouter.pick(local, question, options, requireChoiceObject = true)
-                choice?.takeIf { CardChoiceEvidence.supportsChoice(question, it, pool) }
-            }
-        } catch (cancelled: CancellationException) {
-            throw cancelled
-        } catch (_: Exception) {
-            null
-        }
-        if (picked != null) return CardMatch.Found(picked)
-        return menuFor(fallback?.menuCards ?: options)
+        val menu = if (shortlist.size < 2) RadioCardFallback.menu(question, pool) else shortlist
+        if (menu.isEmpty()) return CardMatch.NotCovered
+        return menuFor(menu)
     }
 
     /** The complete packets for a card question. */
-    internal suspend fun answerFor(
-        question: String,
-        cards: List<Card>,
-        model: suspend () -> LocalModel? = { null },
-    ): List<String> = when (val match = matchCard(question, cards, model)) {
+    internal fun answerFor(question: String, cards: List<Card>): List<String> = when (val match = matchCard(question, cards)) {
         is CardMatch.Found -> cardReply(match.card)
         is CardMatch.Menu -> listOf(menuText(match.cards))
         CardMatch.NotCovered -> listOf(REPLY_PREFIX + NOT_COVERED)
@@ -387,15 +364,7 @@ object MeshAutoResponder {
         val who = job.msg.sender
         val cards = CardStore.get(app)
         navigationTarget(question, cards, direct = mayLocate(app, job))?.let { return locate(app, job, it) }
-        val parts = answerFor(question, cards) {
-            val session = AskSession.get(app)
-            withTimeoutOrNull(ASK_IDLE_TIMEOUT_MS) {
-                while (session.generating) delay(1_000)
-                val model = LocalAi.get(app).obtain() ?: return@withTimeoutOrNull null
-                while (session.generating) delay(1_000)
-                model
-            }
-        }
+        val parts = answerFor(question, cards)
         for ((i, text) in parts.withIndex()) {
             if (i > 0) delay(PART_GAP_MS)
             if (!sendAutomatic(app, job, text)) return

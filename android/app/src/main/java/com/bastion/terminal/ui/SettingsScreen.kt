@@ -49,6 +49,7 @@ import androidx.compose.ui.semantics.heading
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.ui.semantics.semantics
+import com.bastion.terminal.ai.AiAnswerPolicy
 import com.bastion.terminal.ai.AiState
 import com.bastion.terminal.device.DeviceManager
 import com.bastion.terminal.ai.LocalAi
@@ -56,7 +57,9 @@ import com.bastion.terminal.kiwix.ZimLibrary
 import com.bastion.terminal.kiwix.ZimState
 import com.bastion.terminal.data.LibraryStore
 import com.bastion.terminal.hw.DeviceCheckScreen
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 import com.bastion.terminal.data.TextUtil
 
 /**
@@ -139,7 +142,7 @@ fun SettingsScreen(onClose: () -> Unit) {
                     else -> "No documents yet. Import text, Markdown, PDF or EPUB files in the Library tab."
                 } + (if (bulk.isBlank()) "" else "\n$bulk"),
             )
-            LocalAiCard()
+            if (AiAnswerPolicy.chatModelAllowed) LocalAiCard() else NoChatModelCard()
             ZimCard()
 
             Section("Security")
@@ -541,6 +544,53 @@ private fun LocalAiCard() {
             )
         }
     }
+}
+
+/**
+ * Release builds have no chat model (owner 2026-12-07, [AiAnswerPolicy.chatModelAllowed]): no import, no model state.
+ * A model imported before that decision stays until the user taps "Delete unused chat model" and confirms; BASTION
+ * never deletes it by itself.
+ */
+@Composable
+private fun NoChatModelCard() {
+    val ctx = LocalContext.current
+    val ai = remember { LocalAi.get(ctx) }
+    val scope = rememberCoroutineScope()
+    var leftovers by remember { mutableStateOf(ai.leftoverModels()) }
+    var confirm by remember { mutableStateOf(false) }
+    var deleting by remember { mutableStateOf(false) }
+    val described = leftovers.joinToString { "${it.name} (${TextUtil.formatSize(it.length())})" }
+    Card {
+        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            Text("Chat model", style = MaterialTheme.typography.titleMedium)
+            Text(AiAnswerPolicy.NO_CHAT_MODEL, style = MaterialTheme.typography.bodyMedium)
+            if (leftovers.isNotEmpty()) {
+                Text(
+                    "An unused chat model from an earlier setup is still on this phone: $described. BASTION does not use it.",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+                OutlinedButton(enabled = !deleting, onClick = { confirm = true }) { Text("Delete unused chat model") }
+            }
+        }
+    }
+    if (confirm) AlertDialog(
+        onDismissRequest = { confirm = false },
+        title = { Text("Delete unused chat model?") },
+        text = { Text("This deletes $described from this phone. It cannot be undone. BASTION does not use it.") },
+        confirmButton = {
+            TextButton(onClick = {
+                confirm = false
+                deleting = true
+                scope.launch {
+                    withContext(Dispatchers.IO) { leftovers.forEach { ai.remove(it.name) } }
+                    leftovers = ai.leftoverModels()
+                    deleting = false
+                }
+            }) { Text("Delete") }
+        },
+        dismissButton = { TextButton(onClick = { confirm = false }) { Text("Cancel") } },
+    )
 }
 
 private fun localAiBody(s: AiState): String = when (s) {

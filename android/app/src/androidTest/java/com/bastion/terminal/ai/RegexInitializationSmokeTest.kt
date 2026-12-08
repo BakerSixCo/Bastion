@@ -59,9 +59,8 @@ class RegexInitializationSmokeTest {
             """{"cards":[{"id":"sample","kind":"answer","title":"Sample Widget","asks":["How does a sample widget work?"],"answer":["Sample widget contains 2 parts."],"quotes":[]}]}""",
         ).single()
         val model = fixedReply("""{ "choice": 1 }""")
-        // Exercise both the Ask parser and the radio path's strict object parser.
+        // Exercise the Ask parser (debug builds) and the radio's code-only matcher.
         assertEquals(card, CardRouter.route(model, "sample widget", listOf(card)))
-        assertEquals(card, CardRouter.pick(model, "sample widget", listOf(card), requireChoiceObject = true))
         assertEquals(
             MeshAutoResponder.CardMatch.Found(card),
             MeshAutoResponder.matchCard("  sample  widget  ", listOf(card)),

@@ -133,31 +133,21 @@ Reply with JSON: {"choice": <number>}.
         """{"type":"object","additionalProperties":false,"properties":{"choice":{"type":"integer","enum":[${(0..n).joinToString(",")}]}},"required":["choice"]}"""
 
     private val CHOICE = Regex("\"choice\"\\s*:\\s*(\\d+)")
-    private val CHOICE_OBJECT = Regex("\\{\\s*\"choice\"\\s*:\\s*(0|[1-9][0-9]*)\\s*\\}")
 
-    /** The card that answers [question], or null. Fails closed: any doubt is null. */
-    suspend fun route(
-        model: LocalModel,
-        question: String,
-        cards: List<Card>,
-        restated: String? = null,
-        requireChoiceObject: Boolean = false,
-    ): Card? {
+    /**
+     * The card that answers [question], or null. Fails closed: any doubt is null. Debug builds and evals only
+     * ([AiAnswerPolicy.chatModelAllowed]); the radio never uses a model (owner 2026-12-07).
+     */
+    suspend fun route(model: LocalModel, question: String, cards: List<Card>, restated: String? = null): Card? {
         val options = candidates(question, cards, restated)
-        return pick(model, question, options, requireChoiceObject)?.takeIf { subjectMatches(question, it, restated) }
+        return pick(model, question, options)?.takeIf { subjectMatches(question, it, restated) }
     }
 
-    /** Choose from an already checked or ordered shortlist. The caller validates the choice. */
-    internal suspend fun pick(
-        model: LocalModel,
-        question: String,
-        options: List<Card>,
-        requireChoiceObject: Boolean = false,
-    ): Card? {
+    /** Choose from an already checked or ordered shortlist. The caller validates the choice. Debug builds only. */
+    internal suspend fun pick(model: LocalModel, question: String, options: List<Card>): Card? {
         if (options.isEmpty()) return null
         val raw = runCatching { model.generateJson(SYSTEM, prompt(question, options), schema(options.size), 16) }.getOrNull() ?: return null
-        val choice = if (requireChoiceObject) CHOICE_OBJECT.matchEntire(raw.trim()) else CHOICE.find(raw)
-        val n = choice?.groupValues?.get(1)?.toIntOrNull() ?: return null
+        val n = CHOICE.find(raw)?.groupValues?.get(1)?.toIntOrNull() ?: return null
         return options.getOrNull(n - 1)
     }
 

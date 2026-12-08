@@ -38,6 +38,10 @@ sealed class AiState {
  * [importFromKit]) or by the user (Android file picker); never bundled in the
  * APK, never committed to git, never downloaded by the app (BASTION never
  * connects to the internet).
+ *
+ * Release builds have no chat model (owner 2026-12-07, [AiAnswerPolicy.chatModelAllowed]): nothing is imported,
+ * loaded or returned, and the only thing left to do with a model file imported before that decision is the user's
+ * own "Delete unused chat model" in Settings ([leftoverModels], [remove]). Nothing is deleted automatically.
  */
 class LocalAi private constructor(private val app: Context) {
 
@@ -111,11 +115,18 @@ class LocalAi private constructor(private val app: Context) {
      * phone's memory (a bigger model reads sources better), else the smallest.
      */
     fun currentModelFile(): File? {
+        if (!AiAnswerPolicy.chatModelAllowed) return null
         val all = models()
         if (all.isEmpty()) return null
         chosenName()?.let { n -> return all.first { it.name == n } }
         return pick(all, File::length, phoneMemory())
     }
+
+    /**
+     * Model files imported before release builds dropped the chat model (owner 2026-12-07). They are never used; the
+     * user may delete them with a tap in Settings. Always empty in debug builds, where the models are in use.
+     */
+    fun leftoverModels(): List<File> = if (AiAnswerPolicy.chatModelAllowed) emptyList() else models()
 
     /** Re-derives state from disk (call at startup). Does not load weights. */
     fun refresh() {
@@ -127,6 +138,7 @@ class LocalAi private constructor(private val app: Context) {
 
     /** Copies a picked .litertlm file into app storage. */
     suspend fun importModel(uri: Uri): String = withContext(Dispatchers.IO) {
+        if (!AiAnswerPolicy.chatModelAllowed) return@withContext AiAnswerPolicy.NO_CHAT_MODEL
         lock.withLock {
             val resolver = app.contentResolver
             var name: String? = null
@@ -163,6 +175,7 @@ class LocalAi private constructor(private val app: Context) {
      */
     @Synchronized
     fun checkKit() {
+        if (!AiAnswerPolicy.chatModelAllowed) return
         if (kitJob?.isActive != true) kitJob = background.launch { importFromKit() }
     }
 
@@ -174,6 +187,7 @@ class LocalAi private constructor(private val app: Context) {
      * the phone does not hold the model twice.
      */
     suspend fun importFromKit() = withContext(Dispatchers.IO) {
+        if (!AiAnswerPolicy.chatModelAllowed) return@withContext
         lock.withLock {
             val offered = kitFolders().flatMap { d -> d.listFiles { f -> f.isFile && f.name.endsWith(MODEL_EXT) }.orEmpty().asList() }
             val duplicates = offered.filter { f -> models().firstOrNull { it.name == f.name }?.let { sameBytes(it, f) } == true }
@@ -259,6 +273,7 @@ class LocalAi private constructor(private val app: Context) {
 
     /** Returns a loaded model, loading it first if needed. Null + Failed state on error. */
     suspend fun obtain(): LocalModel? = lock.withLock {
+        if (!AiAnswerPolicy.chatModelAllowed) return@withLock null
         model?.let { return@withLock it }
         val file = currentModelFile() ?: run {
             _state.value = AiState.NoModel

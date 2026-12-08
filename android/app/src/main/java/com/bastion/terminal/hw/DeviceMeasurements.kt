@@ -4,6 +4,7 @@ import android.content.Context
 import android.content.Intent
 import android.content.IntentFilter
 import android.os.BatteryManager
+import com.bastion.terminal.ai.AiAnswerPolicy
 import com.bastion.terminal.ai.AiState
 import com.bastion.terminal.ai.AskSession
 import com.bastion.terminal.ai.LiteRtLmModel
@@ -13,7 +14,6 @@ import com.bastion.terminal.kiwix.ZimState
 import com.bastion.terminal.map.MapPack
 import com.bastion.terminal.map.MapPacks
 import com.bastion.terminal.map.RoadGraph
-import com.bastion.terminal.mesh.MeshAutoResponder
 import java.util.Locale
 import java.util.concurrent.atomic.AtomicLong
 import kotlin.math.roundToInt
@@ -173,13 +173,12 @@ internal object DeviceMeasurements {
         }
 
     private suspend fun measureModel(app: Context): DeviceMeasurementResult.Model {
+        // Release builds have no chat model (owner 2026-12-07); the radio never uses one, so it cannot be busy with it.
+        if (!AiAnswerPolicy.chatModelAllowed) return DeviceMeasurementResult.Model(unavailable = "this build has no chat model")
         val ai = LocalAi.get(app)
         if (ai.currentModelFile() == null) return DeviceMeasurementResult.Model(unavailable = "no model imported")
         if (AskSession.get(app).generating || ai.state.value is AiState.Loading || ai.state.value is AiState.Importing) {
             return DeviceMeasurementResult.Model(unavailable = "the model is busy")
-        }
-        if (MeshAutoResponder.isEnabled(app)) {
-            return DeviceMeasurementResult.Model(unavailable = "radio auto-answer is enabled")
         }
         val start = System.nanoTime()
         val alreadyLoaded = ai.state.value is AiState.Loaded

@@ -6,6 +6,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
+import com.bastion.terminal.mesh.MeshAutoResponder
 import com.bastion.terminal.mesh.RadioCardFallback
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
@@ -131,9 +132,13 @@ class AskSession private constructor(context: Context) {
         val sources = passages
         val question = askedFor
         job = scope.launch {
-            // Release with no verified cards: nothing for the model to do (it may not write answers).
-            if (!AiAnswerPolicy.generationAllowed && CardStore.get(app).isEmpty()) {
-                answer = AiAnswerPolicy.NOT_VERIFIED
+            // Release builds have no chat model (AiAnswerPolicy.chatModelAllowed): code matching only, never a model.
+            if (!AiAnswerPolicy.chatModelAllowed) {
+                when (val match = codeRoute(question, CardStore.get(app))) {
+                    is CardRoute.Found -> showCard(match.card)
+                    is CardRoute.Menu -> cardChoices = match.cards
+                    CardRoute.NoMatch -> answer = AiAnswerPolicy.NOT_VERIFIED
+                }
                 generating = false
                 return@launch
             }
@@ -214,6 +219,17 @@ class AskSession private constructor(context: Context) {
     }
 
     companion object {
+        /**
+         * The card match with no model: the radio's code-only matcher (exact title or asked wording, then the code
+         * shortlist and subject check, then a short menu), measured by `RadioCardCodeEvalTest` at 0 wrong cards.
+         */
+        internal fun codeRoute(question: String, cards: List<Card>): CardRoute =
+            when (val match = MeshAutoResponder.matchCard(question, cards)) {
+                is MeshAutoResponder.CardMatch.Found -> CardRoute.Found(match.card)
+                is MeshAutoResponder.CardMatch.Menu -> CardRoute.Menu(match.cards)
+                MeshAutoResponder.CardMatch.NotCovered -> CardRoute.NoMatch
+            }
+
         internal suspend fun routeCard(
             model: LocalModel, question: String, cards: List<Card>, restated: String? = null,
         ): CardRoute {
@@ -223,7 +239,7 @@ class AskSession private constructor(context: Context) {
                 return CardRoute.Found(picked)
             }
 
-            val choices = RadioCardFallback.shortlist(question, cards).menuCards
+            val choices = RadioCardFallback.menu(question, cards)
             return if (choices.isEmpty()) CardRoute.NoMatch else CardRoute.Menu(choices)
         }
 

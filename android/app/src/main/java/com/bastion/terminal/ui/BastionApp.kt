@@ -101,7 +101,8 @@ fun BastionApp() {
     }
     // The AI model that suits this phone's memory, from BASTION's models folder (no file picker). Beside the
     // documents, not after them: indexing a kit's documents takes minutes.
-    LaunchedEffect(Unit) { com.bastion.terminal.ai.LocalAi.get(ctx).checkKit() }
+    // Release builds have no chat model (AiAnswerPolicy.chatModelAllowed): nothing is imported.
+    if (com.bastion.terminal.ai.AiAnswerPolicy.chatModelAllowed) LaunchedEffect(Unit) { com.bastion.terminal.ai.LocalAi.get(ctx).checkKit() }
     // Always-on service (if enabled): keeps the mesh inbox and auto-answer alive in the background.
     LaunchedEffect(Unit) { com.bastion.terminal.BastionService.sync(ctx) }
     // Make sure the mesh inbox reader is actually connected (Android can leave it unbound).

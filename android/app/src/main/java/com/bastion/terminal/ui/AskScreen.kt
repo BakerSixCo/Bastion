@@ -319,6 +319,12 @@ private fun AnswerControls(aiState: AiState, generating: Boolean, onAnswer: () -
         )
         return
     }
+    // Release builds have no chat model (AiAnswerPolicy.chatModelAllowed): verified cards are matched by code alone,
+    // so there is no model state to show.
+    if (!com.bastion.terminal.ai.AiAnswerPolicy.chatModelAllowed) {
+        Button(enabled = !generating, onClick = onAnswer) { Text("Check verified answers") }
+        return
+    }
     when (aiState) {
         is AiState.NoModel, is AiState.Importing -> Text(
             "No local model installed — answers unavailable. The sources below are the evidence.",
@@ -356,7 +362,7 @@ private fun AnswerCard(
 ) {
     Card {
         Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-            Text("Local AI answer", style = MaterialTheme.typography.titleSmall, color = MaterialTheme.colorScheme.primary)
+            Text(if (com.bastion.terminal.ai.AiAnswerPolicy.chatModelAllowed) "Local AI answer" else "Verified answers", style = MaterialTheme.typography.titleSmall, color = MaterialTheme.colorScheme.primary)
             if (generating) Text(
                 (stage.ifEmpty { "Starting…" }) + " Answers are checked before they are shown.",
                 style = MaterialTheme.typography.bodySmall,

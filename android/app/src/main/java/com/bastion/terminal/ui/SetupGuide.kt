@@ -31,6 +31,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.LifecycleResumeEffect
+import com.bastion.terminal.ai.AiAnswerPolicy
 import com.bastion.terminal.ai.AiState
 import com.bastion.terminal.ai.LocalAi
 import com.bastion.terminal.data.LibraryStore
@@ -54,10 +55,14 @@ data class SetupStatus(
     val deviceSecure: Boolean = false,
     val linkInstalled: Boolean = false,
 ) {
-    /** The steps BASTION needs to be useful: AI model, something to answer from, mesh. */
+    /**
+     * The steps BASTION needs to be useful: something to answer from, mesh, and in debug builds the AI model (release
+     * builds have none, owner 2026-12-07, [AiAnswerPolicy.chatModelAllowed]).
+     */
     val coreDone: Int
-        get() = listOf(modelReady, zimCount > 0 || docCount > 0, meshtasticInstalled, inboxOn).count { it }
-    val coreTotal: Int get() = 4
+        get() = (listOf(zimCount > 0 || docCount > 0, meshtasticInstalled, inboxOn) +
+            listOfNotNull(modelReady.takeIf { AiAnswerPolicy.chatModelAllowed })).count { it }
+    val coreTotal: Int get() = if (AiAnswerPolicy.chatModelAllowed) 4 else 3
 }
 
 private const val PKG_ATAK = "com.atakmap.app.civ"
@@ -162,7 +167,11 @@ fun SetupGuide(status: SetupStatus, onClose: () -> Unit) {
         note?.let { Text(it, color = MaterialTheme.colorScheme.error, style = MaterialTheme.typography.bodySmall) }
 
         Text("Essentials", style = MaterialTheme.typography.titleMedium)
-        Step(
+        if (!AiAnswerPolicy.chatModelAllowed) Step(
+            n = 1, title = "Chat model", done = false, optional = true,
+            state = AiAnswerPolicy.NO_CHAT_MODEL,
+            steps = emptyList(),
+        ) else Step(
             n = 1, title = "AI model", done = status.modelReady,
             state = if (status.modelReady) "A model is installed." else "No model yet — Ask can only show matching passages.",
             steps = listOf(
