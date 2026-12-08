@@ -29,6 +29,19 @@ match it, unless it is in one of the card's asks (task asks-1):
              evidence for a card the text path rejects unless that rule holds; asks written for another card text or
              prompt are ignored. When measure.py masks a heading, an ask equal to the masked heading is hidden too.
 
+Term rule options (task matcher-2), both off in the matcher-1 setting; each is a standard IR method, measured as a
+named variant (TERM_VARIANTS, --terms), never tuned to a miss list:
+
+  stopList   "snowball": FUNCTION_WORDS plus the Snowball project's published English stop list (BSD;
+             stopwords-en-snowball.txt, an unchanged copy of Apache Lucene's snowball/english_stop.txt, read as Lucene's
+             getSnowballWordSet does). "snowball+common" also adds the words the same file lists, commented out, as
+             "among the commonest in English". Stop words are removed before stemming (Lucene's order).
+  cutoff     minimum-should-match by collection frequency (Lucene/Elasticsearch common-terms practice): a term held by
+  slack      at least `cutoff` of the cards (its spelling forms' highest document frequency / cards) is common; every
+             other term must still be on the card, and at most `slack` common terms may be missing; a question of
+             common terms only needs every term (the common-terms query's conjunction). None: every term.
+  coord      with slack, fewer missing terms rank first (Lucene's classic coord factor); a no-op when nothing may miss.
+
 A section is (register id, sha256, heading path). The matcher reads the heading path the scorer gives it
 (indexPath when measure.py masks a heading question), so masking hides the heading from the check too.
 
@@ -62,7 +75,7 @@ CARD_DATE = "2026-12-07"          # the pilot's card build date (source-cards-1 
 LIMIT = 5
 PARAMETERS = {"limit": LIMIT, "cardDate": CARD_DATE, "stem": True, "edits": True, "editMin": 5, "pageTitle": True,
               "text": True, "inherited": False, "minTitle": 1, "rank": "title", "asks": None, "askRule": "title",
-              "askCover": 0.5}
+              "askCover": 0.5, "stopList": None, "cutoff": None, "slack": 0, "coord": True}
 
 # Function words: articles, pronouns, auxiliaries, prepositions, conjunctions, question words and contraction pieces.
 # Everything else in a question is a content term and must be on the card.
@@ -75,6 +88,34 @@ don doesn didn isn aren wasn weren won wouldn shouldn couldn haven hasn hadn can
 """.split())
 TOKEN = re.compile(r"[^\W_]+")
 DOUBLED = re.compile(r"([b-df-hj-km-np-rtv-y])\1\Z")      # a doubled consonant, not l, s or z (Porter's rule)
+STOP_FILE = HERE / "stopwords-en-snowball.txt"
+STOP_NOTE = "Just for the record"        # the line before the file's commented list of the commonest English words
+
+
+def snowball_words(path=STOP_FILE, common=False):
+    """The Snowball stop list as Lucene's getSnowballWordSet reads it (each line's text before '|', split on white
+    space); common=True adds the words the file lists, commented out, after its STOP_NOTE line. Each word is folded
+    and split like a question (tokens), so "don't" stops "don", as FUNCTION_WORDS does."""
+    words, note = [], False
+    for line in Path(path).read_text(encoding="utf-8").splitlines():
+        words += line.split("|", 1)[0].split()
+        if STOP_NOTE in line:
+            note = True
+        elif note and common:
+            commented = re.fullmatch(r"\s*\|\s*([^\s|]+)\s*", line)
+            if commented:
+                words.append(commented.group(1))
+    return frozenset(piece for word in words for piece in tokens(word) if len(piece) >= 2)
+
+
+@functools.lru_cache(maxsize=None)
+def stop_words(name=None):
+    """The words never taken as content terms: FUNCTION_WORDS, plus a published list when `name` names one."""
+    if name is None:
+        return FUNCTION_WORDS
+    if name not in ("snowball", "snowball+common"):
+        raise ValueError(f"unknown stop list {name!r}")
+    return FUNCTION_WORDS | snowball_words(common=name == "snowball+common")
 
 
 def stem(word):
@@ -109,11 +150,11 @@ def tokens(text):
     return TOKEN.findall(folded)
 
 
-def terms_of(text, use_stem=True):
+def terms_of(text, use_stem=True, stop=FUNCTION_WORDS):
     """Distinct content terms of a text, in order."""
     out = []
     for word in tokens(text):
-        if len(word) < 2 or word in FUNCTION_WORDS:
+        if len(word) < 2 or word in stop:
             continue
         term = stem(word) if use_stem else word
         if term not in out:
@@ -234,9 +275,10 @@ class CardMatcher:
 
     def __init__(self, cards, sections, limit=LIMIT, stem=True, edits=True, editMin=5, pageTitle=True, text=True,
                  inherited=False, minTitle=1, rank="title", register=questions.REGISTER, asks=None, askRule="title",
-                 askCover=0.5, **_):
+                 askCover=0.5, stopList=None, cutoff=None, slack=0, coord=True, **_):
         self.limit, self.use_stem, self.edits, self.edit_min, self.rank = limit, stem, edits, editMin, rank
         self.min_title, self.ask_rule, self.ask_cover = minTitle, askRule, askCover
+        self.stop, self.cutoff, self.slack, self.coord = stop_words(stopList), cutoff, slack, coord
         asks = asks or {}
         by_id = {(s["id"], s["sha256"], tuple(s["path"])): s for s in sections}
         self.cards = []
@@ -248,14 +290,15 @@ class CardMatcher:
             seen.add(sid)
             heading = list(section.get("indexPath", section["path"]))
             heading_words = set(words_of(" ".join(heading), stem))
-            last = set(terms_of(heading[-1], stem)) if heading else set()
+            last = set(terms_of(heading[-1], stem, self.stop)) if heading else set()
             page = set(words_of(section.get("title", ""), stem)) if pageTitle else set()
             body = words_of(card_text(card, inherited), stem) if text else []
             counts = {}
             for word in body:
                 counts[word] = counts.get(word, 0) + 1
             hidden = {bare(p) for p in section["path"]} - {bare(p) for p in heading}
-            wordings = [set(terms_of(ask, stem)) for ask in asks.get(card["id"], ()) if bare(ask) not in hidden]
+            wordings = [set(terms_of(ask, stem, self.stop)) for ask in asks.get(card["id"], ())
+                        if bare(ask) not in hidden]
             self.cards.append({"sid": sid, "heading": heading_words, "last": last, "page": page, "counts": counts,
                                "length": len(body), "all": heading_words | page | set(counts),
                                "asks": [w for w in wordings if w]})
@@ -283,32 +326,56 @@ class CardMatcher:
             score += idf * tf * 2.2 / (tf + norm) if tf else 0.0
         return score
 
-    @staticmethod
-    def ask_match(card, forms):
-        """The best share of an ask's terms the question covers, among the card's asks holding every question term
-        (0 when none does)."""
-        best = 0.0
+    def common(self, matched):
+        """A term (its matched card words) is common when at least `cutoff` of the cards hold it."""
+        if self.cutoff is None or not self.cards:
+            return False
+        return max(self.document_frequency.get(word, 0) for word in matched) / len(self.cards) >= self.cutoff
+
+    def missing(self, forms, common, words):
+        """How many question terms `words` lacks, or None when that is not allowed: every rare term must be there and
+        at most `slack` common ones may miss (none without a cutoff). A question of common terms only needs them all
+        (Elasticsearch's common-terms query turns that case into a conjunction)."""
+        gaps = [i for i, matched in enumerate(forms) if not matched & words]
+        slack = self.slack if not all(common) else 0
+        if len(gaps) > slack or not all(common[i] for i in gaps):
+            return None
+        return len(gaps)
+
+    def ask_match(self, card, forms, common=None):
+        """(share, gap): the best share of an ask's terms the question covers, among the card's asks that cover the
+        question by the term rule, and the fewest question terms such an ask misses; (0, None) when none does."""
+        common = common if common is not None else [False] * len(forms)
+        best, gap = 0.0, None
         for ask in card["asks"]:
-            if all(matched & ask for matched in forms):
-                best = max(best, sum(1 for term in ask if any(term in matched for matched in forms)) / len(ask))
-        return best
+            missed = self.missing(forms, common, ask)
+            if missed is None:
+                continue
+            best = max(best, sum(1 for term in ask if any(term in matched for matched in forms)) / len(ask))
+            gap = missed if gap is None else min(gap, missed)
+        return best, gap
 
     def __call__(self, question):
-        terms = terms_of(question, self.use_stem)
+        terms = terms_of(question, self.use_stem, self.stop)
         if not terms:
             return []
         forms = [self.forms(term) for term in terms]
+        common = [self.common(matched) for matched in forms]
         listed = []
         for order, card in enumerate(self.cards):
             title = sum(1 for matched in forms if matched & card["heading"])
-            cover = self.ask_match(card, forms)
-            by_text = title >= self.min_title and all(matched & card["all"] for matched in forms)
+            cover, ask_gap = self.ask_match(card, forms, common)
+            text_gap = self.missing(forms, common, card["all"])
+            by_text = title >= self.min_title and text_gap is not None
             by_ask = cover > 0 and (title >= self.min_title if self.ask_rule == "title" else cover >= self.ask_cover)
             if not (by_text or by_ask):
                 continue
+            gap = min(g for g in (text_gap if by_text else None, ask_gap if by_ask else None) if g is not None)
             focus = len(card["last"] & set(terms)) / len(card["last"]) if card["last"] else 0.0
             weight = self.bm25(card, forms)
             key = (-title, -cover, -focus, -weight, order) if self.rank == "title" else (-weight, order)
+            if self.coord:
+                key = (gap,) + key
             listed.append((key, card["sid"]))
         listed.sort()
         return [sid for _, sid in listed[:self.limit]]
@@ -393,24 +460,49 @@ ASK_VARIANTS = [("asks, title hit needed", {"askRule": "title"}),
                 ("asks, covers the whole ask", {"askRule": "cover", "askCover": 1.0})]
 
 
-def comparison(items, paraphrases, run, universe, topics, card_ids, asks_file):
+MATCHER_1 = {"asks": None, "stopList": None, "cutoff": None, "slack": 0}   # the matcher-1 term rule, for comparison
+TERM_VARIANTS = [("matcher-1: every term", {}),
+                 ("stop list: Snowball", {"stopList": "snowball"}),
+                 ("stop list: Snowball + its commonest words", {"stopList": "snowball+common"})]
+TERM_VARIANTS += [(f"min-should-match: common = on {cutoff:.0%} of cards, {slack} may miss",
+                   {"cutoff": cutoff, "slack": slack}) for cutoff in (0.01, 0.02, 0.05, 0.10, 0.20) for slack in (1, 2)]
+# Step 3: the best of each (Snowball, the only stop list with no false match; 5%, the lowest cutoff with none), then
+# with the kept asks (asks-1), and without coord.
+TERM_VARIANTS += [(f"Snowball + min-should-match 5%, {slack} may miss",
+                   {"stopList": "snowball", "cutoff": 0.05, "slack": slack}) for slack in (1, 2)]
+TERM_VARIANTS += [("Snowball + asks (title hit)", {"stopList": "snowball", "asks": True, "askRule": "title"}),
+                  ("Snowball + 5%, 2 may miss + asks (title hit)",
+                   {"stopList": "snowball", "cutoff": 0.05, "slack": 2, "asks": True, "askRule": "title"}),
+                  ("Snowball + 5%, 2 may miss + asks (covers half)",
+                   {"stopList": "snowball", "cutoff": 0.05, "slack": 2, "asks": True, "askRule": "cover",
+                    "askCover": 0.5}),
+                  ("Snowball + 5%, 2 may miss, no coord", {"stopList": "snowball", "cutoff": 0.05, "slack": 2,
+                                                          "coord": False})]
+
+
+def comparison(items, paraphrases, run, universe, topics, card_ids, asks_file, variants=None, carded=False):
     """The asks-1 table, in its order: publisher wording, masked heading, paraphrases, negatives; baseline (no asks)
-    first. Recall columns give units and the 95% lower bound; wrong above right and false match the upper bound."""
+    first. Recall columns give units and the 95% lower bound; wrong above right and false match the upper bound.
+    variants: (name, change) rows instead (matcher-2); carded adds paraphrase recall among carded units."""
     import measure
     rows = ["| matcher | publisher recall@5 | publisher wrong above right | masked recall@5 | paraphrase recall@5 "
-            "(items) | paraphrase wrong above right | false match |", "|---|---|---|---|---|---|---|"]
-    variants = [("baseline: no asks", {"asks": None})]
-    if asks_file:
-        variants += [(name, dict(change, asks=asks_file)) for name, change in ASK_VARIANTS]
+            "(items) | " + ("paraphrase recall@5, carded units (items) | " if carded else "")
+            + "paraphrase wrong above right | false match |", "|---|---|---|---|---|---|---|" + ("---|" if carded else "")]
+    if variants is None:
+        variants = [("baseline: no asks", {"asks": None})]
+        if asks_file:
+            variants += [(name, dict(change, asks=asks_file)) for name, change in ASK_VARIANTS]
     for name, change in variants:
         made = functools.partial(run, **change)
         main = measure.evaluate(items, made, universe, topics, listable=card_ids)
-        para = measure.evaluate(paraphrases, made, universe, topics, listable=card_ids)["positives"]["pooled"]
-        pub = main["positives"]["pooled"]
+        para_all = measure.evaluate(paraphrases, made, universe, topics, listable=card_ids)["positives"]
+        para, pub = para_all["pooled"], main["positives"]["pooled"]
+        inside = para_all["carded"]["recallK"]
         rows.append(f"| {name} | {bounded(pub['recallK'])} | {bounded(pub['wrongAboveRight'])} | "
                     f"{bounded(main['masked']['pooled']['recallK'])} | {bounded(para['recallK'])} "
                     f"({para['recallK']['itemCount']}/{para['recallK']['items']}) | "
-                    f"{bounded(para['wrongAboveRight'])} | {bounded(main['negatives']['pooled']['falseMatch'])} |")
+                    + (f"{bounded(inside)} ({inside['itemCount']}/{inside['items']}) | " if carded else "")
+                    + f"{bounded(para['wrongAboveRight'])} | {bounded(main['negatives']['pooled']['falseMatch'])} |")
     return "\n".join(rows)
 
 
@@ -424,6 +516,8 @@ def main(argv=None):
     parser.add_argument("--paraphrases", type=Path, help="paraphrases of the set's positives (paraphrase.py): print "
                                                          "the asks-1 comparison, baseline against asks")
     parser.add_argument("--asks", default="asks.jsonl", help="the asks file beside this file, for the comparison")
+    parser.add_argument("--terms", action="store_true", help="with --paraphrases: the matcher-2 table of term-rule "
+                                                             "variants (TERM_VARIANTS) instead of the asks-1 table")
     args = parser.parse_args(argv)
     sys.stdout.reconfigure(errors="backslashreplace")
     try:
@@ -453,6 +547,12 @@ def main(argv=None):
             print(f"matcher: {error}", file=sys.stderr)
             return 2
         present = (HERE / args.asks).is_file()
+        if args.terms:
+            variants = [(name, dict(MATCHER_1, **dict(change, asks=args.asks if change.get("asks") else None)))
+                        for name, change in TERM_VARIANTS if present or not change.get("asks")]
+            print(f"\nmatcher-2 comparison ({len(paraphrases)} paraphrases; {len(variants)} variants):")
+            print(comparison(items, paraphrases, run, universe, topics, card_ids, None, variants, carded=True))
+            return 0
         print(f"\nasks-1 comparison ({len(paraphrases)} paraphrases; asks file {args.asks}"
               f"{'' if present else ' not written yet: baseline only'}):")
         print(comparison(items, paraphrases, run, universe, topics, card_ids, args.asks if present else None))

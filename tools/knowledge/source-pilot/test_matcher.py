@@ -154,6 +154,86 @@ class Cards(unittest.TestCase):
         path.write_text("".join(json.dumps(r) + "\n" for r in records), encoding="utf-8")
         self.assertEqual(mt.asks_for(cards, path), {cards[0]["id"]: ["How do I treat a burn?"]})
 
+    # matcher-2: term rule options
+    def test_the_vendored_stop_list_is_lucenes_snowball_file_read_as_lucene_reads_it(self):
+        self.assertEqual(mt.questions.text_sha256(mt.STOP_FILE),
+                         "c8d811c265112dc3e6c2f12bbc59af49f34c874be16436ca9ac7c56dd62a24f8")
+        words = mt.snowball_words()
+        self.assertTrue({"up", "out", "during", "both", "against", "don", "isn"} <= words)
+        self.assertFalse({"us", "will", "may", "must", "get", "go"} & words)     # commented out in the file
+        self.assertIn("can", words)                                         # from "can't", split like a question
+        common = mt.snowball_words(common=True)
+        self.assertEqual(common - words, {"also", "another", "back", "even", "ever", "every", "first", "five", "four",
+                                          "get", "go", "goes", "high", "however", "just", "least", "less", "like",
+                                          "long", "made", "make", "many", "never", "new", "now", "old", "one", "put",
+                                          "said", "say", "says", "second", "see", "seen", "since", "still", "take",
+                                          "three", "two", "way", "well", "whether"})       # its 42 commented words
+        self.assertEqual(mt.stop_words(None), mt.FUNCTION_WORDS)
+        self.assertEqual(mt.stop_words("snowball"), mt.FUNCTION_WORDS | words)
+        with self.assertRaises(ValueError):
+            mt.stop_words("smart")
+
+    def test_a_stop_list_removes_its_words_before_the_all_terms_check(self):
+        cards = [card(["Heat stroke", "First aid"], "Move the person to a cool place. Call 911.")]
+        sid = self.sid("Heat stroke", "First aid")
+        self.assertEqual(self.matcher(cards)("first aid for heat stroke while out"), [])   # "while", "out": content
+        snowball = self.matcher(cards, stopList="snowball")
+        self.assertEqual(snowball("first aid for heat stroke while out"), [sid])
+        self.assertEqual(snowball("first aid for heat stroke in a dog"), [])               # "dog" is on no card
+        self.assertEqual(snowball("get first aid for heat stroke"), [])                    # "get" is not on its list
+        self.assertEqual(self.matcher(cards, stopList="snowball+common")("get first aid for heat stroke"), [sid])
+        self.assertEqual(mt.terms_of("get up and go out", stop=mt.stop_words("snowball")), ["get", "go"])
+        self.assertEqual(mt.terms_of("first aid", stop=mt.stop_words("snowball+common")), ["aid"])   # its hazard
+
+    def common_cards(self):
+        # On 4 cards: "person" 3, "shade" and "wound" 2, every other text word 1; the page title is on all 4.
+        return [card(["Heat stroke"], "Move the person to shade. Cool the skin."),
+                card(["Hypothermia"], "Warm the person slowly. Remove wet clothes."),
+                card(["Bleeding"], "Press on the wound. Keep the person still in the shade."),
+                card(["Dog bites"], "Wash a dog bite with soap. Cover the wound.")]
+
+    def test_min_should_match_lets_only_common_terms_miss(self):
+        cards = self.common_cards()
+        heat, cold = self.sid("Heat stroke"), self.sid("Hypothermia")
+        self.assertEqual(self.matcher(cards)("heat stroke person"), [heat])
+        self.assertEqual(self.matcher(cards)("hypothermia in shade"), [])                 # matcher-1: every term
+        m = self.matcher(cards, cutoff=0.5, slack=1)                                      # common: on 2 of 4 cards
+        self.assertEqual(m("heat stroke person"), [heat])
+        self.assertEqual(m("hypothermia in shade"), [cold])                               # "shade" common, missing
+        self.assertEqual(m("bleeding in a dog"), [])                  # "dog": rare (1 of 4), not on the card
+        self.assertEqual(m("heat stroke in a tent"), [])              # "tent": on no card, so rare
+        self.assertEqual(m("hypothermia in shade with a wound"), [])  # two common terms miss, one may
+        self.assertEqual(self.matcher(cards, cutoff=0.5, slack=2)("hypothermia in shade with a wound"), [cold])
+        self.assertEqual(self.matcher(cards, cutoff=0.75, slack=1)("hypothermia in shade"), [])   # "shade" rare
+
+    def test_min_should_match_keeps_the_title_hit_and_needs_a_rare_term_to_relax(self):
+        cards = self.common_cards()
+        m = self.matcher(cards, cutoff=0.25, slack=2)                 # every word on a card is common here
+        self.assertEqual(m("hypothermia person"), [self.sid("Hypothermia")])
+        self.assertEqual(m("hypothermia wound"), [])                  # all common: every term needed (conjunction)
+        self.assertEqual(m("hypothermia wound tent"), [])             # "tent" (on no card) is rare and missing
+        self.assertEqual(self.matcher(cards, cutoff=0.5, slack=2)("wash soap wound"), [])     # no title hit
+        self.assertEqual(self.matcher(cards, cutoff=0.5, slack=2)("dog bites soap wound"), [self.sid("Dog bites")])
+
+    def test_coord_ranks_fewer_missing_terms_first(self):
+        cards = [card(["Cold", "Hypothermia"], "Shivering."),
+                 card(["Cold"], "Shivering, frostbite and hypothermia in the cold.")]
+        cards += [card([name], "frostbite") for name in ("Burns", "Bites", "Stings", "Rash")]   # 5 of 6: common
+        question = "hypothermia cold shivering frostbite"            # the first card lacks "frostbite" only
+        self.assertEqual(self.matcher(cards)(question), [self.sid("Cold")])
+        coord = self.matcher(cards, cutoff=0.5, slack=1)
+        self.assertEqual(coord(question), [self.sid("Cold"), self.sid("Cold", "Hypothermia")])
+        flat = self.matcher(cards, cutoff=0.5, slack=1, coord=False)                      # two title hits first
+        self.assertEqual(flat(question), [self.sid("Cold", "Hypothermia"), self.sid("Cold")])
+
+    def test_an_ask_follows_the_same_term_rule(self):
+        cards = self.common_cards()
+        asks = {cards[1]["id"]: ["What do I do for someone who is too cold?"]}
+        question = "someone too cold person"                         # "person": common, not in the ask
+        self.assertEqual(self.matcher(cards, asks=asks, askRule="cover")(question), [])
+        self.assertEqual(self.matcher(cards, asks=asks, askRule="cover", cutoff=0.5, slack=1)(question),
+                         [self.sid("Hypothermia")])
+
     def test_stem(self):
         for word, out in (("berries", "berry"), ("stings", "sting"), ("bleeding", "bleed"), ("stopped", "stop"),
                           ("swelling", "swell"), ("stored", "stor"), ("store", "stor"), ("glasses", "glass")):
