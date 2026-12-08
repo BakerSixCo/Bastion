@@ -44,6 +44,15 @@ official publication, unchanged, with its source, edition and page. The publishe
 title, source, audience, edition date and "current as of". The user opens the one that fits. If nothing fits, the
 phone says "No matching source found" and shows the library search results.
 
+**Plain search under the matches (owner 12-07: "just cut them up and use exactly what is there").** Below the
+strict matches, the phone lists "Sections that may help": plain word search (BM25 over each card's heading path and
+text, no model) over the same cut sections, at most 5, shown unchanged and labelled as search results, not answers.
+No AI finds or writes anything on this path. Why: questions in everyday words rarely use the publisher's words, and no
+change to the strict rule kept it safe (`asks-1`, `matcher-2` reports). Measured on the PC, tuning set, sections that
+have a card: the right section is in the search top 5 for 131 of 158 everyday-worded questions (top 1: 86); the strict
+list finds 4. Publisher wording: strict 79/79. The strict list keeps its measured bars; the search list is measured as
+search (recall@5), like the library search.
+
 An opened card shows a banner: "From <publisher>, <document>, <edition>, page <n>. The publisher's text, unchanged."
 "Open the page" shows the original PDF page with the section highlighted (`page-view-1`). If the edition is past its
 recheck date, a banner says so.
