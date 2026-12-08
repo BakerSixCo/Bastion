@@ -1,0 +1,23 @@
+You are one of three independent reviewers (information retrieval, safety-critical information systems, and on-device ML for mobile). Answer on your own; you will not see the others' answers first. Say plainly if an idea is wrong. Follow established practice and name it.
+
+CONTEXT
+BASTION is a free, open-source offline Android app for lay people with no phone signal (backcountry, disasters). It never connects to the internet. Owner rules: never show a wrong answer; say "not covered" plainly; no paid or volunteer human reviewers. On-phone language models were wrong on 49-61% of the answers they showed, so release builds generate no answers and ship no chat model.
+
+Built-in content = 486 "source cards": whole sections of official web pages (CDC, MedlinePlus, NPS, NWS...), cut at the publisher's headings, shown word for word with source and date. In Ask, the user types a question and picks from a list of at most 5 cards; it is labelled as search, never as an answer. If no card qualifies, Ask says "No matching card" and shows plain word-search passages from the library below. This panel agreed earlier today: one list, strict hits first, then other cards above an abstention floor, each showing the question words it lacks ("Not mentioned: warfarin"); set the floor on tuning, freeze, then open a sealed holdout once. Bars proposed by this panel: lay recall@5 at least 80%; at most 5% of near-miss negatives list anything; no wrong card ranked above the right one.
+
+Strict hits = cards holding every content word of the question (word match, light stemming). Publisher-worded questions: 79/79 found. Lay paraphrases (written by Gemini from the question alone): almost never strict.
+
+MEASURED ON TUNING (79 lay question groups = 162 paraphrases; 142 near-miss negative groups: a covered subject plus an uncovered qualifier, e.g. "I have asthma. Can I still be given CPR?", "My father is on warfarin. Does that change first aid for anaphylaxis?", uncovered topics, edibility of a found plant). A group counts only if all its items pass.
+- Plain word search (BM25 + heading words), no floor: lay 58/79; negatives listing anything 126/142; 14 groups with a wrong card above the right one; top entries include the snake-bite card for "warfarin + anaphylaxis" and frostbite signs for "signs of a urinary tract infection". Floors on the share of question words present: 0/142 negatives leaves lay 3/79; 12/142 leaves 14/79.
+- Meaning-based ranking (EmbeddingGemma 300M cosine; strict hits first): no floor lay 74/79, negatives 142/142. Cosine floor 0.786: lay 56/79, negatives 24/142. 0.801: 47/79, 9/142. 0.815: 35/79, 0/142 (0.815 = the highest negative score, read off these same negatives). Wrong above right 0 at all three floors. bge-small (another lab) shows the same pattern, lower (0/142 leaves 26/79). Fusing with BM25 never helped.
+Caveat: Gemini wrote the paraphrases and EmbeddingGemma is also Google's.
+
+A recall miss is fail-safe (the user sees "No matching card" and library passages); a near miss shows a card that does not cover the qualifier, with "Not mentioned: ..." on it.
+
+QUESTIONS (verdict and why for each)
+1. Which design ships: (a) meaning-based list with a floor for 0 near misses; (b) strict list only, no model; (c) something else (name it)?
+2. The bars for this pick-from-list menu. Is "any card listed for a near-miss negative" the right failure, or should a same-subject card that flags the missing qualifier count differently from a different-subject card? What near-miss bar and what lay-recall bar?
+3. How should the floor be set and frozen (margin, calibration method), and does the Gemini/Gemma family overlap require independently written paraphrases before the holdout?
+4. What order of work do you recommend?
+
+Reply in at most 450 words, plain English, one short section per question.
