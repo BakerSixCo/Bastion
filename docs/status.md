@@ -53,6 +53,12 @@ Scripts: `tools/knowledge/embed-test/`. The holdout was not opened, nothing is f
   - All words: 2/87 and 27/27.
 - **bge-small (33M) beats the any-word filter on both counts at floors 0.61–0.70.** It passes both bars only at
   0.73, a floor read off the tuning set with no margin.
+- **Trinity 12-08 (3/3, `docs/kb-research/guide-dense-trinity-2026-12-08/`): not yet.** Keep filter A and keep the
+  holdout sealed. First come:
+  - the licence and provenance check;
+  - a tuned word search with lay entry terms;
+  - a larger sealed set of uncovered and short queries;
+  - a phone check that the phone's scores match the PC's.
 - **Not done:**
   - the frozen floor and the one-time holdout check;
   - any phone measurement (LiteRT loading, latency, memory, size);

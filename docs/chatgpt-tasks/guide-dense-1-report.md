@@ -98,7 +98,18 @@ Both were downloaded once from huggingface.co into the PC's model cache. Nothing
   - EmbeddingGemma may run through LiteRT-LM, which is already a dependency (not checked).
   - bge-small would need a new runtime (LiteRT or ONNX Runtime), which needs an owner decision.
 
-## Next (recommended)
+## Next
+
+**Superseded 12-08 by the trinity (3/3, `docs/kb-research/guide-dense-trinity-2026-12-08/consensus.md`).** Keep
+filter A and keep the holdout sealed. First come, in order:
+1. the licence and provenance check;
+2. a tuned word search with lay entry terms per page;
+3. a larger sealed uncovered set plus short, misspelled and spoken queries, with a bar for a covered subject plus an
+   uncovered qualifier;
+4. the phone spike, with a check that the phone's scores match the PC's.
+
+The original proposal follows.
+
 
 1. **Freeze the design before the holdout opens:** EmbeddingGemma, fill list, floor 0.42.
    - 0.42 sits 0.05 above the second-highest uncovered topic.
