@@ -91,3 +91,19 @@ Top models:
 
 Not now: guide page-text search, which conflicts with an earlier 3/3 and needs a PC test first; the barometer, PAD-US
 and multi-stop times; and everything under "base station later".
+
+## Decided and built (2026-12-08)
+
+The owner left the choice to Claude ("Decision a to make"). Claude's decision: build the five in the order above, one at a
+time, and skip the Morse SOS for now.
+- The position screen comes first: all three wanted it, and it needs no new permission.
+- The trail comes next. It needs a location foreground service while the screen is off.
+
+1. **Emergency position screen: built** (`ui/PositionScreen.kt`, `ui/PositionText.kt`, `PositionTextTest`).
+   - EMERGENCY → "My position" shows the MGRS grid and latitude/longitude in large print, with accuracy and age.
+   - "Send HELP by mesh" hands one fixed ASCII message to Meshtastic, and only on a tap. The message holds the grid,
+     latitude/longitude, accuracy and the fix's clock time, and calls an old fix "last known".
+   - The page shows "This may reach no one. It does not call rescue." and names 911, PLBs, satellite messengers and
+     the phone's satellite SOS.
+   - While the page is open, GPS asks for a fix every second and the screen stays on.
+   - Evidence is in `docs/status.md`.

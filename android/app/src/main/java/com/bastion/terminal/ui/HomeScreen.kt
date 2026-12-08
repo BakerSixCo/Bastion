@@ -269,8 +269,8 @@ private fun QuickAsk(onAsk: (String) -> Unit) {
     )
 }
 
-/** Location and clock state shared by the status line and the position card; re-checked every 5 s. */
-private class FieldState(
+/** Location and clock state shared by the status line, the position card and the EMERGENCY position page; re-checked every 5 s. */
+internal class FieldState(
     val permission: Boolean,
     val gpsOn: Boolean,
     val position: HomeText.Position,
@@ -279,10 +279,13 @@ private class FieldState(
     val locationBlocked: Boolean,
     val askPermission: () -> Unit,
     val openLocationSettings: () -> Unit,
+    /** The fix itself and how old it is (null without one), for the EMERGENCY position page ([PositionText]). */
+    val fix: com.bastion.terminal.nav.Nav.Fix? = null,
+    val ageMs: Long? = null,
 )
 
 @Composable
-private fun rememberFieldState(): FieldState {
+internal fun rememberFieldState(): FieldState {
     val ctx = LocalContext.current
     val loc = remember { LocationSource.get(ctx) }
     val fix by loc.fix.collectAsState()
@@ -309,6 +312,8 @@ private fun rememberFieldState(): FieldState {
                 ctx.startActivity(Intent(android.provider.Settings.ACTION_LOCATION_SOURCE_SETTINGS).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
             }
         },
+        fix = fix,
+        ageMs = age,
     )
 }
 
@@ -330,7 +335,7 @@ private fun batteryOf(c: Context): Pair<Int?, Boolean> {
  * Copies text to the clipboard. Android 13 and later show their own "Copied" confirmation, so BASTION says nothing
  * there (Android's guidance: no duplicate notice); before 13 it returns a short message for the snackbar.
  */
-private object HomeClipboard {
+internal object HomeClipboard {
     fun copy(c: Context, text: String?): String? {
         if (text == null) return null
         val ok = runCatching {

@@ -96,9 +96,15 @@ fun EmergencyScreen(approvedOnly: Boolean = false, onClose: () -> Unit, onGuideT
         value = true to GuideStore.load(ctx)
     }
     var showLog by rememberSaveable { mutableStateOf(false) }
+    var showPosition by rememberSaveable { mutableStateOf(false) }
 
     session.flow?.takeUnless { approvedOnly && it.test }?.let { f ->
         FlowPlayer(session, f, approvedOnly = approvedOnly, onExit = { session.close() })
+        return
+    }
+    if (showPosition) {
+        BackHandler { showPosition = false }
+        PositionScreen(onClose = { showPosition = false })
         return
     }
     if (showLog) {
@@ -115,6 +121,13 @@ fun EmergencyScreen(approvedOnly: Boolean = false, onClose: () -> Unit, onGuideT
             Text("EMERGENCY", style = MaterialTheme.typography.headlineMedium, color = EmergencyRed,
                 fontWeight = FontWeight.Bold, modifier = Modifier.weight(1f))
             TextButton(onClick = onClose, modifier = Modifier.heightIn(min = 56.dp)) { Text("Close", fontSize = 18.sp) }
+        }
+        // First, and before the guides load: where you are, to read out or send (borrow-features trinity 12-07).
+        Button(onClick = { showPosition = true }, modifier = Modifier.fillMaxWidth().heightIn(min = 80.dp)) {
+            Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                Text(PositionText.TITLE, fontSize = 24.sp, fontWeight = FontWeight.Bold)
+                Text(PositionText.SUBTITLE, fontSize = 14.sp, textAlign = androidx.compose.ui.text.style.TextAlign.Center)
+            }
         }
         val l = loaded
         if (l == null) { Text("Loading guides…"); return@Column }

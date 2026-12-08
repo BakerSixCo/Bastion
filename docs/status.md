@@ -41,6 +41,42 @@ Implemented (v0.1.0, `android/`):
 
 ## Test evidence
 
+### Emergency position page (2026-12-08, borrow-features trinity 3/3, Claude's call on the order)
+
+EMERGENCY → "My position" (`ui/PositionScreen.kt`, texts in `ui/PositionText.kt`): the MGRS grid and latitude/longitude
+in large print, with accuracy and age. "Send HELP by mesh" hands one fixed message to Meshtastic, where the user presses
+Send. The page shows "This may reach no one. It does not call rescue." and names 911, PLBs, satellite messengers and
+satellite SOS. While the page is open, GPS asks for a fix every second and the screen stays on.
+- **JVM tests (tested on the PC):**
+  - `PositionTextTest` (7):
+    - The exact message for a known fix.
+    - 500 random fixes read back to within 0.000005°.
+    - Every case is plain ASCII within 200 bytes, and the usual one is about 120 bytes or less.
+    - Old, missing and polar fixes are said plainly.
+    - Nothing claims delivery or rescue.
+    - One send, only in a button's onClick, and nothing stored.
+  - `HomeLayoutTest` (6) still passes, and lint is clean.
+- **Tested on emulator** (debug build, `Medium_Phone_API_37.0`, simulated GPS fix by `adb emu geo fix`):
+  - Without location permission, the page says "Location not allowed" with an "Allow GPS" button. The message reads
+    "HELP NEEDED. My phone has no GPS position yet. Sent from BASTION."
+  - With a fix, it shows `11T NJ 6436 2942`, `43.61500° N`, `116.20230° W` and "± 5 m · 10 s ago". The message was
+    "HELP NEEDED at 11T NJ 6436 2942 / 43.61500N 116.20230W, accuracy 5 m, fix 06:12 PST. Sent from BASTION."
+    TalkBack reads the grid one character at a time.
+  - After 4 minutes with no new fix, the page reads "Last known position" and "Last fix 4 min ago. Waiting for a new
+    one…", with the grid dimmed. The message starts "HELP NEEDED. Last known position" and keeps the 06:12 fix time.
+  - "Send HELP by mesh" opened Meshtastic's "Share to…" screen. Nothing was sent, and the simulator radios were not
+    running. Back in BASTION, the page said "Handed to Meshtastic. Press Send there. BASTION cannot tell whether
+    anyone receives it."
+  - Meshtastic's Back goes to the launcher, not to BASTION, because the share opens Meshtastic as a new task. The user
+    comes back through Recents or Home.
+- **Not tested:**
+  - A real GPS fix on a physical phone.
+  - The release APK.
+  - A message actually crossing the mesh.
+  - Large font sizes on this page.
+  - Whether a stationary phone keeps getting fresh fixes: Android's GPS listener at the slow rate waits for 10 m of
+    movement, which is why the page asks for 1 s updates while open.
+
 ### Guides screen (2026-12-07, owner "Proceed", build-sheet decision 20)
 
 - **JVM tests (tested on the PC):** `GuideFilterTest` matches the PC filter on all 536 golden cases
