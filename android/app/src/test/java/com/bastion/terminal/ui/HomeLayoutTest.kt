@@ -40,7 +40,17 @@ class HomeLayoutTest {
         assertTrue("Home order: emergency, status, apps, position, mesh, ask: $order", order.all { it >= 0 } && order == order.sorted())
         listOf("DeviceCard(", "SecurityCard(", "LocalAiCard(", "ZimCard(", "ScreenCard(", "SetupCard(", "ACTION_SETTINGS",
             "v0.1", "Open” only launches").forEach { assertFalse("Home must not contain $it", it in home) }
-        assertTrue("no approved guides is said plainly", "No approved emergency guides yet." in home)
+        // No step-by-step guide ships yet: Home says what EMERGENCY opens, and stays field-first (no tiles on Home).
+        assertTrue("Home says what the button opens", "g.isEmpty() -> Text(GuideText.HOME_LINE" in home)
+        assertFalse("the tiles live behind EMERGENCY, not on Home", "TileRow(" in home)
+        val emergency = read("ui/EmergencyScreen.kt")
+        assertTrue("the EMERGENCY screen shows the official emergency tiles",
+            "TileRow(pair) { onGuideTopic(it.name) }" in emergency && "onGuideTopic(\"\")" in emergency)
+        assertTrue("and says plainly when the pages cannot be read", "GuideText.NO_FLOWS} \${GuideText.LOAD_FAILED}" in emergency)
+        assertTrue("the app wires the tiles to Guides", "onGuideTopic = { name -> guideTopic = name; emergency = false" in read("ui/BastionApp.kt"))
+        // Guides replace Ask (owner 12-07): nothing on the phone answers questions, so no button promises one.
+        assertFalse("Home's box searches the library", "\"Ask a question\"" in home)
+        assertFalse("Mesh's button searches the library", "Text(\"Ask AI\")" in read("ui/MeshScreen.kt"))
         assertTrue("an old grid is headed as last known", "HomeText.positionTitle(p)" in home)
         assertTrue("mesh is not called quiet before the inbox is read", "HomeText.MESH_CHECKING" in home)
         assertEquals("the keyboard never covers Quick Ask (both layouts)", 2, Regex("""fillMaxSize\(\)\.imePadding\(\)\.verticalScroll""").findAll(home).count())

@@ -60,6 +60,7 @@ import androidx.compose.ui.unit.sp
 import com.bastion.terminal.guide.Flow
 import com.bastion.terminal.guide.FlowSession
 import com.bastion.terminal.guide.FlowStore
+import com.bastion.terminal.guide.GuideText
 import com.bastion.terminal.mesh.MeshInbox
 import com.bastion.terminal.nav.LocationSource
 import kotlinx.coroutines.Dispatchers
@@ -68,7 +69,7 @@ import kotlinx.coroutines.withContext
 
 /**
  * Home, field first (`nav-home-1`, owner 11-30; review `docs/home-review-2026-12-01.md`): the emergency guides, then
- * battery/GPS/radio, the apps, then where you are, what came in over the mesh, and a quick Ask box. Setup lives in
+ * battery/GPS/radio, the apps, then where you are, what came in over the mesh, and a library search box. Setup lives in
  * Settings behind the gear. Every state is honest ([HomeText]). Short messages ("Removed X.") go to [onMessage], which
  * the app shell shows as a Material snackbar.
  */
@@ -115,7 +116,11 @@ fun HomeScreen(
     }
 }
 
-/** The red EMERGENCY button, then one big button per approved guide (none ship yet: said plainly). */
+/**
+ * The red EMERGENCY button, then one big button per approved step-by-step guide. None ships yet; until one does, the
+ * button opens the official emergency pages (EmergencyScreen), and the line under it says so. Home stays field-first:
+ * the tiles live behind the button, not here (`docs/home-review-2026-12-01.md`).
+ */
 @Composable
 private fun EmergencySection(onEmergency: () -> Unit) {
     val ctx = LocalContext.current
@@ -127,7 +132,7 @@ private fun EmergencySection(onEmergency: () -> Unit) {
         when {
             // A line while loading, so what is below does not jump under a finger when the guides arrive.
             g == null -> Text("Loading guides…", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
-            g.isEmpty() -> Text("No approved emergency guides yet.", style = MaterialTheme.typography.bodyMedium)
+            g.isEmpty() -> Text(GuideText.HOME_LINE, style = MaterialTheme.typography.bodyMedium)
             else -> g.forEach { f ->
                 Button(
                     onClick = { FlowSession.get(ctx).open(f); onEmergency() },
@@ -254,11 +259,12 @@ private fun QuickAsk(onAsk: (String) -> Unit) {
     OutlinedTextField(
         value = q,
         onValueChange = { q = it },
-        label = { Text("Ask a question") },
+        // Library passage search, not an answer (owner 12-07: Guides replace Ask; nothing on the phone answers questions).
+        label = { Text(GuideText.SEARCH_LIBRARY) },
         singleLine = true,
         keyboardOptions = KeyboardOptions(imeAction = ImeAction.Search),
         keyboardActions = KeyboardActions(onSearch = { go() }),
-        trailingIcon = { IconButton(onClick = go, enabled = q.isNotBlank()) { Icon(Icons.Filled.Search, contentDescription = "Ask") } },
+        trailingIcon = { IconButton(onClick = go, enabled = q.isNotBlank()) { Icon(Icons.Filled.Search, contentDescription = "Search") } },
         modifier = Modifier.fillMaxWidth(),
     )
 }

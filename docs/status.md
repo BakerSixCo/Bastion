@@ -55,6 +55,18 @@ Implemented (v0.1.0, `android/`):
   - "malaria" lists nothing and says "No matching guide. Individual questions are not covered." It also offers "Show
     all topics" and "Search the library". Library search opens with the words carried over, and Back returns to Guides.
   - No BASTION crash was logged.
+- **Leftover labels fixed, the same day:**
+  - The red EMERGENCY button no longer leads to "No approved emergency guides yet." It opens the 7 emergency tiles
+    (official pages), an "All first-aid and survival topics" button and the casualty log. Home keeps one line under the
+    button ("Opens the official first-aid pages, word for word.") and stays field-first: tiles placed on Home pushed the
+    position card, mesh and search off the first screen (`HomeUiTest` failed), so they sit behind the button.
+  - Home's "Ask a question" box is now "Search the library", and Mesh's "Ask AI" button is now "Search library".
+    Nothing on the phone promises an answer.
+  - **Tested on emulator:** a tile opens its topic in Guides, Back goes to the Guides index and then Home, and "All
+    topics" opens the index. `HomeUiTest` (6) and `DisclaimerUiTest` (2) pass on the device; `HomeLayoutTest` checks
+    the wiring on the JVM.
+  - `FontScaleUiTest` fails once on this emulator: the TAK card's "Forget" button breaks at 200% font size. That card
+    shows only with a TAK package imported, and this change did not touch it. It is not fixed yet.
 - **Not tested:** the release APK, a physical phone, the "every page opens within 1 s on the slowest phone" check,
   and a misheard voice query. `adb input text` dropped letters from one long string; typing word by word did not.
   Whether a slow phone drops keystrokes is unmeasured.

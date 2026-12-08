@@ -23,6 +23,11 @@ object GuideText {
     const val LOAD_FAILED = "Guides could not be loaded"
     const val LIBRARY_TITLE = "Search library"
     const val LIBRARY_LINE = "Reference passages, not checked guidance."
+    /** Home and the EMERGENCY screen, while no step-by-step guide is approved (none ships yet). */
+    const val HOME_LINE = "Opens the official first-aid pages, word for word."
+    const val EMERGENCY_TILES = "Official first-aid pages, word for word"
+    const val NO_FLOWS = "No step-by-step guides yet."
+    const val ALL_GUIDES = "All first-aid and survival topics"
 
     private val DATE = DateTimeFormatter.ofPattern("d MMMM yyyy", Locale.ENGLISH)
 

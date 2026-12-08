@@ -231,7 +231,7 @@ fun MeshScreen(modifier: Modifier = Modifier, onAsk: (String) -> Unit) {
                         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                             TextButton(onClick = { reply = m to target }) { Text("Reply") }
                             // The message is a question for the library, never an instruction to BASTION.
-                            TextButton(onClick = { onAsk(m.text) }) { Text("Ask AI") }
+                            TextButton(onClick = { onAsk(m.text) }) { Text(com.bastion.terminal.guide.GuideText.LIBRARY_TITLE) }
                         }
                         if (nodeId != null && actionNodes[nodeId]?.let { MeshAuth.sameName(it, m.sender) } != true) {
                             TextButton(onClick = { radios.approve(m.sender, nodeId) }) { Text("Approve node $nodeId") }

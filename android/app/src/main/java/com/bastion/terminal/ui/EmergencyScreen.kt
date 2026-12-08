@@ -34,6 +34,7 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
@@ -50,6 +51,9 @@ import com.bastion.terminal.guide.Countdown
 import com.bastion.terminal.guide.Flow
 import com.bastion.terminal.guide.FlowSession
 import com.bastion.terminal.guide.FlowStore
+import com.bastion.terminal.guide.GuideStore
+import com.bastion.terminal.guide.GuideText
+import com.bastion.terminal.guide.Guides
 import com.bastion.terminal.guide.Metronome
 import com.bastion.terminal.guide.Node
 import com.bastion.terminal.guide.NodeType
@@ -77,14 +81,20 @@ fun EmergencyButton(onClick: () -> Unit) {
 /**
  * The emergency screen: one big button per entry flow (approved flows only; debug builds also
  * test flows, marked). No typing, no AI (docs/field-guide-design.md §2). A running guide is kept by
- * [FlowSession], so leaving and coming back returns to the same step.
+ * [FlowSession], so leaving and coming back returns to the same step. While no flow is approved, and [onGuideTopic]
+ * is given, the screen shows the Guides tab's emergency tiles (official pages, word for word): a tile opens its topic
+ * in Guides, and "" opens the Guides index. Without it (the disclaimer gate), it says plainly that none is approved.
  */
 @Composable
-fun EmergencyScreen(approvedOnly: Boolean = false, onClose: () -> Unit) {
+fun EmergencyScreen(approvedOnly: Boolean = false, onClose: () -> Unit, onGuideTopic: ((String) -> Unit)? = null) {
     val ctx = LocalContext.current
     val session = remember { FlowSession.get(ctx) }
     var loaded by remember { mutableStateOf<FlowStore.Loaded?>(null) }
     LaunchedEffect(Unit) { loaded = withContext(Dispatchers.IO) { FlowStore.load(ctx) } }
+    // First: whether the official pages have been read; second: the pages, or null if they could not be.
+    val pages by produceState<Pair<Boolean, Guides?>>(GuideStore.cached()?.let { true to it } ?: (false to null)) {
+        value = true to GuideStore.load(ctx)
+    }
     var showLog by rememberSaveable { mutableStateOf(false) }
 
     session.flow?.takeUnless { approvedOnly && it.test }?.let { f ->
@@ -110,7 +120,25 @@ fun EmergencyScreen(approvedOnly: Boolean = false, onClose: () -> Unit) {
         if (l == null) { Text("Loading guides…"); return@Column }
         val approved = l.flows.filter { it.entry && !it.test }
         val tests = l.flows.filter { it.entry && it.test }
-        if (approved.isEmpty()) Text("No approved emergency guides yet.", style = MaterialTheme.typography.titleLarge)
+        if (approved.isEmpty()) {
+            val (pagesRead, official) = pages
+            when {
+                onGuideTopic == null -> Text(GuideText.NO_FLOWS, style = MaterialTheme.typography.titleLarge)
+                !pagesRead -> Text("Loading guides…")
+                official == null -> Text("${GuideText.NO_FLOWS} ${GuideText.LOAD_FAILED}.", style = MaterialTheme.typography.titleLarge)
+                else -> {
+                    Text(GuideText.EMERGENCY_TILES, style = MaterialTheme.typography.titleMedium)
+                    Column {
+                        official.pinned.mapNotNull { official.topicByName[it] }.chunked(2).forEach { pair ->
+                            TileRow(pair) { onGuideTopic(it.name) }
+                        }
+                    }
+                    OutlinedButton(onClick = { onGuideTopic("") }, modifier = Modifier.fillMaxWidth().heightIn(min = 64.dp)) {
+                        Text(GuideText.ALL_GUIDES, fontSize = 18.sp)
+                    }
+                }
+            }
+        }
         approved.forEach { f -> FlowButton(f) { session.open(f) } }
         if (!approvedOnly && tests.isNotEmpty()) {
             Text("Debug build — test flows", style = MaterialTheme.typography.titleMedium, color = EmergencyRed)

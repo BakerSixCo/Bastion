@@ -64,9 +64,9 @@ class HomeUiTest {
             rule.onNode(hasText("Apps") and isHeading()),
             rule.onNode((hasText("Your position") or hasText("Last known position")) and isHeading()),
             rule.onNodeWithText("Mesh"),
-            rule.onNodeWithText("Ask a question"),
+            rule.onNodeWithText("Search the library"),
         ).map { top(it) }
-        assertEquals("emergency, apps, position, mesh, ask: $order", order.sorted(), order)
+        assertEquals("emergency, apps, position, mesh, library search: $order", order.sorted(), order)
         rule.onNodeWithText("EMERGENCY").assertIsDisplayed().assertHeightIsAtLeast(48.dp)
         rule.onNodeWithText("Open map").performScrollTo().assertHeightIsAtLeast(48.dp)
     }
@@ -75,8 +75,8 @@ class HomeUiTest {
     fun quickAskSendsTheQuestion() {
         var asked: String? = null
         rule.setContent { BastionTheme { HomeScreen(onAsk = { asked = it }) } }
-        rule.onNodeWithText("Ask a question").performScrollTo().performTextInput("  how to purify water ")
-        rule.onNodeWithContentDescription("Ask").performClick()
+        rule.onNodeWithText("Search the library").performScrollTo().performTextInput("  how to purify water ")
+        rule.onNodeWithContentDescription("Search").performClick()
         rule.waitForIdle()
         assertEquals("how to purify water", asked)
     }

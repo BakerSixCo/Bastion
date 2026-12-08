@@ -103,6 +103,10 @@ private fun GuideStep.code(): String = when (this) {
     is GuideStep.Page -> "p$STEP_SEP$id$STEP_SEP" + terms.joinToString(" ")
 }
 
+/** A topic with one page opens that page; otherwise its list of pages. */
+private fun guideOpen(t: GuideTopic): GuideStep =
+    if (t.pages.size == 1) GuideStep.Page(t.pages.single(), emptyList()) else GuideStep.Topic(t.name)
+
 private fun guideStep(code: String): GuideStep? {
     val parts = code.split(STEP_SEP)
     return when {
@@ -119,7 +123,8 @@ private fun guideStep(code: String): GuideStep? {
  * question. No model anywhere. Copied from the approved prototype `tools/knowledge/source-pilot/guide_prototype.html`.
  *
  * [library] shows the library passage search (AskScreen) in Guides' place, with Back; Home and Mesh open it when
- * they pass a query. Back returns to where the user was, page by page.
+ * they pass a query. Back returns to where the user was, page by page. [openTopic] (a tile on the EMERGENCY screen)
+ * opens that topic over the index ("" the index alone), and [onTopicOpened] clears the request.
  */
 @Composable
 fun GuidesScreen(
@@ -128,6 +133,8 @@ fun GuidesScreen(
     onLibrary: (Boolean) -> Unit,
     onOpen: (Long, String) -> Unit,
     onOpenZim: (zimFile: String, path: String, query: String) -> Unit,
+    openTopic: String? = null,
+    onTopicOpened: () -> Unit = {},
 ) {
     val ctx = LocalContext.current
     val load by produceState<GuideLoad>(GuideStore.cached()?.let { GuideLoad.Ready(it) } ?: GuideLoad.Loading) {
@@ -171,6 +178,15 @@ fun GuidesScreen(
         }
         is GuideLoad.Ready -> l.guides
     }
+    // From the EMERGENCY screen: the index, with that topic alone over it ("" = the index only), so Back returns to the
+    // index, as in the Guides tab.
+    LaunchedEffect(openTopic, guides) {
+        if (openTopic == null) return@LaunchedEffect
+        query = ""
+        while (stack.isNotEmpty()) pop()
+        guides.topicByName[openTopic]?.let { push(guideOpen(it)) }
+        onTopicOpened()
+    }
 
     val top = stack.lastOrNull()
     views.SaveableStateProvider(if (top == null) "browse" else "${stack.size - 1}:$top") {
@@ -182,7 +198,7 @@ fun GuidesScreen(
                 guides = guides,
                 query = query,
                 onQuery = { query = it },
-                onTopic = { t -> push(if (t.pages.size == 1) GuideStep.Page(t.pages.single(), emptyList()) else GuideStep.Topic(t.name)) },
+                onTopic = { t -> push(guideOpen(t)) },
                 onResult = { hit -> push(GuideStep.Page(hit.id, hit.terms)) },
                 onLibrary = openLibrary,
                 modifier = modifier,
@@ -364,9 +380,9 @@ private fun ListHeading(text: String) {
     )
 }
 
-/** Two red emergency tiles side by side, the same height. */
+/** Two red emergency tiles side by side, the same height (also on Home). */
 @Composable
-private fun TileRow(pair: List<GuideTopic>, onTopic: (GuideTopic) -> Unit) {
+internal fun TileRow(pair: List<GuideTopic>, onTopic: (GuideTopic) -> Unit) {
     Row(
         Modifier.fillMaxWidth().height(IntrinsicSize.Min).padding(bottom = 10.dp),
         horizontalArrangement = Arrangement.spacedBy(10.dp),

@@ -79,6 +79,8 @@ fun BastionApp() {
     var settings by rememberSaveable { mutableStateOf(false) }
     // Library passage search, opened over Guides (from Guides, or from Home and Mesh with a query).
     var librarySearch by rememberSaveable { mutableStateOf(false) }
+    // A Guides topic to open, from an emergency tile on the EMERGENCY screen ("" = the index); Guides clears it once open.
+    var guideTopic by rememberSaveable { mutableStateOf<String?>(null) }
     val presses by HomePress.count.collectAsState()
     var handledPress by rememberSaveable { mutableIntStateOf(HomePress.count.value) }
     LaunchedEffect(presses) {
@@ -134,7 +136,13 @@ fun BastionApp() {
         // Clear of the status and gesture bars (Android 15 draws apps edge to edge), so the TEST banner and
         // the bottom buttons are never under them.
         Surface(Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {
-            androidx.compose.foundation.layout.Box(Modifier.safeDrawingPadding()) { EmergencyScreen(onClose = { emergency = false }) }
+            androidx.compose.foundation.layout.Box(Modifier.safeDrawingPadding()) {
+                EmergencyScreen(
+                    onClose = { emergency = false },
+                    // A tile opens its topic in Guides ("" opens the Guides index).
+                    onGuideTopic = { name -> guideTopic = name; emergency = false; librarySearch = false; tab = Tab.ASK },
+                )
+            }
         }
         return
     }
@@ -262,12 +270,15 @@ fun BastionApp() {
                         readerZimPath = path
                         readerQuery = q
                     },
+                    openTopic = guideTopic,
+                    onTopicOpened = { guideTopic = null },
                 )
                 Tab.MAP -> MapScreen(page)
                 Tab.MESH -> MeshScreen(
                     page,
+                    // A received message is searched in the library as data, never taken as an instruction.
                     onAsk = { text ->
-                        com.bastion.terminal.ai.AskSession.get(ctx).query = text
+                        com.bastion.terminal.ai.AskSession.get(ctx).let { it.query = text; it.search() }
                         librarySearch = true
                         tab = Tab.ASK
                     },
