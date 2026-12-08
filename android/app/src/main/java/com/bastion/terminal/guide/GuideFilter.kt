@@ -4,8 +4,12 @@ import java.math.BigInteger
 
 /**
  * The Guides screen's topic filter (owner 12-07 "Proceed", after the make-it-work trinity and guide-test-1): the
- * phone's port of `tools/knowledge/source-pilot/guide_test.py` variant "any" with `matcher.py`'s tokens, stem,
- * terms_of and words_of. A page is found only by the words of its title, its topic names and the publisher's headings,
+ * phone's port of `tools/knowledge/source-pilot/guide_test.py` variant "common" with `matcher.py`'s tokens, stem,
+ * terms_of and words_of. "common" (12-08, `docs/chatgpt-tasks/guide-tuned-1-report.md`) is Elasticsearch's
+ * common-terms rule over "any word". A word on at least a fifth of the pages ("first", "aid", "how") is common.
+ * A page is listed only if it holds a rare query word, and a word no page holds counts as rare: "signs of malaria"
+ * lists nothing. A query of common words only needs all of them. On the tuning set it keeps lay recall and the
+ * covered subject's page, and lists nothing for 13 of 27 uncovered topics instead of 8. A page is found only by the words of its title, its topic names and the publisher's headings,
  * never by its text; nothing here answers a question, and no model is used. [GuideFilterTest] checks every case of the
  * PC filter's golden output (`guides-filter-golden.json`).
  *
@@ -35,16 +39,22 @@ class GuideFilter(docs: List<Doc>, private val limit: Int = LIMIT) {
      */
     private val base = BigInteger.valueOf(2L * this.docs.size + 2)
 
-    /** Pages holding any of the query's terms, by summed IDF (highest first), then page order; at most [limit]. */
+    /**
+     * Pages holding one of the query's rare terms (all its terms, when every term is common), by summed IDF (highest
+     * first), then page order; at most [limit].
+     */
     fun filter(query: String): Result {
         val terms = termsOf(query)
         // The user's word for each term (the last one typed, as the prototype shows it).
         val said = HashMap<String, String>()
         for (w in tokens(query)) if (length(w) >= 2 && w !in FUNCTION_WORDS) said[stem(w)] = w
         val unknown = terms.filter { it !in df }
+        // Common: held by at least a fifth of the pages, tested in integers as guide_test.py does (5·df ≥ n).
+        val rare = terms.filter { 5L * (df[it] ?: 0) < docs.size }.toSet()
         val scored = docs.mapIndexedNotNull { order, d ->
             val hit = terms.filter { it in d.words }
-            if (hit.isEmpty()) null else Scored(
+            val listed = hit.isNotEmpty() && (if (rare.isNotEmpty()) hit.any { it in rare } else hit.size == terms.size)
+            if (!listed) null else Scored(
                 order, d.id, hit,
                 num = base.pow(hit.size),
                 den = hit.fold(BigInteger.ONE) { p, t -> p * BigInteger.valueOf(2L * df.getValue(t) + 1) },

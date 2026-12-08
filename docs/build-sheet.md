@@ -334,8 +334,10 @@ with Meshtastic and ATAK").
     table of contents of official pages:
     - It shows emergency tiles, then topics by area. Every page is at most 2 taps away, and a page opens only on the
       user's tap, whole and word for word.
-    - Typed or spoken words only find topic names and page headings. Any word may match, and words no guide holds are
-      named; it is never an answer.
+    - Typed or spoken words only find topic names and page headings, and words no guide holds are named; it is never
+      an answer. Any word may match. Since 12-08 (owner "Yes", `docs/chatgpt-tasks/guide-tuned-1-report.md`), a word
+      on a fifth of the pages or more ("signs", "first aid") lists pages only with a rarer word (Elasticsearch's
+      common-terms rule), so "signs of malaria" lists nothing.
     - "Search the library" (ZIMs and the user's documents) stays a separate screen, labelled as reference passages.
     - No model and no score floor. Decision 18's one-list matcher and its holdout are stopped. The 142 near misses stay
       as regression cases.

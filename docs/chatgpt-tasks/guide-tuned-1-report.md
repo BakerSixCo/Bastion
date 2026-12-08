@@ -128,4 +128,4 @@ scratchpad and is not committed.
    - short, misspelled and spoken-style queries;
    - lay wording not written by Google's model.
 3. Freeze, then open the holdout once.
-4. Independent of the above: **the common-terms rule** can replace filter A on the phone now, with no model.
+4. **Done 12-08 (owner "Yes"):** the common-terms rule replaced filter A on the phone (`guide/GuideFilter.kt`, tested on the emulator).

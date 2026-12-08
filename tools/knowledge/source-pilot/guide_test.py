@@ -37,9 +37,15 @@ def pages(register=questions.REGISTER, files=questions.FILES):
 
 
 class Filter:
+    """mode "any" (filter A, guide-test-1), "all" (filter B), or "common" (on the phone since 12-08, guide-tuned-1):
+    Elasticsearch's common-terms rule over A. A word held by at least a fifth of the pages is common; a page is listed
+    only if it holds at least one rare query word (a word no page holds counts as rare), and a query of common words
+    only needs all of them. Ranking stays A's."""
+
     def __init__(self, pages, mode):
         self.pages, self.mode = pages, mode
         df = collections.Counter(w for p in pages for w in p["words"])
+        self.df = df
         n = len(pages)
         self.idf = {w: math.log(1 + (n - c + 0.5) / (c + 0.5)) for w, c in df.items()}
 
@@ -47,10 +53,13 @@ class Filter:
         """(listed page ids, words no page holds)"""
         terms = matcher.terms_of(question)
         unknown = [t for t in terms if t not in self.idf]
+        rare = {t for t in terms if 5 * self.df.get(t, 0) < len(self.pages)}     # integer test: no rounding
         scored = []
         for order, p in enumerate(self.pages):
             hit = [t for t in terms if t in p["words"]]
             if not hit or (self.mode == "all" and len(hit) < len(terms)):
+                continue
+            if self.mode == "common" and (not any(t in rare for t in hit) if rare else len(hit) < len(terms)):
                 continue
             scored.append((-sum(self.idf[t] for t in hit), order, p["id"]))
         scored.sort()
@@ -82,7 +91,7 @@ def main(argv=None):
     args = parser.parse_args(argv)
     items = measure.load(questions.TUNING)
     paraphrases = measure.load(HERE / "paraphrases-tuning.jsonl")
-    results = [run(mode, items, paraphrases) for mode in ("any", "all")]
+    results = [run(mode, items, paraphrases) for mode in ("any", "all", "common")]
     for r in results:
         g, i = r["layGroups"], r["layItems"]
         t = r["nothingListed"].get("neg-topic", (0, 0))

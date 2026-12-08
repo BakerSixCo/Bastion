@@ -9,8 +9,8 @@ import java.io.File
 
 /**
  * The phone's topic filter must list what the PC filter lists (guides_build.py's golden file: guide_test.py variant
- * "any" on the tuning questions, their paraphrases and a few typed checks): the same terms, the same pages in the same
- * order, and the same words no guide holds.
+ * "common" on the tuning questions, their paraphrases and a few typed checks): the same terms, the same pages in the
+ * same order, and the same words no guide holds.
  */
 class GuideFilterTest {
     private val golden = JSONObject(requireNotNull(javaClass.getResourceAsStream("/guides-filter-golden.json")).bufferedReader().use { it.readText() })
@@ -36,6 +36,18 @@ class GuideFilterTest {
             if (got != want) wrong += "\"$q\": want $want, got $got"
         }
         assertEquals("cases that differ from the PC filter", emptyList<String>(), wrong)
+    }
+
+    @Test
+    fun anUncoveredTopicListsNothingButACoveredSubjectStillLists() {
+        // guide-tuned-1: "signs" is on a fifth of the pages or more, so it no longer lists pages by itself.
+        val malaria = guides.filter.filter("what are the signs of malaria")
+        assertEquals(emptyList<String>(), malaria.hits.map { it.id })
+        assertEquals(listOf("malaria"), malaria.unknownWords)
+        // An uncovered qualifier on a covered subject still finds the subject's page.
+        val warfarin = guides.filter.filter("snake bite while on warfarin")
+        assertEquals("cdc-niosh-venomous-snakes", warfarin.hits.first().id)
+        assertEquals(listOf("warfarin"), warfarin.unknownWords)
     }
 
     @Test

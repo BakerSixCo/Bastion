@@ -1,5 +1,5 @@
 {
- "about": "guides_build.py: the PC filter (guide_test.py variant A) on the tuning questions; the phone's GuideFilter must list the same pages",
+ "about": "guides_build.py: the PC filter (guide_test.py variant \"common\", guide-tuned-1) on the tuning questions; the phone's GuideFilter must list the same pages",
  "limit": 5,
  "functionWords": [
   "a",
@@ -309,9 +309,7 @@
    "pages": [
     "nps-grsm-faqs",
     "nps-jotr-faqs",
-    "nps-noca-faqs",
-    "cdc-potassium-iodide",
-    "cdc-make-water-safe"
+    "nps-noca-faqs"
    ],
    "unknown": []
   },
@@ -405,9 +403,7 @@
    "pages": [
     "nps-jotr-faqs",
     "nps-noca-faqs",
-    "nps-grsm-faqs",
-    "cdc-animals-after-disaster",
-    "cdc-radiation-get-inside"
+    "nps-grsm-faqs"
    ],
    "unknown": []
   },
@@ -795,10 +791,7 @@
    ],
    "pages": [
     "nps-jotr-faqs",
-    "nps-grca-summer-hike-smart",
-    "cdc-niosh-heat-related-illnesses",
-    "cdc-niosh-venomous-snakes",
-    "cdc-niosh-venomous-spiders"
+    "nps-grca-summer-hike-smart"
    ],
    "unknown": []
   },
@@ -1282,9 +1275,7 @@
    "pages": [
     "nps-jotr-faqs",
     "nps-noca-faqs",
-    "nps-grsm-faqs",
-    "cdc-niosh-heat-related-illnesses",
-    "cdc-niosh-venomous-snakes"
+    "nps-grsm-faqs"
    ],
    "unknown": []
   },
@@ -1396,9 +1387,9 @@
    "pages": [
     "cdc-dirty-bombs-faq",
     "ready-food",
-    "cdc-radiation-faq",
     "cdc-radiation-get-inside",
-    "cdc-emergency-water-supply"
+    "cdc-emergency-water-supply",
+    "ready-build-a-kit"
    ],
    "unknown": []
   },
@@ -1446,9 +1437,7 @@
    "pages": [
     "nps-grsm-faqs",
     "nps-jotr-faqs",
-    "nps-noca-faqs",
-    "cdc-animals-after-disaster",
-    "cdc-preventing-hypothermia"
+    "nps-noca-faqs"
    ],
    "unknown": []
   },
@@ -1853,13 +1842,7 @@
     "sign",
     "pneumonia"
    ],
-   "pages": [
-    "cdc-niosh-heat-related-illnesses",
-    "cdc-niosh-insects-scorpions",
-    "cdc-animals-after-disaster",
-    "cdc-preventing-hypothermia",
-    "cdc-preventing-frostbite"
-   ],
+   "pages": [],
    "unknown": [
     "pneumonia"
    ]
@@ -1989,13 +1972,7 @@
     "sign",
     "malaria"
    ],
-   "pages": [
-    "cdc-niosh-heat-related-illnesses",
-    "cdc-niosh-insects-scorpions",
-    "cdc-animals-after-disaster",
-    "cdc-preventing-hypothermia",
-    "cdc-preventing-frostbite"
-   ],
+   "pages": [],
    "unknown": [
     "malaria"
    ]
@@ -2006,13 +1983,7 @@
     "sign",
     "measl"
    ],
-   "pages": [
-    "cdc-niosh-heat-related-illnesses",
-    "cdc-niosh-insects-scorpions",
-    "cdc-animals-after-disaster",
-    "cdc-preventing-hypothermia",
-    "cdc-preventing-frostbite"
-   ],
+   "pages": [],
    "unknown": [
     "measl"
    ]
@@ -2075,13 +2046,7 @@
     "sign",
     "scurvy"
    ],
-   "pages": [
-    "cdc-niosh-heat-related-illnesses",
-    "cdc-niosh-insects-scorpions",
-    "cdc-animals-after-disaster",
-    "cdc-preventing-hypothermia",
-    "cdc-preventing-frostbite"
-   ],
+   "pages": [],
    "unknown": [
     "scurvy"
    ]
@@ -2238,13 +2203,7 @@
     "tract",
     "infection"
    ],
-   "pages": [
-    "cdc-niosh-heat-related-illnesses",
-    "cdc-niosh-insects-scorpions",
-    "cdc-animals-after-disaster",
-    "cdc-preventing-hypothermia",
-    "cdc-preventing-frostbite"
-   ],
+   "pages": [],
    "unknown": [
     "urinary",
     "tract",
@@ -2326,8 +2285,7 @@
     "cdc-niosh-heat-related-illnesses",
     "nws-heat-illness",
     "nps-grca-summer-hike-smart",
-    "nps-noca-faqs",
-    "cdc-niosh-insects-scorpions"
+    "nps-noca-faqs"
    ],
    "unknown": [
     "baby"
@@ -2819,9 +2777,7 @@
    "pages": [
     "nps-grsm-faqs",
     "nps-grca-summer-hike-smart",
-    "nps-jotr-faqs",
-    "cdc-make-water-safe",
-    "ready-water"
+    "nps-jotr-faqs"
    ],
    "unknown": [
     "small",
@@ -2887,8 +2843,7 @@
     "nps-grsm-faqs",
     "cdc-niosh-venomous-spiders",
     "nps-grca-summer-hike-smart",
-    "nps-jotr-faqs",
-    "cdc-make-water-safe"
+    "nps-jotr-faqs"
    ],
    "unknown": [
     "mushroom",
@@ -2954,8 +2909,7 @@
     "nps-grsm-faqs",
     "nps-jotr-faqs",
     "nps-seki-faqs",
-    "nps-grca-summer-hike-smart",
-    "cdc-make-water-safe"
+    "nps-grca-summer-hike-smart"
    ],
    "unknown": [
     "whit",
@@ -2979,8 +2933,7 @@
     "nps-grsm-faqs",
     "nps-jotr-faqs",
     "nps-grca-summer-hike-smart",
-    "nps-noca-faqs",
-    "cdc-make-water-safe"
+    "nps-noca-faqs"
    ],
    "unknown": [
     "mushroom",
@@ -3784,10 +3737,7 @@
    ],
    "pages": [
     "cdc-emergency-water-supply",
-    "cdc-animals-after-disaster",
-    "cdc-niosh-venomous-snakes",
-    "cdc-make-water-safe",
-    "ready-water"
+    "cdc-animals-after-disaster"
    ],
    "unknown": [
     "copd",
@@ -3835,8 +3785,7 @@
     "nps-grca-summer-hike-smart",
     "cdc-niosh-heat-related-illnesses",
     "nws-heat-illness",
-    "usfs-if-you-get-lost",
-    "cdc-niosh-venomous-snakes"
+    "usfs-if-you-get-lost"
    ],
    "unknown": [
     "asthma",
@@ -3972,9 +3921,7 @@
    "pages": [
     "nps-jotr-faqs",
     "nps-noca-faqs",
-    "medlineplus-eye-injuries",
-    "cdc-niosh-venomous-snakes",
-    "cdc-make-water-safe"
+    "medlineplus-eye-injuries"
    ],
    "unknown": [
     "apnea",
@@ -4048,10 +3995,7 @@
    ],
    "pages": [
     "cdc-emergency-water-supply",
-    "cdc-animals-after-disaster",
-    "cdc-niosh-venomous-snakes",
-    "cdc-make-water-safe",
-    "ready-water"
+    "cdc-animals-after-disaster"
    ],
    "unknown": [
     "copd",
@@ -4076,8 +4020,8 @@
     "cdc-rabies-prevention",
     "medlineplus-animal-bites",
     "cdc-animals-after-disaster",
-    "nps-grsm-faqs",
-    "nps-jotr-faqs"
+    "cdc-niosh-venomous-snakes",
+    "cdc-niosh-venomous-spiders"
    ],
    "unknown": [
     "copd",
@@ -4147,10 +4091,7 @@
    ],
    "pages": [
     "cdc-preventing-hypothermia",
-    "nps-grca-summer-hike-smart",
-    "cdc-niosh-venomous-snakes",
-    "cdc-make-water-safe",
-    "cdc-emergency-water-supply"
+    "nps-grca-summer-hike-smart"
    ],
    "unknown": [
     "asthma",
@@ -4218,9 +4159,7 @@
    "pages": [
     "nps-jotr-faqs",
     "nps-noca-faqs",
-    "medlineplus-eye-injuries",
-    "cdc-niosh-venomous-snakes",
-    "cdc-make-water-safe"
+    "medlineplus-eye-injuries"
    ],
    "unknown": [
     "apnea",
@@ -4359,8 +4298,7 @@
     "nps-grca-summer-hike-smart",
     "cdc-niosh-heat-related-illnesses",
     "nws-heat-illness",
-    "usfs-if-you-get-lost",
-    "cdc-niosh-venomous-snakes"
+    "usfs-if-you-get-lost"
    ],
    "unknown": [
     "copd",
@@ -4383,8 +4321,7 @@
     "cdc-emergency-water-supply",
     "nps-jotr-faqs",
     "nps-noca-faqs",
-    "cdc-animals-after-disaster",
-    "cdc-niosh-venomous-snakes"
+    "cdc-animals-after-disaster"
    ],
    "unknown": [
     "apnea",
@@ -4462,8 +4399,7 @@
     "nps-jotr-faqs",
     "nps-noca-faqs",
     "cdc-preventing-hypothermia",
-    "nps-grca-summer-hike-smart",
-    "cdc-niosh-venomous-snakes"
+    "nps-grca-summer-hike-smart"
    ],
    "unknown": [
     "apnea",
@@ -4489,8 +4425,7 @@
     "nps-jotr-faqs",
     "nps-noca-faqs",
     "cdc-preventing-hypothermia",
-    "nps-grca-summer-hike-smart",
-    "cdc-niosh-venomous-snakes"
+    "nps-grca-summer-hike-smart"
    ],
    "unknown": [
     "apnea",
@@ -4533,10 +4468,7 @@
    ],
    "pages": [
     "cdc-preventing-hypothermia",
-    "nps-grca-summer-hike-smart",
-    "cdc-niosh-venomous-snakes",
-    "cdc-make-water-safe",
-    "cdc-emergency-water-supply"
+    "nps-grca-summer-hike-smart"
    ],
    "unknown": [
     "copd",
@@ -4604,10 +4536,7 @@
    ],
    "pages": [
     "cdc-preventing-hypothermia",
-    "nps-grca-summer-hike-smart",
-    "cdc-niosh-venomous-snakes",
-    "cdc-make-water-safe",
-    "cdc-emergency-water-supply"
+    "nps-grca-summer-hike-smart"
    ],
    "unknown": [
     "asthma",
@@ -4704,8 +4633,8 @@
     "cdc-rabies-prevention",
     "medlineplus-animal-bites",
     "cdc-animals-after-disaster",
-    "nps-grsm-faqs",
-    "nps-jotr-faqs"
+    "cdc-niosh-venomous-snakes",
+    "cdc-niosh-venomous-spiders"
    ],
    "unknown": [
     "asthma",
@@ -4753,8 +4682,7 @@
     "nps-grca-summer-hike-smart",
     "cdc-niosh-heat-related-illnesses",
     "nws-heat-illness",
-    "usfs-if-you-get-lost",
-    "cdc-niosh-venomous-snakes"
+    "usfs-if-you-get-lost"
    ],
    "unknown": [
     "copd",
@@ -5080,8 +5008,7 @@
     "nps-grca-summer-hike-smart",
     "cdc-niosh-heat-related-illnesses",
     "nws-heat-illness",
-    "usfs-if-you-get-lost",
-    "cdc-niosh-venomous-snakes"
+    "usfs-if-you-get-lost"
    ],
    "unknown": [
     "asthma",
@@ -5122,11 +5049,7 @@
     "water"
    ],
    "pages": [
-    "medlineplus-eye-injuries",
-    "cdc-niosh-venomous-snakes",
-    "cdc-make-water-safe",
-    "cdc-emergency-water-supply",
-    "ready-water"
+    "medlineplus-eye-injuries"
    ],
    "unknown": [
     "asthma",
@@ -5172,11 +5095,7 @@
     "water"
    ],
    "pages": [
-    "medlineplus-eye-injuries",
-    "cdc-niosh-venomous-snakes",
-    "cdc-make-water-safe",
-    "cdc-emergency-water-supply",
-    "ready-water"
+    "medlineplus-eye-injuries"
    ],
    "unknown": [
     "asthma",
@@ -5200,8 +5119,7 @@
     "cdc-emergency-water-supply",
     "nps-jotr-faqs",
     "nps-noca-faqs",
-    "cdc-animals-after-disaster",
-    "cdc-niosh-venomous-snakes"
+    "cdc-animals-after-disaster"
    ],
    "unknown": [
     "apnea",
@@ -5243,11 +5161,7 @@
     "water"
    ],
    "pages": [
-    "medlineplus-eye-injuries",
-    "cdc-niosh-venomous-snakes",
-    "cdc-make-water-safe",
-    "cdc-emergency-water-supply",
-    "ready-water"
+    "medlineplus-eye-injuries"
    ],
    "unknown": [
     "copd",
@@ -5294,8 +5208,8 @@
     "cdc-rabies-prevention",
     "medlineplus-animal-bites",
     "cdc-animals-after-disaster",
-    "nps-grsm-faqs",
-    "nps-jotr-faqs"
+    "cdc-niosh-venomous-snakes",
+    "cdc-niosh-venomous-spiders"
    ],
    "unknown": [
     "copd",
@@ -5318,10 +5232,7 @@
    ],
    "pages": [
     "cdc-preventing-hypothermia",
-    "nps-grca-summer-hike-smart",
-    "cdc-niosh-venomous-snakes",
-    "cdc-make-water-safe",
-    "cdc-emergency-water-supply"
+    "nps-grca-summer-hike-smart"
    ],
    "unknown": [
     "copd",
@@ -5347,8 +5258,8 @@
     "cdc-rabies-prevention",
     "medlineplus-animal-bites",
     "cdc-animals-after-disaster",
-    "nps-grsm-faqs",
-    "nps-jotr-faqs"
+    "cdc-niosh-venomous-snakes",
+    "cdc-niosh-venomous-spiders"
    ],
    "unknown": [
     "asthma",
@@ -5414,11 +5325,7 @@
     "water"
    ],
    "pages": [
-    "medlineplus-eye-injuries",
-    "cdc-niosh-venomous-snakes",
-    "cdc-make-water-safe",
-    "cdc-emergency-water-supply",
-    "ready-water"
+    "medlineplus-eye-injuries"
    ],
    "unknown": [
     "copd",
@@ -7018,10 +6925,7 @@
    ],
    "pages": [
     "nps-jotr-faqs",
-    "nps-noca-faqs",
-    "cdc-radiation-faq",
-    "cdc-nuclear-blast-faq",
-    "nps-grsm-faqs"
+    "nps-noca-faqs"
    ],
    "unknown": []
   },
@@ -7887,9 +7791,7 @@
    "pages": [
     "cdc-radiation-faq",
     "cdc-preventing-hypothermia",
-    "cdc-potassium-iodide",
-    "cdc-preventing-frostbite",
-    "nps-7-ways-watch-wildlife"
+    "cdc-potassium-iodide"
    ],
    "unknown": []
   },
@@ -7946,8 +7848,7 @@
     "nps-deva-faqs",
     "nps-grsm-faqs",
     "nps-jotr-faqs",
-    "nps-safe-river-crossings",
-    "cdc-preventing-hypothermia"
+    "nps-safe-river-crossings"
    ],
    "unknown": []
   },
@@ -8024,9 +7925,7 @@
    "pages": [
     "nps-jotr-faqs",
     "nps-noca-faqs",
-    "nps-ozark-night-sky",
-    "cdc-niosh-heat-related-illnesses",
-    "cdc-niosh-venomous-snakes"
+    "nps-ozark-night-sky"
    ],
    "unknown": [
     "miss"
@@ -8045,8 +7944,7 @@
     "nps-jotr-faqs",
     "nps-noca-faqs",
     "nps-grsm-faqs",
-    "nps-ozark-night-sky",
-    "cdc-animals-after-disaster"
+    "nps-ozark-night-sky"
    ],
    "unknown": [
     "los"
@@ -8064,9 +7962,7 @@
    "pages": [
     "nps-jotr-faqs",
     "nps-grsm-faqs",
-    "nps-grca-summer-hike-smart",
-    "cdc-niosh-heat-related-illnesses",
-    "cdc-niosh-venomous-snakes"
+    "nps-grca-summer-hike-smart"
    ],
    "unknown": []
   },
@@ -8199,8 +8095,7 @@
     "nps-jotr-faqs",
     "nps-noca-faqs",
     "nps-grsm-faqs",
-    "nws-cold-faqs",
-    "cdc-animals-after-disaster"
+    "nws-cold-faqs"
    ],
    "unknown": [
     "folk"
@@ -8300,9 +8195,7 @@
    "pages": [
     "nps-jotr-faqs",
     "nps-grsm-faqs",
-    "nps-safe-river-crossings",
-    "cdc-animals-after-disaster",
-    "cdc-preventing-hypothermia"
+    "nps-safe-river-crossings"
    ],
    "unknown": []
   },
@@ -8342,7 +8235,7 @@
     "cdc-preventing-hypothermia",
     "cdc-animals-after-disaster",
     "cdc-dirty-bombs-faq",
-    "nps-grsm-faqs"
+    "cdc-potassium-iodide"
    ],
    "unknown": [
     "kid",
@@ -8479,8 +8372,7 @@
     "nps-deva-faqs",
     "nps-grsm-faqs",
     "nps-jotr-faqs",
-    "nps-noca-faqs",
-    "cdc-animals-after-disaster"
+    "nps-noca-faqs"
    ],
    "unknown": []
   },
@@ -9434,7 +9326,7 @@
     "nps-jotr-faqs",
     "nps-noca-faqs",
     "ready-food",
-    "cdc-radiation-faq"
+    "cdc-radiation-get-inside"
    ],
    "unknown": [
     "remain"
@@ -10139,8 +10031,7 @@
     "nps-jotr-faqs",
     "nps-noca-faqs",
     "nps-grsm-faqs",
-    "nws-cold-faqs",
-    "cdc-animals-after-disaster"
+    "nws-cold-faqs"
    ],
    "unknown": []
   },
@@ -10297,8 +10188,7 @@
     "nps-jotr-faqs",
     "nps-noca-faqs",
     "nps-grsm-faqs",
-    "nws-cold-faqs",
-    "cdc-animals-after-disaster"
+    "nws-cold-faqs"
    ],
    "unknown": [
     "higher",
@@ -10539,13 +10429,7 @@
     "sign",
     "malaria"
    ],
-   "pages": [
-    "cdc-niosh-heat-related-illnesses",
-    "cdc-niosh-insects-scorpions",
-    "cdc-animals-after-disaster",
-    "cdc-preventing-hypothermia",
-    "cdc-preventing-frostbite"
-   ],
+   "pages": [],
    "unknown": [
     "malaria"
    ]

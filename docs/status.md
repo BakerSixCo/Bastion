@@ -41,6 +41,25 @@ Implemented (v0.1.0, `android/`):
 
 ## Test evidence
 
+### Guides filter: common words need a rarer one (2026-12-08, owner "Yes")
+
+The phone's Guides filter now uses Elasticsearch's common-terms rule over "any word" (`guide/GuideFilter.kt`; the PC
+reference is `guide_test.py` variant "common"). A word on at least a fifth of the pages ("signs", "first", "aid",
+"how") lists pages only alongside a rarer query word; a word no page holds counts as rare.
+- **Tuning set (PC):** lay recall 75/87 groups and the covered subject's page 86/95, both unchanged. Uncovered topics
+  with nothing listed: 13/27, up from 8/27.
+- **JVM tests (tested on the PC):**
+  - `GuideFilterTest` (6) matches the regenerated golden file on every case: the tuning questions, their paraphrases
+    and typed checks.
+  - A new test: "what are the signs of malaria" lists nothing and names "malaria"; "snake bite while on warfarin"
+    lists the snake page first and names "warfarin".
+  - All 55 tests in the `guide` package pass.
+- **Emulator (Medium_Phone_API_37.0, debug build):**
+  - "signs of malaria" shows "Words not in any guide: malaria" and "No matching guide. Individual questions are not
+    covered."
+  - "snake bite on warfarin" lists "Venomous Snakes at Work (NIOSH)" first, with "Words not in any guide: warfarin".
+- **Not tested:** the S24+, a release build, the spoken-phrase path into the filter.
+
 ### Meaning-based ranking for the Guides filter (2026-12-08, owner "Yes"; tested on the PC, tuning set only)
 
 The test behind decision 19 ("an embedding model only if it beats plain search") was run on the screen typed words now

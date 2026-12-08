@@ -65,15 +65,15 @@ def build():
 
 
 def golden():
-    f = guide_test.Filter(guide_test.PAGES, "any")
+    f = guide_test.Filter(guide_test.PAGES, "common")
     asked = [i["question"] for i in measure.load(questions.TUNING)]
     asked += [i["question"] for i in measure.load(HERE / "paraphrases-tuning.jsonl")] + EXTRA
     cases = []
     for q in asked:
         listed, unknown = f(q)
         cases.append({"q": q, "terms": matcher.terms_of(q), "pages": listed, "unknown": unknown})
-    return {"about": "guides_build.py: the PC filter (guide_test.py variant A) on the tuning questions; the phone's "
-                     "GuideFilter must list the same pages", "limit": guide_test.LIMIT,
+    return {"about": "guides_build.py: the PC filter (guide_test.py variant \"common\", guide-tuned-1) on the tuning "
+                     "questions; the phone's GuideFilter must list the same pages", "limit": guide_test.LIMIT,
             "functionWords": sorted(matcher.FUNCTION_WORDS), "cases": cases}
 
 
