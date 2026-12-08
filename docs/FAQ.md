@@ -10,9 +10,12 @@ No. BASTION never connects to the internet. Its one network connection is to the
 No. A dedicated BASTION phone is set up with no accounts at all (the device-manager setup requires that), and everything BASTION needs comes in its kit. Google's own offline speech pack does need an account to download, which is why BASTION brings its own speech model.
 
 ## What works with no signal?
-Everything: Ask and the library, maps with walking and driving routes, the Sky tool, the calculators, the emergency guide, and radio messages through Meshtastic. Nothing in BASTION waits for a network.
+Everything: the guides, library search, maps with walking and driving routes, the Sky tool, the calculators, the emergency guide, and radio messages through Meshtastic. Nothing in BASTION waits for a network.
 
 # Asking questions
+
+## Where are the first-aid and survival guides?
+In Guides. They are official U.S. government pages, shown word for word. Tap a red emergency tile or a topic to open a page, or type a few words to list the pages whose topic names or headings hold them. Typing does not answer a question; it only finds pages. "Search the library" at the bottom searches your own documents and references.
 
 ## Why does Ask sometimes say "Not answered, read these"?
 BASTION only shows an answer that was written and checked before it reached the phone (a "card"). When no checked card matches your question, it shows the best passages from your library instead, so you read the source yourself. Showing nothing is better than showing a wrong answer.
@@ -21,7 +24,7 @@ BASTION only shows an answer that was written and checked before it reached the 
 Not in BASTION's release builds: AI-written answers are switched off, because in blind tests every model small enough for a phone got about half of its shown answers wrong. The phone's model is used only for narrow jobs, such as choosing between close matches, and only where that has been measured.
 
 ## Can I speak a question?
-Yes. In Ask, tap the microphone and say one question. The words appear in the box, and BASTION waits two seconds before searching so you can fix a mishearing. Speech is turned into text on the phone; nothing is recorded or sent. The microphone is used only in Ask, never for radio messages.
+Yes. In Guides, tap the microphone and say a topic: the words fill the box and narrow the list, and nothing opens by itself. In library search, say one question: the words appear in the box, and BASTION waits two seconds before searching so you can fix a mishearing. Speech is turned into text on the phone; nothing is recorded or sent. The microphone is used only in Guides and library search, never for radio messages.
 
 ## Can I add my own documents?
 Yes. In Library, import a PDF, EPUB, text or Markdown file, or copy files over USB into BASTION's docs folder (Android/media/com.bastion.terminal/docs); they are added when BASTION starts. Group them into packs (trip, hunting, team and others) and choose which packs Ask searches.
@@ -41,7 +44,7 @@ Routes, distances and times are computed from the map data, never by the AI. The
 BASTION gives true bearings (map north). A magnetic compass points to magnetic north, which differs by the local declination printed on USGS topo maps. Correct for it as the map's declination diagram shows.
 
 ## How do I find north at night?
-In Ask, open "Sky: north star, moon and twilight". It shows where Polaris (or, south of the equator, the south celestial pole), the Big Dipper, Cassiopeia and the Southern Cross are right now, with moonrise, moonset and twilight times, all computed from your GPS position and the phone's clock. The button under it opens the Army manuals on finding direction by the stars.
+In Guides, tap "Search the library", then open "Sky: north star, moon and twilight". It shows where Polaris (or, south of the equator, the south celestial pole), the Big Dipper, Cassiopeia and the Southern Cross are right now, with moonrise, moonset and twilight times, all computed from your GPS position and the phone's clock. The button under it opens the Army manuals on finding direction by the stars.
 
 ## Does it speak directions with no signal?
 Only with an offline voice installed on the phone. Without one, BASTION shows directions on screen and says so; it never uses an online voice.

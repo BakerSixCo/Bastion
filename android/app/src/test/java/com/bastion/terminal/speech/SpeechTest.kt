@@ -38,11 +38,15 @@ class SpeechTest {
     }
 
     @Test
-    fun theMicrophoneIsUsedOnlyInAskNeverForTheRadio() {
+    fun theMicrophoneIsUsedOnlyInGuidesAndLibrarySearchNeverForTheRadio() {
         val src = sequenceOf(File("src/main/java"), File("app/src/main/java")).first { it.isDirectory }
         val users = src.walkTopDown().filter { it.isFile && it.extension == "kt" && "PushToTalk" in it.readText() }
             .map { it.invariantSeparatorsPath.substringAfter("com/bastion/terminal/") }.toSet()
-        assertEquals("push-to-talk lives in speech/ and is used by Ask only", setOf("speech/PushToTalk.kt", "ui/AskScreen.kt"), users)
+        assertEquals(
+            "push-to-talk lives in speech/ and is used by Guides and library search (Ask) only",
+            setOf("speech/PushToTalk.kt", "ui/AskScreen.kt", "ui/GuidesScreen.kt"),
+            users,
+        )
         val mesh = src.walkTopDown().filter { it.isFile && it.extension == "kt" && "/mesh/" in it.invariantSeparatorsPath }
         assertFalse("no transcript reaches mesh code", mesh.any { "SpeechText" in it.readText() || "PushToTalk" in it.readText() })
         val ptt = src.resolve("com/bastion/terminal/speech/PushToTalk.kt").readText()
@@ -50,5 +54,10 @@ class SpeechTest {
         assertFalse("no audio file is written", "FileOutputStream" in ptt || "MediaRecorder" in ptt)
         val ask = src.resolve("com/bastion/terminal/ui/AskScreen.kt").readText()
         assertTrue("a spoken question waits 2 s, shown, before searching", "delay(VOICE_PAUSE_MS)" in ask && "VOICE_PAUSE_MS = 2_000L" in ask)
+        // Guides (owner 12-07): a spoken topic only fills the filter, shown in the box; it opens and reads nothing.
+        val guides = src.resolve("com/bastion/terminal/ui/GuidesScreen.kt").readText()
+        val heard = guides.substringAfter("as? PushToTalk.State.Heard").substringBefore("ptt.consumed()")
+        assertTrue("the transcript fills the filter", "onQuery(h.text)" in heard)
+        assertFalse("and does nothing else", listOf("push(", "onResult", "onTopic", "onLibrary", "search(").any { it in heard })
     }
 }

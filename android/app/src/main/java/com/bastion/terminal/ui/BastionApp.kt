@@ -22,7 +22,7 @@ import androidx.compose.material3.NavigationRailItem
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Home
-import androidx.compose.material.icons.filled.Search
+import androidx.compose.material.icons.automirrored.filled.List
 import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.TopAppBar
@@ -52,6 +52,7 @@ import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import com.bastion.terminal.kiwix.ZimLibrary
 
+/** [ASK] is the Guides tab (owner 12-07 "Proceed"); its name is kept so saved tab states stay valid. */
 private enum class Tab { HOME, ASK, MAP, MESH, LIBRARY }
 
 /**
@@ -76,6 +77,8 @@ fun BastionApp() {
     var readerZimFile by rememberSaveable { mutableStateOf("") }
     var emergency by rememberSaveable { mutableStateOf(false) }
     var settings by rememberSaveable { mutableStateOf(false) }
+    // Library passage search, opened over Guides (from Guides, or from Home and Mesh with a query).
+    var librarySearch by rememberSaveable { mutableStateOf(false) }
     val presses by HomePress.count.collectAsState()
     var handledPress by rememberSaveable { mutableIntStateOf(HomePress.count.value) }
     LaunchedEffect(presses) {
@@ -171,7 +174,7 @@ fun BastionApp() {
 
     val items = listOf(
         Triple(Tab.HOME, "Home", Icons.Filled.Home),
-        Triple(Tab.ASK, "Ask", Icons.Filled.Search),
+        Triple(Tab.ASK, "Guides", Icons.AutoMirrored.Filled.List),
         Triple(Tab.MAP, "Map", BastionIcons.Map),
         Triple(Tab.MESH, "Mesh", BastionIcons.Forum),
         Triple(Tab.LIBRARY, "Library", BastionIcons.Book),
@@ -242,13 +245,17 @@ fun BastionApp() {
                     onOpenMesh = { tab = Tab.MESH },
                     onMessage = say,
                     onUndoable = sayUndoable,
+                    // A typed question goes to the library passage search (Guides never answers questions).
                     onAsk = { q ->
                         com.bastion.terminal.ai.AskSession.get(ctx).let { it.query = q; it.search() }
+                        librarySearch = true
                         tab = Tab.ASK
                     },
                 )
-                Tab.ASK -> AskScreen(
+                Tab.ASK -> GuidesScreen(
                     page,
+                    library = librarySearch,
+                    onLibrary = { librarySearch = it },
                     onOpen = open,
                     onOpenZim = { file, path, q ->
                         readerZimFile = file
@@ -261,6 +268,7 @@ fun BastionApp() {
                     page,
                     onAsk = { text ->
                         com.bastion.terminal.ai.AskSession.get(ctx).query = text
+                        librarySearch = true
                         tab = Tab.ASK
                     },
                 )

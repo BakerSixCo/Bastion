@@ -45,7 +45,7 @@ import java.util.Locale
 
 /**
  * Mesh tab: received messages (from Meshtastic's notifications) and sending
- * (handed to Meshtastic). [onAsk] takes a message's text to the Ask tab.
+ * (handed to Meshtastic). [onAsk] takes a message's text to library search (opened over Guides).
  */
 @Composable
 fun MeshScreen(modifier: Modifier = Modifier, onAsk: (String) -> Unit) {

@@ -6,8 +6,8 @@ import org.json.JSONObject
  * Turning the recogniser's output into question text (gap plan 4.3). Vosk answers in JSON: `{"text": "..."}` for a
  * finished phrase, `{"partial": "..."}` while listening. Pure, JVM-tested (SpeechTextTest).
  *
- * A transcript is model output: it only ever goes into Ask's question box, shown and editable, never onto the radio
- * (owner 12-01: no dictation into radio messages).
+ * A transcript is model output: it only ever goes into the Guides filter or library search's question box, shown and
+ * editable, never onto the radio (owner 12-01: no dictation into radio messages).
  */
 object SpeechText {
     /** What the small model often "hears" in noise; alone, it is not a question. */
@@ -27,5 +27,5 @@ object SpeechText {
         "phone; nothing is recorded or sent."
 
     const val NO_MODEL = "Voice: no speech model on this phone. Copy the kit's speech folder to BASTION's folder, " +
-        "then open Ask again."
+        "then open this screen again."
 }
