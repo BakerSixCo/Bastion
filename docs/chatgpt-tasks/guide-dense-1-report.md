@@ -102,7 +102,7 @@ Both were downloaded once from huggingface.co into the PC's model cache. Nothing
 
 1. **Freeze the design before the holdout opens:** EmbeddingGemma, fill list, floor 0.42.
    - 0.42 sits 0.05 above the second-highest uncovered topic.
-   - It is 10 lay groups above the recall bar.
+   - It is 12 lay groups above the recall bar (70 of 87 needed).
    - Commit the plan and bars first, as guide-test-1 did.
 2. **Open the holdout once:** its 25 uncovered topics and the lay-paraphrase holdout. It passes only if:
    - it meets both bars;

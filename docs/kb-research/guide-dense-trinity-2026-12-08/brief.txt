@@ -1,0 +1,59 @@
+You are one of three independent reviewers (information retrieval and search evaluation, safety-critical information systems, and on-device mobile ML). Answer on your own; you will not see the others' answers first. Say plainly if the plan is wrong. Follow established practice and name it.
+
+CONTEXT
+BASTION is a free, open-source offline Android app for lay people with no phone signal (backcountry, disasters). It never connects to the internet. Owner rules: never show a wrong answer; no AI writes answers on the phone (on-device chat models wrote wrong answers 49-61% of the time in blind reviews, so release builds contain no chat model); no paid or volunteer human reviewers.
+
+The "Guides" screen (adopted 12-07): official government web pages, shown word for word, browsed by topic. Every page is at most 2 taps from the guide screen without typing. Typing (or one spoken phrase) only FILTERS the list of page titles; it never answers. A tapped title opens the official page. Words the filter cannot place are shown ("Words not in any guide: malaria").
+
+The owner's standing rule for models on the phone: speech in/out only, plus "meaning-based ranking (an embedding model) only if it beats plain search on the PC without more near misses".
+
+THE FILTER ON THE PHONE NOW (filter A)
+Plain word matching on each page's names only (page title, the register's topic names, the publisher's own headings; never page text): a page is listed if it holds ANY content word of the query (stemmed, function words dropped), ranked by summed IDF, at most 5. Filter B (EVERY word must match) was also measured.
+
+Bars, fixed in a committed plan before measuring (guide-test-1, 12-07):
+- Lay recall: the right page in the first 5 for at least 80% of lay question groups.
+- Uncovered topics: nothing listed for at least 95% of questions about topics no page covers.
+
+guide-test-1 results (tuning set): A: 75/87 lay groups (86%), nothing listed for 8/27 uncovered topics (30%). B: 2/87 (2%) and 27/27 (100%). The owner accepted A for now because the screen lists titles, never answers.
+
+TODAY'S PC TEST (tuning set only; the sealed holdout is unopened; nothing frozen; phone unchanged)
+Same 57 pages, same names, same questions and scoring as guide-test-1. A page's score = the best cosine similarity between the query and any ONE of its names (867 names in all). Each model's own retrieval prompts. Three lists, at most 5 pages:
+- dense: pages with score >= floor, best first.
+- gate: filter A's ranking, keeping only pages with score >= floor.
+- fill: filter B's all-word pages first, then pages with score >= floor (strict hits first, meaning-based after).
+Floors swept in 0.01 steps.
+
+Question sets (tuning): 202 lay paraphrases in 87 groups (written by Gemini from the publishers' own FAQ questions; a group counts only if all its paraphrases find the page); 27 uncovered-topic questions built by code from two templates ("first aid for X", "how to make X"); other code-built trick kinds where a COVERED subject carries an uncovered qualifier (contraindication 37 units, e.g. "...on warfarin"; subsymptom 22; population 14; negation 11; identify 20; age 5; adjacent 6). For those, listing the covered subject's page is arguably the right page to browse; only uncovered topics have a bar.
+
+Models (downloaded once on the PC; nothing on the phone yet):
+- EmbeddingGemma 300M (Google; Gemma terms licence; the test used an ungated third-party copy of the weights because Google's own release is gated; run in bfloat16). Note: Gemini, also Google's, wrote the paraphrases.
+- bge-small-en-v1.5 (BAAI, MIT, 33M parameters).
+
+Results, "fill" list (dense alone is within 1 group of it; gate is never better):
+EmbeddingGemma
+ floor 0.40: 82/87 lay groups (94%), nothing listed 26/27 uncovered (96%)
+ floor 0.42: 82/87 (94%), 26/27 (96%)
+ floor 0.44: 80/87 (92%), 26/27
+ floor 0.46: 77/87 (89%), 27/27 (100%)
+ floor 0.48: 74/87 (85%), 27/27
+ The 27 uncovered questions' best page scores: min 0.147, median 0.272; the top three are 0.315, 0.372, 0.456.
+ At 0.42, nothing listed for the other kinds: contraindication 34/37, population 10/14, subsymptom 16/22, negation 7/11, identify 20/20, age 3/5, adjacent 1/6 (filter A lists something for nearly all of them).
+bge-small
+ floor 0.61: 85/87, 11/27; 0.66: 83/87, 20/27; 0.69: 80/87, 22/27; 0.70: 76/87, 23/27; 0.73: 71/87, 26/27 (both bars, but the top uncovered question scores 0.732, so no margin); 0.74: 69/87, 27/27.
+ At every floor from 0.61 to 0.70 it finds more lay groups than A AND lists pages for fewer uncovered topics.
+
+SEALED HOLDOUT (usable once; built by the same code and templates, the same 57 pages)
+25 uncovered-topic questions (14 "first aid for X", 11 "how to make X"), a sealed lay-paraphrase holdout (also Gemini-written), and the other trick kinds (contraindication 320 items, subsymptom 196, population 74, ...). Note: 0 listed of 25 gives a one-sided 95% upper bound of about 11% on the true rate, so 25 questions cannot certify a 5% rate; 2 listed of 25 already fails the 95% bar.
+
+ON THE PHONE (not measured)
+Only the typed query would be embedded on the phone; the 867 name vectors would be computed on the PC and shipped with the guides. The app already ships Google's LiteRT-LM 0.19.1 (about 10.5 MB compressed), which has an EmbeddingEngine; whether it loads EmbeddingGemma is unchecked, and there was a plan to move LiteRT-LM to debug builds only now that release has no chat model. The model file would be a managed asset copied to the phone over USB, like the speech model. Target phone: Galaxy S24+ (12 GB). The owner will not sign in to Google accounts.
+
+PROPOSAL (Claude, the builder): freeze EmbeddingGemma, "fill" list, floor 0.42 (0.05 above the second-highest uncovered question; 12 lay groups above the bar, which needs 70 of 87), commit the plan and pass rules, then open the holdout once. Pass only if it meets both bars AND finds more lay groups than filter A AND lists pages for fewer uncovered topics than filter A. Then a phone spike (loading, latency, memory, size), and a licence and provenance check (Google's own release, not the third-party copy) before anything ships. If the holdout fails, the phone keeps filter A.
+
+QUESTIONS
+1. Is the proposal right? Freeze and open the holdout now, or do something else first (more or different uncovered-topic questions, paraphrases not written by Google's model, the phone spike first, different bars, a different floor or list)?
+2. With 25 uncovered questions in the holdout, what should count as a pass, and what happens if it fails?
+3. Any flaw in the method or in how the results are read (scoring by the best single name, a floor read off 27 template questions, same-company paraphrases, the bfloat16 run)?
+4. Is adding a 300M embedding model to the release build the right call for a filter that only lists page titles, compared with keeping filter A? Name the established practice.
+
+Give a verdict first, then numbered points. At most 600 words.
